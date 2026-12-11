@@ -4,7 +4,7 @@
 // Sub-segment competitors (image generation): draw-things-review (closest, iPhone/iPad/Mac), diffusionbee-review, easy-diffusion-review.
 // Sources: the US App Store listing (id 6795853918, via the iTunes lookup API and the listing page) and the developer site appaxis.ca,
 // checked 2026-10-24 — no hands-on use. Third-party pointer: siliconshelf.app (auto-detected on-device/offline tags, untested).
-// Last upstream update 2026-10-14 (version 1.0.0) => no stale warning (owner rule 2026-10-16).
+// Last upstream update 2026-11-22 (version 1.2.0; review text covers 1.0.0) => no stale warning (owner rule 2026-10-16).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -14,8 +14,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-en.webp',
     title: 'Genva Review: Free On-Device AI Image Generator for iPhone',
@@ -126,7 +126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Platform: iPhone and iPad only, iOS 17.0 or later; no Android, Mac or web version was found.',
-          'Version: 1.0.0, released 14 October 2026 and not updated since; the listing shows no ratings yet.',
+          'Version: 1.0.0, released 14 October 2026, with version 1.2.0 following on 22 November 2026; the listing shows no ratings yet.',
           'Developer: AppAxis Inc., whose website is a general software-agency page with nothing about Genva.',
           'Language: the interface is English only.',
         ],
@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': '[appaxis.ca](https://appaxis.ca) (developer site)',
           },
         ],
-        note: 'Version reviewed: 1.0.0, released on the App Store on 14 October 2026 (last update the same day). The models are separate downloads whose size is not stated. No privacy-policy page was found on the listing or on the developer site, so no policy row is shown. No terminal or technical setup is needed.',
+        note: 'Version reviewed: 1.0.0, released on the App Store on 14 October 2026 (its only version at that time). The models are separate downloads whose size is not stated. No privacy-policy page was found on the listing or on the developer site, so no policy row is shown. No terminal or technical setup is needed.',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -298,6 +298,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Can I use the images commercially?',
             a: 'The listing says nothing about image rights or model licenses, so the terms are unknown; read the app\'s terms before commercial use.',
           },
+          {
+            q: 'What changed in Genva 1.2.0?',
+            a: 'Version 1.2.0 was released on the [App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918) on 22 November 2026. Its release notes list performance improvements and bug fixes, faster on-device generation with the Apple Neural Engine, and enhanced image generation quality and stability. The listing still shows no ratings, and the app is still free to download. This review describes version 1.0.0; the speed and quality claims in the 1.2.0 notes were not tested here.',
+          },
         ],
       },
       verdict: {
@@ -334,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://promptquorum.com/power-local-llm/genva-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: '2026-12-11',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -399,8 +403,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-de.webp',
     title: 'Genva-Rezension: Kostenloser On-Device-Bildgenerator für das iPhone',
@@ -511,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Plattform: nur iPhone und iPad ab iOS 17.0; eine Android-, Mac- oder Web-Version wurde nicht gefunden.',
-          'Version: 1.0.0, veröffentlicht am 14. Oktober 2026 und seither nicht aktualisiert; der Eintrag zeigt noch keine Bewertungen.',
+          'Version: 1.0.0, veröffentlicht am 14. Oktober 2026, Version 1.2.0 folgte am 22. November 2026; der Eintrag zeigt noch keine Bewertungen.',
           'Entwickler: AppAxis Inc., dessen Website eine allgemeine Softwareagentur-Seite ohne Hinweis auf Genva ist.',
           'Sprache: Die Oberfläche ist nur auf Englisch verfügbar.',
         ],
@@ -550,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: '[appaxis.ca](https://appaxis.ca) (Entwickler-Website)',
           },
         ],
-        note: 'Geprüfte Version: 1.0.0, am 14. Oktober 2026 im App Store erschienen (letztes Update am selben Tag). Die Modelle sind separate Downloads, deren Größe nicht angegeben ist. Weder im Eintrag noch auf der Entwickler-Website wurde eine Datenschutzerklärung gefunden, daher gibt es keine entsprechende Zeile. Ein Terminal oder technisches Setup ist nicht nötig.',
+        note: 'Geprüfte Version: 1.0.0, am 14. Oktober 2026 im App Store erschienen (damals die einzige Version). Die Modelle sind separate Downloads, deren Größe nicht angegeben ist. Weder im Eintrag noch auf der Entwickler-Website wurde eine Datenschutzerklärung gefunden, daher gibt es keine entsprechende Zeile. Ein Terminal oder technisches Setup ist nicht nötig.',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -683,6 +687,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Darf ich die Bilder kommerziell nutzen?',
             a: 'Der Eintrag sagt nichts zu Bildrechten oder Modelllizenzen, die Bedingungen sind also unbekannt; lesen Sie vor kommerzieller Nutzung die Nutzungsbedingungen der App.',
           },
+          {
+            q: 'Was hat sich in Genva 1.2.0 geändert?',
+            a: 'Version 1.2.0 erschien am 22. November 2026 im [App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918). Laut Release-Notes bringt sie Leistungsverbesserungen und Fehlerbehebungen, schnellere Bildgenerierung auf dem Gerät mit der Apple Neural Engine sowie bessere Bildqualität und Stabilität. Der Eintrag zeigt weiterhin keine Bewertungen, und der Download ist weiterhin kostenlos. Diese Besprechung beschreibt Version 1.0.0; die Geschwindigkeits- und Qualitätsangaben der 1.2.0-Notes wurden hier nicht getestet.',
+          },
         ],
       },
       verdict: {
@@ -716,8 +724,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-es.webp',
     title: 'Reseña de Genva: generador de imágenes con IA gratis en el iPhone',
@@ -828,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Plataforma: solo iPhone y iPad con iOS 17.0 o posterior; no se encontró versión para Android, Mac ni web.',
-          'Versión: 1.0.0, publicada el 14 de octubre de 2026 y sin actualizaciones desde entonces; la ficha aún no muestra valoraciones.',
+          'Versión: 1.0.0, publicada el 14 de octubre de 2026, con la versión 1.2.0 el 22 de noviembre de 2026; la ficha aún no muestra valoraciones.',
           'Desarrollador: AppAxis Inc., cuyo sitio es una página genérica de agencia de software sin nada sobre Genva.',
           'Idioma: la interfaz solo está en inglés.',
         ],
@@ -867,7 +875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerlo': '[appaxis.ca](https://appaxis.ca) (sitio del desarrollador)',
           },
         ],
-        note: 'Versión revisada: 1.0.0, publicada en App Store el 14 de octubre de 2026 (última actualización el mismo día). Los modelos son descargas aparte cuyo tamaño no se indica. No se encontró página de política de privacidad ni en la ficha ni en el sitio del desarrollador, por lo que no hay fila de política. No hace falta terminal ni configuración técnica.',
+        note: 'Versión revisada: 1.0.0, publicada en App Store el 14 de octubre de 2026 (entonces la única versión). Los modelos son descargas aparte cuyo tamaño no se indica. No se encontró página de política de privacidad ni en la ficha ni en el sitio del desarrollador, por lo que no hay fila de política. No hace falta terminal ni configuración técnica.',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -1000,6 +1008,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Puedo usar las imágenes con fines comerciales?',
             a: 'La ficha no dice nada sobre derechos de las imágenes ni licencias de los modelos, así que se desconocen las condiciones; lee los términos de la app antes de un uso comercial.',
           },
+          {
+            q: '¿Qué cambió en Genva 1.2.0?',
+            a: 'La versión 1.2.0 se publicó en la [App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918) el 22 de noviembre de 2026. Sus notas mencionan mejoras de rendimiento y correcciones de errores, generación más rápida en el dispositivo con el Apple Neural Engine y mayor calidad y estabilidad de las imágenes. La ficha sigue sin valoraciones y la descarga sigue siendo gratuita. Esta reseña describe la versión 1.0.0; las afirmaciones de velocidad y calidad de las notas de la 1.2.0 no se probaron aquí.',
+          },
         ],
       },
       verdict: {
@@ -1033,8 +1045,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-fr.webp',
     title: 'Test de Genva : générateur d\'images IA gratuit sur l\'iPhone',
@@ -1145,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Plateforme : iPhone et iPad uniquement, iOS 17.0 ou version ultérieure ; aucune version Android, Mac ou web trouvée.',
-          'Version : 1.0.0, publiée le 14 octobre 2026 et non mise à jour depuis ; la fiche n\'affiche encore aucun avis.',
+          'Version : 1.0.0, publiée le 14 octobre 2026, suivie de la version 1.2.0 le 22 novembre 2026 ; la fiche n\'affiche encore aucun avis.',
           'Développeur : AppAxis Inc., dont le site est une page d\'agence logicielle générale sans mention de Genva.',
           'Langue : l\'interface n\'existe qu\'en anglais.',
         ],
@@ -1184,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où le trouver': '[appaxis.ca](https://appaxis.ca) (site du développeur)',
           },
         ],
-        note: 'Version testée : 1.0.0, publiée sur l\'App Store le 14 octobre 2026 (dernière mise à jour le même jour). Les modèles sont des téléchargements distincts dont la taille n\'est pas indiquée. Aucune page de politique de confidentialité n\'a été trouvée sur la fiche ni sur le site du développeur ; il n\'y a donc pas de ligne correspondante. Aucun terminal ni configuration technique n\'est nécessaire.',
+        note: 'Version testée : 1.0.0, publiée sur l\'App Store le 14 octobre 2026 (alors la seule version). Les modèles sont des téléchargements distincts dont la taille n\'est pas indiquée. Aucune page de politique de confidentialité n\'a été trouvée sur la fiche ni sur le site du développeur ; il n\'y a donc pas de ligne correspondante. Aucun terminal ni configuration technique n\'est nécessaire.',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -1317,6 +1329,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Puis-je utiliser les images à titre commercial ?',
             a: 'La fiche ne dit rien des droits sur les images ni des licences des modèles ; les conditions sont donc inconnues. Lisez les conditions de l\'application avant tout usage commercial.',
           },
+          {
+            q: 'Qu\'est-ce qui a changé dans Genva 1.2.0 ?',
+            a: 'La version 1.2.0 est sortie sur l\'[App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918) le 22 novembre 2026. Ses notes de version mentionnent des améliorations de performances et des corrections de bugs, une génération plus rapide sur l\'appareil grâce à l\'Apple Neural Engine, ainsi qu\'une qualité d\'image et une stabilité accrues. La fiche n\'affiche toujours aucune note et l\'app reste gratuite à télécharger. Cette fiche décrit la version 1.0.0 ; les affirmations de vitesse et de qualité des notes de la 1.2.0 n\'ont pas été testées ici.',
+          },
         ],
       },
       verdict: {
@@ -1350,8 +1366,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-ja.webp',
     title: 'Genvaレビュー：iPhoneで使える無料のオンデバイスAI画像生成アプリ',
@@ -1462,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '対応環境：iPhoneとiPadのみ（iOS 17.0以降）。Android、Mac、ウェブ版は見つかりませんでした。',
-          'バージョン：1.0.0、2026年10月14日公開で以降の更新はなし。掲載情報にはまだ評価がありません。',
+          'バージョン：1.0.0、2026年10月14日公開、その後2026年11月22日にバージョン1.2.0が公開。掲載情報にはまだ評価がありません。',
           '開発元：AppAxis Inc.。サイトは一般的なソフトウェア会社のページで、Genvaの記載はありません。',
           '言語：インターフェースは英語のみです。',
         ],
@@ -1501,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[appaxis.ca](https://appaxis.ca)（開発元サイト）',
           },
         ],
-        note: '確認したバージョン：1.0.0、2026年10月14日にApp Storeで公開（最終更新も同日）。モデルは別途ダウンロードで、サイズは明記されていません。掲載情報にも開発元サイトにもプライバシーポリシーのページは見つからなかったため、該当する行は設けていません。ターミナルや技術的な設定は不要です。',
+        note: '確認したバージョン：1.0.0、2026年10月14日にApp Storeで公開（当時の唯一のバージョン）。モデルは別途ダウンロードで、サイズは明記されていません。掲載情報にも開発元サイトにもプライバシーポリシーのページは見つからなかったため、該当する行は設けていません。ターミナルや技術的な設定は不要です。',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -1634,6 +1650,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '生成した画像は商用利用できますか？',
             a: '掲載情報には画像の権利やモデルのライセンスの記載がなく、条件は不明です。商用利用の前にアプリの利用規約を確認してください。',
           },
+          {
+            q: 'Genva 1.2.0では何が変わりましたか？',
+            a: 'バージョン1.2.0は2026年11月22日に[App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918)で公開されました。リリースノートには、パフォーマンスの改善とバグ修正、Apple Neural Engineによる端末上での高速な生成、画像生成の品質と安定性の向上が記載されています。掲載情報には引き続き評価がなく、ダウンロードは無料のままです。本レビューはバージョン1.0.0について書かれており、1.2.0のリリースノートにある速度や品質に関する記述はここでは検証していません。',
+          },
         ],
       },
       verdict: {
@@ -1667,8 +1687,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-pt.webp',
     title: 'Análise do Genva: gerador de imagens com IA grátis para iPhone',
@@ -1779,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Plataforma: somente iPhone e iPad com iOS 17.0 ou superior; não foi encontrada versão para Android, Mac ou web.',
-          'Versão: 1.0.0, lançada em 14 de outubro de 2026 e sem atualizações desde então; a página ainda não mostra avaliações.',
+          'Versão: 1.0.0, lançada em 14 de outubro de 2026, com a versão 1.2.0 em 22 de novembro de 2026; a página ainda não mostra avaliações.',
           'Desenvolvedor: AppAxis Inc., cujo site é uma página genérica de agência de software sem nada sobre o Genva.',
           'Idioma: a interface está disponível apenas em inglês.',
         ],
@@ -1818,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[appaxis.ca](https://appaxis.ca) (site do desenvolvedor)',
           },
         ],
-        note: 'Versão analisada: 1.0.0, lançada na App Store em 14 de outubro de 2026 (última atualização no mesmo dia). Os modelos são downloads separados, com tamanho não informado. Nenhuma página de política de privacidade foi encontrada na página do app nem no site do desenvolvedor, por isso não há linha de política. Não é preciso terminal nem configuração técnica.',
+        note: 'Versão analisada: 1.0.0, lançada na App Store em 14 de outubro de 2026 (então a única versão). Os modelos são downloads separados, com tamanho não informado. Nenhuma página de política de privacidade foi encontrada na página do app nem no site do desenvolvedor, por isso não há linha de política. Não é preciso terminal nem configuração técnica.',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -1951,6 +1971,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Posso usar as imagens comercialmente?',
             a: 'A página não diz nada sobre direitos das imagens nem licenças dos modelos, então os termos são desconhecidos; leia os termos do app antes de qualquer uso comercial.',
           },
+          {
+            q: 'O que mudou no Genva 1.2.0?',
+            a: 'A versão 1.2.0 foi lançada na [App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918) em 22 de novembro de 2026. As notas listam melhorias de desempenho e correções de bugs, geração mais rápida no dispositivo com o Apple Neural Engine e maior qualidade e estabilidade das imagens. A página continua sem avaliações e o download continua gratuito. Esta análise descreve a versão 1.0.0; as afirmações de velocidade e qualidade das notas da 1.2.0 não foram testadas aqui.',
+          },
         ],
       },
       verdict: {
@@ -1984,8 +2008,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-ar.webp',
     title: 'مراجعة Genva: مولّد صور بالذكاء الاصطناعي مجاني يعمل على جهاز iPhone',
@@ -2096,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'المنصة: iPhone وiPad فقط بنظام iOS 17.0 أو أحدث؛ لم يُعثر على إصدار لـ Android أو Mac أو الويب.',
-          'الإصدار: 1.0.0، صدر في 14 أكتوبر 2026 ولم يُحدَّث منذ ذلك الحين؛ ولا تعرض الصفحة تقييمات بعد.',
+          'الإصدار: 1.0.0، صدر في 14 أكتوبر 2026، ثم صدر الإصدار 1.2.0 في 22 نوفمبر 2026؛ ولا تعرض الصفحة تقييمات بعد.',
           'المطوّر: AppAxis Inc.، وموقعه صفحة عامة لشركة برمجيات لا تذكر Genva.',
           'اللغة: الواجهة بالإنجليزية فقط.',
         ],
@@ -2135,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': '[appaxis.ca](https://appaxis.ca) (موقع المطوّر)',
           },
         ],
-        note: 'الإصدار الذي روجع: 1.0.0، صدر في App Store بتاريخ 14 أكتوبر 2026 (وآخر تحديث في اليوم نفسه). النماذج تنزيلات منفصلة لم يُذكر حجمها. لم يُعثر على صفحة سياسة خصوصية في صفحة التطبيق ولا في موقع المطوّر، لذا لا يوجد صف للسياسة. لا حاجة إلى طرفية أو إعداد تقني.',
+        note: 'الإصدار الذي روجع: 1.0.0، صدر في App Store بتاريخ 14 أكتوبر 2026 (وكان وقتها الإصدار الوحيد). النماذج تنزيلات منفصلة لم يُذكر حجمها. لم يُعثر على صفحة سياسة خصوصية في صفحة التطبيق ولا في موقع المطوّر، لذا لا يوجد صف للسياسة. لا حاجة إلى طرفية أو إعداد تقني.',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -2268,6 +2292,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يمكنني استخدام الصور تجارياً؟',
             a: 'لا تذكر الصفحة شيئاً عن حقوق الصور أو تراخيص النماذج، لذا فالشروط مجهولة؛ اقرأ شروط التطبيق قبل أي استخدام تجاري.',
           },
+          {
+            q: 'ما الذي تغيّر في Genva 1.2.0؟',
+            a: 'صدر الإصدار 1.2.0 على [App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918) في 22 نوفمبر 2026. تذكر ملاحظات الإصدار تحسينات في الأداء وإصلاحات للأخطاء، وتوليدًا أسرع على الجهاز باستخدام Apple Neural Engine، وجودة وثباتًا أفضل في توليد الصور. لا تزال الصفحة بلا تقييمات ولا يزال التنزيل مجانيًا. تصف هذه المراجعة الإصدار 1.0.0؛ ولم تُختبر هنا ادعاءات السرعة والجودة في ملاحظات 1.2.0.',
+          },
         ],
       },
       verdict: {
@@ -2301,8 +2329,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-zh.webp',
     title: 'Genva 评测：适用于 iPhone 的免费设备端 AI 图像生成应用',
@@ -2413,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '平台：仅限 iPhone 和 iPad，需 iOS 17.0 或更高版本；未发现 Android、Mac 或网页版。',
-          '版本：1.0.0，2026 年 10 月 14 日发布，此后未更新；页面暂无评分。',
+          '版本：1.0.0，2026 年 10 月 14 日发布，随后 2026 年 11 月 22 日发布 1.2.0 版；页面暂无评分。',
           '开发者：AppAxis Inc.，其网站是一个通用的软件公司页面，没有提到 Genva。',
           '语言：界面仅提供英文。',
         ],
@@ -2452,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[appaxis.ca](https://appaxis.ca)（开发者网站）',
           },
         ],
-        note: '评测版本：1.0.0，2026 年 10 月 14 日在 App Store 发布（最近一次更新也在同一天）。模型需单独下载，大小未说明。在 App Store 页面和开发者网站上都没有找到隐私政策页面，因此没有相应一行。无需终端或技术设置。',
+        note: '评测版本：1.0.0，2026 年 10 月 14 日在 App Store 发布（当时唯一的版本）。模型需单独下载，大小未说明。在 App Store 页面和开发者网站上都没有找到隐私政策页面，因此没有相应一行。无需终端或技术设置。',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -2585,6 +2613,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '生成的图像可以商用吗？',
             a: '页面没有提到图像权利或模型许可证，因此条款不明；商用前请先阅读应用的使用条款。',
           },
+          {
+            q: 'Genva 1.2.0有哪些变化？',
+            a: '1.2.0版本于2026年11月22日在[App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918)发布。其发布说明列出性能改进和错误修复、借助Apple Neural Engine在设备上更快生成，以及更好的图像生成质量和稳定性。页面仍无评分，下载仍然免费。本评测针对1.0.0版本；1.2.0发布说明中关于速度和质量的说法未在此测试。',
+          },
         ],
       },
       verdict: {
@@ -2618,8 +2650,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Image & Video Generation',
     heroImage: '/images/genva-review-hero-ko.webp',
     title: 'Genva 리뷰: iPhone에서 쓰는 무료 온디바이스 AI 이미지 생성 앱',
@@ -2730,7 +2762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '플랫폼: iPhone과 iPad 전용(iOS 17.0 이상). Android, Mac, 웹 버전은 찾지 못했습니다.',
-          '버전: 1.0.0, 2026년 10월 14일 출시 후 업데이트 없음. 페이지에는 아직 평점이 없습니다.',
+          '버전: 1.0.0, 2026년 10월 14일 출시, 이후 2026년 11월 22일 1.2.0 버전 출시. 페이지에는 아직 평점이 없습니다.',
           '개발사: AppAxis Inc. 웹사이트는 일반적인 소프트웨어 회사 페이지로 Genva 언급이 없습니다.',
           '언어: 인터페이스는 영어만 지원합니다.',
         ],
@@ -2769,7 +2801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[appaxis.ca](https://appaxis.ca) (개발사 사이트)',
           },
         ],
-        note: '확인한 버전: 1.0.0, 2026년 10월 14일 App Store 출시(마지막 업데이트도 같은 날). 모델은 별도 다운로드이며 크기는 밝혀져 있지 않습니다. App Store 페이지와 개발사 사이트 어디에서도 개인정보 처리방침 페이지를 찾지 못해 해당 행은 두지 않았습니다. 터미널이나 기술적 설정은 필요 없습니다.',
+        note: '확인한 버전: 1.0.0, 2026년 10월 14일 App Store 출시(당시 유일한 버전). 모델은 별도 다운로드이며 크기는 밝혀져 있지 않습니다. App Store 페이지와 개발사 사이트 어디에서도 개인정보 처리방침 페이지를 찾지 못해 해당 행은 두지 않았습니다. 터미널이나 기술적 설정은 필요 없습니다.',
       },
       pricing: {
         id: 'plans-and-pricing',
@@ -2901,6 +2933,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '생성한 이미지를 상업적으로 써도 되나요?',
             a: '페이지에는 이미지 권리나 모델 라이선스에 대한 언급이 없어 조건을 알 수 없습니다. 상업적 사용 전에 앱의 이용 약관을 읽어 보세요.',
+          },
+          {
+            q: 'Genva 1.2.0에서 무엇이 바뀌었나요?',
+            a: '1.2.0 버전은 2026년 11월 22일 [App Store](https://apps.apple.com/us/app/genva-ai-imagery-on-device/id6795853918)에 출시되었습니다. 릴리스 노트에는 성능 개선과 버그 수정, Apple Neural Engine을 이용한 더 빠른 기기 내 생성, 향상된 이미지 생성 품질과 안정성이 나와 있습니다. 페이지에는 여전히 평점이 없고 다운로드는 계속 무료입니다. 이 리뷰는 1.0.0 버전을 기준으로 하며, 1.2.0 릴리스 노트의 속도와 품질에 관한 주장은 여기서 테스트하지 않았습니다.',
           },
         ],
       },

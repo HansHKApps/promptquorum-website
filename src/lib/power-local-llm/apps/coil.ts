@@ -58,7 +58,7 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for Mac users with 16 GB or more of unified memory who want an on-device agent that shows which model answered and asks before touching files in one chosen folder; limited by Mac-only availability, a $14.99 price with no trial mentioned, closed source, a young listing with no public ratings and privacy and routing claims that rest on the developer\'s own pages.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-20', // App Store version history: 1.16.0 shown as "3d ago" on 2026-10-24 (the listing shows "3d ago"; its datetime attribute is 2026-10-20)
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-07', // App Store iTunes lookup: 1.18.0 currentVersionReleaseDate 2026-12-07T20:06Z, read 2026-12-11
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6788070684',
 }

@@ -14,8 +14,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-en.webp',
     title: 'Llamatik Review: Free Open-Source Offline AI Chatbot for Android, iPhone and Desktop',
@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik (version 1.9.0 on Google Play and the App Store as of 19 October 2026) is an open-source offline chatbot that its own listing calls an experimental showcase of the developer\'s Kotlin SDK, not a full-featured assistant.** Models are downloaded once and then run on the phone. Firebase analytics and crash reports do leave the device, so read the privacy section before relying on the website\'s "no tracking" wording.',
+      '**Llamatik (version 2.0.0 on Google Play since 12 November 2026 and 1.9.0 on the App Store, as checked on 11 December 2026) is an open-source offline chatbot that its own listing calls an experimental showcase of the developer\'s Kotlin SDK, not a full-featured assistant.** Models are downloaded once and then run on the phone. Firebase analytics and crash reports do leave the device, so read the privacy section before relying on the website\'s "no tracking" wording.',
     quickAnswerTop: {
       en: {
         question: 'Is Llamatik really free and offline?',
@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Model selector, smart suggestions and quick prompts in the chat screen.',
           'Source code on [GitHub](https://github.com/ferranpons/Llamatik).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -92,8 +92,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Developer: Ferran Pons, an independent developer with no company named on the website; the code lives at [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik) under the MIT license.',
-          'Maintenance: the repository published release v2.0.0 on 14 October 2026, so no stale-project warning applies; the store builds, however, are version 1.9.0 from 14 May 2026.',
-          'Reach: Google Play shows 1K+ downloads and a 3.9 rating from 48 ratings, and the App Store shows 3.0 from two ratings, so the public track record is thin.',
+          'Maintenance: the repository published release v2.6.0 on 1 December 2026, so no stale-project warning applies; the Google Play build is version 2.0.0 from 12 November 2026, while the App Store build is still version 1.9.0 from 14 May 2026.',
+          'Reach: Google Play shows 5K+ downloads (checked 11 December 2026) and, as of 19 October 2026, a 3.9 rating from 48 ratings, while the App Store shows 3.0 from two ratings, so the public track record is thin.',
           'Platforms: Android, iPhone (iOS 16.6 or later), macOS, Windows, Debian/Ubuntu Linux and a browser version at [llamatik.com/prompt](https://www.llamatik.com/prompt).',
           'Models: small, quantized open-weight models that the app downloads itself; the listing gives no download sizes or RAM requirements.',
         ],
@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': '[GitHub](https://github.com/ferranpons/Llamatik) (MIT)',
           },
         ],
-        note: 'Version reviewed: 1.9.0, shown on both Google Play and the App Store. The desktop installers attached to the repository\'s releases are also named 1.9.0, even under tags such as v2.0.0, so the tags appear to track the SDK rather than the app version. The download page text still shows a 1.8.0 package name in its install example.',
+        note: 'Version reviewed: 2.0.0 on Google Play (updated 12 November 2026) and 1.9.0 on the App Store (updated 14 May 2026). The desktop installers attached to the latest repository release, tagged v2.6.0, are named 2.0.0, so the tags appear to track the SDK rather than the app version.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Image generation and speech.** A developer reply to a Google Play review mentions a known problem with image-model downloads, which suggests image generation exists in some builds, but no store description lists it.',
           '**Model sizes and hardware needs.** The listings give no download sizes, RAM figures or minimum Android version; the README lists API level 26 for the library, which is not necessarily the app\'s requirement.',
           '**Importing your own models.** The store descriptions mention only the built-in downloader.',
-          '**Whether newer SDK releases reached the stores.** The store builds are 1.9.0 from 14 May 2026, and the sources do not say when they will move.',
+          '**Whether the iPhone build will catch up.** The App Store build is 1.9.0 from 14 May 2026, while Google Play has had 2.0.0 since 12 November 2026; the sources do not say when the iPhone version will move.',
         ],
       },
       vsAlternatives: {
@@ -297,6 +297,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Where do I report a problem?',
             a: 'In the repository\'s public [issue tracker](https://github.com/ferranpons/Llamatik/issues) on GitHub, or through the support contact on the Google Play listing.',
           },
+          {
+            q: 'What is new in Llamatik 2.0, and does it change the privacy picture?',
+            a: 'The Google Play listing for version 2.0.0 (12 November 2026) lists an agent mode in which the AI uses tools to complete tasks, a connection to a Llamatik server on your network, video generation, adding your own model by pasting its URL, new catalog models and Markdown rendering in chat. The listing\'s Data safety section still declares no data shared with third parties, and the privacy policy was last updated on 20 November 2025, before these features. PromptQuorum has not tested what the server connection or agent mode send, so check them yourself before using either with confidential data.',
+          },
         ],
       },
       verdict: {
@@ -309,8 +313,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Llamatik on Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — description, version, rating, download count and Data safety section, checked 19 October 2026.',
-          '[Llamatik on the App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — price, version and requirements, checked 19 October 2026.',
+          '[Llamatik on Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — description, version, rating, download count and Data safety section, checked 11 December 2026.',
+          '[Llamatik on the App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — price, version and requirements, checked 11 December 2026.',
           '[Llamatik website](https://www.llamatik.com/) and [download page](https://www.llamatik.com/download/) — platforms and installers, checked 19 October 2026.',
           '[Llamatik privacy policy](https://multiplatformkickstarter.com/llamatik-privacy.html) — data handling and third-party services, last updated 20 November 2025.',
           '[Llamatik on GitHub](https://github.com/ferranpons/Llamatik) — README, MIT license, releases and issue tracker, checked 19 October 2026.',
@@ -338,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/llamatik-review',
       inLanguage: 'en',
       datePublished: '2026-10-19',
-      dateModified: '2026-10-23',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -366,8 +370,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-de.webp',
     title: 'Llamatik-Rezension: Kostenloser Open-Source-Offline-KI-Chatbot für Android, iPhone und Desktop',
@@ -396,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik (Version 1.9.0 bei Google Play und im App Store, Stand 19. Oktober 2026) ist ein quelloffener Offline-Chatbot, den der eigene Eintrag als experimentellen Showcase des Kotlin-SDK des Entwicklers bezeichnet, nicht als vollwertigen Assistenten.** Modelle werden einmal heruntergeladen und laufen danach auf dem Telefon. Firebase-Analysen und Absturzberichte verlassen das Gerät allerdings; lesen Sie daher den Abschnitt zum Datenschutz, bevor Sie sich auf die Formulierung „kein Tracking“ auf der Website verlassen.',
+      '**Llamatik (Version 2.0.0 bei Google Play seit dem 12. November 2026 und 1.9.0 im App Store, Stand 11. Dezember 2026) ist ein quelloffener Offline-Chatbot, den der eigene Eintrag als experimentellen Showcase des Kotlin-SDK des Entwicklers bezeichnet, nicht als vollwertigen Assistenten.** Modelle werden einmal heruntergeladen und laufen danach auf dem Telefon. Firebase-Analysen und Absturzberichte verlassen das Gerät allerdings; lesen Sie daher den Abschnitt zum Datenschutz, bevor Sie sich auf die Formulierung „kein Tracking“ auf der Website verlassen.',
     quickAnswerTop: {
       de: {
         question: 'Ist Llamatik wirklich kostenlos und offline?',
@@ -408,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modellauswahl, intelligente Vorschläge und Schnellprompts im Chatbildschirm.',
           'Quellcode auf [GitHub](https://github.com/ferranpons/Llamatik).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -444,8 +448,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Entwickler: Ferran Pons, ein unabhängiger Entwickler, ohne dass die Website ein Unternehmen nennt; der Code liegt unter [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik) unter der MIT-Lizenz.',
-          'Pflege: Das Repository hat am 14. Oktober 2026 das Release v2.0.0 veröffentlicht, sodass keine Warnung vor einem veralteten Projekt gilt; die Store-Builds sind dagegen Version 1.9.0 vom 14. Mai 2026.',
-          'Reichweite: Google Play zeigt 1K+ Downloads und eine Bewertung von 3,9 aus 48 Bewertungen, der App Store 3,0 aus zwei Bewertungen; die öffentliche Erfolgsbilanz ist also dünn.',
+          'Pflege: Das Repository hat am 1. Dezember 2026 das Release v2.6.0 veröffentlicht, sodass keine Warnung vor einem veralteten Projekt gilt; der Google-Play-Build ist Version 2.0.0 vom 12. November 2026, der App-Store-Build dagegen weiterhin Version 1.9.0 vom 14. Mai 2026.',
+          'Reichweite: Google Play zeigt 5K+ Downloads (geprüft am 11. Dezember 2026) und, Stand 19. Oktober 2026, eine Bewertung von 3,9 aus 48 Bewertungen, der App Store 3,0 aus zwei Bewertungen; die öffentliche Erfolgsbilanz ist also dünn.',
           'Plattformen: Android, iPhone (iOS 16.6 oder neuer), macOS, Windows, Debian/Ubuntu-Linux und eine Browser-Version unter [llamatik.com/prompt](https://www.llamatik.com/prompt).',
           'Modelle: kleine, quantisierte Open-Weight-Modelle, die die App selbst herunterlädt; der Eintrag nennt weder Download-Größen noch RAM-Anforderungen.',
         ],
@@ -509,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bezugsquelle': '[GitHub](https://github.com/ferranpons/Llamatik) (MIT)',
           },
         ],
-        note: 'Geprüfte Version: 1.9.0, angezeigt bei Google Play und im App Store. Auch die Desktop-Installer an den Releases des Repositorys heißen 1.9.0, selbst unter Tags wie v2.0.0; die Tags scheinen also dem SDK zu folgen, nicht der App-Version. Der Text der Download-Seite zeigt in seinem Installationsbeispiel noch einen Paketnamen mit 1.8.0.',
+        note: 'Geprüfte Version: 2.0.0 bei Google Play (aktualisiert am 12. November 2026) und 1.9.0 im App Store (aktualisiert am 14. Mai 2026). Die Desktop-Installer am neuesten Release des Repositorys mit dem Tag v2.6.0 heißen 2.0.0; die Tags scheinen also dem SDK zu folgen, nicht der App-Version.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -593,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bildgenerierung und Sprache.** Eine Antwort des Entwicklers auf eine Bewertung bei Google Play erwähnt ein bekanntes Problem mit Downloads von Bildmodellen, was darauf hindeutet, dass es Bildgenerierung in einigen Builds gibt, doch keine Store-Beschreibung führt sie auf.',
           '**Modellgrößen und Hardware-Anforderungen.** Die Einträge nennen keine Download-Größen, RAM-Angaben oder Mindestversion von Android; die README nennt API-Level 26 für die Bibliothek, was nicht zwingend die Anforderung der App ist.',
           '**Import eigener Modelle.** Die Store-Beschreibungen erwähnen nur den integrierten Downloader.',
-          '**Ob neuere SDK-Releases die Stores erreicht haben.** Die Store-Builds sind 1.9.0 vom 14. Mai 2026, und die Quellen sagen nicht, wann sie nachziehen.',
+          '**Ob die iPhone-Version nachzieht.** Der App-Store-Build ist 1.9.0 vom 14. Mai 2026, während Google Play seit dem 12. November 2026 Version 2.0.0 hat; die Quellen sagen nicht, wann die iPhone-Version folgt.',
         ],
       },
       vsAlternatives: {
@@ -649,6 +653,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wo melde ich ein Problem?',
             a: 'Im öffentlichen [Issue-Tracker](https://github.com/ferranpons/Llamatik/issues) des Repositorys auf GitHub oder über den Support-Kontakt im Eintrag bei Google Play.',
           },
+          {
+            q: 'Was ist neu in Llamatik 2.0, und ändert das etwas am Datenschutz?',
+            a: 'Der Google-Play-Eintrag zu Version 2.0.0 (12. November 2026) nennt einen Agentenmodus, in dem die KI Werkzeuge nutzt, um Aufgaben zu erledigen, eine Verbindung zu einem Llamatik-Server in Ihrem Netzwerk, Videoerzeugung, das Hinzufügen eines eigenen Modells über dessen URL, neue Modelle im Katalog und Markdown-Darstellung im Chat. Der Abschnitt „Datensicherheit“ des Eintrags nennt weiterhin keine Weitergabe von Daten an Dritte, und die Datenschutzerklärung wurde zuletzt am 20. November 2025 aktualisiert, also vor diesen Funktionen. PromptQuorum hat nicht getestet, was die Serververbindung oder der Agentenmodus senden; prüfen Sie beides selbst, bevor Sie es mit vertraulichen Daten nutzen.',
+          },
         ],
       },
       verdict: {
@@ -661,8 +669,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Llamatik bei Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — Beschreibung, Version, Bewertung, Download-Zahl und Abschnitt „Datensicherheit“, geprüft am 19. Oktober 2026.',
-          '[Llamatik im App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — Preis, Version und Anforderungen, geprüft am 19. Oktober 2026.',
+          '[Llamatik bei Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — Beschreibung, Version, Bewertung, Download-Zahl und Abschnitt „Datensicherheit“, geprüft am 11. Dezember 2026.',
+          '[Llamatik im App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — Preis, Version und Anforderungen, geprüft am 11. Dezember 2026.',
           '[Llamatik-Website](https://www.llamatik.com/) und [Download-Seite](https://www.llamatik.com/download/) — Plattformen und Installer, geprüft am 19. Oktober 2026.',
           '[Llamatik-Datenschutzerklärung](https://multiplatformkickstarter.com/llamatik-privacy.html) — Datenverarbeitung und Drittanbieterdienste, zuletzt aktualisiert am 20. November 2025.',
           '[Llamatik auf GitHub](https://github.com/ferranpons/Llamatik) — README, MIT-Lizenz, Releases und Issue-Tracker, geprüft am 19. Oktober 2026.',
@@ -686,8 +694,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-es.webp',
     title: 'Análisis de Llamatik: chat de IA offline, gratuito y de código abierto para Android, iPhone y escritorio',
@@ -716,7 +724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik (versión 1.9.0 en Google Play y en la App Store a fecha del 19 de octubre de 2026) es un chat offline de código abierto que su propia ficha describe como una muestra experimental del SDK de Kotlin de su desarrollador, no como un asistente completo.** Los modelos se descargan una sola vez y después se ejecutan en el teléfono. La analítica y los informes de fallos de Firebase sí salen del dispositivo, así que lee la sección de privacidad antes de fiarte de la frase «sin rastreo» del sitio web.',
+      '**Llamatik (versión 2.0.0 en Google Play desde el 12 de noviembre de 2026 y 1.9.0 en la App Store, a fecha del 11 de diciembre de 2026) es un chat offline de código abierto que su propia ficha describe como una muestra experimental del SDK de Kotlin de su desarrollador, no como un asistente completo.** Los modelos se descargan una sola vez y después se ejecutan en el teléfono. La analítica y los informes de fallos de Firebase sí salen del dispositivo, así que lee la sección de privacidad antes de fiarte de la frase «sin rastreo» del sitio web.',
     quickAnswerTop: {
       es: {
         question: '¿Llamatik es realmente gratuita y offline?',
@@ -728,7 +736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Selector de modelos, sugerencias inteligentes y prompts rápidos en la pantalla del chat.',
           'Código fuente en [GitHub](https://github.com/ferranpons/Llamatik).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -764,8 +772,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Desarrollador: Ferran Pons, un desarrollador independiente sin ninguna empresa nombrada en el sitio web; el código está en [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik) con licencia MIT.',
-          'Mantenimiento: el repositorio publicó la versión v2.0.0 el 14 de octubre de 2026, así que no se aplica ningún aviso de proyecto abandonado; en cambio, las versiones de las tiendas son la 1.9.0 del 14 de mayo de 2026.',
-          'Alcance: Google Play muestra 1K+ descargas y una valoración de 3.9 sobre 48 valoraciones, y la App Store muestra 3.0 con dos valoraciones, por lo que el historial público es escaso.',
+          'Mantenimiento: el repositorio publicó la versión v2.6.0 el 1 de diciembre de 2026, así que no se aplica ningún aviso de proyecto abandonado; la versión de Google Play es la 2.0.0 del 12 de noviembre de 2026, mientras que la de la App Store sigue siendo la 1.9.0 del 14 de mayo de 2026.',
+          'Alcance: Google Play muestra 5K+ descargas (comprobado el 11 de diciembre de 2026) y, a fecha del 19 de octubre de 2026, una valoración de 3.9 sobre 48 valoraciones, y la App Store muestra 3.0 con dos valoraciones, por lo que el historial público es escaso.',
           'Plataformas: Android, iPhone (iOS 16.6 o posterior), macOS, Windows, Linux Debian/Ubuntu y una versión para navegador en [llamatik.com/prompt](https://www.llamatik.com/prompt).',
           'Modelos: modelos de pesos abiertos, pequeños y cuantizados, que la propia app descarga; la ficha no indica tamaños de descarga ni requisitos de RAM.',
         ],
@@ -829,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerla': '[GitHub](https://github.com/ferranpons/Llamatik) (MIT)',
           },
         ],
-        note: 'Versión analizada: 1.9.0, que figura tanto en Google Play como en la App Store. Los instaladores de escritorio adjuntos a las versiones del repositorio también se llaman 1.9.0, incluso bajo etiquetas como v2.0.0, así que las etiquetas parecen seguir la versión del SDK y no la de la app. El texto de la página de descarga aún muestra un nombre de paquete 1.8.0 en su ejemplo de instalación.',
+        note: 'Versión analizada: 2.0.0 en Google Play (actualizada el 12 de noviembre de 2026) y 1.9.0 en la App Store (actualizada el 14 de mayo de 2026). Los instaladores de escritorio adjuntos a la última versión del repositorio, con la etiqueta v2.6.0, se llaman 2.0.0, así que las etiquetas parecen seguir la versión del SDK y no la de la app.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -913,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Generación de imágenes y voz.** La respuesta de un desarrollador a una reseña de Google Play menciona un problema conocido con la descarga de modelos de imágenes, lo que sugiere que la generación de imágenes existe en algunas compilaciones, pero ninguna descripción de las tiendas la menciona.',
           '**Tamaños de modelos y requisitos de hardware.** Las fichas no indican tamaños de descarga, cifras de RAM ni versión mínima de Android; el README indica el nivel de API 26 para la biblioteca, que no es necesariamente el requisito de la app.',
           '**Importar tus propios modelos.** Las descripciones de las tiendas mencionan solo el descargador integrado.',
-          '**Si las versiones más recientes del SDK han llegado a las tiendas.** Las versiones de las tiendas son la 1.9.0 del 14 de mayo de 2026, y las fuentes no dicen cuándo se actualizarán.',
+          '**Si la versión para iPhone se pondrá al día.** La versión de la App Store es la 1.9.0 del 14 de mayo de 2026, mientras que Google Play tiene la 2.0.0 desde el 12 de noviembre de 2026; las fuentes no dicen cuándo se actualizará la de iPhone.',
         ],
       },
       vsAlternatives: {
@@ -969,6 +977,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Dónde informo de un problema?',
             a: 'En el [gestor de incidencias](https://github.com/ferranpons/Llamatik/issues) público del repositorio en GitHub, o por el contacto de soporte que aparece en la ficha de Google Play.',
           },
+          {
+            q: '¿Qué hay de nuevo en Llamatik 2.0 y cambia algo en la privacidad?',
+            a: 'La ficha de Google Play de la versión 2.0.0 (12 de noviembre de 2026) menciona un modo agente en el que la IA usa herramientas para completar tareas, una conexión con un servidor Llamatik de tu red, generación de vídeo, añadir tu propio modelo pegando su URL, modelos nuevos en el catálogo y renderizado de Markdown en el chat. La sección de seguridad de los datos de la ficha sigue declarando que no se comparten datos con terceros, y la política de privacidad se actualizó por última vez el 20 de noviembre de 2025, antes de estas funciones. PromptQuorum no ha probado qué envían la conexión con el servidor ni el modo agente, así que compruébalo tú mismo antes de usar cualquiera de los dos con datos confidenciales.',
+          },
         ],
       },
       verdict: {
@@ -981,8 +993,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Llamatik en Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — descripción, versión, valoración, número de descargas y sección Seguridad de los datos, consultados el 19 de octubre de 2026.',
-          '[Llamatik en la App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — precio, versión y requisitos, consultados el 19 de octubre de 2026.',
+          '[Llamatik en Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — descripción, versión, valoración, número de descargas y sección Seguridad de los datos, consultados el 11 de diciembre de 2026.',
+          '[Llamatik en la App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — precio, versión y requisitos, consultados el 11 de diciembre de 2026.',
           '[Sitio web de Llamatik](https://www.llamatik.com/) y [página de descarga](https://www.llamatik.com/download/) — plataformas e instaladores, consultados el 19 de octubre de 2026.',
           '[Política de privacidad de Llamatik](https://multiplatformkickstarter.com/llamatik-privacy.html) — tratamiento de datos y servicios de terceros, actualizada por última vez el 20 de noviembre de 2025.',
           '[Llamatik en GitHub](https://github.com/ferranpons/Llamatik) — README, licencia MIT, versiones y gestor de incidencias, consultados el 19 de octubre de 2026.',
@@ -1006,8 +1018,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-fr.webp',
     title: 'Avis Llamatik : chatbot IA gratuit, open source et hors ligne pour Android, iPhone et ordinateur',
@@ -1036,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik (version 1.9.0 sur Google Play et l\'App Store au 19 octobre 2026) est un chatbot hors ligne open source que sa propre fiche présente comme une vitrine expérimentale du SDK Kotlin de son développeur, et non comme un assistant complet.** Les modèles sont téléchargés une seule fois, puis exécutés sur le téléphone. L\'analytique et les rapports de plantage de Firebase quittent bien l\'appareil : lisez la section sur la confidentialité avant de vous fier à la mention « aucun suivi » du site.',
+      '**Llamatik (version 2.0.0 sur Google Play depuis le 12 novembre 2026 et 1.9.0 sur l\'App Store, au 11 décembre 2026) est un chatbot hors ligne open source que sa propre fiche présente comme une vitrine expérimentale du SDK Kotlin de son développeur, et non comme un assistant complet.** Les modèles sont téléchargés une seule fois, puis exécutés sur le téléphone. L\'analytique et les rapports de plantage de Firebase quittent bien l\'appareil : lisez la section sur la confidentialité avant de vous fier à la mention « aucun suivi » du site.',
     quickAnswerTop: {
       fr: {
         question: 'Llamatik est-elle vraiment gratuite et hors ligne ?',
@@ -1048,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sélecteur de modèle, suggestions intelligentes et invites rapides dans l\'écran de chat.',
           'Code source sur [GitHub](https://github.com/ferranpons/Llamatik).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1084,8 +1096,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Développeur : Ferran Pons, développeur indépendant, sans société mentionnée sur le site ; le code est sur [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik) sous licence MIT.',
-          'Maintenance : le dépôt a publié la version v2.0.0 le 14 octobre 2026, aucun avertissement de projet inactif ne s\'applique donc ; les versions des boutiques sont toutefois en 1.9.0, datant du 14 mai 2026.',
-          'Audience : Google Play affiche plus de 1K téléchargements et une note de 3.9 sur 48 évaluations, et l\'App Store affiche 3.0 sur deux évaluations ; l\'historique public est donc mince.',
+          'Maintenance : le dépôt a publié la version v2.6.0 le 1er décembre 2026, aucun avertissement de projet inactif ne s\'applique donc ; la version Google Play est la 2.0.0 du 12 novembre 2026, tandis que celle de l\'App Store reste la 1.9.0 du 14 mai 2026.',
+          'Audience : Google Play affiche plus de 5K téléchargements (vérifié le 11 décembre 2026) et, au 19 octobre 2026, une note de 3.9 sur 48 évaluations, et l\'App Store affiche 3.0 sur deux évaluations ; l\'historique public est donc mince.',
           'Plateformes : Android, iPhone (iOS 16.6 ou version ultérieure), macOS, Windows, Linux Debian/Ubuntu et une version navigateur sur [llamatik.com/prompt](https://www.llamatik.com/prompt).',
           'Modèles : de petits modèles à poids ouverts et quantifiés, que l\'application télécharge elle-même ; la fiche n\'indique ni taille de téléchargement ni besoins en RAM.',
         ],
@@ -1149,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': '[GitHub](https://github.com/ferranpons/Llamatik) (MIT)',
           },
         ],
-        note: 'Version examinée : 1.9.0, affichée à la fois sur Google Play et sur l\'App Store. Les installateurs pour ordinateur joints aux versions du dépôt portent eux aussi le numéro 1.9.0, même sous des étiquettes comme v2.0.0 ; les étiquettes semblent donc suivre le SDK plutôt que la version de l\'application. Le texte de la page de téléchargement montre encore un nom de paquet 1.8.0 dans son exemple d\'installation.',
+        note: 'Version examinée : 2.0.0 sur Google Play (mise à jour le 12 novembre 2026) et 1.9.0 sur l\'App Store (mise à jour le 14 mai 2026). Les installateurs pour ordinateur joints à la dernière version du dépôt, étiquetée v2.6.0, portent le numéro 2.0.0 ; les étiquettes semblent donc suivre le SDK plutôt que la version de l\'application.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1233,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Génération d\'images et voix.** Une réponse du développeur à un avis Google Play mentionne un problème connu de téléchargement des modèles d\'image, ce qui laisse penser que la génération d\'images existe dans certaines builds, mais aucune description de boutique ne la cite.',
           '**Taille des modèles et besoins matériels.** Les fiches n\'indiquent ni taille de téléchargement, ni RAM, ni version minimale d\'Android ; le README indique le niveau d\'API 26 pour la bibliothèque, ce qui n\'est pas forcément le prérequis de l\'application.',
           '**Import de vos propres modèles.** Les descriptions des boutiques ne mentionnent que le téléchargeur intégré.',
-          '**Arrivée ou non des versions récentes du SDK dans les boutiques.** Les versions des boutiques sont en 1.9.0, datant du 14 mai 2026, et les sources n\'indiquent pas quand elles évolueront.',
+          '**Le rattrapage de la version iPhone.** La version de l\'App Store est la 1.9.0 du 14 mai 2026, alors que Google Play propose la 2.0.0 depuis le 12 novembre 2026 ; les sources n\'indiquent pas quand la version iPhone évoluera.',
         ],
       },
       vsAlternatives: {
@@ -1289,6 +1301,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Où signaler un problème ?',
             a: 'Dans le [suivi des tickets](https://github.com/ferranpons/Llamatik/issues) public du dépôt sur GitHub, ou via le contact d\'assistance indiqué sur la fiche Google Play.',
           },
+          {
+            q: 'Quelles sont les nouveautés de Llamatik 2.0, et cela change-t-il la confidentialité ?',
+            a: 'La fiche Google Play de la version 2.0.0 (12 novembre 2026) mentionne un mode agent dans lequel l\'IA utilise des outils pour accomplir des tâches, une connexion à un serveur Llamatik de votre réseau, la génération de vidéos, l\'ajout de votre propre modèle en collant son URL, de nouveaux modèles au catalogue et l\'affichage Markdown dans le chat. La section « Sécurité des données » de la fiche déclare toujours qu\'aucune donnée n\'est partagée avec des tiers, et la politique de confidentialité a été mise à jour pour la dernière fois le 20 novembre 2025, avant ces fonctions. PromptQuorum n\'a pas testé ce qu\'envoient la connexion au serveur ou le mode agent : vérifiez-le vous-même avant d\'utiliser l\'un ou l\'autre avec des données confidentielles.',
+          },
         ],
       },
       verdict: {
@@ -1301,8 +1317,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Llamatik sur Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — description, version, note, nombre de téléchargements et section Sécurité des données, consultés le 19 octobre 2026.',
-          '[Llamatik sur l\'App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — prix, version et prérequis, consultés le 19 octobre 2026.',
+          '[Llamatik sur Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — description, version, note, nombre de téléchargements et section Sécurité des données, consultés le 11 décembre 2026.',
+          '[Llamatik sur l\'App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — prix, version et prérequis, consultés le 11 décembre 2026.',
           '[Site web de Llamatik](https://www.llamatik.com/) et [page de téléchargement](https://www.llamatik.com/download/) — plateformes et installateurs, consultés le 19 octobre 2026.',
           '[Politique de confidentialité de Llamatik](https://multiplatformkickstarter.com/llamatik-privacy.html) — traitement des données et services tiers, mise à jour le 20 novembre 2025.',
           '[Llamatik sur GitHub](https://github.com/ferranpons/Llamatik) — README, licence MIT, versions et suivi des tickets, consultés le 19 octobre 2026.',
@@ -1326,8 +1342,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-ja.webp',
     title: 'Llamatikレビュー:Android・iPhone・デスクトップ向けの無料オープンソースのオフラインAIチャット',
@@ -1356,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik(2026年10月19日時点のGoogle PlayとApp Storeのバージョンは1.9.0)は、掲載情報自身が開発者のKotlin SDKの実験的なショーケースであり、多機能なアシスタントではないと説明している、オープンソースのオフラインチャットアプリです。** モデルは一度ダウンロードすれば、その後は端末上で動作します。Firebaseの分析データとクラッシュレポートは端末の外に送られるため、ウェブサイトの「トラッキングなし」という表記を当てにする前に、プライバシーの項を読んでください。',
+      '**Llamatik(2026年12月11日時点のバージョンは、Google Playが2.0.0(2026年11月12日から)、App Storeが1.9.0)は、掲載情報自身が開発者のKotlin SDKの実験的なショーケースであり、多機能なアシスタントではないと説明している、オープンソースのオフラインチャットアプリです。** モデルは一度ダウンロードすれば、その後は端末上で動作します。Firebaseの分析データとクラッシュレポートは端末の外に送られるため、ウェブサイトの「トラッキングなし」という表記を当てにする前に、プライバシーの項を読んでください。',
     quickAnswerTop: {
       ja: {
         question: 'Llamatikは本当に無料で、オフラインで動きますか?',
@@ -1368,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'チャット画面にモデルセレクター、スマートサジェスト、クイックプロンプトがある。',
           'ソースコードは[GitHub](https://github.com/ferranpons/Llamatik)で公開されている。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1404,8 +1420,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '開発元:個人開発者のFerran Pons。ウェブサイトに企業名はなく、コードは[github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik)でMITライセンスの下で公開されている。',
-          'メンテナンス:リポジトリでは2026年10月14日にリリースv2.0.0が公開されているため、更新停止の警告は当てはまらない。ただし、ストア版のビルドは2026年5月14日のバージョン1.9.0である。',
-          '利用実績:Google Playのダウンロード数は1K+で、評価は48件の評価で3.9。App Storeは2件の評価で3.0のため、公開されている実績は少ない。',
+          'メンテナンス:リポジトリでは2026年12月1日にリリースv2.6.0が公開されているため、更新停止の警告は当てはまらない。Google Play版は2026年11月12日のバージョン2.0.0だが、App Store版は引き続き2026年5月14日のバージョン1.9.0である。',
+          '利用実績:Google Playのダウンロード数は5K+(2026年12月11日確認)で、評価は2026年10月19日時点で48件の評価で3.9。App Storeは2件の評価で3.0のため、公開されている実績は少ない。',
           'プラットフォーム:Android、iPhone(iOS 16.6以降)、macOS、Windows、Debian/Ubuntu Linux、そして[llamatik.com/prompt](https://www.llamatik.com/prompt)のブラウザ版。',
           'モデル:アプリ自身がダウンロードする、量子化された小型のオープンウェイトモデル。掲載情報にはダウンロードサイズもRAM要件も示されていない。',
         ],
@@ -1469,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[GitHub](https://github.com/ferranpons/Llamatik)(MIT)',
           },
         ],
-        note: '確認したバージョン:Google PlayとApp Storeの両方に表示されている1.9.0です。リポジトリのリリースに添付されているデスクトップ用インストーラーも、v2.0.0などのタグの下であっても1.9.0という名前になっているため、タグはアプリのバージョンではなくSDKに沿っているようです。ダウンロードページのインストール例には、今も1.8.0のパッケージ名が記載されています。',
+        note: '確認したバージョン:Google Playは2.0.0(2026年11月12日更新)、App Storeは1.9.0(2026年5月14日更新)です。リポジトリの最新リリース(タグv2.6.0)に添付されているデスクトップ用インストーラーは2.0.0という名前のため、タグはアプリのバージョンではなくSDKに沿っているようです。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1553,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**画像生成と音声。** Google Playのレビューへの開発者の返信に、画像モデルのダウンロードに関する既知の問題が出てきます。一部のビルドには画像生成があることがうかがえますが、ストアの説明文には記載がありません。',
           '**モデルのサイズと必要なハードウェア。** 掲載情報にはダウンロードサイズ、RAMの数値、Androidの最低バージョンが示されていません。READMEにはライブラリ向けにAPIレベル26とありますが、アプリの要件と同じとは限りません。',
           '**独自モデルのインポート。** ストアの説明文が触れているのは、内蔵のダウンローダーだけです。',
-          '**SDKの新しいリリースがストア版に反映されたか。** ストア版のビルドは2026年5月14日の1.9.0で、いつ更新されるかは情報源に書かれていません。',
+          '**iPhone版が追いつくか。** App Store版は2026年5月14日の1.9.0で、Google Playでは2026年11月12日から2.0.0が提供されています。iPhone版がいつ更新されるかは情報源に書かれていません。',
         ],
       },
       vsAlternatives: {
@@ -1609,6 +1625,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '問題はどこに報告すればよいですか?',
             a: 'GitHubにあるリポジトリの公開[イシュートラッカー](https://github.com/ferranpons/Llamatik/issues)か、Google Playの掲載情報にあるサポート窓口に報告してください。',
           },
+          {
+            q: 'Llamatik 2.0の新機能は何ですか。プライバシーは変わりますか？',
+            a: 'バージョン2.0.0(2026年11月12日)のGoogle Play掲載情報には、AIがツールを使ってタスクを実行するエージェントモード、ネットワーク上のLlamatikサーバーへの接続、動画生成、URLを貼り付けて自分のモデルを追加する機能、カタログの新モデル、チャットでのMarkdown表示が挙げられています。掲載情報のデータセーフティの項は引き続き第三者へのデータ共有なしと申告しており、プライバシーポリシーの最終更新は2025年11月20日で、これらの機能より前です。PromptQuorumはサーバー接続やエージェントモードが何を送信するかを検証していません。機密データで使う前に、ご自身で確認してください。',
+          },
         ],
       },
       verdict: {
@@ -1621,8 +1641,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[Google PlayのLlamatik](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — 説明文、バージョン、評価、ダウンロード数、Data safetyセクション。2026年10月19日に確認。',
-          '[App StoreのLlamatik](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — 価格、バージョン、要件。2026年10月19日に確認。',
+          '[Google PlayのLlamatik](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — 説明文、バージョン、評価、ダウンロード数、Data safetyセクション。2026年12月11日に確認。',
+          '[App StoreのLlamatik](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — 価格、バージョン、要件。2026年12月11日に確認。',
           '[Llamatikのウェブサイト](https://www.llamatik.com/)と[ダウンロードページ](https://www.llamatik.com/download/) — プラットフォームとインストーラー。2026年10月19日に確認。',
           '[Llamatikのプライバシーポリシー](https://multiplatformkickstarter.com/llamatik-privacy.html) — データの扱いと第三者サービス。最終更新は2025年11月20日。',
           '[GitHubのLlamatik](https://github.com/ferranpons/Llamatik) — README、MITライセンス、リリース、イシュートラッカー。2026年10月19日に確認。',
@@ -1646,8 +1666,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-pt.webp',
     title: 'Llamatik: Análise do Chatbot de IA Offline, Gratuito e de Código Aberto para Android, iPhone e Desktop',
@@ -1676,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**O Llamatik (versão 1.9.0 no Google Play e na App Store em 19 de outubro de 2026) é um chatbot offline de código aberto que a própria ficha chama de demonstração experimental do SDK em Kotlin do desenvolvedor, não de um assistente completo.** Os modelos são baixados uma vez e depois rodam no celular. Os dados de análise e os relatórios de falhas do Firebase saem sim do dispositivo, então leia a seção de privacidade antes de confiar na frase "sem rastreamento" do site.',
+      '**O Llamatik (versão 2.0.0 no Google Play desde 12 de novembro de 2026 e 1.9.0 na App Store, em 11 de dezembro de 2026) é um chatbot offline de código aberto que a própria ficha chama de demonstração experimental do SDK em Kotlin do desenvolvedor, não de um assistente completo.** Os modelos são baixados uma vez e depois rodam no celular. Os dados de análise e os relatórios de falhas do Firebase saem sim do dispositivo, então leia a seção de privacidade antes de confiar na frase "sem rastreamento" do site.',
     quickAnswerTop: {
       pt: {
         question: 'O Llamatik é mesmo gratuito e offline?',
@@ -1688,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Seletor de modelos, sugestões inteligentes e prompts rápidos na tela de chat.',
           'Código-fonte no [GitHub](https://github.com/ferranpons/Llamatik).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1724,8 +1744,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Desenvolvedor: Ferran Pons, desenvolvedor independente, sem empresa citada no site; o código fica em [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik), sob a licença MIT.',
-          'Manutenção: o repositório publicou a versão v2.0.0 em 14 de outubro de 2026, então não se aplica aviso de projeto abandonado; os builds das lojas, porém, são a versão 1.9.0 de 14 de maio de 2026.',
-          'Alcance: o Google Play mostra mais de 1 mil downloads e nota 3.9 com base em 48 avaliações, e a App Store mostra 3.0 com duas avaliações, então o histórico público é pequeno.',
+          'Manutenção: o repositório publicou a versão v2.6.0 em 1º de dezembro de 2026, então não se aplica aviso de projeto abandonado; o build do Google Play é a versão 2.0.0 de 12 de novembro de 2026, enquanto o da App Store continua sendo a versão 1.9.0 de 14 de maio de 2026.',
+          'Alcance: o Google Play mostra mais de 5 mil downloads (verificado em 11 de dezembro de 2026) e, em 19 de outubro de 2026, nota 3.9 com base em 48 avaliações, e a App Store mostra 3.0 com duas avaliações, então o histórico público é pequeno.',
           'Plataformas: Android, iPhone (iOS 16.6 ou posterior), macOS, Windows, Linux Debian/Ubuntu e uma versão para navegador em [llamatik.com/prompt](https://www.llamatik.com/prompt).',
           'Modelos: modelos de peso aberto, pequenos e quantizados, que o próprio app baixa; a ficha não informa tamanhos de download nem requisitos de RAM.',
         ],
@@ -1789,7 +1809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[GitHub](https://github.com/ferranpons/Llamatik) (MIT)',
           },
         ],
-        note: 'Versão analisada: 1.9.0, exibida tanto no Google Play quanto na App Store. Os instaladores para computador anexados às versões do repositório também se chamam 1.9.0, mesmo em tags como v2.0.0, então as tags parecem acompanhar o SDK e não a versão do app. O texto da página de download ainda mostra o nome de um pacote 1.8.0 no exemplo de instalação.',
+        note: 'Versão analisada: 2.0.0 no Google Play (atualizada em 12 de novembro de 2026) e 1.9.0 na App Store (atualizada em 14 de maio de 2026). Os instaladores para computador anexados à versão mais recente do repositório, com a tag v2.6.0, chamam-se 2.0.0, então as tags parecem acompanhar o SDK e não a versão do app.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1873,7 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Geração de imagens e voz.** Uma resposta do desenvolvedor a uma avaliação do Google Play menciona um problema conhecido nos downloads de modelos de imagem, o que sugere que a geração de imagens existe em alguns builds, mas nenhuma descrição das lojas a lista.',
           '**Tamanhos de modelo e requisitos de hardware.** As fichas não informam tamanhos de download, quantidade de RAM nem versão mínima do Android; o README indica o nível de API 26 para a biblioteca, que não é necessariamente o requisito do app.',
           '**Importação de modelos próprios.** As descrições das lojas mencionam apenas o downloader integrado.',
-          '**Se as versões mais novas do SDK chegaram às lojas.** Os builds das lojas são a versão 1.9.0 de 14 de maio de 2026, e as fontes não dizem quando serão atualizados.',
+          '**Se a versão para iPhone vai alcançar a do Android.** O build da App Store é a versão 1.9.0 de 14 de maio de 2026, enquanto o Google Play tem a 2.0.0 desde 12 de novembro de 2026; as fontes não dizem quando a versão para iPhone será atualizada.',
         ],
       },
       vsAlternatives: {
@@ -1929,6 +1949,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Onde relato um problema?',
             a: 'No [rastreador de issues](https://github.com/ferranpons/Llamatik/issues) público do repositório no GitHub, ou pelo contato de suporte na ficha do Google Play.',
           },
+          {
+            q: 'O que há de novo no Llamatik 2.0 e isso muda a privacidade?',
+            a: 'A ficha do Google Play da versão 2.0.0 (12 de novembro de 2026) cita um modo agente em que a IA usa ferramentas para concluir tarefas, uma conexão com um servidor Llamatik na sua rede, geração de vídeo, a adição do seu próprio modelo colando a URL dele, novos modelos no catálogo e renderização de Markdown no chat. A seção de segurança dos dados da ficha continua declarando que nenhum dado é compartilhado com terceiros, e a política de privacidade foi atualizada pela última vez em 20 de novembro de 2025, antes desses recursos. A PromptQuorum não testou o que a conexão com o servidor ou o modo agente enviam; confira você mesmo antes de usar qualquer um dos dois com dados confidenciais.',
+          },
         ],
       },
       verdict: {
@@ -1941,8 +1965,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Llamatik no Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — descrição, versão, nota, número de downloads e seção Segurança dos dados, consultados em 19 de outubro de 2026.',
-          '[Llamatik na App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — preço, versão e requisitos, consultados em 19 de outubro de 2026.',
+          '[Llamatik no Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — descrição, versão, nota, número de downloads e seção Segurança dos dados, consultados em 11 de dezembro de 2026.',
+          '[Llamatik na App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — preço, versão e requisitos, consultados em 11 de dezembro de 2026.',
           '[Site do Llamatik](https://www.llamatik.com/) e [página de download](https://www.llamatik.com/download/) — plataformas e instaladores, consultados em 19 de outubro de 2026.',
           '[Política de privacidade do Llamatik](https://multiplatformkickstarter.com/llamatik-privacy.html) — tratamento de dados e serviços de terceiros, atualizada em 20 de novembro de 2025.',
           '[Llamatik no GitHub](https://github.com/ferranpons/Llamatik) — README, licença MIT, versões e rastreador de issues, consultados em 19 de outubro de 2026.',
@@ -1966,8 +1990,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-ar.webp',
     title: 'مراجعة Llamatik: تطبيق دردشة ذكاء اصطناعي مجاني ومفتوح المصدر دون اتصال لأندرويد و iPhone وسطح المكتب',
@@ -1996,7 +2020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik (الإصدار 1.9.0 على Google Play و App Store اعتباراً من 19 أكتوبر 2026) تطبيق دردشة مفتوح المصدر يعمل دون اتصال، وتصفه صفحته نفسها بأنه عرض تجريبي لحزمة المطوّر بلغة Kotlin وليس مساعداً كامل الميزات.** تُنزَّل النماذج مرة واحدة ثم تعمل على الهاتف. لكن تحليلات Firebase وتقارير الأعطال تغادر الجهاز فعلاً، لذا اقرأ قسم الخصوصية قبل الاعتماد على عبارة «بلا تتبّع» الواردة في الموقع.',
+      '**Llamatik (الإصدار 2.0.0 على Google Play منذ 12 نوفمبر 2026 والإصدار 1.9.0 على App Store، اعتباراً من 11 ديسمبر 2026) تطبيق دردشة مفتوح المصدر يعمل دون اتصال، وتصفه صفحته نفسها بأنه عرض تجريبي لحزمة المطوّر بلغة Kotlin وليس مساعداً كامل الميزات.** تُنزَّل النماذج مرة واحدة ثم تعمل على الهاتف. لكن تحليلات Firebase وتقارير الأعطال تغادر الجهاز فعلاً، لذا اقرأ قسم الخصوصية قبل الاعتماد على عبارة «بلا تتبّع» الواردة في الموقع.',
     quickAnswerTop: {
       ar: {
         question: 'هل Llamatik مجاني فعلاً ويعمل دون اتصال؟',
@@ -2008,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'محدّد للنماذج واقتراحات ذكية وطلبات سريعة في شاشة الدردشة.',
           'الكود المصدري على [GitHub](https://github.com/ferranpons/Llamatik).',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2044,8 +2068,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'المطوّر: فيران بونس، مطوّر مستقل دون شركة مذكورة على الموقع؛ ويقع الكود في [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik) بترخيص MIT.',
-          'الصيانة: نشر المستودع الإصدار v2.0.0 في 14 أكتوبر 2026، لذا لا ينطبق تحذير المشروع المتوقف؛ أما إصدارات المتجرين فهي 1.9.0 الصادر في 14 مايو 2026.',
-          'الانتشار: تُظهر Google Play أكثر من 1K تنزيل وتقييم 3.9 من 48 تقييماً، وتُظهر App Store تقييم 3.0 من تقييمين، لذا فالسجل العام قليل.',
+          'الصيانة: نشر المستودع الإصدار v2.6.0 في 1 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف؛ أما إصدار Google Play فهو 2.0.0 الصادر في 12 نوفمبر 2026، بينما لا يزال إصدار App Store هو 1.9.0 الصادر في 14 مايو 2026.',
+          'الانتشار: تُظهر Google Play أكثر من 5K تنزيل (جرى التحقق في 11 ديسمبر 2026) وتقييماً 3.9 من 48 تقييماً حتى 19 أكتوبر 2026، وتُظهر App Store تقييم 3.0 من تقييمين، لذا فالسجل العام قليل.',
           'المنصات: أندرويد، و iPhone (iOS 16.6 أو أحدث)، و macOS، و Windows، و Linux (Debian/Ubuntu)، ونسخة متصفح على [llamatik.com/prompt](https://www.llamatik.com/prompt).',
           'النماذج: نماذج صغيرة مكمّمة مفتوحة الأوزان ينزّلها التطبيق بنفسه؛ ولا تذكر الصفحة أحجام التنزيل ولا متطلبات الذاكرة.',
         ],
@@ -2109,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': '[GitHub](https://github.com/ferranpons/Llamatik) (MIT)',
           },
         ],
-        note: 'الإصدار الذي جرت مراجعته: 1.9.0، المعروض على Google Play و App Store معاً. وملفات التثبيت لسطح المكتب المرفقة بإصدارات المستودع تحمل الرقم 1.9.0 أيضاً، حتى تحت وسوم مثل v2.0.0، ويبدو أن الوسوم تتبع إصدار الحزمة (SDK) لا إصدار التطبيق. ولا يزال نص صفحة التنزيل يعرض في مثال التثبيت اسم حزمة بالإصدار 1.8.0.',
+        note: 'الإصدار الذي جرت مراجعته: 2.0.0 على Google Play (حُدِّث في 12 نوفمبر 2026) و1.9.0 على App Store (حُدِّث في 14 مايو 2026). وملفات التثبيت لسطح المكتب المرفقة بأحدث إصدار في المستودع، بالوسم v2.6.0، تحمل الرقم 2.0.0، ويبدو أن الوسوم تتبع إصدار الحزمة (SDK) لا إصدار التطبيق.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2193,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**توليد الصور والكلام.** يذكر رد من المطوّر على مراجعة في Google Play مشكلة معروفة في تنزيل نماذج الصور، ما يوحي بوجود توليد الصور في بعض الإصدارات، لكن لا يدرجه أي وصف في المتجر.',
           '**أحجام النماذج ومتطلبات العتاد.** لا تذكر الصفحتان أحجام التنزيل ولا حجم الذاكرة ولا الحد الأدنى لإصدار أندرويد؛ ويذكر README مستوى API 26 للمكتبة، وليس بالضرورة أنه متطلب التطبيق.',
           '**استيراد نماذجك الخاصة.** لا يذكر وصفا المتجر سوى المنزّل المدمج.',
-          '**هل وصلت إصدارات SDK الأحدث إلى المتجرين.** إصدارات المتجرين هي 1.9.0 الصادر في 14 مايو 2026، ولا تذكر المصادر متى ستنتقل.',
+          '**هل سيلحق إصدار iPhone بالركب.** إصدار App Store هو 1.9.0 الصادر في 14 مايو 2026، بينما يوفّر Google Play الإصدار 2.0.0 منذ 12 نوفمبر 2026؛ ولا تذكر المصادر متى سيُحدَّث إصدار iPhone.',
         ],
       },
       vsAlternatives: {
@@ -2249,6 +2273,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'أين أبلّغ عن مشكلة؟',
             a: 'في [نظام تتبع المشكلات](https://github.com/ferranpons/Llamatik/issues) العام للمستودع على GitHub، أو عبر جهة الدعم المذكورة في صفحة Google Play.',
           },
+          {
+            q: 'ما الجديد في Llamatik 2.0، وهل يغيّر ذلك صورة الخصوصية؟',
+            a: 'تذكر صفحة Google Play للإصدار 2.0.0 (12 نوفمبر 2026) وضع الوكيل الذي تستخدم فيه الذكاء الاصطناعي أدوات لإنجاز المهام، والاتصال بخادم Llamatik على شبكتك، وتوليد الفيديو، وإضافة نموذجك الخاص بلصق رابطه، ونماذج جديدة في الفهرس، وعرض Markdown في الدردشة. ولا يزال قسم أمان البيانات في الصفحة يصرّح بعدم مشاركة أي بيانات مع جهات خارجية، وقد حُدّثت سياسة الخصوصية آخر مرة في 20 نوفمبر 2025، أي قبل هذه الميزات. لم تختبر PromptQuorum ما يرسله الاتصال بالخادم أو وضع الوكيل، فتحقق بنفسك قبل استخدام أيٍّ منهما مع بيانات سرية.',
+          },
         ],
       },
       verdict: {
@@ -2261,8 +2289,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Llamatik على Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — الوصف والإصدار والتقييم وعدد التنزيلات وقسم أمان البيانات، جرى التحقق منها في 19 أكتوبر 2026.',
-          '[Llamatik على App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — السعر والإصدار والمتطلبات، جرى التحقق منها في 19 أكتوبر 2026.',
+          '[Llamatik على Google Play](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — الوصف والإصدار والتقييم وعدد التنزيلات وقسم أمان البيانات، جرى التحقق منها في 11 ديسمبر 2026.',
+          '[Llamatik على App Store](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — السعر والإصدار والمتطلبات، جرى التحقق منها في 11 ديسمبر 2026.',
           '[موقع Llamatik](https://www.llamatik.com/) و[صفحة التنزيل](https://www.llamatik.com/download/) — المنصات وملفات التثبيت، جرى التحقق منها في 19 أكتوبر 2026.',
           '[سياسة خصوصية Llamatik](https://multiplatformkickstarter.com/llamatik-privacy.html) — التعامل مع البيانات والخدمات الخارجية، وآخر تحديث لها في 20 نوفمبر 2025.',
           '[Llamatik على GitHub](https://github.com/ferranpons/Llamatik) — README وترخيص MIT والإصدارات ونظام تتبع المشكلات، جرى التحقق منها في 19 أكتوبر 2026.',
@@ -2286,8 +2314,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-zh.webp',
     title: 'Llamatik 评测:适用于 Android、iPhone 和桌面的免费开源离线 AI 聊天应用',
@@ -2316,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik(截至 2026 年 10 月 19 日,Google Play 和 App Store 上的版本为 1.9.0)是一款开源离线聊天应用,其自身页面称它是开发者 Kotlin SDK 的实验性示范,而不是功能完整的助手。** 模型只需下载一次,之后即可在手机上运行。Firebase 数据分析和崩溃报告确实会离开设备,因此在依赖网站“无追踪”的说法之前,请先阅读隐私部分。',
+      '**Llamatik(截至 2026 年 12 月 11 日,Google Play 上的版本为 2.0.0(自 2026 年 11 月 12 日起),App Store 上为 1.9.0)是一款开源离线聊天应用,其自身页面称它是开发者 Kotlin SDK 的实验性示范,而不是功能完整的助手。** 模型只需下载一次,之后即可在手机上运行。Firebase 数据分析和崩溃报告确实会离开设备,因此在依赖网站“无追踪”的说法之前,请先阅读隐私部分。',
     quickAnswerTop: {
       zh: {
         question: 'Llamatik 真的免费并且能离线运行吗?',
@@ -2328,7 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '聊天界面提供模型选择器、智能建议和快捷提示词。',
           '源代码见 [GitHub](https://github.com/ferranpons/Llamatik)。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2364,8 +2392,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '开发者:Ferran Pons,独立开发者,网站上没有列出任何公司;代码位于 [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik),采用 MIT 许可证。',
-          '维护情况:代码仓库于 2026 年 10 月 14 日发布了 v2.0.0,因此不适用项目停滞警告;不过应用商店中的构建版本是 2026 年 5 月 14 日的 1.9.0。',
-          '影响范围:Google Play 显示下载量 1K+,3.9 分(48 个评分);App Store 显示 3.0 分(两个评分),因此公开口碑记录很少。',
+          '维护情况:代码仓库于 2026 年 12 月 1 日发布了 v2.6.0,因此不适用项目停滞警告;Google Play 上的构建版本是 2026 年 11 月 12 日的 2.0.0,而 App Store 上仍是 2026 年 5 月 14 日的 1.9.0。',
+          '影响范围:Google Play 显示下载量 5K+(2026 年 12 月 11 日核对),以及截至 2026 年 10 月 19 日的 3.9 分(48 个评分);App Store 显示 3.0 分(两个评分),因此公开口碑记录很少。',
           '平台:Android、iPhone(iOS 16.6 或更高版本)、macOS、Windows、Debian/Ubuntu Linux,以及 [llamatik.com/prompt](https://www.llamatik.com/prompt) 上的浏览器版本。',
           '模型:由应用自行下载的小型量化开放权重模型;页面未给出下载大小或内存要求。',
         ],
@@ -2429,7 +2457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[GitHub](https://github.com/ferranpons/Llamatik)(MIT)',
           },
         ],
-        note: '所评测版本:1.9.0,Google Play 和 App Store 均显示该版本。代码仓库各发布版本所附的桌面安装包同样命名为 1.9.0,即使标签为 v2.0.0 等也是如此,因此这些标签似乎对应的是 SDK 版本,而不是应用版本。下载页面文字中的安装示例仍显示 1.8.0 的包名。',
+        note: '所评测版本:Google Play 为 2.0.0(2026 年 11 月 12 日更新),App Store 为 1.9.0(2026 年 5 月 14 日更新)。代码仓库最新发布版本(标签 v2.6.0)所附的桌面安装包命名为 2.0.0,因此这些标签似乎对应的是 SDK 版本,而不是应用版本。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2513,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**图像生成与语音。** 开发者对一条 Google Play 评论的回复提到了图像模型下载的已知问题,这表明某些构建中存在图像生成功能,但没有任何应用商店描述列出该功能。',
           '**模型大小与硬件要求。** 页面未给出下载大小、内存数据或最低 Android 版本;README 为该库列出了 API 级别 26,但这不一定是应用的要求。',
           '**导入自己的模型。** 应用商店的描述只提到了内置下载器。',
-          '**较新的 SDK 版本是否已进入应用商店。** 应用商店中的构建版本是 2026 年 5 月 14 日的 1.9.0,来源并未说明它们何时会更新。',
+          '**iPhone 版本是否会跟进。** App Store 上的构建版本是 2026 年 5 月 14 日的 1.9.0,而 Google Play 自 2026 年 11 月 12 日起提供 2.0.0;来源并未说明 iPhone 版本何时更新。',
         ],
       },
       vsAlternatives: {
@@ -2569,6 +2597,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '在哪里报告问题?',
             a: '可在 GitHub 上该代码仓库的公开[问题追踪器](https://github.com/ferranpons/Llamatik/issues)中提交,或通过 Google Play 页面上的支持联系方式。',
           },
+          {
+            q: 'Llamatik 2.0 有哪些新功能,会改变隐私情况吗?',
+            a: '版本 2.0.0(2026 年 11 月 12 日)的 Google Play 页面列出了让 AI 使用工具完成任务的代理模式、连接你网络上的 Llamatik 服务器、视频生成、粘贴链接添加自己的模型、目录中的新模型以及聊天中的 Markdown 渲染。页面的数据安全部分仍声明不与第三方共享数据,隐私政策最近一次更新是 2025 年 11 月 20 日,早于这些功能。PromptQuorum 没有测试服务器连接或代理模式会发送什么数据,因此在用它们处理机密数据之前,请自行核实。',
+          },
         ],
       },
       verdict: {
@@ -2581,8 +2613,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[Google Play 上的 Llamatik](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — 描述、版本、评分、下载量和数据安全部分,核实于 2026 年 10 月 19 日。',
-          '[App Store 上的 Llamatik](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — 价格、版本和系统要求,核实于 2026 年 10 月 19 日。',
+          '[Google Play 上的 Llamatik](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — 描述、版本、评分、下载量和数据安全部分,核实于 2026 年 12 月 11 日。',
+          '[App Store 上的 Llamatik](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — 价格、版本和系统要求,核实于 2026 年 12 月 11 日。',
           '[Llamatik 网站](https://www.llamatik.com/)和[下载页面](https://www.llamatik.com/download/) — 平台和安装包,核实于 2026 年 10 月 19 日。',
           '[Llamatik 隐私政策](https://multiplatformkickstarter.com/llamatik-privacy.html) — 数据处理和第三方服务,最后更新于 2025 年 11 月 20 日。',
           '[GitHub 上的 Llamatik](https://github.com/ferranpons/Llamatik) — README、MIT 许可证、发布版本和问题追踪器,核实于 2026 年 10 月 19 日。',
@@ -2606,8 +2638,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-19',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/llamatik-review-hero-ko.webp',
     title: 'Llamatik 리뷰: Android·iPhone·데스크톱용 무료 오픈소스 오프라인 AI 챗봇',
@@ -2636,7 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma', 'SmolVLM', 'Phi', 'Qwen', 'Llama'],
     current_hardware_mentioned: ['Android', 'iPhone'],
     leadAnswerBlock:
-      '**Llamatik(2026년 10월 19일 기준 Google Play와 App Store 버전 1.9.0)은 자체 게재 정보가 개발자의 Kotlin SDK를 보여 주는 실험적 쇼케이스이지 완전한 어시스턴트가 아니라고 밝히는 오픈 소스 오프라인 챗봇입니다.** 모델은 한 번 내려받은 뒤 휴대폰에서 실행됩니다. Firebase 분석과 오류 보고서는 기기 밖으로 전송되므로, 웹사이트의 "추적 없음"이라는 문구에 의존하기 전에 개인정보 항목을 읽어 보시기 바랍니다.',
+      '**Llamatik(2026년 12월 11일 기준 Google Play 버전 2.0.0(2026년 11월 12일부터), App Store 버전 1.9.0)은 자체 게재 정보가 개발자의 Kotlin SDK를 보여 주는 실험적 쇼케이스이지 완전한 어시스턴트가 아니라고 밝히는 오픈 소스 오프라인 챗봇입니다.** 모델은 한 번 내려받은 뒤 휴대폰에서 실행됩니다. Firebase 분석과 오류 보고서는 기기 밖으로 전송되므로, 웹사이트의 "추적 없음"이라는 문구에 의존하기 전에 개인정보 항목을 읽어 보시기 바랍니다.',
     quickAnswerTop: {
       ko: {
         question: 'Llamatik은 정말 무료이며 오프라인으로 실행됩니까?',
@@ -2648,7 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '채팅 화면의 모델 선택기, 스마트 제안, 빠른 프롬프트.',
           '소스 코드는 [GitHub](https://github.com/ferranpons/Llamatik)에 있습니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2684,8 +2716,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '개발자: 개인 개발자 Ferran Pons이며 웹사이트에 회사 이름은 없고, 코드는 MIT 라이선스로 [github.com/ferranpons/Llamatik](https://github.com/ferranpons/Llamatik)에 있습니다.',
-          '유지보수: 저장소가 2026년 10월 14일에 v2.0.0을 릴리스했으므로 방치된 프로젝트 경고는 해당되지 않습니다. 다만 스토어 빌드는 2026년 5월 14일의 버전 1.9.0입니다.',
-          '도달 범위: Google Play는 다운로드 1K+와 48개 평가에서 평점 3.9를, App Store는 평가 두 건에서 3.0을 표시하므로 공개된 이력이 많지 않습니다.',
+          '유지보수: 저장소가 2026년 12월 1일에 v2.6.0을 릴리스했으므로 방치된 프로젝트 경고는 해당되지 않습니다. Google Play 빌드는 2026년 11월 12일의 버전 2.0.0이고, App Store 빌드는 여전히 2026년 5월 14일의 버전 1.9.0입니다.',
+          '도달 범위: Google Play는 다운로드 5K+(2026년 12월 11일 확인)와 2026년 10월 19일 기준 48개 평가에서 평점 3.9를, App Store는 평가 두 건에서 3.0을 표시하므로 공개된 이력이 많지 않습니다.',
           '플랫폼: Android, iPhone(iOS 16.6 이상), macOS, Windows, Debian/Ubuntu Linux, 그리고 [llamatik.com/prompt](https://www.llamatik.com/prompt)의 브라우저 버전.',
           '모델: 앱이 직접 내려받는 작은 양자화 오픈 웨이트 모델이며, 게재 정보에는 다운로드 크기나 RAM 요구 사항이 나와 있지 않습니다.',
         ],
@@ -2749,7 +2781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[GitHub](https://github.com/ferranpons/Llamatik) (MIT)',
           },
         ],
-        note: '확인한 버전은 Google Play와 App Store에 모두 표시된 1.9.0입니다. 저장소 릴리스에 첨부된 데스크톱 설치 파일도 v2.0.0 같은 태그 아래에서 1.9.0으로 명명되어 있어, 태그는 앱 버전이 아니라 SDK를 따르는 것으로 보입니다. 다운로드 페이지의 설치 예시에는 여전히 1.8.0 패키지 이름이 나와 있습니다.',
+        note: '확인한 버전은 Google Play 2.0.0(2026년 11월 12일 업데이트)과 App Store 1.9.0(2026년 5월 14일 업데이트)입니다. 저장소 최신 릴리스(태그 v2.6.0)에 첨부된 데스크톱 설치 파일은 2.0.0으로 명명되어 있어, 태그는 앱 버전이 아니라 SDK를 따르는 것으로 보입니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2833,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**이미지 생성과 음성.** Google Play 리뷰에 대한 개발자의 답변에 이미지 모델 다운로드 관련 알려진 문제가 언급되어 일부 빌드에 이미지 생성이 있음을 시사하지만, 어떤 스토어 설명에도 나와 있지 않습니다.',
           '**모델 크기와 하드웨어 요구 사항.** 게재 정보에는 다운로드 크기, RAM 수치, 최소 Android 버전이 나와 있지 않습니다. README는 라이브러리에 API 레벨 26을 명시하지만 이것이 앱의 요구 사항이라고 단정할 수는 없습니다.',
           '**내 모델 가져오기.** 스토어 설명에는 내장 다운로더만 언급됩니다.',
-          '**새 SDK 릴리스가 스토어에 반영되었는지.** 스토어 빌드는 2026년 5월 14일의 1.9.0이며, 언제 바뀔지는 출처에 나와 있지 않습니다.',
+          '**iPhone 버전이 따라잡을지.** App Store 빌드는 2026년 5월 14일의 1.9.0이며, Google Play는 2026년 11월 12일부터 2.0.0을 제공합니다. iPhone 버전이 언제 바뀔지는 출처에 나와 있지 않습니다.',
         ],
       },
       vsAlternatives: {
@@ -2889,6 +2921,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '문제는 어디에 신고하나요?',
             a: 'GitHub의 저장소 공개 [이슈 트래커](https://github.com/ferranpons/Llamatik/issues)나 Google Play 게재 정보에 있는 지원 연락처로 신고하시면 됩니다.',
           },
+          {
+            q: 'Llamatik 2.0의 새로운 점은 무엇이며 개인정보 측면이 달라지나요?',
+            a: '버전 2.0.0(2026년 11월 12일)의 Google Play 게재 정보에는 AI가 도구를 사용해 작업을 수행하는 에이전트 모드, 네트워크의 Llamatik 서버에 연결하는 기능, 동영상 생성, URL을 붙여 넣어 자체 모델을 추가하는 기능, 카탈로그의 새 모델, 채팅의 Markdown 렌더링이 나와 있습니다. 게재 정보의 데이터 보안 항목은 여전히 제3자와 공유하는 데이터가 없다고 밝히고 있으며, 개인정보 처리방침의 최종 업데이트는 2025년 11월 20일로 이 기능들보다 앞섭니다. PromptQuorum은 서버 연결과 에이전트 모드가 무엇을 전송하는지 테스트하지 않았으므로, 기밀 데이터와 함께 사용하기 전에 직접 확인하십시오.',
+          },
         ],
       },
       verdict: {
@@ -2901,8 +2937,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 Llamatik](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — 설명, 버전, 평점, 다운로드 수, 데이터 보안 항목. 2026년 10월 19일 확인.',
-          '[App Store의 Llamatik](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — 가격, 버전, 요구 사항. 2026년 10월 19일 확인.',
+          '[Google Play의 Llamatik](https://play.google.com/store/apps/details?id=com.llamatik.app.android) — 설명, 버전, 평점, 다운로드 수, 데이터 보안 항목. 2026년 12월 11일 확인.',
+          '[App Store의 Llamatik](https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708) — 가격, 버전, 요구 사항. 2026년 12월 11일 확인.',
           '[Llamatik 웹사이트](https://www.llamatik.com/)와 [다운로드 페이지](https://www.llamatik.com/download/) — 플랫폼과 설치 파일. 2026년 10월 19일 확인.',
           '[Llamatik 개인정보 처리방침](https://multiplatformkickstarter.com/llamatik-privacy.html) — 데이터 처리와 제3자 서비스. 2025년 11월 20일 갱신.',
           '[GitHub의 Llamatik](https://github.com/ferranpons/Llamatik) — README, MIT 라이선스, 릴리스, 이슈 트래커. 2026년 10월 19일 확인.',

@@ -60,7 +60,7 @@ export const app: ToolRecord = {
   // mobile-chat segment: offline, modelDownloads, visionInput, voice. importModels is not stated, so it stays unset.
   compare: { builtInEngine: true, fileChat: true, voice: true, offline: true, modelDownloads: true, visionInput: true },
   verdict: 'Best for people who want a free, open-source, account-free chat app that runs on iPhone, Android and all three desktop systems and accept small models and a 0.1.x release with sync not yet available; limited by modest model capability, a young codebase and privacy claims PromptQuorum did not test.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-23', // GitHub release ensu-v0.1.22 published 2026-10-23T12:36Z; App Store currentVersionReleaseDate 2026-10-23, read 2026-10-24
-  lastUpstreamUpdateSource: 'https://github.com/ente-io/ente/releases/tag/ensu-v0.1.22',
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-07', // GitHub release ensu-v0.1.23 published 2026-12-07T07:19Z; App Store currentVersionReleaseDate 2026-12-07, read 2026-12-11
+  lastUpstreamUpdateSource: 'https://github.com/ente-io/ente/releases/tag/ensu-v0.1.23',
 }

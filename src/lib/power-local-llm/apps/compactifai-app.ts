@@ -62,7 +62,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.multiversecomputing.compactifaizoo',
   },
   verdict: 'Worth a look for iPhone and Android users who want a free, no-subscription app from a compression specialist and mainly use its cloud-hosted models; limited by closed source, store text that no longer mentions offline use, an unverified on-device model list, region limits and no independent tests.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-09-11', // Google Play "Updated on Sep 11, 2026" (v2.10.4); App Store v2.10.0 released 2026-09-08
-  lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.multiversecomputing.compactifaizoo',
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-10-29', // App Store 2.12.2 currentVersionReleaseDate 2026-10-29T14:48Z (iTunes lookup); Google Play "Updated on Oct 28, 2026" (2.12.2 in listing data), read 2026-12-11
+  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/compactifai/id6749544702',
 }

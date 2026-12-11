@@ -14,15 +14,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-en.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Developers and power users on Apple Silicon Macs who want to run text-to-speech, speech-to-text and voice models locally from Python, the command line or an OpenAI-style API',
     primaryTerm: 'MLX-Audio',
     title: 'MLX-Audio Review: Local Speech and Audio Models on Apple Silicon',
     seoTitle: 'MLX-Audio Review: Free Local TTS and STT on Apple Silicon',
-    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documented at [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)) is a free, MIT-licensed Python library and command-line toolkit that runs text-to-speech, speech-to-text, speech-to-speech and music-generation models on Apple Silicon Macs through Apple\'s [MLX](https://github.com/ml-explore/mlx) framework. This review covers what it does, how to install it, which models it lists, how its OpenAI-style server works, and which tools to compare it with.',
+    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documented at [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)) is a free, MIT-licensed Python library and command-line toolkit that runs text-to-speech, speech-to-text, speech-to-speech and music-generation models on Apple Silicon Macs through Apple\'s [MLX](https://github.com/ml-explore/mlx) framework. This review covers what it does, how to install it, which models it lists, how its OpenAI-style server works, and which tools to compare it with.',
     metaDescription: 'MLX-Audio is a free, MIT-licensed Python library for local text-to-speech, speech-to-text and voice cloning on Apple Silicon. Install, models, API server.',
     readTime: '9 min read',
     targetKeywords: [
@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local speech-to-text Apple Silicon',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audio is a free, open-source (MIT) Python library from the GitHub user Blaizzy that runs speech models locally on Apple Silicon Macs through Apple\'s MLX framework: text-to-speech, speech-to-text, speech-to-speech and music generation.** It installs with `pip install mlx-audio` and offers a command-line tool, a Python API and an OpenAI-compatible REST server. It needs an Apple Silicon Mac and a terminal; there is no graphical installer.',
+    leadAnswerBlock: '**MLX-Audio is a free, open-source (MIT) Python library from Neywa Labs that runs speech models locally on Apple Silicon Macs through Apple\'s MLX framework: text-to-speech, speech-to-text, speech-to-speech and music generation.** It installs with `pip install mlx-audio` and offers a command-line tool, a Python API and an OpenAI-compatible REST server. It needs an Apple Silicon Mac and a terminal; there is no graphical installer.',
     quickAnswerTop: {
       en: {
         question: 'What is MLX-Audio and what does it cost?',
@@ -42,9 +42,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Models are loaded by Hugging Face repository name, so the library and the models are separate downloads',
           'Apple Silicon only, because MLX targets Apple\'s Metal GPU framework',
           'Ships a CLI, a Python API, an OpenAI-compatible server and a development web UI',
-          'Latest release: v0.6.1, published October 20, 2026',
+          'Latest release: v0.6.10, published December 7, 2026',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -69,7 +69,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)) has more than ' + st.en('mlx-audio', 'bare') + ' GitHub stars and its repository was created in November 2024',
-          'The most recent repository activity was on October 23, 2026, three days after the v0.6.1 release',
+          'The most recent repository activity was on December 10, 2026, three days after the v0.6.10 release',
           'Library code is MIT; each speech model keeps its own licence, so check the model card before commercial use',
           'Output formats other than WAV need ffmpeg installed separately',
           'PromptQuorum did not run MLX-Audio for this review; everything below comes from the project\'s README and documentation',
@@ -81,11 +81,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'What Is MLX-Audio?',
-        content: '**MLX-Audio turns Apple\'s MLX framework into a speech toolbox.** One package provides commands and Python functions that fetch a speech model from Hugging Face, run it on the Mac\'s GPU through Metal, and write audio or text back. Its README describes it as "the best audio processing library built on Apple\'s MLX framework", which is the project\'s own positioning, not an independent ranking.',
+        content: '**MLX-Audio turns Apple\'s MLX framework into a speech toolbox.** One package provides commands and Python functions that fetch a speech model from Hugging Face, run it on the Mac\'s GPU through Metal, and write audio or text back. Its README describes it as a way to "Run audio models on Apple Silicon", which is the project\'s own wording, not an independent assessment.',
         items: [
           'Product type: a Python library with command-line entry points such as `mlx_audio.tts.generate` and `mlx_audio.server`, not a downloadable desktop app',
-          'Maintainer: the GitHub user Blaizzy with community contributors; no company, pricing page or commercial edition was found',
-          'Repository and documentation: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) and [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          'Maintainer: Neywa Labs, which the README calls "the local AI company behind Nativ", with community contributors; the repository now sits under the Neywa-Labs GitHub organization and no paid edition of the library was found',
+          'Repository and documentation: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) and [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           'Related project: [mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift) brings on-device text-to-speech to macOS and iOS apps',
           'Used elsewhere: the [vllm-mlx review](/power-local-llm/vllm-mlx-review) notes that vllm-mlx builds on mlx-audio for its audio features',
         ],
@@ -96,12 +96,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Can You Do With MLX-Audio?',
         content: 'The README groups its supported models into text-to-speech, speech-to-text, voice activity detection, speech-to-speech and music generation. Here is what each group does, per the project\'s own model tables.',
         items: [
-          '**Text-to-speech** — about two dozen model families, including Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS and OmniVoice',
+          '**Text-to-speech** — about 30 model entries, including Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS and OmniVoice',
           '**Voice cloning and voice design** — several models accept a reference recording (for example `--ref_audio` with CSM), and some build a voice from a text description',
           '**Speech-to-text** — Whisper, Parakeet, Qwen3-ASR and NVIDIA\'s streaming Nemotron models; VibeVoice-ASR adds speaker labels and timestamps for recordings of up to 60 minutes',
           '**Voice activity and speaker detection** — Silero VAD plus Sortformer and Nemotron diarization models',
           '**Speech-to-speech** — source separation (SAM-Audio), noise removal (DeepFilterNet, MossFormer2) and full-duplex voice chat (NemotronLabs VoiceChat)',
-          '**Music generation** — MiniMax Music 3 for songs with lyrics at 44.1 kHz stereo',
+          '**Music generation** — MiniMax Music 3 for songs with lyrics and Stable Audio 3 for sound effects or music, both at 44.1 kHz stereo',
+          '**Video-to-audio** — HunyuanVideo-Foley adds sound effects in sync with a video, at 48 kHz',
           '**Streaming and speed control** — `--stream` plays audio while it is generated, and models that support it take a speed parameter',
           '**Quantisation** — `python -m mlx_audio.convert` shrinks models to 3-, 4-, 6- or 8-bit, or MXFP4, for smaller downloads and lower memory use',
         ],
@@ -129,9 +130,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Install MLX-Audio',
-        content: '**MLX-Audio installs from the command line; there is no `.dmg` or other installer.** The easiest path is one pip command, so a terminal and Python 3.10 or newer are required.',
+        content: '**MLX-Audio installs from the command line; there is no `.dmg` or other installer.** The easiest path is one pip command, so a terminal and Python 3.11 or newer are required.',
         rows: [
-          { 'Source': 'Website (documentation)', 'Link': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { 'Source': 'Website (documentation)', 'Link': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { 'Source': 'Install (pip)', 'Link': '`pip install mlx-audio`' },
           { 'Source': 'Install (uv, command-line tools only)', 'Link': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { 'Source': 'GitHub repository (source code, MIT)', 'Link': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -145,7 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio Licence and Pricing',
-        content: '**MLX-Audio is free.** There is no account, licence key, paid tier or usage cap, and neither the README nor the documentation mentions a commercial edition.',
+        content: '**MLX-Audio is free.** There is no account, licence key, paid tier or usage cap, and the README describes no paid edition of the library; it does point to Nativ, the maintainer\'s own product, which this review did not examine.',
         items: [
           'The library is MIT-licensed, which permits commercial use, modification and redistribution with the licence notice kept',
           'Speech models are downloaded separately and carry their own licences, some more restrictive than MIT, so read each model card before shipping a product',
@@ -173,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Use Windows, Linux or an Intel Mac, where MLX-Audio does not run; try [faster-whisper](/power-local-llm/faster-whisper-review) or [Piper](/power-local-llm/piper-tts-review)',
               'Want a point-and-click transcription app rather than a library; see [MacWhisper](/power-local-llm/macwhisper-review)',
-              'Need a vendor-backed product with a support contract, which this independent project does not offer',
+              'Need a vendor-backed product with a support contract, which the README does not offer for MLX-Audio',
             ],
           },
         ],
@@ -207,8 +208,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'Blaizzy/mlx-audio on GitHub', description: 'The source repository, MIT licensed, with the README that lists models, install steps and the server.' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'MLX-Audio documentation', description: 'The project\'s documentation site: guides, model pages and API reference.' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio on PyPI', description: 'The Python package listing with the v0.6.1 release.' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'MLX-Audio documentation', description: 'The project\'s documentation site: guides, model pages and API reference.' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio on PyPI', description: 'The Python package listing with the v0.6.10 release.' },
         ],
       },
       relatedReading: {
@@ -228,15 +229,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-de.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler und Power-User auf Apple-Silicon-Macs, die Text-to-Speech-, Speech-to-Text- und Stimmmodelle lokal per Python, Kommandozeile oder OpenAI-kompatibler API ausführen möchten',
     primaryTerm: 'MLX-Audio',
     title: 'MLX-Audio im Test: lokale Sprach- und Audiomodelle auf Apple Silicon',
     seoTitle: 'MLX-Audio im Test: Lokale TTS und STT auf Apple Silicon',
-    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), dokumentiert unter [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)) ist eine kostenlose, MIT-lizenzierte Python-Bibliothek samt Kommandozeilenwerkzeug, die Modelle für Text-to-Speech, Speech-to-Text, Speech-to-Speech und Musikgenerierung über Apples [MLX](https://github.com/ml-explore/mlx)-Framework auf Macs mit Apple Silicon ausführt. Dieser Test beschreibt Funktionen, Installation, die gelisteten Modelle, den OpenAI-kompatiblen Server und passende Vergleichstools.',
+    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), dokumentiert unter [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)) ist eine kostenlose, MIT-lizenzierte Python-Bibliothek samt Kommandozeilenwerkzeug, die Modelle für Text-to-Speech, Speech-to-Text, Speech-to-Speech und Musikgenerierung über Apples [MLX](https://github.com/ml-explore/mlx)-Framework auf Macs mit Apple Silicon ausführt. Dieser Test beschreibt Funktionen, Installation, die gelisteten Modelle, den OpenAI-kompatiblen Server und passende Vergleichstools.',
     metaDescription: 'MLX-Audio: kostenlose Python-Bibliothek (MIT) für lokale Sprachausgabe, Spracherkennung und Stimmklonen auf Apple Silicon. Installation und Modelle.',
     readTime: '9 Min. Lesezeit',
     targetKeywords: [
@@ -246,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lokale Spracherkennung Apple Silicon',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audio ist eine kostenlose, quelloffene (MIT) Python-Bibliothek des GitHub-Nutzers Blaizzy, die Sprachmodelle lokal auf Apple-Silicon-Macs über Apples MLX-Framework ausführt: Text-to-Speech, Speech-to-Text, Speech-to-Speech und Musikgenerierung.** Die Installation erfolgt mit `pip install mlx-audio`; geboten werden ein Kommandozeilenwerkzeug, eine Python-API und ein OpenAI-kompatibler REST-Server. Erforderlich sind ein Apple-Silicon-Mac und ein Terminal; einen grafischen Installer gibt es nicht.',
+    leadAnswerBlock: '**MLX-Audio ist eine kostenlose, quelloffene (MIT) Python-Bibliothek von Neywa Labs, die Sprachmodelle lokal auf Apple-Silicon-Macs über Apples MLX-Framework ausführt: Text-to-Speech, Speech-to-Text, Speech-to-Speech und Musikgenerierung.** Die Installation erfolgt mit `pip install mlx-audio`; geboten werden ein Kommandozeilenwerkzeug, eine Python-API und ein OpenAI-kompatibler REST-Server. Erforderlich sind ein Apple-Silicon-Mac und ein Terminal; einen grafischen Installer gibt es nicht.',
     quickAnswerTop: {
       de: {
         question: 'Was ist MLX-Audio und was kostet es?',
@@ -256,9 +257,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modelle werden über ihren Hugging-Face-Repository-Namen geladen; Bibliothek und Modelle sind getrennte Downloads',
           'Nur Apple Silicon, da MLX auf Apples Metal-GPU-Framework zielt',
           'Bietet CLI, Python-API, OpenAI-kompatiblen Server und eine Web-Oberfläche für die Entwicklung',
-          'Neueste Version: v0.6.1, veröffentlicht am 20. Oktober 2026',
+          'Neueste Version: v0.6.10, veröffentlicht am 7. Dezember 2026',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -283,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)) hat mehr als ' + st.de('mlx-audio', 'bare') + ' GitHub-Sterne; das Repository wurde im November 2024 angelegt',
-          'Die jüngste Repository-Aktivität war am 23. Oktober 2026, drei Tage nach dem Release v0.6.1',
+          'Die jüngste Repository-Aktivität war am 10. Dezember 2026, drei Tage nach dem Release v0.6.10',
           'Der Bibliothekscode steht unter MIT; jedes Sprachmodell behält seine eigene Lizenz, prüfen Sie die Modellkarte vor kommerzieller Nutzung',
           'Andere Ausgabeformate als WAV erfordern ein separat installiertes ffmpeg',
           'PromptQuorum hat MLX-Audio für diesen Test nicht selbst ausgeführt; alle Angaben stammen aus README und Dokumentation des Projekts',
@@ -295,11 +296,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'Was ist MLX-Audio?',
-        content: '**MLX-Audio macht aus Apples MLX-Framework einen Werkzeugkasten für Sprache.** Ein Paket liefert Befehle und Python-Funktionen, die ein Sprachmodell von Hugging Face laden, es über Metal auf der GPU des Macs ausführen und Audio oder Text zurückgeben. Die README bezeichnet es als „the best audio processing library built on Apple\'s MLX framework“; das ist die Selbstdarstellung des Projekts, kein unabhängiges Ranking.',
+        content: '**MLX-Audio macht aus Apples MLX-Framework einen Werkzeugkasten für Sprache.** Ein Paket liefert Befehle und Python-Funktionen, die ein Sprachmodell von Hugging Face laden, es über Metal auf der GPU des Macs ausführen und Audio oder Text zurückgeben. Die README beschreibt es mit „Run audio models on Apple Silicon“; das ist die Wortwahl des Projekts selbst, keine unabhängige Bewertung.',
         items: [
           'Produkttyp: eine Python-Bibliothek mit Kommandozeilen-Einstiegspunkten wie `mlx_audio.tts.generate` und `mlx_audio.server`, keine herunterladbare Desktop-App',
-          'Betreuer: der GitHub-Nutzer Blaizzy mit Beiträgen aus der Community; weder Unternehmen noch Preisseite oder kommerzielle Edition wurden gefunden',
-          'Repository und Dokumentation: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) und [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          'Betreuer: Neywa Labs, von der README als „the local AI company behind Nativ“ bezeichnet, mit Beiträgen aus der Community; das Repository liegt jetzt in der GitHub-Organisation Neywa-Labs, eine kostenpflichtige Edition der Bibliothek wurde nicht gefunden',
+          'Repository und Dokumentation: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) und [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           'Verwandtes Projekt: [mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift) bringt On-Device-Sprachausgabe in macOS- und iOS-Apps',
           'Anderswo genutzt: Laut [vllm-mlx-Test](/de/power-local-llm/vllm-mlx-review) baut vllm-mlx für seine Audiofunktionen auf mlx-audio auf',
         ],
@@ -310,12 +311,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was können Sie mit MLX-Audio tun?',
         content: 'Die README gliedert die unterstützten Modelle in Text-to-Speech, Speech-to-Text, Sprachaktivitätserkennung, Speech-to-Speech und Musikgenerierung. Das leistet jede Gruppe laut den Modelltabellen des Projekts.',
         items: [
-          '**Text-to-Speech** — rund zwei Dutzend Modellfamilien, darunter Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS und OmniVoice',
+          '**Text-to-Speech** — rund 30 Modelleinträge, darunter Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS und OmniVoice',
           '**Stimmklonen und Stimmdesign** — mehrere Modelle akzeptieren eine Referenzaufnahme (etwa `--ref_audio` bei CSM), manche erzeugen eine Stimme aus einer Textbeschreibung',
           '**Speech-to-Text** — Whisper, Parakeet, Qwen3-ASR und NVIDIAs Streaming-Modelle Nemotron; VibeVoice-ASR ergänzt Sprecherlabels und Zeitstempel für Aufnahmen bis zu 60 Minuten',
           '**Sprachaktivitäts- und Sprechererkennung** — Silero VAD sowie die Diarisierungsmodelle Sortformer und Nemotron',
           '**Speech-to-Speech** — Quellentrennung (SAM-Audio), Rauschentfernung (DeepFilterNet, MossFormer2) und Voll-Duplex-Sprachchat (NemotronLabs VoiceChat)',
-          '**Musikgenerierung** — MiniMax Music 3 für Songs mit Text in 44,1 kHz Stereo',
+          '**Musikgenerierung** — MiniMax Music 3 für Songs mit Text und Stable Audio 3 für Soundeffekte oder Musik, beide in 44,1 kHz Stereo',
+          '**Video-zu-Audio** — HunyuanVideo-Foley ergänzt Soundeffekte synchron zu einem Video, in 48 kHz',
           '**Streaming und Sprechtempo** — `--stream` gibt Audio schon während der Erzeugung wieder, und Modelle mit Unterstützung nehmen einen Tempo-Parameter an',
           '**Quantisierung** — `python -m mlx_audio.convert` verkleinert Modelle auf 3, 4, 6 oder 8 Bit oder MXFP4 für kleinere Downloads und geringeren Speicherbedarf',
         ],
@@ -343,9 +345,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'MLX-Audio installieren',
-        content: '**MLX-Audio wird über die Kommandozeile installiert; es gibt keine `.dmg` und keinen anderen Installer.** Der einfachste Weg ist ein einziger pip-Befehl, erforderlich sind daher ein Terminal und Python 3.10 oder neuer.',
+        content: '**MLX-Audio wird über die Kommandozeile installiert; es gibt keine `.dmg` und keinen anderen Installer.** Der einfachste Weg ist ein einziger pip-Befehl, erforderlich sind daher ein Terminal und Python 3.11 oder neuer.',
         rows: [
-          { 'Quelle': 'Website (Dokumentation)', 'Link': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { 'Quelle': 'Website (Dokumentation)', 'Link': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { 'Quelle': 'Installation (pip)', 'Link': '`pip install mlx-audio`' },
           { 'Quelle': 'Installation (uv, nur Kommandozeilenwerkzeuge)', 'Link': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { 'Quelle': 'GitHub-Repository (Quellcode, MIT)', 'Link': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -359,7 +361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio: Lizenz und Preise',
-        content: '**MLX-Audio ist kostenlos.** Es gibt kein Konto, keinen Lizenzschlüssel, kein Bezahlmodell und kein Nutzungslimit; weder README noch Dokumentation erwähnen eine kommerzielle Edition.',
+        content: '**MLX-Audio ist kostenlos.** Es gibt kein Konto, keinen Lizenzschlüssel, kein Bezahlmodell und kein Nutzungslimit; die README beschreibt keine kostenpflichtige Edition der Bibliothek; sie verweist aber auf Nativ, das eigene Produkt des Betreuers, das diese Besprechung nicht untersucht hat.',
         items: [
           'Die Bibliothek steht unter der MIT-Lizenz, die kommerzielle Nutzung, Änderung und Weitergabe unter Beibehaltung des Lizenzhinweises erlaubt',
           'Sprachmodelle werden separat geladen und haben eigene Lizenzen, teils strenger als MIT; lesen Sie vor dem Einsatz in einem Produkt jede Modellkarte',
@@ -387,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Windows, Linux oder einen Intel-Mac nutzen, wo MLX-Audio nicht läuft; probieren Sie [faster-whisper](/de/power-local-llm/faster-whisper-review) oder [Piper](/de/power-local-llm/piper-tts-review)',
               'eine Transkriptions-App zum Anklicken statt einer Bibliothek suchen; siehe [MacWhisper](/de/power-local-llm/macwhisper-review)',
-              'ein Produkt mit Herstellersupport und Servicevertrag brauchen, das dieses unabhängige Projekt nicht bietet',
+              'ein Produkt mit Herstellersupport und Servicevertrag brauchen, das die README für MLX-Audio nicht anbietet',
             ],
           },
         ],
@@ -421,8 +423,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'Blaizzy/mlx-audio auf GitHub', description: 'Das Quell-Repository unter MIT-Lizenz, mit der README, die Modelle, Installation und Server beschreibt.' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'MLX-Audio-Dokumentation', description: 'Die Dokumentationsseite des Projekts: Anleitungen, Modellseiten und API-Referenz.' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio auf PyPI', description: 'Die Python-Paketseite mit dem Release v0.6.1.' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'MLX-Audio-Dokumentation', description: 'Die Dokumentationsseite des Projekts: Anleitungen, Modellseiten und API-Referenz.' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio auf PyPI', description: 'Die Python-Paketseite mit dem Release v0.6.10.' },
         ],
       },
       relatedReading: {
@@ -442,15 +444,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-fr.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs et utilisateurs avancés sur Mac Apple Silicon qui veulent exécuter en local des modèles de synthèse vocale, de transcription et de voix depuis Python, la ligne de commande ou une API compatible OpenAI',
     primaryTerm: 'MLX-Audio',
     title: 'Test de MLX-Audio : modèles vocaux et audio locaux sur Apple Silicon',
     seoTitle: 'Test MLX-Audio : synthèse et transcription locales sur Mac',
-    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documenté sur [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)) est une bibliothèque Python gratuite sous licence MIT, accompagnée d\'outils en ligne de commande, qui exécute des modèles de synthèse vocale, de transcription, de conversion voix-voix et de génération musicale sur les Mac Apple Silicon via le framework [MLX](https://github.com/ml-explore/mlx) d\'Apple. Ce test présente ses fonctions, son installation, les modèles listés, son serveur compatible OpenAI et les outils à comparer.',
+    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documenté sur [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)) est une bibliothèque Python gratuite sous licence MIT, accompagnée d\'outils en ligne de commande, qui exécute des modèles de synthèse vocale, de transcription, de conversion voix-voix et de génération musicale sur les Mac Apple Silicon via le framework [MLX](https://github.com/ml-explore/mlx) d\'Apple. Ce test présente ses fonctions, son installation, les modèles listés, son serveur compatible OpenAI et les outils à comparer.',
     metaDescription: 'MLX-Audio : bibliothèque Python gratuite (MIT) pour synthèse vocale, transcription et clonage de voix en local sur Apple Silicon. Installation et modèles.',
     readTime: '9 min de lecture',
     targetKeywords: [
@@ -460,7 +462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'transcription locale Apple Silicon',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audio est une bibliothèque Python gratuite et open source (MIT) de l\'utilisateur GitHub Blaizzy qui exécute des modèles vocaux en local sur les Mac Apple Silicon via le framework MLX d\'Apple : synthèse vocale, transcription, conversion voix-voix et génération musicale.** Elle s\'installe avec `pip install mlx-audio` et propose un outil en ligne de commande, une API Python et un serveur REST compatible OpenAI. Il faut un Mac Apple Silicon et un terminal ; il n\'existe pas d\'installateur graphique.',
+    leadAnswerBlock: '**MLX-Audio est une bibliothèque Python gratuite et open source (MIT) de Neywa Labs qui exécute des modèles vocaux en local sur les Mac Apple Silicon via le framework MLX d\'Apple : synthèse vocale, transcription, conversion voix-voix et génération musicale.** Elle s\'installe avec `pip install mlx-audio` et propose un outil en ligne de commande, une API Python et un serveur REST compatible OpenAI. Il faut un Mac Apple Silicon et un terminal ; il n\'existe pas d\'installateur graphique.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que MLX-Audio et combien coûte-t-il ?',
@@ -470,9 +472,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les modèles se chargent par leur nom de dépôt Hugging Face : la bibliothèque et les modèles sont des téléchargements distincts',
           'Apple Silicon uniquement, car MLX cible le framework GPU Metal d\'Apple',
           'Fournit une CLI, une API Python, un serveur compatible OpenAI et une interface web de développement',
-          'Dernière version : v0.6.1, publiée le 20 octobre 2026',
+          'Dernière version : v0.6.10, publiée le 7 décembre 2026',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -497,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)) compte plus de ' + st.fr('mlx-audio', 'bare') + ' étoiles GitHub et son dépôt a été créé en novembre 2024',
-          'La dernière activité du dépôt date du 23 octobre 2026, trois jours après la version v0.6.1',
+          'La dernière activité du dépôt date du 10 décembre 2026, trois jours après la version v0.6.10',
           'Le code de la bibliothèque est sous MIT ; chaque modèle vocal garde sa propre licence, à vérifier sur sa fiche avant tout usage commercial',
           'Les formats de sortie autres que WAV exigent ffmpeg, installé séparément',
           'PromptQuorum n\'a pas exécuté MLX-Audio pour ce test ; tout ce qui suit provient du README et de la documentation du projet',
@@ -509,11 +511,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'Qu\'est-ce que MLX-Audio ?',
-        content: '**MLX-Audio transforme le framework MLX d\'Apple en boîte à outils vocale.** Un seul paquet fournit des commandes et des fonctions Python qui récupèrent un modèle vocal sur Hugging Face, l\'exécutent sur le GPU du Mac via Metal et renvoient de l\'audio ou du texte. Son README le présente comme « the best audio processing library built on Apple\'s MLX framework » : c\'est le positionnement du projet lui-même, pas un classement indépendant.',
+        content: '**MLX-Audio transforme le framework MLX d\'Apple en boîte à outils vocale.** Un seul paquet fournit des commandes et des fonctions Python qui récupèrent un modèle vocal sur Hugging Face, l\'exécutent sur le GPU du Mac via Metal et renvoient de l\'audio ou du texte. Son README le présente comme un moyen de « Run audio models on Apple Silicon » : ce sont les mots du projet lui-même, pas une évaluation indépendante.',
         items: [
           'Type de produit : une bibliothèque Python avec des points d\'entrée en ligne de commande comme `mlx_audio.tts.generate` et `mlx_audio.server`, et non une application de bureau à télécharger',
-          'Mainteneur : l\'utilisateur GitHub Blaizzy, avec des contributions de la communauté ; aucune société, page de tarifs ou édition commerciale n\'a été trouvée',
-          'Dépôt et documentation : [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) et [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          'Mainteneur : Neywa Labs, que le README appelle « the local AI company behind Nativ », avec des contributions de la communauté ; le dépôt se trouve désormais dans l\'organisation GitHub Neywa-Labs et aucune édition payante de la bibliothèque n\'a été trouvée',
+          'Dépôt et documentation : [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) et [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           'Projet lié : [mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift) apporte la synthèse vocale sur l\'appareil aux applications macOS et iOS',
           'Utilisé ailleurs : selon le [test de vllm-mlx](/fr/power-local-llm/vllm-mlx-review), vllm-mlx s\'appuie sur mlx-audio pour ses fonctions audio',
         ],
@@ -524,12 +526,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Que peut-on faire avec MLX-Audio ?',
         content: 'Le README répartit les modèles pris en charge en synthèse vocale, transcription, détection d\'activité vocale, conversion voix-voix et génération musicale. Voici ce que fait chaque groupe, d\'après les tableaux de modèles du projet.',
         items: [
-          '**Synthèse vocale** — environ deux douzaines de familles de modèles, dont Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS et OmniVoice',
+          '**Synthèse vocale** — environ 30 entrées de modèles, dont Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS et OmniVoice',
           '**Clonage et conception de voix** — plusieurs modèles acceptent un enregistrement de référence (par exemple `--ref_audio` avec CSM), et certains créent une voix à partir d\'une description textuelle',
           '**Transcription** — Whisper, Parakeet, Qwen3-ASR et les modèles de streaming Nemotron de NVIDIA ; VibeVoice-ASR ajoute étiquettes de locuteurs et horodatage pour des enregistrements allant jusqu\'à 60 minutes',
           '**Détection d\'activité vocale et de locuteurs** — Silero VAD ainsi que les modèles de diarisation Sortformer et Nemotron',
           '**Conversion voix-voix** — séparation de sources (SAM-Audio), suppression du bruit (DeepFilterNet, MossFormer2) et dialogue vocal full-duplex (NemotronLabs VoiceChat)',
-          '**Génération musicale** — MiniMax Music 3 pour des chansons avec paroles en stéréo 44.1 kHz',
+          '**Génération musicale** — MiniMax Music 3 pour des chansons avec paroles et Stable Audio 3 pour des effets sonores ou de la musique, tous deux en stéréo 44.1 kHz',
+          '**Vidéo vers audio** — HunyuanVideo-Foley ajoute des effets sonores synchronisés avec une vidéo, en 48 kHz',
           '**Streaming et vitesse** — `--stream` lit l\'audio pendant sa génération, et les modèles compatibles acceptent un paramètre de vitesse',
           '**Quantification** — `python -m mlx_audio.convert` réduit les modèles à 3, 4, 6 ou 8 bits, ou MXFP4, pour des téléchargements plus légers et moins de mémoire',
         ],
@@ -557,9 +560,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Installer MLX-Audio',
-        content: '**MLX-Audio s\'installe en ligne de commande ; il n\'y a ni `.dmg` ni autre installateur.** Le chemin le plus simple est une seule commande pip : un terminal et Python 3.10 ou plus récent sont donc nécessaires.',
+        content: '**MLX-Audio s\'installe en ligne de commande ; il n\'y a ni `.dmg` ni autre installateur.** Le chemin le plus simple est une seule commande pip : un terminal et Python 3.11 ou plus récent sont donc nécessaires.',
         rows: [
-          { 'Source': 'Site web (documentation)', 'Lien': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { 'Source': 'Site web (documentation)', 'Lien': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { 'Source': 'Installation (pip)', 'Lien': '`pip install mlx-audio`' },
           { 'Source': 'Installation (uv, outils en ligne de commande uniquement)', 'Lien': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { 'Source': 'Dépôt GitHub (code source, MIT)', 'Lien': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -573,7 +576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio : licence et tarifs',
-        content: '**MLX-Audio est gratuit.** Il n\'y a ni compte, ni clé de licence, ni offre payante, ni limite d\'usage, et ni le README ni la documentation ne mentionnent d\'édition commerciale.',
+        content: '**MLX-Audio est gratuit.** Il n\'y a ni compte, ni clé de licence, ni offre payante, ni limite d\'usage, et le README ne décrit aucune édition payante de la bibliothèque ; il renvoie toutefois vers Nativ, le produit propre du mainteneur, que ce test n\'a pas examiné.',
         items: [
           'La bibliothèque est sous licence MIT, qui autorise l\'usage commercial, la modification et la redistribution moyennant la conservation de la mention de licence',
           'Les modèles vocaux se téléchargent séparément et ont leur propre licence, parfois plus restrictive que MIT : lisez la fiche de chaque modèle avant de l\'intégrer à un produit',
@@ -601,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'utilisez Windows, Linux ou un Mac Intel, où MLX-Audio ne fonctionne pas ; essayez [faster-whisper](/fr/power-local-llm/faster-whisper-review) ou [Piper](/fr/power-local-llm/piper-tts-review)',
               'voulez une application de transcription clé en main plutôt qu\'une bibliothèque ; voir [MacWhisper](/fr/power-local-llm/macwhisper-review)',
-              'avez besoin d\'un produit soutenu par un éditeur avec contrat de support, ce que ce projet indépendant n\'offre pas',
+              'avez besoin d\'un produit soutenu par un éditeur avec contrat de support, ce que le README n\'offre pas pour MLX-Audio',
             ],
           },
         ],
@@ -635,8 +638,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'Blaizzy/mlx-audio sur GitHub', description: 'Le dépôt source sous licence MIT, avec le README qui décrit modèles, installation et serveur.' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'Documentation de MLX-Audio', description: 'Le site de documentation du projet : guides, pages de modèles et référence de l\'API.' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio sur PyPI', description: 'La fiche du paquet Python avec la version v0.6.1.' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'Documentation de MLX-Audio', description: 'Le site de documentation du projet : guides, pages de modèles et référence de l\'API.' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio sur PyPI', description: 'La fiche du paquet Python avec la version v0.6.10.' },
         ],
       },
       relatedReading: {
@@ -656,15 +659,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-ja.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '音声合成・音声認識・音声モデルを、Python、コマンドライン、OpenAI互換APIからローカルで動かしたいApple Siliconマックの開発者とパワーユーザー',
     primaryTerm: 'MLX-Audio',
     title: 'MLX-Audioレビュー:Apple Siliconで動くローカル音声モデル',
     seoTitle: 'MLX-Audioレビュー:Macで動くローカル音声合成・認識',
-    intro: 'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)、ドキュメントは[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/))は、MITライセンスの無料Pythonライブラリとコマンドラインツールです。AppleのMLXフレームワーク([MLX](https://github.com/ml-explore/mlx))を使い、Apple SiliconのMac上で音声合成、音声認識、音声変換、音楽生成のモデルを実行します。このレビューでは、機能、インストール方法、掲載モデル、OpenAI互換サーバー、比較対象のツールを整理します。',
+    intro: 'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)、ドキュメントは[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/))は、MITライセンスの無料Pythonライブラリとコマンドラインツールです。AppleのMLXフレームワーク([MLX](https://github.com/ml-explore/mlx))を使い、Apple SiliconのMac上で音声合成、音声認識、音声変換、音楽生成のモデルを実行します。このレビューでは、機能、インストール方法、掲載モデル、OpenAI互換サーバー、比較対象のツールを整理します。',
     metaDescription: 'MLX-AudioはApple Silicon向けの無料Pythonライブラリ(MIT)。ローカルでの音声合成、文字起こし、声のクローンに対応。導入方法、モデル、APIサーバーを解説。',
     readTime: '9分で読める',
     targetKeywords: [
@@ -674,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon ローカル 文字起こし',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audioは、GitHubユーザーBlaizzyによる無料のオープンソース(MIT)Pythonライブラリで、AppleのMLXフレームワークを通じてApple SiliconのMac上で音声モデルをローカル実行します。対応分野は音声合成、音声認識、音声変換、音楽生成です。** `pip install mlx-audio`で導入でき、コマンドラインツール、Python API、OpenAI互換のRESTサーバーを備えます。必要なのはApple SiliconのMacとターミナルで、グラフィカルなインストーラーはありません。',
+    leadAnswerBlock: '**MLX-Audioは、Neywa Labsによる無料のオープンソース(MIT)Pythonライブラリで、AppleのMLXフレームワークを通じてApple SiliconのMac上で音声モデルをローカル実行します。対応分野は音声合成、音声認識、音声変換、音楽生成です。** `pip install mlx-audio`で導入でき、コマンドラインツール、Python API、OpenAI互換のRESTサーバーを備えます。必要なのはApple SiliconのMacとターミナルで、グラフィカルなインストーラーはありません。',
     quickAnswerTop: {
       ja: {
         question: 'MLX-Audioとは何ですか。費用はかかりますか。',
@@ -684,9 +687,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'モデルはHugging Faceのリポジトリ名で読み込むため、ライブラリとモデルは別々にダウンロードします',
           'MLXがAppleのMetal GPUフレームワークを対象にしているため、Apple Silicon専用です',
           'CLI、Python API、OpenAI互換サーバー、開発用Web UIを備えます',
-          '最新リリース:v0.6.1(2026年10月20日公開)',
+          '最新リリース:v0.6.10(2026年12月7日公開)',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -711,7 +714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio))のGitHubスターは' + st.ja('mlx-audio', 'bare') + '超で、リポジトリは2024年11月に作成されました',
-          'リポジトリの最新の動きは2026年10月23日で、v0.6.1リリースの3日後です',
+          'リポジトリの最新の動きは2026年12月10日で、v0.6.10リリースの3日後です',
           'ライブラリのコードはMITですが、各音声モデルには個別のライセンスがあるため、商用利用の前にモデルカードを確認してください',
           'WAV以外の出力形式には、別途ffmpegのインストールが必要です',
           'PromptQuorumはこのレビューのためにMLX-Audioを実行していません。以下の内容はすべてプロジェクトのREADMEとドキュメントに基づきます',
@@ -723,11 +726,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'MLX-Audioとは?',
-        content: '**MLX-Audioは、AppleのMLXフレームワークを音声ツールボックスに変えるものです。** 1つのパッケージが、Hugging Faceから音声モデルを取得し、MetalでMacのGPU上で実行して、音声またはテキストを返すコマンドとPython関数を提供します。READMEでは「the best audio processing library built on Apple\'s MLX framework」と自称していますが、これはプロジェクト自身の位置づけであり、第三者の評価ではありません。',
+        content: '**MLX-Audioは、AppleのMLXフレームワークを音声ツールボックスに変えるものです。** 1つのパッケージが、Hugging Faceから音声モデルを取得し、MetalでMacのGPU上で実行して、音声またはテキストを返すコマンドとPython関数を提供します。READMEでは「Run audio models on Apple Silicon」と説明していますが、これはプロジェクト自身の表現であり、第三者の評価ではありません。',
         items: [
           '製品の種類:`mlx_audio.tts.generate`や`mlx_audio.server`といったコマンドラインの入口を持つPythonライブラリで、ダウンロード型のデスクトップアプリではありません',
-          'メンテナー:GitHubユーザーBlaizzyとコミュニティの貢献者。企業、料金ページ、商用版は見つかりませんでした',
-          'リポジトリとドキュメント:[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)と[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          'メンテナー:READMEが「the local AI company behind Nativ」と呼ぶNeywa Labsとコミュニティの貢献者。リポジトリは現在GitHubのNeywa-Labs組織にあり、ライブラリの有料版は見つかりませんでした',
+          'リポジトリとドキュメント:[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)と[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           '関連プロジェクト:[mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift)は、macOSとiOSのアプリにオンデバイスの音声合成を提供します',
           '他での利用:[vllm-mlxのレビュー](/ja/power-local-llm/vllm-mlx-review)によると、vllm-mlxは音声機能でmlx-audioを土台にしています',
         ],
@@ -738,12 +741,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MLX-Audioでできること',
         content: 'READMEは対応モデルを、音声合成、音声認識、音声区間検出、音声変換、音楽生成に分けています。このセクションでは、プロジェクトのモデル表に基づき各グループの内容を説明します。',
         items: [
-          '**音声合成**——Kokoro、Qwen3-TTS、Chatterbox、VoxCPM2、Higgs Audio、Voxtral TTS、OmniVoiceなど約24のモデルファミリー',
+          '**音声合成**——Kokoro、Qwen3-TTS、Chatterbox、VoxCPM2、Higgs Audio、Voxtral TTS、OmniVoiceなど約30のモデルエントリ',
           '**声のクローンと声のデザイン**——参照録音を受け付けるモデルが複数あり(CSMの`--ref_audio`など)、テキストの説明から声を作るモデルもあります',
           '**音声認識**——Whisper、Parakeet、Qwen3-ASR、NVIDIAのストリーミングモデルNemotron。VibeVoice-ASRは最長60分の録音に話者ラベルとタイムスタンプを付けます',
           '**音声区間・話者の検出**——Silero VAD、およびSortformerとNemotronの話者分離モデル',
           '**音声変換**——音源分離(SAM-Audio)、ノイズ除去(DeepFilterNet、MossFormer2)、全二重の音声チャット(NemotronLabs VoiceChat)',
-          '**音楽生成**——歌詞付きの楽曲を44.1 kHzステレオで生成するMiniMax Music 3',
+          '**音楽生成**——歌詞付きの楽曲を生成するMiniMax Music 3と、効果音または音楽を生成するStable Audio 3(いずれも44.1 kHzステレオ)',
+          '**動画から音声**——動画に同期した効果音を48 kHzで追加するHunyuanVideo-Foley',
           '**ストリーミングと速度調整**——`--stream`は生成中に音声を再生し、対応モデルでは速度パラメーターを指定できます',
           '**量子化**——`python -m mlx_audio.convert`でモデルを3・4・6・8ビットまたはMXFP4に縮小し、ダウンロードサイズとメモリ使用量を抑えます',
         ],
@@ -771,9 +775,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'MLX-Audioのインストール',
-        content: '**MLX-Audioはコマンドラインからインストールします。`.dmg`などのインストーラーはありません。** いちばん簡単な方法はpipコマンド1行なので、ターミナルとPython 3.10以降が必要です。',
+        content: '**MLX-Audioはコマンドラインからインストールします。`.dmg`などのインストーラーはありません。** いちばん簡単な方法はpipコマンド1行なので、ターミナルとPython 3.11以降が必要です。',
         rows: [
-          { '入手先': 'Webサイト(ドキュメント)', 'リンク': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { '入手先': 'Webサイト(ドキュメント)', 'リンク': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { '入手先': 'インストール(pip)', 'リンク': '`pip install mlx-audio`' },
           { '入手先': 'インストール(uv、コマンドラインツールのみ)', 'リンク': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { '入手先': 'GitHubリポジトリ(ソースコード、MIT)', 'リンク': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -787,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audioのライセンスと料金',
-        content: '**MLX-Audioは無料です。** アカウント、ライセンスキー、有料プラン、利用上限はなく、READMEにもドキュメントにも商用版への言及はありません。',
+        content: '**MLX-Audioは無料です。** アカウント、ライセンスキー、有料プラン、利用上限はなく、READMEにライブラリの有料版の記載はありませんが、メンテナー自身の製品であるNativへの案内があり、本レビューはこれを確認していません。',
         items: [
           'ライブラリはMITライセンスで、ライセンス表示を残せば商用利用、改変、再配布ができます',
           '音声モデルは別途ダウンロードされ、それぞれ独自のライセンスを持ちます。MITより制限が厳しいものもあるため、製品に組み込む前に各モデルカードを確認してください',
@@ -815,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'WindowsやLinux、Intel Macを使っている(MLX-Audioは動きません)。[faster-whisper](/ja/power-local-llm/faster-whisper-review)や[Piper](/ja/power-local-llm/piper-tts-review)を試してください',
               'ライブラリではなく、クリックで使える文字起こしアプリがほしい。[MacWhisper](/ja/power-local-llm/macwhisper-review)を参照してください',
-              'ベンダーのサポート契約付き製品が必要。この独立プロジェクトでは提供されません',
+              'ベンダーのサポート契約付き製品が必要。READMEではMLX-Audioについて提供されていません',
             ],
           },
         ],
@@ -849,8 +853,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '情報源',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'GitHubのBlaizzy/mlx-audio', description: 'MITライセンスのソースリポジトリ。モデル、インストール手順、サーバーを説明するREADMEがあります。' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'MLX-Audioドキュメント', description: 'プロジェクトのドキュメントサイト。ガイド、モデルページ、APIリファレンスがあります。' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'PyPIのmlx-audio', description: 'v0.6.1リリースを掲載するPythonパッケージのページです。' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'MLX-Audioドキュメント', description: 'プロジェクトのドキュメントサイト。ガイド、モデルページ、APIリファレンスがあります。' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'PyPIのmlx-audio', description: 'v0.6.10リリースを掲載するPythonパッケージのページです。' },
         ],
       },
       relatedReading: {
@@ -870,15 +874,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-zh.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '希望通过 Python、命令行或兼容 OpenAI 的 API,在 Apple 芯片 Mac 上本地运行语音合成、语音识别和语音模型的开发者与进阶用户',
     primaryTerm: 'MLX-Audio',
     title: 'MLX-Audio 评测:Apple 芯片上的本地语音与音频模型',
     seoTitle: 'MLX-Audio 评测:Mac 上的本地语音合成与识别',
-    intro: 'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio),文档见 [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/))是一个免费的 MIT 许可 Python 库,附带命令行工具,借助 Apple 的 [MLX](https://github.com/ml-explore/mlx) 框架,在 Apple 芯片 Mac 上运行语音合成、语音识别、语音转换和音乐生成模型。本文介绍它的功能、安装方式、列出的模型、兼容 OpenAI 的服务器,以及可对比的工具。',
+    intro: 'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio),文档见 [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/))是一个免费的 MIT 许可 Python 库,附带命令行工具,借助 Apple 的 [MLX](https://github.com/ml-explore/mlx) 框架,在 Apple 芯片 Mac 上运行语音合成、语音识别、语音转换和音乐生成模型。本文介绍它的功能、安装方式、列出的模型、兼容 OpenAI 的服务器,以及可对比的工具。',
     metaDescription: 'MLX-Audio 是面向 Apple 芯片的免费 Python 库(MIT),支持本地语音合成、语音识别与声音克隆。介绍安装方式、模型与 API 服务器。',
     readTime: '阅读约9分钟',
     targetKeywords: [
@@ -888,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple 芯片 本地语音识别',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audio 是 GitHub 用户 Blaizzy 开发的免费开源(MIT)Python 库,通过 Apple 的 MLX 框架在 Apple 芯片 Mac 上本地运行语音模型:语音合成、语音识别、语音转换和音乐生成。** 用 `pip install mlx-audio` 即可安装,提供命令行工具、Python API 和兼容 OpenAI 的 REST 服务器。使用它需要一台 Apple 芯片 Mac 和终端,没有图形化安装程序。',
+    leadAnswerBlock: '**MLX-Audio 是 Neywa Labs 开发的免费开源(MIT)Python 库,通过 Apple 的 MLX 框架在 Apple 芯片 Mac 上本地运行语音模型:语音合成、语音识别、语音转换和音乐生成。** 用 `pip install mlx-audio` 即可安装,提供命令行工具、Python API 和兼容 OpenAI 的 REST 服务器。使用它需要一台 Apple 芯片 Mac 和终端,没有图形化安装程序。',
     quickAnswerTop: {
       zh: {
         question: 'MLX-Audio 是什么?费用如何?',
@@ -898,9 +902,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '模型按 Hugging Face 仓库名加载,因此库与模型是分开下载的',
           '仅支持 Apple 芯片,因为 MLX 面向 Apple 的 Metal GPU 框架',
           '提供命令行、Python API、兼容 OpenAI 的服务器和开发用网页界面',
-          '最新版本:v0.6.1,发布于 2026年10月20日',
+          '最新版本:v0.6.10,发布于 2026年12月7日',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -925,7 +929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio))在 GitHub 上有超过 ' + st.zh('mlx-audio', 'bare') + ' 个星标,仓库创建于 2024年11月',
-          '仓库最近一次活动在 2026年10月23日,即 v0.6.1 发布三天后',
+          '仓库最近一次活动在 2026年12月10日,即 v0.6.10 发布三天后',
           '库代码采用 MIT 许可;每个语音模型保留各自的许可,商用前请查看模型卡',
           '除 WAV 外的输出格式需要另外安装 ffmpeg',
           'PromptQuorum 没有为本文运行 MLX-Audio;以下内容均来自项目的 README 和文档',
@@ -937,11 +941,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'MLX-Audio 是什么?',
-        content: '**MLX-Audio 把 Apple 的 MLX 框架变成了一套语音工具箱。** 一个包提供命令和 Python 函数,从 Hugging Face 获取语音模型,通过 Metal 在 Mac 的 GPU 上运行,并返回音频或文本。README 称它是 "the best audio processing library built on Apple\'s MLX framework",这是项目自己的定位,并非独立排名。',
+        content: '**MLX-Audio 把 Apple 的 MLX 框架变成了一套语音工具箱。** 一个包提供命令和 Python 函数,从 Hugging Face 获取语音模型,通过 Metal 在 Mac 的 GPU 上运行,并返回音频或文本。README 将它描述为 "Run audio models on Apple Silicon",这是项目自己的措辞,并非独立评价。',
         items: [
           '产品类型:带有 `mlx_audio.tts.generate`、`mlx_audio.server` 等命令行入口的 Python 库,不是可下载的桌面应用',
-          '维护者:GitHub 用户 Blaizzy 及社区贡献者;未发现公司、价格页或商业版',
-          '仓库与文档:[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) 和 [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          '维护者:Neywa Labs(README 称其为 "the local AI company behind Nativ")及社区贡献者;仓库现位于 GitHub 组织 Neywa-Labs 下,未发现该库的付费版本',
+          '仓库与文档:[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) 和 [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           '相关项目:[mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift) 为 macOS 和 iOS 应用提供设备端语音合成',
           '其他项目的使用:据 [vllm-mlx 评测](/zh/power-local-llm/vllm-mlx-review),vllm-mlx 的音频功能建立在 mlx-audio 之上',
         ],
@@ -952,12 +956,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MLX-Audio 能做什么?',
         content: 'README 把支持的模型分为语音合成、语音识别、语音活动检测、语音转换和音乐生成。以下依据项目自己的模型表,说明各组的作用。',
         items: [
-          '**语音合成**——约两打模型家族,包括 Kokoro、Qwen3-TTS、Chatterbox、VoxCPM2、Higgs Audio、Voxtral TTS 和 OmniVoice',
+          '**语音合成**——约 30 个模型条目,包括 Kokoro、Qwen3-TTS、Chatterbox、VoxCPM2、Higgs Audio、Voxtral TTS 和 OmniVoice',
           '**声音克隆与声音设计**——多个模型接受参考录音(例如 CSM 的 `--ref_audio`),部分模型可根据文字描述生成声音',
           '**语音识别**——Whisper、Parakeet、Qwen3-ASR 以及 NVIDIA 的流式模型 Nemotron;VibeVoice-ASR 可为最长 60 分钟的录音加上说话人标签和时间戳',
           '**语音活动与说话人检测**——Silero VAD,以及 Sortformer 和 Nemotron 说话人分离模型',
           '**语音转换**——音源分离(SAM-Audio)、降噪(DeepFilterNet、MossFormer2)和全双工语音对话(NemotronLabs VoiceChat)',
-          '**音乐生成**——MiniMax Music 3,可生成带歌词、44.1 kHz 立体声的歌曲',
+          '**音乐生成**——MiniMax Music 3 可生成带歌词的歌曲,Stable Audio 3 可生成音效或音乐,均为 44.1 kHz 立体声',
+          '**视频转音频**——HunyuanVideo-Foley 以 48 kHz 生成与视频同步的音效',
           '**流式输出与语速**——`--stream` 在生成的同时播放音频,支持的模型可设置语速参数',
           '**量化**——`python -m mlx_audio.convert` 可把模型压缩为 3、4、6、8 位或 MXFP4,减小下载体积和内存占用',
         ],
@@ -985,9 +990,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: '安装 MLX-Audio',
-        content: '**MLX-Audio 通过命令行安装,没有 `.dmg` 等安装程序。** 最简单的方式是一条 pip 命令,因此需要终端和 Python 3.10 或更高版本。',
+        content: '**MLX-Audio 通过命令行安装,没有 `.dmg` 等安装程序。** 最简单的方式是一条 pip 命令,因此需要终端和 Python 3.11 或更高版本。',
         rows: [
-          { '来源': '网站(文档)', '链接': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { '来源': '网站(文档)', '链接': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { '来源': '安装(pip)', '链接': '`pip install mlx-audio`' },
           { '来源': '安装(uv,仅命令行工具)', '链接': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { '来源': 'GitHub 仓库(源代码,MIT)', '链接': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -1001,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio 的许可与价格',
-        content: '**MLX-Audio 免费。** 没有账号、许可证密钥、付费版本或使用上限,README 和文档中也没有提到商业版。',
+        content: '**MLX-Audio 免费。** 没有账号、许可证密钥、付费版本或使用上限,README 中没有该库的付费版本,但提到了维护者自己的产品 Nativ,本评测未对其进行检查。',
         items: [
           '库采用 MIT 许可,在保留许可声明的前提下允许商用、修改和再分发',
           '语音模型单独下载,各有自己的许可,有的比 MIT 更严格;在产品中使用前请阅读每个模型的模型卡',
@@ -1029,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               '使用 Windows、Linux 或 Intel Mac(MLX-Audio 无法运行);可尝试 [faster-whisper](/zh/power-local-llm/faster-whisper-review) 或 [Piper](/zh/power-local-llm/piper-tts-review)',
               '想要点击即用的转写应用而不是库;请见 [MacWhisper](/zh/power-local-llm/macwhisper-review)',
-              '需要有厂商支持合同的产品;这个独立项目不提供',
+              '需要有厂商支持合同的产品;README 并未为 MLX-Audio 提供',
             ],
           },
         ],
@@ -1063,8 +1068,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '资料来源',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'GitHub 上的 Blaizzy/mlx-audio', description: 'MIT 许可的源码仓库,README 介绍了模型、安装步骤和服务器。' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'MLX-Audio 文档', description: '项目文档站点:指南、模型页面和 API 参考。' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'PyPI 上的 mlx-audio', description: '包含 v0.6.1 版本的 Python 包页面。' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'MLX-Audio 文档', description: '项目文档站点:指南、模型页面和 API 参考。' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'PyPI 上的 mlx-audio', description: '包含 v0.6.10 版本的 Python 包页面。' },
         ],
       },
       relatedReading: {
@@ -1084,15 +1089,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-es.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores y usuarios avanzados de Mac con Apple Silicon que quieren ejecutar en local modelos de síntesis de voz, transcripción y voz desde Python, la línea de comandos o una API compatible con OpenAI',
     primaryTerm: 'MLX-Audio',
     title: 'Análisis de MLX-Audio: modelos de voz y audio locales en Apple Silicon',
     seoTitle: 'Análisis de MLX-Audio: TTS y STT locales en Apple Silicon',
-    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documentado en [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)) es una biblioteca de Python gratuita con licencia MIT, con herramientas de línea de comandos, que ejecuta modelos de síntesis de voz, transcripción, voz a voz y generación de música en Mac con Apple Silicon mediante el framework [MLX](https://github.com/ml-explore/mlx) de Apple. Este análisis explica qué hace, cómo instalarla, qué modelos lista, cómo funciona su servidor compatible con OpenAI y con qué herramientas compararla.',
+    intro: 'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documentado en [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)) es una biblioteca de Python gratuita con licencia MIT, con herramientas de línea de comandos, que ejecuta modelos de síntesis de voz, transcripción, voz a voz y generación de música en Mac con Apple Silicon mediante el framework [MLX](https://github.com/ml-explore/mlx) de Apple. Este análisis explica qué hace, cómo instalarla, qué modelos lista, cómo funciona su servidor compatible con OpenAI y con qué herramientas compararla.',
     metaDescription: 'MLX-Audio: biblioteca de Python gratuita (MIT) para síntesis de voz, transcripción y clonación de voz en local con Apple Silicon. Instalación y modelos.',
     readTime: '9 min de lectura',
     targetKeywords: [
@@ -1102,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'transcripción local Apple Silicon',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audio es una biblioteca de Python gratuita y de código abierto (MIT) del usuario de GitHub Blaizzy que ejecuta modelos de voz en local en Mac con Apple Silicon mediante el framework MLX de Apple: síntesis de voz, transcripción, voz a voz y generación de música.** Se instala con `pip install mlx-audio` y ofrece una herramienta de línea de comandos, una API de Python y un servidor REST compatible con OpenAI. Hace falta un Mac con Apple Silicon y una terminal; no hay instalador gráfico.',
+    leadAnswerBlock: '**MLX-Audio es una biblioteca de Python gratuita y de código abierto (MIT) de Neywa Labs que ejecuta modelos de voz en local en Mac con Apple Silicon mediante el framework MLX de Apple: síntesis de voz, transcripción, voz a voz y generación de música.** Se instala con `pip install mlx-audio` y ofrece una herramienta de línea de comandos, una API de Python y un servidor REST compatible con OpenAI. Hace falta un Mac con Apple Silicon y una terminal; no hay instalador gráfico.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es MLX-Audio y cuánto cuesta?',
@@ -1112,9 +1117,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los modelos se cargan por el nombre de su repositorio de Hugging Face, así que la biblioteca y los modelos se descargan por separado',
           'Solo Apple Silicon, porque MLX se dirige al framework de GPU Metal de Apple',
           'Incluye CLI, API de Python, servidor compatible con OpenAI e interfaz web de desarrollo',
-          'Última versión: v0.6.1, publicada el 20 de octubre de 2026',
+          'Última versión: v0.6.10, publicada el 7 de diciembre de 2026',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1139,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)) tiene más de ' + st.es('mlx-audio', 'bare') + ' estrellas en GitHub y su repositorio se creó en noviembre de 2024',
-          'La actividad más reciente del repositorio fue el 23 de octubre de 2026, tres días después de la versión v0.6.1',
+          'La actividad más reciente del repositorio fue el 10 de diciembre de 2026, tres días después de la versión v0.6.10',
           'El código de la biblioteca es MIT; cada modelo de voz conserva su propia licencia, así que revisa su ficha antes de un uso comercial',
           'Los formatos de salida distintos de WAV requieren ffmpeg, que se instala aparte',
           'PromptQuorum no ejecutó MLX-Audio para este análisis; todo lo que sigue procede del README y la documentación del proyecto',
@@ -1151,11 +1156,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: '¿Qué es MLX-Audio?',
-        content: '**MLX-Audio convierte el framework MLX de Apple en una caja de herramientas de voz.** Un solo paquete ofrece comandos y funciones de Python que descargan un modelo de voz de Hugging Face, lo ejecutan en la GPU del Mac mediante Metal y devuelven audio o texto. Su README lo describe como "the best audio processing library built on Apple\'s MLX framework", que es el posicionamiento del propio proyecto, no una clasificación independiente.',
+        content: '**MLX-Audio convierte el framework MLX de Apple en una caja de herramientas de voz.** Un solo paquete ofrece comandos y funciones de Python que descargan un modelo de voz de Hugging Face, lo ejecutan en la GPU del Mac mediante Metal y devuelven audio o texto. Su README lo describe como una forma de "Run audio models on Apple Silicon", que son las palabras del propio proyecto, no una valoración independiente.',
         items: [
           'Tipo de producto: una biblioteca de Python con puntos de entrada de línea de comandos como `mlx_audio.tts.generate` y `mlx_audio.server`, no una aplicación de escritorio descargable',
-          'Mantenedor: el usuario de GitHub Blaizzy con contribuciones de la comunidad; no se encontró ninguna empresa, página de precios ni edición comercial',
-          'Repositorio y documentación: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) y [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          'Mantenedor: Neywa Labs, a la que el README llama "the local AI company behind Nativ", con contribuciones de la comunidad; el repositorio está ahora en la organización de GitHub Neywa-Labs y no se encontró ninguna edición de pago de la biblioteca',
+          'Repositorio y documentación: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) y [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           'Proyecto relacionado: [mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift) lleva la síntesis de voz en el dispositivo a apps de macOS e iOS',
           'Usado en otros proyectos: según el [análisis de vllm-mlx](/es/power-local-llm/vllm-mlx-review), vllm-mlx se apoya en mlx-audio para sus funciones de audio',
         ],
@@ -1166,12 +1171,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué puedes hacer con MLX-Audio?',
         content: 'El README agrupa los modelos compatibles en síntesis de voz, transcripción, detección de actividad de voz, voz a voz y generación de música. Esto hace cada grupo según las tablas de modelos del proyecto.',
         items: [
-          '**Síntesis de voz** — unas dos docenas de familias de modelos, entre ellas Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS y OmniVoice',
+          '**Síntesis de voz** — unas 30 entradas de modelos, entre ellas Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS y OmniVoice',
           '**Clonación y diseño de voz** — varios modelos aceptan una grabación de referencia (por ejemplo `--ref_audio` con CSM) y algunos crean una voz a partir de una descripción de texto',
           '**Transcripción** — Whisper, Parakeet, Qwen3-ASR y los modelos de streaming Nemotron de NVIDIA; VibeVoice-ASR añade etiquetas de hablante y marcas de tiempo para grabaciones de hasta 60 minutos',
           '**Detección de actividad de voz y de hablantes** — Silero VAD y los modelos de diarización Sortformer y Nemotron',
           '**Voz a voz** — separación de fuentes (SAM-Audio), eliminación de ruido (DeepFilterNet, MossFormer2) y chat de voz full dúplex (NemotronLabs VoiceChat)',
-          '**Generación de música** — MiniMax Music 3 para canciones con letra en estéreo a 44.1 kHz',
+          '**Generación de música** — MiniMax Music 3 para canciones con letra y Stable Audio 3 para efectos de sonido o música, ambos en estéreo a 44.1 kHz',
+          '**Vídeo a audio** — HunyuanVideo-Foley añade efectos de sonido sincronizados con un vídeo, a 48 kHz',
           '**Streaming y velocidad** — `--stream` reproduce el audio mientras se genera, y los modelos compatibles aceptan un parámetro de velocidad',
           '**Cuantización** — `python -m mlx_audio.convert` reduce los modelos a 3, 4, 6 u 8 bits, o MXFP4, para descargas más pequeñas y menos memoria',
         ],
@@ -1199,9 +1205,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Instalar MLX-Audio',
-        content: '**MLX-Audio se instala desde la línea de comandos; no hay `.dmg` ni otro instalador.** El camino más sencillo es un único comando de pip, así que hacen falta una terminal y Python 3.10 o superior.',
+        content: '**MLX-Audio se instala desde la línea de comandos; no hay `.dmg` ni otro instalador.** El camino más sencillo es un único comando de pip, así que hacen falta una terminal y Python 3.11 o superior.',
         rows: [
-          { 'Fuente': 'Sitio web (documentación)', 'Enlace': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { 'Fuente': 'Sitio web (documentación)', 'Enlace': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { 'Fuente': 'Instalación (pip)', 'Enlace': '`pip install mlx-audio`' },
           { 'Fuente': 'Instalación (uv, solo herramientas de línea de comandos)', 'Enlace': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { 'Fuente': 'Repositorio de GitHub (código fuente, MIT)', 'Enlace': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -1215,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio: licencia y precio',
-        content: '**MLX-Audio es gratuito.** No hay cuenta, clave de licencia, plan de pago ni límite de uso, y ni el README ni la documentación mencionan una edición comercial.',
+        content: '**MLX-Audio es gratuito.** No hay cuenta, clave de licencia, plan de pago ni límite de uso, y el README no describe ninguna edición de pago de la biblioteca; sí remite a Nativ, el producto propio del mantenedor, que este análisis no examinó.',
         items: [
           'La biblioteca tiene licencia MIT, que permite el uso comercial, la modificación y la redistribución conservando el aviso de licencia',
           'Los modelos de voz se descargan por separado y tienen su propia licencia, a veces más restrictiva que MIT; lee la ficha de cada modelo antes de usarlo en un producto',
@@ -1243,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'usas Windows, Linux o un Mac con Intel, donde MLX-Audio no funciona; prueba [faster-whisper](/es/power-local-llm/faster-whisper-review) o [Piper](/es/power-local-llm/piper-tts-review)',
               'prefieres una app de transcripción lista para usar en lugar de una biblioteca; consulta [MacWhisper](/es/power-local-llm/macwhisper-review)',
-              'necesitas un producto respaldado por un proveedor con contrato de soporte, algo que este proyecto independiente no ofrece',
+              'necesitas un producto respaldado por un proveedor con contrato de soporte, algo que el README no ofrece para MLX-Audio',
             ],
           },
         ],
@@ -1277,8 +1283,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fuentes',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'Blaizzy/mlx-audio en GitHub', description: 'El repositorio de código con licencia MIT y el README que describe modelos, instalación y servidor.' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'Documentación de MLX-Audio', description: 'El sitio de documentación del proyecto: guías, páginas de modelos y referencia de la API.' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio en PyPI', description: 'La ficha del paquete de Python con la versión v0.6.1.' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'Documentación de MLX-Audio', description: 'El sitio de documentación del proyecto: guías, páginas de modelos y referencia de la API.' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio en PyPI', description: 'La ficha del paquete de Python con la versión v0.6.10.' },
         ],
       },
       relatedReading: {
@@ -1298,15 +1304,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-pt.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores e usuários avançados de Macs com Apple Silicon que querem executar localmente modelos de síntese de voz, transcrição e voz a partir do Python, da linha de comando ou de uma API compatível com a OpenAI',
     primaryTerm: 'MLX-Audio',
     title: 'Análise do MLX-Audio: modelos de voz e áudio locais no Apple Silicon',
     seoTitle: 'Análise do MLX-Audio: TTS e STT locais no Apple Silicon',
-    intro: 'O MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documentado em [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)) é uma biblioteca Python gratuita, com licença MIT, e ferramentas de linha de comando que executa modelos de síntese de voz, transcrição, voz para voz e geração de música em Macs com Apple Silicon por meio do framework [MLX](https://github.com/ml-explore/mlx) da Apple. Esta análise mostra o que ele faz, como instalar, quais modelos lista, como funciona seu servidor compatível com a OpenAI e com quais ferramentas compará-lo.',
+    intro: 'O MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), documentado em [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)) é uma biblioteca Python gratuita, com licença MIT, e ferramentas de linha de comando que executa modelos de síntese de voz, transcrição, voz para voz e geração de música em Macs com Apple Silicon por meio do framework [MLX](https://github.com/ml-explore/mlx) da Apple. Esta análise mostra o que ele faz, como instalar, quais modelos lista, como funciona seu servidor compatível com a OpenAI e com quais ferramentas compará-lo.',
     metaDescription: 'MLX-Audio: biblioteca Python gratuita (MIT) para síntese de voz, transcrição e clonagem de voz locais no Apple Silicon. Instalação, modelos e servidor.',
     readTime: '9 min de leitura',
     targetKeywords: [
@@ -1316,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'transcrição local Apple Silicon',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**O MLX-Audio é uma biblioteca Python gratuita e de código aberto (MIT) do usuário do GitHub Blaizzy que executa modelos de voz localmente em Macs com Apple Silicon por meio do framework MLX da Apple: síntese de voz, transcrição, voz para voz e geração de música.** Instala-se com `pip install mlx-audio` e oferece uma ferramenta de linha de comando, uma API Python e um servidor REST compatível com a OpenAI. É preciso um Mac com Apple Silicon e um terminal; não há instalador gráfico.',
+    leadAnswerBlock: '**O MLX-Audio é uma biblioteca Python gratuita e de código aberto (MIT) da Neywa Labs que executa modelos de voz localmente em Macs com Apple Silicon por meio do framework MLX da Apple: síntese de voz, transcrição, voz para voz e geração de música.** Instala-se com `pip install mlx-audio` e oferece uma ferramenta de linha de comando, uma API Python e um servidor REST compatível com a OpenAI. É preciso um Mac com Apple Silicon e um terminal; não há instalador gráfico.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o MLX-Audio e quanto custa?',
@@ -1326,9 +1332,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os modelos são carregados pelo nome do repositório no Hugging Face, então a biblioteca e os modelos são downloads separados',
           'Somente Apple Silicon, porque o MLX usa o framework de GPU Metal da Apple',
           'Traz CLI, API Python, servidor compatível com a OpenAI e uma interface web de desenvolvimento',
-          'Versão mais recente: v0.6.1, publicada em 20 de outubro de 2026',
+          'Versão mais recente: v0.6.10, publicada em 7 de dezembro de 2026',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1353,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'O MLX-Audio ([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)) tem mais de ' + st.pt('mlx-audio', 'bare') + ' estrelas no GitHub e seu repositório foi criado em novembro de 2024',
-          'A atividade mais recente do repositório foi em 23 de outubro de 2026, três dias depois da versão v0.6.1',
+          'A atividade mais recente do repositório foi em 10 de dezembro de 2026, três dias depois da versão v0.6.10',
           'O código da biblioteca é MIT; cada modelo de voz mantém a própria licença, então confira a ficha do modelo antes de usar comercialmente',
           'Formatos de saída diferentes de WAV exigem o ffmpeg, instalado à parte',
           'A PromptQuorum não executou o MLX-Audio para esta análise; tudo abaixo vem do README e da documentação do projeto',
@@ -1365,11 +1371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'O que é o MLX-Audio?',
-        content: '**O MLX-Audio transforma o framework MLX da Apple em uma caixa de ferramentas de voz.** Um único pacote fornece comandos e funções Python que baixam um modelo de voz do Hugging Face, o executam na GPU do Mac via Metal e devolvem áudio ou texto. O README o descreve como "the best audio processing library built on Apple\'s MLX framework", que é o posicionamento do próprio projeto, não um ranking independente.',
+        content: '**O MLX-Audio transforma o framework MLX da Apple em uma caixa de ferramentas de voz.** Um único pacote fornece comandos e funções Python que baixam um modelo de voz do Hugging Face, o executam na GPU do Mac via Metal e devolvem áudio ou texto. O README o descreve como uma forma de "Run audio models on Apple Silicon", que são as palavras do próprio projeto, não uma avaliação independente.',
         items: [
           'Tipo de produto: uma biblioteca Python com pontos de entrada de linha de comando como `mlx_audio.tts.generate` e `mlx_audio.server`, e não um aplicativo de desktop para baixar',
-          'Mantenedor: o usuário do GitHub Blaizzy, com contribuições da comunidade; nenhuma empresa, página de preços ou edição comercial foi encontrada',
-          'Repositório e documentação: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) e [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          'Mantenedor: a Neywa Labs, que o README chama de "the local AI company behind Nativ", com contribuições da comunidade; o repositório agora está na organização do GitHub Neywa-Labs e nenhuma edição paga da biblioteca foi encontrada',
+          'Repositório e documentação: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) e [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           'Projeto relacionado: o [mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift) leva a síntese de voz no dispositivo a apps de macOS e iOS',
           'Usado em outros projetos: segundo a [análise do vllm-mlx](/pt/power-local-llm/vllm-mlx-review), o vllm-mlx se apoia no mlx-audio para seus recursos de áudio',
         ],
@@ -1380,12 +1386,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que você pode fazer com o MLX-Audio?',
         content: 'O README agrupa os modelos compatíveis em síntese de voz, transcrição, detecção de atividade de voz, voz para voz e geração de música. Veja o que cada grupo faz, segundo as tabelas de modelos do projeto.',
         items: [
-          '**Síntese de voz** — cerca de duas dezenas de famílias de modelos, incluindo Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS e OmniVoice',
+          '**Síntese de voz** — cerca de 30 entradas de modelos, incluindo Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS e OmniVoice',
           '**Clonagem e design de voz** — vários modelos aceitam uma gravação de referência (por exemplo `--ref_audio` com o CSM) e alguns criam uma voz a partir de uma descrição em texto',
           '**Transcrição** — Whisper, Parakeet, Qwen3-ASR e os modelos de streaming Nemotron da NVIDIA; o VibeVoice-ASR acrescenta rótulos de falante e marcas de tempo para gravações de até 60 minutos',
           '**Detecção de atividade de voz e de falantes** — Silero VAD e os modelos de diarização Sortformer e Nemotron',
           '**Voz para voz** — separação de fontes (SAM-Audio), remoção de ruído (DeepFilterNet, MossFormer2) e conversa por voz full duplex (NemotronLabs VoiceChat)',
-          '**Geração de música** — MiniMax Music 3 para músicas com letra em estéreo a 44.1 kHz',
+          '**Geração de música** — MiniMax Music 3 para músicas com letra e Stable Audio 3 para efeitos sonoros ou música, ambos em estéreo a 44.1 kHz',
+          '**Vídeo para áudio** — HunyuanVideo-Foley adiciona efeitos sonoros sincronizados com um vídeo, a 48 kHz',
           '**Streaming e velocidade** — `--stream` reproduz o áudio enquanto ele é gerado, e os modelos compatíveis aceitam um parâmetro de velocidade',
           '**Quantização** — `python -m mlx_audio.convert` reduz os modelos para 3, 4, 6 ou 8 bits, ou MXFP4, para downloads menores e menos memória',
         ],
@@ -1413,9 +1420,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'Instalar o MLX-Audio',
-        content: '**O MLX-Audio é instalado pela linha de comando; não existe `.dmg` nem outro instalador.** O caminho mais simples é um único comando pip, portanto são necessários um terminal e Python 3.10 ou mais recente.',
+        content: '**O MLX-Audio é instalado pela linha de comando; não existe `.dmg` nem outro instalador.** O caminho mais simples é um único comando pip, portanto são necessários um terminal e Python 3.11 ou mais recente.',
         rows: [
-          { 'Fonte': 'Site (documentação)', 'Link': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { 'Fonte': 'Site (documentação)', 'Link': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { 'Fonte': 'Instalação (pip)', 'Link': '`pip install mlx-audio`' },
           { 'Fonte': 'Instalação (uv, somente ferramentas de linha de comando)', 'Link': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { 'Fonte': 'Repositório no GitHub (código-fonte, MIT)', 'Link': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -1429,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio: licença e preço',
-        content: '**O MLX-Audio é gratuito.** Não há conta, chave de licença, plano pago nem limite de uso, e nem o README nem a documentação mencionam uma edição comercial.',
+        content: '**O MLX-Audio é gratuito.** Não há conta, chave de licença, plano pago nem limite de uso, e o README não descreve nenhuma edição paga da biblioteca; ele indica, porém, o Nativ, produto do próprio mantenedor, que esta análise não examinou.',
         items: [
           'A biblioteca tem licença MIT, que permite uso comercial, modificação e redistribuição mantendo o aviso de licença',
           'Os modelos de voz são baixados separadamente e têm licença própria, às vezes mais restritiva que a MIT; leia a ficha de cada modelo antes de usá-lo em um produto',
@@ -1457,7 +1464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'usa Windows, Linux ou um Mac Intel, onde o MLX-Audio não roda; experimente o [faster-whisper](/pt/power-local-llm/faster-whisper-review) ou o [Piper](/pt/power-local-llm/piper-tts-review)',
               'prefere um app de transcrição pronto em vez de uma biblioteca; veja o [MacWhisper](/pt/power-local-llm/macwhisper-review)',
-              'precisa de um produto com respaldo de fornecedor e contrato de suporte, o que este projeto independente não oferece',
+              'precisa de um produto com respaldo de fornecedor e contrato de suporte, o que o README não oferece para o MLX-Audio',
             ],
           },
         ],
@@ -1491,8 +1498,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'Blaizzy/mlx-audio no GitHub', description: 'O repositório de código-fonte com licença MIT e o README que descreve modelos, instalação e servidor.' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'Documentação do MLX-Audio', description: 'O site de documentação do projeto: guias, páginas de modelos e referência da API.' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio no PyPI', description: 'A página do pacote Python com a versão v0.6.1.' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'Documentação do MLX-Audio', description: 'O site de documentação do projeto: guias, páginas de modelos e referência da API.' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio no PyPI', description: 'A página do pacote Python com a versão v0.6.10.' },
         ],
       },
       relatedReading: {
@@ -1512,15 +1519,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-ar.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'المطورون والمستخدمون المتقدمون على أجهزة Mac بشرائح Apple Silicon الذين يريدون تشغيل نماذج تحويل النص إلى كلام والتعرف على الكلام والنماذج الصوتية محليًا عبر Python أو سطر الأوامر أو واجهة برمجية متوافقة مع OpenAI',
     primaryTerm: 'MLX-Audio',
     title: 'مراجعة MLX-Audio: نماذج الكلام والصوت المحلية على Apple Silicon',
     seoTitle: 'مراجعة MLX-Audio: تحويل النص إلى كلام محليًا على Mac',
-    intro: 'MLX-Audio ‏([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)، والتوثيق على [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)) مكتبة Python مجانية برخصة MIT مع أدوات لسطر الأوامر، تشغّل نماذج تحويل النص إلى كلام والتعرف على الكلام وتحويل الكلام وتوليد الموسيقى على أجهزة Mac بشرائح Apple Silicon عبر إطار [MLX](https://github.com/ml-explore/mlx) من Apple. تشرح هذه المراجعة وظائفها وطريقة تثبيتها والنماذج المدرجة فيها وخادمها المتوافق مع OpenAI والأدوات التي تُقارن بها.',
+    intro: 'MLX-Audio ‏([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)، والتوثيق على [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)) مكتبة Python مجانية برخصة MIT مع أدوات لسطر الأوامر، تشغّل نماذج تحويل النص إلى كلام والتعرف على الكلام وتحويل الكلام وتوليد الموسيقى على أجهزة Mac بشرائح Apple Silicon عبر إطار [MLX](https://github.com/ml-explore/mlx) من Apple. تشرح هذه المراجعة وظائفها وطريقة تثبيتها والنماذج المدرجة فيها وخادمها المتوافق مع OpenAI والأدوات التي تُقارن بها.',
     metaDescription: 'MLX-Audio مكتبة Python مجانية (MIT) لتحويل النص إلى كلام والتعرف على الكلام واستنساخ الصوت محليًا على Apple Silicon. التثبيت والنماذج وخادم API.',
     readTime: '9 دقائق للقراءة',
     targetKeywords: [
@@ -1530,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'التعرف على الكلام محليًا على Apple Silicon',
       'MLX-Audio مقابل Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audio مكتبة Python مجانية ومفتوحة المصدر (MIT) من مستخدم GitHub بلاتزي (Blaizzy)، تشغّل نماذج الكلام محليًا على أجهزة Mac بشرائح Apple Silicon عبر إطار MLX من Apple: تحويل النص إلى كلام، والتعرف على الكلام، وتحويل الكلام إلى كلام، وتوليد الموسيقى.** يُثبَّت بالأمر `pip install mlx-audio` ويوفر أداة لسطر الأوامر وواجهة Python وخادم REST متوافقًا مع OpenAI. يتطلب جهاز Mac بشريحة Apple Silicon وطرفية؛ ولا يوجد مثبّت رسومي.',
+    leadAnswerBlock: '**MLX-Audio مكتبة Python مجانية ومفتوحة المصدر (MIT) من Neywa Labs، تشغّل نماذج الكلام محليًا على أجهزة Mac بشرائح Apple Silicon عبر إطار MLX من Apple: تحويل النص إلى كلام، والتعرف على الكلام، وتحويل الكلام إلى كلام، وتوليد الموسيقى.** يُثبَّت بالأمر `pip install mlx-audio` ويوفر أداة لسطر الأوامر وواجهة Python وخادم REST متوافقًا مع OpenAI. يتطلب جهاز Mac بشريحة Apple Silicon وطرفية؛ ولا يوجد مثبّت رسومي.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو MLX-Audio وكم تبلغ تكلفته؟',
@@ -1540,9 +1547,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تُحمَّل النماذج باسم مستودعها على Hugging Face، لذا تُنزَّل المكتبة والنماذج بشكل منفصل',
           'يعمل على Apple Silicon فقط، لأن MLX يستهدف إطار Metal للرسوميات من Apple',
           'يوفر واجهة سطر أوامر وواجهة Python وخادمًا متوافقًا مع OpenAI وواجهة ويب للتطوير',
-          'أحدث إصدار: v0.6.1 نُشر في 20 أكتوبر 2026',
+          'أحدث إصدار: v0.6.10 نُشر في 7 ديسمبر 2026',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1567,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'يمتلك MLX-Audio ‏([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)) أكثر من ' + st.ar('mlx-audio', 'bare') + ' نجمة على GitHub، وأُنشئ مستودعه في نوفمبر 2024',
-          'كان آخر نشاط في المستودع في 23 أكتوبر 2026، بعد ثلاثة أيام من إصدار v0.6.1',
+          'كان آخر نشاط في المستودع في 10 ديسمبر 2026، بعد ثلاثة أيام من إصدار v0.6.10',
           'شيفرة المكتبة برخصة MIT؛ ويحتفظ كل نموذج كلام برخصته الخاصة، فراجع بطاقة النموذج قبل الاستخدام التجاري',
           'تتطلب صيغ الإخراج غير WAV تثبيت ffmpeg بشكل منفصل',
           'لم تشغّل PromptQuorum أداة MLX-Audio لهذه المراجعة؛ وكل ما يلي مستمد من ملف README والتوثيق الخاصين بالمشروع',
@@ -1579,11 +1586,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'ما هو MLX-Audio؟',
-        content: '**يحوّل MLX-Audio إطار MLX من Apple إلى صندوق أدوات للكلام.** توفر حزمة واحدة أوامر ودوال Python تجلب نموذج كلام من Hugging Face وتشغّله على وحدة الرسوميات في Mac عبر Metal ثم تعيد صوتًا أو نصًا. يصفه ملف README بأنه "the best audio processing library built on Apple\'s MLX framework"، وهذا توصيف المشروع لنفسه وليس تصنيفًا مستقلًا.',
+        content: '**يحوّل MLX-Audio إطار MLX من Apple إلى صندوق أدوات للكلام.** توفر حزمة واحدة أوامر ودوال Python تجلب نموذج كلام من Hugging Face وتشغّله على وحدة الرسوميات في Mac عبر Metal ثم تعيد صوتًا أو نصًا. يصفه ملف README بعبارة "Run audio models on Apple Silicon"، وهذه صياغة المشروع نفسه وليست تقييمًا مستقلًا.',
         items: [
           'نوع المنتج: مكتبة Python لها نقاط دخول في سطر الأوامر مثل `mlx_audio.tts.generate` و`mlx_audio.server`، وليست تطبيق سطح مكتب قابلًا للتنزيل',
-          'المسؤول عن الصيانة: مستخدم GitHub بلاتزي (Blaizzy) مع مساهمين من المجتمع؛ ولم يُعثر على شركة أو صفحة أسعار أو إصدار تجاري',
-          'المستودع والتوثيق: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) و[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          'المسؤول عن الصيانة: Neywa Labs، التي يصفها README بأنها "the local AI company behind Nativ"، مع مساهمين من المجتمع؛ وأصبح المستودع الآن ضمن مؤسسة GitHub باسم Neywa-Labs ولم يُعثر على إصدار مدفوع للمكتبة',
+          'المستودع والتوثيق: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) و[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           'مشروع ذو صلة: يوفر [mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift) تحويل النص إلى كلام على الجهاز لتطبيقات macOS وiOS',
           'استخدامه في مشاريع أخرى: بحسب [مراجعة vllm-mlx](/ar/power-local-llm/vllm-mlx-review)، يعتمد vllm-mlx على mlx-audio في ميزاته الصوتية',
         ],
@@ -1594,12 +1601,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ماذا يمكنك أن تفعل بـ MLX-Audio؟',
         content: 'يقسّم ملف README النماذج المدعومة إلى تحويل النص إلى كلام، والتعرف على الكلام، وكشف النشاط الصوتي، وتحويل الكلام، وتوليد الموسيقى. وهذا ما تفعله كل مجموعة بحسب جداول النماذج في المشروع.',
         items: [
-          '**تحويل النص إلى كلام** — نحو أربعٍ وعشرين عائلة نماذج، منها Kokoro وQwen3-TTS وChatterbox وVoxCPM2 وHiggs Audio وVoxtral TTS وOmniVoice',
+          '**تحويل النص إلى كلام** — نحو 30 مُدخلة نماذج، منها Kokoro وQwen3-TTS وChatterbox وVoxCPM2 وHiggs Audio وVoxtral TTS وOmniVoice',
           '**استنساخ الصوت وتصميمه** — تقبل عدة نماذج تسجيلًا مرجعيًا (مثل `--ref_audio` مع CSM)، وبعضها ينشئ صوتًا من وصف نصي',
           '**التعرف على الكلام** — Whisper وParakeet وQwen3-ASR ونماذج Nemotron المتدفقة من NVIDIA؛ ويضيف VibeVoice-ASR تسميات المتحدثين والطوابع الزمنية لتسجيلات تصل إلى 60 دقيقة',
           '**كشف النشاط الصوتي والمتحدثين** — Silero VAD ونماذج فصل المتحدثين Sortformer وNemotron',
           '**تحويل الكلام** — فصل المصادر (SAM-Audio) وإزالة الضوضاء (DeepFilterNet وMossFormer2) والمحادثة الصوتية ثنائية الاتجاه (NemotronLabs VoiceChat)',
-          '**توليد الموسيقى** — MiniMax Music 3 لأغانٍ بكلمات بجودة ستريو 44.1 kHz',
+          '**توليد الموسيقى** — MiniMax Music 3 لأغانٍ بكلمات وStable Audio 3 للمؤثرات الصوتية أو الموسيقى، كلاهما بجودة ستريو 44.1 kHz',
+          '**من الفيديو إلى الصوت** — يضيف HunyuanVideo-Foley مؤثرات صوتية متزامنة مع الفيديو بتردد 48 kHz',
           '**البث وضبط السرعة** — يشغّل `--stream` الصوت أثناء توليده، وتقبل النماذج الداعمة معامل سرعة',
           '**التكميم** — يقلّص `python -m mlx_audio.convert` النماذج إلى 3 أو 4 أو 6 أو 8 بت أو MXFP4 لتنزيلات أصغر واستهلاك أقل للذاكرة',
         ],
@@ -1627,9 +1635,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'تثبيت MLX-Audio',
-        content: '**يُثبَّت MLX-Audio من سطر الأوامر؛ ولا يوجد ملف `.dmg` ولا مثبّت آخر.** أسهل طريقة هي أمر pip واحد، لذا يلزم وجود طرفية وPython بإصدار 3.10 أو أحدث.',
+        content: '**يُثبَّت MLX-Audio من سطر الأوامر؛ ولا يوجد ملف `.dmg` ولا مثبّت آخر.** أسهل طريقة هي أمر pip واحد، لذا يلزم وجود طرفية وPython بإصدار 3.11 أو أحدث.',
         rows: [
-          { 'المصدر': 'الموقع (التوثيق)', 'الرابط': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { 'المصدر': 'الموقع (التوثيق)', 'الرابط': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { 'المصدر': 'التثبيت (pip)', 'الرابط': '`pip install mlx-audio`' },
           { 'المصدر': 'التثبيت (uv، أدوات سطر الأوامر فقط)', 'الرابط': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { 'المصدر': 'مستودع GitHub (الشيفرة المصدرية، MIT)', 'الرابط': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -1643,7 +1651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio: الترخيص والسعر',
-        content: '**MLX-Audio مجاني.** لا يوجد حساب ولا مفتاح ترخيص ولا خطة مدفوعة ولا حد للاستخدام، ولا يذكر README ولا التوثيق إصدارًا تجاريًا.',
+        content: '**MLX-Audio مجاني.** لا يوجد حساب ولا مفتاح ترخيص ولا خطة مدفوعة ولا حد للاستخدام، ولا يصف README إصدارًا مدفوعًا للمكتبة، لكنه يشير إلى Nativ، منتج المسؤول عن الصيانة نفسه، وهو ما لم تفحصه هذه المراجعة.',
         items: [
           'المكتبة مرخّصة بـ MIT التي تتيح الاستخدام التجاري والتعديل وإعادة التوزيع مع الإبقاء على إشعار الترخيص',
           'تُنزَّل نماذج الكلام بشكل منفصل ولكل منها رخصته الخاصة، وبعضها أكثر تقييدًا من MIT؛ فاقرأ بطاقة كل نموذج قبل استخدامه في منتج',
@@ -1671,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'تستخدم Windows أو Linux أو جهاز Mac بمعالج Intel حيث لا يعمل MLX-Audio؛ جرّب [faster-whisper](/ar/power-local-llm/faster-whisper-review) أو [Piper](/ar/power-local-llm/piper-tts-review)',
               'تفضّل تطبيق تفريغ جاهزًا بالنقر بدلًا من مكتبة؛ انظر [MacWhisper](/ar/power-local-llm/macwhisper-review)',
-              'تحتاج منتجًا مدعومًا من شركة بعقد دعم، وهو ما لا يقدمه هذا المشروع المستقل',
+              'تحتاج منتجًا مدعومًا من شركة بعقد دعم، وهو ما لا يقدمه README لـ MLX-Audio',
             ],
           },
         ],
@@ -1705,8 +1713,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المصادر',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'Blaizzy/mlx-audio على GitHub', description: 'مستودع الشيفرة المصدرية برخصة MIT مع README الذي يصف النماذج والتثبيت والخادم.' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'توثيق MLX-Audio', description: 'موقع توثيق المشروع: أدلة وصفحات النماذج ومرجع API.' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio على PyPI', description: 'صفحة حزمة Python مع الإصدار v0.6.1.' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'توثيق MLX-Audio', description: 'موقع توثيق المشروع: أدلة وصفحات النماذج ومرجع API.' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'mlx-audio على PyPI', description: 'صفحة حزمة Python مع الإصدار v0.6.10.' },
         ],
       },
       relatedReading: {
@@ -1726,15 +1734,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/mlx-audio-review-hero-ko.webp',
     theme: 'Overview & Reference',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-23',
+    next_refresh_due: '2027-06-11',
     publishDate: '2026-10-23',
-    dateModified: '2026-10-23',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Python, 명령줄 또는 OpenAI 호환 API로 음성 합성·음성 인식·음성 모델을 Apple 실리콘 Mac에서 로컬로 실행하려는 개발자와 파워 유저',
     primaryTerm: 'MLX-Audio',
     title: 'MLX-Audio 리뷰: Apple 실리콘의 로컬 음성·오디오 모델',
     seoTitle: 'MLX-Audio 리뷰: Mac 로컬 음성 합성·인식',
-    intro: 'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), 문서는 [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/))는 MIT 라이선스의 무료 Python 라이브러리이자 명령줄 도구로, Apple의 [MLX](https://github.com/ml-explore/mlx) 프레임워크를 통해 Apple 실리콘 Mac에서 음성 합성, 음성 인식, 음성 변환, 음악 생성 모델을 실행합니다. 이 리뷰에서는 기능, 설치 방법, 목록에 오른 모델, OpenAI 호환 서버, 비교할 만한 도구를 다룹니다.',
+    intro: 'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio), 문서는 [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/))는 MIT 라이선스의 무료 Python 라이브러리이자 명령줄 도구로, Apple의 [MLX](https://github.com/ml-explore/mlx) 프레임워크를 통해 Apple 실리콘 Mac에서 음성 합성, 음성 인식, 음성 변환, 음악 생성 모델을 실행합니다. 이 리뷰에서는 기능, 설치 방법, 목록에 오른 모델, OpenAI 호환 서버, 비교할 만한 도구를 다룹니다.',
     metaDescription: 'MLX-Audio는 Apple 실리콘용 무료 Python 라이브러리(MIT)로 로컬 음성 합성, 음성 인식, 음성 복제를 지원합니다. 설치, 모델, API 서버를 소개합니다.',
     readTime: '9분 읽기',
     targetKeywords: [
@@ -1744,7 +1752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple 실리콘 로컬 음성 인식',
       'MLX-Audio vs Whisper',
     ],
-    leadAnswerBlock: '**MLX-Audio는 GitHub 사용자 Blaizzy가 만든 무료 오픈소스(MIT) Python 라이브러리로, Apple의 MLX 프레임워크를 통해 Apple 실리콘 Mac에서 음성 모델을 로컬로 실행합니다. 음성 합성, 음성 인식, 음성 변환, 음악 생성을 지원합니다.** `pip install mlx-audio`로 설치하며, 명령줄 도구, Python API, OpenAI 호환 REST 서버를 제공합니다. Apple 실리콘 Mac과 터미널이 필요하고, 그래픽 설치 프로그램은 없습니다.',
+    leadAnswerBlock: '**MLX-Audio는 Neywa Labs가 만든 무료 오픈소스(MIT) Python 라이브러리로, Apple의 MLX 프레임워크를 통해 Apple 실리콘 Mac에서 음성 모델을 로컬로 실행합니다. 음성 합성, 음성 인식, 음성 변환, 음악 생성을 지원합니다.** `pip install mlx-audio`로 설치하며, 명령줄 도구, Python API, OpenAI 호환 REST 서버를 제공합니다. Apple 실리콘 Mac과 터미널이 필요하고, 그래픽 설치 프로그램은 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'MLX-Audio란 무엇이며 비용은 얼마입니까?',
@@ -1754,9 +1762,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '모델은 Hugging Face 저장소 이름으로 불러오므로 라이브러리와 모델은 별도로 내려받습니다',
           'MLX가 Apple의 Metal GPU 프레임워크를 대상으로 하므로 Apple 실리콘 전용입니다',
           'CLI, Python API, OpenAI 호환 서버, 개발용 웹 UI를 제공합니다',
-          '최신 릴리스: v0.6.1(2026년 10월 20일 게시)',
+          '최신 릴리스: v0.6.10(2026년 12월 7일 게시)',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1781,7 +1789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'MLX-Audio([github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio))는 GitHub 스타가 ' + st.ko('mlx-audio', 'bare') + '개 넘고, 저장소는 2024년 11월에 만들어졌습니다',
-          '저장소의 가장 최근 활동은 2026년 10월 23일로, v0.6.1 릴리스 사흘 뒤입니다',
+          '저장소의 가장 최근 활동은 2026년 12월 10일로, v0.6.10 릴리스 사흘 뒤입니다',
           '라이브러리 코드는 MIT이며, 각 음성 모델은 자체 라이선스를 유지하므로 상업적 사용 전에 모델 카드를 확인하십시오',
           'WAV 이외의 출력 형식에는 ffmpeg를 별도로 설치해야 합니다',
           'PromptQuorum은 이 리뷰를 위해 MLX-Audio를 직접 실행하지 않았으며, 아래 내용은 모두 프로젝트의 README와 문서에 근거합니다',
@@ -1793,11 +1801,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-mlx-audio',
         title: 'MLX-Audio란?',
-        content: '**MLX-Audio는 Apple의 MLX 프레임워크를 음성 도구 상자로 바꿉니다.** 하나의 패키지가 Hugging Face에서 음성 모델을 가져와 Metal을 통해 Mac의 GPU에서 실행하고, 오디오나 텍스트를 돌려주는 명령과 Python 함수를 제공합니다. README는 이를 "the best audio processing library built on Apple\'s MLX framework"라고 소개하는데, 이는 프로젝트 자체의 포지셔닝이며 독립적인 순위가 아닙니다.',
+        content: '**MLX-Audio는 Apple의 MLX 프레임워크를 음성 도구 상자로 바꿉니다.** 하나의 패키지가 Hugging Face에서 음성 모델을 가져와 Metal을 통해 Mac의 GPU에서 실행하고, 오디오나 텍스트를 돌려주는 명령과 Python 함수를 제공합니다. README는 이를 "Run audio models on Apple Silicon"이라고 설명하는데, 이는 프로젝트 자체의 표현이며 독립적인 평가가 아닙니다.',
         items: [
           '제품 유형: `mlx_audio.tts.generate`, `mlx_audio.server` 같은 명령줄 진입점을 가진 Python 라이브러리이며, 내려받는 데스크톱 앱이 아닙니다',
-          '관리자: GitHub 사용자 Blaizzy와 커뮤니티 기여자. 회사, 가격 페이지, 상용 에디션은 발견되지 않았습니다',
-          '저장소와 문서: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) 및 [blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)',
+          '관리자: README가 "the local AI company behind Nativ"라고 부르는 Neywa Labs와 커뮤니티 기여자. 저장소는 이제 GitHub 조직 Neywa-Labs에 있으며 라이브러리의 유료 에디션은 발견되지 않았습니다',
+          '저장소와 문서: [github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio) 및 [neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)',
           '관련 프로젝트: [mlx-audio-swift](https://github.com/Blaizzy/mlx-audio-swift)는 macOS와 iOS 앱에 온디바이스 음성 합성을 제공합니다',
           '다른 곳에서의 사용: [vllm-mlx 리뷰](/ko/power-local-llm/vllm-mlx-review)에 따르면 vllm-mlx는 오디오 기능에 mlx-audio를 기반으로 합니다',
         ],
@@ -1808,12 +1816,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MLX-Audio로 할 수 있는 일',
         content: 'README는 지원 모델을 음성 합성, 음성 인식, 음성 활동 감지, 음성 변환, 음악 생성으로 나눕니다. 프로젝트의 모델 표에 따라 각 그룹의 역할을 설명합니다.',
         items: [
-          '**음성 합성** — Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS, OmniVoice 등 약 24개 모델 계열',
+          '**음성 합성** — Kokoro, Qwen3-TTS, Chatterbox, VoxCPM2, Higgs Audio, Voxtral TTS, OmniVoice 등 약 30개 모델 항목',
           '**목소리 복제와 목소리 설계** — 여러 모델이 참조 녹음을 받으며(예: CSM의 `--ref_audio`), 일부는 텍스트 설명으로 목소리를 만듭니다',
           '**음성 인식** — Whisper, Parakeet, Qwen3-ASR, NVIDIA의 스트리밍 모델 Nemotron. VibeVoice-ASR은 최대 60분 녹음에 화자 라벨과 타임스탬프를 추가합니다',
           '**음성 활동 및 화자 감지** — Silero VAD와 Sortformer, Nemotron 화자 분리 모델',
           '**음성 변환** — 음원 분리(SAM-Audio), 잡음 제거(DeepFilterNet, MossFormer2), 전이중 음성 대화(NemotronLabs VoiceChat)',
-          '**음악 생성** — 가사가 있는 노래를 44.1 kHz 스테레오로 만드는 MiniMax Music 3',
+          '**음악 생성** — 가사가 있는 노래를 만드는 MiniMax Music 3와 효과음이나 음악을 만드는 Stable Audio 3(모두 44.1 kHz 스테레오)',
+          '**비디오-오디오 변환** — 영상에 맞춰 효과음을 48 kHz로 추가하는 HunyuanVideo-Foley',
           '**스트리밍과 속도 조절** — `--stream`은 생성하는 동안 오디오를 재생하며, 지원하는 모델은 속도 매개변수를 받습니다',
           '**양자화** — `python -m mlx_audio.convert`로 모델을 3, 4, 6, 8비트 또는 MXFP4로 줄여 다운로드 크기와 메모리 사용량을 낮춥니다',
         ],
@@ -1841,9 +1850,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloadLinks: {
         id: 'download-links',
         title: 'MLX-Audio 설치',
-        content: '**MLX-Audio는 명령줄에서 설치하며, `.dmg` 같은 설치 프로그램은 없습니다.** 가장 쉬운 방법은 pip 명령 한 줄이므로 터미널과 Python 3.10 이상이 필요합니다.',
+        content: '**MLX-Audio는 명령줄에서 설치하며, `.dmg` 같은 설치 프로그램은 없습니다.** 가장 쉬운 방법은 pip 명령 한 줄이므로 터미널과 Python 3.11 이상이 필요합니다.',
         rows: [
-          { '출처': '웹사이트(문서)', '링크': '[blaizzy.github.io/mlx-audio](https://blaizzy.github.io/mlx-audio/)' },
+          { '출처': '웹사이트(문서)', '링크': '[neywa-labs.github.io/mlx-audio](https://neywa-labs.github.io/mlx-audio/)' },
           { '출처': '설치(pip)', '링크': '`pip install mlx-audio`' },
           { '출처': '설치(uv, 명령줄 도구만)', '링크': '`uv tool install --force mlx-audio --prerelease=allow`' },
           { '출처': 'GitHub 저장소(소스 코드, MIT)', '링크': '[github.com/Blaizzy/mlx-audio](https://github.com/Blaizzy/mlx-audio)' },
@@ -1857,7 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'mlx-audio-pricing',
         title: 'MLX-Audio 라이선스와 가격',
-        content: '**MLX-Audio는 무료입니다.** 계정, 라이선스 키, 유료 요금제, 사용 한도가 없으며 README와 문서에도 상용 에디션에 대한 언급이 없습니다.',
+        content: '**MLX-Audio는 무료입니다.** 계정, 라이선스 키, 유료 요금제, 사용 한도가 없으며 README에는 라이브러리의 유료 에디션에 대한 설명이 없지만 관리자 자신의 제품인 Nativ를 안내하며, 이 리뷰는 Nativ를 살펴보지 않았습니다.',
         items: [
           '라이브러리는 MIT 라이선스로, 라이선스 고지를 유지하면 상업적 사용, 수정, 재배포가 가능합니다',
           '음성 모델은 별도로 내려받으며 각자의 라이선스를 가집니다. MIT보다 엄격한 경우도 있으므로 제품에 쓰기 전에 모델 카드를 읽으십시오',
@@ -1885,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             list: [
               'Windows, Linux 또는 Intel Mac을 쓴다(MLX-Audio는 실행되지 않습니다). [faster-whisper](/ko/power-local-llm/faster-whisper-review)나 [Piper](/ko/power-local-llm/piper-tts-review)를 시도해 보십시오',
               '라이브러리가 아니라 클릭으로 쓰는 받아쓰기 앱을 원한다. [MacWhisper](/ko/power-local-llm/macwhisper-review)를 참고하십시오',
-              '공급업체의 지원 계약이 있는 제품이 필요하다. 이 독립 프로젝트는 제공하지 않습니다',
+              '공급업체의 지원 계약이 있는 제품이 필요하다. README는 MLX-Audio에 대해 이를 제공하지 않습니다',
             ],
           },
         ],
@@ -1919,8 +1928,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '출처',
         links: [
           { url: 'https://github.com/Blaizzy/mlx-audio', title: 'GitHub의 Blaizzy/mlx-audio', description: 'MIT 라이선스 소스 저장소이며, 모델·설치·서버를 설명하는 README가 있습니다.' },
-          { url: 'https://blaizzy.github.io/mlx-audio/', title: 'MLX-Audio 문서', description: '프로젝트 문서 사이트: 가이드, 모델 페이지, API 레퍼런스.' },
-          { url: 'https://pypi.org/project/mlx-audio/', title: 'PyPI의 mlx-audio', description: 'v0.6.1 릴리스가 올라 있는 Python 패키지 페이지.' },
+          { url: 'https://neywa-labs.github.io/mlx-audio/', title: 'MLX-Audio 문서', description: '프로젝트 문서 사이트: 가이드, 모델 페이지, API 레퍼런스.' },
+          { url: 'https://pypi.org/project/mlx-audio/', title: 'PyPI의 mlx-audio', description: 'v0.6.10 릴리스가 올라 있는 Python 패키지 페이지.' },
         ],
       },
       relatedReading: {
