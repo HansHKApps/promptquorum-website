@@ -15,8 +15,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-en.webp",
     "title": "Frankly AI Review: iPhone Chat App With Downloadable On-Device Models",
@@ -297,7 +297,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Can I use my own models?",
             "a": "With Pro, yes: you paste a Hugging Face model or GGUF file link and the app imports compatible models, showing file size and RAM guidance first."
-          }
+          },
+          {
+            "q": "Has Frankly AI changed since the last check?",
+            "a": "Not as of 11 December 2026. The [App Store listing](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146) still shows version 1.10, released on 19 October 2026, so there is no newer release and no stale-project warning applies. The US storefront now shows 8 ratings with an average of 3.0 (7 ratings when this review was written), still a very small sample. The price and in-app purchase details in this review were not re-read.",
+          },
         ]
       },
       "verdict": {
@@ -335,7 +339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/power-local-llm/frankly-ai-review",
       "inLanguage": "en",
       "datePublished": "2026-10-24",
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -400,8 +404,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-de.webp",
     "title": "Frankly-AI-Rezension: iPhone-Chat-App mit ladbaren Modellen auf dem Gerät",
@@ -682,7 +686,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Kann ich eigene Modelle verwenden?",
             "a": "Mit Pro ja: Sie fügen den Link zu einem Hugging-Face-Modell oder einer GGUF-Datei ein, und die App importiert kompatible Modelle und zeigt vorher Dateigröße und RAM-Hinweise."
-          }
+          },
+          {
+            "q": "Hat sich Frankly AI seit der letzten Prüfung verändert?",
+            "a": "Stand 11. Dezember 2026 nicht. Der [App-Store-Eintrag](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146) zeigt weiterhin Version 1.10 vom 19. Oktober 2026; es gibt also keine neuere Version, und eine Warnung für veraltete Projekte entfällt. Im US-Store stehen jetzt 8 Bewertungen mit einem Durchschnitt von 3,0 (beim Verfassen dieser Besprechung waren es 7), weiterhin eine sehr kleine Stichprobe. Preis- und In-App-Kauf-Angaben dieser Besprechung wurden nicht erneut gelesen.",
+          },
         ]
       },
       "verdict": {
@@ -717,8 +725,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-es.webp",
     "title": "Reseña de Frankly AI: app de chat para iPhone con modelos locales descargables",
@@ -999,7 +1007,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Puedo usar mis propios modelos?",
             "a": "Con Pro, sí: pegas el enlace de un modelo de Hugging Face o de un archivo GGUF y la app importa los modelos compatibles, mostrando antes el tamaño del archivo y la orientación sobre la RAM."
-          }
+          },
+          {
+            "q": "¿Ha cambiado Frankly AI desde la última comprobación?",
+            "a": "No a 11 de diciembre de 2026. La [ficha de la App Store](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146) sigue mostrando la versión 1.10, publicada el 19 de octubre de 2026, por lo que no hay una versión más nueva y no se aplica ningún aviso de proyecto abandonado. La tienda de EE. UU. muestra ahora 8 valoraciones con una media de 3,0 (7 cuando se escribió esta reseña), todavía una muestra muy pequeña. Los precios y las compras dentro de la app de esta reseña no se volvieron a leer.",
+          },
         ]
       },
       "verdict": {
@@ -1034,8 +1046,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-fr.webp",
     "title": "Test de Frankly AI : appli de chat iPhone avec modèles locaux à télécharger",
@@ -1316,7 +1328,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Puis-je utiliser mes propres modèles ?",
             "a": "Avec Pro, oui : on colle le lien d’un modèle Hugging Face ou d’un fichier GGUF, et l’appli importe les modèles compatibles en affichant d’abord la taille du fichier et les indications de RAM."
-          }
+          },
+          {
+            "q": "Frankly AI a-t-elle changé depuis la dernière vérification ?",
+            "a": "Pas au 11 décembre 2026. La [fiche App Store](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146) affiche toujours la version 1.10, publiée le 19 octobre 2026 : aucune version plus récente n'existe et aucun avertissement de projet abandonné ne s'applique. La boutique américaine affiche désormais 8 notes avec une moyenne de 3,0 (7 lors de la rédaction de cette fiche), toujours un très petit échantillon. Les prix et les achats intégrés mentionnés n'ont pas été relus.",
+          },
         ]
       },
       "verdict": {
@@ -1351,8 +1367,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-ja.webp",
     "title": "Frankly AIレビュー:端末内モデルをダウンロードして使うiPhoneチャットアプリ",
@@ -1633,7 +1649,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "自分のモデルを使えますか?",
             "a": "Proなら可能です。Hugging FaceのモデルまたはGGUFファイルのリンクを貼ると、アプリが対応モデルをインポートし、先にファイルサイズとRAMの目安を表示します。"
-          }
+          },
+          {
+            "q": "前回の確認以降、Frankly AIに変化はありましたか？",
+            "a": "2026年12月11日時点では変化はありません。[App Storeのページ](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146)は引き続き2026年10月19日公開のバージョン1.10を表示しており、新しいリリースはなく、更新停止の警告も該当しません。米国ストアの評価は現在8件で平均3.0（本レビュー作成時は7件）と、依然としてごく小さな標本です。本レビューの価格とアプリ内課金の記述は再確認していません。",
+          },
         ]
       },
       "verdict": {
@@ -1668,8 +1688,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-pt.webp",
     "title": "Análise do Frankly AI: app de chat para iPhone com modelos locais baixáveis",
@@ -1950,7 +1970,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Posso usar meus próprios modelos?",
             "a": "Com o Pro, sim: você cola o link de um modelo do Hugging Face ou de um arquivo GGUF e o app importa os modelos compatíveis, mostrando antes o tamanho do arquivo e a orientação sobre a RAM."
-          }
+          },
+          {
+            "q": "O Frankly AI mudou desde a última verificação?",
+            "a": "Não em 11 de dezembro de 2026. A [página da App Store](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146) continua mostrando a versão 1.10, lançada em 19 de outubro de 2026, então não há versão mais nova e nenhum aviso de projeto abandonado se aplica. A loja dos EUA mostra agora 8 avaliações com média de 3,0 (7 quando esta análise foi escrita), ainda uma amostra muito pequena. Os preços e as compras no app desta análise não foram relidos.",
+          },
         ]
       },
       "verdict": {
@@ -1985,8 +2009,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-ar.webp",
     "title": "مراجعة Frankly AI: تطبيق دردشة لـ iPhone بنماذج محلية قابلة للتنزيل",
@@ -2267,7 +2291,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "هل يمكنني استخدام نماذجي الخاصة؟",
             "a": "مع Pro نعم: تلصق رابط نموذج من Hugging Face أو ملف GGUF فيستورد التطبيق النماذج المتوافقة ويعرض أولاً حجم الملف وإرشادات الذاكرة (RAM)."
-          }
+          },
+          {
+            "q": "هل تغيّر Frankly AI منذ آخر فحص؟",
+            "a": "ليس حتى 11 ديسمبر 2026. لا تزال [صفحة App Store](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146) تعرض الإصدار 1.10 الصادر في 19 أكتوبر 2026، فلا يوجد إصدار أحدث ولا ينطبق تحذير المشروع المتوقف. يعرض المتجر الأمريكي الآن 8 تقييمات بمتوسط 3.0 (كانت 7 عند كتابة هذه المراجعة)، وهي عينة صغيرة جدًا. لم تُعَد قراءة الأسعار وتفاصيل الشراء داخل التطبيق في هذه المراجعة.",
+          },
         ]
       },
       "verdict": {
@@ -2302,8 +2330,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-zh.webp",
     "title": "Frankly AI 评测：可下载设备端模型的 iPhone 聊天应用",
@@ -2584,7 +2612,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "我可以使用自己的模型吗？",
             "a": "使用 Pro 可以：粘贴 Hugging Face 模型或 GGUF 文件的链接，应用会导入兼容的模型，并先显示文件大小和内存（RAM）建议。"
-          }
+          },
+          {
+            "q": "自上次核查以来，Frankly AI有变化吗？",
+            "a": "截至2026年12月11日没有变化。[App Store页面](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146)仍显示2026年10月19日发布的1.10版本，没有更新的版本，也无需显示项目停更警告。美国商店目前显示8条评分，平均3.0分（撰写本评测时为7条），样本仍然很小。本评测中的价格和应用内购买信息未重新核对。",
+          },
         ]
       },
       "verdict": {
@@ -2619,8 +2651,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
-    "next_refresh_due": "2027-04-24",
+    "dateModified": "2026-12-11",
+    "next_refresh_due": "2027-06-11",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/frankly-ai-review-hero-ko.webp",
     "title": "Frankly AI 리뷰: 온디바이스 모델을 내려받아 쓰는 iPhone 채팅 앱",
@@ -2901,7 +2933,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "내 모델을 쓸 수 있나요?",
             "a": "Pro에서는 가능합니다. Hugging Face 모델 또는 GGUF 파일 링크를 붙여 넣으면 앱이 호환되는 모델을 가져오며, 먼저 파일 크기와 RAM 안내를 보여 줍니다."
-          }
+          },
+          {
+            "q": "지난 확인 이후 Frankly AI에 변화가 있었나요?",
+            "a": "2026년 12월 11일 기준으로는 없습니다. [App Store 페이지](https://apps.apple.com/us/app/frankly-ai-direct-ai-chat/id6766366146)에는 여전히 2026년 10월 19일 출시된 1.10 버전이 표시되어 더 새로운 릴리스가 없고, 개발 중단 경고도 해당되지 않습니다. 미국 스토어에는 이제 평점 8개, 평균 3.0이 표시됩니다(이 리뷰를 쓸 때는 7개). 여전히 매우 작은 표본입니다. 이 리뷰의 가격과 인앱 구매 정보는 다시 확인하지 않았습니다.",
+          },
         ]
       },
       "verdict": {

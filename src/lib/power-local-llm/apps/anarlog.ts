@@ -24,7 +24,7 @@ export const app: ToolRecord = {
   license: 'MIT', // community application; enterprise/ components are source-visible and commercially licensed (README)
   price: 'freemium', // Free plan (on-device and bring-your-own-key); Pro (Cloud) $14/month or $140/year per docs FAQ
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM requirement stated; on-device transcription needs Apple Silicon
-  stars: 9574, // GitHub API read 2026-10-24
+  stars: 10119, // GitHub API read 2026-12-11
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['audio', 'docs'],
@@ -53,7 +53,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/fastrepl/anarlog/releases/tag/desktop_v1.4.31',
   },
   verdict: 'Best for people who want a bot-free meeting notepad with open-source code and a choice between local and cloud AI; limited by built-in local transcription that needs an Apple Silicon Mac, beta Windows and Linux builds, a paid Pro plan for hosted AI, optional telemetry, and transcription and summary quality PromptQuorum could not check.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // newest default-branch commit (GitHub API, read 2026-10-24); latest stable release desktop_v1.4.31 published 2026-10-20
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-11', // newest default-branch commit (GitHub API pushed_at 2026-12-11); latest stable release desktop_v2.0.13 published 2026-12-10
   lastUpstreamUpdateSource: 'https://github.com/fastrepl/anarlog/commits/main',
 }

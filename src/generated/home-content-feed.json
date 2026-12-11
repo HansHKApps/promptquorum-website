@@ -4864,7 +4864,7 @@
     "title": "How to Reduce Prompt Brittleness: 7 Techniques for Reliable Prompts",
     "excerpt": "Prompt brittleness causes silent failures on input changes. Use 7 techniques: structured output, defensive instructions, regression tests, version pinning.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4873,7 +4873,7 @@
     "title": "Prompt-Brittleness reduzieren: 7 Techniken für zuverlässige Prompts",
     "excerpt": "7 Techniken gegen Prompt-Brittleness: Structured Output, Few-Shot-Beispiele, defensive Anweisungen, Regressionstests und Model-Version-Pinning.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4882,7 +4882,7 @@
     "title": "Réduire la Fragilité des Prompts : 7 Techniques pour des Prompts Fiables",
     "excerpt": "7 techniques pour réduire la fragilité des prompts : output structuré, few-shot, instructions défensives, tests de régression et version pinning.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4891,7 +4891,7 @@
     "title": "プロンプトの脆弱性を低減する7つのテクニック",
     "excerpt": "プロンプト脆弱性を減らす7つの手法：構造化出力、Few-Shot例、防御的指示、回帰テスト、モデルバージョン固定。",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4900,7 +4900,7 @@
     "title": "减少Prompt脆弱性：7种可靠Prompt技术",
     "excerpt": "Prompt脆弱性导致生产中的隐形失败。应用7种技术减少脆弱性：结构化输出、Few-Shot示例、防御指令、参数化、回归测试、版本固定、输出验证。",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4909,7 +4909,7 @@
     "title": "Cómo reducir la fragilidad de prompts: 7 técnicas para prompts fiables",
     "excerpt": "7 técnicas para reducir la fragilidad de prompts: salida estructurada, few-shot, instrucciones defensivas, pruebas de regresión y version pinning.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4918,7 +4918,7 @@
     "title": "Como reduzir a fragilidade de prompts: 7 técnicas para prompts confiáveis",
     "excerpt": "7 técnicas para reduzir a fragilidade de prompts: saída estruturada, few-shot, instruções defensivas, testes de regressão e version pinning.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4927,7 +4927,7 @@
     "title": "كيفية تقليل هشاشة الـ ⁨prompt⁩: ⁨7⁩ تقنيات للحصول على ⁨prompts⁩ موثوقة",
     "excerpt": "⁨7⁩ تقنيات لمنع الإخفاقات الصامتة في بيئة الإنتاج: الإخراج المهيكل، وأمثلة ⁨few-shot⁩، والتعليمات الدفاعية، واختبار الانحدار، وتثبيت إصدار النموذج.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -4936,7 +4936,7 @@
     "title": "프롬프트 취약성 줄이기: 신뢰할 수 있는 프롬프트를 위한 7가지 기법",
     "excerpt": "프롬프트 취약성은 입력 변경 시 조용한 실패를 유발합니다. 구조화된 출력, 방어적 지시문, 회귀 테스트, 버전 고정 등 7가지 기법을 적용하십시오.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-engineering/how-to-reduce-prompt-brittleness",
     "cluster": "prompt-engineering"
   },
@@ -7537,7 +7537,7 @@
     "title": "Local LLM on a Laptop: What Runs on 8GB, 16GB & Apple Silicon (2026)",
     "excerpt": "Local LLM on a laptop: what fits in 8 GB, 16 GB and Apple Silicon, estimated tok/s from memory bandwidth, plus thermals, battery and quantization.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7546,7 +7546,7 @@
     "title": "Lokales LLM auf dem Laptop: Was auf 8 GB, 16 GB und Apple Silicon läuft (2026)",
     "excerpt": "Lokales LLM auf dem Laptop: Was in 8 GB, 16 GB und Apple Silicon passt, geschätzte tok/s aus der Speicherbandbreite sowie Thermik, Akku und Quantisierung.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7555,7 +7555,7 @@
     "title": "LLM local sur ordinateur portable : ce qui tourne avec 8 GB, 16 GB et Apple Silicon (2026)",
     "excerpt": "LLM local sur portable : ce qui tient dans 8 GB, 16 GB et Apple Silicon, tok/s estimés d'après la bande passante mémoire, chaleur et batterie.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7564,7 +7564,7 @@
     "title": "ノートパソコンでローカルLLMを動かす：メモリ8GBと16GBとMacの目安（2026）",
     "excerpt": "ノートPCで動くローカルLLMを、8GB・16GB・Apple Silicon別に解説。メモリ帯域から求めた推定tok/s、発熱、バッテリー、量子化もまとめます。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7573,7 +7573,7 @@
     "title": "笔记本电脑运行本地大模型：8GB、16GB内存与Mac能跑什么（2026）",
     "excerpt": "笔记本电脑能跑哪些本地LLM：8 GB、16 GB与Apple Silicon的模型选择，按内存带宽估算的tok/s，以及散热、电池和量化建议。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7582,7 +7582,7 @@
     "title": "LLM local en un portátil: qué funciona con 8 GB, 16 GB y Apple Silicon (2026)",
     "excerpt": "LLM local en un portátil: qué cabe en 8 GB, 16 GB y Apple Silicon, tok/s estimados por ancho de banda de memoria, más térmica, batería y cuantización.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7591,7 +7591,7 @@
     "title": "LLM Local em um Notebook: O Que Roda em 8GB, 16GB e Apple Silicon (2026)",
     "excerpt": "LLM local em notebook: o que cabe em 8 GB, 16 GB e Apple Silicon, tok/s estimados pela largura de banda da memória, além de temperatura e bateria.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7600,7 +7600,7 @@
     "title": "تشغيل LLM محلي على حاسوب محمول: ما يعمل على 8GB و16GB وApple Silicon (2026)",
     "excerpt": "LLM محلي على حاسوب محمول: ما يناسب 8 GB و16 GB وApple Silicon، وtok/s التقديرية من عرض نطاق الذاكرة، مع الحرارة والبطارية والتكميم.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -7609,7 +7609,7 @@
     "title": "노트북에서 로컬 LLM 실행하기: 메모리 8GB, 16GB, 애플 실리콘 (2026)",
     "excerpt": "노트북 로컬 LLM: 8 GB, 16 GB, Apple Silicon에서 실행되는 모델과 메모리 대역폭 기반 추정 tok/s, 발열, 배터리, 양자화까지 정리했습니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/local-llms/local-llm-on-laptop",
     "cluster": "local-llms"
   },
@@ -12073,7 +12073,7 @@
     "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
     "excerpt": "Best local vision models 2026: LLaVA, Qwen-VL, and Llama 3.2 Vision compared for OCR, image analysis, and visual Q&A — no cloud APIs needed.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/local-llms/multimodal-local-llms",
     "cluster": "local-llms"
   },
@@ -23980,7 +23980,7 @@
     "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
     "excerpt": "Ollama does not run on iPad, but a local LLM does: PocketPal AI or Locally AI on-device, Termux on Android, or Ollama on a Mac over Wi-Fi.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -23989,7 +23989,7 @@
     "title": "KI lokal auf Ihrem Tablet ausführen: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
     "excerpt": "Ollama läuft nicht auf dem iPad, ein lokales LLM schon: PocketPal AI oder Locally AI auf dem Gerät, Termux auf Android oder Ollama auf dem Mac per WLAN.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -23998,7 +23998,7 @@
     "title": "Exécuter l'IA localement sur votre tablette : iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
     "excerpt": "Ollama ne tourne pas sur iPad, mais un LLM local oui : PocketPal AI ou Locally AI sur l'appareil, Termux sur Android, ou Ollama sur Mac en Wi-Fi.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -24007,7 +24007,7 @@
     "title": "タブレットでAIをローカル実行：iPad Pro M5・Galaxy Tab S10・OnePlus Pad 2（2026年版）",
     "excerpt": "OllamaはiPadでは動作しませんが、ローカルLLMは使えます。PocketPal AI・Locally AIの端末内実行、AndroidのTermux、MacのOllamaへのWi-Fi接続を解説します。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -24016,7 +24016,7 @@
     "title": "在平板上本地运行AI：iPad Pro M5、Galaxy Tab S10、OnePlus Pad 2（2026）",
     "excerpt": "Ollama 无法在 iPad 上原生运行，但本地大模型可以：设备端用 PocketPal AI 或 Locally AI，安卓用 Termux，或通过 Wi-Fi 连接 Mac 上的 Ollama。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -24025,7 +24025,7 @@
     "title": "Ejecuta IA local en tu tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
     "excerpt": "Ollama no se ejecuta en iPad, pero un LLM local sí: PocketPal AI o Locally AI en el dispositivo, Termux en Android u Ollama en un Mac por Wi-Fi.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -24034,7 +24034,7 @@
     "title": "Execute IA local no seu tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
     "excerpt": "O Ollama não roda no iPad, mas um LLM local sim: PocketPal AI ou Locally AI no aparelho, Termux no Android ou Ollama em um Mac via Wi-Fi.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -24043,7 +24043,7 @@
     "title": "شغّل ذكاءً اصطناعيًا محليًا على لوحيك: ⁨iPad Pro M5⁩ و⁨Galaxy Tab S10⁩ و⁨OnePlus Pad 2⁩ (⁨2026⁩)",
     "excerpt": "لا يعمل Ollama على iPad مباشرةً، لكن النموذج المحلي ممكن: PocketPal AI أو Locally AI على الجهاز، أو Termux على Android، أو Ollama على Mac عبر Wi-Fi.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -24052,7 +24052,7 @@
     "title": "태블릿에서 로컬 AI 실행하기: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
     "excerpt": "Ollama는 iPad에서 직접 실행되지 않지만 로컬 LLM은 가능합니다. PocketPal AI·Locally AI 온디바이스, Android Termux, Mac의 Ollama 원격 연결을 안내합니다.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/run-ai-on-tablet-ipad-android",
     "cluster": "power-local-llm"
   },
@@ -37102,7 +37102,7 @@
     "title": "Private LLM Review: On-Device AI Chat for iPhone, iPad, and Mac",
     "excerpt": "Private LLM review 2026: $4.99 one-time purchase, iPhone/iPad/Mac only, 140+ models, OmniQuant quantization, no subscription. Pricing, privacy, and how it compares to PocketPal AI.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37111,7 +37111,7 @@
     "title": "Private-LLM-Rezension: KI-Chat auf dem Gerät für iPhone, iPad und Mac",
     "excerpt": "Private-LLM-Rezension 2026: 4,99 $ Einmalkauf, nur iPhone/iPad/Mac, 140+ Modelle, OmniQuant-Quantisierung, kein Abo. Preise, Datenschutz und Vergleich mit PocketPal AI.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37120,7 +37120,7 @@
     "title": "Private LLM: test de l'IA embarquée pour iPhone, iPad et Mac",
     "excerpt": "Test de Private LLM 2026 : achat unique à 4,99 $, iPhone/iPad/Mac uniquement, 140+ modèles, quantification OmniQuant, sans abonnement. Prix, confidentialité et comparaison avec PocketPal AI.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37129,7 +37129,7 @@
     "title": "Private LLMレビュー：iPhone・iPad・Mac向けオンデバイスAIチャット",
     "excerpt": "Private LLMレビュー2026：4.99ドルの買い切り、iPhone/iPad/Mac専用、140以上のモデル、OmniQuant量子化、サブスクなし。価格、プライバシー、PocketPal AIとの比較。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37138,7 +37138,7 @@
     "title": "Private LLM评测：iPhone、iPad和Mac的本地设备端AI聊天应用",
     "excerpt": "Private LLM 2026评测：4.99美元一次性购买，仅支持iPhone/iPad/Mac，140多个模型，OmniQuant量化，无订阅。价格、隐私及与PocketPal AI的对比。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37147,7 +37147,7 @@
     "title": "Private LLM: Análisis: Chat de IA en el dispositivo para iPhone, iPad y Mac",
     "excerpt": "Análisis de Private LLM 2026: compra única de 4,99 $, solo iPhone/iPad/Mac, 140+ modelos, cuantización OmniQuant, sin suscripción. Precios, privacidad y comparación con PocketPal AI.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37156,7 +37156,7 @@
     "title": "Private LLM: Análise do chat de IA no dispositivo para iPhone, iPad e Mac",
     "excerpt": "Análise do Private LLM 2026: compra única de US$ 4,99, apenas iPhone/iPad/Mac, 140+ modelos, quantização OmniQuant, sem assinatura. Preços, privacidade e comparação com o PocketPal AI.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37165,7 +37165,7 @@
     "title": "مراجعة Private LLM: محادثة ذكاء اصطناعي على الجهاز لأجهزة iPhone وiPad وMac",
     "excerpt": "مراجعة Private LLM 2026: شراء لمرة واحدة بـ 4.99 دولار، حصري لـ iPhone/iPad/Mac، أكثر من 140 نموذجًا، تكميم OmniQuant، بدون اشتراك. السعر والخصوصية والمقارنة مع PocketPal AI.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -37174,7 +37174,7 @@
     "title": "Private LLM 리뷰: iPhone·iPad·Mac용 온디바이스 AI 챗",
     "excerpt": "Private LLM 2026 리뷰: 4.99달러 일회성 구매, iPhone/iPad/Mac 전용, 140개 이상 모델, OmniQuant 양자화, 구독 없음. 가격, 개인정보 보호, PocketPal AI와의 비교.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/private-llm-review",
     "cluster": "power-local-llm"
   },
@@ -40666,7 +40666,7 @@
     "title": "TokForge Review: Offline Android AI Chat with Roleplay and Image Generation",
     "excerpt": "TokForge review: free offline AI chat for Android with roleplay characters, image generation, voice cloning and a speed leaderboard. Privacy and limits.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40675,7 +40675,7 @@
     "title": "TokForge-Rezension: Offline-KI-Chat für Android mit Rollenspiel und Bildgenerierung",
     "excerpt": "TokForge-Rezension: kostenlose Offline-KI-App für Android mit Rollenspiel, Bildgenerierung, Stimmklonen und Speed-Rangliste. Modelle, Datenschutz, Grenzen.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40684,7 +40684,7 @@
     "title": "Avis TokForge : chat IA hors ligne sur Android avec jeu de rôle et génération d'images",
     "excerpt": "Avis TokForge : appli Android gratuite de chat IA hors ligne avec personnages de jeu de rôle, génération d'images, clonage de voix et classement de vitesse.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40693,7 +40693,7 @@
     "title": "TokForgeレビュー:ロールプレイと画像生成を備えたオフラインのAndroid向けAIチャット",
     "excerpt": "TokForgeレビュー:ロールプレイ、画像生成、音声クローン、速度リーダーボードを備えた、Android向けの無料オフラインAIチャットアプリ。モデル、プライバシー、制約を解説します。",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40702,7 +40702,7 @@
     "title": "TokForge 评测:支持角色扮演与图像生成的 Android 离线 AI 聊天应用",
     "excerpt": "TokForge 评测:一款免费的 Android 离线 AI 聊天应用,含角色扮演、图像生成、声音克隆和速度排行榜。涵盖模型、隐私与局限。",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40711,7 +40711,7 @@
     "title": "Análisis de TokForge: chat de IA offline para Android con juegos de rol e imágenes",
     "excerpt": "Análisis de TokForge: app gratuita de chat de IA offline para Android con personajes de rol, imágenes, voz y ranking de velocidad. Privacidad y límites.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40720,7 +40720,7 @@
     "title": "TokForge: Análise do App de Chat de IA Offline para Android com Roleplay e Imagens",
     "excerpt": "Análise do TokForge: app gratuito de IA offline para Android com roleplay, imagens, clonagem de voz e ranking de velocidade. Privacidade, hardware e limites.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40729,7 +40729,7 @@
     "title": "مراجعة TokForge: دردشة ذكاء اصطناعي دون اتصال لأندرويد مع لعب الأدوار وتوليد الصور",
     "excerpt": "مراجعة TokForge: تطبيق ذكاء اصطناعي مجاني دون اتصال لأندرويد بشخصيات لعب أدوار وتوليد صور واستنساخ صوت ولوحة متصدرين للسرعة. النماذج والخصوصية والقيود.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -40738,7 +40738,7 @@
     "title": "TokForge 리뷰: 롤플레이와 이미지 생성을 갖춘 오프라인 Android AI 채팅 앱",
     "excerpt": "TokForge 리뷰: 롤플레이 캐릭터, 이미지 생성, 음성 복제, 속도 리더보드를 갖춘 무료 오프라인 Android AI 채팅 앱입니다. 지원 엔진과 모델, 하드웨어 요구 사항, 개인정보 처리, 클로즈드 소스라는 한계, 그리고 확인하지 못한 사항까지 출처 기준으로 정리했습니다.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/tokforge-review",
     "cluster": "power-local-llm"
   },
@@ -41071,7 +41071,7 @@
     "title": "Secret AI Review: Private Offline AI Chat for iPhone, Android and Mac",
     "excerpt": "Secret AI review: private offline AI chat for iPhone, Android and Mac with characters, Skills and MCP tools. Free tier, paid plans, source not published.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41080,7 +41080,7 @@
     "title": "Secret AI im Test: Privater Offline-KI-Chat für iPhone, Android und Mac",
     "excerpt": "Secret AI im Test: private Offline-KI-Chat-App für iPhone, Android und Mac mit Charakteren, Skills und MCP-Tools. Gratis mit Limit, Quellcode nicht offen.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41089,7 +41089,7 @@
     "title": "Test de Secret AI : chat IA privé hors ligne sur iPhone, Android et Mac",
     "excerpt": "Test de Secret AI : chat IA privé hors ligne sur iPhone, Android et Mac, avec personnages, Skills et outils MCP. Offre gratuite, code non publié.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41098,7 +41098,7 @@
     "title": "Secret AI レビュー：iPhone・Android・Mac向けのプライベートなオフラインAIチャット",
     "excerpt": "Secret AIレビュー：iPhone・Android・Macで使えるオフラインAIチャット。キャラクター、Skills、MCPツールに対応。無料枠と有料プランあり、ソース非公開。",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41107,7 +41107,7 @@
     "title": "Secret AI 评测：iPhone、Android 和 Mac 上的私密离线 AI 聊天",
     "excerpt": "Secret AI 评测：支持角色、Skills 和 MCP 工具的 iPhone、Android、Mac 私密离线 AI 聊天应用。有免费版和付费方案，源码未公开。",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41116,7 +41116,7 @@
     "title": "Reseña de Secret AI: chat de IA privado y sin conexión para iPhone, Android y Mac",
     "excerpt": "Reseña de Secret AI: app de chat de IA privado y sin conexión para iPhone, Android y Mac con personajes, Skills y MCP. Plan gratuito; código no publicado.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41125,7 +41125,7 @@
     "title": "Análise do Secret AI: chat de IA privado e offline para iPhone, Android e Mac",
     "excerpt": "Análise do Secret AI: app de chat de IA privado e offline para iPhone, Android e Mac, com personagens, Skills e MCP. Plano grátis e pagos; código fechado.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41134,7 +41134,7 @@
     "title": "مراجعة Secret AI: دردشة ذكاء اصطناعي خاصة دون إنترنت على iPhone وAndroid وMac",
     "excerpt": "مراجعة Secret AI: تطبيق دردشة ذكاء اصطناعي خاص دون إنترنت لأجهزة iPhone وAndroid وMac مع شخصيات وSkills وأدوات MCP. نسخة مجانية وشيفرة غير منشورة.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -41143,7 +41143,7 @@
     "title": "Secret AI 리뷰: iPhone, Android, Mac용 비공개 오프라인 AI 채팅",
     "excerpt": "Secret AI 리뷰: 캐릭터, Skills, MCP 도구를 갖춘 iPhone·Android·Mac용 비공개 오프라인 AI 채팅 앱. 무료 플랜과 유료 플랜, 소스는 비공개입니다.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/secret-ai-review",
     "cluster": "power-local-llm"
   },
@@ -45445,7 +45445,7 @@
     "title": "Llamatik Review: Free Open-Source Offline AI Chatbot for Android, iPhone and Desktop",
     "excerpt": "Llamatik review: free, MIT-licensed offline AI chatbot for Android, iPhone and desktop. Models, Firebase analytics, update status and open questions.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45454,7 +45454,7 @@
     "title": "Llamatik-Rezension: Kostenloser Open-Source-Offline-KI-Chatbot für Android, iPhone und Desktop",
     "excerpt": "Llamatik-Rezension: kostenloser, MIT-lizenzierter Offline-KI-Chatbot für Android, iPhone und Desktop. Modelle, Firebase-Analyse, Pflegestand, Lücken.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45463,7 +45463,7 @@
     "title": "Avis Llamatik : chatbot IA gratuit, open source et hors ligne pour Android, iPhone et ordinateur",
     "excerpt": "Avis Llamatik : chatbot IA gratuit, hors ligne et sous licence MIT pour Android, iPhone et ordinateur. Modèles, analytique Firebase et points non vérifiés.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45472,7 +45472,7 @@
     "title": "Llamatikレビュー:Android・iPhone・デスクトップ向けの無料オープンソースのオフラインAIチャット",
     "excerpt": "Llamatikレビュー:Android・iPhone・デスクトップ向けの無料でMITライセンスのオフラインAIチャット。モデル、Firebase分析、更新状況、未確認の点を解説します。",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45481,7 +45481,7 @@
     "title": "Llamatik 评测:适用于 Android、iPhone 和桌面的免费开源离线 AI 聊天应用",
     "excerpt": "Llamatik 评测:免费、MIT 许可的 Android、iPhone 和桌面离线 AI 聊天应用。涵盖模型、Firebase 数据分析、更新状态和尚未确认的问题。",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45490,7 +45490,7 @@
     "title": "Análisis de Llamatik: chat de IA offline, gratuito y de código abierto para Android, iPhone y escritorio",
     "excerpt": "Análisis de Llamatik: chat de IA offline, gratuito y con licencia MIT para Android, iPhone y escritorio. Modelos, analítica de Firebase y dudas abiertas.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45499,7 +45499,7 @@
     "title": "Llamatik: Análise do Chatbot de IA Offline, Gratuito e de Código Aberto para Android, iPhone e Desktop",
     "excerpt": "Análise do Llamatik: chatbot de IA offline, gratuito e com licença MIT para Android, iPhone e computador. Modelos, Firebase, atualizações e dúvidas.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45508,7 +45508,7 @@
     "title": "مراجعة Llamatik: تطبيق دردشة ذكاء اصطناعي مجاني ومفتوح المصدر دون اتصال لأندرويد و iPhone وسطح المكتب",
     "excerpt": "مراجعة Llamatik: تطبيق دردشة مجاني بترخيص MIT يعمل دون اتصال على أندرويد و iPhone وسطح المكتب. النماذج وتحليلات Firebase وحالة التحديث وما لم يتأكد.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -45517,7 +45517,7 @@
     "title": "Llamatik 리뷰: Android·iPhone·데스크톱용 무료 오픈소스 오프라인 AI 챗봇",
     "excerpt": "Llamatik 리뷰: Android, iPhone, 데스크톱용 MIT 라이선스 무료 오프라인 AI 챗봇. 모델, Firebase 분석, 업데이트 현황과 확인되지 않은 점을 다룹니다.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/llamatik-review",
     "cluster": "power-local-llm"
   },
@@ -46498,7 +46498,7 @@
     "title": "Frankly AI Review: iPhone Chat App With Downloadable On-Device Models",
     "excerpt": "Frankly AI review: free iPhone chat app with downloadable on-device models and personas. What the listing and privacy policy do and do not confirm.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46507,7 +46507,7 @@
     "title": "Frankly-AI-Rezension: iPhone-Chat-App mit ladbaren Modellen auf dem Gerät",
     "excerpt": "Frankly-AI-Rezension: kostenlose iPhone-Chat-App mit ladbaren Modellen auf dem Gerät und Personas. Was Eintrag und Datenschutzerklärung belegen.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46516,7 +46516,7 @@
     "title": "Test de Frankly AI : appli de chat iPhone avec modèles locaux à télécharger",
     "excerpt": "Test de Frankly AI : appli de chat iPhone gratuite avec modèles locaux à télécharger et personas. Ce que la fiche et la politique confirment.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46525,7 +46525,7 @@
     "title": "Frankly AIレビュー:端末内モデルをダウンロードして使うiPhoneチャットアプリ",
     "excerpt": "Frankly AIレビュー:端末内モデルとペルソナを備えた無料のiPhoneチャットアプリ。掲載情報、製品ページ、プライバシーポリシーで確認できる点とできない点を解説。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46534,7 +46534,7 @@
     "title": "Frankly AI 评测：可下载设备端模型的 iPhone 聊天应用",
     "excerpt": "Frankly AI 评测：可下载设备端模型、带多种角色的免费 iPhone 聊天应用。商店页面、产品页面和隐私政策能证实什么、不能证实什么。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46543,7 +46543,7 @@
     "title": "Reseña de Frankly AI: app de chat para iPhone con modelos locales descargables",
     "excerpt": "Reseña de Frankly AI: app de chat gratuita para iPhone con modelos locales descargables y personas. Qué confirman la ficha y la política de privacidad.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46552,7 +46552,7 @@
     "title": "Análise do Frankly AI: app de chat para iPhone com modelos locais baixáveis",
     "excerpt": "Análise do Frankly AI: app de chat gratuito para iPhone com modelos locais baixáveis e personas. O que a página da loja e a política confirmam.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46561,7 +46561,7 @@
     "title": "مراجعة Frankly AI: تطبيق دردشة لـ iPhone بنماذج محلية قابلة للتنزيل",
     "excerpt": "مراجعة Frankly AI: تطبيق دردشة مجاني لـ iPhone بنماذج محلية قابلة للتنزيل وشخصيات. ما تؤكده صفحة المتجر وصفحة المنتج وسياسة الخصوصية وما لا تؤكده.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46570,7 +46570,7 @@
     "title": "Frankly AI 리뷰: 온디바이스 모델을 내려받아 쓰는 iPhone 채팅 앱",
     "excerpt": "Frankly AI 리뷰: 온디바이스 모델과 페르소나를 갖춘 무료 iPhone 채팅 앱. 스토어 소개, 제품 페이지, 개인정보 처리방침으로 확인되는 것과 확인되지 않는 것.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/frankly-ai-review",
     "cluster": "power-local-llm"
   },
@@ -46822,7 +46822,7 @@
     "title": "Coil Review: A Mac Agent Harness That Shows Which Model Answered",
     "excerpt": "Coil review: Mac-only on-device agent app with router and worker models, routing receipts and approval-gated folder tools. Price, needs and open questions.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46831,7 +46831,7 @@
     "title": "Coil-Rezension: Ein Mac-Agent-Harness, das zeigt, welches Modell geantwortet hat",
     "excerpt": "Coil-Rezension: Mac-App mit Router- und Worker-Modell auf dem Gerät, Routing-Belegen und Ordner-Werkzeugen mit Freigabe. Preis, Bedarf, offene Punkte.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46840,7 +46840,7 @@
     "title": "Test de Coil : un harnais d’agent pour Mac qui montre quel modèle a répondu",
     "excerpt": "Test de Coil : app Mac avec routeur et modèle de travail sur l’appareil, reçus de routage et dossiers soumis à approbation. Prix, besoins, réserves.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46849,7 +46849,7 @@
     "title": "Coilレビュー：どのモデルが答えたかを示すMac用エージェントハーネス",
     "excerpt": "Coilレビュー：端末上のルーターとワーカーモデル、ルーティングレシート、承認制フォルダツールを備えたMac専用アプリ。価格、必要環境、未確認点。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46858,7 +46858,7 @@
     "title": "Coil 评测：会显示由哪个模型作答的 Mac 智能体框架",
     "excerpt": "Coil 评测：仅限 Mac 的设备端智能体应用，含路由模型与工作模型、路由回执和需审批的文件夹工具。涵盖价格、配置要求、隐私说法与未核实事项。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46867,7 +46867,7 @@
     "title": "Reseña de Coil: un arnés de agentes para Mac que muestra qué modelo respondió",
     "excerpt": "Reseña de Coil: app solo para Mac con enrutador y modelo trabajador locales, recibos de enrutamiento y carpetas con aprobación. Precio y requisitos.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46876,7 +46876,7 @@
     "title": "Análise do Coil: um harness de agentes para Mac que mostra qual modelo respondeu",
     "excerpt": "Análise do Coil: app só para Mac com roteador e modelo de trabalho no dispositivo, recibos de roteamento e pastas com aprovação. Preço e requisitos.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46885,7 +46885,7 @@
     "title": "مراجعة Coil: إطار وكيل لنظام Mac يُظهر أي نموذج أجاب",
     "excerpt": "مراجعة Coil: تطبيق لنظام Mac فقط بنموذج موجّه ونموذج عامل على الجهاز وإيصالات توجيه وأدوات مجلد تتطلب الموافقة. السعر والمتطلبات والنقاط غير المؤكدة.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -46894,7 +46894,7 @@
     "title": "Coil 리뷰: 어떤 모델이 답했는지 보여 주는 Mac용 에이전트 하니스",
     "excerpt": "Coil 리뷰: 기기 내 라우터·워커 모델, 라우팅 영수증, 승인 방식 폴더 도구를 갖춘 Mac 전용 앱. 가격, 요구 사양, 미확인 사항.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/coil-review",
     "cluster": "power-local-llm"
   },
@@ -47389,7 +47389,7 @@
     "title": "SpeechBrain Review: An Open-Source PyTorch Toolkit for Speech and Text",
     "excerpt": "SpeechBrain review: free, Apache-2.0 PyTorch toolkit for speech recognition, speaker recognition and text-to-speech. Install, tasks, privacy, open points.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47398,7 +47398,7 @@
     "title": "SpeechBrain-Rezension: Ein Open-Source-PyTorch-Toolkit für Sprache und Text",
     "excerpt": "SpeechBrain-Rezension: kostenloses Apache-2.0-PyTorch-Toolkit für Spracherkennung und Text-to-Speech. Installation, Aufgaben, Datenschutz, offene Fragen.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47407,7 +47407,7 @@
     "title": "Test de SpeechBrain : une boîte à outils PyTorch open source pour la voix et le texte",
     "excerpt": "Test de SpeechBrain : boîte à outils PyTorch gratuite (Apache-2.0) pour la reconnaissance et la synthèse vocales. Installation, tâches, confidentialité.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47416,7 +47416,7 @@
     "title": "SpeechBrainレビュー：音声とテキストのためのオープンソースPyTorchツールキット",
     "excerpt": "SpeechBrainのレビュー：音声認識・話者認識・音声合成向けの無料Apache-2.0製PyTorchツールキット。インストール、対応タスク、プライバシー、未確認の点を解説します。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47425,7 +47425,7 @@
     "title": "SpeechBrain 评测：面向语音与文本的开源 PyTorch 工具包",
     "excerpt": "SpeechBrain 评测：免费、Apache-2.0 许可的 PyTorch 工具包，用于语音识别、说话人识别和文本转语音。涵盖安装方式、任务范围、隐私及未解问题。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47434,7 +47434,7 @@
     "title": "Reseña de SpeechBrain: un toolkit abierto de PyTorch para voz y texto",
     "excerpt": "Reseña de SpeechBrain: toolkit gratuito Apache-2.0 sobre PyTorch para reconocimiento de voz, de locutor y síntesis de voz. Instalación, tareas y dudas.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47443,7 +47443,7 @@
     "title": "Análise do SpeechBrain: um toolkit aberto em PyTorch para voz e texto",
     "excerpt": "Análise do SpeechBrain: toolkit PyTorch gratuito (Apache-2.0) para reconhecimento de fala e de locutor e text-to-speech. Instalação, tarefas e privacidade.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47452,7 +47452,7 @@
     "title": "مراجعة SpeechBrain: مجموعة أدوات PyTorch مفتوحة المصدر للكلام والنص",
     "excerpt": "مراجعة SpeechBrain: مجموعة أدوات PyTorch مجانية برخصة Apache-2.0 للتعرف على الكلام والمتحدث وتحويل النص إلى كلام. التثبيت والمهام والخصوصية.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47461,7 +47461,7 @@
     "title": "SpeechBrain 리뷰: 음성과 텍스트를 위한 오픈소스 PyTorch 툴킷",
     "excerpt": "SpeechBrain 리뷰: 음성 인식, 화자 인식, 음성 합성을 위한 무료 Apache-2.0 PyTorch 툴킷. 설치, 지원 작업, 개인정보 보호, 미확인 사항을 정리했습니다.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/speechbrain-review",
     "cluster": "power-local-llm"
   },
@@ -47713,7 +47713,7 @@
     "title": "Arynwood MCP Review: A Local AI Workspace in Alpha",
     "excerpt": "Arynwood MCP review: a local-first AI workspace on Ollama for Linux and Windows. Alpha status, unsigned installer, source-available licence and data flows.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47722,7 +47722,7 @@
     "title": "Arynwood-MCP-Rezension: Ein lokaler KI-Arbeitsbereich in der Alpha",
     "excerpt": "Arynwood-MCP-Rezension: lokaler KI-Arbeitsbereich auf Ollama für Linux und Windows. Alpha-Status, unsignierter Installer, Source-Available-Lizenz.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47731,7 +47731,7 @@
     "title": "Test d'Arynwood MCP : un espace de travail IA local en alpha",
     "excerpt": "Test d'Arynwood MCP : espace IA local sur Ollama pour Linux et Windows. Statut alpha, installateur non signé, licence à code source disponible.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47740,7 +47740,7 @@
     "title": "Arynwood MCPレビュー：アルファ版のローカルAIワークスペース",
     "excerpt": "Arynwood MCPのレビュー。Ollama上で動くLinux・Windows向けローカルAIワークスペース。アルファ版、未署名インストーラー、ソース公開型ライセンス、データの流れ。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47749,7 +47749,7 @@
     "title": "Arynwood MCP 评测：处于 Alpha 阶段的本地 AI 工作区",
     "excerpt": "Arynwood MCP 评测：基于 Ollama、面向 Linux 和 Windows 的本地 AI 工作区。Alpha 状态、未签名安装包、源码可见许可证与数据流向。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47758,7 +47758,7 @@
     "title": "Reseña de Arynwood MCP: un espacio de trabajo de IA local en alfa",
     "excerpt": "Reseña de Arynwood MCP: espacio de IA local sobre Ollama para Linux y Windows. Estado alfa, instalador sin firmar y licencia de código disponible.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47767,7 +47767,7 @@
     "title": "Análise do Arynwood MCP: um espaço de trabalho de IA local em alfa",
     "excerpt": "Análise do Arynwood MCP: IA local sobre o Ollama para Linux e Windows. Status alfa, instalador sem assinatura e licença de código disponível.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47776,7 +47776,7 @@
     "title": "مراجعة Arynwood MCP: مساحة عمل ذكاء اصطناعي محلية في مرحلة ألفا",
     "excerpt": "مراجعة Arynwood MCP: مساحة ذكاء اصطناعي محلية على Ollama لنظامي Linux وWindows. حالة ألفا، مثبّت غير موقّع، رخصة المصدر المتاح، وتدفق البيانات.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -47785,7 +47785,7 @@
     "title": "Arynwood MCP 리뷰: 알파 단계의 로컬 AI 워크스페이스",
     "excerpt": "Arynwood MCP 리뷰: Ollama 기반 Linux·Windows용 로컬 AI 워크스페이스. 알파 상태, 서명되지 않은 설치 파일, 소스 공개 라이선스, 데이터 흐름.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/arynwood-mcp-review",
     "cluster": "power-local-llm"
   },
@@ -51520,7 +51520,7 @@
     "title": "Anarlog Review: Open-Source AI Meeting Notes, Formerly Hyprnote",
     "excerpt": "Anarlog review: open-source, bot-free AI meeting notepad, formerly Hyprnote. Records on your device, can run locally on Apple Silicon Macs; untested.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51529,7 +51529,7 @@
     "title": "Anarlog-Rezension: Open-Source-KI-Meetingnotizen, früher Hyprnote",
     "excerpt": "Anarlog-Rezension: quelloffenes KI-Notizbuch für Meetings ohne Bot, früher Hyprnote. Nimmt lokal auf, läuft auf Apple-Silicon-Macs lokal; ungetestet.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51538,7 +51538,7 @@
     "title": "Test d’Anarlog : notes de réunion IA open source, ex-Hyprnote",
     "excerpt": "Test d’Anarlog : bloc-notes IA open source sans robot, ex-Hyprnote. Enregistre sur l’appareil, fonctionne en local sur Mac Apple Silicon ; non testé.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51547,7 +51547,7 @@
     "title": "Anarlogレビュー：旧Hyprnote、オープンソースのAI議事メモ",
     "excerpt": "Anarlogのレビュー。旧Hyprnoteのオープンソース製AI議事メモで、ボット不要。端末内で録音し、Apple SiliconのMacではローカル処理も可能。未検証。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51556,7 +51556,7 @@
     "title": "Anarlog 评测：开源 AI 会议笔记，前身为 Hyprnote",
     "excerpt": "Anarlog 评测：前身为 Hyprnote 的开源 AI 会议笔记，无需会议机器人。在本机录音，Apple Silicon Mac 上可本地处理；未经实测。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51565,7 +51565,7 @@
     "title": "Reseña de Anarlog: notas de reuniones con IA de código abierto, antes Hyprnote",
     "excerpt": "Reseña de Anarlog: bloc de notas con IA de código abierto y sin bot, antes Hyprnote. Graba en tu equipo; en local en Mac con Apple Silicon. Sin probar.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51574,7 +51574,7 @@
     "title": "Análise do Anarlog: notas de reuniões com IA de código aberto, antes Hyprnote",
     "excerpt": "Análise do Anarlog: bloco de notas com IA de código aberto e sem bot, antes Hyprnote. Grava no aparelho; roda local em Macs Apple Silicon. Não testado.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51583,7 +51583,7 @@
     "title": "مراجعة Anarlog: ملاحظات اجتماعات بالذكاء الاصطناعي مفتوحة المصدر، كان اسمه Hyprnote",
     "excerpt": "مراجعة Anarlog: دفتر ملاحظات اجتماعات مفتوح المصدر وبلا بوت، كان Hyprnote. يسجّل على جهازك ويعمل محليًا على Mac بمعالج Apple Silicon؛ لم نختبره.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -51592,7 +51592,7 @@
     "title": "Anarlog 리뷰: 이전 이름 Hyprnote, 오픈소스 AI 회의 노트",
     "excerpt": "Anarlog 리뷰: 이전 이름이 Hyprnote인 오픈소스 AI 회의 노트로 봇이 필요 없습니다. 기기에서 녹음하고 Apple Silicon Mac에서는 로컬 처리도 가능합니다. 미검증.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/anarlog-review",
     "cluster": "power-local-llm"
   },
@@ -52978,7 +52978,7 @@
     "title": "Ensu Review: Free On-Device Chat App from Ente Labs",
     "excerpt": "Ensu review: free, open-source chat app from Ente Labs that runs models on iPhone, Android, Mac, Windows and Linux. Models, privacy and open questions.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -52987,7 +52987,7 @@
     "title": "Ensu-Rezension: Kostenlose KI-Chat-App von Ente Labs für das Gerät",
     "excerpt": "Ensu-Rezension: kostenlose Open-Source-Chat-App von Ente Labs für iPhone, Android, Mac, Windows und Linux. Modelle, Datenschutz, offene Fragen.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -52996,7 +52996,7 @@
     "title": "Test d'Ensu : l'application de chat IA gratuite d'Ente Labs sur l'appareil",
     "excerpt": "Test d'Ensu : app de chat gratuite et open source d'Ente Labs sur iPhone, Android, Mac, Windows et Linux. Modèles, vie privée, zones d'ombre.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -53005,7 +53005,7 @@
     "title": "Ensuレビュー：Ente Labs製の無料オンデバイスAIチャットアプリ",
     "excerpt": "Ensuレビュー：Ente Labsの無料オープンソースのチャットアプリ。iPhone・Android・Mac・Windows・Linuxでモデルを端末内実行。モデル、プライバシー、未確認事項を整理。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -53014,7 +53014,7 @@
     "title": "Ensu 评测：Ente Labs 推出的免费本地 AI 聊天应用",
     "excerpt": "Ensu 评测：Ente Labs 的免费开源聊天应用，在 iPhone、Android、Mac、Windows 和 Linux 上本地运行模型。所用模型、隐私与未解问题。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -53023,7 +53023,7 @@
     "title": "Reseña de Ensu: la app de chat con IA gratuita de Ente Labs en tu dispositivo",
     "excerpt": "Reseña de Ensu: app de chat gratuita y de código abierto de Ente Labs para iPhone, Android, Mac, Windows y Linux. Modelos, privacidad y dudas abiertas.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -53032,7 +53032,7 @@
     "title": "Análise do Ensu: o app de chat com IA gratuito da Ente Labs no seu dispositivo",
     "excerpt": "Análise do Ensu: app de chat gratuito e de código aberto da Ente Labs para iPhone, Android, Mac, Windows e Linux. Modelos, privacidade e dúvidas.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -53041,7 +53041,7 @@
     "title": "مراجعة Ensu: تطبيق دردشة مجاني بالذكاء الاصطناعي على جهازك من Ente Labs",
     "excerpt": "مراجعة Ensu: تطبيق دردشة مجاني ومفتوح المصدر من Ente Labs يشغّل النماذج على iPhone وAndroid وMac وWindows وLinux. النماذج والخصوصية وما بقي دون تحقق.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -53050,7 +53050,7 @@
     "title": "Ensu 리뷰: Ente Labs의 무료 온디바이스 AI 채팅 앱",
     "excerpt": "Ensu 리뷰: Ente Labs의 무료 오픈소스 채팅 앱. iPhone, Android, Mac, Windows, Linux에서 모델을 기기 내 실행합니다. 모델과 개인정보를 정리했습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/ensu-review",
     "cluster": "power-local-llm"
   },
@@ -53302,7 +53302,7 @@
     "title": "Caelum Review: Free Offline AI Chat App for Android",
     "excerpt": "Caelum review: free, closed-source Android chat app that says its AI runs offline, with document questions and optional Brave web search. Limits and risks.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53311,7 +53311,7 @@
     "title": "Caelum-Rezension: Kostenlose Offline-KI-Chat-App für Android",
     "excerpt": "Caelum-Rezension: kostenlose, nicht quelloffene Android-Chat-App, deren KI laut Entwickler offline läuft, mit Dokumentenfragen, optionaler Brave-Suche.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53320,7 +53320,7 @@
     "title": "Avis Caelum : appli de chat IA gratuite hors ligne pour Android",
     "excerpt": "Avis Caelum : appli Android gratuite, à code fermé, dont l'IA serait hors ligne, avec questions sur documents et recherche Brave facultative. Limites.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53329,7 +53329,7 @@
     "title": "Caelumレビュー:Android向けの無料オフラインAIチャットアプリ",
     "excerpt": "Caelumレビュー:AIがオフラインで動くとされる、無料でソース非公開のAndroidチャットアプリ。ドキュメントへの質問とBraveのウェブ検索、制約とリスクを解説します。",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53338,7 +53338,7 @@
     "title": "Caelum 评测：适用于 Android 的免费离线 AI 聊天应用",
     "excerpt": "Caelum 评测：免费闭源的 Android 聊天应用，称其 AI 离线运行，支持文档问答和 Brave 联网搜索。内容基于存档页面，未经实测，并说明局限与风险。",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53347,7 +53347,7 @@
     "title": "Análisis de Caelum: app de chat de IA offline y gratis para Android",
     "excerpt": "Análisis de Caelum: app gratuita de código cerrado para Android que dice ejecutar su IA offline, con documentos y búsqueda opcional en Brave. Riesgos.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53356,7 +53356,7 @@
     "title": "Análise do Caelum: app gratuito de chat de IA offline para Android",
     "excerpt": "Análise do Caelum: app Android grátis e de código fechado que diz rodar a IA offline, com perguntas sobre documentos e busca opcional no Brave. Riscos.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53365,7 +53365,7 @@
     "title": "مراجعة Caelum: تطبيق دردشة ذكاء اصطناعي مجاني دون اتصال لـ Android",
     "excerpt": "مراجعة Caelum: تطبيق دردشة مجاني ومغلق المصدر على Android يقول مطوّره إنه يعمل دون اتصال، مع أسئلة عن المستندات وبحث عبر Brave. القيود والمخاطر.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53374,7 +53374,7 @@
     "title": "Caelum 리뷰: Android용 무료 오프라인 AI 채팅 앱",
     "excerpt": "Caelum 리뷰: AI가 오프라인으로 실행된다는 무료 비공개 소스 Android 채팅 앱. 문서 질문, Brave 웹 검색, 한계와 위험.",
     "publishDate": "2026-10-19",
-    "dateModified": "2026-10-21",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/caelum-review",
     "cluster": "power-local-llm"
   },
@@ -53950,7 +53950,7 @@
     "title": "CompactifAI APP Review: Free Chat App with Offline and Cloud Models",
     "excerpt": "CompactifAI APP review: free iPhone and Android chat app with offline and cloud models. What runs on the phone and what is still unverified.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -53959,7 +53959,7 @@
     "title": "CompactifAI-APP-Rezension: Kostenlose Chat-App mit Offline- und Cloud-Modellen",
     "excerpt": "CompactifAI-APP-Rezension: kostenlose Chat-App für iPhone und Android mit Offline- und Cloud-Modellen. Was läuft auf dem Telefon, was ist ungeprüft?",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -53968,7 +53968,7 @@
     "title": "Test de CompactifAI APP : appli de chat gratuite avec modèles hors ligne et cloud",
     "excerpt": "Test de CompactifAI APP : appli de chat gratuite iPhone et Android, modèles hors ligne et cloud. Ce qui tourne sur le mobile et ce qui reste non vérifié.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -53977,7 +53977,7 @@
     "title": "CompactifAI APPレビュー:オフラインとクラウドのモデルに対応する無料チャットアプリ",
     "excerpt": "CompactifAI APPレビュー:オフラインとクラウドのモデルに対応した無料のiPhone・Androidチャットアプリ。端末上で動く範囲と未検証の点を解説します。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -53986,7 +53986,7 @@
     "title": "CompactifAI APP 评测：支持离线与云端模型的免费聊天应用",
     "excerpt": "CompactifAI APP 评测：Multiverse Computing 推出的免费 iPhone 和 Android 聊天应用，支持离线与云端模型。手机上实际运行什么，哪些尚未核实。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -53995,7 +53995,7 @@
     "title": "Reseña de CompactifAI APP: app de chat gratuita con modelos sin conexión y en la nube",
     "excerpt": "Reseña de CompactifAI APP: app de chat gratuita para iPhone y Android con modelos sin conexión y en la nube. Qué corre en el móvil y qué no se verificó.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -54004,7 +54004,7 @@
     "title": "Análise do CompactifAI APP: app de chat gratuito com modelos offline e na nuvem",
     "excerpt": "Análise do CompactifAI APP: app de chat gratuito para iPhone e Android com modelos offline e na nuvem. O que roda no celular e o que não foi verificado.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -54013,7 +54013,7 @@
     "title": "مراجعة CompactifAI APP: تطبيق دردشة مجاني بنماذج دون اتصال وسحابية",
     "excerpt": "مراجعة CompactifAI APP: تطبيق دردشة مجاني لـ iPhone وAndroid بنماذج دون اتصال وسحابية. ما الذي يعمل على الهاتف وما الذي لم يُتحقق منه.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -54022,7 +54022,7 @@
     "title": "CompactifAI APP 리뷰: 오프라인·클라우드 모델을 쓰는 무료 채팅 앱",
     "excerpt": "CompactifAI APP 리뷰: 오프라인·클라우드 모델을 쓰는 무료 iPhone·Android 채팅 앱. 휴대폰에서 실제로 실행되는 범위와 미검증 사항을 정리했습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/compactifai-app-review",
     "cluster": "power-local-llm"
   },
@@ -54193,7 +54193,7 @@
     "title": "Genva Review: Free On-Device AI Image Generator for iPhone",
     "excerpt": "Genva review: free iPhone and iPad app that generates images on-device after one model download. Features, pricing, privacy label, unverified claims.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54202,7 +54202,7 @@
     "title": "Genva-Rezension: Kostenloser On-Device-Bildgenerator für das iPhone",
     "excerpt": "Genva-Rezension: kostenlose iPhone- und iPad-App erzeugt Bilder nach Modell-Download auf dem Gerät. Funktionen, Preise, Datenschutz, Ungeprüftes.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54211,7 +54211,7 @@
     "title": "Test de Genva : générateur d'images IA gratuit sur l'iPhone",
     "excerpt": "Test de Genva : app gratuite iPhone et iPad qui génère des images sur l'appareil après un téléchargement. Fonctions, tarifs, confidentialité, non vérifié.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54220,7 +54220,7 @@
     "title": "Genvaレビュー：iPhoneで使える無料のオンデバイスAI画像生成アプリ",
     "excerpt": "Genvaレビュー：モデルを一度ダウンロードすればデバイス上で画像を生成できる無料のiPhone・iPadアプリ。機能、料金、プライバシー表示、未確認の点を解説。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54229,7 +54229,7 @@
     "title": "Genva 评测：适用于 iPhone 的免费设备端 AI 图像生成应用",
     "excerpt": "Genva 评测：一次性下载模型后即可在设备上生成图像的免费 iPhone 和 iPad 应用。功能、价格、隐私标签，以及哪些说法未经验证。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54238,7 +54238,7 @@
     "title": "Reseña de Genva: generador de imágenes con IA gratis en el iPhone",
     "excerpt": "Reseña de Genva: app gratis para iPhone y iPad que genera imágenes en el dispositivo tras una descarga. Funciones, precios, privacidad y lo no verificado.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54247,7 +54247,7 @@
     "title": "Análise do Genva: gerador de imagens com IA grátis para iPhone",
     "excerpt": "Análise do Genva: app grátis para iPhone e iPad que gera imagens no aparelho após um download. Recursos, preços, privacidade e o que não foi verificado.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54256,7 +54256,7 @@
     "title": "مراجعة Genva: مولّد صور بالذكاء الاصطناعي مجاني يعمل على جهاز iPhone",
     "excerpt": "مراجعة Genva: تطبيق مجاني لـ iPhone وiPad يولّد الصور على الجهاز بعد تنزيل النموذج مرة واحدة. الميزات والأسعار وملصق الخصوصية وما لم يُتحقق منه.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -54265,7 +54265,7 @@
     "title": "Genva 리뷰: iPhone에서 쓰는 무료 온디바이스 AI 이미지 생성 앱",
     "excerpt": "Genva 리뷰: 모델을 한 번 내려받으면 기기에서 이미지를 생성하는 무료 iPhone·iPad 앱. 기능, 가격, 개인정보 라벨과 확인되지 않은 주장을 정리했습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/genva-review",
     "cluster": "power-local-llm"
   },
@@ -58162,7 +58162,7 @@
     "title": "oMLX Review: Apple Silicon Inference Server With SSD Caching",
     "excerpt": "oMLX (github.com/jundot/omlx): free, open-source MLX server for Macs. Install, SSD cache, distributed mode, latest version, vs mlx-lm and mlx-serve.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58171,7 +58171,7 @@
     "title": "oMLX Review: Inferenzserver für Apple Silicon mit SSD-Caching",
     "excerpt": "oMLX (github.com/jundot/omlx): kostenloser, quelloffener MLX-Server für Macs. SSD-Cache, verteilter Modus, neueste Version, vs. mlx-lm, mlx-serve.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58180,7 +58180,7 @@
     "title": "oMLX Review: serveur d'inférence Apple Silicon avec cache SSD",
     "excerpt": "oMLX (github.com/jundot/omlx) : serveur MLX gratuit, open source, pour Mac. Cache SSD, mode distribué, dernière version, face à mlx-lm et mlx-serve.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58189,7 +58189,7 @@
     "title": "oMLXレビュー：SSDキャッシュ搭載のApple Silicon推論サーバー",
     "excerpt": "oMLX（github.com/jundot/omlx）はMac向けの無料OSSのMLXサーバー。導入方法、SSDキャッシュ、分散推論、最新バージョン、mlx-lm・mlx-serveとの比較を解説します。",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58198,7 +58198,7 @@
     "title": "oMLX评测：带SSD缓存的Apple Silicon推理服务器",
     "excerpt": "oMLX（github.com/jundot/omlx）是面向Mac的免费开源MLX服务器：安装方法、SSD缓存、分布式推理、最新版本，并与mlx-lm、mlx-serve对比。",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58207,7 +58207,7 @@
     "title": "oMLX Review: servidor de inferencia para Apple Silicon con caché en SSD",
     "excerpt": "oMLX (github.com/jundot/omlx): servidor MLX gratuito y open source para Mac. Caché SSD, modo distribuido, última versión, frente a mlx-lm y mlx-serve.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58216,7 +58216,7 @@
     "title": "oMLX Review: servidor de inferência para Apple Silicon com cache em SSD",
     "excerpt": "oMLX (github.com/jundot/omlx): servidor MLX gratuito e open source para Mac. Cache SSD, modo distribuído, versão mais recente, vs. mlx-lm e mlx-serve.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58225,7 +58225,7 @@
     "title": "مراجعة oMLX: خادم استدلال لـ Apple Silicon مع تخزين مؤقت على SSD",
     "excerpt": "oMLX (github.com/jundot/omlx): خادم MLX مجاني ومفتوح المصدر لأجهزة Mac. ذاكرة SSD المؤقتة، الوضع الموزّع، أحدث إصدار، ومقارنة مع mlx-lm وmlx-serve.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -58234,7 +58234,7 @@
     "title": "oMLX 리뷰: SSD 캐싱을 지원하는 Apple Silicon 추론 서버",
     "excerpt": "oMLX(github.com/jundot/omlx)는 Mac용 무료 오픈소스 MLX 서버입니다. 설치 방법, SSD 캐시, 분산 추론, 최신 버전, mlx-lm·mlx-serve 비교를 다룹니다.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/omlx-review",
     "cluster": "power-local-llm"
   },
@@ -61402,7 +61402,7 @@
     "title": "MLX-Audio Review: Local Speech and Audio Models on Apple Silicon",
     "excerpt": "MLX-Audio is a free, MIT-licensed Python library for local text-to-speech, speech-to-text and voice cloning on Apple Silicon. Install, models, API server.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61411,7 +61411,7 @@
     "title": "MLX-Audio im Test: lokale Sprach- und Audiomodelle auf Apple Silicon",
     "excerpt": "MLX-Audio: kostenlose Python-Bibliothek (MIT) für lokale Sprachausgabe, Spracherkennung und Stimmklonen auf Apple Silicon. Installation und Modelle.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61420,7 +61420,7 @@
     "title": "Test de MLX-Audio : modèles vocaux et audio locaux sur Apple Silicon",
     "excerpt": "MLX-Audio : bibliothèque Python gratuite (MIT) pour synthèse vocale, transcription et clonage de voix en local sur Apple Silicon. Installation et modèles.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61429,7 +61429,7 @@
     "title": "MLX-Audioレビュー:Apple Siliconで動くローカル音声モデル",
     "excerpt": "MLX-AudioはApple Silicon向けの無料Pythonライブラリ(MIT)。ローカルでの音声合成、文字起こし、声のクローンに対応。導入方法、モデル、APIサーバーを解説。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61438,7 +61438,7 @@
     "title": "MLX-Audio 评测:Apple 芯片上的本地语音与音频模型",
     "excerpt": "MLX-Audio 是面向 Apple 芯片的免费 Python 库(MIT),支持本地语音合成、语音识别与声音克隆。介绍安装方式、模型与 API 服务器。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61447,7 +61447,7 @@
     "title": "Análisis de MLX-Audio: modelos de voz y audio locales en Apple Silicon",
     "excerpt": "MLX-Audio: biblioteca de Python gratuita (MIT) para síntesis de voz, transcripción y clonación de voz en local con Apple Silicon. Instalación y modelos.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61456,7 +61456,7 @@
     "title": "Análise do MLX-Audio: modelos de voz e áudio locais no Apple Silicon",
     "excerpt": "MLX-Audio: biblioteca Python gratuita (MIT) para síntese de voz, transcrição e clonagem de voz locais no Apple Silicon. Instalação, modelos e servidor.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61465,7 +61465,7 @@
     "title": "مراجعة MLX-Audio: نماذج الكلام والصوت المحلية على Apple Silicon",
     "excerpt": "MLX-Audio مكتبة Python مجانية (MIT) لتحويل النص إلى كلام والتعرف على الكلام واستنساخ الصوت محليًا على Apple Silicon. التثبيت والنماذج وخادم API.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -61474,7 +61474,7 @@
     "title": "MLX-Audio 리뷰: Apple 실리콘의 로컬 음성·오디오 모델",
     "excerpt": "MLX-Audio는 Apple 실리콘용 무료 Python 라이브러리(MIT)로 로컬 음성 합성, 음성 인식, 음성 복제를 지원합니다. 설치, 모델, API 서버를 소개합니다.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/mlx-audio-review",
     "cluster": "power-local-llm"
   },
@@ -62212,7 +62212,7 @@
     "title": "ECC Review: Agent Toolkit for Claude Code and Codex",
     "excerpt": "ECC (ecc-universal) is an MIT-licensed toolkit of agents, skills and hooks for Claude Code and Codex, plus a paid GitHub App. Setup, data flow, pricing.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62221,7 +62221,7 @@
     "title": "ECC Review: Agenten-Toolkit für Claude Code und Codex",
     "excerpt": "ECC ist ein MIT-lizenziertes Toolkit aus Agenten, Skills und Hooks für Claude Code und Codex plus bezahlte GitHub-App. Setup, Datenfluss, Preise.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62230,7 +62230,7 @@
     "title": "Test d'ECC : boîte à outils d'agents pour Claude Code et Codex",
     "excerpt": "ECC est une boîte à outils MIT (agents, skills, hooks) pour Claude Code et Codex, avec une appli GitHub payante. Installation, données, tarifs.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62239,7 +62239,7 @@
     "title": "ECCレビュー：Claude Code・Codex向けエージェントツールキット",
     "excerpt": "ECCはClaude CodeとCodex向けのMITライセンスのツールキットで、有料のGitHubアプリも提供します。セットアップ、データの流れ、料金を解説します。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62248,7 +62248,7 @@
     "title": "ECC 评测：面向 Claude Code 和 Codex 的智能体工具包",
     "excerpt": "ECC 是面向 Claude Code 和 Codex 的 MIT 许可工具包，另有付费 GitHub 应用。本文解析安装方式、数据流向与定价。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62257,7 +62257,7 @@
     "title": "Reseña de ECC: kit de agentes para Claude Code y Codex",
     "excerpt": "ECC es un kit con licencia MIT de agentes, skills y hooks para Claude Code y Codex, con una aplicación de GitHub de pago. Instalación, datos y precios.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62266,7 +62266,7 @@
     "title": "Análise do ECC: kit de agentes para Claude Code e Codex",
     "excerpt": "O ECC é um kit MIT de agentes, skills e hooks para Claude Code e Codex, com app do GitHub pago. Veja instalação, fluxo de dados, limites e preços.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62275,7 +62275,7 @@
     "title": "مراجعة ECC: مجموعة أدوات الوكلاء لـ Claude Code و Codex",
     "excerpt": "ECC مجموعة أدوات بترخيص MIT من وكلاء ومهارات وخطافات لـ Claude Code وCodex، مع تطبيق GitHub مدفوع. نشرح الإعداد وتدفق البيانات والأسعار والحدود.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -62284,7 +62284,7 @@
     "title": "ECC 리뷰: Claude Code·Codex용 에이전트 툴킷",
     "excerpt": "ECC는 Claude Code·Codex용 MIT 라이선스 툴킷이며 유료 GitHub 앱도 제공합니다. 설정 방법, 데이터 흐름, 요금을 정리했습니다.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/ecc-review",
     "cluster": "power-local-llm"
   },
@@ -76792,7 +76792,7 @@
     "title": "The 800W Balcony Solar Standard: EU Harmonization Explained (2027)",
     "excerpt": "France, Austria, Belgium and the Netherlands already allow 800W balcony solar. Germany joined in December 2025; Greece's 2026 decision allows 800 W but bars grid export.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76801,7 +76801,7 @@
     "title": "Der 800-Watt-Balkonkraftwerk-Standard: EU-Harmonisierung erklärt (2027)",
     "excerpt": "Frankreich, Österreich, Belgien und die Niederlande erlauben 800-W-Balkonkraftwerke bereits. Deutschland folgte im Dezember 2025; Griechenland erlaubt 2026 800 W, aber ohne Einspeisung.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/de/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76810,7 +76810,7 @@
     "title": "La norme des 800 W pour le solaire de balcon : l'harmonisation européenne expliquée (2027)",
     "excerpt": "La France, l'Autriche, la Belgique et les Pays-Bas autorisent déjà le solaire de balcon de 800 W. L'Allemagne a suivi en décembre 2025 ; la Grèce autorise 800 W en 2026, sans export réseau.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76819,7 +76819,7 @@
     "title": "800W バルコニー太陽光基準：EU調和の解説（2027年）",
     "excerpt": "フランス、オーストリア、ベルギー、オランダはすでに800Wのバルコニー太陽光を認めています。ドイツは2025年12月に合流し、ギリシャは2026年に800Wを認めつつ逆潮流を禁止しました。",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76828,7 +76828,7 @@
     "title": "800瓦阳台太阳能标准：欧盟统一进程解析（2027年）",
     "excerpt": "法国、奥地利、比利时和荷兰已允许800瓦阳台光伏。德国于2025年12月加入；希腊2026年的决定允许800瓦，但禁止向电网输出。",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76837,7 +76837,7 @@
     "title": "El estándar de 800 W para energía solar de balcón: la armonización de la UE explicada (2027)",
     "excerpt": "Francia, Austria, Bélgica y Países Bajos ya permiten 800 W de energía solar de balcón. Alemania se sumó en diciembre de 2025; Grecia permite 800 W en 2026, pero sin exportar a la red.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/es/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76846,7 +76846,7 @@
     "title": "O padrão de 800 W para energia solar de varanda: a harmonização da UE explicada (2027)",
     "excerpt": "França, Áustria, Bélgica e Países Baixos já permitem 800 W de energia solar de varanda. A Alemanha entrou em dezembro de 2025; a Grécia permite 800 W em 2026, mas sem exportar à rede.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76855,7 +76855,7 @@
     "title": "معيار 800 واط للطاقة الشمسية على الشرفات: شرح التوحيد الأوروبي (2027)",
     "excerpt": "تسمح فرنسا والنمسا وبلجيكا وهولندا بالطاقة الشمسية للشرفات بقدرة 800 واط. انضمت ألمانيا في ديسمبر 2025؛ وتسمح اليونان في 2026 بـ 800 واط لكن دون تصدير للشبكة.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -76864,7 +76864,7 @@
     "title": "800W 발코니 태양광 표준: EU 조화 정책 설명 (2027년)",
     "excerpt": "프랑스, 오스트리아, 벨기에, 네덜란드는 이미 800W 발코니 태양광을 허용합니다. 독일은 2025년 12월 합류했고, 그리스는 2026년에 800W를 허용하되 계통 역송은 금지했습니다.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/balcony-solar/eu-800w-balcony-solar-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -77440,7 +77440,7 @@
     "title": "Balcony Solar Industry Overview (2026): History, Supply Chain, and Market Players",
     "excerpt": "How the balcony solar industry formed, its three-layer supply chain, and the companies driving it, updated for 2026.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77449,7 +77449,7 @@
     "title": "Balkonsolar-Branchenüberblick (2026): Geschichte, Lieferkette und Marktteilnehmer",
     "excerpt": "Wie sich die Balkonsolar-Branche entwickelte, ihre dreistufige Lieferkette und die Unternehmen, die sie antreiben – aktualisiert für 2026.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/de/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77458,7 +77458,7 @@
     "title": "Aperçu de l'industrie du solaire de balcon (2026) : histoire, chaîne d'approvisionnement et acteurs du marché",
     "excerpt": "Comment l'industrie du solaire de balcon s'est formée, sa chaîne d'approvisionnement à trois niveaux et les entreprises qui la portent (2026).",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77467,7 +77467,7 @@
     "title": "ベランダソーラー産業概観（2026年）：歴史、サプライチェーン、市場プレーヤー",
     "excerpt": "ベランダソーラー産業がどのように形成されたか、3層構造のサプライチェーン、そして業界を牽引する企業について、2026年版として解説します。",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77476,7 +77476,7 @@
     "title": "阳台光伏行业概览（2026年）：历史、供应链与市场参与者",
     "excerpt": "本文介绍阳台光伏行业的发展历程、三层供应链结构，以及推动行业发展的主要企业，内容更新至2026年。",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77485,7 +77485,7 @@
     "title": "Panorama de la industria del solar de balcón (2026): historia, cadena de suministro y actores del mercado",
     "excerpt": "Cómo se formó la industria del solar de balcón, su cadena de suministro de tres niveles y las empresas que la impulsan, actualizado para 2026.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/es/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77494,7 +77494,7 @@
     "title": "Panorama da indústria de energia solar de varanda (2026): história, cadeia de suprimentos e players do mercado",
     "excerpt": "Como a indústria de energia solar de varanda se formou, sua cadeia de suprimentos de três camadas e as empresas que a impulsionam, atualizado para 2026.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77503,7 +77503,7 @@
     "title": "نظرة عامة على صناعة الطاقة الشمسية للشرفات (2026): التاريخ وسلسلة التوريد واللاعبين في السوق",
     "excerpt": "كيف تشكّلت صناعة الطاقة الشمسية للشرفات، وسلسلة التوريد ثلاثية الطبقات، والشركات التي تقودها، محدّثة لعام 2026.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77512,7 +77512,7 @@
     "title": "발코니 태양광 산업 개요(2026): 역사, 공급망, 시장 참여자",
     "excerpt": "발코니 태양광 산업이 어떻게 형성되었는지, 3단계 공급망 구조, 그리고 이를 이끄는 기업들에 대해 2026년 기준으로 정리했습니다.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/balcony-solar/balcony-solar-industry-overview",
     "cluster": "balcony-solar"
   },
@@ -77521,7 +77521,7 @@
     "title": "Balcony Solar Global Market Overview (2026): Germany, EU, UK, US, and Asia-Pacific",
     "excerpt": "Region-by-region balcony solar market sizing for Germany, the EU, UK, US, and Asia-Pacific, with segment and driver breakdowns.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77530,7 +77530,7 @@
     "title": "Balkonsolar-Weltmarktüberblick (2026): Deutschland, EU, UK, USA und Asien-Pazifik",
     "excerpt": "Balkonsolar-Marktgröße nach Regionen: Deutschland, EU, UK, USA und Asien-Pazifik im Vergleich, mit Aufschlüsselung nach Segmenten und Treibern.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/de/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77539,7 +77539,7 @@
     "title": "Aperçu du marché mondial du solaire de balcon (2026) : Allemagne, UE, Royaume-Uni, États-Unis et Asie-Pacifique",
     "excerpt": "Taille du marché du solaire de balcon par région : Allemagne, UE, Royaume-Uni, États-Unis et Asie-Pacifique, avec répartition par segment et facteur.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77548,7 +77548,7 @@
     "title": "バルコニーソーラー世界市場概観（2026年）：ドイツ、EU、英国、米国、アジア太平洋地域",
     "excerpt": "ドイツ、EU、英国、米国、アジア太平洋地域におけるバルコニーソーラー市場規模を地域別に解説し、セグメントと普及要因の内訳も紹介します。",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77557,7 +77557,7 @@
     "title": "阳台光伏全球市场概览（2026年）：德国、欧盟、英国、美国与亚太地区",
     "excerpt": "德国、欧盟、英国、美国与亚太地区的阳台光伏市场规模逐区解析，涵盖德国、欧盟、英国、美国及亚太地区的细分市场与增长驱动因素对比。",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77566,7 +77566,7 @@
     "title": "Panorama del mercado global de energía solar de balcón (2026): Alemania, UE, Reino Unido, EE. UU. y Asia-Pacífico",
     "excerpt": "Tamaño del mercado de energía solar de balcón por región: Alemania, UE, Reino Unido, EE. UU. y Asia-Pacífico, con desglose por segmento e impulsor.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/es/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77575,7 +77575,7 @@
     "title": "Panorama do mercado global de energia solar de varanda (2026): Alemanha, UE, Reino Unido, EUA e Ásia-Pacífico",
     "excerpt": "Tamanho do mercado de energia solar de varanda por região: Alemanha, UE, Reino Unido, EUA e Ásia-Pacífico, com detalhamento por segmento e fator.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77584,7 +77584,7 @@
     "title": "نظرة عامة على السوق العالمية للطاقة الشمسية للشرفات (2026): ألمانيا والاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة وآسيا والمحيط الهادئ",
     "excerpt": "حجم سوق الطاقة الشمسية للشرفات حسب المنطقة في ألمانيا والاتحاد الأوروبي والمملكة المتحدة والولايات المتحدة وآسيا والمحيط الهادئ، مع تفصيل القطاعات.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -77593,7 +77593,7 @@
     "title": "발코니 태양광 글로벌 시장 개요(2026년): 독일, EU, 영국, 미국, 아시아태평양",
     "excerpt": "독일, EU, 영국, 미국, 아시아태평양의 발코니 태양광 시장 규모를 지역별로 비교하고 세그먼트와 성장 요인을 정리했습니다.",
     "publishDate": "2026-07-19",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/balcony-solar/balcony-solar-global-market-overview",
     "cluster": "balcony-solar"
   },
@@ -79060,7 +79060,7 @@
     "title": "Jackery: Balcony Solar Company Profile",
     "excerpt": "Company profile for Jackery: history, ownership, product range, and role in the balcony solar market.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79069,7 +79069,7 @@
     "title": "Jackery: Unternehmensprofil Balkonkraftwerk",
     "excerpt": "Unternehmensprofil zu Jackery: Geschichte, Eigentümerstruktur, Produktpalette und Rolle im Markt für Balkonkraftwerke.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/de/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79078,7 +79078,7 @@
     "title": "Jackery : profil d'entreprise solaire de balcon",
     "excerpt": "Profil d'entreprise de Jackery : historique, actionnariat, gamme de produits et rôle sur le marché du solaire de balcon.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79087,7 +79087,7 @@
     "title": "Jackery:ベランダ太陽光発電の企業プロフィール",
     "excerpt": "Jackeryの企業プロフィールです。沿革、資本構成、製品ラインナップ、ベランダ太陽光市場における役割を紹介します。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79096,7 +79096,7 @@
     "title": "Jackery:阳台光伏企业档案",
     "excerpt": "Jackery企业档案:公司历史、股权结构、产品系列,以及在阳台光伏市场中的角色。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79105,7 +79105,7 @@
     "title": "Jackery: perfil de empresa de solar de balcón",
     "excerpt": "Perfil de empresa de Jackery: historia, propiedad, gama de productos y su papel en el mercado de solar de balcón.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/es/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79114,7 +79114,7 @@
     "title": "Jackery: perfil da empresa de solar de varanda",
     "excerpt": "Perfil da empresa Jackery: história, propriedade, linha de produtos e papel no mercado de solar de varanda.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79123,7 +79123,7 @@
     "title": "Jackery: الملف التعريفي لشركة الطاقة الشمسية للشرفات",
     "excerpt": "ملف تعريفي لشركة Jackery: التاريخ، الملكية، تشكيلة المنتجات، ودورها في سوق الطاقة الشمسية للشرفات.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79132,7 +79132,7 @@
     "title": "Jackery: 발코니 태양광 기업 프로필",
     "excerpt": "Jackery의 기업 프로필입니다. 연혁, 소유 구조, 제품 라인업, 발코니 태양광 시장에서의 역할을 소개합니다.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/balcony-solar/jackery-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79141,7 +79141,7 @@
     "title": "BLUETTI: Balcony Solar Company Profile",
     "excerpt": "Company profile for BLUETTI: history, ownership, product range, and role in the balcony solar market.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79150,7 +79150,7 @@
     "title": "BLUETTI: Unternehmensprofil Balkonkraftwerk",
     "excerpt": "Unternehmensprofil zu BLUETTI: Geschichte, Eigentümerstruktur, Produktpalette und Rolle im Markt für Balkonkraftwerke.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/de/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79159,7 +79159,7 @@
     "title": "BLUETTI : profil d'entreprise solaire de balcon",
     "excerpt": "Profil d'entreprise de BLUETTI : historique, actionnariat, gamme de produits et rôle sur le marché du solaire de balcon.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79168,7 +79168,7 @@
     "title": "BLUETTI:ベランダ太陽光発電の企業プロフィール",
     "excerpt": "BLUETTIの企業プロフィールです。沿革、資本構成、製品ラインナップ、ベランダ太陽光市場における役割を紹介します。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79177,7 +79177,7 @@
     "title": "BLUETTI:阳台光伏企业档案",
     "excerpt": "BLUETTI企业档案:公司历史、股权结构、产品系列,以及在阳台光伏市场中的角色。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79186,7 +79186,7 @@
     "title": "BLUETTI: perfil de empresa de solar de balcón",
     "excerpt": "Perfil de empresa de BLUETTI: historia, propiedad, gama de productos y su papel en el mercado de solar de balcón.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/es/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79195,7 +79195,7 @@
     "title": "BLUETTI: perfil da empresa de solar de varanda",
     "excerpt": "Perfil da empresa BLUETTI: história, propriedade, linha de produtos e papel no mercado de solar de varanda.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79204,7 +79204,7 @@
     "title": "BLUETTI: الملف التعريفي لشركة الطاقة الشمسية للشرفات",
     "excerpt": "ملف تعريفي لشركة BLUETTI: التاريخ، الملكية، تشكيلة المنتجات، ودورها في سوق الطاقة الشمسية للشرفات.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79213,7 +79213,7 @@
     "title": "BLUETTI: 발코니 태양광 기업 프로필",
     "excerpt": "BLUETTI의 기업 프로필입니다. 연혁, 소유 구조, 제품 라인업, 발코니 태양광 시장에서의 역할을 소개합니다.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/balcony-solar/bluetti-balcony-solar",
     "cluster": "balcony-solar"
   },
