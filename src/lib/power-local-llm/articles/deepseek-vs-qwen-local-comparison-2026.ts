@@ -5,7 +5,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -293,6 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Which is better for Chinese text: DeepSeek or Qwen?', a: 'Qwen3 is significantly better for Chinese text. It uses a purpose-built Chinese tokeniser that is 30–40% more efficient on CJK text. The DeepSeek-R1 distilled models are built on Qwen3 weights, so they also inherit reasonable Chinese support, but the base Qwen3 models are the primary choice.' },
             { q: 'Which model should I use for math on 8 GB VRAM?', a: 'DeepSeek-R1-Distill-Qwen-7B. It scores 88% on MATH-500 vs 62.5% for Qwen3 8B — a 25-point gap — at identical VRAM usage.' },
             { q: 'Does DeepSeek-R1 comply with China data law if run locally?', a: 'Running any model locally means data never leaves your hardware, which satisfies the data residency requirements of China\'s Data Security Law regardless of model origin. The compliance question is about data handling, not model provenance.' },
+            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
           ],
       },
       relatedReading: {
@@ -317,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'DeepSeek-R1' },
         { '@type': 'Thing', name: 'Qwen3' },
@@ -386,7 +387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -686,6 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '¿Cuál es mejor para texto en chino: DeepSeek o Qwen?', a: 'Qwen3 es significativamente mejor para texto en chino. Utiliza un tokenizador chino diseñado específicamente que es un 30–40% más eficiente en texto CJK. Los modelos destilados de DeepSeek-R1 están construidos sobre pesos de Qwen3, por lo que también heredan un soporte razonable de chino, pero los modelos base de Qwen3 son la primera elección.' },
             { q: '¿Qué modelo debo usar para matemáticas con 8 GB VRAM?', a: 'DeepSeek-R1-Distill-Qwen-7B. Obtiene un 88% en MATH-500 frente al 62,5% de Qwen3 8B — una diferencia de 25 puntos — con un uso de VRAM idéntico.' },
             { q: '¿Ejecutar DeepSeek-R1 localmente cumple con las leyes de datos?', a: 'Ejecutar cualquier modelo localmente significa que los datos nunca salen de tu hardware, lo que satisface los requisitos de residencia de datos independientemente del origen del modelo. La pregunta de cumplimiento es sobre el manejo de datos, no la procedencia del modelo.' },
+            { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
           ],
       },
       relatedReading: {
@@ -710,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'DeepSeek-R1' },
         { '@type': 'Thing', name: 'Qwen3' },
@@ -778,7 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1079,6 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Qual modelo devo usar para matemática com 8 GB VRAM?', a: 'DeepSeek-R1-Distill-Qwen-7B. Atinge 88% no MATH-500 contra 62,5% do Qwen3 8B — uma diferença de 25 pontos — com uso de VRAM idêntico.' },
             { q: 'Rodar o DeepSeek-R1 localmente cumpre as leis de dados?', a: 'Rodar qualquer modelo localmente significa que os dados nunca saem do seu hardware, o que satisfaz os requisitos de residência de dados independentemente da origem do modelo. A questão de conformidade é sobre o tratamento de dados, não a procedência do modelo.' },
             { q: 'DeepSeek e Qwen usam a mesma VRAM?', a: 'Sim, no mesmo nível de quantização. Ambos os modelos 7B precisam de 5,5 GB em Q4_K_M; ambos os 32B precisam de 20,5 GB. A escolha é por força de tarefa, não por VRAM.' },
+            { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
           ],
       },
       relatedReading: {
@@ -1103,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'DeepSeek-R1' },
         { '@type': 'Thing', name: 'Qwen3' },
@@ -1179,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1418,6 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'أيّهما أفضل للنصوص الصينية: DeepSeek أم Qwen؟', a: 'Qwen3 أفضل بشكل ملحوظ للنصوص الصينية. يستخدم محلّل نصوص صينياً مصمماً خصيصاً أكثر كفاءةً بـ30–40% في نصوص CJK. النماذج المقطّرة من DeepSeek-R1 مبنية على أوزان Qwen3، لذا ترث دعماً معقولاً للصينية، لكن نماذج Qwen3 الأساسية هي الخيار الأول.' },
             { q: 'أيّ نموذج أستخدم للرياضيات مع 8 جيجابايت VRAM؟', a: 'DeepSeek-R1-Distill-Qwen-7B. يحصل على 88% في MATH-500 مقابل 62.5% لـQwen3 8B — فارق 25 نقطة — باستخدام VRAM متطابق.' },
             { q: 'هل تشغيل DeepSeek-R1 محلياً يتوافق مع قوانين البيانات؟', a: 'تشغيل أي نموذج محلياً يعني أن البيانات لا تغادر أجهزتك أبداً، مما يُلبّي متطلبات الإقامة البيانية بغض النظر عن منشأ النموذج. السؤال الخاص بالامتثال يتعلق بمعالجة البيانات لا بمنشأ النموذج.' },
+            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
           ],
       },
       relatedReading: {
@@ -1442,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'DeepSeek-R1' },
         { '@type': 'Thing', name: 'Qwen3' },
@@ -1511,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1663,6 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Muss ich bei der Verwendung dieser Modelle die DSGVO beachten?', a: 'Bei lokaler Ausführung verarbeiten beide Modelle keine personenbezogenen Daten auf Drittservern. Das vereinfacht die DSGVO-Dokumentation erheblich, da kein Auftragsverarbeitungsvertrag mit externen Anbietern erforderlich ist.' },
             { q: 'Welches Modell für Mathe bei 8 GB VRAM?', a: 'DeepSeek-R1-Distill-Qwen-7B. Es erzielt 88 % MATH-500 vs 62,5 % für Qwen3 8B bei identischem VRAM.' },
             { q: 'Welche Lizenz haben diese Modelle?', a: 'Qwen3 verwendet Apache 2.0 — kommerzielle Nutzung ist erlaubt. DeepSeek-R1-Destillate verwenden die MIT-Lizenz. Beide sind für kommerzielle Deployments geeignet.' },
+            { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
           ],
       },
       relatedReading: {
@@ -1686,7 +1691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-11',
       about: [{ '@type': 'Thing', name: 'DeepSeek-R1' }, { '@type': 'Thing', name: 'Qwen3' }],
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
     },
@@ -1750,7 +1755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1803,17 +1808,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { q: 'DeepSeek et Qwen nécessitent-ils la même VRAM ?', a: 'Oui, à quantisation équivalente. Les deux modèles 7B nécessitent environ 5,5 Go en Q4_K_M ; les 32B nécessitent 20,5 Go.' },
         { q: 'Lequel est le mieux pour le texte chinois ?', a: 'Qwen3 est nettement meilleur. Il utilise un tokeniseur chinois natif, 30–40 % plus efficace sur le texte CJK.' },
         { q: 'Ces modèles sont-ils conformes au RGPD ?', a: 'En exécution locale, aucune donnée ne quitte votre matériel. Cela simplifie considérablement la documentation RGPD : pas de DPA requis avec des fournisseurs externes. Consultez un juriste pour votre situation spécifique.' },
+        { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
       ] },
       relatedReading: { id: 'related-reading', title: 'Lectures connexes', items: ['[Guide de déploiement local Qwen 2026](/fr/local-llms/qwen-local-deployment-guide-2026) — Tableau matériel complet', '[Guide d\'achat GPU pour LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026)', '[Qwen vs Llama vs Mistral 2026](/fr/local-llms/qwen-vs-llama-vs-mistral)', '[Déploiement Local de Qwen : Guide Complet de Production 2026](/fr/power-local-llm/qwen-local-deployment-complete-guide-2026)'] },
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'DeepSeek vs Qwen : Comparaison LLM local 2026', description: 'DeepSeek-R1 distillé vs Qwen3 local : VRAM, MMLU, MATH-500, HumanEval. Quel modèle à quel niveau matériel.', url: 'https://www.promptquorum.com/fr/power-local-llm/deepseek-vs-qwen-local-comparison-2026', inLanguage: 'fr', author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, datePublished: '2026-05-26', dateModified: '2026-11-09', about: [{ '@type': 'Thing', name: 'DeepSeek-R1' }, { '@type': 'Thing', name: 'Qwen3' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'DeepSeek vs Qwen : Comparaison LLM local 2026', description: 'DeepSeek-R1 distillé vs Qwen3 local : VRAM, MMLU, MATH-500, HumanEval. Quel modèle à quel niveau matériel.', url: 'https://www.promptquorum.com/fr/power-local-llm/deepseek-vs-qwen-local-comparison-2026', inLanguage: 'fr', author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, datePublished: '2026-05-26', dateModified: '2026-12-11', about: [{ '@type': 'Thing', name: 'DeepSeek-R1' }, { '@type': 'Thing', name: 'Qwen3' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'fr', mainEntity: [{ '@type': 'Question', name: 'DeepSeek et Qwen nécessitent-ils la même VRAM ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui, à quantisation équivalente. Les deux 7B nécessitent 5,5 Go en Q4_K_M.' } }, { '@type': 'Question', name: 'Ces modèles sont-ils conformes au RGPD ?', acceptedAnswer: { '@type': 'Answer', text: 'En exécution locale, aucune donnée ne quitte votre matériel. Pas de DPA requis avec des fournisseurs externes.' } }] },
   },
 
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1867,10 +1873,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '中国語テキストにはどちらが良いですか？', a: 'Qwen3が大幅に優れています。CJKテキストで30〜40%効率が高いネイティブ中国語トークナイザーを使用しています。' },
             { q: '8 GB VRAMで数学に最適なモデルは？', a: 'DeepSeek-R1-Distill-Qwen-7B。同じVRAMでMATH-500 88%（Qwen3 8Bは62.5%）を達成します。' },
             { q: 'METI AIガイドラインへの対応は？', a: 'ローカル実行では、データはお使いのハードウェア上のみで処理されます。METIのAI利活用ガイドラインにおけるデータ管理要件を満たしやすくなります。モデル名・バージョンの記録はどちらのモデルも同様に必要です。' },
+            { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
           ] },
       relatedReading: { id: 'related-reading', title: '関連記事', items: ['[Qwenローカル展開ガイド 2026](/ja/local-llms/qwen-local-deployment-guide-2026) — 全Qwen3バリアントのハードウェア表', '[ローカルLLM向けGPU購入ガイド 2026](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026)', '[Qwen vs Llama vs Mistral 2026](/ja/local-llms/qwen-vs-llama-vs-mistral)', '[Qwenローカルデプロイ完全ガイド2026：Docker・APIサーバー・マルチGPU](/ja/power-local-llm/qwen-local-deployment-complete-guide-2026)'] },
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'DeepSeek vs Qwen：ローカルLLM比較 2026', description: 'DeepSeek-R1蒸留 vs Qwen3ローカル：VRAM・MMLU・MATH-500・HumanEvalの直接比較。', url: 'https://www.promptquorum.com/ja/power-local-llm/deepseek-vs-qwen-local-comparison-2026', inLanguage: 'ja', author: { '@type': 'Organization', name: 'PromptQuorum' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, datePublished: '2026-05-26', dateModified: '2026-11-09', about: [{ '@type': 'Thing', name: 'DeepSeek-R1' }, { '@type': 'Thing', name: 'Qwen3' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'DeepSeek vs Qwen：ローカルLLM比較 2026', description: 'DeepSeek-R1蒸留 vs Qwen3ローカル：VRAM・MMLU・MATH-500・HumanEvalの直接比較。', url: 'https://www.promptquorum.com/ja/power-local-llm/deepseek-vs-qwen-local-comparison-2026', inLanguage: 'ja', author: { '@type': 'Organization', name: 'PromptQuorum' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, datePublished: '2026-05-26', dateModified: '2026-12-11', about: [{ '@type': 'Thing', name: 'DeepSeek-R1' }, { '@type': 'Thing', name: 'Qwen3' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'ja', mainEntity: [
           {
             '@type': 'Question',
@@ -1918,7 +1925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1973,16 +1980,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { q: '8 GB显存下哪个模型最适合数学？', a: 'DeepSeek-R1蒸馏-Qwen-7B。相同显存下MATH-500达88%，远超Qwen3 8B的62.5%。' },
         { q: '本地运行是否符合中国《数据安全法》？', a: '本地推理意味着数据始终留在您的硬件上，无论模型来自哪家公司，均满足《数据安全法》的数据驻留要求。DeepSeek和Qwen本地运行均符合此要求。' },
         { q: 'DeepSeek-V3可以在本地运行吗？', a: '实际上不行，因为完整的DeepSeek-V3是671B MoE模型，Q4格式需要约400 GB内存，仅服务器级硬件可用。请改用蒸馏版本（7B/14B/32B）。' },
+        { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
       ] },
       relatedReading: { id: 'related-reading', title: '相关阅读', items: ['[Qwen本地部署指南 2026](/zh/local-llms/qwen-local-deployment-guide-2026) — 所有Qwen3变体的完整硬件表', '[本地LLM显卡选购指南 2026](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — RTX 4060 vs 4070 vs 4090对比', '[Qwen vs Llama vs Mistral 2026](/zh/local-llms/qwen-vs-llama-vs-mistral) — 三方对比', '[Qwen本地部署指南2026](/zh/local-llms/qwen-local-deployment-guide-2026) — 通过Ollama逐步设置Qwen3 8B到32B。', '[DeepSeek v3本地硬件要求](/zh/prompt-bites/deepseek-v3-local-hardware-requirements) — 运行DeepSeek v3完整版和量化版的最低VRAM要求。', '[Qwen本地部署完整指南2026：Docker、API服务器、多GPU配置](/zh/power-local-llm/qwen-local-deployment-complete-guide-2026)'] },
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'DeepSeek vs Qwen：本地LLM对比 2026', description: 'DeepSeek-R1蒸馏 vs Qwen3本地部署：显存、MMLU、MATH-500、HumanEval基准直接对比，附各硬件配置推荐模型。', url: 'https://www.promptquorum.com/zh/power-local-llm/deepseek-vs-qwen-local-comparison-2026', inLanguage: 'zh', author: { '@type': 'Organization', name: 'PromptQuorum' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, datePublished: '2026-05-26', dateModified: '2026-11-09', about: [{ '@type': 'Thing', name: 'DeepSeek-R1' }, { '@type': 'Thing', name: 'Qwen3' }, { '@type': 'Thing', name: '本地LLM' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'DeepSeek vs Qwen：本地LLM对比 2026', description: 'DeepSeek-R1蒸馏 vs Qwen3本地部署：显存、MMLU、MATH-500、HumanEval基准直接对比，附各硬件配置推荐模型。', url: 'https://www.promptquorum.com/zh/power-local-llm/deepseek-vs-qwen-local-comparison-2026', inLanguage: 'zh', author: { '@type': 'Organization', name: 'PromptQuorum' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, datePublished: '2026-05-26', dateModified: '2026-12-11', about: [{ '@type': 'Thing', name: 'DeepSeek-R1' }, { '@type': 'Thing', name: 'Qwen3' }, { '@type': 'Thing', name: '本地LLM' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
     faqSchema: { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'zh', mainEntity: [{ '@type': 'Question', name: 'DeepSeek和Qwen显存需求相同吗？', acceptedAnswer: { '@type': 'Answer', text: '是的。两款7B模型Q4_K_M均需约5.5 GB；两款32B均需20.5 GB。' } }, { '@type': 'Question', name: '本地运行是否符合中国《数据安全法》？', acceptedAnswer: { '@type': 'Answer', text: '本地推理意味着数据始终留在您的硬件上，满足《数据安全法》的数据驻留要求。' } }, { '@type': 'Question', name: 'DeepSeek-V3可以在本地运行吗？', acceptedAnswer: { '@type': 'Answer', text: '实际上不行。完整的DeepSeek-V3是671B MoE模型，Q4格式需约400 GB内存。请改用蒸馏版本。' } }] },
   },
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -2221,6 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '8 GB VRAM에서 수학에 어떤 모델을 사용해야 하나요?', a: 'DeepSeek-R1-Distill-Qwen-7B를 사용하십시오. 동일한 VRAM으로 MATH-500 88%를 달성하며 Qwen3 8B(62.5%)보다 25포인트 높습니다.' },
             { q: 'DeepSeek-R1을 로컬로 실행하면 개인정보보호법을 준수하나요?', a: '모델을 로컬로 실행하면 데이터가 귀하의 하드웨어를 벗어나지 않습니다. 이는 모델 출처에 관계없이 PIPA(개인정보보호법) 및 데이터 거주 요건을 충족합니다. 준수 여부는 데이터 처리 방식에 관한 것이지 모델 출처에 관한 것이 아닙니다.' },
             { q: '중국어 텍스트에는 어느 모델이 더 나은가요?', a: 'Qwen3가 훨씬 더 우수합니다. CJK 텍스트에서 30–40% 더 효율적인 네이티브 중국어 토크나이저를 사용합니다.' },
+            { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
           ],
       },
       relatedReading: {
@@ -2245,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'DeepSeek-R1' },
         { '@type': 'Thing', name: 'Qwen3' },

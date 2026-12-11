@@ -306,7 +306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Roleplay frontend with character cards and multi-user group conversations',
           },
           {
-            App: '[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            App: '[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             Platforms: 'macOS, Windows',
             'Price / license': 'Freemium / Closed source',
             'Key difference': 'Desktop character-chat client with a built-in Character Hub and one installer',
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Hauptunterschied: 'Rollenspiel-Frontend mit Charakterkarten und Mehrbenutzer-Gruppenunterhaltungen',
           },
           {
-            App: '[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            App: '[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             Plattformen: 'macOS, Windows',
             'Preis / Lizenz': 'Freemium / Closed Source',
             Hauptunterschied: 'Desktop-Client für Figuren-Chats mit eingebautem Character Hub und einem Installer',
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia principal': 'Interfaz de rol con fichas de personaje y conversaciones de grupo multiusuario',
           },
           {
-            App: '[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            App: '[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             Plataformas: 'macOS, Windows',
             'Precio / licencia': 'Freemium / Código cerrado',
             'Diferencia principal': 'Cliente de escritorio para chat con personajes, con Character Hub integrado y un solo instalador',
@@ -1455,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence principale': 'Interface de jeu de rôle avec fiches de personnages et conversations de groupe multi-utilisateurs',
           },
           {
-            Appli: '[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            Appli: '[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             Plateformes: 'macOS, Windows',
             'Prix / licence': 'Freemium / Code fermé',
             'Différence principale': 'Client de bureau pour chat avec personnages, avec Character Hub intégré et un seul installeur',
@@ -1814,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': 'キャラクターカードと複数ユーザーのグループ会話に対応したロールプレイ用フロントエンド',
           },
           {
-            'アプリ': '[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'アプリ': '[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             '対応環境': 'macOS、Windows',
             '価格／ライセンス': 'フリーミアム／クローズドソース',
             '主な違い': 'Character Hub内蔵で、インストーラー1つのキャラクターチャット用デスクトップクライアント',
@@ -2173,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Interface de roleplay com fichas de personagem e conversas em grupo para vários usuários',
           },
           {
-            App: '[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            App: '[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             Plataformas: 'macOS, Windows',
             'Preço / licença': 'Freemium / Código fechado',
             'Diferença principal': 'Cliente desktop de chat com personagens, com Character Hub integrado e um único instalador',
@@ -2532,7 +2532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفارق الرئيسي': 'واجهة لعب أدوار ببطاقات شخصيات ومحادثات جماعية متعددة المستخدمين',
           },
           {
-            'التطبيق': '[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'التطبيق': '[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             'المنصات': 'macOS وWindows',
             'السعر / الترخيص': 'مجاني جزئيًا / مغلق المصدر',
             'الفارق الرئيسي': 'عميل سطح مكتب للمحادثة مع الشخصيات يتضمن Character Hub ومثبّتًا واحدًا',
@@ -2891,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '带角色卡和多用户群组对话的角色扮演前端',
           },
           {
-            '应用': '[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            '应用': '[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             '平台': 'macOS、Windows',
             '价格 / 许可': '免费增值 / 闭源',
             '主要区别': '内置 Character Hub、只需一个安装包的角色聊天桌面客户端',
@@ -3250,7 +3250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '주요 차이점': '캐릭터 카드와 다중 사용자 그룹 대화를 지원하는 롤플레이 프런트엔드',
           },
           {
-            '앱': '[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            '앱': '[Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             '플랫폼': 'macOS, Windows',
             '가격 / 라이선스': '프리미엄 / 비공개 소스',
             '주요 차이점': 'Character Hub가 내장되고 설치 파일이 하나인 캐릭터 채팅 데스크톱 클라이언트',

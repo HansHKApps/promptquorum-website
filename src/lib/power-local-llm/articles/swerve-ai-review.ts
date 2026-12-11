@@ -251,7 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Open source and cross-platform; bring your own model',
           },
           {
-            'App': '[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay)',
+            'App': '[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay)',
             'Platforms': 'Mac, Windows',
             'Price and license': 'Freemium, no public repository found',
             'Where it runs': 'On your own computer',
@@ -273,7 +273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Who Should Not Use Swerve',
         items: [
-          '**Anyone who needs offline or on-device chat.** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay) runs characters on your own computer.',
+          "**Anyone who needs offline or on-device chat.** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay) used to run characters on your own computer but has shut down; see [RisuAI](/power-local-llm/risuai-review) for open-source options.",
           '**Android, Mac or Windows users.** Only an iPhone build exists; [RisuAI](/power-local-llm/risuai-review) covers web, desktop and mobile.',
           '**Anyone who needs open source or a strict privacy posture.** No public repository was found; read the notice under Pricing, Privacy and Data first.',
           '**Anyone under 18.** The app is rated and intended for adults.',
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Swerve is a good fit on paper for adult iPhone users who want a big character catalog and fine control over interactive stories, and who are comfortable with a cloud service.',
           'The caveats are transparency and privacy: no public repository was found, it names no AI provider, and its privacy notice describes sharing with ad networks.',
-          'If you want characters on your own hardware, start with [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay); if you want open source, try [RisuAI](/power-local-llm/risuai-review) or [Agnai](/power-local-llm/agnai-review).',
+          "If you want characters on your own hardware, try [RisuAI](/power-local-llm/risuai-review) and [Agnai](/power-local-llm/agnai-review) (both open source); [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay) has shut down.",
         ],
       },
       sources: {
@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Backyard AI Review](/power-local-llm/backyard-ai-review-local-roleplay) — a desktop client that runs roleplay characters locally.',
+          "[Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.",
           '[RisuAI Review](/power-local-llm/risuai-review) — an open-source roleplay frontend for web, desktop and mobile.',
           '[Agnai Review](/power-local-llm/agnai-review) — an open-source browser roleplay frontend with character cards.',
           '[The Local AI App Directory](/directory) — a broader directory of local and cloud AI apps across platforms.',
@@ -587,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Unterschied': 'Quelloffen und plattformübergreifend; eigenes Modell mitbringen',
           },
           {
-            'App': '[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay)',
+            'App': '[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plattformen': 'Mac, Windows',
             'Preis und Lizenz': 'Freemium, kein öffentliches Repository gefunden',
             'Wo sie läuft': 'Auf Ihrem eigenen Computer',
@@ -609,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Für wen Swerve nicht geeignet ist',
         items: [
-          '**Alle, die Offline- oder On-Device-Chat brauchen.** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) führt Charaktere auf Ihrem eigenen Computer aus.',
+          "**Alle, die Offline- oder On-Device-Chat brauchen.** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) ließ Charaktere früher auf dem eigenen Rechner laufen, wurde aber eingestellt; Open-Source-Optionen finden Sie unter [RisuAI](/de/power-local-llm/risuai-review).",
           '**Android-, Mac- oder Windows-Nutzer.** Es gibt nur einen iPhone-Build; [RisuAI](/de/power-local-llm/risuai-review) deckt Web, Desktop und Mobil ab.',
           '**Alle, die Open Source oder strengen Datenschutz brauchen.** Es wurde kein öffentliches Repository gefunden; lesen Sie zuerst den Hinweis unter „Preise, Datenschutz und Daten“.',
           '**Alle unter 18.** Die App ist für Erwachsene eingestuft und gedacht.',
@@ -659,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Swerve passt auf dem Papier zu erwachsenen iPhone-Nutzern, die einen großen Charakterkatalog und feine Kontrolle über interaktive Geschichten wollen und mit einem Cloud-Dienst leben können.',
           'Die Vorbehalte betreffen Transparenz und Datenschutz: Es wurde kein öffentliches Repository gefunden, die App nennt keinen KI-Anbieter, und ihr Datenschutzhinweis beschreibt eine Weitergabe an Werbenetzwerke.',
-          'Wenn Sie Charaktere auf eigener Hardware wollen, beginnen Sie mit [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay); für Open Source probieren Sie [RisuAI](/de/power-local-llm/risuai-review) oder [Agnai](/de/power-local-llm/agnai-review).',
+          "Wenn Sie Charaktere auf eigener Hardware wollen, probieren Sie [RisuAI](/de/power-local-llm/risuai-review) und [Agnai](/de/power-local-llm/agnai-review) (beide Open Source); [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) wurde eingestellt.",
         ],
       },
       sources: {
@@ -679,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Backyard AI Rezension](/de/power-local-llm/backyard-ai-review-local-roleplay) — ein Desktop-Client, der Rollenspiel-Charaktere lokal ausführt.',
+          "[Backyard AI Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[RisuAI Rezension](/de/power-local-llm/risuai-review) — ein quelloffenes Rollenspiel-Frontend für Web, Desktop und Mobil.',
           '[Agnai Rezension](/de/power-local-llm/agnai-review) — ein quelloffenes Browser-Rollenspiel-Frontend mit Charakterkarten.',
           '[Das Local AI App Directory](/de/directory) — ein breiteres Verzeichnis lokaler und Cloud-KI-Apps für verschiedene Plattformen.',
@@ -926,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence principale': 'Open source et multiplateforme ; apportez votre modèle',
           },
           {
-            'Application': '[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay)',
+            'Application': '[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plateformes': 'Mac, Windows',
             'Prix et licence': 'Freemium, aucun dépôt public trouvé',
             'Où elle tourne': 'Sur votre propre ordinateur',
@@ -948,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Pour qui Swerve n’est pas adapté',
         items: [
-          '**Ceux qui ont besoin d’un chat hors ligne ou sur l’appareil.** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) exécute les personnages sur votre propre ordinateur.',
+          "**Toute personne qui a besoin d’un chat hors ligne ou sur l’appareil.** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) faisait tourner des personnages sur votre ordinateur mais a fermé ; voyez [RisuAI](/fr/power-local-llm/risuai-review) pour des options open source.",
           '**Les utilisateurs d’Android, de Mac ou de Windows.** Seule une version iPhone existe ; [RisuAI](/fr/power-local-llm/risuai-review) couvre web, bureau et mobile.',
           '**Ceux qui exigent l’open source ou une confidentialité stricte.** Aucun dépôt public n’a été trouvé ; lisez d’abord l’avis sous « Prix, confidentialité et données ».',
           '**Les moins de 18 ans.** L’application est classée et destinée aux adultes.',
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Sur le papier, Swerve convient aux adultes sur iPhone qui veulent un grand catalogue de personnages et un contrôle fin des histoires interactives, et qui acceptent un service cloud.',
           'Les réserves tiennent à la transparence et à la confidentialité : aucun dépôt public n’a été trouvé, aucun fournisseur d’IA n’est cité, et l’avis de confidentialité décrit un partage avec des réseaux publicitaires.',
-          'Si vous voulez des personnages sur votre propre matériel, commencez par [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) ; pour l’open source, essayez [RisuAI](/fr/power-local-llm/risuai-review) ou [Agnai](/fr/power-local-llm/agnai-review).',
+          "Si vous voulez des personnages sur votre propre matériel, essayez [RisuAI](/fr/power-local-llm/risuai-review) et [Agnai](/fr/power-local-llm/agnai-review) (tous deux open source) ; [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) a fermé.",
         ],
       },
       sources: {
@@ -1018,7 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Test de Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) — un client de bureau qui exécute des personnages de jeu de rôle en local.',
+          "[Test de Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.",
           '[Test de RisuAI](/fr/power-local-llm/risuai-review) — une interface de jeu de rôle open source pour web, bureau et mobile.',
           '[Test d’Agnai](/fr/power-local-llm/agnai-review) — une interface de jeu de rôle open source dans le navigateur, avec cartes de personnages.',
           '[Le Local AI App Directory](/fr/directory) — un annuaire plus large d’applications d’IA locales et cloud, toutes plateformes.',
@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': 'オープンソースでマルチプラットフォーム。モデルは自分で用意します',
           },
           {
-            'アプリ': '[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)',
+            'アプリ': '[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay)',
             '対応プラットフォーム': 'Mac、Windows',
             '価格とライセンス': 'フリーミアム、公開リポジトリは見つかっていません',
             '動作場所': '自分のコンピューター上',
@@ -1284,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Swerveが向いていない人',
         items: [
-          '**オフラインやオンデバイスのチャットが必要な人。** [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)なら自分のコンピューター上でキャラクターを動かせます。',
+          "**オフラインやオンデバイスのチャットが必要な人。** [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)はキャラクターを自分のPCで動かせましたが、サービスを終了しました。オープンソースの選択肢は[RisuAI](/ja/power-local-llm/risuai-review)を参照してください。",
           '**Android、Mac、Windowsのユーザー。** iPhone版しかありません。[RisuAI](/ja/power-local-llm/risuai-review)はWeb、デスクトップ、モバイルに対応しています。',
           '**オープンソースや厳格なプライバシーが必要な人。** 公開リポジトリは見つかっていません。まず「料金・プライバシー・データ」の通知の内容を確認してください。',
           '**18歳未満の人。** このアプリは成人向けの区分・想定です。',
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Swerveは、大規模なキャラクターカタログとインタラクティブなストーリーの細かな操作を求め、クラウドサービスで構わない成人のiPhoneユーザーに、紙の上では適しています。',
           '注意点は透明性とプライバシーです。公開リポジトリは見つかっておらず、AIプロバイダーは明記されておらず、プライバシー通知には広告ネットワークへの共有が記載されています。',
-          '自分のハードウェアでキャラクターを動かしたいなら[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)から、オープンソースなら[RisuAI](/ja/power-local-llm/risuai-review)や[Agnai](/ja/power-local-llm/agnai-review)を試してください。',
+          "自分のハードウェアでキャラクターを動かしたいなら[RisuAI](/ja/power-local-llm/risuai-review)と[Agnai](/ja/power-local-llm/agnai-review)（どちらもオープンソース）を試してください。[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)はサービスを終了しました。",
         ],
       },
       sources: {
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Backyard AIレビュー](/ja/power-local-llm/backyard-ai-review-local-roleplay) — ロールプレイのキャラクターをローカルで動かすデスクトップクライアント。',
+          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.",
           '[RisuAIレビュー](/ja/power-local-llm/risuai-review) — Web、デスクトップ、モバイル対応のオープンソースのロールプレイフロントエンド。',
           '[Agnaiレビュー](/ja/power-local-llm/agnai-review) — キャラクターカード対応のオープンソースのブラウザ型ロールプレイフロントエンド。',
           '[Local AI App Directory](/ja/directory) — 各プラットフォームのローカルAIアプリとクラウドAIアプリを集めた、より広範なディレクトリ。',
@@ -1598,7 +1598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要区别': '开源且跨平台；自带模型',
           },
           {
-            '应用': '[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay)',
+            '应用': '[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay)',
             '平台': 'Mac、Windows',
             '价格与许可证': '免费增值，未找到公开代码仓库',
             '运行位置': '在你自己的电脑上',
@@ -1620,7 +1620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '不适合使用Swerve的人',
         items: [
-          '**需要离线或设备端聊天的人。** [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay)在你自己的电脑上运行角色。',
+          "**需要离线或设备端聊天的人。** [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay) 曾让角色在你自己的电脑上运行，但已停止服务；开源方案请参阅 [RisuAI](/zh/power-local-llm/risuai-review)。",
           '**Android、Mac或Windows用户。** 目前只有iPhone版；[RisuAI](/zh/power-local-llm/risuai-review)覆盖网页、桌面和移动端。',
           '**需要开源或严格隐私保障的人。** 未找到公开代码仓库；请先阅读“价格、隐私与数据”中的声明。',
           '**18岁以下的人。** 该应用按成年人分级，也面向成年人。',
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '从纸面上看，Swerve适合想要庞大角色库和精细互动故事控制、并能接受云端服务的成年iPhone用户。',
           '需要注意的是透明度和隐私：未找到公开代码仓库，也没有点名AI提供方，隐私声明还描述了向广告网络的共享。',
-          '如果想让角色在自有硬件上运行，请先看[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay)；想要开源，可试试[RisuAI](/zh/power-local-llm/risuai-review)或[Agnai](/zh/power-local-llm/agnai-review)。',
+          "如果你想在自己的硬件上运行角色，可以试试 [RisuAI](/zh/power-local-llm/risuai-review)和[Agnai](/zh/power-local-llm/agnai-review)（均为开源）；[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay) 已停止服务。",
         ],
       },
       sources: {
@@ -1690,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Backyard AI评测](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 在本地运行角色扮演角色的桌面客户端。',
+          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.",
           '[RisuAI评测](/zh/power-local-llm/risuai-review) — 支持网页、桌面和移动端的开源角色扮演前端。',
           '[Agnai评测](/zh/power-local-llm/agnai-review) — 带角色卡的开源浏览器角色扮演前端。',
           '[Local AI App Directory](/zh/directory) — 涵盖各平台本地与云端AI应用的更全面目录。',
@@ -1937,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Código abierto y multiplataforma; traes tu propio modelo',
           },
           {
-            'App': '[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay)',
+            'App': '[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plataformas': 'Mac, Windows',
             'Precio y licencia': 'Freemium, no se encontró un repositorio público',
             'Dónde se ejecuta': 'En tu propio ordenador',
@@ -1959,7 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Para quién no es Swerve',
         items: [
-          '**Quien necesite chat sin conexión o en el dispositivo.** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) ejecuta los personajes en tu propio ordenador.',
+          "**Cualquiera que necesite chat sin conexión o en el dispositivo.** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) ejecutaba personajes en tu propio equipo, pero ha cerrado; mira [RisuAI](/es/power-local-llm/risuai-review) para opciones de código abierto.",
           '**Usuarios de Android, Mac o Windows.** Solo existe una versión para iPhone; [RisuAI](/es/power-local-llm/risuai-review) cubre web, escritorio y móvil.',
           '**Quien necesite código abierto o una privacidad estricta.** No se encontró un repositorio público; lee primero el aviso en «Precios, privacidad y datos».',
           '**Menores de 18 años.** La app está clasificada y pensada para adultos.',
@@ -2009,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Swerve encaja, sobre el papel, con adultos usuarios de iPhone que quieren un gran catálogo de personajes y un control detallado de historias interactivas, y que están cómodos con un servicio en la nube.',
           'Las salvedades son la transparencia y la privacidad: no se encontró un repositorio público, no nombra ningún proveedor de IA y su aviso de privacidad describe compartición con redes publicitarias.',
-          'Si quieres personajes en tu propio hardware, empieza por [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay); si quieres código abierto, prueba [RisuAI](/es/power-local-llm/risuai-review) o [Agnai](/es/power-local-llm/agnai-review).',
+          "Si quieres personajes en tu propio hardware, prueba [RisuAI](/es/power-local-llm/risuai-review) y [Agnai](/es/power-local-llm/agnai-review) (ambos de código abierto); [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) ha cerrado.",
         ],
       },
       sources: {
@@ -2029,7 +2029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) — un cliente de escritorio que ejecuta personajes de rol en local.',
+          "[Reseña de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.",
           '[Reseña de RisuAI](/es/power-local-llm/risuai-review) — un frontend de rol de código abierto para web, escritorio y móvil.',
           '[Reseña de Agnai](/es/power-local-llm/agnai-review) — un frontend de rol de código abierto en el navegador con tarjetas de personaje.',
           '[El Local AI App Directory](/es/directory) — un directorio más amplio de apps de IA locales y en la nube, de todas las plataformas.',
@@ -2273,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Código aberto e multiplataforma; você traz o modelo',
           },
           {
-            'App': '[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay)',
+            'App': '[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay)',
             'Plataformas': 'Mac, Windows',
             'Preço e licença': 'Freemium, nenhum repositório público encontrado',
             'Onde roda': 'No seu próprio computador',
@@ -2295,7 +2295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Para quem o Swerve não serve',
         items: [
-          '**Quem precisa de chat offline ou no dispositivo.** O [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) roda os personagens no seu próprio computador.',
+          "**Qualquer pessoa que precise de chat offline ou no dispositivo.** O [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) executava personagens no seu próprio computador, mas foi encerrado; veja [RisuAI](/pt/power-local-llm/risuai-review) para opções open source.",
           '**Usuários de Android, Mac ou Windows.** Só existe uma versão para iPhone; o [RisuAI](/pt/power-local-llm/risuai-review) cobre web, desktop e celular.',
           '**Quem precisa de código aberto ou de privacidade rigorosa.** Nenhum repositório público foi encontrado; leia primeiro o aviso em «Preços, privacidade e dados».',
           '**Menores de 18 anos.** O app é classificado e destinado a adultos.',
@@ -2345,7 +2345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'No papel, o Swerve combina com adultos usuários de iPhone que querem um grande catálogo de personagens e controle detalhado de histórias interativas, e que aceitam um serviço na nuvem.',
           'As ressalvas são transparência e privacidade: nenhum repositório público foi encontrado, nenhum provedor de IA é citado e o aviso de privacidade descreve compartilhamento com redes de anúncios.',
-          'Se você quer personagens no seu próprio hardware, comece pelo [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay); se quer código aberto, experimente o [RisuAI](/pt/power-local-llm/risuai-review) ou o [Agnai](/pt/power-local-llm/agnai-review).',
+          "Se você quer personagens no seu próprio hardware, experimente [RisuAI](/pt/power-local-llm/risuai-review) e [Agnai](/pt/power-local-llm/agnai-review) (ambos open source); o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) foi encerrado.",
         ],
       },
       sources: {
@@ -2365,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Análise do Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) — um cliente desktop que roda personagens de roleplay localmente.',
+          "[Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.",
           '[Análise do RisuAI](/pt/power-local-llm/risuai-review) — um frontend de roleplay de código aberto para web, desktop e celular.',
           '[Análise do Agnai](/pt/power-local-llm/agnai-review) — um frontend de roleplay de código aberto no navegador com cartões de personagem.',
           '[O Local AI App Directory](/pt/directory) — um diretório mais amplo de apps de IA locais e na nuvem, de todas as plataformas.',
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الأساسي': 'مفتوح المصدر ومتعدد المنصات؛ تحضر نموذجك بنفسك',
           },
           {
-            'التطبيق': '[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay)',
+            'التطبيق': '[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay)',
             'المنصات': 'Mac وWindows',
             'السعر والترخيص': 'فريميوم، لم يُعثر على مستودع عام',
             'مكان التشغيل': 'على حاسوبك',
@@ -2631,7 +2631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'لمن لا يناسب Swerve',
         items: [
-          '**من يحتاج إلى دردشة دون إنترنت أو على الجهاز.** يشغّل [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) الشخصيات على حاسوبك.',
+          "**أي شخص يحتاج إلى دردشة دون اتصال أو على الجهاز.** كان [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) يشغّل الشخصيات على حاسوبك لكنه توقف؛ راجع [RisuAI](/ar/power-local-llm/risuai-review) لخيارات مفتوحة المصدر.",
           '**مستخدمو Android أو Mac أو Windows.** توجد نسخة iPhone فقط؛ ويغطي [RisuAI](/ar/power-local-llm/risuai-review) الويب وسطح المكتب والجوال.',
           '**من يحتاج إلى مصدر مفتوح أو خصوصية صارمة.** لم يُعثر على مستودع عام؛ اقرأ أولًا الإشعار تحت «الأسعار والخصوصية والبيانات».',
           '**من هم دون 18 عامًا.** التطبيق مصنّف للبالغين وموجّه لهم.',
@@ -2681,7 +2681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'يناسب Swerve نظريًا مستخدمي iPhone البالغين الذين يريدون كتالوج شخصيات كبيرًا وتحكمًا دقيقًا في القصص التفاعلية ويرتاحون لخدمة سحابية.',
           'التحفظات تتعلق بالشفافية والخصوصية: لم يُعثر على مستودع عام، ولا يسمّي أي مزوّد للذكاء الاصطناعي، ويصف إشعار خصوصيته مشاركة مع شبكات الإعلانات.',
-          'إذا كنت تريد شخصيات على جهازك فابدأ بـ [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay)؛ وإذا أردت مصدرًا مفتوحًا فجرّب [RisuAI](/ar/power-local-llm/risuai-review) أو [Agnai](/ar/power-local-llm/agnai-review).',
+          "إذا كنت تريد الشخصيات على جهازك الخاص فجرّب [RisuAI](/ar/power-local-llm/risuai-review) و[Agnai](/ar/power-local-llm/agnai-review) (كلاهما مفتوح المصدر)؛ أما [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) فقد توقف.",
         ],
       },
       sources: {
@@ -2701,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) — عميل سطح مكتب يشغّل شخصيات لعب الأدوار محليًا.',
+          "[مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           '[مراجعة RisuAI](/ar/power-local-llm/risuai-review) — واجهة لعب أدوار مفتوحة المصدر للويب وسطح المكتب والجوال.',
           '[مراجعة Agnai](/ar/power-local-llm/agnai-review) — واجهة لعب أدوار مفتوحة المصدر في المتصفح مع بطاقات شخصيات.',
           '[Local AI App Directory](/ar/directory) — دليل أوسع لتطبيقات الذكاء الاصطناعي المحلية والسحابية على مختلف المنصات.',
@@ -2945,7 +2945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이': '오픈 소스에 멀티 플랫폼. 모델은 직접 준비',
           },
           {
-            '앱': '[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)',
+            '앱': '[Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay)',
             '플랫폼': 'Mac, Windows',
             '가격 및 라이선스': '부분 유료(프리미엄 모델), 공개 저장소 없음(확인 기준)',
             '실행 위치': '내 컴퓨터',
@@ -2967,7 +2967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Swerve가 적합하지 않은 사용자',
         items: [
-          '**오프라인 또는 온디바이스 채팅이 필요한 사용자.** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 내 컴퓨터에서 캐릭터를 실행합니다.',
+          "**오프라인 또는 온디바이스 채팅이 필요한 사람.** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 캐릭터를 내 컴퓨터에서 실행했지만 서비스를 종료했습니다. 오픈소스 선택지는 [RisuAI](/ko/power-local-llm/risuai-review)를 참고하세요.",
           '**Android, Mac, Windows 사용자.** iPhone 빌드만 있으며, [RisuAI](/ko/power-local-llm/risuai-review)는 웹, 데스크톱, 모바일을 지원합니다.',
           '**오픈 소스나 엄격한 개인정보 보호가 필요한 사용자.** 공개 저장소는 찾지 못했으므로 먼저 "가격, 개인정보 및 데이터"의 고지를 읽으십시오.',
           '**만 18세 미만.** 이 앱은 성인 등급이며 성인을 대상으로 합니다.',
@@ -3017,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'Swerve는 대규모 캐릭터 카탈로그와 인터랙티브 스토리에 대한 세밀한 제어를 원하고 클라우드 서비스를 받아들일 수 있는 성인 iPhone 사용자에게 서류상으로는 잘 맞습니다.',
           '유의점은 투명성과 개인정보입니다. 공개 저장소는 찾지 못했고, AI 제공업체를 밝히지 않으며, 개인정보 고지에는 광고 네트워크와의 공유가 기술되어 있습니다.',
-          '자신의 하드웨어에서 캐릭터를 실행하고 싶다면 [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)부터 시작하고, 오픈 소스를 원한다면 [RisuAI](/ko/power-local-llm/risuai-review)나 [Agnai](/ko/power-local-llm/agnai-review)를 써 보십시오.',
+          "내 하드웨어에서 캐릭터를 쓰고 싶다면 [RisuAI](/ko/power-local-llm/risuai-review)와 [Agnai](/ko/power-local-llm/agnai-review)(둘 다 오픈소스)를 써 보세요. [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 서비스를 종료했습니다.",
         ],
       },
       sources: {
@@ -3037,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[Backyard AI 리뷰](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 롤플레이 캐릭터를 로컬에서 실행하는 데스크톱 클라이언트.',
+          "[Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[RisuAI 리뷰](/ko/power-local-llm/risuai-review) — 웹, 데스크톱, 모바일용 오픈 소스 롤플레이 프런트엔드.',
           '[Agnai 리뷰](/ko/power-local-llm/agnai-review) — 캐릭터 카드를 지원하는 오픈 소스 브라우저 롤플레이 프런트엔드.',
           '[Local AI App Directory](/ko/directory) — 여러 플랫폼의 로컬 및 클라우드 AI 앱을 모은 더 폭넓은 디렉터리.',
