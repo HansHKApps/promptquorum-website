@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Size: 'Not disclosed',
           },
         ],
-        note: 'Sources: Hugging Face model cards for GLM-5.2, GLM-5.3 and GLM-5.3-Flash; Artificial Analysis model pages for GLM-5.3 and GLM-5.4; Gigazine for the GLM-5.3 weights date; MarkTechPost for the Flash release date. "AA" = Artificial Analysis.',
+        note: 'Sources: Hugging Face model cards for GLM-5.2, GLM-5.3 and GLM-5.3-Flash; Artificial Analysis model pages for GLM-5.3 and GLM-5.4; Gigazine for the GLM-5.3 weights date; MarkTechPost for the Flash release date. "AA" = Artificial Analysis. Gigazine\'s report of the GLM-5.3 release gives 744B total parameters; the Hugging Face model card metadata lists 753B, which this page uses.',
         items: [
           '**GLM-5.2:** MIT licence ("no regional limits" per its model card), 1M-token context. The model card asks for vLLM 0.23.0 or later or SGLang 0.5.13.post1 or later.',
           '**GLM-5.3:** same 753B size as GLM-5.2 per the model card; Z.ai\'s card reports large post-training gains on coding and agent benchmarks. Its licence file is a custom "GLM-5.3 License".',
@@ -544,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الحجم': 'غير معلن',
           },
         ],
-        note: 'المصادر: بطاقات Hugging Face لـ GLM-5.2 وGLM-5.3 وGLM-5.3-Flash؛ صفحات Artificial Analysis لـ GLM-5.3 وGLM-5.4؛ Gigazine لتاريخ أوزان GLM-5.3؛ MarkTechPost لتاريخ إصدار Flash. «AA» تعني Artificial Analysis.',
+        note: 'المصادر: بطاقات Hugging Face لـ GLM-5.2 وGLM-5.3 وGLM-5.3-Flash؛ صفحات Artificial Analysis لـ GLM-5.3 وGLM-5.4؛ Gigazine لتاريخ أوزان GLM-5.3؛ MarkTechPost لتاريخ إصدار Flash. «AA» تعني Artificial Analysis. يذكر تقرير Gigazine عن إصدار GLM-5.3 إجمالي 744B معاملًا؛ بينما تذكر بيانات بطاقة نموذج Hugging Face القيمة 753B، وهي التي تستخدمها هذه الصفحة.',
         items: [
           '**GLM-5.2:** ترخيص MIT (عبارة «no regional limits» في بطاقته)، وسياق بحجم مليون رمز. تشترط البطاقة vLLM 0.23.0 أو أحدث أو SGLang 0.5.13.post1 أو أحدث.',
           '**GLM-5.3:** بحجم 753B مثل GLM-5.2 بحسب البطاقة؛ وتفيد بطاقة Z.ai بمكاسب كبيرة من التدريب اللاحق في اختبارات البرمجة والوكلاء. ملف ترخيصه هو «GLM-5.3 License» الخاصة.',
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Größe': 'Nicht angegeben',
           },
         ],
-        note: 'Quellen: Hugging-Face-Modellkarten für GLM-5.2, GLM-5.3 und GLM-5.3-Flash; Artificial-Analysis-Modellseiten für GLM-5.3 und GLM-5.4; Gigazine für das Datum der GLM-5.3-Gewichte; MarkTechPost für das Flash-Veröffentlichungsdatum. „AA“ = Artificial Analysis.',
+        note: 'Quellen: Hugging-Face-Modellkarten für GLM-5.2, GLM-5.3 und GLM-5.3-Flash; Artificial-Analysis-Modellseiten für GLM-5.3 und GLM-5.4; Gigazine für das Datum der GLM-5.3-Gewichte; MarkTechPost für das Flash-Veröffentlichungsdatum. „AA“ = Artificial Analysis. Gigazine nennt in seinem Bericht zur Veröffentlichung von GLM-5.3 744B Gesamtparameter; die Metadaten der Hugging-Face-Modellkarte nennen 753B, die diese Seite verwendet.',
         items: [
           '**GLM-5.2:** MIT-Lizenz („no regional limits“ laut Modellkarte), 1M-Token-Kontext. Die Modellkarte verlangt vLLM 0.23.0 oder neuer bzw. SGLang 0.5.13.post1 oder neuer.',
           '**GLM-5.3:** laut Modellkarte dieselbe Größe von 753B wie GLM-5.2; Z.ais Karte nennt große Zuwächse durch Post-Training bei Coding- und Agenten-Benchmarks. Die Lizenzdatei ist die eigene „GLM-5.3 License“.',
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Tamaño': 'No divulgado',
           },
         ],
-        note: 'Fuentes: fichas de Hugging Face de GLM-5.2, GLM-5.3 y GLM-5.3-Flash; páginas de modelo de Artificial Analysis para GLM-5.3 y GLM-5.4; Gigazine para la fecha de los pesos de GLM-5.3; MarkTechPost para la fecha de Flash. «AA» = Artificial Analysis.',
+        note: 'Fuentes: fichas de Hugging Face de GLM-5.2, GLM-5.3 y GLM-5.3-Flash; páginas de modelo de Artificial Analysis para GLM-5.3 y GLM-5.4; Gigazine para la fecha de los pesos de GLM-5.3; MarkTechPost para la fecha de Flash. «AA» = Artificial Analysis. El informe de Gigazine sobre el lanzamiento de GLM-5.3 indica 744B parámetros totales; los metadatos de la ficha de Hugging Face indican 753B, que es la cifra que usa esta página.',
         items: [
           '**GLM-5.2:** licencia MIT («no regional limits» según su ficha), contexto de 1M de tokens. La ficha pide vLLM 0.23.0 o posterior, o SGLang 0.5.13.post1 o posterior.',
           '**GLM-5.3:** mismo tamaño de 753B que GLM-5.2 según la ficha; la ficha de Z.ai informa de grandes mejoras por post-entrenamiento en benchmarks de código y agentes. Su archivo de licencia es la «GLM-5.3 License» propia.',
@@ -1701,7 +1701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Taille: 'Non communiquée',
           },
         ],
-        note: 'Sources : fiches Hugging Face de GLM-5.2, GLM-5.3 et GLM-5.3-Flash ; pages de modèle d\'Artificial Analysis pour GLM-5.3 et GLM-5.4 ; Gigazine pour la date des poids de GLM-5.3 ; MarkTechPost pour la date de Flash. « AA » = Artificial Analysis.',
+        note: 'Sources : fiches Hugging Face de GLM-5.2, GLM-5.3 et GLM-5.3-Flash ; pages de modèle d\'Artificial Analysis pour GLM-5.3 et GLM-5.4 ; Gigazine pour la date des poids de GLM-5.3 ; MarkTechPost pour la date de Flash. « AA » = Artificial Analysis. Le compte rendu de Gigazine sur la sortie de GLM-5.3 indique 744B paramètres au total ; les métadonnées de la fiche Hugging Face indiquent 753B, chiffre que cette page utilise.',
         items: [
           '**GLM-5.2 :** licence MIT (« no regional limits » selon sa fiche), contexte de 1M de jetons. La fiche demande vLLM 0.23.0 ou plus récent, ou SGLang 0.5.13.post1 ou plus récent.',
           '**GLM-5.3 :** même taille de 753B que GLM-5.2 selon la fiche ; la fiche de Z.ai annonce de forts gains de post-entraînement sur les benchmarks de code et d\'agents. Son fichier de licence est la « GLM-5.3 License » propre.',
@@ -2084,7 +2084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'サイズ': '非公表',
           },
         ],
-        note: '出典：GLM-5.2、GLM-5.3、GLM-5.3-FlashのHugging Faceモデルカード、GLM-5.3とGLM-5.4のArtificial Analysisモデルページ、GLM-5.3の重み公開日はGigazine、Flashの公開日はMarkTechPost。「AA」はArtificial Analysisの略。',
+        note: '出典：GLM-5.2、GLM-5.3、GLM-5.3-FlashのHugging Faceモデルカード、GLM-5.3とGLM-5.4のArtificial Analysisモデルページ、GLM-5.3の重み公開日はGigazine、Flashの公開日はMarkTechPost。「AA」はArtificial Analysisの略。 GigazineのGLM-5.3公開に関する記事は総パラメータを744Bとしていますが、Hugging Faceモデルカードのメタデータは753Bで、このページはこちらを使用しています。',
         items: [
           '**GLM-5.2：** MITライセンス（モデルカードでは「no regional limits」）、100万トークンのコンテキスト。モデルカードはvLLM 0.23.0以降またはSGLang 0.5.13.post1以降を求めています。',
           '**GLM-5.3：** モデルカードによればGLM-5.2と同じ753B。Z.aiのカードはポストトレーニングによるコーディング・エージェント系ベンチマークの大幅な向上を報告しています。ライセンスは独自の「GLM-5.3 License」です。',
@@ -2467,7 +2467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '크기': '비공개',
           },
         ],
-        note: '출처: GLM-5.2, GLM-5.3, GLM-5.3-Flash의 Hugging Face 모델 카드, GLM-5.3과 GLM-5.4의 Artificial Analysis 모델 페이지, GLM-5.3 가중치 날짜는 Gigazine, Flash 출시일은 MarkTechPost. "AA"는 Artificial Analysis입니다.',
+        note: '출처: GLM-5.2, GLM-5.3, GLM-5.3-Flash의 Hugging Face 모델 카드, GLM-5.3과 GLM-5.4의 Artificial Analysis 모델 페이지, GLM-5.3 가중치 날짜는 Gigazine, Flash 출시일은 MarkTechPost. "AA"는 Artificial Analysis입니다. Gigazine의 GLM-5.3 공개 보도는 총 파라미터를 744B로 제시하지만, Hugging Face 모델 카드 메타데이터는 753B로 표기하며 이 페이지는 후자를 사용합니다.',
         items: [
           '**GLM-5.2:** MIT 라이선스(모델 카드에는 "no regional limits"), 100만 토큰 컨텍스트. 모델 카드는 vLLM 0.23.0 이상 또는 SGLang 0.5.13.post1 이상을 요구합니다.',
           '**GLM-5.3:** 모델 카드에 따르면 GLM-5.2와 같은 753B이며, Z.ai의 카드는 포스트 트레이닝으로 코딩·에이전트 벤치마크가 크게 향상되었다고 보고합니다. 라이선스 파일은 자체 "GLM-5.3 License"입니다.',
@@ -2850,7 +2850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Tamanho: 'Não divulgado',
           },
         ],
-        note: 'Fontes: fichas do Hugging Face de GLM-5.2, GLM-5.3 e GLM-5.3-Flash; páginas de modelo da Artificial Analysis para GLM-5.3 e GLM-5.4; Gigazine para a data dos pesos do GLM-5.3; MarkTechPost para a data do Flash. "AA" = Artificial Analysis.',
+        note: 'Fontes: fichas do Hugging Face de GLM-5.2, GLM-5.3 e GLM-5.3-Flash; páginas de modelo da Artificial Analysis para GLM-5.3 e GLM-5.4; Gigazine para a data dos pesos do GLM-5.3; MarkTechPost para a data do Flash. "AA" = Artificial Analysis. A reportagem da Gigazine sobre o lançamento do GLM-5.3 informa 744B de parâmetros totais; os metadados da ficha do Hugging Face informam 753B, valor que esta página usa.',
         items: [
           '**GLM-5.2:** licença MIT ("no regional limits" segundo a ficha), contexto de 1M de tokens. A ficha pede vLLM 0.23.0 ou posterior, ou SGLang 0.5.13.post1 ou posterior.',
           '**GLM-5.3:** mesmo tamanho de 753B do GLM-5.2 segundo a ficha; a ficha da Z.ai relata grandes ganhos de pós-treinamento em benchmarks de código e agentes. O arquivo de licença é a "GLM-5.3 License" própria.',
@@ -3233,7 +3233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '规模': '未披露',
           },
         ],
-        note: '来源：GLM-5.2、GLM-5.3、GLM-5.3-Flash的Hugging Face模型卡；Artificial Analysis的GLM-5.3与GLM-5.4模型页；GLM-5.3权重日期来自Gigazine；Flash发布日期来自MarkTechPost。“AA”指Artificial Analysis。',
+        note: '来源：GLM-5.2、GLM-5.3、GLM-5.3-Flash的Hugging Face模型卡；Artificial Analysis的GLM-5.3与GLM-5.4模型页；GLM-5.3权重日期来自Gigazine；Flash发布日期来自MarkTechPost。“AA”指Artificial Analysis。 Gigazine关于GLM-5.3发布的报道给出的总参数为744B；Hugging Face模型卡元数据列出的是753B，本页采用后者。',
         items: [
           '**GLM-5.2：** MIT许可证（模型卡称“no regional limits”），100万token上下文。模型卡要求vLLM 0.23.0或更高版本，或SGLang 0.5.13.post1或更高版本。',
           '**GLM-5.3：** 模型卡显示与GLM-5.2同为753B；Z.ai的模型卡报告其后训练在代码与智能体基准上有大幅提升。许可证文件为自定义的“GLM-5.3 License”。',
