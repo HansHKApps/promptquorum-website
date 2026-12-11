@@ -1403,6 +1403,7 @@ const HUB_THEMES: Array<{
       'local-llm-images-video-compared',
       'diffusionbee-review',
       'diffusionbear-review',
+      'phosphene-review',
       'easy-diffusion-review',
       'stable-diffusion-forge-review',
       'radiant-canvas',
