@@ -436,6 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tool Versions Referenced',
         content: [
           'Latest GitHub release tag and its date for each tool named in this guide.',
+          'llama.cpp publishes build tags (b13171, 2026-12-11) alongside the GitHub \'Latest\' release v1.1.1 (2026-12-04); Unsloth\'s GitHub tag is a beta tag, its PyPI version is 2026.12.7.',
         ],
         columns: [
           'Tool',
@@ -926,6 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Versiones de las herramientas citadas',
         content: [
           'Última etiqueta de release de GitHub y su fecha para cada herramienta citada en esta guía.',
+          'llama.cpp publica etiquetas de compilación (b13171, 11/12/2026) además de la release «Latest» de GitHub v1.1.1 (04/12/2026); la etiqueta de GitHub de Unsloth es una etiqueta beta, su versión en PyPI es 2026.12.7.',
         ],
         columns: [
           'Herramienta',
@@ -1416,6 +1418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'إصدارات الأدوات المذكورة',
         content: [
           'أحدث وسم إصدار على GitHub وتاريخه لكل أداة مذكورة في هذا الدليل.',
+          'ينشر llama.cpp وسوم بناء (b13171، 11 ديسمبر 2026) إلى جانب إصدار GitHub الموسوم Latest وهو v1.1.1 (4 ديسمبر 2026)؛ ووسم Unsloth على GitHub هو وسم تجريبي (beta)، أما إصدارها على PyPI فهو 2026.12.7.',
         ],
         columns: [
           'الأداة',
@@ -1906,6 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Versões das ferramentas citadas',
         content: [
           'Última tag de release no GitHub e sua data para cada ferramenta citada neste guia.',
+          'O llama.cpp publica tags de build (b13171, 11/12/2026) além da release «Latest» do GitHub v1.1.1 (04/12/2026); a tag do GitHub da Unsloth é uma tag beta, e a versão no PyPI é 2026.12.7.',
         ],
         columns: [
           'Ferramenta',
@@ -2396,6 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Referenzierte Tool-Versionen',
         content: [
           'Aktuelles GitHub-Release-Tag und sein Datum für jedes in diesem Leitfaden genannte Tool.',
+          'llama.cpp veröffentlicht Build-Tags (b13171, 11.12.2026) neben dem GitHub-Release \'Latest\' v1.1.1 (04.12.2026); der GitHub-Tag von Unsloth ist ein Beta-Tag, die PyPI-Version ist 2026.12.7.',
         ],
         columns: [
           'Tool',
@@ -2886,6 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Versions des outils citées',
         content: [
           'Dernier tag de release GitHub et sa date pour chaque outil cité dans ce guide.',
+          'llama.cpp publie des tags de build (b13171, 11/12/2026) en plus de la release GitHub « Latest » v1.1.1 (04/12/2026) ; le tag GitHub d\'Unsloth est un tag bêta, sa version PyPI est 2026.12.7.',
         ],
         columns: [
           'Outil',
@@ -3376,6 +3382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '本文で言及したツールのバージョン',
         content: [
           'このガイドで挙げた各ツールの、GitHubの最新リリースタグとその日付です。',
+          'llama.cppはGitHubの「Latest」リリースv1.1.1（2026年12月4日）とは別に、ビルドタグ（b13171、2026年12月11日）を公開しています。UnslothのGitHubタグはベータタグで、PyPIのバージョンは2026.12.7です。',
         ],
         columns: [
           'ツール',
@@ -3866,6 +3873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '文中提到的工具版本',
         content: [
           '本指南提到的每个工具在 GitHub 上的最新发布标签及其日期。',
+          'llama.cpp 除 GitHub 的“Latest”版本 v1.1.1（2026年12月4日）外，还发布构建标签（b13171，2026年12月11日）；Unsloth 的 GitHub 标签是 beta 标签，其 PyPI 版本为 2026.12.7。',
         ],
         columns: [
           '工具',
@@ -4356,6 +4364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '본문에서 언급한 도구 버전',
         content: [
           '이 가이드에서 언급한 각 도구의 최신 GitHub 릴리스 태그와 날짜입니다.',
+          'llama.cpp는 GitHub의 \'Latest\' 릴리스 v1.1.1(2026년 12월 4일)과 별도로 빌드 태그(b13171, 2026년 12월 11일)를 게시합니다. Unsloth의 GitHub 태그는 베타 태그이며 PyPI 버전은 2026.12.7입니다.',
         ],
         columns: [
           '도구',
