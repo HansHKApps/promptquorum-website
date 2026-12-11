@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Note: “Download” is the file size shown on Ollama’s library page, not the memory needed at run time. Larger context windows use more memory (Ollama’s context-length docs). Licences are as stated on the model pages; Apache 2.0 permits use, modification and distribution under its conditions, so read the licence text for your case."
+            "text": "Note: “Download” is the file size shown on Ollama’s library page, not the memory needed at run time. Larger context windows use more memory (Ollama’s context-length docs). Licences are taken from the Hugging Face model cards (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), not from Ollama’s library pages. Apache-2.0 permits use, modification and distribution under its conditions, so read the licence text for your case."
           }
         ],
         "rows": [
@@ -135,14 +135,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ollama tag": "`gpt-oss:20b`",
             "Download": "14 GB",
             "Context": "128K",
-            "Licence": "Apache 2.0"
+            "Licence": "Apache-2.0"
           },
           {
             "Model": "Devstral Small 2 (24B)",
             "Ollama tag": "`devstral-small-2:24b`",
             "Download": "15 GB",
             "Context": "384K",
-            "Licence": "Apache 2.0"
+            "Licence": "Apache-2.0"
           }
         ],
         "columns": [
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Warning: do not bind the server to `0.0.0.0` or open its port unless you add protection. Ollama has no built-in authentication, so anyone who can reach the port can use your model; use a firewall or an authenticating reverse proxy."
+            "text": "Warning: do not bind the server to `0.0.0.0` or open its port unless you add protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), so anyone who can reach the port can use your model; use a firewall or an authenticating reverse proxy."
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -299,7 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Using the default context for agent work.** Agents send many files; set `OLLAMA_CONTEXT_LENGTH` and check `ollama ps`.",
           "**Merging generated code unread.** Review it and run the tests.",
           "**Assuming privacy from the model alone.** The model runs locally, but extensions, telemetry or cloud options in the editor tool may still send data; check the settings.",
-          "**Exposing Ollama to the network.** There is no built-in authentication; keep it on localhost or add protection."
+          "**Exposing Ollama to the network.** Ollama’s local API does not require authentication; keep it on localhost or add protection."
         ]
       },
       "faqSection": {
@@ -336,7 +336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is it safe to expose Ollama to my network?",
-            "a": "Not without protection. Ollama has no built-in authentication, and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+            "a": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
           }
         ]
       },
@@ -358,9 +358,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
+          "[Ollama API authentication](https://docs.ollama.com/api/authentication) — API authentication — the local API needs no authentication.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — model card — licence.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — model card — licence.",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — tags, download sizes and context windows.",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, sizes, context window and Apache 2.0 licence statement.",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, sizes, context, licence and capabilities.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, sizes and context window.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, sizes, context and capabilities.",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licence, parameter counts and context length.",
           "[Ollama context length](https://docs.ollama.com/context-length) — default context by VRAM and `OLLAMA_CONTEXT_LENGTH`.",
           "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml fields and roles.",
@@ -516,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Is it safe to expose Ollama to my network?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not without protection. Ollama has no built-in authentication, and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+            "text": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
           }
         }
       ]
@@ -659,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Hinweis: „Download“ ist die auf der Ollama-Bibliotheksseite angegebene Dateigröße, nicht der Speicherbedarf im Betrieb. Größere Kontextfenster brauchen mehr Speicher (Ollama-Doku zur Kontextlänge). Lizenzen entsprechen den Modellseiten; Apache 2.0 erlaubt Nutzung, Änderung und Weitergabe unter seinen Bedingungen, lesen Sie daher den Lizenztext für Ihren Fall."
+            "text": "Hinweis: „Download“ ist die auf der Ollama-Bibliotheksseite angegebene Dateigröße, nicht der Speicherbedarf im Betrieb. Größere Kontextfenster brauchen mehr Speicher (Ollama-Doku zur Kontextlänge). Lizenzen stammen aus den Hugging-Face-Modellkarten, nicht von den Ollama-Bibliotheksseiten. Apache-2.0 erlaubt Nutzung, Änderung und Weitergabe unter seinen Bedingungen, lesen Sie daher den Lizenztext für Ihren Fall."
           }
         ],
         "rows": [
@@ -675,14 +678,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ollama-Tag": "`gpt-oss:20b`",
             "Download": "14 GB",
             "Kontext": "128K",
-            "Lizenz": "Apache 2.0"
+            "Lizenz": "Apache-2.0"
           },
           {
             "Modell": "Devstral Small 2 (24B)",
             "Ollama-Tag": "`devstral-small-2:24b`",
             "Download": "15 GB",
             "Kontext": "384K",
-            "Lizenz": "Apache 2.0"
+            "Lizenz": "Apache-2.0"
           }
         ],
         "columns": [
@@ -703,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Warnung: Binden Sie den Server nicht an `0.0.0.0` und öffnen Sie seinen Port nicht ohne zusätzlichen Schutz. Ollama hat keine eingebaute Authentifizierung, jeder, der den Port erreicht, kann Ihr Modell nutzen; verwenden Sie eine Firewall oder einen authentifizierenden Reverse-Proxy."
+            "text": "Warnung: Binden Sie den Server nicht an `0.0.0.0` und öffnen Sie seinen Port nicht ohne zusätzlichen Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), jeder, der den Port erreicht, kann Ihr Modell nutzen; verwenden Sie eine Firewall oder einen authentifizierenden Reverse-Proxy."
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -839,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Den Standardkontext bei Agenten-Arbeit belassen.** Agenten senden viele Dateien; setzen Sie `OLLAMA_CONTEXT_LENGTH` und prüfen Sie `ollama ps`.",
           "**Generierten Code ungelesen übernehmen.** Prüfen Sie ihn und führen Sie die Tests aus.",
           "**Datenschutz allein vom Modell ableiten.** Das Modell läuft lokal, doch Erweiterungen, Telemetrie oder Cloud-Optionen im Editor-Tool können weiterhin Daten senden; prüfen Sie die Einstellungen.",
-          "**Ollama im Netzwerk freigeben.** Es gibt keine eingebaute Authentifizierung; belassen Sie es auf localhost oder sichern Sie es ab."
+          "**Ollama im Netzwerk freigeben.** Die lokale Ollama-API verlangt keine Authentifizierung; belassen Sie es auf localhost oder sichern Sie es ab."
         ]
       },
       "faqSection": {
@@ -876,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist es sicher, Ollama im Netzwerk freizugeben?",
-            "a": "Nicht ohne Schutz. Ollama hat keine eingebaute Authentifizierung, und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, es nutzen. Belassen Sie es auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+            "a": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, es nutzen. Belassen Sie es auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
           }
         ]
       },
@@ -898,9 +901,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Quellen",
         "items": [
+          "[Ollama: API-Authentifizierung](https://docs.ollama.com/api/authentication) — API-Authentifizierung — die lokale API braucht keine Authentifizierung.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — Modellkarte — Lizenz.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — Modellkarte — Lizenz.",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — Tags, Download-Größen und Kontextfenster.",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — Tags, Größen, Kontextfenster und Angabe zur Apache-2.0-Lizenz.",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — Tags, Größen, Kontext, Lizenz und Fähigkeiten.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — Tags, Größen und Kontextfenster.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — Tags, Größen, Kontext und Fähigkeiten.",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — Lizenz, Parameterzahlen und Kontextlänge.",
           "[Ollama context length](https://docs.ollama.com/context-length) — Standardkontext nach VRAM und `OLLAMA_CONTEXT_LENGTH`.",
           "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml-Felder und Rollen.",
@@ -1056,7 +1062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Ist es sicher, Ollama im Netzwerk freizugeben?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nicht ohne Schutz. Ollama hat keine eingebaute Authentifizierung, und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, es nutzen. Belassen Sie es auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+            "text": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, es nutzen. Belassen Sie es auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
           }
         }
       ]
@@ -1199,7 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Remarque : « Téléchargement » est la taille de fichier affichée sur la page de bibliothèque d’Ollama, pas la mémoire nécessaire à l’exécution. Les fenêtres de contexte plus grandes consomment plus de mémoire (doc d’Ollama sur la longueur de contexte). Les licences sont celles indiquées sur les pages des modèles ; Apache 2.0 permet l’utilisation, la modification et la distribution sous ses conditions, lisez donc le texte de la licence pour votre cas."
+            "text": "Remarque : « Téléchargement » est la taille de fichier affichée sur la page de bibliothèque d’Ollama, pas la mémoire nécessaire à l’exécution. Les fenêtres de contexte plus grandes consomment plus de mémoire (doc d’Ollama sur la longueur de contexte). Les licences proviennent des fiches de modèle Hugging Face (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), pas des pages de bibliothèque d’Ollama. Apache-2.0 permet l’utilisation, la modification et la distribution sous ses conditions, lisez donc le texte de la licence pour votre cas."
           }
         ],
         "rows": [
@@ -1215,14 +1221,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Tag Ollama": "`gpt-oss:20b`",
             "Téléchargement": "14 Go",
             "Contexte": "128K",
-            "Licence": "Apache 2.0"
+            "Licence": "Apache-2.0"
           },
           {
             "Modèle": "Devstral Small 2 (24B)",
             "Tag Ollama": "`devstral-small-2:24b`",
             "Téléchargement": "15 Go",
             "Contexte": "384K",
-            "Licence": "Apache 2.0"
+            "Licence": "Apache-2.0"
           }
         ],
         "columns": [
@@ -1243,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Avertissement : ne liez pas le serveur à `0.0.0.0` et n’ouvrez pas son port sans protection supplémentaire. Ollama n’a pas d’authentification intégrée : toute personne qui atteint le port peut utiliser votre modèle ; utilisez un pare-feu ou un reverse proxy authentifiant."
+            "text": "Avertissement : ne liez pas le serveur à `0.0.0.0` et n’ouvrez pas son port sans protection supplémentaire. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)) : toute personne qui atteint le port peut utiliser votre modèle ; utilisez un pare-feu ou un reverse proxy authentifiant."
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -1379,7 +1385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Garder le contexte par défaut pour un travail d’agent.** Les agents envoient beaucoup de fichiers ; définissez `OLLAMA_CONTEXT_LENGTH` et vérifiez `ollama ps`.",
           "**Fusionner du code généré sans le lire.** Relisez-le et exécutez les tests.",
           "**Supposer la confidentialité du seul fait du modèle.** Le modèle tourne en local, mais les extensions, la télémétrie ou les options cloud de l’outil d’éditeur peuvent quand même envoyer des données ; vérifiez les réglages.",
-          "**Exposer Ollama au réseau.** Il n’y a pas d’authentification intégrée ; gardez-le sur localhost ou protégez-le."
+          "**Exposer Ollama au réseau.** L’API locale d’Ollama n’exige pas d’authentification ; gardez-le sur localhost ou protégez-le."
         ]
       },
       "faqSection": {
@@ -1416,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Est-il sûr d’exposer Ollama au réseau ?",
-            "a": "Pas sans protection. Ollama n’a pas d’authentification intégrée, et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+            "a": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
           }
         ]
       },
@@ -1438,9 +1444,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Sources",
         "items": [
+          "[Ollama : authentification de l’API](https://docs.ollama.com/api/authentication) — authentification de l’API — l’API locale n’exige pas d’authentification.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — fiche du modèle — licence.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — fiche du modèle — licence.",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — tags, tailles de téléchargement et fenêtres de contexte.",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, tailles, fenêtre de contexte et mention de la licence Apache 2.0.",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, tailles, contexte, licence et capacités.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, tailles et fenêtre de contexte.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, tailles, contexte et capacités.",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licence, nombre de paramètres et longueur de contexte.",
           "[Ollama context length](https://docs.ollama.com/context-length) — contexte par défaut selon la VRAM et `OLLAMA_CONTEXT_LENGTH`.",
           "[Continue configuration reference](https://docs.continue.dev/reference) — champs et rôles de config.yaml.",
@@ -1596,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Est-il sûr d’exposer Ollama au réseau ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pas sans protection. Ollama n’a pas d’authentification intégrée, et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+            "text": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
           }
         }
       ]
@@ -1739,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "注：「ダウンロード」はOllamaライブラリページに表示されるファイルサイズで、実行時に必要なメモリではありません。コンテキストウィンドウが大きいほどメモリを使います（Ollamaのコンテキスト長ドキュメント）。ライセンスは各モデルページの記載どおりです。Apache 2.0は条件のもとで利用・改変・配布を認めるため、自分のケースについてライセンス本文を読んでください。"
+            "text": "注：「ダウンロード」はOllamaライブラリページに表示されるファイルサイズで、実行時に必要なメモリではありません。コンテキストウィンドウが大きいほどメモリを使います（Ollamaのコンテキスト長ドキュメント）。ライセンスはHugging Faceのモデルカード（Qwen3-Coder-30B-A3B-Instruct、gpt-oss、Devstral Small 2）によるもので、Ollamaのライブラリページによるものではありません。Apache-2.0は条件のもとで利用・改変・配布を認めるため、自分のケースについてライセンス本文を読んでください。"
           }
         ],
         "rows": [
@@ -1755,14 +1764,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ollamaタグ": "`gpt-oss:20b`",
             "ダウンロード": "14 GB",
             "コンテキスト": "128K",
-            "ライセンス": "Apache 2.0"
+            "ライセンス": "Apache-2.0"
           },
           {
             "モデル": "Devstral Small 2 (24B)",
             "Ollamaタグ": "`devstral-small-2:24b`",
             "ダウンロード": "15 GB",
             "コンテキスト": "384K",
-            "ライセンス": "Apache 2.0"
+            "ライセンス": "Apache-2.0"
           }
         ],
         "columns": [
@@ -1783,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "警告：追加の保護なしにサーバーを`0.0.0.0`にバインドしたり、ポートを公開したりしないでください。Ollamaには組み込みの認証がなく、ポートに到達できる誰もがモデルを使えます。ファイアウォールか認証付きリバースプロキシを使ってください。"
+            "text": "警告：追加の保護なしにサーバーを`0.0.0.0`にバインドしたり、ポートを公開したりしないでください。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、ポートに到達できる誰もがモデルを使えます。ファイアウォールか認証付きリバースプロキシを使ってください。"
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -1919,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**エージェント作業で既定のコンテキストを使う。** エージェントは多くのファイルを送ります。`OLLAMA_CONTEXT_LENGTH`を設定し`ollama ps`で確認します。",
           "**生成コードを読まずにマージする。** レビューしてテストを実行します。",
           "**モデルだけでプライバシーが守られると考える。** モデルはローカルで動きますが、エディタツールの拡張、テレメトリ、クラウドオプションはデータを送ることがあります。設定を確認してください。",
-          "**Ollamaをネットワークに公開する。** 組み込みの認証はありません。localhostのままにするか、保護を追加してください。"
+          "**Ollamaをネットワークに公開する。** OllamaのローカルAPIは認証を要求しません。localhostのままにするか、保護を追加してください。"
         ]
       },
       "faqSection": {
@@ -1956,7 +1965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ollamaをネットワークに公開しても安全ですか？",
-            "a": "保護なしでは安全ではありません。Ollamaには組み込みの認証がなく、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+            "a": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
           }
         ]
       },
@@ -1978,9 +1987,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "出典",
         "items": [
+          "[Ollama: API認証](https://docs.ollama.com/api/authentication) — API認証 — ローカルAPIは認証を要求しません。",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — モデルカード — ライセンス。",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — モデルカード — ライセンス。",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — タグ、ダウンロードサイズ、コンテキストウィンドウ。",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — タグ、サイズ、コンテキストウィンドウ、Apache 2.0ライセンスの記載。",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — タグ、サイズ、コンテキスト、ライセンス、機能。",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — タグ、サイズ、コンテキストウィンドウ。",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — タグ、サイズ、コンテキスト、機能。",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — ライセンス、パラメータ数、コンテキスト長。",
           "[Ollama context length](https://docs.ollama.com/context-length) — VRAM別の既定コンテキストと`OLLAMA_CONTEXT_LENGTH`。",
           "[Continue configuration reference](https://docs.continue.dev/reference) — config.yamlのフィールドとロール。",
@@ -2136,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Ollamaをネットワークに公開しても安全ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "保護なしでは安全ではありません。Ollamaには組み込みの認証がなく、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+            "text": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
           }
         }
       ]
@@ -2279,7 +2291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "说明：“下载”是Ollama库页面显示的文件大小，不是运行时所需的内存。更大的上下文窗口会占用更多内存（Ollama的上下文长度文档）。许可证按各模型页面所述；Apache 2.0在其条件下允许使用、修改和分发，请针对你的情况阅读许可证文本。"
+            "text": "说明：“下载”是Ollama库页面显示的文件大小，不是运行时所需的内存。更大的上下文窗口会占用更多内存（Ollama的上下文长度文档）。许可证取自Hugging Face模型卡片（Qwen3-Coder-30B-A3B-Instruct、gpt-oss、Devstral Small 2），而非Ollama库页面。Apache-2.0在其条件下允许使用、修改和分发，请针对你的情况阅读许可证文本。"
           }
         ],
         "rows": [
@@ -2295,14 +2307,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ollama标签": "`gpt-oss:20b`",
             "下载": "14 GB",
             "上下文": "128K",
-            "许可证": "Apache 2.0"
+            "许可证": "Apache-2.0"
           },
           {
             "模型": "Devstral Small 2 (24B)",
             "Ollama标签": "`devstral-small-2:24b`",
             "下载": "15 GB",
             "上下文": "384K",
-            "许可证": "Apache 2.0"
+            "许可证": "Apache-2.0"
           }
         ],
         "columns": [
@@ -2323,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "警告：没有额外保护时，不要把服务器绑定到`0.0.0.0`或开放其端口。Ollama没有内置认证，任何能访问该端口的人都可以使用你的模型；请使用防火墙或带认证的反向代理。"
+            "text": "警告：没有额外保护时，不要把服务器绑定到`0.0.0.0`或开放其端口。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），任何能访问该端口的人都可以使用你的模型；请使用防火墙或带认证的反向代理。"
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -2459,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**智能体工作使用默认上下文。** 智能体会发送大量文件；请设置`OLLAMA_CONTEXT_LENGTH`并检查`ollama ps`。",
           "**不看就合并生成的代码。** 先审查并运行测试。",
           "**仅凭模型就假定隐私无忧。** 模型在本地运行，但编辑器工具的扩展、遥测或云选项仍可能发送数据；请检查设置。",
-          "**把Ollama暴露到网络。** 它没有内置认证；请保持在localhost或加以保护。"
+          "**把Ollama暴露到网络。** Ollama的本地API不要求认证；请保持在localhost或加以保护。"
         ]
       },
       "faqSection": {
@@ -2496,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "把Ollama暴露到网络安全吗？",
-            "a": "没有保护就不安全。Ollama没有内置认证，绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+            "a": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
           }
         ]
       },
@@ -2518,9 +2530,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "来源",
         "items": [
+          "[Ollama：API认证](https://docs.ollama.com/api/authentication) — API认证 — 本地API不要求认证。",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — 模型卡片 — 许可证。",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — 模型卡片 — 许可证。",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — 标签、下载大小和上下文窗口。",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — 标签、大小、上下文窗口和Apache 2.0许可证说明。",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — 标签、大小、上下文、许可证和能力。",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — 标签、大小和上下文窗口。",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — 标签、大小、上下文和功能。",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — 许可证、参数量和上下文长度。",
           "[Ollama context length](https://docs.ollama.com/context-length) — 按显存划分的默认上下文与`OLLAMA_CONTEXT_LENGTH`。",
           "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml字段与角色。",
@@ -2676,7 +2691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "把Ollama暴露到网络安全吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "没有保护就不安全。Ollama没有内置认证，绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+            "text": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
           }
         }
       ]
@@ -2819,7 +2834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Nota: «Descarga» es el tamaño de archivo que muestra la página de la biblioteca de Ollama, no la memoria necesaria en ejecución. Las ventanas de contexto mayores usan más memoria (doc de Ollama sobre longitud de contexto). Las licencias son las indicadas en las páginas de los modelos; Apache 2.0 permite uso, modificación y distribución bajo sus condiciones, así que lee el texto de la licencia para tu caso."
+            "text": "Nota: «Descarga» es el tamaño de archivo que muestra la página de la biblioteca de Ollama, no la memoria necesaria en ejecución. Las ventanas de contexto mayores usan más memoria (doc de Ollama sobre longitud de contexto). Las licencias proceden de las fichas de modelo de Hugging Face (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), no de las páginas de la biblioteca de Ollama. Apache-2.0 permite uso, modificación y distribución bajo sus condiciones, así que lee el texto de la licencia para tu caso."
           }
         ],
         "rows": [
@@ -2835,14 +2850,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Etiqueta de Ollama": "`gpt-oss:20b`",
             "Descarga": "14 GB",
             "Contexto": "128K",
-            "Licencia": "Apache 2.0"
+            "Licencia": "Apache-2.0"
           },
           {
             "Modelo": "Devstral Small 2 (24B)",
             "Etiqueta de Ollama": "`devstral-small-2:24b`",
             "Descarga": "15 GB",
             "Contexto": "384K",
-            "Licencia": "Apache 2.0"
+            "Licencia": "Apache-2.0"
           }
         ],
         "columns": [
@@ -2863,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Advertencia: no enlaces el servidor a `0.0.0.0` ni abras su puerto sin protección adicional. Ollama no tiene autenticación integrada, así que cualquiera que alcance el puerto puede usar tu modelo; usa un cortafuegos o un proxy inverso con autenticación."
+            "text": "Advertencia: no enlaces el servidor a `0.0.0.0` ni abras su puerto sin protección adicional. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), así que cualquiera que alcance el puerto puede usar tu modelo; usa un cortafuegos o un proxy inverso con autenticación."
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -2999,7 +3014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Usar el contexto por defecto en trabajo con agentes.** Los agentes envían muchos archivos; define `OLLAMA_CONTEXT_LENGTH` y comprueba `ollama ps`.",
           "**Integrar código generado sin leerlo.** Revísalo y ejecuta las pruebas.",
           "**Dar por hecha la privacidad solo por el modelo.** El modelo se ejecuta en local, pero las extensiones, la telemetría o las opciones en la nube de la herramienta del editor aún pueden enviar datos; revisa los ajustes.",
-          "**Exponer Ollama a la red.** No hay autenticación integrada; mantenlo en localhost o protégelo."
+          "**Exponer Ollama a la red.** La API local de Ollama no requiere autenticación; mantenlo en localhost o protégelo."
         ]
       },
       "faqSection": {
@@ -3036,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Es seguro exponer Ollama a mi red?",
-            "a": "No sin protección. Ollama no tiene autenticación integrada, y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+            "a": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
           }
         ]
       },
@@ -3058,9 +3073,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fuentes",
         "items": [
+          "[Ollama: autenticación de la API](https://docs.ollama.com/api/authentication) — autenticación de la API — la API local no requiere autenticación.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — ficha del modelo — licencia.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — ficha del modelo — licencia.",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — etiquetas, tamaños de descarga y ventanas de contexto.",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — etiquetas, tamaños, ventana de contexto y mención de la licencia Apache 2.0.",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — etiquetas, tamaños, contexto, licencia y capacidades.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — etiquetas, tamaños y ventana de contexto.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — etiquetas, tamaños, contexto y capacidades.",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licencia, número de parámetros y longitud de contexto.",
           "[Ollama context length](https://docs.ollama.com/context-length) — contexto por defecto según VRAM y `OLLAMA_CONTEXT_LENGTH`.",
           "[Continue configuration reference](https://docs.continue.dev/reference) — campos y roles de config.yaml.",
@@ -3216,7 +3234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Es seguro exponer Ollama a mi red?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No sin protección. Ollama no tiene autenticación integrada, y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+            "text": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
           }
         }
       ]
@@ -3359,7 +3377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "ملاحظة: «التنزيل» هو حجم الملف المعروض في صفحة مكتبة Ollama، وليس الذاكرة اللازمة أثناء التشغيل. نوافذ السياق الأكبر تستهلك ذاكرة أكثر (وثائق Ollama عن طول السياق). التراخيص كما هي مذكورة في صفحات النماذج؛ ترخيص Apache 2.0 يسمح بالاستخدام والتعديل والتوزيع وفق شروطه، فاقرأ نص الترخيص لحالتك."
+            "text": "ملاحظة: «التنزيل» هو حجم الملف المعروض في صفحة مكتبة Ollama، وليس الذاكرة اللازمة أثناء التشغيل. نوافذ السياق الأكبر تستهلك ذاكرة أكثر (وثائق Ollama عن طول السياق). التراخيص مأخوذة من بطاقات نماذج Hugging Face (Qwen3-Coder-30B-A3B-Instruct وgpt-oss وDevstral Small 2) وليست من صفحات مكتبة Ollama. Apache-2.0 يسمح بالاستخدام والتعديل والتوزيع وفق شروطه، فاقرأ نص الترخيص لحالتك."
           }
         ],
         "rows": [
@@ -3375,14 +3393,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "وسم Ollama": "`gpt-oss:20b`",
             "التنزيل": "14 GB",
             "السياق": "128K",
-            "الترخيص": "Apache 2.0"
+            "الترخيص": "Apache-2.0"
           },
           {
             "النموذج": "Devstral Small 2 (24B)",
             "وسم Ollama": "`devstral-small-2:24b`",
             "التنزيل": "15 GB",
             "السياق": "384K",
-            "الترخيص": "Apache 2.0"
+            "الترخيص": "Apache-2.0"
           }
         ],
         "columns": [
@@ -3403,7 +3421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "تحذير: لا تربط الخادم بالعنوان `0.0.0.0` ولا تفتح منفذه دون حماية إضافية. لا يملك Ollama مصادقة مدمجة، لذا يستطيع أي شخص يصل إلى المنفذ استخدام نموذجك؛ استخدم جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+            "text": "تحذير: لا تربط الخادم بالعنوان `0.0.0.0` ولا تفتح منفذه دون حماية إضافية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، لذا يستطيع أي شخص يصل إلى المنفذ استخدام نموذجك؛ استخدم جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -3539,7 +3557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**استخدام السياق الافتراضي في عمل الوكلاء.** يرسل الوكلاء ملفات كثيرة؛ اضبط `OLLAMA_CONTEXT_LENGTH` وافحص `ollama ps`.",
           "**دمج شيفرة مولَّدة دون قراءتها.** راجعها وشغّل الاختبارات.",
           "**افتراض الخصوصية من النموذج وحده.** يعمل النموذج محليًا، لكن الإضافات أو القياس عن بُعد أو الخيارات السحابية في أداة المحرر قد ترسل بيانات؛ راجع الإعدادات.",
-          "**عرض Ollama على الشبكة.** لا توجد مصادقة مدمجة؛ أبقِه على localhost أو احمِه."
+          "**عرض Ollama على الشبكة.** لا تتطلب واجهة Ollama المحلية مصادقة؛ أبقِه على localhost أو احمِه."
         ]
       },
       "faqSection": {
@@ -3576,7 +3594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل من الآمن عرض Ollama على شبكتي؟",
-            "a": "ليس دون حماية. لا يملك Ollama مصادقة مدمجة، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+            "a": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
           }
         ]
       },
@@ -3598,9 +3616,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "المصادر",
         "items": [
+          "[Ollama: مصادقة الواجهة](https://docs.ollama.com/api/authentication) — مصادقة واجهة البرمجة — الواجهة المحلية لا تتطلب مصادقة.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — بطاقة النموذج — الترخيص.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — بطاقة النموذج — الترخيص.",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — الوسوم وأحجام التنزيل ونوافذ السياق.",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — الوسوم والأحجام ونافذة السياق وذكر ترخيص Apache 2.0.",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — الوسوم والأحجام والسياق والترخيص والقدرات.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — الوسوم والأحجام ونافذة السياق.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — الوسوم والأحجام والسياق والقدرات.",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — الترخيص وعدد المعاملات وطول السياق.",
           "[Ollama context length](https://docs.ollama.com/context-length) — السياق الافتراضي بحسب VRAM والمتغير `OLLAMA_CONTEXT_LENGTH`.",
           "[Continue configuration reference](https://docs.continue.dev/reference) — حقول config.yaml والأدوار.",
@@ -3756,7 +3777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "هل من الآمن عرض Ollama على شبكتي؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ليس دون حماية. لا يملك Ollama مصادقة مدمجة، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+            "text": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
           }
         }
       ]
@@ -3899,7 +3920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Nota: “Download” é o tamanho de arquivo exibido na página da biblioteca do Ollama, não a memória necessária na execução. Janelas de contexto maiores usam mais memória (doc do Ollama sobre tamanho de contexto). As licenças são as indicadas nas páginas dos modelos; a Apache 2.0 permite uso, modificação e distribuição sob suas condições, então leia o texto da licença para o seu caso."
+            "text": "Nota: “Download” é o tamanho de arquivo exibido na página da biblioteca do Ollama, não a memória necessária na execução. Janelas de contexto maiores usam mais memória (doc do Ollama sobre tamanho de contexto). As licenças vêm das fichas de modelo do Hugging Face (Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2), não das páginas da biblioteca do Ollama. Apache-2.0 permite uso, modificação e distribuição sob suas condições, então leia o texto da licença para o seu caso."
           }
         ],
         "rows": [
@@ -3915,14 +3936,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Tag do Ollama": "`gpt-oss:20b`",
             "Download": "14 GB",
             "Contexto": "128K",
-            "Licença": "Apache 2.0"
+            "Licença": "Apache-2.0"
           },
           {
             "Modelo": "Devstral Small 2 (24B)",
             "Tag do Ollama": "`devstral-small-2:24b`",
             "Download": "15 GB",
             "Contexto": "384K",
-            "Licença": "Apache 2.0"
+            "Licença": "Apache-2.0"
           }
         ],
         "columns": [
@@ -3943,7 +3964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Aviso: não vincule o servidor a `0.0.0.0` nem abra sua porta sem proteção adicional. O Ollama não tem autenticação integrada, então qualquer pessoa que alcance a porta pode usar seu modelo; use firewall ou um proxy reverso com autenticação."
+            "text": "Aviso: não vincule o servidor a `0.0.0.0` nem abra sua porta sem proteção adicional. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), então qualquer pessoa que alcance a porta pode usar seu modelo; use firewall ou um proxy reverso com autenticação."
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -4079,7 +4100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Usar o contexto padrão em trabalho com agentes.** Agentes enviam muitos arquivos; defina `OLLAMA_CONTEXT_LENGTH` e confira `ollama ps`.",
           "**Integrar código gerado sem ler.** Revise e execute os testes.",
           "**Presumir privacidade só pelo modelo.** O modelo roda localmente, mas extensões, telemetria ou opções de nuvem da ferramenta do editor ainda podem enviar dados; confira as configurações.",
-          "**Expor o Ollama à rede.** Não há autenticação integrada; mantenha-o em localhost ou proteja-o."
+          "**Expor o Ollama à rede.** A API local do Ollama não exige autenticação; mantenha-o em localhost ou proteja-o."
         ]
       },
       "faqSection": {
@@ -4116,7 +4137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "É seguro expor o Ollama à minha rede?",
-            "a": "Não sem proteção. O Ollama não tem autenticação integrada, e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+            "a": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
           }
         ]
       },
@@ -4138,9 +4159,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "Fontes",
         "items": [
+          "[Ollama: autenticação da API](https://docs.ollama.com/api/authentication) — autenticação da API — a API local não exige autenticação.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — ficha do modelo — licença.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — ficha do modelo — licença.",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — tags, tamanhos de download e janelas de contexto.",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, tamanhos, janela de contexto e menção à licença Apache 2.0.",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, tamanhos, contexto, licença e capacidades.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — tags, tamanhos e janela de contexto.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — tags, tamanhos, contexto e capacidades.",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — licença, número de parâmetros e tamanho de contexto.",
           "[Ollama context length](https://docs.ollama.com/context-length) — contexto padrão por VRAM e `OLLAMA_CONTEXT_LENGTH`.",
           "[Continue configuration reference](https://docs.continue.dev/reference) — campos e papéis do config.yaml.",
@@ -4296,7 +4320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "É seguro expor o Ollama à minha rede?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Não sem proteção. O Ollama não tem autenticação integrada, e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+            "text": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
           }
         }
       ]
@@ -4439,7 +4463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "참고: “다운로드”는 Ollama 라이브러리 페이지에 표시된 파일 크기이며 실행 시 필요한 메모리가 아닙니다. 컨텍스트 창이 클수록 메모리를 더 씁니다(Ollama 컨텍스트 길이 문서). 라이선스는 각 모델 페이지의 표기를 따랐으며, Apache 2.0은 조건에 따라 사용·수정·배포를 허용하므로 자신의 경우에 대해 라이선스 본문을 읽으세요."
+            "text": "참고: “다운로드”는 Ollama 라이브러리 페이지에 표시된 파일 크기이며 실행 시 필요한 메모리가 아닙니다. 컨텍스트 창이 클수록 메모리를 더 씁니다(Ollama 컨텍스트 길이 문서). 라이선스는 Hugging Face 모델 카드(Qwen3-Coder-30B-A3B-Instruct, gpt-oss, Devstral Small 2)에서 가져왔으며 Ollama 라이브러리 페이지가 아닙니다. Apache-2.0은 조건에 따라 사용·수정·배포를 허용하므로 자신의 경우에 대해 라이선스 본문을 읽으세요."
           }
         ],
         "rows": [
@@ -4455,14 +4479,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Ollama 태그": "`gpt-oss:20b`",
             "다운로드": "14 GB",
             "컨텍스트": "128K",
-            "라이선스": "Apache 2.0"
+            "라이선스": "Apache-2.0"
           },
           {
             "모델": "Devstral Small 2 (24B)",
             "Ollama 태그": "`devstral-small-2:24b`",
             "다운로드": "15 GB",
             "컨텍스트": "384K",
-            "라이선스": "Apache 2.0"
+            "라이선스": "Apache-2.0"
           }
         ],
         "columns": [
@@ -4483,7 +4507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "경고: 추가 보호 없이 서버를 `0.0.0.0`에 바인딩하거나 포트를 열지 마세요. Ollama에는 내장 인증이 없어, 포트에 접속할 수 있는 누구나 모델을 사용할 수 있습니다. 방화벽이나 인증이 있는 리버스 프록시를 사용하세요."
+            "text": "경고: 추가 보호 없이 서버를 `0.0.0.0`에 바인딩하거나 포트를 열지 마세요. Ollama의 로컬 API는 인증을 요구하지 않아([Ollama 문서](https://docs.ollama.com/api/authentication)), 포트에 접속할 수 있는 누구나 모델을 사용할 수 있습니다. 방화벽이나 인증이 있는 리버스 프록시를 사용하세요."
           }
         ],
         "codeBlock": "# macOS / Linux shell. Precondition: Ollama is installed.\nollama pull qwen3-coder:30b   # 19 GB download according to Ollama's library page\n\n# Quit any running Ollama app or service first, then start the server with a larger context window:\nOLLAMA_CONTEXT_LENGTH=32768 ollama serve\n\n# In a second terminal: run the model once, then check its context size and GPU use\nollama run qwen3-coder:30b \"Write a Python function that merges two sorted lists.\"\nollama ps",
@@ -4619,7 +4643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**에이전트 작업에 기본 컨텍스트 쓰기.** 에이전트는 많은 파일을 보냅니다. `OLLAMA_CONTEXT_LENGTH`를 설정하고 `ollama ps`를 확인하세요.",
           "**생성된 코드를 읽지 않고 병합하기.** 검토하고 테스트를 실행하세요.",
           "**모델만으로 개인정보가 보호된다고 가정하기.** 모델은 로컬에서 실행되지만 에디터 도구의 확장, 텔레메트리, 클라우드 옵션은 여전히 데이터를 보낼 수 있습니다. 설정을 확인하세요.",
-          "**Ollama를 네트워크에 노출하기.** 내장 인증이 없으므로 localhost에 두거나 보호 장치를 추가하세요."
+          "**Ollama를 네트워크에 노출하기.** 로컬 API가 인증을 요구하지 않으므로 localhost에 두거나 보호 장치를 추가하세요."
         ]
       },
       "faqSection": {
@@ -4656,7 +4680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ollama를 네트워크에 노출해도 안전한가요?",
-            "a": "보호 없이는 안전하지 않습니다. Ollama에는 내장 인증이 없고, 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+            "a": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
           }
         ]
       },
@@ -4678,9 +4702,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "sources",
         "title": "출처",
         "items": [
+          "[Ollama: API 인증](https://docs.ollama.com/api/authentication) — API 인증 — 로컬 API는 인증을 요구하지 않습니다.",
+          "[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) — 모델 카드 — 라이선스.",
+          "[Devstral-Small-2-24B-Instruct-2512](https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512) — 모델 카드 — 라이선스.",
           "[Ollama: qwen3-coder](https://ollama.com/library/qwen3-coder) — 태그, 다운로드 크기, 컨텍스트 창.",
-          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — 태그, 크기, 컨텍스트 창, Apache 2.0 라이선스 표기.",
-          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — 태그, 크기, 컨텍스트, 라이선스, 기능.",
+          "[Ollama: gpt-oss](https://ollama.com/library/gpt-oss) — 태그, 크기, 컨텍스트 창.",
+          "[Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) — 태그, 크기, 컨텍스트, 기능.",
           "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — 라이선스, 파라미터 수, 컨텍스트 길이.",
           "[Ollama context length](https://docs.ollama.com/context-length) — VRAM별 기본 컨텍스트와 `OLLAMA_CONTEXT_LENGTH`.",
           "[Continue configuration reference](https://docs.continue.dev/reference) — config.yaml 필드와 역할.",
@@ -4836,7 +4863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Ollama를 네트워크에 노출해도 안전한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "보호 없이는 안전하지 않습니다. Ollama에는 내장 인증이 없고, 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+            "text": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
           }
         }
       ]

@@ -61901,5 +61901,41 @@
       "period": "28d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "42c7b5d5-74e8-4c42-ae50-4ee03811236b",
+    "slug": "/local-llms/prompt-engineering-for-local-models",
+    "date": "2026-12-11T19:04:47.670Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "No built-in authentication claim",
+        "new": "Ollama local API does not require authentication (docs link)"
+      }
+    ],
+    "reason": "Review fix: sourced Ollama authentication wording in FAQ",
+    "queries": [
+      "local llm test prompts"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "79e74d74-4c83-4465-ab2c-8832c8699f4b",
+    "slug": "/local-llms/local-llms-for-coding-workflows",
+    "date": "2026-12-11T19:04:47.775Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "No built-in authentication claim",
+        "new": "Ollama local API does not require authentication (docs link)"
+      }
+    ],
+    "reason": "Review fix: sourced Ollama authentication wording in FAQ",
+    "queries": [
+      "local llm test prompts"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
