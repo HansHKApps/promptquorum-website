@@ -10,8 +10,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: 'Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)',
     seoTitle: 'Run a Local LLM on iPad and Android Tablet in 2026',
@@ -72,7 +72,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Remote connection recommended over on-device for 7B+ models — home machine runs the model faster than any tablet.',
           'SillyTavern and RisuAI both have mobile-responsive UIs that work in iPad Safari / Android Chrome.',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -156,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPad Pro M5 is the iPad best suited to 7B–8B models.** Apple raised the base RAM on the M5 iPad Pro to 12 GB (16 GB on the 1 TB/2 TB storage tiers), up from 8 GB on the base M4 iPad Pro, and increased memory bandwidth to 153 GB/s from 120 GB/s — LLM inference on Apple Silicon is memory-bandwidth-bound, so this translates directly into faster generation. iPad Air M4 (12 GB, up from 8 GB on the M3 Air) now runs 3B–4B models comfortably instead of merely adequately. The iPad Air M3 (8 GB) and other 8 GB iPads are limited to 1B–3B models at Q4. [iPhone with 8 GB RAM also runs small models](/power-local-llm/best-local-llm-apps-iphone-2026) through LLM Farm.',
         items: [
           '**PocketPal AI** (free, open-source MIT, iOS + Android): runs GGUF models through llama.cpp, downloads models from Hugging Face inside the app or imports files, and includes a built-in benchmark so you can measure your own tablet\'s tokens per second. Last upstream update: 2026-10-19. See the [PocketPal AI review](/power-local-llm/pocketpal-ai-review).',
-          '**Locally AI** (free with paid options, closed-source, iPhone/iPad/Mac): runs open models through Apple\'s MLX framework, built for Apple Silicon. Last App Store update: 2026-10-15. See the [Locally AI review](/power-local-llm/locally-ai-review).',
+          '**Locally AI** (free with paid options, closed-source, iPhone/iPad/Mac): runs open models through Apple\'s MLX framework, built for Apple Silicon. Last App Store update: 2026-11-04. See the [Locally AI review](/power-local-llm/locally-ai-review).',
           '**Google AI Edge Gallery** (free, Apache 2.0, iOS + Android): Google\'s on-device app for its Gemma models, running on the LiteRT-LM runtime. Last upstream update: 2026-10-23. See the [Google AI Edge Gallery review](/power-local-llm/google-ai-edge-gallery-review). It also runs Gemma 4 (E2B and E4B), Google\'s current small on-device models.',
           '**LLM Farm** (free, MIT, iOS-only): Apple removed the App Store listing in August 2025, and the project\'s README lists both the App Store and TestFlight as "temporarily unavailable" — the only route is building from [source](https://github.com/guinmoon/LLMFarm) in Xcode. Last upstream update: 2026-01-30, more than 180 days ago, so it may be unmaintained; check the repository before relying on it. See the [LLM Farm review](/power-local-llm/llm-farm-review).',
           '**Importing models:** in PocketPal AI, download a GGUF model from Hugging Face inside the app, or import a GGUF file you transferred with Apple Files. Models are stored in the app\'s local storage — not iCloud.',
@@ -414,6 +414,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Can I still install LLM Farm on an iPad?',
             a: 'Not from the App Store. Apple removed LLM Farm in August 2025, and the project\'s README lists both the App Store and TestFlight as temporarily unavailable. The only route is building it from [source](https://github.com/guinmoon/LLMFarm) in Xcode. Its last upstream update was 2026-01-30, so it may be unmaintained. PocketPal AI and Locally AI are the installable alternatives on iPad.',
           },
+          {
+            q: 'Which tablet AI apps changed recently, and does it change the advice?',
+            a: 'As of 2026-12-11, PocketPal AI is at v1.25.1 (GitHub release 2 December 2026; App Store update 5 December 2026), Google AI Edge Gallery is at 1.0.24 (GitHub release 8 December 2026), and Locally AI (now listed on the App Store as "Locally AI by LM Studio", publisher Element Labs Inc.) is at 1.67.0 (4 November 2026, adding Liquid AI LFM 3 models and a faster LM Link for remote models). Ollama\'s latest release is v0.40.22 (5 December 2026). The two-mode advice on this page, on-device inference for 3B–4B models and a remote connection to a home machine for larger ones, is unchanged by these releases.',
+          },
         ],
       },
       relatedReading: {
@@ -444,8 +448,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: 'KI lokal auf Ihrem Tablet ausführen: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)',
     seoTitle: 'KI lokal auf iPad und Android-Tablet 2026 ausführen',
@@ -505,7 +509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Remote-Verbindung wird gegenüber On-Device für 7B+ Modelle empfohlen — der Home-Computer führt das Modell schneller aus als jedes Tablet.',
           'SillyTavern und RisuAI haben beide mobile-responsive UIs, die in iPad Safari / Android Chrome funktionieren.',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -589,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPad Pro M5 ist das iPad, das sich am besten für 7B–8B-Modelle eignet.** Apple hat den Basis-RAM des M5 iPad Pro auf 12 GB angehoben (16 GB bei den 1 TB/2 TB-Speicherstufen), gegenüber 8 GB beim Basis-M4-iPad-Pro, und die Speicherbandbreite von 120 GB/s auf 153 GB/s erhöht — LLM-Inferenz auf Apple Silicon ist speicherbandbreiten-limitiert, was sich direkt in schnellerer Generierung niederschlägt. iPad Air M4 (12 GB, gegenüber 8 GB beim M3 Air) führt 3B–4B-Modelle jetzt komfortabel statt nur angemessen aus. Das iPad Air M3 (8 GB) und andere iPads mit 8 GB sind auf 1B–3B-Modelle in Q4 beschränkt. [iPhone mit 8 GB RAM führt auch kleine Modelle aus](/de/power-local-llm/best-local-llm-apps-iphone-2026).',
         items: [
           '**PocketPal AI** (kostenlos, Open-Source MIT, iOS + Android): führt GGUF-Modelle über llama.cpp aus, lädt Modelle in der App von Hugging Face herunter oder importiert Dateien und enthält einen integrierten Benchmark, mit dem Sie die Token pro Sekunde Ihres eigenen Tablets messen können. Letztes Upstream-Update: 19. Oktober 2026. Siehe das [PocketPal-AI-Review](/de/power-local-llm/pocketpal-ai-review).',
-          '**Locally AI** (kostenlos mit Bezahloptionen, Closed-Source, iPhone/iPad/Mac): führt offene Modelle über Apples MLX-Framework aus, gebaut für Apple Silicon. Letztes App-Store-Update: 15. Oktober 2026. Siehe das [Locally-AI-Review](/de/power-local-llm/locally-ai-review).',
+          '**Locally AI** (kostenlos mit Bezahloptionen, Closed-Source, iPhone/iPad/Mac): führt offene Modelle über Apples MLX-Framework aus, gebaut für Apple Silicon. Letztes App-Store-Update: 4. November 2026. Siehe das [Locally-AI-Review](/de/power-local-llm/locally-ai-review).',
           '**Google AI Edge Gallery** (kostenlos, Apache 2.0, iOS + Android): Googles On-Device-App für seine Gemma-Modelle, basierend auf der LiteRT-LM-Runtime. Letztes Upstream-Update: 23. Oktober 2026. Siehe das [Google-AI-Edge-Gallery-Review](/de/power-local-llm/google-ai-edge-gallery-review). Die App führt außerdem Gemma 4 (E2B und E4B) aus, Googles aktuelle kleine Modelle für den Einsatz auf dem Gerät.',
           '**LLM Farm** (kostenlos, MIT, nur iOS): Apple hat den App-Store-Eintrag im August 2025 entfernt, und die README des Projekts führt sowohl App Store als auch TestFlight als „vorübergehend nicht verfügbar“ — der einzige Weg ist, es aus dem [Quellcode](https://github.com/guinmoon/LLMFarm) in Xcode zu bauen. Letztes Upstream-Update: 30. Januar 2026, vor mehr als 180 Tagen, es könnte also nicht mehr gepflegt werden; prüfen Sie das Repository, bevor Sie sich darauf verlassen. Siehe das [LLM-Farm-Review](/de/power-local-llm/llm-farm-review).',
           '**Modelle importieren:** in PocketPal AI laden Sie ein GGUF-Modell in der App von Hugging Face herunter oder importieren eine GGUF-Datei, die Sie per Apple Files übertragen haben. Modelle werden im lokalen Speicher der App gespeichert — nicht in iCloud.',
@@ -871,6 +875,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Kann ich LLM Farm noch auf dem iPad installieren?',
             a: 'Nicht über den App Store. Apple hat LLM Farm im August 2025 entfernt, und die README des Projekts führt sowohl den App Store als auch TestFlight als vorübergehend nicht verfügbar. Der einzige Weg ist der Bau aus dem [Quellcode](https://github.com/guinmoon/LLMFarm) in Xcode. Das letzte Upstream-Update war am 30. Januar 2026, daher wird das Projekt möglicherweise nicht mehr gepflegt. PocketPal AI und Locally AI sind die installierbaren Alternativen auf dem iPad.',
           },
+          {
+            q: 'Welche KI-Apps für Tablets haben sich zuletzt geändert, und ändert das die Empfehlung?',
+            a: 'Stand 11.12.2026: PocketPal AI steht bei v1.25.1 (GitHub-Release vom 2. Dezember 2026; App-Store-Update vom 5. Dezember 2026), Google AI Edge Gallery bei 1.0.24 (GitHub-Release vom 8. Dezember 2026) und Locally AI (im App Store jetzt als „Locally AI by LM Studio“ gelistet, Anbieter Element Labs Inc.) bei 1.67.0 (4. November 2026, mit Liquid-AI-LFM-3-Modellen und einem schnelleren LM Link für Remote-Modelle). Die neueste Ollama-Version ist v0.40.22 (5. Dezember 2026). Die Zwei-Modi-Empfehlung dieser Seite, On-Device-Inferenz für 3B–4B-Modelle und eine Fernverbindung zu einem Heimrechner für größere Modelle, ändert sich durch diese Releases nicht.',
+          },
         ],
       },
       relatedReading: {
@@ -906,7 +914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'de',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       articleBody:
@@ -947,8 +955,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: 'Exécuter l\'IA localement sur votre tablette : iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)',
     seoTitle: 'Exécuter l\'IA localement sur iPad et tablette Android 2026',
@@ -1009,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Connexion à distance recommandée pour 7B+ — machine locale plus rapide que toute tablette.',
           'SillyTavern et RisuAI ont des UI réactives mobiles fonctionnant Safari / Android Chrome.',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1093,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPad Pro M5 est l\'iPad le mieux adapté aux modèles 7B–8B.** Apple a porté la RAM de base du M5 iPad Pro à 12 GB (16 GB sur les paliers de stockage 1 TB/2 TB), contre 8 GB sur le M4 iPad Pro de base, et augmenté la bande passante mémoire de 120 GB/s à 153 GB/s — l\'inférence LLM sur Apple Silicon étant limitée par la bande passante mémoire, cela se traduit directement par une génération plus rapide. iPad Air M4 (12 GB, contre 8 GB sur le M3 Air) exécute désormais les modèles 3B–4B confortablement, et non plus seulement correctement. L\'iPad Air M3 (8 GB) et les autres iPad de 8 GB sont limités aux modèles 1B–3B en Q4. [Un iPhone avec 8 GB de RAM exécute aussi de petits modèles](/fr/power-local-llm/best-local-llm-apps-iphone-2026) via LLM Farm.',
         items: [
           '**PocketPal AI** (gratuit, open-source MIT, iOS + Android) : exécute des modèles GGUF via llama.cpp, télécharge les modèles depuis Hugging Face dans l\'app ou importe des fichiers, et inclut un benchmark intégré pour mesurer les tokens par seconde de votre propre tablette. Dernière mise à jour en amont : 19 octobre 2026 (2026-10-19). Voir l\'[avis sur PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
-          '**Locally AI** (gratuit avec options payantes, code fermé, iPhone/iPad/Mac) : exécute des modèles ouverts via le framework MLX d\'Apple, conçu pour Apple Silicon. Dernière mise à jour App Store : 15 octobre 2026 (2026-10-15). Voir l\'[avis sur Locally AI](/fr/power-local-llm/locally-ai-review).',
+          '**Locally AI** (gratuit avec options payantes, code fermé, iPhone/iPad/Mac) : exécute des modèles ouverts via le framework MLX d\'Apple, conçu pour Apple Silicon. Dernière mise à jour App Store : 4 novembre 2026 (2026-11-04). Voir l\'[avis sur Locally AI](/fr/power-local-llm/locally-ai-review).',
           '**Google AI Edge Gallery** (gratuit, Apache 2.0, iOS + Android) : l\'app sur appareil de Google pour ses modèles Gemma, basée sur le runtime LiteRT-LM. Dernière mise à jour en amont : 23 octobre 2026 (2026-10-23). Voir l\'[avis sur Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review). Elle exécute aussi Gemma 4 (E2B et E4B), les petits modèles actuels de Google pour l\'appareil.',
           '**LLM Farm** (gratuit, MIT, iOS uniquement) : Apple a retiré la fiche App Store en août 2025, et le README du projet indique que l\'App Store et TestFlight sont tous deux « temporairement indisponibles » — la seule voie est de compiler depuis les [sources](https://github.com/guinmoon/LLMFarm) dans Xcode. Dernière mise à jour en amont : 30 janvier 2026 (2026-01-30), il y a plus de 180 jours, le projet n\'est donc peut-être plus maintenu ; vérifiez le dépôt avant de vous y fier. Voir l\'[avis sur LLM Farm](/fr/power-local-llm/llm-farm-review).',
           '**Importer des modèles :** dans PocketPal AI, téléchargez un modèle GGUF depuis Hugging Face dans l\'app, ou importez un fichier GGUF transféré via Fichiers d\'Apple. Stockage local de l\'app — pas iCloud.',
@@ -1361,6 +1369,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Peut-on encore installer LLM Farm sur iPad ?',
             a: 'Pas depuis l\'App Store. Apple a retiré LLM Farm en août 2025, et le README du projet indique que l\'App Store comme TestFlight sont temporairement indisponibles. La seule voie est de le compiler depuis les [sources](https://github.com/guinmoon/LLMFarm) dans Xcode. Sa dernière mise à jour en amont date du 30 janvier 2026 ; il est peut-être abandonné. PocketPal AI et Locally AI sont les alternatives installables sur iPad.',
           },
+          {
+            q: 'Quelles applis d\'IA pour tablette ont changé récemment, et cela modifie-t-il le conseil ?',
+            a: 'Au 11/12/2026, PocketPal AI est en v1.25.1 (version GitHub du 2 décembre 2026 ; mise à jour App Store du 5 décembre 2026), Google AI Edge Gallery en 1.0.24 (version GitHub du 8 décembre 2026) et Locally AI (désormais listée sur l\'App Store sous le nom « Locally AI by LM Studio », éditeur Element Labs Inc.) en 1.67.0 (4 novembre 2026, avec les modèles LFM 3 de Liquid AI et un LM Link plus rapide pour les modèles distants). La dernière version d\'Ollama est la v0.40.22 (5 décembre 2026). Le conseil à deux modes de cette page, inférence sur l\'appareil pour les modèles de 3B–4B et connexion à distance à une machine domestique pour les plus grands, n\'est pas modifié par ces versions.',
+          },
         ],
       },
       relatedReading: {
@@ -1396,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'fr',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       articleBody:
@@ -1437,8 +1449,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: 'タブレットでAIをローカル実行：iPad Pro M5・Galaxy Tab S10・OnePlus Pad 2（2026年版）',
     seoTitle: 'iPadとAndroidタブレットでAIをローカル実行 2026',
@@ -1498,7 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '7B以上はリモート接続推奨 — ホームマシンの方がどのタブレットよりも高速。',
           'SillyTavernとRisuAIはiPad Safari・Android Chromeで動作するモバイル対応UIを搭載。',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -1582,7 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPad Pro M5は7B〜8Bモデルに最も適したiPadです。** AppleはM5 iPad Proのベースメモリを従来のM4 iPad Proベースモデルの8GBから12GBに引き上げ（1TB/2TBストレージモデルは16GB）、メモリ帯域幅を120GB/sから153GB/sに向上させました — Apple SiliconでのLLM推論はメモリ帯域幅に律速されるため、これは直接的な生成速度の向上につながります。iPad Air M4（12GB、M3 Airの8GBから増加）は、3B〜4Bモデルを「適切」ではなく「快適」に実行できるようになりました。iPad Air M3（8GB）とその他の8GB iPadは、Q4で1B〜3Bモデルに限られます。[8GB RAM iPhoneもLLM Farm経由で小型モデルを実行できます](/ja/power-local-llm/best-local-llm-apps-iphone-2026)。',
         items: [
           '**PocketPal AI**（無料、オープンソースMIT、iOS + Android）：llama.cpp経由でGGUFモデルを実行し、アプリ内でHugging Faceからモデルをダウンロードするかファイルをインポートでき、お使いのタブレットのトークン/秒を自分で測れるベンチマーク機能を内蔵しています。最終アップストリーム更新：2026-10-19。[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review)を参照。',
-          '**Locally AI**（無料、有料オプションあり、クローズドソース、iPhone/iPad/Mac）：Apple Silicon向けに作られたAppleのMLXフレームワークでオープンモデルを実行します。最終App Store更新：2026-10-15。[Locally AIレビュー](/ja/power-local-llm/locally-ai-review)を参照。',
+          '**Locally AI**（無料、有料オプションあり、クローズドソース、iPhone/iPad/Mac）：Apple Silicon向けに作られたAppleのMLXフレームワークでオープンモデルを実行します。最終App Store更新：2026-11-04。[Locally AIレビュー](/ja/power-local-llm/locally-ai-review)を参照。',
           '**Google AI Edge Gallery**（無料、Apache 2.0、iOS + Android）：LiteRT-LMランタイム上でGemmaモデルを動かすGoogleのオンデバイスアプリ。最終アップストリーム更新：2026-10-23。[Google AI Edge Galleryレビュー](/ja/power-local-llm/google-ai-edge-gallery-review)を参照。Gemma 4（E2BとE4B）、Googleの最新の小型オンデバイスモデルも動かせます。',
           '**LLM Farm**（無料、MIT、iOS専用）：Appleが2025年8月にApp Storeの掲載を削除し、プロジェクトのREADMEもApp StoreとTestFlightの両方を「一時的に利用不可」としています — 唯一の方法はXcodeで[ソース](https://github.com/guinmoon/LLMFarm)からビルドすることです。最終アップストリーム更新：2026-01-30で180日以上前のため、メンテナンスされていない可能性があります。利用前にリポジトリを確認してください。[LLM Farmレビュー](/ja/power-local-llm/llm-farm-review)を参照。',
           '**モデルのインポート：** PocketPal AIでは、アプリ内でHugging FaceからGGUFモデルをダウンロードするか、Apple Filesで転送したGGUFファイルをインポートします。モデルはアプリのローカルストレージに保存 — iCloudではありません。',
@@ -1857,6 +1869,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'LLM Farmは今でもiPadにインストールできますか？',
             a: 'App Storeからはできません。AppleはLLM Farmを2025年8月に削除し、プロジェクトのREADMEもApp StoreとTestFlightの両方を一時的に利用不可としています。方法は、Xcodeで[ソース](https://github.com/guinmoon/LLMFarm)からビルドすることだけです。最終アップストリーム更新は2026年1月30日のため、保守が止まっている可能性があります。iPadでインストールできる代替は、PocketPal AIとLocally AIです。',
           },
+          {
+            q: '最近変わったタブレット向けAIアプリはどれで、推奨は変わりますか？',
+            a: '2026年12月11日時点で、PocketPal AIはv1.25.1（GitHubリリースは2026年12月2日、App Store更新は2026年12月5日）、Google AI Edge Galleryは1.0.24（GitHubリリースは2026年12月8日）、Locally AI（App Storeでは現在「Locally AI by LM Studio」として掲載、提供元はElement Labs Inc.）は1.67.0（2026年11月4日、Liquid AIのLFM 3モデルとリモートモデル向けの高速なLM Linkを追加）です。Ollamaの最新リリースはv0.40.22（2026年12月5日）です。このページの2つのモード、つまり3B〜4Bモデルは端末上で、より大きなモデルは自宅のマシンへのリモート接続で、という推奨は、これらのリリースで変わりません。',
+          },
         ],
       },
       relatedReading: {
@@ -1892,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'ja',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', 'name': 'PromptQuorum' },
       publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       articleBody:
@@ -1938,8 +1954,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: '在平板上本地运行AI：iPad Pro M5、Galaxy Tab S10、OnePlus Pad 2（2026）',
     seoTitle: '在iPad和安卓平板上本地运行AI 2026',
@@ -1999,7 +2015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '7B以上模型推荐远程连接而非本地推理——家用机器运行速度远超任何平板。',
           'SillyTavern和RisuAI均有移动端响应式界面，支持iPad Safari / 安卓Chrome。',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -2083,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPad Pro M5是最适合运行7B至8B模型的iPad。** 苹果将M5 iPad Pro基础内存提升至12 GB（1 TB/2 TB存储版为16 GB），高于上一代M4基础版的8 GB，内存带宽也从120 GB/s提升至153 GB/s——由于Apple Silicon上的LLM推理受内存带宽制约，这直接转化为更快的生成速度。iPad Air M4（12 GB，高于M3 Air的8 GB）现在可以流畅运行3B至4B模型，而不仅仅是勉强运行。iPad Air M3（8 GB）和其他8 GB iPad仅限于Q4量化的1B至3B模型。[配备8 GB RAM的iPhone也可通过LLM Farm运行小型模型](/zh/power-local-llm/best-local-llm-apps-iphone-2026)。',
         items: [
           '**PocketPal AI**（免费，开源MIT，iOS + 安卓）：通过llama.cpp运行GGUF模型，可在应用内从Hugging Face下载模型或导入文件，并内置基准测试，方便您测量自己平板的每秒词元数。最近一次上游更新：2026-10-19。参见[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review)。',
-          '**Locally AI**（免费含付费选项，闭源，iPhone/iPad/Mac）：通过苹果的MLX框架运行开源模型，专为Apple Silicon打造。最近一次App Store更新：2026-10-15。参见[Locally AI评测](/zh/power-local-llm/locally-ai-review)。',
+          '**Locally AI**（免费含付费选项，闭源，iPhone/iPad/Mac）：通过苹果的MLX框架运行开源模型，专为Apple Silicon打造。最近一次App Store更新：2026-11-04。参见[Locally AI评测](/zh/power-local-llm/locally-ai-review)。',
           '**Google AI Edge Gallery**（免费，Apache 2.0，iOS + 安卓）：Google面向Gemma模型的本地推理应用，基于LiteRT-LM运行时。最近一次上游更新：2026-10-23。参见[Google AI Edge Gallery评测](/zh/power-local-llm/google-ai-edge-gallery-review)。它还能运行 Gemma 4（E2B 和 E4B），即谷歌目前的小尺寸设备端模型。',
           '**LLM Farm**（免费，MIT，仅iOS）：苹果于2025年8月下架了其App Store页面，项目README也将App Store和TestFlight均列为"暂时不可用"——唯一途径是在Xcode中从[源码](https://github.com/guinmoon/LLMFarm)构建。最近一次上游更新：2026-01-30，距今已超过180天，可能已无人维护；依赖前请先查看代码仓库。参见[LLM Farm评测](/zh/power-local-llm/llm-farm-review)。',
           '**导入模型：** 在PocketPal AI中，可在应用内从Hugging Face下载GGUF模型，或导入通过苹果文件应用传输的GGUF文件。模型存储在应用本地存储中——不使用iCloud。',
@@ -2341,6 +2357,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '现在还能在 iPad 上安装 LLM Farm 吗？',
             a: '无法通过 App Store 安装。苹果已于 2025 年 8 月下架 LLM Farm，项目 README 也将 App Store 和 TestFlight 均列为暂时不可用。唯一的方法是在 Xcode 中从[源码](https://github.com/guinmoon/LLMFarm)构建。其最近一次上游更新是 2026 年 1 月 30 日，可能已停止维护。iPad 上可安装的替代方案是 PocketPal AI 和 Locally AI。',
           },
+          {
+            q: '最近有哪些平板AI应用发生了变化？这会改变建议吗？',
+            a: '截至2026年12月11日，PocketPal AI为v1.25.1（GitHub发布于2026年12月2日，App Store更新于2026年12月5日），Google AI Edge Gallery为1.0.24（GitHub发布于2026年12月8日），Locally AI（App Store上现名为“Locally AI by LM Studio”，发行方为Element Labs Inc.）为1.67.0（2026年11月4日，新增Liquid AI的LFM 3模型以及面向远程模型的更快的LM Link）。Ollama的最新版本为v0.40.22（2026年12月5日）。本页的双模式建议——3B–4B模型在设备端运行，更大的模型通过远程连接家中的机器运行——不受这些版本影响。',
+          },
         ],
       },
       relatedReading: {
@@ -2386,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'zh',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       author: { '@type': 'Organization', 'name': 'PromptQuorum' },
       publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       articleBody:
@@ -2433,8 +2453,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: 'Ejecuta IA local en tu tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)',
     seoTitle: 'Ejecutar IA localmente en iPad y tablet Android 2026',
@@ -2495,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Se recomienda la conexión remota sobre el dispositivo para modelos de 7B en adelante — la máquina en casa ejecuta el modelo más rápido que cualquier tablet.',
           'SillyTavern y RisuAI tienen interfaces adaptadas a móvil que funcionan en iPad Safari / Android Chrome.',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -2579,7 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**El iPad Pro M5 es el iPad más adecuado para modelos de 7B a 8B.** Apple elevó la RAM base del iPad Pro M5 a 12 GB (16 GB en los niveles de almacenamiento de 1 TB/2 TB), frente a los 8 GB del iPad Pro M4 base, y aumentó el ancho de banda de memoria de 120 GB/s a 153 GB/s — la inferencia LLM en Apple Silicon está limitada por el ancho de banda de memoria, así que esto se traduce directamente en una generación más rápida. El iPad Air M4 (12 GB, frente a los 8 GB del M3 Air) ahora ejecuta modelos de 3B a 4B con comodidad, en lugar de simplemente de forma adecuada. El iPad Air M3 (8 GB) y otros iPads de 8 GB se limitan a modelos de 1B a 3B en Q4. [El iPhone con 8 GB de RAM también ejecuta modelos pequeños](/es/power-local-llm/best-local-llm-apps-iphone-2026) mediante LLM Farm.',
         items: [
           '**PocketPal AI** (gratis, código abierto MIT, iOS + Android): ejecuta modelos GGUF mediante llama.cpp, descarga modelos de Hugging Face dentro de la app o importa archivos, e incluye un benchmark integrado para medir los tokens por segundo de tu propia tablet. Última actualización upstream: 19 de octubre de 2026. Consulta la [reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
-          '**Locally AI** (gratis con opciones de pago, código cerrado, iPhone/iPad/Mac): ejecuta modelos abiertos mediante el framework MLX de Apple, creado para Apple Silicon. Última actualización en la App Store: 15 de octubre de 2026. Consulta la [reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
+          '**Locally AI** (gratis con opciones de pago, código cerrado, iPhone/iPad/Mac): ejecuta modelos abiertos mediante el framework MLX de Apple, creado para Apple Silicon. Última actualización en la App Store: 4 de noviembre de 2026. Consulta la [reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
           '**Google AI Edge Gallery** (gratis, Apache 2.0, iOS + Android): la app de Google para ejecutar sus modelos Gemma en el dispositivo, sobre el runtime LiteRT-LM. Última actualización upstream: 23 de octubre de 2026. Consulta la [reseña de Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review). También ejecuta Gemma 4 (E2B y E4B), los modelos pequeños actuales de Google para el dispositivo.',
           '**LLM Farm** (gratis, MIT, solo iOS): Apple retiró la ficha de la App Store en agosto de 2025, y el README del proyecto indica que tanto la App Store como TestFlight están "temporalmente no disponibles" — la única vía es compilarlo desde el [código fuente](https://github.com/guinmoon/LLMFarm) en Xcode. Última actualización upstream: 30 de enero de 2026, hace más de 180 días, por lo que puede estar sin mantenimiento; revisa el repositorio antes de depender de él. Consulta la [reseña de LLM Farm](/es/power-local-llm/llm-farm-review).',
           '**Importar modelos:** en PocketPal AI, descarga un modelo GGUF de Hugging Face dentro de la app, o importa un archivo GGUF que hayas transferido con Apple Files. Los modelos se almacenan en el almacenamiento local de la aplicación, no en iCloud.',
@@ -2837,6 +2857,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Todavía puedo instalar LLM Farm en un iPad?',
             a: 'No desde la App Store. Apple retiró LLM Farm en agosto de 2025, y el README del proyecto indica que tanto la App Store como TestFlight no están disponibles temporalmente. La única vía es compilarlo desde el [código fuente](https://github.com/guinmoon/LLMFarm) en Xcode. Su última actualización upstream fue el 30 de enero de 2026, así que puede estar sin mantenimiento. PocketPal AI y Locally AI son las alternativas instalables en iPad.',
           },
+          {
+            q: '¿Qué apps de IA para tablet han cambiado recientemente y cambia eso el consejo?',
+            a: 'A 11-12-2026, PocketPal AI está en la v1.25.1 (versión de GitHub del 2 de diciembre de 2026; actualización en la App Store del 5 de diciembre de 2026), Google AI Edge Gallery en la 1.0.24 (versión de GitHub del 8 de diciembre de 2026) y Locally AI (ahora listada en la App Store como «Locally AI by LM Studio», editor Element Labs Inc.) en la 1.67.0 (4 de noviembre de 2026, con los modelos LFM 3 de Liquid AI y un LM Link más rápido para modelos remotos). La última versión de Ollama es la v0.40.22 (5 de diciembre de 2026). El consejo de dos modos de esta página, inferencia en el dispositivo para modelos de 3B–4B y conexión remota a un equipo doméstico para los más grandes, no cambia con estas versiones.',
+          },
         ],
       },
       relatedReading: {
@@ -2872,7 +2896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'es',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       articleBody:
@@ -2914,8 +2938,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: '태블릿에서 로컬 AI 실행하기: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)',
     seoTitle: '아이패드·안드로이드 태블릿에서 AI 로컬 실행 2026',
@@ -2975,7 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '7B 이상 모델에는 원격 연결 권장 — 자택 기기가 태블릿보다 빠르게 모델 실행.',
           'SillyTavern·RisuAI는 iPad Safari·Android Chrome에서 작동하는 모바일 최적화 인터페이스 제공.',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -3059,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPad Pro M5는 7B~8B 모델에 가장 적합한 iPad입니다.** Apple은 M5 iPad Pro의 기본 RAM을 기존 M4 iPad Pro 기본 모델의 8GB에서 12GB로 늘리고(1TB/2TB 스토리지는 16GB), 메모리 대역폭도 120GB/s에서 153GB/s로 늘렸습니다 — Apple Silicon에서 LLM 추론은 메모리 대역폭에 의해 제한되므로, 이는 곧바로 더 빠른 생성 속도로 이어집니다. iPad Air M4(12GB, M3 Air의 8GB에서 증가)는 이제 3B~4B 모델을 단순히 "적절히"가 아니라 "원활하게" 실행합니다. iPad Air M3(8GB)와 그 밖의 8GB iPad는 Q4 기준 1B~3B 모델로 제한됩니다. [RAM 8GB의 iPhone도](/ko/power-local-llm/best-local-llm-apps-iphone-2026) LLM Farm을 통해 소형 모델을 실행합니다.',
         items: [
           '**PocketPal AI**(무료, 오픈소스 MIT, iOS + Android): llama.cpp로 GGUF 모델을 실행하며, 앱 안에서 Hugging Face 모델을 내려받거나 파일을 가져올 수 있고, 내장 벤치마크로 내 태블릿의 초당 토큰 수를 직접 측정할 수 있습니다. 마지막 업스트림 업데이트: 2026-10-19. [PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review)를 참조하십시오.',
-          '**Locally AI**(무료 + 유료 옵션, 비공개 소스, iPhone/iPad/Mac): Apple Silicon용으로 만들어진 Apple의 MLX 프레임워크로 오픈 모델을 실행합니다. 마지막 App Store 업데이트: 2026-10-15. [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review)를 참조하십시오.',
+          '**Locally AI**(무료 + 유료 옵션, 비공개 소스, iPhone/iPad/Mac): Apple Silicon용으로 만들어진 Apple의 MLX 프레임워크로 오픈 모델을 실행합니다. 마지막 App Store 업데이트: 2026-11-04. [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review)를 참조하십시오.',
           '**Google AI Edge Gallery**(무료, Apache 2.0, iOS + Android): LiteRT-LM 런타임에서 Gemma 모델을 실행하는 Google의 온디바이스 앱입니다. 마지막 업스트림 업데이트: 2026-10-23. [Google AI Edge Gallery 리뷰](/ko/power-local-llm/google-ai-edge-gallery-review)를 참조하십시오. Gemma 4(E2B, E4B), 즉 Google의 최신 소형 온디바이스 모델도 실행합니다.',
           '**LLM Farm**(무료, MIT, iOS 전용): Apple이 2025년 8월 App Store 등록을 삭제했고, 프로젝트 README는 App Store와 TestFlight 모두 "일시적으로 이용 불가"로 표기합니다 — 유일한 방법은 Xcode에서 [소스](https://github.com/guinmoon/LLMFarm)를 직접 빌드하는 것입니다. 마지막 업스트림 업데이트: 2026-01-30으로 180일 넘게 지났으므로 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 저장소를 확인하십시오. [LLM Farm 리뷰](/ko/power-local-llm/llm-farm-review)를 참조하십시오.',
           '**모델 가져오기:** PocketPal AI에서는 앱 안에서 Hugging Face의 GGUF 모델을 내려받거나, Apple 파일로 전송한 GGUF 파일을 가져오십시오. 모델은 iCloud가 아닌 앱 로컬 스토리지에 저장됩니다.',
@@ -3317,6 +3341,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '지금도 iPad에 LLM Farm을 설치할 수 있습니까?',
             a: 'App Store에서는 설치할 수 없습니다. Apple은 2025년 8월 LLM Farm을 삭제했고, 프로젝트 README도 App Store와 TestFlight를 모두 일시적으로 이용할 수 없다고 안내합니다. 방법은 Xcode에서 [소스](https://github.com/guinmoon/LLMFarm)를 직접 빌드하는 것뿐입니다. 마지막 업스트림 업데이트는 2026년 1월 30일이므로 유지보수가 중단되었을 수 있습니다. iPad에서 설치 가능한 대안은 PocketPal AI와 Locally AI입니다.',
           },
+          {
+            q: '최근 바뀐 태블릿용 AI 앱은 무엇이며, 권장 사항이 달라지나요?',
+            a: '2026년 12월 11일 기준 PocketPal AI는 v1.25.1(GitHub 릴리스 2026년 12월 2일, App Store 업데이트 2026년 12월 5일), Google AI Edge Gallery는 1.0.24(GitHub 릴리스 2026년 12월 8일), Locally AI(App Store에서는 이제 "Locally AI by LM Studio"로 표시되며 게시자는 Element Labs Inc.)는 1.67.0(2026년 11월 4일, Liquid AI의 LFM 3 모델과 원격 모델용으로 더 빨라진 LM Link 추가)입니다. Ollama의 최신 릴리스는 v0.40.22(2026년 12월 5일)입니다. 3B–4B 모델은 기기 내에서, 더 큰 모델은 집 컴퓨터에 원격 연결하여 실행한다는 이 페이지의 두 가지 모드 권장 사항은 이 릴리스로 달라지지 않습니다.',
+          },
         ],
       },
       relatedReading: {
@@ -3352,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'ko',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       articleBody:
@@ -3392,8 +3420,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: 'Execute IA local no seu tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)',
     seoTitle: 'Executar IA localmente no iPad e tablet Android 2026',
@@ -3453,7 +3481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A conexão remota é recomendada sobre o dispositivo para modelos de 7B em diante — a máquina em casa executa o modelo mais rápido do que qualquer tablet.',
           'SillyTavern e RisuAI têm interfaces adaptadas para mobile que funcionam no iPad Safari / Android Chrome.',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -3537,7 +3565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O iPad Pro M5 é o iPad mais indicado para modelos de 7B a 8B.** A Apple elevou a RAM base do iPad Pro M5 para 12 GB (16 GB nos níveis de armazenamento de 1 TB/2 TB), ante os 8 GB do iPad Pro M4 base, e aumentou a largura de banda de memória de 120 GB/s para 153 GB/s — a inferência de LLM em Apple Silicon é limitada pela largura de banda de memória, então isso se traduz diretamente em geração mais rápida. O iPad Air M4 (12 GB, ante os 8 GB do M3 Air) agora executa modelos de 3B a 4B com folga, e não apenas adequadamente. O iPad Air M3 (8 GB) e outros iPads de 8 GB ficam limitados a modelos de 1B a 3B em Q4. [iPhones com 8 GB de RAM também executam modelos pequenos](/pt/power-local-llm/best-local-llm-apps-iphone-2026) por meio do LLM Farm.',
         items: [
           '**PocketPal AI** (gratuito, código aberto MIT, iOS + Android): executa modelos GGUF via llama.cpp, baixa modelos do Hugging Face dentro do app ou importa arquivos, e inclui um benchmark integrado para você medir os tokens por segundo do seu próprio tablet. Última atualização upstream: 19 de outubro de 2026. Veja a [análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
-          '**Locally AI** (gratuito com opções pagas, código fechado, iPhone/iPad/Mac): executa modelos abertos pelo framework MLX da Apple, feito para Apple Silicon. Última atualização na App Store: 15 de outubro de 2026. Veja a [análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
+          '**Locally AI** (gratuito com opções pagas, código fechado, iPhone/iPad/Mac): executa modelos abertos pelo framework MLX da Apple, feito para Apple Silicon. Última atualização na App Store: 4 de novembro de 2026. Veja a [análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
           '**Google AI Edge Gallery** (gratuito, Apache 2.0, iOS + Android): app do Google para executar seus modelos Gemma no dispositivo, com o runtime LiteRT-LM. Última atualização upstream: 23 de outubro de 2026. Veja a [análise do Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review). O app também roda o Gemma 4 (E2B e E4B), os modelos pequenos atuais do Google para uso no aparelho.',
           '**LLM Farm** (gratuito, MIT, exclusivo do iOS): a Apple removeu a página da App Store em agosto de 2025, e o README do projeto indica tanto a App Store quanto o TestFlight como "temporariamente indisponíveis" — o único caminho é compilar a partir do [código-fonte](https://github.com/guinmoon/LLMFarm) no Xcode. Última atualização upstream: 30 de janeiro de 2026, há mais de 180 dias, então pode estar sem manutenção; verifique o repositório antes de depender dele. Veja a [análise do LLM Farm](/pt/power-local-llm/llm-farm-review).',
           '**Importar modelos:** no PocketPal AI, baixe um modelo GGUF do Hugging Face dentro do app ou importe um arquivo GGUF transferido pelo app Arquivos da Apple. Os modelos ficam no armazenamento local do app — não no iCloud.',
@@ -3793,6 +3821,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ainda posso instalar o LLM Farm em um iPad?',
             a: 'Não pela App Store. A Apple removeu o LLM Farm em agosto de 2025, e o README do projeto lista a App Store e o TestFlight como temporariamente indisponíveis. O único caminho é compilá-lo a partir do [código-fonte](https://github.com/guinmoon/LLMFarm) no Xcode. A última atualização upstream foi em 30 de janeiro de 2026, então ele pode estar sem manutenção. PocketPal AI e Locally AI são as alternativas instaláveis no iPad.',
           },
+          {
+            q: 'Quais apps de IA para tablet mudaram recentemente e isso muda a recomendação?',
+            a: 'Em 11/12/2026, o PocketPal AI está na v1.25.1 (versão do GitHub de 2 de dezembro de 2026; atualização na App Store de 5 de dezembro de 2026), o Google AI Edge Gallery na 1.0.24 (versão do GitHub de 8 de dezembro de 2026) e o Locally AI (agora listado na App Store como "Locally AI by LM Studio", publicador Element Labs Inc.) na 1.67.0 (4 de novembro de 2026, com os modelos LFM 3 da Liquid AI e um LM Link mais rápido para modelos remotos). A versão mais recente do Ollama é a v0.40.22 (5 de dezembro de 2026). A recomendação de dois modos desta página, inferência no dispositivo para modelos de 3B–4B e conexão remota a uma máquina doméstica para os maiores, não muda com essas versões.',
+          },
         ],
       },
       relatedReading: {
@@ -3828,7 +3860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       articleBody:
@@ -3870,8 +3902,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-10-23',
-    next_refresh_due: '2027-04-23',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
     theme: 'Mobile & Edge LLMs',
     title: 'شغّل ذكاءً اصطناعيًا محليًا على لوحيك: ⁨iPad Pro M5⁩ و⁨Galaxy Tab S10⁩ و⁨OnePlus Pad 2⁩ (⁨2026⁩)',
     seoTitle: 'تشغيل ⁨LLM⁩ محليًا على ⁨iPad⁩ و⁨Android Tablet 2026⁩',
@@ -3932,7 +3964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يُوصى بالاتصال عن بُعد بدل التشغيل على الجهاز لنماذج 7B فصاعدًا — الجهاز المنزلي يشغّل النموذج أسرع من أي لوحي.',
           'تطبيقا SillyTavern وRisuAI لديهما واجهات متجاوبة مع الأجهزة المحمولة تعمل في Safari على iPad وفي Chrome على Android.',
         ],
-        updatedDate: '2026-10-23',
+        updatedDate: '2026-12-11',
       },
     },
     toc: [
@@ -4010,7 +4042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPad Pro M5 هو جهاز iPad الأنسب لنماذج 7B–8B.** رفعت Apple ذاكرة RAM الأساسية في iPad Pro M5 إلى 12 جيجابايت (16 جيجابايت في فئتَي التخزين 1 تيرابايت/2 تيرابايت)، مقارنة بـ 8 جيجابايت في iPad Pro M4 الأساسي، ورفعت سرعة نقل البيانات في الذاكرة إلى 153 جيجابايت/ثانية من 120 — والاستدلال على Apple Silicon محكوم بسرعة نقل الذاكرة، لذا ينعكس ذلك مباشرةً على سرعة التوليد. أما iPad Air M4 (12 جيجابايت، مقارنة بـ 8 جيجابايت في Air M3) فيشغّل الآن نماذج 3B–4B بسلاسة بدلًا من أداء مقبول فحسب. ويقتصر iPad Air M3 (8 جيجابايت) وأجهزة iPad الأخرى بذاكرة 8 جيجابايت على نماذج 1B–3B بتكميم Q4. [يشغّل iPhone بذاكرة 8 جيجابايت أيضًا نماذج صغيرة](/ar/power-local-llm/best-local-llm-apps-iphone-2026) عبر LLM Farm.',
         items: [
           '**PocketPal AI** (مجاني، مفتوح المصدر MIT، iOS + Android): يشغّل نماذج GGUF عبر llama.cpp، وينزّل النماذج من Hugging Face داخل التطبيق أو يستورد الملفات، ويتضمن اختبار أداء مدمجًا لتقيس بنفسك عدد الرموز في الثانية على لوحيك. آخر تحديث رسمي: 19 أكتوبر 2026 (2026-10-19). اطّلع على [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
-          '**Locally AI** (مجاني مع خيارات مدفوعة، مغلق المصدر، iPhone/iPad/Mac): يشغّل نماذج مفتوحة عبر إطار MLX من Apple المصمم لـ Apple Silicon. آخر تحديث على App Store: 15 أكتوبر 2026 (2026-10-15). اطّلع على [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
+          '**Locally AI** (مجاني مع خيارات مدفوعة، مغلق المصدر، iPhone/iPad/Mac): يشغّل نماذج مفتوحة عبر إطار MLX من Apple المصمم لـ Apple Silicon. آخر تحديث على App Store: 4 نوفمبر 2026 (2026-11-04). اطّلع على [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
           '**Google AI Edge Gallery** (مجاني، Apache 2.0، iOS + Android): تطبيق Google للتشغيل على الجهاز لنماذج Gemma، ويعمل على بيئة LiteRT-LM. آخر تحديث رسمي: 23 أكتوبر 2026 (2026-10-23). اطّلع على [مراجعة Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review). ويشغّل التطبيق أيضًا Gemma 4 (E2B وE4B)، وهما أحدث نماذج Google الصغيرة للتشغيل على الجهاز.',
           '**LLM Farm** (مجاني، MIT، لنظام iOS فقط): أزالت Apple صفحة التطبيق من App Store في أغسطس 2025، ويذكر ملف README الخاص بالمشروع أن App Store وTestFlight كليهما "غير متاحين مؤقتًا" — الطريق الوحيد هو البناء من [المصدر](https://github.com/guinmoon/LLMFarm) في Xcode. آخر تحديث رسمي: 30 يناير 2026 (2026-01-30)، أي قبل أكثر من 180 يومًا، لذا قد يكون المشروع غير مُصان؛ تحقق من المستودع قبل الاعتماد عليه. اطّلع على [مراجعة LLM Farm](/ar/power-local-llm/llm-farm-review).',
           '**استيراد النماذج:** في PocketPal AI، نزّل نموذج GGUF من Hugging Face داخل التطبيق، أو استورد ملف GGUF نقلته عبر تطبيق الملفات (Files) من Apple. تُخزَّن النماذج في التخزين المحلي للتطبيق — وليس في iCloud.',
@@ -4262,6 +4294,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل ما زال بإمكاني تثبيت LLM Farm على iPad؟',
             a: 'ليس من App Store. حذفت Apple تطبيق LLM Farm في أغسطس 2025، ويذكر ملف README الخاص بالمشروع أن App Store وTestFlight غير متاحين مؤقتًا. الطريقة الوحيدة هي بناؤه من [الشيفرة المصدرية](https://github.com/guinmoon/LLMFarm) في Xcode. وكان آخر تحديث رسمي له في 30 يناير 2026، فقد يكون غير مُصان. البديلان القابلان للتثبيت على iPad هما PocketPal AI وLocally AI.',
           },
+          {
+            q: 'ما تطبيقات الذكاء الاصطناعي للأجهزة اللوحية التي تغيّرت مؤخرًا، وهل يغيّر ذلك التوصية؟',
+            a: 'حتى 2026-12-11، يبلغ إصدار PocketPal AI الإصدار v1.25.1 (إصدار GitHub في 2 ديسمبر 2026؛ وتحديث App Store في 5 ديسمبر 2026)، وGoogle AI Edge Gallery الإصدار 1.0.24 (إصدار GitHub في 8 ديسمبر 2026)، وLocally AI (المدرج الآن في App Store باسم «Locally AI by LM Studio»، والناشر Element Labs Inc.) الإصدار 1.67.0 (4 نوفمبر 2026، مع نماذج LFM 3 من Liquid AI وإصدار أسرع من LM Link للنماذج البعيدة). وأحدث إصدار من Ollama هو v0.40.22 (5 ديسمبر 2026). لا تتغير توصية الوضعين في هذه الصفحة، أي الاستدلال على الجهاز لنماذج 3B–4B والاتصال عن بُعد بجهاز منزلي للنماذج الأكبر، بسبب هذه الإصدارات.',
+          },
         ],
       },
       relatedReading: {
@@ -4295,7 +4331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/run-ai-on-tablet-ipad-android',
       inLanguage: 'ar',
       datePublished: '2026-05-07',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-11',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       mentions: [

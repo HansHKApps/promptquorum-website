@@ -1,6 +1,6 @@
 // Auto-generated from src/lib/local-llms/content.ts
 // Slug: local-llm-on-laptop
-// Refreshed 2026-10-23 (targeted correction: estimates from memory bandwidth, verified figures)
+// Refreshed 2026-12-11 (new FAQ: Qwen3.5 4B vs 9B; Ollama sizes re-verified)
 
 import type { Language } from "@/lib/blog/blogContent";
 
@@ -9,8 +9,8 @@ import type { LLMArticle } from "@/lib/local-llms/types";
 export const article: Partial<Record<Language, LLMArticle>> = {
   "en": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-en.webp",
     "twitterDescription": "Local LLM on a laptop: 8 GB RAM runs a 3B–4B model at an est. 15–30 tok/s, 16 GB runs 8B at an est. 8–15 tok/s. Estimates from memory bandwidth, not lab tests.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**You can run a local LLM on a laptop: 8 GB RAM fits a 3B–4B model at an estimated 15–30 tok/s, and 16 GB fits 8B models at an estimated 8–15 tok/s on CPU. Apple Silicon is faster. Speeds are PromptQuorum estimates derived from memory bandwidth, not lab measurements.**",
     "comparisonTable": {
       "columns": [
@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Speed rule: tok/s is at most memory bandwidth ÷ model file size; single-channel RAM halves it",
           "Sustained load can lower clock speeds and drains the battery fast: plug in and give the laptop airflow"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "de": {
         "question": "Kann man ein lokales LLM auf einem Laptop ausführen?",
@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Faustregel: tok/s liegt höchstens bei Speicherbandbreite ÷ Größe der Modelldatei; Single-Channel-RAM halbiert den Wert",
           "Dauerlast kann die Taktrate senken und leert den Akku schnell: Netzteil anschließen und für Luftzufuhr sorgen"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "fr": {
         "question": "Peut-on faire tourner un LLM local sur un ordinateur portable ?",
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Règle de vitesse : les tok/s sont au plus égaux à la bande passante mémoire ÷ la taille du fichier du modèle ; une RAM single-channel les divise par deux",
           "Une charge soutenue peut baisser les fréquences et vide vite la batterie : branchez le portable et laissez-le respirer"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "ja": {
         "question": "ノートPCでローカルLLMを実行できますか？",
@@ -174,7 +174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "速度の目安：tok/sは最大でもメモリ帯域 ÷ モデルのファイルサイズ。シングルチャネル RAMでは半分になります",
           "負荷が続くとクロックが下がり、バッテリーも急速に減ります。電源につなぎ、通気を確保してください"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "zh": {
         "question": "笔记本电脑可以运行本地LLM吗？",
@@ -186,7 +186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "速度规则：tok/s最高不超过内存带宽 ÷ 模型文件大小；单通道内存会使速度减半",
           "持续高负载会使时钟频率下降，并快速消耗电池：请接通电源并保证散热通风"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "es": {
         "question": "¿Se puede ejecutar un LLM local en un portátil?",
@@ -198,7 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Regla de velocidad: los tok/s son como máximo el ancho de banda de memoria ÷ el tamaño del archivo del modelo; la RAM de un solo canal los reduce a la mitad",
           "Una carga sostenida puede bajar la velocidad de reloj y agota la batería rápido: conecta el cargador y deja ventilar el portátil"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "pt": {
         "question": "É possível rodar um LLM local em um notebook?",
@@ -210,7 +210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Regra de velocidade: tok/s é no máximo a largura de banda da memória ÷ o tamanho do arquivo do modelo; RAM single-channel reduz isso pela metade",
           "Carga sustentada pode reduzir o clock e esgota a bateria rápido: conecte na tomada e dê ventilação ao notebook"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "ar": {
         "question": "هل يمكن تشغيل LLM محلي على حاسوب محمول؟",
@@ -222,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "قاعدة السرعة: tok/s لا يتجاوز عرض نطاق الذاكرة ÷ حجم ملف النموذج؛ والذاكرة أحادية القناة تخفّضه إلى النصف",
           "الحمل المستمر قد يخفّض سرعة المعالج ويستنزف البطارية بسرعة: وصّل الشاحن ووفّر تهوية للحاسوب"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       },
       "ko": {
         "question": "노트북에서 로컬 LLM을 실행할 수 있나요?",
@@ -234,7 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "속도 법칙: tok/s는 최대 메모리 대역폭 ÷ 모델 파일 크기이며, 싱글 채널 RAM은 이 값이 절반으로 줄어듭니다",
           "부하가 지속되면 클럭이 낮아질 수 있고 배터리도 빠르게 소모됩니다. 전원을 연결하고 통풍을 확보하십시오"
         ],
-        "updatedDate": "2026-10-23"
+        "updatedDate": "2026-12-11"
       }
     },
     "sections": {
@@ -715,6 +715,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "How slow are local LLMs on CPU?",
             "a": "Speed is at most memory bandwidth ÷ model file size. On dual-channel DDR4/DDR5 a 3B–4B Q4_K_M model runs at an estimated 15–30 tok/s and Qwen3 8B at an estimated 8–15 tok/s; single-channel RAM halves that. This is slow enough to read along but fast enough for chat and summarization. Apple Silicon reaches an estimated 13–26 tok/s on Qwen3 8B (M3 to M5) because unified memory has more bandwidth."
+          },
+          {
+            "q": "Should I run Qwen3.5 4B or 9B on my laptop?",
+            "a": "Pick by file size: Ollama lists qwen3.5:4b at 3.3 GB and qwen3.5:9b at 6.6 GB (Q4_K_M, checked 2026-12-11), both with a 256K-token context window and image input. The 4B file fits an 8 GB laptop next to the operating system; the 9B file needs a 16 GB laptop. Because speed is at most memory bandwidth ÷ file size, the 4B model generates roughly twice as fast as the 9B on the same machine. Keep Ollama's default 4096-token context unless you need more: long contexts grow the KV cache and use more RAM."
           }
         ]
       },
@@ -775,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Run local LLMs on laptops with 8 GB or 16 GB RAM or Apple Silicon. Covers model picks (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), speed estimates from memory bandwidth, thermals, battery and Q4_K_M quantization.",
       "url": "https://www.promptquorum.com/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -988,6 +992,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "Speed is at most memory bandwidth ÷ model file size. On dual-channel DDR4/DDR5 a 3B–4B Q4_K_M model runs at an estimated 15–30 tok/s and Qwen3 8B at an estimated 8–15 tok/s; single-channel RAM halves that. This is slow enough to read along but fast enough for chat and summarization. Apple Silicon reaches an estimated 13–26 tok/s on Qwen3 8B (M3 to M5) because unified memory has more bandwidth."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I run Qwen3.5 4B or 9B on my laptop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pick by file size: Ollama lists qwen3.5:4b at 3.3 GB and qwen3.5:9b at 6.6 GB (Q4_K_M, checked 2026-12-11), both with a 256K-token context window and image input. The 4B file fits an 8 GB laptop next to the operating system; the 9B file needs a 16 GB laptop. Because speed is at most memory bandwidth ÷ file size, the 4B model generates roughly twice as fast as the 9B on the same machine. Keep Ollama's default 4096-token context unless you need more: long contexts grow the KV cache and use more RAM."
+          }
         }
       ]
     },
@@ -1029,6 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -1047,8 +1060,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "de": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -1059,7 +1072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-de.webp",
     "twitterDescription": "Lokales LLM auf dem Laptop: 8 GB RAM schaffen ein 3B–4B-Modell mit gesch. 15–30 tok/s, 16 GB ein 8B-Modell mit gesch. 8–15 tok/s. Schätzungen aus der Speicherbandbreite, keine Labortests.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**Sie können ein lokales LLM auf einem Laptop ausführen: 8 GB RAM reichen für ein 3B–4B-Modell mit geschätzten 15–30 tok/s, 16 GB für 8B-Modelle mit geschätzten 8–15 tok/s auf der CPU. Apple Silicon ist schneller. Die Geschwindigkeiten sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen.**",
     "comparisonTable": {
       "columns": [
@@ -1175,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "Faustregel: tok/s liegt höchstens bei Speicherbandbreite ÷ Größe der Modelldatei; Single-Channel-RAM halbiert den Wert",
         "Dauerlast kann die Taktrate senken und leert den Akku schnell: Netzteil anschließen und für Luftzufuhr sorgen"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -1655,6 +1668,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Wie langsam sind lokale LLMs auf der CPU?",
             "a": "Die Geschwindigkeit liegt höchstens bei Speicherbandbreite ÷ Größe der Modelldatei. Bei Dual-Channel-DDR4/DDR5 läuft ein 3B–4B-Modell mit Q4_K_M mit geschätzten 15–30 tok/s und Qwen3 8B mit geschätzten 8–15 tok/s; Single-Channel-RAM halbiert das. Das ist langsam genug zum Mitlesen, aber schnell genug für Chat und Zusammenfassungen. Apple Silicon erreicht bei Qwen3 8B geschätzte 13–26 tok/s (M3 bis M5), weil der Unified Memory mehr Bandbreite hat."
+          },
+          {
+            "q": "Soll ich auf meinem Laptop Qwen3.5 4B oder 9B ausführen?",
+            "a": "Entscheiden Sie nach der Dateigröße: Ollama führt qwen3.5:4b mit 3,3 GB und qwen3.5:9b mit 6,6 GB (Q4_K_M, geprüft am 2026-12-11), beide mit 256K-Token-Kontextfenster und Bildeingabe. Die 4B-Datei passt neben dem Betriebssystem auf einen Laptop mit 8 GB, die 9B-Datei braucht einen Laptop mit 16 GB. Da die Geschwindigkeit höchstens Speicherbandbreite ÷ Dateigröße beträgt, erzeugt das 4B-Modell auf demselben Gerät etwa doppelt so schnell Text wie das 9B-Modell. Behalten Sie die Standard-Kontextlänge von 4096 Token in Ollama bei, solange Sie nicht mehr brauchen: Lange Kontexte vergrößern den KV-Cache und belegen mehr RAM."
           }
         ]
       },
@@ -1715,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Lokale LLMs auf Laptops mit 8 GB oder 16 GB RAM oder Apple Silicon ausführen. Mit Modellempfehlungen (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), Geschwindigkeitsschätzungen aus der Speicherbandbreite, Thermik, Akku und Q4_K_M-Quantisierung.",
       "url": "https://www.promptquorum.com/de/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -1928,6 +1945,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "Die Geschwindigkeit liegt höchstens bei Speicherbandbreite ÷ Größe der Modelldatei. Bei Dual-Channel-DDR4/DDR5 läuft ein 3B–4B-Modell mit Q4_K_M mit geschätzten 15–30 tok/s und Qwen3 8B mit geschätzten 8–15 tok/s; Single-Channel-RAM halbiert das. Das ist langsam genug zum Mitlesen, aber schnell genug für Chat und Zusammenfassungen. Apple Silicon erreicht bei Qwen3 8B geschätzte 13–26 tok/s (M3 bis M5), weil der Unified Memory mehr Bandbreite hat."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Soll ich auf meinem Laptop Qwen3.5 4B oder 9B ausführen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entscheiden Sie nach der Dateigröße: Ollama führt qwen3.5:4b mit 3,3 GB und qwen3.5:9b mit 6,6 GB (Q4_K_M, geprüft am 2026-12-11), beide mit 256K-Token-Kontextfenster und Bildeingabe. Die 4B-Datei passt neben dem Betriebssystem auf einen Laptop mit 8 GB, die 9B-Datei braucht einen Laptop mit 16 GB. Da die Geschwindigkeit höchstens Speicherbandbreite ÷ Dateigröße beträgt, erzeugt das 4B-Modell auf demselben Gerät etwa doppelt so schnell Text wie das 9B-Modell. Behalten Sie die Standard-Kontextlänge von 4096 Token in Ollama bei, solange Sie nicht mehr brauchen: Lange Kontexte vergrößern den KV-Cache und belegen mehr RAM."
+          }
         }
       ]
     },
@@ -1969,6 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -1987,8 +2013,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "fr": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -1999,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-fr.webp",
     "twitterDescription": "LLM local sur portable : 8 GB de RAM font tourner un modèle 3B–4B à 15–30 tok/s est., 16 GB un 8B à 8–15 tok/s est. Estimations tirées de la bande passante mémoire, pas de tests en labo.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**Oui, un LLM local tourne sur un portable : 8 GB de RAM suffisent pour un modèle 3B–4B à 15–30 tok/s estimés, 16 GB pour un 8B à 8–15 tok/s estimés sur CPU. Apple Silicon est plus rapide. Estimations PromptQuorum issues de la bande passante, pas de mesures de labo.**",
     "comparisonTable": {
       "columns": [
@@ -2115,7 +2141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "Règle de vitesse : les tok/s sont au plus égaux à la bande passante mémoire ÷ la taille du fichier du modèle ; une RAM single-channel les divise par deux",
         "Une charge soutenue peut baisser les fréquences et vide vite la batterie : branchez le portable et laissez-le respirer"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -2595,6 +2621,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "À quel point les LLM locaux sont-ils lents sur CPU ?",
             "a": "La vitesse est au plus égale à la bande passante mémoire ÷ la taille du fichier du modèle. En DDR4/DDR5 dual-channel, un modèle 3B–4B en Q4_K_M tourne à 15–30 tok/s estimés et Qwen3 8B à 8–15 tok/s estimés ; une RAM single-channel divise cela par deux. C'est assez lent pour lire au fil de l'eau, mais assez rapide pour le chat et le résumé. Apple Silicon atteint 13–26 tok/s estimés sur Qwen3 8B (du M3 au M5), car la mémoire unifiée offre plus de bande passante."
+          },
+          {
+            "q": "Faut-il faire tourner Qwen3.5 4B ou 9B sur mon portable ?",
+            "a": "Choisissez selon la taille du fichier : Ollama indique 3.3 GB pour qwen3.5:4b et 6.6 GB pour qwen3.5:9b (Q4_K_M, vérifié le 11 décembre 2026), tous deux avec une fenêtre de contexte de 256K tokens et une entrée image. Le fichier 4B tient sur un portable de 8 GB à côté du système d'exploitation ; le fichier 9B demande un portable de 16 GB. La vitesse étant au plus égale à la bande passante mémoire ÷ la taille du fichier, le modèle 4B génère environ deux fois plus vite que le 9B sur la même machine. Gardez le contexte par défaut d'Ollama (4096 tokens) tant que vous n'avez pas besoin de plus : un contexte long agrandit le cache KV et consomme plus de RAM."
           }
         ]
       },
@@ -2655,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Faites tourner des LLM locaux sur des portables de 8 GB ou 16 GB de RAM ou Apple Silicon. Choix de modèles (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), vitesses estimées d'après la bande passante mémoire, chaleur, batterie et quantification Q4_K_M.",
       "url": "https://www.promptquorum.com/fr/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -2868,6 +2898,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "La vitesse est au plus égale à la bande passante mémoire ÷ la taille du fichier du modèle. En DDR4/DDR5 dual-channel, un modèle 3B–4B en Q4_K_M tourne à 15–30 tok/s estimés et Qwen3 8B à 8–15 tok/s estimés ; une RAM single-channel divise cela par deux. C'est assez lent pour lire au fil de l'eau, mais assez rapide pour le chat et le résumé. Apple Silicon atteint 13–26 tok/s estimés sur Qwen3 8B (du M3 au M5), car la mémoire unifiée offre plus de bande passante."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il faire tourner Qwen3.5 4B ou 9B sur mon portable ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choisissez selon la taille du fichier : Ollama indique 3.3 GB pour qwen3.5:4b et 6.6 GB pour qwen3.5:9b (Q4_K_M, vérifié le 11 décembre 2026), tous deux avec une fenêtre de contexte de 256K tokens et une entrée image. Le fichier 4B tient sur un portable de 8 GB à côté du système d'exploitation ; le fichier 9B demande un portable de 16 GB. La vitesse étant au plus égale à la bande passante mémoire ÷ la taille du fichier, le modèle 4B génère environ deux fois plus vite que le 9B sur la même machine. Gardez le contexte par défaut d'Ollama (4096 tokens) tant que vous n'avez pas besoin de plus : un contexte long agrandit le cache KV et consomme plus de RAM."
+          }
         }
       ]
     },
@@ -2909,6 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -2927,8 +2966,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "ja": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -2939,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ja.webp",
     "twitterDescription": "ノートPCのローカルLLM：RAM 8 GBなら3B–4Bモデルが推定15–30 tok/s、16 GBなら8Bが推定8–15 tok/s。数値はメモリ帯域からの推定で、実測ではありません。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**ノートPCでローカルLLMは動きます。8 GB RAMなら3B–4Bで推定15–30 tok/s、16 GBなら8Bで推定8–15 tok/s（CPU）。PromptQuorumの推定値で実測ではありません。**",
     "comparisonTable": {
       "columns": [
@@ -3055,7 +3094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "速度の目安：tok/sは最大でもメモリ帯域 ÷ モデルのファイルサイズ。シングルチャネル RAMでは半分になります",
         "負荷が続くとクロックが下がり、バッテリーも急速に減ります。電源につなぎ、通気を確保してください"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -3535,6 +3574,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "CPUでのローカルLLMはどれくらい遅いですか？",
             "a": "速度は最大でもメモリ帯域 ÷ モデルのファイルサイズです。デュアルチャネル DDR4/DDR5では、Q4_K_Mの3B–4Bモデルが推定15–30 tok/s、Qwen3 8Bが推定8–15 tok/sで、シングルチャネル RAMではその半分になります。読みながら使える程度に遅く、チャットや要約には十分な速さです。Apple Siliconはユニファイドメモリの帯域が広いため、Qwen3 8Bで推定13–26 tok/s（M3〜M5）に達します。"
+          },
+          {
+            "q": "ノートPCではQwen3.5 4Bと9Bのどちらを動かすべきですか？",
+            "a": "ファイルサイズで選んでください。Ollamaではqwen3.5:4bが3.3 GB、qwen3.5:9bが6.6 GB（Q4_K_M、2026年12月11日確認）で、どちらも256Kトークンのコンテキストウィンドウと画像入力に対応しています。4BのファイルはRAM 8 GBのノートPCでOSと共存でき、9Bには16 GBのノートPCが必要です。速度は最大でもメモリ帯域 ÷ ファイルサイズなので、同じマシンでは4Bモデルの方が9Bモデルのおよそ2倍速く生成します。必要がない限り、Ollamaの既定のコンテキスト長（4096トークン）のままにしてください。長いコンテキストはKVキャッシュを増やし、RAMを多く使います。"
           }
         ]
       },
@@ -3595,7 +3638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "RAM 8 GBまたは16 GB、もしくはApple SiliconのノートPCでローカルLLMを動かす方法を解説。モデルの選び方（Llama 3.2 3B、Phi-4-mini、Qwen3 8B）、メモリ帯域から求めた速度の推定、発熱、バッテリー、Q4_K_M量子化を扱います。",
       "url": "https://www.promptquorum.com/ja/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -3807,6 +3850,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "速度は最大でもメモリ帯域 ÷ モデルのファイルサイズです。デュアルチャネル DDR4/DDR5では、Q4_K_Mの3B–4Bモデルが推定15–30 tok/s、Qwen3 8Bが推定8–15 tok/sで、シングルチャネル RAMではその半分になります。読みながら使える程度に遅く、チャットや要約には十分な速さです。Apple Siliconはユニファイドメモリの帯域が広いため、Qwen3 8Bで推定13–26 tok/s（M3〜M5）に達します。"
           }
+        },
+        {
+          "@type": "Question",
+          "name": "ノートPCではQwen3.5 4Bと9Bのどちらを動かすべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ファイルサイズで選んでください。Ollamaではqwen3.5:4bが3.3 GB、qwen3.5:9bが6.6 GB（Q4_K_M、2026年12月11日確認）で、どちらも256Kトークンのコンテキストウィンドウと画像入力に対応しています。4BのファイルはRAM 8 GBのノートPCでOSと共存でき、9Bには16 GBのノートPCが必要です。速度は最大でもメモリ帯域 ÷ ファイルサイズなので、同じマシンでは4Bモデルの方が9Bモデルのおよそ2倍速く生成します。必要がない限り、Ollamaの既定のコンテキスト長（4096トークン）のままにしてください。長いコンテキストはKVキャッシュを増やし、RAMを多く使います。"
+          }
         }
       ]
     },
@@ -3848,6 +3899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -3866,8 +3918,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "zh": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -3878,7 +3930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-zh.webp",
     "twitterDescription": "笔记本电脑运行本地LLM：8 GB内存跑3B–4B模型估算15–30 tok/s，16 GB跑8B模型估算8–15 tok/s。数据按内存带宽估算，非实验室测试。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**笔记本电脑可以运行本地LLM：8 GB内存跑3B–4B模型，估算15–30 tok/s；16 GB跑8B模型，估算8–15 tok/s。均为PromptQuorum估算，非实验室实测。**",
     "comparisonTable": {
       "columns": [
@@ -3994,7 +4046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "速度规则：tok/s最高不超过内存带宽 ÷ 模型文件大小；单通道内存会使速度减半",
         "持续高负载会使时钟频率下降，并快速消耗电池：请接通电源并保证散热通风"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -4474,6 +4526,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "本地LLM在CPU上有多慢？",
             "a": "速度最高不超过内存带宽 ÷ 模型文件大小。在双通道DDR4/DDR5上，Q4_K_M量化的3B–4B模型估算为15–30 tok/s，Qwen3 8B估算为8–15 tok/s；单通道内存会使其减半。这个速度慢到可以边生成边阅读，但足以用于聊天和摘要。Apple Silicon运行Qwen3 8B估算可达13–26 tok/s（M3至M5），因为统一内存带宽更高。"
+          },
+          {
+            "q": "笔记本电脑上应该运行Qwen3.5 4B还是9B？",
+            "a": "按文件大小选择：Ollama列出qwen3.5:4b为3.3 GB、qwen3.5:9b为6.6 GB（Q4_K_M，2026年12月11日核对），两者均支持256K token上下文窗口和图像输入。4B文件可与操作系统一同放入8 GB内存的笔记本电脑，9B文件则需要16 GB内存的笔记本电脑。速度最高不超过内存带宽 ÷ 文件大小，因此在同一台机器上，4B模型的生成速度约为9B模型的两倍。除非确实需要更长上下文，否则请保持Ollama默认的4096 token上下文：长上下文会增大KV缓存并占用更多内存。"
           }
         ]
       },
@@ -4534,7 +4590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "在8 GB或16 GB内存或Apple Silicon的笔记本电脑上运行本地LLM。涵盖模型选择（Llama 3.2 3B、Phi-4-mini、Qwen3 8B）、按内存带宽得出的速度估算、散热、电池以及Q4_K_M量化。",
       "url": "https://www.promptquorum.com/zh/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -4746,6 +4802,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "速度最高不超过内存带宽 ÷ 模型文件大小。在双通道DDR4/DDR5上，Q4_K_M量化的3B–4B模型估算为15–30 tok/s，Qwen3 8B估算为8–15 tok/s；单通道内存会使其减半。这个速度慢到可以边生成边阅读，但足以用于聊天和摘要。Apple Silicon运行Qwen3 8B估算可达13–26 tok/s（M3至M5），因为统一内存带宽更高。"
           }
+        },
+        {
+          "@type": "Question",
+          "name": "笔记本电脑上应该运行Qwen3.5 4B还是9B？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按文件大小选择：Ollama列出qwen3.5:4b为3.3 GB、qwen3.5:9b为6.6 GB（Q4_K_M，2026年12月11日核对），两者均支持256K token上下文窗口和图像输入。4B文件可与操作系统一同放入8 GB内存的笔记本电脑，9B文件则需要16 GB内存的笔记本电脑。速度最高不超过内存带宽 ÷ 文件大小，因此在同一台机器上，4B模型的生成速度约为9B模型的两倍。除非确实需要更长上下文，否则请保持Ollama默认的4096 token上下文：长上下文会增大KV缓存并占用更多内存。"
+          }
         }
       ]
     },
@@ -4787,6 +4851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -4805,8 +4870,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "es": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -4817,7 +4882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-es.webp",
     "twitterDescription": "LLM local en un portátil: 8 GB de RAM ejecutan un modelo de 3B–4B a unos 15–30 tok/s est., y 16 GB uno de 8B a unos 8–15 tok/s est. Estimaciones por ancho de banda, no pruebas de laboratorio.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**Un portátil con 8 GB de RAM ejecuta un modelo de 3B–4B a unos 15–30 tok/s estimados; con 16 GB, uno de 8B a unos 8–15 tok/s estimados en CPU. Apple Silicon es más rápido. Estimaciones de PromptQuorum según el ancho de banda de memoria, no mediciones de laboratorio.**",
     "comparisonTable": {
       "columns": [
@@ -4933,7 +4998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "Regla de velocidad: los tok/s son como máximo el ancho de banda de memoria ÷ el tamaño del archivo del modelo; la RAM de un solo canal los reduce a la mitad",
         "Una carga sostenida puede bajar la velocidad de reloj y agota la batería rápido: conecta el cargador y deja ventilar el portátil"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -5413,6 +5478,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "¿Qué tan lentos son los LLMs locales en CPU?",
             "a": "La velocidad es como máximo el ancho de banda de memoria ÷ el tamaño del archivo del modelo. Con DDR4/DDR5 de doble canal, un modelo de 3B–4B en Q4_K_M funciona a unos 15–30 tok/s estimados y Qwen3 8B a unos 8–15 tok/s estimados; la RAM de un solo canal lo reduce a la mitad. Es lo bastante lento como para ir leyendo mientras se genera, pero lo bastante rápido para chat y resúmenes. Apple Silicon alcanza unos 13–26 tok/s estimados con Qwen3 8B (de M3 a M5) porque la memoria unificada tiene más ancho de banda."
+          },
+          {
+            "q": "¿Debo ejecutar Qwen3.5 4B o 9B en mi portátil?",
+            "a": "Elige según el tamaño del archivo: Ollama indica 3.3 GB para qwen3.5:4b y 6.6 GB para qwen3.5:9b (Q4_K_M, comprobado el 11 de diciembre de 2026), ambos con ventana de contexto de 256K tokens y entrada de imagen. El archivo de 4B cabe en un portátil de 8 GB junto al sistema operativo; el de 9B necesita un portátil de 16 GB. Como la velocidad es como máximo el ancho de banda de memoria ÷ el tamaño del archivo, el modelo de 4B genera aproximadamente el doble de rápido que el de 9B en el mismo equipo. Mantén el contexto predeterminado de Ollama (4096 tokens) salvo que necesites más: un contexto largo agranda la caché KV y usa más RAM."
           }
         ]
       },
@@ -5473,7 +5542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Ejecuta LLMs locales en portátiles con 8 GB o 16 GB de RAM o Apple Silicon. Incluye modelos recomendados (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), velocidades estimadas según el ancho de banda de memoria, térmica, batería y cuantización Q4_K_M.",
       "url": "https://www.promptquorum.com/es/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -5686,6 +5755,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "La velocidad es como máximo el ancho de banda de memoria ÷ el tamaño del archivo del modelo. Con DDR4/DDR5 de doble canal, un modelo de 3B–4B en Q4_K_M funciona a unos 15–30 tok/s estimados y Qwen3 8B a unos 8–15 tok/s estimados; la RAM de un solo canal lo reduce a la mitad. Es lo bastante lento como para ir leyendo mientras se genera, pero lo bastante rápido para chat y resúmenes. Apple Silicon alcanza unos 13–26 tok/s estimados con Qwen3 8B (de M3 a M5) porque la memoria unificada tiene más ancho de banda."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Debo ejecutar Qwen3.5 4B o 9B en mi portátil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elige según el tamaño del archivo: Ollama indica 3.3 GB para qwen3.5:4b y 6.6 GB para qwen3.5:9b (Q4_K_M, comprobado el 11 de diciembre de 2026), ambos con ventana de contexto de 256K tokens y entrada de imagen. El archivo de 4B cabe en un portátil de 8 GB junto al sistema operativo; el de 9B necesita un portátil de 16 GB. Como la velocidad es como máximo el ancho de banda de memoria ÷ el tamaño del archivo, el modelo de 4B genera aproximadamente el doble de rápido que el de 9B en el mismo equipo. Mantén el contexto predeterminado de Ollama (4096 tokens) salvo que necesites más: un contexto largo agranda la caché KV y usa más RAM."
+          }
         }
       ]
     },
@@ -5727,6 +5804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -5745,8 +5823,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "pt": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -5757,7 +5835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-pt.webp",
     "twitterDescription": "LLM local em notebook: 8 GB de RAM rodam um modelo 3B–4B a est. 15–30 tok/s, 16 GB rodam 8B a est. 8–15 tok/s. Estimativas pela largura de banda, não testes de laboratório.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**Um notebook roda um LLM local: 8 GB de RAM comportam um modelo 3B–4B a 15–30 tok/s (est.) e 16 GB comportam modelos 8B a 8–15 tok/s (est.) na CPU. O Apple Silicon é mais rápido. Velocidades são estimativas da PromptQuorum pela largura de banda, não medições de laboratório.**",
     "comparisonTable": {
       "columns": [
@@ -5873,7 +5951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "Regra de velocidade: tok/s é no máximo a largura de banda da memória ÷ o tamanho do arquivo do modelo; RAM single-channel reduz isso pela metade",
         "Carga sustentada pode reduzir o clock e esgota a bateria rápido: conecte na tomada e dê ventilação ao notebook"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -6353,6 +6431,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Quão lentos são os LLMs locais na CPU?",
             "a": "A velocidade é no máximo a largura de banda da memória ÷ o tamanho do arquivo do modelo. Com DDR4/DDR5 dual-channel, um modelo 3B–4B em Q4_K_M roda a cerca de 15–30 tok/s estimados e o Qwen3 8B a 8–15 tok/s estimados; RAM single-channel reduz isso pela metade. É lento o bastante para acompanhar lendo, mas rápido o bastante para chat e resumos. O Apple Silicon chega a 13–26 tok/s estimados com o Qwen3 8B (M3 a M5) porque a memória unificada tem mais largura de banda."
+          },
+          {
+            "q": "Devo rodar o Qwen3.5 4B ou o 9B no meu notebook?",
+            "a": "Escolha pelo tamanho do arquivo: o Ollama lista 3.3 GB para o qwen3.5:4b e 6.6 GB para o qwen3.5:9b (Q4_K_M, verificado em 11 de dezembro de 2026), ambos com janela de contexto de 256K tokens e entrada de imagem. O arquivo de 4B cabe em um notebook de 8 GB junto com o sistema operacional; o de 9B exige um notebook de 16 GB. Como a velocidade é no máximo a largura de banda da memória ÷ o tamanho do arquivo, o modelo 4B gera texto cerca de duas vezes mais rápido que o 9B na mesma máquina. Mantenha o contexto padrão do Ollama (4096 tokens), a menos que precise de mais: contextos longos aumentam o cache KV e usam mais RAM."
           }
         ]
       },
@@ -6413,7 +6495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Rode LLMs locais em notebooks com 8 GB ou 16 GB de RAM ou Apple Silicon. Inclui escolhas de modelos (Llama 3.2 3B, Phi-4-mini, Qwen3 8B), estimativas de velocidade pela largura de banda da memória, temperatura, bateria e quantização Q4_K_M.",
       "url": "https://www.promptquorum.com/pt/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -6626,6 +6708,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "A velocidade é no máximo a largura de banda da memória ÷ o tamanho do arquivo do modelo. Com DDR4/DDR5 dual-channel, um modelo 3B–4B em Q4_K_M roda a cerca de 15–30 tok/s estimados e o Qwen3 8B a 8–15 tok/s estimados; RAM single-channel reduz isso pela metade. É lento o bastante para acompanhar lendo, mas rápido o bastante para chat e resumos. O Apple Silicon chega a 13–26 tok/s estimados com o Qwen3 8B (M3 a M5) porque a memória unificada tem mais largura de banda."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Devo rodar o Qwen3.5 4B ou o 9B no meu notebook?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escolha pelo tamanho do arquivo: o Ollama lista 3.3 GB para o qwen3.5:4b e 6.6 GB para o qwen3.5:9b (Q4_K_M, verificado em 11 de dezembro de 2026), ambos com janela de contexto de 256K tokens e entrada de imagem. O arquivo de 4B cabe em um notebook de 8 GB junto com o sistema operacional; o de 9B exige um notebook de 16 GB. Como a velocidade é no máximo a largura de banda da memória ÷ o tamanho do arquivo, o modelo 4B gera texto cerca de duas vezes mais rápido que o 9B na mesma máquina. Mantenha o contexto padrão do Ollama (4096 tokens), a menos que precise de mais: contextos longos aumentam o cache KV e usam mais RAM."
+          }
         }
       ]
     },
@@ -6667,6 +6757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -6685,8 +6776,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "ar": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -6697,7 +6788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ar.webp",
     "twitterDescription": "LLM محلي على حاسوب محمول: ذاكرة 8 GB تشغّل نموذج 3B–4B بسرعة تقديرية 15–30 tok/s، و16 GB تشغّل 8B بسرعة تقديرية 8–15 tok/s. تقديرات من عرض نطاق الذاكرة، لا اختبارات مخبرية.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**يمكنك تشغيل LLM محلي على حاسوب محمول: ذاكرة RAM بحجم 8 GB تتسع لنموذج 3B–4B بسرعة تقديرية 15–30 tok/s، و16 GB تتسع لنماذج 8B بسرعة تقديرية 8–15 tok/s على CPU. شرائح Apple Silicon أسرع. السرعات تقديرات من PromptQuorum مشتقة من عرض نطاق الذاكرة، وليست قياسات مخبرية.**",
     "comparisonTable": {
       "columns": [
@@ -6813,7 +6904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "قاعدة السرعة: tok/s لا يتجاوز عرض نطاق الذاكرة ÷ حجم ملف النموذج؛ والذاكرة أحادية القناة تخفّضه إلى النصف",
         "الحمل المستمر قد يخفّض سرعة المعالج ويستنزف البطارية بسرعة: وصّل الشاحن ووفّر تهوية للحاسوب"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -7293,6 +7384,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "ما مدى بطء LLM المحلي على CPU؟",
             "a": "السرعة لا تتجاوز عرض نطاق الذاكرة ÷ حجم ملف النموذج. على ذاكرة DDR4/DDR5 ثنائية القناة يعمل نموذج 3B–4B بتكميم Q4_K_M بسرعة تقديرية 15–30 tok/s، ونموذج Qwen3 8B بسرعة تقديرية 8–15 tok/s؛ والذاكرة أحادية القناة تخفّض ذلك إلى النصف. هذا بطيء بما يكفي لمتابعة القراءة لكنه سريع بما يكفي للمحادثة والتلخيص. وتصل Apple Silicon إلى سرعة تقديرية 13–26 tok/s لنموذج Qwen3 8B (من M3 إلى M5) لأن الذاكرة الموحّدة ذات عرض نطاق أكبر."
+          },
+          {
+            "q": "هل أشغّل Qwen3.5 4B أم 9B على حاسوبي المحمول؟",
+            "a": "اختر حسب حجم الملف: تُدرج Ollama النموذج qwen3.5:4b بحجم 3.3 GB والنموذج qwen3.5:9b بحجم 6.6 GB (Q4_K_M، جرى التحقق في 11 ديسمبر 2026)، وكلاهما بنافذة سياق 256K رمز ويدعم إدخال الصور. يتسع ملف 4B في حاسوب محمول بذاكرة 8 GB إلى جانب نظام التشغيل، بينما يحتاج ملف 9B إلى حاسوب بذاكرة 16 GB. ولأن السرعة لا تتجاوز عرض نطاق الذاكرة ÷ حجم الملف، يولّد نموذج 4B النص بسرعة تقارب ضعف نموذج 9B على الجهاز نفسه. أبقِ سياق Ollama الافتراضي (4096 رمز) ما لم تحتج إلى أكثر منه: السياق الطويل يضخّم KV cache ويستهلك مزيدًا من RAM."
           }
         ]
       },
@@ -7353,7 +7448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "شغّل نماذج LLM محلية على حواسيب محمولة بذاكرة 8 GB أو 16 GB أو بشرائح Apple Silicon. يغطي اختيار النماذج (Llama 3.2 3B وPhi-4-mini وQwen3 8B)، وتقديرات السرعة من عرض نطاق الذاكرة، والحرارة والبطارية وتكميم Q4_K_M.",
       "url": "https://www.promptquorum.com/ar/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -7565,6 +7660,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "السرعة لا تتجاوز عرض نطاق الذاكرة ÷ حجم ملف النموذج. على ذاكرة DDR4/DDR5 ثنائية القناة يعمل نموذج 3B–4B بتكميم Q4_K_M بسرعة تقديرية 15–30 tok/s، ونموذج Qwen3 8B بسرعة تقديرية 8–15 tok/s؛ والذاكرة أحادية القناة تخفّض ذلك إلى النصف. هذا بطيء بما يكفي لمتابعة القراءة لكنه سريع بما يكفي للمحادثة والتلخيص. وتصل Apple Silicon إلى سرعة تقديرية 13–26 tok/s لنموذج Qwen3 8B (من M3 إلى M5) لأن الذاكرة الموحّدة ذات عرض نطاق أكبر."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أشغّل Qwen3.5 4B أم 9B على حاسوبي المحمول؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اختر حسب حجم الملف: تُدرج Ollama النموذج qwen3.5:4b بحجم 3.3 GB والنموذج qwen3.5:9b بحجم 6.6 GB (Q4_K_M، جرى التحقق في 11 ديسمبر 2026)، وكلاهما بنافذة سياق 256K رمز ويدعم إدخال الصور. يتسع ملف 4B في حاسوب محمول بذاكرة 8 GB إلى جانب نظام التشغيل، بينما يحتاج ملف 9B إلى حاسوب بذاكرة 16 GB. ولأن السرعة لا تتجاوز عرض نطاق الذاكرة ÷ حجم الملف، يولّد نموذج 4B النص بسرعة تقارب ضعف نموذج 9B على الجهاز نفسه. أبقِ سياق Ollama الافتراضي (4096 رمز) ما لم تحتج إلى أكثر منه: السياق الطويل يضخّم KV cache ويستهلك مزيدًا من RAM."
+          }
         }
       ]
     },
@@ -7606,6 +7709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [
@@ -7624,8 +7728,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   "ko": {
     "freshness_tier": "semi_annual",
-    "next_refresh_due": "2027-04-23",
-    "last_full_refresh": "2026-10-23",
+    "next_refresh_due": "2027-06-11",
+    "last_full_refresh": "2026-12-11",
     "next_seo_review_due": "2027-01-01",
     "last_seo_review": "2026-10-23",
     "theme": "Getting Started",
@@ -7636,7 +7740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ko.webp",
     "twitterDescription": "노트북 로컬 LLM: RAM 8 GB는 3B–4B 모델을 추정 15–30 tok/s, 16 GB는 8B를 추정 8–15 tok/s로 실행합니다. 메모리 대역폭 기반 추정이며 실측이 아닙니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-23",
+    "dateModified": "2026-12-11",
     "leadAnswerBlock": "**노트북에서 로컬 LLM을 실행할 수 있습니다. 8 GB는 3B–4B 모델 추정 15–30 tok/s, 16 GB는 8B 모델 추정 8–15 tok/s(CPU)입니다. 추정치이며 실측이 아닙니다.**",
     "comparisonTable": {
       "columns": [
@@ -7752,7 +7856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "속도 법칙: tok/s는 최대 메모리 대역폭 ÷ 모델 파일 크기이며, 싱글 채널 RAM은 이 값이 절반으로 줄어듭니다",
         "부하가 지속되면 클럭이 낮아질 수 있고 배터리도 빠르게 소모됩니다. 전원을 연결하고 통풍을 확보하십시오"
       ],
-      "updatedDate": "2026-10-23"
+      "updatedDate": "2026-12-11"
     },
     "sections": {
       "quickAnswerByRam": {
@@ -8232,6 +8336,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "CPU에서 로컬 LLM은 얼마나 느린가요?",
             "a": "속도는 최대 메모리 대역폭 ÷ 모델 파일 크기입니다. 듀얼 채널 DDR4/DDR5에서 Q4_K_M 3B–4B 모델은 추정 15–30 tok/s, Qwen3 8B는 추정 8–15 tok/s이며, 싱글 채널 RAM에서는 절반이 됩니다. 읽으면서 따라가기에는 느리지만 채팅과 요약에는 충분히 빠릅니다. Apple Silicon은 통합 메모리의 대역폭이 더 넓어 Qwen3 8B에서 추정 13–26 tok/s(M3~M5)에 이릅니다."
+          },
+          {
+            "q": "노트북에서 Qwen3.5 4B와 9B 중 무엇을 실행해야 하나요?",
+            "a": "파일 크기로 선택하십시오. Ollama는 qwen3.5:4b를 3.3 GB, qwen3.5:9b를 6.6 GB(Q4_K_M, 2026년 12월 11일 확인)로 표시하며, 둘 다 256K 토큰 컨텍스트 윈도우와 이미지 입력을 지원합니다. 4B 파일은 운영체제와 함께 RAM 8 GB 노트북에 들어가고, 9B 파일에는 16 GB 노트북이 필요합니다. 속도는 최대 메모리 대역폭 ÷ 파일 크기이므로 같은 기기에서 4B 모델은 9B 모델보다 약 두 배 빠르게 생성합니다. 더 필요한 경우가 아니면 Ollama의 기본 컨텍스트(4096 토큰)를 유지하십시오. 컨텍스트가 길면 KV 캐시가 커지고 RAM을 더 많이 사용합니다."
           }
         ]
       },
@@ -8292,7 +8400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "RAM 8 GB 또는 16 GB 노트북과 Apple Silicon에서 로컬 LLM을 실행하는 방법. 모델 추천(Llama 3.2 3B, Phi-4-mini, Qwen3 8B), 메모리 대역폭 기반 속도 추정, 발열, 배터리, Q4_K_M 양자화를 다룹니다.",
       "url": "https://www.promptquorum.com/ko/local-llms/local-llm-on-laptop",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-11",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -8504,6 +8612,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "@type": "Answer",
             "text": "속도는 최대 메모리 대역폭 ÷ 모델 파일 크기입니다. 듀얼 채널 DDR4/DDR5에서 Q4_K_M 3B–4B 모델은 추정 15–30 tok/s, Qwen3 8B는 추정 8–15 tok/s이며, 싱글 채널 RAM에서는 절반이 됩니다. 읽으면서 따라가기에는 느리지만 채팅과 요약에는 충분히 빠릅니다. Apple Silicon은 통합 메모리의 대역폭이 더 넓어 Qwen3 8B에서 추정 13–26 tok/s(M3~M5)에 이릅니다."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "노트북에서 Qwen3.5 4B와 9B 중 무엇을 실행해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "파일 크기로 선택하십시오. Ollama는 qwen3.5:4b를 3.3 GB, qwen3.5:9b를 6.6 GB(Q4_K_M, 2026년 12월 11일 확인)로 표시하며, 둘 다 256K 토큰 컨텍스트 윈도우와 이미지 입력을 지원합니다. 4B 파일은 운영체제와 함께 RAM 8 GB 노트북에 들어가고, 9B 파일에는 16 GB 노트북이 필요합니다. 속도는 최대 메모리 대역폭 ÷ 파일 크기이므로 같은 기기에서 4B 모델은 9B 모델보다 약 두 배 빠르게 생성합니다. 더 필요한 경우가 아니면 Ollama의 기본 컨텍스트(4096 토큰)를 유지하십시오. 컨텍스트가 길면 KV 캐시가 커지고 RAM을 더 많이 사용합니다."
+          }
         }
       ]
     },
@@ -8545,6 +8661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "Qwen3 8B",
       "Llama 3.1 8B",
       "Qwen3.5 9B",
+      "Qwen3.5 4B",
       "Qwen3 14B"
     ],
     "current_benchmarks_used": [

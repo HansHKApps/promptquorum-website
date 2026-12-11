@@ -1,3248 +1,4904 @@
-// Auto-generated from src/lib/local-llms/content.ts
-// Slug: prompt-engineering-for-local-models
-// Generated: 2026-05-03T11:33:08.370Z
-
+// Refreshed 2026-12-11 (full-depth refresh). Facts: docs.ollama.com, Qwen3 / Qwen3-Coder model cards, llama.cpp llama-cli README.
 import type { Language } from "@/lib/blog/blogContent";
 
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-en.webp',
-      title: 'Prompt Engineering for Local LLMs 2026: CoT & Few-Shot',
-      seoTitle: 'Prompt Engineering for Local LLMs 2026: CoT & Few-Shot',
-      intro: 'Local 7B–13B models respond differently to prompts than GPT-5.6 or Claude. They need explicit structure, clearer instructions, and 3–5 few-shot examples where cloud models need 1–2. Proven techniques include chain-of-thought prompting (+10–20% accuracy), role definition, structured output formatting (JSON), and system prompt configuration in Ollama and LM Studio.',
-      metaDescription: 'Chain-of-thought boosts 7B accuracy 10–20%. Few-shot (3–5 examples) beats zero-shot by 15–25%. System prompt guide for Ollama & LM Studio.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**Local LLMs (7B-13B models) respond differently to prompts than cloud APIs. They need explicit structure, clearer instructions, and less reliance on in-context learning.**',
-      audience: 'Beginners running their first local LLM on consumer hardware',
-      readTime: '11 min read',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: 'Key Takeaways', anchor: '#key-takeaways' },
-        { label: 'Quick Facts', anchor: '#quick-facts' },
-        { label: 'Differences From Cloud LLMs', anchor: '#differences' },
-        { label: 'Chain-of-Thought Prompting', anchor: '#chain-of-thought' },
-        { label: 'Structured Output Formatting', anchor: '#structured-output' },
-        { label: 'Role Definition and Personas', anchor: '#roles' },
-        { label: 'System Prompt Formats by Tool', anchor: '#system-prompt-formats' },
-        { label: 'Temperature, Top-P, and Repeat Penalty', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot vs Zero-Shot', anchor: '#few-shot' },
-        { label: 'Common Mistakes', anchor: '#common-mistakes' },
-        { label: 'Regional Considerations', anchor: '#regional-context' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Related Reading', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          items: [
-            'Local 7B models need more explicit guidance than GPT-5.6. Longer prompts, clearer instructions.',
-            'Chain-of-thought ("Let me think step by step") improves reasoning accuracy by 10-20%.',
-            'Always specify output format (JSON, Markdown, plain text). Unstructured outputs are unpredictable.',
-            'Few-shot examples (1-3) work better than zero-shot for local models. More examples = better consistency.',
-            'Role definition ("You are a Python expert") improves domain-specific responses.',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Quick Facts',
-          items: [
-            '**Accuracy boost with CoT:** 10–20% improvement on reasoning tasks',
-            '**Few-shot requirement:** Local 7B needs 3–5 examples vs cloud APIs need 1–2',
-            '**Context consumption:** Each example uses 50–200 tokens',
-            '**Temperature impact:** Lowering from 0.8 to 0.3 improves factual accuracy 15–25%',
-            '**Model size difference:** 7B models need more explicit guidance than 70B models',
-            '**Output format consistency:** JSON specifications improve reliability 30–40%',
-          ],
-        },
-        differences: {
-          id: 'differences',
-          title: 'How Are Local Models Different?',
-          rows: [
-            { 'Aspect': 'Context window', 'GPT-5.6 (ChatGPT Plus)': '128K tokens', 'Local 7B (Llama 3.1 8B)': '4K–128K tokens', 'Local 70B (Llama 3.3)': '128K tokens' },
-            { 'Aspect': 'Instruction following', 'GPT-5.6 (ChatGPT Plus)': 'Excellent', 'Local 7B (Llama 3.1 8B)': 'Good with explicit prompts', 'Local 70B (Llama 3.3)': 'Very good' },
-            { 'Aspect': 'Few-shot learning', 'GPT-5.6 (ChatGPT Plus)': '1–2 examples', 'Local 7B (Llama 3.1 8B)': '3–5 examples needed', 'Local 70B (Llama 3.3)': '2–3 examples' },
-            { 'Aspect': 'Reasoning', 'GPT-5.6 (ChatGPT Plus)': 'Multi-step implicit', 'Local 7B (Llama 3.1 8B)': 'Step-by-step explicit required', 'Local 70B (Llama 3.3)': 'Moderate implicit' },
-            { 'Aspect': 'System prompt', 'GPT-5.6 (ChatGPT Plus)': 'Handled by API', 'Local 7B (Llama 3.1 8B)': 'Must configure per tool', 'Local 70B (Llama 3.3)': 'Must configure per tool' },
-            { 'Aspect': 'Temperature default', 'GPT-5.6 (ChatGPT Plus)': '1.0 (API)', 'Local 7B (Llama 3.1 8B)': '0.8 (Ollama default)', 'Local 70B (Llama 3.3)': '0.8 (Ollama default)' },
-          ],
-          columns: ['Aspect', 'GPT-5.6 (ChatGPT Plus)', 'Local 7B (Llama 3.1 8B)', 'Local 70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: 'How Does Chain-of-Thought Prompting Improve Accuracy?',
-          content: [
-            '**Chain-of-thought (CoT) prompting asks the LLM to show its reasoning step-by-step before answering.** This technique is especially effective for local 7B–13B models because they lack the implicit reasoning ability of larger cloud models. For a mathematical problem like "17 × 24", local models without CoT often guess incorrectly. With explicit step-by-step reasoning, they break the problem into parts and achieve 10–20% higher accuracy.',
-            '**Without CoT:** "What is 17 × 24?" → Model answers directly, often wrong.',
-            '**With CoT:** "Solve this step-by-step: 17 × 24" → Model shows: 17 × 20 = 340, 17 × 4 = 68, total = 408. More accurate.',
-            'Learn how this technique extends to [local AI agents that use reasoning internally](/local-llms/local-ai-agents-langgraph-ollama) to select tools.',
-          ],
-          callouts: [
-            { type: '💡', text: 'Pro Tip: CoT works best when you prime the output with partial reasoning. Example: "Let me break this down step by step: first, I notice..."' },
-          ],
-          codeBlock: '# Prompt with CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Chain-of-thought prompting instructs the model to decompose reasoning into explicit steps before answering, improving accuracy by 10–20% on complex tasks.' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: 'Why Is Specifying Output Format Critical for Local Models?',
-          content: [
-            '**Specifying exact output format (JSON, Markdown, plain text) is critical for local models because they produce unpredictable outputs without explicit instructions.** Cloud models like GPT-5.6 can infer intent from vague requests; local 7B–13B models cannot. For [local RAG systems that need structured document extraction](/local-llms/local-rag-2026), JSON format specifications prevent parsing errors and increase extraction accuracy 30–40%.',
-            '**Example:** "Extract entities from the text" might return narrative text instead of a list.',
-            '**Better:** "Extract entities as JSON with keys: person, location, organization".',
-          ],
-          callouts: [
-            { type: '⚠️', text: 'Common Issue: Local models sometimes refuse to output raw JSON. Add "Output ONLY JSON, no markdown fence" to the prompt to bypass this.' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: 'How Does Assigning Roles Improve Local Model Responses?',
-          content: [
-            '**Assigning a specific role ("You are a Python expert with 10 years experience") dramatically improves domain-specific responses compared to generic prompts.** This technique, called persona prompting, works by anchoring the model\'s response generation to a specific expertise domain. Local models respond 15–25% better to role definition than cloud models do, because they lack robust RLHF alignment that allows generic prompts to work. Examples:',
-            '- "You are a Python expert" → better code explanations',
-            '- "You are a medical researcher" → more detailed biomedical responses',
-            '- "You are a skeptical analyst" → more critical thinking',
-            'Combine role definition with [fine-tuning for even stronger domain alignment](/local-llms/fine-tuning-local-llms-lora) if you deploy across many use cases.',
-          ],
-          callouts: [
-            { type: '🎯', text: 'Best Practice: Specificity matters. "You are an expert" is weak; "You are a Python expert with 10 years backend experience, focused on async/await patterns" is strong.' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: 'In everyday terms, persona prompting tells the model which "hat" to wear when answering. A Python expert hat produces different (and better) code than a generic assistant hat.' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: 'How Do You Set System Prompts in Ollama, LM Studio, and llama.cpp?',
-          content: [
-            '**The system prompt defines the model\'s role and constraints before the user\'s message, and each tool (Ollama, LM Studio, llama.cpp) requires a different format to set it.**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: 'How Do Temperature and Sampling Parameters Impact Output Quality?',
-          content: [
-            '**Tuning temperature, top_p, and repeat_penalty has more impact on local 7B output quality than prompt wording alone, and local models require different defaults than cloud APIs.**',
-            '**Key insight for local models:** Ollama\'s default temperature (0.8) is higher than OpenAI\'s API default (1.0 with nucleus sampling). Lowering temperature to 0.3–0.5 dramatically improves factual accuracy on local 7B models. For coding tasks, set temperature to 0.1–0.2 and repeat_penalty to 1.0 (code needs repetitive patterns like imports and function calls).',
-          ],
-          callouts: [
-            { type: '📌', text: 'Key Point: Temperature is a multiplier on logits. At 0.0, always pick highest probability token. At 1.0+, randomness increases. Local models saturate above 1.5 temperature.' },
-          ],
-          rows: [
-            { 'Parameter': 'temperature', 'What it controls': 'Randomness', 'Default (Ollama)': '0.8', 'Recommended': '0.3–0.5 for factual, 0.7–0.9 for creative' },
-            { 'Parameter': 'top_p', 'What it controls': 'Vocabulary diversity', 'Default (Ollama)': '0.9', 'Recommended': '0.8 for consistent, 0.95 for varied' },
-            { 'Parameter': 'repeat_penalty', 'What it controls': 'Repetition avoidance', 'Default (Ollama)': '1.1', 'Recommended': '1.1–1.2 for chat, 1.0 for code' },
-          ],
-          columns: ['Parameter', 'What it controls', 'Default (Ollama)', 'Recommended'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: 'Why Do Local Models Need More Few-Shot Examples Than Cloud APIs?',
-          content: [
-            '**Providing 3–5 examples (few-shot learning) to local models improves output consistency 15–25% more than zero-shot, whereas cloud models need only 1–2 examples.**',
-            'Local models benefit from more examples because they have fewer parameters and less diverse training data. Few-shot learning is an in-context learning technique that shows the model the expected input/output pattern before asking it to solve the real task.',
-          ],
-          callouts: [
-            { type: '🛠️', text: 'Implementation Tip: Vary examples (1 easy, 1 medium, 1 hard) better than 3 similar. Diversity improves generalization and prevents overfitting to specific patterns.' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Common Prompt Engineering Mistakes',
-          items: [
-            '**Verbose prompts without structure.** Rambling instructions confuse local models. Be concise and explicit.',
-            '**Not using chain-of-thought.** CoT improves accuracy 10-20%. Always include for reasoning tasks.',
-            '**Assuming one prompt works for all.** Iterate and test. Small wording changes cause large output changes.',
-            '**Ignoring output format.** Without explicit format specification, outputs are unpredictable.',
-            '**Using vague role definitions.** "You are an expert" is vague. "You are a Python expert with 10 years experience" is better.',
-          ],
-          callouts: [
-            { type: '📍', text: 'Did You Know? Most effective prompts iterate 3–5 versions. Local model prompting is not "set and forget"—small refinements compound to significant accuracy gains.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Regional Considerations for Prompt Engineering',
-          content: [
-            '**EU (GDPR):** When deploying prompt engineering for local models on EU infrastructure, ensure all training data used for prompt iteration complies with GDPR data minimization principles. Do not export user queries to external APIs for testing; iterate locally.',
-            '**Japan (APPI):** Japanese enterprises using local LLMs for customer data must implement explicit audit logging of all prompts and responses. Prompt quality directly impacts data security — poorly engineered prompts may expose sensitive information in outputs.',
-            '**China (Data Security Law 2021):** Local LLM deployments in Mainland China must keep all inference, prompting, and model tuning on-premises. Qwen and other domestic models are preferred to ensure data residency compliance.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Common Questions About Local LLM Prompting',
-          faqs: [
-            {
-              q: 'Why do local LLMs need more explicit prompts than GPT-5.6?',
-              a: 'Local 7B–13B models have far fewer parameters and less diverse training data than frontier cloud models like GPT-5.6 (OpenAI does not publish exact parameter counts for current models). They cannot infer ambiguous intent as well. Explicit instructions — format, role, step-by-step reasoning — compensate for this gap. Chain-of-thought prompting improves local model accuracy by 10–20% on reasoning tasks.',
-            },
-            {
-              q: 'How many few-shot examples should I include in prompts for local LLMs?',
-              a: '3–5 examples are optimal for local 7B models. GPT-5.6 typically needs only 1–2 examples. More examples improve consistency but consume context window tokens (4K–32K tokens depending on the model). For Llama 3.1 8B with a 4K context window, limit to 3 examples plus your task. For models with 32K+ context, 5 examples is safe.',
-            },
-            {
-              q: 'Does chain-of-thought prompting work with all local models?',
-              a: 'Chain-of-thought works with any instruction-tuned model (Llama 3.x, Qwen 3, Mistral Small). Base models (non-instruction-tuned) do not follow "think step-by-step" instructions reliably. For local models, CoT phrases like "Solve this step by step:" or "Reasoning:" at the start of the expected output work best.',
-            },
-            {
-              q: 'What output format is most reliable for local LLMs?',
-              a: 'JSON is the most reliable structured output format for local LLMs. Specify the exact JSON schema in the prompt: "Respond ONLY with a JSON object with keys: name, score, reasoning." Markdown headers (##) are reliable for sections. Avoid asking for XML or custom formats — they require more exact parsing that local models handle inconsistently.',
-            },
-            {
-              q: 'How do I prevent a local LLM from going off-topic?',
-              a: 'Add an explicit constraint to the system or instruction prompt: "Answer ONLY about [topic]. If asked about anything else, say: I can only help with [topic]." For Ollama, use the system prompt field. For llama.cpp, prepend as a system message. This boundary-setting works significantly better on local 7B models than on cloud models which have stronger RLHF alignment.',
-            },
-            {
-              q: 'What is the difference between zero-shot and few-shot prompting for local models?',
-              a: 'Zero-shot gives no examples: "Classify this email as spam or not spam." Few-shot gives 2–5 labeled examples before the task. For local 7B models, few-shot consistently outperforms zero-shot on classification and extraction tasks by 15–25% accuracy. Zero-shot works well for generation tasks (summarization, translation) where format is less critical.',
-            },
-            {
-              q: 'How do I test and iterate on prompts for local models?',
-              a: 'Test on 5–10 diverse examples. Change one variable at a time (role, format, or CoT instruction). Measure accuracy or consistency before/after. Use a simple test set: 2–3 easy examples, 2–3 hard examples. Track which prompt versions work best. Iterate in cycles of 3–5 prompt variations. Document working prompts in a prompt library for reuse.',
-            },
-            {
-              q: 'Should I prompt-engineer or fine-tune for a specific task?',
-              a: 'Prompt-engineer first (fast, free, iterative). If accuracy plateaus after 20+ prompt variations, then fine-tune. Fine-tuning requires 500+ task-specific examples and 1–4 hours training time, but yields 10–20% accuracy gains. For general-purpose tasks, prompt engineering usually suffices. For domain-specific tasks (medical, legal, coding), fine-tuning provides lasting improvements.',
-            },
-            {
-              q: 'How do system prompts differ from user instructions in local LLMs?',
-              a: 'System prompts define the model\'s role and constraints before the user message and are part of the request structure (in Ollama, LM Studio, or via API). User instructions are part of the conversation. System prompts set the baseline behavior and are more reliable than embedding instructions in user messages. For local models, a well-written system prompt improves consistency 15–25% because the model prioritizes system-level constraints over user-level text.',
-            },
-            {
-              q: 'Can I use the same prompt across different local models?',
-              a: 'Partially. Basic CoT structure and role definitions transfer across models (Llama, Qwen, Mistral). However, each model requires prompt tuning for optimal results. Llama models respond to "Let me think step by step," while Qwen models prefer "First, I need to...". Test your prompt on the exact model you deploy. Larger models (70B) are more forgiving of prompt variations than smaller models (7B).',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Related Reading',
-          items: [
-            '[Chain-of-Thought Prompting Explained](/prompt-engineering/chain-of-thought-prompting) -- Structured reasoning for better outputs.',
-            '[Fine-Tuning Local LLMs With LoRA](/local-llms/fine-tuning-local-llms-lora) -- When to adapt models beyond prompt engineering.',
-            '[Local RAG 2026: Retrieval-Augmented Generation](/local-llms/local-rag-2026) -- Augment prompts with document retrieval for better context.',
-            '[Local AI Agents With LangGraph & Ollama](/local-llms/local-ai-agents-langgraph-ollama) -- Agents use prompting internally for tool selection.',
-            '[How to Install Ollama](/local-llms/how-to-install-ollama) -- Set up your local LLM environment.',
-            '[Best Open-Source Local LLMs 2026](/local-llms/top-open-source-models-ollama) -- Choose the right model for your prompting needs.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            '[Chain-of-Thought Prompting Paper (Wei et al.)](https://arxiv.org/abs/2201.11903) — Seminal research on reasoning through step-by-step instructions.',
-            '[Prompt Engineering Guide (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) — Comprehensive collection of prompting techniques and best practices.',
-            '[Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) — Official documentation for system prompts, parameters (temperature, top_p, repeat_penalty), and custom model creation.',
-          ],
-        },
+  en: {
+    "freshness_tier": "semi_annual",
+    "next_refresh_due": "2027-06-11",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-en.webp",
+    "title": "Local LLM Prompt Engineering 2026: Templates & Sampling",
+    "seoTitle": "Local LLM Prompt Engineering 2026: Templates & Sampling",
+    "intro": "Local models differ from cloud APIs in ways a prompt cannot hide: you control the chat template, the context size and the sampling settings, and each model family documents its own recommended values. This guide covers what to set in Ollama, llama.cpp and LM Studio, how to handle thinking models, how to get structured output, and how to test a prompt on your own examples.",
+    "metaDescription": "Prompt engineering for local LLMs: chat templates, system prompts, thinking mode, JSON output and sampling values from Ollama and model-card docs.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**A local model answers well when the runtime applies the right chat template, the context window fits the whole prompt, and the sampling values match the model card. Prompt wording comes after those three settings.**",
+    "audience": "People who run local LLMs with Ollama, llama.cpp or LM Studio",
+    "readTime": "9 min read",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "Key Takeaways",
+        "anchor": "#key-takeaways"
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Prompt Engineering for Local LLMs 2026: Chain-of-Thought, Few-Shot, and System Prompts',
-        description: 'Chain-of-thought boosts local 7B accuracy 10–20%. Few-shot (3–5 examples) beats zero-shot by 15–25%. System prompt formats for Ollama, LM Studio, and llama.cpp included.',
-        url: 'https://www.promptquorum.com/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'en',
-        datePublished: '2026-04-04',
-        dateModified: '2026-08-28',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Prompt engineering local LLM' },
-          { '@type': 'Thing', name: 'Chain-of-thought prompting' },
-          { '@type': 'Thing', name: 'Ollama system prompt' },
-          { '@type': 'Thing', name: 'Few-shot learning local models' },
-          { '@type': 'Thing', name: 'Temperature top_p local LLM' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
+      {
+        "label": "Quick Facts",
+        "anchor": "#quick-facts"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'How to Set a System Prompt in Ollama',
-        inLanguage: 'en',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Create a Modelfile with SYSTEM instruction', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: 'Add temperature and sampling parameters', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: 'Register the custom model', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: 'Run the configured model', text: 'ollama run python-expert' },
-        ],
+      {
+        "label": "Cloud API vs Local Runtime",
+        "anchor": "#differences"
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'en',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Why do local LLMs need more explicit prompts than GPT-5.6?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Local 7B–13B models have far fewer parameters and less diverse training data than frontier cloud models like GPT-5.6 (OpenAI does not publish exact parameter counts for current models). They cannot infer ambiguous intent as well. Explicit instructions — format, role, step-by-step reasoning — compensate for this gap. Chain-of-thought prompting improves local model accuracy by 10–20% on reasoning tasks.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'How many few-shot examples should I include in prompts for local LLMs?',
-            acceptedAnswer: { '@type': 'Answer', text: '3–5 examples are optimal for local 7B models. GPT-5.6 typically needs only 1–2 examples. More examples improve consistency but consume context window tokens (4K–128K tokens depending on the model). For Llama 3.1 8B with a 4K context window, limit to 3 examples plus your task. For models with 32K+ context, 5 examples is safe.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'What output format is most reliable for local LLMs?',
-            acceptedAnswer: { '@type': 'Answer', text: 'JSON is the most reliable structured output format for local LLMs. Specify the exact JSON schema in the prompt. Markdown headers (##) are reliable for sections. Avoid asking for XML or custom formats — local models handle them inconsistently.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'What is the difference between zero-shot and few-shot prompting for local models?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Zero-shot gives no examples; few-shot gives 2–5 labeled examples before the task. For local 7B models, few-shot consistently outperforms zero-shot on classification and extraction tasks by 15–25% accuracy. Zero-shot works well for generation tasks like summarization.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'How do I test and iterate on prompts for local models?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Test on 5–10 diverse examples. Change one variable at a time (role, format, or CoT instruction). Measure accuracy or consistency before/after. Use 2–3 easy and 2–3 hard examples. Track which prompt versions work best. Iterate in cycles of 3–5 prompt variations and document working prompts.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Should I prompt-engineer or fine-tune for a specific task?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Prompt-engineer first (fast, free, iterative). If accuracy plateaus after 20+ prompt variations, then fine-tune. Fine-tuning requires 500+ task-specific examples and 1–4 hours training. For general-purpose tasks, prompt engineering usually suffices. For domain-specific tasks (medical, legal, coding), fine-tuning yields 10–20% gains.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'How do system prompts differ from user instructions in local LLMs?',
-            acceptedAnswer: { '@type': 'Answer', text: 'System prompts define the model\'s role and constraints before the user message and are part of the request structure (in Ollama, LM Studio, or via API). User instructions are part of the conversation. System prompts set the baseline behavior and are more reliable than embedding instructions in user messages. For local models, a well-written system prompt improves consistency 15–25% because the model prioritizes system-level constraints over user-level text.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Can I use the same prompt across different local models?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Partially. Basic CoT structure and role definitions transfer across models (Llama, Qwen, Mistral). However, each model requires prompt tuning for optimal results. Llama models respond to "Let me think step by step," while Qwen models prefer "First, I need to...". Test your prompt on the exact model you deploy. Larger models (70B) are more forgiving of prompt variations than smaller models (7B).' },
-          },
-        ],
+      {
+        "label": "Does Chain-of-Thought Still Help?",
+        "anchor": "#chain-of-thought"
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Prompt Engineering Techniques for Local LLMs',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Chain-of-Thought Prompting',
-            description: 'Ask the model to reason step-by-step before answering. Improves accuracy 10–20% on reasoning tasks for local 7B–13B models.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Structured Output Formatting',
-            description: 'Specify exact output format (JSON schema, markdown structure). Required for reliable structured responses from local models.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Few-Shot Examples',
-            description: 'Provide 3–5 labeled examples before the task. Improves classification and extraction accuracy 15–25% vs zero-shot for local models.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: 'Role Definition',
-            description: 'Assign a specific role ("You are a Python expert with 10 years experience"). Improves domain-specific response quality.',
-          },
-        ],
+      {
+        "label": "Structured Output (JSON)",
+        "anchor": "#structured-output"
       },
+      {
+        "label": "System Prompts and Chat Templates",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "Sampling Values",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "Few-Shot Examples",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "Common Mistakes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "Read the model card first: it names the chat template, whether the model has a thinking mode and the sampling values the authors recommend (Qwen3, for example, lists temperature 0.6, top_p 0.95, top_k 20 for thinking mode).",
+          "Let the runtime apply the chat template. Ollama, LM Studio and llama.cpp read it from the model; do not paste special tokens into prompts by hand.",
+          "Set the context size on purpose. Ollama picks a default from your VRAM, and a long prompt with examples can exceed it, so check the allocated size with `ollama ps`.",
+          "For JSON, pass a schema in Ollama’s `format` field, describe the schema in the prompt as well, and use a low temperature.",
+          "Add examples and chain-of-thought only where a test on your own inputs shows a benefit. Thinking models already reason before they answer."
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Local prompt engineering starts with the runtime settings (chat template, context size, sampling values from the model card) and only then with wording, examples and reasoning instructions."
+          },
+          {
+            "type": "plain-terms",
+            "text": "In everyday terms: a local model is only as good as the settings around it. Get the template, the memory size and the dial settings right first, then polish the prompt text and test it on your own examples."
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Quick Facts",
+        "items": [
+          "**Ollama sampling defaults (Modelfile reference):** temperature 0.8, top_k 40, top_p 0.9, min_p 0.0, repeat_penalty 1.0 (disabled), num_predict -1.",
+          "**Ollama default context (context-length docs):** 4k tokens under 24 GiB VRAM, 32k from 24 to 48 GiB, 256k from 48 GiB. The Modelfile reference still lists num_ctx 2048, so confirm the real value with `ollama ps`.",
+          "**Qwen3 model card:** thinking mode temperature 0.6, top_p 0.95, top_k 20, min_p 0; non-thinking mode 0.7, 0.8, 20, 0. The card advises against greedy decoding.",
+          "**Qwen3-Coder-30B-A3B-Instruct model card:** temperature 0.7, top_p 0.8, top_k 20, repetition_penalty 1.05.",
+          "**llama.cpp llama-cli defaults:** temperature 0.80, top_k 40, top_p 0.95, repeat penalty 1.00; the chat template is read from the model metadata and `--json-schema` constrains the output.",
+          "**Chain-of-thought source:** Wei et al. (2022) report their headline result on a 540B-parameter model, so the effect on a small local model is something to test, not assume."
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "How Does a Local Runtime Differ From a Cloud API?",
+        "rows": [
+          {
+            "Aspect": "Context window",
+            "Cloud API": "Fixed by the provider",
+            "Local runtime": "You set it; larger costs memory",
+            "What to do": "Set it, verify with `ollama ps`"
+          },
+          {
+            "Aspect": "Chat template",
+            "Cloud API": "Applied by the API",
+            "Local runtime": "Read from the model metadata",
+            "What to do": "Do not hand-write special tokens"
+          },
+          {
+            "Aspect": "Sampling",
+            "Cloud API": "Provider defaults",
+            "Local runtime": "Differ per tool",
+            "What to do": "Start from the model card"
+          },
+          {
+            "Aspect": "Thinking mode",
+            "Cloud API": "Provider-defined",
+            "Local runtime": "Depends on the model",
+            "What to do": "Use `think` where supported"
+          },
+          {
+            "Aspect": "Structured output",
+            "Cloud API": "Provider feature",
+            "Local runtime": "`format` (Ollama), `--json-schema`",
+            "What to do": "Pass a schema, then validate"
+          },
+          {
+            "Aspect": "System prompt",
+            "Cloud API": "Request field",
+            "Local runtime": "Modelfile or `system` message",
+            "What to do": "Keep it short and specific"
+          }
+        ],
+        "columns": [
+          "Aspect",
+          "Cloud API",
+          "Local runtime",
+          "What to do"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "Does Chain-of-Thought Still Help Local Models?",
+        "content": [
+          "**It depends on whether the model already reasons by itself.** Models with a thinking mode, such as Qwen3, produce reasoning before the answer; Ollama exposes it through the `think` option and returns it in `message.thinking`. For them, adding “think step by step” mostly repeats what the model does anyway.",
+          "For models without a thinking mode, asking for steps before the final answer can help on arithmetic and multi-step questions. The original chain-of-thought paper (Wei et al., 2022) reported its headline result on a 540B-parameter model, so test the effect on your model and your inputs before relying on it.",
+          "Ask for the final answer on its own line (for example “Final answer:”) so a script can parse it, and run the same five to ten questions with and without the instruction. Learn how agents use reasoning to pick tools in [local AI agents with LangGraph and Ollama](/local-llms/local-ai-agents-langgraph-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "Suggestion: keep thinking on for multi-step reasoning and planning, and switch it off (`\"think\": false`) for plain extraction or formatting, where the reasoning text only adds length."
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "How Do You Get Reliable JSON From a Local Model?",
+        "content": [
+          "**Pass a JSON schema in Ollama’s `format` field instead of only asking for JSON in the prompt.** Ollama’s documentation says a schema in `format` constrains the response to that structure, and recommends also passing the schema as a string in the prompt to ground the model, plus a low temperature such as 0 for more deterministic output.",
+          "llama.cpp offers the same idea through `--json-schema` in llama-cli, and LM Studio lists structured output in its developer docs. Check that your model, version and endpoint support it. For retrieval pipelines that need structured extraction, see [local RAG](/local-llms/local-rag-2026).",
+          "A schema fixes the shape of the answer, not the correctness of its values. Validate the content in your own code."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Without a schema, a model may wrap JSON in prose or a Markdown fence. Prompt wording such as “reply with JSON only” reduces this but does not enforce it."
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "How Do You Set System Prompts and Templates in Ollama, LM Studio and llama.cpp?",
+        "content": [
+          "**The system prompt goes into the model’s chat template, and the runtime applies that template for you.** Ollama’s documentation says the `SYSTEM` instruction “specifies the system message to be used in the template, if applicable”, so a template without a system slot may ignore it.",
+          "Ollama: save the Modelfile below, run `ollama create py-helper -f Modelfile`, then `ollama run py-helper`. In API calls, send the system prompt as a message with role `system`.",
+          "llama.cpp: `llama-cli -m model.gguf -sys \"You are a Python reviewer.\"` sets the system prompt “if applicable, depending on chat template”. The template is read from the model metadata, and `--chat-template` overrides it.",
+          "LM Studio: use the system prompt field in the chat settings, or send a `system` message to its OpenAI-compatible server (its docs use `http://localhost:1234/v1` in examples). Compatibility holds for the supported endpoints, so test the calls you rely on."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Warning: if you set `OLLAMA_HOST=0.0.0.0` or otherwise expose the port, anyone who can reach it can use your model. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)); use a firewall or an authenticating reverse proxy and treat other local servers the same unless their docs say otherwise."
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "Which Sampling Values Should You Use for Local Models?",
+        "content": [
+          "**Start with the values on the model card and change one setting at a time.** Ollama and llama.cpp ship different defaults (table below), so the same model can behave differently in each tool.",
+          "Qwen3 documents separate values for thinking and non-thinking mode and says not to use greedy decoding, which it says “can lead to performance degradation and endless repetitions”. The Qwen3-Coder-30B-A3B-Instruct card lists temperature 0.7, top_p 0.8, top_k 20 and repetition_penalty 1.05.",
+          "A lower temperature makes output more repeatable, but a model card that warns against greedy decoding outranks a generic rule such as “use 0 for facts”. Ollama’s structured-output docs suggest 0 only for deterministic JSON."
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "Note: repeat_penalty is 1.0 (disabled) in Ollama’s Modelfile reference. Older advice to use 1.1 is a change you make yourself, and only if the model card or your own tests support it."
+          }
+        ],
+        "rows": [
+          {
+            "Setting": "temperature",
+            "Ollama default": "0.8",
+            "llama.cpp default": "0.80",
+            "Qwen3 card (think / no think)": "0.6 / 0.7"
+          },
+          {
+            "Setting": "top_p",
+            "Ollama default": "0.9",
+            "llama.cpp default": "0.95",
+            "Qwen3 card (think / no think)": "0.95 / 0.8"
+          },
+          {
+            "Setting": "top_k",
+            "Ollama default": "40",
+            "llama.cpp default": "40",
+            "Qwen3 card (think / no think)": "20 / 20"
+          },
+          {
+            "Setting": "repeat penalty",
+            "Ollama default": "1.0 (off)",
+            "llama.cpp default": "1.00 (off)",
+            "Qwen3 card (think / no think)": "not listed"
+          }
+        ],
+        "columns": [
+          "Setting",
+          "Ollama default",
+          "llama.cpp default",
+          "Qwen3 card (think / no think)"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "When Do Few-Shot Examples Help?",
+        "content": [
+          "**Examples help most when the output format or the label set is unusual, and they cost context.** A few short, varied examples (an easy case, a hard case, an edge case) show a format better than a long description. There is no fixed number that fits every model: start with two or three and compare with zero-shot on your own test inputs.",
+          "Every example consumes context. Aider’s Ollama documentation warns that Ollama discards content beyond its context limit without notice, so check the allocated size with `ollama ps` and raise it with `OLLAMA_CONTEXT_LENGTH` if the prompt is long."
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "Tip: vary the examples (one easy, one hard, one edge case) instead of using three similar ones, and keep the label wording identical across examples."
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "What Are Common Prompt Engineering Mistakes With Local Models?",
+        "items": [
+          "**Using one set of sampling values for every model.** Ollama, llama.cpp and each model card differ; read the card.",
+          "**Leaving the context at its default for long prompts.** Ollama’s default depends on VRAM; check it with `ollama ps` and set `OLLAMA_CONTEXT_LENGTH` when needed.",
+          "**Hand-writing chat-template tokens.** Let the runtime apply the template; override it only with `--chat-template` or a Modelfile `TEMPLATE` when you know the model’s format.",
+          "**Asking for JSON in prose only.** Use the `format` schema (Ollama) or `--json-schema` (llama.cpp) and validate the result.",
+          "**Changing many things at once.** Change one variable (wording, examples, temperature, thinking) and re-run the same test inputs."
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "Test setup: keep five to ten of your own real inputs, store each prompt version next to its outputs, and compare versions on those inputs. This page ran no benchmark of its own, so it claims no accuracy gains."
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Common Questions About Local LLM Prompting",
+        "faqs": [
+          {
+            "q": "Why does a local model ignore my system prompt?",
+            "a": "The system message only works if the chat template has a slot for it, and Ollama’s documentation says the `SYSTEM` instruction is used in the template “if applicable”. Check that the model is an instruction-tuned chat model, that the runtime applies its template, and that the whole prompt fits the context. Base models may not follow chat-style instructions."
+          },
+          {
+            "q": "What context size does Ollama use by default?",
+            "a": "It depends on VRAM: 4k tokens under 24 GiB, 32k from 24 to 48 GiB and 256k from 48 GiB (docs.ollama.com/context-length). The Modelfile reference lists num_ctx 2048 and Aider’s documentation also describes a 2k default, so the sources conflict. Run `ollama ps` to see the allocated context and set `OLLAMA_CONTEXT_LENGTH` to change it."
+          },
+          {
+            "q": "Should I use “think step by step” with local models?",
+            "a": "Only if the model has no thinking mode of its own, and only if a test on your inputs shows it helps. Thinking models such as Qwen3 reason before answering, and Ollama exposes this with the `think` option. The original chain-of-thought paper reported its main result on a 540B-parameter model, so do not assume the same effect on small models."
+          },
+          {
+            "q": "What sampling settings should I use for Qwen3?",
+            "a": "Per the Qwen3 model card: thinking mode temperature 0.6, top_p 0.95, top_k 20, min_p 0; non-thinking mode temperature 0.7, top_p 0.8, top_k 20, min_p 0. The card advises against greedy decoding. Check the card of your exact model, because other families publish different values."
+          },
+          {
+            "q": "How do I get valid JSON from Ollama?",
+            "a": "Pass a JSON schema in the `format` field of `/api/chat` and describe the schema in the prompt as well. Ollama’s documentation recommends both, plus a low temperature such as 0 for deterministic output. The schema fixes the shape only, so validate the values in your code."
+          },
+          {
+            "q": "How many few-shot examples should I use?",
+            "a": "There is no fixed number. Start with two or three short, varied examples, compare with zero-shot on five to ten of your own inputs, and add more only if results improve. Each example uses context, so check that the whole prompt fits."
+          },
+          {
+            "q": "Can I use the same prompt on different local models?",
+            "a": "Often, but not always. Chat template, thinking behaviour and recommended sampling values differ by model family, so re-test on the exact model and quantization you run, and again after a model update."
+          },
+          {
+            "q": "Is it safe to expose my local model server to the network?",
+            "a": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[Chain-of-Thought Prompting Explained](/prompt-engineering/chain-of-thought-prompting) -- Structured reasoning for better outputs.",
+          "[Fine-Tuning Local LLMs With LoRA](/local-llms/fine-tuning-local-llms-lora) -- When to adapt models beyond prompt engineering.",
+          "[Local RAG 2026: Retrieval-Augmented Generation](/local-llms/local-rag-2026) -- Add document retrieval to your prompts.",
+          "[Local AI Agents With LangGraph & Ollama](/local-llms/local-ai-agents-langgraph-ollama) -- Agents use prompting internally for tool selection.",
+          "[How to Install Ollama](/local-llms/how-to-install-ollama) -- Set up your local LLM environment.",
+          "[Best Open-Source Local LLMs 2026](/local-llms/top-open-source-models-ollama) -- Choose a model for your prompting needs."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Ollama API authentication](https://docs.ollama.com/api/authentication) — API authentication — the local API needs no authentication.",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE and parameter defaults (checked against Ollama v0.40.22, released 2026-12-05).",
+          "[Ollama context length](https://docs.ollama.com/context-length) — default context by VRAM and how to change it.",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — the `format` field and the schema tips.",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — the `think` option and `message.thinking`.",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — sampling values for thinking and non-thinking mode, greedy-decoding warning.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — recommended sampling values.",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — flags and defaults (llama.cpp build b13171 was the latest release on 2026-12-11).",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — local server endpoints.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — warning about Ollama’s context limit.",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — the original chain-of-thought paper."
+        ]
+      }
     },
-    es: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-es.webp',
-      title: 'Prompt Engineering para LLMs locales 2026: CoT y Few-Shot',
-      seoTitle: 'Prompt Engineering para LLMs locales 2026: CoT y Few-Shot',
-      intro: 'Los modelos locales 7B–13B responden de forma diferente a los prompts que GPT-5.6 o Claude. Necesitan estructura explícita, instrucciones más claras y 3–5 ejemplos few-shot donde los modelos cloud necesitan 1–2. En abril de 2026, las técnicas probadas incluyen el prompting por cadena de pensamiento (+10–20% de precisión), la definición de roles, el formato estructurado de salida (JSON) y la configuración del system prompt en Ollama y LM Studio.',
-      metaDescription: 'La cadena de pensamiento sube la precisión de los modelos 7B un 10–20%. El few-shot (3–5 ejemplos) supera al zero-shot un 15–25%. Guía de system prompt.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-04-25',
-      leadAnswerBlock: '**Los LLMs locales (modelos 7B-13B) responden de forma diferente a los prompts que las APIs en la nube. Necesitan estructura explícita, instrucciones más claras y menos dependencia del aprendizaje en contexto.**',
-      audience: 'Principiantes que ejecutan su primer LLM local en hardware de consumo',
-      readTime: '11 min de lectura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'Datos rápidos', anchor: '#quick-facts' },
-        { label: 'Diferencias con los LLMs en la nube', anchor: '#differences' },
-        { label: 'Prompting por cadena de pensamiento', anchor: '#chain-of-thought' },
-        { label: 'Formato de salida estructurado', anchor: '#structured-output' },
-        { label: 'Definición de roles', anchor: '#roles' },
-        { label: 'Formatos de system prompt por herramienta', anchor: '#system-prompt-formats' },
-        { label: 'Temperatura, Top-P y Repeat Penalty', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot vs Zero-Shot', anchor: '#few-shot' },
-        { label: 'Errores comunes', anchor: '#common-mistakes' },
-        { label: 'Consideraciones regionales', anchor: '#regional-context' },
-        { label: 'Preguntas frecuentes', anchor: '#faq' },
-        { label: 'Lectura relacionada', anchor: '#related-reading' },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Local LLM Prompt Engineering 2026: Templates & Sampling",
+      "description": "Prompt engineering for local LLMs: chat templates, system prompts, thinking mode, JSON output and sampling values from Ollama and model-card docs.",
+      "url": "https://www.promptquorum.com/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "en",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Prompt engineering local LLM"
+        },
+        {
+          "@type": "Thing",
+          "name": "Chat templates"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama system prompt"
+        },
+        {
+          "@type": "Thing",
+          "name": "Structured output JSON schema"
+        },
+        {
+          "@type": "Thing",
+          "name": "LLM sampling parameters"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            'Los modelos locales 7B necesitan más orientación explícita que GPT-5.6. Prompts más largos, instrucciones más claras.',
-            'El prompting por cadena de pensamiento ("Déjame pensar paso a paso") mejora la precisión del razonamiento un 10–20%.',
-            'Siempre especifica el formato de salida (JSON, Markdown, texto plano). Las salidas sin estructura son impredecibles.',
-            'Los ejemplos few-shot (1–3) funcionan mejor que zero-shot en modelos locales. Más ejemplos = mayor consistencia.',
-            'La definición de roles ("Eres un experto en Python") mejora las respuestas específicas del dominio.',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Datos rápidos',
-          items: [
-            '**Mejora de precisión con CoT:** 10–20% de mejora en tareas de razonamiento',
-            '**Requisito few-shot:** Los modelos 7B locales necesitan 3–5 ejemplos frente a 1–2 de las APIs en la nube',
-            '**Consumo de contexto:** Cada ejemplo usa 50–200 tokens',
-            '**Impacto de la temperatura:** Bajar de 0.8 a 0.3 mejora la precisión factual un 15–25%',
-            '**Diferencia de tamaño de modelo:** Los modelos 7B necesitan más orientación explícita que los modelos 70B',
-            '**Consistencia del formato de salida:** Las especificaciones JSON mejoran la fiabilidad un 30–40%',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
         },
-        differences: {
-          id: 'differences',
-          title: '¿En qué se diferencian los modelos locales?',
-          rows: [
-            { 'Aspecto': 'Ventana de contexto', 'GPT-5.6 (ChatGPT Plus)': '128K tokens', 'Local 7B (Llama 3.1 8B)': '4K–128K tokens', 'Local 70B (Llama 3.3)': '128K tokens' },
-            { 'Aspecto': 'Seguimiento de instrucciones', 'GPT-5.6 (ChatGPT Plus)': 'Excelente', 'Local 7B (Llama 3.1 8B)': 'Bueno con prompts explícitos', 'Local 70B (Llama 3.3)': 'Muy bueno' },
-            { 'Aspecto': 'Aprendizaje few-shot', 'GPT-5.6 (ChatGPT Plus)': '1–2 ejemplos', 'Local 7B (Llama 3.1 8B)': '3–5 ejemplos necesarios', 'Local 70B (Llama 3.3)': '2–3 ejemplos' },
-            { 'Aspecto': 'Razonamiento', 'GPT-5.6 (ChatGPT Plus)': 'Implícito en múltiples pasos', 'Local 7B (Llama 3.1 8B)': 'Paso a paso explícito requerido', 'Local 70B (Llama 3.3)': 'Implícito moderado' },
-            { 'Aspecto': 'System prompt', 'GPT-5.6 (ChatGPT Plus)': 'Gestionado por la API', 'Local 7B (Llama 3.1 8B)': 'Configurar por herramienta', 'Local 70B (Llama 3.3)': 'Configurar por herramienta' },
-            { 'Aspecto': 'Temperatura por defecto', 'GPT-5.6 (ChatGPT Plus)': '1.0 (API)', 'Local 7B (Llama 3.1 8B)': '0.8 (defecto Ollama)', 'Local 70B (Llama 3.3)': '0.8 (defecto Ollama)' },
-          ],
-          columns: ['Aspecto', 'GPT-5.6 (ChatGPT Plus)', 'Local 7B (Llama 3.1 8B)', 'Local 70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: '¿Cómo mejora la precisión el prompting por cadena de pensamiento?',
-          content: [
-            '**El prompting por cadena de pensamiento (CoT) pide al LLM que muestre su razonamiento paso a paso antes de responder.** Esta técnica es especialmente efectiva para los modelos locales 7B–13B porque carecen de la capacidad de razonamiento implícito de los modelos cloud más grandes. Para un problema matemático como "17 × 24", los modelos locales sin CoT suelen responder incorrectamente. Con un razonamiento paso a paso explícito, descomponen el problema en partes y alcanzan una precisión un 10–20% mayor.',
-            '**Sin CoT:** "¿Cuánto es 17 × 24?" → El modelo responde directamente, a menudo de forma incorrecta.',
-            '**Con CoT:** "Resuelve esto paso a paso: 17 × 24" → El modelo muestra: 17 × 20 = 340, 17 × 4 = 68, total = 408. Más preciso.',
-            'Aprende cómo esta técnica se extiende a los [agentes de IA locales que usan razonamiento internamente](/es/local-llms/local-ai-agents-langgraph-ollama) para seleccionar herramientas.',
-          ],
-          callouts: [
-            { type: '💡', text: 'Consejo Pro: CoT funciona mejor cuando inicias la salida con un razonamiento parcial. Ejemplo: "Déjame desglosar esto paso a paso: primero, noto..."' },
-          ],
-          codeBlock: '# Prompt con CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'El prompting por cadena de pensamiento instruye al modelo para descomponer el razonamiento en pasos explícitos antes de responder, mejorando la precisión un 10–20% en tareas complejas.' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: '¿Por qué es crítico especificar el formato de salida en los modelos locales?',
-          content: [
-            '**Especificar el formato de salida exacto (JSON, Markdown, texto plano) es crítico para los modelos locales porque producen salidas impredecibles sin instrucciones explícitas.** Los modelos cloud como GPT-5.6 pueden inferir la intención de peticiones vagas; los modelos locales 7B–13B no pueden. Para los [sistemas RAG locales que necesitan extracción de documentos estructurada](/es/local-llms/local-rag-2026), las especificaciones de formato JSON previenen errores de parseo y aumentan la precisión de extracción un 30–40%.',
-            '**Ejemplo:** "Extrae entidades del texto" podría devolver texto narrativo en lugar de una lista.',
-            '**Mejor:** "Extrae entidades como JSON con claves: persona, lugar, organización".',
-          ],
-          callouts: [
-            { type: '⚠️', text: 'Problema común: Los modelos locales a veces se niegan a generar JSON puro. Añade "Genera SOLO JSON, sin bloques markdown" al prompt para evitarlo.' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: '¿Cómo mejora la asignación de roles las respuestas de los modelos locales?',
-          content: [
-            '**Asignar un rol específico ("Eres un experto en Python con 10 años de experiencia") mejora drásticamente las respuestas específicas del dominio en comparación con los prompts genéricos.** Esta técnica, llamada prompting de persona, funciona anclando la generación de respuestas del modelo a un dominio de expertise específico. Los modelos locales responden un 15–25% mejor a la definición de roles que los modelos cloud, porque carecen de la alineación RLHF robusta que permite que los prompts genéricos funcionen. Ejemplos:',
-            '- "Eres un experto en Python" → mejores explicaciones de código',
-            '- "Eres un investigador médico" → respuestas biomédicas más detalladas',
-            '- "Eres un analista escéptico" → pensamiento más crítico',
-            'Combina la definición de roles con el [fine-tuning para una alineación de dominio aún mayor](/es/local-llms/fine-tuning-local-llms-lora) si despiegas en muchos casos de uso.',
-          ],
-          callouts: [
-            { type: '🎯', text: 'Buena práctica: La especificidad importa. "Eres un experto" es débil; "Eres un experto en Python con 10 años de experiencia backend, enfocado en patrones async/await" es fuerte.' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: 'En términos sencillos, el prompting de persona le dice al modelo qué "sombrero" ponerse al responder. Un sombrero de experto en Python produce código diferente (y mejor) que un sombrero de asistente genérico.' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: '¿Cómo se configura el system prompt en Ollama, LM Studio y llama.cpp?',
-          content: [
-            '**El system prompt define el rol y las restricciones del modelo antes del mensaje del usuario, y cada herramienta (Ollama, LM Studio, llama.cpp) requiere un formato diferente para configurarlo.**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: '¿Cómo afectan la temperatura y los parámetros de muestreo a la calidad de salida?',
-          content: [
-            '**Ajustar la temperatura, top_p y repeat_penalty tiene más impacto en la calidad de salida de los modelos 7B locales que la redacción del prompt, y los modelos locales requieren valores por defecto diferentes a los de las APIs cloud.**',
-            '**Clave para los modelos locales:** La temperatura por defecto de Ollama (0.8) es mayor que el valor por defecto de la API de OpenAI (1.0 con muestreo nucleus). Bajar la temperatura a 0.3–0.5 mejora drásticamente la precisión factual en los modelos locales 7B. Para tareas de codificación, establece la temperatura en 0.1–0.2 y repeat_penalty en 1.0 (el código necesita patrones repetitivos como imports y llamadas a funciones).',
-          ],
-          callouts: [
-            { type: '📌', text: 'Punto clave: La temperatura es un multiplicador sobre los logits. En 0.0, siempre se elige el token de mayor probabilidad. Por encima de 1.0, la aleatoriedad aumenta. Los modelos locales se saturan por encima de 1.5 de temperatura.' },
-          ],
-          rows: [
-            { 'Parámetro': 'temperature', 'Qué controla': 'Aleatoriedad', 'Por defecto (Ollama)': '0.8', 'Recomendado': '0.3–0.5 para factual, 0.7–0.9 para creativo' },
-            { 'Parámetro': 'top_p', 'Qué controla': 'Diversidad de vocabulario', 'Por defecto (Ollama)': '0.9', 'Recomendado': '0.8 para consistente, 0.95 para variado' },
-            { 'Parámetro': 'repeat_penalty', 'Qué controla': 'Evitar repetición', 'Por defecto (Ollama)': '1.1', 'Recomendado': '1.1–1.2 para chat, 1.0 para código' },
-          ],
-          columns: ['Parámetro', 'Qué controla', 'Por defecto (Ollama)', 'Recomendado'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: '¿Por qué los modelos locales necesitan más ejemplos few-shot que las APIs cloud?',
-          content: [
-            '**Proporcionar 3–5 ejemplos (aprendizaje few-shot) a los modelos locales mejora la consistencia de salida un 15–25% más que zero-shot, mientras que los modelos cloud solo necesitan 1–2 ejemplos.**',
-            'Los modelos locales se benefician de más ejemplos porque tienen menos parámetros y datos de entrenamiento menos diversos. El aprendizaje few-shot es una técnica de aprendizaje en contexto que muestra al modelo el patrón de entrada/salida esperado antes de pedirle que resuelva la tarea real.',
-          ],
-          callouts: [
-            { type: '🛠️', text: 'Consejo de implementación: Variar ejemplos (1 fácil, 1 medio, 1 difícil) funciona mejor que usar 3 similares. La diversidad mejora la generalización y evita el sobreajuste a patrones específicos.' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Errores comunes en el prompt engineering',
-          items: [
-            '**Prompts extensos sin estructura.** Las instrucciones dispersas confunden a los modelos locales. Sé conciso y explícito.',
-            '**No usar la cadena de pensamiento.** CoT mejora la precisión un 10–20%. Úsala siempre en tareas de razonamiento.',
-            '**Asumir que un prompt sirve para todo.** Itera y prueba. Pequeños cambios de redacción causan grandes variaciones en la salida.',
-            '**Ignorar el formato de salida.** Sin una especificación explícita del formato, las salidas son impredecibles.',
-            '**Usar definiciones de roles vagas.** "Eres un experto" es vago. "Eres un experto en Python con 10 años de experiencia" es mejor.',
-          ],
-          callouts: [
-            { type: '📍', text: '¿Sabías que? Los prompts más efectivos iteran 3–5 versiones. El prompting de modelos locales no es "configurar y olvidar": pequeños refinamientos se acumulan en ganancias de precisión significativas.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Consideraciones regionales para el prompt engineering',
-          content: [
-            '**UE (GDPR):** Al desplegar prompt engineering para modelos locales en infraestructura de la UE, asegúrate de que todos los datos de entrenamiento usados para iterar prompts cumplan con los principios de minimización de datos del GDPR. No exportes consultas de usuarios a APIs externas para pruebas; itera localmente.',
-            '**Japón (APPI):** Las empresas japonesas que usan LLMs locales para datos de clientes deben implementar registro de auditoría explícito de todos los prompts y respuestas. La calidad del prompt impacta directamente la seguridad de los datos: prompts mal diseñados pueden exponer información sensible en las salidas.',
-            '**China (Ley de Seguridad de Datos 2021):** Los despliegues de LLMs locales en China continental deben mantener toda inferencia, prompting y ajuste de modelos en las instalaciones. Se prefieren Qwen y otros modelos domésticos para garantizar el cumplimiento de la residencia de datos.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Preguntas frecuentes sobre el prompting de LLMs locales',
-          faqs: [
-            {
-              q: '¿Por qué los LLMs locales necesitan prompts más explícitos que GPT-5.6?',
-              a: 'Los modelos locales 7B–13B tienen menos parámetros y datos de entrenamiento menos diversos que modelos frontera en la nube como GPT-5.6 (OpenAI no publica el conteo exacto de parámetros de sus modelos actuales). No pueden inferir la intención ambigua tan bien. Las instrucciones explícitas —formato, rol, razonamiento paso a paso— compensan esta diferencia. El prompting por cadena de pensamiento mejora la precisión de los modelos locales un 10–20% en tareas de razonamiento.',
-            },
-            {
-              q: '¿Cuántos ejemplos few-shot debo incluir en los prompts para LLMs locales?',
-              a: '3–5 ejemplos son óptimos para los modelos locales 7B. GPT-5.6 normalmente solo necesita 1–2 ejemplos. Más ejemplos mejoran la consistencia pero consumen tokens de la ventana de contexto (4K–32K tokens según el modelo). Para Llama 3.1 8B con una ventana de contexto de 4K, limita a 3 ejemplos más tu tarea. Para modelos con contexto de 32K+, 5 ejemplos son seguros.',
-            },
-            {
-              q: '¿Funciona el prompting por cadena de pensamiento con todos los modelos locales?',
-              a: 'La cadena de pensamiento funciona con cualquier modelo ajustado por instrucciones (Llama 3.x, Qwen 3, Mistral Small). Los modelos base (sin ajuste por instrucciones) no siguen instrucciones de "piensa paso a paso" de forma fiable. Para modelos locales, las frases CoT como "Resuelve esto paso a paso:" o "Razonamiento:" al inicio de la salida esperada funcionan mejor.',
-            },
-            {
-              q: '¿Qué formato de salida es más fiable para los LLMs locales?',
-              a: 'JSON es el formato de salida estructurado más fiable para los LLMs locales. Especifica el esquema JSON exacto en el prompt: "Responde SOLO con un objeto JSON con claves: nombre, puntuación, razonamiento." Los encabezados Markdown (##) son fiables para secciones. Evita pedir XML o formatos personalizados: los modelos locales los manejan de forma inconsistente.',
-            },
-            {
-              q: '¿Cómo evito que un LLM local se salga del tema?',
-              a: 'Añade una restricción explícita al system prompt o al prompt de instrucciones: "Responde SOLO sobre [tema]. Si te preguntan sobre otra cosa, di: Solo puedo ayudar con [tema]." Para Ollama, usa el campo de system prompt. Para llama.cpp, antepónlo como mensaje de sistema. Esta delimitación funciona significativamente mejor en modelos locales 7B que en modelos cloud con alineación RLHF más fuerte.',
-            },
-            {
-              q: '¿Cuál es la diferencia entre prompting zero-shot y few-shot para modelos locales?',
-              a: 'Zero-shot no da ningún ejemplo: "Clasifica este email como spam o no spam." Few-shot proporciona 2–5 ejemplos etiquetados antes de la tarea. Para los modelos locales 7B, few-shot supera consistentemente a zero-shot en tareas de clasificación y extracción con una precisión 15–25% mayor. Zero-shot funciona bien para tareas de generación (resumen, traducción) donde el formato es menos crítico.',
-            },
-            {
-              q: '¿Cómo pruebo e itero prompts para modelos locales?',
-              a: 'Prueba con 5–10 ejemplos diversos. Cambia una variable a la vez (rol, formato o instrucción CoT). Mide la precisión o consistencia antes/después. Usa un conjunto de pruebas simple: 2–3 ejemplos fáciles, 2–3 ejemplos difíciles. Registra qué versiones de prompt funcionan mejor. Itera en ciclos de 3–5 variaciones de prompt. Documenta los prompts que funcionan en una biblioteca de prompts para reutilizarlos.',
-            },
-            {
-              q: '¿Debo hacer prompt engineering o fine-tuning para una tarea específica?',
-              a: 'Haz prompt engineering primero (rápido, gratuito, iterativo). Si la precisión se estanca tras 20+ variaciones de prompt, entonces haz fine-tuning. El fine-tuning requiere 500+ ejemplos específicos de la tarea y 1–4 horas de tiempo de entrenamiento, pero produce ganancias de precisión del 10–20%. Para tareas de propósito general, el prompt engineering suele ser suficiente. Para tareas específicas del dominio (médico, legal, codificación), el fine-tuning proporciona mejoras duraderas.',
-            },
-            {
-              q: '¿En qué se diferencian los system prompts de las instrucciones de usuario en los LLMs locales?',
-              a: 'Los system prompts definen el rol y las restricciones del modelo antes del mensaje del usuario y forman parte de la estructura de la solicitud (en Ollama, LM Studio o vía API). Las instrucciones de usuario son parte de la conversación. Los system prompts establecen el comportamiento base y son más fiables que incrustar instrucciones en los mensajes de usuario. Para los modelos locales, un system prompt bien redactado mejora la consistencia un 15–25% porque el modelo prioriza las restricciones a nivel de sistema sobre el texto a nivel de usuario.',
-            },
-            {
-              q: '¿Puedo usar el mismo prompt en diferentes modelos locales?',
-              a: 'Parcialmente. La estructura CoT básica y las definiciones de roles se transfieren entre modelos (Llama, Qwen, Mistral). Sin embargo, cada modelo requiere ajuste del prompt para resultados óptimos. Los modelos Llama responden a "Déjame pensar paso a paso", mientras que los modelos Qwen prefieren "Primero, necesito...". Prueba tu prompt en el modelo exacto que vas a desplegar. Los modelos más grandes (70B) son más tolerantes a las variaciones del prompt que los modelos más pequeños (7B).',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lectura relacionada',
-          items: [
-            '[Prompting por cadena de pensamiento explicado](/es/prompt-engineering/chain-of-thought-prompting) -- Razonamiento estructurado para mejores salidas.',
-            '[Fine-Tuning de LLMs locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) -- Cuándo adaptar modelos más allá del prompt engineering.',
-            '[RAG local 2026: Generación aumentada por recuperación](/es/local-llms/local-rag-2026) -- Aumenta los prompts con recuperación de documentos para mejor contexto.',
-            '[Agentes de IA locales con LangGraph y Ollama](/es/local-llms/local-ai-agents-langgraph-ollama) -- Los agentes usan prompting internamente para seleccionar herramientas.',
-            '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Configura tu entorno de LLM local.',
-            '[Mejores LLMs locales de código abierto 2026](/es/local-llms/top-open-source-models-ollama) -- Elige el modelo adecuado para tus necesidades de prompting.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fuentes',
-          items: [
-            '[Chain-of-Thought Prompting Paper (Wei et al.)](https://arxiv.org/abs/2201.11903) — Investigación seminal sobre el razonamiento mediante instrucciones paso a paso.',
-            '[Prompt Engineering Guide (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) — Colección integral de técnicas de prompting y mejores prácticas.',
-            '[Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) — Documentación oficial para system prompts, parámetros (temperatura, top_p, repeat_penalty) y creación de modelos personalizados.',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Prompt Engineering para LLMs locales 2026: Cadena de pensamiento, Few-Shot y system prompts',
-        description: 'La cadena de pensamiento mejora la precisión de los modelos 7B locales un 10–20%. Few-shot (3–5 ejemplos) supera a zero-shot un 15–25%. Formatos de system prompt para Ollama, LM Studio y llama.cpp incluidos.',
-        url: 'https://www.promptquorum.com/es/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'es',
-        datePublished: '2026-04-04',
-        dateModified: '2026-04-25',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Prompt engineering LLM local' },
-          { '@type': 'Thing', name: 'Prompting por cadena de pensamiento' },
-          { '@type': 'Thing', name: 'Ollama system prompt' },
-          { '@type': 'Thing', name: 'Aprendizaje few-shot modelos locales' },
-          { '@type': 'Thing', name: 'Temperatura top_p LLM local' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Cómo configurar un system prompt en Ollama',
-        inLanguage: 'es',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Crea un Modelfile con la instrucción SYSTEM', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: 'Añade los parámetros de temperatura y muestreo', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: 'Registra el modelo personalizado', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: 'Ejecuta el modelo configurado', text: 'ollama run python-expert' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'es',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: '¿Por qué los LLMs locales necesitan prompts más explícitos que GPT-5.6?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Los modelos locales 7B–13B tienen menos parámetros y datos de entrenamiento menos diversos que modelos frontera en la nube como GPT-5.6 (OpenAI no publica el conteo exacto de parámetros de sus modelos actuales). No pueden inferir la intención ambigua tan bien. Las instrucciones explícitas —formato, rol, razonamiento paso a paso— compensan esta diferencia. El prompting por cadena de pensamiento mejora la precisión de los modelos locales un 10–20% en tareas de razonamiento.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cuántos ejemplos few-shot debo incluir en los prompts para LLMs locales?',
-            acceptedAnswer: { '@type': 'Answer', text: '3–5 ejemplos son óptimos para los modelos locales 7B. GPT-5.6 normalmente solo necesita 1–2 ejemplos. Más ejemplos mejoran la consistencia pero consumen tokens de la ventana de contexto (4K–128K tokens según el modelo). Para Llama 3.1 8B con una ventana de contexto de 4K, limita a 3 ejemplos más tu tarea. Para modelos con contexto de 32K+, 5 ejemplos son seguros.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Funciona el prompting por cadena de pensamiento con todos los modelos locales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'La cadena de pensamiento funciona con cualquier modelo ajustado por instrucciones (Llama 3.x, Qwen 3, Mistral Small). Los modelos base (sin ajuste por instrucciones) no siguen instrucciones de "piensa paso a paso" de forma fiable. Para modelos locales, las frases CoT como "Resuelve esto paso a paso:" o "Razonamiento:" al inicio de la salida esperada funcionan mejor.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Qué formato de salida es más fiable para los LLMs locales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'JSON es el formato de salida estructurado más fiable para los LLMs locales. Especifica el esquema JSON exacto en el prompt. Los encabezados Markdown (##) son fiables para secciones. Evita pedir XML o formatos personalizados: los modelos locales los manejan de forma inconsistente.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cómo evito que un LLM local se salga del tema?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Añade una restricción explícita al system prompt o al prompt de instrucciones: "Responde SOLO sobre [tema]. Si te preguntan sobre otra cosa, di: Solo puedo ayudar con [tema]." Para Ollama, usa el campo de system prompt. Para llama.cpp, antepónlo como mensaje de sistema. Esta delimitación funciona significativamente mejor en modelos locales 7B que en modelos cloud con alineación RLHF más fuerte.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cuál es la diferencia entre prompting zero-shot y few-shot para modelos locales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Zero-shot no da ningún ejemplo; few-shot proporciona 2–5 ejemplos etiquetados antes de la tarea. Para los modelos locales 7B, few-shot supera consistentemente a zero-shot en tareas de clasificación y extracción con una precisión 15–25% mayor. Zero-shot funciona bien para tareas de generación como el resumen.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cómo pruebo e itero prompts para modelos locales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Prueba con 5–10 ejemplos diversos. Cambia una variable a la vez (rol, formato o instrucción CoT). Mide la precisión o consistencia antes/después. Usa 2–3 ejemplos fáciles y 2–3 difíciles. Registra qué versiones de prompt funcionan mejor. Itera en ciclos de 3–5 variaciones de prompt y documenta los prompts que funcionan.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Debo hacer prompt engineering o fine-tuning para una tarea específica?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Haz prompt engineering primero (rápido, gratuito, iterativo). Si la precisión se estanca tras 20+ variaciones de prompt, entonces haz fine-tuning. El fine-tuning requiere 500+ ejemplos específicos de la tarea y 1–4 horas de entrenamiento. Para tareas de propósito general, el prompt engineering suele ser suficiente. Para tareas específicas del dominio (médico, legal, codificación), el fine-tuning proporciona ganancias duraderas del 10–20%.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿En qué se diferencian los system prompts de las instrucciones de usuario en los LLMs locales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Los system prompts definen el rol y las restricciones del modelo antes del mensaje del usuario y forman parte de la estructura de la solicitud (en Ollama, LM Studio o vía API). Las instrucciones de usuario son parte de la conversación. Los system prompts establecen el comportamiento base y son más fiables que incrustar instrucciones en los mensajes de usuario. Para los modelos locales, un system prompt bien redactado mejora la consistencia un 15–25% porque el modelo prioriza las restricciones a nivel de sistema sobre el texto a nivel de usuario.' },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Puedo usar el mismo prompt en diferentes modelos locales?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Parcialmente. La estructura CoT básica y las definiciones de roles se transfieren entre modelos (Llama, Qwen, Mistral). Sin embargo, cada modelo requiere ajuste del prompt para resultados óptimos. Los modelos Llama responden a "Déjame pensar paso a paso", mientras que los modelos Qwen prefieren "Primero, necesito...". Prueba tu prompt en el modelo exacto que vas a desplegar. Los modelos más grandes (70B) son más tolerantes a las variaciones del prompt que los modelos más pequeños (7B).' },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Técnicas de prompt engineering para LLMs locales',
-        inLanguage: 'es',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Prompting por cadena de pensamiento',
-            description: 'Pide al modelo que razone paso a paso antes de responder. Mejora la precisión un 10–20% en tareas de razonamiento para modelos locales 7B–13B.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Formato de salida estructurado',
-            description: 'Especifica el formato de salida exacto (esquema JSON, estructura Markdown). Necesario para respuestas estructuradas fiables de los modelos locales.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Ejemplos few-shot',
-            description: 'Proporciona 3–5 ejemplos etiquetados antes de la tarea. Mejora la precisión de clasificación y extracción un 15–25% frente a zero-shot en modelos locales.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: 'Definición de roles',
-            description: 'Asigna un rol específico ("Eres un experto en Python con 10 años de experiencia"). Mejora la calidad de las respuestas específicas del dominio.',
-          },
-        ],
-      },
-    },
-    ar: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-ar.webp',
-      title: 'هندسة الأوامر لنماذج ⁨LLM⁩ المحلية ⁨2026⁩: ⁨CoT⁩ و⁨Few-Shot⁩',
-      seoTitle: 'هندسة الأوامر لنماذج ⁨LLM⁩ المحلية: ⁨CoT⁩ و⁨Few-Shot⁩',
-      intro: 'تستجيب النماذج المحلية بحجم 7B–13B للأوامر بشكل مختلف عن GPT-5.6 أو Claude. فهي تحتاج إلى بنية صريحة وتعليمات أوضح و3–5 أمثلة few-shot حيث تكتفي النماذج السحابية بمثال أو مثالين. في أبريل 2026، تشمل التقنيات المثبتة أمر سلسلة التفكير (Chain-of-Thought) (+10–20% دقة)، وتعريف الأدوار، وتنسيق المخرجات المنظم (JSON)، وإعداد أمر النظام في Ollama وLM Studio.',
-      metaDescription: 'سلسلة التفكير (⁨Chain-of-Thought⁩) ترفع دقة نماذج ⁨7B⁩ بـ ⁨10⁩–⁨20%. few-shot⁩ بـ ⁨3⁩–⁨5⁩ أمثلة يتفوق على ⁨zero-shot⁩ بـ ⁨15⁩–⁨25%⁩ في نماذج ⁨Ollama⁩ و⁨LM Studio⁩.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-04-25',
-      leadAnswerBlock: '**تستجيب نماذج LLM المحلية (النماذج بحجم 7B-13B) للأوامر بشكل مختلف عن واجهات API السحابية. فهي تحتاج إلى بنية صريحة وتعليمات أوضح واعتماد أقل على التعلّم في السياق.**',
-      audience: 'المبتدئون الذين يشغّلون أول نموذج LLM محلي على أجهزة استهلاكية',
-      readTime: '11 دقيقة قراءة',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'هندسة الأوامر',
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'حقائق سريعة', anchor: '#quick-facts' },
-        { label: 'الاختلافات عن نماذج LLM السحابية', anchor: '#differences' },
-        { label: 'أمر سلسلة التفكير', anchor: '#chain-of-thought' },
-        { label: 'تنسيق المخرجات المنظم', anchor: '#structured-output' },
-        { label: 'تعريف الأدوار', anchor: '#roles' },
-        { label: 'تنسيقات أمر النظام حسب الأداة', anchor: '#system-prompt-formats' },
-        { label: 'Temperature وTop-P وRepeat Penalty', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot مقابل Zero-Shot', anchor: '#few-shot' },
-        { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
-        { label: 'الاعتبارات الإقليمية', anchor: '#regional-context' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-        { label: 'قراءات ذات صلة', anchor: '#related-reading' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            'تحتاج النماذج المحلية بحجم 7B إلى توجيه أكثر صراحة من GPT-5.6. أوامر أطول وتعليمات أوضح.',
-            'أمر سلسلة التفكير ("دعني أفكر خطوة بخطوة") يحسّن دقة الاستدلال بنسبة 10–20%.',
-            'حدّد دائمًا تنسيق المخرجات (JSON أو Markdown أو نص عادي). المخرجات بلا بنية غير متوقعة.',
-            'أمثلة few-shot (1–3) تعمل بشكل أفضل من zero-shot في النماذج المحلية. مزيد من الأمثلة = اتساق أعلى.',
-            'تعريف الأدوار ("أنت خبير في Python") يحسّن الإجابات الخاصة بالمجال.',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'حقائق سريعة',
-          items: [
-            '**تحسّن الدقة مع CoT:** تحسّن بنسبة 10–20% في مهام الاستدلال',
-            '**متطلب few-shot:** تحتاج النماذج المحلية بحجم 7B إلى 3–5 أمثلة مقابل 1–2 في واجهات API السحابية',
-            '**استهلاك السياق:** كل مثال يستخدم 50–200 token',
-            '**تأثير Temperature:** خفضها من 0.8 إلى 0.3 يحسّن الدقة الواقعية بنسبة 15–25%',
-            '**فرق حجم النموذج:** تحتاج النماذج بحجم 7B إلى توجيه أكثر صراحة من النماذج بحجم 70B',
-            '**اتساق تنسيق المخرجات:** مواصفات JSON تحسّن الموثوقية بنسبة 30–40%',
-          ],
-        },
-        differences: {
-          id: 'differences',
-          title: 'بماذا تختلف النماذج المحلية؟',
-          rows: [
-            { 'Aspecto': 'نافذة السياق', 'GPT-5.6 (ChatGPT Plus)': '128K token', 'Local 7B (Llama 3.1 8B)': '4K–128K token', 'Local 70B (Llama 3.3)': '128K token' },
-            { 'Aspecto': 'اتباع التعليمات', 'GPT-5.6 (ChatGPT Plus)': 'ممتاز', 'Local 7B (Llama 3.1 8B)': 'جيد مع الأوامر الصريحة', 'Local 70B (Llama 3.3)': 'جيد جدًا' },
-            { 'Aspecto': 'التعلّم few-shot', 'GPT-5.6 (ChatGPT Plus)': 'مثال أو مثالان', 'Local 7B (Llama 3.1 8B)': '3–5 أمثلة مطلوبة', 'Local 70B (Llama 3.3)': '2–3 أمثلة' },
-            { 'Aspecto': 'الاستدلال', 'GPT-5.6 (ChatGPT Plus)': 'ضمني متعدد الخطوات', 'Local 7B (Llama 3.1 8B)': 'خطوة بخطوة صريح مطلوب', 'Local 70B (Llama 3.3)': 'ضمني معتدل' },
-            { 'Aspecto': 'أمر النظام', 'GPT-5.6 (ChatGPT Plus)': 'مُدار عبر API', 'Local 7B (Llama 3.1 8B)': 'يُضبط حسب الأداة', 'Local 70B (Llama 3.3)': 'يُضبط حسب الأداة' },
-            { 'Aspecto': 'Temperature الافتراضية', 'GPT-5.6 (ChatGPT Plus)': '1.0 (API)', 'Local 7B (Llama 3.1 8B)': '0.8 (افتراضي Ollama)', 'Local 70B (Llama 3.3)': '0.8 (افتراضي Ollama)' },
-          ],
-          columns: ['Aspecto', 'GPT-5.6 (ChatGPT Plus)', 'Local 7B (Llama 3.1 8B)', 'Local 70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: 'كيف يحسّن أمر سلسلة التفكير الدقة؟',
-          content: [
-            '**أمر سلسلة التفكير (CoT) يطلب من نموذج LLM إظهار استدلاله خطوة بخطوة قبل الإجابة.** هذه التقنية فعّالة بشكل خاص للنماذج المحلية بحجم 7B–13B لأنها تفتقر إلى قدرة الاستدلال الضمني لدى النماذج السحابية الأكبر. لمسألة حسابية مثل "17 × 24"، غالبًا ما تجيب النماذج المحلية دون CoT بشكل خاطئ. مع الاستدلال الصريح خطوة بخطوة، تُجزّئ المسألة إلى أجزاء وتبلغ دقة أعلى بنسبة 10–20%.',
-            '**بدون CoT:** "كم يساوي 17 × 24؟" ← يجيب النموذج مباشرة، وغالبًا بشكل خاطئ.',
-            '**مع CoT:** "حلّ هذا خطوة بخطوة: 17 × 24" ← يُظهر النموذج: 17 × 20 = 340، 17 × 4 = 68، الإجمالي = 408. أكثر دقة.',
-            'تعرّف على كيفية امتداد هذه التقنية إلى [وكلاء الذكاء الاصطناعي المحليين الذين يستخدمون الاستدلال داخليًا](/ar/local-llms/local-ai-agents-langgraph-ollama) لاختيار الأدوات.',
-          ],
-          callouts: [
-            { type: '💡', text: 'نصيحة محترف: يعمل CoT بشكل أفضل عندما تبدأ المخرجات باستدلال جزئي. مثال: "دعني أُجزّئ هذا خطوة بخطوة: أولًا، ألاحظ..."' },
-          ],
-          codeBlock: '# Prompt con CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'يوجّه أمر سلسلة التفكير النموذج لتجزئة الاستدلال إلى خطوات صريحة قبل الإجابة، مما يحسّن الدقة بنسبة 10–20% في المهام المعقدة.' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: 'لماذا يُعد تحديد تنسيق المخرجات حاسمًا في النماذج المحلية؟',
-          content: [
-            '**تحديد تنسيق المخرجات الدقيق (JSON أو Markdown أو نص عادي) حاسم للنماذج المحلية لأنها تنتج مخرجات غير متوقعة بدون تعليمات صريحة.** يمكن للنماذج السحابية مثل GPT-5.6 استنتاج النية من طلبات غامضة؛ أما النماذج المحلية بحجم 7B–13B فلا تستطيع. بالنسبة إلى [أنظمة RAG المحلية التي تحتاج إلى استخراج منظم للمستندات](/ar/local-llms/local-rag-2026)، تمنع مواصفات تنسيق JSON أخطاء التحليل وترفع دقة الاستخراج بنسبة 30–40%.',
-            '**مثال:** "استخرج الكيانات من النص" قد يعيد نصًا سرديًا بدلًا من قائمة.',
-            '**أفضل:** "استخرج الكيانات بصيغة JSON بمفاتيح: شخص، مكان، منظمة".',
-          ],
-          callouts: [
-            { type: '⚠️', text: 'مشكلة شائعة: ترفض النماذج المحلية أحيانًا توليد JSON خالص. أضف "أخرج JSON فقط، بدون كتل markdown" إلى الأمر لتجنّب ذلك.' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: 'كيف يحسّن تعيين الأدوار إجابات النماذج المحلية؟',
-          content: [
-            '**تعيين دور محدد ("أنت خبير في Python بخبرة 10 سنوات") يحسّن بشكل كبير الإجابات الخاصة بالمجال مقارنةً بالأوامر العامة.** هذه التقنية، المسماة أمر الشخصية (persona prompting)، تعمل عبر تثبيت توليد إجابات النموذج على مجال خبرة محدد. تستجيب النماذج المحلية لتعريف الأدوار بنسبة 15–25% أفضل من النماذج السحابية، لأنها تفتقر إلى محاذاة RLHF القوية التي تتيح للأوامر العامة أن تعمل. أمثلة:',
-            '- "أنت خبير في Python" ← شروحات كود أفضل',
-            '- "أنت باحث طبي" ← إجابات حيوية طبية أكثر تفصيلًا',
-            '- "أنت محلل متشكّك" ← تفكير أكثر نقدًا',
-            'اجمع تعريف الأدوار مع [fine-tuning لمحاذاة مجال أعلى](/ar/local-llms/fine-tuning-local-llms-lora) إذا نشرت في حالات استخدام متعددة.',
-          ],
-          callouts: [
-            { type: '🎯', text: 'ممارسة جيدة: التحديد مهم. "أنت خبير" ضعيف؛ "أنت خبير في Python بخبرة 10 سنوات في الواجهة الخلفية، متخصص في أنماط async/await" قوي.' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: 'بعبارة بسيطة، يُخبر أمر الشخصية النموذج بأي "قبعة" يرتديها عند الإجابة. قبعة خبير Python تنتج كودًا مختلفًا (وأفضل) من قبعة مساعد عام.' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: 'كيف يُضبط أمر النظام في Ollama وLM Studio وllama.cpp؟',
-          content: [
-            '**يحدد أمر النظام دور النموذج وقيوده قبل رسالة المستخدم، وكل أداة (Ollama وLM Studio وllama.cpp) تتطلب تنسيقًا مختلفًا لضبطه.**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: 'كيف تؤثر Temperature ومعاملات أخذ العينات في جودة المخرجات؟',
-          content: [
-            '**ضبط Temperature وtop_p وrepeat_penalty له تأثير على جودة مخرجات النماذج المحلية بحجم 7B أكبر من صياغة الأمر، وتتطلب النماذج المحلية قيمًا افتراضية مختلفة عن واجهات API السحابية.**',
-            '**المفتاح للنماذج المحلية:** قيمة Temperature الافتراضية في Ollama (0.8) أعلى من القيمة الافتراضية في API الخاص بـ OpenAI (1.0 مع أخذ عينات nucleus). خفض Temperature إلى 0.3–0.5 يحسّن بشكل كبير الدقة الواقعية في النماذج المحلية بحجم 7B. لمهام البرمجة، اضبط Temperature على 0.1–0.2 وrepeat_penalty على 1.0 (يحتاج الكود إلى أنماط متكررة مثل الاستيرادات واستدعاءات الدوال).',
-          ],
-          callouts: [
-            { type: '📌', text: 'نقطة رئيسية: Temperature مُضاعِف على logits. عند 0.0، يُختار دائمًا الـ token الأعلى احتمالًا. فوق 1.0، تزداد العشوائية. تتشبّع النماذج المحلية فوق قيمة Temperature 1.5.' },
-          ],
-          rows: [
-            { 'Parámetro': 'temperature', 'Qué controla': 'العشوائية', 'Por defecto (Ollama)': '0.8', 'Recomendado': '0.3–0.5 للواقعية، 0.7–0.9 للإبداع' },
-            { 'Parámetro': 'top_p', 'Qué controla': 'تنوع المفردات', 'Por defecto (Ollama)': '0.9', 'Recomendado': '0.8 للاتساق، 0.95 للتنوع' },
-            { 'Parámetro': 'repeat_penalty', 'Qué controla': 'تجنّب التكرار', 'Por defecto (Ollama)': '1.1', 'Recomendado': '1.1–1.2 للدردشة، 1.0 للكود' },
-          ],
-          columns: ['Parámetro', 'Qué controla', 'Por defecto (Ollama)', 'Recomendado'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: 'لماذا تحتاج النماذج المحلية إلى أمثلة few-shot أكثر من واجهات API السحابية؟',
-          content: [
-            '**تقديم 3–5 أمثلة (التعلّم few-shot) للنماذج المحلية يحسّن اتساق المخرجات بنسبة 15–25% أكثر من zero-shot، بينما تحتاج النماذج السحابية إلى مثال أو مثالين فقط.**',
-            'تستفيد النماذج المحلية من مزيد من الأمثلة لأن لديها معاملات أقل وبيانات تدريب أقل تنوعًا. التعلّم few-shot تقنية تعلّم في السياق تُظهر للنموذج نمط الإدخال/الإخراج المتوقع قبل أن تطلب منه حل المهمة الفعلية.',
-          ],
-          callouts: [
-            { type: '🛠️', text: 'نصيحة تنفيذ: تنويع الأمثلة (1 سهل، 1 متوسط، 1 صعب) يعمل بشكل أفضل من استخدام 3 متشابهة. التنوع يحسّن التعميم ويتجنّب الإفراط في الملاءمة لأنماط محددة.' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'الأخطاء الشائعة في هندسة الأوامر',
-          items: [
-            '**أوامر طويلة بلا بنية.** التعليمات المبعثرة تُربك النماذج المحلية. كن موجزًا وصريحًا.',
-            '**عدم استخدام سلسلة التفكير.** يحسّن CoT الدقة بنسبة 10–20%. استخدمه دائمًا في مهام الاستدلال.',
-            '**افتراض أن أمرًا واحدًا يصلح للكل.** كرّر واختبر. تغييرات الصياغة الصغيرة تُسبب تباينات كبيرة في المخرجات.',
-            '**تجاهل تنسيق المخرجات.** بدون تحديد صريح للتنسيق، تكون المخرجات غير متوقعة.',
-            '**استخدام تعريفات أدوار غامضة.** "أنت خبير" غامض. "أنت خبير في Python بخبرة 10 سنوات" أفضل.',
-          ],
-          callouts: [
-            { type: '📍', text: 'هل تعلم؟ أكثر الأوامر فاعلية تمر بـ 3–5 إصدارات. أمر النماذج المحلية ليس "اضبط وانسَ": التحسينات الصغيرة تتراكم لتحقق مكاسب دقة كبيرة.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'اعتبارات إقليمية لهندسة الأوامر',
-          content: [
-            '**الاتحاد الأوروبي (GDPR):** عند نشر هندسة الأوامر للنماذج المحلية على بنية تحتية في الاتحاد الأوروبي، تأكد من أن جميع بيانات التدريب المستخدمة لتكرار الأوامر تمتثل لمبادئ تقليل البيانات في GDPR. لا تُصدّر استعلامات المستخدمين إلى واجهات API خارجية للاختبار؛ كرّر محليًا.',
-            '**الخليج (PDPL السعودي وحماية البيانات الإماراتية):** يجب على الشركات التي تستخدم نماذج LLM محلية لبيانات العملاء تطبيق تسجيل تدقيق صريح لجميع الأوامر والإجابات. جودة الأمر تؤثر مباشرة في أمان البيانات: الأوامر سيئة التصميم قد تكشف معلومات حساسة في المخرجات. تُفضَّل النماذج العربية السيادية مثل Jais وALLaM وFalcon لمحاذاة المجال الإقليمي.',
-            '**الصين (قانون أمن البيانات 2021):** يجب أن تُبقي عمليات نشر نماذج LLM المحلية في الصين القارية كل الاستدلال والأوامر وضبط النماذج داخل المؤسسة. يُفضَّل Qwen وغيره من النماذج المحلية لضمان الامتثال لإقامة البيانات.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'الأسئلة الشائعة حول أمر نماذج LLM المحلية',
-          faqs: [
-            {
-              q: 'لماذا تحتاج نماذج LLM المحلية إلى أوامر أكثر صراحة من GPT-5.6؟',
-              a: 'تمتلك النماذج المحلية بحجم 7B–13B معاملات أقل وبيانات تدريب أقل تنوعًا من نماذج سحابية متقدمة مثل GPT-5.6 (لا تنشر OpenAI عدد المعاملات الدقيق لنماذجها الحالية). لا تستطيع استنتاج النية الغامضة بنفس الكفاءة. التعليمات الصريحة — التنسيق والدور والاستدلال خطوة بخطوة — تعوّض هذا الفرق. أمر سلسلة التفكير يحسّن دقة النماذج المحلية بنسبة 10–20% في مهام الاستدلال.',
-            },
-            {
-              q: 'كم عدد أمثلة few-shot التي يجب تضمينها في أوامر نماذج LLM المحلية؟',
-              a: '3–5 أمثلة هي الأمثل للنماذج المحلية بحجم 7B. عادةً ما يكتفي GPT-5.6 بمثال أو مثالين. مزيد من الأمثلة يحسّن الاتساق لكنه يستهلك tokens من نافذة السياق (4K–32K token حسب النموذج). بالنسبة إلى Llama 3.1 8B بنافذة سياق 4K، اقتصر على 3 أمثلة بالإضافة إلى مهمتك. للنماذج بسياق 32K+، 5 أمثلة آمنة.',
-            },
-            {
-              q: 'هل يعمل أمر سلسلة التفكير مع جميع النماذج المحلية؟',
-              a: 'تعمل سلسلة التفكير مع أي نموذج مضبوط بالتعليمات (Llama 3.x وQwen 3 وMistral Small). النماذج الأساسية (بدون ضبط بالتعليمات) لا تتبع تعليمات "فكّر خطوة بخطوة" بشكل موثوق. للنماذج المحلية، تعمل عبارات CoT مثل "حلّ هذا خطوة بخطوة:" أو "الاستدلال:" في بداية المخرجات المتوقعة بشكل أفضل.',
-            },
-            {
-              q: 'ما تنسيق المخرجات الأكثر موثوقية لنماذج LLM المحلية؟',
-              a: 'JSON هو تنسيق المخرجات المنظم الأكثر موثوقية لنماذج LLM المحلية. حدّد مخطط JSON الدقيق في الأمر: "أجب بكائن JSON فقط بمفاتيح: الاسم، الدرجة، الاستدلال." عناوين Markdown (##) موثوقة للأقسام. تجنّب طلب XML أو تنسيقات مخصصة: تتعامل معها النماذج المحلية بشكل غير متسق.',
-            },
-            {
-              q: 'كيف أمنع نموذج LLM محليًا من الخروج عن الموضوع؟',
-              a: 'أضف قيدًا صريحًا إلى أمر النظام أو أمر التعليمات: "أجب فقط حول [الموضوع]. إذا سُئلت عن شيء آخر، قل: لا أستطيع المساعدة إلا في [الموضوع]." بالنسبة إلى Ollama، استخدم حقل أمر النظام. بالنسبة إلى llama.cpp، ضعه كرسالة نظام في البداية. هذا التحديد يعمل بشكل أفضل بكثير في النماذج المحلية بحجم 7B منه في النماذج السحابية ذات محاذاة RLHF الأقوى.',
-            },
-            {
-              q: 'ما الفرق بين أمر zero-shot وfew-shot للنماذج المحلية؟',
-              a: 'zero-shot لا يقدّم أي مثال: "صنّف هذا البريد كرسالة مزعجة أو غير مزعجة." few-shot يقدّم 2–5 أمثلة موسومة قبل المهمة. بالنسبة إلى النماذج المحلية بحجم 7B، يتفوق few-shot باستمرار على zero-shot في مهام التصنيف والاستخراج بدقة أعلى 15–25%. يعمل zero-shot جيدًا في مهام التوليد (التلخيص والترجمة) حيث يكون التنسيق أقل أهمية.',
-            },
-            {
-              q: 'كيف أختبر الأوامر وأكرّرها للنماذج المحلية؟',
-              a: 'اختبر بـ 5–10 أمثلة متنوعة. غيّر متغيرًا واحدًا في كل مرة (الدور أو التنسيق أو تعليمة CoT). قِس الدقة أو الاتساق قبل/بعد. استخدم مجموعة اختبار بسيطة: 2–3 أمثلة سهلة، 2–3 أمثلة صعبة. سجّل أي إصدارات الأوامر تعمل بشكل أفضل. كرّر في دورات من 3–5 تنويعات للأمر. وثّق الأوامر الناجحة في مكتبة أوامر لإعادة استخدامها.',
-            },
-            {
-              q: 'هل ينبغي اللجوء إلى هندسة الأوامر أم fine-tuning لمهمة محددة؟',
-              a: 'ابدأ بهندسة الأوامر أولًا (سريعة ومجانية وتكرارية). إذا توقفت الدقة عن التحسّن بعد 20+ تنويعًا للأمر، فعندئذٍ استخدم fine-tuning. يتطلب fine-tuning 500+ مثالًا خاصًا بالمهمة و1–4 ساعات من وقت التدريب، لكنه يحقق مكاسب دقة بنسبة 10–20%. للمهام العامة، تكفي هندسة الأوامر غالبًا. للمهام الخاصة بالمجال (الطبي والقانوني والبرمجة)، يقدّم fine-tuning تحسينات دائمة.',
-            },
-            {
-              q: 'بماذا تختلف أوامر النظام عن تعليمات المستخدم في نماذج LLM المحلية؟',
-              a: 'تحدد أوامر النظام دور النموذج وقيوده قبل رسالة المستخدم وتشكّل جزءًا من بنية الطلب (في Ollama أو LM Studio أو عبر API). تعليمات المستخدم جزء من المحادثة. تُرسي أوامر النظام السلوك الأساسي وهي أكثر موثوقية من تضمين التعليمات في رسائل المستخدم. للنماذج المحلية، أمر نظام جيد الصياغة يحسّن الاتساق بنسبة 15–25% لأن النموذج يُعطي الأولوية للقيود على مستوى النظام على النص على مستوى المستخدم.',
-            },
-            {
-              q: 'هل يمكنني استخدام الأمر نفسه عبر نماذج محلية مختلفة؟',
-              a: 'جزئيًا. تنتقل بنية CoT الأساسية وتعريفات الأدوار بين النماذج (Llama وQwen وMistral). ومع ذلك، يتطلب كل نموذج ضبط الأمر لنتائج مثلى. تستجيب نماذج Llama لـ "دعني أفكر خطوة بخطوة"، بينما تفضّل نماذج Qwen "أولًا، أحتاج إلى...". اختبر أمرك على النموذج الدقيق الذي ستنشره. النماذج الأكبر (70B) أكثر تسامحًا مع تنويعات الأمر من النماذج الأصغر (7B).',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'قراءات ذات صلة',
-          items: [
-            '[أمر سلسلة التفكير موضّحًا](/ar/prompt-engineering/chain-of-thought-prompting) -- استدلال منظم لمخرجات أفضل.',
-            '[Fine-Tuning لنماذج LLM المحلية باستخدام LoRA](/ar/local-llms/fine-tuning-local-llms-lora) -- متى تُكيّف النماذج بما يتجاوز هندسة الأوامر.',
-            '[RAG المحلي 2026: التوليد المعزز بالاسترجاع](/ar/local-llms/local-rag-2026) -- عزّز الأوامر باسترجاع المستندات لسياق أفضل.',
-            '[وكلاء الذكاء الاصطناعي المحليون مع LangGraph وOllama](/ar/local-llms/local-ai-agents-langgraph-ollama) -- يستخدم الوكلاء الأوامر داخليًا لاختيار الأدوات.',
-            '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- جهّز بيئة نموذج LLM المحلي لديك.',
-            '[أفضل نماذج LLM المحلية مفتوحة المصدر 2026](/ar/local-llms/top-open-source-models-ollama) -- اختر النموذج المناسب لاحتياجات الأوامر لديك.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'المصادر',
-          items: [
-            '[Chain-of-Thought Prompting Paper (Wei et al.)](https://arxiv.org/abs/2201.11903) — بحث أساسي حول الاستدلال عبر تعليمات خطوة بخطوة.',
-            '[Prompt Engineering Guide (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) — مجموعة شاملة من تقنيات الأوامر وأفضل الممارسات.',
-            '[Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) — التوثيق الرسمي لأوامر النظام والمعاملات (temperature وtop_p وrepeat_penalty) وإنشاء نماذج مخصصة.',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'هندسة الأوامر لنماذج LLM المحلية 2026: سلسلة التفكير وFew-Shot وأوامر النظام',
-        description: 'تحسّن سلسلة التفكير دقة النماذج المحلية بحجم 7B بنسبة 10–20%. يتفوق few-shot (3–5 أمثلة) على zero-shot بنسبة 15–25%. تنسيقات أوامر النظام لـ Ollama وLM Studio وllama.cpp مضمّنة.',
-        url: 'https://www.promptquorum.com/ar/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'ar',
-        datePublished: '2026-04-04',
-        dateModified: '2026-04-25',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'هندسة أوامر نماذج LLM المحلية' },
-          { '@type': 'Thing', name: 'أمر سلسلة التفكير' },
-          { '@type': 'Thing', name: 'أمر نظام Ollama' },
-          { '@type': 'Thing', name: 'التعلّم few-shot للنماذج المحلية' },
-          { '@type': 'Thing', name: 'Temperature وtop_p لنماذج LLM المحلية' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'كيفية ضبط أمر نظام في Ollama',
-        inLanguage: 'ar',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'أنشئ Modelfile مع تعليمة SYSTEM', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: 'أضف معاملات Temperature وأخذ العينات', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: 'سجّل النموذج المخصص', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: 'شغّل النموذج المضبوط', text: 'ollama run python-expert' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ar',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'لماذا تحتاج نماذج LLM المحلية إلى أوامر أكثر صراحة من GPT-5.6؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'تمتلك النماذج المحلية بحجم 7B–13B معاملات أقل وبيانات تدريب أقل تنوعًا من نماذج سحابية متقدمة مثل GPT-5.6 (لا تنشر OpenAI عدد المعاملات الدقيق لنماذجها الحالية). لا تستطيع استنتاج النية الغامضة بنفس الكفاءة. التعليمات الصريحة — التنسيق والدور والاستدلال خطوة بخطوة — تعوّض هذا الفرق. أمر سلسلة التفكير يحسّن دقة النماذج المحلية بنسبة 10–20% في مهام الاستدلال.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'كم عدد أمثلة few-shot التي يجب تضمينها في أوامر نماذج LLM المحلية؟',
-            acceptedAnswer: { '@type': 'Answer', text: '3–5 أمثلة هي الأمثل للنماذج المحلية بحجم 7B. عادةً ما يكتفي GPT-5.6 بمثال أو مثالين. مزيد من الأمثلة يحسّن الاتساق لكنه يستهلك tokens من نافذة السياق (4K–128K token حسب النموذج). بالنسبة إلى Llama 3.1 8B بنافذة سياق 4K، اقتصر على 3 أمثلة بالإضافة إلى مهمتك. للنماذج بسياق 32K+، 5 أمثلة آمنة.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل يعمل أمر سلسلة التفكير مع جميع النماذج المحلية؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'تعمل سلسلة التفكير مع أي نموذج مضبوط بالتعليمات (Llama 3.x وQwen 3 وMistral Small). النماذج الأساسية (بدون ضبط بالتعليمات) لا تتبع تعليمات "فكّر خطوة بخطوة" بشكل موثوق. للنماذج المحلية، تعمل عبارات CoT مثل "حلّ هذا خطوة بخطوة:" أو "الاستدلال:" في بداية المخرجات المتوقعة بشكل أفضل.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ما تنسيق المخرجات الأكثر موثوقية لنماذج LLM المحلية؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'JSON هو تنسيق المخرجات المنظم الأكثر موثوقية لنماذج LLM المحلية. حدّد مخطط JSON الدقيق في الأمر. عناوين Markdown (##) موثوقة للأقسام. تجنّب طلب XML أو تنسيقات مخصصة: تتعامل معها النماذج المحلية بشكل غير متسق.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'كيف أمنع نموذج LLM محليًا من الخروج عن الموضوع؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'أضف قيدًا صريحًا إلى أمر النظام أو أمر التعليمات: "أجب فقط حول [الموضوع]. إذا سُئلت عن شيء آخر، قل: لا أستطيع المساعدة إلا في [الموضوع]." بالنسبة إلى Ollama، استخدم حقل أمر النظام. بالنسبة إلى llama.cpp، ضعه كرسالة نظام في البداية. هذا التحديد يعمل بشكل أفضل بكثير في النماذج المحلية بحجم 7B منه في النماذج السحابية ذات محاذاة RLHF الأقوى.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ما الفرق بين أمر zero-shot وfew-shot للنماذج المحلية؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'zero-shot لا يقدّم أي مثال؛ few-shot يقدّم 2–5 أمثلة موسومة قبل المهمة. بالنسبة إلى النماذج المحلية بحجم 7B، يتفوق few-shot باستمرار على zero-shot في مهام التصنيف والاستخراج بدقة أعلى 15–25%. يعمل zero-shot جيدًا في مهام التوليد مثل التلخيص.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'كيف أختبر الأوامر وأكرّرها للنماذج المحلية؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'اختبر بـ 5–10 أمثلة متنوعة. غيّر متغيرًا واحدًا في كل مرة (الدور أو التنسيق أو تعليمة CoT). قِس الدقة أو الاتساق قبل/بعد. استخدم 2–3 أمثلة سهلة و2–3 صعبة. سجّل أي إصدارات الأوامر تعمل بشكل أفضل. كرّر في دورات من 3–5 تنويعات للأمر ووثّق الأوامر الناجحة.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل ينبغي اللجوء إلى هندسة الأوامر أم fine-tuning لمهمة محددة؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'ابدأ بهندسة الأوامر أولًا (سريعة ومجانية وتكرارية). إذا توقفت الدقة عن التحسّن بعد 20+ تنويعًا للأمر، فعندئذٍ استخدم fine-tuning. يتطلب fine-tuning 500+ مثالًا خاصًا بالمهمة و1–4 ساعات من التدريب. للمهام العامة، تكفي هندسة الأوامر غالبًا. للمهام الخاصة بالمجال (الطبي والقانوني والبرمجة)، يقدّم fine-tuning مكاسب دائمة بنسبة 10–20%.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'بماذا تختلف أوامر النظام عن تعليمات المستخدم في نماذج LLM المحلية؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'تحدد أوامر النظام دور النموذج وقيوده قبل رسالة المستخدم وتشكّل جزءًا من بنية الطلب (في Ollama أو LM Studio أو عبر API). تعليمات المستخدم جزء من المحادثة. تُرسي أوامر النظام السلوك الأساسي وهي أكثر موثوقية من تضمين التعليمات في رسائل المستخدم. للنماذج المحلية، أمر نظام جيد الصياغة يحسّن الاتساق بنسبة 15–25% لأن النموذج يُعطي الأولوية للقيود على مستوى النظام على النص على مستوى المستخدم.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل يمكنني استخدام الأمر نفسه عبر نماذج محلية مختلفة؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'جزئيًا. تنتقل بنية CoT الأساسية وتعريفات الأدوار بين النماذج (Llama وQwen وMistral). ومع ذلك، يتطلب كل نموذج ضبط الأمر لنتائج مثلى. تستجيب نماذج Llama لـ "دعني أفكر خطوة بخطوة"، بينما تفضّل نماذج Qwen "أولًا، أحتاج إلى...". اختبر أمرك على النموذج الدقيق الذي ستنشره. النماذج الأكبر (70B) أكثر تسامحًا مع تنويعات الأمر من النماذج الأصغر (7B).' },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'تقنيات هندسة الأوامر لنماذج LLM المحلية',
-        inLanguage: 'ar',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'أمر سلسلة التفكير',
-            description: 'يطلب من النموذج الاستدلال خطوة بخطوة قبل الإجابة. يحسّن الدقة بنسبة 10–20% في مهام الاستدلال للنماذج المحلية بحجم 7B–13B.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'تنسيق المخرجات المنظم',
-            description: 'حدّد تنسيق المخرجات الدقيق (مخطط JSON، بنية Markdown). ضروري للإجابات المنظمة الموثوقة من النماذج المحلية.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'أمثلة few-shot',
-            description: 'قدّم 3–5 أمثلة موسومة قبل المهمة. يحسّن دقة التصنيف والاستخراج بنسبة 15–25% مقابل zero-shot في النماذج المحلية.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: 'تعريف الأدوار',
-            description: 'عيّن دورًا محددًا ("أنت خبير في Python بخبرة 10 سنوات"). يحسّن جودة الإجابات الخاصة بالمجال.',
-          },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    pt: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-pt.webp',
-      title: 'Prompt Engineering para LLMs locais 2026: CoT e Few-Shot',
-      seoTitle: 'Prompt Engineering para LLMs locais 2026: CoT e Few-Shot',
-      intro: 'Modelos locais de 7B–13B respondem de forma diferente a prompts do que o GPT-5.6 ou Claude. Eles precisam de estrutura explícita, instruções mais claras e 3–5 exemplos few-shot onde modelos na nuvem precisam de apenas 1–2. Em abril de 2026, técnicas comprovadas incluem prompting por cadeia de pensamento (+10–20% de precisão), definição de papéis, formatação de saída estruturada (JSON) e configuração de system prompt no Ollama e LM Studio.',
-      metaDescription: 'Cadeia de pensamento aumenta a precisão de modelos 7B em 10–20%. Few-shot (3–5 exemplos) supera zero-shot em 15–25%. Guia de system prompt para Ollama e LM Studio.',
-      publishDate: '2026-04-04',
-      leadAnswerBlock: '**LLMs locais (modelos 7B-13B) respondem de forma diferente a prompts do que APIs na nuvem. Eles precisam de estrutura explícita, instruções mais claras e menos dependência de aprendizado em contexto.**',
-      audience: 'Iniciantes executando seu primeiro LLM local em hardware de consumo',
-      readTime: '11 min de leitura',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: 'Principais conclusões', anchor: '#key-takeaways' },
-        { label: 'Fatos rápidos', anchor: '#quick-facts' },
-        { label: 'Diferenças em relação a LLMs na nuvem', anchor: '#differences' },
-        { label: 'Prompting por cadeia de pensamento', anchor: '#chain-of-thought' },
-        { label: 'Formatação de saída estruturada', anchor: '#structured-output' },
-        { label: 'Definição de papéis', anchor: '#roles' },
-        { label: 'Formatos de system prompt por ferramenta', anchor: '#system-prompt-formats' },
-        { label: 'Temperatura, Top-P e Repeat Penalty', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot vs Zero-Shot', anchor: '#few-shot' },
-        { label: 'Erros comuns', anchor: '#common-mistakes' },
-        { label: 'Considerações regionais', anchor: '#regional-context' },
-        { label: 'Perguntas frequentes', anchor: '#faq' },
-        { label: 'Leitura relacionada', anchor: '#related-reading' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Set a System Prompt in Ollama",
+      "inLanguage": "en",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Write a Modelfile with a SYSTEM instruction and sampling values",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Create the custom model",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Run the custom model",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Check the allocated context and processor",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does a local model ignore my system prompt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The system message only works if the chat template has a slot for it, and Ollama’s documentation says the `SYSTEM` instruction is used in the template “if applicable”. Check that the model is an instruction-tuned chat model, that the runtime applies its template, and that the whole prompt fits the context. Base models may not follow chat-style instructions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What context size does Ollama use by default?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on VRAM: 4k tokens under 24 GiB, 32k from 24 to 48 GiB and 256k from 48 GiB (docs.ollama.com/context-length). The Modelfile reference lists num_ctx 2048 and Aider’s documentation also describes a 2k default, so the sources conflict. Run `ollama ps` to see the allocated context and set `OLLAMA_CONTEXT_LENGTH` to change it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use “think step by step” with local models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the model has no thinking mode of its own, and only if a test on your inputs shows it helps. Thinking models such as Qwen3 reason before answering, and Ollama exposes this with the `think` option. The original chain-of-thought paper reported its main result on a 540B-parameter model, so do not assume the same effect on small models."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What sampling settings should I use for Qwen3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Per the Qwen3 model card: thinking mode temperature 0.6, top_p 0.95, top_k 20, min_p 0; non-thinking mode temperature 0.7, top_p 0.8, top_k 20, min_p 0. The card advises against greedy decoding. Check the card of your exact model, because other families publish different values."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get valid JSON from Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pass a JSON schema in the `format` field of `/api/chat` and describe the schema in the prompt as well. Ollama’s documentation recommends both, plus a low temperature such as 0 for deterministic output. The schema fixes the shape only, so validate the values in your code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many few-shot examples should I use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no fixed number. Start with two or three short, varied examples, compare with zero-shot on five to ten of your own inputs, and add more only if results improve. Each example uses context, so check that the whole prompt fits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the same prompt on different local models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, but not always. Chat template, thinking behaviour and recommended sampling values differ by model family, so re-test on the exact model and quantization you run, and again after a model update."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to expose my local model server to the network?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not without protection. Ollama’s local API does not require authentication ([Ollama docs](https://docs.ollama.com/api/authentication)), and binding it to 0.0.0.0 lets anyone who can reach the port use it. Keep it on localhost, or put a firewall or an authenticating reverse proxy in front."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "en",
+      "name": "Prompt Engineering Checklist for Local LLMs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Check the model card",
+          "description": "Read the chat template, thinking mode and recommended sampling values of your exact model."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Set the context size",
+          "description": "Confirm the allocated context with `ollama ps` and raise it for long prompts."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Constrain the output format",
+          "description": "Pass a JSON schema (Ollama `format`, llama.cpp `--json-schema`) and validate the result."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Test on your own inputs",
+          "description": "Change one variable at a time and compare versions on five to ten real inputs."
+        }
+      ]
+    }
+  },
+  de: {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-de.webp",
+    "title": "Prompt Engineering lokale LLMs 2026: Templates & Sampling",
+    "seoTitle": "Prompt Engineering lokale LLMs 2026: Templates & Sampling",
+    "intro": "Lokale Modelle unterscheiden sich von Cloud-APIs auf eine Weise, die ein Prompt nicht verdecken kann: Sie steuern Chat-Template, Kontextgröße und Sampling-Einstellungen selbst, und jede Modellfamilie dokumentiert eigene empfohlene Werte. Dieser Leitfaden zeigt, was Sie in Ollama, llama.cpp und LM Studio einstellen, wie Sie mit Thinking-Modellen umgehen, wie Sie strukturierte Ausgaben erhalten und wie Sie einen Prompt an eigenen Beispielen testen.",
+    "metaDescription": "Prompt Engineering für lokale LLMs: Chat-Templates, System-Prompts, Thinking-Modus, JSON-Ausgabe und Sampling-Werte laut Ollama- und Modellkarten-Doku.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Ein lokales Modell antwortet gut, wenn die Laufzeitumgebung das richtige Chat-Template anwendet, das Kontextfenster den gesamten Prompt aufnimmt und die Sampling-Werte zur Modellkarte passen. Die Formulierung des Prompts kommt erst nach diesen drei Einstellungen.**",
+    "audience": "Personen, die lokale LLMs mit Ollama, llama.cpp oder LM Studio betreiben",
+    "readTime": "9 Min. Lesezeit",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "Zusammenfassung",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Schnellfakten",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "Cloud-API vs. lokale Laufzeit",
+        "anchor": "#differences"
+      },
+      {
+        "label": "Hilft Chain-of-Thought noch?",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "Strukturierte Ausgabe (JSON)",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "System-Prompts und Chat-Templates",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "Sampling-Werte",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "Few-Shot-Beispiele",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "Häufige Fehler",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Weiterführende Artikel",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "Lesen Sie zuerst die Modellkarte: Sie nennt das Chat-Template, ob das Modell einen Thinking-Modus hat und welche Sampling-Werte die Autoren empfehlen (Qwen3 nennt z. B. temperature 0,6, top_p 0,95, top_k 20 für den Thinking-Modus).",
+          "Lassen Sie die Laufzeitumgebung das Chat-Template anwenden. Ollama, LM Studio und llama.cpp lesen es aus dem Modell; fügen Sie keine Spezial-Tokens von Hand in Prompts ein.",
+          "Legen Sie die Kontextgröße bewusst fest. Ollama wählt einen Standard abhängig vom VRAM, und ein langer Prompt mit Beispielen kann ihn überschreiten; prüfen Sie die zugewiesene Größe mit `ollama ps`.",
+          "Für JSON übergeben Sie ein Schema im `format`-Feld von Ollama, beschreiben das Schema zusätzlich im Prompt und nutzen eine niedrige Temperatur.",
+          "Setzen Sie Beispiele und Chain-of-Thought nur ein, wenn ein Test mit Ihren eigenen Eingaben einen Nutzen zeigt. Thinking-Modelle denken bereits vor der Antwort."
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Prompt Engineering für lokale Modelle beginnt mit den Laufzeit-Einstellungen (Chat-Template, Kontextgröße, Sampling-Werte der Modellkarte) und erst danach mit Formulierung, Beispielen und Denkanweisungen."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Einfach gesagt: Ein lokales Modell ist nur so gut wie seine Einstellungen. Stellen Sie zuerst Template, Speichergröße und Reglerwerte richtig ein, verfeinern Sie dann den Prompt-Text und testen Sie ihn an eigenen Beispielen."
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Schnellfakten",
+        "items": [
+          "**Ollama-Sampling-Standardwerte (Modelfile-Referenz):** temperature 0,8, top_k 40, top_p 0,9, min_p 0,0, repeat_penalty 1,0 (deaktiviert), num_predict -1.",
+          "**Ollama-Standardkontext (Doku zur Kontextlänge):** 4k Tokens unter 24 GiB VRAM, 32k ab 24 bis 48 GiB, 256k ab 48 GiB. Die Modelfile-Referenz nennt weiterhin num_ctx 2048; bestätigen Sie den tatsächlichen Wert mit `ollama ps`.",
+          "**Qwen3-Modellkarte:** Thinking-Modus temperature 0,6, top_p 0,95, top_k 20, min_p 0; Nicht-Thinking-Modus 0,7, 0,8, 20, 0. Die Karte rät von Greedy Decoding ab.",
+          "**Modellkarte Qwen3-Coder-30B-A3B-Instruct:** temperature 0,7, top_p 0,8, top_k 20, repetition_penalty 1,05.",
+          "**llama.cpp-llama-cli-Standardwerte:** temperature 0,80, top_k 40, top_p 0,95, repeat penalty 1,00; das Chat-Template wird aus den Modell-Metadaten gelesen, und `--json-schema` beschränkt die Ausgabe.",
+          "**Quelle zu Chain-of-Thought:** Wei et al. (2022) berichten ihr Hauptergebnis an einem Modell mit 540 Mrd. Parametern; die Wirkung bei einem kleinen lokalen Modell sollten Sie testen, nicht annehmen."
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "Wie unterscheidet sich eine lokale Laufzeit von einer Cloud-API?",
+        "rows": [
+          {
+            "Aspekt": "Kontextfenster",
+            "Cloud-API": "Vom Anbieter festgelegt",
+            "Lokale Laufzeit": "Sie legen es fest; kostet Speicher",
+            "Empfehlung": "Festlegen, mit `ollama ps` prüfen"
+          },
+          {
+            "Aspekt": "Chat-Template",
+            "Cloud-API": "Von der API angewendet",
+            "Lokale Laufzeit": "Aus den Modell-Metadaten gelesen",
+            "Empfehlung": "Keine Spezial-Tokens von Hand"
+          },
+          {
+            "Aspekt": "Sampling",
+            "Cloud-API": "Anbieter-Standardwerte",
+            "Lokale Laufzeit": "Je nach Tool verschieden",
+            "Empfehlung": "Von der Modellkarte ausgehen"
+          },
+          {
+            "Aspekt": "Thinking-Modus",
+            "Cloud-API": "Vom Anbieter festgelegt",
+            "Lokale Laufzeit": "Hängt vom Modell ab",
+            "Empfehlung": "`think` nutzen, wo unterstützt"
+          },
+          {
+            "Aspekt": "Strukturierte Ausgabe",
+            "Cloud-API": "Anbieter-Funktion",
+            "Lokale Laufzeit": "`format` (Ollama), `--json-schema`",
+            "Empfehlung": "Schema übergeben, dann validieren"
+          },
+          {
+            "Aspekt": "System-Prompt",
+            "Cloud-API": "Request-Feld",
+            "Lokale Laufzeit": "Modelfile oder `system`-Nachricht",
+            "Empfehlung": "Kurz und konkret halten"
+          }
+        ],
+        "columns": [
+          "Aspekt",
+          "Cloud-API",
+          "Lokale Laufzeit",
+          "Empfehlung"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "Hilft Chain-of-Thought bei lokalen Modellen noch?",
+        "content": [
+          "**Das hängt davon ab, ob das Modell bereits selbst Schlussfolgerungen zieht.** Modelle mit Thinking-Modus wie Qwen3 erzeugen vor der Antwort eine Begründung; Ollama stellt sie über die Option `think` bereit und liefert sie in `message.thinking`. Bei ihnen wiederholt „Denke Schritt für Schritt“ meist nur, was das Modell ohnehin tut.",
+          "Bei Modellen ohne Thinking-Modus kann die Bitte um Zwischenschritte vor der Endantwort bei Rechenaufgaben und mehrstufigen Fragen helfen. Die ursprüngliche Chain-of-Thought-Studie (Wei et al., 2022) berichtet ihr Hauptergebnis an einem Modell mit 540 Mrd. Parametern; testen Sie die Wirkung daher an Ihrem Modell und Ihren Eingaben, bevor Sie sich darauf verlassen.",
+          "Lassen Sie die Endantwort in einer eigenen Zeile ausgeben (z. B. „Final answer:“), damit ein Skript sie auslesen kann, und führen Sie dieselben fünf bis zehn Fragen mit und ohne die Anweisung aus. Wie Agenten mit Schlussfolgerungen Werkzeuge wählen, zeigt [Lokale KI-Agenten mit LangGraph und Ollama](/de/local-llms/local-ai-agents-langgraph-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "Empfehlung: Lassen Sie Thinking für mehrstufiges Schlussfolgern und Planen an und schalten Sie es (`\"think\": false`) für reine Extraktion oder Formatierung aus, wo der Begründungstext nur Länge hinzufügt."
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "Wie erhalten Sie zuverlässiges JSON von einem lokalen Modell?",
+        "content": [
+          "**Übergeben Sie ein JSON-Schema im `format`-Feld von Ollama, statt nur im Prompt um JSON zu bitten.** Laut Ollama-Dokumentation beschränkt ein Schema in `format` die Antwort auf diese Struktur; empfohlen wird außerdem, das Schema als String im Prompt mitzugeben, damit das Modell sich daran orientiert, sowie eine niedrige Temperatur wie 0 für deterministischere Ausgaben.",
+          "llama.cpp bietet dieselbe Idee über `--json-schema` in llama-cli, und LM Studio führt strukturierte Ausgabe in seiner Entwickler-Doku auf. Prüfen Sie, ob Ihr Modell, Ihre Version und Ihr Endpunkt dies unterstützen. Für Retrieval-Pipelines mit strukturierter Extraktion siehe [lokales RAG](/de/local-llms/local-rag-2026).",
+          "Ein Schema legt die Form der Antwort fest, nicht die Richtigkeit der Werte. Validieren Sie den Inhalt in Ihrem eigenen Code."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Ohne Schema kann ein Modell JSON in Fließtext oder einen Markdown-Block einpacken. Formulierungen wie „Antworte nur mit JSON“ verringern das, erzwingen es aber nicht."
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "Wie legen Sie System-Prompts und Templates in Ollama, LM Studio und llama.cpp fest?",
+        "content": [
+          "**Der System-Prompt wird in das Chat-Template des Modells eingesetzt, und die Laufzeitumgebung wendet dieses Template für Sie an.** Die Ollama-Dokumentation sagt, die `SYSTEM`-Anweisung „specifies the system message to be used in the template, if applicable“; ein Template ohne System-Platz kann sie also ignorieren.",
+          "Ollama: Speichern Sie das Modelfile unten, führen Sie `ollama create py-helper -f Modelfile` aus, danach `ollama run py-helper`. In API-Aufrufen senden Sie den System-Prompt als Nachricht mit der Rolle `system`.",
+          "llama.cpp: `llama-cli -m model.gguf -sys \"You are a Python reviewer.\"` setzt den System-Prompt „if applicable, depending on chat template“. Das Template wird aus den Modell-Metadaten gelesen, und `--chat-template` überschreibt es.",
+          "LM Studio: Nutzen Sie das System-Prompt-Feld in den Chat-Einstellungen oder senden Sie eine `system`-Nachricht an den OpenAI-kompatiblen Server (in der Doku steht in Beispielen `http://localhost:1234/v1`). Die Kompatibilität gilt für die unterstützten Endpunkte; testen Sie daher die Aufrufe, auf die Sie sich verlassen."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Warnung: Wenn Sie `OLLAMA_HOST=0.0.0.0` setzen oder den Port anderweitig freigeben, kann jeder, der ihn erreicht, Ihr Modell nutzen. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)); nutzen Sie eine Firewall oder einen authentifizierenden Reverse-Proxy und behandeln Sie andere lokale Server genauso, sofern deren Doku nichts anderes sagt."
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "Welche Sampling-Werte sollten Sie für lokale Modelle verwenden?",
+        "content": [
+          "**Beginnen Sie mit den Werten der Modellkarte und ändern Sie jeweils nur eine Einstellung.** Ollama und llama.cpp liefern unterschiedliche Standardwerte (Tabelle unten), daher kann dasselbe Modell in beiden Tools unterschiedlich reagieren.",
+          "Qwen3 dokumentiert getrennte Werte für Thinking- und Nicht-Thinking-Modus und rät von Greedy Decoding ab, das laut Karte „can lead to performance degradation and endless repetitions“. Die Karte von Qwen3-Coder-30B-A3B-Instruct nennt temperature 0,7, top_p 0,8, top_k 20 und repetition_penalty 1,05.",
+          "Eine niedrigere Temperatur macht die Ausgabe reproduzierbarer, doch eine Modellkarte, die vor Greedy Decoding warnt, geht einer pauschalen Regel wie „0 für Fakten“ vor. Die Ollama-Doku zu strukturierten Ausgaben empfiehlt 0 nur für deterministisches JSON."
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "Hinweis: repeat_penalty ist in Ollamas Modelfile-Referenz 1,0 (deaktiviert). Ältere Empfehlungen für 1,1 müssen Sie selbst einstellen, und nur, wenn Modellkarte oder eigene Tests dafür sprechen."
+          }
+        ],
+        "rows": [
+          {
+            "Einstellung": "temperature",
+            "Ollama-Standard": "0,8",
+            "llama.cpp-Standard": "0,80",
+            "Qwen3-Karte (Think / ohne)": "0,6 / 0,7"
+          },
+          {
+            "Einstellung": "top_p",
+            "Ollama-Standard": "0,9",
+            "llama.cpp-Standard": "0,95",
+            "Qwen3-Karte (Think / ohne)": "0,95 / 0,8"
+          },
+          {
+            "Einstellung": "top_k",
+            "Ollama-Standard": "40",
+            "llama.cpp-Standard": "40",
+            "Qwen3-Karte (Think / ohne)": "20 / 20"
+          },
+          {
+            "Einstellung": "repeat penalty",
+            "Ollama-Standard": "1,0 (aus)",
+            "llama.cpp-Standard": "1,00 (aus)",
+            "Qwen3-Karte (Think / ohne)": "nicht angegeben"
+          }
+        ],
+        "columns": [
+          "Einstellung",
+          "Ollama-Standard",
+          "llama.cpp-Standard",
+          "Qwen3-Karte (Think / ohne)"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "Wann helfen Few-Shot-Beispiele?",
+        "content": [
+          "**Beispiele helfen am meisten, wenn das Ausgabeformat oder die Label-Menge ungewöhnlich ist, und sie kosten Kontext.** Wenige kurze, abwechslungsreiche Beispiele (ein leichter, ein schwerer, ein Grenzfall) zeigen ein Format besser als eine lange Beschreibung. Es gibt keine feste Anzahl für alle Modelle: Beginnen Sie mit zwei oder drei und vergleichen Sie mit Zero-Shot an eigenen Testeingaben.",
+          "Jedes Beispiel verbraucht Kontext. Die Ollama-Doku von Aider warnt, dass Ollama Inhalte über dem Kontextlimit ohne Hinweis verwirft; prüfen Sie daher die zugewiesene Größe mit `ollama ps` und erhöhen Sie sie bei langen Prompts mit `OLLAMA_CONTEXT_LENGTH`."
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "Tipp: Variieren Sie die Beispiele (ein leichtes, ein schweres, ein Grenzfall) statt drei ähnlicher zu verwenden, und halten Sie die Label-Wörter in allen Beispielen identisch."
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Welche Fehler passieren beim Prompt Engineering mit lokalen Modellen häufig?",
+        "items": [
+          "**Einen Satz Sampling-Werte für alle Modelle verwenden.** Ollama, llama.cpp und jede Modellkarte weichen ab; lesen Sie die Karte.",
+          "**Den Kontext bei langen Prompts auf dem Standard belassen.** Ollamas Standard hängt vom VRAM ab; prüfen Sie ihn mit `ollama ps` und setzen Sie bei Bedarf `OLLAMA_CONTEXT_LENGTH`.",
+          "**Tokens des Chat-Templates von Hand schreiben.** Lassen Sie die Laufzeitumgebung das Template anwenden; überschreiben Sie es nur mit `--chat-template` oder einem Modelfile-`TEMPLATE`, wenn Sie das Format des Modells kennen.",
+          "**JSON nur im Fließtext verlangen.** Nutzen Sie das `format`-Schema (Ollama) oder `--json-schema` (llama.cpp) und validieren Sie das Ergebnis.",
+          "**Mehrere Dinge gleichzeitig ändern.** Ändern Sie eine Variable (Formulierung, Beispiele, Temperatur, Thinking) und führen Sie dieselben Testeingaben erneut aus."
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "Testaufbau: Halten Sie fünf bis zehn eigene reale Eingaben bereit, speichern Sie jede Prompt-Version neben ihren Ausgaben und vergleichen Sie die Versionen an diesen Eingaben. Diese Seite hat keinen eigenen Benchmark durchgeführt und behauptet daher keine Genauigkeitsgewinne."
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Häufige Fragen zum Prompting lokaler LLMs",
+        "faqs": [
+          {
+            "q": "Warum ignoriert ein lokales Modell meinen System-Prompt?",
+            "a": "Die System-Nachricht wirkt nur, wenn das Chat-Template dafür einen Platz hat; laut Ollama-Dokumentation wird die `SYSTEM`-Anweisung im Template verwendet, „if applicable“. Prüfen Sie, ob das Modell ein instruktionsangepasstes Chat-Modell ist, ob die Laufzeitumgebung sein Template anwendet und ob der gesamte Prompt in den Kontext passt. Basismodelle folgen Chat-Anweisungen womöglich nicht."
+          },
+          {
+            "q": "Welche Kontextgröße nutzt Ollama standardmäßig?",
+            "a": "Sie hängt vom VRAM ab: 4k Tokens unter 24 GiB, 32k ab 24 bis 48 GiB und 256k ab 48 GiB (docs.ollama.com/context-length). Die Modelfile-Referenz nennt num_ctx 2048, und auch Aiders Dokumentation beschreibt einen 2k-Standard; die Quellen widersprechen sich also. Mit `ollama ps` sehen Sie den zugewiesenen Kontext, mit `OLLAMA_CONTEXT_LENGTH` ändern Sie ihn."
+          },
+          {
+            "q": "Sollte ich bei lokalen Modellen „Denke Schritt für Schritt“ verwenden?",
+            "a": "Nur wenn das Modell keinen eigenen Thinking-Modus hat und ein Test mit Ihren Eingaben einen Nutzen zeigt. Thinking-Modelle wie Qwen3 denken vor der Antwort, und Ollama stellt das über die Option `think` bereit. Die ursprüngliche Chain-of-Thought-Studie berichtet ihr Hauptergebnis an einem Modell mit 540 Mrd. Parametern; nehmen Sie den gleichen Effekt bei kleinen Modellen nicht an."
+          },
+          {
+            "q": "Welche Sampling-Einstellungen sollte ich für Qwen3 nutzen?",
+            "a": "Laut Qwen3-Modellkarte: Thinking-Modus temperature 0,6, top_p 0,95, top_k 20, min_p 0; Nicht-Thinking-Modus temperature 0,7, top_p 0,8, top_k 20, min_p 0. Die Karte rät von Greedy Decoding ab. Prüfen Sie die Karte Ihres genauen Modells, denn andere Familien veröffentlichen andere Werte."
+          },
+          {
+            "q": "Wie erhalte ich gültiges JSON von Ollama?",
+            "a": "Übergeben Sie ein JSON-Schema im `format`-Feld von `/api/chat` und beschreiben Sie das Schema zusätzlich im Prompt. Die Ollama-Dokumentation empfiehlt beides, dazu eine niedrige Temperatur wie 0 für deterministische Ausgaben. Das Schema legt nur die Form fest; validieren Sie die Werte in Ihrem Code."
+          },
+          {
+            "q": "Wie viele Few-Shot-Beispiele sollte ich verwenden?",
+            "a": "Es gibt keine feste Zahl. Beginnen Sie mit zwei oder drei kurzen, abwechslungsreichen Beispielen, vergleichen Sie mit Zero-Shot an fünf bis zehn eigenen Eingaben und ergänzen Sie nur, wenn sich die Ergebnisse verbessern. Jedes Beispiel verbraucht Kontext; prüfen Sie, ob der gesamte Prompt passt."
+          },
+          {
+            "q": "Kann ich denselben Prompt für verschiedene lokale Modelle nutzen?",
+            "a": "Oft, aber nicht immer. Chat-Template, Thinking-Verhalten und empfohlene Sampling-Werte unterscheiden sich je nach Modellfamilie; testen Sie daher erneut mit genau dem Modell und der Quantisierung, die Sie betreiben, und nach jedem Modell-Update noch einmal."
+          },
+          {
+            "q": "Ist es sicher, meinen lokalen Modellserver im Netzwerk freizugeben?",
+            "a": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterführende Artikel",
+        "items": [
+          "[Chain-of-Thought-Prompting erklärt](/de/prompt-engineering/chain-of-thought-prompting) -- Strukturiertes Schlussfolgern für bessere Ausgaben.",
+          "[Lokale LLMs mit LoRA feintunen](/de/local-llms/fine-tuning-local-llms-lora) -- Wann Anpassung über Prompt Engineering hinausgeht.",
+          "[Lokales RAG 2026: Retrieval-Augmented Generation](/de/local-llms/local-rag-2026) -- Dokumentenabruf zu Ihren Prompts hinzufügen.",
+          "[Lokale KI-Agenten mit LangGraph & Ollama](/de/local-llms/local-ai-agents-langgraph-ollama) -- Agenten nutzen Prompting intern zur Werkzeugwahl.",
+          "[Ollama installieren](/de/local-llms/how-to-install-ollama) -- Ihre lokale LLM-Umgebung einrichten.",
+          "[Beste Open-Source-LLMs für lokalen Einsatz 2026](/de/local-llms/top-open-source-models-ollama) -- Ein Modell für Ihre Prompting-Aufgaben wählen."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[Ollama: API-Authentifizierung](https://docs.ollama.com/api/authentication) — API-Authentifizierung — die lokale API braucht keine Authentifizierung.",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE und Parameter-Standardwerte (geprüft gegen Ollama v0.40.22, veröffentlicht am 2026-12-05).",
+          "[Ollama context length](https://docs.ollama.com/context-length) — Standardkontext nach VRAM und wie man ihn ändert.",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — das `format`-Feld und die Schema-Hinweise.",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — die Option `think` und `message.thinking`.",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — Sampling-Werte für Thinking- und Nicht-Thinking-Modus, Warnung vor Greedy Decoding.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — empfohlene Sampling-Werte.",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — Flags und Standardwerte (llama.cpp-Build b13171 war am 2026-12-11 das neueste Release).",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — Endpunkte des lokalen Servers.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Warnung zum Kontextlimit von Ollama.",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — die ursprüngliche Chain-of-Thought-Studie."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Prompt Engineering lokale LLMs 2026: Templates & Sampling",
+      "description": "Prompt Engineering für lokale LLMs: Chat-Templates, System-Prompts, Thinking-Modus, JSON-Ausgabe und Sampling-Werte laut Ollama- und Modellkarten-Doku.",
+      "url": "https://www.promptquorum.com/de/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "de",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Prompt Engineering lokale LLMs"
+        },
+        {
+          "@type": "Thing",
+          "name": "Chat-Templates"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama System-Prompt"
+        },
+        {
+          "@type": "Thing",
+          "name": "Strukturierte Ausgabe JSON-Schema"
+        },
+        {
+          "@type": "Thing",
+          "name": "LLM-Sampling-Parameter"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            'Modelos locais de 7B precisam de orientação mais explícita do que o GPT-5.6. Prompts mais longos, instruções mais claras.',
-            'Prompting por cadeia de pensamento ("Deixe-me pensar passo a passo") melhora a precisão de raciocínio em 10–20%.',
-            'Sempre especifique o formato de saída (JSON, Markdown, texto simples). Saídas não estruturadas são imprevisíveis.',
-            'Exemplos few-shot (1–3) funcionam melhor que zero-shot em modelos locais. Mais exemplos = maior consistência.',
-            'Definição de papéis ("Você é um especialista em Python") melhora respostas específicas de domínio.',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Fatos rápidos',
-          items: [
-            '**Melhoria de precisão com CoT:** 10–20% de melhoria em tarefas de raciocínio',
-            '**Requisito few-shot:** Modelos locais 7B precisam de 3–5 exemplos vs. 1–2 de APIs na nuvem',
-            '**Consumo de contexto:** Cada exemplo usa 50–200 tokens',
-            '**Impacto da temperatura:** Reduzir de 0,8 para 0,3 melhora a precisão factual em 15–25%',
-            '**Diferença de tamanho do modelo:** Modelos 7B precisam de mais orientação explícita do que modelos 70B',
-            '**Consistência do formato de saída:** Especificações JSON melhoram a confiabilidade em 30–40%',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
         },
-        differences: {
-          id: 'differences',
-          title: 'Como os modelos locais são diferentes?',
-          rows: [
-            { 'Aspecto': 'Janela de contexto', 'GPT-5.6 (ChatGPT Plus)': '128K tokens', 'Local 7B (Llama 3.1 8B)': '4K–128K tokens', 'Local 70B (Llama 3.3)': '128K tokens' },
-            { 'Aspecto': 'Seguimento de instruções', 'GPT-5.6 (ChatGPT Plus)': 'Excelente', 'Local 7B (Llama 3.1 8B)': 'Bom com prompts explícitos', 'Local 70B (Llama 3.3)': 'Muito bom' },
-            { 'Aspecto': 'Aprendizado few-shot', 'GPT-5.6 (ChatGPT Plus)': '1–2 exemplos', 'Local 7B (Llama 3.1 8B)': '3–5 exemplos necessários', 'Local 70B (Llama 3.3)': '2–3 exemplos' },
-            { 'Aspecto': 'Raciocínio', 'GPT-5.6 (ChatGPT Plus)': 'Implícito em múltiplas etapas', 'Local 7B (Llama 3.1 8B)': 'Passo a passo explícito necessário', 'Local 70B (Llama 3.3)': 'Implícito moderado' },
-            { 'Aspecto': 'System prompt', 'GPT-5.6 (ChatGPT Plus)': 'Gerenciado pela API', 'Local 7B (Llama 3.1 8B)': 'Configurar por ferramenta', 'Local 70B (Llama 3.3)': 'Configurar por ferramenta' },
-            { 'Aspecto': 'Temperatura padrão', 'GPT-5.6 (ChatGPT Plus)': '1,0 (API)', 'Local 7B (Llama 3.1 8B)': '0,8 (padrão Ollama)', 'Local 70B (Llama 3.3)': '0,8 (padrão Ollama)' },
-          ],
-          columns: ['Aspecto', 'GPT-5.6 (ChatGPT Plus)', 'Local 7B (Llama 3.1 8B)', 'Local 70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: 'Como o prompting por cadeia de pensamento melhora a precisão?',
-          content: [
-            '**O prompting por cadeia de pensamento (CoT) pede ao LLM que mostre seu raciocínio passo a passo antes de responder.** Essa técnica é especialmente eficaz para modelos locais de 7B–13B porque eles carecem da capacidade de raciocínio implícito de modelos na nuvem maiores. Para um problema matemático como "17 × 24", modelos locais sem CoT frequentemente erram. Com raciocínio passo a passo explícito, eles decompõem o problema em partes e atingem 10–20% de precisão maior.',
-            '**Sem CoT:** "Quanto é 17 × 24?" → O modelo responde diretamente, muitas vezes errado.',
-            '**Com CoT:** "Resolva passo a passo: 17 × 24" → O modelo mostra: 17 × 20 = 340, 17 × 4 = 68, total = 408. Mais preciso.',
-            'Saiba como essa técnica se estende a [agentes de IA locais que usam raciocínio internamente](/pt/local-llms/local-ai-agents-langgraph-ollama) para selecionar ferramentas.',
-          ],
-          callouts: [
-            { type: '💡', text: 'Dica profissional: CoT funciona melhor quando você inicia a saída com raciocínio parcial. Exemplo: "Deixe-me decompor isso passo a passo: primeiro, percebo..."' },
-          ],
-          codeBlock: '# Prompt com CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'O prompting por cadeia de pensamento instrui o modelo a decompor o raciocínio em etapas explícitas antes de responder, melhorando a precisão em 10–20% em tarefas complexas.' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: 'Por que especificar o formato de saída é crítico para modelos locais?',
-          content: [
-            '**Especificar o formato de saída exato (JSON, Markdown, texto simples) é crítico para modelos locais porque eles produzem saídas imprevisíveis sem instruções explícitas.** Modelos na nuvem como o GPT-5.6 podem inferir intenção a partir de solicitações vagas; modelos locais de 7B–13B não conseguem. Para [sistemas RAG locais que precisam de extração de documentos estruturada](/pt/local-llms/local-rag-2026), especificações de formato JSON evitam erros de parsing e aumentam a precisão de extração em 30–40%.',
-            '**Exemplo:** "Extraia entidades do texto" pode retornar texto narrativo em vez de uma lista.',
-            '**Melhor:** "Extraia entidades como JSON com chaves: pessoa, local, organização".',
-          ],
-          callouts: [
-            { type: '⚠️', text: 'Problema comum: Modelos locais às vezes se recusam a gerar JSON puro. Adicione "Gere APENAS JSON, sem bloco markdown" ao prompt para contornar isso.' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: 'Como a atribuição de papéis melhora as respostas de modelos locais?',
-          content: [
-            '**Atribuir um papel específico ("Você é um especialista em Python com 10 anos de experiência") melhora dramaticamente as respostas específicas de domínio em comparação com prompts genéricos.** Essa técnica, chamada de prompting de persona, ancora a geração de respostas do modelo a um domínio de expertise específico. Modelos locais respondem 15–25% melhor à definição de papéis do que modelos na nuvem, porque carecem do alinhamento RLHF robusto que permite que prompts genéricos funcionem. Exemplos:',
-            '- "Você é um especialista em Python" → melhores explicações de código',
-            '- "Você é um pesquisador médico" → respostas biomédicas mais detalhadas',
-            '- "Você é um analista cético" → pensamento mais crítico',
-            'Combine a definição de papéis com [fine-tuning para um alinhamento de domínio ainda mais forte](/pt/local-llms/fine-tuning-local-llms-lora) se você implanta em muitos casos de uso.',
-          ],
-          callouts: [
-            { type: '🎯', text: 'Boa prática: A especificidade importa. "Você é um especialista" é fraco; "Você é um especialista em Python com 10 anos de experiência backend, focado em padrões async/await" é forte.' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: 'Em termos simples, o prompting de persona diz ao modelo qual "chapéu" usar ao responder. Um chapéu de especialista em Python produz código diferente (e melhor) do que um chapéu de assistente genérico.' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: 'Como configurar system prompts no Ollama, LM Studio e llama.cpp?',
-          content: [
-            '**O system prompt define o papel e as restrições do modelo antes da mensagem do usuário, e cada ferramenta (Ollama, LM Studio, llama.cpp) requer um formato diferente para configurá-lo.**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: 'Como temperatura e parâmetros de amostragem impactam a qualidade da saída?',
-          content: [
-            '**Ajustar temperatura, top_p e repeat_penalty tem mais impacto na qualidade da saída de modelos locais 7B do que a redação do prompt, e modelos locais requerem padrões diferentes das APIs na nuvem.**',
-            '**Insight chave para modelos locais:** A temperatura padrão do Ollama (0,8) é maior do que o padrão da API da OpenAI (1,0 com amostragem nucleus). Reduzir a temperatura para 0,3–0,5 melhora dramaticamente a precisão factual em modelos locais 7B. Para tarefas de codificação, defina a temperatura como 0,1–0,2 e repeat_penalty como 1,0 (código precisa de padrões repetitivos como imports e chamadas de função).',
-          ],
-          callouts: [
-            { type: '📌', text: 'Ponto chave: Temperatura é um multiplicador sobre logits. Em 0,0, sempre escolhe o token de maior probabilidade. Acima de 1,0, a aleatoriedade aumenta. Modelos locais saturam acima de 1,5 de temperatura.' },
-          ],
-          rows: [
-            { 'Parâmetro': 'temperature', 'O que controla': 'Aleatoriedade', 'Padrão (Ollama)': '0,8', 'Recomendado': '0,3–0,5 para factual, 0,7–0,9 para criativo' },
-            { 'Parâmetro': 'top_p', 'O que controla': 'Diversidade de vocabulário', 'Padrão (Ollama)': '0,9', 'Recomendado': '0,8 para consistente, 0,95 para variado' },
-            { 'Parâmetro': 'repeat_penalty', 'O que controla': 'Evitar repetição', 'Padrão (Ollama)': '1,1', 'Recomendado': '1,1–1,2 para chat, 1,0 para código' },
-          ],
-          columns: ['Parâmetro', 'O que controla', 'Padrão (Ollama)', 'Recomendado'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: 'Por que modelos locais precisam de mais exemplos few-shot do que APIs na nuvem?',
-          content: [
-            '**Fornecer 3–5 exemplos (aprendizado few-shot) a modelos locais melhora a consistência da saída em 15–25% a mais do que zero-shot, enquanto modelos na nuvem precisam de apenas 1–2 exemplos.**',
-            'Modelos locais se beneficiam de mais exemplos porque têm menos parâmetros e dados de treinamento menos diversos. O aprendizado few-shot é uma técnica de aprendizado em contexto que mostra ao modelo o padrão de entrada/saída esperado antes de pedir que ele resolva a tarefa real.',
-          ],
-          callouts: [
-            { type: '🛠️', text: 'Dica de implementação: Variar exemplos (1 fácil, 1 médio, 1 difícil) funciona melhor do que 3 similares. A diversidade melhora a generalização e evita o overfitting a padrões específicos.' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erros comuns em prompt engineering',
-          items: [
-            '**Prompts extensos sem estrutura.** Instruções dispersas confundem modelos locais. Seja conciso e explícito.',
-            '**Não usar cadeia de pensamento.** CoT melhora a precisão em 10–20%. Sempre use em tarefas de raciocínio.',
-            '**Assumir que um prompt serve para tudo.** Itere e teste. Pequenas mudanças de redação causam grandes variações na saída.',
-            '**Ignorar o formato de saída.** Sem especificação explícita de formato, as saídas são imprevisíveis.',
-            '**Usar definições de papéis vagas.** "Você é um especialista" é vago. "Você é um especialista em Python com 10 anos de experiência" é melhor.',
-          ],
-          callouts: [
-            { type: '📍', text: 'Você sabia? Os prompts mais eficazes iteram 3–5 versões. O prompting de modelos locais não é "configurar e esquecer" — pequenos refinamentos se acumulam em ganhos significativos de precisão.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Considerações regionais para prompt engineering',
-          content: [
-            '**UE (GDPR):** Ao implantar prompt engineering para modelos locais em infraestrutura da UE, certifique-se de que todos os dados de treinamento usados para iterar prompts estejam em conformidade com os princípios de minimização de dados do GDPR. Não exporte consultas de usuários para APIs externas para testes; itere localmente.',
-            '**Japão (APPI):** Empresas japonesas que usam LLMs locais para dados de clientes devem implementar registro de auditoria explícito de todos os prompts e respostas. A qualidade do prompt impacta diretamente a segurança dos dados — prompts mal projetados podem expor informações sensíveis nas saídas.',
-            '**Brasil (LGPD):** Implantações de LLM local para empresas brasileiras que processam dados pessoais devem estar em conformidade com a Lei Geral de Proteção de Dados (LGPD). Executar modelos localmente mantém os dados no hardware da organização, eliminando transferências internacionais que exigiriam salvaguardas adicionais sob a supervisão da ANPD.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Perguntas comuns sobre prompting de LLMs locais',
-          faqs: [
-            {
-              q: 'Por que LLMs locais precisam de prompts mais explícitos do que o GPT-5.6?',
-              a: 'Modelos locais de 7B–13B têm menos parâmetros e dados de treinamento menos diversos do que o GPT-5.6. Eles não conseguem inferir intenção ambígua tão bem. Instruções explícitas — formato, papel, raciocínio passo a passo — compensam essa lacuna. O prompting por cadeia de pensamento melhora a precisão de modelos locais em 10–20% em tarefas de raciocínio.',
-            },
-            {
-              q: 'Quantos exemplos few-shot devo incluir em prompts para LLMs locais?',
-              a: '3–5 exemplos são ótimos para modelos locais 7B. O GPT-5.6 normalmente precisa de apenas 1–2 exemplos. Mais exemplos melhoram a consistência, mas consomem tokens da janela de contexto. Para Llama 3.1 8B com janela de contexto de 4K, limite a 3 exemplos mais sua tarefa. Para modelos com contexto de 32K+, 5 exemplos são seguros.',
-            },
-            {
-              q: 'O prompting por cadeia de pensamento funciona com todos os modelos locais?',
-              a: 'A cadeia de pensamento funciona com qualquer modelo ajustado por instrução (Llama 3.x, Qwen 3, Mistral Small). Modelos base não seguem instruções de "pense passo a passo" de forma confiável. Para modelos locais, frases CoT como "Resolva passo a passo:" no início da saída esperada funcionam melhor.',
-            },
-            {
-              q: 'Qual formato de saída é mais confiável para LLMs locais?',
-              a: 'JSON é o formato de saída estruturado mais confiável para LLMs locais. Especifique o esquema JSON exato no prompt. Cabeçalhos Markdown (##) são confiáveis para seções. Evite solicitar XML ou formatos personalizados — modelos locais os tratam de forma inconsistente.',
-            },
-            {
-              q: 'Como evito que um LLM local saia do tópico?',
-              a: 'Adicione uma restrição explícita ao system prompt: "Responda APENAS sobre [tópico]. Se perguntado sobre qualquer outra coisa, diga: Só posso ajudar com [tópico]." Para o Ollama, use o campo de system prompt. Para llama.cpp, adicione como mensagem de sistema.',
-            },
-            {
-              q: 'Qual é a diferença entre prompting zero-shot e few-shot para modelos locais?',
-              a: 'Zero-shot não fornece exemplos; few-shot fornece 2–5 exemplos rotulados antes da tarefa. Para modelos locais 7B, few-shot supera consistentemente zero-shot em tarefas de classificação e extração em 15–25% de precisão. Zero-shot funciona bem para tarefas de geração (resumo, tradução).',
-            },
-            {
-              q: 'Como testo e itero prompts para modelos locais?',
-              a: 'Teste com 5–10 exemplos diversos. Mude uma variável de cada vez (papel, formato ou instrução CoT). Meça a precisão antes/depois. Use 2–3 exemplos fáceis e 2–3 difíceis. Itere em ciclos de 3–5 variações de prompt. Documente prompts funcionais para reutilização.',
-            },
-            {
-              q: 'Devo fazer prompt engineering ou fine-tuning para uma tarefa específica?',
-              a: 'Faça prompt engineering primeiro (rápido, gratuito, iterativo). Se a precisão estabilizar após 20+ variações de prompt, então faça fine-tuning. O fine-tuning requer 500+ exemplos específicos da tarefa e 1–4 horas de treinamento. Para tarefas de propósito geral, o prompt engineering geralmente é suficiente.',
-            },
-            {
-              q: 'Como os system prompts diferem das instruções do usuário em LLMs locais?',
-              a: 'System prompts definem o papel e as restrições do modelo antes da mensagem do usuário e fazem parte da estrutura da solicitação. Instruções do usuário fazem parte da conversa. System prompts são mais confiáveis do que incorporar instruções nas mensagens do usuário. Para modelos locais, um system prompt bem escrito melhora a consistência em 15–25%.',
-            },
-            {
-              q: 'Posso usar o mesmo prompt em diferentes modelos locais?',
-              a: 'Parcialmente. Estrutura CoT básica e definições de papéis se transferem entre modelos (Llama, Qwen, Mistral). No entanto, cada modelo requer ajuste de prompt para resultados ótimos. Modelos maiores (70B) são mais tolerantes a variações de prompt do que modelos menores (7B).',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Leitura relacionada',
-          items: [
-            '[Prompting por cadeia de pensamento explicado](/pt/prompt-engineering/chain-of-thought-prompting) -- Raciocínio estruturado para melhores saídas.',
-            '[Fine-Tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) -- Quando adaptar modelos além do prompt engineering.',
-            '[RAG local 2026: Geração aumentada por recuperação](/pt/local-llms/local-rag-2026) -- Aumente prompts com recuperação de documentos para melhor contexto.',
-            '[Agentes de IA locais com LangGraph e Ollama](/pt/local-llms/local-ai-agents-langgraph-ollama) -- Agentes usam prompting internamente para seleção de ferramentas.',
-            '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Configure seu ambiente de LLM local.',
-            '[Melhores LLMs locais open-source 2026](/pt/local-llms/top-open-source-models-ollama) -- Escolha o modelo certo para suas necessidades de prompting.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fontes',
-          items: [
-            '[Chain-of-Thought Prompting Paper (Wei et al.)](https://arxiv.org/abs/2201.11903) — Pesquisa seminal sobre raciocínio por meio de instruções passo a passo.',
-            '[Prompt Engineering Guide (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) — Coleção abrangente de técnicas de prompting e melhores práticas.',
-            '[Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) — Documentação oficial para system prompts, parâmetros e criação de modelos personalizados.',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Prompt Engineering para LLMs locais 2026: Cadeia de Pensamento, Few-Shot e System Prompts',
-        description: 'A cadeia de pensamento aumenta a precisão de modelos locais 7B em 10–20%. Few-shot (3–5 exemplos) supera zero-shot em 15–25%. Formatos de system prompt para Ollama, LM Studio e llama.cpp incluídos.',
-        url: 'https://www.promptquorum.com/pt/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'pt-BR',
-        datePublished: '2026-04-04',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Como Definir um System Prompt no Ollama',
-        inLanguage: 'pt-BR',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Criar um Modelfile com a instrução SYSTEM', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: 'Adicionar parâmetros de temperatura e amostragem', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: 'Registrar o modelo personalizado', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: 'Executar o modelo configurado', text: 'ollama run python-expert' },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Técnicas de Prompt Engineering para LLMs Locais',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Prompting por Cadeia de Pensamento',
-            description: 'Peça ao modelo que raciocine passo a passo antes de responder. Melhora a precisão em 10–20% em tarefas de raciocínio para modelos locais de 7B–13B.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Formatação de Saída Estruturada',
-            description: 'Especifique o formato exato de saída (esquema JSON, estrutura markdown). Necessário para respostas estruturadas confiáveis de modelos locais.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Exemplos Few-Shot',
-            description: 'Forneça 3–5 exemplos rotulados antes da tarefa. Melhora a precisão de classificação e extração em 15–25% em comparação com zero-shot para modelos locais.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: 'Definição de Papel',
-            description: 'Atribua um papel específico ("Você é um especialista em Python com 10 anos de experiência"). Melhora a qualidade da resposta específica do domínio.',
-          },
-        ],
-      },
-    },
-    de: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Fortgeschrittene Techniken',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-de.webp',
-      title: 'Prompt Engineering für lokale LLMs 2026: CoT & Few-Shot',
-      seoTitle: 'Prompt Engineering für lokale LLMs 2026: CoT & Few-Shot',
-      intro: 'Lokale 7B–13B-Modelle reagieren anders auf Prompts als GPT-5.6 oder Claude. Sie benötigen explizite Struktur, klarere Anweisungen und 3–5 Few-Shot-Beispiele, während Cloud-Modelle nur 1–2 benötigen. Im August 2026 gehören zu bewährten Techniken Chain-of-Thought-Prompting (+10–20% Genauigkeit), Rollendefinition, strukturierte Ausgabeformatierung (JSON) und System-Prompt-Konfiguration in Ollama und LM Studio.',
-      metaDescription: 'Prompt Engineering für lokale Modelle 2026: Techniken für kleinere LLMs. System-Prompts, Few-Shot und Formatierung für bessere Ergebnisse.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-04-25',
-      leadAnswerBlock: '**Lokale LLMs (7B-13B-Modelle) reagieren anders auf Prompts als Cloud-APIs. Sie benötigen explizite Struktur, klarere Anweisungen und weniger Abhängigkeit vom kontextbasierten Lernen.**',
-      audience: 'Anfänger, die ihr erstes lokales LLM auf Consumer-Hardware ausführen',
-      readTime: '11 Min. Lesezeit',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: 'Zusammenfassung', anchor: '#key-takeaways' },
-        { label: 'Schnellübersicht', anchor: '#quick-facts' },
-        { label: 'Unterschiede zu Cloud-LLMs', anchor: '#differences' },
-        { label: 'Gedankenketten-Prompting', anchor: '#chain-of-thought' },
-        { label: 'Ausgabeformat angeben', anchor: '#structured-output' },
-        { label: 'Rollen zuweisen', anchor: '#roles' },
-        { label: 'System-Prompts nach Tool', anchor: '#system-prompt-formats' },
-        { label: 'Temperatur, Top-P und Repeat Penalty', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot vs. Zero-Shot', anchor: '#few-shot' },
-        { label: 'Häufige Fehler', anchor: '#common-mistakes' },
-        { label: 'Regionale Überlegungen', anchor: '#regional-context' },
-        { label: 'Häufig gestellte Fragen', anchor: '#faq' },
-        { label: 'Weiterführende Lektüre', anchor: '#related-reading' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            'Lokale 7B-Modelle benötigen explizitere Anleitung als GPT-5.6. Längere Prompts, klarere Anweisungen.',
-            'Gedankenketten-Prompting („Lass mich Schritt für Schritt denken") verbessert die Genauigkeit um 10–20%.',
-            'Geben Sie immer das Ausgabeformat an (JSON, Markdown, Klartext). Unstrukturierte Ausgaben sind unvorhersehbar.',
-            'Few-Shot-Beispiele (1–3) funktionieren besser als Zero-Shot bei lokalen Modellen. Mehr Beispiele = bessere Konsistenz.',
-            'Rollendefinition („Du bist ein Python-Experte") verbessert domänenspezifische Antworten.',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Schnellübersicht',
-          items: [
-            '**Genauigkeitsverbesserung mit CoT:** 10–20% Verbesserung bei Argumentationsaufgaben',
-            '**Few-Shot-Anforderung:** Lokale 7B benötigen 3–5 Beispiele vs. Cloud-APIs benötigen 1–2',
-            '**Kontextverbrauch:** Jedes Beispiel verbraucht 50–200 Token',
-            '**Temperaturauswirkung:** Senkung von 0,8 auf 0,3 verbessert die faktische Genauigkeit um 15–25%',
-            '**Modellgrößenunterschied:** 7B-Modelle benötigen explizitere Anleitung als 70B-Modelle',
-            '**Ausgabeformat-Konsistenz:** JSON-Spezifikationen verbessern die Zuverlässigkeit um 30–40%',
-          ],
-        },
-        differences: {
-          id: 'differences',
-          title: 'Wie unterscheiden sich lokale Modelle?',
-          rows: [
-            { 'Aspekt': 'Kontextfenster', 'GPT-5.6 (ChatGPT Plus)': '128K Token', 'Lokal 7B (Llama 3.1 8B)': '4K–128K Token', 'Lokal 70B (Llama 3.3)': '128K Token' },
-            { 'Aspekt': 'Anweisungsfolge', 'GPT-5.6 (ChatGPT Plus)': 'Ausgezeichnet', 'Lokal 7B (Llama 3.1 8B)': 'Gut mit expliziten Prompts', 'Lokal 70B (Llama 3.3)': 'Sehr gut' },
-            { 'Aspekt': 'Few-Shot-Lernen', 'GPT-5.6 (ChatGPT Plus)': '1–2 Beispiele', 'Lokal 7B (Llama 3.1 8B)': '3–5 Beispiele notwendig', 'Lokal 70B (Llama 3.3)': '2–3 Beispiele' },
-            { 'Aspekt': 'Argumentation', 'GPT-5.6 (ChatGPT Plus)': 'Mehrstufig implizit', 'Lokal 7B (Llama 3.1 8B)': 'Schritt-für-Schritt explizit erforderlich', 'Lokal 70B (Llama 3.3)': 'Moderat implizit' },
-            { 'Aspekt': 'System-Prompt', 'GPT-5.6 (ChatGPT Plus)': 'Von API behandelt', 'Lokal 7B (Llama 3.1 8B)': 'Pro Tool konfigurieren', 'Lokal 70B (Llama 3.3)': 'Pro Tool konfigurieren' },
-            { 'Aspekt': 'Temperaturstandard', 'GPT-5.6 (ChatGPT Plus)': '1,0 (API)', 'Lokal 7B (Llama 3.1 8B)': '0,8 (Ollama-Standard)', 'Lokal 70B (Llama 3.3)': '0,8 (Ollama-Standard)' },
-          ],
-          columns: ['Aspekt', 'GPT-5.6 (ChatGPT Plus)', 'Lokal 7B (Llama 3.1 8B)', 'Lokal 70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: 'Wie verbessert Gedankenketten-Prompting die Genauigkeit?',
-          content: [
-            '**Gedankenketten-Prompting (CoT) fordert das LLM auf, seine Argumentation Schritt für Schritt zu zeigen, bevor es antwortet.** Diese Technik ist besonders wirksam bei lokalen 7B–13B-Modellen, da ihnen die implizite Argumentationsfähigkeit größerer Cloud-Modelle fehlt. Bei einem mathematischen Problem wie „17 × 24" raten lokale Modelle ohne CoT oft falsch. Mit expliziter Schritt-für-Schritt-Argumentation unterteilen sie das Problem in Teile und erzielen 10–20% höhere Genauigkeit.',
-            '**Ohne CoT:** „Was ist 17 × 24?" → Modell antwortet direkt, oft falsch.',
-            '**Mit CoT:** „Löse das Schritt für Schritt: 17 × 24" → Modell zeigt: 17 × 20 = 340, 17 × 4 = 68, insgesamt = 408. Genauer.',
-            'Erfahren Sie, wie sich diese Technik auf [lokale KI-Agenten erweitert, die intern Argumentation nutzen](/de/local-llms/local-ai-agents-langgraph-ollama), um Tools auszuwählen.',
-          ],
-          callouts: [
-            { type: '💡', text: 'Profi-Tipp: CoT funktioniert am besten, wenn Sie die Ausgabe mit teilweiser Argumentation vorbereiten. Beispiel: „Lass mich das Schritt für Schritt aufschlüsseln: Zunächst bemerke ich..."' },
-          ],
-          codeBlock: '# Prompt mit CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Gedankenketten-Prompting instruiert das Modell, Argumentation in explizite Schritte zu zerlegen, bevor es antwortet, und verbessert die Genauigkeit um 10–20% bei komplexen Aufgaben.' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: 'Warum ist die Angabe des Ausgabeformats für lokale Modelle kritisch?',
-          content: [
-            '**Die Angabe des exakten Ausgabeformats (JSON, Markdown, Klartext) ist für lokale Modelle kritisch, da sie ohne explizite Anweisungen unvorhersehbare Ausgaben erzeugen.** Cloud-Modelle wie GPT-5.6 können Absichten aus vagen Anfragen ableiten; lokale 7B–13B-Modelle können das nicht. Für [lokale RAG-Systeme, die strukturierte Dokumentextraktion benötigen](/de/local-llms/local-rag-2026), verhindern JSON-Formatspezifikationen Parsing-Fehler und erhöhen die Extraktionsgenauigkeit um 30–40%.',
-            '**Beispiel:** „Extrahiere Entitäten aus dem Text" könnte Narrativtext statt einer Liste zurückgeben.',
-            '**Besser:** „Extrahiere Entitäten als JSON mit Schlüsseln: Person, Ort, Organisation".',
-          ],
-          callouts: [
-            { type: '⚠️', text: 'Häufiges Problem: Lokale Modelle weigern sich manchmal, rohes JSON auszugeben. Fügen Sie „Geben Sie NUR JSON aus, keinen Markdown-Zaun" zum Prompt hinzu, um dies zu umgehen.' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: 'Wie verbessert die Rollenzuweisung die Antworten lokaler Modelle?',
-          content: [
-            '**Die Zuweisung einer spezifischen Rolle („Du bist ein Python-Experte mit 10 Jahren Erfahrung") verbessert domänenspezifische Antworten dramatisch im Vergleich zu generischen Prompts.** Diese Technik, Persona-Prompting genannt, funktioniert, indem die Antworterstellung des Modells an eine spezifische Fachdomäne gebunden wird. Lokale Modelle reagieren 15–25% besser auf Rollendefinition als Cloud-Modelle, da ihnen die robuste RLHF-Ausrichtung fehlt, die generischen Prompts ermöglicht zu funktionieren. Beispiele:',
-            '- „Du bist ein Python-Experte" → bessere Codeerklärungen',
-            '- „Du bist ein medizinischer Forscher" → detailliertere biomedizinische Antworten',
-            '- „Du bist ein skeptischer Analyst" → kritischeres Denken',
-            'Kombinieren Sie Rollendefinition mit [Fine-Tuning für noch stärkere Domänenausrichtung](/de/local-llms/fine-tuning-local-llms-lora), wenn Sie über viele Anwendungsfälle hinweg bereitstellen.',
-          ],
-          callouts: [
-            { type: '🎯', text: 'Best Practice: Spezifität ist wichtig. „Du bist ein Experte" ist schwach; „Du bist ein Python-Experte mit 10 Jahren Backend-Erfahrung, fokussiert auf Async/Await-Muster" ist stark.' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: 'Mit einfachen Worten sagt Persona-Prompting dem Modell, welchen „Hut" es beim Antworten tragen soll. Ein Python-Experten-Hut erzeugt anderen (und besseren) Code als ein generischer Assistent-Hut.' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: 'Wie stellt man System-Prompts in Ollama, LM Studio und llama.cpp ein?',
-          content: [
-            '**Der System-Prompt definiert die Rolle und Einschränkungen des Modells vor der Nachricht des Benutzers, und jedes Tool (Ollama, LM Studio, llama.cpp) erfordert ein anderes Format, um ihn festzulegen.**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: 'Wie beeinflussen Temperatur und Sampling-Parameter die Ausgabequalität?',
-          content: [
-            '**Das Tunen von Temperatur, Top_P und Repeat_Penalty hat mehr Auswirkung auf die Ausgabequalität lokaler 7B als nur die Wortformulie, und lokale Modelle erfordern andere Standardwerte als Cloud-APIs.**',
-            '**Wichtige Erkenntnis für lokale Modelle:** Ollaamas Standard-Temperatur (0,8) ist höher als OpenAIs API-Standard (1,0 mit Nucleus-Sampling). Die Senkung der Temperatur auf 0,3–0,5 verbessert die faktische Genauigkeit bei lokalen 7B-Modellen dramatisch. Für Coding-Aufgaben sollten Sie die Temperatur auf 0,1–0,2 und Repeat_Penalty auf 1,0 setzen (Code benötigt wiederholte Muster wie Importe und Funktionsaufrufe).',
-          ],
-          callouts: [
-            { type: '📌', text: 'Wichtiger Punkt: Temperatur ist ein Multiplikator für Logits. Bei 0,0 wählen Sie immer den wahrscheinlichsten Token. Bei 1,0+, erhöht sich die Zufälligkeit. Lokale Modelle sättigen sich über 1,5 Temperatur.' },
-          ],
-          rows: [
-            { 'Parameter': 'temperature', 'Wovon wird gesteuert': 'Zufälligkeit', 'Standard (Ollama)': '0,8', 'Empfohlen': '0,3–0,5 für faktisch, 0,7–0,9 für kreativ' },
-            { 'Parameter': 'top_p', 'Wovon wird gesteuert': 'Vokabular-Vielfalt', 'Standard (Ollama)': '0,9', 'Empfohlen': '0,8 für konsistent, 0,95 für variiert' },
-            { 'Parameter': 'repeat_penalty', 'Wovon wird gesteuert': 'Wiederholungsvermeidung', 'Standard (Ollama)': '1,1', 'Empfohlen': '1,1–1,2 für Chat, 1,0 für Code' },
-          ],
-          columns: ['Parameter', 'Wovon wird gesteuert', 'Standard (Ollama)', 'Empfohlen'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: 'Warum benötigen lokale Modelle mehr Few-Shot-Beispiele als Cloud-APIs?',
-          content: [
-            '**Die Bereitstellung von 3–5 Beispielen (Few-Shot-Lernen) für lokale Modelle verbessert die Ausgabekonsistenz um 15–25% mehr als Zero-Shot, während Cloud-Modelle nur 1–2 Beispiele benötigen.**',
-            'Lokale Modelle profitieren von mehr Beispielen, da sie weniger Parameter und diversere Trainingsdaten haben. Few-Shot-Lernen ist eine In-Context-Learning-Technik, die dem Modell das erwartete Input/Output-Muster zeigt, bevor Sie es die eigentliche Aufgabe lösen lassen.',
-          ],
-          callouts: [
-            { type: '🛠️', text: 'Implementierungs-Tipp: Variieren Sie Beispiele (1 einfach, 1 mittel, 1 schwer) besser als 3 ähnliche. Vielfalt verbessert Verallgemeinerung und verhindert Überanpassung an spezifische Muster.' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Häufige Fehler beim Prompt Engineering',
-          items: [
-            '**Ausführliche Prompts ohne Struktur.** Ausschweifende Anweisungen verwirren lokale Modelle. Seien Sie prägnant und explizit.',
-            '**Keine Verwendung von Gedankenketten.** CoT verbessert die Genauigkeit um 10–20%. Immer für Argumentationsaufgaben verwenden.',
-            '**Annahme, dass ein Prompt für alle funktioniert.** Iterieren und testen. Kleine Wortänderungen verursachen große Ausgabeveränderungen.',
-            '**Ausgabeformat ignorieren.** Ohne explizite Formatspezifikation sind Ausgaben unvorhersehbar.',
-            '**Vage Rollendefinitionen verwenden.** „Du bist ein Experte" ist vag. „Du bist ein Python-Experte mit 10 Jahren Erfahrung" ist besser.',
-          ],
-          callouts: [
-            { type: '📍', text: 'Wussten Sie? Die wirksamsten Prompts iterieren 3–5 Versionen. Lokales Modell-Prompting ist nicht „einmal einstellen und vergessen"—kleine Verfeinerungen führen zu signifikanten Genauigkeitsgewinnen.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Regionale Überlegungen für Prompt Engineering',
-          content: [
-            '**EU (GDPR/DSGVO):** Bei der Bereitstellung von Prompt Engineering für lokale Modelle auf EU-Infrastruktur müssen alle für die Prompt-Iteration verwendeten Trainingsdaten die GDPR-Datenminimierungsprinzipien einhalten. Exportieren Sie Benutzerabfragen nicht zu externen APIs zum Testen; iterieren Sie lokal. Gemäß DSGVO Artikel 28 müssen Sie eine Datenschutzerklärung für Auftragsverarbeiter mit Ihrem Infrastrukturanbieter haben.',
-            '**Japan (APPI):** Japanische Unternehmen, die lokale LLMs für Kundendaten nutzen, müssen explizites Audit-Logging aller Prompts und Antworten implementieren. Die Prompt-Qualität wirkt sich direkt auf die Datensicherheit aus – schlecht entwickelte Prompts können sensible Informationen in Ausgaben offenlegen.',
-            '**China (Datensicherheitsgesetz 2021):** Lokale LLM-Bereitstellungen in Festlandchina müssen alle Inferenz, Prompting und Modell-Tuning vor Ort durchführen. Qwen und andere Inlandmodelle werden bevorzugt, um die Datenspeicherungs-Compliance sicherzustellen.',
-            '**DACH-Unternehmen (Deutschland, Österreich, Schweiz):** Lokales Prompt Engineering erfüllt die BSI-Grundschutz-Kataloge durch lokale Datenverarbeitung. Für Mittelstand-Unternehmen bietet lokales Prompting volle Kontrolle über IT-Sicherheitsstandards und vermeidet Abhängigkeit von US-basierten Cloud-Anbietern.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Häufig gestellte Fragen zum lokalen LLM-Prompting',
-          faqs: [
-            {
-              q: 'Warum benötigen lokale LLMs explizitere Prompts als GPT-5.6?',
-              a: 'Lokale 7B–13B-Modelle haben weniger Parameter und diversere Trainingsdaten als führende Cloud-Modelle wie GPT-5.6 (OpenAI veröffentlicht keine genauen Parameterzahlen für aktuelle Modelle). Sie können mehrdeutige Absichten nicht so gut ableiten. Explizite Anweisungen – Format, Rolle, Schritt-für-Schritt-Argumentation – kompensieren diese Lücke. Gedankenketten-Prompting verbessert die Genauigkeit lokaler Modelle um 10–20% bei Argumentationsaufgaben.',
-            },
-            {
-              q: 'Wie viele Few-Shot-Beispiele sollte ich in Prompts für lokale LLMs einbeziehen?',
-              a: '3–5 Beispiele sind optimal für lokale 7B-Modelle. GPT-5.6 benötigt typischerweise nur 1–2 Beispiele. Mehr Beispiele verbessern die Konsistenz, verbrauchen aber Kontextfenster-Token (4K–32K Token je nach Modell). Für Llama 3.1 8B mit 4K-Kontextfenster sollten Sie auf 3 Beispiele plus Ihre Aufgabe begrenzen. Für Modelle mit 32K+-Kontext sind 5 Beispiele sicher.',
-            },
-            {
-              q: 'Funktioniert Gedankenketten-Prompting bei allen lokalen Modellen?',
-              a: 'Gedankenketten-Prompting funktioniert mit jedem Anweisungs-abgestimmten Modell (Llama 3.x, Qwen 3, Mistral Small). Basis-Modelle (nicht anweisungsabgestimmt) folgen „denke Schritt für Schritt"-Anweisungen nicht zuverlässig. Für lokale Modelle funktionieren CoT-Phrasen wie „Löse das Schritt für Schritt:" oder „Argumentation:" am Anfang der erwarteten Ausgabe am besten.',
-            },
-            {
-              q: 'Welches Ausgabeformat ist für lokale LLMs am zuverlässigsten?',
-              a: 'JSON ist das zuverlässigste strukturierte Ausgabeformat für lokale LLMs. Geben Sie das genaue JSON-Schema im Prompt an: „Antworte NUR mit einem JSON-Objekt mit Schlüsseln: Name, Score, Begründung." Markdown-Kopfzeilen (##) sind zuverlässig für Abschnitte. Vermeiden Sie XML oder benutzerdefinierte Formate – lokale Modelle handhaben sie inkonsistent.',
-            },
-            {
-              q: 'Wie verhinderere ich, dass ein lokales LLM vom Thema abweicht?',
-              a: 'Fügen Sie eine explizite Einschränkung zum System- oder Anweisungs-Prompt hinzu: „Antworte NUR zu [Thema]. Wenn nach etwas anderem gefragt wird, sag: Ich kann nur mit [Thema] helfen." Verwenden Sie für Ollama das System-Prompt-Feld. Für llama.cpp stellen Sie es dem System-Nachricht voran. Dieses Grenzsetzen funktioniert erheblich besser bei lokalen 7B-Modellen als bei Cloud-Modellen, die stärkere RLHF-Ausrichtung haben.',
-            },
-            {
-              q: 'Was ist der Unterschied zwischen Zero-Shot und Few-Shot-Prompting für lokale Modelle?',
-              a: 'Zero-Shot gibt keine Beispiele: „Klassifiziere diese E-Mail als Spam oder nicht Spam." Few-Shot gibt 2–5 gekennzeichnete Beispiele vor der Aufgabe. Für lokale 7B-Modelle übertrifft Few-Shot konsistent Zero-Shot bei Klassifizierungs- und Extraktionsaufgaben um 15–25% Genauigkeit. Zero-Shot funktioniert gut bei Generierungsaufgaben (Zusammenfassung, Übersetzung), bei denen das Format weniger kritisch ist.',
-            },
-            {
-              q: 'Wie teste und iteriere ich Prompts für lokale Modelle?',
-              a: 'Testen Sie 5–10 verschiedene Beispiele. Ändern Sie jeweils nur eine Variable (Rolle, Format oder CoT-Anweisung). Messen Sie die Genauigkeit oder Konsistenz vor/nach. Verwenden Sie einen einfachen Test-Satz: 2–3 einfache Beispiele, 2–3 schwierige Beispiele. Verfolgen Sie, welche Prompt-Versionen am besten funktionieren. Iterieren Sie in 3–5-Prompt-Variationen-Zyklen. Dokumentieren Sie funktionierende Prompts in einer Prompt-Bibliothek zur Wiederverwendung.',
-            },
-            {
-              q: 'Sollte ich Prompt-Engineering oder Fine-Tuning für eine bestimmte Aufgabe verwenden?',
-              a: 'Machen Sie zuerst Prompt-Engineering (schnell, kostenlos, iterativ). Wenn die Genauigkeit nach 20+ Prompt-Variationen ein Plateau erreicht, dann Fine-Tune. Fine-Tuning erfordert 500+ aufgabenspezifische Beispiele und 1–4 Stunden Trainingszeit, bringt aber 10–20% Genauigkeitsgewinne. Für allgemeine Aufgaben reicht Prompt-Engineering normalerweise. Für domänenspezifische Aufgaben (medizinisch, legal, Codierung) bringt Fine-Tuning dauerhafte Verbesserungen.',
-            },
-            {
-              q: 'Wie unterscheiden sich System-Prompts von Benutzeranweisungen in lokalen LLMs?',
-              a: 'System-Prompts definieren die Rolle und Einschränkungen des Modells vor der Benutzernachricht und sind Teil der Request-Struktur (in Ollama, LM Studio oder via API). Benutzeranweisungen sind Teil der Unterhaltung. System-Prompts legen das grundlegende Verhalten fest und sind zuverlässiger als das Einbetten von Anweisungen in Benutzertexte. Für lokale Modelle verbessert ein gut geschriebener System-Prompt die Konsistenz um 15–25%, da das Modell systemebenen-Einschränkungen über Benutzertexte priorisiert.',
-            },
-            {
-              q: 'Kann ich denselben Prompt über verschiedene lokale Modelle hinweg verwenden?',
-              a: 'Teilweise. Die grundlegende CoT-Struktur und Rollendefinitionen übertragen sich auf Modelle (Llama, Qwen, Mistral). Jedes Modell erfordert jedoch Prompt-Tuning für optimale Ergebnisse. Llama-Modelle reagieren auf „Lass mich Schritt für Schritt denken", während Qwen-Modelle „Zunächst muss ich..." bevorzugen. Testen Sie Ihren Prompt auf dem genauen Modell, den Sie bereitstellen. Größere Modelle (70B) sind verzeihender gegenüber Prompt-Variationen als kleinere Modelle (7B).',
-            },
-            {
-              q: 'Muss ich bei der Verwendung von Prompt Engineering die DSGVO beachten?',
-              a: 'Ja. Gemäß DSGVO Artikel 28 müssen alle Trainingsdaten und Benutzereingaben, die zur Prompt-Iteration verwendet werden, lokal verarbeitet werden. Exportieren Sie Benutzerdaten nicht zu Cloud-APIs zum Testen. Lokale Prompt-Iteration erfüllt Anforderungen der Datenminimierung und Datenspeicherung. Dokumentieren Sie Ihre Prompt-Iterationsprozesse als Teil Ihrer Datenschutzerklärung.',
-            },
-            {
-              q: 'Ist Prompt Engineering für den deutschen Mittelstand geeignet?',
-              a: 'Absolut. Mittelstand-Unternehmen profitieren von lokaler Prompt-Optimierung für: (1) Datenschutz – keine Cloud-Abhängigkeit, (2) BSI-Grundschutz-Compliance – lokale Infrastruktur erfüllt IT-Sicherheitsstandards, (3) Kostenersparnis – nach der anfänglichen Hardware-Investition, (4) Kontrolle – vollständige Audit-Trails und keine Abhängigkeit von US-basierten APIs. Lokales Prompt Engineering ist ein ideales Sprungbrett für Mittelstand-Unternehmen in KI-Technologien ohne regulatorisches Risiko.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Weiterführende Lektüre',
-          items: [
-            '[Gedankenketten-Prompting erklärt](/de/prompt-engineering/chain-of-thought-prompting) -- Strukturierte Argumentation für bessere Ausgaben.',
-            '[Fine-Tuning lokaler LLMs mit LoRA](/de/local-llms/fine-tuning-local-llms-lora) -- Wann sollte man Modelle jenseits von Prompt Engineering anpassen.',
-            '[Lokale RAG 2026: Retrieval-Augmented Generation](/de/local-llms/local-rag-2026) -- Ergänzen Sie Prompts mit Dokumentenabruf für besseren Kontext.',
-            '[Lokale KI-Agenten mit LangGraph & Ollama](/de/local-llms/local-ai-agents-langgraph-ollama) -- Agenten nutzen Prompting intern zur Tool-Auswahl.',
-            '[Wie man Ollama installiert](/de/local-llms/how-to-install-ollama) -- Richten Sie Ihre lokale LLM-Umgebung ein.',
-            '[Beste Open-Source-lokale LLMs 2026](/de/local-llms/top-open-source-models-ollama) -- Wählen Sie das richtige Modell für Ihre Prompting-Anforderungen.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Quellen',
-          items: [
-            '[Chain-of-Thought Prompting Paper (Wei et al.)](https://arxiv.org/abs/2201.11903) — Seminalforschung zum Denken durch Schritt-für-Schritt-Anweisungen.',
-            '[Prompt Engineering Guide (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) — Umfassende Sammlung von Prompting-Techniken und Best Practices.',
-            '[Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) — Offizielle Dokumentation für System-Prompts, Parameter (Temperatur, Top_P, Repeat_Penalty) und benutzerdefinierte Modellerstellung.',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Prompt Engineering für lokale LLMs 2026: Gedankenketten, Few-Shot und System-Prompts',
-        description: 'Gedankenketten steigert lokale 7B-Genauigkeit um 10–20%. Few-Shot (3–5 Beispiele) schlägt Zero-Shot um 15–25%. System-Prompt-Formate für Ollama, LM Studio und llama.cpp enthalten.',
-        url: 'https://www.promptquorum.com/de/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'de',
-        datePublished: '2026-04-04',
-        dateModified: '2026-04-25',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Prompt Engineering lokales LLM' },
-          { '@type': 'Thing', name: 'Gedankenketten-Prompting' },
-          { '@type': 'Thing', name: 'Ollama System-Prompt' },
-          { '@type': 'Thing', name: 'Few-Shot-Lernen lokale Modelle' },
-          { '@type': 'Thing', name: 'Temperatur Top_P lokales LLM' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Wie man einen System-Prompt in Ollama setzt',
-        inLanguage: 'de',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Erstellen Sie eine Modelfile mit SYSTEM-Anweisung', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: 'Fügen Sie Temperatur- und Sampling-Parameter hinzu', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: 'Registrieren Sie das benutzerdefinierte Modell', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: 'Führen Sie das konfigurierte Modell aus', text: 'ollama run python-expert' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'de',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Warum benötigen lokale LLMs explizitere Prompts als GPT-5.6?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Lokale 7B–13B-Modelle haben weniger Parameter und diversere Trainingsdaten als führende Cloud-Modelle wie GPT-5.6 (OpenAI veröffentlicht keine genauen Parameterzahlen für aktuelle Modelle). Sie können mehrdeutige Absichten nicht so gut ableiten. Explizite Anweisungen – Format, Rolle, Schritt-für-Schritt-Argumentation – kompensieren diese Lücke. Gedankenketten-Prompting verbessert die Genauigkeit lokaler Modelle um 10–20% bei Argumentationsaufgaben.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie viele Few-Shot-Beispiele sollte ich in Prompts für lokale LLMs einbeziehen?',
-            acceptedAnswer: { '@type': 'Answer', text: '3–5 Beispiele sind optimal für lokale 7B-Modelle. GPT-5.6 benötigt typischerweise nur 1–2 Beispiele. Mehr Beispiele verbessern die Konsistenz, verbrauchen aber Kontextfenster-Token (4K–128K Token je nach Modell). Für Llama 3.1 8B mit 4K-Kontextfenster sollten Sie auf 3 Beispiele plus Ihre Aufgabe begrenzen. Für Modelle mit 32K+-Kontext sind 5 Beispiele sicher.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Funktioniert Gedankenketten-Prompting bei allen lokalen Modellen?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Gedankenketten-Prompting funktioniert mit jedem Anweisungs-abgestimmten Modell (Llama 3.x, Qwen 3, Mistral Small). Basis-Modelle (nicht anweisungsabgestimmt) folgen „denke Schritt für Schritt"-Anweisungen nicht zuverlässig. Für lokale Modelle funktionieren CoT-Phrasen wie „Löse das Schritt für Schritt:" oder „Argumentation:" am Anfang der erwarteten Ausgabe am besten.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Welches Ausgabeformat ist für lokale LLMs am zuverlässigsten?',
-            acceptedAnswer: { '@type': 'Answer', text: 'JSON ist das zuverlässigste strukturierte Ausgabeformat für lokale LLMs. Geben Sie das genaue JSON-Schema im Prompt an. Markdown-Kopfzeilen (##) sind zuverlässig für Abschnitte. Vermeiden Sie XML oder benutzerdefinierte Formate – lokale Modelle handhaben sie inkonsistent.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie verhinderere ich, dass ein lokales LLM vom Thema abweicht?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Fügen Sie eine explizite Einschränkung zum System- oder Anweisungs-Prompt hinzu: „Antworte NUR zu [Thema]. Wenn nach etwas anderem gefragt wird, sag: Ich kann nur mit [Thema] helfen." Verwenden Sie für Ollama das System-Prompt-Feld. Für llama.cpp stellen Sie es dem System-Nachricht voran. Dieses Grenzsetzen funktioniert erheblich besser bei lokalen 7B-Modellen als bei Cloud-Modellen, die stärkere RLHF-Ausrichtung haben.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Was ist der Unterschied zwischen Zero-Shot und Few-Shot-Prompting für lokale Modelle?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Zero-Shot gibt keine Beispiele; Few-Shot gibt 2–5 gekennzeichnete Beispiele vor der Aufgabe. Für lokale 7B-Modelle übertrifft Few-Shot konsistent Zero-Shot bei Klassifizierungs- und Extraktionsaufgaben um 15–25% Genauigkeit. Zero-Shot funktioniert gut bei Generierungsaufgaben wie Zusammenfassung.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie teste und iteriere ich Prompts für lokale Modelle?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Testen Sie 5–10 verschiedene Beispiele. Ändern Sie jeweils nur eine Variable (Rolle, Format oder CoT-Anweisung). Messen Sie die Genauigkeit oder Konsistenz vor/nach. Verwenden Sie 2–3 einfache und 2–3 schwierige Beispiele. Verfolgen Sie, welche Prompt-Versionen am besten funktionieren. Iterieren Sie in 3–5-Prompt-Variationen-Zyklen und dokumentieren Sie funktionierende Prompts.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Sollte ich Prompt-Engineering oder Fine-Tuning für eine bestimmte Aufgabe verwenden?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Machen Sie zuerst Prompt-Engineering (schnell, kostenlos, iterativ). Wenn die Genauigkeit nach 20+ Prompt-Variationen ein Plateau erreicht, dann Fine-Tune. Fine-Tuning erfordert 500+ aufgabenspezifische Beispiele und 1–4 Stunden Trainingszeit. Für allgemeine Aufgaben reicht Prompt-Engineering normalerweise. Für domänenspezifische Aufgaben (medizinisch, legal, Codierung) bringt Fine-Tuning dauerhafte Verbesserungen.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie unterscheiden sich System-Prompts von Benutzeranweisungen in lokalen LLMs?',
-            acceptedAnswer: { '@type': 'Answer', text: 'System-Prompts definieren die Rolle und Einschränkungen des Modells vor der Benutzernachricht und sind Teil der Request-Struktur (in Ollama, LM Studio oder via API). Benutzeranweisungen sind Teil der Unterhaltung. System-Prompts legen das grundlegende Verhalten fest und sind zuverlässiger als das Einbetten von Anweisungen in Benutzertexte. Für lokale Modelle verbessert ein gut geschriebener System-Prompt die Konsistenz um 15–25%, da das Modell systemebenen-Einschränkungen über Benutzertexte priorisiert.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Kann ich denselben Prompt über verschiedene lokale Modelle hinweg verwenden?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Teilweise. Die grundlegende CoT-Struktur und Rollendefinitionen übertragen sich auf Modelle (Llama, Qwen, Mistral). Jedes Modell erfordert jedoch Prompt-Tuning für optimale Ergebnisse. Llama-Modelle reagieren auf „Lass mich Schritt für Schritt denken", während Qwen-Modelle „Zunächst muss ich..." bevorzugen. Testen Sie Ihren Prompt auf dem genauen Modell, den Sie bereitstellen. Größere Modelle (70B) sind verzeihender gegenüber Prompt-Variationen als kleinere Modelle (7B).' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Muss ich bei der Verwendung von Prompt Engineering die DSGVO beachten?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Ja. Gemäß DSGVO Artikel 28 müssen alle Trainingsdaten und Benutzereingaben, die zur Prompt-Iteration verwendet werden, lokal verarbeitet werden. Exportieren Sie Benutzerdaten nicht zu Cloud-APIs zum Testen. Lokale Prompt-Iteration erfüllt Anforderungen der Datenminimierung und Datenspeicherung. Dokumentieren Sie Ihre Prompt-Iterationsprozesse als Teil Ihrer Datenschutzerklärung.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Ist Prompt Engineering für den deutschen Mittelstand geeignet?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Absolut. Mittelstand-Unternehmen profitieren von lokaler Prompt-Optimierung für: (1) Datenschutz – keine Cloud-Abhängigkeit, (2) BSI-Grundschutz-Compliance – lokale Infrastruktur erfüllt IT-Sicherheitsstandards, (3) Kostenersparnis – nach der anfänglichen Hardware-Investition, (4) Kontrolle – vollständige Audit-Trails und keine Abhängigkeit von US-basierten APIs. Lokales Prompt Engineering ist ein ideales Sprungbrett für Mittelstand-Unternehmen in KI-Technologien ohne regulatorisches Risiko.' },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Prompt-Engineering-Techniken für lokale LLMs',
-        inLanguage: 'de',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Gedankenketten-Prompting',
-            description: 'Fordern Sie das Modell auf, Schritt für Schritt zu argumentieren, bevor es antwortet. Verbessert die Genauigkeit um 10–20% bei Argumentationsaufgaben für lokale 7B–13B-Modelle.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Strukturierte Ausgabeformatierung',
-            description: 'Geben Sie das genaue Ausgabeformat (JSON-Schema, Markdown-Struktur) an. Erforderlich für zuverlässige strukturierte Antworten von lokalen Modellen.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Few-Shot-Beispiele',
-            description: 'Geben Sie 3–5 gekennzeichnete Beispiele vor der Aufgabe. Verbessert Klassifizierungs- und Extraktionsgenauigkeit um 15–25% im Vergleich zu Zero-Shot bei lokalen Modellen.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: 'Rollendefinition',
-            description: 'Weisen Sie eine spezifische Rolle zu („Du bist ein Python-Experte mit 10 Jahren Erfahrung"). Verbessert die Qualität domänenspezifischer Antworten.',
-          },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    fr: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Techniques avancées',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-fr.webp',
-      title: 'Ingénierie des prompts pour LLM locaux 2026 : CoT & Few-Shot',
-      seoTitle: 'Ingénierie des prompts pour LLM locaux 2026 : CoT & Few-Shot',
-      intro: 'Les modèles locaux 7B–13B réagissent différemment aux prompts que GPT-5.6 ou Claude. Ils exigent une structure explicite, des instructions plus claires et 3–5 exemples Few-Shot, là où les modèles cloud ne nécessitent que 1–2. En avril 2026, les techniques éprouvées incluent le prompting par chaîne de pensées (+10–20% de précision), la définition de rôles, le formatage structuré des sorties (JSON) et la configuration des prompts système dans Ollama et LM Studio.',
-      metaDescription: 'Le prompting par chaîne de pensées améliore la précision 7B de 10–20%. Few-Shot (3–5 exemples) surpasse Zero-Shot de 15–25%. Guide de prompt système pour Ollama & LM Studio.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-04-25',
-      leadAnswerBlock: '**Les LLM locaux (modèles 7B-13B) réagissent différemment aux prompts que les API cloud. Ils exigent une structure explicite, des instructions plus claires et moins de dépendance à l\'apprentissage contextuel.**',
-      audience: 'Débutants exécutant leur premier LLM local sur du matériel grand public',
-      readTime: '11 min de lecture',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: 'Points clés', anchor: '#key-takeaways' },
-        { label: 'Faits rapides', anchor: '#quick-facts' },
-        { label: 'Différences par rapport aux LLM cloud', anchor: '#differences' },
-        { label: 'Prompting par chaîne de pensées', anchor: '#chain-of-thought' },
-        { label: 'Format de sortie spécifié', anchor: '#structured-output' },
-        { label: 'Attribution de rôles', anchor: '#roles' },
-        { label: 'Prompts système par outil', anchor: '#system-prompt-formats' },
-        { label: 'Température, Top-P et Repeat Penalty', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot vs. Zero-Shot', anchor: '#few-shot' },
-        { label: 'Erreurs courantes', anchor: '#common-mistakes' },
-        { label: 'Considérations régionales', anchor: '#regional-context' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: 'Lectures supplémentaires', anchor: '#related-reading' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "So legen Sie einen System-Prompt in Ollama fest",
+      "inLanguage": "de",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Ein Modelfile mit SYSTEM-Anweisung und Sampling-Werten schreiben",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Das eigene Modell erstellen",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Das eigene Modell starten",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Zugewiesenen Kontext und Prozessor prüfen",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Warum ignoriert ein lokales Modell meinen System-Prompt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die System-Nachricht wirkt nur, wenn das Chat-Template dafür einen Platz hat; laut Ollama-Dokumentation wird die `SYSTEM`-Anweisung im Template verwendet, „if applicable“. Prüfen Sie, ob das Modell ein instruktionsangepasstes Chat-Modell ist, ob die Laufzeitumgebung sein Template anwendet und ob der gesamte Prompt in den Kontext passt. Basismodelle folgen Chat-Anweisungen womöglich nicht."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Kontextgröße nutzt Ollama standardmäßig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sie hängt vom VRAM ab: 4k Tokens unter 24 GiB, 32k ab 24 bis 48 GiB und 256k ab 48 GiB (docs.ollama.com/context-length). Die Modelfile-Referenz nennt num_ctx 2048, und auch Aiders Dokumentation beschreibt einen 2k-Standard; die Quellen widersprechen sich also. Mit `ollama ps` sehen Sie den zugewiesenen Kontext, mit `OLLAMA_CONTEXT_LENGTH` ändern Sie ihn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sollte ich bei lokalen Modellen „Denke Schritt für Schritt“ verwenden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nur wenn das Modell keinen eigenen Thinking-Modus hat und ein Test mit Ihren Eingaben einen Nutzen zeigt. Thinking-Modelle wie Qwen3 denken vor der Antwort, und Ollama stellt das über die Option `think` bereit. Die ursprüngliche Chain-of-Thought-Studie berichtet ihr Hauptergebnis an einem Modell mit 540 Mrd. Parametern; nehmen Sie den gleichen Effekt bei kleinen Modellen nicht an."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Sampling-Einstellungen sollte ich für Qwen3 nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Laut Qwen3-Modellkarte: Thinking-Modus temperature 0,6, top_p 0,95, top_k 20, min_p 0; Nicht-Thinking-Modus temperature 0,7, top_p 0,8, top_k 20, min_p 0. Die Karte rät von Greedy Decoding ab. Prüfen Sie die Karte Ihres genauen Modells, denn andere Familien veröffentlichen andere Werte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie erhalte ich gültiges JSON von Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Übergeben Sie ein JSON-Schema im `format`-Feld von `/api/chat` und beschreiben Sie das Schema zusätzlich im Prompt. Die Ollama-Dokumentation empfiehlt beides, dazu eine niedrige Temperatur wie 0 für deterministische Ausgaben. Das Schema legt nur die Form fest; validieren Sie die Werte in Ihrem Code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Few-Shot-Beispiele sollte ich verwenden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gibt keine feste Zahl. Beginnen Sie mit zwei oder drei kurzen, abwechslungsreichen Beispielen, vergleichen Sie mit Zero-Shot an fünf bis zehn eigenen Eingaben und ergänzen Sie nur, wenn sich die Ergebnisse verbessern. Jedes Beispiel verbraucht Kontext; prüfen Sie, ob der gesamte Prompt passt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich denselben Prompt für verschiedene lokale Modelle nutzen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oft, aber nicht immer. Chat-Template, Thinking-Verhalten und empfohlene Sampling-Werte unterscheiden sich je nach Modellfamilie; testen Sie daher erneut mit genau dem Modell und der Quantisierung, die Sie betreiben, und nach jedem Modell-Update noch einmal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist es sicher, meinen lokalen Modellserver im Netzwerk freizugeben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nicht ohne Schutz. Die lokale Ollama-API verlangt keine Authentifizierung ([Ollama-Doku](https://docs.ollama.com/api/authentication)), und bei Bindung an 0.0.0.0 kann jeder, der den Port erreicht, ihn nutzen. Belassen Sie den Server auf localhost oder schalten Sie eine Firewall oder einen authentifizierenden Reverse-Proxy davor."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "de",
+      "name": "Prompt-Engineering-Checkliste für lokale LLMs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Modellkarte prüfen",
+          "description": "Chat-Template, Thinking-Modus und empfohlene Sampling-Werte Ihres genauen Modells lesen."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kontextgröße festlegen",
+          "description": "Den zugewiesenen Kontext mit `ollama ps` bestätigen und für lange Prompts erhöhen."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ausgabeformat beschränken",
+          "description": "Ein JSON-Schema übergeben (Ollama `format`, llama.cpp `--json-schema`) und das Ergebnis validieren."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "An eigenen Eingaben testen",
+          "description": "Jeweils eine Variable ändern und Versionen an fünf bis zehn realen Eingaben vergleichen."
+        }
+      ]
+    }
+  },
+  fr: {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-fr.webp",
+    "title": "Prompt engineering LLM locaux 2026 : templates, sampling",
+    "seoTitle": "Prompt engineering LLM locaux 2026 : templates, sampling",
+    "intro": "Les modèles locaux diffèrent des API cloud d’une façon qu’un prompt ne peut pas masquer : vous contrôlez le template de chat, la taille du contexte et les paramètres d’échantillonnage, et chaque famille de modèles documente ses propres valeurs recommandées. Ce guide explique quoi régler dans Ollama, llama.cpp et LM Studio, comment traiter les modèles à mode réflexion, comment obtenir une sortie structurée et comment tester un prompt sur vos propres exemples.",
+    "metaDescription": "Prompt engineering pour LLM locaux : templates de chat, prompts système, mode réflexion, sortie JSON et valeurs de sampling selon la doc Ollama.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Un modèle local répond bien lorsque le moteur applique le bon template de chat, que la fenêtre de contexte contient tout le prompt et que les valeurs de sampling suivent la fiche du modèle. La formulation du prompt vient après ces trois réglages.**",
+    "audience": "Personnes qui exécutent des LLM locaux avec Ollama, llama.cpp ou LM Studio",
+    "readTime": "9 min de lecture",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "Points clés",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Faits rapides",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "API cloud et moteur local",
+        "anchor": "#differences"
+      },
+      {
+        "label": "La chaîne de pensée aide-t-elle encore ?",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "Sortie structurée (JSON)",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "Prompts système et templates de chat",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "Valeurs de sampling",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "Exemples few-shot",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "Erreurs fréquentes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lectures complémentaires",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Sources",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "Lisez d’abord la fiche du modèle : elle indique le template de chat, si le modèle a un mode réflexion et les valeurs de sampling recommandées par ses auteurs (Qwen3 indique par exemple temperature 0.6, top_p 0.95, top_k 20 en mode réflexion).",
+          "Laissez le moteur appliquer le template de chat. Ollama, LM Studio et llama.cpp le lisent dans le modèle ; n’insérez pas de tokens spéciaux à la main dans les prompts.",
+          "Définissez la taille du contexte volontairement. Ollama choisit une valeur par défaut selon votre VRAM, et un long prompt avec exemples peut la dépasser ; vérifiez la taille allouée avec `ollama ps`.",
+          "Pour du JSON, transmettez un schéma dans le champ `format` d’Ollama, décrivez aussi le schéma dans le prompt et utilisez une température basse.",
+          "N’ajoutez des exemples et de la chaîne de pensée que si un test sur vos propres entrées montre un bénéfice. Les modèles à mode réflexion raisonnent déjà avant de répondre."
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Le prompt engineering local commence par les réglages du moteur (template de chat, taille du contexte, valeurs de sampling de la fiche du modèle) et seulement ensuite par la formulation, les exemples et les consignes de raisonnement."
+          },
+          {
+            "type": "plain-terms",
+            "text": "En clair : un modèle local vaut ce que valent ses réglages. Réglez d’abord le template, la mémoire et les curseurs, puis peaufinez le texte du prompt et testez-le sur vos propres exemples."
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Faits rapides",
+        "items": [
+          "**Valeurs par défaut de sampling d’Ollama (référence Modelfile) :** temperature 0.8, top_k 40, top_p 0.9, min_p 0.0, repeat_penalty 1.0 (désactivé), num_predict -1.",
+          "**Contexte par défaut d’Ollama (doc sur la longueur de contexte) :** 4k tokens sous 24 GiB de VRAM, 32k de 24 à 48 GiB, 256k à partir de 48 GiB. La référence Modelfile indique toujours num_ctx 2048 ; confirmez la valeur réelle avec `ollama ps`.",
+          "**Fiche Qwen3 :** mode réflexion temperature 0.6, top_p 0.95, top_k 20, min_p 0 ; mode sans réflexion 0.7, 0.8, 20, 0. La fiche déconseille le décodage glouton.",
+          "**Fiche Qwen3-Coder-30B-A3B-Instruct :** temperature 0.7, top_p 0.8, top_k 20, repetition_penalty 1.05.",
+          "**Valeurs par défaut de llama-cli (llama.cpp) :** temperature 0.80, top_k 40, top_p 0.95, repeat penalty 1.00 ; le template de chat est lu dans les métadonnées du modèle et `--json-schema` contraint la sortie.",
+          "**Source sur la chaîne de pensée :** Wei et al. (2022) présentent leur résultat principal sur un modèle de 540 milliards de paramètres ; l’effet sur un petit modèle local est à tester, pas à supposer."
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "En quoi un moteur local diffère-t-il d’une API cloud ?",
+        "rows": [
+          {
+            "Aspect": "Fenêtre de contexte",
+            "API cloud": "Fixée par le fournisseur",
+            "Moteur local": "Vous la fixez ; coûte de la mémoire",
+            "Que faire": "La fixer, vérifier avec `ollama ps`"
+          },
+          {
+            "Aspect": "Template de chat",
+            "API cloud": "Appliqué par l’API",
+            "Moteur local": "Lu dans les métadonnées du modèle",
+            "Que faire": "Pas de tokens spéciaux à la main"
+          },
+          {
+            "Aspect": "Sampling",
+            "API cloud": "Valeurs du fournisseur",
+            "Moteur local": "Varie selon l’outil",
+            "Que faire": "Partir de la fiche du modèle"
+          },
+          {
+            "Aspect": "Mode réflexion",
+            "API cloud": "Défini par le fournisseur",
+            "Moteur local": "Dépend du modèle",
+            "Que faire": "Utiliser `think` si pris en charge"
+          },
+          {
+            "Aspect": "Sortie structurée",
+            "API cloud": "Fonction du fournisseur",
+            "Moteur local": "`format` (Ollama), `--json-schema`",
+            "Que faire": "Passer un schéma, puis valider"
+          },
+          {
+            "Aspect": "Prompt système",
+            "API cloud": "Champ de la requête",
+            "Moteur local": "Modelfile ou message `system`",
+            "Que faire": "Court et précis"
+          }
+        ],
+        "columns": [
+          "Aspect",
+          "API cloud",
+          "Moteur local",
+          "Que faire"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "La chaîne de pensée aide-t-elle encore les modèles locaux ?",
+        "content": [
+          "**Cela dépend de la capacité du modèle à raisonner seul.** Les modèles à mode réflexion, comme Qwen3, produisent un raisonnement avant la réponse ; Ollama l’expose via l’option `think` et le renvoie dans `message.thinking`. Pour eux, ajouter « réfléchis étape par étape » répète surtout ce que le modèle fait déjà.",
+          "Pour les modèles sans mode réflexion, demander des étapes avant la réponse finale peut aider sur le calcul et les questions à plusieurs étapes. L’article d’origine sur la chaîne de pensée (Wei et al., 2022) présente son résultat principal sur un modèle de 540 milliards de paramètres ; testez donc l’effet sur votre modèle et vos entrées avant de vous y fier.",
+          "Demandez la réponse finale sur une ligne séparée (par exemple « Final answer: ») pour qu’un script puisse l’extraire, et exécutez les mêmes cinq à dix questions avec et sans la consigne. Voir comment les agents raisonnent pour choisir des outils dans [agents IA locaux avec LangGraph et Ollama](/fr/local-llms/local-ai-agents-langgraph-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "Suggestion : gardez la réflexion activée pour le raisonnement à plusieurs étapes et la planification, et désactivez-la (`\"think\": false`) pour une simple extraction ou mise en forme, où le texte de raisonnement ne fait qu’allonger la réponse."
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "Comment obtenir du JSON fiable d’un modèle local ?",
+        "content": [
+          "**Transmettez un schéma JSON dans le champ `format` d’Ollama plutôt que de demander seulement du JSON dans le prompt.** La documentation d’Ollama indique qu’un schéma dans `format` contraint la réponse à cette structure et recommande aussi de passer le schéma sous forme de chaîne dans le prompt pour guider le modèle, avec une température basse comme 0 pour une sortie plus déterministe.",
+          "llama.cpp propose la même idée via `--json-schema` dans llama-cli, et LM Studio mentionne la sortie structurée dans sa documentation développeur. Vérifiez que votre modèle, votre version et votre point d’accès la prennent en charge. Pour les pipelines de récupération qui extraient des données structurées, voir [RAG local](/fr/local-llms/local-rag-2026).",
+          "Un schéma fixe la forme de la réponse, pas l’exactitude de ses valeurs. Validez le contenu dans votre propre code."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Sans schéma, un modèle peut entourer le JSON de texte ou d’un bloc Markdown. Une consigne comme « réponds uniquement en JSON » réduit ce risque sans l’empêcher."
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "Comment définir prompts système et templates dans Ollama, LM Studio et llama.cpp ?",
+        "content": [
+          "**Le prompt système est inséré dans le template de chat du modèle, et le moteur applique ce template pour vous.** La documentation d’Ollama indique que l’instruction `SYSTEM` « specifies the system message to be used in the template, if applicable » ; un template sans emplacement système peut donc l’ignorer.",
+          "Ollama : enregistrez le Modelfile ci-dessous, exécutez `ollama create py-helper -f Modelfile`, puis `ollama run py-helper`. Dans les appels d’API, envoyez le prompt système comme message de rôle `system`.",
+          "llama.cpp : `llama-cli -m model.gguf -sys \"You are a Python reviewer.\"` définit le prompt système « if applicable, depending on chat template ». Le template est lu dans les métadonnées du modèle et `--chat-template` le remplace.",
+          "LM Studio : utilisez le champ de prompt système dans les réglages du chat, ou envoyez un message `system` à son serveur compatible OpenAI (sa documentation utilise `http://localhost:1234/v1` dans ses exemples). La compatibilité vaut pour les points d’accès pris en charge ; testez donc les appels dont vous dépendez."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Avertissement : si vous définissez `OLLAMA_HOST=0.0.0.0` ou exposez le port autrement, toute personne qui l’atteint peut utiliser votre modèle. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)) ; utilisez un pare-feu ou un reverse proxy authentifiant, et traitez les autres serveurs locaux de la même façon sauf indication contraire de leur documentation."
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "Quelles valeurs de sampling utiliser pour les modèles locaux ?",
+        "content": [
+          "**Partez des valeurs de la fiche du modèle et ne changez qu’un réglage à la fois.** Ollama et llama.cpp ont des valeurs par défaut différentes (tableau ci-dessous) : le même modèle peut donc se comporter différemment d’un outil à l’autre.",
+          "Qwen3 documente des valeurs distinctes pour les modes avec et sans réflexion et déconseille le décodage glouton, qui selon la fiche « can lead to performance degradation and endless repetitions ». La fiche de Qwen3-Coder-30B-A3B-Instruct indique temperature 0.7, top_p 0.8, top_k 20 et repetition_penalty 1.05.",
+          "Une température plus basse rend la sortie plus reproductible, mais une fiche qui met en garde contre le décodage glouton prime sur une règle générale comme « 0 pour les faits ». La doc d’Ollama sur les sorties structurées ne suggère 0 que pour un JSON déterministe."
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "Remarque : repeat_penalty vaut 1.0 (désactivé) dans la référence Modelfile d’Ollama. Les anciens conseils recommandant 1.1 sont un changement à faire vous-même, et seulement si la fiche du modèle ou vos tests le justifient."
+          }
+        ],
+        "rows": [
+          {
+            "Paramètre": "temperature",
+            "Défaut Ollama": "0.8",
+            "Défaut llama.cpp": "0.80",
+            "Fiche Qwen3 (réfl. / non)": "0.6 / 0.7"
+          },
+          {
+            "Paramètre": "top_p",
+            "Défaut Ollama": "0.9",
+            "Défaut llama.cpp": "0.95",
+            "Fiche Qwen3 (réfl. / non)": "0.95 / 0.8"
+          },
+          {
+            "Paramètre": "top_k",
+            "Défaut Ollama": "40",
+            "Défaut llama.cpp": "40",
+            "Fiche Qwen3 (réfl. / non)": "20 / 20"
+          },
+          {
+            "Paramètre": "repeat penalty",
+            "Défaut Ollama": "1.0 (off)",
+            "Défaut llama.cpp": "1.00 (off)",
+            "Fiche Qwen3 (réfl. / non)": "non indiqué"
+          }
+        ],
+        "columns": [
+          "Paramètre",
+          "Défaut Ollama",
+          "Défaut llama.cpp",
+          "Fiche Qwen3 (réfl. / non)"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "Quand les exemples few-shot aident-ils ?",
+        "content": [
+          "**Les exemples aident surtout quand le format de sortie ou l’ensemble des étiquettes est inhabituel, et ils consomment du contexte.** Quelques exemples courts et variés (un cas facile, un cas difficile, un cas limite) montrent un format mieux qu’une longue description. Il n’existe pas de nombre fixe valable pour tous les modèles : commencez avec deux ou trois et comparez au zero-shot sur vos propres entrées de test.",
+          "Chaque exemple consomme du contexte. La documentation d’Aider sur Ollama avertit qu’Ollama ignore sans prévenir ce qui dépasse sa limite de contexte ; vérifiez donc la taille allouée avec `ollama ps` et augmentez-la avec `OLLAMA_CONTEXT_LENGTH` si le prompt est long."
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "Astuce : variez les exemples (un facile, un difficile, un cas limite) plutôt que d’en utiliser trois semblables, et gardez les mêmes termes d’étiquette dans tous les exemples."
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Quelles sont les erreurs courantes de prompt engineering avec les modèles locaux ?",
+        "items": [
+          "**Utiliser les mêmes valeurs de sampling pour tous les modèles.** Ollama, llama.cpp et chaque fiche diffèrent ; lisez la fiche.",
+          "**Laisser le contexte par défaut pour de longs prompts.** Le défaut d’Ollama dépend de la VRAM ; vérifiez-le avec `ollama ps` et définissez `OLLAMA_CONTEXT_LENGTH` si besoin.",
+          "**Écrire à la main les tokens du template de chat.** Laissez le moteur appliquer le template ; ne le remplacez qu’avec `--chat-template` ou un `TEMPLATE` de Modelfile si vous connaissez le format du modèle.",
+          "**Demander du JSON uniquement en prose.** Utilisez le schéma `format` (Ollama) ou `--json-schema` (llama.cpp) et validez le résultat.",
+          "**Changer plusieurs choses à la fois.** Modifiez une variable (formulation, exemples, température, réflexion) et relancez les mêmes entrées de test."
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "Mise en place du test : gardez cinq à dix entrées réelles de votre cru, conservez chaque version du prompt avec ses sorties et comparez les versions sur ces entrées. Cette page n’a exécuté aucun benchmark et n’affirme donc aucun gain de précision."
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Questions fréquentes sur le prompting des LLM locaux",
+        "faqs": [
+          {
+            "q": "Pourquoi un modèle local ignore-t-il mon prompt système ?",
+            "a": "Le message système n’agit que si le template de chat prévoit un emplacement pour lui ; selon la documentation d’Ollama, l’instruction `SYSTEM` est utilisée dans le template « if applicable ». Vérifiez que le modèle est un modèle de chat adapté aux instructions, que le moteur applique son template et que tout le prompt tient dans le contexte. Les modèles de base peuvent ne pas suivre des instructions de type chat."
+          },
+          {
+            "q": "Quelle taille de contexte Ollama utilise-t-il par défaut ?",
+            "a": "Elle dépend de la VRAM : 4k tokens sous 24 GiB, 32k de 24 à 48 GiB et 256k à partir de 48 GiB (docs.ollama.com/context-length). La référence Modelfile indique num_ctx 2048 et la documentation d’Aider décrit aussi un défaut de 2k ; les sources se contredisent donc. Exécutez `ollama ps` pour voir le contexte alloué et définissez `OLLAMA_CONTEXT_LENGTH` pour le modifier."
+          },
+          {
+            "q": "Dois-je utiliser « réfléchis étape par étape » avec les modèles locaux ?",
+            "a": "Seulement si le modèle n’a pas de mode réflexion propre, et seulement si un test sur vos entrées montre un bénéfice. Les modèles à réflexion comme Qwen3 raisonnent avant de répondre, et Ollama l’expose avec l’option `think`. L’article d’origine sur la chaîne de pensée présente son résultat principal sur un modèle de 540 milliards de paramètres ; ne supposez pas le même effet sur de petits modèles."
+          },
+          {
+            "q": "Quels réglages de sampling pour Qwen3 ?",
+            "a": "Selon la fiche Qwen3 : mode réflexion temperature 0.6, top_p 0.95, top_k 20, min_p 0 ; mode sans réflexion temperature 0.7, top_p 0.8, top_k 20, min_p 0. La fiche déconseille le décodage glouton. Consultez la fiche de votre modèle exact, car d’autres familles publient d’autres valeurs."
+          },
+          {
+            "q": "Comment obtenir du JSON valide avec Ollama ?",
+            "a": "Transmettez un schéma JSON dans le champ `format` de `/api/chat` et décrivez aussi le schéma dans le prompt. La documentation d’Ollama recommande les deux, avec une température basse comme 0 pour une sortie déterministe. Le schéma ne fixe que la forme ; validez les valeurs dans votre code."
+          },
+          {
+            "q": "Combien d’exemples few-shot utiliser ?",
+            "a": "Il n’y a pas de nombre fixe. Commencez avec deux ou trois exemples courts et variés, comparez au zero-shot sur cinq à dix entrées de votre cru et n’en ajoutez que si les résultats s’améliorent. Chaque exemple consomme du contexte ; vérifiez que tout le prompt tient."
+          },
+          {
+            "q": "Puis-je réutiliser le même prompt sur différents modèles locaux ?",
+            "a": "Souvent, mais pas toujours. Le template de chat, le comportement de réflexion et les valeurs de sampling recommandées varient selon la famille de modèles ; retestez donc sur le modèle et la quantification exacts que vous utilisez, et après chaque mise à jour du modèle."
+          },
+          {
+            "q": "Est-il sûr d’exposer mon serveur de modèle local au réseau ?",
+            "a": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lectures complémentaires",
+        "items": [
+          "[Le prompting par chaîne de pensée expliqué](/fr/prompt-engineering/chain-of-thought-prompting) -- Raisonnement structuré pour de meilleures sorties.",
+          "[Affiner des LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) -- Quand adapter un modèle au-delà du prompt engineering.",
+          "[RAG local 2026 : génération augmentée par récupération](/fr/local-llms/local-rag-2026) -- Ajouter la récupération de documents à vos prompts.",
+          "[Agents IA locaux avec LangGraph et Ollama](/fr/local-llms/local-ai-agents-langgraph-ollama) -- Les agents utilisent le prompting en interne pour choisir les outils.",
+          "[Installer Ollama](/fr/local-llms/how-to-install-ollama) -- Configurer votre environnement LLM local.",
+          "[Meilleurs LLM open source locaux 2026](/fr/local-llms/top-open-source-models-ollama) -- Choisir un modèle pour vos besoins de prompting."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Ollama : authentification de l’API](https://docs.ollama.com/api/authentication) — authentification de l’API — l’API locale n’exige pas d’authentification.",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE et valeurs par défaut des paramètres (vérifié avec Ollama v0.40.22, publié le 2026-12-05).",
+          "[Ollama context length](https://docs.ollama.com/context-length) — contexte par défaut selon la VRAM et comment le modifier.",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — le champ `format` et les conseils sur les schémas.",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — l’option `think` et `message.thinking`.",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — valeurs de sampling avec et sans réflexion, avertissement sur le décodage glouton.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — valeurs de sampling recommandées.",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — options et valeurs par défaut (le build b13171 de llama.cpp était la dernière version au 2026-12-11).",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — points d’accès du serveur local.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — avertissement sur la limite de contexte d’Ollama.",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — l’article d’origine sur la chaîne de pensée."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Prompt engineering LLM locaux 2026 : templates, sampling",
+      "description": "Prompt engineering pour LLM locaux : templates de chat, prompts système, mode réflexion, sortie JSON et valeurs de sampling selon la doc Ollama.",
+      "url": "https://www.promptquorum.com/fr/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "fr",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Prompt engineering LLM local"
+        },
+        {
+          "@type": "Thing",
+          "name": "Templates de chat"
+        },
+        {
+          "@type": "Thing",
+          "name": "Prompt système Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Sortie structurée schéma JSON"
+        },
+        {
+          "@type": "Thing",
+          "name": "Paramètres de sampling LLM"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            'Les modèles locaux 7B exigent des instructions plus explicites que GPT-5.6. Prompts plus longs, instructions plus claires.',
-            'Le prompting par chaîne de pensées (« Laisse-moi penser étape par étape ») améliore la précision du raisonnement de 10–20%.',
-            'Spécifiez toujours le format de sortie (JSON, Markdown, texte brut). Les sorties non structurées sont imprévisibles.',
-            'Les exemples Few-Shot (1–3) fonctionnent mieux que Zero-Shot pour les modèles locaux. Plus d\'exemples = meilleure cohérence.',
-            'La définition de rôles (« Tu es un expert Python ») améliore les réponses spécifiques au domaine.',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        quickFacts: {
-          id: 'quick-facts',
-          title: 'Faits rapides',
-          items: [
-            '**Amélioration de la précision avec CoT :** 10–20% d\'amélioration sur les tâches de raisonnement',
-            '**Exigence Few-Shot :** 7B local nécessite 3–5 exemples vs API cloud nécessite 1–2',
-            '**Consommation de contexte :** Chaque exemple consomme 50–200 tokens',
-            '**Impact de la température :** Réduire de 0.8 à 0.3 améliore la précision factuelle de 15–25%',
-            '**Différence de taille de modèle :** Les modèles 7B exigent des instructions plus explicites que les modèles 70B',
-            '**Cohérence du format de sortie :** Les spécifications JSON améliorent la fiabilité de 30–40%',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
         },
-        differences: {
-          id: 'differences',
-          title: 'Comment les modèles locaux diffèrent-ils ?',
-          rows: [
-            { 'Aspect': 'Fenêtre de contexte', 'GPT-5.6 (ChatGPT Plus)': '128K tokens', 'Local 7B (Llama 3.1 8B)': '4K–128K tokens', 'Local 70B (Llama 3.3)': '128K tokens' },
-            { 'Aspect': 'Suivi des instructions', 'GPT-5.6 (ChatGPT Plus)': 'Excellent', 'Local 7B (Llama 3.1 8B)': 'Bon avec prompts explicites', 'Local 70B (Llama 3.3)': 'Très bon' },
-            { 'Aspect': 'Apprentissage Few-Shot', 'GPT-5.6 (ChatGPT Plus)': '1–2 exemples', 'Local 7B (Llama 3.1 8B)': '3–5 exemples nécessaires', 'Local 70B (Llama 3.3)': '2–3 exemples' },
-            { 'Aspect': 'Raisonnement', 'GPT-5.6 (ChatGPT Plus)': 'Multi-étapes implicite', 'Local 7B (Llama 3.1 8B)': 'Étape par étape explicite requis', 'Local 70B (Llama 3.3)': 'Implicite modéré' },
-            { 'Aspect': 'Prompt système', 'GPT-5.6 (ChatGPT Plus)': 'Traité par l\'API', 'Local 7B (Llama 3.1 8B)': 'Configurer par outil', 'Local 70B (Llama 3.3)': 'Configurer par outil' },
-            { 'Aspect': 'Température par défaut', 'GPT-5.6 (ChatGPT Plus)': '1.0 (API)', 'Local 7B (Llama 3.1 8B)': '0.8 (défaut Ollama)', 'Local 70B (Llama 3.3)': '0.8 (défaut Ollama)' },
-          ],
-          columns: ['Aspect', 'GPT-5.6 (ChatGPT Plus)', 'Local 7B (Llama 3.1 8B)', 'Local 70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: 'Comment le prompting par chaîne de pensées améliore-t-il la précision ?',
-          content: [
-            '**Le prompting par chaîne de pensées (CoT) demande au LLM de montrer son raisonnement étape par étape avant de répondre.** Cette technique est particulièrement efficace pour les modèles locaux 7B–13B car ils manquent de la capacité de raisonnement implicite des modèles cloud plus grands. Pour un problème mathématique comme « 17 × 24 », les modèles locaux sans CoT devinent souvent mal. Avec un raisonnement explicite étape par étape, ils décomposent le problème et obtiennent 10–20% de précision supérieure.',
-            '**Sans CoT :** « Qu\'est-ce que 17 × 24 ? » → Modèle répond directement, souvent mal.',
-            '**Avec CoT :** « Résous étape par étape : 17 × 24 » → Modèle montre : 17 × 20 = 340, 17 × 4 = 68, total = 408. Plus précis.',
-            'Découvrez comment cette technique s\'étend aux [agents IA locaux qui utilisent le raisonnement en interne](/fr/local-llms/local-ai-agents-langgraph-ollama) pour sélectionner les outils.',
-          ],
-          callouts: [
-            { type: '💡', text: 'Conseil Pro : CoT fonctionne mieux quand vous amorces la sortie avec un raisonnement partiel. Exemple : « Laisse-moi le décomposer étape par étape : d\'abord, je remarque... »' },
-          ],
-          codeBlock: '# Prompt avec CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Le prompting par chaîne de pensées instructe le modèle à décomposer le raisonnement en étapes explicites avant de répondre, améliorant la précision de 10–20% sur les tâches complexes.' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: 'Pourquoi spécifier le format de sortie est-il critique pour les modèles locaux ?',
-          content: [
-            '**Spécifier le format de sortie exact (JSON, Markdown, texte brut) est critique pour les modèles locaux car ils produisent des sorties imprévisibles sans instructions explicites.** Les modèles cloud comme GPT-5.6 peuvent déduire l\'intention de demandes vagues ; les modèles locaux 7B–13B ne le peuvent pas. Pour les [systèmes RAG locaux qui nécessitent une extraction de documents structurée](/fr/local-llms/local-rag-2026), les spécifications de format JSON préviennent les erreurs d\'analyse et augmentent la précision d\'extraction de 30–40%.',
-            '**Exemple :** « Extrais les entités du texte » pourrait retourner du texte narratif au lieu d\'une liste.',
-            '**Mieux :** « Extrais les entités en JSON avec clés : personne, lieu, organisation ».',
-          ],
-          callouts: [
-            { type: '⚠️', text: 'Problème courant : Les modèles locaux refusent parfois de sortir du JSON brut. Ajoute « Sors UNIQUEMENT JSON, pas de clôture markdown » au prompt pour contourner cela.' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: 'Comment l\'attribution de rôles améliore-t-elle les réponses des modèles locaux ?',
-          content: [
-            '**Assigner un rôle spécifique (« Tu es un expert Python avec 10 ans d\'expérience ») améliore dramatiquement les réponses spécifiques au domaine par rapport aux prompts génériques.** Cette technique, appelée prompting de persona, fonctionne en ancrant la génération de réponse du modèle à un domaine d\'expertise spécifique. Les modèles locaux réagissent 15–25% mieux à la définition de rôles que les modèles cloud, car ils manquent de l\'alignement RLHF robuste qui permet aux prompts génériques de fonctionner. Exemples :',
-            '- « Tu es un expert Python » → meilleures explications de code',
-            '- « Tu es un chercheur médical » → réponses biomédicales plus détaillées',
-            '- « Tu es un analyste sceptique » → pensée plus critique',
-            'Combine la définition de rôles avec [fine-tuning pour un alignement de domaine encore plus fort](/fr/local-llms/fine-tuning-local-llms-lora) si tu déploies sur de nombreux cas d\'usage.',
-          ],
-          callouts: [
-            { type: '🎯', text: 'Bonne pratique : La spécificité compte. « Tu es un expert » est faible ; « Tu es un expert Python avec 10 ans d\'expérience backend, focalisé sur les patterns Async/Await » est fort.' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: 'En termes simples, le prompting de persona dit au modèle quel « chapeau » porter en répondant. Un chapeau d\'expert Python produit un code différent (et meilleur) qu\'un chapeau d\'assistant générique.' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: 'Comment définir les prompts système dans Ollama, LM Studio et llama.cpp ?',
-          content: [
-            '**Le prompt système définit le rôle et les contraintes du modèle avant le message de l\'utilisateur, et chaque outil (Ollama, LM Studio, llama.cpp) exige un format différent pour le définir.**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: 'Comment la température et les paramètres d\'échantillonnage impactent-ils la qualité de sortie ?',
-          content: [
-            '**L\'ajustement de la température, top_p et repeat_penalty a plus d\'impact sur la qualité de sortie 7B local que le seul libellé des prompts, et les modèles locaux exigent des paramètres par défaut différents des API cloud.**',
-            '**Insight clé pour les modèles locaux :** La température par défaut d\'Ollama (0.8) est supérieure à celle par défaut d\'OpenAI (1.0 avec nucleus sampling). Réduire la température à 0.3–0.5 améliore considérablement la précision factuelle sur les modèles locaux 7B. Pour les tâches de codage, définissez la température sur 0.1–0.2 et repeat_penalty sur 1.0 (le code nécessite des motifs répétés comme les imports et appels de fonctions).',
-          ],
-          callouts: [
-            { type: '📌', text: 'Point clé : La température est un multiplicateur sur les logits. À 0.0, choisissez toujours le token le plus probable. À 1.0+, le caractère aléatoire augmente. Les modèles locaux se saturent au-dessus de 1.5 de température.' },
-          ],
-          rows: [
-            { 'Paramètre': 'temperature', 'Ce qu\'il contrôle': 'Caractère aléatoire', 'Défaut (Ollama)': '0.8', 'Recommandé': '0.3–0.5 pour factuel, 0.7–0.9 pour créatif' },
-            { 'Paramètre': 'top_p', 'Ce qu\'il contrôle': 'Diversité du vocabulaire', 'Défaut (Ollama)': '0.9', 'Recommandé': '0.8 pour cohérent, 0.95 pour varié' },
-            { 'Paramètre': 'repeat_penalty', 'Ce qu\'il contrôle': 'Évitement de répétition', 'Défaut (Ollama)': '1.1', 'Recommandé': '1.1–1.2 pour chat, 1.0 pour code' },
-          ],
-          columns: ['Paramètre', 'Ce qu\'il contrôle', 'Défaut (Ollama)', 'Recommandé'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: 'Pourquoi les modèles locaux ont-ils besoin de plus d\'exemples Few-Shot que les API cloud ?',
-          content: [
-            '**Fournir 3–5 exemples (apprentissage Few-Shot) aux modèles locaux améliore la cohérence de sortie de 15–25% plus que Zero-Shot, tandis que les modèles cloud ne nécessitent que 1–2 exemples.**',
-            'Les modèles locaux bénéficient de plus d\'exemples car ils ont moins de paramètres et moins de données d\'entraînement diversifiées. L\'apprentissage Few-Shot est une technique d\'apprentissage en contexte qui montre au modèle le motif entrée/sortie attendu avant de lui demander de résoudre la tâche réelle.',
-          ],
-          callouts: [
-            { type: '🛠️', text: 'Conseil d\'implémentation : Variez les exemples (1 facile, 1 moyen, 1 difficile) plutôt que 3 similaires. La diversité améliore la généralisation et évite le surapprentissage sur des motifs spécifiques.' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Erreurs courantes en ingénierie des prompts',
-          items: [
-            '**Prompts verbeux sans structure.** Les instructions divagantes confondent les modèles locaux. Soyez concis et explicite.',
-            '**Ne pas utiliser de chaîne de pensées.** CoT améliore la précision de 10–20%. Toujours inclure pour les tâches de raisonnement.',
-            '**Supposer qu\'un prompt fonctionne pour tous.** Itérez et testez. Les petits changements de mots provoquent de grands changements de sortie.',
-            '**Ignorer le format de sortie.** Sans spécification de format explicite, les sorties sont imprévisibles.',
-            '**Utiliser des définitions de rôles vagues.** « Tu es un expert » est vague. « Tu es un expert Python avec 10 ans d\'expérience » est mieux.',
-          ],
-          callouts: [
-            { type: '📍', text: 'Le sais-tu ? Les prompts les plus efficaces itèrent 3–5 versions. Le prompting de modèle local n\'est pas « une affaire à régler »—les petits perfectionnements se composent en gains de précision significatifs.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'Considérations régionales pour l\'ingénierie des prompts',
-          content: [
-            '**UE (RGPD) :** Lors du déploiement de l\'ingénierie des prompts pour les modèles locaux sur l\'infrastructure EU, assurez-vous que toutes les données d\'entraînement utilisées pour l\'itération des prompts respectent les principes de minimisation des données du RGPD. N\'exportez pas les requêtes des utilisateurs vers des API externes pour tester ; itérez localement.',
-            '**Japon (APPI) :** Les entreprises japonaises utilisant des LLM locaux pour les données clients doivent mettre en œuvre une journalisation d\'audit explicite de tous les prompts et réponses. La qualité du prompt impacte directement la sécurité des données — les prompts mal conçus peuvent exposer des informations sensibles dans les sorties.',
-            '**Chine (Loi sur la sécurité des données 2021) :** Les déploiements locaux d\'LLM en Chine continentale doivent conserver toute l\'inférence, le prompting et le tuning des modèles sur site. Qwen et d\'autres modèles domestiques sont préférés pour assurer la conformité de résidence des données.',
-            '**UE (CNIL) :** La CNIL recommande l\'IA locale pour traiter les données professionnelles sensibles (financières, médicales, juridiques), car elle élimine les transferts de données vers des serveurs externes et améliore le contrôle de la conformité.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Questions fréquemment posées sur le prompting des LLM locaux',
-          faqs: [
-            {
-              q: 'Pourquoi les LLM locaux ont-ils besoin de prompts plus explicites que GPT-5.6 ?',
-              a: 'Les modèles locaux 7B–13B ont moins de paramètres et des données d\'entraînement moins diversifiées que les modèles cloud de pointe comme GPT-5.6 (OpenAI ne publie pas le nombre exact de paramètres de ses modèles actuels). Ils ne peuvent pas déduire les intentions ambiguës aussi bien. Les instructions explicites — format, rôle, raisonnement étape par étape — comblent cette lacune. Le prompting par chaîne de pensées améliore la précision des modèles locaux de 10–20% sur les tâches de raisonnement.',
-            },
-            {
-              q: 'Combien d\'exemples Few-Shot devrais-je inclure dans les prompts pour les LLM locaux ?',
-              a: '3–5 exemples sont optimaux pour les modèles locaux 7B. GPT-5.6 a généralement besoin de seulement 1–2 exemples. Plus d\'exemples améliorent la cohérence mais consomment les tokens de fenêtre de contexte (4K–32K tokens selon le modèle). Pour Llama 3.1 8B avec une fenêtre de contexte 4K, limitez-vous à 3 exemples plus votre tâche. Pour les modèles avec 32K+ contexte, 5 exemples sont sûrs.',
-            },
-            {
-              q: 'Le prompting par chaîne de pensées fonctionne-t-il avec tous les modèles locaux ?',
-              a: 'Le prompting par chaîne de pensées fonctionne avec tout modèle réglé sur instructions (Llama 3.x, Qwen 3, Mistral Small). Les modèles de base (non réglés sur instructions) ne suivent pas fiablement les instructions « pense étape par étape ». Pour les modèles locaux, les phrases CoT comme « Résous étape par étape : » ou « Raisonnement : » au début de la sortie attendue fonctionnent mieux.',
-            },
-            {
-              q: 'Quel format de sortie est le plus fiable pour les LLM locaux ?',
-              a: 'JSON est le format de sortie structuré le plus fiable pour les LLM locaux. Spécifiez le schéma JSON exact dans le prompt : « Réponds UNIQUEMENT avec un objet JSON avec clés : nom, score, raisonnement. » Les en-têtes Markdown (##) sont fiables pour les sections. Évitez de demander XML ou des formats personnalisés — les modèles locaux les gèrent de façon incohérente.',
-            },
-            {
-              q: 'Comment empêcher un LLM local de s\'éloigner du sujet ?',
-              a: 'Ajoute une contrainte explicite au prompt système ou d\'instruction : « Réponds UNIQUEMENT sur [sujet]. Si on te demande autre chose, dis : Je peux seulement aider avec [sujet]. » Pour Ollama, utilise le champ prompt système. Pour llama.cpp, prépends-le comme message système. Ce paramétrage fonctionne significativement mieux sur les modèles locaux 7B que sur les modèles cloud qui ont un alignement RLHF plus fort.',
-            },
-            {
-              q: 'Quelle est la différence entre Zero-Shot et Few-Shot prompting pour les modèles locaux ?',
-              a: 'Zero-Shot ne donne aucun exemple : « Classe cet e-mail comme spam ou non spam. » Few-Shot donne 2–5 exemples étiquetés avant la tâche. Pour les modèles locaux 7B, Few-Shot surpasse constamment Zero-Shot sur les tâches de classification et d\'extraction de 15–25% de précision. Zero-Shot fonctionne bien pour les tâches de génération (résumé, traduction) où le format est moins critique.',
-            },
-            {
-              q: 'Comment puis-je tester et itérer les prompts pour les modèles locaux ?',
-              a: 'Testez sur 5–10 exemples divers. Changez une seule variable à la fois (rôle, format ou instruction CoT). Mesurez la précision ou la cohérence avant/après. Utilise un ensemble de test simple : 2–3 exemples faciles, 2–3 exemples difficiles. Suits quelles versions de prompts fonctionnent le mieux. Itère en cycles de 3–5 variations de prompts. Documente les prompts fonctionnels dans une bibliothèque.',
-            },
-            {
-              q: 'Devrais-je faire de l\'ingénierie des prompts ou du fine-tuning pour une tâche spécifique ?',
-              a: 'Fais d\'abord de l\'ingénierie des prompts (rapide, gratuit, itératif). Si la précision plafonne après 20+ variations de prompts, alors fine-tune. Le fine-tuning nécessite 500+ exemples spécifiques à la tâche et 1–4 heures d\'entraînement, mais produit des gains de 10–20% de précision. Pour les tâches généralistes, l\'ingénierie des prompts suffit généralement. Pour les tâches spécifiques au domaine (médical, juridique, codage), le fine-tuning procure des améliorations durables.',
-            },
-            {
-              q: 'Comment les prompts système diffèrent-ils des instructions utilisateur dans les LLM locaux ?',
-              a: 'Les prompts système définissent le rôle et les contraintes du modèle avant le message de l\'utilisateur et font partie de la structure de requête (dans Ollama, LM Studio ou via API). Les instructions utilisateur font partie de la conversation. Les prompts système définissent le comportement de base et sont plus fiables que d\'intégrer les instructions dans le texte utilisateur. Pour les modèles locaux, un prompt système bien écrit améliore la cohérence de 15–25% car le modèle priorise les contraintes au niveau du système sur le texte au niveau utilisateur.',
-            },
-            {
-              q: 'Puis-je utiliser le même prompt sur différents modèles locaux ?',
-              a: 'Partiellement. La structure CoT basique et les définitions de rôles se transfèrent entre les modèles (Llama, Qwen, Mistral). Cependant, chaque modèle nécessite un ajustement de prompt pour des résultats optimaux. Les modèles Llama réagissent à « Laisse-moi penser étape par étape », tandis que les modèles Qwen préfèrent « D\'abord, je dois... ». Teste ton prompt sur le modèle exact que tu déploies. Les modèles plus grands (70B) sont plus tolérants aux variations de prompt que les modèles plus petits (7B).',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lectures supplémentaires',
-          items: [
-            '[Prompting par chaîne de pensées expliqué](/fr/prompt-engineering/chain-of-thought-prompting) -- Raisonnement structuré pour de meilleures sorties.',
-            '[Fine-tuning des LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) -- Quand adapter les modèles au-delà de l\'ingénierie des prompts.',
-            '[RAG local 2026 : Génération augmentée par récupération](/fr/local-llms/local-rag-2026) -- Augmente les prompts avec récupération de documents pour un meilleur contexte.',
-            '[Agents IA locaux avec LangGraph & Ollama](/fr/local-llms/local-ai-agents-langgraph-ollama) -- Les agents utilisent le prompting en interne pour la sélection d\'outils.',
-            '[Comment installer Ollama](/fr/local-llms/how-to-install-ollama) -- Configure ton environnement LLM local.',
-            '[Meilleurs LLM open-source locaux 2026](/fr/local-llms/top-open-source-models-ollama) -- Choisis le bon modèle pour tes besoins de prompting.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            '[Papier Chain-of-Thought Prompting (Wei et al.)](https://arxiv.org/abs/2201.11903) — Recherche séminale sur le raisonnement par instructions étape par étape.',
-            '[Guide d\'ingénierie des prompts (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) — Collection complète de techniques de prompting et de meilleures pratiques.',
-            '[Référence Ollama Modelfile](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) — Documentation officielle pour les prompts système, les paramètres (température, top_p, repeat_penalty) et la création de modèles personnalisés.',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'Ingénierie des prompts pour LLM locaux 2026 : Chaîne de pensées, Few-Shot et Prompts système',
-        description: 'Le prompting par chaîne de pensées améliore la précision 7B de 10–20%. Few-Shot (3–5 exemples) surpasse Zero-Shot de 15–25%. Formats de prompt système pour Ollama, LM Studio et llama.cpp inclus.',
-        url: 'https://www.promptquorum.com/fr/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'fr',
-        datePublished: '2026-04-04',
-        dateModified: '2026-04-25',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'Ingénierie des prompts LLM local' },
-          { '@type': 'Thing', name: 'Prompting par chaîne de pensées' },
-          { '@type': 'Thing', name: 'Prompt système Ollama' },
-          { '@type': 'Thing', name: 'Apprentissage Few-Shot modèles locaux' },
-          { '@type': 'Thing', name: 'Température top_p LLM local' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Comment définir un prompt système dans Ollama',
-        inLanguage: 'fr',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Crée une Modelfile avec instruction SYSTEM', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: 'Ajoute les paramètres de température et d\'échantillonnage', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: 'Enregistre le modèle personnalisé', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: 'Exécute le modèle configuré', text: 'ollama run python-expert' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'fr',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Pourquoi les LLM locaux ont-ils besoin de prompts plus explicites que GPT-5.6 ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Les modèles locaux 7B–13B ont moins de paramètres et des données d\'entraînement moins diversifiées que les modèles cloud de pointe comme GPT-5.6 (OpenAI ne publie pas le nombre exact de paramètres de ses modèles actuels). Ils ne peuvent pas déduire les intentions ambiguës aussi bien. Les instructions explicites — format, rôle, raisonnement étape par étape — comblent cette lacune. Le prompting par chaîne de pensées améliore la précision des modèles locaux de 10–20% sur les tâches de raisonnement.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Combien d\'exemples Few-Shot devrais-je inclure dans les prompts pour les LLM locaux ?',
-            acceptedAnswer: { '@type': 'Answer', text: '3–5 exemples sont optimaux pour les modèles locaux 7B. GPT-5.6 a généralement besoin de seulement 1–2 exemples. Plus d\'exemples améliorent la cohérence mais consomment les tokens de fenêtre de contexte (4K–128K tokens selon le modèle). Pour Llama 3.1 8B avec une fenêtre de contexte 4K, limitez-vous à 3 exemples plus votre tâche. Pour les modèles avec 32K+ contexte, 5 exemples sont sûrs.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Le prompting par chaîne de pensées fonctionne-t-il avec tous les modèles locaux ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Le prompting par chaîne de pensées fonctionne avec tout modèle réglé sur instructions (Llama 3.x, Qwen 3, Mistral Small). Les modèles de base ne suivent pas fiablement les instructions « pense étape par étape ». Pour les modèles locaux, les phrases CoT comme « Résous étape par étape : » ou « Raisonnement : » au début de la sortie attendue fonctionnent mieux.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Quel format de sortie est le plus fiable pour les LLM locaux ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'JSON est le format de sortie structuré le plus fiable pour les LLM locaux. Spécifiez le schéma JSON exact dans le prompt. Les en-têtes Markdown (##) sont fiables pour les sections. Évitez de demander XML ou des formats personnalisés — les modèles locaux les gèrent de façon incohérente.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Comment empêcher un LLM local de s\'éloigner du sujet ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Ajoute une contrainte explicite au prompt système ou d\'instruction : « Réponds UNIQUEMENT sur [sujet]. Si on te demande autre chose, dis : Je peux seulement aider avec [sujet]. » Pour Ollama, utilise le champ prompt système. Pour llama.cpp, prépends-le comme message système. Ce paramétrage fonctionne significativement mieux sur les modèles locaux 7B que sur les modèles cloud qui ont un alignement RLHF plus fort.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Quelle est la différence entre Zero-Shot et Few-Shot prompting pour les modèles locaux ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Zero-Shot ne donne aucun exemple ; Few-Shot donne 2–5 exemples étiquetés avant la tâche. Pour les modèles locaux 7B, Few-Shot surpasse constamment Zero-Shot sur les tâches de classification et d\'extraction de 15–25% de précision. Zero-Shot fonctionne bien pour les tâches de génération comme la résumé.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Comment puis-je tester et itérer les prompts pour les modèles locaux ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Testez sur 5–10 exemples divers. Changez une seule variable à la fois (rôle, format ou instruction CoT). Mesurez la précision ou la cohérence avant/après. Utilisez 2–3 exemples faciles et 2–3 exemples difficiles. Suivez quelles versions de prompts fonctionnent le mieux. Itérez en cycles de 3–5 variations de prompts et documentez les prompts fonctionnels.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Devrais-je faire de l\'ingénierie des prompts ou du fine-tuning pour une tâche spécifique ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Fais d\'abord de l\'ingénierie des prompts (rapide, gratuit, itératif). Si la précision plafonne après 20+ variations de prompts, alors fine-tune. Le fine-tuning nécessite 500+ exemples spécifiques à la tâche et 1–4 heures d\'entraînement. Pour les tâches généralistes, l\'ingénierie des prompts suffit généralement. Pour les tâches spécifiques au domaine (médical, juridique, codage), le fine-tuning procure des améliorations durables.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Comment les prompts système diffèrent-ils des instructions utilisateur dans les LLM locaux ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Les prompts système définissent le rôle et les contraintes du modèle avant le message de l\'utilisateur et font partie de la structure de requête (dans Ollama, LM Studio ou via API). Les instructions utilisateur font partie de la conversation. Les prompts système définissent le comportement de base et sont plus fiables que d\'intégrer les instructions dans le texte utilisateur. Pour les modèles locaux, un prompt système bien écrit améliore la cohérence de 15–25% car le modèle priorise les contraintes au niveau du système sur le texte au niveau utilisateur.' },
-          },
-          {
-            '@type': 'Question',
-            name: 'Puis-je utiliser le même prompt sur différents modèles locaux ?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Partiellement. La structure CoT basique et les définitions de rôles se transfèrent entre les modèles (Llama, Qwen, Mistral). Cependant, chaque modèle nécessite un ajustement de prompt pour des résultats optimaux. Les modèles Llama réagissent à « Laisse-moi penser étape par étape », tandis que les modèles Qwen préfèrent « D\'abord, je dois... ». Teste ton prompt sur le modèle exact que tu déploies. Les modèles plus grands (70B) sont plus tolérants aux variations de prompt que les modèles plus petits (7B).' },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'Techniques d\'ingénierie des prompts pour LLM locaux',
-        inLanguage: 'fr',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Prompting par chaîne de pensées',
-            description: 'Demande au modèle de raisonner étape par étape avant de répondre. Améliore la précision de 10–20% sur les tâches de raisonnement pour les modèles 7B–13B locaux.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Formatage structuré des sorties',
-            description: 'Spécifiez le format de sortie exact (schéma JSON, structure Markdown). Requis pour des réponses structurées fiables des modèles locaux.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Exemples Few-Shot',
-            description: 'Fournissez 3–5 exemples étiquetés avant la tâche. Améliore la précision des tâches de classification et d\'extraction de 15–25% vs Zero-Shot pour les modèles locaux.',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: 'Définition de rôles',
-            description: 'Assignez un rôle spécifique (« Tu es un expert Python avec 10 ans d\'expérience »). Améliore la qualité des réponses spécifiques au domaine.',
-          },
-        ],
-      },
-    },
-    ja: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: '高度なテクニック',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-ja.webp',
-      title: 'ローカルLLM向けプロンプトエンジニアリング2026：CoT＆Few-Shot',
-      seoTitle: 'ローカルLLM向けプロンプトエンジニアリング2026：CoT＆Few-Shot',
-      intro: 'ローカルの7B～13Bモデルは、GPT-5.6やClaudeとは異なる方法でプロンプトに応答します。明示的な構造、より明確な指示、クラウドモデルが1～2個必要とするところで3～5個のFew-Shotサンプルが必要です。2026年4月現在、実証済みのテクニックには思考の連鎖プロンプティング（+10～20%精度向上）、ロール定義、構造化された出力フォーマット（JSON）、およびOllamaとLM StudioでのシステムプロンプトDiagramが含まれています。',
-      metaDescription: '思考の連鎖によるプロンプティングで7B精度が10～20%向上。Few-Shot（3～5例）がZero-Shotを15～25%上回ります。OllamaとLM Studioのシステムプロンプトガイド。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-04-25',
-      leadAnswerBlock: '**ローカルLLM（7B-13Bモデル）はクラウドAPIとは異なる方法でプロンプトに応答します。明示的な構造、より明確な指示、および文脈内学習への依存性が低いことが必要です。**',
-      audience: 'コンシューマーハードウェアで最初のローカルLLMを実行する初心者',
-      readTime: '11分で読める',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: '重要ポイント', anchor: '#key-takeaways' },
-        { label: '重要な事実', anchor: '#quick-facts' },
-        { label: 'ローカルモデルとクラウドLLMの違い', anchor: '#differences' },
-        { label: '思考の連鎖によるプロンプティング', anchor: '#chain-of-thought' },
-        { label: '出力形式の指定', anchor: '#structured-output' },
-        { label: 'ロール割り当て', anchor: '#roles' },
-        { label: 'ツール別システムプロンプト', anchor: '#system-prompt-formats' },
-        { label: '温度とサンプリングパラメータ', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot vs. Zero-Shot', anchor: '#few-shot' },
-        { label: '一般的なエラー', anchor: '#common-mistakes' },
-        { label: '地域別の考慮事項', anchor: '#regional-context' },
-        { label: 'よくある質問', anchor: '#faq' },
-        { label: '関連トピック', anchor: '#related-reading' },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            'ローカル7Bモデルは、GPT-5.6より明示的なガイダンスが必要です。より長いプロンプト、より明確な指示。',
-            '思考の連鎖（「ステップバイステップで考えさせる」）は、推論精度を10～20%向上させます。',
-            '常に出力形式を指定してください（JSON、Markdown、プレーンテキスト）。構造化されていない出力は予測不可能です。',
-            'Few-Shotサンプル（1～3個）はローカルモデルでZero-Shotより優れています。サンプル数が多いほど一貫性が向上します。',
-            'ロール定義（「Pythonのエキスパートです」）は、ドメイン固有の応答を改善します。',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: '重要な事実',
-          items: [
-            '**CoTによる精度向上：** 推論タスクで10～20%の改善',
-            '**Few-Shot要件：** ローカル7Bは3～5個の例が必要 vs クラウドAPIは1～2個',
-            '**コンテキスト消費：** 各サンプルは50～200トークンを消費',
-            '**温度の影響：** 0.8から0.3に低下させると、事実の精度が15～25%向上',
-            '**モデルサイズの違い：** 7Bモデルは70Bモデルより明示的なガイダンスが必要',
-            '**出力形式の一貫性：** JSON仕様は信頼性を30～40%向上させます',
-          ],
-        },
-        differences: {
-          id: 'differences',
-          title: 'ローカルモデルはどのように異なりますか？',
-          rows: [
-            { 'アスペクト': 'コンテキストウィンドウ', 'GPT-5.6 (ChatGPT Plus)': '128Kトークン', 'ローカル7B (Llama 3.1 8B)': '4K～128Kトークン', 'ローカル70B (Llama 3.3)': '128Kトークン' },
-            { 'アスペクト': '指示の遵守', 'GPT-5.6 (ChatGPT Plus)': '優秀', 'ローカル7B (Llama 3.1 8B)': '明示的なプロンプトで良好', 'ローカル70B (Llama 3.3)': '非常に良好' },
-            { 'アスペクト': 'Few-Shot学習', 'GPT-5.6 (ChatGPT Plus)': '1～2例', 'ローカル7B (Llama 3.1 8B)': '3～5例が必要', 'ローカル70B (Llama 3.3)': '2～3例' },
-            { 'アスペクト': '推論', 'GPT-5.6 (ChatGPT Plus)': 'マルチステップ暗黙的', 'ローカル7B (Llama 3.1 8B)': 'ステップバイステップ明示的に必要', 'ローカル70B (Llama 3.3)': '中程度の暗黙的' },
-            { 'アスペクト': 'システムプロンプト', 'GPT-5.6 (ChatGPT Plus)': 'APIで処理', 'ローカル7B (Llama 3.1 8B)': 'ツール別に設定', 'ローカル70B (Llama 3.3)': 'ツール別に設定' },
-            { 'アスペクト': 'デフォルト温度', 'GPT-5.6 (ChatGPT Plus)': '1.0 (API)', 'ローカル7B (Llama 3.1 8B)': '0.8 (Ollamaデフォルト)', 'ローカル70B (Llama 3.3)': '0.8 (Ollamaデフォルト)' },
-          ],
-          columns: ['アスペクト', 'GPT-5.6 (ChatGPT Plus)', 'ローカル7B (Llama 3.1 8B)', 'ローカル70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: '思考の連鎖によるプロンプティングは精度をどのように改善しますか？',
-          content: [
-            '**思考の連鎖（CoT）プロンプティングは、LLMに回答する前にステップバイステップで推論を示すよう求めます。** このテクニックは、より大きなクラウドモデルの暗黙的な推論能力が不足しているローカルの7B～13Bモデルに特に効果的です。「17 × 24」のような数学的問題の場合、CoTのないローカルモデルはしばしば間違った推測をします。明示的なステップバイステップの推論があれば、問題を部分に分解して精度を10～20%向上させます。',
-            '**CoTなし：** 「17 × 24は何ですか？」→ モデルが直接回答、多くの場合間違い。',
-            '**CoTあり：** 「ステップバイステップで解いてください：17 × 24」→ モデルが表示：17 × 20 = 340、17 × 4 = 68、合計= 408。より正確です。',
-            '[ローカルAIエージェントがツール選択のために内部的に推論を使用する](/ja/local-llms/local-ai-agents-langgraph-ollama)方法を学びます。',
-          ],
-          callouts: [
-            { type: '💡', text: 'プロのヒント：CoTは部分的な推論で出力をプライミングするときに最も効果的です。例：「これをステップバイステップで分解しましょう。まず、私は注目します...」' },
-          ],
-          codeBlock: '# Prompt with CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: '思考の連鎖プロンプティングは、回答する前に推論を明示的なステップに分解するようモデルに指示し、複雑なタスクで精度を10～20%向上させます。' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: 'ローカルモデルでは出力形式の指定が重要なのはなぜですか？',
-          content: [
-            '**正確な出力形式（JSON、Markdown、プレーンテキスト）を指定することは、ローカルモデルが明示的な指示なしに予測不可能な出力を生成するため、ローカルモデルにとって重要です。** GPT-5.6のようなクラウドモデルは、あいまいなリクエストから意図を推測できます。ローカル7B～13Bモデルはそうできません。[構造化されたドキュメント抽出が必要なローカルRAGシステム](/ja/local-llms/local-rag-2026)では、JSON形式の仕様がパースエラーを防ぎ、抽出精度を30～40%向上させます。',
-            '**例：** 「テキストからエンティティを抽出する」はリストではなくナラティブテキストを返す可能性があります。',
-            '**より良い：** 「エンティティをJSONで抽出します。キー：person、location、organization」。',
-          ],
-          callouts: [
-            { type: '⚠️', text: '一般的な問題：ローカルモデルは時々生のJSONの出力を拒否します。これをバイパスするために、プロンプトに「出力はJSONのみ、マークダウンフェンスなし」を追加してください。' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: 'ロール割り当てはローカルモデルの応答をどのように改善しますか？',
-          content: [
-            '**特定のロール（「10年の経験を持つPythonエキスパート」）を割り当てることは、一般的なプロンプトと比較してドメイン固有の応答を劇的に改善します。** ペルソナプロンプティングと呼ばれるこのテクニックは、モデルの応答生成を特定の専門知識ドメインに固定することで機能します。ローカルモデルはクラウドモデルよりもロール定義に15～25%良く応答します。これは、一般的なプロンプトが機能することを可能にする堅牢なRLHFアラインメントが不足しているためです。例：',
-            '- 「Pythonエキスパートです」→ より優れたコード説明',
-            '- 「医学研究者です」→ より詳細なバイオメディカル応答',
-            '- 「懐疑的なアナリストです」→ より批判的思考',
-            '[ドメインアライメントを強化するためのファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora)と組み合わせて、多くのユースケースをデプロイしている場合。',
-          ],
-          callouts: [
-            { type: '🎯', text: 'ベストプラクティス：具体性が重要です。「エキスパートです」は弱い；「10年のバックエンド経験を持つPythonエキスパート、Async/Awaitパターンに焦点を当てている」は強い。' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: '簡単に言えば、ペルソナプロンプティングはモデルに回答するときにどの「帽子」をかぶるかを伝えます。Pythonエキスパート帽子は一般的なアシスタント帽子とは異なる（そしてより良い）コードを生成します。' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: 'Ollama、LM Studio、llama.cppでシステムプロンプトを設定するにはどうすればよいですか？',
-          content: [
-            '**システムプロンプトは、ユーザーのメッセージの前にモデルのロールと制約を定義し、各ツール（Ollama、LM Studio、llama.cpp）はそれを設定するために異なる形式を必要とします。**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: '温度とサンプリングパラメータは出力品質にどのように影響しますか？',
-          content: [
-            '**温度、top_p、repeat_penaltyのチューニングは、プロンプト表現だけより、ローカル7B出力品質に大きな影響を与え、ローカルモデルはクラウドAPIとは異なるデフォルトが必要です。**',
-            '**ローカルモデルの重要な洞察：** Ollamaのデフォルト温度（0.8）はOpenAIのAPIデフォルト（ヌクレウスサンプリング付き1.0）より高い。温度を0.3～0.5に低下させることは、ローカル7Bモデルの事実精度を劇的に改善します。コーディングタスクの場合、温度を0.1～0.2に、repeat_penaltyを1.0に設定します（コードはインポートや関数呼び出しのような繰り返しパターンが必要）。',
-          ],
-          callouts: [
-            { type: '📌', text: '重要ポイント：温度はロジットの乗数です。0.0では常に最も可能性の高いトークンを選択します。1.0+では、ランダム性が増加します。ローカルモデルは1.5温度以上で飽和します。' },
-          ],
-          rows: [
-            { 'パラメータ': 'temperature', '何を制御するか': 'ランダム性', 'デフォルト (Ollama)': '0.8', '推奨': '事実は0.3～0.5、創造的は0.7～0.9' },
-            { 'パラメータ': 'top_p', '何を制御するか': '語彙の多様性', 'デフォルト (Ollama)': '0.9', '推奨': '一貫性は0.8、変動は0.95' },
-            { 'パラメータ': 'repeat_penalty', '何を制御するか': '繰り返し回避', 'デフォルト (Ollama)': '1.1', '推奨': 'チャットは1.1～1.2、コードは1.0' },
-          ],
-          columns: ['パラメータ', '何を制御するか', 'デフォルト (Ollama)', '推奨'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: 'ローカルモデルはクラウドAPIより多くのFew-Shotサンプルが必要なのはなぜですか？',
-          content: [
-            '**3～5個のサンプル（Few-Shot学習）をローカルモデルに提供することは、Zero-Shotより出力一貫性を15～25%向上させ、クラウドモデルは1～2個のサンプルのみ必要です。**',
-            'ローカルモデルはパラメータが少なく、トレーニングデータが多様でないため、より多くのサンプルから恩恵を受けます。Few-Shot学習は、モデルに実際のタスクを解くよう求める前に、予想される入出力パターンを示す文脈内学習テクニックです。',
-          ],
-          callouts: [
-            { type: '🛠️', text: '実装のヒント：3つの類似例より、サンプルを変動させます（1つ簡単、1つ中程度、1つ難しい）。多様性は一般化を改善し、特定のパターンへの過学習を防止します。' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'プロンプトエンジニアリングの一般的なエラー',
-          items: [
-            '**構造のない冗長なプロンプト。** ダラダラとした指示はローカルモデルを混乱させます。簡潔で明示的にしてください。',
-            '**思考の連鎖を使用しない。** CoTは精度を10～20%向上させます。推論タスクでは常に含めてください。',
-            '**1つのプロンプトがすべてに対応すると仮定する。** 反復してテストしてください。わずかな単語の変更で大きな出力の変化が発生します。',
-            '**出力形式を無視する。** 明示的な形式指定なしでは、出力は予測不可能です。',
-            '**あいまいなロール定義を使用する。** 「エキスパートです」はあいまい。「10年の経験を持つPythonエキスパート」がより優れています。',
-          ],
-          callouts: [
-            { type: '📍', text: 'ご存知ですか？最も効果的なプロンプトは3～5バージョンを反復処理します。ローカルモデルのプロンプティングは「セットして忘れる」ではありません—小さな改善は重大な精度向上に複合します。' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: 'プロンプトエンジニアリングの地域別の考慮事項',
-          content: [
-            '**日本（METI AI Governance 2024）：** エンタープライズAIデプロイメント用に、METI AI Governance 2024フレームワークを遵守してください。ローカルLLMは、日本の企業が規制要件を満たしながらプロンプトエンジニアリングを実行するのに役立ちます。プロンプト品質は、エンタープライズ展開における精度と信頼性に直結します。',
-            '**東アジア/APAC（データ局所化）：** データ境界フレームワークに準拠する東南アジアとAPAC地域では、ローカルLLMが最適です。プロンプトエンジニアリングは、ローカルサーバーで反復処理でき、データを地域外に移動させません。',
-            '**エンタープライズ展開（信頼性と監査）：** 金融機関、医療機関、法務機関では、完全な監査ログと説明可能性のために、プロンプトエンジニアリングはローカルで文書化する必要があります。すべてのプロンプト反復とモデル出力は、内部アーカイブに記録してください。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'ローカルLLMプロンプティングについてよくある質問',
-          faqs: [
-            {
-              q: 'ローカルLLMがGPT-5.6より明示的なプロンプトを必要とするのはなぜですか？',
-              a: 'ローカル7B～13Bモデルはパラメータが少なく、GPT-5.6のような最先端クラウドモデルよりトレーニングデータの多様性が低いです（OpenAIは現行モデルの正確なパラメータ数を公開していません）。彼らはあいまいな意図を推測できません。明示的な指示（形式、ロール、ステップバイステップの推論）がこのギャップを補償します。思考の連鎖プロンプティングは、推論タスクでローカルモデルの精度を10～20%向上させます。',
-            },
-            {
-              q: 'ローカルLLMのプロンプトに何個のFew-Shotサンプルを含める必要がありますか？',
-              a: 'ローカル7Bモデルでは3～5個のサンプルが最適です。GPT-5.6は通常1～2個のサンプルのみが必要です。より多くのサンプルは一貫性を改善しますが、コンテキストウィンドウトークンを消費します（モデルによって4K～32Kトークン）。4Kコンテキストウィンドウを持つLlama 3.1 8Bの場合、3つのサンプル+タスクに制限してください。32K+コンテキストを持つモデルの場合、5個のサンプルは安全です。',
-            },
-            {
-              q: 'すべてのローカルモデルで思考の連鎖プロンプティングが機能しますか？',
-              a: '思考の連鎖は、指示調整されたモデル（Llama 3.x、Qwen 3、Mistral Small）で機能します。ベースモデル（指示調整なし）は「ステップバイステップで考える」という指示に確実に従いません。ローカルモデルでは、「ステップバイステップで解く：」または「推論：」のようなCoTフレーズが期待される出力の開始に最適に機能します。',
-            },
-            {
-              q: 'ローカルLLMではどの出力形式が最も信頼性がありますか？',
-              a: 'JSONはローカルLLMの最も信頼性の高い構造化出力フォーマットです。プロンプトで正確なJSONスキーマを指定してください：「回答はJSONオブジェクトのみで、キー：名前、スコア、推論」。Markdownヘッダー（##）はセクションに対して信頼性があります。XMLまたはカスタム形式を要求することを避けてください—ローカルモデルは一貫性のないのに対応します。',
-            },
-            {
-              q: 'ローカルLLMがトピックから外れないようにするにはどうすればよいですか？',
-              a: 'システムまたはインストラクションプロンプトに明示的な制約を追加してください：「[トピック]についてのみ回答してください。別のことを聞かれた場合は、「[トピック]についてのみ手伝えます」と言ってください。」Ollamaの場合、システムプロンプトフィールドを使用してください。llama.cppの場合、システムメッセージとして前に置いてください。この境界設定は、強いRLHFアラインメントを持つクラウドモデルよりローカル7Bモデルで大幅に優れています。',
-            },
-            {
-              q: 'ローカルモデルのZero-ShotとFew-Shotプロンプティングの違いは何ですか？',
-              a: 'Zero-Shotは例がありません：「このメールをスパムまたはスパム以外に分類してください」。Few-Shotはタスクの前に2～5個のラベル付き例を提供します。ローカル7Bモデルでは、Few-Shotは分類とキャッシング・キャッシング・キャッシングのタスクで、15～25%の精度でZero-Shotを一貫して上回ります。Zero-Shotは生成タスク（要約、翻訳）に対して機能します。ここで形式は重要ではありません。',
-            },
-            {
-              q: 'ローカルモデルのプロンプトをテストして反復するにはどうすればよいですか？',
-              a: '5～10個の異なる例でテストしてください。一度に1つの変数（ロール、形式、またはCoT指示）を変更してください。変更前/後に精度または一貫性を測定してください。単純なテストセットを使用してください：2～3個の簡単な例、2～3個の難しい例。どのプロンプトバージョンが最適に機能するかを追跡してください。3～5プロンプト変動のサイクルで反復してください。プロンプトライブラリで機能するプロンプトをドキュメント化してください。',
-            },
-            {
-              q: '特定のタスクに対してプロンプトエンジニアリングを実行する必要がありますか、またはファインチューニングを実行する必要がありますか？',
-              a: 'まずプロンプトエンジニアリングを実行してください（高速、無料、反復可能）。20以上のプロンプト変動の後に精度がプラトーに達した場合、ファインチューニングを実行してください。ファインチューニングには500以上のタスク固有の例と1～4時間のトレーニング時間が必要です。汎用タスクの場合、プロンプトエンジニアリングは通常十分です。ドメイン固有のタスク（医療、法務、コーディング）の場合、ファインチューニングは永続的な改善をもたらします。',
-            },
-            {
-              q: 'ローカルLLMではシステムプロンプトとユーザー指示はどのように異なりますか？',
-              a: 'システムプロンプトは、ユーザーメッセージの前にモデルのロールと制約を定義し、リクエスト構造の一部です（Ollama、LM Studio、またはAPI経由）。ユーザー指示は会話の一部です。システムプロンプトは基本的な動作を設定し、ユーザーテキストに指示を埋め込むより信頼性があります。ローカルモデルの場合、よく書かれたシステムプロンプトは、モデルがシステムレベルの制約を優先するため、一貫性を15～25%向上させます。',
-            },
-            {
-              q: '異なるローカルモデル間で同じプロンプトを使用できますか？',
-              a: '部分的に。基本的なCoT構造とロール定義はモデル（Llama、Qwen、Mistral）間で転送されます。ただし、各モデルは最適な結果を得るためにプロンプト調整が必要です。Llamaモデルは「ステップバイステップで考えさせる」に応答し、Qwenモデルは「最初に、私は...」を好みます。デプロイする正確なモデルでプロンプトをテストしてください。大きなモデル（70B）はプロンプト変動に対して小さなモデル（7B）より許容性があります。',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '関連トピック',
-          items: [
-            '[思考の連鎖プロンプティングの説明](/ja/prompt-engineering/chain-of-thought-prompting) -- より良い出力のための構造化推論。',
-            '[LoRAを使用したローカルLLMのファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora) -- プロンプトエンジニアリングを超えてモデルを適応させるとき。',
-            '[ローカルRAG 2026：取得拡張生成](/ja/local-llms/local-rag-2026) -- より優れたコンテキストのためにドキュメント取得でプロンプトを拡張します。',
-            '[LangGraph＆OllamaのローカルAIエージェント](/ja/local-llms/local-ai-agents-langgraph-ollama) -- エージェントはツール選択のために内部的にプロンプティングを使用します。',
-            '[Ollamaをインストールする方法](/ja/local-llms/how-to-install-ollama) -- ローカルLLM環境をセットアップしてください。',
-            '[2026年最高のオープンソースローカルLLM](/ja/local-llms/top-open-source-models-ollama) -- プロンプティングニーズに適したモデルを選択してください。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'ソース',
-          items: [
-            '[Chain-of-Thought Prompting Paper (Wei et al.)](https://arxiv.org/abs/2201.11903) -- ステップバイステップの指示による推論に関する基礎的な研究。',
-            '[Prompt Engineering Guide (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) -- プロンプティングテクニックとベストプラクティスの包括的なコレクション。',
-            '[Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) -- システムプロンプト、パラメータ（温度、top_p、repeat_penalty）、カスタムモデル作成の公式ドキュメント。',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: 'ローカルLLM向けプロンプトエンジニアリング2026：思考の連鎖、Few-Shot、システムプロンプト',
-        description: '思考の連鎖によるプロンプティングで7B精度が10～20%向上。Few-Shot（3～5例）がZero-Shotを15～25%上回ります。Ollama、LM Studio、llama.cpp用のシステムプロンプト形式を含みます。',
-        url: 'https://www.promptquorum.com/ja/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'ja',
-        datePublished: '2026-04-04',
-        dateModified: '2026-04-25',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: 'ローカルLLMプロンプトエンジニアリング' },
-          { '@type': 'Thing', name: '思考の連鎖プロンプティング' },
-          { '@type': 'Thing', name: 'Ollamaシステムプロンプト' },
-          { '@type': 'Thing', name: 'ローカルモデルFew-Shot学習' },
-          { '@type': 'Thing', name: 'ローカルLLMの温度top_p' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Ollamaでシステムプロンプトを設定する方法',
-        inLanguage: 'ja',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'SYSTEM命令でModelfileを作成する', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: '温度とサンプリングパラメータを追加する', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: 'カスタムモデルを登録する', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: '設定されたモデルを実行する', text: 'ollama run python-expert' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ja',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'ローカルLLMがGPT-5.6より明示的なプロンプトを必要とするのはなぜですか？',
-            acceptedAnswer: { '@type': 'Answer', text: 'ローカル7B～13Bモデルはパラメータが少なく、GPT-5.6のような最先端クラウドモデルよりトレーニングデータの多様性が低いです（OpenAIは現行モデルの正確なパラメータ数を公開していません）。彼らはあいまいな意図を推測できません。明示的な指示（形式、ロール、ステップバイステップの推論）がこのギャップを補償します。思考の連鎖プロンプティングは、推論タスクでローカルモデルの精度を10～20%向上させます。' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ローカルLLMのプロンプトに何個のFew-Shotサンプルを含める必要がありますか？',
-            acceptedAnswer: { '@type': 'Answer', text: 'ローカル7Bモデルでは3～5個のサンプルが最適です。GPT-5.6は通常1～2個のサンプルのみが必要です。より多くのサンプルは一貫性を改善しますが、コンテキストウィンドウトークンを消費します（モデルによって4K～128Kトークン）。4Kコンテキストウィンドウを持つLlama 3.1 8Bの場合、3つのサンプル+タスクに制限してください。32K+コンテキストを持つモデルの場合、5個のサンプルは安全です。' },
-          },
-          {
-            '@type': 'Question',
-            name: 'すべてのローカルモデルで思考の連鎖プロンプティングが機能しますか？',
-            acceptedAnswer: { '@type': 'Answer', text: '思考の連鎖は、指示調整されたモデル（Llama 3.x、Qwen 3、Mistral Small）で機能します。ベースモデルは「ステップバイステップで考える」という指示に確実に従いません。ローカルモデルでは、「ステップバイステップで解く：」または「推論：」のようなCoTフレーズが期待される出力の開始に最適に機能します。' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ローカルLLMではどの出力形式が最も信頼性がありますか？',
-            acceptedAnswer: { '@type': 'Answer', text: 'JSONはローカルLLMの最も信頼性の高い構造化出力フォーマットです。プロンプトで正確なJSONスキーマを指定してください。Markdownヘッダー（##）はセクションに対して信頼性があります。XMLまたはカスタム形式を要求することを避けてください—ローカルモデルは一貫性のないのに対応します。' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ローカルLLMがトピックから外れないようにするにはどうすればよいですか？',
-            acceptedAnswer: { '@type': 'Answer', text: 'システムまたはインストラクションプロンプトに明示的な制約を追加してください：「[トピック]についてのみ回答してください。別のことを聞かれた場合は、「[トピック]についてのみ手伝えます」と言ってください。」Ollamaの場合、システムプロンプトフィールドを使用してください。llama.cppの場合、システムメッセージとして前に置いてください。この境界設定は、強いRLHFアラインメントを持つクラウドモデルよりローカル7Bモデルで大幅に優れています。' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ローカルモデルのZero-ShotとFew-Shotプロンプティングの違いは何ですか？',
-            acceptedAnswer: { '@type': 'Answer', text: 'Zero-Shotは例がありません。Few-Shotはタスクの前に2～5個のラベル付き例を提供します。ローカル7Bモデルでは、Few-Shotは分類と抽出タスクで15～25%の精度でZero-Shotを一貫して上回ります。Zero-Shotは生成タスク（要約、翻訳）に対して機能します。' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ローカルモデルのプロンプトをテストして反復するにはどうすればよいですか？',
-            acceptedAnswer: { '@type': 'Answer', text: '5～10個の異なる例でテストしてください。一度に1つの変数を変更してください。変更前/後に精度または一貫性を測定してください。2～3個の簡単な例と2～3個の難しい例を使用してください。どのプロンプトバージョンが最適に機能するかを追跡してください。3～5プロンプト変動のサイクルで反復してください。' },
-          },
-          {
-            '@type': 'Question',
-            name: '特定のタスクに対してプロンプトエンジニアリングを実行する必要がありますか、またはファインチューニングを実行する必要がありますか？',
-            acceptedAnswer: { '@type': 'Answer', text: 'まずプロンプトエンジニアリングを実行してください（高速、無料、反復可能）。20以上のプロンプト変動の後に精度がプラトーに達した場合、ファインチューニングを実行してください。ファインチューニングは500以上のタスク固有の例と1～4時間のトレーニング時間が必要です。汎用タスクの場合、プロンプトエンジニアリングは通常十分です。ドメイン固有のタスク（医療、法務、コーディング）の場合、ファインチューニングは永続的な改善をもたらします。' },
-          },
-          {
-            '@type': 'Question',
-            name: 'ローカルLLMではシステムプロンプトとユーザー指示はどのように異なりますか？',
-            acceptedAnswer: { '@type': 'Answer', text: 'システムプロンプトは、ユーザーメッセージの前にモデルのロールと制約を定義し、リクエスト構造の一部です。ユーザー指示は会話の一部です。システムプロンプトは基本的な動作を設定し、より信頼性があります。ローカルモデルの場合、よく書かれたシステムプロンプトは、モデルがシステムレベルの制約を優先するため、一貫性を15～25%向上させます。' },
-          },
-          {
-            '@type': 'Question',
-            name: '異なるローカルモデル間で同じプロンプトを使用できますか？',
-            acceptedAnswer: { '@type': 'Answer', text: '部分的に。基本的なCoT構造とロール定義はモデル（Llama、Qwen、Mistral）間で転送されます。ただし、各モデルは最適な結果を得るためにプロンプト調整が必要です。Llamaモデルは「ステップバイステップで考えさせる」に応答し、Qwenモデルは「最初に、私は...」を好みます。デプロイする正確なモデルでプロンプトをテストしてください。大きなモデル（70B）はプロンプト変動に対して小さなモデル（7B）より許容性があります。' },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: 'ローカルLLMのプロンプトエンジニアリングテクニック',
-        inLanguage: 'ja',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: '思考の連鎖プロンプティング',
-            description: '回答する前にステップバイステップで推論するようにモデルに依頼します。ローカル7B～13Bモデルの推論タスクで精度を10～20%向上させます。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: '構造化された出力フォーマット',
-            description: '正確な出力形式（JSONスキーマ、Markdownの構造）を指定してください。ローカルモデルからの信頼性の高い構造化応答に必要です。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Few-Shotサンプル',
-            description: 'タスクの前に3～5個のラベル付き例を提供します。ローカルモデルのZero-Shotと比較して、分類と抽出の精度を15～25%向上させます。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: 'ロール定義',
-            description: '特定のロール（「10年の経験を持つPythonエキスパート」）を割り当ててください。ドメイン固有の応答品質を改善します。',
-          },
-        ],
-      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
-    zh: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: '高级技术',
-      heroImage: '/images/prompt-engineering-for-local-models-overview-hero-zh.webp',
-      title: '本地LLM提示工程2026：思维链与少样本',
-      seoTitle: '本地LLM提示工程2026：思维链与少样本',
-      intro: '本地7B-13B模型对提示的响应方式与GPT-5.6或Claude不同。它们需要明确的结构、更清晰的指示，以及云模型需要1-2个的地方需要3-5个少样本示例。截至2026年4月，经过验证的技术包括思维链提示词（+10-20%准确率）、角色定义、结构化输出格式（JSON）以及Ollama和LM Studio中的系统提示词配置。',
-      metaDescription: '思维链提示词提高7B准确率10-20%。少样本（3-5例）优于零样本15-25%。Ollama和LM Studio系统提示指南。',
-      publishDate: '2026-04-04',
-      dateModified: '2026-04-25',
-      leadAnswerBlock: '**本地LLM（7B-13B模型）对提示的响应方式与云API不同。它们需要明确的结构、更清晰的指示，以及较少对上下文学习的依赖。**',
-      audience: '在消费级硬件上运行第一个本地LLM的初学者',
-      readTime: '阅读约11分钟',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: '核心要点', anchor: '#key-takeaways' },
-        { label: '关键事实', anchor: '#quick-facts' },
-        { label: '本地模型与云LLM的区别', anchor: '#differences' },
-        { label: '思维链提示词', anchor: '#chain-of-thought' },
-        { label: '指定输出格式', anchor: '#structured-output' },
-        { label: '角色分配', anchor: '#roles' },
-        { label: '工具系统提示词', anchor: '#system-prompt-formats' },
-        { label: '温度和采样参数', anchor: '#temperature-sampling' },
-        { label: '少样本vs零样本', anchor: '#few-shot' },
-        { label: '常见错误', anchor: '#common-mistakes' },
-        { label: '区域考虑事项', anchor: '#regional-context' },
-        { label: '常见问题', anchor: '#faq' },
-        { label: '相关阅读', anchor: '#related-reading' },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Comment définir un prompt système dans Ollama",
+      "inLanguage": "fr",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Écrire un Modelfile avec une instruction SYSTEM et des valeurs de sampling",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Créer le modèle personnalisé",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Exécuter le modèle personnalisé",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Vérifier le contexte alloué et le processeur",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Pourquoi un modèle local ignore-t-il mon prompt système ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le message système n’agit que si le template de chat prévoit un emplacement pour lui ; selon la documentation d’Ollama, l’instruction `SYSTEM` est utilisée dans le template « if applicable ». Vérifiez que le modèle est un modèle de chat adapté aux instructions, que le moteur applique son template et que tout le prompt tient dans le contexte. Les modèles de base peuvent ne pas suivre des instructions de type chat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle taille de contexte Ollama utilise-t-il par défaut ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elle dépend de la VRAM : 4k tokens sous 24 GiB, 32k de 24 à 48 GiB et 256k à partir de 48 GiB (docs.ollama.com/context-length). La référence Modelfile indique num_ctx 2048 et la documentation d’Aider décrit aussi un défaut de 2k ; les sources se contredisent donc. Exécutez `ollama ps` pour voir le contexte alloué et définissez `OLLAMA_CONTEXT_LENGTH` pour le modifier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dois-je utiliser « réfléchis étape par étape » avec les modèles locaux ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seulement si le modèle n’a pas de mode réflexion propre, et seulement si un test sur vos entrées montre un bénéfice. Les modèles à réflexion comme Qwen3 raisonnent avant de répondre, et Ollama l’expose avec l’option `think`. L’article d’origine sur la chaîne de pensée présente son résultat principal sur un modèle de 540 milliards de paramètres ; ne supposez pas le même effet sur de petits modèles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels réglages de sampling pour Qwen3 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Selon la fiche Qwen3 : mode réflexion temperature 0.6, top_p 0.95, top_k 20, min_p 0 ; mode sans réflexion temperature 0.7, top_p 0.8, top_k 20, min_p 0. La fiche déconseille le décodage glouton. Consultez la fiche de votre modèle exact, car d’autres familles publient d’autres valeurs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment obtenir du JSON valide avec Ollama ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Transmettez un schéma JSON dans le champ `format` de `/api/chat` et décrivez aussi le schéma dans le prompt. La documentation d’Ollama recommande les deux, avec une température basse comme 0 pour une sortie déterministe. Le schéma ne fixe que la forme ; validez les valeurs dans votre code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien d’exemples few-shot utiliser ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il n’y a pas de nombre fixe. Commencez avec deux ou trois exemples courts et variés, comparez au zero-shot sur cinq à dix entrées de votre cru et n’en ajoutez que si les résultats s’améliorent. Chaque exemple consomme du contexte ; vérifiez que tout le prompt tient."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je réutiliser le même prompt sur différents modèles locaux ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Souvent, mais pas toujours. Le template de chat, le comportement de réflexion et les valeurs de sampling recommandées varient selon la famille de modèles ; retestez donc sur le modèle et la quantification exacts que vous utilisez, et après chaque mise à jour du modèle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-il sûr d’exposer mon serveur de modèle local au réseau ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas sans protection. L’API locale d’Ollama n’exige pas d’authentification ([doc Ollama](https://docs.ollama.com/api/authentication)), et une liaison à 0.0.0.0 permet à quiconque atteint le port de l’utiliser. Gardez-le sur localhost ou placez devant lui un pare-feu ou un reverse proxy authentifiant."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "fr",
+      "name": "Checklist de prompt engineering pour LLM locaux",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Consulter la fiche du modèle",
+          "description": "Lire le template de chat, le mode réflexion et les valeurs de sampling recommandées de votre modèle exact."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Définir la taille du contexte",
+          "description": "Confirmer le contexte alloué avec `ollama ps` et l’augmenter pour les longs prompts."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Contraindre le format de sortie",
+          "description": "Passer un schéma JSON (Ollama `format`, llama.cpp `--json-schema`) et valider le résultat."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Tester sur vos propres entrées",
+          "description": "Changer une variable à la fois et comparer les versions sur cinq à dix entrées réelles."
+        }
+      ]
+    }
+  },
+  es: {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-es.webp",
+    "title": "Prompt engineering LLMs locales 2026: plantillas, sampling",
+    "seoTitle": "Prompt engineering LLMs locales 2026: plantillas, sampling",
+    "intro": "Los modelos locales se diferencian de las APIs en la nube de una forma que un prompt no puede ocultar: tú controlas la plantilla de chat, el tamaño del contexto y los ajustes de muestreo, y cada familia de modelos documenta sus propios valores recomendados. Esta guía explica qué configurar en Ollama, llama.cpp y LM Studio, cómo tratar los modelos con modo de razonamiento, cómo obtener salida estructurada y cómo probar un prompt con tus propios ejemplos.",
+    "metaDescription": "Prompt engineering para LLMs locales: plantillas de chat, prompts de sistema, modo de razonamiento, JSON y valores de sampling según la doc de Ollama.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Un modelo local responde bien cuando el entorno aplica la plantilla de chat correcta, la ventana de contexto abarca todo el prompt y los valores de sampling coinciden con la ficha del modelo. La redacción del prompt viene después de esos tres ajustes.**",
+    "audience": "Personas que ejecutan LLMs locales con Ollama, llama.cpp o LM Studio",
+    "readTime": "9 min de lectura",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "Puntos clave",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Datos rápidos",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "API en la nube vs entorno local",
+        "anchor": "#differences"
+      },
+      {
+        "label": "¿Sigue ayudando la cadena de pensamiento?",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "Salida estructurada (JSON)",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "Prompts de sistema y plantillas de chat",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "Valores de sampling",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "Ejemplos few-shot",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "Errores comunes",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "Lee primero la ficha del modelo: indica la plantilla de chat, si el modelo tiene modo de razonamiento y los valores de sampling que recomiendan sus autores (Qwen3, por ejemplo, indica temperature 0.6, top_p 0.95, top_k 20 en modo de razonamiento).",
+          "Deja que el entorno aplique la plantilla de chat. Ollama, LM Studio y llama.cpp la leen del modelo; no pegues tokens especiales a mano en los prompts.",
+          "Fija el tamaño del contexto a propósito. Ollama elige un valor por defecto según tu VRAM, y un prompt largo con ejemplos puede superarlo; comprueba el tamaño asignado con `ollama ps`.",
+          "Para JSON, pasa un esquema en el campo `format` de Ollama, describe también el esquema en el prompt y usa una temperatura baja.",
+          "Añade ejemplos y cadena de pensamiento solo cuando una prueba con tus propias entradas muestre un beneficio. Los modelos de razonamiento ya razonan antes de responder."
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "El prompt engineering local empieza por los ajustes del entorno (plantilla de chat, tamaño de contexto, valores de sampling de la ficha del modelo) y solo después por la redacción, los ejemplos y las instrucciones de razonamiento."
+          },
+          {
+            "type": "plain-terms",
+            "text": "En palabras sencillas: un modelo local es tan bueno como sus ajustes. Configura primero la plantilla, la memoria y los controles, y después pule el texto del prompt y pruébalo con tus propios ejemplos."
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Datos rápidos",
+        "items": [
+          "**Valores por defecto de sampling en Ollama (referencia del Modelfile):** temperature 0.8, top_k 40, top_p 0.9, min_p 0.0, repeat_penalty 1.0 (desactivado), num_predict -1.",
+          "**Contexto por defecto de Ollama (doc de longitud de contexto):** 4k tokens por debajo de 24 GiB de VRAM, 32k de 24 a 48 GiB, 256k desde 48 GiB. La referencia del Modelfile aún indica num_ctx 2048; confirma el valor real con `ollama ps`.",
+          "**Ficha de Qwen3:** modo de razonamiento temperature 0.6, top_p 0.95, top_k 20, min_p 0; modo sin razonamiento 0.7, 0.8, 20, 0. La ficha desaconseja la decodificación greedy.",
+          "**Ficha de Qwen3-Coder-30B-A3B-Instruct:** temperature 0.7, top_p 0.8, top_k 20, repetition_penalty 1.05.",
+          "**Valores por defecto de llama-cli (llama.cpp):** temperature 0.80, top_k 40, top_p 0.95, repeat penalty 1.00; la plantilla de chat se lee de los metadatos del modelo y `--json-schema` restringe la salida.",
+          "**Fuente sobre cadena de pensamiento:** Wei et al. (2022) presentan su resultado principal con un modelo de 540 000 millones de parámetros; el efecto en un modelo local pequeño hay que probarlo, no suponerlo."
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "¿En qué se diferencia un entorno local de una API en la nube?",
+        "rows": [
+          {
+            "Aspecto": "Ventana de contexto",
+            "API en la nube": "La fija el proveedor",
+            "Entorno local": "La fijas tú; cuesta memoria",
+            "Qué hacer": "Fíjala y verifica con `ollama ps`"
+          },
+          {
+            "Aspecto": "Plantilla de chat",
+            "API en la nube": "La aplica la API",
+            "Entorno local": "Se lee de los metadatos del modelo",
+            "Qué hacer": "Sin tokens especiales a mano"
+          },
+          {
+            "Aspecto": "Sampling",
+            "API en la nube": "Valores del proveedor",
+            "Entorno local": "Varía según la herramienta",
+            "Qué hacer": "Parte de la ficha del modelo"
+          },
+          {
+            "Aspecto": "Modo de razonamiento",
+            "API en la nube": "Lo define el proveedor",
+            "Entorno local": "Depende del modelo",
+            "Qué hacer": "Usa `think` si hay soporte"
+          },
+          {
+            "Aspecto": "Salida estructurada",
+            "API en la nube": "Función del proveedor",
+            "Entorno local": "`format` (Ollama), `--json-schema`",
+            "Qué hacer": "Pasa un esquema y valida"
+          },
+          {
+            "Aspecto": "Prompt de sistema",
+            "API en la nube": "Campo de la petición",
+            "Entorno local": "Modelfile o mensaje `system`",
+            "Qué hacer": "Corto y concreto"
+          }
+        ],
+        "columns": [
+          "Aspecto",
+          "API en la nube",
+          "Entorno local",
+          "Qué hacer"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "¿Sigue ayudando la cadena de pensamiento con modelos locales?",
+        "content": [
+          "**Depende de si el modelo ya razona por sí mismo.** Los modelos con modo de razonamiento, como Qwen3, producen un razonamiento antes de la respuesta; Ollama lo expone con la opción `think` y lo devuelve en `message.thinking`. En ellos, añadir «piensa paso a paso» suele repetir lo que el modelo ya hace.",
+          "En modelos sin modo de razonamiento, pedir pasos antes de la respuesta final puede ayudar en aritmética y preguntas de varios pasos. El artículo original de cadena de pensamiento (Wei et al., 2022) presenta su resultado principal con un modelo de 540 000 millones de parámetros; prueba el efecto con tu modelo y tus entradas antes de fiarte de él.",
+          "Pide la respuesta final en una línea aparte (por ejemplo «Final answer:») para que un script pueda leerla, y ejecuta las mismas cinco a diez preguntas con y sin la instrucción. Cómo razonan los agentes para elegir herramientas: [agentes de IA locales con LangGraph y Ollama](/es/local-llms/local-ai-agents-langgraph-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "Sugerencia: deja el razonamiento activado para razonamiento de varios pasos y planificación, y desactívalo (`\"think\": false`) para extracción o formato simples, donde el texto de razonamiento solo alarga la respuesta."
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "¿Cómo obtener JSON fiable de un modelo local?",
+        "content": [
+          "**Pasa un esquema JSON en el campo `format` de Ollama en lugar de pedir JSON solo en el prompt.** La documentación de Ollama dice que un esquema en `format` restringe la respuesta a esa estructura, y recomienda además pasar el esquema como cadena en el prompt para orientar al modelo, junto con una temperatura baja como 0 para una salida más determinista.",
+          "llama.cpp ofrece la misma idea con `--json-schema` en llama-cli, y LM Studio incluye la salida estructurada en su documentación para desarrolladores. Comprueba que tu modelo, versión y endpoint la admitan. Para pipelines de recuperación con extracción estructurada, consulta [RAG local](/es/local-llms/local-rag-2026).",
+          "Un esquema fija la forma de la respuesta, no la corrección de sus valores. Valida el contenido en tu propio código."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Sin esquema, un modelo puede envolver el JSON en texto o en un bloque Markdown. Frases como «responde solo con JSON» lo reducen, pero no lo garantizan."
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "¿Cómo se definen prompts de sistema y plantillas en Ollama, LM Studio y llama.cpp?",
+        "content": [
+          "**El prompt de sistema se inserta en la plantilla de chat del modelo, y el entorno aplica esa plantilla por ti.** La documentación de Ollama dice que la instrucción `SYSTEM` «specifies the system message to be used in the template, if applicable»; una plantilla sin hueco de sistema puede ignorarla.",
+          "Ollama: guarda el Modelfile de abajo, ejecuta `ollama create py-helper -f Modelfile` y luego `ollama run py-helper`. En llamadas a la API, envía el prompt de sistema como mensaje con rol `system`.",
+          "llama.cpp: `llama-cli -m model.gguf -sys \"You are a Python reviewer.\"` define el prompt de sistema «if applicable, depending on chat template». La plantilla se lee de los metadatos del modelo y `--chat-template` la sustituye.",
+          "LM Studio: usa el campo de prompt de sistema en los ajustes del chat, o envía un mensaje `system` a su servidor compatible con OpenAI (su documentación usa `http://localhost:1234/v1` en los ejemplos). La compatibilidad vale para los endpoints admitidos; prueba las llamadas de las que dependes."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Advertencia: si configuras `OLLAMA_HOST=0.0.0.0` o expones el puerto de otra forma, cualquiera que lo alcance puede usar tu modelo. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)); usa un cortafuegos o un proxy inverso con autenticación y trata igual a otros servidores locales salvo que su documentación diga otra cosa."
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "¿Qué valores de sampling usar con modelos locales?",
+        "content": [
+          "**Empieza con los valores de la ficha del modelo y cambia un solo ajuste cada vez.** Ollama y llama.cpp traen valores por defecto distintos (tabla de abajo), así que el mismo modelo puede comportarse de forma diferente en cada herramienta.",
+          "Qwen3 documenta valores distintos para modo con y sin razonamiento y dice que no se use la decodificación greedy, que según la ficha «can lead to performance degradation and endless repetitions». La ficha de Qwen3-Coder-30B-A3B-Instruct indica temperature 0.7, top_p 0.8, top_k 20 y repetition_penalty 1.05.",
+          "Una temperatura más baja hace la salida más repetible, pero una ficha que advierte contra la decodificación greedy prevalece sobre una regla genérica como «0 para hechos». La doc de salidas estructuradas de Ollama sugiere 0 solo para JSON determinista."
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "Nota: repeat_penalty es 1.0 (desactivado) en la referencia del Modelfile de Ollama. Los consejos antiguos de usar 1.1 son un cambio que haces tú, y solo si la ficha del modelo o tus pruebas lo respaldan."
+          }
+        ],
+        "rows": [
+          {
+            "Ajuste": "temperature",
+            "Ollama por defecto": "0.8",
+            "llama.cpp por defecto": "0.80",
+            "Ficha Qwen3 (razon. / no)": "0.6 / 0.7"
+          },
+          {
+            "Ajuste": "top_p",
+            "Ollama por defecto": "0.9",
+            "llama.cpp por defecto": "0.95",
+            "Ficha Qwen3 (razon. / no)": "0.95 / 0.8"
+          },
+          {
+            "Ajuste": "top_k",
+            "Ollama por defecto": "40",
+            "llama.cpp por defecto": "40",
+            "Ficha Qwen3 (razon. / no)": "20 / 20"
+          },
+          {
+            "Ajuste": "repeat penalty",
+            "Ollama por defecto": "1.0 (off)",
+            "llama.cpp por defecto": "1.00 (off)",
+            "Ficha Qwen3 (razon. / no)": "no indicado"
+          }
+        ],
+        "columns": [
+          "Ajuste",
+          "Ollama por defecto",
+          "llama.cpp por defecto",
+          "Ficha Qwen3 (razon. / no)"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "¿Cuándo ayudan los ejemplos few-shot?",
+        "content": [
+          "**Los ejemplos ayudan más cuando el formato de salida o el conjunto de etiquetas es poco habitual, y cuestan contexto.** Unos pocos ejemplos cortos y variados (un caso fácil, uno difícil, uno límite) muestran un formato mejor que una descripción larga. No hay un número fijo válido para todos los modelos: empieza con dos o tres y compara con zero-shot en tus propias entradas de prueba.",
+          "Cada ejemplo consume contexto. La documentación de Aider sobre Ollama advierte de que Ollama descarta sin avisar lo que supera su límite de contexto; comprueba el tamaño asignado con `ollama ps` y auméntalo con `OLLAMA_CONTEXT_LENGTH` si el prompt es largo."
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "Consejo: varía los ejemplos (uno fácil, uno difícil, uno límite) en vez de usar tres parecidos, y mantén idéntica la redacción de las etiquetas en todos."
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "¿Cuáles son los errores comunes de prompt engineering con modelos locales?",
+        "items": [
+          "**Usar un único conjunto de valores de sampling para todos los modelos.** Ollama, llama.cpp y cada ficha difieren; lee la ficha.",
+          "**Dejar el contexto por defecto en prompts largos.** El valor por defecto de Ollama depende de la VRAM; compruébalo con `ollama ps` y define `OLLAMA_CONTEXT_LENGTH` si hace falta.",
+          "**Escribir a mano los tokens de la plantilla de chat.** Deja que el entorno aplique la plantilla; sustitúyela solo con `--chat-template` o un `TEMPLATE` de Modelfile si conoces el formato del modelo.",
+          "**Pedir JSON solo en texto.** Usa el esquema `format` (Ollama) o `--json-schema` (llama.cpp) y valida el resultado.",
+          "**Cambiar varias cosas a la vez.** Cambia una variable (redacción, ejemplos, temperatura, razonamiento) y repite las mismas entradas de prueba."
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "Montaje de la prueba: guarda de cinco a diez entradas reales tuyas, conserva cada versión del prompt junto a sus salidas y compara las versiones con esas entradas. Esta página no ejecutó ningún benchmark propio, así que no afirma mejoras de precisión."
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Preguntas frecuentes sobre prompting de LLMs locales",
+        "faqs": [
+          {
+            "q": "¿Por qué un modelo local ignora mi prompt de sistema?",
+            "a": "El mensaje de sistema solo funciona si la plantilla de chat tiene un hueco para él; según la documentación de Ollama, la instrucción `SYSTEM` se usa en la plantilla «if applicable». Comprueba que el modelo sea un modelo de chat ajustado a instrucciones, que el entorno aplique su plantilla y que todo el prompt quepa en el contexto. Los modelos base pueden no seguir instrucciones de chat."
+          },
+          {
+            "q": "¿Qué tamaño de contexto usa Ollama por defecto?",
+            "a": "Depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k de 24 a 48 GiB y 256k desde 48 GiB (docs.ollama.com/context-length). La referencia del Modelfile indica num_ctx 2048 y la documentación de Aider también describe un valor de 2k, así que las fuentes se contradicen. Ejecuta `ollama ps` para ver el contexto asignado y usa `OLLAMA_CONTEXT_LENGTH` para cambiarlo."
+          },
+          {
+            "q": "¿Debo usar «piensa paso a paso» con modelos locales?",
+            "a": "Solo si el modelo no tiene un modo de razonamiento propio y solo si una prueba con tus entradas muestra un beneficio. Los modelos de razonamiento como Qwen3 razonan antes de responder, y Ollama lo expone con la opción `think`. El artículo original de cadena de pensamiento presenta su resultado principal con un modelo de 540 000 millones de parámetros; no supongas el mismo efecto en modelos pequeños."
+          },
+          {
+            "q": "¿Qué ajustes de sampling uso con Qwen3?",
+            "a": "Según la ficha de Qwen3: modo de razonamiento temperature 0.6, top_p 0.95, top_k 20, min_p 0; modo sin razonamiento temperature 0.7, top_p 0.8, top_k 20, min_p 0. La ficha desaconseja la decodificación greedy. Consulta la ficha de tu modelo exacto, porque otras familias publican valores distintos."
+          },
+          {
+            "q": "¿Cómo obtengo JSON válido con Ollama?",
+            "a": "Pasa un esquema JSON en el campo `format` de `/api/chat` y describe también el esquema en el prompt. La documentación de Ollama recomienda ambas cosas, además de una temperatura baja como 0 para una salida determinista. El esquema solo fija la forma; valida los valores en tu código."
+          },
+          {
+            "q": "¿Cuántos ejemplos few-shot debo usar?",
+            "a": "No hay un número fijo. Empieza con dos o tres ejemplos cortos y variados, compara con zero-shot en cinco a diez entradas tuyas y añade más solo si los resultados mejoran. Cada ejemplo consume contexto; comprueba que todo el prompt quepa."
+          },
+          {
+            "q": "¿Puedo usar el mismo prompt en distintos modelos locales?",
+            "a": "A menudo, pero no siempre. La plantilla de chat, el comportamiento de razonamiento y los valores de sampling recomendados cambian según la familia de modelos; vuelve a probar con el modelo y la cuantización exactos que ejecutas, y de nuevo tras cada actualización del modelo."
+          },
+          {
+            "q": "¿Es seguro exponer mi servidor de modelos local a la red?",
+            "a": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[Cadena de pensamiento explicada](/es/prompt-engineering/chain-of-thought-prompting) -- Razonamiento estructurado para mejores salidas.",
+          "[Fine-tuning de LLMs locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) -- Cuándo adaptar modelos más allá del prompt engineering.",
+          "[RAG local 2026: generación aumentada por recuperación](/es/local-llms/local-rag-2026) -- Añade recuperación de documentos a tus prompts.",
+          "[Agentes de IA locales con LangGraph y Ollama](/es/local-llms/local-ai-agents-langgraph-ollama) -- Los agentes usan prompting internamente para elegir herramientas.",
+          "[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Configura tu entorno de LLM local.",
+          "[Mejores LLMs open source locales 2026](/es/local-llms/top-open-source-models-ollama) -- Elige un modelo para tus necesidades de prompting."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[Ollama: autenticación de la API](https://docs.ollama.com/api/authentication) — autenticación de la API — la API local no requiere autenticación.",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE y valores por defecto de parámetros (verificado con Ollama v0.40.22, publicado el 2026-12-05).",
+          "[Ollama context length](https://docs.ollama.com/context-length) — contexto por defecto según VRAM y cómo cambiarlo.",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — el campo `format` y los consejos sobre esquemas.",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — la opción `think` y `message.thinking`.",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — valores de sampling con y sin razonamiento, advertencia sobre decodificación greedy.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — valores de sampling recomendados.",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — opciones y valores por defecto (la versión b13171 de llama.cpp era la más reciente el 2026-12-11).",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — endpoints del servidor local.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — advertencia sobre el límite de contexto de Ollama.",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — el artículo original de cadena de pensamiento."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Prompt engineering LLMs locales 2026: plantillas, sampling",
+      "description": "Prompt engineering para LLMs locales: plantillas de chat, prompts de sistema, modo de razonamiento, JSON y valores de sampling según la doc de Ollama.",
+      "url": "https://www.promptquorum.com/es/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "es",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Prompt engineering LLM local"
+        },
+        {
+          "@type": "Thing",
+          "name": "Plantillas de chat"
+        },
+        {
+          "@type": "Thing",
+          "name": "Prompt de sistema en Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Salida estructurada con esquema JSON"
+        },
+        {
+          "@type": "Thing",
+          "name": "Parámetros de sampling de LLM"
+        }
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            '本地7B模型需要比GPT-5.6更明确的指导。更长的提示、更清晰的指示。',
-            '思维链（"让我逐步思考"）将推理准确率提高10-20%。',
-            '始终指定输出格式（JSON、Markdown、纯文本）。非结构化输出是不可预测的。',
-            '少样本示例（1-3个）对本地模型比零样本效果更好。更多示例=更好的一致性。',
-            '角色定义（"你是Python专家"）改进特定领域的响应。',
-          ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
         },
-        quickFacts: {
-          id: 'quick-facts',
-          title: '关键事实',
-          items: [
-            '**思维链准确率提升：** 推理任务提高10-20%',
-            '**少样本要求：** 本地7B需要3-5个示例vs云API需要1-2个',
-            '**上下文消耗：** 每个示例消耗50-200个token',
-            '**温度影响：** 从0.8降低到0.3可将事实准确率提高15-25%',
-            '**模型大小差异：** 7B模型比70B模型需要更明确的指导',
-            '**输出格式一致性：** JSON规范将可靠性提高30-40%',
-          ],
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
         },
-        differences: {
-          id: 'differences',
-          title: '本地模型有何不同？',
-          rows: [
-            { '方面': '上下文窗口', 'GPT-5.6 (ChatGPT Plus)': '128K token', '本地7B (Llama 3.1 8B)': '4K-128K token', '本地70B (Llama 3.3)': '128K token' },
-            { '方面': '指令遵循', 'GPT-5.6 (ChatGPT Plus)': '优秀', '本地7B (Llama 3.1 8B)': '明确提示下良好', '本地70B (Llama 3.3)': '非常好' },
-            { '方面': '少样本学习', 'GPT-5.6 (ChatGPT Plus)': '1-2个示例', '本地7B (Llama 3.1 8B)': '需要3-5个示例', '本地70B (Llama 3.3)': '2-3个示例' },
-            { '方面': '推理', 'GPT-5.6 (ChatGPT Plus)': '多步隐式', '本地7B (Llama 3.1 8B)': '逐步显式必需', '本地70B (Llama 3.3)': '中等隐式' },
-            { '方面': '系统提示词', 'GPT-5.6 (ChatGPT Plus)': 'API处理', '本地7B (Llama 3.1 8B)': '按工具配置', '本地70B (Llama 3.3)': '按工具配置' },
-            { '方面': '默认温度', 'GPT-5.6 (ChatGPT Plus)': '1.0 (API)', '本地7B (Llama 3.1 8B)': '0.8 (Ollama默认)', '本地70B (Llama 3.3)': '0.8 (Ollama默认)' },
-          ],
-          columns: ['方面', 'GPT-5.6 (ChatGPT Plus)', '本地7B (Llama 3.1 8B)', '本地70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: '思维链提示词如何提高准确性？',
-          content: [
-            '**思维链（CoT）提示词要求LLM在回答前逐步展示推理。** 这种技术对本地7B-13B模型特别有效，因为它们缺乏更大云模型的隐式推理能力。对于"17 × 24"这样的数学问题，没有CoT的本地模型经常猜错。通过明确的逐步推理，它们将问题分解成部分，准确率提高10-20%。',
-            '**无CoT：** "17 × 24是多少？" → 模型直接回答，通常错误。',
-            '**有CoT：** "逐步解决：17 × 24" → 模型展示：17 × 20 = 340、17 × 4 = 68、总计 = 408。更准确。',
-            '了解这种技术如何扩展到[本地AI代理在内部使用推理](/zh/local-llms/local-ai-agents-langgraph-ollama)来选择工具。',
-          ],
-          callouts: [
-            { type: '💡', text: '专业提示：当用部分推理启动输出时，CoT效果最佳。示例："让我逐步分解：首先，我注意到..."' },
-          ],
-          codeBlock: '# Prompt with CoT\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# This guides the model to reason through the problem',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: '思维链提示词指示模型在回答前将推理分解为显式步骤，在复杂任务上将准确率提高10-20%。' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: '为什么在本地模型中指定输出格式至关重要？',
-          content: [
-            '**指定确切的输出格式（JSON、Markdown、纯文本）对本地模型至关重要，因为没有明确指示它们会产生不可预测的输出。** 像GPT-5.6这样的云模型可以从模糊请求推断意图；本地7B-13B模型则不能。对于[需要结构化文档提取的本地RAG系统](/zh/local-llms/local-rag-2026)，JSON格式规范可防止解析错误并将提取准确率提高30-40%。',
-            '**示例：** "从文本中提取实体"可能返回叙述文本而不是列表。',
-            '**更好：** "以JSON格式提取实体，键为：人员、位置、组织"。',
-          ],
-          callouts: [
-            { type: '⚠️', text: '常见问题：本地模型有时拒绝输出原始JSON。添加"仅输出JSON，无markdown围栏"到提示词以解决此问题。' },
-          ],
-          codeBlock: '# Bad: ambiguous output\nprompt = "Summarize this text"\n\n# Good: explicit format\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: '角色分配如何改进本地模型响应？',
-          content: [
-            '**分配具体角色（"你是具有10年经验的Python专家"）与通用提示相比大大改进了特定领域的响应。** 这种称为角色提示的技术通过将模型的响应生成锚定到特定专业域来工作。本地模型对角色定义的响应比云模型好15-25%，因为它们缺乏允许通用提示工作的强大RLHF对齐。示例：',
-            '- "你是Python专家" → 更好的代码解释',
-            '- "你是医学研究员" → 更详细的生物医学响应',
-            '- "你是怀疑分析师" → 更批判性思考',
-            '结合角色定义与[微调以获得更强的领域对齐](/zh/local-llms/fine-tuning-local-llms-lora)，如果你在许多用例中部署。',
-          ],
-          callouts: [
-            { type: '🎯', text: '最佳实践：具体性很重要。"你是专家"很弱；"你是具有10年后端经验的Python专家，专注于异步/等待模式"很强。' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: '简单来说，角色提示词告诉模型在回答时戴哪顶"帽子"。Python专家帽子产生与通用助手帽子不同（且更好）的代码。' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: '如何在Ollama、LM Studio和llama.cpp中设置系统提示词？',
-          content: [
-            '**系统提示词在用户消息之前定义模型的角色和约束，每个工具（Ollama、LM Studio、llama.cpp）需要不同的格式来设置它。**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings → System Prompt field (paste your prompt)\n# Or via API at localhost:1234 — same format to Ollama\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: '温度和采样参数如何影响输出质量？',
-          content: [
-            '**调整温度、top_p和repeat_penalty对本地7B输出质量的影响比单纯的提示词措辞更大，本地模型需要与云API不同的默认值。**',
-            '**本地模型的关键洞察：** Ollama的默认温度（0.8）高于OpenAI的API默认值（核心采样为1.0）。将温度降低到0.3-0.5可大幅提高本地7B模型的事实准确率。对于编码任务，将温度设置为0.1-0.2，repeat_penalty设置为1.0（代码需要导入和函数调用等重复模式）。',
-          ],
-          callouts: [
-            { type: '📌', text: '关键点：温度是logits的倍增器。在0.0处，始终选择概率最高的token。在1.0+，随机性增加。本地模型在1.5温度以上饱和。' },
-          ],
-          rows: [
-            { '参数': 'temperature', '控制内容': '随机性', '默认值 (Ollama)': '0.8', '推荐': '事实性0.3-0.5，创意0.7-0.9' },
-            { '参数': 'top_p', '控制内容': '词汇多样性', '默认值 (Ollama)': '0.9', '推荐': '一致性0.8，变化0.95' },
-            { '参数': 'repeat_penalty', '控制内容': '重复回避', '默认值 (Ollama)': '1.1', '推荐': '聊天1.1-1.2，代码1.0' },
-          ],
-          columns: ['参数', '控制内容', '默认值 (Ollama)', '推荐'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: '为什么本地模型需要比云API更多的少样本示例？',
-          content: [
-            '**提供3-5个示例（少样本学习）给本地模型改进输出一致性15-25%超过零样本，而云模型只需1-2个示例。**',
-            '本地模型从更多示例中受益，因为它们的参数较少，训练数据多样性较低。少样本学习是一种上下文学习技术，在要求模型解决实际任务之前向其展示预期的输入/输出模式。',
-          ],
-          callouts: [
-            { type: '🛠️', text: '实施提示：变化示例（1个简单、1个中等、1个困难）优于3个相似的。多样性改进泛化并防止对特定模式的过度拟合。' },
-          ],
-          codeBlock: '# Few-shot prompt\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" → positive\n"Worst experience ever" → negative\n"It\'s okay, nothing special" → neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# Model learns format and style from examples',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '提示工程的常见错误',
-          items: [
-            '**冗长的无结构提示。** 漫无边际的指示会使本地模型困惑。简洁而明确。',
-            '**不使用思维链。** CoT将准确率提高10-20%。推理任务始终包含。',
-            '**假设一个提示适用于所有情况。** 迭代并测试。微小的措辞变化导致大的输出变化。',
-            '**忽视输出格式。** 没有明确的格式指定，输出是不可预测的。',
-            '**使用模糊的角色定义。** "你是专家"很模糊。"你是具有10年经验的Python专家"更好。',
-          ],
-          callouts: [
-            { type: '📍', text: '你知道吗？最有效的提示词迭代3-5个版本。本地模型提示不是"设置后忘记"—小的改进累积为显著的准确性收益。' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: '地区考虑事项',
-          content: [
-            '**中国（数据安全法2021）：** 中国大陆的本地LLM部署必须将所有推理、提示和模型调整保持在本地。Qwen和其他国内模型是首选，以确保数据驻留合规性。提示工程应完全在本地进行，无云端API调用。',
-            '**亚太地区（数据跨境）：** 在东南亚和APAC地区，受数据边界框架约束，本地LLM是最优的。提示迭代可在本地服务器上进行，无需将数据移出区域。遵守MLAI（多ASEAN/APAC）合规框架。',
-            '**企业部署（金融、医疗、法律）：** 金融机构、医疗机构和法律机构必须完全遵守数据处理法规。提示工程在本地进行时自动满足合规性，所有提示迭代和模型输出都记录在内部档案中。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '本地LLM提示工程常见问题',
-          faqs: [
-            {
-              q: '为什么本地LLM需要比GPT-5.6更明确的提示？',
-              a: '本地7B-13B模型的参数远少于GPT-5.6等前沿云端模型，训练数据多样性也较低（OpenAI未公开当前模型的确切参数量）。它们无法像GPT-5.6那样推断模糊意图。明确的指示（格式、角色、逐步推理）弥补了这一差距。思维链提示在推理任务上将本地模型准确率提高10-20%。',
-            },
-            {
-              q: '我应该在本地LLM的提示中包含多少个少样本示例？',
-              a: '本地7B模型的最优值为3-5个示例。GPT-5.6通常只需1-2个示例。更多示例改进一致性但消耗上下文窗口token（根据模型4K-32K token）。对于具有4K上下文窗口的Llama 3.1 8B，限制为3个示例加任务。对于具有32K+上下文的模型，5个示例是安全的。',
-            },
-            {
-              q: '思维链提示词是否适用于所有本地模型？',
-              a: '思维链适用于任何指令调优模型（Llama 3.x、Qwen 3、Mistral Small）。基础模型（非指令调优）不能可靠地遵循"逐步思考"指示。对于本地模型，"逐步解决："或"推理："这样的CoT短语在预期输出的开始效果最佳。',
-            },
-            {
-              q: '本地LLM最可靠的输出格式是什么？',
-              a: 'JSON是本地LLM最可靠的结构化输出格式。在提示中指定确切的JSON模式。Markdown标题（##）对部分来说是可靠的。避免请求XML或自定义格式—本地模型处理这些的一致性很低。',
-            },
-            {
-              q: '如何防止本地LLM偏离主题？',
-              a: '向系统或指令提示添加明确约束："仅回答关于[主题]的问题。如果被问及其他内容，说：我只能帮助[主题]。"对于Ollama，使用系统提示字段。对于llama.cpp，将其作为系统消息预先添加。这种边界设置在本地7B模型上远好于有强大RLHF对齐的云模型。',
-            },
-            {
-              q: '本地模型中零样本和少样本提示的区别是什么？',
-              a: '零样本不给出示例："将此电子邮件分类为垃圾邮件或非垃圾邮件。"少样本在任务前给出2-5个标记示例。对于本地7B模型，少样本在分类和提取任务上一致地比零样本好15-25%。零样本对生成任务（摘要、翻译）效果很好，格式不太关键。',
-            },
-            {
-              q: '我如何测试和迭代本地模型的提示？',
-              a: '在5-10个不同示例上测试。一次改变一个变量（角色、格式或CoT指示）。测量变化前后的准确性或一致性。使用简单测试集：2-3个简单示例、2-3个困难示例。跟踪哪个提示版本效果最佳。以3-5个提示变化周期迭代。在提示库中记录工作提示。',
-            },
-            {
-              q: '我应该为特定任务进行提示工程或微调？',
-              a: '首先进行提示工程（快速、免费、迭代）。如果在20+个提示变化后准确性达到平台期，则进行微调。微调需要500+特定任务示例和1-4小时训练时间。对于通用任务，提示工程通常足够。对于特定领域任务（医疗、法律、编码），微调提供持久改进。',
-            },
-            {
-              q: '本地LLM中系统提示词与用户指示有何不同？',
-              a: '系统提示词在用户消息前定义模型的角色和约束，是请求结构的一部分（在Ollama、LM Studio或API中）。用户指示是对话的一部分。系统提示词设置基线行为，比将指示嵌入用户文本更可靠。对于本地模型，精心编写的系统提示词改进一致性15-25%，因为模型优先系统级约束而非用户级文本。',
-            },
-            {
-              q: '我可以在不同本地模型间使用相同提示吗？',
-              a: '部分可以。基本CoT结构和角色定义在模型（Llama、Qwen、Mistral）间转移。然而，每个模型需要提示调优以获得最佳结果。Llama模型响应"让我逐步思考"，而Qwen模型更喜欢"首先，我需要..."。在确切部署的模型上测试你的提示。更大模型（70B）对提示变化比小模型（7B）更宽容。',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '相关阅读',
-          items: [
-            '[思维链提示词说明](/zh/prompt-engineering/chain-of-thought-prompting) -- 更好输出的结构化推理。',
-            '[使用LoRA微调本地LLM](/zh/local-llms/fine-tuning-local-llms-lora) -- 何时超越提示工程调整模型。',
-            '[本地RAG 2026：检索增强生成](/zh/local-llms/local-rag-2026) -- 用文档检索增强提示以获得更好上下文。',
-            '[LangGraph和Ollama的本地AI代理](/zh/local-llms/local-ai-agents-langgraph-ollama) -- 代理在内部使用提示来选择工具。',
-            '[如何安装Ollama](/zh/local-llms/how-to-install-ollama) -- 设置你的本地LLM环境。',
-            '[2026年最佳开源本地LLM](/zh/local-llms/top-open-source-models-ollama) -- 为你的提示需求选择合适的模型。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '来源',
-          items: [
-            '[Chain-of-Thought Prompting Paper (Wei et al.)](https://arxiv.org/abs/2201.11903) -- 关于通过逐步指示进行推理的开创性研究。',
-            '[Prompt Engineering Guide (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) -- 提示技术和最佳实践的全面集合。',
-            '[Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) -- 系统提示、参数（温度、top_p、repeat_penalty）和自定义模型创建的官方文档。',
-          ],
-        },
-      },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        headline: '本地LLM提示工程2026：思维链、少样本和系统提示词',
-        description: '思维链提示词提高7B准确率10-20%。少样本（3-5例）优于零样本15-25%。包含Ollama、LM Studio和llama.cpp的系统提示格式。',
-        url: 'https://www.promptquorum.com/zh/local-llms/prompt-engineering-for-local-models',
-        inLanguage: 'zh',
-        datePublished: '2026-04-04',
-        dateModified: '2026-04-25',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
-        publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-        proficiencyLevel: 'Advanced',
-        about: [
-          { '@type': 'Thing', name: '本地LLM提示工程' },
-          { '@type': 'Thing', name: '思维链提示' },
-          { '@type': 'Thing', name: 'Ollama系统提示词' },
-          { '@type': 'Thing', name: '本地模型少样本学习' },
-          { '@type': 'Thing', name: '本地LLM温度top_p' },
-        ],
-        mentions: [
-          { '@type': 'SoftwareApplication', name: 'Ollama' },
-          { '@type': 'SoftwareApplication', name: 'LM Studio' },
-          { '@type': 'SoftwareApplication', name: 'llama.cpp' },
-        ],
-        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: '如何在Ollama中设置系统提示词',
-        inLanguage: 'zh',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: '使用SYSTEM指令创建Modelfile', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: '添加温度和采样参数', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: '注册自定义模型', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: '运行配置的模型', text: 'ollama run python-expert' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'zh',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: '为什么本地LLM需要比GPT-5.6更明确的提示？',
-            acceptedAnswer: { '@type': 'Answer', text: '本地7B-13B模型的参数远少于GPT-5.6等前沿云端模型，训练数据多样性也较低（OpenAI未公开当前模型的确切参数量）。它们无法像GPT-5.6那样推断模糊意图。明确的指示（格式、角色、逐步推理）弥补了这一差距。思维链提示在推理任务上将本地模型准确率提高10-20%。' },
-          },
-          {
-            '@type': 'Question',
-            name: '我应该在本地LLM的提示中包含多少个少样本示例？',
-            acceptedAnswer: { '@type': 'Answer', text: '本地7B模型的最优值为3-5个示例。GPT-5.6通常只需1-2个示例。更多示例改进一致性但消耗上下文窗口token（根据模型4K-128K token）。对于具有4K上下文窗口的Llama 3.1 8B，限制为3个示例加任务。对于具有32K+上下文的模型，5个示例是安全的。' },
-          },
-          {
-            '@type': 'Question',
-            name: '思维链提示词是否适用于所有本地模型？',
-            acceptedAnswer: { '@type': 'Answer', text: '思维链适用于任何指令调优模型（Llama 3.x、Qwen 3、Mistral Small）。基础模型不能可靠地遵循"逐步思考"指示。对于本地模型，"逐步解决："或"推理："这样的CoT短语在预期输出的开始效果最佳。' },
-          },
-          {
-            '@type': 'Question',
-            name: '本地LLM最可靠的输出格式是什么？',
-            acceptedAnswer: { '@type': 'Answer', text: 'JSON是本地LLM最可靠的结构化输出格式。在提示中指定确切的JSON模式。Markdown标题（##）对部分来说是可靠的。避免请求XML或自定义格式—本地模型处理这些的一致性很低。' },
-          },
-          {
-            '@type': 'Question',
-            name: '如何防止本地LLM偏离主题？',
-            acceptedAnswer: { '@type': 'Answer', text: '向系统或指令提示添加明确约束："仅回答关于[主题]的问题。如果被问及其他内容，说：我只能帮助[主题]。"对于Ollama，使用系统提示字段。对于llama.cpp，将其作为系统消息预先添加。这种边界设置在本地7B模型上远好于有强大RLHF对齐的云模型。' },
-          },
-          {
-            '@type': 'Question',
-            name: '本地模型中零样本和少样本提示的区别是什么？',
-            acceptedAnswer: { '@type': 'Answer', text: '零样本不给出示例；少样本在任务前给出2-5个标记示例。对于本地7B模型，少样本在分类和提取任务上一致地比零样本好15-25%。零样本对生成任务（摘要、翻译）效果很好。' },
-          },
-          {
-            '@type': 'Question',
-            name: '我如何测试和迭代本地模型的提示？',
-            acceptedAnswer: { '@type': 'Answer', text: '在5-10个不同示例上测试。一次改变一个变量（角色、格式或CoT指示）。测量变化前后的准确性或一致性。使用2-3个简单和2-3个困难示例。跟踪哪个提示版本效果最佳。以3-5个提示变化周期迭代。' },
-          },
-          {
-            '@type': 'Question',
-            name: '我应该为特定任务进行提示工程或微调？',
-            acceptedAnswer: { '@type': 'Answer', text: '首先进行提示工程（快速、免费、迭代）。如果在20+个提示变化后准确性达到平台期，则进行微调。微调需要500+特定任务示例和1-4小时训练时间。对于通用任务，提示工程通常足够。对于特定领域任务（医疗、法律、编码），微调提供持久改进。' },
-          },
-          {
-            '@type': 'Question',
-            name: '本地LLM中系统提示词与用户指示有何不同？',
-            acceptedAnswer: { '@type': 'Answer', text: '系统提示词在用户消息前定义模型的角色和约束，是请求结构的一部分（在Ollama、LM Studio或API中）。用户指示是对话的一部分。系统提示词设置基线行为，比将指示嵌入用户文本更可靠。对于本地模型，精心编写的系统提示词改进一致性15-25%，因为模型优先系统级约束而非用户级文本。' },
-          },
-          {
-            '@type': 'Question',
-            name: '我可以在不同本地模型间使用相同提示吗？',
-            acceptedAnswer: { '@type': 'Answer', text: '部分可以。基本CoT结构和角色定义在模型（Llama、Qwen、Mistral）间转移。然而，每个模型需要提示调优以获得最佳结果。Llama模型响应"让我逐步思考"，而Qwen模型更喜欢"首先，我需要..."。在确切部署的模型上测试你的提示。更大模型（70B）对提示变化比小模型（7B）更宽容。' },
-          },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: '本地LLM提示工程技术',
-        inLanguage: 'zh',
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: '思维链提示',
-            description: '要求模型在回答前逐步推理。在本地7B-13B模型的推理任务上将准确率提高10-20%。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: '结构化输出格式',
-            description: '指定确切的输出格式（JSON模式、Markdown结构）。本地模型可靠结构化响应所需。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: '少样本示例',
-            description: '在任务前提供3-5个标记示例。对于本地模型，分类和提取准确性相比零样本提高15-25%。',
-          },
-          {
-            '@type': 'ListItem',
-            position: 4,
-            name: '角色定义',
-            description: '分配具体角色（"你是具有10年经验的Python专家"）。改进特定领域响应质量。',
-          },
-        ],
-      },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
     },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Cómo definir un prompt de sistema en Ollama",
+      "inLanguage": "es",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Escribir un Modelfile con instrucción SYSTEM y valores de sampling",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Crear el modelo personalizado",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Ejecutar el modelo personalizado",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Comprobar el contexto asignado y el procesador",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué un modelo local ignora mi prompt de sistema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El mensaje de sistema solo funciona si la plantilla de chat tiene un hueco para él; según la documentación de Ollama, la instrucción `SYSTEM` se usa en la plantilla «if applicable». Comprueba que el modelo sea un modelo de chat ajustado a instrucciones, que el entorno aplique su plantilla y que todo el prompt quepa en el contexto. Los modelos base pueden no seguir instrucciones de chat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tamaño de contexto usa Ollama por defecto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k de 24 a 48 GiB y 256k desde 48 GiB (docs.ollama.com/context-length). La referencia del Modelfile indica num_ctx 2048 y la documentación de Aider también describe un valor de 2k, así que las fuentes se contradicen. Ejecuta `ollama ps` para ver el contexto asignado y usa `OLLAMA_CONTEXT_LENGTH` para cambiarlo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Debo usar «piensa paso a paso» con modelos locales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo si el modelo no tiene un modo de razonamiento propio y solo si una prueba con tus entradas muestra un beneficio. Los modelos de razonamiento como Qwen3 razonan antes de responder, y Ollama lo expone con la opción `think`. El artículo original de cadena de pensamiento presenta su resultado principal con un modelo de 540 000 millones de parámetros; no supongas el mismo efecto en modelos pequeños."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué ajustes de sampling uso con Qwen3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según la ficha de Qwen3: modo de razonamiento temperature 0.6, top_p 0.95, top_k 20, min_p 0; modo sin razonamiento temperature 0.7, top_p 0.8, top_k 20, min_p 0. La ficha desaconseja la decodificación greedy. Consulta la ficha de tu modelo exacto, porque otras familias publican valores distintos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo obtengo JSON válido con Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pasa un esquema JSON en el campo `format` de `/api/chat` y describe también el esquema en el prompt. La documentación de Ollama recomienda ambas cosas, además de una temperatura baja como 0 para una salida determinista. El esquema solo fija la forma; valida los valores en tu código."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántos ejemplos few-shot debo usar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay un número fijo. Empieza con dos o tres ejemplos cortos y variados, compara con zero-shot en cinco a diez entradas tuyas y añade más solo si los resultados mejoran. Cada ejemplo consume contexto; comprueba que todo el prompt quepa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar el mismo prompt en distintos modelos locales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A menudo, pero no siempre. La plantilla de chat, el comportamiento de razonamiento y los valores de sampling recomendados cambian según la familia de modelos; vuelve a probar con el modelo y la cuantización exactos que ejecutas, y de nuevo tras cada actualización del modelo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es seguro exponer mi servidor de modelos local a la red?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No sin protección. La API local de Ollama no requiere autenticación ([doc de Ollama](https://docs.ollama.com/api/authentication)), y al enlazarlo a 0.0.0.0 cualquiera que alcance el puerto puede usarlo. Mantenlo en localhost o pon delante un cortafuegos o un proxy inverso con autenticación."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "es",
+      "name": "Lista de comprobación de prompt engineering para LLMs locales",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Consultar la ficha del modelo",
+          "description": "Leer la plantilla de chat, el modo de razonamiento y los valores de sampling recomendados de tu modelo exacto."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Fijar el tamaño de contexto",
+          "description": "Confirmar el contexto asignado con `ollama ps` y aumentarlo para prompts largos."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Restringir el formato de salida",
+          "description": "Pasar un esquema JSON (Ollama `format`, llama.cpp `--json-schema`) y validar el resultado."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Probar con tus propias entradas",
+          "description": "Cambiar una variable cada vez y comparar versiones con cinco a diez entradas reales."
+        }
+      ]
+    }
+  },
+  pt: {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-pt.webp",
+    "title": "Prompt engineering LLMs locais 2026: templates, sampling",
+    "seoTitle": "Prompt engineering LLMs locais 2026: templates, sampling",
+    "intro": "Modelos locais diferem das APIs em nuvem de um jeito que um prompt não consegue esconder: você controla o template de chat, o tamanho do contexto e os ajustes de amostragem, e cada família de modelos documenta seus próprios valores recomendados. Este guia mostra o que configurar no Ollama, no llama.cpp e no LM Studio, como lidar com modelos de raciocínio, como obter saída estruturada e como testar um prompt com seus próprios exemplos.",
+    "metaDescription": "Prompt engineering para LLMs locais: templates de chat, prompts de sistema, modo de raciocínio, saída JSON e sampling segundo a doc do Ollama.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**Um modelo local responde bem quando o ambiente aplica o template de chat correto, a janela de contexto comporta o prompt inteiro e os valores de sampling seguem o model card. A redação do prompt vem depois desses três ajustes.**",
+    "audience": "Pessoas que executam LLMs locais com Ollama, llama.cpp ou LM Studio",
+    "readTime": "9 min de leitura",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "Pontos principais",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "Fatos rápidos",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "API em nuvem vs ambiente local",
+        "anchor": "#differences"
+      },
+      {
+        "label": "A cadeia de raciocínio ainda ajuda?",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "Saída estruturada (JSON)",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "Prompts de sistema e templates de chat",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "Valores de sampling",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "Exemplos few-shot",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "Erros comuns",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "Leitura relacionada",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "Leia primeiro o model card: ele informa o template de chat, se o modelo tem modo de raciocínio e os valores de sampling recomendados pelos autores (o Qwen3, por exemplo, indica temperature 0.6, top_p 0.95, top_k 20 no modo de raciocínio).",
+          "Deixe o ambiente aplicar o template de chat. Ollama, LM Studio e llama.cpp o leem do modelo; não cole tokens especiais à mão nos prompts.",
+          "Defina o tamanho do contexto de propósito. O Ollama escolhe um padrão conforme a sua VRAM, e um prompt longo com exemplos pode ultrapassá-lo; confira o tamanho alocado com `ollama ps`.",
+          "Para JSON, passe um esquema no campo `format` do Ollama, descreva o esquema também no prompt e use temperatura baixa.",
+          "Use exemplos e cadeia de raciocínio apenas quando um teste com suas próprias entradas mostrar benefício. Modelos de raciocínio já raciocinam antes de responder."
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "O prompt engineering local começa pelos ajustes do ambiente (template de chat, tamanho do contexto, valores de sampling do model card) e só depois pela redação, pelos exemplos e pelas instruções de raciocínio."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Em termos simples: um modelo local é tão bom quanto seus ajustes. Configure primeiro o template, a memória e os controles, depois refine o texto do prompt e teste com seus próprios exemplos."
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "Fatos rápidos",
+        "items": [
+          "**Padrões de sampling do Ollama (referência do Modelfile):** temperature 0.8, top_k 40, top_p 0.9, min_p 0.0, repeat_penalty 1.0 (desativado), num_predict -1.",
+          "**Contexto padrão do Ollama (doc de tamanho de contexto):** 4k tokens abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB, 256k a partir de 48 GiB. A referência do Modelfile ainda lista num_ctx 2048; confirme o valor real com `ollama ps`.",
+          "**Model card do Qwen3:** modo de raciocínio temperature 0.6, top_p 0.95, top_k 20, min_p 0; modo sem raciocínio 0.7, 0.8, 20, 0. O card desaconselha a decodificação greedy.",
+          "**Model card do Qwen3-Coder-30B-A3B-Instruct:** temperature 0.7, top_p 0.8, top_k 20, repetition_penalty 1.05.",
+          "**Padrões do llama-cli (llama.cpp):** temperature 0.80, top_k 40, top_p 0.95, repeat penalty 1.00; o template de chat é lido dos metadados do modelo e `--json-schema` restringe a saída.",
+          "**Fonte sobre cadeia de raciocínio:** Wei et al. (2022) relatam o resultado principal em um modelo de 540 bilhões de parâmetros; o efeito em um modelo local pequeno deve ser testado, não presumido."
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "Em que um ambiente local difere de uma API em nuvem?",
+        "rows": [
+          {
+            "Aspecto": "Janela de contexto",
+            "API em nuvem": "Definida pelo provedor",
+            "Ambiente local": "Você define; custa memória",
+            "O que fazer": "Defina e confira com `ollama ps`"
+          },
+          {
+            "Aspecto": "Template de chat",
+            "API em nuvem": "Aplicado pela API",
+            "Ambiente local": "Lido dos metadados do modelo",
+            "O que fazer": "Sem tokens especiais à mão"
+          },
+          {
+            "Aspecto": "Sampling",
+            "API em nuvem": "Padrões do provedor",
+            "Ambiente local": "Varia por ferramenta",
+            "O que fazer": "Parta do model card"
+          },
+          {
+            "Aspecto": "Modo de raciocínio",
+            "API em nuvem": "Definido pelo provedor",
+            "Ambiente local": "Depende do modelo",
+            "O que fazer": "Use `think` quando houver suporte"
+          },
+          {
+            "Aspecto": "Saída estruturada",
+            "API em nuvem": "Recurso do provedor",
+            "Ambiente local": "`format` (Ollama), `--json-schema`",
+            "O que fazer": "Passe um esquema e valide"
+          },
+          {
+            "Aspecto": "Prompt de sistema",
+            "API em nuvem": "Campo da requisição",
+            "Ambiente local": "Modelfile ou mensagem `system`",
+            "O que fazer": "Curto e específico"
+          }
+        ],
+        "columns": [
+          "Aspecto",
+          "API em nuvem",
+          "Ambiente local",
+          "O que fazer"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "A cadeia de raciocínio ainda ajuda modelos locais?",
+        "content": [
+          "**Depende de o modelo já raciocinar sozinho.** Modelos com modo de raciocínio, como o Qwen3, produzem o raciocínio antes da resposta; o Ollama o expõe pela opção `think` e o devolve em `message.thinking`. Para eles, acrescentar “pense passo a passo” em geral só repete o que o modelo já faz.",
+          "Em modelos sem modo de raciocínio, pedir etapas antes da resposta final pode ajudar em aritmética e perguntas de vários passos. O artigo original sobre cadeia de raciocínio (Wei et al., 2022) relata o resultado principal em um modelo de 540 bilhões de parâmetros; teste o efeito no seu modelo e nas suas entradas antes de confiar nele.",
+          "Peça a resposta final em uma linha própria (por exemplo “Final answer:”) para que um script possa extraí-la, e execute as mesmas cinco a dez perguntas com e sem a instrução. Veja como agentes raciocinam para escolher ferramentas em [agentes de IA locais com LangGraph e Ollama](/pt/local-llms/local-ai-agents-langgraph-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "Sugestão: mantenha o raciocínio ligado para raciocínio de vários passos e planejamento, e desligue (`\"think\": false`) para extração ou formatação simples, em que o texto de raciocínio só alonga a resposta."
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "Como obter JSON confiável de um modelo local?",
+        "content": [
+          "**Passe um esquema JSON no campo `format` do Ollama em vez de apenas pedir JSON no prompt.** A documentação do Ollama diz que um esquema em `format` restringe a resposta a essa estrutura e recomenda também passar o esquema como string no prompt para orientar o modelo, além de temperatura baixa, como 0, para saída mais determinística.",
+          "O llama.cpp oferece a mesma ideia com `--json-schema` no llama-cli, e o LM Studio lista saída estruturada em sua documentação para desenvolvedores. Verifique se seu modelo, versão e endpoint dão suporte. Para pipelines de recuperação com extração estruturada, veja [RAG local](/pt/local-llms/local-rag-2026).",
+          "Um esquema fixa o formato da resposta, não a correção dos valores. Valide o conteúdo no seu próprio código."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Sem esquema, um modelo pode envolver o JSON em texto ou em um bloco Markdown. Frases como “responda apenas com JSON” reduzem isso, mas não o impõem."
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "Como definir prompts de sistema e templates no Ollama, LM Studio e llama.cpp?",
+        "content": [
+          "**O prompt de sistema entra no template de chat do modelo, e o ambiente aplica esse template para você.** A documentação do Ollama diz que a instrução `SYSTEM` “specifies the system message to be used in the template, if applicable”; um template sem espaço para sistema pode ignorá-la.",
+          "Ollama: salve o Modelfile abaixo, execute `ollama create py-helper -f Modelfile` e depois `ollama run py-helper`. Em chamadas de API, envie o prompt de sistema como mensagem com papel `system`.",
+          "llama.cpp: `llama-cli -m model.gguf -sys \"You are a Python reviewer.\"` define o prompt de sistema “if applicable, depending on chat template”. O template é lido dos metadados do modelo e `--chat-template` o substitui.",
+          "LM Studio: use o campo de prompt de sistema nas configurações do chat, ou envie uma mensagem `system` ao servidor compatível com OpenAI (a documentação usa `http://localhost:1234/v1` nos exemplos). A compatibilidade vale para os endpoints suportados; teste as chamadas de que você depende."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "Aviso: se você definir `OLLAMA_HOST=0.0.0.0` ou expuser a porta de outra forma, qualquer pessoa que a alcance poderá usar seu modelo. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)); use firewall ou um proxy reverso com autenticação e trate outros servidores locais do mesmo modo, salvo se a documentação deles disser o contrário."
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "Quais valores de sampling usar em modelos locais?",
+        "content": [
+          "**Comece pelos valores do model card e altere um ajuste por vez.** Ollama e llama.cpp trazem padrões diferentes (tabela abaixo), então o mesmo modelo pode se comportar de forma distinta em cada ferramenta.",
+          "O Qwen3 documenta valores separados para os modos com e sem raciocínio e diz para não usar decodificação greedy, que segundo o card “can lead to performance degradation and endless repetitions”. O card do Qwen3-Coder-30B-A3B-Instruct lista temperature 0.7, top_p 0.8, top_k 20 e repetition_penalty 1.05.",
+          "Uma temperatura menor deixa a saída mais repetível, mas um card que alerta contra decodificação greedy vale mais que uma regra genérica como “use 0 para fatos”. A doc de saídas estruturadas do Ollama sugere 0 apenas para JSON determinístico."
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "Nota: repeat_penalty é 1.0 (desativado) na referência do Modelfile do Ollama. Conselhos antigos de usar 1.1 são uma mudança que você mesmo faz, e só se o model card ou seus testes a sustentarem."
+          }
+        ],
+        "rows": [
+          {
+            "Ajuste": "temperature",
+            "Padrão do Ollama": "0.8",
+            "Padrão do llama.cpp": "0.80",
+            "Card Qwen3 (racioc. / sem)": "0.6 / 0.7"
+          },
+          {
+            "Ajuste": "top_p",
+            "Padrão do Ollama": "0.9",
+            "Padrão do llama.cpp": "0.95",
+            "Card Qwen3 (racioc. / sem)": "0.95 / 0.8"
+          },
+          {
+            "Ajuste": "top_k",
+            "Padrão do Ollama": "40",
+            "Padrão do llama.cpp": "40",
+            "Card Qwen3 (racioc. / sem)": "20 / 20"
+          },
+          {
+            "Ajuste": "repeat penalty",
+            "Padrão do Ollama": "1.0 (off)",
+            "Padrão do llama.cpp": "1.00 (off)",
+            "Card Qwen3 (racioc. / sem)": "não informado"
+          }
+        ],
+        "columns": [
+          "Ajuste",
+          "Padrão do Ollama",
+          "Padrão do llama.cpp",
+          "Card Qwen3 (racioc. / sem)"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "Quando os exemplos few-shot ajudam?",
+        "content": [
+          "**Exemplos ajudam mais quando o formato de saída ou o conjunto de rótulos é incomum, e eles custam contexto.** Poucos exemplos curtos e variados (um caso fácil, um difícil, um limite) mostram um formato melhor que uma descrição longa. Não há número fixo que sirva a todo modelo: comece com dois ou três e compare com zero-shot nas suas próprias entradas de teste.",
+          "Cada exemplo consome contexto. A documentação do Aider sobre o Ollama avisa que o Ollama descarta, sem aviso, o que passa do limite de contexto; confira o tamanho alocado com `ollama ps` e aumente-o com `OLLAMA_CONTEXT_LENGTH` se o prompt for longo."
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "Dica: varie os exemplos (um fácil, um difícil, um limite) em vez de usar três parecidos, e mantenha a redação dos rótulos idêntica em todos."
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "Quais são os erros comuns de prompt engineering com modelos locais?",
+        "items": [
+          "**Usar o mesmo conjunto de valores de sampling para todos os modelos.** Ollama, llama.cpp e cada model card diferem; leia o card.",
+          "**Deixar o contexto no padrão em prompts longos.** O padrão do Ollama depende da VRAM; confira com `ollama ps` e defina `OLLAMA_CONTEXT_LENGTH` quando necessário.",
+          "**Escrever à mão os tokens do template de chat.** Deixe o ambiente aplicar o template; substitua-o apenas com `--chat-template` ou um `TEMPLATE` de Modelfile se você conhecer o formato do modelo.",
+          "**Pedir JSON só em texto.** Use o esquema `format` (Ollama) ou `--json-schema` (llama.cpp) e valide o resultado.",
+          "**Mudar várias coisas de uma vez.** Altere uma variável (redação, exemplos, temperatura, raciocínio) e execute de novo as mesmas entradas de teste."
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "Montagem do teste: reúna de cinco a dez entradas reais suas, guarde cada versão do prompt junto com as saídas e compare as versões nessas entradas. Esta página não executou benchmark próprio e, por isso, não afirma ganhos de precisão."
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "Perguntas frequentes sobre prompting de LLMs locais",
+        "faqs": [
+          {
+            "q": "Por que um modelo local ignora meu prompt de sistema?",
+            "a": "A mensagem de sistema só funciona se o template de chat tiver um espaço para ela; segundo a documentação do Ollama, a instrução `SYSTEM` é usada no template “if applicable”. Verifique se o modelo é um modelo de chat ajustado a instruções, se o ambiente aplica seu template e se o prompt inteiro cabe no contexto. Modelos base podem não seguir instruções de chat."
+          },
+          {
+            "q": "Qual tamanho de contexto o Ollama usa por padrão?",
+            "a": "Depende da VRAM: 4k tokens abaixo de 24 GiB, 32k de 24 a 48 GiB e 256k a partir de 48 GiB (docs.ollama.com/context-length). A referência do Modelfile lista num_ctx 2048 e a documentação do Aider também descreve um padrão de 2k, então as fontes divergem. Execute `ollama ps` para ver o contexto alocado e use `OLLAMA_CONTEXT_LENGTH` para alterá-lo."
+          },
+          {
+            "q": "Devo usar “pense passo a passo” com modelos locais?",
+            "a": "Só se o modelo não tiver modo de raciocínio próprio e só se um teste com suas entradas mostrar benefício. Modelos de raciocínio como o Qwen3 raciocinam antes de responder, e o Ollama expõe isso com a opção `think`. O artigo original sobre cadeia de raciocínio relata o resultado principal em um modelo de 540 bilhões de parâmetros; não presuma o mesmo efeito em modelos pequenos."
+          },
+          {
+            "q": "Quais ajustes de sampling usar com o Qwen3?",
+            "a": "Segundo o model card do Qwen3: modo de raciocínio temperature 0.6, top_p 0.95, top_k 20, min_p 0; modo sem raciocínio temperature 0.7, top_p 0.8, top_k 20, min_p 0. O card desaconselha a decodificação greedy. Consulte o card do seu modelo exato, pois outras famílias publicam valores diferentes."
+          },
+          {
+            "q": "Como obter JSON válido do Ollama?",
+            "a": "Passe um esquema JSON no campo `format` de `/api/chat` e descreva o esquema também no prompt. A documentação do Ollama recomenda ambos, além de temperatura baixa, como 0, para saída determinística. O esquema fixa apenas o formato; valide os valores no seu código."
+          },
+          {
+            "q": "Quantos exemplos few-shot devo usar?",
+            "a": "Não há número fixo. Comece com dois ou três exemplos curtos e variados, compare com zero-shot em cinco a dez entradas suas e acrescente mais só se os resultados melhorarem. Cada exemplo consome contexto; confira se o prompt inteiro cabe."
+          },
+          {
+            "q": "Posso usar o mesmo prompt em modelos locais diferentes?",
+            "a": "Muitas vezes, mas nem sempre. Template de chat, comportamento de raciocínio e valores de sampling recomendados variam conforme a família do modelo; teste de novo no modelo e na quantização exatos que você executa, e outra vez após cada atualização do modelo."
+          },
+          {
+            "q": "É seguro expor meu servidor de modelo local à rede?",
+            "a": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leitura relacionada",
+        "items": [
+          "[Cadeia de raciocínio explicada](/pt/prompt-engineering/chain-of-thought-prompting) -- Raciocínio estruturado para saídas melhores.",
+          "[Fine-tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) -- Quando adaptar modelos além do prompt engineering.",
+          "[RAG local 2026: geração aumentada por recuperação](/pt/local-llms/local-rag-2026) -- Adicione recuperação de documentos aos seus prompts.",
+          "[Agentes de IA locais com LangGraph e Ollama](/pt/local-llms/local-ai-agents-langgraph-ollama) -- Agentes usam prompting internamente para escolher ferramentas.",
+          "[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Configure seu ambiente de LLM local.",
+          "[Melhores LLMs open source locais 2026](/pt/local-llms/top-open-source-models-ollama) -- Escolha um modelo para suas necessidades de prompting."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[Ollama: autenticação da API](https://docs.ollama.com/api/authentication) — autenticação da API — a API local não exige autenticação.",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE e padrões de parâmetros (verificado com o Ollama v0.40.22, lançado em 2026-12-05).",
+          "[Ollama context length](https://docs.ollama.com/context-length) — contexto padrão por VRAM e como alterá-lo.",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — o campo `format` e as dicas sobre esquemas.",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — a opção `think` e `message.thinking`.",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — valores de sampling com e sem raciocínio, alerta sobre decodificação greedy.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — valores de sampling recomendados.",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — opções e padrões (a build b13171 do llama.cpp era a versão mais recente em 2026-12-11).",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — endpoints do servidor local.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — aviso sobre o limite de contexto do Ollama.",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — o artigo original sobre cadeia de raciocínio."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Prompt engineering LLMs locais 2026: templates, sampling",
+      "description": "Prompt engineering para LLMs locais: templates de chat, prompts de sistema, modo de raciocínio, saída JSON e sampling segundo a doc do Ollama.",
+      "url": "https://www.promptquorum.com/pt/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Prompt engineering LLM local"
+        },
+        {
+          "@type": "Thing",
+          "name": "Templates de chat"
+        },
+        {
+          "@type": "Thing",
+          "name": "Prompt de sistema no Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "Saída estruturada com esquema JSON"
+        },
+        {
+          "@type": "Thing",
+          "name": "Parâmetros de sampling de LLM"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Como definir um prompt de sistema no Ollama",
+      "inLanguage": "pt-BR",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Escrever um Modelfile com instrução SYSTEM e valores de sampling",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Criar o modelo personalizado",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Executar o modelo personalizado",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Conferir o contexto alocado e o processador",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que um modelo local ignora meu prompt de sistema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A mensagem de sistema só funciona se o template de chat tiver um espaço para ela; segundo a documentação do Ollama, a instrução `SYSTEM` é usada no template “if applicable”. Verifique se o modelo é um modelo de chat ajustado a instruções, se o ambiente aplica seu template e se o prompt inteiro cabe no contexto. Modelos base podem não seguir instruções de chat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual tamanho de contexto o Ollama usa por padrão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende da VRAM: 4k tokens abaixo de 24 GiB, 32k de 24 a 48 GiB e 256k a partir de 48 GiB (docs.ollama.com/context-length). A referência do Modelfile lista num_ctx 2048 e a documentação do Aider também descreve um padrão de 2k, então as fontes divergem. Execute `ollama ps` para ver o contexto alocado e use `OLLAMA_CONTEXT_LENGTH` para alterá-lo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Devo usar “pense passo a passo” com modelos locais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Só se o modelo não tiver modo de raciocínio próprio e só se um teste com suas entradas mostrar benefício. Modelos de raciocínio como o Qwen3 raciocinam antes de responder, e o Ollama expõe isso com a opção `think`. O artigo original sobre cadeia de raciocínio relata o resultado principal em um modelo de 540 bilhões de parâmetros; não presuma o mesmo efeito em modelos pequenos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais ajustes de sampling usar com o Qwen3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Segundo o model card do Qwen3: modo de raciocínio temperature 0.6, top_p 0.95, top_k 20, min_p 0; modo sem raciocínio temperature 0.7, top_p 0.8, top_k 20, min_p 0. O card desaconselha a decodificação greedy. Consulte o card do seu modelo exato, pois outras famílias publicam valores diferentes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como obter JSON válido do Ollama?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Passe um esquema JSON no campo `format` de `/api/chat` e descreva o esquema também no prompt. A documentação do Ollama recomenda ambos, além de temperatura baixa, como 0, para saída determinística. O esquema fixa apenas o formato; valide os valores no seu código."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quantos exemplos few-shot devo usar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não há número fixo. Comece com dois ou três exemplos curtos e variados, compare com zero-shot em cinco a dez entradas suas e acrescente mais só se os resultados melhorarem. Cada exemplo consome contexto; confira se o prompt inteiro cabe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso usar o mesmo prompt em modelos locais diferentes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muitas vezes, mas nem sempre. Template de chat, comportamento de raciocínio e valores de sampling recomendados variam conforme a família do modelo; teste de novo no modelo e na quantização exatos que você executa, e outra vez após cada atualização do modelo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É seguro expor meu servidor de modelo local à rede?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não sem proteção. A API local do Ollama não exige autenticação ([doc do Ollama](https://docs.ollama.com/api/authentication)), e ao vinculá-lo a 0.0.0.0 qualquer pessoa que alcance a porta pode usá-lo. Mantenha-o em localhost ou coloque na frente um firewall ou um proxy reverso com autenticação."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "pt-BR",
+      "name": "Checklist de prompt engineering para LLMs locais",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Consultar o model card",
+          "description": "Ler o template de chat, o modo de raciocínio e os valores de sampling recomendados do seu modelo exato."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Definir o tamanho do contexto",
+          "description": "Confirmar o contexto alocado com `ollama ps` e aumentá-lo para prompts longos."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Restringir o formato de saída",
+          "description": "Passar um esquema JSON (Ollama `format`, llama.cpp `--json-schema`) e validar o resultado."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Testar com suas próprias entradas",
+          "description": "Alterar uma variável por vez e comparar versões em cinco a dez entradas reais."
+        }
+      ]
+    }
+  },
+  ar: {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-ar.webp",
+    "title": "هندسة الأوامر للنماذج المحلية 2026: القوالب والعينات",
+    "seoTitle": "هندسة الأوامر للنماذج المحلية 2026: القوالب والعينات",
+    "intro": "تختلف النماذج المحلية عن واجهات السحابة بطريقة لا يستطيع الأمر (prompt) إخفاءها: أنت تتحكم في قالب المحادثة وحجم السياق وإعدادات أخذ العينات، وكل عائلة نماذج توثّق قيمها الموصى بها. يوضح هذا الدليل ما تضبطه في Ollama وllama.cpp وLM Studio، وكيف تتعامل مع نماذج التفكير، وكيف تحصل على مخرجات منظّمة، وكيف تختبر الأمر على أمثلتك الخاصة.",
+    "metaDescription": "هندسة الأوامر للنماذج المحلية: قوالب المحادثة وأوامر النظام ووضع التفكير ومخرجات JSON وقيم أخذ العينات وفق وثائق Ollama وبطاقات النماذج.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**يجيب النموذج المحلي جيدًا عندما تطبّق بيئة التشغيل قالب المحادثة الصحيح، وتتسع نافذة السياق للأمر كاملًا، وتطابق قيم أخذ العينات بطاقة النموذج. صياغة الأمر تأتي بعد هذه الإعدادات الثلاثة.**",
+    "audience": "من يشغّلون نماذج LLM محلية عبر Ollama أو llama.cpp أو LM Studio",
+    "readTime": "9 دقائق للقراءة",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "النقاط الرئيسية",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "حقائق سريعة",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "واجهة السحابة مقابل البيئة المحلية",
+        "anchor": "#differences"
+      },
+      {
+        "label": "هل ما زالت سلسلة التفكير مفيدة؟",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "المخرجات المنظّمة (JSON)",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "أوامر النظام وقوالب المحادثة",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "قيم أخذ العينات",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "أمثلة few-shot",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "أخطاء شائعة",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "#faq"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "اقرأ بطاقة النموذج أولًا: فهي تذكر قالب المحادثة وما إذا كان للنموذج وضع تفكير وقيم أخذ العينات التي يوصي بها مؤلفوه (تذكر Qwen3 مثلًا temperature 0.6 وtop_p 0.95 وtop_k 20 في وضع التفكير).",
+          "اترك بيئة التشغيل تطبّق قالب المحادثة. يقرؤه Ollama وLM Studio وllama.cpp من النموذج؛ لا تدرج رموزًا خاصة يدويًا في الأوامر.",
+          "حدّد حجم السياق عن قصد. يختار Ollama قيمة افتراضية بحسب VRAM، وقد يتجاوزها أمر طويل مع أمثلة؛ تحقق من الحجم المخصص بـ `ollama ps`.",
+          "لمخرجات JSON، مرّر مخططًا في حقل `format` في Ollama، ووصف المخطط أيضًا في الأمر، واستخدم درجة حرارة منخفضة.",
+          "أضف الأمثلة وسلسلة التفكير فقط عندما يُظهر اختبار على مدخلاتك فائدة. نماذج التفكير تفكّر أصلًا قبل أن تجيب."
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "تبدأ هندسة الأوامر للنماذج المحلية بإعدادات بيئة التشغيل (قالب المحادثة وحجم السياق وقيم أخذ العينات من بطاقة النموذج) ثم تأتي الصياغة والأمثلة وتعليمات التفكير."
+          },
+          {
+            "type": "plain-terms",
+            "text": "ببساطة: جودة النموذج المحلي تعتمد على إعداداته. اضبط القالب والذاكرة ومفاتيح التحكم أولًا، ثم حسّن نص الأمر واختبره على أمثلتك الخاصة."
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "حقائق سريعة",
+        "items": [
+          "**القيم الافتراضية لأخذ العينات في Ollama (مرجع Modelfile):** temperature 0.8 وtop_k 40 وtop_p 0.9 وmin_p 0.0 وrepeat_penalty 1.0 (معطّل) وnum_predict -1.",
+          "**السياق الافتراضي في Ollama (وثائق طول السياق):** 4k رمز تحت 24 GiB من VRAM، و32k من 24 إلى 48 GiB، و256k من 48 GiB. ما زال مرجع Modelfile يذكر num_ctx 2048، فتحقق من القيمة الفعلية بـ `ollama ps`.",
+          "**بطاقة Qwen3:** وضع التفكير temperature 0.6 وtop_p 0.95 وtop_k 20 وmin_p 0؛ وضع عدم التفكير 0.7 و0.8 و20 و0. تنصح البطاقة بعدم استخدام الفك الجشع (greedy decoding).",
+          "**بطاقة Qwen3-Coder-30B-A3B-Instruct:** temperature 0.7 وtop_p 0.8 وtop_k 20 وrepetition_penalty 1.05.",
+          "**القيم الافتراضية لـ llama-cli في llama.cpp:** temperature 0.80 وtop_k 40 وtop_p 0.95 وrepeat penalty 1.00؛ يُقرأ قالب المحادثة من بيانات النموذج الوصفية ويقيّد `--json-schema` المخرجات.",
+          "**مصدر سلسلة التفكير:** يعرض Wei وآخرون (2022) نتيجتهم الرئيسية على نموذج بحجم 540 مليار معامل؛ أثرها على نموذج محلي صغير أمر يجب اختباره لا افتراضه."
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "بمَ تختلف بيئة التشغيل المحلية عن واجهة السحابة؟",
+        "rows": [
+          {
+            "الجانب": "نافذة السياق",
+            "واجهة السحابة": "يحددها المزوّد",
+            "البيئة المحلية": "تحددها أنت؛ تكلّف ذاكرة",
+            "ما تفعله": "حدّدها وتحقق بـ `ollama ps`"
+          },
+          {
+            "الجانب": "قالب المحادثة",
+            "واجهة السحابة": "تطبّقه الواجهة",
+            "البيئة المحلية": "يُقرأ من بيانات النموذج",
+            "ما تفعله": "لا رموز خاصة يدويًا"
+          },
+          {
+            "الجانب": "أخذ العينات",
+            "واجهة السحابة": "قيم المزوّد",
+            "البيئة المحلية": "تختلف حسب الأداة",
+            "ما تفعله": "ابدأ من بطاقة النموذج"
+          },
+          {
+            "الجانب": "وضع التفكير",
+            "واجهة السحابة": "يحدده المزوّد",
+            "البيئة المحلية": "يعتمد على النموذج",
+            "ما تفعله": "استخدم `think` حيث يُدعم"
+          },
+          {
+            "الجانب": "المخرجات المنظّمة",
+            "واجهة السحابة": "ميزة لدى المزوّد",
+            "البيئة المحلية": "`format` (Ollama) و`--json-schema`",
+            "ما تفعله": "مرّر مخططًا ثم تحقق"
+          },
+          {
+            "الجانب": "أمر النظام",
+            "واجهة السحابة": "حقل في الطلب",
+            "البيئة المحلية": "Modelfile أو رسالة `system`",
+            "ما تفعله": "اجعله قصيرًا ومحددًا"
+          }
+        ],
+        "columns": [
+          "الجانب",
+          "واجهة السحابة",
+          "البيئة المحلية",
+          "ما تفعله"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "هل ما زالت سلسلة التفكير تفيد النماذج المحلية؟",
+        "content": [
+          "**يعتمد ذلك على ما إذا كان النموذج يفكّر بنفسه أصلًا.** النماذج ذات وضع التفكير، مثل Qwen3، تنتج استدلالًا قبل الإجابة؛ ويعرضه Ollama عبر الخيار `think` ويعيده في `message.thinking`. وبالنسبة لها، فإن إضافة «فكّر خطوة بخطوة» تكرّر في الغالب ما يفعله النموذج أصلًا.",
+          "في النماذج التي بلا وضع تفكير، قد يفيد طلب الخطوات قبل الإجابة النهائية في الحساب والأسئلة متعددة الخطوات. تعرض ورقة سلسلة التفكير الأصلية (Wei وآخرون، 2022) نتيجتها الرئيسية على نموذج بحجم 540 مليار معامل، فاختبر الأثر على نموذجك ومدخلاتك قبل الاعتماد عليه.",
+          "اطلب الإجابة النهائية في سطر مستقل (مثل «Final answer:») ليتمكن سكربت من استخراجها، ونفّذ الأسئلة نفسها (خمسة إلى عشرة) مع التعليمة وبدونها. لمعرفة كيف تستدل الوكلاء لاختيار الأدوات راجع [وكلاء الذكاء الاصطناعي المحليون مع LangGraph وOllama](/ar/local-llms/local-ai-agents-langgraph-ollama)."
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "اقتراح: أبقِ التفكير مفعّلًا للاستدلال متعدد الخطوات والتخطيط، وعطّله (`\"think\": false`) للاستخراج أو التنسيق البسيط حيث لا يضيف نص الاستدلال سوى الطول."
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "كيف تحصل على JSON موثوق من نموذج محلي؟",
+        "content": [
+          "**مرّر مخطط JSON في حقل `format` في Ollama بدلًا من طلب JSON في الأمر فقط.** تذكر وثائق Ollama أن المخطط في `format` يقيّد الإجابة بتلك البنية، وتوصي بتمرير المخطط أيضًا كنص في الأمر لتوجيه النموذج، مع درجة حرارة منخفضة مثل 0 لمخرجات أكثر حتمية.",
+          "يوفّر llama.cpp الفكرة نفسها عبر `--json-schema` في llama-cli، ويذكر LM Studio المخرجات المنظّمة في وثائق المطورين. تحقق من أن نموذجك وإصدارك ونقطة النهاية تدعمها. لخطوط الاسترجاع التي تحتاج استخراجًا منظّمًا راجع [RAG المحلي](/ar/local-llms/local-rag-2026).",
+          "المخطط يثبّت شكل الإجابة لا صحة قيمها. تحقق من المحتوى في شيفرتك أنت."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "بدون مخطط قد يغلّف النموذج JSON بنص أو بكتلة Markdown. عبارات مثل «أجب بـ JSON فقط» تقلل ذلك لكنها لا تفرضه."
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "كيف تضبط أوامر النظام والقوالب في Ollama وLM Studio وllama.cpp؟",
+        "content": [
+          "**يوضع أمر النظام في قالب المحادثة الخاص بالنموذج، وتطبّق بيئة التشغيل هذا القالب نيابةً عنك.** تقول وثائق Ollama إن تعليمة `SYSTEM` «specifies the system message to be used in the template, if applicable»؛ لذا قد يتجاهلها قالب لا يتضمن موضعًا لرسالة النظام.",
+          "Ollama: احفظ ملف Modelfile أدناه ونفّذ `ollama create py-helper -f Modelfile` ثم `ollama run py-helper`. في استدعاءات API أرسل أمر النظام كرسالة بدور `system`.",
+          "llama.cpp: الأمر `llama-cli -m model.gguf -sys \"You are a Python reviewer.\"` يضبط أمر النظام «if applicable, depending on chat template». يُقرأ القالب من بيانات النموذج الوصفية ويتجاوزه `--chat-template`.",
+          "LM Studio: استخدم حقل أمر النظام في إعدادات المحادثة، أو أرسل رسالة `system` إلى خادمه المتوافق مع OpenAI (تستخدم وثائقه `http://localhost:1234/v1` في الأمثلة). التوافق يشمل نقاط النهاية المدعومة، فاختبر الاستدعاءات التي تعتمد عليها."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "تحذير: إذا ضبطت `OLLAMA_HOST=0.0.0.0` أو عرّضت المنفذ بأي طريقة أخرى، فيمكن لأي شخص يصل إليه استخدام نموذجك. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))؛ استخدم جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة، وعامل الخوادم المحلية الأخرى بالطريقة نفسها ما لم تقل وثائقها خلاف ذلك."
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "ما قيم أخذ العينات التي تستخدمها مع النماذج المحلية؟",
+        "content": [
+          "**ابدأ بقيم بطاقة النموذج وغيّر إعدادًا واحدًا في كل مرة.** يأتي Ollama وllama.cpp بقيم افتراضية مختلفة (الجدول أدناه)، لذا قد يتصرف النموذج نفسه بشكل مختلف في كل أداة.",
+          "توثّق Qwen3 قيمًا منفصلة لوضعي التفكير وعدمه وتنصح بعدم استخدام الفك الجشع، الذي تقول البطاقة إنه «can lead to performance degradation and endless repetitions». وتذكر بطاقة Qwen3-Coder-30B-A3B-Instruct القيم temperature 0.7 وtop_p 0.8 وtop_k 20 وrepetition_penalty 1.05.",
+          "درجة الحرارة الأقل تجعل المخرجات أكثر تكرارًا للنتيجة نفسها، لكن بطاقة تحذّر من الفك الجشع تتقدّم على قاعدة عامة مثل «استخدم 0 للحقائق». وتقترح وثائق Ollama للمخرجات المنظّمة القيمة 0 لـ JSON الحتمي فقط."
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "ملاحظة: قيمة repeat_penalty هي 1.0 (معطّل) في مرجع Modelfile لدى Ollama. النصائح القديمة باستخدام 1.1 تغيير تجريه بنفسك، وفقط إذا دعمته بطاقة النموذج أو اختباراتك."
+          }
+        ],
+        "rows": [
+          {
+            "الإعداد": "temperature",
+            "افتراضي Ollama": "0.8",
+            "افتراضي llama.cpp": "0.80",
+            "بطاقة Qwen3 (تفكير / بدونه)": "0.6 / 0.7"
+          },
+          {
+            "الإعداد": "top_p",
+            "افتراضي Ollama": "0.9",
+            "افتراضي llama.cpp": "0.95",
+            "بطاقة Qwen3 (تفكير / بدونه)": "0.95 / 0.8"
+          },
+          {
+            "الإعداد": "top_k",
+            "افتراضي Ollama": "40",
+            "افتراضي llama.cpp": "40",
+            "بطاقة Qwen3 (تفكير / بدونه)": "20 / 20"
+          },
+          {
+            "الإعداد": "repeat penalty",
+            "افتراضي Ollama": "1.0 (off)",
+            "افتراضي llama.cpp": "1.00 (off)",
+            "بطاقة Qwen3 (تفكير / بدونه)": "غير مذكور"
+          }
+        ],
+        "columns": [
+          "الإعداد",
+          "افتراضي Ollama",
+          "افتراضي llama.cpp",
+          "بطاقة Qwen3 (تفكير / بدونه)"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "متى تفيد أمثلة few-shot؟",
+        "content": [
+          "**تفيد الأمثلة أكثر حين يكون تنسيق المخرجات أو مجموعة التصنيفات غير مألوفة، وهي تستهلك السياق.** بضعة أمثلة قصيرة ومتنوعة (حالة سهلة وأخرى صعبة وأخرى حدّية) تُظهر التنسيق أفضل من وصف طويل. لا يوجد عدد ثابت يناسب كل نموذج: ابدأ بمثالين أو ثلاثة وقارن مع zero-shot على مدخلات اختبارك.",
+          "كل مثال يستهلك سياقًا. تحذّر وثائق Aider الخاصة بـ Ollama من أن Ollama يتجاهل دون إشعار ما يتجاوز حد السياق؛ لذا تحقق من الحجم المخصص بـ `ollama ps` وارفعه عبر `OLLAMA_CONTEXT_LENGTH` إن كان الأمر طويلًا."
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "نصيحة: نوّع الأمثلة (سهل وصعب وحدّي) بدل استخدام ثلاثة متشابهة، وأبقِ صياغة التصنيفات متطابقة في جميع الأمثلة."
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "ما الأخطاء الشائعة في هندسة الأوامر مع النماذج المحلية؟",
+        "items": [
+          "**استخدام مجموعة قيم أخذ عينات واحدة لكل النماذج.** تختلف قيم Ollama وllama.cpp وكل بطاقة؛ اقرأ البطاقة.",
+          "**ترك السياق على القيمة الافتراضية مع أوامر طويلة.** تعتمد القيمة الافتراضية في Ollama على VRAM؛ تحقق منها بـ `ollama ps` واضبط `OLLAMA_CONTEXT_LENGTH` عند الحاجة.",
+          "**كتابة رموز قالب المحادثة يدويًا.** اترك بيئة التشغيل تطبّق القالب؛ لا تتجاوزه إلا بـ `--chat-template` أو `TEMPLATE` في Modelfile حين تعرف تنسيق النموذج.",
+          "**طلب JSON بالنص فقط.** استخدم مخطط `format` (Ollama) أو `--json-schema` (llama.cpp) وتحقق من النتيجة.",
+          "**تغيير عدة أشياء دفعة واحدة.** غيّر متغيرًا واحدًا (الصياغة أو الأمثلة أو درجة الحرارة أو التفكير) وأعد تشغيل مدخلات الاختبار نفسها."
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "إعداد الاختبار: احتفظ بخمسة إلى عشرة مدخلات حقيقية من عندك، واحفظ كل نسخة من الأمر بجانب مخرجاتها، وقارن النسخ على هذه المدخلات. لم تُجرِ هذه الصفحة اختبار أداء خاصًا بها، ولذلك لا تدّعي أي مكاسب في الدقة."
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "أسئلة شائعة حول كتابة الأوامر للنماذج المحلية",
+        "faqs": [
+          {
+            "q": "لماذا يتجاهل النموذج المحلي أمر النظام الخاص بي؟",
+            "a": "تعمل رسالة النظام فقط إذا كان في قالب المحادثة موضع لها، وتقول وثائق Ollama إن تعليمة `SYSTEM` تُستخدم في القالب «if applicable». تحقق من أن النموذج نموذج محادثة مضبوط على التعليمات، وأن بيئة التشغيل تطبّق قالبه، وأن الأمر كاملًا يتسع في السياق. قد لا تتبع النماذج الأساسية تعليمات المحادثة."
+          },
+          {
+            "q": "ما حجم السياق الذي يستخدمه Ollama افتراضيًا؟",
+            "a": "يعتمد على VRAM: 4k رمز تحت 24 GiB، و32k من 24 إلى 48 GiB، و256k من 48 GiB (docs.ollama.com/context-length). يذكر مرجع Modelfile القيمة num_ctx 2048، وتصف وثائق Aider أيضًا قيمة افتراضية 2k، فالمصادر متعارضة. نفّذ `ollama ps` لرؤية السياق المخصص واستخدم `OLLAMA_CONTEXT_LENGTH` لتغييره."
+          },
+          {
+            "q": "هل أستخدم «فكّر خطوة بخطوة» مع النماذج المحلية؟",
+            "a": "فقط إذا لم يكن للنموذج وضع تفكير خاص به، وفقط إذا أظهر اختبار على مدخلاتك فائدة. نماذج التفكير مثل Qwen3 تفكّر قبل الإجابة، ويعرض Ollama ذلك بالخيار `think`. تعرض ورقة سلسلة التفكير الأصلية نتيجتها الرئيسية على نموذج بحجم 540 مليار معامل، فلا تفترض الأثر نفسه في النماذج الصغيرة."
+          },
+          {
+            "q": "ما إعدادات أخذ العينات التي أستخدمها مع Qwen3؟",
+            "a": "وفق بطاقة Qwen3: وضع التفكير temperature 0.6 وtop_p 0.95 وtop_k 20 وmin_p 0؛ وضع عدم التفكير temperature 0.7 وtop_p 0.8 وtop_k 20 وmin_p 0. تنصح البطاقة بعدم استخدام الفك الجشع. راجع بطاقة نموذجك تحديدًا لأن عائلات أخرى تنشر قيمًا مختلفة."
+          },
+          {
+            "q": "كيف أحصل على JSON صالح من Ollama؟",
+            "a": "مرّر مخطط JSON في حقل `format` في `/api/chat` ووصف المخطط في الأمر أيضًا. توصي وثائق Ollama بالأمرين مع درجة حرارة منخفضة مثل 0 لمخرجات حتمية. المخطط يثبّت الشكل فقط، فتحقق من القيم في شيفرتك."
+          },
+          {
+            "q": "كم مثال few-shot أستخدم؟",
+            "a": "لا يوجد عدد ثابت. ابدأ بمثالين أو ثلاثة قصيرة ومتنوعة، وقارن مع zero-shot على خمسة إلى عشرة مدخلات من عندك، وأضف المزيد فقط إذا تحسنت النتائج. كل مثال يستهلك سياقًا، فتأكد أن الأمر كاملًا يتسع."
+          },
+          {
+            "q": "هل يمكنني استخدام الأمر نفسه مع نماذج محلية مختلفة؟",
+            "a": "غالبًا لكن ليس دائمًا. يختلف قالب المحادثة وسلوك التفكير وقيم أخذ العينات الموصى بها بين عائلات النماذج؛ أعد الاختبار على النموذج والتكميم اللذين تشغّلهما بالضبط، وبعد كل تحديث للنموذج."
+          },
+          {
+            "q": "هل من الآمن عرض خادم النموذج المحلي على الشبكة؟",
+            "a": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[شرح أوامر سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) -- استدلال منظّم لمخرجات أفضل.",
+          "[ضبط نماذج LLM المحلية بـ LoRA](/ar/local-llms/fine-tuning-local-llms-lora) -- متى تتجاوز تكييف النماذج هندسة الأوامر.",
+          "[RAG المحلي 2026: التوليد المعزز بالاسترجاع](/ar/local-llms/local-rag-2026) -- أضف استرجاع المستندات إلى أوامرك.",
+          "[وكلاء الذكاء الاصطناعي المحليون مع LangGraph وOllama](/ar/local-llms/local-ai-agents-langgraph-ollama) -- يستخدم الوكلاء كتابة الأوامر داخليًا لاختيار الأدوات.",
+          "[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- أعدّ بيئة LLM المحلية لديك.",
+          "[أفضل نماذج LLM مفتوحة المصدر محليًا 2026](/ar/local-llms/top-open-source-models-ollama) -- اختر نموذجًا يناسب احتياجاتك."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[Ollama: مصادقة الواجهة](https://docs.ollama.com/api/authentication) — مصادقة واجهة البرمجة — الواجهة المحلية لا تتطلب مصادقة.",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM وTEMPLATE والقيم الافتراضية للمعاملات (تم التحقق مقابل Ollama v0.40.22 الصادر في 2026-12-05).",
+          "[Ollama context length](https://docs.ollama.com/context-length) — السياق الافتراضي بحسب VRAM وكيفية تغييره.",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — حقل `format` ونصائح المخططات.",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — الخيار `think` وحقل `message.thinking`.",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — قيم أخذ العينات لوضعي التفكير وعدمه وتحذير الفك الجشع.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — قيم أخذ العينات الموصى بها.",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — الخيارات والقيم الافتراضية (كان إصدار llama.cpp رقم b13171 الأحدث في 2026-12-11).",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — نقاط نهاية الخادم المحلي.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — تحذير بشأن حد السياق في Ollama.",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — ورقة سلسلة التفكير الأصلية."
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "هندسة الأوامر للنماذج المحلية 2026: القوالب والعينات",
+      "description": "هندسة الأوامر للنماذج المحلية: قوالب المحادثة وأوامر النظام ووضع التفكير ومخرجات JSON وقيم أخذ العينات وفق وثائق Ollama وبطاقات النماذج.",
+      "url": "https://www.promptquorum.com/ar/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "ar",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "هندسة الأوامر للنماذج المحلية"
+        },
+        {
+          "@type": "Thing",
+          "name": "قوالب المحادثة"
+        },
+        {
+          "@type": "Thing",
+          "name": "أمر النظام في Ollama"
+        },
+        {
+          "@type": "Thing",
+          "name": "المخرجات المنظّمة بمخطط JSON"
+        },
+        {
+          "@type": "Thing",
+          "name": "معاملات أخذ العينات في LLM"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "كيفية ضبط أمر النظام في Ollama",
+      "inLanguage": "ar",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "كتابة Modelfile بتعليمة SYSTEM وقيم أخذ العينات",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "إنشاء النموذج المخصص",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "تشغيل النموذج المخصص",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "التحقق من السياق المخصص والمعالج",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "لماذا يتجاهل النموذج المحلي أمر النظام الخاص بي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تعمل رسالة النظام فقط إذا كان في قالب المحادثة موضع لها، وتقول وثائق Ollama إن تعليمة `SYSTEM` تُستخدم في القالب «if applicable». تحقق من أن النموذج نموذج محادثة مضبوط على التعليمات، وأن بيئة التشغيل تطبّق قالبه، وأن الأمر كاملًا يتسع في السياق. قد لا تتبع النماذج الأساسية تعليمات المحادثة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما حجم السياق الذي يستخدمه Ollama افتراضيًا؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يعتمد على VRAM: 4k رمز تحت 24 GiB، و32k من 24 إلى 48 GiB، و256k من 48 GiB (docs.ollama.com/context-length). يذكر مرجع Modelfile القيمة num_ctx 2048، وتصف وثائق Aider أيضًا قيمة افتراضية 2k، فالمصادر متعارضة. نفّذ `ollama ps` لرؤية السياق المخصص واستخدم `OLLAMA_CONTEXT_LENGTH` لتغييره."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أستخدم «فكّر خطوة بخطوة» مع النماذج المحلية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "فقط إذا لم يكن للنموذج وضع تفكير خاص به، وفقط إذا أظهر اختبار على مدخلاتك فائدة. نماذج التفكير مثل Qwen3 تفكّر قبل الإجابة، ويعرض Ollama ذلك بالخيار `think`. تعرض ورقة سلسلة التفكير الأصلية نتيجتها الرئيسية على نموذج بحجم 540 مليار معامل، فلا تفترض الأثر نفسه في النماذج الصغيرة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما إعدادات أخذ العينات التي أستخدمها مع Qwen3؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "وفق بطاقة Qwen3: وضع التفكير temperature 0.6 وtop_p 0.95 وtop_k 20 وmin_p 0؛ وضع عدم التفكير temperature 0.7 وtop_p 0.8 وtop_k 20 وmin_p 0. تنصح البطاقة بعدم استخدام الفك الجشع. راجع بطاقة نموذجك تحديدًا لأن عائلات أخرى تنشر قيمًا مختلفة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أحصل على JSON صالح من Ollama؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "مرّر مخطط JSON في حقل `format` في `/api/chat` ووصف المخطط في الأمر أيضًا. توصي وثائق Ollama بالأمرين مع درجة حرارة منخفضة مثل 0 لمخرجات حتمية. المخطط يثبّت الشكل فقط، فتحقق من القيم في شيفرتك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم مثال few-shot أستخدم؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا يوجد عدد ثابت. ابدأ بمثالين أو ثلاثة قصيرة ومتنوعة، وقارن مع zero-shot على خمسة إلى عشرة مدخلات من عندك، وأضف المزيد فقط إذا تحسنت النتائج. كل مثال يستهلك سياقًا، فتأكد أن الأمر كاملًا يتسع."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكنني استخدام الأمر نفسه مع نماذج محلية مختلفة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "غالبًا لكن ليس دائمًا. يختلف قالب المحادثة وسلوك التفكير وقيم أخذ العينات الموصى بها بين عائلات النماذج؛ أعد الاختبار على النموذج والتكميم اللذين تشغّلهما بالضبط، وبعد كل تحديث للنموذج."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل من الآمن عرض خادم النموذج المحلي على الشبكة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ليس دون حماية. لا تتطلب واجهة Ollama المحلية مصادقة ([وثائق Ollama](https://docs.ollama.com/api/authentication))، وعند ربطه بالعنوان 0.0.0.0 يستطيع أي شخص يصل إلى المنفذ استخدامه. أبقِه على localhost أو ضع أمامه جدارًا ناريًا أو وكيلًا عكسيًا يتطلب مصادقة."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "ar",
+      "name": "قائمة تحقق لهندسة الأوامر للنماذج المحلية",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "راجع بطاقة النموذج",
+          "description": "اقرأ قالب المحادثة ووضع التفكير وقيم أخذ العينات الموصى بها لنموذجك تحديدًا."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "حدّد حجم السياق",
+          "description": "تأكد من السياق المخصص بـ `ollama ps` وارفعه للأوامر الطويلة."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "قيّد تنسيق المخرجات",
+          "description": "مرّر مخطط JSON (‏`format` في Ollama أو `--json-schema` في llama.cpp) وتحقق من النتيجة."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "اختبر على مدخلاتك",
+          "description": "غيّر متغيرًا واحدًا في كل مرة وقارن النسخ على خمسة إلى عشرة مدخلات حقيقية."
+        }
+      ]
+    }
+  },
+  ja: {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-ja.webp",
+    "title": "ローカルLLMプロンプト設計2026：テンプレートとサンプリング",
+    "seoTitle": "ローカルLLMプロンプト設計2026：テンプレートとサンプリング",
+    "intro": "ローカルモデルはクラウドAPIと違い、チャットテンプレート、コンテキストサイズ、サンプリング設定を自分で管理します。モデルファミリーごとに推奨値も公式に示されています。本ガイドでは、Ollama、llama.cpp、LM Studioで何を設定するか、思考モデルの扱い方、構造化出力の得方、自分のサンプルでプロンプトを検証する方法を説明します。",
+    "metaDescription": "ローカルLLMのプロンプト設計：チャットテンプレート、システムプロンプト、思考モード、JSON出力、Ollamaとモデルカードのサンプリング値を整理。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**ローカルモデルが良く答えるのは、実行環境が正しいチャットテンプレートを適用し、コンテキストがプロンプト全体に収まり、サンプリング値がモデルカードに合っているときです。プロンプトの文言はこの3つの設定の後に考えます。**",
+    "audience": "Ollama、llama.cpp、LM Studioでローカル LLM を動かす方",
+    "readTime": "9分で読める",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "重要ポイント",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "クイックファクト",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "クラウドAPIとローカル実行環境",
+        "anchor": "#differences"
+      },
+      {
+        "label": "Chain-of-Thoughtはまだ有効か",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "構造化出力（JSON）",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "システムプロンプトとチャットテンプレート",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "サンプリング値",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "Few-Shot例",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "よくある間違い",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "出典",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "最初にモデルカードを読みます。チャットテンプレート、思考モードの有無、作者が推奨するサンプリング値が書かれています（例：Qwen3は思考モードでtemperature 0.6、top_p 0.95、top_k 20）。",
+          "チャットテンプレートは実行環境に適用させます。Ollama、LM Studio、llama.cppはモデルから読み込むため、特殊トークンを手で書かないでください。",
+          "コンテキストサイズは意図して設定します。OllamaはVRAMに応じた既定値を選び、例示の多い長いプロンプトは超えることがあります。`ollama ps`で割り当てサイズを確認してください。",
+          "JSONが必要な場合は、Ollamaの`format`フィールドにスキーマを渡し、プロンプトでもスキーマを説明し、低い温度を使います。",
+          "例示やChain-of-Thoughtは、自分の入力でのテストで効果が確認できた場合に限って追加します。思考モデルは回答前にすでに推論します。"
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "ローカルLLMのプロンプト設計は、まず実行環境の設定（チャットテンプレート、コンテキストサイズ、モデルカードのサンプリング値）から始め、その後に文言、例示、推論指示を調整します。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "簡単に言うと、ローカルモデルの品質は周辺設定で決まります。先にテンプレート、メモリ、各種つまみを整え、そのあとでプロンプトの文面を磨き、自分のサンプルで試します。"
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "クイックファクト",
+        "items": [
+          "**Ollamaのサンプリング既定値（Modelfileリファレンス）：** temperature 0.8、top_k 40、top_p 0.9、min_p 0.0、repeat_penalty 1.0（無効）、num_predict -1。",
+          "**Ollamaの既定コンテキスト（コンテキスト長ドキュメント）：** VRAM 24 GiB未満で4kトークン、24〜48 GiBで32k、48 GiB以上で256k。Modelfileリファレンスは今もnum_ctx 2048と記載しているため、実際の値は`ollama ps`で確認してください。",
+          "**Qwen3モデルカード：** 思考モードはtemperature 0.6、top_p 0.95、top_k 20、min_p 0。非思考モードは0.7、0.8、20、0。グリーディデコーディングは推奨されていません。",
+          "**Qwen3-Coder-30B-A3B-Instructモデルカード：** temperature 0.7、top_p 0.8、top_k 20、repetition_penalty 1.05。",
+          "**llama.cppのllama-cli既定値：** temperature 0.80、top_k 40、top_p 0.95、repeat penalty 1.00。チャットテンプレートはモデルのメタデータから読み込まれ、`--json-schema`で出力を制約できます。",
+          "**Chain-of-Thoughtの出典：** Wei et al.（2022）は主要結果を5400億パラメータのモデルで報告しています。小型ローカルモデルでの効果は仮定せず、検証が必要です。"
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "ローカル実行環境はクラウドAPIとどう違いますか？",
+        "rows": [
+          {
+            "項目": "コンテキスト",
+            "クラウドAPI": "提供元が固定",
+            "ローカル環境": "自分で設定、メモリを消費",
+            "対応": "設定し`ollama ps`で確認"
+          },
+          {
+            "項目": "チャットテンプレート",
+            "クラウドAPI": "API側で適用",
+            "ローカル環境": "モデルのメタデータから読込",
+            "対応": "特殊トークンを手書きしない"
+          },
+          {
+            "項目": "サンプリング",
+            "クラウドAPI": "提供元の既定値",
+            "ローカル環境": "ツールごとに異なる",
+            "対応": "モデルカードから開始"
+          },
+          {
+            "項目": "思考モード",
+            "クラウドAPI": "提供元が定義",
+            "ローカル環境": "モデル次第",
+            "対応": "対応していれば`think`を使う"
+          },
+          {
+            "項目": "構造化出力",
+            "クラウドAPI": "提供元の機能",
+            "ローカル環境": "`format`（Ollama）、`--json-schema`",
+            "対応": "スキーマを渡して検証"
+          },
+          {
+            "項目": "システムプロンプト",
+            "クラウドAPI": "リクエストの項目",
+            "ローカル環境": "Modelfileまたは`system`メッセージ",
+            "対応": "短く具体的に"
+          }
+        ],
+        "columns": [
+          "項目",
+          "クラウドAPI",
+          "ローカル環境",
+          "対応"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "ローカルモデルでChain-of-Thoughtはまだ有効ですか？",
+        "content": [
+          "**モデルがすでに自分で推論するかどうかによります。** Qwen3のような思考モードを持つモデルは、回答の前に推論を出力します。Ollamaは`think`オプションで有効化し、`message.thinking`で返します。こうしたモデルに「段階的に考えて」と足しても、多くの場合モデルが元々していることの繰り返しです。",
+          "思考モードのないモデルでは、最終回答の前に手順を書かせると、計算や多段階の質問で役立つことがあります。元のChain-of-Thought論文（Wei et al., 2022）は主要結果を5400億パラメータのモデルで報告しているため、頼る前に自分のモデルと入力で効果を確かめてください。",
+          "スクリプトで取り出せるよう、最終回答を別の行（例：「Final answer:」）に出させ、同じ5〜10問を指示あり・なしで実行します。エージェントがツール選択にどう推論を使うかは[LangGraphとOllamaによるローカルAIエージェント](/ja/local-llms/local-ai-agents-langgraph-ollama)を参照してください。"
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "提案：多段階の推論や計画では思考を有効にし、単純な抽出や整形では`\"think\": false`で無効にします。後者では推論テキストが長さを増やすだけです。"
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "ローカルモデルから信頼できるJSONを得るには？",
+        "content": [
+          "**プロンプトでJSONを頼むだけでなく、OllamaのformatフィールドにJSONスキーマを渡します。** Ollamaのドキュメントによれば、`format`のスキーマは応答をその構造に制約します。また、モデルを導くためスキーマを文字列としてプロンプトにも含めること、より決定的な出力のためtemperatureを0程度に下げることが推奨されています。",
+          "llama.cppはllama-cliの`--json-schema`で同様のことができ、LM Studioも開発者ドキュメントで構造化出力を扱っています。お使いのモデル、バージョン、エンドポイントが対応しているか確認してください。構造化抽出が必要な検索パイプラインは[ローカルRAG](/ja/local-llms/local-rag-2026)を参照してください。",
+          "スキーマが保証するのは応答の形であり、値の正しさではありません。内容は自分のコードで検証してください。"
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "スキーマがないと、モデルはJSONを文章やMarkdownのコードブロックで包むことがあります。「JSONのみで答えて」という指示で減りますが、強制はされません。"
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "Ollama、LM Studio、llama.cppでシステムプロンプトとテンプレートを設定するには？",
+        "content": [
+          "**システムプロンプトはモデルのチャットテンプレートに入り、そのテンプレートは実行環境が適用します。** Ollamaのドキュメントでは、`SYSTEM`命令は「specifies the system message to be used in the template, if applicable」とされています。システム用の枠がないテンプレートでは無視される可能性があります。",
+          "Ollama：下のModelfileを保存し、`ollama create py-helper -f Modelfile`を実行してから`ollama run py-helper`を実行します。API呼び出しでは、ロール`system`のメッセージとして送ります。",
+          "llama.cpp：`llama-cli -m model.gguf -sys \"You are a Python reviewer.\"`はシステムプロンプトを設定します（「if applicable, depending on chat template」）。テンプレートはモデルのメタデータから読み込まれ、`--chat-template`で上書きできます。",
+          "LM Studio：チャット設定のシステムプロンプト欄を使うか、OpenAI互換サーバーに`system`メッセージを送ります（ドキュメントの例では`http://localhost:1234/v1`）。互換性は対応エンドポイントに限られるため、依存する呼び出しは必ずテストしてください。"
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "警告：`OLLAMA_HOST=0.0.0.0`を設定するなどしてポートを公開すると、到達できる誰もがモデルを使えます。OllamaのローカルAPIは認証を要求しません（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）。ファイアウォールか認証付きリバースプロキシを使い、他のローカルサーバーも、ドキュメントに別の記載がない限り同様に扱ってください。"
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "ローカルモデルではどのサンプリング値を使うべきですか？",
+        "content": [
+          "**まずモデルカードの値から始め、一度に1つだけ変更します。** Ollamaとllama.cppは既定値が異なる（下表）ため、同じモデルでもツールによって挙動が変わることがあります。",
+          "Qwen3は思考モードと非思考モードで別々の値を示し、グリーディデコーディングを使わないよう述べています（カードによれば「can lead to performance degradation and endless repetitions」）。Qwen3-Coder-30B-A3B-Instructのカードはtemperature 0.7、top_p 0.8、top_k 20、repetition_penalty 1.05を示しています。",
+          "低い温度は出力を再現しやすくしますが、グリーディデコーディングを戒めるモデルカードは「事実なら0」という一般則より優先されます。Ollamaの構造化出力ドキュメントが0を勧めているのは、決定的なJSONの場合です。"
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "注：OllamaのModelfileリファレンスではrepeat_penaltyは1.0（無効）です。1.1を勧める古い助言は、モデルカードや自分のテストが裏付ける場合に限り、自分で変更する設定です。"
+          }
+        ],
+        "rows": [
+          {
+            "設定": "temperature",
+            "Ollama既定": "0.8",
+            "llama.cpp既定": "0.80",
+            "Qwen3カード（思考/非思考）": "0.6 / 0.7"
+          },
+          {
+            "設定": "top_p",
+            "Ollama既定": "0.9",
+            "llama.cpp既定": "0.95",
+            "Qwen3カード（思考/非思考）": "0.95 / 0.8"
+          },
+          {
+            "設定": "top_k",
+            "Ollama既定": "40",
+            "llama.cpp既定": "40",
+            "Qwen3カード（思考/非思考）": "20 / 20"
+          },
+          {
+            "設定": "repeat penalty",
+            "Ollama既定": "1.0（無効）",
+            "llama.cpp既定": "1.00（無効）",
+            "Qwen3カード（思考/非思考）": "記載なし"
+          }
+        ],
+        "columns": [
+          "設定",
+          "Ollama既定",
+          "llama.cpp既定",
+          "Qwen3カード（思考/非思考）"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "Few-Shot例はいつ役立ちますか？",
+        "content": [
+          "**出力形式やラベルが特殊な場合に特に役立ちますが、コンテキストを消費します。** 簡単な例、難しい例、境界例といった短く多様な例を少数示すと、長い説明より形式が伝わります。すべてのモデルに通用する固定数はありません。2〜3個から始め、自分のテスト入力でゼロショットと比較してください。",
+          "例はそれぞれコンテキストを消費します。AiderのOllamaドキュメントは、Ollamaがコンテキスト上限を超えた内容を通知なく破棄すると警告しています。`ollama ps`で割り当てサイズを確認し、プロンプトが長い場合は`OLLAMA_CONTEXT_LENGTH`で増やしてください。"
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "ヒント：似た例を3つ並べるのではなく、易しい例・難しい例・境界例と変化をつけ、ラベルの表記はすべての例で統一します。"
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "ローカルモデルのプロンプト設計でよくある間違いは？",
+        "items": [
+          "**すべてのモデルに同じサンプリング値を使う。** Ollama、llama.cpp、各モデルカードで異なります。カードを読んでください。",
+          "**長いプロンプトでコンテキストを既定のままにする。** Ollamaの既定はVRAMで決まります。`ollama ps`で確認し、必要なら`OLLAMA_CONTEXT_LENGTH`を設定します。",
+          "**チャットテンプレートのトークンを手書きする。** テンプレートは実行環境に適用させ、モデルの形式を理解している場合のみ`--chat-template`やModelfileの`TEMPLATE`で上書きします。",
+          "**JSONを文章で頼むだけにする。** `format`スキーマ（Ollama）か`--json-schema`（llama.cpp）を使い、結果を検証します。",
+          "**一度に多くを変える。** 変数（文言、例示、温度、思考）は1つだけ変え、同じテスト入力で再実行します。"
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "テストの組み方：自分の実データから5〜10件の入力を用意し、プロンプトの各版を出力と並べて保存し、その入力で版を比較します。本ページは独自のベンチマークを実施していないため、精度向上は主張しません。"
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "ローカルLLMのプロンプトに関するよくある質問",
+        "faqs": [
+          {
+            "q": "ローカルモデルがシステムプロンプトを無視するのはなぜですか？",
+            "a": "システムメッセージはチャットテンプレートに枠がある場合にだけ効きます。Ollamaのドキュメントでは、`SYSTEM`命令はテンプレート内で「if applicable」使われます。モデルが指示調整済みのチャットモデルか、実行環境がそのテンプレートを適用しているか、プロンプト全体がコンテキストに収まっているかを確認してください。ベースモデルはチャット形式の指示に従わないことがあります。"
+          },
+          {
+            "q": "Ollamaの既定のコンテキストサイズは？",
+            "a": "VRAMによって異なります。24 GiB未満で4kトークン、24〜48 GiBで32k、48 GiB以上で256kです（docs.ollama.com/context-length）。Modelfileリファレンスはnum_ctx 2048と記載し、Aiderのドキュメントも2kの既定を述べているため、情報源が食い違っています。`ollama ps`で割り当てコンテキストを確認し、`OLLAMA_CONTEXT_LENGTH`で変更してください。"
+          },
+          {
+            "q": "ローカルモデルで「段階的に考えて」を使うべきですか？",
+            "a": "モデルに独自の思考モードがなく、かつ自分の入力でのテストで効果が確認できた場合のみです。Qwen3のような思考モデルは回答前に推論し、Ollamaは`think`オプションで扱えます。元のChain-of-Thought論文は主要結果を5400億パラメータのモデルで報告しているため、小型モデルで同じ効果があるとは想定しないでください。"
+          },
+          {
+            "q": "Qwen3にはどのサンプリング設定を使えばよいですか？",
+            "a": "Qwen3モデルカードによれば、思考モードはtemperature 0.6、top_p 0.95、top_k 20、min_p 0、非思考モードはtemperature 0.7、top_p 0.8、top_k 20、min_p 0です。カードはグリーディデコーディングを勧めていません。ほかのファミリーは別の値を公開しているため、使う正確なモデルのカードを確認してください。"
+          },
+          {
+            "q": "OllamaからJSONを確実に得るには？",
+            "a": "`/api/chat`の`format`フィールドにJSONスキーマを渡し、プロンプトでもスキーマを説明します。Ollamaのドキュメントは両方を推奨し、決定的な出力のためtemperatureを0程度に下げることも挙げています。スキーマは形を決めるだけなので、値はコードで検証してください。"
+          },
+          {
+            "q": "Few-Shot例は何個使うべきですか？",
+            "a": "固定の数はありません。短く多様な例を2〜3個から始め、自分の入力5〜10件でゼロショットと比べ、結果が良くなる場合のみ増やします。例ごとにコンテキストを消費するため、プロンプト全体が収まるか確認してください。"
+          },
+          {
+            "q": "同じプロンプトを別のローカルモデルでも使えますか？",
+            "a": "多くの場合は使えますが、常にではありません。チャットテンプレート、思考の挙動、推奨サンプリング値はモデルファミリーごとに異なります。実際に動かす正確なモデルと量子化で再テストし、モデル更新後にも再確認してください。"
+          },
+          {
+            "q": "ローカルモデルサーバーをネットワークに公開しても安全ですか？",
+            "a": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[Chain-of-Thoughtプロンプティング解説](/ja/prompt-engineering/chain-of-thought-prompting) -- より良い出力のための構造化された推論。",
+          "[LoRAでローカルLLMをファインチューニング](/ja/local-llms/fine-tuning-local-llms-lora) -- プロンプト設計を超えてモデルを適応させる場面。",
+          "[ローカルRAG 2026：検索拡張生成](/ja/local-llms/local-rag-2026) -- プロンプトに文書検索を加える。",
+          "[LangGraphとOllamaによるローカルAIエージェント](/ja/local-llms/local-ai-agents-langgraph-ollama) -- エージェントは内部でプロンプトを使ってツールを選ぶ。",
+          "[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) -- ローカルLLM環境を整える。",
+          "[ローカル向けオープンソースLLM 2026](/ja/local-llms/top-open-source-models-ollama) -- 用途に合うモデルを選ぶ。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "出典",
+        "items": [
+          "[Ollama: API認証](https://docs.ollama.com/api/authentication) — API認証 — ローカルAPIは認証を要求しません。",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM、TEMPLATE、パラメータ既定値（Ollama v0.40.22、2026-12-05公開で確認）。",
+          "[Ollama context length](https://docs.ollama.com/context-length) — VRAM別の既定コンテキストと変更方法。",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — `format`フィールドとスキーマのヒント。",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — `think`オプションと`message.thinking`。",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — 思考・非思考モードのサンプリング値とグリーディデコーディングの警告。",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — 推奨サンプリング値。",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — フラグと既定値（llama.cppのビルドb13171が2026-12-11時点の最新リリース）。",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — ローカルサーバーのエンドポイント。",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Ollamaのコンテキスト上限に関する警告。",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — 元のChain-of-Thought論文。"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "ローカルLLMプロンプト設計2026：テンプレートとサンプリング",
+      "description": "ローカルLLMのプロンプト設計：チャットテンプレート、システムプロンプト、思考モード、JSON出力、Ollamaとモデルカードのサンプリング値を整理。",
+      "url": "https://www.promptquorum.com/ja/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "ja",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "ローカルLLMのプロンプト設計"
+        },
+        {
+          "@type": "Thing",
+          "name": "チャットテンプレート"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollamaのシステムプロンプト"
+        },
+        {
+          "@type": "Thing",
+          "name": "JSONスキーマによる構造化出力"
+        },
+        {
+          "@type": "Thing",
+          "name": "LLMのサンプリングパラメータ"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Ollamaでシステムプロンプトを設定する方法",
+      "inLanguage": "ja",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "SYSTEM命令とサンプリング値を含むModelfileを書く",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "カスタムモデルを作成する",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "カスタムモデルを実行する",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "割り当てコンテキストとプロセッサを確認する",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ローカルモデルがシステムプロンプトを無視するのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "システムメッセージはチャットテンプレートに枠がある場合にだけ効きます。Ollamaのドキュメントでは、`SYSTEM`命令はテンプレート内で「if applicable」使われます。モデルが指示調整済みのチャットモデルか、実行環境がそのテンプレートを適用しているか、プロンプト全体がコンテキストに収まっているかを確認してください。ベースモデルはチャット形式の指示に従わないことがあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollamaの既定のコンテキストサイズは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VRAMによって異なります。24 GiB未満で4kトークン、24〜48 GiBで32k、48 GiB以上で256kです（docs.ollama.com/context-length）。Modelfileリファレンスはnum_ctx 2048と記載し、Aiderのドキュメントも2kの既定を述べているため、情報源が食い違っています。`ollama ps`で割り当てコンテキストを確認し、`OLLAMA_CONTEXT_LENGTH`で変更してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ローカルモデルで「段階的に考えて」を使うべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "モデルに独自の思考モードがなく、かつ自分の入力でのテストで効果が確認できた場合のみです。Qwen3のような思考モデルは回答前に推論し、Ollamaは`think`オプションで扱えます。元のChain-of-Thought論文は主要結果を5400億パラメータのモデルで報告しているため、小型モデルで同じ効果があるとは想定しないでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qwen3にはどのサンプリング設定を使えばよいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qwen3モデルカードによれば、思考モードはtemperature 0.6、top_p 0.95、top_k 20、min_p 0、非思考モードはtemperature 0.7、top_p 0.8、top_k 20、min_p 0です。カードはグリーディデコーディングを勧めていません。ほかのファミリーは別の値を公開しているため、使う正確なモデルのカードを確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OllamaからJSONを確実に得るには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "`/api/chat`の`format`フィールドにJSONスキーマを渡し、プロンプトでもスキーマを説明します。Ollamaのドキュメントは両方を推奨し、決定的な出力のためtemperatureを0程度に下げることも挙げています。スキーマは形を決めるだけなので、値はコードで検証してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Few-Shot例は何個使うべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "固定の数はありません。短く多様な例を2〜3個から始め、自分の入力5〜10件でゼロショットと比べ、結果が良くなる場合のみ増やします。例ごとにコンテキストを消費するため、プロンプト全体が収まるか確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "同じプロンプトを別のローカルモデルでも使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多くの場合は使えますが、常にではありません。チャットテンプレート、思考の挙動、推奨サンプリング値はモデルファミリーごとに異なります。実際に動かす正確なモデルと量子化で再テストし、モデル更新後にも再確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ローカルモデルサーバーをネットワークに公開しても安全ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "保護なしでは安全ではありません。OllamaのローカルAPIは認証を要求せず（[Ollamaドキュメント](https://docs.ollama.com/api/authentication)）、0.0.0.0にバインドするとポートに到達できる誰でも使えます。localhostのままにするか、ファイアウォールや認証付きリバースプロキシを前段に置いてください。"
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "ja",
+      "name": "ローカルLLMのプロンプト設計チェックリスト",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "モデルカードを確認",
+          "description": "使う正確なモデルのチャットテンプレート、思考モード、推奨サンプリング値を読む。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "コンテキストサイズを設定",
+          "description": "`ollama ps`で割り当てを確認し、長いプロンプトでは増やす。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "出力形式を制約",
+          "description": "JSONスキーマ（Ollamaの`format`、llama.cppの`--json-schema`）を渡し、結果を検証する。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "自分の入力でテスト",
+          "description": "変数を1つずつ変え、実際の入力5〜10件で版を比較する。"
+        }
+      ]
+    }
+  },
+  zh: {
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-zh.webp",
+    "title": "本地LLM提示词工程2026：聊天模板与采样参数设置",
+    "seoTitle": "本地LLM提示词工程2026：聊天模板与采样参数设置",
+    "intro": "本地模型与云端API的区别，是提示词无法掩盖的：聊天模板、上下文大小和采样设置都由你自己控制，而每个模型系列都会公布各自的推荐值。本指南说明在Ollama、llama.cpp和LM Studio中应设置什么、如何处理思考型模型、如何获得结构化输出，以及如何用自己的样例测试提示词。",
+    "metaDescription": "本地LLM提示词工程：聊天模板、系统提示词、思考模式、JSON结构化输出，以及依据Ollama文档和模型卡整理的采样参数取值、常见错误与测试方法。",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**当运行环境应用了正确的聊天模板、上下文窗口能容纳整个提示词、采样参数与模型卡一致时，本地模型才能答得好。提示词措辞排在这三项设置之后。**",
+    "audience": "使用Ollama、llama.cpp或LM Studio运行本地LLM的用户",
+    "readTime": "阅读约9分钟",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "核心要点",
+        "anchor": "#key-takeaways"
+      },
+      {
+        "label": "快速事实",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "云端API与本地运行环境",
+        "anchor": "#differences"
+      },
+      {
+        "label": "思维链还有用吗",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "结构化输出（JSON）",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "系统提示词与聊天模板",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "采样参数",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "少样本示例",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "常见错误",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "#faq"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "来源",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "先读模型卡：其中写明聊天模板、模型是否有思考模式，以及作者推荐的采样参数（例如Qwen3在思考模式下为temperature 0.6、top_p 0.95、top_k 20）。",
+          "让运行环境应用聊天模板。Ollama、LM Studio和llama.cpp都会从模型中读取模板；不要在提示词里手写特殊token。",
+          "有意识地设置上下文大小。Ollama会按显存（VRAM）选择默认值，带示例的长提示词可能超出，请用`ollama ps`检查已分配的大小。",
+          "需要JSON时，在Ollama的`format`字段传入模式（schema），同时在提示词中描述该模式，并使用较低的温度。",
+          "只有在用自己的输入测试后确认有收益时，才加入示例和思维链。思考型模型在回答前本来就会推理。"
+        ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "本地模型的提示词工程先从运行环境设置（聊天模板、上下文大小、模型卡中的采样参数）开始，之后才是措辞、示例和推理指令。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "简单说：本地模型的表现取决于周边设置。先把模板、内存和各项参数调对，再打磨提示词文字，并用自己的样例测试。"
+          }
+        ]
+      },
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "快速事实",
+        "items": [
+          "**Ollama采样默认值（Modelfile参考）：** temperature 0.8、top_k 40、top_p 0.9、min_p 0.0、repeat_penalty 1.0（已禁用）、num_predict -1。",
+          "**Ollama默认上下文（上下文长度文档）：** 显存低于24 GiB时为4k tokens，24至48 GiB为32k，48 GiB及以上为256k。Modelfile参考仍写着num_ctx 2048，请用`ollama ps`确认实际值。",
+          "**Qwen3模型卡：** 思考模式temperature 0.6、top_p 0.95、top_k 20、min_p 0；非思考模式为0.7、0.8、20、0。模型卡不建议使用贪婪解码。",
+          "**Qwen3-Coder-30B-A3B-Instruct模型卡：** temperature 0.7、top_p 0.8、top_k 20、repetition_penalty 1.05。",
+          "**llama.cpp的llama-cli默认值：** temperature 0.80、top_k 40、top_p 0.95、repeat penalty 1.00；聊天模板从模型元数据读取，`--json-schema`可约束输出。",
+          "**思维链出处：** Wei等人（2022）的主要结果来自一个5400亿参数的模型；对小型本地模型的效果需要测试，而不是想当然。"
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "本地运行环境与云端API有何不同？",
+        "rows": [
+          {
+            "方面": "上下文窗口",
+            "云端API": "由服务商固定",
+            "本地环境": "自行设置，占用内存",
+            "建议做法": "设置并用`ollama ps`核对"
+          },
+          {
+            "方面": "聊天模板",
+            "云端API": "由API应用",
+            "本地环境": "从模型元数据读取",
+            "建议做法": "不要手写特殊token"
+          },
+          {
+            "方面": "采样参数",
+            "云端API": "服务商默认值",
+            "本地环境": "因工具而异",
+            "建议做法": "从模型卡出发"
+          },
+          {
+            "方面": "思考模式",
+            "云端API": "由服务商定义",
+            "本地环境": "取决于模型",
+            "建议做法": "支持时使用`think`"
+          },
+          {
+            "方面": "结构化输出",
+            "云端API": "服务商功能",
+            "本地环境": "`format`（Ollama）、`--json-schema`",
+            "建议做法": "传入schema后再校验"
+          },
+          {
+            "方面": "系统提示词",
+            "云端API": "请求字段",
+            "本地环境": "Modelfile或`system`消息",
+            "建议做法": "简短而具体"
+          }
+        ],
+        "columns": [
+          "方面",
+          "云端API",
+          "本地环境",
+          "建议做法"
+        ]
+      },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "思维链对本地模型还有用吗？",
+        "content": [
+          "**这取决于模型本身是否已经会自行推理。** 带思考模式的模型（如Qwen3）会在回答前输出推理过程；Ollama通过`think`选项提供，并在`message.thinking`中返回。对这类模型，再加“请一步一步思考”多半只是重复它原本就在做的事。",
+          "对没有思考模式的模型，要求在最终答案前写出步骤，可能对算术和多步问题有帮助。最初的思维链论文（Wei等人，2022）的主要结果来自一个5400亿参数的模型，因此请先在你的模型和输入上测试效果，再决定是否依赖。",
+          "让最终答案单独占一行（例如“Final answer:”），便于脚本提取，并用同样的五到十个问题分别在有无该指令时运行。关于智能体如何用推理选择工具，见[使用LangGraph和Ollama的本地AI智能体](/zh/local-llms/local-ai-agents-langgraph-ollama)。"
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "建议：多步推理和规划时保持思考开启；纯提取或格式化任务可用`\"think\": false`关闭，因为推理文字只会增加长度。"
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "如何从本地模型获得可靠的JSON？",
+        "content": [
+          "**在Ollama的`format`字段传入JSON schema，而不是只在提示词里要求输出JSON。** Ollama文档指出，`format`中的schema会把响应约束到该结构；并建议同时把schema作为字符串放进提示词来引导模型，再配合0之类的低温度获得更确定的输出。",
+          "llama.cpp在llama-cli中通过`--json-schema`提供同样的能力，LM Studio的开发者文档也列有结构化输出。请确认你的模型、版本和端点支持它。需要结构化抽取的检索流程见[本地RAG](/zh/local-llms/local-rag-2026)。",
+          "schema保证的是回答的形状，而不是取值是否正确。请在自己的代码中校验内容。"
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "没有schema时，模型可能用文字或Markdown代码块包住JSON。“只用JSON回答”这样的措辞能减少这种情况，但不能强制。"
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "如何在Ollama、LM Studio和llama.cpp中设置系统提示词与模板？",
+        "content": [
+          "**系统提示词会放入模型的聊天模板，该模板由运行环境替你应用。** Ollama文档称`SYSTEM`指令“specifies the system message to be used in the template, if applicable”；没有系统消息位置的模板可能会忽略它。",
+          "Ollama：保存下面的Modelfile，运行`ollama create py-helper -f Modelfile`，再运行`ollama run py-helper`。API调用时，把系统提示词作为角色为`system`的消息发送。",
+          "llama.cpp：`llama-cli -m model.gguf -sys \"You are a Python reviewer.\"`会设置系统提示词（“if applicable, depending on chat template”）。模板从模型元数据读取，可用`--chat-template`覆盖。",
+          "LM Studio：使用聊天设置中的系统提示词栏，或向其兼容OpenAI的服务器发送`system`消息（其文档示例使用`http://localhost:1234/v1`）。兼容性仅限于受支持的端点，请测试你依赖的调用。"
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "警告：如果设置`OLLAMA_HOST=0.0.0.0`或以其他方式暴露端口，任何能访问该端口的人都可以使用你的模型。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)）；请使用防火墙或带认证的反向代理，并对其他本地服务器同样处理，除非其文档另有说明。"
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "本地模型应该使用哪些采样参数？",
+        "content": [
+          "**从模型卡给出的值开始，每次只改一个设置。** Ollama和llama.cpp的默认值不同（见下表），因此同一个模型在两个工具中表现可能不一样。",
+          "Qwen3分别给出思考模式和非思考模式的取值，并说明不要使用贪婪解码，模型卡称其“can lead to performance degradation and endless repetitions”。Qwen3-Coder-30B-A3B-Instruct的模型卡给出temperature 0.7、top_p 0.8、top_k 20和repetition_penalty 1.05。",
+          "较低的温度会让输出更可重复，但警告不要用贪婪解码的模型卡，优先于“事实类用0”这样的通用规则。Ollama的结构化输出文档只在需要确定性JSON时建议使用0。"
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "说明：Ollama的Modelfile参考中repeat_penalty为1.0（已禁用）。旧建议里的1.1需要你自己修改，而且只有在模型卡或你自己的测试支持时才这样做。"
+          }
+        ],
+        "rows": [
+          {
+            "设置": "temperature",
+            "Ollama默认": "0.8",
+            "llama.cpp默认": "0.80",
+            "Qwen3卡（思考/非思考）": "0.6 / 0.7"
+          },
+          {
+            "设置": "top_p",
+            "Ollama默认": "0.9",
+            "llama.cpp默认": "0.95",
+            "Qwen3卡（思考/非思考）": "0.95 / 0.8"
+          },
+          {
+            "设置": "top_k",
+            "Ollama默认": "40",
+            "llama.cpp默认": "40",
+            "Qwen3卡（思考/非思考）": "20 / 20"
+          },
+          {
+            "设置": "repeat penalty",
+            "Ollama默认": "1.0（关）",
+            "llama.cpp默认": "1.00（关）",
+            "Qwen3卡（思考/非思考）": "未列出"
+          }
+        ],
+        "columns": [
+          "设置",
+          "Ollama默认",
+          "llama.cpp默认",
+          "Qwen3卡（思考/非思考）"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "少样本示例什么时候有用？",
+        "content": [
+          "**当输出格式或标签集合比较特殊时，示例最有帮助，但它们会占用上下文。** 少量简短而多样的示例（一个简单、一个困难、一个边界情况）比长篇描述更能说明格式。没有适用于所有模型的固定数量：先用两三个，并在你自己的测试输入上与零样本对比。",
+          "每个示例都会消耗上下文。Aider的Ollama文档警告，Ollama会在不提示的情况下丢弃超出上下文上限的内容；请用`ollama ps`检查已分配大小，提示词较长时用`OLLAMA_CONTEXT_LENGTH`调大。"
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "提示：不要用三个相似的示例，而应变化（一个简单、一个困难、一个边界情况），并保持各示例中标签措辞完全一致。"
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "本地模型提示词工程的常见错误有哪些？",
+        "items": [
+          "**所有模型都用同一组采样参数。** Ollama、llama.cpp和各模型卡的取值不同，请读模型卡。",
+          "**长提示词时沿用默认上下文。** Ollama的默认值取决于显存；用`ollama ps`检查，必要时设置`OLLAMA_CONTEXT_LENGTH`。",
+          "**手写聊天模板的token。** 让运行环境应用模板；只有了解模型格式时，才用`--chat-template`或Modelfile的`TEMPLATE`覆盖。",
+          "**只用文字要求输出JSON。** 使用`format` schema（Ollama）或`--json-schema`（llama.cpp），并校验结果。",
+          "**一次改动太多。** 每次只改一个变量（措辞、示例、温度、思考），并用同样的测试输入重新运行。"
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "测试方法：准备五到十条你自己的真实输入，把每个版本的提示词与输出一起保存，并在这些输入上比较各版本。本页没有运行自己的基准测试，因此不宣称任何准确率提升。"
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "关于本地LLM提示词的常见问题",
+        "faqs": [
+          {
+            "q": "为什么本地模型会忽略我的系统提示词？",
+            "a": "只有聊天模板中有对应位置时，系统消息才会生效；Ollama文档称`SYSTEM`指令在模板中“if applicable”才会使用。请确认模型是经过指令微调的聊天模型、运行环境应用了它的模板，并且整个提示词能放进上下文。基础模型可能不遵循聊天式指令。"
+          },
+          {
+            "q": "Ollama默认使用多大的上下文？",
+            "a": "取决于显存：低于24 GiB为4k tokens，24至48 GiB为32k，48 GiB及以上为256k（docs.ollama.com/context-length）。Modelfile参考写的是num_ctx 2048，Aider文档也描述了2k的默认值，因此来源之间存在冲突。运行`ollama ps`查看已分配的上下文，并用`OLLAMA_CONTEXT_LENGTH`修改。"
+          },
+          {
+            "q": "本地模型应该用“请一步一步思考”吗？",
+            "a": "只有当模型自身没有思考模式，并且用你的输入测试后确认有帮助时才用。Qwen3这类思考型模型会先推理再回答，Ollama通过`think`选项提供该功能。最初的思维链论文的主要结果来自一个5400亿参数的模型，不要假定小模型也有同样效果。"
+          },
+          {
+            "q": "Qwen3应该用哪些采样设置？",
+            "a": "按Qwen3模型卡：思考模式temperature 0.6、top_p 0.95、top_k 20、min_p 0；非思考模式temperature 0.7、top_p 0.8、top_k 20、min_p 0。模型卡不建议使用贪婪解码。请查看你所用具体模型的模型卡，因为其他系列公布的取值不同。"
+          },
+          {
+            "q": "如何从Ollama得到有效的JSON？",
+            "a": "在`/api/chat`的`format`字段传入JSON schema，并在提示词中也描述该schema。Ollama文档两者都推荐，并建议用0之类的低温度获得确定性输出。schema只固定形状，取值请在代码中校验。"
+          },
+          {
+            "q": "应该用多少个少样本示例？",
+            "a": "没有固定数量。先用两三个简短而多样的示例，在五到十条你自己的输入上与零样本比较，只有结果改善才继续增加。每个示例都消耗上下文，请确认整个提示词放得下。"
+          },
+          {
+            "q": "不同本地模型可以用同一个提示词吗？",
+            "a": "经常可以，但不总是。聊天模板、思考行为和推荐采样值因模型系列而异；请在你实际运行的模型和量化版本上重新测试，模型更新后也要再测。"
+          },
+          {
+            "q": "把本地模型服务器暴露到网络安全吗？",
+            "a": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "相关阅读",
+        "items": [
+          "[思维链提示词详解](/zh/prompt-engineering/chain-of-thought-prompting) -- 用结构化推理获得更好的输出。",
+          "[用LoRA微调本地LLM](/zh/local-llms/fine-tuning-local-llms-lora) -- 何时需要在提示词工程之外调整模型。",
+          "[本地RAG 2026：检索增强生成](/zh/local-llms/local-rag-2026) -- 为提示词加入文档检索。",
+          "[使用LangGraph和Ollama的本地AI智能体](/zh/local-llms/local-ai-agents-langgraph-ollama) -- 智能体在内部用提示词选择工具。",
+          "[如何安装Ollama](/zh/local-llms/how-to-install-ollama) -- 搭建本地LLM环境。",
+          "[2026本地开源LLM推荐](/zh/local-llms/top-open-source-models-ollama) -- 为你的提示词需求选择模型。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "来源",
+        "items": [
+          "[Ollama：API认证](https://docs.ollama.com/api/authentication) — API认证 — 本地API不要求认证。",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM、TEMPLATE和参数默认值（对照2026-12-05发布的Ollama v0.40.22核对）。",
+          "[Ollama context length](https://docs.ollama.com/context-length) — 按显存划分的默认上下文及修改方法。",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — `format`字段与schema建议。",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — `think`选项与`message.thinking`。",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — 思考与非思考模式的采样值，以及贪婪解码警告。",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — 推荐采样值。",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — 参数与默认值（llama.cpp构建b13171是2026-12-11的最新版本）。",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — 本地服务器端点。",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — 关于Ollama上下文上限的警告。",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — 最初的思维链论文。"
+        ]
+      }
+    },
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "本地LLM提示词工程2026：聊天模板与采样参数设置",
+      "description": "本地LLM提示词工程：聊天模板、系统提示词、思考模式、JSON结构化输出，以及依据Ollama文档和模型卡整理的采样参数取值、常见错误与测试方法。",
+      "url": "https://www.promptquorum.com/zh/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "zh",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "本地LLM提示词工程"
+        },
+        {
+          "@type": "Thing",
+          "name": "聊天模板"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama系统提示词"
+        },
+        {
+          "@type": "Thing",
+          "name": "JSON schema结构化输出"
+        },
+        {
+          "@type": "Thing",
+          "name": "LLM采样参数"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "如何在Ollama中设置系统提示词",
+      "inLanguage": "zh",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "编写包含SYSTEM指令和采样值的Modelfile",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "创建自定义模型",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "运行自定义模型",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "检查已分配的上下文和处理器",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "zh",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么本地模型会忽略我的系统提示词？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "只有聊天模板中有对应位置时，系统消息才会生效；Ollama文档称`SYSTEM`指令在模板中“if applicable”才会使用。请确认模型是经过指令微调的聊天模型、运行环境应用了它的模板，并且整个提示词能放进上下文。基础模型可能不遵循聊天式指令。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollama默认使用多大的上下文？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "取决于显存：低于24 GiB为4k tokens，24至48 GiB为32k，48 GiB及以上为256k（docs.ollama.com/context-length）。Modelfile参考写的是num_ctx 2048，Aider文档也描述了2k的默认值，因此来源之间存在冲突。运行`ollama ps`查看已分配的上下文，并用`OLLAMA_CONTEXT_LENGTH`修改。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "本地模型应该用“请一步一步思考”吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "只有当模型自身没有思考模式，并且用你的输入测试后确认有帮助时才用。Qwen3这类思考型模型会先推理再回答，Ollama通过`think`选项提供该功能。最初的思维链论文的主要结果来自一个5400亿参数的模型，不要假定小模型也有同样效果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qwen3应该用哪些采样设置？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按Qwen3模型卡：思考模式temperature 0.6、top_p 0.95、top_k 20、min_p 0；非思考模式temperature 0.7、top_p 0.8、top_k 20、min_p 0。模型卡不建议使用贪婪解码。请查看你所用具体模型的模型卡，因为其他系列公布的取值不同。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何从Ollama得到有效的JSON？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在`/api/chat`的`format`字段传入JSON schema，并在提示词中也描述该schema。Ollama文档两者都推荐，并建议用0之类的低温度获得确定性输出。schema只固定形状，取值请在代码中校验。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "应该用多少个少样本示例？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有固定数量。先用两三个简短而多样的示例，在五到十条你自己的输入上与零样本比较，只有结果改善才继续增加。每个示例都消耗上下文，请确认整个提示词放得下。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不同本地模型可以用同一个提示词吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "经常可以，但不总是。聊天模板、思考行为和推荐采样值因模型系列而异；请在你实际运行的模型和量化版本上重新测试，模型更新后也要再测。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "把本地模型服务器暴露到网络安全吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有保护就不安全。Ollama的本地API不要求认证（[Ollama文档](https://docs.ollama.com/api/authentication)），绑定到0.0.0.0后，任何能访问该端口的人都可以使用。请保持在localhost，或在前面放置防火墙或带认证的反向代理。"
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "zh",
+      "name": "本地LLM提示词工程检查清单",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "查看模型卡",
+          "description": "阅读你所用具体模型的聊天模板、思考模式和推荐采样值。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "设置上下文大小",
+          "description": "用`ollama ps`确认已分配的上下文，提示词较长时调大。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "约束输出格式",
+          "description": "传入JSON schema（Ollama的`format`、llama.cpp的`--json-schema`）并校验结果。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "用自己的输入测试",
+          "description": "每次只改一个变量，并在五到十条真实输入上比较各版本。"
+        }
+      ]
+    }
+  },
   ko: {
-      freshness_tier: 'semi_annual',
-      designSkin: 'hub',
-      theme: 'Advanced Techniques',
-    heroImage: '/images/prompt-engineering-for-local-models-overview-hero-ko.webp',
-      title: '로컬 LLM 프롬프트 엔지니어링 2026: CoT 및 Few-Shot',
-      seoTitle: '로컬 LLM 프롬프트 엔지니어링 2026: CoT 및 Few-Shot',
-      intro: '로컬 7B–13B 모델은 GPT-5.6 또는 Claude와 다르게 프롬프트에 반응합니다. 명시적인 구조, 더 명확한 지침, 그리고 클라우드 모델이 1–2개만 필요한 곳에서 3–5개의 few-shot 예시가 필요합니다. 2026년 4월 기준으로, 검증된 기법에는 chain-of-thought 프롬프팅(정확도 10–20% 향상), 역할 정의, 구조화된 출력 형식 지정(JSON), Ollama 및 LM Studio의 시스템 프롬프트 구성이 포함됩니다.',
-      metaDescription: 'Chain-of-thought로 7B 정확도를 10–20% 향상시킵니다. Few-shot(예시 3–5개)은 zero-shot 대비 15–25% 우수합니다. Ollama 및 LM Studio의 시스템 프롬프트 가이드.',
-      publishDate: '2026-04-04',
-      dateModified: '2026-08-28',
-      leadAnswerBlock: '**로컬 LLM(7B–13B 모델)은 클라우드 API와 다르게 프롬프트에 반응합니다. 명시적인 구조, 더 명확한 지침, 그리고 in-context 학습에 대한 의존도를 줄여야 합니다.**',
-      audience: '소비자용 하드웨어에서 첫 번째 로컬 LLM을 실행하는 초보자',
-      readTime: '11분 읽기',
-      educationalLevel: 'Advanced',
-      primaryTerm: 'prompt engineering',
-      toc: [
-        { label: '핵심 요점', anchor: '#key-takeaways' },
-        { label: '빠른 사실', anchor: '#quick-facts' },
-        { label: '클라우드 LLM과의 차이점', anchor: '#differences' },
-        { label: 'Chain-of-Thought 프롬프팅', anchor: '#chain-of-thought' },
-        { label: '구조화된 출력 형식 지정', anchor: '#structured-output' },
-        { label: '역할 정의 및 페르소나', anchor: '#roles' },
-        { label: '도구별 시스템 프롬프트 형식', anchor: '#system-prompt-formats' },
-        { label: 'Temperature, Top-P, Repeat Penalty', anchor: '#temperature-sampling' },
-        { label: 'Few-Shot vs Zero-Shot', anchor: '#few-shot' },
-        { label: '흔한 실수', anchor: '#common-mistakes' },
-        { label: '지역별 고려사항', anchor: '#regional-context' },
-        { label: 'FAQ', anchor: '#faq' },
-        { label: '관련 읽기', anchor: '#related-reading' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          items: [
-            '로컬 7B 모델은 GPT-5.6보다 더 명시적인 안내가 필요합니다. 더 긴 프롬프트와 더 명확한 지침이 필요합니다.',
-            'Chain-of-thought("단계별로 생각해 보겠습니다")은 추론 정확도를 10–20% 향상시킵니다.',
-            '항상 출력 형식(JSON, Markdown, 일반 텍스트)을 지정하십시오. 비구조화된 출력은 예측 불가능합니다.',
-            'Few-shot 예시(1–3개)는 로컬 모델에서 zero-shot보다 더 효과적입니다. 예시가 많을수록 일관성이 높아집니다.',
-            '역할 정의("당신은 Python 전문가입니다")는 도메인별 응답을 향상시킵니다.',
-          ],
-        },
-        quickFacts: {
-          id: 'quick-facts',
-          title: '빠른 사실',
-          items: [
-            '**CoT를 통한 정확도 향상:** 추론 작업에서 10–20% 향상',
-            '**Few-shot 요구사항:** 로컬 7B는 예시 3–5개 필요 vs 클라우드 API는 1–2개 필요',
-            '**컨텍스트 소비:** 각 예시당 50–200 토큰 사용',
-            '**Temperature 영향:** 0.8에서 0.3으로 낮추면 사실 정확도 15–25% 향상',
-            '**모델 크기 차이:** 7B 모델은 70B 모델보다 더 명시적인 안내가 필요',
-            '**출력 형식 일관성:** JSON 명세는 신뢰성을 30–40% 향상',
-          ],
-        },
-        differences: {
-          id: 'differences',
-          title: '로컬 모델은 어떻게 다릅니까?',
-          rows: [
-            { 'Aspect': '컨텍스트 창', 'GPT-5.6 (ChatGPT Plus)': '128K 토큰', 'Local 7B (Llama 3.1 8B)': '4K–128K 토큰', 'Local 70B (Llama 3.3)': '128K 토큰' },
-            { 'Aspect': '지침 따르기', 'GPT-5.6 (ChatGPT Plus)': '매우 우수', 'Local 7B (Llama 3.1 8B)': '명시적 프롬프트로 양호', 'Local 70B (Llama 3.3)': '매우 좋음' },
-            { 'Aspect': 'Few-shot 학습', 'GPT-5.6 (ChatGPT Plus)': '예시 1–2개', 'Local 7B (Llama 3.1 8B)': '예시 3–5개 필요', 'Local 70B (Llama 3.3)': '예시 2–3개' },
-            { 'Aspect': '추론', 'GPT-5.6 (ChatGPT Plus)': '다단계 암묵적', 'Local 7B (Llama 3.1 8B)': '단계별 명시적 필요', 'Local 70B (Llama 3.3)': '중간 수준 암묵적' },
-            { 'Aspect': '시스템 프롬프트', 'GPT-5.6 (ChatGPT Plus)': 'API가 처리', 'Local 7B (Llama 3.1 8B)': '도구별 설정 필요', 'Local 70B (Llama 3.3)': '도구별 설정 필요' },
-            { 'Aspect': 'Temperature 기본값', 'GPT-5.6 (ChatGPT Plus)': '1.0 (API)', 'Local 7B (Llama 3.1 8B)': '0.8 (Ollama 기본값)', 'Local 70B (Llama 3.3)': '0.8 (Ollama 기본값)' },
-          ],
-          columns: ['Aspect', 'GPT-5.6 (ChatGPT Plus)', 'Local 7B (Llama 3.1 8B)', 'Local 70B (Llama 3.3)'],
-        },
-        chainOfThought: {
-          id: 'chain-of-thought',
-          title: 'Chain-of-Thought 프롬프팅은 어떻게 정확도를 향상시킵니까?',
-          content: [
-            '**Chain-of-thought(CoT) 프롬프팅은 LLM에게 답변하기 전에 추론 과정을 단계별로 보여달라고 요청합니다.** 이 기법은 로컬 7B–13B 모델에 특히 효과적입니다. 이러한 모델들은 더 큰 클라우드 모델의 암묵적 추론 능력이 부족하기 때문입니다. "17 × 24"와 같은 수학 문제에서, CoT 없이는 로컬 모델이 자주 잘못 추측합니다. 명시적인 단계별 추론을 사용하면 문제를 부분으로 분해하여 10–20% 더 높은 정확도를 달성합니다.',
-            '**CoT 없이:** "17 × 24는 얼마입니까?" → 모델이 직접 답변하며 자주 틀림.',
-            '**CoT 사용:** "단계별로 풀어보십시오: 17 × 24" → 모델이 표시: 17 × 20 = 340, 17 × 4 = 68, 합계 = 408. 더 정확함.',
-            '이 기법이 도구 선택을 위해 [내부적으로 추론을 사용하는 로컬 AI 에이전트](/ko/local-llms/local-ai-agents-langgraph-ollama)까지 어떻게 확장되는지 알아보십시오.',
-          ],
-          callouts: [
-            { type: '💡', text: '프로 팁: CoT는 부분적인 추론으로 출력을 준비할 때 가장 효과적입니다. 예시: "단계별로 분석해 보겠습니다: 먼저, 다음을 알아차립니다..."' },
-          ],
-          codeBlock: '# CoT를 사용한 프롬프트\nprompt = """\nYou will answer a question by thinking step-by-step.\nLet me think about this:\n\nQuestion: Why do local LLMs require more explicit prompting than cloud APIs?\n\nThinking:\n1. First, consider the differences in model size...\n2. Then, think about training data and fine-tuning...\n3. Finally, consider the architecture and inference optimization...\n\nAnswer:\n"""\n\n# 이 코드는 모델이 문제를 추론하도록 안내합니다',
-          codeLanguage: 'python',
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'Chain-of-thought 프롬프팅은 모델에게 답변 전에 추론을 명시적 단계로 분해하도록 지시하며, 복잡한 작업에서 정확도를 10–20% 향상시킵니다.' },
-          ],
-        },
-        structuredOutput: {
-          id: 'structured-output',
-          title: '출력 형식 지정이 로컬 모델에 왜 중요합니까?',
-          content: [
-            '**정확한 출력 형식(JSON, Markdown, 일반 텍스트)을 지정하는 것은 로컬 모델에 매우 중요합니다. 명시적인 지침 없이는 예측 불가능한 출력을 생성하기 때문입니다.** GPT-5.6와 같은 클라우드 모델은 모호한 요청에서도 의도를 추론할 수 있지만, 로컬 7B–13B 모델은 그렇지 않습니다. [구조화된 문서 추출이 필요한 로컬 RAG 시스템](/ko/local-llms/local-rag-2026)의 경우, JSON 형식 명세는 파싱 오류를 방지하고 추출 정확도를 30–40% 향상시킵니다.',
-            '**예시:** "텍스트에서 엔티티를 추출하십시오"는 목록 대신 서술형 텍스트를 반환할 수 있습니다.',
-            '**개선:** "JSON 형식으로 엔티티를 추출하십시오: person, location, organization 키 포함".',
-          ],
-          callouts: [
-            { type: '⚠️', text: '일반적인 문제: 로컬 모델이 원시 JSON 출력을 거부하는 경우가 있습니다. 프롬프트에 "Output ONLY JSON, no markdown fence"를 추가하여 이를 우회하십시오.' },
-          ],
-          codeBlock: '# 나쁜 예: 모호한 출력\nprompt = "Summarize this text"\n\n# 좋은 예: 명시적 형식\nprompt = """\nSummarize the text in EXACTLY 3 bullet points.\nFormat as a JSON list:\n{\n  "summary": [\n    "- Point 1",\n    "- Point 2",\n    "- Point 3"\n  ]\n}\n"""',
-          codeLanguage: 'python',
-        },
-        roles: {
-          id: 'roles',
-          title: '역할 할당이 로컬 모델 응답을 어떻게 향상시킵니까?',
-          content: [
-            '**특정 역할을 할당하는 것("당신은 10년 경력의 Python 전문가입니다")은 일반적인 프롬프트에 비해 도메인별 응답을 대폭 향상시킵니다.** 페르소나 프롬프팅이라고 불리는 이 기법은 모델의 응답 생성을 특정 전문 도메인에 고정시킴으로써 작동합니다. 로컬 모델은 클라우드 모델보다 역할 정의에 15–25% 더 잘 반응합니다. 이는 일반적인 프롬프트가 작동하도록 하는 강력한 RLHF 정렬이 부족하기 때문입니다. 예시:',
-            '- "당신은 Python 전문가입니다" → 더 나은 코드 설명',
-            '- "당신은 의학 연구원입니다" → 더 상세한 생의학 응답',
-            '- "당신은 회의적인 분석가입니다" → 더 비판적인 사고',
-            '여러 사용 사례에 걸쳐 배포하는 경우 더 강력한 도메인 정렬을 위해 역할 정의와 [파인튜닝을 결합하십시오](/ko/local-llms/fine-tuning-local-llms-lora).',
-          ],
-          callouts: [
-            { type: '🎯', text: '모범 사례: 구체성이 중요합니다. "당신은 전문가입니다"는 약합니다. "당신은 async/await 패턴에 집중하는 10년 경력의 Python 백엔드 전문가입니다"가 강합니다.' },
-          ],
-          snippetBlocks: [
-            { type: 'plain-terms', text: '일상적인 표현으로, 페르소나 프롬프팅은 모델에게 답변할 때 어떤 "모자"를 쓸지 알려줍니다. Python 전문가 모자는 일반 보조자 모자보다 다른(그리고 더 나은) 코드를 생성합니다.' },
-          ],
-        },
-        systemPromptFormats: {
-          id: 'system-prompt-formats',
-          title: 'Ollama, LM Studio, llama.cpp에서 시스템 프롬프트를 어떻게 설정합니까?',
-          content: [
-            '**시스템 프롬프트는 사용자 메시지 이전에 모델의 역할과 제약을 정의하며, 각 도구(Ollama, LM Studio, llama.cpp)마다 설정 방법이 다릅니다.**',
-          ],
-          codeBlock: '# Ollama (Modelfile)\nFROM llama3.1:8b\nSYSTEM """You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."""\nPARAMETER temperature 0.7\nPARAMETER top_p 0.9\nPARAMETER repeat_penalty 1.1\n\n# Ollama (API / OpenAI SDK)\nresponse = client.chat.completions.create(\n  model="llama3.1:8b",\n  messages=[\n    {"role": "system", "content": "You are a Python expert..."},\n    {"role": "user", "content": "Write a FastAPI endpoint"}\n  ],\n  temperature=0.7\n)\n\n# LM Studio (GUI)\n# Settings -> System Prompt 필드(프롬프트 붙여넣기)\n# 또는 localhost:1234의 API -- Ollama와 동일한 형식\n\n# llama.cpp (CLI)\n./main -m llama-3.1-8b.gguf \\\n  --system-prompt "You are a Python expert..." \\\n  --temp 0.7 --top-p 0.9 --repeat-penalty 1.1 \\\n  -p "Write a FastAPI endpoint"',
-          codeLanguage: 'bash',
-        },
-        temperatureSampling: {
-          id: 'temperature-sampling',
-          title: 'Temperature 및 샘플링 파라미터가 출력 품질에 어떤 영향을 미칩니까?',
-          content: [
-            '**temperature, top_p, repeat_penalty 조정은 프롬프트 문구만큼이나 로컬 7B 출력 품질에 영향을 미치며, 로컬 모델은 클라우드 API와 다른 기본값이 필요합니다.**',
-            '**로컬 모델을 위한 핵심 인사이트:** Ollama의 기본 temperature(0.8)는 OpenAI API의 기본값(nucleus 샘플링으로 1.0)보다 높습니다. Temperature를 0.3–0.5로 낮추면 로컬 7B 모델의 사실 정확도가 크게 향상됩니다. 코딩 작업의 경우 temperature를 0.1–0.2로 설정하고 repeat_penalty를 1.0으로 설정하십시오(코드는 import나 함수 호출처럼 반복적인 패턴이 필요합니다).',
-          ],
-          callouts: [
-            { type: '📌', text: '핵심 사항: Temperature는 logit에 대한 승수입니다. 0.0에서는 항상 가장 높은 확률 토큰을 선택합니다. 1.0 이상에서는 무작위성이 증가합니다. 로컬 모델은 temperature 1.5 이상에서 포화됩니다.' },
-          ],
-          rows: [
-            { 'Parameter': 'temperature', 'What it controls': '무작위성', 'Default (Ollama)': '0.8', 'Recommended': '사실적: 0.3–0.5, 창의적: 0.7–0.9' },
-            { 'Parameter': 'top_p', 'What it controls': '어휘 다양성', 'Default (Ollama)': '0.9', 'Recommended': '일관성: 0.8, 다양성: 0.95' },
-            { 'Parameter': 'repeat_penalty', 'What it controls': '반복 방지', 'Default (Ollama)': '1.1', 'Recommended': '대화: 1.1–1.2, 코드: 1.0' },
-          ],
-          columns: ['Parameter', 'What it controls', 'Default (Ollama)', 'Recommended'],
-        },
-        fewShot: {
-          id: 'few-shot',
-          title: '로컬 모델은 왜 클라우드 API보다 더 많은 Few-Shot 예시가 필요합니까?',
-          content: [
-            '**로컬 모델에 3–5개의 예시(few-shot 학습)를 제공하면 zero-shot 대비 출력 일관성이 15–25% 향상됩니다. 반면 클라우드 모델은 1–2개의 예시만 필요합니다.**',
-            '로컬 모델은 파라미터 수가 적고 학습 데이터가 덜 다양하기 때문에 더 많은 예시가 도움이 됩니다. Few-shot 학습은 모델에게 실제 작업을 해결하기 전에 예상되는 입력/출력 패턴을 보여주는 in-context 학습 기법입니다.',
-          ],
-          callouts: [
-            { type: '🛠️', text: '구현 팁: 예시를 다양하게 제공하십시오(쉬운 것 1개, 중간 것 1개, 어려운 것 1개). 3개의 유사한 예시보다 다양성이 일반화를 향상시키고 특정 패턴에 대한 과적합을 방지합니다.' },
-          ],
-          codeBlock: '# Few-shot 프롬프트\nprompt = """\nClassify sentiment. Examples:\n\n"I love this product!" -> positive\n"Worst experience ever" -> negative\n"It\'s okay, nothing special" -> neutral\n\nNow classify: "This is amazing!"\nAnswer: """\n\n# 모델이 예시에서 형식과 스타일을 학습합니다',
-          codeLanguage: 'python',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '일반적인 프롬프트 엔지니어링 실수',
-          items: [
-            '**구조 없는 장황한 프롬프트.** 횡설수설하는 지침은 로컬 모델을 혼란스럽게 합니다. 간결하고 명시적으로 작성하십시오.',
-            '**Chain-of-thought 미사용.** CoT는 정확도를 10–20% 향상시킵니다. 추론 작업에는 항상 포함하십시오.',
-            '**하나의 프롬프트가 모든 경우에 적용된다는 가정.** 반복하고 테스트하십시오. 작은 문구 변경이 큰 출력 변화를 야기합니다.',
-            '**출력 형식 무시.** 명시적인 형식 지정 없이는 출력이 예측 불가능합니다.',
-            '**모호한 역할 정의 사용.** "당신은 전문가입니다"는 모호합니다. "당신은 10년 경력의 Python 전문가입니다"가 더 낫습니다.',
-          ],
-          callouts: [
-            { type: '📍', text: '알고 계셨습니까? 가장 효과적인 프롬프트는 3–5번 반복합니다. 로컬 모델 프롬프팅은 "한 번 설정하고 잊어버리기"가 아닙니다. 작은 개선이 누적되어 상당한 정확도 향상으로 이어집니다.' },
-          ],
-        },
-        regionalContext: {
-          id: 'regional-context',
-          title: '프롬프트 엔지니어링의 지역별 고려사항',
-          content: [
-            '**EU(GDPR):** EU 인프라에서 로컬 모델을 위한 프롬프트 엔지니어링을 배포할 때, 프롬프트 반복에 사용되는 모든 학습 데이터가 GDPR 데이터 최소화 원칙을 준수하는지 확인하십시오. 테스트를 위해 사용자 쿼리를 외부 API로 내보내지 마십시오. 로컬에서 반복하십시오.',
-            '**일본(APPI):** 고객 데이터에 로컬 LLM을 사용하는 일본 기업은 모든 프롬프트와 응답에 대한 명시적인 감사 로깅을 구현해야 합니다. 프롬프트 품질은 데이터 보안에 직접 영향을 미칩니다. 잘못 설계된 프롬프트는 출력에서 민감한 정보를 노출할 수 있습니다.',
-            '**중국(데이터 보안법 2021):** 중국 본토의 로컬 LLM 배포는 모든 추론, 프롬프팅, 모델 튜닝을 온프레미스에서 유지해야 합니다. 데이터 거주 준수를 위해 Qwen 및 기타 국내 모델이 선호됩니다.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '로컬 LLM 프롬프팅에 관한 자주 묻는 질문',
-          faqs: [
-            {
-              q: '로컬 LLM은 왜 GPT-5.6보다 더 명시적인 프롬프트가 필요합니까?',
-              a: '로컬 7B–13B 모델은 GPT-5.6과 같은 최신 클라우드 모델보다 파라미터 수가 훨씬 적고 학습 데이터가 덜 다양합니다 (OpenAI는 현재 모델의 정확한 파라미터 수를 공개하지 않습니다). 모호한 의도를 잘 추론하지 못합니다. 명시적인 지침(형식, 역할, 단계별 추론)이 이 격차를 보완합니다. Chain-of-thought 프롬프팅은 추론 작업에서 로컬 모델 정확도를 10–20% 향상시킵니다.',
-            },
-            {
-              q: '로컬 LLM 프롬프트에 few-shot 예시를 몇 개 포함해야 합니까?',
-              a: '로컬 7B 모델에는 예시 3–5개가 최적입니다. GPT-5.6는 일반적으로 1–2개만 필요합니다. 예시가 많을수록 일관성이 향상되지만 컨텍스트 창 토큰을 소비합니다(모델에 따라 4K–32K 토큰). 4K 컨텍스트 창을 가진 Llama 3.1 8B의 경우 예시 3개와 작업으로 제한하십시오. 32K 이상의 컨텍스트를 가진 모델의 경우 5개가 안전합니다.',
-            },
-            {
-              q: 'Chain-of-thought 프롬프팅이 모든 로컬 모델에서 작동합니까?',
-              a: 'Chain-of-thought는 모든 instruction-tuned 모델(Llama 3.x, Qwen 3, Mistral Small)에서 작동합니다. 기본 모델(non-instruction-tuned)은 "단계별로 생각하십시오" 지침을 안정적으로 따르지 않습니다. 로컬 모델의 경우 "단계별로 풀어보십시오:" 또는 예상 출력 시작 부분의 "Reasoning:"과 같은 CoT 구문이 가장 효과적입니다.',
-            },
-            {
-              q: '로컬 LLM에서 가장 신뢰할 수 있는 출력 형식은 무엇입니까?',
-              a: 'JSON은 로컬 LLM에서 가장 신뢰할 수 있는 구조화된 출력 형식입니다. 프롬프트에 정확한 JSON 스키마를 지정하십시오: "name, score, reasoning 키를 가진 JSON 객체로만 응답하십시오." Markdown 헤더(##)는 섹션에 신뢰할 수 있습니다. XML이나 사용자 정의 형식 요청은 피하십시오. 로컬 모델은 이를 일관성 없이 처리합니다.',
-            },
-            {
-              q: '로컬 LLM이 주제를 벗어나지 않도록 어떻게 방지합니까?',
-              a: '시스템 또는 지침 프롬프트에 명시적인 제약을 추가하십시오: "[주제]에 대해서만 답변하십시오. 다른 것에 대해 묻는 경우 다음을 말하십시오: [주제]에 대해서만 도움드릴 수 있습니다." Ollama의 경우 시스템 프롬프트 필드를 사용하십시오. llama.cpp의 경우 시스템 메시지로 앞에 추가하십시오. 이 경계 설정은 강력한 RLHF 정렬을 가진 클라우드 모델보다 로컬 7B 모델에서 훨씬 더 효과적으로 작동합니다.',
-            },
-            {
-              q: '로컬 모델의 zero-shot과 few-shot 프롬프팅의 차이점은 무엇입니까?',
-              a: 'Zero-shot은 예시 없이 제공됩니다: "이 이메일을 스팸인지 아닌지 분류하십시오." Few-shot은 작업 전에 2–5개의 레이블된 예시를 제공합니다. 로컬 7B 모델의 경우, few-shot은 분류 및 추출 작업에서 zero-shot 대비 15–25% 정확도로 일관되게 우수합니다. Zero-shot은 형식이 덜 중요한 생성 작업(요약, 번역)에 효과적입니다.',
-            },
-            {
-              q: '로컬 모델에 대한 프롬프트를 어떻게 테스트하고 반복합니까?',
-              a: '5–10개의 다양한 예시에서 테스트하십시오. 한 번에 하나의 변수(역할, 형식, 또는 CoT 지침)를 변경하십시오. 변경 전후의 정확도나 일관성을 측정하십시오. 간단한 테스트 세트 사용: 쉬운 예시 2–3개, 어려운 예시 2–3개. 가장 잘 작동하는 프롬프트 버전을 추적하십시오. 3–5개의 프롬프트 변형 사이클로 반복하십시오. 재사용을 위해 프롬프트 라이브러리에 작동하는 프롬프트를 문서화하십시오.',
-            },
-            {
-              q: '특정 작업에 프롬프트 엔지니어링을 해야 합니까, 아니면 파인튜닝을 해야 합니까?',
-              a: '먼저 프롬프트 엔지니어링을 시도하십시오(빠르고, 무료이며, 반복 가능). 20개 이상의 프롬프트 변형 후에도 정확도가 정체되면 파인튜닝을 고려하십시오. 파인튜닝은 500개 이상의 작업별 예시와 1–4시간의 학습 시간이 필요하지만 10–20%의 정확도 향상을 가져옵니다. 범용 작업의 경우 프롬프트 엔지니어링으로 충분합니다. 도메인별 작업(의료, 법률, 코딩)의 경우 파인튜닝이 지속적인 개선을 제공합니다.',
-            },
-            {
-              q: '로컬 LLM에서 시스템 프롬프트와 사용자 지침은 어떻게 다릅니까?',
-              a: '시스템 프롬프트는 사용자 메시지 이전에 모델의 역할과 제약을 정의하며 요청 구조의 일부입니다(Ollama, LM Studio 또는 API를 통해). 사용자 지침은 대화의 일부입니다. 시스템 프롬프트는 기준 동작을 설정하며 사용자 메시지에 지침을 포함하는 것보다 더 신뢰할 수 있습니다. 로컬 모델의 경우, 잘 작성된 시스템 프롬프트는 일관성을 15–25% 향상시킵니다. 모델이 사용자 수준 텍스트보다 시스템 수준 제약을 우선시하기 때문입니다.',
-            },
-            {
-              q: '다양한 로컬 모델에서 동일한 프롬프트를 사용할 수 있습니까?',
-              a: '부분적으로 가능합니다. 기본 CoT 구조와 역할 정의는 모델 간에 이전됩니다(Llama, Qwen, Mistral). 그러나 최적의 결과를 위해서는 각 모델에 맞게 프롬프트를 조정해야 합니다. Llama 모델은 "단계별로 생각해 보겠습니다"에 반응하는 반면, Qwen 모델은 "먼저, ..."를 선호합니다. 실제로 배포하는 모델에서 프롬프트를 테스트하십시오. 더 큰 모델(70B)은 더 작은 모델(7B)보다 프롬프트 변형에 더 관대합니다.',
-            },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '관련 읽기',
-          items: [
-            '[Chain-of-Thought 프롬프팅 설명](/ko/prompt-engineering/chain-of-thought-prompting) -- 더 나은 출력을 위한 구조화된 추론.',
-            '[LoRA를 사용한 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) -- 프롬프트 엔지니어링을 넘어 모델을 적응시켜야 할 때.',
-            '[로컬 RAG 2026: 검색 증강 생성](/ko/local-llms/local-rag-2026) -- 더 나은 컨텍스트를 위해 문서 검색으로 프롬프트를 강화합니다.',
-            '[LangGraph 및 Ollama를 사용한 로컬 AI 에이전트](/ko/local-llms/local-ai-agents-langgraph-ollama) -- 에이전트는 도구 선택을 위해 내부적으로 프롬프팅을 사용합니다.',
-            '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 로컬 LLM 환경을 설정하십시오.',
-            '[2026 최고의 오픈소스 로컬 LLM](/ko/local-llms/top-open-source-models-ollama) -- 프롬프팅 요구에 맞는 적절한 모델을 선택하십시오.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '출처',
-          items: [
-            '[Chain-of-Thought 프롬프팅 논문 (Wei et al.)](https://arxiv.org/abs/2201.11903) — 단계별 지침을 통한 추론에 관한 기초 연구.',
-            '[프롬프트 엔지니어링 가이드 (DAIR-AI)](https://github.com/dair-ai/Prompt-Engineering-Guide) — 프롬프팅 기법과 모범 사례의 포괄적인 컬렉션.',
-            '[Ollama Modelfile 참조](https://github.com/ollama/ollama/blob/main/docs/modelfile.md) — 시스템 프롬프트, 파라미터(temperature, top_p, repeat_penalty), 사용자 정의 모델 생성에 관한 공식 문서.',
-          ],
-        },
+    "freshness_tier": "semi_annual",
+    "designSkin": "hub",
+    "theme": "Advanced Techniques",
+    "heroImage": "/images/prompt-engineering-for-local-models-overview-hero-ko.webp",
+    "title": "로컬 LLM 프롬프트 엔지니어링 2026: 템플릿과 샘플링",
+    "seoTitle": "로컬 LLM 프롬프트 엔지니어링 2026: 템플릿과 샘플링",
+    "intro": "로컬 모델은 클라우드 API와 달리 프롬프트로 가릴 수 없는 차이가 있습니다. 채팅 템플릿, 컨텍스트 크기, 샘플링 설정을 직접 관리하며, 모델 계열마다 권장값이 따로 공개되어 있습니다. 이 가이드는 Ollama, llama.cpp, LM Studio에서 무엇을 설정할지, 사고(thinking) 모델을 어떻게 다룰지, 구조화된 출력을 어떻게 얻을지, 자신의 예시로 프롬프트를 어떻게 테스트할지 설명합니다.",
+    "metaDescription": "로컬 LLM 프롬프트 엔지니어링: 채팅 템플릿, 시스템 프롬프트, 사고 모드, JSON 출력, Ollama 문서와 모델 카드의 샘플링 값을 정리합니다.",
+    "publishDate": "2026-04-04",
+    "dateModified": "2026-12-11",
+    "leadAnswerBlock": "**로컬 모델은 실행 환경이 올바른 채팅 템플릿을 적용하고, 컨텍스트 창이 프롬프트 전체를 담고, 샘플링 값이 모델 카드와 맞을 때 잘 답합니다. 프롬프트 문구는 이 세 가지 설정 다음입니다.**",
+    "audience": "Ollama, llama.cpp, LM Studio로 로컬 LLM을 실행하는 분",
+    "readTime": "9분 읽기",
+    "educationalLevel": "Intermediate",
+    "primaryTerm": "prompt engineering",
+    "toc": [
+      {
+        "label": "핵심 내용",
+        "anchor": "#key-takeaways"
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Ollama에서 시스템 프롬프트를 설정하는 방법',
-        inLanguage: 'ko',
-        totalTime: 'PT3M',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'SYSTEM 지시문이 포함된 Modelfile 생성', text: 'FROM llama3.1:8b\nSYSTEM "You are a Python expert with 10 years experience. Answer only Python questions. Provide code examples. Use type hints."\nPARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 2, name: '온도 및 샘플링 파라미터 추가', text: 'PARAMETER temperature 0.4\nPARAMETER top_p 0.85\nPARAMETER repeat_penalty 1.15' },
-          { '@type': 'HowToStep', position: 3, name: '커스텀 모델 등록', text: 'ollama create python-expert -f Modelfile' },
-          { '@type': 'HowToStep', position: 4, name: '설정된 모델 실행', text: 'ollama run python-expert' },
+      {
+        "label": "빠른 사실",
+        "anchor": "#quick-facts"
+      },
+      {
+        "label": "클라우드 API와 로컬 실행 환경",
+        "anchor": "#differences"
+      },
+      {
+        "label": "Chain-of-Thought는 아직 유효한가",
+        "anchor": "#chain-of-thought"
+      },
+      {
+        "label": "구조화된 출력(JSON)",
+        "anchor": "#structured-output"
+      },
+      {
+        "label": "시스템 프롬프트와 채팅 템플릿",
+        "anchor": "#system-prompt-formats"
+      },
+      {
+        "label": "샘플링 값",
+        "anchor": "#temperature-sampling"
+      },
+      {
+        "label": "Few-Shot 예시",
+        "anchor": "#few-shot"
+      },
+      {
+        "label": "흔한 실수",
+        "anchor": "#common-mistakes"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "#faq"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "#related-reading"
+      },
+      {
+        "label": "출처",
+        "anchor": "#sources"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "isTldr": true,
+        "items": [
+          "먼저 모델 카드를 읽으세요. 채팅 템플릿, 사고 모드 유무, 작성자가 권장하는 샘플링 값이 나와 있습니다(예: Qwen3는 사고 모드에서 temperature 0.6, top_p 0.95, top_k 20).",
+          "채팅 템플릿은 실행 환경이 적용하게 하세요. Ollama, LM Studio, llama.cpp는 모델에서 템플릿을 읽으므로 특수 토큰을 직접 붙여 넣지 마세요.",
+          "컨텍스트 크기는 의도적으로 설정하세요. Ollama는 VRAM에 따라 기본값을 정하며, 예시가 많은 긴 프롬프트는 이를 넘을 수 있습니다. `ollama ps`로 할당 크기를 확인하세요.",
+          "JSON이 필요하면 Ollama의 `format` 필드에 스키마를 전달하고, 프롬프트에도 스키마를 설명하며, 낮은 temperature를 사용하세요.",
+          "예시와 Chain-of-Thought는 자신의 입력으로 한 테스트에서 이점이 확인될 때만 추가하세요. 사고 모델은 답하기 전에 이미 추론합니다."
         ],
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "로컬 모델의 프롬프트 엔지니어링은 실행 환경 설정(채팅 템플릿, 컨텍스트 크기, 모델 카드의 샘플링 값)에서 시작하고, 그다음에 문구, 예시, 추론 지시를 다룹니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "쉽게 말해 로컬 모델의 품질은 주변 설정에 달려 있습니다. 템플릿, 메모리, 각종 조절값을 먼저 맞춘 뒤 프롬프트 문장을 다듬고 자신의 예시로 테스트하세요."
+          }
+        ]
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        name: '로컬 LLM을 위한 프롬프트 엔지니어링 기법',
-        itemListElement: [
+      "quickFacts": {
+        "id": "quick-facts",
+        "title": "빠른 사실",
+        "items": [
+          "**Ollama 샘플링 기본값(Modelfile 레퍼런스):** temperature 0.8, top_k 40, top_p 0.9, min_p 0.0, repeat_penalty 1.0(비활성), num_predict -1.",
+          "**Ollama 기본 컨텍스트(컨텍스트 길이 문서):** VRAM 24 GiB 미만 4k 토큰, 24~48 GiB 32k, 48 GiB 이상 256k. Modelfile 레퍼런스는 여전히 num_ctx 2048로 표기하므로 실제 값은 `ollama ps`로 확인하세요.",
+          "**Qwen3 모델 카드:** 사고 모드 temperature 0.6, top_p 0.95, top_k 20, min_p 0. 비사고 모드 0.7, 0.8, 20, 0. 카드는 그리디 디코딩을 권장하지 않습니다.",
+          "**Qwen3-Coder-30B-A3B-Instruct 모델 카드:** temperature 0.7, top_p 0.8, top_k 20, repetition_penalty 1.05.",
+          "**llama.cpp llama-cli 기본값:** temperature 0.80, top_k 40, top_p 0.95, repeat penalty 1.00. 채팅 템플릿은 모델 메타데이터에서 읽으며 `--json-schema`로 출력을 제한할 수 있습니다.",
+          "**Chain-of-Thought 출처:** Wei et al.(2022)은 핵심 결과를 5,400억 파라미터 모델에서 보고했습니다. 작은 로컬 모델에서의 효과는 가정하지 말고 테스트해야 합니다."
+        ]
+      },
+      "differences": {
+        "id": "differences",
+        "title": "로컬 실행 환경은 클라우드 API와 어떻게 다른가요?",
+        "rows": [
           {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Chain-of-Thought 프롬프팅',
-            description: '답변하기 전에 모델이 단계별로 추론하도록 요청합니다. 로컬 7B–13B 모델의 추론 작업 정확도를 10–20% 향상시킵니다.',
+            "항목": "컨텍스트 창",
+            "클라우드 API": "제공자가 고정",
+            "로컬 환경": "직접 설정, 메모리 사용",
+            "권장 사항": "설정 후 `ollama ps`로 확인"
           },
           {
-            '@type': 'ListItem',
-            position: 2,
-            name: '구조화된 출력 형식',
-            description: '정확한 출력 형식(JSON 스키마, 마크다운 구조)을 지정합니다. 로컬 모델에서 신뢰할 수 있는 구조화된 응답을 위해 필요합니다.',
+            "항목": "채팅 템플릿",
+            "클라우드 API": "API가 적용",
+            "로컬 환경": "모델 메타데이터에서 읽음",
+            "권장 사항": "특수 토큰을 직접 쓰지 않기"
           },
           {
-            '@type': 'ListItem',
-            position: 3,
-            name: 'Few-Shot 예시',
-            description: '작업 전에 라벨이 붙은 3–5개의 예시를 제공합니다. 로컬 모델의 zero-shot 대비 분류 및 추출 정확도를 15–25% 향상시킵니다.',
+            "항목": "샘플링",
+            "클라우드 API": "제공자 기본값",
+            "로컬 환경": "도구마다 다름",
+            "권장 사항": "모델 카드에서 시작"
           },
           {
-            '@type': 'ListItem',
-            position: 4,
-            name: '역할 정의',
-            description: '구체적인 역할을 지정합니다("당신은 10년 경력의 Python 전문가입니다"). 도메인별 응답 품질을 향상시킵니다.',
+            "항목": "사고 모드",
+            "클라우드 API": "제공자가 정의",
+            "로컬 환경": "모델에 따라 다름",
+            "권장 사항": "지원 시 `think` 사용"
           },
+          {
+            "항목": "구조화된 출력",
+            "클라우드 API": "제공자 기능",
+            "로컬 환경": "`format`(Ollama), `--json-schema`",
+            "권장 사항": "스키마 전달 후 검증"
+          },
+          {
+            "항목": "시스템 프롬프트",
+            "클라우드 API": "요청 필드",
+            "로컬 환경": "Modelfile 또는 `system` 메시지",
+            "권장 사항": "짧고 구체적으로"
+          }
         ],
+        "columns": [
+          "항목",
+          "클라우드 API",
+          "로컬 환경",
+          "권장 사항"
+        ]
       },
+      "chainOfThought": {
+        "id": "chain-of-thought",
+        "title": "로컬 모델에서 Chain-of-Thought는 아직 도움이 되나요?",
+        "content": [
+          "**모델이 이미 스스로 추론하는지에 따라 다릅니다.** Qwen3처럼 사고 모드가 있는 모델은 답변 전에 추론을 생성합니다. Ollama는 `think` 옵션으로 이를 제공하고 `message.thinking`으로 돌려줍니다. 이런 모델에 “단계별로 생각하세요”를 덧붙이면 대개 모델이 원래 하던 일을 반복할 뿐입니다.",
+          "사고 모드가 없는 모델에서는 최종 답 전에 단계를 쓰게 하면 산술이나 다단계 질문에 도움이 될 수 있습니다. 원 논문(Wei et al., 2022)은 핵심 결과를 5,400억 파라미터 모델에서 보고했으므로, 의존하기 전에 자신의 모델과 입력으로 효과를 시험하세요.",
+          "스크립트가 파싱할 수 있도록 최종 답을 별도 줄(예: “Final answer:”)에 쓰게 하고, 같은 질문 5~10개를 지시가 있을 때와 없을 때 각각 실행하세요. 에이전트가 도구를 고를 때 추론을 쓰는 방식은 [LangGraph와 Ollama로 만드는 로컬 AI 에이전트](/ko/local-llms/local-ai-agents-langgraph-ollama)를 참고하세요."
+        ],
+        "callouts": [
+          {
+            "type": "💡",
+            "text": "제안: 다단계 추론과 계획에는 사고를 켜 두고, 단순 추출이나 서식 작업에는 `\"think\": false`로 끄세요. 후자에서는 추론 텍스트가 길이만 늘립니다."
+          }
+        ],
+        "codeBlock": "import requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nTHINK = False  # True: Qwen3 reasons first; Ollama returns it in message.thinking\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": THINK,\n    \"messages\": [{\"role\": \"user\", \"content\":\n        \"Solve 17 * 24 step by step, then give the result on a last line starting with 'Final answer:'.\"}],\n    \"options\": {\"temperature\": 0.7, \"top_p\": 0.8, \"top_k\": 20},  # Qwen3 non-thinking values; use 0.6 / 0.95 / 20 when THINK = True\n}, timeout=300)\nmsg = r.json()[\"message\"]\nif THINK:\n    print(\"THINKING:\", msg.get(\"thinking\", \"\"))\nprint(msg[\"content\"])",
+        "codeLanguage": "python"
+      },
+      "structuredOutput": {
+        "id": "structured-output",
+        "title": "로컬 모델에서 신뢰할 수 있는 JSON을 얻으려면?",
+        "content": [
+          "**프롬프트에서 JSON만 요청하지 말고 Ollama의 `format` 필드에 JSON 스키마를 전달하세요.** Ollama 문서에 따르면 `format`의 스키마는 응답을 그 구조로 제한합니다. 또한 모델을 안내하도록 스키마를 문자열로 프롬프트에도 넣고, 더 결정적인 출력을 위해 0 같은 낮은 temperature를 쓰라고 권장합니다.",
+          "llama.cpp는 llama-cli의 `--json-schema`로 같은 기능을 제공하고, LM Studio도 개발자 문서에 구조화된 출력을 다룹니다. 사용하는 모델, 버전, 엔드포인트가 지원하는지 확인하세요. 구조화된 추출이 필요한 검색 파이프라인은 [로컬 RAG](/ko/local-llms/local-rag-2026)를 참고하세요.",
+          "스키마는 응답의 형태를 고정할 뿐 값의 정확성을 보장하지 않습니다. 내용은 자신의 코드에서 검증하세요."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "스키마가 없으면 모델이 JSON을 설명 문장이나 Markdown 코드 블록으로 감쌀 수 있습니다. “JSON으로만 답하세요” 같은 문구는 이를 줄이지만 강제하지는 않습니다."
+          }
+        ],
+        "codeBlock": "import json\nimport requests\n\n# Precondition: Ollama is running and the model is pulled:  ollama pull qwen3:8b\nschema = {\n    \"type\": \"object\",\n    \"properties\": {\n        \"person\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"location\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n        \"organization\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}},\n    },\n    \"required\": [\"person\", \"location\", \"organization\"],\n}\nprompt = (\"Extract the entities from the text. Reply as JSON that matches this schema: \"\n          + json.dumps(schema) + \"\\n\\nText: Ada Lovelace met Charles Babbage in London.\")\n\nr = requests.post(\"http://localhost:11434/api/chat\", json={\n    \"model\": \"qwen3:8b\",\n    \"stream\": False,\n    \"think\": False,\n    \"format\": schema,  # constrains the response to the schema\n    \"messages\": [{\"role\": \"user\", \"content\": prompt}],\n    \"options\": {\"temperature\": 0},\n}, timeout=300)\nprint(json.loads(r.json()[\"message\"][\"content\"]))  # shape is enforced; still validate the values",
+        "codeLanguage": "python"
+      },
+      "systemPromptFormats": {
+        "id": "system-prompt-formats",
+        "title": "Ollama, LM Studio, llama.cpp에서 시스템 프롬프트와 템플릿은 어떻게 설정하나요?",
+        "content": [
+          "**시스템 프롬프트는 모델의 채팅 템플릿에 들어가며, 그 템플릿은 실행 환경이 대신 적용합니다.** Ollama 문서는 `SYSTEM` 명령이 “specifies the system message to be used in the template, if applicable”이라고 설명하므로, 시스템 자리가 없는 템플릿에서는 무시될 수 있습니다.",
+          "Ollama: 아래 Modelfile을 저장하고 `ollama create py-helper -f Modelfile`을 실행한 뒤 `ollama run py-helper`를 실행하세요. API 호출에서는 시스템 프롬프트를 역할이 `system`인 메시지로 보냅니다.",
+          "llama.cpp: `llama-cli -m model.gguf -sys \"You are a Python reviewer.\"`는 시스템 프롬프트를 설정합니다(“if applicable, depending on chat template”). 템플릿은 모델 메타데이터에서 읽고 `--chat-template`으로 덮어씁니다.",
+          "LM Studio: 채팅 설정의 시스템 프롬프트 칸을 쓰거나, OpenAI 호환 서버에 `system` 메시지를 보내세요(문서 예시는 `http://localhost:1234/v1` 사용). 호환성은 지원되는 엔드포인트에 한하므로 의존하는 호출은 직접 테스트하세요."
+        ],
+        "callouts": [
+          {
+            "type": "⚠️",
+            "text": "경고: `OLLAMA_HOST=0.0.0.0`을 설정하거나 다른 방식으로 포트를 노출하면, 접속할 수 있는 누구나 모델을 사용할 수 있습니다. Ollama의 로컬 API는 인증을 요구하지 않습니다([Ollama 문서](https://docs.ollama.com/api/authentication)). 방화벽이나 인증이 있는 리버스 프록시를 사용하고, 다른 로컬 서버도 문서에 달리 적혀 있지 않은 한 같게 취급하세요."
+          }
+        ],
+        "codeBlock": "# Modelfile  (then: ollama create py-helper -f Modelfile)\nFROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20",
+        "codeLanguage": "text"
+      },
+      "temperatureSampling": {
+        "id": "temperature-sampling",
+        "title": "로컬 모델에는 어떤 샘플링 값을 써야 하나요?",
+        "content": [
+          "**모델 카드의 값에서 시작하고 한 번에 하나씩만 바꾸세요.** Ollama와 llama.cpp는 기본값이 달라(아래 표) 같은 모델도 도구에 따라 다르게 동작할 수 있습니다.",
+          "Qwen3는 사고 모드와 비사고 모드의 값을 따로 제시하고, 그리디 디코딩을 쓰지 말라고 합니다(카드에 따르면 “can lead to performance degradation and endless repetitions”). Qwen3-Coder-30B-A3B-Instruct 카드는 temperature 0.7, top_p 0.8, top_k 20, repetition_penalty 1.05를 제시합니다.",
+          "낮은 temperature는 출력을 더 재현 가능하게 하지만, 그리디 디코딩을 경고하는 모델 카드는 “사실에는 0” 같은 일반 규칙보다 우선합니다. Ollama의 구조화 출력 문서는 결정적 JSON이 필요할 때만 0을 제안합니다."
+        ],
+        "callouts": [
+          {
+            "type": "📌",
+            "text": "참고: Ollama Modelfile 레퍼런스에서 repeat_penalty는 1.0(비활성)입니다. 1.1을 권하는 오래된 조언은 모델 카드나 자신의 테스트가 뒷받침할 때에만 직접 바꾸는 설정입니다."
+          }
+        ],
+        "rows": [
+          {
+            "설정": "temperature",
+            "Ollama 기본": "0.8",
+            "llama.cpp 기본": "0.80",
+            "Qwen3 카드(사고/비사고)": "0.6 / 0.7"
+          },
+          {
+            "설정": "top_p",
+            "Ollama 기본": "0.9",
+            "llama.cpp 기본": "0.95",
+            "Qwen3 카드(사고/비사고)": "0.95 / 0.8"
+          },
+          {
+            "설정": "top_k",
+            "Ollama 기본": "40",
+            "llama.cpp 기본": "40",
+            "Qwen3 카드(사고/비사고)": "20 / 20"
+          },
+          {
+            "설정": "repeat penalty",
+            "Ollama 기본": "1.0(꺼짐)",
+            "llama.cpp 기본": "1.00(꺼짐)",
+            "Qwen3 카드(사고/비사고)": "명시 없음"
+          }
+        ],
+        "columns": [
+          "설정",
+          "Ollama 기본",
+          "llama.cpp 기본",
+          "Qwen3 카드(사고/비사고)"
+        ]
+      },
+      "fewShot": {
+        "id": "few-shot",
+        "title": "Few-Shot 예시는 언제 도움이 되나요?",
+        "content": [
+          "**출력 형식이나 라벨 집합이 특이할 때 예시가 가장 도움이 되지만, 컨텍스트를 소비합니다.** 쉬운 사례, 어려운 사례, 경계 사례처럼 짧고 다양한 예시 몇 개가 긴 설명보다 형식을 잘 보여 줍니다. 모든 모델에 맞는 고정 개수는 없습니다. 2~3개로 시작해 자신의 테스트 입력에서 제로샷과 비교하세요.",
+          "예시마다 컨텍스트를 소비합니다. Aider의 Ollama 문서는 Ollama가 컨텍스트 한도를 넘는 내용을 알리지 않고 버린다고 경고합니다. `ollama ps`로 할당 크기를 확인하고, 프롬프트가 길면 `OLLAMA_CONTEXT_LENGTH`로 늘리세요."
+        ],
+        "callouts": [
+          {
+            "type": "🛠️",
+            "text": "팁: 비슷한 예시 세 개 대신 쉬운 것, 어려운 것, 경계 사례로 다양하게 구성하고, 모든 예시에서 라벨 표기를 동일하게 유지하세요."
+          }
+        ],
+        "codeBlock": "Classify the sentiment as positive, negative or neutral. Reply with one word.\n\nText: I love this product!\nLabel: positive\n\nText: Worst experience ever.\nLabel: negative\n\nText: It's okay, nothing special.\nLabel: neutral\n\nText: This is amazing!\nLabel:",
+        "codeLanguage": "text"
+      },
+      "commonMistakes": {
+        "id": "common-mistakes",
+        "title": "로컬 모델 프롬프트 엔지니어링에서 흔한 실수는 무엇인가요?",
+        "items": [
+          "**모든 모델에 같은 샘플링 값 사용.** Ollama, llama.cpp, 각 모델 카드가 서로 다릅니다. 카드를 읽으세요.",
+          "**긴 프롬프트에서 컨텍스트를 기본값으로 두기.** Ollama 기본값은 VRAM에 따라 다릅니다. `ollama ps`로 확인하고 필요하면 `OLLAMA_CONTEXT_LENGTH`를 설정하세요.",
+          "**채팅 템플릿 토큰을 직접 쓰기.** 템플릿은 실행 환경이 적용하게 하고, 모델의 형식을 알 때만 `--chat-template`이나 Modelfile의 `TEMPLATE`로 덮어쓰세요.",
+          "**JSON을 문장으로만 요청하기.** `format` 스키마(Ollama)나 `--json-schema`(llama.cpp)를 쓰고 결과를 검증하세요.",
+          "**한 번에 여러 가지를 바꾸기.** 변수(문구, 예시, temperature, 사고) 하나만 바꾸고 같은 테스트 입력으로 다시 실행하세요."
+        ],
+        "callouts": [
+          {
+            "type": "📍",
+            "text": "테스트 구성: 자신의 실제 입력 5~10개를 준비하고, 프롬프트 버전마다 출력을 함께 저장해 그 입력으로 버전을 비교하세요. 이 페이지는 자체 벤치마크를 실행하지 않았으므로 정확도 향상을 주장하지 않습니다."
+          }
+        ]
+      },
+      "faqSection": {
+        "id": "faq",
+        "title": "로컬 LLM 프롬프트에 대한 자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "로컬 모델이 시스템 프롬프트를 무시하는 이유는 무엇인가요?",
+            "a": "시스템 메시지는 채팅 템플릿에 그 자리가 있을 때만 작동합니다. Ollama 문서에 따르면 `SYSTEM` 명령은 템플릿에서 “if applicable” 사용됩니다. 모델이 지시 튜닝된 채팅 모델인지, 실행 환경이 그 템플릿을 적용하는지, 프롬프트 전체가 컨텍스트에 들어가는지 확인하세요. 베이스 모델은 채팅식 지시를 따르지 않을 수 있습니다."
+          },
+          {
+            "q": "Ollama의 기본 컨텍스트 크기는 얼마인가요?",
+            "a": "VRAM에 따라 다릅니다. 24 GiB 미만은 4k 토큰, 24~48 GiB는 32k, 48 GiB 이상은 256k입니다(docs.ollama.com/context-length). Modelfile 레퍼런스는 num_ctx 2048을 적고 Aider 문서도 2k 기본값을 설명하므로 출처가 서로 충돌합니다. `ollama ps`로 할당된 컨텍스트를 확인하고 `OLLAMA_CONTEXT_LENGTH`로 변경하세요."
+          },
+          {
+            "q": "로컬 모델에 “단계별로 생각하세요”를 써야 하나요?",
+            "a": "모델에 자체 사고 모드가 없고, 자신의 입력으로 한 테스트에서 도움이 확인될 때만 쓰세요. Qwen3 같은 사고 모델은 답하기 전에 추론하며, Ollama는 `think` 옵션으로 이를 제공합니다. 원 논문은 핵심 결과를 5,400억 파라미터 모델에서 보고했으므로 작은 모델에서도 같은 효과가 있다고 가정하지 마세요."
+          },
+          {
+            "q": "Qwen3에는 어떤 샘플링 설정을 써야 하나요?",
+            "a": "Qwen3 모델 카드에 따르면 사고 모드는 temperature 0.6, top_p 0.95, top_k 20, min_p 0이고, 비사고 모드는 temperature 0.7, top_p 0.8, top_k 20, min_p 0입니다. 카드는 그리디 디코딩을 권장하지 않습니다. 다른 계열은 다른 값을 공개하므로 사용하는 정확한 모델의 카드를 확인하세요."
+          },
+          {
+            "q": "Ollama에서 유효한 JSON을 얻으려면?",
+            "a": "`/api/chat`의 `format` 필드에 JSON 스키마를 전달하고 프롬프트에서도 스키마를 설명하세요. Ollama 문서는 두 가지를 모두 권장하며, 결정적 출력을 위해 0 같은 낮은 temperature도 권합니다. 스키마는 형태만 고정하므로 값은 코드에서 검증하세요."
+          },
+          {
+            "q": "Few-Shot 예시는 몇 개를 써야 하나요?",
+            "a": "고정된 개수는 없습니다. 짧고 다양한 예시 2~3개로 시작해 자신의 입력 5~10개에서 제로샷과 비교하고, 결과가 좋아질 때만 늘리세요. 예시마다 컨텍스트를 쓰므로 프롬프트 전체가 들어가는지 확인하세요."
+          },
+          {
+            "q": "같은 프롬프트를 다른 로컬 모델에도 쓸 수 있나요?",
+            "a": "자주 가능하지만 항상은 아닙니다. 채팅 템플릿, 사고 동작, 권장 샘플링 값은 모델 계열마다 다릅니다. 실제로 실행하는 정확한 모델과 양자화로 다시 테스트하고, 모델이 업데이트된 뒤에도 다시 확인하세요."
+          },
+          {
+            "q": "로컬 모델 서버를 네트워크에 공개해도 안전한가요?",
+            "a": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+          }
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 글",
+        "items": [
+          "[Chain-of-Thought 프롬프팅 설명](/ko/prompt-engineering/chain-of-thought-prompting) -- 더 나은 출력을 위한 구조화된 추론.",
+          "[LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) -- 프롬프트 엔지니어링을 넘어 모델을 조정할 때.",
+          "[로컬 RAG 2026: 검색 증강 생성](/ko/local-llms/local-rag-2026) -- 프롬프트에 문서 검색을 더하기.",
+          "[LangGraph와 Ollama로 만드는 로컬 AI 에이전트](/ko/local-llms/local-ai-agents-langgraph-ollama) -- 에이전트는 내부적으로 프롬프트로 도구를 고릅니다.",
+          "[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 로컬 LLM 환경 준비하기.",
+          "[2026 로컬 오픈소스 LLM 추천](/ko/local-llms/top-open-source-models-ollama) -- 프롬프트 용도에 맞는 모델 고르기."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[Ollama: API 인증](https://docs.ollama.com/api/authentication) — API 인증 — 로컬 API는 인증을 요구하지 않습니다.",
+          "[Ollama Modelfile reference](https://docs.ollama.com/modelfile) — SYSTEM, TEMPLATE, 파라미터 기본값(2026-12-05 출시된 Ollama v0.40.22 기준으로 확인).",
+          "[Ollama context length](https://docs.ollama.com/context-length) — VRAM별 기본 컨텍스트와 변경 방법.",
+          "[Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — `format` 필드와 스키마 팁.",
+          "[Ollama thinking](https://docs.ollama.com/capabilities/thinking) — `think` 옵션과 `message.thinking`.",
+          "[Qwen3-8B model card](https://huggingface.co/Qwen/Qwen3-8B) — 사고/비사고 모드 샘플링 값과 그리디 디코딩 경고.",
+          "[Qwen3-Coder-30B-A3B-Instruct model card](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) — 권장 샘플링 값.",
+          "[llama.cpp llama-cli README](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md) — 플래그와 기본값(llama.cpp 빌드 b13171이 2026-12-11 기준 최신 릴리스).",
+          "[LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — 로컬 서버 엔드포인트.",
+          "[Aider: Ollama](https://aider.chat/docs/llms/ollama.html) — Ollama 컨텍스트 한도에 대한 경고.",
+          "[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (Wei et al., 2022)](https://arxiv.org/abs/2201.11903) — 원 Chain-of-Thought 논문."
+        ]
+      }
     },
-  };
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "로컬 LLM 프롬프트 엔지니어링 2026: 템플릿과 샘플링",
+      "description": "로컬 LLM 프롬프트 엔지니어링: 채팅 템플릿, 시스템 프롬프트, 사고 모드, JSON 출력, Ollama 문서와 모델 카드의 샘플링 값을 정리합니다.",
+      "url": "https://www.promptquorum.com/ko/local-llms/prompt-engineering-for-local-models",
+      "inLanguage": "ko",
+      "datePublished": "2026-04-04",
+      "dateModified": "2026-12-11",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PromptQuorum",
+        "url": "https://www.promptquorum.com"
+      },
+      "proficiencyLevel": "Intermediate",
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "로컬 LLM 프롬프트 엔지니어링"
+        },
+        {
+          "@type": "Thing",
+          "name": "채팅 템플릿"
+        },
+        {
+          "@type": "Thing",
+          "name": "Ollama 시스템 프롬프트"
+        },
+        {
+          "@type": "Thing",
+          "name": "JSON 스키마 구조화 출력"
+        },
+        {
+          "@type": "Thing",
+          "name": "LLM 샘플링 파라미터"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ollama"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "LM Studio"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "llama.cpp"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-intro",
+          ".key-takeaways"
+        ]
+      }
+    },
+    "howToSchema": {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Ollama에서 시스템 프롬프트를 설정하는 방법",
+      "inLanguage": "ko",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "SYSTEM 명령과 샘플링 값이 있는 Modelfile 작성",
+          "text": "FROM qwen3:8b\nSYSTEM \"\"\"You are a careful Python reviewer. Answer in English. Show corrected code in one block.\"\"\"\nPARAMETER temperature 0.7\nPARAMETER top_p 0.8\nPARAMETER top_k 20"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "사용자 지정 모델 생성",
+          "text": "ollama create py-helper -f Modelfile"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "사용자 지정 모델 실행",
+          "text": "ollama run py-helper"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "할당된 컨텍스트와 프로세서 확인",
+          "text": "ollama ps"
+        }
+      ]
+    },
+    "faqSchema": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "로컬 모델이 시스템 프롬프트를 무시하는 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "시스템 메시지는 채팅 템플릿에 그 자리가 있을 때만 작동합니다. Ollama 문서에 따르면 `SYSTEM` 명령은 템플릿에서 “if applicable” 사용됩니다. 모델이 지시 튜닝된 채팅 모델인지, 실행 환경이 그 템플릿을 적용하는지, 프롬프트 전체가 컨텍스트에 들어가는지 확인하세요. 베이스 모델은 채팅식 지시를 따르지 않을 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollama의 기본 컨텍스트 크기는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "VRAM에 따라 다릅니다. 24 GiB 미만은 4k 토큰, 24~48 GiB는 32k, 48 GiB 이상은 256k입니다(docs.ollama.com/context-length). Modelfile 레퍼런스는 num_ctx 2048을 적고 Aider 문서도 2k 기본값을 설명하므로 출처가 서로 충돌합니다. `ollama ps`로 할당된 컨텍스트를 확인하고 `OLLAMA_CONTEXT_LENGTH`로 변경하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로컬 모델에 “단계별로 생각하세요”를 써야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "모델에 자체 사고 모드가 없고, 자신의 입력으로 한 테스트에서 도움이 확인될 때만 쓰세요. Qwen3 같은 사고 모델은 답하기 전에 추론하며, Ollama는 `think` 옵션으로 이를 제공합니다. 원 논문은 핵심 결과를 5,400억 파라미터 모델에서 보고했으므로 작은 모델에서도 같은 효과가 있다고 가정하지 마세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qwen3에는 어떤 샘플링 설정을 써야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Qwen3 모델 카드에 따르면 사고 모드는 temperature 0.6, top_p 0.95, top_k 20, min_p 0이고, 비사고 모드는 temperature 0.7, top_p 0.8, top_k 20, min_p 0입니다. 카드는 그리디 디코딩을 권장하지 않습니다. 다른 계열은 다른 값을 공개하므로 사용하는 정확한 모델의 카드를 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ollama에서 유효한 JSON을 얻으려면?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "`/api/chat`의 `format` 필드에 JSON 스키마를 전달하고 프롬프트에서도 스키마를 설명하세요. Ollama 문서는 두 가지를 모두 권장하며, 결정적 출력을 위해 0 같은 낮은 temperature도 권합니다. 스키마는 형태만 고정하므로 값은 코드에서 검증하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Few-Shot 예시는 몇 개를 써야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "고정된 개수는 없습니다. 짧고 다양한 예시 2~3개로 시작해 자신의 입력 5~10개에서 제로샷과 비교하고, 결과가 좋아질 때만 늘리세요. 예시마다 컨텍스트를 쓰므로 프롬프트 전체가 들어가는지 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "같은 프롬프트를 다른 로컬 모델에도 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "자주 가능하지만 항상은 아닙니다. 채팅 템플릿, 사고 동작, 권장 샘플링 값은 모델 계열마다 다릅니다. 실제로 실행하는 정확한 모델과 양자화로 다시 테스트하고, 모델이 업데이트된 뒤에도 다시 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로컬 모델 서버를 네트워크에 공개해도 안전한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보호 없이는 안전하지 않습니다. Ollama의 로컬 API는 인증을 요구하지 않고([Ollama 문서](https://docs.ollama.com/api/authentication)), 0.0.0.0에 바인딩하면 포트에 접속할 수 있는 누구나 사용할 수 있습니다. localhost에 두거나 앞에 방화벽이나 인증이 있는 리버스 프록시를 두세요."
+          }
+        }
+      ]
+    },
+    "itemListSchema": {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "inLanguage": "ko",
+      "name": "로컬 LLM 프롬프트 엔지니어링 체크리스트",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "모델 카드 확인",
+          "description": "사용하는 정확한 모델의 채팅 템플릿, 사고 모드, 권장 샘플링 값을 읽습니다."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "컨텍스트 크기 설정",
+          "description": "`ollama ps`로 할당된 컨텍스트를 확인하고 긴 프롬프트에서는 늘립니다."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "출력 형식 제한",
+          "description": "JSON 스키마(Ollama `format`, llama.cpp `--json-schema`)를 전달하고 결과를 검증합니다."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "자신의 입력으로 테스트",
+          "description": "변수를 하나씩 바꾸고 실제 입력 5~10개에서 버전을 비교합니다."
+        }
+      ]
+    }
+  },
+}
