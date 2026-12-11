@@ -61251,5 +61251,23 @@
       "period": "28d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "dcd6b532-982f-4891-9278-7a8a0a75ed5a",
+    "slug": "/local-llms/local-llm-openai-compatible-api",
+    "date": "2026-12-11T18:16:58.218Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "call create() exactly as you would with the real OpenAI API -- no other changes needed",
+        "new": "call create() as with the OpenAI API; change base_url and api_key; check compatibility notes"
+      }
+    ],
+    "reason": "Node FAQ reworded: no overstated compatibility (change base_url/api_key, check compatibility notes)",
+    "queries": [
+      "how do i use openai-compatible api for open-source llms?"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

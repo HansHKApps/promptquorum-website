@@ -134,7 +134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**OpenAI-compatible means the API endpoint returns responses in the same format as OpenAI's API.** This allows any library or tool built for OpenAI to work with local models by pointing to a different URL. Learn how [Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) compare in their implementation of this standard.",
           "Example: The OpenAI Python library sends requests like this:",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "Ollama's API accepts the exact same request at `localhost:11434/v1/chat/completions` and returns the response in OpenAI's format:",
+          "Ollama's API accepts the same request shape at `localhost:11434/v1/chat/completions` for the supported endpoints (see the compatibility notes in Sources) and returns the response in OpenAI's format:",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Because the format is shared, you do not need to learn a new API or rewrite most of your code.",
           "---",
@@ -180,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Description"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-en.webp",
-        "imageCaption": "Ollama intercepts the OpenAI-formatted request and runs inference locally -- the response returns in the same OpenAI-compatible format, no internet required."
+        "imageCaption": "Ollama receives the OpenAI-formatted request on your own machine and runs inference there -- the response returns in the same OpenAI-compatible format. Requests go to the local server; downloading a model still needs internet."
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -268,7 +268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Can Your Local Model Call Functions?",
         "content": [
           "**Yes, function calling works with local models via the OpenAI API.** You define a function schema, and the model can respond with arguments to pass to your function. This enables [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) to integrate with your tool ecosystem.",
-          "Tool calling depends on the model and the server. The Ollama library marks models that support tools with a \"tools\" capability tag (for example `qwen3:8b` on [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); check the tag on the model you pull. Small models can return malformed arguments, so validate the JSON before running a function. vLLM needs extra start-up options for tool calling; see its documentation.",
+          "Tool calling depends on the model and the server. The Ollama library marks models that support tools with a \"tools\" capability tag (for example `qwen3:8b` on [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); check the tag on the model you pull. Small models can return malformed arguments, so validate the JSON before running a function. vLLM needs the start-up options `--enable-auto-tool-choice` and `--tool-call-parser` for tool calling; see its documentation.",
           "The Model Context Protocol (MCP) is a separate open protocol for connecting tools to AI applications. It does not change the endpoints on this page: an MCP-capable client can pass the tools it discovers to a model behind an OpenAI-compatible server as `tools` definitions, so the example below still applies.",
           "When using OpenAI-compatible APIs locally, structured output and JSON mode work the same way as with cloud APIs. For enforcing schema compliance and format control across local and cloud models, see [structured output and JSON mode](https://www.promptquorum.com/prompt-engineering/structured-output-and-json-mode).",
           "OpenAI-compatible APIs accept the same prompt formats as the cloud versions — system messages, user messages, and structured output. The full library of [prompt engineering techniques](https://www.promptquorum.com/prompt-engineering) applies directly to local API calls."
@@ -384,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "How do I use the Ollama API with the Node.js openai package?",
-            "a": "Import OpenAI from openai. Set baseURL: \"http://localhost:11434/v1\" and apiKey: \"ollama\" in the constructor. Then call client.chat.completions.create() exactly as you would with the real OpenAI API -- no other changes needed."
+            "a": "Import OpenAI from openai. Set baseURL: \"http://localhost:11434/v1\" and apiKey: \"ollama\" in the constructor, then call client.chat.completions.create() as with the OpenAI API. Change base_url and api_key, and check the compatibility notes in Sources for unsupported features."
           },
           {
             "q": "How do I switch between Ollama and OpenAI in the same codebase?",
@@ -598,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "How do I use the Ollama API with the Node.js openai package?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Import OpenAI from openai. Set baseURL: \"http://localhost:11434/v1\" and apiKey: \"ollama\" in the constructor. Then call client.chat.completions.create() exactly as you would with the real OpenAI API -- no other changes needed."
+            "text": "Import OpenAI from openai. Set baseURL: \"http://localhost:11434/v1\" and apiKey: \"ollama\" in the constructor, then call client.chat.completions.create() as with the OpenAI API. Change base_url and api_key, and check the compatibility notes in Sources for unsupported features."
           }
         },
         {
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**OpenAI-kompatibel bedeutet, dass der API-Endpoint Responses in gleichem Format wie OpenAI API zurückgibt.** Dies ermöglicht jeder Bibliothek oder jedem Tool, das für OpenAI gebaut wurde, mit lokalen Modellen zu arbeiten, indem nur auf andere URL gezeigt wird. Erfahren Sie, wie [Ollama vs LM Studio](/de/local-llms/ollama-vs-lm-studio) diese Standard-Implementierung vergleichen.",
           "Beispiel: OpenAI Python Bibliothek sendet Requests so:",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "Ollama API akzeptiert exakt denselben Request auf `localhost:11434/v1/chat/completions` und gibt Response in OpenAI Format zurück:",
+          "Ollamas API akzeptiert für die unterstützten Endpoints dieselbe Anfrageform unter `localhost:11434/v1/chat/completions` (siehe die Kompatibilitätshinweise in den Quellen) und liefert die Antwort im OpenAI-Format:",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Da das Format gemeinsam genutzt wird, müssen Sie keine neue API lernen oder den Großteil Ihres Codes umschreiben.",
           "---",
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Beschreibung"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-de.webp",
-        "imageCaption": "Ollama fängt OpenAI-formatierten Request ab und führt Inferenz lokal aus -- Response wird im selben OpenAI-kompatiblen Format zurückgegeben, kein Internet erforderlich."
+        "imageCaption": "Ollama nimmt die Anfrage im OpenAI-Format auf Ihrem eigenen Rechner entgegen und führt die Inferenz dort aus -- die Antwort kommt im selben OpenAI-kompatiblen Format zurück. Anfragen gehen an den lokalen Server; das Herunterladen eines Modells braucht weiterhin Internet."
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -980,7 +980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Kann mein lokales Modell Funktionen aufrufen?",
         "content": [
           "**Ja, Function Calling funktioniert mit lokalen Modellen via OpenAI API.** Sie definieren Funktions-Schema und Modell kann mit Argumenten zum Aufrufen antworten. Dies ermöglicht [beste lokale LLMs zum Codieren](/local-llms/best-local-llms-for-coding) sich in Ihr Tool-Ökosystem zu integrieren.",
-          "Tool Calling hängt vom Modell und vom Server ab. Die Ollama-Bibliothek kennzeichnet Modelle mit Tool-Unterstützung mit dem Capability-Tag „tools“ (zum Beispiel `qwen3:8b` auf [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); prüfen Sie den Tag beim Modell, das Sie laden. Kleine Modelle können fehlerhafte Argumente liefern, validieren Sie das JSON also, bevor Sie eine Funktion ausführen. vLLM braucht für Tool Calling zusätzliche Startoptionen; siehe dessen Dokumentation.",
+          "Tool Calling hängt vom Modell und vom Server ab. Die Ollama-Bibliothek kennzeichnet Modelle mit Tool-Unterstützung mit dem Capability-Tag „tools“ (zum Beispiel `qwen3:8b` auf [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); prüfen Sie den Tag beim Modell, das Sie laden. Kleine Modelle können fehlerhafte Argumente liefern, validieren Sie das JSON also, bevor Sie eine Funktion ausführen. vLLM braucht für Tool Calling die Startoptionen `--enable-auto-tool-choice` und `--tool-call-parser`; siehe dessen Dokumentation.",
           "Das Model Context Protocol (MCP) ist ein eigenes offenes Protokoll, um Tools mit KI-Anwendungen zu verbinden. Es ändert die Endpoints dieser Seite nicht: Ein MCP-fähiger Client kann die gefundenen Tools als `tools`-Definitionen an ein Modell hinter einem OpenAI-kompatiblen Server übergeben, das Beispiel unten gilt also weiterhin.",
           "Wenn Sie OpenAI-kompatible APIs lokal nutzen, funktionieren structured Output und JSON Mode gleich wie bei Cloud APIs. Für Schema Compliance und Format Kontrolle über lokale und Cloud Modelle, siehe [strukturierte Output und JSON Mode](https://www.promptquorum.com/prompt-engineering/structured-output-and-json-mode).",
           "OpenAI-kompatible APIs akzeptieren gleiche Prompt Formate wie Cloud Versionen — System Messages, User Messages, und Structured Output. Ganze Bibliothek von [Prompt Engineering Techniken](https://www.promptquorum.com/prompt-engineering) wendet sich direkt auf lokale API Aufrufe an."
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wie nutze ich Ollama API mit Node.js openai Package?",
-            "a": "Importieren Sie OpenAI aus openai. Setzen Sie baseURL: \"http://localhost:11434/v1\" und apiKey: \"ollama\" im Constructor. Rufen Sie dann client.chat.completions.create() exakt wie mit echter OpenAI API auf -- keine anderen Änderungen nötig."
+            "a": "Importieren Sie OpenAI aus openai. Setzen Sie im Konstruktor baseURL: \"http://localhost:11434/v1\" und apiKey: \"ollama\" und rufen Sie dann client.chat.completions.create() wie bei der OpenAI-API auf. Ändern Sie base_url und api_key und prüfen Sie die Kompatibilitätshinweise in den Quellen auf nicht unterstützte Funktionen."
           },
           {
             "q": "Wie wechsle ich zwischen Ollama und OpenAI in gleicher Codebase?",
@@ -1377,7 +1377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Wie nutze ich Ollama API mit Node.js openai Package?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Importieren Sie OpenAI aus openai. Setzen Sie baseURL: \"http://localhost:11434/v1\" und apiKey: \"ollama\" im Constructor. Rufen Sie dann client.chat.completions.create() exakt wie mit echter OpenAI API auf -- keine anderen Änderungen nötig."
+            "text": "Importieren Sie OpenAI aus openai. Setzen Sie im Konstruktor baseURL: \"http://localhost:11434/v1\" und apiKey: \"ollama\" und rufen Sie dann client.chat.completions.create() wie bei der OpenAI-API auf. Ändern Sie base_url und api_key und prüfen Sie die Kompatibilitätshinweise in den Quellen auf nicht unterstützte Funktionen."
           }
         },
         {
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Compatible OpenAI signifie que l'endpoint API retourne des réponses dans le même format que l'API OpenAI.** Tout outil ou bibliothèque conçu pour OpenAI fonctionne avec des modèles locaux en changeant simplement l'URL. Découvrez comment [Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio) implémentent ce standard.",
           "Exemple : la bibliothèque Python OpenAI envoie des requêtes ainsi :",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "L'API Ollama accepte exactement la même requête sur `localhost:11434/v1/chat/completions` et retourne la réponse au format OpenAI :",
+          "L'API d'Ollama accepte la même forme de requête sur `localhost:11434/v1/chat/completions` pour les endpoints pris en charge (voir les notes de compatibilité dans les sources) et renvoie la réponse au format OpenAI :",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Le format étant partagé, vous n'avez pas besoin d'apprendre une nouvelle API ni de réécrire l'essentiel de votre code.",
           "---",
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Description"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-fr.webp",
-        "imageCaption": "Ollama intercepte la requête au format OpenAI et exécute l'inférence en local -- la réponse revient au même format compatible OpenAI, sans connexion internet."
+        "imageCaption": "Ollama reçoit la requête au format OpenAI sur votre propre machine et y exécute l'inférence -- la réponse revient dans le même format compatible OpenAI. Les requêtes vont au serveur local ; le téléchargement d'un modèle nécessite toujours internet."
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Votre modèle local peut-il appeler des fonctions ?",
         "content": [
           "**Oui, les appels de fonctions fonctionnent avec les modèles locaux via l'API OpenAI.** Vous définissez un schéma de fonction et le modèle peut répondre avec des arguments. Cela permet aux [Meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding) de s'intégrer à votre écosystème d'outils.",
-          "L'appel d'outils dépend du modèle et du serveur. La bibliothèque Ollama marque les modèles compatibles outils avec l'étiquette de capacité « tools » (par exemple `qwen3:8b` sur [ollama.com/library/qwen3](https://ollama.com/library/qwen3)) ; vérifiez l'étiquette du modèle que vous téléchargez. Les petits modèles peuvent renvoyer des arguments mal formés : validez le JSON avant d'exécuter une fonction. vLLM exige des options de démarrage supplémentaires pour l'appel d'outils ; consultez sa documentation.",
+          "L'appel d'outils dépend du modèle et du serveur. La bibliothèque Ollama marque les modèles compatibles outils avec l'étiquette de capacité « tools » (par exemple `qwen3:8b` sur [ollama.com/library/qwen3](https://ollama.com/library/qwen3)) ; vérifiez l'étiquette du modèle que vous téléchargez. Les petits modèles peuvent renvoyer des arguments mal formés : validez le JSON avant d'exécuter une fonction. vLLM exige les options de démarrage `--enable-auto-tool-choice` et `--tool-call-parser` pour l'appel d'outils ; consultez sa documentation.",
           "Le Model Context Protocol (MCP) est un protocole ouvert distinct pour relier des outils à des applications d'IA. Il ne change pas les endpoints de cette page : un client compatible MCP peut transmettre les outils découverts à un modèle derrière un serveur compatible OpenAI sous forme de définitions `tools`, de sorte que l'exemple ci-dessous reste valable.",
           "Les APIs compatibles avec OpenAI acceptent les mêmes formats de prompt que les versions cloud — messages système, messages utilisateur et sortie structurée. La bibliothèque complète des [techniques de prompt engineering](https://www.promptquorum.com/prompt-engineering) s'applique directement aux appels d'API locaux."
         ],
@@ -1802,7 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Comment utiliser l'API Ollama avec le package Node.js openai ?",
-            "a": "Importez OpenAI depuis openai. Définissez baseURL: \"http://localhost:11434/v1\" et apiKey: \"ollama\" dans le constructeur. Appelez ensuite client.chat.completions.create() exactement comme avec la vraie API OpenAI."
+            "a": "Importez OpenAI depuis openai. Définissez baseURL: \"http://localhost:11434/v1\" et apiKey: \"ollama\" dans le constructeur, puis appelez client.chat.completions.create() comme avec l'API OpenAI. Changez base_url et api_key, et consultez les notes de compatibilité dans les sources pour les fonctions non prises en charge."
           },
           {
             "q": "Comment basculer entre Ollama et OpenAI dans le même code ?",
@@ -2010,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Comment utiliser l'API Ollama avec le package Node.js openai ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Importez OpenAI depuis openai. Définissez baseURL: \"http://localhost:11434/v1\" et apiKey: \"ollama\" dans le constructeur. Appelez ensuite client.chat.completions.create() exactement comme avec la vraie API OpenAI."
+            "text": "Importez OpenAI depuis openai. Définissez baseURL: \"http://localhost:11434/v1\" et apiKey: \"ollama\" dans le constructeur, puis appelez client.chat.completions.create() comme avec l'API OpenAI. Changez base_url et api_key, et consultez les notes de compatibilité dans les sources pour les fonctions non prises en charge."
           }
         },
         {
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**OpenAI互換とは、APIエンドポイントがOpenAI APIと同じ形式でレスポンスを返すことを意味します。** URLを変更するだけで、OpenAI向けに作られたライブラリやツールがローカルモデルでも動作します。このAPI標準の実装における[Ollama vs LM Studio](/ja/local-llms/ollama-vs-lm-studio)の違いも参照ください。",
           "OpenAI Pythonライブラリはこのような形式でリクエストを送信します：",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "OllamaのAPIは`localhost:11434/v1/chat/completions`で全く同じリクエストを受け付け、OpenAI形式でレスポンスを返します：",
+          "OllamaのAPIは、対応エンドポイントについて`localhost:11434/v1/chat/completions`で同じ形のリクエストを受け付け（出典内の互換性に関する記載を参照）、OpenAI形式でレスポンスを返します。",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "形式が共有されているため、新しいAPIを学んだりコードの大部分を書き直したりする必要はありません。",
           "---",
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "説明"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-ja.webp",
-        "imageCaption": "OllamaはOpenAI形式のリクエストを受け取りローカルで推論を実行 -- レスポンスはOpenAI形式のまま返される。インターネット不要。"
+        "imageCaption": "Ollamaは自分のマシン上でOpenAI形式のリクエストを受け取り、そこで推論を実行します。レスポンスは同じOpenAI互換形式で返ります。リクエストはローカルサーバーに送られますが、モデルのダウンロードにはインターネットが必要です。"
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -2389,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ローカルモデルはFunction Callingに対応していますか？",
         "content": [
           "**はい、Function CallingはOpenAI APIを通じてローカルモデルで動作します。** 関数スキーマを定義すると、モデルはその関数に渡す引数でレスポンスを返せます。これにより[コーディング向けベストローカルLLM](/ja/local-llms/best-local-llms-for-coding)をツールエコシステムと統合できます。",
-          "ツール呼び出しはモデルとサーバーに依存します。Ollamaライブラリでは、ツールに対応するモデルに「tools」という機能タグが付きます（例：[ollama.com/library/qwen3](https://ollama.com/library/qwen3)の`qwen3:8b`）。取得するモデルのタグを確認してください。小さいモデルは不正な引数を返すことがあるため、関数を実行する前にJSONを検証してください。vLLMでツール呼び出しを使うには追加の起動オプションが必要です。ドキュメントを参照してください。",
+          "ツール呼び出しはモデルとサーバーに依存します。Ollamaライブラリでは、ツールに対応するモデルに「tools」という機能タグが付きます（例：[ollama.com/library/qwen3](https://ollama.com/library/qwen3)の`qwen3:8b`）。取得するモデルのタグを確認してください。小さいモデルは不正な引数を返すことがあるため、関数を実行する前にJSONを検証してください。vLLMでツール呼び出しを使うには、起動オプション`--enable-auto-tool-choice`と`--tool-call-parser`が必要です。ドキュメントを参照してください。",
           "Model Context Protocol（MCP）は、ツールをAIアプリケーションにつなぐ別個のオープンなプロトコルです。このページのエンドポイントは変わりません。MCP対応クライアントは、見つけたツールを`tools`定義としてOpenAI互換サーバー上のモデルに渡せるため、下の例はそのまま使えます。",
           "OpenAI互換APIはクラウド版と同じプロンプト形式を受け入れます — システムメッセージ、ユーザーメッセージ、構造化出力。[プロンプトエンジニアリング技法](https://www.promptquorum.com/prompt-engineering)の完全なライブラリがローカルAPI呼び出しに直接適用されます。"
         ],
@@ -2504,7 +2504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Node.jsのopenaiパッケージでOllama APIを使う方法は？",
-            "a": "コンストラクタでbaseURL: \"http://localhost:11434/v1\"とapiKey: \"ollama\"を設定します。あとはreal OpenAI APIと同様にclient.chat.completions.create()を呼ぶだけです。"
+            "a": "openaiからOpenAIをインポートし、コンストラクターでbaseURL: \"http://localhost:11434/v1\"とapiKey: \"ollama\"を設定して、OpenAI APIと同様にclient.chat.completions.create()を呼び出します。変えるのはbase_urlとapi_keyで、非対応の機能は出典内の互換性に関する記載で確認してください。"
           },
           {
             "q": "同じコードベースでOllamaとOpenAIを切り替えるには？",
@@ -2711,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Node.jsのopenaiパッケージでOllama APIを使う方法は？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "コンストラクタでbaseURL: \"http://localhost:11434/v1\"とapiKey: \"ollama\"を設定します。あとはreal OpenAI APIと同様にclient.chat.completions.create()を呼ぶだけです。"
+            "text": "openaiからOpenAIをインポートし、コンストラクターでbaseURL: \"http://localhost:11434/v1\"とapiKey: \"ollama\"を設定して、OpenAI APIと同様にclient.chat.completions.create()を呼び出します。変えるのはbase_urlとapi_keyで、非対応の機能は出典内の互換性に関する記載で確認してください。"
           }
         },
         {
@@ -2959,7 +2959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**OpenAI兼容意味着API端点以与OpenAI API相同的格式返回响应。** 只需将URL指向本地，任何为OpenAI构建的库或工具都能与本地模型配合使用。了解[Ollama vs LM Studio](/zh/local-llms/ollama-vs-lm-studio)如何实现此标准。",
           "OpenAI Python库发送如下请求：",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "Ollama的API在`localhost:11434/v1/chat/completions`接受相同格式的请求，并以OpenAI格式返回响应：",
+          "对于受支持的端点，Ollama 的 API 在 `localhost:11434/v1/chat/completions` 接受相同形式的请求（请参阅来源中的兼容性说明），并以 OpenAI 格式返回响应：",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "由于格式共享，您无需学习新API或重写大部分代码。",
           "---",
@@ -3005,7 +3005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "说明"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-zh.webp",
-        "imageCaption": "Ollama拦截OpenAI格式的请求并在本地执行推理——响应以相同的OpenAI格式返回，无需联网。"
+        "imageCaption": "Ollama 在你自己的机器上接收 OpenAI 格式的请求并在本地执行推理，响应以相同的 OpenAI 兼容格式返回。请求发送到本地服务器；下载模型仍然需要联网。"
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -3090,7 +3090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "本地模型可以调用函数吗？",
         "content": [
           "**是的，函数调用通过OpenAI API在本地模型上可用。** 您定义函数schema，模型可以返回传递给函数的参数。这使[最佳本地LLM编程助手](/zh/local-llms/best-local-llms-for-coding)能够集成到您的工具生态系统中。",
-          "工具调用取决于模型和服务器。Ollama 库用“tools”能力标签标出支持工具的模型（例如 [ollama.com/library/qwen3](https://ollama.com/library/qwen3) 上的 `qwen3:8b`）；请检查你所拉取模型的标签。小模型可能返回格式错误的参数，因此在执行函数之前请先验证 JSON。vLLM 的工具调用需要额外的启动选项，请参阅其文档。",
+          "工具调用取决于模型和服务器。Ollama 库用“tools”能力标签标出支持工具的模型（例如 [ollama.com/library/qwen3](https://ollama.com/library/qwen3) 上的 `qwen3:8b`）；请检查你所拉取模型的标签。小模型可能返回格式错误的参数，因此在执行函数之前请先验证 JSON。vLLM 的工具调用需要启动选项 `--enable-auto-tool-choice` 和 `--tool-call-parser`，请参阅其文档。",
           "Model Context Protocol（MCP）是另一个用于把工具接入 AI 应用的开放协议。它不会改变本页的端点：支持 MCP 的客户端可以把发现的工具作为 `tools` 定义传给 OpenAI 兼容服务器背后的模型，因此下面的示例依然适用。",
           "与OpenAI兼容的API接受与云版本相同的提示词格式——系统消息、用户消息和结构化输出。完整的[提示词工程技术](https://www.promptquorum.com/prompt-engineering)库直接适用于本地API调用。"
         ],
@@ -3205,7 +3205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "如何使用Node.js openai包调用Ollama API？",
-            "a": "在构造函数中设置baseURL: \"http://localhost:11434/v1\"和apiKey: \"ollama\"，然后正常调用client.chat.completions.create()。"
+            "a": "从 openai 导入 OpenAI。在构造函数中设置 baseURL: \"http://localhost:11434/v1\" 和 apiKey: \"ollama\"，然后像使用 OpenAI API 一样调用 client.chat.completions.create()。更改 base_url 和 api_key，并在来源中的兼容性说明里查看不支持的功能。"
           },
           {
             "q": "如何在同一代码库中切换Ollama和OpenAI？",
@@ -3412,7 +3412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "如何使用Node.js openai包调用Ollama API？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "在构造函数中设置baseURL: \"http://localhost:11434/v1\"和apiKey: \"ollama\"，然后正常调用client.chat.completions.create()。"
+            "text": "从 openai 导入 OpenAI。在构造函数中设置 baseURL: \"http://localhost:11434/v1\" 和 apiKey: \"ollama\"，然后像使用 OpenAI API 一样调用 client.chat.completions.create()。更改 base_url 和 api_key，并在来源中的兼容性说明里查看不支持的功能。"
           }
         },
         {
@@ -3662,7 +3662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Compatible con OpenAI significa que el endpoint de la API devuelve respuestas en el mismo formato que la API de OpenAI.** Esto permite que cualquier biblioteca o herramienta construida para OpenAI funcione con modelos locales simplemente apuntando a una URL diferente. Consulta cómo [Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio) comparan su implementación de este estándar.",
           "Ejemplo: la biblioteca Python de OpenAI envía peticiones así:",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "La API de Ollama acepta exactamente la misma petición en `localhost:11434/v1/chat/completions` y devuelve la respuesta en formato OpenAI:",
+          "La API de Ollama acepta la misma forma de petición en `localhost:11434/v1/chat/completions` para los endpoints admitidos (consulta las notas de compatibilidad en las fuentes) y devuelve la respuesta en formato OpenAI:",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Como el formato es compartido, no necesitas aprender una nueva API ni reescribir la mayor parte de tu código.",
           "---",
@@ -3708,7 +3708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Descripción"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-es.webp",
-        "imageCaption": "Ollama intercepta la petición en formato OpenAI y ejecuta la inferencia localmente -- la respuesta se devuelve en el mismo formato OpenAI, sin necesidad de internet."
+        "imageCaption": "Ollama recibe la petición en formato OpenAI en tu propio equipo y ejecuta allí la inferencia -- la respuesta vuelve en el mismo formato compatible con OpenAI. Las peticiones van al servidor local; descargar un modelo sigue necesitando internet."
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -3796,7 +3796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Tu modelo local puede llamar funciones?",
         "content": [
           "**Sí, el function calling funciona con modelos locales a través de la API de OpenAI.** Defines un esquema de función y el modelo puede responder con argumentos para pasarle a tu función. Esto permite que los [mejores LLMs locales para programación](/es/local-llms/best-local-llms-for-coding) se integren con tu ecosistema de herramientas.",
-          "Las llamadas a herramientas dependen del modelo y del servidor. La biblioteca de Ollama marca los modelos con soporte de herramientas con la etiqueta de capacidad «tools» (por ejemplo `qwen3:8b` en [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); comprueba la etiqueta del modelo que descargues. Los modelos pequeños pueden devolver argumentos mal formados: valida el JSON antes de ejecutar una función. vLLM necesita opciones de arranque adicionales para las llamadas a herramientas; consulta su documentación.",
+          "Las llamadas a herramientas dependen del modelo y del servidor. La biblioteca de Ollama marca los modelos con soporte de herramientas con la etiqueta de capacidad «tools» (por ejemplo `qwen3:8b` en [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); comprueba la etiqueta del modelo que descargues. Los modelos pequeños pueden devolver argumentos mal formados: valida el JSON antes de ejecutar una función. vLLM necesita las opciones de arranque `--enable-auto-tool-choice` y `--tool-call-parser` para las llamadas a herramientas; consulta su documentación.",
           "El Model Context Protocol (MCP) es un protocolo abierto aparte para conectar herramientas con aplicaciones de IA. No cambia los endpoints de esta página: un cliente compatible con MCP puede pasar las herramientas que descubre a un modelo tras un servidor compatible con OpenAI como definiciones `tools`, así que el ejemplo de abajo sigue siendo válido.",
           "Al usar APIs compatibles con OpenAI localmente, la salida estructurada y el modo JSON funcionan igual que con las APIs en la nube. Para aplicar conformidad de esquemas y control de formato en modelos locales y en la nube, consulta [salida estructurada y modo JSON](https://www.promptquorum.com/prompt-engineering/structured-output-and-json-mode).",
           "Las APIs compatibles con OpenAI aceptan los mismos formatos de prompt que las versiones en la nube — mensajes de sistema, mensajes de usuario y salida estructurada. La biblioteca completa de [técnicas de prompt engineering](https://www.promptquorum.com/prompt-engineering) se aplica directamente a las llamadas de API locales."
@@ -3912,7 +3912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cómo uso la API de Ollama con el paquete Node.js openai?",
-            "a": "Importa OpenAI desde openai. Establece baseURL: \"http://localhost:11434/v1\" y apiKey: \"ollama\" en el constructor. Luego llama a client.chat.completions.create() exactamente como lo harías con la API real de OpenAI -- sin más cambios."
+            "a": "Importa OpenAI desde openai. Define baseURL: \"http://localhost:11434/v1\" y apiKey: \"ollama\" en el constructor y luego llama a client.chat.completions.create() como con la API de OpenAI. Cambia base_url y api_key, y revisa las notas de compatibilidad en las fuentes para las funciones no admitidas."
           },
           {
             "q": "¿Cómo cambio entre Ollama y OpenAI en el mismo código?",
@@ -4125,7 +4125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Cómo uso la API de Ollama con el paquete Node.js openai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Importa OpenAI desde openai. Establece baseURL: \"http://localhost:11434/v1\" y apiKey: \"ollama\" en el constructor. Luego llama a client.chat.completions.create() exactamente como lo harías con la API real de OpenAI -- sin más cambios."
+            "text": "Importa OpenAI desde openai. Define baseURL: \"http://localhost:11434/v1\" y apiKey: \"ollama\" en el constructor y luego llama a client.chat.completions.create() como con la API de OpenAI. Cambia base_url y api_key, y revisa las notas de compatibilidad en las fuentes para las funciones no admitidas."
           }
         },
         {
@@ -4373,7 +4373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**متوافق مع OpenAI يعني أن endpoint الواجهة يعيد الاستجابات بالتنسيق نفسه الذي تستخدمه واجهة OpenAI.** يتيح ذلك لأي مكتبة أو أداة مبنية لـ OpenAI أن تعمل مع النماذج المحلية بمجرد توجيهها إلى عنوان URL مختلف. اطّلع على كيفية مقارنة [Ollama مقابل LM Studio](/ar/local-llms/ollama-vs-lm-studio) في تطبيقهما لهذا المعيار.",
           "مثال: ترسل مكتبة Python الخاصة بـ OpenAI الطلبات هكذا:",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "تقبل واجهة Ollama الطلب نفسه تماماً على `localhost:11434/v1/chat/completions` وتعيد الاستجابة بتنسيق OpenAI:",
+          "تقبل واجهة Ollama شكل الطلب نفسه على `localhost:11434/v1/chat/completions` لنقاط النهاية المدعومة (راجع ملاحظات التوافق في المصادر) وتعيد الاستجابة بصيغة OpenAI:",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "بما أن التنسيق مشترك، فلا حاجة لتعلّم واجهة جديدة أو إعادة كتابة معظم شيفرتك.",
           "---",
@@ -4419,7 +4419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الوصف"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-ar.webp",
-        "imageCaption": "يعترض Ollama الطلب بتنسيق OpenAI ويشغّل الاستدلال محلياً -- وتُعاد الاستجابة بتنسيق OpenAI نفسه، دون الحاجة إلى الإنترنت."
+        "imageCaption": "يستقبل Ollama الطلب بصيغة OpenAI على جهازك ويشغّل الاستدلال هناك، وتعود الاستجابة بالصيغة المتوافقة مع OpenAI نفسها. تذهب الطلبات إلى الخادم المحلي، أما تنزيل النموذج فما زال يحتاج إلى الإنترنت."
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -4507,7 +4507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "هل يستطيع نموذجك المحلي استدعاء الدوال؟",
         "content": [
           "**نعم، يعمل استدعاء الدوال مع النماذج المحلية عبر واجهة OpenAI.** تُعرّف مخطط دالة، ويستطيع النموذج الرد بوسائط لتمريرها إلى دالتك. يتيح ذلك لـ [أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) أن تتكامل مع منظومة أدواتك.",
-          "يعتمد استدعاء الأدوات على النموذج والخادم. تضع مكتبة Ollama وسم القدرة \"tools\" على النماذج التي تدعم الأدوات (مثل `qwen3:8b` على [ollama.com/library/qwen3](https://ollama.com/library/qwen3))؛ تحقّق من الوسم على النموذج الذي تسحبه. قد تعيد النماذج الصغيرة وسائط بصيغة خاطئة، فتحقّق من JSON قبل تنفيذ أي دالة. ويحتاج vLLM إلى خيارات تشغيل إضافية لاستدعاء الأدوات؛ راجع وثائقه.",
+          "يعتمد استدعاء الأدوات على النموذج والخادم. تضع مكتبة Ollama وسم القدرة \"tools\" على النماذج التي تدعم الأدوات (مثل `qwen3:8b` على [ollama.com/library/qwen3](https://ollama.com/library/qwen3))؛ تحقّق من الوسم على النموذج الذي تسحبه. قد تعيد النماذج الصغيرة وسائط بصيغة خاطئة، فتحقّق من JSON قبل تنفيذ أي دالة. ويحتاج vLLM إلى خياري التشغيل `--enable-auto-tool-choice` و`--tool-call-parser` لاستدعاء الأدوات؛ راجع وثائقه.",
           "بروتوكول Model Context Protocol (MCP) بروتوكول مفتوح مستقل لربط الأدوات بتطبيقات الذكاء الاصطناعي. وهو لا يغيّر نقاط النهاية في هذه الصفحة: يمكن لعميل يدعم MCP تمرير الأدوات التي يكتشفها إلى نموذج خلف خادم متوافق مع OpenAI بوصفها تعريفات `tools`، ولذلك يبقى المثال أدناه صالحًا.",
           "عند استخدام الواجهات المتوافقة مع OpenAI محلياً، يعمل الإخراج المنظَّم ووضع JSON تماماً كما هو الحال مع الواجهات السحابية. لفرض مطابقة المخطط والتحكم في التنسيق على النماذج المحلية والسحابية، اطّلع على [الإخراج المنظَّم ووضع JSON](https://www.promptquorum.com/prompt-engineering/structured-output-and-json-mode).",
           "تقبل الواجهات المتوافقة مع OpenAI تنسيقات الـ prompt نفسها التي تقبلها الإصدارات السحابية — رسائل النظام ورسائل المستخدم والإخراج المنظَّم. تنطبق المكتبة الكاملة لـ [تقنيات هندسة الـ prompt](https://www.promptquorum.com/prompt-engineering) مباشرة على استدعاءات الواجهة المحلية."
@@ -4623,7 +4623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "كيف أستخدم واجهة Ollama مع حزمة Node.js openai؟",
-            "a": "استورد OpenAI من openai. عيّن baseURL: \"http://localhost:11434/v1\" و apiKey: \"ollama\" في المُنشئ. ثم استدعِ client.chat.completions.create() تماماً كما تفعل مع واجهة OpenAI الحقيقية -- دون أي تغييرات أخرى."
+            "a": "استورد OpenAI من openai. اضبط baseURL: \"http://localhost:11434/v1\" وapiKey: \"ollama\" في المُنشئ، ثم استدعِ client.chat.completions.create() كما مع واجهة OpenAI. غيّر base_url وapi_key، وراجع ملاحظات التوافق في المصادر لمعرفة الميزات غير المدعومة."
           },
           {
             "q": "كيف أبدّل بين Ollama و OpenAI في الشيفرة نفسها؟",
@@ -4837,7 +4837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "كيف أستخدم واجهة Ollama مع حزمة Node.js openai؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "استورد OpenAI من openai. عيّن baseURL: \"http://localhost:11434/v1\" و apiKey: \"ollama\" في المُنشئ. ثم استدعِ client.chat.completions.create() تماماً كما تفعل مع واجهة OpenAI الحقيقية -- دون أي تغييرات أخرى."
+            "text": "استورد OpenAI من openai. اضبط baseURL: \"http://localhost:11434/v1\" وapiKey: \"ollama\" في المُنشئ، ثم استدعِ client.chat.completions.create() كما مع واجهة OpenAI. غيّر base_url وapi_key، وراجع ملاحظات التوافق في المصادر لمعرفة الميزات غير المدعومة."
           }
         },
         {
@@ -5164,7 +5164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Como uso a API do Ollama com o pacote openai do Node.js?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Importe OpenAI de openai. Defina baseURL: \"http://localhost:11434/v1\" e apiKey: \"ollama\" no construtor. Depois chame client.chat.completions.create() exatamente como faria com a API real da OpenAI -- nenhuma outra alteração é necessária."
+            "text": "Importe OpenAI de openai. Defina baseURL: \"http://localhost:11434/v1\" e apiKey: \"ollama\" no construtor e depois chame client.chat.completions.create() como na API da OpenAI. Mude base_url e api_key e confira as notas de compatibilidade nas fontes para recursos não suportados."
           }
         },
         {
@@ -5328,7 +5328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Compatível com OpenAI significa que o endpoint da API devolve respostas no mesmo formato da API da OpenAI.** Isso permite que qualquer biblioteca ou ferramenta criada para a OpenAI funcione com modelos locais apenas apontando para outra URL. Veja como [Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) se comparam na implementação desse padrão.",
           "Exemplo: a biblioteca Python da OpenAI envia requisições assim:",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "A API do Ollama aceita uma requisição no mesmo estilo em `localhost:11434/v1/chat/completions` e devolve a resposta no formato da OpenAI:",
+          "A API do Ollama aceita o mesmo formato de requisição em `localhost:11434/v1/chat/completions` para os endpoints suportados (veja as notas de compatibilidade nas fontes) e devolve a resposta no formato da OpenAI:",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Como o formato é compartilhado, você não precisa aprender uma API nova nem reescrever a maior parte do código.",
           "---",
@@ -5374,7 +5374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Descrição"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-pt.webp",
-        "imageCaption": "O Ollama intercepta a requisição no formato OpenAI e executa a inferência localmente -- a resposta volta no mesmo formato compatível com OpenAI, sem necessidade de internet."
+        "imageCaption": "O Ollama recebe a requisição no formato OpenAI na sua própria máquina e executa a inferência lá -- a resposta volta no mesmo formato compatível com OpenAI. As requisições vão para o servidor local; baixar um modelo ainda exige internet."
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -5465,7 +5465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Seu modelo local consegue chamar funções?",
         "content": [
           "**Sim, o function calling funciona com modelos locais pela API da OpenAI.** Você define um esquema de função e o modelo pode responder com argumentos para repassar à sua função. Isso permite que os [melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding) se integrem ao seu ecossistema de ferramentas.",
-          "A chamada de ferramentas depende do modelo e do servidor. A biblioteca do Ollama marca os modelos com suporte a ferramentas com a tag de capacidade \"tools\" (por exemplo `qwen3:8b` em [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); confira a tag do modelo que você baixar. Modelos pequenos podem devolver argumentos malformados, então valide o JSON antes de executar uma função. O vLLM exige opções extras de inicialização para chamada de ferramentas; consulte a documentação dele.",
+          "A chamada de ferramentas depende do modelo e do servidor. A biblioteca do Ollama marca os modelos com suporte a ferramentas com a tag de capacidade \"tools\" (por exemplo `qwen3:8b` em [ollama.com/library/qwen3](https://ollama.com/library/qwen3)); confira a tag do modelo que você baixar. Modelos pequenos podem devolver argumentos malformados, então valide o JSON antes de executar uma função. O vLLM exige as opções de inicialização `--enable-auto-tool-choice` e `--tool-call-parser` para chamada de ferramentas; consulte a documentação dele.",
           "O Model Context Protocol (MCP) é um protocolo aberto separado para conectar ferramentas a aplicativos de IA. Ele não muda os endpoints desta página: um cliente com suporte a MCP pode passar as ferramentas que descobre a um modelo atrás de um servidor compatível com OpenAI como definições `tools`, então o exemplo abaixo continua valendo.",
           "Ao usar APIs compatíveis com OpenAI localmente, saída estruturada e modo JSON funcionam como nas APIs de nuvem. Para impor conformidade de esquema e controle de formato em modelos locais e na nuvem, veja [saída estruturada e modo JSON](https://www.promptquorum.com/prompt-engineering/structured-output-and-json-mode).",
           "APIs compatíveis com OpenAI aceitam os mesmos formatos de prompt das versões na nuvem -- mensagens de sistema, de usuário e saída estruturada. Toda a biblioteca de [técnicas de prompt engineering](https://www.promptquorum.com/prompt-engineering) se aplica diretamente às chamadas de API locais."
@@ -5584,7 +5584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Como uso a API do Ollama com o pacote openai do Node.js?",
-            "a": "Importe OpenAI de openai. Defina baseURL: \"http://localhost:11434/v1\" e apiKey: \"ollama\" no construtor. Depois chame client.chat.completions.create() exatamente como faria com a API real da OpenAI -- nenhuma outra alteração é necessária."
+            "a": "Importe OpenAI de openai. Defina baseURL: \"http://localhost:11434/v1\" e apiKey: \"ollama\" no construtor e depois chame client.chat.completions.create() como na API da OpenAI. Mude base_url e api_key e confira as notas de compatibilidade nas fontes para recursos não suportados."
           },
           {
             "q": "Como alterno entre Ollama e OpenAI na mesma base de código?",
@@ -5770,7 +5770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**OpenAI 호환이란 API 엔드포인트가 OpenAI API와 동일한 형식으로 응답을 반환한다는 의미입니다.** 이를 통해 OpenAI용으로 만들어진 모든 라이브러리나 도구가 다른 URL을 가리키는 것만으로 로컬 모델과 함께 작동할 수 있습니다. 이 표준의 구현 방식에서 [Ollama vs LM Studio](/ko/local-llms/ollama-vs-lm-studio)가 어떻게 다른지 알아보세요.",
           "예시: OpenAI Python 라이브러리는 다음과 같이 요청을 보냅니다:",
           "```\nPOST /chat/completions\n{\n  \"model\": \"gpt-4o\",\n  \"messages\": [...],\n  \"temperature\": 0.7\n}\n```",
-          "Ollama의 API는 `localhost:11434/v1/chat/completions`에서 동일한 형식의 요청을 수신하며 OpenAI 형식으로 응답을 반환합니다:",
+          "Ollama의 API는 지원되는 엔드포인트에 대해 `localhost:11434/v1/chat/completions`에서 같은 형태의 요청을 받고(출처의 호환성 안내 참조) OpenAI 형식으로 응답을 반환합니다.",
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "형식을 공유하기 때문에 새로운 API를 배울 필요도, 코드 대부분을 다시 작성할 필요도 없습니다.",
           "---",
@@ -5816,7 +5816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "설명"
         ],
         "image": "/images/local-llm-openai-compatible-api-api-request-flow-hero-ko.webp",
-        "imageCaption": "Ollama는 OpenAI 형식의 요청을 받아 로컬에서 추론을 실행합니다. 응답은 동일한 OpenAI 형식으로 반환되며 인터넷 연결이 필요 없습니다."
+        "imageCaption": "Ollama는 내 컴퓨터에서 OpenAI 형식의 요청을 받아 그곳에서 추론을 실행하며, 응답은 같은 OpenAI 호환 형식으로 반환됩니다. 요청은 로컬 서버로 전달되지만 모델 다운로드에는 여전히 인터넷이 필요합니다."
       },
       "pythonOpenAI": {
         "id": "python-openai-library",
@@ -5904,7 +5904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "로컬 모델에서 함수를 호출할 수 있습니까?",
         "content": [
           "**네, OpenAI API를 통해 로컬 모델에서 함수 호출이 가능합니다.** 함수 스키마를 정의하면 모델이 함수에 전달할 인수로 응답할 수 있습니다. 이를 통해 [코딩을 위한 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding)이 도구 생태계와 통합될 수 있습니다.",
-          "도구 호출은 모델과 서버에 따라 달라집니다. Ollama 라이브러리는 도구를 지원하는 모델에 \"tools\" 기능 태그를 표시합니다(예: [ollama.com/library/qwen3](https://ollama.com/library/qwen3)의 `qwen3:8b`). 받으려는 모델의 태그를 확인하십시오. 작은 모델은 잘못된 형식의 인수를 반환할 수 있으므로 함수를 실행하기 전에 JSON을 검증하십시오. vLLM에서 도구 호출을 쓰려면 추가 시작 옵션이 필요합니다. 해당 문서를 참조하십시오.",
+          "도구 호출은 모델과 서버에 따라 달라집니다. Ollama 라이브러리는 도구를 지원하는 모델에 \"tools\" 기능 태그를 표시합니다(예: [ollama.com/library/qwen3](https://ollama.com/library/qwen3)의 `qwen3:8b`). 받으려는 모델의 태그를 확인하십시오. 작은 모델은 잘못된 형식의 인수를 반환할 수 있으므로 함수를 실행하기 전에 JSON을 검증하십시오. vLLM에서 도구 호출을 쓰려면 시작 옵션 `--enable-auto-tool-choice`와 `--tool-call-parser`가 필요합니다. 해당 문서를 참조하십시오.",
           "Model Context Protocol(MCP)은 도구를 AI 애플리케이션에 연결하기 위한 별도의 오픈 프로토콜입니다. 이 페이지의 엔드포인트는 바뀌지 않습니다. MCP를 지원하는 클라이언트는 찾아낸 도구를 `tools` 정의로 OpenAI 호환 서버 뒤의 모델에 전달할 수 있으므로 아래 예제는 그대로 적용됩니다.",
           "OpenAI 호환 API를 로컬에서 사용할 때 구조화된 출력과 JSON 모드는 클라우드 API와 동일한 방식으로 작동합니다. 로컬 및 클라우드 모델에서 스키마 준수 및 형식 제어를 위해 [구조화된 출력 및 JSON 모드](https://www.promptquorum.com/prompt-engineering/structured-output-and-json-mode)를 참조하세요.",
           "OpenAI 호환 API는 클라우드 버전과 동일한 프롬프트 형식을 수용합니다. 시스템 메시지, 사용자 메시지, 구조화된 출력이 모두 포함됩니다. [프롬프트 엔지니어링 기법](https://www.promptquorum.com/prompt-engineering)의 전체 라이브러리가 로컬 API 호출에 직접 적용됩니다."
@@ -6020,7 +6020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Node.js openai 패키지로 Ollama API를 사용하는 방법은?",
-            "a": "openai에서 OpenAI를 가져오세요. 생성자에서 baseURL: \"http://localhost:11434/v1\"과 apiKey: \"ollama\"를 설정하세요. 그런 다음 실제 OpenAI API와 동일하게 client.chat.completions.create()를 호출하면 됩니다. 다른 변경이 필요 없습니다."
+            "a": "openai에서 OpenAI를 가져옵니다. 생성자에서 baseURL: \"http://localhost:11434/v1\"과 apiKey: \"ollama\"를 설정한 뒤 OpenAI API와 같이 client.chat.completions.create()를 호출하십시오. base_url과 api_key를 바꾸고, 지원되지 않는 기능은 출처의 호환성 안내에서 확인하십시오."
           },
           {
             "q": "동일한 코드베이스에서 Ollama와 OpenAI를 어떻게 전환합니까?",
@@ -6299,7 +6299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Node.js openai 패키지로 Ollama API를 사용하는 방법은?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "openai에서 OpenAI를 가져오세요. 생성자에서 baseURL: \"http://localhost:11434/v1\"과 apiKey: \"ollama\"를 설정하세요. 그런 다음 실제 OpenAI API와 동일하게 client.chat.completions.create()를 호출하면 됩니다. 다른 변경이 필요 없습니다."
+            "text": "openai에서 OpenAI를 가져옵니다. 생성자에서 baseURL: \"http://localhost:11434/v1\"과 apiKey: \"ollama\"를 설정한 뒤 OpenAI API와 같이 client.chat.completions.create()를 호출하십시오. base_url과 api_key를 바꾸고, 지원되지 않는 기능은 출처의 호환성 안내에서 확인하십시오."
           }
         },
         {
