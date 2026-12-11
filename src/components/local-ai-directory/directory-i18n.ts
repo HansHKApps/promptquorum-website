@@ -313,6 +313,8 @@ const DIR_UI = {
   // --- StatsBar ---
   statsLocalityLocal: { en: 'Fully local', de: 'Vollständig lokal', fr: 'Entièrement local', ja: '完全ローカル', zh: '完全本地', es: 'Totalmente local', pt: 'Totalmente local', ar: 'محلي بالكامل', ko: '완전 로컬' },
   statsToolsTotal: { en: '{total} tools', de: '{total} Tools', fr: '{total} outils', ja: 'ツール{total}件', zh: '{total}款工具', es: '{total} herramientas', pt: '{total} ferramentas', ar: '{total} أداة', ko: '도구 {total}개' },
+  statsFitNote: { en: 'Showing only apps that run on your selected machine.', de: 'Nur Apps, die auf dem gewählten Gerät laufen.', fr: 'Seules les applis compatibles avec la machine choisie sont affichées.', ja: '選択中のマシンで動くアプリのみ表示しています。', zh: '仅显示可在所选设备上运行的应用。', es: 'Solo se muestran las apps que funcionan en el equipo elegido.', pt: 'Mostrando apenas apps que rodam na máquina selecionada.', ar: 'تُعرض فقط التطبيقات التي تعمل على جهازك المحدد.', ko: '선택한 기기에서 실행되는 앱만 표시합니다.' },
+  statsShowAll: { en: 'Show all', de: 'Alle anzeigen', fr: 'Tout afficher', ja: 'すべて表示', zh: '显示全部', es: 'Mostrar todas', pt: 'Mostrar todos', ar: 'عرض الكل', ko: '모두 보기' },
   statsToolsVisible: { en: '{visible} of {total} tools', de: '{visible} von {total} Tools', fr: '{visible} sur {total} outils', ja: '{total}件中{visible}件のツール', zh: '共{total}款工具，显示{visible}款', es: '{visible} de {total} herramientas', pt: '{visible} de {total} ferramentas', ar: '{visible} من {total} أداة', ko: '{total}개 중 {visible}개 도구' },
 
   // --- ToolCard ---
