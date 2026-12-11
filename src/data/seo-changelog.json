@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -62575,7 +62575,11 @@
       "ctr": 0.0152426795026073,
       "period": "28d to 2026-12-11"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-11",
+    "measure": {
+      "t14": "2026-12-25",
+      "t28": "2027-01-08"
+    }
   },
   {
     "id": "c2a8e29d-bebc-4102-8e16-f2e67e25a922",
@@ -62607,7 +62611,11 @@
       "ctr": 0.00531810124089029,
       "period": "28d to 2026-12-11"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-11",
+    "measure": {
+      "t14": "2026-12-25",
+      "t28": "2027-01-08"
+    }
   },
   {
     "id": "03b7170a-4a40-47ea-a7c1-1ddbbbcc0b39",
@@ -62627,6 +62635,10 @@
     ],
     "reason": "Review fix: drop Best from seoTitle, soften no-benchmark claim, correct score count (FAQ answer rewritten)",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-11",
+    "measure": {
+      "t14": "2026-12-25",
+      "t28": "2027-01-08"
+    }
   }
 ]
