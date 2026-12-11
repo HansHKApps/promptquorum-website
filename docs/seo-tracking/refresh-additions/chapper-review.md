@@ -1,0 +1,29 @@
+
+## 2026-12-11 (vs 393144d70)
+- [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Readers who specifically want roleplay or character-card features.** Chapper is a general-purpose chat/API client, not a character-chat app — the tools compared in [SillyTavern vs. Agnai vs. RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) are built specifically for that use case.
+- [Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026) — service shut down; the review explains what happened.
+- [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Leser, die gezielt Rollenspiel- oder Character-Card-Funktionen wollen.** Chapper ist ein universeller Chat-/API-Client, keine Charakter-Chat-App — die in [SillyTavern vs. Agnai vs. RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) verglichenen Tools sind genau dafür gebaut.
+- [Backyard-AI-Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — Dienst eingestellt; die Rezension erklärt, was passiert ist.
+- [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Lectores que quieren específicamente funciones de roleplay o tarjetas de personaje.** Chapper es un cliente de chat/API de uso general, no una app de chat de personajes: las herramientas comparadas en [SillyTavern vs. Agnai vs. RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) e
+- [Análisis de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — servicio cerrado; el análisis explica lo que pasó.
+- [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Lecteurs qui veulent précisément le jeu de rôle ou les cartes de personnage.** Chapper est un client de chat/API généraliste, pas une application de chat de personnages — les outils comparés dans [SillyTavern vs. Agnai vs. RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) sont c
+- [Avis Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — service fermé ; le test explique ce qui s’est passé.
+- [Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **ロールプレイやキャラクターカード機能を特に求める読者。** Chapperは汎用のチャット/APIクライアントで、キャラクターチャットアプリではありません。その用途には[SillyTavern vs. Agnai vs. RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)で比較しているツールが向いています。
+- [Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — サービスは終了しました。レビューで経緯を説明しています.
+- [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **Leitores que querem especificamente roleplay ou cartões de personagem.** O Chapper é um cliente de chat/API de uso geral, não um app de chat de personagens — as ferramentas comparadas em [SillyTavern vs. Agnai vs. RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) foram feitas pa
+- [Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — serviço encerrado; a análise explica o que aconteceu.
+- [Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **القراء الذين يريدون تحديدًا ميزات لعب الأدوار أو بطاقات الشخصيات.** Chapper عميل دردشة/API عام وليس تطبيق دردشة شخصيات — فالأدوات المقارَنة في [SillyTavern vs. Agnai vs. RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) مصممة لهذا الاستخدام.
+- [مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+- [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **特别需要角色扮演或角色卡功能的读者。** Chapper 是通用的聊天/API 客户端，不是角色聊天应用——[SillyTavern vs. Agnai vs. RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) 中对比的工具专为此用途打造。
+- [Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 服务已终止；评测说明了事情经过.
+- [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- **롤플레이나 캐릭터 카드 기능이 꼭 필요한 독자.** Chapper는 범용 채팅/API 클라이언트이며 캐릭터 채팅 앱이 아닙니다. 그 용도에는 [SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)에서 비교한 도구가 맞습니다.
+- [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.

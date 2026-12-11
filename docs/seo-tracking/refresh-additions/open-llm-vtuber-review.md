@@ -1,0 +1,11 @@
+
+## 2026-12-11 (vs 393144d70)
+- [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)
+- [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)

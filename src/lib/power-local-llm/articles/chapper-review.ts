@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key difference': 'Single flat price, on-device only, no server-client mode',
           },
           {
-            'App': '[Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             'Platforms': 'See full review for current platform support',
             'Price': 'See current listing',
             'Model access': 'See full review for current model support',
@@ -377,7 +377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Android, Windows, or Linux users.** Chapper has no official app on any of these platforms — consider [RikkaHub](https://github.com/rikkahub/rikkahub), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid), or [AnythingLLM Mobile](https://anythingllm.com/mobile) instead.',
           '**Readers who want a large, named, curated on-device model catalog.** Neither the App Store listing nor the developer\'s site publishes a fixed model list comparable to Private LLM\'s 140+ curated models; on-device selection depends on Apple\'s MLX/Foundation Models ecosystem instead.',
           '**Readers who want a long public track record before trusting an app with local infrastructure access.** With an early-2026 App Store presence and 8 total ratings, Chapper has not yet built the multi-year history that Private LLM (launched 2023) or established open-source projects have.',
-          '**Readers who specifically want roleplay or character-card features.** Chapper is a general-purpose chat/API client, not a character-chat app — [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026) or the tools compared in [SillyTavern vs. Agnai vs. RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) are built specifically for that use case.',
+          "**Readers who specifically want roleplay or character-card features.** Chapper is a general-purpose chat/API client, not a character-chat app — the tools compared in [SillyTavern vs. Agnai vs. RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) are built specifically for that use case.",
         ],
       },
       faq: {
@@ -448,7 +448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source, on-device-by-default alternative.',
           '[Private LLM Review](/power-local-llm/private-llm-review) — a $4.99 flat-price, fully on-device Apple app with 140+ curated models.',
-          '[Backyard AI Review](/power-local-llm/backyard-ai-review-local-roleplay-2026) — a roleplay-focused local AI app, for a different use case than Chapper.',
+          "[Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026) — service shut down; the review explains what happened.",
           '[SillyTavern vs. Agnai vs. RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — a comparison of self-hosted roleplay front ends.',
           '[Best Local LLM Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone-2026) — the full iPhone app roundup for context on where Chapper fits.',
           '[The Complete Local LLM Software Directory](/directory) — a broader directory of local-LLM tools across platforms.',
@@ -757,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wesentlicher Unterschied': 'Einzelner Festpreis, nur On-Device, kein Server-Client-Modus',
           },
           {
-            'App': '[Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             'Plattformen': 'Siehe die vollständige Rezension für aktuelle Plattformunterstützung',
             'Preis': 'Siehe aktuellen Eintrag',
             'Modellzugriff': 'Siehe die vollständige Rezension für aktuelle Modellunterstützung',
@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Android-, Windows- oder Linux-Nutzer.** Chapper hat auf keiner dieser Plattformen eine offizielle App — erwägen Sie stattdessen [RikkaHub](https://github.com/rikkahub/rikkahub), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) oder [AnythingLLM Mobile](https://anythingllm.com/mobile).',
           '**Leser, die einen großen, benannten, kuratierten On-Device-Modellkatalog wünschen.** Weder der App-Store-Eintrag noch die Website des Entwicklers veröffentlichen eine feste Modellliste vergleichbar mit Private LLMs 140+ kuratierten Modellen; die On-Device-Auswahl hängt stattdessen von Apples MLX/Foundation-Models-Ökosystem ab.',
           '**Leser, die vor der Vergabe von Zugriff auf lokale Infrastruktur eine lange öffentliche Erfolgsgeschichte wünschen.** Mit einer erst 2026 begonnenen App-Store-Präsenz und insgesamt 8 Bewertungen hat Chapper noch nicht die mehrjährige Geschichte aufgebaut, die Private LLM (gestartet 2023) oder etablierte Open-Source-Projekte vorweisen.',
-          '**Leser, die gezielt Rollenspiel- oder Charakterkarten-Funktionen suchen.** Chapper ist ein universeller Chat-/API-Client, keine Charakter-Chat-App — [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) oder die in [SillyTavern vs. Agnai vs. RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) verglichenen Tools sind speziell für diesen Anwendungsfall gebaut.',
+          "**Leser, die gezielt Rollenspiel- oder Character-Card-Funktionen wollen.** Chapper ist ein universeller Chat-/API-Client, keine Charakter-Chat-App — die in [SillyTavern vs. Agnai vs. RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) verglichenen Tools sind genau dafür gebaut.",
         ],
       },
       faq: {
@@ -897,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, quelloffene, standardmäßig On-Device-Alternative.',
           '[Private-LLM-Rezension](/de/power-local-llm/private-llm-review) — eine 4,99-$-Festpreis-App, vollständig On-Device mit 140+ kuratierten Modellen.',
-          '[Backyard-AI-Rezension](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — eine auf Rollenspiel fokussierte lokale KI-App für einen anderen Anwendungsfall als Chapper.',
+          "[Backyard-AI-Rezension (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[SillyTavern vs. Agnai vs. RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — ein Vergleich selbst gehosteter Rollenspiel-Frontends.',
           '[Die besten Local-LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — der vollständige iPhone-App-Überblick zur Einordnung von Chapper.',
           '[Das vollständige Local-LLM-Software-Verzeichnis](/de/directory) — ein breiteres Verzeichnis von Local-LLM-Tools über alle Plattformen hinweg.',
@@ -1206,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferencia clave': 'Precio único fijo, solo en el dispositivo, sin modo cliente-servidor',
           },
           {
-            'App': '[Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             'Plataformas': 'Ver el análisis completo para la compatibilidad de plataformas actual',
             'Precio': 'Ver el listado actual',
             'Acceso a modelos': 'Ver el análisis completo para el soporte de modelos actual',
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Usuarios de Android, Windows o Linux.** Chapper no tiene app oficial en ninguna de estas plataformas — considera [RikkaHub](https://github.com/rikkahub/rikkahub), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) o [AnythingLLM Mobile](https://anythingllm.com/mobile) en su lugar.',
           '**Lectores que quieren un catálogo grande, nombrado y curado de modelos en el dispositivo.** Ni el listado de la App Store ni el sitio del desarrollador publican una lista fija de modelos comparable a los más de 140 modelos curados de Private LLM; la selección en el dispositivo depende en cambio del ecosistema MLX/Foundation Models de Apple.',
           '**Lectores que quieren una trayectoria pública larga antes de confiarle a una app el acceso a infraestructura local.** Con una presencia en la App Store que arrancó en 2026 y solo 8 valoraciones en total, Chapper aún no ha construido el historial de varios años que sí tienen Private LLM (lanzada en 2023) o proyectos de código abierto ya establecidos.',
-          '**Lectores que buscan específicamente funciones de roleplay o tarjetas de personaje.** Chapper es un cliente de chat/API de propósito general, no una app de chat de personajes — [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) o las herramientas comparadas en [SillyTavern vs. Agnai vs. RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) están diseñadas específicamente para ese caso de uso.',
+          "**Lectores que quieren específicamente funciones de roleplay o tarjetas de personaje.** Chapper es un cliente de chat/API de uso general, no una app de chat de personajes: las herramientas comparadas en [SillyTavern vs. Agnai vs. RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) están hechas justo para ese uso.",
         ],
       },
       faq: {
@@ -1346,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análisis de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una alternativa gratuita, de código abierto y en el dispositivo por defecto.',
           '[Análisis de Private LLM](/es/power-local-llm/private-llm-review) — una app de Apple con precio fijo de 4,99 $, totalmente en el dispositivo, con más de 140 modelos curados.',
-          '[Análisis de Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — una app de IA local centrada en roleplay, para un caso de uso distinto al de Chapper.',
+          "[Análisis de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — servicio cerrado; el análisis explica lo que pasó.",
           '[SillyTavern vs. Agnai vs. RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — una comparación de interfaces de roleplay autoalojadas.',
           '[Las mejores apps de LLM local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — el resumen completo de apps para iPhone que da contexto sobre dónde encaja Chapper.',
           '[El directorio completo de software de LLM local](/es/directory) — un directorio más amplio de herramientas de LLM local en todas las plataformas.',
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Prix fixe unique, uniquement local, pas de mode client-serveur',
           },
           {
-            'Appli': '[Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'Appli': '[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             'Plateformes': 'Voir l\'avis complet pour la compatibilité actuelle',
             'Prix': 'Voir la fiche actuelle',
             'Accès aux modèles': 'Voir l\'avis complet pour le support actuel des modèles',
@@ -1724,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Les utilisateurs Android, Windows ou Linux.** Chapper n\'a d\'application officielle sur aucune de ces plateformes — envisagez plutôt [RikkaHub](https://github.com/rikkahub/rikkahub), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) ou [AnythingLLM Mobile](https://anythingllm.com/mobile).',
           '**Les lecteurs qui veulent un large catalogue de modèles locaux nommés et sélectionnés.** Ni la fiche App Store ni le site de l\'éditeur ne publient de liste fixe de modèles comparable aux plus de 140 modèles sélectionnés de Private LLM ; la sélection locale dépend plutôt de l\'écosystème MLX/Foundation Models d\'Apple.',
           '**Les lecteurs qui veulent un long historique public avant de confier à une application l\'accès à une infrastructure locale.** Avec une présence sur l\'App Store qui semble avoir démarré en 2026 et seulement 8 notes au total, Chapper n\'a pas encore l\'historique de plusieurs années qu\'affichent Private LLM (lancée en 2023) ou des projets open source établis.',
-          '**Les lecteurs qui recherchent spécifiquement des fonctionnalités de roleplay ou de fiches de personnages.** Chapper est un client de chat/API généraliste, pas une application de chat de personnages — [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) ou les outils comparés dans [SillyTavern vs. Agnai vs. RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) sont conçus spécifiquement pour cet usage.',
+          "**Lecteurs qui veulent précisément le jeu de rôle ou les cartes de personnage.** Chapper est un client de chat/API généraliste, pas une application de chat de personnages — les outils comparés dans [SillyTavern vs. Agnai vs. RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) sont conçus pour cet usage.",
         ],
       },
       faq: {
@@ -1795,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une alternative gratuite, open source et locale par défaut.',
           '[Avis Private LLM](/fr/power-local-llm/private-llm-review) — une application Apple à prix fixe de 4,99 $, entièrement locale, avec plus de 140 modèles sélectionnés.',
-          '[Avis Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — une application d\'IA locale centrée sur le roleplay, pour un usage différent de Chapper.',
+          "[Avis Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — service fermé ; le test explique ce qui s’est passé.",
           '[SillyTavern vs. Agnai vs. RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — une comparaison d\'interfaces de roleplay auto-hébergées.',
           '[Les meilleures applications LLM local pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif complet des applications iPhone pour situer Chapper.',
           '[L\'annuaire complet des logiciels LLM locaux](/fr/directory) — un annuaire plus large d\'outils LLM local sur toutes les plateformes.',
@@ -2104,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主な違い': '単一の定額料金、オンデバイス専用、サーバークライアントモードなし',
           },
           {
-            'アプリ': '[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'アプリ': '[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             '対応プラットフォーム': '最新の対応プラットフォームは完全なレビューを参照',
             '価格': '現在の掲載情報を参照',
             'モデルアクセス': '最新の対応モデルは完全なレビューを参照',
@@ -2173,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Android・Windows・Linuxユーザー。** Chapperにはこれらのプラットフォーム向けの公式アプリはありません — 代わりに[RikkaHub](https://github.com/rikkahub/rikkahub)、[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)、[AnythingLLM Mobile](https://anythingllm.com/mobile)を検討してください。',
           '**大規模で名前の付いた厳選オンデバイスモデルカタログを求める読者。** App Store掲載情報も開発者のサイトも、Private LLMの140以上の厳選モデルに匹敵する固定モデルリストを公開していません。オンデバイスの選択肢は代わりにApple自身のMLX/Foundation Modelsエコシステムに依存します。',
           '**ローカルインフラへのアクセスをアプリに委ねる前に長い公開実績を求める読者。** 2026年初頭からのApp Store展開と合計8件の評価にとどまるChapperは、Private LLM(2023年開始)や既に確立されたオープンソースプロジェクトが持つ複数年にわたる実績をまだ築いていません。',
-          '**特にロールプレイやキャラクターカード機能を求める読者。** Chapperはキャラクターチャットアプリではなく汎用チャット/APIクライアントです — [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)や[SillyTavern vs. Agnai vs. RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)で比較されているツールがこの用途に特化して作られています。',
+          "**ロールプレイやキャラクターカード機能を特に求める読者。** Chapperは汎用のチャット/APIクライアントで、キャラクターチャットアプリではありません。その用途には[SillyTavern vs. Agnai vs. RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)で比較しているツールが向いています。",
         ],
       },
       faq: {
@@ -2244,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — 無料でオープンソース、標準でオンデバイスの代替アプリ。',
           '[Private LLMレビュー](/ja/power-local-llm/private-llm-review) — 定額4.99ドルで完全オンデバイス、140以上の厳選モデルを備えたAppleアプリ。',
-          '[Backyard AIレビュー](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — Chapperとは異なるユースケース向けの、ロールプレイに特化したローカルAIアプリ。',
+          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — サービスは終了しました。レビューで経緯を説明しています.",
           '[SillyTavern vs. Agnai vs. RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — セルフホストのロールプレイ用フロントエンドの比較。',
           '[2026年版iPhone向けおすすめローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — Chapperの位置づけを把握するための、iPhoneアプリの総まとめ。',
           '[ローカルLLMソフトウェア完全ディレクトリ](/ja/directory) — 全プラットフォームにわたるローカルLLMツールのより広いディレクトリ。',
@@ -2553,7 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Diferença principal': 'Preço único fixo, apenas no dispositivo, sem modo cliente-servidor',
           },
           {
-            'App': '[Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'App': '[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             'Plataformas': 'Veja a análise completa para a compatibilidade de plataformas atual',
             'Preço': 'Veja a listagem atual',
             'Acesso a modelos': 'Veja a análise completa para o suporte a modelos atual',
@@ -2622,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Usuários de Android, Windows ou Linux.** O Chapper não tem app oficial em nenhuma dessas plataformas — considere o [RikkaHub](https://github.com/rikkahub/rikkahub), o [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) ou o [AnythingLLM Mobile](https://anythingllm.com/mobile) em vez disso.',
           '**Leitores que querem um catálogo grande, nomeado e curado de modelos no dispositivo.** Nem a listagem da App Store nem o site do desenvolvedor publicam uma lista fixa de modelos comparável aos mais de 140 modelos curados do Private LLM; a seleção no dispositivo depende, em vez disso, do ecossistema MLX/Foundation Models da Apple.',
           '**Leitores que querem um longo histórico público antes de confiar a um app o acesso a infraestrutura local.** Com uma presença na App Store iniciada em 2026 e apenas 8 avaliações no total, o Chapper ainda não construiu o histórico de vários anos que o Private LLM (lançado em 2023) ou projetos de código aberto já estabelecidos possuem.',
-          '**Leitores que buscam especificamente recursos de roleplay ou cartões de personagem.** O Chapper é um cliente de chat/API de propósito geral, não um app de chat de personagens — o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) ou as ferramentas comparadas em [SillyTavern vs. Agnai vs. RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) são feitas especificamente para esse caso de uso.',
+          "**Leitores que querem especificamente roleplay ou cartões de personagem.** O Chapper é um cliente de chat/API de uso geral, não um app de chat de personagens — as ferramentas comparadas em [SillyTavern vs. Agnai vs. RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) foram feitas para esse uso.",
         ],
       },
       faq: {
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — uma alternativa gratuita, de código aberto e no dispositivo por padrão.',
           '[Análise do Private LLM](/pt/power-local-llm/private-llm-review) — um app da Apple com preço fixo de US$ 4,99, totalmente no dispositivo, com mais de 140 modelos curados.',
-          '[Análise do Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — um app de IA local focado em roleplay, para um caso de uso diferente do Chapper.',
+          "[Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — serviço encerrado; a análise explica o que aconteceu.",
           '[SillyTavern vs. Agnai vs. RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — uma comparação de interfaces de roleplay auto-hospedadas.',
           '[Os melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — o panorama completo de apps para iPhone para entender onde o Chapper se encaixa.',
           '[O diretório completo de software de LLM local](/pt/directory) — um diretório mais amplo de ferramentas de LLM local em todas as plataformas.',
@@ -3002,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الفرق الجوهري': 'سعر ثابت واحد، على الجهاز فقط، دون وضع عميل-خادم',
           },
           {
-            'التطبيق': '[Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            'التطبيق': '[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             'المنصات': 'راجع المراجعة الكاملة لدعم المنصات الحالي',
             'السعر': 'راجع القائمة الحالية',
             'الوصول إلى النماذج': 'راجع المراجعة الكاملة لدعم النماذج الحالي',
@@ -3071,7 +3071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مستخدمو أندرويد أو ويندوز أو لينكس.** لا يملك Chapper تطبيقًا رسميًا على أي من هذه المنصات — فكر بدلًا من ذلك في [RikkaHub](https://github.com/rikkahub/rikkahub) أو [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) أو [AnythingLLM Mobile](https://anythingllm.com/mobile).',
           '**القراء الراغبون في كتالوج كبير ومسمّى ومنسق من النماذج على الجهاز.** لا تنشر قائمة App Store ولا موقع المطور قائمة ثابتة للنماذج تضاهي أكثر من 140 نموذجًا منسقًا في Private LLM؛ يعتمد الاختيار على الجهاز بدلاً من ذلك على منظومة MLX/Foundation Models الخاصة بـ Apple.',
           '**القراء الراغبون في سجل عام طويل قبل الثقة بتطبيق للوصول إلى بنية تحتية محلية.** بحضور بدأ على App Store في عام 2026 و8 تقييمات إجمالية فقط، لم يبنِ Chapper بعد السجل الممتد لسنوات الذي يمتلكه Private LLM (أُطلق عام 2023) أو المشاريع مفتوحة المصدر الراسخة.',
-          '**القراء الباحثون تحديدًا عن ميزات لعب الأدوار أو بطاقات الشخصيات.** Chapper عميل محادثة/واجهة برمجة عام الغرض، وليس تطبيق محادثة شخصيات — صُمم [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) أو الأدوات المقارنة في [SillyTavern vs. Agnai vs. RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) تحديدًا لهذا الاستخدام.',
+          "**القراء الذين يريدون تحديدًا ميزات لعب الأدوار أو بطاقات الشخصيات.** Chapper عميل دردشة/API عام وليس تطبيق دردشة شخصيات — فالأدوات المقارَنة في [SillyTavern vs. Agnai vs. RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) مصممة لهذا الاستخدام.",
         ],
       },
       faq: {
@@ -3142,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — بديل مجاني ومفتوح المصدر وعلى الجهاز افتراضيًا.',
           '[مراجعة Private LLM](/ar/power-local-llm/private-llm-review) — تطبيق Apple بسعر ثابت 4.99 دولارًا، يعمل بالكامل على الجهاز، مع أكثر من 140 نموذجًا منسقًا.',
-          '[مراجعة Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — تطبيق ذكاء اصطناعي محلي يركز على لعب الأدوار، لاستخدام مختلف عن Chapper.',
+          "[مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           '[SillyTavern vs. Agnai vs. RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — مقارنة بين واجهات لعب الأدوار المستضافة ذاتيًا.',
           '[أفضل تطبيقات LLM المحلية لآيفون في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — الاستعراض الكامل لتطبيقات آيفون لمعرفة موقع Chapper بينها.',
           '[الدليل الكامل لبرمجيات LLM المحلية](/ar/directory) — دليل أوسع لأدوات LLM المحلية عبر جميع المنصات.',
@@ -3451,7 +3451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '关键区别': '单一固定价格,仅设备端,无服务器客户端模式',
           },
           {
-            '应用': '[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            '应用': '[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             '平台': '当前平台支持情况请参阅完整评测',
             '价格': '请参阅当前信息',
             '模型访问方式': '当前模型支持情况请参阅完整评测',
@@ -3520,7 +3520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Android、Windows或Linux用户。** Chapper在这些平台上均无官方应用——请考虑改用[RikkaHub](https://github.com/rikkahub/rikkahub)、[Maid](https://github.com/Mobile-Artificial-Intelligence/maid)或[AnythingLLM Mobile](https://anythingllm.com/mobile)。',
           '**希望获得大型、明确命名且精心策划的设备端模型目录的读者。** App Store信息和开发者官网均未公布可与Private LLM 140多个精选模型相媲美的固定模型列表;设备端的选择范围反而更依赖于Apple自身的MLX/Foundation Models生态系统。',
           '**在将本地基础设施的访问权限交给一款应用之前,希望看到长期公开记录的读者。** Chapper的App Store展示似乎始于2026年,总共只有8条评价,尚未建立起Private LLM(2023年推出)或成熟开源项目那样多年的历史记录。',
-          '**专门寻求角色扮演或角色卡功能的读者。** Chapper是一款通用聊天/API客户端,而非角色聊天应用——[Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)或[SillyTavern vs. Agnai vs. RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)中比较的工具正是专为这一用途打造的。',
+          "**特别需要角色扮演或角色卡功能的读者。** Chapper 是通用的聊天/API 客户端，不是角色聊天应用——[SillyTavern vs. Agnai vs. RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) 中对比的工具专为此用途打造。",
         ],
       },
       faq: {
@@ -3591,7 +3591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review)——一款免费、开源、默认设备端运行的替代方案。',
           '[Private LLM评测](/zh/power-local-llm/private-llm-review)——一款固定价4.99美元、完全设备端运行、拥有140多个精选模型的Apple应用。',
-          '[Backyard AI评测](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)——一款专注于角色扮演的本地AI应用,与Chapper的使用场景不同。',
+          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 服务已终止；评测说明了事情经过.",
           '[SillyTavern vs. Agnai vs. RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)——自托管角色扮演前端的比较。',
           '[2026年iPhone最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026)——完整的iPhone应用汇总,帮助了解Chapper的定位。',
           '[完整的本地LLM软件目录](/zh/directory)——涵盖所有平台的更广泛本地LLM工具目录。',
@@ -3900,7 +3900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 차이점': '단일 정가, 온디바이스 전용, 서버 클라이언트 모드 없음',
           },
           {
-            '앱': '[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)',
+            '앱': '[Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)',
             '플랫폼': '최신 플랫폼 지원은 전체 리뷰 참조',
             '가격': '현재 정보 참조',
             '모델 접근 방식': '최신 모델 지원은 전체 리뷰 참조',
@@ -3969,7 +3969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Android, Windows, Linux 사용자.** Chapper는 이들 플랫폼 어디에도 공식 앱이 없습니다 — 대신 [RikkaHub](https://github.com/rikkahub/rikkahub), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid), [AnythingLLM Mobile](https://anythingllm.com/mobile)을 고려하세요.',
           '**대규모이고 이름이 명시된, 엄선된 온디바이스 모델 카탈로그를 원하는 독자.** App Store 정보나 개발사 웹사이트 모두 Private LLM의 140개 이상 엄선된 모델에 필적하는 고정된 모델 목록을 공개하지 않습니다. 온디바이스 선택 범위는 대신 Apple 자체의 MLX/Foundation Models 생태계에 의존합니다.',
           '**로컬 인프라 접근 권한을 앱에 맡기기 전에 오랜 공개 실적을 원하는 독자.** 2026년에 시작된 것으로 보이는 App Store 등재와 총 8건의 평가만 가진 Chapper는, Private LLM(2023년 출시)이나 이미 자리 잡은 오픈소스 프로젝트들이 갖춘 다년간의 실적을 아직 쌓지 못했습니다.',
-          '**특별히 롤플레이나 캐릭터 카드 기능을 찾는 독자.** Chapper는 캐릭터 채팅 앱이 아니라 범용 채팅/API 클라이언트입니다 — [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)나 [SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)에서 비교된 도구들이 바로 이 용도를 위해 특별히 만들어졌습니다.',
+          "**롤플레이나 캐릭터 카드 기능이 꼭 필요한 독자.** Chapper는 범용 채팅/API 클라이언트이며 캐릭터 채팅 앱이 아닙니다. 그 용도에는 [SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)에서 비교한 도구가 맞습니다.",
         ],
       },
       faq: {
@@ -4040,7 +4040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — 무료, 오픈소스이며 기본적으로 온디바이스인 대안 앱.',
           '[Private LLM 리뷰](/ko/power-local-llm/private-llm-review) — 고정가 4.99달러로 완전 온디바이스 실행이 가능하며 140개 이상의 엄선된 모델을 갖춘 Apple 앱.',
-          '[Backyard AI 리뷰](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — Chapper와는 다른 사용 사례를 위한 롤플레이 중심 로컬 AI 앱.',
+          "[Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 자체 호스팅 롤플레이 프론트엔드 비교.',
           '[2026년 iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — Chapper의 위치를 파악하기 위한 iPhone 앱 전체 정리.',
           '[로컬 LLM 소프트웨어 완전 디렉터리](/ko/directory) — 모든 플랫폼에 걸친 더 폭넓은 로컬 LLM 도구 디렉터리.',

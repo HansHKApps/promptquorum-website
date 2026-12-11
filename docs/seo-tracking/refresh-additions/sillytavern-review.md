@@ -1,0 +1,24 @@
+
+## 2026-12-11 (vs 393144d70)
+- **If you want a turnkey experience with zero backend setup:** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay), the turnkey app compared on this page, has shut down; the other tools compared here are the options that remain.
+- **Backyard AI (shut down)**
+- [Backyard AI Review (shut down)](/power-local-llm/backyard-ai-review-local-roleplay) — service shut down; the review explains what happened.
+- **Wenn Sie ein Rundum-sorglos-Erlebnis ohne Backend-Einrichtung wollen:** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay), die hier verglichene Turnkey-App, wurde eingestellt; die übrigen hier verglichenen Tools sind die verbleibenden Optionen.
+- **Backyard AI (eingestellt)**
+- [Backyard AI Review (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay) — Dienst eingestellt; die Rezension erklärt, was passiert ist.
+- **Si quieres una experiencia lista para usar sin configurar un backend:** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay), la app lista para usar que se compara en esta página, ha cerrado; las demás herramientas comparadas aquí son las opciones que quedan.
+- **Backyard AI (cerrado)**
+- [Reseña de Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay) — servicio cerrado; el análisis explica lo que pasó.
+- **Si vous voulez une expérience clé en main sans configuration de backend :** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay), l’application clé en main comparée sur cette page, a fermé ; les autres outils comparés ici sont les options restantes.
+- [Test de Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.
+- **バックエンド設定なしですぐ使いたい場合：** このページで比較しているターンキー型アプリの[Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)はサービスを終了しました。ここで比較している他のツールが残る選択肢です。
+- [Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.
+- **如果你想要无需配置后端、开箱即用的体验：** 本页对比的开箱即用应用 [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay) 已停止服务；这里对比的其他工具是仍可选的方案。
+- [Backyard AI 评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.
+- **Se você quer uma experiência pronta para usar, sem configurar backend:** o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay), app pronto para uso comparado nesta página, foi encerrado; as outras ferramentas comparadas aqui são as opções que restam.
+- **Backyard AI (encerrado)**
+- [Análise do Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay) — serviço encerrado; a análise explica o que aconteceu.
+- **إذا كنت تريد تجربة جاهزة دون إعداد خلفية:** توقف [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay)، التطبيق الجاهز الذي تقارنه هذه الصفحة؛ وتبقى الأدوات الأخرى المقارَنة هنا هي الخيارات المتاحة.
+- [مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+- **백엔드 설정 없이 바로 쓰는 경험을 원한다면:** 이 페이지에서 비교한 턴키형 앱 [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 서비스를 종료했습니다. 여기서 비교한 다른 도구가 남은 선택지입니다.
+- [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.
