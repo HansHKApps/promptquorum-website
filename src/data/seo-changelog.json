@@ -61269,5 +61269,23 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "21deaa0f-9fdb-44b4-bdc5-e5bc9a942323",
+    "slug": "/local-llms/local-llm-openai-compatible-api",
+    "date": "2026-12-11T18:20:01.922Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "drop-in replacement for OpenAI in any LangChain pipeline",
+        "new": "basic chat/streaming/embeddings usually work; test tools and structured output"
+      }
+    ],
+    "reason": "LangChain FAQ reworded (no drop-in claim), Ollama internet and parallel-request wording hedged",
+    "queries": [
+      "how do i use openai-compatible api for open-source llms?"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

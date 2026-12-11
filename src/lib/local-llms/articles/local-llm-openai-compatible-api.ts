@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Because the format is shared, you do not need to learn a new API or rewrite most of your code.",
           "---",
-          "🔍 **Did You Know:** The OpenAI API format is widely imitated. Ollama, LM Studio, vLLM and llama.cpp document OpenAI-compatible endpoints, and Anthropic and Google offer compatibility layers too. Anthropic says its layer is \"primarily intended to test and compare model capabilities\" and is \"not considered a long-term or production-ready solution for most use cases\" ([source](https://platform.claude.com/docs/en/api/openai-sdk)); Google says its OpenAI library support is \"still in beta\" ([source](https://ai.google.dev/gemini-api/docs/openai)). Every implementation covers only a subset of the format, so test the parameters you rely on."
+          "🔍 **Did You Know:** The OpenAI API format is widely imitated. Ollama, LM Studio, vLLM and llama.cpp document OpenAI-compatible endpoints, and Anthropic and Google offer compatibility layers too. Anthropic says its layer is \"primarily intended to test and compare model capabilities\" and is \"not considered a long-term or production-ready solution for most use cases\" ([source](https://platform.claude.com/docs/en/api/openai-sdk)); Google says its OpenAI library support is \"still in beta\" ([source](https://aistudio.google.com/docs/openai)). Every implementation covers only a subset of the format, so test the parameters you rely on."
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-en.webp",
         "imageCaption": "Switching from OpenAI to Ollama requires changing 2 lines -- base_url and api_key -- most other code stays the same."
@@ -329,11 +329,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Treating the placeholder key as protection.** Ollama ignores the api_key value, and LM Studio ignores it while authentication is off, so the placeholder protects nothing: anyone who can reach the port can use the server. If you turn on LM Studio authentication or start vLLM or llama-server with `--api-key`, the real key or token must be sent.",
           "**Not realizing the model name matters.** If you call `/chat/completions` with `model=\"gpt-4\"` but have only pulled `llama3.2:3b` in Ollama, the request will fail. Use the exact model names from `ollama list`.",
-          "**Assuming Ollama needs internet.** It does not. The API is entirely local. But if your Python code tries to reach OpenAI's servers first (by default), it will fail. Always set `base_url` explicitly.",
+          "**Assuming Ollama needs internet.** Once a model is pulled, the local API does not need an internet connection. But if your Python code tries to reach OpenAI's servers first (by default), it will fail. Always set `base_url` explicitly.",
           "**CORS errors from browser.** If you call Ollama from a browser-side script and get a CORS error, it means the browser blocked the request for security. See [Local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) for editor-based solutions that bypass CORS.",
           "**Not setting stream=True when expecting streaming.** If you want token-by-token responses, you must explicitly set `stream=True` in the request. By default, it waits for the full response.",
           "**Using a 3B model for everything.** Many tutorials use Llama 3.2 3B because it downloads at about 2.0 GB. If your hardware allows it, try `qwen3:8b` (5.2 GB download) with the same API code. Use 3B models mainly to test the API integration.",
-          "**Not setting `OLLAMA_NUM_PARALLEL` for concurrent requests.** By default, Ollama processes one request at a time. For multi-user apps or parallel test suites, set `OLLAMA_NUM_PARALLEL=4` (or higher) to handle concurrent API calls. Without this, requests queue and latency spikes.",
+          "**Not setting `OLLAMA_NUM_PARALLEL` for concurrent requests.** By default Ollama handles few parallel requests per model. For multi-user apps or parallel test suites, set `OLLAMA_NUM_PARALLEL=4` (or higher) to handle concurrent API calls. Without this, requests can queue and latency can spike.",
           "---",
           "⚠️ **Warning:** Ollama's API has NO authentication by default. If you expose it to your network (`OLLAMA_HOST=0.0.0.0`), anyone on that network can send requests, load models, and consume GPU resources. For multi-user or production setups, place a reverse proxy (nginx, Caddy) with authentication in front of Ollama — never expose port 11434 directly to the internet."
         ]
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Can I use the OpenAI-compatible API with LangChain?",
-            "a": "Yes. Use ChatOpenAI with base_url=\"http://localhost:11434/v1\" and api_key=\"ollama\". This makes Ollama a drop-in replacement for OpenAI in any LangChain pipeline -- RAG chains, agents, and tools all work without modification. LangChain also has a dedicated ChatOllama class for Ollama-specific features."
+            "a": "Yes. Use ChatOpenAI with base_url=\"http://localhost:11434/v1\" and api_key=\"ollama\". Basic chat, streaming and embeddings calls usually work with only that change; tool calling, structured output and some other parameters depend on the model and server, so test your own chain. LangChain also has a dedicated ChatOllama class for Ollama-specific features."
           },
           {
             "q": "How do I use llama.cpp's llama-server as an OpenAI-compatible API?",
@@ -437,7 +437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (Documentation); [changelog](https://lmstudio.ai/changelog) (December 9, 2026)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (Documentation); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (release December 8, 2026)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (Documentation); [releases](https://github.com/ggml-org/llama.cpp/releases) (December 4, 2026)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (December 11, 2026); Aider: [repository](https://github.com/Aider-AI/aider) (May 22, 2026); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (May 15, 2026)"
         ]
       }
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Can I use the OpenAI-compatible API with LangChain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Use ChatOpenAI with base_url=\"http://localhost:11434/v1\" and api_key=\"ollama\". This makes Ollama a drop-in replacement for OpenAI in any LangChain pipeline -- RAG chains, agents, and tools all work without modification. LangChain also has a dedicated ChatOllama class for Ollama-specific features."
+            "text": "Yes. Use ChatOpenAI with base_url=\"http://localhost:11434/v1\" and api_key=\"ollama\". Basic chat, streaming and embeddings calls usually work with only that change; tool calling, structured output and some other parameters depend on the model and server, so test your own chain. LangChain also has a dedicated ChatOllama class for Ollama-specific features."
           }
         },
         {
@@ -850,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Da das Format gemeinsam genutzt wird, müssen Sie keine neue API lernen oder den Großteil Ihres Codes umschreiben.",
           "---",
-          "🔍 **Wussten Sie?** Das OpenAI-API-Format wird vielfach nachgebildet. Ollama, LM Studio, vLLM und llama.cpp dokumentieren OpenAI-kompatible Endpoints, und auch Anthropic und Google bieten Kompatibilitätsschichten an. Anthropic beschreibt seine Schicht als vor allem zum Testen und Vergleichen von Modellfähigkeiten gedacht und für die meisten Anwendungsfälle nicht als langfristige oder produktionsreife Lösung ([Quelle](https://platform.claude.com/docs/en/api/openai-sdk)); Google bezeichnet die Unterstützung der OpenAI-Bibliotheken als noch in der Beta ([Quelle](https://ai.google.dev/gemini-api/docs/openai)). Jede Implementierung deckt nur einen Teil des Formats ab; testen Sie daher die Parameter, auf die Sie sich verlassen."
+          "🔍 **Wussten Sie?** Das OpenAI-API-Format wird vielfach nachgebildet. Ollama, LM Studio, vLLM und llama.cpp dokumentieren OpenAI-kompatible Endpoints, und auch Anthropic und Google bieten Kompatibilitätsschichten an. Anthropic beschreibt seine Schicht als vor allem zum Testen und Vergleichen von Modellfähigkeiten gedacht und für die meisten Anwendungsfälle nicht als langfristige oder produktionsreife Lösung ([Quelle](https://platform.claude.com/docs/en/api/openai-sdk)); Google bezeichnet die Unterstützung der OpenAI-Bibliotheken als noch in der Beta ([Quelle](https://aistudio.google.com/docs/openai)). Jede Implementierung deckt nur einen Teil des Formats ab; testen Sie daher die Parameter, auf die Sie sich verlassen."
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-de.webp",
         "imageCaption": "Wechsel von OpenAI zu Ollama erfordert 2 Zeilen ändern -- base_url und api_key -- der Rest des Codes bleibt größtenteils gleich."
@@ -1041,11 +1041,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Den Platzhalter-Schlüssel für einen Schutz halten.** Ollama ignoriert den api_key-Wert, und LM Studio ignoriert ihn, solange die Authentifizierung aus ist; der Platzhalter schützt also nichts: Jeder, der den Port erreicht, kann den Server nutzen. Schalten Sie die Authentifizierung in LM Studio ein oder starten Sie vLLM bzw. llama-server mit `--api-key`, muss der echte Schlüssel oder Token gesendet werden.",
           "**Nicht realisieren, dass Modellname zählt.** Wenn Sie `/chat/completions` mit `model=\"gpt-4\"` aufrufen aber nur `llama3.2:3b` in Ollama gepullt haben, schlägt Request fehl. Verwenden Sie exakte Modellnamen von `ollama list`.",
-          "**Annehmen Ollama braucht Internet.** Das macht es nicht. API ist vollständig lokal. Aber wenn Ihr Python Code versucht, zuerst OpenAI Server zu erreichen (default), schlägt es fehl. Setzen Sie `base_url` immer explizit.",
+          "**Annehmen, Ollama brauche Internet.** Sobald ein Modell geladen ist, braucht die lokale API keine Internetverbindung. Wenn Ihr Python-Code aber zuerst die OpenAI-Server erreichen will (Standard), schlägt es fehl. Setzen Sie `base_url` immer explizit.",
           "**CORS Fehler vom Browser.** Wenn Sie Ollama von Browser-Skript aufrufen und CORS Fehler bekommen, hat Browser Request aus Sicherheit blockiert. Siehe [Lokale LLMs mit VS Code und Cursor](/local-llms/local-llms-with-vscode-cursor) für Editor-basierte Lösungen, die CORS umgehen.",
           "**Nicht stream=True setzen wenn Streaming erwartet.** Wenn Sie Token-für-Token Responses wollen, müssen Sie explizit `stream=True` setzen. Default wartet auf ganze Response.",
           "**Für alles ein 3B-Modell nutzen.** Viele Tutorials verwenden Llama 3.2 3B, weil es nur etwa 2,0 GB groß ist. Erlaubt Ihre Hardware es, probieren Sie `qwen3:8b` (5,2 GB Download) mit demselben API-Code. 3B-Modelle eignen sich vor allem, um die API-Anbindung zu testen.",
-          "**`OLLAMA_NUM_PARALLEL` für concurrent Requests nicht setzen.** Default verarbeitet Ollama einen Request aufs Mal. Für Multi-User Apps oder parallele Test Suites, setzen Sie `OLLAMA_NUM_PARALLEL=4` (oder höher) um concurrent API Calls zu handhaben. Ohne das, Requests queue und Latenz spikt.",
+          "**`OLLAMA_NUM_PARALLEL` für gleichzeitige Requests nicht setzen.** Standardmäßig bearbeitet Ollama pro Modell nur wenige parallele Requests. Für Multi-User-Apps oder parallele Test-Suites setzen Sie `OLLAMA_NUM_PARALLEL=4` (oder höher), um gleichzeitige API-Aufrufe zu bewältigen. Ohne das können Requests in der Warteschlange landen und die Latenz steigen.",
           "---",
           "⚠️ **Warnung:** Ollama API hat KEINE Authentifizierung by default. Wenn Sie es für Netzwerk freigeben (`OLLAMA_HOST=0.0.0.0`), jeder auf dem Netzwerk kann Requests senden, Modelle laden, und GPU Ressourcen verbrauchen. Für Multi-User oder Produktions Setups, stellen Sie Reverse Proxy (nginx, Caddy) mit Authentifizierung vor Ollama -- geben Sie Port 11434 niemals direkt an Internet frei."
         ]
@@ -1104,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Kann ich OpenAI-kompatible API mit LangChain nutzen?",
-            "a": "Ja. Nutzen Sie ChatOpenAI mit base_url=\"http://localhost:11434/v1\" und api_key=\"ollama\". Das macht Ollama Drop-in Replacement für OpenAI in jedem LangChain Pipeline -- RAG Chains, Agents, und Tools funktionieren ohne Änderung. LangChain hat auch dedizierte ChatOllama Klasse für Ollama-spezifische Features."
+            "a": "Ja. Nutzen Sie ChatOpenAI mit base_url=\"http://localhost:11434/v1\" und api_key=\"ollama\". Einfache Chat-, Streaming- und Embedding-Aufrufe funktionieren damit meist ohne weitere Änderung; Tool-Aufrufe, strukturierte Ausgaben und weitere Parameter hängen von Modell und Server ab, testen Sie daher Ihre eigene Kette. LangChain bietet zusätzlich die Klasse ChatOllama für Ollama-spezifische Funktionen."
           },
           {
             "q": "Wie nutze ich den llama-server von llama.cpp als OpenAI-kompatible API?",
@@ -1149,7 +1149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (Dokumentation); [changelog](https://lmstudio.ai/changelog) (9. Dezember 2026)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (Dokumentation); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (Release 8. Dezember 2026)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (Dokumentation); [releases](https://github.com/ggml-org/llama.cpp/releases) (4. Dezember 2026)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (11. Dezember 2026); Aider: [repository](https://github.com/Aider-AI/aider) (22. Mai 2026); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (15. Mai 2026)"
         ]
       }
@@ -1393,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Kann ich OpenAI-kompatible API mit LangChain nutzen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ja. Nutzen Sie ChatOpenAI mit base_url=\"http://localhost:11434/v1\" und api_key=\"ollama\". Das macht Ollama Drop-in Replacement für OpenAI in jedem LangChain Pipeline -- RAG Chains, Agents, und Tools funktionieren ohne Änderung. LangChain hat auch dedizierte ChatOllama Klasse für Ollama-spezifische Features."
+            "text": "Ja. Nutzen Sie ChatOpenAI mit base_url=\"http://localhost:11434/v1\" und api_key=\"ollama\". Einfache Chat-, Streaming- und Embedding-Aufrufe funktionieren damit meist ohne weitere Änderung; Tool-Aufrufe, strukturierte Ausgaben und weitere Parameter hängen von Modell und Server ab, testen Sie daher Ihre eigene Kette. LangChain bietet zusätzlich die Klasse ChatOllama für Ollama-spezifische Funktionen."
           }
         },
         {
@@ -1560,7 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Le format étant partagé, vous n'avez pas besoin d'apprendre une nouvelle API ni de réécrire l'essentiel de votre code.",
           "---",
-          "🔍 **Le saviez-vous ?** Le format de l'API OpenAI est largement imité. Ollama, LM Studio, vLLM et llama.cpp documentent des endpoints compatibles OpenAI, et Anthropic comme Google proposent aussi des couches de compatibilité. Anthropic décrit la sienne comme destinée avant tout à tester et comparer les capacités des modèles, et non comme une solution durable ou prête pour la production dans la plupart des cas ([source](https://platform.claude.com/docs/en/api/openai-sdk)) ; Google indique que la prise en charge des bibliothèques OpenAI est encore en bêta ([source](https://ai.google.dev/gemini-api/docs/openai)). Chaque implémentation ne couvre qu'une partie du format : testez les paramètres dont vous dépendez."
+          "🔍 **Le saviez-vous ?** Le format de l'API OpenAI est largement imité. Ollama, LM Studio, vLLM et llama.cpp documentent des endpoints compatibles OpenAI, et Anthropic comme Google proposent aussi des couches de compatibilité. Anthropic décrit la sienne comme destinée avant tout à tester et comparer les capacités des modèles, et non comme une solution durable ou prête pour la production dans la plupart des cas ([source](https://platform.claude.com/docs/en/api/openai-sdk)) ; Google indique que la prise en charge des bibliothèques OpenAI est encore en bêta ([source](https://aistudio.google.com/docs/openai)). Chaque implémentation ne couvre qu'une partie du format : testez les paramètres dont vous dépendez."
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-fr.webp",
         "imageCaption": "Passer d'OpenAI à Ollama nécessite de changer 2 lignes -- base_url et api_key -- le reste du code reste globalement le même."
@@ -1747,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Prendre la clé factice pour une protection.** Ollama ignore la valeur d'api_key, et LM Studio l'ignore tant que l'authentification est désactivée : la clé factice ne protège rien, et toute personne qui atteint le port peut utiliser le serveur. Si vous activez l'authentification de LM Studio ou lancez vLLM ou llama-server avec `--api-key`, la vraie clé ou le vrai jeton doit être envoyé.",
           "**Ne pas réaliser que le nom du modèle est important.** Si vous appelez `/chat/completions` avec `model=\"gpt-4\"` mais n'avez téléchargé que `llama3.2:3b` dans Ollama, la requête échouera. Utilisez les noms exacts de `ollama list`.",
-          "**Supposer qu'Ollama nécessite internet.** Ce n'est pas le cas. Mais si votre code Python tente d'abord d'atteindre les serveurs OpenAI, il échouera. Définissez toujours `base_url` explicitement.",
+          "**Supposer qu'Ollama nécessite internet.** Une fois un modèle téléchargé, l'API locale n'a pas besoin de connexion internet. Mais si votre code Python tente d'abord d'atteindre les serveurs OpenAI, il échouera. Définissez toujours `base_url` explicitement.",
           "**Erreurs CORS depuis le navigateur.** Si vous appelez Ollama depuis un script côté navigateur et obtenez une erreur CORS, le navigateur a bloqué la requête. Voir [LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) pour des solutions.",
           "**Ne pas définir stream=True pour le streaming.** Si vous souhaitez des réponses token par token, vous devez explicitement définir `stream=True`.",
           "**Supposer qu'il n'y a jamais d'authentification.** Ollama démarre généralement sans authentification, lié à localhost par défaut. Ajoutez un reverse proxy et une authentification si vous exposez l'API au-delà de localhost -- vLLM prend en charge l'authentification par clé API et LM Studio peut être exposé publiquement.",
@@ -1810,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Puis-je utiliser l'API compatible OpenAI avec LangChain ?",
-            "a": "Oui. Utilisez ChatOpenAI avec base_url=\"http://localhost:11434/v1\" et api_key=\"ollama\". Cela fait d'Ollama un remplacement direct d'OpenAI dans tout pipeline LangChain -- les chaînes RAG, agents et outils fonctionnent sans modification."
+            "a": "Oui. Utilisez ChatOpenAI avec base_url=\"http://localhost:11434/v1\" et api_key=\"ollama\". Les appels simples de chat, de streaming et d'embeddings fonctionnent en général avec ce seul changement ; l'appel d'outils, les sorties structurées et d'autres paramètres dépendent du modèle et du serveur, testez donc votre propre chaîne. LangChain propose aussi une classe ChatOllama dédiée pour les fonctions propres à Ollama."
           },
           {
             "q": "Comment utiliser le llama-server de llama.cpp comme API compatible OpenAI ?",
@@ -1852,7 +1852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (documentation); [changelog](https://lmstudio.ai/changelog) (9 décembre 2026)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (documentation); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (version 8 décembre 2026)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (documentation); [releases](https://github.com/ggml-org/llama.cpp/releases) (4 décembre 2026)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (11 décembre 2026); Aider: [repository](https://github.com/Aider-AI/aider) (22 mai 2026); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (15 mai 2026)"
         ]
       }
@@ -2026,7 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Puis-je utiliser l'API compatible OpenAI avec LangChain ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui. Utilisez ChatOpenAI avec base_url=\"http://localhost:11434/v1\" et api_key=\"ollama\". Cela fait d'Ollama un remplacement direct d'OpenAI dans tout pipeline LangChain -- les chaînes RAG, agents et outils fonctionnent sans modification."
+            "text": "Oui. Utilisez ChatOpenAI avec base_url=\"http://localhost:11434/v1\" et api_key=\"ollama\". Les appels simples de chat, de streaming et d'embeddings fonctionnent en général avec ce seul changement ; l'appel d'outils, les sorties structurées et d'autres paramètres dépendent du modèle et du serveur, testez donc votre propre chaîne. LangChain propose aussi une classe ChatOllama dédiée pour les fonctions propres à Ollama."
           }
         },
         {
@@ -2262,7 +2262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "形式が共有されているため、新しいAPIを学んだりコードの大部分を書き直したりする必要はありません。",
           "---",
-          "🔍 **豆知識：** OpenAI APIの形式は広く模倣されています。Ollama、LM Studio、vLLM、llama.cppはOpenAI互換エンドポイントを文書化しており、AnthropicとGoogleも互換レイヤーを提供しています。Anthropicは自社のレイヤーを、主にモデルの能力をテスト・比較するためのもので、多くの用途では長期的・本番向けの解決策とは見なされないと説明しています（[出典](https://platform.claude.com/docs/en/api/openai-sdk)）。GoogleはOpenAIライブラリのサポートをまだベータ版としています（[出典](https://ai.google.dev/gemini-api/docs/openai)）。どの実装もフォーマットの一部にしか対応していないため、依存するパラメータは必ず試してください。"
+          "🔍 **豆知識：** OpenAI APIの形式は広く模倣されています。Ollama、LM Studio、vLLM、llama.cppはOpenAI互換エンドポイントを文書化しており、AnthropicとGoogleも互換レイヤーを提供しています。Anthropicは自社のレイヤーを、主にモデルの能力をテスト・比較するためのもので、多くの用途では長期的・本番向けの解決策とは見なされないと説明しています（[出典](https://platform.claude.com/docs/en/api/openai-sdk)）。GoogleはOpenAIライブラリのサポートをまだベータ版としています（[出典](https://aistudio.google.com/docs/openai)）。どの実装もフォーマットの一部にしか対応していないため、依存するパラメータは必ず試してください。"
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-ja.webp",
         "imageCaption": "OpenAIからOllamaへの切り替えに必要な変更は2行のみ -- base_urlとapi_key。他のコードはすべてそのまま。"
@@ -2449,7 +2449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**ダミーのキーを防御と考えてしまう。** Ollamaはapi_keyの値を無視し、LM Studioも認証がオフの間は無視します。ダミーのキーは何も守りません。ポートに到達できる人は誰でもサーバーを使えます。LM Studioの認証をオンにした場合や、vLLM・llama-serverを`--api-key`付きで起動した場合は、本物のキーまたはトークンを送る必要があります。",
           "**モデル名が重要であることに気づかない。** `model=\"gpt-4\"`で呼び出してもOllamaに`llama3.2:3b`しかプルされていなければリクエストは失敗します。`ollama list`から正確なモデル名を使用してください。",
-          "**OllamaがインターネットをN必要とすると思い込む。** 不要です。ただしPythonコードがデフォルトでOpenAIのサーバーに接続しようとすると失敗します。`base_url`は必ず明示的に設定してください。",
+          "**Ollamaにインターネットが必要だと思い込む。** モデルを取得したあとは、ローカルAPIにインターネット接続は不要です。ただしPythonコードがデフォルトでOpenAIのサーバーに接続しようとすると失敗します。`base_url`は必ず明示的に設定してください。",
           "**ブラウザからのCORSエラー。** ブラウザ側スクリプトからOllamaを呼び出してCORSエラーが出た場合、セキュリティ上ブロックされています。[VS Code・CursorでのローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor)でエディタベースの解決策を参照。",
           "**ストリーミング時にstream=Trueを設定しない。** token単位のレスポンスには`stream=True`を明示的に設定する必要があります。デフォルトは完全なレスポンスを待ちます。",
           "**認証が常にないと思い込む。** Ollamaは通常、認証なしでlocalhostにバインドされた状態で起動します。localhostを超えて公開する場合はリバースプロキシと認証を追加してください。vLLMはAPIキー認証に対応しており、LM Studioは公開設定も可能です。",
@@ -2512,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "OpenAI互換APIはLangChainで使えますか？",
-            "a": "はい。ChatOpenAIにbase_url=\"http://localhost:11434/v1\"を設定するだけです。LangChainにはOllama専用のChatOllamaクラスもあります。"
+            "a": "はい。ChatOpenAIにbase_url=\"http://localhost:11434/v1\"とapi_key=\"ollama\"を設定します。基本的なチャット、ストリーミング、埋め込みの呼び出しは、多くの場合この変更だけで動作します。ツール呼び出し、構造化出力、その他のパラメータはモデルとサーバーに依存するため、ご自身のチェーンで試してください。LangChainにはOllama固有の機能向けにChatOllamaクラスもあります。"
           },
           {
             "q": "llama.cppのllama-serverをOpenAI互換APIとして使うには？",
@@ -2554,7 +2554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (ドキュメント); [changelog](https://lmstudio.ai/changelog) (2026年12月9日)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (ドキュメント); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (リリース 2026年12月8日)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (ドキュメント); [releases](https://github.com/ggml-org/llama.cpp/releases) (2026年12月4日)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (2026年12月11日); Aider: [repository](https://github.com/Aider-AI/aider) (2026年5月22日); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (2026年5月15日)"
         ]
       }
@@ -2727,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "OpenAI互換APIはLangChainで使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい。ChatOpenAIにbase_url=\"http://localhost:11434/v1\"を設定するだけです。LangChainにはOllama専用のChatOllamaクラスもあります。"
+            "text": "はい。ChatOpenAIにbase_url=\"http://localhost:11434/v1\"とapi_key=\"ollama\"を設定します。基本的なチャット、ストリーミング、埋め込みの呼び出しは、多くの場合この変更だけで動作します。ツール呼び出し、構造化出力、その他のパラメータはモデルとサーバーに依存するため、ご自身のチェーンで試してください。LangChainにはOllama固有の機能向けにChatOllamaクラスもあります。"
           }
         },
         {
@@ -2963,7 +2963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "由于格式共享，您无需学习新API或重写大部分代码。",
           "---",
-          "🔍 **你知道吗？** OpenAI API 格式被广泛模仿。Ollama、LM Studio、vLLM 和 llama.cpp 都在文档中说明了 OpenAI 兼容端点，Anthropic 和 Google 也提供兼容层。Anthropic 表示其兼容层主要用于测试和比较模型能力，对大多数用例而言并不是长期或可用于生产的方案（[来源](https://platform.claude.com/docs/en/api/openai-sdk)）；Google 表示其对 OpenAI 库的支持仍处于测试阶段（[来源](https://ai.google.dev/gemini-api/docs/openai)）。每种实现都只覆盖该格式的一部分，请测试你依赖的参数。"
+          "🔍 **你知道吗？** OpenAI API 格式被广泛模仿。Ollama、LM Studio、vLLM 和 llama.cpp 都在文档中说明了 OpenAI 兼容端点，Anthropic 和 Google 也提供兼容层。Anthropic 表示其兼容层主要用于测试和比较模型能力，对大多数用例而言并不是长期或可用于生产的方案（[来源](https://platform.claude.com/docs/en/api/openai-sdk)）；Google 表示其对 OpenAI 库的支持仍处于测试阶段（[来源](https://aistudio.google.com/docs/openai)）。每种实现都只覆盖该格式的一部分，请测试你依赖的参数。"
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-zh.webp",
         "imageCaption": "从OpenAI切换到Ollama只需修改2行——base_url和api_key——其他所有代码保持不变。"
@@ -3150,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**把占位密钥当成保护。** Ollama 会忽略 api_key 的值，LM Studio 在身份验证关闭时也会忽略，因此占位密钥起不到任何保护作用：能访问该端口的人都可以使用这个服务器。如果你打开了 LM Studio 的身份验证，或用 `--api-key` 启动 vLLM 或 llama-server，就必须发送真实的密钥或令牌。",
           "**没意识到模型名称很重要。** 如果您用`model=\"gpt-4\"`调用但Ollama只有`llama3.2:3b`，请求将失败。使用`ollama list`中的确切模型名称。",
-          "**认为Ollama需要联网。** 不需要。但如果您的Python代码默认尝试连接OpenAI服务器，它会失败。请始终明确设置`base_url`。",
+          "**认为Ollama需要联网。** 模型拉取完成后，本地API不需要联网。但如果您的Python代码默认尝试连接OpenAI服务器，它会失败。请始终明确设置`base_url`。",
           "**浏览器CORS错误。** 从浏览器端脚本调用Ollama出现CORS错误时，表示浏览器出于安全原因阻止了请求。参见[VS Code和Cursor使用本地LLM](/zh/local-llms/local-llms-with-vscode-cursor)了解基于编辑器的解决方案。",
           "**期望流式传输时未设置stream=True。** 如需逐token响应，必须显式设置`stream=True`。默认情况下等待完整响应。",
           "**认为完全不存在身份验证。** Ollama通常在无身份验证的情况下启动，默认绑定到localhost。如果要将其暴露到localhost之外，请添加反向代理和身份验证——vLLM支持API密钥认证，LM Studio也可以配置为公开访问。",
@@ -3213,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "可以在LangChain中使用OpenAI兼容API吗？",
-            "a": "可以。使用ChatOpenAI并设置base_url=\"http://localhost:11434/v1\"。LangChain还有专用的ChatOllama类。"
+            "a": "可以。使用 ChatOpenAI 并设置 base_url=\"http://localhost:11434/v1\" 和 api_key=\"ollama\"。基本的聊天、流式传输和嵌入调用通常只需这一处更改即可工作；工具调用、结构化输出和其他一些参数取决于模型和服务器，请测试你自己的链。LangChain 还提供专用的 ChatOllama 类，用于 Ollama 特有的功能。"
           },
           {
             "q": "如何把 llama.cpp 的 llama-server 用作 OpenAI 兼容 API？",
@@ -3255,7 +3255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (文档); [changelog](https://lmstudio.ai/changelog) (2026年12月9日)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (文档); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (版本 2026年12月8日)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (文档); [releases](https://github.com/ggml-org/llama.cpp/releases) (2026年12月4日)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (2026年12月11日); Aider: [repository](https://github.com/Aider-AI/aider) (2026年5月22日); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (2026年5月15日)"
         ]
       }
@@ -3428,7 +3428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "可以在LangChain中使用OpenAI兼容API吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "可以。使用ChatOpenAI并设置base_url=\"http://localhost:11434/v1\"。LangChain还有专用的ChatOllama类。"
+            "text": "可以。使用 ChatOpenAI 并设置 base_url=\"http://localhost:11434/v1\" 和 api_key=\"ollama\"。基本的聊天、流式传输和嵌入调用通常只需这一处更改即可工作；工具调用、结构化输出和其他一些参数取决于模型和服务器，请测试你自己的链。LangChain 还提供专用的 ChatOllama 类，用于 Ollama 特有的功能。"
           }
         },
         {
@@ -3666,7 +3666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Como el formato es compartido, no necesitas aprender una nueva API ni reescribir la mayor parte de tu código.",
           "---",
-          "🔍 **¿Sabías que?** El formato de la API de OpenAI se imita ampliamente. Ollama, LM Studio, vLLM y llama.cpp documentan endpoints compatibles con OpenAI, y Anthropic y Google también ofrecen capas de compatibilidad. Anthropic describe la suya como pensada sobre todo para probar y comparar capacidades de modelos, y no como una solución a largo plazo ni lista para producción en la mayoría de los casos ([fuente](https://platform.claude.com/docs/en/api/openai-sdk)); Google indica que su soporte de las bibliotecas de OpenAI sigue en beta ([fuente](https://ai.google.dev/gemini-api/docs/openai)). Cada implementación cubre solo una parte del formato: prueba los parámetros de los que dependes."
+          "🔍 **¿Sabías que?** El formato de la API de OpenAI se imita ampliamente. Ollama, LM Studio, vLLM y llama.cpp documentan endpoints compatibles con OpenAI, y Anthropic y Google también ofrecen capas de compatibilidad. Anthropic describe la suya como pensada sobre todo para probar y comparar capacidades de modelos, y no como una solución a largo plazo ni lista para producción en la mayoría de los casos ([fuente](https://platform.claude.com/docs/en/api/openai-sdk)); Google indica que su soporte de las bibliotecas de OpenAI sigue en beta ([fuente](https://aistudio.google.com/docs/openai)). Cada implementación cubre solo una parte del formato: prueba los parámetros de los que dependes."
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-es.webp",
         "imageCaption": "Cambiar de OpenAI a Ollama requiere modificar 2 líneas -- base_url y api_key -- el resto del código permanece prácticamente igual."
@@ -3857,11 +3857,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Tomar la clave de relleno por una protección.** Ollama ignora el valor de api_key, y LM Studio lo ignora mientras la autenticación está desactivada, así que la clave de relleno no protege nada: cualquiera que alcance el puerto puede usar el servidor. Si activas la autenticación de LM Studio o inicias vLLM o llama-server con `--api-key`, hay que enviar la clave o el token real.",
           "**No darse cuenta de que el nombre del modelo importa.** Si llamas a `/chat/completions` con `model=\"gpt-4\"` pero solo has descargado `llama3.2:3b` en Ollama, la petición fallará. Usa los nombres exactos de modelo de `ollama list`.",
-          "**Asumir que Ollama necesita internet.** No lo necesita. La API es completamente local. Pero si tu código Python intenta conectarse primero a los servidores de OpenAI (por defecto), fallará. Establece siempre `base_url` explícitamente.",
+          "**Asumir que Ollama necesita internet.** Una vez descargado un modelo, la API local no necesita conexión a internet. Pero si tu código Python intenta conectarse primero a los servidores de OpenAI (por defecto), fallará. Establece siempre `base_url` explícitamente.",
           "**Errores CORS desde el navegador.** Si llamas a Ollama desde un script del lado del navegador y obtienes un error CORS, significa que el navegador bloqueó la petición por seguridad. Consulta [LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) para soluciones basadas en editores que evitan CORS.",
           "**No establecer stream=True cuando se espera streaming.** Si quieres respuestas token a token, debes establecer explícitamente `stream=True` en la petición. Por defecto, espera la respuesta completa.",
           "**Usar un modelo de 3B para todo.** Muchos tutoriales usan Llama 3.2 3B porque se descarga en unos 2.0 GB. Si tu hardware lo permite, prueba `qwen3:8b` (5.2 GB de descarga) con el mismo código de API. Usa los modelos de 3B sobre todo para probar la integración.",
-          "**No establecer `OLLAMA_NUM_PARALLEL` para peticiones concurrentes.** Por defecto, Ollama procesa una petición a la vez. Para apps multiusuario o suites de pruebas paralelas, establece `OLLAMA_NUM_PARALLEL=4` (o más) para manejar llamadas de API concurrentes. Sin esto, las peticiones se encolan y la latencia aumenta.",
+          "**No establecer `OLLAMA_NUM_PARALLEL` para peticiones concurrentes.** Por defecto, Ollama atiende pocas peticiones en paralelo por modelo. Para apps multiusuario o suites de pruebas paralelas, establece `OLLAMA_NUM_PARALLEL=4` (o más) para manejar llamadas de API concurrentes. Sin esto, las peticiones pueden encolarse y la latencia puede aumentar.",
           "---",
           "⚠️ **Advertencia:** La API de Ollama NO tiene autenticación por defecto. Si la expones a tu red (`OLLAMA_HOST=0.0.0.0`), cualquier persona en esa red puede enviar peticiones, cargar modelos y consumir recursos de GPU. Para configuraciones multiusuario o de producción, coloca un reverse proxy (nginx, Caddy) con autenticación delante de Ollama — nunca expongas el puerto 11434 directamente a internet."
         ]
@@ -3920,7 +3920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Puedo usar la API compatible con OpenAI con LangChain?",
-            "a": "Sí. Usa ChatOpenAI con base_url=\"http://localhost:11434/v1\" y api_key=\"ollama\". Esto convierte a Ollama en un reemplazo directo de OpenAI en cualquier pipeline de LangChain -- las cadenas RAG, agentes y herramientas funcionan sin modificación. LangChain también tiene una clase ChatOllama dedicada para características específicas de Ollama."
+            "a": "Sí. Usa ChatOpenAI con base_url=\"http://localhost:11434/v1\" y api_key=\"ollama\". Las llamadas básicas de chat, streaming y embeddings suelen funcionar solo con ese cambio; las llamadas a herramientas, la salida estructurada y otros parámetros dependen del modelo y del servidor, así que prueba tu propia cadena. LangChain también tiene una clase ChatOllama dedicada para funciones específicas de Ollama."
           },
           {
             "q": "¿Cómo uso el llama-server de llama.cpp como API compatible con OpenAI?",
@@ -3965,7 +3965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (documentación); [changelog](https://lmstudio.ai/changelog) (9 de diciembre de 2026)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (documentación); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (versión 8 de diciembre de 2026)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (documentación); [releases](https://github.com/ggml-org/llama.cpp/releases) (4 de diciembre de 2026)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (11 de diciembre de 2026); Aider: [repository](https://github.com/Aider-AI/aider) (22 de mayo de 2026); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (15 de mayo de 2026)"
         ]
       }
@@ -4141,7 +4141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Puedo usar la API compatible con OpenAI con LangChain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Usa ChatOpenAI con base_url=\"http://localhost:11434/v1\" y api_key=\"ollama\". Esto convierte a Ollama en un reemplazo directo de OpenAI en cualquier pipeline de LangChain -- las cadenas RAG, agentes y herramientas funcionan sin modificación. LangChain también tiene una clase ChatOllama dedicada para características específicas de Ollama."
+            "text": "Sí. Usa ChatOpenAI con base_url=\"http://localhost:11434/v1\" y api_key=\"ollama\". Las llamadas básicas de chat, streaming y embeddings suelen funcionar solo con ese cambio; las llamadas a herramientas, la salida estructurada y otros parámetros dependen del modelo y del servidor, así que prueba tu propia cadena. LangChain también tiene una clase ChatOllama dedicada para funciones específicas de Ollama."
           }
         },
         {
@@ -4377,7 +4377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "بما أن التنسيق مشترك، فلا حاجة لتعلّم واجهة جديدة أو إعادة كتابة معظم شيفرتك.",
           "---",
-          "🔍 **هل تعلم؟** صيغة OpenAI API تُقلَّد على نطاق واسع. يوثّق Ollama وLM Studio وvLLM وllama.cpp نقاط نهاية متوافقة مع OpenAI، وتقدّم Anthropic وGoogle طبقات توافق أيضًا. تصف Anthropic طبقتها بأنها مخصّصة أساسًا لاختبار قدرات النماذج ومقارنتها، وأنها لا تُعدّ حلًا طويل الأمد أو جاهزًا للإنتاج في معظم الحالات ([المصدر](https://platform.claude.com/docs/en/api/openai-sdk))؛ وتذكر Google أن دعمها لمكتبات OpenAI لا يزال في مرحلة تجريبية ([المصدر](https://ai.google.dev/gemini-api/docs/openai)). يغطي كل تطبيق جزءًا من الصيغة فقط، فاختبر المعاملات التي تعتمد عليها."
+          "🔍 **هل تعلم؟** صيغة OpenAI API تُقلَّد على نطاق واسع. يوثّق Ollama وLM Studio وvLLM وllama.cpp نقاط نهاية متوافقة مع OpenAI، وتقدّم Anthropic وGoogle طبقات توافق أيضًا. تصف Anthropic طبقتها بأنها مخصّصة أساسًا لاختبار قدرات النماذج ومقارنتها، وأنها لا تُعدّ حلًا طويل الأمد أو جاهزًا للإنتاج في معظم الحالات ([المصدر](https://platform.claude.com/docs/en/api/openai-sdk))؛ وتذكر Google أن دعمها لمكتبات OpenAI لا يزال في مرحلة تجريبية ([المصدر](https://aistudio.google.com/docs/openai)). يغطي كل تطبيق جزءًا من الصيغة فقط، فاختبر المعاملات التي تعتمد عليها."
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-ar.webp",
         "imageCaption": "يتطلب التبديل من OpenAI إلى Ollama تعديل سطرين -- base_url و api_key -- وتبقى بقية الشيفرة كما هي في الغالب."
@@ -4568,11 +4568,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**اعتبار المفتاح البديل حماية.** يتجاهل Ollama قيمة api_key، ويتجاهلها LM Studio ما دامت المصادقة معطّلة، لذا لا يحمي المفتاح البديل شيئًا: فكل من يستطيع الوصول إلى المنفذ يمكنه استخدام الخادم. وإذا فعّلت المصادقة في LM Studio أو شغّلت vLLM أو llama-server مع `--api-key`، فيجب إرسال المفتاح أو الرمز الحقيقي.",
           "**عدم إدراك أن اسم النموذج مهم.** إذا استدعيت `/chat/completions` بـ `model=\"gpt-4\"` بينما لم تنزّل سوى `llama3.2:3b` في Ollama، سيفشل الطلب. استخدم أسماء النماذج الدقيقة من `ollama list`.",
-          "**افتراض أن Ollama يحتاج إلى الإنترنت.** لا يحتاج إليه. الواجهة محلية بالكامل. لكن إذا حاولت شيفرة Python لديك الاتصال بخوادم OpenAI أولاً (افتراضياً)، فستفشل. عيّن `base_url` صراحةً دائماً.",
+          "**افتراض أن Ollama يحتاج إلى الإنترنت.** بعد سحب النموذج لا تحتاج الواجهة المحلية إلى اتصال بالإنترنت. لكن إذا حاولت شيفرة Python لديك الاتصال بخوادم OpenAI أولاً (افتراضياً)، فستفشل. عيّن `base_url` صراحةً دائماً.",
           "**أخطاء CORS من المتصفح.** إذا استدعيت Ollama من نص برمجي على جانب المتصفح وحصلت على خطأ CORS، فهذا يعني أن المتصفح حظر الطلب لأسباب أمنية. اطّلع على [نماذج LLM المحلية مع VS Code و Cursor](/ar/local-llms/local-llms-with-vscode-cursor) للحصول على حلول قائمة على المحرر تتجاوز CORS.",
           "**عدم تعيين stream=True عند توقّع البث المتدفق.** إذا أردت استجابات token بـ token، فيجب أن تعيّن `stream=True` صراحةً في الطلب. افتراضياً، ينتظر الاستجابة الكاملة.",
           "**استخدام نموذج 3B لكل شيء.** تستخدم كثير من الدروس Llama 3.2 3B لأن حجم تنزيله نحو 2.0 GB. إن سمح عتادك فجرّب `qwen3:8b` (حجم التنزيل 5.2 GB) بكود API نفسه. واستخدم نماذج 3B أساسًا لاختبار تكامل الواجهة.",
-          "**عدم تعيين `OLLAMA_NUM_PARALLEL` للطلبات المتزامنة.** افتراضياً، يعالج Ollama طلباً واحداً في كل مرة. للتطبيقات متعددة المستخدمين أو مجموعات الاختبار المتوازية، عيّن `OLLAMA_NUM_PARALLEL=4` (أو أكثر) للتعامل مع استدعاءات الواجهة المتزامنة. بدون ذلك، تُصطفّ الطلبات ويزداد زمن الاستجابة.",
+          "**عدم تعيين `OLLAMA_NUM_PARALLEL` للطلبات المتزامنة.** افتراضياً، يعالج Ollama عدداً قليلاً من الطلبات المتوازية لكل نموذج. للتطبيقات متعددة المستخدمين أو مجموعات الاختبار المتوازية، عيّن `OLLAMA_NUM_PARALLEL=4` (أو أكثر) للتعامل مع استدعاءات الواجهة المتزامنة. بدون ذلك، قد تُصطفّ الطلبات وقد يرتفع زمن الاستجابة.",
           "---",
           "⚠️ **تحذير:** لا تملك واجهة Ollama أي مصادقة افتراضياً. إذا كشفتها لشبكتك (`OLLAMA_HOST=0.0.0.0`)، فيمكن لأي شخص على تلك الشبكة إرسال الطلبات وتحميل النماذج واستهلاك موارد GPU. للإعدادات متعددة المستخدمين أو الإنتاجية، ضع reverse proxy (nginx أو Caddy) مع مصادقة أمام Ollama — لا تكشف المنفذ 11434 مباشرة للإنترنت أبداً."
         ]
@@ -4631,7 +4631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يمكنني استخدام الواجهة المتوافقة مع OpenAI مع LangChain؟",
-            "a": "نعم. استخدم ChatOpenAI مع base_url=\"http://localhost:11434/v1\" و api_key=\"ollama\". يحوّل ذلك Ollama إلى بديل مباشر لـ OpenAI في أي خط معالجة في LangChain -- تعمل سلاسل RAG والوكلاء والأدوات دون تعديل. كما يملك LangChain فئة ChatOllama مخصصة لميزات Ollama المحددة."
+            "a": "نعم. استخدم ChatOpenAI مع base_url=\"http://localhost:11434/v1\" وapi_key=\"ollama\". تعمل استدعاءات المحادثة الأساسية والبث والتضمينات عادةً بهذا التغيير وحده؛ أما استدعاء الأدوات والمخرجات المنظّمة وبعض المعاملات الأخرى فتعتمد على النموذج والخادم، فاختبر سلسلتك الخاصة. ولدى LangChain أيضًا فئة ChatOllama مخصصة لميزات Ollama الخاصة."
           },
           {
             "q": "كيف أستخدم llama-server من llama.cpp كواجهة متوافقة مع OpenAI؟",
@@ -4676,7 +4676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (الوثائق); [changelog](https://lmstudio.ai/changelog) (9 ديسمبر 2026)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (الوثائق); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (الإصدار 8 ديسمبر 2026)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (الوثائق); [releases](https://github.com/ggml-org/llama.cpp/releases) (4 ديسمبر 2026)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (11 ديسمبر 2026); Aider: [repository](https://github.com/Aider-AI/aider) (22 مايو 2026); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (15 مايو 2026)"
         ]
       }
@@ -4853,7 +4853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "هل يمكنني استخدام الواجهة المتوافقة مع OpenAI مع LangChain؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "نعم. استخدم ChatOpenAI مع base_url=\"http://localhost:11434/v1\" و api_key=\"ollama\". يحوّل ذلك Ollama إلى بديل مباشر لـ OpenAI في أي خط معالجة في LangChain -- تعمل سلاسل RAG والوكلاء والأدوات دون تعديل. كما يملك LangChain فئة ChatOllama مخصصة لميزات Ollama المحددة."
+            "text": "نعم. استخدم ChatOpenAI مع base_url=\"http://localhost:11434/v1\" وapi_key=\"ollama\". تعمل استدعاءات المحادثة الأساسية والبث والتضمينات عادةً بهذا التغيير وحده؛ أما استدعاء الأدوات والمخرجات المنظّمة وبعض المعاملات الأخرى فتعتمد على النموذج والخادم، فاختبر سلسلتك الخاصة. ولدى LangChain أيضًا فئة ChatOllama مخصصة لميزات Ollama الخاصة."
           }
         },
         {
@@ -5180,7 +5180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Posso usar a API compatível com OpenAI com o LangChain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. Use ChatOpenAI com base_url=\"http://localhost:11434/v1\" e api_key=\"ollama\". O LangChain também tem uma classe ChatOllama dedicada para recursos específicos do Ollama."
+            "text": "Sim. Use ChatOpenAI com base_url=\"http://localhost:11434/v1\" e api_key=\"ollama\". Chamadas básicas de chat, streaming e embeddings costumam funcionar só com essa mudança; chamada de ferramentas, saída estruturada e outros parâmetros dependem do modelo e do servidor, então teste a sua própria cadeia. O LangChain também tem uma classe ChatOllama dedicada para recursos específicos do Ollama."
           }
         },
         {
@@ -5332,7 +5332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "Como o formato é compartilhado, você não precisa aprender uma API nova nem reescrever a maior parte do código.",
           "---",
-          "🔍 **Você sabia?** O formato da API da OpenAI é amplamente imitado. Ollama, LM Studio, vLLM e llama.cpp documentam endpoints compatíveis com OpenAI, e Anthropic e Google também oferecem camadas de compatibilidade. A Anthropic descreve a sua como voltada principalmente a testar e comparar capacidades de modelos, e não como uma solução de longo prazo ou pronta para produção na maioria dos casos ([fonte](https://platform.claude.com/docs/en/api/openai-sdk)); o Google diz que o suporte às bibliotecas da OpenAI ainda está em beta ([fonte](https://ai.google.dev/gemini-api/docs/openai)). Cada implementação cobre só uma parte do formato; teste os parâmetros dos quais você depende."
+          "🔍 **Você sabia?** O formato da API da OpenAI é amplamente imitado. Ollama, LM Studio, vLLM e llama.cpp documentam endpoints compatíveis com OpenAI, e Anthropic e Google também oferecem camadas de compatibilidade. A Anthropic descreve a sua como voltada principalmente a testar e comparar capacidades de modelos, e não como uma solução de longo prazo ou pronta para produção na maioria dos casos ([fonte](https://platform.claude.com/docs/en/api/openai-sdk)); o Google diz que o suporte às bibliotecas da OpenAI ainda está em beta ([fonte](https://aistudio.google.com/docs/openai)). Cada implementação cobre só uma parte do formato; teste os parâmetros dos quais você depende."
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-pt.webp",
         "imageCaption": "Trocar a OpenAI pelo Ollama exige mudar 2 linhas -- base_url e api_key -- e o restante do código continua praticamente igual."
@@ -5529,11 +5529,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Tratar a chave de preenchimento como proteção.** O Ollama ignora o valor de api_key, e o LM Studio o ignora enquanto a autenticação está desativada, então a chave de preenchimento não protege nada: qualquer pessoa que alcance a porta pode usar o servidor. Se você ativar a autenticação do LM Studio ou iniciar vLLM ou llama-server com `--api-key`, a chave ou o token real precisa ser enviado.",
           "**Não perceber que o nome do modelo importa.** Se você chamar `/chat/completions` com `model=\"gpt-4\"` mas só tiver baixado `llama3.2:3b` no Ollama, a requisição falha. Use os nomes exatos de `ollama list`.",
-          "**Achar que o Ollama precisa de internet.** Não precisa. A API é totalmente local. Mas se o seu código Python tentar primeiro os servidores da OpenAI (o padrão), vai falhar. Sempre defina `base_url` explicitamente.",
+          "**Achar que o Ollama precisa de internet.** Depois que um modelo é baixado, a API local não precisa de conexão com a internet. Mas se o seu código Python tentar primeiro os servidores da OpenAI (o padrão), vai falhar. Sempre defina `base_url` explicitamente.",
           "**Erros de CORS no navegador.** Se você chama o Ollama de um script no navegador e recebe um erro de CORS, o navegador bloqueou a requisição por segurança. Veja [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) para soluções baseadas em editor que evitam o CORS.",
           "**Não definir stream=True quando espera streaming.** Para receber respostas token a token, você precisa definir `stream=True` explicitamente. Por padrão, a chamada espera a resposta completa.",
           "**Usar um modelo 3B para tudo.** Muitos tutoriais usam o Llama 3.2 3B porque o download é de cerca de 2.0 GB. Se o seu hardware permitir, experimente `qwen3:8b` (download de 5.2 GB) com o mesmo código de API. Use modelos 3B principalmente para testar a integração com a API.",
-          "**Não definir `OLLAMA_NUM_PARALLEL` para requisições simultâneas.** Por padrão, o Ollama processa uma requisição por vez. Para apps multiusuário ou suítes de teste paralelas, defina `OLLAMA_NUM_PARALLEL=4` (ou mais) para atender chamadas simultâneas de API. Sem isso, as requisições entram em fila e a latência aumenta.",
+          "**Não definir `OLLAMA_NUM_PARALLEL` para requisições simultâneas.** Por padrão, o Ollama atende poucas requisições paralelas por modelo. Para apps multiusuário ou suítes de teste paralelas, defina `OLLAMA_NUM_PARALLEL=4` (ou mais) para atender chamadas simultâneas de API. Sem isso, as requisições podem entrar em fila e a latência pode aumentar.",
           "---",
           "⚠️ **Aviso:** a API do Ollama NÃO tem autenticação por padrão. Se você a expuser à sua rede (`OLLAMA_HOST=0.0.0.0`), qualquer pessoa nessa rede pode enviar requisições, carregar modelos e consumir recursos de GPU. Para configurações multiusuário ou de produção, coloque um proxy reverso (nginx, Caddy) com autenticação na frente do Ollama -- nunca exponha a porta 11434 diretamente à internet."
         ]
@@ -5592,7 +5592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Posso usar a API compatível com OpenAI com o LangChain?",
-            "a": "Sim. Use ChatOpenAI com base_url=\"http://localhost:11434/v1\" e api_key=\"ollama\". O LangChain também tem uma classe ChatOllama dedicada para recursos específicos do Ollama."
+            "a": "Sim. Use ChatOpenAI com base_url=\"http://localhost:11434/v1\" e api_key=\"ollama\". Chamadas básicas de chat, streaming e embeddings costumam funcionar só com essa mudança; chamada de ferramentas, saída estruturada e outros parâmetros dependem do modelo e do servidor, então teste a sua própria cadeia. O LangChain também tem uma classe ChatOllama dedicada para recursos específicos do Ollama."
           },
           {
             "q": "Como uso o llama-server do llama.cpp como API compatível com OpenAI?",
@@ -5637,7 +5637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (documentação); [changelog](https://lmstudio.ai/changelog) (9 de dezembro de 2026)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (documentação); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (versão 8 de dezembro de 2026)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (documentação); [releases](https://github.com/ggml-org/llama.cpp/releases) (4 de dezembro de 2026)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (11 de dezembro de 2026); Aider: [repository](https://github.com/Aider-AI/aider) (22 de maio de 2026); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (15 de maio de 2026)"
         ]
       }
@@ -5774,7 +5774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "```\n{\n  \"choices\": [{\"message\": {\"content\": \"...\"}}],\n  \"usage\": {\"prompt_tokens\": 10, \"completion_tokens\": 20}\n}\n```",
           "형식을 공유하기 때문에 새로운 API를 배울 필요도, 코드 대부분을 다시 작성할 필요도 없습니다.",
           "---",
-          "🔍 **알고 계셨습니까?** OpenAI API 형식은 널리 모방되고 있습니다. Ollama, LM Studio, vLLM, llama.cpp는 OpenAI 호환 엔드포인트를 문서화하고 있으며 Anthropic과 Google도 호환 계층을 제공합니다. Anthropic은 자사 계층이 주로 모델 기능을 테스트하고 비교하기 위한 것이며 대부분의 용도에서 장기적이거나 프로덕션에 적합한 솔루션으로 간주되지 않는다고 설명합니다([출처](https://platform.claude.com/docs/en/api/openai-sdk)). Google은 OpenAI 라이브러리 지원이 아직 베타라고 밝힙니다([출처](https://ai.google.dev/gemini-api/docs/openai)). 모든 구현이 형식의 일부만 다루므로 의존하는 파라미터를 테스트하십시오."
+          "🔍 **알고 계셨습니까?** OpenAI API 형식은 널리 모방되고 있습니다. Ollama, LM Studio, vLLM, llama.cpp는 OpenAI 호환 엔드포인트를 문서화하고 있으며 Anthropic과 Google도 호환 계층을 제공합니다. Anthropic은 자사 계층이 주로 모델 기능을 테스트하고 비교하기 위한 것이며 대부분의 용도에서 장기적이거나 프로덕션에 적합한 솔루션으로 간주되지 않는다고 설명합니다([출처](https://platform.claude.com/docs/en/api/openai-sdk)). Google은 OpenAI 라이브러리 지원이 아직 베타라고 밝힙니다([출처](https://aistudio.google.com/docs/openai)). 모든 구현이 형식의 일부만 다루므로 의존하는 파라미터를 테스트하십시오."
         ],
         "image": "/images/local-llm-openai-compatible-api-one-line-change-hero-ko.webp",
         "imageCaption": "OpenAI에서 Ollama로 전환하려면 base_url과 api_key 두 줄만 변경하면 됩니다. 나머지 코드는 그대로 유지됩니다."
@@ -5965,11 +5965,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**임의의 키를 보호 수단으로 착각하는 경우.** Ollama는 api_key 값을 무시하고, LM Studio도 인증이 꺼져 있는 동안에는 무시하므로 임의의 키는 아무것도 보호하지 않습니다. 포트에 접근할 수 있는 사람은 누구나 서버를 사용할 수 있습니다. LM Studio 인증을 켜거나 vLLM 또는 llama-server를 `--api-key`로 시작했다면 실제 키나 토큰을 보내야 합니다.",
           "**모델 이름이 중요하다는 것을 인식하지 못하는 경우.** `/chat/completions`를 `model=\"gpt-4\"`로 호출했지만 Ollama에 `llama3.2:3b`만 풀링되어 있다면 요청이 실패합니다. `ollama list`에서 정확한 모델 이름을 사용하세요.",
-          "**Ollama가 인터넷이 필요하다고 가정하는 경우.** 그렇지 않습니다. API는 완전히 로컬입니다. 하지만 Python 코드가 기본적으로 OpenAI 서버에 먼저 접근하려 하면 실패합니다. 항상 `base_url`을 명시적으로 설정하세요.",
+          "**Ollama가 인터넷이 필요하다고 가정하는 경우.** 모델을 받은 뒤에는 로컬 API에 인터넷 연결이 필요하지 않습니다. 하지만 Python 코드가 기본적으로 OpenAI 서버에 먼저 접근하려 하면 실패합니다. 항상 `base_url`을 명시적으로 설정하세요.",
           "**브라우저에서의 CORS 오류.** 브라우저 측 스크립트에서 Ollama를 호출할 때 CORS 오류가 발생하면 보안 이유로 브라우저가 요청을 차단한 것입니다. CORS를 우회하는 에디터 기반 솔루션은 [VS Code 및 Cursor로 로컬 LLM 사용하기](/ko/local-llms/local-llms-with-vscode-cursor)를 참조하세요.",
           "**스트리밍을 원할 때 stream=True를 설정하지 않는 경우.** 토큰별 응답을 원한다면 요청에 `stream=True`를 명시적으로 설정해야 합니다. 기본값은 전체 응답을 기다립니다.",
           "**모든 것을 3B 모델로 처리하는 경우.** 많은 튜토리얼이 다운로드가 약 2.0 GB인 Llama 3.2 3B를 사용합니다. 하드웨어가 허용한다면 같은 API 코드로 `qwen3:8b`(다운로드 5.2 GB)를 시험해 보십시오. 3B 모델은 주로 API 연동 테스트용으로 사용하십시오.",
-          "**동시 요청을 위해 `OLLAMA_NUM_PARALLEL`을 설정하지 않는 경우.** 기본적으로 Ollama는 한 번에 하나의 요청만 처리합니다. 다중 사용자 앱이나 병렬 테스트 스위트의 경우 동시 API 호출을 처리하기 위해 `OLLAMA_NUM_PARALLEL=4`(또는 더 높게)를 설정하세요. 이를 설정하지 않으면 요청이 대기열에 쌓이고 지연 시간이 급증합니다.",
+          "**동시 요청을 위해 `OLLAMA_NUM_PARALLEL`을 설정하지 않는 경우.** 기본적으로 Ollama는 모델당 소수의 병렬 요청만 처리합니다. 다중 사용자 앱이나 병렬 테스트 스위트의 경우 동시 API 호출을 처리하기 위해 `OLLAMA_NUM_PARALLEL=4`(또는 더 높게)를 설정하세요. 이를 설정하지 않으면 요청이 대기열에 쌓이고 지연 시간이 급증할 수 있습니다.",
           "---",
           "⚠️ **경고:** Ollama의 API는 기본적으로 인증이 없습니다. 네트워크에 노출하면(`OLLAMA_HOST=0.0.0.0`) 해당 네트워크의 누구나 요청을 보내고, 모델을 불러오고, GPU 리소스를 소비할 수 있습니다. 다중 사용자 또는 프로덕션 설정의 경우 인증이 있는 리버스 프록시(nginx, Caddy)를 Ollama 앞에 배치하세요. 포트 11434를 인터넷에 직접 노출하지 마세요."
         ]
@@ -6028,7 +6028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LangChain과 함께 OpenAI 호환 API를 사용할 수 있습니까?",
-            "a": "네. base_url=\"http://localhost:11434/v1\"과 api_key=\"ollama\"를 사용하여 ChatOpenAI를 사용하면 됩니다. 이를 통해 Ollama가 모든 LangChain 파이프라인에서 OpenAI의 드롭인 대체품이 됩니다. RAG 체인, 에이전트, 도구 모두 수정 없이 작동합니다. LangChain에는 Ollama 전용 기능을 위한 전용 ChatOllama 클래스도 있습니다."
+            "a": "네. ChatOpenAI에 base_url=\"http://localhost:11434/v1\"과 api_key=\"ollama\"를 설정하십시오. 기본적인 채팅, 스트리밍, 임베딩 호출은 대개 이 변경만으로 동작합니다. 도구 호출, 구조화된 출력 및 일부 다른 파라미터는 모델과 서버에 따라 달라지므로 직접 만든 체인을 테스트하십시오. LangChain에는 Ollama 전용 기능을 위한 ChatOllama 클래스도 있습니다."
           },
           {
             "q": "llama.cpp의 llama-server를 OpenAI 호환 API로 사용하려면 어떻게 합니까?",
@@ -6073,7 +6073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "LM Studio: [OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat), [Server](https://lmstudio.ai/docs/developer/core/server), [Authentication](https://lmstudio.ai/docs/developer/core/authentication) (문서); [changelog](https://lmstudio.ai/changelog) (2026년 12월 9일)",
           "vLLM: [OpenAI-compatible server](https://docs.vllm.ai/en/latest/serving/online_serving/) (문서); [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) (릴리스 2026년 12월 8일)",
           "llama.cpp: [server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) (문서); [releases](https://github.com/ggml-org/llama.cpp/releases) (2026년 12월 4일)",
-          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://ai.google.dev/gemini-api/docs/openai)",
+          "Anthropic: [OpenAI SDK compatibility](https://platform.claude.com/docs/en/api/openai-sdk); Google: [OpenAI compatibility](https://aistudio.google.com/docs/openai)",
           "OpenAI: [openai-python](https://github.com/openai/openai-python); Cline: [releases](https://github.com/cline/cline/releases) (2026년 12월 11일); Aider: [repository](https://github.com/Aider-AI/aider) (2026년 5월 22일); Roo Code: [repository](https://github.com/RooCodeInc/Roo-Code) (2026년 5월 15일)"
         ]
       }
@@ -6315,7 +6315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "LangChain과 함께 OpenAI 호환 API를 사용할 수 있습니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네. base_url=\"http://localhost:11434/v1\"과 api_key=\"ollama\"를 사용하여 ChatOpenAI를 사용하면 됩니다. 이를 통해 Ollama가 모든 LangChain 파이프라인에서 OpenAI의 드롭인 대체품이 됩니다. RAG 체인, 에이전트, 도구 모두 수정 없이 작동합니다. LangChain에는 Ollama 전용 기능을 위한 전용 ChatOllama 클래스도 있습니다."
+            "text": "네. ChatOpenAI에 base_url=\"http://localhost:11434/v1\"과 api_key=\"ollama\"를 설정하십시오. 기본적인 채팅, 스트리밍, 임베딩 호출은 대개 이 변경만으로 동작합니다. 도구 호출, 구조화된 출력 및 일부 다른 파라미터는 모델과 서버에 따라 달라지므로 직접 만든 체인을 테스트하십시오. LangChain에는 Ollama 전용 기능을 위한 ChatOllama 클래스도 있습니다."
           }
         },
         {
