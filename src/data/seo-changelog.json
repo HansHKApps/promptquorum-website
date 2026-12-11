@@ -61865,5 +61865,41 @@
       "period": "28d to 2026-12-11"
     },
     "deployedAt": null
+  },
+  {
+    "id": "5ce2fdf5-6c22-4901-ac17-c780358eaefc",
+    "slug": "/local-llms/local-llms-for-coding-workflows",
+    "date": "2026-12-11T18:58:55.441Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Local LLMs for Coding 2026: Kimi K2.6 + SWE-Bench",
+        "new": "Local LLMs for Coding 2026: Models, Editors & Workflows"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Kimi K2.6 (58.6 SWE-Bench Pro) leads local coding models in July 2026. Generate, review, and test code with Ollama and VS Code. Full benchmark and VRAM guide.",
+        "new": "Local LLMs for coding: models in Ollama, setup with Continue, Cline and Aider, last update per tool, plus prompts for code generation, review and tests."
+      },
+      {
+        "field": "faq",
+        "old": "old FAQ set (fine-tuning, language count)",
+        "new": "8 new FAQs on models, tools, Roo Code/Aider status, context, privacy"
+      }
+    ],
+    "reason": "Full refresh 2026-12-11: removed unsourced benchmark claims, new title/meta/FAQ",
+    "queries": [
+      "local llm for coding",
+      "best local ai model for coding",
+      "local llm coding benchmarks"
+    ],
+    "baseline": {
+      "position": 22.73,
+      "impressions": 565,
+      "clicks": 3,
+      "ctr": 0.005309734513274336,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
   }
 ]
