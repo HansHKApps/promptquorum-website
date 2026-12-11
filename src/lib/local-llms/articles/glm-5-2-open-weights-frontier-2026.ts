@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: 'Which GLM models can I download, and can I run them at home?',
-      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) and GLM-5.3-Flash (MIT) have weights on Hugging Face; GLM-5.4 does not. GLM-5.2 and GLM-5.3 have 753B total parameters (about 40B active per token), so even a 4-bit build needs roughly 380 GB for the weights alone. GLM-5.3-Flash (320B total, 18B active) is smaller but still beyond a single consumer GPU.',
+      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) and GLM-5.3-Flash (MIT) have weights on Hugging Face; GLM-5.4 does not. GLM-5.2 and GLM-5.3 have 753B total parameters (about 40B active per token, as listed by Artificial Analysis), so even a 4-bit build needs roughly 380 GB for the weights alone. GLM-5.3-Flash (320B total, 18B active) is smaller but still beyond a single consumer GPU.',
       bullets: [
         'GLM-5.2: MIT licence, public weights, 753B parameters',
         'GLM-5.3: public weights, custom GLM-5.3 License',
@@ -257,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4-bit': '~160 GB',
           },
         ],
-        note: 'Our arithmetic from the parameter counts on the Hugging Face cards (parameters x bytes per parameter, weights only). Real builds differ by quantisation format. Mixture-of-experts models still have to hold all experts in memory even though only about 40B (or 18B) parameters are active per token.',
+        note: 'Our arithmetic from the parameter counts on the Hugging Face cards (parameters x bytes per parameter, weights only). Real builds differ by quantisation format. Mixture-of-experts models still have to hold all experts in memory even though only about 40B (or 18B) parameters are active per token (figures as listed by Artificial Analysis and MarkTechPost).',
         items: [
           '**Serving:** the model cards document vLLM, SGLang, Transformers, KTransformers and Unsloth paths, with multi-GPU or multi-node setups for the full models. If you start a server for testing, bind it to localhost or set an API key; a model server without authentication on an open port can be used by anyone who reaches it.',
           '**Community quantisations exist** (the GLM-5.3 card counts 137 quantised variants), but quality loss depends on the build and we have not tested any.',
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: 'أي نماذج GLM يمكنني تنزيلها، وهل أستطيع تشغيلها في المنزل؟',
-      answer: 'أوزان GLM-5.2 (MIT) وGLM-5.3 (GLM-5.3 License) وGLM-5.3-Flash (MIT) متاحة على Hugging Face، أما GLM-5.4 فلا. يبلغ إجمالي معاملات GLM-5.2 وGLM-5.3 نحو 753B (نحو 40B نشطة لكل رمز)، وحتى إصدار 4 بت يحتاج نحو 380 GB للأوزان وحدها. أما GLM-5.3-Flash (320B إجمالًا، 18B نشطة) فأصغر لكنه يتجاوز وحدة GPU استهلاكية واحدة.',
+      answer: 'أوزان GLM-5.2 (MIT) وGLM-5.3 (GLM-5.3 License) وGLM-5.3-Flash (MIT) متاحة على Hugging Face، أما GLM-5.4 فلا. يبلغ إجمالي معاملات GLM-5.2 وGLM-5.3 نحو 753B (نحو 40B نشطة لكل رمز بحسب Artificial Analysis)، وحتى إصدار 4 بت يحتاج نحو 380 GB للأوزان وحدها. أما GLM-5.3-Flash (320B إجمالًا، 18B نشطة) فأصغر لكنه يتجاوز وحدة GPU استهلاكية واحدة.',
       bullets: [
         'GLM-5.2: ترخيص MIT، أوزان عامة، 753B معامل',
         'GLM-5.3: أوزان عامة، ترخيص خاص GLM-5.3 License',
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4 بت': '~160 GB',
           },
         ],
-        note: 'حساب من عندنا اعتمادًا على أعداد المعاملات في بطاقات Hugging Face (المعاملات × البايتات لكل معامل، للأوزان فقط). تختلف الإصدارات الفعلية بحسب صيغة التكميم. على نماذج خليط الخبراء أن تُبقي كل الخبراء في الذاكرة حتى لو كان النشط لكل رمز نحو 40B (أو 18B) فقط.',
+        note: 'حساب من عندنا اعتمادًا على أعداد المعاملات في بطاقات Hugging Face (المعاملات × البايتات لكل معامل، للأوزان فقط). تختلف الإصدارات الفعلية بحسب صيغة التكميم. على نماذج خليط الخبراء أن تُبقي كل الخبراء في الذاكرة حتى لو كان النشط لكل رمز نحو 40B (أو 18B) فقط (أرقام مذكورة لدى Artificial Analysis وMarkTechPost).',
         items: [
           '**التشغيل:** توثق البطاقات مسارات vLLM وSGLang وTransformers وKTransformers وUnsloth، مع إعدادات متعددة وحدات GPU أو متعددة العقد للنماذج الكاملة. إذا شغّلت خادم اختبار فاربطه بـ localhost أو اضبط مفتاح API؛ فخادم النموذج دون مصادقة على منفذ مفتوح يستطيع أي شخص يصل إليه استخدامه.',
           '**توجد تكميمات من المجتمع** (تحصي بطاقة GLM-5.3 ‏137 نسخة مكمّاة)، لكن فقدان الجودة يختلف بحسب النسخة ولم نختبر أيًّا منها.',
@@ -812,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: 'Welche GLM-Modelle kann ich herunterladen, und laufen sie zu Hause?',
-      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) und GLM-5.3-Flash (MIT) haben Gewichte auf Hugging Face; GLM-5.4 nicht. GLM-5.2 und GLM-5.3 haben 753B Gesamtparameter (rund 40B aktiv pro Token); selbst ein 4-Bit-Build braucht allein für die Gewichte etwa 380 GB. GLM-5.3-Flash (320B gesamt, 18B aktiv) ist kleiner, übersteigt aber weiterhin eine einzelne Consumer-GPU.',
+      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) und GLM-5.3-Flash (MIT) haben Gewichte auf Hugging Face; GLM-5.4 nicht. GLM-5.2 und GLM-5.3 haben 753B Gesamtparameter (rund 40B aktiv pro Token, laut Artificial Analysis); selbst ein 4-Bit-Build braucht allein für die Gewichte etwa 380 GB. GLM-5.3-Flash (320B gesamt, 18B aktiv) ist kleiner, übersteigt aber weiterhin eine einzelne Consumer-GPU.',
       bullets: [
         'GLM-5.2: MIT-Lizenz, öffentliche Gewichte, 753B Parameter',
         'GLM-5.3: öffentliche Gewichte, eigene GLM-5.3 License',
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4 Bit': '~160 GB',
           },
         ],
-        note: 'Eigene Rechnung aus den Parameterzahlen der Hugging-Face-Karten (Parameter mal Bytes pro Parameter, nur Gewichte). Reale Builds weichen je nach Quantisierungsformat ab. Mixture-of-Experts-Modelle müssen alle Experten im Speicher halten, obwohl pro Token nur etwa 40B (bzw. 18B) Parameter aktiv sind.',
+        note: 'Eigene Rechnung aus den Parameterzahlen der Hugging-Face-Karten (Parameter mal Bytes pro Parameter, nur Gewichte). Reale Builds weichen je nach Quantisierungsformat ab. Mixture-of-Experts-Modelle müssen alle Experten im Speicher halten, obwohl pro Token nur etwa 40B (bzw. 18B) Parameter aktiv sind (Angaben laut Artificial Analysis und MarkTechPost).',
         items: [
           '**Betrieb:** Die Modellkarten dokumentieren Wege über vLLM, SGLang, Transformers, KTransformers und Unsloth, für die vollen Modelle mit Multi-GPU- oder Multi-Node-Setups. Wenn Sie zum Testen einen Server starten, binden Sie ihn an localhost oder setzen Sie einen API-Schlüssel; ein Modellserver ohne Authentifizierung an einem offenen Port ist für jeden nutzbar, der ihn erreicht.',
           '**Community-Quantisierungen existieren** (die Karte von GLM-5.3 zählt 137 quantisierte Varianten), der Qualitätsverlust hängt aber vom Build ab, und wir haben keine getestet.',
@@ -1203,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: '¿Qué modelos GLM puedo descargar y puedo ejecutarlos en casa?',
-      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) y GLM-5.3-Flash (MIT) tienen pesos en Hugging Face; GLM-5.4 no. GLM-5.2 y GLM-5.3 tienen 753B parámetros totales (unos 40B activos por token), así que incluso una versión de 4 bits necesita unos 380 GB solo para los pesos. GLM-5.3-Flash (320B totales, 18B activos) es menor, pero sigue superando una sola GPU de consumo.',
+      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) y GLM-5.3-Flash (MIT) tienen pesos en Hugging Face; GLM-5.4 no. GLM-5.2 y GLM-5.3 tienen 753B parámetros totales (unos 40B activos por token, según Artificial Analysis), así que incluso una versión de 4 bits necesita unos 380 GB solo para los pesos. GLM-5.3-Flash (320B totales, 18B activos) es menor, pero sigue superando una sola GPU de consumo.',
       bullets: [
         'GLM-5.2: licencia MIT, pesos públicos, 753B parámetros',
         'GLM-5.3: pesos públicos, licencia propia GLM-5.3 License',
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4 bits': '~160 GB',
           },
         ],
-        note: 'Cálculo propio a partir de los parámetros de las fichas de Hugging Face (parámetros por bytes por parámetro, solo pesos). Las versiones reales varían según el formato de cuantización. Los modelos de mezcla de expertos deben mantener todos los expertos en memoria aunque solo unos 40B (o 18B) parámetros estén activos por token.',
+        note: 'Cálculo propio a partir de los parámetros de las fichas de Hugging Face (parámetros por bytes por parámetro, solo pesos). Las versiones reales varían según el formato de cuantización. Los modelos de mezcla de expertos deben mantener todos los expertos en memoria aunque solo unos 40B (o 18B) parámetros estén activos por token (cifras según Artificial Analysis y MarkTechPost).',
         items: [
           '**Servicio:** las fichas documentan rutas con vLLM, SGLang, Transformers, KTransformers y Unsloth, con configuraciones multi-GPU o multinodo para los modelos completos. Si inicias un servidor de prueba, enlázalo a localhost o define una clave de API; un servidor de modelos sin autenticación en un puerto abierto puede usarlo cualquiera que lo alcance.',
           '**Existen cuantizaciones de la comunidad** (la ficha de GLM-5.3 cuenta 137 variantes cuantizadas), pero la pérdida de calidad depende de cada versión y no hemos probado ninguna.',
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: 'Quels modèles GLM puis-je télécharger, et tournent-ils à la maison ?',
-      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) et GLM-5.3-Flash (MIT) ont des poids sur Hugging Face ; GLM-5.4 non. GLM-5.2 et GLM-5.3 comptent 753B paramètres au total (environ 40B actifs par jeton), donc même une version 4 bits demande environ 380 Go pour les seuls poids. GLM-5.3-Flash (320B au total, 18B actifs) est plus petit mais dépasse toujours une seule carte graphique grand public.',
+      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) et GLM-5.3-Flash (MIT) ont des poids sur Hugging Face ; GLM-5.4 non. GLM-5.2 et GLM-5.3 comptent 753B paramètres au total (environ 40B actifs par jeton, selon Artificial Analysis), donc même une version 4 bits demande environ 380 Go pour les seuls poids. GLM-5.3-Flash (320B au total, 18B actifs) est plus petit mais dépasse toujours une seule carte graphique grand public.',
       bullets: [
         'GLM-5.2 : licence MIT, poids publics, 753B paramètres',
         'GLM-5.3 : poids publics, licence propre GLM-5.3 License',
@@ -1797,7 +1797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4 bits': '~160 Go',
           },
         ],
-        note: 'Calcul maison à partir des nombres de paramètres des fiches Hugging Face (paramètres x octets par paramètre, poids seuls). Les versions réelles varient selon le format de quantification. Les modèles à mélange d\'experts doivent garder tous les experts en mémoire, même si seuls environ 40B (ou 18B) paramètres sont actifs par jeton.',
+        note: 'Calcul maison à partir des nombres de paramètres des fiches Hugging Face (paramètres x octets par paramètre, poids seuls). Les versions réelles varient selon le format de quantification. Les modèles à mélange d\'experts doivent garder tous les experts en mémoire, même si seuls environ 40B (ou 18B) paramètres sont actifs par jeton (chiffres d\'après Artificial Analysis et MarkTechPost).',
         items: [
           '**Service :** les fiches documentent des voies via vLLM, SGLang, Transformers, KTransformers et Unsloth, avec des configurations multi-GPU ou multi-nœuds pour les modèles complets. Si vous lancez un serveur de test, liez-le à localhost ou définissez une clé d\'API ; un serveur de modèle sans authentification sur un port ouvert est utilisable par quiconque l\'atteint.',
           '**Des quantifications communautaires existent** (la fiche de GLM-5.3 compte 137 variantes quantifiées), mais la perte de qualité dépend de la version et nous n\'en avons testé aucune.',
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: 'どのGLMモデルをダウンロードでき、自宅で動かせますか？',
-      answer: 'GLM-5.2（MIT）、GLM-5.3（GLM-5.3 License）、GLM-5.3-Flash（MIT）はHugging Faceで重みが公開されており、GLM-5.4は公開されていません。GLM-5.2とGLM-5.3は総パラメータ753B（トークンあたり約40Bがアクティブ）で、4ビット版でも重みだけで約380 GBが必要です。GLM-5.3-Flash（総320B、アクティブ18B）は小さいものの、1枚のコンシューマーGPUには収まりません。',
+      answer: 'GLM-5.2（MIT）、GLM-5.3（GLM-5.3 License）、GLM-5.3-Flash（MIT）はHugging Faceで重みが公開されており、GLM-5.4は公開されていません。GLM-5.2とGLM-5.3は総パラメータ753B（トークンあたり約40Bがアクティブ、Artificial Analysis掲載値）で、4ビット版でも重みだけで約380 GBが必要です。GLM-5.3-Flash（総320B、アクティブ18B）は小さいものの、1枚のコンシューマーGPUには収まりません。',
       bullets: [
         'GLM-5.2：MITライセンス、重み公開、753Bパラメータ',
         'GLM-5.3：重み公開、独自のGLM-5.3 License',
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4ビット': '約160 GB',
           },
         ],
-        note: 'Hugging Faceカードのパラメータ数からの当社計算（パラメータ数×1パラメータあたりのバイト数、重みのみ）。実際のビルドは量子化形式により異なります。Mixture-of-Expertsモデルは、トークンあたりのアクティブが約40B（または18B）でも、すべてのエキスパートをメモリに保持する必要があります。',
+        note: 'Hugging Faceカードのパラメータ数からの当社計算（パラメータ数×1パラメータあたりのバイト数、重みのみ）。実際のビルドは量子化形式により異なります。Mixture-of-Expertsモデルは、トークンあたりのアクティブが約40B（または18B）でも（数値はArtificial AnalysisとMarkTechPostの掲載値）、すべてのエキスパートをメモリに保持する必要があります。',
         items: [
           '**実行方法：** モデルカードにはvLLM、SGLang、Transformers、KTransformers、Unslothの経路が記載され、完全版はマルチGPUまたはマルチノード構成が前提です。テスト用サーバーを立てる場合はlocalhostにバインドするかAPIキーを設定してください。認証のないモデルサーバーを開いたポートで動かすと、到達できる誰でも使えます。',
           '**コミュニティの量子化版があります**（GLM-5.3のカードでは137種）。ただし品質低下はビルドによって異なり、当社はどれも検証していません。',
@@ -2352,7 +2352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: '어떤 GLM 모델을 내려받을 수 있고, 집에서 실행할 수 있나요?',
-      answer: 'GLM-5.2(MIT), GLM-5.3(GLM-5.3 License), GLM-5.3-Flash(MIT)는 Hugging Face에 가중치가 있고 GLM-5.4는 없습니다. GLM-5.2와 GLM-5.3은 총 753B 파라미터(토큰당 약 40B 활성)이며, 4비트 빌드도 가중치만 약 380 GB가 필요합니다. GLM-5.3-Flash(총 320B, 활성 18B)는 더 작지만 소비자용 GPU 한 장으로는 여전히 부족합니다.',
+      answer: 'GLM-5.2(MIT), GLM-5.3(GLM-5.3 License), GLM-5.3-Flash(MIT)는 Hugging Face에 가중치가 있고 GLM-5.4는 없습니다. GLM-5.2와 GLM-5.3은 총 753B 파라미터(토큰당 약 40B 활성, Artificial Analysis 기재)이며, 4비트 빌드도 가중치만 약 380 GB가 필요합니다. GLM-5.3-Flash(총 320B, 활성 18B)는 더 작지만 소비자용 GPU 한 장으로는 여전히 부족합니다.',
       bullets: [
         'GLM-5.2: MIT 라이선스, 가중치 공개, 753B 파라미터',
         'GLM-5.3: 가중치 공개, 자체 GLM-5.3 License',
@@ -2563,7 +2563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4비트': '약 160 GB',
           },
         ],
-        note: 'Hugging Face 카드의 파라미터 수로 계산한 자체 수치입니다(파라미터 수 x 파라미터당 바이트, 가중치만). 실제 빌드는 양자화 형식에 따라 다릅니다. Mixture-of-Experts 모델은 토큰당 활성 파라미터가 약 40B(또는 18B)여도 모든 전문가를 메모리에 올려야 합니다.',
+        note: 'Hugging Face 카드의 파라미터 수로 계산한 자체 수치입니다(파라미터 수 x 파라미터당 바이트, 가중치만). 실제 빌드는 양자화 형식에 따라 다릅니다. Mixture-of-Experts 모델은 토큰당 활성 파라미터가 약 40B(또는 18B, Artificial Analysis와 MarkTechPost 기재 수치)여도 모든 전문가를 메모리에 올려야 합니다.',
         items: [
           '**서빙:** 모델 카드에는 vLLM, SGLang, Transformers, KTransformers, Unsloth 경로가 문서화되어 있으며 전체 모델은 멀티 GPU 또는 멀티 노드 구성이 필요합니다. 테스트용 서버를 띄운다면 localhost에 바인딩하거나 API 키를 설정하십시오. 열린 포트의 인증 없는 모델 서버는 접근할 수 있는 누구나 사용할 수 있습니다.',
           '**커뮤니티 양자화 빌드가 있습니다**(GLM-5.3 카드에는 137개의 양자화 변형이 집계됨). 다만 품질 손실은 빌드마다 다르며 저희는 어느 것도 시험하지 않았습니다.',
@@ -2735,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: 'Quais modelos GLM posso baixar e dá para rodá-los em casa?',
-      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) e GLM-5.3-Flash (MIT) têm pesos no Hugging Face; o GLM-5.4 não. GLM-5.2 e GLM-5.3 têm 753B parâmetros no total (cerca de 40B ativos por token), então até uma versão de 4 bits precisa de cerca de 380 GB só para os pesos. O GLM-5.3-Flash (320B no total, 18B ativos) é menor, mas ainda excede uma única GPU de consumo.',
+      answer: 'GLM-5.2 (MIT), GLM-5.3 (GLM-5.3 License) e GLM-5.3-Flash (MIT) têm pesos no Hugging Face; o GLM-5.4 não. GLM-5.2 e GLM-5.3 têm 753B parâmetros no total (cerca de 40B ativos por token, segundo a Artificial Analysis), então até uma versão de 4 bits precisa de cerca de 380 GB só para os pesos. O GLM-5.3-Flash (320B no total, 18B ativos) é menor, mas ainda excede uma única GPU de consumo.',
       bullets: [
         'GLM-5.2: licença MIT, pesos públicos, 753B parâmetros',
         'GLM-5.3: pesos públicos, licença própria GLM-5.3 License',
@@ -2946,7 +2946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4 bits': '~160 GB',
           },
         ],
-        note: 'Cálculo nosso a partir dos parâmetros das fichas do Hugging Face (parâmetros vezes bytes por parâmetro, só pesos). Versões reais variam conforme o formato de quantização. Modelos de mistura de especialistas precisam manter todos os especialistas na memória, mesmo que só cerca de 40B (ou 18B) parâmetros estejam ativos por token.',
+        note: 'Cálculo nosso a partir dos parâmetros das fichas do Hugging Face (parâmetros vezes bytes por parâmetro, só pesos). Versões reais variam conforme o formato de quantização. Modelos de mistura de especialistas precisam manter todos os especialistas na memória, mesmo que só cerca de 40B (ou 18B) parâmetros estejam ativos por token (números segundo a Artificial Analysis e o MarkTechPost).',
         items: [
           '**Servir o modelo:** as fichas documentam caminhos com vLLM, SGLang, Transformers, KTransformers e Unsloth, com configurações multi-GPU ou multinó para os modelos completos. Se você iniciar um servidor de teste, associe-o ao localhost ou defina uma chave de API; um servidor de modelo sem autenticação em uma porta aberta pode ser usado por qualquer pessoa que o alcance.',
           '**Existem quantizações da comunidade** (a ficha do GLM-5.3 conta 137 variantes quantizadas), mas a perda de qualidade depende de cada versão e não testamos nenhuma.',
@@ -3118,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     quickAnswerTop: {
       question: '哪些GLM模型可以下载，能在家里运行吗？',
-      answer: 'GLM-5.2（MIT）、GLM-5.3（GLM-5.3 License）和GLM-5.3-Flash（MIT）的权重在Hugging Face上公开，GLM-5.4没有。GLM-5.2和GLM-5.3总参数为753B（每个token约40B激活），即使4比特版本，仅权重就约需380 GB。GLM-5.3-Flash（总320B、激活18B）更小，但仍超出单块消费级GPU。',
+      answer: 'GLM-5.2（MIT）、GLM-5.3（GLM-5.3 License）和GLM-5.3-Flash（MIT）的权重在Hugging Face上公开，GLM-5.4没有。GLM-5.2和GLM-5.3总参数为753B（每个token约40B激活，数据来自Artificial Analysis），即使4比特版本，仅权重就约需380 GB。GLM-5.3-Flash（总320B、激活18B）更小，但仍超出单块消费级GPU。',
       bullets: [
         'GLM-5.2：MIT许可证，权重公开，753B参数',
         'GLM-5.3：权重公开，自定义GLM-5.3 License',
@@ -3329,7 +3329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '4比特': '约160 GB',
           },
         ],
-        note: '根据Hugging Face模型卡的参数量计算（参数量乘以每参数字节数，仅权重）。实际构建因量化格式而异。混合专家模型即使每个token仅激活约40B（或18B）参数，也必须把全部专家放入内存。',
+        note: '根据Hugging Face模型卡的参数量计算（参数量乘以每参数字节数，仅权重）。实际构建因量化格式而异。混合专家模型即使每个token仅激活约40B（或18B）参数（数字来自Artificial Analysis和MarkTechPost），也必须把全部专家放入内存。',
         items: [
           '**部署：** 模型卡记录了vLLM、SGLang、Transformers、KTransformers和Unsloth等路径，完整模型需要多GPU或多节点配置。如果启动测试服务器，请绑定到localhost或设置API密钥；开放端口上没有认证的模型服务器，任何能访问到它的人都可以使用。',
           '**社区量化版本存在**（GLM-5.3模型卡统计有137个量化变体），但质量损失因版本而异，我们没有测试过任何一个。',
