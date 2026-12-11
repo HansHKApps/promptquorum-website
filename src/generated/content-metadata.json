@@ -247,7 +247,7 @@
       ]
     },
     "troubleshooting-local-llm-setup": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -262,24 +262,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/troubleshooting-error-symptoms-quick-ref-en.svg",
-          "title": "10 most common local LLM errors with symptoms and fixes — quick reference for Ollama, LM Studio, and vLLM setups (April 2026)."
-        },
-        {
-          "url": "/images/troubleshooting-ram-by-model-size-en.svg",
-          "title": "Local LLM RAM requirements by model size: llama3.2 1B–3B fits in 8 GB, 7B–8B models need 16 GB, 70B models need 64 GB at Q4_K_M quantization."
-        },
-        {
-          "url": "/images/troubleshooting-gpu-detection-en.svg",
-          "title": "CPU-only vs GPU-active: Ollama on CPU gives 2–8 tok/s; GPU mode gives 30–120 tok/s. Check with ollama ps or nvidia-smi."
-        },
-        {
-          "url": "/images/troubleshooting-debug-steps-en.svg",
-          "title": "5-step local LLM debugging process: check RAM → check GPU → check server → check model → check output quality. Stop at the first failure step."
-        }
-      ]
+      "images": []
     },
     "local-llm-on-laptop": {
       "dateModified": "2026-12-11",
@@ -697,7 +680,7 @@
       ]
     },
     "glm-5-2-open-weights-frontier-2026": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-06-28",
       "hasSections": true,
@@ -712,16 +695,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/glm-5-2-intelligence-index-en.svg",
-          "title": "Artificial Analysis Intelligence Index (August 2026): Claude Fable 5 leads at ~62, Kimi K3 (Moonshot AI) is #1 open weights at 57, GLM-5.2 is #2 open weights at ~52.6 (down from #1 at its June 2026 launch), MiniMax-M3 and DeepSeek V4 Pro both score 44."
-        },
-        {
-          "url": "/images/glm-5-2-home-vs-quantized-en.svg",
-          "title": "Full GLM-5.2 (~744B parameters, ~40B active) needs a multi-GPU server or rented cloud GPU; only 1-bit GGUF quantized builds run on a single consumer GPU or CPU at home, with reduced quality."
-        }
-      ]
+      "images": []
     },
     "open-weight-vs-open-source-ai-models": {
       "dateModified": "2026-09-22",
@@ -1039,7 +1013,7 @@
       ]
     },
     "local-llm-openai-compatible-api": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1061,19 +1035,7 @@
         },
         {
           "url": "/images/local-llm-openai-compatible-api-api-request-flow-hero-en.webp",
-          "title": "Ollama intercepts the OpenAI-formatted request and runs inference locally -- the response returns in the same OpenAI-compatible format, no internet required."
-        },
-        {
-          "url": "/images/openai-compatible-streaming-vs-batch-en.svg",
-          "title": "With stream=True, Ollama delivers the first token in ~0.1s -- users see output immediately instead of waiting for the full response."
-        },
-        {
-          "url": "/images/openai-compatible-function-calling-en.svg",
-          "title": "Function calling flow with Ollama: the local model returns tool_call JSON, and your app executes the function -- supported by Llama 4 Scout, Qwen3 8B, Gemma 4 26B-A4B, and Mistral."
-        },
-        {
-          "url": "/images/openai-compatible-platform-comparison-en.svg",
-          "title": "Ollama (port 11434), vLLM (port 8000), and LM Studio (port 1234) all expose OpenAI-compatible endpoints -- comparable client code, different ports and use cases."
+          "title": "Ollama receives the OpenAI-formatted request on your own machine and runs inference there -- the response returns in the same OpenAI-compatible format. Requests go to the local server; downloading a model still needs internet."
         }
       ]
     },
@@ -1114,7 +1076,7 @@
       "images": []
     },
     "ollama-command-guide": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1132,16 +1094,12 @@
       "images": [
         {
           "url": "/images/ollama-command-guide-command-lifecycle-en.svg",
-          "title": "Ollama command lifecycle: pull downloads a model (~2.5 GB), run starts an interactive chat, list shows disk usage, and rm frees disk space instantly."
-        },
-        {
-          "url": "/images/ollama-command-guide-quantization-vram-en.svg",
-          "title": "Ollama GGUF quantization VRAM by level for a 7B model: FP16 needs 16 GB, Q8_0 needs 8 GB, Q4_K_M (recommended default) needs 5 GB, and Q3_K_M needs 4 GB."
+          "title": "Ollama command lifecycle: pull downloads a model (llama3.2:3b is about 2.0 GB), run starts an interactive chat, list shows what is installed, and rm frees the disk space."
         }
       ]
     },
     "best-local-rag-tools": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1159,16 +1117,12 @@
       "images": [
         {
           "url": "/images/best-local-rag-tools-pipeline-flow-en.svg",
-          "title": "RAG pipeline: documents are uploaded, split into chunks, converted to embeddings, and stored in a vector database, then matching chunks are retrieved to generate a sourced answer."
-        },
-        {
-          "url": "/images/best-local-rag-tools-framework-comparison-en.svg",
-          "title": "Open WebUI, LlamaIndex, and LangChain compared by setup type, best use case, vector database support, and learning curve (zero to medium)."
+          "title": "RAG pipeline: documents are uploaded, split into chunks, converted to embeddings and stored in a vector database; matching chunks are retrieved to generate a sourced answer."
         }
       ]
     },
     "desktop-vs-webui-local-llm": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1186,11 +1140,7 @@
       "images": [
         {
           "url": "/images/desktop-vs-webui-local-llm-architecture-en.svg",
-          "title": "Desktop app vs Web UI architecture: desktop apps install as a native process on one device with no network required, while Web UI runs in Docker and is reachable from any device via URL."
-        },
-        {
-          "url": "/images/desktop-vs-webui-local-llm-decision-tree-en.svg",
-          "title": "Decision tree for choosing a local LLM interface: pick a desktop app like LM Studio for single-device simplicity, or Web UI such as Open WebUI for multi-user access, RAG, and API support."
+          "title": "Desktop app vs web UI architecture: a desktop app runs as a native process on one device, while a web UI runs as a server that other devices open in a browser."
         }
       ]
     },
@@ -1222,7 +1172,7 @@
       ]
     },
     "headless-local-llms": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1363,7 +1313,7 @@
       "images": []
     },
     "double-local-llm-speed": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1378,16 +1328,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/double-local-llm-speed-optimization-tiers-en.svg",
-          "title": "Local LLM speed optimization techniques by difficulty: disabling debug logging (easy, +10%), GPU memory utilization 90-95% (medium, +15-20%) and batch size 1 to 32 (medium, 2-4× throughput), switching Ollama to vLLM (hard, 5-10× on concurrent requests)."
-        },
-        {
-          "url": "/images/double-local-llm-speed-baseline-to-vllm-en.svg",
-          "title": "7B model speed optimization on RTX 4090: baseline Ollama at 120 tok/sec, 132 tok/sec after disabling debug logging, 150 tok/sec after GPU memory tuning to 95%, and 300 tok/sec after switching to vLLM — a 2.5× cumulative gain."
-        }
-      ]
+      "images": []
     },
     "best-gpus-for-local-llms": {
       "dateModified": "2026-11-28",
@@ -1534,7 +1475,7 @@
       ]
     },
     "fine-tuning-local-llms-lora": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1549,23 +1490,10 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/fine-tuning-local-llms-lora-architecture-en.svg",
-          "title": "LoRA adds small trainable adapter matrices alongside frozen base model weights. Only 0.4% of the 13B Llama model's parameters are updated during training, reducing VRAM and time by 100×."
-        },
-        {
-          "url": "/images/fine-tuning-local-llms-lora-vram-comparison-en.svg",
-          "title": "VRAM requirements by fine-tuning method across 7B, 13B, and 70B models. Full fine-tuning requires 28+ GB for 7B; QLoRA reduces this to 8 GB. For enterprises, QLoRA enables fine-tuning 70B models on dual RTX 4090s (~40 GB total)."
-        },
-        {
-          "url": "/images/fine-tuning-local-llms-lora-training-workflow-en.svg",
-          "title": "Training data preparation workflow: collect 500+ domain-specific instruction/output pairs, format as JSONL (one per line), and load into SFTTrainer. Quality matters more than quantity—100 high-quality examples outperform 1000 low-quality ones."
-        }
-      ]
+      "images": []
     },
     "local-ai-agents-langgraph-ollama": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1583,7 +1511,7 @@
       "images": [
         {
           "url": "/images/local-ai-agents-langgraph-ollama-agent-loop-en.svg",
-          "title": "Agent observe-reason-act loop: five-step cycle where the LLM decides which tool to call next, executes it, observes the result, and repeats until the task is complete. Local agents run this loop entirely on-device with no API calls."
+          "title": "Agent loop: observe the context, let the model reason, call a tool, observe the result and repeat until the task is done."
         },
         {
           "url": "/images/local-ai-agents-langgraph-ollama-agents-vs-chains-en.svg",
@@ -1594,17 +1522,13 @@
           "title": "LangGraph agent architecture with state flow: nodes represent LLM reasoning and tool execution, edges represent conditional transitions, and agent state maintains context, observations, memory, and status throughout the agentic workflow."
         },
         {
-          "url": "/images/local-ai-agents-langgraph-ollama-tool-types-en.svg",
-          "title": "Common agent tools: web search (2–5s latency), code execution (100–500ms), file operations (50–200ms), database queries (100–800ms), and document retrieval via RAG (200–600ms). Limiting agents to 5–10 tools prevents decision paralysis and reduces per-step latency."
-        },
-        {
           "url": "/images/local-ai-agents-langgraph-ollama-agent-patterns-en.svg",
           "title": "Five local agent patterns: research agents for fact-finding, code agents for data analysis, planning agents for complex workflows, conversational agents for chatbots and Q&A, and workflow automation for email processing and task execution. Choose based on primary need."
         }
       ]
     },
     "prompt-engineering-for-local-models": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1645,7 +1569,7 @@
       ]
     },
     "local-llms-for-coding-workflows": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1660,20 +1584,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llms-for-coding-workflows-generation-workflow-hero-en.webp",
-          "title": "Code generation workflow: write detailed prompt with function signature and docstring → send to Qwen3 8B or Devstral Small 24B model → model generates implementation → review code for bugs → integrate into application. All 5 steps essential."
-        },
-        {
-          "url": "/images/local-llms-for-coding-workflows-ide-setup-hero-en.webp",
-          "title": "IDE integration setup: Install Ollama ([ollama.ai](https://ollama.ai)) → Install Continue.dev VS Code extension → Configure localhost:11434 → Select Codestral 22B or Qwen3 8B model → Use Ctrl+Shift+\\ to trigger inline suggestions. 3-step setup complete."
-        },
-        {
-          "url": "/images/local-llms-for-coding-workflows-mistakes-hero-en.webp",
-          "title": "Common coding mistakes vs best practices: avoid 3B models (poor accuracy), use Qwen3 8B minimum (~76% HumanEval, 5 GB VRAM). Set iteration limits (10-20), always review code, use coding-specific models—not general Mistral or Llama."
-        }
-      ]
+      "images": []
     },
     "multimodal-local-llms": {
       "dateModified": "2026-12-11",
@@ -1729,7 +1640,7 @@
       ]
     },
     "create-custom-local-models": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1744,28 +1655,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/create-custom-local-models-finetuning-vs-pretraining-comparison-en.svg",
-          "title": "Fine-tuning (1–4 hours, $100–500, 8 GB VRAM) vs pre-training (weeks–months, $50K–500K, 100+ GB): comparison of training time, cost, data requirements, and when to use each approach."
-        },
-        {
-          "url": "/images/create-custom-local-models-7step-finetuning-path-en.svg",
-          "title": "7-step fine-tuning workflow: collect data → choose base model → train with LoRA (3–5 epochs, 8 GB VRAM) → evaluate → merge → convert to GGUF → deploy to Ollama. Total time: 1–4 hours."
-        },
-        {
-          "url": "/images/create-custom-local-models-lora-vs-fulltuning-comparison-en.svg",
-          "title": "LoRA (4× faster, 8 GB VRAM, 95–98% accuracy) vs full fine-tuning (baseline speed, 64+ GB VRAM, +2–5% gain): speed-accuracy tradeoff and VRAM requirements comparison."
-        },
-        {
-          "url": "/images/create-custom-local-models-vram-by-model-en.svg",
-          "title": "Fine-tuning VRAM compatibility: 3B–8B models ✓ work on 8 GB, 13B ✓ works but tight, 32B requires 64+ GB, 70B not feasible. LoRA adds ~25% overhead for batch training."
-        },
-        {
-          "url": "/images/create-custom-local-models-cost-benefit-matrix-en.svg",
-          "title": "Decision matrix: use RAG if you have no training data ($0), fine-tuning if you have 500+ examples ($100–500, 1–4 hours), or pre-training if you have 100B+ tokens ($50K–500K, weeks–months)."
-        }
-      ]
+      "images": []
     },
     "future-of-local-llms": {
       "dateModified": "2026-11-28",
@@ -1836,7 +1726,7 @@
       "images": []
     },
     "enterprise-compliance-local-llms": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -2196,7 +2086,7 @@
       "images": []
     },
     "local-llm-developer-stack": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2249,7 +2139,7 @@
       ]
     },
     "best-local-llms-code-review": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2264,16 +2154,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-local-llms-code-review-model-comparison-hero-en.webp",
-          "title": "Best Local LLM by Code Review Type -- Model and minimum RAM"
-        },
-        {
-          "url": "/images/best-local-llms-code-review-tradeoffs-hero-en.webp",
-          "title": "Accuracy vs Speed Trade-offs -- Per 500 lines of code"
-        }
-      ]
+      "images": []
     },
     "best-local-llms-business-writing": {
       "dateModified": "2026-11-19",
@@ -2356,7 +2237,7 @@
       ]
     },
     "quantization-levels-comparison": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2371,20 +2252,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/quantization-levels-comparison-vram-savings-hero-en.webp",
-          "title": "VRAM savings by quantization level: FP32 = 280GB, Q8 = 140GB (50% savings), Q4 = 70GB (75% savings), Q3 = 53GB (81% savings). Q4 is the sweet spot for most users."
-        },
-        {
-          "url": "/images/quantization-levels-comparison-hardware-guide-en.svg",
-          "title": "Hardware selection guide: 8GB RAM → Q3/Q4 (7B models), 16GB → Q4_K_M (recommended), 32GB+ → Q5/Q6/Q8 (larger models, higher quality), 64GB+ → Q8 or FP32 (research/medical)."
-        },
-        {
-          "url": "/images/quantization-levels-comparison-quality-loss-hero-en.webp",
-          "title": "Quality loss benchmarks: Q8 = -0.1% loss, Q5 = -0.5% loss, Q4 = -1.2% loss, Q3 = -3.7% loss on MMLU. Q4 quality loss is imperceptible for most tasks."
-        }
-      ]
+      "images": []
     },
     "private-local-llm-sensitive-data": {
       "dateModified": "2026-11-09",
@@ -2414,7 +2282,7 @@
       ]
     },
     "local-llm-setup-for-teams": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2429,28 +2297,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llm-cost-comparison.svg",
-          "title": "Year 1: Local LLM costs $3,100 hardware + electricity vs. $12,000–$36,000 for cloud APIs. Year 3+: Monthly cost drops to $120 amortized, saving $16,000+ annually for active teams."
-        },
-        {
-          "url": "/images/team-llm-architecture-comparison.svg",
-          "title": "Single vLLM server handles 5-10 users with simple setup but single point of failure. Dual-GPU cluster (10-50 users) provides automatic failover and higher throughput with load balancing."
-        },
-        {
-          "url": "/images/team-llm-auth-flow.svg",
-          "title": "Simple token-based auth for SMB teams, and OAuth 2.0 with SAML 2.0 for enterprise SSO integration with automatic group assignment and role-based access control."
-        },
-        {
-          "url": "/images/team-scaling-progression.svg",
-          "title": "Scaling progression from 5-10 users on single GPU to 100+ users in enterprise multi-region deployment. Hardware requirements and setup time increase with team size."
-        },
-        {
-          "url": "/images/team-llm-monitoring-dashboard.svg",
-          "title": "Real-time Prometheus metrics dashboard showing GPU utilization, request latency, queue depth, and throughput. Alerts trigger when latency exceeds 2 seconds or queue depth exceeds 10 requests."
-        }
-      ]
+      "images": []
     },
     "best-nas-storage-local-llm": {
       "dateModified": "2026-08-28",
@@ -10035,7 +9882,7 @@
       "images": []
     },
     "lm-studio-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
