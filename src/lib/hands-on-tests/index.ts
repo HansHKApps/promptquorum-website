@@ -219,6 +219,8 @@ export type HandsOnTest = {
   started: string
   meta: [string, string, EvidenceKey | null][]
   disclosure: string
+  /** Optional dated note from the maker, added after the test. Shown above the verdict; the test findings stay as recorded. */
+  founder_update?: { title: string; quote: string; note: string }
   verdict: { general: string; fit: string }
   scores: [string, number | null, string][]
   scores_note: string

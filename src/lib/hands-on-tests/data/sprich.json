@@ -128,6 +128,8 @@
       "observed"
     ]
   ],
+  "modified": "2026-12-11",
+  "founder_update": {"title": "Update from the founder, December 2026", "quote": "\"Sprich is now also available in English, and so is the website. And since this week Sprich is finished for Windows, no longer a beta. The cloud version runs on our own server in the EU, only in memory; nothing is stored or used for training. The local Mac version stays as you know it.\"", "note": "Jakob, co-founder and CTO of Sprich, translated from German. These are the maker's statements. This test covers the local Mac app as it was on 9 and 13 November 2026, when its interface was German only; the Windows app, the cloud version and the English version were not tested."},
   "disclosure": "The tester founded PromptQuorum, a content site and directory about local AI apps. Sprich was added to the directory on 2026-11-09, the same day as this test. The developer replied to the tester after the test; the date is not stated, and whether he had these notes is not recorded. Sprich receives clicks from the site. No payment or sponsorship is recorded in the notes.",
   "verdict": {
     "general": "A carefully built, German-first dictation app for Apple Silicon Macs. In this session dictation worked in Word, WhatsApp and Telegram in English and German; Russian was not recognised in one test. In a second session on 13 November a 6-minute meeting with two people was recorded and transcribed, with two speakers assigned (accuracy not scored), in a room the tester calls very poor for sound; the tester says the meeting function works well. File transcription, text rewriting, offline operation, the privacy claims and uninstall were not tested.",
