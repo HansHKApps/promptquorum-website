@@ -5,65 +5,54 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-en.webp',
     type: 'comparison',
     title: 'Best AI Text-to-Speech for Content Creators 2026',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: 'Best AI Text-to-Speech for Content Creators 2026',
-    metaDescription: 'ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 and PlayHT compared for creators in 2026 — voice quality, pricing, and which ones you can actually use commercially.',
+    metaDescription: "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 and Qwen3-TTS compared for creators in 2026: voice cloning, pricing and which ones you can use commercially.",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**ElevenLabs is the best overall AI text-to-speech for content creators, and Kokoro-82M is the best free local alternative. The decision that matters most is not voice quality — it is commercial licensing: ElevenLabs and PlayHT require a paid plan for monetized work, Kokoro is Apache 2.0, and Coqui XTTS v2 is non-commercial only.**',
+    leadAnswerBlock: "**ElevenLabs is our pick for AI text-to-speech for content creators, and Kokoro-82M is our free local alternative. The decision that matters most is commercial licensing: ElevenLabs requires a paid plan for monetized work, Kokoro and Qwen3-TTS are Apache 2.0, and Coqui XTTS v2 is non-commercial only.**",
     quickAnswerTop: {
       en: {
         question: 'What is the best AI text-to-speech for content creators?',
-        answer: 'ElevenLabs is the best overall choice for monetized content — the most natural voices, instant and professional voice cloning, and commercial rights starting on the $6/month Starter plan. Kokoro-82M is the best free local option: Apache 2.0 licensed, runs on a plain CPU, and has no per-character cost. Check licensing before you publish, because commercial rights differ sharply between these tools.',
+        answer: "In our editorial view, ElevenLabs is the best overall choice for monetized content — the most natural voices, instant and professional voice cloning, and commercial rights starting on the $6/month Starter plan. Kokoro-82M is the best free local option: Apache 2.0 licensed, runs on a plain CPU, and has no per-character cost. Check licensing before you publish, because commercial rights differ sharply between these tools.",
         bullets: [
           'ElevenLabs: best voice quality and cloning — commercial use needs a paid plan (from $6/mo)',
           'Kokoro-82M: best free local TTS — Apache 2.0 weights, CPU-friendly, 54 voices in 8 languages',
           'Piper TTS: fastest local batch generation — licensing varies per voice model',
           'Coqui XTTS v2: best local voice cloning, but the weights are non-commercial only',
-          'PlayHT: cloud alternative for podcasts and multilingual narration',
+          "Qwen3-TTS: local voice cloning with Apache 2.0 weights, 10 languages",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: 'The best AI text-to-speech for content creators in 2026 is ElevenLabs for commercial cloud narration and Kokoro-82M for free unlimited local synthesis.',
+        text: "In our editorial view, the best AI text-to-speech for content creators in 2026 is ElevenLabs for commercial cloud narration and Kokoro-82M for free unlimited local synthesis.",
       },
       {
         type: 'plain-terms',
         text: 'AI text-to-speech converts written scripts into spoken audio using neural voice models — useful for YouTube voiceovers, podcast intros, and accessibility narration.',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — best overall.** The most natural voices plus instant and professional voice cloning. Commercial rights begin on the paid Starter plan, not the free tier.',
+          "**ElevenLabs — best overall.** In our editorial view, the most natural voices plus instant and professional voice cloning. Commercial rights begin on the paid Starter plan, not the free tier.",
           '**Kokoro-82M — best free local option.** Apache 2.0 weights, 54 voices across 8 languages, runs near real time on a plain CPU with no per-character cost.',
           '**Piper TTS — best for bulk generation.** Fast local synthesis across 30+ languages, but each voice model carries its own licence, so check them individually.',
           '**Coqui XTTS v2 — best local cloning, with a catch.** The weights are released under the non-commercial CPML licence, so it is not a safe base for monetized content.',
-          '**PlayHT — cloud alternative for podcasts.** Large voice catalogue and multilingual narration; commercial rights depend on the plan you buy.',
+          "**Qwen3-TTS: local cloning under a permissive licence.** Apache 2.0 weights, 10 languages and voice cloning from a 3-second clip, according to the project. It needs Python setup, and a GPU is the practical route.",
           '**Licensing, not audio quality, is the real decision.** Verify commercial rights for the plan, the model weights and the individual voice before you publish.',
         ],
       },
@@ -76,7 +65,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tool': 'Kokoro-82M', 'Type': 'Local', 'Voice cloning': 'No (54 preset voices)', 'Commercial use': 'Yes — Apache 2.0 weights', 'Best for': 'Free unlimited narration' },
           { 'Tool': 'Piper TTS', 'Type': 'Local', 'Voice cloning': 'No (preset voices)', 'Commercial use': 'Varies by voice model', 'Best for': 'Fast batch generation' },
           { 'Tool': 'Coqui XTTS v2', 'Type': 'Local', 'Voice cloning': 'Yes (6-second clip)', 'Commercial use': 'No — CPML is non-commercial', 'Best for': 'Personal and research cloning' },
-          { 'Tool': 'PlayHT', 'Type': 'Cloud', 'Voice cloning': 'Yes', 'Commercial use': 'Paid plans only', 'Best for': 'Podcasts and multilingual' },
+          {"Tool":"Qwen3-TTS","Type":"Local","Voice cloning":"Yes (3-second clip)","Commercial use":"Yes: Apache 2.0 weights","Best for":"Local cloning"},
         ],
       },
       tools: {
@@ -87,8 +76,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — Best Overall',
             tagline: 'The strongest cloud narration for creators who monetize their work.',
-            content: 'ElevenLabs produces the most natural-sounding AI voices available in 2026, handling pauses, emphasis and emotional variation more convincingly than basic TTS systems. Self-serve plans run Free, Starter ($6/month), Creator ($22/month), Pro ($99/month), Scale ($299/month) and Business ($990/month), with annual billing cutting roughly 17% off. **Commercial rights begin on the Starter plan — the free tier is for evaluation only.** Instant Voice Cloning is available on paid plans, while Professional Voice Cloning unlocks at Creator. For most active solo creators, Creator is the practical starting point. Credit allowances change from time to time, so confirm the live plan page before budgeting.',
-            pros: ['Best voice naturalness available in 2026', 'Instant and professional voice cloning', 'Broad multilingual coverage and dubbing', 'API for automated publishing workflows'],
+            content: "In our editorial view, ElevenLabs produces the most natural-sounding AI voices available in 2026, handling pauses, emphasis and emotional variation more convincingly than basic TTS systems. Self-serve plans run Free, Starter ($6/month), Creator ($22/month), Pro ($99/month), Scale ($299/month) and Business ($990/month), with annual billing cutting roughly 17% off. **Commercial rights begin on the Starter plan — the free tier is for evaluation only.** Instant Voice Cloning is available on paid plans, while Professional Voice Cloning unlocks at Creator. For most active solo creators, Creator is the practical starting point. Credit allowances change from time to time, so confirm the live plan page before budgeting.",
+            pros: ["Very natural-sounding voices", 'Instant and professional voice cloning', 'Broad multilingual coverage and dubbing', 'API for automated publishing workflows'],
             cons: ['No commercial rights on the free tier', 'Heavy production gets expensive quickly', 'Credit system is confusing for long-form work', 'Cloning requires careful consent handling'],
             affiliateLinks: [
               {
@@ -103,7 +92,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — Best Free Local TTS',
             tagline: 'Apache 2.0 weights, no per-character cost, runs on a plain CPU.',
-            content: 'Kokoro-82M is an 82-million-parameter model built on a StyleTTS 2 architecture with an ISTFTNet decoder and no diffusion step. The v1.0 release ships 54 voices across 8 languages at 24 kHz, with weights of roughly 327 MB. Despite the small size, quality holds up against far larger models, and it generates at or near real time on a modern laptop CPU without a GPU. **The weights are Apache 2.0, which makes it unusually clean for commercial work** — though you should still confirm the licence of the software wrapper and any individual voice assets you use. For creators publishing at high volume, it removes the per-character cost that makes cloud TTS expensive at scale.',
+            content: "Kokoro-82M is an 82-million-parameter model built on a StyleTTS 2 architecture with an ISTFTNet decoder and no diffusion step. The v1.0 release ships 54 voices across 8 languages at 24 kHz, with weights of roughly 327 MB. Despite the small size, quality holds up against far larger models, and it generates at or near real time on a modern laptop CPU without a GPU. **The weights are Apache 2.0, which makes it unusually clean for commercial work** — though you should still confirm the licence of the software wrapper and any individual voice assets you use. For creators publishing at high volume, it removes the per-character cost that makes cloud TTS expensive at scale. Model release v1.0 dates from January 27, 2025 ([model card](https://huggingface.co/hexgrad/Kokoro-82M)).",
             pros: ['Apache 2.0 weights — commercially usable', 'Runs offline on CPU, no GPU required', 'No character limits or API costs', 'Small download at roughly 327 MB'],
             cons: ['No voice cloning of any kind', 'Preset voices only, 8 languages', 'Requires local installation and setup', 'Fewer voices than large cloud catalogues'],
           },
@@ -111,7 +100,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — Best for Fast Batch Generation',
             tagline: 'Built for turning many scripts into audio files automatically.',
-            content: 'Piper is a lightweight local engine built on VITS and exported to ONNX, designed for speed rather than expressive performance. It covers 30+ languages with 100+ downloadable voices and runs comfortably on modest hardware, which makes it a good fit for automation and server pipelines. **Two things changed recently and matter for licensing:** the original `rhasspy/piper` repository was archived read-only in October 2025, and active development moved to `OHF-Voice/piper1-gpl` under the Open Home Foundation, where the licence is GPL-3.0 rather than the old MIT. Individual voices carry their own terms in each model card, so check the specific voice you plan to publish with.',
+            content: "Piper is a lightweight local engine built on VITS and exported to ONNX, designed for speed rather than expressive performance. It covers 30+ languages with 100+ downloadable voices and runs comfortably on modest hardware, which makes it a good fit for automation and server pipelines. **Two things changed recently and matter for licensing:** the original `rhasspy/piper` repository was archived read-only in October 2025, and active development moved to `OHF-Voice/piper1-gpl` under the Open Home Foundation, where the licence is GPL-3.0 rather than the old MIT. Individual voices carry their own terms in each model card, so check the specific voice you plan to publish with. The latest release is [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases) from December 3, 2026.",
             pros: ['Very fast local synthesis', 'Strong fit for batch and automation', 'Works well on modest hardware', '30+ languages, 100+ voices'],
             cons: ['Less expressive than premium cloud voices', 'Quality varies a lot between voices', 'Engine is now GPL-3.0, not MIT', 'Voice licences must be checked individually'],
           },
@@ -119,33 +108,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — Best Local Cloning, Non-Commercial Only',
             tagline: 'Excellent offline cloning that you cannot legally monetize.',
-            content: 'XTTS v2 remains one of the most capable open local engines for multilingual voice cloning from a short reference clip. **The licensing is the problem for this audience.** The model weights are released under the Coqui Public Model License, which permits non-commercial use only, and because Coqui Inc. shut down in January 2024 there is no longer anyone to sell a commercial licence. The Python library itself is MPL 2.0 and commercially fine — it is the weights that are restricted. Practically, that makes XTTS v2 a strong choice for personal projects, research and experimentation, and a poor choice for monetized video, client work or paid products. Note also that the original repository is unmaintained and capped at Python 3.11; the actively maintained community fork is `idiap/coqui-ai-TTS`.',
+            content: "XTTS v2 remains one of the most capable open local engines for multilingual voice cloning from a short reference clip. **The licensing is the problem for this audience.** The model weights are released under the Coqui Public Model License, which permits non-commercial use only, and because Coqui Inc. shut down in January 2024 there is no longer anyone to sell a commercial licence. The Python library itself is MPL 2.0 and commercially fine — it is the weights that are restricted. Practically, that makes XTTS v2 a strong choice for personal projects, research and experimentation, and a poor choice for monetized video, client work or paid products. Note also that the original repository is unmaintained and capped at Python 3.11; the actively maintained community fork is `idiap/coqui-ai-TTS`. The fork’s latest release is [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases) from October 19, 2026.",
             pros: ['High-quality cloning from a short clip', 'Fully offline and private', 'Strong multilingual coverage', 'Maintained community fork available'],
             cons: ['Weights are non-commercial (CPML)', 'No commercial licence obtainable since 2024', 'Original repo unmaintained, Python 3.11 cap', 'Demanding setup and hardware'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — Cloud Alternative for Podcasts',
-            tagline: 'A large voice catalogue aimed at podcast and multilingual narration.',
-            content: 'PlayHT is a cloud voice platform aimed at creators, businesses and developers, and it is the most direct alternative to ElevenLabs for podcast narration, multilingual content and cloning. It offers a large voice catalogue, API access and a workflow oriented toward longer-form spoken content. **Pricing is the weak point for a buying guide:** PlayHT has restructured its plans and quotas more often than its competitors, and current published figures disagree considerably across sources. Commercial rights and usage allowances depend on the specific plan, so open the live pricing page and confirm both before you commit to it for monetized work.',
-            pros: ['Large voice catalogue', 'Strong multilingual narration', 'Voice cloning available', 'API access for developers'],
-            cons: ['Plans and quotas change frequently', 'Free access may exclude commercial rights', 'Quality varies between languages', 'Pricing harder to predict than rivals'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'Check current PlayHT plans',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS: Local Voice Cloning Under Apache 2.0","tagline":"Open weights from the Qwen team with cloning, voice design and 10 languages.","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) is an open speech model series from the Qwen team, released in January 2026 in 0.6B and 1.7B sizes. According to its documentation, the Base models clone a voice from a 3-second recording, and the series covers 10 languages: Chinese, English, Japanese, Korean, German, French, Russian, Portuguese, Spanish and Italian. **The model card lists Apache 2.0**, which permits commercial use; you still need permission from the person whose voice you clone. It runs through the `qwen-tts` Python package, so expect more setup than with a cloud service. The last change to the code repository was on March 17, 2026 (checked December 11, 2026).","pros":["Apache 2.0 licence on the model card","Voice cloning from a short clip","Runs locally","10 languages"],"cons":["Python setup required","GPU is the practical route","No repository change since March 2026","Fewer languages than Piper"]},
         ],
       },
       commercialRights: {
         title: 'Commercial Rights and Voice Cloning Rules',
         content: [
           'Commercial use is the single most important factor when choosing an AI voice tool, and it is where this category trips people up. A tool can let you generate audio for free while still prohibiting monetized publication, client work, advertising or redistribution.',
-          'There is no single answer across these five tools: Kokoro’s weights are permissively licensed, ElevenLabs and PlayHT gate commercial use behind paid plans, Piper’s answer depends on the individual voice, and Coqui XTTS v2 excludes commercial use altogether.',
+          "There is no single answer across these five tools: Kokoro and Qwen3-TTS weights are permissively licensed, ElevenLabs gates commercial use behind paid plans, Piper’s answer depends on the individual voice, and Coqui XTTS v2 excludes commercial use altogether.",
         ],
         items: [
           'Confirm whether your specific plan includes commercial rights — free tiers frequently do not.',
@@ -162,7 +136,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { 'Content type': 'Monetized YouTube', 'Recommended': 'ElevenLabs', 'Why': 'Expressive narration with clear commercial rights' },
           { 'Content type': 'High-volume publishing', 'Recommended': 'Kokoro-82M', 'Why': 'No per-character cost, Apache 2.0 weights' },
-          { 'Content type': 'Podcasts', 'Recommended': 'ElevenLabs or PlayHT', 'Why': 'Long-form workflow and multiple speakers' },
+          { 'Content type': 'Podcasts', 'Recommended': "ElevenLabs", 'Why': 'Long-form workflow and multiple speakers' },
           { 'Content type': 'Online courses', 'Recommended': 'ElevenLabs', 'Why': 'Consistent voice identity across long scripts' },
           { 'Content type': 'Bulk or automated audio', 'Recommended': 'Piper TTS', 'Why': 'Fastest local batch synthesis' },
           { 'Content type': 'Private or confidential', 'Recommended': 'Kokoro or Piper', 'Why': 'Scripts never leave your machine' },
@@ -186,7 +160,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Can I use AI TTS audio commercially?',
-            a: 'It depends entirely on the tool. Kokoro-82M’s weights are Apache 2.0 and permit commercial use. ElevenLabs and PlayHT require a paid plan — their free tiers are for evaluation, not monetized publishing. Piper depends on the individual voice model’s licence. Coqui XTTS v2 does not permit commercial use at all, because its weights are under the non-commercial CPML licence. Always verify the terms for the specific plan and voice you use.',
+            a: "It depends entirely on the tool. Kokoro-82M and Qwen3-TTS publish their weights under Apache 2.0, which permits commercial use. ElevenLabs requires a paid plan; its free tier is for evaluation, not monetized publishing. Piper depends on the individual voice model’s licence. Coqui XTTS v2 does not permit commercial use, because its weights are under the non-commercial CPML licence. Always verify the terms for the specific plan and voice you use.",
           },
           {
             q: 'What is the best free AI text-to-speech in 2026?',
@@ -206,8 +180,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Can AI TTS copy my voice?',
-            a: 'Yes. ElevenLabs and PlayHT both offer cloud voice cloning, and Coqui XTTS v2 can clone locally from a short reference clip. Only clone a voice you own or have clear, documented permission to use. Do not use voice cloning to impersonate anyone or to mislead an audience, and check how the provider stores and reuses your voice data.',
+            a: "Yes. ElevenLabs offers cloud voice cloning, and Qwen3-TTS and Coqui XTTS v2 can clone locally from a short reference clip. Only clone a voice you own or have clear, documented permission to use. Do not use voice cloning to impersonate anyone or to mislead an audience, and check how a provider stores and reuses your voice data.",
           },
+        {"q":"What happened to PlayHT?","a":"[TechCrunch reported in July 2025](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/) that Meta bought Play AI, the company behind PlayHT. When we checked on December 11, 2026, the play.ht address no longer resolved, so we removed PlayHT from this comparison. If you used it, look at ElevenLabs for cloud narration or Qwen3-TTS for local cloning."},
         ],
       },
       related: {
@@ -223,64 +198,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   de: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-de.webp',
     type: 'comparison',
     title: 'Beste KI Text-to-Speech für Content Creator 2026',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: 'Beste KI Text-to-Speech für Content Creator 2026',
-    metaDescription: 'ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 und PlayHT im Vergleich für Creator 2026 — Stimmqualität, Preise und welche Tools Sie kommerziell nutzen dürfen.',
+    metaDescription: "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 und Qwen3-TTS für Creator 2026 verglichen: Stimmklonen, Preise und was Sie kommerziell nutzen dürfen.",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**ElevenLabs ist insgesamt das beste KI-Text-to-Speech für Content Creator, Kokoro-82M die beste kostenlose lokale Alternative. Entscheidend ist aber nicht die Stimmqualität, sondern die Lizenz: ElevenLabs und PlayHT verlangen für monetarisierte Inhalte einen kostenpflichtigen Tarif, Kokoro steht unter Apache 2.0, und Coqui XTTS v2 ist ausschließlich nicht-kommerziell nutzbar.**',
+    leadAnswerBlock: "**ElevenLabs ist unsere Wahl für KI-Text-to-Speech für Content Creator, Kokoro-82M unsere kostenlose lokale Alternative. Entscheidend ist die Lizenz: ElevenLabs verlangt für monetarisierte Inhalte einen kostenpflichtigen Tarif, Kokoro und Qwen3-TTS stehen unter Apache 2.0, und Coqui XTTS v2 ist ausschließlich nicht-kommerziell nutzbar.**",
     quickAnswerTop: {
       de: {
         question: 'Welches KI Text-to-Speech ist am besten für Content Creator?',
-        answer: 'ElevenLabs ist die beste Wahl für monetarisierte Inhalte — die natürlichsten Stimmen, sofortiges und professionelles Stimmklonen sowie kommerzielle Rechte ab dem Starter-Tarif für 6 $/Monat. Kokoro-82M ist die beste kostenlose lokale Option: Apache-2.0-Lizenz, läuft auf einer normalen CPU und verursacht keine Kosten pro Zeichen. Prüfen Sie vor der Veröffentlichung unbedingt die Lizenz, denn die kommerziellen Rechte unterscheiden sich hier erheblich.',
+        answer: "Nach unserer redaktionellen Einschätzung: ElevenLabs ist die beste Wahl für monetarisierte Inhalte — die natürlichsten Stimmen, sofortiges und professionelles Stimmklonen sowie kommerzielle Rechte ab dem Starter-Tarif für 6 $/Monat. Kokoro-82M ist die beste kostenlose lokale Option: Apache-2.0-Lizenz, läuft auf einer normalen CPU und verursacht keine Kosten pro Zeichen. Prüfen Sie vor der Veröffentlichung unbedingt die Lizenz, denn die kommerziellen Rechte unterscheiden sich hier erheblich.",
         bullets: [
           'ElevenLabs: beste Stimmqualität und Klonierung — kommerzielle Nutzung erst ab kostenpflichtigem Tarif (ab 6 $/Monat)',
           'Kokoro-82M: bestes kostenloses lokales TTS — Apache-2.0-Gewichte, CPU-freundlich, 54 Stimmen in 8 Sprachen',
           'Piper TTS: schnellste lokale Stapelverarbeitung — Lizenz variiert je Stimmmodell',
           'Coqui XTTS v2: bestes lokales Stimmklonen, aber die Gewichte sind rein nicht-kommerziell',
-          'PlayHT: Cloud-Alternative für Podcasts und mehrsprachige Narration',
+          "Qwen3-TTS: lokales Stimmklonen, Gewichte unter Apache 2.0, 10 Sprachen",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: 'Das beste KI Text-to-Speech für Content Creator 2026 ist ElevenLabs für kommerzielle Cloud-Narration und Kokoro-82M für unbegrenzte kostenlose lokale Synthese.',
+        text: "Nach unserer redaktionellen Einschätzung: Das beste KI Text-to-Speech für Content Creator 2026 ist ElevenLabs für kommerzielle Cloud-Narration und Kokoro-82M für unbegrenzte kostenlose lokale Synthese.",
       },
       {
         type: 'plain-terms',
         text: 'KI Text-to-Speech wandelt Textskripte mit neuronalen Stimmmodellen in gesprochenes Audio um — ideal für YouTube-Voiceovers, Podcast-Intros und Barrierefreiheit.',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — insgesamt am besten.** Die natürlichsten Stimmen sowie sofortiges und professionelles Stimmklonen. Kommerzielle Rechte gelten ab dem kostenpflichtigen Starter-Tarif, nicht in der Gratisversion.',
+          "**ElevenLabs — insgesamt am besten.** Nach unserer redaktionellen Einschätzung: Die natürlichsten Stimmen sowie sofortiges und professionelles Stimmklonen. Kommerzielle Rechte gelten ab dem kostenpflichtigen Starter-Tarif, nicht in der Gratisversion.",
           '**Kokoro-82M — beste kostenlose lokale Option.** Apache-2.0-Gewichte, 54 Stimmen in 8 Sprachen, läuft nahezu in Echtzeit auf einer normalen CPU, ohne Kosten pro Zeichen.',
           '**Piper TTS — am besten für große Mengen.** Schnelle lokale Synthese in über 30 Sprachen, aber jedes Stimmmodell hat eine eigene Lizenz, die Sie einzeln prüfen müssen.',
           '**Coqui XTTS v2 — bestes lokales Klonen, mit Haken.** Die Gewichte stehen unter der nicht-kommerziellen CPML-Lizenz und eignen sich damit nicht als Basis für monetarisierte Inhalte.',
-          '**PlayHT — Cloud-Alternative für Podcasts.** Großer Stimmkatalog und mehrsprachige Narration; die kommerziellen Rechte hängen vom gebuchten Tarif ab.',
+          "**Qwen3-TTS: lokales Klonen unter freizügiger Lizenz.** Gewichte unter Apache 2.0, 10 Sprachen und laut Projekt Stimmklonen aus einem 3-Sekunden-Clip. Erfordert eine Python-Einrichtung; praktisch ist eine GPU.",
           '**Die eigentliche Entscheidung ist die Lizenz, nicht die Audioqualität.** Prüfen Sie kommerzielle Rechte für Tarif, Modellgewichte und die einzelne Stimme, bevor Sie veröffentlichen.',
         ],
       },
@@ -293,7 +257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tool': 'Kokoro-82M', 'Typ': 'Lokal', 'Stimmklonen': 'Nein (54 feste Stimmen)', 'Kommerzielle Nutzung': 'Ja — Apache-2.0-Gewichte', 'Ideal für': 'Kostenlose unbegrenzte Narration' },
           { 'Tool': 'Piper TTS', 'Typ': 'Lokal', 'Stimmklonen': 'Nein (feste Stimmen)', 'Kommerzielle Nutzung': 'Je nach Stimmmodell', 'Ideal für': 'Schnelle Stapelverarbeitung' },
           { 'Tool': 'Coqui XTTS v2', 'Typ': 'Lokal', 'Stimmklonen': 'Ja (6-Sekunden-Clip)', 'Kommerzielle Nutzung': 'Nein — CPML ist nicht-kommerziell', 'Ideal für': 'Private und Forschungsprojekte' },
-          { 'Tool': 'PlayHT', 'Typ': 'Cloud', 'Stimmklonen': 'Ja', 'Kommerzielle Nutzung': 'Nur Bezahltarife', 'Ideal für': 'Podcasts und Mehrsprachigkeit' },
+          {"Tool":"Qwen3-TTS","Typ":"Lokal","Stimmklonen":"Ja (3-Sekunden-Clip)","Kommerzielle Nutzung":"Ja: Gewichte unter Apache 2.0","Ideal für":"Lokales Klonen"},
         ],
       },
       tools: {
@@ -304,8 +268,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — insgesamt am besten',
             tagline: 'Die stärkste Cloud-Narration für Creator, die ihre Inhalte monetarisieren.',
-            content: 'ElevenLabs erzeugt die natürlichsten KI-Stimmen des Jahres 2026 und beherrscht Pausen, Betonung und emotionale Variation deutlich überzeugender als einfache TTS-Systeme. Die Selbstbedienungstarife lauten Free, Starter (6 $/Monat), Creator (22 $/Monat), Pro (99 $/Monat), Scale (299 $/Monat) und Business (990 $/Monat); jährliche Zahlung spart rund 17 %. **Kommerzielle Rechte beginnen beim Starter-Tarif — die Gratisversion dient ausschließlich zum Testen.** Instant Voice Cloning ist in allen Bezahltarifen enthalten, professionelles Stimmklonen ab Creator. Für die meisten aktiven Solo-Creator ist Creator der sinnvolle Einstieg. Die Kontingente ändern sich gelegentlich, prüfen Sie daher die aktuelle Preisseite. Für EU-Kunden wird auf die genannten Beträge Mehrwertsteuer erhoben.',
-            pros: ['Beste Stimmnatürlichkeit im Jahr 2026', 'Sofortiges und professionelles Stimmklonen', 'Breite Mehrsprachigkeit und Dubbing', 'API für automatisierte Workflows'],
+            content: "Nach unserer redaktionellen Einschätzung: ElevenLabs erzeugt die natürlichsten KI-Stimmen des Jahres 2026 und beherrscht Pausen, Betonung und emotionale Variation deutlich überzeugender als einfache TTS-Systeme. Die Selbstbedienungstarife lauten Free, Starter (6 $/Monat), Creator (22 $/Monat), Pro (99 $/Monat), Scale (299 $/Monat) und Business (990 $/Monat); jährliche Zahlung spart rund 17 %. **Kommerzielle Rechte beginnen beim Starter-Tarif — die Gratisversion dient ausschließlich zum Testen.** Instant Voice Cloning ist in allen Bezahltarifen enthalten, professionelles Stimmklonen ab Creator. Für die meisten aktiven Solo-Creator ist Creator der sinnvolle Einstieg. Die Kontingente ändern sich gelegentlich, prüfen Sie daher die aktuelle Preisseite. Für EU-Kunden wird auf die genannten Beträge Mehrwertsteuer erhoben.",
+            pros: ["Sehr natürlich klingende Stimmen", 'Sofortiges und professionelles Stimmklonen', 'Breite Mehrsprachigkeit und Dubbing', 'API für automatisierte Workflows'],
             cons: ['Keine kommerziellen Rechte in der Gratisversion', 'Bei hoher Produktion schnell teuer', 'Kreditsystem bei Langform verwirrend', 'Klonen erfordert sorgfältige Einwilligung'],
             affiliateLinks: [
               {
@@ -320,7 +284,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — bestes kostenloses lokales TTS',
             tagline: 'Apache-2.0-Gewichte, keine Kosten pro Zeichen, läuft auf einer normalen CPU.',
-            content: 'Kokoro-82M ist ein Modell mit 82 Millionen Parametern auf Basis der StyleTTS-2-Architektur mit ISTFTNet-Decoder und ohne Diffusionsschritt. Die Version v1.0 liefert 54 Stimmen in 8 Sprachen mit 24 kHz; die Gewichte sind rund 327 MB groß. Trotz der geringen Größe hält die Qualität dem Vergleich mit deutlich größeren Modellen stand, und die Erzeugung läuft auf einer modernen Laptop-CPU nahezu in Echtzeit, ganz ohne GPU. **Die Gewichte stehen unter Apache 2.0, was ungewöhnlich klare Verhältnisse für kommerzielle Arbeit schafft** — prüfen Sie dennoch die Lizenz der Software und der einzelnen Stimmdateien. Für Creator mit hohem Publikationsvolumen entfallen so die Kosten pro Zeichen, die Cloud-TTS im großen Maßstab teuer machen.',
+            content: "Kokoro-82M ist ein Modell mit 82 Millionen Parametern auf Basis der StyleTTS-2-Architektur mit ISTFTNet-Decoder und ohne Diffusionsschritt. Die Version v1.0 liefert 54 Stimmen in 8 Sprachen mit 24 kHz; die Gewichte sind rund 327 MB groß. Trotz der geringen Größe hält die Qualität dem Vergleich mit deutlich größeren Modellen stand, und die Erzeugung läuft auf einer modernen Laptop-CPU nahezu in Echtzeit, ganz ohne GPU. **Die Gewichte stehen unter Apache 2.0, was ungewöhnlich klare Verhältnisse für kommerzielle Arbeit schafft** — prüfen Sie dennoch die Lizenz der Software und der einzelnen Stimmdateien. Für Creator mit hohem Publikationsvolumen entfallen so die Kosten pro Zeichen, die Cloud-TTS im großen Maßstab teuer machen. Das Modell-Release v1.0 stammt vom 27. Januar 2025 ([Modellkarte](https://huggingface.co/hexgrad/Kokoro-82M)).",
             pros: ['Apache-2.0-Gewichte — kommerziell nutzbar', 'Läuft offline auf der CPU, keine GPU nötig', 'Keine Zeichenlimits oder API-Kosten', 'Kleiner Download von rund 327 MB'],
             cons: ['Überhaupt kein Stimmklonen', 'Nur feste Stimmen, 8 Sprachen', 'Erfordert lokale Installation', 'Weniger Stimmen als große Cloud-Kataloge'],
           },
@@ -328,7 +292,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — am besten für schnelle Stapelverarbeitung',
             tagline: 'Gebaut dafür, viele Skripte automatisiert in Audiodateien zu verwandeln.',
-            content: 'Piper ist eine schlanke lokale Engine auf VITS-Basis, nach ONNX exportiert und auf Geschwindigkeit statt auf ausdrucksstarke Darbietung ausgelegt. Sie deckt über 30 Sprachen mit mehr als 100 herunterladbaren Stimmen ab und läuft problemlos auf bescheidener Hardware, was sie für Automatisierung und Server-Pipelines interessant macht. **Zwei Änderungen sind für die Lizenzierung wichtig:** Das ursprüngliche Repository `rhasspy/piper` wurde im Oktober 2025 schreibgeschützt archiviert, und die aktive Entwicklung ist zu `OHF-Voice/piper1-gpl` unter der Open Home Foundation umgezogen, wo die Lizenz GPL-3.0 statt des früheren MIT lautet. Einzelne Stimmen haben eigene Bedingungen in ihrer Model Card — prüfen Sie die konkrete Stimme, mit der Sie veröffentlichen wollen.',
+            content: "Piper ist eine schlanke lokale Engine auf VITS-Basis, nach ONNX exportiert und auf Geschwindigkeit statt auf ausdrucksstarke Darbietung ausgelegt. Sie deckt über 30 Sprachen mit mehr als 100 herunterladbaren Stimmen ab und läuft problemlos auf bescheidener Hardware, was sie für Automatisierung und Server-Pipelines interessant macht. **Zwei Änderungen sind für die Lizenzierung wichtig:** Das ursprüngliche Repository `rhasspy/piper` wurde im Oktober 2025 schreibgeschützt archiviert, und die aktive Entwicklung ist zu `OHF-Voice/piper1-gpl` unter der Open Home Foundation umgezogen, wo die Lizenz GPL-3.0 statt des früheren MIT lautet. Einzelne Stimmen haben eigene Bedingungen in ihrer Model Card — prüfen Sie die konkrete Stimme, mit der Sie veröffentlichen wollen. Die neueste Version ist [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases) vom 3. Dezember 2026.",
             pros: ['Sehr schnelle lokale Synthese', 'Ideal für Stapelverarbeitung und Automatisierung', 'Läuft gut auf bescheidener Hardware', 'Über 30 Sprachen, mehr als 100 Stimmen'],
             cons: ['Weniger ausdrucksstark als Premium-Cloud', 'Qualität schwankt stark je Stimme', 'Engine jetzt GPL-3.0, nicht mehr MIT', 'Stimmlizenzen einzeln zu prüfen'],
           },
@@ -336,33 +300,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — bestes lokales Klonen, nur nicht-kommerziell',
             tagline: 'Hervorragendes Offline-Klonen, das Sie nicht monetarisieren dürfen.',
-            content: 'XTTS v2 bleibt eine der leistungsfähigsten offenen lokalen Engines für mehrsprachiges Stimmklonen aus einem kurzen Referenzclip. **Für diese Zielgruppe ist die Lizenz das Problem.** Die Modellgewichte stehen unter der Coqui Public Model License, die ausschließlich nicht-kommerzielle Nutzung erlaubt, und da Coqui Inc. im Januar 2024 den Betrieb eingestellt hat, gibt es niemanden mehr, der eine kommerzielle Lizenz verkaufen könnte. Die Python-Bibliothek selbst steht unter MPL 2.0 und ist kommerziell unbedenklich — eingeschränkt sind die Gewichte. Praktisch heißt das: XTTS v2 ist stark für private Projekte, Forschung und Experimente und ungeeignet für monetarisierte Videos, Kundenarbeit oder kostenpflichtige Produkte. Beachten Sie außerdem, dass das ursprüngliche Repository nicht mehr gepflegt wird und bei Python 3.11 endet; der aktiv gepflegte Community-Fork ist `idiap/coqui-ai-TTS`.',
+            content: "XTTS v2 bleibt eine der leistungsfähigsten offenen lokalen Engines für mehrsprachiges Stimmklonen aus einem kurzen Referenzclip. **Für diese Zielgruppe ist die Lizenz das Problem.** Die Modellgewichte stehen unter der Coqui Public Model License, die ausschließlich nicht-kommerzielle Nutzung erlaubt, und da Coqui Inc. im Januar 2024 den Betrieb eingestellt hat, gibt es niemanden mehr, der eine kommerzielle Lizenz verkaufen könnte. Die Python-Bibliothek selbst steht unter MPL 2.0 und ist kommerziell unbedenklich — eingeschränkt sind die Gewichte. Praktisch heißt das: XTTS v2 ist stark für private Projekte, Forschung und Experimente und ungeeignet für monetarisierte Videos, Kundenarbeit oder kostenpflichtige Produkte. Beachten Sie außerdem, dass das ursprüngliche Repository nicht mehr gepflegt wird und bei Python 3.11 endet; der aktiv gepflegte Community-Fork ist `idiap/coqui-ai-TTS`. Die neueste Version des Forks ist [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases) vom 19. Oktober 2026.",
             pros: ['Hochwertiges Klonen aus kurzem Clip', 'Vollständig offline und privat', 'Starke Mehrsprachigkeit', 'Gepflegter Community-Fork verfügbar'],
             cons: ['Gewichte sind nicht-kommerziell (CPML)', 'Seit 2024 keine kommerzielle Lizenz erhältlich', 'Original-Repo ungepflegt, Grenze Python 3.11', 'Anspruchsvolle Einrichtung und Hardware'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — Cloud-Alternative für Podcasts',
-            tagline: 'Ein großer Stimmkatalog für Podcasts und mehrsprachige Narration.',
-            content: 'PlayHT ist eine Cloud-Stimmplattform für Creator, Unternehmen und Entwickler und die direkteste Alternative zu ElevenLabs für Podcast-Narration, mehrsprachige Inhalte und Klonen. Sie bietet einen großen Stimmkatalog, API-Zugriff und einen auf längere Sprachinhalte ausgerichteten Workflow. **Für einen Kaufratgeber ist die Preisgestaltung der Schwachpunkt:** PlayHT hat Tarife und Kontingente häufiger umgebaut als die Konkurrenz, und die aktuell veröffentlichten Angaben weichen je nach Quelle deutlich voneinander ab. Kommerzielle Rechte und Nutzungsvolumen hängen vom konkreten Tarif ab — öffnen Sie die aktuelle Preisseite und prüfen Sie beides, bevor Sie sich für monetarisierte Arbeit darauf festlegen.',
-            pros: ['Großer Stimmkatalog', 'Starke mehrsprachige Narration', 'Stimmklonen verfügbar', 'API-Zugriff für Entwickler'],
-            cons: ['Tarife und Kontingente ändern sich häufig', 'Gratiszugang ggf. ohne kommerzielle Rechte', 'Qualität schwankt je nach Sprache', 'Preise schwerer kalkulierbar als bei Rivalen'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'Aktuelle PlayHT-Tarife prüfen',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS: Lokales Stimmklonen unter Apache 2.0","tagline":"Offene Gewichte vom Qwen-Team mit Klonen, Stimmdesign und 10 Sprachen.","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) ist eine offene Sprachmodell-Reihe des Qwen-Teams, erschienen im Januar 2026 in den Größen 0.6B und 1.7B. Laut Dokumentation klonen die Base-Modelle eine Stimme aus einer 3-Sekunden-Aufnahme; die Reihe deckt 10 Sprachen ab: Chinesisch, Englisch, Japanisch, Koreanisch, Deutsch, Französisch, Russisch, Portugiesisch, Spanisch und Italienisch. **Die Modellkarte nennt Apache 2.0**, was kommerzielle Nutzung erlaubt; die Erlaubnis der Person, deren Stimme Sie klonen, brauchen Sie trotzdem. Die Nutzung läuft über das Python-Paket `qwen-tts`, die Einrichtung ist also aufwendiger als bei einem Cloud-Dienst. Die letzte Änderung am Code-Repository stammt vom 17. März 2026 (geprüft am 11. Dezember 2026).","pros":["Apache-2.0-Lizenz laut Modellkarte","Stimmklonen aus kurzem Clip","Läuft lokal","10 Sprachen"],"cons":["Python-Einrichtung nötig","Eine GPU ist der praktische Weg","Seit März 2026 keine Änderung am Repository","Weniger Sprachen als Piper"]},
         ],
       },
       commercialRights: {
         title: 'Kommerzielle Rechte und Regeln zum Stimmklonen',
         content: [
           'Die kommerzielle Nutzung ist der wichtigste Faktor bei der Wahl eines KI-Stimmtools — und genau hier liegt in dieser Kategorie die Stolperfalle. Ein Tool kann Ihnen die kostenlose Erzeugung von Audio erlauben und gleichzeitig monetarisierte Veröffentlichung, Kundenarbeit, Werbung oder Weiterverbreitung untersagen.',
-          'Für diese fünf Tools gibt es keine einheitliche Antwort: Kokoros Gewichte sind freizügig lizenziert, ElevenLabs und PlayHT verlangen für kommerzielle Nutzung einen Bezahltarif, bei Piper hängt es an der einzelnen Stimme, und Coqui XTTS v2 schließt kommerzielle Nutzung vollständig aus.',
+          "Für diese fünf Tools gibt es keine einheitliche Antwort: Die Gewichte von Kokoro und Qwen3-TTS sind freizügig lizenziert, ElevenLabs verlangt für kommerzielle Nutzung einen Bezahltarif, bei Piper hängt es an der einzelnen Stimme, und Coqui XTTS v2 schließt kommerzielle Nutzung vollständig aus.",
         ],
         items: [
           'Prüfen Sie, ob Ihr konkreter Tarif kommerzielle Rechte einschließt — Gratisversionen tun das häufig nicht.',
@@ -379,7 +328,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { 'Inhaltstyp': 'Monetarisiertes YouTube', 'Empfehlung': 'ElevenLabs', 'Warum': 'Ausdrucksstark mit klaren kommerziellen Rechten' },
           { 'Inhaltstyp': 'Hohe Publikationsmenge', 'Empfehlung': 'Kokoro-82M', 'Warum': 'Keine Kosten pro Zeichen, Apache-2.0-Gewichte' },
-          { 'Inhaltstyp': 'Podcasts', 'Empfehlung': 'ElevenLabs oder PlayHT', 'Warum': 'Langform-Workflow und mehrere Sprecher' },
+          { 'Inhaltstyp': 'Podcasts', 'Empfehlung': "ElevenLabs", 'Warum': 'Langform-Workflow und mehrere Sprecher' },
           { 'Inhaltstyp': 'Online-Kurse', 'Empfehlung': 'ElevenLabs', 'Warum': 'Konsistente Stimme über lange Skripte' },
           { 'Inhaltstyp': 'Massen- oder Auto-Audio', 'Empfehlung': 'Piper TTS', 'Warum': 'Schnellste lokale Stapelsynthese' },
           { 'Inhaltstyp': 'Vertrauliche Inhalte', 'Empfehlung': 'Kokoro oder Piper', 'Warum': 'Skripte verlassen den Rechner nie' },
@@ -403,7 +352,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Darf ich KI-TTS-Audio kommerziell nutzen?',
-            a: 'Das hängt vollständig vom Tool ab. Die Gewichte von Kokoro-82M stehen unter Apache 2.0 und erlauben kommerzielle Nutzung. ElevenLabs und PlayHT verlangen einen Bezahltarif — ihre Gratisversionen dienen dem Testen, nicht der monetarisierten Veröffentlichung. Bei Piper entscheidet die Lizenz des jeweiligen Stimmmodells. Coqui XTTS v2 erlaubt überhaupt keine kommerzielle Nutzung, da die Gewichte unter der nicht-kommerziellen CPML-Lizenz stehen. Prüfen Sie immer die Bedingungen für Ihren konkreten Tarif und die verwendete Stimme.',
+            a: "Das hängt vollständig vom Tool ab. Kokoro-82M und Qwen3-TTS veröffentlichen ihre Gewichte unter Apache 2.0, was kommerzielle Nutzung erlaubt. ElevenLabs verlangt einen Bezahltarif; die Gratisversion dient dem Testen, nicht der monetarisierten Veröffentlichung. Bei Piper entscheidet die Lizenz des jeweiligen Stimmmodells. Coqui XTTS v2 erlaubt keine kommerzielle Nutzung, da die Gewichte unter der nicht-kommerziellen CPML-Lizenz stehen. Prüfen Sie immer die Bedingungen für Ihren konkreten Tarif und die verwendete Stimme.",
           },
           {
             q: 'Was ist das beste kostenlose KI Text-to-Speech 2026?',
@@ -423,8 +372,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Kann KI-TTS meine Stimme kopieren?',
-            a: 'Ja. ElevenLabs und PlayHT bieten beide Stimmklonen in der Cloud, und Coqui XTTS v2 kann lokal aus einem kurzen Referenzclip klonen. Klonen Sie nur Stimmen, die Ihnen gehören oder für die Sie eine klare, dokumentierte Erlaubnis haben. Nutzen Sie Stimmklonen nicht, um jemanden zu imitieren oder ein Publikum zu täuschen, und prüfen Sie, wie der Anbieter Ihre Stimmdaten speichert und weiterverwendet.',
+            a: "Ja. ElevenLabs bietet Stimmklonen in der Cloud, und Qwen3-TTS sowie Coqui XTTS v2 können lokal aus einem kurzen Referenzclip klonen. Klonen Sie nur Stimmen, die Ihnen gehören oder für die Sie eine klare, dokumentierte Erlaubnis haben. Nutzen Sie Stimmklonen nicht, um jemanden zu imitieren oder ein Publikum zu täuschen, und prüfen Sie, wie ein Anbieter Ihre Stimmdaten speichert und weiterverwendet.",
           },
+        {"q":"Was ist mit PlayHT passiert?","a":"[TechCrunch berichtete im Juli 2025](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/), dass Meta Play AI übernommen hat, das Unternehmen hinter PlayHT. Bei unserer Prüfung am 11. Dezember 2026 war die Adresse play.ht nicht mehr erreichbar, deshalb haben wir PlayHT aus diesem Vergleich entfernt. Wenn Sie den Dienst genutzt haben, kommen ElevenLabs für Cloud-Narration oder Qwen3-TTS für lokales Klonen infrage."},
         ],
       },
       related: {
@@ -440,64 +390,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   fr: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-fr.webp',
     type: 'comparison',
     title: 'Meilleurs outils TTS IA pour créateurs de contenu 2026',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: 'Meilleurs outils TTS IA pour créateurs de contenu 2026',
-    metaDescription: 'ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 et PlayHT comparés pour les créateurs en 2026 — qualité vocale, tarifs et droits d’usage commercial réels.',
+    metaDescription: "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 et Qwen3-TTS comparés pour les créateurs en 2026 : clonage vocal, tarifs et droits d’usage commercial.",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**ElevenLabs est globalement le meilleur TTS IA pour les créateurs de contenu, et Kokoro-82M la meilleure alternative locale gratuite. Mais le critère décisif n’est pas la qualité vocale : c’est la licence. ElevenLabs et PlayHT exigent un forfait payant pour tout contenu monétisé, Kokoro est sous Apache 2.0, et Coqui XTTS v2 est strictement non commercial.**',
+    leadAnswerBlock: "**ElevenLabs est notre choix de TTS IA pour les créateurs de contenu, et Kokoro-82M notre alternative locale gratuite. Le critère décisif est la licence : ElevenLabs exige un forfait payant pour tout contenu monétisé, Kokoro et Qwen3-TTS sont sous Apache 2.0, et Coqui XTTS v2 est strictement non commercial.**",
     quickAnswerTop: {
       fr: {
         question: 'Quel est le meilleur TTS IA pour les créateurs de contenu ?',
-        answer: 'ElevenLabs est le meilleur choix pour du contenu monétisé — les voix les plus naturelles, le clonage vocal instantané et professionnel, et des droits commerciaux dès le forfait Starter à 6 $/mois. Kokoro-82M est la meilleure option locale gratuite : licence Apache 2.0, fonctionne sur un simple CPU, sans coût par caractère. Vérifiez la licence avant de publier, car les droits commerciaux diffèrent fortement d’un outil à l’autre.',
+        answer: "Selon notre appréciation éditoriale : ElevenLabs est le meilleur choix pour du contenu monétisé — les voix les plus naturelles, le clonage vocal instantané et professionnel, et des droits commerciaux dès le forfait Starter à 6 $/mois. Kokoro-82M est la meilleure option locale gratuite : licence Apache 2.0, fonctionne sur un simple CPU, sans coût par caractère. Vérifiez la licence avant de publier, car les droits commerciaux diffèrent fortement d’un outil à l’autre.",
         bullets: [
           'ElevenLabs : meilleure qualité vocale et clonage — usage commercial réservé aux forfaits payants (dès 6 $/mois)',
           'Kokoro-82M : meilleur TTS local gratuit — poids Apache 2.0, compatible CPU, 54 voix en 8 langues',
           'Piper TTS : génération locale par lots la plus rapide — licence variable selon le modèle de voix',
           'Coqui XTTS v2 : meilleur clonage vocal local, mais les poids sont strictement non commerciaux',
-          'PlayHT : alternative cloud pour les podcasts et la narration multilingue',
+          "Qwen3-TTS : clonage vocal local, poids sous Apache 2.0, 10 langues",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: 'Le meilleur TTS IA pour créateurs de contenu en 2026 est ElevenLabs pour la narration cloud commerciale et Kokoro-82M pour une synthèse locale gratuite et illimitée.',
+        text: "Selon notre appréciation éditoriale : Le meilleur TTS IA pour créateurs de contenu en 2026 est ElevenLabs pour la narration cloud commerciale et Kokoro-82M pour une synthèse locale gratuite et illimitée.",
       },
       {
         type: 'plain-terms',
         text: 'Le TTS IA convertit des scripts texte en audio vocal grâce à des modèles de voix neuronaux — utile pour les voix off YouTube, les intros podcast et l’accessibilité.',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — le meilleur globalement.** Les voix les plus naturelles ainsi que le clonage instantané et professionnel. Les droits commerciaux commencent au forfait Starter payant, pas à l’offre gratuite.',
+          "**ElevenLabs — le meilleur globalement.** Selon notre appréciation éditoriale : Les voix les plus naturelles ainsi que le clonage instantané et professionnel. Les droits commerciaux commencent au forfait Starter payant, pas à l’offre gratuite.",
           '**Kokoro-82M — la meilleure option locale gratuite.** Poids Apache 2.0, 54 voix en 8 langues, fonctionne quasiment en temps réel sur un simple CPU, sans coût par caractère.',
           '**Piper TTS — le meilleur pour les gros volumes.** Synthèse locale rapide dans plus de 30 langues, mais chaque modèle de voix a sa propre licence, à vérifier individuellement.',
           '**Coqui XTTS v2 — meilleur clonage local, avec une réserve.** Les poids relèvent de la licence non commerciale CPML : ils ne conviennent donc pas à du contenu monétisé.',
-          '**PlayHT — alternative cloud pour les podcasts.** Vaste catalogue de voix et narration multilingue ; les droits commerciaux dépendent du forfait souscrit.',
+          "**Qwen3-TTS : clonage local sous licence permissive.** Poids sous Apache 2.0, 10 langues et, selon le projet, clonage à partir d’un extrait de 3 secondes. Il demande une installation Python ; un GPU est la voie pratique.",
           '**La vraie décision porte sur la licence, pas sur la qualité audio.** Vérifiez les droits commerciaux du forfait, des poids du modèle et de la voix précise avant de publier.',
         ],
       },
@@ -510,7 +449,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Outil': 'Kokoro-82M', 'Type': 'Local', 'Clonage vocal': 'Non (54 voix fixes)', 'Usage commercial': 'Oui — poids Apache 2.0', 'Idéal pour': 'Narration gratuite illimitée' },
           { 'Outil': 'Piper TTS', 'Type': 'Local', 'Clonage vocal': 'Non (voix fixes)', 'Usage commercial': 'Variable selon la voix', 'Idéal pour': 'Génération rapide par lots' },
           { 'Outil': 'Coqui XTTS v2', 'Type': 'Local', 'Clonage vocal': 'Oui (clip de 6 s)', 'Usage commercial': 'Non — CPML non commerciale', 'Idéal pour': 'Projets personnels et recherche' },
-          { 'Outil': 'PlayHT', 'Type': 'Cloud', 'Clonage vocal': 'Oui', 'Usage commercial': 'Forfaits payants uniquement', 'Idéal pour': 'Podcasts et multilingue' },
+          {"Outil":"Qwen3-TTS","Type":"Local","Clonage vocal":"Oui (extrait de 3 s)","Usage commercial":"Oui : poids sous Apache 2.0","Idéal pour":"Clonage local"},
         ],
       },
       tools: {
@@ -521,8 +460,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — le meilleur globalement',
             tagline: 'La narration cloud la plus aboutie pour les créateurs qui monétisent.',
-            content: 'ElevenLabs produit les voix IA les plus naturelles disponibles en 2026, gérant pauses, accentuation et variation émotionnelle bien plus convaincantes que les systèmes TTS basiques. Les forfaits en libre-service sont Free, Starter (6 $/mois), Creator (22 $/mois), Pro (99 $/mois), Scale (299 $/mois) et Business (990 $/mois), la facturation annuelle réduisant la note d’environ 17 %. **Les droits commerciaux commencent au forfait Starter — l’offre gratuite sert uniquement à l’évaluation.** Le clonage vocal instantané est inclus dans les forfaits payants, tandis que le clonage professionnel se débloque au niveau Creator. Pour la plupart des créateurs solos actifs, Creator est le point de départ pertinent. Les quotas de crédits évoluent, consultez donc la page tarifaire en vigueur. Pour les clients de l’UE, la TVA s’ajoute aux montants indiqués.',
-            pros: ['Meilleure naturalité vocale en 2026', 'Clonage vocal instantané et professionnel', 'Large couverture multilingue et doublage', 'API pour automatiser la publication'],
+            content: "Selon notre appréciation éditoriale : ElevenLabs produit les voix IA les plus naturelles disponibles en 2026, gérant pauses, accentuation et variation émotionnelle bien plus convaincantes que les systèmes TTS basiques. Les forfaits en libre-service sont Free, Starter (6 $/mois), Creator (22 $/mois), Pro (99 $/mois), Scale (299 $/mois) et Business (990 $/mois), la facturation annuelle réduisant la note d’environ 17 %. **Les droits commerciaux commencent au forfait Starter — l’offre gratuite sert uniquement à l’évaluation.** Le clonage vocal instantané est inclus dans les forfaits payants, tandis que le clonage professionnel se débloque au niveau Creator. Pour la plupart des créateurs solos actifs, Creator est le point de départ pertinent. Les quotas de crédits évoluent, consultez donc la page tarifaire en vigueur. Pour les clients de l’UE, la TVA s’ajoute aux montants indiqués.",
+            pros: ["Des voix très naturelles", 'Clonage vocal instantané et professionnel', 'Large couverture multilingue et doublage', 'API pour automatiser la publication'],
             cons: ['Aucun droit commercial sur l’offre gratuite', 'Coût élevé en production intensive', 'Système de crédits confus en format long', 'Le clonage exige un consentement rigoureux'],
             affiliateLinks: [
               {
@@ -537,7 +476,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — meilleur TTS local gratuit',
             tagline: 'Poids Apache 2.0, aucun coût par caractère, tourne sur un simple CPU.',
-            content: 'Kokoro-82M est un modèle de 82 millions de paramètres bâti sur une architecture StyleTTS 2 avec décodeur ISTFTNet et sans étape de diffusion. La version v1.0 propose 54 voix en 8 langues à 24 kHz, pour des poids d’environ 327 Mo. Malgré sa taille réduite, sa qualité tient tête à des modèles bien plus lourds, et il génère à une vitesse proche du temps réel sur le CPU d’un ordinateur portable récent, sans GPU. **Les poids sont sous Apache 2.0, ce qui en fait une base exceptionnellement saine pour un usage commercial** — vérifiez néanmoins la licence de l’implémentation logicielle et des voix utilisées. Pour les créateurs qui publient en volume, cela supprime le coût par caractère qui rend le TTS cloud onéreux à grande échelle.',
+            content: "Kokoro-82M est un modèle de 82 millions de paramètres bâti sur une architecture StyleTTS 2 avec décodeur ISTFTNet et sans étape de diffusion. La version v1.0 propose 54 voix en 8 langues à 24 kHz, pour des poids d’environ 327 Mo. Malgré sa taille réduite, sa qualité tient tête à des modèles bien plus lourds, et il génère à une vitesse proche du temps réel sur le CPU d’un ordinateur portable récent, sans GPU. **Les poids sont sous Apache 2.0, ce qui en fait une base exceptionnellement saine pour un usage commercial** — vérifiez néanmoins la licence de l’implémentation logicielle et des voix utilisées. Pour les créateurs qui publient en volume, cela supprime le coût par caractère qui rend le TTS cloud onéreux à grande échelle. La version v1.0 du modèle date du 27 janvier 2025 ([fiche du modèle](https://huggingface.co/hexgrad/Kokoro-82M)).",
             pros: ['Poids Apache 2.0 — exploitables commercialement', 'Fonctionne hors ligne sur CPU, sans GPU', 'Aucune limite de caractères ni coût d’API', 'Téléchargement léger d’environ 327 Mo'],
             cons: ['Aucun clonage vocal', 'Voix prédéfinies uniquement, 8 langues', 'Nécessite une installation locale', 'Moins de voix que les catalogues cloud'],
           },
@@ -545,7 +484,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — le meilleur pour la génération par lots',
             tagline: 'Conçu pour transformer automatiquement de nombreux scripts en fichiers audio.',
-            content: 'Piper est un moteur local léger fondé sur VITS et exporté en ONNX, pensé pour la vitesse plutôt que pour l’expressivité. Il couvre plus de 30 langues avec plus de 100 voix téléchargeables et tourne confortablement sur du matériel modeste, ce qui en fait un bon choix pour l’automatisation et les pipelines serveur. **Deux évolutions récentes comptent pour la licence :** le dépôt d’origine `rhasspy/piper` a été archivé en lecture seule en octobre 2025, et le développement actif a migré vers `OHF-Voice/piper1-gpl` sous l’égide de l’Open Home Foundation, où la licence est GPL-3.0 et non plus l’ancienne MIT. Chaque voix possède ses propres conditions dans sa model card : vérifiez la voix précise avec laquelle vous comptez publier.',
+            content: "Piper est un moteur local léger fondé sur VITS et exporté en ONNX, pensé pour la vitesse plutôt que pour l’expressivité. Il couvre plus de 30 langues avec plus de 100 voix téléchargeables et tourne confortablement sur du matériel modeste, ce qui en fait un bon choix pour l’automatisation et les pipelines serveur. **Deux évolutions récentes comptent pour la licence :** le dépôt d’origine `rhasspy/piper` a été archivé en lecture seule en octobre 2025, et le développement actif a migré vers `OHF-Voice/piper1-gpl` sous l’égide de l’Open Home Foundation, où la licence est GPL-3.0 et non plus l’ancienne MIT. Chaque voix possède ses propres conditions dans sa model card : vérifiez la voix précise avec laquelle vous comptez publier. La dernière version est [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases), du 3 décembre 2026.",
             pros: ['Synthèse locale très rapide', 'Excellent pour les lots et l’automatisation', 'Fonctionne bien sur matériel modeste', 'Plus de 30 langues, plus de 100 voix'],
             cons: ['Moins expressif que le cloud premium', 'Qualité très variable selon les voix', 'Moteur désormais GPL-3.0, plus MIT', 'Licences des voix à vérifier une par une'],
           },
@@ -553,33 +492,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — meilleur clonage local, non commercial',
             tagline: 'Un excellent clonage hors ligne que vous ne pouvez pas monétiser.',
-            content: 'XTTS v2 reste l’un des moteurs locaux ouverts les plus performants pour le clonage vocal multilingue à partir d’un court extrait de référence. **Pour ce public, le problème est la licence.** Les poids du modèle relèvent de la Coqui Public Model License, qui n’autorise qu’un usage non commercial, et comme Coqui Inc. a cessé son activité en janvier 2024, plus personne ne peut vendre de licence commerciale. La bibliothèque Python elle-même est sous MPL 2.0 et ne pose aucun problème commercial — ce sont les poids qui sont restreints. Concrètement, XTTS v2 convient très bien aux projets personnels, à la recherche et à l’expérimentation, et mal aux vidéos monétisées, aux prestations client ou aux produits payants. Notez aussi que le dépôt d’origine n’est plus maintenu et plafonne à Python 3.11 ; le fork communautaire activement maintenu est `idiap/coqui-ai-TTS`.',
+            content: "XTTS v2 reste l’un des moteurs locaux ouverts les plus performants pour le clonage vocal multilingue à partir d’un court extrait de référence. **Pour ce public, le problème est la licence.** Les poids du modèle relèvent de la Coqui Public Model License, qui n’autorise qu’un usage non commercial, et comme Coqui Inc. a cessé son activité en janvier 2024, plus personne ne peut vendre de licence commerciale. La bibliothèque Python elle-même est sous MPL 2.0 et ne pose aucun problème commercial — ce sont les poids qui sont restreints. Concrètement, XTTS v2 convient très bien aux projets personnels, à la recherche et à l’expérimentation, et mal aux vidéos monétisées, aux prestations client ou aux produits payants. Notez aussi que le dépôt d’origine n’est plus maintenu et plafonne à Python 3.11 ; le fork communautaire activement maintenu est `idiap/coqui-ai-TTS`. La dernière version du fork est la [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases), du 19 octobre 2026.",
             pros: ['Clonage de qualité à partir d’un court extrait', 'Entièrement hors ligne et privé', 'Forte couverture multilingue', 'Fork communautaire maintenu disponible'],
             cons: ['Poids non commerciaux (CPML)', 'Aucune licence commerciale depuis 2024', 'Dépôt d’origine abandonné, limite Python 3.11', 'Installation et matériel exigeants'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — alternative cloud pour les podcasts',
-            tagline: 'Un vaste catalogue de voix orienté podcast et narration multilingue.',
-            content: 'PlayHT est une plateforme vocale cloud destinée aux créateurs, aux entreprises et aux développeurs, et l’alternative la plus directe à ElevenLabs pour la narration podcast, le contenu multilingue et le clonage. Elle propose un vaste catalogue de voix, un accès API et un flux de travail pensé pour les contenus parlés longs. **Le point faible pour un guide d’achat, c’est la tarification :** PlayHT a remanié ses forfaits et ses quotas plus souvent que ses concurrents, et les chiffres publiés divergent nettement selon les sources. Les droits commerciaux et les volumes dépendent du forfait précis : ouvrez la page tarifaire en vigueur et vérifiez les deux avant de vous engager pour un usage monétisé.',
-            pros: ['Vaste catalogue de voix', 'Narration multilingue solide', 'Clonage vocal disponible', 'Accès API pour les développeurs'],
-            cons: ['Forfaits et quotas changent souvent', 'L’accès gratuit peut exclure le commercial', 'Qualité variable selon les langues', 'Tarifs moins prévisibles que les rivaux'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'Voir les tarifs PlayHT actuels',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS : clonage vocal local sous Apache 2.0","tagline":"Des poids ouverts de l’équipe Qwen avec clonage, création de voix et 10 langues.","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) est une série de modèles vocaux ouverts de l’équipe Qwen, publiée en janvier 2026 en tailles 0.6B et 1.7B. Selon sa documentation, les modèles Base clonent une voix à partir d’un enregistrement de 3 secondes, et la série couvre 10 langues : chinois, anglais, japonais, coréen, allemand, français, russe, portugais, espagnol et italien. **La fiche du modèle indique Apache 2.0**, ce qui autorise l’usage commercial ; il vous faut tout de même l’autorisation de la personne dont vous clonez la voix. L’exécution passe par le paquet Python `qwen-tts` : l’installation est donc plus longue qu’avec un service cloud. La dernière modification du dépôt de code date du 17 mars 2026 (vérifié le 11 décembre 2026).","pros":["Licence Apache 2.0 sur la fiche du modèle","Clonage à partir d’un court extrait","Fonctionne en local","10 langues"],"cons":["Installation Python requise","Un GPU est la voie pratique","Dépôt non modifié depuis mars 2026","Moins de langues que Piper"]},
         ],
       },
       commercialRights: {
         title: 'Droits commerciaux et règles de clonage vocal',
         content: [
           'L’usage commercial est le facteur le plus important dans le choix d’un outil vocal IA, et c’est précisément là que cette catégorie piège les utilisateurs. Un outil peut vous laisser générer de l’audio gratuitement tout en interdisant la publication monétisée, les prestations client, la publicité ou la redistribution.',
-          'Il n’y a pas de réponse unique pour ces cinq outils : les poids de Kokoro sont sous licence permissive, ElevenLabs et PlayHT réservent l’usage commercial aux forfaits payants, la réponse de Piper dépend de la voix choisie, et Coqui XTTS v2 exclut totalement l’usage commercial.',
+          "Il n’y a pas de réponse unique pour ces cinq outils : les poids de Kokoro et de Qwen3-TTS sont sous licence permissive, ElevenLabs réserve l’usage commercial aux forfaits payants, la réponse de Piper dépend de la voix choisie, et Coqui XTTS v2 exclut totalement l’usage commercial.",
         ],
         items: [
           'Vérifiez si votre forfait précis inclut les droits commerciaux — ce n’est souvent pas le cas des offres gratuites.',
@@ -596,7 +520,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { 'Type de contenu': 'YouTube monétisé', 'Recommandation': 'ElevenLabs', 'Pourquoi': 'Narration expressive et droits commerciaux clairs' },
           { 'Type de contenu': 'Publication en volume', 'Recommandation': 'Kokoro-82M', 'Pourquoi': 'Aucun coût par caractère, poids Apache 2.0' },
-          { 'Type de contenu': 'Podcasts', 'Recommandation': 'ElevenLabs ou PlayHT', 'Pourquoi': 'Flux format long et voix multiples' },
+          { 'Type de contenu': 'Podcasts', 'Recommandation': "ElevenLabs", 'Pourquoi': 'Flux format long et voix multiples' },
           { 'Type de contenu': 'Cours en ligne', 'Recommandation': 'ElevenLabs', 'Pourquoi': 'Identité vocale constante sur longs scripts' },
           { 'Type de contenu': 'Audio en masse', 'Recommandation': 'Piper TTS', 'Pourquoi': 'Synthèse locale par lots la plus rapide' },
           { 'Type de contenu': 'Contenu confidentiel', 'Recommandation': 'Kokoro ou Piper', 'Pourquoi': 'Les scripts ne quittent jamais la machine' },
@@ -620,7 +544,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Puis-je utiliser l’audio TTS IA à des fins commerciales ?',
-            a: 'Cela dépend entièrement de l’outil. Les poids de Kokoro-82M sont sous Apache 2.0 et autorisent l’usage commercial. ElevenLabs et PlayHT exigent un forfait payant — leurs offres gratuites servent à évaluer, pas à publier du contenu monétisé. Pour Piper, tout dépend de la licence du modèle de voix. Coqui XTTS v2 n’autorise aucun usage commercial, ses poids relevant de la licence non commerciale CPML. Vérifiez toujours les conditions du forfait et de la voix que vous utilisez.',
+            a: "Cela dépend entièrement de l’outil. Kokoro-82M et Qwen3-TTS publient leurs poids sous Apache 2.0, qui autorise l’usage commercial. ElevenLabs exige un forfait payant ; son offre gratuite sert à évaluer, pas à publier du contenu monétisé. Pour Piper, tout dépend de la licence du modèle de voix. Coqui XTTS v2 n’autorise pas l’usage commercial, ses poids relevant de la licence non commerciale CPML. Vérifiez toujours les conditions du forfait et de la voix que vous utilisez.",
           },
           {
             q: 'Quel est le meilleur TTS IA gratuit en 2026 ?',
@@ -640,8 +564,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Le TTS IA peut-il copier ma voix ?',
-            a: 'Oui. ElevenLabs et PlayHT proposent tous deux le clonage vocal dans le cloud, et Coqui XTTS v2 peut cloner localement à partir d’un court extrait. Ne clonez qu’une voix qui vous appartient ou pour laquelle vous disposez d’une autorisation claire et documentée. N’utilisez pas le clonage pour usurper une identité ou tromper votre audience, et vérifiez comment le fournisseur stocke et réutilise vos données vocales.',
+            a: "Oui. ElevenLabs propose le clonage vocal dans le cloud, et Qwen3-TTS comme Coqui XTTS v2 peuvent cloner localement à partir d’un court extrait. Ne clonez qu’une voix qui vous appartient ou pour laquelle vous disposez d’une autorisation claire et documentée. N’utilisez pas le clonage pour usurper une identité ou tromper votre audience, et vérifiez comment un fournisseur stocke et réutilise vos données vocales.",
           },
+        {"q":"Qu’est devenu PlayHT ?","a":"[TechCrunch a rapporté en juillet 2025](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/) que Meta avait racheté Play AI, la société à l’origine de PlayHT. Lors de notre vérification du 11 décembre 2026, l’adresse play.ht ne répondait plus ; nous avons donc retiré PlayHT de ce comparatif. Si vous l’utilisiez, regardez ElevenLabs pour la narration cloud ou Qwen3-TTS pour le clonage local."},
         ],
       },
       related: {
@@ -657,64 +582,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ja: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-ja.webp',
     type: 'comparison',
     title: 'コンテンツクリエイター向けAIテキスト読み上げ比較 2026年版',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: 'コンテンツクリエイター向けAI TTS比較 2026年版',
-    metaDescription: 'ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2、PlayHTをクリエイター向けに比較。音声品質・料金、そして実際に商用利用できるのはどれかを解説。2026年最新。',
+    metaDescription: "ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2、Qwen3-TTSをクリエイター向けに比較。ボイスクローニング、料金、商用利用の可否を解説。2026年版。",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**総合的にはElevenLabsがコンテンツクリエイター向けAI TTSの最善手で、無料のローカル代替としてはKokoro-82Mが最良です。ただし最も重要な判断材料は音声品質ではなくライセンスです。ElevenLabsとPlayHTは収益化コンテンツに有料プランが必須、KokoroはApache 2.0、Coqui XTTS v2は非商用限定です。**',
+    leadAnswerBlock: "**コンテンツクリエイター向けAI TTSとして当サイトが選ぶのはElevenLabs、無料のローカル代替はKokoro-82Mです。最も重要な判断材料はライセンスです。ElevenLabsは収益化コンテンツに有料プランが必須、KokoroとQwen3-TTSはApache 2.0、Coqui XTTS v2は非商用限定です。**",
     quickAnswerTop: {
       ja: {
         question: 'コンテンツクリエイターに最適なAI TTSはどれですか？',
-        answer: '収益化コンテンツにはElevenLabsが最適です。最も自然な音声、インスタント/プロフェッショナルのボイスクローニングを備え、商用利用権は月額6ドルのStarterプランから付与されます。無料のローカル用途にはKokoro-82Mが最適で、Apache 2.0ライセンス、通常のCPUで動作し、文字単価もかかりません。商用利用の条件はツールごとに大きく異なるため、公開前に必ずライセンスを確認してください。',
+        answer: "当サイトの編集上の見解では、収益化コンテンツにはElevenLabsが最適です。最も自然な音声、インスタント/プロフェッショナルのボイスクローニングを備え、商用利用権は月額6ドルのStarterプランから付与されます。無料のローカル用途にはKokoro-82Mが最適で、Apache 2.0ライセンス、通常のCPUで動作し、文字単価もかかりません。商用利用の条件はツールごとに大きく異なるため、公開前に必ずライセンスを確認してください。",
         bullets: [
           'ElevenLabs：最高の音声品質とクローニング — 商用利用は有料プランが必要（月額6ドル〜）',
           'Kokoro-82M：最良の無料ローカルTTS — Apache 2.0の重み、CPU対応、8言語54音声',
           'Piper TTS：最速のローカル一括生成 — ライセンスは音声モデルごとに異なる',
           'Coqui XTTS v2：最良のローカルボイスクローニングだが、重みは非商用限定',
-          'PlayHT：ポッドキャストと多言語ナレーション向けのクラウド代替',
+          "Qwen3-TTS：ローカルで声をクローニング。重みはApache 2.0、10言語",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: '2026年のコンテンツクリエイター向けベストAI TTSは、商用クラウドナレーションならElevenLabs、無料で無制限のローカル合成ならKokoro-82Mです。',
+        text: "当サイトの編集上の見解では、2026年のコンテンツクリエイター向けベストAI TTSは、商用クラウドナレーションならElevenLabs、無料で無制限のローカル合成ならKokoro-82Mです。",
       },
       {
         type: 'plain-terms',
         text: 'AI TTSはニューラル音声モデルを使ってテキストスクリプトを音声に変換します。YouTube読み上げ、ポッドキャストイントロ、アクセシビリティナレーションに活用できます。',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — 総合最良。** 最も自然な音声に加え、インスタントとプロフェッショナルのボイスクローニングを提供。商用利用権は有料のStarterプランから始まり、無料プランには付きません。',
+          "**ElevenLabs — 総合最良。** 当サイトの編集上の見解では、最も自然な音声に加え、インスタントとプロフェッショナルのボイスクローニングを提供。商用利用権は有料のStarterプランから始まり、無料プランには付きません。",
           '**Kokoro-82M — 無料ローカルの最良選択。** Apache 2.0の重み、8言語54音声、通常のCPUでほぼリアルタイム動作、文字単価なし。',
           '**Piper TTS — 大量生成に最適。** 30以上の言語で高速なローカル合成が可能ですが、音声モデルごとにライセンスが異なるため個別確認が必要です。',
           '**Coqui XTTS v2 — ローカルクローニング最良だが注意点あり。** 重みは非商用のCPMLライセンスで公開されており、収益化コンテンツの基盤には使えません。',
-          '**PlayHT — ポッドキャスト向けクラウド代替。** 大規模な音声カタログと多言語ナレーションを備え、商用利用権は契約プランによって決まります。',
+          "**Qwen3-TTS — 寛容なライセンスのローカルクローニング。** 重みはApache 2.0、10言語に対応し、プロジェクトによると3秒の音声からクローニングできます。Pythonでのセットアップが必要で、実用上はGPUが前提です。",
           '**本当の判断軸は音質ではなくライセンスです。** 公開前にプラン・モデルの重み・使用する個別音声それぞれの商用利用条件を確認してください。',
         ],
       },
@@ -727,7 +641,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'ツール': 'Kokoro-82M', '種別': 'ローカル', 'ボイスクローニング': '不可（54の固定音声）', '商用利用': '可 — Apache 2.0の重み', '最適な用途': '無料で無制限のナレーション' },
           { 'ツール': 'Piper TTS', '種別': 'ローカル', 'ボイスクローニング': '不可（固定音声）', '商用利用': '音声モデルによる', '最適な用途': '高速な一括生成' },
           { 'ツール': 'Coqui XTTS v2', '種別': 'ローカル', 'ボイスクローニング': '可（6秒クリップ）', '商用利用': '不可 — CPMLは非商用', '最適な用途': '個人利用と研究' },
-          { 'ツール': 'PlayHT', '種別': 'クラウド', 'ボイスクローニング': '可', '商用利用': '有料プランのみ', '最適な用途': 'ポッドキャストと多言語' },
+          {"ツール":"Qwen3-TTS","種別":"ローカル","ボイスクローニング":"可（3秒の音声）","商用利用":"可：重みはApache 2.0","最適な用途":"ローカルでのクローニング"},
         ],
       },
       tools: {
@@ -738,8 +652,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — 総合最良',
             tagline: '収益化するクリエイターにとって最も強力なクラウドナレーション。',
-            content: 'ElevenLabsは2026年時点で最も自然なAI音声を生成し、間の取り方、強調、感情の変化を基本的なTTSより格段に説得力のある形で扱えます。セルフサービスのプランはFree、Starter（月6ドル）、Creator（月22ドル）、Pro（月99ドル）、Scale（月299ドル）、Business（月990ドル）で、年払いにすると約17%割安になります。**商用利用権はStarterプランから始まり、無料プランは評価目的に限られます。** インスタントボイスクローニングは有料プランに含まれ、プロフェッショナルボイスクローニングはCreatorから利用できます。活動中の個人クリエイターの多くにとっては、Creatorが現実的な出発点です。クレジット上限は随時変更されるため、予算を組む前に最新の料金ページを確認してください。',
-            pros: ['2026年で最高の音声の自然さ', 'インスタントとプロのボイスクローニング', '幅広い多言語対応と吹き替え', '自動投稿ワークフロー向けAPI'],
+            content: "当サイトの編集上の見解では、ElevenLabsは2026年時点で最も自然なAI音声を生成し、間の取り方、強調、感情の変化を基本的なTTSより格段に説得力のある形で扱えます。セルフサービスのプランはFree、Starter（月6ドル）、Creator（月22ドル）、Pro（月99ドル）、Scale（月299ドル）、Business（月990ドル）で、年払いにすると約17%割安になります。**商用利用権はStarterプランから始まり、無料プランは評価目的に限られます。** インスタントボイスクローニングは有料プランに含まれ、プロフェッショナルボイスクローニングはCreatorから利用できます。活動中の個人クリエイターの多くにとっては、Creatorが現実的な出発点です。クレジット上限は随時変更されるため、予算を組む前に最新の料金ページを確認してください。",
+            pros: ["非常に自然に聞こえる音声", 'インスタントとプロのボイスクローニング', '幅広い多言語対応と吹き替え', '自動投稿ワークフロー向けAPI'],
             cons: ['無料プランには商用利用権がない', '大量制作ではすぐに高額になる', '長尺ではクレジット制度が分かりにくい', 'クローニングには慎重な同意管理が必要'],
             affiliateLinks: [
               {
@@ -754,7 +668,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — 最良の無料ローカルTTS',
             tagline: 'Apache 2.0の重み、文字単価なし、通常のCPUで動作。',
-            content: 'Kokoro-82Mは8,200万パラメータのモデルで、StyleTTS 2アーキテクチャにISTFTNetデコーダーを組み合わせ、拡散ステップを持たない構成です。v1.0リリースでは8言語54音声を24kHzで提供し、重みは約327MBです。サイズは小さいものの、品質ははるかに大きなモデルと比べても遜色なく、GPUなしで最新ノートPCのCPUでもほぼリアルタイムに生成できます。**重みがApache 2.0である点は商用利用の観点で異例なほど扱いやすい要素です** — ただしソフトウェア実装や個別の音声素材のライセンスは別途確認してください。大量に公開するクリエイターにとっては、クラウドTTSを高額にする文字単価を丸ごと回避できます。',
+            content: "Kokoro-82Mは8,200万パラメータのモデルで、StyleTTS 2アーキテクチャにISTFTNetデコーダーを組み合わせ、拡散ステップを持たない構成です。v1.0リリースでは8言語54音声を24kHzで提供し、重みは約327MBです。サイズは小さいものの、品質ははるかに大きなモデルと比べても遜色なく、GPUなしで最新ノートPCのCPUでもほぼリアルタイムに生成できます。**重みがApache 2.0である点は商用利用の観点で異例なほど扱いやすい要素です** — ただしソフトウェア実装や個別の音声素材のライセンスは別途確認してください。大量に公開するクリエイターにとっては、クラウドTTSを高額にする文字単価を丸ごと回避できます。モデルのv1.0は2025年1月27日の公開です（[モデルカード](https://huggingface.co/hexgrad/Kokoro-82M)）。",
             pros: ['Apache 2.0の重み — 商用利用が可能', 'GPU不要、CPUでオフライン動作', '文字数制限もAPI費用もなし', '約327MBの軽量ダウンロード'],
             cons: ['ボイスクローニング機能は一切なし', 'プリセット音声のみ、8言語', 'ローカルへのインストールが必要', '大手クラウドより音声数が少ない'],
           },
@@ -762,7 +676,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — 高速な一括生成に最適',
             tagline: '多数のスクリプトを自動で音声ファイル化するために作られたエンジン。',
-            content: 'PiperはVITSベースでONNXにエクスポートされた軽量なローカルエンジンで、表現力よりも速度を重視した設計です。30以上の言語と100を超えるダウンロード可能な音声に対応し、控えめなハードウェアでも快適に動作するため、自動化やサーバーパイプラインに向いています。**ライセンス面で重要な変更が2つあります。** 元の`rhasspy/piper`リポジトリは2025年10月に読み取り専用としてアーカイブされ、活発な開発はOpen Home Foundation傘下の`OHF-Voice/piper1-gpl`へ移行しました。そこでのライセンスは従来のMITではなくGPL-3.0です。個別の音声にはそれぞれのモデルカードに独自の条件があるため、公開に使う音声を必ず確認してください。',
+            content: "PiperはVITSベースでONNXにエクスポートされた軽量なローカルエンジンで、表現力よりも速度を重視した設計です。30以上の言語と100を超えるダウンロード可能な音声に対応し、控えめなハードウェアでも快適に動作するため、自動化やサーバーパイプラインに向いています。**ライセンス面で重要な変更が2つあります。** 元の`rhasspy/piper`リポジトリは2025年10月に読み取り専用としてアーカイブされ、活発な開発はOpen Home Foundation傘下の`OHF-Voice/piper1-gpl`へ移行しました。そこでのライセンスは従来のMITではなくGPL-3.0です。個別の音声にはそれぞれのモデルカードに独自の条件があるため、公開に使う音声を必ず確認してください。最新版は2026年12月3日公開の[Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases)です。",
             pros: ['非常に高速なローカル合成', '一括処理と自動化に最適', '控えめなハードウェアでも快調', '30以上の言語、100以上の音声'],
             cons: ['プレミアムクラウドより表現力が劣る', '音声ごとに品質の差が大きい', 'エンジンはMITではなくGPL-3.0に', '音声ライセンスは個別確認が必要'],
           },
@@ -770,33 +684,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — ローカルクローニング最良、ただし非商用限定',
             tagline: '優秀なオフラインクローニングだが、収益化には使えない。',
-            content: 'XTTS v2は、短い参照クリップから多言語のボイスクローニングを行えるオープンなローカルエンジンとして今も最有力の一つです。**ただしこの読者層にとっては、ライセンスが問題になります。** モデルの重みはCoqui Public Model Licenseで公開されており非商用利用のみが許諾されます。しかもCoqui Inc.は2024年1月に事業を停止しているため、商用ライセンスを販売できる主体がもはや存在しません。Pythonライブラリ自体はMPL 2.0で商用利用に問題はなく、制限されているのは重みの側です。実務的には、XTTS v2は個人プロジェクト・研究・実験には強力で、収益化動画やクライアントワーク、有料製品には適しません。なお元のリポジトリは保守されておらずPython 3.11が上限です。活発に保守されているコミュニティフォークは`idiap/coqui-ai-TTS`です。',
+            content: "XTTS v2は、短い参照クリップから多言語のボイスクローニングを行えるオープンなローカルエンジンとして今も最有力の一つです。**ただしこの読者層にとっては、ライセンスが問題になります。** モデルの重みはCoqui Public Model Licenseで公開されており非商用利用のみが許諾されます。しかもCoqui Inc.は2024年1月に事業を停止しているため、商用ライセンスを販売できる主体がもはや存在しません。Pythonライブラリ自体はMPL 2.0で商用利用に問題はなく、制限されているのは重みの側です。実務的には、XTTS v2は個人プロジェクト・研究・実験には強力で、収益化動画やクライアントワーク、有料製品には適しません。なお元のリポジトリは保守されておらずPython 3.11が上限です。活発に保守されているコミュニティフォークは`idiap/coqui-ai-TTS`です。フォークの最新版は2026年10月19日公開の[0.28.0](https://github.com/idiap/coqui-ai-TTS/releases)です。",
             pros: ['短いクリップから高品質にクローニング', '完全オフラインでプライベート', '多言語対応が強力', '保守されたコミュニティフォークあり'],
             cons: ['重みは非商用（CPML）', '2024年以降は商用ライセンス入手不可', '元リポジトリは保守停止、Python 3.11上限', 'セットアップとハードウェアの要求が高い'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — ポッドキャスト向けクラウド代替',
-            tagline: 'ポッドキャストと多言語ナレーションに向いた大規模音声カタログ。',
-            content: 'PlayHTはクリエイター、企業、開発者向けのクラウド音声プラットフォームで、ポッドキャストナレーション、多言語コンテンツ、クローニングにおいてElevenLabsの最も直接的な代替となります。大規模な音声カタログ、APIアクセス、長尺音声向けのワークフローを備えています。**購入ガイドの観点では料金体系が弱点です。** PlayHTは競合より頻繁にプランと上限を再編しており、現在公開されている数字も情報源によってかなり食い違います。商用利用権と利用量は契約プラン次第なので、収益化目的で採用を決める前に最新の料金ページで両方を確認してください。',
-            pros: ['大規模な音声カタログ', '多言語ナレーションが強力', 'ボイスクローニングに対応', '開発者向けAPIアクセス'],
-            cons: ['プランと上限の変更が頻繁', '無料枠では商用利用不可の場合あり', '言語によって品質にばらつき', '競合より料金が読みにくい'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'PlayHTの最新プランを確認する',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS — Apache 2.0のローカルボイスクローニング","tagline":"Qwenチームの公開モデル。クローニング、音声デザイン、10言語に対応します。","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)はQwenチームが2026年1月に公開した音声モデルシリーズで、0.6Bと1.7Bのサイズがあります。公式ドキュメントによると、Baseモデルは3秒の録音から声をクローニングでき、シリーズは中国語、英語、日本語、韓国語、ドイツ語、フランス語、ロシア語、ポルトガル語、スペイン語、イタリア語の10言語に対応します。**モデルカードのライセンスはApache 2.0**で商用利用が可能ですが、声をクローニングする相手の許可は別に必要です。Pythonパッケージ`qwen-tts`で動かすため、クラウドサービスより準備に手間がかかります。コードリポジトリの最終更新は2026年3月17日です（2026年12月11日に確認）。","pros":["モデルカードのライセンスがApache 2.0","短い音声からクローニング可能","ローカルで動作","10言語に対応"],"cons":["Pythonでのセットアップが必要","実用上はGPUが前提","2026年3月以降リポジトリの更新なし","Piperより対応言語が少ない"]},
         ],
       },
       commercialRights: {
         title: '商用利用権とボイスクローニングの注意点',
         content: [
           'AI音声ツールを選ぶうえで最も重要な要素は商用利用の可否であり、この分野で最もつまずきやすい点でもあります。無料で音声を生成できるツールでも、収益化した公開、クライアントワーク、広告、再配布は禁じられている場合があります。',
-          'この5つのツールに共通の答えはありません。Kokoroの重みは寛容なライセンスで公開され、ElevenLabsとPlayHTは商用利用を有料プランに限定し、Piperは個別の音声によって異なり、Coqui XTTS v2は商用利用を完全に除外しています。',
+          "この5つのツールに共通の答えはありません。KokoroとQwen3-TTSの重みは寛容なライセンスで公開され、ElevenLabsは商用利用を有料プランに限定し、Piperは個別の音声によって異なり、Coqui XTTS v2は商用利用を完全に除外しています。",
         ],
         items: [
           '契約している具体的なプランに商用利用権が含まれるか確認してください。無料枠では含まれないことが多くあります。',
@@ -813,7 +712,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { 'コンテンツ種別': '収益化YouTube', '推奨': 'ElevenLabs', '理由': '表現力が高く商用利用権も明確' },
           { 'コンテンツ種別': '大量投稿', '推奨': 'Kokoro-82M', '理由': '文字単価なし、Apache 2.0の重み' },
-          { 'コンテンツ種別': 'ポッドキャスト', '推奨': 'ElevenLabsまたはPlayHT', '理由': '長尺ワークフローと複数話者に対応' },
+          { 'コンテンツ種別': 'ポッドキャスト', '推奨': "ElevenLabs", '理由': '長尺ワークフローと複数話者に対応' },
           { 'コンテンツ種別': 'オンライン講座', '推奨': 'ElevenLabs', '理由': '長い台本でも音声の一貫性を維持' },
           { 'コンテンツ種別': '大量・自動音声', '推奨': 'Piper TTS', '理由': '最速のローカル一括合成' },
           { 'コンテンツ種別': '機密性の高い内容', '推奨': 'KokoroまたはPiper', '理由': '台本が端末外に出ない' },
@@ -837,7 +736,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'AI TTS音声を商業利用できますか？',
-            a: 'ツールによって完全に異なります。Kokoro-82Mの重みはApache 2.0で商用利用が可能です。ElevenLabsとPlayHTは有料プランが必要で、無料枠は評価目的であり収益化した公開のためのものではありません。Piperは個別の音声モデルのライセンス次第です。Coqui XTTS v2は重みが非商用のCPMLライセンスであるため、商用利用は一切認められていません。使用するプランと音声の条件を必ず確認してください。',
+            a: "ツールによって完全に異なります。Kokoro-82MとQwen3-TTSは重みをApache 2.0で公開しており、商用利用が可能です。ElevenLabsは有料プランが必要で、無料枠は評価目的であり収益化した公開のためのものではありません。Piperは個別の音声モデルのライセンス次第です。Coqui XTTS v2は重みが非商用のCPMLライセンスであるため、商用利用は認められていません。使用するプランと音声の条件を必ず確認してください。",
           },
           {
             q: '2026年最良の無料AIテキスト読み上げは何ですか？',
@@ -857,8 +756,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'AI TTSは自分の声をコピーできますか？',
-            a: 'できます。ElevenLabsとPlayHTはいずれもクラウドでのボイスクローニングを提供し、Coqui XTTS v2は短い参照クリップからローカルでクローニングできます。クローニングしてよいのは、自分が権利を持つ声か、明確で記録に残る許可を得た声だけです。なりすましや視聴者を欺く目的で使ってはならず、提供元が音声データをどう保存し再利用するかも確認してください。',
+            a: "できます。ElevenLabsはクラウドでのボイスクローニングを提供し、Qwen3-TTSとCoqui XTTS v2は短い参照音声からローカルでクローニングできます。クローニングしてよいのは、自分が権利を持つ声か、明確で記録に残る許可を得た声だけです。なりすましや視聴者を欺く目的で使ってはならず、提供元が音声データをどう保存し再利用するかも確認してください。",
           },
+        {"q":"PlayHTはどうなりましたか？","a":"[TechCrunchは2025年7月](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/)、MetaがPlayHTの運営会社Play AIを買収したと報じました。2026年12月11日に確認したところ、play.htのアドレスは名前解決できなかったため、この比較からPlayHTを外しました。利用していた方は、クラウドならElevenLabs、ローカルでのクローニングならQwen3-TTSを検討してください。"},
         ],
       },
       related: {
@@ -874,64 +774,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   zh: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-zh.webp',
     type: 'comparison',
     title: '2026年内容创作者最佳AI文字转语音工具',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: '2026年内容创作者最佳AI TTS工具对比',
-    metaDescription: '2026年内容创作者最佳AI语音合成工具对比：ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2与PlayHT，涵盖音质、定价，以及哪些真正可以商用。',
+    metaDescription: "2026年内容创作者AI语音合成工具对比：ElevenLabs、Kokoro-82M、Piper、Coqui XTTS v2与Qwen3-TTS，涵盖声音克隆、定价，以及哪些可以商用。",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**综合来看，ElevenLabs 是内容创作者最好的 AI 文字转语音工具，Kokoro-82M 则是最好的免费本地替代方案。但真正的决定性因素不是音质，而是授权：ElevenLabs 和 PlayHT 的商用需要付费套餐，Kokoro 采用 Apache 2.0，而 Coqui XTTS v2 仅限非商业用途。**',
+    leadAnswerBlock: "**面向内容创作者的 AI 文字转语音，我们首选 ElevenLabs，免费的本地替代方案是 Kokoro-82M。最关键的因素是授权：ElevenLabs 商用需要付费套餐，Kokoro 与 Qwen3-TTS 采用 Apache 2.0，而 Coqui XTTS v2 仅限非商业用途。**",
     quickAnswerTop: {
       zh: {
         question: '内容创作者最好用的AI文字转语音是哪个？',
-        answer: '若内容需要变现，ElevenLabs 是最佳选择——音色最自然，支持即时与专业声音克隆，商用授权自每月 6 美元的 Starter 套餐起生效。若要免费本地使用，Kokoro-82M 最合适：Apache 2.0 授权，普通 CPU 即可运行，且没有按字符计费。发布前请务必核对授权，因为这些工具的商用条款差异很大。',
+        answer: "在我们编辑看来，若内容需要变现，ElevenLabs 是最佳选择——音色最自然，支持即时与专业声音克隆，商用授权自每月 6 美元的 Starter 套餐起生效。若要免费本地使用，Kokoro-82M 最合适：Apache 2.0 授权，普通 CPU 即可运行，且没有按字符计费。发布前请务必核对授权，因为这些工具的商用条款差异很大。",
         bullets: [
           'ElevenLabs：音质与克隆最佳——商用需付费套餐（每月 6 美元起）',
           'Kokoro-82M：最佳免费本地 TTS——Apache 2.0 权重，CPU 可跑，8 种语言 54 个音色',
           'Piper TTS：最快的本地批量生成——授权因音色模型而异',
           'Coqui XTTS v2：最佳本地声音克隆，但权重仅限非商业用途',
-          'PlayHT：面向播客与多语种旁白的云端替代方案',
+          "Qwen3-TTS：本地声音克隆，权重采用 Apache 2.0，支持 10 种语言",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: '2026年内容创作者最佳AI TTS：商用云端旁白选 ElevenLabs，免费无限本地合成选 Kokoro-82M。',
+        text: "在我们编辑看来，2026年内容创作者最佳AI TTS：商用云端旁白选 ElevenLabs，免费无限本地合成选 Kokoro-82M。",
       },
       {
         type: 'plain-terms',
         text: 'AI文字转语音利用神经网络声音模型将文本脚本转为语音，适合YouTube配音、播客片头和无障碍朗读等场景。',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — 综合最佳。** 音色最自然，并提供即时与专业声音克隆。商用授权自付费的 Starter 套餐起生效，免费套餐不含商用权。',
+          "**ElevenLabs — 综合最佳。** 在我们编辑看来，音色最自然，并提供即时与专业声音克隆。商用授权自付费的 Starter 套餐起生效，免费套餐不含商用权。",
           '**Kokoro-82M — 最佳免费本地方案。** Apache 2.0 权重，8 种语言 54 个音色，在普通 CPU 上接近实时运行，且无按字符计费。',
           '**Piper TTS — 最适合大批量。** 支持 30 多种语言的快速本地合成，但每个音色模型各有授权，需要逐一核对。',
           '**Coqui XTTS v2 — 本地克隆最佳，但有硬伤。** 权重以非商业的 CPML 协议发布，因此不能作为变现内容的基础。',
-          '**PlayHT — 面向播客的云端替代。** 音色库庞大且支持多语种旁白；商用授权取决于所购套餐。',
+          "**Qwen3-TTS — 宽松授权的本地克隆。** 权重采用 Apache 2.0，支持 10 种语言，项目称可用 3 秒音频完成声音克隆。需要配置 Python 环境，实际使用建议配备 GPU。",
           '**真正要做的决定是授权，而不是音质。** 发布前请分别确认套餐、模型权重以及所用具体音色的商用条款。',
         ],
       },
@@ -944,7 +833,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '工具': 'Kokoro-82M', '类型': '本地', '声音克隆': '不支持（54 个固定音色）', '商用授权': '可以 — Apache 2.0 权重', '最适合': '免费无限旁白' },
           { '工具': 'Piper TTS', '类型': '本地', '声音克隆': '不支持（固定音色）', '商用授权': '因音色模型而异', '最适合': '快速批量生成' },
           { '工具': 'Coqui XTTS v2', '类型': '本地', '声音克隆': '支持（6 秒片段）', '商用授权': '不可 — CPML 为非商业', '最适合': '个人项目与研究' },
-          { '工具': 'PlayHT', '类型': '云端', '声音克隆': '支持', '商用授权': '仅付费套餐', '最适合': '播客与多语种内容' },
+          {"工具":"Qwen3-TTS","类型":"本地","声音克隆":"支持（3 秒音频）","商用授权":"可以：权重为 Apache 2.0","最适合":"本地声音克隆"},
         ],
       },
       tools: {
@@ -955,8 +844,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — 综合最佳',
             tagline: '面向变现创作者的最强云端旁白方案。',
-            content: 'ElevenLabs 生成的是 2026 年最自然的 AI 语音，在停顿、重音与情绪起伏的处理上远比基础 TTS 更有说服力。自助套餐包括 Free、Starter（6 美元/月）、Creator（22 美元/月）、Pro（99 美元/月）、Scale（299 美元/月）与 Business（990 美元/月），按年付费约可省下 17%。**商用授权自 Starter 套餐起生效，免费套餐仅供试用。** 即时声音克隆包含在所有付费套餐中，专业声音克隆则从 Creator 起开放。对多数活跃的个人创作者而言，Creator 是务实的起点。额度会不定期调整，做预算前请查看最新价格页。',
-            pros: ['2026 年最自然的音色', '即时与专业声音克隆', '广泛的多语种与配音支持', '可用于自动发布流程的 API'],
+            content: "在我们编辑看来，ElevenLabs 生成的是 2026 年最自然的 AI 语音，在停顿、重音与情绪起伏的处理上远比基础 TTS 更有说服力。自助套餐包括 Free、Starter（6 美元/月）、Creator（22 美元/月）、Pro（99 美元/月）、Scale（299 美元/月）与 Business（990 美元/月），按年付费约可省下 17%。**商用授权自 Starter 套餐起生效，免费套餐仅供试用。** 即时声音克隆包含在所有付费套餐中，专业声音克隆则从 Creator 起开放。对多数活跃的个人创作者而言，Creator 是务实的起点。额度会不定期调整，做预算前请查看最新价格页。",
+            pros: ["音色听起来非常自然", '即时与专业声音克隆', '广泛的多语种与配音支持', '可用于自动发布流程的 API'],
             cons: ['免费套餐不含商用授权', '高强度制作成本上升很快', '长内容下额度体系较难理解', '克隆需谨慎处理授权同意'],
             affiliateLinks: [
               {
@@ -971,7 +860,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — 最佳免费本地 TTS',
             tagline: 'Apache 2.0 权重，无按字符计费，普通 CPU 即可运行。',
-            content: 'Kokoro-82M 是一个 8200 万参数模型，基于 StyleTTS 2 架构并采用 ISTFTNet 解码器，没有扩散步骤。v1.0 版本提供 8 种语言共 54 个音色，采样率 24 kHz，权重约 327 MB。尽管体积小，其音质仍可与大出许多的模型抗衡，并且在现代笔记本的 CPU 上就能以接近实时的速度生成，无需 GPU。**权重采用 Apache 2.0，这在商用场景中是难得干净的授权**——不过仍应核对软件封装层与所用具体音色素材的授权。对高频发布的创作者来说，它彻底免去了让云端 TTS 在规模化时变贵的按字符成本。',
+            content: "Kokoro-82M 是一个 8200 万参数模型，基于 StyleTTS 2 架构并采用 ISTFTNet 解码器，没有扩散步骤。v1.0 版本提供 8 种语言共 54 个音色，采样率 24 kHz，权重约 327 MB。尽管体积小，其音质仍可与大出许多的模型抗衡，并且在现代笔记本的 CPU 上就能以接近实时的速度生成，无需 GPU。**权重采用 Apache 2.0，这在商用场景中是难得干净的授权**——不过仍应核对软件封装层与所用具体音色素材的授权。对高频发布的创作者来说，它彻底免去了让云端 TTS 在规模化时变贵的按字符成本。模型 v1.0 发布于 2025 年 1 月 27 日（[模型卡](https://huggingface.co/hexgrad/Kokoro-82M)）。",
             pros: ['Apache 2.0 权重 — 可商用', '离线在 CPU 上运行，无需 GPU', '无字符上限，也无 API 费用', '约 327 MB，下载轻量'],
             cons: ['完全不支持声音克隆', '仅预设音色，8 种语言', '需要本地安装配置', '音色数量少于大型云端库'],
           },
@@ -979,7 +868,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — 最适合快速批量生成',
             tagline: '专为把大量脚本自动转成音频文件而设计。',
-            content: 'Piper 是基于 VITS 并导出为 ONNX 的轻量本地引擎，设计目标是速度而非富有表现力的演绎。它覆盖 30 多种语言、100 多个可下载音色，在配置一般的硬件上也能流畅运行，很适合自动化与服务器流水线。**近期有两项变化对授权很关键：** 原先的 `rhasspy/piper` 仓库已于 2025 年 10 月归档为只读，活跃开发迁移至 Open Home Foundation 旗下的 `OHF-Voice/piper1-gpl`，授权也由原来的 MIT 改为 GPL-3.0。各个音色在其模型卡中另有条款，请核对你实际用于发布的那个音色。',
+            content: "Piper 是基于 VITS 并导出为 ONNX 的轻量本地引擎，设计目标是速度而非富有表现力的演绎。它覆盖 30 多种语言、100 多个可下载音色，在配置一般的硬件上也能流畅运行，很适合自动化与服务器流水线。**近期有两项变化对授权很关键：** 原先的 `rhasspy/piper` 仓库已于 2025 年 10 月归档为只读，活跃开发迁移至 Open Home Foundation 旗下的 `OHF-Voice/piper1-gpl`，授权也由原来的 MIT 改为 GPL-3.0。各个音色在其模型卡中另有条款，请核对你实际用于发布的那个音色。最新版本是 2026 年 12 月 3 日发布的 [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases)。",
             pros: ['本地合成速度非常快', '非常适合批处理与自动化', '在一般硬件上表现良好', '30 多种语言、100 多个音色'],
             cons: ['表现力不及高端云端方案', '不同音色之间质量差异大', '引擎现为 GPL-3.0，不再是 MIT', '音色授权需逐一核对'],
           },
@@ -987,33 +876,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — 本地克隆最佳，但仅限非商业',
             tagline: '出色的离线克隆能力，却无法用于变现。',
-            content: 'XTTS v2 依然是从短参考片段进行多语种声音克隆最强的开源本地引擎之一。**但对本文读者而言，问题出在授权上。** 模型权重以 Coqui Public Model License 发布，仅允许非商业用途；而 Coqui Inc. 已于 2024 年 1 月停止运营，如今也不再有任何主体能出售商用授权。Python 库本身为 MPL 2.0，商用没有问题——受限的是权重。实际来说，XTTS v2 很适合个人项目、研究与实验，却不适合变现视频、客户项目或付费产品。另需注意，原仓库已无人维护且最高只支持到 Python 3.11；仍在活跃维护的社区分支是 `idiap/coqui-ai-TTS`。',
+            content: "XTTS v2 依然是从短参考片段进行多语种声音克隆最强的开源本地引擎之一。**但对本文读者而言，问题出在授权上。** 模型权重以 Coqui Public Model License 发布，仅允许非商业用途；而 Coqui Inc. 已于 2024 年 1 月停止运营，如今也不再有任何主体能出售商用授权。Python 库本身为 MPL 2.0，商用没有问题——受限的是权重。实际来说，XTTS v2 很适合个人项目、研究与实验，却不适合变现视频、客户项目或付费产品。另需注意，原仓库已无人维护且最高只支持到 Python 3.11；仍在活跃维护的社区分支是 `idiap/coqui-ai-TTS`。该分支的最新版本是 2026 年 10 月 19 日发布的 [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases)。",
             pros: ['短片段即可高质量克隆', '完全离线且私密', '多语种支持能力强', '有持续维护的社区分支'],
             cons: ['权重为非商业授权（CPML）', '2024 年起已无法获得商用授权', '原仓库停更，上限 Python 3.11', '安装与硬件门槛较高'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — 面向播客的云端替代',
-            tagline: '面向播客与多语种旁白的大型音色库。',
-            content: 'PlayHT 是面向创作者、企业与开发者的云端语音平台，在播客旁白、多语种内容与声音克隆方面是 ElevenLabs 最直接的替代方案。它提供庞大的音色库、API 接入，以及面向长篇口播内容的工作流。**从选购指南的角度看，定价是它的弱项：** PlayHT 调整套餐与额度的频率高于同行，目前各方公布的数字也相差较大。商用授权与用量额度取决于具体套餐，因此在将其用于变现工作之前，请打开当前价格页并同时确认这两项。',
-            pros: ['音色库庞大', '多语种旁白能力强', '支持声音克隆', '面向开发者的 API'],
-            cons: ['套餐与额度变动频繁', '免费额度可能不含商用权', '不同语种质量参差', '价格比同类更难预估'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: '查看 PlayHT 当前套餐',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS — Apache 2.0 授权的本地声音克隆","tagline":"Qwen 团队的开放权重模型，支持克隆、音色设计和 10 种语言。","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 是 Qwen 团队于 2026 年 1 月发布的开放语音模型系列，有 0.6B 和 1.7B 两种规模。根据官方文档，Base 模型可用 3 秒录音克隆声音，整个系列支持 10 种语言：中文、英语、日语、韩语、德语、法语、俄语、葡萄牙语、西班牙语和意大利语。**模型卡标注的许可证是 Apache 2.0**，允许商用；但克隆他人声音仍需取得本人许可。它通过 Python 包 `qwen-tts` 运行，配置步骤比云服务多。代码仓库最后一次更新是 2026 年 3 月 17 日（2026 年 12 月 11 日核实）。","pros":["模型卡标注 Apache 2.0 许可","用短音频即可克隆声音","可本地运行","支持 10 种语言"],"cons":["需要配置 Python 环境","实际使用建议配备 GPU","仓库自 2026 年 3 月后未更新","语言数量少于 Piper"]},
         ],
       },
       commercialRights: {
         title: '商用授权与声音克隆规则',
         content: [
           '选择 AI 语音工具时，能否商用是最重要的因素，也是这一品类最容易让人栽跟头的地方。有的工具允许你免费生成音频，却同时禁止变现发布、客户项目、广告投放或二次分发。',
-          '这五款工具并没有统一答案：Kokoro 的权重采用宽松授权；ElevenLabs 与 PlayHT 把商用限制在付费套餐；Piper 取决于具体音色；而 Coqui XTTS v2 完全排除商用。',
+          "这五款工具并没有统一答案：Kokoro 和 Qwen3-TTS 的权重采用宽松授权；ElevenLabs 把商用限制在付费套餐；Piper 取决于具体音色；而 Coqui XTTS v2 完全排除商用。",
         ],
         items: [
           '确认你所购的具体套餐是否包含商用授权——免费档位往往并不包含。',
@@ -1030,7 +904,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { '内容类型': '变现的 YouTube', '推荐': 'ElevenLabs', '原因': '表现力强且商用授权清晰' },
           { '内容类型': '高频大量发布', '推荐': 'Kokoro-82M', '原因': '无按字符计费，Apache 2.0 权重' },
-          { '内容类型': '播客', '推荐': 'ElevenLabs 或 PlayHT', '原因': '支持长篇流程与多位说话人' },
+          { '内容类型': '播客', '推荐': "ElevenLabs", '原因': '支持长篇流程与多位说话人' },
           { '内容类型': '在线课程', '推荐': 'ElevenLabs', '原因': '长脚本中音色保持一致' },
           { '内容类型': '批量或自动音频', '推荐': 'Piper TTS', '原因': '最快的本地批量合成' },
           { '内容类型': '涉密内容', '推荐': 'Kokoro 或 Piper', '原因': '脚本始终不离开本机' },
@@ -1054,7 +928,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'AI TTS生成的音频可以商业使用吗？',
-            a: '完全取决于所用工具。Kokoro-82M 的权重为 Apache 2.0，允许商用。ElevenLabs 与 PlayHT 需要付费套餐——其免费档位用于试用，而非变现发布。Piper 取决于具体音色模型的授权。Coqui XTTS v2 则完全不允许商用，因为其权重采用非商业的 CPML 协议。请务必核对你所用套餐与音色的具体条款。',
+            a: "完全取决于所用工具。Kokoro-82M 与 Qwen3-TTS 的权重以 Apache 2.0 发布，允许商用。ElevenLabs 需要付费套餐，其免费档位用于试用，而非变现发布。Piper 取决于具体音色模型的授权。Coqui XTTS v2 不允许商用，因为其权重采用非商业的 CPML 协议。请务必核对你所用套餐与音色的具体条款。",
           },
           {
             q: '2026年最佳免费AI文字转语音是什么？',
@@ -1074,8 +948,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'AI TTS 能复制我的声音吗？',
-            a: '可以。ElevenLabs 与 PlayHT 都提供云端声音克隆，Coqui XTTS v2 则可在本地基于一段短参考音频完成克隆。只应克隆你本人拥有、或已获得明确且有记录授权的声音。不要用声音克隆冒充他人或误导受众，同时也要了解服务商如何存储和再利用你的声音数据。',
+            a: "可以。ElevenLabs 提供云端声音克隆，Qwen3-TTS 和 Coqui XTTS v2 则可在本地基于一段短参考音频完成克隆。只应克隆你本人拥有、或已获得明确且有记录授权的声音。不要用声音克隆冒充他人或误导受众，同时也要了解服务商如何存储和再利用你的声音数据。",
           },
+        {"q":"PlayHT 怎么了？","a":"[TechCrunch 于 2025 年 7 月报道](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/)，Meta 收购了 PlayHT 背后的公司 Play AI。我们在 2026 年 12 月 11 日核实时，play.ht 域名已无法解析，因此从本对比中移除了 PlayHT。如果你曾使用它，云端旁白可考虑 ElevenLabs，本地克隆可考虑 Qwen3-TTS。"},
         ],
       },
       related: {
@@ -1091,64 +966,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   es: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-es.webp',
     type: 'comparison',
     title: 'Mejor IA de texto a voz para creadores de contenido 2026',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: 'Mejor IA texto a voz para creadores de contenido 2026',
-    metaDescription: 'ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 y PlayHT comparados para creadores en 2026 — calidad de voz, precios y cuáles puedes usar comercialmente.',
+    metaDescription: "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 y Qwen3-TTS comparados para creadores en 2026: clonación de voz, precios y cuáles permiten uso comercial.",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**ElevenLabs es la mejor IA de texto a voz para creadores de contenido, y Kokoro-82M la mejor alternativa local gratuita. Pero lo que más pesa no es la calidad de voz, sino la licencia: ElevenLabs y PlayHT exigen un plan de pago para trabajo monetizado, Kokoro es Apache 2.0, y Coqui XTTS v2 es exclusivamente no comercial.**',
+    leadAnswerBlock: "**ElevenLabs es nuestra elección de IA de texto a voz para creadores de contenido, y Kokoro-82M nuestra alternativa local gratuita. Lo que más pesa es la licencia: ElevenLabs exige un plan de pago para trabajo monetizado, Kokoro y Qwen3-TTS son Apache 2.0, y Coqui XTTS v2 es exclusivamente no comercial.**",
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la mejor IA de texto a voz para creadores de contenido?',
-        answer: 'ElevenLabs es la mejor opción para contenido monetizado — las voces más naturales, clonación instantánea y profesional, y derechos comerciales a partir del plan Starter de 6 $/mes. Kokoro-82M es la mejor opción local gratuita: licencia Apache 2.0, funciona en una CPU normal y no tiene coste por carácter. Revisa la licencia antes de publicar, porque los derechos comerciales varían mucho entre estas herramientas.',
+        answer: "En nuestra opinión editorial: ElevenLabs es la mejor opción para contenido monetizado — las voces más naturales, clonación instantánea y profesional, y derechos comerciales a partir del plan Starter de 6 $/mes. Kokoro-82M es la mejor opción local gratuita: licencia Apache 2.0, funciona en una CPU normal y no tiene coste por carácter. Revisa la licencia antes de publicar, porque los derechos comerciales varían mucho entre estas herramientas.",
         bullets: [
           'ElevenLabs: mejor calidad de voz y clonación — el uso comercial requiere plan de pago (desde 6 $/mes)',
           'Kokoro-82M: mejor TTS local gratuito — pesos Apache 2.0, compatible con CPU, 54 voces en 8 idiomas',
           'Piper TTS: generación local por lotes más rápida — la licencia varía según el modelo de voz',
           'Coqui XTTS v2: mejor clonación de voz local, pero los pesos son solo no comerciales',
-          'PlayHT: alternativa en la nube para pódcast y narración multilingüe',
+          "Qwen3-TTS: clonación de voz en local, pesos Apache 2.0, 10 idiomas",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: 'El mejor TTS de IA para creadores de contenido en 2026 es ElevenLabs para narración comercial en la nube y Kokoro-82M para síntesis local gratuita e ilimitada.',
+        text: "En nuestra opinión editorial: El mejor TTS de IA para creadores de contenido en 2026 es ElevenLabs para narración comercial en la nube y Kokoro-82M para síntesis local gratuita e ilimitada.",
       },
       {
         type: 'plain-terms',
         text: 'El TTS de IA convierte scripts escritos en audio hablado usando modelos de voz neuronales — útil para voiceovers de YouTube, intros de pódcast y narración de accesibilidad.',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — la mejor en conjunto.** Las voces más naturales junto con clonación instantánea y profesional. Los derechos comerciales empiezan en el plan Starter de pago, no en el gratuito.',
+          "**ElevenLabs — la mejor en conjunto.** En nuestra opinión editorial: Las voces más naturales junto con clonación instantánea y profesional. Los derechos comerciales empiezan en el plan Starter de pago, no en el gratuito.",
           '**Kokoro-82M — la mejor opción local gratuita.** Pesos Apache 2.0, 54 voces en 8 idiomas, funciona casi en tiempo real en una CPU normal y sin coste por carácter.',
           '**Piper TTS — la mejor para volumen alto.** Síntesis local rápida en más de 30 idiomas, pero cada modelo de voz lleva su propia licencia y hay que revisarlas una a una.',
           '**Coqui XTTS v2 — mejor clonación local, con una salvedad.** Los pesos se publican bajo la licencia no comercial CPML, así que no sirven como base para contenido monetizado.',
-          '**PlayHT — alternativa en la nube para pódcast.** Amplio catálogo de voces y narración multilingüe; los derechos comerciales dependen del plan contratado.',
+          "**Qwen3-TTS: clonación local con licencia permisiva.** Pesos Apache 2.0, 10 idiomas y, según el proyecto, clonación a partir de un clip de 3 segundos. Requiere instalar Python; lo práctico es usar una GPU.",
           '**La decisión real es la licencia, no la calidad de audio.** Verifica los derechos comerciales del plan, de los pesos del modelo y de la voz concreta antes de publicar.',
         ],
       },
@@ -1161,7 +1025,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Herramienta': 'Kokoro-82M', 'Tipo': 'Local', 'Clonación de voz': 'No (54 voces fijas)', 'Uso comercial': 'Sí — pesos Apache 2.0', 'Mejor para': 'Narración gratuita ilimitada' },
           { 'Herramienta': 'Piper TTS', 'Tipo': 'Local', 'Clonación de voz': 'No (voces fijas)', 'Uso comercial': 'Varía según la voz', 'Mejor para': 'Generación rápida por lotes' },
           { 'Herramienta': 'Coqui XTTS v2', 'Tipo': 'Local', 'Clonación de voz': 'Sí (clip de 6 s)', 'Uso comercial': 'No — CPML es no comercial', 'Mejor para': 'Proyectos personales e investigación' },
-          { 'Herramienta': 'PlayHT', 'Tipo': 'Nube', 'Clonación de voz': 'Sí', 'Uso comercial': 'Solo planes de pago', 'Mejor para': 'Pódcast y contenido multilingüe' },
+          {"Herramienta":"Qwen3-TTS","Tipo":"Local","Clonación de voz":"Sí (clip de 3 segundos)","Uso comercial":"Sí: pesos Apache 2.0","Mejor para":"Clonación local"},
         ],
       },
       tools: {
@@ -1172,8 +1036,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — la mejor en conjunto',
             tagline: 'La narración en la nube más sólida para creadores que monetizan.',
-            content: 'ElevenLabs produce las voces de IA con sonido más natural disponibles en 2026, y maneja pausas, énfasis y variación emocional de forma mucho más convincente que los sistemas TTS básicos. Los planes de autoservicio son Free, Starter (6 $/mes), Creator (22 $/mes), Pro (99 $/mes), Scale (299 $/mes) y Business (990 $/mes), con un ahorro aproximado del 17 % en facturación anual. **Los derechos comerciales empiezan en el plan Starter — el nivel gratuito es solo para evaluar.** La clonación de voz instantánea se incluye en los planes de pago, mientras que la clonación profesional se desbloquea en Creator. Para la mayoría de creadores en solitario activos, Creator es el punto de partida práctico. Los cupos de créditos cambian de vez en cuando, así que consulta la página de precios vigente. A los clientes de la UE se les añade el IVA sobre estos importes.',
-            pros: ['Mejor naturalidad de voz en 2026', 'Clonación de voz instantánea y profesional', 'Amplia cobertura multilingüe y doblaje', 'API para automatizar la publicación'],
+            content: "En nuestra opinión editorial: ElevenLabs produce las voces de IA con sonido más natural disponibles en 2026, y maneja pausas, énfasis y variación emocional de forma mucho más convincente que los sistemas TTS básicos. Los planes de autoservicio son Free, Starter (6 $/mes), Creator (22 $/mes), Pro (99 $/mes), Scale (299 $/mes) y Business (990 $/mes), con un ahorro aproximado del 17 % en facturación anual. **Los derechos comerciales empiezan en el plan Starter — el nivel gratuito es solo para evaluar.** La clonación de voz instantánea se incluye en los planes de pago, mientras que la clonación profesional se desbloquea en Creator. Para la mayoría de creadores en solitario activos, Creator es el punto de partida práctico. Los cupos de créditos cambian de vez en cuando, así que consulta la página de precios vigente. A los clientes de la UE se les añade el IVA sobre estos importes.",
+            pros: ["Voces de sonido muy natural", 'Clonación de voz instantánea y profesional', 'Amplia cobertura multilingüe y doblaje', 'API para automatizar la publicación'],
             cons: ['Sin derechos comerciales en el plan gratuito', 'Se encarece rápido en producción intensiva', 'Sistema de créditos confuso en formato largo', 'La clonación exige gestionar el consentimiento'],
             affiliateLinks: [
               {
@@ -1188,7 +1052,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — mejor TTS local gratuito',
             tagline: 'Pesos Apache 2.0, sin coste por carácter, funciona en una CPU normal.',
-            content: 'Kokoro-82M es un modelo de 82 millones de parámetros construido sobre una arquitectura StyleTTS 2 con decodificador ISTFTNet y sin paso de difusión. La versión v1.0 incluye 54 voces en 8 idiomas a 24 kHz, con unos pesos de aproximadamente 327 MB. Pese a su tamaño reducido, la calidad aguanta la comparación con modelos mucho mayores, y genera a una velocidad cercana al tiempo real en la CPU de un portátil moderno, sin GPU. **Los pesos son Apache 2.0, lo que lo convierte en una base inusualmente limpia para trabajo comercial** — aun así, conviene revisar la licencia del envoltorio de software y de las voces concretas que utilices. Para creadores que publican mucho volumen, elimina el coste por carácter que encarece el TTS en la nube a gran escala.',
+            content: "Kokoro-82M es un modelo de 82 millones de parámetros construido sobre una arquitectura StyleTTS 2 con decodificador ISTFTNet y sin paso de difusión. La versión v1.0 incluye 54 voces en 8 idiomas a 24 kHz, con unos pesos de aproximadamente 327 MB. Pese a su tamaño reducido, la calidad aguanta la comparación con modelos mucho mayores, y genera a una velocidad cercana al tiempo real en la CPU de un portátil moderno, sin GPU. **Los pesos son Apache 2.0, lo que lo convierte en una base inusualmente limpia para trabajo comercial** — aun así, conviene revisar la licencia del envoltorio de software y de las voces concretas que utilices. Para creadores que publican mucho volumen, elimina el coste por carácter que encarece el TTS en la nube a gran escala. La versión v1.0 del modelo es del 27 de enero de 2025 ([ficha del modelo](https://huggingface.co/hexgrad/Kokoro-82M)).",
             pros: ['Pesos Apache 2.0 — utilizables comercialmente', 'Funciona sin conexión en CPU, sin GPU', 'Sin límites de caracteres ni costes de API', 'Descarga ligera de unos 327 MB'],
             cons: ['Sin clonación de voz de ningún tipo', 'Solo voces predefinidas, 8 idiomas', 'Requiere instalación local', 'Menos voces que los catálogos en la nube'],
           },
@@ -1196,7 +1060,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — la mejor para generación por lotes',
             tagline: 'Diseñada para convertir muchos scripts en archivos de audio automáticamente.',
-            content: 'Piper es un motor local ligero basado en VITS y exportado a ONNX, pensado para la velocidad más que para la interpretación expresiva. Cubre más de 30 idiomas con más de 100 voces descargables y funciona con soltura en hardware modesto, lo que la hace muy adecuada para automatización y pipelines de servidor. **Dos cambios recientes importan para la licencia:** el repositorio original `rhasspy/piper` se archivó en solo lectura en octubre de 2025, y el desarrollo activo se trasladó a `OHF-Voice/piper1-gpl` bajo la Open Home Foundation, donde la licencia es GPL-3.0 en lugar de la antigua MIT. Cada voz tiene sus propias condiciones en su model card, así que revisa la voz concreta con la que vayas a publicar.',
+            content: "Piper es un motor local ligero basado en VITS y exportado a ONNX, pensado para la velocidad más que para la interpretación expresiva. Cubre más de 30 idiomas con más de 100 voces descargables y funciona con soltura en hardware modesto, lo que la hace muy adecuada para automatización y pipelines de servidor. **Dos cambios recientes importan para la licencia:** el repositorio original `rhasspy/piper` se archivó en solo lectura en octubre de 2025, y el desarrollo activo se trasladó a `OHF-Voice/piper1-gpl` bajo la Open Home Foundation, donde la licencia es GPL-3.0 en lugar de la antigua MIT. Cada voz tiene sus propias condiciones en su model card, así que revisa la voz concreta con la que vayas a publicar. La última versión es [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases), del 3 de diciembre de 2026.",
             pros: ['Síntesis local muy rápida', 'Ideal para lotes y automatización', 'Funciona bien en hardware modesto', 'Más de 30 idiomas y 100 voces'],
             cons: ['Menos expresiva que la nube premium', 'La calidad varía mucho entre voces', 'El motor ahora es GPL-3.0, no MIT', 'Licencias de voz a revisar una a una'],
           },
@@ -1204,33 +1068,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — mejor clonación local, solo no comercial',
             tagline: 'Excelente clonación sin conexión que no puedes monetizar.',
-            content: 'XTTS v2 sigue siendo uno de los motores locales abiertos más capaces para clonación de voz multilingüe a partir de un clip de referencia corto. **Para este público, el problema es la licencia.** Los pesos del modelo se publican bajo la Coqui Public Model License, que solo permite uso no comercial, y como Coqui Inc. cerró en enero de 2024 ya no queda nadie que pueda vender una licencia comercial. La biblioteca de Python es MPL 2.0 y no plantea problemas comerciales — lo restringido son los pesos. En la práctica, eso hace de XTTS v2 una gran opción para proyectos personales, investigación y experimentación, y una mala opción para vídeo monetizado, trabajo para clientes o productos de pago. Ten en cuenta además que el repositorio original está sin mantenimiento y se queda en Python 3.11; el fork comunitario activo es `idiap/coqui-ai-TTS`.',
+            content: "XTTS v2 sigue siendo uno de los motores locales abiertos más capaces para clonación de voz multilingüe a partir de un clip de referencia corto. **Para este público, el problema es la licencia.** Los pesos del modelo se publican bajo la Coqui Public Model License, que solo permite uso no comercial, y como Coqui Inc. cerró en enero de 2024 ya no queda nadie que pueda vender una licencia comercial. La biblioteca de Python es MPL 2.0 y no plantea problemas comerciales — lo restringido son los pesos. En la práctica, eso hace de XTTS v2 una gran opción para proyectos personales, investigación y experimentación, y una mala opción para vídeo monetizado, trabajo para clientes o productos de pago. Ten en cuenta además que el repositorio original está sin mantenimiento y se queda en Python 3.11; el fork comunitario activo es `idiap/coqui-ai-TTS`. La última versión del fork es la [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases), del 19 de octubre de 2026.",
             pros: ['Clonación de calidad desde un clip corto', 'Totalmente sin conexión y privado', 'Buena cobertura multilingüe', 'Fork comunitario mantenido disponible'],
             cons: ['Pesos no comerciales (CPML)', 'Sin licencia comercial disponible desde 2024', 'Repo original sin mantener, tope Python 3.11', 'Instalación y hardware exigentes'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — alternativa en la nube para pódcast',
-            tagline: 'Un amplio catálogo de voces orientado a pódcast y narración multilingüe.',
-            content: 'PlayHT es una plataforma de voz en la nube dirigida a creadores, empresas y desarrolladores, y es la alternativa más directa a ElevenLabs para narración de pódcast, contenido multilingüe y clonación. Ofrece un amplio catálogo de voces, acceso por API y un flujo de trabajo orientado a contenido hablado de formato largo. **El punto débil para una guía de compra son los precios:** PlayHT ha reestructurado planes y cupos con más frecuencia que sus competidores, y las cifras publicadas actualmente difieren bastante según la fuente. Los derechos comerciales y los volúmenes dependen del plan concreto, así que abre la página de precios vigente y confirma ambos antes de comprometerte para trabajo monetizado.',
-            pros: ['Amplio catálogo de voces', 'Narración multilingüe sólida', 'Clonación de voz disponible', 'Acceso por API para desarrolladores'],
-            cons: ['Planes y cupos cambian con frecuencia', 'El acceso gratuito puede excluir lo comercial', 'La calidad varía entre idiomas', 'Precios menos previsibles que la competencia'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'Ver los planes actuales de PlayHT',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS: clonación de voz local bajo Apache 2.0","tagline":"Pesos abiertos del equipo Qwen con clonación, diseño de voz y 10 idiomas.","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) es una serie abierta de modelos de voz del equipo Qwen, publicada en enero de 2026 en tamaños 0.6B y 1.7B. Según su documentación, los modelos Base clonan una voz a partir de una grabación de 3 segundos, y la serie cubre 10 idiomas: chino, inglés, japonés, coreano, alemán, francés, ruso, portugués, español e italiano. **La ficha del modelo indica Apache 2.0**, que permite el uso comercial; aun así necesitas el permiso de la persona cuya voz clones. Se ejecuta con el paquete de Python `qwen-tts`, así que la instalación exige más que un servicio en la nube. El último cambio en el repositorio de código fue el 17 de marzo de 2026 (comprobado el 11 de diciembre de 2026).","pros":["Licencia Apache 2.0 en la ficha del modelo","Clonación a partir de un clip corto","Funciona en local","10 idiomas"],"cons":["Requiere instalar Python","Lo práctico es usar GPU","Repositorio sin cambios desde marzo de 2026","Menos idiomas que Piper"]},
         ],
       },
       commercialRights: {
         title: 'Derechos comerciales y normas de clonación de voz',
         content: [
           'El uso comercial es el factor más importante al elegir una herramienta de voz con IA, y es justo donde esta categoría hace tropezar a la gente. Una herramienta puede dejarte generar audio gratis y aun así prohibir la publicación monetizada, el trabajo para clientes, la publicidad o la redistribución.',
-          'No hay una respuesta única para estas cinco herramientas: los pesos de Kokoro tienen licencia permisiva, ElevenLabs y PlayHT reservan el uso comercial a los planes de pago, en Piper depende de la voz concreta, y Coqui XTTS v2 excluye por completo el uso comercial.',
+          "No hay una respuesta única para estas cinco herramientas: los pesos de Kokoro y Qwen3-TTS tienen licencia permisiva, ElevenLabs reserva el uso comercial a los planes de pago, en Piper depende de la voz concreta, y Coqui XTTS v2 excluye por completo el uso comercial.",
         ],
         items: [
           'Confirma si tu plan concreto incluye derechos comerciales — los niveles gratuitos con frecuencia no los incluyen.',
@@ -1247,7 +1096,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { 'Tipo de contenido': 'YouTube monetizado', 'Recomendación': 'ElevenLabs', 'Por qué': 'Narración expresiva con derechos comerciales claros' },
           { 'Tipo de contenido': 'Publicación de alto volumen', 'Recomendación': 'Kokoro-82M', 'Por qué': 'Sin coste por carácter, pesos Apache 2.0' },
-          { 'Tipo de contenido': 'Pódcast', 'Recomendación': 'ElevenLabs o PlayHT', 'Por qué': 'Flujo de formato largo y varias voces' },
+          { 'Tipo de contenido': 'Pódcast', 'Recomendación': "ElevenLabs", 'Por qué': 'Flujo de formato largo y varias voces' },
           { 'Tipo de contenido': 'Cursos online', 'Recomendación': 'ElevenLabs', 'Por qué': 'Voz consistente en scripts largos' },
           { 'Tipo de contenido': 'Audio masivo o automático', 'Recomendación': 'Piper TTS', 'Por qué': 'La síntesis local por lotes más rápida' },
           { 'Tipo de contenido': 'Contenido confidencial', 'Recomendación': 'Kokoro o Piper', 'Por qué': 'Los scripts nunca salen de tu equipo' },
@@ -1271,7 +1120,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Puedo usar audio TTS de IA comercialmente?',
-            a: 'Depende por completo de la herramienta. Los pesos de Kokoro-82M son Apache 2.0 y permiten el uso comercial. ElevenLabs y PlayHT exigen un plan de pago — sus niveles gratuitos son para evaluar, no para publicar contenido monetizado. En Piper depende de la licencia del modelo de voz concreto. Coqui XTTS v2 no permite ningún uso comercial, porque sus pesos están bajo la licencia no comercial CPML. Verifica siempre las condiciones del plan y de la voz que uses.',
+            a: "Depende por completo de la herramienta. Kokoro-82M y Qwen3-TTS publican sus pesos bajo Apache 2.0, que permite el uso comercial. ElevenLabs exige un plan de pago; su nivel gratuito es para evaluar, no para publicar contenido monetizado. En Piper depende de la licencia del modelo de voz concreto. Coqui XTTS v2 no permite el uso comercial, porque sus pesos están bajo la licencia no comercial CPML. Verifica siempre las condiciones del plan y de la voz que uses.",
           },
           {
             q: '¿Cuál es el mejor TTS de IA gratuito en 2026?',
@@ -1291,8 +1140,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Puede la IA de texto a voz copiar mi voz?',
-            a: 'Sí. ElevenLabs y PlayHT ofrecen clonación de voz en la nube, y Coqui XTTS v2 puede clonar en local a partir de un clip corto. Clona únicamente una voz que te pertenezca o para la que tengas permiso claro y documentado. No uses la clonación para suplantar a nadie ni para engañar a tu audiencia, y revisa cómo almacena y reutiliza el proveedor tus datos de voz.',
+            a: "Sí. ElevenLabs ofrece clonación de voz en la nube, y Qwen3-TTS y Coqui XTTS v2 pueden clonar en local a partir de un clip corto. Clona únicamente una voz que te pertenezca o para la que tengas permiso claro y documentado. No uses la clonación para suplantar a nadie ni para engañar a tu audiencia, y revisa cómo almacena y reutiliza un proveedor tus datos de voz.",
           },
+        {"q":"¿Qué pasó con PlayHT?","a":"[TechCrunch informó en julio de 2025](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/) de que Meta compró Play AI, la empresa detrás de PlayHT. Cuando lo comprobamos el 11 de diciembre de 2026, la dirección play.ht ya no respondía, así que hemos quitado PlayHT de esta comparativa. Si lo usabas, mira ElevenLabs para narración en la nube o Qwen3-TTS para clonación local."},
         ],
       },
       related: {
@@ -1308,64 +1158,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   pt: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-pt.webp',
     type: 'comparison',
     title: 'Melhor IA de texto para voz para criadores de conteúdo 2026',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: 'Melhor IA texto para voz para criadores de conteúdo 2026',
-    metaDescription: 'ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 e PlayHT comparados para criadores em 2026 — qualidade de voz, preços e quais você pode usar comercialmente.',
+    metaDescription: "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2 e Qwen3-TTS comparados para criadores em 2026: clonagem de voz, preços e quais permitem uso comercial.",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**O ElevenLabs é a melhor IA de texto para voz para criadores de conteúdo, e o Kokoro-82M é a melhor alternativa local gratuita. Mas o que mais pesa não é a qualidade da voz, e sim o licenciamento: ElevenLabs e PlayHT exigem plano pago para trabalho monetizado, o Kokoro é Apache 2.0, e o Coqui XTTS v2 é exclusivamente não comercial.**',
+    leadAnswerBlock: "**O ElevenLabs é a nossa escolha de IA de texto para voz para criadores de conteúdo, e o Kokoro-82M é a nossa alternativa local gratuita. O que mais pesa é o licenciamento: o ElevenLabs exige plano pago para trabalho monetizado, Kokoro e Qwen3-TTS são Apache 2.0, e o Coqui XTTS v2 é exclusivamente não comercial.**",
     quickAnswerTop: {
       pt: {
         question: 'Qual é a melhor IA de texto para voz para criadores de conteúdo?',
-        answer: 'O ElevenLabs é a melhor escolha para conteúdo monetizado — as vozes mais naturais, clonagem instantânea e profissional, e direitos comerciais a partir do plano Starter de US$ 6/mês. O Kokoro-82M é a melhor opção local gratuita: licença Apache 2.0, roda em uma CPU comum e não tem custo por caractere. Confira o licenciamento antes de publicar, porque os direitos comerciais variam muito entre essas ferramentas.',
+        answer: "Na nossa avaliação editorial: O ElevenLabs é a melhor escolha para conteúdo monetizado — as vozes mais naturais, clonagem instantânea e profissional, e direitos comerciais a partir do plano Starter de US$ 6/mês. O Kokoro-82M é a melhor opção local gratuita: licença Apache 2.0, roda em uma CPU comum e não tem custo por caractere. Confira o licenciamento antes de publicar, porque os direitos comerciais variam muito entre essas ferramentas.",
         bullets: [
           'ElevenLabs: melhor qualidade de voz e clonagem — uso comercial exige plano pago (a partir de US$ 6/mês)',
           'Kokoro-82M: melhor TTS local gratuito — pesos Apache 2.0, roda em CPU, 54 vozes em 8 idiomas',
           'Piper TTS: geração local em lote mais rápida — licença varia conforme o modelo de voz',
           'Coqui XTTS v2: melhor clonagem de voz local, mas os pesos são apenas não comerciais',
-          'PlayHT: alternativa em nuvem para podcasts e narração multilíngue',
+          "Qwen3-TTS: clonagem de voz local, pesos Apache 2.0, 10 idiomas",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: 'A melhor IA de texto para voz para criadores de conteúdo em 2026 é o ElevenLabs para narração comercial em nuvem e o Kokoro-82M para síntese local gratuita e ilimitada.',
+        text: "Na nossa avaliação editorial: A melhor IA de texto para voz para criadores de conteúdo em 2026 é o ElevenLabs para narração comercial em nuvem e o Kokoro-82M para síntese local gratuita e ilimitada.",
       },
       {
         type: 'plain-terms',
         text: 'A IA de texto para voz converte scripts escritos em áudio falado usando modelos de voz neurais — útil para narração em vídeos no YouTube, intros de podcast e narração de acessibilidade.',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — o melhor no geral.** As vozes mais naturais, além de clonagem instantânea e profissional. Os direitos comerciais começam no plano Starter pago, não no gratuito.',
+          "**ElevenLabs — o melhor no geral.** Na nossa avaliação editorial: As vozes mais naturais, além de clonagem instantânea e profissional. Os direitos comerciais começam no plano Starter pago, não no gratuito.",
           '**Kokoro-82M — a melhor opção local gratuita.** Pesos Apache 2.0, 54 vozes em 8 idiomas, roda quase em tempo real em uma CPU comum e sem custo por caractere.',
           '**Piper TTS — o melhor para grande volume.** Síntese local rápida em mais de 30 idiomas, mas cada modelo de voz tem licença própria, que precisa ser verificada individualmente.',
           '**Coqui XTTS v2 — melhor clonagem local, com uma ressalva.** Os pesos são publicados sob a licença não comercial CPML, então não servem de base para conteúdo monetizado.',
-          '**PlayHT — alternativa em nuvem para podcasts.** Amplo catálogo de vozes e narração multilíngue; os direitos comerciais dependem do plano contratado.',
+          "**Qwen3-TTS: clonagem local com licença permissiva.** Pesos Apache 2.0, 10 idiomas e, segundo o projeto, clonagem a partir de um clipe de 3 segundos. Exige instalação em Python; o caminho prático é usar GPU.",
           '**A decisão real é o licenciamento, não a qualidade do áudio.** Verifique os direitos comerciais do plano, dos pesos do modelo e da voz específica antes de publicar.',
         ],
       },
@@ -1378,7 +1217,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Ferramenta': 'Kokoro-82M', 'Tipo': 'Local', 'Clonagem de voz': 'Não (54 vozes fixas)', 'Uso comercial': 'Sim — pesos Apache 2.0', 'Melhor para': 'Narração gratuita ilimitada' },
           { 'Ferramenta': 'Piper TTS', 'Tipo': 'Local', 'Clonagem de voz': 'Não (vozes fixas)', 'Uso comercial': 'Varia conforme a voz', 'Melhor para': 'Geração rápida em lote' },
           { 'Ferramenta': 'Coqui XTTS v2', 'Tipo': 'Local', 'Clonagem de voz': 'Sim (clipe de 6 s)', 'Uso comercial': 'Não — CPML é não comercial', 'Melhor para': 'Projetos pessoais e pesquisa' },
-          { 'Ferramenta': 'PlayHT', 'Tipo': 'Nuvem', 'Clonagem de voz': 'Sim', 'Uso comercial': 'Somente planos pagos', 'Melhor para': 'Podcasts e conteúdo multilíngue' },
+          {"Ferramenta":"Qwen3-TTS","Tipo":"Local","Clonagem de voz":"Sim (clipe de 3 segundos)","Uso comercial":"Sim: pesos Apache 2.0","Melhor para":"Clonagem local"},
         ],
       },
       tools: {
@@ -1389,8 +1228,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — o melhor no geral',
             tagline: 'A narração em nuvem mais forte para criadores que monetizam.',
-            content: 'O ElevenLabs produz as vozes de IA com som mais natural disponíveis em 2026, lidando com pausas, ênfase e variação emocional de forma bem mais convincente que sistemas TTS básicos. Os planos de autosserviço são Free, Starter (US$ 6/mês), Creator (US$ 22/mês), Pro (US$ 99/mês), Scale (US$ 299/mês) e Business (US$ 990/mês), com cerca de 17 % de economia na cobrança anual. **Os direitos comerciais começam no plano Starter — o nível gratuito serve apenas para avaliação.** A Clonagem de Voz Instantânea está inclusa nos planos pagos, enquanto a clonagem profissional é liberada no Creator. Para a maioria dos criadores solo ativos, o Creator é o ponto de partida prático. As cotas de créditos mudam de tempos em tempos, então confira a página de preços vigente antes de fazer orçamento.',
-            pros: ['Melhor naturalidade de voz em 2026', 'Clonagem de voz instantânea e profissional', 'Ampla cobertura multilíngue e dublagem', 'API para automatizar publicação'],
+            content: "Na nossa avaliação editorial: O ElevenLabs produz as vozes de IA com som mais natural disponíveis em 2026, lidando com pausas, ênfase e variação emocional de forma bem mais convincente que sistemas TTS básicos. Os planos de autosserviço são Free, Starter (US$ 6/mês), Creator (US$ 22/mês), Pro (US$ 99/mês), Scale (US$ 299/mês) e Business (US$ 990/mês), com cerca de 17 % de economia na cobrança anual. **Os direitos comerciais começam no plano Starter — o nível gratuito serve apenas para avaliação.** A Clonagem de Voz Instantânea está inclusa nos planos pagos, enquanto a clonagem profissional é liberada no Creator. Para a maioria dos criadores solo ativos, o Creator é o ponto de partida prático. As cotas de créditos mudam de tempos em tempos, então confira a página de preços vigente antes de fazer orçamento.",
+            pros: ["Vozes com som muito natural", 'Clonagem de voz instantânea e profissional', 'Ampla cobertura multilíngue e dublagem', 'API para automatizar publicação'],
             cons: ['Sem direitos comerciais no plano gratuito', 'Fica caro rápido em produção intensa', 'Sistema de créditos confuso em formato longo', 'Clonagem exige consentimento bem documentado'],
             affiliateLinks: [
               {
@@ -1405,7 +1244,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — melhor TTS local gratuito',
             tagline: 'Pesos Apache 2.0, sem custo por caractere, roda em uma CPU comum.',
-            content: 'O Kokoro-82M é um modelo de 82 milhões de parâmetros construído sobre uma arquitetura StyleTTS 2 com decodificador ISTFTNet e sem etapa de difusão. A versão v1.0 traz 54 vozes em 8 idiomas a 24 kHz, com pesos de cerca de 327 MB. Apesar do tamanho pequeno, a qualidade se sustenta diante de modelos muito maiores, e a geração roda em velocidade próxima do tempo real na CPU de um notebook moderno, sem GPU. **Os pesos são Apache 2.0, o que o torna uma base excepcionalmente limpa para trabalho comercial** — ainda assim, confira a licença da implementação de software e das vozes específicas que usar. Para criadores que publicam em alto volume, isso elimina o custo por caractere que encarece o TTS em nuvem na escala.',
+            content: "O Kokoro-82M é um modelo de 82 milhões de parâmetros construído sobre uma arquitetura StyleTTS 2 com decodificador ISTFTNet e sem etapa de difusão. A versão v1.0 traz 54 vozes em 8 idiomas a 24 kHz, com pesos de cerca de 327 MB. Apesar do tamanho pequeno, a qualidade se sustenta diante de modelos muito maiores, e a geração roda em velocidade próxima do tempo real na CPU de um notebook moderno, sem GPU. **Os pesos são Apache 2.0, o que o torna uma base excepcionalmente limpa para trabalho comercial** — ainda assim, confira a licença da implementação de software e das vozes específicas que usar. Para criadores que publicam em alto volume, isso elimina o custo por caractere que encarece o TTS em nuvem na escala. A versão v1.0 do modelo é de 27 de janeiro de 2025 ([cartão do modelo](https://huggingface.co/hexgrad/Kokoro-82M)).",
             pros: ['Pesos Apache 2.0 — utilizáveis comercialmente', 'Roda offline na CPU, sem GPU', 'Sem limites de caracteres nem custos de API', 'Download leve de cerca de 327 MB'],
             cons: ['Nenhum tipo de clonagem de voz', 'Apenas vozes predefinidas, 8 idiomas', 'Exige instalação local', 'Menos vozes que os catálogos em nuvem'],
           },
@@ -1413,7 +1252,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — o melhor para geração em lote',
             tagline: 'Feito para transformar muitos scripts em arquivos de áudio automaticamente.',
-            content: 'O Piper é um motor local leve baseado em VITS e exportado para ONNX, projetado para velocidade em vez de interpretação expressiva. Cobre mais de 30 idiomas com mais de 100 vozes para download e roda bem em hardware modesto, o que o torna adequado para automação e pipelines de servidor. **Duas mudanças recentes importam para o licenciamento:** o repositório original `rhasspy/piper` foi arquivado em modo somente leitura em outubro de 2025, e o desenvolvimento ativo migrou para `OHF-Voice/piper1-gpl` sob a Open Home Foundation, onde a licença é GPL-3.0 em vez da antiga MIT. Cada voz tem termos próprios em seu model card, então verifique a voz específica com que pretende publicar.',
+            content: "O Piper é um motor local leve baseado em VITS e exportado para ONNX, projetado para velocidade em vez de interpretação expressiva. Cobre mais de 30 idiomas com mais de 100 vozes para download e roda bem em hardware modesto, o que o torna adequado para automação e pipelines de servidor. **Duas mudanças recentes importam para o licenciamento:** o repositório original `rhasspy/piper` foi arquivado em modo somente leitura em outubro de 2025, e o desenvolvimento ativo migrou para `OHF-Voice/piper1-gpl` sob a Open Home Foundation, onde a licença é GPL-3.0 em vez da antiga MIT. Cada voz tem termos próprios em seu model card, então verifique a voz específica com que pretende publicar. A versão mais recente é o [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases), de 3 de dezembro de 2026.",
             pros: ['Síntese local muito rápida', 'Ótimo para lotes e automação', 'Funciona bem em hardware modesto', 'Mais de 30 idiomas e 100 vozes'],
             cons: ['Menos expressivo que a nuvem premium', 'Qualidade varia muito entre vozes', 'Motor agora é GPL-3.0, não MIT', 'Licenças de voz devem ser vistas uma a uma'],
           },
@@ -1421,33 +1260,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — melhor clonagem local, só não comercial',
             tagline: 'Excelente clonagem offline que você não pode monetizar.',
-            content: 'O XTTS v2 continua sendo um dos motores locais abertos mais capazes para clonagem de voz multilíngue a partir de um clipe de referência curto. **Para este público, o problema é o licenciamento.** Os pesos do modelo são publicados sob a Coqui Public Model License, que permite apenas uso não comercial, e como a Coqui Inc. encerrou as atividades em janeiro de 2024, não há mais ninguém para vender uma licença comercial. A biblioteca Python em si é MPL 2.0 e não traz problema comercial — o que é restrito são os pesos. Na prática, isso faz do XTTS v2 uma ótima escolha para projetos pessoais, pesquisa e experimentação, e uma má escolha para vídeo monetizado, trabalho para clientes ou produtos pagos. Note também que o repositório original está sem manutenção e para no Python 3.11; o fork comunitário ativo é o `idiap/coqui-ai-TTS`.',
+            content: "O XTTS v2 continua sendo um dos motores locais abertos mais capazes para clonagem de voz multilíngue a partir de um clipe de referência curto. **Para este público, o problema é o licenciamento.** Os pesos do modelo são publicados sob a Coqui Public Model License, que permite apenas uso não comercial, e como a Coqui Inc. encerrou as atividades em janeiro de 2024, não há mais ninguém para vender uma licença comercial. A biblioteca Python em si é MPL 2.0 e não traz problema comercial — o que é restrito são os pesos. Na prática, isso faz do XTTS v2 uma ótima escolha para projetos pessoais, pesquisa e experimentação, e uma má escolha para vídeo monetizado, trabalho para clientes ou produtos pagos. Note também que o repositório original está sem manutenção e para no Python 3.11; o fork comunitário ativo é o `idiap/coqui-ai-TTS`. A versão mais recente do fork é a [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases), de 19 de outubro de 2026.",
             pros: ['Clonagem de qualidade a partir de clipe curto', 'Totalmente offline e privado', 'Boa cobertura multilíngue', 'Fork comunitário mantido disponível'],
             cons: ['Pesos não comerciais (CPML)', 'Sem licença comercial disponível desde 2024', 'Repo original sem manutenção, teto Python 3.11', 'Instalação e hardware exigentes'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — alternativa em nuvem para podcasts',
-            tagline: 'Um amplo catálogo de vozes voltado a podcast e narração multilíngue.',
-            content: 'O PlayHT é uma plataforma de voz em nuvem voltada a criadores, empresas e desenvolvedores, e é a alternativa mais direta ao ElevenLabs para narração de podcast, conteúdo multilíngue e clonagem. Oferece um amplo catálogo de vozes, acesso por API e um fluxo de trabalho voltado a conteúdo falado de formato longo. **O ponto fraco para um guia de compra é a precificação:** o PlayHT reestruturou planos e cotas com mais frequência que os concorrentes, e os números publicados atualmente divergem bastante entre as fontes. Direitos comerciais e volumes dependem do plano específico, então abra a página de preços vigente e confirme os dois antes de se comprometer para trabalho monetizado.',
-            pros: ['Amplo catálogo de vozes', 'Narração multilíngue sólida', 'Clonagem de voz disponível', 'Acesso por API para desenvolvedores'],
-            cons: ['Planos e cotas mudam com frequência', 'Acesso gratuito pode excluir uso comercial', 'Qualidade varia entre idiomas', 'Preços menos previsíveis que os rivais'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'Ver os planos atuais do PlayHT',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS: clonagem de voz local sob Apache 2.0","tagline":"Pesos abertos da equipe Qwen com clonagem, design de voz e 10 idiomas.","content":"O [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) é uma série aberta de modelos de voz da equipe Qwen, lançada em janeiro de 2026 nos tamanhos 0.6B e 1.7B. Segundo a documentação, os modelos Base clonam uma voz a partir de uma gravação de 3 segundos, e a série cobre 10 idiomas: chinês, inglês, japonês, coreano, alemão, francês, russo, português, espanhol e italiano. **O cartão do modelo indica Apache 2.0**, que permite uso comercial; ainda assim, você precisa da permissão da pessoa cuja voz for clonar. Ele roda pelo pacote Python `qwen-tts`, então a instalação dá mais trabalho que um serviço em nuvem. A última alteração no repositório de código foi em 17 de março de 2026 (verificado em 11 de dezembro de 2026).","pros":["Licença Apache 2.0 no cartão do modelo","Clonagem a partir de um clipe curto","Roda localmente","10 idiomas"],"cons":["Exige instalação em Python","O caminho prático é usar GPU","Repositório sem alterações desde março de 2026","Menos idiomas que o Piper"]},
         ],
       },
       commercialRights: {
         title: 'Direitos comerciais e regras de clonagem de voz',
         content: [
           'O uso comercial é o fator mais importante na escolha de uma ferramenta de voz com IA, e é exatamente onde essa categoria derruba as pessoas. Uma ferramenta pode deixar você gerar áudio de graça e mesmo assim proibir publicação monetizada, trabalho para clientes, publicidade ou redistribuição.',
-          'Não há resposta única para essas cinco ferramentas: os pesos do Kokoro têm licença permissiva, ElevenLabs e PlayHT restringem o uso comercial a planos pagos, no Piper depende da voz específica, e o Coqui XTTS v2 exclui o uso comercial por completo.',
+          "Não há resposta única para essas cinco ferramentas: os pesos do Kokoro e do Qwen3-TTS têm licença permissiva, o ElevenLabs restringe o uso comercial a planos pagos, no Piper depende da voz específica, e o Coqui XTTS v2 exclui o uso comercial por completo.",
         ],
         items: [
           'Confirme se o seu plano específico inclui direitos comerciais — níveis gratuitos frequentemente não incluem.',
@@ -1464,7 +1288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { 'Tipo de conteúdo': 'YouTube monetizado', 'Recomendação': 'ElevenLabs', 'Por quê': 'Narração expressiva com direitos comerciais claros' },
           { 'Tipo de conteúdo': 'Publicação em alto volume', 'Recomendação': 'Kokoro-82M', 'Por quê': 'Sem custo por caractere, pesos Apache 2.0' },
-          { 'Tipo de conteúdo': 'Podcasts', 'Recomendação': 'ElevenLabs ou PlayHT', 'Por quê': 'Fluxo de formato longo e várias vozes' },
+          { 'Tipo de conteúdo': 'Podcasts', 'Recomendação': "ElevenLabs", 'Por quê': 'Fluxo de formato longo e várias vozes' },
           { 'Tipo de conteúdo': 'Cursos online', 'Recomendação': 'ElevenLabs', 'Por quê': 'Voz consistente em scripts longos' },
           { 'Tipo de conteúdo': 'Áudio em massa', 'Recomendação': 'Piper TTS', 'Por quê': 'Síntese local em lote mais rápida' },
           { 'Tipo de conteúdo': 'Conteúdo confidencial', 'Recomendação': 'Kokoro ou Piper', 'Por quê': 'Os scripts nunca saem da sua máquina' },
@@ -1488,7 +1312,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Posso usar áudio TTS de IA comercialmente?',
-            a: 'Depende inteiramente da ferramenta. Os pesos do Kokoro-82M são Apache 2.0 e permitem uso comercial. ElevenLabs e PlayHT exigem plano pago — seus níveis gratuitos servem para avaliação, não para publicação monetizada. No Piper, depende da licença do modelo de voz específico. O Coqui XTTS v2 não permite nenhum uso comercial, porque seus pesos estão sob a licença não comercial CPML. Sempre verifique os termos do plano e da voz que você usar.',
+            a: "Depende inteiramente da ferramenta. Kokoro-82M e Qwen3-TTS publicam seus pesos sob Apache 2.0, que permite uso comercial. O ElevenLabs exige plano pago; o nível gratuito serve para avaliação, não para publicação monetizada. No Piper, depende da licença do modelo de voz específico. O Coqui XTTS v2 não permite uso comercial, porque seus pesos estão sob a licença não comercial CPML. Sempre verifique os termos do plano e da voz que você usar.",
           },
           {
             q: 'Qual é o melhor TTS de IA gratuito em 2026?',
@@ -1508,8 +1332,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'A IA de texto para voz pode copiar a minha voz?',
-            a: 'Sim. ElevenLabs e PlayHT oferecem clonagem de voz na nuvem, e o Coqui XTTS v2 consegue clonar localmente a partir de um clipe curto. Clone apenas uma voz que seja sua ou para a qual você tenha permissão clara e documentada. Não use clonagem para se passar por alguém nem para enganar o público, e verifique como o fornecedor armazena e reutiliza seus dados de voz.',
+            a: "Sim. O ElevenLabs oferece clonagem de voz na nuvem, e o Qwen3-TTS e o Coqui XTTS v2 conseguem clonar localmente a partir de um clipe curto. Clone apenas uma voz que seja sua ou para a qual você tenha permissão clara e documentada. Não use clonagem para se passar por alguém nem para enganar o público, e verifique como um fornecedor armazena e reutiliza seus dados de voz.",
           },
+        {"q":"O que aconteceu com o PlayHT?","a":"O [TechCrunch noticiou em julho de 2025](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/) que a Meta comprou a Play AI, empresa por trás do PlayHT. Quando verificamos em 11 de dezembro de 2026, o endereço play.ht não respondia mais, por isso removemos o PlayHT desta comparação. Se você usava o serviço, veja o ElevenLabs para narração em nuvem ou o Qwen3-TTS para clonagem local."},
         ],
       },
       related: {
@@ -1525,64 +1350,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ar: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-ar.webp',
     type: 'comparison',
     title: 'أفضل أدوات تحويل النص إلى كلام بالذكاء الاصطناعي لصنّاع المحتوى 2026',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: 'أفضل أدوات تحويل النص إلى كلام لصنّاع المحتوى 2026',
-    metaDescription: 'مقارنة ElevenLabs وKokoro-82M وPiper وCoqui XTTS v2 وPlayHT لصنّاع المحتوى في 2026 — جودة الصوت والأسعار وأيها يمكن استخدامه تجاريًا فعلًا.',
+    metaDescription: "مقارنة ElevenLabs وKokoro-82M وPiper وCoqui XTTS v2 وQwen3-TTS لصنّاع المحتوى في 2026: استنساخ الصوت والأسعار وأيها يسمح بالاستخدام التجاري.",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**يُعد ElevenLabs أفضل أداة لتحويل النص إلى كلام لصنّاع المحتوى بشكل عام، وKokoro-82M أفضل بديل محلي مجاني. لكن العامل الأهم ليس جودة الصوت بل الترخيص: يشترط ElevenLabs وPlayHT خطة مدفوعة للعمل المُدرّ للدخل، وKokoro مرخّص بموجب Apache 2.0، أما Coqui XTTS v2 فهو غير تجاري حصرًا.**',
+    leadAnswerBlock: "**خيارنا لتحويل النص إلى كلام لصنّاع المحتوى هو ElevenLabs، وبديلنا المحلي المجاني هو Kokoro-82M. والعامل الأهم هو الترخيص: يشترط ElevenLabs خطة مدفوعة للعمل المُدرّ للدخل، وKokoro وQwen3-TTS مرخّصان بموجب Apache 2.0، أما Coqui XTTS v2 فهو غير تجاري حصرًا.**",
     quickAnswerTop: {
       ar: {
         question: 'ما أفضل أداة لتحويل النص إلى كلام بالذكاء الاصطناعي لصنّاع المحتوى؟',
-        answer: 'يُعد ElevenLabs الخيار الأفضل للمحتوى المُدرّ للدخل — أكثر الأصوات طبيعية، واستنساخ صوتي فوري واحترافي، وحقوق تجارية تبدأ من خطة Starter بسعر 6 دولارات شهريًا. وKokoro-82M هو أفضل خيار محلي مجاني: مرخّص بموجب Apache 2.0، ويعمل على معالج عادي، وبلا تكلفة لكل حرف. تحقق من الترخيص قبل النشر، فحقوق الاستخدام التجاري تختلف اختلافًا كبيرًا بين هذه الأدوات.',
+        answer: "في رأينا التحريري: يُعد ElevenLabs الخيار الأفضل للمحتوى المُدرّ للدخل — أكثر الأصوات طبيعية، واستنساخ صوتي فوري واحترافي، وحقوق تجارية تبدأ من خطة Starter بسعر 6 دولارات شهريًا. وKokoro-82M هو أفضل خيار محلي مجاني: مرخّص بموجب Apache 2.0، ويعمل على معالج عادي، وبلا تكلفة لكل حرف. تحقق من الترخيص قبل النشر، فحقوق الاستخدام التجاري تختلف اختلافًا كبيرًا بين هذه الأدوات.",
         bullets: [
           'ElevenLabs: أفضل جودة صوت واستنساخ — الاستخدام التجاري يتطلب خطة مدفوعة (من 6 دولارات شهريًا)',
           'Kokoro-82M: أفضل أداة محلية مجانية — أوزان Apache 2.0، تعمل على المعالج، 54 صوتًا في 8 لغات',
           'Piper TTS: أسرع توليد محلي بالدفعات — يختلف الترخيص حسب نموذج الصوت',
           'Coqui XTTS v2: أفضل استنساخ صوتي محلي، لكن أوزانه غير تجارية فقط',
-          'PlayHT: بديل سحابي للبودكاست والسرد متعدد اللغات',
+          "Qwen3-TTS: استنساخ صوت محلي، أوزان بترخيص Apache 2.0، و10 لغات",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: 'أفضل أداة لتحويل النص إلى كلام لصنّاع المحتوى في 2026 هي ElevenLabs للسرد السحابي التجاري وKokoro-82M للتوليد المحلي المجاني غير المحدود.',
+        text: "في رأينا التحريري: أفضل أداة لتحويل النص إلى كلام لصنّاع المحتوى في 2026 هي ElevenLabs للسرد السحابي التجاري وKokoro-82M للتوليد المحلي المجاني غير المحدود.",
       },
       {
         type: 'plain-terms',
         text: 'تحوّل أدوات تحويل النص إلى كلام النصوص المكتوبة إلى صوت منطوق باستخدام نماذج صوتية عصبية — وهي مفيدة للتعليق الصوتي على يوتيوب ومقدمات البودكاست وسرد إمكانية الوصول.',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — الأفضل إجمالًا.** أكثر الأصوات طبيعية إلى جانب الاستنساخ الفوري والاحترافي. تبدأ الحقوق التجارية من خطة Starter المدفوعة، لا من الخطة المجانية.',
+          "**ElevenLabs — الأفضل إجمالًا.** في رأينا التحريري: أكثر الأصوات طبيعية إلى جانب الاستنساخ الفوري والاحترافي. تبدأ الحقوق التجارية من خطة Starter المدفوعة، لا من الخطة المجانية.",
           '**Kokoro-82M — أفضل خيار محلي مجاني.** أوزان Apache 2.0، و54 صوتًا في 8 لغات، ويعمل بسرعة شبه فورية على معالج عادي وبلا تكلفة لكل حرف.',
           '**Piper TTS — الأفضل للكميات الكبيرة.** توليد محلي سريع بأكثر من 30 لغة، لكن لكل نموذج صوتي ترخيصه الخاص الذي يجب التحقق منه على حدة.',
           '**Coqui XTTS v2 — أفضل استنساخ محلي، مع تحفّظ.** الأوزان منشورة بموجب ترخيص CPML غير التجاري، لذا لا تصلح أساسًا للمحتوى المُدرّ للدخل.',
-          '**PlayHT — بديل سحابي للبودكاست.** مكتبة أصوات كبيرة وسرد متعدد اللغات؛ وتتوقف الحقوق التجارية على الخطة التي تشتريها.',
+          "**Qwen3-TTS — استنساخ محلي بترخيص متساهل.** أوزان بترخيص Apache 2.0 و10 لغات، ويذكر المشروع أنه يستنسخ الصوت من مقطع مدته 3 ثوانٍ. يتطلب إعداد Python، والعملي هو استخدام GPU.",
           '**القرار الحقيقي هو الترخيص لا جودة الصوت.** تحقق من الحقوق التجارية للخطة ولأوزان النموذج وللصوت المحدد قبل النشر.',
         ],
       },
@@ -1595,7 +1409,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'الأداة': 'Kokoro-82M', 'النوع': 'محلي', 'استنساخ الصوت': 'لا (54 صوتًا ثابتًا)', 'الاستخدام التجاري': 'نعم — أوزان Apache 2.0', 'الأنسب لـ': 'سرد مجاني غير محدود' },
           { 'الأداة': 'Piper TTS', 'النوع': 'محلي', 'استنساخ الصوت': 'لا (أصوات ثابتة)', 'الاستخدام التجاري': 'يختلف حسب نموذج الصوت', 'الأنسب لـ': 'توليد سريع بالدفعات' },
           { 'الأداة': 'Coqui XTTS v2', 'النوع': 'محلي', 'استنساخ الصوت': 'نعم (مقطع 6 ثوانٍ)', 'الاستخدام التجاري': 'لا — CPML غير تجاري', 'الأنسب لـ': 'المشاريع الشخصية والبحث' },
-          { 'الأداة': 'PlayHT', 'النوع': 'سحابي', 'استنساخ الصوت': 'نعم', 'الاستخدام التجاري': 'الخطط المدفوعة فقط', 'الأنسب لـ': 'البودكاست وتعدد اللغات' },
+          {"الأداة":"Qwen3-TTS","النوع":"محلي","استنساخ الصوت":"نعم (مقطع من 3 ثوانٍ)","الاستخدام التجاري":"نعم: أوزان Apache 2.0","الأنسب لـ":"الاستنساخ المحلي"},
         ],
       },
       tools: {
@@ -1606,8 +1420,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — الأفضل إجمالًا',
             tagline: 'أقوى سرد سحابي لصنّاع المحتوى الذين يحققون دخلًا من أعمالهم.',
-            content: 'يُنتج ElevenLabs أكثر أصوات الذكاء الاصطناعي طبيعية في 2026، ويتعامل مع الوقفات والتشديد والتنوع العاطفي بإقناع يفوق أنظمة تحويل النص إلى كلام الأساسية بكثير. تشمل الخطط الذاتية: Free وStarter (6 دولارات شهريًا) وCreator (22 دولارًا شهريًا) وPro (99 دولارًا شهريًا) وScale (299 دولارًا شهريًا) وBusiness (990 دولارًا شهريًا)، مع توفير يقارب 17% عند الدفع السنوي. **تبدأ الحقوق التجارية من خطة Starter — أما الخطة المجانية فهي للتجريب فقط.** الاستنساخ الصوتي الفوري متاح في جميع الخطط المدفوعة، بينما يُفتح الاستنساخ الاحترافي عند مستوى Creator. ولمعظم صنّاع المحتوى المنفردين النشطين، تُعد Creator نقطة البداية العملية. تتغير حصص الأرصدة من حين لآخر، لذا راجع صفحة الأسعار الحالية قبل وضع ميزانيتك.',
-            pros: ['أفضل طبيعية صوتية في 2026', 'استنساخ صوتي فوري واحترافي', 'تغطية واسعة متعددة اللغات ودبلجة', 'واجهة برمجية لأتمتة النشر'],
+            content: "في رأينا التحريري: يُنتج ElevenLabs أكثر أصوات الذكاء الاصطناعي طبيعية في 2026، ويتعامل مع الوقفات والتشديد والتنوع العاطفي بإقناع يفوق أنظمة تحويل النص إلى كلام الأساسية بكثير. تشمل الخطط الذاتية: Free وStarter (6 دولارات شهريًا) وCreator (22 دولارًا شهريًا) وPro (99 دولارًا شهريًا) وScale (299 دولارًا شهريًا) وBusiness (990 دولارًا شهريًا)، مع توفير يقارب 17% عند الدفع السنوي. **تبدأ الحقوق التجارية من خطة Starter — أما الخطة المجانية فهي للتجريب فقط.** الاستنساخ الصوتي الفوري متاح في جميع الخطط المدفوعة، بينما يُفتح الاستنساخ الاحترافي عند مستوى Creator. ولمعظم صنّاع المحتوى المنفردين النشطين، تُعد Creator نقطة البداية العملية. تتغير حصص الأرصدة من حين لآخر، لذا راجع صفحة الأسعار الحالية قبل وضع ميزانيتك.",
+            pros: ["أصوات تبدو طبيعية جدًا", 'استنساخ صوتي فوري واحترافي', 'تغطية واسعة متعددة اللغات ودبلجة', 'واجهة برمجية لأتمتة النشر'],
             cons: ['لا حقوق تجارية في الخطة المجانية', 'تكلفته ترتفع سريعًا مع الإنتاج الكثيف', 'نظام الأرصدة مربك في المحتوى الطويل', 'الاستنساخ يتطلب إدارة دقيقة للموافقات'],
             affiliateLinks: [
               {
@@ -1622,7 +1436,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — أفضل أداة محلية مجانية',
             tagline: 'أوزان Apache 2.0، بلا تكلفة لكل حرف، ويعمل على معالج عادي.',
-            content: 'Kokoro-82M نموذج بـ82 مليون معامل مبني على بنية StyleTTS 2 مع مُفكِّك ISTFTNet ودون خطوة انتشار. يوفّر إصدار v1.0 عدد 54 صوتًا في 8 لغات بدقة 24 كيلوهرتز، وحجم الأوزان نحو 327 ميغابايت. ورغم صغر حجمه، تصمد جودته أمام نماذج أكبر منه بكثير، ويولّد الصوت بسرعة تقارب الزمن الحقيقي على معالج حاسوب محمول حديث دون بطاقة رسوميات. **الأوزان مرخّصة بموجب Apache 2.0، وهو ما يجعله أساسًا نظيفًا على نحو غير معتاد للعمل التجاري** — مع ذلك تحقق من ترخيص طبقة البرمجيات وأي أصول صوتية بعينها تستخدمها. ولمن ينشر بكميات كبيرة، فإنه يلغي تكلفة الحرف التي تجعل الحلول السحابية باهظة عند التوسع.',
+            content: "Kokoro-82M نموذج بـ82 مليون معامل مبني على بنية StyleTTS 2 مع مُفكِّك ISTFTNet ودون خطوة انتشار. يوفّر إصدار v1.0 عدد 54 صوتًا في 8 لغات بدقة 24 كيلوهرتز، وحجم الأوزان نحو 327 ميغابايت. ورغم صغر حجمه، تصمد جودته أمام نماذج أكبر منه بكثير، ويولّد الصوت بسرعة تقارب الزمن الحقيقي على معالج حاسوب محمول حديث دون بطاقة رسوميات. **الأوزان مرخّصة بموجب Apache 2.0، وهو ما يجعله أساسًا نظيفًا على نحو غير معتاد للعمل التجاري** — مع ذلك تحقق من ترخيص طبقة البرمجيات وأي أصول صوتية بعينها تستخدمها. ولمن ينشر بكميات كبيرة، فإنه يلغي تكلفة الحرف التي تجعل الحلول السحابية باهظة عند التوسع. صدر الإصدار v1.0 من النموذج في 27 يناير 2025 ([بطاقة النموذج](https://huggingface.co/hexgrad/Kokoro-82M)).",
             pros: ['أوزان Apache 2.0 — قابلة للاستخدام تجاريًا', 'يعمل دون اتصال على المعالج بلا بطاقة رسوميات', 'بلا حدود للأحرف أو تكاليف واجهة برمجية', 'تنزيل خفيف بنحو 327 ميغابايت'],
             cons: ['لا يدعم استنساخ الصوت إطلاقًا', 'أصوات جاهزة فقط، و8 لغات', 'يتطلب تثبيتًا محليًا', 'أصوات أقل من المكتبات السحابية الكبرى'],
           },
@@ -1630,7 +1444,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — الأفضل للتوليد السريع بالدفعات',
             tagline: 'مصمَّم لتحويل عدد كبير من النصوص إلى ملفات صوتية آليًا.',
-            content: 'Piper محرّك محلي خفيف مبني على VITS ومُصدَّر إلى ONNX، صُمّم للسرعة لا للأداء التعبيري. يغطي أكثر من 30 لغة بأكثر من 100 صوت قابل للتنزيل، ويعمل بأريحية على عتاد متواضع، ما يجعله مناسبًا للأتمتة وخطوط المعالجة على الخوادم. **هناك تغييران حديثان مهمان من ناحية الترخيص:** أُرشِف مستودع `rhasspy/piper` الأصلي للقراءة فقط في أكتوبر 2025، وانتقل التطوير النشط إلى `OHF-Voice/piper1-gpl` تحت مظلة Open Home Foundation، حيث صار الترخيص GPL-3.0 بدلًا من MIT السابق. ولكل صوت شروطه الخاصة في بطاقة النموذج، لذا تحقق من الصوت المحدد الذي تنوي النشر به.',
+            content: "Piper محرّك محلي خفيف مبني على VITS ومُصدَّر إلى ONNX، صُمّم للسرعة لا للأداء التعبيري. يغطي أكثر من 30 لغة بأكثر من 100 صوت قابل للتنزيل، ويعمل بأريحية على عتاد متواضع، ما يجعله مناسبًا للأتمتة وخطوط المعالجة على الخوادم. **هناك تغييران حديثان مهمان من ناحية الترخيص:** أُرشِف مستودع `rhasspy/piper` الأصلي للقراءة فقط في أكتوبر 2025، وانتقل التطوير النشط إلى `OHF-Voice/piper1-gpl` تحت مظلة Open Home Foundation، حيث صار الترخيص GPL-3.0 بدلًا من MIT السابق. ولكل صوت شروطه الخاصة في بطاقة النموذج، لذا تحقق من الصوت المحدد الذي تنوي النشر به. أحدث إصدار هو [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases) بتاريخ 3 ديسمبر 2026.",
             pros: ['توليد محلي سريع جدًا', 'ممتاز للدفعات والأتمتة', 'يعمل جيدًا على عتاد متواضع', 'أكثر من 30 لغة و100 صوت'],
             cons: ['أقل تعبيرًا من الحلول السحابية المدفوعة', 'الجودة تتفاوت كثيرًا بين الأصوات', 'المحرّك صار GPL-3.0 بدل MIT', 'تراخيص الأصوات تُراجَع واحدًا واحدًا'],
           },
@@ -1638,33 +1452,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — أفضل استنساخ محلي، غير تجاري فقط',
             tagline: 'استنساخ ممتاز دون اتصال، لكن لا يمكنك تحقيق دخل منه.',
-            content: 'يبقى XTTS v2 واحدًا من أقدر المحركات المحلية المفتوحة للاستنساخ الصوتي متعدد اللغات انطلاقًا من مقطع مرجعي قصير. **لكن المشكلة بالنسبة لهذه الفئة من القرّاء هي الترخيص.** أوزان النموذج منشورة بموجب Coqui Public Model License الذي يسمح بالاستخدام غير التجاري فقط، ولأن شركة Coqui توقفت عن العمل في يناير 2024 لم يعد هناك من يبيع ترخيصًا تجاريًا أصلًا. أما مكتبة بايثون نفسها فهي بترخيص MPL 2.0 ولا إشكال في استخدامها تجاريًا — المقيَّد هو الأوزان. عمليًا، هذا يجعل XTTS v2 خيارًا قويًا للمشاريع الشخصية والبحث والتجريب، وخيارًا سيئًا للفيديو المُدرّ للدخل أو أعمال العملاء أو المنتجات المدفوعة. لاحظ أيضًا أن المستودع الأصلي غير مُصان ويتوقف عند Python 3.11، بينما الفرع المجتمعي النشط هو `idiap/coqui-ai-TTS`.',
+            content: "يبقى XTTS v2 واحدًا من أقدر المحركات المحلية المفتوحة للاستنساخ الصوتي متعدد اللغات انطلاقًا من مقطع مرجعي قصير. **لكن المشكلة بالنسبة لهذه الفئة من القرّاء هي الترخيص.** أوزان النموذج منشورة بموجب Coqui Public Model License الذي يسمح بالاستخدام غير التجاري فقط، ولأن شركة Coqui توقفت عن العمل في يناير 2024 لم يعد هناك من يبيع ترخيصًا تجاريًا أصلًا. أما مكتبة بايثون نفسها فهي بترخيص MPL 2.0 ولا إشكال في استخدامها تجاريًا — المقيَّد هو الأوزان. عمليًا، هذا يجعل XTTS v2 خيارًا قويًا للمشاريع الشخصية والبحث والتجريب، وخيارًا سيئًا للفيديو المُدرّ للدخل أو أعمال العملاء أو المنتجات المدفوعة. لاحظ أيضًا أن المستودع الأصلي غير مُصان ويتوقف عند Python 3.11، بينما الفرع المجتمعي النشط هو `idiap/coqui-ai-TTS`. أحدث إصدار من النسخة المتفرعة هو [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases) بتاريخ 19 أكتوبر 2026.",
             pros: ['استنساخ عالي الجودة من مقطع قصير', 'يعمل دون اتصال وبخصوصية تامة', 'تغطية قوية متعددة اللغات', 'يتوفر فرع مجتمعي مُصان'],
             cons: ['الأوزان غير تجارية (CPML)', 'لا يمكن الحصول على ترخيص تجاري منذ 2024', 'المستودع الأصلي متوقف وسقفه Python 3.11', 'إعداد ومتطلبات عتاد مرهقة'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — بديل سحابي للبودكاست',
-            tagline: 'مكتبة أصوات كبيرة موجّهة للبودكاست والسرد متعدد اللغات.',
-            content: 'PlayHT منصة صوتية سحابية موجّهة لصنّاع المحتوى والشركات والمطورين، وهي البديل الأقرب لـElevenLabs في سرد البودكاست والمحتوى متعدد اللغات والاستنساخ. تقدّم مكتبة أصوات كبيرة وواجهة برمجية وسير عمل موجّهًا للمحتوى المنطوق الطويل. **ونقطة ضعفها في سياق دليل شرائي هي التسعير:** فقد أعادت PlayHT هيكلة خططها وحصصها أكثر من منافسيها، والأرقام المنشورة حاليًا تتفاوت كثيرًا بين المصادر. تتوقف الحقوق التجارية وحدود الاستخدام على الخطة المحددة، لذا افتح صفحة الأسعار الحالية وتحقق من الأمرين قبل الالتزام بها لعمل مُدرّ للدخل.',
-            pros: ['مكتبة أصوات كبيرة', 'سرد قوي متعدد اللغات', 'يوفّر استنساخ الصوت', 'واجهة برمجية للمطورين'],
-            cons: ['الخطط والحصص تتغير كثيرًا', 'قد لا يشمل الوصول المجاني حقوقًا تجارية', 'الجودة تتفاوت بين اللغات', 'أسعاره أصعب في التوقع من منافسيه'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'اطّلع على خطط PlayHT الحالية',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS — استنساخ صوت محلي بترخيص Apache 2.0","tagline":"أوزان مفتوحة من فريق Qwen مع الاستنساخ وتصميم الأصوات و10 لغات.","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) سلسلة نماذج صوتية مفتوحة من فريق Qwen صدرت في يناير 2026 بحجمي 0.6B و1.7B. ووفقًا لتوثيقها، تستنسخ نماذج Base الصوت من تسجيل مدته 3 ثوانٍ، وتغطي السلسلة 10 لغات: الصينية والإنجليزية واليابانية والكورية والألمانية والفرنسية والروسية والبرتغالية والإسبانية والإيطالية. **تذكر بطاقة النموذج ترخيص Apache 2.0** الذي يسمح بالاستخدام التجاري، لكنك تحتاج مع ذلك إلى إذن صاحب الصوت المستنسخ. يعمل عبر حزمة Python المسماة `qwen-tts`، لذا يتطلب إعدادًا أكثر من الخدمات السحابية. آخر تعديل على مستودع الشيفرة كان في 17 مارس 2026 (تحققنا في 11 ديسمبر 2026).","pros":["ترخيص Apache 2.0 في بطاقة النموذج","استنساخ من مقطع قصير","يعمل محليًا","10 لغات"],"cons":["يتطلب إعداد Python","العملي هو استخدام GPU","لا تعديل على المستودع منذ مارس 2026","لغات أقل من Piper"]},
         ],
       },
       commercialRights: {
         title: 'الحقوق التجارية وقواعد استنساخ الصوت',
         content: [
           'الاستخدام التجاري هو أهم عامل عند اختيار أداة صوتية بالذكاء الاصطناعي، وهو تحديدًا ما يوقع الناس في الخطأ ضمن هذه الفئة. فقد تتيح لك الأداة توليد الصوت مجانًا بينما تمنع النشر المُدرّ للدخل أو أعمال العملاء أو الإعلانات أو إعادة التوزيع.',
-          'ولا توجد إجابة واحدة تنطبق على هذه الأدوات الخمس: أوزان Kokoro مرخّصة ترخيصًا متساهلًا، ويقصر ElevenLabs وPlayHT الاستخدام التجاري على الخطط المدفوعة، ويتوقف الأمر في Piper على الصوت المحدد، بينما يستبعد Coqui XTTS v2 الاستخدام التجاري كليًا.',
+          "ولا توجد إجابة واحدة تنطبق على هذه الأدوات الخمس: أوزان Kokoro وQwen3-TTS مرخّصة ترخيصًا متساهلًا، ويقصر ElevenLabs الاستخدام التجاري على الخطط المدفوعة، ويتوقف الأمر في Piper على الصوت المحدد، بينما يستبعد Coqui XTTS v2 الاستخدام التجاري كليًا.",
         ],
         items: [
           'تأكد من أن خطتك المحددة تشمل حقوقًا تجارية — فالمستويات المجانية كثيرًا ما لا تشملها.',
@@ -1681,7 +1480,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { 'نوع المحتوى': 'يوتيوب مُدرّ للدخل', 'التوصية': 'ElevenLabs', 'السبب': 'سرد معبّر وحقوق تجارية واضحة' },
           { 'نوع المحتوى': 'نشر بكميات كبيرة', 'التوصية': 'Kokoro-82M', 'السبب': 'بلا تكلفة لكل حرف، وأوزان Apache 2.0' },
-          { 'نوع المحتوى': 'البودكاست', 'التوصية': 'ElevenLabs أو PlayHT', 'السبب': 'سير عمل طويل وتعدد المتحدثين' },
+          { 'نوع المحتوى': 'البودكاست', 'التوصية': "ElevenLabs", 'السبب': 'سير عمل طويل وتعدد المتحدثين' },
           { 'نوع المحتوى': 'الدورات التعليمية', 'التوصية': 'ElevenLabs', 'السبب': 'ثبات هوية الصوت عبر نصوص طويلة' },
           { 'نوع المحتوى': 'صوت بكميات ضخمة', 'التوصية': 'Piper TTS', 'السبب': 'أسرع توليد محلي بالدفعات' },
           { 'نوع المحتوى': 'محتوى سري', 'التوصية': 'Kokoro أو Piper', 'السبب': 'النصوص لا تغادر جهازك أبدًا' },
@@ -1705,7 +1504,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'هل يمكنني استخدام الصوت المولَّد تجاريًا؟',
-            a: 'يعتمد ذلك كليًا على الأداة. أوزان Kokoro-82M مرخّصة بموجب Apache 2.0 وتسمح بالاستخدام التجاري. ويشترط ElevenLabs وPlayHT خطة مدفوعة — فمستوياتهما المجانية للتقييم لا للنشر المُدرّ للدخل. أما Piper فيتوقف على ترخيص نموذج الصوت المحدد. ولا يسمح Coqui XTTS v2 بأي استخدام تجاري لأن أوزانه تخضع لترخيص CPML غير التجاري. تحقق دائمًا من شروط الخطة والصوت الذي تستخدمه.',
+            a: "يعتمد ذلك كليًا على الأداة. ينشر Kokoro-82M وQwen3-TTS أوزانهما بترخيص Apache 2.0 الذي يسمح بالاستخدام التجاري. ويشترط ElevenLabs خطة مدفوعة، فمستواه المجاني للتقييم لا للنشر المُدرّ للدخل. أما Piper فيتوقف على ترخيص نموذج الصوت المحدد. ولا يسمح Coqui XTTS v2 بالاستخدام التجاري لأن أوزانه تخضع لترخيص CPML غير التجاري. تحقق دائمًا من شروط الخطة والصوت الذي تستخدمه.",
           },
           {
             q: 'ما أفضل أداة مجانية لتحويل النص إلى كلام في 2026؟',
@@ -1725,8 +1524,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يمكن للذكاء الاصطناعي نسخ صوتي؟',
-            a: 'نعم. يوفّر كل من ElevenLabs وPlayHT استنساخ الصوت سحابيًا، ويستطيع Coqui XTTS v2 الاستنساخ محليًا من مقطع مرجعي قصير. لا تستنسخ إلا صوتًا تملكه أو لديك إذن واضح وموثّق باستخدامه. ولا تستخدم الاستنساخ لانتحال شخصية أحد أو تضليل جمهورك، وتحقق من كيفية تخزين المزوّد لبيانات صوتك وإعادة استخدامها.',
+            a: "نعم. يوفّر ElevenLabs استنساخ الصوت سحابيًا، ويستطيع Qwen3-TTS وCoqui XTTS v2 الاستنساخ محليًا من مقطع مرجعي قصير. لا تستنسخ إلا صوتًا تملكه أو لديك إذن واضح وموثّق باستخدامه. ولا تستخدم الاستنساخ لانتحال شخصية أحد أو تضليل جمهورك، وتحقق من كيفية تخزين المزوّد لبيانات صوتك وإعادة استخدامها.",
           },
+        {"q":"ماذا حدث لخدمة PlayHT؟","a":"[ذكر موقع TechCrunch في يوليو 2025](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/) أن Meta اشترت شركة Play AI المالكة لخدمة PlayHT. وعندما تحققنا في 11 ديسمبر 2026 لم يعد العنوان play.ht يستجيب، لذلك أزلنا PlayHT من هذه المقارنة. إن كنت تستخدمها فانظر في ElevenLabs للسرد السحابي أو Qwen3-TTS للاستنساخ المحلي."},
         ],
       },
       related: {
@@ -1742,64 +1542,53 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ko: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-02-27',
+    next_refresh_due: "2027-06-11",
     theme: 'Tools & Interfaces',
     heroImage: '/images/best-ai-text-to-speech-for-content-creators-overview-hero-ko.webp',
     type: 'comparison',
     title: '콘텐츠 크리에이터를 위한 최고의 AI 텍스트 음성 변환 도구 2026',
-    dateModified: '2026-08-27',
+    dateModified: "2026-12-11",
     seoTitle: '콘텐츠 크리에이터를 위한 AI TTS 비교 2026',
-    metaDescription: 'ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2, PlayHT를 크리에이터 관점에서 비교 — 음질과 가격, 그리고 실제로 상업적으로 사용할 수 있는 도구는 무엇인지 정리했습니다.',
+    metaDescription: "ElevenLabs, Kokoro-82M, Piper, Coqui XTTS v2, Qwen3-TTS를 크리에이터 관점에서 비교합니다. 보이스 클로닝, 가격, 상업적 사용 가능 여부를 정리했습니다.",
     educationalLevel: 'Beginner',
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
-    leadAnswerBlock: '**전반적으로는 ElevenLabs가 콘텐츠 크리에이터를 위한 최고의 AI 텍스트 음성 변환 도구이며, 무료 로컬 대안으로는 Kokoro-82M이 가장 좋습니다. 다만 가장 중요한 판단 기준은 음질이 아니라 라이선스입니다. ElevenLabs와 PlayHT는 수익화 작업에 유료 요금제가 필요하고, Kokoro는 Apache 2.0이며, Coqui XTTS v2는 비상업용 전용입니다.**',
+    leadAnswerBlock: "**콘텐츠 크리에이터용 AI 텍스트 음성 변환으로 저희가 고른 것은 ElevenLabs이며, 무료 로컬 대안은 Kokoro-82M입니다. 가장 중요한 판단 기준은 라이선스입니다. ElevenLabs는 수익화 작업에 유료 요금제가 필요하고, Kokoro와 Qwen3-TTS는 Apache 2.0이며, Coqui XTTS v2는 비상업용 전용입니다.**",
     quickAnswerTop: {
       ko: {
         question: '콘텐츠 크리에이터에게 가장 좋은 AI 텍스트 음성 변환 도구는 무엇입니까?',
-        answer: '수익화 콘텐츠에는 ElevenLabs가 가장 좋습니다. 가장 자연스러운 음성과 즉시·전문 보이스 클로닝을 제공하며, 상업적 사용 권한은 월 6달러 Starter 요금제부터 적용됩니다. 무료 로컬 용도로는 Kokoro-82M이 최선입니다. Apache 2.0 라이선스이고 일반 CPU에서 동작하며 문자당 비용이 없습니다. 도구마다 상업적 사용 조건이 크게 다르므로 게시 전에 반드시 라이선스를 확인하십시오.',
+        answer: "저희 편집부의 견해로는, 수익화 콘텐츠에는 ElevenLabs가 가장 좋습니다. 가장 자연스러운 음성과 즉시·전문 보이스 클로닝을 제공하며, 상업적 사용 권한은 월 6달러 Starter 요금제부터 적용됩니다. 무료 로컬 용도로는 Kokoro-82M이 최선입니다. Apache 2.0 라이선스이고 일반 CPU에서 동작하며 문자당 비용이 없습니다. 도구마다 상업적 사용 조건이 크게 다르므로 게시 전에 반드시 라이선스를 확인하십시오.",
         bullets: [
           'ElevenLabs: 최고의 음질과 클로닝 — 상업적 사용은 유료 요금제 필요(월 6달러부터)',
           'Kokoro-82M: 최고의 무료 로컬 TTS — Apache 2.0 가중치, CPU 지원, 8개 언어 54개 음성',
           'Piper TTS: 가장 빠른 로컬 일괄 생성 — 라이선스는 음성 모델마다 다름',
           'Coqui XTTS v2: 최고의 로컬 보이스 클로닝이지만 가중치는 비상업용 전용',
-          'PlayHT: 팟캐스트와 다국어 내레이션을 위한 클라우드 대안',
+          "Qwen3-TTS: 로컬 보이스 클로닝, Apache 2.0 가중치, 10개 언어",
         ],
-        updatedDate: '2026-08',
+        updatedDate: "2026-12",
       },
     },
     snippetBlocks: [
       {
         type: 'one-sentence',
-        text: '2026년 콘텐츠 크리에이터를 위한 최고의 AI TTS는 상업용 클라우드 내레이션에는 ElevenLabs, 무료 무제한 로컬 합성에는 Kokoro-82M입니다.',
+        text: "저희 편집부의 견해로는, 2026년 콘텐츠 크리에이터를 위한 최고의 AI TTS는 상업용 클라우드 내레이션에는 ElevenLabs, 무료 무제한 로컬 합성에는 Kokoro-82M입니다.",
       },
       {
         type: 'plain-terms',
         text: 'AI 텍스트 음성 변환은 신경망 음성 모델을 사용해 작성된 스크립트를 음성으로 바꿔 줍니다. 유튜브 내레이션, 팟캐스트 인트로, 접근성 낭독에 유용합니다.',
       },
     ],
-    affiliateLinks: [
-      {
-        productName: 'ElevenLabs',
-        url: 'https://elevenlabs.io',
-        productCategory: 'ai-service',
-      },
-      {
-        productName: 'PlayHT',
-        url: 'https://play.ht',
-        productCategory: 'ai-service',
-      },
-    ],
+    affiliateLinks: [{"productName":"ElevenLabs","url":"https://elevenlabs.io","productCategory":"ai-service"}],
     parentArticle: '/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
     sections: {
       tldr: {
         isTldr: true,
         items: [
-          '**ElevenLabs — 종합 1위.** 가장 자연스러운 음성과 함께 즉시·전문 보이스 클로닝을 제공합니다. 상업적 사용 권한은 무료 요금제가 아니라 유료 Starter 요금제부터 시작됩니다.',
+          "**ElevenLabs — 종합 1위.** 저희 편집부의 견해로는, 가장 자연스러운 음성과 함께 즉시·전문 보이스 클로닝을 제공합니다. 상업적 사용 권한은 무료 요금제가 아니라 유료 Starter 요금제부터 시작됩니다.",
           '**Kokoro-82M — 최고의 무료 로컬 옵션.** Apache 2.0 가중치, 8개 언어 54개 음성, 일반 CPU에서 거의 실시간으로 동작하며 문자당 비용이 없습니다.',
           '**Piper TTS — 대량 작업에 최적.** 30개 이상 언어에서 빠른 로컬 합성이 가능하지만, 음성 모델마다 라이선스가 달라 개별 확인이 필요합니다.',
           '**Coqui XTTS v2 — 로컬 클로닝 최고, 다만 한계가 있음.** 가중치가 비상업용 CPML 라이선스로 공개되어 수익화 콘텐츠의 기반으로는 쓸 수 없습니다.',
-          '**PlayHT — 팟캐스트용 클라우드 대안.** 방대한 음성 카탈로그와 다국어 내레이션을 제공하며, 상업적 권한은 구매한 요금제에 따라 달라집니다.',
+          "**Qwen3-TTS — 관대한 라이선스의 로컬 클로닝.** Apache 2.0 가중치에 10개 언어를 지원하며, 프로젝트 설명에 따르면 3초 음성으로 복제할 수 있습니다. Python 설치가 필요하고 실제 사용에는 GPU가 적합합니다.",
           '**실제 의사결정 요소는 음질이 아니라 라이선스입니다.** 게시 전에 요금제, 모델 가중치, 사용할 개별 음성 각각의 상업적 사용 권한을 확인하십시오.',
         ],
       },
@@ -1812,7 +1601,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '도구': 'Kokoro-82M', '유형': '로컬', '보이스 클로닝': '불가(54개 고정 음성)', '상업적 사용': '가능 — Apache 2.0 가중치', '적합한 용도': '무료 무제한 내레이션' },
           { '도구': 'Piper TTS', '유형': '로컬', '보이스 클로닝': '불가(고정 음성)', '상업적 사용': '음성 모델에 따라 다름', '적합한 용도': '빠른 일괄 생성' },
           { '도구': 'Coqui XTTS v2', '유형': '로컬', '보이스 클로닝': '가능(6초 클립)', '상업적 사용': '불가 — CPML은 비상업용', '적합한 용도': '개인 프로젝트와 연구' },
-          { '도구': 'PlayHT', '유형': '클라우드', '보이스 클로닝': '가능', '상업적 사용': '유료 요금제만', '적합한 용도': '팟캐스트와 다국어' },
+          {"도구":"Qwen3-TTS","유형":"로컬","보이스 클로닝":"가능(3초 음성)","상업적 사용":"가능: Apache 2.0 가중치","적합한 용도":"로컬 클로닝"},
         ],
       },
       tools: {
@@ -1823,8 +1612,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 1,
             title: 'ElevenLabs — 종합 1위',
             tagline: '수익화하는 크리에이터를 위한 가장 강력한 클라우드 내레이션.',
-            content: 'ElevenLabs는 2026년 기준 가장 자연스러운 AI 음성을 만들어 내며, 쉼과 강조, 감정의 변화를 기본적인 TTS보다 훨씬 설득력 있게 처리합니다. 셀프 서비스 요금제는 Free, Starter(월 6달러), Creator(월 22달러), Pro(월 99달러), Scale(월 299달러), Business(월 990달러)로 구성되며 연간 결제 시 약 17% 절감됩니다. **상업적 사용 권한은 Starter 요금제부터 시작되며, 무료 요금제는 평가 용도로만 사용할 수 있습니다.** 즉시 보이스 클로닝은 모든 유료 요금제에 포함되고, 전문 보이스 클로닝은 Creator부터 해제됩니다. 활발히 활동하는 대부분의 1인 크리에이터에게는 Creator가 현실적인 출발점입니다. 크레딧 한도는 수시로 변경되므로 예산을 세우기 전에 최신 요금 페이지를 확인하십시오.',
-            pros: ['2026년 최고의 음성 자연스러움', '즉시 및 전문 보이스 클로닝', '폭넓은 다국어 지원과 더빙', '게시 자동화를 위한 API'],
+            content: "저희 편집부의 견해로는, ElevenLabs는 2026년 기준 가장 자연스러운 AI 음성을 만들어 내며, 쉼과 강조, 감정의 변화를 기본적인 TTS보다 훨씬 설득력 있게 처리합니다. 셀프 서비스 요금제는 Free, Starter(월 6달러), Creator(월 22달러), Pro(월 99달러), Scale(월 299달러), Business(월 990달러)로 구성되며 연간 결제 시 약 17% 절감됩니다. **상업적 사용 권한은 Starter 요금제부터 시작되며, 무료 요금제는 평가 용도로만 사용할 수 있습니다.** 즉시 보이스 클로닝은 모든 유료 요금제에 포함되고, 전문 보이스 클로닝은 Creator부터 해제됩니다. 활발히 활동하는 대부분의 1인 크리에이터에게는 Creator가 현실적인 출발점입니다. 크레딧 한도는 수시로 변경되므로 예산을 세우기 전에 최신 요금 페이지를 확인하십시오.",
+            pros: ["매우 자연스럽게 들리는 음성", '즉시 및 전문 보이스 클로닝', '폭넓은 다국어 지원과 더빙', '게시 자동화를 위한 API'],
             cons: ['무료 요금제에는 상업적 권한 없음', '대량 제작 시 비용이 빠르게 증가', '장문 작업에서 크레딧 체계가 혼란스러움', '클로닝에는 신중한 동의 관리 필요'],
             affiliateLinks: [
               {
@@ -1839,7 +1628,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 2,
             title: 'Kokoro-82M — 최고의 무료 로컬 TTS',
             tagline: 'Apache 2.0 가중치, 문자당 비용 없음, 일반 CPU에서 동작.',
-            content: 'Kokoro-82M은 8,200만 파라미터 모델로, StyleTTS 2 아키텍처에 ISTFTNet 디코더를 결합했으며 확산 단계가 없습니다. v1.0 릴리스는 8개 언어 54개 음성을 24kHz로 제공하고 가중치 용량은 약 327MB입니다. 크기는 작지만 훨씬 큰 모델과 견줄 만한 품질을 유지하며, GPU 없이도 최신 노트북 CPU에서 거의 실시간으로 음성을 생성합니다. **가중치가 Apache 2.0이라는 점은 상업적 작업에서 보기 드물게 깔끔한 조건입니다** — 다만 소프트웨어 래퍼와 사용하는 개별 음성 자산의 라이선스는 따로 확인해야 합니다. 대량으로 게시하는 크리에이터라면 규모가 커질수록 클라우드 TTS를 비싸게 만드는 문자당 비용을 완전히 없앨 수 있습니다.',
+            content: "Kokoro-82M은 8,200만 파라미터 모델로, StyleTTS 2 아키텍처에 ISTFTNet 디코더를 결합했으며 확산 단계가 없습니다. v1.0 릴리스는 8개 언어 54개 음성을 24kHz로 제공하고 가중치 용량은 약 327MB입니다. 크기는 작지만 훨씬 큰 모델과 견줄 만한 품질을 유지하며, GPU 없이도 최신 노트북 CPU에서 거의 실시간으로 음성을 생성합니다. **가중치가 Apache 2.0이라는 점은 상업적 작업에서 보기 드물게 깔끔한 조건입니다** — 다만 소프트웨어 래퍼와 사용하는 개별 음성 자산의 라이선스는 따로 확인해야 합니다. 대량으로 게시하는 크리에이터라면 규모가 커질수록 클라우드 TTS를 비싸게 만드는 문자당 비용을 완전히 없앨 수 있습니다. 모델 v1.0은 2025년 1월 27일에 공개되었습니다([모델 카드](https://huggingface.co/hexgrad/Kokoro-82M)).",
             pros: ['Apache 2.0 가중치 — 상업적 사용 가능', 'GPU 없이 CPU에서 오프라인 실행', '문자 수 제한이나 API 비용 없음', '약 327MB의 가벼운 다운로드'],
             cons: ['보이스 클로닝을 전혀 지원하지 않음', '사전 설정 음성만 제공, 8개 언어', '로컬 설치가 필요함', '대형 클라우드 대비 음성 수가 적음'],
           },
@@ -1847,7 +1636,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 3,
             title: 'Piper TTS — 빠른 일괄 생성에 최적',
             tagline: '다수의 스크립트를 자동으로 오디오 파일로 변환하도록 설계됨.',
-            content: 'Piper는 VITS 기반으로 ONNX로 내보낸 경량 로컬 엔진으로, 표현력보다 속도에 초점을 맞춰 설계되었습니다. 30개 이상 언어와 100개 이상의 다운로드 가능한 음성을 지원하고 사양이 낮은 하드웨어에서도 무리 없이 동작해 자동화와 서버 파이프라인에 적합합니다. **라이선스 측면에서 최근 두 가지 변화가 중요합니다.** 기존 `rhasspy/piper` 저장소는 2025년 10월 읽기 전용으로 보관 처리되었고, 활발한 개발은 Open Home Foundation 산하 `OHF-Voice/piper1-gpl`로 이전되었으며 라이선스도 기존 MIT가 아닌 GPL-3.0입니다. 개별 음성은 각 모델 카드에 별도 조건이 있으므로 실제로 게시에 사용할 음성을 반드시 확인하십시오.',
+            content: "Piper는 VITS 기반으로 ONNX로 내보낸 경량 로컬 엔진으로, 표현력보다 속도에 초점을 맞춰 설계되었습니다. 30개 이상 언어와 100개 이상의 다운로드 가능한 음성을 지원하고 사양이 낮은 하드웨어에서도 무리 없이 동작해 자동화와 서버 파이프라인에 적합합니다. **라이선스 측면에서 최근 두 가지 변화가 중요합니다.** 기존 `rhasspy/piper` 저장소는 2025년 10월 읽기 전용으로 보관 처리되었고, 활발한 개발은 Open Home Foundation 산하 `OHF-Voice/piper1-gpl`로 이전되었으며 라이선스도 기존 MIT가 아닌 GPL-3.0입니다. 개별 음성은 각 모델 카드에 별도 조건이 있으므로 실제로 게시에 사용할 음성을 반드시 확인하십시오. 최신 버전은 2026년 12월 3일에 나온 [Piper 1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases)입니다.",
             pros: ['매우 빠른 로컬 합성', '일괄 처리와 자동화에 적합', '저사양 하드웨어에서도 원활', '30개 이상 언어, 100개 이상 음성'],
             cons: ['프리미엄 클라우드보다 표현력이 떨어짐', '음성별 품질 편차가 큼', '엔진이 MIT가 아닌 GPL-3.0으로 변경', '음성 라이선스를 개별 확인해야 함'],
           },
@@ -1855,33 +1644,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             rank: 4,
             title: 'Coqui XTTS v2 — 로컬 클로닝 최고, 비상업용 전용',
             tagline: '뛰어난 오프라인 클로닝이지만 수익화에는 쓸 수 없음.',
-            content: 'XTTS v2는 짧은 참조 클립으로 다국어 보이스 클로닝을 수행하는 오픈 로컬 엔진 가운데 여전히 가장 강력한 축에 속합니다. **다만 이 독자층에게는 라이선스가 문제입니다.** 모델 가중치는 비상업적 사용만 허용하는 Coqui Public Model License로 공개되어 있고, Coqui Inc.가 2024년 1월 사업을 종료했기 때문에 이제는 상업용 라이선스를 판매할 주체조차 없습니다. Python 라이브러리 자체는 MPL 2.0으로 상업적 사용에 문제가 없으며, 제한되는 것은 가중치입니다. 실무적으로 XTTS v2는 개인 프로젝트와 연구, 실험에는 훌륭하지만 수익화 영상, 클라이언트 작업, 유료 제품에는 부적합합니다. 또한 원본 저장소는 유지 관리가 중단되어 Python 3.11이 상한이며, 활발히 관리되는 커뮤니티 포크는 `idiap/coqui-ai-TTS`입니다.',
+            content: "XTTS v2는 짧은 참조 클립으로 다국어 보이스 클로닝을 수행하는 오픈 로컬 엔진 가운데 여전히 가장 강력한 축에 속합니다. **다만 이 독자층에게는 라이선스가 문제입니다.** 모델 가중치는 비상업적 사용만 허용하는 Coqui Public Model License로 공개되어 있고, Coqui Inc.가 2024년 1월 사업을 종료했기 때문에 이제는 상업용 라이선스를 판매할 주체조차 없습니다. Python 라이브러리 자체는 MPL 2.0으로 상업적 사용에 문제가 없으며, 제한되는 것은 가중치입니다. 실무적으로 XTTS v2는 개인 프로젝트와 연구, 실험에는 훌륭하지만 수익화 영상, 클라이언트 작업, 유료 제품에는 부적합합니다. 또한 원본 저장소는 유지 관리가 중단되어 Python 3.11이 상한이며, 활발히 관리되는 커뮤니티 포크는 `idiap/coqui-ai-TTS`입니다. 포크의 최신 버전은 2026년 10월 19일에 나온 [0.28.0](https://github.com/idiap/coqui-ai-TTS/releases)입니다.",
             pros: ['짧은 클립으로 고품질 클로닝', '완전 오프라인이며 비공개 유지', '강력한 다국어 지원', '유지 관리되는 커뮤니티 포크 존재'],
             cons: ['가중치가 비상업용(CPML)', '2024년 이후 상업용 라이선스 취득 불가', '원본 저장소 중단, Python 3.11 상한', '설치와 하드웨어 요구가 높음'],
           },
-          {
-            rank: 5,
-            title: 'PlayHT — 팟캐스트용 클라우드 대안',
-            tagline: '팟캐스트와 다국어 내레이션에 맞춘 방대한 음성 카탈로그.',
-            content: 'PlayHT는 크리에이터, 기업, 개발자를 대상으로 하는 클라우드 음성 플랫폼으로, 팟캐스트 내레이션과 다국어 콘텐츠, 클로닝 측면에서 ElevenLabs의 가장 직접적인 대안입니다. 방대한 음성 카탈로그와 API 접근, 장문 음성 콘텐츠에 맞춘 작업 흐름을 제공합니다. **구매 가이드 관점에서 약점은 가격 정책입니다.** PlayHT는 경쟁사보다 요금제와 사용량 한도를 자주 개편해 왔으며, 현재 공개된 수치도 출처에 따라 상당히 엇갈립니다. 상업적 권한과 사용량은 구체적인 요금제에 따라 달라지므로, 수익화 작업에 도입을 확정하기 전에 최신 요금 페이지에서 두 가지를 모두 확인하십시오.',
-            pros: ['방대한 음성 카탈로그', '강력한 다국어 내레이션', '보이스 클로닝 지원', '개발자를 위한 API 제공'],
-            cons: ['요금제와 한도가 자주 변경됨', '무료 이용에는 상업적 권한이 없을 수 있음', '언어별 품질 편차가 있음', '경쟁사보다 비용 예측이 어려움'],
-            affiliateLinks: [
-              {
-                productName: 'PlayHT',
-                url: 'https://play.ht/pricing/',
-                productCategory: 'ai-service',
-                label: 'PlayHT 최신 요금제 확인하기',
-              },
-            ],
-          },
+          {"rank":5,"title":"Qwen3-TTS — Apache 2.0 로컬 보이스 클로닝","tagline":"Qwen 팀의 공개 가중치 모델로 클로닝, 음성 디자인, 10개 언어를 지원합니다.","content":"[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)는 Qwen 팀이 2026년 1월에 공개한 음성 모델 시리즈로 0.6B와 1.7B 크기가 있습니다. 공식 문서에 따르면 Base 모델은 3초 녹음으로 목소리를 복제하며, 시리즈는 중국어, 영어, 일본어, 한국어, 독일어, 프랑스어, 러시아어, 포르투갈어, 스페인어, 이탈리아어의 10개 언어를 지원합니다. **모델 카드의 라이선스는 Apache 2.0**이므로 상업적 사용이 가능하지만, 목소리를 복제하려면 당사자의 허락이 따로 필요합니다. Python 패키지 `qwen-tts`로 실행하므로 클라우드 서비스보다 설치가 번거롭습니다. 코드 저장소의 마지막 변경은 2026년 3월 17일입니다(2026년 12월 11일 확인).","pros":["모델 카드의 Apache 2.0 라이선스","짧은 음성으로 클로닝 가능","로컬 실행","10개 언어 지원"],"cons":["Python 설치 필요","실제 사용에는 GPU가 적합","2026년 3월 이후 저장소 변경 없음","Piper보다 지원 언어가 적음"]},
         ],
       },
       commercialRights: {
         title: '상업적 사용 권한과 보이스 클로닝 규칙',
         content: [
           '상업적 사용 가능 여부는 AI 음성 도구를 고를 때 가장 중요한 요소이며, 이 분야에서 사람들이 가장 자주 발목을 잡히는 지점이기도 합니다. 어떤 도구는 오디오 생성은 무료로 허용하면서도 수익화 게시, 클라이언트 작업, 광고, 재배포는 금지합니다.',
-          '이 다섯 개 도구에 통용되는 단일한 답은 없습니다. Kokoro의 가중치는 관대한 라이선스이고, ElevenLabs와 PlayHT는 상업적 사용을 유료 요금제로 제한하며, Piper는 개별 음성에 따라 달라지고, Coqui XTTS v2는 상업적 사용을 완전히 배제합니다.',
+          "이 다섯 개 도구에 통용되는 단일한 답은 없습니다. Kokoro와 Qwen3-TTS의 가중치는 관대한 라이선스이고, ElevenLabs는 상업적 사용을 유료 요금제로 제한하며, Piper는 개별 음성에 따라 달라지고, Coqui XTTS v2는 상업적 사용을 완전히 배제합니다.",
         ],
         items: [
           '가입한 구체적인 요금제에 상업적 권한이 포함되는지 확인하십시오 — 무료 등급은 포함하지 않는 경우가 많습니다.',
@@ -1898,7 +1672,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         rows: [
           { '콘텐츠 유형': '수익화 유튜브', '추천': 'ElevenLabs', '이유': '표현력이 뛰어나고 상업적 권한이 명확' },
           { '콘텐츠 유형': '대량 게시', '추천': 'Kokoro-82M', '이유': '문자당 비용 없음, Apache 2.0 가중치' },
-          { '콘텐츠 유형': '팟캐스트', '추천': 'ElevenLabs 또는 PlayHT', '이유': '장문 작업 흐름과 다중 화자 지원' },
+          { '콘텐츠 유형': '팟캐스트', '추천': "ElevenLabs", '이유': '장문 작업 흐름과 다중 화자 지원' },
           { '콘텐츠 유형': '온라인 강의', '추천': 'ElevenLabs', '이유': '긴 스크립트에서 음성 일관성 유지' },
           { '콘텐츠 유형': '대량·자동 오디오', '추천': 'Piper TTS', '이유': '가장 빠른 로컬 일괄 합성' },
           { '콘텐츠 유형': '기밀 콘텐츠', '추천': 'Kokoro 또는 Piper', '이유': '스크립트가 기기를 벗어나지 않음' },
@@ -1922,7 +1696,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'AI TTS 오디오를 상업적으로 사용할 수 있습니까?',
-            a: '도구에 따라 완전히 다릅니다. Kokoro-82M의 가중치는 Apache 2.0이며 상업적 사용이 가능합니다. ElevenLabs와 PlayHT는 유료 요금제가 필요하며, 무료 등급은 평가용이지 수익화 게시용이 아닙니다. Piper는 개별 음성 모델의 라이선스에 따라 달라집니다. Coqui XTTS v2는 가중치가 비상업용 CPML 라이선스이므로 상업적 사용이 전혀 허용되지 않습니다. 사용하는 요금제와 음성의 약관을 항상 확인하십시오.',
+            a: "도구에 따라 완전히 다릅니다. Kokoro-82M과 Qwen3-TTS는 가중치를 Apache 2.0으로 공개하며 상업적 사용이 가능합니다. ElevenLabs는 유료 요금제가 필요하며, 무료 등급은 평가용이지 수익화 게시용이 아닙니다. Piper는 개별 음성 모델의 라이선스에 따라 달라집니다. Coqui XTTS v2는 가중치가 비상업용 CPML 라이선스이므로 상업적 사용이 허용되지 않습니다. 사용하는 요금제와 음성의 약관을 항상 확인하십시오.",
           },
           {
             q: '2026년 최고의 무료 AI 텍스트 음성 변환 도구는 무엇입니까?',
@@ -1942,8 +1716,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'AI TTS가 제 목소리를 복제할 수 있습니까?',
-            a: '가능합니다. ElevenLabs와 PlayHT 모두 클라우드 보이스 클로닝을 제공하며, Coqui XTTS v2는 짧은 참조 클립으로 로컬에서 복제할 수 있습니다. 본인이 권리를 가진 목소리이거나 명확하게 문서화된 허락을 받은 목소리만 복제하십시오. 타인을 사칭하거나 청중을 오도하는 데 사용해서는 안 되며, 공급업체가 음성 데이터를 어떻게 저장하고 재사용하는지도 확인하십시오.',
+            a: "가능합니다. ElevenLabs는 클라우드 보이스 클로닝을 제공하며, Qwen3-TTS와 Coqui XTTS v2는 짧은 참조 클립으로 로컬에서 복제할 수 있습니다. 본인이 권리를 가진 목소리이거나 명확하게 문서화된 허락을 받은 목소리만 복제하십시오. 타인을 사칭하거나 청중을 오도하는 데 사용해서는 안 되며, 공급업체가 음성 데이터를 어떻게 저장하고 재사용하는지도 확인하십시오.",
           },
+        {"q":"PlayHT는 어떻게 되었습니까?","a":"[TechCrunch는 2025년 7월](https://techcrunch.com/2025/07/13/meta-acquires-voice-startup-play-ai/) Meta가 PlayHT 운영사인 Play AI를 인수했다고 보도했습니다. 2026년 12월 11일에 확인했을 때 play.ht 주소는 연결되지 않았으므로 이 비교에서 PlayHT를 제외했습니다. 이용하던 분이라면 클라우드 내레이션은 ElevenLabs, 로컬 클로닝은 Qwen3-TTS를 살펴보십시오."},
         ],
       },
       related: {
