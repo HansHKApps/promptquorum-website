@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -61828,6 +61828,59 @@
       "0 gpus detected lm studio"
     ],
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8d78c407-2b38-4110-ba8e-67319366f870",
+    "slug": "/local-llms/fine-tuning-local-llms-lora",
+    "date": "2026-12-11T18:57:25.066Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Fine-tune Llama 3.1 8B on 8 GB VRAM in 1–2 hours using Unsloth (up to 2× faster than standard training, QLoRA). 500 training examples minimum. Full code + LoRA vs RAG decision guide.",
+        "new": "Fine-tune a local LLM with LoRA or QLoRA: Unsloth lists 6 GB VRAM as the minimum for 8B. Unsloth and TRL code, MLX on Mac, GGUF export, LoRA vs RAG."
+      }
+    ],
+    "reason": "Dec 2026 refresh: current Unsloth/TRL API, sourced VRAM table, unsourced claims removed",
+    "queries": [
+      "llm fine tuning",
+      "lora local",
+      "how to train a lora"
+    ],
+    "baseline": {
+      "position": 13.68,
+      "impressions": 1500,
+      "clicks": 6,
+      "ctr": 0.004,
+      "period": "28d to 2026-12-11"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "736f1962-0717-4291-86a7-ba54cd208ab5",
+    "slug": "/local-llms/local-ai-agents-langgraph-ollama",
+    "date": "2026-12-11T18:57:25.183Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "AI agents observe, reason, call tools, then repeat. LangGraph + Ollama run this locally — no API costs, full data control. Here's how to build and deploy one.",
+        "new": "Build a local AI agent with LangChain create_agent, LangGraph and Ollama: current code, tool-calling models, loop limits and package versions. Python 3.11+."
+      }
+    ],
+    "reason": "Dec 2026 refresh: create_agent API, current versions, loop limits, hedged privacy claims",
+    "queries": [
+      "langgraph ollama",
+      "langgraph local",
+      "langgraph local llm",
+      "langchain ollama agent"
+    ],
+    "baseline": {
+      "position": 20.58,
+      "impressions": 347,
+      "clicks": 3,
+      "ctr": 0.008645533141210375,
+      "period": "28d to 2026-12-11"
+    },
     "deployedAt": null
   }
 ]
