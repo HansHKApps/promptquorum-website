@@ -1994,6 +1994,11 @@
     "urlSlug": "readanydoc-review",
     "url": "/power-local-llm/readanydoc-review"
   },
+  "chattermate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chattermate-review",
+    "url": "/power-local-llm/chattermate-review"
+  },
   "pocketbot": {
     "cluster": "power-local-llm",
     "urlSlug": "pocketbot-review",

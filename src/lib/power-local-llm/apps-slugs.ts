@@ -223,6 +223,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'vostlinx':                                'vostlinx',
   'outlier':                                 'outlier',
   'readanydoc':                              'readanydoc',
+  'chattermate':                             'chattermate',
   'pocketbot':                               'pocketbot',
   'chocky':                                  'chocky',
   'diffusionbear':                           'diffusionbear',

@@ -1040,6 +1040,7 @@ const HUB_THEMES: Array<{
       'babyagi-review-autonomous-agent',
       'crewai-review',
       'dify-ai-workflow-builder-review',
+      'chattermate-review',
       'flowise-ai-visual-workflow-builder-review',
       'langchain-review',
       'firecrawl-review',

@@ -440,6 +440,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'vostlinx-review':                        'vostlinx-review',
   'outlier-review':                         'outlier-review',
   'readanydoc-review':                      'readanydoc-review',
+  'chattermate-review':                      'chattermate-review',
   'pocketbot-review':                       'pocketbot-review',
   'chocky-review':                          'chocky-review',
   'diffusionbear-review':                   'diffusionbear-review',
