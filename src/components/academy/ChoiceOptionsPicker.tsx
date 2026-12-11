@@ -17,7 +17,7 @@ export function ChoiceOptionsPicker({ lang, value, onChange, name }: { lang: Aca
       <p className="text-sm text-gray-600">{sx.choiceHint}</p>
       <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
         {CHOICE_OPTION_COUNTS.map((n) => (
-          <label key={n} className="cursor-pointer" onPointerDown={press(() => onChange(n)).onPointerDown}>
+          <label key={n} className="relative cursor-pointer" onPointerDown={press(() => onChange(n)).onPointerDown}>
             <input type="radio" name={name} value={n} checked={value === n} onChange={() => onChange(n)} className="peer sr-only" />
             <span className="flex h-full items-center gap-3 rounded-xl border border-gray-300 px-4 py-3 peer-checked:border-purple-600 peer-checked:bg-purple-50 peer-focus-visible:ring-2 peer-focus-visible:ring-purple-600">
               <Mark state={value === n ? 'selected' : 'idle'} />

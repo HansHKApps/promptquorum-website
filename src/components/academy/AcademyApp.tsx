@@ -472,7 +472,7 @@ function SetupForm({
         <legend className="font-medium text-gray-900">{tx.timeLegend}</legend>
         <div className="mt-2 grid grid-cols-4 gap-2 sm:grid-cols-8">
           {ACADEMY_MINUTE_OPTIONS.map((m) => (
-            <label key={m} className="cursor-pointer" onPointerDown={press(() => choose('time', { availableMinutes: m })).onPointerDown}>
+            <label key={m} className="relative cursor-pointer" onPointerDown={press(() => choose('time', { availableMinutes: m })).onPointerDown}>
               <input
                 type="radio"
                 name="academy-minutes"
@@ -638,7 +638,7 @@ function ChoiceGroup<T extends string>({
       <legend className="font-medium text-gray-900">{legend}</legend>
       <div className="mt-2 grid gap-2 sm:grid-cols-3">
         {values.map((v) => (
-          <label key={v} className="cursor-pointer" onPointerDown={press(() => onChange(v)).onPointerDown}>
+          <label key={v} className="relative cursor-pointer" onPointerDown={press(() => onChange(v)).onPointerDown}>
             <input type="radio" name={name} value={v} checked={value === v} onChange={() => onChange(v)} className="peer sr-only" />
             <span className="flex h-full items-start gap-3 rounded-xl border border-gray-300 px-4 py-3 peer-checked:border-purple-600 peer-checked:bg-purple-50 peer-focus-visible:ring-2 peer-focus-visible:ring-purple-600">
               <Mark state={value === v ? 'selected' : 'idle'} />
