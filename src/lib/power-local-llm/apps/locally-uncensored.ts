@@ -41,8 +41,8 @@ export const app: ToolRecord = {
   // added in v3.0.1). multiGpu/lowVram/exportGguf left unset — not stated by the maker, and exportGguf in
   // particular is an LLM-fine-tuning concept (GGUF/Ollama) that doesn't apply to this image LoRA trainer.
   compare: { localLlm: true, ollama: true, mcp: true, fileChat: true, memory: true, videoGeneration: true, nodeWorkflow: false, loraQlora: true, webUi: true },
-  lastVerifiedDate: '2026-09-22', // per maker (David, LU Labs) technical corrections email
-  lastUpstreamUpdate: '2026-10-19', // GitHub release v3.0.7, read 2026-10-20
+  lastVerifiedDate: '2026-12-11',
+  lastUpstreamUpdate: '2026-12-08', // GitHub release v3.1.6, read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/PurpleDoubleD/locally-uncensored/releases',
   reviewSlug: 'locally-uncensored-review', // dedicated PromptQuorum review
   pqReview: {

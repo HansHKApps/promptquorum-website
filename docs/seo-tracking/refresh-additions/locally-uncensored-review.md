@@ -1,0 +1,29 @@
+
+## 2026-12-11 (vs HEAD~1)
+- For Mac, yes: a macOS beta for Apple Silicon has shipped since version 3.0.6 (see the project\'s [Mac page](https://locallyuncensored.com/mac/)). Since version 3.1.0, the [GitHub Releases page](https://github.com/PurpleDoubleD/locally-uncensored/releases) also lists an Android APK (Android 7.0 or ne
+- What is the latest version of Locally Uncensored?
+- Version 3.1.6, released on 8 December 2026, according to the project's [GitHub Releases page](https://github.com/PurpleDoubleD/locally-uncensored/releases) (checked 11 December 2026). It added Qwen 4 35B-A3B to the model list. Version 3.1.0 in November 2026 added the Android APK and a signed, notari
+- Für den Mac ja: Ein macOS-Beta-Build für Apple Silicon wird seit Version 3.0.6 ausgeliefert (siehe die [Mac-Seite](https://locallyuncensored.com/mac/) des Projekts). Seit Version 3.1.0 führt die [GitHub-Releases-Seite](https://github.com/PurpleDoubleD/locally-uncensored/releases) außerdem eine Andro
+- Welche ist die neueste Version von Locally Uncensored?
+- Version 3.1.6, veröffentlicht am 8. Dezember 2026, laut der [GitHub-Releases-Seite](https://github.com/PurpleDoubleD/locally-uncensored/releases) des Projekts (geprüft am 11. Dezember 2026). Sie nahm Qwen 4 35B-A3B in die Modellliste auf. Version 3.1.0 im November 2026 brachte die Android-APK und ei
+- Pour Mac, oui : une version bêta macOS pour Apple Silicon est livrée depuis la version 3.0.6 (voir la [page Mac](https://locallyuncensored.com/mac/) du projet). Depuis la version 3.1.0, la [page des Releases GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) propose aussi un APK A
+- Quelle est la dernière version de Locally Uncensored ?
+- La version 3.1.6, publiée le 8 décembre 2026, selon la [page des Releases GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) du projet (vérifié le 11 décembre 2026). Elle a ajouté Qwen 4 35B-A3B à la liste des modèles. La version 3.1.0, en novembre 2026, a apporté l'APK Android et
+- Para Mac, sí: se publica una versión beta para macOS en Apple Silicon desde la versión 3.0.6 (consulta la [página de Mac](https://locallyuncensored.com/mac/) del proyecto). Desde la versión 3.1.0, la [página de Releases de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) también
+- ¿Cuál es la última versión de Locally Uncensored?
+- La versión 3.1.6, publicada el 8 de diciembre de 2026, según la [página de Releases de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) del proyecto (comprobado el 11 de diciembre de 2026). Añadió Qwen 4 35B-A3B a la lista de modelos. La versión 3.1.0, en noviembre de 2026, inco
+- Para Mac, sim: uma versão beta para macOS em Apple Silicon é lançada desde a versão 3.0.6 (veja a [página do Mac](https://locallyuncensored.com/mac/) do projeto). Desde a versão 3.1.0, a [página de Releases do GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) também oferece um AP
+- Qual é a versão mais recente do Locally Uncensored?
+- A versão 3.1.6, lançada em 8 de dezembro de 2026, segundo a [página de Releases do GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) do projeto (verificado em 11 de dezembro de 2026). Ela adicionou o Qwen 4 35B-A3B à lista de modelos. A versão 3.1.0, em novembro de 2026, trouxe o
+- Macについては、はい。Apple Silicon向けのmacOSベータ版がバージョン3.0.6から提供されています（プロジェクトの[Macページ](https://locallyuncensored.com/mac/)を参照）。バージョン3.1.0からは、[GitHubのReleasesページ](https://github.com/PurpleDoubleD/locally-uncensored/releases)にAndroid用APK（Android 7.0以降、arm64）も掲載されており、手動でインストールします。スマホやタブレットは、ブラウザでのQRコードとパスコードによるペアリ
+- Locally Uncensoredの最新バージョンは何ですか？
+- プロジェクトの[GitHub Releasesページ](https://github.com/PurpleDoubleD/locally-uncensored/releases)によれば、バージョン3.1.6が2026年12月8日にリリースされています（2026年12月11日確認）。このバージョンでモデル一覧にQwen 4 35B-A3Bが加わりました。2026年11月のバージョン3.1.0では、Android用APKと、Apple Silicon向けの署名・公証済みmacOS .dmgが追加されました。PromptQuorumはこれらの新しいバージョンをテストしていません。
+- Mac有：面向Apple Silicon的macOS测试版自3.0.6版起发布（参见项目的[Mac页面](https://locallyuncensored.com/mac/)）。自3.1.0版起，[GitHub Releases页面](https://github.com/PurpleDoubleD/locally-uncensored/releases)还提供Android APK（Android 7.0或更高版本，arm64），需手动安装。手机和平板已经可以通过浏览器中的二维码和口令配对连接到PC上托管的模型，模型仍在PC上运行。
+- Locally Uncensored的最新版本是什么？
+- 根据项目的[GitHub Releases页面](https://github.com/PurpleDoubleD/locally-uncensored/releases)，最新版本为3.1.6，发布于2026年12月8日（2026年12月11日核对）。该版本把Qwen 4 35B-A3B加入了模型列表。2026年11月的3.1.0版新增了Android APK，以及面向Apple Silicon的已签名并经公证的macOS .dmg。PromptQuorum未测试这些较新版本。
+- بالنسبة لـMac نعم: يُوزَّع إصدار macOS تجريبي لأجهزة Apple Silicon منذ الإصدار 3.0.6 (راجع [صفحة Mac](https://locallyuncensored.com/mac/) الخاصة بالمشروع). ومنذ الإصدار 3.1.0 تعرض [صفحة الإصدارات على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) أيضًا ملف APK لنظام Android (ا
+- ما أحدث إصدار من Locally Uncensored؟
+- الإصدار 3.1.6 الذي صدر في 8 ديسمبر 2026 وفقًا لـ[صفحة الإصدارات على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) الخاصة بالمشروع (تم التحقق في 11 ديسمبر 2026). أضاف النموذج Qwen 4 35B-A3B إلى قائمة النماذج. وأضاف الإصدار 3.1.0 في نوفمبر 2026 ملف APK لنظام Android وملف macOS 
+- Mac은 있습니다. Apple Silicon용 macOS 베타 버전이 버전 3.0.6부터 제공됩니다(프로젝트의 [Mac 페이지](https://locallyuncensored.com/mac/) 참조). 버전 3.1.0부터 [GitHub Releases 페이지](https://github.com/PurpleDoubleD/locally-uncensored/releases)에 Android용 APK(Android 7.0 이상, arm64)도 올라와 있으며, 직접 설치해야 합니다. 스마트폰과 태블릿은 이미 브라우저에서 QR 코드와 패스코드
+- Locally Uncensored의 최신 버전은 무엇인가요?
+- 프로젝트의 [GitHub Releases 페이지](https://github.com/PurpleDoubleD/locally-uncensored/releases)에 따르면 최신 버전은 2026년 12월 8일에 출시된 3.1.6입니다(2026년 12월 11일 확인). 이 버전에서 모델 목록에 Qwen 4 35B-A3B가 추가되었습니다. 2026년 11월의 3.1.0 버전에서는 Android APK와 Apple Silicon용 서명 및 공증된 macOS .dmg가 추가되었습니다. PromptQuorum은 이 최신 버전들을 테스트하지 않았
