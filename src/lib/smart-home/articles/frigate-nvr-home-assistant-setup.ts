@@ -216,6 +216,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -233,7 +235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Pin the image to a specific version and update on purpose: back up config.yml and frigate.db, read the release notes, then change the tag. Security fixes arrive as point releases, so do not stay on an old pin. Never expose the unauthenticated port 5000 to the internet.' },
+          { type: 'warning', text: 'Pin the image to a specific version and update on purpose: back up config.yml and frigate.db, read the release notes, then change the tag. Security fixes arrive as point releases, so do not stay on an old pin. Never expose port 5000 or the RTSP restream on 8554 (unauthenticated by default) to the internet.' },
           { type: 'practice', text: 'Bring up one camera before you add the rest. A wrong substream URL is much easier to find with a single entry in the config.' },
         ],
       },
@@ -790,6 +792,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -807,7 +811,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Legen Sie das Image auf eine feste Version fest und aktualisieren Sie bewusst: config.yml und frigate.db sichern, Release Notes lesen, dann das Tag ändern. Sicherheitskorrekturen kommen als Punktversionen, bleiben Sie also nicht auf einem alten Stand. Geben Sie den nicht authentifizierten Port 5000 nie ins Internet frei.' },
+          { type: 'warning', text: 'Legen Sie das Image auf eine feste Version fest und aktualisieren Sie bewusst: config.yml und frigate.db sichern, Release Notes lesen, dann das Tag ändern. Sicherheitskorrekturen kommen als Punktversionen, bleiben Sie also nicht auf einem alten Stand. Geben Sie weder Port 5000 noch den RTSP-Restream auf 8554 (standardmäßig ohne Anmeldung) ins Internet frei.' },
           { type: 'practice', text: 'Nehmen Sie zuerst nur eine Kamera in Betrieb. Eine falsche Substream-URL lässt sich mit einem einzigen Eintrag in der Konfiguration viel leichter finden.' },
         ],
       },
@@ -1368,6 +1372,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -1385,7 +1391,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Épinglez une version précise de l\'image et mettez à jour volontairement : sauvegardez config.yml et frigate.db, lisez les notes de version, puis changez le tag. Les correctifs de sécurité arrivent dans des versions mineures, ne restez donc pas sur une ancienne. N\'exposez jamais le port 5000, sans authentification, sur Internet.' },
+          { type: 'warning', text: 'Épinglez une version précise de l\'image et mettez à jour volontairement : sauvegardez config.yml et frigate.db, lisez les notes de version, puis changez le tag. Les correctifs de sécurité arrivent dans des versions mineures, ne restez donc pas sur une ancienne. N\'exposez jamais sur Internet le port 5000 ni la rediffusion RTSP sur le port 8554 (sans authentification par défaut).' },
           { type: 'practice', text: 'Démarrez avec une seule caméra. Une URL de flux secondaire erronée se repère bien plus facilement avec une seule entrée dans la configuration.' },
         ],
       },
@@ -1942,6 +1948,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -1959,7 +1967,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'イメージは特定のバージョンに固定し、意図して更新してください。config.ymlとfrigate.dbをバックアップし、リリースノートを読んでからタグを変えます。セキュリティ修正はポイントリリースで届くため、古い版のままにしないでください。認証のないポート5000はインターネットに公開しないでください。' },
+          { type: 'warning', text: 'イメージは特定のバージョンに固定し、意図して更新してください。config.ymlとfrigate.dbをバックアップし、リリースノートを読んでからタグを変えます。セキュリティ修正はポイントリリースで届くため、古い版のままにしないでください。ポート5000と、ポート8554のRTSP再配信（既定では認証なし）は、インターネットに公開しないでください。' },
           { type: 'practice', text: 'まず1台だけで動かしてください。設定の項目が1つなら、サブストリームURLの誤りをずっと見つけやすくなります。' },
         ],
       },
@@ -2516,6 +2524,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -2533,7 +2543,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: '把镜像固定到具体版本，并有计划地升级：先备份 config.yml 和 frigate.db，阅读发布说明，再修改标签。安全修复以小版本发布，不要一直停在旧版本上。切勿把不需要认证的 5000 端口暴露到互联网。' },
+          { type: 'warning', text: '把镜像固定到具体版本，并有计划地升级：先备份 config.yml 和 frigate.db，阅读发布说明，再修改标签。安全修复以小版本发布，不要一直停在旧版本上。切勿把 5000 端口或 8554 端口的 RTSP 转发流（默认无需认证）暴露到互联网。' },
           { type: 'practice', text: '先只接一台摄像头。配置里只有一项时，子码流地址写错很容易发现。' },
         ],
       },
@@ -3090,6 +3100,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -3107,7 +3119,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Fija la imagen en una versión concreta y actualiza a propósito: copia config.yml y frigate.db, lee las notas de versión y cambia la etiqueta. Los parches de seguridad llegan en versiones puntuales, así que no te quedes en una antigua. Nunca expongas a internet el puerto 5000, que no pide autenticación.' },
+          { type: 'warning', text: 'Fija la imagen en una versión concreta y actualiza a propósito: copia config.yml y frigate.db, lee las notas de versión y cambia la etiqueta. Los parches de seguridad llegan en versiones puntuales, así que no te quedes en una antigua. Nunca expongas a internet el puerto 5000 ni la retransmisión RTSP del puerto 8554 (sin autenticación por defecto).' },
           { type: 'practice', text: 'Arranca con una sola cámara. Una URL de subflujo errónea se encuentra mucho antes con una única entrada en la configuración.' },
         ],
       },
@@ -3664,6 +3676,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -3681,7 +3695,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Fixe a imagem em uma versão específica e atualize de propósito: faça backup de config.yml e frigate.db, leia as notas da versão e troque a tag. Correções de segurança chegam em versões pontuais, então não fique parado em uma antiga. Nunca exponha à internet a porta 5000, que não exige autenticação.' },
+          { type: 'warning', text: 'Fixe a imagem em uma versão específica e atualize de propósito: faça backup de config.yml e frigate.db, leia as notas da versão e troque a tag. Correções de segurança chegam em versões pontuais, então não fique parado em uma antiga. Nunca exponha à internet a porta 5000 nem a retransmissão RTSP na porta 8554 (sem autenticação por padrão).' },
           { type: 'practice', text: 'Suba uma única câmera primeiro. Uma URL de substream errada é muito mais fácil de achar com uma só entrada na configuração.' },
         ],
       },
@@ -4238,6 +4252,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -4255,7 +4271,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'ثبّت الصورة على إصدار محدد وحدّث عن قصد: انسخ config.yml وfrigate.db احتياطيًا، واقرأ ملاحظات الإصدار، ثم غيّر الوسم. تصل إصلاحات الأمان في إصدارات فرعية فلا تبقَ على إصدار قديم. ولا تعرّض المنفذ 5000 غير المحمي بالمصادقة للإنترنت.' },
+          { type: 'warning', text: 'ثبّت الصورة على إصدار محدد وحدّث عن قصد: انسخ config.yml وfrigate.db احتياطيًا، واقرأ ملاحظات الإصدار، ثم غيّر الوسم. تصل إصلاحات الأمان في إصدارات فرعية فلا تبقَ على إصدار قديم. ولا تعرّض للإنترنت المنفذ 5000 ولا إعادة بث RTSP على المنفذ 8554 (من دون مصادقة افتراضيًا).' },
           { type: 'practice', text: 'ابدأ بكاميرا واحدة. العثور على رابط بث فرعي خاطئ أسهل بكثير عندما يكون في الإعداد مدخل واحد.' },
         ],
       },
@@ -4812,6 +4828,8 @@ cameras:
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
+    environment:
+      FRIGATE_MQTT_PASSWORD: "change-me"
     devices:
       - /dev/dri/renderD128:/dev/dri/renderD128   # Intel iGPU (OpenVINO)
     volumes:
@@ -4829,7 +4847,7 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: '이미지는 특정 버전으로 고정하고 계획적으로 업데이트하십시오. config.yml과 frigate.db를 백업하고 릴리스 노트를 읽은 다음 태그를 바꿉니다. 보안 수정은 패치 릴리스로 나오므로 옛 버전에 머물지 마십시오. 인증이 없는 5000 포트는 절대 인터넷에 노출하지 마십시오.' },
+          { type: 'warning', text: '이미지는 특정 버전으로 고정하고 계획적으로 업데이트하십시오. config.yml과 frigate.db를 백업하고 릴리스 노트를 읽은 다음 태그를 바꿉니다. 보안 수정은 패치 릴리스로 나오므로 옛 버전에 머물지 마십시오. 5000 포트와 8554 포트의 RTSP 재송출(기본적으로 인증 없음)은 절대 인터넷에 노출하지 마십시오.' },
           { type: 'practice', text: '먼저 카메라 한 대만 연결하십시오. 설정 항목이 하나면 서브 스트림 URL 오류를 훨씬 쉽게 찾을 수 있습니다.' },
         ],
       },
