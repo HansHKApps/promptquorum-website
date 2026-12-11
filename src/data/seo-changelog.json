@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -59731,5 +59731,90 @@
       "t14": "2026-12-25",
       "t28": "2027-01-08"
     }
+  },
+  {
+    "id": "83d0bfdd-56aa-4efc-bd7e-c3f2a4786b8f",
+    "slug": "/smart-home/frigate-nvr-home-assistant-setup",
+    "date": "2026-12-11T17:03:43.993Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Frigate 0.17.2 runs AI camera detection locally — no cloud, no subscription. Frigate now advises against Coral for new builds; here is what to pick.",
+        "new": "Frigate 0.18.4 runs AI camera detection on your own hardware. Which detector to pick, a config.yml for 0.18, Home Assistant setup and the security fixes."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Frigate 0.17.2 erkennt Objekte lokal — ohne Cloud, ohne Abo. Frigate rät bei Neuinstallationen von Coral ab: Welcher Detektor stattdessen zu wählen ist.",
+        "new": "Aktuelle Version Frigate 0.18.4: KI-Erkennung auf eigener Hardware. Welcher Detektor passt, config.yml für 0.18, Home Assistant und Sicherheitsfixes."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Frigate 0.17.2 détecte les objets en local, sans cloud ni abonnement. La doc déconseille désormais Coral en installation neuve : quel détecteur choisir.",
+        "new": "Frigate 0.18.4 détecte les objets sur votre propre matériel : quel détecteur choisir, config.yml pour la 0.18, Home Assistant et correctifs de sécurité."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Frigate 0.17.2 はクラウドも月額も不要で AI 検出をローカル実行。公式ドキュメントは新規構築での Coral 採用を推奨しなくなりました。代わりに選ぶべき検出器を解説します。",
+        "new": "Frigate 0.18.4はAI検出を自宅の機器で実行します。検出器の選び方、0.18向けconfig.yml、Home Assistant連携、重要なセキュリティ修正を解説します。"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Frigate NVR 2026：検出器選びとHome Assistant連携",
+        "new": "Frigate NVR 2026：検出器選びとHA連携"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Frigate 0.17.2 在本地完成 AI 检测，无云端、无订阅。官方文档已不再推荐新装机选用 Coral——本文说明应该改选哪种检测器。",
+        "new": "Frigate 0.18.4 在你自己的硬件上做 AI 检测。本教程讲解检测器怎么选、适用于 0.18 的 config.yml、Home Assistant 集成，以及重要的安全修复。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Frigate NVR 2026：检测器选择与 Home Assistant 集成",
+        "new": "Frigate NVR 教程 2026：检测器与 HA 集成"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Frigate 0.17.2 detecta con IA en local, sin nube ni suscripción. La documentación ya no recomienda Coral en instalaciones nuevas: qué detector elegir.",
+        "new": "Frigate 0.18.4 detecta con IA en tu propio equipo: qué detector elegir, config.yml para la 0.18, integración con Home Assistant y parches de seguridad."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Frigate 0.17.2 detecta com IA localmente, sem nuvem e sem assinatura. A documentação já não recomenda o Coral em instalações novas: qual detector usar.",
+        "new": "O Frigate 0.18.4 detecta com IA no seu próprio hardware: qual detector escolher, config.yml para a 0.18, Home Assistant e correções de segurança."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يشغّل Frigate 0.17.2 الكشف بالذكاء الاصطناعي محليًا بلا سحابة ولا اشتراك. التوثيق لم يعد ينصح بـ Coral للتركيبات الجديدة: إليك الكاشف البديل الصحيح.",
+        "new": "يشغّل Frigate 0.18.4 الكشف بالذكاء الاصطناعي على جهازك: أي كاشف تختار، وملف config.yml للإصدار 0.18، والدمج مع Home Assistant وإصلاحات الأمان."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Frigate 0.17.2는 클라우드도 구독료도 없이 AI 인식을 로컬에서 처리합니다. 공식 문서는 신규 구축에 Coral을 더 이상 권장하지 않습니다. 대신 어떤 디텍터를 선택해야 하는지 정리했습니다.",
+        "new": "Frigate 0.18.4는 AI 인식을 내 하드웨어에서 처리합니다. 디텍터 선택, 0.18용 config.yml, Home Assistant 연동, 중요한 보안 수정까지 정리했습니다."
+      },
+      {
+        "field": "en.faq[2]",
+        "old": "Frigate 0.17.2, released 28 June 2026, is the current stable release. Version 0.18.0 has been in beta since July 2026, with the third beta on 8 August 2026, so run 0.18 only if you are comfortable with config changes between minor versions.",
+        "new": "Run Frigate 0.18.4, released 6 December 2026. It fixes an authentication bypass that the project rates critical and lists as affecting versions from 0.17.0. Version 0.18.3 also fixed a critical nginx flaw in 0.18.0 to 0.18.2. Back up your config and database before upgrading."
+      }
+    ],
+    "reason": "Full refresh to Frigate 0.18.4: updated meta in 9 locales, ja/zh seoTitle, FAQ answers",
+    "queries": [
+      "frigate nvr",
+      "frigate nvr home assistant",
+      "frigate home assistant",
+      "frigate 0.18",
+      "frigate aktuelle version",
+      "frigate nvr 教學",
+      "frigate 教程"
+    ],
+    "baseline": {
+      "position": 8.97,
+      "impressions": 7204,
+      "clicks": 24,
+      "ctr": 0.003331482509716824,
+      "period": "90d 2026-09-13..2026-12-11 (EN page)"
+    },
+    "deployedAt": null
   }
 ]
