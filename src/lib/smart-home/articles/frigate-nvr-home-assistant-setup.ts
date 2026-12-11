@@ -1,30 +1,30 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
-// Facts verified 2026-08-27 against official sources: docs.frigate.video (recommended hardware,
-// object detectors, camera setup, zones, semantic search, installation), frigate.video/plus
-// (pricing), and the GitHub releases API for blakeblackshear/frigate (version + release dates:
-// 0.17.0 2026-02-27, 0.17.1 2026-03-22, 0.17.2 2026-06-28, 0.18.0-beta3 2026-08-08).
+// Facts verified 2026-12-11 against primary sources: the docs folder of blakeblackshear/frigate at tag
+// v0.18.4 (hardware, object detectors, installation, camera setup, zones, masks, record, authentication,
+// Home Assistant integration, semantic search), frigate.video/plus (pricing), and the GitHub releases and
+// security advisories (0.18.0 2026-09-12, 0.18.4 2026-12-06; GHSA-mfpr-ww27-42p4, GHSA-7822-v38f-8p44).
 // Inference-speed figures are Frigate's own published per-detector numbers, not PromptQuorum tests.
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-en.webp',
     title: 'Frigate NVR Setup: Detectors, Zones & Home Assistant (2026)',
     seoTitle: 'Frigate NVR Setup 2026: Detectors, Zones, Home Assistant',
     intro:
-      'Frigate is an open-source network video recorder that runs AI object detection on your own hardware and hands every detection to Home Assistant as an entity you can automate on. This guide covers detector choice in 2026 — where Google Coral is no longer the default answer — plus camera stream settings, a working config.yml, zones that actually stop false alerts, the Home Assistant integration, and what Frigate 0.16 and 0.17 changed.',
+      'Frigate is an open-source network video recorder that runs AI object detection on your own hardware and hands every detection to Home Assistant as an entity you can automate on. This guide covers detector choice, camera stream settings, a config.yml in the 0.18 format, zones that cut false alerts, the Home Assistant integration, and what Frigate 0.18 changed.',
     metaDescription:
-      'Frigate 0.17.2 runs AI camera detection locally — no cloud, no subscription. Frigate now advises against Coral for new builds; here is what to pick.',
+      'Frigate 0.18.4 runs AI camera detection on your own hardware. Which detector to pick, a config.yml for 0.18, Home Assistant setup and the security fixes.',
     twitterDescription:
-      'A hands-on Frigate NVR build guide: which detector to buy in 2026, camera stream settings, a working config.yml, zone tuning, and the Home Assistant integration.',
+      'Frigate NVR setup guide: which detector to buy, camera stream settings, a config.yml for 0.18, zone tuning and the Home Assistant integration.',
     readTime: '16 min read',
     educationalLevel: 'Intermediate',
     audience: 'Home Assistant users building a self-hosted AI camera system with Frigate',
@@ -37,20 +37,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'frigate zones false alerts',
     ],
     leadAnswerBlock:
-      '**Frigate is an open-source NVR that runs AI object detection locally on your camera streams and exposes every detection to Home Assistant as an entity.** As of Frigate 0.17.2, an Intel iGPU running the OpenVINO detector — not a Google Coral — is the recommended starting point for a new build.',
+      '**Frigate is an open-source NVR that runs AI object detection locally on your camera streams and exposes every detection to Home Assistant as an entity.** The current release is Frigate 0.18.4 (6 December 2026), which includes a critical security fix. For a new build, start with an Intel iGPU and the OpenVINO detector rather than a Google Coral.',
     quickAnswerTop: {
       en: {
         question: 'How do you set up Frigate NVR with Home Assistant?',
         answer:
           'Run Frigate in Docker with a config.yml that points at each camera\'s low-resolution substream for detection and its main stream for recording, pick a detector your hardware supports (OpenVINO on an Intel iGPU, ONNX on an NVIDIA GPU, or a Hailo-8 module), then install the Frigate integration in Home Assistant. Home Assistant needs the MQTT integration configured first — that is the prerequisite most first-time setups miss.',
         bullets: [
-          'Frigate 0.17.2 is the current stable release (28 June 2026)',
+          'Frigate 0.18.4 is the current stable release (6 December 2026) and fixes a critical security flaw',
           'Detect on a 1280x720 substream at 5 fps; record the main stream at 15 fps',
           'Frigate no longer recommends Google Coral for new installations',
-          'Intel Arc A750 runs YOLOv9-320 in about 8 ms; an Intel UHD 730 iGPU about 14 ms',
+          'Frigate publishes about 14 ms for YOLOv9-tiny on an Intel UHD 730 iGPU',
           'The Home Assistant integration requires the MQTT integration first',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Which Detector to Buy', anchor: 'detector' },
       { label: 'Server Hardware & RAM', anchor: 'server-hardware' },
       { label: 'Camera Stream Settings', anchor: 'cameras' },
-      { label: 'Installing Frigate', anchor: 'install' },
+      { label: 'Installing Frigate', anchor: 'install' }, { label: 'What Changed in 0.18', anchor: 'upgrade-018' },
       { label: 'A Working config.yml', anchor: 'config' },
       { label: 'Zones, Masks & False Alerts', anchor: 'zones' },
       { label: 'Home Assistant Integration', anchor: 'home-assistant' },
@@ -73,7 +73,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Frigate is an open-source NVR that runs AI object detection locally on RTSP camera streams and publishes every detection to Home Assistant over MQTT, with no cloud service and no subscription.' },
-      { type: 'plain-terms', content: 'A normal smart camera sends video to a company, which decides whether it saw a person and charges you monthly for the privilege. Frigate does that step on a computer in your house instead, so the video never leaves, there is no monthly fee, and every detection becomes something Home Assistant can act on.' },
+      { type: 'plain-terms', content: 'Many smart cameras send video to a company, which decides whether it saw a person and often charges a monthly fee. Frigate does that step on a computer in your house instead. The footage is stored on your own disk unless you switch on an online feature, the software has no monthly fee, and every detection becomes something Home Assistant can act on.' },
     ],
     sections: {
       tldr: {
@@ -81,9 +81,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         content:
-          'Frigate\'s own documentation now steers new builds away from the Google Coral TPU — the accelerator most guides still tell you to buy first.',
+          'Frigate\'s own documentation no longer recommends the Google Coral TPU for new builds, although many older guides still tell you to buy it first.',
         items: [
-          'Frigate 0.17.2 (28 June 2026) is the current stable release; 0.18.0 is in beta as of 8 August 2026',
+          'Frigate 0.18.4 (6 December 2026) is the current stable release; update older installs, because it fixes a critical authentication bypass',
           'Detector first: an Intel iGPU with the OpenVINO detector is the cheapest credible start; a Hailo-8 or NVIDIA GPU scales further',
           'Coral is now the fallback, not the default — Frigate recommends it only where power draw is the binding constraint',
           'Use two streams per camera: 1280x720 at 5 fps for detection, the full-resolution main stream at 15 fps for recording',
@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Buy an Intel iGPU box and use the OpenVINO detector if you are starting from nothing; buy a Hailo-8 module if you need the lowest latency per watt; use an NVIDIA GPU with the ONNX detector if the machine already has one.** Frigate\'s documentation states that Coral is no longer recommended for new installations except where power requirements are unusually tight.',
         items: [
           'Use **OpenVINO** if your host has any 6th-gen-or-newer Intel CPU — the iGPU is already paid for and needs no extra hardware.',
-          'Use **ONNX** if the box already has an NVIDIA or AMD GPU; Frigate auto-detects the platform.',
+          'Use **ONNX** if the box already has an NVIDIA or AMD GPU, with the `-tensorrt` image for NVIDIA or the `-rocm` image for AMD.',
           'Use **Hailo-8 / Hailo-8L** if you want accelerator-class latency in an M.2 slot at low power.',
           'Use **TensorRT** specifically on NVIDIA Jetson boards — see the [NVIDIA Jetson Orin Nano review for smart home AI](/smart-home/nvidia-jetson-orin-nano-smart-home-review).',
           'Use **edgetpu** (Coral) only when watts are the binding constraint and you accept an ageing model lineup.',
@@ -127,8 +127,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Detector', 'Hardware', 'Inference (published)'],
         rows: [
-          { 'Detector': 'openvino', 'Hardware': 'Intel Arc A750', 'Inference (published)': '~4 ms MobileNetV2 / ~8 ms YOLOv9-320' },
-          { 'Detector': 'openvino', 'Hardware': 'Intel NPU', 'Inference (published)': '~6 ms MobileNetV2 / ~11 ms YOLOv9-320' },
+          { 'Detector': 'openvino', 'Hardware': 'Intel Arc A750', 'Inference (published)': '~4 ms MobileNetV2 / ~8 ms YOLO-NAS-320' },
+          { 'Detector': 'openvino', 'Hardware': 'Intel NPU', 'Inference (published)': '~6 ms MobileNetV2 / ~11 ms YOLOv9-s-320' },
           { 'Detector': 'openvino', 'Hardware': 'Intel UHD 730 iGPU', 'Inference (published)': '~10 ms MobileNetV2 / ~14 ms YOLOv9-tiny' },
           { 'Detector': 'hailo8l', 'Hardware': 'Hailo-8', 'Inference (published)': '~6 ms SSD MobileNet / ~7 ms YOLOv6n' },
           { 'Detector': 'hailo8l', 'Hardware': 'Hailo-8L', 'Inference (published)': '~10 ms SSD MobileNet / ~11 ms YOLOv6n' },
@@ -137,9 +137,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Detector': 'onnx', 'Hardware': 'AMD Radeon 780M', 'Inference (published)': '~14 ms YOLOv9-tiny-320' },
           { 'Detector': 'zmq', 'Hardware': 'Apple M3 Pro', 'Inference (published)': '~6 ms YOLOv9-tiny-320' },
         ],
-        note: 'Figures are Frigate\'s published per-detector numbers, not PromptQuorum benchmarks. Frigate also ships rknn (Rockchip NPUs), memryx, synaptics, deepstack, and degirum detector types.',
+        note: 'Figures are Frigate\'s published per-detector numbers, not PromptQuorum benchmarks. Frigate also supports rknn (Rockchip), memryx, synaptics and axengine (AXERA) detectors. Frigate 0.18 removed the DeGirum detector and deprecated DeepStack.',
         callouts: [
-          { type: 'warning', text: 'Most Frigate tutorials still open with "buy a Coral". That advice predates the OpenVINO, Hailo, and ONNX work in 0.16 and 0.17, and Frigate\'s own hardware page now contradicts it for new builds.' },
+          { type: 'warning', text: 'If a guide tells you to buy a Coral first, check its date: Frigate\'s hardware page no longer recommends it for new installations, except for very low-power setups or hardware that cannot use another accelerator.' },
           { type: 'tip', text: 'Camera capacity on a Coral is roughly 1000 / inference_speed in frames per second, shared across all cameras. At 5 fps detect, a 10 ms inference budget covers about 20 camera-streams of headroom on paper — thermal throttling and USB power cut into that.' },
         ],
         snippetBlocks: [
@@ -152,8 +152,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A small Intel N-series or Core i-series mini PC with 8–16 GB of RAM, an SSD for the OS, and a separate spinning disk for recordings covers a typical four-to-eight camera house.** The constraint is rarely CPU — it is shared memory, disk write endurance, and whether you also want semantic search.',
         items: [
-          '**Shared memory (`shm`):** the 128 MB default only covers about two cameras at 720p. Frigate budgets roughly 66.63 MB per 1280x720 camera with logs, so eight such cameras need about 253 MB.',
-          '**Set `--shm-size` explicitly:** `--shm-size=512mb` is a safe figure for most builds; too small shows up as cameras dropping out, not as a clear error.',
+          '**Shared memory (`shm`):** Docker\'s default is only 64 MB. Frigate\'s documentation puts two cameras detecting at 720p at about 210 MB.',
+          '**Set `shm_size` explicitly:** the official Compose example uses 512 MB; size it with the calculator in Frigate\'s install docs. A "Bus error" crash often means it is too small.',
           '**Three mount points:** `/config` for the YAML and database, `/media/frigate` for clips, recordings and exports, `/tmp/cache` for in-flight segments.',
           '**Recordings on an HDD:** continuous writes eat consumer SSD endurance; put `/media/frigate` on a hard disk and keep `/tmp/cache` on fast storage.',
           '**RAM for AI extras:** semantic search needs 8 GB minimum and a CPU with AVX and AVX2; 16 GB plus a GPU is the recommended configuration.',
@@ -166,9 +166,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Build': 'Desktop with RTX 3050+', 'Detector': 'onnx', 'Suits': 'Frigate plus a local LLM on one box' },
           { 'Build': 'Raspberry Pi 5', 'Detector': 'edgetpu / hailo8l', 'Suits': '1–3 cameras, tight power budget' },
         ],
-        note: 'Frigate supports Docker on bare-metal Debian, the Home Assistant add-on, Kubernetes via Helm, Unraid, Synology and QNAP NAS units, ESXi, and macOS on Apple Silicon. On Proxmox, use a QEMU VM — LXC is explicitly unsupported.',
+        note: 'Camera ranges in the table are rough planning estimates. Frigate documents Docker, the Home Assistant app, Kubernetes, Unraid, Synology and QNAP NAS units, ESXi and macOS on Apple Silicon, and prefers Docker on bare-metal Debian. On Proxmox it recommends a QEMU VM; LXC is not officially supported.',
         callouts: [
-          { type: 'warning', text: 'Running Frigate in a Proxmox LXC container is unsupported. Passing a Coral or iGPU through an LXC appears to work and then fails in ways nobody can debug for you. Use a VM.' },
+          { type: 'warning', text: 'Frigate does not officially support running in a Proxmox LXC container, and passing a Coral or iGPU through two container layers can be difficult. A QEMU VM is the documented route.' },
           { type: 'practice', text: 'If you want one box for Frigate, Home Assistant, and a local LLM, size it from the LLM side first — see the [mini PC picks for Home Assistant plus local AI](/smart-home/best-mini-pc-home-assistant-local-ai).' },
           { type: 'tip', text: "Sizing the recording drive by hand from camera count, bitrate, and retention time is tedious — EncajaKit's free [CCTV storage calculator](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/) does the math for you (the tool itself is in Spanish only)." },
         ],
@@ -177,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cameras',
         title: 'How Should You Configure Your Cameras for Frigate?',
         content:
-          '**Configure two streams in the camera\'s own firmware: a 1280x720 substream at 5 fps for detection, and the native-resolution main stream at 15 fps for recording — both H.264, with matching aspect ratios.** Frigate\'s detection model works on a 320x320 input, so a 4K detect stream buys nothing and costs a great deal of decoding.',
+          '**Configure two streams in the camera\'s own firmware: a 1280x720 substream at 5 fps for detection, and the native-resolution main stream at 15 fps for recording, both H.264 with matching aspect ratios.** Frigate runs its model on cropped motion regions, typically 320x320, so a 4K detect stream mostly adds decoding load; extra resolution helps only when the objects are very small in the frame.',
         numberedItems: [
           'In the camera firmware, set the sub stream to 1280x720, 5 fps, H.264, with an I-frame interval of 5 (one keyframe per second).',
           'Set the main stream to the camera\'s native resolution — 2688x1520 on a common 4 MP sensor — at 15 fps, H.264, I-frame interval 30.',
@@ -192,27 +192,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'For camera hardware that exposes RTSP and ONVIF properly, see the [local security camera buying guide for Frigate builds](/smart-home/best-local-security-cameras-2027).',
         ],
         callouts: [
-          { type: 'tip', text: 'If objects at the far end of your driveway are never detected, the cause is usually resolution, not the model: at 1280x720 scaled to a 320x320 input, a distant person is a handful of pixels. Split that view into a second camera or a zoomed stream instead of raising detect resolution globally.' },
-          { type: 'note', text: 'Frigate re-streams each camera once and serves every other client from that copy, which is why you should point Home Assistant at Frigate rather than at the camera directly.' },
+          { type: 'tip', text: 'If objects at the far end of your driveway are never detected, the object is probably too small in the frame. Try a higher detect resolution for that one camera, or add a second camera or zoomed stream for that area.' },
+          { type: 'note', text: 'Frigate re-streams each camera once and serves every other client from that copy, which is why you should point Home Assistant at Frigate rather than at the camera directly.' }, { type: 'warning', text: 'Cameras that capture a pavement, street, neighbouring property or workplace can fall under privacy law, such as the GDPR in the EU. Point cameras at your own property, use the camera\'s privacy masking where needed, keep retention short and check the rules where you live. This is not legal advice.' },
         ],
       },
       install: {
         id: 'install',
         title: 'How Do You Install Frigate?',
         content:
-          '**Use Docker Compose on a bare-metal Debian host if you want the supported path; use the Home Assistant add-on if you accept less control in exchange for a one-click install.** Both need the same config.yml and the same MQTT broker.',
+          '**Use Docker Compose on a bare-metal Debian host, which is the method Frigate recommends; use the Home Assistant app (formerly add-on) if you prefer a simpler install with less control.** Both use the same config.yml.',
         numberedItems: [
           'Install Docker on a Debian-based host, then create directories for `/config` and `/media/frigate`.',
           'Write a minimal `config.yml` with one camera and no detector block, so Frigate starts on the default and you can confirm the stream works.',
           'Start the container with an explicit `shm_size` and a mounted `/dev/dri` (Intel), GPU runtime (NVIDIA), or `/dev/hailo0` (Hailo).',
-          'Open the web UI on port 5000 and confirm the camera image, the detect FPS, and the inference speed shown on the System page.',
+          'Open the web UI on port 8971, sign in with the admin password printed in the container logs on first start, change it, and check the camera image and inference speed on the System page.',
           'Add the real `detectors` block, restart, and check that inference speed drops to the figure published for your hardware.',
           'Configure the MQTT broker in `config.yml`, then add the Frigate integration in Home Assistant.',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -233,8 +233,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Pin the image tag to a specific version rather than `stable`. Frigate config schemas change between minor releases, and an unattended `docker compose pull` on a 0.17 to 0.18 boundary can leave you with a container that refuses to start against your existing YAML.' },
-          { type: 'practice', text: 'Bring up one camera before you add the rest. Nearly every "Frigate is broken" thread turns out to be one camera\'s substream URL, and that is much easier to see with a single entry in the config.' },
+          { type: 'warning', text: 'Pin the image to a specific version and update on purpose: back up config.yml and frigate.db, read the release notes, then change the tag. Security fixes arrive as point releases, so do not stay on an old pin. Never expose the unauthenticated port 5000 to the internet.' },
+          { type: 'practice', text: 'Bring up one camera before you add the rest. A wrong substream URL is much easier to find with a single entry in the config.' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'What Changed in Frigate 0.18, and Why Update to 0.18.4?',
+        content:
+          '**Frigate 0.18.0 arrived on 12 September 2026, and 0.18.4 (6 December 2026) is the release to run because it fixes security flaws the project rates critical.** If you are on 0.17, plan the upgrade now and back up first.',
+        items: [
+          '**Security:** 0.18.4 fixes an authentication bypass that could let an unauthenticated request create an admin account; the advisory lists versions from 0.17.0 as affected.',
+          '**Earlier fix:** 0.18.3 closed an nginx remote code execution flaw (CVE-2026-123007) in 0.18.0 to 0.18.2.',
+          '**Settings UI and Profiles:** almost the whole config can be edited in the browser, and named profiles switch camera settings without a restart.',
+          '**Config changes:** zones and masks use a new format with `enabled` and `friendly_name`; Frigate tries to migrate old configs automatically.',
+          '**Snapshots:** only a clean WebP file is saved to disk; annotated JPEGs are produced through the API on request.',
+          '**Hardware:** the DeGirum detector is gone, DeepStack is deprecated, and Intel GPU statistics need Linux kernel 6.5 or newer.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Before upgrading, copy config.yml and stop Frigate to copy frigate.db. If the automatic migration fails, you may have to edit zones and masks by hand.' },
         ],
       },
       config: {
@@ -266,17 +283,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -290,22 +314,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1` and `subtype=0` are the Dahua/Amcrest convention for sub and main stream; Reolink uses `h264Preview_01_sub` and `h264Preview_01_main`.',
-          '`retain.mode: motion` keeps continuous footage only where motion occurred, which is the main storage lever.',
+          '`subtype=1` and `subtype=0` are the Dahua/Amcrest convention for sub and main stream. For Reolink cameras, Frigate\'s docs recommend HTTP-FLV streams through go2rtc for many models.',
+          '`record.motion.days` keeps footage with motion for that many days; `alerts` and `detections` set separate retention for review items.',
           '`review.alerts.required_zones` is what stops a car on the public road from waking your phone.',
-          'Frigate 0.17 added full UI-based configuration, so most of this can now be edited in the web interface rather than by hand.',
+          'Frigate 0.18 added a full settings UI, so most of this can be edited in the web interface. Editing YAML still works.',
         ],
         callouts: [
-          { type: 'tip', text: 'Frigate 0.17 also added Profiles — named config overrides you can switch between without restarting the container. A "guests staying" profile that widens required_zones is a better pattern than editing YAML twice a week.' },
+          { type: 'tip', text: 'Frigate 0.18 also added Profiles: named config overrides you can switch from the UI or over MQTT without restarting. A "guests staying" profile is easier than editing YAML twice a week.' },
         ],
       },
       zones: {
         id: 'zones',
         title: 'How Do Zones and Masks Stop False Alerts?',
         content:
-          '**Zones filter which detections matter; motion masks stop Frigate from looking at a region at all. Use a zone when the object is real but irrelevant, and a mask when the movement is not an object.** Zone presence is evaluated on the bottom-centre point of the bounding box, so a zone must cover the ground where feet or wheels are, not where heads are.',
+          '**Zones filter which detections matter; motion masks tell Frigate to ignore movement in an area when deciding whether to run detection. Use a zone when the object is real but irrelevant, and a motion mask when the movement is not an object.** Zone presence is evaluated on the bottom-centre point of the bounding box, so a zone must cover the ground where feet or wheels are, not where heads are.',
         items: [
-          '**Motion mask:** covers timestamp overlays, a busy tree, a flag. Frigate never runs detection there. Use it for movement that is never an object you care about.',
+          '**Motion mask:** ignores movement in an area such as a timestamp overlay, the sky or a flag when Frigate decides whether to run detection. Objects can still be detected there, so it is not a privacy mask.',
           '**Object filter mask:** suppresses a specific label in a specific region — the parked neighbour car that is permanently detected as `car`.',
           '**Zone + `required_zones`:** the object is genuinely a person, but a person on the pavement is not an alert. This is the correct fix for pavement traffic.',
           '**`loitering_time`:** requires the object to stay in the zone for N seconds before it counts — a delivery driver who walks up the path qualifies, someone walking past does not.',
@@ -318,10 +342,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: 'Drawing a zone across the upper half of the frame does nothing useful. Presence is judged by the bottom-centre of the bounding box — draw zones on the ground plane.' },
-          { type: 'insight', text: 'False alerts are almost never a model-quality problem. In a typical residential install, zones and required_zones remove more noise than any detector upgrade will.' },
+          { type: 'insight', text: 'Many unwanted alerts are correct detections in places you do not care about. Zones and required_zones fix those without new hardware.' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'In Frigate, a motion mask stops detection running in a region entirely, while a zone plus required_zones lets detection run but restricts which detections are allowed to raise an alert.' },
+          { type: 'one-sentence', text: 'In Frigate, a motion mask ignores movement in a region when deciding whether to run detection, while a zone plus required_zones restricts which detections are allowed to raise an alert.' },
         ],
       },
       homeAssistant: {
@@ -330,9 +354,9 @@ cameras:
         content:
           '**Configure the MQTT integration in Home Assistant first, point Frigate at the same broker, then install the Frigate integration — it creates camera, image, sensor, switch, and binary_sensor entities per camera and per zone.** Without MQTT configured beforehand, the integration installs and produces nothing.',
         numberedItems: [
-          'Install an MQTT broker (the Mosquitto add-on is the usual choice) and add the MQTT integration in Home Assistant.',
+          'Install an MQTT broker (the Mosquitto app is the usual choice) and add the MQTT integration in Home Assistant.',
           'Set the `mqtt` block in Frigate\'s config.yml to the same broker, with its own username and password.',
-          'Install the Frigate integration through HACS, or add it as a core integration, and point it at the Frigate host.',
+          'Install the Frigate integration through HACS, restart Home Assistant, add it under Devices & Services and enter your Frigate URL (the authenticated port 8971 when Frigate runs on another machine).',
           'Enable the Media Source integration so recordings and snapshots appear in the Media Browser.',
           'Build automations on the per-zone binary sensors rather than on the per-camera ones.',
         ],
@@ -343,12 +367,12 @@ cameras:
           { 'Entity type': 'camera', 'What you get': 'Live stream entity served from Frigate\'s restream on port 8554', 'What to use it for': 'Dashboard cards and casting; pointing Home Assistant here instead of at the camera avoids a second connection to the camera' },
           { 'Entity type': 'image', 'What you get': 'The latest snapshot of the most recent detected object per camera', 'What to use it for': 'Attaching a picture to a mobile notification without calling the snapshot API by hand' },
           { 'Entity type': 'sensor', 'What you get': 'Object counts per zone and per camera, plus detector and process performance figures', 'What to use it for': 'Occupancy logic and a system health dashboard — inference speed here is your early warning that a detector has fallen back to CPU' },
-          { 'Entity type': 'switch', 'What you get': 'Toggles for detection, recording, and snapshots per camera', 'What to use it for': 'Privacy automations, such as disabling indoor detection whenever presence says somebody is home' },
+          { 'Entity type': 'switch', 'What you get': 'Toggles for detection, recording, and snapshots per camera', 'What to use it for': 'Privacy automations, such as turning off indoor detection and recording when somebody is home' },
         ],
-        note: 'The integration also exposes camera.turn_on and camera.turn_off actions, supports multiple Frigate servers with separate MQTT configurations, and lets you override the RTSP URL template with Jinja2.',
+        note: 'The integration also supports camera.turn_on and camera.turn_off actions and multiple Frigate servers (each needs its own MQTT topic_prefix and client_id), and lets you override the RTSP URL with a Jinja2 template. If it cannot connect on port 8971, check TLS: Home Assistant rejects Frigate\'s default self-signed certificate.',
         callouts: [
           { type: 'warning', text: 'If the Frigate integration installs but no entities appear, the cause is almost always MQTT: either the integration was never added in Home Assistant, or Frigate and Home Assistant are talking to two different brokers.' },
-          { type: 'practice', text: 'Trigger automations from the zone binary sensor plus a condition on the object label. A raw camera motion sensor will fire on rain; `binary_sensor.driveway_driveway_apron_person` will not.' },
+          { type: 'practice', text: 'Trigger automations from the occupancy sensor for a specific zone and object label, not from raw camera motion, which also reacts to rain and shadows.' },
         ],
       },
       aiFeatures: {
@@ -361,11 +385,11 @@ cameras:
           '**Embedding model:** Jina CLIP V1 is the default; the `small` variant is quantized and runs acceptably on CPU, the `large` variant uses the GPU when one is present.',
           '**Jina CLIP V2** supports 89 languages instead of English only, but Frigate documents it as roughly 3% better for substantially more RAM and inference time, with CPU inference not recommended.',
           '**Reindexing is manual:** enabling semantic search does not index existing objects. Use the Reindex button in the UI or set `reindex: True`, and expect heavy CPU load while it runs.',
-          '**Face recognition and LPR** run locally and need no subscription, though Frigate+ models improve efficiency.',
-          '**GenAI descriptions:** 0.17 added multi-provider support and a dedicated llama.cpp integration, so descriptions can come from a model on your own hardware — see [running local LLM automations in Home Assistant](/smart-home/ai-automations-local-llm).',
+          '**Face recognition and LPR** run locally and need no subscription, though Frigate+ models improve efficiency. Faces are biometric data and number plates can identify people, so check the law before using either on anyone outside your household; this is not legal advice.',
+          '**GenAI descriptions and chat:** 0.18 lets you configure several providers, including llama.cpp on your own hardware, and adds a chat interface. A cloud provider receives the images you send it. See [running local LLM automations in Home Assistant](/smart-home/ai-automations-local-llm).',
         ],
         callouts: [
-          { type: 'tip', text: 'Turn semantic search on before you accumulate a year of clips. Reindexing 200,000 tracked objects on a CPU-only mini PC is an overnight job.' },
+          { type: 'tip', text: 'Enable semantic search early. Frigate does not index older objects by itself, and reindexing a long history on a CPU-only mini PC takes a long time.' },
           { type: 'note', text: 'Frigate 0.16 added semantic search triggers — an action fires when a tracked object matches a saved image or description. That is the bridge between "search my footage" and "automate on what my footage means".' },
         ],
       },
@@ -394,45 +418,45 @@ cameras:
           ],
         },
         items: [
-          'The Frigate+ base model was updated to 2026.0, built on YOLOv9, with new candidate labels including `lawnmower` and `heron`.',
+          'Frigate+ publishes new base models twice a year, and its labels include `package`, `license_plate` and delivery company logos.',
           'You cannot add arbitrary custom labels yet — training is limited to Frigate\'s supported label set.',
           'Face recognition and license plate recognition do not require the subscription.',
         ],
         callouts: [
-          { type: 'insight', text: 'Subscribing before tuning zones is the most common way to spend $50 and see no improvement. A fine-tuned model makes correct detections more reliable; it does not make a correctly-detected pedestrian stop being a pedestrian.' },
+          { type: 'insight', text: 'Tune zones before you subscribe. A fine-tuned model makes detections more accurate; it does not turn a correctly detected pedestrian into a non-event.' },
         ],
       },
       cost: {
         id: 'cost',
         title: 'How Does Frigate Compare on Cost to Subscription Cameras?',
         content:
-          '**Frigate converts a recurring per-camera cloud fee into a one-off hardware cost that does not scale with camera count.** The break-even is usually inside the first year for anything past two cameras.',
+          '**Frigate replaces a recurring cloud fee with a one-off hardware cost, and the software has no per-camera charge.** Whether that saves money depends on your camera count, the plan you compare against and the hardware you already own.',
         columns: ['Aspect', 'Cloud camera service', 'Frigate'],
         rows: [
           { 'Aspect': 'Recurring cost', 'Cloud camera service': 'Monthly, often per camera', 'Frigate': 'None' },
           { 'Aspect': 'Up-front cost', 'Cloud camera service': 'Camera only', 'Frigate': 'Host + detector + storage' },
           { 'Aspect': 'AI detection', 'Cloud camera service': 'Vendor cloud', 'Frigate': 'Local (OpenVINO/Hailo/ONNX)' },
           { 'Aspect': 'Footage location', 'Cloud camera service': 'Vendor data centre', 'Frigate': 'Your disk' },
-          { 'Aspect': 'Internet outage', 'Cloud camera service': 'Degraded or dead', 'Frigate': 'Fully functional on LAN' },
+          { 'Aspect': 'Internet outage', 'Cloud camera service': 'Degraded or dead', 'Frigate': 'Local detection and recording continue' },
           { 'Aspect': 'Feature removal risk', 'Cloud camera service': 'Vendor can change plans', 'Frigate': 'Version you run keeps working' },
         ],
         note: 'Adding a camera to Frigate costs the camera. Adding a camera to a subscription service usually costs the camera plus another line on the bill — this is where the gap widens. See also [running a smart home without subscriptions](/smart-home/smart-home-without-subscriptions).',
         callouts: [
-          { type: 'note', text: 'Count electricity honestly: an always-on mini PC plus disks is roughly 15–30 W, which is real money over five years but still well under most multi-camera cloud plans.' },
+          { type: 'note', text: 'Count electricity too: as a rough estimate, not a measurement of ours, an always-on mini PC with disks draws around 15–30 W.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Common Mistakes When Setting Up Frigate',
         content:
-          '**Five mistakes account for most failed Frigate builds, and only one of them is about hardware.**',
+          '**Six mistakes cause a lot of trouble in Frigate setups, and most are about configuration rather than hardware.**',
         items: [
-          '**Running detection on the main stream:** pointing the `detect` role at a 4K stream multiplies decode cost for zero accuracy gain, because the model input is 320x320. Always detect on the substream and record on the main stream.',
-          '**Leaving `shm_size` at the default:** 128 MB covers roughly two 720p cameras. Cameras beyond that drop out intermittently with no obvious error. Set `--shm-size=512mb` and move on.',
+          '**Running detection on the main stream:** pointing the `detect` role at a 4K stream multiplies decoding work, usually for little benefit. Detect on the substream and record on the main stream.',
+          '**Leaving `shm_size` at the default:** Docker gives 64 MB, while two 720p cameras need about 210 MB. Set it explicitly, for example 512 MB.',
           '**Installing the Home Assistant integration before MQTT:** the integration will install cleanly and create nothing. Configure the MQTT integration in Home Assistant and the `mqtt` block in Frigate first, pointing at the same broker.',
           '**Fixing false alerts by changing detectors:** a pedestrian on the pavement is a correct detection. The fix is a zone plus `required_zones` and `loitering_time`, not a faster accelerator or a paid model.',
-          '**Recording to the SSD that runs the OS:** continuous video writes consume consumer SSD endurance quickly. Put `/media/frigate` on a hard disk, keep `/tmp/cache` fast, and set `retain.mode: motion`.',
-          '**Deploying in a Proxmox LXC:** device passthrough appears to work, then breaks in ways that are unsupported and undiagnosable. Use a QEMU VM.',
+          '**Recording to the SSD that runs the OS:** continuous video writes wear consumer SSDs. Put `/media/frigate` on a hard disk, keep `/tmp/cache` in memory, and retain only motion footage.',
+          '**Deploying in a Proxmox LXC:** Frigate does not officially support it, and device passthrough can be hard to debug. Use a QEMU VM.',
         ],
       },
       verdict: {
@@ -458,14 +482,14 @@ cameras:
         faqs: [
           { q: 'What is Frigate NVR?', a: 'Frigate is an open-source network video recorder that runs AI object detection locally on IP camera streams using OpenCV and TensorFlow. It records clips based on what was detected rather than on raw motion, and publishes every detection over MQTT so Home Assistant can automate on it. There is no cloud service and no subscription for the core software.' },
           { q: 'Do I still need a Google Coral TPU for Frigate in 2026?', a: 'No. Frigate\'s own hardware documentation states that Coral is no longer recommended for new installations, except where power requirements are unusually tight. For a new build, the OpenVINO detector on an Intel iGPU, a Hailo-8 module, or the ONNX detector on an existing NVIDIA GPU are the recommended paths.' },
-          { q: 'Which Frigate version should I run?', a: 'Frigate 0.17.2, released 28 June 2026, is the current stable release. Version 0.18.0 has been in beta since July 2026 — the third beta appeared on 8 August 2026 — so run 0.18 only if you are comfortable with config changes between minor versions.' },
+          { q: 'Which Frigate version should I run?', a: 'Run Frigate 0.18.4, released 6 December 2026. It fixes an authentication bypass that the project rates critical and lists as affecting versions from 0.17.0. Version 0.18.3 also fixed a critical nginx flaw in 0.18.0 to 0.18.2. Back up your config and database before upgrading.' },
           { q: 'How much RAM does Frigate need?', a: 'Base object detection and recording run comfortably in 8 GB. Semantic search raises the floor: Frigate documents 8 GB as the minimum, 16 GB or more plus a dedicated GPU as the recommendation, and requires a CPU supporting AVX and AVX2 instructions.' },
           { q: 'Why does Frigate keep alerting on people walking past my house?', a: 'Because those are correct detections. Draw a zone covering only the ground inside your property, set review.alerts.required_zones to that zone, and add loitering_time so a passer-by has to stop before an alert fires. Zone presence is judged on the bottom-centre of the bounding box, so the zone must cover the ground plane.' },
-          { q: 'Does Frigate work without an internet connection?', a: 'Yes. Detection, recording, MQTT, and Home Assistant automations all run on your LAN. Only remote viewing from outside the house and optional cloud-hosted GenAI providers need connectivity — and 0.17 added a llama.cpp integration so descriptions can be generated locally too.' },
-          { q: 'What is the difference between a zone and a mask in Frigate?', a: 'A motion mask stops Frigate running detection in that region at all, which suits timestamp overlays and permanently moving foliage. A zone lets detection run normally but restricts which detections are allowed to raise an alert, via required_zones. Use a mask for non-objects, a zone for real objects you do not care about.' },
-          { q: 'How many cameras can one Frigate server handle?', a: 'It depends on inference speed rather than camera count directly — usable detections per second is roughly 1000 divided by the inference time in milliseconds, shared across cameras. At 5 fps detect per camera and an 8 ms detector such as an Intel Arc A750 on YOLOv9-320, there is substantial headroom for a typical residential install.' },
+          { q: 'Does Frigate work without an internet connection?', a: 'Yes. Detection, recording, MQTT and Home Assistant automations run on your LAN once the required models have been downloaded. Remote access, Frigate+ and cloud GenAI providers need an internet connection.' },
+          { q: 'What is the difference between a zone and a mask in Frigate?', a: 'A motion mask tells Frigate to ignore movement in an area, such as a timestamp overlay, when deciding whether to run detection; objects can still be detected there. A zone lets you restrict which detections raise an alert, via required_zones. Use a motion mask for movement that is not an object, and a zone for real objects you only care about in certain places.' },
+          { q: 'How many cameras can one Frigate server handle?', a: 'It depends on inference speed rather than camera count directly — usable detections per second is roughly 1000 divided by the inference time in milliseconds, shared across cameras. At 5 fps detect per camera and an 8 ms detector such as an Intel Arc A750 on YOLO-NAS-320, there is substantial headroom for a typical residential install.' },
           { q: 'Do I need Frigate+ for face recognition or license plate reading?', a: 'No. Face recognition and license plate recognition run locally without a subscription, though Frigate+ models can improve efficiency. Frigate+ costs $50 per year and includes up to 12 fine-tuned models, with extra fine-tunings at $5 each — worth it for repeated misclassification, not for pavement traffic.' },
-          { q: 'Can I run Frigate in a Proxmox LXC container?', a: 'No — Proxmox LXC is explicitly unsupported. Use a QEMU virtual machine instead. Device passthrough for an iGPU, Coral, or Hailo module can appear to work in an LXC and then fail in ways that are not supportable.' },
+          { q: 'Can I run Frigate in a Proxmox LXC container?', a: 'It is possible, but Frigate does not officially support it. The documentation recommends a QEMU virtual machine on Proxmox, because passing an iGPU, Coral or Hailo module through LXC and Docker can be difficult.' },
         ],
       },
       relatedReading: {
@@ -491,8 +515,8 @@ cameras:
           '**Frigate Zones configuration** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones, loitering_time, inertia defaults, and speed estimation requirements.',
           '**Frigate Semantic Search** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — RAM and AVX2 requirements, Jina CLIP V1/V2 comparison, and reindexing behaviour.',
           '**Frigate Home Assistant integration** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — MQTT prerequisite and the entity types the integration creates.',
-          '**Frigate releases on GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — version numbers and release dates for 0.17.x and the 0.18.0 betas.',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — subscription price, included fine-tunings, and label limitations.',
+          '**Frigate releases on GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — version numbers, release dates and the 0.18.0 breaking changes.',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — subscription price, included fine-tunings, and label limitations.', '**Frigate security advisories** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4) and [GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — affected and fixed versions for the two critical flaws.',
         ],
       },
     },
@@ -500,13 +524,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Frigate NVR Setup: Detectors, Zones & Home Assistant (2026)',
-      description: 'Frigate 0.17.2 runs AI camera detection locally — no cloud, no subscription. Frigate now advises against Coral for new builds; here is what to pick.',
+      description: 'Frigate 0.18.4 runs AI camera detection on your own hardware. Which detector to pick, a config.yml for 0.18, Home Assistant setup and the security fixes.',
       url: 'https://www.promptquorum.com/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'en',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -547,34 +571,34 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'What is Frigate NVR?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate is an open-source network video recorder that runs AI object detection locally on IP camera streams using OpenCV and TensorFlow. It records clips based on what was detected rather than on raw motion, and publishes every detection over MQTT so Home Assistant can automate on it. There is no cloud service and no subscription for the core software.' } },
         { '@type': 'Question', name: 'Do I still need a Google Coral TPU for Frigate in 2026?', acceptedAnswer: { '@type': 'Answer', text: 'No. Frigate\'s own hardware documentation states that Coral is no longer recommended for new installations, except where power requirements are unusually tight. For a new build, the OpenVINO detector on an Intel iGPU, a Hailo-8 module, or the ONNX detector on an existing NVIDIA GPU are the recommended paths.' } },
-        { '@type': 'Question', name: 'Which Frigate version should I run?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate 0.17.2, released 28 June 2026, is the current stable release. Version 0.18.0 has been in beta since July 2026, with the third beta on 8 August 2026, so run 0.18 only if you are comfortable with config changes between minor versions.' } },
+        { '@type': 'Question', name: 'Which Frigate version should I run?', acceptedAnswer: { '@type': 'Answer', text: 'Run Frigate 0.18.4, released 6 December 2026. It fixes an authentication bypass that the project rates critical and lists as affecting versions from 0.17.0. Version 0.18.3 also fixed a critical nginx flaw in 0.18.0 to 0.18.2. Back up your config and database before upgrading.' } },
         { '@type': 'Question', name: 'How much RAM does Frigate need?', acceptedAnswer: { '@type': 'Answer', text: 'Base object detection and recording run comfortably in 8 GB. Semantic search raises the floor: Frigate documents 8 GB as the minimum, 16 GB or more plus a dedicated GPU as the recommendation, and requires a CPU supporting AVX and AVX2 instructions.' } },
         { '@type': 'Question', name: 'Why does Frigate keep alerting on people walking past my house?', acceptedAnswer: { '@type': 'Answer', text: 'Because those are correct detections. Draw a zone covering only the ground inside your property, set review.alerts.required_zones to that zone, and add loitering_time so a passer-by has to stop before an alert fires. Zone presence is judged on the bottom-centre of the bounding box, so the zone must cover the ground plane.' } },
-        { '@type': 'Question', name: 'Does Frigate work without an internet connection?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Detection, recording, MQTT, and Home Assistant automations all run on your LAN. Only remote viewing from outside the house and optional cloud-hosted GenAI providers need connectivity, and 0.17 added a llama.cpp integration so descriptions can be generated locally too.' } },
-        { '@type': 'Question', name: 'What is the difference between a zone and a mask in Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'A motion mask stops Frigate running detection in that region at all, which suits timestamp overlays and permanently moving foliage. A zone lets detection run normally but restricts which detections are allowed to raise an alert, via required_zones. Use a mask for non-objects, a zone for real objects you do not care about.' } },
-        { '@type': 'Question', name: 'How many cameras can one Frigate server handle?', acceptedAnswer: { '@type': 'Answer', text: 'It depends on inference speed rather than camera count directly: usable detections per second is roughly 1000 divided by the inference time in milliseconds, shared across cameras. At 5 fps detect per camera and an 8 ms detector such as an Intel Arc A750 on YOLOv9-320, there is substantial headroom for a typical residential install.' } },
+        { '@type': 'Question', name: 'Does Frigate work without an internet connection?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Detection, recording, MQTT and Home Assistant automations run on your LAN once the required models have been downloaded. Remote access, Frigate+ and cloud GenAI providers need an internet connection.' } },
+        { '@type': 'Question', name: 'What is the difference between a zone and a mask in Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'A motion mask tells Frigate to ignore movement in an area, such as a timestamp overlay, when deciding whether to run detection; objects can still be detected there. A zone lets you restrict which detections raise an alert, via required_zones. Use a motion mask for movement that is not an object, and a zone for real objects you only care about in certain places.' } },
+        { '@type': 'Question', name: 'How many cameras can one Frigate server handle?', acceptedAnswer: { '@type': 'Answer', text: 'It depends on inference speed rather than camera count directly: usable detections per second is roughly 1000 divided by the inference time in milliseconds, shared across cameras. At 5 fps detect per camera and an 8 ms detector such as an Intel Arc A750 on YOLO-NAS-320, there is substantial headroom for a typical residential install.' } },
         { '@type': 'Question', name: 'Do I need Frigate+ for face recognition or license plate reading?', acceptedAnswer: { '@type': 'Answer', text: 'No. Face recognition and license plate recognition run locally without a subscription, though Frigate+ models can improve efficiency. Frigate+ costs $50 per year and includes up to 12 fine-tuned models, with extra fine-tunings at $5 each.' } },
-        { '@type': 'Question', name: 'Can I run Frigate in a Proxmox LXC container?', acceptedAnswer: { '@type': 'Answer', text: 'No, Proxmox LXC is explicitly unsupported. Use a QEMU virtual machine instead. Device passthrough for an iGPU, Coral, or Hailo module can appear to work in an LXC and then fail in ways that are not supportable.' } },
+        { '@type': 'Question', name: 'Can I run Frigate in a Proxmox LXC container?', acceptedAnswer: { '@type': 'Answer', text: 'It is possible, but Frigate does not officially support it. The documentation recommends a QEMU virtual machine on Proxmox, because passing an iGPU, Coral or Hailo module through LXC and Docker can be difficult.' } },
       ],
     },
   },
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-de.webp',
     title: 'Frigate NVR einrichten: Detektoren, Zonen, Home Assistant (2026)',
     seoTitle: 'Frigate NVR 2026: Detektor, Zonen & Home Assistant',
     intro:
-      'Frigate ist ein quelloffener Netzwerk-Videorekorder, der die KI-Objekterkennung vollständig auf Ihrer eigenen Hardware ausführt und jede Erkennung als Entität an Home Assistant übergibt. Dieser Leitfaden behandelt die Detektorwahl im Jahr 2026 — bei der Google Coral nicht mehr die Standardantwort ist — sowie Kamera-Stream-Einstellungen, eine lauffähige config.yml, Zonen gegen Fehlalarme, die Home-Assistant-Integration und die Neuerungen von Frigate 0.16 und 0.17.',
+      'Frigate ist ein quelloffener Netzwerk-Videorekorder, der die KI-Objekterkennung auf Ihrer eigenen Hardware ausführt und jede Erkennung als Entität an Home Assistant übergibt. Dieser Leitfaden behandelt die Detektorwahl, Kamera-Stream-Einstellungen, eine config.yml im Format von 0.18, Zonen gegen Fehlalarme, die Home-Assistant-Integration und die Änderungen in Frigate 0.18.',
     metaDescription:
-      'Frigate 0.17.2 erkennt Objekte lokal — ohne Cloud, ohne Abo. Frigate rät bei Neuinstallationen von Coral ab: Welcher Detektor stattdessen zu wählen ist.',
+      'Aktuelle Version Frigate 0.18.4: KI-Erkennung auf eigener Hardware. Welcher Detektor passt, config.yml für 0.18, Home Assistant und Sicherheitsfixes.',
     twitterDescription:
-      'Praxisleitfaden für den Frigate-NVR-Aufbau: Detektorwahl 2026, Kamera-Stream-Einstellungen, lauffähige config.yml, Zonen-Tuning und die Home-Assistant-Integration.',
+      'Frigate NVR einrichten: Detektorwahl, Kamera-Streams, config.yml für 0.18, Zonen und die Integration in Home Assistant.',
     readTime: '16 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Home-Assistant-Nutzer, die ein selbst gehostetes KI-Kamerasystem mit Frigate aufbauen',
@@ -587,20 +611,20 @@ cameras:
       'frigate zonen fehlalarme',
     ],
     leadAnswerBlock:
-      '**Frigate ist ein quelloffener NVR, der die KI-Objekterkennung lokal auf Ihren Kamerastreams ausführt und jede Erkennung als Entität an Home Assistant übergibt.** Seit Frigate 0.17.2 ist eine Intel-iGPU mit dem OpenVINO-Detektor — nicht eine Google Coral — der empfohlene Einstieg für einen Neuaufbau.',
+      '**Frigate ist ein quelloffener NVR, der die KI-Objekterkennung lokal auf Ihren Kamerastreams ausführt und jede Erkennung als Entität an Home Assistant übergibt.** Die aktuelle Version ist Frigate 0.18.4 (6. Dezember 2026); sie enthält eine kritische Sicherheitskorrektur. Für einen Neuaufbau ist eine Intel-iGPU mit dem OpenVINO-Detektor der bessere Einstieg als eine Google Coral.',
     quickAnswerTop: {
       de: {
         question: 'Wie richtet man Frigate NVR mit Home Assistant ein?',
         answer:
           'Betreiben Sie Frigate in Docker mit einer config.yml, die für die Erkennung auf den niedrig aufgelösten Substream jeder Kamera und für die Aufzeichnung auf deren Hauptstream verweist. Wählen Sie einen Detektor, den Ihre Hardware unterstützt (OpenVINO auf einer Intel-iGPU, ONNX auf einer NVIDIA-GPU oder ein Hailo-8-Modul), und installieren Sie anschließend die Frigate-Integration in Home Assistant. Home Assistant benötigt zuvor die konfigurierte MQTT-Integration — genau dieser Schritt fehlt bei den meisten Ersteinrichtungen.',
         bullets: [
-          'Frigate 0.17.2 ist die aktuelle stabile Version (28. Juni 2026)',
+          'Aktuell ist Frigate 0.18.4 (6. Dezember 2026), mit Korrektur einer kritischen Sicherheitslücke',
           'Erkennung auf 1280x720 mit 5 fps, Aufzeichnung des Hauptstreams mit 15 fps',
           'Frigate empfiehlt Google Coral für Neuinstallationen nicht mehr',
-          'Intel Arc A750: rund 8 ms für YOLOv9-320; Intel UHD 730 iGPU: rund 14 ms',
+          'Frigate nennt rund 14 ms für YOLOv9-tiny auf einer Intel UHD 730 iGPU',
           'Die Home-Assistant-Integration setzt die MQTT-Integration voraus',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -609,7 +633,7 @@ cameras:
       { label: 'Welchen Detektor kaufen', anchor: 'detector' },
       { label: 'Server-Hardware & RAM', anchor: 'server-hardware' },
       { label: 'Kamera-Stream-Einstellungen', anchor: 'cameras' },
-      { label: 'Frigate installieren', anchor: 'install' },
+      { label: 'Frigate installieren', anchor: 'install' }, { label: 'Neu in 0.18', anchor: 'upgrade-018' },
       { label: 'Eine lauffähige config.yml', anchor: 'config' },
       { label: 'Zonen, Masken & Fehlalarme', anchor: 'zones' },
       { label: 'Home-Assistant-Integration', anchor: 'home-assistant' },
@@ -623,7 +647,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Frigate ist ein quelloffener NVR, der die KI-Objekterkennung lokal auf RTSP-Kamerastreams ausführt und jede Erkennung per MQTT an Home Assistant meldet — ohne Cloud-Dienst und ohne Abonnement.' },
-      { type: 'plain-terms', content: 'Eine übliche Smart-Kamera sendet das Video an einen Anbieter, der entscheidet, ob eine Person zu sehen war, und dafür monatlich abrechnet. Frigate erledigt diesen Schritt auf einem Rechner in Ihrem Haus: Das Video verlässt das Haus nicht, es fallen keine monatlichen Gebühren an, und jede Erkennung wird zu einem Ereignis, auf das Home Assistant reagieren kann.' },
+      { type: 'plain-terms', content: 'Viele Smart-Kameras senden das Video an einen Anbieter, der entscheidet, ob eine Person zu sehen war, und dafür oft monatlich abrechnet. Frigate erledigt diesen Schritt auf einem Rechner in Ihrem Haus. Die Aufnahmen liegen auf Ihrer eigenen Festplatte, solange Sie keine Online-Funktion einschalten, die Software kostet keine Monatsgebühr, und auf jede Erkennung kann Home Assistant reagieren.' },
     ],
     sections: {
       tldr: {
@@ -631,9 +655,9 @@ cameras:
         title: 'Zusammenfassung',
         isTldr: true,
         content:
-          'Die Frigate-Dokumentation rät bei Neuaufbauten inzwischen von der Google Coral TPU ab — jenem Beschleuniger, zu dem die meisten Anleitungen weiterhin zuerst raten.',
+          'Die Frigate-Dokumentation empfiehlt die Google Coral TPU für Neuaufbauten nicht mehr, obwohl viele ältere Anleitungen weiterhin zuerst dazu raten.',
         items: [
-          'Frigate 0.17.2 (28. Juni 2026) ist die aktuelle stabile Version; 0.18.0 befindet sich seit dem 8. August 2026 in der Beta-Phase',
+          'Aktuelle stabile Version ist Frigate 0.18.4 (6. Dezember 2026); aktualisieren Sie ältere Installationen, denn sie behebt eine kritische Umgehung der Anmeldung',
           'Zuerst der Detektor: Eine Intel-iGPU mit dem OpenVINO-Detektor ist der günstigste sinnvolle Einstieg; Hailo-8 oder eine NVIDIA-GPU skalieren weiter',
           'Coral ist jetzt die Rückfalloption, nicht der Standard — Frigate empfiehlt sie nur noch, wenn die Leistungsaufnahme die entscheidende Randbedingung ist',
           'Zwei Streams pro Kamera nutzen: 1280x720 mit 5 fps für die Erkennung, der Hauptstream in voller Auflösung mit 15 fps für die Aufzeichnung',
@@ -669,7 +693,7 @@ cameras:
           '**Kaufen Sie einen Intel-Rechner mit iGPU und nutzen Sie den OpenVINO-Detektor, wenn Sie bei null anfangen; ein Hailo-8-Modul, wenn Sie die niedrigste Latenz pro Watt benötigen; den ONNX-Detektor auf einer NVIDIA-GPU, wenn der Rechner ohnehin eine besitzt.** Die Frigate-Dokumentation hält fest, dass Coral für Neuinstallationen nicht mehr empfohlen wird — außer wenn die Leistungsaufnahme ungewöhnlich streng begrenzt ist.',
         items: [
           'Nutzen Sie **OpenVINO**, wenn der Host eine Intel-CPU ab der 6. Generation besitzt — die iGPU ist bereits bezahlt und erfordert keine Zusatzhardware.',
-          'Nutzen Sie **ONNX**, wenn im Rechner bereits eine NVIDIA- oder AMD-GPU steckt; Frigate erkennt die Plattform automatisch.',
+          '**ONNX** nutzen, wenn der Rechner bereits eine NVIDIA- oder AMD-GPU hat, mit dem Image `-tensorrt` für NVIDIA oder `-rocm` für AMD.',
           'Nutzen Sie **Hailo-8 / Hailo-8L**, wenn Sie Beschleuniger-Latenzen in einem M.2-Steckplatz bei geringer Leistungsaufnahme wünschen.',
           'Nutzen Sie **TensorRT** speziell auf NVIDIA-Jetson-Boards — siehe [den NVIDIA Jetson Orin Nano im Test für Smart-Home-KI](/de/smart-home/nvidia-jetson-orin-nano-smart-home-review).',
           'Nutzen Sie **edgetpu** (Coral) nur, wenn Watt die entscheidende Randbedingung sind und Sie eine alternde Modellauswahl akzeptieren.',
@@ -677,8 +701,8 @@ cameras:
         ],
         columns: ['Detektor', 'Hardware', 'Inferenz (veröffentlicht)'],
         rows: [
-          { 'Detektor': 'openvino', 'Hardware': 'Intel Arc A750', 'Inferenz (veröffentlicht)': 'ca. 4 ms MobileNetV2 / ca. 8 ms YOLOv9-320' },
-          { 'Detektor': 'openvino', 'Hardware': 'Intel NPU', 'Inferenz (veröffentlicht)': 'ca. 6 ms MobileNetV2 / ca. 11 ms YOLOv9-320' },
+          { 'Detektor': 'openvino', 'Hardware': 'Intel Arc A750', 'Inferenz (veröffentlicht)': 'ca. 4 ms MobileNetV2 / ca. 8 ms YOLO-NAS-320' },
+          { 'Detektor': 'openvino', 'Hardware': 'Intel NPU', 'Inferenz (veröffentlicht)': 'ca. 6 ms MobileNetV2 / ca. 11 ms YOLOv9-s-320' },
           { 'Detektor': 'openvino', 'Hardware': 'Intel UHD 730 iGPU', 'Inferenz (veröffentlicht)': 'ca. 10 ms MobileNetV2 / ca. 14 ms YOLOv9-tiny' },
           { 'Detektor': 'hailo8l', 'Hardware': 'Hailo-8', 'Inferenz (veröffentlicht)': 'ca. 6 ms SSD MobileNet / ca. 7 ms YOLOv6n' },
           { 'Detektor': 'hailo8l', 'Hardware': 'Hailo-8L', 'Inferenz (veröffentlicht)': 'ca. 10 ms SSD MobileNet / ca. 11 ms YOLOv6n' },
@@ -687,9 +711,9 @@ cameras:
           { 'Detektor': 'onnx', 'Hardware': 'AMD Radeon 780M', 'Inferenz (veröffentlicht)': 'ca. 14 ms YOLOv9-tiny-320' },
           { 'Detektor': 'zmq', 'Hardware': 'Apple M3 Pro', 'Inferenz (veröffentlicht)': 'ca. 6 ms YOLOv9-tiny-320' },
         ],
-        note: 'Die Werte sind die von Frigate veröffentlichten Detektorzahlen, keine PromptQuorum-Messungen. Frigate liefert zusätzlich die Detektortypen rknn (Rockchip-NPUs), memryx, synaptics, deepstack und degirum.',
+        note: 'Die Werte sind von Frigate veröffentlichte Angaben je Detektor, keine Messungen von PromptQuorum. Frigate unterstützt außerdem die Detektoren rknn (Rockchip), memryx, synaptics und axengine (AXERA). Frigate 0.18 hat den DeGirum-Detektor entfernt und DeepStack als veraltet markiert.',
         callouts: [
-          { type: 'warning', text: 'Die meisten Frigate-Anleitungen beginnen weiterhin mit „Kaufen Sie eine Coral". Dieser Rat stammt aus der Zeit vor den OpenVINO-, Hailo- und ONNX-Arbeiten in 0.16 und 0.17 — die Hardware-Seite von Frigate widerspricht ihm für Neuaufbauten inzwischen ausdrücklich.' },
+          { type: 'warning', text: 'Wenn eine Anleitung zuerst zum Kauf einer Coral rät, prüfen Sie ihr Datum: Die Hardware-Seite von Frigate empfiehlt sie für Neuinstallationen nicht mehr, außer bei sehr knappem Strombudget oder Hardware, die keinen anderen Beschleuniger nutzen kann.' },
           { type: 'tip', text: 'Die Kamerakapazität einer Coral entspricht rund 1000 / inference_speed Bildern pro Sekunde, verteilt auf alle Kameras. Bei 5 fps Erkennung deckt ein Budget von 10 ms rechnerisch etwa 20 Kamerastreams ab — thermische Drosselung und USB-Leistungsgrenzen verringern diesen Wert.' },
         ],
         snippetBlocks: [
@@ -702,8 +726,8 @@ cameras:
         content:
           '**Ein kleiner Mini-PC mit Intel-N-Serie oder Core-i-Prozessor, 8–16 GB RAM, einer SSD für das Betriebssystem und einer separaten Festplatte für die Aufzeichnungen deckt ein typisches Haus mit vier bis acht Kameras ab.** Der Engpass ist selten die CPU — es sind der gemeinsame Speicher, die Schreiblast auf der SSD und die Frage, ob Sie zusätzlich die semantische Suche wünschen.',
         items: [
-          '**Gemeinsamer Speicher (`shm`):** Der Standardwert von 128 MB reicht nur für etwa zwei Kameras mit 720p. Frigate rechnet mit rund 66,63 MB je Kamera mit 1280x720 samt Protokollen, acht solcher Kameras benötigen also etwa 253 MB.',
-          '**`--shm-size` ausdrücklich setzen:** `--shm-size=512mb` ist für die meisten Aufbauten ein sicherer Wert; ein zu kleiner Wert äußert sich in ausfallenden Kameras, nicht in einer klaren Fehlermeldung.',
+          '**Shared Memory (`shm`):** Der Docker-Standard beträgt nur 64 MB. Laut Frigate-Dokumentation brauchen zwei Kameras mit 720p-Erkennung etwa 210 MB.',
+          '**`shm_size` ausdrücklich setzen:** Das offizielle Compose-Beispiel nutzt 512 MB; berechnen Sie den Wert mit dem Rechner in der Installationsanleitung. Ein Absturz mit „Bus error“ bedeutet oft, dass er zu klein ist.',
           '**Drei Einhängepunkte:** `/config` für YAML und Datenbank, `/media/frigate` für Clips, Aufzeichnungen und Exporte, `/tmp/cache` für laufende Segmente.',
           '**Aufzeichnungen auf eine Festplatte:** Dauerhaftes Schreiben verbraucht die Lebensdauer einer Consumer-SSD. Legen Sie `/media/frigate` auf eine Festplatte und halten Sie `/tmp/cache` auf schnellem Speicher.',
           '**RAM für KI-Zusatzfunktionen:** Die semantische Suche verlangt mindestens 8 GB sowie eine CPU mit AVX und AVX2; empfohlen sind 16 GB und eine GPU.',
@@ -716,9 +740,9 @@ cameras:
           { 'Aufbau': 'Desktop ab RTX 3050', 'Detektor': 'onnx', 'Geeignet für': 'Frigate und ein lokales LLM auf einem Rechner' },
           { 'Aufbau': 'Raspberry Pi 5', 'Detektor': 'edgetpu / hailo8l', 'Geeignet für': '1–3 Kameras, enges Leistungsbudget' },
         ],
-        note: 'Frigate unterstützt Docker auf nativem Debian, das Home-Assistant-Add-on, Kubernetes per Helm, Unraid, NAS-Geräte von Synology und QNAP, ESXi sowie macOS auf Apple Silicon. Unter Proxmox ist eine QEMU-VM zu verwenden — LXC wird ausdrücklich nicht unterstützt.',
+        note: 'Die Kamerazahlen in der Tabelle sind grobe Planungsschätzungen. Frigate dokumentiert Docker, die Home-Assistant-App, Kubernetes, Unraid, Synology- und QNAP-NAS, ESXi und macOS auf Apple Silicon und bevorzugt Docker direkt auf Debian. Unter Proxmox empfiehlt es eine QEMU-VM; LXC wird nicht offiziell unterstützt.',
         callouts: [
-          { type: 'warning', text: 'Der Betrieb von Frigate in einem Proxmox-LXC-Container wird nicht unterstützt. Das Durchreichen einer Coral oder iGPU scheint zunächst zu funktionieren und scheitert dann auf eine Weise, die niemand für Sie diagnostizieren kann. Verwenden Sie eine VM.' },
+          { type: 'warning', text: 'Frigate unterstützt den Betrieb in einem Proxmox-LXC-Container nicht offiziell, und eine Coral oder iGPU durch zwei Container-Ebenen durchzureichen kann schwierig sein. Der dokumentierte Weg ist eine QEMU-VM.' },
           { type: 'practice', text: 'Wenn ein Rechner Frigate, Home Assistant und ein lokales LLM tragen soll, dimensionieren Sie ihn zuerst nach dem LLM — siehe [die Mini-PC-Empfehlungen für Home Assistant und lokale KI](/de/smart-home/best-mini-pc-home-assistant-local-ai).' },
           { type: 'tip', text: 'Die Aufzeichnungsplatte anhand von Kameraanzahl, Bitrate und Aufbewahrungsdauer von Hand zu dimensionieren ist mühsam — der kostenlose [CCTV-Speicherrechner von EncajaKit](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/) übernimmt das für Sie (das Tool selbst ist nur auf Spanisch verfügbar).' },
         ],
@@ -727,7 +751,7 @@ cameras:
         id: 'cameras',
         title: 'Wie sollten Sie Ihre Kameras für Frigate konfigurieren?',
         content:
-          '**Konfigurieren Sie zwei Streams direkt in der Kamera-Firmware: einen Substream mit 1280x720 und 5 fps für die Erkennung sowie den Hauptstream in nativer Auflösung mit 15 fps für die Aufzeichnung — beide in H.264 und mit gleichem Seitenverhältnis.** Das Erkennungsmodell von Frigate arbeitet mit einer Eingabe von 320x320; ein 4K-Erkennungsstream bringt daher keinen Gewinn und kostet erheblich Dekodierleistung.',
+          '**Richten Sie in der Kamera-Firmware zwei Streams ein: einen Substream mit 1280x720 und 5 fps für die Erkennung und den Hauptstream in nativer Auflösung mit 15 fps für die Aufzeichnung, beide in H.264 und mit gleichem Seitenverhältnis.** Frigate wendet sein Modell auf ausgeschnittene Bewegungsbereiche an, typischerweise 320x320. Ein 4K-Erkennungsstream erhöht daher vor allem den Dekodieraufwand; mehr Auflösung hilft nur bei sehr kleinen Objekten im Bild.',
         numberedItems: [
           'Stellen Sie den Substream in der Kamera-Firmware auf 1280x720, 5 fps, H.264 und ein I-Frame-Intervall von 5 (ein Keyframe pro Sekunde).',
           'Stellen Sie den Hauptstream auf die native Auflösung der Kamera — bei einem verbreiteten 4-MP-Sensor 2688x1520 — mit 15 fps, H.264 und I-Frame-Intervall 30.',
@@ -742,27 +766,27 @@ cameras:
           'Kamerahardware mit sauber verfügbarem RTSP und ONVIF finden Sie im [Kaufratgeber für lokale Sicherheitskameras für Frigate-Aufbauten](/de/smart-home/best-local-security-cameras-2027).',
         ],
         callouts: [
-          { type: 'tip', text: 'Werden Objekte am Ende der Einfahrt nie erkannt, liegt es meist an der Auflösung und nicht am Modell: Bei 1280x720, skaliert auf eine Eingabe von 320x320, besteht eine entfernte Person aus wenigen Pixeln. Teilen Sie diese Ansicht auf eine zweite Kamera oder einen gezoomten Stream auf, statt die Erkennungsauflösung generell zu erhöhen.' },
-          { type: 'note', text: 'Frigate ruft jede Kamera einmal ab und bedient alle weiteren Clients aus dieser Kopie. Richten Sie Home Assistant deshalb auf Frigate aus und nicht direkt auf die Kamera.' },
+          { type: 'tip', text: 'Werden Objekte am Ende der Einfahrt nie erkannt, sind sie vermutlich zu klein im Bild. Erhöhen Sie die Erkennungsauflösung für diese eine Kamera oder ergänzen Sie für den Bereich eine zweite Kamera oder einen gezoomten Stream.' },
+          { type: 'note', text: 'Frigate ruft jede Kamera einmal ab und bedient alle weiteren Clients aus dieser Kopie. Richten Sie Home Assistant deshalb auf Frigate aus und nicht direkt auf die Kamera.' }, { type: 'warning', text: 'Kameras, die Gehweg, Straße, Nachbargrundstück oder Arbeitsplätze erfassen, können unter das Datenschutzrecht fallen, in der EU unter die DSGVO. Richten Sie Kameras auf das eigene Grundstück, nutzen Sie bei Bedarf die Privatzonen-Maskierung der Kamera, halten Sie die Aufbewahrung kurz und prüfen Sie die Regeln an Ihrem Wohnort. Dies ist keine Rechtsberatung.' },
         ],
       },
       install: {
         id: 'install',
         title: 'Wie installieren Sie Frigate?',
         content:
-          '**Nutzen Sie Docker Compose auf einem nativen Debian-Host, wenn Sie den unterstützten Weg möchten; nutzen Sie das Home-Assistant-Add-on, wenn Sie weniger Kontrolle gegen eine Installation per Klick eintauschen.** Beide benötigen dieselbe config.yml und denselben MQTT-Broker.',
+          '**Nutzen Sie Docker Compose auf einem Debian-Rechner ohne Virtualisierung, das ist der von Frigate empfohlene Weg; die Home-Assistant-App (früher Add-on) ist einfacher, bietet aber weniger Kontrolle.** Beide verwenden dieselbe config.yml.',
         numberedItems: [
           'Installieren Sie Docker auf einem Debian-basierten Host und legen Sie Verzeichnisse für `/config` und `/media/frigate` an.',
           'Schreiben Sie eine minimale `config.yml` mit einer Kamera und ohne Detektorblock, damit Frigate mit den Standardwerten startet und Sie den Stream prüfen können.',
           'Starten Sie den Container mit ausdrücklichem `shm_size` und eingebundenem `/dev/dri` (Intel), GPU-Runtime (NVIDIA) oder `/dev/hailo0` (Hailo).',
-          'Öffnen Sie die Weboberfläche und prüfen Sie das Kamerabild, die Erkennungs-FPS und die auf der Systemseite angezeigte Inferenzzeit.',
+          'Öffnen Sie die Weboberfläche auf Port 8971, melden Sie sich mit dem beim ersten Start in den Container-Logs ausgegebenen Admin-Passwort an, ändern Sie es und prüfen Sie Kamerabild und Inferenzzeit auf der Systemseite.',
           'Ergänzen Sie den echten `detectors`-Block, starten Sie neu und prüfen Sie, ob die Inferenzzeit auf den für Ihre Hardware veröffentlichten Wert fällt.',
           'Konfigurieren Sie den MQTT-Broker in der `config.yml` und fügen Sie anschließend die Frigate-Integration in Home Assistant hinzu.',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -783,8 +807,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Fixieren Sie das Image-Tag auf eine konkrete Version statt auf `stable`. Die Konfigurationsschemata von Frigate ändern sich zwischen Minor-Versionen, und ein unbeaufsichtigtes `docker compose pull` an der Grenze von 0.17 zu 0.18 kann einen Container hinterlassen, der Ihre bestehende YAML-Datei verweigert.' },
-          { type: 'practice', text: 'Nehmen Sie eine Kamera in Betrieb, bevor Sie die übrigen ergänzen. Fast jeder „Frigate ist kaputt"-Thread endet bei der Substream-URL einer einzelnen Kamera, und das lässt sich mit nur einem Eintrag in der Konfiguration wesentlich leichter erkennen.' },
+          { type: 'warning', text: 'Legen Sie das Image auf eine feste Version fest und aktualisieren Sie bewusst: config.yml und frigate.db sichern, Release Notes lesen, dann das Tag ändern. Sicherheitskorrekturen kommen als Punktversionen, bleiben Sie also nicht auf einem alten Stand. Geben Sie den nicht authentifizierten Port 5000 nie ins Internet frei.' },
+          { type: 'practice', text: 'Nehmen Sie zuerst nur eine Kamera in Betrieb. Eine falsche Substream-URL lässt sich mit einem einzigen Eintrag in der Konfiguration viel leichter finden.' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'Was ist neu in Frigate 0.18, und warum jetzt 0.18.4?',
+        content:
+          '**Frigate 0.18.0 erschien am 12. September 2026; installieren sollten Sie 0.18.4 (6. Dezember 2026), weil es Sicherheitslücken schließt, die das Projekt als kritisch einstuft.** Wenn Sie noch 0.17 nutzen, planen Sie das Update jetzt und sichern Sie vorher.',
+        items: [
+          '**Sicherheit:** 0.18.4 behebt eine Umgehung der Anmeldung, durch die eine nicht angemeldete Anfrage ein Admin-Konto anlegen konnte; betroffen sind laut Hinweis Versionen ab 0.17.0.',
+          '**Frühere Korrektur:** 0.18.3 schloss eine nginx-Lücke mit Codeausführung aus der Ferne (CVE-2026-123007) in 0.18.0 bis 0.18.2.',
+          '**Einstellungsoberfläche und Profile:** Fast die gesamte Konfiguration lässt sich im Browser bearbeiten, benannte Profile schalten Kameraeinstellungen ohne Neustart um.',
+          '**Konfigurationsformat:** Zonen und Masken haben ein neues Format mit `enabled` und `friendly_name`; Frigate versucht, alte Konfigurationen automatisch umzustellen.',
+          '**Snapshots:** Auf der Festplatte liegt nur noch eine unbearbeitete WebP-Datei; JPEGs mit Markierungen liefert die API auf Anfrage.',
+          '**Hardware:** Der DeGirum-Detektor entfällt, DeepStack ist veraltet, und die Intel-GPU-Statistik braucht Linux-Kernel 6.5 oder neuer.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Kopieren Sie vor dem Update die config.yml, stoppen Sie Frigate und sichern Sie frigate.db. Scheitert die automatische Umstellung, müssen Sie Zonen und Masken eventuell von Hand anpassen.' },
         ],
       },
       config: {
@@ -816,17 +857,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -840,22 +888,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1` und `subtype=0` sind die Dahua-/Amcrest-Konvention für Sub- und Hauptstream; Reolink verwendet `h264Preview_01_sub` und `h264Preview_01_main`.',
-          '`retain.mode: motion` bewahrt durchgehendes Material nur dort auf, wo Bewegung stattfand — das ist der wichtigste Hebel beim Speicherplatz.',
+          '`subtype=1` und `subtype=0` sind die Dahua/Amcrest-Konvention für Sub- und Hauptstream. Für viele Reolink-Kameras empfiehlt die Frigate-Dokumentation HTTP-FLV-Streams über go2rtc.',
+          '`record.motion.days` behält Aufnahmen mit Bewegung für die angegebene Zahl von Tagen; `alerts` und `detections` regeln die Aufbewahrung der Review-Einträge getrennt.',
           '`review.alerts.required_zones` verhindert, dass ein Fahrzeug auf der öffentlichen Straße Ihr Telefon weckt.',
-          'Frigate 0.17 hat eine vollständige Konfiguration über die Oberfläche ergänzt, sodass das meiste davon inzwischen im Web-Interface statt von Hand bearbeitet werden kann.',
+          'Frigate 0.18 hat eine vollständige Einstellungsoberfläche eingeführt, sodass sich das meiste im Browser bearbeiten lässt. YAML funktioniert weiterhin.',
         ],
         callouts: [
-          { type: 'tip', text: 'Frigate 0.17 hat außerdem Profile eingeführt — benannte Konfigurationsüberschreibungen, zwischen denen Sie ohne Neustart des Containers wechseln können. Ein Profil „Gäste im Haus", das required_zones erweitert, ist praktischer, als zweimal pro Woche YAML zu bearbeiten.' },
+          { type: 'tip', text: 'Frigate 0.18 bringt außerdem Profile: benannte Konfigurationsvarianten, die Sie ohne Neustart in der Oberfläche oder per MQTT umschalten. Ein Profil „Besuch da“ ist bequemer, als zweimal pro Woche YAML zu ändern.' },
         ],
       },
       zones: {
         id: 'zones',
         title: 'Wie verhindern Zonen und Masken Fehlalarme?',
         content:
-          '**Zonen filtern, welche Erkennungen relevant sind; Bewegungsmasken verhindern, dass Frigate einen Bereich überhaupt betrachtet. Nutzen Sie eine Zone, wenn das Objekt echt, aber unwichtig ist, und eine Maske, wenn die Bewegung gar kein Objekt ist.** Die Anwesenheit in einer Zone wird am unteren Mittelpunkt des Begrenzungsrahmens bewertet — eine Zone muss deshalb den Boden abdecken, auf dem Füße oder Räder stehen, nicht die Höhe der Köpfe.',
+          '**Zonen filtern, welche Erkennungen relevant sind; Bewegungsmasken lassen Frigate Bewegung in einem Bereich ignorieren, wenn es entscheidet, ob eine Erkennung startet. Nutzen Sie eine Zone, wenn das Objekt echt, aber unwichtig ist, und eine Bewegungsmaske, wenn die Bewegung gar kein Objekt ist.** Die Anwesenheit in einer Zone wird am unteren Mittelpunkt des Begrenzungsrahmens bewertet — eine Zone muss deshalb den Boden abdecken, auf dem Füße oder Räder stehen, nicht die Höhe der Köpfe.',
         items: [
-          '**Bewegungsmaske:** Für Zeitstempel-Einblendungen, einen unruhigen Baum, eine Fahne. Frigate führt dort nie eine Erkennung aus. Geeignet für Bewegung, die nie ein relevantes Objekt ist.',
+          '**Bewegungsmaske:** Bewegung in diesem Bereich, etwa Zeitstempel, Himmel oder Fahne, bleibt bei der Entscheidung unberücksichtigt, ob eine Erkennung startet. Objekte können dort trotzdem erkannt werden; es ist also keine Privatzonen-Maske.',
           '**Objektfiltermaske:** Unterdrückt eine bestimmte Bezeichnung in einem bestimmten Bereich — etwa das dauerhaft als `car` erkannte Nachbarfahrzeug.',
           '**Zone plus `required_zones`:** Das Objekt ist tatsächlich eine Person, aber eine Person auf dem Gehweg ist kein Alarm. Das ist die richtige Lösung für Fußgängerverkehr.',
           '**`loitering_time`:** Verlangt, dass das Objekt N Sekunden in der Zone bleibt — ein Paketbote, der den Weg heraufkommt, erfüllt das, ein Vorübergehender nicht.',
@@ -868,10 +916,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: 'Eine Zone über die obere Bildhälfte zu legen, bringt nichts. Die Anwesenheit wird am unteren Mittelpunkt des Begrenzungsrahmens beurteilt — zeichnen Sie Zonen auf der Bodenebene.' },
-          { type: 'insight', text: 'Fehlalarme sind fast nie ein Problem der Modellqualität. In einer typischen Wohninstallation entfernen Zonen und required_zones mehr Störmeldungen, als jede Detektor-Aufrüstung es könnte.' },
+          { type: 'insight', text: 'Viele unerwünschte Alarme sind richtige Erkennungen an Orten, die Sie nicht interessieren. Zonen und required_zones lösen das ohne neue Hardware.' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'In Frigate verhindert eine Bewegungsmaske die Erkennung in einem Bereich vollständig, während eine Zone zusammen mit required_zones die Erkennung normal laufen lässt und lediglich einschränkt, welche Erkennungen einen Alarm auslösen dürfen.' },
+          { type: 'one-sentence', text: 'In Frigate bleibt bei einer Bewegungsmaske die Bewegung in einem Bereich unberücksichtigt, wenn über den Start einer Erkennung entschieden wird, während eine Zone zusammen mit required_zones einschränkt, welche Erkennungen einen Alarm auslösen dürfen.' },
         ],
       },
       homeAssistant: {
@@ -880,9 +928,9 @@ cameras:
         content:
           '**Konfigurieren Sie zuerst die MQTT-Integration in Home Assistant, richten Sie Frigate auf denselben Broker aus und installieren Sie erst dann die Frigate-Integration — sie erzeugt je Kamera und je Zone Entitäten der Typen camera, image, sensor, switch und binary_sensor.** Ohne vorher konfiguriertes MQTT installiert sich die Integration und erzeugt nichts.',
         numberedItems: [
-          'Installieren Sie einen MQTT-Broker (üblicherweise das Mosquitto-Add-on) und fügen Sie die MQTT-Integration in Home Assistant hinzu.',
+          'Installieren Sie einen MQTT-Broker (üblich ist die Mosquitto-App) und fügen Sie die MQTT-Integration in Home Assistant hinzu.',
           'Setzen Sie den `mqtt`-Block in der config.yml von Frigate auf denselben Broker, mit eigenem Benutzernamen und Passwort.',
-          'Installieren Sie die Frigate-Integration über HACS oder als Kern-Integration und richten Sie sie auf den Frigate-Host aus.',
+          'Installieren Sie die Frigate-Integration über HACS, starten Sie Home Assistant neu, fügen Sie sie unter „Geräte & Dienste“ hinzu und geben Sie die Frigate-URL ein (den authentifizierten Port 8971, wenn Frigate auf einem anderen Rechner läuft).',
           'Aktivieren Sie die Media-Source-Integration, damit Aufzeichnungen und Schnappschüsse im Medienbrowser erscheinen.',
           'Bauen Sie Automationen auf den zonenbezogenen Binärsensoren auf, nicht auf den kamerabezogenen.',
         ],
@@ -893,12 +941,12 @@ cameras:
           { 'Entitätstyp': 'camera', 'Was Sie erhalten': 'Live-Stream-Entität aus dem Restream von Frigate über Port 8554', 'Wofür Sie ihn nutzen': 'Dashboard-Karten und Casting; Home Assistant hierauf statt auf die Kamera zu richten, vermeidet eine zweite Verbindung zur Kamera' },
           { 'Entitätstyp': 'image', 'Was Sie erhalten': 'Der aktuellste Schnappschuss des zuletzt erkannten Objekts je Kamera', 'Wofür Sie ihn nutzen': 'Ein Bild an eine mobile Benachrichtigung anhängen, ohne die Snapshot-API von Hand aufzurufen' },
           { 'Entitätstyp': 'sensor', 'Was Sie erhalten': 'Objektzählungen je Zone und je Kamera sowie Leistungswerte von Detektor und Prozessen', 'Wofür Sie ihn nutzen': 'Anwesenheitslogik und ein Systemzustands-Dashboard — die Inferenzzeit hier ist Ihr Frühwarnsignal, dass ein Detektor auf die CPU zurückgefallen ist' },
-          { 'Entitätstyp': 'switch', 'Was Sie erhalten': 'Schalter für Erkennung, Aufzeichnung und Schnappschüsse je Kamera', 'Wofür Sie ihn nutzen': 'Datenschutz-Automationen, etwa das Abschalten der Innenraumerkennung, sobald die Anwesenheitserkennung meldet, dass jemand zu Hause ist' },
+          { 'Entitätstyp': 'switch', 'Was Sie erhalten': 'Schalter für Erkennung, Aufzeichnung und Schnappschüsse je Kamera', 'Wofür Sie ihn nutzen': 'Datenschutz-Automationen, etwa Innenraumerkennung und Aufzeichnung abschalten, sobald jemand zu Hause ist' },
         ],
-        note: 'Die Integration stellt außerdem die Aktionen camera.turn_on und camera.turn_off bereit, unterstützt mehrere Frigate-Server mit getrennten MQTT-Konfigurationen und erlaubt es, die RTSP-URL-Vorlage per Jinja2 zu überschreiben.',
+        note: 'Die Integration unterstützt außerdem die Aktionen camera.turn_on und camera.turn_off sowie mehrere Frigate-Server (jeder braucht ein eigenes MQTT-topic_prefix und eine eigene client_id) und erlaubt, die RTSP-URL per Jinja2-Vorlage zu überschreiben. Klappt die Verbindung auf Port 8971 nicht, prüfen Sie TLS: Home Assistant lehnt Frigates selbstsigniertes Standardzertifikat ab.',
         callouts: [
           { type: 'warning', text: 'Wenn sich die Frigate-Integration installiert, aber keine Entitäten erscheinen, liegt es fast immer an MQTT: Entweder wurde die Integration in Home Assistant nie hinzugefügt, oder Frigate und Home Assistant sprechen mit zwei verschiedenen Brokern.' },
-          { type: 'practice', text: 'Lösen Sie Automationen über den Zonen-Binärsensor plus eine Bedingung auf die Objektbezeichnung aus. Ein reiner Kamera-Bewegungssensor löst bei Regen aus, `binary_sensor.driveway_driveway_apron_person` nicht.' },
+          { type: 'practice', text: 'Lösen Sie Automationen über den Belegungssensor einer bestimmten Zone und Objektklasse aus, nicht über die reine Kamerabewegung, die auch auf Regen und Schatten reagiert.' },
         ],
       },
       aiFeatures: {
@@ -911,11 +959,11 @@ cameras:
           '**Embedding-Modell:** Jina CLIP V1 ist der Standard; die Variante `small` ist quantisiert und läuft brauchbar auf der CPU, die Variante `large` nutzt eine vorhandene GPU.',
           '**Jina CLIP V2** unterstützt 89 Sprachen statt nur Englisch, ist laut Frigate aber nur rund 3 % besser bei deutlich mehr RAM-Bedarf und Inferenzzeit; CPU-Inferenz wird nicht empfohlen.',
           '**Die Neuindizierung ist manuell:** Das Aktivieren der semantischen Suche indiziert bestehende Objekte nicht. Nutzen Sie die Schaltfläche „Reindex" in der Oberfläche oder setzen Sie `reindex: True` und rechnen Sie währenddessen mit hoher CPU-Last.',
-          '**Gesichts- und Kennzeichenerkennung** laufen lokal und benötigen kein Abonnement, auch wenn Frigate+-Modelle die Effizienz verbessern.',
-          '**GenAI-Beschreibungen:** 0.17 hat Unterstützung für mehrere Anbieter und eine eigene llama.cpp-Anbindung ergänzt, sodass Beschreibungen von einem Modell auf Ihrer eigenen Hardware stammen können — siehe [lokale LLM-Automationen in Home Assistant](/de/smart-home/ai-automations-local-llm).',
+          '**Gesichts- und Kennzeichenerkennung** laufen lokal und benötigen kein Abonnement, auch wenn Frigate+-Modelle die Effizienz verbessern. Gesichter sind biometrische Daten und Kennzeichen können Personen identifizieren; klären Sie die Rechtslage, bevor Sie beides auf Menschen außerhalb Ihres Haushalts anwenden. Dies ist keine Rechtsberatung.',
+          '**GenAI-Beschreibungen und Chat:** Seit 0.18 können Sie mehrere Anbieter konfigurieren, darunter llama.cpp auf eigener Hardware, und es gibt eine Chat-Oberfläche. Ein Cloud-Anbieter erhält die Bilder, die Sie an ihn senden. Siehe [lokale LLM-Automationen in Home Assistant](/de/smart-home/ai-automations-local-llm).',
         ],
         callouts: [
-          { type: 'tip', text: 'Schalten Sie die semantische Suche ein, bevor Sie ein Jahr an Clips angesammelt haben. Die Neuindizierung von 200.000 verfolgten Objekten auf einem Mini-PC ohne GPU ist eine Aufgabe über Nacht.' },
+          { type: 'tip', text: 'Aktivieren Sie die semantische Suche früh. Frigate indexiert ältere Objekte nicht von selbst, und die Neuindexierung eines langen Verlaufs dauert auf einem Mini-PC ohne GPU lange.' },
           { type: 'note', text: 'Frigate 0.16 hat Auslöser für die semantische Suche ergänzt — eine Aktion startet, sobald ein verfolgtes Objekt zu einem gespeicherten Bild oder einer Beschreibung passt. Das ist die Brücke zwischen „mein Material durchsuchen" und „auf dessen Bedeutung automatisieren".' },
         ],
       },
@@ -944,45 +992,45 @@ cameras:
           ],
         },
         items: [
-          'Das Frigate+-Basismodell wurde auf 2026.0 aktualisiert, basiert auf YOLOv9 und enthält neue Kandidatenbezeichnungen wie `lawnmower` und `heron`.',
+          'Frigate+ veröffentlicht zweimal im Jahr neue Basismodelle; zu den Klassen gehören `package`, `license_plate` und Logos von Paketdiensten.',
           'Beliebige eigene Bezeichnungen sind noch nicht möglich — das Training beschränkt sich auf die von Frigate unterstützte Liste.',
           'Gesichts- und Kennzeichenerkennung setzen kein Abonnement voraus.',
         ],
         callouts: [
-          { type: 'insight', text: 'Vor dem Feinschliff der Zonen zu abonnieren, ist der häufigste Weg, 50 $ auszugeben und keine Verbesserung zu sehen. Ein feinabgestimmtes Modell macht korrekte Erkennungen zuverlässiger; es sorgt nicht dafür, dass ein korrekt erkannter Fußgänger aufhört, ein Fußgänger zu sein.' },
+          { type: 'insight', text: 'Stimmen Sie zuerst die Zonen ab, bevor Sie abonnieren. Ein feinabgestimmtes Modell erkennt genauer; einen richtig erkannten Fußgänger macht es nicht uninteressant.' },
         ],
       },
       cost: {
         id: 'cost',
         title: 'Wie schneidet Frigate bei den Kosten gegenüber Abo-Kameras ab?',
         content:
-          '**Frigate wandelt eine laufende Cloud-Gebühr je Kamera in einmalige Hardwarekosten um, die nicht mit der Kameraanzahl steigen.** Ab zwei Kameras liegt der Break-even meist innerhalb des ersten Jahres.',
+          '**Frigate ersetzt eine laufende Cloud-Gebühr durch einmalige Hardwarekosten, und die Software verlangt nichts pro Kamera.** Ob Sie damit sparen, hängt von der Kamerazahl, dem verglichenen Tarif und der vorhandenen Hardware ab.',
         columns: ['Aspekt', 'Cloud-Kameradienst', 'Frigate'],
         rows: [
           { 'Aspekt': 'Laufende Kosten', 'Cloud-Kameradienst': 'Monatlich, oft je Kamera', 'Frigate': 'Keine' },
           { 'Aspekt': 'Anschaffungskosten', 'Cloud-Kameradienst': 'Nur die Kamera', 'Frigate': 'Host, Detektor, Speicher' },
           { 'Aspekt': 'KI-Erkennung', 'Cloud-Kameradienst': 'Anbieter-Cloud', 'Frigate': 'Lokal (OpenVINO/Hailo/ONNX)' },
           { 'Aspekt': 'Ort des Materials', 'Cloud-Kameradienst': 'Rechenzentrum des Anbieters', 'Frigate': 'Ihre Festplatte' },
-          { 'Aspekt': 'Internetausfall', 'Cloud-Kameradienst': 'Eingeschränkt oder tot', 'Frigate': 'Voll funktionsfähig im LAN' },
+          { 'Aspekt': 'Internetausfall', 'Cloud-Kameradienst': 'Eingeschränkt oder tot', 'Frigate': 'Lokale Erkennung und Aufzeichnung laufen weiter' },
           { 'Aspekt': 'Risiko Funktionswegfall', 'Cloud-Kameradienst': 'Anbieter kann Tarife ändern', 'Frigate': 'Ihre Version läuft weiter' },
         ],
         note: 'Eine zusätzliche Kamera in Frigate kostet die Kamera. Eine zusätzliche Kamera in einem Abodienst kostet meist die Kamera plus eine weitere Position auf der Rechnung — hier vergrößert sich der Abstand. Siehe auch [ein Smart Home ohne Abonnements betreiben](/de/smart-home/smart-home-without-subscriptions).',
         callouts: [
-          { type: 'note', text: 'Rechnen Sie den Strom ehrlich mit: Ein dauerhaft laufender Mini-PC samt Festplatten liegt bei etwa 15–30 W. Über fünf Jahre ist das reales Geld, bleibt aber deutlich unter den meisten Mehrkamera-Cloud-Tarifen.' },
+          { type: 'note', text: 'Rechnen Sie den Strom mit: Als grobe Schätzung, nicht als eigene Messung, zieht ein dauerhaft laufender Mini-PC mit Festplatten etwa 15–30 W.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Häufige Fehler beim Einrichten von Frigate',
         content:
-          '**Fünf Fehler verursachen die meisten gescheiterten Frigate-Aufbauten, und nur einer davon betrifft die Hardware.**',
+          '**Sechs Fehler machen bei Frigate häufig Probleme, und die meisten betreffen die Konfiguration, nicht die Hardware.**',
         items: [
-          '**Erkennung auf dem Hauptstream:** Die Rolle `detect` auf einen 4K-Stream zu richten, vervielfacht die Dekodierkosten ohne jeden Genauigkeitsgewinn, weil die Modelleingabe 320x320 beträgt. Erkennen Sie stets auf dem Substream und zeichnen Sie auf dem Hauptstream auf.',
-          '**`shm_size` auf dem Standardwert belassen:** 128 MB decken rund zwei 720p-Kameras ab. Weitere Kameras fallen zeitweise aus, ohne erkennbare Fehlermeldung. Setzen Sie `--shm-size=512mb` und lassen Sie es dabei.',
+          '**Erkennung auf dem Hauptstream:** Die Rolle `detect` auf einen 4K-Stream zu legen, vervielfacht den Dekodieraufwand meist ohne großen Nutzen. Erkennen Sie auf dem Substream und zeichnen Sie den Hauptstream auf.',
+          '**`shm_size` auf dem Standard lassen:** Docker vergibt 64 MB, zwei 720p-Kameras brauchen etwa 210 MB. Setzen Sie den Wert ausdrücklich, zum Beispiel 512 MB.',
           '**Die Home-Assistant-Integration vor MQTT installieren:** Die Integration installiert sich sauber und erzeugt nichts. Konfigurieren Sie zuerst die MQTT-Integration in Home Assistant und den `mqtt`-Block in Frigate auf denselben Broker.',
           '**Fehlalarme durch einen Detektorwechsel lösen wollen:** Ein Fußgänger auf dem Gehweg ist eine korrekte Erkennung. Die Lösung ist eine Zone mit `required_zones` und `loitering_time`, nicht ein schnellerer Beschleuniger oder ein kostenpflichtiges Modell.',
-          '**Auf die SSD des Betriebssystems aufzeichnen:** Dauerhafte Videoschreibvorgänge verbrauchen die Lebensdauer einer Consumer-SSD rasch. Legen Sie `/media/frigate` auf eine Festplatte, halten Sie `/tmp/cache` schnell und setzen Sie `retain.mode: motion`.',
-          '**Betrieb in einem Proxmox-LXC:** Das Durchreichen von Geräten scheint zu funktionieren und bricht dann auf nicht unterstützte, nicht diagnostizierbare Weise. Verwenden Sie eine QEMU-VM.',
+          '**Aufzeichnung auf die System-SSD:** Dauerhafte Videoschreibvorgänge verschleißen Consumer-SSDs. Legen Sie `/media/frigate` auf eine Festplatte, halten Sie `/tmp/cache` im Arbeitsspeicher und behalten Sie nur Aufnahmen mit Bewegung.',
+          '**Installation in einem Proxmox-LXC:** Frigate unterstützt das nicht offiziell, und Probleme beim Durchreichen von Geräten sind schwer zu finden. Nehmen Sie eine QEMU-VM.',
         ],
       },
       verdict: {
@@ -1008,16 +1056,16 @@ cameras:
         faqs: [
           { q: 'Was ist Frigate NVR?', a: 'Frigate ist ein quelloffener Netzwerk-Videorekorder, der die KI-Objekterkennung lokal auf IP-Kamerastreams mit OpenCV und TensorFlow ausführt. Er zeichnet Clips anhand des Erkannten auf statt anhand roher Bewegung und veröffentlicht jede Erkennung per MQTT, sodass Home Assistant darauf reagieren kann. Für die Kernsoftware gibt es weder einen Cloud-Dienst noch ein Abonnement.' },
           { q: 'Brauche ich 2026 noch eine Google Coral TPU für Frigate?', a: 'Nein. Die Hardware-Dokumentation von Frigate hält fest, dass Coral für Neuinstallationen nicht mehr empfohlen wird — außer wenn die Leistungsaufnahme ungewöhnlich streng begrenzt ist. Für einen Neuaufbau sind der OpenVINO-Detektor auf einer Intel-iGPU, ein Hailo-8-Modul oder der ONNX-Detektor auf einer vorhandenen NVIDIA-GPU die empfohlenen Wege.' },
-          { q: 'Welche Frigate-Version sollte ich betreiben?', a: 'Frigate 0.17.2, veröffentlicht am 28. Juni 2026, ist die aktuelle stabile Version. Version 0.18.0 befindet sich seit Juli 2026 in der Beta-Phase — die dritte Beta erschien am 8. August 2026 —, betreiben Sie 0.18 also nur, wenn Sie mit Konfigurationsänderungen zwischen Minor-Versionen umgehen möchten.' },
+          { q: 'Welche Frigate-Version sollte ich betreiben?', a: 'Nutzen Sie Frigate 0.18.4 vom 6. Dezember 2026. Die Version behebt eine vom Projekt als kritisch eingestufte Umgehung der Anmeldung, die laut Sicherheitshinweis Versionen ab 0.17.0 betrifft. 0.18.3 hatte zudem eine kritische nginx-Lücke in 0.18.0 bis 0.18.2 geschlossen. Sichern Sie vor dem Update Konfiguration und Datenbank.' },
           { q: 'Wie viel RAM benötigt Frigate?', a: 'Objekterkennung und Aufzeichnung laufen in 8 GB bequem. Die semantische Suche hebt diese Grenze an: Frigate nennt 8 GB als Minimum, 16 GB oder mehr plus eine dedizierte GPU als Empfehlung und setzt eine CPU mit AVX- und AVX2-Befehlssatz voraus.' },
           { q: 'Warum meldet Frigate ständig Personen, die an meinem Haus vorbeigehen?', a: 'Weil das korrekte Erkennungen sind. Zeichnen Sie eine Zone, die nur den Boden innerhalb Ihres Grundstücks abdeckt, setzen Sie review.alerts.required_zones auf diese Zone und ergänzen Sie loitering_time, damit ein Vorübergehender erst stehen bleiben muss. Die Anwesenheit wird am unteren Mittelpunkt des Begrenzungsrahmens beurteilt — die Zone muss also die Bodenebene abdecken.' },
-          { q: 'Funktioniert Frigate ohne Internetverbindung?', a: 'Ja. Erkennung, Aufzeichnung, MQTT und Home-Assistant-Automationen laufen vollständig im LAN. Nur der Fernzugriff von außerhalb des Hauses und optionale cloudbasierte GenAI-Anbieter benötigen eine Verbindung — und 0.17 hat eine llama.cpp-Anbindung ergänzt, sodass auch Beschreibungen lokal entstehen können.' },
-          { q: 'Was ist der Unterschied zwischen einer Zone und einer Maske in Frigate?', a: 'Eine Bewegungsmaske verhindert, dass Frigate in diesem Bereich überhaupt eine Erkennung ausführt — passend für Zeitstempel-Einblendungen und dauerhaft bewegtes Laub. Eine Zone lässt die Erkennung normal laufen und schränkt über required_zones lediglich ein, welche Erkennungen einen Alarm auslösen dürfen. Maske für Nicht-Objekte, Zone für echte Objekte, die Sie nicht interessieren.' },
-          { q: 'Wie viele Kameras schafft ein Frigate-Server?', a: 'Das hängt eher von der Inferenzzeit als direkt von der Kameraanzahl ab — nutzbare Erkennungen pro Sekunde entsprechen etwa 1000 geteilt durch die Inferenzzeit in Millisekunden, verteilt auf alle Kameras. Bei 5 fps Erkennung je Kamera und einem 8-ms-Detektor wie einer Intel Arc A750 auf YOLOv9-320 bleibt für eine typische Wohninstallation erhebliche Reserve.' },
+          { q: 'Funktioniert Frigate ohne Internetverbindung?', a: 'Ja. Erkennung, Aufzeichnung, MQTT und Home-Assistant-Automationen laufen in Ihrem lokalen Netz, sobald die nötigen Modelle heruntergeladen sind. Fernzugriff, Frigate+ und Cloud-GenAI-Anbieter brauchen eine Internetverbindung.' },
+          { q: 'Was ist der Unterschied zwischen einer Zone und einer Maske in Frigate?', a: 'Eine Bewegungsmaske lässt Frigate Bewegung in einem Bereich, etwa beim Zeitstempel, bei der Entscheidung für eine Erkennung ignorieren; Objekte können dort trotzdem erkannt werden. Mit einer Zone und required_zones legen Sie fest, welche Erkennungen einen Alarm auslösen. Masken sind für Bewegung ohne Objekt, Zonen für echte Objekte, die Sie nur an bestimmten Stellen interessieren.' },
+          { q: 'Wie viele Kameras schafft ein Frigate-Server?', a: 'Das hängt eher von der Inferenzzeit als direkt von der Kameraanzahl ab — nutzbare Erkennungen pro Sekunde entsprechen etwa 1000 geteilt durch die Inferenzzeit in Millisekunden, verteilt auf alle Kameras. Bei 5 fps Erkennung je Kamera und einem 8-ms-Detektor wie einer Intel Arc A750 auf YOLO-NAS-320 bleibt für eine typische Wohninstallation erhebliche Reserve.' },
           { q: 'Brauche ich Frigate+ für Gesichts- oder Kennzeichenerkennung?', a: 'Nein. Gesichts- und Kennzeichenerkennung laufen lokal ohne Abonnement, auch wenn Frigate+-Modelle die Effizienz verbessern können. Frigate+ kostet 50 $ pro Jahr und enthält bis zu 12 feinabgestimmte Modelle, weitere Feinabstimmungen je 5 $ — sinnvoll bei wiederholter Fehlklassifizierung, nicht bei Gehwegverkehr.' },
-          { q: 'Kann ich Frigate in einem Proxmox-LXC-Container betreiben?', a: 'Nein — Proxmox LXC wird ausdrücklich nicht unterstützt. Verwenden Sie stattdessen eine QEMU-VM. Das Durchreichen einer iGPU, einer Coral oder eines Hailo-Moduls kann in einem LXC zunächst funktionieren und dann auf eine nicht unterstützbare Weise scheitern.' },
-          { q: 'Muss ich bei der Verwendung von Frigate die DSGVO beachten?', a: 'Ja, sobald die Kamera über Ihr eigenes Grundstück hinaus aufzeichnet. Rein private Videoüberwachung des eigenen Wohnbereichs fällt unter die Haushaltsausnahme nach DSGVO-Artikel 2 Absatz 2 Buchstabe c; sobald Gehweg, Straße oder Nachbargrundstück im Bild sind, greift diese Ausnahme nicht mehr, und Sie benötigen eine Rechtsgrundlage nach Artikel 6 sowie einen Hinweis nach Artikel 13. Dass Frigate ausschließlich lokal verarbeitet, erfüllt die Datenminimierung nach Artikel 5 und vermeidet Drittlandübermittlungen nach Artikel 44 — es ersetzt aber keine sachgerechte Ausrichtung der Kamera. Nutzen Sie Bewegungsmasken, um fremde Bereiche zu schwärzen, und setzen Sie die Aufbewahrungsfristen kurz; die BSI-Grundschutz-Kataloge geben zusätzliche Anhaltspunkte für die Absicherung des Aufzeichnungssystems selbst.' },
-          { q: 'Ist Frigate für den deutschen Mittelstand geeignet?', a: 'Ja, für Werkstätten, Lagerflächen und Betriebshöfe ist Frigate eine tragfähige Alternative zu abobasierten Systemen, weil das Videomaterial das Betriebsnetz nicht verlässt und die Kameraanzahl keine laufenden Kosten erzeugt. Für den betrieblichen Einsatz sind zwei Punkte zusätzlich zu klären: Die Videoüberwachung von Arbeitsplätzen ist nach § 26 BDSG mitbestimmungspflichtig und mit dem Betriebsrat abzustimmen, und der Aufzeichnungsserver sollte nach BSI-Grundschutz in einem eigenen Netzsegment mit eigenen Zugangsdaten betrieben werden. Ein Mini-PC mit Intel-iGPU deckt typische Betriebsgrößen im DACH-Raum ab.' },
+          { q: 'Kann ich Frigate in einem Proxmox-LXC-Container betreiben?', a: 'Möglich ist es, Frigate unterstützt es aber nicht offiziell. Die Dokumentation empfiehlt unter Proxmox eine virtuelle QEMU-Maschine, weil das Durchreichen von iGPU, Coral oder Hailo durch LXC und Docker schwierig sein kann.' },
+          { q: 'Muss ich bei der Verwendung von Frigate die DSGVO beachten?', a: 'Das kann der Fall sein, vor allem wenn die Kamera mehr als den eigenen privaten Bereich erfasst. Für rein persönliche oder familiäre Tätigkeiten sieht Artikel 2 Absatz 2 Buchstabe c DSGVO eine Ausnahme vor; erfasst die Kamera Gehweg, Straße oder Nachbargrundstück, greift diese Haushaltsausnahme nach der Rechtsprechung des EuGH (C-212/13) in der Regel nicht. Dann brauchen Sie unter anderem eine Rechtsgrundlage und müssen Betroffene informieren. Die lokale Verarbeitung durch Frigate ändert daran nichts. Richten Sie die Kamera passend aus, halten Sie die Aufbewahrung kurz und holen Sie im Zweifel rechtlichen Rat ein. Dies ist keine Rechtsberatung.' },
+          { q: 'Ist Frigate für den deutschen Mittelstand geeignet?', a: 'Technisch kann Frigate für Werkstätten, Lager oder Betriebshöfe passen, weil die Software keine Gebühr pro Kamera verlangt und Aufnahmen auf eigener Hardware gespeichert werden. Vor dem betrieblichen Einsatz sind Datenschutz und Mitbestimmung zu klären: In Betrieben mit Betriebsrat ist die Einführung von Videoüberwachung nach § 87 Absatz 1 Nummer 6 BetrVG mitbestimmungspflichtig. Betreiben Sie den Rekorder in einem eigenen Netzsegment mit eigenen Zugangsdaten und halten Sie ihn aktuell. Dies ist keine Rechtsberatung.' },
         ],
       },
       relatedReading: {
@@ -1043,8 +1091,8 @@ cameras:
           '**Frigate — Zonenkonfiguration** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones, loitering_time, Standardwert von inertia und Voraussetzungen der Geschwindigkeitsschätzung.',
           '**Frigate — Semantische Suche** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — RAM- und AVX2-Anforderungen, Vergleich von Jina CLIP V1 und V2 sowie das Verhalten bei der Neuindizierung.',
           '**Frigate — Home-Assistant-Integration** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — MQTT als Voraussetzung und die von der Integration erzeugten Entitätstypen.',
-          '**Frigate-Releases auf GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — Versionsnummern und Veröffentlichungsdaten für 0.17.x und die 0.18.0-Betas.',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — Abopreis, enthaltene Feinabstimmungen und Einschränkungen bei den Bezeichnungen.',
+          '**Frigate-Releases auf GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — Versionsnummern, Veröffentlichungsdaten und die inkompatiblen Änderungen in 0.18.0.',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — Abopreis, enthaltene Feinabstimmungen und Einschränkungen bei den Bezeichnungen.', '**Frigate-Sicherheitshinweise** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4) und [GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — betroffene und korrigierte Versionen der beiden kritischen Lücken.',
         ],
       },
     },
@@ -1052,13 +1100,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Frigate NVR einrichten: Detektoren, Zonen, Home Assistant (2026)',
-      description: 'Frigate 0.17.2 erkennt Objekte lokal — ohne Cloud, ohne Abo. Frigate rät bei Neuinstallationen von Coral ab: Welcher Detektor stattdessen zu wählen ist.',
+      description: 'Aktuelle Version Frigate 0.18.4: KI-Erkennung auf eigener Hardware. Welcher Detektor passt, config.yml für 0.18, Home Assistant und Sicherheitsfixes.',
       url: 'https://www.promptquorum.com/de/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'de',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -1099,36 +1147,36 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'Was ist Frigate NVR?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate ist ein quelloffener Netzwerk-Videorekorder, der die KI-Objekterkennung lokal auf IP-Kamerastreams mit OpenCV und TensorFlow ausführt. Er zeichnet Clips anhand des Erkannten auf statt anhand roher Bewegung und veröffentlicht jede Erkennung per MQTT, sodass Home Assistant darauf reagieren kann.' } },
         { '@type': 'Question', name: 'Brauche ich 2026 noch eine Google Coral TPU für Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Nein. Die Hardware-Dokumentation von Frigate hält fest, dass Coral für Neuinstallationen nicht mehr empfohlen wird, außer wenn die Leistungsaufnahme ungewöhnlich streng begrenzt ist. Für einen Neuaufbau sind der OpenVINO-Detektor auf einer Intel-iGPU, ein Hailo-8-Modul oder der ONNX-Detektor auf einer vorhandenen NVIDIA-GPU die empfohlenen Wege.' } },
-        { '@type': 'Question', name: 'Welche Frigate-Version sollte ich betreiben?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate 0.17.2, veröffentlicht am 28. Juni 2026, ist die aktuelle stabile Version. Version 0.18.0 befindet sich seit Juli 2026 in der Beta-Phase, die dritte Beta erschien am 8. August 2026.' } },
+        { '@type': 'Question', name: 'Welche Frigate-Version sollte ich betreiben?', acceptedAnswer: { '@type': 'Answer', text: 'Nutzen Sie Frigate 0.18.4 vom 6. Dezember 2026. Die Version behebt eine vom Projekt als kritisch eingestufte Umgehung der Anmeldung, die laut Sicherheitshinweis Versionen ab 0.17.0 betrifft. 0.18.3 hatte zudem eine kritische nginx-Lücke in 0.18.0 bis 0.18.2 geschlossen. Sichern Sie vor dem Update Konfiguration und Datenbank.' } },
         { '@type': 'Question', name: 'Wie viel RAM benötigt Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Objekterkennung und Aufzeichnung laufen in 8 GB bequem. Die semantische Suche hebt diese Grenze an: Frigate nennt 8 GB als Minimum, 16 GB oder mehr plus eine dedizierte GPU als Empfehlung und setzt eine CPU mit AVX- und AVX2-Befehlssatz voraus.' } },
         { '@type': 'Question', name: 'Warum meldet Frigate ständig Personen, die an meinem Haus vorbeigehen?', acceptedAnswer: { '@type': 'Answer', text: 'Weil das korrekte Erkennungen sind. Zeichnen Sie eine Zone, die nur den Boden innerhalb Ihres Grundstücks abdeckt, setzen Sie review.alerts.required_zones auf diese Zone und ergänzen Sie loitering_time. Die Anwesenheit wird am unteren Mittelpunkt des Begrenzungsrahmens beurteilt, die Zone muss also die Bodenebene abdecken.' } },
-        { '@type': 'Question', name: 'Funktioniert Frigate ohne Internetverbindung?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Erkennung, Aufzeichnung, MQTT und Home-Assistant-Automationen laufen vollständig im LAN. Nur der Fernzugriff von außerhalb des Hauses und optionale cloudbasierte GenAI-Anbieter benötigen eine Verbindung.' } },
-        { '@type': 'Question', name: 'Was ist der Unterschied zwischen einer Zone und einer Maske in Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Eine Bewegungsmaske verhindert, dass Frigate in diesem Bereich überhaupt eine Erkennung ausführt, passend für Zeitstempel-Einblendungen und dauerhaft bewegtes Laub. Eine Zone lässt die Erkennung normal laufen und schränkt über required_zones lediglich ein, welche Erkennungen einen Alarm auslösen dürfen.' } },
+        { '@type': 'Question', name: 'Funktioniert Frigate ohne Internetverbindung?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Erkennung, Aufzeichnung, MQTT und Home-Assistant-Automationen laufen in Ihrem lokalen Netz, sobald die nötigen Modelle heruntergeladen sind. Fernzugriff, Frigate+ und Cloud-GenAI-Anbieter brauchen eine Internetverbindung.' } },
+        { '@type': 'Question', name: 'Was ist der Unterschied zwischen einer Zone und einer Maske in Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Eine Bewegungsmaske lässt Frigate Bewegung in einem Bereich, etwa beim Zeitstempel, bei der Entscheidung für eine Erkennung ignorieren; Objekte können dort trotzdem erkannt werden. Mit einer Zone und required_zones legen Sie fest, welche Erkennungen einen Alarm auslösen. Masken sind für Bewegung ohne Objekt, Zonen für echte Objekte, die Sie nur an bestimmten Stellen interessieren.' } },
         { '@type': 'Question', name: 'Wie viele Kameras schafft ein Frigate-Server?', acceptedAnswer: { '@type': 'Answer', text: 'Das hängt eher von der Inferenzzeit als direkt von der Kameraanzahl ab: nutzbare Erkennungen pro Sekunde entsprechen etwa 1000 geteilt durch die Inferenzzeit in Millisekunden, verteilt auf alle Kameras.' } },
         { '@type': 'Question', name: 'Brauche ich Frigate+ für Gesichts- oder Kennzeichenerkennung?', acceptedAnswer: { '@type': 'Answer', text: 'Nein. Gesichts- und Kennzeichenerkennung laufen lokal ohne Abonnement, auch wenn Frigate+-Modelle die Effizienz verbessern können. Frigate+ kostet 50 $ pro Jahr und enthält bis zu 12 feinabgestimmte Modelle, weitere Feinabstimmungen je 5 $.' } },
-        { '@type': 'Question', name: 'Kann ich Frigate in einem Proxmox-LXC-Container betreiben?', acceptedAnswer: { '@type': 'Answer', text: 'Nein, Proxmox LXC wird ausdrücklich nicht unterstützt. Verwenden Sie stattdessen eine QEMU-VM. Das Durchreichen einer iGPU, einer Coral oder eines Hailo-Moduls kann in einem LXC zunächst funktionieren und dann auf eine nicht unterstützbare Weise scheitern.' } },
-        { '@type': 'Question', name: 'Muss ich bei der Verwendung von Frigate die DSGVO beachten?', acceptedAnswer: { '@type': 'Answer', text: 'Ja, sobald die Kamera über Ihr eigenes Grundstück hinaus aufzeichnet. Rein private Videoüberwachung des eigenen Wohnbereichs fällt unter die Haushaltsausnahme nach DSGVO-Artikel 2 Absatz 2 Buchstabe c; sobald Gehweg, Straße oder Nachbargrundstück im Bild sind, benötigen Sie eine Rechtsgrundlage nach Artikel 6 sowie einen Hinweis nach Artikel 13. Die rein lokale Verarbeitung durch Frigate erfüllt die Datenminimierung nach Artikel 5 und vermeidet Drittlandübermittlungen nach Artikel 44.' } },
-        { '@type': 'Question', name: 'Ist Frigate für den deutschen Mittelstand geeignet?', acceptedAnswer: { '@type': 'Answer', text: 'Ja, für Werkstätten, Lagerflächen und Betriebshöfe ist Frigate eine tragfähige Alternative zu abobasierten Systemen, weil das Videomaterial das Betriebsnetz nicht verlässt. Die Videoüberwachung von Arbeitsplätzen ist nach § 26 BDSG mitbestimmungspflichtig, und der Aufzeichnungsserver sollte nach BSI-Grundschutz in einem eigenen Netzsegment betrieben werden.' } },
+        { '@type': 'Question', name: 'Kann ich Frigate in einem Proxmox-LXC-Container betreiben?', acceptedAnswer: { '@type': 'Answer', text: 'Möglich ist es, Frigate unterstützt es aber nicht offiziell. Die Dokumentation empfiehlt unter Proxmox eine virtuelle QEMU-Maschine, weil das Durchreichen von iGPU, Coral oder Hailo durch LXC und Docker schwierig sein kann.' } },
+        { '@type': 'Question', name: 'Muss ich bei der Verwendung von Frigate die DSGVO beachten?', acceptedAnswer: { '@type': 'Answer', text: 'Das kann der Fall sein, vor allem wenn die Kamera mehr als den eigenen privaten Bereich erfasst. Für rein persönliche oder familiäre Tätigkeiten sieht Artikel 2 Absatz 2 Buchstabe c DSGVO eine Ausnahme vor; erfasst die Kamera Gehweg, Straße oder Nachbargrundstück, greift diese Haushaltsausnahme nach der Rechtsprechung des EuGH (C-212/13) in der Regel nicht. Dann brauchen Sie unter anderem eine Rechtsgrundlage und müssen Betroffene informieren. Die lokale Verarbeitung durch Frigate ändert daran nichts. Richten Sie die Kamera passend aus, halten Sie die Aufbewahrung kurz und holen Sie im Zweifel rechtlichen Rat ein. Dies ist keine Rechtsberatung.' } },
+        { '@type': 'Question', name: 'Ist Frigate für den deutschen Mittelstand geeignet?', acceptedAnswer: { '@type': 'Answer', text: 'Technisch kann Frigate für Werkstätten, Lager oder Betriebshöfe passen, weil die Software keine Gebühr pro Kamera verlangt und Aufnahmen auf eigener Hardware gespeichert werden. Vor dem betrieblichen Einsatz sind Datenschutz und Mitbestimmung zu klären: In Betrieben mit Betriebsrat ist die Einführung von Videoüberwachung nach § 87 Absatz 1 Nummer 6 BetrVG mitbestimmungspflichtig. Betreiben Sie den Rekorder in einem eigenen Netzsegment mit eigenen Zugangsdaten und halten Sie ihn aktuell. Dies ist keine Rechtsberatung.' } },
       ],
     },
   },
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-fr.webp',
     title: 'Configurer Frigate NVR : détecteurs, zones et Home Assistant (2026)',
     seoTitle: 'Frigate NVR 2026 : guide de configuration complet',
     intro:
-      'Frigate est un enregistreur vidéo réseau open source qui exécute la détection d\'objets par IA sur votre propre matériel et transmet chaque détection à Home Assistant sous forme d\'entité. Ce guide pratique couvre le choix du détecteur en 2026 — où Google Coral n\'est plus la réponse par défaut — les réglages de flux caméra, un config.yml fonctionnel, les zones qui suppriment réellement les fausses alertes, l\'intégration Home Assistant et les apports des versions 0.16 et 0.17.',
+      'Frigate est un enregistreur vidéo réseau open source qui exécute la détection d\'objets par IA sur votre propre matériel et transmet chaque détection à Home Assistant. Ce guide couvre le choix du détecteur, les flux des caméras, un config.yml au format 0.18, les zones contre les fausses alertes, l\'intégration Home Assistant et les nouveautés de Frigate 0.18.',
     metaDescription:
-      'Frigate 0.17.2 détecte les objets en local, sans cloud ni abonnement. La doc déconseille désormais Coral en installation neuve : quel détecteur choisir.',
+      'Frigate 0.18.4 détecte les objets sur votre propre matériel : quel détecteur choisir, config.yml pour la 0.18, Home Assistant et correctifs de sécurité.',
     twitterDescription:
-      'Guide pratique de configuration de Frigate NVR : choix du détecteur en 2026, réglages des flux caméra, config.yml fonctionnel, zones et intégration Home Assistant.',
+      'Configurer Frigate NVR : choix du détecteur, flux des caméras, config.yml pour la 0.18, zones et intégration Home Assistant.',
     readTime: '16 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs de Home Assistant construisant un système de caméras IA auto-hébergé avec Frigate',
@@ -1141,20 +1189,20 @@ cameras:
       'frigate zones fausses alertes',
     ],
     leadAnswerBlock:
-      '**Frigate est un NVR open source qui exécute la détection d\'objets par IA localement sur vos flux caméra et expose chaque détection à Home Assistant sous forme d\'entité.** Depuis Frigate 0.17.2, un iGPU Intel avec le détecteur OpenVINO — et non un Google Coral — constitue le point de départ recommandé.',
+      '**Frigate est un NVR open source qui exécute la détection d\'objets par IA en local sur vos flux caméra et expose chaque détection à Home Assistant.** La version actuelle est Frigate 0.18.4 (6 décembre 2026), qui contient un correctif de sécurité critique. Pour une nouvelle installation, commencez par un iGPU Intel avec le détecteur OpenVINO plutôt qu\'avec un Google Coral.',
     quickAnswerTop: {
       fr: {
         question: 'Comment configurer Frigate NVR avec Home Assistant ?',
         answer:
           'Exécutez Frigate dans Docker avec un config.yml qui pointe vers le sous-flux basse résolution de chaque caméra pour la détection et vers son flux principal pour l\'enregistrement. Choisissez un détecteur pris en charge par votre matériel (OpenVINO sur un iGPU Intel, ONNX sur un GPU NVIDIA ou un module Hailo-8), puis installez l\'intégration Frigate dans Home Assistant. Home Assistant exige que l\'intégration MQTT soit configurée au préalable : c\'est l\'étape que la plupart des premières installations oublient.',
         bullets: [
-          'Frigate 0.17.2 est la version stable actuelle (28 juin 2026)',
+          'Frigate 0.18.4 (6 décembre 2026) est la version stable actuelle et corrige une faille critique',
           'Détection en 1280x720 à 5 fps ; enregistrement du flux principal à 15 fps',
           'Frigate ne recommande plus Google Coral pour les nouvelles installations',
-          'Intel Arc A750 : environ 8 ms en YOLOv9-320 ; iGPU Intel UHD 730 : environ 14 ms',
+          'Frigate indique environ 14 ms pour YOLOv9-tiny sur un iGPU Intel UHD 730',
           'L\'intégration Home Assistant exige l\'intégration MQTT au préalable',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1163,7 +1211,7 @@ cameras:
       { label: 'Quel détecteur acheter', anchor: 'detector' },
       { label: 'Matériel serveur et RAM', anchor: 'server-hardware' },
       { label: 'Réglages des flux caméra', anchor: 'cameras' },
-      { label: 'Installer Frigate', anchor: 'install' },
+      { label: 'Installer Frigate', anchor: 'install' }, { label: 'Nouveautés 0.18', anchor: 'upgrade-018' },
       { label: 'Un config.yml fonctionnel', anchor: 'config' },
       { label: 'Zones, masques et fausses alertes', anchor: 'zones' },
       { label: 'Intégration Home Assistant', anchor: 'home-assistant' },
@@ -1177,7 +1225,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Frigate est un NVR open source qui exécute la détection d\'objets par IA localement sur des flux caméra RTSP et publie chaque détection vers Home Assistant via MQTT, sans service cloud ni abonnement.' },
-      { type: 'plain-terms', content: 'Une caméra connectée classique envoie la vidéo à un éditeur, qui décide s\'il a vu une personne et facture ce service tous les mois. Frigate effectue cette étape sur un ordinateur chez vous : la vidéo ne sort pas de la maison, aucun abonnement n\'est requis, et chaque détection devient un événement exploitable par Home Assistant.' },
+      { type: 'plain-terms', content: 'Beaucoup de caméras connectées envoient la vidéo à une entreprise qui décide si une personne est passée, souvent contre un abonnement. Frigate fait cette étape sur un ordinateur chez vous. Les images restent sur votre disque tant que vous n\'activez pas de fonction en ligne, le logiciel n\'a pas d\'abonnement, et Home Assistant peut réagir à chaque détection.' },
     ],
     sections: {
       tldr: {
@@ -1185,9 +1233,9 @@ cameras:
         title: 'Points clés',
         isTldr: true,
         content:
-          'La documentation de Frigate déconseille désormais le TPU Google Coral pour une nouvelle installation — précisément l\'accélérateur que la plupart des tutoriels recommandent encore en premier.',
+          'La documentation de Frigate ne recommande plus le TPU Google Coral pour les nouvelles installations, alors que beaucoup d\'anciens guides le conseillent encore en premier.',
         items: [
-          'Frigate 0.17.2 (28 juin 2026) est la version stable actuelle ; 0.18.0 est en bêta depuis le 8 août 2026',
+          'Frigate 0.18.4 (6 décembre 2026) est la version stable actuelle ; mettez à jour les anciennes installations, elle corrige un contournement critique de l\'authentification',
           'Le détecteur d\'abord : un iGPU Intel avec le détecteur OpenVINO est le départ le moins coûteux ; Hailo-8 ou un GPU NVIDIA montent en charge',
           'Coral est devenu la solution de repli, non le choix par défaut — recommandé uniquement quand la consommation est la contrainte déterminante',
           'Deux flux par caméra : 1280x720 à 5 fps pour la détection, le flux principal en pleine résolution à 15 fps pour l\'enregistrement',
@@ -1223,7 +1271,7 @@ cameras:
           '**Choisissez une machine Intel avec iGPU et le détecteur OpenVINO si vous partez de zéro ; un module Hailo-8 si vous visez la latence la plus faible par watt ; le détecteur ONNX si la machine possède déjà un GPU NVIDIA.** La documentation de Frigate précise que Coral n\'est plus recommandé pour les nouvelles installations, sauf contrainte de consommation inhabituelle.',
         items: [
           'Utilisez **OpenVINO** si l\'hôte dispose d\'un processeur Intel de 6ᵉ génération ou plus récent : l\'iGPU est déjà payé et ne demande aucun matériel supplémentaire.',
-          'Utilisez **ONNX** si la machine possède déjà un GPU NVIDIA ou AMD ; Frigate détecte la plateforme automatiquement.',
+          'Utilisez **ONNX** si la machine dispose déjà d\'un GPU NVIDIA ou AMD, avec l\'image `-tensorrt` pour NVIDIA ou `-rocm` pour AMD.',
           'Utilisez **Hailo-8 / Hailo-8L** pour obtenir une latence d\'accélérateur dans un emplacement M.2 à faible consommation.',
           'Utilisez **TensorRT** spécifiquement sur les cartes NVIDIA Jetson — consultez [le test du NVIDIA Jetson Orin Nano pour l\'IA domotique](/fr/smart-home/nvidia-jetson-orin-nano-smart-home-review).',
           'Utilisez **edgetpu** (Coral) uniquement si les watts constituent la contrainte déterminante et que vous acceptez une gamme de modèles vieillissante.',
@@ -1231,8 +1279,8 @@ cameras:
         ],
         columns: ['Détecteur', 'Matériel', 'Inférence (publiée)'],
         rows: [
-          { 'Détecteur': 'openvino', 'Matériel': 'Intel Arc A750', 'Inférence (publiée)': 'env. 4 ms MobileNetV2 / env. 8 ms YOLOv9-320' },
-          { 'Détecteur': 'openvino', 'Matériel': 'Intel NPU', 'Inférence (publiée)': 'env. 6 ms MobileNetV2 / env. 11 ms YOLOv9-320' },
+          { 'Détecteur': 'openvino', 'Matériel': 'Intel Arc A750', 'Inférence (publiée)': 'env. 4 ms MobileNetV2 / env. 8 ms YOLO-NAS-320' },
+          { 'Détecteur': 'openvino', 'Matériel': 'Intel NPU', 'Inférence (publiée)': 'env. 6 ms MobileNetV2 / env. 11 ms YOLOv9-s-320' },
           { 'Détecteur': 'openvino', 'Matériel': 'iGPU Intel UHD 730', 'Inférence (publiée)': 'env. 10 ms MobileNetV2 / env. 14 ms YOLOv9-tiny' },
           { 'Détecteur': 'hailo8l', 'Matériel': 'Hailo-8', 'Inférence (publiée)': 'env. 6 ms SSD MobileNet / env. 7 ms YOLOv6n' },
           { 'Détecteur': 'hailo8l', 'Matériel': 'Hailo-8L', 'Inférence (publiée)': 'env. 10 ms SSD MobileNet / env. 11 ms YOLOv6n' },
@@ -1241,9 +1289,9 @@ cameras:
           { 'Détecteur': 'onnx', 'Matériel': 'AMD Radeon 780M', 'Inférence (publiée)': 'env. 14 ms YOLOv9-tiny-320' },
           { 'Détecteur': 'zmq', 'Matériel': 'Apple M3 Pro', 'Inférence (publiée)': 'env. 6 ms YOLOv9-tiny-320' },
         ],
-        note: 'Ces chiffres sont ceux publiés par Frigate pour chaque détecteur, et non des mesures PromptQuorum. Frigate propose également les types rknn (NPU Rockchip), memryx, synaptics, deepstack et degirum.',
+        note: 'Les chiffres sont ceux publiés par Frigate pour chaque détecteur, pas des mesures de PromptQuorum. Frigate prend aussi en charge les détecteurs rknn (Rockchip), memryx, synaptics et axengine (AXERA). La version 0.18 a retiré le détecteur DeGirum et déclaré DeepStack obsolète.',
         callouts: [
-          { type: 'warning', text: 'La plupart des tutoriels Frigate commencent encore par « achetez un Coral ». Ce conseil est antérieur aux travaux OpenVINO, Hailo et ONNX des versions 0.16 et 0.17, et la page matériel de Frigate le contredit désormais pour les nouvelles installations.' },
+          { type: 'warning', text: 'Si un guide vous dit d\'acheter d\'abord un Coral, vérifiez sa date : la page matériel de Frigate ne le recommande plus pour les nouvelles installations, sauf budget électrique très serré ou matériel incompatible avec un autre accélérateur.' },
           { type: 'tip', text: 'La capacité en caméras d\'un Coral correspond à environ 1000 / inference_speed images par seconde, partagées entre toutes les caméras. À 5 fps de détection, un budget de 10 ms couvre théoriquement une vingtaine de flux — la limitation thermique et l\'alimentation USB réduisent ce chiffre.' },
         ],
         snippetBlocks: [
@@ -1256,8 +1304,8 @@ cameras:
         content:
           '**Un petit mini-PC Intel série N ou Core i, 8 à 16 Go de RAM, un SSD pour le système et un disque dur séparé pour les enregistrements couvrent une maison type de quatre à huit caméras.** La contrainte est rarement le processeur : ce sont la mémoire partagée, l\'endurance du SSD et le choix d\'activer ou non la recherche sémantique.',
         items: [
-          '**Mémoire partagée (`shm`) :** la valeur par défaut de 128 Mo ne couvre qu\'environ deux caméras en 720p. Frigate compte environ 66.63 Mo par caméra en 1280x720 avec les journaux, soit environ 253 Mo pour huit caméras.',
-          '**Définissez `--shm-size` explicitement :** `--shm-size=512mb` convient à la plupart des installations ; une valeur trop faible se manifeste par des caméras qui décrochent, sans erreur explicite.',
+          '**Mémoire partagée (`shm`) :** la valeur par défaut de Docker n\'est que de 64 Mo. Selon la documentation, deux caméras détectées en 720p demandent environ 210 Mo.',
+          '**Fixez `shm_size` explicitement :** l\'exemple Compose officiel utilise 512 Mo ; calculez la valeur avec l\'outil de la documentation d\'installation. Un plantage « Bus error » signale souvent une valeur trop faible.',
           '**Trois points de montage :** `/config` pour le YAML et la base, `/media/frigate` pour les clips, enregistrements et exports, `/tmp/cache` pour les segments en cours.',
           '**Enregistrements sur disque dur :** l\'écriture continue épuise l\'endurance d\'un SSD grand public. Placez `/media/frigate` sur un disque dur et gardez `/tmp/cache` sur du stockage rapide.',
           '**RAM pour les fonctions IA :** la recherche sémantique exige au minimum 8 Go et un processeur avec AVX et AVX2 ; 16 Go et un GPU sont recommandés.',
@@ -1270,9 +1318,9 @@ cameras:
           { 'Configuration': 'PC de bureau avec RTX 3050+', 'Détecteur': 'onnx', 'Convient à': 'Frigate et un LLM local sur une seule machine' },
           { 'Configuration': 'Raspberry Pi 5', 'Détecteur': 'edgetpu / hailo8l', 'Convient à': '1 à 3 caméras, budget énergétique serré' },
         ],
-        note: 'Frigate prend en charge Docker sur Debian natif, le module complémentaire Home Assistant, Kubernetes via Helm, Unraid, les NAS Synology et QNAP, ESXi et macOS sur Apple Silicon. Sous Proxmox, utilisez une machine virtuelle QEMU : LXC n\'est explicitement pas pris en charge.',
+        note: 'Les nombres de caméras du tableau sont des estimations de dimensionnement. Frigate documente Docker, l\'application Home Assistant, Kubernetes, Unraid, les NAS Synology et QNAP, ESXi et macOS sur Apple Silicon, et préfère Docker directement sur Debian. Sous Proxmox, il recommande une VM QEMU ; LXC n\'est pas officiellement pris en charge.',
         callouts: [
-          { type: 'warning', text: 'Exécuter Frigate dans un conteneur LXC Proxmox n\'est pas pris en charge. Le passage d\'un Coral ou d\'un iGPU semble fonctionner puis échoue d\'une manière que personne ne pourra diagnostiquer pour vous. Utilisez une machine virtuelle.' },
+          { type: 'warning', text: 'Frigate ne prend pas officiellement en charge les conteneurs LXC de Proxmox, et transmettre un Coral ou un iGPU à travers deux couches de conteneurs peut être difficile. La voie documentée est une VM QEMU.' },
           { type: 'practice', text: 'Si une seule machine doit héberger Frigate, Home Assistant et un LLM local, dimensionnez-la d\'abord pour le LLM — consultez [la sélection de mini-PC pour Home Assistant et l\'IA locale](/fr/smart-home/best-mini-pc-home-assistant-local-ai).' },
           { type: 'tip', text: "Dimensionner le disque d'enregistrement à la main à partir du nombre de caméras, du débit et de la durée de conservation est fastidieux — le [calculateur de stockage CCTV gratuit d'EncajaKit](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/) fait le calcul pour vous (l'outil lui-même n'est disponible qu'en espagnol)." },
         ],
@@ -1281,7 +1329,7 @@ cameras:
         id: 'cameras',
         title: 'Comment configurer vos caméras pour Frigate ?',
         content:
-          '**Configurez deux flux dans le micrologiciel de la caméra : un sous-flux 1280x720 à 5 fps pour la détection et le flux principal en résolution native à 15 fps pour l\'enregistrement, tous deux en H.264 et au même format d\'image.** Le modèle de détection de Frigate travaille sur une entrée 320x320 : un flux de détection 4K n\'apporte rien et coûte très cher en décodage.',
+          '**Configurez deux flux dans le firmware de la caméra : un flux secondaire 1280x720 à 5 fps pour la détection et le flux principal en résolution native à 15 fps pour l\'enregistrement, tous deux en H.264 avec le même format d\'image.** Frigate applique son modèle à des zones de mouvement recadrées, en général 320x320 : un flux de détection 4K ajoute surtout du décodage, et la résolution n\'aide que pour les objets très petits.',
         numberedItems: [
           'Dans le micrologiciel, réglez le sous-flux sur 1280x720, 5 fps, H.264, avec un intervalle d\'images clés de 5 (une par seconde).',
           'Réglez le flux principal sur la résolution native de la caméra — 2688x1520 sur un capteur 4 Mpx courant — à 15 fps, H.264, intervalle d\'images clés 30.',
@@ -1296,27 +1344,27 @@ cameras:
           'Pour du matériel exposant correctement RTSP et ONVIF, consultez [le guide d\'achat des caméras locales pour une installation Frigate](/fr/smart-home/best-local-security-cameras-2027).',
         ],
         callouts: [
-          { type: 'tip', text: 'Si les objets au fond de l\'allée ne sont jamais détectés, la cause est généralement la résolution et non le modèle : en 1280x720 ramené à une entrée 320x320, une personne éloignée ne représente que quelques pixels. Découpez cette vue sur une seconde caméra ou un flux zoomé plutôt que d\'augmenter la résolution de détection globalement.' },
-          { type: 'note', text: 'Frigate interroge chaque caméra une seule fois et sert tous les autres clients depuis cette copie : pointez donc Home Assistant vers Frigate et non vers la caméra.' },
+          { type: 'tip', text: 'Si les objets au bout de l\'allée ne sont jamais détectés, ils sont probablement trop petits à l\'image. Augmentez la résolution de détection de cette seule caméra, ou ajoutez une seconde caméra ou un flux zoomé.' },
+          { type: 'note', text: 'Frigate interroge chaque caméra une seule fois et sert tous les autres clients depuis cette copie : pointez donc Home Assistant vers Frigate et non vers la caméra.' }, { type: 'warning', text: 'Les caméras qui filment un trottoir, la rue, le voisinage ou un lieu de travail peuvent relever du droit de la protection des données, par exemple du RGPD dans l\'UE. Orientez-les vers votre propriété, utilisez au besoin le masquage de la caméra, limitez la durée de conservation et vérifiez les règles locales. Ceci n\'est pas un conseil juridique.' },
         ],
       },
       install: {
         id: 'install',
         title: 'Comment installer Frigate ?',
         content:
-          '**Utilisez Docker Compose sur un hôte Debian natif pour suivre la voie prise en charge ; utilisez le module complémentaire Home Assistant si vous acceptez moins de contrôle en échange d\'une installation en un clic.** Les deux réclament le même config.yml et le même courtier MQTT.',
+          '**Utilisez Docker Compose sur un hôte Debian sans virtualisation, la méthode recommandée par Frigate ; l\'application Home Assistant (ex-module complémentaire) est plus simple mais offre moins de contrôle.** Les deux utilisent le même config.yml.',
         numberedItems: [
           'Installez Docker sur un hôte Debian et créez les répertoires `/config` et `/media/frigate`.',
           'Rédigez un `config.yml` minimal avec une seule caméra et sans bloc détecteur, afin que Frigate démarre sur les valeurs par défaut et que vous puissiez vérifier le flux.',
           'Démarrez le conteneur avec un `shm_size` explicite et le périphérique adapté : `/dev/dri` (Intel), le runtime GPU (NVIDIA) ou `/dev/hailo0` (Hailo).',
-          'Ouvrez l\'interface web et vérifiez l\'image de la caméra, les FPS de détection et le temps d\'inférence affiché sur la page Système.',
+          'Ouvrez l\'interface web sur le port 8971, connectez-vous avec le mot de passe administrateur affiché dans les journaux au premier démarrage, changez-le, puis vérifiez l\'image et la vitesse d\'inférence sur la page système.',
           'Ajoutez le vrai bloc `detectors`, redémarrez et vérifiez que le temps d\'inférence rejoint la valeur publiée pour votre matériel.',
           'Configurez le courtier MQTT dans `config.yml`, puis ajoutez l\'intégration Frigate dans Home Assistant.',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -1337,8 +1385,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Figez l\'étiquette de l\'image sur une version précise plutôt que sur `stable`. Les schémas de configuration de Frigate évoluent entre versions mineures, et un `docker compose pull` non surveillé au passage de 0.17 à 0.18 peut laisser un conteneur qui refuse votre YAML existant.' },
-          { type: 'practice', text: 'Mettez une caméra en service avant d\'ajouter les autres. Presque tous les fils « Frigate ne marche pas » se terminent sur l\'URL du sous-flux d\'une seule caméra, bien plus facile à repérer avec une seule entrée dans la configuration.' },
+          { type: 'warning', text: 'Épinglez une version précise de l\'image et mettez à jour volontairement : sauvegardez config.yml et frigate.db, lisez les notes de version, puis changez le tag. Les correctifs de sécurité arrivent dans des versions mineures, ne restez donc pas sur une ancienne. N\'exposez jamais le port 5000, sans authentification, sur Internet.' },
+          { type: 'practice', text: 'Démarrez avec une seule caméra. Une URL de flux secondaire erronée se repère bien plus facilement avec une seule entrée dans la configuration.' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'Quoi de neuf dans Frigate 0.18, et pourquoi passer à la 0.18.4 ?',
+        content:
+          '**Frigate 0.18.0 est sorti le 12 septembre 2026 ; installez la 0.18.4 (6 décembre 2026), car elle corrige des failles que le projet juge critiques.** Si vous êtes en 0.17, prévoyez la mise à jour maintenant, après sauvegarde.',
+        items: [
+          '**Sécurité :** la 0.18.4 corrige un contournement de l\'authentification permettant à une requête non authentifiée de créer un compte administrateur ; l\'avis cite les versions à partir de 0.17.0.',
+          '**Correctif précédent :** la 0.18.3 a fermé une faille nginx d\'exécution de code à distance (CVE-2026-123007) des versions 0.18.0 à 0.18.2.',
+          '**Interface de réglages et profils :** presque toute la configuration se modifie dans le navigateur, et des profils nommés changent les réglages sans redémarrage.',
+          '**Format de configuration :** zones et masques adoptent un nouveau format avec `enabled` et `friendly_name` ; Frigate tente de migrer les anciens fichiers automatiquement.',
+          '**Instantanés :** seul un fichier WebP sans annotations est enregistré ; les JPEG annotés sont fournis par l\'API à la demande.',
+          '**Matériel :** le détecteur DeGirum disparaît, DeepStack est obsolète et les statistiques GPU Intel exigent un noyau Linux 6.5 ou plus récent.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Avant la mise à jour, copiez config.yml, arrêtez Frigate et copiez frigate.db. Si la migration automatique échoue, il faudra peut-être corriger zones et masques à la main.' },
         ],
       },
       config: {
@@ -1370,17 +1435,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -1394,22 +1466,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1` et `subtype=0` correspondent à la convention Dahua/Amcrest pour le sous-flux et le flux principal ; Reolink utilise `h264Preview_01_sub` et `h264Preview_01_main`.',
-          '`retain.mode: motion` ne conserve les images continues que là où il y a eu du mouvement : c\'est le principal levier de stockage.',
+          '`subtype=1` et `subtype=0` sont la convention Dahua/Amcrest pour les flux secondaire et principal. Pour beaucoup de caméras Reolink, la documentation recommande les flux HTTP-FLV via go2rtc.',
+          '`record.motion.days` conserve les séquences avec mouvement pendant ce nombre de jours ; `alerts` et `detections` règlent séparément la conservation des éléments à examiner.',
           '`review.alerts.required_zones` empêche qu\'un véhicule sur la voie publique réveille votre téléphone.',
-          'Frigate 0.17 a ajouté une configuration complète depuis l\'interface, ce qui permet de modifier l\'essentiel dans le navigateur plutôt qu\'à la main.',
+          'Frigate 0.18 a ajouté une interface de réglages complète : presque tout se modifie dans le navigateur. Le YAML reste utilisable.',
         ],
         callouts: [
-          { type: 'tip', text: 'Frigate 0.17 a également introduit les profils : des surcharges de configuration nommées, commutables sans redémarrer le conteneur. Un profil « invités à la maison » élargissant required_zones vaut mieux que de modifier le YAML deux fois par semaine.' },
+          { type: 'tip', text: 'Frigate 0.18 ajoute aussi les profils : des variantes de configuration nommées, activables depuis l\'interface ou par MQTT sans redémarrage. Un profil « invités » évite de modifier le YAML deux fois par semaine.' },
         ],
       },
       zones: {
         id: 'zones',
         title: 'Comment les zones et les masques suppriment-ils les fausses alertes ?',
         content:
-          '**Les zones filtrent les détections pertinentes ; les masques de mouvement empêchent Frigate de regarder une région. Employez une zone quand l\'objet est réel mais sans intérêt, et un masque quand le mouvement n\'est pas un objet.** La présence en zone est évaluée au centre bas du cadre de détection : une zone doit donc couvrir le sol où se posent pieds et roues, non la hauteur des têtes.',
+          '**Les zones filtrent les détections qui comptent ; les masques de mouvement font ignorer le mouvement d\'une zone de l\'image au moment de décider s\'il faut lancer la détection. Utilisez une zone quand l\'objet est réel mais sans intérêt, et un masque de mouvement quand le mouvement n\'est pas un objet.** La présence dans une zone est évaluée au point central inférieur du cadre : la zone doit donc couvrir le sol où se trouvent les pieds ou les roues, pas les têtes.',
         items: [
-          '**Masque de mouvement :** pour les incrustations d\'horodatage, un arbre agité, un drapeau. Frigate n\'y exécute jamais de détection. À réserver aux mouvements qui ne sont jamais un objet pertinent.',
+          '**Masque de mouvement :** le mouvement dans cette zone (horodatage, ciel, drapeau) est ignoré pour décider de lancer la détection. Des objets peuvent quand même y être détectés : ce n\'est pas un masque de confidentialité.',
           '**Masque de filtre d\'objet :** supprime une étiquette précise dans une région précise, par exemple le véhicule du voisin détecté en permanence comme `car`.',
           '**Zone associée à `required_zones` :** l\'objet est bien une personne, mais une personne sur le trottoir n\'est pas une alerte. C\'est la bonne réponse au passage de piétons.',
           '**`loitering_time` :** exige que l\'objet reste N secondes dans la zone — un livreur qui remonte l\'allée satisfait ce critère, un passant non.',
@@ -1422,10 +1494,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: 'Tracer une zone sur la moitié supérieure de l\'image ne sert à rien. La présence est jugée au centre bas du cadre de détection : dessinez les zones au niveau du sol.' },
-          { type: 'insight', text: 'Les fausses alertes ne relèvent presque jamais de la qualité du modèle. Dans une installation résidentielle type, les zones et required_zones éliminent plus de bruit que n\'importe quelle montée en gamme du détecteur.' },
+          { type: 'insight', text: 'Beaucoup d\'alertes indésirables sont des détections correctes à des endroits sans intérêt. Les zones et required_zones les règlent sans nouveau matériel.' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Dans Frigate, un masque de mouvement empêche totalement la détection dans une région, tandis qu\'une zone associée à required_zones laisse la détection s\'exécuter normalement et se contente de restreindre les détections autorisées à déclencher une alerte.' },
+          { type: 'one-sentence', text: 'Dans Frigate, un masque de mouvement fait ignorer le mouvement d\'une région pour décider de lancer la détection, tandis qu\'une zone avec required_zones limite les détections autorisées à déclencher une alerte.' },
         ],
       },
       homeAssistant: {
@@ -1434,9 +1506,9 @@ cameras:
         content:
           '**Configurez d\'abord l\'intégration MQTT dans Home Assistant, pointez Frigate vers le même courtier, puis installez l\'intégration Frigate : elle crée des entités camera, image, sensor, switch et binary_sensor par caméra et par zone.** Sans MQTT configuré au préalable, l\'intégration s\'installe et ne produit rien.',
         numberedItems: [
-          'Installez un courtier MQTT (le module Mosquitto est le choix habituel) et ajoutez l\'intégration MQTT dans Home Assistant.',
+          'Installez un broker MQTT (l\'application Mosquitto est le choix habituel) et ajoutez l\'intégration MQTT dans Home Assistant.',
           'Renseignez le bloc `mqtt` du config.yml de Frigate avec le même courtier, doté de ses propres identifiants.',
-          'Installez l\'intégration Frigate via HACS ou comme intégration native, et pointez-la vers l\'hôte Frigate.',
+          'Installez l\'intégration Frigate via HACS, redémarrez Home Assistant, ajoutez-la dans Appareils et services et saisissez l\'URL de Frigate (le port authentifié 8971 si Frigate tourne sur une autre machine).',
           'Activez l\'intégration Media Source pour que enregistrements et instantanés apparaissent dans le navigateur multimédia.',
           'Construisez vos automatisations sur les capteurs binaires de zone plutôt que sur ceux de caméra.',
         ],
@@ -1447,12 +1519,12 @@ cameras:
           { 'Type d\'entité': 'camera', 'Ce que vous obtenez': 'Entité de flux en direct servie par la rediffusion Frigate sur le port 8554', 'À quoi cela sert': 'Cartes de tableau de bord et diffusion ; pointer Home Assistant ici plutôt que vers la caméra évite une seconde connexion à celle-ci' },
           { 'Type d\'entité': 'image', 'Ce que vous obtenez': 'Le dernier instantané de l\'objet détecté le plus récent, par caméra', 'À quoi cela sert': 'Joindre une image à une notification mobile sans appeler l\'API d\'instantané manuellement' },
           { 'Type d\'entité': 'sensor', 'Ce que vous obtenez': 'Comptages d\'objets par zone et par caméra, plus les mesures de performance du détecteur', 'À quoi cela sert': 'Logique d\'occupation et tableau de bord de santé — le temps d\'inférence est votre alerte précoce qu\'un détecteur est retombé sur le processeur' },
-          { 'Type d\'entité': 'switch', 'Ce que vous obtenez': 'Interrupteurs de détection, d\'enregistrement et d\'instantanés par caméra', 'À quoi cela sert': 'Automatisations de confidentialité, par exemple désactiver la détection intérieure dès que la présence indique que quelqu\'un est à la maison' },
+          { 'Type d\'entité': 'switch', 'Ce que vous obtenez': 'Interrupteurs de détection, d\'enregistrement et d\'instantanés par caméra', 'À quoi cela sert': 'Automatisations de confidentialité, comme couper détection et enregistrement intérieurs quand quelqu\'un est là' },
         ],
-        note: 'L\'intégration expose également les actions camera.turn_on et camera.turn_off, prend en charge plusieurs serveurs Frigate avec des configurations MQTT distinctes, et permet de remplacer le modèle d\'URL RTSP via Jinja2.',
+        note: 'L\'intégration gère aussi les actions camera.turn_on et camera.turn_off, plusieurs serveurs Frigate (chacun avec son topic_prefix et son client_id MQTT) et la redéfinition de l\'URL RTSP par un modèle Jinja2. Si la connexion échoue sur le port 8971, vérifiez le TLS : Home Assistant refuse le certificat auto-signé par défaut de Frigate.',
         callouts: [
           { type: 'warning', text: 'Si l\'intégration Frigate s\'installe mais qu\'aucune entité n\'apparaît, la cause est presque toujours MQTT : soit l\'intégration n\'a jamais été ajoutée dans Home Assistant, soit Frigate et Home Assistant dialoguent avec deux courtiers différents.' },
-          { type: 'practice', text: 'Déclenchez les automatisations sur le capteur binaire de zone assorti d\'une condition sur l\'étiquette d\'objet. Un simple capteur de mouvement de caméra se déclenche sous la pluie, `binary_sensor.driveway_driveway_apron_person` non.' },
+          { type: 'practice', text: 'Déclenchez vos automatisations avec le capteur d\'occupation d\'une zone et d\'un type d\'objet précis, pas avec le simple mouvement de la caméra, sensible à la pluie et aux ombres.' },
         ],
       },
       aiFeatures: {
@@ -1465,11 +1537,11 @@ cameras:
           '**Modèle d\'embedding :** Jina CLIP V1 est la valeur par défaut ; la variante `small` est quantisée et tourne convenablement sur processeur, la variante `large` exploite un GPU présent.',
           '**Jina CLIP V2** prend en charge 89 langues au lieu du seul anglais, mais Frigate le documente comme environ 3 % meilleur pour nettement plus de RAM et de temps d\'inférence ; l\'inférence CPU y est déconseillée.',
           '**La réindexation est manuelle :** activer la recherche sémantique n\'indexe pas les objets existants. Utilisez le bouton « Reindex » de l\'interface ou réglez `reindex: True`, en prévoyant une charge processeur élevée.',
-          '**Reconnaissance faciale et lecture de plaques** s\'exécutent localement et ne demandent aucun abonnement, même si les modèles Frigate+ améliorent l\'efficacité.',
-          '**Descriptions GenAI :** la version 0.17 a ajouté la prise en charge de plusieurs fournisseurs et une intégration llama.cpp dédiée, de sorte que les descriptions peuvent provenir d\'un modèle hébergé chez vous — voir [les automatisations par LLM local dans Home Assistant](/fr/smart-home/ai-automations-local-llm).',
+          '**Reconnaissance faciale et lecture de plaques** s\'exécutent localement et ne demandent aucun abonnement, même si les modèles Frigate+ améliorent l\'efficacité. Les visages sont des données biométriques et les plaques peuvent identifier des personnes : vérifiez la loi avant de les utiliser sur des personnes extérieures à votre foyer. Ceci n\'est pas un conseil juridique.',
+          '**Descriptions GenAI et chat :** la 0.18 permet de configurer plusieurs fournisseurs, dont llama.cpp sur votre matériel, et ajoute une interface de chat. Un fournisseur cloud reçoit les images que vous lui envoyez. Voir [les automatisations avec un LLM local dans Home Assistant](/fr/smart-home/ai-automations-local-llm).',
         ],
         callouts: [
-          { type: 'tip', text: 'Activez la recherche sémantique avant d\'accumuler un an de clips. Réindexer 200 000 objets suivis sur un mini-PC sans GPU occupe une nuit entière.' },
+          { type: 'tip', text: 'Activez la recherche sémantique tôt. Frigate n\'indexe pas seul les anciens objets, et réindexer un long historique sur un mini PC sans GPU prend beaucoup de temps.' },
           { type: 'note', text: 'Frigate 0.16 a ajouté les déclencheurs de recherche sémantique : une action se lance dès qu\'un objet suivi correspond à une image ou une description enregistrée. C\'est le pont entre « chercher dans mes images » et « automatiser selon leur signification ».' },
         ],
       },
@@ -1498,45 +1570,45 @@ cameras:
           ],
         },
         items: [
-          'Le modèle de base Frigate+ est passé en version 2026.0, fondé sur YOLOv9, avec de nouvelles étiquettes candidates comme `lawnmower` et `heron`.',
+          'Frigate+ publie de nouveaux modèles de base deux fois par an ; ses étiquettes incluent `package`, `license_plate` et des logos de transporteurs.',
           'Les étiquettes personnalisées libres ne sont pas encore possibles : l\'entraînement se limite à la liste prise en charge par Frigate.',
           'La reconnaissance faciale et la lecture de plaques ne requièrent pas d\'abonnement.',
         ],
         callouts: [
-          { type: 'insight', text: 'S\'abonner avant d\'avoir affiné les zones est la façon la plus répandue de dépenser 50 $ sans constater d\'amélioration. Un modèle affiné rend les détections correctes plus fiables ; il n\'empêche pas un piéton correctement détecté d\'être un piéton.' },
+          { type: 'insight', text: 'Réglez vos zones avant de vous abonner. Un modèle affiné détecte plus précisément ; il ne rend pas sans intérêt un piéton correctement détecté.' },
         ],
       },
       cost: {
         id: 'cost',
         title: 'Comment Frigate se compare-t-il en coût aux caméras sur abonnement ?',
         content:
-          '**Frigate convertit un abonnement cloud récurrent par caméra en un coût matériel unique qui n\'augmente pas avec le nombre de caméras.** Au-delà de deux caméras, le seuil de rentabilité tombe généralement dans la première année.',
+          '**Frigate remplace un abonnement cloud par un achat de matériel unique, et le logiciel ne facture rien par caméra.** L\'économie dépend du nombre de caméras, de l\'offre comparée et du matériel que vous possédez déjà.',
         columns: ['Critère', 'Service cloud', 'Frigate'],
         rows: [
           { 'Critère': 'Coût récurrent', 'Service cloud': 'Mensuel, souvent par caméra', 'Frigate': 'Aucun' },
           { 'Critère': 'Coût initial', 'Service cloud': 'La caméra seule', 'Frigate': 'Hôte, détecteur, stockage' },
           { 'Critère': 'Détection IA', 'Service cloud': 'Cloud de l\'éditeur', 'Frigate': 'Locale (OpenVINO/Hailo/ONNX)' },
           { 'Critère': 'Emplacement des images', 'Service cloud': 'Centre de données de l\'éditeur', 'Frigate': 'Votre disque' },
-          { 'Critère': 'Panne Internet', 'Service cloud': 'Dégradé ou inopérant', 'Frigate': 'Pleinement fonctionnel sur le LAN' },
+          { 'Critère': 'Panne Internet', 'Service cloud': 'Dégradé ou inopérant', 'Frigate': 'La détection et l\'enregistrement locaux continuent' },
           { 'Critère': 'Risque de retrait de fonction', 'Service cloud': 'L\'éditeur peut changer d\'offre', 'Frigate': 'Votre version continue de fonctionner' },
         ],
         note: 'Ajouter une caméra à Frigate coûte le prix de la caméra. L\'ajouter à un service sur abonnement coûte généralement la caméra plus une ligne de facture supplémentaire : c\'est là que l\'écart se creuse. Voir aussi [gérer une maison connectée sans abonnements](/fr/smart-home/smart-home-without-subscriptions).',
         callouts: [
-          { type: 'note', text: 'Comptez l\'électricité honnêtement : un mini-PC allumé en permanence avec ses disques consomme environ 15 à 30 W. Sur cinq ans c\'est une somme réelle, mais elle reste bien inférieure à la plupart des forfaits cloud multi-caméras.' },
+          { type: 'note', text: 'Comptez aussi l\'électricité : à titre d\'estimation, et non de mesure de notre part, un mini PC allumé en permanence avec ses disques consomme environ 15–30 W.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Erreurs fréquentes lors de la configuration de Frigate',
         content:
-          '**Cinq erreurs expliquent la majorité des installations Frigate ratées, et une seule concerne le matériel.**',
+          '**Six erreurs posent souvent problème avec Frigate, et la plupart concernent la configuration plutôt que le matériel.**',
         items: [
-          '**Détecter sur le flux principal :** attribuer le rôle `detect` à un flux 4K multiplie le coût de décodage sans aucun gain de précision, puisque l\'entrée du modèle est en 320x320. Détectez toujours sur le sous-flux et enregistrez sur le flux principal.',
-          '**Laisser `shm_size` à sa valeur par défaut :** 128 Mo couvrent environ deux caméras en 720p. Les caméras suivantes décrochent par intermittence sans erreur claire. Réglez `--shm-size=512mb` et n\'y revenez plus.',
+          '**Détecter sur le flux principal :** affecter le rôle `detect` à un flux 4K multiplie le décodage, généralement pour peu de bénéfice. Détectez sur le flux secondaire et enregistrez le principal.',
+          '**Laisser `shm_size` par défaut :** Docker alloue 64 Mo alors que deux caméras 720p demandent environ 210 Mo. Fixez la valeur, par exemple 512 Mo.',
           '**Installer l\'intégration Home Assistant avant MQTT :** l\'intégration s\'installe proprement et ne crée rien. Configurez d\'abord l\'intégration MQTT dans Home Assistant et le bloc `mqtt` dans Frigate, vers le même courtier.',
           '**Corriger les fausses alertes en changeant de détecteur :** un piéton sur le trottoir est une détection correcte. La solution est une zone avec `required_zones` et `loitering_time`, non un accélérateur plus rapide ou un modèle payant.',
-          '**Enregistrer sur le SSD système :** l\'écriture vidéo continue consomme rapidement l\'endurance d\'un SSD grand public. Placez `/media/frigate` sur un disque dur, gardez `/tmp/cache` rapide et réglez `retain.mode: motion`.',
-          '**Déployer dans un LXC Proxmox :** le passage de périphériques semble fonctionner puis se casse d\'une manière non prise en charge et indiagnosticable. Utilisez une machine virtuelle QEMU.',
+          '**Enregistrer sur le SSD du système :** l\'écriture vidéo continue use les SSD grand public. Placez `/media/frigate` sur un disque dur, gardez `/tmp/cache` en mémoire et ne conservez que les séquences avec mouvement.',
+          '**Installer dans un conteneur LXC Proxmox :** Frigate ne le prend pas officiellement en charge et le passage des périphériques est difficile à déboguer. Utilisez une VM QEMU.',
         ],
       },
       verdict: {
@@ -1562,14 +1634,14 @@ cameras:
         faqs: [
           { q: 'Qu\'est-ce que Frigate NVR ?', a: 'Frigate est un enregistreur vidéo réseau open source qui exécute la détection d\'objets par IA localement sur des flux de caméras IP, à l\'aide d\'OpenCV et de TensorFlow. Il enregistre les clips selon ce qui a été détecté plutôt que sur du mouvement brut, et publie chaque détection via MQTT pour que Home Assistant puisse réagir. Le logiciel principal ne comporte ni service cloud ni abonnement.' },
           { q: 'Faut-il encore un TPU Google Coral pour Frigate en 2026 ?', a: 'Non. La documentation matérielle de Frigate indique que Coral n\'est plus recommandé pour les nouvelles installations, sauf lorsque la consommation est une contrainte inhabituellement stricte. Pour une nouvelle installation, le détecteur OpenVINO sur iGPU Intel, un module Hailo-8 ou le détecteur ONNX sur un GPU NVIDIA existant sont les voies recommandées.' },
-          { q: 'Quelle version de Frigate faut-il exécuter ?', a: 'Frigate 0.17.2, publiée le 28 juin 2026, est la version stable actuelle. La version 0.18.0 est en bêta depuis juillet 2026 — la troisième bêta datant du 8 août 2026 — n\'exécutez donc 0.18 que si vous acceptez les changements de configuration entre versions mineures.' },
+          { q: 'Quelle version de Frigate faut-il exécuter ?', a: 'Utilisez Frigate 0.18.4, publiée le 6 décembre 2026. Elle corrige un contournement de l\'authentification jugé critique par le projet, qui touche selon l\'avis les versions à partir de 0.17.0. La 0.18.3 avait aussi corrigé une faille nginx critique des versions 0.18.0 à 0.18.2. Sauvegardez la configuration et la base avant la mise à jour.' },
           { q: 'Quelle quantité de RAM Frigate exige-t-il ?', a: 'La détection d\'objets et l\'enregistrement tiennent confortablement dans 8 Go. La recherche sémantique relève ce seuil : Frigate documente 8 Go comme minimum, 16 Go ou plus avec un GPU dédié comme recommandation, et exige un processeur prenant en charge les instructions AVX et AVX2.' },
           { q: 'Pourquoi Frigate m\'alerte-t-il sans arrêt pour des passants ?', a: 'Parce que ce sont des détections correctes. Tracez une zone couvrant uniquement le sol de votre propriété, réglez review.alerts.required_zones sur cette zone et ajoutez loitering_time afin qu\'un passant doive d\'abord s\'arrêter. La présence est jugée au centre bas du cadre de détection : la zone doit donc couvrir le plan du sol.' },
-          { q: 'Frigate fonctionne-t-il sans connexion Internet ?', a: 'Oui. Détection, enregistrement, MQTT et automatisations Home Assistant fonctionnent entièrement sur votre réseau local. Seuls la consultation à distance depuis l\'extérieur et les fournisseurs GenAI hébergés dans le cloud exigent une connexion — et la version 0.17 a ajouté une intégration llama.cpp permettant de générer les descriptions localement.' },
-          { q: 'Quelle différence entre une zone et un masque dans Frigate ?', a: 'Un masque de mouvement empêche Frigate d\'exécuter la moindre détection dans cette région, ce qui convient aux incrustations d\'horodatage et au feuillage en mouvement permanent. Une zone laisse la détection s\'exécuter normalement et restreint seulement, via required_zones, les détections autorisées à déclencher une alerte.' },
-          { q: 'Combien de caméras un serveur Frigate peut-il gérer ?', a: 'Cela dépend du temps d\'inférence plutôt que du nombre de caméras : les détections exploitables par seconde valent environ 1000 divisé par le temps d\'inférence en millisecondes, partagées entre les caméras. À 5 fps de détection par caméra et avec un détecteur à 8 ms comme un Intel Arc A750 en YOLOv9-320, la marge reste importante pour une installation résidentielle type.' },
+          { q: 'Frigate fonctionne-t-il sans connexion Internet ?', a: 'Oui. La détection, l\'enregistrement, MQTT et les automatisations Home Assistant fonctionnent sur votre réseau local une fois les modèles nécessaires téléchargés. L\'accès à distance, Frigate+ et les fournisseurs GenAI cloud exigent Internet.' },
+          { q: 'Quelle différence entre une zone et un masque dans Frigate ?', a: 'Un masque de mouvement fait ignorer le mouvement dans une zone, par exemple l\'horodatage, pour décider de lancer la détection ; des objets peuvent quand même y être détectés. Une zone avec required_zones limite les détections qui déclenchent une alerte. Le masque sert au mouvement qui n\'est pas un objet, la zone aux vrais objets qui ne vous intéressent qu\'à certains endroits.' },
+          { q: 'Combien de caméras un serveur Frigate peut-il gérer ?', a: 'Cela dépend du temps d\'inférence plutôt que du nombre de caméras : les détections exploitables par seconde valent environ 1000 divisé par le temps d\'inférence en millisecondes, partagées entre les caméras. À 5 fps de détection par caméra et avec un détecteur à 8 ms comme un Intel Arc A750 en YOLO-NAS-320, la marge reste importante pour une installation résidentielle type.' },
           { q: 'Frigate+ est-il nécessaire pour la reconnaissance faciale ou la lecture de plaques ?', a: 'Non. La reconnaissance faciale et la lecture de plaques s\'exécutent localement sans abonnement, même si les modèles Frigate+ peuvent améliorer l\'efficacité. Frigate+ coûte 50 $ par an et comprend jusqu\'à 12 modèles affinés, les affinages supplémentaires étant à 5 $ pièce.' },
-          { q: 'Peut-on exécuter Frigate dans un conteneur LXC Proxmox ?', a: 'Non, LXC sous Proxmox n\'est explicitement pas pris en charge. Utilisez plutôt une machine virtuelle QEMU. Le passage d\'un iGPU, d\'un Coral ou d\'un module Hailo peut sembler fonctionner dans un LXC puis échouer d\'une manière impossible à prendre en charge.' },
+          { q: 'Peut-on exécuter Frigate dans un conteneur LXC Proxmox ?', a: 'C\'est possible, mais Frigate ne le prend pas officiellement en charge. La documentation recommande une machine virtuelle QEMU sous Proxmox, car transmettre un iGPU, un Coral ou un Hailo à travers LXC et Docker peut être difficile.' },
         ],
       },
       relatedReading: {
@@ -1595,8 +1667,8 @@ cameras:
           '**Frigate — Configuration des zones** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones, loitering_time, valeur par défaut d\'inertia et prérequis de l\'estimation de vitesse.',
           '**Frigate — Recherche sémantique** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — exigences de RAM et d\'AVX2, comparaison Jina CLIP V1 et V2, comportement de réindexation.',
           '**Frigate — Intégration Home Assistant** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — MQTT comme prérequis et types d\'entités créés par l\'intégration.',
-          '**Versions de Frigate sur GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — numéros de version et dates de publication des 0.17.x et des bêtas 0.18.0.',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — prix de l\'abonnement, affinages inclus et limites sur les étiquettes.',
+          '**Versions de Frigate sur GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — numéros de version, dates et changements incompatibles de la 0.18.0.',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — prix de l\'abonnement, affinages inclus et limites sur les étiquettes.', '**Avis de sécurité Frigate** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4) et [GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — versions touchées et corrigées des deux failles critiques.',
         ],
       },
     },
@@ -1604,13 +1676,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Configurer Frigate NVR : détecteurs, zones et Home Assistant (2026)',
-      description: 'Frigate 0.17.2 détecte les objets en local, sans cloud ni abonnement. La doc déconseille désormais Coral en installation neuve : quel détecteur choisir.',
+      description: 'Frigate 0.18.4 détecte les objets sur votre propre matériel : quel détecteur choisir, config.yml pour la 0.18, Home Assistant et correctifs de sécurité.',
       url: 'https://www.promptquorum.com/fr/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'fr',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -1651,34 +1723,34 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'Qu\'est-ce que Frigate NVR ?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate est un enregistreur vidéo réseau open source qui exécute la détection d\'objets par IA localement sur des flux de caméras IP, à l\'aide d\'OpenCV et de TensorFlow. Il enregistre les clips selon ce qui a été détecté plutôt que sur du mouvement brut, et publie chaque détection via MQTT pour que Home Assistant puisse réagir.' } },
         { '@type': 'Question', name: 'Faut-il encore un TPU Google Coral pour Frigate en 2026 ?', acceptedAnswer: { '@type': 'Answer', text: 'Non. La documentation matérielle de Frigate indique que Coral n\'est plus recommandé pour les nouvelles installations, sauf lorsque la consommation est une contrainte inhabituellement stricte. Le détecteur OpenVINO sur iGPU Intel, un module Hailo-8 ou le détecteur ONNX sur un GPU NVIDIA existant sont les voies recommandées.' } },
-        { '@type': 'Question', name: 'Quelle version de Frigate faut-il exécuter ?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate 0.17.2, publiée le 28 juin 2026, est la version stable actuelle. La version 0.18.0 est en bêta depuis juillet 2026, la troisième bêta datant du 8 août 2026.' } },
+        { '@type': 'Question', name: 'Quelle version de Frigate faut-il exécuter ?', acceptedAnswer: { '@type': 'Answer', text: 'Utilisez Frigate 0.18.4, publiée le 6 décembre 2026. Elle corrige un contournement de l\'authentification jugé critique par le projet, qui touche selon l\'avis les versions à partir de 0.17.0. La 0.18.3 avait aussi corrigé une faille nginx critique des versions 0.18.0 à 0.18.2. Sauvegardez la configuration et la base avant la mise à jour.' } },
         { '@type': 'Question', name: 'Quelle quantité de RAM Frigate exige-t-il ?', acceptedAnswer: { '@type': 'Answer', text: 'La détection d\'objets et l\'enregistrement tiennent confortablement dans 8 Go. La recherche sémantique relève ce seuil : Frigate documente 8 Go comme minimum, 16 Go ou plus avec un GPU dédié comme recommandation, et exige un processeur prenant en charge AVX et AVX2.' } },
         { '@type': 'Question', name: 'Pourquoi Frigate m\'alerte-t-il sans arrêt pour des passants ?', acceptedAnswer: { '@type': 'Answer', text: 'Parce que ce sont des détections correctes. Tracez une zone couvrant uniquement le sol de votre propriété, réglez review.alerts.required_zones sur cette zone et ajoutez loitering_time. La présence est jugée au centre bas du cadre de détection : la zone doit couvrir le plan du sol.' } },
-        { '@type': 'Question', name: 'Frigate fonctionne-t-il sans connexion Internet ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Détection, enregistrement, MQTT et automatisations Home Assistant fonctionnent entièrement sur votre réseau local. Seuls la consultation à distance et les fournisseurs GenAI hébergés dans le cloud exigent une connexion.' } },
-        { '@type': 'Question', name: 'Quelle différence entre une zone et un masque dans Frigate ?', acceptedAnswer: { '@type': 'Answer', text: 'Un masque de mouvement empêche Frigate d\'exécuter la moindre détection dans cette région. Une zone laisse la détection s\'exécuter normalement et restreint seulement, via required_zones, les détections autorisées à déclencher une alerte.' } },
+        { '@type': 'Question', name: 'Frigate fonctionne-t-il sans connexion Internet ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. La détection, l\'enregistrement, MQTT et les automatisations Home Assistant fonctionnent sur votre réseau local une fois les modèles nécessaires téléchargés. L\'accès à distance, Frigate+ et les fournisseurs GenAI cloud exigent Internet.' } },
+        { '@type': 'Question', name: 'Quelle différence entre une zone et un masque dans Frigate ?', acceptedAnswer: { '@type': 'Answer', text: 'Un masque de mouvement fait ignorer le mouvement dans une zone, par exemple l\'horodatage, pour décider de lancer la détection ; des objets peuvent quand même y être détectés. Une zone avec required_zones limite les détections qui déclenchent une alerte. Le masque sert au mouvement qui n\'est pas un objet, la zone aux vrais objets qui ne vous intéressent qu\'à certains endroits.' } },
         { '@type': 'Question', name: 'Combien de caméras un serveur Frigate peut-il gérer ?', acceptedAnswer: { '@type': 'Answer', text: 'Cela dépend du temps d\'inférence plutôt que du nombre de caméras : les détections exploitables par seconde valent environ 1000 divisé par le temps d\'inférence en millisecondes, partagées entre les caméras.' } },
         { '@type': 'Question', name: 'Frigate+ est-il nécessaire pour la reconnaissance faciale ou la lecture de plaques ?', acceptedAnswer: { '@type': 'Answer', text: 'Non. La reconnaissance faciale et la lecture de plaques s\'exécutent localement sans abonnement, même si les modèles Frigate+ peuvent améliorer l\'efficacité. Frigate+ coûte 50 $ par an et comprend jusqu\'à 12 modèles affinés, les affinages supplémentaires étant à 5 $ pièce.' } },
-        { '@type': 'Question', name: 'Peut-on exécuter Frigate dans un conteneur LXC Proxmox ?', acceptedAnswer: { '@type': 'Answer', text: 'Non, LXC sous Proxmox n\'est explicitement pas pris en charge. Utilisez plutôt une machine virtuelle QEMU. Le passage d\'un iGPU, d\'un Coral ou d\'un module Hailo peut sembler fonctionner puis échouer d\'une manière impossible à prendre en charge.' } },
+        { '@type': 'Question', name: 'Peut-on exécuter Frigate dans un conteneur LXC Proxmox ?', acceptedAnswer: { '@type': 'Answer', text: 'C\'est possible, mais Frigate ne le prend pas officiellement en charge. La documentation recommande une machine virtuelle QEMU sous Proxmox, car transmettre un iGPU, un Coral ou un Hailo à travers LXC et Docker peut être difficile.' } },
       ],
     },
   },
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-ja.webp',
     title: 'Frigate NVR 構築ガイド：検出器・ゾーン・Home Assistant（2026年）',
-    seoTitle: 'Frigate NVR 2026：検出器選びとHome Assistant連携',
+    seoTitle: 'Frigate NVR 2026：検出器選びとHA連携',
     intro:
-      'Frigate は、AI 物体検出を自宅のハードウェア上だけで実行し、検出結果を Home Assistant のエンティティとして渡すオープンソースのネットワークビデオレコーダーです。このガイドでは、2026年時点の検出器選び（Google Coral はもはや標準解ではありません）、カメラのストリーム設定、実際に動作する config.yml、誤検知を止めるゾーン設定、Home Assistant 連携、そして 0.16 と 0.17 の変更点を扱います。',
+      'Frigateは、AIによる物体検出を自分のハードウェアで実行し、検出結果をHome Assistantに渡すオープンソースのネットワークビデオレコーダーです。このガイドでは、検出器の選び方、カメラのストリーム設定、0.18形式のconfig.yml、誤通知を減らすゾーン、Home Assistant連携、Frigate 0.18の変更点を解説します。',
     metaDescription:
-      'Frigate 0.17.2 はクラウドも月額も不要で AI 検出をローカル実行。公式ドキュメントは新規構築での Coral 採用を推奨しなくなりました。代わりに選ぶべき検出器を解説します。',
+      'Frigate 0.18.4はAI検出を自宅の機器で実行します。検出器の選び方、0.18向けconfig.yml、Home Assistant連携、重要なセキュリティ修正を解説します。',
     twitterDescription:
-      'Frigate NVR 構築の実践ガイド：2026年の検出器選び、カメラのストリーム設定、動作する config.yml、ゾーン調整、Home Assistant 連携。',
+      'Frigate NVR構築ガイド：検出器の選び方、カメラ設定、0.18向けconfig.yml、ゾーン調整、Home Assistant連携。',
     readTime: '16分で読める',
     educationalLevel: 'Intermediate',
     audience: 'Frigate で自己ホスト型 AI カメラシステムを構築する Home Assistant ユーザー',
@@ -1691,20 +1763,20 @@ cameras:
       'frigate ゾーン 誤検知',
     ],
     leadAnswerBlock:
-      '**Frigate は、カメラ映像に対して AI 物体検出をローカル実行し、検出結果をすべて Home Assistant のエンティティとして公開するオープンソース NVR です。** Frigate 0.17.2 時点で、新規構築の推奨出発点は Google Coral ではなく、OpenVINO 検出器を動かす Intel iGPU です。',
+      '**Frigateは、カメラ映像のAI物体検出をローカルで実行し、検出結果をHome Assistantのエンティティとして公開するオープンソースのNVRです。** 最新版は重要なセキュリティ修正を含むFrigate 0.18.4（2026年12月6日）です。新規構築では、Google CoralよりもIntelのiGPUとOpenVINO検出器から始めるのがおすすめです。',
     quickAnswerTop: {
       ja: {
         question: 'Frigate NVR を Home Assistant と連携させるには？',
         answer:
           'Docker で Frigate を起動し、config.yml では検出用に各カメラの低解像度サブストリーム、録画用にメインストリームを指定します。ハードウェアが対応する検出器（Intel iGPU なら OpenVINO、NVIDIA GPU なら ONNX、または Hailo-8 モジュール）を選び、その後 Home Assistant に Frigate 統合をインストールします。Home Assistant 側では先に MQTT 統合の設定が必要です。初回構築で最も見落とされる手順がこれです。',
         bullets: [
-          'Frigate 0.17.2 が現行の安定版（2026年6月28日リリース）',
+          '最新の安定版はFrigate 0.18.4（2026年12月6日）で、重大な脆弱性を修正しています',
           '検出は 1280x720 / 5fps、録画はメインストリーム 15fps',
           'Frigate は新規構築での Google Coral を推奨しなくなりました',
-          'Intel Arc A750 は YOLOv9-320 で約 8 ms、Intel UHD 730 iGPU は約 14 ms',
+          'Frigateの公表値では、Intel UHD 730 iGPUのYOLOv9-tinyは約14 msです',
           'Home Assistant 統合には MQTT 統合が前提',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1713,7 +1785,7 @@ cameras:
       { label: '検出器の選び方', anchor: 'detector' },
       { label: 'サーバー機器と RAM', anchor: 'server-hardware' },
       { label: 'カメラのストリーム設定', anchor: 'cameras' },
-      { label: 'Frigate のインストール', anchor: 'install' },
+      { label: 'Frigate のインストール', anchor: 'install' }, { label: '0.18の変更点', anchor: 'upgrade-018' },
       { label: '動作する config.yml', anchor: 'config' },
       { label: 'ゾーン・マスク・誤検知', anchor: 'zones' },
       { label: 'Home Assistant 連携', anchor: 'home-assistant' },
@@ -1727,7 +1799,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Frigate は RTSP カメラ映像に対して AI 物体検出をローカル実行し、検出結果を MQTT 経由で Home Assistant に配信するオープンソース NVR です。クラウドサービスもサブスクリプションも必要ありません。' },
-      { type: 'plain-terms', content: '一般的なスマートカメラは映像を事業者に送信し、人が映っていたかを事業者側が判定し、その対価として毎月課金します。Frigate はその判定を自宅の PC で行うため、映像は家の外に出ず、月額費用も発生せず、検出結果はそのまま Home Assistant が反応できるイベントになります。' },
+      { type: 'plain-terms', content: '多くのスマートカメラは映像を事業者に送り、人が映ったかの判定を任せて、月額料金がかかることもあります。Frigateはその処理を自宅のコンピューターで行います。オンライン機能を有効にしない限り映像は自分のディスクに保存され、ソフトウェアの月額料金はなく、検出のたびにHome Assistantで自動化できます。' },
     ],
     sections: {
       tldr: {
@@ -1735,9 +1807,9 @@ cameras:
         title: '重要ポイント',
         isTldr: true,
         content:
-          'Frigate 公式ドキュメントは、新規構築において Google Coral TPU を推奨しなくなりました。多くの解説記事がいまだに真っ先に勧めるアクセラレーターです。',
+          '古いガイドの多くはまずGoogle Coral TPUの購入を勧めていますが、Frigateの公式ドキュメントは新規構築ではもう推奨していません。',
         items: [
-          'Frigate 0.17.2（2026年6月28日）が現行安定版。0.18.0 は 2026年8月8日時点でベータ段階',
+          '最新の安定版はFrigate 0.18.4（2026年12月6日）です。重大な認証回避の脆弱性を修正しているため、古い環境は更新してください',
           'まず検出器から：OpenVINO を動かす Intel iGPU が最も安価な現実的スタート。Hailo-8 や NVIDIA GPU はさらに上へ伸ばせます',
           'Coral は標準ではなくフォールバック。消費電力が決定的な制約となる場合にのみ推奨されます',
           'カメラごとに 2 系統：検出用 1280x720 / 5fps、録画用にフル解像度メインストリーム 15fps',
@@ -1773,7 +1845,7 @@ cameras:
           '**ゼロから始めるなら Intel iGPU 搭載機と OpenVINO 検出器、ワットあたりの低レイテンシを求めるなら Hailo-8 モジュール、すでに NVIDIA GPU がある機体なら ONNX 検出器を選んでください。** Frigate のドキュメントは、消費電力が極端に厳しい場合を除き、新規構築で Coral を推奨しないと明記しています。',
         items: [
           'ホストが第6世代以降の Intel CPU なら **OpenVINO** を使ってください。iGPU はすでに購入済みで、追加ハードウェアが不要です。',
-          'すでに NVIDIA または AMD の GPU がある場合は **ONNX** を使ってください。Frigate がプラットフォームを自動判別します。',
+          'すでにNVIDIAまたはAMDのGPUがあるなら**ONNX**を使います。NVIDIAは`-tensorrt`、AMDは`-rocm`のイメージを使います。',
           'M.2 スロットで低消費電力かつアクセラレーター級のレイテンシが欲しい場合は **Hailo-8 / Hailo-8L** を使ってください。',
           'NVIDIA Jetson ボードでは **TensorRT** を使ってください — [スマートホーム AI 向け NVIDIA Jetson Orin Nano レビュー](/ja/smart-home/nvidia-jetson-orin-nano-smart-home-review)を参照。',
           '**edgetpu**（Coral）は、ワット数が決定的な制約であり、モデルラインナップの古さを許容できる場合にのみ使ってください。',
@@ -1781,8 +1853,8 @@ cameras:
         ],
         columns: ['検出器', 'ハードウェア', '推論時間（公表値）'],
         rows: [
-          { '検出器': 'openvino', 'ハードウェア': 'Intel Arc A750', '推論時間（公表値）': '約 4 ms MobileNetV2 / 約 8 ms YOLOv9-320' },
-          { '検出器': 'openvino', 'ハードウェア': 'Intel NPU', '推論時間（公表値）': '約 6 ms MobileNetV2 / 約 11 ms YOLOv9-320' },
+          { '検出器': 'openvino', 'ハードウェア': 'Intel Arc A750', '推論時間（公表値）': '約 4 ms MobileNetV2 / 約 8 ms YOLO-NAS-320' },
+          { '検出器': 'openvino', 'ハードウェア': 'Intel NPU', '推論時間（公表値）': '約 6 ms MobileNetV2 / 約 11 ms YOLOv9-s-320' },
           { '検出器': 'openvino', 'ハードウェア': 'Intel UHD 730 iGPU', '推論時間（公表値）': '約 10 ms MobileNetV2 / 約 14 ms YOLOv9-tiny' },
           { '検出器': 'hailo8l', 'ハードウェア': 'Hailo-8', '推論時間（公表値）': '約 6 ms SSD MobileNet / 約 7 ms YOLOv6n' },
           { '検出器': 'hailo8l', 'ハードウェア': 'Hailo-8L', '推論時間（公表値）': '約 10 ms SSD MobileNet / 約 11 ms YOLOv6n' },
@@ -1791,9 +1863,9 @@ cameras:
           { '検出器': 'onnx', 'ハードウェア': 'AMD Radeon 780M', '推論時間（公表値）': '約 14 ms YOLOv9-tiny-320' },
           { '検出器': 'zmq', 'ハードウェア': 'Apple M3 Pro', '推論時間（公表値）': '約 6 ms YOLOv9-tiny-320' },
         ],
-        note: 'これらは Frigate が公表している検出器ごとの数値であり、PromptQuorum による計測値ではありません。Frigate は他にも rknn（Rockchip NPU）、memryx、synaptics、deepstack、degirum の検出器タイプを提供しています。',
+        note: '数値はFrigateが検出器ごとに公表しているもので、PromptQuorumの測定ではありません。Frigateはrknn（Rockchip）、memryx、synaptics、axengine（AXERA）の検出器にも対応します。0.18でDeGirum検出器は削除され、DeepStackは非推奨になりました。',
         callouts: [
-          { type: 'warning', text: 'ほとんどの Frigate 解説はいまだに「まず Coral を買え」から始まります。この助言は 0.16 と 0.17 で進んだ OpenVINO・Hailo・ONNX 対応より前のものであり、Frigate 自身のハードウェアページが新規構築については明確に否定しています。' },
+          { type: 'warning', text: 'まずCoralを買うように勧めるガイドは日付を確認してください。Frigateのハードウェアページは、消費電力の制約が特に厳しい場合や他のアクセラレーターを使えない機器を除き、新規構築にCoralを推奨していません。' },
           { type: 'tip', text: 'Coral のカメラ処理能力は、全カメラで共有される約 1000 / inference_speed fps に相当します。検出 5fps なら 10 ms の推論予算で計算上 20 カメラ分の余裕がありますが、サーマルスロットリングと USB 給電の制約で実際はこれより減ります。' },
         ],
         snippetBlocks: [
@@ -1806,8 +1878,8 @@ cameras:
         content:
           '**Intel N シリーズまたは Core i シリーズの小型ミニ PC に RAM 8〜16 GB、OS 用 SSD、録画用に別途 HDD という構成で、カメラ 4〜8 台の一般的な住宅をカバーできます。** ボトルネックが CPU になることはまれで、実際には共有メモリ、ディスクの書き込み耐久性、そしてセマンティック検索を使うかどうかが効いてきます。',
         items: [
-          '**共有メモリ（`shm`）：** 既定の 128 MB は 720p のカメラ約 2 台分しかありません。Frigate は 1280x720 のカメラ 1 台あたりログ込みで約 66.63 MB を見込むため、8 台なら約 253 MB が必要です。',
-          '**`--shm-size` は明示的に設定：** 多くの構成では `--shm-size=512mb` が安全な値です。小さすぎると明確なエラーではなく、カメラが断続的に落ちる形で現れます。',
+          '**共有メモリ（`shm`）：** Dockerの既定値はわずか64 MBです。公式ドキュメントでは、720pで検出するカメラ2台に約210 MBが必要とされています。',
+          '**`shm_size`は明示的に指定します：** 公式のCompose例は512 MBです。インストール手順の計算ツールで値を確認してください。「Bus error」で落ちる場合は不足していることがよくあります。',
           '**3 つのマウントポイント：** YAML とデータベース用の `/config`、クリップ・録画・エクスポート用の `/media/frigate`、処理中セグメント用の `/tmp/cache`。',
           '**録画は HDD へ：** 連続書き込みはコンシューマー SSD の寿命を削ります。`/media/frigate` は HDD に置き、`/tmp/cache` は高速ストレージに残してください。',
           '**AI 機能向けの RAM：** セマンティック検索には最低 8 GB と AVX / AVX2 対応 CPU が必要で、推奨構成は 16 GB と GPU です。',
@@ -1820,9 +1892,9 @@ cameras:
           { '構成': 'RTX 3050 以上のデスクトップ', '検出器': 'onnx', '適した用途': 'Frigate とローカル LLM を 1 台で運用' },
           { '構成': 'Raspberry Pi 5', '検出器': 'edgetpu / hailo8l', '適した用途': 'カメラ 1〜3 台、電力予算が厳しい環境' },
         ],
-        note: 'Frigate はベアメタル Debian 上の Docker、Home Assistant アドオン、Helm による Kubernetes、Unraid、Synology / QNAP の NAS、ESXi、Apple Silicon 版 macOS に対応します。Proxmox では QEMU 仮想マシンを使ってください。LXC は明確に非対応です。',
+        note: '表のカメラ台数は目安の見積もりです。FrigateはDocker、Home Assistantアプリ、Kubernetes、Unraid、SynologyとQNAPのNAS、ESXi、Apple SiliconのmacOSを案内しており、Debianに直接入れたDockerを推奨します。ProxmoxではQEMU VMを推奨し、LXCは公式サポート外です。',
         callouts: [
-          { type: 'warning', text: 'Proxmox の LXC コンテナでの Frigate 運用は非対応です。Coral や iGPU のパススルーは一見動作したあと、誰にも切り分けできない形で壊れます。仮想マシンを使ってください。' },
+          { type: 'warning', text: 'FrigateはProxmoxのLXCコンテナを公式にはサポートしていません。CoralやiGPUを二重のコンテナに通すのは難しい場合があります。ドキュメントが案内するのはQEMU VMです。' },
           { type: 'practice', text: 'Frigate・Home Assistant・ローカル LLM を 1 台にまとめたい場合は、まず LLM 側から必要スペックを決めてください — [Home Assistant とローカル AI 向けミニ PC 選び](/ja/smart-home/best-mini-pc-home-assistant-local-ai)を参照。' },
           { type: 'tip', text: 'カメラ台数・ビットレート・保存期間から録画用ディスク容量を手計算するのは手間がかかります。EncajaKit の無料[CCTVストレージ計算ツール](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/)が代わりに計算してくれます(ツール自体はスペイン語のみ対応です)。' },
         ],
@@ -1831,7 +1903,7 @@ cameras:
         id: 'cameras',
         title: 'Frigate 向けにカメラをどう設定すべきですか？',
         content:
-          '**カメラ側のファームウェアで 2 系統を設定してください。検出用に 1280x720 / 5fps、録画用にネイティブ解像度 / 15fps、いずれも H.264 でアスペクト比を揃えます。** Frigate の検出モデルは 320x320 の入力で動くため、4K の検出ストリームは効果がないうえデコード負荷だけが跳ね上がります。',
+          '**カメラ側で2本のストリームを設定します。検出用は1280x720・5 fpsのサブストリーム、録画用はネイティブ解像度・15 fpsのメインストリームで、どちらもH.264、同じアスペクト比にします。** Frigateは動きのあった領域を切り出して（通常320x320）モデルにかけるため、4Kでの検出は主にデコード負荷を増やします。解像度が効くのは、対象が画面内で非常に小さい場合だけです。',
         numberedItems: [
           'カメラのファームウェアで、サブストリームを 1280x720、5fps、H.264、I フレーム間隔 5（毎秒 1 キーフレーム）に設定します。',
           'メインストリームはカメラのネイティブ解像度（一般的な 4MP センサーなら 2688x1520）、15fps、H.264、I フレーム間隔 30 に設定します。',
@@ -1846,27 +1918,27 @@ cameras:
           'RTSP と ONVIF が正しく使えるカメラについては、[Frigate 構成向けローカル防犯カメラ購入ガイド](/ja/smart-home/best-local-security-cameras-2027)を参照してください。',
         ],
         callouts: [
-          { type: 'tip', text: '進入路の奥の物体がまったく検出されない場合、原因はモデルではなく解像度であることがほとんどです。1280x720 を 320x320 入力に縮小すると、遠くの人物は数ピクセルにしかなりません。検出解像度を全体的に上げるのではなく、その範囲を 2 台目のカメラやズームしたストリームに分けてください。' },
-          { type: 'note', text: 'Frigate はカメラを 1 回だけ取得し、他のクライアントにはその複製を配信します。だからこそ Home Assistant はカメラではなく Frigate に向けるべきです。' },
+          { type: 'tip', text: '敷地の奥の物体がまったく検出されない場合は、画面内で小さすぎる可能性があります。そのカメラだけ検出解像度を上げるか、その範囲用にカメラやズームしたストリームを追加してください。' },
+          { type: 'note', text: 'Frigate はカメラを 1 回だけ取得し、他のクライアントにはその複製を配信します。だからこそ Home Assistant はカメラではなく Frigate に向けるべきです。' }, { type: 'warning', text: '歩道、道路、隣家、職場が映るカメラは、個人情報やプライバシーに関する法令の対象になる場合があります。自分の敷地に向け、必要に応じてカメラのプライバシーマスクを使い、保存期間を短くして、お住まいの地域のルールを確認してください。これは法的助言ではありません。' },
         ],
       },
       install: {
         id: 'install',
         title: 'Frigate はどうインストールしますか？',
         content:
-          '**サポートされた手順を選ぶならベアメタル Debian ホスト上の Docker Compose、ワンクリック導入と引き換えに制御性を手放してよいなら Home Assistant アドオンを使ってください。** どちらも同じ config.yml と同じ MQTT ブローカーが必要です。',
+          '**Frigateが推奨する方法は、Debianに直接入れたDocker Composeです。手軽さを優先するならHome Assistantアプリ（旧アドオン）を使えますが、自由度は下がります。** どちらも同じconfig.ymlを使います。',
         numberedItems: [
           'Debian 系ホストに Docker をインストールし、`/config` と `/media/frigate` のディレクトリを作成します。',
           'カメラ 1 台のみで検出器ブロックを含まない最小限の `config.yml` を書き、既定値で起動させて映像が届くことを確認します。',
           '`shm_size` を明示し、環境に応じたデバイス（Intel なら `/dev/dri`、NVIDIA なら GPU ランタイム、Hailo なら `/dev/hailo0`）を渡してコンテナを起動します。',
-          'Web UI を開き、カメラ映像・検出 FPS・システムページの推論時間を確認します。',
+          'ポート8971でWeb UIを開き、初回起動時にコンテナのログに表示される管理者パスワードでログインして変更し、システムページで映像と推論速度を確認します。',
           '実際の `detectors` ブロックを追加して再起動し、推論時間がハードウェアの公表値まで下がることを確認します。',
           '`config.yml` に MQTT ブローカーを設定し、その後 Home Assistant で Frigate 統合を追加します。',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -1887,8 +1959,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'イメージタグは `stable` ではなく特定バージョンに固定してください。Frigate の設定スキーマはマイナーバージョン間で変わるため、0.17 から 0.18 の境目で無人の `docker compose pull` を走らせると、既存の YAML を受け付けないコンテナが残ることがあります。' },
-          { type: 'practice', text: '残りを追加する前に、まず 1 台だけ稼働させてください。「Frigate が動かない」という相談のほとんどは、特定 1 台のサブストリーム URL に原因があり、設定にエントリが 1 つだけならはるかに見つけやすくなります。' },
+          { type: 'warning', text: 'イメージは特定のバージョンに固定し、意図して更新してください。config.ymlとfrigate.dbをバックアップし、リリースノートを読んでからタグを変えます。セキュリティ修正はポイントリリースで届くため、古い版のままにしないでください。認証のないポート5000はインターネットに公開しないでください。' },
+          { type: 'practice', text: 'まず1台だけで動かしてください。設定の項目が1つなら、サブストリームURLの誤りをずっと見つけやすくなります。' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'Frigate 0.18の変更点と、0.18.4に更新すべき理由は？',
+        content:
+          '**Frigate 0.18.0は2026年9月12日に公開されました。プロジェクトが重大とする脆弱性を修正した0.18.4（2026年12月6日）を使ってください。** 0.17を使っている場合は、バックアップを取ったうえで早めに更新しましょう。',
+        items: [
+          '**セキュリティ：** 0.18.4は、未認証のリクエストで管理者アカウントを作成できた認証回避を修正しています。勧告では0.17.0以降が対象です。',
+          '**以前の修正：** 0.18.3は、0.18.0～0.18.2にあったnginxのリモートコード実行の脆弱性（CVE-2026-123007）を塞ぎました。',
+          '**設定UIとプロファイル：** ほぼすべての設定をブラウザで編集でき、名前付きプロファイルで再起動せずに切り替えられます。',
+          '**設定形式の変更：** ゾーンとマスクは`enabled`と`friendly_name`を持つ新形式になりました。古い設定はFrigateが自動移行を試みます。',
+          '**スナップショット：** ディスクには注釈なしのWebPだけが保存され、注釈付きJPEGはAPIで必要なときに生成されます。',
+          '**ハードウェア：** DeGirum検出器は削除、DeepStackは非推奨になり、Intel GPUの統計にはLinuxカーネル6.5以降が必要です。',
+        ],
+        callouts: [
+          { type: 'warning', text: '更新前にconfig.ymlをコピーし、Frigateを停止してfrigate.dbもコピーしてください。自動移行に失敗した場合は、ゾーンとマスクを手で直す必要があります。' },
         ],
       },
       config: {
@@ -1920,17 +2009,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -1944,22 +2040,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1` と `subtype=0` は Dahua / Amcrest 系のサブ・メインストリーム表記です。Reolink では `h264Preview_01_sub` と `h264Preview_01_main` を使います。',
-          '`retain.mode: motion` は動きがあった箇所だけ連続録画を残す設定で、ストレージ削減の最大のレバーです。',
+          '`subtype=1`と`subtype=0`は、Dahua/Amcrestでのサブとメインのストリーム指定です。多くのReolinkカメラについて、公式ドキュメントはgo2rtc経由のHTTP-FLVストリームを推奨しています。',
+          '`record.motion.days`は動きのある映像を指定日数保存します。`alerts`と`detections`でレビュー項目の保存期間を別々に設定します。',
           '`review.alerts.required_zones` は、公道を走る車でスマートフォンが鳴るのを防ぎます。',
-          'Frigate 0.17 で UI からの完全な設定編集が加わったため、この大半は手書きせずブラウザ上で編集できます。',
+          'Frigate 0.18で設定UIが全面的に追加され、ほとんどの項目をブラウザで編集できます。YAMLの編集も引き続き使えます。',
         ],
         callouts: [
-          { type: 'tip', text: 'Frigate 0.17 ではプロファイルも追加されました。名前付きの設定オーバーライドで、コンテナを再起動せずに切り替えられます。required_zones を広げる「来客中」プロファイルを用意するほうが、週に 2 回 YAML を書き換えるより実用的です。' },
+          { type: 'tip', text: 'Frigate 0.18ではプロファイルも追加されました。名前を付けた設定の上書きを、再起動せずにUIやMQTTで切り替えられます。「来客中」プロファイルがあれば、毎回YAMLを直す必要がありません。' },
         ],
       },
       zones: {
         id: 'zones',
         title: 'ゾーンとマスクはどう誤検知を止めるのですか？',
         content:
-          '**ゾーンはどの検出が重要かを絞り込み、モーションマスクはその領域を Frigate にそもそも見せません。物体は本物だが関心がない場合はゾーン、動きが物体ですらない場合はマスクを使います。** ゾーン内の存在判定はバウンディングボックスの下端中央で行われるため、ゾーンは頭の高さではなく足や車輪が接する地面を覆う必要があります。',
+          '**ゾーンは重要な検出を絞り込み、モーションマスクは検出を実行するかを判断する際に特定の領域の動きを無視させます。実在するが関心のない物体にはゾーンを、物体ではない動きにはモーションマスクを使います。** ゾーン内かどうかはバウンディングボックスの下辺中央で判定されるため、ゾーンは頭の位置ではなく、足や車輪がある地面を覆う必要があります。',
         items: [
-          '**モーションマスク：** タイムスタンプの焼き込み、揺れる木、旗などに使います。Frigate はその領域で検出を実行しません。関心のある物体が決して現れない動きに向いています。',
+          '**モーションマスク：** タイムスタンプ、空、旗などの動きを、検出を実行するかの判断から除外します。その場所の物体が検出されることはあるため、プライバシーマスクではありません。',
           '**物体フィルターマスク：** 特定領域の特定ラベルを抑制します。常に `car` として検出され続ける隣家の駐車車両などが該当します。',
           '**ゾーン＋`required_zones`：** 対象は確かに人物ですが、歩道の人物は通知対象ではありません。歩行者交通に対する正しい対処法です。',
           '**`loitering_time`：** 対象がゾーン内に N 秒とどまることを要求します。私道を上がってくる配達員は該当し、通り過ぎる人は該当しません。',
@@ -1972,10 +2068,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: '画面上半分にゾーンを引いても意味がありません。存在判定はバウンディングボックスの下端中央で行われます。ゾーンは地面に描いてください。' },
-          { type: 'insight', text: '誤検知はほぼ確実にモデル品質の問題ではありません。一般的な住宅設置では、検出器のアップグレードよりゾーンと required_zones のほうがはるかに多くのノイズを取り除きます。' },
+          { type: 'insight', text: '不要な通知の多くは、関心のない場所で正しく検出された結果です。ゾーンとrequired_zonesを使えば、機器を買い足さずに解決できます。' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Frigate では、モーションマスクはその領域の検出処理自体を止め、ゾーンと required_zones は検出を通常どおり実行したうえで、どの検出が通知を発生させてよいかだけを制限します。' },
+          { type: 'one-sentence', text: 'Frigateのモーションマスクは、検出を実行するかの判断で特定領域の動きを無視し、ゾーンとrequired_zonesは通知を出せる検出を制限します。' },
         ],
       },
       homeAssistant: {
@@ -1984,9 +2080,9 @@ cameras:
         content:
           '**先に Home Assistant で MQTT 統合を設定し、Frigate を同じブローカーに向けてから Frigate 統合をインストールしてください。カメラごと・ゾーンごとに camera、image、sensor、switch、binary_sensor のエンティティが生成されます。** MQTT を先に設定していないと、統合はインストールされるものの何も生成されません。',
         numberedItems: [
-          'MQTT ブローカー（通常は Mosquitto アドオン）を導入し、Home Assistant に MQTT 統合を追加します。',
+          'MQTTブローカー（通常はMosquittoアプリ）をインストールし、Home AssistantにMQTT統合を追加します。',
           'Frigate の config.yml の `mqtt` ブロックを同じブローカーに向け、専用のユーザー名とパスワードを設定します。',
-          'HACS 経由またはコア統合として Frigate 統合をインストールし、Frigate ホストを指定します。',
+          'HACSからFrigate統合をインストールしてHome Assistantを再起動し、「デバイスとサービス」で追加してFrigateのURLを入力します（Frigateが別のマシンで動く場合は認証付きのポート8971）。',
           'Media Source 統合を有効にして、録画とスナップショットをメディアブラウザーに表示させます。',
           'オートメーションはカメラ単位ではなくゾーン単位のバイナリセンサーを起点に組み立てます。',
         ],
@@ -1997,12 +2093,12 @@ cameras:
           { 'エンティティ種別': 'camera', '得られるもの': 'ポート 8554 の Frigate 再配信から供給されるライブストリーム', '主な使い道': 'ダッシュボードのカードやキャスト。カメラではなくここを指すことで、カメラへの二重接続を避けられます' },
           { 'エンティティ種別': 'image', '得られるもの': 'カメラごとの、直近に検出された物体のスナップショット', '主な使い道': 'スナップショット API を手動で呼ばずに、モバイル通知へ画像を添付できます' },
           { 'エンティティ種別': 'sensor', '得られるもの': 'ゾーン別・カメラ別の物体カウントと、検出器およびプロセスの性能値', '主な使い道': '在室ロジックとシステム状態ダッシュボード。ここの推論時間は、検出器が CPU にフォールバックした際の早期警告になります' },
-          { 'エンティティ種別': 'switch', '得られるもの': 'カメラごとの検出・録画・スナップショットの切り替え', '主な使い道': 'プライバシー用オートメーション。在宅判定が出たら屋内検出を停止する、といった使い方ができます' },
+          { 'エンティティ種別': 'switch', '得られるもの': 'カメラごとの検出・録画・スナップショットの切り替え', '主な使い道': '在宅中は屋内の検出と録画を止めるなどのプライバシー向け自動化' },
         ],
-        note: 'この統合は camera.turn_on と camera.turn_off のアクションも提供し、MQTT 設定を分けた複数の Frigate サーバーに対応し、RTSP URL テンプレートを Jinja2 で上書きできます。',
+        note: 'この統合はcamera.turn_onとcamera.turn_offのアクションや複数のFrigateサーバー（それぞれ固有のMQTT topic_prefixとclient_idが必要）に対応し、RTSP URLをJinja2テンプレートで上書きできます。ポート8971に接続できない場合はTLSを確認してください。Home AssistantはFrigate既定の自己署名証明書を受け付けません。',
         callouts: [
           { type: 'warning', text: 'Frigate 統合はインストールできたのにエンティティが 1 つも出てこない場合、原因はほぼ MQTT です。Home Assistant 側で MQTT 統合を追加していないか、Frigate と Home Assistant が別々のブローカーを見ているかのどちらかです。' },
-          { type: 'practice', text: 'オートメーションはゾーンのバイナリセンサーに物体ラベルの条件を組み合わせて起動してください。カメラの動体センサー単体では雨でも発火しますが、`binary_sensor.driveway_driveway_apron_person` は発火しません。' },
+          { type: 'practice', text: '自動化のトリガーには、雨や影にも反応する単なるカメラの動きではなく、特定のゾーンと物体ラベルの在室センサーを使ってください。' },
         ],
       },
       aiFeatures: {
@@ -2015,11 +2111,11 @@ cameras:
           '**埋め込みモデル：** 既定は Jina CLIP V1 です。`small` は量子化済みで CPU でも実用的に動き、`large` は GPU があればそれを利用します。',
           '**Jina CLIP V2** は英語のみでなく 89 言語に対応しますが、Frigate は「RAM と推論時間が大幅に増える割に約 3% の改善」と記載しており、CPU 推論は推奨していません。',
           '**再インデックスは手動：** セマンティック検索を有効にしても既存の物体は索引化されません。UI の「Reindex」ボタンを使うか `reindex: True` を設定します。実行中は CPU 負荷が高くなります。',
-          '**顔認識とナンバープレート認識** はローカルで動作し、契約は不要です（Frigate+ のモデルは効率を高めます）。',
-          '**GenAI による説明生成：** 0.17 で複数プロバイダー対応と llama.cpp 専用連携が追加され、説明文を自宅のモデルで生成できるようになりました — [Home Assistant でのローカル LLM 自動化](/ja/smart-home/ai-automations-local-llm)を参照。',
+          '**顔認識とナンバープレート認識** はローカルで動作し、契約は不要です（Frigate+ のモデルは効率を高めます）。顔は生体データであり、ナンバープレートは個人の特定につながるため、家族以外に使う前に法令を確認してください。これは法的助言ではありません。',
+          '**GenAIによる説明とチャット：** 0.18では、自分の機器で動くllama.cppを含む複数のプロバイダーを設定でき、チャット画面も追加されました。クラウドのプロバイダーを使うと、送信した画像はその事業者に渡ります。[Home AssistantのローカルLLM自動化](/ja/smart-home/ai-automations-local-llm)も参照してください。',
         ],
         callouts: [
-          { type: 'tip', text: 'クリップが 1 年分たまる前にセマンティック検索を有効化してください。GPU なしのミニ PC で追跡対象 20 万件を再インデックスするのは一晩がかりの作業です。' },
+          { type: 'tip', text: 'セマンティック検索は早めに有効にしてください。過去の物体は自動では索引化されず、GPUのないミニPCで長い履歴を再索引化すると時間がかかります。' },
           { type: 'note', text: 'Frigate 0.16 ではセマンティック検索トリガーが追加されました。追跡対象が保存済みの画像や説明に一致した時点でアクションが起動します。「映像を検索する」と「映像の意味に基づいて自動化する」をつなぐ機能です。' },
         ],
       },
@@ -2048,45 +2144,45 @@ cameras:
           ],
         },
         items: [
-          'Frigate+ のベースモデルは YOLOv9 ベースの 2026.0 に更新され、`lawnmower` や `heron` といった候補ラベルが追加されました。',
+          'Frigate+は年2回新しいベースモデルを公開しており、ラベルには`package`、`license_plate`、配送会社のロゴなどがあります。',
           '任意の独自ラベルはまだ追加できません。学習は Frigate が対応するラベル集合に限られます。',
           '顔認識とナンバープレート認識に契約は必要ありません。',
         ],
         callouts: [
-          { type: 'insight', text: 'ゾーンを詰める前に契約するのは、50 ドルを払って何も改善しない最も一般的なパターンです。ファインチューニングは正しい検出をより確実にするだけで、正しく検出された歩行者が歩行者でなくなるわけではありません。' },
+          { type: 'insight', text: '契約する前にゾーンを調整してください。微調整モデルは検出を正確にしますが、正しく検出された通行人を無関係にはしてくれません。' },
         ],
       },
       cost: {
         id: 'cost',
         title: 'サブスク型カメラと比べて費用はどうですか？',
         content:
-          '**Frigate は、カメラ台数に比例して増えるクラウド月額を、台数に比例しない一度きりのハードウェア費用に置き換えます。** カメラが 2 台を超えるなら、通常 1 年以内に損益分岐します。',
+          '**Frigateはクラウドの継続料金を一度のハードウェア費用に置き換えるもので、ソフトウェアはカメラ台数で課金しません。** 節約になるかは、カメラの台数、比較するプラン、手持ちの機器によって変わります。',
         columns: ['項目', 'クラウドカメラ', 'Frigate'],
         rows: [
           { '項目': '継続費用', 'クラウドカメラ': '月額、多くはカメラ単位', 'Frigate': 'なし' },
           { '項目': '初期費用', 'クラウドカメラ': 'カメラのみ', 'Frigate': 'ホスト＋検出器＋ストレージ' },
           { '項目': 'AI 検出', 'クラウドカメラ': '事業者のクラウド', 'Frigate': 'ローカル（OpenVINO/Hailo/ONNX）' },
           { '項目': '映像の保存先', 'クラウドカメラ': '事業者のデータセンター', 'Frigate': '自分のディスク' },
-          { '項目': 'ネット障害時', 'クラウドカメラ': '機能低下または停止', 'Frigate': 'LAN 内で完全に動作' },
+          { '項目': 'ネット障害時', 'クラウドカメラ': '機能低下または停止', 'Frigate': 'ローカルの検出と録画は継続' },
           { '項目': '機能廃止リスク', 'クラウドカメラ': '事業者がプランを変更しうる', 'Frigate': '使用中のバージョンは動き続ける' },
         ],
         note: 'Frigate ではカメラを 1 台増やすとカメラ代だけがかかります。サブスク型では通常カメラ代に加えて請求項目が 1 行増えます。差が広がるのはここです。[サブスクなしのスマートホーム運用](/ja/smart-home/smart-home-without-subscriptions)も参照してください。',
         callouts: [
-          { type: 'note', text: '電気代も正直に数えてください。常時稼働のミニ PC とディスクでおよそ 15〜30 W です。5 年で見れば実費として無視できませんが、多カメラのクラウドプランよりは十分に安く収まります。' },
+          { type: 'note', text: '電気代も考えてください。当サイトの実測ではなく目安ですが、常時稼働のミニPCとディスクで約15～30 Wです。' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Frigate 構築でよくある失敗',
         content:
-          '**Frigate 構築の失敗の大半は 5 つの誤りに集約され、そのうちハードウェアに関するものは 1 つだけです。**',
+          '**Frigateでつまずきやすい失敗は6つあり、ほとんどはハードウェアではなく設定の問題です。**',
         items: [
-          '**メインストリームで検出する：** `detect` ロールを 4K ストリームに向けると、モデル入力が 320x320 である以上、精度は上がらずデコード負荷だけが何倍にもなります。検出は必ずサブストリーム、録画はメインストリームで行ってください。',
-          '**`shm_size` を既定のままにする：** 128 MB では 720p カメラ 2 台程度しか賄えません。それ以上のカメラは明確なエラーなしに断続的に落ちます。`--shm-size=512mb` を設定して先へ進んでください。',
+          '**メインストリームで検出する：** 4Kストリームに`detect`ロールを割り当てるとデコード負荷が何倍にもなり、効果はたいてい小さいです。検出はサブストリーム、録画はメインストリームにします。',
+          '**`shm_size`を既定のままにする：** Dockerの割り当ては64 MBですが、720pのカメラ2台には約210 MB必要です。512 MBなどを明示してください。',
           '**MQTT より先に Home Assistant 統合を入れる：** 統合は問題なくインストールされ、そして何も作りません。先に Home Assistant の MQTT 統合と Frigate の `mqtt` ブロックを、同じブローカーに向けて設定してください。',
           '**検出器を替えて誤通知を直そうとする：** 歩道の歩行者は正しい検出です。解決策は `required_zones` と `loitering_time` を伴うゾーンであり、高速なアクセラレーターや有料モデルではありません。',
-          '**OS 用 SSD に録画する：** 連続的な映像書き込みはコンシューマー SSD の寿命を急速に消費します。`/media/frigate` は HDD に置き、`/tmp/cache` は高速のままにして、`retain.mode: motion` を設定してください。',
-          '**Proxmox LXC で運用する：** デバイスパススルーは一見動作したあと、サポート外かつ切り分け不能な形で壊れます。QEMU 仮想マシンを使ってください。',
+          '**OSのSSDに録画する：** 動画の連続書き込みは一般向けSSDを消耗させます。`/media/frigate`はHDDに置き、`/tmp/cache`はメモリに置いて、動きのある映像だけを保存します。',
+          '**ProxmoxのLXCに導入する：** 公式サポート外で、デバイスのパススルーは原因の特定が難しくなります。QEMU VMを使ってください。',
         ],
       },
       verdict: {
@@ -2112,14 +2208,14 @@ cameras:
         faqs: [
           { q: 'Frigate NVR とは何ですか？', a: 'Frigate は、OpenCV と TensorFlow を用いて IP カメラ映像に対する AI 物体検出をローカル実行するオープンソースのネットワークビデオレコーダーです。単なる動体ではなく検出内容に基づいてクリップを録画し、検出結果を MQTT で配信するため Home Assistant から自動化できます。コアソフトウェアにクラウドサービスやサブスクリプションはありません。' },
           { q: '2026年でも Frigate に Google Coral TPU は必要ですか？', a: 'いいえ。Frigate のハードウェアドキュメントは、消費電力が極端に厳しい場合を除き、新規インストールで Coral を推奨しないと明記しています。新規構築では Intel iGPU 上の OpenVINO 検出器、Hailo-8 モジュール、または既存 NVIDIA GPU 上の ONNX 検出器が推奨経路です。' },
-          { q: 'Frigate のどのバージョンを使うべきですか？', a: '2026年6月28日にリリースされた Frigate 0.17.2 が現行の安定版です。0.18.0 は 2026年7月からベータ段階にあり、3 番目のベータは 2026年8月8日に公開されました。マイナーバージョン間の設定変更に対応できる場合のみ 0.18 を使ってください。' },
+          { q: 'Frigate のどのバージョンを使うべきですか？', a: '2026年12月6日公開のFrigate 0.18.4を使ってください。プロジェクトが重大と評価する認証回避の脆弱性を修正しており、勧告では0.17.0以降が影響を受けるとされています。0.18.3では0.18.0～0.18.2にあったnginxの重大な脆弱性も修正されました。更新前に設定とデータベースをバックアップしてください。' },
           { q: 'Frigate にはどれくらいの RAM が必要ですか？', a: '物体検出と録画だけなら 8 GB で余裕をもって動作します。セマンティック検索を使うと要件が上がり、Frigate は最低 8 GB、推奨は 16 GB 以上と専用 GPU、さらに AVX および AVX2 命令に対応した CPU が必要と記載しています。' },
           { q: '家の前を通る人で毎回通知が来るのはなぜですか？', a: 'それが正しい検出だからです。敷地内の地面だけを覆うゾーンを描き、review.alerts.required_zones をそのゾーンに設定し、loitering_time を加えて通行人が立ち止まらない限り通知しないようにしてください。存在判定はバウンディングボックスの下端中央で行われるため、ゾーンは地面を覆う必要があります。' },
-          { q: 'インターネット接続がなくても Frigate は動きますか？', a: 'はい。検出、録画、MQTT、Home Assistant のオートメーションはすべて LAN 内で完結します。接続が必要なのは外出先からの遠隔視聴と、任意で使うクラウド型 GenAI プロバイダーだけです。0.17 では llama.cpp 連携が追加され、説明文の生成もローカルで行えます。' },
-          { q: 'Frigate のゾーンとマスクは何が違いますか？', a: 'モーションマスクはその領域で検出処理そのものを止めるため、タイムスタンプの焼き込みや常に揺れる草木に向いています。ゾーンは検出を通常どおり実行したうえで、required_zones によって通知を出してよい検出だけに絞り込みます。物体でないものにはマスク、関心のない実在の物体にはゾーンです。' },
-          { q: 'Frigate サーバー 1 台で何台のカメラを扱えますか？', a: 'カメラ台数そのものより推論時間で決まります。実用的な毎秒検出回数はおよそ 1000 を推論時間（ミリ秒）で割った値で、これを全カメラで共有します。カメラごとに検出 5fps、Intel Arc A750 で YOLOv9-320 が 8 ms という条件なら、一般的な住宅設置には十分な余裕があります。' },
+          { q: 'インターネット接続がなくても Frigate は動きますか？', a: 'はい。必要なモデルをダウンロードした後は、検出、録画、MQTT、Home Assistantの自動化はLAN内で動きます。外部からのアクセス、Frigate+、クラウドのGenAIにはインターネット接続が必要です。' },
+          { q: 'Frigate のゾーンとマスクは何が違いますか？', a: 'モーションマスクは、タイムスタンプなどの領域の動きを、検出を実行するかの判断から除外します。その場所の物体が検出されることはあります。ゾーンはrequired_zonesで、どの検出を通知にするかを絞ります。物体ではない動きにはマスク、特定の場所でだけ気になる実際の物体にはゾーンを使います。' },
+          { q: 'Frigate サーバー 1 台で何台のカメラを扱えますか？', a: 'カメラ台数そのものより推論時間で決まります。実用的な毎秒検出回数はおよそ 1000 を推論時間（ミリ秒）で割った値で、これを全カメラで共有します。カメラごとに検出 5fps、Intel Arc A750 で YOLO-NAS-320 が 8 ms という条件なら、一般的な住宅設置には十分な余裕があります。' },
           { q: '顔認識やナンバープレート認識に Frigate+ は必要ですか？', a: 'いいえ。顔認識とナンバープレート認識は契約なしでローカル動作します（Frigate+ のモデルは効率を改善します）。Frigate+ は年額 50 ドルで最大 12 個のファインチューニング済みモデルを含み、追加は 1 回 5 ドルです。誤分類が繰り返される場合には有効ですが、歩道の通行対策には不要です。' },
-          { q: 'Proxmox の LXC コンテナで Frigate を動かせますか？', a: 'いいえ。Proxmox LXC は明確に非対応です。代わりに QEMU 仮想マシンを使ってください。iGPU、Coral、Hailo モジュールのパススルーは LXC 上で一見動作しても、サポート不能な形で破綻することがあります。' },
+          { q: 'Proxmox の LXC コンテナで Frigate を動かせますか？', a: '可能ですが、Frigateは公式にはサポートしていません。iGPU、Coral、HailoをLXCとDockerの両方に通すのは難しいことがあるため、公式ドキュメントはProxmoxではQEMU仮想マシンを推奨しています。' },
         ],
       },
       relatedReading: {
@@ -2145,8 +2241,8 @@ cameras:
           '**Frigate ゾーン設定** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones、loitering_time、inertia の既定値、速度推定の要件。',
           '**Frigate セマンティック検索** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — RAM と AVX2 の要件、Jina CLIP V1 / V2 の比較、再インデックスの挙動。',
           '**Frigate Home Assistant 連携** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — 前提となる MQTT と、統合が生成するエンティティ種別。',
-          '**GitHub の Frigate リリース** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — 0.17.x および 0.18.0 ベータのバージョン番号とリリース日。',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — 契約価格、含まれるファインチューニング回数、ラベルの制約。',
+          '**GitHubのFrigateリリース** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — バージョン番号、公開日、0.18.0の互換性のない変更。',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — 契約価格、含まれるファインチューニング回数、ラベルの制約。', '**Frigateのセキュリティ勧告** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4)、[GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — 2件の重大な脆弱性の影響範囲と修正版。',
         ],
       },
     },
@@ -2154,13 +2250,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Frigate NVR 構築ガイド：検出器・ゾーン・Home Assistant（2026年）',
-      description: 'Frigate 0.17.2 はクラウドも月額も不要で AI 検出をローカル実行。公式ドキュメントは新規構築での Coral 採用を推奨しなくなりました。代わりに選ぶべき検出器を解説します。',
+      description: 'Frigate 0.18.4はAI検出を自宅の機器で実行します。検出器の選び方、0.18向けconfig.yml、Home Assistant連携、重要なセキュリティ修正を解説します。',
       url: 'https://www.promptquorum.com/ja/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'ja',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -2201,34 +2297,34 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'Frigate NVR とは何ですか？', acceptedAnswer: { '@type': 'Answer', text: 'Frigate は、OpenCV と TensorFlow を用いて IP カメラ映像に対する AI 物体検出をローカル実行するオープンソースのネットワークビデオレコーダーです。検出内容に基づいてクリップを録画し、検出結果を MQTT で配信するため Home Assistant から自動化できます。' } },
         { '@type': 'Question', name: '2026年でも Frigate に Google Coral TPU は必要ですか？', acceptedAnswer: { '@type': 'Answer', text: 'いいえ。Frigate のハードウェアドキュメントは、消費電力が極端に厳しい場合を除き、新規インストールで Coral を推奨しないと明記しています。Intel iGPU 上の OpenVINO 検出器、Hailo-8 モジュール、既存 NVIDIA GPU 上の ONNX 検出器が推奨経路です。' } },
-        { '@type': 'Question', name: 'Frigate のどのバージョンを使うべきですか？', acceptedAnswer: { '@type': 'Answer', text: '2026年6月28日にリリースされた Frigate 0.17.2 が現行の安定版です。0.18.0 は 2026年7月からベータ段階にあり、3 番目のベータは 2026年8月8日に公開されました。' } },
+        { '@type': 'Question', name: 'Frigate のどのバージョンを使うべきですか？', acceptedAnswer: { '@type': 'Answer', text: '2026年12月6日公開のFrigate 0.18.4を使ってください。プロジェクトが重大と評価する認証回避の脆弱性を修正しており、勧告では0.17.0以降が影響を受けるとされています。0.18.3では0.18.0～0.18.2にあったnginxの重大な脆弱性も修正されました。更新前に設定とデータベースをバックアップしてください。' } },
         { '@type': 'Question', name: 'Frigate にはどれくらいの RAM が必要ですか？', acceptedAnswer: { '@type': 'Answer', text: '物体検出と録画だけなら 8 GB で余裕をもって動作します。セマンティック検索を使う場合、Frigate は最低 8 GB、推奨は 16 GB 以上と専用 GPU、さらに AVX および AVX2 対応 CPU が必要と記載しています。' } },
         { '@type': 'Question', name: '家の前を通る人で毎回通知が来るのはなぜですか？', acceptedAnswer: { '@type': 'Answer', text: 'それが正しい検出だからです。敷地内の地面だけを覆うゾーンを描き、review.alerts.required_zones をそのゾーンに設定し、loitering_time を加えてください。存在判定はバウンディングボックスの下端中央で行われるため、ゾーンは地面を覆う必要があります。' } },
-        { '@type': 'Question', name: 'インターネット接続がなくても Frigate は動きますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。検出、録画、MQTT、Home Assistant のオートメーションはすべて LAN 内で完結します。接続が必要なのは外出先からの遠隔視聴と、任意で使うクラウド型 GenAI プロバイダーだけです。' } },
-        { '@type': 'Question', name: 'Frigate のゾーンとマスクは何が違いますか？', acceptedAnswer: { '@type': 'Answer', text: 'モーションマスクはその領域で検出処理そのものを止めます。ゾーンは検出を通常どおり実行したうえで、required_zones によって通知を出してよい検出だけに絞り込みます。' } },
+        { '@type': 'Question', name: 'インターネット接続がなくても Frigate は動きますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。必要なモデルをダウンロードした後は、検出、録画、MQTT、Home Assistantの自動化はLAN内で動きます。外部からのアクセス、Frigate+、クラウドのGenAIにはインターネット接続が必要です。' } },
+        { '@type': 'Question', name: 'Frigate のゾーンとマスクは何が違いますか？', acceptedAnswer: { '@type': 'Answer', text: 'モーションマスクは、タイムスタンプなどの領域の動きを、検出を実行するかの判断から除外します。その場所の物体が検出されることはあります。ゾーンはrequired_zonesで、どの検出を通知にするかを絞ります。物体ではない動きにはマスク、特定の場所でだけ気になる実際の物体にはゾーンを使います。' } },
         { '@type': 'Question', name: 'Frigate サーバー 1 台で何台のカメラを扱えますか？', acceptedAnswer: { '@type': 'Answer', text: 'カメラ台数そのものより推論時間で決まります。実用的な毎秒検出回数はおよそ 1000 を推論時間（ミリ秒）で割った値で、これを全カメラで共有します。' } },
         { '@type': 'Question', name: '顔認識やナンバープレート認識に Frigate+ は必要ですか？', acceptedAnswer: { '@type': 'Answer', text: 'いいえ。顔認識とナンバープレート認識は契約なしでローカル動作します。Frigate+ は年額 50 ドルで最大 12 個のファインチューニング済みモデルを含み、追加は 1 回 5 ドルです。' } },
-        { '@type': 'Question', name: 'Proxmox の LXC コンテナで Frigate を動かせますか？', acceptedAnswer: { '@type': 'Answer', text: 'いいえ。Proxmox LXC は明確に非対応です。代わりに QEMU 仮想マシンを使ってください。iGPU、Coral、Hailo モジュールのパススルーは LXC 上で一見動作しても、サポート不能な形で破綻することがあります。' } },
+        { '@type': 'Question', name: 'Proxmox の LXC コンテナで Frigate を動かせますか？', acceptedAnswer: { '@type': 'Answer', text: '可能ですが、Frigateは公式にはサポートしていません。iGPU、Coral、HailoをLXCとDockerの両方に通すのは難しいことがあるため、公式ドキュメントはProxmoxではQEMU仮想マシンを推奨しています。' } },
       ],
     },
   },
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-zh.webp',
     title: 'Frigate NVR 搭建指南：检测器、区域与 Home Assistant（2026）',
-    seoTitle: 'Frigate NVR 2026：检测器选择与 Home Assistant 集成',
+    seoTitle: 'Frigate NVR 教程 2026：检测器与 HA 集成',
     intro:
-      'Frigate 是一款开源网络录像机，在你自己的硬件上运行 AI 目标检测，并把每一次检测结果以实体形式交给 Home Assistant。本指南覆盖 2026 年的检测器选择（Google Coral 已不再是默认答案）、摄像头码流设置、一份可直接运行的 config.yml、真正能消除误报的区域配置、Home Assistant 集成，以及 0.16 与 0.17 带来的变化。',
+      'Frigate 是一款开源网络录像机，在你自己的硬件上运行 AI 目标检测，并把每次检测结果交给 Home Assistant。本教程介绍检测器选择、摄像头码流设置、0.18 格式的 config.yml、减少误报的区域设置、Home Assistant 集成，以及 Frigate 0.18 的变化。',
     metaDescription:
-      'Frigate 0.17.2 在本地完成 AI 检测，无云端、无订阅。官方文档已不再推荐新装机选用 Coral——本文说明应该改选哪种检测器。',
+      'Frigate 0.18.4 在你自己的硬件上做 AI 检测。本教程讲解检测器怎么选、适用于 0.18 的 config.yml、Home Assistant 集成，以及重要的安全修复。',
     twitterDescription:
-      'Frigate NVR 实操搭建指南：2026 年检测器选择、摄像头码流设置、可运行的 config.yml、区域调优与 Home Assistant 集成。',
+      'Frigate NVR 搭建教程：检测器选择、摄像头码流、0.18 版 config.yml、区域调优与 Home Assistant 集成。',
     readTime: '阅读约16分钟',
     educationalLevel: 'Intermediate',
     audience: '使用 Frigate 自建 AI 摄像头系统的 Home Assistant 用户',
@@ -2241,20 +2337,20 @@ cameras:
       'frigate 区域 误报',
     ],
     leadAnswerBlock:
-      '**Frigate 是一款开源 NVR，在本地对摄像头码流运行 AI 目标检测，并把每一次检测结果作为实体暴露给 Home Assistant。** 截至 Frigate 0.17.2，新装机的推荐起点是运行 OpenVINO 检测器的 Intel 核显，而不是 Google Coral。',
+      '**Frigate 是一款开源 NVR，在本地对摄像头画面做 AI 目标检测，并把每次检测作为实体提供给 Home Assistant。** 当前版本是 Frigate 0.18.4（2026 年 12 月 6 日），包含一项严重安全漏洞的修复。新装机建议从 Intel 核显加 OpenVINO 检测器开始，而不是 Google Coral。',
     quickAnswerTop: {
       zh: {
         question: '如何搭建 Frigate NVR 并接入 Home Assistant？',
         answer:
           '用 Docker 运行 Frigate，在 config.yml 中把检测指向每台摄像头的低分辨率子码流、把录像指向主码流。按硬件选择检测器（Intel 核显用 OpenVINO，NVIDIA 显卡用 ONNX，或使用 Hailo-8 模块），然后在 Home Assistant 中安装 Frigate 集成。Home Assistant 必须先配置好 MQTT 集成——这是首次搭建时最常被忽略的一步。',
         bullets: [
-          'Frigate 0.17.2 是当前稳定版（2026 年 6 月 28 日发布）',
+          '当前稳定版为 Frigate 0.18.4（2026 年 12 月 6 日），修复了一个严重安全漏洞',
           '检测用 1280x720 / 5 fps，录像用主码流 15 fps',
           'Frigate 已不再推荐新装机使用 Google Coral',
-          'Intel Arc A750 跑 YOLOv9-320 约 8 ms，Intel UHD 730 核显约 14 ms',
+          'Frigate 公布的数据：Intel UHD 730 核显运行 YOLOv9-tiny 约 14 ms',
           'Home Assistant 集成以 MQTT 集成为前提',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2263,7 +2359,7 @@ cameras:
       { label: '该买哪种检测器', anchor: 'detector' },
       { label: '服务器硬件与内存', anchor: 'server-hardware' },
       { label: '摄像头码流设置', anchor: 'cameras' },
-      { label: '安装 Frigate', anchor: 'install' },
+      { label: '安装 Frigate', anchor: 'install' }, { label: '0.18 有哪些变化', anchor: 'upgrade-018' },
       { label: '可运行的 config.yml', anchor: 'config' },
       { label: '区域、遮罩与误报', anchor: 'zones' },
       { label: 'Home Assistant 集成', anchor: 'home-assistant' },
@@ -2277,7 +2373,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Frigate 是一款开源 NVR，在本地对 RTSP 摄像头码流运行 AI 目标检测，并通过 MQTT 把每一次检测结果推送到 Home Assistant，全程无需云服务，也无需订阅。' },
-      { type: 'plain-terms', content: '普通智能摄像头会把视频上传给厂商，由厂商判断画面里有没有人，并为此按月收费。Frigate 把这一步放在你家里的电脑上完成：视频不出家门，没有月费，而且每一次检测都会变成 Home Assistant 可以响应的事件。' },
+      { type: 'plain-terms', content: '很多智能摄像头会把视频发给厂商，由厂商判断画面里有没有人，往往还要按月收费。Frigate 在你家里的电脑上完成这一步。只要不开启联网功能，录像就保存在你自己的硬盘上，软件没有月费，每次检测都能触发 Home Assistant 自动化。' },
     ],
     sections: {
       tldr: {
@@ -2285,9 +2381,9 @@ cameras:
         title: '核心要点',
         isTldr: true,
         content:
-          'Frigate 官方文档现已不建议新装机采用 Google Coral TPU——正是大多数教程仍然第一个推荐的那款加速器。',
+          '很多旧教程仍建议先买 Google Coral TPU，但 Frigate 官方文档已经不再为新装机推荐它。',
         items: [
-          'Frigate 0.17.2（2026 年 6 月 28 日）为当前稳定版；0.18.0 自 2026 年 8 月 8 日起处于测试阶段',
+          '当前稳定版是 Frigate 0.18.4（2026 年 12 月 6 日）；旧版本请尽快升级，它修复了一个严重的身份验证绕过漏洞',
           '先定检测器：运行 OpenVINO 的 Intel 核显是最省钱的可行起点，Hailo-8 或 NVIDIA 显卡可继续向上扩展',
           'Coral 现在是备选方案而非默认选择——仅在功耗是关键约束时才推荐',
           '每台摄像头两路码流：检测用 1280x720 / 5 fps，录像用全分辨率主码流 15 fps',
@@ -2323,7 +2419,7 @@ cameras:
           '**从零开始就买带核显的 Intel 主机并使用 OpenVINO 检测器；追求每瓦最低延迟就上 Hailo-8 模块；机器里已经有 NVIDIA 显卡就用 ONNX 检测器。** Frigate 文档明确指出，除非功耗约束异常严格，否则新装机不再推荐 Coral。',
         items: [
           '主机是第六代及更新的 Intel CPU，就用 **OpenVINO**——核显已经买过了，无需再添硬件。',
-          '机器里已有 NVIDIA 或 AMD 显卡，就用 **ONNX**，Frigate 会自动识别平台。',
+          '机器上已有 NVIDIA 或 AMD 显卡时使用 **ONNX**，NVIDIA 用 `-tensorrt` 镜像，AMD 用 `-rocm` 镜像。',
           '想在 M.2 插槽里以低功耗获得加速器级延迟，就用 **Hailo-8 / Hailo-8L**。',
           'NVIDIA Jetson 板卡专用 **TensorRT**——参见[面向智能家居 AI 的 NVIDIA Jetson Orin Nano 评测](/zh/smart-home/nvidia-jetson-orin-nano-smart-home-review)。',
           '只有在功耗是决定性约束、且你接受模型阵容老化时，才使用 **edgetpu**（Coral）。',
@@ -2331,8 +2427,8 @@ cameras:
         ],
         columns: ['检测器', '硬件', '推理耗时（官方公布）'],
         rows: [
-          { '检测器': 'openvino', '硬件': 'Intel Arc A750', '推理耗时（官方公布）': '约 4 ms MobileNetV2 / 约 8 ms YOLOv9-320' },
-          { '检测器': 'openvino', '硬件': 'Intel NPU', '推理耗时（官方公布）': '约 6 ms MobileNetV2 / 约 11 ms YOLOv9-320' },
+          { '检测器': 'openvino', '硬件': 'Intel Arc A750', '推理耗时（官方公布）': '约 4 ms MobileNetV2 / 约 8 ms YOLO-NAS-320' },
+          { '检测器': 'openvino', '硬件': 'Intel NPU', '推理耗时（官方公布）': '约 6 ms MobileNetV2 / 约 11 ms YOLOv9-s-320' },
           { '检测器': 'openvino', '硬件': 'Intel UHD 730 核显', '推理耗时（官方公布）': '约 10 ms MobileNetV2 / 约 14 ms YOLOv9-tiny' },
           { '检测器': 'hailo8l', '硬件': 'Hailo-8', '推理耗时（官方公布）': '约 6 ms SSD MobileNet / 约 7 ms YOLOv6n' },
           { '检测器': 'hailo8l', '硬件': 'Hailo-8L', '推理耗时（官方公布）': '约 10 ms SSD MobileNet / 约 11 ms YOLOv6n' },
@@ -2341,9 +2437,9 @@ cameras:
           { '检测器': 'onnx', '硬件': 'AMD Radeon 780M', '推理耗时（官方公布）': '约 14 ms YOLOv9-tiny-320' },
           { '检测器': 'zmq', '硬件': 'Apple M3 Pro', '推理耗时（官方公布）': '约 6 ms YOLOv9-tiny-320' },
         ],
-        note: '以上是 Frigate 官方公布的各检测器数据，并非 PromptQuorum 实测。Frigate 还提供 rknn（瑞芯微 NPU）、memryx、synaptics、deepstack 与 degirum 等检测器类型。',
+        note: '数据是 Frigate 按检测器公布的数值，并非 PromptQuorum 实测。Frigate 还支持 rknn（Rockchip）、memryx、synaptics 和 axengine（AXERA）检测器。0.18 版移除了 DeGirum 检测器，并将 DeepStack 标记为弃用。',
         callouts: [
-          { type: 'warning', text: '多数 Frigate 教程仍然以"先买一块 Coral"开场。这个说法早于 0.16 与 0.17 在 OpenVINO、Hailo 和 ONNX 上的工作，Frigate 自己的硬件页面如今已就新装机明确否定了它。' },
+          { type: 'warning', text: '如果某篇教程让你先买 Coral，请看一下发布日期：Frigate 硬件页面已不再为新装机推荐它，除非功耗要求特别严格，或硬件无法使用其他加速器。' },
           { type: 'tip', text: 'Coral 的摄像头承载能力约等于 1000 / inference_speed 帧每秒，由所有摄像头共享。按检测 5 fps 计算，10 ms 的推理预算理论上可覆盖约 20 路码流——但温度降频和 USB 供电限制会削减这个数字。' },
         ],
         snippetBlocks: [
@@ -2356,8 +2452,8 @@ cameras:
         content:
           '**一台 Intel N 系列或酷睿 i 系列小主机，8–16 GB 内存，系统盘用 SSD，录像另配机械硬盘，足以覆盖 4 到 8 路摄像头的典型住宅。** 瓶颈很少出在 CPU，更多是共享内存、磁盘写入寿命，以及你是否要启用语义搜索。',
         items: [
-          '**共享内存（`shm`）：** 默认的 128 MB 只够约两路 720p 摄像头。Frigate 按每路 1280x720 摄像头含日志约 66.63 MB 估算，八路约需 253 MB。',
-          '**显式设置 `--shm-size`：** 多数场景下 `--shm-size=512mb` 是稳妥值；设得过小不会给出明确报错，而是表现为摄像头间歇性掉线。',
+          '**共享内存（`shm`）：** Docker 默认只有 64 MB。按官方文档，两路 720p 检测的摄像头大约需要 210 MB。',
+          '**明确设置 `shm_size`：** 官方 Compose 示例使用 512 MB；可用安装文档里的计算器确定数值。出现 "Bus error" 崩溃往往说明设置得太小。',
           '**三个挂载点：** `/config` 存放 YAML 与数据库，`/media/frigate` 存放片段、录像与导出文件，`/tmp/cache` 存放处理中的分段。',
           '**录像写入机械硬盘：** 持续写入会消耗消费级 SSD 的寿命。把 `/media/frigate` 放到机械硬盘，`/tmp/cache` 留在高速存储上。',
           '**AI 功能所需内存：** 语义搜索至少需要 8 GB 与支持 AVX、AVX2 的 CPU；推荐配置是 16 GB 加一块独立显卡。',
@@ -2370,9 +2466,9 @@ cameras:
           { '配置': 'RTX 3050 及以上台式机', '检测器': 'onnx', '适用场景': '一台机器同时跑 Frigate 与本地 LLM' },
           { '配置': 'Raspberry Pi 5', '检测器': 'edgetpu / hailo8l', '适用场景': '1–3 路摄像头，功耗预算紧张' },
         ],
-        note: 'Frigate 支持裸机 Debian 上的 Docker、Home Assistant 加载项、通过 Helm 部署的 Kubernetes、Unraid、群晖与威联通 NAS、ESXi 以及 Apple Silicon 版 macOS。在 Proxmox 上请使用 QEMU 虚拟机——LXC 明确不受支持。',
+        note: '表中的摄像头数量只是粗略的规划估计。Frigate 文档涵盖 Docker、Home Assistant 应用、Kubernetes、Unraid、Synology 和 QNAP NAS、ESXi 以及 Apple Silicon 上的 macOS，并首选在 Debian 裸机上运行 Docker。在 Proxmox 上建议使用 QEMU 虚拟机；LXC 没有官方支持。',
         callouts: [
-          { type: 'warning', text: '在 Proxmox LXC 容器中运行 Frigate 不受支持。把 Coral 或核显直通进 LXC 看似可行，随后会以无人能替你排查的方式失败。请使用虚拟机。' },
+          { type: 'warning', text: 'Frigate 官方不支持在 Proxmox LXC 容器中运行，让 Coral 或核显穿过两层容器可能很麻烦。文档给出的做法是使用 QEMU 虚拟机。' },
           { type: 'practice', text: '如果想用一台机器同时承载 Frigate、Home Assistant 和本地 LLM，请先按 LLM 的需求定型号——参见[适合 Home Assistant 与本地 AI 的小主机推荐](/zh/smart-home/best-mini-pc-home-assistant-local-ai)。' },
           { type: 'tip', text: '凭摄像头数量、码率和保留时长手动估算录像盘容量很麻烦——EncajaKit 的免费[CCTV 存储计算器](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/)可以帮你算出来(该工具本身仅提供西班牙语版本)。' },
         ],
@@ -2381,7 +2477,7 @@ cameras:
         id: 'cameras',
         title: '摄像头该如何为 Frigate 配置？',
         content:
-          '**在摄像头固件里配置两路码流：检测用 1280x720 / 5 fps 子码流，录像用原生分辨率主码流 / 15 fps，两者都用 H.264 且宽高比一致。** Frigate 的检测模型输入是 320x320，因此 4K 检测码流毫无收益，只会大幅推高解码开销。',
+          '**在摄像头固件里设置两路码流：检测用 1280x720、5 fps 的子码流，录像用原生分辨率、15 fps 的主码流，两者都用 H.264 且宽高比一致。** Frigate 只把有运动的区域裁剪出来（通常 320x320）交给模型，所以用 4K 做检测主要是增加解码负担；只有目标在画面中非常小时，更高分辨率才有帮助。',
         numberedItems: [
           '在摄像头固件中把子码流设为 1280x720、5 fps、H.264，I 帧间隔设为 5（每秒一个关键帧）。',
           '把主码流设为摄像头原生分辨率（常见 4 MP 传感器为 2688x1520）、15 fps、H.264，I 帧间隔 30。',
@@ -2396,27 +2492,27 @@ cameras:
           '关于正确暴露 RTSP 与 ONVIF 的摄像头硬件，参见[面向 Frigate 搭建的本地安防摄像头选购指南](/zh/smart-home/best-local-security-cameras-2027)。',
         ],
         callouts: [
-          { type: 'tip', text: '如果车道尽头的目标从来检测不到，原因通常是分辨率而非模型：1280x720 缩放到 320x320 输入后，远处的人只剩下寥寥几个像素。应把该视野拆到第二台摄像头或一路变焦码流，而不是整体提高检测分辨率。' },
-          { type: 'note', text: 'Frigate 只拉取每台摄像头一次，其余客户端都从这份副本读取，因此应让 Home Assistant 指向 Frigate 而非直接指向摄像头。' },
+          { type: 'tip', text: '如果车道远端的目标从来检测不到，多半是它在画面里太小。只为这一台摄像头提高检测分辨率，或为该区域增加一台摄像头或一路变焦码流。' },
+          { type: 'note', text: 'Frigate 只拉取每台摄像头一次，其余客户端都从这份副本读取，因此应让 Home Assistant 指向 Frigate 而非直接指向摄像头。' }, { type: 'warning', text: '拍到人行道、街道、邻居住宅或工作场所的摄像头，可能受个人信息保护法律约束。请让摄像头对准自己的区域，必要时使用摄像头的隐私遮挡，缩短保存时间，并了解当地规定。本文不构成法律意见。' },
         ],
       },
       install: {
         id: 'install',
         title: '如何安装 Frigate？',
         content:
-          '**想走官方支持的路线，就在裸机 Debian 主机上用 Docker Compose；愿意用控制力换一键安装，就用 Home Assistant 加载项。** 两者需要同样的 config.yml 和同一个 MQTT broker。',
+          '**Frigate 推荐的方式是在 Debian 裸机上用 Docker Compose；想要更简单的安装，可以用 Home Assistant 应用（原加载项），但可控性较低。** 两者使用同一个 config.yml。',
         numberedItems: [
           '在 Debian 系主机上安装 Docker，并创建 `/config` 与 `/media/frigate` 目录。',
           '先写一份只含一台摄像头、不含检测器配置块的最小 `config.yml`，让 Frigate 以默认值启动并确认码流可用。',
           '启动容器时显式设置 `shm_size`，并挂载对应设备：Intel 用 `/dev/dri`，NVIDIA 用 GPU 运行时，Hailo 用 `/dev/hailo0`。',
-          '打开 Web 界面，确认摄像头画面、检测 FPS 以及系统页面显示的推理耗时。',
+          '在 8971 端口打开网页界面，用首次启动时容器日志中打印的管理员密码登录并修改密码，然后在系统页面检查画面和推理速度。',
           '加入真正的 `detectors` 配置块并重启，确认推理耗时降到该硬件的官方公布水平。',
           '在 `config.yml` 中配置 MQTT broker，随后在 Home Assistant 中添加 Frigate 集成。',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -2437,8 +2533,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: '把镜像标签固定到具体版本，不要用 `stable`。Frigate 的配置结构在小版本之间会变化，在 0.17 到 0.18 的分界上执行无人值守的 `docker compose pull`，可能留下一个拒绝加载现有 YAML 的容器。' },
-          { type: 'practice', text: '先跑通一台摄像头再加其余。几乎每一个"Frigate 坏了"的求助帖最后都落在某一台摄像头的子码流 URL 上，而配置里只有一条记录时这要好查得多。' },
+          { type: 'warning', text: '把镜像固定到具体版本，并有计划地升级：先备份 config.yml 和 frigate.db，阅读发布说明，再修改标签。安全修复以小版本发布，不要一直停在旧版本上。切勿把不需要认证的 5000 端口暴露到互联网。' },
+          { type: 'practice', text: '先只接一台摄像头。配置里只有一项时，子码流地址写错很容易发现。' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'Frigate 0.18 改了什么，为什么要升级到 0.18.4？',
+        content:
+          '**Frigate 0.18.0 于 2026 年 9 月 12 日发布；请安装 0.18.4（2026 年 12 月 6 日），它修复了项目评为严重的安全漏洞。** 如果还在用 0.17，请先备份，然后尽快升级。',
+        items: [
+          '**安全：** 0.18.4 修复了一个身份验证绕过漏洞，未登录的请求可借此创建管理员账户；公告称 0.17.0 起的版本受影响。',
+          '**此前的修复：** 0.18.3 修复了 0.18.0 至 0.18.2 中的 nginx 远程代码执行漏洞（CVE-2026-123007）。',
+          '**设置界面与配置文件：** 几乎全部配置都能在浏览器中修改，命名的配置文件可免重启切换摄像头设置。',
+          '**配置格式变化：** 区域和遮罩改用带 `enabled` 和 `friendly_name` 的新格式；Frigate 会尝试自动迁移旧配置。',
+          '**快照：** 硬盘上只保存无标注的 WebP 文件；带标注的 JPEG 按需通过 API 生成。',
+          '**硬件：** 移除 DeGirum 检测器，DeepStack 弃用，Intel 显卡统计需要 Linux 内核 6.5 或更新版本。',
+        ],
+        callouts: [
+          { type: 'warning', text: '升级前先复制 config.yml，停止 Frigate 后复制 frigate.db。如果自动迁移失败，可能需要手动修改区域和遮罩。' },
         ],
       },
       config: {
@@ -2470,17 +2583,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -2494,22 +2614,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1` 与 `subtype=0` 是大华/Amcrest 系列区分子码流与主码流的写法；Reolink 使用 `h264Preview_01_sub` 与 `h264Preview_01_main`。',
-          '`retain.mode: motion` 只在有移动的时段保留连续录像，是节省存储的最大杠杆。',
+          '`subtype=1` 和 `subtype=0` 是 Dahua/Amcrest 对子码流和主码流的写法。对很多 Reolink 摄像头，官方文档推荐通过 go2rtc 使用 HTTP-FLV 码流。',
+          '`record.motion.days` 将有运动的录像保留指定天数；`alerts` 和 `detections` 分别设置回看项目的保留时间。',
           '`review.alerts.required_zones` 可以避免公共道路上的车辆把你的手机吵醒。',
-          'Frigate 0.17 加入了完整的界面化配置，因此上述大部分内容现在可以在 Web 界面里编辑，无需手写。',
+          'Frigate 0.18 增加了完整的设置界面，大部分配置都能在网页上修改，手写 YAML 依然可用。',
         ],
         callouts: [
-          { type: 'tip', text: 'Frigate 0.17 还引入了 Profiles——具名的配置覆盖，切换时无需重启容器。做一个扩大 required_zones 的"有客来访"配置，比每周手改两次 YAML 实用得多。' },
+          { type: 'tip', text: 'Frigate 0.18 还加入了配置文件（Profiles）：可在界面或通过 MQTT 切换的命名覆盖配置，无需重启。做一个“家有客人”的配置，比每周改两次 YAML 省事。' },
         ],
       },
       zones: {
         id: 'zones',
         title: '区域和遮罩是如何消除误报的？',
         content:
-          '**区域筛选哪些检测值得关注；移动遮罩则让 Frigate 根本不去看某块画面。目标真实但你不关心时用区域，移动本身根本不是目标时用遮罩。** 区域内的存在判定基于检测框的底部中心点，因此区域必须覆盖脚或车轮所在的地面，而不是头部所在的高度。',
+          '**区域用来筛选哪些检测重要；运动遮罩则让 Frigate 在决定是否运行检测时忽略某块区域的运动。目标真实存在但无关紧要时用区域，运动本身并不是目标时用运动遮罩。** 是否处于区域内以检测框底边中点判断，因此区域要覆盖脚或车轮所在的地面，而不是头部位置。',
         items: [
-          '**移动遮罩：** 用于时间戳水印、晃动的树木、旗帜。Frigate 在该区域不会运行检测，适合那些永远不会是关注目标的移动。',
+          '**运动遮罩：** 在决定是否运行检测时忽略该区域的运动，例如时间戳、天空或旗帜。那里的目标仍可能被检测到，所以它不是隐私遮挡。',
           '**目标过滤遮罩：** 在特定区域屏蔽特定标签，例如始终被识别为 `car` 的邻居停放车辆。',
           '**区域配合 `required_zones`：** 目标确实是人，但人行道上的人不构成警报。这才是应对行人流量的正确做法。',
           '**`loitering_time`：** 要求目标在区域内停留 N 秒——沿小路走上来的快递员符合条件，路过的行人不符合。',
@@ -2522,10 +2642,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: '把区域画在画面上半部分毫无作用。存在判定基于检测框的底部中心点——请把区域画在地面上。' },
-          { type: 'insight', text: '误报几乎从来不是模型质量问题。在典型住宅安装中，区域与 required_zones 消除的噪声远多于任何一次检测器升级。' },
+          { type: 'insight', text: '很多烦人的通知其实是在你不关心的位置上做出的正确检测。用区域和 required_zones 就能解决，不需要换硬件。' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: '在 Frigate 中，移动遮罩会完全停止某一区域的检测运算，而区域配合 required_zones 则让检测照常运行，只限制哪些检测被允许触发警报。' },
+          { type: 'one-sentence', text: '在 Frigate 中，运动遮罩让系统在决定是否运行检测时忽略某区域的运动，而区域配合 required_zones 则限制哪些检测可以触发通知。' },
         ],
       },
       homeAssistant: {
@@ -2534,9 +2654,9 @@ cameras:
         content:
           '**先在 Home Assistant 中配置 MQTT 集成，把 Frigate 指向同一个 broker，然后再安装 Frigate 集成——它会按摄像头和区域生成 camera、image、sensor、switch 与 binary_sensor 实体。** 若未事先配置 MQTT，集成能装上却什么也不会生成。',
         numberedItems: [
-          '部署一个 MQTT broker（通常选 Mosquitto 加载项），并在 Home Assistant 中添加 MQTT 集成。',
+          '安装 MQTT 代理（通常用 Mosquitto 应用），并在 Home Assistant 中添加 MQTT 集成。',
           '把 Frigate config.yml 的 `mqtt` 块指向同一个 broker，并使用独立的用户名和密码。',
-          '通过 HACS 或作为核心集成安装 Frigate 集成，并指向 Frigate 主机。',
+          '通过 HACS 安装 Frigate 集成，重启 Home Assistant，在“设备与服务”中添加它并填写 Frigate 地址（Frigate 在另一台机器上时用需要认证的 8971 端口）。',
           '启用 Media Source 集成，使录像与快照出现在媒体浏览器中。',
           '把自动化建立在按区域的二元传感器上，而不是按摄像头的传感器上。',
         ],
@@ -2547,12 +2667,12 @@ cameras:
           { '实体类型': 'camera', '你会得到什么': '由 Frigate 8554 端口转发提供的实时码流实体', '适合用来做什么': '仪表板卡片与投屏；让 Home Assistant 指向这里而非摄像头，可以避免对摄像头的第二次连接' },
           { '实体类型': 'image', '你会得到什么': '每台摄像头最近一次检测目标的快照', '适合用来做什么': '给手机通知附上图片，无需手工调用快照 API' },
           { '实体类型': 'sensor', '你会得到什么': '按区域与按摄像头的目标计数，以及检测器和进程的性能数据', '适合用来做什么': '在室逻辑与系统健康仪表板——这里的推理耗时是检测器回退到 CPU 的早期预警' },
-          { '实体类型': 'switch', '你会得到什么': '每台摄像头的检测、录像与快照开关', '适合用来做什么': '隐私类自动化，例如在到家判定成立时关闭室内检测' },
+          { '实体类型': 'switch', '你会得到什么': '每台摄像头的检测、录像与快照开关', '适合用来做什么': '隐私类自动化，例如有人在家时关闭室内检测和录像' },
         ],
-        note: '该集成还提供 camera.turn_on 与 camera.turn_off 动作，支持使用不同 MQTT 配置的多台 Frigate 服务器，并允许用 Jinja2 覆盖 RTSP URL 模板。',
+        note: '该集成还支持 camera.turn_on 和 camera.turn_off 动作、多台 Frigate 服务器（每台需要独立的 MQTT topic_prefix 和 client_id），并可用 Jinja2 模板覆盖 RTSP 地址。如果 8971 端口连不上，请检查 TLS：Home Assistant 不接受 Frigate 默认的自签名证书。',
         callouts: [
           { type: 'warning', text: '如果 Frigate 集成装好了却一个实体也没有，原因几乎总是 MQTT：要么 Home Assistant 从未添加 MQTT 集成，要么 Frigate 与 Home Assistant 连到了两个不同的 broker。' },
-          { type: 'practice', text: '用区域二元传感器加上目标标签条件来触发自动化。单纯的摄像头移动传感器会在下雨时误触发，而 `binary_sensor.driveway_driveway_apron_person` 不会。' },
+          { type: 'practice', text: '用特定区域、特定目标类别的占用传感器来触发自动化，而不是用摄像头的原始运动信号，后者下雨和有影子时也会触发。' },
         ],
       },
       aiFeatures: {
@@ -2565,11 +2685,11 @@ cameras:
           '**嵌入模型：** 默认使用 Jina CLIP V1；`small` 为量化版本，可在 CPU 上可用地运行，`large` 在有显卡时会调用显卡。',
           '**Jina CLIP V2** 支持 89 种语言而非仅英语，但 Frigate 记录其提升约 3%，代价是显著更高的内存占用与推理耗时，且不建议用 CPU 推理。',
           '**重建索引需手动：** 启用语义搜索不会索引已有目标。请使用界面上的"Reindex"按钮或设置 `reindex: True`，并预期期间 CPU 负载较高。',
-          '**人脸识别与车牌识别** 在本地运行且无需订阅，Frigate+ 模型可以提升效率。',
-          '**GenAI 描述：** 0.17 增加了多服务商支持和专门的 llama.cpp 集成，描述可以由你自己硬件上的模型生成——参见[在 Home Assistant 中使用本地 LLM 做自动化](/zh/smart-home/ai-automations-local-llm)。',
+          '**人脸识别与车牌识别** 在本地运行且无需订阅，Frigate+ 模型可以提升效率。人脸属于生物识别信息，车牌可用于识别个人；对家庭成员以外的人使用前请先了解法律规定。本文不构成法律意见。',
+          '**GenAI 描述与聊天：** 0.18 可以配置多个服务商，包括在自己硬件上运行的 llama.cpp，还新增了聊天界面。使用云端服务商时，你发送的图片会传给对方。参见[在 Home Assistant 中用本地 LLM 做自动化](/zh/smart-home/ai-automations-local-llm)。',
         ],
         callouts: [
-          { type: 'tip', text: '在积累满一年的片段之前就把语义搜索打开。在没有显卡的小主机上给 20 万个跟踪目标重建索引，是一个通宵的活。' },
+          { type: 'tip', text: '尽早开启语义搜索。Frigate 不会自动给旧目标建索引，在没有独显的迷你主机上重建很长的历史记录会花很久。' },
           { type: 'note', text: 'Frigate 0.16 增加了语义搜索触发器——当被跟踪目标匹配上已保存的图片或描述时即触发动作。这是从"检索录像"迈向"按录像含义做自动化"的桥梁。' },
         ],
       },
@@ -2598,45 +2718,45 @@ cameras:
           ],
         },
         items: [
-          'Frigate+ 基础模型已更新至 2026.0，基于 YOLOv9，新增了 `lawnmower`、`heron` 等候选标签。',
+          'Frigate+ 每年发布两次新的基础模型，支持的标签包括 `package`、`license_plate` 和快递公司标志。',
           '目前还不能添加任意自定义标签，训练仅限于 Frigate 支持的标签集合。',
           '人脸识别与车牌识别不需要订阅。',
         ],
         callouts: [
-          { type: 'insight', text: '在调好区域之前就订阅，是花掉 $50 却看不到改善的最常见方式。微调模型让正确的检测更可靠，但不会让一个被正确识别的行人不再是行人。' },
+          { type: 'insight', text: '订阅之前先把区域调好。微调模型能让检测更准确，但不会让一个被正确识别的路人变得与你无关。' },
         ],
       },
       cost: {
         id: 'cost',
         title: '与订阅制摄像头相比成本如何？',
         content:
-          '**Frigate 把按摄像头计费的云端月租，换成了一次性、且不随摄像头数量增长的硬件支出。** 只要超过两台摄像头，通常在第一年内就能回本。',
+          '**Frigate 用一次性的硬件支出取代持续的云服务费，软件也不按摄像头数量收费。** 是否省钱取决于摄像头数量、你对比的套餐以及手头已有的硬件。',
         columns: ['维度', '云端摄像头服务', 'Frigate'],
         rows: [
           { '维度': '持续费用', '云端摄像头服务': '按月，且常按摄像头计费', 'Frigate': '无' },
           { '维度': '前期投入', '云端摄像头服务': '仅摄像头', 'Frigate': '主机 + 检测器 + 存储' },
           { '维度': 'AI 检测', '云端摄像头服务': '厂商云端', 'Frigate': '本地（OpenVINO/Hailo/ONNX）' },
           { '维度': '录像存放位置', '云端摄像头服务': '厂商数据中心', 'Frigate': '你自己的硬盘' },
-          { '维度': '断网时', '云端摄像头服务': '功能降级或不可用', 'Frigate': '局域网内完全可用' },
+          { '维度': '断网时', '云端摄像头服务': '功能降级或不可用', 'Frigate': '本地检测和录像继续运行' },
           { '维度': '功能被取消的风险', '云端摄像头服务': '厂商可随时改套餐', 'Frigate': '你在用的版本会一直可用' },
         ],
         note: '在 Frigate 里加一台摄像头，只花摄像头的钱。在订阅服务里加一台，通常是摄像头的钱再加账单上多一行——差距正是在这里拉开的。另见[不依赖订阅的智能家居方案](/zh/smart-home/smart-home-without-subscriptions)。',
         callouts: [
-          { type: 'note', text: '电费也要如实计算：一台长期运行的小主机加硬盘约 15–30 W。按五年算是一笔真金白银，但仍然明显低于多数多摄像头云端套餐。' },
+          { type: 'note', text: '电费也要算上：按粗略估计（并非我们实测），一台常开的迷你主机加硬盘约 15–30 W。' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: '搭建 Frigate 时的常见错误',
         content:
-          '**Frigate 搭建失败的绝大多数情况归结为五个错误，其中只有一个与硬件有关。**',
+          '**有六个错误常让 Frigate 出问题，大多是配置问题而不是硬件问题。**',
         items: [
-          '**在主码流上做检测：** 把 `detect` 角色指向 4K 码流会让解码开销成倍上升，而精度毫无提升，因为模型输入只有 320x320。始终在子码流上检测、在主码流上录像。',
-          '**`shm_size` 保持默认：** 128 MB 只够约两路 720p 摄像头。多出来的摄像头会间歇性掉线且没有明显报错。设成 `--shm-size=512mb` 就不用再管了。',
+          '**在主码流上做检测：** 把 `detect` 角色指向 4K 码流会让解码开销成倍增加，收益通常很小。检测用子码流，录像用主码流。',
+          '**`shm_size` 保持默认：** Docker 只给 64 MB，而两路 720p 摄像头大约需要 210 MB。请明确设置，例如 512 MB。',
           '**在 MQTT 之前安装 Home Assistant 集成：** 集成会顺利装上，然后什么也不生成。请先配置好 Home Assistant 的 MQTT 集成和 Frigate 的 `mqtt` 块，并指向同一个 broker。',
           '**靠换检测器来解决误报：** 人行道上的行人是正确的检测结果。解决办法是配合 `required_zones` 与 `loitering_time` 的区域，而不是更快的加速器或付费模型。',
-          '**把录像写到系统 SSD 上：** 持续的视频写入会迅速消耗消费级 SSD 的寿命。把 `/media/frigate` 放到机械硬盘，`/tmp/cache` 保持高速，并设置 `retain.mode: motion`。',
-          '**部署在 Proxmox LXC 中：** 设备直通看似可行，随后会以不受支持且无法排查的方式失败。请使用 QEMU 虚拟机。',
+          '**录到系统盘 SSD 上：** 持续写入视频会消耗消费级 SSD 的寿命。把 `/media/frigate` 放在机械硬盘上，`/tmp/cache` 放内存里，只保留有运动的录像。',
+          '**部署在 Proxmox LXC 里：** 官方不支持，设备直通出问题时很难排查。请用 QEMU 虚拟机。',
         ],
       },
       verdict: {
@@ -2662,14 +2782,14 @@ cameras:
         faqs: [
           { q: 'Frigate NVR 是什么？', a: 'Frigate 是一款开源网络录像机，使用 OpenCV 与 TensorFlow 在本地对 IP 摄像头码流运行 AI 目标检测。它按检测到的内容而非单纯的移动来录制片段，并通过 MQTT 发布每一次检测，使 Home Assistant 能够据此自动化。核心软件没有云服务，也没有订阅费。' },
           { q: '2026 年还需要为 Frigate 配 Google Coral TPU 吗？', a: '不需要。Frigate 的硬件文档明确指出，除非功耗要求异常严格，否则新装机不再推荐 Coral。对于新搭建，推荐路径是 Intel 核显上的 OpenVINO 检测器、Hailo-8 模块，或现有 NVIDIA 显卡上的 ONNX 检测器。' },
-          { q: '应该运行哪个版本的 Frigate？', a: '2026 年 6 月 28 日发布的 Frigate 0.17.2 是当前稳定版。0.18.0 自 2026 年 7 月起处于测试阶段，第三个测试版发布于 2026 年 8 月 8 日，因此只有在你能接受小版本之间的配置变动时才使用 0.18。' },
+          { q: '应该运行哪个版本的 Frigate？', a: '请使用 2026 年 12 月 6 日发布的 Frigate 0.18.4。它修复了一个被项目评为严重的身份验证绕过漏洞，安全公告称 0.17.0 起的版本受影响。0.18.3 还修复了 0.18.0 至 0.18.2 中的一个严重 nginx 漏洞。升级前请备份配置和数据库。' },
           { q: 'Frigate 需要多少内存？', a: '仅做目标检测与录像时，8 GB 可以从容运行。启用语义搜索会抬高门槛：Frigate 记录的最低要求是 8 GB，推荐 16 GB 以上并配独立显卡，同时 CPU 需支持 AVX 与 AVX2 指令集。' },
           { q: '为什么路人经过就一直收到 Frigate 警报？', a: '因为那些都是正确的检测。请画一个只覆盖自家地界内地面的区域，把 review.alerts.required_zones 设为该区域，并加上 loitering_time，让路人必须停下来才会触发。存在判定基于检测框底部中心点，所以区域必须覆盖地面。' },
-          { q: '没有互联网连接时 Frigate 还能用吗？', a: '可以。检测、录像、MQTT 与 Home Assistant 自动化全部在局域网内运行。只有从外部远程查看，以及可选的云端 GenAI 服务商需要联网；0.17 还加入了 llama.cpp 集成，描述也可以在本地生成。' },
-          { q: 'Frigate 里的区域和遮罩有什么区别？', a: '移动遮罩会让 Frigate 在该区域完全不运行检测，适合时间戳水印和持续晃动的枝叶。区域则让检测照常运行，只通过 required_zones 限制哪些检测可以触发警报。非目标用遮罩，你不关心的真实目标用区域。' },
-          { q: '一台 Frigate 服务器能带多少路摄像头？', a: '这取决于推理耗时而非摄像头数量本身——可用的每秒检测次数约等于 1000 除以推理耗时（毫秒），并由所有摄像头共享。按每台摄像头检测 5 fps、Intel Arc A750 跑 YOLOv9-320 约 8 ms 计算，典型住宅安装仍有相当大的余量。' },
+          { q: '没有互联网连接时 Frigate 还能用吗？', a: '可以。所需模型下载完成后，检测、录像、MQTT 和 Home Assistant 自动化都在局域网内运行。远程访问、Frigate+ 和云端 GenAI 需要联网。' },
+          { q: 'Frigate 里的区域和遮罩有什么区别？', a: '运动遮罩让 Frigate 在决定是否运行检测时忽略某个区域的运动，例如时间戳；那里的目标仍可能被检测到。区域配合 required_zones 则限制哪些检测会触发通知。非目标的运动用遮罩，只在特定位置才关心的真实目标用区域。' },
+          { q: '一台 Frigate 服务器能带多少路摄像头？', a: '这取决于推理耗时而非摄像头数量本身——可用的每秒检测次数约等于 1000 除以推理耗时（毫秒），并由所有摄像头共享。按每台摄像头检测 5 fps、Intel Arc A750 跑 YOLO-NAS-320 约 8 ms 计算，典型住宅安装仍有相当大的余量。' },
           { q: '人脸识别或车牌识别需要 Frigate+ 吗？', a: '不需要。人脸识别与车牌识别在本地运行且无需订阅，Frigate+ 模型可以提升效率。Frigate+ 每年 $50，包含最多 12 次模型微调，额外微调每次 $5——它适合解决反复出现的错误分类，而不是人行道通行问题。' },
-          { q: '可以在 Proxmox LXC 容器里运行 Frigate 吗？', a: '不可以，Proxmox LXC 明确不受支持。请改用 QEMU 虚拟机。核显、Coral 或 Hailo 模块的直通在 LXC 中可能看似可行，随后会以无法获得支持的方式失败。' },
+          { q: '可以在 Proxmox LXC 容器里运行 Frigate 吗？', a: '可以做到，但 Frigate 官方不支持。由于让核显、Coral 或 Hailo 同时穿过 LXC 和 Docker 可能很麻烦，官方文档建议在 Proxmox 上使用 QEMU 虚拟机。' },
         ],
       },
       relatedReading: {
@@ -2695,8 +2815,8 @@ cameras:
           '**Frigate 区域配置** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones、loitering_time、inertia 默认值与速度估算的前提条件。',
           '**Frigate 语义搜索** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — 内存与 AVX2 要求、Jina CLIP V1 与 V2 的比较、重建索引的行为。',
           '**Frigate Home Assistant 集成** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — MQTT 前置条件与集成生成的实体类型。',
-          '**GitHub 上的 Frigate 版本发布** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — 0.17.x 与 0.18.0 测试版的版本号和发布日期。',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — 订阅价格、包含的微调次数与标签限制。',
+          '**GitHub 上的 Frigate 发布记录** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — 版本号、发布日期和 0.18.0 的不兼容变更。',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — 订阅价格、包含的微调次数与标签限制。', '**Frigate 安全公告** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4) 与 [GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — 两个严重漏洞的受影响版本和修复版本。',
         ],
       },
     },
@@ -2704,13 +2824,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Frigate NVR 搭建指南：检测器、区域与 Home Assistant（2026）',
-      description: 'Frigate 0.17.2 在本地完成 AI 检测，无云端、无订阅。官方文档已不再推荐新装机选用 Coral——本文说明应该改选哪种检测器。',
+      description: 'Frigate 0.18.4 在你自己的硬件上做 AI 检测。本教程讲解检测器怎么选、适用于 0.18 的 config.yml、Home Assistant 集成，以及重要的安全修复。',
       url: 'https://www.promptquorum.com/zh/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'zh',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -2751,34 +2871,34 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'Frigate NVR 是什么？', acceptedAnswer: { '@type': 'Answer', text: 'Frigate 是一款开源网络录像机，使用 OpenCV 与 TensorFlow 在本地对 IP 摄像头码流运行 AI 目标检测。它按检测到的内容而非单纯的移动来录制片段，并通过 MQTT 发布每一次检测，使 Home Assistant 能够据此自动化。' } },
         { '@type': 'Question', name: '2026 年还需要为 Frigate 配 Google Coral TPU 吗？', acceptedAnswer: { '@type': 'Answer', text: '不需要。Frigate 的硬件文档明确指出，除非功耗要求异常严格，否则新装机不再推荐 Coral。推荐路径是 Intel 核显上的 OpenVINO 检测器、Hailo-8 模块，或现有 NVIDIA 显卡上的 ONNX 检测器。' } },
-        { '@type': 'Question', name: '应该运行哪个版本的 Frigate？', acceptedAnswer: { '@type': 'Answer', text: '2026 年 6 月 28 日发布的 Frigate 0.17.2 是当前稳定版。0.18.0 自 2026 年 7 月起处于测试阶段，第三个测试版发布于 2026 年 8 月 8 日。' } },
+        { '@type': 'Question', name: '应该运行哪个版本的 Frigate？', acceptedAnswer: { '@type': 'Answer', text: '请使用 2026 年 12 月 6 日发布的 Frigate 0.18.4。它修复了一个被项目评为严重的身份验证绕过漏洞，安全公告称 0.17.0 起的版本受影响。0.18.3 还修复了 0.18.0 至 0.18.2 中的一个严重 nginx 漏洞。升级前请备份配置和数据库。' } },
         { '@type': 'Question', name: 'Frigate 需要多少内存？', acceptedAnswer: { '@type': 'Answer', text: '仅做目标检测与录像时，8 GB 可以从容运行。启用语义搜索时，Frigate 记录的最低要求是 8 GB，推荐 16 GB 以上并配独立显卡，同时 CPU 需支持 AVX 与 AVX2 指令集。' } },
         { '@type': 'Question', name: '为什么路人经过就一直收到 Frigate 警报？', acceptedAnswer: { '@type': 'Answer', text: '因为那些都是正确的检测。请画一个只覆盖自家地界内地面的区域，把 review.alerts.required_zones 设为该区域，并加上 loitering_time。存在判定基于检测框底部中心点，所以区域必须覆盖地面。' } },
-        { '@type': 'Question', name: '没有互联网连接时 Frigate 还能用吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。检测、录像、MQTT 与 Home Assistant 自动化全部在局域网内运行。只有从外部远程查看，以及可选的云端 GenAI 服务商需要联网。' } },
-        { '@type': 'Question', name: 'Frigate 里的区域和遮罩有什么区别？', acceptedAnswer: { '@type': 'Answer', text: '移动遮罩会让 Frigate 在该区域完全不运行检测。区域则让检测照常运行，只通过 required_zones 限制哪些检测可以触发警报。' } },
+        { '@type': 'Question', name: '没有互联网连接时 Frigate 还能用吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。所需模型下载完成后，检测、录像、MQTT 和 Home Assistant 自动化都在局域网内运行。远程访问、Frigate+ 和云端 GenAI 需要联网。' } },
+        { '@type': 'Question', name: 'Frigate 里的区域和遮罩有什么区别？', acceptedAnswer: { '@type': 'Answer', text: '运动遮罩让 Frigate 在决定是否运行检测时忽略某个区域的运动，例如时间戳；那里的目标仍可能被检测到。区域配合 required_zones 则限制哪些检测会触发通知。非目标的运动用遮罩，只在特定位置才关心的真实目标用区域。' } },
         { '@type': 'Question', name: '一台 Frigate 服务器能带多少路摄像头？', acceptedAnswer: { '@type': 'Answer', text: '这取决于推理耗时而非摄像头数量本身：可用的每秒检测次数约等于 1000 除以推理耗时（毫秒），并由所有摄像头共享。' } },
         { '@type': 'Question', name: '人脸识别或车牌识别需要 Frigate+ 吗？', acceptedAnswer: { '@type': 'Answer', text: '不需要。人脸识别与车牌识别在本地运行且无需订阅。Frigate+ 每年 $50，包含最多 12 次模型微调，额外微调每次 $5。' } },
-        { '@type': 'Question', name: '可以在 Proxmox LXC 容器里运行 Frigate 吗？', acceptedAnswer: { '@type': 'Answer', text: '不可以，Proxmox LXC 明确不受支持。请改用 QEMU 虚拟机。核显、Coral 或 Hailo 模块的直通在 LXC 中可能看似可行，随后会以无法获得支持的方式失败。' } },
+        { '@type': 'Question', name: '可以在 Proxmox LXC 容器里运行 Frigate 吗？', acceptedAnswer: { '@type': 'Answer', text: '可以做到，但 Frigate 官方不支持。由于让核显、Coral 或 Hailo 同时穿过 LXC 和 Docker 可能很麻烦，官方文档建议在 Proxmox 上使用 QEMU 虚拟机。' } },
       ],
     },
   },
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-es.webp',
     title: 'Configurar Frigate NVR: detectores, zonas y Home Assistant (2026)',
     seoTitle: 'Frigate NVR 2026: detector, zonas y Home Assistant',
     intro:
-      'Frigate es un grabador de vídeo en red de código abierto que ejecuta detección de objetos con IA en tu propio hardware y entrega cada detección a Home Assistant como una entidad. Esta guía cubre la elección del detector en 2026 —donde Google Coral ya no es la respuesta por defecto—, los ajustes de flujo de las cámaras, un config.yml funcional, las zonas que realmente eliminan las falsas alertas, la integración con Home Assistant y lo que cambió en 0.16 y 0.17.',
+      'Frigate es un grabador de video en red de código abierto que ejecuta la detección de objetos con IA en tu propio hardware y entrega cada detección a Home Assistant. Esta guía cubre la elección del detector, los flujos de las cámaras, un config.yml en el formato 0.18, zonas contra falsas alertas, la integración con Home Assistant y los cambios de Frigate 0.18.',
     metaDescription:
-      'Frigate 0.17.2 detecta con IA en local, sin nube ni suscripción. La documentación ya no recomienda Coral en instalaciones nuevas: qué detector elegir.',
+      'Frigate 0.18.4 detecta con IA en tu propio equipo: qué detector elegir, config.yml para la 0.18, integración con Home Assistant y parches de seguridad.',
     twitterDescription:
-      'Guía práctica para montar Frigate NVR: qué detector comprar en 2026, ajustes de flujo de cámara, un config.yml funcional, zonas y la integración con Home Assistant.',
+      'Configura Frigate NVR: elección del detector, flujos de cámara, config.yml para la 0.18, zonas e integración con Home Assistant.',
     readTime: '16 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios de Home Assistant que montan un sistema de cámaras con IA autoalojado con Frigate',
@@ -2791,20 +2911,20 @@ cameras:
       'frigate zonas falsas alertas',
     ],
     leadAnswerBlock:
-      '**Frigate es un NVR de código abierto que ejecuta detección de objetos con IA localmente sobre los flujos de tus cámaras y expone cada detección a Home Assistant como una entidad.** Desde Frigate 0.17.2, el punto de partida recomendado para una instalación nueva es una iGPU Intel con el detector OpenVINO, no un Google Coral.',
+      '**Frigate es un NVR de código abierto que ejecuta la detección de objetos con IA en local sobre tus cámaras y expone cada detección a Home Assistant.** La versión actual es Frigate 0.18.4 (6 de diciembre de 2026), que incluye un parche de seguridad crítico. Para una instalación nueva, empieza con una iGPU Intel y el detector OpenVINO en lugar de un Google Coral.',
     quickAnswerTop: {
       es: {
         question: '¿Cómo se configura Frigate NVR con Home Assistant?',
         answer:
           'Ejecuta Frigate en Docker con un config.yml que apunte al subflujo de baja resolución de cada cámara para la detección y a su flujo principal para la grabación. Elige un detector compatible con tu hardware (OpenVINO en una iGPU Intel, ONNX en una GPU NVIDIA o un módulo Hailo-8) y después instala la integración Frigate en Home Assistant. Home Assistant necesita la integración MQTT configurada antes: ese es el paso que casi todas las primeras instalaciones se saltan.',
         bullets: [
-          'Frigate 0.17.2 es la versión estable actual (28 de junio de 2026)',
+          'Frigate 0.18.4 (6 de diciembre de 2026) es la versión estable actual y corrige un fallo crítico',
           'Detecta en 1280x720 a 5 fps; graba el flujo principal a 15 fps',
           'Frigate ya no recomienda Google Coral para instalaciones nuevas',
-          'Intel Arc A750: unos 8 ms en YOLOv9-320; iGPU Intel UHD 730: unos 14 ms',
+          'Frigate publica unos 14 ms para YOLOv9-tiny en una iGPU Intel UHD 730',
           'La integración de Home Assistant exige antes la integración MQTT',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2813,7 +2933,7 @@ cameras:
       { label: 'Qué detector comprar', anchor: 'detector' },
       { label: 'Hardware del servidor y RAM', anchor: 'server-hardware' },
       { label: 'Ajustes de flujo de cámara', anchor: 'cameras' },
-      { label: 'Instalar Frigate', anchor: 'install' },
+      { label: 'Instalar Frigate', anchor: 'install' }, { label: 'Novedades de 0.18', anchor: 'upgrade-018' },
       { label: 'Un config.yml funcional', anchor: 'config' },
       { label: 'Zonas, máscaras y falsas alertas', anchor: 'zones' },
       { label: 'Integración con Home Assistant', anchor: 'home-assistant' },
@@ -2827,7 +2947,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Frigate es un NVR de código abierto que ejecuta detección de objetos con IA localmente sobre flujos RTSP de cámara y publica cada detección en Home Assistant mediante MQTT, sin servicio en la nube ni suscripción.' },
-      { type: 'plain-terms', content: 'Una cámara inteligente normal envía el vídeo a una empresa, que decide si ha visto a una persona y te cobra cada mes por ello. Frigate hace ese paso en un equipo de tu casa: el vídeo no sale, no hay cuota mensual y cada detección se convierte en algo sobre lo que Home Assistant puede actuar.' },
+      { type: 'plain-terms', content: 'Muchas cámaras inteligentes envían el video a una empresa que decide si vio a una persona y a menudo cobra una cuota mensual. Frigate hace ese paso en un equipo de tu casa. Las grabaciones se guardan en tu disco mientras no actives una función en línea, el software no tiene cuota mensual y Home Assistant puede reaccionar a cada detección.' },
     ],
     sections: {
       tldr: {
@@ -2835,9 +2955,9 @@ cameras:
         title: 'Puntos clave',
         isTldr: true,
         content:
-          'La propia documentación de Frigate ya desaconseja el TPU Google Coral en instalaciones nuevas: precisamente el acelerador que la mayoría de guías te sigue diciendo que compres primero.',
+          'La documentación de Frigate ya no recomienda el TPU Google Coral para instalaciones nuevas, aunque muchas guías antiguas lo siguen aconsejando primero.',
         items: [
-          'Frigate 0.17.2 (28 de junio de 2026) es la versión estable actual; 0.18.0 está en beta desde el 8 de agosto de 2026',
+          'Frigate 0.18.4 (6 de diciembre de 2026) es la versión estable actual; actualiza las instalaciones antiguas porque corrige una omisión crítica de la autenticación',
           'Primero el detector: una iGPU Intel con el detector OpenVINO es el arranque solvente más barato; Hailo-8 o una GPU NVIDIA escalan más',
           'Coral es ahora la alternativa de reserva, no la opción por defecto: solo se recomienda cuando el consumo es la restricción determinante',
           'Dos flujos por cámara: 1280x720 a 5 fps para detectar y el flujo principal a resolución completa a 15 fps para grabar',
@@ -2873,7 +2993,7 @@ cameras:
           '**Compra un equipo Intel con iGPU y usa el detector OpenVINO si partes de cero; un módulo Hailo-8 si necesitas la latencia más baja por vatio; el detector ONNX si la máquina ya tiene una GPU NVIDIA.** La documentación de Frigate indica que Coral ya no se recomienda en instalaciones nuevas, salvo cuando el consumo es una restricción inusualmente estricta.',
         items: [
           'Usa **OpenVINO** si el equipo tiene una CPU Intel de sexta generación o posterior: la iGPU ya está pagada y no requiere hardware adicional.',
-          'Usa **ONNX** si la máquina ya tiene una GPU NVIDIA o AMD; Frigate detecta la plataforma automáticamente.',
+          'Usa **ONNX** si el equipo ya tiene una GPU NVIDIA o AMD, con la imagen `-tensorrt` para NVIDIA o `-rocm` para AMD.',
           'Usa **Hailo-8 / Hailo-8L** si quieres latencia de acelerador en una ranura M.2 con bajo consumo.',
           'Usa **TensorRT** específicamente en placas NVIDIA Jetson: consulta [la reseña del NVIDIA Jetson Orin Nano para IA doméstica](/es/smart-home/nvidia-jetson-orin-nano-smart-home-review).',
           'Usa **edgetpu** (Coral) solo cuando los vatios sean la restricción determinante y aceptes una gama de modelos que envejece.',
@@ -2881,8 +3001,8 @@ cameras:
         ],
         columns: ['Detector', 'Hardware', 'Inferencia (publicada)'],
         rows: [
-          { 'Detector': 'openvino', 'Hardware': 'Intel Arc A750', 'Inferencia (publicada)': '~4 ms MobileNetV2 / ~8 ms YOLOv9-320' },
-          { 'Detector': 'openvino', 'Hardware': 'Intel NPU', 'Inferencia (publicada)': '~6 ms MobileNetV2 / ~11 ms YOLOv9-320' },
+          { 'Detector': 'openvino', 'Hardware': 'Intel Arc A750', 'Inferencia (publicada)': '~4 ms MobileNetV2 / ~8 ms YOLO-NAS-320' },
+          { 'Detector': 'openvino', 'Hardware': 'Intel NPU', 'Inferencia (publicada)': '~6 ms MobileNetV2 / ~11 ms YOLOv9-s-320' },
           { 'Detector': 'openvino', 'Hardware': 'iGPU Intel UHD 730', 'Inferencia (publicada)': '~10 ms MobileNetV2 / ~14 ms YOLOv9-tiny' },
           { 'Detector': 'hailo8l', 'Hardware': 'Hailo-8', 'Inferencia (publicada)': '~6 ms SSD MobileNet / ~7 ms YOLOv6n' },
           { 'Detector': 'hailo8l', 'Hardware': 'Hailo-8L', 'Inferencia (publicada)': '~10 ms SSD MobileNet / ~11 ms YOLOv6n' },
@@ -2891,9 +3011,9 @@ cameras:
           { 'Detector': 'onnx', 'Hardware': 'AMD Radeon 780M', 'Inferencia (publicada)': '~14 ms YOLOv9-tiny-320' },
           { 'Detector': 'zmq', 'Hardware': 'Apple M3 Pro', 'Inferencia (publicada)': '~6 ms YOLOv9-tiny-320' },
         ],
-        note: 'Las cifras son las que publica Frigate para cada detector, no mediciones de PromptQuorum. Frigate incluye además los tipos rknn (NPU Rockchip), memryx, synaptics, deepstack y degirum.',
+        note: 'Las cifras son las que publica Frigate por detector, no pruebas de PromptQuorum. Frigate también admite los detectores rknn (Rockchip), memryx, synaptics y axengine (AXERA). La 0.18 eliminó el detector DeGirum y marcó DeepStack como obsoleto.',
         callouts: [
-          { type: 'warning', text: 'La mayoría de tutoriales de Frigate siguen empezando por «compra un Coral». Ese consejo es anterior al trabajo en OpenVINO, Hailo y ONNX de las versiones 0.16 y 0.17, y la propia página de hardware de Frigate lo contradice hoy para instalaciones nuevas.' },
+          { type: 'warning', text: 'Si una guía te dice que compres primero un Coral, mira su fecha: la página de hardware de Frigate ya no lo recomienda para instalaciones nuevas, salvo con consumo muy limitado o hardware que no pueda usar otro acelerador.' },
           { type: 'tip', text: 'La capacidad de cámaras de un Coral equivale a unos 1000 / inference_speed fotogramas por segundo, repartidos entre todas las cámaras. A 5 fps de detección, un presupuesto de 10 ms cubre sobre el papel unos 20 flujos; el estrangulamiento térmico y la alimentación USB recortan esa cifra.' },
         ],
         snippetBlocks: [
@@ -2906,8 +3026,8 @@ cameras:
         content:
           '**Un mini PC Intel de serie N o Core i con 8–16 GB de RAM, un SSD para el sistema y un disco duro aparte para las grabaciones cubre una casa típica de cuatro a ocho cámaras.** El cuello de botella rara vez es la CPU: son la memoria compartida, la resistencia de escritura del disco y si además quieres búsqueda semántica.',
         items: [
-          '**Memoria compartida (`shm`):** los 128 MB por defecto solo cubren unas dos cámaras a 720p. Frigate calcula unos 66.63 MB por cámara a 1280x720 con registros, así que ocho cámaras necesitan unos 253 MB.',
-          '**Define `--shm-size` de forma explícita:** `--shm-size=512mb` es una cifra segura para la mayoría de montajes; quedarse corto no da un error claro, se manifiesta como cámaras que se caen.',
+          '**Memoria compartida (`shm`):** el valor por defecto de Docker es de solo 64 MB. Según la documentación, dos cámaras detectando a 720p necesitan unos 210 MB.',
+          '**Define `shm_size` explícitamente:** el ejemplo oficial de Compose usa 512 MB; calcula el valor con la calculadora de la guía de instalación. Un fallo «Bus error» suele indicar que es demasiado pequeño.',
           '**Tres puntos de montaje:** `/config` para el YAML y la base de datos, `/media/frigate` para clips, grabaciones y exportaciones, `/tmp/cache` para los segmentos en curso.',
           '**Grabaciones en disco duro:** la escritura continua consume la resistencia de un SSD de consumo. Pon `/media/frigate` en un disco duro y deja `/tmp/cache` en almacenamiento rápido.',
           '**RAM para funciones de IA:** la búsqueda semántica exige 8 GB como mínimo y una CPU con AVX y AVX2; lo recomendado son 16 GB más una GPU.',
@@ -2920,9 +3040,9 @@ cameras:
           { 'Montaje': 'Sobremesa con RTX 3050 o superior', 'Detector': 'onnx', 'Adecuado para': 'Frigate y un LLM local en un solo equipo' },
           { 'Montaje': 'Raspberry Pi 5', 'Detector': 'edgetpu / hailo8l', 'Adecuado para': '1–3 cámaras, presupuesto energético ajustado' },
         ],
-        note: 'Frigate admite Docker sobre Debian en bare metal, el complemento de Home Assistant, Kubernetes mediante Helm, Unraid, NAS de Synology y QNAP, ESXi y macOS en Apple Silicon. En Proxmox usa una máquina virtual QEMU: LXC no está soportado de forma explícita.',
+        note: 'Los rangos de cámaras de la tabla son estimaciones orientativas. Frigate documenta Docker, la app de Home Assistant, Kubernetes, Unraid, NAS Synology y QNAP, ESXi y macOS en Apple Silicon, y prefiere Docker directamente sobre Debian. En Proxmox recomienda una VM QEMU; LXC no tiene soporte oficial.',
         callouts: [
-          { type: 'warning', text: 'Ejecutar Frigate en un contenedor LXC de Proxmox no está soportado. Pasar un Coral o una iGPU parece funcionar y luego falla de un modo que nadie podrá diagnosticar por ti. Usa una máquina virtual.' },
+          { type: 'warning', text: 'Frigate no admite oficialmente los contenedores LXC de Proxmox, y pasar un Coral o una iGPU por dos capas de contenedores puede ser difícil. La vía documentada es una VM QEMU.' },
           { type: 'practice', text: 'Si quieres un solo equipo para Frigate, Home Assistant y un LLM local, dimensiónalo primero por el LLM: consulta [los mini PC recomendados para Home Assistant e IA local](/es/smart-home/best-mini-pc-home-assistant-local-ai).' },
           { type: 'tip', text: 'Calcular a mano el disco de grabación según el número de cámaras, el bitrate y el tiempo de retención es tedioso — la [calculadora de almacenamiento CCTV de EncajaKit](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/) hace esa cuenta por ti.' },
         ],
@@ -2931,7 +3051,7 @@ cameras:
         id: 'cameras',
         title: '¿Cómo hay que configurar las cámaras para Frigate?',
         content:
-          '**Configura dos flujos en el propio firmware de la cámara: un subflujo de 1280x720 a 5 fps para detectar y el flujo principal a resolución nativa a 15 fps para grabar, ambos en H.264 y con la misma relación de aspecto.** El modelo de detección de Frigate trabaja con una entrada de 320x320, así que un flujo de detección 4K no aporta nada y dispara el coste de decodificación.',
+          '**Configura dos flujos en el firmware de la cámara: un subflujo de 1280x720 a 5 fps para detectar y el flujo principal en resolución nativa a 15 fps para grabar, ambos en H.264 y con la misma relación de aspecto.** Frigate aplica su modelo a recortes de las zonas con movimiento, normalmente de 320x320, así que detectar en 4K sobre todo añade carga de decodificación; más resolución solo ayuda con objetos muy pequeños.',
         numberedItems: [
           'En el firmware de la cámara, pon el subflujo en 1280x720, 5 fps, H.264, con intervalo de fotograma I de 5 (un fotograma clave por segundo).',
           'Pon el flujo principal en la resolución nativa de la cámara —2688x1520 en un sensor de 4 MP habitual— a 15 fps, H.264, intervalo de fotograma I de 30.',
@@ -2946,27 +3066,27 @@ cameras:
           'Para hardware de cámara que expone bien RTSP y ONVIF, consulta [la guía de compra de cámaras locales para montajes con Frigate](/es/smart-home/best-local-security-cameras-2027).',
         ],
         callouts: [
-          { type: 'tip', text: 'Si los objetos del fondo del acceso nunca se detectan, la causa suele ser la resolución y no el modelo: a 1280x720 escalados a una entrada de 320x320, una persona lejana son unos pocos píxeles. Divide esa vista en una segunda cámara o un flujo con zoom en lugar de subir la resolución de detección de forma global.' },
-          { type: 'note', text: 'Frigate consulta cada cámara una sola vez y atiende al resto de clientes desde esa copia, por eso conviene apuntar Home Assistant a Frigate y no a la cámara.' },
+          { type: 'tip', text: 'Si nunca se detectan objetos al fondo de la entrada, probablemente se ven demasiado pequeños. Sube la resolución de detección solo en esa cámara, o añade otra cámara o un flujo con zoom para esa área.' },
+          { type: 'note', text: 'Frigate consulta cada cámara una sola vez y atiende al resto de clientes desde esa copia, por eso conviene apuntar Home Assistant a Frigate y no a la cámara.' }, { type: 'warning', text: 'Las cámaras que captan la acera, la calle, propiedades vecinas o puestos de trabajo pueden estar sujetas a la normativa de protección de datos, como el RGPD en la UE. Apúntalas a tu propiedad, usa el enmascaramiento de la cámara si hace falta, conserva poco tiempo y consulta las normas de tu país. Esto no es asesoramiento legal.' },
         ],
       },
       install: {
         id: 'install',
         title: '¿Cómo se instala Frigate?',
         content:
-          '**Usa Docker Compose sobre un equipo Debian en bare metal si quieres la vía soportada; usa el complemento de Home Assistant si aceptas menos control a cambio de una instalación en un clic.** Ambos necesitan el mismo config.yml y el mismo broker MQTT.',
+          '**Usa Docker Compose en un equipo con Debian sin virtualizar, que es el método que recomienda Frigate; la app de Home Assistant (antes complemento) es más sencilla pero ofrece menos control.** Ambas usan el mismo config.yml.',
         numberedItems: [
           'Instala Docker en un equipo basado en Debian y crea los directorios `/config` y `/media/frigate`.',
           'Escribe un `config.yml` mínimo con una sola cámara y sin bloque de detector, para que Frigate arranque con los valores por defecto y puedas confirmar que el flujo llega.',
           'Arranca el contenedor con un `shm_size` explícito y el dispositivo adecuado: `/dev/dri` (Intel), el runtime de GPU (NVIDIA) o `/dev/hailo0` (Hailo).',
-          'Abre la interfaz web y comprueba la imagen de la cámara, los FPS de detección y el tiempo de inferencia de la página Sistema.',
+          'Abre la interfaz web en el puerto 8971, inicia sesión con la contraseña de administrador que aparece en los registros en el primer arranque, cámbiala y comprueba la imagen y la velocidad de inferencia en la página de sistema.',
           'Añade el bloque `detectors` real, reinicia y comprueba que el tiempo de inferencia baja hasta la cifra publicada para tu hardware.',
           'Configura el broker MQTT en `config.yml` y después añade la integración Frigate en Home Assistant.',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -2987,8 +3107,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Fija la etiqueta de la imagen a una versión concreta en lugar de `stable`. Los esquemas de configuración de Frigate cambian entre versiones menores, y un `docker compose pull` desatendido en el salto de 0.17 a 0.18 puede dejarte un contenedor que se niega a arrancar con tu YAML actual.' },
-          { type: 'practice', text: 'Pon en marcha una cámara antes de añadir el resto. Casi todos los hilos de «Frigate no funciona» acaban en la URL del subflujo de una cámara concreta, y eso se ve mucho antes con una sola entrada en la configuración.' },
+          { type: 'warning', text: 'Fija la imagen en una versión concreta y actualiza a propósito: copia config.yml y frigate.db, lee las notas de versión y cambia la etiqueta. Los parches de seguridad llegan en versiones puntuales, así que no te quedes en una antigua. Nunca expongas a internet el puerto 5000, que no pide autenticación.' },
+          { type: 'practice', text: 'Arranca con una sola cámara. Una URL de subflujo errónea se encuentra mucho antes con una única entrada en la configuración.' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: '¿Qué cambió en Frigate 0.18 y por qué actualizar a 0.18.4?',
+        content:
+          '**Frigate 0.18.0 salió el 12 de septiembre de 2026; instala la 0.18.4 (6 de diciembre de 2026), porque corrige fallos de seguridad que el proyecto califica de críticos.** Si sigues en 0.17, planifica la actualización y haz copia antes.',
+        items: [
+          '**Seguridad:** la 0.18.4 corrige una omisión de la autenticación que permitía a una petición sin sesión crear una cuenta de administrador; el aviso incluye las versiones desde la 0.17.0.',
+          '**Parche anterior:** la 0.18.3 cerró un fallo de ejecución remota de código en nginx (CVE-2026-123007) de las versiones 0.18.0 a 0.18.2.',
+          '**Interfaz de ajustes y perfiles:** casi toda la configuración se edita en el navegador, y los perfiles cambian ajustes de cámara sin reiniciar.',
+          '**Formato de configuración:** zonas y máscaras usan un formato nuevo con `enabled` y `friendly_name`; Frigate intenta migrar las configuraciones antiguas.',
+          '**Capturas:** en disco solo se guarda un WebP sin anotaciones; los JPEG anotados se generan por la API cuando se piden.',
+          '**Hardware:** desaparece el detector DeGirum, DeepStack queda obsoleto y las estadísticas de GPU Intel requieren el kernel Linux 6.5 o posterior.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Antes de actualizar, copia config.yml, detén Frigate y copia frigate.db. Si la migración automática falla, quizá tengas que editar zonas y máscaras a mano.' },
         ],
       },
       config: {
@@ -3020,17 +3157,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -3044,22 +3188,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1` y `subtype=0` son la convención Dahua/Amcrest para subflujo y flujo principal; Reolink usa `h264Preview_01_sub` y `h264Preview_01_main`.',
-          '`retain.mode: motion` conserva grabación continua solo donde hubo movimiento, y es la palanca principal de ahorro de almacenamiento.',
+          '`subtype=1` y `subtype=0` son la convención de Dahua/Amcrest para el subflujo y el flujo principal. Para muchas cámaras Reolink, la documentación recomienda flujos HTTP-FLV a través de go2rtc.',
+          '`record.motion.days` conserva las grabaciones con movimiento durante esos días; `alerts` y `detections` fijan por separado la retención de los elementos de revisión.',
           '`review.alerts.required_zones` evita que un coche de la vía pública te despierte el móvil.',
-          'Frigate 0.17 añadió configuración completa desde la interfaz, así que casi todo esto se puede editar en el navegador en lugar de a mano.',
+          'Frigate 0.18 añadió una interfaz de ajustes completa, así que casi todo se edita en el navegador. El YAML sigue funcionando.',
         ],
         callouts: [
-          { type: 'tip', text: 'Frigate 0.17 también introdujo los perfiles: anulaciones de configuración con nombre que puedes cambiar sin reiniciar el contenedor. Un perfil «hay invitados» que amplíe required_zones es mejor patrón que editar el YAML dos veces por semana.' },
+          { type: 'tip', text: 'Frigate 0.18 también añade perfiles: variantes de configuración con nombre que activas desde la interfaz o por MQTT sin reiniciar. Un perfil «hay invitados» es más cómodo que editar el YAML dos veces por semana.' },
         ],
       },
       zones: {
         id: 'zones',
         title: '¿Cómo eliminan las zonas y las máscaras las falsas alertas?',
         content:
-          '**Las zonas filtran qué detecciones importan; las máscaras de movimiento impiden que Frigate mire siquiera una región. Usa una zona cuando el objeto es real pero irrelevante, y una máscara cuando el movimiento ni siquiera es un objeto.** La presencia en zona se evalúa por el punto central inferior del recuadro, así que la zona debe cubrir el suelo donde están los pies o las ruedas, no la altura de las cabezas.',
+          '**Las zonas filtran qué detecciones importan; las máscaras de movimiento hacen que Frigate ignore el movimiento de un área al decidir si ejecuta la detección. Usa una zona cuando el objeto es real pero irrelevante, y una máscara de movimiento cuando lo que se mueve no es un objeto.** La presencia en una zona se evalúa en el punto central inferior del recuadro, así que la zona debe cubrir el suelo donde están los pies o las ruedas, no las cabezas.',
         items: [
-          '**Máscara de movimiento:** para marcas de fecha, un árbol movido, una bandera. Frigate nunca ejecuta detección ahí. Úsala con movimiento que jamás será un objeto que te interese.',
+          '**Máscara de movimiento:** el movimiento en esa zona (marca de hora, cielo, bandera) se ignora al decidir si se ejecuta la detección. Aun así pueden detectarse objetos ahí, así que no es una máscara de privacidad.',
           '**Máscara de filtro de objeto:** suprime una etiqueta concreta en una región concreta, como el coche del vecino detectado permanentemente como `car`.',
           '**Zona + `required_zones`:** el objeto sí es una persona, pero una persona en la acera no es una alerta. Esta es la solución correcta al tránsito peatonal.',
           '**`loitering_time`:** exige que el objeto permanezca N segundos en la zona; un repartidor que sube por el camino lo cumple, alguien que pasa de largo no.',
@@ -3072,10 +3216,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: 'Dibujar una zona en la mitad superior del fotograma no sirve de nada. La presencia se juzga por el punto central inferior del recuadro: dibuja las zonas sobre el plano del suelo.' },
-          { type: 'insight', text: 'Las falsas alertas casi nunca son un problema de calidad del modelo. En una instalación residencial típica, las zonas y required_zones quitan más ruido que cualquier mejora de detector.' },
+          { type: 'insight', text: 'Muchas alertas molestas son detecciones correctas en sitios que no te importan. Las zonas y required_zones lo resuelven sin hardware nuevo.' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'En Frigate, una máscara de movimiento impide por completo que se ejecute la detección en esa región, mientras que una zona con required_zones deja que la detección funcione con normalidad y solo limita qué detecciones pueden generar una alerta.' },
+          { type: 'one-sentence', text: 'En Frigate, una máscara de movimiento ignora el movimiento de una región al decidir si ejecuta la detección, mientras que una zona con required_zones limita qué detecciones pueden generar una alerta.' },
         ],
       },
       homeAssistant: {
@@ -3084,9 +3228,9 @@ cameras:
         content:
           '**Configura primero la integración MQTT en Home Assistant, apunta Frigate al mismo broker y después instala la integración Frigate: crea entidades camera, image, sensor, switch y binary_sensor por cámara y por zona.** Sin MQTT configurado antes, la integración se instala y no produce nada.',
         numberedItems: [
-          'Instala un broker MQTT (el complemento Mosquitto es la opción habitual) y añade la integración MQTT en Home Assistant.',
+          'Instala un broker MQTT (lo habitual es la app Mosquitto) y añade la integración MQTT en Home Assistant.',
           'Apunta el bloque `mqtt` del config.yml de Frigate al mismo broker, con su propio usuario y contraseña.',
-          'Instala la integración Frigate mediante HACS o como integración del núcleo y apúntala al host de Frigate.',
+          'Instala la integración de Frigate desde HACS, reinicia Home Assistant, añádela en Dispositivos y servicios e introduce la URL de Frigate (el puerto autenticado 8971 si Frigate corre en otro equipo).',
           'Activa la integración Media Source para que grabaciones e instantáneas aparezcan en el navegador multimedia.',
           'Construye las automatizaciones sobre los sensores binarios por zona en lugar de los sensores por cámara.',
         ],
@@ -3097,12 +3241,12 @@ cameras:
           { 'Tipo de entidad': 'camera', 'Qué obtienes': 'Entidad de flujo en directo servida desde la retransmisión de Frigate en el puerto 8554', 'Para qué usarlo': 'Tarjetas del panel y emisión; apuntar Home Assistant aquí en lugar de a la cámara evita una segunda conexión a la cámara' },
           { 'Tipo de entidad': 'image', 'Qué obtienes': 'La última instantánea del objeto detectado más reciente por cámara', 'Para qué usarlo': 'Adjuntar una imagen a una notificación móvil sin llamar a mano a la API de instantáneas' },
           { 'Tipo de entidad': 'sensor', 'Qué obtienes': 'Recuentos de objetos por zona y por cámara, más cifras de rendimiento del detector y los procesos', 'Para qué usarlo': 'Lógica de ocupación y un panel de estado del sistema: el tiempo de inferencia aquí es tu aviso temprano de que un detector ha caído a CPU' },
-          { 'Tipo de entidad': 'switch', 'Qué obtienes': 'Interruptores de detección, grabación e instantáneas por cámara', 'Para qué usarlo': 'Automatizaciones de privacidad, como desactivar la detección interior cuando la presencia indica que hay alguien en casa' },
+          { 'Tipo de entidad': 'switch', 'Qué obtienes': 'Interruptores de detección, grabación e instantáneas por cámara', 'Para qué usarlo': 'Automatizaciones de privacidad, como apagar detección y grabación interiores cuando hay alguien en casa' },
         ],
-        note: 'La integración expone además las acciones camera.turn_on y camera.turn_off, admite varios servidores Frigate con configuraciones MQTT separadas y permite sobrescribir la plantilla de URL RTSP con Jinja2.',
+        note: 'La integración también admite las acciones camera.turn_on y camera.turn_off y varios servidores Frigate (cada uno con su propio topic_prefix y client_id de MQTT), y permite sustituir la URL RTSP con una plantilla Jinja2. Si no conecta en el puerto 8971, revisa TLS: Home Assistant rechaza el certificado autofirmado que Frigate usa por defecto.',
         callouts: [
           { type: 'warning', text: 'Si la integración Frigate se instala pero no aparece ninguna entidad, la causa es casi siempre MQTT: o nunca se añadió la integración en Home Assistant, o Frigate y Home Assistant hablan con dos brokers distintos.' },
-          { type: 'practice', text: 'Dispara las automatizaciones con el sensor binario de zona más una condición sobre la etiqueta del objeto. Un sensor de movimiento de cámara se dispara con la lluvia; `binary_sensor.driveway_driveway_apron_person` no.' },
+          { type: 'practice', text: 'Dispara las automatizaciones con el sensor de ocupación de una zona y un tipo de objeto concretos, no con el movimiento de la cámara, que también reacciona a la lluvia y las sombras.' },
         ],
       },
       aiFeatures: {
@@ -3115,11 +3259,11 @@ cameras:
           '**Modelo de embeddings:** Jina CLIP V1 es el predeterminado; la variante `small` está cuantizada y funciona de forma aceptable en CPU, la `large` usa la GPU cuando la hay.',
           '**Jina CLIP V2** admite 89 idiomas en lugar de solo inglés, pero Frigate lo documenta como un 3 % mejor a cambio de bastante más RAM y tiempo de inferencia, y desaconseja la inferencia en CPU.',
           '**La reindexación es manual:** activar la búsqueda semántica no indexa los objetos ya existentes. Usa el botón «Reindex» de la interfaz o pon `reindex: True`, y cuenta con una carga de CPU alta mientras dura.',
-          '**El reconocimiento facial y de matrículas** se ejecutan en local y no requieren suscripción, aunque los modelos de Frigate+ mejoran la eficiencia.',
-          '**Descripciones con GenAI:** la 0.17 añadió soporte multiproveedor y una integración específica con llama.cpp, de modo que las descripciones pueden salir de un modelo alojado en tu propio hardware: consulta [automatizaciones con LLM local en Home Assistant](/es/smart-home/ai-automations-local-llm).',
+          '**El reconocimiento facial y de matrículas** se ejecutan en local y no requieren suscripción, aunque los modelos de Frigate+ mejoran la eficiencia. Los rostros son datos biométricos y las matrículas pueden identificar a personas: consulta la ley antes de usarlos con gente ajena a tu hogar. Esto no es asesoramiento legal.',
+          '**Descripciones GenAI y chat:** la 0.18 permite configurar varios proveedores, incluido llama.cpp en tu hardware, y añade un chat. Un proveedor en la nube recibe las imágenes que le envías. Consulta [automatizaciones con un LLM local en Home Assistant](/es/smart-home/ai-automations-local-llm).',
         ],
         callouts: [
-          { type: 'tip', text: 'Activa la búsqueda semántica antes de acumular un año de clips. Reindexar 200.000 objetos seguidos en un mini PC sin GPU es trabajo de una noche entera.' },
+          { type: 'tip', text: 'Activa pronto la búsqueda semántica. Frigate no indexa solo los objetos antiguos, y reindexar un historial largo en un mini PC sin GPU tarda mucho.' },
           { type: 'note', text: 'Frigate 0.16 añadió disparadores de búsqueda semántica: una acción se lanza cuando un objeto seguido coincide con una imagen o descripción guardada. Es el puente entre «buscar en mis grabaciones» y «automatizar según lo que significan».' },
         ],
       },
@@ -3148,45 +3292,45 @@ cameras:
           ],
         },
         items: [
-          'El modelo base de Frigate+ se actualizó a 2026.0, construido sobre YOLOv9, con nuevas etiquetas candidatas como `lawnmower` y `heron`.',
+          'Frigate+ publica nuevos modelos base dos veces al año y sus etiquetas incluyen `package`, `license_plate` y logotipos de empresas de reparto.',
           'Todavía no puedes añadir etiquetas propias arbitrarias: el entrenamiento se limita al conjunto de etiquetas admitidas por Frigate.',
           'El reconocimiento facial y el de matrículas no requieren la suscripción.',
         ],
         callouts: [
-          { type: 'insight', text: 'Suscribirse antes de afinar las zonas es la forma más común de gastar 50 $ sin ver ninguna mejora. Un modelo afinado hace más fiables las detecciones correctas; no consigue que un peatón correctamente detectado deje de ser un peatón.' },
+          { type: 'insight', text: 'Ajusta las zonas antes de suscribirte. Un modelo afinado detecta con más precisión; no hace irrelevante a un peatón bien detectado.' },
         ],
       },
       cost: {
         id: 'cost',
         title: '¿Cómo se compara Frigate en coste con las cámaras por suscripción?',
         content:
-          '**Frigate convierte una cuota de nube recurrente por cámara en un coste de hardware único que no crece con el número de cámaras.** A partir de dos cámaras, el punto de equilibrio suele caer dentro del primer año.',
+          '**Frigate cambia una cuota recurrente en la nube por un gasto único en hardware, y el software no cobra por cámara.** Que ahorres depende del número de cámaras, del plan con el que compares y del hardware que ya tengas.',
         columns: ['Aspecto', 'Servicio en la nube', 'Frigate'],
         rows: [
           { 'Aspecto': 'Coste recurrente', 'Servicio en la nube': 'Mensual, a menudo por cámara', 'Frigate': 'Ninguno' },
           { 'Aspecto': 'Coste inicial', 'Servicio en la nube': 'Solo la cámara', 'Frigate': 'Equipo + detector + almacenamiento' },
           { 'Aspecto': 'Detección con IA', 'Servicio en la nube': 'Nube del fabricante', 'Frigate': 'Local (OpenVINO/Hailo/ONNX)' },
           { 'Aspecto': 'Ubicación del vídeo', 'Servicio en la nube': 'Centro de datos del fabricante', 'Frigate': 'Tu disco' },
-          { 'Aspecto': 'Caída de internet', 'Servicio en la nube': 'Degradado o inservible', 'Frigate': 'Plenamente funcional en la LAN' },
+          { 'Aspecto': 'Caída de internet', 'Servicio en la nube': 'Degradado o inservible', 'Frigate': 'La detección y grabación locales continúan' },
           { 'Aspecto': 'Riesgo de perder funciones', 'Servicio en la nube': 'El fabricante puede cambiar los planes', 'Frigate': 'La versión que usas sigue funcionando' },
         ],
         note: 'Añadir una cámara a Frigate cuesta la cámara. Añadirla a un servicio por suscripción suele costar la cámara más otra línea en la factura: ahí es donde se abre la brecha. Consulta también [cómo tener una casa inteligente sin suscripciones](/es/smart-home/smart-home-without-subscriptions).',
         callouts: [
-          { type: 'note', text: 'Cuenta la electricidad con honestidad: un mini PC siempre encendido con sus discos consume unos 15–30 W. En cinco años es dinero real, pero sigue muy por debajo de la mayoría de planes de nube multicámara.' },
+          { type: 'note', text: 'Cuenta también la electricidad: como estimación, no como medición nuestra, un mini PC siempre encendido con discos consume unos 15–30 W.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Errores frecuentes al configurar Frigate',
         content:
-          '**Cinco errores explican la mayoría de montajes fallidos de Frigate, y solo uno tiene que ver con el hardware.**',
+          '**Seis errores causan muchos problemas con Frigate, y la mayoría son de configuración, no de hardware.**',
         items: [
-          '**Detectar sobre el flujo principal:** apuntar el rol `detect` a un flujo 4K multiplica el coste de decodificación sin ganar precisión, porque la entrada del modelo es de 320x320. Detecta siempre en el subflujo y graba en el principal.',
-          '**Dejar `shm_size` por defecto:** 128 MB cubren unas dos cámaras a 720p. Las cámaras adicionales se caen de forma intermitente sin error evidente. Pon `--shm-size=512mb` y olvídate.',
+          '**Detectar en el flujo principal:** asignar el rol `detect` a un flujo 4K multiplica la decodificación, normalmente con poco beneficio. Detecta en el subflujo y graba el principal.',
+          '**Dejar `shm_size` por defecto:** Docker asigna 64 MB y dos cámaras 720p necesitan unos 210 MB. Defínelo, por ejemplo en 512 MB.',
           '**Instalar la integración de Home Assistant antes que MQTT:** la integración se instalará limpiamente y no creará nada. Configura primero la integración MQTT en Home Assistant y el bloque `mqtt` en Frigate, apuntando al mismo broker.',
           '**Arreglar falsas alertas cambiando de detector:** un peatón en la acera es una detección correcta. La solución es una zona con `required_zones` y `loitering_time`, no un acelerador más rápido ni un modelo de pago.',
-          '**Grabar en el SSD del sistema:** la escritura continua de vídeo consume rápido la resistencia de un SSD de consumo. Pon `/media/frigate` en un disco duro, deja `/tmp/cache` rápido y usa `retain.mode: motion`.',
-          '**Desplegar en un LXC de Proxmox:** el paso de dispositivos parece funcionar y luego se rompe de un modo no soportado e indiagnosticable. Usa una máquina virtual QEMU.',
+          '**Grabar en el SSD del sistema:** la escritura continua de video desgasta los SSD de consumo. Pon `/media/frigate` en un disco duro, deja `/tmp/cache` en memoria y conserva solo lo que tenga movimiento.',
+          '**Instalar en un LXC de Proxmox:** Frigate no lo admite oficialmente y los problemas de acceso a dispositivos son difíciles de depurar. Usa una VM QEMU.',
         ],
       },
       verdict: {
@@ -3212,14 +3356,14 @@ cameras:
         faqs: [
           { q: '¿Qué es Frigate NVR?', a: 'Frigate es un grabador de vídeo en red de código abierto que ejecuta detección de objetos con IA localmente sobre flujos de cámaras IP usando OpenCV y TensorFlow. Graba clips en función de lo detectado y no de movimiento en bruto, y publica cada detección por MQTT para que Home Assistant pueda automatizar sobre ella. El software principal no tiene servicio en la nube ni suscripción.' },
           { q: '¿Sigue haciendo falta un TPU Google Coral para Frigate en 2026?', a: 'No. La documentación de hardware de Frigate indica que Coral ya no se recomienda en instalaciones nuevas, salvo cuando el consumo es una restricción inusualmente estricta. Para un montaje nuevo, las vías recomendadas son el detector OpenVINO en una iGPU Intel, un módulo Hailo-8 o el detector ONNX en una GPU NVIDIA existente.' },
-          { q: '¿Qué versión de Frigate conviene ejecutar?', a: 'Frigate 0.17.2, publicada el 28 de junio de 2026, es la versión estable actual. La 0.18.0 está en beta desde julio de 2026 —la tercera beta apareció el 8 de agosto de 2026—, así que usa 0.18 solo si te sientes cómodo con cambios de configuración entre versiones menores.' },
+          { q: '¿Qué versión de Frigate conviene ejecutar?', a: 'Usa Frigate 0.18.4, publicada el 6 de diciembre de 2026. Corrige una omisión de la autenticación que el proyecto califica de crítica y que, según el aviso, afecta desde la 0.17.0. La 0.18.3 ya había corregido un fallo crítico de nginx en las versiones 0.18.0 a 0.18.2. Haz copia de la configuración y la base de datos antes de actualizar.' },
           { q: '¿Cuánta RAM necesita Frigate?', a: 'La detección de objetos y la grabación funcionan con holgura en 8 GB. La búsqueda semántica sube el listón: Frigate documenta 8 GB como mínimo, 16 GB o más con una GPU dedicada como recomendación, y exige una CPU compatible con las instrucciones AVX y AVX2.' },
           { q: '¿Por qué Frigate me avisa constantemente de gente que pasa por la calle?', a: 'Porque son detecciones correctas. Dibuja una zona que cubra solo el suelo dentro de tu propiedad, pon review.alerts.required_zones apuntando a esa zona y añade loitering_time para que quien pase tenga que detenerse antes de generar una alerta. La presencia se juzga por el punto central inferior del recuadro, así que la zona debe cubrir el plano del suelo.' },
-          { q: '¿Funciona Frigate sin conexión a internet?', a: 'Sí. Detección, grabación, MQTT y las automatizaciones de Home Assistant funcionan enteramente en tu red local. Solo la visualización remota desde fuera de casa y los proveedores de GenAI en la nube necesitan conectividad, y la 0.17 añadió una integración con llama.cpp para generar descripciones también en local.' },
-          { q: '¿Cuál es la diferencia entre una zona y una máscara en Frigate?', a: 'Una máscara de movimiento impide que Frigate ejecute detección alguna en esa región, lo que encaja con marcas de fecha y follaje en movimiento permanente. Una zona deja que la detección funcione con normalidad y solo restringe, mediante required_zones, qué detecciones pueden generar una alerta.' },
-          { q: '¿Cuántas cámaras puede llevar un servidor de Frigate?', a: 'Depende del tiempo de inferencia más que del número de cámaras: las detecciones útiles por segundo son aproximadamente 1000 dividido entre el tiempo de inferencia en milisegundos, repartidas entre las cámaras. A 5 fps de detección por cámara y con un detector de 8 ms como una Intel Arc A750 en YOLOv9-320, queda margen de sobra para una instalación residencial típica.' },
+          { q: '¿Funciona Frigate sin conexión a internet?', a: 'Sí. La detección, la grabación, MQTT y las automatizaciones de Home Assistant funcionan en tu red local una vez descargados los modelos necesarios. El acceso remoto, Frigate+ y los proveedores GenAI en la nube necesitan internet.' },
+          { q: '¿Cuál es la diferencia entre una zona y una máscara en Frigate?', a: 'Una máscara de movimiento hace que se ignore el movimiento de un área, como la marca de hora, al decidir si se ejecuta la detección; aun así pueden detectarse objetos ahí. Una zona con required_zones limita qué detecciones generan alerta. La máscara sirve para movimiento que no es un objeto y la zona para objetos reales que solo te importan en ciertos lugares.' },
+          { q: '¿Cuántas cámaras puede llevar un servidor de Frigate?', a: 'Depende del tiempo de inferencia más que del número de cámaras: las detecciones útiles por segundo son aproximadamente 1000 dividido entre el tiempo de inferencia en milisegundos, repartidas entre las cámaras. A 5 fps de detección por cámara y con un detector de 8 ms como una Intel Arc A750 en YOLO-NAS-320, queda margen de sobra para una instalación residencial típica.' },
           { q: '¿Hace falta Frigate+ para el reconocimiento facial o de matrículas?', a: 'No. El reconocimiento facial y el de matrículas se ejecutan en local sin suscripción, aunque los modelos de Frigate+ pueden mejorar la eficiencia. Frigate+ cuesta 50 $ al año e incluye hasta 12 modelos afinados, con afinados adicionales a 5 $ cada uno.' },
-          { q: '¿Puedo ejecutar Frigate en un contenedor LXC de Proxmox?', a: 'No, LXC en Proxmox no está soportado de forma explícita. Usa una máquina virtual QEMU. El paso de una iGPU, un Coral o un módulo Hailo puede parecer que funciona en un LXC y luego fallar de una manera imposible de soportar.' },
+          { q: '¿Puedo ejecutar Frigate en un contenedor LXC de Proxmox?', a: 'Es posible, pero Frigate no lo admite oficialmente. La documentación recomienda una máquina virtual QEMU en Proxmox, porque pasar una iGPU, un Coral o un Hailo a través de LXC y Docker puede ser difícil.' },
         ],
       },
       relatedReading: {
@@ -3245,8 +3389,8 @@ cameras:
           '**Configuración de zonas de Frigate** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones, loitering_time, valor por defecto de inertia y requisitos de la estimación de velocidad.',
           '**Búsqueda semántica de Frigate** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — requisitos de RAM y AVX2, comparación de Jina CLIP V1 y V2 y comportamiento de la reindexación.',
           '**Integración de Frigate con Home Assistant** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — MQTT como requisito previo y tipos de entidad que crea la integración.',
-          '**Versiones de Frigate en GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — números de versión y fechas de publicación de las 0.17.x y las betas 0.18.0.',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — precio de la suscripción, afinados incluidos y limitaciones de etiquetas.',
+          '**Versiones de Frigate en GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — números de versión, fechas y cambios incompatibles de la 0.18.0.',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — precio de la suscripción, afinados incluidos y limitaciones de etiquetas.', '**Avisos de seguridad de Frigate** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4) y [GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — versiones afectadas y corregidas de los dos fallos críticos.',
         ],
       },
     },
@@ -3254,13 +3398,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Configurar Frigate NVR: detectores, zonas y Home Assistant (2026)',
-      description: 'Frigate 0.17.2 detecta con IA en local, sin nube ni suscripción. La documentación ya no recomienda Coral en instalaciones nuevas: qué detector elegir.',
+      description: 'Frigate 0.18.4 detecta con IA en tu propio equipo: qué detector elegir, config.yml para la 0.18, integración con Home Assistant y parches de seguridad.',
       url: 'https://www.promptquorum.com/es/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'es',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -3301,34 +3445,34 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: '¿Qué es Frigate NVR?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate es un grabador de vídeo en red de código abierto que ejecuta detección de objetos con IA localmente sobre flujos de cámaras IP usando OpenCV y TensorFlow. Graba clips en función de lo detectado y publica cada detección por MQTT para que Home Assistant pueda automatizar sobre ella.' } },
         { '@type': 'Question', name: '¿Sigue haciendo falta un TPU Google Coral para Frigate en 2026?', acceptedAnswer: { '@type': 'Answer', text: 'No. La documentación de hardware de Frigate indica que Coral ya no se recomienda en instalaciones nuevas, salvo cuando el consumo es una restricción inusualmente estricta. Las vías recomendadas son OpenVINO en una iGPU Intel, un módulo Hailo-8 o ONNX en una GPU NVIDIA existente.' } },
-        { '@type': 'Question', name: '¿Qué versión de Frigate conviene ejecutar?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate 0.17.2, publicada el 28 de junio de 2026, es la versión estable actual. La 0.18.0 está en beta desde julio de 2026, con la tercera beta el 8 de agosto de 2026.' } },
+        { '@type': 'Question', name: '¿Qué versión de Frigate conviene ejecutar?', acceptedAnswer: { '@type': 'Answer', text: 'Usa Frigate 0.18.4, publicada el 6 de diciembre de 2026. Corrige una omisión de la autenticación que el proyecto califica de crítica y que, según el aviso, afecta desde la 0.17.0. La 0.18.3 ya había corregido un fallo crítico de nginx en las versiones 0.18.0 a 0.18.2. Haz copia de la configuración y la base de datos antes de actualizar.' } },
         { '@type': 'Question', name: '¿Cuánta RAM necesita Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'La detección de objetos y la grabación funcionan con holgura en 8 GB. Para la búsqueda semántica, Frigate documenta 8 GB como mínimo, 16 GB o más con una GPU dedicada como recomendación, y exige una CPU compatible con AVX y AVX2.' } },
         { '@type': 'Question', name: '¿Por qué Frigate me avisa constantemente de gente que pasa por la calle?', acceptedAnswer: { '@type': 'Answer', text: 'Porque son detecciones correctas. Dibuja una zona que cubra solo el suelo dentro de tu propiedad, pon review.alerts.required_zones apuntando a esa zona y añade loitering_time. La presencia se juzga por el punto central inferior del recuadro.' } },
-        { '@type': 'Question', name: '¿Funciona Frigate sin conexión a internet?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Detección, grabación, MQTT y las automatizaciones de Home Assistant funcionan enteramente en tu red local. Solo la visualización remota y los proveedores de GenAI en la nube necesitan conectividad.' } },
-        { '@type': 'Question', name: '¿Cuál es la diferencia entre una zona y una máscara en Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Una máscara de movimiento impide que Frigate ejecute detección alguna en esa región. Una zona deja que la detección funcione con normalidad y solo restringe, mediante required_zones, qué detecciones pueden generar una alerta.' } },
+        { '@type': 'Question', name: '¿Funciona Frigate sin conexión a internet?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. La detección, la grabación, MQTT y las automatizaciones de Home Assistant funcionan en tu red local una vez descargados los modelos necesarios. El acceso remoto, Frigate+ y los proveedores GenAI en la nube necesitan internet.' } },
+        { '@type': 'Question', name: '¿Cuál es la diferencia entre una zona y una máscara en Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Una máscara de movimiento hace que se ignore el movimiento de un área, como la marca de hora, al decidir si se ejecuta la detección; aun así pueden detectarse objetos ahí. Una zona con required_zones limita qué detecciones generan alerta. La máscara sirve para movimiento que no es un objeto y la zona para objetos reales que solo te importan en ciertos lugares.' } },
         { '@type': 'Question', name: '¿Cuántas cámaras puede llevar un servidor de Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Depende del tiempo de inferencia más que del número de cámaras: las detecciones útiles por segundo son aproximadamente 1000 dividido entre el tiempo de inferencia en milisegundos, repartidas entre las cámaras.' } },
         { '@type': 'Question', name: '¿Hace falta Frigate+ para el reconocimiento facial o de matrículas?', acceptedAnswer: { '@type': 'Answer', text: 'No. El reconocimiento facial y el de matrículas se ejecutan en local sin suscripción. Frigate+ cuesta 50 $ al año e incluye hasta 12 modelos afinados, con afinados adicionales a 5 $ cada uno.' } },
-        { '@type': 'Question', name: '¿Puedo ejecutar Frigate en un contenedor LXC de Proxmox?', acceptedAnswer: { '@type': 'Answer', text: 'No, LXC en Proxmox no está soportado de forma explícita. Usa una máquina virtual QEMU. El paso de una iGPU, un Coral o un módulo Hailo puede parecer que funciona y luego fallar de una manera imposible de soportar.' } },
+        { '@type': 'Question', name: '¿Puedo ejecutar Frigate en un contenedor LXC de Proxmox?', acceptedAnswer: { '@type': 'Answer', text: 'Es posible, pero Frigate no lo admite oficialmente. La documentación recomienda una máquina virtual QEMU en Proxmox, porque pasar una iGPU, un Coral o un Hailo a través de LXC y Docker puede ser difícil.' } },
       ],
     },
   },
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-pt.webp',
     title: 'Configurar o Frigate NVR: detectores, zonas e Home Assistant (2026)',
     seoTitle: 'Frigate NVR 2026: detector, zonas e Home Assistant',
     intro:
-      'O Frigate é um gravador de vídeo em rede de código aberto que executa detecção de objetos com IA no seu próprio hardware e entrega cada detecção ao Home Assistant como uma entidade. Este guia cobre a escolha do detector em 2026 — em que o Google Coral deixou de ser a resposta padrão —, os ajustes de stream das câmeras, um config.yml funcional, as zonas que realmente eliminam alertas falsos, a integração com o Home Assistant e o que mudou nas versões 0.16 e 0.17.',
+      'O Frigate é um gravador de vídeo em rede de código aberto que executa a detecção de objetos com IA no seu próprio hardware e entrega cada detecção ao Home Assistant. Este guia cobre a escolha do detector, os streams das câmeras, um config.yml no formato 0.18, zonas contra alertas falsos, a integração com o Home Assistant e as mudanças do Frigate 0.18.',
     metaDescription:
-      'O Frigate 0.17.2 detecta com IA localmente, sem nuvem e sem assinatura. A documentação já não recomenda o Coral em instalações novas: qual detector usar.',
+      'O Frigate 0.18.4 detecta com IA no seu próprio hardware: qual detector escolher, config.yml para a 0.18, Home Assistant e correções de segurança.',
     twitterDescription:
-      'Guia prático para montar o Frigate NVR: qual detector comprar em 2026, ajustes de stream das câmeras, um config.yml funcional, zonas e integração com o Home Assistant.',
+      'Configure o Frigate NVR: escolha do detector, streams das câmeras, config.yml para a 0.18, zonas e integração com o Home Assistant.',
     readTime: '16 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Usuários do Home Assistant que montam um sistema de câmeras com IA auto-hospedado usando Frigate',
@@ -3341,20 +3485,20 @@ cameras:
       'frigate zonas alertas falsos',
     ],
     leadAnswerBlock:
-      '**O Frigate é um NVR de código aberto que executa detecção de objetos com IA localmente nos streams das suas câmeras e expõe cada detecção ao Home Assistant como uma entidade.** A partir do Frigate 0.17.2, o ponto de partida recomendado para uma instalação nova é uma iGPU Intel com o detector OpenVINO, e não um Google Coral.',
+      '**O Frigate é um NVR de código aberto que executa a detecção de objetos com IA localmente nos streams das câmeras e expõe cada detecção ao Home Assistant.** A versão atual é o Frigate 0.18.4 (6 de dezembro de 2026), com uma correção de segurança crítica. Em uma instalação nova, comece com uma iGPU Intel e o detector OpenVINO em vez de um Google Coral.',
     quickAnswerTop: {
       pt: {
         question: 'Como configurar o Frigate NVR com o Home Assistant?',
         answer:
           'Rode o Frigate em Docker com um config.yml que aponte para o substream de baixa resolução de cada câmera na detecção e para o stream principal na gravação. Escolha um detector compatível com o seu hardware (OpenVINO em uma iGPU Intel, ONNX em uma GPU NVIDIA ou um módulo Hailo-8) e depois instale a integração Frigate no Home Assistant. O Home Assistant precisa da integração MQTT configurada antes — esse é o passo que a maioria das primeiras instalações esquece.',
         bullets: [
-          'O Frigate 0.17.2 é a versão estável atual (28 de junho de 2026)',
+          'O Frigate 0.18.4 (6 de dezembro de 2026) é a versão estável atual e corrige uma falha crítica',
           'Detecte em 1280x720 a 5 fps; grave o stream principal a 15 fps',
           'O Frigate já não recomenda o Google Coral em instalações novas',
-          'Intel Arc A750: cerca de 8 ms em YOLOv9-320; iGPU Intel UHD 730: cerca de 14 ms',
+          'O Frigate publica cerca de 14 ms para o YOLOv9-tiny em uma iGPU Intel UHD 730',
           'A integração do Home Assistant exige a integração MQTT antes',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3363,7 +3507,7 @@ cameras:
       { label: 'Qual detector comprar', anchor: 'detector' },
       { label: 'Hardware do servidor e RAM', anchor: 'server-hardware' },
       { label: 'Ajustes de stream das câmeras', anchor: 'cameras' },
-      { label: 'Instalar o Frigate', anchor: 'install' },
+      { label: 'Instalar o Frigate', anchor: 'install' }, { label: 'O que mudou na 0.18', anchor: 'upgrade-018' },
       { label: 'Um config.yml funcional', anchor: 'config' },
       { label: 'Zonas, máscaras e alertas falsos', anchor: 'zones' },
       { label: 'Integração com o Home Assistant', anchor: 'home-assistant' },
@@ -3377,7 +3521,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'O Frigate é um NVR de código aberto que executa detecção de objetos com IA localmente em streams RTSP de câmeras e publica cada detecção no Home Assistant via MQTT, sem serviço de nuvem e sem assinatura.' },
-      { type: 'plain-terms', content: 'Uma câmera inteligente comum envia o vídeo para uma empresa, que decide se viu uma pessoa e cobra mensalmente por isso. O Frigate faz esse passo em um computador dentro da sua casa: o vídeo não sai de lá, não há mensalidade e cada detecção vira algo sobre o qual o Home Assistant pode agir.' },
+      { type: 'plain-terms', content: 'Muitas câmeras inteligentes enviam o vídeo para uma empresa que decide se viu uma pessoa e muitas vezes cobra mensalidade. O Frigate faz essa etapa em um computador na sua casa. As gravações ficam no seu disco enquanto você não ativar um recurso online, o software não tem mensalidade e o Home Assistant pode reagir a cada detecção.' },
     ],
     sections: {
       tldr: {
@@ -3385,9 +3529,9 @@ cameras:
         title: 'Pontos principais',
         isTldr: true,
         content:
-          'A própria documentação do Frigate já desaconselha o TPU Google Coral em instalações novas — justamente o acelerador que a maioria dos tutoriais ainda manda comprar primeiro.',
+          'A documentação do Frigate não recomenda mais o TPU Google Coral para instalações novas, embora muitos guias antigos ainda o indiquem primeiro.',
         items: [
-          'O Frigate 0.17.2 (28 de junho de 2026) é a versão estável atual; a 0.18.0 está em beta desde 8 de agosto de 2026',
+          'O Frigate 0.18.4 (6 de dezembro de 2026) é a versão estável atual; atualize instalações antigas, pois ela corrige uma falha crítica que contorna a autenticação',
           'O detector vem primeiro: uma iGPU Intel com o detector OpenVINO é o início viável mais barato; Hailo-8 ou uma GPU NVIDIA escalam mais',
           'O Coral passou a ser alternativa de reserva, não o padrão — recomendado apenas quando o consumo é a restrição decisiva',
           'Dois streams por câmera: 1280x720 a 5 fps para detectar e o stream principal em resolução total a 15 fps para gravar',
@@ -3423,7 +3567,7 @@ cameras:
           '**Compre uma máquina Intel com iGPU e use o detector OpenVINO se estiver começando do zero; um módulo Hailo-8 se precisar da menor latência por watt; o detector ONNX se a máquina já tiver uma GPU NVIDIA.** A documentação do Frigate afirma que o Coral já não é recomendado em instalações novas, exceto quando o consumo é uma restrição excepcionalmente rígida.',
         items: [
           'Use **OpenVINO** se o host tiver uma CPU Intel de 6ª geração ou mais recente — a iGPU já está paga e não exige hardware adicional.',
-          'Use **ONNX** se a máquina já tiver uma GPU NVIDIA ou AMD; o Frigate detecta a plataforma automaticamente.',
+          'Use **ONNX** se a máquina já tiver uma GPU NVIDIA ou AMD, com a imagem `-tensorrt` para NVIDIA ou `-rocm` para AMD.',
           'Use **Hailo-8 / Hailo-8L** se quiser latência de acelerador em um slot M.2 com baixo consumo.',
           'Use **TensorRT** especificamente em placas NVIDIA Jetson — veja [a análise do NVIDIA Jetson Orin Nano para IA na casa inteligente](/pt/smart-home/nvidia-jetson-orin-nano-smart-home-review).',
           'Use **edgetpu** (Coral) apenas quando os watts forem a restrição decisiva e você aceitar uma linha de modelos envelhecendo.',
@@ -3431,8 +3575,8 @@ cameras:
         ],
         columns: ['Detector', 'Hardware', 'Inferência (publicada)'],
         rows: [
-          { 'Detector': 'openvino', 'Hardware': 'Intel Arc A750', 'Inferência (publicada)': '~4 ms MobileNetV2 / ~8 ms YOLOv9-320' },
-          { 'Detector': 'openvino', 'Hardware': 'Intel NPU', 'Inferência (publicada)': '~6 ms MobileNetV2 / ~11 ms YOLOv9-320' },
+          { 'Detector': 'openvino', 'Hardware': 'Intel Arc A750', 'Inferência (publicada)': '~4 ms MobileNetV2 / ~8 ms YOLO-NAS-320' },
+          { 'Detector': 'openvino', 'Hardware': 'Intel NPU', 'Inferência (publicada)': '~6 ms MobileNetV2 / ~11 ms YOLOv9-s-320' },
           { 'Detector': 'openvino', 'Hardware': 'iGPU Intel UHD 730', 'Inferência (publicada)': '~10 ms MobileNetV2 / ~14 ms YOLOv9-tiny' },
           { 'Detector': 'hailo8l', 'Hardware': 'Hailo-8', 'Inferência (publicada)': '~6 ms SSD MobileNet / ~7 ms YOLOv6n' },
           { 'Detector': 'hailo8l', 'Hardware': 'Hailo-8L', 'Inferência (publicada)': '~10 ms SSD MobileNet / ~11 ms YOLOv6n' },
@@ -3441,9 +3585,9 @@ cameras:
           { 'Detector': 'onnx', 'Hardware': 'AMD Radeon 780M', 'Inferência (publicada)': '~14 ms YOLOv9-tiny-320' },
           { 'Detector': 'zmq', 'Hardware': 'Apple M3 Pro', 'Inferência (publicada)': '~6 ms YOLOv9-tiny-320' },
         ],
-        note: 'Os números são os publicados pelo Frigate para cada detector, não medições da PromptQuorum. O Frigate também traz os tipos rknn (NPUs Rockchip), memryx, synaptics, deepstack e degirum.',
+        note: 'Os números são os publicados pelo Frigate para cada detector, não testes do PromptQuorum. O Frigate também suporta os detectores rknn (Rockchip), memryx, synaptics e axengine (AXERA). A versão 0.18 removeu o detector DeGirum e marcou o DeepStack como obsoleto.',
         callouts: [
-          { type: 'warning', text: 'A maioria dos tutoriais de Frigate ainda começa com "compre um Coral". Esse conselho é anterior ao trabalho em OpenVINO, Hailo e ONNX das versões 0.16 e 0.17, e a própria página de hardware do Frigate hoje o contradiz para instalações novas.' },
+          { type: 'warning', text: 'Se um guia mandar comprar um Coral primeiro, confira a data: a página de hardware do Frigate não o recomenda mais para instalações novas, exceto com consumo muito restrito ou hardware que não possa usar outro acelerador.' },
           { type: 'tip', text: 'A capacidade de câmeras de um Coral equivale a cerca de 1000 / inference_speed quadros por segundo, compartilhados entre todas as câmeras. A 5 fps de detecção, um orçamento de 10 ms cobre no papel uns 20 streams — throttling térmico e limite de energia USB reduzem esse número.' },
         ],
         snippetBlocks: [
@@ -3456,8 +3600,8 @@ cameras:
         content:
           '**Um mini PC Intel série N ou Core i com 8–16 GB de RAM, um SSD para o sistema e um HD separado para as gravações cobre uma casa típica de quatro a oito câmeras.** O gargalo raramente é a CPU: são a memória compartilhada, a durabilidade de escrita do disco e a decisão de usar ou não a busca semântica.',
         items: [
-          '**Memória compartilhada (`shm`):** os 128 MB padrão cobrem só cerca de duas câmeras em 720p. O Frigate estima cerca de 66.63 MB por câmera em 1280x720 com logs, então oito câmeras exigem cerca de 253 MB.',
-          '**Defina `--shm-size` explicitamente:** `--shm-size=512mb` é um valor seguro para a maioria das montagens; um valor baixo demais não gera erro claro, aparece como câmeras caindo.',
+          '**Memória compartilhada (`shm`):** o padrão do Docker é de apenas 64 MB. Segundo a documentação, duas câmeras detectando em 720p precisam de cerca de 210 MB.',
+          '**Defina `shm_size` explicitamente:** o exemplo oficial de Compose usa 512 MB; calcule o valor com a calculadora do guia de instalação. Uma falha "Bus error" costuma indicar que está pequeno demais.',
           '**Três pontos de montagem:** `/config` para o YAML e o banco, `/media/frigate` para clipes, gravações e exportações, `/tmp/cache` para os segmentos em andamento.',
           '**Gravações em HD:** escrita contínua consome a durabilidade de um SSD de consumo. Coloque `/media/frigate` em um disco rígido e mantenha `/tmp/cache` em armazenamento rápido.',
           '**RAM para recursos de IA:** a busca semântica exige no mínimo 8 GB e uma CPU com AVX e AVX2; o recomendado são 16 GB mais uma GPU.',
@@ -3470,9 +3614,9 @@ cameras:
           { 'Montagem': 'Desktop com RTX 3050 ou superior', 'Detector': 'onnx', 'Indicado para': 'Frigate e um LLM local na mesma máquina' },
           { 'Montagem': 'Raspberry Pi 5', 'Detector': 'edgetpu / hailo8l', 'Indicado para': '1 a 3 câmeras, orçamento de energia apertado' },
         ],
-        note: 'O Frigate suporta Docker em Debian bare metal, o add-on do Home Assistant, Kubernetes via Helm, Unraid, NAS Synology e QNAP, ESXi e macOS em Apple Silicon. No Proxmox, use uma máquina virtual QEMU — LXC não é suportado explicitamente.',
+        note: 'As faixas de câmeras na tabela são estimativas de planejamento. O Frigate documenta Docker, o app do Home Assistant, Kubernetes, Unraid, NAS Synology e QNAP, ESXi e macOS em Apple Silicon, e prefere Docker direto no Debian. No Proxmox, recomenda uma VM QEMU; LXC não tem suporte oficial.',
         callouts: [
-          { type: 'warning', text: 'Rodar o Frigate em um contêiner LXC do Proxmox não é suportado. Repassar um Coral ou uma iGPU parece funcionar e depois falha de um jeito que ninguém vai conseguir diagnosticar por você. Use uma máquina virtual.' },
+          { type: 'warning', text: 'O Frigate não oferece suporte oficial a contêineres LXC do Proxmox, e repassar um Coral ou uma iGPU por duas camadas de contêiner pode ser difícil. O caminho documentado é uma VM QEMU.' },
           { type: 'practice', text: 'Se quiser uma única máquina para Frigate, Home Assistant e um LLM local, dimensione primeiro pelo LLM — veja [as indicações de mini PC para Home Assistant e IA local](/pt/smart-home/best-mini-pc-home-assistant-local-ai).' },
           { type: 'tip', text: 'Calcular manualmente o disco de gravação a partir do número de câmeras, bitrate e tempo de retenção é trabalhoso — a [calculadora de armazenamento CCTV gratuita da EncajaKit](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/) faz essa conta por você (a ferramenta em si está disponível apenas em espanhol).' },
         ],
@@ -3481,7 +3625,7 @@ cameras:
         id: 'cameras',
         title: 'Como configurar suas câmeras para o Frigate?',
         content:
-          '**Configure dois streams no próprio firmware da câmera: um substream de 1280x720 a 5 fps para detecção e o stream principal em resolução nativa a 15 fps para gravação, ambos em H.264 e com a mesma proporção de tela.** O modelo de detecção do Frigate trabalha com entrada de 320x320, então um stream de detecção em 4K não traz ganho algum e custa muito em decodificação.',
+          '**Configure dois streams no firmware da câmera: um substream 1280x720 a 5 fps para detecção e o stream principal na resolução nativa a 15 fps para gravação, ambos em H.264 e com a mesma proporção.** O Frigate aplica o modelo a recortes das áreas com movimento, em geral 320x320, então detectar em 4K aumenta principalmente a decodificação; mais resolução só ajuda com objetos muito pequenos.',
         numberedItems: [
           'No firmware da câmera, defina o substream em 1280x720, 5 fps, H.264, com intervalo de quadro I de 5 (um keyframe por segundo).',
           'Defina o stream principal na resolução nativa da câmera — 2688x1520 em um sensor de 4 MP comum — a 15 fps, H.264, intervalo de quadro I de 30.',
@@ -3496,27 +3640,27 @@ cameras:
           'Para câmeras que expõem RTSP e ONVIF corretamente, veja [o guia de compra de câmeras locais para montagens com Frigate](/pt/smart-home/best-local-security-cameras-2027).',
         ],
         callouts: [
-          { type: 'tip', text: 'Se os objetos no fundo da entrada nunca são detectados, a causa costuma ser resolução e não o modelo: em 1280x720 reduzidos para uma entrada de 320x320, uma pessoa distante são pouquíssimos pixels. Divida essa vista em uma segunda câmera ou um stream com zoom em vez de aumentar a resolução de detecção de forma geral.' },
-          { type: 'note', text: 'O Frigate puxa cada câmera uma única vez e atende os demais clientes a partir dessa cópia, por isso vale apontar o Home Assistant para o Frigate e não para a câmera.' },
+          { type: 'tip', text: 'Se objetos no fim da entrada nunca são detectados, provavelmente aparecem pequenos demais. Aumente a resolução de detecção só nessa câmera, ou acrescente outra câmera ou um stream com zoom para a área.' },
+          { type: 'note', text: 'O Frigate puxa cada câmera uma única vez e atende os demais clientes a partir dessa cópia, por isso vale apontar o Home Assistant para o Frigate e não para a câmera.' }, { type: 'warning', text: 'Câmeras que filmam calçada, rua, imóveis vizinhos ou locais de trabalho podem estar sujeitas à legislação de proteção de dados, como a LGPD no Brasil. Aponte-as para a sua propriedade, use o mascaramento da câmera quando preciso, guarde as gravações por pouco tempo e verifique as regras locais. Isto não é orientação jurídica.' },
         ],
       },
       install: {
         id: 'install',
         title: 'Como instalar o Frigate?',
         content:
-          '**Use Docker Compose em um host Debian bare metal se quiser o caminho suportado; use o add-on do Home Assistant se aceitar menos controle em troca de uma instalação em um clique.** Ambos precisam do mesmo config.yml e do mesmo broker MQTT.',
+          '**Use Docker Compose em um host Debian sem virtualização, o método recomendado pelo Frigate; o app do Home Assistant (antigo add-on) é mais simples, mas dá menos controle.** Os dois usam o mesmo config.yml.',
         numberedItems: [
           'Instale o Docker em um host baseado em Debian e crie os diretórios `/config` e `/media/frigate`.',
           'Escreva um `config.yml` mínimo com uma única câmera e sem bloco de detector, para que o Frigate suba com os padrões e você confirme que o stream chega.',
           'Suba o contêiner com `shm_size` explícito e o dispositivo correto: `/dev/dri` (Intel), o runtime de GPU (NVIDIA) ou `/dev/hailo0` (Hailo).',
-          'Abra a interface web e confira a imagem da câmera, os FPS de detecção e o tempo de inferência mostrado na página Sistema.',
+          'Abra a interface web na porta 8971, entre com a senha de administrador exibida nos logs na primeira inicialização, troque-a e confira a imagem e a velocidade de inferência na página de sistema.',
           'Acrescente o bloco `detectors` real, reinicie e confira se o tempo de inferência cai para o número publicado do seu hardware.',
           'Configure o broker MQTT no `config.yml` e depois adicione a integração Frigate no Home Assistant.',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -3537,8 +3681,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'Fixe a tag da imagem em uma versão específica em vez de `stable`. Os esquemas de configuração do Frigate mudam entre versões menores, e um `docker compose pull` sem supervisão na virada de 0.17 para 0.18 pode deixar um contêiner que se recusa a subir com o seu YAML atual.' },
-          { type: 'practice', text: 'Coloque uma câmera para funcionar antes de adicionar as demais. Quase toda thread de "o Frigate quebrou" termina na URL do substream de uma câmera específica, e isso é muito mais fácil de enxergar com uma única entrada na configuração.' },
+          { type: 'warning', text: 'Fixe a imagem em uma versão específica e atualize de propósito: faça backup de config.yml e frigate.db, leia as notas da versão e troque a tag. Correções de segurança chegam em versões pontuais, então não fique parado em uma antiga. Nunca exponha à internet a porta 5000, que não exige autenticação.' },
+          { type: 'practice', text: 'Suba uma única câmera primeiro. Uma URL de substream errada é muito mais fácil de achar com uma só entrada na configuração.' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'O que mudou no Frigate 0.18 e por que atualizar para a 0.18.4?',
+        content:
+          '**O Frigate 0.18.0 saiu em 12 de setembro de 2026; instale a 0.18.4 (6 de dezembro de 2026), porque ela corrige falhas de segurança que o projeto classifica como críticas.** Se você está na 0.17, planeje a atualização agora e faça backup antes.',
+        items: [
+          '**Segurança:** a 0.18.4 corrige uma falha que permitia a uma requisição sem login criar uma conta de administrador; o aviso inclui versões a partir da 0.17.0.',
+          '**Correção anterior:** a 0.18.3 fechou uma falha de execução remota de código no nginx (CVE-2026-123007) nas versões 0.18.0 a 0.18.2.',
+          '**Interface de configurações e perfis:** quase toda a configuração pode ser editada no navegador, e perfis nomeados mudam ajustes das câmeras sem reiniciar.',
+          '**Formato de configuração:** zonas e máscaras têm um formato novo com `enabled` e `friendly_name`; o Frigate tenta migrar arquivos antigos automaticamente.',
+          '**Snapshots:** apenas um arquivo WebP sem anotações é salvo em disco; JPEGs anotados são gerados pela API quando pedidos.',
+          '**Hardware:** o detector DeGirum foi removido, o DeepStack está obsoleto e as estatísticas de GPU Intel exigem kernel Linux 6.5 ou mais novo.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'Antes de atualizar, copie o config.yml, pare o Frigate e copie o frigate.db. Se a migração automática falhar, talvez você precise editar zonas e máscaras manualmente.' },
         ],
       },
       config: {
@@ -3570,17 +3731,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -3594,22 +3762,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1` e `subtype=0` são a convenção Dahua/Amcrest para substream e stream principal; a Reolink usa `h264Preview_01_sub` e `h264Preview_01_main`.',
-          '`retain.mode: motion` mantém gravação contínua apenas onde houve movimento, e é a principal alavanca de economia de armazenamento.',
+          '`subtype=1` e `subtype=0` são a convenção Dahua/Amcrest para substream e stream principal. Para muitas câmeras Reolink, a documentação recomenda streams HTTP-FLV via go2rtc.',
+          '`record.motion.days` mantém as gravações com movimento por essa quantidade de dias; `alerts` e `detections` definem separadamente a retenção dos itens de revisão.',
           '`review.alerts.required_zones` impede que um carro na via pública acorde o seu celular.',
-          'O Frigate 0.17 trouxe configuração completa pela interface, então a maior parte disso já pode ser editada no navegador em vez de na mão.',
+          'O Frigate 0.18 ganhou uma interface completa de configurações, então quase tudo pode ser editado no navegador. O YAML continua funcionando.',
         ],
         callouts: [
-          { type: 'tip', text: 'O Frigate 0.17 também introduziu Perfis — sobreposições de configuração nomeadas que você alterna sem reiniciar o contêiner. Um perfil "visitas em casa" que amplia required_zones é melhor do que editar o YAML duas vezes por semana.' },
+          { type: 'tip', text: 'O Frigate 0.18 também trouxe perfis: variações de configuração com nome, ativadas pela interface ou por MQTT sem reiniciar. Um perfil "visitas em casa" é mais prático que editar o YAML duas vezes por semana.' },
         ],
       },
       zones: {
         id: 'zones',
         title: 'Como zonas e máscaras eliminam alertas falsos?',
         content:
-          '**Zonas filtram quais detecções importam; máscaras de movimento impedem que o Frigate sequer olhe para uma região. Use uma zona quando o objeto é real mas irrelevante, e uma máscara quando o movimento nem é um objeto.** A presença em zona é avaliada pelo ponto central inferior da caixa delimitadora, então a zona precisa cobrir o chão onde estão pés ou rodas, não a altura das cabeças.',
+          '**As zonas filtram quais detecções importam; as máscaras de movimento fazem o Frigate ignorar o movimento em uma área ao decidir se roda a detecção. Use uma zona quando o objeto é real, mas irrelevante, e uma máscara de movimento quando o movimento não é um objeto.** A presença na zona é avaliada pelo ponto central inferior da caixa delimitadora, então a zona precisa cobrir o chão onde ficam os pés ou as rodas, não as cabeças.',
         items: [
-          '**Máscara de movimento:** para marcações de data e hora, uma árvore balançando, uma bandeira. O Frigate nunca roda detecção ali. Use para movimento que nunca será um objeto de interesse.',
+          '**Máscara de movimento:** o movimento nessa área (carimbo de hora, céu, bandeira) é ignorado na hora de decidir se a detecção roda. Objetos ainda podem ser detectados ali, portanto não é uma máscara de privacidade.',
           '**Máscara de filtro de objeto:** suprime um rótulo específico em uma região específica — o carro do vizinho permanentemente detectado como `car`, por exemplo.',
           '**Zona + `required_zones`:** o objeto é mesmo uma pessoa, mas uma pessoa na calçada não é um alerta. Essa é a correção certa para o fluxo de pedestres.',
           '**`loitering_time`:** exige que o objeto permaneça N segundos na zona — um entregador que sobe pelo caminho se qualifica, alguém que passa direto não.',
@@ -3622,10 +3790,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: 'Desenhar uma zona na metade superior do quadro não serve para nada. A presença é julgada pelo ponto central inferior da caixa delimitadora — desenhe as zonas no plano do chão.' },
-          { type: 'insight', text: 'Alertas falsos quase nunca são um problema de qualidade do modelo. Numa instalação residencial típica, zonas e required_zones removem mais ruído do que qualquer upgrade de detector.' },
+          { type: 'insight', text: 'Muitos alertas indesejados são detecções corretas em lugares que não interessam. Zonas e required_zones resolvem isso sem hardware novo.' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'No Frigate, uma máscara de movimento impede totalmente que a detecção rode naquela região, enquanto uma zona com required_zones deixa a detecção funcionar normalmente e apenas restringe quais detecções podem gerar um alerta.' },
+          { type: 'one-sentence', text: 'No Frigate, uma máscara de movimento ignora o movimento em uma região ao decidir se roda a detecção, enquanto uma zona com required_zones limita quais detecções podem gerar alerta.' },
         ],
       },
       homeAssistant: {
@@ -3634,9 +3802,9 @@ cameras:
         content:
           '**Configure primeiro a integração MQTT no Home Assistant, aponte o Frigate para o mesmo broker e só então instale a integração Frigate — ela cria entidades camera, image, sensor, switch e binary_sensor por câmera e por zona.** Sem MQTT configurado antes, a integração instala e não produz nada.',
         numberedItems: [
-          'Instale um broker MQTT (o add-on Mosquitto é a escolha usual) e adicione a integração MQTT no Home Assistant.',
+          'Instale um broker MQTT (o app Mosquitto é a escolha comum) e adicione a integração MQTT no Home Assistant.',
           'Aponte o bloco `mqtt` do config.yml do Frigate para o mesmo broker, com usuário e senha próprios.',
-          'Instale a integração Frigate pelo HACS ou como integração nativa e aponte-a para o host do Frigate.',
+          'Instale a integração do Frigate pelo HACS, reinicie o Home Assistant, adicione-a em Dispositivos e serviços e informe a URL do Frigate (a porta autenticada 8971 quando o Frigate roda em outra máquina).',
           'Ative a integração Media Source para que gravações e snapshots apareçam no navegador de mídia.',
           'Construa as automações sobre os sensores binários por zona, e não sobre os por câmera.',
         ],
@@ -3647,12 +3815,12 @@ cameras:
           { 'Tipo de entidade': 'camera', 'O que você obtém': 'Entidade de stream ao vivo servida pela retransmissão do Frigate na porta 8554', 'Para que usar': 'Cartões de painel e transmissão; apontar o Home Assistant para cá em vez de para a câmera evita uma segunda conexão com ela' },
           { 'Tipo de entidade': 'image', 'O que você obtém': 'O snapshot mais recente do último objeto detectado, por câmera', 'Para que usar': 'Anexar uma imagem a uma notificação no celular sem chamar a API de snapshot na mão' },
           { 'Tipo de entidade': 'sensor', 'O que você obtém': 'Contagens de objetos por zona e por câmera, além de números de desempenho do detector e dos processos', 'Para que usar': 'Lógica de ocupação e um painel de saúde do sistema — o tempo de inferência aqui é o aviso antecipado de que um detector caiu para a CPU' },
-          { 'Tipo de entidade': 'switch', 'O que você obtém': 'Chaves de detecção, gravação e snapshots por câmera', 'Para que usar': 'Automações de privacidade, como desligar a detecção interna quando a presença indicar que há alguém em casa' },
+          { 'Tipo de entidade': 'switch', 'O que você obtém': 'Chaves de detecção, gravação e snapshots por câmera', 'Para que usar': 'Automações de privacidade, como desligar detecção e gravação internas quando há alguém em casa' },
         ],
-        note: 'A integração também expõe as ações camera.turn_on e camera.turn_off, suporta vários servidores Frigate com configurações MQTT separadas e permite sobrescrever o modelo de URL RTSP com Jinja2.',
+        note: 'A integração também oferece as ações camera.turn_on e camera.turn_off e suporta vários servidores Frigate (cada um com seu topic_prefix e client_id MQTT), além de permitir substituir a URL RTSP com um template Jinja2. Se não conectar na porta 8971, verifique o TLS: o Home Assistant rejeita o certificado autoassinado padrão do Frigate.',
         callouts: [
           { type: 'warning', text: 'Se a integração Frigate instala mas nenhuma entidade aparece, a causa é quase sempre MQTT: ou a integração nunca foi adicionada no Home Assistant, ou Frigate e Home Assistant estão falando com brokers diferentes.' },
-          { type: 'practice', text: 'Dispare automações pelo sensor binário de zona somado a uma condição no rótulo do objeto. Um sensor de movimento de câmera dispara com chuva; `binary_sensor.driveway_driveway_apron_person` não.' },
+          { type: 'practice', text: 'Dispare automações pelo sensor de ocupação de uma zona e um tipo de objeto específicos, não pelo movimento bruto da câmera, que também reage a chuva e sombras.' },
         ],
       },
       aiFeatures: {
@@ -3665,11 +3833,11 @@ cameras:
           '**Modelo de embeddings:** o Jina CLIP V1 é o padrão; a variante `small` é quantizada e roda de forma aceitável na CPU, a `large` usa a GPU quando há uma.',
           '**O Jina CLIP V2** cobre 89 idiomas em vez de apenas inglês, mas o Frigate documenta cerca de 3% de melhoria em troca de bem mais RAM e tempo de inferência, e desaconselha inferência em CPU.',
           '**A reindexação é manual:** ativar a busca semântica não indexa objetos já existentes. Use o botão "Reindex" na interface ou defina `reindex: True`, contando com carga alta de CPU enquanto durar.',
-          '**Reconhecimento facial e de placas** rodam localmente e não exigem assinatura, embora os modelos do Frigate+ melhorem a eficiência.',
-          '**Descrições com GenAI:** a 0.17 adicionou suporte a múltiplos provedores e uma integração dedicada com llama.cpp, então as descrições podem vir de um modelo no seu próprio hardware — veja [automações com LLM local no Home Assistant](/pt/smart-home/ai-automations-local-llm).',
+          '**Reconhecimento facial e de placas** rodam localmente e não exigem assinatura, embora os modelos do Frigate+ melhorem a eficiência. Rostos são dados biométricos e placas podem identificar pessoas: verifique a lei antes de usar esses recursos com quem não é da sua casa. Isto não é orientação jurídica.',
+          '**Descrições com GenAI e chat:** a 0.18 permite configurar vários provedores, inclusive llama.cpp no seu hardware, e adiciona um chat. Um provedor na nuvem recebe as imagens que você envia a ele. Veja [automações com LLM local no Home Assistant](/pt/smart-home/ai-automations-local-llm).',
         ],
         callouts: [
-          { type: 'tip', text: 'Ative a busca semântica antes de acumular um ano de clipes. Reindexar 200.000 objetos rastreados em um mini PC sem GPU é trabalho de uma noite inteira.' },
+          { type: 'tip', text: 'Ative a busca semântica cedo. O Frigate não indexa objetos antigos sozinho, e reindexar um histórico longo em um mini PC sem GPU demora bastante.' },
           { type: 'note', text: 'O Frigate 0.16 acrescentou gatilhos de busca semântica — uma ação dispara quando um objeto rastreado corresponde a uma imagem ou descrição salva. É a ponte entre "pesquisar minhas gravações" e "automatizar pelo que elas significam".' },
         ],
       },
@@ -3698,45 +3866,45 @@ cameras:
           ],
         },
         items: [
-          'O modelo base do Frigate+ foi atualizado para 2026.0, construído sobre YOLOv9, com novos rótulos candidatos como `lawnmower` e `heron`.',
+          'O Frigate+ publica novos modelos base duas vezes por ano, e seus rótulos incluem `package`, `license_plate` e logotipos de transportadoras.',
           'Ainda não é possível adicionar rótulos personalizados livres: o treinamento se limita ao conjunto de rótulos suportado pelo Frigate.',
           'Reconhecimento facial e de placas não exigem a assinatura.',
         ],
         callouts: [
-          { type: 'insight', text: 'Assinar antes de ajustar as zonas é a forma mais comum de gastar US$ 50 sem ver melhoria alguma. Um modelo ajustado torna as detecções corretas mais confiáveis; ele não faz um pedestre corretamente detectado deixar de ser um pedestre.' },
+          { type: 'insight', text: 'Ajuste as zonas antes de assinar. Um modelo ajustado detecta com mais precisão; ele não torna irrelevante um pedestre detectado corretamente.' },
         ],
       },
       cost: {
         id: 'cost',
         title: 'Como o Frigate se compara em custo às câmeras por assinatura?',
         content:
-          '**O Frigate converte uma mensalidade de nuvem por câmera em um custo único de hardware que não cresce com o número de câmeras.** Acima de duas câmeras, o ponto de equilíbrio costuma cair dentro do primeiro ano.',
+          '**O Frigate troca uma cobrança recorrente na nuvem por um gasto único com hardware, e o software não cobra por câmera.** Se isso economiza depende da quantidade de câmeras, do plano comparado e do hardware que você já tem.',
         columns: ['Aspecto', 'Serviço em nuvem', 'Frigate'],
         rows: [
           { 'Aspecto': 'Custo recorrente', 'Serviço em nuvem': 'Mensal, muitas vezes por câmera', 'Frigate': 'Nenhum' },
           { 'Aspecto': 'Custo inicial', 'Serviço em nuvem': 'Só a câmera', 'Frigate': 'Host + detector + armazenamento' },
           { 'Aspecto': 'Detecção com IA', 'Serviço em nuvem': 'Nuvem do fabricante', 'Frigate': 'Local (OpenVINO/Hailo/ONNX)' },
           { 'Aspecto': 'Onde ficam as imagens', 'Serviço em nuvem': 'Data center do fabricante', 'Frigate': 'No seu disco' },
-          { 'Aspecto': 'Queda de internet', 'Serviço em nuvem': 'Degradado ou inoperante', 'Frigate': 'Plenamente funcional na LAN' },
+          { 'Aspecto': 'Queda de internet', 'Serviço em nuvem': 'Degradado ou inoperante', 'Frigate': 'A detecção e a gravação locais continuam' },
           { 'Aspecto': 'Risco de perder recursos', 'Serviço em nuvem': 'O fabricante pode mudar os planos', 'Frigate': 'A versão que você usa continua funcionando' },
         ],
         note: 'Adicionar uma câmera ao Frigate custa a câmera. Adicioná-la a um serviço por assinatura costuma custar a câmera mais outra linha na fatura — é aí que a diferença aumenta. Veja também [como ter uma casa inteligente sem assinaturas](/pt/smart-home/smart-home-without-subscriptions).',
         callouts: [
-          { type: 'note', text: 'Conte a energia com honestidade: um mini PC sempre ligado com discos consome cerca de 15–30 W. Em cinco anos é dinheiro real, mas continua bem abaixo da maioria dos planos de nuvem para várias câmeras.' },
+          { type: 'note', text: 'Conte também a eletricidade: como estimativa, não medição nossa, um mini PC sempre ligado com discos consome cerca de 15–30 W.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Erros comuns ao configurar o Frigate',
         content:
-          '**Cinco erros respondem pela maioria das montagens de Frigate que dão errado, e só um deles é sobre hardware.**',
+          '**Seis erros causam muitos problemas no Frigate, e a maioria é de configuração, não de hardware.**',
         items: [
-          '**Detectar no stream principal:** apontar o papel `detect` para um stream 4K multiplica o custo de decodificação sem nenhum ganho de precisão, porque a entrada do modelo é 320x320. Sempre detecte no substream e grave no principal.',
-          '**Deixar `shm_size` no padrão:** 128 MB cobrem cerca de duas câmeras em 720p. As câmeras além disso caem de forma intermitente, sem erro evidente. Defina `--shm-size=512mb` e siga em frente.',
+          '**Detectar no stream principal:** colocar o papel `detect` em um stream 4K multiplica a decodificação, em geral com pouco ganho. Detecte no substream e grave o principal.',
+          '**Deixar `shm_size` no padrão:** o Docker reserva 64 MB, e duas câmeras 720p precisam de cerca de 210 MB. Defina o valor, por exemplo 512 MB.',
           '**Instalar a integração do Home Assistant antes do MQTT:** a integração instala normalmente e não cria nada. Configure primeiro a integração MQTT no Home Assistant e o bloco `mqtt` no Frigate, apontando para o mesmo broker.',
           '**Resolver alertas falsos trocando de detector:** um pedestre na calçada é uma detecção correta. A solução é uma zona com `required_zones` e `loitering_time`, não um acelerador mais rápido ou um modelo pago.',
-          '**Gravar no SSD do sistema:** a escrita contínua de vídeo consome rápido a durabilidade de um SSD de consumo. Coloque `/media/frigate` em um HD, mantenha `/tmp/cache` rápido e use `retain.mode: motion`.',
-          '**Implantar em um LXC do Proxmox:** o repasse de dispositivos parece funcionar e depois quebra de um jeito não suportado e impossível de diagnosticar. Use uma máquina virtual QEMU.',
+          '**Gravar no SSD do sistema:** a escrita contínua de vídeo desgasta SSDs comuns. Coloque `/media/frigate` em um HD, mantenha `/tmp/cache` na memória e guarde só o que tiver movimento.',
+          '**Instalar em um LXC do Proxmox:** o Frigate não dá suporte oficial, e problemas de repasse de dispositivos são difíceis de depurar. Use uma VM QEMU.',
         ],
       },
       verdict: {
@@ -3762,14 +3930,14 @@ cameras:
         faqs: [
           { q: 'O que é o Frigate NVR?', a: 'O Frigate é um gravador de vídeo em rede de código aberto que executa detecção de objetos com IA localmente em streams de câmeras IP usando OpenCV e TensorFlow. Ele grava clipes com base no que foi detectado, e não em movimento bruto, e publica cada detecção via MQTT para que o Home Assistant possa automatizar em cima disso. O software principal não tem serviço de nuvem nem assinatura.' },
           { q: 'Ainda preciso de um TPU Google Coral para o Frigate em 2026?', a: 'Não. A documentação de hardware do Frigate afirma que o Coral já não é recomendado em instalações novas, exceto quando o consumo é uma restrição excepcionalmente rígida. Para uma montagem nova, os caminhos recomendados são o detector OpenVINO em uma iGPU Intel, um módulo Hailo-8 ou o detector ONNX em uma GPU NVIDIA já existente.' },
-          { q: 'Qual versão do Frigate devo rodar?', a: 'O Frigate 0.17.2, lançado em 28 de junho de 2026, é a versão estável atual. A 0.18.0 está em beta desde julho de 2026 — a terceira beta saiu em 8 de agosto de 2026 —, então use a 0.18 apenas se você estiver confortável com mudanças de configuração entre versões menores.' },
+          { q: 'Qual versão do Frigate devo rodar?', a: 'Use o Frigate 0.18.4, lançado em 6 de dezembro de 2026. Ele corrige uma falha que contorna a autenticação, classificada pelo projeto como crítica e que, segundo o aviso, afeta versões a partir da 0.17.0. A 0.18.3 já havia corrigido uma falha crítica do nginx nas versões 0.18.0 a 0.18.2. Faça backup da configuração e do banco de dados antes de atualizar.' },
           { q: 'Quanta RAM o Frigate precisa?', a: 'Detecção de objetos e gravação rodam com folga em 8 GB. A busca semântica eleva esse piso: o Frigate documenta 8 GB como mínimo, 16 GB ou mais com uma GPU dedicada como recomendação, e exige uma CPU compatível com as instruções AVX e AVX2.' },
           { q: 'Por que o Frigate fica alertando sobre pessoas que passam na frente da minha casa?', a: 'Porque essas são detecções corretas. Desenhe uma zona cobrindo apenas o chão dentro do seu terreno, defina review.alerts.required_zones para essa zona e acrescente loitering_time, para que quem passa precise parar antes de gerar um alerta. A presença é julgada pelo ponto central inferior da caixa delimitadora, então a zona precisa cobrir o plano do chão.' },
-          { q: 'O Frigate funciona sem conexão com a internet?', a: 'Sim. Detecção, gravação, MQTT e automações do Home Assistant funcionam inteiramente na sua rede local. Só a visualização remota de fora de casa e provedores de GenAI na nuvem precisam de conectividade — e a 0.17 acrescentou uma integração com llama.cpp para gerar descrições também localmente.' },
-          { q: 'Qual a diferença entre uma zona e uma máscara no Frigate?', a: 'Uma máscara de movimento impede que o Frigate execute qualquer detecção naquela região, o que serve para marcações de data e hora e folhagem em movimento constante. Uma zona deixa a detecção funcionar normalmente e apenas restringe, via required_zones, quais detecções podem gerar um alerta.' },
-          { q: 'Quantas câmeras um servidor Frigate aguenta?', a: 'Depende do tempo de inferência mais do que do número de câmeras: as detecções úteis por segundo equivalem a cerca de 1000 dividido pelo tempo de inferência em milissegundos, compartilhadas entre as câmeras. A 5 fps de detecção por câmera e com um detector de 8 ms como uma Intel Arc A750 em YOLOv9-320, sobra bastante margem para uma instalação residencial típica.' },
+          { q: 'O Frigate funciona sem conexão com a internet?', a: 'Sim. Detecção, gravação, MQTT e automações do Home Assistant rodam na sua rede local depois que os modelos necessários forem baixados. Acesso remoto, Frigate+ e provedores de GenAI na nuvem precisam de internet.' },
+          { q: 'Qual a diferença entre uma zona e uma máscara no Frigate?', a: 'Uma máscara de movimento faz o Frigate ignorar o movimento em uma área, como o carimbo de hora, ao decidir se roda a detecção; objetos ainda podem ser detectados ali. Uma zona com required_zones limita quais detecções geram alerta. A máscara serve para movimento que não é objeto, e a zona para objetos reais que só importam em certos lugares.' },
+          { q: 'Quantas câmeras um servidor Frigate aguenta?', a: 'Depende do tempo de inferência mais do que do número de câmeras: as detecções úteis por segundo equivalem a cerca de 1000 dividido pelo tempo de inferência em milissegundos, compartilhadas entre as câmeras. A 5 fps de detecção por câmera e com um detector de 8 ms como uma Intel Arc A750 em YOLO-NAS-320, sobra bastante margem para uma instalação residencial típica.' },
           { q: 'Preciso do Frigate+ para reconhecimento facial ou de placas?', a: 'Não. Reconhecimento facial e de placas rodam localmente sem assinatura, embora os modelos do Frigate+ possam melhorar a eficiência. O Frigate+ custa US$ 50 por ano e inclui até 12 modelos ajustados, com ajustes adicionais a US$ 5 cada.' },
-          { q: 'Posso rodar o Frigate em um contêiner LXC do Proxmox?', a: 'Não — LXC no Proxmox não é suportado explicitamente. Use uma máquina virtual QEMU. O repasse de uma iGPU, de um Coral ou de um módulo Hailo pode parecer funcionar em um LXC e depois falhar de um jeito impossível de suportar.' },
+          { q: 'Posso rodar o Frigate em um contêiner LXC do Proxmox?', a: 'É possível, mas o Frigate não oferece suporte oficial. A documentação recomenda uma máquina virtual QEMU no Proxmox, porque repassar uma iGPU, um Coral ou um Hailo por LXC e Docker pode ser difícil.' },
         ],
       },
       relatedReading: {
@@ -3795,8 +3963,8 @@ cameras:
           '**Configuração de zonas do Frigate** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones, loitering_time, valor padrão de inertia e requisitos da estimativa de velocidade.',
           '**Busca semântica do Frigate** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — requisitos de RAM e AVX2, comparação entre Jina CLIP V1 e V2 e comportamento da reindexação.',
           '**Integração do Frigate com o Home Assistant** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — MQTT como pré-requisito e os tipos de entidade criados pela integração.',
-          '**Versões do Frigate no GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — números de versão e datas de lançamento das 0.17.x e das betas 0.18.0.',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — preço da assinatura, ajustes incluídos e limitações de rótulos.',
+          '**Versões do Frigate no GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — números de versão, datas e mudanças incompatíveis da 0.18.0.',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — preço da assinatura, ajustes incluídos e limitações de rótulos.', '**Avisos de segurança do Frigate** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4) e [GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — versões afetadas e corrigidas das duas falhas críticas.',
         ],
       },
     },
@@ -3804,13 +3972,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Configurar o Frigate NVR: detectores, zonas e Home Assistant (2026)',
-      description: 'O Frigate 0.17.2 detecta com IA localmente, sem nuvem e sem assinatura. A documentação já não recomenda o Coral em instalações novas: qual detector usar.',
+      description: 'O Frigate 0.18.4 detecta com IA no seu próprio hardware: qual detector escolher, config.yml para a 0.18, Home Assistant e correções de segurança.',
       url: 'https://www.promptquorum.com/pt/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'pt-BR',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -3851,34 +4019,34 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'O que é o Frigate NVR?', acceptedAnswer: { '@type': 'Answer', text: 'O Frigate é um gravador de vídeo em rede de código aberto que executa detecção de objetos com IA localmente em streams de câmeras IP usando OpenCV e TensorFlow. Ele grava clipes com base no que foi detectado e publica cada detecção via MQTT para que o Home Assistant possa automatizar em cima disso.' } },
         { '@type': 'Question', name: 'Ainda preciso de um TPU Google Coral para o Frigate em 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Não. A documentação de hardware do Frigate afirma que o Coral já não é recomendado em instalações novas, exceto quando o consumo é uma restrição excepcionalmente rígida. Os caminhos recomendados são OpenVINO em uma iGPU Intel, um módulo Hailo-8 ou ONNX em uma GPU NVIDIA já existente.' } },
-        { '@type': 'Question', name: 'Qual versão do Frigate devo rodar?', acceptedAnswer: { '@type': 'Answer', text: 'O Frigate 0.17.2, lançado em 28 de junho de 2026, é a versão estável atual. A 0.18.0 está em beta desde julho de 2026, com a terceira beta em 8 de agosto de 2026.' } },
+        { '@type': 'Question', name: 'Qual versão do Frigate devo rodar?', acceptedAnswer: { '@type': 'Answer', text: 'Use o Frigate 0.18.4, lançado em 6 de dezembro de 2026. Ele corrige uma falha que contorna a autenticação, classificada pelo projeto como crítica e que, segundo o aviso, afeta versões a partir da 0.17.0. A 0.18.3 já havia corrigido uma falha crítica do nginx nas versões 0.18.0 a 0.18.2. Faça backup da configuração e do banco de dados antes de atualizar.' } },
         { '@type': 'Question', name: 'Quanta RAM o Frigate precisa?', acceptedAnswer: { '@type': 'Answer', text: 'Detecção de objetos e gravação rodam com folga em 8 GB. Para a busca semântica, o Frigate documenta 8 GB como mínimo, 16 GB ou mais com uma GPU dedicada como recomendação, e exige uma CPU compatível com AVX e AVX2.' } },
         { '@type': 'Question', name: 'Por que o Frigate fica alertando sobre pessoas que passam na frente da minha casa?', acceptedAnswer: { '@type': 'Answer', text: 'Porque essas são detecções corretas. Desenhe uma zona cobrindo apenas o chão dentro do seu terreno, defina review.alerts.required_zones para essa zona e acrescente loitering_time. A presença é julgada pelo ponto central inferior da caixa delimitadora.' } },
-        { '@type': 'Question', name: 'O Frigate funciona sem conexão com a internet?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Detecção, gravação, MQTT e automações do Home Assistant funcionam inteiramente na sua rede local. Só a visualização remota e provedores de GenAI na nuvem precisam de conectividade.' } },
-        { '@type': 'Question', name: 'Qual a diferença entre uma zona e uma máscara no Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Uma máscara de movimento impede que o Frigate execute qualquer detecção naquela região. Uma zona deixa a detecção funcionar normalmente e apenas restringe, via required_zones, quais detecções podem gerar um alerta.' } },
+        { '@type': 'Question', name: 'O Frigate funciona sem conexão com a internet?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Detecção, gravação, MQTT e automações do Home Assistant rodam na sua rede local depois que os modelos necessários forem baixados. Acesso remoto, Frigate+ e provedores de GenAI na nuvem precisam de internet.' } },
+        { '@type': 'Question', name: 'Qual a diferença entre uma zona e uma máscara no Frigate?', acceptedAnswer: { '@type': 'Answer', text: 'Uma máscara de movimento faz o Frigate ignorar o movimento em uma área, como o carimbo de hora, ao decidir se roda a detecção; objetos ainda podem ser detectados ali. Uma zona com required_zones limita quais detecções geram alerta. A máscara serve para movimento que não é objeto, e a zona para objetos reais que só importam em certos lugares.' } },
         { '@type': 'Question', name: 'Quantas câmeras um servidor Frigate aguenta?', acceptedAnswer: { '@type': 'Answer', text: 'Depende do tempo de inferência mais do que do número de câmeras: as detecções úteis por segundo equivalem a cerca de 1000 dividido pelo tempo de inferência em milissegundos, compartilhadas entre as câmeras.' } },
         { '@type': 'Question', name: 'Preciso do Frigate+ para reconhecimento facial ou de placas?', acceptedAnswer: { '@type': 'Answer', text: 'Não. Reconhecimento facial e de placas rodam localmente sem assinatura. O Frigate+ custa US$ 50 por ano e inclui até 12 modelos ajustados, com ajustes adicionais a US$ 5 cada.' } },
-        { '@type': 'Question', name: 'Posso rodar o Frigate em um contêiner LXC do Proxmox?', acceptedAnswer: { '@type': 'Answer', text: 'Não, LXC no Proxmox não é suportado explicitamente. Use uma máquina virtual QEMU. O repasse de uma iGPU, de um Coral ou de um módulo Hailo pode parecer funcionar e depois falhar de um jeito impossível de suportar.' } },
+        { '@type': 'Question', name: 'Posso rodar o Frigate em um contêiner LXC do Proxmox?', acceptedAnswer: { '@type': 'Answer', text: 'É possível, mas o Frigate não oferece suporte oficial. A documentação recomenda uma máquina virtual QEMU no Proxmox, porque repassar uma iGPU, um Coral ou um Hailo por LXC e Docker pode ser difícil.' } },
       ],
     },
   },
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-ar.webp',
     title: 'إعداد Frigate NVR: أجهزة الكشف والمناطق و Home Assistant (2026)',
     seoTitle: 'إعداد Frigate NVR 2026: الكاشف والمناطق والدمج',
     intro:
-      'Frigate هو مسجّل فيديو شبكي مفتوح المصدر يشغّل الكشف عن الأجسام بالذكاء الاصطناعي على عتادك الخاص، ويسلّم كل عملية كشف إلى Home Assistant على هيئة كيان قابل للأتمتة. يغطي هذا الدليل اختيار الكاشف في عام 2026 — حيث لم يعد Google Coral هو الجواب الافتراضي — إضافة إلى إعدادات تدفق الكاميرات، وملف config.yml عملي، والمناطق التي تُنهي فعليًا التنبيهات الكاذبة، والدمج مع Home Assistant، وما استجدّ في الإصدارين 0.16 و 0.17.',
+      '‏Frigate مسجّل فيديو شبكي مفتوح المصدر يشغّل كشف الأجسام بالذكاء الاصطناعي على عتادك الخاص ويمرّر كل عملية كشف إلى Home Assistant. يشرح هذا الدليل اختيار الكاشف وإعدادات بث الكاميرات وملف config.yml بصيغة 0.18 والمناطق التي تقلل الإنذارات الكاذبة والدمج مع Home Assistant وما تغيّر في Frigate 0.18.',
     metaDescription:
-      'يشغّل Frigate 0.17.2 الكشف بالذكاء الاصطناعي محليًا بلا سحابة ولا اشتراك. التوثيق لم يعد ينصح بـ Coral للتركيبات الجديدة: إليك الكاشف البديل الصحيح.',
+      'يشغّل Frigate 0.18.4 الكشف بالذكاء الاصطناعي على جهازك: أي كاشف تختار، وملف config.yml للإصدار 0.18، والدمج مع Home Assistant وإصلاحات الأمان.',
     twitterDescription:
-      'دليل عملي لبناء Frigate NVR: اختيار الكاشف في 2026، وإعدادات تدفق الكاميرات، وملف config.yml عملي، وضبط المناطق، والدمج مع Home Assistant.',
+      'دليل إعداد Frigate NVR: اختيار الكاشف وبث الكاميرات وملف config.yml للإصدار 0.18 وضبط المناطق والدمج مع Home Assistant.',
     readTime: '16 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'مستخدمو Home Assistant الذين يبنون نظام كاميرات بالذكاء الاصطناعي مستضافًا ذاتيًا عبر Frigate',
@@ -3891,20 +4059,20 @@ cameras:
       'مناطق frigate التنبيهات الكاذبة',
     ],
     leadAnswerBlock:
-      '**‏Frigate هو مسجّل NVR مفتوح المصدر يشغّل الكشف عن الأجسام بالذكاء الاصطناعي محليًا على تدفقات كاميراتك، ويعرض كل عملية كشف في Home Assistant على هيئة كيان.** اعتبارًا من Frigate 0.17.2، فإن نقطة البداية الموصى بها لأي تركيب جديد هي معالج رسوميات Intel المدمج (iGPU) مع كاشف OpenVINO، وليس Google Coral.',
+      '**‏Frigate مسجّل NVR مفتوح المصدر يشغّل كشف الأجسام بالذكاء الاصطناعي محليًا على بث كاميراتك ويعرض كل عملية كشف ككيان في Home Assistant.** الإصدار الحالي هو Frigate 0.18.4 (6 ديسمبر 2026) ويتضمن إصلاحًا أمنيًا حرجًا. في التركيبات الجديدة ابدأ بمعالج رسومي مدمج من Intel مع كاشف OpenVINO بدلًا من Google Coral.',
     quickAnswerTop: {
       ar: {
         question: 'كيف تُعِدّ Frigate NVR مع Home Assistant؟',
         answer:
           'شغّل Frigate داخل Docker بملف config.yml يوجّه الكشف إلى التدفق الفرعي منخفض الدقة لكل كاميرا، ويوجّه التسجيل إلى التدفق الرئيسي. اختر كاشفًا يدعمه عتادك (OpenVINO على iGPU من Intel، أو ONNX على بطاقة NVIDIA، أو وحدة Hailo-8)، ثم ثبّت تكامل Frigate في Home Assistant. يشترط Home Assistant إعداد تكامل MQTT مسبقًا، وهذه هي الخطوة التي تُغفَل في معظم عمليات الإعداد الأولى.',
         bullets: [
-          'الإصدار المستقر الحالي هو Frigate 0.17.2 (28 يونيو 2026)',
+          'الإصدار المستقر الحالي هو Frigate 0.18.4 (6 ديسمبر 2026) ويصلح ثغرة أمنية حرجة',
           'الكشف على 1280x720 بمعدل 5 fps، والتسجيل من التدفق الرئيسي بمعدل 15 fps',
           'لم يعد Frigate ينصح باستخدام Google Coral في التركيبات الجديدة',
-          'بطاقة Intel Arc A750 تنجز YOLOv9-320 في نحو 8 ms، و Intel UHD 730 iGPU في نحو 14 ms',
+          'ينشر Frigate نحو 14 ms لنموذج YOLOv9-tiny على معالج Intel UHD 730',
           'تكامل Home Assistant يشترط تكامل MQTT أولًا',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3913,7 +4081,7 @@ cameras:
       { label: 'أي كاشف تشتري', anchor: 'detector' },
       { label: 'عتاد الخادم والذاكرة', anchor: 'server-hardware' },
       { label: 'إعدادات تدفق الكاميرات', anchor: 'cameras' },
-      { label: 'تثبيت Frigate', anchor: 'install' },
+      { label: 'تثبيت Frigate', anchor: 'install' }, { label: 'جديد الإصدار 0.18', anchor: 'upgrade-018' },
       { label: 'ملف config.yml عملي', anchor: 'config' },
       { label: 'المناطق والأقنعة والتنبيهات الكاذبة', anchor: 'zones' },
       { label: 'الدمج مع Home Assistant', anchor: 'home-assistant' },
@@ -3927,7 +4095,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: '‏Frigate هو مسجّل NVR مفتوح المصدر يشغّل الكشف عن الأجسام بالذكاء الاصطناعي محليًا على تدفقات RTSP، وينشر كل عملية كشف إلى Home Assistant عبر MQTT، من دون خدمة سحابية ومن دون اشتراك.' },
-      { type: 'plain-terms', content: 'الكاميرا الذكية المعتادة ترسل الفيديو إلى شركة تقرّر بدلًا عنك ما إذا كان هناك شخص في المشهد، وتتقاضى مقابل ذلك رسمًا شهريًا. يؤدي Frigate هذه الخطوة على جهاز داخل منزلك: الفيديو لا يغادر المنزل، ولا توجد رسوم شهرية، وكل عملية كشف تتحول إلى حدث يستطيع Home Assistant التصرف بناءً عليه.' },
+      { type: 'plain-terms', content: 'ترسل كاميرات ذكية كثيرة الفيديو إلى شركة تقرر هل ظهر شخص، وغالبًا مقابل رسوم شهرية. ينفّذ Frigate هذه الخطوة على حاسوب في منزلك. تبقى التسجيلات على قرصك ما لم تفعّل ميزة عبر الإنترنت، ولا توجد رسوم شهرية للبرنامج، ويستطيع Home Assistant التصرف عند كل عملية كشف.' },
     ],
     sections: {
       tldr: {
@@ -3935,9 +4103,9 @@ cameras:
         title: 'النقاط الرئيسية',
         isTldr: true,
         content:
-          'توثيق Frigate نفسه لم يعد ينصح بشريحة Google Coral TPU في التركيبات الجديدة — وهي تحديدًا المسرّع الذي ما زالت معظم الأدلة تنصح بشرائه أولًا.',
+          'لم يعد توثيق Frigate يوصي بوحدة Google Coral TPU للتركيبات الجديدة، رغم أن أدلة قديمة كثيرة ما زالت تنصح بشرائها أولًا.',
         items: [
-          'الإصدار المستقر الحالي هو Frigate 0.17.2 (28 يونيو 2026)، بينما 0.18.0 في مرحلة بيتا منذ 8 أغسطس 2026',
+          'الإصدار المستقر الحالي هو Frigate 0.18.4 (6 ديسمبر 2026)؛ حدّث التركيبات الأقدم لأنه يصلح ثغرة حرجة لتجاوز المصادقة',
           'ابدأ بالكاشف: iGPU من Intel مع كاشف OpenVINO هو أرخص بداية جدّية، بينما تتوسع Hailo-8 أو بطاقة NVIDIA إلى ما هو أبعد',
           'أصبح Coral خيارًا احتياطيًا لا افتراضيًا — ولا يُنصح به إلا حين يكون استهلاك الطاقة هو القيد الحاسم',
           'تدفقان لكل كاميرا: 1280x720 بمعدل 5 fps للكشف، والتدفق الرئيسي بالدقة الكاملة بمعدل 15 fps للتسجيل',
@@ -3973,7 +4141,7 @@ cameras:
           '**اشترِ جهازًا بمعالج Intel يحوي iGPU واستخدم كاشف OpenVINO إن كنت تبدأ من الصفر؛ واشترِ وحدة Hailo-8 إن كنت تريد أدنى زمن استجابة لكل واط؛ واستخدم كاشف ONNX إن كان الجهاز يحوي بطاقة NVIDIA أصلًا.** ينصّ توثيق Frigate على أن Coral لم يعد موصى به في التركيبات الجديدة، إلا حين يكون قيد الطاقة صارمًا بصورة غير معتادة.',
         items: [
           'استخدم **OpenVINO** إذا كان الجهاز يحوي معالج Intel من الجيل السادس أو أحدث — فالـ iGPU مدفوع ثمنه سلفًا ولا يحتاج عتادًا إضافيًا.',
-          'استخدم **ONNX** إذا كان الجهاز يحوي بطاقة NVIDIA أو AMD؛ إذ يكتشف Frigate المنصة تلقائيًا.',
+          'استخدم **ONNX** إذا كان الجهاز يضم معالجًا رسوميًا من NVIDIA أو AMD، مع صورة `-tensorrt` لـ NVIDIA أو `-rocm` لـ AMD.',
           'استخدم **Hailo-8 / Hailo-8L** إذا أردت زمن استجابة بمستوى المسرّعات داخل منفذ M.2 وباستهلاك منخفض.',
           'استخدم **TensorRT** تحديدًا على لوحات NVIDIA Jetson — راجع [مراجعة NVIDIA Jetson Orin Nano للذكاء الاصطناعي في المنزل الذكي](/ar/smart-home/nvidia-jetson-orin-nano-smart-home-review).',
           'استخدم **edgetpu** (أي Coral) فقط حين يكون استهلاك الواط هو القيد الحاسم وتقبل بمجموعة نماذج تتقادم.',
@@ -3981,8 +4149,8 @@ cameras:
         ],
         columns: ['الكاشف', 'العتاد', 'زمن الاستدلال (منشور)'],
         rows: [
-          { 'الكاشف': 'openvino', 'العتاد': 'Intel Arc A750', 'زمن الاستدلال (منشور)': 'نحو 4 ms لـ MobileNetV2 / 8 ms لـ YOLOv9-320' },
-          { 'الكاشف': 'openvino', 'العتاد': 'Intel NPU', 'زمن الاستدلال (منشور)': 'نحو 6 ms لـ MobileNetV2 / 11 ms لـ YOLOv9-320' },
+          { 'الكاشف': 'openvino', 'العتاد': 'Intel Arc A750', 'زمن الاستدلال (منشور)': 'نحو 4 ms لـ MobileNetV2 / 8 ms لـ YOLO-NAS-320' },
+          { 'الكاشف': 'openvino', 'العتاد': 'Intel NPU', 'زمن الاستدلال (منشور)': 'نحو 6 ms لـ MobileNetV2 / 11 ms لـ YOLOv9-s-320' },
           { 'الكاشف': 'openvino', 'العتاد': 'Intel UHD 730 iGPU', 'زمن الاستدلال (منشور)': 'نحو 10 ms لـ MobileNetV2 / 14 ms لـ YOLOv9-tiny' },
           { 'الكاشف': 'hailo8l', 'العتاد': 'Hailo-8', 'زمن الاستدلال (منشور)': 'نحو 6 ms لـ SSD MobileNet / 7 ms لـ YOLOv6n' },
           { 'الكاشف': 'hailo8l', 'العتاد': 'Hailo-8L', 'زمن الاستدلال (منشور)': 'نحو 10 ms لـ SSD MobileNet / 11 ms لـ YOLOv6n' },
@@ -3991,9 +4159,9 @@ cameras:
           { 'الكاشف': 'onnx', 'العتاد': 'AMD Radeon 780M', 'زمن الاستدلال (منشور)': 'نحو 14 ms لـ YOLOv9-tiny-320' },
           { 'الكاشف': 'zmq', 'العتاد': 'Apple M3 Pro', 'زمن الاستدلال (منشور)': 'نحو 6 ms لـ YOLOv9-tiny-320' },
         ],
-        note: 'هذه الأرقام هي ما ينشره Frigate لكل كاشف، وليست قياسات أجرتها PromptQuorum. يوفّر Frigate كذلك أنواع الكواشف rknn (وحدات NPU من Rockchip) و memryx و synaptics و deepstack و degirum.',
+        note: 'الأرقام منشورة من Frigate لكل كاشف وليست قياسات من PromptQuorum. يدعم Frigate أيضًا كواشف rknn (Rockchip) وmemryx وsynaptics وaxengine (AXERA). أزال الإصدار 0.18 كاشف DeGirum وأعلن إيقاف DeepStack تدريجيًا.',
         callouts: [
-          { type: 'warning', text: 'ما زالت معظم أدلة Frigate تبدأ بعبارة «اشترِ وحدة Coral». هذه النصيحة تسبق العمل على OpenVINO و Hailo و ONNX في الإصدارين 0.16 و 0.17، وصفحة العتاد في Frigate نفسها باتت تناقضها صراحةً بالنسبة للتركيبات الجديدة.' },
+          { type: 'warning', text: 'إذا نصحك دليل بشراء Coral أولًا فتحقق من تاريخه: صفحة العتاد في Frigate لم تعد توصي به للتركيبات الجديدة إلا عند قيود طاقة شديدة أو عتاد لا يستطيع استخدام مسرّع آخر.' },
           { type: 'tip', text: 'تُقدَّر سعة Coral من حيث عدد الكاميرات بنحو 1000 / inference_speed إطارًا في الثانية، موزعة على جميع الكاميرات. عند كشف بمعدل 5 fps، تغطي ميزانية 10 ms نحو 20 تدفقًا نظريًا، لكن خفض التردد الحراري وحدود طاقة USB يقلّصان هذا الرقم.' },
         ],
         snippetBlocks: [
@@ -4006,8 +4174,8 @@ cameras:
         content:
           '**جهاز Mini PC صغير بمعالج Intel من سلسلة N أو Core i، مع 8–16 GB من الذاكرة، وقرص SSD لنظام التشغيل، وقرص صلب منفصل للتسجيلات، يغطي منزلًا نموذجيًا بأربع إلى ثماني كاميرات.** نادرًا ما يكون المعالج هو عنق الزجاجة؛ القيود الحقيقية هي الذاكرة المشتركة، وتحمّل القرص للكتابة، وما إذا كنت تريد البحث الدلالي أيضًا.',
         items: [
-          '**الذاكرة المشتركة (`shm`):** القيمة الافتراضية 128 MB تكفي لكاميرتين تقريبًا بدقة 720p. يقدّر Frigate نحو 66.63 MB لكل كاميرا بدقة 1280x720 مع السجلات، أي نحو 253 MB لثماني كاميرات.',
-          '**اضبط `--shm-size` صراحةً:** القيمة `--shm-size=512mb` آمنة لمعظم التركيبات؛ والقيمة الصغيرة جدًا لا تظهر كخطأ واضح بل ككاميرات تسقط من الخدمة.',
+          '**الذاكرة المشتركة (`shm`):** القيمة الافتراضية في Docker هي 64 MB فقط. وبحسب التوثيق تحتاج كاميرتان بكشف 720p إلى نحو 210 MB.',
+          '**حدّد `shm_size` صراحةً:** يستخدم مثال Compose الرسمي 512 MB؛ احسب القيمة بالحاسبة في دليل التثبيت. غالبًا ما يعني خطأ "Bus error" أنها صغيرة جدًا.',
           '**ثلاث نقاط تحميل:** المسار `/config` لملف YAML وقاعدة البيانات، و `/media/frigate` للمقاطع والتسجيلات والتصديرات، و `/tmp/cache` للمقاطع قيد المعالجة.',
           '**التسجيلات على قرص صلب:** الكتابة المستمرة تستهلك عمر أقراص SSD الاستهلاكية. ضع `/media/frigate` على قرص صلب وأبقِ `/tmp/cache` على تخزين سريع.',
           '**الذاكرة لميزات الذكاء الاصطناعي:** يحتاج البحث الدلالي إلى 8 GB كحد أدنى ومعالج يدعم AVX و AVX2؛ والموصى به 16 GB مع بطاقة رسوميات.',
@@ -4020,9 +4188,9 @@ cameras:
           { 'التكوين': 'حاسب مكتبي ببطاقة RTX 3050 فأعلى', 'الكاشف': 'onnx', 'مناسب لـ': 'تشغيل Frigate ونموذج LLM محلي على جهاز واحد' },
           { 'التكوين': 'Raspberry Pi 5', 'الكاشف': 'edgetpu / hailo8l', 'مناسب لـ': 'من 1 إلى 3 كاميرات، بميزانية طاقة ضيقة' },
         ],
-        note: 'يدعم Frigate تشغيل Docker على نظام Debian مباشرةً، وإضافة Home Assistant، و Kubernetes عبر Helm، و Unraid، وأجهزة NAS من Synology و QNAP، و ESXi، و macOS على Apple Silicon. أما على Proxmox فاستخدم جهازًا افتراضيًا بنمط QEMU؛ إذ إن LXC غير مدعوم صراحةً.',
+        note: 'أعداد الكاميرات في الجدول تقديرات تخطيطية تقريبية. يوثّق Frigate التثبيت عبر Docker وتطبيق Home Assistant وKubernetes وUnraid وأجهزة Synology وQNAP وESXi وmacOS على Apple Silicon، ويفضّل Docker مباشرة على Debian. وعلى Proxmox يوصي بآلة افتراضية QEMU؛ أما LXC فغير مدعوم رسميًا.',
         callouts: [
-          { type: 'warning', text: 'تشغيل Frigate داخل حاوية LXC على Proxmox غير مدعوم. تمرير وحدة Coral أو iGPU يبدو ناجحًا في البداية ثم يتعطل بطريقة لا يستطيع أحد تشخيصها نيابةً عنك. استخدم جهازًا افتراضيًا.' },
+          { type: 'warning', text: 'لا يدعم Frigate رسميًا التشغيل داخل حاوية LXC على Proxmox، وقد يصعب تمرير Coral أو المعالج الرسومي عبر طبقتين من الحاويات. الطريقة الموثقة هي آلة QEMU افتراضية.' },
           { type: 'practice', text: 'إن أردت جهازًا واحدًا يجمع Frigate و Home Assistant ونموذج LLM محلي، فحدّد المواصفات انطلاقًا من متطلبات النموذج أولًا — راجع [ترشيحات أجهزة Mini PC لـ Home Assistant والذكاء الاصطناعي المحلي](/ar/smart-home/best-mini-pc-home-assistant-local-ai).' },
           { type: 'tip', text: 'حساب سعة قرص التسجيل يدويًا بناءً على عدد الكاميرات ومعدل البت ومدة الاحتفاظ أمر مرهق — [حاسبة تخزين كاميرات المراقبة المجانية من EncajaKit](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/) تقوم بذلك نيابة عنك (الأداة نفسها متاحة باللغة الإسبانية فقط).' },
         ],
@@ -4031,7 +4199,7 @@ cameras:
         id: 'cameras',
         title: 'كيف ينبغي ضبط الكاميرات من أجل Frigate؟',
         content:
-          '**اضبط تدفقين داخل برنامج الكاميرا نفسه: تدفق فرعي بدقة 1280x720 ومعدل 5 fps للكشف، والتدفق الرئيسي بالدقة الأصلية ومعدل 15 fps للتسجيل، وكلاهما بترميز H.264 وبنسبة أبعاد متطابقة.** يعمل نموذج الكشف في Frigate على مدخل بحجم 320x320، لذا فإن تدفق كشف بدقة 4K لا يضيف شيئًا ويكلّف الكثير من قدرة فك الترميز.',
+          '**اضبط بثّين في برنامج الكاميرا: بثًا فرعيًا 1280x720 بمعدل 5 fps للكشف، والبث الرئيسي بالدقة الأصلية بمعدل 15 fps للتسجيل، وكلاهما H.264 وبنفس نسبة الأبعاد.** يطبّق Frigate نموذجه على مقاطع مقتطعة من مناطق الحركة، عادةً 320x320، لذا فإن الكشف بدقة 4K يزيد عبء فك الترميز أساسًا؛ ولا تفيد الدقة الأعلى إلا مع الأجسام الصغيرة جدًا.',
         numberedItems: [
           'داخل برنامج الكاميرا، اضبط التدفق الفرعي على 1280x720 و 5 fps وترميز H.264، مع فاصل إطار مفتاحي قدره 5 (إطار مفتاحي كل ثانية).',
           'اضبط التدفق الرئيسي على الدقة الأصلية للكاميرا — أي 2688x1520 في مستشعر 4 ميجابكسل شائع — بمعدل 15 fps وترميز H.264 وفاصل إطار مفتاحي قدره 30.',
@@ -4046,27 +4214,27 @@ cameras:
           'للاطلاع على كاميرات تتيح RTSP و ONVIF على نحو سليم، راجع [دليل شراء كاميرات المراقبة المحلية لتركيبات Frigate](/ar/smart-home/best-local-security-cameras-2027).',
         ],
         callouts: [
-          { type: 'tip', text: 'إذا كانت الأجسام في نهاية الممر لا تُكتشف أبدًا، فالسبب عادةً هو الدقة لا النموذج: عند تصغير 1280x720 إلى مدخل 320x320، لا يبقى من الشخص البعيد سوى بضع بكسلات. قسّم هذا المشهد على كاميرا ثانية أو تدفق مقرَّب بدل رفع دقة الكشف بصورة عامة.' },
-          { type: 'note', text: 'يسحب Frigate كل كاميرا مرة واحدة ويخدم بقية العملاء من تلك النسخة، ولهذا وجّه Home Assistant إلى Frigate لا إلى الكاميرا مباشرةً.' },
+          { type: 'tip', text: 'إذا لم تُكتشف الأجسام في نهاية الممر أبدًا فالأرجح أنها صغيرة جدًا في الصورة. ارفع دقة الكشف لتلك الكاميرا فقط، أو أضف كاميرا ثانية أو بثًا مقرّبًا لتلك المنطقة.' },
+          { type: 'note', text: 'يسحب Frigate كل كاميرا مرة واحدة ويخدم بقية العملاء من تلك النسخة، ولهذا وجّه Home Assistant إلى Frigate لا إلى الكاميرا مباشرةً.' }, { type: 'warning', text: 'الكاميرات التي تصوّر رصيفًا أو شارعًا أو ملك الجيران أو مكان عمل قد تخضع لقوانين حماية البيانات. وجّهها نحو ملكك، واستخدم إخفاء الخصوصية في الكاميرا عند الحاجة، وقلّل مدة الاحتفاظ، وتحقق من القواعد في بلدك. هذا ليس استشارة قانونية.' },
         ],
       },
       install: {
         id: 'install',
         title: 'كيف تثبّت Frigate؟',
         content:
-          '**استخدم Docker Compose على مضيف Debian مباشر إن أردت المسار المدعوم؛ واستخدم إضافة Home Assistant إن قبلت بتحكم أقل مقابل تثبيت بنقرة واحدة.** وكلاهما يحتاج إلى ملف config.yml نفسه ووسيط MQTT نفسه.',
+          '**استخدم Docker Compose على جهاز Debian دون طبقة افتراضية، وهي الطريقة التي يوصي بها Frigate؛ أما تطبيق Home Assistant (الإضافة سابقًا) فأسهل لكنه يمنحك تحكمًا أقل.** وكلاهما يستخدم ملف config.yml نفسه.',
         numberedItems: [
           'ثبّت Docker على مضيف مبني على Debian، ثم أنشئ مجلدَي `/config` و `/media/frigate`.',
           'اكتب ملف `config.yml` مبسّطًا بكاميرا واحدة ومن دون كتلة كواشف، ليبدأ Frigate بالقيم الافتراضية وتتأكد من وصول التدفق.',
           'شغّل الحاوية بقيمة `shm_size` صريحة ومع تمرير الجهاز المناسب: `/dev/dri` لمعالجات Intel، أو بيئة تشغيل GPU لبطاقات NVIDIA، أو `/dev/hailo0` لوحدات Hailo.',
-          'افتح واجهة الويب وتحقق من صورة الكاميرا ومعدل إطارات الكشف وزمن الاستدلال المعروض في صفحة النظام.',
+          'افتح واجهة الويب على المنفذ 8971 وسجّل الدخول بكلمة مرور المدير المطبوعة في سجلات الحاوية عند أول تشغيل، ثم غيّرها وتحقق من صورة الكاميرا وسرعة الاستدلال في صفحة النظام.',
           'أضف كتلة `detectors` الفعلية، ثم أعد التشغيل وتحقق من هبوط زمن الاستدلال إلى الرقم المنشور لعتادك.',
           'اضبط وسيط MQTT في `config.yml`، ثم أضف تكامل Frigate داخل Home Assistant.',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -4087,8 +4255,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: 'ثبّت وسم الصورة على إصدار محدد بدلًا من `stable`. فمخططات إعداد Frigate تتغير بين الإصدارات الفرعية، وتنفيذ `docker compose pull` بلا إشراف عند الانتقال من 0.17 إلى 0.18 قد يترك لك حاوية ترفض العمل بملف YAML الحالي.' },
-          { type: 'practice', text: 'شغّل كاميرا واحدة قبل إضافة البقية. فمعظم النقاشات من نوع «Frigate لا يعمل» تنتهي عند رابط التدفق الفرعي لكاميرا بعينها، وهو أمر أسهل بكثير في الكشف حين لا يوجد سوى مدخل واحد في ملف الإعداد.' },
+          { type: 'warning', text: 'ثبّت الصورة على إصدار محدد وحدّث عن قصد: انسخ config.yml وfrigate.db احتياطيًا، واقرأ ملاحظات الإصدار، ثم غيّر الوسم. تصل إصلاحات الأمان في إصدارات فرعية فلا تبقَ على إصدار قديم. ولا تعرّض المنفذ 5000 غير المحمي بالمصادقة للإنترنت.' },
+          { type: 'practice', text: 'ابدأ بكاميرا واحدة. العثور على رابط بث فرعي خاطئ أسهل بكثير عندما يكون في الإعداد مدخل واحد.' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'ما الذي تغيّر في Frigate 0.18، ولماذا التحديث إلى 0.18.4؟',
+        content:
+          '**صدر Frigate 0.18.0 في 12 سبتمبر 2026؛ ثبّت 0.18.4 (6 ديسمبر 2026) لأنه يصلح ثغرات أمنية يصنفها المشروع حرجة.** إذا كنت على 0.17 فخطط للتحديث الآن بعد أخذ نسخة احتياطية.',
+        items: [
+          '**الأمان:** يصلح 0.18.4 تجاوزًا للمصادقة كان يسمح لطلب غير مصادَق بإنشاء حساب مدير؛ وتشمل النشرة الإصدارات بدءًا من 0.17.0.',
+          '**إصلاح سابق:** سدّ الإصدار 0.18.3 ثغرة تنفيذ أوامر عن بُعد في nginx (CVE-2026-123007) في الإصدارات 0.18.0 إلى 0.18.2.',
+          '**واجهة الإعدادات والملفات التعريفية:** يمكن تعديل الإعداد كله تقريبًا من المتصفح، وتبدّل الملفات التعريفية إعدادات الكاميرات دون إعادة تشغيل.',
+          '**صيغة الإعداد:** تستخدم المناطق والأقنعة صيغة جديدة فيها `enabled` و`friendly_name`؛ ويحاول Frigate ترحيل الإعدادات القديمة تلقائيًا.',
+          '**اللقطات:** يُحفظ على القرص ملف WebP نظيف فقط؛ وتُنشأ صور JPEG المعلّمة عبر API عند الطلب.',
+          '**العتاد:** أُزيل كاشف DeGirum، وأُعلن إيقاف DeepStack تدريجيًا، وتتطلب إحصاءات معالج Intel الرسومي نواة Linux 6.5 أو أحدث.',
+        ],
+        callouts: [
+          { type: 'warning', text: 'قبل التحديث انسخ config.yml، ثم أوقف Frigate وانسخ frigate.db. إذا فشل الترحيل التلقائي فقد تضطر إلى تعديل المناطق والأقنعة يدويًا.' },
         ],
       },
       config: {
@@ -4120,17 +4305,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -4144,22 +4336,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          'القيمتان `subtype=1` و `subtype=0` هما عرف Dahua و Amcrest للتدفق الفرعي والرئيسي؛ بينما تستخدم Reolink الصيغتين `h264Preview_01_sub` و `h264Preview_01_main`.',
-          'يحتفظ `retain.mode: motion` بالتسجيل المستمر حيث وقعت حركة فقط، وهو أكبر عامل لتوفير مساحة التخزين.',
+          '`subtype=1` و`subtype=0` هما اصطلاح Dahua/Amcrest للبث الفرعي والرئيسي. وللعديد من كاميرات Reolink يوصي التوثيق ببث HTTP-FLV عبر go2rtc.',
+          'يحتفظ `record.motion.days` بالتسجيلات التي فيها حركة لهذا العدد من الأيام؛ ويحدد `alerts` و`detections` مدة الاحتفاظ بعناصر المراجعة كلٌّ على حدة.',
           'يمنع `review.alerts.required_zones` أن توقظ سيارة عابرة في الطريق العام هاتفك.',
-          'أضاف الإصدار 0.17 إعدادًا كاملًا عبر الواجهة، فصار معظم ما سبق قابلًا للتحرير من المتصفح بدل الكتابة اليدوية.',
+          'أضاف Frigate 0.18 واجهة إعدادات كاملة، فيمكن تعديل معظم ذلك من المتصفح. ويظل تعديل YAML متاحًا.',
         ],
         callouts: [
-          { type: 'tip', text: 'أضاف الإصدار 0.17 أيضًا ملفات التعريف (Profiles) — وهي تجاوزات إعداد مسمّاة يمكن التبديل بينها دون إعادة تشغيل الحاوية. إنشاء ملف تعريف باسم «ضيوف في المنزل» يوسّع required_zones أفضل من تحرير YAML مرتين أسبوعيًا.' },
+          { type: 'tip', text: 'أضاف Frigate 0.18 أيضًا الملفات التعريفية (Profiles): تعديلات مسماة على الإعداد تبدّل بينها من الواجهة أو عبر MQTT دون إعادة تشغيل. ملف "لدينا ضيوف" أسهل من تعديل YAML مرتين أسبوعيًا.' },
         ],
       },
       zones: {
         id: 'zones',
         title: 'كيف تُنهي المناطق والأقنعة التنبيهات الكاذبة؟',
         content:
-          '**تُرشّح المناطق ما يهمّك من عمليات الكشف، بينما تمنع أقنعة الحركة Frigate من النظر إلى منطقة أصلًا. استخدم منطقة حين يكون الجسم حقيقيًا لكنه غير مهم، واستخدم قناعًا حين لا تكون الحركة جسمًا أساسًا.** يُقاس الوجود داخل المنطقة عند النقطة الوسطى السفلية لمربع الإحاطة، لذا يجب أن تغطي المنطقة الأرض حيث تقف الأقدام أو العجلات، لا ارتفاع الرؤوس.',
+          '**تحدد المناطق أي عمليات الكشف تهمك، أما أقنعة الحركة فتجعل Frigate يتجاهل الحركة في جزء من الصورة عند تقرير تشغيل الكشف. استخدم منطقة عندما يكون الجسم حقيقيًا لكنه غير مهم، وقناع حركة عندما لا تكون الحركة جسمًا.** يُقيَّم الوجود داخل المنطقة عند منتصف الحافة السفلية لمربع الإحاطة، لذا يجب أن تغطي المنطقة الأرض حيث الأقدام أو العجلات لا حيث الرؤوس.',
         items: [
-          '**قناع الحركة:** لتغطية طوابع الوقت المطبوعة، أو شجرة مضطربة، أو راية. لا يشغّل Frigate الكشف هناك إطلاقًا. استخدمه مع حركة لن تكون أبدًا جسمًا يهمّك.',
+          '**قناع الحركة:** يتجاهل الحركة في منطقة مثل ختم الوقت أو السماء أو علم عند تقرير تشغيل الكشف. قد تُكتشف الأجسام هناك مع ذلك، فهو ليس قناع خصوصية.',
           '**قناع تصفية الأجسام:** يكبح تسمية بعينها في منطقة بعينها — مثل سيارة الجار المتوقفة التي تُكتشف دائمًا بوصفها `car`.',
           '**منطقة مع `required_zones`:** الجسم شخص فعلًا، لكن شخصًا على الرصيف ليس تنبيهًا. هذا هو العلاج الصحيح لحركة المارة.',
           '**‏`loitering_time`:** يشترط بقاء الجسم داخل المنطقة N ثانية — فعامل التوصيل الصاعد في الممر يستوفي الشرط، والمارّ العابر لا يستوفيه.',
@@ -4172,10 +4364,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: 'رسم منطقة في النصف العلوي من الإطار لا يفيد شيئًا. فالوجود يُقاس عند النقطة الوسطى السفلية لمربع الإحاطة — ارسم المناطق على مستوى الأرض.' },
-          { type: 'insight', text: 'التنبيهات الكاذبة لا تكاد تكون يومًا مشكلة في جودة النموذج. في تركيب سكني نموذجي، تزيل المناطق و required_zones ضجيجًا أكثر مما يزيله أي ترقية للكاشف.' },
+          { type: 'insight', text: 'كثير من الإنذارات المزعجة عمليات كشف صحيحة في أماكن لا تهمك. تعالجها المناطق وrequired_zones دون عتاد جديد.' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'في Frigate، يوقف قناع الحركة تشغيل الكشف في تلك المنطقة تمامًا، بينما تترك المنطقة مع required_zones الكشف يعمل بصورة طبيعية وتكتفي بتقييد أي عمليات كشف يُسمح لها بإطلاق تنبيه.' },
+          { type: 'one-sentence', text: 'في Frigate يتجاهل قناع الحركة الحركة في منطقة عند تقرير تشغيل الكشف، بينما تحدد المنطقة مع required_zones أي عمليات الكشف يمكنها رفع إنذار.' },
         ],
       },
       homeAssistant: {
@@ -4184,9 +4376,9 @@ cameras:
         content:
           '**اضبط تكامل MQTT في Home Assistant أولًا، ووجّه Frigate إلى الوسيط نفسه، ثم ثبّت تكامل Frigate — فهو ينشئ كيانات من نوع camera و image و sensor و switch و binary_sensor لكل كاميرا ولكل منطقة.** ومن دون إعداد MQTT مسبقًا، سيُثبَّت التكامل ولن يُنتج شيئًا.',
         numberedItems: [
-          'ثبّت وسيط MQTT (وإضافة Mosquitto هي الخيار المعتاد) وأضف تكامل MQTT في Home Assistant.',
+          'ثبّت وسيط MQTT (الخيار المعتاد هو تطبيق Mosquitto) وأضف تكامل MQTT في Home Assistant.',
           'وجّه كتلة `mqtt` في ملف config.yml الخاص بـ Frigate إلى الوسيط نفسه، باسم مستخدم وكلمة مرور مستقلين.',
-          'ثبّت تكامل Frigate عبر HACS أو بوصفه تكاملًا أساسيًا، ووجّهه إلى مضيف Frigate.',
+          'ثبّت تكامل Frigate عبر HACS، وأعد تشغيل Home Assistant، ثم أضفه من «الأجهزة والخدمات» وأدخل رابط Frigate (المنفذ المحمي 8971 إذا كان Frigate على جهاز آخر).',
           'فعّل تكامل Media Source لتظهر التسجيلات واللقطات في متصفح الوسائط.',
           'ابنِ الأتمتة على المستشعرات الثنائية الخاصة بالمناطق لا على تلك الخاصة بالكاميرات.',
         ],
@@ -4197,12 +4389,12 @@ cameras:
           { 'نوع الكيان': 'camera', 'ما الذي تحصل عليه': 'كيان بث مباشر يُقدَّم من إعادة بث Frigate على المنفذ 8554', 'فيمَ تستخدمه': 'بطاقات لوحة التحكم والبث؛ وتوجيه Home Assistant إلى هنا بدل الكاميرا يتجنب اتصالًا ثانيًا بالكاميرا' },
           { 'نوع الكيان': 'image', 'ما الذي تحصل عليه': 'أحدث لقطة لآخر جسم مكتشف في كل كاميرا', 'فيمَ تستخدمه': 'إرفاق صورة بإشعار الهاتف من دون استدعاء واجهة اللقطات يدويًا' },
           { 'نوع الكيان': 'sensor', 'ما الذي تحصل عليه': 'أعداد الأجسام لكل منطقة ولكل كاميرا، إضافةً إلى أرقام أداء الكاشف والعمليات', 'فيمَ تستخدمه': 'منطق الإشغال ولوحة سلامة النظام — وزمن الاستدلال هنا هو إنذارك المبكر بأن الكاشف عاد إلى المعالج' },
-          { 'نوع الكيان': 'switch', 'ما الذي تحصل عليه': 'مفاتيح للكشف والتسجيل واللقطات لكل كاميرا', 'فيمَ تستخدمه': 'أتمتة الخصوصية، مثل تعطيل الكشف الداخلي متى دلّ التواجد على أن أحدًا في المنزل' },
+          { 'نوع الكيان': 'switch', 'ما الذي تحصل عليه': 'مفاتيح للكشف والتسجيل واللقطات لكل كاميرا', 'فيمَ تستخدمه': 'أتمتة للخصوصية، مثل إيقاف الكشف والتسجيل داخل المنزل عند وجود أحد فيه' },
         ],
-        note: 'يوفّر التكامل أيضًا الإجراءين camera.turn_on و camera.turn_off، ويدعم عدة خوادم Frigate بإعدادات MQTT منفصلة، ويتيح تجاوز قالب رابط RTSP عبر Jinja2.',
+        note: 'يدعم التكامل أيضًا الإجراءين camera.turn_on وcamera.turn_off وعدة خوادم Frigate (يحتاج كل منها إلى topic_prefix وclient_id خاصين في MQTT)، ويتيح استبدال رابط RTSP بقالب Jinja2. إذا تعذر الاتصال على المنفذ 8971 فتحقق من TLS: يرفض Home Assistant شهادة Frigate الافتراضية الموقعة ذاتيًا.',
         callouts: [
           { type: 'warning', text: 'إذا تم تثبيت تكامل Frigate ولم تظهر أي كيانات، فالسبب دائمًا تقريبًا هو MQTT: إما أن التكامل لم يُضَف أصلًا في Home Assistant، أو أن Frigate و Home Assistant يتصلان بوسيطين مختلفين.' },
-          { type: 'practice', text: 'أطلق الأتمتة من المستشعر الثنائي للمنطقة مع شرط على تسمية الجسم. فمستشعر حركة الكاميرا وحده سيُطلق مع المطر، أما `binary_sensor.driveway_driveway_apron_person` فلن يفعل.' },
+          { type: 'practice', text: 'شغّل الأتمتة من مستشعر الإشغال لمنطقة ونوع جسم محددين، لا من حركة الكاميرا الخام التي تتأثر بالمطر والظلال.' },
         ],
       },
       aiFeatures: {
@@ -4215,11 +4407,11 @@ cameras:
           '**نموذج التضمين:** النموذج الافتراضي هو Jina CLIP V1؛ والنسخة `small` مُكمَّمة وتعمل بصورة مقبولة على المعالج، بينما تستخدم النسخة `large` بطاقة الرسوميات عند توفرها.',
           '**‏Jina CLIP V2** يدعم 89 لغة بدل الإنجليزية وحدها، لكن Frigate يوثّقه بتحسّن نحو 3% مقابل ذاكرة وزمن استدلال أعلى بكثير، ولا ينصح بتشغيله على المعالج.',
           '**إعادة الفهرسة يدوية:** تفعيل البحث الدلالي لا يفهرس الأجسام القديمة. استخدم زر «Reindex» في الواجهة أو اضبط `reindex: True`، وتوقّع حملًا مرتفعًا على المعالج أثناء التنفيذ.',
-          '**التعرف على الوجوه واللوحات** يعملان محليًا ولا يحتاجان اشتراكًا، وإن كانت نماذج Frigate+ ترفع الكفاءة.',
-          '**أوصاف GenAI:** أضاف الإصدار 0.17 دعم عدة مزوّدين وتكاملًا مخصصًا مع llama.cpp، فصار بالإمكان توليد الأوصاف من نموذج على عتادك — راجع [أتمتة Home Assistant بنموذج LLM محلي](/ar/smart-home/ai-automations-local-llm).',
+          '**التعرف على الوجوه واللوحات** يعملان محليًا ولا يحتاجان اشتراكًا، وإن كانت نماذج Frigate+ ترفع الكفاءة. الوجوه بيانات حيوية ولوحات السيارات قد تحدد هوية أشخاص، لذا تحقق من القانون قبل استخدامهما مع من هم خارج أسرتك. هذا ليس استشارة قانونية.',
+          '**أوصاف GenAI والمحادثة:** يتيح الإصدار 0.18 إعداد عدة مزودين، منهم llama.cpp على عتادك، ويضيف واجهة محادثة. المزود السحابي يستلم الصور التي ترسلها إليه. راجع [أتمتة Home Assistant بنموذج LLM محلي](/ar/smart-home/ai-automations-local-llm).',
         ],
         callouts: [
-          { type: 'tip', text: 'فعّل البحث الدلالي قبل أن تتراكم لديك مقاطع سنة كاملة. فإعادة فهرسة 200,000 جسم متتبَّع على جهاز Mini PC بلا بطاقة رسوميات مهمة تستغرق ليلة كاملة.' },
+          { type: 'tip', text: 'فعّل البحث الدلالي مبكرًا. لا يفهرس Frigate الأجسام القديمة من تلقاء نفسه، وإعادة فهرسة سجل طويل على حاسوب صغير دون معالج رسومي تستغرق وقتًا طويلًا.' },
           { type: 'note', text: 'أضاف الإصدار 0.16 محفّزات البحث الدلالي — إذ يُطلق إجراء ما حين يطابق جسم متتبَّع صورة أو وصفًا محفوظًا. وهذا هو الجسر بين «البحث في تسجيلاتي» و«الأتمتة بناءً على معناها».' },
         ],
       },
@@ -4248,45 +4440,45 @@ cameras:
           ],
         },
         items: [
-          'حُدِّث النموذج الأساسي في Frigate+ إلى الإصدار 2026.0 المبني على YOLOv9، مع تسميات مرشّحة جديدة مثل `lawnmower` و `heron`.',
+          'ينشر Frigate+ نماذج أساسية جديدة مرتين في السنة، وتشمل تصنيفاته `package` و`license_plate` وشعارات شركات التوصيل.',
           'لا يمكن بعد إضافة تسميات مخصصة حرّة، إذ يقتصر التدريب على مجموعة التسميات التي يدعمها Frigate.',
           'لا يشترط التعرف على الوجوه واللوحات وجود اشتراك.',
         ],
         callouts: [
-          { type: 'insight', text: 'الاشتراك قبل ضبط المناطق هو أشيع طريقة لإنفاق 50 دولارًا من دون أي تحسن. فالنموذج المضبوط يجعل عمليات الكشف الصحيحة أكثر موثوقية، لكنه لا يجعل المارّ الذي كُشف بصورة صحيحة يكفّ عن كونه مارًّا.' },
+          { type: 'insight', text: 'اضبط المناطق قبل الاشتراك. النموذج المضبوط يكشف بدقة أعلى، لكنه لا يجعل مارًّا اكتُشف بشكل صحيح غير مهم.' },
         ],
       },
       cost: {
         id: 'cost',
         title: 'كيف يقارَن Frigate بكاميرات الاشتراك من حيث التكلفة؟',
         content:
-          '**يحوّل Frigate رسمًا سحابيًا متكررًا لكل كاميرا إلى تكلفة عتاد تُدفع مرة واحدة ولا تزيد بزيادة عدد الكاميرات.** وابتداءً من كاميرتين، تقع نقطة التعادل عادةً داخل السنة الأولى.',
+          '**يستبدل Frigate الرسوم السحابية المتكررة بتكلفة عتاد لمرة واحدة، ولا يفرض البرنامج رسومًا لكل كاميرا.** يتوقف التوفير على عدد الكاميرات والخطة التي تقارن بها والعتاد الذي تملكه.',
         columns: ['الجانب', 'خدمة كاميرات سحابية', 'Frigate'],
         rows: [
           { 'الجانب': 'التكلفة المتكررة', 'خدمة كاميرات سحابية': 'شهرية، وغالبًا لكل كاميرا', 'Frigate': 'لا شيء' },
           { 'الجانب': 'التكلفة الأولية', 'خدمة كاميرات سحابية': 'الكاميرا فقط', 'Frigate': 'مضيف وكاشف وتخزين' },
           { 'الجانب': 'الكشف بالذكاء الاصطناعي', 'خدمة كاميرات سحابية': 'سحابة الشركة المصنّعة', 'Frigate': 'محلي (OpenVINO/Hailo/ONNX)' },
           { 'الجانب': 'مكان حفظ اللقطات', 'خدمة كاميرات سحابية': 'مركز بيانات الشركة', 'Frigate': 'قرصك الخاص' },
-          { 'الجانب': 'انقطاع الإنترنت', 'خدمة كاميرات سحابية': 'أداء منقوص أو توقف', 'Frigate': 'يعمل بالكامل على الشبكة المحلية' },
+          { 'الجانب': 'انقطاع الإنترنت', 'خدمة كاميرات سحابية': 'أداء منقوص أو توقف', 'Frigate': 'يستمر الكشف والتسجيل محليًا' },
           { 'الجانب': 'خطر إلغاء الميزات', 'خدمة كاميرات سحابية': 'قد تغيّر الشركة الباقات', 'Frigate': 'الإصدار الذي تشغّله يظل يعمل' },
         ],
         note: 'إضافة كاميرا إلى Frigate تكلّف ثمن الكاميرا فقط. أما إضافتها إلى خدمة اشتراك فتكلّف عادةً ثمن الكاميرا وسطرًا إضافيًا في الفاتورة — وهنا تتسع الفجوة. راجع أيضًا [إدارة منزل ذكي بلا اشتراكات](/ar/smart-home/smart-home-without-subscriptions).',
         callouts: [
-          { type: 'note', text: 'احسب الكهرباء بصدق: جهاز Mini PC يعمل دائمًا مع أقراصه يستهلك نحو 15–30 واط. على مدى خمس سنوات هذا مبلغ حقيقي، لكنه يظل أقل بكثير من معظم الباقات السحابية متعددة الكاميرات.' },
+          { type: 'note', text: 'احسب الكهرباء أيضًا: كتقدير تقريبي، لا قياسًا أجريناه، يستهلك حاسوب صغير يعمل دائمًا مع أقراصه نحو 15–30 W.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'أخطاء شائعة عند إعداد Frigate',
         content:
-          '**خمسة أخطاء تفسّر معظم عمليات بناء Frigate الفاشلة، وواحد منها فقط يتعلق بالعتاد.**',
+          '**ستة أخطاء تسبب كثيرًا من المشكلات مع Frigate، ومعظمها في الإعداد لا في العتاد.**',
         items: [
-          '**تشغيل الكشف على التدفق الرئيسي:** توجيه الدور `detect` إلى تدفق 4K يضاعف تكلفة فك الترميز بلا أي مكسب في الدقة، لأن مدخل النموذج 320x320. اكشف دائمًا على التدفق الفرعي وسجّل على الرئيسي.',
-          '**ترك `shm_size` على قيمته الافتراضية:** القيمة 128 MB تغطي كاميرتين تقريبًا بدقة 720p. وما زاد عن ذلك يسقط بصورة متقطعة بلا رسالة خطأ واضحة. اضبط `--shm-size=512mb` وامضِ.',
+          '**الكشف على البث الرئيسي:** إسناد دور `detect` إلى بث 4K يضاعف فك الترميز، غالبًا بفائدة قليلة. اكشف على البث الفرعي وسجّل البث الرئيسي.',
+          '**ترك `shm_size` على قيمته الافتراضية:** يمنح Docker 64 MB بينما تحتاج كاميرتان 720p إلى نحو 210 MB. حدّد القيمة، مثلًا 512 MB.',
           '**تثبيت تكامل Home Assistant قبل MQTT:** سيُثبَّت التكامل بسلاسة ولن يُنشئ شيئًا. اضبط أولًا تكامل MQTT في Home Assistant وكتلة `mqtt` في Frigate على الوسيط نفسه.',
           '**معالجة التنبيهات الكاذبة بتغيير الكاشف:** المارّ على الرصيف عملية كشف صحيحة. والعلاج منطقة مع `required_zones` و `loitering_time`، لا مسرّع أسرع ولا نموذج مدفوع.',
-          '**التسجيل على قرص SSD الخاص بالنظام:** الكتابة المستمرة للفيديو تستهلك عمر أقراص SSD الاستهلاكية بسرعة. ضع `/media/frigate` على قرص صلب، وأبقِ `/tmp/cache` سريعًا، واضبط `retain.mode: motion`.',
-          '**النشر داخل حاوية LXC على Proxmox:** يبدو تمرير الأجهزة ناجحًا ثم يتعطل بطريقة غير مدعومة وغير قابلة للتشخيص. استخدم جهازًا افتراضيًا بنمط QEMU.',
+          '**التسجيل على قرص SSD الخاص بالنظام:** الكتابة المستمرة للفيديو تستهلك عمر الأقراص الاستهلاكية. ضع `/media/frigate` على قرص صلب، وأبقِ `/tmp/cache` في الذاكرة، واحتفظ بتسجيلات الحركة فقط.',
+          '**التثبيت في حاوية LXC على Proxmox:** غير مدعوم رسميًا، ومشكلات تمرير الأجهزة صعبة التشخيص. استخدم آلة QEMU افتراضية.',
         ],
       },
       verdict: {
@@ -4312,14 +4504,14 @@ cameras:
         faqs: [
           { q: 'ما هو Frigate NVR؟', a: 'Frigate هو مسجّل فيديو شبكي مفتوح المصدر يشغّل الكشف عن الأجسام بالذكاء الاصطناعي محليًا على تدفقات كاميرات IP باستخدام OpenCV و TensorFlow. يسجّل المقاطع بناءً على ما تم كشفه لا على الحركة المجردة، وينشر كل عملية كشف عبر MQTT ليتمكن Home Assistant من الأتمتة بناءً عليها. ولا توجد في البرنامج الأساسي خدمة سحابية ولا اشتراك.' },
           { q: 'هل ما زلت أحتاج إلى Google Coral TPU مع Frigate في 2026؟', a: 'لا. ينصّ توثيق العتاد في Frigate على أن Coral لم يعد موصى به في التركيبات الجديدة، إلا حين يكون قيد الطاقة صارمًا بصورة غير معتادة. وللتركيب الجديد، فإن المسارات الموصى بها هي كاشف OpenVINO على iGPU من Intel، أو وحدة Hailo-8، أو كاشف ONNX على بطاقة NVIDIA موجودة.' },
-          { q: 'أي إصدار من Frigate ينبغي تشغيله؟', a: 'الإصدار Frigate 0.17.2 الصادر في 28 يونيو 2026 هو الإصدار المستقر الحالي. أما 0.18.0 فهو في مرحلة بيتا منذ يوليو 2026، وصدرت البيتا الثالثة في 8 أغسطس 2026، لذا لا تشغّله إلا إن كنت مرتاحًا لتغيّر الإعدادات بين الإصدارات الفرعية.' },
+          { q: 'أي إصدار من Frigate ينبغي تشغيله؟', a: 'استخدم Frigate 0.18.4 الصادر في 6 ديسمبر 2026. يصلح ثغرة لتجاوز المصادقة يصنفها المشروع حرجة، وتشير النشرة الأمنية إلى تأثر الإصدارات بدءًا من 0.17.0. كما أصلح 0.18.3 ثغرة حرجة في nginx في الإصدارات 0.18.0 إلى 0.18.2. انسخ الإعدادات وقاعدة البيانات احتياطيًا قبل التحديث.' },
           { q: 'كم من الذاكرة يحتاج Frigate؟', a: 'يعمل الكشف عن الأجسام والتسجيل بأريحية ضمن 8 GB. أما البحث الدلالي فيرفع هذا الحد: يوثّق Frigate 8 GB كحد أدنى، و 16 GB أو أكثر مع بطاقة رسوميات مخصصة كتوصية، ويشترط معالجًا يدعم تعليمات AVX و AVX2.' },
           { q: 'لماذا ينبّهني Frigate باستمرار على المارة أمام منزلي؟', a: 'لأن تلك عمليات كشف صحيحة. ارسم منطقة تغطي الأرض داخل ملكيتك فقط، واضبط review.alerts.required_zones على تلك المنطقة، وأضف loitering_time حتى يضطر المارّ إلى التوقف قبل إطلاق التنبيه. يُقاس الوجود عند النقطة الوسطى السفلية لمربع الإحاطة، لذا يجب أن تغطي المنطقة مستوى الأرض.' },
-          { q: 'هل يعمل Frigate من دون اتصال بالإنترنت؟', a: 'نعم. يعمل الكشف والتسجيل و MQTT وأتمتة Home Assistant بالكامل على شبكتك المحلية. ولا يحتاج إلى اتصال سوى المشاهدة عن بُعد من خارج المنزل ومزوّدو GenAI السحابيون الاختياريون، وقد أضاف الإصدار 0.17 تكاملًا مع llama.cpp لتوليد الأوصاف محليًا أيضًا.' },
-          { q: 'ما الفرق بين المنطقة والقناع في Frigate؟', a: 'قناع الحركة يمنع Frigate من تشغيل أي كشف في تلك المنطقة، وهو مناسب لطوابع الوقت المطبوعة وأوراق الشجر الدائمة الحركة. أما المنطقة فتترك الكشف يعمل بصورة طبيعية وتقيّد فقط، عبر required_zones، أي عمليات كشف يُسمح لها بإطلاق تنبيه. القناع لما ليس جسمًا، والمنطقة لأجسام حقيقية لا تعنيك.' },
-          { q: 'كم كاميرا يستطيع خادم Frigate واحد تشغيلها؟', a: 'يتحدد ذلك بزمن الاستدلال أكثر من عدد الكاميرات مباشرةً: فعدد عمليات الكشف المفيدة في الثانية يساوي تقريبًا 1000 مقسومًا على زمن الاستدلال بالميلي ثانية، موزعًا على الكاميرات. وعند كشف بمعدل 5 fps لكل كاميرا وكاشف زمنه 8 ms مثل Intel Arc A750 على YOLOv9-320، يبقى هامش كبير لتركيب سكني نموذجي.' },
+          { q: 'هل يعمل Frigate من دون اتصال بالإنترنت؟', a: 'نعم. يعمل الكشف والتسجيل وMQTT وأتمتة Home Assistant على شبكتك المحلية بعد تنزيل النماذج المطلوبة. أما الوصول عن بُعد وFrigate+ ومزودو GenAI السحابيون فتحتاج إلى الإنترنت.' },
+          { q: 'ما الفرق بين المنطقة والقناع في Frigate؟', a: 'قناع الحركة يجعل Frigate يتجاهل الحركة في منطقة، مثل ختم الوقت، عند تقرير تشغيل الكشف؛ وقد تُكتشف الأجسام هناك مع ذلك. أما المنطقة مع required_zones فتحدد أي عمليات الكشف ترفع إنذارًا. استخدم القناع للحركة التي ليست جسمًا، والمنطقة للأجسام الحقيقية التي لا تهمك إلا في أماكن معينة.' },
+          { q: 'كم كاميرا يستطيع خادم Frigate واحد تشغيلها؟', a: 'يتحدد ذلك بزمن الاستدلال أكثر من عدد الكاميرات مباشرةً: فعدد عمليات الكشف المفيدة في الثانية يساوي تقريبًا 1000 مقسومًا على زمن الاستدلال بالميلي ثانية، موزعًا على الكاميرات. وعند كشف بمعدل 5 fps لكل كاميرا وكاشف زمنه 8 ms مثل Intel Arc A750 على YOLO-NAS-320، يبقى هامش كبير لتركيب سكني نموذجي.' },
           { q: 'هل أحتاج إلى Frigate+ للتعرف على الوجوه أو لوحات المركبات؟', a: 'لا. يعمل التعرف على الوجوه واللوحات محليًا من دون اشتراك، وإن كانت نماذج Frigate+ ترفع الكفاءة. يكلّف Frigate+ مبلغ 50 دولارًا سنويًا ويشمل ما يصل إلى 12 نموذجًا مضبوطًا، مع 5 دولارات لكل ضبط إضافي — وهو مفيد مع التصنيف الخاطئ المتكرر، لا مع حركة المارة.' },
-          { q: 'هل يمكنني تشغيل Frigate داخل حاوية LXC على Proxmox؟', a: 'لا — فـ LXC على Proxmox غير مدعوم صراحةً. استخدم جهازًا افتراضيًا بنمط QEMU بدلًا من ذلك. وقد يبدو تمرير iGPU أو Coral أو وحدة Hailo ناجحًا داخل LXC ثم يتعطل بطريقة لا يمكن دعمها.' },
+          { q: 'هل يمكنني تشغيل Frigate داخل حاوية LXC على Proxmox؟', a: 'هذا ممكن لكنه غير مدعوم رسميًا من Frigate. يوصي التوثيق بآلة QEMU افتراضية على Proxmox، لأن تمرير المعالج الرسومي أو Coral أو Hailo عبر LXC وDocker قد يكون صعبًا.' },
         ],
       },
       relatedReading: {
@@ -4345,8 +4537,8 @@ cameras:
           '**إعداد المناطق في Frigate** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — القيم required_zones و loitering_time والقيمة الافتراضية لـ inertia ومتطلبات تقدير السرعة.',
           '**البحث الدلالي في Frigate** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — متطلبات الذاكرة و AVX2، ومقارنة Jina CLIP V1 و V2، وسلوك إعادة الفهرسة.',
           '**تكامل Frigate مع Home Assistant** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — اشتراط MQTT وأنواع الكيانات التي ينشئها التكامل.',
-          '**إصدارات Frigate على GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — أرقام الإصدارات وتواريخ الإطلاق لـ 0.17.x وبيتا 0.18.0.',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — سعر الاشتراك وعدد عمليات الضبط المشمولة وقيود التسميات.',
+          '**إصدارات Frigate على GitHub** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — أرقام الإصدارات وتواريخها والتغييرات غير المتوافقة في 0.18.0.',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — سعر الاشتراك وعدد عمليات الضبط المشمولة وقيود التسميات.', '**النشرات الأمنية لـ Frigate** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4) و[GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — الإصدارات المتأثرة والمصلحة للثغرتين الحرجتين.',
         ],
       },
     },
@@ -4354,13 +4546,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'إعداد Frigate NVR: أجهزة الكشف والمناطق و Home Assistant (2026)',
-      description: 'يشغّل Frigate 0.17.2 الكشف بالذكاء الاصطناعي محليًا بلا سحابة ولا اشتراك. التوثيق لم يعد ينصح بـ Coral للتركيبات الجديدة: إليك الكاشف البديل الصحيح.',
+      description: 'يشغّل Frigate 0.18.4 الكشف بالذكاء الاصطناعي على جهازك: أي كاشف تختار، وملف config.yml للإصدار 0.18، والدمج مع Home Assistant وإصلاحات الأمان.',
       url: 'https://www.promptquorum.com/ar/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'ar',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -4401,34 +4593,34 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'ما هو Frigate NVR؟', acceptedAnswer: { '@type': 'Answer', text: 'Frigate هو مسجّل فيديو شبكي مفتوح المصدر يشغّل الكشف عن الأجسام بالذكاء الاصطناعي محليًا على تدفقات كاميرات IP باستخدام OpenCV و TensorFlow. يسجّل المقاطع بناءً على ما تم كشفه، وينشر كل عملية كشف عبر MQTT ليتمكن Home Assistant من الأتمتة بناءً عليها.' } },
         { '@type': 'Question', name: 'هل ما زلت أحتاج إلى Google Coral TPU مع Frigate في 2026؟', acceptedAnswer: { '@type': 'Answer', text: 'لا. ينصّ توثيق العتاد في Frigate على أن Coral لم يعد موصى به في التركيبات الجديدة، إلا حين يكون قيد الطاقة صارمًا بصورة غير معتادة. والمسارات الموصى بها هي OpenVINO على iGPU من Intel، أو وحدة Hailo-8، أو ONNX على بطاقة NVIDIA موجودة.' } },
-        { '@type': 'Question', name: 'أي إصدار من Frigate ينبغي تشغيله؟', acceptedAnswer: { '@type': 'Answer', text: 'الإصدار Frigate 0.17.2 الصادر في 28 يونيو 2026 هو الإصدار المستقر الحالي. أما 0.18.0 فهو في مرحلة بيتا منذ يوليو 2026، وصدرت البيتا الثالثة في 8 أغسطس 2026.' } },
+        { '@type': 'Question', name: 'أي إصدار من Frigate ينبغي تشغيله؟', acceptedAnswer: { '@type': 'Answer', text: 'استخدم Frigate 0.18.4 الصادر في 6 ديسمبر 2026. يصلح ثغرة لتجاوز المصادقة يصنفها المشروع حرجة، وتشير النشرة الأمنية إلى تأثر الإصدارات بدءًا من 0.17.0. كما أصلح 0.18.3 ثغرة حرجة في nginx في الإصدارات 0.18.0 إلى 0.18.2. انسخ الإعدادات وقاعدة البيانات احتياطيًا قبل التحديث.' } },
         { '@type': 'Question', name: 'كم من الذاكرة يحتاج Frigate؟', acceptedAnswer: { '@type': 'Answer', text: 'يعمل الكشف عن الأجسام والتسجيل بأريحية ضمن 8 GB. أما البحث الدلالي فيوثّق له Frigate 8 GB كحد أدنى، و 16 GB أو أكثر مع بطاقة رسوميات مخصصة كتوصية، ويشترط معالجًا يدعم AVX و AVX2.' } },
         { '@type': 'Question', name: 'لماذا ينبّهني Frigate باستمرار على المارة أمام منزلي؟', acceptedAnswer: { '@type': 'Answer', text: 'لأن تلك عمليات كشف صحيحة. ارسم منطقة تغطي الأرض داخل ملكيتك فقط، واضبط review.alerts.required_zones على تلك المنطقة، وأضف loitering_time. يُقاس الوجود عند النقطة الوسطى السفلية لمربع الإحاطة.' } },
-        { '@type': 'Question', name: 'هل يعمل Frigate من دون اتصال بالإنترنت؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. يعمل الكشف والتسجيل و MQTT وأتمتة Home Assistant بالكامل على شبكتك المحلية. ولا يحتاج إلى اتصال سوى المشاهدة عن بُعد ومزوّدو GenAI السحابيون الاختياريون.' } },
-        { '@type': 'Question', name: 'ما الفرق بين المنطقة والقناع في Frigate؟', acceptedAnswer: { '@type': 'Answer', text: 'قناع الحركة يمنع Frigate من تشغيل أي كشف في تلك المنطقة. أما المنطقة فتترك الكشف يعمل بصورة طبيعية وتقيّد فقط، عبر required_zones، أي عمليات كشف يُسمح لها بإطلاق تنبيه.' } },
+        { '@type': 'Question', name: 'هل يعمل Frigate من دون اتصال بالإنترنت؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. يعمل الكشف والتسجيل وMQTT وأتمتة Home Assistant على شبكتك المحلية بعد تنزيل النماذج المطلوبة. أما الوصول عن بُعد وFrigate+ ومزودو GenAI السحابيون فتحتاج إلى الإنترنت.' } },
+        { '@type': 'Question', name: 'ما الفرق بين المنطقة والقناع في Frigate؟', acceptedAnswer: { '@type': 'Answer', text: 'قناع الحركة يجعل Frigate يتجاهل الحركة في منطقة، مثل ختم الوقت، عند تقرير تشغيل الكشف؛ وقد تُكتشف الأجسام هناك مع ذلك. أما المنطقة مع required_zones فتحدد أي عمليات الكشف ترفع إنذارًا. استخدم القناع للحركة التي ليست جسمًا، والمنطقة للأجسام الحقيقية التي لا تهمك إلا في أماكن معينة.' } },
         { '@type': 'Question', name: 'كم كاميرا يستطيع خادم Frigate واحد تشغيلها؟', acceptedAnswer: { '@type': 'Answer', text: 'يتحدد ذلك بزمن الاستدلال أكثر من عدد الكاميرات: فعدد عمليات الكشف المفيدة في الثانية يساوي تقريبًا 1000 مقسومًا على زمن الاستدلال بالميلي ثانية، موزعًا على الكاميرات.' } },
         { '@type': 'Question', name: 'هل أحتاج إلى Frigate+ للتعرف على الوجوه أو لوحات المركبات؟', acceptedAnswer: { '@type': 'Answer', text: 'لا. يعمل التعرف على الوجوه واللوحات محليًا من دون اشتراك. يكلّف Frigate+ مبلغ 50 دولارًا سنويًا ويشمل ما يصل إلى 12 نموذجًا مضبوطًا، مع 5 دولارات لكل ضبط إضافي.' } },
-        { '@type': 'Question', name: 'هل يمكنني تشغيل Frigate داخل حاوية LXC على Proxmox؟', acceptedAnswer: { '@type': 'Answer', text: 'لا، فـ LXC على Proxmox غير مدعوم صراحةً. استخدم جهازًا افتراضيًا بنمط QEMU بدلًا من ذلك. وقد يبدو تمرير iGPU أو Coral أو وحدة Hailo ناجحًا ثم يتعطل بطريقة لا يمكن دعمها.' } },
+        { '@type': 'Question', name: 'هل يمكنني تشغيل Frigate داخل حاوية LXC على Proxmox؟', acceptedAnswer: { '@type': 'Answer', text: 'هذا ممكن لكنه غير مدعوم رسميًا من Frigate. يوصي التوثيق بآلة QEMU افتراضية على Proxmox، لأن تمرير المعالج الرسومي أو Coral أو Hailo عبر LXC وDocker قد يكون صعبًا.' } },
       ],
     },
   },
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-27',
-    dateModified: '2026-08-27',
-    next_refresh_due: '2027-02-27',
-    last_full_refresh: '2026-08-27',
+    dateModified: '2026-12-11',
+    next_refresh_due: '2027-06-11',
+    last_full_refresh: '2026-12-11',
     current_hardware_mentioned: ['Google Coral USB/M.2', 'Hailo-8 / Hailo-8L', 'Intel Arc A750', 'Intel UHD 730 iGPU', 'Intel NPU', 'NVIDIA RTX 3050 / RTX 3070', 'AMD Radeon 780M', 'Apple M3 Pro'],
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/frigate-nvr-home-assistant-setup-overview-hero-ko.webp',
     title: 'Frigate NVR 구축 가이드: 디텍터, 존, Home Assistant (2026)',
     seoTitle: 'Frigate NVR 2026: 디텍터 선택과 HA 연동',
     intro:
-      'Frigate는 AI 객체 인식을 사용자 소유 하드웨어에서 실행하고, 인식 결과를 Home Assistant에 엔티티로 넘겨주는 오픈소스 네트워크 비디오 레코더입니다. 이 가이드에서는 2026년 기준 디텍터 선택(Google Coral은 더 이상 기본 답이 아닙니다), 카메라 스트림 설정, 실제로 동작하는 config.yml, 오탐을 실제로 없애는 존 설정, Home Assistant 연동, 그리고 0.16과 0.17에서 달라진 점을 다룹니다.',
+      'Frigate는 AI 객체 인식을 직접 보유한 하드웨어에서 실행하고, 인식 결과를 Home Assistant에 전달하는 오픈 소스 네트워크 비디오 레코더입니다. 이 가이드는 디텍터 선택, 카메라 스트림 설정, 0.18 형식의 config.yml, 오탐을 줄이는 존, Home Assistant 연동, Frigate 0.18의 변경 사항을 다룹니다.',
     metaDescription:
-      'Frigate 0.17.2는 클라우드도 구독료도 없이 AI 인식을 로컬에서 처리합니다. 공식 문서는 신규 구축에 Coral을 더 이상 권장하지 않습니다. 대신 어떤 디텍터를 선택해야 하는지 정리했습니다.',
+      'Frigate 0.18.4는 AI 인식을 내 하드웨어에서 처리합니다. 디텍터 선택, 0.18용 config.yml, Home Assistant 연동, 중요한 보안 수정까지 정리했습니다.',
     twitterDescription:
-      'Frigate NVR 실전 구축 가이드: 2026년 디텍터 선택, 카메라 스트림 설정, 동작하는 config.yml, 존 튜닝, Home Assistant 연동.',
+      'Frigate NVR 구축 가이드: 디텍터 선택, 카메라 스트림, 0.18용 config.yml, 존 설정, Home Assistant 연동.',
     readTime: '16분 읽기',
     educationalLevel: 'Intermediate',
     audience: 'Frigate로 자체 호스팅 AI 카메라 시스템을 구축하는 Home Assistant 사용자',
@@ -4441,20 +4633,20 @@ cameras:
       'frigate 존 오탐',
     ],
     leadAnswerBlock:
-      '**Frigate는 카메라 스트림에 대해 AI 객체 인식을 로컬에서 실행하고, 모든 인식 결과를 Home Assistant에 엔티티로 노출하는 오픈소스 NVR입니다.** Frigate 0.17.2 기준으로 신규 구축의 권장 출발점은 Google Coral이 아니라 OpenVINO 디텍터를 구동하는 Intel 내장 GPU입니다.',
+      '**Frigate는 카메라 영상의 AI 객체 인식을 로컬에서 실행하고 각 결과를 Home Assistant 엔티티로 제공하는 오픈 소스 NVR입니다.** 최신 버전은 중요한 보안 수정이 포함된 Frigate 0.18.4(2026년 12월 6일)입니다. 새로 구축한다면 Google Coral보다 Intel iGPU와 OpenVINO 디텍터로 시작하는 것이 좋습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Frigate NVR을 Home Assistant와 어떻게 연동합니까?',
         answer:
           'Docker로 Frigate를 실행하고, config.yml에서 인식은 각 카메라의 저해상도 서브스트림으로, 녹화는 메인 스트림으로 지정합니다. 하드웨어가 지원하는 디텍터(Intel 내장 GPU는 OpenVINO, NVIDIA GPU는 ONNX, 또는 Hailo-8 모듈)를 선택한 뒤 Home Assistant에 Frigate 통합을 설치합니다. Home Assistant에는 MQTT 통합이 먼저 구성되어 있어야 하며, 첫 구축에서 가장 자주 빠뜨리는 단계가 바로 이것입니다.',
         bullets: [
-          'Frigate 0.17.2가 현재 안정 버전입니다(2026년 6월 28일 릴리스)',
+          '최신 안정 버전은 Frigate 0.18.4(2026년 12월 6일)이며 치명적인 보안 취약점을 수정했습니다',
           '인식은 1280x720 / 5 fps, 녹화는 메인 스트림 15 fps로 설정합니다',
           'Frigate는 신규 구축에 Google Coral을 더 이상 권장하지 않습니다',
-          'Intel Arc A750은 YOLOv9-320에서 약 8 ms, Intel UHD 730 내장 GPU는 약 14 ms입니다',
+          'Frigate 공개 수치: Intel UHD 730 iGPU에서 YOLOv9-tiny 약 14 ms',
           'Home Assistant 통합은 MQTT 통합을 전제로 합니다',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -4463,7 +4655,7 @@ cameras:
       { label: '어떤 디텍터를 살 것인가', anchor: 'detector' },
       { label: '서버 하드웨어와 RAM', anchor: 'server-hardware' },
       { label: '카메라 스트림 설정', anchor: 'cameras' },
-      { label: 'Frigate 설치', anchor: 'install' },
+      { label: 'Frigate 설치', anchor: 'install' }, { label: '0.18 변경 사항', anchor: 'upgrade-018' },
       { label: '동작하는 config.yml', anchor: 'config' },
       { label: '존, 마스크, 오탐', anchor: 'zones' },
       { label: 'Home Assistant 연동', anchor: 'home-assistant' },
@@ -4477,7 +4669,7 @@ cameras:
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Frigate는 RTSP 카메라 스트림에 대해 AI 객체 인식을 로컬에서 실행하고 모든 인식 결과를 MQTT로 Home Assistant에 전달하는 오픈소스 NVR이며, 클라우드 서비스도 구독료도 필요하지 않습니다.' },
-      { type: 'plain-terms', content: '일반적인 스마트 카메라는 영상을 업체 서버로 보내고, 업체가 사람이 찍혔는지 판단한 뒤 그 대가로 매달 요금을 청구합니다. Frigate는 그 판단을 집 안의 컴퓨터에서 처리하므로 영상이 집 밖으로 나가지 않고, 월 요금도 없으며, 모든 인식 결과가 Home Assistant가 반응할 수 있는 이벤트가 됩니다.' },
+      { type: 'plain-terms', content: '많은 스마트 카메라는 영상을 업체로 보내 사람이 찍혔는지 판단하게 하고, 월 요금을 받기도 합니다. Frigate는 이 과정을 집에 있는 컴퓨터에서 처리합니다. 온라인 기능을 켜지 않는 한 영상은 내 디스크에 저장되고, 소프트웨어 월 요금이 없으며, 모든 인식 결과로 Home Assistant 자동화를 실행할 수 있습니다.' },
     ],
     sections: {
       tldr: {
@@ -4485,9 +4677,9 @@ cameras:
         title: '핵심 내용',
         isTldr: true,
         content:
-          'Frigate 공식 문서는 이제 신규 구축에서 Google Coral TPU를 권장하지 않습니다. 대부분의 가이드가 여전히 가장 먼저 사라고 권하는 바로 그 가속기입니다.',
+          '예전 가이드 상당수는 여전히 Google Coral TPU부터 사라고 하지만, Frigate 공식 문서는 신규 구축에 더 이상 권장하지 않습니다.',
         items: [
-          'Frigate 0.17.2(2026년 6월 28일)가 현재 안정 버전이며, 0.18.0은 2026년 8월 8일 기준 베타 단계입니다',
+          '최신 안정 버전은 Frigate 0.18.4(2026년 12월 6일)입니다. 치명적인 인증 우회 취약점을 수정했으므로 이전 설치는 업데이트하십시오',
           '디텍터가 먼저입니다. OpenVINO를 구동하는 Intel 내장 GPU가 가장 저렴한 현실적 출발점이고, Hailo-8이나 NVIDIA GPU는 그 위로 확장됩니다',
           'Coral은 이제 기본값이 아니라 대안입니다. 소비 전력이 결정적 제약일 때만 권장됩니다',
           '카메라마다 두 개의 스트림을 씁니다. 인식용 1280x720 / 5 fps, 녹화용 풀 해상도 메인 스트림 15 fps입니다',
@@ -4523,7 +4715,7 @@ cameras:
           '**처음부터 시작한다면 내장 GPU가 있는 Intel 기기와 OpenVINO 디텍터를, 와트당 가장 낮은 지연이 필요하다면 Hailo-8 모듈을, 이미 NVIDIA GPU가 있는 기기라면 ONNX 디텍터를 선택하십시오.** Frigate 문서는 소비 전력 제약이 유난히 빡빡한 경우를 제외하면 신규 설치에 Coral을 권장하지 않는다고 명시합니다.',
         items: [
           '호스트에 6세대 이상 Intel CPU가 있다면 **OpenVINO**를 쓰십시오. 내장 GPU는 이미 값을 치른 자원이고 추가 하드웨어가 필요 없습니다.',
-          '기기에 NVIDIA나 AMD GPU가 이미 있다면 **ONNX**를 쓰십시오. Frigate가 플랫폼을 자동으로 인식합니다.',
+          'NVIDIA나 AMD GPU가 이미 있다면 **ONNX**를 사용합니다. NVIDIA는 `-tensorrt`, AMD는 `-rocm` 이미지를 씁니다.',
           'M.2 슬롯에서 낮은 전력으로 가속기급 지연을 원한다면 **Hailo-8 / Hailo-8L**을 쓰십시오.',
           'NVIDIA Jetson 보드에서는 **TensorRT**를 쓰십시오 — [스마트홈 AI를 위한 NVIDIA Jetson Orin Nano 리뷰](/ko/smart-home/nvidia-jetson-orin-nano-smart-home-review)를 참고하십시오.',
           '**edgetpu**(Coral)는 와트가 결정적 제약이고 노후화되는 모델 라인업을 감수할 수 있을 때만 쓰십시오.',
@@ -4531,8 +4723,8 @@ cameras:
         ],
         columns: ['디텍터', '하드웨어', '추론 시간(공개값)'],
         rows: [
-          { '디텍터': 'openvino', '하드웨어': 'Intel Arc A750', '추론 시간(공개값)': '약 4 ms MobileNetV2 / 약 8 ms YOLOv9-320' },
-          { '디텍터': 'openvino', '하드웨어': 'Intel NPU', '추론 시간(공개값)': '약 6 ms MobileNetV2 / 약 11 ms YOLOv9-320' },
+          { '디텍터': 'openvino', '하드웨어': 'Intel Arc A750', '추론 시간(공개값)': '약 4 ms MobileNetV2 / 약 8 ms YOLO-NAS-320' },
+          { '디텍터': 'openvino', '하드웨어': 'Intel NPU', '추론 시간(공개값)': '약 6 ms MobileNetV2 / 약 11 ms YOLOv9-s-320' },
           { '디텍터': 'openvino', '하드웨어': 'Intel UHD 730 내장 GPU', '추론 시간(공개값)': '약 10 ms MobileNetV2 / 약 14 ms YOLOv9-tiny' },
           { '디텍터': 'hailo8l', '하드웨어': 'Hailo-8', '추론 시간(공개값)': '약 6 ms SSD MobileNet / 약 7 ms YOLOv6n' },
           { '디텍터': 'hailo8l', '하드웨어': 'Hailo-8L', '추론 시간(공개값)': '약 10 ms SSD MobileNet / 약 11 ms YOLOv6n' },
@@ -4541,9 +4733,9 @@ cameras:
           { '디텍터': 'onnx', '하드웨어': 'AMD Radeon 780M', '추론 시간(공개값)': '약 14 ms YOLOv9-tiny-320' },
           { '디텍터': 'zmq', '하드웨어': 'Apple M3 Pro', '추론 시간(공개값)': '약 6 ms YOLOv9-tiny-320' },
         ],
-        note: '위 수치는 Frigate가 디텍터별로 공개한 값이며 PromptQuorum의 자체 측정치가 아닙니다. Frigate는 이 외에도 rknn(Rockchip NPU), memryx, synaptics, deepstack, degirum 디텍터 타입을 제공합니다.',
+        note: '수치는 Frigate가 디텍터별로 공개한 값이며 PromptQuorum의 측정치가 아닙니다. Frigate는 rknn(Rockchip), memryx, synaptics, axengine(AXERA) 디텍터도 지원합니다. 0.18에서 DeGirum 디텍터는 제거되었고 DeepStack은 지원 중단 예정이 되었습니다.',
         callouts: [
-          { type: 'warning', text: '대부분의 Frigate 튜토리얼은 아직도 "Coral부터 사라"로 시작합니다. 이 조언은 0.16과 0.17에서 진행된 OpenVINO, Hailo, ONNX 작업 이전의 것이며, Frigate 자체 하드웨어 문서가 신규 구축에 대해 이를 명확히 부정하고 있습니다.' },
+          { type: 'warning', text: 'Coral부터 사라는 가이드라면 작성 날짜를 확인하십시오. Frigate 하드웨어 문서는 전력 제약이 특히 크거나 다른 가속기를 쓸 수 없는 경우를 제외하고 신규 설치에 Coral을 권장하지 않습니다.' },
           { type: 'tip', text: 'Coral의 카메라 수용량은 모든 카메라가 나눠 쓰는 약 1000 / inference_speed fps에 해당합니다. 인식 5 fps 기준으로 10 ms 추론 예산이면 계산상 약 20개 스트림을 감당하지만, 발열로 인한 클럭 저하와 USB 전력 제약이 이 수치를 깎아냅니다.' },
         ],
         snippetBlocks: [
@@ -4556,8 +4748,8 @@ cameras:
         content:
           '**Intel N 시리즈 또는 Core i 시리즈의 작은 미니 PC에 RAM 8–16 GB, OS용 SSD, 녹화용 별도 하드디스크면 카메라 4~8대 규모의 일반 주택을 감당합니다.** 병목이 CPU인 경우는 드물고, 실제로는 공유 메모리, 디스크 쓰기 수명, 그리고 시맨틱 검색을 쓸지 여부가 관건입니다.',
         items: [
-          '**공유 메모리(`shm`):** 기본값 128 MB는 720p 카메라 두 대 정도만 감당합니다. Frigate는 1280x720 카메라 한 대당 로그 포함 약 66.63 MB로 계산하므로, 여덟 대면 약 253 MB가 필요합니다.',
-          '**`--shm-size`를 명시적으로 설정하십시오:** 대부분의 구성에서 `--shm-size=512mb`가 안전한 값입니다. 값이 너무 작으면 명확한 오류가 아니라 카메라가 간헐적으로 끊기는 형태로 나타납니다.',
+          '**공유 메모리(`shm`):** Docker 기본값은 64 MB에 불과합니다. 공식 문서에 따르면 720p로 인식하는 카메라 2대에는 약 210 MB가 필요합니다.',
+          '**`shm_size`를 직접 지정하십시오:** 공식 Compose 예시는 512 MB입니다. 설치 문서의 계산기로 값을 확인하십시오. "Bus error" 오류는 대개 값이 너무 작다는 뜻입니다.',
           '**마운트 지점 세 곳:** YAML과 데이터베이스용 `/config`, 클립·녹화·내보내기용 `/media/frigate`, 처리 중 세그먼트용 `/tmp/cache`.',
           '**녹화는 하드디스크로:** 연속 쓰기는 소비자용 SSD의 수명을 갉아먹습니다. `/media/frigate`는 하드디스크에 두고 `/tmp/cache`는 빠른 저장소에 남겨 두십시오.',
           '**AI 기능용 RAM:** 시맨틱 검색에는 최소 8 GB와 AVX·AVX2를 지원하는 CPU가 필요하며, 권장 구성은 16 GB와 GPU입니다.',
@@ -4570,9 +4762,9 @@ cameras:
           { '구성': 'RTX 3050 이상 데스크톱', '디텍터': 'onnx', '적합한 용도': 'Frigate와 로컬 LLM을 한 대에서 운용' },
           { '구성': 'Raspberry Pi 5', '디텍터': 'edgetpu / hailo8l', '적합한 용도': '카메라 1~3대, 전력 예산이 빠듯한 환경' },
         ],
-        note: 'Frigate는 베어메탈 Debian 위의 Docker, Home Assistant 애드온, Helm을 통한 Kubernetes, Unraid, Synology 및 QNAP NAS, ESXi, Apple Silicon용 macOS를 지원합니다. Proxmox에서는 QEMU 가상 머신을 쓰십시오. LXC는 명시적으로 지원되지 않습니다.',
+        note: '표의 카메라 대수는 대략적인 추정치입니다. Frigate 문서는 Docker, Home Assistant 앱, Kubernetes, Unraid, Synology 및 QNAP NAS, ESXi, Apple Silicon의 macOS를 안내하며 Debian에 직접 설치한 Docker를 선호합니다. Proxmox에서는 QEMU VM을 권장하고 LXC는 공식 지원하지 않습니다.',
         callouts: [
-          { type: 'warning', text: 'Proxmox LXC 컨테이너에서 Frigate를 운용하는 것은 지원되지 않습니다. Coral이나 내장 GPU 패스스루는 처음에는 되는 듯하다가, 아무도 대신 진단해 줄 수 없는 방식으로 고장 납니다. 가상 머신을 쓰십시오.' },
+          { type: 'warning', text: 'Frigate는 Proxmox LXC 컨테이너 실행을 공식 지원하지 않으며, Coral이나 iGPU를 두 단계의 컨테이너로 전달하기는 까다로울 수 있습니다. 문서가 안내하는 방법은 QEMU VM입니다.' },
           { type: 'practice', text: 'Frigate와 Home Assistant, 로컬 LLM을 한 대에 담고 싶다면 LLM 쪽 요구 사항부터 기준으로 삼아 사양을 정하십시오 — [Home Assistant와 로컬 AI를 위한 미니 PC 추천](/ko/smart-home/best-mini-pc-home-assistant-local-ai)을 참고하십시오.' },
           { type: 'tip', text: '카메라 대수, 비트레이트, 보관 기간을 기준으로 녹화용 디스크 용량을 직접 계산하는 것은 번거롭습니다. EncajaKit의 무료 [CCTV 저장 공간 계산기](https://encajakit.com/herramientas/calculadora-almacenamiento-cctv/)가 대신 계산해 줍니다(도구 자체는 스페인어로만 제공됩니다).' },
         ],
@@ -4581,7 +4773,7 @@ cameras:
         id: 'cameras',
         title: 'Frigate를 위해 카메라를 어떻게 설정해야 합니까?',
         content:
-          '**카메라 펌웨어에서 두 개의 스트림을 설정하십시오. 인식용으로 1280x720 / 5 fps, 녹화용으로 네이티브 해상도 / 15 fps이며 둘 다 H.264에 화면비를 일치시킵니다.** Frigate의 인식 모델은 320x320 입력으로 동작하므로, 4K 인식 스트림은 아무 이득이 없으면서 디코딩 비용만 크게 늘립니다.',
+          '**카메라 펌웨어에서 스트림 두 개를 설정하십시오. 인식용은 1280x720, 5 fps 서브 스트림, 녹화용은 원본 해상도 15 fps 메인 스트림이며, 둘 다 H.264에 같은 화면비를 씁니다.** Frigate는 움직임이 있는 영역을 잘라(보통 320x320) 모델에 넣기 때문에 4K 인식 스트림은 주로 디코딩 부하만 늘립니다. 대상이 화면에서 아주 작을 때만 높은 해상도가 도움이 됩니다.',
         numberedItems: [
           '카메라 펌웨어에서 서브스트림을 1280x720, 5 fps, H.264, I 프레임 간격 5(초당 키프레임 1개)로 설정합니다.',
           '메인 스트림을 카메라의 네이티브 해상도(일반적인 4 MP 센서라면 2688x1520), 15 fps, H.264, I 프레임 간격 30으로 설정합니다.',
@@ -4596,27 +4788,27 @@ cameras:
           'RTSP와 ONVIF를 제대로 제공하는 카메라 하드웨어는 [Frigate 구축용 로컬 보안 카메라 구매 가이드](/ko/smart-home/best-local-security-cameras-2027)를 참고하십시오.',
         ],
         callouts: [
-          { type: 'tip', text: '진입로 끝의 대상이 전혀 인식되지 않는다면 원인은 대개 모델이 아니라 해상도입니다. 1280x720을 320x320 입력으로 축소하면 멀리 있는 사람은 몇 픽셀에 불과합니다. 인식 해상도를 전반적으로 올리는 대신 그 구역을 두 번째 카메라나 확대 스트림으로 분리하십시오.' },
-          { type: 'note', text: 'Frigate는 카메라를 한 번만 가져와 나머지 클라이언트에는 그 사본을 제공합니다. 그래서 Home Assistant는 카메라가 아니라 Frigate를 바라보게 해야 합니다.' },
+          { type: 'tip', text: '진입로 끝의 물체가 전혀 인식되지 않는다면 화면에서 너무 작기 때문일 가능성이 큽니다. 해당 카메라만 인식 해상도를 높이거나, 그 구역용 카메라나 확대 스트림을 추가하십시오.' },
+          { type: 'note', text: 'Frigate는 카메라를 한 번만 가져와 나머지 클라이언트에는 그 사본을 제공합니다. 그래서 Home Assistant는 카메라가 아니라 Frigate를 바라보게 해야 합니다.' }, { type: 'warning', text: '보도, 도로, 이웃집, 사업장이 찍히는 카메라는 개인정보 보호법의 적용을 받을 수 있습니다. 카메라를 자신의 공간으로 향하게 하고, 필요하면 카메라의 프라이버시 마스크를 사용하며, 보관 기간을 짧게 하고 거주 지역의 규정을 확인하십시오. 이 내용은 법률 자문이 아닙니다.' },
         ],
       },
       install: {
         id: 'install',
         title: 'Frigate는 어떻게 설치합니까?',
         content:
-          '**지원되는 경로를 원한다면 베어메탈 Debian 호스트에서 Docker Compose를 쓰고, 제어권을 일부 포기하고 원클릭 설치를 택하겠다면 Home Assistant 애드온을 쓰십시오.** 둘 다 동일한 config.yml과 동일한 MQTT 브로커가 필요합니다.',
+          '**Frigate가 권장하는 방법은 Debian에 직접 설치한 Docker Compose입니다. 더 간단한 설치를 원하면 Home Assistant 앱(이전의 애드온)을 쓸 수 있지만 제어 범위가 좁습니다.** 둘 다 같은 config.yml을 사용합니다.',
         numberedItems: [
           'Debian 계열 호스트에 Docker를 설치하고 `/config`와 `/media/frigate` 디렉터리를 만듭니다.',
           '카메라 한 대만 있고 디텍터 블록이 없는 최소 `config.yml`을 작성해, Frigate가 기본값으로 시작하고 스트림이 들어오는지 확인합니다.',
           '`shm_size`를 명시하고 환경에 맞는 장치를 전달해 컨테이너를 시작합니다. Intel은 `/dev/dri`, NVIDIA는 GPU 런타임, Hailo는 `/dev/hailo0`입니다.',
-          '웹 UI를 열어 카메라 화면, 인식 FPS, 시스템 페이지의 추론 시간을 확인합니다.',
+          '8971 포트로 웹 UI를 열고, 첫 실행 때 컨테이너 로그에 출력되는 관리자 비밀번호로 로그인해 변경한 뒤 시스템 페이지에서 영상과 추론 속도를 확인합니다.',
           '실제 `detectors` 블록을 추가해 재시작하고, 추론 시간이 해당 하드웨어의 공개값까지 내려가는지 확인합니다.',
           '`config.yml`에 MQTT 브로커를 설정한 뒤 Home Assistant에서 Frigate 통합을 추가합니다.',
         ],
         codeBlock: `services:
   frigate:
     container_name: frigate
-    image: ghcr.io/blakeblackshear/frigate:0.17.2
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
     restart: unless-stopped
     privileged: true
     shm_size: "512mb"
@@ -4637,8 +4829,25 @@ cameras:
       - "8555:8555/udp"`,
         codeLanguage: 'yaml',
         callouts: [
-          { type: 'warning', text: '이미지 태그는 `stable`이 아니라 특정 버전으로 고정하십시오. Frigate의 설정 스키마는 마이너 버전 사이에서 바뀌며, 0.17에서 0.18로 넘어가는 경계에서 무인 `docker compose pull`을 실행하면 기존 YAML로는 기동을 거부하는 컨테이너가 남을 수 있습니다.' },
-          { type: 'practice', text: '나머지를 추가하기 전에 카메라 한 대를 먼저 띄우십시오. "Frigate가 안 된다"는 글은 거의 예외 없이 특정 카메라 한 대의 서브스트림 URL 문제로 끝나며, 설정에 항목이 하나뿐일 때 훨씬 쉽게 찾을 수 있습니다.' },
+          { type: 'warning', text: '이미지는 특정 버전으로 고정하고 계획적으로 업데이트하십시오. config.yml과 frigate.db를 백업하고 릴리스 노트를 읽은 다음 태그를 바꿉니다. 보안 수정은 패치 릴리스로 나오므로 옛 버전에 머물지 마십시오. 인증이 없는 5000 포트는 절대 인터넷에 노출하지 마십시오.' },
+          { type: 'practice', text: '먼저 카메라 한 대만 연결하십시오. 설정 항목이 하나면 서브 스트림 URL 오류를 훨씬 쉽게 찾을 수 있습니다.' },
+        ],
+      },
+      upgrade: {
+        id: 'upgrade-018',
+        title: 'Frigate 0.18에서 무엇이 바뀌었고, 왜 0.18.4로 업데이트해야 합니까?',
+        content:
+          '**Frigate 0.18.0은 2026년 9월 12일에 출시되었습니다. 프로젝트가 치명적으로 평가한 보안 취약점을 수정한 0.18.4(2026년 12월 6일)를 설치하십시오.** 0.17을 쓰고 있다면 백업 후 바로 업데이트를 계획하십시오.',
+        items: [
+          '**보안:** 0.18.4는 인증되지 않은 요청으로 관리자 계정을 만들 수 있던 인증 우회를 수정합니다. 권고에 따르면 0.17.0 이상이 해당합니다.',
+          '**이전 수정:** 0.18.3은 0.18.0~0.18.2의 nginx 원격 코드 실행 취약점(CVE-2026-123007)을 막았습니다.',
+          '**설정 UI와 프로필:** 거의 모든 설정을 브라우저에서 바꿀 수 있고, 프로필로 재시작 없이 카메라 설정을 전환합니다.',
+          '**설정 형식:** 존과 마스크가 `enabled`, `friendly_name`을 갖는 새 형식을 씁니다. Frigate가 기존 설정의 자동 변환을 시도합니다.',
+          '**스냅샷:** 디스크에는 주석 없는 WebP 파일만 저장되고, 주석이 있는 JPEG는 요청 시 API로 생성됩니다.',
+          '**하드웨어:** DeGirum 디텍터는 제거, DeepStack은 지원 중단 예정이며, Intel GPU 통계에는 Linux 커널 6.5 이상이 필요합니다.',
+        ],
+        callouts: [
+          { type: 'warning', text: '업데이트 전에 config.yml을 복사하고 Frigate를 중지한 뒤 frigate.db도 복사하십시오. 자동 변환에 실패하면 존과 마스크를 직접 수정해야 할 수 있습니다.' },
         ],
       },
       config: {
@@ -4670,17 +4879,24 @@ cameras:
       fps: 5
     record:
       enabled: true
-      retain:
+      motion:
         days: 3
-        mode: motion
       alerts:
         retain:
           days: 30
+          mode: motion
+      detections:
+        retain:
+          days: 30
+          mode: motion
     snapshots:
       enabled: true
     motion:
       mask:
-        - 0,0,0.35,0,0.35,0.12,0,0.12   # timestamp overlay
+        timestamp:
+          friendly_name: Timestamp overlay
+          enabled: true
+          coordinates: "0,0,0.35,0,0.35,0.12,0,0.12"
     zones:
       driveway_apron:
         coordinates: 0.14,0.98,0.62,0.55,0.95,0.72,0.88,1.0
@@ -4694,22 +4910,22 @@ cameras:
         labels: [person, car, dog, cat]`,
         codeLanguage: 'yaml',
         items: [
-          '`subtype=1`과 `subtype=0`은 Dahua/Amcrest 계열의 서브·메인 스트림 표기입니다. Reolink는 `h264Preview_01_sub`와 `h264Preview_01_main`을 씁니다.',
-          '`retain.mode: motion`은 움직임이 있었던 구간의 연속 녹화만 남기며, 저장 공간 절감의 가장 큰 지렛대입니다.',
+          '`subtype=1`과 `subtype=0`은 Dahua/Amcrest의 서브·메인 스트림 표기입니다. 많은 Reolink 카메라에는 go2rtc를 통한 HTTP-FLV 스트림을 공식 문서가 권장합니다.',
+          '`record.motion.days`는 움직임이 있는 영상을 지정한 일수만큼 보관하고, `alerts`와 `detections`는 리뷰 항목의 보관 기간을 따로 정합니다.',
           '`review.alerts.required_zones`는 공도를 지나는 차량이 휴대폰을 울리는 일을 막아 줍니다.',
-          'Frigate 0.17에서 UI 기반 전체 설정이 추가되어, 위 내용 대부분은 이제 손으로 쓰지 않고 웹 인터페이스에서 편집할 수 있습니다.',
+          'Frigate 0.18은 전체 설정 UI를 추가해 대부분의 설정을 브라우저에서 바꿀 수 있습니다. YAML 편집도 그대로 가능합니다.',
         ],
         callouts: [
-          { type: 'tip', text: 'Frigate 0.17은 프로필도 도입했습니다. 이름을 붙인 설정 오버라이드로, 컨테이너를 재시작하지 않고 전환할 수 있습니다. required_zones를 넓히는 "손님 방문" 프로필을 만들어 두는 편이 주 2회 YAML을 고치는 것보다 낫습니다.' },
+          { type: 'tip', text: 'Frigate 0.18에는 프로필도 추가되었습니다. 이름을 붙인 설정 변형을 재시작 없이 UI나 MQTT로 전환합니다. \'손님 방문\' 프로필이 있으면 YAML을 매주 고칠 필요가 없습니다.' },
         ],
       },
       zones: {
         id: 'zones',
         title: '존과 마스크는 어떻게 오탐을 없앱니까?',
         content:
-          '**존은 어떤 인식이 중요한지를 걸러 내고, 모션 마스크는 Frigate가 특정 영역을 아예 보지 않게 합니다. 대상이 실재하지만 관심 밖이면 존을, 움직임이 애초에 객체가 아니면 마스크를 쓰십시오.** 존 내 존재 여부는 바운딩 박스의 하단 중앙점으로 판정되므로, 존은 머리 높이가 아니라 발이나 바퀴가 닿는 지면을 덮어야 합니다.',
+          '**존은 어떤 인식이 중요한지 걸러 내고, 모션 마스크는 인식 실행 여부를 판단할 때 특정 영역의 움직임을 무시하게 합니다. 실제 객체지만 관심이 없으면 존을, 움직임이 객체가 아니면 모션 마스크를 사용하십시오.** 존 안에 있는지는 바운딩 박스의 하단 중앙점으로 판단하므로, 존은 머리 높이가 아니라 발이나 바퀴가 닿는 바닥을 덮어야 합니다.',
         items: [
-          '**모션 마스크:** 타임스탬프 오버레이, 흔들리는 나무, 깃발에 씁니다. Frigate는 그 영역에서 인식을 아예 실행하지 않습니다. 관심 객체가 절대 나타나지 않는 움직임에 적합합니다.',
+          '**모션 마스크:** 타임스탬프, 하늘, 깃발 같은 영역의 움직임을 인식 실행 여부를 판단할 때 무시합니다. 그 영역의 객체는 여전히 인식될 수 있으므로 프라이버시 마스크가 아닙니다.',
           '**객체 필터 마스크:** 특정 영역의 특정 라벨을 억제합니다. 항상 `car`로 인식되는 이웃의 주차 차량 같은 경우입니다.',
           '**존과 `required_zones` 조합:** 대상은 분명 사람이지만 인도의 사람은 알림 대상이 아닙니다. 보행자 통행에 대한 올바른 해법입니다.',
           '**`loitering_time`:** 대상이 존 안에 N초 머무를 것을 요구합니다. 통로를 올라오는 택배 기사는 조건을 충족하고, 지나가는 사람은 충족하지 않습니다.',
@@ -4722,10 +4938,10 @@ cameras:
         ],
         callouts: [
           { type: 'warning', text: '화면 상단 절반에 존을 그리는 것은 아무 소용이 없습니다. 존재 여부는 바운딩 박스 하단 중앙점으로 판정됩니다. 존은 지면에 그리십시오.' },
-          { type: 'insight', text: '오탐은 거의 언제나 모델 품질 문제가 아닙니다. 일반적인 주택 설치에서는 존과 required_zones가 어떤 디텍터 업그레이드보다도 더 많은 잡음을 제거합니다.' },
+          { type: 'insight', text: '원치 않는 알림의 상당수는 관심 없는 위치에서의 정확한 인식입니다. 새 하드웨어 없이 존과 required_zones로 해결할 수 있습니다.' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Frigate에서 모션 마스크는 해당 영역의 인식 연산 자체를 중단시키고, 존과 required_zones는 인식은 평소대로 수행하되 어떤 인식이 알림을 일으켜도 되는지만 제한합니다.' },
+          { type: 'one-sentence', text: 'Frigate에서 모션 마스크는 인식 실행 여부를 판단할 때 해당 영역의 움직임을 무시하고, 존과 required_zones는 알림을 낼 수 있는 인식을 제한합니다.' },
         ],
       },
       homeAssistant: {
@@ -4734,9 +4950,9 @@ cameras:
         content:
           '**먼저 Home Assistant에서 MQTT 통합을 구성하고, Frigate를 같은 브로커로 향하게 한 다음 Frigate 통합을 설치하십시오. 그러면 카메라별·존별로 camera, image, sensor, switch, binary_sensor 엔티티가 생성됩니다.** MQTT를 먼저 구성하지 않으면 통합은 설치되지만 아무것도 만들지 않습니다.',
         numberedItems: [
-          'MQTT 브로커(보통 Mosquitto 애드온)를 설치하고 Home Assistant에 MQTT 통합을 추가합니다.',
+          'MQTT 브로커(보통 Mosquitto 앱)를 설치하고 Home Assistant에 MQTT 통합을 추가합니다.',
           'Frigate config.yml의 `mqtt` 블록을 같은 브로커로 지정하고, 별도의 사용자명과 비밀번호를 사용합니다.',
-          'HACS를 통해 또는 코어 통합으로 Frigate 통합을 설치하고 Frigate 호스트를 지정합니다.',
+          'HACS에서 Frigate 통합을 설치하고 Home Assistant를 재시작한 뒤, \'기기 및 서비스\'에서 추가하고 Frigate URL을 입력합니다(Frigate가 다른 컴퓨터에서 실행되면 인증 포트 8971).',
           'Media Source 통합을 활성화해 녹화와 스냅샷이 미디어 브라우저에 나타나게 합니다.',
           '자동화는 카메라 단위가 아니라 존 단위 바이너리 센서를 기준으로 구성합니다.',
         ],
@@ -4747,12 +4963,12 @@ cameras:
           { '엔티티 유형': 'camera', '무엇을 얻는가': '포트 8554의 Frigate 재송출에서 제공되는 실시간 스트림 엔티티', '어디에 쓰는가': '대시보드 카드와 캐스팅. 카메라 대신 이쪽을 바라보게 하면 카메라로의 두 번째 연결을 피할 수 있습니다' },
           { '엔티티 유형': 'image', '무엇을 얻는가': '카메라별로 가장 최근 인식된 객체의 스냅샷', '어디에 쓰는가': '스냅샷 API를 직접 호출하지 않고도 모바일 알림에 이미지를 첨부할 수 있습니다' },
           { '엔티티 유형': 'sensor', '무엇을 얻는가': '존별·카메라별 객체 수와 디텍터 및 프로세스 성능 수치', '어디에 쓰는가': '재실 로직과 시스템 상태 대시보드. 여기의 추론 시간은 디텍터가 CPU로 되돌아갔음을 알리는 조기 경보입니다' },
-          { '엔티티 유형': 'switch', '무엇을 얻는가': '카메라별 인식, 녹화, 스냅샷 토글', '어디에 쓰는가': '재실 판정이 성립하면 실내 인식을 끄는 식의 프라이버시 자동화' },
+          { '엔티티 유형': 'switch', '무엇을 얻는가': '카메라별 인식, 녹화, 스냅샷 토글', '어디에 쓰는가': '사람이 집에 있을 때 실내 인식과 녹화를 끄는 등의 개인정보 보호 자동화' },
         ],
-        note: '이 통합은 camera.turn_on과 camera.turn_off 액션도 제공하고, MQTT 설정이 분리된 여러 Frigate 서버를 지원하며, RTSP URL 템플릿을 Jinja2로 재정의할 수 있게 합니다.',
+        note: '이 통합은 camera.turn_on, camera.turn_off 동작과 여러 Frigate 서버(각각 고유한 MQTT topic_prefix와 client_id 필요)를 지원하며, Jinja2 템플릿으로 RTSP URL을 바꿀 수 있습니다. 8971 포트에 연결되지 않으면 TLS를 확인하십시오. Home Assistant는 Frigate의 기본 자체 서명 인증서를 거부합니다.',
         callouts: [
           { type: 'warning', text: 'Frigate 통합은 설치되었는데 엔티티가 하나도 나타나지 않는다면 원인은 거의 언제나 MQTT입니다. Home Assistant에 MQTT 통합을 추가하지 않았거나, Frigate와 Home Assistant가 서로 다른 브로커에 연결되어 있는 것입니다.' },
-          { type: 'practice', text: '자동화는 존 바이너리 센서에 객체 라벨 조건을 더해 트리거하십시오. 카메라 움직임 센서 하나만으로는 비가 올 때도 발동하지만, `binary_sensor.driveway_driveway_apron_person`은 그렇지 않습니다.' },
+          { type: 'practice', text: '비와 그림자에도 반응하는 카메라의 단순 움직임이 아니라, 특정 존과 객체 라벨의 점유 센서로 자동화를 실행하십시오.' },
         ],
       },
       aiFeatures: {
@@ -4765,11 +4981,11 @@ cameras:
           '**임베딩 모델:** 기본값은 Jina CLIP V1입니다. `small` 변형은 양자화되어 CPU에서도 무난히 돌고, `large` 변형은 GPU가 있으면 이를 활용합니다.',
           '**Jina CLIP V2**는 영어만이 아니라 89개 언어를 지원하지만, Frigate는 RAM과 추론 시간이 크게 늘어나는 대가로 약 3% 개선이라고 기록하며 CPU 추론은 권장하지 않습니다.',
           '**재색인은 수동입니다:** 시맨틱 검색을 켜도 기존 객체는 색인되지 않습니다. UI의 "Reindex" 버튼을 쓰거나 `reindex: True`를 설정하고, 수행 중 높은 CPU 부하를 감안하십시오.',
-          '**얼굴 인식과 번호판 인식**은 로컬에서 동작하며 구독이 필요 없습니다. 다만 Frigate+ 모델은 효율을 높여 줍니다.',
-          '**GenAI 설명 생성:** 0.17에서 다중 제공자 지원과 전용 llama.cpp 연동이 추가되어, 설명을 자체 하드웨어의 모델로 생성할 수 있습니다 — [Home Assistant에서 로컬 LLM으로 자동화하기](/ko/smart-home/ai-automations-local-llm)를 참고하십시오.',
+          '**얼굴 인식과 번호판 인식**은 로컬에서 동작하며 구독이 필요 없습니다. 다만 Frigate+ 모델은 효율을 높여 줍니다. 얼굴은 생체 정보이고 번호판은 개인을 식별할 수 있으므로, 가족이 아닌 사람에게 사용하기 전에 법규를 확인하십시오. 이 내용은 법률 자문이 아닙니다.',
+          '**GenAI 설명과 채팅:** 0.18에서는 내 하드웨어의 llama.cpp를 포함해 여러 제공자를 설정할 수 있고 채팅 화면이 추가되었습니다. 클라우드 제공자를 쓰면 보낸 이미지가 해당 업체로 전달됩니다. [Home Assistant의 로컬 LLM 자동화](/ko/smart-home/ai-automations-local-llm)를 참고하십시오.',
         ],
         callouts: [
-          { type: 'tip', text: '클립이 1년 치 쌓이기 전에 시맨틱 검색을 켜십시오. GPU 없는 미니 PC에서 추적 객체 20만 건을 재색인하는 것은 하룻밤이 걸리는 작업입니다.' },
+          { type: 'tip', text: '의미 검색은 일찍 켜십시오. 이전 객체는 자동으로 색인되지 않으며, GPU 없는 미니 PC에서 긴 기록을 다시 색인하면 오래 걸립니다.' },
           { type: 'note', text: 'Frigate 0.16은 시맨틱 검색 트리거를 추가했습니다. 추적 객체가 저장된 이미지나 설명과 일치하면 액션이 실행됩니다. "영상을 검색한다"에서 "영상의 의미를 기준으로 자동화한다"로 넘어가는 다리입니다.' },
         ],
       },
@@ -4798,45 +5014,45 @@ cameras:
           ],
         },
         items: [
-          'Frigate+ 기본 모델은 YOLOv9 기반의 2026.0으로 갱신되었고, `lawnmower`와 `heron` 같은 새 후보 라벨이 추가되었습니다.',
+          'Frigate+는 연 2회 새 기본 모델을 공개하며, 라벨에는 `package`, `license_plate`, 택배사 로고 등이 있습니다.',
           '임의의 사용자 정의 라벨은 아직 추가할 수 없으며, 학습은 Frigate가 지원하는 라벨 집합으로 제한됩니다.',
           '얼굴 인식과 번호판 인식에는 구독이 필요하지 않습니다.',
         ],
         callouts: [
-          { type: 'insight', text: '존을 다듬기 전에 구독하는 것은 50달러를 쓰고도 아무 개선을 보지 못하는 가장 흔한 경로입니다. 파인튜닝 모델은 올바른 인식을 더 안정적으로 만들 뿐, 올바르게 인식된 보행자를 보행자가 아니게 만들지는 못합니다.' },
+          { type: 'insight', text: '구독 전에 존부터 조정하십시오. 미세 조정 모델은 인식을 더 정확하게 하지만, 정확히 인식된 행인을 무의미하게 만들지는 않습니다.' },
         ],
       },
       cost: {
         id: 'cost',
         title: '구독형 카메라와 비교하면 비용은 어떻습니까?',
         content:
-          '**Frigate는 카메라 수에 비례해 늘어나는 클라우드 정기 요금을, 카메라 수와 무관한 일회성 하드웨어 비용으로 바꿉니다.** 카메라가 두 대를 넘어가면 손익분기점은 대개 첫해 안에 들어옵니다.',
+          '**Frigate는 반복되는 클라우드 요금을 한 번의 하드웨어 비용으로 바꾸며, 소프트웨어는 카메라당 요금이 없습니다.** 절약 여부는 카메라 대수, 비교하는 요금제, 이미 가진 장비에 따라 다릅니다.',
         columns: ['항목', '클라우드 카메라 서비스', 'Frigate'],
         rows: [
           { '항목': '정기 비용', '클라우드 카메라 서비스': '월 단위, 대개 카메라별', 'Frigate': '없음' },
           { '항목': '초기 비용', '클라우드 카메라 서비스': '카메라만', 'Frigate': '호스트 + 디텍터 + 저장장치' },
           { '항목': 'AI 인식', '클라우드 카메라 서비스': '제조사 클라우드', 'Frigate': '로컬(OpenVINO/Hailo/ONNX)' },
           { '항목': '영상 보관 위치', '클라우드 카메라 서비스': '제조사 데이터센터', 'Frigate': '내 디스크' },
-          { '항목': '인터넷 장애 시', '클라우드 카메라 서비스': '기능 저하 또는 중단', 'Frigate': 'LAN 안에서 완전히 동작' },
+          { '항목': '인터넷 장애 시', '클라우드 카메라 서비스': '기능 저하 또는 중단', 'Frigate': '로컬 인식과 녹화는 계속 동작' },
           { '항목': '기능 폐지 위험', '클라우드 카메라 서비스': '제조사가 요금제를 바꿀 수 있음', 'Frigate': '쓰던 버전은 계속 동작' },
         ],
         note: 'Frigate에서 카메라를 한 대 늘리면 카메라 값만 듭니다. 구독 서비스에서 한 대를 늘리면 대개 카메라 값에 청구서 한 줄이 더해집니다. 격차가 벌어지는 지점이 바로 여기입니다. [구독 없는 스마트홈 운영](/ko/smart-home/smart-home-without-subscriptions)도 함께 보십시오.',
         callouts: [
-          { type: 'note', text: '전기 요금도 정직하게 계산하십시오. 상시 가동되는 미니 PC와 디스크는 대략 15–30 W입니다. 5년으로 보면 실제 돈이지만, 여전히 대부분의 다중 카메라 클라우드 요금제보다 한참 낮습니다.' },
+          { type: 'note', text: '전기료도 계산하십시오. 자체 측정이 아닌 대략적인 추정으로, 상시 가동하는 미니 PC와 디스크는 약 15–30 W를 씁니다.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Frigate를 설정할 때 자주 하는 실수',
         content:
-          '**실패한 Frigate 구축의 대부분은 다섯 가지 실수로 설명되며, 그중 하드웨어와 관련된 것은 하나뿐입니다.**',
+          '**Frigate에서 자주 문제를 일으키는 실수는 여섯 가지이며, 대부분 하드웨어가 아니라 설정 문제입니다.**',
         items: [
-          '**메인 스트림에서 인식을 돌리는 것:** `detect` 역할을 4K 스트림에 지정하면 모델 입력이 320x320인 이상 정확도 이득은 전혀 없이 디코딩 비용만 몇 배로 늘어납니다. 인식은 항상 서브스트림에서, 녹화는 메인 스트림에서 하십시오.',
-          '**`shm_size`를 기본값으로 두는 것:** 128 MB는 720p 카메라 두 대 정도만 감당합니다. 그 이상은 뚜렷한 오류 없이 간헐적으로 끊깁니다. `--shm-size=512mb`로 설정하고 넘어가십시오.',
+          '**메인 스트림에서 인식하기:** 4K 스트림에 `detect` 역할을 주면 디코딩 부하가 몇 배로 늘고 이득은 대개 적습니다. 인식은 서브 스트림, 녹화는 메인 스트림으로 하십시오.',
+          '**`shm_size`를 기본값으로 두기:** Docker는 64 MB를 할당하지만 720p 카메라 2대에는 약 210 MB가 필요합니다. 512 MB처럼 직접 지정하십시오.',
           '**MQTT보다 Home Assistant 통합을 먼저 설치하는 것:** 통합은 무리 없이 설치되고 아무것도 만들지 않습니다. Home Assistant의 MQTT 통합과 Frigate의 `mqtt` 블록을 같은 브로커로 먼저 구성하십시오.',
           '**디텍터를 바꿔 오탐을 고치려는 것:** 인도의 보행자는 올바른 인식입니다. 해법은 `required_zones`와 `loitering_time`을 갖춘 존이지, 더 빠른 가속기나 유료 모델이 아닙니다.',
-          '**OS용 SSD에 녹화하는 것:** 연속적인 영상 쓰기는 소비자용 SSD의 수명을 빠르게 소모합니다. `/media/frigate`는 하드디스크에 두고 `/tmp/cache`는 빠르게 유지하며 `retain.mode: motion`을 설정하십시오.',
-          '**Proxmox LXC에 배포하는 것:** 장치 패스스루가 되는 듯하다가 지원도 진단도 불가능한 방식으로 깨집니다. QEMU 가상 머신을 쓰십시오.',
+          '**OS가 있는 SSD에 녹화하기:** 영상의 연속 기록은 일반용 SSD 수명을 빠르게 소모합니다. `/media/frigate`는 HDD에, `/tmp/cache`는 메모리에 두고 움직임이 있는 영상만 보관하십시오.',
+          '**Proxmox LXC에 설치하기:** 공식 지원이 아니며 장치 패스스루 문제는 원인을 찾기 어렵습니다. QEMU VM을 사용하십시오.',
         ],
       },
       verdict: {
@@ -4862,14 +5078,14 @@ cameras:
         faqs: [
           { q: 'Frigate NVR이란 무엇입니까?', a: 'Frigate는 OpenCV와 TensorFlow를 사용해 IP 카메라 스트림에 대한 AI 객체 인식을 로컬에서 실행하는 오픈소스 네트워크 비디오 레코더입니다. 단순한 움직임이 아니라 인식된 내용을 기준으로 클립을 녹화하고, 모든 인식 결과를 MQTT로 발행해 Home Assistant가 이를 기반으로 자동화할 수 있게 합니다. 핵심 소프트웨어에는 클라우드 서비스도 구독료도 없습니다.' },
           { q: '2026년에도 Frigate에 Google Coral TPU가 필요합니까?', a: '아닙니다. Frigate의 하드웨어 문서는 소비 전력 요구가 유난히 빡빡한 경우를 제외하면 신규 설치에 Coral을 권장하지 않는다고 명시합니다. 신규 구축에서는 Intel 내장 GPU의 OpenVINO 디텍터, Hailo-8 모듈, 또는 기존 NVIDIA GPU의 ONNX 디텍터가 권장 경로입니다.' },
-          { q: 'Frigate의 어느 버전을 사용해야 합니까?', a: '2026년 6월 28일에 릴리스된 Frigate 0.17.2가 현재 안정 버전입니다. 0.18.0은 2026년 7월부터 베타 단계이며 세 번째 베타가 2026년 8월 8일에 나왔으므로, 마이너 버전 사이의 설정 변경을 감당할 수 있을 때만 0.18을 쓰십시오.' },
+          { q: 'Frigate의 어느 버전을 사용해야 합니까?', a: '2026년 12월 6일에 출시된 Frigate 0.18.4를 사용하십시오. 프로젝트가 치명적으로 평가한 인증 우회 취약점을 수정했으며, 보안 권고에 따르면 0.17.0 이상이 영향을 받습니다. 0.18.3은 0.18.0~0.18.2의 치명적인 nginx 취약점도 수정했습니다. 업데이트 전에 설정과 데이터베이스를 백업하십시오.' },
           { q: 'Frigate에는 RAM이 얼마나 필요합니까?', a: '객체 인식과 녹화만 하면 8 GB로 여유 있게 동작합니다. 시맨틱 검색은 기준을 높입니다. Frigate는 최소 8 GB, 권장 16 GB 이상과 전용 GPU를 문서화하고 있으며, AVX 및 AVX2 명령어를 지원하는 CPU를 요구합니다.' },
           { q: '집 앞을 지나가는 사람 때문에 Frigate 알림이 계속 오는 이유는 무엇입니까?', a: '그것이 올바른 인식이기 때문입니다. 대지 안쪽 지면만 덮는 존을 그리고, review.alerts.required_zones를 그 존으로 지정하고, loitering_time을 더해 지나가는 사람이 멈춰 서야만 알림이 발생하도록 하십시오. 존재 여부는 바운딩 박스의 하단 중앙점으로 판정되므로 존은 지면을 덮어야 합니다.' },
-          { q: '인터넷 연결 없이도 Frigate가 동작합니까?', a: '네. 인식, 녹화, MQTT, Home Assistant 자동화가 모두 LAN 안에서 동작합니다. 연결이 필요한 것은 집 밖에서의 원격 시청과 선택적인 클라우드 GenAI 제공자뿐이며, 0.17에서 llama.cpp 연동이 추가되어 설명 생성도 로컬에서 할 수 있습니다.' },
-          { q: 'Frigate에서 존과 마스크는 무엇이 다릅니까?', a: '모션 마스크는 해당 영역에서 인식 자체를 실행하지 않게 하며, 타임스탬프 오버레이나 상시 흔들리는 나뭇잎에 적합합니다. 존은 인식을 평소대로 수행하되 required_zones를 통해 어떤 인식이 알림을 일으켜도 되는지만 제한합니다. 객체가 아닌 것에는 마스크를, 관심 없는 실제 객체에는 존을 쓰십시오.' },
-          { q: 'Frigate 서버 한 대로 카메라 몇 대를 감당할 수 있습니까?', a: '카메라 대수보다 추론 시간에 좌우됩니다. 초당 유효 인식 횟수는 대략 1000을 추론 시간(밀리초)으로 나눈 값이며 모든 카메라가 이를 나눠 씁니다. 카메라당 인식 5 fps에 Intel Arc A750이 YOLOv9-320에서 8 ms인 조건이라면 일반적인 주택 설치에는 여유가 상당합니다.' },
+          { q: '인터넷 연결 없이도 Frigate가 동작합니까?', a: '네. 필요한 모델을 내려받은 뒤에는 인식, 녹화, MQTT, Home Assistant 자동화가 로컬 네트워크에서 동작합니다. 원격 접속, Frigate+, 클라우드 GenAI에는 인터넷이 필요합니다.' },
+          { q: 'Frigate에서 존과 마스크는 무엇이 다릅니까?', a: '모션 마스크는 타임스탬프 같은 영역의 움직임을 인식 실행 여부 판단에서 제외하며, 그 영역의 객체는 여전히 인식될 수 있습니다. 존은 required_zones로 어떤 인식이 알림이 될지 제한합니다. 객체가 아닌 움직임에는 마스크를, 특정 위치에서만 중요한 실제 객체에는 존을 사용하십시오.' },
+          { q: 'Frigate 서버 한 대로 카메라 몇 대를 감당할 수 있습니까?', a: '카메라 대수보다 추론 시간에 좌우됩니다. 초당 유효 인식 횟수는 대략 1000을 추론 시간(밀리초)으로 나눈 값이며 모든 카메라가 이를 나눠 씁니다. 카메라당 인식 5 fps에 Intel Arc A750이 YOLO-NAS-320에서 8 ms인 조건이라면 일반적인 주택 설치에는 여유가 상당합니다.' },
           { q: '얼굴 인식이나 번호판 인식에 Frigate+가 필요합니까?', a: '아닙니다. 얼굴 인식과 번호판 인식은 구독 없이 로컬에서 동작하며, Frigate+ 모델은 효율을 높여 줄 뿐입니다. Frigate+는 연 50달러이며 최대 12개의 파인튜닝 모델이 포함되고 추가 파인튜닝은 건당 5달러입니다. 반복되는 오분류에는 유효하지만 인도 통행 문제에는 필요하지 않습니다.' },
-          { q: 'Proxmox LXC 컨테이너에서 Frigate를 실행할 수 있습니까?', a: '아닙니다. Proxmox LXC는 명시적으로 지원되지 않습니다. 대신 QEMU 가상 머신을 쓰십시오. 내장 GPU, Coral, Hailo 모듈의 패스스루는 LXC에서 동작하는 듯 보이다가 지원할 수 없는 방식으로 실패할 수 있습니다.' },
+          { q: 'Proxmox LXC 컨테이너에서 Frigate를 실행할 수 있습니까?', a: '가능하지만 Frigate가 공식 지원하지는 않습니다. iGPU, Coral, Hailo를 LXC와 Docker 두 단계로 전달하기 어려울 수 있어, 공식 문서는 Proxmox에서 QEMU 가상 머신을 권장합니다.' },
         ],
       },
       relatedReading: {
@@ -4895,8 +5111,8 @@ cameras:
           '**Frigate 존 설정** — [docs.frigate.video/configuration/zones](https://docs.frigate.video/configuration/zones) — required_zones, loitering_time, inertia 기본값, 속도 추정 요건.',
           '**Frigate 시맨틱 검색** — [docs.frigate.video/configuration/semantic_search](https://docs.frigate.video/configuration/semantic_search) — RAM 및 AVX2 요건, Jina CLIP V1과 V2 비교, 재색인 동작.',
           '**Frigate Home Assistant 통합** — [docs.frigate.video/integrations/home-assistant](https://docs.frigate.video/integrations/home-assistant) — 선행 조건인 MQTT와 통합이 생성하는 엔티티 유형.',
-          '**GitHub의 Frigate 릴리스** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — 0.17.x 및 0.18.0 베타의 버전 번호와 릴리스 날짜.',
-          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — 구독 가격, 포함된 파인튜닝 횟수, 라벨 제약.',
+          '**GitHub의 Frigate 릴리스** — [github.com/blakeblackshear/frigate/releases](https://github.com/blakeblackshear/frigate/releases) — 버전 번호, 출시일, 0.18.0의 호환되지 않는 변경 사항.',
+          '**Frigate+** — [frigate.video/plus/](https://frigate.video/plus/) — 구독 가격, 포함된 파인튜닝 횟수, 라벨 제약.', '**Frigate 보안 권고** — [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4), [GHSA-7822-v38f-8p44](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-7822-v38f-8p44) — 두 치명적 취약점의 영향 버전과 수정 버전.',
         ],
       },
     },
@@ -4904,13 +5120,13 @@ cameras:
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Frigate NVR 구축 가이드: 디텍터, 존, Home Assistant (2026)',
-      description: 'Frigate 0.17.2는 클라우드도 구독료도 없이 AI 인식을 로컬에서 처리합니다. 공식 문서는 신규 구축에 Coral을 더 이상 권장하지 않습니다. 대신 어떤 디텍터를 선택해야 하는지 정리했습니다.',
+      description: 'Frigate 0.18.4는 AI 인식을 내 하드웨어에서 처리합니다. 디텍터 선택, 0.18용 config.yml, Home Assistant 연동, 중요한 보안 수정까지 정리했습니다.',
       url: 'https://www.promptquorum.com/ko/smart-home/frigate-nvr-home-assistant-setup',
       inLanguage: 'ko',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-08-27',
-      dateModified: '2026-08-27',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Frigate NVR' },
         { '@type': 'Thing', name: 'Home Assistant' },
@@ -4951,14 +5167,14 @@ cameras:
       mainEntity: [
         { '@type': 'Question', name: 'Frigate NVR이란 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: 'Frigate는 OpenCV와 TensorFlow를 사용해 IP 카메라 스트림에 대한 AI 객체 인식을 로컬에서 실행하는 오픈소스 네트워크 비디오 레코더입니다. 인식된 내용을 기준으로 클립을 녹화하고, 모든 인식 결과를 MQTT로 발행해 Home Assistant가 자동화할 수 있게 합니다.' } },
         { '@type': 'Question', name: '2026년에도 Frigate에 Google Coral TPU가 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: '아닙니다. Frigate의 하드웨어 문서는 소비 전력 요구가 유난히 빡빡한 경우를 제외하면 신규 설치에 Coral을 권장하지 않는다고 명시합니다. 권장 경로는 Intel 내장 GPU의 OpenVINO 디텍터, Hailo-8 모듈, 또는 기존 NVIDIA GPU의 ONNX 디텍터입니다.' } },
-        { '@type': 'Question', name: 'Frigate의 어느 버전을 사용해야 합니까?', acceptedAnswer: { '@type': 'Answer', text: '2026년 6월 28일에 릴리스된 Frigate 0.17.2가 현재 안정 버전입니다. 0.18.0은 2026년 7월부터 베타 단계이며 세 번째 베타가 2026년 8월 8일에 나왔습니다.' } },
+        { '@type': 'Question', name: 'Frigate의 어느 버전을 사용해야 합니까?', acceptedAnswer: { '@type': 'Answer', text: '2026년 12월 6일에 출시된 Frigate 0.18.4를 사용하십시오. 프로젝트가 치명적으로 평가한 인증 우회 취약점을 수정했으며, 보안 권고에 따르면 0.17.0 이상이 영향을 받습니다. 0.18.3은 0.18.0~0.18.2의 치명적인 nginx 취약점도 수정했습니다. 업데이트 전에 설정과 데이터베이스를 백업하십시오.' } },
         { '@type': 'Question', name: 'Frigate에는 RAM이 얼마나 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: '객체 인식과 녹화만 하면 8 GB로 여유 있게 동작합니다. 시맨틱 검색의 경우 Frigate는 최소 8 GB, 권장 16 GB 이상과 전용 GPU를 문서화하고 있으며 AVX 및 AVX2를 지원하는 CPU를 요구합니다.' } },
         { '@type': 'Question', name: '집 앞을 지나가는 사람 때문에 Frigate 알림이 계속 오는 이유는 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '그것이 올바른 인식이기 때문입니다. 대지 안쪽 지면만 덮는 존을 그리고 review.alerts.required_zones를 그 존으로 지정한 뒤 loitering_time을 더하십시오. 존재 여부는 바운딩 박스의 하단 중앙점으로 판정됩니다.' } },
-        { '@type': 'Question', name: '인터넷 연결 없이도 Frigate가 동작합니까?', acceptedAnswer: { '@type': 'Answer', text: '네. 인식, 녹화, MQTT, Home Assistant 자동화가 모두 LAN 안에서 동작합니다. 연결이 필요한 것은 원격 시청과 선택적인 클라우드 GenAI 제공자뿐입니다.' } },
-        { '@type': 'Question', name: 'Frigate에서 존과 마스크는 무엇이 다릅니까?', acceptedAnswer: { '@type': 'Answer', text: '모션 마스크는 해당 영역에서 인식 자체를 실행하지 않게 합니다. 존은 인식을 평소대로 수행하되 required_zones를 통해 어떤 인식이 알림을 일으켜도 되는지만 제한합니다.' } },
+        { '@type': 'Question', name: '인터넷 연결 없이도 Frigate가 동작합니까?', acceptedAnswer: { '@type': 'Answer', text: '네. 필요한 모델을 내려받은 뒤에는 인식, 녹화, MQTT, Home Assistant 자동화가 로컬 네트워크에서 동작합니다. 원격 접속, Frigate+, 클라우드 GenAI에는 인터넷이 필요합니다.' } },
+        { '@type': 'Question', name: 'Frigate에서 존과 마스크는 무엇이 다릅니까?', acceptedAnswer: { '@type': 'Answer', text: '모션 마스크는 타임스탬프 같은 영역의 움직임을 인식 실행 여부 판단에서 제외하며, 그 영역의 객체는 여전히 인식될 수 있습니다. 존은 required_zones로 어떤 인식이 알림이 될지 제한합니다. 객체가 아닌 움직임에는 마스크를, 특정 위치에서만 중요한 실제 객체에는 존을 사용하십시오.' } },
         { '@type': 'Question', name: 'Frigate 서버 한 대로 카메라 몇 대를 감당할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '카메라 대수보다 추론 시간에 좌우됩니다. 초당 유효 인식 횟수는 대략 1000을 추론 시간(밀리초)으로 나눈 값이며 모든 카메라가 이를 나눠 씁니다.' } },
         { '@type': 'Question', name: '얼굴 인식이나 번호판 인식에 Frigate+가 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: '아닙니다. 얼굴 인식과 번호판 인식은 구독 없이 로컬에서 동작합니다. Frigate+는 연 50달러이며 최대 12개의 파인튜닝 모델이 포함되고 추가 파인튜닝은 건당 5달러입니다.' } },
-        { '@type': 'Question', name: 'Proxmox LXC 컨테이너에서 Frigate를 실행할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '아닙니다. Proxmox LXC는 명시적으로 지원되지 않습니다. 대신 QEMU 가상 머신을 쓰십시오. 내장 GPU, Coral, Hailo 모듈의 패스스루는 동작하는 듯 보이다가 지원할 수 없는 방식으로 실패할 수 있습니다.' } },
+        { '@type': 'Question', name: 'Proxmox LXC 컨테이너에서 Frigate를 실행할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '가능하지만 Frigate가 공식 지원하지는 않습니다. iGPU, Coral, Hailo를 LXC와 Docker 두 단계로 전달하기 어려울 수 있어, 공식 문서는 Proxmox에서 QEMU 가상 머신을 권장합니다.' } },
       ],
     },
   },
