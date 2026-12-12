@@ -303,14 +303,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Parameters and training:** 1.7B parameters; trained on Alibaba\'s multilingual corpus with strong representation of CJK languages, Arabic, and major European languages. Architecture optimised for multilingual reasoning.',
           '**Memory footprint:** ~1.1 GB at Q4_K_M. Fits on any phone with 6 GB+ RAM.',
           '**Speed (tokens/sec):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Comparable speed to SmolLM 2.',
-          '**Quality strengths:** listed support for 100+ languages and dialects (most small models are English-first with weak multilingual fallback), strong translation between major language pairs, coherent CJK output where Phi-4 Mini and Llama 3.2 produce broken characters.',
+          '**Quality strengths:** its model card lists 100+ languages and dialects and states strong multilingual instruction following and translation. This guide reports no measured quality comparison with Phi-4 Mini or Llama 3.2.',
           '**Quality weaknesses:** English-only reasoning slightly weaker than Phi-4 Mini, shorter natural creative writing than Gemma 3 4B, weaker tool-calling than Llama 3.2 3B.',
           '**Best for:** non-English users (especially Chinese, Japanese, German, Spanish, French speakers), travellers needing offline translation, or developers building multilingual mobile features.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'For one-shot translation between two specific language pairs, Qwen3 1.7B usually beats a larger English-first model running translation as a secondary task. For a German user chatting in German, Qwen3 produces noticeably more natural output than Phi-4 Mini despite being 60% smaller. The right rule: pick the model trained for your primary language, not the model with the most parameters.',
+            text: 'For one-shot translation between two specific languages, this guide\'s pick is Qwen3 1.7B, because its model card names translation as a strength. This guide has not measured it against Phi-4 Mini or larger models, so test both with your own text. The right rule: check that your primary language is supported instead of picking the model with the most parameters.',
           },
         ],
       },
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Picking a model larger than the phone\'s RAM allows.** Phi-4 Mini on a 6 GB phone runs at 3–5 tok/sec and crashes when iOS / Android reclaims memory for another app. Match the model to your tier (see the per-tier table above).',
           '**Downloading multiple quantisation variants of the same model.** Pick Q4_K_M and stop. Five GB of redundant Q5/Q6 variants on a 256 GB phone is wasted space, and the quality differences are not perceptible in everyday chat.',
           '**Using SmolLM 2 1.7B for multi-step reasoning.** It is the fastest model but not the smartest. For chain-of-thought tasks (math, planning, complex reasoning), use Phi-4 Mini even if the slower tokens/sec feels frustrating. Speed without quality is just a faster wrong answer.',
-          '**Asking Phi-4 Mini for non-English output without a multilingual prompt prefix.** Phi-4 Mini handles common European languages adequately but produces uneven output in CJK or Arabic. For multilingual use, install Qwen3 1.7B alongside Phi-4 Mini and switch per language.',
+          '**Asking Phi-4 Mini for non-English output without a multilingual prompt prefix.** Output quality can differ by language, and this guide reports no measured comparison. State the output language in the prompt, and if the result is weak, try Qwen3 1.7B.',
           '**Expecting cloud-AI quality from any of these models.** All six are 1B–4B, which means roughly 60–80% of the capability of GPT-5.5 on chat tasks and far less on complex reasoning. Use them for what they are good at (private chat, summarisation, drafting, translation) and use cloud or remote-connect for what requires a 70B+ model.',
           '**Confusing Phi-4 Mini (3.8B) with the older Phi-3 Mini (3.8B).** They share a parameter count but Phi-4 Mini\'s training data and chat template are different. Always confirm the model identifier in the GGUF filename — `phi-4-mini-instruct` not `phi-3-mini-4k-instruct`.',
         ],
@@ -586,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which model handles translation best on mobile?',
-            a: 'Qwen3 1.7B for any pair involving Chinese, Japanese, Korean, Arabic, German, French, Spanish, or Russian. It was trained with strong multilingual representation and produces native-quality output where English-first models (Phi-4 Mini, Llama 3.2 3B) produce stilted or broken results. For European-language pairs only, Gemma 3 4B is a viable second choice. For one-off translations between English and one specific language, an installed translation app (Google Translate, DeepL) is often better than any local LLM — local models shine when you need translation chained with chat or summarisation in the same conversation.',
+            a: 'Qwen3 1.7B for any pair involving Chinese, Japanese, Korean, Arabic, German, French, Spanish, or Russian. Its model card states strong multilingual instruction following and translation across 100+ languages and dialects; this guide reports no measured comparison with Phi-4 Mini or Llama 3.2 3B, so test your language pair. For European-language pairs only, Gemma 3 4B is a viable second choice. For one-off translations between English and one specific language, an installed translation app (Google Translate, DeepL) is often better than any local LLM — local models shine when you need translation chained with chat or summarisation in the same conversation.',
           },
           {
             q: 'Do I need a flagship phone to run these well?',
@@ -983,14 +983,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Parámetros y entrenamiento:** 1,7B parámetros; entrenado en el corpus multilingüe de Alibaba con fuerte representación de idiomas CJK, árabe y las principales lenguas europeas. Arquitectura optimizada para razonamiento multilingüe.',
           '**Huella de memoria:** ~1,1 GB en Q4_K_M. Cabe en cualquier teléfono con 6 GB+ de RAM.',
           '**Velocidad (tokens/seg):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Velocidad comparable a SmolLM 2.',
-          '**Fortalezas de calidad:** compatibilidad indicada con más de 100 idiomas y dialectos (la mayoría de los modelos pequeños están centrados en inglés con multilingüe débil de respaldo), fuerte traducción entre los principales pares de idiomas, salida CJK coherente donde Phi-4 Mini y Llama 3.2 producen caracteres rotos.',
+          '**Fortalezas de calidad:** su ficha de modelo indica más de 100 idiomas y dialectos y declara buen seguimiento de instrucciones multilingües y traducción. Esta guía no ofrece una comparación medida de calidad con Phi-4 Mini ni Llama 3.2.',
           '**Debilidades de calidad:** razonamiento solo en inglés ligeramente más débil que Phi-4 Mini, escritura creativa natural más corta que Gemma 3 4B, tool calling más débil que Llama 3.2 3B.',
           '**El mejor para:** usuarios no angloparlantes (especialmente hablantes de chino, japonés, alemán, español y francés), viajeros que necesitan traducción sin conexión, o desarrolladores que crean funciones móviles multilingüe.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Para una traducción de un solo paso entre dos pares de idiomas específicos, Qwen3 1.7B suele superar a un modelo más grande centrado en el inglés que ejecuta la traducción como tarea secundaria. Para un usuario hispanohablante que chatea en español, Qwen3 produce una salida notablemente más natural que Phi-4 Mini a pesar de ser un 60% más pequeño. La regla básica: elige el modelo entrenado para tu idioma principal, no el que tiene más parámetros.',
+            text: 'Para una traducción de un solo paso entre dos idiomas concretos, la elección de esta guía es Qwen3 1.7B, porque su ficha de modelo cita la traducción como punto fuerte. Esta guía no lo ha medido frente a Phi-4 Mini ni a modelos más grandes, así que prueba ambos con tu propio texto. La regla básica: comprueba que tu idioma principal esté admitido en lugar de elegir el modelo con más parámetros.',
           },
         ],
       },
@@ -1214,7 +1214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Elegir un modelo más grande de lo que permite la RAM del teléfono.** Phi-4 Mini en un teléfono de 6 GB funciona a 3–5 tok/seg y se cierra cuando iOS / Android recupera memoria para otra app. Adapta el modelo a tu gama (consulta la tabla de veredictos arriba).',
           '**Descargar múltiples variantes de cuantización del mismo modelo.** Elige Q4_K_M y para ahí. Cinco GB de variantes redundantes de Q5/Q6 en un teléfono de 256 GB es espacio desperdiciado, y las diferencias de calidad no son perceptibles en chat diario.',
           '**Usar SmolLM 2 1.7B para razonamiento multi-paso.** Es el modelo más rápido pero no el más inteligente. Para tareas chain-of-thought (matemáticas, planificación, razonamiento complejo), usa Phi-4 Mini aunque los tokens/seg más lentos resulten frustrantes. Velocidad sin calidad es solo una respuesta incorrecta más rápida.',
-          '**Pedir a Phi-4 Mini salida en otro idioma sin un prefijo de prompt multilingüe.** Phi-4 Mini maneja los idiomas europeos comunes de forma aceptable, pero produce salida desigual en CJK o árabe. Para uso multilingüe, instala Qwen3 1.7B junto a Phi-4 Mini y cambia según el idioma.',
+          '**Pedir a Phi-4 Mini salida en otro idioma sin un prefijo de prompt multilingüe.** La calidad puede variar según el idioma y esta guía no ofrece una comparación medida. Indica el idioma de salida en el prompt y, si el resultado es flojo, prueba Qwen3 1.7B.',
           '**Esperar calidad de IA en la nube de estos modelos.** Los seis son de 1B–4B, lo que significa aproximadamente el 60–80% de la capacidad de GPT-5.5 en tareas de chat y mucho menos en razonamiento complejo. Úsalos para lo que hacen bien (chat privado, resumen, redacción, traducción) y usa la nube o conexión remota para lo que requiere un modelo de 70B+.',
           '**Confundir Phi-4 Mini (3,8B) con el antiguo Phi-3 Mini (3,8B).** Comparten un recuento de parámetros pero los datos de entrenamiento y la plantilla de chat de Phi-4 Mini son diferentes. Siempre confirma el identificador del modelo en el nombre del archivo GGUF — `phi-4-mini-instruct` y no `phi-3-mini-4k-instruct`.',
         ],
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué modelo maneja mejor la traducción en móviles?',
-            a: 'Qwen3 1.7B para cualquier par que involucre chino, japonés, coreano, árabe, alemán, francés, español o ruso. Fue entrenado con fuerte representación multilingüe y produce salida de calidad nativa donde los modelos centrados en inglés (Phi-4 Mini, Llama 3.2 3B) producen resultados rígidos o deficientes. Solo para pares de idiomas europeos, Gemma 3 4B es una segunda opción viable. Para traducciones puntuales entre inglés y un idioma específico, una app de traducción instalada (Google Translate, DeepL) suele ser mejor que cualquier LLM local — los modelos locales brillan cuando necesitas combinar traducción con chat o resumen en la misma conversación.',
+            a: 'Qwen3 1.7B para cualquier par que involucre chino, japonés, coreano, árabe, alemán, francés, español o ruso. Su ficha de modelo declara buen seguimiento de instrucciones multilingües y traducción en más de 100 idiomas y dialectos; esta guía no ofrece una comparación medida con Phi-4 Mini ni Llama 3.2 3B, así que prueba tu par de idiomas. Solo para pares de idiomas europeos, Gemma 3 4B es una segunda opción viable. Para traducciones puntuales entre inglés y un idioma específico, una app de traducción instalada (Google Translate, DeepL) suele ser mejor que cualquier LLM local — los modelos locales brillan cuando necesitas combinar traducción con chat o resumen en la misma conversación.',
           },
           {
             q: '¿Necesito un teléfono gama alta para usarlos bien?',
@@ -1676,14 +1676,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Parâmetros e treinamento:** 1,7B parâmetros; treinado no corpus multilíngue da Alibaba com forte representação de idiomas CJK, árabe e as principais línguas europeias. Arquitetura otimizada para raciocínio multilíngue.',
           '**Consumo de memória:** ~1,1 GB em Q4_K_M. Cabe em qualquer celular com 6 GB+ de RAM.',
           '**Velocidade (tokens/seg):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Velocidade comparável ao SmolLM 2.',
-          '**Pontos fortes de qualidade:** suporte indicado a mais de 100 idiomas e dialetos (a maioria dos modelos pequenos é centrada no inglês com multilíngue fraco de fallback), forte tradução entre os principais pares de idiomas, saída CJK coerente onde o Phi-4 Mini e o Llama 3.2 produzem caracteres quebrados.',
+          '**Pontos fortes de qualidade:** a ficha do modelo lista mais de 100 idiomas e dialetos e declara bom seguimento de instruções multilíngues e tradução. Este guia não traz uma comparação medida de qualidade com o Phi-4 Mini ou o Llama 3.2.',
           '**Pontos fracos de qualidade:** raciocínio só em inglês ligeiramente mais fraco que o Phi-4 Mini, escrita criativa natural mais curta que o Gemma 3 4B, tool calling mais fraco que o Llama 3.2 3B.',
           '**O melhor para:** usuários não anglófonos (especialmente falantes de chinês, japonês, alemão, espanhol e francês), viajantes que precisam de tradução offline, ou desenvolvedores que criam recursos de celular multilíngues.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Para uma tradução de um único passo entre dois pares de idiomas específicos, o Qwen3 1.7B costuma superar um modelo maior centrado no inglês que executa a tradução como tarefa secundária. Para um usuário que conversa em alemão, o Qwen3 produz uma saída notavelmente mais natural que o Phi-4 Mini apesar de ser 60% menor. A regra básica: escolha o modelo treinado para o seu idioma principal, não o que tem mais parâmetros.',
+            text: 'Para uma tradução de um único passo entre dois idiomas específicos, a escolha deste guia é o Qwen3 1.7B, porque a ficha do modelo aponta a tradução como ponto forte. Este guia não o mediu contra o Phi-4 Mini ou modelos maiores, então teste ambos com o seu próprio texto. A regra básica: confira se o seu idioma principal é suportado em vez de escolher o modelo com mais parâmetros.',
           },
         ],
       },
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Escolher um modelo maior do que a RAM do celular permite.** O Phi-4 Mini em um celular de 6 GB roda a 3–5 tok/seg e fecha quando o iOS / Android recupera memória para outro app. Adapte o modelo à sua gama (consulte a tabela de veredictos acima).',
           '**Baixar múltiplas variantes de quantização do mesmo modelo.** Escolha Q4_K_M e pare aí. Cinco GB de variantes redundantes de Q5/Q6 em um celular de 256 GB é espaço desperdiçado, e as diferenças de qualidade não são perceptíveis em chat diário.',
           '**Usar o SmolLM 2 1.7B para raciocínio multietapas.** É o modelo mais rápido, mas não o mais inteligente. Para tarefas chain-of-thought (matemática, planejamento, raciocínio complexo), use o Phi-4 Mini mesmo que os tokens/seg mais lentos sejam frustrantes. Velocidade sem qualidade é só uma resposta errada mais rápida.',
-          '**Pedir ao Phi-4 Mini saída em outro idioma sem um prefixo de prompt multilíngue.** O Phi-4 Mini lida com os idiomas europeus comuns de forma aceitável, mas produz saída irregular em CJK ou árabe. Para uso multilíngue, instale o Qwen3 1.7B junto ao Phi-4 Mini e troque conforme o idioma.',
+          '**Pedir ao Phi-4 Mini saída em outro idioma sem um prefixo de prompt multilíngue.** A qualidade pode variar conforme o idioma, e este guia não traz uma comparação medida. Indique o idioma de saída no prompt e, se o resultado for fraco, teste o Qwen3 1.7B.',
           '**Esperar qualidade de IA na nuvem desses modelos.** Os seis são de 1B–4B, o que significa aproximadamente 60–80% da capacidade do GPT-5.5 em tarefas de chat e muito menos em raciocínio complexo. Use-os para o que fazem bem (chat privado, resumo, redação, tradução) e use a nuvem ou conexão remota para o que requer um modelo de 70B+.',
           '**Confundir o Phi-4 Mini (3,8B) com o antigo Phi-3 Mini (3,8B).** Eles compartilham uma contagem de parâmetros, mas os dados de treinamento e o template de chat do Phi-4 Mini são diferentes. Sempre confirme o identificador do modelo no nome do arquivo GGUF — `phi-4-mini-instruct` e não `phi-3-mini-4k-instruct`.',
         ],
@@ -1959,7 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual modelo lida melhor com a tradução em celular?',
-            a: 'O Qwen3 1.7B para qualquer par que envolva chinês, japonês, coreano, árabe, alemão, francês, espanhol ou russo. Foi treinado com forte representação multilíngue e produz saída de qualidade nativa onde os modelos centrados no inglês (Phi-4 Mini, Llama 3.2 3B) produzem resultados rígidos ou deficientes. Apenas para pares de idiomas europeus, o Gemma 3 4B é uma segunda opção viável. Para traduções pontuais entre inglês e um idioma específico, um app de tradução instalado (Google Translate, DeepL) costuma ser melhor que qualquer LLM local — os modelos locais brilham quando você precisa combinar tradução com chat ou resumo na mesma conversa.',
+            a: 'O Qwen3 1.7B para qualquer par que envolva chinês, japonês, coreano, árabe, alemão, francês, espanhol ou russo. A ficha do modelo declara bom seguimento de instruções multilíngues e tradução em mais de 100 idiomas e dialetos; este guia não traz uma comparação medida com o Phi-4 Mini ou o Llama 3.2 3B, então teste o seu par de idiomas. Apenas para pares de idiomas europeus, o Gemma 3 4B é uma segunda opção viável. Para traduções pontuais entre inglês e um idioma específico, um app de tradução instalado (Google Translate, DeepL) costuma ser melhor que qualquer LLM local — os modelos locais brilham quando você precisa combinar tradução com chat ou resumo na mesma conversa.',
           },
           {
             q: 'Preciso de um celular premium para usá-los bem?',
@@ -2370,14 +2370,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Parameter und Training:** 1,7B Parameter; trainiert auf Alibabas mehrsprachigem Korpus mit starker Repräsentation von CJK-Sprachen, Arabisch und den wichtigsten europäischen Sprachen. Architektur für mehrsprachiges Schlussfolgern optimiert.',
           '**Speicherbedarf:** ~1,1 GB bei Q4_K_M. Passt auf jedes Gerät mit 6 GB+ RAM.',
           '**Geschwindigkeit (Tokens/Sek.):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Vergleichbare Geschwindigkeit wie SmolLM 2.',
-          '**Qualitätsstärken:** die laut Modellkarte unterstützten über 100 Sprachen und Dialekte (die meisten kleinen Modelle sind englischzentriert mit schwachem mehrsprachigem Fallback), starke Übersetzung zwischen wichtigen Sprachpaaren, kohärente CJK-Ausgabe, bei der Phi-4 Mini und Llama 3.2 unleserliche Zeichen produzieren.',
+          '**Qualitätsstärken:** Die Modellkarte nennt über 100 Sprachen und Dialekte und bescheinigt dem Modell starke mehrsprachige Befolgung von Anweisungen und Übersetzung. Eine gemessene Qualitätsgegenüberstellung mit Phi-4 Mini oder Llama 3.2 enthält dieser Leitfaden nicht.',
           '**Qualitätsschwächen:** rein englische Schlussfolgerung etwas schwächer als Phi-4 Mini, kürzere natürliche kreative Texte als Gemma 3 4B, schwächeres Tool Calling als Llama 3.2 3B.',
           '**Optimal für:** nicht-englischsprachige Nutzerinnen und Nutzer (insbesondere Chinesisch-, Japanisch-, Deutsch-, Spanisch- und Französischsprechende), Reisende, die Offline-Übersetzung benötigen, oder Entwicklerinnen und Entwickler, die mehrsprachige mobile Funktionen erstellen.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Für die einmalige Übersetzung zwischen zwei bestimmten Sprachpaaren übertrifft Qwen3 1.7B in der Regel ein größeres englischzentriertes Modell, das Übersetzung als Nebenaufgabe ausführt. Für eine deutschsprachige Nutzerin oder einen deutschsprachigen Nutzer, der auf Deutsch chattet, erzeugt Qwen3 merklich natürlichere Ausgabe als Phi-4 Mini, obwohl es 60 % kleiner ist. Die einfache Regel: Wählen Sie das Modell, das für Ihre Hauptsprache trainiert wurde, nicht das Modell mit den meisten Parametern.',
+            text: 'Für die einmalige Übersetzung zwischen zwei bestimmten Sprachen wählt dieser Leitfaden Qwen3 1.7B, weil die Modellkarte Übersetzung als Stärke nennt. Gegen Phi-4 Mini oder größere Modelle wurde es hier nicht gemessen; testen Sie daher beide mit eigenem Text. Die einfache Regel: Prüfen Sie, ob Ihre Hauptsprache unterstützt wird, statt das Modell mit den meisten Parametern zu wählen.',
           },
         ],
       },
@@ -2601,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ein Modell wählen, das größer ist als der Smartphone-RAM erlaubt.** Phi-4 Mini auf einem 6-GB-Gerät läuft mit 3–5 Tok/Sek. und stürzt ab, wenn iOS / Android Speicher für eine andere App zurückfordert. Passen Sie das Modell an Ihre Geräteklasse an (siehe Urteilstabelle oben).',
           '**Mehrere Quantisierungsvarianten desselben Modells herunterladen.** Wählen Sie Q4_K_M und hören Sie auf. Fünf GB redundanter Q5/Q6-Varianten auf einem 256-GB-Smartphone sind verschwendeter Speicherplatz, und die Qualitätsunterschiede sind im alltäglichen Chat nicht wahrnehmbar.',
           '**SmolLM 2 1.7B für mehrstufige Schlussfolgerung verwenden.** Es ist das schnellste Modell, aber nicht das klügste. Für Chain-of-Thought-Aufgaben (Mathematik, Planung, komplexe Schlussfolgerung) verwenden Sie Phi-4 Mini, auch wenn die langsameren Tokens/Sek. frustrierend wirken. Geschwindigkeit ohne Qualität ist nur eine schnellere falsche Antwort.',
-          '**Phi-4 Mini für nicht-englische Ausgabe ohne mehrsprachigen Prompt-Präfix verwenden.** Phi-4 Mini beherrscht gängige europäische Sprachen ausreichend, produziert aber ungleichmäßige Ausgabe bei CJK oder Arabisch. Für mehrsprachige Nutzung installieren Sie Qwen3 1.7B neben Phi-4 Mini und wechseln Sie je nach Sprache.',
+          '**Phi-4 Mini für nicht-englische Ausgabe ohne mehrsprachigen Prompt-Präfix verwenden.** Die Qualität kann je nach Sprache abweichen, und dieser Leitfaden enthält dazu keine Messung. Nennen Sie die Ausgabesprache im Prompt und probieren Sie bei schwachem Ergebnis Qwen3 1.7B.',
           '**Cloud-KI-Qualität von diesen Modellen erwarten.** Alle sechs sind 1B–4B, was ca. 60–80 % der Fähigkeiten von GPT-5.5 bei Chat-Aufgaben bedeutet und weit weniger bei komplexer Schlussfolgerung. Nutzen Sie sie wofür sie geeignet sind (privater Chat, Zusammenfassung, Textentwurf, Übersetzung) und verwenden Sie Cloud oder Remote-Verbindung für alles, was ein 70B+-Modell erfordert.',
           '**Phi-4 Mini (3.8B) mit dem älteren Phi-3 Mini (3.8B) verwechseln.** Sie teilen sich eine Parameteranzahl, aber Phi-4 Minis Trainingsdaten und Chat-Template sind anders. Bestätigen Sie immer die Modell-ID im GGUF-Dateinamen – `phi-4-mini-instruct`, nicht `phi-3-mini-4k-instruct`.',
         ],
@@ -2653,7 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welches Modell eignet sich am besten für Übersetzung auf dem Smartphone?',
-            a: 'Qwen3 1.7B für alle Sprachpaare mit Chinesisch, Japanisch, Koreanisch, Arabisch, Deutsch, Französisch, Spanisch oder Russisch. Es wurde mit starker mehrsprachiger Repräsentation trainiert und liefert muttersprachliche Qualität, wo englischzentrierte Modelle (Phi-4 Mini, Llama 3.2 3B) steife oder fehlerhafte Ergebnisse liefern. Nur für europäische Sprachpaare ist Gemma 3 4B eine praktikable zweite Wahl. Für einmalige Übersetzungen zwischen Englisch und einer bestimmten Sprache ist eine installierte Übersetzungs-App (Google Translate, DeepL) oft besser als jedes lokale LLM – lokale Modelle glänzen, wenn Übersetzung mit Chat oder Zusammenfassung in derselben Konversation verknüpft wird.',
+            a: 'Qwen3 1.7B für alle Sprachpaare mit Chinesisch, Japanisch, Koreanisch, Arabisch, Deutsch, Französisch, Spanisch oder Russisch. Die Modellkarte bescheinigt starke mehrsprachige Befolgung von Anweisungen und Übersetzung in über 100 Sprachen und Dialekten; eine gemessene Gegenüberstellung mit Phi-4 Mini oder Llama 3.2 3B enthält dieser Leitfaden nicht, testen Sie daher Ihr Sprachpaar. Nur für europäische Sprachpaare ist Gemma 3 4B eine praktikable zweite Wahl. Für einmalige Übersetzungen zwischen Englisch und einer bestimmten Sprache ist eine installierte Übersetzungs-App (Google Translate, DeepL) oft besser als jedes lokale LLM – lokale Modelle glänzen, wenn Übersetzung mit Chat oder Zusammenfassung in derselben Konversation verknüpft wird.',
           },
           {
             q: 'Brauche ich ein Flaggschiff-Smartphone, um diese Modelle gut zu nutzen?',
@@ -3058,14 +3058,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Paramètres et entraînement :** 1.7B paramètres ; entraîné sur le corpus multilingue d\'Alibaba avec une forte représentation des langues CJK, de l\'arabe et des principales langues européennes.',
           '**Empreinte mémoire :** ~1.1 Go en Q4_K_M. Convient à tout téléphone avec 6 Go+ de RAM.',
           '**Vitesse (tokens/sec) :** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Vitesse comparable à SmolLM 2.',
-          '**Points forts qualité :** prise en charge indiquée de plus de 100 langues et dialectes, traduction solide entre les paires de langues majeures, sortie CJK cohérente là où Phi-4 Mini et Llama 3.2 produisent des caractères cassés.',
+          '**Points forts qualité :** sa fiche de modèle annonce plus de 100 langues et dialectes ainsi qu\'un bon suivi d\'instructions multilingues et de bonnes capacités de traduction. Ce guide ne présente aucune comparaison de qualité mesurée avec Phi-4 Mini ou Llama 3.2.',
           '**Points faibles qualité :** raisonnement en anglais seul légèrement plus faible que Phi-4 Mini, rédaction créative plus courte que Gemma 3 4B, tool calling plus faible que Llama 3.2 3B.',
           '**Idéal pour :** utilisateurs non-anglophones (notamment francophones, sinophones, japonophones, hispanophones), voyageurs nécessitant une traduction hors ligne, développeurs d\'applications mobiles multilingues.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Pour la traduction en une seule passe entre deux langues spécifiques, Qwen3 1.7B surpasse généralement un modèle plus grand centré sur l\'anglais. Pour un utilisateur francophone chattant en français, Qwen3 produit une sortie notablement plus naturelle que Phi-4 Mini malgré une taille 60 % inférieure.',
+            text: 'Pour la traduction en une seule passe entre deux langues précises, ce guide retient Qwen3 1.7B, car sa fiche de modèle cite la traduction parmi ses points forts. Ce guide ne l\'a pas mesuré face à Phi-4 Mini ou à des modèles plus grands ; testez donc les deux avec vos propres textes. La règle : vérifiez que votre langue principale est prise en charge plutôt que de choisir le modèle qui a le plus de paramètres.',
           },
         ],
       },
@@ -3289,7 +3289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Choisir un modèle plus grand que la RAM du téléphone ne le permet.** Phi-4 Mini sur un téléphone à 6 Go tourne à 3–5 tok/sec et plante quand iOS/Android réclame de la mémoire pour une autre application. Adaptez le modèle à votre gamme (voir tableau ci-dessus).',
           '**Télécharger plusieurs variantes de quantisation du même modèle.** Choisissez Q4_K_M et arrêtez-vous là. Cinq Go de variantes Q5/Q6 redondantes sont du stockage gaspillé, et les différences de qualité sont imperceptibles en chat quotidien.',
           '**Utiliser SmolLM 2 1.7B pour le raisonnement multi-étapes.** C\'est le modèle le plus rapide, pas le plus intelligent. Pour les tâches chain-of-thought (maths, planification, raisonnement complexe), utilisez Phi-4 Mini même si les tokens/sec plus lents semblent frustrants.',
-          '**Demander une sortie non-anglophone à Phi-4 Mini sans préfixe multilingue.** Phi-4 Mini gère correctement les langues européennes courantes mais produit une sortie inégale en CJK ou en arabe. Pour un usage multilingue, installez Qwen3 1.7B aux côtés de Phi-4 Mini.',
+          '**Demander une sortie non-anglophone à Phi-4 Mini sans préfixe multilingue.** La qualité peut varier selon la langue, et ce guide ne présente aucune comparaison mesurée. Indiquez la langue de sortie dans le prompt et, si le résultat est faible, essayez Qwen3 1.7B.',
           '**Attendre une qualité cloud de ces modèles.** Les six sont des modèles 1B–4B, soit environ 60–80 % des capacités de GPT-5.5 sur les tâches de chat. Utilisez-les pour ce qu\'ils font bien (chat privé, résumé, rédaction, traduction) et le cloud pour ce qui nécessite un modèle 70B+.',
           '**Confondre Phi-4 Mini (3.8B) avec l\'ancien Phi-3 Mini (3.8B).** Ils partagent un nombre de paramètres mais le mix de données et le chat template de Phi-4 Mini sont différents. Vérifiez toujours l\'identifiant du modèle dans le nom de fichier GGUF — `phi-4-mini-instruct` et non `phi-3-mini-4k-instruct`.',
         ],
@@ -3341,7 +3341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel modèle gère le mieux la traduction sur mobile ?',
-            a: 'Qwen3 1.7B pour toute paire impliquant le chinois, le japonais, le coréen, l\'arabe, l\'allemand, le français, l\'espagnol ou le russe. Il a été entraîné avec une forte représentation multilingue et produit une sortie de qualité native là où les modèles centrés sur l\'anglais (Phi-4 Mini, Llama 3.2 3B) produisent des résultats approximatifs. Pour les paires de langues européennes uniquement, Gemma 3 4B est un deuxième choix viable. Pour des traductions ponctuelles entre l\'anglais et une langue spécifique, une application de traduction dédiée (Google Traduction, DeepL) est souvent meilleure.',
+            a: 'Qwen3 1.7B pour toute paire impliquant le chinois, le japonais, le coréen, l\'arabe, l\'allemand, le français, l\'espagnol ou le russe. Sa fiche de modèle annonce un bon suivi d\'instructions multilingues et de bonnes capacités de traduction dans plus de 100 langues et dialectes ; ce guide ne présente aucune comparaison mesurée avec Phi-4 Mini ou Llama 3.2 3B, testez donc votre paire de langues. Pour les paires de langues européennes uniquement, Gemma 3 4B est un deuxième choix viable. Pour des traductions ponctuelles entre l\'anglais et une langue spécifique, une application de traduction dédiée (Google Traduction, DeepL) est souvent meilleure.',
           },
           {
             q: 'Faut-il un téléphone haut de gamme pour bien utiliser ces modèles ?',
@@ -3738,14 +3738,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**パラメータと学習：** 1.7Bパラメータ；CJK言語、アラビア語、主要欧州言語が強く表現されたAlibabaの多言語コーパスで学習。多言語推論に最適化されたアーキテクチャ。',
           '**メモリ使用量：** Q4_K_Mで~1.0 GB。RAM 6GB以上のすべての端末に収まります。',
           '**速度（tokens/sec）：** iPhone 17 Pro ~24〜32、iPhone 16 Pro ~20〜28、Galaxy S25 Ultra ~18〜26、iPhone 14 Pro ~14〜20。SmolLM 2と同等の速度。',
-          '**品質の強み：** モデルカード記載の100以上の言語と方言への対応（ほとんどの小型モデルは英語中心で多言語フォールバックが弱い）、主要言語ペア間の強力な翻訳、Phi-4 MiniとLlama 3.2が文字化けを生成するCJK出力が一貫している。',
+          '**品質の強み：** モデルカードには100以上の言語と方言への対応、多言語の指示追従と翻訳の強さが記載されています。このガイドには、Phi-4 MiniやLlama 3.2との品質を実測して比較した結果はありません。',
           '**品質の弱み：** 英語のみの推論がPhi-4 Miniよりわずかに弱い、Gemma 3 4Bより自然なクリエイティブライティングが短い、Llama 3.2 3Bよりtool callingが弱い。',
           '**最適用途：** 非英語ユーザー（特に中国語、日本語、ドイツ語、スペイン語、フランス語話者）、オフライン翻訳が必要な旅行者、多言語モバイル機能を構築するデベロッパー。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '特定の2言語ペア間の1回限りの翻訳では、Qwen3 1.7Bはサブタスクとして翻訳を実行する大型英語中心モデルを通常上回ります。日本語でチャットする日本語ユーザーにとって、Qwen 3は60%小さいにもかかわらずPhi-4 Miniよりも顕著に自然な出力を生成します。基本的なルール：最もパラメータが多いモデルではなく、あなたの主要言語のために学習されたモデルを選んでください。',
+            text: '特定の2言語間の1回限りの翻訳には、このガイドではQwen3 1.7Bを選びます。モデルカードが翻訳を強みに挙げているためです。Phi-4 Miniやより大きなモデルと実測して比較してはいないので、ご自身の文章で両方を試してください。基本的なルール：パラメータが最も多いモデルを選ぶのではなく、主に使う言語に対応しているかを確認してください。',
           },
         ],
       },
@@ -3969,7 +3969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**スマートフォンのRAMが許容する以上に大きいモデルを選ぶ。** 6GB端末のPhi-4 Miniは3〜5 tok/secで動作し、iOS/Androidが他のアプリのためにメモリを回収するとクラッシュします。クラス別表に従ってモデルを端末クラスに合わせてください。',
           '**同じモデルの複数の量子化バリアントをダウンロードする。** Q4_K_Mを選んで止めてください。256GBのスマートフォンに5GB以上の冗長なQ5/Q6バリアントは無駄なストレージであり、品質の差は日常のチャットでは知覚できません。',
           '**多段階推論にSmolLM 2 1.7Bを使用する。** 最速のモデルですが、最も賢いわけではありません。chain-of-thoughtタスク（数学、計画、複雑な推論）では、遅いtokens/secが気になっても、Phi-4 Miniを使用してください。品質のない速度はただ速い間違いの答えです。',
-          '**多言語プロンプトプレフィックスなしでPhi-4 Miniに英語以外の出力を求める。** Phi-4 Miniは一般的なヨーロッパ言語を適切に処理しますが、CJKやアラビア語では不均一な出力を生成します。多言語使用にはPhi-4 Miniと並行してQwen3 1.7Bをインストールし、言語に応じて切り替えてください。',
+          '**多言語プロンプトプレフィックスなしでPhi-4 Miniに英語以外の出力を求める。** 品質は言語によって異なる可能性があり、このガイドには実測した比較結果がありません。プロンプトで出力言語を指定し、結果が弱い場合はQwen3 1.7Bを試してください。',
           '**これらのモデルにクラウドAI品質を期待する。** 6つすべてが1B〜4Bであり、チャットタスクでGPT-5.5の能力の約60〜80%、複雑な推論ではそれよりはるかに少ないです。得意なこと（プライベートチャット、要約、下書き、翻訳）に使用し、70B以上のモデルが必要なことにはクラウドまたはリモート接続を使用してください。',
           '**Phi-4 Mini（3.8B）を古いPhi-3 Mini（3.8B）と混同する。** パラメータ数は共有していますが、Phi-4 Miniの学習データとchat templateは異なります。GGUFファイル名のモデル識別子を常に確認してください — `phi-3-mini-4k-instruct`ではなく`phi-4-mini-instruct`。',
         ],
@@ -4021,7 +4021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'モバイルで翻訳に最適なモデルはどれですか？',
-            a: '中国語、日本語、韓国語、アラビア語、ドイツ語、フランス語、スペイン語、ロシア語を含むペアにはQwen3 1.7B。強力な多言語表現で学習されており、英語中心のモデル（Phi-4 Mini、Llama 3.2 3B）が不自然または壊れた結果を生成するところでネイティブ品質の出力を生成します。ヨーロッパ言語ペアのみにはGemma 3 4Bが実用的な第2の選択肢です。英語と特定の言語間の一回限りの翻訳には、インストールされた翻訳アプリ（Google翻訳、DeepL）の方がローカルLLMより優れていることが多いです — ローカルモデルは翻訳を同じ会話内のチャットや要約と組み合わせる必要がある場合に輝きます。',
+            a: '中国語、日本語、韓国語、アラビア語、ドイツ語、フランス語、スペイン語、ロシア語を含むペアにはQwen3 1.7B。モデルカードには100以上の言語と方言での多言語の指示追従と翻訳の強さが記載されています。このガイドにはPhi-4 MiniやLlama 3.2 3Bと実測して比較した結果はないため、使う言語ペアで試してください。ヨーロッパ言語ペアのみにはGemma 3 4Bが実用的な第2の選択肢です。英語と特定の言語間の一回限りの翻訳には、インストールされた翻訳アプリ（Google翻訳、DeepL）の方がローカルLLMより優れていることが多いです — ローカルモデルは翻訳を同じ会話内のチャットや要約と組み合わせる必要がある場合に輝きます。',
           },
           {
             q: 'これらのモデルをうまく使うにはハイエンドスマートフォンが必要ですか？',
@@ -4418,14 +4418,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**参数与训练：** 1.7B参数；在阿里巴巴多语言语料库上训练，CJK语言、阿拉伯语和主要欧洲语言占比高。架构针对多语言推理优化。',
           '**内存占用：** Q4_K_M约1.1 GB。适合任何6GB以上RAM设备。',
           '**速度（tokens/sec）：** iPhone 17 Pro约24–32，iPhone 16 Pro约20–28，Galaxy S25 Ultra约18–26，iPhone 14 Pro约14–20。速度与SmolLM 2相当。',
-          '**质量优势：** 模型卡列出的100多种语言和方言支持（大多数小模型以英语为中心，多语言回退质量差）、主要语言对之间翻译能力强、Phi-4 Mini和Llama 3.2产生乱码的CJK输出连贯。',
+          '**质量优势：** 模型卡列出100多种语言和方言，并称其在多语言指令遵循和翻译方面能力较强。本指南没有提供与 Phi-4 Mini 或 Llama 3.2 的实测质量对比。',
           '**质量短板：** 纯英语推理略弱于Phi-4 Mini，创意写作不如Gemma 3 4B自然，tool calling弱于Llama 3.2 3B。',
           '**最适合：** 非英语用户（尤其是中文、日文、德文、西班牙文、法文使用者）、需要离线翻译的旅行者、构建多语言移动功能的开发者。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '对于两种特定语言之间的单次翻译，Qwen3 1.7B通常优于以翻译作为次要任务运行的更大英语优先模型。对于用中文聊天的中文用户，Qwen 3尽管小60%，但产生的输出比Phi-4 Mini自然得多。基本规则：选择针对你主要语言训练的模型，而非参数最多的模型。',
+            text: '对于两种特定语言之间的单次翻译，本指南选用 Qwen3 1.7B，因为模型卡把翻译列为其强项。本指南没有将它与 Phi-4 Mini 或更大的模型做实测对比，请用您自己的文本分别试用。基本规则：先确认您的主要语言受支持，而不是只挑参数最多的模型。',
           },
         ],
       },
@@ -4649,7 +4649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**选择超出手机RAM限制的更大模型。** 6GB手机上的Phi-4 Mini以3–5 tok/sec运行，当iOS / Android为其他应用回收内存时会崩溃。按档次表匹配模型和设备。',
           '**下载同一模型的多个量化版本。** 选择Q4_K_M就停手。256GB手机上5GB以上的冗余Q5/Q6版本是浪费空间，日常聊天中质量差异根本感知不到。',
           '**用SmolLM 2 1.7B进行多步推理。** 它是最快的模型，但不是最智能的。对于chain-of-thought任务（数学、规划、复杂推理），即使较慢的tokens/sec让人沮丧也要使用Phi-4 Mini。没有质量的速度只是更快地给出错误答案。',
-          '**不加多语言提示前缀就让Phi-4 Mini输出非英语内容。** Phi-4 Mini能勉强处理常见欧洲语言，但在CJK或阿拉伯语上输出参差不齐。多语言使用时，在Phi-4 Mini旁边安装Qwen3 1.7B，按语言切换。',
+          '**不加多语言提示前缀就让Phi-4 Mini输出非英语内容。** 输出质量可能因语言而异，本指南没有提供实测对比。请在提示词中指明输出语言；如果结果较弱，可以试试 Qwen3 1.7B。',
           '**期望这些模型达到云端AI质量。** 六款模型都是1B–4B，在聊天任务上大约是GPT-5.5能力的60–80%，复杂推理上差距更大。将它们用于擅长的场景（私人聊天、摘要、写作、翻译），需要70B以上模型的任务使用云端或远程连接。',
           '**将Phi-4 Mini（3.8B）与旧款Phi-3 Mini（3.8B）混淆。** 两者参数量相同，但Phi-4 Mini的训练数据和chat template不同。始终确认GGUF文件名中的模型标识符——是`phi-4-mini-instruct`而非`phi-3-mini-4k-instruct`。',
         ],
@@ -4701,7 +4701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '手机上翻译哪款模型最好？',
-            a: '涉及中文、日文、韩文、阿拉伯文、德文、法文、西班牙文或俄文的语言对选Qwen3 1.7B。它以强大的多语言表示训练，在英语优先模型（Phi-4 Mini、Llama 3.2 3B）产生生硬或混乱结果的地方提供母语级质量。仅欧洲语言对可以考虑Gemma 3 4B作为次选。英语与特定语言之间的一次性翻译，安装的翻译应用（Google翻译、DeepL）通常优于任何本地LLM——本地模型在同一对话中需要将翻译与聊天或摘要结合时才真正发光。',
+            a: '涉及中文、日文、韩文、阿拉伯文、德文、法文、西班牙文或俄文的语言对选Qwen3 1.7B。模型卡称其在100多种语言和方言上具备较强的多语言指令遵循和翻译能力；本指南没有提供与 Phi-4 Mini 或 Llama 3.2 3B 的实测对比，请用您的语言对自行测试。仅欧洲语言对可以考虑Gemma 3 4B作为次选。英语与特定语言之间的一次性翻译，安装的翻译应用（Google翻译、DeepL）通常优于任何本地LLM——本地模型在同一对话中需要将翻译与聊天或摘要结合时才真正发光。',
           },
           {
             q: '使用这些模型需要旗舰手机吗？',
@@ -5053,7 +5053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: أفضل نموذج هاتف متعدد اللغات',
         content: [
-          'تذكر بطاقة نموذج Qwen3 1.7B من Alibaba دعمه لأكثر من 100 لغة ولهجة دون تسميتها. يُنتج ترجمات وردودًا بالعربية ولغات أخرى أجود بكثير من النماذج ذات التوجه الغربي.',
+          'تذكر بطاقة نموذج Qwen3 1.7B من Alibaba دعمه لأكثر من 100 لغة ولهجة دون تسميتها. وتذكر البطاقة قدرات قوية في اتباع التعليمات متعددة اللغات والترجمة، ولا يقدّم هذا الدليل مقارنة جودة مقاسة مع نماذج أخرى.',
           '**حجم الذاكرة (Q4_K_M):** ~1.1 جيجابايت. يعمل بشكل مريح على هواتف بذاكرة RAM 6 جيجابايت.',
           '**الأداء:** ~24–32 رمزًا/ثانية على iPhone 17 Pro — من بين الأسرع في الستة.',
           '**الأفضل في:** الترجمة، والدردشة بالعربية أو لغات آسيوية، والسفر حيث تتنقل بين لغات، وإنتاج محتوى متعدد اللغات. أقل تفوقًا من Phi-4 Mini في الاستدلال المعمق باللغة الإنجليزية.',
@@ -5276,7 +5276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي نموذج يُترجم أفضل على الهاتف؟',
-            a: 'Qwen3 1.7B لأي زوج لغات يتضمن العربية أو الصينية أو اليابانية أو الكورية أو الألمانية أو الفرنسية أو الإسبانية أو الروسية. مُدرَّب بتمثيل متعدد اللغات قوي ويُنتج جودة أصلية حيث تُنتج النماذج ذات التوجه الإنجليزي (Phi-4 Mini وLlama 3.2 3B) نتائج متصلبة أو مشوشة. للأزواج الأوروبية فقط، Gemma 3 4B خيار ثانوي مقبول. لترجمات فردية بين الإنجليزية ولغة معينة، تطبيقات الترجمة المثبتة (Google Translate وDeepL) تفوق في الغالب أي نموذج LLM محلي — النماذج المحلية تتألق حين تحتاج دمج الترجمة مع الدردشة أو التلخيص في نفس المحادثة.',
+            a: 'Qwen3 1.7B لأي زوج لغات يتضمن العربية أو الصينية أو اليابانية أو الكورية أو الألمانية أو الفرنسية أو الإسبانية أو الروسية. تذكر بطاقة النموذج قدرات قوية في اتباع التعليمات متعددة اللغات والترجمة عبر أكثر من 100 لغة ولهجة، ولا يقدّم هذا الدليل مقارنة مقاسة مع Phi-4 Mini أو Llama 3.2 3B، فجرّب زوج اللغات الذي تحتاجه. للأزواج الأوروبية فقط، Gemma 3 4B خيار ثانوي مقبول. لترجمات فردية بين الإنجليزية ولغة معينة، تطبيقات الترجمة المثبتة (Google Translate وDeepL) تفوق في الغالب أي نموذج LLM محلي — النماذج المحلية تتألق حين تحتاج دمج الترجمة مع الدردشة أو التلخيص في نفس المحادثة.',
           },
           {
             q: 'هل أحتاج هاتفًا من الفئة الراقية لاستخدامها؟',
@@ -5688,14 +5688,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**파라미터 및 훈련:** 파라미터 1.7B; CJK 언어, 아랍어, 주요 유럽 언어가 강력하게 대표되는 Alibaba 다국어 코퍼스로 훈련됨. 다국어 추론에 최적화된 아키텍처.',
           '**메모리 사용량:** Q4_K_M에서 ~1.1 GB. RAM 6GB 이상 모든 폰에 적합합니다.',
           '**속도 (토큰/초):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. SmolLM 2와 비슷한 속도.',
-          '**품질 강점:** 모델 카드에 기재된 100개 이상의 언어와 방언 지원, 주요 언어 쌍 간 강력한 번역, 일관된 CJK 출력.',
+          '**품질 강점:** 모델 카드에는 100개 이상의 언어와 방언, 그리고 강력한 다국어 지시 수행과 번역 능력이 기재되어 있습니다. 이 가이드에는 Phi-4 Mini나 Llama 3.2와 품질을 실측해 비교한 결과가 없습니다.',
           '**품질 약점:** 영어만 사용 시 Phi-4 Mini보다 약간 약한 추론, Gemma 3 4B보다 짧은 자연스러운 창작 문체, Llama 3.2 3B보다 약한 도구 호출.',
           '**최적 용도:** 비영어권 사용자(특히 중국어, 일본어, 독일어, 스페인어, 프랑스어 사용자), 오프라인 번역이 필요한 여행자, 모바일 다국어 기능을 개발하는 개발자.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '특정 두 언어 쌍 간의 번역에서 Qwen3 1.7B는 번역을 부차 작업으로 실행하는 더 큰 영어 중심 모델을 종종 능가합니다. 한국어로 채팅하는 사용자의 경우 Qwen 3는 60% 더 작음에도 Phi-4 Mini보다 현저히 자연스러운 출력을 생성합니다.',
+            text: '특정 두 언어 사이의 일회성 번역에는 이 가이드가 Qwen3 1.7B를 선택합니다. 모델 카드가 번역을 강점으로 꼽기 때문입니다. Phi-4 Mini나 더 큰 모델과 실측해 비교하지는 않았으므로 직접 사용하는 문장으로 둘 다 시험해 보십시오. 기본 원칙: 파라미터가 가장 많은 모델을 고르기보다 주로 쓰는 언어가 지원되는지 확인하십시오.',
           },
         ],
       },
@@ -5919,7 +5919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**폰 RAM이 허용하는 것보다 큰 모델 선택.** 6GB 폰에서 Phi-4 Mini는 3–5 토큰/초로 구동되며 강제 종료됩니다. 모델을 등급에 맞추십시오.',
           '**같은 모델의 여러 양자화 변형 다운로드.** Q4_K_M을 선택하고 거기서 멈추십시오. 일상 채팅에서 품질 차이는 인지되지 않습니다.',
           '**다단계 추론에 SmolLM 2 1.7B 사용.** 가장 빠른 모델이지만 가장 스마트한 모델이 아닙니다. 복잡한 추론에는 Phi-4 Mini를 사용하십시오. 품질 없는 속도는 그냥 더 빠른 오답일 뿐입니다.',
-          '**다국어 프리픽스 없이 Phi-4 Mini에 다른 언어 출력 요청.** CJK나 아랍어에서 불균일한 출력을 생성합니다. 다국어 사용 시 Qwen3 1.7B를 함께 설치하고 언어에 따라 전환하십시오.',
+          '**다국어 프리픽스 없이 Phi-4 Mini에 다른 언어 출력 요청.** 품질은 언어에 따라 다를 수 있으며 이 가이드에는 실측 비교가 없습니다. 프롬프트에 출력 언어를 지정하고, 결과가 약하면 Qwen3 1.7B를 시험해 보십시오.',
           '**이 모델들에서 클라우드 AI 수준의 품질 기대.** 채팅 작업에서 GPT-5.5 용량의 약 60–80%입니다. 잘하는 것(비공개 채팅, 요약, 작성, 번역)에 사용하고 70B 이상이 필요한 것에는 클라우드를 사용하십시오.',
           '**Phi-4 Mini (3.8B)를 구형 Phi-3 Mini (3.8B)와 혼동.** 파라미터 수는 같지만 훈련 데이터와 채팅 템플릿이 다릅니다. GGUF 파일 이름에서 모델 식별자를 항상 확인하십시오.',
         ],
