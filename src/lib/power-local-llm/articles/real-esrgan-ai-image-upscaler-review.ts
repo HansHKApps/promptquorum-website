@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Photographers, digital artists, and local-AI users who want to upscale low-resolution images or restore old photos on their own hardware instead of a paid cloud upscaler',
     primaryTerm: 'Real-ESRGAN',
@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN anime model',
       'Real-ESRGAN license',
     ],
-    leadAnswerBlock: 'Real-ESRGAN is a free, open-source (Apache 2.0) AI image upscaler from Tencent ARC Lab that enlarges photos and restores detail entirely on local hardware — via a Python command-line tool, a no-install NCNN-Vulkan executable, or as the upscale model built into ComfyUI, AUTOMATIC1111 WebUI, and the standalone app Upscayl. It ships general-purpose, anime-specific, and face-restoration models, runs on Nvidia, AMD, and Apple Silicon GPUs, and needs no account, subscription, or internet connection to use.',
+    leadAnswerBlock: '⚠️ **No update since 6 August 2024: Real-ESRGAN has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** Real-ESRGAN is a free, open-source (Apache 2.0) AI image upscaler from Tencent ARC Lab that enlarges photos and restores detail entirely on local hardware — via a Python command-line tool, a no-install NCNN-Vulkan executable, or as the upscale model built into ComfyUI, AUTOMATIC1111 WebUI, and the standalone app Upscayl. It ships general-purpose, anime-specific, and face-restoration models, runs on Nvidia, AMD, and Apple Silicon GPUs, and needs no account, subscription, or internet connection to use.',
     quickAnswerTop: {
       en: {
         question: 'Is Real-ESRGAN still maintained, and is it really free?',
@@ -214,6 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What is the difference between Real-ESRGAN and Upscayl?', a: 'Real-ESRGAN is the underlying open-source model and command-line tool. Upscayl is a separate open-source desktop app (AGPL 3.0) that bundles Real-ESRGAN\'s models behind a drag-and-drop graphical interface, so you never touch a terminal.' },
           { q: 'Can Real-ESRGAN upscale video, not just images?', a: 'Yes, via the companion inference_realesrgan_video.py script, which applies the same upscaling model frame-by-frame to a video file.' },
           { q: 'How much VRAM does Real-ESRGAN need?', a: 'It depends on image resolution and the --tile setting. Lowering --tile to 200-400 processes the image in smaller chunks, letting it run on GPUs with as little as 2-4 GB VRAM at the cost of somewhat slower total processing.' },
+          { q: "What is the latest version of Real-ESRGAN?", a: "The latest release of Real-ESRGAN on GitHub is 0.3.0, published on 20 September 2022, according to the [project Releases page](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0) (checked 12 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       sources: {
@@ -244,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Fotografen, digitale Künstler und Nutzer lokaler KI-Tools, die Bilder in niedriger Auflösung hochskalieren oder alte Fotos auf eigener Hardware restaurieren möchten, statt einen kostenpflichtigen Cloud-Upscaler zu nutzen',
     primaryTerm: 'Real-ESRGAN',
@@ -261,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN Anime-Modell',
       'Real-ESRGAN Lizenz',
     ],
-    leadAnswerBlock: 'Real-ESRGAN ist ein kostenloser, quelloffener (Apache 2.0) KI-Bild-Upscaler von Tencent ARC Lab, der Fotos vergrößert und Details vollständig auf lokaler Hardware wiederherstellt — per Python-Kommandozeilentool, per installationsfreier NCNN-Vulkan-Datei oder als eingebautes Upscale-Modell in ComfyUI, AUTOMATIC1111 WebUI und der eigenständigen App Upscayl. Es liefert Allzweck-, Anime-spezifische und Gesichtsrestaurierungs-Modelle mit, läuft auf Nvidia-, AMD- und Apple-Silicon-GPUs und benötigt weder Konto noch Abo noch Internetverbindung.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 6. August 2024: Bei Real-ESRGAN hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** Real-ESRGAN ist ein kostenloser, quelloffener (Apache 2.0) KI-Bild-Upscaler von Tencent ARC Lab, der Fotos vergrößert und Details vollständig auf lokaler Hardware wiederherstellt — per Python-Kommandozeilentool, per installationsfreier NCNN-Vulkan-Datei oder als eingebautes Upscale-Modell in ComfyUI, AUTOMATIC1111 WebUI und der eigenständigen App Upscayl. Es liefert Allzweck-, Anime-spezifische und Gesichtsrestaurierungs-Modelle mit, läuft auf Nvidia-, AMD- und Apple-Silicon-GPUs und benötigt weder Konto noch Abo noch Internetverbindung.',
     quickAnswerTop: {
       de: {
         question: 'Wird Real-ESRGAN noch gepflegt, und ist es wirklich kostenlos?',
@@ -449,6 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was ist der Unterschied zwischen Real-ESRGAN und Upscayl?', a: 'Real-ESRGAN ist das zugrunde liegende Open-Source-Modell und Kommandozeilentool. Upscayl ist eine separate Open-Source-Desktop-App (AGPL 3.0), die Real-ESRGANs Modelle hinter einer Drag-and-Drop-Oberfläche bündelt, sodass man nie ein Terminal berührt.' },
           { q: 'Kann Real-ESRGAN auch Videos statt nur Bilder hochskalieren?', a: 'Ja, über das Begleitskript inference_realesrgan_video.py, das dasselbe Upscaling-Modell Bild für Bild auf eine Videodatei anwendet.' },
           { q: 'Wie viel VRAM braucht Real-ESRGAN?', a: 'Das hängt von der Bildauflösung und der Einstellung --tile ab. Ein niedrigerer --tile-Wert (200-400) verarbeitet das Bild in kleineren Abschnitten und ermöglicht so den Betrieb auf GPUs mit nur 2-4 GB VRAM, auf Kosten einer etwas langsameren Gesamtverarbeitung.' },
+          { q: "Was ist die neueste Version von Real-ESRGAN?", a: "Die neueste Version von Real-ESRGAN auf GitHub ist 0.3.0, veröffentlicht am 20. September 2022, laut der [Releases-Seite des Projekts](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       sources: {
@@ -479,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Photographes, artistes numériques et utilisateurs d\'IA locale qui veulent agrandir des images basse résolution ou restaurer d\'anciennes photos sur leur propre matériel plutôt que d\'utiliser un upscaler cloud payant',
     primaryTerm: 'Real-ESRGAN',
@@ -496,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modèle anime Real-ESRGAN',
       'licence Real-ESRGAN',
     ],
-    leadAnswerBlock: 'Real-ESRGAN est un upscaler d\'images IA gratuit et open source (Apache 2.0) du Tencent ARC Lab qui agrandit les photos et restaure les détails entièrement sur du matériel local — via un outil Python en ligne de commande, un exécutable NCNN-Vulkan sans installation, ou intégré directement dans ComfyUI, AUTOMATIC1111 WebUI et l\'application autonome Upscayl. Il fournit des modèles génériques, spécifiques à l\'anime et de restauration de visage, fonctionne sur GPU Nvidia, AMD et Apple Silicon, et ne nécessite ni compte, ni abonnement, ni connexion internet.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 6 août 2024 : Real-ESRGAN est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** Real-ESRGAN est un upscaler d\'images IA gratuit et open source (Apache 2.0) du Tencent ARC Lab qui agrandit les photos et restaure les détails entièrement sur du matériel local — via un outil Python en ligne de commande, un exécutable NCNN-Vulkan sans installation, ou intégré directement dans ComfyUI, AUTOMATIC1111 WebUI et l\'application autonome Upscayl. Il fournit des modèles génériques, spécifiques à l\'anime et de restauration de visage, fonctionne sur GPU Nvidia, AMD et Apple Silicon, et ne nécessite ni compte, ni abonnement, ni connexion internet.',
     quickAnswerTop: {
       fr: {
         question: 'Real-ESRGAN est-il encore maintenu, et est-il vraiment gratuit ?',
@@ -684,6 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quelle est la différence entre Real-ESRGAN et Upscayl ?', a: 'Real-ESRGAN est le modèle open source sous-jacent et l\'outil en ligne de commande. Upscayl est une application bureau open source distincte (AGPL 3.0) qui regroupe les modèles de Real-ESRGAN derrière une interface graphique glisser-déposer, sans jamais toucher un terminal.' },
           { q: 'Real-ESRGAN peut-il agrandir des vidéos, pas seulement des images ?', a: 'Oui, via le script complémentaire inference_realesrgan_video.py, qui applique le même modèle d\'agrandissement image par image à un fichier vidéo.' },
           { q: 'De combien de VRAM Real-ESRGAN a-t-il besoin ?', a: 'Cela dépend de la résolution de l\'image et du paramètre --tile. Réduire --tile à 200-400 traite l\'image en morceaux plus petits, permettant un fonctionnement sur des GPU avec seulement 2-4 Go de VRAM au prix d\'un traitement total un peu plus lent.' },
+          { q: "Quelle est la dernière version de Real-ESRGAN ?", a: "La dernière version de Real-ESRGAN sur GitHub est la 0.3.0, publiée le 20 septembre 2022, selon la [page des Releases du projet](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       sources: {
@@ -714,7 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Fotógrafos, artistas digitales y usuarios de IA local que quieren ampliar imágenes de baja resolución o restaurar fotos antiguas en su propio hardware en lugar de usar un upscaler de pago en la nube',
     primaryTerm: 'Real-ESRGAN',
@@ -731,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modelo anime Real-ESRGAN',
       'licencia Real-ESRGAN',
     ],
-    leadAnswerBlock: 'Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (Apache 2.0) de Tencent ARC Lab que amplía fotos y restaura detalles totalmente en hardware local — mediante una herramienta de línea de comandos en Python, un ejecutable NCNN-Vulkan sin instalación, o integrado directamente en ComfyUI, AUTOMATIC1111 WebUI y la app independiente Upscayl. Incluye modelos genéricos, específicos para anime y de restauración facial, funciona en GPU Nvidia, AMD y Apple Silicon, y no requiere cuenta, suscripción ni conexión a internet.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 6 de agosto de 2024: Real-ESRGAN lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (Apache 2.0) de Tencent ARC Lab que amplía fotos y restaura detalles totalmente en hardware local — mediante una herramienta de línea de comandos en Python, un ejecutable NCNN-Vulkan sin instalación, o integrado directamente en ComfyUI, AUTOMATIC1111 WebUI y la app independiente Upscayl. Incluye modelos genéricos, específicos para anime y de restauración facial, funciona en GPU Nvidia, AMD y Apple Silicon, y no requiere cuenta, suscripción ni conexión a internet.',
     quickAnswerTop: {
       es: {
         question: '¿Se sigue manteniendo Real-ESRGAN, y es realmente gratuito?',
@@ -919,6 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Cuál es la diferencia entre Real-ESRGAN y Upscayl?', a: 'Real-ESRGAN es el modelo de código abierto subyacente y la herramienta de línea de comandos. Upscayl es una app de escritorio de código abierto independiente (AGPL 3.0) que integra los modelos de Real-ESRGAN tras una interfaz gráfica de arrastrar y soltar, sin necesidad de tocar una terminal.' },
           { q: '¿Puede Real-ESRGAN ampliar vídeo, no solo imágenes?', a: 'Sí, mediante el script complementario inference_realesrgan_video.py, que aplica el mismo modelo de ampliación fotograma a fotograma a un archivo de vídeo.' },
           { q: '¿Cuánta VRAM necesita Real-ESRGAN?', a: 'Depende de la resolución de la imagen y del ajuste --tile. Reducir --tile a 200-400 procesa la imagen en fragmentos más pequeños, permitiendo ejecutarlo en GPU con tan solo 2-4 GB de VRAM a costa de un procesamiento total algo más lento.' },
+          { q: "¿Cuál es la última versión de Real-ESRGAN?", a: "La última versión de Real-ESRGAN en GitHub es la 0.3.0, publicada el 20 de septiembre de 2022, según la [página de Releases del proyecto](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       sources: {
@@ -949,7 +953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'Fotógrafos, artistas digitais e usuários de IA local que querem ampliar imagens de baixa resolução ou restaurar fotos antigas no próprio hardware em vez de usar um upscaler pago na nuvem',
     primaryTerm: 'Real-ESRGAN',
@@ -966,7 +970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modelo anime Real-ESRGAN',
       'licença Real-ESRGAN',
     ],
-    leadAnswerBlock: 'Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (Apache 2.0) do Tencent ARC Lab que amplia fotos e restaura detalhes totalmente em hardware local — por meio de uma ferramenta de linha de comando em Python, um executável NCNN-Vulkan sem instalação, ou integrado diretamente no ComfyUI, AUTOMATIC1111 WebUI e no aplicativo independente Upscayl. Inclui modelos genéricos, específicos para anime e de restauração facial, funciona em GPUs Nvidia, AMD e Apple Silicon, e não exige conta, assinatura nem conexão com a internet.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 6 de agosto de 2024: o Real-ESRGAN está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (Apache 2.0) do Tencent ARC Lab que amplia fotos e restaura detalhes totalmente em hardware local — por meio de uma ferramenta de linha de comando em Python, um executável NCNN-Vulkan sem instalação, ou integrado diretamente no ComfyUI, AUTOMATIC1111 WebUI e no aplicativo independente Upscayl. Inclui modelos genéricos, específicos para anime e de restauração facial, funciona em GPUs Nvidia, AMD e Apple Silicon, e não exige conta, assinatura nem conexão com a internet.',
     quickAnswerTop: {
       pt: {
         question: 'O Real-ESRGAN ainda é mantido, e é realmente gratuito?',
@@ -1154,6 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qual a diferença entre Real-ESRGAN e Upscayl?', a: 'Real-ESRGAN é o modelo de código aberto subjacente e a ferramenta de linha de comando. Upscayl é um app de desktop de código aberto separado (AGPL 3.0) que empacota os modelos do Real-ESRGAN atrás de uma interface gráfica de arrastar e soltar, sem nunca precisar tocar em um terminal.' },
           { q: 'O Real-ESRGAN consegue ampliar vídeo, não só imagens?', a: 'Sim, via o script complementar inference_realesrgan_video.py, que aplica o mesmo modelo de ampliação quadro a quadro a um arquivo de vídeo.' },
           { q: 'Quanta VRAM o Real-ESRGAN precisa?', a: 'Depende da resolução da imagem e do ajuste --tile. Reduzir --tile para 200-400 processa a imagem em pedaços menores, permitindo rodar em GPUs com apenas 2-4 GB de VRAM ao custo de um processamento total um pouco mais lento.' },
+          { q: "Qual é a versão mais recente do Real-ESRGAN?", a: "A versão mais recente do Real-ESRGAN no GitHub é a 0.3.0, publicada em 20 de setembro de 2022, segundo a [página de Releases do projeto](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       sources: {
@@ -1184,7 +1189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '有料のクラウドアップスケーラーの代わりに、自分のハードウェアで低解像度画像をアップスケールしたり古い写真を復元したりしたい写真家・デジタルアーティスト・ローカルAIユーザー',
     primaryTerm: 'Real-ESRGAN',
@@ -1201,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN アニメモデル',
       'Real-ESRGAN ライセンス',
     ],
-    leadAnswerBlock: 'Real-ESRGANはTencent ARC Lab発の無料・オープンソース（Apache 2.0）AI画像アップスケーラーで、Pythonコマンドラインツール、インストール不要のNCNN-Vulkan実行ファイル、またはComfyUI・AUTOMATIC1111 WebUI・スタンドアロンアプリUpscaylへの組み込みという形で、写真の拡大と詳細復元をローカルハードウェア上だけで実行します。汎用モデル、アニメ専用モデル、顔復元モデルを備え、Nvidia・AMD・Apple SiliconのGPUで動作し、アカウント・サブスクリプション・インターネット接続は不要です。',
+    leadAnswerBlock: '⚠️ **2024年8月6日以降更新がありません。Real-ESRGANは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** Real-ESRGANはTencent ARC Lab発の無料・オープンソース（Apache 2.0）AI画像アップスケーラーで、Pythonコマンドラインツール、インストール不要のNCNN-Vulkan実行ファイル、またはComfyUI・AUTOMATIC1111 WebUI・スタンドアロンアプリUpscaylへの組み込みという形で、写真の拡大と詳細復元をローカルハードウェア上だけで実行します。汎用モデル、アニメ専用モデル、顔復元モデルを備え、Nvidia・AMD・Apple SiliconのGPUで動作し、アカウント・サブスクリプション・インターネット接続は不要です。',
     quickAnswerTop: {
       ja: {
         question: 'Real-ESRGANは今もメンテナンスされていますか？本当に無料ですか？',
@@ -1389,6 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Real-ESRGANとUpscaylの違いは何ですか？', a: 'Real-ESRGANは基盤となるオープンソースモデルとコマンドラインツールです。Upscaylは別のオープンソースデスクトップアプリ（AGPL 3.0）で、Real-ESRGANのモデルをドラッグ&ドロップのグラフィカルインターフェースの裏側にまとめており、ターミナルに一切触れる必要がありません。' },
           { q: 'Real-ESRGANは画像だけでなく動画もアップスケールできますか？', a: 'はい。付属スクリプトinference_realesrgan_video.py経由で、同じアップスケーリングモデルを動画ファイルにフレームごとに適用します。' },
           { q: 'Real-ESRGANにはどれくらいのVRAMが必要ですか？', a: '画像解像度と--tile設定によって異なります。--tileを200-400に下げると、画像を小さな塊に分けて処理することで、わずか2-4GBのVRAMのGPUでも動作可能になりますが、その分全体の処理はやや遅くなります。' },
+          { q: "Real-ESRGANの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0)によれば、GitHub上のReal-ESRGANの最新リリースは0.3.0で、2022年9月20日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       sources: {
@@ -1419,7 +1425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '希望在自己的硬件上放大低分辨率图像或修复老照片，而不是使用付费云端放大工具的摄影师、数字艺术家和本地AI用户',
     primaryTerm: 'Real-ESRGAN',
@@ -1436,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN动漫模型',
       'Real-ESRGAN许可证',
     ],
-    leadAnswerBlock: 'Real-ESRGAN是腾讯ARC实验室推出的免费开源（Apache 2.0）AI图像放大工具，完全在本地硬件上放大照片并修复细节——可通过Python命令行工具、无需安装的NCNN-Vulkan可执行文件运行，也可直接集成在ComfyUI、AUTOMATIC1111 WebUI以及独立应用Upscayl中。它内置通用、动漫专用和人脸修复模型，支持Nvidia、AMD和Apple Silicon GPU，无需账号、订阅或联网即可使用。',
+    leadAnswerBlock: '⚠️ **自 2024年8月6日 以来没有更新：Real-ESRGAN 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** Real-ESRGAN是腾讯ARC实验室推出的免费开源（Apache 2.0）AI图像放大工具，完全在本地硬件上放大照片并修复细节——可通过Python命令行工具、无需安装的NCNN-Vulkan可执行文件运行，也可直接集成在ComfyUI、AUTOMATIC1111 WebUI以及独立应用Upscayl中。它内置通用、动漫专用和人脸修复模型，支持Nvidia、AMD和Apple Silicon GPU，无需账号、订阅或联网即可使用。',
     quickAnswerTop: {
       zh: {
         question: 'Real-ESRGAN还在维护吗？真的免费吗？',
@@ -1624,6 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Real-ESRGAN和Upscayl有什么区别？', a: 'Real-ESRGAN是底层的开源模型和命令行工具。Upscayl是一款独立的开源桌面应用（AGPL 3.0），将Real-ESRGAN的模型封装在拖放式图形界面之后，用户无需接触终端。' },
           { q: 'Real-ESRGAN能放大视频而不仅仅是图像吗？', a: '可以，通过配套脚本inference_realesrgan_video.py，将同一放大模型逐帧应用于视频文件。' },
           { q: 'Real-ESRGAN需要多少显存？', a: '这取决于图像分辨率和--tile设置。将--tile降低到200-400会将图像分成更小的块处理，从而可在仅有2-4 GB显存的GPU上运行，代价是总处理速度略慢。' },
+          { q: "Real-ESRGAN的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0)，Real-ESRGAN在GitHub上的最新版本为0.3.0，发布于2022年9月20日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
         ],
       },
       sources: {
@@ -1654,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: 'المصورون والفنانون الرقميون ومستخدمو الذكاء الاصطناعي المحلي الذين يريدون تكبير الصور منخفضة الدقة أو ترميم الصور القديمة على أجهزتهم الخاصة بدلاً من استخدام أداة تكبير سحابية مدفوعة',
     primaryTerm: 'Real-ESRGAN',
@@ -1671,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'نموذج أنمي Real-ESRGAN',
       'ترخيص Real-ESRGAN',
     ],
-    leadAnswerBlock: 'Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (Apache 2.0) من Tencent ARC Lab تُكبّر الصور وتستعيد التفاصيل بالكامل على الجهاز المحلي — عبر أداة سطر أوامر بلغة Python، أو ملف تنفيذي NCNN-Vulkan لا يحتاج إلى تثبيت، أو مدمجة مباشرة في ComfyUI و AUTOMATIC1111 WebUI وتطبيق Upscayl المستقل. توفر نماذج عامة، ونماذج مخصصة للأنمي، ونماذج لترميم الوجوه، وتعمل على معالجات Nvidia و AMD و Apple Silicon، ولا تتطلب حساباً أو اشتراكاً أو اتصالاً بالإنترنت.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 6 أغسطس 2024: لم يشهد Real-ESRGAN أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (Apache 2.0) من Tencent ARC Lab تُكبّر الصور وتستعيد التفاصيل بالكامل على الجهاز المحلي — عبر أداة سطر أوامر بلغة Python، أو ملف تنفيذي NCNN-Vulkan لا يحتاج إلى تثبيت، أو مدمجة مباشرة في ComfyUI و AUTOMATIC1111 WebUI وتطبيق Upscayl المستقل. توفر نماذج عامة، ونماذج مخصصة للأنمي، ونماذج لترميم الوجوه، وتعمل على معالجات Nvidia و AMD و Apple Silicon، ولا تتطلب حساباً أو اشتراكاً أو اتصالاً بالإنترنت.',
     quickAnswerTop: {
       ar: {
         question: 'هل ما زالت Real-ESRGAN مدعومة، وهل هي مجانية فعلاً؟',
@@ -1859,6 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما الفرق بين Real-ESRGAN و Upscayl؟', a: 'Real-ESRGAN هي النموذج مفتوح المصدر الأساسي وأداة سطر الأوامر. Upscayl تطبيق سطح مكتب مفتوح المصدر منفصل (AGPL 3.0) يُضمّن نماذج Real-ESRGAN خلف واجهة رسومية بالسحب والإفلات، دون الحاجة إلى لمس الطرفية إطلاقاً.' },
           { q: 'هل يمكن لـ Real-ESRGAN تكبير الفيديو وليس الصور فقط؟', a: 'نعم، عبر السكربت المرافق inference_realesrgan_video.py، الذي يُطبّق نفس نموذج التكبير إطاراً بإطار على ملف فيديو.' },
           { q: 'كم من ذاكرة VRAM تحتاج Real-ESRGAN؟', a: 'يعتمد ذلك على دقة الصورة وإعداد --tile. خفض --tile إلى 200-400 يُعالج الصورة في أجزاء أصغر، مما يتيح التشغيل على معالجات رسومية بذاكرة 2-4 جيجابايت فقط مقابل معالجة إجمالية أبطأ قليلاً.' },
+          { q: "ما أحدث إصدار من Real-ESRGAN؟", a: "أحدث إصدار من Real-ESRGAN على GitHub هو 0.3.0، نُشر في 20 سبتمبر 2022، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       sources: {
@@ -1889,7 +1897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-09-02',
+    dateModified: '2026-12-11',
     educationalLevel: 'Intermediate',
     audience: '유료 클라우드 업스케일러 대신 자신의 하드웨어에서 저해상도 이미지를 확대하거나 오래된 사진을 복원하려는 사진작가, 디지털 아티스트, 로컬 AI 사용자',
     primaryTerm: 'Real-ESRGAN',
@@ -1906,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Real-ESRGAN 애니메 모델',
       'Real-ESRGAN 라이선스',
     ],
-    leadAnswerBlock: 'Real-ESRGAN은 Tencent ARC Lab이 만든 무료 오픈소스(Apache 2.0) AI 이미지 업스케일러로, Python 명령줄 도구, 설치가 필요 없는 NCNN-Vulkan 실행 파일, 또는 ComfyUI, AUTOMATIC1111 WebUI, 독립 앱 Upscayl에 직접 통합된 형태로 사진을 확대하고 디테일을 로컬 하드웨어에서 완전히 복원합니다. 범용, 애니메 전용, 얼굴 복원 모델을 제공하며 Nvidia, AMD, Apple Silicon GPU에서 동작하고 계정, 구독, 인터넷 연결이 필요 없습니다.',
+    leadAnswerBlock: '⚠️ **2024년 8월 6일 이후 업데이트가 없습니다. Real-ESRGAN은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** Real-ESRGAN은 Tencent ARC Lab이 만든 무료 오픈소스(Apache 2.0) AI 이미지 업스케일러로, Python 명령줄 도구, 설치가 필요 없는 NCNN-Vulkan 실행 파일, 또는 ComfyUI, AUTOMATIC1111 WebUI, 독립 앱 Upscayl에 직접 통합된 형태로 사진을 확대하고 디테일을 로컬 하드웨어에서 완전히 복원합니다. 범용, 애니메 전용, 얼굴 복원 모델을 제공하며 Nvidia, AMD, Apple Silicon GPU에서 동작하고 계정, 구독, 인터넷 연결이 필요 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Real-ESRGAN은 아직 유지보수되고 있나요? 정말 무료인가요?',
@@ -2094,6 +2102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Real-ESRGAN과 Upscayl의 차이는 무엇인가요?', a: 'Real-ESRGAN은 기반이 되는 오픈소스 모델과 명령줄 도구입니다. Upscayl은 Real-ESRGAN의 모델을 드래그 앤 드롭 그래픽 인터페이스로 묶은 별도의 오픈소스 데스크톱 앱(AGPL 3.0)으로, 터미널을 전혀 다루지 않아도 됩니다.' },
           { q: 'Real-ESRGAN은 이미지뿐 아니라 비디오도 업스케일할 수 있나요?', a: '네, 동반 스크립트 inference_realesrgan_video.py를 통해 동일한 업스케일링 모델을 비디오 파일에 프레임 단위로 적용합니다.' },
           { q: 'Real-ESRGAN에는 VRAM이 얼마나 필요한가요?', a: '이미지 해상도와 --tile 설정에 따라 달라집니다. --tile을 200-400으로 낮추면 이미지를 더 작은 조각으로 처리해 VRAM이 2-4GB에 불과한 GPU에서도 실행할 수 있지만, 전체 처리 속도는 다소 느려집니다.' },
+          { q: "Real-ESRGAN의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0)에 따르면 GitHub의 Real-ESRGAN 최신 릴리스는 2022년 9월 20일에 공개된 0.3.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       sources: {
