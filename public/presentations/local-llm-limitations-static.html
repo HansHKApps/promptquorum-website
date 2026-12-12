@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Local LLM Limitations: 6 Key Gaps vs Cloud Models in 2026 | PromptQuorum</title>
-  <meta name="description" content="Local LLMs trail GPT-5.6 by 10–20 points on reasoning benchmarks, require 16 GB+ RAM, and have no web access. Interactive 14-slide presentation on local vs cloud tradeoffs." />
+  <meta name="description" content="Local LLMs run smaller models than the large cloud services, need enough memory, and have no built-in web access. Interactive 14-slide presentation on local vs cloud tradeoffs." />
   <meta property="og:title" content="Local LLM Limitations — PromptQuorum" />
   <meta property="og:description" content="Learn the 6 key limitations of local LLMs vs cloud APIs. Interactive presentation with benchmarks, hardware guides, and decision trees." />
   <meta property="og:type" content="website" />
@@ -327,29 +327,29 @@
             type: 'list',
             h2: 'In Plain Terms',
             items: [
-              'Running a local LLM is like having a <strong>private but slower ChatGPT</strong> that doesn\'t know current events. It keeps your data safe and doesn\'t charge per query, but it can\'t match GPT-5.6\'s reasoning ability or access the internet.'
+              'Running a local LLM is like having a <strong>private assistant on your own computer</strong> that does not know current events. Your prompts stay on your machine and there is no per-token bill, but the models you can run are smaller than the large cloud models.'
             ]
           },
           {
             type: 'list',
             h2: 'Key Takeaways',
             items: [
-              '<strong>Quality gap:</strong> Local 7B models score 10-20% below GPT-5.6 on reasoning.',
+              '<strong>Quality gap:</strong> smaller local models trail larger ones, most on hard reasoning and math.',
               '<strong>Speed:</strong> 10–25 tok/sec (CPU) vs 80–150 tok/sec (cloud).',
-              '<strong>Hardware:</strong> 16 GB RAM minimum for usable performance.',
+              '<strong>Memory:</strong> about 8 GB for 7–8B models and 40–48 GB for 70B at Q4 (estimates).',
               '<strong>No internet:</strong> Local models have a training cutoff, no real-time data.',
-              '<strong>Setup:</strong> 20–40 minutes locally vs 5 minutes for cloud API.'
+              '<strong>Setup:</strong> about 10–40 minutes locally vs about 5 minutes for a cloud API (estimates).'
             ]
           },
           {
             type: 'table',
-            h2: 'Quality Gap: Benchmarks',
-            columns: ['Task Type', 'Local 7B', 'Local 70B', 'GPT-5.6'],
+            h2: 'Quality: 8B vs 70B (Meta figures)',
+            columns: ['Benchmark', 'Llama 3.1 8B', 'Llama 3.1 70B'],
             rows: [
-              { 'Task Type': 'Simple Q&A', 'Local 7B': 'Adequate', 'Local 70B': 'Good', 'GPT-5.6': 'Excellent' },
-              { 'Task Type': 'Code explanation', 'Local 7B': 'Adequate', 'Local 70B': 'Good', 'GPT-5.6': 'Excellent' },
-              { 'Task Type': 'Multi-step reasoning', 'Local 7B': 'Poor', 'Local 70B': 'Adequate', 'GPT-5.6': 'Excellent' },
-              { 'Task Type': 'Advanced math', 'Local 7B': 'Poor', 'Local 70B': 'Adequate', 'GPT-5.6': 'Good' },
+              { 'Benchmark': 'MMLU', 'Llama 3.1 8B': '69.4', 'Llama 3.1 70B': '83.6' },
+              { 'Benchmark': 'HumanEval', 'Llama 3.1 8B': '72.6', 'Llama 3.1 70B': '80.5' },
+              { 'Benchmark': 'MATH', 'Llama 3.1 8B': '51.9', 'Llama 3.1 70B': '68.0' },
+              { 'Benchmark': 'GSM-8K', 'Llama 3.1 8B': '84.5', 'Llama 3.1 70B': '95.1' },
             ]
           },
           {
@@ -357,24 +357,24 @@
             h2: 'Speed: Local vs Cloud',
             line1: 'Cloud APIs: <strong>80–150 tokens/sec</strong>',
             line2: 'Local CPU: <strong>10–25 tokens/sec</strong> (4–10× slower)',
-            tip: 'Local GPU (RTX 4090): 130–160 tokens/sec, but costs $1,600+'
+            tip: 'Local GPU (RTX 4090): about 130–160 tokens/sec with small models (estimate)'
           },
           {
             type: 'table',
-            h2: 'Hardware Requirements',
-            columns: ['Hardware', 'Max Model', 'Quality'],
+            h2: 'Hardware Requirements (estimates)',
+            columns: ['Memory', 'Model at Q4', 'Good for'],
             rows: [
-              { 'Hardware': 'Basic laptop (8 GB)', 'Max Model': '7B', 'Quality': 'Below GPT-5.6 Luna' },
-              { 'Hardware': 'Mid-range laptop (16 GB)', 'Max Model': '13B', 'Quality': 'Roughly GPT-5.6 Luna' },
-              { 'Hardware': 'Mac M3 Pro (18 GB)', 'Max Model': '13B full', 'Quality': 'GPT-5.6 Luna to GPT-4' },
-              { 'Hardware': 'High-end (40+ GB)', 'Max Model': '70B', 'Quality': 'Competitive with GPT-5.6' },
+              { 'Memory': '8 GB', 'Model at Q4': 'up to 7–8B', 'Good for': 'Short, simple tasks' },
+              { 'Memory': '16 GB', 'Model at Q4': 'up to 13B', 'Good for': 'Drafting, summaries' },
+              { 'Memory': '24 GB VRAM', 'Model at Q4': 'about 30B', 'Good for': 'Harder tasks, coding' },
+              { 'Memory': '48 GB or more', 'Model at Q4': '70B', 'Good for': 'Strongest option here' },
             ]
           },
           {
             type: 'list',
             h2: 'Real-Time Data Access',
             items: [
-              '<strong>Local:</strong> Training cutoff (e.g., early 2024). Cannot access news, prices, URLs.',
+              '<strong>Local:</strong> training cutoff (Llama 3.1: December 2023). No live news, prices or URLs without extra tools.',
               '<strong>Cloud:</strong> Can use web search to retrieve current information.',
               '<strong>Workaround:</strong> RAG (Retrieval-Augmented Generation) adds complexity locally.'
             ]
@@ -384,7 +384,7 @@
             h2: 'Setup & Maintenance',
             items: [
               '<strong>Cloud:</strong> 5 minutes (API key + HTTP call).',
-              '<strong>Local:</strong> 20–40 minutes (download, configure, troubleshoot).',
+              '<strong>Local:</strong> 10–40 minutes (download, configure, troubleshoot).',
               '<strong>Maintenance:</strong> Updates, driver fixes, new model releases.',
               '<strong>Winner for non-technical users:</strong> Cloud APIs.'
             ]
@@ -393,11 +393,11 @@
             type: 'list',
             h2: 'When NOT to Use Local LLMs',
             items: [
-              '<strong>Complex reasoning</strong> — Use GPT-5.6 or Claude Sonnet 5 instead.',
+              '<strong>Hard reasoning</strong>: a large cloud model is usually stronger.',
               '<strong>Real-time data</strong> — News, prices, URLs require cloud APIs.',
-              '<strong>Legal/medical tasks</strong> — High accuracy required; gap is costly.',
-              '<strong>Production at scale</strong> — Cloud APIs provide SLAs and support.',
-              '<strong>Batch processing</strong> — Cloud processes 1,000 docs faster.'
+              '<strong>Legal or medical work</strong>: errors are costly; have a qualified person check any output.',
+              '<strong>Production at scale</strong>: you carry uptime and support yourself.',
+              '<strong>Large batches</strong>: a single local GPU can be slow.'
             ]
           },
           {
@@ -406,10 +406,10 @@
             columns: ['Metric', 'Local (CPU)', 'Cloud'],
             rows: [
               { 'Metric': 'Speed', 'Local (CPU)': '10–25 tok/sec', 'Cloud': '80–150 tok/sec' },
-              { 'Metric': 'Quality Gap', 'Local (CPU)': '~15–20% lower', 'Cloud': 'Frontier level' },
-              { 'Metric': 'RAM Required', 'Local (CPU)': '16 GB min', 'Cloud': 'None' },
-              { 'Metric': 'Setup Time', 'Local (CPU)': '20–40 min', 'Cloud': '5 min' },
-              { 'Metric': 'Cost/Month', 'Local (CPU)': '~$0 (amortized)', 'Cloud': '$5–$50' },
+              { 'Metric': 'Quality', 'Local (CPU)': 'Smaller models, weaker on hard tasks', 'Cloud': 'Large flagship models' },
+              { 'Metric': 'Memory needed', 'Local (CPU)': 'About 8 GB (7–8B)', 'Cloud': 'None on your side' },
+              { 'Metric': 'Setup Time', 'Local (CPU)': 'About 10–40 min', 'Cloud': 'About 5 min' },
+              { 'Metric': 'Cost', 'Local (CPU)': 'Hardware plus electricity', 'Cloud': 'Per token or subscription' },
               { 'Metric': 'Real-Time Data', 'Local (CPU)': '❌ No', 'Cloud': '✅ Yes' },
             ]
           },
@@ -417,11 +417,11 @@
             type: 'list',
             h2: 'Best Choice by Use Case',
             items: [
-              '<strong>Privacy & compliance</strong> → Local (Ollama + Llama 3.3 70B)',
-              '<strong>Reasoning & coding</strong> → Cloud (GPT-5.6 or Claude Opus 4.8)',
-              '<strong>Cost at scale</strong> → Local (if you have the hardware)',
-              '<strong>Speed & quality</strong> → Cloud (GPT-5.6 Luna for 10× cheaper tokens)',
-              '<strong>Testing both</strong> → PromptQuorum (dispatch to both simultaneously)'
+              '<strong>Data control</strong> → Local (for example Ollama with an open-weight model)',
+              '<strong>Hard reasoning and coding</strong> → Cloud (current Claude or GPT-6 series models)',
+              '<strong>High steady volume</strong> → Local, if you have the hardware',
+              '<strong>No suitable hardware</strong> → Cloud',
+              '<strong>Testing both</strong> → PromptQuorum (send one prompt to both)'
             ]
           },
           {
@@ -429,12 +429,12 @@
             h2: 'Common Questions',
             faqs: [
               {
-                q: 'Will local models ever match GPT-5.6?',
-                a: 'The gap is narrowing but hasn\'t closed. Meta Llama 3.3 70B scores 75–85% on reasoning benchmarks vs GPT-5.6\'s 85–92% — closer than earlier generations, but not equal.'
+                q: 'Do local models match cloud models?',
+                a: 'It depends on the task. Simple tasks are often fine locally; large cloud models are usually stronger on hard reasoning. Test on your own tasks.'
               },
               {
-                q: 'How much RAM for a 7B model?',
-                a: '8 GB minimum, 16 GB comfortable. Check with Ollama or LM Studio before downloading.'
+                q: 'How much memory for a 7B model?',
+                a: 'About 8 GB at Q4 as an estimate; 16 GB is more comfortable.'
               },
               {
                 q: 'Can I add internet access?',
@@ -458,7 +458,7 @@
             type: 'title',
             h1: 'Lokale LLM Einschränkungen',
             subtitle: '6 Schlüssellücken vs Cloud-Modelle 2026',
-            link: 'https://www.promptquorum.com/local-llms/local-llm-limitations?lang=de'
+            link: 'https://www.promptquorum.com/de/local-llms/local-llm-limitations'
           },
           {
             type: 'list',
@@ -471,29 +471,29 @@
             type: 'list',
             h2: 'In einfachen Worten',
             items: [
-              'Ein lokales LLM ist wie ein <strong>privates, aber langsameres ChatGPT</strong>, das keine aktuellen Ereignisse kennt. Es hält Ihre Daten sicher und berechnet keine pro-Abfrage-Gebühren, kann aber nicht mit GPT-5.6 konkurrieren.'
+              'Ein lokales LLM ist wie ein <strong>privater Assistent auf dem eigenen Rechner</strong>, der keine aktuellen Ereignisse kennt. Ihre Prompts bleiben auf Ihrem Gerät und es fallen keine Kosten pro Token an, aber die lauffähigen Modelle sind kleiner als die großen Cloud-Modelle.'
             ]
           },
           {
             type: 'list',
             h2: 'Wichtigste Erkenntnisse',
             items: [
-              '<strong>Qualitätslücke:</strong> Lokale 7B-Modelle erzielen 10–20% weniger Punkte als GPT-5.6.',
+              '<strong>Qualitätslücke:</strong> Kleinere lokale Modelle liegen hinter größeren, vor allem bei schwierigem Schlussfolgern und Mathematik.',
               '<strong>Geschwindigkeit:</strong> 10–25 Token/Sekunde (CPU) vs 80–150 Token/Sekunde (Cloud).',
-              '<strong>Hardware:</strong> Minimum 16 GB RAM für brauchbare Leistung.',
+              '<strong>Speicher:</strong> etwa 8 GB für 7–8B-Modelle und 40–48 GB für 70B bei Q4 (Schätzwerte).',
               '<strong>Kein Internet:</strong> Lokale Modelle haben ein Trainingsdatum, keine Echtzeit-Daten.',
-              '<strong>Setup:</strong> 20–40 Minuten lokal vs 5 Minuten für Cloud-API.'
+              '<strong>Einrichtung:</strong> lokal etwa 10–40 Minuten, Cloud-API etwa 5 Minuten (Schätzwerte).'
             ]
           },
           {
             type: 'table',
-            h2: 'Qualitätslücke: Benchmarks',
-            columns: ['Aufgabentyp', 'Lokal 7B', 'Lokal 70B', 'GPT-5.6'],
+            h2: 'Qualität: 8B vs. 70B (Angaben von Meta)',
+            columns: ['Benchmark', 'Llama 3.1 8B', 'Llama 3.1 70B'],
             rows: [
-              { 'Aufgabentyp': 'Einfache Fragen', 'Lokal 7B': 'Ausreichend', 'Lokal 70B': 'Gut', 'GPT-5.6': 'Hervorragend' },
-              { 'Aufgabentyp': 'Code-Erklärung', 'Lokal 7B': 'Ausreichend', 'Lokal 70B': 'Gut', 'GPT-5.6': 'Hervorragend' },
-              { 'Aufgabentyp': 'Multi-Schritt-Logik', 'Lokal 7B': 'Schwach', 'Lokal 70B': 'Ausreichend', 'GPT-5.6': 'Hervorragend' },
-              { 'Aufgabentyp': 'Höhere Mathematik', 'Lokal 7B': 'Schwach', 'Lokal 70B': 'Ausreichend', 'GPT-5.6': 'Gut' },
+              { 'Benchmark': 'MMLU', 'Llama 3.1 8B': '69,4', 'Llama 3.1 70B': '83,6' },
+              { 'Benchmark': 'HumanEval', 'Llama 3.1 8B': '72,6', 'Llama 3.1 70B': '80,5' },
+              { 'Benchmark': 'MATH', 'Llama 3.1 8B': '51,9', 'Llama 3.1 70B': '68,0' },
+              { 'Benchmark': 'GSM-8K', 'Llama 3.1 8B': '84,5', 'Llama 3.1 70B': '95,1' },
             ]
           },
           {
@@ -501,24 +501,24 @@
             h2: 'Geschwindigkeit: Lokal vs Cloud',
             line1: 'Cloud APIs: <strong>80–150 Token/Sekunde</strong>',
             line2: 'Lokal CPU: <strong>10–25 Token/Sekunde</strong> (4–10× langsamer)',
-            tip: 'Lokale GPU (RTX 4090): 130–160 Token/Sekunde, kostet aber 1.600€+'
+            tip: 'Lokale GPU (RTX 4090): etwa 130–160 Token/s bei kleinen Modellen (Schätzwert)'
           },
           {
             type: 'table',
-            h2: 'Hardware-Anforderungen',
-            columns: ['Hardware', 'Max-Modell', 'Qualität'],
+            h2: 'Hardwareanforderungen (Schätzwerte)',
+            columns: ['Speicher', 'Modell bei Q4', 'Geeignet für'],
             rows: [
-              { 'Hardware': 'Einfacher Laptop (8 GB)', 'Max-Modell': '7B', 'Qualität': 'Unter GPT-5,6 Luna' },
-              { 'Hardware': 'Mittelklasse-Laptop (16 GB)', 'Max-Modell': '13B', 'Qualität': 'Ca. GPT-5,6 Luna' },
-              { 'Hardware': 'Mac M3 Pro (18 GB)', 'Max-Modell': '13B vollständig', 'Qualität': 'GPT-5,6 Luna bis GPT-4' },
-              { 'Hardware': 'High-End (40+ GB)', 'Max-Modell': '70B', 'Qualität': 'Konkurrenzfähig mit GPT-5,6' },
+              { 'Speicher': '8 GB', 'Modell bei Q4': 'bis 7–8B', 'Geeignet für': 'Kurze, einfache Aufgaben' },
+              { 'Speicher': '16 GB', 'Modell bei Q4': 'bis 13B', 'Geeignet für': 'Entwürfe, Zusammenfassungen' },
+              { 'Speicher': '24 GB VRAM', 'Modell bei Q4': 'etwa 30B', 'Geeignet für': 'Schwierigere Aufgaben, Code' },
+              { 'Speicher': 'ab 48 GB', 'Modell bei Q4': '70B', 'Geeignet für': 'Stärkste Option hier' },
             ]
           },
           {
             type: 'list',
             h2: 'Echtzeit-Datenzugriff',
             items: [
-              '<strong>Lokal:</strong> Trainingsdatum (z.B. früh 2024). Kann nicht auf News, Preise, URLs zugreifen.',
+              '<strong>Lokal:</strong> fester Wissensstand (Llama 3.1: Dezember 2023). Ohne Zusatzwerkzeuge keine aktuellen Nachrichten, Preise oder URLs.',
               '<strong>Cloud:</strong> Kann Web Search verwenden, um aktuelle Informationen abzurufen.',
               '<strong>Workaround:</strong> RAG (Retrieval-Augmented Generation) erhöht die Komplexität lokal.'
             ]
@@ -528,7 +528,7 @@
             h2: 'Setup & Wartung',
             items: [
               '<strong>Cloud:</strong> 5 Minuten (API-Schlüssel + HTTP-Aufruf).',
-              '<strong>Lokal:</strong> 20–40 Minuten (Download, Konfiguration, Fehlerbehebung).',
+              '<strong>Lokal:</strong> 10–40 Minuten (Download, Konfiguration, Fehlerbehebung).',
               '<strong>Wartung:</strong> Updates, Treiber-Fixes, neue Modellversionen.',
               '<strong>Gewinner für nicht-technische Benutzer:</strong> Cloud APIs.'
             ]
@@ -537,11 +537,11 @@
             type: 'list',
             h2: 'Wann Sie KEINE lokalen LLMs verwenden sollten',
             items: [
-              '<strong>Komplexe Logik</strong> — Verwenden Sie GPT-5.6 oder Claude Sonnet 5 stattdessen.',
+              '<strong>Schwieriges Schlussfolgern</strong>: Ein großes Cloud-Modell ist meist stärker.',
               '<strong>Echtzeit-Daten</strong> — News, Preise, URLs erfordern Cloud APIs.',
-              '<strong>Rechts-/Medizinaufgaben</strong> — Hohe Genauigkeit erforderlich; Lücke ist kostspielig.',
-              '<strong>Produktion im großen Maßstab</strong> — Cloud APIs bieten SLAs und Support.',
-              '<strong>Batch-Verarbeitung</strong> — Cloud verarbeitet 1.000 Docs schneller.'
+              '<strong>Rechtliche oder medizinische Arbeit</strong>: Fehler sind teuer; lassen Sie Ergebnisse fachkundig prüfen.',
+              '<strong>Produktivbetrieb in großem Umfang</strong>: Verfügbarkeit und Support liegen bei Ihnen.',
+              '<strong>Große Stapel</strong>: Eine einzelne lokale GPU kann langsam sein.'
             ]
           },
           {
@@ -550,10 +550,10 @@
             columns: ['Metrik', 'Lokal (CPU)', 'Cloud'],
             rows: [
               { 'Metrik': 'Geschwindigkeit', 'Lokal (CPU)': '10–25 T/Sec', 'Cloud': '80–150 T/Sec' },
-              { 'Metrik': 'Qualitätslücke', 'Lokal (CPU)': '~15–20% niedriger', 'Cloud': 'Frontier-Level' },
-              { 'Metrik': 'RAM erforderlich', 'Lokal (CPU)': '16 GB min', 'Cloud': 'Keine' },
-              { 'Metrik': 'Setup-Zeit', 'Lokal (CPU)': '20–40 Min', 'Cloud': '5 Min' },
-              { 'Metrik': 'Kosten/Monat', 'Lokal (CPU)': '~0€ (amortisiert)', 'Cloud': '5–50€' },
+              { 'Metrik': 'Qualität', 'Lokal (CPU)': 'Kleinere Modelle, schwächer bei schwierigen Aufgaben', 'Cloud': 'Große Spitzenmodelle' },
+              { 'Metrik': 'Speicherbedarf', 'Lokal (CPU)': 'Etwa 8 GB (7–8B)', 'Cloud': 'Keiner auf Ihrer Seite' },
+              { 'Metrik': 'Einrichtung', 'Lokal (CPU)': 'Etwa 10–40 Min', 'Cloud': 'Etwa 5 Min' },
+              { 'Metrik': 'Kosten', 'Lokal (CPU)': 'Hardware und Strom', 'Cloud': 'Pro Token oder Abo' },
               { 'Metrik': 'Echtzeit-Daten', 'Lokal (CPU)': '❌ Nein', 'Cloud': '✅ Ja' },
             ]
           },
@@ -561,11 +561,11 @@
             type: 'list',
             h2: 'Beste Wahl nach Anwendungsfall',
             items: [
-              '<strong>Datenschutz & Compliance</strong> → Lokal (Ollama + Llama 3.3 70B)',
-              '<strong>Logik & Codierung</strong> → Cloud (GPT-5.6 oder Claude Opus 4.8)',
-              '<strong>Kosteneffizienz bei Skalierung</strong> → Lokal (falls Sie Hardware haben)',
-              '<strong>Geschwindigkeit & Qualität</strong> → Cloud (GPT-5.6 Luna für 10× günstigere Tokens)',
-              '<strong>Beide testen</strong> → PromptQuorum (gleichzeitig an beide dispatchen)'
+              '<strong>Datenkontrolle</strong> → Lokal (z. B. Ollama mit einem Open-Weight-Modell)',
+              '<strong>Schwieriges Schlussfolgern und Code</strong> → Cloud (aktuelle Claude- oder GPT-6-Modelle)',
+              '<strong>Hohes, gleichmäßiges Volumen</strong> → Lokal, wenn die Hardware vorhanden ist',
+              '<strong>Keine passende Hardware</strong> → Cloud',
+              '<strong>Beides testen</strong> → PromptQuorum (ein Prompt an beide)'
             ]
           },
           {
@@ -573,12 +573,12 @@
             h2: 'Häufig gestellte Fragen',
             faqs: [
               {
-                q: 'Werden lokale Modelle jemals GPT-5.6 entsprechen?',
-                a: 'Die Lücke verkleinert sich, ist aber nicht geschlossen. Meta Llama 3.3 70B erreicht 75–85% bei Reasoning-Benchmarks gegenüber 85–92% bei GPT-5.6 — näher als frühere Generationen, aber nicht gleichwertig.'
+                q: 'Erreichen lokale Modelle die Cloud-Modelle?',
+                a: 'Das hängt von der Aufgabe ab. Einfache Aufgaben gelingen oft lokal; große Cloud-Modelle sind bei schwierigem Schlussfolgern meist stärker. Testen Sie mit eigenen Aufgaben.'
               },
               {
-                q: 'Wie viel RAM für ein 7B-Modell?',
-                a: '8 GB Minimum, 16 GB komfortabel. Überprüfen Sie mit Ollama oder LM Studio vor dem Download.'
+                q: 'Wie viel Speicher braucht ein 7B-Modell?',
+                a: 'Geschätzt etwa 8 GB bei Q4; 16 GB sind komfortabler.'
               },
               {
                 q: 'Kann ich Internetzugriff hinzufügen?',
@@ -602,7 +602,7 @@
             type: 'title',
             h1: 'Limitations des LLM Locaux',
             subtitle: '6 écarts clés vs modèles cloud 2026',
-            link: 'https://www.promptquorum.com/local-llms/local-llm-limitations?lang=fr'
+            link: 'https://www.promptquorum.com/fr/local-llms/local-llm-limitations'
           },
           {
             type: 'list',
@@ -615,29 +615,29 @@
             type: 'list',
             h2: 'En Termes Simples',
             items: [
-              'Exécuter un LLM local, c\'est avoir un <strong>ChatGPT privé mais plus lent</strong> qui ne connaît pas les événements actuels. Vos données restent sûres et sans frais par requête, mais vous ne pouvez pas rivaliser avec GPT-5.6.'
+              'Un LLM local, c\'est un <strong>assistant privé sur votre propre ordinateur</strong> qui ne connaît pas l\'actualité. Vos prompts restent sur votre machine et il n\'y a pas de facture au token, mais les modèles exécutables sont plus petits que les grands modèles cloud.'
             ]
           },
           {
             type: 'list',
             h2: 'Points Clés',
             items: [
-              '<strong>Écart qualité:</strong> Les modèles locaux 7B marquent 10–20% de moins que GPT-5.6.',
+              '<strong>Écart de qualité :</strong> les petits modèles locaux restent derrière les grands, surtout en raisonnement difficile et en mathématiques.',
               '<strong>Vitesse:</strong> 10–25 tokens/sec (CPU) vs 80–150 tokens/sec (cloud).',
-              '<strong>Matériel:</strong> 16 GB RAM minimum pour des performances utilisables.',
+              '<strong>Mémoire :</strong> environ 8 Go pour les modèles 7–8B et 40–48 Go pour un 70B en Q4 (estimations).',
               '<strong>Pas d\'Internet:</strong> Les modèles locaux ont une date limite d\'entraînement, pas de données en temps réel.',
-              '<strong>Configuration:</strong> 20–40 minutes localement vs 5 minutes pour API cloud.'
+              '<strong>Installation :</strong> environ 10–40 minutes en local contre environ 5 minutes pour une API cloud (estimations).'
             ]
           },
           {
             type: 'table',
-            h2: 'Écart Qualité: Benchmarks',
-            columns: ['Type Tâche', 'Local 7B', 'Local 70B', 'GPT-5.6'],
+            h2: 'Qualité : 8B contre 70B (chiffres Meta)',
+            columns: ['Benchmark', 'Llama 3.1 8B', 'Llama 3.1 70B'],
             rows: [
-              { 'Type Tâche': 'Questions simples', 'Local 7B': 'Adéquat', 'Local 70B': 'Bon', 'GPT-5.6': 'Excellent' },
-              { 'Type Tâche': 'Explication code', 'Local 7B': 'Adéquat', 'Local 70B': 'Bon', 'GPT-5.6': 'Excellent' },
-              { 'Type Tâche': 'Raisonnement multi-étapes', 'Local 7B': 'Faible', 'Local 70B': 'Adéquat', 'GPT-5.6': 'Excellent' },
-              { 'Type Tâche': 'Mathématiques avancées', 'Local 7B': 'Faible', 'Local 70B': 'Adéquat', 'GPT-5.6': 'Bon' },
+              { 'Benchmark': 'MMLU', 'Llama 3.1 8B': '69,4', 'Llama 3.1 70B': '83,6' },
+              { 'Benchmark': 'HumanEval', 'Llama 3.1 8B': '72,6', 'Llama 3.1 70B': '80,5' },
+              { 'Benchmark': 'MATH', 'Llama 3.1 8B': '51,9', 'Llama 3.1 70B': '68,0' },
+              { 'Benchmark': 'GSM-8K', 'Llama 3.1 8B': '84,5', 'Llama 3.1 70B': '95,1' },
             ]
           },
           {
@@ -645,24 +645,24 @@
             h2: 'Vitesse: Local vs Cloud',
             line1: 'APIs Cloud: <strong>80–150 tokens/sec</strong>',
             line2: 'CPU Local: <strong>10–25 tokens/sec</strong> (4–10× plus lent)',
-            tip: 'GPU Local (RTX 4090): 130–160 tokens/sec, mais coûte 1 400€+'
+            tip: 'GPU local (RTX 4090) : environ 130–160 tokens/s avec de petits modèles (estimation)'
           },
           {
             type: 'table',
-            h2: 'Configuration Matérielle Requise',
-            columns: ['Matériel', 'Modèle Max', 'Qualité'],
+            h2: 'Configuration matérielle (estimations)',
+            columns: ['Mémoire', 'Modèle en Q4', 'Convient pour'],
             rows: [
-              { 'Matériel': 'Laptop basique (8 GB)', 'Modèle Max': '7B', 'Qualité': 'Sous GPT-5.6 Luna' },
-              { 'Matériel': 'Laptop gamme moyenne (16 GB)', 'Modèle Max': '13B', 'Qualité': 'Environ GPT-5.6 Luna' },
-              { 'Matériel': 'Mac M3 Pro (18 GB)', 'Modèle Max': '13B complet', 'Qualité': 'GPT-5.6 Luna à GPT-4' },
-              { 'Matériel': 'Haut de gamme (40+ GB)', 'Modèle Max': '70B', 'Qualité': 'Compétitif avec GPT-5.6' },
+              { 'Mémoire': '8 Go', 'Modèle en Q4': 'jusqu’à 7–8B', 'Convient pour': 'Tâches courtes et simples' },
+              { 'Mémoire': '16 Go', 'Modèle en Q4': 'jusqu’à 13B', 'Convient pour': 'Brouillons, résumés' },
+              { 'Mémoire': '24 Go VRAM', 'Modèle en Q4': 'environ 30B', 'Convient pour': 'Tâches plus difficiles, code' },
+              { 'Mémoire': '48 Go ou plus', 'Modèle en Q4': '70B', 'Convient pour': 'Option la plus solide ici' },
             ]
           },
           {
             type: 'list',
             h2: 'Accès aux Données en Temps Réel',
             items: [
-              '<strong>Local:</strong> Date d\'entraînement (ex: début 2024). Impossible d\'accéder aux actualités, prix, URLs.',
+              '<strong>Local :</strong> date de coupure des connaissances (Llama 3.1 : décembre 2023). Sans outils en plus, pas d\'actualités, de prix ni d\'URL en direct.',
               '<strong>Cloud:</strong> Peut utiliser la recherche web pour récupérer les informations actuelles.',
               '<strong>Contournement:</strong> RAG (Retrieval-Augmented Generation) augmente la complexité localement.'
             ]
@@ -672,7 +672,7 @@
             h2: 'Configuration & Maintenance',
             items: [
               '<strong>Cloud:</strong> 5 minutes (clé API + appel HTTP).',
-              '<strong>Local:</strong> 20–40 minutes (téléchargement, configuration, dépannage).',
+              '<strong>Local:</strong> 10–40 minutes (téléchargement, configuration, dépannage).',
               '<strong>Maintenance:</strong> Mises à jour, corrections de pilotes, nouvelles versions de modèles.',
               '<strong>Gagnant pour utilisateurs non-techniques:</strong> APIs Cloud.'
             ]
@@ -681,11 +681,11 @@
             type: 'list',
             h2: 'Quand NE PAS Utiliser les LLM Locaux',
             items: [
-              '<strong>Raisonnement complexe</strong> — Utilisez GPT-5.6 ou Claude Sonnet 5 à la place.',
+              '<strong>Raisonnement difficile</strong> : un grand modèle cloud est généralement plus fort.',
               '<strong>Données en temps réel</strong> — Les actualités, prix, URLs nécessitent les APIs cloud.',
-              '<strong>Tâches légales/médicales</strong> — Haute précision requise; l\'écart est coûteux.',
-              '<strong>Production à grande échelle</strong> — Les APIs cloud offrent des SLA et du support.',
-              '<strong>Traitement par batch</strong> — Cloud traite 1 000 docs plus rapidement.'
+              '<strong>Travail juridique ou médical</strong> : les erreurs coûtent cher ; faites vérifier les résultats par une personne qualifiée.',
+              '<strong>Production à grande échelle</strong> : la disponibilité et le support vous incombent.',
+              '<strong>Gros traitements par lots</strong> : un seul GPU local peut être lent.'
             ]
           },
           {
@@ -694,10 +694,10 @@
             columns: ['Métrique', 'Local (CPU)', 'Cloud'],
             rows: [
               { 'Métrique': 'Vitesse', 'Local (CPU)': '10–25 tok/sec', 'Cloud': '80–150 tok/sec' },
-              { 'Métrique': 'Écart qualité', 'Local (CPU)': '~15–20% inférieur', 'Cloud': 'Niveau Frontier' },
-              { 'Métrique': 'RAM requis', 'Local (CPU)': '16 GB min', 'Cloud': 'Aucun' },
-              { 'Métrique': 'Temps config', 'Local (CPU)': '20–40 min', 'Cloud': '5 min' },
-              { 'Métrique': 'Coût/mois', 'Local (CPU)': '~0€ (amorti)', 'Cloud': '5–50€' },
+              { 'Métrique': 'Qualité', 'Local (CPU)': 'Modèles plus petits, plus faibles sur les tâches difficiles', 'Cloud': 'Grands modèles phares' },
+              { 'Métrique': 'Mémoire requise', 'Local (CPU)': 'Environ 8 Go (7–8B)', 'Cloud': 'Aucune de votre côté' },
+              { 'Métrique': 'Installation', 'Local (CPU)': 'Environ 10–40 min', 'Cloud': 'Environ 5 min' },
+              { 'Métrique': 'Coût', 'Local (CPU)': 'Matériel et électricité', 'Cloud': 'Au token ou abonnement' },
               { 'Métrique': 'Données temps réel', 'Local (CPU)': '❌ Non', 'Cloud': '✅ Oui' },
             ]
           },
@@ -705,11 +705,11 @@
             type: 'list',
             h2: 'Meilleur Choix par Cas d\'Usage',
             items: [
-              '<strong>Confidentialité & conformité</strong> → Local (Ollama + Llama 3.3 70B)',
-              '<strong>Raisonnement & codage</strong> → Cloud (GPT-5.6 ou Claude Opus 4.8)',
-              '<strong>Coût à l\'échelle</strong> → Local (si vous avez le matériel)',
-              '<strong>Vitesse & qualité</strong> → Cloud (GPT-5.6 Luna pour 10× moins de tokens)',
-              '<strong>Tester les deux</strong> → PromptQuorum (envoyer à la fois localement et en cloud)'
+              '<strong>Maîtrise des données</strong> → Local (par exemple Ollama avec un modèle open weight)',
+              '<strong>Raisonnement difficile et code</strong> → Cloud (modèles Claude ou GPT-6 actuels)',
+              '<strong>Volume élevé et régulier</strong> → Local, si vous avez le matériel',
+              '<strong>Pas de matériel adapté</strong> → Cloud',
+              '<strong>Tester les deux</strong> → PromptQuorum (un même prompt aux deux)'
             ]
           },
           {
@@ -717,12 +717,12 @@
             h2: 'Questions Fréquentes',
             faqs: [
               {
-                q: 'Les modèles locaux rattraperont-ils jamais GPT-5.6?',
-                a: 'L\'écart se réduit mais n\'est pas comblé. Meta Llama 3.3 70B obtient 75–85% sur les benchmarks de raisonnement contre 85–92% pour GPT-5.6 — plus proche que les générations précédentes, mais pas équivalent.'
+                q: 'Les modèles locaux égalent-ils les modèles cloud ?',
+                a: 'Cela dépend de la tâche. Les tâches simples passent souvent en local ; les grands modèles cloud sont généralement plus forts en raisonnement difficile. Testez sur vos propres tâches.'
               },
               {
-                q: 'Combien de RAM pour un modèle 7B?',
-                a: '8 GB minimum, 16 GB confortable. Vérifiez avec Ollama ou LM Studio avant téléchargement.'
+                q: 'Combien de mémoire pour un modèle 7B ?',
+                a: 'Environ 8 Go en Q4, à titre d\'estimation ; 16 Go sont plus confortables.'
               },
               {
                 q: 'Puis-je ajouter un accès à Internet?',
@@ -746,7 +746,7 @@
             type: 'title',
             h1: 'ローカル LLM の制限',
             subtitle: 'クラウドモデルとの 6つのギャップ 2026',
-            link: 'https://www.promptquorum.com/local-llms/local-llm-limitations?lang=ja'
+            link: 'https://www.promptquorum.com/ja/local-llms/local-llm-limitations'
           },
           {
             type: 'list',
@@ -759,29 +759,29 @@
             type: 'list',
             h2: '簡単に言うと',
             items: [
-              'ローカル LLM を実行することは、<strong>プライベートだがより遅い ChatGPT</strong> を持つことのようなものです。最新のイベントを知りません。データは安全で、リクエストごとに課金されませんが、GPT-5.6 と競争することはできません。'
+              'ローカルLLMは、<strong>自分のパソコンで動く専用のアシスタント</strong>のようなもので、最新の出来事は知りません。プロンプトは端末内にとどまり、トークン課金もありませんが、実行できるモデルは大型のクラウドモデルより小さくなります。'
             ]
           },
           {
             type: 'list',
             h2: '重要なポイント',
             items: [
-              '<strong>品質ギャップ:</strong> ローカル 7B モデルは GPT-5.6 より 10–20% 低いスコア。',
+              '<strong>品質の差:</strong> 小さいローカルモデルは大きいモデルに及びません。特に難しい推論と数学で差が出ます。',
               '<strong>速度:</strong> 10–25 トークン/秒（CPU）vs 80–150 トークン/秒（クラウド）。',
-              '<strong>ハードウェア:</strong> 使用可能なパフォーマンスには最低 16 GB RAM。',
+              '<strong>メモリ:</strong> Q4で7〜8Bモデルは約8 GB、70Bは約40〜48 GB（目安）。',
               '<strong>インターネットなし:</strong> ローカルモデルには学習日付があります、リアルタイムデータなし。',
-              '<strong>セットアップ:</strong> ローカルで 20–40 分 vs クラウド API で 5 分。'
+              '<strong>セットアップ:</strong> ローカルは約10〜40分、クラウドAPIは約5分です（目安）。'
             ]
           },
           {
             type: 'table',
-            h2: '品質ギャップ: ベンチマーク',
-            columns: ['タスクタイプ', 'ローカル 7B', 'ローカル 70B', 'GPT-5.6'],
+            h2: '品質: 8Bと70B（Metaの公表値）',
+            columns: ['ベンチマーク', 'Llama 3.1 8B', 'Llama 3.1 70B'],
             rows: [
-              { 'タスクタイプ': 'シンプルな質問', 'ローカル 7B': '適切', 'ローカル 70B': '良い', 'GPT-5.6': '優秀' },
-              { 'タスクタイプ': 'コード説明', 'ローカル 7B': '適切', 'ローカル 70B': '良い', 'GPT-5.6': '優秀' },
-              { 'タスクタイプ': 'マルチステップ推論', 'ローカル 7B': '低い', 'ローカル 70B': '適切', 'GPT-5.6': '優秀' },
-              { 'タスクタイプ': '高度な数学', 'ローカル 7B': '低い', 'ローカル 70B': '適切', 'GPT-5.6': '良い' },
+              { 'ベンチマーク': 'MMLU', 'Llama 3.1 8B': '69.4', 'Llama 3.1 70B': '83.6' },
+              { 'ベンチマーク': 'HumanEval', 'Llama 3.1 8B': '72.6', 'Llama 3.1 70B': '80.5' },
+              { 'ベンチマーク': 'MATH', 'Llama 3.1 8B': '51.9', 'Llama 3.1 70B': '68.0' },
+              { 'ベンチマーク': 'GSM-8K', 'Llama 3.1 8B': '84.5', 'Llama 3.1 70B': '95.1' },
             ]
           },
           {
@@ -789,24 +789,24 @@
             h2: '速度: ローカル vs クラウド',
             line1: 'クラウド API: <strong>80–150 トークン/秒</strong>',
             line2: 'ローカル CPU: <strong>10–25 トークン/秒</strong> （4–10 倍遅い）',
-            tip: 'ローカル GPU（RTX 4090）: 130–160 トークン/秒、ただし 1,600 ドル以上'
+            tip: 'ローカルGPU（RTX 4090）: 小型モデルで約130〜160トークン/秒（目安）'
           },
           {
             type: 'table',
-            h2: 'ハードウェア要件',
-            columns: ['ハードウェア', '最大モデル', '品質'],
+            h2: 'ハードウェア要件（目安）',
+            columns: ['メモリ', 'Q4のモデル', '向いている用途'],
             rows: [
-              { 'ハードウェア': 'ベーシックラップトップ（8 GB）', '最大モデル': '7B', '品質': 'GPT-5.6 Luna未満' },
-              { 'ハードウェア': 'ミッドレンジラップトップ（16 GB）', '最大モデル': '13B', '品質': 'ほぼ GPT-5.6 Luna' },
-              { 'ハードウェア': 'Mac M3 Pro（18 GB）', '最大モデル': '13B フル', '品質': 'GPT-5.6 Luna から GPT-4' },
-              { 'ハードウェア': 'ハイエンド（40+ GB）', '最大モデル': '70B', '品質': 'GPT-5.6 と競争的' },
+              { 'メモリ': '8 GB', 'Q4のモデル': '7〜8Bまで', '向いている用途': '短く簡単な作業' },
+              { 'メモリ': '16 GB', 'Q4のモデル': '13Bまで', '向いている用途': '下書き・要約' },
+              { 'メモリ': '24 GB VRAM', 'Q4のモデル': '約30B', '向いている用途': 'より難しい作業・コード' },
+              { 'メモリ': '48 GB以上', 'Q4のモデル': '70B', '向いている用途': 'この中で最も高性能' },
             ]
           },
           {
             type: 'list',
             h2: 'リアルタイムデータアクセス',
             items: [
-              '<strong>ローカル:</strong> 学習日付（例: 2024 年初頭）。ニュース、価格、URL にアクセスできません。',
+              '<strong>ローカル:</strong> 学習データに期限があります（Llama 3.1は2023年12月）。追加ツールがなければ、最新のニュース・価格・URLは扱えません。',
               '<strong>クラウド:</strong> Web 検索を使用して最新情報を取得できます。',
               '<strong>回避方法:</strong> RAG（検索拡張生成）はローカルで複雑性を追加します。'
             ]
@@ -816,7 +816,7 @@
             h2: 'セットアップとメンテナンス',
             items: [
               '<strong>クラウド:</strong> 5 分（API キー + HTTP 呼び出し）。',
-              '<strong>ローカル:</strong> 20–40 分（ダウンロード、構成、トラブルシューティング）。',
+              '<strong>ローカル:</strong> 10〜40 分（ダウンロード、構成、トラブルシューティング）。',
               '<strong>メンテナンス:</strong> 更新、ドライバ修正、新しいモデルリリース。',
               '<strong>非技術ユーザーの勝者:</strong> クラウド API。'
             ]
@@ -825,11 +825,11 @@
             type: 'list',
             h2: 'ローカル LLM を使用しないでください',
             items: [
-              '<strong>複雑な推論</strong> — GPT-5.6 または Claude Sonnet 5 を使用してください。',
+              '<strong>難しい推論</strong>: 一般に大型のクラウドモデルの方が高性能です。',
               '<strong>リアルタイムデータ</strong> — ニュース、価格、URL はクラウド API が必要。',
-              '<strong>法律/医療タスク</strong> — 高い精度が必要; ギャップは高額。',
-              '<strong>大規模本番稼働</strong> — クラウド API は SLA とサポートを提供します。',
-              '<strong>バッチ処理</strong> — クラウドは 1,000 件のドキュメントをより高速に処理します。'
+              '<strong>法律・医療の業務</strong>: 誤りの代償が大きいため、出力は専門家が確認してください。',
+              '<strong>大規模な本番運用</strong>: 稼働率とサポートは自分で担います。',
+              '<strong>大量の一括処理</strong>: ローカルGPU 1枚では時間がかかることがあります。'
             ]
           },
           {
@@ -838,10 +838,10 @@
             columns: ['メトリック', 'ローカル（CPU）', 'クラウド'],
             rows: [
               { 'メトリック': '速度', 'ローカル（CPU）': '10–25 トークン/秒', 'クラウド': '80–150 トークン/秒' },
-              { 'メトリック': '品質ギャップ', 'ローカル（CPU）': '~15–20% 低い', 'クラウド': 'フロンティアレベル' },
-              { 'メトリック': '必要な RAM', 'ローカル（CPU）': '16 GB 最小', 'クラウド': 'なし' },
-              { 'メトリック': 'セットアップ時間', 'ローカル（CPU）': '20–40 分', 'クラウド': '5 分' },
-              { 'メトリック': 'コスト/月', 'ローカル（CPU）': '~0 円（償却）', 'クラウド': '$5–$50' },
+              { 'メトリック': '品質', 'ローカル（CPU）': '小型モデル。難しい作業は苦手', 'クラウド': '大型の最上位モデル' },
+              { 'メトリック': '必要メモリ', 'ローカル（CPU）': '約8 GB（7〜8B）', 'クラウド': '手元では不要' },
+              { 'メトリック': 'セットアップ時間', 'ローカル（CPU）': '約10〜40分', 'クラウド': '約5分' },
+              { 'メトリック': '費用', 'ローカル（CPU）': '機器代と電気代', 'クラウド': 'トークン課金または定額' },
               { 'メトリック': 'リアルタイムデータ', 'ローカル（CPU）': '❌ いいえ', 'クラウド': '✅ はい' },
             ]
           },
@@ -849,11 +849,11 @@
             type: 'list',
             h2: 'ユースケース別のベストチョイス',
             items: [
-              '<strong>プライバシーとコンプライアンス</strong> → ローカル（Ollama + Llama 3.3 70B）',
-              '<strong>推論とコーディング</strong> → クラウド（GPT-5.6 または Claude Opus 4.8）',
-              '<strong>スケール時のコスト</strong> → ローカル（ハードウェアがある場合）',
-              '<strong>速度と品質</strong> → クラウド（GPT-5.6 Luna で 10 倍安いトークン）',
-              '<strong>両方をテスト</strong> → PromptQuorum（ローカルとクラウドの両方に同時にディスパッチ）'
+              '<strong>データの管理</strong> → ローカル（例: Ollamaとオープンウェイトモデル）',
+              '<strong>難しい推論・コード</strong> → クラウド（現行のClaudeやGPT-6シリーズ）',
+              '<strong>安定して多い利用量</strong> → 機器があればローカル',
+              '<strong>適した機器がない</strong> → クラウド',
+              '<strong>両方を試す</strong> → PromptQuorum（同じプロンプトを両方へ送信）'
             ]
           },
           {
@@ -861,12 +861,12 @@
             h2: 'よくある質問',
             faqs: [
               {
-                q: 'ローカルモデルは GPT-5.6 に追いつくでしょうか?',
-                a: 'ギャップは縮まりつつありますが、まだ埋まっていません。Meta Llama 3.3 70B は推論ベンチマークで 75–85% のスコアを出しますが、GPT-5.6 は 85–92% です — 以前の世代より近づいていますが、同等ではありません。'
+                q: 'ローカルモデルはクラウドモデルに匹敵しますか？',
+                a: '作業によります。簡単な作業はローカルで足りることが多く、難しい推論では一般に大型のクラウドモデルが高性能です。自分の作業で試してください。'
               },
               {
-                q: '7B モデルに必要な RAM は?',
-                a: '最小 8 GB、快適で 16 GB。ダウンロード前に Ollama または LM Studio で確認してください。'
+                q: '7Bモデルに必要なメモリは？',
+                a: '目安として、Q4で約8 GBです。16 GBあると余裕があります。'
               },
               {
                 q: 'インターネットアクセスを追加できますか?',
@@ -890,7 +890,7 @@
             type: 'title',
             h1: '本地 LLM 的限制',
             subtitle: '与云模型的 6 个关键差距 2026',
-            link: 'https://www.promptquorum.com/local-llms/local-llm-limitations?lang=zh'
+            link: 'https://www.promptquorum.com/zh/local-llms/local-llm-limitations'
           },
           {
             type: 'list',
@@ -903,29 +903,29 @@
             type: 'list',
             h2: '通俗解释',
             items: [
-              '运行本地 LLM 就像拥有一个 <strong>私密但更慢的 ChatGPT</strong>，它不了解最新事件。您的数据保持安全，按查询不计费，但您无法与 GPT-5.6 竞争。'
+              '本地LLM就像<strong>运行在自己电脑上的私人助手</strong>，但不了解最新事件。提示词留在本机，没有按token计费，但能运行的模型比大型云端模型小。'
             ]
           },
           {
             type: 'list',
             h2: '关键要点',
             items: [
-              '<strong>质量差距：</strong> 本地 7B 模型比 GPT-5.6 低 10–20%。',
+              '<strong>质量差距：</strong>较小的本地模型不及大模型，在复杂推理和数学上差距最明显。',
               '<strong>速度：</strong> 10–25 个 token/秒（CPU）vs 80–150 个 token/秒（云）。',
-              '<strong>硬件：</strong> 至少需要 16 GB RAM 以获得可用的性能。',
+              '<strong>内存：</strong>Q4下7–8B模型约需8 GB，70B约需40–48 GB（估算）。',
               '<strong>无互联网：</strong> 本地模型有训练截止日期，没有实时数据。',
-              '<strong>设置：</strong> 本地需要 20–40 分钟 vs 云 API 需要 5 分钟。'
+              '<strong>部署：</strong>本地约10–40分钟，云API约5分钟（估算）。'
             ]
           },
           {
             type: 'table',
-            h2: '质量差距：基准',
-            columns: ['任务类型', '本地 7B', '本地 70B', 'GPT-5.6'],
+            h2: '质量：8B与70B（Meta公布数据）',
+            columns: ['基准', 'Llama 3.1 8B', 'Llama 3.1 70B'],
             rows: [
-              { '任务类型': '简单问答', '本地 7B': '足够', '本地 70B': '良好', 'GPT-5.6': '优秀' },
-              { '任务类型': '代码解释', '本地 7B': '足够', '本地 70B': '良好', 'GPT-5.6': '优秀' },
-              { '任务类型': '多步推理', '本地 7B': '较差', '本地 70B': '足够', 'GPT-5.6': '优秀' },
-              { '任务类型': '高级数学', '本地 7B': '较差', '本地 70B': '足够', 'GPT-5.6': '良好' },
+              { '基准': 'MMLU', 'Llama 3.1 8B': '69.4', 'Llama 3.1 70B': '83.6' },
+              { '基准': 'HumanEval', 'Llama 3.1 8B': '72.6', 'Llama 3.1 70B': '80.5' },
+              { '基准': 'MATH', 'Llama 3.1 8B': '51.9', 'Llama 3.1 70B': '68.0' },
+              { '基准': 'GSM-8K', 'Llama 3.1 8B': '84.5', 'Llama 3.1 70B': '95.1' },
             ]
           },
           {
@@ -933,24 +933,24 @@
             h2: '速度：本地 vs 云',
             line1: '云 API：<strong>80–150 个 token/秒</strong>',
             line2: '本地 CPU：<strong>10–25 个 token/秒</strong>（4–10 倍慢）',
-            tip: '本地 GPU（RTX 4090）：130–160 个 token/秒，但成本 1,600 美元+'
+            tip: '本地GPU（RTX 4090）：小模型约130–160 token/秒（估算）'
           },
           {
             type: 'table',
-            h2: '硬件需求',
-            columns: ['硬件', '最大模型', '质量'],
+            h2: '硬件要求（估算）',
+            columns: ['内存', 'Q4下的模型', '适合'],
             rows: [
-              { '硬件': '基础笔记本（8 GB）', '最大模型': '7B', '质量': '低于 GPT-5.6 Luna' },
-              { '硬件': '中档笔记本（16 GB）', '最大模型': '13B', '质量': '大约 GPT-5.6 Luna' },
-              { '硬件': 'Mac M3 Pro（18 GB）', '最大模型': '13B 完整', '质量': 'GPT-5.6 Luna 到 GPT-4' },
-              { '硬件': '高端（40+ GB）', '最大模型': '70B', '质量': '与 GPT-5.6 竞争' },
+              { '内存': '8 GB', 'Q4下的模型': '最高7–8B', '适合': '简短的简单任务' },
+              { '内存': '16 GB', 'Q4下的模型': '最高13B', '适合': '起草、摘要' },
+              { '内存': '24 GB显存', 'Q4下的模型': '约30B', '适合': '较难任务、编程' },
+              { '内存': '48 GB及以上', 'Q4下的模型': '70B', '适合': '本表中能力最强' },
             ]
           },
           {
             type: 'list',
             h2: '实时数据访问',
             items: [
-              '<strong>本地：</strong> 训练截止日期（例如 2024 年初）。无法访问新闻、价格、URL。',
+              '<strong>本地：</strong>知识有截止日期（Llama 3.1为2023年12月）。没有额外工具时无法获取实时新闻、价格或网址内容。',
               '<strong>云：</strong> 可以使用网络搜索检索最新信息。',
               '<strong>解决方案：</strong> RAG（检索增强生成）在本地增加复杂性。'
             ]
@@ -960,7 +960,7 @@
             h2: '设置和维护',
             items: [
               '<strong>云：</strong> 5 分钟（API 密钥 + HTTP 调用）。',
-              '<strong>本地：</strong> 20–40 分钟（下载、配置、故障排除）。',
+              '<strong>本地：</strong> 10–40 分钟（下载、配置、故障排除）。',
               '<strong>维护：</strong> 更新、驱动程序修复、新模型发布。',
               '<strong>非技术用户的赢家：</strong> 云 API。'
             ]
@@ -969,11 +969,11 @@
             type: 'list',
             h2: '何时不要使用本地 LLM',
             items: [
-              '<strong>复杂推理</strong> — 改用 GPT-5.6 或 Claude Sonnet 5。',
+              '<strong>复杂推理</strong>：大型云端模型通常更强。',
               '<strong>实时数据</strong> — 新闻、价格、URL 需要云 API。',
-              '<strong>法律/医疗任务</strong> — 需要高精度；差距是代价高昂的。',
-              '<strong>大规模生产部署</strong> — 云 API 提供 SLA 和支持。',
-              '<strong>批处理</strong> — 云处理 1,000 个文档更快。'
+              '<strong>法律或医疗工作</strong>：错误代价高，输出应由专业人员复核。',
+              '<strong>大规模生产环境</strong>：可用性和支持需自行承担。',
+              '<strong>大批量处理</strong>：单张本地GPU可能较慢。'
             ]
           },
           {
@@ -982,10 +982,10 @@
             columns: ['指标', '本地（CPU）', '云'],
             rows: [
               { '指标': '速度', '本地（CPU）': '10–25 个 token/秒', '云': '80–150 个 token/秒' },
-              { '指标': '质量差距', '本地（CPU）': '~15–20% 较低', '云': '前沿水平' },
-              { '指标': '需要的 RAM', '本地（CPU）': '16 GB 最小', '云': '无' },
-              { '指标': '设置时间', '本地（CPU）': '20–40 分钟', '云': '5 分钟' },
-              { '指标': '月成本', '本地（CPU）': '~0 元（摊销）', '云': '$5–$50' },
+              { '指标': '质量', '本地（CPU）': '模型较小，难题上较弱', '云': '大型旗舰模型' },
+              { '指标': '所需内存', '本地（CPU）': '约8 GB（7–8B）', '云': '本机无需' },
+              { '指标': '部署时间', '本地（CPU）': '约10–40分钟', '云': '约5分钟' },
+              { '指标': '费用', '本地（CPU）': '硬件加电费', '云': '按token或订阅' },
               { '指标': '实时数据', '本地（CPU）': '❌ 否', '云': '✅ 是' },
             ]
           },
@@ -993,11 +993,11 @@
             type: 'list',
             h2: '按用例的最佳选择',
             items: [
-              '<strong>隐私和合规性</strong> → 本地（Ollama + Llama 3.3 70B）',
-              '<strong>推理和编码</strong> → 云（GPT-5.6 或 Claude Opus 4.8）',
-              '<strong>规模成本</strong> → 本地（如果您有硬件）',
-              '<strong>速度和质量</strong> → 云（GPT-5.6 Luna 便宜 10 倍）',
-              '<strong>测试两者</strong> → PromptQuorum（同时分发到本地和云）'
+              '<strong>数据可控</strong> → 本地（例如Ollama加开放权重模型）',
+              '<strong>复杂推理与编程</strong> → 云端（当前的Claude或GPT-6系列模型）',
+              '<strong>稳定的大用量</strong> → 有硬件则选本地',
+              '<strong>没有合适硬件</strong> → 云端',
+              '<strong>两者都测试</strong> → PromptQuorum（同一提示词发给两边）'
             ]
           },
           {
@@ -1005,12 +1005,12 @@
             h2: '常见问题',
             faqs: [
               {
-                q: '本地模型能追上 GPT-5.6 吗?',
-                a: '差距正在缩小，但尚未消除。Meta Llama 3.3 70B 在推理基准上得分 75–85%，而 GPT-5.6 为 85–92% —— 比早期版本更接近，但仍不相等。'
+                q: '本地模型能比得上云端模型吗？',
+                a: '取决于任务。简单任务本地常常够用；复杂推理上大型云端模型通常更强。请用自己的任务测试。'
               },
               {
-                q: '7B 模型需要多少 RAM?',
-                a: '最少 8 GB，舒适需要 16 GB。下载前用 Ollama 或 LM Studio 检查。'
+                q: '7B模型需要多少内存？',
+                a: '估算Q4下约8 GB；16 GB更宽裕。'
               },
               {
                 q: '我可以添加互联网访问吗?',
@@ -1106,14 +1106,16 @@
     const lang = params.get('lang') || 'en';
     const content = CONTENT[lang] || CONTENT.en;
 
+    const articleUrl = `https://www.promptquorum.com${lang !== 'en' && CONTENT[lang] ? `/${lang}` : ''}/local-llms/local-llm-limitations`;
+
     // Update header
     document.getElementById('header-title').textContent = content.title;
     const backLink = document.getElementById('back-link');
-    backLink.href += (lang !== 'en' ? `?lang=${lang}` : '');
+    backLink.href = articleUrl;
 
     // Render all slides
     const container = document.getElementById('slides-container');
-    const articleUrl = `https://www.promptquorum.com/local-llms/local-llm-limitations${lang !== 'en' ? `?lang=${lang}` : ''}`;
+    
 
     content.slides.forEach(slide => {
       container.innerHTML += renderSlide(slide, articleUrl);

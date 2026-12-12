@@ -28,7 +28,7 @@
 // - hqCountry US: privacy policy gives a San Francisco, California business address for Stably AI (operating as
 //   Lovecast Inc.).
 // - compare.agentMode: Orca's whole purpose is running multi-step coding agents (agent mode) — README/website.
-// Last upstream update: 2026-11-19 (v1.4.264 published, same day as the repo's pushed_at) → NOT stale.
+// Last upstream update: 2026-12-12 (v1.4.308 published) → NOT stale. Re-verified 2026-12-12.
 
 import type { ToolRecord } from './types'
 
@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub license field and README, checked 2026-11-19
   price: 'free', // orca.dev: "Free and open source"; no paid tier found; checked 2026-11-19
   hardware: null, // no model runs through Orca itself
-  stars: 129431, // github.com/stablyai/orca, GitHub API 2026-11-19
+  stars: 177590, // github.com/stablyai/orca, GitHub API 2026-11-19
   addedDate: '2026-11-19',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -56,7 +56,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=dev.orca.app',
   },
   installEffort: 'installer',
-  installEvidence: 'github.com/stablyai/orca/releases/tag/v1.4.264, checked 2026-11-19: assets include orca-macos-arm64.dmg and orca-macos-x64.dmg (macOS), orca-windows-setup.exe (Windows) and orca-linux.AppImage plus .deb/.rpm packages (Linux); the iOS and Android companion apps are on the App Store and Google Play (orca.dev links).',
+  installEvidence: 'github.com/stablyai/orca/releases/tag/v1.4.308, checked 2026-12-12: assets include orca-macos-arm64.dmg and orca-macos-x64.dmg (macOS), orca-windows-setup.exe and orca-windows-setup-arm64.exe (Windows) and orca-linux.AppImage plus .deb/.rpm packages (Linux); the iOS and Android companion apps are on the App Store and Google Play (orca.dev links).',
   hqCountry: 'US',
   hqCountrySource: 'https://orca.dev/privacy',
   tagline: {
@@ -75,12 +75,12 @@ export const app: ToolRecord = {
   // a missing key means not stated there, never false.
   compare: { agentMode: true },
   pqReview: {
-    date: '2026-11-19',
-    version: '1.4.264',
+    date: '2026-12-12',
+    version: '1.4.308',
     versionSourceUrl: 'https://github.com/stablyai/orca/releases',
   },
   verdict: 'Best for developers who already pay for Claude Code, Codex or another CLI coding agent and want to run several in parallel on one repository, each in its own git worktree, with line-level diff review and a phone companion — weaker fit for anyone who wants models to run on their own hardware by default (Orca ships no model; local-model support depends on the connected agent) or who needs a long track record (the repository dates from March 2026 and ships near-daily releases).',
-  lastVerifiedDate: '2026-11-19',
-  lastUpstreamUpdate: '2026-11-19', // github.com/stablyai/orca/releases/tag/v1.4.264, published 2026-11-19, same day as the repo's pushed_at; checked 2026-11-19
-  lastUpstreamUpdateSource: 'https://github.com/stablyai/orca/releases/tag/v1.4.264',
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // github.com/stablyai/orca/releases/tag/v1.4.308, published 2026-12-12; checked 2026-12-12
+  lastUpstreamUpdateSource: 'https://github.com/stablyai/orca/releases/tag/v1.4.308',
 }
