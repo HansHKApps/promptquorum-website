@@ -8030,7 +8030,7 @@
   {
     "lang": "de",
     "title": "Beste lokale LLMs für Programmierung 2026: Qwen3.8 27B, Devstral, Laguna",
-    "excerpt": "Qwen3.8 27B ist das beste lokale Coding-LLM für eine 24-GB-GPU (18 GB, 61,7 SWE-bench Pro). Vergleich mit Devstral Small 2, Laguna XS 2.1 und Qwen3 8B nach VRAM.",
+    "excerpt": "Welches lokale LLM für Coding? Qwen3.8 27B für 24-GB-GPUs (18 GB, 61,7 SWE-bench Pro). Lokale KI-Modelle zum Programmieren nach VRAM im Vergleich.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/de/local-llms/best-local-llms-for-coding",
@@ -8066,7 +8066,7 @@
   {
     "lang": "es",
     "title": "Mejores LLMs locales para programar 2026: Qwen3.8 27B, Devstral, Laguna",
-    "excerpt": "Qwen3.8 27B es el mejor LLM local para programar en una GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compara Devstral Small 2, Laguna XS 2.1 y Qwen3 8B por VRAM.",
+    "excerpt": "¿Qué IA local usar para programar? Qwen3.8 27B en una GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compara Devstral Small 2, Laguna XS 2.1 y Qwen3 8B.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/es/local-llms/best-local-llms-for-coding",
@@ -8345,7 +8345,7 @@
   {
     "lang": "en",
     "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M is the default 4-bit GGUF quant: ~4.5 GB per 7B model, 1–3% quality loss. Compare Q4_K_S, Q5_K_M, Q6_K and Q8_0 by VRAM to pick yours in 2026.",
+    "excerpt": "Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_0, Q5_K_M and Q8_0 compare by VRAM needs.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/local-llms/llm-quantization-explained",
@@ -8354,7 +8354,7 @@
   {
     "lang": "de",
     "title": "LLM-Quantisierung erklärt: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M ist für die meisten die richtige Wahl: ~4,5 GB pro 7B-Modell bei 1–3% Qualitätsverlust. Vergleich mit Q4_K_S, Q4_K_XL, Q5_K_M und Q8_0 nach VRAM.",
+    "excerpt": "LLM-Quantisierung einfach erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell. Der Qualitäts-Kompromiss und der Vergleich mit Q4_K_S, Q5_K_M und Q8_0 nach VRAM.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/de/local-llms/llm-quantization-explained",
@@ -8363,7 +8363,7 @@
   {
     "lang": "fr",
     "title": "Quantification LLM expliquée : Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M vs Q4_0, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M et Q8_0 vs Q8_K_XL comparés. Bits, VRAM par 7B, perte de qualité et quelle quantification GGUF choisir selon votre VRAM en 2026.",
+    "excerpt": "Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B. Compromis de qualité et comparatif avec Q4_K_S, Q5_K_M et Q8_0 selon la VRAM.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/fr/local-llms/llm-quantization-explained",
@@ -8372,7 +8372,7 @@
   {
     "lang": "ja",
     "title": "LLM量子化を解説：Q4_K_M vs Q4_0 vs Q8_0（2026）",
-    "excerpt": "Q4_K_M vs Q4_0、Q4_K_M vs Q4_K_S、Q8_0 vs Q4_K_M、Q8_0 vs Q8_K_XLを比較。ビット数、7BあたりのVRAM、品質低下、2026年に自分のVRAMで選ぶべきGGUF量子化を解説。",
+    "excerpt": "LLMの量子化とは何かを解説。Q4_K_M、Q5_K_M、Q8_0などの種類を7BモデルのVRAM使用量と品質低下で比較し、量子化レベルの選び方を紹介します。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/ja/local-llms/llm-quantization-explained",
@@ -8417,7 +8417,7 @@
   {
     "lang": "ko",
     "title": "LLM 양자화 완전 해설: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M vs Q4_0, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M, Q8_0 vs Q8_K_XL 비교. 비트 수, 7B 모델별 VRAM, 품질 손실, 그리고 2026년 본인 VRAM에 맞는 GGUF 양자화 선택법을 정리합니다.",
+    "excerpt": "LLM 양자화란 무엇인지 정리합니다. Q4_K_M 뜻, 4비트와 Q8_0의 차이, 7B 모델별 VRAM과 품질 손실, 본인 VRAM에 맞는 GGUF 선택법.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/ko/local-llms/llm-quantization-explained",
@@ -8597,7 +8597,7 @@
   {
     "lang": "de",
     "title": "Ollama Aktuelle Version 2026: v0.40.22 + Beste Modelle nach Anwendungsfall",
-    "excerpt": "Die neueste Ollama-Version ist v0.40.22. Änderungen seit v0.33, die neuesten Modelle (Nemotron 3.5, GLM-5.3, Granite 4.2) und das beste Modell für Chat, Code und Vision.",
+    "excerpt": "Welche Ollama-Modelle für Chat, Code und Vision? 10 Modelle im Vergleich, dazu die neueren wie Nemotron 3.5, GLM-5.3 und Granite 4.2. Version v0.40.22.",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/de/local-llms/top-open-source-models-ollama",
@@ -8633,7 +8633,7 @@
   {
     "lang": "es",
     "title": "Ollama Última Versión 2026: v0.40.22 + Mejores Modelos por Caso de Uso",
-    "excerpt": "La última versión de Ollama es la v0.40.22. Consulta qué cambió desde la v0.33, los modelos más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2) y cuál es el mejor para chat, código y visión.",
+    "excerpt": "Modelos de Ollama comparados por uso: chat, código y visión, con los más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2). Última versión: v0.40.22.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/es/local-llms/top-open-source-models-ollama",
@@ -8678,7 +8678,7 @@
   {
     "lang": "de",
     "title": "Lokale LLM-Modell-Updates 2026: Alle großen Open-Weight-Releases dieses Jahr",
-    "excerpt": "Lokale LLM-Modell-Updates 2026: alle großen Open-Weight-Releases mit Spezifikationen, MMLU-Benchmarks und Ollama-Verfügbarkeit.",
+    "excerpt": "Lokale LLM-Modell-Updates 2026: wichtige Open-Weight-Releases wie Qwen3.8-27B und Gemma 4 mit Spezifikationen, Benchmarks und Ollama-Verfügbarkeit.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/de/local-llms/local-llm-model-updates-2026",
@@ -8687,7 +8687,7 @@
   {
     "lang": "fr",
     "title": "Mises à jour des LLM locaux 2026 : Chaque release open-weight majeure de l'année",
-    "excerpt": "Mises à jour des modèles LLM locaux 2026: chaque release open-weight majeure avec spécifications, benchmarks MMLU et disponibilité Ollama.",
+    "excerpt": "Modèles LLM locaux 2026 : les grandes sorties open-weight comme Qwen3.8-27B et Gemma 4, avec spécifications, benchmarks et disponibilité sur Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/fr/local-llms/local-llm-model-updates-2026",
@@ -8696,7 +8696,7 @@
   {
     "lang": "ja",
     "title": "ローカルLLMモデルアップデート2026年：すべての大型オープンウェイトリリース",
-    "excerpt": "ローカルLLMモデル更新2026：すべての大型オープンウェイトリリースを規格・MMLUベンチマーク・Ollama対応とともに追跡。",
+    "excerpt": "ローカルLLMモデル更新2026：Qwen3.8-27Bをはじめとする主要なオープンウェイトリリースを、仕様・ベンチマーク・Ollama対応状況とあわせて追跡し一覧で紹介します。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ja/local-llms/local-llm-model-updates-2026",
@@ -8705,7 +8705,7 @@
   {
     "lang": "zh",
     "title": "本地LLM模型更新2026年：所有大型开源权重发布",
-    "excerpt": "本地LLM模型更新2026：所有重大开源权重发布追踪，含规格、MMLU基准和Ollama可用性。",
+    "excerpt": "本地LLM模型更新2026：追踪Qwen3.8-27B、Gemma 4等主要开放权重模型的发布时间，汇总关键规格、厂商公布的基准测试成绩以及在Ollama上的可用情况，便于快速对比选型。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/zh/local-llms/local-llm-model-updates-2026",
@@ -8714,7 +8714,7 @@
   {
     "lang": "es",
     "title": "Actualizaciones de modelos LLM locales 2026: Todos los lanzamientos open-weight importantes del año",
-    "excerpt": "Actualizaciones de modelos LLM locales 2026: todos los lanzamientos open-weight importantes con especificaciones, benchmarks MMLU y disponibilidad en Ollama.",
+    "excerpt": "Actualizaciones de modelos LLM locales 2026: todos los lanzamientos open-weight importantes con especificaciones, benchmarks y disponibilidad en Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/es/local-llms/local-llm-model-updates-2026",
@@ -8723,7 +8723,7 @@
   {
     "lang": "pt",
     "title": "Atualizações de modelos LLM locais 2026: Todos os grandes lançamentos open-weight do ano",
-    "excerpt": "Atualizações de modelos LLM locais 2026: todos os grandes lançamentos open-weight com especificações, benchmarks MMLU e disponibilidade no Ollama.",
+    "excerpt": "Atualizações de modelos LLM locais 2026: todos os grandes lançamentos open-weight com especificações, benchmarks e disponibilidade no Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/pt/local-llms/local-llm-model-updates-2026",
@@ -8732,7 +8732,7 @@
   {
     "lang": "ar",
     "title": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: جميع الإصدارات مفتوحة الأوزان المهمة في العام",
-    "excerpt": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: جميع الإصدارات مفتوحة الأوزان المهمة بالمواصفات ونتائج ⁨MMLU⁩ وتوافرها في ⁨Ollama⁩.",
+    "excerpt": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: جميع الإصدارات مفتوحة الأوزان المهمة بالمواصفات ونتائج الاختبارات وتوافرها في ⁨Ollama⁩.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ar/local-llms/local-llm-model-updates-2026",
@@ -8741,7 +8741,7 @@
   {
     "lang": "ko",
     "title": "로컬 LLM 모델 업데이트 2026: 올해 출시된 주요 오픈 웨이트 모델 총정리",
-    "excerpt": "로컬 LLM 모델 업데이트 2026: 모든 주요 오픈 웨이트 출시를 사양, MMLU 벤치마크, Ollama 지원 여부와 함께 추적합니다.",
+    "excerpt": "로컬 LLM 모델 업데이트 2026: 모든 주요 오픈 웨이트 출시를 사양, 벤치마크, Ollama 지원 여부와 함께 추적합니다.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ko/local-llms/local-llm-model-updates-2026",
@@ -13934,7 +13934,7 @@
   {
     "lang": "en",
     "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-    "excerpt": "Compare 5 AI coding assistants & IDEs with native local LLM support: Ollama, LM Studio, pricing, privacy. Cursor vs Continue.dev vs Cody.",
+    "excerpt": "What local AI should you use for coding? Cline is the free, maintained pick with Ollama and LM Studio. Compare Cursor, Cody, Tabnine and Devin Desktop.",
     "publishDate": "2026-05-17",
     "dateModified": "2026-12-12",
     "url": "/local-llms/best-ai-coding-assistant-local-llm",
@@ -30701,7 +30701,7 @@
   {
     "lang": "en",
     "title": "Atomic Chat Review: Local AI, Agents, and API",
-    "excerpt": "Atomic Chat review: free, open-source local AI app for Mac, Windows, Linux, iOS, and Android with agents, a local OpenAI-compatible API, and optional cloud models.",
+    "excerpt": "Atomic Chat review: free, open-source local AI app. Public code, vendor privacy claims, optional cloud models, and what to know on Android and iPhone.",
     "publishDate": "2026-09-03",
     "dateModified": "2026-12-12",
     "url": "/power-local-llm/atomic-chat-review",
@@ -41150,7 +41150,7 @@
   {
     "lang": "en",
     "title": "Swerve Review: AI Story and Character Chat for iPhone",
-    "excerpt": "Swerve AI review for iPhone: free download with in-app purchases, 18+ rating, what the privacy notice says about chats, and Android and web status.",
+    "excerpt": "Swerve AI privacy and age limits: what its privacy notice says about chats, the 18+ rating, free download, in-app purchases and the Android waitlist.",
     "publishDate": "2026-10-17",
     "dateModified": "2026-12-12",
     "url": "/power-local-llm/swerve-ai-review",
@@ -66269,7 +66269,7 @@
   {
     "lang": "de",
     "title": "Beste MoE-Modelle für lokales Coding?",
-    "excerpt": "gpt-oss-20b läuft mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Aktive Parameter, Ollama-Größen und SWE-bench im Vergleich.",
+    "excerpt": "MoE-Modelle (Mixture of Experts) fürs Coding: gpt-oss-20b mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Ollama-Größen, SWE-bench.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/best-moe-models-local-coding",
@@ -66305,7 +66305,7 @@
   {
     "lang": "es",
     "title": "¿Los mejores modelos MoE para coding local?",
-    "excerpt": "gpt-oss-20b cabe en 16 GB, Qwen3-Coder-30B-A3B en 24 GB y Qwen3.6-35B-A3B en 32 GB. Parámetros activos, tamaños en Ollama y SWE-bench comparados.",
+    "excerpt": "Modelos MoE (Mixture of Experts): gpt-oss-20b cabe en 16 GB, Qwen3-Coder-30B-A3B en 24 GB y Qwen3.6-35B-A3B en 32 GB. Tamaños en Ollama y SWE-bench.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/best-moe-models-local-coding",
@@ -66314,7 +66314,7 @@
   {
     "lang": "pt",
     "title": "Melhores modelos MoE para programação local?",
-    "excerpt": "gpt-oss-20b roda em 16 GB, Qwen3-Coder-30B-A3B em 24 GB e Qwen3.6-35B-A3B em 32 GB. Parâmetros ativos, tamanhos no Ollama e SWE-bench comparados.",
+    "excerpt": "Modelos MoE (Mixture of Experts): gpt-oss-20b roda em 16 GB, Qwen3-Coder-30B-A3B em 24 GB e Qwen3.6-35B-A3B em 32 GB. Tamanhos no Ollama e SWE-bench.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/best-moe-models-local-coding",
@@ -68447,7 +68447,7 @@
   {
     "lang": "en",
     "title": "Best Qwen Model for Coding?",
-    "excerpt": "Best Qwen model for coding: Qwen3.8-27B on 24 GB, Qwen2.5-Coder 14B on 12 GB, 7B on 8 GB. There is no Qwen3-Coder 14B. Sizes, Ollama tags, VRAM.",
+    "excerpt": "Which Qwen model is best for coding? Qwen3.8-27B on 24 GB, Qwen2.5-Coder 14B on 12 GB, 7B on 8 GB. Qwen coder models by VRAM, with Ollama tags.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-12",
     "url": "/prompt-bites/best-qwen-model-for-coding",
@@ -68456,7 +68456,7 @@
   {
     "lang": "de",
     "title": "Bestes Qwen-Modell für Coding?",
-    "excerpt": "Bestes Qwen-Modell für Coding: Qwen3.8-27B bei 24 GB, Qwen2.5-Coder 14B bei 12 GB, 7B bei 8 GB. Ein Qwen3-Coder 14B existiert nicht. Größen, Ollama-Tags, VRAM.",
+    "excerpt": "Qwen-Modelle im Vergleich: Qwen3.8-27B bei 24 GB, Qwen2.5-Coder 14B bei 12 GB, 7B bei 8 GB. Ein Qwen3-Coder 14B existiert nicht. Ollama-Tags und VRAM.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/best-qwen-model-for-coding",
@@ -68474,7 +68474,7 @@
   {
     "lang": "ja",
     "title": "コーディングに最適なQwenモデルは？",
-    "excerpt": "コーディング向けQwen：24 GBはQwen3.8-27B、12 GBはQwen2.5-Coder 14B、8 GBは7B。Qwen3-Coder 14Bは存在しません。サイズ・Ollamaタグ・VRAMを整理。",
+    "excerpt": "Qwen Coderのおすすめ：24 GBはQwen3.8-27B、12 GBはQwen2.5-Coder 14B、8 GBは7B。Qwen3-Coder 14Bは存在しません。OllamaタグとVRAMを整理。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/best-qwen-model-for-coding",
@@ -68492,7 +68492,7 @@
   {
     "lang": "es",
     "title": "¿Cuál es el mejor modelo Qwen para programar?",
-    "excerpt": "Mejor modelo Qwen para programar: Qwen3.8-27B con 24 GB, Qwen2.5-Coder 14B con 12 GB, 7B con 8 GB. No existe Qwen3-Coder 14B. Tamaños, tags de Ollama, VRAM.",
+    "excerpt": "Qwen3.8-27B con 24 GB, Qwen2.5-Coder 14B con 12 GB, 7B con 8 GB: elige la versión de Qwen según tu VRAM. No existe Qwen3-Coder 14B. Con tags de Ollama.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/best-qwen-model-for-coding",
