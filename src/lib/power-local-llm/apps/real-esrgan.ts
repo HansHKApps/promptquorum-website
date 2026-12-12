@@ -35,6 +35,6 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'real-esrgan-ai-image-upscaler-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2022-09-20', // GitHub release v0.3.0, read 2026-12-12
+  lastUpstreamUpdate: '2024-08-06', // GitHub last push, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/xinntao/Real-ESRGAN',
 }
