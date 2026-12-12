@@ -8,7 +8,8 @@
 // PyPI 1.6.5 of 2023-06-02, repo last pushed 2025-03-26, no GitHub Releases). The only GitHub Release (v1.4.0, 2021-08-24) is an old argostranslate.app.zip; the library ships via PyPI.
 // No installer (.dmg/.exe) found on the site, GitHub Releases or PyPI -> installEffort = one-command.
 // Latest version = PyPI 1.11.0 (tag v1.11.0, 2026-02-02). Newest default-branch commit 2026-08-08 ("Make Stanza an optional dep") -> lastUpstreamUpdate 2026-08-08, 97 days before 2026-11-13,
-// so the 3-month stale warning is ON (quiet). LibreTranslate (web app + API on top of Argos Translate) is a separate project and NOT part of this tile.
+// so the stale warning was on then.
+// Re-checked 2026-12-12: newest default-branch commit 2026-11-28 (GitHub API) -> stale warning OFF; PyPI still 1.11.0; 6,728 stars; README offers MIT or CC0. LibreTranslate (web app + API on top of Argos Translate) is a separate project and NOT part of this tile.
 // Custom models trained on your own data are offered as a paid service ($1000/language, negotiable, README); donations/sponsor on the README. Not checked: translation quality, speed, network traffic. No hands-on testing by PromptQuorum.
 
 import type { ToolRecord } from './types'
@@ -25,7 +26,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // free and open source; the maker sells custom-trained language models ($1000/language) and takes donations
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: false }, // no RAM requirement stated; README: GPU is opt-in via ARGOS_DEVICE_TYPE=cuda|auto (CTranslate2), so CPU is the default
-  stars: 6647, // GitHub API read 2026-11-13
+  stars: 6728, // GitHub API read 2026-12-12
   addedDate: '2026-11-13',
   status: 'listed',
   uses: ['docs', 'build'],
@@ -50,12 +51,12 @@ export const app: ToolRecord = {
   // Comparison attributes: the translation category has no comparison segment yet, so none are set.
   reviewSlug: 'argos-translate-review',
   pqReview: {
-    date: '2026-11-13',
+    date: '2026-12-12',
     version: '1.11.0',
     versionSourceUrl: 'https://pypi.org/project/argostranslate/',
   },
-  verdict: 'Best for developers and technical users who want free, open-source translation that runs on their own machine through Python or the command line and who accept a terminal install, language packages that must be downloaded per language pair, a desktop GUI that is a separate and older package, and a repository with no update since August 2026; PromptQuorum did not test translation quality or speed.',
-  lastVerifiedDate: '2026-11-13',
-  lastUpstreamUpdate: '2026-08-08', // GitHub: newer of latest release (PyPI 1.11.0, 2026-02-02) and last push to the default branch (2026-08-08T12:09:52Z commit "Make Stanza an optional dep"); read 2026-11-13
+  verdict: 'Best for developers and technical users who want free, open-source translation that runs on their own machine through Python or the command line and who accept a terminal install, language packages that must be downloaded per language pair, a desktop GUI that is a separate package and a PyPI release from February 2026; PromptQuorum did not test translation quality or speed.',
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-11-28', // GitHub: newer of latest release (PyPI 1.11.0, 2026-02-02) and last commit on the default branch (2026-11-28T14:49:35Z); read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/argosopentech/argos-translate',
 }

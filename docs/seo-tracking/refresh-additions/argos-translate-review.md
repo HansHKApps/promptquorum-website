@@ -1,0 +1,381 @@
+
+## 2026-12-12 (vs HEAD)
+- Argos Translate review: free MIT-licensed offline translation for Python and the command line, installed with pip. Setup, limits, privacy. Not tested.
+- Yes: the README calls it an open-source offline translation library, and it runs OpenNMT models through CTranslate2 on your own computer. The network is used to install it, to fetch the package index and to download each language package; the documentation warns that the first translation may also d
+- LibreTranslate, the web app and API built on Argos Translate, is a separate project with its own review.
+- Useful Commands, Storage and Uninstall
+- Local claim: translation runs on the device with OpenNMT models; installing, the package index, language packages and possibly first-use sentence-splitting data need the internet.
+- Maintenance: the last PyPI release is version 1.11.0 from 2 February 2026; the GitHub repository was last changed on 28 November 2026.
+- Prepare offline use first: according to the documentation, installing a language package does not always install every sentence-splitting resource, and the first translation may download it. Translate a test sentence while connected. Everything on this page is the maker\'s own description; PromptQuo
+- MIT (the README also offers CC0), open source
+- 100 language-pair packages in the index, 98 of them to or from English
+- About 65–196 MB per direction (ten English pairs checked)
+- The project is published under the name Argos Open Tech. LibreTranslate, a web app and API built on top of Argos Translate, is a different project with its own repository and its own review. The maker also sells custom-trained language models at $1000 per language (negotiable), per the README. This 
+- Run `argos-translate --from-lang en --to-lang de "Hello World!"`; the README shows the answer "Hallo Welt!".
+- Set `ARGOS_CHUNK_TYPE=MINISBD`, translate a test sentence while connected, then disconnect and repeat it in a new process.
+- Useful Commands, Storage and Uninstall
+- **The `argospm` tool also searches, lists and removes language packages.** The commands below come from the documentation and README.
+- `argospm search --from-lang en --to-lang es` looks up a pair in the index; `argospm list` shows installed packages.
+- `argospm remove translate-en_es` deletes a package; `argospm install translate` installs every package and needs substantial bandwidth and storage.
+- Text can be piped in: `echo "Text to translate" | argos-translate --from-lang en --to-lang es`.
+- By default, data is kept in `~/.local/share/argos-translate` and cache in `~/.local/cache/argos-translate`; `ARGOS_PACKAGES_DIR` changes the package folder.
+- `pip uninstall argostranslate` removes the library; delete the two folders separately if you also want to remove models and cache.
+- The desktop GUI starts with `argos-translate-gui` and has a package manager that downloads pairs or imports an `.argosmodel` file.
+- **Each language direction is its own download, so disk space depends on how many pairs you install.** The package index lists 100 packages covering 50 language codes, including Arabic, Chinese, Japanese, Korean, German and Portuguese. The download files for ten English pairs that PromptQuorum checke
+- **According to its documentation, Argos Translate runs translation locally with its default provider, so the text you translate should not need to leave your computer once setup is complete.** The network is used by pip, by `argospm` for the package index and package downloads, and possibly by the s
+- The software is free under the MIT license (the README offers CC0 as an alternative). The project accepts donations and lists a sponsor on its README. PromptQuorum did not check the license of the individual language packages.
+- No PyPI release since February 2026; the GUI release on PyPI is from 2023.
+- These are related translation tools in the directory: LibreTranslate, a web app and API built on Argos Translate, an iPhone app, a book-translation pipeline and a subtitle app.
+- [LibreTranslate](/power-local-llm/libretranslate-review)
+- Built on Argos Translate; runs as a server instead of a library
+- **Anyone who wants zero setup before going offline.** Sentence-splitting data may download on first use, so prepare it while connected.
+- The README calls it an offline translation library, and translation uses installed language packages. You need a connection to install the library and download each package, and the documentation says first use may download sentence-splitting data. Set `ARGOS_CHUNK_TYPE=MINISBD`, translate a test se
+- LibreTranslate is a web app and API built on top of Argos Translate, per the README. Argos Translate is the translation library itself, with a command line and a Python API; LibreTranslate is its own project with its own review.
+- Yes, but as a separate package, argostranslategui, started with `argos-translate-gui`. Its newest PyPI release is from 2023, while its repository was last changed on 14 November 2026. The main library is built for Python and the command line.
+- Can I download Argos Translate for Windows?
+- There is no Windows installer on the sources checked here. On Windows you install Python, then run `pip install argostranslate`; CTranslate2 publishes Windows (amd64) builds. A desktop window needs the separate `argostranslategui` package.
+- How much disk space does Argos Translate need?
+- It depends on the language pairs. The download files for ten English pairs checked by PromptQuorum were about 65 MB to 196 MB each, plus Python and the library\'s dependencies. Two directions mean two packages.
+- Does Argos Translate use an LLM?
+- By default no: the README says it uses OpenNMT neural translation models run through CTranslate2. The documentation lists an optional OpenAI provider, which sends text to a remote service and is not needed for offline use.
+- How do I uninstall Argos Translate?
+- Run `pip uninstall argostranslate`. Installed models and cache stay in `~/.local/share/argos-translate` and `~/.local/cache/argos-translate` by default, so delete those folders if you no longer need them.
+- The caveats are scope and setup: no installer, a separate GUI, one download per language direction, a PyPI release from February 2026 although the repository has newer commits, and quality and privacy claims that PromptQuorum could not check. Try one language pair on a small text before building any
+- [Offline use and troubleshooting](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — what may still download on first use.
+- [LibreTranslate Review](/power-local-llm/libretranslate-review) — the web app and API built on Argos Translate.
+- Argos Translate Rezension: kostenlose Offline-Übersetzung (MIT) für Python und Kommandozeile, per pip installiert. Einrichtung, Grenzen. Nicht getestet.
+- Ja: Das README nennt es eine quelloffene Offline-Übersetzungsbibliothek, und sie führt OpenNMT-Modelle über CTranslate2 auf Ihrem eigenen Computer aus. Das Netzwerk wird für die Installation, den Paketindex und den Download jedes Sprachpakets genutzt; laut Dokumentation kann die erste Übersetzung au
+- LibreTranslate, die auf Argos Translate aufbauende Web-App mit API, ist ein eigenes Projekt mit eigener Rezension.
+- Nützliche Befehle, Speicherorte und Deinstallation
+- Lokal-Aussage: Die Übersetzung läuft mit OpenNMT-Modellen auf dem Gerät; Installation, Paketindex, Sprachpakete und eventuell Satztrennungsdaten beim ersten Start brauchen Internet.
+- Wartung: Die letzte PyPI-Version ist 1.11.0 vom 2. Februar 2026; das GitHub-Repository wurde zuletzt am 28. November 2026 geändert.
+- Offline-Betrieb zuerst vorbereiten: Laut Dokumentation installiert ein Sprachpaket nicht immer alle Daten zur Satztrennung, und die erste Übersetzung kann sie nachladen. Übersetzen Sie einen Testsatz, solange Sie verbunden sind. Alles auf dieser Seite ist die eigene Beschreibung des Herstellers; Pro
+- MIT (laut README auch CC0), Open Source
+- 100 Sprachpaar-Pakete im Index, 98 davon von oder nach Englisch
+- Etwa 65–196 MB je Richtung (zehn Englisch-Paare geprüft)
+- Das Projekt erscheint unter dem Namen Argos Open Tech. LibreTranslate, eine auf Argos Translate aufbauende Web-App mit API, ist ein anderes Projekt mit eigenem Repository und eigener Rezension. Laut README verkauft der Hersteller außerdem individuell trainierte Sprachmodelle für 1.000 $ pro Sprache 
+- Führen Sie `argos-translate --from-lang en --to-lang de "Hello World!"` aus; das README zeigt als Ergebnis „Hallo Welt!“.
+- Offline-Betrieb vorbereiten
+- Setzen Sie `ARGOS_CHUNK_TYPE=MINISBD`, übersetzen Sie mit Verbindung einen Testsatz, trennen Sie dann das Netz und wiederholen Sie ihn in einem neuen Prozess.
+- Nützliche Befehle, Speicherorte und Deinstallation
+- **Das Werkzeug `argospm` sucht, listet und entfernt auch Sprachpakete.** Die Befehle stammen aus Dokumentation und README.
+- `argospm search --from-lang en --to-lang es` sucht ein Paar im Index; `argospm list` zeigt installierte Pakete.
+- `argospm remove translate-en_es` löscht ein Paket; `argospm install translate` installiert alle Pakete und braucht viel Bandbreite und Speicher.
+- Text lässt sich per Pipe übergeben: `echo "Text to translate" | argos-translate --from-lang en --to-lang es`.
+- Standardmäßig liegen Daten in `~/.local/share/argos-translate` und der Cache in `~/.local/cache/argos-translate`; `ARGOS_PACKAGES_DIR` ändert den Paketordner.
+- `pip uninstall argostranslate` entfernt die Bibliothek; die beiden Ordner löschen Sie separat, wenn auch Modelle und Cache weg sollen.
+- Die grafische Oberfläche startet mit `argos-translate-gui` und hat eine Paketverwaltung, die Paare herunterlädt oder eine `.argosmodel`-Datei importiert.
+- **Jede Sprachrichtung ist ein eigener Download, der Speicherbedarf hängt also davon ab, wie viele Paare Sie installieren.** Der Paketindex listet 100 Pakete mit 50 Sprachcodes, darunter Arabisch, Chinesisch, Japanisch, Koreanisch, Deutsch und Portugiesisch. Die Downloaddateien der zehn von PromptQuo
+- **Laut Dokumentation übersetzt Argos Translate mit dem Standardanbieter lokal, der Text sollte Ihren Computer nach abgeschlossener Einrichtung also nicht verlassen müssen.** Das Netzwerk nutzen pip, `argospm` für Paketindex und Paket-Downloads sowie möglicherweise die Satztrennung beim ersten Start.
+- Die Software ist kostenlos unter der MIT-Lizenz (das README bietet alternativ CC0 an). Das Projekt nimmt Spenden an und nennt im README einen Sponsor. Die Lizenzen der einzelnen Sprachpakete hat PromptQuorum nicht geprüft.
+- Keine PyPI-Version seit Februar 2026; die Oberflächen-Version auf PyPI stammt von 2023.
+- Das sind verwandte Übersetzungswerkzeuge im Verzeichnis: LibreTranslate, eine auf Argos Translate aufbauende Web-App mit API, eine iPhone-App, eine Pipeline für Bücher und eine Untertitel-App.
+- [LibreTranslate](/de/power-local-llm/libretranslate-review)
+- Baut auf Argos Translate auf; läuft als Server statt als Bibliothek
+- **Alle, die ohne Vorbereitung offline gehen wollen.** Daten zur Satztrennung können beim ersten Start nachgeladen werden; bereiten Sie das mit Verbindung vor.
+- Das README nennt es eine Offline-Übersetzungsbibliothek, und die Übersetzung nutzt installierte Sprachpakete. Für Installation und Paket-Download brauchen Sie eine Verbindung, und laut Dokumentation kann der erste Start Daten zur Satztrennung nachladen. Setzen Sie `ARGOS_CHUNK_TYPE=MINISBD`, überset
+- LibreTranslate ist laut README eine auf Argos Translate aufbauende Web-App mit API. Argos Translate ist die Übersetzungsbibliothek selbst, mit Kommandozeile und Python-API; LibreTranslate ist ein eigenes Projekt mit eigener Rezension.
+- Ja, aber als eigenes Paket namens argostranslategui, gestartet mit `argos-translate-gui`. Die neueste PyPI-Version stammt von 2023, das Repository wurde zuletzt am 14. November 2026 geändert. Die Hauptbibliothek ist für Python und die Kommandozeile gebaut.
+- Kann ich Argos Translate für Windows herunterladen?
+- In den geprüften Quellen gibt es kein Windows-Installationsprogramm. Unter Windows installieren Sie Python und führen `pip install argostranslate` aus; CTranslate2 stellt Windows-Builds (amd64) bereit. Für ein Fenster brauchen Sie das separate Paket `argostranslategui`.
+- Wie viel Speicherplatz braucht Argos Translate?
+- Das hängt von den Sprachpaaren ab. Die Downloaddateien der zehn von PromptQuorum geprüften Englisch-Paare waren je etwa 65 MB bis 196 MB groß, dazu kommen Python und die Abhängigkeiten. Zwei Richtungen bedeuten zwei Pakete.
+- Nutzt Argos Translate ein LLM?
+- Standardmäßig nicht: Laut README verwendet es neuronale OpenNMT-Übersetzungsmodelle über CTranslate2. Die Dokumentation nennt einen optionalen OpenAI-Anbieter, der Text an einen externen Dienst schickt und für den Offline-Betrieb nicht nötig ist.
+- Wie deinstalliere ich Argos Translate?
+- Führen Sie `pip uninstall argostranslate` aus. Modelle und Cache bleiben standardmäßig in `~/.local/share/argos-translate` und `~/.local/cache/argos-translate`; löschen Sie die Ordner, wenn Sie sie nicht mehr brauchen.
+- Die Vorbehalte betreffen Umfang und Einrichtung: kein Installationsprogramm, eine eigene Oberfläche, ein Download pro Sprachrichtung, eine PyPI-Version vom Februar 2026, obwohl das Repository neuere Commits hat, und Qualitäts- und Datenschutzaussagen, die PromptQuorum nicht prüfen konnte. Probieren 
+- [Offline-Nutzung und Fehlerbehebung](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — was beim ersten Start noch geladen werden kann.
+- [LibreTranslate Rezension](/de/power-local-llm/libretranslate-review) — die auf Argos Translate aufbauende Web-App mit API.
+- Test d’Argos Translate : traduction hors ligne gratuite (MIT) pour Python et la ligne de commande, via pip. Installation, limites. Non testé.
+- Oui : le README le présente comme une bibliothèque de traduction open source hors ligne, et elle exécute des modèles OpenNMT via CTranslate2 sur votre propre ordinateur. Le réseau sert à l’installer, à récupérer l’index et à télécharger chaque paquet de langue ; la documentation signale que la premi
+- LibreTranslate, l’application web et l’API construites sur Argos Translate, est un projet distinct, qui a son propre test.
+- Commandes utiles, stockage et désinstallation
+- Promesse locale : la traduction tourne sur l’appareil avec des modèles OpenNMT ; installation, index, paquets de langues et parfois données de découpage au premier usage exigent Internet.
+- Maintenance : la dernière version PyPI est la 1.11.0 du 2 février 2026 ; le dépôt GitHub a été modifié pour la dernière fois le 28 novembre 2026.
+- Préparez d’abord l’usage hors ligne : selon la documentation, un paquet de langue n’installe pas toujours toutes les ressources de découpage en phrases, et la première traduction peut les télécharger. Traduisez une phrase d’essai tant que vous êtes connecté. Tout le contenu de cette page est la desc
+- MIT (le README propose aussi CC0), open source
+- 100 paquets de paires de langues dans l’index, dont 98 depuis ou vers l’anglais
+- Environ 65 à 196 Mo par sens (dix paires avec l’anglais vérifiées)
+- Le projet est publié sous le nom Argos Open Tech. LibreTranslate, une application web et une API construites sur Argos Translate, est un autre projet avec son propre dépôt et son propre test. Selon le README, l’éditeur vend aussi des modèles de langue entraînés sur mesure à 1 000 $ par langue (négoc
+- Exécutez `argos-translate --from-lang en --to-lang de "Hello World!"` ; le README affiche la réponse « Hallo Welt! ».
+- Préparer l’usage hors ligne
+- Définissez `ARGOS_CHUNK_TYPE=MINISBD`, traduisez une phrase d’essai en étant connecté, puis coupez le réseau et relancez-la dans un nouveau processus.
+- Commandes utiles, stockage et désinstallation
+- **L’outil `argospm` permet aussi de chercher, lister et supprimer des paquets de langues.** Ces commandes viennent de la documentation et du README.
+- `argospm search --from-lang en --to-lang es` cherche une paire dans l’index ; `argospm list` affiche les paquets installés.
+- `argospm remove translate-en_es` supprime un paquet ; `argospm install translate` installe tous les paquets et demande beaucoup de bande passante et d’espace.
+- Le texte peut être transmis par un tube : `echo "Text to translate" | argos-translate --from-lang en --to-lang es`.
+- Par défaut, les données sont dans `~/.local/share/argos-translate` et le cache dans `~/.local/cache/argos-translate` ; `ARGOS_PACKAGES_DIR` change le dossier des paquets.
+- `pip uninstall argostranslate` retire la bibliothèque ; supprimez les deux dossiers à part pour effacer aussi modèles et cache.
+- L’interface graphique se lance avec `argos-translate-gui` et dispose d’un gestionnaire qui télécharge des paires ou importe un fichier `.argosmodel`.
+- **Chaque sens de traduction est un téléchargement distinct : l’espace disque dépend du nombre de paires installées.** L’index liste 100 paquets couvrant 50 codes de langue, dont l’arabe, le chinois, le japonais, le coréen, l’allemand et le portugais. Les fichiers de dix paires avec l’anglais vérifié
+- **Selon sa documentation, Argos Translate traduit localement avec son fournisseur par défaut : le texte ne devrait donc pas quitter votre ordinateur une fois l’installation terminée.** Le réseau est utilisé par pip, par `argospm` pour l’index et les paquets, et éventuellement par le découpage en phr
+- Le logiciel est gratuit sous licence MIT (le README propose CC0 en alternative). Le projet accepte les dons et cite un sponsor dans son README. PromptQuorum n’a pas vérifié la licence des paquets de langues.
+- Aucune version PyPI depuis février 2026 ; la version PyPI de l’interface date de 2023.
+- Voici des outils de traduction proches dans le répertoire : LibreTranslate, application web et API construite sur Argos Translate, une application iPhone, un pipeline pour livres et une application de sous-titres.
+- [LibreTranslate](/fr/power-local-llm/libretranslate-review)
+- Construit sur Argos Translate ; fonctionne en serveur plutôt qu’en bibliothèque
+- **Ceux qui veulent passer hors ligne sans préparation.** Des données de découpage peuvent être téléchargées au premier usage ; préparez-les en étant connecté.
+- Le README le présente comme une bibliothèque de traduction hors ligne et la traduction utilise les paquets installés. Il faut une connexion pour installer la bibliothèque et télécharger les paquets, et la documentation indique que le premier usage peut télécharger des données de découpage. Définisse
+- Selon le README, LibreTranslate est une application web et une API construites sur Argos Translate. Argos Translate est la bibliothèque de traduction elle-même, avec une ligne de commande et une API Python ; LibreTranslate est un projet distinct, qui a son propre test.
+- Oui, mais sous forme de paquet distinct, argostranslategui, lancé avec `argos-translate-gui`. Sa dernière version PyPI date de 2023, alors que son dépôt a été modifié le 14 novembre 2026. La bibliothèque principale vise Python et la ligne de commande.
+- Peut-on télécharger Argos Translate pour Windows ?
+- Aucun installateur Windows n’apparaît dans les sources vérifiées. Sous Windows, installez Python puis exécutez `pip install argostranslate` ; CTranslate2 publie des builds Windows (amd64). Une fenêtre graphique exige le paquet distinct `argostranslategui`.
+- Quel espace disque faut-il pour Argos Translate ?
+- Cela dépend des paires de langues. Les fichiers de dix paires avec l’anglais vérifiées par PromptQuorum pesaient environ 65 à 196 Mo chacun, sans compter Python et les dépendances. Deux sens signifient deux paquets.
+- Argos Translate utilise-t-il un LLM ?
+- Pas par défaut : selon le README, il utilise des modèles de traduction neuronale OpenNMT exécutés par CTranslate2. La documentation mentionne un fournisseur OpenAI facultatif, qui envoie le texte à un service distant et n’est pas nécessaire hors ligne.
+- Comment désinstaller Argos Translate ?
+- Exécutez `pip uninstall argostranslate`. Les modèles et le cache restent par défaut dans `~/.local/share/argos-translate` et `~/.local/cache/argos-translate` ; supprimez ces dossiers s’ils ne servent plus.
+- Les réserves portent sur le périmètre et l’installation : pas d’installateur, une interface séparée, un téléchargement par sens, une version PyPI de février 2026 alors que le dépôt a des commits plus récents, et des affirmations de qualité et de confidentialité que PromptQuorum n’a pas pu vérifier. 
+- [Usage hors ligne et dépannage](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — ce qui peut encore être téléchargé au premier usage.
+- [Test de LibreTranslate](/fr/power-local-llm/libretranslate-review) — l’application web et l’API construites sur Argos Translate.
+- Argos Translateレビュー：PythonとコマンドラインのMIT無料オフライン翻訳。pipで導入。設定、制限、プライバシーを解説。未テスト。
+- はい。READMEはオープンソースのオフライン翻訳ライブラリと説明しており、OpenNMTモデルをCTranslate2でお使いのPC上で実行します。ネットワークはインストール、パッケージ索引の取得、各言語パッケージのダウンロードに使われます。ドキュメントによると初回の翻訳で文分割用データを取得する場合もあるため、接続中に準備してください。PromptQuorumは通信内容を調べておらず、これは開発元の説明です。
+- Argos Translateを土台にしたWebアプリとAPIのLibreTranslateは別プロジェクトで、個別のレビューがあります。
+- ローカルという説明：翻訳はOpenNMTモデルで端末上で実行。インストール、索引、言語パッケージ、場合により初回の文分割データにはインターネットが必要です。
+- 保守状況：PyPIの最新版は2026年2月2日の1.11.0です。GitHubリポジトリの最終更新は2026年11月28日です。
+- 先にオフライン利用の準備を：ドキュメントによると、言語パッケージの導入だけでは文分割用のリソースがそろわない場合があり、初回の翻訳でダウンロードされることがあります。接続中に試し翻訳をしてください。このページの内容は開発元の説明で、PromptQuorumはこのツールをテストしていません。
+- MIT（READMEではCC0も選択可）、オープンソース
+- 索引に100の言語ペアパッケージ（うち98が英語との組み合わせ）
+- 1方向あたり約65〜196MB（英語との10ペアを確認）
+- `argos-translate --from-lang en --to-lang de "Hello World!"`を実行します。READMEでは「Hallo Welt!」という結果が示されています。
+- `ARGOS_CHUNK_TYPE=MINISBD` を設定し、接続中に試し翻訳をします。その後ネットワークを切り、新しいプロセスで同じ文を翻訳して確認します。
+- **`argospm` は言語パッケージの検索、一覧表示、削除もできます。** 以下はドキュメントとREADMEのコマンドです。
+- `argospm search --from-lang en --to-lang es` で索引から言語ペアを検索し、`argospm list` で導入済みパッケージを表示します。
+- `argospm remove translate-en_es` で削除します。`argospm install translate` は全パッケージを導入するため、大きな通信量と容量が必要です。
+- パイプで入力できます：`echo "Text to translate" | argos-translate --from-lang en --to-lang es`。
+- 既定ではデータは `~/.local/share/argos-translate`、キャッシュは `~/.local/cache/argos-translate` に保存され、`ARGOS_PACKAGES_DIR` でパッケージの場所を変更できます。
+- `pip uninstall argostranslate` でライブラリを削除します。モデルやキャッシュも消す場合は2つのフォルダを別途削除します。
+- GUIは `argos-translate-gui` で起動し、言語ペアのダウンロードや `.argosmodel` ファイルの取り込みができるパッケージ管理機能があります。
+- **翻訳方向ごとに別のダウンロードになるため、必要な容量は導入するペア数で決まります。** パッケージ索引には50の言語コードを扱う100パッケージがあり、アラビア語、中国語、日本語、韓国語、ドイツ語、ポルトガル語を含みます。PromptQuorumが確認した英語との10ペアのファイルは約65〜196MBでした。翻訳品質は測定していません。
+- **ドキュメントによると、Argos Translateは既定のプロバイダーで翻訳をローカル実行するため、設定完了後は翻訳する文章がPCの外に出る必要はないはずです。** ネットワークはpip、`argospm` の索引とパッケージの取得、そして場合により初回の文分割で使われます。任意のリモートプロバイダー（LibreTranslateやOpenAI）も記載されていますが、既定では無効でオフラインではありません。PyPIの1.11.0はStanzaを必須としています。PromptQuorumは通信を調べていません。
+- ソフトウェアはMITライセンスで無料です（READMEではCC0も選べます）。プロジェクトは寄付を受け付けており、READMEにスポンサーを掲載しています。各言語パッケージのライセンスはPromptQuorumでは確認していません。
+- 2026年2月以降PyPIのリリースはなく、GUIのPyPIリリースは2023年のものです。
+- ディレクトリ内の関連する翻訳ツールです。Argos Translateを土台にしたWebアプリ兼APIのLibreTranslate、iPhoneアプリ、書籍翻訳パイプライン、字幕アプリがあります。
+- [LibreTranslate](/ja/power-local-llm/libretranslate-review)
+- Argos Translateを土台にし、ライブラリではなくサーバーとして動作
+- **準備なしですぐオフラインにしたい人。** 初回利用時に文分割データがダウンロードされる場合があるため、接続中に準備が必要です。
+- READMEはオフライン翻訳ライブラリと説明しており、翻訳には導入済みの言語パッケージを使います。インストールとパッケージ取得には接続が必要で、ドキュメントによると初回利用時に文分割データを取得することがあります。`ARGOS_CHUNK_TYPE=MINISBD` を設定し、接続中に試し翻訳をしてからオフラインで再確認してください。PromptQuorumは未検証です。
+- READMEによれば、LibreTranslateはArgos Translateを土台にしたWebアプリとAPIです。Argos Translateは翻訳ライブラリそのもので、コマンドラインとPython APIがあります。LibreTranslateは別プロジェクトで、個別のレビューがあります。
+- はい。ただし別パッケージのargostranslateguiで、`argos-translate-gui` で起動します。PyPIの最新版は2023年ですが、リポジトリの最終更新は2026年11月14日です。本体はPythonとコマンドライン向けです。
+- Windows向けにArgos Translateをダウンロードできますか？
+- 確認した情報源にはWindows用インストーラーはありません。WindowsではPythonを入れて `pip install argostranslate` を実行します。CTranslate2はWindows（amd64）版を公開しています。画面で操作するには別パッケージの `argostranslategui` が必要です。
+- Argos Translateにはどれくらいの容量が必要ですか？
+- 言語ペアによります。PromptQuorumが確認した英語との10ペアは各約65〜196MBで、これにPythonと依存ライブラリが加わります。2方向なら2パッケージです。
+- Argos TranslateはLLMを使いますか？
+- 既定では使いません。READMEによると、CTranslate2で動くOpenNMTのニューラル翻訳モデルを使います。ドキュメントには任意のOpenAIプロバイダーもありますが、文章を外部サービスに送るもので、オフライン利用には不要です。
+- Argos Translateのアンインストール方法は？
+- `pip uninstall argostranslate` を実行します。モデルとキャッシュは既定で `~/.local/share/argos-translate` と `~/.local/cache/argos-translate` に残るため、不要ならこれらのフォルダを削除してください。
+- 注意点は対応範囲と準備です。インストーラーがなく、GUIは別で、翻訳方向ごとにダウンロードが必要です。リポジトリには新しいコミットがある一方、PyPIのリリースは2026年2月のもので、品質とプライバシーの説明はPromptQuorumでは確認できていません。何かを構築する前に、短い文章で1つの言語ペアを試してください。
+- [オフライン利用とトラブルシューティング](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — 初回利用時にダウンロードされる可能性があるもの。
+- [LibreTranslateレビュー](/ja/power-local-llm/libretranslate-review) — Argos Translateを土台にしたWebアプリとAPI。
+- Argos Translate评测：适用于Python和命令行的免费MIT许可离线翻译库，用pip安装。介绍设置、局限与隐私。PromptQuorum未做测试。
+- 是的。README称其为开源离线翻译库，它在你自己的电脑上通过CTranslate2运行OpenNMT模型。联网用于安装、获取软件包索引和下载各语言包；文档提醒首次翻译还可能下载分句数据，因此请在联网时做好准备。PromptQuorum未检查网络流量，以上为开发者的说明。
+- LibreTranslate是基于Argos Translate构建的网页应用和API，属于独立项目，另有单独评测。
+- 本地运行说明：翻译用OpenNMT模型在本机完成；安装、软件包索引、语言包以及首次使用时可能需要的分句数据需要联网。
+- 维护情况：PyPI最新版本是2026年2月2日的1.11.0；GitHub仓库最近一次修改在2026年11月28日。
+- 请先做好离线准备：根据文档，安装语言包并不总会装齐分句资源，首次翻译时可能会下载。请在联网时先翻译一句测试文本。本页内容均为开发者的说明，PromptQuorum未测试该工具。
+- 索引中有100个语言对软件包，其中98个是译入或译出英语
+- 每个方向约65–196 MB（核查了十个英语语言对）
+- 该项目以Argos Open Tech的名义发布。LibreTranslate是基于Argos Translate构建的网页应用和API，拥有自己的仓库，属于另一个项目，另有单独评测。据README，开发方还提供按你的数据训练的定制语言模型，每种语言1,000美元（可议价）。本评测依据官网、文档、PyPI和GitHub，没有亲自上手测试，因此不评价翻译质量和速度。
+- 运行`argos-translate --from-lang en --to-lang de "Hello World!"`；README给出的结果是“Hallo Welt!”。
+- 设置 `ARGOS_CHUNK_TYPE=MINISBD`，联网翻译一句测试文本，然后断网并在新进程中再翻译一次。
+- **`argospm` 工具还可以搜索、列出和删除语言包。** 以下命令来自文档和README。
+- `argospm search --from-lang en --to-lang es` 在索引中查找语言对；`argospm list` 显示已安装的软件包。
+- `argospm remove translate-en_es` 删除软件包；`argospm install translate` 会安装全部软件包，需要大量流量和存储空间。
+- 可以通过管道传入文本：`echo "Text to translate" | argos-translate --from-lang en --to-lang es`。
+- 默认情况下数据位于 `~/.local/share/argos-translate`，缓存位于 `~/.local/cache/argos-translate`；可用 `ARGOS_PACKAGES_DIR` 更改软件包目录。
+- `pip uninstall argostranslate` 卸载库；若要同时删除模型和缓存，需另外删除这两个文件夹。
+- 图形界面用 `argos-translate-gui` 启动，内置软件包管理器，可下载语言对或导入 `.argosmodel` 文件。
+- **每个翻译方向单独下载，因此占用空间取决于安装的语言对数量。** 软件包索引列出100个软件包，涵盖50个语言代码，包括阿拉伯语、中文、日语、韩语、德语和葡萄牙语。PromptQuorum核查的十个英语语言对下载文件约为65 MB到196 MB；未测量翻译质量。
+- **根据文档，Argos Translate使用默认提供方时在本地完成翻译，因此设置完成后，待翻译文本应无需离开你的电脑。** 联网的环节包括pip、`argospm` 获取索引和下载软件包，以及首次使用时可能的分句步骤。文档还介绍了可选的远程提供方（LibreTranslate或OpenAI），默认关闭，且不属于离线。PyPI上的1.11.0版本要求安装Stanza。PromptQuorum未检查网络流量。
+- 该软件以MIT许可证免费提供（README另提供CC0可选）。项目接受捐赠，并在README中列出赞助商。PromptQuorum未核查各语言包的许可证。
+- 自2026年2月以来没有新的PyPI版本；PyPI上的图形界面版本为2023年发布。
+- 目录中的相关翻译工具包括：基于Argos Translate的网页应用和API LibreTranslate、一款iPhone应用、一套图书翻译流程和一款字幕应用。
+- [LibreTranslate](/zh/power-local-llm/libretranslate-review)
+- 基于Argos Translate构建；以服务器而非库的形式运行
+- **不想做任何准备就直接离线使用的人。** 首次使用时可能下载分句数据，请在联网时做好准备。
+- README称其为离线翻译库，翻译使用已安装的语言包。安装库和下载软件包需要联网，文档还指出首次使用可能下载分句数据。请设置 `ARGOS_CHUNK_TYPE=MINISBD`，联网翻译一句测试文本，再断网重复。PromptQuorum未做过该测试。
+- 据README，LibreTranslate是基于Argos Translate构建的网页应用和API。Argos Translate是翻译库本身，带有命令行和Python API；LibreTranslate是独立项目，另有单独评测。
+- 有，但它是单独的软件包argostranslategui，用 `argos-translate-gui` 启动。其PyPI最新版本是2023年发布的，而仓库最近一次修改在2026年11月14日。主库面向Python和命令行。
+- 可以下载Windows版Argos Translate吗？
+- 本文核查的来源中没有Windows安装程序。在Windows上先安装Python，再运行 `pip install argostranslate`；CTranslate2发布了Windows（amd64）版本。需要图形窗口时请安装单独的 `argostranslategui` 软件包。
+- 取决于语言对。PromptQuorum核查的十个英语语言对下载文件每个约65 MB到196 MB，另需Python和依赖库。两个方向需要两个软件包。
+- 默认不使用：README称它使用通过CTranslate2运行的OpenNMT神经翻译模型。文档列出了可选的OpenAI提供方，它会把文本发送到远程服务，离线使用并不需要。
+- 运行 `pip uninstall argostranslate`。模型和缓存默认保留在 `~/.local/share/argos-translate` 和 `~/.local/cache/argos-translate`，不再需要时请删除这两个文件夹。
+- 需要注意的是适用范围和设置：没有安装程序，图形界面是单独的，每个方向要单独下载，仓库虽有较新的提交但PyPI版本停留在2026年2月，质量与隐私方面的说明PromptQuorum也无法核实。在此基础上开发之前，请先用短文本试一个语言对。
+- [离线使用与故障排查](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — 首次使用时仍可能下载的内容。
+- [LibreTranslate评测](/zh/power-local-llm/libretranslate-review) — 基于Argos Translate的网页应用和API。
+- Reseña de Argos Translate: traducción sin conexión gratuita (MIT) para Python y la terminal, con pip. Instalación, límites y privacidad. Sin probar.
+- Sí: el README lo define como una biblioteca de traducción sin conexión de código abierto, que ejecuta modelos OpenNMT con CTranslate2 en tu propio ordenador. La red se usa para instalarla, obtener el índice y descargar cada paquete de idioma; la documentación advierte que la primera traducción tambi
+- LibreTranslate, la app web y la API construidas sobre Argos Translate, es un proyecto aparte con su propia reseña.
+- Comandos útiles, almacenamiento y desinstalación
+- Afirmación local: la traducción se ejecuta en el equipo con modelos OpenNMT; instalación, índice, paquetes y a veces datos de separación de frases al primer uso necesitan internet.
+- Mantenimiento: la última versión en PyPI es la 1.11.0, del 2 de febrero de 2026; el repositorio de GitHub se modificó por última vez el 28 de noviembre de 2026.
+- Prepara primero el uso sin conexión: según la documentación, un paquete de idioma no siempre instala todos los recursos para separar frases y la primera traducción puede descargarlos. Traduce una frase de prueba mientras tengas conexión. Todo en esta página es la descripción del creador; PromptQuoru
+- MIT (el README ofrece también CC0), código abierto
+- 100 paquetes de pares de idiomas en el índice, 98 de ellos desde o hacia el inglés
+- Unos 65–196 MB por dirección (diez pares con inglés comprobados)
+- El proyecto se publica con el nombre Argos Open Tech. LibreTranslate, una app web y una API construidas sobre Argos Translate, es otro proyecto con su propio repositorio y su propia reseña. Según el README, el creador también vende modelos de idioma entrenados a medida por 1.000 $ por idioma (negoci
+- Ejecuta `argos-translate --from-lang en --to-lang de "Hello World!"`; el README muestra la respuesta «Hallo Welt!».
+- Preparar el uso sin conexión
+- Define `ARGOS_CHUNK_TYPE=MINISBD`, traduce una frase de prueba con conexión, desconecta la red y repítela en un proceso nuevo.
+- Comandos útiles, almacenamiento y desinstalación
+- **La herramienta `argospm` también busca, enumera y elimina paquetes de idiomas.** Los comandos proceden de la documentación y el README.
+- `argospm search --from-lang en --to-lang es` busca un par en el índice; `argospm list` muestra los paquetes instalados.
+- `argospm remove translate-en_es` borra un paquete; `argospm install translate` instala todos y necesita mucho ancho de banda y espacio.
+- Se puede enviar texto por una tubería: `echo "Text to translate" | argos-translate --from-lang en --to-lang es`.
+- Por defecto los datos están en `~/.local/share/argos-translate` y la caché en `~/.local/cache/argos-translate`; `ARGOS_PACKAGES_DIR` cambia la carpeta de paquetes.
+- `pip uninstall argostranslate` elimina la biblioteca; borra las dos carpetas aparte si quieres quitar también modelos y caché.
+- La interfaz gráfica se abre con `argos-translate-gui` y tiene un gestor que descarga pares o importa un archivo `.argosmodel`.
+- **Cada dirección de idioma se descarga por separado, así que el espacio depende de cuántos pares instales.** El índice enumera 100 paquetes con 50 códigos de idioma, entre ellos árabe, chino, japonés, coreano, alemán y portugués. Los archivos de diez pares con inglés comprobados por PromptQuorum pes
+- **Según su documentación, Argos Translate traduce localmente con el proveedor predeterminado, por lo que el texto no debería salir de tu ordenador una vez completada la configuración.** Usan la red pip, `argospm` para el índice y los paquetes, y posiblemente el separador de frases en el primer uso. 
+- El software es gratuito con licencia MIT (el README ofrece CC0 como alternativa). El proyecto acepta donaciones y menciona un patrocinador en su README. PromptQuorum no comprobó la licencia de los paquetes de idiomas.
+- Sin versiones nuevas en PyPI desde febrero de 2026; la versión de la interfaz en PyPI es de 2023.
+- Estas son herramientas de traducción relacionadas del directorio: LibreTranslate, aplicación web y API basada en Argos Translate, una app para iPhone, un flujo para libros y una app de subtítulos.
+- [LibreTranslate](/es/power-local-llm/libretranslate-review)
+- Basado en Argos Translate; funciona como servidor, no como biblioteca
+- **Quien quiera desconectarse sin preparar nada.** En el primer uso pueden descargarse datos para separar frases; prepáralo con conexión.
+- El README lo define como biblioteca de traducción sin conexión y la traducción usa los paquetes instalados. Necesitas conexión para instalar la biblioteca y descargar paquetes, y la documentación dice que el primer uso puede descargar datos para separar frases. Define `ARGOS_CHUNK_TYPE=MINISBD`, haz
+- Según el README, LibreTranslate es una app web y una API construidas sobre Argos Translate. Argos Translate es la propia biblioteca de traducción, con línea de comandos y API de Python; LibreTranslate es un proyecto aparte con su propia reseña.
+- Sí, pero como paquete aparte, argostranslategui, que se abre con `argos-translate-gui`. Su última versión en PyPI es de 2023, mientras que su repositorio se modificó el 14 de noviembre de 2026. La biblioteca principal está pensada para Python y la terminal.
+- ¿Se puede descargar Argos Translate para Windows?
+- En las fuentes comprobadas no hay instalador para Windows. En Windows instala Python y ejecuta `pip install argostranslate`; CTranslate2 publica versiones para Windows (amd64). Para una ventana gráfica hace falta el paquete aparte `argostranslategui`.
+- ¿Cuánto espacio en disco necesita Argos Translate?
+- Depende de los pares de idiomas. Los archivos de diez pares con inglés comprobados por PromptQuorum pesaban entre unos 65 y 196 MB cada uno, más Python y las dependencias. Dos direcciones son dos paquetes.
+- ¿Argos Translate usa un LLM?
+- Por defecto no: según el README usa modelos de traducción neuronal OpenNMT ejecutados con CTranslate2. La documentación menciona un proveedor opcional de OpenAI, que envía el texto a un servicio remoto y no es necesario sin conexión.
+- ¿Cómo desinstalo Argos Translate?
+- Ejecuta `pip uninstall argostranslate`. Los modelos y la caché quedan por defecto en `~/.local/share/argos-translate` y `~/.local/cache/argos-translate`; borra esas carpetas si ya no las necesitas.
+- Las reservas son de alcance y configuración: sin instalador, una interfaz aparte, una descarga por dirección, una versión de PyPI de febrero de 2026 aunque el repositorio tiene commits más recientes, y afirmaciones de calidad y privacidad que PromptQuorum no pudo comprobar. Prueba un par de idiomas 
+- [Uso sin conexión y solución de problemas](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — qué puede descargarse aún en el primer uso.
+- [Reseña de LibreTranslate](/es/power-local-llm/libretranslate-review) — la aplicación web y API basada en Argos Translate.
+- Análise do Argos Translate: tradução offline gratuita (MIT) para Python e linha de comando, com pip. Instalação, limites e privacidade. Não testado.
+- Sim: o README o descreve como uma biblioteca de tradução offline de código aberto, que roda modelos OpenNMT via CTranslate2 no seu próprio computador. A rede é usada para instalar, buscar o índice de pacotes e baixar cada pacote de idioma; a documentação avisa que a primeira tradução também pode bai
+- O LibreTranslate, o app web e a API construídos sobre o Argos Translate, é um projeto separado, com análise própria.
+- Comandos úteis, armazenamento e desinstalação
+- Alegação local: a tradução roda no aparelho com modelos OpenNMT; instalação, índice, pacotes e às vezes dados de divisão de frases no primeiro uso exigem internet.
+- Manutenção: a última versão no PyPI é a 1.11.0, de 2 de fevereiro de 2026; o repositório no GitHub foi alterado pela última vez em 28 de novembro de 2026.
+- Prepare primeiro o uso offline: segundo a documentação, um pacote de idioma nem sempre instala todos os recursos de divisão de frases, e a primeira tradução pode baixá-los. Traduza uma frase de teste enquanto estiver conectado. Tudo nesta página é a descrição do desenvolvedor; o PromptQuorum não tes
+- MIT (o README também oferece CC0), código aberto
+- 100 pacotes de pares de idiomas no índice, 98 deles de ou para o inglês
+- Cerca de 65–196 MB por direção (dez pares com inglês conferidos)
+- O projeto é publicado com o nome Argos Open Tech. O LibreTranslate, um app web e uma API construídos sobre o Argos Translate, é outro projeto, com repositório próprio e análise própria. Segundo o README, o criador também vende modelos de idioma treinados sob medida por US$ 1.000 por idioma (negociáv
+- Execute `argos-translate --from-lang en --to-lang de "Hello World!"`; o README mostra a resposta “Hallo Welt!”.
+- Defina `ARGOS_CHUNK_TYPE=MINISBD`, traduza uma frase de teste conectado, desligue a rede e repita em um novo processo.
+- Comandos úteis, armazenamento e desinstalação
+- **A ferramenta `argospm` também pesquisa, lista e remove pacotes de idiomas.** Os comandos vêm da documentação e do README.
+- `argospm search --from-lang en --to-lang es` procura um par no índice; `argospm list` mostra os pacotes instalados.
+- `argospm remove translate-en_es` apaga um pacote; `argospm install translate` instala todos e exige muita banda e espaço.
+- Dá para enviar texto por pipe: `echo "Text to translate" | argos-translate --from-lang en --to-lang es`.
+- Por padrão os dados ficam em `~/.local/share/argos-translate` e o cache em `~/.local/cache/argos-translate`; `ARGOS_PACKAGES_DIR` muda a pasta de pacotes.
+- `pip uninstall argostranslate` remove a biblioteca; apague as duas pastas separadamente se quiser remover também modelos e cache.
+- A interface gráfica abre com `argos-translate-gui` e tem um gerenciador que baixa pares ou importa um arquivo `.argosmodel`.
+- **Cada direção de idioma é um download separado, então o espaço depende de quantos pares você instala.** O índice lista 100 pacotes com 50 códigos de idioma, entre eles árabe, chinês, japonês, coreano, alemão e português. Os arquivos de dez pares com inglês conferidos pelo PromptQuorum têm de cerca 
+- **Segundo a documentação, o Argos Translate traduz localmente com o provedor padrão, portanto o texto não deveria precisar sair do seu computador depois de concluída a configuração.** A rede é usada pelo pip, pelo `argospm` para o índice e os pacotes e possivelmente pelo divisor de frases no primeir
+- O software é gratuito sob a licença MIT (o README oferece CC0 como alternativa). O projeto aceita doações e cita um patrocinador no README. O PromptQuorum não verificou a licença dos pacotes de idiomas.
+- Sem nova versão no PyPI desde fevereiro de 2026; a versão da interface no PyPI é de 2023.
+- Estas são ferramentas de tradução relacionadas no diretório: o LibreTranslate, aplicativo web e API construído sobre o Argos Translate, um app para iPhone, um fluxo para livros e um app de legendas.
+- [LibreTranslate](/pt/power-local-llm/libretranslate-review)
+- Construído sobre o Argos Translate; roda como servidor, não como biblioteca
+- **Quem quer ficar offline sem preparar nada.** No primeiro uso podem ser baixados dados de divisão de frases; prepare isso conectado.
+- O README o descreve como biblioteca de tradução offline, e a tradução usa os pacotes instalados. É preciso conexão para instalar a biblioteca e baixar pacotes, e a documentação diz que o primeiro uso pode baixar dados de divisão de frases. Defina `ARGOS_CHUNK_TYPE=MINISBD`, faça um teste conectado e
+- Segundo o README, o LibreTranslate é um app web e uma API construídos sobre o Argos Translate. O Argos Translate é a própria biblioteca de tradução, com linha de comando e API Python; o LibreTranslate é um projeto separado, com análise própria.
+- Sim, mas como um pacote separado, o argostranslategui, aberto com `argos-translate-gui`. A versão mais recente no PyPI é de 2023, enquanto o repositório foi alterado em 14 de novembro de 2026. A biblioteca principal é feita para Python e linha de comando.
+- Dá para baixar o Argos Translate para Windows?
+- Nas fontes consultadas não há instalador para Windows. No Windows, instale o Python e execute `pip install argostranslate`; o CTranslate2 publica versões para Windows (amd64). Para uma janela gráfica é preciso o pacote separado `argostranslategui`.
+- Quanto espaço em disco o Argos Translate precisa?
+- Depende dos pares de idiomas. Os arquivos de dez pares com inglês conferidos pelo PromptQuorum tinham cerca de 65 a 196 MB cada, além do Python e das dependências. Duas direções são dois pacotes.
+- O Argos Translate usa um LLM?
+- Por padrão não: segundo o README, ele usa modelos de tradução neural OpenNMT executados pelo CTranslate2. A documentação cita um provedor opcional da OpenAI, que envia o texto a um serviço remoto e não é necessário para o uso offline.
+- Como desinstalar o Argos Translate?
+- Execute `pip uninstall argostranslate`. Modelos e cache ficam por padrão em `~/.local/share/argos-translate` e `~/.local/cache/argos-translate`; apague essas pastas se não precisar mais delas.
+- As ressalvas são de escopo e configuração: sem instalador, interface separada, um download por direção, uma versão no PyPI de fevereiro de 2026 embora o repositório tenha commits mais recentes, e afirmações de qualidade e privacidade que o PromptQuorum não pôde verificar. Teste um par de idiomas com
+- [Uso offline e solução de problemas](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — o que ainda pode ser baixado no primeiro uso.
+- [Análise do LibreTranslate](/pt/power-local-llm/libretranslate-review) — o aplicativo web e a API construídos sobre o Argos Translate.
+- مراجعة Argos Translate: ترجمة مجانية دون اتصال بترخيص MIT لـ Python وسطر الأوامر، تُثبَّت بـ pip. الإعداد والقيود والخصوصية. لم تُختبر.
+- نعم: يصفه ملف README بأنه مكتبة ترجمة مفتوحة المصدر تعمل دون اتصال، وهي تشغّل نماذج OpenNMT عبر CTranslate2 على حاسوبك. تُستخدم الشبكة للتثبيت وجلب فهرس الحزم وتنزيل كل حزمة لغة؛ وتنبّه الوثائق إلى أن أول ترجمة قد تنزّل أيضًا بيانات تقسيم الجمل، فجهّز ذلك وأنت متصل. لم تفحص PromptQuorum حركة الشبكة،
+- LibreTranslate، تطبيق الويب وواجهة API المبنيان على Argos Translate، مشروع منفصل له مراجعة خاصة.
+- أوامر مفيدة ومواقع التخزين وإلغاء التثبيت
+- الادعاء المحلي: تجري الترجمة على الجهاز بنماذج OpenNMT؛ أما التثبيت والفهرس وحزم اللغات وأحيانًا بيانات تقسيم الجمل عند أول استخدام فتحتاج إلى الإنترنت.
+- الصيانة: أحدث إصدار على PyPI هو 1.11.0 بتاريخ 2 فبراير 2026؛ وآخر تعديل على مستودع GitHub كان في 28 نوفمبر 2026.
+- جهّز الاستخدام دون اتصال أولًا: وفق الوثائق، لا يثبّت تنزيل حزمة اللغة دائمًا كل موارد تقسيم الجمل، وقد تنزّلها أول ترجمة. ترجم جملة تجريبية وأنت متصل. كل ما في هذه الصفحة هو وصف المطوّر؛ ولم تختبر PromptQuorum الأداة.
+- MIT (ويتيح README أيضًا CC0)، مفتوحة المصدر
+- 100 حزمة لأزواج اللغات في الفهرس، 98 منها من الإنجليزية أو إليها
+- نحو 65–196 MB لكل اتجاه (فُحصت عشرة أزواج مع الإنجليزية)
+- يُنشر المشروع باسم Argos Open Tech. أما LibreTranslate، وهو تطبيق ويب وواجهة API مبنيان على Argos Translate، فمشروع آخر له مستودعه الخاص ومراجعة مستقلة. وبحسب README يبيع المطوّر أيضًا نماذج لغات مدرَّبة خصيصًا بسعر 1000 دولار للغة الواحدة (قابل للتفاوض). تستند هذه المراجعة إلى الموقع والوثائق وPyPI
+- شغّل `argos-translate --from-lang en --to-lang de "Hello World!"`؛ ويُظهر README الناتج «Hallo Welt!».
+- اضبط `ARGOS_CHUNK_TYPE=MINISBD`، وترجم جملة تجريبية وأنت متصل، ثم اقطع الشبكة وأعدها في عملية جديدة.
+- أوامر مفيدة ومواقع التخزين وإلغاء التثبيت
+- **تستطيع الأداة `argospm` أيضًا البحث عن حزم اللغات وعرضها وحذفها.** هذه الأوامر مأخوذة من الوثائق وملف README.
+- يبحث `argospm search --from-lang en --to-lang es` عن زوج في الفهرس، ويعرض `argospm list` الحزم المثبّتة.
+- يحذف `argospm remove translate-en_es` حزمة؛ ويثبّت `argospm install translate` جميع الحزم ويحتاج إلى نطاق ترددي ومساحة كبيرين.
+- يمكن تمرير النص عبر أنبوب: `echo "Text to translate" | argos-translate --from-lang en --to-lang es`.
+- تُحفظ البيانات افتراضيًا في `~/.local/share/argos-translate` والذاكرة المؤقتة في `~/.local/cache/argos-translate`؛ ويغيّر `ARGOS_PACKAGES_DIR` مجلد الحزم.
+- يزيل `pip uninstall argostranslate` المكتبة؛ احذف المجلدين بشكل منفصل إن أردت إزالة النماذج والذاكرة المؤقتة أيضًا.
+- تُشغَّل الواجهة الرسومية بالأمر `argos-translate-gui` وفيها مدير حزم ينزّل الأزواج أو يستورد ملف `.argosmodel`.
+- **كل اتجاه لغوي تنزيل مستقل، لذا تعتمد المساحة على عدد الأزواج التي تثبّتها.** يسرد الفهرس 100 حزمة تغطي 50 رمز لغة، منها العربية والصينية واليابانية والكورية والألمانية والبرتغالية. تتراوح ملفات عشرة أزواج مع الإنجليزية فحصتها PromptQuorum بين نحو 65 و196 MB؛ ولم تُقَس جودة الترجمة.
+- **وفق وثائقه، يترجم Argos Translate محليًا بالمزوّد الافتراضي، لذا لا ينبغي أن يحتاج النص إلى مغادرة حاسوبك بعد اكتمال الإعداد.** يستخدم الشبكةَ كلٌّ من pip و`argospm` للفهرس والحزم، وربما أداة تقسيم الجمل عند أول استخدام. وتذكر الوثائق أيضًا مزوّدين بعيدين اختياريين (LibreTranslate أو OpenAI) معطّل
+- البرنامج مجاني بترخيص MIT (ويعرض README ترخيص CC0 بديلًا). يقبل المشروع التبرعات ويذكر راعيًا في README. لم تتحقق PromptQuorum من تراخيص حزم اللغات.
+- لا إصدار جديد على PyPI منذ فبراير 2026؛ وإصدار الواجهة على PyPI يعود إلى 2023.
+- هذه أدوات ترجمة ذات صلة في الدليل: LibreTranslate، وهو تطبيق ويب وواجهة برمجية مبنيان على Argos Translate، وتطبيق iPhone، ومسار لترجمة الكتب، وتطبيق ترجمة مصاحبة.
+- [LibreTranslate](/ar/power-local-llm/libretranslate-review)
+- مبني على Argos Translate؛ يعمل خادمًا لا مكتبةً
+- **من يريد العمل دون اتصال دون أي تجهيز.** قد تُنزَّل بيانات تقسيم الجمل عند أول استخدام، فجهّزها وأنت متصل.
+- يصفه README بأنه مكتبة ترجمة دون اتصال، وتستخدم الترجمة حزم اللغات المثبّتة. تحتاج إلى اتصال لتثبيت المكتبة وتنزيل الحزم، وتقول الوثائق إن أول استخدام قد ينزّل بيانات تقسيم الجمل. اضبط `ARGOS_CHUNK_TYPE=MINISBD`، وجرّب وأنت متصل ثم كرّر دون اتصال. لم تختبر PromptQuorum ذلك.
+- بحسب README، LibreTranslate تطبيق ويب وواجهة API مبنيان على Argos Translate. أما Argos Translate فهو مكتبة الترجمة نفسها، بسطر أوامر وواجهة Python برمجية؛ وLibreTranslate مشروع منفصل له مراجعة خاصة.
+- نعم، لكنها حزمة منفصلة باسم argostranslategui تُشغَّل بالأمر `argos-translate-gui`. أحدث إصدار لها على PyPI يعود إلى 2023، بينما عُدّل مستودعها آخر مرة في 14 نوفمبر 2026. المكتبة الرئيسية مصممة لـ Python وسطر الأوامر.
+- هل يمكن تنزيل Argos Translate لنظام Windows؟
+- لا يوجد مثبّت لـ Windows في المصادر التي فُحصت. على Windows ثبّت Python ثم شغّل `pip install argostranslate`؛ وينشر CTranslate2 إصدارات Windows (amd64). وللحصول على نافذة رسومية تحتاج إلى الحزمة المنفصلة `argostranslategui`.
+- كم المساحة التي يحتاجها Argos Translate؟
+- يعتمد ذلك على أزواج اللغات. تراوحت ملفات عشرة أزواج مع الإنجليزية فحصتها PromptQuorum بين نحو 65 و196 MB لكل منها، إضافة إلى Python والاعتماديات. الاتجاهان يعنيان حزمتين.
+- هل يستخدم Argos Translate نموذجًا لغويًا كبيرًا (LLM)؟
+- ليس افتراضيًا: وفق README يستخدم نماذج ترجمة عصبية من OpenNMT تعمل عبر CTranslate2. وتذكر الوثائق مزوّد OpenAI اختياريًا يرسل النص إلى خدمة بعيدة، وليس ضروريًا للعمل دون اتصال.
+- كيف ألغي تثبيت Argos Translate؟
+- شغّل `pip uninstall argostranslate`. تبقى النماذج والذاكرة المؤقتة افتراضيًا في `~/.local/share/argos-translate` و`~/.local/cache/argos-translate`، فاحذف المجلدين إن لم تعد بحاجة إليهما.
+- التحفظات تخص النطاق والإعداد: لا يوجد مثبّت، والواجهة منفصلة، ولكل اتجاه تنزيل مستقل، وإصدار PyPI يعود إلى فبراير 2026 رغم وجود تعديلات أحدث في المستودع، وادعاءات الجودة والخصوصية لم تستطع PromptQuorum التحقق منها. جرّب زوج لغات واحدًا على نص قصير قبل أن تبني عليه شيئًا.
+- [الاستخدام دون اتصال واستكشاف الأخطاء](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — ما قد يُنزَّل بعد عند أول استخدام.
+- [مراجعة LibreTranslate](/ar/power-local-llm/libretranslate-review) — تطبيق الويب والواجهة البرمجية المبنيان على Argos Translate.
+- Argos Translate 리뷰: Python과 명령줄용 MIT 무료 오프라인 번역, pip로 설치. 설정, 한계, 개인정보 보호를 정리. 직접 테스트하지 않았습니다.
+- 그렇습니다. README는 오픈 소스 오프라인 번역 라이브러리라고 설명하며, CTranslate2로 OpenNMT 모델을 사용자의 컴퓨터에서 실행합니다. 네트워크는 설치, 패키지 색인 가져오기, 각 언어 패키지 내려받기에 사용됩니다. 문서에 따르면 첫 번역 때 문장 분리 데이터도 내려받을 수 있으므로 연결된 상태에서 준비해야 합니다. PromptQuorum은 네트워크 트래픽을 확인하지 않았으므로 이는 개발사의 설명입니다.
+- Argos Translate를 기반으로 만든 웹 앱과 API인 LibreTranslate는 별도 프로젝트이며 따로 리뷰가 있습니다.
+- 로컬 주장: 번역은 OpenNMT 모델로 기기에서 실행됩니다. 설치, 색인, 언어 패키지, 경우에 따라 첫 사용 시 문장 분리 데이터에는 인터넷이 필요합니다.
+- 유지보수: PyPI 최신 버전은 2026년 2월 2일의 1.11.0입니다. GitHub 저장소의 마지막 수정은 2026년 11월 28일입니다.
+- 먼저 오프라인 사용을 준비하십시오. 문서에 따르면 언어 패키지를 설치해도 문장 분리 리소스가 모두 설치되지 않을 수 있으며, 첫 번역 때 내려받을 수 있습니다. 연결된 상태에서 시험 문장을 번역해 보십시오. 이 페이지의 내용은 개발사의 설명이며 PromptQuorum은 이 도구를 테스트하지 않았습니다.
+- MIT(README는 CC0도 제공), 오픈 소스
+- 색인에 언어 쌍 패키지 100개, 그중 98개가 영어와의 번역
+- 방향당 약 65–196 MB(영어 조합 10개 확인)
+- 프로젝트는 Argos Open Tech라는 이름으로 공개됩니다. Argos Translate를 기반으로 만든 웹 앱과 API인 LibreTranslate는 자체 저장소를 가진 다른 프로젝트이며 별도의 리뷰가 있습니다. README에 따르면 개발사는 사용자의 데이터로 학습시킨 맞춤 언어 모델도 언어당 1,000달러(협의 가능)에 판매합니다. 이 리뷰는 웹사이트, 문서, PyPI, GitHub에 근거하며 직접 테스트하지 않았으므로 번역 품질과 속도는 평가하지 않습니다.
+- `argos-translate --from-lang en --to-lang de "Hello World!"`를 실행합니다. README는 “Hallo Welt!”라는 결과를 보여 줍니다.
+- `ARGOS_CHUNK_TYPE=MINISBD`를 설정하고 연결된 상태에서 시험 문장을 번역한 뒤, 네트워크를 끊고 새 프로세스에서 다시 번역합니다.
+- **`argospm` 도구로 언어 패키지를 검색하고, 목록을 보고, 삭제할 수도 있습니다.** 아래 명령은 문서와 README에서 가져왔습니다.
+- `argospm search --from-lang en --to-lang es`는 색인에서 언어 쌍을 찾고, `argospm list`는 설치된 패키지를 보여 줍니다.
+- `argospm remove translate-en_es`는 패키지를 삭제합니다. `argospm install translate`는 모든 패키지를 설치하므로 많은 대역폭과 저장 공간이 필요합니다.
+- 파이프로 텍스트를 전달할 수 있습니다: `echo "Text to translate" | argos-translate --from-lang en --to-lang es`.
+- 기본적으로 데이터는 `~/.local/share/argos-translate`, 캐시는 `~/.local/cache/argos-translate`에 저장되며 `ARGOS_PACKAGES_DIR`로 패키지 폴더를 바꿀 수 있습니다.
+- `pip uninstall argostranslate`는 라이브러리를 제거합니다. 모델과 캐시까지 지우려면 두 폴더를 따로 삭제해야 합니다.
+- GUI는 `argos-translate-gui`로 실행하며, 언어 쌍을 내려받거나 `.argosmodel` 파일을 가져오는 패키지 관리자가 있습니다.
+- **언어 방향마다 따로 내려받으므로 필요한 저장 공간은 설치하는 언어 쌍 수에 따라 달라집니다.** 패키지 색인에는 아랍어, 중국어, 일본어, 한국어, 독일어, 포르투갈어를 포함해 50개 언어 코드를 다루는 패키지 100개가 있습니다. PromptQuorum이 확인한 영어 조합 10개의 파일 크기는 약 65~196 MB였으며, 번역 품질은 측정하지 않았습니다.
+- **문서에 따르면 Argos Translate는 기본 제공자를 사용할 때 로컬에서 번역하므로, 설정을 마치면 번역할 텍스트가 컴퓨터 밖으로 나갈 필요가 없을 것입니다.** 네트워크는 pip, `argospm`의 색인 및 패키지 다운로드, 그리고 경우에 따라 첫 사용 시의 문장 분리에 쓰입니다. 문서에는 선택 가능한 원격 제공자(LibreTranslate 또는 OpenAI)도 있지만 기본적으로 꺼져 있으며 오프라인이 아닙니다. PyPI 1.11.0은 Stanza를 필수로 요구합니다. PromptQuorum은 네트워크 트래픽을 확인하지
+- 소프트웨어는 MIT 라이선스로 무료입니다(README는 CC0도 선택지로 제시합니다). 프로젝트는 후원을 받으며 README에 스폰서를 표기합니다. PromptQuorum은 개별 언어 패키지의 라이선스를 확인하지 않았습니다.
+- 2026년 2월 이후 새 PyPI 릴리스가 없으며, PyPI의 GUI 릴리스는 2023년 것입니다.
+- 디렉터리의 관련 번역 도구입니다. Argos Translate를 기반으로 한 웹 앱 겸 API인 LibreTranslate, iPhone 앱, 도서 번역 파이프라인, 자막 앱이 있습니다.
+- [LibreTranslate](/ko/power-local-llm/libretranslate-review)
+- Argos Translate 기반이며 라이브러리가 아닌 서버로 실행
+- **아무 준비 없이 바로 오프라인으로 쓰려는 사용자.** 첫 사용 때 문장 분리 데이터를 내려받을 수 있으므로 연결된 상태에서 준비해야 합니다.
+- README는 오프라인 번역 라이브러리라고 설명하며 번역에는 설치한 언어 패키지를 사용합니다. 라이브러리 설치와 패키지 다운로드에는 연결이 필요하고, 문서에 따르면 첫 사용 때 문장 분리 데이터를 내려받을 수 있습니다. `ARGOS_CHUNK_TYPE=MINISBD`를 설정해 연결 상태에서 시험한 뒤 오프라인에서 반복해 보십시오. PromptQuorum은 테스트하지 않았습니다.
+- README에 따르면 LibreTranslate는 Argos Translate를 기반으로 만든 웹 앱과 API입니다. Argos Translate는 명령줄과 Python API를 갖춘 번역 라이브러리 자체이며, LibreTranslate는 별도 프로젝트이며 따로 리뷰가 있습니다.
+- 있지만 별도 패키지인 argostranslategui이며 `argos-translate-gui`로 실행합니다. PyPI 최신 릴리스는 2023년이고, 저장소의 마지막 수정은 2026년 11월 14일입니다. 기본 라이브러리는 Python과 명령줄용입니다.
+- Windows용 Argos Translate를 내려받을 수 있습니까?
+- 확인한 출처에는 Windows 설치 프로그램이 없습니다. Windows에서는 Python을 설치한 뒤 `pip install argostranslate`를 실행합니다. CTranslate2는 Windows(amd64) 빌드를 제공합니다. 그래픽 창을 원하면 별도 패키지 `argostranslategui`가 필요합니다.
+- Argos Translate에는 저장 공간이 얼마나 필요합니까?
+- 언어 쌍에 따라 다릅니다. PromptQuorum이 확인한 영어 조합 10개의 파일은 각각 약 65~196 MB였으며, Python과 의존성 공간이 추가로 필요합니다. 양방향이면 패키지 두 개입니다.
+- Argos Translate는 LLM을 사용합니까?
+- 기본적으로는 아닙니다. README에 따르면 CTranslate2로 실행하는 OpenNMT 신경망 번역 모델을 사용합니다. 문서에는 선택 가능한 OpenAI 제공자도 있으나 텍스트를 원격 서비스로 보내며, 오프라인 사용에는 필요하지 않습니다.
+- Argos Translate는 어떻게 삭제합니까?
+- `pip uninstall argostranslate`를 실행합니다. 모델과 캐시는 기본적으로 `~/.local/share/argos-translate`와 `~/.local/cache/argos-translate`에 남으므로 필요 없으면 두 폴더를 삭제하십시오.
+- 주의할 점은 범위와 설정입니다. 설치 프로그램이 없고, GUI는 별도이며, 언어 방향마다 따로 내려받아야 합니다. 저장소에는 더 최근 커밋이 있지만 PyPI 릴리스는 2026년 2월이며, 품질과 개인정보 보호에 관한 설명은 PromptQuorum이 확인하지 못했습니다. 무언가를 구축하기 전에 짧은 글로 언어 쌍 하나를 시험해 보십시오.
+- [오프라인 사용 및 문제 해결](https://argos-translate.readthedocs.io/en/latest/source/troubleshooting.html) — 첫 사용 때 추가로 내려받을 수 있는 항목.
+- [LibreTranslate 리뷰](/ko/power-local-llm/libretranslate-review) — Argos Translate 기반의 웹 앱과 API.
