@@ -57,7 +57,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/hyperfield/ai-file-sorter/releases',
   },
   verdict: 'Best for people with cluttered Downloads, scan, screenshot or archive folders who want AI-proposed folders and file names they can review, dry-run and undo, with a local model by default; limited by undocumented RAM needs for the local models, no OCR for scanned PDFs, unsigned macOS builds, a one-sentence privacy statement, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-10-28',
-  lastUpstreamUpdate: '2026-10-19', // GitHub API pushed_at 2026-10-19T09:24Z; latest release v1.9.2 published 2026-08-14 (newest default-branch commit 2026-09-18)
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-08', // GitHub release v2.1.2, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/hyperfield/ai-file-sorter',
 }

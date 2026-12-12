@@ -247,9 +247,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "kilo-code-review",
-        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
-        "url": "/power-local-llm/kilo-code-review",
+        "slug": "gpustack-review",
+        "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
+        "url": "/power-local-llm/gpustack-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -363,6 +363,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gpustack-review",
+        "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
+        "url": "/power-local-llm/gpustack-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vllm-explained",
         "title": "vLLM Explained: High-Throughput LLM Serving with PagedAttention (2026)",
         "url": "/power-local-llm/vllm-explained",
@@ -375,14 +383,6 @@
         "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
         "url": "/power-local-llm/dynamo-review",
         "dateModified": "2026-09-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gpustack-review",
-        "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
-        "url": "/power-local-llm/gpustack-review",
-        "dateModified": "2026-09-12",
         "tier": "about"
       },
       {
@@ -535,6 +535,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gpustack-review",
+        "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
+        "url": "/power-local-llm/gpustack-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kilo-code-review",
         "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
         "url": "/power-local-llm/kilo-code-review",
@@ -571,14 +579,6 @@
         "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
         "url": "/power-local-llm/dynamo-review",
         "dateModified": "2026-09-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gpustack-review",
-        "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
-        "url": "/power-local-llm/gpustack-review",
-        "dateModified": "2026-09-12",
         "tier": "about"
       },
       {
@@ -791,6 +791,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "mlx-serve-review",
+        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
+        "url": "/power-local-llm/mlx-serve-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "omlx-review",
         "title": "oMLX Review: Apple Silicon Inference Server With SSD Caching",
         "url": "/power-local-llm/omlx-review",
@@ -819,14 +827,6 @@
         "title": "Unsloth Review: Free Fine-Tuning for LLMs, Images & Audio",
         "url": "/power-local-llm/unsloth-review",
         "dateModified": "2026-10-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mlx-serve-review",
-        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
-        "url": "/power-local-llm/mlx-serve-review",
-        "dateModified": "2026-09-19",
         "tier": "about"
       },
       {
@@ -1205,6 +1205,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "chat-with-1000-pdfs-locally",
         "title": "Chat With 1000+ PDFs Locally: Scaling RAG Beyond Toy Examples",
         "url": "/power-local-llm/chat-with-1000-pdfs-locally",
@@ -1257,14 +1265,6 @@
         "title": "Open WebUI in 2026: The Self-Hosted ChatGPT Interface for Ollama and Any AI Model",
         "url": "/local-llms/open-webui-review",
         "dateModified": "2026-11-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-mac",
-        "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
-        "url": "/power-local-llm/best-local-llm-apps-mac",
-        "dateModified": "2026-11-13",
         "tier": "about"
       }
     ],
@@ -1636,8 +1636,16 @@
         "slug": "nanobot-review",
         "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
         "url": "/power-local-llm/nanobot-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "goose-review",
+        "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
+        "url": "/power-local-llm/goose-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -1645,14 +1653,6 @@
         "title": "Phone Harness Review: Let a Coding Agent Use Your iPhone or Android Phone",
         "url": "/power-local-llm/phone-harness-review",
         "dateModified": "2026-11-08",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "goose-review",
-        "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
-        "url": "/power-local-llm/goose-review",
-        "dateModified": "2026-10-30",
         "tier": "mentioned"
       },
       {
@@ -2876,7 +2876,7 @@
         "slug": "cline-review",
         "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
         "url": "/power-local-llm/cline-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -3051,6 +3051,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cline-review",
+        "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
+        "url": "/power-local-llm/cline-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "zed-review",
         "title": "Zed Review: The Rust-Based Editor With Local AI Support",
         "url": "/power-local-llm/zed-review",
@@ -3071,14 +3079,6 @@
         "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
         "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
         "dateModified": "2026-11-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "solomd-review",
-        "title": "SoloMD Review: Free Markdown Notes App with AI Chat for Local Models and MCP",
-        "url": "/power-local-llm/solomd-review",
-        "dateModified": "2026-11-18",
         "tier": "mentioned"
       }
     ],
@@ -3243,18 +3243,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "atomic-chat-review",
-        "title": "Atomic Chat Review: Local AI, Agents, and API",
-        "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-11-11",
+        "slug": "goose-review",
+        "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
+        "url": "/power-local-llm/goose-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "goose-review",
-        "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
-        "url": "/power-local-llm/goose-review",
-        "dateModified": "2026-10-30",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-11-11",
         "tier": "about"
       },
       {
@@ -3569,6 +3569,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "anythingllm-review",
         "title": "AnythingLLM Review: Open-Source RAG and Document Chat",
         "url": "/power-local-llm/anythingllm-review",
@@ -3605,14 +3613,6 @@
         "title": "Onyx Review: Self-Hosted Enterprise Search and RAG (Formerly Danswer)",
         "url": "/power-local-llm/onyx-review",
         "dateModified": "2026-09-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "anythingllm-mobile-review",
-        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
-        "url": "/power-local-llm/anythingllm-mobile-review",
-        "dateModified": "2026-09-06",
         "tier": "about"
       },
       {
@@ -3741,6 +3741,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "siyuan-review",
+        "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
+        "url": "/power-local-llm/siyuan-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "odysseus-review",
         "title": "Odysseus Review: The Self-Hosted AI Workspace",
         "url": "/power-local-llm/odysseus-review",
@@ -3761,14 +3769,6 @@
         "title": "Cognira Review: A Self-Learning AI Assistant With a Local Binary and Private Memory",
         "url": "/power-local-llm/cognira-review",
         "dateModified": "2026-10-05",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agentic-inbox-review",
-        "title": "Agentic Inbox Review: A Self-Hosted Email Client With an AI Agent",
-        "url": "/power-local-llm/agentic-inbox-review",
-        "dateModified": "2026-09-19",
         "tier": "mentioned"
       }
     ],
@@ -4387,18 +4387,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "autonomous-local-agents-actually-work",
-        "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
-        "url": "/power-local-llm/autonomous-local-agents-actually-work",
-        "dateModified": "2026-11-20",
+        "slug": "nanobot-review",
+        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
+        "url": "/power-local-llm/nanobot-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "nanobot-review",
-        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-        "url": "/power-local-llm/nanobot-review",
-        "dateModified": "2026-10-30",
+        "slug": "autonomous-local-agents-actually-work",
+        "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
+        "url": "/power-local-llm/autonomous-local-agents-actually-work",
+        "dateModified": "2026-11-20",
         "tier": "about"
       },
       {
@@ -6151,6 +6151,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "google-ai-edge-gallery-review",
         "title": "Google AI Edge Gallery Review: Gemma 4 On-Device Chat for iPhone",
         "url": "/power-local-llm/google-ai-edge-gallery-review",
@@ -6212,14 +6220,6 @@
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
         "dateModified": "2026-11-17",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-11-13",
-        "tier": "about"
       }
     ],
     "totalCount": 56,
@@ -6270,6 +6270,14 @@
         "slug": "private-llm-review",
         "title": "Private LLM Review: On-Device AI Chat for iPhone, iPad, and Mac",
         "url": "/power-local-llm/private-llm-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -6334,14 +6342,6 @@
         "slug": "ai-on-device-review",
         "title": "AI on Device Review: A $4.99 Apple Intelligence-Only App",
         "url": "/power-local-llm/ai-on-device-review",
-        "dateModified": "2026-09-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "noema-review",
-        "title": "Noema Review: Multi-Format Local AI for iPhone, iPad, and Mac",
-        "url": "/power-local-llm/noema-review",
         "dateModified": "2026-09-12",
         "tier": "about"
       }
@@ -6752,7 +6752,7 @@
         "slug": "anythingllm-mobile-review",
         "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
         "url": "/power-local-llm/anythingllm-mobile-review",
-        "dateModified": "2026-09-06",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -7987,18 +7987,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "blinko-review",
-        "title": "Blinko Review: Self-Hosted AI Notes with RAG Search",
-        "url": "/power-local-llm/blinko-review",
-        "dateModified": "2026-09-19",
+        "slug": "siyuan-review",
+        "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
+        "url": "/power-local-llm/siyuan-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "siyuan-review",
-        "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
-        "url": "/power-local-llm/siyuan-review",
-        "dateModified": "2026-09-18",
+        "slug": "blinko-review",
+        "title": "Blinko Review: Self-Hosted AI Notes with RAG Search",
+        "url": "/power-local-llm/blinko-review",
+        "dateModified": "2026-09-19",
         "tier": "mentioned"
       },
       {
@@ -8462,7 +8462,7 @@
         "slug": "goose-review",
         "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
         "url": "/power-local-llm/goose-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -9188,7 +9188,7 @@
         "slug": "gpustack-review",
         "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
         "url": "/power-local-llm/gpustack-review",
-        "dateModified": "2026-09-12",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -9471,6 +9471,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gpustack-review",
+        "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
+        "url": "/power-local-llm/gpustack-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "amd-gaia-review",
         "title": "AMD GAIA Review: NPU-Accelerated Local AI Agents",
         "url": "/power-local-llm/amd-gaia-review",
@@ -9482,14 +9490,6 @@
         "slug": "foundry-local-review",
         "title": "Foundry Local Review: Microsoft's On-Device AI Runtime",
         "url": "/power-local-llm/foundry-local-review",
-        "dateModified": "2026-09-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gpustack-review",
-        "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
-        "url": "/power-local-llm/gpustack-review",
         "dateModified": "2026-09-12",
         "tier": "mentioned"
       },
@@ -10130,7 +10130,7 @@
         "slug": "nanobot-review",
         "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
         "url": "/power-local-llm/nanobot-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10697,6 +10697,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "khoj-ai-second-brain-review",
         "title": "Khoj Review: Self-Hosted AI Second Brain, No Cloud Left",
         "url": "/power-local-llm/khoj-ai-second-brain-review",
@@ -10749,14 +10757,6 @@
         "title": "DiffusionBear Review: Free Local Image Studio for Apple Silicon Macs",
         "url": "/power-local-llm/diffusionbear-review",
         "dateModified": "2026-12-07",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pocketbot-review",
-        "title": "Pocketbot Review: Private AI Chat on iPhone and iPad",
-        "url": "/power-local-llm/pocketbot-review",
-        "dateModified": "2026-12-05",
         "tier": "mentioned"
       }
     ],
@@ -11572,7 +11572,7 @@
         "slug": "cline-review",
         "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
         "url": "/power-local-llm/cline-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -12379,6 +12379,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "siyuan-review",
+        "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
+        "url": "/power-local-llm/siyuan-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -12391,14 +12399,6 @@
         "title": "Logseq and Joplin With Local LLMs: Smart Notes Without Cloud Sync (2026)",
         "url": "/power-local-llm/local-llm-with-logseq-and-joplin",
         "dateModified": "2026-10-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "siyuan-review",
-        "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
-        "url": "/power-local-llm/siyuan-review",
-        "dateModified": "2026-09-18",
         "tier": "about"
       },
       {
@@ -13466,7 +13466,7 @@
         "slug": "gpustack-review",
         "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
         "url": "/power-local-llm/gpustack-review",
-        "dateModified": "2026-09-12",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -14325,18 +14325,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
-        "dateModified": "2026-11-20",
+        "slug": "mlx-serve-review",
+        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
+        "url": "/power-local-llm/mlx-serve-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlx-serve-review",
-        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
-        "url": "/power-local-llm/mlx-serve-review",
-        "dateModified": "2026-09-19",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -14540,7 +14540,7 @@
         "slug": "mlx-serve-review",
         "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
         "url": "/power-local-llm/mlx-serve-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -14691,17 +14691,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "claude-code-local-review",
-        "title": "claude-code-local Review: Run Claude Code on a Local Model",
-        "url": "/power-local-llm/claude-code-local-review",
-        "dateModified": "2026-09-19",
+        "slug": "mlx-serve-review",
+        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
+        "url": "/power-local-llm/mlx-serve-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlx-serve-review",
-        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
-        "url": "/power-local-llm/mlx-serve-review",
+        "slug": "claude-code-local-review",
+        "title": "claude-code-local Review: Run Claude Code on a Local Model",
+        "url": "/power-local-llm/claude-code-local-review",
         "dateModified": "2026-09-19",
         "tier": "mentioned"
       },
@@ -14851,6 +14851,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-file-sorter-review",
+        "title": "AI File Sorter Review: Local AI That Renames and Sorts Files",
+        "url": "/power-local-llm/ai-file-sorter-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "anarlog-review",
         "title": "Anarlog Review: Open-Source AI Meeting Notes, Formerly Hyprnote",
         "url": "/power-local-llm/anarlog-review",
@@ -14859,17 +14867,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chat-with-1000-pdfs-locally",
-        "title": "Chat With 1000+ PDFs Locally: Scaling RAG Beyond Toy Examples",
-        "url": "/power-local-llm/chat-with-1000-pdfs-locally",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -14994,7 +14994,7 @@
         "slug": "mlx-serve-review",
         "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
         "url": "/power-local-llm/mlx-serve-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -15146,7 +15146,7 @@
         "slug": "siyuan-review",
         "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
         "url": "/power-local-llm/siyuan-review",
-        "dateModified": "2026-09-18",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -16422,7 +16422,7 @@
         "slug": "ai-file-sorter-review",
         "title": "AI File Sorter Review: Local AI That Renames and Sorts Files",
         "url": "/power-local-llm/ai-file-sorter-review",
-        "dateModified": "2026-11-10",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],

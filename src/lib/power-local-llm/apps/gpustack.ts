@@ -42,6 +42,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, modelLibrary: true, headless: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-11-11', // GitHub release v2.3.1, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/gpustack/gpustack',
 }

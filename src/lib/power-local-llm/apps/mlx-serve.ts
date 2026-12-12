@@ -53,7 +53,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-09-20', version: 'v26.9.4', versionSourceUrl: 'https://github.com/ddalcu/mlx-serve/releases/tag/v26.9.4' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, appleSilicon: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-05', // GitHub release v26.12.2, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/ddalcu/mlx-serve',
 }

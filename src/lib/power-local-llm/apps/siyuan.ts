@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   reviewSlug: 'siyuan-review', // dedicated PromptQuorum review — added 2026-09-18
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { noteApp: 'SiYuan' },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-10', // GitHub release v3.9.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/siyuan-note/siyuan',
 }
