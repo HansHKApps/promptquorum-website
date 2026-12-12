@@ -43,8 +43,8 @@ export const app: ToolRecord = {
   // visualBuilder false — Onyx's own docs state it is explicitly "not a no-code agent builder"; agents/Actions are configured via instructions + OpenAPI specs, not drag-and-drop.
   // multiVector false — Vespa is a fixed, required part of the architecture; a GitHub issue requesting alternative vector DB support was closed "not planned" (github.com/onyx-dot-app/onyx/issues/1165).
   compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true, webSearch: true, privateDocs: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-03', // GitHub release v5.2.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/onyx-dot-app/onyx',
   reviewSlug: 'onyx-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }
