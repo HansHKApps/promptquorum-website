@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Model Comparisons',
     title: 'Best MoE Models for Local Coding?',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     seoTitle: 'Best MoE Models for Local Coding 2026 (16–32 GB)',
     metaDescription: 'gpt-oss-20b runs in 16 GB, Qwen3-Coder-30B-A3B in 24 GB, Qwen3.6-35B-A3B in 32 GB. Compare active parameters, Ollama sizes and SWE-bench scores.',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-en.webp',
@@ -117,6 +117,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Why does this page no longer feature Mixtral 8x22B or DeepSeek-V2?',
             a: 'Both are 2024 models that newer MoE releases have replaced for local coding. An earlier version of this page also gave wrong memory figures: Mixtral 8x22B has 141B total parameters (46.7B belongs to Mixtral 8x7B), and DeepSeek-V2 has 236B total parameters, far more than 16 GB can hold.',
           },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -147,7 +148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'gpt-oss-20b läuft mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Aktive Parameter, Ollama-Größen und SWE-bench im Vergleich.',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-de.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -245,6 +246,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Warum kommen Mixtral 8x22B und DeepSeek-V2 auf dieser Seite nicht mehr vor?',
             a: 'Beide stammen aus 2024 und wurden für lokales Coding von neueren MoE-Releases abgelöst. Eine frühere Version dieser Seite nannte zudem falsche Speicherwerte: Mixtral 8x22B hat 141B Gesamtparameter (46,7B gehören zu Mixtral 8x7B), DeepSeek-V2 hat 236B Gesamtparameter — weit mehr, als 16 GB fassen.',
           },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
         ],
       },
       relatedReading: {
@@ -275,7 +277,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'gpt-oss-20b tient dans 16 Go, Qwen3-Coder-30B-A3B dans 24 Go, Qwen3.6-35B-A3B dans 32 Go. Paramètres actifs, tailles Ollama et scores SWE-bench comparés.',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-fr.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -373,6 +375,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Pourquoi cette page ne présente-t-elle plus Mixtral 8x22B ni DeepSeek-V2 ?',
             a: 'Ce sont deux modèles de 2024, remplacés pour le codage local par des MoE plus récents. Une ancienne version de cette page donnait en outre des chiffres de mémoire erronés : Mixtral 8x22B compte 141B de paramètres au total (46,7B correspond à Mixtral 8x7B) et DeepSeek-V2 en compte 236B, bien plus que ce que 16 Go peuvent contenir.',
           },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -403,7 +406,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'gpt-oss-20bは16GB、Qwen3-Coder-30B-A3Bは24GB、Qwen3.6-35B-A3Bは32GBで動作。アクティブパラメータ、Ollamaのサイズ、SWE-benchを比較。',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-ja.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -501,6 +504,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'このページにMixtral 8x22BやDeepSeek-V2が載っていないのはなぜですか？',
             a: 'どちらも2024年のモデルで、ローカルコーディングではより新しいMoEに置き換わりました。以前のこのページにはメモリ値の誤りもありました。Mixtral 8x22Bの総パラメータは141Bで（46.7BはMixtral 8x7Bの値）、DeepSeek-V2は236Bと、16GBには収まりません。',
           },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -531,7 +535,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'gpt-oss-20b 可在 16GB 运行，Qwen3-Coder-30B-A3B 需 24GB，Qwen3.6-35B-A3B 需 32GB。对比激活参数、Ollama 体积与 SWE-bench 成绩。',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-zh.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -629,6 +633,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '为什么本页不再介绍 Mixtral 8x22B 和 DeepSeek-V2？',
             a: '二者都是 2024 年的模型，在本地编程场景已被更新的 MoE 取代。本页早期版本还给出了错误的内存数据：Mixtral 8x22B 总参数为 141B（46.7B 属于 Mixtral 8x7B），DeepSeek-V2 总参数为 236B，远超 16GB 所能容纳。',
           },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
         ],
       },
       relatedReading: {
@@ -659,7 +664,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'gpt-oss-20b cabe en 16 GB, Qwen3-Coder-30B-A3B en 24 GB y Qwen3.6-35B-A3B en 32 GB. Parámetros activos, tamaños en Ollama y SWE-bench comparados.',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-es.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -757,6 +762,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '¿Por qué esta página ya no presenta Mixtral 8x22B ni DeepSeek-V2?',
             a: 'Ambos son modelos de 2024 que los MoE más recientes han sustituido para coding local. Además, una versión anterior de esta página daba cifras de memoria erróneas: Mixtral 8x22B tiene 141B de parámetros totales (46,7B corresponde a Mixtral 8x7B) y DeepSeek-V2 tiene 236B, mucho más de lo que caben en 16 GB.',
           },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -787,7 +793,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'gpt-oss-20b roda em 16 GB, Qwen3-Coder-30B-A3B em 24 GB e Qwen3.6-35B-A3B em 32 GB. Parâmetros ativos, tamanhos no Ollama e SWE-bench comparados.',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-pt.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -885,6 +891,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Por que esta página não apresenta mais o Mixtral 8x22B nem o DeepSeek-V2?',
             a: 'Ambos são modelos de 2024, substituídos por MoE mais novos para programação local. Além disso, uma versão anterior desta página trazia valores de memória errados: o Mixtral 8x22B tem 141B de parâmetros no total (46,7B é do Mixtral 8x7B) e o DeepSeek-V2 tem 236B, muito mais do que cabe em 16 GB.',
           },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -915,7 +922,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'يعمل ⁨gpt-oss-20b⁩ بذاكرة ⁨16 GB⁩ و⁨Qwen3-Coder-30B-A3B⁩ بذاكرة ⁨24 GB⁩ و⁨Qwen3.6-35B-A3B⁩ بذاكرة ⁨32 GB.⁩ مقارنة المعاملات النشطة وأحجام ⁨Ollama⁩ ونتائج ⁨SWE-bench.⁩',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-ar.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -1013,6 +1020,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'لماذا لم تعد هذه الصفحة تعرض ⁨Mixtral 8x22B⁩ و⁨DeepSeek-V2⁩؟',
             a: 'كلاهما من نماذج ⁨2024⁩ وقد حلّت محلهما إصدارات ⁨MoE⁩ أحدث للبرمجة المحلية. كما تضمنت نسخة سابقة من هذه الصفحة أرقام ذاكرة خاطئة: إجمالي معاملات ⁨Mixtral 8x22B⁩ هو ⁨141B⁩ (الرقم ⁨46.7B⁩ يخص ⁨Mixtral 8x7B⁩)، وإجمالي ⁨DeepSeek-V2⁩ هو ⁨236B⁩، أي أكثر بكثير مما تتسع له ذاكرة ⁨16 GB.⁩',
           },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -1043,7 +1051,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'gpt-oss-20b는 16GB, Qwen3-Coder-30B-A3B는 24GB, Qwen3.6-35B-A3B는 32GB에서 실행됩니다. 활성 파라미터, Ollama 크기, SWE-bench를 비교합니다.',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-ko.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -1141,6 +1149,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '이 페이지에서 Mixtral 8x22B와 DeepSeek-V2를 더 이상 다루지 않는 이유는 무엇입니까?',
             a: '둘 다 2024년 모델로, 로컬 코딩에서는 더 새로운 MoE로 대체되었습니다. 이전 버전 페이지에는 잘못된 메모리 수치도 있었습니다. Mixtral 8x22B의 전체 파라미터는 141B이며(46.7B는 Mixtral 8x7B의 값), DeepSeek-V2는 236B로 16GB에 들어가지 않습니다.',
           },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {
