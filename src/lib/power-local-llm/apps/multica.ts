@@ -32,8 +32,8 @@ export const app: ToolRecord = {
     ar: 'مساحة عمل مستضافة ذاتيًا لتعيين ومتابعة ومراجعة عمل وكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCursor',
     ko: 'Claude Code, Cursor 같은 AI 코딩 에이전트의 작업을 배정·추적·검토하는 셀프호스팅 워크스페이스',
   },
-  lastVerifiedDate: '2026-09-14',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-11', // GitHub release v0.15.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/multica-ai/multica',
   reviewSlug: 'multica-review', // dedicated PromptQuorum review
 }
