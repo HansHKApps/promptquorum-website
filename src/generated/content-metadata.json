@@ -1726,7 +1726,7 @@
       "images": []
     },
     "enterprise-compliance-local-llms": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -7645,7 +7645,7 @@
       "images": []
     },
     "dify-ai-workflow-builder-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,

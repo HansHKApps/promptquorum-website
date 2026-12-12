@@ -11839,7 +11839,7 @@
     "title": "Prompt Engineering lokale LLMs 2026: Templates & Sampling",
     "excerpt": "Prompt Engineering für lokale LLMs: Chat-Templates, System-Prompts, Thinking-Modus, JSON-Ausgabe und Sampling-Werte laut Ollama- und Modellkarten-Doku.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/prompt-engineering-for-local-models",
     "cluster": "local-llms"
   },
@@ -11848,7 +11848,7 @@
     "title": "Prompt engineering LLM locaux 2026 : templates, sampling",
     "excerpt": "Prompt engineering pour LLM locaux : templates de chat, prompts système, mode réflexion, sortie JSON et valeurs de sampling selon la doc Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/prompt-engineering-for-local-models",
     "cluster": "local-llms"
   },
@@ -11857,7 +11857,7 @@
     "title": "ローカルLLMプロンプト設計2026：テンプレートとサンプリング",
     "excerpt": "ローカルLLMのプロンプト設計：チャットテンプレート、システムプロンプト、思考モード、JSON出力、Ollamaとモデルカードのサンプリング値を整理。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/prompt-engineering-for-local-models",
     "cluster": "local-llms"
   },
@@ -11866,7 +11866,7 @@
     "title": "本地LLM提示词工程2026：聊天模板与采样参数设置",
     "excerpt": "本地LLM提示词工程：聊天模板、系统提示词、思考模式、JSON结构化输出，以及依据Ollama文档和模型卡整理的采样参数取值、常见错误与测试方法。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/prompt-engineering-for-local-models",
     "cluster": "local-llms"
   },
@@ -12559,7 +12559,7 @@
     "title": "Enterprise Compliance for Local LLMs: GDPR, EU AI Act, HIPAA and SOC 2",
     "excerpt": "What GDPR, the EU AI Act, HIPAA, LGPD, PIPL and SOC 2 ask of a local LLM deployment, with current EU AI Act dates. Not legal advice.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12568,7 +12568,7 @@
     "title": "Enterprise Compliance für lokale LLMs: DSGVO, EU-KI-Verordnung, HIPAA und SOC 2",
     "excerpt": "Was DSGVO, EU-KI-Verordnung, HIPAA, LGPD, PIPL und SOC 2 von lokalen LLMs verlangen, mit aktuellen Fristen der KI-Verordnung. Keine Rechtsberatung.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12577,7 +12577,7 @@
     "title": "Conformité en entreprise pour les LLM locaux : RGPD, règlement européen sur l'IA, HIPAA et SOC 2",
     "excerpt": "Ce que le RGPD, le règlement européen sur l'IA, HIPAA, la LGPD, la PIPL et SOC 2 demandent à un LLM local, avec les dates à jour. Pas un avis juridique.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12586,7 +12586,7 @@
     "title": "ローカルLLMのエンタープライズ・コンプライアンス:GDPR、EU AI法、HIPAA、SOC 2",
     "excerpt": "GDPR、EU AI法、HIPAA、LGPD、PIPL、SOC 2がローカルLLMに求めること。EU AI法の最新日程付き。法的助言ではありません。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12595,7 +12595,7 @@
     "title": "本地大模型的企业合规:GDPR、欧盟《人工智能法》、HIPAA 与 SOC 2",
     "excerpt": "GDPR、欧盟《人工智能法》、HIPAA、LGPD、PIPL 与 SOC 2 对本地大模型部署的要求,含最新适用日期。不构成法律意见。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12604,7 +12604,7 @@
     "title": "Cumplimiento empresarial con LLMs locales: RGPD, Ley de IA de la UE, HIPAA y SOC 2",
     "excerpt": "Qué piden el RGPD, la Ley de IA de la UE, HIPAA, LGPD, PIPL y SOC 2 a un LLM local, con las fechas vigentes de la Ley de IA. No es asesoría legal.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12613,7 +12613,7 @@
     "title": "Conformidade empresarial com LLMs locais: LGPD, GDPR, Lei de IA da UE, HIPAA e SOC 2",
     "excerpt": "O que LGPD, GDPR, Lei de IA da UE, HIPAA, PIPL e SOC 2 pedem de um LLM local, com as datas vigentes da Lei de IA. Não é aconselhamento jurídico.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12622,7 +12622,7 @@
     "title": "الامتثال المؤسسي لنماذج LLM المحلية: GDPR وقانون الذكاء الاصطناعي الأوروبي وHIPAA وSOC 2",
     "excerpt": "ما تطلبه GDPR وقانون الذكاء الاصطناعي الأوروبي وHIPAA وLGPD وPIPL وSOC 2 من نشر LLM محلي، مع المواعيد الحالية. ليست استشارة قانونية.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -12631,7 +12631,7 @@
     "title": "로컬 LLM 기업 컴플라이언스: GDPR, EU AI법, HIPAA, SOC 2",
     "excerpt": "GDPR, EU AI법, HIPAA, LGPD, PIPL, SOC 2가 로컬 LLM 도입에 요구하는 사항과 최신 EU AI법 일정. 법률 자문이 아닙니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/enterprise-compliance-local-llms",
     "cluster": "local-llms"
   },
@@ -27868,7 +27868,7 @@
     "title": "Dify Review: Open-Source LLMOps Platform vs. LangChain, Flowise",
     "excerpt": "Dify review: LLMOps platform with visual workflows, RAG and agents. Self-host free, Cloud from $590/yr; modified Apache 2.0 limits multi-tenant SaaS.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27877,7 +27877,7 @@
     "title": "Dify-Rezension: Lizenz, Preise & Self-Hosting im Detail",
     "excerpt": "Dify im Test: LLMOps mit Workflows, RAG, Agenten. Self-Hosting gratis, Cloud ab 590 $/Jahr; modifiziertes Apache 2.0 begrenzt Multi-Tenant-SaaS.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27886,7 +27886,7 @@
     "title": "Dify : la plateforme LLMOps open source, licence et limites",
     "excerpt": "Test de Dify : LLMOps avec workflows, RAG et agents. Auto-hébergement gratuit, Cloud dès 590 $/an ; Apache 2.0 modifiée limitant le SaaS multi-tenant.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27895,7 +27895,7 @@
     "title": "Difyのライセンス徹底解説：OSSのLLMOps基盤",
     "excerpt": "Dify徹底評価：ビジュアルワークフロー・RAG・エージェントを備えたLLMOps基盤。セルフホストは無料、Cloudは年590ドルから。修正版Apache 2.0がマルチテナントSaaSを制限。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27904,7 +27904,7 @@
     "title": "Dify 深度评测：开源 LLMOps 平台的许可证真相",
     "excerpt": "Dify 评测：集可视化工作流、RAG 与智能体于一体的 LLMOps 平台。自托管免费，云版每年 590 美元起；修改版 Apache 2.0 限制多租户 SaaS。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27913,7 +27913,7 @@
     "title": "Dify a fondo: plataforma LLMOps open source vs. Flowise",
     "excerpt": "Reseña de Dify: LLMOps con workflows, RAG y agentes. Autoalojamiento gratis, Cloud desde $590/año; Apache 2.0 modificada limita el SaaS multiusuario.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27922,7 +27922,7 @@
     "title": "Dify: a plataforma LLMOps open source e sua licença real",
     "excerpt": "Análise do Dify: LLMOps com workflows, RAG e agentes. Self-hosting grátis, Cloud desde US$ 590/ano; Apache 2.0 modificada limita SaaS multiusuário.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27931,7 +27931,7 @@
     "title": "Dify: منصة LLMOps مفتوحة المصدر ورخصتها الحقيقية",
     "excerpt": "مراجعة Dify: منصة LLMOps بسير عمل وRAG ووكلاء. استضافة ذاتية مجانية وCloud من 590$ سنويًا؛ رخصة Apache 2.0 المعدّلة تقيّد SaaS متعدد المستأجرين.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -27940,7 +27940,7 @@
     "title": "Dify 라이선스 완전 정리: 오픈소스 LLMOps 플랫폼",
     "excerpt": "Dify 리뷰: 비주얼 워크플로, RAG, 에이전트를 갖춘 LLMOps 플랫폼. 셀프 호스팅은 무료, Cloud는 연 590달러부터이며 수정된 Apache 2.0이 멀티테넌트 SaaS를 제한합니다.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/dify-ai-workflow-builder-review",
     "cluster": "power-local-llm"
   },
@@ -67915,10 +67915,10 @@
   },
   {
     "lang": "zh",
-    "title": "2026年下载AI模型最佳VPN",
-    "excerpt": "比较5款用于下载AI模型的VPN：ProtonVPN、Mullvad、NordVPN、Surfshark和ExpressVPN的审计情况、服务器数量、价格，以及使用前必须了解的当地法律限制。",
+    "title": "2026年AI模型下载与VPN：审计、价格与当地法律",
+    "excerpt": "下载AI模型是否需要VPN？对比ProtonVPN、Mullvad、NordVPN、Surfshark和ExpressVPN的公开审计、服务器数量与价格，并说明使用前必须了解的当地法律限制。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/best-vpn-downloading-ai-models",
     "cluster": "prompt-bites"
   },
