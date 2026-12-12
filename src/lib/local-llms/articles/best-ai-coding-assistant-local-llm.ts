@@ -317,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy-enterprise',
         title: 'Privacy & Enterprise Considerations',
         image: '/images/best-ai-coding-assistant-local-llm-privacy-en.svg',
-        imageCaption: 'Data flow comparison: local-model setups such as Cline or Continue.dev (inference stays on machine), Cursor hybrid (queries to Cursor), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). GDPR/HIPAA compliance requires local or self-hosted only.',
+        imageCaption: 'Data flow comparison: local-model setups such as Cline or Continue.dev (inference stays on machine), Cursor hybrid (queries to Cursor), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). Local or self-hosted setups limit what leaves your machine, but do not by themselves establish GDPR or HIPAA compliance.',
         content: 'Understanding what each tool sends to servers is critical for regulated work.',
         items: [
           '**Continue.dev (cloud models mode, while it was maintained).** Only what you explicitly send in chat/completion; telemetry was optional and disclosed. The project is now read-only, so it receives no privacy or security fixes.',
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy-enterprise',
         title: 'Privacidad y consideraciones enterprise',
         image: '/images/best-ai-coding-assistant-local-llm-privacy-es.svg',
-        imageCaption: 'Comparación del flujo de datos: configuraciones con modelos locales como Cline o Continue.dev (la inferencia permanece en la máquina), Cursor híbrido (consultas a Cursor), Sourcegraph Cody nube (contexto de código a Sourcegraph), Tabnine self-hosted (tu infraestructura), GitHub Copilot (código a Microsoft), Windsurf híbrido (opcional). El cumplimiento GDPR/HIPAA requiere únicamente local o self-hosted.',
+        imageCaption: 'Comparación del flujo de datos: configuraciones con modelos locales como Cline o Continue.dev (la inferencia permanece en la máquina), Cursor híbrido (consultas a Cursor), Sourcegraph Cody nube (contexto de código a Sourcegraph), Tabnine self-hosted (tu infraestructura), GitHub Copilot (código a Microsoft), Windsurf híbrido (opcional). Las configuraciones locales o self-hosted limitan lo que sale de tu equipo, pero por sí solas no garantizan el cumplimiento de GDPR o HIPAA.',
         content: 'Entender qué envía cada herramienta a los servidores es crítico para el trabajo en entornos regulados.',
         items: [
           '**Continue.dev (modo modelos en la nube, mientras se mantuvo).** Solo lo que envías explícitamente en el chat/completado; la telemetría era opcional y estaba divulgada. El proyecto ahora es de solo lectura, así que no recibe correcciones de privacidad ni de seguridad.',
@@ -1073,7 +1073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy-enterprise',
         title: 'اعتبارات الخصوصية والمؤسسات',
         image: '/images/best-ai-coding-assistant-local-llm-privacy-es.svg',
-        imageCaption: 'مقارنة تدفق البيانات: إعدادات النماذج المحلية مثل Cline أو Continue.dev (يبقى الاستدلال على الجهاز)، Cursor هجين (استعلامات إلى Cursor)، Sourcegraph Cody سحابي (سياق الكود إلى Sourcegraph)، Tabnine استضافة ذاتية (بنيتك التحتية)، GitHub Copilot (كود إلى Microsoft)، Windsurf هجين (اختياري). يتطلب امتثال GDPR/HIPAA محليًا أو استضافة ذاتية فقط.',
+        imageCaption: 'مقارنة تدفق البيانات: إعدادات النماذج المحلية مثل Cline أو Continue.dev (يبقى الاستدلال على الجهاز)، Cursor هجين (استعلامات إلى Cursor)، Sourcegraph Cody سحابي (سياق الكود إلى Sourcegraph)، Tabnine استضافة ذاتية (بنيتك التحتية)، GitHub Copilot (كود إلى Microsoft)، Windsurf هجين (اختياري). تحدّ الإعدادات المحلية أو ذاتية الاستضافة مما يغادر جهازك، لكنها لا تكفي وحدها لضمان الامتثال لـ GDPR أو HIPAA.',
         content: 'فهم ما ترسله كل أداة إلى الخوادم أمر حاسم للعمل في البيئات المنظَّمة.',
         items: [
           '**Continue.dev (وضع النماذج السحابية، حين كان يُصان).** فقط ما ترسله صراحةً في الدردشة/الإكمال؛ وكان القياس عن بُعد اختياريًا ومُفصَحًا عنه. المشروع الآن للقراءة فقط، فلا يتلقى إصلاحات للخصوصية أو الأمان.',
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '🔒 MELHOR PARA PRIVACIDADE / LGPD: Tabnine',
-            text: 'Por que: US$ 39/usuário/mês ou opção self-hosted (empresas). Treinado apenas com código sob licenças permissivas. Certificado SOC 2 Type 2. Melhor opção quando conformidade com LGPD não é negociável.',
+            text: 'Por que: US$ 39/usuário/mês ou opção self-hosted (empresas). Treinado apenas com código sob licenças permissivas. Certificado SOC 2 Type 2. Uma opção a avaliar quando a LGPD é um requisito; a conformidade depende da sua configuração e dos seus processos.',
           },
           { type: '🚀 ESTRELA EM ASCENSÃO: Devin Desktop (antigo Windsurf)', text: 'Por quê: existe um nível gratuito e o Pro custa US$ 20/mês. O Windsurf agora redireciona para o Devin Desktop em devin.ai, cuja página de produto cita Ollama e LM Studio para modelos locais. Produto mais novo, então espere mudanças.' },
         ],
@@ -1272,7 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Funciona offline e em redes air-gapped',
           'Sem ida e volta de rede até um serviço na nuvem',
           'Sem limites de tokens nem throttling de uso',
-          'Conformidade com LGPD: nenhum dado de código enviado a terceiros',
+          'Ajuda na LGPD: com modelo local, o código não precisa ser enviado a terceiros',
         ],
       },
       comparisonTableSection: {
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**1. Gratuito, totalmente local, privacidade em primeiro lugar → Cline + Ollama.** Sem custo de licença, open source, mantido ativamente. Funciona como agente e não como autocompletar inline; combine com um modelo que caiba no seu hardware.',
           '**2. Melhor UX de autocompletar, disposto a pagar → Cursor (a partir de US$ 8/mês).** Qualidade excepcional, IDE rápido, LLM local como fallback.',
           '**3. Equipe de 5+ desenvolvedores → Sourcegraph Cody (US$ 59/usuário/mês).** Contexto de repositório, administração de equipe, conformidade.',
-          '**4. Conformidade estrita de privacidade (saúde, finanças, defesa, LGPD) → Tabnine self-hosted (preço enterprise).** Única opção para requisitos verdadeiramente air-gapped.',
+          '**4. Conformidade estrita de privacidade (saúde, finanças, defesa, LGPD) → Tabnine self-hosted (preço enterprise).** Uma opção para requisitos air-gapped.',
           '**5. Alternativa ao GitHub Copilot → Cline (gratuito) ou Cursor (a partir de US$ 8/mês).** Ambos são mantidos e suportam LLMs locais; só o Cursor oferece autocompletar inline refinado.',
         ],
       },
@@ -1418,7 +1418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "Existe uma alternativa ao Continue.dev com manutenção ativa?", a: "O [repositório do Continue](https://github.com/continuedev/continue) informa que não é mais mantido ativamente e é somente leitura. O [Cline](https://github.com/cline/cline) usa a licença Apache-2.0, publicou a v4.1.28 em 26 de novembro de 2026, e sua [documentação do Ollama](https://docs.cline.bot/provider-config/ollama) descreve o uso com modelos locais via Ollama ou LM Studio. A PromptQuorum não testou o Cline com os modelos deste guia." },
           { q: 'Qual assistente de código IA funciona melhor com LLMs locais?', a: 'O Cline é a opção gratuita mantida ativamente, com suporte documentado a Ollama e LM Studio ([documentação do Cline](https://docs.cline.bot/provider-config/ollama)). O Continue.dev foi construído em torno de LLMs locais, mas está somente leitura e não é mais mantido, então não recebe correções. O Cursor chega a modelos locais por um endpoint personalizado compatível com OpenAI.' },
           { q: 'O Continue.dev funciona com Ollama em português?', a: 'Sim. O Continue.dev funciona com qualquer modelo Ollama, incluindo modelos com suporte em português como Qwen3 8B e Llama 3.1 8B. A interface do IDE permanece em inglês, mas as sugestões de código podem ser geradas em português.' },
-          { q: 'Qual assistente de código é melhor para conformidade com a LGPD?', a: 'Tabnine com opção self-hosted é a melhor escolha para conformidade com a LGPD. Continue.dev com LLMs locais também garante que nenhum código saia da organização. Evite ferramentas cloud-only para código que contém dados pessoais.' },
+          { q: 'Qual assistente de código é melhor para conformidade com a LGPD?', a: 'Nenhuma ferramenta garante sozinha a conformidade com a LGPD. O Tabnine self-hosted e o Continue.dev com LLMs locais podem manter o código dentro da organização, se não houver serviços em nuvem ativos. Avalie ferramentas somente em nuvem com cuidado quando o código contiver dados pessoais e consulte o seu encarregado de dados.' },
           { q: 'O Cursor suporta LLMs locais?', a: 'Sim, via configuração de endpoint OpenAI personalizado. Configure o Ollama como backend e aponte o Cursor para localhost:11434. Não é tão simples quanto o Continue.dev, mas funciona bem.' },
           { q: 'Cline vs Cursor: qual é melhor para uma startup brasileira?', a: 'O Cline é gratuito e open source (Apache 2.0), sem custo de licença por desenvolvedor, e roda com um modelo local via Ollama. O Cursor, a partir de US$ 8/mês, oferece autocompletar inline refinado e modelos em nuvem. Para dados sensíveis sob a LGPD, a execução local reduz o envio de código a terceiros.' },
           { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
@@ -1759,7 +1759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy-enterprise',
         title: 'Datenschutz & Enterprise Überlegungen',
         image: '/images/ai-coding-assistant-privacy-flow-en.svg',
-        imageCaption: 'Datenfluss-Vergleich: Setups mit lokalen Modellen wie Cline oder Continue.dev (Inferenz bleibt auf der Maschine), Cursor Hybrid (Anfragen zu Cursor), Sourcegraph Cody Cloud (Code-Kontext zu Sourcegraph), Tabnine Self-Hosted (Ihre Infrastruktur), GitHub Copilot (Code zu Microsoft), Windsurf Hybrid (optional). GDPR/HIPAA-Compliance erfordert nur lokal oder Self-Hosted.',
+        imageCaption: 'Datenfluss-Vergleich: Setups mit lokalen Modellen wie Cline oder Continue.dev (Inferenz bleibt auf der Maschine), Cursor Hybrid (Anfragen zu Cursor), Sourcegraph Cody Cloud (Code-Kontext zu Sourcegraph), Tabnine Self-Hosted (Ihre Infrastruktur), GitHub Copilot (Code zu Microsoft), Windsurf Hybrid (optional). Lokale oder selbst gehostete Setups begrenzen, was Ihren Rechner verlässt, stellen aber allein keine DSGVO- oder HIPAA-Konformität her.',
         content: 'Das zu verstehen, was jedes Tool zu Servern sendet, ist kritisch für regulierte Arbeit.',
         items: [
           '**Continue.dev (Cloud-Modelle-Modus, solange es gepflegt wurde).** Nur das, was Sie explizit in Chat/Completion senden; Telemetrie war optional und offengelegt. Das Projekt ist jetzt schreibgeschützt und erhält daher keine Datenschutz- oder Sicherheitskorrekturen.',
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Wie wechsle ich von GitHub Copilot zu einer lokalen Alternative?', a: 'Installieren Sie Cline (kostenlos) oder Cursor (ab 8 $/Monat). Beide unterstützen lokale LLMs. Cline kostet nichts, arbeitet aber als Agent; Cursor bietet die bessere Inline-Autovervollständigung, erfordert aber ein Abonnement.' },
           {
             q: 'Muss ich bei Verwendung von Continue.dev die DSGVO beachten?',
-            a: 'Bei Nutzung von Continue.dev mit lokalen Modellen (Ollama, LM Studio): Nein extra DSGVO-Anforderungen für das Tool selbst, da Code lokal bleibt. Sie müssen aber DSGVO-Anforderungen für Ihr lokales Modell erfüllen, wenn Sie Daten trainieren. Für Cloud-Modelle-Mode (OpenAI, Claude): Ja, überprüfen Sie die Datenschutz-Vereinbarungen jedes Anbieters.',
+            a: 'Die DSGVO gilt für Ihre Verarbeitung personenbezogener Daten auch bei lokalen Modellen. Läuft Continue.dev mit Ollama oder LM Studio und sind keine Cloud-Dienste aktiv, bleibt die Inferenz auf Ihrem Rechner, was die Zahl der externen Auftragsverarbeiter verringern kann. Bei Cloud-Modellen (OpenAI, Claude) prüfen Sie die Datenschutzvereinbarungen jedes Anbieters. Dies ist keine Rechtsberatung; klären Sie Ihren Fall mit Ihrer oder Ihrem Datenschutzbeauftragten.',
           },
           {
             q: 'Ist Continue.dev für deutsche Mittelstands-Entwicklung geeignet?',
@@ -2130,7 +2130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy-enterprise',
         title: 'Confidentialité & Considérations d\'entreprise',
         image: '/images/ai-coding-assistant-privacy-flow-en.svg',
-        imageCaption: 'Comparaison du flux de données: configurations à modèle local comme Cline ou Continue.dev (l\'inférence reste sur la machine), Cursor hybrid (demandes à Cursor), Sourcegraph Cody cloud (contexte de code à Sourcegraph), Tabnine Self-Hosted (votre infrastructure), GitHub Copilot (code à Microsoft), Windsurf hybrid (optionnel). Conformité GDPR/HIPAA nécessite local ou Self-Hosted uniquement.',
+        imageCaption: 'Comparaison du flux de données: configurations à modèle local comme Cline ou Continue.dev (l\'inférence reste sur la machine), Cursor hybrid (demandes à Cursor), Sourcegraph Cody cloud (contexte de code à Sourcegraph), Tabnine Self-Hosted (votre infrastructure), GitHub Copilot (code à Microsoft), Windsurf hybrid (optionnel). Les configurations locales ou auto-hébergées limitent ce qui quitte votre machine, mais ne suffisent pas à elles seules à garantir la conformité au RGPD ou à HIPAA.',
         content: 'Comprendre ce que chaque outil envoie aux serveurs est critique pour le travail réglementé. Lorsque vous traitez des données personnelles sensibles ou couvertes par le secret professionnel, le RGPD et les recommandations de la CNIL favorisent les approches qui minimisent l\'exposition des données. Les LLM locaux éliminent l\'envoi de code à des tiers.',
         items: [
           '**Continue.dev (mode modèles cloud, tant qu\'il était maintenu).** Uniquement ce que vous envoyez explicitement dans le chat/complétion ; la télémétrie était optionnelle et divulguée. Le projet est désormais en lecture seule et ne reçoit donc aucun correctif de confidentialité ni de sécurité.',
@@ -2628,7 +2628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy-enterprise',
         title: '프라이버시 및 엔터프라이즈 고려사항',
         image: '/images/best-ai-coding-assistant-local-llm-privacy-en.svg',
-        imageCaption: '데이터 흐름 비교: Cline이나 Continue.dev 같은 로컬 모델 설정 (추론이 장치에 유지됨), Cursor 하이브리드 (Cursor로 쿼리), Sourcegraph Cody 클라우드 (코드 컨텍스트를 Sourcegraph로), Tabnine 셀프 호스팅 (자체 인프라), GitHub Copilot (코드를 Microsoft로), Windsurf 하이브리드 (선택적). GDPR/HIPAA 컴플라이언스는 로컬 또는 셀프 호스팅만 필요합니다.',
+        imageCaption: '데이터 흐름 비교: Cline이나 Continue.dev 같은 로컬 모델 설정 (추론이 장치에 유지됨), Cursor 하이브리드 (Cursor로 쿼리), Sourcegraph Cody 클라우드 (코드 컨텍스트를 Sourcegraph로), Tabnine 셀프 호스팅 (자체 인프라), GitHub Copilot (코드를 Microsoft로), Windsurf 하이브리드 (선택적). 로컬 또는 셀프 호스팅 구성은 기기 밖으로 나가는 데이터를 줄이지만, 그것만으로 GDPR이나 HIPAA 준수가 보장되지는 않습니다.',
         content: '각 도구가 서버로 전송하는 내용을 이해하는 것은 규제 업무에서 매우 중요합니다.',
         items: [
           '**Continue.dev(클라우드 모델 모드, 유지보수되던 시절).** 채팅/완성에서 명시적으로 보낸 내용만 전송되며 텔레메트리는 선택 사항으로 공개되었습니다. 프로젝트는 현재 읽기 전용이므로 개인정보 보호나 보안 수정을 받지 않습니다.',
