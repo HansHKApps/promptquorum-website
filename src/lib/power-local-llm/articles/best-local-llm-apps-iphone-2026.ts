@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -101,6 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI: Paid-Once Offline Chat (Not Benchmarked)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: Private AI Chat with a One-Time Pro Purchase (Not Benchmarked)', anchor: '#pocketbot' },
       { label: 'Chocky: Offline Assistant with the Model Built In (Not Benchmarked)', anchor: '#chocky' },
+      { label: 'Vanta: Your Server, On-Device Models and API Keys (Not Benchmarked)', anchor: '#vanta' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -464,6 +465,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta: Your Server, On-Device Models and API Keys (Not Benchmarked)',
+        content: '**Vanta is a $5.99 iPhone and iPad chat app for your own model server, downloaded GGUF and MLX models, and cloud APIs with your own key.** It was added after the main comparison, so it is not in the speed figures and was not part of our testing.',
+        items: [
+          '**Server:** Per the developer, Ollama, LM Studio, llama.cpp, vLLM and other compatible servers; since 3.1.3 you can load, unload and download models on Ollama and LM Studio 0.4 or later.',
+          '**On the phone:** GGUF and MLX models from Hugging Face or ModelScope, imported GGUF files, and Apple Intelligence on supported devices with iOS 26.',
+          '**Requirements and price:** iOS 18 or later. $5.99 once in the US, no subscription.',
+          '**Privacy and licence:** The policy says there is no account, no analytics and no Vanta server; server and cloud requests go to the endpoint you choose. It is closed source.',
+          '**Install path:** App Store. Version 3.1.3 is dated 8 December 2026, with 7 US ratings at the check.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the App Store listing, the developer’s website and privacy policy; the developer contacted PromptQuorum and says the app is their own, and we have not timed Vanta on our test phones. Full notes: [Vanta review](/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: Chat Client for Your Ollama or LM Studio Server (Not Benchmarked)',
@@ -747,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -839,6 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI: Offline-Chat im Einmalkauf (nicht gemessen)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: Private KI-Chat-App mit einmaligem Pro-Kauf (nicht gemessen)', anchor: '#pocketbot' },
       { label: 'Chocky: Offline-Assistent mit eingebautem Modell (nicht gemessen)', anchor: '#chocky' },
+      { label: 'Vanta: Eigener Server, Modelle auf dem Gerät und API-Schlüssel (nicht gemessen)', anchor: '#vanta' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1202,6 +1222,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta: Eigener Server, Modelle auf dem Gerät und API-Schlüssel (nicht gemessen)',
+        content: '**Vanta ist eine Chat-App für iPhone und iPad (6,99 € im deutschen App Store) für den eigenen Modellserver, heruntergeladene GGUF- und MLX-Modelle und Cloud-APIs mit eigenem Schlüssel.** Sie wurde nach dem Hauptvergleich ergänzt, steckt daher nicht in den Geschwindigkeitswerten und war nicht Teil unserer Tests.',
+        items: [
+          '**Server:** laut Entwickler Ollama, LM Studio, llama.cpp, vLLM und weitere kompatible Server; seit 3.1.3 lassen sich auf Ollama und LM Studio ab 0.4 Modelle laden, entladen und herunterladen.',
+          '**Auf dem Telefon:** GGUF- und MLX-Modelle von Hugging Face oder ModelScope, importierte GGUF-Dateien und Apple Intelligence auf unterstützten Geräten mit iOS 26.',
+          '**Voraussetzungen und Preis:** iOS 18 oder neuer. Einmalig 6,99 €, ohne Abonnement.',
+          '**Datenschutz und Lizenz:** Laut Richtlinie gibt es kein Konto, keine Analyse und keinen Vanta-Server; Server- und Cloud-Anfragen gehen an den gewählten Endpunkt. Der Quellcode ist geschlossen.',
+          '**Installationsweg:** App Store. Version 3.1.3 vom 8. Dezember 2026, mit 7 Bewertungen in den USA bei der Prüfung.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der Website und der Datenschutzerklärung; der Entwickler hat PromptQuorum kontaktiert und die App als eigene benannt, und wir haben Vanta nicht auf unseren Testtelefonen gemessen. Alle Details: [Vanta Rezension](/de/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: Chat-Client für Ihren Ollama- oder LM-Studio-Server (nicht gemessen)',
@@ -1493,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -1585,6 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI:買い切りのオフラインチャット(未計測)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot：買い切りProのプライベートAIチャット（未計測）', anchor: '#pocketbot' },
       { label: 'Chocky：モデル内蔵のオフラインアシスタント（未計測）', anchor: '#chocky' },
+      { label: 'Vanta：自分のサーバー、端末上のモデル、APIキー（未計測）', anchor: '#vanta' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -1948,6 +1987,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta：自分のサーバー、端末上のモデル、APIキー（未計測）',
+        content: '**Vantaは、自分のモデルサーバー、ダウンロードしたGGUF・MLXモデル、自分のキーで使うクラウドAPIに対応するiPhone・iPadチャットアプリです（日本のApp Storeで¥1,000）。** 主要な比較の後に追加したため、速度の数値には含まれず、当サイトのテスト対象でもありません。',
+        items: [
+          '**サーバー：** 開発者によるとOllama、LM Studio、llama.cpp、vLLMなどの互換サーバーに対応。3.1.3からOllamaとLM Studio 0.4以降でモデルの読み込み・解放・ダウンロードが可能です。',
+          '**スマホ上：** Hugging FaceやModelScopeのGGUF・MLXモデル、取り込んだGGUFファイル、iOS 26の対応端末ではApple Intelligence。',
+          '**要件と価格：** iOS 18以降。買い切り¥1,000で、サブスクはありません。',
+          '**プライバシーとライセンス：** ポリシーによるとアカウントも解析もVantaのサーバーもなく、リクエストは選んだ接続先へ送られます。クローズドソースです。',
+          '**入手方法：** App Store。バージョン3.1.3は2026年12月8日付で、確認時の米国評価は7件です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記はApp Storeの掲載、公式サイト、プライバシーポリシーに基づきます。開発者は自身のアプリであるとしてPromptQuorumに連絡してきました。当サイトのテスト端末では計測していません。詳細： [Vantaレビュー](/ja/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins:自分のOllama・LM Studioサーバー向けチャットクライアント(未計測)',
@@ -2231,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2323,6 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI : chat hors ligne à achat unique (non mesuré)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot : chat IA privé avec achat Pro unique (non mesuré)', anchor: '#pocketbot' },
       { label: 'Chocky : assistant hors ligne avec modèle intégré (non mesuré)', anchor: '#chocky' },
+      { label: 'Vanta : votre serveur, des modèles embarqués et vos clés d’API (non mesurée)', anchor: '#vanta' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -2686,6 +2744,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta : votre serveur, des modèles embarqués et vos clés d’API (non mesurée)',
+        content: '**Vanta est une appli de chat pour iPhone et iPad (6,99 € sur l’App Store français) pour votre serveur de modèles, des modèles GGUF et MLX téléchargés et des API cloud avec votre clé.** Ajoutée après la comparaison principale, elle ne figure pas dans les mesures de vitesse et n’a pas été testée.',
+        items: [
+          '**Serveur :** selon le développeur, Ollama, LM Studio, llama.cpp, vLLM et d’autres serveurs compatibles ; depuis la 3.1.3, chargement, déchargement et téléchargement de modèles sur Ollama et LM Studio 0.4 ou plus.',
+          '**Sur le téléphone :** modèles GGUF et MLX de Hugging Face ou ModelScope, fichiers GGUF importés et Apple Intelligence sur les appareils compatibles sous iOS 26.',
+          '**Configuration et prix :** iOS 18 ou ultérieur. 6,99 € une fois, sans abonnement.',
+          '**Confidentialité et licence :** la politique indique ni compte, ni analyse, ni serveur Vanta ; les requêtes vont au point d’accès choisi. Code fermé.',
+          '**Installation :** App Store. Version 3.1.3 du 8 décembre 2026, avec 7 notes aux États-Unis lors de la vérification.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent de la fiche App Store, du site et de la politique de confidentialité ; le développeur a contacté PromptQuorum en précisant que l’appli est la sienne, et nous ne l’avons pas mesurée sur nos téléphones de test. Détails : [Test de Vanta](/fr/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins : client de chat pour votre serveur Ollama ou LM Studio (non mesuré)',
@@ -2969,7 +3045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3061,6 +3137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI：一次性付费的离线聊天（未实测）', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot：一次性购买Pro的私密AI聊天（未实测）', anchor: '#pocketbot' },
       { label: 'Chocky：内置模型的离线助手（未实测）', anchor: '#chocky' },
+      { label: 'Vanta：自建服务器、设备端模型与API密钥（未实测）', anchor: '#vanta' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -3424,6 +3501,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta：自建服务器、设备端模型与API密钥（未实测）',
+        content: '**Vanta是一款iPhone和iPad聊天应用（中国区App Store售价¥38.00），支持自建模型服务器、下载的GGUF和MLX模型，以及用自有密钥调用云端API。** 它在主要对比之后加入，因此不在速度数据中，也未经我们测试。',
+        items: [
+          '**服务器：** 开发者称支持Ollama、LM Studio、llama.cpp、vLLM等兼容服务；自3.1.3起，可在Ollama和LM Studio 0.4及以上版本中加载、卸载和下载模型。',
+          '**手机端：** Hugging Face或ModelScope的GGUF和MLX模型、导入的GGUF文件，以及受支持的iOS 26设备上的Apple Intelligence。',
+          '**要求与价格：** iOS 18及以上。一次性¥38.00，无订阅。',
+          '**隐私与许可：** 政策称没有账号、分析统计和Vanta服务器，请求发往你选择的地址。闭源。',
+          '**安装方式：** App Store。3.1.3版本日期为2026年12月8日，核查时美国区有7个评分。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自App Store页面、开发者网站和隐私政策；开发者联系PromptQuorum并表明这是本人的应用，我们未在测试手机上实测Vanta。详情： [Vanta评测](/zh/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins:面向自建 Ollama 或 LM Studio 服务器的聊天客户端(未实测)',
@@ -3707,7 +3802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3799,6 +3894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI: chat sin conexión de pago único (sin medir)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: chat de IA privado con compra Pro única (sin medir)', anchor: '#pocketbot' },
       { label: 'Chocky: asistente sin conexión con el modelo integrado (sin medir)', anchor: '#chocky' },
+      { label: 'Vanta: tu servidor, modelos en el dispositivo y claves de API (sin medir)', anchor: '#vanta' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -4162,6 +4258,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta: tu servidor, modelos en el dispositivo y claves de API (sin medir)',
+        content: '**Vanta es una app de chat para iPhone y iPad (6,99 € en la App Store de España) para tu servidor de modelos, modelos GGUF y MLX descargados y API en la nube con tu clave.** Se añadió después de la comparativa principal, así que no está en las cifras de velocidad ni formó parte de nuestras pruebas.',
+        items: [
+          '**Servidor:** según el desarrollador, Ollama, LM Studio, llama.cpp, vLLM y otros compatibles; desde la 3.1.3 se pueden cargar, sacar de memoria y descargar modelos en Ollama y LM Studio 0.4 o posterior.',
+          '**En el teléfono:** modelos GGUF y MLX de Hugging Face o ModelScope, archivos GGUF importados y Apple Intelligence en dispositivos compatibles con iOS 26.',
+          '**Requisitos y precio:** iOS 18 o posterior. 6,99 € una sola vez, sin suscripción.',
+          '**Privacidad y licencia:** según la política no hay cuenta, analítica ni servidor de Vanta; las peticiones van al destino que elijas. Es de código cerrado.',
+          '**Instalación:** App Store. Versión 3.1.3 del 8 de diciembre de 2026, con 7 valoraciones en EE. UU. al consultar.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos proceden de la ficha de la App Store, la web y la política de privacidad; el desarrollador escribió a PromptQuorum indicando que la app es suya, y no hemos medido Vanta en nuestros teléfonos de prueba. Más detalles: [Reseña de Vanta](/es/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: cliente de chat para tu servidor Ollama o LM Studio (sin medir)',
@@ -4445,7 +4559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -4537,6 +4651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI: 1회 구매형 오프라인 채팅(미측정)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: 일회성 Pro 구매형 비공개 AI 채팅(미측정)', anchor: '#pocketbot' },
       { label: 'Chocky: 모델 내장 오프라인 어시스턴트(미측정)', anchor: '#chocky' },
+      { label: 'Vanta: 자체 서버, 기기 내 모델, API 키(미측정)', anchor: '#vanta' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -4902,6 +5017,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta: 자체 서버, 기기 내 모델, API 키(미측정)',
+        content: '**Vanta는 자체 모델 서버, 내려받은 GGUF·MLX 모델, 본인 키를 쓰는 클라우드 API를 지원하는 iPhone·iPad 채팅 앱입니다(한국 App Store ₩9,900).** 주요 비교 이후에 추가되어 속도 수치에 없으며 당사 테스트 대상도 아니었습니다.',
+        items: [
+          '**서버:** 개발자에 따르면 Ollama, LM Studio, llama.cpp, vLLM 등 호환 서버를 지원하며, 3.1.3부터 Ollama와 LM Studio 0.4 이상에서 모델 로드·언로드·다운로드가 가능합니다.',
+          '**휴대폰:** Hugging Face나 ModelScope의 GGUF·MLX 모델, 가져온 GGUF 파일, iOS 26 지원 기기의 Apple Intelligence.',
+          '**요구 사항과 가격:** iOS 18 이상. 한 번 ₩9,900, 구독 없음.',
+          '**개인정보와 라이선스:** 방침에 따르면 계정, 분석 도구, Vanta 서버가 없고 요청은 선택한 주소로 전송됩니다. 비공개 소스입니다.',
+          '**설치:** App Store. 버전 3.1.3은 2026년 12월 8일자이며 확인 당시 미국 평점은 7개였습니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 App Store 페이지, 개발자 웹사이트, 개인정보 처리방침에서 가져왔습니다. 개발자는 본인의 앱이라며 PromptQuorum에 연락했고, 당사 테스트 휴대폰에서는 측정하지 않았습니다. 자세히: [Vanta 리뷰](/ko/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: 직접 운영하는 Ollama·LM Studio 서버용 채팅 클라이언트(미측정)',
@@ -5188,7 +5321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5280,6 +5413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI: chat offline de pagamento único (não medido)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: chat de IA privado com compra Pro única (não medido)', anchor: '#pocketbot' },
       { label: 'Chocky: assistente offline com modelo embutido (não medido)', anchor: '#chocky' },
+      { label: 'Vanta: seu servidor, modelos no aparelho e chaves de API (não medido)', anchor: '#vanta' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -5643,6 +5777,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta: seu servidor, modelos no aparelho e chaves de API (não medido)',
+        content: '**O Vanta é um app de chat para iPhone e iPad (R$ 19,90 na App Store do Brasil) para o seu servidor de modelos, modelos GGUF e MLX baixados e APIs na nuvem com a sua chave.** Foi incluído após a comparação principal, então não está nos números de velocidade nem passou pelos nossos testes.',
+        items: [
+          '**Servidor:** segundo o desenvolvedor, Ollama, LM Studio, llama.cpp, vLLM e outros compatíveis; desde a 3.1.3 dá para carregar, descarregar e baixar modelos no Ollama e no LM Studio 0.4 ou posterior.',
+          '**No telefone:** modelos GGUF e MLX do Hugging Face ou ModelScope, arquivos GGUF importados e Apple Intelligence em aparelhos compatíveis com iOS 26.',
+          '**Requisitos e preço:** iOS 18 ou posterior. R$ 19,90 uma vez, sem assinatura.',
+          '**Privacidade e licença:** a política informa que não há conta, análise de uso nem servidor do Vanta; os pedidos vão ao destino escolhido. Código fechado.',
+          '**Instalação:** App Store. Versão 3.1.3 de 8 de dezembro de 2026, com 7 avaliações nos EUA na consulta.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações vêm da página na App Store, do site e da política de privacidade; o desenvolvedor contatou a PromptQuorum informando que o app é seu, e não medimos o Vanta nos nossos telefones de teste. Detalhes: [Análise do Vanta](/pt/power-local-llm/vanta-client-review).',
+          },
+        ],
+      },
       reins: {
         id: 'reins',
         title: 'Reins: cliente de chat para o seu servidor Ollama ou LM Studio (não medido)',
@@ -5926,7 +6078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-12',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -6018,6 +6170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cloak: Local AI: دردشة دون اتصال بشراء لمرة واحدة (لم يُقَس)', anchor: '#cloak-local-ai' },
       { label: 'Pocketbot: دردشة ذكاء اصطناعي خاصة بشراء Pro لمرة واحدة (لم يُقَس)', anchor: '#pocketbot' },
       { label: 'Chocky: مساعد دون اتصال بنموذج مدمج (لم يُقَس)', anchor: '#chocky' },
+      { label: 'Vanta: خادمك ونماذج على الجهاز ومفاتيح API (لم يُقَس)', anchor: '#vanta' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -6378,6 +6531,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'التفاصيل أعلاه مأخوذة من صفحة App Store وموقع الجهة المطوّرة وسياسة خصوصيتها؛ وقد تواصلت الجهة المطوّرة مع PromptQuorum وتقول إن التطبيق منتجها الخاص، ولم نقِس سرعة Chocky على هواتف الاختبار لدينا. واختبار النماذج السبعة أرقام الجهة المطوّرة نفسها وليست أرقامنا. ملاحظات كاملة: [مراجعة Chocky](/ar/power-local-llm/chocky-review).',
+          },
+        ],
+      },
+      vanta: {
+        id: 'vanta',
+        title: 'Vanta: خادمك ونماذج على الجهاز ومفاتيح API (لم يُقَس)',
+        content: '**Vanta تطبيق دردشة لـ iPhone وiPad (24.99 ريال في متجر App Store السعودي) يعمل مع خادم النماذج الخاص بك ونماذج GGUF وMLX المنزّلة والواجهات السحابية بمفتاحك.** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في أرقام السرعة ولم يكن ضمن اختباراتنا.',
+        items: [
+          '**الخادم:** حسب المطور Ollama وLM Studio وllama.cpp وvLLM وخوادم متوافقة أخرى؛ ومنذ 3.1.3 يمكن تحميل النماذج وإخراجها من الذاكرة وتنزيلها على Ollama وLM Studio 0.4 أو أحدث.',
+          '**على الهاتف:** نماذج GGUF وMLX من Hugging Face أو ModelScope، وملفات GGUF المستوردة، وApple Intelligence على الأجهزة المدعومة بنظام iOS 26.',
+          '**المتطلبات والسعر:** iOS 18 أو أحدث. 24.99 ريال لمرة واحدة دون اشتراك.',
+          '**الخصوصية والترخيص:** تقول السياسة إنه لا حساب ولا تحليلات ولا خادم لـ Vanta، وتذهب الطلبات إلى الوجهة التي تختارها. مغلق المصدر.',
+          '**التثبيت:** App Store. الإصدار 3.1.3 بتاريخ 8 ديسمبر 2026، وظهرت 7 تقييمات أمريكية عند التحقق.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه من صفحة المتجر وموقع المطور وسياسة الخصوصية؛ وقد تواصل المطور مع PromptQuorum موضحًا أن التطبيق من تطويره، ولم نقِس Vanta على هواتف الاختبار لدينا. التفاصيل: [مراجعة Vanta](/ar/power-local-llm/vanta-client-review).',
           },
         ],
       },
