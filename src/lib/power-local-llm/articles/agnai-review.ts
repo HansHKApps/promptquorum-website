@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -50,20 +50,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnai is the pick for readers who want a self-hostable, open-source roleplay chat frontend that can connect to several different AI services at once.** It supports Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, and Mancer, runs hosted at [agnai.chat](https://agnai.chat) with no install, or self-hosts via `npm install agnai -g` or Docker with MongoDB and Redis both optional. Readers standardized on Ollama, or who want the largest extension ecosystem, should compare it with [SillyTavern](/local-llms/sillytavern-review) instead.',
+      '**Agnai is the pick for readers who want a self-hostable, open-source roleplay chat frontend that can connect to several different AI services at once.** It supports Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, and Mancer, runs hosted at [agnai.chat](https://agnai.chat) with no install, or self-hosts via `npm install agnai -g` or Docker with MongoDB and Redis both optional. For local models, its code also has [Ollama and LM Studio options](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts). Readers who want a documented extension system should compare it with [SillyTavern](/local-llms/sillytavern-review).',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -93,7 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Self-hosting installs as an npm package (`npm install agnai -g`) or via Docker; MongoDB and Redis are both optional — Agnai runs in a "Guest Only" anonymous mode without a database, storing data in the browser instead.',
           'Core features: multi-user/multi-bot group conversations, character cards in four persona formats (W++, Square Bracket Format, Boostyle, plain text), Memory/Lore books, and AI-assisted character generation.',
           'The hosted version at [agnai.chat](https://agnai.chat) needs no install and offers a free tier plus an optional paid subscription for priority access to Agnai\'s own hosted models.',
-          'Agnai does not list Ollama as a native AI service — connecting an Ollama-served model works only through an OpenAI-compatible proxy layer, not a direct integration.',
+          'For local models, Agnai\'s [provider list in the source code](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) includes Ollama, llama.cpp, KoboldCpp, LM Studio and vLLM, although the README\'s service list does not name them.',
           'Compare with [SillyTavern](/local-llms/sillytavern-review), [Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026), and [RisuAI](/power-local-llm/risuai-review) — companion entry in the [Local LLM Software Directory](https://www.promptquorum.com/directory).',
         ],
       },
@@ -115,7 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'How to Get Agnai: Hosted or Self-Host',
         content:
-          '**Agnai is available two ways: the free hosted site at agnai.chat, or self-hosted on your own machine or server.** Self-hosting gives full control over data and AI-service configuration; the hosted version needs no installation at all.',
+          '**Agnai is available two ways: the free hosted site at agnai.chat, or self-hosted on your own machine or server.** Self-hosting keeps the Agnai server and its stored data on your side; prompts still go to the AI service you connect. The hosted version needs no installation at all.',
         columns: ['Path', 'How to get it'],
         rows: [
           { 'Path': 'Hosted (no install)', 'How to get it': '[agnai.chat](https://agnai.chat) — sign up or use anonymously, then connect an AI service in Settings' },
@@ -124,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Path': 'Self-host via Docker (no MongoDB)', 'How to get it': '`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`, then open `http://localhost:3001`' },
           { 'Path': 'Manual / developer build', 'How to get it': 'Clone the repo, install [Node.js](https://nodejs.org/en/download/), run `npm run deps`, then `npm run build:all` and `npm run start`' },
         ],
-        note: 'MongoDB and Redis are both optional for self-hosting. Without MongoDB, Agnai runs in an anonymous "Guest Only" mode and stores data in the browser\'s local storage instead of a database — convenient for a quick test, but not shareable across devices or browsers. Verify current install commands against the [GitHub README](https://github.com/agnaistic/agnai) before running them, since package and Docker instructions can change between releases.',
+        note: 'MongoDB and Redis are both optional for self-hosting. Without MongoDB, Agnai runs in an anonymous "Guest Only" mode and stores data in the browser\'s local storage instead of a database — convenient for a quick test, but not shareable across devices or browsers. Verify current install commands against the [GitHub README](https://github.com/agnaistic/agnai) before running them, since package and Docker instructions can change between releases. The sample [self-host compose file](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) sets a default admin password and JWT secret; change both before anyone else can reach the server.',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Agnai connects to external AI services rather than bundling its own model** — Kobold-compatible backends (including KoboldCpp), NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, and Mancer, per the project\'s own [GitHub README](https://github.com/agnaistic/agnai). Reader-supplied API keys or endpoints configure each service per-user.',
         items: [
-          '**Group conversations.** Multiple users and multiple bots can share the same conversation — a multi-tenant feature most single-player roleplay apps do not offer.',
+          '**Group conversations.** Multiple users and multiple bots can share the same conversation.',
           '**Character cards and persona formats.** Agnai supports four persona schema formats: W++, Square Bracket Format (SBF), Boostyle, and plain text — readers can import existing character cards written in any of these.',
           '**Memory/Lore books.** Persistent world and character facts get injected into context automatically, the same mechanism SillyTavern calls lorebooks.',
           '**AI-assisted character generation.** Agnai can generate a character card from a prompt using whichever connected AI service is configured, instead of requiring the reader to write one from scratch.',
@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Optional pipeline features.** Running with `agnai --pipeline` enables long-term memory and Wikipedia-article/PDF embedding, per the project README — these require the additional Python-based pipeline service.',
           '**Image generation.** Agnai can generate images through connected third-party image-generation services, configured the same way as text AI services.',
         ],
-        note: 'Agnai does not list Ollama as one of its native AI services in its own README. Connecting an Ollama-served model to Agnai works only indirectly, through an OpenAI-compatible proxy layer in front of Ollama — it is not a direct, built-in integration the way Kobold, OpenAI, or Claude are. Verify current supported services on the [GitHub README](https://github.com/agnaistic/agnai) before assuming a specific backend works out of the box.',
+        note: 'The README\'s service list does not name Ollama, but the project\'s [provider definitions](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) include Ollama (default `http://localhost:11434/v1`), llama.cpp, KoboldCpp, LM Studio, LocalAI, vLLM, TabbyAPI, Aphrodite and text-generation-webui under Local / Self-Host. PromptQuorum has not tested these connections.',
       },
       pricing: {
         id: 'pricing',
@@ -162,9 +162,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Trade-Offs: Benefits vs. Limitations',
         columns: ['Benefit', 'What it means in real use', 'Limitation / caveat'],
         rows: [
-          { 'Benefit': 'Self-hostable and open source', 'What it means in real use': 'Full control over data since Agnai runs on your own machine or server, and the code is open for audit under AGPL-3.0.', 'Limitation / caveat': 'AGPL-3.0 requires that modified versions run publicly over a network also share their source.' },
+          { 'Benefit': 'Self-hostable and open source', 'What it means in real use': 'Agnai and its stored data run on your own machine or server; the code is open under AGPL-3.0. Prompts go to the service you connect.', 'Limitation / caveat': 'AGPL-3.0 requires that modified versions run publicly over a network also share their source.' },
           { 'Benefit': 'Works without a database', 'What it means in real use': 'MongoDB and Redis are optional; Agnai runs in an anonymous Guest Only mode using browser storage.', 'Limitation / caveat': 'Guest data does not sync across devices or browsers and is lost if browser storage is cleared.' },
-          { 'Benefit': 'Multiple AI-service backends', 'What it means in real use': 'Connect Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, or Mancer.', 'Limitation / caveat': 'Ollama is not a listed native backend; using it requires an OpenAI-compatible proxy in front of it.' },
+          { 'Benefit': 'Multiple AI-service backends', 'What it means in real use': 'Connect Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, or Mancer.', 'Limitation / caveat': 'Local backends such as Ollama are in the source code but not in the README\'s service list.' },
           { 'Benefit': 'Group conversations', 'What it means in real use': 'Multiple users and multiple bots can share one conversation.', 'Limitation / caveat': 'Group chat and multi-tenancy add setup complexity a single-player roleplay app does not need.' },
           { 'Benefit': 'Free hosted option', 'What it means in real use': 'agnai.chat needs no install and works with your own API key or the free AI Horde backend.', 'Limitation / caveat': 'Conversations on the hosted site pass through Agnai\'s own servers rather than staying strictly on your device.' },
           { 'Benefit': 'AI-assisted character generation', 'What it means in real use': 'Generate a character card from a prompt instead of writing one manually.', 'Limitation / caveat': 'Generation quality depends entirely on whichever connected AI service produces it.' },
@@ -178,17 +178,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Agnai sits in the same roleplay/chat-client segment as SillyTavern, Backyard AI, and RisuAI. The table below compares setup effort, backend flexibility, and source model.',
         columns: ['App', 'Best for', 'Setup level', 'Backend / model access', 'Key limitation'],
         rows: [
-          { 'App': '[Agnai](https://agnai.chat)', 'Best for': 'Multi-user/multi-bot group roleplay across several AI-service backends', 'Setup level': 'Low (hosted) or medium (self-host: npm or Docker)', 'Backend / model access': 'Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer', 'Key limitation': 'No native Ollama integration; hosted subscription pricing not published' },
-          { 'App': '[SillyTavern](/local-llms/sillytavern-review)', 'Best for': 'Maximum customization, extensions, prompt-template control', 'Setup level': 'High (separate backend + frontend)', 'Backend / model access': 'Any GGUF via KoboldCpp, text-generation-webui, or Ollama backend', 'Key limitation': 'Steepest learning curve of the group; no hosted option' },
+          { 'App': '[Agnai](https://agnai.chat)', 'Best for': 'Multi-user/multi-bot group roleplay across several AI-service backends', 'Setup level': 'Low (hosted) or medium (self-host: npm or Docker)', 'Backend / model access': 'Kobold, NovelAI, AI Horde, OpenAI, Claude, OpenRouter and more; Ollama and LM Studio by local URL', 'Key limitation': 'No Ollama in the README service list; hosted subscription pricing not published' },
+          { 'App': '[SillyTavern](/local-llms/sillytavern-review)', 'Best for': 'Maximum customization, extensions, prompt-template control', 'Setup level': 'High (separate backend + frontend)', 'Backend / model access': 'Any GGUF via KoboldCpp, text-generation-webui, or Ollama backend', 'Key limitation': 'Separate backend and frontend to set up; no hosted option' },
           { 'App': '[Backyard AI (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026)', 'Best for': 'Low-friction local character chat with a built-in Character Hub', 'Setup level': 'Minimal (one installer)', 'Backend / model access': 'Bundled local models plus optional Backyard Cloud', 'Key limitation': 'No group chats; closed-source app; curated model list only' },
-          { 'App': '[RisuAI](/power-local-llm/risuai-review)', 'Best for': 'Entry-level roleplay UI, web or self-hosted', 'Setup level': 'Medium (web or self-hosted, backend still required)', 'Backend / model access': 'Connected backend/GGUF via a linked service', 'Key limitation': 'Smaller extension ecosystem than SillyTavern; still needs a separate backend' },
+          { 'App': '[RisuAI](/power-local-llm/risuai-review)', 'Best for': 'Entry-level roleplay UI, web or self-hosted', 'Setup level': 'Medium (web or self-hosted, backend still required)', 'Backend / model access': 'Connected backend/GGUF via a linked service', 'Key limitation': 'Needs a connected model backend or API' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Who Should Use Agnai',
         items: [
-          '**Reader who wants multi-user/multi-bot group roleplay.** Agnai\'s multi-tenancy and group conversations are built in, unlike most single-player roleplay frontends.',
+          '**Reader who wants multi-user/multi-bot group roleplay.** Multi-user accounts and group conversations are built in.',
           '**Reader who wants to self-host without a database.** Guest Only mode runs without MongoDB or Redis, useful for a quick local test before committing to a full setup.',
           '**Reader who wants a choice of AI-service backends.** Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, and Mancer are all supported without switching frontends.',
           '**Reader who wants AI-assisted character creation.** Generate a character card from a prompt instead of writing W++ or Square Bracket Format by hand.',
@@ -199,8 +199,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Who Should Not Use Agnai',
         items: [
-          '**Reader who specifically wants to connect Ollama.** Ollama is not a native Agnai backend; readers standardized on Ollama should consider [SillyTavern](/local-llms/sillytavern-review), which lists Ollama as a supported backend, or add an OpenAI-compatible proxy in front of Ollama first.',
-          '**Reader who wants the largest extension ecosystem.** SillyTavern\'s community extension library is larger than Agnai\'s, based on each project\'s own repository activity.',
+          '**Reader who wants multiplayer chats on a local model.** Local / Self-Host providers send requests from your browser, and the app states that these chats do not support multiplayer.',
+          '**Reader who wants an add-on ecosystem.** SillyTavern documents an [extension system](https://docs.sillytavern.app/extensions/); Agnai\'s README lists no comparable one.',
           "**Reader who wants a single-player desktop app with zero configuration.** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay-2026) filled this role but has shut down, so no zero-configuration desktop option remains in this comparison.",
           '**Reader who needs published, fixed subscription pricing before committing.** Agnai\'s hosted subscription tier pricing is not published in its own documentation; confirm current pricing directly on agnai.chat.',
         ],
@@ -210,7 +210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Common Mistakes When Setting Up Agnai',
         items: [
           '**Assuming Agnai runs its own model.** It doesn\'t — every conversation is dispatched to whichever external AI service (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, or Mancer) is configured.',
-          '**Assuming Ollama works out of the box.** It is not one of Agnai\'s listed native services; connecting it requires an OpenAI-compatible proxy layer in front of Ollama, not a direct setting.',
+          '**Expecting multiplayer with a local model.** When the browser makes the requests ("Use Local Requests" or a Local / Self-Host provider), the chat does not support multiplayer.',
           '**Skipping MongoDB and expecting persistent, cross-device data.** Guest Only mode without a database stores data in browser local storage only — it does not sync between devices or survive a cleared browser cache.',
           '**Publicly hosting a modified instance without checking AGPL-3.0 obligations.** AGPL-3.0 requires sharing source for modified versions made available over a network, which self-hosters running a public instance should account for.',
         ],
@@ -222,20 +222,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What is Agnai?', a: 'Agnai (also called Agnaistic) is an open-source AI roleplay chat platform, available hosted at [agnai.chat](https://agnai.chat) or self-hosted from [agnaistic/agnai](https://github.com/agnaistic/agnai) on GitHub, licensed under AGPL-3.0. It connects to external AI services rather than running its own model.' },
           { q: 'What is the difference between Agnai, Agnaistic and agnai.chat?', a: 'They are the same project. Agnai is the product name, Agnaistic is the name of the open-source repository, npm package and Docker image ([agnaistic/agnai](https://github.com/agnaistic/agnai)), and [agnai.chat](https://agnai.chat) is the hosted version of it.' },
           { q: 'Is Agnai free?', a: 'Yes. The self-hosted software is free and open-source under AGPL-3.0. The hosted site at agnai.chat is also free to use with your own AI-service API key or the free AI Horde backend; it additionally offers a paid subscription for priority access to Agnai\'s own hosted models, though specific pricing is not published in the project\'s documentation.' },
-          { q: 'Does Agnai support Ollama?', a: 'Not directly. Agnai\'s README lists Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, and Mancer as supported AI services — Ollama is not among them. Connecting Ollama requires routing it through an OpenAI-compatible proxy layer rather than a native integration.' },
+          { q: 'Does Agnai support Ollama?', a: 'Yes, according to its source code. The [provider definitions](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) include an Ollama entry with the default address `http://localhost:11434/v1`, although the README\'s service list does not name Ollama. PromptQuorum has not tested the connection.' },
           { q: 'How do I self-host Agnai?', a: 'Install it as an npm package with `npm install agnai -g`, then run `agnai`; or use Docker with `docker compose -p agnai -f self-host.docker-compose.yml up -d` (with MongoDB) or `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` (without MongoDB). MongoDB and Redis are both optional.' },
           { q: 'Do I need MongoDB to self-host Agnai?', a: 'No. MongoDB and Redis are both optional. Without MongoDB, Agnai runs in an anonymous "Guest Only" mode and stores your data in the browser\'s local storage instead of a database.' },
           { q: 'What persona/character formats does Agnai support?', a: 'Four persona schema formats: W++, Square Bracket Format (SBF), Boostyle, and plain text, per the project\'s GitHub README.' },
-          { q: 'How does Agnai compare to SillyTavern?', a: 'Agnai supports multi-user/multi-bot group conversations and multi-tenancy that SillyTavern does not offer natively, but SillyTavern supports more backends (including Ollama) and has a larger extension ecosystem. See the full comparison in [SillyTavern vs. Agnai vs. RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
+          { q: 'How does Agnai compare to SillyTavern?', a: 'Agnai lets several users and several bots share one conversation. SillyTavern has [group chats](https://docs.sillytavern.app/usage/core-concepts/groupchats/) with several characters and optional [user accounts](https://docs.sillytavern.app/administration/multi-user/), where each account keeps its own chats, and it documents an [extension system](https://docs.sillytavern.app/extensions/). See the full comparison in [SillyTavern vs. Agnai vs. RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
           { q: 'Can Agnai generate images?', a: 'Yes, through connected third-party image-generation services, configured the same way as text AI services, per the project\'s own feature list.' },
-          { q: 'Is Agnai\'s code actively maintained?', a: 'The [agnaistic/agnai](https://github.com/agnaistic/agnai) repository is not archived and is not a fork; check the repository\'s commit history directly for the latest activity before relying on that status, since it can change after this review\'s last-verified date.' },
+          { q: 'Is Agnai\'s code actively maintained?', a: 'The repository is not archived. Its last commit is dated ' + lastUpdate('en') + '. There are no GitHub releases, and the latest [npm package](https://www.npmjs.com/package/agnai), version 1.0.555, is dated ' + formatDisplayDate('2026-03-04', 'en') + ', so the npm install can lag behind the repository.' },
+          { q: 'Can I use Agnai as a guest without an account?', a: 'Yes. The sign-in page offers to log in, register or continue as a guest. According to the README, anonymous users\' data is saved in the browser\'s local storage, so it is not shared between devices and is lost if you clear site data.' },
+          { q: 'Does Agnai have a character hub?', a: 'The source code includes a CharHub page at `/chub` that browses characters from chub.ai. Its menu entry is off by default and appears after you open that page. You can also import character cards; the importer names Agnaistic, CAI, TavernAI, TextGen and Pygmalion formats. PromptQuorum has not tested CharHub on [agnai.chat](https://agnai.chat).' },
+          { q: 'Can I use a proxy or my own OpenAI-compatible endpoint with Agnai?', a: 'Yes. The provider settings include custom OpenAI Compatible and Local / Self-Host entries where you enter a URL. For a model on your own computer, a Local / Self-Host provider makes the browser send the request; the model server may also need to allow requests from the Agnai page. PromptQuorum has not tested this setup.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Agnai earns its place among self-hostable roleplay frontends by combining multi-user/multi-bot group conversations with support for nine external AI services — Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, and Mancer — under an open-source AGPL-3.0 license. Self-hosting is genuinely low-friction: `npm install agnai -g` or a single Docker command, with MongoDB and Redis both optional. The trade-offs are specific, not vague: no native Ollama support (an OpenAI-compatible proxy is required instead), a smaller extension ecosystem than SillyTavern, and unpublished pricing for the hosted subscription tier. Readers who want group roleplay across multiple AI-service backends without configuring separate apps for each one get real value from Agnai; readers standardized on Ollama, or who want the deepest extension ecosystem, should compare it directly with [SillyTavern](/local-llms/sillytavern-review) first.',
+          'Agnai combines multi-user/multi-bot group conversations with a choice of AI services — Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter and Mancer in the README, plus Ollama, LM Studio and other local options in the source code — under the open-source AGPL-3.0 license. Self-hosting starts with `npm install agnai -g` or a Docker command, with MongoDB and Redis both optional. The trade-offs: browser-side local requests give up multiplayer, the README does not describe an extension system, and the hosted subscription tier has no published price there. If you want extensions, compare it with [SillyTavern](/local-llms/sillytavern-review) first.',
       },
       sources: {
         id: 'sources',
@@ -244,6 +247,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agnai on GitHub](https://github.com/agnaistic/agnai) — README, install instructions, license, and feature list.',
           '[Agnai hosted site](https://agnai.chat) — live version, sign-up, and subscription information.',
           '[Agnai Discord](https://discord.agnai.chat) — community and support channel referenced in the project README.',
+          '[Agnai provider definitions](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — local and remote backends, including Ollama.',
+          '[Self-host compose file](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — default settings for Docker with MongoDB.',
+          '[agnai on npm](https://www.npmjs.com/package/agnai) — published package versions.',
+          '[SillyTavern multi-user docs](https://docs.sillytavern.app/administration/multi-user/) — how its user accounts work.',
         ],
       },
       relatedReading: {
@@ -252,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat Review](/power-local-llm/rin-chat-review) — a free, closed-source Windows and Linux desktop app that opens SillyTavern character cards and adds game-master dice.',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — comprehensive app and tool directory for all platforms, including Agnai\'s own entry.',
-          '[SillyTavern Review](/local-llms/sillytavern-review) — the extension-rich, Ollama-compatible alternative with the largest configuration surface.',
+          '[SillyTavern Review](/local-llms/sillytavern-review) — the alternative with a documented extension system.',
           "[Backyard AI Review: Local AI Character Chat and Roleplay (shut down)](/power-local-llm/backyard-ai-review-local-roleplay-2026) — service shut down; the review explains what happened.",
           '[RisuAI Review](/power-local-llm/risuai-review) — another open-source roleplay frontend, positioned between Agnai\'s multi-tenancy and Backyard AI\'s simplicity.',
           '[SillyTavern vs. Agnai vs. RisuAI: Best Roleplay Frontend](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — full head-to-head comparison of all three open-source frontends.',
@@ -263,7 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -297,33 +304,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnai ist die richtige Wahl für Leser, die ein selbst hostbares, quelloffenes Rollenspiel-Chat-Frontend wollen, das mehrere verschiedene KI-Dienste gleichzeitig anbinden kann.** Es unterstützt Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter und Mancer, läuft gehostet auf [agnai.chat](https://agnai.chat) ohne Installation oder selbst gehostet über `npm install agnai -g` oder Docker, wobei MongoDB und Redis beide optional sind. Leser, die auf Ollama festgelegt sind oder das größte Erweiterungs-Ökosystem wollen, sollten stattdessen [SillyTavern](/de/local-llms/sillytavern-review) vergleichen.',
+      '**Agnai ist die richtige Wahl für Leser, die ein selbst hostbares, quelloffenes Rollenspiel-Chat-Frontend wollen, das mehrere verschiedene KI-Dienste gleichzeitig anbinden kann.** Es unterstützt Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter und Mancer, läuft gehostet auf [agnai.chat](https://agnai.chat) ohne Installation oder selbst gehostet über `npm install agnai -g` oder Docker, wobei MongoDB und Redis beide optional sind. Für lokale Modelle enthält der Code außerdem [Optionen für Ollama und LM Studio](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts). Wer ein dokumentiertes Erweiterungssystem will, sollte Agnai mit [SillyTavern](/de/local-llms/sillytavern-review) vergleichen.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       de: {
         question: 'Sollte ich Agnai für KI-Rollenspiel und Charakter-Chat nutzen?',
         answer:
-          'Nutzen Sie Agnai, wenn Sie ein quelloffenes, selbst hostbares Rollenspiel-Chat-Frontend wollen, das Gruppengespräche mit mehreren Nutzern und Bots unterstützt und mehrere verschiedene KI-Dienste (Kobold-kompatibel, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) anbinden kann, ohne die App zu wechseln. Verzichten Sie darauf, wenn Sie speziell native Ollama-Unterstützung oder das größte Erweiterungs-Ökosystem wollen — beides bietet SillyTavern.',
+          'Nutzen Sie Agnai, wenn Sie ein quelloffenes, selbst hostbares Rollenspiel-Chat-Frontend mit Gruppengesprächen für mehrere Nutzer und Bots und mehreren KI-Diensten wollen, einschließlich einer Ollama-Option für lokale Modelle. Wenn Sie speziell ein dokumentiertes Erweiterungssystem brauchen, ist SillyTavern die Alternative.',
         bullets: [
           'Open Source, AGPL-3.0-lizenziert, selbst hostbar per npm (`npm install agnai -g`) oder Docker; MongoDB und Redis sind beide optional.',
           'Anbindung an 9 externe KI-Dienste: Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Unterstützt Gruppengespräche (mehrere Nutzer, mehrere Bots), vier Persona-Formate, Memory/Lore-Books und KI-gestützte Charaktererstellung.',
           'Die gehostete Version auf [agnai.chat](https://agnai.chat) benötigt keine Installation und bietet eine kostenlose Stufe plus optionales kostenpflichtiges Abo.',
-          'Führt Ollama nicht als natives Backend auf — die Anbindung von Ollama erfordert eine OpenAI-kompatible Proxy-Schicht, keine direkte Einstellung.',
+          'Lokale Modelle: Der Quellcode führt Optionen für Ollama, llama.cpp, KoboldCpp und LM Studio. Lokale Anfragen aus dem Browser unterstützen keinen Mehrspielermodus.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -353,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Self-Hosting läuft als npm-Paket (`npm install agnai -g`) oder per Docker; MongoDB und Redis sind beide optional — ohne Datenbank läuft Agnai im anonymen "Guest Only"-Modus und speichert Daten stattdessen im Browser.',
           'Kernfunktionen: Gruppengespräche mit mehreren Nutzern/Bots, Charakterkarten in vier Persona-Formaten (W++, Square Bracket Format, Boostyle, Klartext), Memory/Lore-Books und KI-gestützte Charaktererstellung.',
           'Die gehostete Version auf [agnai.chat](https://agnai.chat) benötigt keine Installation und bietet eine kostenlose Stufe plus ein optionales kostenpflichtiges Abo für priorisierten Zugriff auf Agnais eigene gehostete Modelle.',
-          'Agnai führt Ollama nicht als native KI-Dienst auf — die Anbindung eines über Ollama bereitgestellten Modells funktioniert nur über eine OpenAI-kompatible Proxy-Schicht, keine direkte Integration.',
+          'Für lokale Modelle nennt Agnais [Anbieterliste im Quellcode](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) Ollama, llama.cpp, KoboldCpp, LM Studio und vLLM, obwohl die Dienstliste im README sie nicht aufführt.',
           'Vergleich mit [SillyTavern](/de/local-llms/sillytavern-review), [Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) und [RisuAI](/de/power-local-llm/risuai-review) — Begleiteintrag im [Local LLM Software Directory](https://www.promptquorum.com/directory).',
         ],
       },
@@ -365,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Stellen Sie sich Agnai als Chat-Oberfläche für KI-Charaktere vor, ähnlich wie SillyTavern, die Sie entweder gehostet auf agnai.chat nutzen oder selbst hosten und mit einem Backend wie KoboldCpp, OpenAI oder Anthropic Claude verbinden.' },
         ],
         content: [
-          'Agnai — im eigenen [GitHub-Repository](https://github.com/agnaistic/agnai) als "AI Agnostic (Multi-user and Multi-bot) Chat with Fictional Characters, designed with scale in mind" beschrieben — ist unter der GNU Affero General Public License v3.0 (AGPL-3.0) lizenziert und hatte die letzte Aktualisierung des Projekts war am ' + lastUpdate('de') + '.',
+          'Agnai — im eigenen [GitHub-Repository](https://github.com/agnaistic/agnai) als "AI Agnostic (Multi-user and Multi-bot) Chat with Fictional Characters, designed with scale in mind" beschrieben — ist unter der GNU Affero General Public License v3.0 (AGPL-3.0) lizenziert und wurde im Repository zuletzt aktualisiert am ' + lastUpdate('de') + '.',
           'Das Projekt geht auf frühe Arbeiten von Galatea-UI von PygmalionAI zurück und ist zu einer Multi-Tenant-Plattform gewachsen: Nutzerauthentifizierung, KI-Dienst-Einstellungen pro Nutzer und Generierungs-Presets pro Nutzer sind eingebaut — Funktionen, die auf das Hosten für mehrere Personen abzielen, nicht nur auf einen Single-Player-Desktop-Workflow.',
           'Agnai betreibt kein eigenes Sprachmodell. Es ist ein Chat-Frontend, das Gesprächsrunden an den jeweils konfigurierten KI-Dienst weiterleitet — deshalb braucht Self-Hosting keine dedizierte GPU: Der GPU- (oder API-Budget-)Bedarf hängt vollständig vom angebundenen Backend ab, nicht von Agnai selbst.',
         ],
@@ -375,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Agnai bekommen: gehostet oder selbst hosten',
         content:
-          '**Agnai gibt es auf zwei Wegen: die kostenlose gehostete Seite auf agnai.chat, oder selbst gehostet auf eigenem Rechner oder Server.** Self-Hosting gibt volle Kontrolle über Daten und KI-Dienst-Konfiguration; die gehostete Version braucht überhaupt keine Installation.',
+          '**Agnai gibt es auf zwei Wegen: die kostenlose gehostete Seite auf agnai.chat, oder selbst gehostet auf eigenem Rechner oder Server.** Beim Self-Hosting liegen Agnai-Server und gespeicherte Daten bei Ihnen; Prompts gehen weiterhin an den verbundenen KI-Dienst. Die gehostete Version braucht überhaupt keine Installation.',
         columns: ['Weg', 'So bekommen Sie es'],
         rows: [
           { 'Weg': 'Gehostet (keine Installation)', 'So bekommen Sie es': '[agnai.chat](https://agnai.chat) — registrieren oder anonym nutzen, dann einen KI-Dienst in den Einstellungen verbinden' },
@@ -384,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Weg': 'Self-Host per Docker (ohne MongoDB)', 'So bekommen Sie es': '`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`, dann `http://localhost:3001` öffnen' },
           { 'Weg': 'Manueller / Entwickler-Build', 'So bekommen Sie es': 'Repository klonen, [Node.js](https://nodejs.org/en/download/) installieren, `npm run deps` ausführen, dann `npm run build:all` und `npm run start`' },
         ],
-        note: 'MongoDB und Redis sind beim Self-Hosting beide optional. Ohne MongoDB läuft Agnai im anonymen "Guest Only"-Modus und speichert Daten im lokalen Speicher des Browsers statt in einer Datenbank — praktisch für einen schnellen Test, aber nicht geräte- oder browserübergreifend nutzbar. Prüfen Sie aktuelle Installationsbefehle im [GitHub-README](https://github.com/agnaistic/agnai), bevor Sie sie ausführen, da sich Paket- und Docker-Anleitungen zwischen Releases ändern können.',
+        note: 'MongoDB und Redis sind beim Self-Hosting beide optional. Ohne MongoDB läuft Agnai im anonymen "Guest Only"-Modus und speichert Daten im lokalen Speicher des Browsers statt in einer Datenbank — praktisch für einen schnellen Test, aber nicht geräte- oder browserübergreifend nutzbar. Prüfen Sie aktuelle Installationsbefehle im [GitHub-README](https://github.com/agnaistic/agnai), bevor Sie sie ausführen, da sich Paket- und Docker-Anleitungen zwischen Releases ändern können. Die Beispiel-[Compose-Datei für Self-Hosting](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) setzt ein Standard-Admin-Passwort und JWT-Secret; ändern Sie beides, bevor andere den Server erreichen können.',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -392,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Agnai bindet externe KI-Dienste an, statt ein eigenes Modell mitzubringen** — Kobold-kompatible Backends (inkl. KoboldCpp), NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter und Mancer, laut dem eigenen [GitHub-README](https://github.com/agnaistic/agnai) des Projekts. Vom Leser bereitgestellte API-Schlüssel oder Endpunkte konfigurieren jeden Dienst pro Nutzer.',
         items: [
-          '**Gruppengespräche.** Mehrere Nutzer und mehrere Bots können sich dasselbe Gespräch teilen — eine Multi-Tenant-Funktion, die die meisten Single-Player-Rollenspiel-Apps nicht bieten.',
+          '**Gruppengespräche.** Mehrere Nutzer und mehrere Bots können sich dasselbe Gespräch teilen.',
           '**Charakterkarten und Persona-Formate.** Agnai unterstützt vier Persona-Schema-Formate: W++, Square Bracket Format (SBF), Boostyle und Klartext — bestehende Charakterkarten in jedem dieser Formate lassen sich importieren.',
           '**Memory/Lore-Books.** Dauerhafte Welt- und Charakterfakten werden automatisch in den Kontext eingefügt — derselbe Mechanismus, den SillyTavern Lorebooks nennt.',
           '**KI-gestützte Charaktererstellung.** Agnai kann eine Charakterkarte aus einem Prompt generieren, mit welchem KI-Dienst auch immer verbunden ist, statt dass der Leser sie von Grund auf schreiben muss.',
@@ -400,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Optionale Pipeline-Funktionen.** Der Start mit `agnai --pipeline` aktiviert Langzeitgedächtnis sowie Wikipedia-Artikel-/PDF-Einbettung, laut Projekt-README — dafür ist der zusätzliche Python-basierte Pipeline-Dienst nötig.',
           '**Bildgenerierung.** Agnai kann über angebundene Drittanbieter-Bildgenerierungsdienste Bilder erzeugen, konfiguriert genauso wie Text-KI-Dienste.',
         ],
-        note: 'Agnai führt Ollama in seinem eigenen README nicht als einen der nativen KI-Dienste auf. Die Anbindung eines über Ollama bereitgestellten Modells an Agnai funktioniert nur indirekt, über eine OpenAI-kompatible Proxy-Schicht vor Ollama — keine direkte, eingebaute Integration wie bei Kobold, OpenAI oder Claude. Prüfen Sie die aktuell unterstützten Dienste im [GitHub-README](https://github.com/agnaistic/agnai), bevor Sie annehmen, dass ein bestimmtes Backend sofort funktioniert.',
+        note: 'Die Dienstliste im README nennt Ollama nicht, aber die [Anbieterdefinitionen](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) des Projekts enthalten unter Local / Self-Host Ollama (Standard `http://localhost:11434/v1`), llama.cpp, KoboldCpp, LM Studio, LocalAI, vLLM, TabbyAPI, Aphrodite und text-generation-webui. PromptQuorum hat diese Verbindungen nicht getestet.',
       },
       pricing: {
         id: 'pricing',
@@ -422,9 +429,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kompromisse: Vorteile vs. Einschränkungen',
         columns: ['Vorteil', 'Was das in der Praxis bedeutet', 'Einschränkung / Hinweis'],
         rows: [
-          { 'Vorteil': 'Selbst hostbar und Open Source', 'Was das in der Praxis bedeutet': 'Volle Datenkontrolle, da Agnai auf eigenem Rechner oder Server läuft und der Code unter AGPL-3.0 auditierbar ist.', 'Einschränkung / Hinweis': 'AGPL-3.0 verlangt, dass öffentlich über ein Netzwerk betriebene modifizierte Versionen ebenfalls ihren Quellcode teilen.' },
+          { 'Vorteil': 'Selbst hostbar und Open Source', 'Was das in der Praxis bedeutet': 'Agnai und gespeicherte Daten liegen auf Ihrem Rechner oder Server; Code unter AGPL-3.0. Prompts gehen an den verbundenen Dienst.', 'Einschränkung / Hinweis': 'AGPL-3.0 verlangt, dass öffentlich über ein Netzwerk betriebene modifizierte Versionen ebenfalls ihren Quellcode teilen.' },
           { 'Vorteil': 'Funktioniert ohne Datenbank', 'Was das in der Praxis bedeutet': 'MongoDB und Redis sind optional; Agnai läuft im anonymen Guest-Only-Modus mit Browser-Speicher.', 'Einschränkung / Hinweis': 'Gastdaten synchronisieren nicht geräte- oder browserübergreifend und gehen beim Löschen des Browser-Speichers verloren.' },
-          { 'Vorteil': 'Mehrere KI-Dienst-Backends', 'Was das in der Praxis bedeutet': 'Anbindung an Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter oder Mancer.', 'Einschränkung / Hinweis': 'Ollama ist kein aufgeführtes natives Backend; die Nutzung erfordert eine vorgeschaltete OpenAI-kompatible Proxy.' },
+          { 'Vorteil': 'Mehrere KI-Dienst-Backends', 'Was das in der Praxis bedeutet': 'Anbindung an Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter oder Mancer.', 'Einschränkung / Hinweis': 'Lokale Backends wie Ollama stehen im Quellcode, aber nicht in der Dienstliste des README.' },
           { 'Vorteil': 'Gruppengespräche', 'Was das in der Praxis bedeutet': 'Mehrere Nutzer und mehrere Bots können sich ein Gespräch teilen.', 'Einschränkung / Hinweis': 'Gruppenchat und Multi-Tenancy bringen Einrichtungsaufwand mit, den eine Single-Player-Rollenspiel-App nicht braucht.' },
           { 'Vorteil': 'Kostenlose gehostete Option', 'Was das in der Praxis bedeutet': 'agnai.chat braucht keine Installation und funktioniert mit eigenem API-Schlüssel oder dem kostenlosen AI-Horde-Backend.', 'Einschränkung / Hinweis': 'Gespräche auf der gehosteten Seite laufen über Agnais eigene Server statt strikt auf dem eigenen Gerät zu bleiben.' },
           { 'Vorteil': 'KI-gestützte Charaktererstellung', 'Was das in der Praxis bedeutet': 'Charakterkarte aus einem Prompt generieren, statt sie manuell zu schreiben.', 'Einschränkung / Hinweis': 'Die Qualität der Generierung hängt vollständig vom jeweils angebundenen KI-Dienst ab.' },
@@ -438,17 +445,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Agnai bewegt sich im gleichen Rollenspiel-/Chat-Client-Segment wie SillyTavern, Backyard AI und RisuAI. Die Tabelle vergleicht Einrichtungsaufwand, Backend-Flexibilität und Quellcode-Modell.',
         columns: ['App', 'Am besten für', 'Einrichtungsaufwand', 'Backend-/Modellzugriff', 'Wichtigste Einschränkung'],
         rows: [
-          { 'App': '[Agnai](https://agnai.chat)', 'Am besten für': 'Gruppenrollenspiel mit mehreren Nutzern/Bots über mehrere KI-Dienst-Backends', 'Einrichtungsaufwand': 'Niedrig (gehostet) oder mittel (Self-Host: npm oder Docker)', 'Backend-/Modellzugriff': 'Kobold-kompatibel, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer', 'Wichtigste Einschränkung': 'Keine native Ollama-Integration; Abo-Preise der gehosteten Version nicht veröffentlicht' },
-          { 'App': '[SillyTavern](/de/local-llms/sillytavern-review)', 'Am besten für': 'Maximale Anpassung, Erweiterungen, Prompt-Template-Kontrolle', 'Einrichtungsaufwand': 'Hoch (separates Backend + Frontend)', 'Backend-/Modellzugriff': 'Jedes GGUF über KoboldCpp-, text-generation-webui- oder Ollama-Backend', 'Wichtigste Einschränkung': 'Steilste Lernkurve der Gruppe; keine gehostete Option' },
+          { 'App': '[Agnai](https://agnai.chat)', 'Am besten für': 'Gruppenrollenspiel mit mehreren Nutzern/Bots über mehrere KI-Dienst-Backends', 'Einrichtungsaufwand': 'Niedrig (gehostet) oder mittel (Self-Host: npm oder Docker)', 'Backend-/Modellzugriff': 'Kobold, NovelAI, AI Horde, OpenAI, Claude, OpenRouter u. a.; Ollama und LM Studio per lokaler URL', 'Wichtigste Einschränkung': 'Ollama fehlt in der README-Dienstliste; Abo-Preis der gehosteten Version unveröffentlicht' },
+          { 'App': '[SillyTavern](/de/local-llms/sillytavern-review)', 'Am besten für': 'Maximale Anpassung, Erweiterungen, Prompt-Template-Kontrolle', 'Einrichtungsaufwand': 'Hoch (separates Backend + Frontend)', 'Backend-/Modellzugriff': 'Jedes GGUF über KoboldCpp-, text-generation-webui- oder Ollama-Backend', 'Wichtigste Einschränkung': 'Backend und Frontend getrennt einzurichten; keine gehostete Option' },
           { 'App': '[Backyard AI (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026)', 'Am besten für': 'Reibungsloser lokaler Charakter-Chat mit eingebautem Character Hub', 'Einrichtungsaufwand': 'Minimal (ein Installer)', 'Backend-/Modellzugriff': 'Gebündelte lokale Modelle plus optionale Backyard Cloud', 'Wichtigste Einschränkung': 'Keine Gruppenchats; Closed-Source-App; nur kuratierte Modellliste' },
-          { 'App': '[RisuAI](/de/power-local-llm/risuai-review)', 'Am besten für': 'Einsteigerfreundliche Rollenspiel-UI, Web oder self-hosted', 'Einrichtungsaufwand': 'Mittel (Web oder self-hosted, Backend weiterhin nötig)', 'Backend-/Modellzugriff': 'Verbundenes Backend/GGUF über einen verlinkten Dienst', 'Wichtigste Einschränkung': 'Kleineres Erweiterungs-Ökosystem als SillyTavern; braucht weiterhin ein separates Backend' },
+          { 'App': '[RisuAI](/de/power-local-llm/risuai-review)', 'Am besten für': 'Einsteigerfreundliche Rollenspiel-UI, Web oder self-hosted', 'Einrichtungsaufwand': 'Mittel (Web oder self-hosted, Backend weiterhin nötig)', 'Backend-/Modellzugriff': 'Verbundenes Backend/GGUF über einen verlinkten Dienst', 'Wichtigste Einschränkung': 'Benötigt ein angebundenes Modell-Backend oder eine API' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Wer Agnai nutzen sollte',
         items: [
-          '**Leser, die Gruppenrollenspiel mit mehreren Nutzern/Bots wollen.** Agnais Multi-Tenancy und Gruppengespräche sind eingebaut, anders als bei den meisten Single-Player-Rollenspiel-Frontends.',
+          '**Leser, die Gruppenrollenspiel mit mehreren Nutzern/Bots wollen.** Mehrbenutzerkonten und Gruppengespräche sind eingebaut.',
           '**Leser, die ohne Datenbank self-hosten wollen.** Der Guest-Only-Modus läuft ohne MongoDB oder Redis — nützlich für einen schnellen lokalen Test, bevor man sich auf eine volle Einrichtung festlegt.',
           '**Leser, die eine Wahl zwischen KI-Dienst-Backends wollen.** Kobold-kompatibel, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter und Mancer werden alle unterstützt, ohne das Frontend zu wechseln.',
           '**Leser, die KI-gestützte Charaktererstellung wollen.** Charakterkarte aus einem Prompt generieren, statt W++ oder Square Bracket Format von Hand zu schreiben.',
@@ -459,8 +466,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Wer Agnai nicht nutzen sollte',
         items: [
-          '**Leser, die speziell Ollama anbinden wollen.** Ollama ist kein natives Agnai-Backend; Leser, die auf Ollama festgelegt sind, sollten [SillyTavern](/de/local-llms/sillytavern-review) in Betracht ziehen, das Ollama als unterstütztes Backend auflistet, oder zuerst eine OpenAI-kompatible Proxy vor Ollama schalten.',
-          '**Leser, die das größte Erweiterungs-Ökosystem wollen.** SillyTaverns Community-Erweiterungsbibliothek ist größer als die von Agnai, basierend auf der jeweiligen Repository-Aktivität.',
+          '**Wer Mehrspieler-Chats mit einem lokalen Modell will.** Anbieter unter Local / Self-Host senden Anfragen aus Ihrem Browser, und laut App unterstützen diese Chats keinen Mehrspielermodus.',
+          '**Wer ein Erweiterungs-Ökosystem will.** SillyTavern dokumentiert ein [Erweiterungssystem](https://docs.sillytavern.app/extensions/); das README von Agnai nennt nichts Vergleichbares.',
           "**Leser, die eine Einzelspieler-Desktop-App ohne Konfiguration wollen.** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) hat diese Rolle erfüllt, wurde aber eingestellt; in diesem Vergleich bleibt keine Desktop-Option ohne Konfiguration übrig.",
           '**Leser, die vor der Entscheidung feste, veröffentlichte Abo-Preise brauchen.** Agnais Abo-Preise für die gehostete Stufe sind in der eigenen Dokumentation nicht veröffentlicht; aktuelle Preise direkt auf agnai.chat prüfen.',
         ],
@@ -470,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufige Fehler bei der Agnai-Einrichtung',
         items: [
           '**Annehmen, dass Agnai ein eigenes Modell betreibt.** Das stimmt nicht — jedes Gespräch wird an den jeweils konfigurierten externen KI-Dienst (Kobold-kompatibel, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter oder Mancer) weitergeleitet.',
-          '**Annehmen, dass Ollama sofort funktioniert.** Es ist keiner der von Agnai aufgeführten nativen Dienste; die Anbindung erfordert eine vorgeschaltete OpenAI-kompatible Proxy-Schicht, keine direkte Einstellung.',
+          '**Mit einem lokalen Modell Mehrspielerbetrieb erwarten.** Sendet der Browser die Anfragen ("Use Local Requests" oder ein Local-/Self-Host-Anbieter), unterstützt der Chat keinen Mehrspielermodus.',
           '**MongoDB überspringen und trotzdem dauerhafte, geräteübergreifende Daten erwarten.** Der Guest-Only-Modus ohne Datenbank speichert Daten nur im lokalen Browser-Speicher — keine Synchronisierung zwischen Geräten, und Daten gehen beim Leeren des Browser-Caches verloren.',
           '**Eine modifizierte Instanz öffentlich hosten, ohne die AGPL-3.0-Pflichten zu prüfen.** AGPL-3.0 verlangt, dass modifizierte Versionen, die über ein Netzwerk öffentlich zugänglich gemacht werden, ebenfalls ihren Quellcode teilen — das sollten Self-Hoster einer öffentlichen Instanz einplanen.',
         ],
@@ -482,20 +489,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was ist Agnai?', a: 'Agnai (auch Agnaistic genannt) ist eine quelloffene KI-Rollenspiel-Chat-Plattform, verfügbar gehostet auf [agnai.chat](https://agnai.chat) oder self-hosted über [agnaistic/agnai](https://github.com/agnaistic/agnai) auf GitHub, lizenziert unter AGPL-3.0. Es bindet externe KI-Dienste an, statt ein eigenes Modell zu betreiben.' },
           { q: 'Was ist der Unterschied zwischen Agnai, Agnaistic und agnai.chat?', a: 'Es ist dasselbe Projekt. Agnai ist der Produktname, Agnaistic der Name des Open-Source-Repositorys, des npm-Pakets und des Docker-Images ([agnaistic/agnai](https://github.com/agnaistic/agnai)), und [agnai.chat](https://agnai.chat) ist die gehostete Version.' },
           { q: 'Ist Agnai kostenlos?', a: 'Ja. Die selbst gehostete Software ist kostenlos und quelloffen unter AGPL-3.0. Die gehostete Seite auf agnai.chat ist mit eigenem KI-Dienst-API-Schlüssel oder dem kostenlosen AI-Horde-Backend ebenfalls kostenlos nutzbar; zusätzlich gibt es ein kostenpflichtiges Abo für priorisierten Zugriff auf Agnais eigene gehostete Modelle, wobei konkrete Preise in der Projektdokumentation nicht veröffentlicht sind.' },
-          { q: 'Unterstützt Agnai Ollama?', a: 'Nicht direkt. Agnais README listet Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter und Mancer als unterstützte KI-Dienste auf — Ollama gehört nicht dazu. Die Anbindung von Ollama erfordert eine vorgeschaltete OpenAI-kompatible Proxy-Schicht statt einer nativen Integration.' },
+          { q: 'Unterstützt Agnai Ollama?', a: 'Ja, laut Quellcode. Die [Anbieterdefinitionen](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) enthalten einen Ollama-Eintrag mit der Standardadresse `http://localhost:11434/v1`, auch wenn die Dienstliste im README Ollama nicht nennt. PromptQuorum hat die Verbindung nicht getestet.' },
           { q: 'Wie hoste ich Agnai selbst?', a: 'Installation als npm-Paket mit `npm install agnai -g`, dann `agnai` ausführen; oder Docker nutzen mit `docker compose -p agnai -f self-host.docker-compose.yml up -d` (mit MongoDB) oder `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` (ohne MongoDB). MongoDB und Redis sind beide optional.' },
           { q: 'Brauche ich MongoDB, um Agnai selbst zu hosten?', a: 'Nein. MongoDB und Redis sind beide optional. Ohne MongoDB läuft Agnai im anonymen "Guest Only"-Modus und speichert Daten im lokalen Speicher des Browsers statt in einer Datenbank.' },
           { q: 'Welche Persona-/Charakterformate unterstützt Agnai?', a: 'Vier Persona-Schema-Formate: W++, Square Bracket Format (SBF), Boostyle und Klartext, laut dem GitHub-README des Projekts.' },
-          { q: 'Wie vergleicht sich Agnai mit SillyTavern?', a: 'Agnai unterstützt Gruppengespräche mit mehreren Nutzern/Bots und Multi-Tenancy, die SillyTavern nicht nativ bietet, aber SillyTavern unterstützt mehr Backends (inkl. Ollama) und hat ein größeres Erweiterungs-Ökosystem. Vollständiger Vergleich in [SillyTavern vs. Agnai vs. RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
+          { q: 'Wie vergleicht sich Agnai mit SillyTavern?', a: 'Bei Agnai können sich mehrere Nutzer und mehrere Bots ein Gespräch teilen. SillyTavern bietet [Gruppenchats](https://docs.sillytavern.app/usage/core-concepts/groupchats/) mit mehreren Charakteren und optionale [Benutzerkonten](https://docs.sillytavern.app/administration/multi-user/), wobei jedes Konto eigene Chats behält, und dokumentiert ein [Erweiterungssystem](https://docs.sillytavern.app/extensions/). Vollständiger Vergleich in [SillyTavern vs. Agnai vs. RisuAI](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
           { q: 'Kann Agnai Bilder generieren?', a: 'Ja, über angebundene Drittanbieter-Bildgenerierungsdienste, konfiguriert genauso wie Text-KI-Dienste, laut der eigenen Funktionsliste des Projekts.' },
-          { q: 'Wird der Code von Agnai aktiv gepflegt?', a: 'Das Repository [agnaistic/agnai](https://github.com/agnaistic/agnai) ist nicht archiviert und kein Fork; prüfen Sie den Commit-Verlauf des Repositorys direkt auf aktuelle Aktivität, da sich dieser Status nach dem letzten Prüfdatum dieser Rezension ändern kann.' },
+          { q: 'Wird der Code von Agnai aktiv gepflegt?', a: 'Das Repository ist nicht archiviert. Der letzte Commit ist vom ' + lastUpdate('de') + '. GitHub-Releases gibt es nicht, und das neueste [npm-Paket](https://www.npmjs.com/package/agnai), Version 1.0.555, ist vom ' + formatDisplayDate('2026-03-04', 'de') + ', die npm-Installation kann also hinter dem Repository zurückliegen.' },
+          { q: 'Kann ich Agnai ohne Konto als Gast nutzen?', a: 'Ja. Die Anmeldeseite bietet Einloggen, Registrieren oder die Nutzung als Gast an. Laut README werden die Daten anonymer Nutzer im lokalen Speicher des Browsers abgelegt; sie werden nicht zwischen Geräten geteilt und gehen beim Löschen der Websitedaten verloren.' },
+          { q: 'Hat Agnai einen Character Hub?', a: 'Der Quellcode enthält eine CharHub-Seite unter `/chub`, die Charaktere von chub.ai anzeigt. Der Menüeintrag ist standardmäßig aus und erscheint, nachdem Sie diese Seite geöffnet haben. Charakterkarten lassen sich auch importieren; der Import nennt die Formate Agnaistic, CAI, TavernAI, TextGen und Pygmalion. PromptQuorum hat CharHub auf [agnai.chat](https://agnai.chat) nicht getestet.' },
+          { q: 'Kann ich einen Proxy oder einen eigenen OpenAI-kompatiblen Endpunkt mit Agnai nutzen?', a: 'Ja. In den Anbietereinstellungen gibt es eigene Einträge für OpenAI Compatible und Local / Self-Host, in die Sie eine URL eintragen. Bei einem Modell auf Ihrem Rechner sendet ein Local-/Self-Host-Anbieter die Anfrage aus dem Browser; der Modellserver muss Anfragen der Agnai-Seite unter Umständen erst zulassen. PromptQuorum hat diese Einrichtung nicht getestet.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Agnai verdient seinen Platz unter den selbst hostbaren Rollenspiel-Frontends durch die Kombination aus Gruppengesprächen mit mehreren Nutzern/Bots und der Unterstützung von neun externen KI-Diensten — Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter und Mancer — unter einer quelloffenen AGPL-3.0-Lizenz. Self-Hosting ist wirklich reibungsarm: `npm install agnai -g` oder ein einziger Docker-Befehl, wobei MongoDB und Redis beide optional sind. Die Kompromisse sind konkret, nicht vage: keine native Ollama-Unterstützung (stattdessen ist eine OpenAI-kompatible Proxy nötig), ein kleineres Erweiterungs-Ökosystem als SillyTavern und unveröffentlichte Preise für die gehostete Abo-Stufe. Leser, die Gruppenrollenspiel über mehrere KI-Dienst-Backends wollen, ohne für jedes eine separate App einzurichten, bekommen von Agnai echten Mehrwert; Leser, die auf Ollama festgelegt sind oder das tiefste Erweiterungs-Ökosystem wollen, sollten zuerst [SillyTavern](/de/local-llms/sillytavern-review) direkt vergleichen.',
+          'Agnai verbindet Gruppengespräche mit mehreren Nutzern und Bots mit einer Auswahl an KI-Diensten — laut README Kobold-kompatible Backends, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter und Mancer, laut Quellcode zusätzlich Ollama, LM Studio und weitere lokale Optionen — unter der quelloffenen AGPL-3.0-Lizenz. Self-Hosting beginnt mit `npm install agnai -g` oder einem Docker-Befehl; MongoDB und Redis sind optional. Die Kompromisse: Lokale Anfragen aus dem Browser verzichten auf den Mehrspielermodus, das README beschreibt kein Erweiterungssystem und nennt keinen Preis für das gehostete Abo. Wer Erweiterungen will, vergleicht zuerst mit [SillyTavern](/de/local-llms/sillytavern-review).',
       },
       sources: {
         id: 'sources',
@@ -504,6 +514,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agnai auf GitHub](https://github.com/agnaistic/agnai) — README, Installationsanleitung, Lizenz und Funktionsliste.',
           '[Gehostete Agnai-Seite](https://agnai.chat) — Live-Version, Registrierung und Abo-Informationen.',
           '[Agnai Discord](https://discord.agnai.chat) — Community- und Support-Kanal, im Projekt-README verlinkt.',
+          '[Anbieterdefinitionen von Agnai](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — lokale und entfernte Backends, darunter Ollama.',
+          '[Compose-Datei für Self-Hosting](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — Standardwerte für Docker mit MongoDB.',
+          '[agnai auf npm](https://www.npmjs.com/package/agnai) — veröffentlichte Paketversionen.',
+          '[SillyTavern-Doku zu Benutzerkonten](https://docs.sillytavern.app/administration/multi-user/) — wie die Konten funktionieren.',
         ],
       },
       relatedReading: {
@@ -512,7 +526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat Rezension](/de/power-local-llm/rin-chat-review) — kostenlose Desktop-App (Closed Source) für Windows und Linux, die SillyTavern-Charakterkarten öffnet und Würfel für Spielleiter ergänzt.',
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — umfassendes App- und Tool-Verzeichnis für alle Plattformen, inklusive Agnais eigenem Eintrag.',
-          '[SillyTavern-Rezension](/de/local-llms/sillytavern-review) — die erweiterungsreiche, Ollama-kompatible Alternative mit der größten Konfigurationsfläche.',
+          '[SillyTavern-Rezension](/de/local-llms/sillytavern-review) — die Alternative mit dokumentiertem Erweiterungssystem.',
           "[Backyard-AI-Rezension: Lokaler KI-Charakter-Chat und Rollenspiel (eingestellt)](/de/power-local-llm/backyard-ai-review-local-roleplay-2026) — Dienst eingestellt; die Rezension erklärt, was passiert ist.",
           '[RisuAI-Rezension](/de/power-local-llm/risuai-review) — ein weiteres Open-Source-Rollenspiel-Frontend zwischen Agnais Multi-Tenancy und der Einfachheit von Backyard AI.',
           '[SillyTavern vs. Agnai vs. RisuAI: Bestes Rollenspiel-Frontend](/de/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — vollständiger Vergleich aller drei Open-Source-Frontends.',
@@ -523,7 +537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -557,33 +571,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnai est le bon choix pour les lecteurs qui veulent un frontend de chat de jeu de rôle open source et auto-hébergeable, capable de connecter plusieurs services IA différents à la fois.** Il prend en charge les backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter et Mancer, fonctionne hébergé sur [agnai.chat](https://agnai.chat) sans installation, ou en auto-hébergement via `npm install agnai -g` ou Docker, MongoDB et Redis étant tous deux optionnels. Les lecteurs attachés à Ollama, ou qui veulent le plus grand écosystème d\'extensions, devraient plutôt comparer avec [SillyTavern](/fr/local-llms/sillytavern-review).',
+      '**Agnai est le bon choix pour les lecteurs qui veulent un frontend de chat de jeu de rôle open source et auto-hébergeable, capable de connecter plusieurs services IA différents à la fois.** Il prend en charge les backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter et Mancer, fonctionne hébergé sur [agnai.chat](https://agnai.chat) sans installation, ou en auto-hébergement via `npm install agnai -g` ou Docker, MongoDB et Redis étant tous deux optionnels. Pour les modèles locaux, son code propose aussi des [options Ollama et LM Studio](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts). Si vous voulez un système d\'extensions documenté, comparez avec [SillyTavern](/fr/local-llms/sillytavern-review).',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       fr: {
         question: 'Dois-je utiliser Agnai pour le jeu de rôle et le chat de personnages IA ?',
         answer:
-          'Utilisez Agnai si vous voulez un frontend de chat de jeu de rôle open source et auto-hébergeable qui prend en charge les conversations de groupe multi-utilisateurs/multi-bots et peut connecter plusieurs services IA différents (compatible Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) sans changer d\'application. Passez votre chemin si vous voulez spécifiquement un support natif d\'Ollama ou le plus grand écosystème d\'extensions — SillyTavern couvre les deux.',
+          'Choisissez Agnai si vous voulez une interface de jeu de rôle open source et auto-hébergeable, avec des conversations de groupe multi-utilisateurs et multi-bots et plusieurs services d\'IA, dont une option Ollama pour les modèles locaux. Pour un système d\'extensions documenté, voyez SillyTavern.',
         bullets: [
           'Open source, sous licence AGPL-3.0, auto-hébergeable via npm (`npm install agnai -g`) ou Docker ; MongoDB et Redis sont tous deux optionnels.',
           'Se connecte à 9 services IA externes : backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Prend en charge les conversations de groupe (plusieurs utilisateurs, plusieurs bots), quatre formats de persona, les livres de mémoire/lore, et la génération de personnages assistée par IA.',
           'La version hébergée sur [agnai.chat](https://agnai.chat) ne nécessite aucune installation et propose un palier gratuit plus un abonnement payant optionnel.',
-          'Ne liste pas Ollama comme backend natif — connecter Ollama nécessite une couche proxy compatible OpenAI, pas un simple réglage.',
+          'Modèles locaux : le code source propose Ollama, llama.cpp, KoboldCpp et LM Studio. Les requêtes locales depuis le navigateur ne gèrent pas le multijoueur.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -613,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'L\'auto-hébergement s\'installe comme un paquet npm (`npm install agnai -g`) ou via Docker ; MongoDB et Redis sont tous deux optionnels — sans base de données, Agnai fonctionne en mode anonyme "Guest Only" et stocke les données dans le navigateur.',
           'Fonctionnalités clés : conversations de groupe multi-utilisateurs/multi-bots, cartes de personnages en quatre formats de persona (W++, Square Bracket Format, Boostyle, texte brut), livres de mémoire/lore, et génération de personnages assistée par IA.',
           'La version hébergée sur [agnai.chat](https://agnai.chat) ne nécessite aucune installation et propose un palier gratuit plus un abonnement payant optionnel pour un accès prioritaire aux propres modèles hébergés d\'Agnai.',
-          'Agnai ne liste pas Ollama comme service IA natif — connecter un modèle servi par Ollama ne fonctionne que via une couche proxy compatible OpenAI, pas une intégration directe.',
+          'Pour les modèles locaux, la [liste des fournisseurs dans le code source](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) d\'Agnai inclut Ollama, llama.cpp, KoboldCpp, LM Studio et vLLM, même si la liste des services du README ne les cite pas.',
           'Comparaison avec [SillyTavern](/fr/local-llms/sillytavern-review), [Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) et [RisuAI](/fr/power-local-llm/risuai-review) — fiche complémentaire dans le [Répertoire de logiciels LLM locaux](https://www.promptquorum.com/directory).',
         ],
       },
@@ -635,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Comment obtenir Agnai : hébergé ou auto-hébergé',
         content:
-          '**Agnai est disponible de deux façons : le site hébergé gratuit sur agnai.chat, ou en auto-hébergement sur votre propre machine ou serveur.** L\'auto-hébergement donne un contrôle total sur les données et la configuration des services IA ; la version hébergée ne nécessite aucune installation.',
+          '**Agnai est disponible de deux façons : le site hébergé gratuit sur agnai.chat, ou en auto-hébergement sur votre propre machine ou serveur.** En auto-hébergement, le serveur Agnai et ses données restent chez vous ; les prompts partent toujours vers le service d\'IA connecté. La version hébergée ne nécessite aucune installation.',
         columns: ['Méthode', 'Comment l\'obtenir'],
         rows: [
           { 'Méthode': 'Hébergé (sans installation)', 'Comment l\'obtenir': '[agnai.chat](https://agnai.chat) — inscrivez-vous ou utilisez-le anonymement, puis connectez un service IA dans les paramètres' },
@@ -644,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Méthode': 'Auto-hébergement via Docker (sans MongoDB)', 'Comment l\'obtenir': '`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`, puis ouvrez `http://localhost:3001`' },
           { 'Méthode': 'Build manuel / développeur', 'Comment l\'obtenir': 'Clonez le dépôt, installez [Node.js](https://nodejs.org/en/download/), lancez `npm run deps`, puis `npm run build:all` et `npm run start`' },
         ],
-        note: 'MongoDB et Redis sont tous deux optionnels pour l\'auto-hébergement. Sans MongoDB, Agnai fonctionne en mode anonyme "Guest Only" et stocke les données dans le stockage local du navigateur au lieu d\'une base de données — pratique pour un test rapide, mais non partageable entre appareils ou navigateurs. Vérifiez les commandes d\'installation actuelles dans le [README GitHub](https://github.com/agnaistic/agnai) avant de les exécuter, car les instructions de paquet et Docker peuvent changer entre les versions.',
+        note: 'MongoDB et Redis sont tous deux optionnels pour l\'auto-hébergement. Sans MongoDB, Agnai fonctionne en mode anonyme "Guest Only" et stocke les données dans le stockage local du navigateur au lieu d\'une base de données — pratique pour un test rapide, mais non partageable entre appareils ou navigateurs. Vérifiez les commandes d\'installation actuelles dans le [README GitHub](https://github.com/agnaistic/agnai) avant de les exécuter, car les instructions de paquet et Docker peuvent changer entre les versions. Le [fichier compose d\'auto-hébergement](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) fourni définit un mot de passe administrateur et un secret JWT par défaut ; changez les deux avant que d\'autres puissent accéder au serveur.',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -652,7 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Agnai se connecte à des services IA externes plutôt que d\'embarquer son propre modèle** — backends compatibles Kobold (dont KoboldCpp), NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter et Mancer, selon le propre [README GitHub](https://github.com/agnaistic/agnai) du projet. Des clés API ou points de terminaison fournis par le lecteur configurent chaque service par utilisateur.',
         items: [
-          '**Conversations de groupe.** Plusieurs utilisateurs et plusieurs bots peuvent partager la même conversation — une fonctionnalité multi-tenant que la plupart des applications de jeu de rôle mono-utilisateur n\'offrent pas.',
+          '**Conversations de groupe.** Plusieurs utilisateurs et plusieurs bots peuvent partager la même conversation.',
           '**Cartes de personnages et formats de persona.** Agnai prend en charge quatre formats de schéma de persona : W++, Square Bracket Format (SBF), Boostyle, et texte brut — les cartes de personnages existantes écrites dans l\'un de ces formats peuvent être importées.',
           '**Livres de mémoire/lore.** Les faits persistants sur le monde et les personnages sont injectés automatiquement dans le contexte, le même mécanisme que SillyTavern appelle lorebooks.',
           '**Génération de personnages assistée par IA.** Agnai peut générer une carte de personnage à partir d\'un prompt via le service IA connecté, au lieu d\'obliger le lecteur à en écrire une de zéro.',
@@ -660,7 +674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fonctionnalités de pipeline optionnelles.** Le lancement avec `agnai --pipeline` active la mémoire à long terme et l\'intégration d\'articles Wikipédia/PDF, selon le README du projet — cela nécessite le service de pipeline additionnel basé sur Python.',
           '**Génération d\'images.** Agnai peut générer des images via des services de génération d\'images tiers connectés, configurés de la même façon que les services IA textuels.',
         ],
-        note: 'Agnai ne liste pas Ollama parmi ses services IA natifs dans son propre README. Connecter un modèle servi par Ollama à Agnai ne fonctionne qu\'indirectement, via une couche proxy compatible OpenAI placée devant Ollama — ce n\'est pas une intégration directe et intégrée comme pour Kobold, OpenAI ou Claude. Vérifiez les services actuellement pris en charge dans le [README GitHub](https://github.com/agnaistic/agnai) avant de supposer qu\'un backend donné fonctionne d\'emblée.',
+        note: 'La liste des services du README ne cite pas Ollama, mais les [définitions de fournisseurs](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) du projet incluent sous Local / Self-Host Ollama (par défaut `http://localhost:11434/v1`), llama.cpp, KoboldCpp, LM Studio, LocalAI, vLLM, TabbyAPI, Aphrodite et text-generation-webui. PromptQuorum n\'a pas testé ces connexions.',
       },
       pricing: {
         id: 'pricing',
@@ -682,9 +696,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Compromis : avantages vs. limites',
         columns: ['Avantage', 'Ce que cela signifie en pratique', 'Limite / mise en garde'],
         rows: [
-          { 'Avantage': 'Auto-hébergeable et open source', 'Ce que cela signifie en pratique': 'Contrôle total des données puisqu\'Agnai tourne sur votre propre machine ou serveur, et le code est auditable sous AGPL-3.0.', 'Limite / mise en garde': 'AGPL-3.0 exige que les versions modifiées exploitées publiquement sur un réseau partagent aussi leur code source.' },
+          { 'Avantage': 'Auto-hébergeable et open source', 'Ce que cela signifie en pratique': 'Agnai et ses données sont sur votre machine ou serveur ; code sous AGPL-3.0. Les prompts vont au service connecté.', 'Limite / mise en garde': 'AGPL-3.0 exige que les versions modifiées exploitées publiquement sur un réseau partagent aussi leur code source.' },
           { 'Avantage': 'Fonctionne sans base de données', 'Ce que cela signifie en pratique': 'MongoDB et Redis sont optionnels ; Agnai fonctionne en mode anonyme Guest Only avec stockage navigateur.', 'Limite / mise en garde': 'Les données invité ne se synchronisent pas entre appareils ou navigateurs et sont perdues si le stockage du navigateur est effacé.' },
-          { 'Avantage': 'Plusieurs backends de services IA', 'Ce que cela signifie en pratique': 'Connectez des backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter ou Mancer.', 'Limite / mise en garde': 'Ollama n\'est pas un backend natif listé ; son utilisation nécessite un proxy compatible OpenAI en amont.' },
+          { 'Avantage': 'Plusieurs backends de services IA', 'Ce que cela signifie en pratique': 'Connectez des backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter ou Mancer.', 'Limite / mise en garde': 'Les backends locaux comme Ollama figurent dans le code, pas dans la liste des services du README.' },
           { 'Avantage': 'Conversations de groupe', 'Ce que cela signifie en pratique': 'Plusieurs utilisateurs et plusieurs bots peuvent partager une même conversation.', 'Limite / mise en garde': 'Le chat de groupe et le multi-tenant ajoutent une complexité de configuration qu\'une app de jeu de rôle mono-utilisateur n\'a pas besoin.' },
           { 'Avantage': 'Option hébergée gratuite', 'Ce que cela signifie en pratique': 'agnai.chat ne nécessite aucune installation et fonctionne avec votre propre clé API ou le backend gratuit AI Horde.', 'Limite / mise en garde': 'Les conversations sur le site hébergé transitent par les propres serveurs d\'Agnai plutôt que de rester strictement sur votre appareil.' },
           { 'Avantage': 'Génération de personnages assistée par IA', 'Ce que cela signifie en pratique': 'Générer une carte de personnage à partir d\'un prompt plutôt que de l\'écrire manuellement.', 'Limite / mise en garde': 'La qualité de la génération dépend entièrement du service IA connecté qui la produit.' },
@@ -698,17 +712,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Agnai se situe dans le même segment jeu de rôle/client de chat que SillyTavern, Backyard AI et RisuAI. Le tableau ci-dessous compare l\'effort de configuration, la flexibilité de backend et le modèle source.',
         columns: ['Application', 'Idéal pour', 'Niveau de configuration', 'Accès backend/modèle', 'Limite clé'],
         rows: [
-          { 'Application': '[Agnai](https://agnai.chat)', 'Idéal pour': 'Jeu de rôle de groupe multi-utilisateurs/multi-bots via plusieurs backends de services IA', 'Niveau de configuration': 'Faible (hébergé) ou moyen (auto-hébergé : npm ou Docker)', 'Accès backend/modèle': 'Compatible Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer', 'Limite clé': 'Pas d\'intégration Ollama native ; prix de l\'abonnement hébergé non publié' },
-          { 'Application': '[SillyTavern](/fr/local-llms/sillytavern-review)', 'Idéal pour': 'Personnalisation maximale, extensions, contrôle des modèles de prompt', 'Niveau de configuration': 'Élevé (backend + frontend séparés)', 'Accès backend/modèle': 'N\'importe quel GGUF via backend KoboldCpp, text-generation-webui ou Ollama', 'Limite clé': 'Courbe d\'apprentissage la plus raide du groupe ; pas d\'option hébergée' },
+          { 'Application': '[Agnai](https://agnai.chat)', 'Idéal pour': 'Jeu de rôle de groupe multi-utilisateurs/multi-bots via plusieurs backends de services IA', 'Niveau de configuration': 'Faible (hébergé) ou moyen (auto-hébergé : npm ou Docker)', 'Accès backend/modèle': 'Kobold, NovelAI, AI Horde, OpenAI, Claude, OpenRouter, etc. ; Ollama et LM Studio via URL locale', 'Limite clé': 'Ollama absent de la liste du README ; prix de l\'abonnement hébergé non publié' },
+          { 'Application': '[SillyTavern](/fr/local-llms/sillytavern-review)', 'Idéal pour': 'Personnalisation maximale, extensions, contrôle des modèles de prompt', 'Niveau de configuration': 'Élevé (backend + frontend séparés)', 'Accès backend/modèle': 'N\'importe quel GGUF via backend KoboldCpp, text-generation-webui ou Ollama', 'Limite clé': 'Backend et interface à installer séparément ; pas de version hébergée' },
           { 'Application': '[Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026)', 'Idéal pour': 'Chat de personnage local à faible friction avec Character Hub intégré', 'Niveau de configuration': 'Minimal (un seul installeur)', 'Accès backend/modèle': 'Modèles locaux groupés plus Backyard Cloud optionnel', 'Limite clé': 'Pas de chats de groupe ; application closed-source ; liste de modèles uniquement organisée' },
-          { 'Application': '[RisuAI](/fr/power-local-llm/risuai-review)', 'Idéal pour': 'Interface de jeu de rôle pour débutants, web ou auto-hébergée', 'Niveau de configuration': 'Moyen (web ou auto-hébergé, backend toujours nécessaire)', 'Accès backend/modèle': 'Backend connecté/GGUF via un service lié', 'Limite clé': 'Écosystème d\'extensions plus restreint que SillyTavern ; nécessite toujours un backend séparé' },
+          { 'Application': '[RisuAI](/fr/power-local-llm/risuai-review)', 'Idéal pour': 'Interface de jeu de rôle pour débutants, web ou auto-hébergée', 'Niveau de configuration': 'Moyen (web ou auto-hébergé, backend toujours nécessaire)', 'Accès backend/modèle': 'Backend connecté/GGUF via un service lié', 'Limite clé': 'Nécessite un backend de modèle ou une API connectés' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Qui devrait utiliser Agnai',
         items: [
-          '**Lecteur qui veut du jeu de rôle de groupe multi-utilisateurs/multi-bots.** La multi-tenance et les conversations de groupe d\'Agnai sont intégrées, contrairement à la plupart des frontends de jeu de rôle mono-utilisateur.',
+          '**Lecteur qui veut du jeu de rôle de groupe multi-utilisateurs/multi-bots.** Les comptes multiples et les conversations de groupe sont intégrés.',
           '**Lecteur qui veut s\'auto-héberger sans base de données.** Le mode Guest Only fonctionne sans MongoDB ni Redis, utile pour un test local rapide avant de s\'engager dans une configuration complète.',
           '**Lecteur qui veut un choix de backends de services IA.** Compatible Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter et Mancer sont tous pris en charge sans changer de frontend.',
           '**Lecteur qui veut la création de personnages assistée par IA.** Générer une carte de personnage à partir d\'un prompt plutôt que d\'écrire du W++ ou du Square Bracket Format à la main.',
@@ -719,8 +733,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Qui ne devrait pas utiliser Agnai',
         items: [
-          '**Lecteur qui veut spécifiquement connecter Ollama.** Ollama n\'est pas un backend natif d\'Agnai ; les lecteurs attachés à Ollama devraient envisager [SillyTavern](/fr/local-llms/sillytavern-review), qui liste Ollama comme backend supporté, ou ajouter d\'abord un proxy compatible OpenAI devant Ollama.',
-          '**Lecteur qui veut le plus grand écosystème d\'extensions.** La bibliothèque d\'extensions communautaire de SillyTavern est plus vaste que celle d\'Agnai, d\'après l\'activité de dépôt de chaque projet.',
+          '**Vous voulez du multijoueur avec un modèle local.** Les fournisseurs Local / Self-Host envoient les requêtes depuis votre navigateur, et l\'application précise que ces discussions ne gèrent pas le multijoueur.',
+          '**Vous cherchez un écosystème d\'extensions.** SillyTavern documente un [système d\'extensions](https://docs.sillytavern.app/extensions/) ; le README d\'Agnai n\'en présente pas d\'équivalent.',
           "**Lecteur qui veut une application de bureau solo sans configuration.** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) remplissait ce rôle mais a fermé ; il ne reste plus d’option de bureau sans configuration dans cette comparaison.",
           '**Lecteur qui a besoin d\'un prix d\'abonnement fixe et publié avant de s\'engager.** Le prix de l\'abonnement hébergé d\'Agnai n\'est pas publié dans sa propre documentation ; vérifiez les prix actuels directement sur agnai.chat.',
         ],
@@ -730,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erreurs fréquentes lors de la configuration d\'Agnai',
         items: [
           '**Supposer qu\'Agnai exécute son propre modèle.** Faux — chaque conversation est envoyée vers le service IA externe configuré (compatible Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter ou Mancer).',
-          '**Supposer qu\'Ollama fonctionne d\'emblée.** Ce n\'est pas l\'un des services natifs listés par Agnai ; sa connexion nécessite une couche proxy compatible OpenAI en amont, pas un simple réglage.',
+          '**Attendre du multijoueur avec un modèle local.** Quand le navigateur envoie les requêtes ("Use Local Requests" ou fournisseur Local / Self-Host), la discussion ne gère pas le multijoueur.',
           '**Sauter MongoDB tout en attendant des données persistantes et multi-appareils.** Le mode Guest Only sans base de données stocke les données uniquement dans le stockage local du navigateur — pas de synchronisation entre appareils, et les données ne survivent pas à un cache navigateur effacé.',
           '**Héberger publiquement une instance modifiée sans vérifier les obligations AGPL-3.0.** AGPL-3.0 exige que les versions modifiées rendues disponibles sur un réseau partagent aussi leur code source — à prendre en compte pour quiconque auto-héberge une instance publique.',
         ],
@@ -742,20 +756,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qu\'est-ce qu\'Agnai ?', a: 'Agnai (aussi appelé Agnaistic) est une plateforme de chat de jeu de rôle IA open source, disponible hébergée sur [agnai.chat](https://agnai.chat) ou auto-hébergée depuis [agnaistic/agnai](https://github.com/agnaistic/agnai) sur GitHub, sous licence AGPL-3.0. Il se connecte à des services IA externes au lieu d\'exécuter son propre modèle.' },
           { q: 'Quelle est la différence entre Agnai, Agnaistic et agnai.chat ?', a: 'C\'est le même projet. Agnai est le nom du produit, Agnaistic celui du dépôt open source, du paquet npm et de l\'image Docker ([agnaistic/agnai](https://github.com/agnaistic/agnai)), et [agnai.chat](https://agnai.chat) en est la version hébergée.' },
           { q: 'Agnai est-il gratuit ?', a: 'Oui. Le logiciel auto-hébergé est gratuit et open source sous AGPL-3.0. Le site hébergé agnai.chat est également gratuit avec votre propre clé API de service IA ou le backend gratuit AI Horde ; il propose en plus un abonnement payant pour un accès prioritaire aux propres modèles hébergés d\'Agnai, bien que le prix précis ne soit pas publié dans la documentation du projet.' },
-          { q: 'Agnai prend-il en charge Ollama ?', a: 'Pas directement. Le README d\'Agnai liste les backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter et Mancer comme services IA pris en charge — Ollama n\'en fait pas partie. Connecter Ollama nécessite de le router via une couche proxy compatible OpenAI plutôt qu\'une intégration native.' },
+          { q: 'Agnai prend-il en charge Ollama ?', a: 'Oui, d\'après son code source. Les [définitions de fournisseurs](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) contiennent une entrée Ollama avec l\'adresse par défaut `http://localhost:11434/v1`, même si la liste des services du README ne cite pas Ollama. PromptQuorum n\'a pas testé la connexion.' },
           { q: 'Comment auto-héberger Agnai ?', a: 'Installez-le comme paquet npm avec `npm install agnai -g`, puis lancez `agnai` ; ou utilisez Docker avec `docker compose -p agnai -f self-host.docker-compose.yml up -d` (avec MongoDB) ou `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` (sans MongoDB). MongoDB et Redis sont tous deux optionnels.' },
           { q: 'Ai-je besoin de MongoDB pour auto-héberger Agnai ?', a: 'Non. MongoDB et Redis sont tous deux optionnels. Sans MongoDB, Agnai fonctionne en mode anonyme « Guest Only » et stocke vos données dans le stockage local du navigateur au lieu d\'une base de données.' },
           { q: 'Quels formats de persona/personnage Agnai prend-il en charge ?', a: 'Quatre formats de schéma de persona : W++, Square Bracket Format (SBF), Boostyle et texte brut, selon le README GitHub du projet.' },
-          { q: 'Comment Agnai se compare-t-il à SillyTavern ?', a: 'Agnai prend en charge les conversations de groupe multi-utilisateurs/multi-bots et le multi-tenant que SillyTavern n\'offre pas nativement, mais SillyTavern prend en charge plus de backends (dont Ollama) et a un écosystème d\'extensions plus large. Voir la comparaison complète dans [SillyTavern vs. Agnai vs. RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
+          { q: 'Comment Agnai se compare-t-il à SillyTavern ?', a: 'Agnai permet à plusieurs utilisateurs et plusieurs bots de partager une conversation. SillyTavern propose des [discussions de groupe](https://docs.sillytavern.app/usage/core-concepts/groupchats/) avec plusieurs personnages et des [comptes utilisateurs](https://docs.sillytavern.app/administration/multi-user/) optionnels, chaque compte gardant ses propres discussions, et documente un [système d\'extensions](https://docs.sillytavern.app/extensions/). Voir la comparaison complète [SillyTavern vs Agnai vs RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
           { q: 'Agnai peut-il générer des images ?', a: 'Oui, via des services de génération d\'images tiers connectés, configurés de la même façon que les services IA textuels, selon la propre liste de fonctionnalités du projet.' },
-          { q: 'Le code d\'Agnai est-il activement maintenu ?', a: 'Le dépôt [agnaistic/agnai](https://github.com/agnaistic/agnai) n\'est pas archivé et n\'est pas un fork ; vérifiez directement l\'historique des commits du dépôt pour l\'activité la plus récente, car ce statut peut changer après la date de dernière vérification de cet avis.' },
+          { q: 'Le code d\'Agnai est-il activement maintenu ?', a: 'Le dépôt n\'est pas archivé. Son dernier commit date du ' + lastUpdate('fr') + '. Il n\'y a pas de releases GitHub, et le dernier [paquet npm](https://www.npmjs.com/package/agnai), version 1.0.555, date du ' + formatDisplayDate('2026-03-04', 'fr') + ', l\'installation npm peut donc être en retard sur le dépôt.' },
+          { q: 'Peut-on utiliser Agnai en invité, sans compte ?', a: 'Oui. La page de connexion propose de se connecter, de s\'inscrire ou de continuer en invité. Selon le README, les données des utilisateurs anonymes sont enregistrées dans le stockage local du navigateur : elles ne sont pas partagées entre appareils et sont perdues si vous effacez les données du site.' },
+          { q: 'Agnai a-t-il un hub de personnages ?', a: 'Le code source contient une page CharHub à l\'adresse `/chub` qui parcourt les personnages de chub.ai. Son entrée de menu est désactivée par défaut et apparaît après l\'ouverture de cette page. Vous pouvez aussi importer des cartes de personnage ; l\'import cite les formats Agnaistic, CAI, TavernAI, TextGen et Pygmalion. PromptQuorum n\'a pas testé CharHub sur [agnai.chat](https://agnai.chat).' },
+          { q: 'Peut-on utiliser un proxy ou son propre point d\'accès compatible OpenAI avec Agnai ?', a: 'Oui. Les réglages de fournisseur comportent des entrées personnalisées OpenAI Compatible et Local / Self-Host où saisir une URL. Pour un modèle sur votre ordinateur, un fournisseur Local / Self-Host fait envoyer la requête par le navigateur ; le serveur du modèle doit parfois autoriser les requêtes venant de la page Agnai. PromptQuorum n\'a pas testé cette configuration.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Agnai mérite sa place parmi les frontends de jeu de rôle auto-hébergeables en combinant des conversations de groupe multi-utilisateurs/multi-bots avec la prise en charge de neuf services IA externes — backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter et Mancer — sous licence open source AGPL-3.0. L\'auto-hébergement est réellement peu contraignant : `npm install agnai -g` ou une seule commande Docker, MongoDB et Redis étant tous deux optionnels. Les compromis sont précis, pas vagues : pas de support natif d\'Ollama (un proxy compatible OpenAI est nécessaire à la place), un écosystème d\'extensions plus restreint que SillyTavern, et des prix non publiés pour le palier d\'abonnement hébergé. Les lecteurs qui veulent du jeu de rôle de groupe sur plusieurs backends de services IA sans configurer une application séparée pour chacun tirent une réelle valeur d\'Agnai ; les lecteurs attachés à Ollama, ou qui veulent l\'écosystème d\'extensions le plus riche, devraient d\'abord comparer directement avec [SillyTavern](/fr/local-llms/sillytavern-review).',
+          'Agnai réunit les conversations de groupe multi-utilisateurs et multi-bots et un choix de services d\'IA — backends compatibles Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter et Mancer selon le README, plus Ollama, LM Studio et d\'autres options locales dans le code source — sous licence open source AGPL-3.0. L\'auto-hébergement commence par `npm install agnai -g` ou une commande Docker, MongoDB et Redis étant facultatifs. Les compromis : les requêtes locales depuis le navigateur renoncent au multijoueur, le README ne décrit pas de système d\'extensions et n\'indique pas le prix de l\'abonnement hébergé. Si vous voulez des extensions, comparez d\'abord avec [SillyTavern](/fr/local-llms/sillytavern-review).',
       },
       sources: {
         id: 'sources',
@@ -764,6 +781,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agnai sur GitHub](https://github.com/agnaistic/agnai) — README, instructions d\'installation, licence et liste de fonctionnalités.',
           '[Site hébergé Agnai](https://agnai.chat) — version en direct, inscription et informations d\'abonnement.',
           '[Discord Agnai](https://discord.agnai.chat) — canal communautaire et de support référencé dans le README du projet.',
+          '[Définitions de fournisseurs d\'Agnai](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — backends locaux et distants, dont Ollama.',
+          '[Fichier compose d\'auto-hébergement](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — réglages par défaut pour Docker avec MongoDB.',
+          '[agnai sur npm](https://www.npmjs.com/package/agnai) — versions publiées du paquet.',
+          '[Documentation multi-utilisateur de SillyTavern](https://docs.sillytavern.app/administration/multi-user/) — fonctionnement des comptes.',
         ],
       },
       relatedReading: {
@@ -772,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test de Rin Chat](/fr/power-local-llm/rin-chat-review) — application de bureau gratuite et propriétaire pour Windows et Linux, qui ouvre les cartes de personnage SillyTavern et ajoute des dés de maître du jeu.',
           '[Répertoire de logiciels LLM locaux](https://www.promptquorum.com/directory) — répertoire complet d\'applications et d\'outils pour toutes les plateformes, incluant la fiche d\'Agnai.',
-          '[Avis SillyTavern](/fr/local-llms/sillytavern-review) — l\'alternative riche en extensions et compatible Ollama, avec la plus grande surface de configuration.',
+          '[Avis SillyTavern](/fr/local-llms/sillytavern-review) — l\'alternative avec un système d\'extensions documenté.',
           "[Avis Backyard AI : Chat de Personnage IA Local et Jeu de Rôle (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay-2026) — service fermé ; le test explique ce qui s’est passé.",
           '[Avis RisuAI](/fr/power-local-llm/risuai-review) — un autre frontend de jeu de rôle open source, positionné entre la multi-tenance d\'Agnai et la simplicité de Backyard AI.',
           '[SillyTavern vs. Agnai vs. RisuAI : Meilleur Frontend de Jeu de Rôle](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparaison complète des trois frontends open source.',
@@ -783,7 +804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -817,33 +838,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnai es la mejor opción para quienes quieren un frontend de chat de rol de código abierto y autoalojable capaz de conectar varios servicios de IA a la vez.** Soporta backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter y Mancer, funciona alojado en [agnai.chat](https://agnai.chat) sin instalación, o autoalojado vía `npm install agnai -g` o Docker, con MongoDB y Redis ambos opcionales. Quienes usan solo Ollama, o quieren el ecosistema de extensiones más grande, deberían comparar con [SillyTavern](/es/local-llms/sillytavern-review) en su lugar.',
+      '**Agnai es la mejor opción para quienes quieren un frontend de chat de rol de código abierto y autoalojable capaz de conectar varios servicios de IA a la vez.** Soporta backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter y Mancer, funciona alojado en [agnai.chat](https://agnai.chat) sin instalación, o autoalojado vía `npm install agnai -g` o Docker, con MongoDB y Redis ambos opcionales. Para modelos locales, su código también incluye [opciones de Ollama y LM Studio](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts). Si quieres un sistema de extensiones documentado, compáralo con [SillyTavern](/es/local-llms/sillytavern-review).',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       es: {
         question: '¿Debería usar Agnai para rol y chat de personajes con IA?',
         answer:
-          'Usa Agnai si quieres un frontend de chat de rol de código abierto y autoalojable que soporte conversaciones grupales multiusuario/multibot y pueda conectar varios servicios de IA diferentes (compatible con Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) sin cambiar de app. Sáltatelo si quieres específicamente soporte nativo de Ollama o el ecosistema de extensiones más grande — SillyTavern cubre ambos.',
+          'Usa Agnai si quieres un frontend de rol de código abierto y autoalojable, con conversaciones de grupo de varios usuarios y bots y varios servicios de IA, incluida una opción de Ollama para modelos locales. Si necesitas un sistema de extensiones documentado, mira SillyTavern.',
         bullets: [
           'Código abierto, con licencia AGPL-3.0, autoalojable vía npm (`npm install agnai -g`) o Docker; MongoDB y Redis son ambos opcionales.',
           'Se conecta a 9 servicios de IA externos: backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Soporta conversaciones grupales (varios usuarios, varios bots), cuatro formatos de persona, libros de memoria/lore y generación de personajes asistida por IA.',
           'La versión alojada en [agnai.chat](https://agnai.chat) no necesita instalación y tiene un nivel gratuito más una suscripción de pago opcional.',
-          'No lista a Ollama como backend nativo — conectar Ollama requiere una capa proxy compatible con OpenAI, no un simple ajuste.',
+          'Modelos locales: el código fuente incluye Ollama, llama.cpp, KoboldCpp y LM Studio. Las solicitudes locales desde el navegador no admiten multijugador.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -873,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El autoalojamiento se instala como paquete npm (`npm install agnai -g`) o vía Docker; MongoDB y Redis son ambos opcionales — sin base de datos, Agnai funciona en modo anónimo "Guest Only" y guarda los datos en el navegador.',
           'Funciones clave: conversaciones grupales multiusuario/multibot, tarjetas de personajes en cuatro formatos de persona (W++, Square Bracket Format, Boostyle, texto plano), libros de memoria/lore y generación de personajes asistida por IA.',
           'La versión alojada en [agnai.chat](https://agnai.chat) no necesita instalación y ofrece un nivel gratuito más una suscripción de pago opcional para acceso prioritario a los modelos alojados propios de Agnai.',
-          'Agnai no lista a Ollama como servicio de IA nativo — conectar un modelo servido por Ollama solo funciona mediante una capa proxy compatible con OpenAI, no una integración directa.',
+          'Para modelos locales, la [lista de proveedores del código fuente](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) de Agnai incluye Ollama, llama.cpp, KoboldCpp, LM Studio y vLLM, aunque la lista de servicios del README no los menciona.',
           'Comparación con [SillyTavern](/es/local-llms/sillytavern-review), [Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) y [RisuAI](/es/power-local-llm/risuai-review) — ficha complementaria en el [Directorio de software de LLM locales](https://www.promptquorum.com/directory).',
         ],
       },
@@ -895,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Cómo obtener Agnai: alojado o autoalojado',
         content:
-          '**Agnai está disponible de dos formas: el sitio alojado gratuito en agnai.chat, o autoalojado en tu propia máquina o servidor.** El autoalojamiento da control total sobre los datos y la configuración de servicios de IA; la versión alojada no necesita ninguna instalación.',
+          '**Agnai está disponible de dos formas: el sitio alojado gratuito en agnai.chat, o autoalojado en tu propia máquina o servidor.** Con autoalojamiento, el servidor de Agnai y sus datos quedan en tu lado; los prompts siguen yendo al servicio de IA que conectes. La versión alojada no necesita ninguna instalación.',
         columns: ['Vía', 'Cómo obtenerlo'],
         rows: [
           { 'Vía': 'Alojado (sin instalación)', 'Cómo obtenerlo': '[agnai.chat](https://agnai.chat) — regístrate o úsalo de forma anónima, luego conecta un servicio de IA en Configuración' },
@@ -904,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Vía': 'Autoalojado vía Docker (sin MongoDB)', 'Cómo obtenerlo': '`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`, luego abre `http://localhost:3001`' },
           { 'Vía': 'Build manual / de desarrollador', 'Cómo obtenerlo': 'Clona el repositorio, instala [Node.js](https://nodejs.org/en/download/), ejecuta `npm run deps`, luego `npm run build:all` y `npm run start`' },
         ],
-        note: 'MongoDB y Redis son ambos opcionales para el autoalojamiento. Sin MongoDB, Agnai funciona en modo anónimo "Guest Only" y guarda los datos en el almacenamiento local del navegador en lugar de una base de datos — útil para una prueba rápida, pero no compartible entre dispositivos o navegadores. Verifica los comandos de instalación actuales en el [README de GitHub](https://github.com/agnaistic/agnai) antes de ejecutarlos, ya que las instrucciones de paquete y Docker pueden cambiar entre versiones.',
+        note: 'MongoDB y Redis son ambos opcionales para el autoalojamiento. Sin MongoDB, Agnai funciona en modo anónimo "Guest Only" y guarda los datos en el almacenamiento local del navegador en lugar de una base de datos — útil para una prueba rápida, pero no compartible entre dispositivos o navegadores. Verifica los comandos de instalación actuales en el [README de GitHub](https://github.com/agnaistic/agnai) antes de ejecutarlos, ya que las instrucciones de paquete y Docker pueden cambiar entre versiones. El [archivo compose de autoalojamiento](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) de ejemplo define una contraseña de administrador y un secreto JWT predeterminados; cambia ambos antes de que otros puedan acceder al servidor.',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -912,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Agnai se conecta a servicios de IA externos en lugar de incluir su propio modelo** — backends compatibles con Kobold (incluido KoboldCpp), NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter y Mancer, según el propio [README de GitHub](https://github.com/agnaistic/agnai) del proyecto. Las claves API o endpoints que proporciona el usuario configuran cada servicio por usuario.',
         items: [
-          '**Conversaciones grupales.** Varios usuarios y varios bots pueden compartir la misma conversación — una función multiusuario que la mayoría de apps de rol individuales no ofrecen.',
+          '**Conversaciones grupales.** Varios usuarios y varios bots pueden compartir la misma conversación.',
           '**Tarjetas de personajes y formatos de persona.** Agnai soporta cuatro formatos de esquema de persona: W++, Square Bracket Format (SBF), Boostyle y texto plano — se pueden importar tarjetas de personajes existentes escritas en cualquiera de estos formatos.',
           '**Libros de memoria/lore.** Los datos persistentes de mundo y personaje se inyectan automáticamente en el contexto, el mismo mecanismo que SillyTavern llama lorebooks.',
           '**Generación de personajes asistida por IA.** Agnai puede generar una tarjeta de personaje a partir de un prompt usando el servicio de IA conectado, en lugar de exigir que el usuario la escriba desde cero.',
@@ -920,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Funciones de pipeline opcionales.** Ejecutar con `agnai --pipeline` activa memoria a largo plazo e incrustación de artículos de Wikipedia/PDF, según el README del proyecto — esto requiere el servicio de pipeline adicional basado en Python.',
           '**Generación de imágenes.** Agnai puede generar imágenes mediante servicios de generación de imágenes de terceros conectados, configurados igual que los servicios de IA de texto.',
         ],
-        note: 'Agnai no lista a Ollama entre sus servicios de IA nativos en su propio README. Conectar un modelo servido por Ollama a Agnai solo funciona indirectamente, mediante una capa proxy compatible con OpenAI delante de Ollama — no es una integración directa e incorporada como con Kobold, OpenAI o Claude. Verifica los servicios actualmente soportados en el [README de GitHub](https://github.com/agnaistic/agnai) antes de asumir que un backend concreto funciona de inmediato.',
+        note: 'La lista de servicios del README no menciona Ollama, pero las [definiciones de proveedores](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) del proyecto incluyen en Local / Self-Host Ollama (por defecto `http://localhost:11434/v1`), llama.cpp, KoboldCpp, LM Studio, LocalAI, vLLM, TabbyAPI, Aphrodite y text-generation-webui. PromptQuorum no ha probado estas conexiones.',
       },
       pricing: {
         id: 'pricing',
@@ -942,9 +963,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Compromisos: ventajas vs. limitaciones',
         columns: ['Ventaja', 'Qué significa en uso real', 'Limitación / advertencia'],
         rows: [
-          { 'Ventaja': 'Autoalojable y de código abierto', 'Qué significa en uso real': 'Control total de los datos ya que Agnai corre en tu propia máquina o servidor, y el código es auditable bajo AGPL-3.0.', 'Limitación / advertencia': 'AGPL-3.0 exige que las versiones modificadas ejecutadas públicamente en red también compartan su código fuente.' },
+          { 'Ventaja': 'Autoalojable y de código abierto', 'Qué significa en uso real': 'Agnai y sus datos están en tu máquina o servidor; código bajo AGPL-3.0. Los prompts van al servicio conectado.', 'Limitación / advertencia': 'AGPL-3.0 exige que las versiones modificadas ejecutadas públicamente en red también compartan su código fuente.' },
           { 'Ventaja': 'Funciona sin base de datos', 'Qué significa en uso real': 'MongoDB y Redis son opcionales; Agnai funciona en modo anónimo Guest Only usando almacenamiento del navegador.', 'Limitación / advertencia': 'Los datos de invitado no se sincronizan entre dispositivos o navegadores y se pierden si se borra el almacenamiento del navegador.' },
-          { 'Ventaja': 'Varios backends de servicios de IA', 'Qué significa en uso real': 'Conecta backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter o Mancer.', 'Limitación / advertencia': 'Ollama no es un backend nativo listado; usarlo requiere un proxy compatible con OpenAI por delante.' },
+          { 'Ventaja': 'Varios backends de servicios de IA', 'Qué significa en uso real': 'Conecta backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter o Mancer.', 'Limitación / advertencia': 'Los backends locales como Ollama están en el código, pero no en la lista de servicios del README.' },
           { 'Ventaja': 'Conversaciones grupales', 'Qué significa en uso real': 'Varios usuarios y varios bots pueden compartir una conversación.', 'Limitación / advertencia': 'El chat grupal y el sistema multiusuario añaden complejidad de configuración que una app de rol individual no necesita.' },
           { 'Ventaja': 'Opción alojada gratuita', 'Qué significa en uso real': 'agnai.chat no necesita instalación y funciona con tu propia clave API o el backend gratuito AI Horde.', 'Limitación / advertencia': 'Las conversaciones en el sitio alojado pasan por los servidores propios de Agnai en vez de quedarse estrictamente en tu dispositivo.' },
           { 'Ventaja': 'Generación de personajes asistida por IA', 'Qué significa en uso real': 'Generar una tarjeta de personaje a partir de un prompt en lugar de escribirla manualmente.', 'Limitación / advertencia': 'La calidad de la generación depende por completo del servicio de IA conectado que la produzca.' },
@@ -958,17 +979,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Agnai se ubica en el mismo segmento de rol/cliente de chat que SillyTavern, Backyard AI y RisuAI. La tabla compara esfuerzo de configuración, flexibilidad de backend y modelo de código fuente.',
         columns: ['App', 'Ideal para', 'Nivel de configuración', 'Acceso a backend/modelo', 'Limitación clave'],
         rows: [
-          { 'App': '[Agnai](https://agnai.chat)', 'Ideal para': 'Rol grupal multiusuario/multibot con varios backends de servicios de IA', 'Nivel de configuración': 'Bajo (alojado) o medio (autoalojado: npm o Docker)', 'Acceso a backend/modelo': 'Compatible con Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer', 'Limitación clave': 'Sin integración nativa con Ollama; precio de la suscripción alojada no publicado' },
-          { 'App': '[SillyTavern](/es/local-llms/sillytavern-review)', 'Ideal para': 'Máxima personalización, extensiones, control de plantillas de prompt', 'Nivel de configuración': 'Alto (backend y frontend separados)', 'Acceso a backend/modelo': 'Cualquier GGUF vía backend KoboldCpp, text-generation-webui u Ollama', 'Limitación clave': 'La curva de aprendizaje más pronunciada del grupo; sin opción alojada' },
+          { 'App': '[Agnai](https://agnai.chat)', 'Ideal para': 'Rol grupal multiusuario/multibot con varios backends de servicios de IA', 'Nivel de configuración': 'Bajo (alojado) o medio (autoalojado: npm o Docker)', 'Acceso a backend/modelo': 'Kobold, NovelAI, AI Horde, OpenAI, Claude, OpenRouter y más; Ollama y LM Studio por URL local', 'Limitación clave': 'Ollama no figura en la lista del README; precio de la suscripción alojada sin publicar' },
+          { 'App': '[SillyTavern](/es/local-llms/sillytavern-review)', 'Ideal para': 'Máxima personalización, extensiones, control de plantillas de prompt', 'Nivel de configuración': 'Alto (backend y frontend separados)', 'Acceso a backend/modelo': 'Cualquier GGUF vía backend KoboldCpp, text-generation-webui u Ollama', 'Limitación clave': 'Backend y frontend se instalan por separado; sin versión alojada' },
           { 'App': '[Backyard AI (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026)', 'Ideal para': 'Chat de personajes local de baja fricción con Character Hub integrado', 'Nivel de configuración': 'Mínimo (un solo instalador)', 'Acceso a backend/modelo': 'Modelos locales incluidos más Backyard Cloud opcional', 'Limitación clave': 'Sin chats grupales; app de código cerrado; solo lista de modelos curada' },
-          { 'App': '[RisuAI](/es/power-local-llm/risuai-review)', 'Ideal para': 'Interfaz de rol de nivel inicial, web o autoalojada', 'Nivel de configuración': 'Medio (web o autoalojado, backend sigue siendo necesario)', 'Acceso a backend/modelo': 'Backend conectado/GGUF vía un servicio vinculado', 'Limitación clave': 'Ecosistema de extensiones más pequeño que SillyTavern; sigue necesitando un backend separado' },
+          { 'App': '[RisuAI](/es/power-local-llm/risuai-review)', 'Ideal para': 'Interfaz de rol de nivel inicial, web o autoalojada', 'Nivel de configuración': 'Medio (web o autoalojado, backend sigue siendo necesario)', 'Acceso a backend/modelo': 'Backend conectado/GGUF vía un servicio vinculado', 'Limitación clave': 'Necesita un backend de modelo o una API conectados' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Quién debería usar Agnai',
         items: [
-          '**Lector que quiere rol grupal multiusuario/multibot.** La configuración multiusuario y las conversaciones grupales de Agnai vienen integradas, a diferencia de la mayoría de frontends de rol individuales.',
+          '**Lector que quiere rol grupal multiusuario/multibot.** Las cuentas de varios usuarios y las conversaciones grupales vienen integradas.',
           '**Lector que quiere autoalojar sin base de datos.** El modo Guest Only funciona sin MongoDB ni Redis, útil para una prueba local rápida antes de comprometerse con una configuración completa.',
           '**Lector que quiere elegir entre varios backends de servicios de IA.** Compatible con Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter y Mancer, todos soportados sin cambiar de frontend.',
           '**Lector que quiere creación de personajes asistida por IA.** Generar una tarjeta de personaje a partir de un prompt en lugar de escribir W++ o Square Bracket Format a mano.',
@@ -979,8 +1000,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Quién no debería usar Agnai',
         items: [
-          '**Lector que quiere específicamente conectar Ollama.** Ollama no es un backend nativo de Agnai; quienes usan solo Ollama deberían considerar [SillyTavern](/es/local-llms/sillytavern-review), que lista Ollama como backend soportado, o añadir primero un proxy compatible con OpenAI delante de Ollama.',
-          '**Lector que quiere el ecosistema de extensiones más grande.** La biblioteca de extensiones comunitaria de SillyTavern es más grande que la de Agnai, según la actividad de cada repositorio.',
+          '**Quieres chats multijugador con un modelo local.** Los proveedores Local / Self-Host envían las solicitudes desde tu navegador, y la app indica que esos chats no admiten multijugador.',
+          '**Quieres un ecosistema de complementos.** SillyTavern documenta un [sistema de extensiones](https://docs.sillytavern.app/extensions/); el README de Agnai no presenta uno equivalente.',
           "**Lector que quiere una app de escritorio para un solo jugador sin configuración.** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) cumplía ese papel, pero ha cerrado; en esta comparación ya no queda ninguna opción de escritorio sin configuración.",
           '**Lector que necesita precios de suscripción fijos y publicados antes de comprometerse.** El precio de la suscripción alojada de Agnai no está publicado en su propia documentación; confirma los precios actuales directamente en agnai.chat.',
         ],
@@ -990,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Errores comunes al configurar Agnai',
         items: [
           '**Asumir que Agnai ejecuta su propio modelo.** No es así — cada conversación se envía al servicio de IA externo configurado (compatible con Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter o Mancer).',
-          '**Asumir que Ollama funciona sin más.** No es uno de los servicios nativos listados por Agnai; conectarlo requiere una capa proxy compatible con OpenAI por delante, no un simple ajuste.',
+          '**Esperar multijugador con un modelo local.** Cuando el navegador hace las solicitudes ("Use Local Requests" o un proveedor Local / Self-Host), el chat no admite multijugador.',
           '**Saltarse MongoDB y esperar datos persistentes entre dispositivos.** El modo Guest Only sin base de datos guarda los datos solo en el almacenamiento local del navegador — no se sincroniza entre dispositivos y no sobrevive a una caché de navegador borrada.',
           '**Alojar públicamente una instancia modificada sin revisar las obligaciones de AGPL-3.0.** AGPL-3.0 exige que las versiones modificadas disponibles en red también compartan su código fuente — algo que quien autoaloje una instancia pública debe tener en cuenta.',
         ],
@@ -1002,20 +1023,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué es Agnai?', a: 'Agnai (también llamado Agnaistic) es una plataforma de chat de rol con IA de código abierto, disponible alojada en [agnai.chat](https://agnai.chat) o autoalojada desde [agnaistic/agnai](https://github.com/agnaistic/agnai) en GitHub, bajo licencia AGPL-3.0. Se conecta a servicios de IA externos en lugar de ejecutar su propio modelo.' },
           { q: '¿Cuál es la diferencia entre Agnai, Agnaistic y agnai.chat?', a: 'Son el mismo proyecto. Agnai es el nombre del producto, Agnaistic es el nombre del repositorio de código abierto, del paquete npm y de la imagen de Docker ([agnaistic/agnai](https://github.com/agnaistic/agnai)), y [agnai.chat](https://agnai.chat) es su versión alojada.' },
           { q: '¿Es Agnai gratis?', a: 'Sí. El software autoalojado es gratuito y de código abierto bajo AGPL-3.0. El sitio alojado agnai.chat también es gratis con tu propia clave API de servicio de IA o el backend gratuito AI Horde; además ofrece una suscripción de pago para acceso prioritario a los modelos alojados propios de Agnai, aunque el precio concreto no está publicado en la documentación del proyecto.' },
-          { q: '¿Agnai soporta Ollama?', a: 'No directamente. El README de Agnai lista backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter y Mancer como servicios de IA soportados — Ollama no está entre ellos. Conectar Ollama requiere dirigirlo a través de una capa proxy compatible con OpenAI en lugar de una integración nativa.' },
+          { q: '¿Agnai es compatible con Ollama?', a: 'Sí, según su código fuente. Las [definiciones de proveedores](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) incluyen una entrada de Ollama con la dirección predeterminada `http://localhost:11434/v1`, aunque la lista de servicios del README no menciona Ollama. PromptQuorum no ha probado la conexión.' },
           { q: '¿Cómo autoalojo Agnai?', a: 'Instálalo como paquete npm con `npm install agnai -g`, luego ejecuta `agnai`; o usa Docker con `docker compose -p agnai -f self-host.docker-compose.yml up -d` (con MongoDB) o `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` (sin MongoDB). MongoDB y Redis son ambos opcionales.' },
           { q: '¿Necesito MongoDB para autoalojar Agnai?', a: 'No. MongoDB y Redis son ambos opcionales. Sin MongoDB, Agnai funciona en modo anónimo "Guest Only" y guarda tus datos en el almacenamiento local del navegador en lugar de una base de datos.' },
           { q: '¿Qué formatos de persona/personaje soporta Agnai?', a: 'Cuatro formatos de esquema de persona: W++, Square Bracket Format (SBF), Boostyle y texto plano, según el README de GitHub del proyecto.' },
-          { q: '¿Cómo se compara Agnai con SillyTavern?', a: 'Agnai soporta conversaciones grupales multiusuario/multibot y sistema multiusuario que SillyTavern no ofrece de forma nativa, pero SillyTavern soporta más backends (incluido Ollama) y tiene un ecosistema de extensiones más grande. Consulta la comparación completa en [SillyTavern vs. Agnai vs. RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
+          { q: '¿Cómo se compara Agnai con SillyTavern?', a: 'Agnai permite que varios usuarios y varios bots compartan una conversación. SillyTavern tiene [chats de grupo](https://docs.sillytavern.app/usage/core-concepts/groupchats/) con varios personajes y [cuentas de usuario](https://docs.sillytavern.app/administration/multi-user/) opcionales, donde cada cuenta conserva sus propios chats, y documenta un [sistema de extensiones](https://docs.sillytavern.app/extensions/). Consulta la comparación completa en [SillyTavern vs. Agnai vs. RisuAI](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
           { q: '¿Puede Agnai generar imágenes?', a: 'Sí, mediante servicios de generación de imágenes de terceros conectados, configurados igual que los servicios de IA de texto, según la propia lista de funciones del proyecto.' },
-          { q: '¿Se mantiene activamente el código de Agnai?', a: 'El repositorio [agnaistic/agnai](https://github.com/agnaistic/agnai) no está archivado y no es un fork; comprueba directamente el historial de commits del repositorio para conocer la actividad más reciente, ya que este estado puede cambiar tras la fecha de última verificación de esta reseña.' },
+          { q: '¿Se mantiene activamente el código de Agnai?', a: 'El repositorio no está archivado. Su último commit es del ' + lastUpdate('es') + '. No hay releases en GitHub, y el último [paquete npm](https://www.npmjs.com/package/agnai), versión 1.0.555, es del ' + formatDisplayDate('2026-03-04', 'es') + ', así que la instalación por npm puede ir por detrás del repositorio.' },
+          { q: '¿Puedo usar Agnai como invitado, sin cuenta?', a: 'Sí. La página de acceso ofrece iniciar sesión, registrarse o continuar como invitado. Según el README, los datos de los usuarios anónimos se guardan en el almacenamiento local del navegador: no se comparten entre dispositivos y se pierden si borras los datos del sitio.' },
+          { q: '¿Agnai tiene un hub de personajes?', a: 'El código fuente incluye una página CharHub en `/chub` que explora personajes de chub.ai. Su entrada de menú está desactivada por defecto y aparece después de abrir esa página. También puedes importar tarjetas de personaje; el importador cita los formatos Agnaistic, CAI, TavernAI, TextGen y Pygmalion. PromptQuorum no ha probado CharHub en [agnai.chat](https://agnai.chat).' },
+          { q: '¿Puedo usar un proxy o mi propio endpoint compatible con OpenAI en Agnai?', a: 'Sí. La configuración de proveedores incluye entradas personalizadas OpenAI Compatible y Local / Self-Host donde escribes una URL. Para un modelo en tu equipo, un proveedor Local / Self-Host hace que el navegador envíe la solicitud; el servidor del modelo puede necesitar permitir las solicitudes de la página de Agnai. PromptQuorum no ha probado esta configuración.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Agnai se gana su lugar entre los frontends de rol autoalojables al combinar conversaciones grupales multiusuario/multibot con soporte para nueve servicios de IA externos —backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter y Mancer— bajo licencia de código abierto AGPL-3.0. El autoalojamiento es realmente de baja fricción: `npm install agnai -g` o un solo comando Docker, con MongoDB y Redis ambos opcionales. Las contrapartidas son concretas, no vagas: sin soporte nativo de Ollama (se necesita en su lugar un proxy compatible con OpenAI), un ecosistema de extensiones más pequeño que SillyTavern, y precios no publicados para el nivel de suscripción alojada. Quienes quieren rol grupal en varios backends de servicios de IA sin configurar una app separada para cada uno obtienen valor real de Agnai; quienes usan solo Ollama, o quieren el ecosistema de extensiones más profundo, deberían comparar primero directamente con [SillyTavern](/es/local-llms/sillytavern-review).',
+          'Agnai combina conversaciones de grupo con varios usuarios y bots y una selección de servicios de IA —backends compatibles con Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter y Mancer según el README, además de Ollama, LM Studio y otras opciones locales en el código fuente— bajo la licencia de código abierto AGPL-3.0. El autoalojamiento empieza con `npm install agnai -g` o un comando Docker, con MongoDB y Redis opcionales. Las contrapartidas: las solicitudes locales desde el navegador renuncian al multijugador, el README no describe un sistema de extensiones ni publica el precio de la suscripción alojada. Si quieres extensiones, compáralo antes con [SillyTavern](/es/local-llms/sillytavern-review).',
       },
       sources: {
         id: 'sources',
@@ -1024,6 +1048,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agnai en GitHub](https://github.com/agnaistic/agnai) — README, instrucciones de instalación, licencia y lista de funciones.',
           '[Sitio alojado de Agnai](https://agnai.chat) — versión en vivo, registro e información de suscripción.',
           '[Discord de Agnai](https://discord.agnai.chat) — canal comunitario y de soporte referenciado en el README del proyecto.',
+          '[Definiciones de proveedores de Agnai](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — backends locales y remotos, incluido Ollama.',
+          '[Archivo compose de autoalojamiento](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — valores predeterminados para Docker con MongoDB.',
+          '[agnai en npm](https://www.npmjs.com/package/agnai) — versiones publicadas del paquete.',
+          '[Documentación multiusuario de SillyTavern](https://docs.sillytavern.app/administration/multi-user/) — cómo funcionan las cuentas.',
         ],
       },
       relatedReading: {
@@ -1032,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reseña de Rin Chat](/es/power-local-llm/rin-chat-review) — app de escritorio gratuita y de código cerrado para Windows y Linux que abre las tarjetas de personaje de SillyTavern y añade dados de director de juego.',
           '[Directorio de software de LLM locales](https://www.promptquorum.com/directory) — directorio completo de apps y herramientas para todas las plataformas, incluida la ficha propia de Agnai.',
-          '[Reseña de SillyTavern](/es/local-llms/sillytavern-review) — la alternativa rica en extensiones y compatible con Ollama, con la mayor superficie de configuración.',
+          '[Reseña de SillyTavern](/es/local-llms/sillytavern-review) — la alternativa con un sistema de extensiones documentado.',
           "[Reseña de Backyard AI: Chat de Personajes IA Local y Rol (cerrado)](/es/power-local-llm/backyard-ai-review-local-roleplay-2026) — servicio cerrado; el análisis explica lo que pasó.",
           '[Reseña de RisuAI](/es/power-local-llm/risuai-review) — otro frontend de rol de código abierto, posicionado entre la configuración multiusuario de Agnai y la simplicidad de Backyard AI.',
           '[SillyTavern vs. Agnai vs. RisuAI: Mejor Frontend de Rol](/es/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparación completa de los tres frontends de código abierto.',
@@ -1043,7 +1071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -1077,33 +1105,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**O Agnai é a escolha certa para quem quer um frontend de chat de roleplay de código aberto e auto-hospedável, capaz de conectar vários serviços de IA diferentes ao mesmo tempo.** Ele suporta backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter e Mancer, roda hospedado em [agnai.chat](https://agnai.chat) sem instalação, ou auto-hospedado via `npm install agnai -g` ou Docker, com MongoDB e Redis ambos opcionais. Quem usa só Ollama, ou quer o maior ecossistema de extensões, deve comparar com o [SillyTavern](/pt/local-llms/sillytavern-review) em vez disso.',
+      '**O Agnai é a escolha certa para quem quer um frontend de chat de roleplay de código aberto e auto-hospedável, capaz de conectar vários serviços de IA diferentes ao mesmo tempo.** Ele suporta backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter e Mancer, roda hospedado em [agnai.chat](https://agnai.chat) sem instalação, ou auto-hospedado via `npm install agnai -g` ou Docker, com MongoDB e Redis ambos opcionais. Para modelos locais, o código também traz [opções de Ollama e LM Studio](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts). Se você quer um sistema de extensões documentado, compare com o [SillyTavern](/pt/local-llms/sillytavern-review).',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       pt: {
         question: 'Devo usar o Agnai para roleplay e chat de personagens com IA?',
         answer:
-          'Use o Agnai se você quer um frontend de chat de roleplay de código aberto e auto-hospedável que suporte conversas em grupo multiusuário/multibot e possa conectar vários serviços de IA diferentes (compatível com Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) sem trocar de app. Não use se você quer especificamente suporte nativo ao Ollama ou o maior ecossistema de extensões — o SillyTavern cobre ambos.',
+          'Use o Agnai se você quer um frontend de roleplay de código aberto e auto-hospedável, com conversas em grupo de vários usuários e bots e vários serviços de IA, incluindo uma opção de Ollama para modelos locais. Se precisa de um sistema de extensões documentado, veja o SillyTavern.',
         bullets: [
           'Código aberto, licenciado sob AGPL-3.0, auto-hospedável via npm (`npm install agnai -g`) ou Docker; MongoDB e Redis são ambos opcionais.',
           'Conecta-se a 9 serviços de IA externos: backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Suporta conversas em grupo (vários usuários, vários bots), quatro formatos de persona, livros de memória/lore, e geração de personagens assistida por IA.',
           'A versão hospedada em [agnai.chat](https://agnai.chat) não precisa de instalação e tem um nível gratuito mais uma assinatura paga opcional.',
-          'Não lista o Ollama como backend nativo — conectar o Ollama exige uma camada de proxy compatível com OpenAI, não uma configuração direta.',
+          'Modelos locais: o código-fonte lista Ollama, llama.cpp, KoboldCpp e LM Studio. Requisições locais pelo navegador não suportam multijogador.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1133,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A auto-hospedagem se instala como um pacote npm (`npm install agnai -g`) ou via Docker; MongoDB e Redis são ambos opcionais — sem banco de dados, o Agnai roda em modo anônimo "Guest Only" e guarda os dados no navegador.',
           'Recursos principais: conversas em grupo multiusuário/multibot, cartões de personagem em quatro formatos de persona (W++, Square Bracket Format, Boostyle, texto simples), livros de memória/lore e geração de personagens assistida por IA.',
           'A versão hospedada em [agnai.chat](https://agnai.chat) não precisa de instalação e oferece um nível gratuito mais uma assinatura paga opcional para acesso prioritário aos modelos hospedados próprios do Agnai.',
-          'O Agnai não lista o Ollama como serviço de IA nativo — conectar um modelo servido pelo Ollama só funciona via uma camada de proxy compatível com OpenAI, não uma integração direta.',
+          'Para modelos locais, a [lista de provedores no código-fonte](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) do Agnai inclui Ollama, llama.cpp, KoboldCpp, LM Studio e vLLM, embora a lista de serviços do README não os cite.',
           'Comparação com [SillyTavern](/pt/local-llms/sillytavern-review), [Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) e [RisuAI](/pt/power-local-llm/risuai-review) — ficha complementar no [Diretório de Software de LLMs Locais](https://www.promptquorum.com/directory).',
         ],
       },
@@ -1155,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Como obter o Agnai: hospedado ou auto-hospedado',
         content:
-          '**O Agnai está disponível de duas formas: o site hospedado gratuito em agnai.chat, ou auto-hospedado na sua própria máquina ou servidor.** A auto-hospedagem dá controle total sobre dados e configuração de serviços de IA; a versão hospedada não exige nenhuma instalação.',
+          '**O Agnai está disponível de duas formas: o site hospedado gratuito em agnai.chat, ou auto-hospedado na sua própria máquina ou servidor.** Na auto-hospedagem, o servidor do Agnai e os dados ficam com você; os prompts continuam indo para o serviço de IA conectado. A versão hospedada não exige nenhuma instalação.',
         columns: ['Caminho', 'Como obter'],
         rows: [
           { 'Caminho': 'Hospedado (sem instalação)', 'Como obter': '[agnai.chat](https://agnai.chat) — cadastre-se ou use anonimamente, depois conecte um serviço de IA nas Configurações' },
@@ -1164,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Caminho': 'Auto-hospedado via Docker (sem MongoDB)', 'Como obter': '`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`, depois abra `http://localhost:3001`' },
           { 'Caminho': 'Build manual / de desenvolvedor', 'Como obter': 'Clone o repositório, instale o [Node.js](https://nodejs.org/en/download/), execute `npm run deps`, depois `npm run build:all` e `npm run start`' },
         ],
-        note: 'MongoDB e Redis são ambos opcionais para a auto-hospedagem. Sem o MongoDB, o Agnai roda em modo anônimo "Guest Only" e guarda os dados no armazenamento local do navegador em vez de um banco de dados — conveniente para um teste rápido, mas não compartilhável entre dispositivos ou navegadores. Verifique os comandos de instalação atuais no [README do GitHub](https://github.com/agnaistic/agnai) antes de executá-los, já que as instruções de pacote e Docker podem mudar entre versões.',
+        note: 'MongoDB e Redis são ambos opcionais para a auto-hospedagem. Sem o MongoDB, o Agnai roda em modo anônimo "Guest Only" e guarda os dados no armazenamento local do navegador em vez de um banco de dados — conveniente para um teste rápido, mas não compartilhável entre dispositivos ou navegadores. Verifique os comandos de instalação atuais no [README do GitHub](https://github.com/agnaistic/agnai) antes de executá-los, já que as instruções de pacote e Docker podem mudar entre versões. O [arquivo compose de auto-hospedagem](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) de exemplo define uma senha de administrador e um segredo JWT padrão; troque os dois antes que outras pessoas acessem o servidor.',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -1172,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O Agnai se conecta a serviços de IA externos em vez de embutir seu próprio modelo** — backends compatíveis com Kobold (incluindo KoboldCpp), NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter e Mancer, segundo o próprio [README do GitHub](https://github.com/agnaistic/agnai) do projeto. Chaves de API ou endpoints fornecidos pelo usuário configuram cada serviço por usuário.',
         items: [
-          '**Conversas em grupo.** Vários usuários e vários bots podem compartilhar a mesma conversa — um recurso multiusuário que a maioria dos apps de roleplay individuais não oferece.',
+          '**Conversas em grupo.** Vários usuários e vários bots podem compartilhar a mesma conversa.',
           '**Cartões de personagem e formatos de persona.** O Agnai suporta quatro formatos de esquema de persona: W++, Square Bracket Format (SBF), Boostyle e texto simples — cartões de personagem existentes escritos em qualquer um desses formatos podem ser importados.',
           '**Livros de memória/lore.** Fatos persistentes de mundo e personagem são injetados automaticamente no contexto, o mesmo mecanismo que o SillyTavern chama de lorebooks.',
           '**Geração de personagens assistida por IA.** O Agnai pode gerar um cartão de personagem a partir de um prompt usando o serviço de IA conectado, em vez de exigir que o usuário escreva um do zero.',
@@ -1180,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Recursos de pipeline opcionais.** Rodar com `agnai --pipeline` ativa memória de longo prazo e incorporação de artigos da Wikipédia/PDF, segundo o README do projeto — isso exige o serviço de pipeline adicional baseado em Python.',
           '**Geração de imagens.** O Agnai pode gerar imagens por meio de serviços de geração de imagens de terceiros conectados, configurados da mesma forma que os serviços de IA de texto.',
         ],
-        note: 'O Agnai não lista o Ollama entre seus serviços de IA nativos em seu próprio README. Conectar um modelo servido pelo Ollama ao Agnai só funciona indiretamente, por meio de uma camada de proxy compatível com OpenAI na frente do Ollama — não é uma integração direta e embutida como com Kobold, OpenAI ou Claude. Verifique os serviços atualmente suportados no [README do GitHub](https://github.com/agnaistic/agnai) antes de presumir que um backend específico funciona de imediato.',
+        note: 'A lista de serviços do README não cita o Ollama, mas as [definições de provedores](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) do projeto incluem em Local / Self-Host o Ollama (padrão `http://localhost:11434/v1`), llama.cpp, KoboldCpp, LM Studio, LocalAI, vLLM, TabbyAPI, Aphrodite e text-generation-webui. A PromptQuorum não testou essas conexões.',
       },
       pricing: {
         id: 'pricing',
@@ -1202,9 +1230,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Trade-offs: vantagens vs. limitações',
         columns: ['Vantagem', 'O que significa no uso real', 'Limitação / ressalva'],
         rows: [
-          { 'Vantagem': 'Auto-hospedável e de código aberto', 'O que significa no uso real': 'Controle total dos dados, já que o Agnai roda na sua própria máquina ou servidor, e o código é auditável sob AGPL-3.0.', 'Limitação / ressalva': 'A AGPL-3.0 exige que versões modificadas rodadas publicamente em rede também compartilhem seu código-fonte.' },
+          { 'Vantagem': 'Auto-hospedável e de código aberto', 'O que significa no uso real': 'Agnai e os dados ficam na sua máquina ou servidor; código sob AGPL-3.0. Os prompts vão para o serviço conectado.', 'Limitação / ressalva': 'A AGPL-3.0 exige que versões modificadas rodadas publicamente em rede também compartilhem seu código-fonte.' },
           { 'Vantagem': 'Funciona sem banco de dados', 'O que significa no uso real': 'MongoDB e Redis são opcionais; o Agnai roda em modo anônimo Guest Only usando armazenamento do navegador.', 'Limitação / ressalva': 'Dados de convidado não sincronizam entre dispositivos ou navegadores e se perdem se o armazenamento do navegador for limpo.' },
-          { 'Vantagem': 'Vários backends de serviços de IA', 'O que significa no uso real': 'Conecte backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter ou Mancer.', 'Limitação / ressalva': 'O Ollama não é um backend nativo listado; usá-lo exige um proxy compatível com OpenAI na frente.' },
+          { 'Vantagem': 'Vários backends de serviços de IA', 'O que significa no uso real': 'Conecte backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter ou Mancer.', 'Limitação / ressalva': 'Backends locais como o Ollama estão no código-fonte, mas não na lista de serviços do README.' },
           { 'Vantagem': 'Conversas em grupo', 'O que significa no uso real': 'Vários usuários e vários bots podem compartilhar uma conversa.', 'Limitação / ressalva': 'Chat em grupo e multiusuário adicionam complexidade de configuração que um app de roleplay individual não precisa.' },
           { 'Vantagem': 'Opção hospedada gratuita', 'O que significa no uso real': 'agnai.chat não precisa de instalação e funciona com sua própria chave de API ou o backend gratuito AI Horde.', 'Limitação / ressalva': 'Conversas no site hospedado passam pelos servidores próprios do Agnai em vez de ficarem estritamente no seu dispositivo.' },
           { 'Vantagem': 'Geração de personagens assistida por IA', 'O que significa no uso real': 'Gerar um cartão de personagem a partir de um prompt em vez de escrevê-lo manualmente.', 'Limitação / ressalva': 'A qualidade da geração depende inteiramente do serviço de IA conectado que a produz.' },
@@ -1218,17 +1246,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'O Agnai está no mesmo segmento de roleplay/cliente de chat que SillyTavern, Backyard AI e RisuAI. A tabela compara esforço de configuração, flexibilidade de backend e modelo de código-fonte.',
         columns: ['App', 'Melhor para', 'Nível de configuração', 'Acesso a backend/modelo', 'Limitação principal'],
         rows: [
-          { 'App': '[Agnai](https://agnai.chat)', 'Melhor para': 'Roleplay em grupo multiusuário/multibot com vários backends de serviços de IA', 'Nível de configuração': 'Baixo (hospedado) ou médio (auto-hospedado: npm ou Docker)', 'Acesso a backend/modelo': 'Compatível com Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer', 'Limitação principal': 'Sem integração nativa com Ollama; preço da assinatura hospedada não publicado' },
-          { 'App': '[SillyTavern](/pt/local-llms/sillytavern-review)', 'Melhor para': 'Máxima personalização, extensões, controle de templates de prompt', 'Nível de configuração': 'Alto (backend e frontend separados)', 'Acesso a backend/modelo': 'Qualquer GGUF via backend KoboldCpp, text-generation-webui ou Ollama', 'Limitação principal': 'Curva de aprendizado mais íngreme do grupo; sem opção hospedada' },
+          { 'App': '[Agnai](https://agnai.chat)', 'Melhor para': 'Roleplay em grupo multiusuário/multibot com vários backends de serviços de IA', 'Nível de configuração': 'Baixo (hospedado) ou médio (auto-hospedado: npm ou Docker)', 'Acesso a backend/modelo': 'Kobold, NovelAI, AI Horde, OpenAI, Claude, OpenRouter e outros; Ollama e LM Studio por URL local', 'Limitação principal': 'Ollama fora da lista do README; preço da assinatura hospedada não publicado' },
+          { 'App': '[SillyTavern](/pt/local-llms/sillytavern-review)', 'Melhor para': 'Máxima personalização, extensões, controle de templates de prompt', 'Nível de configuração': 'Alto (backend e frontend separados)', 'Acesso a backend/modelo': 'Qualquer GGUF via backend KoboldCpp, text-generation-webui ou Ollama', 'Limitação principal': 'Backend e frontend instalados separadamente; sem versão hospedada' },
           { 'App': '[Backyard AI (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026)', 'Melhor para': 'Chat de personagens local de baixo atrito com Character Hub integrado', 'Nível de configuração': 'Mínimo (um único instalador)', 'Acesso a backend/modelo': 'Modelos locais empacotados mais Backyard Cloud opcional', 'Limitação principal': 'Sem chats em grupo; app de código fechado; apenas lista de modelos curada' },
-          { 'App': '[RisuAI](/pt/power-local-llm/risuai-review)', 'Melhor para': 'Interface de roleplay para iniciantes, web ou auto-hospedada', 'Nível de configuração': 'Médio (web ou auto-hospedado, backend ainda necessário)', 'Acesso a backend/modelo': 'Backend conectado/GGUF via um serviço vinculado', 'Limitação principal': 'Ecossistema de extensões menor que o SillyTavern; ainda exige um backend separado' },
+          { 'App': '[RisuAI](/pt/power-local-llm/risuai-review)', 'Melhor para': 'Interface de roleplay para iniciantes, web ou auto-hospedada', 'Nível de configuração': 'Médio (web ou auto-hospedado, backend ainda necessário)', 'Acesso a backend/modelo': 'Backend conectado/GGUF via um serviço vinculado', 'Limitação principal': 'Precisa de um backend de modelo ou API conectado' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Quem deve usar o Agnai',
         items: [
-          '**Leitor que quer roleplay em grupo multiusuário/multibot.** A configuração multiusuário e as conversas em grupo do Agnai vêm integradas, ao contrário da maioria dos frontends de roleplay individuais.',
+          '**Leitor que quer roleplay em grupo multiusuário/multibot.** Contas de vários usuários e conversas em grupo vêm integradas.',
           '**Leitor que quer auto-hospedar sem banco de dados.** O modo Guest Only roda sem MongoDB ou Redis, útil para um teste local rápido antes de se comprometer com uma configuração completa.',
           '**Leitor que quer escolher entre vários backends de serviços de IA.** Kobold-compatível, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter e Mancer são todos suportados sem trocar de frontend.',
           '**Leitor que quer criação de personagens assistida por IA.** Gerar um cartão de personagem a partir de um prompt em vez de escrever W++ ou Square Bracket Format à mão.',
@@ -1239,8 +1267,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Quem não deve usar o Agnai',
         items: [
-          '**Leitor que quer especificamente conectar o Ollama.** O Ollama não é um backend nativo do Agnai; leitores que usam só Ollama devem considerar o [SillyTavern](/pt/local-llms/sillytavern-review), que lista o Ollama como backend suportado, ou adicionar primeiro um proxy compatível com OpenAI na frente do Ollama.',
-          '**Leitor que quer o maior ecossistema de extensões.** A biblioteca de extensões da comunidade do SillyTavern é maior que a do Agnai, com base na atividade de repositório de cada projeto.',
+          '**Você quer chats multijogador com um modelo local.** Provedores Local / Self-Host enviam as requisições pelo seu navegador, e o app informa que esses chats não suportam multijogador.',
+          '**Você quer um ecossistema de extensões.** O SillyTavern documenta um [sistema de extensões](https://docs.sillytavern.app/extensions/); o README do Agnai não apresenta algo equivalente.',
           "**Leitor que quer um app de desktop para um jogador, sem configuração.** O [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) cumpria esse papel, mas foi encerrado; nesta comparação não resta nenhuma opção de desktop sem configuração.",
           '**Leitor que precisa de preços de assinatura fixos e publicados antes de se comprometer.** O preço da assinatura hospedada do Agnai não está publicado em sua própria documentação; confirme os preços atuais diretamente em agnai.chat.',
         ],
@@ -1250,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erros comuns ao configurar o Agnai',
         items: [
           '**Presumir que o Agnai roda seu próprio modelo.** Não roda — cada conversa é enviada para o serviço de IA externo configurado (compatível com Kobold, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter ou Mancer).',
-          '**Presumir que o Ollama funciona de imediato.** Ele não é um dos serviços nativos listados pelo Agnai; conectá-lo exige uma camada de proxy compatível com OpenAI na frente, não uma configuração direta.',
+          '**Esperar multijogador com um modelo local.** Quando o navegador faz as requisições ("Use Local Requests" ou um provedor Local / Self-Host), o chat não suporta multijogador.',
           '**Pular o MongoDB e esperar dados persistentes entre dispositivos.** O modo Guest Only sem banco de dados guarda dados apenas no armazenamento local do navegador — não sincroniza entre dispositivos e não sobrevive a um cache de navegador limpo.',
           '**Hospedar publicamente uma instância modificada sem verificar as obrigações da AGPL-3.0.** A AGPL-3.0 exige que versões modificadas disponibilizadas em rede também compartilhem seu código-fonte — algo que quem auto-hospeda uma instância pública deve levar em conta.',
         ],
@@ -1262,20 +1290,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O que é o Agnai?', a: 'O Agnai (também chamado Agnaistic) é uma plataforma de chat de roleplay com IA de código aberto, disponível hospedada em [agnai.chat](https://agnai.chat) ou auto-hospedada a partir de [agnaistic/agnai](https://github.com/agnaistic/agnai) no GitHub, licenciada sob AGPL-3.0. Ele se conecta a serviços de IA externos em vez de rodar seu próprio modelo.' },
           { q: 'Qual é a diferença entre Agnai, Agnaistic e agnai.chat?', a: 'É o mesmo projeto. Agnai é o nome do produto, Agnaistic é o nome do repositório de código aberto, do pacote npm e da imagem Docker ([agnaistic/agnai](https://github.com/agnaistic/agnai)), e [agnai.chat](https://agnai.chat) é a versão hospedada.' },
           { q: 'O Agnai é gratuito?', a: 'Sim. O software auto-hospedado é gratuito e de código aberto sob AGPL-3.0. O site hospedado agnai.chat também é gratuito de usar com sua própria chave de API de serviço de IA ou o backend gratuito AI Horde; ele ainda oferece uma assinatura paga para acesso prioritário aos modelos hospedados próprios do Agnai, embora o preço específico não esteja publicado na documentação do projeto.' },
-          { q: 'O Agnai suporta o Ollama?', a: 'Não diretamente. O README do Agnai lista backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter e Mancer como serviços de IA suportados — o Ollama não está entre eles. Conectar o Ollama exige roteá-lo por uma camada de proxy compatível com OpenAI em vez de uma integração nativa.' },
+          { q: 'O Agnai é compatível com o Ollama?', a: 'Sim, segundo o código-fonte. As [definições de provedores](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) incluem uma entrada do Ollama com o endereço padrão `http://localhost:11434/v1`, embora a lista de serviços do README não cite o Ollama. A PromptQuorum não testou a conexão.' },
           { q: 'Como faço para auto-hospedar o Agnai?', a: 'Instale como pacote npm com `npm install agnai -g`, depois execute `agnai`; ou use Docker com `docker compose -p agnai -f self-host.docker-compose.yml up -d` (com MongoDB) ou `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` (sem MongoDB). MongoDB e Redis são ambos opcionais.' },
           { q: 'Preciso do MongoDB para auto-hospedar o Agnai?', a: 'Não. MongoDB e Redis são ambos opcionais. Sem o MongoDB, o Agnai roda em modo anônimo "Guest Only" e guarda seus dados no armazenamento local do navegador em vez de um banco de dados.' },
           { q: 'Quais formatos de persona/personagem o Agnai suporta?', a: 'Quatro formatos de esquema de persona: W++, Square Bracket Format (SBF), Boostyle e texto simples, segundo o README do GitHub do projeto.' },
-          { q: 'Como o Agnai se compara ao SillyTavern?', a: 'O Agnai suporta conversas em grupo multiusuário/multibot e multiusuário que o SillyTavern não oferece nativamente, mas o SillyTavern suporta mais backends (incluindo Ollama) e tem um ecossistema de extensões maior. Veja a comparação completa em [SillyTavern vs. Agnai vs. RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
+          { q: 'Como o Agnai se compara ao SillyTavern?', a: 'No Agnai, vários usuários e vários bots podem dividir uma conversa. O SillyTavern tem [chats em grupo](https://docs.sillytavern.app/usage/core-concepts/groupchats/) com vários personagens e [contas de usuário](https://docs.sillytavern.app/administration/multi-user/) opcionais, em que cada conta mantém os próprios chats, e documenta um [sistema de extensões](https://docs.sillytavern.app/extensions/). Veja a comparação completa em [SillyTavern vs. Agnai vs. RisuAI](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
           { q: 'O Agnai consegue gerar imagens?', a: 'Sim, por meio de serviços de geração de imagens de terceiros conectados, configurados da mesma forma que os serviços de IA de texto, segundo a própria lista de recursos do projeto.' },
-          { q: 'O código do Agnai é mantido ativamente?', a: 'O repositório [agnaistic/agnai](https://github.com/agnaistic/agnai) não está arquivado e não é um fork; verifique diretamente o histórico de commits do repositório para a atividade mais recente, já que esse status pode mudar após a data da última verificação desta análise.' },
+          { q: 'O código do Agnai é mantido ativamente?', a: 'O repositório não está arquivado. O último commit é de ' + lastUpdate('pt') + '. Não há releases no GitHub, e o [pacote npm](https://www.npmjs.com/package/agnai) mais recente, versão 1.0.555, é de ' + formatDisplayDate('2026-03-04', 'pt') + ', então a instalação via npm pode estar atrás do repositório.' },
+          { q: 'Posso usar o Agnai como convidado, sem conta?', a: 'Sim. A página de login oferece entrar, registrar-se ou continuar como convidado. Segundo o README, os dados de usuários anônimos ficam no armazenamento local do navegador: não são compartilhados entre dispositivos e se perdem se você limpar os dados do site.' },
+          { q: 'O Agnai tem um hub de personagens?', a: 'O código-fonte inclui uma página CharHub em `/chub` que navega por personagens do chub.ai. O item de menu vem desativado e aparece depois que você abre essa página. Também é possível importar cartões de personagem; o importador cita os formatos Agnaistic, CAI, TavernAI, TextGen e Pygmalion. A PromptQuorum não testou o CharHub em [agnai.chat](https://agnai.chat).' },
+          { q: 'Posso usar um proxy ou meu próprio endpoint compatível com OpenAI no Agnai?', a: 'Sim. As configurações de provedor têm entradas personalizadas OpenAI Compatible e Local / Self-Host, onde você informa uma URL. Para um modelo no seu computador, um provedor Local / Self-Host faz o navegador enviar a requisição; o servidor do modelo pode precisar liberar requisições vindas da página do Agnai. A PromptQuorum não testou essa configuração.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Agnai ganha seu lugar entre os frontends de roleplay auto-hospedáveis ao combinar conversas em grupo multiusuário/multibot com suporte a nove serviços de IA externos — backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter e Mancer — sob licença de código aberto AGPL-3.0. A auto-hospedagem é genuinamente de baixo atrito: `npm install agnai -g` ou um único comando Docker, com MongoDB e Redis ambos opcionais. Os trade-offs são específicos, não vagos: sem suporte nativo ao Ollama (é necessário um proxy compatível com OpenAI em vez disso), um ecossistema de extensões menor que o SillyTavern, e preços não publicados para o nível de assinatura hospedada. Leitores que querem roleplay em grupo em vários backends de serviços de IA sem configurar um app separado para cada um obtêm valor real do Agnai; leitores que usam só Ollama, ou que querem o ecossistema de extensões mais profundo, devem comparar primeiro diretamente com o [SillyTavern](/pt/local-llms/sillytavern-review).',
+          'O Agnai combina conversas em grupo com vários usuários e bots e uma escolha de serviços de IA — backends compatíveis com Kobold, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter e Mancer segundo o README, além de Ollama, LM Studio e outras opções locais no código-fonte — sob a licença de código aberto AGPL-3.0. A auto-hospedagem começa com `npm install agnai -g` ou um comando Docker, com MongoDB e Redis opcionais. Os custos: requisições locais pelo navegador abrem mão do multijogador, o README não descreve um sistema de extensões nem publica o preço da assinatura hospedada. Se você quer extensões, compare antes com o [SillyTavern](/pt/local-llms/sillytavern-review).',
       },
       sources: {
         id: 'sources',
@@ -1284,6 +1315,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agnai no GitHub](https://github.com/agnaistic/agnai) — README, instruções de instalação, licença e lista de recursos.',
           '[Site hospedado do Agnai](https://agnai.chat) — versão ao vivo, cadastro e informações de assinatura.',
           '[Discord do Agnai](https://discord.agnai.chat) — canal de comunidade e suporte referenciado no README do projeto.',
+          '[Definições de provedores do Agnai](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — backends locais e remotos, incluindo o Ollama.',
+          '[Arquivo compose de auto-hospedagem](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — padrões para Docker com MongoDB.',
+          '[agnai no npm](https://www.npmjs.com/package/agnai) — versões publicadas do pacote.',
+          '[Documentação multiusuário do SillyTavern](https://docs.sillytavern.app/administration/multi-user/) — como funcionam as contas.',
         ],
       },
       relatedReading: {
@@ -1292,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Análise do Rin Chat](/pt/power-local-llm/rin-chat-review) — app de desktop gratuito e de código fechado para Windows e Linux que abre os cartões de personagem do SillyTavern e adiciona dados de mestre de jogo.',
           '[Diretório de Software de LLMs Locais](https://www.promptquorum.com/directory) — diretório completo de apps e ferramentas para todas as plataformas, incluindo a própria ficha do Agnai.',
-          '[Análise do SillyTavern](/pt/local-llms/sillytavern-review) — a alternativa rica em extensões e compatível com Ollama, com a maior superfície de configuração.',
+          '[Análise do SillyTavern](/pt/local-llms/sillytavern-review) — a alternativa com um sistema de extensões documentado.',
           "[Análise do Backyard AI: Chat de Personagens IA Local e Roleplay (encerrado)](/pt/power-local-llm/backyard-ai-review-local-roleplay-2026) — serviço encerrado; a análise explica o que aconteceu.",
           '[Análise do RisuAI](/pt/power-local-llm/risuai-review) — outro frontend de roleplay open source, posicionado entre o multiusuário do Agnai e a simplicidade do Backyard AI.',
           '[SillyTavern vs. Agnai vs. RisuAI: Melhor Frontend de Roleplay](/pt/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — comparação completa dos três frontends open source.',
@@ -1303,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -1337,33 +1372,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnaiは、複数の異なるAIサービスを同時に接続できる、セルフホスト可能なオープンソースのロールプレイチャット・フロントエンドを求める読者に向いています。** Kobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter、Mancerに対応し、インストール不要で[agnai.chat](https://agnai.chat)上でホスト利用するか、`npm install agnai -g`またはDockerでセルフホストでき、MongoDBとRedisはいずれも任意です。Ollamaに固定している読者、または最大級の拡張機能エコシステムを求める読者は、代わりに[SillyTavern](/ja/local-llms/sillytavern-review)を比較検討してください。',
+      '**Agnaiは、複数の異なるAIサービスを同時に接続できる、セルフホスト可能なオープンソースのロールプレイチャット・フロントエンドを求める読者に向いています。** Kobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter、Mancerに対応し、インストール不要で[agnai.chat](https://agnai.chat)上でホスト利用するか、`npm install agnai -g`またはDockerでセルフホストでき、MongoDBとRedisはいずれも任意です。ローカルモデル向けには、コードに[OllamaとLM Studioの選択肢](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)も用意されています。文書化された拡張機能の仕組みが必要な場合は、[SillyTavern](/ja/local-llms/sillytavern-review)と比較してください。',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       ja: {
         question: 'AIロールプレイとキャラクターチャットにAgnaiを使うべきですか?',
         answer:
-          'アプリを切り替えずにマルチユーザー/マルチボットのグループ会話をサポートし、複数の異なるAIサービス(Kobold互換、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancer)を接続できる、オープンソースでセルフホスト可能なロールプレイチャット・フロントエンドが欲しいならAgnaiを使ってください。ネイティブなOllamaサポートや最大級の拡張機能エコシステムを特に求めるなら見送ってください — SillyTavernが両方をカバーします。',
+          '複数ユーザー・複数ボットのグループ会話と複数のAIサービス(ローカルモデル用のOllama選択肢を含む)を備えた、セルフホスト可能なオープンソースのロールプレイ用フロントエンドが欲しいならAgnaiが向いています。文書化された拡張機能の仕組みが必要ならSillyTavernを検討してください。',
         bullets: [
           'オープンソース、AGPL-3.0ライセンス、npm(`npm install agnai -g`)またはDockerでセルフホスト可能。MongoDBとRedisはいずれも任意。',
           '9つの外部AIサービスに接続:Kobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancer。',
           'グループ会話(複数ユーザー、複数ボット)、4種類のペルソナ形式、Memory/Loreブック、AI支援のキャラクター生成に対応。',
           '[agnai.chat](https://agnai.chat)のホスト版はインストール不要で、無料枠に加え任意の有料サブスクリプションがある。',
-          'Ollamaはネイティブバックエンドとして記載されていない — Ollamaの接続にはOpenAI互換プロキシ層が必要で、直接設定ではない。',
+          'ローカルモデル:ソースコードにはOllama、llama.cpp、KoboldCpp、LM Studioの選択肢があります。ブラウザーから送るローカルリクエストはマルチプレイに対応しません。',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1393,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'セルフホストはnpmパッケージ(`npm install agnai -g`)またはDocker経由でインストール。MongoDBとRedisはいずれも任意 — データベースなしではAgnaiは匿名の「Guest Only」モードで動作し、データはブラウザに保存される。',
           '主な機能:マルチユーザー/マルチボットのグループ会話、4種類のペルソナ形式(W++、Square Bracket Format、Boostyle、プレーンテキスト)のキャラクターカード、Memory/Loreブック、AI支援のキャラクター生成。',
           '[agnai.chat](https://agnai.chat)のホスト版はインストール不要で、無料枠に加え、Agnai自身のホスト型モデルへの優先アクセスを提供する任意の有料サブスクリプションがある。',
-          'AgnaiはOllamaをネイティブAIサービスとして記載していない — Ollamaで提供されるモデルの接続はOpenAI互換プロキシ層経由でのみ機能し、直接統合ではない。',
+          'ローカルモデル向けに、Agnaiの[ソースコード内のプロバイダー一覧](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)にはOllama、llama.cpp、KoboldCpp、LM Studio、vLLMがあります。READMEのサービス一覧には記載されていません。',
           '[SillyTavern](/ja/local-llms/sillytavern-review)、[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)、[RisuAI](/ja/power-local-llm/risuai-review)との比較 — [ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)内の関連エントリー。',
         ],
       },
@@ -1415,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Agnaiの入手方法:ホストかセルフホストか',
         content:
-          '**Agnaiには2つの入手方法がある:agnai.chatの無料ホスト版、または自分のマシンやサーバーでのセルフホスト。** セルフホストはデータとAIサービス設定を完全に制御できる。ホスト版はインストールが一切不要である。',
+          '**Agnaiには2つの入手方法がある:agnai.chatの無料ホスト版、または自分のマシンやサーバーでのセルフホスト。**セルフホストではAgnaiサーバーと保存データは自分の側にありますが、プロンプトは接続したAIサービスに送られます。ホスト版はインストールが一切不要である。',
         columns: ['方法', '入手方法'],
         rows: [
           { '方法': 'ホスト版(インストール不要)', '入手方法': '[agnai.chat](https://agnai.chat) — 登録するか匿名で利用し、設定でAIサービスを接続する' },
@@ -1424,7 +1459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '方法': 'Dockerでのセルフホスト(MongoDBなし)', '入手方法': '`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` を実行後 `http://localhost:3001` を開く' },
           { '方法': '手動/開発者ビルド', '入手方法': 'リポジトリをクローンし、[Node.js](https://nodejs.org/en/download/)をインストール、`npm run deps` を実行後 `npm run build:all` と `npm run start`' },
         ],
-        note: 'MongoDBとRedisはセルフホストにおいていずれも任意である。MongoDBなしでは、Agnaiは匿名の「Guest Only」モードで動作し、データベースの代わりにブラウザのローカルストレージにデータを保存する — 簡易テストには便利だが、デバイスやブラウザ間で共有できない。パッケージやDockerの手順はリリースごとに変更される可能性があるため、実行前に[GitHubのREADME](https://github.com/agnaistic/agnai)で最新のインストールコマンドを確認すること。',
+        note: 'MongoDBとRedisはセルフホストにおいていずれも任意である。MongoDBなしでは、Agnaiは匿名の「Guest Only」モードで動作し、データベースの代わりにブラウザのローカルストレージにデータを保存する — 簡易テストには便利だが、デバイスやブラウザ間で共有できない。パッケージやDockerの手順はリリースごとに変更される可能性があるため、実行前に[GitHubのREADME](https://github.com/agnaistic/agnai)で最新のインストールコマンドを確認すること。付属の[セルフホスト用composeファイル](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml)には既定の管理者パスワードとJWTシークレットが設定されています。他の人がサーバーに接続できるようになる前に両方を変更してください。',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -1432,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Agnaiは独自モデルを内蔵する代わりに外部AIサービスに接続する** — プロジェクト自身の[GitHub README](https://github.com/agnaistic/agnai)によれば、Kobold互換バックエンド(KoboldCpp含む)、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter、Mancerである。読者が提供するAPIキーやエンドポイントで各サービスをユーザーごとに設定する。',
         items: [
-          '**グループ会話。** 複数のユーザーと複数のボットが同じ会話を共有できる — ほとんどの単一ユーザー向けロールプレイアプリにはないマルチテナント機能。',
+          '**グループ会話。** 複数のユーザーと複数のボットが同じ会話を共有できます。',
           '**キャラクターカードとペルソナ形式。** Agnaiは4種類のペルソナスキーマ形式に対応する:W++、Square Bracket Format(SBF)、Boostyle、プレーンテキスト — これらいずれかの形式で書かれた既存のキャラクターカードをインポートできる。',
           '**Memory/Loreブック。** 永続的な世界観やキャラクターの設定が自動的にコンテキストに注入される — SillyTavernがLorebooksと呼ぶのと同じ仕組み。',
           '**AI支援のキャラクター生成。** 読者がゼロから書く代わりに、接続されたAIサービスを使ってプロンプトからキャラクターカードを生成できる。',
@@ -1440,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**任意のパイプライン機能。** `agnai --pipeline` で起動すると、プロジェクトのREADMEによれば長期記憶とWikipedia記事/PDFの埋め込みが有効になる — これには追加のPythonベースのパイプラインサービスが必要である。',
           '**画像生成。** Agnaiは接続されたサードパーティの画像生成サービスを通じて、テキストAIサービスと同じ方法で設定した上で画像を生成できる。',
         ],
-        note: 'Agnaiは自身のREADMEでOllamaをネイティブAIサービスの一つとして記載していない。Ollamaで提供されるモデルをAgnaiに接続するには、Ollamaの前段にOpenAI互換プロキシ層を置く間接的な方法しかなく、Kobold・OpenAI・Claudeのような直接的な組み込み統合ではない。特定のバックエンドがそのまま使えると想定する前に、[GitHubのREADME](https://github.com/agnaistic/agnai)で現在サポートされているサービスを確認すること。',
+        note: 'READMEのサービス一覧にOllamaはありませんが、プロジェクトの[プロバイダー定義](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)ではLocal / Self-HostにOllama(既定値`http://localhost:11434/v1`)、llama.cpp、KoboldCpp、LM Studio、LocalAI、vLLM、TabbyAPI、Aphrodite、text-generation-webuiが含まれます。PromptQuorumはこれらの接続をテストしていません。',
       },
       pricing: {
         id: 'pricing',
@@ -1462,9 +1497,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'トレードオフ:利点と制限',
         columns: ['利点', '実運用での意味', '制限/注意点'],
         rows: [
-          { '利点': 'セルフホスト可能かつオープンソース', '実運用での意味': 'Agnaiは自分のマシンやサーバーで動作し、コードはAGPL-3.0の下で監査可能なので、データを完全に管理できる。', '制限/注意点': 'AGPL-3.0では、ネットワーク経由で公開運用する改変版もソースコードを公開する必要がある。' },
+          { '利点': 'セルフホスト可能かつオープンソース', '実運用での意味': 'Agnaiと保存データは自分のPCやサーバーにあり、コードはAGPL-3.0で公開。プロンプトは接続先サービスに送られます。', '制限/注意点': 'AGPL-3.0では、ネットワーク経由で公開運用する改変版もソースコードを公開する必要がある。' },
           { '利点': 'データベースなしで動作', '実運用での意味': 'MongoDBとRedisは任意であり、Agnaiはブラウザストレージを使う匿名のGuest Onlyモードで動作する。', '制限/注意点': 'ゲストデータはデバイスやブラウザ間で同期されず、ブラウザストレージを消去すると失われる。' },
-          { '利点': '複数のAIサービスバックエンド', '実運用での意味': 'Kobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancerに接続できる。', '制限/注意点': 'Ollamaは記載されたネイティブバックエンドではない — 利用には前段にOpenAI互換プロキシが必要。' },
+          { '利点': '複数のAIサービスバックエンド', '実運用での意味': 'Kobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancerに接続できる。', '制限/注意点': 'Ollamaなどのローカルバックエンドはソースコードにありますが、READMEのサービス一覧にはありません。' },
           { '利点': 'グループ会話', '実運用での意味': '複数のユーザーと複数のボットが一つの会話を共有できる。', '制限/注意点': 'グループチャットとマルチテナントは、単一ユーザー向けロールプレイアプリには不要なセットアップの複雑さを加える。' },
           { '利点': '無料のホストオプション', '実運用での意味': 'agnai.chatはインストール不要で、自分のAPIキーまたは無料のAI Hordeバックエンドで動作する。', '制限/注意点': 'ホスト版サイトでの会話は自分のデバイスに厳密にとどまるのではなく、Agnai自身のサーバーを経由する。' },
           { '利点': 'AI支援のキャラクター生成', '実運用での意味': 'キャラクターカードを手動で書く代わりにプロンプトから生成できる。', '制限/注意点': '生成品質は接続されたAIサービスに完全に依存する。' },
@@ -1478,17 +1513,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'AgnaiはSillyTavern、Backyard AI、RisuAIと同じロールプレイ/チャットクライアントのセグメントに位置する。以下の表はセットアップの手間、バックエンドの柔軟性、ソースコードモデルを比較する。',
         columns: ['アプリ', '最適な用途', 'セットアップの難易度', 'バックエンド/モデルアクセス', '主な制限'],
         rows: [
-          { 'アプリ': '[Agnai](https://agnai.chat)', '最適な用途': '複数のAIサービスバックエンドをまたいだマルチユーザー/マルチボットのグループロールプレイ', 'セットアップの難易度': '低(ホスト版)または中(セルフホスト:npmまたはDocker)', 'バックエンド/モデルアクセス': 'Kobold互換、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancer', '主な制限': 'ネイティブなOllama統合がない;ホスト版のサブスクリプション価格は未公開' },
-          { 'アプリ': '[SillyTavern](/ja/local-llms/sillytavern-review)', '最適な用途': '最大限のカスタマイズ、拡張機能、プロンプトテンプレート制御', 'セットアップの難易度': '高(バックエンドとフロントエンドが別)', 'バックエンド/モデルアクセス': 'KoboldCpp、text-generation-webui、Ollamaバックエンド経由で任意のGGUF', '主な制限': 'グループの中で最も急な学習曲線;ホストオプションなし' },
+          { 'アプリ': '[Agnai](https://agnai.chat)', '最適な用途': '複数のAIサービスバックエンドをまたいだマルチユーザー/マルチボットのグループロールプレイ', 'セットアップの難易度': '低(ホスト版)または中(セルフホスト:npmまたはDocker)', 'バックエンド/モデルアクセス': 'Kobold、NovelAI、AI Horde、OpenAI、Claude、OpenRouterなど。OllamaとLM StudioはローカルURLで接続', '主な制限': 'READMEのサービス一覧にOllamaがない。ホスト版サブスク料金は非公開' },
+          { 'アプリ': '[SillyTavern](/ja/local-llms/sillytavern-review)', '最適な用途': '最大限のカスタマイズ、拡張機能、プロンプトテンプレート制御', 'セットアップの難易度': '高(バックエンドとフロントエンドが別)', 'バックエンド/モデルアクセス': 'KoboldCpp、text-generation-webui、Ollamaバックエンド経由で任意のGGUF', '主な制限': 'バックエンドとフロントエンドを別々に構築。ホスト版はない' },
           { 'アプリ': '[Backyard AI (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)', '最適な用途': '組み込みのCharacter Hubを備えた低摩擦なローカルキャラクターチャット', 'セットアップの難易度': '最小(インストーラー1本)', 'バックエンド/モデルアクセス': '同梱のローカルモデルに加え任意のBackyard Cloud', '主な制限': 'グループチャットなし;クローズドソースアプリ;厳選されたモデルリストのみ' },
-          { 'アプリ': '[RisuAI](/ja/power-local-llm/risuai-review)', '最適な用途': 'ウェブまたはセルフホストの入門レベルのロールプレイUI', 'セットアップの難易度': '中(ウェブまたはセルフホスト、バックエンドは依然として必要)', 'バックエンド/モデルアクセス': '接続されたサービス経由のバックエンド/GGUF', '主な制限': 'SillyTavernより小さい拡張機能エコシステム;依然として別のバックエンドが必要' },
+          { 'アプリ': '[RisuAI](/ja/power-local-llm/risuai-review)', '最適な用途': 'ウェブまたはセルフホストの入門レベルのロールプレイUI', 'セットアップの難易度': '中(ウェブまたはセルフホスト、バックエンドは依然として必要)', 'バックエンド/モデルアクセス': '接続されたサービス経由のバックエンド/GGUF', '主な制限': '接続するモデルバックエンドかAPIが必要' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Agnaiを使うべき人',
         items: [
-          '**マルチユーザー/マルチボットのグループロールプレイを求める読者。** ほとんどの単一ユーザー向けロールプレイフロントエンドとは異なり、Agnaiのマルチテナントとグループ会話は組み込まれている。',
+          '**マルチユーザー/マルチボットのグループロールプレイを求める読者。** 複数ユーザーのアカウントとグループ会話が組み込まれています。',
           '**データベースなしでセルフホストしたい読者。** Guest Onlyモードは MongoDBやRedisなしで動作し、本格的なセットアップに踏み切る前の簡易ローカルテストに便利。',
           '**AIサービスバックエンドを選びたい読者。** Kobold互換、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancerがフロントエンドを切り替えずにすべて利用できる。',
           '**AI支援のキャラクター作成を求める読者。** W++やSquare Bracket Formatを手で書く代わりに、プロンプトからキャラクターカードを生成できる。',
@@ -1499,8 +1534,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Agnaiを使うべきでない人',
         items: [
-          '**特にOllamaを接続したい読者。** OllamaはAgnaiのネイティブバックエンドではない。Ollamaに固定している読者は、Ollamaをサポートバックエンドとして記載している[SillyTavern](/ja/local-llms/sillytavern-review)を検討するか、Ollamaの前にOpenAI互換プロキシをまず追加すべきである。',
-          '**最大級の拡張機能エコシステムを求める読者。** それぞれのプロジェクトのリポジトリ活動に基づくと、SillyTavernのコミュニティ拡張機能ライブラリはAgnaiより大きい。',
+          '**ローカルモデルでマルチプレイのチャットをしたい人。**Local / Self-Hostのプロバイダーはブラウザーからリクエストを送り、アプリによるとそのチャットはマルチプレイに対応しません。',
+          '**拡張機能のエコシステムを求める人。**SillyTavernには[拡張機能の仕組み](https://docs.sillytavern.app/extensions/)が文書化されていますが、AgnaiのREADMEには同等のものは記載されていません。',
           "**設定不要の一人用デスクトップアプリがほしい読者。** [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026)がその役割を担っていましたがサービスを終了したため、この比較に設定不要のデスクトップ選択肢は残っていません。",
           '**契約前に確定・公開済みのサブスクリプション価格が必要な読者。** Agnaiのホスト版サブスクリプション階層の価格は自身のドキュメントに公開されていない。現在の価格はagnai.chatで直接確認すること。',
         ],
@@ -1510,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Agnaiセットアップでよくある間違い',
         items: [
           '**Agnaiが独自モデルを実行していると思い込む。** そうではない — すべての会話は設定された外部AIサービス(Kobold互換、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancer)に振り分けられる。',
-          '**Ollamaがそのまま使えると思い込む。** Ollamaは Agnaiに記載されているネイティブサービスの一つではない。接続には直接設定ではなく、前段にOpenAI互換プロキシ層が必要である。',
+          '**ローカルモデルでマルチプレイを期待する。**ブラウザーがリクエストを送る場合(「Use Local Requests」またはLocal / Self-Hostプロバイダー)、チャットはマルチプレイに対応しません。',
           '**MongoDBを省略しつつデバイス間で永続するデータを期待する。** データベースなしのGuest Onlyモードはブラウザのローカルストレージにのみデータを保存する — デバイス間で同期せず、ブラウザキャッシュを消去すると残らない。',
           '**AGPL-3.0の義務を確認せずに改変インスタンスを公開ホストする。** AGPL-3.0は、ネットワーク経由で公開された改変版もソースコードを公開することを求める — 公開インスタンスをセルフホストする人はこれを考慮すべきである。',
         ],
@@ -1522,20 +1557,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Agnaiとは何ですか?', a: 'Agnai(Agnaisticとも呼ばれる)は、[agnai.chat](https://agnai.chat)でホスト利用できるか、GitHubの[agnaistic/agnai](https://github.com/agnaistic/agnai)からセルフホストできる、AGPL-3.0ライセンスのオープンソースAIロールプレイチャット基盤です。独自モデルを実行する代わりに外部AIサービスに接続します。' },
           { q: 'Agnai、Agnaistic、agnai.chatの違いは何ですか?', a: '同じプロジェクトです。Agnaiは製品名、Agnaisticはオープンソースのリポジトリ、npmパッケージ、Dockerイメージの名称([agnaistic/agnai](https://github.com/agnaistic/agnai))、[agnai.chat](https://agnai.chat)はそのホスト版です。' },
           { q: 'Agnaiは無料ですか?', a: 'はい。セルフホストのソフトウェアはAGPL-3.0の下で無料かつオープンソースです。ホスト版のagnai.chatも自分のAIサービスAPIキーまたは無料のAI Hordeバックエンドで無料利用できます。さらに、Agnai自身のホスト型モデルへの優先アクセスを提供する有料サブスクリプションもありますが、具体的な価格はプロジェクトのドキュメントに公開されていません。' },
-          { q: 'AgnaiはOllamaに対応していますか?', a: '直接的には対応していません。AgnaiのREADMEは対応AIサービスとしてKobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter、Mancerを挙げていますが、Ollamaは含まれていません。Ollamaの接続には、ネイティブ統合ではなくOpenAI互換プロキシ層を経由させる必要があります。' },
+          { q: 'AgnaiはOllamaに対応していますか?', a: 'ソースコード上は対応しています。[プロバイダー定義](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)に既定アドレス`http://localhost:11434/v1`のOllama項目があります。ただしREADMEのサービス一覧にOllamaは記載されていません。PromptQuorumはこの接続をテストしていません。' },
           { q: 'Agnaiをどうやってセルフホストしますか?', a: '`npm install agnai -g`でnpmパッケージとしてインストール後 `agnai` を実行するか、Dockerで `docker compose -p agnai -f self-host.docker-compose.yml up -d`(MongoDBあり)または `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`(MongoDBなし)を使います。MongoDBとRedisはいずれも任意です。' },
           { q: 'Agnaiをセルフホストするのに MongoDBは必要ですか?', a: 'いいえ。MongoDBとRedisはいずれも任意です。MongoDBがない場合、Agnaiは匿名の「Guest Only」モードで動作し、データベースの代わりにブラウザのローカルストレージにデータを保存します。' },
           { q: 'Agnaiが対応するペルソナ/キャラクター形式は何ですか?', a: 'プロジェクトのGitHub READMEによれば、W++、Square Bracket Format(SBF)、Boostyle、プレーンテキストの4種類のペルソナスキーマ形式です。' },
-          { q: 'AgnaiはSillyTavernとどう比較されますか?', a: 'AgnaiはSillyTavernがネイティブでは提供しないマルチユーザー/マルチボットのグループ会話とマルチテナントに対応していますが、SillyTavernはより多くのバックエンド(Ollamaを含む)に対応し、より大きな拡張機能エコシステムを持ちます。完全な比較は[SillyTavern vs. Agnai vs. RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)を参照してください。' },
+          { q: 'AgnaiはSillyTavernとどう比較されますか?', a: 'Agnaiは複数のユーザーと複数のボットが1つの会話を共有できます。SillyTavernには複数キャラクターの[グループチャット](https://docs.sillytavern.app/usage/core-concepts/groupchats/)と任意の[ユーザーアカウント](https://docs.sillytavern.app/administration/multi-user/)があり、アカウントごとにチャットは別々です。[拡張機能の仕組み](https://docs.sillytavern.app/extensions/)も文書化されています。詳しくは[SillyTavern vs. Agnai vs. RisuAIの比較](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)をご覧ください。' },
           { q: 'Agnaiは画像を生成できますか?', a: 'はい、プロジェクト自身の機能リストによれば、接続されたサードパーティの画像生成サービスを通じて、テキストAIサービスと同じ方法で設定した上で画像を生成できます。' },
-          { q: 'Agnaiのコードは活発にメンテナンスされていますか?', a: '[agnaistic/agnai](https://github.com/agnaistic/agnai)リポジトリはアーカイブされておらず、フォークでもありません。このステータスは本レビューの最終確認日以降に変わる可能性があるため、最新の活動状況はリポジトリのコミット履歴で直接確認してください。' },
+          { q: 'Agnaiのコードは活発にメンテナンスされていますか?', a: 'リポジトリはアーカイブされていません。最終コミットは' + lastUpdate('ja') + 'です。GitHubのリリースはなく、最新の[npmパッケージ](https://www.npmjs.com/package/agnai)(バージョン1.0.555)の日付は' + formatDisplayDate('2026-03-04', 'ja') + 'のため、npmでの導入はリポジトリより古い場合があります。' },
+          { q: 'Agnaiはアカウントなしでゲストとして使えますか?', a: 'はい。ログインページでは、ログイン、登録、ゲストとして続行のいずれかを選べます。READMEによると、匿名ユーザーのデータはブラウザーのローカルストレージに保存されます。端末間で共有されず、サイトデータを消去すると失われます。' },
+          { q: 'Agnaiにキャラクターハブはありますか?', a: 'ソースコードには`/chub`にchub.aiのキャラクターを閲覧するCharHubページがあります。メニュー項目は初期状態では非表示で、このページを開くと表示されます。キャラクターカードのインポートも可能で、対応形式としてAgnaistic、CAI、TavernAI、TextGen、Pygmalionが挙げられています。PromptQuorumは[agnai.chat](https://agnai.chat)上のCharHubをテストしていません。' },
+          { q: 'Agnaiでプロキシや独自のOpenAI互換エンドポイントを使えますか?', a: 'はい。プロバイダー設定には、URLを入力するOpenAI CompatibleとLocal / Self-Hostのカスタム項目があります。自分のPC上のモデルでは、Local / Self-Hostプロバイダーを使うとブラウザーがリクエストを送ります。モデルサーバー側でAgnaiのページからのリクエストを許可する必要がある場合があります。PromptQuorumはこの構成をテストしていません。' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
         content:
-          'Agnaiは、マルチユーザー/マルチボットのグループ会話と、Kobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter、Mancerという9つの外部AIサービスへの対応を、オープンソースのAGPL-3.0ライセンスの下で組み合わせることで、セルフホスト可能なロールプレイフロントエンドの中に自らの地位を築いている。セルフホストは実際に低摩擦であり、`npm install agnai -g`または単一のDockerコマンドで済み、MongoDBとRedisはいずれも任意である。トレードオフは曖昧ではなく具体的だ:ネイティブなOllamaサポートはなく(代わりにOpenAI互換プロキシが必要)、SillyTavernより小さい拡張機能エコシステムであり、ホスト版サブスクリプション階層の価格は未公開である。複数のAIサービスバックエンドをまたいだグループロールプレイを、それぞれに別々のアプリを設定せずに求める読者は、Agnaiから実質的な価値を得られる。Ollamaに固定している読者、または最も深い拡張機能エコシステムを求める読者は、まず[SillyTavern](/ja/local-llms/sillytavern-review)と直接比較すべきである。',
+          'Agnaiは、複数ユーザー・複数ボットのグループ会話と複数のAIサービス(READMEではKobold互換バックエンド、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter、Mancer、ソースコードではさらにOllamaやLM Studioなどのローカル選択肢)を、オープンソースのAGPL-3.0ライセンスで提供します。セルフホストは`npm install agnai -g`かDockerコマンドで始められ、MongoDBとRedisは任意です。注意点は、ブラウザーから送るローカルリクエストではマルチプレイが使えないこと、READMEに拡張機能の仕組みの説明やホスト版サブスクの料金がないことです。拡張機能が必要なら、まず[SillyTavern](/ja/local-llms/sillytavern-review)と比較してください。',
       },
       sources: {
         id: 'sources',
@@ -1544,6 +1582,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub上のAgnai](https://github.com/agnaistic/agnai) — README、インストール手順、ライセンス、機能リスト。',
           '[Agnaiホストサイト](https://agnai.chat) — ライブ版、登録、サブスクリプション情報。',
           '[Agnai Discord](https://discord.agnai.chat) — プロジェクトのREADMEで案内されているコミュニティ・サポートチャンネル。',
+          '[Agnaiのプロバイダー定義](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — Ollamaを含むローカル・リモートのバックエンド。',
+          '[セルフホスト用composeファイル](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — MongoDB付きDockerの既定設定。',
+          '[npmのagnai](https://www.npmjs.com/package/agnai) — 公開されているパッケージのバージョン。',
+          '[SillyTavernのマルチユーザー文書](https://docs.sillytavern.app/administration/multi-user/) — アカウントの仕組み。',
         ],
       },
       relatedReading: {
@@ -1552,7 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat レビュー](/ja/power-local-llm/rin-chat-review) — SillyTavernのキャラクターカードを開け、ゲームマスター用ダイスを備えた、Windows・Linux向けの無料のクローズドソースのデスクトップアプリ。',
           '[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory) — Agnai自身のエントリーを含む、全プラットフォーム対応の包括的なアプリ・ツールディレクトリ。',
-          '[SillyTavernレビュー](/ja/local-llms/sillytavern-review) — 拡張機能が豊富でOllama互換、最大の設定範囲を持つ代替ツール。',
+          '[SillyTavernレビュー](/ja/local-llms/sillytavern-review) — 拡張機能の仕組みが文書化された代替ツール。',
           "[Backyard AIレビュー:ローカルAIキャラクターチャットとロールプレイ (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay-2026) — サービスは終了しました。レビューで経緯を説明しています.",
           '[RisuAIレビュー](/ja/power-local-llm/risuai-review) — Agnaiのマルチテナントと Backyard AIのシンプルさの中間に位置する、もう一つのオープンソースロールプレイフロントエンド。',
           '[SillyTavern vs. Agnai vs. RisuAI:最適なロールプレイフロントエンド](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 3つのオープンソースフロントエンドの完全な比較。',
@@ -1563,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -1597,33 +1639,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnai适合想要一个开源、可自托管、能同时连接多个不同AI服务的角色扮演聊天前端的读者。** 它支持兼容Kobold的后端、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter和Mancer,可在[agnai.chat](https://agnai.chat)免安装托管使用,也可通过`npm install agnai -g`或Docker自托管,MongoDB和Redis均为可选。固定使用Ollama、或想要最大扩展生态的读者,应改为比较[SillyTavern](/zh/local-llms/sillytavern-review)。',
+      '**Agnai适合想要一个开源、可自托管、能同时连接多个不同AI服务的角色扮演聊天前端的读者。** 它支持兼容Kobold的后端、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter和Mancer,可在[agnai.chat](https://agnai.chat)免安装托管使用,也可通过`npm install agnai -g`或Docker自托管,MongoDB和Redis均为可选。对于本地模型,其代码还提供[Ollama 和 LM Studio 选项](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)。如果你需要有文档说明的扩展系统,请与 [SillyTavern](/zh/local-llms/sillytavern-review) 对比。',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       zh: {
         question: 'AI角色扮演和角色聊天应该用Agnai吗?',
         answer:
-          '如果你想要一个开源、可自托管的角色扮演聊天前端,支持多用户/多机器人群聊,并能在不切换应用的情况下连接多个不同AI服务(兼容Kobold、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancer),就用Agnai。如果你特别需要原生Ollama支持或最大的扩展生态,就跳过它——SillyTavern两者都能满足。',
+          '如果你想要一个开源、可自托管的角色扮演聊天前端,支持多用户多机器人群聊和多种 AI 服务(包括用于本地模型的 Ollama 选项),可以选 Agnai。如果特别需要有文档说明的扩展系统,请看 SillyTavern。',
         bullets: [
           '开源,采用AGPL-3.0许可证,可通过npm(`npm install agnai -g`)或Docker自托管;MongoDB和Redis均为可选。',
           '连接9种外部AI服务:兼容Kobold的后端、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancer。',
           '支持群聊(多用户、多机器人)、四种角色格式、Memory/Lore书,以及AI辅助角色生成。',
           '[agnai.chat](https://agnai.chat)的托管版免安装,提供免费层级和可选付费订阅。',
-          '未将Ollama列为原生后端——连接Ollama需要OpenAI兼容代理层,而非直接设置。',
+          '本地模型:源代码中列有 Ollama、llama.cpp、KoboldCpp 和 LM Studio 选项。由浏览器发送的本地请求不支持多人模式。',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1653,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '自托管可作为npm包安装(`npm install agnai -g`)或通过Docker安装;MongoDB和Redis均为可选——没有数据库时,Agnai以匿名的"Guest Only"模式运行,数据改为存储在浏览器中。',
           '核心功能:多用户/多机器人群聊、四种角色格式(W++、Square Bracket Format、Boostyle、纯文本)的角色卡、Memory/Lore书,以及AI辅助角色生成。',
           '[agnai.chat](https://agnai.chat)的托管版免安装,提供免费层级,外加可选付费订阅以优先访问Agnai自有的托管模型。',
-          'Agnai未将Ollama列为原生AI服务——连接由Ollama提供的模型只能通过OpenAI兼容代理层实现,而非直接集成。',
+          '对于本地模型,Agnai 的[源代码提供商列表](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)包含 Ollama、llama.cpp、KoboldCpp、LM Studio 和 vLLM,但 README 的服务列表并未列出它们。',
           '与[SillyTavern](/zh/local-llms/sillytavern-review)、[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)和[RisuAI](/zh/power-local-llm/risuai-review)的比较——[本地LLM软件目录](https://www.promptquorum.com/directory)中的配套条目。',
         ],
       },
@@ -1675,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '如何获取Agnai:托管版或自托管',
         content:
-          '**Agnai有两种获取方式:agnai.chat上的免费托管站点,或在自己的机器/服务器上自托管。** 自托管可完全掌控数据和AI服务配置;托管版则完全不需要安装。',
+          '**Agnai有两种获取方式:agnai.chat上的免费托管站点,或在自己的机器/服务器上自托管。**自托管时,Agnai 服务器和存储的数据在你这一侧;提示词仍会发送给你连接的 AI 服务。托管版则完全不需要安装。',
         columns: ['方式', '如何获取'],
         rows: [
           { '方式': '托管版(免安装)', '如何获取': '[agnai.chat](https://agnai.chat) —— 注册或匿名使用,然后在设置中连接一个AI服务' },
@@ -1684,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '方式': '通过Docker自托管(不含MongoDB)', '如何获取': '执行`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`,然后打开`http://localhost:3001`' },
           { '方式': '手动/开发者构建', '如何获取': '克隆仓库,安装[Node.js](https://nodejs.org/en/download/),执行`npm run deps`,再执行`npm run build:all`和`npm run start`' },
         ],
-        note: 'MongoDB和Redis在自托管时均为可选。没有MongoDB时,Agnai以匿名的"Guest Only"模式运行,数据存储在浏览器本地存储中而非数据库中——方便快速测试,但无法在设备或浏览器之间共享。运行前请在[GitHub README](https://github.com/agnaistic/agnai)中核实最新的安装命令,因为软件包和Docker说明可能随版本变化。',
+        note: 'MongoDB和Redis在自托管时均为可选。没有MongoDB时,Agnai以匿名的"Guest Only"模式运行,数据存储在浏览器本地存储中而非数据库中——方便快速测试,但无法在设备或浏览器之间共享。运行前请在[GitHub README](https://github.com/agnaistic/agnai)中核实最新的安装命令,因为软件包和Docker说明可能随版本变化。示例[自托管 compose 文件](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml)设置了默认的管理员密码和 JWT 密钥;在他人能访问服务器之前,请把两者都改掉。',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -1692,7 +1734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Agnai连接外部AI服务,而非内置自有模型**——根据项目自己的[GitHub README](https://github.com/agnaistic/agnai),支持兼容Kobold的后端(含KoboldCpp)、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter和Mancer。读者提供的API密钥或端点按用户配置每项服务。',
         items: [
-          '**群聊。** 多个用户和多个机器人可以共享同一个对话——这是大多数单人角色扮演应用不提供的多租户功能。',
+          '**群聊。** 多个用户和多个机器人可以共享同一个对话。',
           '**角色卡与角色格式。** Agnai支持四种角色模式格式:W++、Square Bracket Format(SBF)、Boostyle和纯文本——可以导入以这些格式编写的现有角色卡。',
           '**Memory/Lore书。** 持久的世界观和角色设定会自动注入上下文,与SillyTavern所称的lorebooks是同一机制。',
           '**AI辅助角色生成。** Agnai可以使用所连接的AI服务根据提示词生成角色卡,而不需要读者从零开始编写。',
@@ -1700,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**可选的流水线功能。** 根据项目README,使用`agnai --pipeline`运行可启用长期记忆以及维基百科文章/PDF嵌入功能——这需要额外的基于Python的流水线服务。',
           '**图像生成。** Agnai可以通过所连接的第三方图像生成服务生成图像,配置方式与文本AI服务相同。',
         ],
-        note: 'Agnai自己的README中没有将Ollama列为原生AI服务之一。将由Ollama提供的模型连接到Agnai只能间接实现,需要在Ollama前面加一层OpenAI兼容代理——这不像Kobold、OpenAI或Claude那样是直接的内置集成。在假设某个具体后端能直接使用之前,请在[GitHub README](https://github.com/agnaistic/agnai)中核实当前支持的服务。',
+        note: 'README 的服务列表没有提到 Ollama,但项目的[提供商定义](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)在 Local / Self-Host 下包含 Ollama(默认 `http://localhost:11434/v1`)、llama.cpp、KoboldCpp、LM Studio、LocalAI、vLLM、TabbyAPI、Aphrodite 和 text-generation-webui。PromptQuorum 未测试过这些连接。',
       },
       pricing: {
         id: 'pricing',
@@ -1722,9 +1764,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '取舍:优势与局限',
         columns: ['优势', '实际使用中的含义', '局限/注意事项'],
         rows: [
-          { '优势': '可自托管且开源', '实际使用中的含义': 'Agnai在你自己的机器或服务器上运行,代码在AGPL-3.0下可供审计,因此能完全掌控数据。', '局限/注意事项': 'AGPL-3.0要求通过网络公开运行的修改版本也必须公开其源代码。' },
+          { '优势': '可自托管且开源', '实际使用中的含义': 'Agnai 及其存储数据位于你自己的电脑或服务器上,代码以 AGPL-3.0 公开。提示词会发送给所连接的服务。', '局限/注意事项': 'AGPL-3.0要求通过网络公开运行的修改版本也必须公开其源代码。' },
           { '优势': '无需数据库即可运行', '实际使用中的含义': 'MongoDB和Redis均为可选;Agnai以使用浏览器存储的匿名Guest Only模式运行。', '局限/注意事项': '访客数据不会在设备或浏览器之间同步,清除浏览器存储后会丢失。' },
-          { '优势': '多个AI服务后端', '实际使用中的含义': '可连接兼容Kobold的后端、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter或Mancer。', '局限/注意事项': 'Ollama不是列出的原生后端;使用它需要在前面加一层OpenAI兼容代理。' },
+          { '优势': '多个AI服务后端', '实际使用中的含义': '可连接兼容Kobold的后端、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter或Mancer。', '局限/注意事项': 'Ollama 等本地后端出现在源代码中,但不在 README 的服务列表里。' },
           { '优势': '群聊', '实际使用中的含义': '多个用户和多个机器人可以共享一个对话。', '局限/注意事项': '群聊和多租户带来了单人角色扮演应用不需要的搭建复杂度。' },
           { '优势': '免费的托管选项', '实际使用中的含义': 'agnai.chat免安装,可用自己的API密钥或免费的AI Horde后端使用。', '局限/注意事项': '托管站点上的对话经过Agnai自己的服务器,而不是严格留在你的设备上。' },
           { '优势': 'AI辅助角色生成', '实际使用中的含义': '从提示词生成角色卡,而不是手动编写。', '局限/注意事项': '生成质量完全取决于所连接的AI服务。' },
@@ -1738,17 +1780,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Agnai与SillyTavern、Backyard AI和RisuAI处于同一角色扮演/聊天客户端细分领域。下表比较了搭建成本、后端灵活性和源代码模式。',
         columns: ['应用', '最适合', '搭建难度', '后端/模型访问', '主要局限'],
         rows: [
-          { '应用': '[Agnai](https://agnai.chat)', '最适合': '跨多个AI服务后端的多用户/多机器人群体角色扮演', '搭建难度': '低(托管版)或中(自托管:npm或Docker)', '后端/模型访问': '兼容Kobold、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter、Mancer', '主要局限': '没有原生Ollama集成;托管版订阅价格未公开' },
-          { '应用': '[SillyTavern](/zh/local-llms/sillytavern-review)', '最适合': '最大程度的自定义、扩展、提示词模板控制', '搭建难度': '高(后端与前端分离)', '后端/模型访问': '通过KoboldCpp、text-generation-webui或Ollama后端使用任意GGUF', '主要局限': '三者中学习曲线最陡;没有托管选项' },
+          { '应用': '[Agnai](https://agnai.chat)', '最适合': '跨多个AI服务后端的多用户/多机器人群体角色扮演', '搭建难度': '低(托管版)或中(自托管:npm或Docker)', '后端/模型访问': 'Kobold、NovelAI、AI Horde、OpenAI、Claude、OpenRouter 等;Ollama 和 LM Studio 通过本地 URL 连接', '主要局限': 'README 服务列表中没有 Ollama;托管版订阅价格未公布' },
+          { '应用': '[SillyTavern](/zh/local-llms/sillytavern-review)', '最适合': '最大程度的自定义、扩展、提示词模板控制', '搭建难度': '高(后端与前端分离)', '后端/模型访问': '通过KoboldCpp、text-generation-webui或Ollama后端使用任意GGUF', '主要局限': '后端和前端需分别搭建;没有托管版' },
           { '应用': '[Backyard AI (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026)', '最适合': '带内置Character Hub的低摩擦本地角色聊天', '搭建难度': '最小(一个安装程序)', '后端/模型访问': '内置本地模型加可选的Backyard Cloud', '主要局限': '没有群聊;闭源应用;仅提供精选模型列表' },
-          { '应用': '[RisuAI](/zh/power-local-llm/risuai-review)', '最适合': '入门级角色扮演界面,网页版或自托管', '搭建难度': '中(网页版或自托管,仍需后端)', '后端/模型访问': '通过链接服务连接的后端/GGUF', '主要局限': '扩展生态比SillyTavern小;仍需单独的后端' },
+          { '应用': '[RisuAI](/zh/power-local-llm/risuai-review)', '最适合': '入门级角色扮演界面,网页版或自托管', '搭建难度': '中(网页版或自托管,仍需后端)', '后端/模型访问': '通过链接服务连接的后端/GGUF', '主要局限': '需要连接模型后端或 API' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '谁应该使用Agnai',
         items: [
-          '**想要多用户/多机器人群体角色扮演的读者。** 与大多数单人角色扮演前端不同,Agnai内置了多租户和群聊功能。',
+          '**想要多用户/多机器人群体角色扮演的读者。** 内置多用户账户和群聊功能。',
           '**想在没有数据库的情况下自托管的读者。** Guest Only模式无需MongoDB或Redis即可运行,适合在投入完整搭建前做快速本地测试。',
           '**想要多种AI服务后端可选的读者。** 兼容Kobold、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter和Mancer均受支持,且无需切换前端。',
           '**想要AI辅助角色创建的读者。** 从提示词生成角色卡,而不是手动编写W++或Square Bracket Format。',
@@ -1759,8 +1801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '谁不应该使用Agnai',
         items: [
-          '**特别想连接Ollama的读者。** Ollama不是Agnai的原生后端;固定使用Ollama的读者应考虑将Ollama列为支持后端的[SillyTavern](/zh/local-llms/sillytavern-review),或先在Ollama前面加一层OpenAI兼容代理。',
-          '**想要最大扩展生态的读者。** 根据各项目自身的仓库活跃度,SillyTavern的社区扩展库比Agnai更大。',
+          '**想用本地模型进行多人聊天的用户。** Local / Self-Host 提供商由你的浏览器发送请求,应用注明这类聊天不支持多人模式。',
+          '**想要扩展生态的用户。** SillyTavern 有文档说明的[扩展系统](https://docs.sillytavern.app/extensions/);Agnai 的 README 没有列出类似功能。',
           "**想要无需配置的单人桌面应用的读者。** [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) 曾承担这一角色，但已停止服务，因此本对比中不再有无需配置的桌面选项。",
           '**在投入前需要固定、已公开订阅价格的读者。** Agnai托管版订阅层级的价格没有在其文档中公开;请直接在agnai.chat确认当前价格。',
         ],
@@ -1770,7 +1812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '搭建Agnai时的常见错误',
         items: [
           '**误以为Agnai运行自己的模型。** 并非如此——每个对话都会被分发给所配置的外部AI服务(兼容Kobold、NovelAI、AI Horde、Goose、OpenAI、Claude、Replicate、OpenRouter或Mancer)。',
-          '**误以为Ollama可以直接使用。** 它不是Agnai所列的原生服务之一;连接它需要在前面加一层OpenAI兼容代理,而不是直接设置。',
+          '**以为本地模型也支持多人模式。** 当请求由浏览器发送时(“Use Local Requests”或 Local / Self-Host 提供商),聊天不支持多人模式。',
           '**跳过MongoDB却期望获得跨设备的持久数据。** 没有数据库的Guest Only模式只将数据存储在浏览器本地存储中——不会在设备间同步,清空浏览器缓存后也不会保留。',
           '**在未核实AGPL-3.0义务的情况下公开托管修改版实例。** AGPL-3.0要求通过网络公开提供的修改版本也必须公开其源代码——自托管公开实例的人应考虑到这一点。',
         ],
@@ -1782,20 +1824,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Agnai是什么?', a: 'Agnai(也称Agnaistic)是一个开源AI角色扮演聊天平台,可在[agnai.chat](https://agnai.chat)托管使用,也可从GitHub上的[agnaistic/agnai](https://github.com/agnaistic/agnai)自托管,采用AGPL-3.0许可证。它连接外部AI服务,而不是运行自己的模型。' },
           { q: 'Agnai、Agnaistic和agnai.chat有什么区别?', a: '它们是同一个项目。Agnai是产品名称,Agnaistic是开源仓库、npm包和Docker镜像的名称([agnaistic/agnai](https://github.com/agnaistic/agnai)),[agnai.chat](https://agnai.chat)则是其托管版本。' },
           { q: 'Agnai免费吗?', a: '是的。自托管软件在AGPL-3.0下免费且开源。托管站点agnai.chat用你自己的AI服务API密钥或免费的AI Horde后端也可免费使用;此外还提供付费订阅以优先访问Agnai自有的托管模型,不过具体价格未在项目文档中公开。' },
-          { q: 'Agnai支持Ollama吗?', a: '不直接支持。Agnai的README将兼容Kobold的后端、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter和Mancer列为支持的AI服务——其中不包括Ollama。连接Ollama需要通过OpenAI兼容代理层进行路由,而不是原生集成。' },
+          { q: 'Agnai 支持 Ollama 吗?', a: '从源代码看支持。[提供商定义](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)中有一个 Ollama 条目,默认地址为 `http://localhost:11434/v1`,不过 README 的服务列表没有提到 Ollama。PromptQuorum 未测试过该连接。' },
           { q: '如何自托管Agnai?', a: '用`npm install agnai -g`将其作为npm包安装,然后运行`agnai`;或使用Docker,执行`docker compose -p agnai -f self-host.docker-compose.yml up -d`(含MongoDB)或`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`(不含MongoDB)。MongoDB和Redis均为可选。' },
           { q: '自托管Agnai需要MongoDB吗?', a: '不需要。MongoDB和Redis均为可选。没有MongoDB时,Agnai以匿名的"Guest Only"模式运行,数据存储在浏览器本地存储中而非数据库中。' },
           { q: 'Agnai支持哪些角色/人设格式?', a: '根据项目的GitHub README,支持四种角色模式格式:W++、Square Bracket Format(SBF)、Boostyle和纯文本。' },
-          { q: 'Agnai与SillyTavern相比如何?', a: 'Agnai支持SillyTavern并非原生提供的多用户/多机器人群聊和多租户,但SillyTavern支持更多后端(包括Ollama),扩展生态也更大。完整比较见[SillyTavern vs. Agnai vs. RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)。' },
+          { q: 'Agnai与SillyTavern相比如何?', a: 'Agnai 允许多个用户和多个机器人共享同一对话。SillyTavern 有多角色[群聊](https://docs.sillytavern.app/usage/core-concepts/groupchats/)和可选的[用户账户](https://docs.sillytavern.app/administration/multi-user/),每个账户保留各自的聊天记录,并有文档说明的[扩展系统](https://docs.sillytavern.app/extensions/)。完整对比见 [SillyTavern、Agnai 与 RisuAI 对比](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)。' },
           { q: 'Agnai能生成图像吗?', a: '能,根据项目自身的功能列表,可通过所连接的第三方图像生成服务生成图像,配置方式与文本AI服务相同。' },
-          { q: 'Agnai的代码是否在积极维护?', a: '[agnaistic/agnai](https://github.com/agnaistic/agnai)仓库未被归档,也不是分叉;由于该状态可能在本评测最后核实日期之后发生变化,请直接在仓库的提交历史中核实最新活跃情况。' },
+          { q: 'Agnai的代码是否在积极维护?', a: '该仓库未归档。最后一次提交日期为' + lastUpdate('zh') + '。GitHub 上没有发行版,最新的 [npm 包](https://www.npmjs.com/package/agnai)(版本 1.0.555)日期为' + formatDisplayDate('2026-03-04', 'zh') + ',因此通过 npm 安装的版本可能落后于仓库。' },
+          { q: '不注册账户能以访客身份使用 Agnai 吗?', a: '可以。登录页面提供登录、注册或以访客身份继续。README 称匿名用户的数据保存在浏览器本地存储中,不会在设备间共享,清除网站数据后即丢失。' },
+          { q: 'Agnai 有角色中心吗?', a: '源代码中有一个位于 `/chub` 的 CharHub 页面,可浏览 chub.ai 的角色。其菜单项默认关闭,打开该页面后才会出现。也可以导入角色卡,导入功能列出 Agnaistic、CAI、TavernAI、TextGen 和 Pygmalion 格式。PromptQuorum 未在 [agnai.chat](https://agnai.chat) 上测试过 CharHub。' },
+          { q: '能在 Agnai 中使用代理或自己的 OpenAI 兼容端点吗?', a: '可以。提供商设置中有自定义的 OpenAI Compatible 和 Local / Self-Host 条目,可填写 URL。对于你自己电脑上的模型,使用 Local / Self-Host 提供商时由浏览器发送请求;模型服务器可能需要允许来自 Agnai 页面的请求。PromptQuorum 未测试过这种配置。' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          'Agnai将多用户/多机器人群聊与对九种外部AI服务——兼容Kobold的后端、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter和Mancer——的支持结合在开源AGPL-3.0许可证之下,在可自托管的角色扮演前端中占有一席之地。自托管确实摩擦很小:`npm install agnai -g`或单条Docker命令即可,MongoDB和Redis均为可选。取舍是具体的,而非模糊的:没有原生Ollama支持(需要OpenAI兼容代理代替),扩展生态比SillyTavern小,托管版订阅层级价格未公开。想要在多个AI服务后端上进行群体角色扮演、又不想为每个后端单独配置应用的读者,能从Agnai获得实际价值;固定使用Ollama、或想要最深扩展生态的读者,应先直接与[SillyTavern](/zh/local-llms/sillytavern-review)比较。',
+          'Agnai 把多用户多机器人群聊与多种 AI 服务结合在一起(README 列出 Kobold 兼容后端、NovelAI、AI Horde、Goose、OpenAI、Anthropic Claude、Replicate、OpenRouter 和 Mancer,源代码中另有 Ollama、LM Studio 等本地选项),采用开源的 AGPL-3.0 许可证。自托管可从 `npm install agnai -g` 或一条 Docker 命令开始,MongoDB 和 Redis 均为可选。取舍在于:浏览器发送的本地请求不支持多人模式,README 没有介绍扩展系统,也没有公布托管版订阅价格。如果需要扩展,请先与 [SillyTavern](/zh/local-llms/sillytavern-review) 对比。',
       },
       sources: {
         id: 'sources',
@@ -1804,6 +1849,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub上的Agnai](https://github.com/agnaistic/agnai) —— README、安装说明、许可证和功能列表。',
           '[Agnai托管站点](https://agnai.chat) —— 在线版本、注册和订阅信息。',
           '[Agnai Discord](https://discord.agnai.chat) —— 项目README中提及的社区与支持频道。',
+          '[Agnai 提供商定义](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — 本地与远程后端,包括 Ollama。',
+          '[自托管 compose 文件](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — 带 MongoDB 的 Docker 默认设置。',
+          '[npm 上的 agnai](https://www.npmjs.com/package/agnai) — 已发布的包版本。',
+          '[SillyTavern 多用户文档](https://docs.sillytavern.app/administration/multi-user/) — 账户的工作方式。',
         ],
       },
       relatedReading: {
@@ -1812,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat评测](/zh/power-local-llm/rin-chat-review) — 适用于 Windows 和 Linux 的免费闭源桌面应用，可直接打开 SillyTavern 角色卡，并提供游戏主持人骰子。',
           '[本地LLM软件目录](https://www.promptquorum.com/directory) —— 涵盖所有平台的完整应用与工具目录,包含Agnai自己的条目。',
-          '[SillyTavern评测](/zh/local-llms/sillytavern-review) —— 扩展丰富、兼容Ollama、配置面最广的替代方案。',
+          '[SillyTavern评测](/zh/local-llms/sillytavern-review) —— 有文档说明扩展系统的替代方案。',
           "[Backyard AI评测:本地AI角色聊天与角色扮演 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay-2026) — 服务已终止；评测说明了事情经过.",
           '[RisuAI评测](/zh/power-local-llm/risuai-review) —— 另一个开源角色扮演前端,介于Agnai的多租户与Backyard AI的简单性之间。',
           '[SillyTavern vs. Agnai vs. RisuAI:最佳角色扮演前端](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) —— 三个开源前端的完整正面比较。',
@@ -1823,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -1857,33 +1906,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnai هو الخيار المناسب لمن يريد واجهة دردشة تقمص أدوار مفتوحة المصدر وقابلة للاستضافة الذاتية، وقادرة على ربط عدة خدمات ذكاء اصطناعي مختلفة في آن واحد.** يدعم الخلفيات المتوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وAnthropic Claude، وReplicate، وOpenRouter، وMancer، ويعمل مستضافًا على [agnai.chat](https://agnai.chat) دون تثبيت، أو مستضافًا ذاتيًا عبر `npm install agnai -g` أو Docker، مع كون MongoDB وRedis اختياريَين كليهما. القرّاء الملتزمون بـ Ollama، أو الراغبون في أكبر منظومة إضافات، يجب أن يقارنوا بدلًا من ذلك بـ [SillyTavern](/ar/local-llms/sillytavern-review).',
+      '**Agnai هو الخيار المناسب لمن يريد واجهة دردشة تقمص أدوار مفتوحة المصدر وقابلة للاستضافة الذاتية، وقادرة على ربط عدة خدمات ذكاء اصطناعي مختلفة في آن واحد.** يدعم الخلفيات المتوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وAnthropic Claude، وReplicate، وOpenRouter، وMancer، ويعمل مستضافًا على [agnai.chat](https://agnai.chat) دون تثبيت، أو مستضافًا ذاتيًا عبر `npm install agnai -g` أو Docker، مع كون MongoDB وRedis اختياريَين كليهما. وللنماذج المحلية، يتضمن الكود أيضًا [خيارَي Ollama وLM Studio](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts). من يريد نظام إضافات موثّقًا فليقارن Agnai مع [SillyTavern](/ar/local-llms/sillytavern-review).',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       ar: {
         question: 'هل يجب أن أستخدم Agnai لتقمص الأدوار ودردشة الشخصيات بالذكاء الاصطناعي؟',
         answer:
-          'استخدم Agnai إذا أردت واجهة دردشة تقمص أدوار مفتوحة المصدر وقابلة للاستضافة الذاتية تدعم محادثات جماعية متعددة المستخدمين/متعددة الروبوتات، وتستطيع ربط عدة خدمات ذكاء اصطناعي مختلفة (متوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وClaude، وReplicate، وOpenRouter، وMancer) دون تبديل التطبيقات. تجاوزه إذا أردت تحديدًا دعمًا أصيلًا لـ Ollama أو أكبر منظومة إضافات — فـ SillyTavern يغطي كليهما.',
+          'استخدم Agnai إذا أردت واجهة لعب أدوار مفتوحة المصدر قابلة للاستضافة الذاتية، مع محادثات جماعية لعدة مستخدمين وروبوتات وعدة خدمات ذكاء اصطناعي، منها خيار Ollama للنماذج المحلية. وإذا احتجت إلى نظام إضافات موثّق فانظر إلى SillyTavern.',
         bullets: [
           'مفتوح المصدر، مرخّص بموجب AGPL-3.0، قابل للاستضافة الذاتية عبر npm (`npm install agnai -g`) أو Docker؛ MongoDB وRedis اختياريان كلاهما.',
           'يتصل بتسع خدمات ذكاء اصطناعي خارجية: خلفيات متوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وClaude، وReplicate، وOpenRouter، وMancer.',
           'يدعم المحادثات الجماعية (عدة مستخدمين، عدة روبوتات)، وأربعة تنسيقات شخصيات، وكتب الذاكرة/الخلفية القصصية، وتوليد الشخصيات بمساعدة الذكاء الاصطناعي.',
           'النسخة المستضافة على [agnai.chat](https://agnai.chat) لا تحتاج إلى تثبيت وتضم مستوى مجانيًا إضافة إلى اشتراك مدفوع اختياري.',
-          'لا يُدرج Ollama كخلفية أصيلة — يتطلب ربط Ollama طبقة وكيل متوافقة مع OpenAI، وليس إعدادًا مباشرًا.',
+          'النماذج المحلية: يسرد الكود المصدري خيارات Ollama وllama.cpp وKoboldCpp وLM Studio. الطلبات المحلية من المتصفح لا تدعم اللعب الجماعي.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1913,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تُثبَّت الاستضافة الذاتية كحزمة npm (`npm install agnai -g`) أو عبر Docker؛ MongoDB وRedis اختياريان كلاهما — دون قاعدة بيانات، يعمل Agnai في وضع "ضيف فقط" مجهول ويخزّن البيانات في المتصفح بدلًا من ذلك.',
           'الميزات الأساسية: محادثات جماعية متعددة المستخدمين/متعددة الروبوتات، وبطاقات شخصيات بأربعة تنسيقات شخصية (W++، وSquare Bracket Format، وBoostyle، والنص العادي)، وكتب الذاكرة/الخلفية القصصية، وتوليد الشخصيات بمساعدة الذكاء الاصطناعي.',
           'النسخة المستضافة على [agnai.chat](https://agnai.chat) لا تحتاج إلى تثبيت وتوفّر مستوى مجانيًا إضافة إلى اشتراك مدفوع اختياري للوصول ذي الأولوية إلى نماذج Agnai المستضافة الخاصة.',
-          'لا يُدرج Agnai خدمة Ollama كخدمة ذكاء اصطناعي أصيلة — لا يعمل ربط نموذج مقدَّم عبر Ollama إلا من خلال طبقة وكيل متوافقة مع OpenAI، لا كتكامل مباشر.',
+          'للنماذج المحلية، تتضمن [قائمة المزوّدين في الكود المصدري](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) لـAgnai كلًا من Ollama وllama.cpp وKoboldCpp وLM Studio وvLLM، مع أن قائمة الخدمات في README لا تذكرها.',
           'مقارنة مع [SillyTavern](/ar/local-llms/sillytavern-review)، و[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)، و[RisuAI](/ar/power-local-llm/risuai-review) — مدخل مكمّل في [دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory).',
         ],
       },
@@ -1935,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'كيفية الحصول على Agnai: مستضاف أو استضافة ذاتية',
         content:
-          '**يتوفّر Agnai بطريقتين: الموقع المستضاف المجاني على agnai.chat، أو الاستضافة الذاتية على جهازك أو خادمك الخاص.** تمنحك الاستضافة الذاتية تحكمًا كاملًا في البيانات وإعدادات خدمة الذكاء الاصطناعي؛ لا تحتاج النسخة المستضافة إلى أي تثبيت على الإطلاق.',
+          '**يتوفّر Agnai بطريقتين: الموقع المستضاف المجاني على agnai.chat، أو الاستضافة الذاتية على جهازك أو خادمك الخاص.** في الاستضافة الذاتية يبقى خادم Agnai وبياناته المخزنة لديك؛ أما المطالبات فتُرسل إلى خدمة الذكاء الاصطناعي المتصلة. لا تحتاج النسخة المستضافة إلى أي تثبيت على الإطلاق.',
         columns: ['الطريقة', 'كيفية الحصول عليه'],
         rows: [
           { 'الطريقة': 'مستضاف (بدون تثبيت)', 'كيفية الحصول عليه': '[agnai.chat](https://agnai.chat) — سجّل أو استخدمه بشكل مجهول، ثم اربط خدمة ذكاء اصطناعي في الإعدادات' },
@@ -1944,7 +1993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الطريقة': 'استضافة ذاتية عبر Docker (بدون MongoDB)', 'كيفية الحصول عليه': 'نفّذ `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`، ثم افتح `http://localhost:3001`' },
           { 'الطريقة': 'بناء يدوي / للمطورين', 'كيفية الحصول عليه': 'استنسخ المستودع، ثبّت [Node.js](https://nodejs.org/en/download/)، نفّذ `npm run deps`، ثم `npm run build:all` و`npm run start`' },
         ],
-        note: 'MongoDB وRedis اختياريان كلاهما للاستضافة الذاتية. دون MongoDB، يعمل Agnai في وضع "ضيف فقط" مجهول ويخزّن البيانات في التخزين المحلي للمتصفح بدلًا من قاعدة بيانات — وهو مناسب لاختبار سريع، لكنه غير قابل للمشاركة بين الأجهزة أو المتصفحات. تحقّق من أوامر التثبيت الحالية في [ملف README على GitHub](https://github.com/agnaistic/agnai) قبل تنفيذها، لأن تعليمات الحزم وDocker قد تتغيّر بين الإصدارات.',
+        note: 'MongoDB وRedis اختياريان كلاهما للاستضافة الذاتية. دون MongoDB، يعمل Agnai في وضع "ضيف فقط" مجهول ويخزّن البيانات في التخزين المحلي للمتصفح بدلًا من قاعدة بيانات — وهو مناسب لاختبار سريع، لكنه غير قابل للمشاركة بين الأجهزة أو المتصفحات. تحقّق من أوامر التثبيت الحالية في [ملف README على GitHub](https://github.com/agnaistic/agnai) قبل تنفيذها، لأن تعليمات الحزم وDocker قد تتغيّر بين الإصدارات. يحدد [ملف compose للاستضافة الذاتية](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) المرفق كلمة مرور مدير وسر JWT افتراضيين؛ غيّرهما قبل أن يتمكن الآخرون من الوصول إلى الخادم.',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -1952,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**يتصل Agnai بخدمات ذكاء اصطناعي خارجية بدلًا من تضمين نموذجه الخاص** — خلفيات متوافقة مع Kobold (بما فيها KoboldCpp)، وNovelAI، وAI Horde، وGoose، وOpenAI، وAnthropic Claude، وReplicate، وOpenRouter، وMancer، وفقًا لملف [README على GitHub](https://github.com/agnaistic/agnai) الخاص بالمشروع. تُعدّ مفاتيح واجهة برمجة التطبيقات أو نقاط النهاية التي يوفّرها القارئ كل خدمة لكل مستخدم.',
         items: [
-          '**المحادثات الجماعية.** يمكن لعدة مستخدمين وعدة روبوتات مشاركة المحادثة نفسها — ميزة متعددة المستأجرين لا توفّرها معظم تطبيقات تقمص الأدوار الفردية.',
+          '**المحادثات الجماعية.** يمكن لعدة مستخدمين وعدة روبوتات مشاركة المحادثة نفسها.',
           '**بطاقات الشخصيات وتنسيقات الشخصية.** يدعم Agnai أربعة تنسيقات لمخطط الشخصية: W++، وSquare Bracket Format (SBF)، وBoostyle، والنص العادي — يمكن استيراد بطاقات شخصيات موجودة مكتوبة بأي من هذه التنسيقات.',
           '**كتب الذاكرة/الخلفية القصصية.** تُحقَن حقائق العالم والشخصية الدائمة تلقائيًا في السياق، وهي الآلية نفسها التي يسمّيها SillyTavern lorebooks.',
           '**توليد الشخصيات بمساعدة الذكاء الاصطناعي.** يمكن لـ Agnai توليد بطاقة شخصية من موجّه باستخدام خدمة الذكاء الاصطناعي المتصلة، بدلًا من إلزام القارئ بكتابتها من الصفر.',
@@ -1960,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ميزات خط الأنابيب الاختيارية.** يفعّل التشغيل باستخدام `agnai --pipeline` الذاكرة طويلة الأمد وتضمين مقالات ويكيبيديا/ملفات PDF، وفقًا لملف README الخاص بالمشروع — وهذا يتطلب خدمة خط أنابيب إضافية قائمة على Python.',
           '**توليد الصور.** يمكن لـ Agnai توليد صور عبر خدمات توليد صور تابعة لجهات خارجية متصلة، تُعدّ بالطريقة نفسها التي تُعدّ بها خدمات الذكاء الاصطناعي النصية.',
         ],
-        note: 'لا يُدرج Agnai خدمة Ollama كواحدة من خدماته الأصيلة في ملف README الخاص به. لا يعمل ربط نموذج مقدَّم عبر Ollama بـ Agnai إلا بشكل غير مباشر، عبر طبقة وكيل متوافقة مع OpenAI أمام Ollama — وهذا ليس تكاملًا مباشرًا ومدمجًا كما هو الحال مع Kobold أو OpenAI أو Claude. تحقّق من الخدمات المدعومة حاليًا في [ملف README على GitHub](https://github.com/agnaistic/agnai) قبل افتراض أن خلفية معيّنة ستعمل مباشرة.',
+        note: 'لا تذكر قائمة الخدمات في README أداة Ollama، لكن [تعريفات المزوّدين](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) في المشروع تتضمن ضمن Local / Self-Host كلًا من Ollama (العنوان الافتراضي `http://localhost:11434/v1`) وllama.cpp وKoboldCpp وLM Studio وLocalAI وvLLM وTabbyAPI وAphrodite وtext-generation-webui. لم تختبر PromptQuorum هذه الاتصالات.',
       },
       pricing: {
         id: 'pricing',
@@ -1982,9 +2031,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المقايضات: المزايا مقابل القيود',
         columns: ['الميزة', 'ماذا تعني في الاستخدام الفعلي', 'القيد / التنبيه'],
         rows: [
-          { 'الميزة': 'قابل للاستضافة الذاتية ومفتوح المصدر', 'ماذا تعني في الاستخدام الفعلي': 'تحكم كامل في البيانات لأن Agnai يعمل على جهازك أو خادمك الخاص، والكود قابل للتدقيق بموجب AGPL-3.0.', 'القيد / التنبيه': 'تشترط AGPL-3.0 أن النسخ المعدَّلة المُشغَّلة علنًا عبر شبكة تشارك أيضًا مصدرها.' },
+          { 'الميزة': 'قابل للاستضافة الذاتية ومفتوح المصدر', 'ماذا تعني في الاستخدام الفعلي': 'يعمل Agnai وتُخزَّن بياناته على جهازك أو خادمك؛ الكود مفتوح برخصة AGPL-3.0. المطالبات تُرسل إلى الخدمة المتصلة.', 'القيد / التنبيه': 'تشترط AGPL-3.0 أن النسخ المعدَّلة المُشغَّلة علنًا عبر شبكة تشارك أيضًا مصدرها.' },
           { 'الميزة': 'يعمل دون قاعدة بيانات', 'ماذا تعني في الاستخدام الفعلي': 'MongoDB وRedis اختياريان؛ يعمل Agnai في وضع Guest Only مجهول باستخدام تخزين المتصفح.', 'القيد / التنبيه': 'لا تتزامن بيانات الضيف عبر الأجهزة أو المتصفحات وتُفقد عند مسح تخزين المتصفح.' },
-          { 'الميزة': 'خلفيات خدمات ذكاء اصطناعي متعددة', 'ماذا تعني في الاستخدام الفعلي': 'اربط خلفيات متوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وClaude، وReplicate، وOpenRouter، أو Mancer.', 'القيد / التنبيه': 'Ollama ليست خلفية أصيلة مُدرجة؛ يتطلب استخدامها وكيلًا متوافقًا مع OpenAI أمامها.' },
+          { 'الميزة': 'خلفيات خدمات ذكاء اصطناعي متعددة', 'ماذا تعني في الاستخدام الفعلي': 'اربط خلفيات متوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وClaude، وReplicate، وOpenRouter، أو Mancer.', 'القيد / التنبيه': 'الخلفيات المحلية مثل Ollama موجودة في الكود المصدري وليست في قائمة الخدمات في README.' },
           { 'الميزة': 'محادثات جماعية', 'ماذا تعني في الاستخدام الفعلي': 'يمكن لعدة مستخدمين وعدة روبوتات مشاركة محادثة واحدة.', 'القيد / التنبيه': 'تضيف الدردشة الجماعية وتعدد المستأجرين تعقيد إعداد لا يحتاجه تطبيق تقمص أدوار فردي.' },
           { 'الميزة': 'خيار استضافة مجاني', 'ماذا تعني في الاستخدام الفعلي': 'لا يحتاج agnai.chat إلى تثبيت ويعمل بمفتاح واجهة برمجة التطبيقات الخاص بك أو خلفية AI Horde المجانية.', 'القيد / التنبيه': 'تمر المحادثات على الموقع المستضاف عبر خوادم Agnai الخاصة بدلًا من البقاء حصرًا على جهازك.' },
           { 'الميزة': 'توليد شخصيات بمساعدة الذكاء الاصطناعي', 'ماذا تعني في الاستخدام الفعلي': 'توليد بطاقة شخصية من موجّه بدلًا من كتابتها يدويًا.', 'القيد / التنبيه': 'تعتمد جودة التوليد كليًا على خدمة الذكاء الاصطناعي المتصلة التي تنتجها.' },
@@ -1998,17 +2047,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'يقع Agnai في نفس قطاع تقمص الأدوار/عملاء الدردشة مثل SillyTavern وBackyard AI وRisuAI. يقارن الجدول أدناه جهد الإعداد ومرونة الخلفية ونموذج المصدر.',
         columns: ['التطبيق', 'الأنسب لـ', 'مستوى الإعداد', 'الوصول إلى الخلفية/النموذج', 'القيد الرئيسي'],
         rows: [
-          { 'التطبيق': '[Agnai](https://agnai.chat)', 'الأنسب لـ': 'تقمص أدوار جماعي متعدد المستخدمين/الروبوتات عبر عدة خلفيات خدمات ذكاء اصطناعي', 'مستوى الإعداد': 'منخفض (مستضاف) أو متوسط (استضافة ذاتية: npm أو Docker)', 'الوصول إلى الخلفية/النموذج': 'متوافق مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وClaude، وReplicate، وOpenRouter، وMancer', 'القيد الرئيسي': 'لا تكامل أصيل مع Ollama؛ سعر الاشتراك المستضاف غير منشور' },
-          { 'التطبيق': '[SillyTavern](/ar/local-llms/sillytavern-review)', 'الأنسب لـ': 'أقصى تخصيص، وإضافات، وتحكم في قوالب الموجّهات', 'مستوى الإعداد': 'مرتفع (خلفية وواجهة أمامية منفصلتان)', 'الوصول إلى الخلفية/النموذج': 'أي ملف GGUF عبر خلفية KoboldCpp أو text-generation-webui أو Ollama', 'القيد الرئيسي': 'أشد منحنى تعلّم في المجموعة؛ لا خيار استضافة' },
+          { 'التطبيق': '[Agnai](https://agnai.chat)', 'الأنسب لـ': 'تقمص أدوار جماعي متعدد المستخدمين/الروبوتات عبر عدة خلفيات خدمات ذكاء اصطناعي', 'مستوى الإعداد': 'منخفض (مستضاف) أو متوسط (استضافة ذاتية: npm أو Docker)', 'الوصول إلى الخلفية/النموذج': 'Kobold وNovelAI وAI Horde وOpenAI وClaude وOpenRouter وغيرها؛ وOllama وLM Studio عبر عنوان محلي', 'القيد الرئيسي': 'Ollama غير مذكور في قائمة README؛ سعر الاشتراك المستضاف غير منشور' },
+          { 'التطبيق': '[SillyTavern](/ar/local-llms/sillytavern-review)', 'الأنسب لـ': 'أقصى تخصيص، وإضافات، وتحكم في قوالب الموجّهات', 'مستوى الإعداد': 'مرتفع (خلفية وواجهة أمامية منفصلتان)', 'الوصول إلى الخلفية/النموذج': 'أي ملف GGUF عبر خلفية KoboldCpp أو text-generation-webui أو Ollama', 'القيد الرئيسي': 'إعداد الخلفية والواجهة كلٌّ على حدة؛ لا توجد نسخة مستضافة' },
           { 'التطبيق': '[Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026)', 'الأنسب لـ': 'دردشة شخصيات محلية منخفضة الاحتكاك مع Character Hub مدمج', 'مستوى الإعداد': 'أدنى حد (مثبّت واحد)', 'الوصول إلى الخلفية/النموذج': 'نماذج محلية مُجمَّعة إضافة إلى Backyard Cloud اختياري', 'القيد الرئيسي': 'لا دردشات جماعية؛ تطبيق مغلق المصدر؛ قائمة نماذج منسّقة فقط' },
-          { 'التطبيق': '[RisuAI](/ar/power-local-llm/risuai-review)', 'الأنسب لـ': 'واجهة تقمص أدوار للمبتدئين، عبر الويب أو مستضافة ذاتيًا', 'مستوى الإعداد': 'متوسط (ويب أو استضافة ذاتية، لا تزال الخلفية مطلوبة)', 'الوصول إلى الخلفية/النموذج': 'خلفية متصلة/GGUF عبر خدمة مرتبطة', 'القيد الرئيسي': 'منظومة إضافات أصغر من SillyTavern؛ لا تزال تحتاج خلفية منفصلة' },
+          { 'التطبيق': '[RisuAI](/ar/power-local-llm/risuai-review)', 'الأنسب لـ': 'واجهة تقمص أدوار للمبتدئين، عبر الويب أو مستضافة ذاتيًا', 'مستوى الإعداد': 'متوسط (ويب أو استضافة ذاتية، لا تزال الخلفية مطلوبة)', 'الوصول إلى الخلفية/النموذج': 'خلفية متصلة/GGUF عبر خدمة مرتبطة', 'القيد الرئيسي': 'يحتاج إلى خلفية نموذج أو API متصلة' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'من يجب أن يستخدم Agnai',
         items: [
-          '**القارئ الذي يريد تقمص أدوار جماعي متعدد المستخدمين/الروبوتات.** تعدد المستأجرين والمحادثات الجماعية في Agnai مدمجان، على عكس معظم واجهات تقمص الأدوار الفردية.',
+          '**القارئ الذي يريد تقمص أدوار جماعي متعدد المستخدمين/الروبوتات.** حسابات المستخدمين المتعددة والمحادثات الجماعية مدمجة.',
           '**القارئ الذي يريد الاستضافة الذاتية دون قاعدة بيانات.** يعمل وضع Guest Only دون MongoDB أو Redis، وهو مفيد لاختبار محلي سريع قبل الالتزام بإعداد كامل.',
           '**القارئ الذي يريد اختيارًا بين خلفيات خدمات ذكاء اصطناعي.** جميعها مدعومة دون تبديل الواجهة الأمامية: متوافق مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وClaude، وReplicate، وOpenRouter، وMancer.',
           '**القارئ الذي يريد إنشاء شخصيات بمساعدة الذكاء الاصطناعي.** توليد بطاقة شخصية من موجّه بدلًا من كتابة W++ أو Square Bracket Format يدويًا.',
@@ -2019,8 +2068,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'من لا يجب أن يستخدم Agnai',
         items: [
-          '**القارئ الذي يريد تحديدًا ربط Ollama.** Ollama ليست خلفية أصيلة في Agnai؛ يجب على القرّاء الملتزمين بـ Ollama النظر في [SillyTavern](/ar/local-llms/sillytavern-review)، الذي يُدرج Ollama كخلفية مدعومة، أو إضافة وكيل متوافق مع OpenAI أمام Ollama أولًا.',
-          '**القارئ الذي يريد أكبر منظومة إضافات.** مكتبة الإضافات المجتمعية لـ SillyTavern أكبر من مكتبة Agnai، استنادًا إلى نشاط مستودع كل مشروع.',
+          '**من يريد محادثات جماعية مع نموذج محلي.** مزوّدو Local / Self-Host يرسلون الطلبات من متصفحك، ويوضح التطبيق أن هذه المحادثات لا تدعم اللعب الجماعي.',
+          '**من يريد منظومة إضافات.** يوثّق SillyTavern [نظام إضافات](https://docs.sillytavern.app/extensions/)؛ ولا يذكر README الخاص بـAgnai ما يماثله.',
           "**القارئ الذي يريد تطبيق سطح مكتب فرديًا دون أي إعداد.** كان [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) يؤدي هذا الدور لكنه توقف، فلم يبقَ في هذه المقارنة خيار سطح مكتب بلا إعداد.",
           '**القارئ الذي يحتاج إلى سعر اشتراك ثابت ومنشور قبل الالتزام.** سعر مستوى الاشتراك المستضاف لـ Agnai غير منشور في وثائقه الخاصة؛ أكّد الأسعار الحالية مباشرة على agnai.chat.',
         ],
@@ -2030,7 +2079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أخطاء شائعة عند إعداد Agnai',
         items: [
           '**افتراض أن Agnai يشغّل نموذجه الخاص.** هذا غير صحيح — تُوجَّه كل محادثة إلى خدمة الذكاء الاصطناعي الخارجية المُعدَّة (متوافقة مع Kobold، أو NovelAI، أو AI Horde، أو Goose، أو OpenAI، أو Claude، أو Replicate، أو OpenRouter، أو Mancer).',
-          '**افتراض أن Ollama يعمل مباشرة دون إعداد.** إنها ليست واحدة من الخدمات الأصيلة المُدرجة في Agnai؛ يتطلب ربطها طبقة وكيل متوافقة مع OpenAI أمامها، وليس إعدادًا مباشرًا.',
+          '**توقّع اللعب الجماعي مع نموذج محلي.** عندما يرسل المتصفح الطلبات ("Use Local Requests" أو مزوّد Local / Self-Host) لا تدعم المحادثة اللعب الجماعي.',
           '**تخطّي MongoDB مع توقّع بيانات دائمة ومتزامنة عبر الأجهزة.** يخزّن وضع Guest Only دون قاعدة بيانات البيانات فقط في التخزين المحلي للمتصفح — لا تتزامن بين الأجهزة ولا تبقى بعد مسح ذاكرة تخزين المتصفح المؤقت.',
           '**استضافة نسخة معدَّلة علنًا دون التحقق من التزامات AGPL-3.0.** تشترط AGPL-3.0 أن النسخ المعدَّلة المتاحة عبر شبكة تشارك أيضًا مصدرها — وهو أمر يجب على من يستضيف نسخة علنية ذاتيًا وضعه في الاعتبار.',
         ],
@@ -2042,20 +2091,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما هو Agnai؟', a: 'Agnai (يُسمّى أيضًا Agnaistic) هو منصة دردشة تقمص أدوار مفتوحة المصدر بالذكاء الاصطناعي، متاحة مستضافة على [agnai.chat](https://agnai.chat) أو مستضافة ذاتيًا من [agnaistic/agnai](https://github.com/agnaistic/agnai) على GitHub، مرخّصة بموجب AGPL-3.0. يتصل بخدمات ذكاء اصطناعي خارجية بدلًا من تشغيل نموذجه الخاص.' },
           { q: 'ما الفرق بين Agnai وAgnaistic وagnai.chat؟', a: 'هي المشروع نفسه. Agnai هو اسم المنتج، وAgnaistic هو اسم المستودع مفتوح المصدر وحزمة npm وصورة Docker ([agnaistic/agnai](https://github.com/agnaistic/agnai))، أما [agnai.chat](https://agnai.chat) فهو النسخة المستضافة منه.' },
           { q: 'هل Agnai مجاني؟', a: 'نعم. البرنامج المستضاف ذاتيًا مجاني ومفتوح المصدر بموجب AGPL-3.0. الموقع المستضاف agnai.chat مجاني أيضًا للاستخدام مع مفتاح واجهة برمجة تطبيقات خدمة الذكاء الاصطناعي الخاص بك أو خلفية AI Horde المجانية؛ ويقدّم أيضًا اشتراكًا مدفوعًا للوصول ذي الأولوية إلى نماذج Agnai المستضافة الخاصة، وإن لم يكن السعر المحدد منشورًا في وثائق المشروع.' },
-          { q: 'هل يدعم Agnai خدمة Ollama؟', a: 'ليس مباشرة. يُدرج ملف README الخاص بـ Agnai الخلفيات المتوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وAnthropic Claude، وReplicate، وOpenRouter، وMancer كخدمات ذكاء اصطناعي مدعومة — وليست Ollama من بينها. يتطلب ربط Ollama توجيهها عبر طبقة وكيل متوافقة مع OpenAI بدلًا من تكامل أصيل.' },
+          { q: 'هل يدعم Agnai أداة Ollama؟', a: 'نعم، بحسب الكود المصدري. تتضمن [تعريفات المزوّدين](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) مدخلًا لـOllama بالعنوان الافتراضي `http://localhost:11434/v1`، مع أن قائمة الخدمات في README لا تذكره. لم تختبر PromptQuorum هذا الاتصال.' },
           { q: 'كيف أستضيف Agnai ذاتيًا؟', a: 'ثبّته كحزمة npm بـ `npm install agnai -g`، ثم شغّل `agnai`؛ أو استخدم Docker بـ `docker compose -p agnai -f self-host.docker-compose.yml up -d` (مع MongoDB) أو `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` (بدون MongoDB). MongoDB وRedis اختياريان كلاهما.' },
           { q: 'هل أحتاج إلى MongoDB لاستضافة Agnai ذاتيًا؟', a: 'لا. MongoDB وRedis اختياريان كلاهما. دون MongoDB، يعمل Agnai في وضع "ضيف فقط" مجهول ويخزّن بياناتك في التخزين المحلي للمتصفح بدلًا من قاعدة بيانات.' },
           { q: 'ما تنسيقات الشخصية/البطاقة التي يدعمها Agnai؟', a: 'أربعة تنسيقات لمخطط الشخصية: W++، وSquare Bracket Format (SBF)، وBoostyle، والنص العادي، وفقًا لملف README على GitHub الخاص بالمشروع.' },
-          { q: 'كيف يقارَن Agnai بـ SillyTavern؟', a: 'يدعم Agnai المحادثات الجماعية متعددة المستخدمين/الروبوتات وتعدد المستأجرين الذي لا يوفّره SillyTavern بشكل أصيل، لكن SillyTavern يدعم خلفيات أكثر (بما فيها Ollama) ويملك منظومة إضافات أكبر. راجع المقارنة الكاملة في [SillyTavern مقابل Agnai مقابل RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
+          { q: 'كيف يقارَن Agnai بـ SillyTavern؟', a: 'يتيح Agnai لعدة مستخدمين وعدة روبوتات المشاركة في محادثة واحدة. أما SillyTavern فيوفر [محادثات جماعية](https://docs.sillytavern.app/usage/core-concepts/groupchats/) بعدة شخصيات و[حسابات مستخدمين](https://docs.sillytavern.app/administration/multi-user/) اختيارية يحتفظ كل منها بمحادثاته، ويوثّق [نظام إضافات](https://docs.sillytavern.app/extensions/). المقارنة الكاملة في [SillyTavern مقابل Agnai مقابل RisuAI](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay).' },
           { q: 'هل يستطيع Agnai توليد الصور؟', a: 'نعم، عبر خدمات توليد صور تابعة لجهات خارجية متصلة، تُعدّ بالطريقة نفسها التي تُعدّ بها خدمات الذكاء الاصطناعي النصية، وفقًا لقائمة ميزات المشروع الخاصة.' },
-          { q: 'هل يُصان كود Agnai بنشاط؟', a: 'مستودع [agnaistic/agnai](https://github.com/agnaistic/agnai) غير مؤرشف وليس تفريعًا؛ تحقّق مباشرة من سجل التزامات المستودع لمعرفة أحدث نشاط، لأن هذا الوضع قد يتغيّر بعد تاريخ آخر تحقّق في هذه المراجعة.' },
+          { q: 'هل يُصان كود Agnai بنشاط؟', a: 'المستودع غير مؤرشف. تاريخ آخر commit هو ' + lastUpdate('ar') + '. لا توجد إصدارات على GitHub، وتاريخ أحدث [حزمة npm](https://www.npmjs.com/package/agnai)، الإصدار 1.0.555، هو ' + formatDisplayDate('2026-03-04', 'ar') + '، لذا قد يكون التثبيت عبر npm متأخرًا عن المستودع.' },
+          { q: 'هل يمكن استخدام Agnai كضيف دون حساب؟', a: 'نعم. تتيح صفحة الدخول تسجيل الدخول أو إنشاء حساب أو المتابعة كضيف. وبحسب README تُحفظ بيانات المستخدمين المجهولين في التخزين المحلي للمتصفح، فلا تُشارك بين الأجهزة وتُفقد عند مسح بيانات الموقع.' },
+          { q: 'هل لدى Agnai مركز شخصيات؟', a: 'يتضمن الكود المصدري صفحة CharHub على المسار `/chub` لتصفح شخصيات chub.ai. عنصر القائمة معطّل افتراضيًا ويظهر بعد فتح تلك الصفحة. ويمكنك أيضًا استيراد بطاقات الشخصيات؛ إذ يذكر المستورد صيغ Agnaistic وCAI وTavernAI وTextGen وPygmalion. لم تختبر PromptQuorum صفحة CharHub على [agnai.chat](https://agnai.chat).' },
+          { q: 'هل يمكن استخدام وكيل (proxy) أو نقطة وصول خاصة متوافقة مع OpenAI في Agnai؟', a: 'نعم. تتضمن إعدادات المزوّد مدخلين مخصصين OpenAI Compatible وLocal / Self-Host تكتب فيهما عنوان URL. وبالنسبة لنموذج على جهازك، يجعل مزوّد Local / Self-Host المتصفح هو من يرسل الطلب؛ وقد يلزم أن يسمح خادم النموذج بالطلبات القادمة من صفحة Agnai. لم تختبر PromptQuorum هذا الإعداد.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يكتسب Agnai مكانته بين واجهات تقمص الأدوار القابلة للاستضافة الذاتية بجمعه بين المحادثات الجماعية متعددة المستخدمين/الروبوتات ودعم تسع خدمات ذكاء اصطناعي خارجية — خلفيات متوافقة مع Kobold، وNovelAI، وAI Horde، وGoose، وOpenAI، وAnthropic Claude، وReplicate، وOpenRouter، وMancer — بموجب رخصة مفتوحة المصدر AGPL-3.0. الاستضافة الذاتية منخفضة الاحتكاك فعليًا: `npm install agnai -g` أو أمر Docker واحد، مع كون MongoDB وRedis اختياريَين كليهما. المقايضات محددة، وليست غامضة: لا دعم أصيل لـ Ollama (يلزم بدلًا من ذلك وكيل متوافق مع OpenAI)، ومنظومة إضافات أصغر من SillyTavern، وأسعار غير منشورة لمستوى الاشتراك المستضاف. القرّاء الراغبون في تقمص أدوار جماعي عبر عدة خلفيات خدمات ذكاء اصطناعي دون إعداد تطبيق منفصل لكل منها يحصلون على قيمة حقيقية من Agnai؛ أما القرّاء الملتزمون بـ Ollama، أو الراغبون في أعمق منظومة إضافات، فيجب أن يقارنوا أولًا مباشرة بـ [SillyTavern](/ar/local-llms/sillytavern-review).',
+          'يجمع Agnai بين المحادثات الجماعية لعدة مستخدمين وروبوتات وبين عدة خدمات ذكاء اصطناعي (خلفيات متوافقة مع Kobold وNovelAI وAI Horde وGoose وOpenAI وAnthropic Claude وReplicate وOpenRouter وMancer بحسب README، إضافة إلى Ollama وLM Studio وخيارات محلية أخرى في الكود المصدري) برخصة AGPL-3.0 مفتوحة المصدر. تبدأ الاستضافة الذاتية بالأمر `npm install agnai -g` أو بأمر Docker، وكل من MongoDB وRedis اختياري. المقايضات: الطلبات المحلية من المتصفح تتخلى عن اللعب الجماعي، ولا يصف README نظام إضافات ولا ينشر سعر الاشتراك المستضاف. إن أردت الإضافات فقارن أولًا مع [SillyTavern](/ar/local-llms/sillytavern-review).',
       },
       sources: {
         id: 'sources',
@@ -2064,6 +2116,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Agnai على GitHub](https://github.com/agnaistic/agnai) — ملف README، وتعليمات التثبيت، والترخيص، وقائمة الميزات.',
           '[موقع Agnai المستضاف](https://agnai.chat) — النسخة المباشرة، والتسجيل، ومعلومات الاشتراك.',
           '[Discord الخاص بـ Agnai](https://discord.agnai.chat) — قناة المجتمع والدعم المُشار إليها في ملف README الخاص بالمشروع.',
+          '[تعريفات مزوّدي Agnai](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — الخلفيات المحلية والبعيدة، ومنها Ollama.',
+          '[ملف compose للاستضافة الذاتية](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — الإعدادات الافتراضية لـDocker مع MongoDB.',
+          '[agnai على npm](https://www.npmjs.com/package/agnai) — إصدارات الحزمة المنشورة.',
+          '[توثيق تعدد المستخدمين في SillyTavern](https://docs.sillytavern.app/administration/multi-user/) — كيف تعمل الحسابات.',
         ],
       },
       relatedReading: {
@@ -2072,7 +2128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مراجعة Rin Chat](/ar/power-local-llm/rin-chat-review) — تطبيق مكتبي مجاني مغلق المصدر لويندوز ولينكس يفتح بطاقات شخصيات SillyTavern ويضيف زهر مدير اللعبة.',
           '[دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory) — دليل شامل للتطبيقات والأدوات لجميع المنصات، بما في ذلك مدخل Agnai الخاص.',
-          '[مراجعة SillyTavern](/ar/local-llms/sillytavern-review) — البديل الغني بالإضافات والمتوافق مع Ollama، بأكبر مساحة إعداد.',
+          '[مراجعة SillyTavern](/ar/local-llms/sillytavern-review) — البديل ذو نظام الإضافات الموثّق.',
           "[مراجعة Backyard AI: دردشة شخصيات محلية وتقمص أدوار بالذكاء الاصطناعي (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay-2026) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.",
           '[مراجعة RisuAI](/ar/power-local-llm/risuai-review) — واجهة تقمص أدوار أخرى مفتوحة المصدر، تقع بين تعدد المستأجرين في Agnai وبساطة Backyard AI.',
           '[SillyTavern مقابل Agnai مقابل RisuAI: أفضل واجهة تقمص أدوار](/ar/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — مقارنة شاملة بين الواجهات الأمامية الثلاث مفتوحة المصدر.',
@@ -2083,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-12',
-    dateModified: '2026-11-21',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-12',
     designSkin: 'hub',
     theme: 'Creative & Roleplay',
@@ -2117,33 +2173,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      '**Agnai는 여러 AI 서비스를 동시에 연결할 수 있는 오픈소스이자 셀프 호스팅 가능한 롤플레이 채팅 프런트엔드를 원하는 독자에게 적합합니다.** Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, Mancer를 지원하며, 설치 없이 [agnai.chat](https://agnai.chat)에서 호스팅 버전으로 사용하거나 `npm install agnai -g` 또는 Docker로 셀프 호스팅할 수 있고 MongoDB와 Redis는 모두 선택 사항입니다. Ollama에 고정되어 있거나 가장 큰 확장 생태계를 원하는 독자는 대신 [SillyTavern](/ko/local-llms/sillytavern-review)을 비교해야 합니다.',
+      '**Agnai는 여러 AI 서비스를 동시에 연결할 수 있는 오픈소스이자 셀프 호스팅 가능한 롤플레이 채팅 프런트엔드를 원하는 독자에게 적합합니다.** Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, Mancer를 지원하며, 설치 없이 [agnai.chat](https://agnai.chat)에서 호스팅 버전으로 사용하거나 `npm install agnai -g` 또는 Docker로 셀프 호스팅할 수 있고 MongoDB와 Redis는 모두 선택 사항입니다. 로컬 모델용으로는 코드에 [Ollama와 LM Studio 옵션](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)도 있습니다. 문서화된 확장 시스템이 필요하다면 [SillyTavern](/ko/local-llms/sillytavern-review)과 비교해 보십시오.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Agnai for AI roleplay and character chat?',
         answer:
-          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend that supports multi-user/multi-bot group conversations and can connect to several different AI services (Kobold-compatible, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer) without switching apps. Skip it if you specifically want native Ollama support or the largest extension ecosystem — SillyTavern covers both.',
+          'Use Agnai if you want an open-source, self-hostable roleplay chat frontend with multi-user/multi-bot group conversations and a choice of AI services, including an Ollama option for local models. Skip it if you specifically want a documented extension system — SillyTavern has one.',
         bullets: [
           'Open-source, AGPL-3.0 licensed, self-hostable via npm (`npm install agnai -g`) or Docker; MongoDB and Redis are both optional.',
           'Connects to 9 external AI services: Kobold-compatible backends, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           'Supports group conversations (multiple users, multiple bots), four persona formats, Memory/Lore books, and AI-assisted character generation.',
           'Hosted version at [agnai.chat](https://agnai.chat) needs no install and has a free tier plus an optional paid subscription.',
-          'Does not list Ollama as a native backend — connecting Ollama requires an OpenAI-compatible proxy layer, not a direct setting.',
+          'Local models: the source code lists Ollama, llama.cpp, KoboldCpp and LM Studio options. Browser-side local requests do not support multiplayer.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
       ko: {
         question: 'AI 롤플레이와 캐릭터 채팅에 Agnai를 사용해야 할까요?',
         answer:
-          '앱을 바꾸지 않고도 다중 사용자/다중 봇 그룹 대화를 지원하고 여러 AI 서비스(Kobold 호환, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer)를 연결할 수 있는 오픈소스 셀프 호스팅 롤플레이 채팅 프런트엔드를 원한다면 Agnai를 사용하세요. 네이티브 Ollama 지원이나 가장 큰 확장 생태계를 특별히 원한다면 건너뛰세요 — SillyTavern이 둘 다 제공합니다.',
+          '여러 사용자와 여러 봇의 그룹 대화, 그리고 로컬 모델용 Ollama 옵션을 포함한 다양한 AI 서비스를 갖춘 셀프 호스팅 가능한 오픈소스 롤플레이 프런트엔드를 원한다면 Agnai가 맞습니다. 문서화된 확장 시스템이 필요하다면 SillyTavern을 살펴보십시오.',
         bullets: [
           '오픈소스, AGPL-3.0 라이선스, npm(`npm install agnai -g`) 또는 Docker로 셀프 호스팅 가능; MongoDB와 Redis는 모두 선택 사항.',
           '9개 외부 AI 서비스에 연결: Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer.',
           '그룹 대화(다중 사용자, 다중 봇), 4가지 페르소나 형식, Memory/Lore 북, AI 지원 캐릭터 생성을 지원.',
           '[agnai.chat](https://agnai.chat)의 호스팅 버전은 설치가 필요 없으며 무료 등급과 선택적 유료 구독을 제공.',
-          'Ollama를 네이티브 백엔드로 기재하지 않음 — Ollama 연결에는 직접 설정이 아니라 OpenAI 호환 프록시 계층이 필요.',
+          '로컬 모델: 소스 코드에는 Ollama, llama.cpp, KoboldCpp, LM Studio 옵션이 있습니다. 브라우저에서 보내는 로컬 요청은 멀티플레이를 지원하지 않습니다.',
         ],
-        updatedDate: '2026-10-30',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2173,7 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '셀프 호스팅은 npm 패키지(`npm install agnai -g`) 또는 Docker로 설치합니다. MongoDB와 Redis는 모두 선택 사항이며, 데이터베이스가 없으면 Agnai는 익명의 "Guest Only" 모드로 실행되어 데이터를 브라우저에 저장합니다.',
           '핵심 기능: 다중 사용자/다중 봇 그룹 대화, 4가지 페르소나 형식(W++, Square Bracket Format, Boostyle, 일반 텍스트)의 캐릭터 카드, Memory/Lore 북, AI 지원 캐릭터 생성.',
           '[agnai.chat](https://agnai.chat)의 호스팅 버전은 설치가 필요 없으며, Agnai 자체 호스팅 모델에 우선 접근할 수 있는 선택적 유료 구독과 함께 무료 등급을 제공합니다.',
-          'Agnai는 Ollama를 네이티브 AI 서비스로 기재하지 않습니다 — Ollama가 제공하는 모델 연결은 직접 통합이 아니라 OpenAI 호환 프록시 계층을 통해서만 작동합니다.',
+          '로컬 모델의 경우 Agnai의 [소스 코드 제공자 목록](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)에는 Ollama, llama.cpp, KoboldCpp, LM Studio, vLLM이 포함되어 있지만 README의 서비스 목록에는 없습니다.',
           '[SillyTavern](/ko/local-llms/sillytavern-review), [Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026), [RisuAI](/ko/power-local-llm/risuai-review)와의 비교 — [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory) 내 관련 항목.',
         ],
       },
@@ -2195,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Agnai 사용법: 호스팅 또는 셀프 호스팅',
         content:
-          '**Agnai는 두 가지 방법으로 이용할 수 있습니다: agnai.chat의 무료 호스팅 사이트, 또는 자신의 머신이나 서버에서의 셀프 호스팅입니다.** 셀프 호스팅은 데이터와 AI 서비스 설정에 대한 완전한 제어권을 제공하며, 호스팅 버전은 설치가 전혀 필요 없습니다.',
+          '**Agnai는 두 가지 방법으로 이용할 수 있습니다: agnai.chat의 무료 호스팅 사이트, 또는 자신의 머신이나 서버에서의 셀프 호스팅입니다.** 셀프 호스팅하면 Agnai 서버와 저장 데이터는 사용자 쪽에 있지만, 프롬프트는 연결한 AI 서비스로 전송됩니다. 호스팅 버전은 설치가 전혀 필요 없습니다.',
         columns: ['방법', '이용 방법'],
         rows: [
           { '방법': '호스팅(설치 불필요)', '이용 방법': '[agnai.chat](https://agnai.chat) — 가입하거나 익명으로 사용한 뒤 설정에서 AI 서비스를 연결' },
@@ -2204,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '방법': 'Docker로 셀프 호스팅(MongoDB 미포함)', '이용 방법': '`docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest` 실행 후 `http://localhost:3001` 열기' },
           { '방법': '수동/개발자 빌드', '이용 방법': '저장소를 클론하고 [Node.js](https://nodejs.org/en/download/)를 설치한 뒤 `npm run deps` 실행, 이어서 `npm run build:all`과 `npm run start`' },
         ],
-        note: 'MongoDB와 Redis는 셀프 호스팅에서 모두 선택 사항입니다. MongoDB가 없으면 Agnai는 익명의 "Guest Only" 모드로 실행되며 데이터를 데이터베이스 대신 브라우저의 로컬 저장소에 저장합니다 — 빠른 테스트에는 편리하지만 기기나 브라우저 간에 공유되지 않습니다. 패키지 및 Docker 안내는 릴리스마다 바뀔 수 있으므로 실행 전에 [GitHub README](https://github.com/agnaistic/agnai)에서 최신 설치 명령을 확인하세요.',
+        note: 'MongoDB와 Redis는 셀프 호스팅에서 모두 선택 사항입니다. MongoDB가 없으면 Agnai는 익명의 "Guest Only" 모드로 실행되며 데이터를 데이터베이스 대신 브라우저의 로컬 저장소에 저장합니다 — 빠른 테스트에는 편리하지만 기기나 브라우저 간에 공유되지 않습니다. 패키지 및 Docker 안내는 릴리스마다 바뀔 수 있으므로 실행 전에 [GitHub README](https://github.com/agnaistic/agnai)에서 최신 설치 명령을 확인하세요. 예시 [셀프 호스팅 compose 파일](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml)에는 기본 관리자 비밀번호와 JWT 시크릿이 설정되어 있으므로, 다른 사람이 서버에 접속할 수 있게 되기 전에 둘 다 변경해야 합니다.',
       },
       featuresAndBackends: {
         id: 'features-and-backends',
@@ -2212,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Agnai는 자체 모델을 내장하는 대신 외부 AI 서비스에 연결됩니다** — 프로젝트 자체 [GitHub README](https://github.com/agnaistic/agnai)에 따르면 Kobold 호환 백엔드(KoboldCpp 포함), NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, Mancer입니다. 독자가 제공하는 API 키나 엔드포인트가 각 서비스를 사용자별로 설정합니다.',
         items: [
-          '**그룹 대화.** 여러 사용자와 여러 봇이 같은 대화를 공유할 수 있습니다 — 대부분의 단일 사용자 롤플레이 앱이 제공하지 않는 멀티 테넌트 기능입니다.',
+          '**그룹 대화.** 여러 사용자와 여러 봇이 같은 대화를 공유할 수 있습니다.',
           '**캐릭터 카드와 페르소나 형식.** Agnai는 4가지 페르소나 스키마 형식을 지원합니다: W++, Square Bracket Format(SBF), Boostyle, 일반 텍스트 — 이 형식 중 하나로 작성된 기존 캐릭터 카드를 가져올 수 있습니다.',
           '**Memory/Lore 북.** 지속적인 세계관과 캐릭터 정보가 자동으로 컨텍스트에 주입됩니다. SillyTavern이 lorebooks라고 부르는 것과 같은 메커니즘입니다.',
           '**AI 지원 캐릭터 생성.** 독자가 처음부터 작성하는 대신 연결된 AI 서비스를 이용해 프롬프트로부터 캐릭터 카드를 생성할 수 있습니다.',
@@ -2220,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**선택적 파이프라인 기능.** 프로젝트 README에 따르면 `agnai --pipeline`으로 실행하면 장기 기억과 Wikipedia 문서/PDF 임베딩이 활성화됩니다 — 추가적인 Python 기반 파이프라인 서비스가 필요합니다.',
           '**이미지 생성.** Agnai는 텍스트 AI 서비스와 같은 방식으로 설정된 연결된 서드파티 이미지 생성 서비스를 통해 이미지를 생성할 수 있습니다.',
         ],
-        note: 'Agnai는 자체 README에서 Ollama를 네이티브 AI 서비스 중 하나로 기재하지 않습니다. Ollama가 제공하는 모델을 Agnai에 연결하는 것은 Ollama 앞에 OpenAI 호환 프록시 계층을 두는 간접적인 방법으로만 작동하며, Kobold·OpenAI·Claude처럼 직접적이고 내장된 통합이 아닙니다. 특정 백엔드가 바로 작동한다고 가정하기 전에 [GitHub README](https://github.com/agnaistic/agnai)에서 현재 지원되는 서비스를 확인하세요.',
+        note: 'README의 서비스 목록에는 Ollama가 없지만, 프로젝트의 [제공자 정의](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)에는 Local / Self-Host 아래에 Ollama(기본값 `http://localhost:11434/v1`), llama.cpp, KoboldCpp, LM Studio, LocalAI, vLLM, TabbyAPI, Aphrodite, text-generation-webui가 있습니다. PromptQuorum은 이 연결들을 테스트하지 않았습니다.',
       },
       pricing: {
         id: 'pricing',
@@ -2242,9 +2298,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '트레이드오프: 장점과 한계',
         columns: ['장점', '실제 사용에서의 의미', '한계 / 유의점'],
         rows: [
-          { '장점': '셀프 호스팅 가능하며 오픈소스', '실제 사용에서의 의미': 'Agnai가 자신의 머신이나 서버에서 실행되고 코드가 AGPL-3.0 하에 감사 가능하므로 데이터를 완전히 통제할 수 있습니다.', '한계 / 유의점': 'AGPL-3.0은 네트워크를 통해 공개적으로 운영되는 수정 버전도 소스를 공개하도록 요구합니다.' },
+          { '장점': '셀프 호스팅 가능하며 오픈소스', '실제 사용에서의 의미': 'Agnai와 저장 데이터는 본인 컴퓨터나 서버에 있고 코드는 AGPL-3.0으로 공개됩니다. 프롬프트는 연결한 서비스로 전송됩니다.', '한계 / 유의점': 'AGPL-3.0은 네트워크를 통해 공개적으로 운영되는 수정 버전도 소스를 공개하도록 요구합니다.' },
           { '장점': '데이터베이스 없이 작동', '실제 사용에서의 의미': 'MongoDB와 Redis는 선택 사항이며, Agnai는 브라우저 저장소를 사용하는 익명의 Guest Only 모드로 작동합니다.', '한계 / 유의점': '게스트 데이터는 기기나 브라우저 간에 동기화되지 않으며 브라우저 저장소를 지우면 사라집니다.' },
-          { '장점': '여러 AI 서비스 백엔드', '실제 사용에서의 의미': 'Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer에 연결할 수 있습니다.', '한계 / 유의점': 'Ollama는 기재된 네이티브 백엔드가 아니며, 사용하려면 앞단에 OpenAI 호환 프록시가 필요합니다.' },
+          { '장점': '여러 AI 서비스 백엔드', '실제 사용에서의 의미': 'Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer에 연결할 수 있습니다.', '한계 / 유의점': 'Ollama 같은 로컬 백엔드는 소스 코드에는 있지만 README의 서비스 목록에는 없습니다.' },
           { '장점': '그룹 대화', '실제 사용에서의 의미': '여러 사용자와 여러 봇이 하나의 대화를 공유할 수 있습니다.', '한계 / 유의점': '그룹 채팅과 멀티 테넌트는 단일 사용자 롤플레이 앱에는 필요 없는 설정 복잡성을 더합니다.' },
           { '장점': '무료 호스팅 옵션', '실제 사용에서의 의미': 'agnai.chat은 설치가 필요 없고 자신의 API 키나 무료 AI Horde 백엔드로 작동합니다.', '한계 / 유의점': '호스팅 사이트에서의 대화는 기기에만 머무는 것이 아니라 Agnai 자체 서버를 거칩니다.' },
           { '장점': 'AI 지원 캐릭터 생성', '실제 사용에서의 의미': '수동으로 작성하는 대신 프롬프트로부터 캐릭터 카드를 생성합니다.', '한계 / 유의점': '생성 품질은 이를 만들어내는 연결된 AI 서비스에 전적으로 달려 있습니다.' },
@@ -2258,17 +2314,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Agnai는 SillyTavern, Backyard AI, RisuAI와 같은 롤플레이/채팅 클라이언트 부문에 속합니다. 아래 표는 설정 노력, 백엔드 유연성, 소스 모델을 비교합니다.',
         columns: ['앱', '최적 용도', '설정 난이도', '백엔드/모델 접근', '주요 한계'],
         rows: [
-          { '앱': '[Agnai](https://agnai.chat)', '최적 용도': '여러 AI 서비스 백엔드를 아우르는 다중 사용자/다중 봇 그룹 롤플레이', '설정 난이도': '낮음(호스팅) 또는 중간(셀프 호스팅: npm 또는 Docker)', '백엔드/모델 접근': 'Kobold 호환, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer', '주요 한계': '네이티브 Ollama 통합 없음; 호스팅 구독 가격 미공개' },
-          { '앱': '[SillyTavern](/ko/local-llms/sillytavern-review)', '최적 용도': '최대 수준의 커스터마이징, 확장 기능, 프롬프트 템플릿 제어', '설정 난이도': '높음(백엔드와 프런트엔드 분리)', '백엔드/모델 접근': 'KoboldCpp, text-generation-webui, Ollama 백엔드를 통한 모든 GGUF', '주요 한계': '그룹 중 가장 가파른 학습 곡선; 호스팅 옵션 없음' },
+          { '앱': '[Agnai](https://agnai.chat)', '최적 용도': '여러 AI 서비스 백엔드를 아우르는 다중 사용자/다중 봇 그룹 롤플레이', '설정 난이도': '낮음(호스팅) 또는 중간(셀프 호스팅: npm 또는 Docker)', '백엔드/모델 접근': 'Kobold, NovelAI, AI Horde, OpenAI, Claude, OpenRouter 등; Ollama와 LM Studio는 로컬 URL로 연결', '주요 한계': 'README 서비스 목록에 Ollama 없음; 호스팅 구독 가격 미공개' },
+          { '앱': '[SillyTavern](/ko/local-llms/sillytavern-review)', '최적 용도': '최대 수준의 커스터마이징, 확장 기능, 프롬프트 템플릿 제어', '설정 난이도': '높음(백엔드와 프런트엔드 분리)', '백엔드/모델 접근': 'KoboldCpp, text-generation-webui, Ollama 백엔드를 통한 모든 GGUF', '주요 한계': '백엔드와 프런트엔드를 따로 설치; 호스팅 버전 없음' },
           { '앱': '[Backyard AI (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)', '최적 용도': '내장 Character Hub를 갖춘 마찰이 적은 로컬 캐릭터 채팅', '설정 난이도': '최소(단일 설치 프로그램)', '백엔드/모델 접근': '번들 로컬 모델과 선택적 Backyard Cloud', '주요 한계': '그룹 채팅 없음; 클로즈드 소스 앱; 큐레이션된 모델 목록만 제공' },
-          { '앱': '[RisuAI](/ko/power-local-llm/risuai-review)', '최적 용도': '웹 또는 셀프 호스팅 초급자용 롤플레이 UI', '설정 난이도': '중간(웹 또는 셀프 호스팅, 백엔드 여전히 필요)', '백엔드/모델 접근': '연결된 서비스를 통한 백엔드/GGUF', '주요 한계': 'SillyTavern보다 작은 확장 생태계; 여전히 별도 백엔드 필요' },
+          { '앱': '[RisuAI](/ko/power-local-llm/risuai-review)', '최적 용도': '웹 또는 셀프 호스팅 초급자용 롤플레이 UI', '설정 난이도': '중간(웹 또는 셀프 호스팅, 백엔드 여전히 필요)', '백엔드/모델 접근': '연결된 서비스를 통한 백엔드/GGUF', '주요 한계': '연결할 모델 백엔드 또는 API 필요' },
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Agnai를 사용해야 할 사람',
         items: [
-          '**다중 사용자/다중 봇 그룹 롤플레이를 원하는 독자.** 대부분의 단일 사용자 롤플레이 프런트엔드와 달리 Agnai의 멀티 테넌트와 그룹 대화는 기본으로 내장되어 있습니다.',
+          '**다중 사용자/다중 봇 그룹 롤플레이를 원하는 독자.** 다중 사용자 계정과 그룹 대화가 기본으로 내장되어 있습니다.',
           '**데이터베이스 없이 셀프 호스팅하고 싶은 독자.** Guest Only 모드는 MongoDB나 Redis 없이 작동하며, 완전한 설정에 나서기 전 빠른 로컬 테스트에 유용합니다.',
           '**AI 서비스 백엔드를 선택하고 싶은 독자.** Kobold 호환, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer 모두 프런트엔드를 바꾸지 않고 지원됩니다.',
           '**AI 지원 캐릭터 생성을 원하는 독자.** W++나 Square Bracket Format을 직접 작성하는 대신 프롬프트로부터 캐릭터 카드를 생성합니다.',
@@ -2279,8 +2335,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Agnai를 사용하지 말아야 할 사람',
         items: [
-          '**특히 Ollama를 연결하고 싶은 독자.** Ollama는 Agnai의 네이티브 백엔드가 아닙니다. Ollama에 고정되어 있는 독자는 Ollama를 지원 백엔드로 기재한 [SillyTavern](/ko/local-llms/sillytavern-review)을 고려하거나, 먼저 Ollama 앞에 OpenAI 호환 프록시를 추가해야 합니다.',
-          '**가장 큰 확장 생태계를 원하는 독자.** 각 프로젝트 자체의 저장소 활동을 기준으로 SillyTavern의 커뮤니티 확장 라이브러리가 Agnai보다 큽니다.',
+          '**로컬 모델로 멀티플레이 채팅을 원하는 사용자.** Local / Self-Host 제공자는 브라우저에서 요청을 보내며, 앱은 이런 채팅이 멀티플레이를 지원하지 않는다고 안내합니다.',
+          '**확장 생태계를 원하는 사용자.** SillyTavern은 [확장 시스템](https://docs.sillytavern.app/extensions/)을 문서화하고 있지만, Agnai README에는 이에 해당하는 내용이 없습니다.',
           "**설정 없이 쓰는 1인용 데스크톱 앱을 원하는 독자.** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)가 그 역할을 했지만 서비스를 종료해, 이 비교에는 설정이 필요 없는 데스크톱 선택지가 남아 있지 않습니다.",
           '**결정 전에 확정되고 공개된 구독 가격이 필요한 독자.** Agnai 호스팅 구독 등급의 가격은 자체 문서에 공개되어 있지 않습니다. 현재 가격은 agnai.chat에서 직접 확인하세요.',
         ],
@@ -2290,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Agnai 설정 시 흔한 실수',
         items: [
           '**Agnai가 자체 모델을 실행한다고 가정하는 것.** 그렇지 않습니다 — 모든 대화는 설정된 외부 AI 서비스(Kobold 호환, NovelAI, AI Horde, Goose, OpenAI, Claude, Replicate, OpenRouter, Mancer)로 전달됩니다.',
-          '**Ollama가 바로 작동한다고 가정하는 것.** Ollama는 Agnai에 기재된 네이티브 서비스 중 하나가 아닙니다. 연결하려면 직접 설정이 아니라 앞단에 OpenAI 호환 프록시 계층이 필요합니다.',
+          '**로컬 모델에서 멀티플레이를 기대하는 것.** 브라우저가 요청을 보내면("Use Local Requests" 또는 Local / Self-Host 제공자) 채팅은 멀티플레이를 지원하지 않습니다.',
           '**MongoDB를 생략하면서 기기 간 지속되는 데이터를 기대하는 것.** 데이터베이스 없는 Guest Only 모드는 브라우저 로컬 저장소에만 데이터를 저장합니다 — 기기 간 동기화되지 않으며 브라우저 캐시를 지우면 사라집니다.',
           '**AGPL-3.0 의무를 확인하지 않고 수정된 인스턴스를 공개 호스팅하는 것.** AGPL-3.0은 네트워크를 통해 제공되는 수정 버전도 소스를 공개하도록 요구합니다 — 공개 인스턴스를 셀프 호스팅하는 사람은 이를 고려해야 합니다.',
         ],
@@ -2302,20 +2358,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Agnai란 무엇인가요?', a: 'Agnai(Agnaistic이라고도 함)는 [agnai.chat](https://agnai.chat)에서 호스팅 버전으로 이용하거나 GitHub의 [agnaistic/agnai](https://github.com/agnaistic/agnai)에서 셀프 호스팅할 수 있는, AGPL-3.0 라이선스의 오픈소스 AI 롤플레이 채팅 플랫폼입니다. 자체 모델을 실행하는 대신 외부 AI 서비스에 연결됩니다.' },
           { q: 'Agnai, Agnaistic, agnai.chat은 무엇이 다른가요?', a: '모두 같은 프로젝트입니다. Agnai는 제품 이름, Agnaistic은 오픈소스 저장소·npm 패키지·Docker 이미지의 이름([agnaistic/agnai](https://github.com/agnaistic/agnai))이며, [agnai.chat](https://agnai.chat)은 그 호스팅 버전입니다.' },
           { q: 'Agnai는 무료인가요?', a: '예. 셀프 호스팅 소프트웨어는 AGPL-3.0 하에 무료이며 오픈소스입니다. 호스팅 사이트 agnai.chat도 자신의 AI 서비스 API 키나 무료 AI Horde 백엔드로 무료로 사용할 수 있으며, 추가로 Agnai 자체 호스팅 모델에 우선 접근할 수 있는 유료 구독도 제공하지만 구체적인 가격은 프로젝트 문서에 공개되어 있지 않습니다.' },
-          { q: 'Agnai는 Ollama를 지원하나요?', a: '직접적으로는 아닙니다. Agnai의 README는 Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, Mancer를 지원 AI 서비스로 나열하지만 Ollama는 포함되어 있지 않습니다. Ollama를 연결하려면 네이티브 통합이 아니라 OpenAI 호환 프록시 계층을 통해 라우팅해야 합니다.' },
+          { q: 'Agnai는 Ollama를 지원합니까?', a: '소스 코드상으로는 지원합니다. [제공자 정의](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts)에 기본 주소 `http://localhost:11434/v1`인 Ollama 항목이 있습니다. 다만 README의 서비스 목록에는 Ollama가 없습니다. PromptQuorum은 이 연결을 테스트하지 않았습니다.' },
           { q: 'Agnai를 어떻게 셀프 호스팅하나요?', a: '`npm install agnai -g`로 npm 패키지로 설치한 뒤 `agnai`를 실행하거나, Docker로 `docker compose -p agnai -f self-host.docker-compose.yml up -d`(MongoDB 포함) 또는 `docker run -dt --restart=always -p 3001:3001 ghcr.io/agnaistic/agnaistic:latest`(MongoDB 미포함)를 사용합니다. MongoDB와 Redis는 모두 선택 사항입니다.' },
           { q: 'Agnai를 셀프 호스팅하려면 MongoDB가 필요한가요?', a: '아니요. MongoDB와 Redis는 모두 선택 사항입니다. MongoDB가 없으면 Agnai는 익명의 "Guest Only" 모드로 실행되며 데이터를 데이터베이스 대신 브라우저의 로컬 저장소에 저장합니다.' },
           { q: 'Agnai는 어떤 페르소나/캐릭터 형식을 지원하나요?', a: '프로젝트의 GitHub README에 따르면 W++, Square Bracket Format(SBF), Boostyle, 일반 텍스트의 4가지 페르소나 스키마 형식입니다.' },
-          { q: 'Agnai는 SillyTavern과 비교해 어떤가요?', a: 'Agnai는 SillyTavern이 네이티브로 제공하지 않는 다중 사용자/다중 봇 그룹 대화와 멀티 테넌트를 지원하지만, SillyTavern은 더 많은 백엔드(Ollama 포함)를 지원하고 더 큰 확장 생태계를 갖고 있습니다. 전체 비교는 [SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)를 참조하세요.' },
+          { q: 'Agnai는 SillyTavern과 비교해 어떤가요?', a: 'Agnai는 여러 사용자와 여러 봇이 하나의 대화를 함께할 수 있습니다. SillyTavern은 여러 캐릭터가 참여하는 [그룹 채팅](https://docs.sillytavern.app/usage/core-concepts/groupchats/)과 선택형 [사용자 계정](https://docs.sillytavern.app/administration/multi-user/)을 제공하며 계정마다 채팅이 따로 유지되고, [확장 시스템](https://docs.sillytavern.app/extensions/)도 문서화되어 있습니다. 전체 비교는 [SillyTavern vs. Agnai vs. RisuAI](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)에서 확인하십시오.' },
           { q: 'Agnai는 이미지를 생성할 수 있나요?', a: '예, 프로젝트 자체 기능 목록에 따르면 텍스트 AI 서비스와 같은 방식으로 설정된 연결된 서드파티 이미지 생성 서비스를 통해 이미지를 생성할 수 있습니다.' },
-          { q: 'Agnai 코드는 활발히 유지 관리되고 있나요?', a: '[agnaistic/agnai](https://github.com/agnaistic/agnai) 저장소는 보관 처리되지 않았고 포크도 아닙니다. 이 상태는 이 리뷰의 마지막 확인 날짜 이후 바뀔 수 있으므로 최신 활동은 저장소의 커밋 기록에서 직접 확인하세요.' },
+          { q: 'Agnai 코드는 활발히 유지 관리되고 있나요?', a: '저장소는 보관(archived) 상태가 아닙니다. 마지막 커밋 날짜는 ' + lastUpdate('ko') + '입니다. GitHub 릴리스는 없으며 최신 [npm 패키지](https://www.npmjs.com/package/agnai) 버전 1.0.555의 날짜는 ' + formatDisplayDate('2026-03-04', 'ko') + '이므로, npm 설치판은 저장소보다 뒤처져 있을 수 있습니다.' },
+          { q: '계정 없이 게스트로 Agnai를 사용할 수 있습니까?', a: '예. 로그인 페이지에서 로그인, 가입, 게스트로 계속하기를 선택할 수 있습니다. README에 따르면 익명 사용자의 데이터는 브라우저 로컬 저장소에 저장되므로 기기 간에 공유되지 않고 사이트 데이터를 지우면 사라집니다.' },
+          { q: 'Agnai에 캐릭터 허브가 있습니까?', a: '소스 코드에는 `/chub` 경로에 chub.ai 캐릭터를 둘러보는 CharHub 페이지가 있습니다. 메뉴 항목은 기본적으로 꺼져 있고 해당 페이지를 열면 나타납니다. 캐릭터 카드 가져오기도 가능하며 Agnaistic, CAI, TavernAI, TextGen, Pygmalion 형식이 명시되어 있습니다. PromptQuorum은 [agnai.chat](https://agnai.chat)의 CharHub를 테스트하지 않았습니다.' },
+          { q: 'Agnai에서 프록시나 자체 OpenAI 호환 엔드포인트를 사용할 수 있습니까?', a: '예. 제공자 설정에는 URL을 입력하는 OpenAI Compatible 및 Local / Self-Host 사용자 지정 항목이 있습니다. 자신의 컴퓨터에 있는 모델은 Local / Self-Host 제공자를 사용하면 브라우저가 요청을 보냅니다. 모델 서버에서 Agnai 페이지의 요청을 허용해야 할 수도 있습니다. PromptQuorum은 이 구성을 테스트하지 않았습니다.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content:
-          'Agnai는 다중 사용자/다중 봇 그룹 대화와 아홉 개 외부 AI 서비스 — Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, Mancer — 에 대한 지원을 오픈소스 AGPL-3.0 라이선스 아래 결합함으로써 셀프 호스팅 가능한 롤플레이 프런트엔드 중에서 자리를 확보합니다. 셀프 호스팅은 실제로 마찰이 적습니다: `npm install agnai -g` 또는 단일 Docker 명령이면 되고, MongoDB와 Redis는 모두 선택 사항입니다. 트레이드오프는 모호하지 않고 구체적입니다: 네이티브 Ollama 지원이 없고(대신 OpenAI 호환 프록시가 필요), SillyTavern보다 확장 생태계가 작으며, 호스팅 구독 등급의 가격이 공개되어 있지 않습니다. 각 백엔드마다 별도의 앱을 설정하지 않고도 여러 AI 서비스 백엔드에 걸친 그룹 롤플레이를 원하는 독자는 Agnai에서 실질적인 가치를 얻습니다. Ollama에 고정되어 있거나 가장 깊은 확장 생태계를 원하는 독자는 먼저 [SillyTavern](/ko/local-llms/sillytavern-review)과 직접 비교해야 합니다.',
+          'Agnai는 여러 사용자·여러 봇의 그룹 대화와 다양한 AI 서비스(README 기준 Kobold 호환 백엔드, NovelAI, AI Horde, Goose, OpenAI, Anthropic Claude, Replicate, OpenRouter, Mancer, 소스 코드에는 추가로 Ollama, LM Studio 등 로컬 옵션)를 오픈소스 AGPL-3.0 라이선스로 제공합니다. 셀프 호스팅은 `npm install agnai -g` 또는 Docker 명령으로 시작하며 MongoDB와 Redis는 선택 사항입니다. 단점은 브라우저에서 보내는 로컬 요청은 멀티플레이를 지원하지 않고, README에 확장 시스템 설명과 호스팅 구독 가격이 없다는 점입니다. 확장 기능이 필요하다면 먼저 [SillyTavern](/ko/local-llms/sillytavern-review)과 비교해 보십시오.',
       },
       sources: {
         id: 'sources',
@@ -2324,6 +2383,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub의 Agnai](https://github.com/agnaistic/agnai) — README, 설치 안내, 라이선스, 기능 목록.',
           '[Agnai 호스팅 사이트](https://agnai.chat) — 실제 버전, 가입, 구독 정보.',
           '[Agnai Discord](https://discord.agnai.chat) — 프로젝트 README에서 언급된 커뮤니티 및 지원 채널.',
+          '[Agnai 제공자 정의](https://github.com/agnaistic/agnai/blob/dev/common/providers.ts) — Ollama를 포함한 로컬·원격 백엔드.',
+          '[셀프 호스팅 compose 파일](https://github.com/agnaistic/agnai/blob/dev/self-host.docker-compose.yml) — MongoDB를 사용하는 Docker 기본 설정.',
+          '[npm의 agnai](https://www.npmjs.com/package/agnai) — 게시된 패키지 버전.',
+          '[SillyTavern 다중 사용자 문서](https://docs.sillytavern.app/administration/multi-user/) — 계정 작동 방식.',
         ],
       },
       relatedReading: {
@@ -2332,7 +2395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat 리뷰](/ko/power-local-llm/rin-chat-review) — SillyTavern 캐릭터 카드를 열고 게임 마스터용 주사위를 더한 Windows·Linux용 무료 비공개 소스 데스크톱 앱입니다.',
           '[로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory) — Agnai 자체 항목을 포함해 모든 플랫폼을 아우르는 포괄적인 앱·도구 디렉터리.',
-          '[SillyTavern 리뷰](/ko/local-llms/sillytavern-review) — 확장 기능이 풍부하고 Ollama와 호환되며 가장 넓은 설정 범위를 가진 대안.',
+          '[SillyTavern 리뷰](/ko/local-llms/sillytavern-review) — 확장 시스템이 문서화된 대안.',
           "[Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.",
           '[RisuAI 리뷰](/ko/power-local-llm/risuai-review) — Agnai의 멀티 테넌트와 Backyard AI의 단순함 사이에 자리한 또 다른 오픈소스 롤플레이 프런트엔드.',
           '[SillyTavern vs. Agnai vs. RisuAI: 최고의 롤플레이 프런트엔드](/ko/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 세 오픈소스 프런트엔드의 전체 비교.',
