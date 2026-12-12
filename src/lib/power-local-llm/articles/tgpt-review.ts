@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'License: GNU General Public License v3.0 (GPLv3), confirmed via the repository\'s LICENSE file',
           `Scale: over ${st.en('tgpt','bare')} GitHub stars and 370+ forks, with latest release v2.17.0 shipped December 6, 2026 and repository activity as recent as December 12, 2026`,
         ],
-        note: 'An older, third-party claim that tgpt defaults to a provider called "Phind" is outdated — the current default provider, confirmed directly from the project\'s own source code, is called "opencode." Do not repeat the Phind claim without dating it as historical.',
+        note: 'An older, third-party claim that tgpt defaults to a provider called "Phind" is outdated — the current default provider, confirmed directly from the project\'s own source code, is called "opencode."',
       },
       notChatgpt: {
         id: 'not-chatgpt',
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lizenz: GNU General Public License v3.0 (GPLv3), bestätigt über die LICENSE-Datei des Repositorys',
           `Umfang: über ${st.de('tgpt','bare')} GitHub-Stars und 370+ Forks, neuestes Release v2.17.0 vom 6. Dezember 2026, jüngste Repository-Aktivität am 12. Dezember 2026`,
         ],
-        note: 'Eine ältere Behauptung von Dritten, tgpt verwende standardmäßig einen Anbieter namens "Phind," ist veraltet — der aktuelle Standardanbieter, direkt aus dem Quellcode des Projekts bestätigt, heißt "opencode." Wiederholen Sie die Phind-Behauptung nicht, ohne sie als historisch zu datieren.',
+        note: 'Eine ältere Behauptung von Dritten, tgpt verwende standardmäßig einen Anbieter namens "Phind," ist veraltet — der aktuelle Standardanbieter, direkt aus dem Quellcode des Projekts bestätigt, heißt "opencode."',
       },
       notChatgpt: {
         id: 'not-chatgpt',
@@ -706,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licence : GNU General Public License v3.0 (GPLv3), confirmée via le fichier LICENSE du dépôt',
           `Échelle : plus de ${st.fr('tgpt','bare')} étoiles GitHub et plus de 370 forks, dernière version v2.17.0 publiée le 6 décembre 2026, activité la plus récente du dépôt le 12 décembre 2026`,
         ],
-        note: 'Une ancienne affirmation, émanant de tiers, selon laquelle tgpt utiliserait par défaut un fournisseur appelé "Phind" est dépassée — le fournisseur par défaut actuel, confirmé directement depuis le code source du projet, s\'appelle "opencode." Ne répétez pas l\'affirmation Phind sans la dater comme historique.',
+        note: 'Une ancienne affirmation, émanant de tiers, selon laquelle tgpt utiliserait par défaut un fournisseur appelé "Phind" est dépassée — le fournisseur par défaut actuel, confirmé directement depuis le code source du projet, s\'appelle "opencode."',
       },
       notChatgpt: {
         id: 'not-chatgpt',
@@ -1624,7 +1624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licencia: GNU General Public License v3.0 (GPLv3), confirmada a través del archivo LICENSE del repositorio',
           `Escala: más de ${st.es('tgpt','bare')} estrellas en GitHub y más de 370 forks, última versión v2.17.0 publicada el 6 de diciembre de 2026 y actividad más reciente del repositorio el 12 de diciembre de 2026`,
         ],
-        note: 'Una afirmación de terceros más antigua, según la cual tgpt usa por defecto un proveedor llamado "Phind," está desactualizada — el proveedor por defecto actual, confirmado directamente desde el código fuente del proyecto, se llama "opencode." No repitas la afirmación sobre Phind sin fecharla como histórica.',
+        note: 'Una afirmación de terceros más antigua, según la cual tgpt usa por defecto un proveedor llamado "Phind," está desactualizada — el proveedor por defecto actual, confirmado directamente desde el código fuente del proyecto, se llama "opencode."',
       },
       notChatgpt: {
         id: 'not-chatgpt',
@@ -1930,7 +1930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licença: GNU General Public License v3.0 (GPLv3), confirmada pelo arquivo LICENSE do repositório',
           `Escala: mais de ${st.pt('tgpt','bare')} estrelas no GitHub e mais de 370 forks, versão mais recente v2.17.0 lançada em 6 de dezembro de 2026 e atividade mais recente do repositório em 12 de dezembro de 2026`,
         ],
-        note: 'Uma alegação mais antiga, de terceiros, de que o tgpt usaria por padrão um provedor chamado "Phind," está desatualizada — o provedor padrão atual, confirmado diretamente pelo código-fonte do projeto, se chama "opencode." Não repita a alegação sobre o Phind sem datá-la como histórica.',
+        note: 'Uma alegação mais antiga, de terceiros, de que o tgpt usaria por padrão um provedor chamado "Phind," está desatualizada — o provedor padrão atual, confirmado diretamente pelo código-fonte do projeto, se chama "opencode."',
       },
       notChatgpt: {
         id: 'not-chatgpt',
@@ -2236,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الترخيص: GNU General Public License v3.0 (GPLv3)، تم تأكيده عبر ملف LICENSE في المستودع',
           `الحجم: أكثر من ${st.ar('tgpt','bare')} نجمة على GitHub وأكثر من 370 نسخة متفرعة، وأحدث إصدار v2.17.0 صدر في 6 ديسمبر 2026، وآخر نشاط في المستودع في 12 ديسمبر 2026`,
         ],
-        note: 'أصبح ادعاء قديم من طرف ثالث بأن tgpt تستخدم افتراضيًا مزوّدًا يُدعى "Phind" متجاوَزًا زمنيًا — المزوّد الافتراضي الحالي، الذي تم تأكيده مباشرة من الكود المصدري للمشروع، يُدعى "opencode." لا تكرّر ادعاء Phind دون الإشارة إلى كونه معلومة تاريخية.',
+        note: 'أصبح ادعاء قديم من طرف ثالث بأن tgpt تستخدم افتراضيًا مزوّدًا يُدعى "Phind" متجاوَزًا زمنيًا — المزوّد الافتراضي الحالي، الذي تم تأكيده مباشرة من الكود المصدري للمشروع، يُدعى "opencode."',
       },
       notChatgpt: {
         id: 'not-chatgpt',
