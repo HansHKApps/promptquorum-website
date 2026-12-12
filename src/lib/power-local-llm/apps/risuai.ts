@@ -12,13 +12,13 @@ export const app: ToolRecord = {
   interfaces: ['web', 'desktop', 'mobile'],
   locality: 'hybrid',
   platforms: ['web', 'mac', 'win', 'linux'],
-  worksWith: ['text-generation-webui', 'OpenAI API', 'OpenRouter'],
+  worksWith: ['text-generation-webui', 'OpenAI API', 'OpenRouter', 'Ollama', 'KoboldAI'],
   engine: 'external',
   license: 'GPL 3.0',
   reviewSlug: 'risuai-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per risuai-review.ts (research already done for the dedicated review) + github.com/kwaroran/RisuAI: RisuAI is a frontend only, it does not run a model itself — it connects to a backend you choose. Self-hosting from source requires Node.js 22.13+ (README + package.json engines, verified 2026-11-14); no RAM/GPU minimum is documented for the client itself
-  stars: 1850,
+  stars: 1908,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat', 'phone'],
