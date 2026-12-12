@@ -14,7 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -312,6 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Can I use images generated with Fooocus commercially?',
             a: 'Fooocus\'s own GPL-3.0 license covers the application code, not the images it produces. Commercial use of a generated image is governed by the license of the specific checkpoint used to create it — the default checkpoints (Juggernaut XL, RealisticStockPhoto, AnimaPencilXL) each carry their own separate license, typically a CreativeML OpenRAIL-M variant, published on their Civitai or Hugging Face page. Check that page before commercial use.',
           },
+          { q: "What is the latest version of Fooocus?", a: "The latest release of Fooocus on GitHub is 2.5.5, published on 12 August 2024, according to the [project Releases page](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (checked 12 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       verdict: {
@@ -346,7 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -644,6 +645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Darf ich mit Fooocus erzeugte Bilder kommerziell nutzen?',
             a: 'Die eigene GPL-3.0-Lizenz von Fooocus deckt den Anwendungscode ab, nicht die erzeugten Bilder. Die kommerzielle Nutzung eines erzeugten Bildes richtet sich nach der Lizenz des konkret verwendeten Checkpoints — die Standard-Checkpoints (Juggernaut XL, RealisticStockPhoto, AnimaPencilXL) haben jeweils eine eigene, separate Lizenz, meist eine Variante der CreativeML-OpenRAIL-M-Lizenz, veröffentlicht auf ihrer Civitai- oder Hugging-Face-Seite. Diese Seite vor kommerzieller Nutzung prüfen.',
           },
+          { q: "Was ist die neueste Version von Fooocus?", a: "Die neueste Version von Fooocus auf GitHub ist 2.5.5, veröffentlicht am 12. August 2024, laut der [Releases-Seite des Projekts](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       verdict: {
@@ -678,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -976,6 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Puedo usar comercialmente las imágenes generadas con Fooocus?',
             a: 'La propia licencia GPL-3.0 de Fooocus cubre el código de la aplicación, no las imágenes que produce. El uso comercial de una imagen generada se rige por la licencia del checkpoint concreto usado para crearla — los checkpoints por defecto (Juggernaut XL, RealisticStockPhoto, AnimaPencilXL) tienen cada uno su propia licencia independiente, normalmente una variante de CreativeML OpenRAIL-M, publicada en su página de Civitai o Hugging Face. Revisa esa página antes de un uso comercial.',
           },
+          { q: "¿Cuál es la última versión de Fooocus?", a: "La última versión de Fooocus en GitHub es la 2.5.5, publicada el 12 de agosto de 2024, según la [página de Releases del proyecto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       verdict: {
@@ -1010,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1308,6 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Puis-je utiliser commercialement les images générées avec Fooocus ?',
             a: 'La licence GPL-3.0 propre à Fooocus couvre le code applicatif, pas les images produites. L\'usage commercial d\'une image générée est régi par la licence du checkpoint précis utilisé pour la créer — les checkpoints par défaut (Juggernaut XL, RealisticStockPhoto, AnimaPencilXL) possèdent chacun leur propre licence distincte, généralement une variante de CreativeML OpenRAIL-M, publiée sur leur page Civitai ou Hugging Face. Vérifier cette page avant tout usage commercial.',
           },
+          { q: "Quelle est la dernière version de Fooocus ?", a: "La dernière version de Fooocus sur GitHub est la 2.5.5, publiée le 12 août 2024, selon la [page des Releases du projet](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       verdict: {
@@ -1342,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1640,6 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Fooocusで生成した画像は商用利用できますか?',
             a: 'FooocusのGPL-3.0ライセンス自体は、アプリケーションコードを対象としており、生成された画像は対象としていません。生成画像の商用利用は、それを作成するために使用した特定のチェックポイントのライセンスによって規定されます — デフォルトのチェックポイント(Juggernaut XL、RealisticStockPhoto、AnimaPencilXL)はそれぞれ独自の別ライセンス(多くの場合CreativeML OpenRAIL-Mのバリアント)を持ち、CivitaiまたはHugging Faceのページで公開されています。商用利用の前にそのページを確認してください。',
           },
+          { q: "Fooocusの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)によれば、GitHub上のFooocusの最新リリースは2.5.5で、2024年8月12日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       verdict: {
@@ -1674,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1972,6 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Posso usar comercialmente imagens geradas com o Fooocus?',
             a: 'A própria licença GPL-3.0 do Fooocus cobre o código da aplicação, não as imagens que ele produz. O uso comercial de uma imagem gerada é regido pela licença do checkpoint específico usado para criá-la — os checkpoints padrão (Juggernaut XL, RealisticStockPhoto, AnimaPencilXL) têm cada um sua própria licença separada, geralmente uma variante da CreativeML OpenRAIL-M, publicada em sua página no Civitai ou Hugging Face. Verifique essa página antes do uso comercial.',
           },
+          { q: "Qual é a versão mais recente do Fooocus?", a: "A versão mais recente do Fooocus no GitHub é a 2.5.5, publicada em 12 de agosto de 2024, segundo a [página de Releases do projeto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       verdict: {
@@ -2006,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2304,6 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يمكنني استخدام الصور المُولَّدة بواسطة Fooocus تجاريًا؟',
             a: 'تُغطي رخصة GPL-3.0 الخاصة بـ Fooocus كود التطبيق، وليس الصور التي تُنتجها. يخضع الاستخدام التجاري للصورة المُولَّدة لرخصة نقطة التفتيش (checkpoint) المحددة المستخدمة في إنشائها — نقاط التفتيش الافتراضية (Juggernaut XL وRealisticStockPhoto وAnimaPencilXL) لكل منها رخصتها الخاصة المنفصلة، غالبًا ما تكون نسخة من رخصة CreativeML OpenRAIL-M، منشورة على صفحتها في Civitai أو Hugging Face. يُرجى مراجعة تلك الصفحة قبل الاستخدام التجاري.',
           },
+          { q: "ما أحدث إصدار من Fooocus؟", a: "أحدث إصدار من Fooocus على GitHub هو 2.5.5، نُشر في 12 أغسطس 2024، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       verdict: {
@@ -2338,7 +2345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2636,6 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '我可以将Fooocus生成的图像用于商业用途吗?',
             a: 'Fooocus自身的GPL-3.0许可证覆盖的是应用程序代码,而不是它生成的图像。生成图像的商业使用受创建该图像所用具体检查点的许可证约束——默认检查点(Juggernaut XL、RealisticStockPhoto、AnimaPencilXL)各自拥有独立的许可证,通常是CreativeML OpenRAIL-M的某个变体,发布在其Civitai或Hugging Face页面上。请在商业使用前查看该页面。',
           },
+          { q: "Fooocus的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)，Fooocus在GitHub上的最新版本为2.5.5，发布于2024年8月12日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
         ],
       },
       verdict: {
@@ -2670,7 +2678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2968,6 +2976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Fooocus로 생성한 이미지를 상업적으로 사용할 수 있나요?',
             a: 'Fooocus 자체의 GPL-3.0 라이선스는 애플리케이션 코드를 대상으로 하며, 그것이 만들어내는 이미지를 대상으로 하지 않습니다. 생성된 이미지의 상업적 이용은 그것을 만드는 데 사용된 특정 체크포인트의 라이선스에 따라 규율됩니다 — 기본 체크포인트(Juggernaut XL, RealisticStockPhoto, AnimaPencilXL)는 각각 별도의 독자적인 라이선스(일반적으로 CreativeML OpenRAIL-M의 변형)를 가지며, 해당 Civitai 또는 Hugging Face 페이지에 게시되어 있습니다. 상업적 이용 전에 해당 페이지를 확인하시기 바랍니다.',
           },
+          { q: "Fooocus의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)에 따르면 GitHub의 Fooocus 최신 릴리스는 2024년 8월 12일에 공개된 2.5.5입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       verdict: {
