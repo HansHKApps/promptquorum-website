@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal AI Review: Free, Open-Source On-Device Chat',
     seoTitle: 'PocketPal AI Review: Open-Source Local Chat App',
     intro:
-      'PocketPal AI is a free, MIT-licensed, open-source app for iPhone, iPad, and Android that runs GGUF language models directly on the device, with no server round-trip and no account required to chat. It was built by Asghar Ghorbani, a developer who started it as a personal project before open-sourcing the code on [GitHub](https://github.com/a-ghorbani/pocketpal-ai). This review covers what the app does today, which models it ships with, its real hardware requirements, its actual pricing (the base app is free; an optional community marketplace called PalsHub sells premium presets), and who should — and should not — use it instead of a commercial alternative.',
+      'PocketPal AI is a free, MIT-licensed, open-source app for iPhone, iPad, and Android that runs GGUF language models directly on the device, with no server round-trip and no account required to chat. It was built by Asghar Ghorbani, a developer who started it as a personal project before open-sourcing the code on [GitHub](https://github.com/a-ghorbani/pocketpal-ai). This review covers what the app does today, which models it ships with, its real hardware requirements, its actual pricing (the base app is free; an optional community marketplace called PalsHub sells premium presets, and PocketPal Plus is an optional one-time purchase in the store builds for hands-free voice and the local API server), and who should — and should not — use it instead of a commercial alternative.',
     metaDescription:
       'PocketPal AI review: a free, MIT-licensed, open-source app that runs GGUF models locally on iPhone and Android. Models, RAM needs, pricing, and who it fits.',
     twitterDescription:
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal-AI-Rezension: Kostenloser, quelloffener Chat auf dem Gerät',
     seoTitle: 'PocketPal-AI-Rezension: Open-Source lokaler Chat',
     intro:
-      'PocketPal AI ist eine kostenlose, unter der MIT-Lizenz quelloffene App für iPhone, iPad und Android, die GGUF-Sprachmodelle direkt auf dem Gerät ausführt — ohne Serverumweg und ohne Konto für den Chat. Entwickelt hat sie Asghar Ghorbani, der die App zunächst als privates Projekt startete, bevor er den Code auf [GitHub](https://github.com/a-ghorbani/pocketpal-ai) veröffentlichte. Diese Rezension beschreibt, was die App heute leistet, welche Modelle sie mitbringt, welche Hardware wirklich nötig ist, wie das Preismodell tatsächlich aussieht (die Basis-App ist kostenlos; ein optionaler Community-Marktplatz namens PalsHub verkauft Premium-Presets) und für wen sie sich eignet — und für wen nicht.',
+      'PocketPal AI ist eine kostenlose, unter der MIT-Lizenz quelloffene App für iPhone, iPad und Android, die GGUF-Sprachmodelle direkt auf dem Gerät ausführt — ohne Serverumweg und ohne Konto für den Chat. Entwickelt hat sie Asghar Ghorbani, der die App zunächst als privates Projekt startete, bevor er den Code auf [GitHub](https://github.com/a-ghorbani/pocketpal-ai) veröffentlichte. Diese Rezension beschreibt, was die App heute leistet, welche Modelle sie mitbringt, welche Hardware wirklich nötig ist, wie das Preismodell tatsächlich aussieht (die Basis-App ist kostenlos; ein optionaler Community-Marktplatz namens PalsHub verkauft Premium-Presets, und PocketPal Plus ist ein optionaler Einmalkauf in den Store-Versionen für Hands-free-Sprache und den lokalen API-Server) und für wen sie sich eignet — und für wen nicht.',
     metaDescription:
       'PocketPal-AI-Rezension: eine kostenlose, MIT-lizenzierte Open-Source-App, die GGUF-Modelle lokal auf iPhone und Android ausführt. Modelle, RAM-Bedarf, Preise und Zielgruppe.',
     twitterDescription:
@@ -915,7 +915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal AI: test — chat local gratuit et open source',
     seoTitle: 'PocketPal AI: test du chat local open source',
     intro:
-      'PocketPal AI est une application gratuite, open source sous licence MIT, pour iPhone, iPad et Android, qui exécute des modèles de langage GGUF directement sur l\'appareil, sans aller-retour serveur ni compte requis pour discuter. Elle a été créée par Asghar Ghorbani, un développeur qui l\'a d\'abord conçue comme projet personnel avant d\'en publier le code sur [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Ce test couvre ce que l\'application fait aujourd\'hui, les modèles qu\'elle embarque, ses besoins matériels réels, son prix réel (l\'application de base est gratuite ; une place de marché communautaire optionnelle, PalsHub, vend des préréglages premium) et pour qui elle convient — ou non.',
+      'PocketPal AI est une application gratuite, open source sous licence MIT, pour iPhone, iPad et Android, qui exécute des modèles de langage GGUF directement sur l\'appareil, sans aller-retour serveur ni compte requis pour discuter. Elle a été créée par Asghar Ghorbani, un développeur qui l\'a d\'abord conçue comme projet personnel avant d\'en publier le code sur [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Ce test couvre ce que l\'application fait aujourd\'hui, les modèles qu\'elle embarque, ses besoins matériels réels, son prix réel (l\'application de base est gratuite ; une place de marché communautaire optionnelle, PalsHub, vend des préréglages premium, et PocketPal Plus est un achat unique optionnel dans les versions des boutiques pour la voix mains libres et le serveur API local) et pour qui elle convient — ou non.',
     metaDescription:
       'Test de PocketPal AI : une application gratuite, open source sous licence MIT, qui exécute des modèles GGUF localement sur iPhone et Android. Modèles, RAM requise, prix et public visé.',
     twitterDescription:
@@ -1360,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal AI: reseña — chat local gratis y de código abierto',
     seoTitle: 'PocketPal AI: reseña del chat local open source',
     intro:
-      'PocketPal AI es una aplicación gratuita y de código abierto bajo licencia MIT para iPhone, iPad y Android que ejecuta modelos de lenguaje GGUF directamente en el dispositivo, sin ida y vuelta a un servidor ni cuenta necesaria para chatear. La creó Asghar Ghorbani, un desarrollador que empezó el proyecto como algo personal antes de publicar el código en [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Esta reseña cubre qué hace la app hoy, qué modelos incluye, los requisitos reales de hardware, su precio real (la app base es gratis; un mercado comunitario opcional llamado PalsHub vende ajustes preestablecidos premium) y para quién es —y para quién no.',
+      'PocketPal AI es una aplicación gratuita y de código abierto bajo licencia MIT para iPhone, iPad y Android que ejecuta modelos de lenguaje GGUF directamente en el dispositivo, sin ida y vuelta a un servidor ni cuenta necesaria para chatear. La creó Asghar Ghorbani, un desarrollador que empezó el proyecto como algo personal antes de publicar el código en [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Esta reseña cubre qué hace la app hoy, qué modelos incluye, los requisitos reales de hardware, su precio real (la app base es gratis; un mercado comunitario opcional llamado PalsHub vende ajustes preestablecidos premium, y PocketPal Plus es una compra única opcional en las versiones de las tiendas para la voz manos libres y el servidor API local) y para quién es —y para quién no.',
     metaDescription:
       'Reseña de PocketPal AI: una app gratuita y de código abierto (MIT) que ejecuta modelos GGUF localmente en iPhone y Android. Modelos, RAM necesaria, precio y a quién le conviene.',
     twitterDescription:
@@ -1805,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal AIレビュー：無料・オープンソースのオンデバイスAIチャット',
     seoTitle: 'PocketPal AI レビュー：無料OSSローカルチャット',
     intro:
-      'PocketPal AIは、iPhone・iPad・Android向けの無料・MITライセンスのオープンソースアプリで、GGUF形式の言語モデルを端末上で直接実行します。サーバーとの通信もチャット時のアカウント登録も不要です。開発者はAsghar Ghorbani氏で、個人プロジェクトとして始めた後、コードを[GitHub](https://github.com/a-ghorbani/pocketpal-ai)で公開しました。本レビューでは、現在のアプリの機能、同梱モデル、実際に必要なハードウェア、実際の料金体系（本体は無料。PalsHubというコミュニティマーケットプレイスがプレミアムプリセットを有料販売）、そして誰に向いていて誰に向いていないかを解説します。',
+      'PocketPal AIは、iPhone・iPad・Android向けの無料・MITライセンスのオープンソースアプリで、GGUF形式の言語モデルを端末上で直接実行します。サーバーとの通信もチャット時のアカウント登録も不要です。開発者はAsghar Ghorbani氏で、個人プロジェクトとして始めた後、コードを[GitHub](https://github.com/a-ghorbani/pocketpal-ai)で公開しました。本レビューでは、現在のアプリの機能、同梱モデル、実際に必要なハードウェア、実際の料金体系（本体は無料。PalsHubというコミュニティマーケットプレイスがプレミアムプリセットを有料販売。ストア版ではハンズフリー音声とローカルAPIサーバー向けに、任意の買い切り型PocketPal Plusもあります）、そして誰に向いていて誰に向いていないかを解説します。',
     metaDescription:
       'PocketPal AIレビュー：MITライセンスの無料オープンソースアプリで、iPhoneとAndroidでGGUFモデルをローカル実行。モデル、必要RAM、料金、向いている人を解説。',
     twitterDescription:
@@ -2251,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal AI: análise — chat local grátis e de código aberto',
     seoTitle: 'PocketPal AI: análise do chat local open source',
     intro:
-      'O PocketPal AI é um aplicativo gratuito e de código aberto sob licença MIT para iPhone, iPad e Android que executa modelos de linguagem GGUF diretamente no dispositivo, sem ida e volta a um servidor nem conta necessária para conversar. Foi criado por Asghar Ghorbani, um desenvolvedor que começou o projeto como algo pessoal antes de publicar o código no [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Esta análise aborda o que o app faz hoje, quais modelos ele traz, os requisitos reais de hardware, seu preço real (o app base é gratuito; um marketplace comunitário opcional chamado PalsHub vende predefinições premium) e para quem ele serve — e para quem não serve.',
+      'O PocketPal AI é um aplicativo gratuito e de código aberto sob licença MIT para iPhone, iPad e Android que executa modelos de linguagem GGUF diretamente no dispositivo, sem ida e volta a um servidor nem conta necessária para conversar. Foi criado por Asghar Ghorbani, um desenvolvedor que começou o projeto como algo pessoal antes de publicar o código no [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Esta análise aborda o que o app faz hoje, quais modelos ele traz, os requisitos reais de hardware, seu preço real (o app base é gratuito; um marketplace comunitário opcional chamado PalsHub vende predefinições premium, e o PocketPal Plus é uma compra única opcional nas versões das lojas para voz viva-voz e o servidor de API local) e para quem ele serve — e para quem não serve.',
     metaDescription:
       'Análise do PocketPal AI: um app gratuito e de código aberto (MIT) que executa modelos GGUF localmente no iPhone e Android. Modelos, RAM necessária, preço e para quem é indicado.',
     twitterDescription:
@@ -2696,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة PocketPal AI: محادثة مجانية ومفتوحة المصدر على الجهاز',
     seoTitle: 'مراجعة PocketPal AI: محادثة محلية مفتوحة المصدر',
     intro:
-      'PocketPal AI تطبيق مجاني ومفتوح المصدر بترخيص MIT لأجهزة iPhone وiPad وAndroid، يشغّل نماذج لغوية بصيغة GGUF مباشرة على الجهاز، دون أي اتصال بخادم أو حساب مطلوب للمحادثة. طوّره Asghar Ghorbani، وهو مطوّر بدأ المشروع كمشروع شخصي قبل أن ينشر الكود على [GitHub](https://github.com/a-ghorbani/pocketpal-ai). تتناول هذه المراجعة ما يقدّمه التطبيق اليوم، والنماذج المرفقة معه، ومتطلبات الأجهزة الفعلية، وسعره الحقيقي (التطبيق الأساسي مجاني؛ ويبيع سوق مجتمعي اختياري باسم PalsHub إعدادات مسبقة مدفوعة)، ولمن يناسب — ولمن لا يناسب.',
+      'PocketPal AI تطبيق مجاني ومفتوح المصدر بترخيص MIT لأجهزة iPhone وiPad وAndroid، يشغّل نماذج لغوية بصيغة GGUF مباشرة على الجهاز، دون أي اتصال بخادم أو حساب مطلوب للمحادثة. طوّره Asghar Ghorbani، وهو مطوّر بدأ المشروع كمشروع شخصي قبل أن ينشر الكود على [GitHub](https://github.com/a-ghorbani/pocketpal-ai). تتناول هذه المراجعة ما يقدّمه التطبيق اليوم، والنماذج المرفقة معه، ومتطلبات الأجهزة الفعلية، وسعره الحقيقي (التطبيق الأساسي مجاني؛ ويبيع سوق مجتمعي اختياري باسم PalsHub إعدادات مسبقة مدفوعة، كما أن PocketPal Plus شراء لمرة واحدة اختياري في إصدارات المتاجر للمحادثة الصوتية دون استخدام اليدين ولخادم API المحلي)، ولمن يناسب — ولمن لا يناسب.',
     metaDescription:
       'مراجعة PocketPal AI: تطبيق مجاني ومفتوح المصدر (MIT) يشغّل نماذج GGUF محليًا على iPhone وAndroid. النماذج، ذاكرة الوصول العشوائي المطلوبة، السعر، والفئة المناسبة.',
     twitterDescription:
@@ -3141,7 +3141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal AI 测评：免费开源的本地设备端聊天应用',
     seoTitle: 'PocketPal AI 测评：免费开源本地聊天应用',
     intro:
-      'PocketPal AI 是一款面向 iPhone、iPad 和 Android 的免费、MIT 许可证开源应用，可直接在设备上运行 GGUF 格式的语言模型，聊天时无需服务器往返，也无需账号。开发者 Asghar Ghorbani 最初将其作为个人项目启动，随后将代码发布在 [GitHub](https://github.com/a-ghorbani/pocketpal-ai) 上开源。本测评介绍该应用目前的功能、内置的模型、真实的硬件需求、真实的价格（基础应用免费；一个名为 PalsHub 的可选社区市场出售高级预设），以及它适合谁——不适合谁。',
+      'PocketPal AI 是一款面向 iPhone、iPad 和 Android 的免费、MIT 许可证开源应用，可直接在设备上运行 GGUF 格式的语言模型，聊天时无需服务器往返，也无需账号。开发者 Asghar Ghorbani 最初将其作为个人项目启动，随后将代码发布在 [GitHub](https://github.com/a-ghorbani/pocketpal-ai) 上开源。本测评介绍该应用目前的功能、内置的模型、真实的硬件需求、真实的价格（基础应用免费；一个名为 PalsHub 的可选社区市场出售高级预设；商店版本中还有可选的一次性购买项 PocketPal Plus，用于免提语音和本地 API 服务器），以及它适合谁——不适合谁。',
     metaDescription:
       'PocketPal AI 测评：一款免费的 MIT 开源应用，可在 iPhone 和 Android 上本地运行 GGUF 模型。模型、所需内存、价格及适用人群一览。',
     twitterDescription:
@@ -3587,7 +3587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'PocketPal AI 리뷰: 무료 오픈소스 온디바이스 채팅 앱',
     seoTitle: 'PocketPal AI 리뷰: 무료 오픈소스 로컬 채팅',
     intro:
-      'PocketPal AI는 iPhone, iPad, Android용 무료 MIT 라이선스 오픈소스 앱으로, GGUF 언어 모델을 서버 왕복이나 채팅용 계정 없이 기기에서 직접 실행합니다. 개발자는 Asghar Ghorbani이며, 개인 프로젝트로 시작한 뒤 [GitHub](https://github.com/a-ghorbani/pocketpal-ai)에 코드를 공개했습니다. 이 리뷰에서는 현재 앱이 제공하는 기능, 기본 탑재 모델, 실제 하드웨어 요구사항, 실제 가격 정책(기본 앱은 무료이며, PalsHub라는 선택적 커뮤니티 마켓플레이스가 프리미엄 프리셋을 판매합니다), 그리고 누구에게 적합하고 누구에게는 적합하지 않은지를 다룹니다.',
+      'PocketPal AI는 iPhone, iPad, Android용 무료 MIT 라이선스 오픈소스 앱으로, GGUF 언어 모델을 서버 왕복이나 채팅용 계정 없이 기기에서 직접 실행합니다. 개발자는 Asghar Ghorbani이며, 개인 프로젝트로 시작한 뒤 [GitHub](https://github.com/a-ghorbani/pocketpal-ai)에 코드를 공개했습니다. 이 리뷰에서는 현재 앱이 제공하는 기능, 기본 탑재 모델, 실제 하드웨어 요구사항, 실제 가격 정책(기본 앱은 무료이며, PalsHub라는 선택적 커뮤니티 마켓플레이스가 프리미엄 프리셋을 판매하며, 스토어 버전에는 핸즈프리 음성과 로컬 API 서버를 위한 선택적 일회성 구매 PocketPal Plus도 있습니다), 그리고 누구에게 적합하고 누구에게는 적합하지 않은지를 다룹니다.',
     metaDescription:
       'PocketPal AI 리뷰: iPhone과 Android에서 GGUF 모델을 로컬로 실행하는 무료 MIT 오픈소스 앱. 지원 모델, 필요 RAM, 가격, 적합한 사용자를 정리했습니다.',
     twitterDescription:

@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'BSD 3-Clause', // LICENSE file on master is BSD 3-Clause (GitHub API spdx BSD-3-Clause), read 2026-12-12
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per github.com/xinntao/Real-ESRGAN README: the NCNN-based portable executables run with no CUDA/PyTorch environment (Intel/AMD/Nvidia GPU via Vulkan, or CPU); no minimum RAM/VRAM figure is documented. Verified 2026-09-13
-  stars: 36700,
+  stars: 38107,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['image'],

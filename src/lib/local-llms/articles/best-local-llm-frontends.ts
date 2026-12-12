@@ -236,13 +236,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Why Choose Enchanted UI for a Native Apple App?',
           content: [
             '**⚠️ No update since July 7, 2026 (over 5 months) -- this project may be unmaintained. Check the repository before relying on it.** The latest tagged release is v1.8.2 (June 15, 2026). The repository README now says [Jaz](https://github.com/gluonfield/jaz) is the new iteration of this project; PromptQuorum has not tested Jaz.',
-            `**Enchanted UI is a native iOS, macOS, and visionOS app for chatting with your local Ollama model -- install it from the App Store or build it from source, then point it at your Ollama server address.** The open-source project has ${st.en('enchanted')} GitHub stars and ships under the Apache-2.0 license, making it the most polished native option for Apple hardware in this guide.`,
+            `**Enchanted UI is a native iOS, macOS, and visionOS app for chatting with your local Ollama model -- install it from the App Store or build it from source, then point it at your Ollama server address.** The open-source project has ${st.en('enchanted')} GitHub stars and ships under the Apache-2.0 license, and it is this guide\'s pick among native apps for Apple hardware.`,
             '**Key features:**',
             '- **Native Apple app**: Runs on iPhone, iPad, Mac, and Apple Vision Pro with a ChatGPT-style interface -- not a browser tab.',
             '- **Multimodal input**: Supports voice prompts and image attachments in addition to text.',
             '- **Private**: Conversation history stays on your device and your own network; nothing is sent to a third-party server.',
             '- **macOS Spotlight integration and dark mode**: Launch chats from Spotlight; clean, modern interface.',
-            'Enchanted UI suits Apple users who want a native, ChatGPT-like app instead of a browser tab or Docker container. It lacks RAG and knowledge bases, but for everyday chat on iPhone, iPad, Mac, or Vision Pro it is the most polished option in this guide -- as long as you accept the maintenance risk above.',
+            'Enchanted UI suits Apple users who want a native, ChatGPT-like app instead of a browser tab or Docker container. It lacks RAG and knowledge bases, but for everyday chat on iPhone, iPad, Mac, or Vision Pro it is this guide\'s native pick -- as long as you accept the maintenance risk above.',
           ],
           callouts: [
             { type: '💡 Pro Tip', text: 'On macOS, Enchanted UI defaults to Ollama at localhost:11434. On iOS or visionOS, you must manually enter your Mac\'s network address (e.g. http://192.168.1.x:11434) in Settings, since the phone or headset cannot reach "localhost" on a different machine. Always run `ollama serve` (or start the Ollama app) first.' },
@@ -546,6 +546,11 @@ schema: {
             'name': "What is the best GUI for a local LLM?",
             'acceptedAnswer': { '@type': 'Answer', 'text': "It depends on what you need. For the simplest GUI, use the Ollama desktop app (macOS and Windows): it downloads models and chats with them, with nothing else to install. For the most features (RAG, multi-user, web search), use Open WebUI in a browser. For an offline desktop GUI that manages its own models, use Jan AI (Windows, macOS, Linux) or LM Studio. On iPhone, iPad and Mac, Enchanted UI is a native app, but it has had no update since July 7, 2026. The same list answers the question of the best Ollama GUI: the announced Ollama desktop app covers macOS and Windows, so on Linux pair Ollama with Open WebUI or Page Assist. PromptQuorum has not tested these GUIs side by side; versions and licenses are in the sections above." }
           },
+          {
+            '@type': 'Question',
+            'name': "What is the latest version of Open WebUI?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "The latest release of Open WebUI on GitHub is 0.14.0, published on 7 December 2026, according to the [project Releases page](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum has not tested this version." },
+          },
         ],
       },
     },
@@ -644,13 +649,13 @@ schema: {
           title: 'Warum Enchanted UI als native Apple-App wählen?',
           content: [
             '**⚠️ Kein Update seit dem 7. Juli 2026 (mehr als 5 Monate) -- dieses Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das Repository, bevor Sie sich darauf verlassen.** Die letzte getaggte Version ist v1.8.2 (15. Juni 2026). Die README des Repositorys nennt jetzt [Jaz](https://github.com/gluonfield/jaz) als neue Iteration dieses Projekts; PromptQuorum hat Jaz nicht getestet.',
-            `**Enchanted UI ist eine native iOS-, macOS- und visionOS-App zum Chatten mit Ihrem lokalen Ollama-Modell -- installieren Sie sie über den App Store oder bauen Sie sie aus dem Quellcode und verweisen Sie sie dann auf die Adresse Ihres Ollama-Servers.** Das Open-Source-Projekt hat über ${st.de('enchanted', 'bare')} GitHub-Sterne und steht unter der Apache-2.0-Lizenz; es ist die ausgereifteste native Option für Apple-Hardware in diesem Leitfaden.`,
+            `**Enchanted UI ist eine native iOS-, macOS- und visionOS-App zum Chatten mit Ihrem lokalen Ollama-Modell -- installieren Sie sie über den App Store oder bauen Sie sie aus dem Quellcode und verweisen Sie sie dann auf die Adresse Ihres Ollama-Servers.** Das Open-Source-Projekt hat über ${st.de('enchanted', 'bare')} GitHub-Sterne und steht unter der Apache-2.0-Lizenz; es ist in diesem Leitfaden die Wahl unter den nativen Apps für Apple-Hardware.`,
             '**Wichtigste Funktionen:**',
             '- **Native Apple-App**: Läuft auf iPhone, iPad, Mac und Apple Vision Pro mit einer ChatGPT-ähnlichen Oberfläche -- kein Browser-Tab.',
             '- **Multimodale Eingabe**: Unterstützt neben Text auch Sprach-Prompts und Bildanhänge.',
             '- **Privat**: Der Gesprächsverlauf bleibt auf Ihrem Gerät und in Ihrem eigenen Netzwerk; es werden keine Daten an Server Dritter gesendet.',
             '- **macOS-Spotlight-Integration und Dark Mode**: Chats direkt aus Spotlight starten; saubere, moderne Oberfläche.',
-            'Enchanted UI eignet sich für Apple-Nutzer, die eine native, ChatGPT-ähnliche App statt eines Browser-Tabs oder Docker-Containers möchten. Es bietet kein RAG und keine Wissensdatenbanken, ist aber für den alltäglichen Chat auf iPhone, iPad, Mac oder Vision Pro die ausgereifteste Option in diesem Leitfaden -- sofern Sie das oben genannte Wartungsrisiko akzeptieren.',
+            'Enchanted UI eignet sich für Apple-Nutzer, die eine native, ChatGPT-ähnliche App statt eines Browser-Tabs oder Docker-Containers möchten. Es bietet kein RAG und keine Wissensdatenbanken, ist aber für den alltäglichen Chat auf iPhone, iPad, Mac oder Vision Pro in diesem Leitfaden die native Wahl -- sofern Sie das oben genannte Wartungsrisiko akzeptieren.',
           ],
           callouts: [
             { type: '💡 Profi-Tipp', text: 'Unter macOS verwendet Enchanted UI standardmäßig Ollama unter localhost:11434. Unter iOS oder visionOS müssen Sie die Netzwerkadresse Ihres Macs (z. B. http://192.168.1.x:11434) manuell in den Einstellungen eintragen, da das Telefon oder Headset "localhost" eines anderen Geräts nicht erreichen kann. Starten Sie zuerst immer `ollama serve` (oder die Ollama-App).' },
@@ -975,6 +980,11 @@ schema: {
             'name': "Was ist die beste GUI für ein lokales LLM?",
             'acceptedAnswer': { '@type': 'Answer', 'text': "Das hängt von Ihrem Bedarf ab. Für die einfachste GUI nutzen Sie die Ollama-Desktop-App (macOS und Windows): Sie lädt Modelle herunter und chattet mit ihnen, ohne dass etwas Weiteres zu installieren ist. Für die meisten Funktionen (RAG, Mehrbenutzerbetrieb, Websuche) nutzen Sie Open WebUI im Browser. Für eine Offline-Desktop-GUI, die ihre Modelle selbst verwaltet, eignen sich Jan AI (Windows, macOS, Linux) oder LM Studio. Auf iPhone, iPad und Mac ist Enchanted UI eine native App, hat aber seit dem 7. Juli 2026 kein Update erhalten. Dieselbe Liste beantwortet auch die Frage nach der besten Ollama-GUI: Die angekündigte Ollama-Desktop-App gilt für macOS und Windows, unter Linux kombinieren Sie Ollama daher mit Open WebUI oder Page Assist. PromptQuorum hat diese GUIs nicht im direkten Vergleich getestet; Versionen und Lizenzen stehen in den Abschnitten oben." }
           },
+          {
+            '@type': 'Question',
+            'name': "Was ist die neueste Version von Open WebUI?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "Die neueste Version von Open WebUI auf GitHub ist 0.14.0, veröffentlicht am 7. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum hat diese Version nicht getestet." },
+          },
         ],
       },
     },
@@ -1073,13 +1083,13 @@ schema: {
           title: 'Pourquoi choisir Enchanted UI comme app native Apple ?',
           content: [
             '**⚠️ Aucune mise à jour depuis le 7 juillet 2026 (plus de 5 mois) -- ce projet est peut-être abandonné. Vérifiez le dépôt avant de vous y fier.** La dernière version publiée est la v1.8.2 (15 juin 2026). Le README du dépôt indique désormais que [Jaz](https://github.com/gluonfield/jaz) est la nouvelle itération de ce projet ; PromptQuorum n\'a pas testé Jaz.',
-            `**Enchanted UI est une application native iOS, macOS et visionOS pour discuter avec votre modèle Ollama local -- installez-la depuis l\'App Store ou compilez-la depuis le code source, puis indiquez-lui l\'adresse de votre serveur Ollama.** Le projet open source compte plus de ${st.fr('enchanted', 'bare')} étoiles GitHub et est publié sous licence Apache-2.0 ; c\'est l\'option native la plus soignée pour le matériel Apple dans ce guide.`,
+            `**Enchanted UI est une application native iOS, macOS et visionOS pour discuter avec votre modèle Ollama local -- installez-la depuis l\'App Store ou compilez-la depuis le code source, puis indiquez-lui l\'adresse de votre serveur Ollama.** Le projet open source compte plus de ${st.fr('enchanted', 'bare')} étoiles GitHub et est publié sous licence Apache-2.0 ; c\'est le choix de ce guide parmi les applications natives pour le matériel Apple.`,
             '**Fonctionnalités principales :**',
             '- **App Apple native** : fonctionne sur iPhone, iPad, Mac et Apple Vision Pro avec une interface façon ChatGPT -- pas un onglet de navigateur.',
             '- **Entrées multimodales** : prend en charge les prompts vocaux et les images jointes en plus du texte.',
             '- **Privé** : l\'historique des conversations reste sur votre appareil et votre propre réseau ; rien n\'est envoyé à un serveur tiers.',
             '- **Intégration Spotlight sur macOS et mode sombre** : lancez des chats depuis Spotlight ; interface moderne et épurée.',
-            'Enchanted UI convient aux utilisateurs Apple qui veulent une app native façon ChatGPT plutôt qu\'un onglet de navigateur ou un conteneur Docker. Elle n\'a ni RAG ni bases de connaissances, mais pour le chat quotidien sur iPhone, iPad, Mac ou Vision Pro, c\'est l\'option la plus soignée de ce guide -- à condition d\'accepter le risque de maintenance indiqué ci-dessus.',
+            'Enchanted UI convient aux utilisateurs Apple qui veulent une app native façon ChatGPT plutôt qu\'un onglet de navigateur ou un conteneur Docker. Elle n\'a ni RAG ni bases de connaissances, mais pour le chat quotidien sur iPhone, iPad, Mac ou Vision Pro, c\'est le choix natif de ce guide -- à condition d\'accepter le risque de maintenance indiqué ci-dessus.',
           ],
           callouts: [
             { type: '💡 Astuce', text: 'Sur macOS, Enchanted UI utilise par défaut Ollama à l\'adresse localhost:11434. Sur iOS ou visionOS, vous devez saisir manuellement l\'adresse réseau de votre Mac (par ex. http://192.168.1.x:11434) dans les réglages, car le téléphone ou le casque ne peut pas joindre « localhost » sur une autre machine. Lancez toujours `ollama serve` (ou démarrez l\'app Ollama) en premier.' },
@@ -1386,6 +1396,11 @@ schema: {
             'name': "Quelle est la meilleure interface graphique (GUI) pour un LLM local ?",
             'acceptedAnswer': { '@type': 'Answer', 'text': "Cela dépend de vos besoins. Pour l'interface graphique la plus simple, utilisez l'app de bureau Ollama (macOS et Windows) : elle télécharge les modèles et discute avec eux, sans rien installer de plus. Pour le plus de fonctions (RAG, multi-utilisateurs, recherche web), utilisez Open WebUI dans un navigateur. Pour une interface de bureau hors ligne qui gère elle-même ses modèles, utilisez Jan AI (Windows, macOS, Linux) ou LM Studio. Sur iPhone, iPad et Mac, Enchanted UI est une app native, mais elle n'a reçu aucune mise à jour depuis le 7 juillet 2026. Cette même liste répond à la question de la meilleure interface graphique pour Ollama : l'app de bureau Ollama annoncée couvre macOS et Windows, donc sous Linux associez Ollama à Open WebUI ou à Page Assist. PromptQuorum n'a pas testé ces interfaces côte à côte ; les versions et les licences figurent dans les sections ci-dessus." }
           },
+          {
+            '@type': 'Question',
+            'name': "Quelle est la dernière version de Open WebUI ?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "La dernière version de Open WebUI sur GitHub est la 0.14.0, publiée le 7 décembre 2026, selon la [page des Releases du projet](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum n'a pas testé cette version." },
+          },
         ],
       },
     },
@@ -1484,13 +1499,13 @@ schema: {
           title: 'Appleのネイティブアプリ用にEnchanted UIを選ぶ理由',
           content: [
             '**⚠️ 2026年7月7日以降更新なし（5か月以上） -- このプロジェクトはメンテナンスされていない可能性があります。利用前にリポジトリを確認してください。** 最新のタグ付きリリースはv1.8.2（2026年6月15日）です。リポジトリのREADMEには、[Jaz](https://github.com/gluonfield/jaz)がこのプロジェクトの新しいイテレーションであると記載されています。PromptQuorumはJazをテストしていません。',
-            `**Enchanted UIは、ローカルのOllamaモデルとチャットするためのiOS・macOS・visionOS向けネイティブアプリです -- App Storeからインストールするかソースからビルドし、Ollamaサーバーのアドレスを指定します。** このオープンソースプロジェクトはGitHubスター${st.ja('enchanted', 'bare')}以上、ライセンスはApache-2.0で、このガイドの中ではApple端末向けに最も洗練されたネイティブの選択肢です。`,
+            `**Enchanted UIは、ローカルのOllamaモデルとチャットするためのiOS・macOS・visionOS向けネイティブアプリです -- App Storeからインストールするかソースからビルドし、Ollamaサーバーのアドレスを指定します。** このオープンソースプロジェクトはGitHubスター${st.ja('enchanted', 'bare')}以上、ライセンスはApache-2.0で、このガイドではApple端末向けネイティブアプリとして選んでいます。`,
             '**主な機能：**',
             '- **ネイティブAppleアプリ**：iPhone、iPad、Mac、Apple Vision ProでChatGPTのようなインターフェースを利用できます -- ブラウザのタブではありません。',
             '- **マルチモーダル入力**：テキストに加えて、音声プロンプトと画像の添付に対応しています。',
             '- **プライバシー**：会話履歴は端末内と自分のネットワーク内に保存され、第三者のサーバーには送信されません。',
             '- **macOSのSpotlight連携とダークモード**：Spotlightからチャットを起動でき、モダンで見やすい画面です。',
-            'Enchanted UIは、ブラウザのタブやDockerコンテナではなく、ChatGPTのようなネイティブアプリを使いたいAppleユーザー向けです。RAGやナレッジベースはありませんが、iPhone、iPad、Mac、Vision Proでの日常的なチャットには、このガイドで最も洗練された選択肢です -- 上記のメンテナンス上のリスクを理解したうえで使う場合に限ります。',
+            'Enchanted UIは、ブラウザのタブやDockerコンテナではなく、ChatGPTのようなネイティブアプリを使いたいAppleユーザー向けです。RAGやナレッジベースはありませんが、iPhone、iPad、Mac、Vision Proでの日常的なチャットには、このガイドがネイティブアプリとして選ぶ選択肢です -- 上記のメンテナンス上のリスクを理解したうえで使う場合に限ります。',
           ],
           callouts: [
             { type: '💡 ヒント', text: 'macOSでは、Enchanted UIは既定でlocalhost:11434のOllamaに接続します。iOSやvisionOSでは、スマートフォンやヘッドセットから別のマシンの「localhost」には届かないため、設定でMacのネットワークアドレス（例：http://192.168.1.x:11434）を手動で入力する必要があります。必ず先に `ollama serve` を実行する（またはOllamaアプリを起動する）ようにしてください。' },
@@ -1794,6 +1809,11 @@ schema: {
             'name': "ローカルLLMに最適なGUIは何ですか？",
             'acceptedAnswer': { '@type': 'Answer', 'text': "必要なものによって異なります。最もシンプルなGUIならOllamaデスクトップアプリ（macOSとWindows）で、モデルのダウンロードとチャットができ、追加のインストールは不要です。機能の多さ（RAG、マルチユーザー、Web検索）ならブラウザで使うOpen WebUIが適しています。モデルを自分で管理するオフラインのデスクトップGUIならJan AI（Windows、macOS、Linux）またはLM Studioです。iPhone、iPad、MacではEnchanted UIがネイティブアプリですが、2026年7月7日以降更新がありません。この一覧は「Ollamaに最適なGUI」への答えでもあります。発表されているOllamaデスクトップアプリはmacOSとWindows向けのため、LinuxではOllamaをOpen WebUIまたはPage Assistと組み合わせてください。PromptQuorumはこれらのGUIを並べてテストしていません。バージョンとライセンスは上のセクションをご覧ください。" }
           },
+          {
+            '@type': 'Question',
+            'name': "Open WebUIの最新バージョンは何ですか？",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "プロジェクトの[Releasesページ](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)によれば、GitHub上のOpen WebUIの最新リリースは0.14.0で、2026年12月7日に公開されています。PromptQuorumはこのバージョンをテストしていません。" },
+          },
         ],
       },
     },
@@ -1892,13 +1912,13 @@ schema: {
           title: '为什么选择Enchanted UI作为Apple原生应用？',
           content: [
             '**⚠️ 自2026年7月7日起没有更新（已超过5个月）——该项目可能已无人维护。依赖它之前请先查看其代码仓库。** 最新的标签版本为v1.8.2（2026年6月15日）。该仓库的README现在注明[Jaz](https://github.com/gluonfield/jaz)是本项目的新一代版本；PromptQuorum未测试Jaz。',
-            `**Enchanted UI是用于与本地Ollama模型聊天的iOS、macOS和visionOS原生应用——可从App Store安装或从源代码构建，然后指向你的Ollama服务器地址即可。** 这个开源项目拥有${st.zh('enchanted')} GitHub星，采用Apache-2.0许可，是本指南中Apple硬件上最精致的原生选项。`,
+            `**Enchanted UI是用于与本地Ollama模型聊天的iOS、macOS和visionOS原生应用——可从App Store安装或从源代码构建，然后指向你的Ollama服务器地址即可。** 这个开源项目拥有${st.zh('enchanted')} GitHub星，采用Apache-2.0许可，是本指南为Apple硬件选择的原生应用。`,
             '**主要功能：**',
             '- **Apple原生应用**：可在iPhone、iPad、Mac和Apple Vision Pro上运行，提供ChatGPT式界面——不是浏览器标签页。',
             '- **多模态输入**：除文本外还支持语音提示和图片附件。',
             '- **隐私**：对话历史保留在你的设备和自己的网络内；不会发送到第三方服务器。',
             '- **macOS聚焦（Spotlight）集成和深色模式**：可从Spotlight启动聊天；界面简洁现代。',
-            'Enchanted UI适合希望使用原生、类ChatGPT应用，而不是浏览器标签页或Docker容器的Apple用户。它没有RAG和知识库，但对于iPhone、iPad、Mac或Vision Pro上的日常聊天，它是本指南中最精致的选项——前提是你接受上述维护风险。',
+            'Enchanted UI适合希望使用原生、类ChatGPT应用，而不是浏览器标签页或Docker容器的Apple用户。它没有RAG和知识库，但对于iPhone、iPad、Mac或Vision Pro上的日常聊天，它是本指南的原生应用之选——前提是你接受上述维护风险。',
           ],
           callouts: [
             { type: '💡 专业建议', text: '在macOS上，Enchanted UI默认连接localhost:11434上的Ollama。在iOS或visionOS上，必须在设置中手动输入你的Mac的网络地址（例如http://192.168.1.x:11434），因为手机或头显无法访问另一台机器上的“localhost”。请务必先运行`ollama serve`（或启动Ollama应用）。' },
@@ -2204,6 +2224,11 @@ schema: {
             'name': "本地LLM最好的图形界面（GUI）是什么？",
             'acceptedAnswer': { '@type': 'Answer', 'text': "这取决于您的需求。最简单的GUI是Ollama桌面应用（macOS和Windows）：它可下载模型并与之聊天，无需额外安装。功能最多（RAG、多用户、网页搜索）的是在浏览器中使用的Open WebUI。若需要自行管理模型的离线桌面GUI，可选Jan AI（Windows、macOS、Linux）或LM Studio。在iPhone、iPad和Mac上，Enchanted UI是原生应用，但自2026年7月7日起没有更新。这份清单同样回答了“最佳Ollama GUI”的问题：已发布的Ollama桌面应用覆盖macOS和Windows，因此在Linux上请将Ollama与Open WebUI或Page Assist搭配使用。PromptQuorum未将这些GUI并排测试；版本和许可证见上文各节。" }
           },
+          {
+            '@type': 'Question',
+            'name': "Open WebUI的最新版本是什么？",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "根据项目的[Releases页面](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)，Open WebUI在GitHub上的最新版本为0.14.0，发布于2026年12月7日。PromptQuorum未测试此版本。" },
+          },
         ],
       },
     },
@@ -2304,13 +2329,13 @@ schema: {
           title: '¿Por qué elegir Enchanted UI como app nativa de Apple?',
           content: [
             '**⚠️ Sin actualizaciones desde el 7 de julio de 2026 (más de 5 meses): este proyecto puede estar sin mantenimiento. Revisa el repositorio antes de depender de él.** La última versión etiquetada es la v1.8.2 (15 de junio de 2026). El README del repositorio indica ahora que [Jaz](https://github.com/gluonfield/jaz) es la nueva iteración de este proyecto; PromptQuorum no ha probado Jaz.',
-            `**Enchanted UI es una app nativa de iOS, macOS y visionOS para chatear con tu modelo Ollama local: instálala desde la App Store o compílala desde el código fuente y conéctala a la dirección de tu servidor Ollama.** El proyecto de código abierto tiene más de ${st.es('enchanted', 'bare')} estrellas en GitHub y se distribuye bajo la licencia Apache-2.0, lo que la convierte en la opción nativa más pulida para hardware Apple de esta guía.`,
+            `**Enchanted UI es una app nativa de iOS, macOS y visionOS para chatear con tu modelo Ollama local: instálala desde la App Store o compílala desde el código fuente y conéctala a la dirección de tu servidor Ollama.** El proyecto de código abierto tiene más de ${st.es('enchanted', 'bare')} estrellas en GitHub y se distribuye bajo la licencia Apache-2.0, y es la elección de esta guía entre las apps nativas para hardware Apple.`,
             '**Características principales:**',
             '- **App nativa de Apple**: funciona en iPhone, iPad, Mac y Apple Vision Pro con una interfaz al estilo ChatGPT, no en una pestaña del navegador.',
             '- **Entrada multimodal**: admite prompts de voz y archivos adjuntos de imagen además de texto.',
             '- **Privada**: el historial de conversaciones permanece en tu dispositivo y en tu propia red; no se envía nada a servidores de terceros.',
             '- **Integración con Spotlight en macOS y modo oscuro**: inicia chats desde Spotlight; interfaz limpia y moderna.',
-            'Enchanted UI es adecuada para usuarios de Apple que quieren una app nativa al estilo ChatGPT en lugar de una pestaña del navegador o un contenedor Docker. No tiene RAG ni bases de conocimiento, pero para el chat cotidiano en iPhone, iPad, Mac o Vision Pro es la opción más pulida de esta guía, siempre que aceptes el riesgo de mantenimiento indicado arriba.',
+            'Enchanted UI es adecuada para usuarios de Apple que quieren una app nativa al estilo ChatGPT en lugar de una pestaña del navegador o un contenedor Docker. No tiene RAG ni bases de conocimiento, pero para el chat cotidiano en iPhone, iPad, Mac o Vision Pro es la elección nativa de esta guía, siempre que aceptes el riesgo de mantenimiento indicado arriba.',
           ],
           callouts: [
             { type: '💡 Consejo profesional', text: 'En macOS, Enchanted UI usa por defecto Ollama en localhost:11434. En iOS o visionOS debes introducir manualmente la dirección de red de tu Mac (p. ej. http://192.168.1.x:11434) en Ajustes, ya que el teléfono o el visor no pueden acceder a "localhost" de otra máquina. Ejecuta siempre `ollama serve` (o abre la app de Ollama) primero.' },
@@ -2617,6 +2642,11 @@ schema: {
             'name': "¿Cuál es la mejor interfaz gráfica (GUI) para un LLM local?",
             'acceptedAnswer': { '@type': 'Answer', 'text': "Depende de lo que necesites. Para la GUI más sencilla, usa la app de escritorio de Ollama (macOS y Windows): descarga modelos y chatea con ellos, sin instalar nada más. Para más funciones (RAG, multiusuario, búsqueda web), usa Open WebUI en el navegador. Para una GUI de escritorio sin conexión que gestiona sus propios modelos, usa Jan AI (Windows, macOS, Linux) o LM Studio. En iPhone, iPad y Mac, Enchanted UI es una app nativa, pero no recibe actualizaciones desde el 7 de julio de 2026. La misma lista responde a la pregunta por la mejor GUI para Ollama: la app de escritorio de Ollama anunciada cubre macOS y Windows, así que en Linux combina Ollama con Open WebUI o Page Assist. PromptQuorum no ha probado estas GUI una al lado de otra; las versiones y licencias están en las secciones anteriores." }
           },
+          {
+            '@type': 'Question',
+            'name': "¿Cuál es la última versión de Open WebUI?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "La última versión de Open WebUI en GitHub es la 0.14.0, publicada el 7 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum no ha probado esta versión." },
+          },
         ],
       },
     },
@@ -2718,13 +2748,13 @@ schema: {
           title: 'لماذا تختار Enchanted UI لتطبيق Apple أصلي؟',
           content: [
             '**⚠️ لا تحديثات منذ 7 يوليو 2026 (أكثر من 5 أشهر) -- قد يكون هذا المشروع غير مُصان. تحقق من المستودع قبل الاعتماد عليه.** أحدث إصدار موسوم هو v1.8.2 (15 يونيو 2026). يذكر ملف README في المستودع الآن أن [Jaz](https://github.com/gluonfield/jaz) هو الإصدار الجديد من هذا المشروع؛ لم تختبر PromptQuorum تطبيق Jaz.',
-            `**Enchanted UI تطبيق أصلي لأنظمة iOS وmacOS وvisionOS للدردشة مع نموذج Ollama المحلي -- ثبّته من App Store أو ابنِه من المصدر، ثم وجّهه إلى عنوان خادم Ollama لديك.** للمشروع المفتوح المصدر أكثر من ${st.ar('enchanted', 'bare')} نجمة على GitHub ويصدر بترخيص Apache-2.0، وهو أكثر الخيارات الأصلية صقلاً لعتاد Apple في هذا الدليل.`,
+            `**Enchanted UI تطبيق أصلي لأنظمة iOS وmacOS وvisionOS للدردشة مع نموذج Ollama المحلي -- ثبّته من App Store أو ابنِه من المصدر، ثم وجّهه إلى عنوان خادم Ollama لديك.** للمشروع المفتوح المصدر أكثر من ${st.ar('enchanted', 'bare')} نجمة على GitHub ويصدر بترخيص Apache-2.0، وهو اختيار هذا الدليل بين التطبيقات الأصلية لعتاد Apple.`,
             '**الميزات الرئيسية:**',
             '- **تطبيق Apple أصلي**: يعمل على iPhone وiPad وMac وApple Vision Pro بواجهة شبيهة بـ ChatGPT -- وليس تبويب متصفح.',
             '- **إدخال متعدد الوسائط**: يدعم المطالبات الصوتية ومرفقات الصور إضافة إلى النص.',
             '- **خاص**: يبقى سجل المحادثات على جهازك وشبكتك الخاصة؛ ولا يُرسل شيء إلى خادم طرف ثالث.',
             '- **تكامل Spotlight في macOS والوضع الداكن**: ابدأ المحادثات من Spotlight؛ واجهة نظيفة وعصرية.',
-            'يناسب Enchanted UI مستخدمي Apple الذين يريدون تطبيقاً أصلياً شبيهاً بـ ChatGPT بدلاً من تبويب متصفح أو حاوية Docker. يفتقر إلى RAG وقواعد المعرفة، لكنه للدردشة اليومية على iPhone أو iPad أو Mac أو Vision Pro أكثر الخيارات صقلاً في هذا الدليل -- ما دمت تقبل مخاطرة الصيانة المذكورة أعلاه.',
+            'يناسب Enchanted UI مستخدمي Apple الذين يريدون تطبيقاً أصلياً شبيهاً بـ ChatGPT بدلاً من تبويب متصفح أو حاوية Docker. يفتقر إلى RAG وقواعد المعرفة، لكنه للدردشة اليومية على iPhone أو iPad أو Mac أو Vision Pro اختيار هذا الدليل للتطبيقات الأصلية -- ما دمت تقبل مخاطرة الصيانة المذكورة أعلاه.',
           ],
           callouts: [
             { type: '💡 نصيحة احترافية', text: 'على macOS يستخدم Enchanted UI افتراضياً Ollama على localhost:11434. أما على iOS أو visionOS فعليك إدخال عنوان الشبكة لجهاز Mac يدوياً (مثل http://192.168.1.x:11434) في الإعدادات، لأن الهاتف أو النظارة لا يصل إلى "localhost" على جهاز آخر. شغّل `ollama serve` (أو افتح تطبيق Ollama) أولاً دائماً.' },
@@ -3031,6 +3061,11 @@ schema: {
             'name': "ما أفضل واجهة رسومية (GUI) لنموذج LLM محلي؟",
             'acceptedAnswer': { '@type': 'Answer', 'text': "يعتمد ذلك على احتياجك. لأبسط واجهة رسومية، استخدم تطبيق Ollama المكتبي (macOS وWindows): فهو ينزّل النماذج ويدردش معها دون تثبيت أي شيء إضافي. لأكبر عدد من الميزات (RAG، تعدد المستخدمين، البحث على الويب)، استخدم Open WebUI في المتصفح. ولواجهة مكتبية تعمل دون اتصال وتدير نماذجها بنفسها، استخدم Jan AI (Windows وmacOS وLinux) أو LM Studio. وعلى iPhone وiPad وMac، يُعد Enchanted UI تطبيقاً أصلياً، لكنه لم يتلقَّ أي تحديث منذ 7 يوليو 2026. وتجيب القائمة نفسها عن سؤال أفضل واجهة رسومية لـ Ollama: تطبيق Ollama المكتبي المعلن عنه يغطي macOS وWindows، لذا على Linux اجمع Ollama مع Open WebUI أو Page Assist. لم تختبر PromptQuorum هذه الواجهات جنباً إلى جنب؛ وتجد الإصدارات والتراخيص في الأقسام أعلاه." }
           },
+          {
+            '@type': 'Question',
+            'name': "ما أحدث إصدار من Open WebUI؟",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "أحدث إصدار من Open WebUI على GitHub هو 0.14.0، نُشر في 7 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). لم تختبر PromptQuorum هذا الإصدار." },
+          },
         ],
       },
     },
@@ -3138,7 +3173,7 @@ schema: {
             '- **Entrada multimodal**: aceita comandos de voz e anexos de imagem, além de texto.',
             '- **Privado**: o histórico de conversas fica no seu dispositivo e na sua rede; nada é enviado a servidores de terceiros.',
             '- **Integração com o Spotlight do macOS e modo escuro**: abra conversas pelo Spotlight; interface limpa e moderna.',
-            'O Enchanted UI atende usuários Apple que querem um app nativo, parecido com o ChatGPT, em vez de uma aba do navegador ou de um contêiner Docker. Ele não tem RAG nem bases de conhecimento, mas para o chat do dia a dia no iPhone, iPad, Mac ou Vision Pro é a opção mais refinada deste guia -- desde que você aceite o risco de manutenção descrito acima.',
+            'O Enchanted UI atende usuários Apple que querem um app nativo, parecido com o ChatGPT, em vez de uma aba do navegador ou de um contêiner Docker. Ele não tem RAG nem bases de conhecimento, mas para o chat do dia a dia no iPhone, iPad, Mac ou Vision Pro é a escolha nativa deste guia -- desde que você aceite o risco de manutenção descrito acima.',
           ],
           callouts: [
             { type: '💡 Dica profissional', text: 'No macOS, o Enchanted UI usa por padrão o Ollama em localhost:11434. No iOS ou visionOS, você precisa informar manualmente o endereço de rede do seu Mac (por exemplo, http://192.168.1.x:11434) em Ajustes, porque o celular ou o headset não alcança "localhost" de outra máquina. Sempre rode `ollama serve` (ou abra o app do Ollama) antes.' },
@@ -3443,6 +3478,11 @@ schema: {
             'name': "Qual é a melhor interface gráfica (GUI) para um LLM local?",
             'acceptedAnswer': { '@type': 'Answer', 'text': "Depende do que você precisa. Para a GUI mais simples, use o app desktop do Ollama (macOS e Windows): ele baixa modelos e conversa com eles, sem nada extra para instalar. Para mais recursos (RAG, multiusuário, busca na web), use o Open WebUI no navegador. Para uma GUI desktop offline que gerencia os próprios modelos, use o Jan AI (Windows, macOS, Linux) ou o LM Studio. No iPhone, iPad e Mac, o Enchanted UI é um app nativo, mas não recebe atualização desde 7 de julho de 2026. A mesma lista responde à pergunta sobre a melhor GUI para Ollama: o app desktop do Ollama anunciado cobre macOS e Windows, então no Linux combine o Ollama com o Open WebUI ou o Page Assist. A PromptQuorum não testou essas GUIs lado a lado; versões e licenças estão nas seções acima." }
           },
+          {
+            '@type': 'Question',
+            'name': "Qual é a versão mais recente do Open WebUI?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "A versão mais recente do Open WebUI no GitHub é a 0.14.0, publicada em 7 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). A PromptQuorum não testou esta versão." },
+          },
         ],
       },
     },
@@ -3544,13 +3584,13 @@ schema: {
           title: '네이티브 Apple 앱으로 Enchanted UI를 선택해야 하는 이유는 무엇입니까?',
           content: [
             '**⚠️ 2026년 7월 7일 이후 업데이트 없음(5개월 이상) -- 이 프로젝트는 유지보수가 중단되었을 수 있습니다. 사용하기 전에 저장소를 확인하십시오.** 마지막 태그 릴리스는 v1.8.2(2026년 6월 15일)입니다. 저장소 README는 이제 [Jaz](https://github.com/gluonfield/jaz)가 이 프로젝트의 새로운 버전이라고 밝히고 있습니다. PromptQuorum은 Jaz를 테스트하지 않았습니다.',
-            `**Enchanted UI는 로컬 Ollama 모델과 채팅하기 위한 네이티브 iOS, macOS, visionOS 앱입니다 -- App Store에서 설치하거나 소스에서 빌드한 뒤 Ollama 서버 주소를 지정하면 됩니다.** 오픈소스 프로젝트이며 GitHub 스타가 ${st.ko('enchanted', 'bare')}개 이상이고 Apache-2.0 라이선스로 배포되어, 이 가이드에서 Apple 하드웨어용으로 가장 다듬어진 네이티브 옵션입니다.`,
+            `**Enchanted UI는 로컬 Ollama 모델과 채팅하기 위한 네이티브 iOS, macOS, visionOS 앱입니다 -- App Store에서 설치하거나 소스에서 빌드한 뒤 Ollama 서버 주소를 지정하면 됩니다.** 오픈소스 프로젝트이며 GitHub 스타가 ${st.ko('enchanted', 'bare')}개 이상이고 Apache-2.0 라이선스로 배포되어, 이 가이드가 Apple 하드웨어용 네이티브 앱으로 고른 선택지입니다.`,
             '**주요 기능:**',
             '- **네이티브 Apple 앱**: iPhone, iPad, Mac, Apple Vision Pro에서 브라우저 탭이 아닌 ChatGPT 스타일 인터페이스로 실행됩니다.',
             '- **멀티모달 입력**: 텍스트 외에 음성 프롬프트와 이미지 첨부를 지원합니다.',
             '- **프라이버시**: 대화 기록이 기기와 사용자 자체 네트워크에 남으며, 제3자 서버로는 전송되지 않습니다.',
             '- **macOS Spotlight 연동과 다크 모드**: Spotlight에서 채팅을 시작할 수 있고, 인터페이스가 깔끔하고 현대적입니다.',
-            'Enchanted UI는 브라우저 탭이나 Docker 컨테이너 대신 네이티브 ChatGPT 방식의 앱을 원하는 Apple 사용자에게 적합합니다. RAG와 지식 베이스는 없지만, iPhone, iPad, Mac, Vision Pro에서 일상적인 채팅을 할 때는 이 가이드에서 가장 다듬어진 옵션입니다 -- 위에 적은 유지보수 위험을 감수한다면 그렇습니다.',
+            'Enchanted UI는 브라우저 탭이나 Docker 컨테이너 대신 네이티브 ChatGPT 방식의 앱을 원하는 Apple 사용자에게 적합합니다. RAG와 지식 베이스는 없지만, iPhone, iPad, Mac, Vision Pro에서 일상적인 채팅을 할 때는 이 가이드의 네이티브 앱 선택지입니다 -- 위에 적은 유지보수 위험을 감수한다면 그렇습니다.',
           ],
           callouts: [
             { type: '💡 Pro Tip', text: 'macOS에서 Enchanted UI는 기본적으로 localhost:11434의 Ollama에 연결됩니다. iOS나 visionOS에서는 휴대폰이나 헤드셋이 다른 기기의 "localhost"에 접근할 수 없으므로, 설정에서 Mac의 네트워크 주소(예: http://192.168.1.x:11434)를 직접 입력해야 합니다. 먼저 `ollama serve`를 실행하거나 Ollama 앱을 시작하십시오.' },
@@ -3856,6 +3896,11 @@ schema: {
             '@type': 'Question',
             'name': "로컬 LLM에 가장 좋은 GUI는 무엇인가요?",
             'acceptedAnswer': { '@type': 'Answer', 'text': "필요한 기능에 따라 다릅니다. 가장 간단한 GUI는 Ollama 데스크톱 앱(macOS, Windows)으로, 모델을 내려받아 대화할 수 있으며 추가로 설치할 것이 없습니다. 기능이 가장 많은(RAG, 다중 사용자, 웹 검색) 것은 브라우저에서 쓰는 Open WebUI입니다. 모델을 직접 관리하는 오프라인 데스크톱 GUI로는 Jan AI(Windows, macOS, Linux)나 LM Studio를 쓰십시오. iPhone, iPad, Mac에서는 Enchanted UI가 네이티브 앱이지만 2026년 7월 7일 이후 업데이트가 없습니다. 같은 목록이 최고의 Ollama GUI라는 질문에도 답이 됩니다. 발표된 Ollama 데스크톱 앱은 macOS와 Windows를 지원하므로, Linux에서는 Ollama를 Open WebUI 또는 Page Assist와 함께 쓰십시오. PromptQuorum은 이 GUI들을 나란히 테스트하지 않았습니다. 버전과 라이선스는 위 섹션에 있습니다." }
+          },
+          {
+            '@type': 'Question',
+            'name': "Open WebUI의 최신 버전은 무엇인가요?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "프로젝트의 [Releases 페이지](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)에 따르면 GitHub의 Open WebUI 최신 릴리스는 2026년 12월 7일에 공개된 0.14.0입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다." },
           },
         ],
       },

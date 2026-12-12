@@ -40,12 +40,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisper is a free, MIT-licensed Python reimplementation of OpenAI\'s Whisper speech-to-text model, created by Guillaume Klein and maintained under SYSTRAN, that uses the CTranslate2 inference engine to run transcription roughly 4x faster than the original implementation while using less memory.** It supports NVIDIA GPUs (via CUDA, with float16 or int8 compute types) and CPUs (via int8 quantization), and includes a built-in Silero VAD (voice activity detection) filter to skip silence automatically. For a benchmark comparing it directly against whisper.cpp on real hardware, see PromptQuorum\'s [whisper.cpp vs faster-whisper comparison](/power-local-llm/local-whisper-stt-comparison).',
+      '**faster-whisper is a free, MIT-licensed Python reimplementation of OpenAI\'s Whisper speech-to-text model, created by Guillaume Klein and maintained under SYSTRAN, that uses the CTranslate2 inference engine to run transcription up to 4x faster than the original implementation while using less memory.** It supports NVIDIA GPUs (via CUDA, with float16 or int8 compute types) and CPUs (via int8 quantization), and includes a built-in Silero VAD (voice activity detection) filter to skip silence automatically. For a benchmark comparing it directly against whisper.cpp on real hardware, see PromptQuorum\'s [whisper.cpp vs faster-whisper comparison](/power-local-llm/local-whisper-stt-comparison).',
     quickAnswerTop: {
       en: {
         question: 'What is faster-whisper and is it worth using for local speech-to-text?',
         answer:
-          'faster-whisper is worth using if you are building a Python speech-to-text pipeline and want significantly faster transcription than the original openai-whisper package, especially on an NVIDIA GPU. Its CTranslate2 backend delivers roughly 4x the throughput of the original Whisper implementation while using less VRAM through int8 quantization, and its built-in VAD filter is a genuine convenience for real-world audio with silence. It is free (MIT license), actively maintained, and produces the same transcription quality as upstream Whisper for a given model size. Choose whisper.cpp instead if you need a Python-free, cross-platform binary — for example targeting Apple Silicon with Metal acceleration, or an embedded device.',
+          'faster-whisper is worth using if you are building a Python speech-to-text pipeline and want significantly faster transcription than the original openai-whisper package, especially on an NVIDIA GPU. Its CTranslate2 backend delivers up to 4x the throughput of the original Whisper implementation while using less VRAM through int8 quantization, and its built-in VAD filter is a genuine convenience for real-world audio with silence. It is free (MIT license), actively maintained, and produces the same transcription quality as upstream Whisper for a given model size. Choose whisper.cpp instead if you need a Python-free, cross-platform binary — for example targeting Apple Silicon with Metal acceleration, or an embedded device.',
         bullets: [
           'Created by Guillaume Klein in March 2023 as a CTranslate2-based reimplementation of OpenAI Whisper; now maintained under SYSTRAN on GitHub.',
           'MIT-licensed, free, no paid tier, no account required.',
@@ -79,7 +79,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisper is a free, MIT-licensed Python reimplementation of OpenAI\'s Whisper speech-to-text model, created by Guillaume Klein and maintained under SYSTRAN, that uses the CTranslate2 inference engine to transcribe roughly 4x faster than the original implementation while using less memory.',
+            text: 'faster-whisper is a free, MIT-licensed Python reimplementation of OpenAI\'s Whisper speech-to-text model, created by Guillaume Klein and maintained under SYSTRAN, that uses the CTranslate2 inference engine to transcribe up to 4x faster than the original implementation while using less memory.',
           },
           {
             type: 'plain-terms',
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Created by Guillaume Klein in March 2023; now maintained under SYSTRAN on GitHub.',
           'MIT license — free to use, modify, and redistribute, including commercially.',
-          'Roughly 4x faster transcription than the original openai-whisper package, on the same hardware.',
+          'Up to 4x faster transcription than the original openai-whisper package, on the same hardware.',
           'Supports NVIDIA CUDA GPUs (float16/int8) and CPU (int8) compute types.',
           'Built-in Silero VAD (voice activity detection) filter to automatically skip silent segments.',
           'Latest stable release: v1.2.1, published October 31, 2025.',
@@ -332,7 +332,7 @@ for segment in segments:
         id: 'verdict',
         title: 'Verdict',
         content:
-          'faster-whisper succeeds at its core goal: making OpenAI\'s Whisper model meaningfully faster and lighter on memory for Python developers, without changing what the model produces. Its CTranslate2 backend delivers roughly 4x the throughput of the original implementation, its built-in Silero VAD filter is a genuine practical convenience for real audio with silence, and its MIT license makes it safe to build commercial products on. It is free, well maintained, and produces the same transcription quality as upstream Whisper for a given model size. Where it is not the strongest choice is Python-free or Apple Silicon GPU-accelerated deployment — whisper.cpp\'s Metal support and dependency-free binary win there, as PromptQuorum\'s [head-to-head comparison](/power-local-llm/local-whisper-stt-comparison) documents. For everyone building a Python speech-to-text pipeline on an NVIDIA GPU or CPU who wants speed without leaving the Python ecosystem, faster-whisper is a well-verified, no-cost starting point.',
+          'faster-whisper succeeds at its core goal: making OpenAI\'s Whisper model meaningfully faster and lighter on memory for Python developers, without changing what the model produces. Its CTranslate2 backend delivers up to 4x the throughput of the original implementation, its built-in Silero VAD filter is a genuine practical convenience for real audio with silence, and its MIT license makes it safe to build commercial products on. It is free, well maintained, and produces the same transcription quality as upstream Whisper for a given model size. Where it is not the strongest choice is Python-free or Apple Silicon GPU-accelerated deployment — whisper.cpp\'s Metal support and dependency-free binary win there, as PromptQuorum\'s [head-to-head comparison](/power-local-llm/local-whisper-stt-comparison) documents. For everyone building a Python speech-to-text pipeline on an NVIDIA GPU or CPU who wants speed without leaving the Python ecosystem, faster-whisper is a well-verified, no-cost starting point.',
       },
       sources: {
         id: 'sources',
@@ -404,7 +404,7 @@ for segment in segments:
     title: 'faster-whisper-Rezension: Lokale Spracherkennung mit CTranslate2-Beschleunigung',
     seoTitle: 'faster-whisper-Rezension: Schnelle lokale STT',
     intro:
-      'faster-whisper ist eine Python-Neuimplementierung des Spracherkennungsmodells Whisper von OpenAI, aufgebaut auf der Inferenz-Engine [CTranslate2](https://github.com/OpenNMT/CTranslate2), entwickelt von Guillaume Klein und heute unter [SYSTRAN auf GitHub](https://github.com/SYSTRAN/faster-whisper) gepflegt. Es liefert auf derselben Hardware etwa die vierfache Transkriptionsgeschwindigkeit der ursprünglichen OpenAI-Implementierung, bei geringerem Speicherverbrauch durch int8-Quantisierung. Diese Rezension behandelt die Geschichte des Projekts, echte Python-Anwendungsbeispiele, die Installation, die MIT-Lizenz und die Kosten (kostenlos) sowie die Grenzen des Tools — inklusive Verweis auf den direkten Benchmark-Vergleich von PromptQuorum mit whisper.cpp für alle, die sich zwischen beiden entscheiden müssen.',
+      'faster-whisper ist eine Python-Neuimplementierung des Spracherkennungsmodells Whisper von OpenAI, aufgebaut auf der Inferenz-Engine [CTranslate2](https://github.com/OpenNMT/CTranslate2), entwickelt von Guillaume Klein und heute unter [SYSTRAN auf GitHub](https://github.com/SYSTRAN/faster-whisper) gepflegt. Es liefert auf derselben Hardware eine bis zu vierfache Transkriptionsgeschwindigkeit der ursprünglichen OpenAI-Implementierung, bei geringerem Speicherverbrauch durch int8-Quantisierung. Diese Rezension behandelt die Geschichte des Projekts, echte Python-Anwendungsbeispiele, die Installation, die MIT-Lizenz und die Kosten (kostenlos) sowie die Grenzen des Tools — inklusive Verweis auf den direkten Benchmark-Vergleich von PromptQuorum mit whisper.cpp für alle, die sich zwischen beiden entscheiden müssen.',
     metaDescription:
       'faster-whisper-Rezension: die MIT-lizenzierte, CTranslate2-basierte Python-Bibliothek für schnelle lokale Spracherkennung. Geschichte, Installation, echter Python-Code, Lizenz und wann whisper.cpp die bessere Wahl ist.',
     twitterDescription:
@@ -427,12 +427,12 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisper ist eine kostenlose, MIT-lizenzierte Python-Neuimplementierung des Spracherkennungsmodells Whisper von OpenAI, entwickelt von Guillaume Klein und unter SYSTRAN gepflegt, die mit der Inferenz-Engine CTranslate2 Transkription rund viermal schneller ausführt als die ursprüngliche Implementierung, bei geringerem Speicherverbrauch.** Es unterstützt NVIDIA-GPUs (über CUDA, mit den Compute-Typen float16 oder int8) und CPUs (über int8-Quantisierung) und enthält einen eingebauten Silero-VAD-Filter (Sprachaktivitätserkennung), der Stille automatisch überspringt. Einen direkten Benchmark-Vergleich mit whisper.cpp auf echter Hardware finden Sie im [Whisper.cpp-vs-faster-whisper-Vergleich](/de/power-local-llm/local-whisper-stt-comparison) von PromptQuorum.',
+      '**faster-whisper ist eine kostenlose, MIT-lizenzierte Python-Neuimplementierung des Spracherkennungsmodells Whisper von OpenAI, entwickelt von Guillaume Klein und unter SYSTRAN gepflegt, die mit der Inferenz-Engine CTranslate2 Transkription bis zu viermal schneller ausführt als die ursprüngliche Implementierung, bei geringerem Speicherverbrauch.** Es unterstützt NVIDIA-GPUs (über CUDA, mit den Compute-Typen float16 oder int8) und CPUs (über int8-Quantisierung) und enthält einen eingebauten Silero-VAD-Filter (Sprachaktivitätserkennung), der Stille automatisch überspringt. Einen direkten Benchmark-Vergleich mit whisper.cpp auf echter Hardware finden Sie im [Whisper.cpp-vs-faster-whisper-Vergleich](/de/power-local-llm/local-whisper-stt-comparison) von PromptQuorum.',
     quickAnswerTop: {
       de: {
         question: 'Was ist faster-whisper und lohnt sich der Einsatz für lokale Spracherkennung?',
         answer:
-          'faster-whisper lohnt sich, wenn Sie eine Python-Pipeline für Spracherkennung bauen und deutlich schnellere Transkription als das ursprüngliche openai-whisper-Paket wollen, besonders auf einer NVIDIA-GPU. Das CTranslate2-Backend liefert rund die vierfache Geschwindigkeit der ursprünglichen Whisper-Implementierung bei geringerem VRAM-Verbrauch durch int8-Quantisierung, und der eingebaute VAD-Filter ist eine echte Erleichterung für reale Audiodateien mit Stille. Es ist kostenlos (MIT-Lizenz), wird aktiv weiterentwickelt und liefert dieselbe Transkriptionsqualität wie das ursprüngliche Whisper bei gleicher Modellgröße. Wählen Sie stattdessen whisper.cpp, wenn Sie ein Python-freies, plattformübergreifendes Binary benötigen — etwa für Apple Silicon mit Metal-Beschleunigung oder ein eingebettetes Gerät.',
+          'faster-whisper lohnt sich, wenn Sie eine Python-Pipeline für Spracherkennung bauen und deutlich schnellere Transkription als das ursprüngliche openai-whisper-Paket wollen, besonders auf einer NVIDIA-GPU. Das CTranslate2-Backend liefert eine bis zu vierfache Geschwindigkeit der ursprünglichen Whisper-Implementierung bei geringerem VRAM-Verbrauch durch int8-Quantisierung, und der eingebaute VAD-Filter ist eine echte Erleichterung für reale Audiodateien mit Stille. Es ist kostenlos (MIT-Lizenz), wird aktiv weiterentwickelt und liefert dieselbe Transkriptionsqualität wie das ursprüngliche Whisper bei gleicher Modellgröße. Wählen Sie stattdessen whisper.cpp, wenn Sie ein Python-freies, plattformübergreifendes Binary benötigen — etwa für Apple Silicon mit Metal-Beschleunigung oder ein eingebettetes Gerät.',
         bullets: [
           'Entwickelt von Guillaume Klein im März 2023 als CTranslate2-basierte Neuimplementierung von OpenAI Whisper; heute unter SYSTRAN auf GitHub gepflegt.',
           'MIT-lizenziert, kostenlos, keine kostenpflichtige Stufe, kein Konto erforderlich.',
@@ -466,7 +466,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisper ist eine kostenlose, MIT-lizenzierte Python-Neuimplementierung des Spracherkennungsmodells Whisper von OpenAI, entwickelt von Guillaume Klein und unter SYSTRAN gepflegt, die mit der Inferenz-Engine CTranslate2 rund viermal schneller transkribiert als die ursprüngliche Implementierung, bei geringerem Speicherverbrauch.',
+            text: 'faster-whisper ist eine kostenlose, MIT-lizenzierte Python-Neuimplementierung des Spracherkennungsmodells Whisper von OpenAI, entwickelt von Guillaume Klein und unter SYSTRAN gepflegt, die mit der Inferenz-Engine CTranslate2 bis zu viermal schneller transkribiert als die ursprüngliche Implementierung, bei geringerem Speicherverbrauch.',
           },
           {
             type: 'plain-terms',
@@ -476,7 +476,7 @@ for segment in segments:
         items: [
           'Entwickelt von Guillaume Klein im März 2023; heute unter SYSTRAN auf GitHub gepflegt.',
           'MIT-Lizenz — kostenlose Nutzung, Veränderung und Weiterverbreitung, auch kommerziell.',
-          'Auf derselben Hardware rund viermal schnellere Transkription als das ursprüngliche openai-whisper-Paket.',
+          'Auf derselben Hardware bis zu viermal schnellere Transkription als das ursprüngliche openai-whisper-Paket.',
           'Unterstützt NVIDIA-CUDA-GPUs (float16/int8) und CPU (int8) als Compute-Typen.',
           'Eingebauter Silero-VAD-Filter (Sprachaktivitätserkennung), der stille Segmente automatisch überspringt.',
           'Aktuelle stabile Version: v1.2.1, veröffentlicht am 31. Oktober 2025.',
@@ -495,7 +495,7 @@ for segment in segments:
         content: [
           '**OpenAI veröffentlichte sein Spracherkennungsmodell Whisper im September 2022** als Modell mit offenen Gewichten, verteilt als Python-Paket (`openai-whisper`) auf Basis von PyTorch, das unkompliziert zu betreiben, aber nicht von Haus aus auf Inferenzgeschwindigkeit oder Speichereffizienz optimiert ist.',
           '**Guillaume Klein entwickelte faster-whisper im März 2023** und veröffentlichte es im Repository [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper). Klein baute faster-whisper auf [CTranslate2](https://github.com/OpenNMT/CTranslate2) auf, einer C++- und Python-Inferenz-Engine für Transformer-Modelle, die ursprünglich im Rahmen des maschinellen Übersetzungsprojekts OpenNMT entwickelt wurde und in die SYSTRAN — ein Unternehmen mit langer Geschichte in der maschinellen Übersetzung — seit Langem investiert. CTranslate2 bietet eigene CUDA-Kernel, INT8/FP16-Quantisierung und fusionierte Operationen, die generische PyTorch-Inferenz standardmäßig nicht anwendet.',
-          '**Die Motivation war Inferenzeffizienz, nicht ein neues Modell.** faster-whisper trainiert oder verändert die Whisper-Modellarchitektur nicht — es lädt dieselben von OpenAI trainierten Gewichte, umgewandelt in das CTranslate2-Modellformat, und führt sie über einen deutlich stärker optimierten Ausführungspfad aus. Das vom Projekt berichtete Ergebnis ist eine auf derselben Hardware bis zu rund viermal schnellere Transkription als die ursprüngliche openai-whisper-Implementierung, bei geringerem Speicherverbrauch durch int8-Quantisierung und ohne messbaren Genauigkeitsverlust bei vergleichbaren Einstellungen.',
+          '**Die Motivation war Inferenzeffizienz, nicht ein neues Modell.** faster-whisper trainiert oder verändert die Whisper-Modellarchitektur nicht — es lädt dieselben von OpenAI trainierten Gewichte, umgewandelt in das CTranslate2-Modellformat, und führt sie über einen deutlich stärker optimierten Ausführungspfad aus. Das vom Projekt berichtete Ergebnis ist eine auf derselben Hardware bis zu viermal schnellere Transkription als die ursprüngliche openai-whisper-Implementierung, bei geringerem Speicherverbrauch durch int8-Quantisierung und ohne messbaren Genauigkeitsverlust bei vergleichbaren Einstellungen.',
           '**Das Projekt ist zum am weitesten verbreiteten CTranslate2-basierten Whisper-Wrapper herangewachsen.** Es erhielt einen eingebauten Silero-VAD-Filter zur automatischen Erkennung und zum Überspringen stiller Audiosegmente, wortgenaue Zeitstempel und Unterstützung für Batch-Inferenz, blieb dabei aber auf das Ziel fokussiert, eine schnelle, leicht integrierbare Bibliothek zu sein statt eine vollständige Anwendung. Es wird weiterhin unter der SYSTRAN-Organisation auf GitHub gepflegt, mit Releases, die neue CTranslate2-Versionen und Whisper-Modell-Updates nachvollziehen.',
         ],
         faqs: [
@@ -666,7 +666,7 @@ for segment in segments:
           },
           {
             q: 'Wie viel schneller ist faster-whisper als das ursprüngliche OpenAI Whisper?',
-            a: 'Das Projekt berichtet von bis zu rund viermal schnellerer Transkription als das ursprüngliche openai-whisper-Paket auf derselben Hardware, bei geringerem Speicherverbrauch durch int8-Quantisierung und ohne nennenswerten Genauigkeitsverlust bei vergleichbaren Einstellungen.',
+            a: 'Das Projekt berichtet von bis zu viermal schnellerer Transkription als das ursprüngliche openai-whisper-Paket auf derselben Hardware, bei geringerem Speicherverbrauch durch int8-Quantisierung und ohne nennenswerten Genauigkeitsverlust bei vergleichbaren Einstellungen.',
           },
           {
             q: 'Was ist der Unterschied zwischen faster-whisper und whisper.cpp?',
@@ -719,7 +719,7 @@ for segment in segments:
         id: 'verdict',
         title: 'Fazit',
         content:
-          'faster-whisper erreicht sein Kernziel: OpenAIs Whisper-Modell für Python-Entwickler deutlich schneller und speicherschonender zu machen, ohne zu verändern, was das Modell liefert. Das CTranslate2-Backend liefert rund die vierfache Geschwindigkeit der ursprünglichen Implementierung, der eingebaute Silero-VAD-Filter ist eine echte praktische Erleichterung für reale Audiodateien mit Stille, und die MIT-Lizenz macht es sicher, kommerzielle Produkte darauf aufzubauen. Es ist kostenlos, gut gepflegt und liefert bei gegebener Modellgröße dieselbe Transkriptionsqualität wie das ursprüngliche Whisper. Nicht die stärkste Wahl ist es bei Python-freier oder Apple-Silicon-GPU-beschleunigter Bereitstellung — dort gewinnen die Metal-Unterstützung und das abhängigkeitsfreie Binary von whisper.cpp, wie [PromptQuorums direkter Vergleich](/de/power-local-llm/local-whisper-stt-comparison) dokumentiert. Für alle, die eine Python-Pipeline für Spracherkennung auf einer NVIDIA-GPU oder CPU bauen und Geschwindigkeit wollen, ohne das Python-Ökosystem zu verlassen, ist faster-whisper ein gut verifizierter, kostenloser Ausgangspunkt.',
+          'faster-whisper erreicht sein Kernziel: OpenAIs Whisper-Modell für Python-Entwickler deutlich schneller und speicherschonender zu machen, ohne zu verändern, was das Modell liefert. Das CTranslate2-Backend liefert eine bis zu vierfache Geschwindigkeit der ursprünglichen Implementierung, der eingebaute Silero-VAD-Filter ist eine echte praktische Erleichterung für reale Audiodateien mit Stille, und die MIT-Lizenz macht es sicher, kommerzielle Produkte darauf aufzubauen. Es ist kostenlos, gut gepflegt und liefert bei gegebener Modellgröße dieselbe Transkriptionsqualität wie das ursprüngliche Whisper. Nicht die stärkste Wahl ist es bei Python-freier oder Apple-Silicon-GPU-beschleunigter Bereitstellung — dort gewinnen die Metal-Unterstützung und das abhängigkeitsfreie Binary von whisper.cpp, wie [PromptQuorums direkter Vergleich](/de/power-local-llm/local-whisper-stt-comparison) dokumentiert. Für alle, die eine Python-Pipeline für Spracherkennung auf einer NVIDIA-GPU oder CPU bauen und Geschwindigkeit wollen, ohne das Python-Ökosystem zu verlassen, ist faster-whisper ein gut verifizierter, kostenloser Ausgangspunkt.',
       },
       sources: {
         id: 'sources',
@@ -791,7 +791,7 @@ for segment in segments:
     title: 'faster-whisper: avis — reconnaissance vocale locale accélérée par CTranslate2',
     seoTitle: 'faster-whisper: STT locale rapide',
     intro:
-      'faster-whisper est une réimplémentation en Python du modèle de reconnaissance vocale Whisper d\'OpenAI, construite sur le moteur d\'inférence [CTranslate2](https://github.com/OpenNMT/CTranslate2), créée par Guillaume Klein et aujourd\'hui maintenue sous [SYSTRAN sur GitHub](https://github.com/SYSTRAN/faster-whisper). Elle offre environ 4 fois le débit de transcription de l\'implémentation originale d\'OpenAI sur le même matériel, avec une consommation mémoire réduite grâce à la quantification int8. Cet avis couvre son histoire, de vrais exemples d\'utilisation en Python, l\'installation, sa licence MIT et son coût (gratuit), ainsi que ses limites — avec un lien vers le comparatif chiffré de PromptQuorum face à whisper.cpp pour les lecteurs indécis entre les deux.',
+      'faster-whisper est une réimplémentation en Python du modèle de reconnaissance vocale Whisper d\'OpenAI, construite sur le moteur d\'inférence [CTranslate2](https://github.com/OpenNMT/CTranslate2), créée par Guillaume Klein et aujourd\'hui maintenue sous [SYSTRAN sur GitHub](https://github.com/SYSTRAN/faster-whisper). Elle offre jusqu\'à 4 fois le débit de transcription de l\'implémentation originale d\'OpenAI sur le même matériel, avec une consommation mémoire réduite grâce à la quantification int8. Cet avis couvre son histoire, de vrais exemples d\'utilisation en Python, l\'installation, sa licence MIT et son coût (gratuit), ainsi que ses limites — avec un lien vers le comparatif chiffré de PromptQuorum face à whisper.cpp pour les lecteurs indécis entre les deux.',
     metaDescription:
       'Avis faster-whisper : la bibliothèque Python sous licence MIT basée sur CTranslate2 pour une reconnaissance vocale locale rapide. Histoire, installation, vrai code Python, licence, et quand préférer whisper.cpp.',
     twitterDescription:
@@ -814,12 +814,12 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisper est une réimplémentation gratuite, sous licence MIT, en Python, du modèle de reconnaissance vocale Whisper d\'OpenAI, créée par Guillaume Klein et maintenue sous SYSTRAN, qui utilise le moteur d\'inférence CTranslate2 pour transcrire environ 4 fois plus vite que l\'implémentation originale, avec une consommation mémoire réduite.** Elle prend en charge les GPU NVIDIA (via CUDA, avec les types de calcul float16 ou int8) et les CPU (via la quantification int8), et inclut un filtre VAD (détection d\'activité vocale) Silero intégré pour ignorer automatiquement les silences. Pour un comparatif chiffré face à whisper.cpp sur du matériel réel, voir le [comparatif whisper.cpp vs faster-whisper](/fr/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.',
+      '**faster-whisper est une réimplémentation gratuite, sous licence MIT, en Python, du modèle de reconnaissance vocale Whisper d\'OpenAI, créée par Guillaume Klein et maintenue sous SYSTRAN, qui utilise le moteur d\'inférence CTranslate2 pour transcrire jusqu\'à 4 fois plus vite que l\'implémentation originale, avec une consommation mémoire réduite.** Elle prend en charge les GPU NVIDIA (via CUDA, avec les types de calcul float16 ou int8) et les CPU (via la quantification int8), et inclut un filtre VAD (détection d\'activité vocale) Silero intégré pour ignorer automatiquement les silences. Pour un comparatif chiffré face à whisper.cpp sur du matériel réel, voir le [comparatif whisper.cpp vs faster-whisper](/fr/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que faster-whisper et vaut-il le coup pour la reconnaissance vocale locale ?',
         answer:
-          'faster-whisper vaut le coup si vous construisez un pipeline Python de reconnaissance vocale et voulez une transcription nettement plus rapide que le paquet openai-whisper d\'origine, en particulier sur un GPU NVIDIA. Son backend CTranslate2 offre environ 4 fois le débit de l\'implémentation Whisper originale tout en utilisant moins de VRAM grâce à la quantification int8, et son filtre VAD intégré est un vrai confort pour de l\'audio réel contenant des silences. Il est gratuit (licence MIT), activement maintenu, et produit la même qualité de transcription que le Whisper d\'origine pour une taille de modèle donnée. Choisissez plutôt whisper.cpp si vous avez besoin d\'un binaire sans Python, multiplateforme — par exemple pour cibler Apple Silicon avec l\'accélération Metal, ou un appareil embarqué.',
+          'faster-whisper vaut le coup si vous construisez un pipeline Python de reconnaissance vocale et voulez une transcription nettement plus rapide que le paquet openai-whisper d\'origine, en particulier sur un GPU NVIDIA. Son backend CTranslate2 offre jusqu\'à 4 fois le débit de l\'implémentation Whisper originale tout en utilisant moins de VRAM grâce à la quantification int8, et son filtre VAD intégré est un vrai confort pour de l\'audio réel contenant des silences. Il est gratuit (licence MIT), activement maintenu, et produit la même qualité de transcription que le Whisper d\'origine pour une taille de modèle donnée. Choisissez plutôt whisper.cpp si vous avez besoin d\'un binaire sans Python, multiplateforme — par exemple pour cibler Apple Silicon avec l\'accélération Metal, ou un appareil embarqué.',
         bullets: [
           'Créé par Guillaume Klein en mars 2023 comme réimplémentation d\'OpenAI Whisper basée sur CTranslate2 ; aujourd\'hui maintenu sous SYSTRAN sur GitHub.',
           'Sous licence MIT, gratuit, aucune offre payante, aucun compte requis.',
@@ -853,7 +853,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisper est une réimplémentation Python gratuite, sous licence MIT, du modèle de reconnaissance vocale Whisper d\'OpenAI, créée par Guillaume Klein et maintenue sous SYSTRAN, qui utilise le moteur d\'inférence CTranslate2 pour transcrire environ 4 fois plus vite que l\'implémentation originale, avec moins de mémoire.',
+            text: 'faster-whisper est une réimplémentation Python gratuite, sous licence MIT, du modèle de reconnaissance vocale Whisper d\'OpenAI, créée par Guillaume Klein et maintenue sous SYSTRAN, qui utilise le moteur d\'inférence CTranslate2 pour transcrire jusqu\'à 4 fois plus vite que l\'implémentation originale, avec moins de mémoire.',
           },
           {
             type: 'plain-terms',
@@ -863,7 +863,7 @@ for segment in segments:
         items: [
           'Créé par Guillaume Klein en mars 2023 ; aujourd\'hui maintenu sous SYSTRAN sur GitHub.',
           'Licence MIT — utilisation, modification et redistribution gratuites, y compris commerciales.',
-          'Transcription environ 4 fois plus rapide que le paquet openai-whisper d\'origine, sur le même matériel.',
+          'Transcription jusqu\'à 4 fois plus rapide que le paquet openai-whisper d\'origine, sur le même matériel.',
           'Prend en charge les GPU NVIDIA CUDA (float16/int8) et le CPU (int8) comme types de calcul.',
           'Filtre VAD (détection d\'activité vocale) Silero intégré pour ignorer automatiquement les segments silencieux.',
           'Dernière version stable : v1.2.1, publiée le 31 octobre 2025.',
@@ -882,7 +882,7 @@ for segment in segments:
         content: [
           '**OpenAI a publié son modèle de reconnaissance vocale Whisper en septembre 2022**, un modèle à poids ouverts distribué comme paquet Python (`openai-whisper`) construit sur PyTorch, simple à exécuter mais non optimisé nativement pour la vitesse d\'inférence ou l\'efficacité mémoire.',
           '**Guillaume Klein a créé faster-whisper en mars 2023**, en le publiant dans le dépôt [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper). Klein a construit faster-whisper sur [CTranslate2](https://github.com/OpenNMT/CTranslate2), un moteur d\'inférence en C++ et Python pour les modèles Transformer, développé à l\'origine dans le cadre du projet de traduction automatique OpenNMT, dans lequel SYSTRAN — une entreprise à la longue histoire en traduction automatique — investit depuis longtemps. CTranslate2 fournit des noyaux CUDA sur mesure, une quantification INT8/FP16, et des opérations fusionnées que l\'inférence PyTorch générique n\'applique pas par défaut.',
-          '**La motivation était l\'efficacité d\'inférence, pas un nouveau modèle.** faster-whisper n\'entraîne ni ne modifie l\'architecture du modèle Whisper — il charge les mêmes poids entraînés par OpenAI, convertis au format de modèle CTranslate2, et les exécute via un chemin d\'exécution nettement plus optimisé. Le résultat rapporté par le projet est une transcription jusqu\'à environ 4 fois plus rapide que l\'implémentation openai-whisper d\'origine sur le même matériel, avec une consommation mémoire réduite grâce à la quantification int8, et sans perte de précision mesurable pour des réglages équivalents.',
+          '**La motivation était l\'efficacité d\'inférence, pas un nouveau modèle.** faster-whisper n\'entraîne ni ne modifie l\'architecture du modèle Whisper — il charge les mêmes poids entraînés par OpenAI, convertis au format de modèle CTranslate2, et les exécute via un chemin d\'exécution nettement plus optimisé. Le résultat rapporté par le projet est une transcription jusqu\'à 4 fois plus rapide que l\'implémentation openai-whisper d\'origine sur le même matériel, avec une consommation mémoire réduite grâce à la quantification int8, et sans perte de précision mesurable pour des réglages équivalents.',
           '**Le projet est devenu le wrapper Whisper basé sur CTranslate2 le plus utilisé.** Il a ajouté un filtre VAD Silero intégré pour détecter et ignorer automatiquement les segments audio silencieux, des horodatages au mot près, et un support d\'inférence par lots, tout en restant concentré sur l\'objectif d\'être une bibliothèque rapide et facile à intégrer plutôt qu\'une application complète. Il continue d\'être maintenu sous l\'organisation SYSTRAN sur GitHub, avec des versions qui suivent les nouvelles versions de CTranslate2 et les mises à jour des modèles Whisper.',
         ],
         faqs: [
@@ -1053,7 +1053,7 @@ for segment in segments:
           },
           {
             q: 'De combien faster-whisper est-il plus rapide que l\'OpenAI Whisper original ?',
-            a: 'Le projet rapporte jusqu\'à environ 4 fois plus vite en transcription que le paquet openai-whisper d\'origine sur le même matériel, avec une consommation mémoire réduite grâce à la quantification int8, et sans perte de précision notable pour des réglages équivalents.',
+            a: 'Le projet rapporte jusqu\'à 4 fois plus vite en transcription que le paquet openai-whisper d\'origine sur le même matériel, avec une consommation mémoire réduite grâce à la quantification int8, et sans perte de précision notable pour des réglages équivalents.',
           },
           {
             q: 'Quelle est la différence entre faster-whisper et whisper.cpp ?',
@@ -1106,7 +1106,7 @@ for segment in segments:
         id: 'verdict',
         title: 'Verdict',
         content:
-          'faster-whisper réussit son objectif principal : rendre le modèle Whisper d\'OpenAI sensiblement plus rapide et plus léger en mémoire pour les développeurs Python, sans changer ce que le modèle produit. Son backend CTranslate2 offre environ 4 fois le débit de l\'implémentation originale, son filtre VAD Silero intégré est un vrai confort pratique pour de l\'audio réel contenant des silences, et sa licence MIT permet de construire dessus des produits commerciaux en toute sécurité. Il est gratuit, bien maintenu, et produit la même qualité de transcription que le Whisper d\'origine pour une taille de modèle donnée. Là où il n\'est pas le choix le plus fort, c\'est pour un déploiement sans Python ou accéléré par GPU sur Apple Silicon — le support Metal et le binaire sans dépendance de whisper.cpp y gagnent, comme le documente le [comparatif direct](/fr/power-local-llm/local-whisper-stt-comparison) de PromptQuorum. Pour quiconque construit un pipeline Python de reconnaissance vocale sur GPU NVIDIA ou CPU et veut de la vitesse sans quitter l\'écosystème Python, faster-whisper est un point de départ bien vérifié et sans coût.',
+          'faster-whisper réussit son objectif principal : rendre le modèle Whisper d\'OpenAI sensiblement plus rapide et plus léger en mémoire pour les développeurs Python, sans changer ce que le modèle produit. Son backend CTranslate2 offre jusqu\'à 4 fois le débit de l\'implémentation originale, son filtre VAD Silero intégré est un vrai confort pratique pour de l\'audio réel contenant des silences, et sa licence MIT permet de construire dessus des produits commerciaux en toute sécurité. Il est gratuit, bien maintenu, et produit la même qualité de transcription que le Whisper d\'origine pour une taille de modèle donnée. Là où il n\'est pas le choix le plus fort, c\'est pour un déploiement sans Python ou accéléré par GPU sur Apple Silicon — le support Metal et le binaire sans dépendance de whisper.cpp y gagnent, comme le documente le [comparatif direct](/fr/power-local-llm/local-whisper-stt-comparison) de PromptQuorum. Pour quiconque construit un pipeline Python de reconnaissance vocale sur GPU NVIDIA ou CPU et veut de la vitesse sans quitter l\'écosystème Python, faster-whisper est un point de départ bien vérifié et sans coût.',
       },
       sources: {
         id: 'sources',
@@ -1178,7 +1178,7 @@ for segment in segments:
     title: 'faster-whisper: análisis — reconocimiento de voz local acelerado con CTranslate2',
     seoTitle: 'faster-whisper: STT local rápido',
     intro:
-      'faster-whisper es una reimplementación en Python del modelo de reconocimiento de voz Whisper de OpenAI, construida sobre el motor de inferencia [CTranslate2](https://github.com/OpenNMT/CTranslate2), creada por Guillaume Klein y hoy mantenida bajo [SYSTRAN en GitHub](https://github.com/SYSTRAN/faster-whisper). Ofrece aproximadamente 4 veces el rendimiento de transcripción de la implementación original de OpenAI en el mismo hardware, con menor consumo de memoria gracias a la cuantización int8. Este análisis cubre su historia, ejemplos reales de uso en Python, la instalación, su licencia MIT y coste (gratis), y dónde no es la herramienta adecuada — incluyendo un enlace al comparativo directo de PromptQuorum frente a whisper.cpp para quien tenga que elegir entre ambos.',
+      'faster-whisper es una reimplementación en Python del modelo de reconocimiento de voz Whisper de OpenAI, construida sobre el motor de inferencia [CTranslate2](https://github.com/OpenNMT/CTranslate2), creada por Guillaume Klein y hoy mantenida bajo [SYSTRAN en GitHub](https://github.com/SYSTRAN/faster-whisper). Ofrece hasta 4 veces el rendimiento de transcripción de la implementación original de OpenAI en el mismo hardware, con menor consumo de memoria gracias a la cuantización int8. Este análisis cubre su historia, ejemplos reales de uso en Python, la instalación, su licencia MIT y coste (gratis), y dónde no es la herramienta adecuada — incluyendo un enlace al comparativo directo de PromptQuorum frente a whisper.cpp para quien tenga que elegir entre ambos.',
     metaDescription:
       'Análisis de faster-whisper: la biblioteca Python con licencia MIT basada en CTranslate2 para reconocimiento de voz local rápido. Historia, instalación, código Python real, licencia y cuándo usar whisper.cpp.',
     twitterDescription:
@@ -1201,12 +1201,12 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisper es una reimplementación gratuita en Python, con licencia MIT, del modelo de reconocimiento de voz Whisper de OpenAI, creada por Guillaume Klein y mantenida bajo SYSTRAN, que usa el motor de inferencia CTranslate2 para transcribir aproximadamente 4 veces más rápido que la implementación original, con menor consumo de memoria.** Es compatible con GPU NVIDIA (mediante CUDA, con tipos de cómputo float16 o int8) y CPU (mediante cuantización int8), e incluye un filtro VAD (detección de actividad de voz) Silero integrado que omite automáticamente los silencios. Para un comparativo directo frente a whisper.cpp con hardware real, consulta el [comparativo whisper.cpp vs faster-whisper](/es/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.',
+      '**faster-whisper es una reimplementación gratuita en Python, con licencia MIT, del modelo de reconocimiento de voz Whisper de OpenAI, creada por Guillaume Klein y mantenida bajo SYSTRAN, que usa el motor de inferencia CTranslate2 para transcribir hasta 4 veces más rápido que la implementación original, con menor consumo de memoria.** Es compatible con GPU NVIDIA (mediante CUDA, con tipos de cómputo float16 o int8) y CPU (mediante cuantización int8), e incluye un filtro VAD (detección de actividad de voz) Silero integrado que omite automáticamente los silencios. Para un comparativo directo frente a whisper.cpp con hardware real, consulta el [comparativo whisper.cpp vs faster-whisper](/es/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es faster-whisper y merece la pena para reconocimiento de voz local?',
         answer:
-          'faster-whisper merece la pena si estás construyendo un pipeline de Python para reconocimiento de voz y quieres una transcripción notablemente más rápida que el paquete openai-whisper original, especialmente en una GPU NVIDIA. Su backend CTranslate2 ofrece aproximadamente 4 veces el rendimiento de la implementación original de Whisper usando menos VRAM gracias a la cuantización int8, y su filtro VAD integrado es una comodidad real para audio del mundo real con silencios. Es gratuito (licencia MIT), se mantiene activamente, y produce la misma calidad de transcripción que el Whisper original para un tamaño de modelo dado. Elige whisper.cpp si necesitas un binario sin Python, multiplataforma — por ejemplo para Apple Silicon con aceleración Metal, o un dispositivo embebido.',
+          'faster-whisper merece la pena si estás construyendo un pipeline de Python para reconocimiento de voz y quieres una transcripción notablemente más rápida que el paquete openai-whisper original, especialmente en una GPU NVIDIA. Su backend CTranslate2 ofrece hasta 4 veces el rendimiento de la implementación original de Whisper usando menos VRAM gracias a la cuantización int8, y su filtro VAD integrado es una comodidad real para audio del mundo real con silencios. Es gratuito (licencia MIT), se mantiene activamente, y produce la misma calidad de transcripción que el Whisper original para un tamaño de modelo dado. Elige whisper.cpp si necesitas un binario sin Python, multiplataforma — por ejemplo para Apple Silicon con aceleración Metal, o un dispositivo embebido.',
         bullets: [
           'Creado por Guillaume Klein en marzo de 2023 como reimplementación de OpenAI Whisper basada en CTranslate2; hoy mantenido bajo SYSTRAN en GitHub.',
           'Con licencia MIT, gratuito, sin nivel de pago, sin cuenta requerida.',
@@ -1240,7 +1240,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisper es una reimplementación gratuita en Python, con licencia MIT, del modelo de reconocimiento de voz Whisper de OpenAI, creada por Guillaume Klein y mantenida bajo SYSTRAN, que usa el motor de inferencia CTranslate2 para transcribir aproximadamente 4 veces más rápido que la implementación original, con menos memoria.',
+            text: 'faster-whisper es una reimplementación gratuita en Python, con licencia MIT, del modelo de reconocimiento de voz Whisper de OpenAI, creada por Guillaume Klein y mantenida bajo SYSTRAN, que usa el motor de inferencia CTranslate2 para transcribir hasta 4 veces más rápido que la implementación original, con menos memoria.',
           },
           {
             type: 'plain-terms',
@@ -1250,7 +1250,7 @@ for segment in segments:
         items: [
           'Creado por Guillaume Klein en marzo de 2023; hoy mantenido bajo SYSTRAN en GitHub.',
           'Licencia MIT: uso, modificación y redistribución gratuitos, incluido uso comercial.',
-          'Transcripción aproximadamente 4 veces más rápida que el paquete openai-whisper original, en el mismo hardware.',
+          'Transcripción hasta 4 veces más rápida que el paquete openai-whisper original, en el mismo hardware.',
           'Compatible con GPU NVIDIA CUDA (float16/int8) y CPU (int8) como tipos de cómputo.',
           'Filtro VAD (detección de actividad de voz) Silero integrado que omite automáticamente los segmentos silenciosos.',
           'Última versión estable: v1.2.1, publicada el 31 de octubre de 2025.',
@@ -1269,7 +1269,7 @@ for segment in segments:
         content: [
           '**OpenAI publicó su modelo de reconocimiento de voz Whisper en septiembre de 2022** como un modelo de pesos abiertos distribuido como paquete de Python (`openai-whisper`) construido sobre PyTorch, sencillo de ejecutar pero no optimizado de fábrica para velocidad de inferencia o eficiencia de memoria.',
           '**Guillaume Klein creó faster-whisper en marzo de 2023**, publicándolo en el repositorio [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper). Klein construyó faster-whisper sobre [CTranslate2](https://github.com/OpenNMT/CTranslate2), un motor de inferencia en C++ y Python para modelos Transformer, desarrollado originalmente dentro del proyecto de traducción automática OpenNMT, en el que SYSTRAN —una empresa con una larga trayectoria en traducción automática— lleva mucho tiempo invirtiendo. CTranslate2 proporciona núcleos CUDA personalizados, cuantización INT8/FP16 y operaciones fusionadas que la inferencia genérica de PyTorch no aplica por defecto.',
-          '**La motivación fue la eficiencia de inferencia, no un nuevo modelo.** faster-whisper no entrena ni modifica la arquitectura del modelo Whisper: carga los mismos pesos entrenados por OpenAI, convertidos al formato de modelo de CTranslate2, y los ejecuta mediante un camino de ejecución mucho más optimizado. El resultado reportado por el proyecto es una transcripción hasta aproximadamente 4 veces más rápida que la implementación original de openai-whisper en el mismo hardware, con menor uso de memoria gracias a la cuantización int8, y sin pérdida de precisión medible para configuraciones equivalentes.',
+          '**La motivación fue la eficiencia de inferencia, no un nuevo modelo.** faster-whisper no entrena ni modifica la arquitectura del modelo Whisper: carga los mismos pesos entrenados por OpenAI, convertidos al formato de modelo de CTranslate2, y los ejecuta mediante un camino de ejecución mucho más optimizado. El resultado reportado por el proyecto es una transcripción hasta 4 veces más rápida que la implementación original de openai-whisper en el mismo hardware, con menor uso de memoria gracias a la cuantización int8, y sin pérdida de precisión medible para configuraciones equivalentes.',
           '**El proyecto ha crecido hasta convertirse en el wrapper de Whisper basado en CTranslate2 más utilizado.** Añadió un filtro VAD Silero integrado para detectar y omitir automáticamente segmentos de audio silenciosos, marcas de tiempo por palabra, y soporte de inferencia por lotes, manteniéndose centrado en ser una biblioteca rápida y fácil de integrar en lugar de una aplicación completa. Sigue manteniéndose bajo la organización SYSTRAN en GitHub, con versiones que van de la mano de nuevas versiones de CTranslate2 y actualizaciones de los modelos Whisper.',
         ],
         faqs: [
@@ -1440,7 +1440,7 @@ for segment in segments:
           },
           {
             q: '¿Cuánto más rápido es faster-whisper que el OpenAI Whisper original?',
-            a: 'El proyecto reporta hasta aproximadamente 4 veces más rápido en transcripción que el paquete openai-whisper original en el mismo hardware, con menor uso de memoria gracias a la cuantización int8, y sin pérdida de precisión notable para configuraciones equivalentes.',
+            a: 'El proyecto reporta hasta 4 veces más rápido en transcripción que el paquete openai-whisper original en el mismo hardware, con menor uso de memoria gracias a la cuantización int8, y sin pérdida de precisión notable para configuraciones equivalentes.',
           },
           {
             q: '¿Cuál es la diferencia entre faster-whisper y whisper.cpp?',
@@ -1493,7 +1493,7 @@ for segment in segments:
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'faster-whisper logra su objetivo principal: hacer que el modelo Whisper de OpenAI sea notablemente más rápido y ligero en memoria para los desarrolladores de Python, sin cambiar lo que produce el modelo. Su backend CTranslate2 ofrece aproximadamente 4 veces el rendimiento de la implementación original, su filtro VAD Silero integrado es una comodidad práctica real para audio del mundo real con silencios, y su licencia MIT permite construir con seguridad productos comerciales sobre él. Es gratuito, está bien mantenido, y produce la misma calidad de transcripción que el Whisper original para un tamaño de modelo dado. Donde no es la opción más sólida es en un despliegue sin Python o acelerado por GPU en Apple Silicon — ahí ganan el soporte Metal y el binario sin dependencias de whisper.cpp, como documenta el [comparativo directo](/es/power-local-llm/local-whisper-stt-comparison) de PromptQuorum. Para cualquiera que construya un pipeline de Python para reconocimiento de voz en GPU NVIDIA o CPU y quiera velocidad sin salir del ecosistema Python, faster-whisper es un punto de partida bien verificado y sin coste.',
+          'faster-whisper logra su objetivo principal: hacer que el modelo Whisper de OpenAI sea notablemente más rápido y ligero en memoria para los desarrolladores de Python, sin cambiar lo que produce el modelo. Su backend CTranslate2 ofrece hasta 4 veces el rendimiento de la implementación original, su filtro VAD Silero integrado es una comodidad práctica real para audio del mundo real con silencios, y su licencia MIT permite construir con seguridad productos comerciales sobre él. Es gratuito, está bien mantenido, y produce la misma calidad de transcripción que el Whisper original para un tamaño de modelo dado. Donde no es la opción más sólida es en un despliegue sin Python o acelerado por GPU en Apple Silicon — ahí ganan el soporte Metal y el binario sin dependencias de whisper.cpp, como documenta el [comparativo directo](/es/power-local-llm/local-whisper-stt-comparison) de PromptQuorum. Para cualquiera que construya un pipeline de Python para reconocimiento de voz en GPU NVIDIA o CPU y quiera velocidad sin salir del ecosistema Python, faster-whisper es un punto de partida bien verificado y sin coste.',
       },
       sources: {
         id: 'sources',
@@ -1565,7 +1565,7 @@ for segment in segments:
     title: 'faster-whisperレビュー:CTranslate2で高速化したローカル音声認識',
     seoTitle: 'faster-whisperレビュー:高速ローカルSTT',
     intro:
-      'faster-whisperは、OpenAIの音声認識モデルWhisperをPythonで再実装したもので、推論エンジン[CTranslate2](https://github.com/OpenNMT/CTranslate2)の上に構築され、Guillaume Klein氏が開発し、現在は[GitHubのSYSTRAN](https://github.com/SYSTRAN/faster-whisper)で保守されています。同じハードウェア上でOpenAIのオリジナル実装の約4倍のスループットを実現し、int8量子化によりメモリ使用量も抑えています。本レビューでは、開発の歴史、実際のPython使用例、インストール方法、MITライセンスとコスト(無料)、そして向いていない用途までを解説し、whisper.cppとの選択で迷う読者向けにPromptQuorumの比較検証記事へのリンクも掲載します。',
+      'faster-whisperは、OpenAIの音声認識モデルWhisperをPythonで再実装したもので、推論エンジン[CTranslate2](https://github.com/OpenNMT/CTranslate2)の上に構築され、Guillaume Klein氏が開発し、現在は[GitHubのSYSTRAN](https://github.com/SYSTRAN/faster-whisper)で保守されています。同じハードウェア上でOpenAIのオリジナル実装の最大4倍のスループットを実現し、int8量子化によりメモリ使用量も抑えています。本レビューでは、開発の歴史、実際のPython使用例、インストール方法、MITライセンスとコスト(無料)、そして向いていない用途までを解説し、whisper.cppとの選択で迷う読者向けにPromptQuorumの比較検証記事へのリンクも掲載します。',
     metaDescription:
       'faster-whisperレビュー:CTranslate2ベースのMITライセンスPythonライブラリによる高速ローカル音声認識。歴史、インストール手順、実際のPythonコード、ライセンス、whisper.cppを選ぶべき場面を解説。',
     twitterDescription:
@@ -1588,16 +1588,16 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisperは、Guillaume Klein氏が開発し、SYSTRANの下で保守されている、OpenAIの音声認識モデルWhisperの無料・MITライセンスのPython再実装で、推論エンジンCTranslate2を使用し、オリジナル実装よりも約4倍速く文字起こしを実行し、メモリ使用量も抑えています。** NVIDIA GPU(CUDA経由、float16またはint8の計算タイプ)とCPU(int8量子化経由)に対応し、無音区間を自動的にスキップする組み込みのSilero VAD(音声区間検出)フィルターを備えています。実際のハードウェアでwhisper.cppと直接比較したベンチマークは、PromptQuorumの[whisper.cpp対faster-whisper比較記事](/ja/power-local-llm/local-whisper-stt-comparison)をご覧ください。',
+      '**faster-whisperは、Guillaume Klein氏が開発し、SYSTRANの下で保守されている、OpenAIの音声認識モデルWhisperの無料・MITライセンスのPython再実装で、推論エンジンCTranslate2を使用し、オリジナル実装よりも最大4倍速く文字起こしを実行し、メモリ使用量も抑えています。** NVIDIA GPU(CUDA経由、float16またはint8の計算タイプ)とCPU(int8量子化経由)に対応し、無音区間を自動的にスキップする組み込みのSilero VAD(音声区間検出)フィルターを備えています。実際のハードウェアでwhisper.cppと直接比較したベンチマークは、PromptQuorumの[whisper.cpp対faster-whisper比較記事](/ja/power-local-llm/local-whisper-stt-comparison)をご覧ください。',
     quickAnswerTop: {
       ja: {
         question: 'faster-whisperとは何か、ローカル音声認識に使う価値はあるか',
         answer:
-          'Pythonの音声認識パイプラインを構築していて、特にNVIDIA GPU上でオリジナルのopenai-whisperパッケージより大幅に高速な文字起こしを求めるなら、faster-whisperは使う価値があります。CTranslate2バックエンドはオリジナルのWhisper実装の約4倍のスループットを、int8量子化によるVRAM削減とともに実現し、組み込みのVADフィルターは無音を含む実際の音声に対して実用的な利点となります。無料(MITライセンス)で活発に開発が続けられており、同じモデルサイズであればオリジナルのWhisperと同じ文字起こし品質を実現します。主な対象がPython不要のクロスプラットフォームバイナリ(たとえばMetalアクセラレーションを備えたApple Siliconや組み込みデバイス)であれば、whisper.cppを選んでください。',
+          'Pythonの音声認識パイプラインを構築していて、特にNVIDIA GPU上でオリジナルのopenai-whisperパッケージより大幅に高速な文字起こしを求めるなら、faster-whisperは使う価値があります。CTranslate2バックエンドはオリジナルのWhisper実装の最大4倍のスループットを、int8量子化によるVRAM削減とともに実現し、組み込みのVADフィルターは無音を含む実際の音声に対して実用的な利点となります。無料(MITライセンス)で活発に開発が続けられており、同じモデルサイズであればオリジナルのWhisperと同じ文字起こし品質を実現します。主な対象がPython不要のクロスプラットフォームバイナリ(たとえばMetalアクセラレーションを備えたApple Siliconや組み込みデバイス)であれば、whisper.cppを選んでください。',
         bullets: [
           'Guillaume Klein氏が2023年3月に、CTranslate2ベースのOpenAI Whisper再実装として開発。現在はGitHubのSYSTRANで保守。',
           'MITライセンス、無料、有料プランなし、アカウント不要。',
-          'オリジナルのopenai-whisperパッケージと比べ最大約4倍高速な文字起こし、int8量子化によるメモリ使用量の削減。',
+          'オリジナルのopenai-whisperパッケージと比べ最大4倍高速な文字起こし、int8量子化によるメモリ使用量の削減。',
           '最新の安定版:v1.2.1(2025年10月31日)、プロジェクトのGitHubリリースページより。',
           '最終アップストリーム更新：リポジトリの最終pushは2026年11月25日で、最新のタグ付きリリースはv1.2.1（2025年10月31日）です（GitHubによる）。',
           '最適な用途:Pythonエコシステムを離れずに速度と低VRAM使用量を求める、NVIDIA GPUまたはCPU上のPythonパイプライン。',
@@ -1627,7 +1627,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisperは、Guillaume Klein氏が開発し、SYSTRANの下で保守されている、OpenAIの音声認識モデルWhisperの無料・MITライセンスPython再実装で、推論エンジンCTranslate2を使いオリジナル実装より約4倍速く、より少ないメモリで文字起こしを行う。',
+            text: 'faster-whisperは、Guillaume Klein氏が開発し、SYSTRANの下で保守されている、OpenAIの音声認識モデルWhisperの無料・MITライセンスPython再実装で、推論エンジンCTranslate2を使いオリジナル実装より最大4倍速く、より少ないメモリで文字起こしを行う。',
           },
           {
             type: 'plain-terms',
@@ -1637,7 +1637,7 @@ for segment in segments:
         items: [
           '2023年3月にGuillaume Klein氏が開発。現在はGitHubのSYSTRANで保守。',
           'MITライセンス ー 商用利用を含め、無料で使用・改変・再配布可能。',
-          '同じハードウェアで、オリジナルのopenai-whisperパッケージと比べて約4倍高速な文字起こし。',
+          '同じハードウェアで、オリジナルのopenai-whisperパッケージと比べて最大4倍高速な文字起こし。',
           'NVIDIA CUDA GPU(float16/int8)とCPU(int8)の計算タイプに対応。',
           '無音セグメントを自動的にスキップする組み込みのSilero VAD(音声区間検出)フィルター。',
           '最新の安定版:v1.2.1、2025年10月31日公開。',
@@ -1656,7 +1656,7 @@ for segment in segments:
         content: [
           '**OpenAIは2022年9月に音声認識モデルWhisperを公開しました。** PyTorchをベースに構築されたPythonパッケージ(`openai-whisper`)として配布されたオープンウェイトモデルで、実行は簡単ですが、標準では推論速度やメモリ効率が最適化されていません。',
           '**Guillaume Klein氏は2023年3月にfaster-whisperを開発し**、[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)リポジトリで公開しました。Klein氏はfaster-whisperを、Transformerモデル向けのC++・Python推論エンジンである[CTranslate2](https://github.com/OpenNMT/CTranslate2)の上に構築しました。CTranslate2はもともと機械翻訳プロジェクトOpenNMTの中で開発されたもので、機械翻訳分野で長い歴史を持つ企業であるSYSTRANが長年投資してきたプロジェクトです。CTranslate2は、汎用的なPyTorch推論では標準で適用されない、独自のCUDAカーネル、INT8/FP16量子化、融合演算を提供します。',
-          '**開発の動機は推論効率であり、新しいモデルではありませんでした。** faster-whisperはWhisperモデルのアーキテクチャを学習・変更するものではなく、OpenAIが学習した同じ重みをCTranslate2のモデル形式に変換して読み込み、大幅に最適化された実行パスで実行します。プロジェクトが報告する結果は、同じハードウェア上でオリジナルのopenai-whisper実装と比べて最大約4倍速い文字起こしで、int8量子化によりメモリ使用量も低く、同等の設定では精度の測定可能な低下もありません。',
+          '**開発の動機は推論効率であり、新しいモデルではありませんでした。** faster-whisperはWhisperモデルのアーキテクチャを学習・変更するものではなく、OpenAIが学習した同じ重みをCTranslate2のモデル形式に変換して読み込み、大幅に最適化された実行パスで実行します。プロジェクトが報告する結果は、同じハードウェア上でオリジナルのopenai-whisper実装と比べて最大4倍速い文字起こしで、int8量子化によりメモリ使用量も低く、同等の設定では精度の測定可能な低下もありません。',
           '**このプロジェクトは、CTranslate2ベースのWhisperラッパーとして最も広く使われるものへと成長しました。** 無音のオーディオセグメントを自動的に検出してスキップする組み込みのSilero VADフィルター、単語レベルのタイムスタンプ、バッチ推論のサポートが追加されましたが、完全なアプリケーションではなく、高速で組み込みやすいライブラリであることに焦点を当て続けています。GitHubのSYSTRAN組織の下で引き続き保守されており、リリースは新しいCTranslate2のバージョンやWhisperモデルの更新を反映しています。',
         ],
         faqs: [
@@ -1827,7 +1827,7 @@ for segment in segments:
           },
           {
             q: 'faster-whisperはオリジナルのOpenAI Whisperよりどれくらい高速ですか?',
-            a: 'このプロジェクトは、同じハードウェア上でオリジナルのopenai-whisperパッケージと比べて最大約4倍高速な文字起こしを報告しており、int8量子化によりメモリ使用量も低く、同等の設定では顕著な精度の低下もありません。',
+            a: 'このプロジェクトは、同じハードウェア上でオリジナルのopenai-whisperパッケージと比べて最大4倍高速な文字起こしを報告しており、int8量子化によりメモリ使用量も低く、同等の設定では顕著な精度の低下もありません。',
           },
           {
             q: 'faster-whisperとwhisper.cppの違いは何ですか?',
@@ -1880,7 +1880,7 @@ for segment in segments:
         id: 'verdict',
         title: '総評',
         content:
-          'faster-whisperは、Pythonの開発者にとってOpenAIのWhisperモデルを大幅に高速化し、メモリ効率を高めるという中核目標を、モデルが生成する内容を変えることなく達成しています。CTranslate2バックエンドはオリジナル実装の約4倍のスループットを実現し、組み込みのSilero VADフィルターは無音を含む実際の音声に対する実用的な利点であり、MITライセンスにより商用製品への組み込みも安心して行えます。無料でよく保守されており、指定したモデルサイズでの文字起こし品質はオリジナルのWhisperと同一です。最も強い選択肢とは言えないのは、Python不要またはApple SiliconのGPUアクセラレーションが必要な展開先で、そこではPromptQuorumの[直接比較記事](/ja/power-local-llm/local-whisper-stt-comparison)が示す通り、whisper.cppのMetalサポートと依存関係のないバイナリに軍配が上がります。NVIDIA GPUやCPU上でPythonの音声認識パイプラインを構築し、Pythonエコシステムを離れずに速度を求めるすべての人にとって、faster-whisperは十分に検証された、コストのかからない出発点です。',
+          'faster-whisperは、Pythonの開発者にとってOpenAIのWhisperモデルを大幅に高速化し、メモリ効率を高めるという中核目標を、モデルが生成する内容を変えることなく達成しています。CTranslate2バックエンドはオリジナル実装の最大4倍のスループットを実現し、組み込みのSilero VADフィルターは無音を含む実際の音声に対する実用的な利点であり、MITライセンスにより商用製品への組み込みも安心して行えます。無料でよく保守されており、指定したモデルサイズでの文字起こし品質はオリジナルのWhisperと同一です。最も強い選択肢とは言えないのは、Python不要またはApple SiliconのGPUアクセラレーションが必要な展開先で、そこではPromptQuorumの[直接比較記事](/ja/power-local-llm/local-whisper-stt-comparison)が示す通り、whisper.cppのMetalサポートと依存関係のないバイナリに軍配が上がります。NVIDIA GPUやCPU上でPythonの音声認識パイプラインを構築し、Pythonエコシステムを離れずに速度を求めるすべての人にとって、faster-whisperは十分に検証された、コストのかからない出発点です。',
       },
       sources: {
         id: 'sources',
@@ -1953,7 +1953,7 @@ for segment in segments:
     title: 'faster-whisper: análise — reconhecimento de voz local acelerado com CTranslate2',
     seoTitle: 'faster-whisper: STT local rápido',
     intro:
-      'O faster-whisper é uma reimplementação em Python do modelo de reconhecimento de voz Whisper da OpenAI, construída sobre o motor de inferência [CTranslate2](https://github.com/OpenNMT/CTranslate2), criada por Guillaume Klein e hoje mantida sob [SYSTRAN no GitHub](https://github.com/SYSTRAN/faster-whisper). Ele oferece aproximadamente 4 vezes o throughput de transcrição da implementação original da OpenAI no mesmo hardware, com menor consumo de memória graças à quantização int8. Esta análise cobre sua história, exemplos reais de uso em Python, a instalação, sua licença MIT e custo (gratuito), e onde ele não é a ferramenta certa — incluindo um link para o comparativo direto da PromptQuorum com o whisper.cpp para quem precisa escolher entre os dois.',
+      'O faster-whisper é uma reimplementação em Python do modelo de reconhecimento de voz Whisper da OpenAI, construída sobre o motor de inferência [CTranslate2](https://github.com/OpenNMT/CTranslate2), criada por Guillaume Klein e hoje mantida sob [SYSTRAN no GitHub](https://github.com/SYSTRAN/faster-whisper). Ele oferece até 4 vezes o throughput de transcrição da implementação original da OpenAI no mesmo hardware, com menor consumo de memória graças à quantização int8. Esta análise cobre sua história, exemplos reais de uso em Python, a instalação, sua licença MIT e custo (gratuito), e onde ele não é a ferramenta certa — incluindo um link para o comparativo direto da PromptQuorum com o whisper.cpp para quem precisa escolher entre os dois.',
     metaDescription:
       'Análise do faster-whisper: a biblioteca Python com licença MIT baseada em CTranslate2 para reconhecimento de voz local rápido. História, instalação, código Python real, licença e quando usar o whisper.cpp.',
     twitterDescription:
@@ -1976,12 +1976,12 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**O faster-whisper é uma reimplementação gratuita em Python, com licença MIT, do modelo de reconhecimento de voz Whisper da OpenAI, criada por Guillaume Klein e mantida sob SYSTRAN, que usa o motor de inferência CTranslate2 para transcrever aproximadamente 4 vezes mais rápido que a implementação original, com menor consumo de memória.** Ele é compatível com GPUs NVIDIA (via CUDA, com tipos de computação float16 ou int8) e CPUs (via quantização int8), e inclui um filtro VAD (detecção de atividade de voz) Silero integrado que ignora automaticamente os silêncios. Para um comparativo direto com o whisper.cpp em hardware real, veja o [comparativo whisper.cpp vs faster-whisper](/pt/power-local-llm/local-whisper-stt-comparison) da PromptQuorum.',
+      '**O faster-whisper é uma reimplementação gratuita em Python, com licença MIT, do modelo de reconhecimento de voz Whisper da OpenAI, criada por Guillaume Klein e mantida sob SYSTRAN, que usa o motor de inferência CTranslate2 para transcrever até 4 vezes mais rápido que a implementação original, com menor consumo de memória.** Ele é compatível com GPUs NVIDIA (via CUDA, com tipos de computação float16 ou int8) e CPUs (via quantização int8), e inclui um filtro VAD (detecção de atividade de voz) Silero integrado que ignora automaticamente os silêncios. Para um comparativo direto com o whisper.cpp em hardware real, veja o [comparativo whisper.cpp vs faster-whisper](/pt/power-local-llm/local-whisper-stt-comparison) da PromptQuorum.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o faster-whisper e vale a pena usá-lo para reconhecimento de voz local?',
         answer:
-          'O faster-whisper vale a pena se você está construindo um pipeline de Python para reconhecimento de voz e quer uma transcrição bem mais rápida que o pacote openai-whisper original, especialmente em uma GPU NVIDIA. Seu backend CTranslate2 oferece aproximadamente 4 vezes o throughput da implementação original do Whisper usando menos VRAM graças à quantização int8, e seu filtro VAD integrado é uma comodidade real para áudio do mundo real com silêncios. É gratuito (licença MIT), mantido ativamente, e produz a mesma qualidade de transcrição que o Whisper original para um dado tamanho de modelo. Escolha o whisper.cpp se você precisa de um binário sem Python, multiplataforma — por exemplo para Apple Silicon com aceleração Metal, ou um dispositivo embarcado.',
+          'O faster-whisper vale a pena se você está construindo um pipeline de Python para reconhecimento de voz e quer uma transcrição bem mais rápida que o pacote openai-whisper original, especialmente em uma GPU NVIDIA. Seu backend CTranslate2 oferece até 4 vezes o throughput da implementação original do Whisper usando menos VRAM graças à quantização int8, e seu filtro VAD integrado é uma comodidade real para áudio do mundo real com silêncios. É gratuito (licença MIT), mantido ativamente, e produz a mesma qualidade de transcrição que o Whisper original para um dado tamanho de modelo. Escolha o whisper.cpp se você precisa de um binário sem Python, multiplataforma — por exemplo para Apple Silicon com aceleração Metal, ou um dispositivo embarcado.',
         bullets: [
           'Criado por Guillaume Klein em março de 2023 como reimplementação do OpenAI Whisper baseada em CTranslate2; hoje mantido sob SYSTRAN no GitHub.',
           'Licenciado sob MIT, gratuito, sem plano pago, sem necessidade de conta.',
@@ -2015,7 +2015,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O faster-whisper é uma reimplementação Python gratuita, com licença MIT, do modelo de reconhecimento de voz Whisper da OpenAI, criada por Guillaume Klein e mantida sob SYSTRAN, que usa o motor de inferência CTranslate2 para transcrever aproximadamente 4 vezes mais rápido que a implementação original, com menos memória.',
+            text: 'O faster-whisper é uma reimplementação Python gratuita, com licença MIT, do modelo de reconhecimento de voz Whisper da OpenAI, criada por Guillaume Klein e mantida sob SYSTRAN, que usa o motor de inferência CTranslate2 para transcrever até 4 vezes mais rápido que a implementação original, com menos memória.',
           },
           {
             type: 'plain-terms',
@@ -2025,7 +2025,7 @@ for segment in segments:
         items: [
           'Criado por Guillaume Klein em março de 2023; hoje mantido sob SYSTRAN no GitHub.',
           'Licença MIT — uso, modificação e redistribuição gratuitos, incluindo uso comercial.',
-          'Transcrição aproximadamente 4 vezes mais rápida que o pacote openai-whisper original, no mesmo hardware.',
+          'Transcrição até 4 vezes mais rápida que o pacote openai-whisper original, no mesmo hardware.',
           'Compatível com GPUs NVIDIA CUDA (float16/int8) e CPU (int8) como tipos de computação.',
           'Filtro VAD (detecção de atividade de voz) Silero integrado que ignora automaticamente segmentos silenciosos.',
           'Última versão estável: v1.2.1, publicada em 31 de outubro de 2025.',
@@ -2044,7 +2044,7 @@ for segment in segments:
         content: [
           '**A OpenAI lançou seu modelo de reconhecimento de voz Whisper em setembro de 2022**, como um modelo de pesos abertos distribuído como pacote Python (`openai-whisper`) construído sobre o PyTorch, simples de executar, mas não otimizado de fábrica para velocidade de inferência ou eficiência de memória.',
           '**Guillaume Klein criou o faster-whisper em março de 2023**, publicando-o no repositório [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper). Klein construiu o faster-whisper sobre o [CTranslate2](https://github.com/OpenNMT/CTranslate2), um motor de inferência em C++ e Python para modelos Transformer, originalmente desenvolvido dentro do projeto de tradução automática OpenNMT, no qual a SYSTRAN — uma empresa com longa trajetória em tradução automática — investe há muito tempo. O CTranslate2 oferece kernels CUDA personalizados, quantização INT8/FP16 e operações fundidas que a inferência genérica do PyTorch não aplica por padrão.',
-          '**A motivação foi eficiência de inferência, não um novo modelo.** O faster-whisper não treina nem modifica a arquitetura do modelo Whisper — ele carrega os mesmos pesos treinados pela OpenAI, convertidos para o formato de modelo do CTranslate2, e os executa por um caminho de execução muito mais otimizado. O resultado relatado pelo projeto é uma transcrição até aproximadamente 4 vezes mais rápida que a implementação original do openai-whisper no mesmo hardware, com menor uso de memória graças à quantização int8, e sem perda de precisão mensurável para configurações equivalentes.',
+          '**A motivação foi eficiência de inferência, não um novo modelo.** O faster-whisper não treina nem modifica a arquitetura do modelo Whisper — ele carrega os mesmos pesos treinados pela OpenAI, convertidos para o formato de modelo do CTranslate2, e os executa por um caminho de execução muito mais otimizado. O resultado relatado pelo projeto é uma transcrição até 4 vezes mais rápida que a implementação original do openai-whisper no mesmo hardware, com menor uso de memória graças à quantização int8, e sem perda de precisão mensurável para configurações equivalentes.',
           '**O projeto cresceu até se tornar o wrapper de Whisper baseado em CTranslate2 mais usado.** Ele adicionou um filtro VAD Silero integrado para detectar e ignorar automaticamente segmentos de áudio silenciosos, carimbos de tempo por palavra, e suporte a inferência em lote, mantendo o foco em ser uma biblioteca rápida e fácil de integrar, em vez de uma aplicação completa. Continua sendo mantido sob a organização SYSTRAN no GitHub, com versões que acompanham novas versões do CTranslate2 e atualizações dos modelos Whisper.',
         ],
         faqs: [
@@ -2215,7 +2215,7 @@ for segment in segments:
           },
           {
             q: 'Quanto mais rápido é o faster-whisper que o OpenAI Whisper original?',
-            a: 'O projeto relata até aproximadamente 4 vezes mais rápido em transcrição que o pacote openai-whisper original no mesmo hardware, com menor uso de memória graças à quantização int8, e sem perda de precisão notável para configurações equivalentes.',
+            a: 'O projeto relata até 4 vezes mais rápido em transcrição que o pacote openai-whisper original no mesmo hardware, com menor uso de memória graças à quantização int8, e sem perda de precisão notável para configurações equivalentes.',
           },
           {
             q: 'Qual é a diferença entre faster-whisper e whisper.cpp?',
@@ -2268,7 +2268,7 @@ for segment in segments:
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O faster-whisper consegue seu objetivo central: tornar o modelo Whisper da OpenAI sensivelmente mais rápido e mais leve em memória para desenvolvedores Python, sem mudar o que o modelo produz. Seu backend CTranslate2 oferece aproximadamente 4 vezes o throughput da implementação original, seu filtro VAD Silero embutido é uma comodidade prática real para áudio do mundo real com silêncios, e sua licença MIT torna seguro construir produtos comerciais sobre ele. É gratuito, bem mantido, e produz a mesma qualidade de transcrição que o Whisper original para um dado tamanho de modelo. Onde ele não é a escolha mais forte é em implantação sem Python ou acelerada por GPU no Apple Silicon — ali o suporte Metal e o binário sem dependências do whisper.cpp vencem, como documenta o [comparativo direto](/pt/power-local-llm/local-whisper-stt-comparison) da PromptQuorum. Para quem constrói um pipeline Python para reconhecimento de voz em GPU NVIDIA ou CPU e quer velocidade sem sair do ecossistema Python, o faster-whisper é um ponto de partida bem verificado e sem custo.',
+          'O faster-whisper consegue seu objetivo central: tornar o modelo Whisper da OpenAI sensivelmente mais rápido e mais leve em memória para desenvolvedores Python, sem mudar o que o modelo produz. Seu backend CTranslate2 oferece até 4 vezes o throughput da implementação original, seu filtro VAD Silero embutido é uma comodidade prática real para áudio do mundo real com silêncios, e sua licença MIT torna seguro construir produtos comerciais sobre ele. É gratuito, bem mantido, e produz a mesma qualidade de transcrição que o Whisper original para um dado tamanho de modelo. Onde ele não é a escolha mais forte é em implantação sem Python ou acelerada por GPU no Apple Silicon — ali o suporte Metal e o binário sem dependências do whisper.cpp vencem, como documenta o [comparativo direto](/pt/power-local-llm/local-whisper-stt-comparison) da PromptQuorum. Para quem constrói um pipeline Python para reconhecimento de voz em GPU NVIDIA ou CPU e quer velocidade sem sair do ecossistema Python, o faster-whisper é um ponto de partida bem verificado e sem custo.',
       },
       sources: {
         id: 'sources',
@@ -2340,7 +2340,7 @@ for segment in segments:
     title: 'مراجعة faster-whisper: تحويل كلام محلي مُسرَّع بـ CTranslate2',
     seoTitle: 'مراجعة faster-whisper: STT محلي سريع',
     intro:
-      'faster-whisper هو إعادة تنفيذ بلغة Python لنموذج تحويل الكلام إلى نص Whisper من OpenAI، مبني على محرك الاستدلال [CTranslate2](https://github.com/OpenNMT/CTranslate2)، طوّره Guillaume Klein ويُصان حاليًا ضمن [SYSTRAN على GitHub](https://github.com/SYSTRAN/faster-whisper). يوفر أداءً أعلى بنحو 4 أضعاف تقريبًا مقارنة بتنفيذ OpenAI الأصلي على نفس الجهاز، مع استهلاك أقل للذاكرة بفضل الضغط الكمّي int8. تتناول هذه المراجعة تاريخ المشروع، وأمثلة استخدام حقيقية بلغة Python، والتثبيت، ورخصة MIT وتكلفته (مجاني)، والحالات التي لا يناسبها — مع رابط إلى مقارنة PromptQuorum المباشرة مع whisper.cpp لمن يحتار بين الاثنين.',
+      'faster-whisper هو إعادة تنفيذ بلغة Python لنموذج تحويل الكلام إلى نص Whisper من OpenAI، مبني على محرك الاستدلال [CTranslate2](https://github.com/OpenNMT/CTranslate2)، طوّره Guillaume Klein ويُصان حاليًا ضمن [SYSTRAN على GitHub](https://github.com/SYSTRAN/faster-whisper). يوفر أداءً أعلى بما يصل إلى 4 أضعاف مقارنة بتنفيذ OpenAI الأصلي على نفس الجهاز، مع استهلاك أقل للذاكرة بفضل الضغط الكمّي int8. تتناول هذه المراجعة تاريخ المشروع، وأمثلة استخدام حقيقية بلغة Python، والتثبيت، ورخصة MIT وتكلفته (مجاني)، والحالات التي لا يناسبها — مع رابط إلى مقارنة PromptQuorum المباشرة مع whisper.cpp لمن يحتار بين الاثنين.',
     metaDescription:
       'مراجعة faster-whisper: مكتبة Python برخصة MIT مبنية على CTranslate2 لتحويل كلام محلي سريع. التاريخ، خطوات التثبيت، كود Python حقيقي، الرخصة، ومتى تختار whisper.cpp بدلًا منه.',
     twitterDescription:
@@ -2363,16 +2363,16 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisper هو إعادة تنفيذ مجانية برخصة MIT بلغة Python لنموذج تحويل الكلام إلى نص Whisper من OpenAI، طوّره Guillaume Klein ويُصان ضمن SYSTRAN، ويستخدم محرك الاستدلال CTranslate2 لتشغيل التفريغ الصوتي بسرعة أكبر بنحو 4 أضعاف من التنفيذ الأصلي، مع استهلاك أقل للذاكرة.** يدعم معالجات NVIDIA GPU (عبر CUDA، بأنواع حساب float16 أو int8) والمعالج المركزي (عبر الضغط الكمّي int8)، ويتضمن مرشح Silero VAD (كشف النشاط الصوتي) مدمجًا يتخطى الصمت تلقائيًا. للاطلاع على مقارنة أداء مباشرة مع whisper.cpp على أجهزة حقيقية، راجع [مقارنة whisper.cpp مقابل faster-whisper](/ar/power-local-llm/local-whisper-stt-comparison) من PromptQuorum.',
+      '**faster-whisper هو إعادة تنفيذ مجانية برخصة MIT بلغة Python لنموذج تحويل الكلام إلى نص Whisper من OpenAI، طوّره Guillaume Klein ويُصان ضمن SYSTRAN، ويستخدم محرك الاستدلال CTranslate2 لتشغيل التفريغ الصوتي بسرعة أكبر بما يصل إلى 4 أضعاف من التنفيذ الأصلي، مع استهلاك أقل للذاكرة.** يدعم معالجات NVIDIA GPU (عبر CUDA، بأنواع حساب float16 أو int8) والمعالج المركزي (عبر الضغط الكمّي int8)، ويتضمن مرشح Silero VAD (كشف النشاط الصوتي) مدمجًا يتخطى الصمت تلقائيًا. للاطلاع على مقارنة أداء مباشرة مع whisper.cpp على أجهزة حقيقية، راجع [مقارنة whisper.cpp مقابل faster-whisper](/ar/power-local-llm/local-whisper-stt-comparison) من PromptQuorum.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو faster-whisper وهل يستحق الاستخدام لتحويل الكلام إلى نص محليًا؟',
         answer:
-          'يستحق faster-whisper الاستخدام إذا كنت تبني خط معالجة Python لتحويل الكلام إلى نص وتريد تفريغًا أسرع بشكل ملحوظ من حزمة openai-whisper الأصلية، خاصة على معالج NVIDIA GPU. توفر خلفية CTranslate2 أداءً أعلى بنحو 4 أضعاف تقريبًا من تنفيذ Whisper الأصلي مع استخدام ذاكرة VRAM أقل بفضل الضغط الكمّي int8، ومرشح VAD المدمج راحة حقيقية للصوت الواقعي الذي يحتوي على صمت. وهو مجاني (رخصة MIT)، ويُصان بنشاط، وينتج نفس جودة التفريغ الصوتي مثل Whisper الأصلي لحجم نموذج معين. اختر whisper.cpp إذا كنت تحتاج إلى ملف تنفيذي خالٍ من Python ومتعدد المنصات — مثلًا لاستهداف Apple Silicon مع تسريع Metal، أو جهاز مدمج.',
+          'يستحق faster-whisper الاستخدام إذا كنت تبني خط معالجة Python لتحويل الكلام إلى نص وتريد تفريغًا أسرع بشكل ملحوظ من حزمة openai-whisper الأصلية، خاصة على معالج NVIDIA GPU. توفر خلفية CTranslate2 أداءً أعلى بما يصل إلى 4 أضعاف من تنفيذ Whisper الأصلي مع استخدام ذاكرة VRAM أقل بفضل الضغط الكمّي int8، ومرشح VAD المدمج راحة حقيقية للصوت الواقعي الذي يحتوي على صمت. وهو مجاني (رخصة MIT)، ويُصان بنشاط، وينتج نفس جودة التفريغ الصوتي مثل Whisper الأصلي لحجم نموذج معين. اختر whisper.cpp إذا كنت تحتاج إلى ملف تنفيذي خالٍ من Python ومتعدد المنصات — مثلًا لاستهداف Apple Silicon مع تسريع Metal، أو جهاز مدمج.',
         bullets: [
           'طوّره Guillaume Klein في مارس 2023 كإعادة تنفيذ لـ OpenAI Whisper مبنية على CTranslate2؛ ويُصان اليوم ضمن SYSTRAN على GitHub.',
           'برخصة MIT، مجاني، لا توجد فئة مدفوعة، لا حاجة لحساب.',
-          'أسرع بحتى نحو 4 أضعاف في التفريغ الصوتي مقارنة بحزمة openai-whisper الأصلية، مع استخدام أقل للذاكرة بفضل الضغط الكمّي int8.',
+          'أسرع بما يصل إلى 4 أضعاف في التفريغ الصوتي مقارنة بحزمة openai-whisper الأصلية، مع استخدام أقل للذاكرة بفضل الضغط الكمّي int8.',
           'أحدث إصدار مستقر: v1.2.1 (31 أكتوبر 2025)، وفقًا لصفحة إصدارات GitHub الخاصة بالمشروع.',
           'آخر تحديث من المصدر: جرى آخر دفع إلى المستودع في 25 نوفمبر 2026، وأحدث إصدار موسوم هو v1.2.1 (31 أكتوبر 2025)، بحسب GitHub.',
           'الأنسب لـ: خطوط معالجة Python على معالجات NVIDIA GPU أو المعالج المركزي التي تريد السرعة وقلة استهلاك VRAM دون مغادرة نظام Python البيئي.',
@@ -2402,7 +2402,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisper هو إعادة تنفيذ مجانية برخصة MIT بلغة Python لنموذج تحويل الكلام إلى نص Whisper من OpenAI، طوّره Guillaume Klein ويُصان ضمن SYSTRAN، ويستخدم محرك الاستدلال CTranslate2 للتفريغ الصوتي بسرعة أكبر بنحو 4 أضعاف من التنفيذ الأصلي وباستهلاك ذاكرة أقل.',
+            text: 'faster-whisper هو إعادة تنفيذ مجانية برخصة MIT بلغة Python لنموذج تحويل الكلام إلى نص Whisper من OpenAI، طوّره Guillaume Klein ويُصان ضمن SYSTRAN، ويستخدم محرك الاستدلال CTranslate2 للتفريغ الصوتي بسرعة أكبر بما يصل إلى 4 أضعاف من التنفيذ الأصلي وباستهلاك ذاكرة أقل.',
           },
           {
             type: 'plain-terms',
@@ -2412,7 +2412,7 @@ for segment in segments:
         items: [
           'طوّره Guillaume Klein في مارس 2023؛ ويُصان اليوم ضمن SYSTRAN على GitHub.',
           'رخصة MIT — استخدام وتعديل وإعادة توزيع مجانية، بما في ذلك الاستخدام التجاري.',
-          'تفريغ صوتي أسرع بنحو 4 أضعاف تقريبًا من حزمة openai-whisper الأصلية، على نفس الجهاز.',
+          'تفريغ صوتي أسرع بما يصل إلى 4 أضعاف من حزمة openai-whisper الأصلية، على نفس الجهاز.',
           'يدعم معالجات NVIDIA CUDA GPU (float16/int8) والمعالج المركزي (int8) كأنواع حساب.',
           'مرشح Silero VAD (كشف النشاط الصوتي) مدمج يتخطى المقاطع الصامتة تلقائيًا.',
           'أحدث إصدار مستقر: v1.2.1، صدر في 31 أكتوبر 2025.',
@@ -2431,7 +2431,7 @@ for segment in segments:
         content: [
           '**أطلقت OpenAI نموذج تحويل الكلام إلى نص Whisper في سبتمبر 2022** كنموذج مفتوح الأوزان وُزِّع كحزمة Python (`openai-whisper`) مبنية على PyTorch، سهلة التشغيل لكنها غير مُحسَّنة افتراضيًا من حيث سرعة الاستدلال أو كفاءة الذاكرة.',
           '**طوّر Guillaume Klein برنامج faster-whisper في مارس 2023**، ونشره في مستودع [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper). بنى Klein برنامج faster-whisper فوق [CTranslate2](https://github.com/OpenNMT/CTranslate2)، وهو محرك استدلال بلغتي C++ وPython لنماذج Transformer، طُوِّر أصلًا ضمن مشروع الترجمة الآلية OpenNMT، والذي تستثمر فيه SYSTRAN — وهي شركة ذات تاريخ طويل في الترجمة الآلية — منذ فترة طويلة. يوفر CTranslate2 نوى CUDA مخصصة، وضغطًا كميًا INT8/FP16، وعمليات مدمجة لا يطبّقها استدلال PyTorch العام افتراضيًا.',
-          '**كان الدافع هو كفاءة الاستدلال، وليس نموذجًا جديدًا.** لا يدرّب faster-whisper أو يعدّل بنية نموذج Whisper — بل يحمّل نفس الأوزان التي درّبتها OpenAI، محوَّلة إلى صيغة نموذج CTranslate2، ويشغّلها عبر مسار تنفيذ محسَّن بشكل أكبر بكثير. النتيجة التي يبلّغ عنها المشروع هي تفريغ صوتي أسرع بنحو 4 أضعاف تقريبًا من تنفيذ openai-whisper الأصلي على نفس الجهاز، مع استهلاك أقل للذاكرة بفضل الضغط الكمّي int8، ودون فقدان دقة يمكن قياسه عند إعدادات متكافئة.',
+          '**كان الدافع هو كفاءة الاستدلال، وليس نموذجًا جديدًا.** لا يدرّب faster-whisper أو يعدّل بنية نموذج Whisper — بل يحمّل نفس الأوزان التي درّبتها OpenAI، محوَّلة إلى صيغة نموذج CTranslate2، ويشغّلها عبر مسار تنفيذ محسَّن بشكل أكبر بكثير. النتيجة التي يبلّغ عنها المشروع هي تفريغ صوتي أسرع بما يصل إلى 4 أضعاف من تنفيذ openai-whisper الأصلي على نفس الجهاز، مع استهلاك أقل للذاكرة بفضل الضغط الكمّي int8، ودون فقدان دقة يمكن قياسه عند إعدادات متكافئة.',
           '**نما المشروع ليصبح غلاف Whisper الأكثر استخدامًا المبني على CTranslate2.** أُضيف إليه مرشح Silero VAD مدمج للكشف عن مقاطع الصوت الصامتة وتخطيها تلقائيًا، وطوابع زمنية على مستوى الكلمة، ودعم للاستدلال الدفعي، مع الحفاظ على التركيز على كونه مكتبة سريعة وسهلة الدمج بدلًا من تطبيق كامل. ولا يزال يُصان ضمن منظمة SYSTRAN على GitHub، مع إصدارات تواكب إصدارات CTranslate2 الجديدة وتحديثات نماذج Whisper.',
         ],
         faqs: [
@@ -2602,7 +2602,7 @@ for segment in segments:
           },
           {
             q: 'ما مقدار سرعة faster-whisper مقارنة بـ OpenAI Whisper الأصلي؟',
-            a: 'يبلّغ المشروع عن تفريغ صوتي أسرع بنحو 4 أضعاف تقريبًا من حزمة openai-whisper الأصلية على نفس الجهاز، مع استهلاك أقل للذاكرة بفضل الضغط الكمّي int8، ودون فقدان ملحوظ للدقة عند إعدادات متكافئة.',
+            a: 'يبلّغ المشروع عن تفريغ صوتي أسرع بما يصل إلى 4 أضعاف من حزمة openai-whisper الأصلية على نفس الجهاز، مع استهلاك أقل للذاكرة بفضل الضغط الكمّي int8، ودون فقدان ملحوظ للدقة عند إعدادات متكافئة.',
           },
           {
             q: 'ما الفرق بين faster-whisper وwhisper.cpp؟',
@@ -2655,7 +2655,7 @@ for segment in segments:
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'ينجح faster-whisper في تحقيق هدفه الأساسي: جعل نموذج Whisper من OpenAI أسرع بشكل ملحوظ وأخف على الذاكرة لمطوري Python، دون تغيير ما ينتجه النموذج. توفر خلفية CTranslate2 أداءً أعلى بنحو 4 أضعاف تقريبًا من التنفيذ الأصلي، ومرشح Silero VAD المدمج راحة عملية حقيقية للصوت الواقعي الذي يحتوي على صمت، وتجعل رخصة MIT من الآمن البناء عليها لمنتجات تجارية. وهو مجاني، ويُصان جيدًا، وينتج نفس جودة التفريغ الصوتي مثل Whisper الأصلي لحجم نموذج معين. أما الحالة التي لا يكون فيها الخيار الأقوى فهي النشر الخالي من Python أو المُسرَّع بمعالج رسومي على Apple Silicon — إذ يفوز هناك دعم Metal والملف التنفيذي الخالي من الاعتماديات في whisper.cpp، كما توثّق [المقارنة المباشرة](/ar/power-local-llm/local-whisper-stt-comparison) من PromptQuorum. أما لكل من يبني خط معالجة Python لتحويل الكلام إلى نص على معالج NVIDIA GPU أو المعالج المركزي ويريد السرعة دون مغادرة نظام Python البيئي، فإن faster-whisper نقطة انطلاق موثوقة جيدًا وبلا تكلفة.',
+          'ينجح faster-whisper في تحقيق هدفه الأساسي: جعل نموذج Whisper من OpenAI أسرع بشكل ملحوظ وأخف على الذاكرة لمطوري Python، دون تغيير ما ينتجه النموذج. توفر خلفية CTranslate2 أداءً أعلى بما يصل إلى 4 أضعاف من التنفيذ الأصلي، ومرشح Silero VAD المدمج راحة عملية حقيقية للصوت الواقعي الذي يحتوي على صمت، وتجعل رخصة MIT من الآمن البناء عليها لمنتجات تجارية. وهو مجاني، ويُصان جيدًا، وينتج نفس جودة التفريغ الصوتي مثل Whisper الأصلي لحجم نموذج معين. أما الحالة التي لا يكون فيها الخيار الأقوى فهي النشر الخالي من Python أو المُسرَّع بمعالج رسومي على Apple Silicon — إذ يفوز هناك دعم Metal والملف التنفيذي الخالي من الاعتماديات في whisper.cpp، كما توثّق [المقارنة المباشرة](/ar/power-local-llm/local-whisper-stt-comparison) من PromptQuorum. أما لكل من يبني خط معالجة Python لتحويل الكلام إلى نص على معالج NVIDIA GPU أو المعالج المركزي ويريد السرعة دون مغادرة نظام Python البيئي، فإن faster-whisper نقطة انطلاق موثوقة جيدًا وبلا تكلفة.',
       },
       sources: {
         id: 'sources',
@@ -2727,7 +2727,7 @@ for segment in segments:
     title: 'faster-whisper评测:CTranslate2加速的本地语音识别',
     seoTitle: 'faster-whisper评测:快速本地STT',
     intro:
-      'faster-whisper是OpenAI语音识别模型Whisper的Python重新实现,构建于[CTranslate2](https://github.com/OpenNMT/CTranslate2)推理引擎之上,由Guillaume Klein开发,目前由[GitHub上的SYSTRAN](https://github.com/SYSTRAN/faster-whisper)维护。在相同硬件上,它的转录吞吐量约为OpenAI原始实现的4倍,并通过int8量化降低内存占用。本评测涵盖其发展历史、真实的Python使用示例、安装方法、MIT许可证与成本(免费),以及它不适合的场景——并附上PromptQuorum与whisper.cpp直接对比测评的链接,供需要在两者之间做选择的读者参考。',
+      'faster-whisper是OpenAI语音识别模型Whisper的Python重新实现,构建于[CTranslate2](https://github.com/OpenNMT/CTranslate2)推理引擎之上,由Guillaume Klein开发,目前由[GitHub上的SYSTRAN](https://github.com/SYSTRAN/faster-whisper)维护。在相同硬件上,它的转录吞吐量最高可达OpenAI原始实现的4倍,并通过int8量化降低内存占用。本评测涵盖其发展历史、真实的Python使用示例、安装方法、MIT许可证与成本(免费),以及它不适合的场景——并附上PromptQuorum与whisper.cpp直接对比测评的链接,供需要在两者之间做选择的读者参考。',
     metaDescription:
       'faster-whisper评测:基于CTranslate2的MIT许可证Python库,用于快速本地语音识别。历史、安装步骤、真实Python代码、许可证,以及何时应选择whisper.cpp。',
     twitterDescription:
@@ -2750,16 +2750,16 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisper是一款免费的、采用MIT许可证的Python重新实现,基于OpenAI的语音识别模型Whisper,由Guillaume Klein开发并由SYSTRAN维护,使用CTranslate2推理引擎将转录速度提升至原始实现的约4倍,同时降低内存占用。** 它支持NVIDIA GPU(通过CUDA,采用float16或int8计算类型)和CPU(通过int8量化),并内置Silero VAD(语音活动检测)过滤器,可自动跳过静音部分。若需在真实硬件上与whisper.cpp进行直接性能对比,请参阅PromptQuorum的[whisper.cpp对比faster-whisper](/zh/power-local-llm/local-whisper-stt-comparison)。',
+      '**faster-whisper是一款免费的、采用MIT许可证的Python重新实现,基于OpenAI的语音识别模型Whisper,由Guillaume Klein开发并由SYSTRAN维护,使用CTranslate2推理引擎将转录速度最高提升至原始实现的4倍,同时降低内存占用。** 它支持NVIDIA GPU(通过CUDA,采用float16或int8计算类型)和CPU(通过int8量化),并内置Silero VAD(语音活动检测)过滤器,可自动跳过静音部分。若需在真实硬件上与whisper.cpp进行直接性能对比,请参阅PromptQuorum的[whisper.cpp对比faster-whisper](/zh/power-local-llm/local-whisper-stt-comparison)。',
     quickAnswerTop: {
       zh: {
         question: 'faster-whisper是什么?值得用它做本地语音识别吗?',
         answer:
-          '如果你正在构建Python语音识别流水线,并且想要比原始openai-whisper包明显更快的转录速度——尤其是在NVIDIA GPU上——那么faster-whisper值得使用。它的CTranslate2后端提供约4倍于原始Whisper实现的吞吐量,并通过int8量化降低显存占用,内置的VAD过滤器对于含有静音的真实音频来说是实实在在的便利。它免费(MIT许可证)、持续积极维护,并在相同模型规模下提供与原始Whisper一致的转录质量。如果你需要不依赖Python、跨平台的二进制文件——例如面向具备Metal加速的Apple Silicon,或嵌入式设备——请选择whisper.cpp。',
+          '如果你正在构建Python语音识别流水线,并且想要比原始openai-whisper包明显更快的转录速度——尤其是在NVIDIA GPU上——那么faster-whisper值得使用。它的CTranslate2后端提供最高4倍于原始Whisper实现的吞吐量,并通过int8量化降低显存占用,内置的VAD过滤器对于含有静音的真实音频来说是实实在在的便利。它免费(MIT许可证)、持续积极维护,并在相同模型规模下提供与原始Whisper一致的转录质量。如果你需要不依赖Python、跨平台的二进制文件——例如面向具备Metal加速的Apple Silicon,或嵌入式设备——请选择whisper.cpp。',
         bullets: [
           '由Guillaume Klein于2023年3月开发,是基于CTranslate2的OpenAI Whisper重新实现;目前由GitHub上的SYSTRAN维护。',
           '采用MIT许可证,免费,无付费套餐,无需账户。',
-          '相比原始openai-whisper包最高提速约4倍,并通过int8量化降低内存占用。',
+          '相比原始openai-whisper包最高提速4倍,并通过int8量化降低内存占用。',
           '最新稳定版本:v1.2.1(2025年10月31日),根据项目GitHub发布页面信息。',
           '上游最近更新：代码仓库最近一次推送是2026年11月25日；最新带标签版本为v1.2.1（2025年10月31日），来源：GitHub。',
           '最适合场景:在NVIDIA GPU或CPU上运行的Python流水线,追求速度和低显存占用,同时不离开Python生态系统。',
@@ -2789,7 +2789,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisper是一款免费、采用MIT许可证的Python重新实现,基于OpenAI的语音识别模型Whisper,由Guillaume Klein开发并由SYSTRAN维护,使用CTranslate2推理引擎将转录速度提升至原始实现的约4倍,并降低内存占用。',
+            text: 'faster-whisper是一款免费、采用MIT许可证的Python重新实现,基于OpenAI的语音识别模型Whisper,由Guillaume Klein开发并由SYSTRAN维护,使用CTranslate2推理引擎将转录速度最高提升至原始实现的4倍,并降低内存占用。',
           },
           {
             type: 'plain-terms',
@@ -2799,7 +2799,7 @@ for segment in segments:
         items: [
           '由Guillaume Klein于2023年3月开发;目前由GitHub上的SYSTRAN维护。',
           'MIT许可证——可免费使用、修改和分发,包括商业用途。',
-          '在相同硬件上,转录速度约为原始openai-whisper包的4倍。',
+          '在相同硬件上,转录速度最高可达原始openai-whisper包的4倍。',
           '支持NVIDIA CUDA GPU(float16/int8)和CPU(int8)作为计算类型。',
           '内置Silero VAD(语音活动检测)过滤器,自动跳过静音片段。',
           '最新稳定版本:v1.2.1,于2025年10月31日发布。',
@@ -2818,7 +2818,7 @@ for segment in segments:
         content: [
           '**OpenAI于2022年9月发布了其语音识别模型Whisper**,这是一个基于PyTorch构建、以Python包(`openai-whisper`)形式分发的开放权重模型,运行起来简单,但默认并未针对推理速度或内存效率进行优化。',
           '**Guillaume Klein于2023年3月开发了faster-whisper**,并将其发布在[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)仓库中。Klein将faster-whisper构建于[CTranslate2](https://github.com/OpenNMT/CTranslate2)之上——这是一个面向Transformer模型的C++和Python推理引擎,最初在机器翻译项目OpenNMT中开发,而SYSTRAN(一家在机器翻译领域历史悠久的公司)长期以来一直在投资该项目。CTranslate2提供自定义CUDA内核、INT8/FP16量化以及通用PyTorch推理默认不会应用的融合运算。',
-          '**其动机是推理效率,而非一个全新模型。** faster-whisper不训练或修改Whisper模型架构——它加载OpenAI训练的相同权重,转换为CTranslate2的模型格式,并通过一个经过大幅优化的执行路径运行。该项目报告的结果是,在相同硬件上,转录速度比原始openai-whisper实现最高快约4倍,并通过int8量化降低内存占用,在同等设置下没有可测量的精度损失。',
+          '**其动机是推理效率,而非一个全新模型。** faster-whisper不训练或修改Whisper模型架构——它加载OpenAI训练的相同权重,转换为CTranslate2的模型格式,并通过一个经过大幅优化的执行路径运行。该项目报告的结果是,在相同硬件上,转录速度比原始openai-whisper实现最高快4倍,并通过int8量化降低内存占用,在同等设置下没有可测量的精度损失。',
           '**该项目已发展成为使用最广泛的基于CTranslate2的Whisper封装库。** 它增加了内置的Silero VAD过滤器,可自动检测并跳过静音音频片段,还增加了词级时间戳和批量推理支持,同时始终专注于成为一个快速、易于集成的库,而非一个完整的应用程序。它继续在GitHub的SYSTRAN组织下维护,发布节奏与CTranslate2的新版本和Whisper模型更新保持同步。',
         ],
         faqs: [
@@ -2989,7 +2989,7 @@ for segment in segments:
           },
           {
             q: 'faster-whisper比原始OpenAI Whisper快多少?',
-            a: '该项目报告称,在相同硬件上,转录速度比原始openai-whisper包最高快约4倍,并通过int8量化降低内存占用,在同等设置下没有明显的精度损失。',
+            a: '该项目报告称,在相同硬件上,转录速度比原始openai-whisper包最高快4倍,并通过int8量化降低内存占用,在同等设置下没有明显的精度损失。',
           },
           {
             q: 'faster-whisper和whisper.cpp有什么区别?',
@@ -3042,7 +3042,7 @@ for segment in segments:
         id: 'verdict',
         title: '结论',
         content:
-          'faster-whisper实现了它的核心目标:在不改变模型输出内容的前提下,让Python开发者使用的OpenAI Whisper模型明显更快、更省内存。它的CTranslate2后端提供约4倍于原始实现的吞吐量,内置的Silero VAD过滤器对于含有静音的真实音频来说是真正实用的便利,而MIT许可证也让在其基础上构建商业产品变得安全可靠。它免费、维护良好,并在给定模型规模下提供与原始Whisper一致的转录质量。它并非最强选择的场景是不依赖Python的部署,或需要在Apple Silicon上进行GPU加速的部署——正如PromptQuorum的[直接对比评测](/zh/power-local-llm/local-whisper-stt-comparison)所记录的那样,whisper.cpp的Metal支持和无依赖二进制文件在这种场景下更胜一筹。对于所有在NVIDIA GPU或CPU上构建Python语音识别流水线、希望在不离开Python生态系统的前提下获得速度的人来说,faster-whisper都是一个经过充分验证、零成本的起点。',
+          'faster-whisper实现了它的核心目标:在不改变模型输出内容的前提下,让Python开发者使用的OpenAI Whisper模型明显更快、更省内存。它的CTranslate2后端提供最高4倍于原始实现的吞吐量,内置的Silero VAD过滤器对于含有静音的真实音频来说是真正实用的便利,而MIT许可证也让在其基础上构建商业产品变得安全可靠。它免费、维护良好,并在给定模型规模下提供与原始Whisper一致的转录质量。它并非最强选择的场景是不依赖Python的部署,或需要在Apple Silicon上进行GPU加速的部署——正如PromptQuorum的[直接对比评测](/zh/power-local-llm/local-whisper-stt-comparison)所记录的那样,whisper.cpp的Metal支持和无依赖二进制文件在这种场景下更胜一筹。对于所有在NVIDIA GPU或CPU上构建Python语音识别流水线、希望在不离开Python生态系统的前提下获得速度的人来说,faster-whisper都是一个经过充分验证、零成本的起点。',
       },
       sources: {
         id: 'sources',
@@ -3115,7 +3115,7 @@ for segment in segments:
     title: 'faster-whisper 리뷰: CTranslate2로 가속한 로컬 음성 인식',
     seoTitle: 'faster-whisper 리뷰: 빠른 로컬 STT',
     intro:
-      'faster-whisper는 OpenAI의 음성 인식 모델 Whisper를 Python으로 재구현한 프로젝트로, 추론 엔진 [CTranslate2](https://github.com/OpenNMT/CTranslate2) 위에 구축되었으며 Guillaume Klein이 개발했고 현재는 [GitHub의 SYSTRAN](https://github.com/SYSTRAN/faster-whisper)에서 관리하고 있습니다. 동일한 하드웨어에서 OpenAI 원본 구현 대비 약 4배의 전사 처리량을 제공하며, int8 양자화를 통해 메모리 사용량도 줄입니다. 이 리뷰에서는 개발 역사, 실제 Python 사용 예시, 설치 방법, MIT 라이선스와 비용(무료), 그리고 적합하지 않은 용도까지 다루며, whisper.cpp와의 선택을 고민하는 독자를 위해 PromptQuorum의 직접 비교 벤치마크 링크도 함께 제공합니다.',
+      'faster-whisper는 OpenAI의 음성 인식 모델 Whisper를 Python으로 재구현한 프로젝트로, 추론 엔진 [CTranslate2](https://github.com/OpenNMT/CTranslate2) 위에 구축되었으며 Guillaume Klein이 개발했고 현재는 [GitHub의 SYSTRAN](https://github.com/SYSTRAN/faster-whisper)에서 관리하고 있습니다. 동일한 하드웨어에서 OpenAI 원본 구현 대비 최대 4배의 전사 처리량을 제공하며, int8 양자화를 통해 메모리 사용량도 줄입니다. 이 리뷰에서는 개발 역사, 실제 Python 사용 예시, 설치 방법, MIT 라이선스와 비용(무료), 그리고 적합하지 않은 용도까지 다루며, whisper.cpp와의 선택을 고민하는 독자를 위해 PromptQuorum의 직접 비교 벤치마크 링크도 함께 제공합니다.',
     metaDescription:
       'faster-whisper 리뷰: CTranslate2 기반 MIT 라이선스 Python 라이브러리로 빠른 로컬 음성 인식을 구현합니다. 역사, 설치 단계, 실제 Python 코드, 라이선스, whisper.cpp를 선택해야 할 때를 정리했습니다.',
     twitterDescription:
@@ -3138,16 +3138,16 @@ for segment in segments:
     current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
-      '**faster-whisper는 Guillaume Klein이 개발하고 SYSTRAN에서 관리하는 무료 MIT 라이선스 Python 재구현체로, OpenAI의 음성 인식 모델 Whisper를 기반으로 하며 추론 엔진 CTranslate2를 사용해 원본 구현보다 약 4배 빠르게 전사를 수행하면서 메모리 사용량도 줄입니다.** NVIDIA GPU(CUDA를 통해 float16 또는 int8 연산 유형 사용)와 CPU(int8 양자화 사용)를 지원하며, 무음 구간을 자동으로 건너뛰는 내장 Silero VAD(음성 활동 감지) 필터를 포함합니다. 실제 하드웨어에서 whisper.cpp와 직접 비교한 벤치마크는 PromptQuorum의 [whisper.cpp 대 faster-whisper 비교](/ko/power-local-llm/local-whisper-stt-comparison)에서 확인할 수 있습니다.',
+      '**faster-whisper는 Guillaume Klein이 개발하고 SYSTRAN에서 관리하는 무료 MIT 라이선스 Python 재구현체로, OpenAI의 음성 인식 모델 Whisper를 기반으로 하며 추론 엔진 CTranslate2를 사용해 원본 구현보다 최대 4배 빠르게 전사를 수행하면서 메모리 사용량도 줄입니다.** NVIDIA GPU(CUDA를 통해 float16 또는 int8 연산 유형 사용)와 CPU(int8 양자화 사용)를 지원하며, 무음 구간을 자동으로 건너뛰는 내장 Silero VAD(음성 활동 감지) 필터를 포함합니다. 실제 하드웨어에서 whisper.cpp와 직접 비교한 벤치마크는 PromptQuorum의 [whisper.cpp 대 faster-whisper 비교](/ko/power-local-llm/local-whisper-stt-comparison)에서 확인할 수 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'faster-whisper란 무엇이며, 로컬 음성 인식에 사용할 가치가 있습니까?',
         answer:
-          'Python 음성 인식 파이프라인을 구축 중이고, 특히 NVIDIA GPU에서 원본 openai-whisper 패키지보다 눈에 띄게 빠른 전사를 원한다면 faster-whisper는 사용할 가치가 있습니다. CTranslate2 백엔드는 int8 양자화를 통해 VRAM을 절약하면서 원본 Whisper 구현 대비 약 4배의 처리량을 제공하며, 내장 VAD 필터는 무음이 포함된 실제 오디오에서 실질적인 편의를 제공합니다. 무료(MIT 라이선스)이며 활발히 유지보수되고 있고, 동일한 모델 크기에서 원본 Whisper와 동일한 전사 품질을 제공합니다. Python이 필요 없는 크로스 플랫폼 바이너리가 필요하다면 — 예를 들어 Metal 가속을 갖춘 Apple Silicon이나 임베디드 기기를 대상으로 한다면 — whisper.cpp를 선택하십시오.',
+          'Python 음성 인식 파이프라인을 구축 중이고, 특히 NVIDIA GPU에서 원본 openai-whisper 패키지보다 눈에 띄게 빠른 전사를 원한다면 faster-whisper는 사용할 가치가 있습니다. CTranslate2 백엔드는 int8 양자화를 통해 VRAM을 절약하면서 원본 Whisper 구현 대비 최대 4배의 처리량을 제공하며, 내장 VAD 필터는 무음이 포함된 실제 오디오에서 실질적인 편의를 제공합니다. 무료(MIT 라이선스)이며 활발히 유지보수되고 있고, 동일한 모델 크기에서 원본 Whisper와 동일한 전사 품질을 제공합니다. Python이 필요 없는 크로스 플랫폼 바이너리가 필요하다면 — 예를 들어 Metal 가속을 갖춘 Apple Silicon이나 임베디드 기기를 대상으로 한다면 — whisper.cpp를 선택하십시오.',
         bullets: [
           'Guillaume Klein이 2023년 3월 CTranslate2 기반 OpenAI Whisper 재구현으로 개발; 현재는 GitHub의 SYSTRAN에서 관리.',
           'MIT 라이선스, 무료, 유료 등급 없음, 계정 필요 없음.',
-          '원본 openai-whisper 패키지 대비 최대 약 4배 빠른 전사, int8 양자화로 메모리 사용량 감소.',
+          '원본 openai-whisper 패키지 대비 최대 4배 빠른 전사, int8 양자화로 메모리 사용량 감소.',
           '최신 안정 버전: v1.2.1(2025년 10월 31일), 프로젝트의 GitHub 릴리스 페이지 기준.',
           '마지막 업스트림 업데이트: 저장소의 마지막 push는 2026년 11월 25일이며, 최신 태그 릴리스는 v1.2.1(2025년 10월 31일)입니다(GitHub 기준).',
           '가장 적합한 용도: Python 생태계를 벗어나지 않으면서 속도와 낮은 VRAM 사용량을 원하는 NVIDIA GPU 또는 CPU 위의 Python 파이프라인.',
@@ -3177,7 +3177,7 @@ for segment in segments:
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'faster-whisper는 Guillaume Klein이 개발하고 SYSTRAN에서 관리하는 무료 MIT 라이선스 Python 재구현체로, OpenAI의 음성 인식 모델 Whisper를 기반으로 하며 추론 엔진 CTranslate2를 사용해 원본 구현보다 약 4배 빠르게, 더 적은 메모리로 전사를 수행합니다.',
+            text: 'faster-whisper는 Guillaume Klein이 개발하고 SYSTRAN에서 관리하는 무료 MIT 라이선스 Python 재구현체로, OpenAI의 음성 인식 모델 Whisper를 기반으로 하며 추론 엔진 CTranslate2를 사용해 원본 구현보다 최대 4배 빠르게, 더 적은 메모리로 전사를 수행합니다.',
           },
           {
             type: 'plain-terms',
@@ -3187,7 +3187,7 @@ for segment in segments:
         items: [
           '2023년 3월 Guillaume Klein이 개발; 현재는 GitHub의 SYSTRAN에서 관리.',
           'MIT 라이선스 — 상업적 사용을 포함해 무료로 사용, 수정, 재배포 가능.',
-          '동일한 하드웨어에서 원본 openai-whisper 패키지 대비 약 4배 빠른 전사.',
+          '동일한 하드웨어에서 원본 openai-whisper 패키지 대비 최대 4배 빠른 전사.',
           'NVIDIA CUDA GPU(float16/int8)와 CPU(int8)를 연산 유형으로 지원.',
           '무음 구간을 자동으로 건너뛰는 내장 Silero VAD(음성 활동 감지) 필터.',
           '최신 안정 버전: v1.2.1, 2025년 10월 31일 공개.',
@@ -3206,7 +3206,7 @@ for segment in segments:
         content: [
           '**OpenAI는 2022년 9월 음성 인식 모델 Whisper를 공개했습니다.** PyTorch 기반으로 구축되어 Python 패키지(`openai-whisper`)로 배포된 오픈 웨이트 모델로, 실행은 간단하지만 기본적으로 추론 속도나 메모리 효율성에 최적화되어 있지는 않았습니다.',
           '**Guillaume Klein은 2023년 3월 faster-whisper를 개발**하여 [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) 저장소에 공개했습니다. Klein은 faster-whisper를 [CTranslate2](https://github.com/OpenNMT/CTranslate2) 위에 구축했는데, 이는 Transformer 모델을 위한 C++·Python 추론 엔진으로, 원래 기계 번역 프로젝트 OpenNMT의 일환으로 개발되었으며, 기계 번역 분야에서 오랜 역사를 가진 회사인 SYSTRAN이 오랫동안 투자해 온 프로젝트입니다. CTranslate2는 일반적인 PyTorch 추론이 기본적으로 적용하지 않는 맞춤형 CUDA 커널, INT8/FP16 양자화, 융합 연산을 제공합니다.',
-          '**개발 동기는 새로운 모델이 아니라 추론 효율성이었습니다.** faster-whisper는 Whisper 모델 아키텍처를 학습하거나 수정하지 않습니다 — OpenAI가 학습한 동일한 가중치를 CTranslate2 모델 형식으로 변환하여 불러온 뒤, 훨씬 더 최적화된 실행 경로를 통해 실행합니다. 프로젝트가 보고하는 결과는, 동일한 하드웨어에서 원본 openai-whisper 구현 대비 최대 약 4배 빠른 전사이며, int8 양자화를 통해 메모리 사용량도 낮고, 동등한 설정에서 측정 가능한 정확도 손실이 없습니다.',
+          '**개발 동기는 새로운 모델이 아니라 추론 효율성이었습니다.** faster-whisper는 Whisper 모델 아키텍처를 학습하거나 수정하지 않습니다 — OpenAI가 학습한 동일한 가중치를 CTranslate2 모델 형식으로 변환하여 불러온 뒤, 훨씬 더 최적화된 실행 경로를 통해 실행합니다. 프로젝트가 보고하는 결과는, 동일한 하드웨어에서 원본 openai-whisper 구현 대비 최대 4배 빠른 전사이며, int8 양자화를 통해 메모리 사용량도 낮고, 동등한 설정에서 측정 가능한 정확도 손실이 없습니다.',
           '**이 프로젝트는 가장 널리 사용되는 CTranslate2 기반 Whisper 래퍼로 성장했습니다.** 무음 오디오 구간을 자동으로 감지하고 건너뛰는 내장 Silero VAD 필터, 단어 수준 타임스탬프, 배치 추론 지원이 추가되었지만, 완전한 애플리케이션이 아니라 빠르고 통합하기 쉬운 라이브러리가 되는 데 계속 집중해 왔습니다. GitHub의 SYSTRAN 조직 아래에서 계속 관리되고 있으며, 릴리스는 새로운 CTranslate2 버전과 Whisper 모델 업데이트를 따라갑니다.',
         ],
         faqs: [
@@ -3377,7 +3377,7 @@ for segment in segments:
           },
           {
             q: 'faster-whisper는 원본 OpenAI Whisper보다 얼마나 빠릅니까?',
-            a: '이 프로젝트는 동일한 하드웨어에서 원본 openai-whisper 패키지 대비 최대 약 4배 빠른 전사를 보고하며, int8 양자화를 통해 메모리 사용량도 낮고, 동등한 설정에서 눈에 띄는 정확도 손실이 없습니다.',
+            a: '이 프로젝트는 동일한 하드웨어에서 원본 openai-whisper 패키지 대비 최대 4배 빠른 전사를 보고하며, int8 양자화를 통해 메모리 사용량도 낮고, 동등한 설정에서 눈에 띄는 정확도 손실이 없습니다.',
           },
           {
             q: 'faster-whisper와 whisper.cpp의 차이는 무엇입니까?',
@@ -3430,7 +3430,7 @@ for segment in segments:
         id: 'verdict',
         title: '결론',
         content:
-          'faster-whisper는 모델이 만들어내는 결과를 바꾸지 않으면서도, Python 개발자를 위해 OpenAI의 Whisper 모델을 눈에 띄게 더 빠르고 메모리 면에서 가볍게 만든다는 핵심 목표를 달성했습니다. CTranslate2 백엔드는 원본 구현 대비 약 4배의 처리량을 제공하고, 내장된 Silero VAD 필터는 무음이 포함된 실제 오디오에서 실질적으로 유용한 편의 기능이며, MIT 라이선스 덕분에 상업 제품에 안전하게 기반으로 삼을 수 있습니다. 무료이고 잘 유지보수되며, 주어진 모델 크기에서 원본 Whisper와 동일한 전사 품질을 제공합니다. 가장 강력한 선택이 아닌 경우는 Python이 필요 없거나 Apple Silicon에서 GPU 가속이 필요한 배포인데, 이 경우 PromptQuorum의 [직접 비교](/ko/power-local-llm/local-whisper-stt-comparison)가 보여주듯 whisper.cpp의 Metal 지원과 의존성 없는 바이너리가 우세합니다. NVIDIA GPU나 CPU에서 Python 음성 인식 파이프라인을 구축하며 Python 생태계를 벗어나지 않고 속도를 원하는 모든 사람에게, faster-whisper는 충분히 검증되고 비용이 들지 않는 좋은 출발점입니다.',
+          'faster-whisper는 모델이 만들어내는 결과를 바꾸지 않으면서도, Python 개발자를 위해 OpenAI의 Whisper 모델을 눈에 띄게 더 빠르고 메모리 면에서 가볍게 만든다는 핵심 목표를 달성했습니다. CTranslate2 백엔드는 원본 구현 대비 최대 4배의 처리량을 제공하고, 내장된 Silero VAD 필터는 무음이 포함된 실제 오디오에서 실질적으로 유용한 편의 기능이며, MIT 라이선스 덕분에 상업 제품에 안전하게 기반으로 삼을 수 있습니다. 무료이고 잘 유지보수되며, 주어진 모델 크기에서 원본 Whisper와 동일한 전사 품질을 제공합니다. 가장 강력한 선택이 아닌 경우는 Python이 필요 없거나 Apple Silicon에서 GPU 가속이 필요한 배포인데, 이 경우 PromptQuorum의 [직접 비교](/ko/power-local-llm/local-whisper-stt-comparison)가 보여주듯 whisper.cpp의 Metal 지원과 의존성 없는 바이너리가 우세합니다. NVIDIA GPU나 CPU에서 Python 음성 인식 파이프라인을 구축하며 Python 생태계를 벗어나지 않고 속도를 원하는 모든 사람에게, faster-whisper는 충분히 검증되고 비용이 들지 않는 좋은 출발점입니다.',
       },
       sources: {
         id: 'sources',
