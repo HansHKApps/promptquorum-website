@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'What the sources list': 'Prepaid tokens that never expire: 5,000 for €10 or 15,000 for €28, plus some free tokens to try; a 1024 x 1024 image costs about 5 tokens (about €0.01) and a live-mode image about 1 token',
           },
         ],
-        note: 'Figures as shown on the service page on 30 October 2026; actual token cost depends on resolution, strength and workflow and is shown in the plugin, and taxes were not checked.',
+        note: 'Figures as shown on the service page on 12 December 2026; actual token cost depends on resolution, strength and workflow and is shown in the plugin, and taxes were not checked.',
       },
       privacy: {
         id: 'privacy',
@@ -574,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Was die Quellen nennen': 'Vorausbezahlte Token ohne Ablauf: 5.000 für 10 € oder 15.000 für 28 €, dazu einige kostenlose Token zum Ausprobieren; ein Bild mit 1024 x 1024 kostet etwa 5 Token (etwa 0,01 €) und ein Bild im Live-Modus etwa 1 Token',
           },
         ],
-        note: 'Angaben laut Dienstseite am 30. Oktober 2026; die tatsächlichen Token-Kosten hängen von Auflösung, Stärke und Workflow ab und werden im Plugin angezeigt, Steuern wurden nicht geprüft.',
+        note: 'Angaben laut Dienstseite am 12. Dezember 2026; die tatsächlichen Token-Kosten hängen von Auflösung, Stärke und Workflow ab und werden im Plugin angezeigt, Steuern wurden nicht geprüft.',
       },
       privacy: {
         id: 'privacy',
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ce que citent les sources': 'Jetons prépayés sans expiration : 5 000 pour 10 € ou 15 000 pour 28 €, plus quelques jetons gratuits pour essayer ; une image de 1024 x 1024 coûte environ 5 jetons (environ 0,01 €) et une image en mode direct environ 1 jeton',
           },
         ],
-        note: 'Chiffres tels qu’affichés sur la page du service le 30 octobre 2026 ; le coût réel en jetons dépend de la résolution, de la force et du flux de travail et s’affiche dans le plugin ; les taxes n’ont pas été vérifiées.',
+        note: 'Chiffres tels qu’affichés sur la page du service le 12 décembre 2026 ; le coût réel en jetons dépend de la résolution, de la force et du flux de travail et s’affiche dans le plugin ; les taxes n’ont pas été vérifiées.',
       },
       privacy: {
         id: 'privacy',
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Qué indican las fuentes': 'Tokens prepagados que no caducan: 5,000 por €10 o 15,000 por €28, más algunos tokens gratis para probar; una imagen de 1024 x 1024 cuesta unos 5 tokens (unos €0.01) y una imagen en modo en vivo, cerca de 1 token',
           },
         ],
-        note: 'Cifras tal como aparecen en la página del servicio el 30 de octubre de 2026; el coste real en tokens depende de la resolución, la intensidad y el flujo de trabajo y se muestra en el plugin; no se comprobaron los impuestos.',
+        note: 'Cifras tal como aparecen en la página del servicio el 12 de diciembre de 2026; el coste real en tokens depende de la resolución, la intensidad y el flujo de trabajo y se muestra en el plugin; no se comprobaron los impuestos.',
       },
       privacy: {
         id: 'privacy',
@@ -1540,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '情報源の記載': '有効期限のない前払いトークン：5,000トークンが10ユーロ、15,000トークンが28ユーロ。お試し用の無料トークンもあります。1024 x 1024の画像は約5トークン（約0.01ユーロ）、ライブモードの画像は約1トークンです',
           },
         ],
-        note: '数値は2026年10月30日時点のサービスページの表記です。実際のトークン消費は解像度、強度、ワークフローで変わり、プラグイン上に表示されます。税は確認していません。',
+        note: '数値は2026年12月12日時点のサービスページの表記です。実際のトークン消費は解像度、強度、ワークフローで変わり、プラグイン上に表示されます。税は確認していません。',
       },
       privacy: {
         id: 'privacy',
@@ -1862,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '来源列出的内容': '永不过期的预付费代币：5,000 个 10 欧元，或 15,000 个 28 欧元，另有一些免费代币可试用；一张 1024 x 1024 的图像约需 5 个代币（约 0.01 欧元），实时模式的一张图像约 1 个代币',
           },
         ],
-        note: '数据为 2026 年 10 月 30 日服务页面所示；实际代币消耗取决于分辨率、强度和工作流程，并在插件中显示；税费未核实。',
+        note: '数据为 2026 年 12 月 12 日服务页面所示；实际代币消耗取决于分辨率、强度和工作流程，并在插件中显示；税费未核实。',
       },
       privacy: {
         id: 'privacy',
@@ -2184,7 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'O que as fontes listam': 'Tokens pré-pagos que não expiram: 5.000 por €10 ou 15.000 por €28, mais alguns tokens grátis para testar; uma imagem de 1024 x 1024 custa cerca de 5 tokens (cerca de €0,01) e uma imagem no modo ao vivo, cerca de 1 token',
           },
         ],
-        note: 'Valores conforme a página do serviço em 30 de outubro de 2026; o custo real em tokens depende de resolução, intensidade e fluxo de trabalho e aparece no plugin; impostos não foram verificados.',
+        note: 'Valores conforme a página do serviço em 12 de dezembro de 2026; o custo real em tokens depende de resolução, intensidade e fluxo de trabalho e aparece no plugin; impostos não foram verificados.',
       },
       privacy: {
         id: 'privacy',
@@ -2506,7 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ما تدرجه المصادر': 'رموز مدفوعة مسبقاً لا تنتهي صلاحيتها: 5,000 رمز مقابل €10 أو 15,000 مقابل €28، إضافة إلى بعض الرموز المجانية للتجربة؛ وتكلّف صورة 1024 x 1024 نحو 5 رموز (نحو €0.01) وصورة الوضع المباشر نحو رمز واحد',
           },
         ],
-        note: 'الأرقام كما تظهر في صفحة الخدمة في 30 أكتوبر 2026؛ وتعتمد تكلفة الرموز الفعلية على الدقة والقوة ومسار العمل وتظهر في الإضافة، ولم تُراجع الضرائب.',
+        note: 'الأرقام كما تظهر في صفحة الخدمة في 12 ديسمبر 2026؛ وتعتمد تكلفة الرموز الفعلية على الدقة والقوة ومسار العمل وتظهر في الإضافة، ولم تُراجع الضرائب.',
       },
       privacy: {
         id: 'privacy',
@@ -2828,7 +2828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '출처가 밝힌 내용': '만료되지 않는 선불 토큰: 5,000개에 €10 또는 15,000개에 €28이며, 체험용 무료 토큰이 약간 있습니다. 1024 x 1024 이미지 한 장은 약 5토큰(약 €0.01), 라이브 모드 이미지는 약 1토큰입니다',
           },
         ],
-        note: '수치는 2026년 10월 30일 서비스 페이지 기준입니다. 실제 토큰 비용은 해상도, 강도, 작업 흐름에 따라 달라지며 플러그인에 표시됩니다. 세금은 확인하지 않았습니다.',
+        note: '수치는 2026년 12월 12일 서비스 페이지 기준입니다. 실제 토큰 비용은 해상도, 강도, 작업 흐름에 따라 달라지며 플러그인에 표시됩니다. 세금은 확인하지 않았습니다.',
       },
       privacy: {
         id: 'privacy',
