@@ -54,7 +54,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/OpenWhispr/openwhispr/releases/latest',
   },
   verdict: 'Best for people who want one open-source app for dictation and meeting notes and will stay on local models when privacy matters; limited by cloud services and analytics that come with the paid plans and the mobile app, an Intel-Mac speaker-labelling gap, and accuracy, speed and compliance badges PromptQuorum could not check.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-23', // newest default-branch commit (GitHub API, read 2026-10-24); latest release v1.10.4 published 2026-10-22
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub newest activity (release v1.12.6 2026-12-11), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/OpenWhispr/openwhispr/commits/main',
 }
