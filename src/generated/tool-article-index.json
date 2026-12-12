@@ -59,6 +59,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-beginner-local-llm-models",
+        "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
+        "url": "/local-llms/best-beginner-local-llm-models",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
         "url": "/local-llms/best-local-llm-frontends",
@@ -67,17 +75,9 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "best-local-llms-2026",
-        "title": "Best Local LLMs in 2026: Qwen3.8-27B, Gemma 4, and Phi-4-mini Ranked",
-        "url": "/local-llms/best-local-llms-2026",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-code-review",
-        "title": "Local LLMs for Code Review in 2026: Models, Licences and Reported Scores",
-        "url": "/local-llms/best-local-llms-code-review",
+        "slug": "best-local-llm-stack-use-case",
+        "title": "Best Local LLM Stack by Use Case 2026: Writing, Coding, RAG, Agents",
+        "url": "/local-llms/best-local-llm-stack-use-case",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -191,6 +191,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-local-llm-stack-use-case",
+        "title": "Best Local LLM Stack by Use Case 2026: Writing, Coding, RAG, Agents",
+        "url": "/local-llms/best-local-llm-stack-use-case",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "double-local-llm-speed",
         "title": "How to Speed Up a Local LLM: Settings That Change Tokens per Second",
         "url": "/local-llms/double-local-llm-speed",
@@ -242,14 +250,6 @@
         "slug": "local-llm-setup-for-teams",
         "title": "Local LLM Server for Teams: Shared Setup, Access Control and Security",
         "url": "/local-llms/local-llm-setup-for-teams",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "open-webui-vs-sillytavern",
-        "title": "Open WebUI vs SillyTavern: Best Chat UI for Local LLMs",
-        "url": "/local-llms/open-webui-vs-sillytavern",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -4739,17 +4739,17 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "prompt-engineering-for-local-models",
-        "title": "Local LLM Prompt Engineering 2026: Templates & Sampling",
-        "url": "/local-llms/prompt-engineering-for-local-models",
+        "slug": "best-local-llm-stack-use-case",
+        "title": "Best Local LLM Stack by Use Case 2026: Writing, Coding, RAG, Agents",
+        "url": "/local-llms/best-local-llm-stack-use-case",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "cognee-review",
-        "title": "cognee Review: Open-Source Knowledge-Graph Memory for AI Agents",
-        "url": "/power-local-llm/cognee-review",
+        "cluster": "local-llms",
+        "slug": "prompt-engineering-for-local-models",
+        "title": "Local LLM Prompt Engineering 2026: Templates & Sampling",
+        "url": "/local-llms/prompt-engineering-for-local-models",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -5359,6 +5359,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voice-assistant-local-mobile-offline",
+        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
+        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-multimodal-pipeline-voice-vision-text",
         "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision, and Text Models Offline",
         "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
@@ -5379,14 +5387,6 @@
         "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
         "url": "/power-local-llm/build-local-voice-assistant-2026",
         "dateModified": "2026-11-09",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-whisper-stt-comparison",
-        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
-        "url": "/power-local-llm/local-whisper-stt-comparison",
-        "dateModified": "2026-11-02",
         "tier": "about"
       }
     ],
@@ -5499,6 +5499,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voice-assistant-local-mobile-offline",
+        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
+        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-multimodal-pipeline-voice-vision-text",
         "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision, and Text Models Offline",
         "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
@@ -5535,14 +5543,6 @@
         "title": "openai-edge-tts Review: A Free OpenAI-Compatible TTS Server",
         "url": "/power-local-llm/openai-edge-tts-review",
         "dateModified": "2026-09-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voice-assistant-local-mobile-offline",
-        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
-        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
-        "dateModified": "2026-08-29",
         "tier": "about"
       },
       {
@@ -6482,7 +6482,7 @@
         "slug": "voice-assistant-local-mobile-offline",
         "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
         "url": "/power-local-llm/voice-assistant-local-mobile-offline",
-        "dateModified": "2026-08-29",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -6517,6 +6517,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voice-assistant-local-mobile-offline",
+        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
+        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -6529,14 +6537,6 @@
         "title": "PAIOS Review: Offline Gemini Nano Chat for Android",
         "url": "/power-local-llm/paios-review",
         "dateModified": "2026-10-05",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voice-assistant-local-mobile-offline",
-        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
-        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
-        "dateModified": "2026-08-29",
         "tier": "about"
       },
       {
@@ -12047,6 +12047,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-beginner-local-llm-models",
+        "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
+        "url": "/local-llms/best-beginner-local-llm-models",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-llms-for-coding",
         "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
         "url": "/local-llms/best-local-llms-for-coding",
@@ -12066,14 +12074,6 @@
         "slug": "top-open-source-models-ollama",
         "title": "Ollama Latest Version 2026: v0.40.5 + Best Models by Use Case",
         "url": "/local-llms/top-open-source-models-ollama",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "airi-review",
-        "title": "AIRI Review: Open-Source AI Companion with Voice Chat and Game Integrations",
-        "url": "/power-local-llm/airi-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -12191,6 +12191,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-beginner-local-llm-models",
+        "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
+        "url": "/local-llms/best-beginner-local-llm-models",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
         "url": "/local-llms/best-local-llm-frontends",
@@ -12234,14 +12242,6 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-rag-on-your-pdfs-step-by-step",
-        "title": "Build Local RAG on Your PDFs in 30 Minutes (Ollama + AnythingLLM)",
-        "url": "/power-local-llm/local-rag-on-your-pdfs-step-by-step",
         "dateModified": "2026-12-11",
         "tier": "about"
       }

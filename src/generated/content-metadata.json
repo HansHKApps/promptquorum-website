@@ -181,7 +181,7 @@
       ]
     },
     "best-beginner-local-llm-models": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-11",
       "lastFactChecked": "2026-08-28",
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1987,7 +1987,7 @@
       ]
     },
     "best-local-llm-stack-use-case": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -6830,7 +6830,7 @@
       ]
     },
     "voice-assistant-local-mobile-offline": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -16068,7 +16068,7 @@
       "images": []
     },
     "qwenCoderVsDeepseekCoder": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16761,7 +16761,7 @@
       "images": []
     },
     "chinesePromptingVsEnglishPrompting": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -16950,7 +16950,7 @@
       "images": []
     },
     "bestJapaneseLanguageModelsLocal": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-27",
       "hasSections": true,
@@ -17373,7 +17373,7 @@
       "images": []
     },
     "bestKoreanLanguageModelsLocal": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -18622,7 +18622,7 @@
       "images": []
     },
     "best-local-llm-models-smart-home": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
