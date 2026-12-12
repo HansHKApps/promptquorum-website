@@ -577,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Is a local LLM faster than a cloud API?",
-              "a": "Usually not on ordinary hardware. As estimates, a 7B model runs at 10–25 tokens/sec on a CPU and a cloud API at 80–150 tokens/sec. A fast GPU such as an RTX 4090 (about $2,000–$2,600 used) can match it with small models."
+              "a": "Usually not on ordinary hardware. As estimates, a 7B model runs at 10–25 tokens/sec on a CPU and a cloud API at 80–150 tokens/sec. A fast GPU such as an RTX 4090 (about $2,575–3,010 used) can match it with small models."
             },
             {
               "q": "Is running a local LLM cheaper than paying for an API?",
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "¿Un LLM local es más rápido que una API en la nube?",
-              "a": "En hardware corriente normalmente no. Como estimación, 10–25 tokens/s para un 7B en CPU y 80–150 tokens/s en la nube. Una GPU rápida como la RTX 4090 (unos $2,000–$2,600 de segunda mano) puede igualarla con modelos pequeños."
+              "a": "En hardware corriente normalmente no. Como estimación, 10–25 tokens/s para un 7B en CPU y 80–150 tokens/s en la nube. Una GPU rápida como la RTX 4090 (unos $2,575–3,010 de segunda mano) puede igualarla con modelos pequeños."
             },
             {
               "q": "¿Sale más barato un LLM local que pagar una API?",
@@ -1937,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "هل النموذج المحلي أسرع من الواجهة السحابية؟",
-              "a": "ليس عادةً على العتاد العادي. تقديريًا 10–25 رمزًا/ثانية لنموذج 7B على المعالج و80–150 في السحابة. وقد تجاريها بطاقة سريعة مثل RTX 4090 (نحو $2,000–$2,600 مستعملة) مع النماذج الصغيرة."
+              "a": "ليس عادةً على العتاد العادي. تقديريًا 10–25 رمزًا/ثانية لنموذج 7B على المعالج و80–150 في السحابة. وقد تجاريها بطاقة سريعة مثل RTX 4090 (نحو $2,575–3,010 مستعملة) مع النماذج الصغيرة."
             },
             {
               "q": "هل النموذج المحلي أرخص من الدفع لواجهة API؟",
@@ -2611,7 +2611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Um LLM local é mais rápido que uma API na nuvem?",
-              "a": "Em hardware comum, normalmente não. Como estimativa, 10–25 tokens/s para um 7B em CPU e 80–150 tokens/s na nuvem. Uma GPU rápida como a RTX 4090 (cerca de $2,000–$2,600 usada) pode empatar com modelos pequenos."
+              "a": "Em hardware comum, normalmente não. Como estimativa, 10–25 tokens/s para um 7B em CPU e 80–150 tokens/s na nuvem. Uma GPU rápida como a RTX 4090 (cerca de $2,575–3,010 usada) pode empatar com modelos pequenos."
             },
             {
               "q": "Rodar um LLM local é mais barato que pagar uma API?",
@@ -5366,7 +5366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "本地LLM比云端API快吗？",
-              "a": "普通硬件上通常不快。估计值：7B模型在CPU上每秒10–25个token，云端80–150个。RTX 4090（二手约$2,000–$2,600）这类高速GPU运行小模型时可以持平。"
+              "a": "普通硬件上通常不快。估计值：7B模型在CPU上每秒10–25个token，云端80–150个。RTX 4090（二手约$2,575–3,010）这类高速GPU运行小模型时可以持平。"
             },
             {
               "q": "运行本地LLM比付API费用便宜吗？",
@@ -6046,7 +6046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "로컬 LLM이 클라우드 API보다 빠릅니까?",
-              "a": "일반 하드웨어에서는 대개 그렇지 않습니다. 추정치로 7B 모델은 CPU에서 초당 10–25토큰, 클라우드는 80–150토큰입니다. RTX 4090(중고 약 $2,000–$2,600) 같은 빠른 GPU는 소형 모델에서 비슷해질 수 있습니다."
+              "a": "일반 하드웨어에서는 대개 그렇지 않습니다. 추정치로 7B 모델은 CPU에서 초당 10–25토큰, 클라우드는 80–150토큰입니다. RTX 4090(중고 약 $2,575–3,010) 같은 빠른 GPU는 소형 모델에서 비슷해질 수 있습니다."
             },
             {
               "q": "로컬 LLM이 API 요금보다 저렴합니까?",
