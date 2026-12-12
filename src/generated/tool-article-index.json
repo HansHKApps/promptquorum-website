@@ -67,17 +67,17 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "small-local-llm-models",
-        "title": "Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally",
-        "url": "/local-llms/small-local-llm-models",
+        "slug": "multimodal-local-llms",
+        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
+        "url": "/local-llms/multimodal-local-llms",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
         "cluster": "local-llms",
-        "slug": "top-open-source-models-ollama",
-        "title": "Ollama Latest Version 2026: v0.40.22 + Best Models by Use Case",
-        "url": "/local-llms/top-open-source-models-ollama",
+        "slug": "small-local-llm-models",
+        "title": "Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally",
+        "url": "/local-llms/small-local-llm-models",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -4114,6 +4114,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-whisper-stt-comparison",
+        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
+        "url": "/power-local-llm/local-whisper-stt-comparison",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-rag-tools",
         "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
@@ -4150,14 +4158,6 @@
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
-        "dateModified": "2026-11-02",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-whisper-stt-comparison",
-        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
-        "url": "/power-local-llm/local-whisper-stt-comparison",
         "dateModified": "2026-11-02",
         "tier": "mentioned"
       },
@@ -5327,6 +5327,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-whisper-stt-comparison",
+        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
+        "url": "/power-local-llm/local-whisper-stt-comparison",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "funclip-review",
         "title": "FunClip Review: Self-Hosted AI Video Clipping With FunASR",
         "url": "/power-local-llm/funclip-review",
@@ -5380,14 +5388,6 @@
         "url": "/power-local-llm/voice-assistant-local-mobile-offline",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-multimodal-pipeline-voice-vision-text",
-        "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision, and Text Models Offline",
-        "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
-        "dateModified": "2026-11-20",
-        "tier": "about"
       }
     ],
     "totalCount": 35,
@@ -5400,6 +5400,14 @@
         "slug": "faster-whisper-review",
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-whisper-stt-comparison",
+        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
+        "url": "/power-local-llm/local-whisper-stt-comparison",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
@@ -5433,14 +5441,6 @@
         "title": "Sablate Review: Subtitles and Burn-In for Windows and Mac",
         "url": "/power-local-llm/sablate-review",
         "dateModified": "2026-11-07",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-whisper-stt-comparison",
-        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
-        "url": "/power-local-llm/local-whisper-stt-comparison",
-        "dateModified": "2026-11-02",
         "tier": "about"
       },
       {
@@ -5910,19 +5910,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "multimodal-local-llms",
+        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
+        "url": "/local-llms/multimodal-local-llms",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-vision-models-llava-ollama-2026",
         "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
         "url": "/power-local-llm/local-vision-models-llava-ollama-2026",
         "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "multimodal-local-llms",
-        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
-        "url": "/local-llms/multimodal-local-llms",
-        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -12071,9 +12071,9 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "top-open-source-models-ollama",
-        "title": "Ollama Latest Version 2026: v0.40.22 + Best Models by Use Case",
-        "url": "/local-llms/top-open-source-models-ollama",
+        "slug": "multimodal-local-llms",
+        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
+        "url": "/local-llms/multimodal-local-llms",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
