@@ -17,3 +17,296 @@
 - Qual é a versão mais recente do Home Assistant?
 - A versão mais recente do Home Assistant no GitHub é a 2026.12.2, publicada em 10 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/home-assistant/core/releases/tag/2026.12.2) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão.
 - 根据项目的[Releases页面](https://github.com/home-assistant/core/releases/tag/2026.12.2)，Home Assistant在GitHub上的最新版本为2026.12.2，发布于2026年12月10日（2026年12月12日核对）。PromptQuorum未测试此版本。
+
+## 2026-12-12 (vs origin/main)
+- Alexa: easiest start, broad voice device support
+- These three are the common smart home choices. Alexa and Google Home are the easiest to set up but run through company clouds. Home Assistant takes more effort but can keep control local and private — and it can even tie Alexa and Google in if you want.
+- Amazon Alexa: easiest start, broad voice and device support, cloud-first
+- Home Assistant can run local AI (Ollama + voice) on your own hardware
+- **Amazon Alexa:** broad device and voice-skill support, easiest start, cloud-first.
+- Triggers, conditions, actions
+- Starters, conditions, actions; script editor
+- **Automations:** both build rules from a starting event, optional conditions and actions. Home Assistant documents them in its [automation docs](https://www.home-assistant.io/docs/automation/); the Google Home app has a standard editor and a script editor ([Google Home Help](https://support.google.c
+- **Use both:** Home Assistant can expose its devices to Google Home through Home Assistant Link (formerly Home Assistant Cloud), a paid subscription after a 30-day trial, or through a manual setup that needs an externally reachable instance. Both routes depend on the internet ([Google Assistant integ
+- **Home Assistant bridges both:** it connects to Alexa through a Smart Home Skill or Home Assistant Link (formerly Home Assistant Cloud) ([Alexa integration](https://www.home-assistant.io/integrations/alexa/)), so you can keep either voice assistant while moving control local.
+- **Home Assistant wins on privacy because control, voice, and AI can all run locally and analytics are opt-in.** Choose it if privacy is your top priority.
+- With local Assist and a local LLM, voice commands are processed on your own hardware — see [smart home privacy risks](/smart-home/smart-home-privacy-risks).
+- Use Alexa for the large voice-skill ecosystem.
+- **Private AI:** Home Assistant with a local LLM.
+- Home Assistant is the most private because control, voice, and AI can run locally on your own hardware and analytics are opt-in. Alexa and Google Home are cloud-first and send usage and voice data to vendor servers.
+- Yes. Home Assistant can expose devices to Google Home through Home Assistant Link (formerly Home Assistant Cloud), a paid subscription after a 30-day free trial, or through a manual setup that needs an externally reachable instance. Both routes depend on an internet connection.
+- Google is replacing Google Assistant with Gemini for Home on its speakers and displays. The rollout is in early access in select languages and countries, and once a home switches it cannot switch back. Some features, such as Gemini Live, require Google Home Premium. Google’s availability list marks 
+- What is the difference between Alexa+ and Gemini for Home?
+- Alexa+ is Amazon’s generative AI assistant and Gemini for Home is Google’s; both process requests in the cloud. Amazon [lists Alexa+](https://aboutamazon.com/news/devices/alexa-plus-international-launch) for the US, Canada, Mexico, Brazil, the UK, Germany, Austria, France, Italy, Spain, India, Austr
+- Can I keep my smart home devices if I switch from Alexa to Google Home?
+- Matter devices can be kept: [Google documents Matter Multi-Admin](https://support.google.com/googlenest/answer/13127223), which lets one device work in several Matter apps such as Google Home and Amazon Alexa at the same time. Other devices need their maker’s own Google Home integration, so check ea
+- Which languages do the voice assistants support?
+- English is covered by Google Assistant speakers, Gemini for Home early access and Alexa. For Korean, [Google lists Assistant support on speakers](https://support.google.com/googlenest/answer/7550584) in South Korea and [Gemini for Home Korean](https://support.google.com/googlehome/answer/16618650) a
+- The latest release on GitHub is [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2), published on 10 December 2026. The project’s [security alert](https://www.home-assistant.io/latest-security-alert) asks users to update to 2026.12.2 or later. PromptQuorum has n
+- Home Assistant, because control, voice, and AI can run locally and analytics are opt-in. Alexa and Google Home are cloud-first and send usage and voice data to vendor servers.
+- Yes. Home Assistant can expose devices to Google Home through Home Assistant Link (formerly Home Assistant Cloud), a paid subscription after a 30-day free trial, or through a manual setup that needs an externally reachable instance. Both routes depend on an internet connection.
+- Google is replacing Google Assistant with Gemini for Home on its speakers and displays. The rollout is in early access in select languages and countries, and once a home switches it cannot switch back. Some features, such as Gemini Live, require Google Home Premium. Google’s availability list marks 
+- What is the difference between Alexa+ and Gemini for Home?
+- Alexa+ is Amazon’s generative AI assistant and Gemini for Home is Google’s; both process requests in the cloud. Amazon lists Alexa+ for the US, Canada, Mexico, Brazil, the UK, Germany, Austria, France, Italy, Spain, India, Australia and Japan, several of them in Early Access, and includes it with Pr
+- Can I keep my smart home devices if I switch from Alexa to Google Home?
+- Matter devices can be kept: Google documents Matter Multi-Admin, which lets one device work in several Matter apps such as Google Home and Amazon Alexa at the same time. Other devices need their maker’s own Google Home integration, so check each brand before you switch. Routines and automations have
+- Which languages do the voice assistants support?
+- English is covered by Google Assistant speakers, Gemini for Home early access and Alexa. For Korean, Google lists Assistant support on speakers in South Korea and Gemini for Home Korean as coming in December, while Amazon’s developer documentation lists no Korean Alexa locale.
+- The latest release on GitHub is Home Assistant 2026.12.2, published on 10 December 2026. The project’s security alert asks users to update to 2026.12.2 or later. PromptQuorum has not tested this version.
+- Alexa: أسهل بداية، دعم واسع لأجهزة الصوت
+- هذه الخيارات الثلاثة هي الأكثر شيوعًا للمنزل الذكي. Alexa وGoogle Home هما الأسهل في الإعداد لكنهما يعملان عبر سحابات الشركات. يستلزم Home Assistant جهدًا أكبر لكنه يمكنه إبقاء التحكم محليًا وخاصًا — ويستطيع حتى ربط Alexa وGoogle إذا أردت.
+- Amazon Alexa: أسهل بداية، دعم واسع للصوت والأجهزة، سحابة أولًا
+- يستطيع Home Assistant تشغيل ذكاء اصطناعي محلي (Ollama + صوت) على جهازك الخاص
+- **Amazon Alexa:** دعم واسع للأجهزة ومهارات الصوت، أسهل بداية، سحابة أولًا.
+- بوادئ وشروط وإجراءات، ومحرر نصوص برمجية
+- **الأتمتة:** يبني الاثنان القواعد من حدث بادئ وشروط اختيارية وإجراءات. يشرحها Home Assistant في [توثيق الأتمتة](https://www.home-assistant.io/docs/automation/)، ويوفّر تطبيق Google Home محررًا قياسيًا ومحرر نصوص برمجية ([مساعدة Google Home](https://support.google.com/googlehome/answer/16214649)).
+- **استخدام الاثنين معًا:** يستطيع Home Assistant عرض أجهزته على Google Home عبر Home Assistant Link، وهو Home Assistant Cloud سابقًا (مدفوع بعد تجربة مدتها 30 يومًا) أو عبر إعداد يدوي يتطلب نسخة يمكن الوصول إليها من الخارج. وكلا الطريقتين تعتمد على الإنترنت ([تكامل مساعد Google](https://www.home-assi
+- **Home Assistant يربط الاثنين:** يتصل بـ Alexa عبر مهارة المنزل الذكي أو Home Assistant Link، وهو Home Assistant Cloud سابقًا ([تكامل Alexa](https://www.home-assistant.io/integrations/alexa/))، فتحتفظ بأي مساعد صوتي مع نقل التحكم إلى الوضع المحلي.
+- **يفوز Home Assistant بالخصوصية لأن التحكم والصوت والذكاء الاصطناعي يمكن أن تعمل جميعها محليًا، والتحليلات اختيارية.** اختره إذا كانت الخصوصية أولويتك القصوى.
+- مع Assist المحلي ونموذج LLM محلي تُعالَج الأوامر الصوتية على جهازك الخاص — راجع [مخاطر خصوصية المنزل الذكي](/ar/smart-home/smart-home-privacy-risks).
+- استخدم Alexa للحصول على نظام بيئي كبير لمهارات الصوت.
+- **ذكاء اصطناعي خاص:** Home Assistant مع نموذج LLM محلي.
+- Home Assistant هو الأكثر خصوصية لأن التحكم والصوت والذكاء الاصطناعي يمكن أن تعمل محليًا على جهازك الخاص، والتحليلات اختيارية. Alexa وGoogle Home سحابيان أولًا ويرسلان بيانات الاستخدام والصوت إلى خوادم الشركة.
+- نعم. يستطيع Home Assistant عرض الأجهزة على Google Home عبر Home Assistant Link، وهو Home Assistant Cloud سابقًا (مدفوع بعد تجربة مجانية مدتها 30 يومًا) أو عبر إعداد يدوي يتطلب نسخة يمكن الوصول إليها من الخارج. وكلتا الطريقتين تحتاج إلى اتصال بالإنترنت.
+- تستبدل Google مساعد Google بـ Gemini for Home على مكبراتها وشاشاتها. الطرح في مرحلة الوصول المبكر في لغات ودول مختارة، ولا يمكن للمنزل الذي ينتقل العودة. وتتطلب بعض الميزات، مثل Gemini Live، اشتراك Google Home Premium. وتشير قائمة التوفر لدى Google إلى أن البرازيل وكولومبيا والهند وسنغافورة وكوريا ا
+- ما الفرق بين Alexa+ وGemini for Home؟
+- ‏Alexa+ مساعد الذكاء الاصطناعي التوليدي من Amazon، وGemini for Home من Google، وكلاهما يعالج الطلبات في السحابة. [تذكر Amazon توفر Alexa+](https://aboutamazon.com/news/devices/alexa-plus-international-launch) في الولايات المتحدة وكندا والمكسيك والبرازيل وبريطانيا وألمانيا والنمسا وفرنسا وإيطاليا وإس
+- هل أحتفظ بأجهزتي إذا انتقلت من Alexa إلى Google Home؟
+- أجهزة Matter يمكن الاحتفاظ بها: [توثّق Google ميزة Matter Multi-Admin](https://support.google.com/googlenest/answer/13127223) التي تتيح استخدام الجهاز في عدة تطبيقات Matter مثل Google Home وAmazon Alexa في الوقت نفسه. أما الأجهزة الأخرى فتحتاج إلى تكامل الشركة المصنّعة مع Google Home، فتحقق من كل عل
+- ما اللغات التي تدعمها المساعدات الصوتية؟
+- بالنسبة إلى العربية، يذكر [توثيق مطوري Amazon](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-languages.html) لغة Alexa العربية (السعودية)، بينما لا تظهر العربية في [لغات مكبرات Google](https://support.google.com/googlenest/answer/7550584) ولا في [قائمة Gemini
+- أحدث إصدار على GitHub هو [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2)، وقد نُشر في 10 ديسمبر 2026. ويطلب [التنبيه الأمني](https://www.home-assistant.io/latest-security-alert) للمشروع التحديث إلى 2026.12.2 أو أحدث. لم تختبر PromptQuorum هذا الإصدار.
+- Home Assistant، لأن التحكم والصوت والذكاء الاصطناعي يمكن أن تعمل محليًا، والتحليلات اختيارية. Alexa وGoogle Home سحابيان أولًا ويرسلان بيانات الاستخدام والصوت إلى خوادم الشركة.
+- نعم. يستطيع Home Assistant عرض الأجهزة على Google Home عبر Home Assistant Link، وهو Home Assistant Cloud سابقًا (مدفوع بعد تجربة مجانية مدتها 30 يومًا) أو عبر إعداد يدوي يتطلب نسخة يمكن الوصول إليها من الخارج. وكلتا الطريقتين تحتاج إلى اتصال بالإنترنت.
+- تستبدل Google مساعد Google بـ Gemini for Home على مكبراتها وشاشاتها. الطرح في مرحلة الوصول المبكر في لغات ودول مختارة، ولا يمكن للمنزل الذي ينتقل العودة. وتتطلب بعض الميزات، مثل Gemini Live، اشتراك Google Home Premium. وتشير قائمة التوفر لدى Google إلى أن البرازيل وكولومبيا والهند وسنغافورة وكوريا ا
+- ما الفرق بين Alexa+ وGemini for Home؟
+- ‏Alexa+ مساعد الذكاء الاصطناعي التوليدي من Amazon، وGemini for Home من Google، وكلاهما يعالج الطلبات في السحابة. تذكر Amazon توفر Alexa+ في الولايات المتحدة وكندا والمكسيك والبرازيل وبريطانيا وألمانيا والنمسا وفرنسا وإيطاليا وإسبانيا والهند وأستراليا واليابان، وبعضها وصول مبكر، وهو مشمول في Prime. و
+- هل أحتفظ بأجهزتي إذا انتقلت من Alexa إلى Google Home؟
+- أجهزة Matter يمكن الاحتفاظ بها: توثّق Google ميزة Matter Multi-Admin التي تتيح استخدام الجهاز في عدة تطبيقات Matter مثل Google Home وAmazon Alexa في الوقت نفسه. أما الأجهزة الأخرى فتحتاج إلى تكامل الشركة المصنّعة مع Google Home، فتحقق من كل علامة قبل الانتقال. وتُنشأ الروتينات والأتمتة من جديد.
+- ما اللغات التي تدعمها المساعدات الصوتية؟
+- بالنسبة إلى العربية، يذكر توثيق مطوري Amazon لغة Alexa العربية (السعودية)، بينما لا تظهر العربية في لغات مكبرات Google ولا في قائمة Gemini for Home. وبالنسبة إلى الكورية، يدعمها مساعد Google على المكبرات في كوريا الجنوبية، وGemini for Home بالكورية مقرر في ديسمبر، ولا يذكر توثيق Amazon لغة كورية لـ 
+- أحدث إصدار على GitHub هو Home Assistant 2026.12.2، وقد نُشر في 10 ديسمبر 2026. ويطلب التنبيه الأمني للمشروع التحديث إلى 2026.12.2 أو أحدث. لم تختبر PromptQuorum هذا الإصدار.
+- Alexa: einfachster Start, breite Sprachgeräteunterstützung
+- Diese drei sind die üblichen Smart-Home-Wahlen. Alexa und Google Home sind am einfachsten einzurichten, laufen aber über Firmen-Clouds. Home Assistant braucht mehr Aufwand, kann die Steuerung aber lokal und privat halten – und kann Alexa und Google bei Bedarf sogar einbinden.
+- Amazon Alexa: einfachster Start, breite Sprach- und Geräteunterstützung, Cloud-zuerst
+- Home Assistant kann lokale KI (Ollama + Sprache) auf Ihrer eigenen Hardware betreiben
+- **Amazon Alexa:** breite Geräte- und Sprach-Skill-Unterstützung, einfachster Start, Cloud-zuerst.
+- Auslöser, Bedingungen, Aktionen
+- Starter, Bedingungen, Aktionen; Skripteditor
+- **Automationen:** Beide bauen Regeln aus einem Auslöser, optionalen Bedingungen und Aktionen. Home Assistant beschreibt sie in der [Automations-Dokumentation](https://www.home-assistant.io/docs/automation/); die Google-Home-App hat einen Standard- und einen Skripteditor ([Google-Home-Hilfe](https://
+- **Beides nutzen:** Home Assistant kann seine Geräte über Home Assistant Link, früher Home Assistant Cloud (kostenpflichtig nach 30 Tagen Testzeit) oder per manueller Einrichtung mit extern erreichbarer Instanz an Google Home weitergeben. Beide Wege brauchen das Internet ([Google-Assistant-Integratio
+- **Home Assistant verbindet beide:** Es koppelt sich über einen Smart-Home-Skill oder Home Assistant Link (früher Home Assistant Cloud) mit Alexa ([Alexa-Integration](https://www.home-assistant.io/integrations/alexa/)), sodass Sie einen der Sprachassistenten behalten und die Steuerung trotzdem lokal 
+- **Home Assistant gewinnt beim Datenschutz, weil Steuerung, Sprache und KI alle lokal laufen können und Analysen nur mit Zustimmung gesendet werden.** Wählen Sie es, wenn Datenschutz Ihre oberste Priorität ist.
+- Mit lokalem Assist und lokalem LLM werden Sprachbefehle auf Ihrer eigenen Hardware verarbeitet – siehe [Smart-Home-Datenschutzrisiken](/de/smart-home/smart-home-privacy-risks).
+- Nutzen Sie Alexa für ein großes Sprach-Skill-Ökosystem.
+- **Private KI:** Home Assistant mit einem lokalen LLM.
+- Home Assistant ist am privatesten, weil Steuerung, Sprache und KI lokal auf Ihrer eigenen Hardware laufen können und Analysen nur mit Zustimmung gesendet werden. Alexa und Google Home sind cloud-zuerst und senden Nutzungs- und Sprachdaten an Hersteller-Server.
+- Ja. Home Assistant kann Geräte über Home Assistant Link, früher Home Assistant Cloud (kostenpflichtig nach 30 Tagen Testzeit) oder per manueller Einrichtung mit extern erreichbarer Instanz an Google Home weitergeben. Beide Wege brauchen eine Internetverbindung.
+- Google ersetzt Google Assistant auf seinen Lautsprechern und Displays durch Gemini for Home. Die Einführung läuft als Early Access in ausgewählten Sprachen und Ländern; ein einmal umgestelltes Zuhause kann nicht zurückwechseln. Manche Funktionen wie Gemini Live erfordern Google Home Premium. Googles
+- Was ist der Unterschied zwischen Alexa+ und Gemini for Home?
+- Alexa+ ist Amazons generativer KI-Assistent, Gemini for Home der von Google; beide verarbeiten Anfragen in der Cloud. Amazon [führt Alexa+](https://aboutamazon.com/news/devices/alexa-plus-international-launch) für die USA, Kanada, Mexiko, Brasilien, Großbritannien, Deutschland, Österreich, Frankreic
+- Kann ich meine Smart-Home-Geräte behalten, wenn ich von Alexa zu Google Home wechsle?
+- Matter-Geräte können Sie behalten: [Google dokumentiert Matter Multi-Admin](https://support.google.com/googlenest/answer/13127223), womit ein Gerät gleichzeitig in mehreren Matter-Apps wie Google Home und Amazon Alexa funktioniert. Andere Geräte benötigen eine eigene Google-Home-Anbindung des Herste
+- Welche Sprachen unterstützen die Sprachassistenten?
+- Deutsch wird von Google-Assistant-Lautsprechern, vom Gemini-for-Home-Early-Access und von Alexa unterstützt. Für Koreanisch [führt Google Assistant-Unterstützung auf Lautsprechern](https://support.google.com/googlenest/answer/7550584) in Südkorea an und [Koreanisch für Gemini for Home](https://suppo
+- Die neueste Version auf GitHub ist [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2), veröffentlicht am 10. Dezember 2026. Die [Sicherheitswarnung](https://www.home-assistant.io/latest-security-alert) des Projekts fordert zum Update auf 2026.12.2 oder neuer au
+- Home Assistant, weil Steuerung, Sprache und KI lokal laufen können und Analysen nur mit Zustimmung gesendet werden. Alexa und Google Home sind cloud-zuerst und senden Nutzungs- und Sprachdaten an Hersteller-Server.
+- Ja. Home Assistant kann Geräte über Home Assistant Link, früher Home Assistant Cloud (kostenpflichtig nach 30 Tagen Testzeit) oder per manueller Einrichtung mit extern erreichbarer Instanz an Google Home weitergeben. Beide Wege brauchen eine Internetverbindung.
+- Google ersetzt Google Assistant auf seinen Lautsprechern und Displays durch Gemini for Home. Die Einführung läuft als Early Access in ausgewählten Sprachen und Ländern; ein einmal umgestelltes Zuhause kann nicht zurückwechseln. Manche Funktionen wie Gemini Live erfordern Google Home Premium. Googles
+- Was ist der Unterschied zwischen Alexa+ und Gemini for Home?
+- Alexa+ ist Amazons generativer KI-Assistent, Gemini for Home der von Google; beide verarbeiten Anfragen in der Cloud. Amazon führt Alexa+ für die USA, Kanada, Mexiko, Brasilien, Großbritannien, Deutschland, Österreich, Frankreich, Italien, Spanien, Indien, Australien und Japan, teils als Early Acces
+- Kann ich meine Smart-Home-Geräte behalten, wenn ich von Alexa zu Google Home wechsle?
+- Matter-Geräte können Sie behalten: Google dokumentiert Matter Multi-Admin, womit ein Gerät gleichzeitig in mehreren Matter-Apps wie Google Home und Amazon Alexa funktioniert. Andere Geräte benötigen eine eigene Google-Home-Anbindung des Herstellers – prüfen Sie jede Marke vor dem Wechsel. Routinen u
+- Welche Sprachen unterstützen die Sprachassistenten?
+- Deutsch wird von Google-Assistant-Lautsprechern, vom Gemini-for-Home-Early-Access und von Alexa unterstützt. Für Koreanisch führt Google Assistant-Unterstützung auf Lautsprechern in Südkorea an und Koreanisch für Gemini for Home als „ab Dezember“, während Amazons Entwicklerdokumentation keine korean
+- Die neueste Version auf GitHub ist Home Assistant 2026.12.2, veröffentlicht am 10. Dezember 2026. Die Sicherheitswarnung des Projekts fordert zum Update auf 2026.12.2 oder neuer auf. PromptQuorum hat diese Version nicht getestet.
+- Alexa: el arranque más fácil, amplio soporte de voz
+- Estas tres son las opciones comunes de smart home. Alexa y Google Home son las más fáciles de configurar pero funcionan por las nubes de las empresas. Home Assistant requiere más esfuerzo pero puede mantener el control local y privado, y hasta puede integrar Alexa y Google si quieres.
+- Amazon Alexa: el arranque más fácil, amplio soporte de voz y dispositivos, nube-primero
+- Home Assistant puede ejecutar IA local (Ollama + voz) en tu propio hardware
+- **Amazon Alexa:** amplio soporte de dispositivos y skills de voz, arranque más fácil, nube-primero.
+- Disparadores, condiciones y acciones
+- Iniciadores, condiciones, acciones; editor de scripts
+- **Automatizaciones:** ambos crean reglas con un evento inicial, condiciones opcionales y acciones. Home Assistant las describe en su [documentación de automatizaciones](https://www.home-assistant.io/docs/automation/); la app Google Home tiene un editor estándar y un editor de scripts ([Ayuda de Goog
+- **Usar ambos:** Home Assistant puede exponer sus dispositivos a Google Home mediante Home Assistant Link, antes Home Assistant Cloud (de pago tras 30 días de prueba) o con una configuración manual que exige una instancia accesible desde fuera. Ambas vías dependen de internet ([integración con Google
+- **Home Assistant conecta ambos:** se enlaza con Alexa mediante una Smart Home Skill o Home Assistant Link, antes Home Assistant Cloud ([integración con Alexa](https://www.home-assistant.io/integrations/alexa/)), así puedes conservar cualquiera de los asistentes de voz y llevar el control a local.
+- **Home Assistant gana en privacidad porque el control, la voz y la IA pueden correr en local y las analíticas son opcionales.** Elígelo si la privacidad es tu máxima prioridad.
+- Con Assist local y un LLM local, los comandos de voz se procesan en tu propio hardware — consulta [riesgos de privacidad del smart home](/es/smart-home/smart-home-privacy-risks).
+- Usa Alexa para un gran ecosistema de skills de voz.
+- **IA privada:** Home Assistant con un LLM local.
+- Home Assistant es el más privado porque el control, la voz y la IA pueden correr en local en tu propio hardware y las analíticas son opcionales. Alexa y Google Home son nube-primero y envían datos de uso y voz a servidores del fabricante.
+- Sí. Home Assistant puede exponer dispositivos a Google Home mediante Home Assistant Link, antes Home Assistant Cloud (de pago tras 30 días de prueba) o con una configuración manual que exige una instancia accesible desde fuera. Ambas vías necesitan conexión a internet.
+- Google está sustituyendo Google Assistant por Gemini for Home en sus altavoces y pantallas. El despliegue está en acceso anticipado en algunos idiomas y países, y un hogar que cambia no puede volver atrás. Algunas funciones, como Gemini Live, requieren Google Home Premium. La lista de disponibilidad
+- ¿Qué diferencia hay entre Alexa+ y Gemini for Home?
+- Alexa+ es el asistente de IA generativa de Amazon y Gemini for Home el de Google; ambos procesan las peticiones en la nube. Amazon [ofrece Alexa+](https://aboutamazon.com/news/devices/alexa-plus-international-launch) en EE. UU., Canadá, México, Brasil, Reino Unido, Alemania, Austria, Francia, Italia
+- ¿Puedo conservar mis dispositivos si paso de Alexa a Google Home?
+- Los dispositivos Matter se conservan: [Google documenta Matter Multi-Admin](https://support.google.com/googlenest/answer/13127223), que permite usar un dispositivo a la vez en varias apps Matter como Google Home y Amazon Alexa. Los demás necesitan la integración propia del fabricante con Google Home
+- ¿Qué idiomas admiten los asistentes de voz?
+- El español está disponible en altavoces con Google Assistant, en el acceso anticipado de Gemini for Home y en Alexa. En coreano, [Google indica soporte de Assistant en altavoces](https://support.google.com/googlenest/answer/7550584) en Corea del Sur y [Gemini for Home en coreano](https://support.goo
+- La última versión en GitHub es [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2), publicada el 10 de diciembre de 2026. La [alerta de seguridad](https://www.home-assistant.io/latest-security-alert) del proyecto pide actualizar a la 2026.12.2 o posterior. Promp
+- Home Assistant, porque el control, la voz y la IA pueden correr en local en tu propio hardware y las analíticas son opcionales. Alexa y Google Home son nube-primero y envían datos de uso y voz a servidores del fabricante.
+- Sí. Home Assistant puede exponer dispositivos a Google Home mediante Home Assistant Link, antes Home Assistant Cloud (de pago tras 30 días de prueba) o con una configuración manual que exige una instancia accesible desde fuera. Ambas vías necesitan conexión a internet.
+- Google está sustituyendo Google Assistant por Gemini for Home en sus altavoces y pantallas. El despliegue está en acceso anticipado en algunos idiomas y países, y un hogar que cambia no puede volver atrás. Algunas funciones, como Gemini Live, requieren Google Home Premium. La lista de disponibilidad
+- ¿Qué diferencia hay entre Alexa+ y Gemini for Home?
+- Alexa+ es el asistente de IA generativa de Amazon y Gemini for Home el de Google; ambos procesan las peticiones en la nube. Amazon ofrece Alexa+ en EE. UU., Canadá, México, Brasil, Reino Unido, Alemania, Austria, Francia, Italia, España, India, Australia y Japón, en varios como acceso anticipado, in
+- ¿Puedo conservar mis dispositivos si paso de Alexa a Google Home?
+- Los dispositivos Matter se conservan: Google documenta Matter Multi-Admin, que permite usar un dispositivo a la vez en varias apps Matter como Google Home y Amazon Alexa. Los demás necesitan la integración propia del fabricante con Google Home, así que revisa cada marca antes de cambiar. Las rutinas
+- ¿Qué idiomas admiten los asistentes de voz?
+- El español está disponible en altavoces con Google Assistant, en el acceso anticipado de Gemini for Home y en Alexa. En coreano, Google indica soporte de Assistant en altavoces en Corea del Sur y Gemini for Home en coreano como previsto para diciembre, mientras que la documentación para desarrollado
+- La última versión en GitHub es Home Assistant 2026.12.2, publicada el 10 de diciembre de 2026. La alerta de seguridad del proyecto pide actualizar a la 2026.12.2 o posterior. PromptQuorum no ha probado esta versión.
+- Alexa: 가장 쉬운 시작, 폭넓은 음성 기기 지원
+- 이 세 가지가 일반적인 스마트 홈 선택입니다. Alexa와 Google Home은 설정이 가장 쉽지만 기업 클라우드를 통해 실행됩니다. Home Assistant는 더 많은 노력이 필요하지만 제어를 로컬에서 사적으로 유지할 수 있습니다 — 원한다면 Alexa와 Google도 연결할 수 있습니다.
+- Amazon Alexa: 가장 쉬운 시작, 폭넓은 음성 및 기기 지원, 클라우드 우선
+- Home Assistant는 내 하드웨어에서 로컬 AI(Ollama + 음성)를 실행할 수 있습니다
+- **Amazon Alexa:** 폭넓은 기기 및 음성 스킬 지원, 가장 쉬운 시작, 클라우드 우선.
+- **자동화:** 둘 다 시작 이벤트, 선택 조건, 동작으로 규칙을 만듭니다. Home Assistant는 [자동화 문서](https://www.home-assistant.io/docs/automation/)에서 설명하며, Google Home 앱에는 표준 편집기와 스크립트 편집기가 있습니다([Google Home 고객센터](https://support.google.com/googlehome/answer/16214649)).
+- **함께 쓰기:** Home Assistant는 Home Assistant Link (구 Home Assistant Cloud)(30일 체험 후 유료) 또는 외부에서 접근 가능한 인스턴스가 필요한 수동 설정으로 기기를 Google Home에 노출할 수 있습니다. 두 방법 모두 인터넷에 의존합니다([Google 어시스턴트 연동](https://www.home-assistant.io/integrations/google_assistant/)).
+- **Home Assistant는 둘 다 연결합니다:** 스마트홈 스킬이나 Home Assistant Link (구 Home Assistant Cloud)로 Alexa와 연동되므로([Alexa 연동](https://www.home-assistant.io/integrations/alexa/)) 어느 음성 비서든 유지하면서 제어를 로컬로 옮길 수 있습니다.
+- **Home Assistant는 제어, 음성, AI가 모두 로컬에서 실행될 수 있고 분석 데이터 전송은 선택 사항이므로 개인정보 보호에서 우수합니다.** 개인정보 보호가 최우선 순위라면 이것을 선택하십시오.
+- 로컬 Assist와 로컬 LLM을 쓰면 음성 명령이 내 하드웨어에서 처리됩니다 — [스마트 홈 개인정보 보호 위험](/ko/smart-home/smart-home-privacy-risks)을 참조하십시오.
+- 대규모 음성 스킬 생태계를 원하면 Alexa를 사용하십시오.
+- **사적 AI:** 로컬 LLM을 갖춘 Home Assistant.
+- Home Assistant가 가장 사적입니다. 제어, 음성, AI가 모두 자체 하드웨어에서 로컬로 실행될 수 있고 분석 데이터 전송은 선택 사항입니다. Alexa와 Google Home은 클라우드 우선으로 사용 및 음성 데이터를 제조사 서버로 전송합니다.
+- 네. Home Assistant Link (구 Home Assistant Cloud)(30일 무료 체험 후 유료) 또는 외부에서 접근 가능한 인스턴스가 필요한 수동 설정으로 기기를 Google Home에 노출할 수 있습니다. 두 방법 모두 인터넷 연결이 필요합니다.
+- Google은 스피커와 디스플레이에서 Google 어시스턴트를 Gemini for Home으로 교체하고 있습니다. 일부 언어와 국가에서 사전 체험 단계로 진행 중이며, 전환한 가정은 되돌릴 수 없습니다. Gemini Live 같은 일부 기능은 Google Home Premium이 필요합니다. Google의 지원 목록에는 브라질, 콜롬비아, 인도, 싱가포르, 한국, 대만과 한국어, 포르투갈어, 중국어 번체가 12월 출시 예정으로 표시되어 있습니다.
+- Alexa+와 Gemini for Home은 무엇이 다른가요?
+- Alexa+는 Amazon의 생성형 AI 어시스턴트이고 Gemini for Home은 Google의 것이며, 둘 다 클라우드에서 요청을 처리합니다. Amazon은 미국, 캐나다, 멕시코, 브라질, 영국, 독일, 오스트리아, 프랑스, 이탈리아, 스페인, 인도, 호주, 일본에서 [Alexa+를 안내](https://aboutamazon.com/news/devices/alexa-plus-international-launch)하며 일부는 사전 체험이고 Prime에 포함됩니다. Google은 Gemini for Home을 일부 국가에서 [사
+- Alexa에서 Google Home으로 바꿔도 기기를 계속 쓸 수 있나요?
+- Matter 기기는 계속 쓸 수 있습니다. [Google은 Matter 멀티 관리자 기능](https://support.google.com/googlenest/answer/13127223)을 안내하며, 한 기기를 Google Home과 Amazon Alexa 같은 여러 Matter 앱에서 동시에 사용할 수 있습니다. 그 밖의 기기는 제조사의 Google Home 연동이 필요하므로 바꾸기 전에 브랜드별로 확인하세요. 루틴과 자동화는 다시 설정해야 합니다.
+- 한국어의 경우 [Google은 스피커의 어시스턴트 지원](https://support.google.com/googlenest/answer/7550584)을 한국에 표시하고 [Gemini for Home 한국어](https://support.google.com/googlehome/answer/16618650)는 12월 출시 예정으로 안내합니다. 반면 [Amazon 개발자 문서](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-l
+- GitHub의 최신 릴리스는 2026년 12월 10일에 공개된 [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2)입니다. 프로젝트의 [보안 경고](https://www.home-assistant.io/latest-security-alert)는 2026.12.2 이상으로 업데이트할 것을 요청합니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Home Assistant. 제어, 음성, AI가 모두 로컬에서 실행될 수 있고 분석 데이터 전송은 선택 사항입니다. Alexa와 Google Home은 클라우드 우선으로 사용 및 음성 데이터를 제조사 서버로 전송합니다.
+- 네. Home Assistant Link (구 Home Assistant Cloud)(30일 무료 체험 후 유료) 또는 외부에서 접근 가능한 인스턴스가 필요한 수동 설정으로 기기를 Google Home에 노출할 수 있습니다. 두 방법 모두 인터넷 연결이 필요합니다.
+- Google은 스피커와 디스플레이에서 Google 어시스턴트를 Gemini for Home으로 교체하고 있습니다. 일부 언어와 국가에서 사전 체험 단계로 진행 중이며, 전환한 가정은 되돌릴 수 없습니다. Gemini Live 같은 일부 기능은 Google Home Premium이 필요합니다. Google의 지원 목록에는 브라질, 콜롬비아, 인도, 싱가포르, 한국, 대만과 한국어, 포르투갈어, 중국어 번체가 12월 출시 예정으로 표시되어 있습니다.
+- Alexa+와 Gemini for Home은 무엇이 다른가요?
+- Alexa+는 Amazon의 생성형 AI 어시스턴트이고 Gemini for Home은 Google의 것이며, 둘 다 클라우드에서 요청을 처리합니다. Amazon은 미국, 캐나다, 멕시코, 브라질, 영국, 독일, 오스트리아, 프랑스, 이탈리아, 스페인, 인도, 호주, 일본에서 Alexa+를 안내하며 일부는 사전 체험이고 Prime에 포함됩니다. Google은 Gemini for Home을 일부 국가에서 사전 체험으로 제공하며 Gemini Live는 Google Home Premium이 필요합니다. PromptQuorum은 둘 다 테스
+- Alexa에서 Google Home으로 바꿔도 기기를 계속 쓸 수 있나요?
+- Matter 기기는 계속 쓸 수 있습니다. Google은 Matter 멀티 관리자 기능을 안내하며, 한 기기를 Google Home과 Amazon Alexa 같은 여러 Matter 앱에서 동시에 사용할 수 있습니다. 그 밖의 기기는 제조사의 Google Home 연동이 필요하므로 바꾸기 전에 브랜드별로 확인하세요. 루틴과 자동화는 다시 설정해야 합니다.
+- 한국어의 경우 Google은 스피커의 어시스턴트 지원을 한국에 표시하고 Gemini for Home 한국어는 12월 출시 예정으로 안내합니다. 반면 Amazon 개발자 문서에는 한국어 Alexa가 없고, Amazon의 Alexa+ 국가 목록에도 한국은 없습니다.
+- GitHub의 최신 릴리스는 2026년 12월 10일에 공개된 Home Assistant 2026.12.2입니다. 프로젝트의 보안 경고는 2026.12.2 이상으로 업데이트할 것을 요청합니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Alexa : le démarrage le plus facile, une large prise en charge vocale
+- Ces trois sont les choix courants de maison connectée. Alexa et Google Home sont les plus faciles à configurer mais passent par les clouds des entreprises. Home Assistant demande plus d\'effort mais peut garder le contrôle local et privé — et il peut même intégrer Alexa et Google si vous le souhaite
+- Amazon Alexa : le démarrage le plus facile, une large prise en charge vocale et d\'appareils, cloud d\'abord
+- Home Assistant peut exécuter une IA locale (Ollama + voix) sur votre propre matériel
+- **Amazon Alexa :** une large prise en charge d\'appareils et de skills vocaux, le démarrage le plus facile, cloud d\'abord.
+- Large prise en charge vocale
+- Déclencheurs, conditions, actions
+- Déclencheurs, conditions, actions ; éditeur de scripts
+- **Automatisations :** les deux construisent des règles à partir d’un événement déclencheur, de conditions facultatives et d’actions. Home Assistant les décrit dans sa [documentation des automatisations](https://www.home-assistant.io/docs/automation/) ; l’appli Google Home propose un éditeur standard
+- **Utiliser les deux :** Home Assistant peut exposer ses appareils à Google Home via Home Assistant Link, anciennement Home Assistant Cloud (payant après 30 jours d\'essai) ou par une configuration manuelle avec une instance joignable depuis l\'extérieur. Les deux voies dépendent d\'internet ([intégr
+- **Home Assistant relie les deux :** il se connecte à Alexa via une Smart Home Skill ou Home Assistant Link, anciennement Home Assistant Cloud ([intégration Alexa](https://www.home-assistant.io/integrations/alexa/)), ce qui permet de garder l\'un ou l\'autre assistant vocal tout en rapatriant le cont
+- **Home Assistant gagne sur la confidentialité car le contrôle, la voix et l\'IA peuvent tous tourner en local, et les statistiques sont facultatives.** Choisissez-le si la confidentialité est votre priorité absolue.
+- Avec Assist en local et un LLM local, les commandes vocales sont traitées sur votre propre matériel — voir [risques de confidentialité de la maison connectée](/fr/smart-home/smart-home-privacy-risks).
+- Utilisez Alexa pour un vaste écosystème de skills vocaux.
+- **IA privée :** Home Assistant avec un LLM local.
+- Home Assistant est le plus privé car le contrôle, la voix et l\'IA peuvent tourner en local sur votre propre matériel, et les statistiques sont facultatives. Alexa et Google Home sont cloud d\'abord et envoient les données d\'usage et de voix aux serveurs du fabricant.
+- Oui. Home Assistant peut exposer des appareils à Google Home via Home Assistant Link, anciennement Home Assistant Cloud (payant après 30 jours d\'essai) ou par une configuration manuelle avec une instance joignable depuis l\'extérieur. Les deux voies nécessitent une connexion internet.
+- Google remplace Google Assistant par Gemini for Home sur ses enceintes et écrans. Le déploiement est en accès anticipé dans certaines langues et certains pays, et un foyer qui bascule ne peut pas revenir en arrière. Certaines fonctions, comme Gemini Live, exigent Google Home Premium. La liste de dis
+- Quelle est la différence entre Alexa+ et Gemini for Home ?
+- Alexa+ est l’assistant d’IA générative d’Amazon et Gemini for Home celui de Google ; tous deux traitent les demandes dans le cloud. Amazon [propose Alexa+](https://aboutamazon.com/news/devices/alexa-plus-international-launch) aux États-Unis, au Canada, au Mexique, au Brésil, au Royaume-Uni, en Allem
+- Puis-je garder mes appareils si je passe d’Alexa à Google Home ?
+- Les appareils Matter se conservent : [Google documente Matter Multi-Admin](https://support.google.com/googlenest/answer/13127223), qui permet d’utiliser un appareil simultanément dans plusieurs applis Matter comme Google Home et Amazon Alexa. Les autres nécessitent l’intégration Google Home de leur 
+- Quelles langues les assistants vocaux prennent-ils en charge ?
+- Le français est pris en charge par les enceintes Google Assistant, par l’accès anticipé de Gemini for Home et par Alexa. Pour le coréen, [Google indique la prise en charge d’Assistant sur enceintes](https://support.google.com/googlenest/answer/7550584) en Corée du Sud et [Gemini for Home en coréen](
+- La dernière version sur GitHub est [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2), publiée le 10 décembre 2026. L’[alerte de sécurité](https://www.home-assistant.io/latest-security-alert) du projet demande de passer à la version 2026.12.2 ou ultérieure. Pro
+- Home Assistant, car le contrôle, la voix et l\'IA peuvent tourner en local sur votre propre matériel, et les statistiques sont facultatives. Alexa et Google Home sont cloud d\'abord et envoient les données aux serveurs du fabricant.
+- Oui. Home Assistant peut exposer des appareils à Google Home via Home Assistant Link, anciennement Home Assistant Cloud (payant après 30 jours d\'essai) ou par une configuration manuelle avec une instance joignable depuis l\'extérieur. Les deux voies nécessitent une connexion internet.
+- Google remplace Google Assistant par Gemini for Home sur ses enceintes et écrans. Le déploiement est en accès anticipé dans certaines langues et certains pays, et un foyer qui bascule ne peut pas revenir en arrière. Certaines fonctions, comme Gemini Live, exigent Google Home Premium. La liste de dis
+- Quelle est la différence entre Alexa+ et Gemini for Home ?
+- Alexa+ est l’assistant d’IA générative d’Amazon et Gemini for Home celui de Google ; tous deux traitent les demandes dans le cloud. Amazon propose Alexa+ aux États-Unis, au Canada, au Mexique, au Brésil, au Royaume-Uni, en Allemagne, en Autriche, en France, en Italie, en Espagne, en Inde, en Austral
+- Puis-je garder mes appareils si je passe d’Alexa à Google Home ?
+- Les appareils Matter se conservent : Google documente Matter Multi-Admin, qui permet d’utiliser un appareil simultanément dans plusieurs applis Matter comme Google Home et Amazon Alexa. Les autres nécessitent l’intégration Google Home de leur fabricant : vérifiez chaque marque avant de changer. Les 
+- Quelles langues les assistants vocaux prennent-ils en charge ?
+- Le français est pris en charge par les enceintes Google Assistant, par l’accès anticipé de Gemini for Home et par Alexa. Pour le coréen, Google indique la prise en charge d’Assistant sur enceintes en Corée du Sud et Gemini for Home en coréen comme prévu en décembre, tandis que la documentation dével
+- La dernière version sur GitHub est Home Assistant 2026.12.2, publiée le 10 décembre 2026. L’alerte de sécurité du projet demande de passer à la version 2026.12.2 ou ultérieure. PromptQuorum n’a pas testé cette version.
+- この三つが一般的なスマートホームの選択肢です。Alexa と Google Home は最も設定が簡単ですが企業のクラウド経由で動きます。Home Assistant はより手間がかかりますが、制御をローカルかつプライベートに保つことができ——望めば Alexa と Google を取り込むことさえできます。
+- Amazon Alexa：最も簡単な開始、幅広い音声・機器対応、クラウド優先
+- Home Assistant はローカルAI（Ollama＋音声）を自分のハードウェアで動かせる
+- **Amazon Alexa：** 幅広い機器・音声スキル対応、最も簡単な開始、クラウド優先。
+- **自動化：** どちらも開始イベント、任意の条件、アクションでルールを作ります。Home Assistant は[自動化のドキュメント](https://www.home-assistant.io/docs/automation/)で説明しており、Google Home アプリには標準エディタとスクリプトエディタがあります（[Google Home ヘルプ](https://support.google.com/googlehome/answer/16214649)）。
+- **併用する：** Home Assistant は、Home Assistant Link（旧 Home Assistant Cloud）（30日間の試用後は有料）、または外部から到達できるインスタンスを用意する手動設定で、機器を Google Home に公開できます。どちらもインターネットに依存します（[Google アシスタント連携](https://www.home-assistant.io/integrations/google_assistant/)）。
+- **Home Assistant は両方をつなげます：** スマートホームスキルまたは Home Assistant Link（旧 Home Assistant Cloud） で Alexa と連携できます（[Alexa 連携](https://www.home-assistant.io/integrations/alexa/)）。どちらの音声アシスタントも使い続けながら、制御をローカルへ移せます。
+- **Home Assistant がプライバシーで勝るのは、制御・音声・AI のすべてがローカルで動かせて、分析データの送信は任意だからです。** プライバシーが最優先なら選びましょう。
+- ローカルの Assist とローカル LLM なら、音声コマンドは自分のハードウェア上で処理されます——[スマートホームのプライバシーリスク](/ja/smart-home/smart-home-privacy-risks)を参照。
+- 大きな音声スキルのエコシステムなら Alexa を。
+- **プライベートAI：** ローカルLLM 付きの Home Assistant。
+- Home Assistant が最もプライベートです。制御・音声・AI が自分のハードウェア上でローカルに動かせて、分析データの送信は任意だからです。Alexa と Google Home はクラウド優先で、利用データと音声データをメーカーのサーバーへ送ります。
+- はい。Home Assistant Link（旧 Home Assistant Cloud）（30日間の無料試用後は有料）、または外部から到達できるインスタンスを用意する手動設定で、機器を Google Home に公開できます。どちらの方法もインターネット接続が必要です。
+- Google は、スピーカーとディスプレイで Google アシスタントを Gemini for Home に置き換えています。展開は一部の言語と国で早期アクセスとして進行中で、切り替えた家は元に戻せません。Gemini Live などの機能には Google Home Premium が必要です。Google の対応一覧では、ブラジル、コロンビア、インド、シンガポール、韓国、台湾と、韓国語・ポルトガル語・繁体字中国語が「12月提供予定」とされています。
+- Alexa+ と Gemini for Home の違いは何ですか？
+- Alexa+ は Amazon の生成AIアシスタント、Gemini for Home は Google のもので、どちらもリクエストをクラウドで処理します。Amazon は米国、カナダ、メキシコ、ブラジル、英国、ドイツ、オーストリア、フランス、イタリア、スペイン、インド、オーストラリア、日本で [Alexa+ を案内](https://aboutamazon.com/news/devices/alexa-plus-international-launch)しており、一部は早期アクセスで、プライム会員は追加料金なしです。Google の Gemini for Home は一部の国で[早期アクセ
+- Alexa から Google Home に乗り換えても、機器はそのまま使えますか？
+- Matter 対応機器はそのまま使えます。[Google は Matter のマルチアドミンを案内](https://support.google.com/googlenest/answer/13127223)しており、1台の機器を Google Home や Amazon Alexa など複数の Matter アプリで同時に使えます。それ以外の機器はメーカー独自の Google Home 連携が必要なので、乗り換え前にブランドごとに確認してください。定型アクションや自動化は作り直しになります。
+- 日本語は Google アシスタント搭載スピーカー、Gemini for Home の早期アクセス、Alexa のいずれも対応しています。韓国語については、[Google がスピーカーでのアシスタント対応](https://support.google.com/googlenest/answer/7550584)を韓国向けに挙げ、[Gemini for Home の韓国語](https://support.google.com/googlehome/answer/16618650)は12月提供予定としていますが、[Amazon の開発者向けドキュメント](https://developer.a
+- GitHub 上の最新リリースは、2026年12月10日公開の [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) です。プロジェクトの[セキュリティ警告](https://www.home-assistant.io/latest-security-alert)は 2026.12.2 以降への更新を求めています。PromptQuorum はこのバージョンをテストしていません。
+- Home Assistant です。制御・音声・AI が自分のハードウェア上でローカルに動かせて、分析データの送信は任意だからです。Alexa と Google Home はクラウド優先で、利用・音声データをメーカーのサーバーへ送ります。
+- はい。Home Assistant Link（旧 Home Assistant Cloud）（30日間の無料試用後は有料）、または外部から到達できるインスタンスを用意する手動設定で、機器を Google Home に公開できます。どちらの方法もインターネット接続が必要です。
+- Google は、スピーカーとディスプレイで Google アシスタントを Gemini for Home に置き換えています。展開は一部の言語と国で早期アクセスとして進行中で、切り替えた家は元に戻せません。Gemini Live などの機能には Google Home Premium が必要です。Google の対応一覧では、ブラジル、コロンビア、インド、シンガポール、韓国、台湾と、韓国語・ポルトガル語・繁体字中国語が「12月提供予定」とされています。
+- Alexa+ と Gemini for Home の違いは何ですか？
+- Alexa+ は Amazon の生成AIアシスタント、Gemini for Home は Google のもので、どちらもリクエストをクラウドで処理します。Amazon は米国、カナダ、メキシコ、ブラジル、英国、ドイツ、オーストリア、フランス、イタリア、スペイン、インド、オーストラリア、日本で Alexa+ を案内しており、一部は早期アクセスで、プライム会員は追加料金なしです。Google の Gemini for Home は一部の国で早期アクセスとして提供され、Gemini Live には Google Home Premium が必要です。PromptQuorum はどちらもテストして
+- Alexa から Google Home に乗り換えても、機器はそのまま使えますか？
+- Matter 対応機器はそのまま使えます。Google は Matter のマルチアドミンを案内しており、1台の機器を Google Home や Amazon Alexa など複数の Matter アプリで同時に使えます。それ以外の機器はメーカー独自の Google Home 連携が必要なので、乗り換え前にブランドごとに確認してください。定型アクションや自動化は作り直しになります。
+- 日本語は Google アシスタント搭載スピーカー、Gemini for Home の早期アクセス、Alexa のいずれも対応しています。韓国語については、Google がスピーカーでのアシスタント対応を韓国向けに挙げ、Gemini for Home の韓国語は12月提供予定としていますが、Amazon の開発者向けドキュメントに韓国語の Alexa はありません。
+- GitHub 上の最新リリースは、2026年12月10日公開の Home Assistant 2026.12.2 です。プロジェクトのセキュリティ警告は 2026.12.2 以降への更新を求めています。PromptQuorum はこのバージョンをテストしていません。
+- Alexa: o começo mais fácil, amplo suporte de voz
+- Estas três são as escolhas comuns de casa inteligente. Alexa e Google Home são as mais fáceis de configurar, mas funcionam pelas nuvens das empresas. O Home Assistant exige mais esforço, mas pode manter o controle local e privado — e pode até integrar Alexa e Google, se você quiser.
+- Amazon Alexa: o começo mais fácil, amplo suporte de voz e dispositivos, nuvem-primeiro
+- O Home Assistant pode rodar IA local (Ollama + voz) no seu próprio hardware
+- **Amazon Alexa:** amplo suporte a dispositivos e skills de voz, começo mais fácil, nuvem-primeiro.
+- Gatilhos, condições e ações
+- Inicializadores, condições, ações; editor de scripts
+- **Automações:** os dois montam regras com um evento inicial, condições opcionais e ações. O Home Assistant as descreve na [documentação de automações](https://www.home-assistant.io/docs/automation/); o app Google Home tem um editor padrão e um editor de scripts ([Ajuda do Google Home](https://suppor
+- **Usar os dois:** o Home Assistant pode expor seus dispositivos ao Google Home pelo Home Assistant Link, antes Home Assistant Cloud (pago após 30 dias de teste) ou por uma configuração manual que exige uma instância acessível de fora. As duas formas dependem da internet ([integração com o Google Ass
+- **O Home Assistant conecta os dois:** ele se liga à Alexa por uma Smart Home Skill ou pelo Home Assistant Link, antes Home Assistant Cloud ([integração com a Alexa](https://www.home-assistant.io/integrations/alexa/)), então você pode manter qualquer assistente de voz e ainda levar o controle para o 
+- **O Home Assistant ganha em privacidade porque o controle, a voz e a IA podem rodar em local e a análise de dados é opcional.** Escolha-o se a privacidade é a sua prioridade máxima.
+- Com o Assist local e um LLM local, os comandos de voz são processados no seu próprio hardware — veja [riscos de privacidade da casa inteligente](/pt/smart-home/smart-home-privacy-risks).
+- Use a Alexa por um grande ecossistema de skills de voz.
+- **IA privada:** Home Assistant com um LLM local.
+- O Home Assistant é o mais privado porque o controle, a voz e a IA podem rodar em local no seu próprio hardware e a análise de dados é opcional. Alexa e Google Home são nuvem-primeiro e enviam dados de uso e voz a servidores do fabricante.
+- Sim. O Home Assistant pode expor dispositivos ao Google Home pelo Home Assistant Link, antes Home Assistant Cloud (pago após 30 dias de teste) ou por uma configuração manual que exige uma instância acessível de fora. As duas formas precisam de conexão com a internet.
+- O Google está substituindo o Google Assistant pelo Gemini for Home em suas caixas de som e telas. A implantação está em acesso antecipado em alguns idiomas e países, e uma casa que migra não pode voltar. Alguns recursos, como o Gemini Live, exigem o Google Home Premium. A lista de disponibilidade do
+- Qual é a diferença entre Alexa+ e Gemini for Home?
+- Alexa+ é o assistente de IA generativa da Amazon e Gemini for Home é o do Google; ambos processam os pedidos na nuvem. A Amazon [lista a Alexa+](https://aboutamazon.com/news/devices/alexa-plus-international-launch) nos EUA, Canadá, México, Brasil, Reino Unido, Alemanha, Áustria, França, Itália, Espa
+- Posso manter meus dispositivos ao trocar a Alexa pelo Google Home?
+- Dispositivos Matter podem ser mantidos: [o Google documenta o Matter Multi-Admin](https://support.google.com/googlenest/answer/13127223), que permite usar um dispositivo ao mesmo tempo em vários apps Matter, como Google Home e Amazon Alexa. Os demais precisam da integração própria do fabricante com 
+- Quais idiomas os assistentes de voz suportam?
+- O português é suportado pelas caixas de som com Google Assistant no Brasil e pela Alexa; o Gemini for Home em português aparece como previsto para dezembro. Para o coreano, [o Google indica suporte do Assistant em caixas de som](https://support.google.com/googlenest/answer/7550584) na Coreia do Sul 
+- A versão mais recente no GitHub é a [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2), publicada em 10 de dezembro de 2026. O [alerta de segurança](https://www.home-assistant.io/latest-security-alert) do projeto pede a atualização para a 2026.12.2 ou posterior
+- O Home Assistant, porque o controle, a voz e a IA podem rodar em local no seu próprio hardware e a análise de dados é opcional. Alexa e Google Home são nuvem-primeiro e enviam dados a servidores do fabricante.
+- Sim. O Home Assistant pode expor dispositivos ao Google Home pelo Home Assistant Link, antes Home Assistant Cloud (pago após 30 dias de teste) ou por uma configuração manual que exige uma instância acessível de fora. As duas formas precisam de conexão com a internet.
+- O Google está substituindo o Google Assistant pelo Gemini for Home em suas caixas de som e telas. A implantação está em acesso antecipado em alguns idiomas e países, e uma casa que migra não pode voltar. Alguns recursos, como o Gemini Live, exigem o Google Home Premium. A lista de disponibilidade do
+- Qual é a diferença entre Alexa+ e Gemini for Home?
+- Alexa+ é o assistente de IA generativa da Amazon e Gemini for Home é o do Google; ambos processam os pedidos na nuvem. A Amazon lista a Alexa+ nos EUA, Canadá, México, Brasil, Reino Unido, Alemanha, Áustria, França, Itália, Espanha, Índia, Austrália e Japão, em vários deles como acesso antecipado, i
+- Posso manter meus dispositivos ao trocar a Alexa pelo Google Home?
+- Dispositivos Matter podem ser mantidos: o Google documenta o Matter Multi-Admin, que permite usar um dispositivo ao mesmo tempo em vários apps Matter, como Google Home e Amazon Alexa. Os demais precisam da integração própria do fabricante com o Google Home, então verifique cada marca antes de trocar
+- Quais idiomas os assistentes de voz suportam?
+- O português é suportado pelas caixas de som com Google Assistant no Brasil e pela Alexa; o Gemini for Home em português aparece como previsto para dezembro. Para o coreano, o Google indica suporte do Assistant em caixas de som na Coreia do Sul e o Gemini for Home em coreano como previsto para dezemb
+- A versão mais recente no GitHub é a Home Assistant 2026.12.2, publicada em 10 de dezembro de 2026. O alerta de segurança do projeto pede a atualização para a 2026.12.2 ou posterior. A PromptQuorum não testou esta versão.
+- 这三者是常见的智能家居选择。Alexa 和 Google Home 最容易配置，但要经过企业云端。Home Assistant 需要更多投入，但可以让控制保持本地且私密——而且如果你愿意，它甚至能把 Alexa 和 Google 接入进来。
+- Amazon Alexa：最简单的起步、广泛的语音与设备支持、云端优先
+- Home Assistant 可以在你自己的硬件上运行本地 AI（Ollama + 语音）
+- **Amazon Alexa：** 广泛的设备与语音技能支持、最简单的起步、云端优先。
+- **自动化：** 两者都用起始事件、可选条件和动作来组成规则。Home Assistant 在[自动化文档](https://www.home-assistant.io/docs/automation/)中说明；Google Home 应用提供标准编辑器和脚本编辑器（[Google Home 帮助](https://support.google.com/googlehome/answer/16214649)）。
+- **两者并用：** Home Assistant 可以通过 Home Assistant Link（原 Home Assistant Cloud）（30 天试用后需付费），或需要可从外部访问实例的手动配置，把设备开放给 Google Home。两种方式都依赖互联网（[Google 助理集成](https://www.home-assistant.io/integrations/google_assistant/)）。
+- **Home Assistant 可同时连接两者：** 它通过智能家居技能或 Home Assistant Link（原 Home Assistant Cloud） 连接 Alexa（[Alexa 集成](https://www.home-assistant.io/integrations/alexa/)），因此你可以保留任一语音助手，同时把控制逐步转到本地。
+- **Home Assistant 在隐私上胜出，因为控制、语音和 AI 都可以在本地运行，使用分析需自愿开启。** 若隐私是你的首要，就选它。
+- 使用本地 Assist 和本地 LLM 时，语音指令在你自己的硬件上处理——参见[智能家居隐私风险](/zh/smart-home/smart-home-privacy-risks)。
+- **私密 AI：** 带本地 LLM 的 Home Assistant。
+- Home Assistant 最私密，因为控制、语音和 AI 都可以在你自己的硬件上本地运行，使用分析需自愿开启。Alexa 和 Google Home 云端优先，会把使用和语音数据发送到厂商服务器。
+- 可以。Home Assistant 可通过 Home Assistant Link（原 Home Assistant Cloud）（30 天免费试用后需付费），或需要可从外部访问实例的手动配置，把设备开放给 Google Home。两种方式都需要互联网连接。
+- Google 正在其音箱和显示屏上用 Gemini for Home 取代 Google 助理。目前在部分语言和国家处于抢先体验阶段，切换后的家庭无法退回。Gemini Live 等部分功能需要 Google Home Premium。Google 的支持列表将巴西、哥伦比亚、印度、新加坡、韩国和台湾，以及韩语、葡萄牙语和繁体中文标注为 12 月推出。
+- Alexa+ 和 Gemini for Home 有什么区别？
+- Alexa+ 是 Amazon 的生成式 AI 助手，Gemini for Home 是 Google 的，两者都在云端处理请求。Amazon 在美国、加拿大、墨西哥、巴西、英国、德国、奥地利、法国、意大利、西班牙、印度、澳大利亚和日本[提供 Alexa+](https://aboutamazon.com/news/devices/alexa-plus-international-launch)，其中多地为抢先体验，Prime 会员无需另付费。Google 的 Gemini for Home 在部分国家[抢先体验](https://support.google.com/googlehome/a
+- 从 Alexa 换到 Google Home，现有设备还能用吗？
+- Matter 设备可以保留：[Google 说明了 Matter Multi-Admin](https://support.google.com/googlenest/answer/13127223)，同一设备可同时用于 Google Home、Amazon Alexa 等多个 Matter 应用。其他设备需要厂商自己的 Google Home 集成，切换前请逐个品牌确认。例程和自动化需要重新设置。
+- 中文方面，Google 列出的[音箱语言](https://support.google.com/googlenest/answer/7550584)仅包含台湾的普通话，Gemini for Home 的繁体中文标注为 [12 月推出](https://support.google.com/googlehome/answer/16618650)，[Amazon 开发者文档](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-languages.html)未列出中文版 Al
+- GitHub 上的最新版本是 [Home Assistant 2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2)，发布于 2026 年 12 月 10 日。项目的[安全警报](https://www.home-assistant.io/latest-security-alert)要求用户更新到 2026.12.2 或更高版本。PromptQuorum 未测试此版本。
+- Home Assistant 最私密，因为控制、语音和 AI 都可以在你自己的硬件上本地运行，使用分析需自愿开启。Alexa 和 Google Home 云端优先，会把使用和语音数据发送到厂商服务器。
+- 可以。Home Assistant 可通过 Home Assistant Link（原 Home Assistant Cloud）（30 天免费试用后需付费），或需要可从外部访问实例的手动配置，把设备开放给 Google Home。两种方式都需要互联网连接。
+- Google 正在其音箱和显示屏上用 Gemini for Home 取代 Google 助理。目前在部分语言和国家处于抢先体验阶段，切换后的家庭无法退回。Gemini Live 等部分功能需要 Google Home Premium。Google 的支持列表将巴西、哥伦比亚、印度、新加坡、韩国和台湾，以及韩语、葡萄牙语和繁体中文标注为 12 月推出。
+- Alexa+ 和 Gemini for Home 有什么区别？
+- Alexa+ 是 Amazon 的生成式 AI 助手，Gemini for Home 是 Google 的，两者都在云端处理请求。Amazon 在美国、加拿大、墨西哥、巴西、英国、德国、奥地利、法国、意大利、西班牙、印度、澳大利亚和日本提供 Alexa+，其中多地为抢先体验，Prime 会员无需另付费。Google 的 Gemini for Home 在部分国家抢先体验，Gemini Live 需要 Google Home Premium。PromptQuorum 未测试过两者。
+- 从 Alexa 换到 Google Home，现有设备还能用吗？
+- Matter 设备可以保留：Google 说明了 Matter Multi-Admin，同一设备可同时用于 Google Home、Amazon Alexa 等多个 Matter 应用。其他设备需要厂商自己的 Google Home 集成，切换前请逐个品牌确认。例程和自动化需要重新设置。
+- 中文方面，Google 列出的音箱语言仅包含台湾的普通话，Gemini for Home 的繁体中文标注为 12 月推出，Amazon 开发者文档未列出中文版 Alexa。韩语方面，Google 助理在韩国的音箱上受支持，Gemini for Home 韩语标注为 12 月推出，Amazon 文档同样没有韩语版 Alexa。
+- GitHub 上的最新版本是 Home Assistant 2026.12.2，发布于 2026 年 12 月 10 日。项目的安全警报要求用户更新到 2026.12.2 或更高版本。PromptQuorum 未测试此版本。
