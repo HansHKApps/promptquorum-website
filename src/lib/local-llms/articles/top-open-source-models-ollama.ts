@@ -11,26 +11,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       freshness_tier: 'monthly',
       next_seo_review_due: '2026-11-17',
-      next_refresh_due: '2026-11-17',
-      last_full_refresh: '2026-10-17',
+      next_refresh_due: '2027-01-12',
+      last_full_refresh: '2026-12-12',
       last_seo_review: '2026-10-17',
-      current_models_mentioned: ['Nemotron 3.5 Lightning', 'Nemotron 3.5 Super', 'Nemotron 3.5 Bolt', 'Laguna XS 2.1', 'Kimi K2.7 Code', 'Qwen3.8-27B', 'qwen3:30b', 'qwen3-coder:30b', 'Kimi K2.6', 'gpt-oss:20b', 'gpt-oss:120b', 'DeepSeek-R1 distills', 'Gemma 4', 'GLM-5.3', 'Llama 4 Scout', 'Devstral Small 2 24B', 'Dolphin 3.0', 'Mistral Small 3.1', 'Phi-4 Mini'],
+      current_models_mentioned: ['Qwen4-35B-A3B', 'Flint', 'Inkling 2 Mini', 'Nemotron 3.5 Lightning', 'Nemotron 3.5 Super', 'Nemotron 3.5 Bolt', 'Laguna XS 2.1', 'Kimi K2.7 Code', 'Qwen3.8-27B', 'qwen3:30b', 'qwen3-coder:30b', 'Kimi K2.6', 'gpt-oss:20b', 'gpt-oss:120b', 'DeepSeek-R1 distills', 'Gemma 4', 'GLM-5.3', 'Llama 4 Scout', 'Devstral Small 2 24B', 'Dolphin 3.0', 'Mistral Small 3.1', 'Phi-4 Mini'],
       current_benchmarks_used: ['SWE-bench', 'SWE-bench Verified', 'SWE-Bench Pro', 'SWE-bench Multilingual', 'LiveCodeBench', 'HumanEval', 'MATH'],
       theme: 'Best Models',
-      title: 'Ollama Latest Version 2026: v0.40.5 + Best Models by Use Case',
-      dateModified: '2026-12-11',
-      seoTitle: 'Ollama Latest Version 2026: v0.40.5 + 10 Best Models',
-      intro: 'The current stable Ollama version is v0.40.5 (October 14, 2026), which adds NVIDIA Nemotron 3.5 Super and Bolt, decision-model support and updated llama.cpp and MLX engines; v0.40.6 is a pre-release. Since v0.33.1 in August, Ollama made MLX the default engine on Apple Silicon (v0.40.0) and added ChatGPT Desktop integration (v0.34.0). Best overall on consumer hardware is still Qwen3.8-27B (61.7 SWE-bench Pro as reported by Qwen, 18 GB download, fits a 24 GB card or 32 GB Mac); best for coding depends on your setup — see the use-case breakdown below.',
-      metaDescription: 'Ollama\'s latest version is v0.40.5. See what changed since v0.33, the newest models (Nemotron 3.5, GLM-5.3, Granite 4.2) and which model is best for chat, coding and vision.',
+      title: 'Ollama Latest Version 2026: v0.40.22 + Best Models by Use Case',
+      dateModified: '2026-12-12',
+      seoTitle: 'Ollama Latest Version 2026: v0.40.22 + 10 Best Models',
+      intro: 'The current stable Ollama version is v0.40.22 (December 5, 2026), which adds Qwen4-35B-A3B support (v0.40.21), MLX conversation paging and DeepSeek V4.1 Flash on Apple hardware; NVIDIA Nemotron 3.5 Super and Bolt arrived in v0.40.5. Since v0.33.1 in August, Ollama made MLX the default engine on Apple Silicon (v0.40.0) and added ChatGPT Desktop integration (v0.34.0). Best overall on consumer hardware is still Qwen3.8-27B (61.7 SWE-bench Pro as reported by Qwen, 18 GB download, fits a 24 GB card or 32 GB Mac); best for coding depends on your setup — see the use-case breakdown below.',
+      metaDescription: 'Ollama\'s latest version is v0.40.22. See what changed since v0.33, the newest models (Nemotron 3.5, GLM-5.3, Granite 4.2) and which model is best for chat, coding and vision.',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-en.webp',
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**The current stable Ollama version is v0.40.5 (October 14, 2026); v0.40.6 (October 16) is a pre-release. The newest models added recently are NVIDIA Nemotron 3.5 Super (120B, vision-language) and Bolt (74B total / 9B active MoE, 25 GB) in v0.40.5, with Nemotron 3.5 Lightning (30B MoE, 3B active) for always-on agents. Best overall on consumer hardware is Qwen3.8-27B (61.7 SWE-bench Pro as reported by Qwen, 18 GB, fits a 24 GB card). Other top picks: Devstral Small 2 and Laguna XS 2.1 (local agentic coding; Kimi K2.6 is frontier-scale but cloud-only on Ollama), gpt-oss:20b (best small / 16 GB), qwen3:30b (balanced all-round), DeepSeek-R1 (reasoning), Gemma 4 (vision/tool calling, now also 12B and 31B), Granite 4.2 (IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0 (uncensored general-purpose), and Llama 4 Scout (long-context 10M / multimodal). Most downloaded overall remains the Llama family.**',
+      leadAnswerBlock: '**The current stable Ollama version is v0.40.22 (December 5, 2026). The newest models added recently are Qwen4-35B-A3B (Alibaba, December 4, 2026), NVIDIA Nemotron 3.5 Super (120B, vision-language) and Bolt (74B total / 9B active MoE, 25 GB) in v0.40.5, with Nemotron 3.5 Lightning (30B MoE, 3B active) for always-on agents. Best overall on consumer hardware is Qwen3.8-27B (61.7 SWE-bench Pro as reported by Qwen, 18 GB, fits a 24 GB card). Other top picks: Devstral Small 2 and Laguna XS 2.1 (local agentic coding; Kimi K2.6 is frontier-scale but cloud-only on Ollama), gpt-oss:20b (best small / 16 GB), qwen3:30b (balanced all-round), DeepSeek-R1 (reasoning), Gemma 4 (vision/tool calling, now also 12B and 31B), Granite 4.2 (IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0 (uncensored general-purpose), and Llama 4 Scout (long-context 10M / multimodal). Most downloaded overall remains the Llama family.**',
       quickAnswerTop: {
         en: {
           question: 'What is the latest Ollama version and the best models in 2026?',
-          answer: 'The latest stable Ollama version is v0.40.5 (October 14, 2026); v0.40.6 is a pre-release. The newest models added recently are NVIDIA Nemotron 3.5 Super and Bolt, with Nemotron 3.5 Lightning for always-on agents. The best open source Ollama models in 2026 are Qwen3.8-27B (best overall on consumer hardware, 18 GB), Devstral Small 2 and Laguna XS 2.1 (best local agentic coding; Kimi K2.6 is cloud-only on Ollama), gpt-oss:20b (best small / 16 GB, adjustable reasoning), qwen3:30b (balanced all-round), Gemma 4 (vision + tool calling), Llama 4 Scout (best long-context 10M / multimodal), Dolphin 3.0 (best uncensored general-purpose), and DeepSeek-R1 (best reasoning). Install any with: ollama pull <model-name>',
+          answer: 'The latest stable Ollama version is v0.40.22 (December 5, 2026). The newest models added recently are Qwen4-35B-A3B (Alibaba, December 4, 2026), NVIDIA Nemotron 3.5 Super and Bolt, with Nemotron 3.5 Lightning for always-on agents. The best open source Ollama models in 2026 are Qwen3.8-27B (best overall on consumer hardware, 18 GB), Devstral Small 2 and Laguna XS 2.1 (best local agentic coding; Kimi K2.6 is cloud-only on Ollama), gpt-oss:20b (best small / 16 GB, adjustable reasoning), qwen3:30b (balanced all-round), Gemma 4 (vision + tool calling), Llama 4 Scout (best long-context 10M / multimodal), Dolphin 3.0 (best uncensored general-purpose), and DeepSeek-R1 (best reasoning). Install any with: ollama pull <model-name>',
           bullets: [
-            '→Latest version: Ollama v0.40.5 (October 14, 2026) — Nemotron 3.5 Super and Bolt, decision-model support, updated llama.cpp and MLX. v0.40.6 is a pre-release',
+            '→Latest version: Ollama v0.40.22 (December 5, 2026) — Qwen4-35B-A3B, MLX conversation paging, DeepSeek V4.1 Flash on Apple hardware',
             '→Since v0.33: MLX is the default engine on Apple Silicon (v0.40.0), Ollama models in ChatGPT Desktop (v0.34.0), background model upgrades (v0.40.2)',
             '→Qwen3.8-27B — best overall on consumer hardware, 61.7 SWE-bench Pro (Qwen-reported), 18 GB download',
             '→Devstral Small 2 (15 GB) and Laguna XS 2.1 (20 GB) — local agentic coding; Kimi K2.6 and K2.7 Code are cloud-only tags',
@@ -40,13 +40,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '→Llama 4 Scout — long-context (10M tokens) + multimodal, ~55 GB at Q4',
             '→DeepSeek-R1 — best reasoning/math; gpt-oss:20b for adjustable reasoning (DeepSeek has since released DeepSeek-V4 — Flash/Pro — as a newer open-weight generation; R1/V3 remain valid to run locally.)',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
         de: {
           question: 'Was ist die neueste Ollama-Version und was sind 2026 die besten Modelle?',
-          answer: 'Die neueste stabile Ollama-Version ist v0.40.5 (14. Oktober 2026); v0.40.6 ist eine Vorabversion. Die neuesten Modelle sind NVIDIA Nemotron 3.5 Super und Bolt sowie Nemotron 3.5 Lightning für dauerhaft laufende Agenten. Die besten Open-Source-Modelle für Ollama 2026 sind Qwen3.8-27B (bestes Gesamtmodell auf Consumer-Hardware, 18 GB), Devstral Small 2 und Laguna XS 2.1 (bestes lokales agentisches Coding; Kimi K2.6 gibt es bei Ollama nur in der Cloud), gpt-oss:20b (bestes kleines Modell / 16 GB, einstellbares Reasoning), qwen3:30b (ausgewogen), Gemma 4 (Vision + Tool-Aufrufe), Llama 4 Scout (bester Langkontext 10M / multimodal), Dolphin 3.0 (bestes unzensiertes Allzweckmodell) und DeepSeek-R1 (bestes Reasoning). Installation: ollama pull <modell-name>',
+          answer: 'Die neueste stabile Ollama-Version ist v0.40.22 (5. Dezember 2026). Die neuesten Modelle sind Qwen4-35B-A3B (Alibaba, 4. Dezember 2026), NVIDIA Nemotron 3.5 Super und Bolt sowie Nemotron 3.5 Lightning für dauerhaft laufende Agenten. Die besten Open-Source-Modelle für Ollama 2026 sind Qwen3.8-27B (bestes Gesamtmodell auf Consumer-Hardware, 18 GB), Devstral Small 2 und Laguna XS 2.1 (bestes lokales agentisches Coding; Kimi K2.6 gibt es bei Ollama nur in der Cloud), gpt-oss:20b (bestes kleines Modell / 16 GB, einstellbares Reasoning), qwen3:30b (ausgewogen), Gemma 4 (Vision + Tool-Aufrufe), Llama 4 Scout (bester Langkontext 10M / multimodal), Dolphin 3.0 (bestes unzensiertes Allzweckmodell) und DeepSeek-R1 (bestes Reasoning). Installation: ollama pull <modell-name>',
           bullets: [
-            '→Neueste Version: Ollama v0.40.5 (14. Oktober 2026) — Nemotron 3.5 Super und Bolt, Entscheidungsmodelle, aktualisierte llama.cpp- und MLX-Engines. v0.40.6 ist eine Vorabversion',
+            '→Neueste Version: Ollama v0.40.22 (5. Dezember 2026) — Qwen4-35B-A3B, MLX-Konversations-Paging, DeepSeek V4.1 Flash auf Apple-Hardware',
             '→Seit v0.33: MLX ist Standard-Engine auf Apple Silicon (v0.40.0), Ollama-Modelle in ChatGPT Desktop (v0.34.0), Modell-Upgrades im Hintergrund (v0.40.2)',
             '→Qwen3.8-27B — bestes Gesamtmodell auf Consumer-Hardware, 61,7 SWE-bench Pro (laut Qwen), 18 GB Download',
             '→Devstral Small 2 (15 GB) und Laguna XS 2.1 (20 GB) — lokales agentisches Coding; Kimi K2.6 und K2.7 Code sind nur Cloud-Tags',
@@ -56,13 +56,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '→Llama 4 Scout — Langkontext (10M Tokens) + multimodal, ~55 GB bei Q4',
             '→DeepSeek-R1 — bestes Reasoning/Mathe; gpt-oss:20b für einstellbares Reasoning (DeepSeek hat inzwischen DeepSeek-V4 — Flash/Pro — als neuere offene Generation veröffentlicht; R1/V3 bleiben lokal nutzbar.)',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
         fr: {
           question: 'Quelle est la dernière version d\'Ollama et les meilleurs modèles en 2026 ?',
-          answer: 'La dernière version stable d\'Ollama est la v0.40.5 (14 octobre 2026) ; la v0.40.6 est une préversion. Les modèles les plus récents sont NVIDIA Nemotron 3.5 Super et Bolt, avec Nemotron 3.5 Lightning pour les agents toujours actifs. Les meilleurs modèles open source pour Ollama en 2026 sont Qwen3.8-27B (meilleur global sur matériel grand public, 18 Go), Devstral Small 2 et Laguna XS 2.1 (meilleur codage agentique local ; Kimi K2.6 est uniquement dans le cloud sur Ollama), gpt-oss:20b (meilleur petit modèle / 16 Go, raisonnement réglable), qwen3:30b (polyvalent), Gemma 4 (vision + appel d\'outils), Llama 4 Scout (meilleur contexte long 10M / multimodal), Dolphin 3.0 (meilleur usage général sans censure) et DeepSeek-R1 (meilleur raisonnement). Installation : ollama pull <nom-du-modele>',
+          answer: 'La dernière version stable d\'Ollama est la v0.40.22 (5 décembre 2026). Les modèles les plus récents sont Qwen4-35B-A3B (Alibaba, 4 décembre 2026), NVIDIA Nemotron 3.5 Super et Bolt, avec Nemotron 3.5 Lightning pour les agents toujours actifs. Les meilleurs modèles open source pour Ollama en 2026 sont Qwen3.8-27B (meilleur global sur matériel grand public, 18 Go), Devstral Small 2 et Laguna XS 2.1 (meilleur codage agentique local ; Kimi K2.6 est uniquement dans le cloud sur Ollama), gpt-oss:20b (meilleur petit modèle / 16 Go, raisonnement réglable), qwen3:30b (polyvalent), Gemma 4 (vision + appel d\'outils), Llama 4 Scout (meilleur contexte long 10M / multimodal), Dolphin 3.0 (meilleur usage général sans censure) et DeepSeek-R1 (meilleur raisonnement). Installation : ollama pull <nom-du-modele>',
           bullets: [
-            '→Dernière version : Ollama v0.40.5 (14 octobre 2026) — Nemotron 3.5 Super et Bolt, modèles de décision, llama.cpp et MLX mis à jour. La v0.40.6 est une préversion',
+            '→Dernière version : Ollama v0.40.22 (5 décembre 2026) — Qwen4-35B-A3B, pagination des conversations MLX, DeepSeek V4.1 Flash sur matériel Apple',
             '→Depuis la v0.33 : MLX est le moteur par défaut sur Apple Silicon (v0.40.0), modèles Ollama dans ChatGPT Desktop (v0.34.0), mises à jour de modèles en arrière-plan (v0.40.2)',
             '→Qwen3.8-27B — meilleur global sur matériel grand public, 61,7 SWE-bench Pro (selon Qwen), téléchargement de 18 Go',
             '→Devstral Small 2 (15 Go) et Laguna XS 2.1 (20 Go) — codage agentique local ; Kimi K2.6 et K2.7 Code ne sont que des tags cloud',
@@ -72,13 +72,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '→Llama 4 Scout — contexte long (10M tokens) + multimodal, ~55 Go en Q4',
             '→DeepSeek-R1 — meilleur raisonnement/maths ; gpt-oss:20b pour un raisonnement réglable (DeepSeek a depuis publié DeepSeek-V4 — Flash/Pro — comme génération ouverte plus récente ; R1/V3 restent utilisables en local.)',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
         ja: {
           question: 'Ollamaの最新バージョンと2026年の最高のモデルは？',
-          answer: 'Ollamaの最新安定版はv0.40.5（2026年10月14日）で、v0.40.6はプレリリースです。最近追加された最新モデルはNVIDIA Nemotron 3.5 SuperとBolt、常時稼働エージェント向けのNemotron 3.5 Lightningです。2026年のOllama向け最高のオープンソースモデルは、Qwen3.8-27B（コンシューマー向け総合最高、18GB）、Devstral Small 2とLaguna XS 2.1（ローカルのエージェントコーディング最強。Kimi K2.6はOllamaではクラウド専用）、gpt-oss:20b（小型最強/16GB、推論調整可能）、qwen3:30b（バランス型）、Gemma 4（ビジョン＋ツール呼び出し）、Llama 4 Scout（長コンテキスト10M/マルチモーダル最強）、Dolphin 3.0（無検閲の汎用最強）、DeepSeek-R1（推論最強）です。インストール：ollama pull <モデル名>',
+          answer: 'Ollamaの最新安定版はv0.40.22（2026年12月5日）で、最近追加された最新モデルはQwen4-35B-A3B（Alibaba、2026年12月4日）、NVIDIA Nemotron 3.5 SuperとBolt、常時稼働エージェント向けのNemotron 3.5 Lightningです。2026年のOllama向け最高のオープンソースモデルは、Qwen3.8-27B（コンシューマー向け総合最高、18GB）、Devstral Small 2とLaguna XS 2.1（ローカルのエージェントコーディング最強。Kimi K2.6はOllamaではクラウド専用）、gpt-oss:20b（小型最強/16GB、推論調整可能）、qwen3:30b（バランス型）、Gemma 4（ビジョン＋ツール呼び出し）、Llama 4 Scout（長コンテキスト10M/マルチモーダル最強）、Dolphin 3.0（無検閲の汎用最強）、DeepSeek-R1（推論最強）です。インストール：ollama pull <モデル名>',
           bullets: [
-            '→最新バージョン：Ollama v0.40.5（2026年10月14日）— Nemotron 3.5 SuperとBolt、判断モデル、更新されたllama.cppとMLX。v0.40.6はプレリリース',
+            '→最新バージョン：Ollama v0.40.22（2026年12月5日）— Qwen4-35B-A3B、MLXの会話ページング、Apple上のDeepSeek V4.1 Flash',
             '→v0.33以降：Apple SiliconでMLXが標準エンジン（v0.40.0）、ChatGPT DesktopでOllamaモデルが利用可能（v0.34.0）、バックグラウンドでのモデル更新（v0.40.2）',
             '→Qwen3.8-27B — コンシューマー向け総合最高、SWE-bench Pro 61.7（Qwen公表値）、ダウンロード18GB',
             '→Devstral Small 2（15GB）とLaguna XS 2.1（20GB）— ローカルのエージェントコーディング。Kimi K2.6とK2.7 Codeはクラウドタグのみ',
@@ -88,13 +88,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '→Llama 4 Scout — 長コンテキスト（10Mトークン）＋マルチモーダル、Q4で約55GB',
             '→DeepSeek-R1 — 推論・数学最強；推論調整はgpt-oss:20b（DeepSeekはその後DeepSeek-V4（Flash/Pro）を新世代のオープンウェイトとして公開。R1/V3もローカルで引き続き利用可能）',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
         zh: {
           question: 'Ollama最新版本是什么？2026年最佳模型有哪些？',
-          answer: 'Ollama最新稳定版是v0.40.5（2026年10月14日）；v0.40.6为预发布版。近期新增的最新模型是NVIDIA Nemotron 3.5 Super和Bolt，以及面向常驻代理的Nemotron 3.5 Lightning。2026年Ollama最佳开源模型：Qwen3.8-27B（消费级硬件综合最佳，18GB）、Devstral Small 2和Laguna XS 2.1（本地代理编码最佳；Kimi K2.6在Ollama上仅提供云端版本）、gpt-oss:20b（小型最佳/16GB，推理可调）、qwen3:30b（均衡全能）、Gemma 4（视觉+工具调用）、Llama 4 Scout（长上下文10M/多模态最佳）、Dolphin 3.0（无审查通用最佳）和DeepSeek-R1（推理最佳）。安装：ollama pull <模型名称>',
+          answer: 'Ollama最新稳定版是v0.40.22（2026年12月5日）。近期新增的最新模型是Qwen4-35B-A3B（阿里巴巴，2026年12月4日）、NVIDIA Nemotron 3.5 Super和Bolt，以及面向常驻代理的Nemotron 3.5 Lightning。2026年Ollama最佳开源模型：Qwen3.8-27B（消费级硬件综合最佳，18GB）、Devstral Small 2和Laguna XS 2.1（本地代理编码最佳；Kimi K2.6在Ollama上仅提供云端版本）、gpt-oss:20b（小型最佳/16GB，推理可调）、qwen3:30b（均衡全能）、Gemma 4（视觉+工具调用）、Llama 4 Scout（长上下文10M/多模态最佳）、Dolphin 3.0（无审查通用最佳）和DeepSeek-R1（推理最佳）。安装：ollama pull <模型名称>',
           bullets: [
-            '→最新版本：Ollama v0.40.5（2026年10月14日）— Nemotron 3.5 Super和Bolt、决策模型、更新的llama.cpp和MLX。v0.40.6为预发布版',
+            '→最新版本：Ollama v0.40.22（2026年12月5日）— Qwen4-35B-A3B、MLX会话分页、Apple硬件上的DeepSeek V4.1 Flash',
             '→v0.33以来：MLX成为Apple Silicon默认引擎（v0.40.0）、Ollama模型可用于ChatGPT Desktop（v0.34.0）、后台模型升级（v0.40.2）',
             '→Qwen3.8-27B — 消费级硬件综合最佳，SWE-bench Pro 61.7（Qwen公布），下载18GB',
             '→Devstral Small 2（15GB）和Laguna XS 2.1（20GB）— 本地代理编码；Kimi K2.6和K2.7 Code仅有云端标签',
@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '→Llama 4 Scout — 长上下文（10M tokens）+多模态，Q4下约55GB',
             '→DeepSeek-R1 — 推理/数学最佳；推理可调用gpt-oss:20b（DeepSeek此后发布了DeepSeek-V4（Flash/Pro）作为较新一代开放权重模型；R1/V3仍可在本地运行。）',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
       },
       audience: 'Beginners running their first local LLM on consumer hardware',
@@ -148,8 +148,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'whats-new-ollama-july-2026',
           title: 'What Is the Latest Ollama Version and What Changed?',
           content: [
-            '**Current Ollama version: v0.40.5** (released October 14, 2026). This is the latest stable release, available via ollama.com/download. A v0.40.6 pre-release landed October 16 but is not yet marked stable. Update with `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`), then confirm with `ollama --version`.',
+            '**Current Ollama version: v0.40.22** (released December 5, 2026). This is the latest stable release, available via ollama.com/download. Update with `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`), then confirm with `ollama --version`.',
             '**What changed in the v0.33–v0.40 series (August–October 2026):** v0.33.0 (August 21) enabled Claude Desktop as a third-party gateway provider and made KV-cache prefill restore points more reliable. v0.34.0 (September 5) let ChatGPT Desktop use Ollama models and sped up structured output on Apple Silicon; v0.34.1 (September 14) made MLX safetensors `ollama create` non-experimental. v0.40.0 (September 25) runs supported architectures such as qwen3.8, gemma4 and qwen3.6 on MLX by default on Apple Silicon. v0.35.0 (September 28) added decision models through `/v1/systemone` — models that return choices, probabilities and scores instead of text, starting with Nimble and Tev1 — and v0.35.1 (September 29) added the multimodal Clef models. v0.40.2 (October 8) keeps backups while upgrading older models in the background, v0.40.4 (October 12) added `ollama run <decision-model> --ask`, and v0.40.5 (October 14) added NVIDIA Nemotron 3.5 Super support plus cloud access for Clef decision models. Full notes: github.com/ollama/ollama/releases.',
+            '**What changed from v0.40.6 to v0.40.22 (October 16 - December 5, 2026):** v0.40.6 (October 16) is a regular stable release, not a pre-release. v0.40.8 (October 21) added Recursive\'s Flint coding model (40B mixture-of-experts, about 2.5B active parameters, Apache 2.0, 256K context, 23 GB on Ollama; at release it ran on macOS only). v0.40.10 (October 23) added Nemotron 3.5 Bolt E4B, a smaller Gemma 4-based vision-language model, and v0.40.11 (October 24) added speech generation on macOS. v0.40.17 (November 10) added Inkling 2 Mini from Thinking Machines (26B parameters, 5.4B active, about 20 GB on a Mac; Apple silicon only in that release). v0.40.21 (December 4) added Alibaba\'s Qwen4-35B-A3B, and v0.40.22 (December 5) added MLX conversation paging (inactive chats are saved to disk and restored; unused ones expire after 24 hours) plus local support for DeepSeek V4.1 Flash on Apple hardware, which Ollama says needs at least 300 GB of VRAM. Full notes: github.com/ollama/ollama/releases.',
             '**Newest models in the library (2026):**',
           ],
           items: [
@@ -163,14 +164,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**gpt-oss** (OpenAI, 2026) — Open-weight MoE: gpt-oss:20b (21B total / 3.6B active, runs in 16 GB, ~o3-mini level, adjustable reasoning) and gpt-oss:120b (80 GB). Pull: `ollama pull gpt-oss:20b`',
             '**Gemma 4** (Google, April 2, 2026) — Multimodal sizes E2B / E4B / E12B (26B MoE) / E27B (31B dense), all with vision and tool calling. Now ~90% faster on Apple Silicon (July 2026 MLX update). E4B runs in ~6 GB VRAM. Pull: `ollama pull gemma4:e4b`',
           ],
-          codeBlock: '# Update Ollama to the latest version (v0.40.5)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.5\n\n# Pull the newest 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# Update Ollama to the latest version (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.22\n\n# Pull the newest 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: 'What Is the Ollama Version History and Release Timeline?',
-          content: '**Ollama published its first release, v0.0.1, on July 8, 2023, and reached v0.40.5 on October 14, 2026.** The table lists the releases that changed what you can do with Ollama; every tag, with full notes, is at github.com/ollama/ollama/releases. Version numbers jumped from v0.35 to v0.40 in late September 2026, so v0.40.0 (September 25) sits next to the v0.35 releases (September 28-29) on GitHub.',
+          content: '**Ollama published its first release, v0.0.1, on July 8, 2023, and reached v0.40.22 on December 5, 2026.** The table lists the releases that changed what you can do with Ollama; every tag, with full notes, is at github.com/ollama/ollama/releases. Version numbers jumped from v0.35 to v0.40 in late September 2026, so v0.40.0 (September 25) sits next to the v0.35 releases (September 28-29) on GitHub.',
           rows: [
+            { 'Version': 'v0.40.22', 'Released': 'Dec 5, 2026', 'Key change': 'MLX conversation paging; DeepSeek V4.1 Flash' },
+            { 'Version': 'v0.40.21', 'Released': 'Dec 4, 2026', 'Key change': 'Qwen4-35B-A3B' },
+            { 'Version': 'v0.40.17', 'Released': 'Nov 10, 2026', 'Key change': 'Inkling 2 Mini' },
+            { 'Version': 'v0.40.8', 'Released': 'Oct 21, 2026', 'Key change': 'Flint coding model' },
             { 'Version': 'v0.40.5', 'Released': 'Oct 14, 2026', 'Key change': 'Nemotron 3.5 Super; cloud decision models' },
             { 'Version': 'v0.40.0', 'Released': 'Sep 25, 2026', 'Key change': 'MLX by default on Apple Silicon' },
             { 'Version': 'v0.35.0', 'Released': 'Sep 28, 2026', 'Key change': 'Decision models via /v1/systemone' },
@@ -235,6 +240,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Which Models Were Added to Ollama Most Recently?',
           content: 'These are the newest models in the Ollama library, newest first. Confirm availability with `ollama pull <model>` before building workflows — new models appear at ollama.com/library within days of release.',
           rows: [
+            { 'Model': '[qwen4](https://ollama.com/library/qwen4)', 'Released': 'December 4, 2026', 'Best For': 'Alibaba — 35B/3B active MoE, Apache 2.0, 1M context, 37 GB (q4_K_M); not tested by PromptQuorum', 'Ollama Command': 'ollama run qwen4' },
+            { 'Model': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Released': 'November 10, 2026', 'Best For': 'Thinking Machines — 26B/5.4B active, vision + tools, ~20 GB MLX build (Apple silicon)', 'Ollama Command': 'ollama run inkling-2-mini' },
+            { 'Model': '[flint](https://ollama.com/library/flint)', 'Released': 'October 21, 2026', 'Best For': 'Recursive — 40B MoE, ~2.5B active, coding agents, Apache 2.0, 256K, 23 GB', 'Ollama Command': 'ollama run flint' },
             { 'Model': '[nemotron-3.5-super](https://ollama.com/library/nemotron-3.5-super)', 'Released': 'October 2026', 'Best For': 'NVIDIA — vision-language MoE, 120B/12B active, 1M context, tools', 'Ollama Command': 'ollama run nemotron-3.5-super' },
             { 'Model': '[nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt)', 'Released': 'October 2026', 'Best For': 'NVIDIA — 74B/9B active MoE sized for a 24 GB GPU', 'Ollama Command': 'ollama run nemotron-3.5-bolt' },
             { 'Model': '[nemotron-3.5-lightning](https://ollama.com/library/nemotron-3.5-lightning)', 'Released': 'August 11, 2026', 'Best For': 'NVIDIA — 30B/3B active MoE for always-on agents', 'Ollama Command': 'ollama run nemotron-3.5-lightning' },
@@ -397,7 +405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'How often does the Ollama library get updated with new models?',
-              a: 'The Ollama team adds new models within days to weeks of major releases. Laguna XS 2.1 (July 2, 2026), Kimi K2.7 Code, Kimi K2.6 and Qwen3.8 all appeared within days of their releases. The current Ollama version is v0.40.5 (October 14, 2026). Follow the Ollama GitHub repository ([github.com/ollama/ollama](https://github.com/ollama/ollama)) or the Ollama Twitter/X account for new model announcements.',
+              a: 'The Ollama team adds new models within days to weeks of major releases. Laguna XS 2.1 (July 2, 2026), Kimi K2.7 Code, Kimi K2.6 and Qwen3.8 all appeared within days of their releases. The current Ollama version is v0.40.22 (December 5, 2026). Follow the Ollama GitHub repository ([github.com/ollama/ollama](https://github.com/ollama/ollama)) or the Ollama Twitter/X account for new model announcements.',
             },
             {
               q: 'What is the difference between `ollama pull` and `ollama run`?',
@@ -417,19 +425,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'What is the latest version of Ollama?',
-              a: 'The latest stable Ollama version is v0.40.5, released October 14, 2026. A v0.40.6 pre-release followed on October 16 but is not yet marked stable. Download it from ollama.com/download, or update in place with `curl https://ollama.ai/install.sh | sh` on Linux and `brew upgrade ollama` on macOS.',
+              a: 'The latest stable Ollama version is v0.40.22, released December 5, 2026. Download it from ollama.com/download, or update in place with `curl https://ollama.ai/install.sh | sh` on Linux and `brew upgrade ollama` on macOS.',
             },
             {
               q: 'Where can I find the Ollama changelog and release notes?',
-              a: 'Full release notes for every version live at github.com/ollama/ollama/releases, which lists each tag with its date and changelog. The most recent stable entries are v0.40.5 (October 14, 2026 -- NVIDIA Nemotron 3.5 Super support, cloud access for decision models), v0.40.4 (October 12 -- decision models in `ollama run --ask`, faster loading) and v0.40.0 (September 25 -- MLX by default on Apple Silicon).',
+              a: 'Full release notes for every version live at github.com/ollama/ollama/releases, which lists each tag with its date and changelog. The most recent stable entries are v0.40.22 (December 5, 2026 -- MLX conversation paging, DeepSeek V4.1 Flash on Apple hardware), v0.40.21 (December 4 -- Qwen4-35B-A3B), v0.40.5 (October 14, 2026 -- NVIDIA Nemotron 3.5 Super support, cloud access for decision models), v0.40.4 (October 12 -- decision models in `ollama run --ask`, faster loading) and v0.40.0 (September 25 -- MLX by default on Apple Silicon).',
             },
             {
               q: 'How do I check which Ollama version I have installed?',
-              a: 'Run `ollama --version` in your terminal. It prints a line such as `ollama version 0.40.5`. If the number is lower than the current release, update with `curl https://ollama.ai/install.sh | sh` (Linux) or `brew upgrade ollama` (macOS), then run `ollama --version` again to confirm.',
+              a: 'Run `ollama --version` in your terminal. It prints a line such as `ollama version 0.40.22`. If the number is lower than the current release, update with `curl https://ollama.ai/install.sh | sh` (Linux) or `brew upgrade ollama` (macOS), then run `ollama --version` again to confirm.',
             },
             {
               q: 'When was Ollama first released?',
-              a: 'Ollama\'s first release, v0.0.1, was published on GitHub on July 8, 2023, shortly after the repository was created on June 26, 2023. By October 2026 the project had reached v0.40.5. The full release list is at github.com/ollama/ollama/releases.',
+              a: 'Ollama\'s first release, v0.0.1, was published on GitHub on July 8, 2023, shortly after the repository was created on June 26, 2023. By December 2026 the project had reached v0.40.22. The full release list is at github.com/ollama/ollama/releases.',
             },
             {
               q: 'What are the newest Ollama models in 2026?',
@@ -440,6 +448,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: 'Qwen3 / Qwen3.8 (`ollama run qwen3:8b` or `ollama run qwen3.8:27b`) and Mistral Small 3.1 (`ollama run mistral-small3.1`) both include Russian in their native multilingual training. This page does not rank the two for Russian, so test both on your own prompts. Neither is Russian-origin -- for regulatory data-residency requirements specific to Russia, check the model licence and your organization\'s compliance requirements separately, as this article does not cover Russian data-localization law.',
             },
             { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+            { q: "How do I reduce memory use for long context in Ollama?", a: "Ollama can store the K/V context cache in 8-bit or 4-bit instead of the default f16. Set the environment variable `OLLAMA_KV_CACHE_TYPE` to `q8_0` (about half the cache memory of f16, with a very small loss in precision according to the Ollama FAQ) or `q4_0` (about a quarter, with a small to medium loss that can be more noticeable at higher context sizes). It needs Flash Attention, which Ollama enables automatically when the backend and devices support it, and it is a global setting that applies to every model. Source: docs.ollama.com/faq. PromptQuorum has not tested the quality impact on the models in this list." },
+            { q: "Does Ollama save my conversations to disk?", a: "Since v0.40.22 (December 5, 2026), Ollama's MLX runtime pages inactive conversations to disk and restores them when you return, so a long chat does not need its prompt reprocessed after the model was unloaded or Ollama restarted. According to the release notes, unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free; the size, expiry and location can be changed, or paging turned off (see the Ollama FAQ). It applies to models running on the MLX runtime." },
+            { q: "Does Laguna XS 2.1 work on macOS in Ollama?", a: "Ollama's library page for Laguna XS 2.1 carried a notice on December 12, 2026 that Ollama is investigating an issue using the model on macOS and will update the page once it is resolved. Check that page before pulling the 20 GB model on a Mac. PromptQuorum has not tested Laguna XS 2.1 on macOS." },
           ],
         },
         sources: {
@@ -454,18 +465,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Ollama. (2026). "Ollama Model Library." ollama.com/library](https://ollama.com/library) -- Official model library, download counts, tags, and quantization options.',
             '[Google AI for Developers. "Gemma documentation." ai.google.dev](https://ai.google.dev/gemma/docs) -- Gemma 4 family; vision + tool calling capabilities released April 2026.',
             '[Poolside. (2026). "Introducing Laguna XS 2.1." poolside.ai](https://poolside.ai/blog/introducing-laguna-xs-2-1) -- 33B/3B active MoE agentic coding model, SWE-bench Verified 70.9%, OpenMDW-1.1 license.',
-            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- Official release notes, v0.40.5 (October 14, 2026).',
+            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- Official release notes, v0.40.22 (December 5, 2026).',
           ],
         },
       },
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Ollama Latest Version 2026: v0.40.5 + Best Models by Use Case',
-        'description': 'Looking for the latest Ollama version and models? See v0.40.5, the full changelog, what is new, and which models are worth using for chat, coding, and reasoning.',
+        'headline': 'Ollama Latest Version 2026: v0.40.22 + Best Models by Use Case',
+        'description': 'Looking for the latest Ollama version and models? See v0.40.22, the full changelog, what is new, and which models are worth using for chat, coding, and reasoning.',
         'url': 'https://www.promptquorum.com/local-llms/top-open-source-models-ollama',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-10-19',
+        'dateModified': '2026-12-12',
         'proficiencyLevel': 'Beginner',
         'inLanguage': 'en',
         'audience': { '@type': 'Audience', 'audienceType': 'Beginners running their first local LLM on consumer hardware' },
@@ -567,7 +578,7 @@ schema: {
             'name': 'How often does the Ollama library get updated with new models?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'The Ollama team adds new models within days to weeks of major releases. Laguna XS 2.1 (July 2, 2026), Kimi K2.7 Code, Kimi K2.6 and Qwen3.8 all appeared within days of their releases. The current Ollama version is v0.40.5 (October 14, 2026). Follow the Ollama GitHub repository ([github.com/ollama/ollama](https://github.com/ollama/ollama)) or the Ollama Twitter/X account for new model announcements.',
+              'text': 'The Ollama team adds new models within days to weeks of major releases. Laguna XS 2.1 (July 2, 2026), Kimi K2.7 Code, Kimi K2.6 and Qwen3.8 all appeared within days of their releases. The current Ollama version is v0.40.22 (December 5, 2026). Follow the Ollama GitHub repository ([github.com/ollama/ollama](https://github.com/ollama/ollama)) or the Ollama Twitter/X account for new model announcements.',
             }
           },
           {
@@ -607,7 +618,7 @@ schema: {
             'name': 'What is the latest version of Ollama?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'The latest stable Ollama version is v0.40.5, released October 14, 2026. A v0.40.6 pre-release followed on October 16 but is not yet marked stable. Download it from ollama.com/download, or update in place with `curl https://ollama.ai/install.sh | sh` on Linux and `brew upgrade ollama` on macOS.',
+              'text': 'The latest stable Ollama version is v0.40.22, released December 5, 2026. Download it from ollama.com/download, or update in place with `curl https://ollama.ai/install.sh | sh` on Linux and `brew upgrade ollama` on macOS.',
             }
           },
           {
@@ -615,7 +626,7 @@ schema: {
             'name': 'Where can I find the Ollama changelog and release notes?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Full release notes for every version live at github.com/ollama/ollama/releases, which lists each tag with its date and changelog. The most recent stable entries are v0.40.5 (October 14, 2026 -- NVIDIA Nemotron 3.5 Super support, cloud access for decision models), v0.40.4 (October 12 -- decision models in `ollama run --ask`, faster loading) and v0.40.0 (September 25 -- MLX by default on Apple Silicon).',
+              'text': 'Full release notes for every version live at github.com/ollama/ollama/releases, which lists each tag with its date and changelog. The most recent stable entries are v0.40.22 (December 5, 2026 -- MLX conversation paging, DeepSeek V4.1 Flash on Apple hardware), v0.40.21 (December 4 -- Qwen4-35B-A3B), v0.40.5 (October 14, 2026 -- NVIDIA Nemotron 3.5 Super support, cloud access for decision models), v0.40.4 (October 12 -- decision models in `ollama run --ask`, faster loading) and v0.40.0 (September 25 -- MLX by default on Apple Silicon).',
             }
           },
           {
@@ -623,7 +634,7 @@ schema: {
             'name': 'How do I check which Ollama version I have installed?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Run `ollama --version` in your terminal. It prints a line such as `ollama version 0.40.5`. If the number is lower than the current release, update with `curl https://ollama.ai/install.sh | sh` (Linux) or `brew upgrade ollama` (macOS), then run `ollama --version` again to confirm.',
+              'text': 'Run `ollama --version` in your terminal. It prints a line such as `ollama version 0.40.22`. If the number is lower than the current release, update with `curl https://ollama.ai/install.sh | sh` (Linux) or `brew upgrade ollama` (macOS), then run `ollama --version` again to confirm.',
             }
           },
           {
@@ -631,7 +642,7 @@ schema: {
             'name': 'When was Ollama first released?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ollama\'s first release, v0.0.1, was published on GitHub on July 8, 2023, shortly after the repository was created on June 26, 2023. By October 2026 the project had reached v0.40.5. The full release list is at github.com/ollama/ollama/releases.',
+              'text': 'Ollama\'s first release, v0.0.1, was published on GitHub on July 8, 2023, shortly after the repository was created on June 26, 2023. By December 2026 the project had reached v0.40.22. The full release list is at github.com/ollama/ollama/releases.',
             }
           },
           {
@@ -659,19 +670,19 @@ schema: {
       designSkin: 'hub',
       freshness_tier: 'monthly',
       theme: 'Best Models',
-      title: 'Ollama Última Versión 2026: v0.40.5 + Mejores Modelos por Caso de Uso',
-      seoTitle: 'Ollama Última Versión 2026: v0.40.5 + 10 Mejores Modelos',
-      intro: 'La versión estable actual de Ollama es la v0.40.5 (14 de octubre de 2026), que añade NVIDIA Nemotron 3.5 Super y Bolt, compatibilidad con modelos de decisión y motores llama.cpp y MLX actualizados; la v0.40.6 es una versión preliminar. Desde la v0.33.1 de agosto, Ollama convirtió MLX en el motor por defecto en Apple Silicon (v0.40.0) y añadió la integración con ChatGPT Desktop (v0.34.0). El mejor modelo general en hardware doméstico sigue siendo Qwen3.8-27B (61,7 en SWE-bench Pro según Qwen, descarga de 18 GB, cabe en una tarjeta de 24 GB o un Mac de 32 GB); el mejor para programar depende de tu equipo: consulta el desglose por caso de uso más abajo.',
-      metaDescription: 'La última versión de Ollama es la v0.40.5. Consulta qué cambió desde la v0.33, los modelos más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2) y cuál es el mejor para chat, código y visión.',
+      title: 'Ollama Última Versión 2026: v0.40.22 + Mejores Modelos por Caso de Uso',
+      seoTitle: 'Ollama Última Versión 2026: v0.40.22 + 10 Mejores Modelos',
+      intro: 'La versión estable actual de Ollama es la v0.40.22 (5 de diciembre de 2026), que añade compatibilidad con Qwen4-35B-A3B (v0.40.21), paginación de conversaciones en MLX y DeepSeek V4.1 Flash en hardware de Apple; NVIDIA Nemotron 3.5 Super y Bolt llegaron en la v0.40.5. Desde la v0.33.1 de agosto, Ollama convirtió MLX en el motor por defecto en Apple Silicon (v0.40.0) y añadió la integración con ChatGPT Desktop (v0.34.0). El mejor modelo general en hardware doméstico sigue siendo Qwen3.8-27B (61,7 en SWE-bench Pro según Qwen, descarga de 18 GB, cabe en una tarjeta de 24 GB o un Mac de 32 GB); el mejor para programar depende de tu equipo: consulta el desglose por caso de uso más abajo.',
+      metaDescription: 'La última versión de Ollama es la v0.40.22. Consulta qué cambió desde la v0.33, los modelos más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2) y cuál es el mejor para chat, código y visión.',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-es.webp',
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**La versión estable actual de Ollama es la v0.40.5 (14 de octubre de 2026); la v0.40.6 (16 de octubre) es una versión preliminar. Los modelos más nuevos son NVIDIA Nemotron 3.5 Super (120B, visión-lenguaje) y Bolt (MoE de 74B totales / 9B activos, 25 GB) en la v0.40.5, junto con Nemotron 3.5 Lightning (MoE de 30B, 3B activos) para agentes siempre activos. El mejor modelo general en hardware doméstico es Qwen3.8-27B (61,7 en SWE-bench Pro según Qwen, 18 GB, cabe en una tarjeta de 24 GB). Otras opciones destacadas: Devstral Small 2 y Laguna XS 2.1 (programación agéntica local; Kimi K2.6 es de escala frontera pero solo en la nube en Ollama), gpt-oss:20b (mejor modelo pequeño / 16 GB), qwen3:30b (equilibrado), DeepSeek-R1 (razonamiento), Gemma 4 (visión/herramientas, ahora también 12B y 31B), Granite 4.2 (IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0 (uso general sin censura) y Llama 4 Scout (contexto largo de 10M / multimodal). La familia Llama sigue siendo la más descargada.**',
+      leadAnswerBlock: '**La versión estable actual de Ollama es la v0.40.22 (5 de diciembre de 2026). Los modelos más nuevos son Qwen4-35B-A3B (Alibaba, 4 de diciembre de 2026), NVIDIA Nemotron 3.5 Super (120B, visión-lenguaje) y Bolt (MoE de 74B totales / 9B activos, 25 GB) en la v0.40.5, junto con Nemotron 3.5 Lightning (MoE de 30B, 3B activos) para agentes siempre activos. El mejor modelo general en hardware doméstico es Qwen3.8-27B (61,7 en SWE-bench Pro según Qwen, 18 GB, cabe en una tarjeta de 24 GB). Otras opciones destacadas: Devstral Small 2 y Laguna XS 2.1 (programación agéntica local; Kimi K2.6 es de escala frontera pero solo en la nube en Ollama), gpt-oss:20b (mejor modelo pequeño / 16 GB), qwen3:30b (equilibrado), DeepSeek-R1 (razonamiento), Gemma 4 (visión/herramientas, ahora también 12B y 31B), Granite 4.2 (IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0 (uso general sin censura) y Llama 4 Scout (contexto largo de 10M / multimodal). La familia Llama sigue siendo la más descargada.**',
       quickAnswerTop: {
         es: {
           question: '¿Cuál es la última versión de Ollama y los mejores modelos en 2026?',
-          answer: 'La última versión estable de Ollama es la v0.40.5 (14 de octubre de 2026); la v0.40.6 es preliminar. Los modelos más nuevos son NVIDIA Nemotron 3.5 Super y Bolt, junto con Nemotron 3.5 Lightning para agentes siempre activos. Los mejores modelos de código abierto para Ollama en 2026 son Qwen3.8-27B (mejor general en hardware doméstico, 18 GB), Devstral Small 2 y Laguna XS 2.1 (mejor programación agéntica local; Kimi K2.6 es solo en la nube en Ollama), gpt-oss:20b (mejor pequeño / 16 GB, razonamiento ajustable), qwen3:30b (equilibrado), Gemma 4 (visión + herramientas), Llama 4 Scout (mejor contexto largo de 10M / multimodal), Dolphin 3.0 (mejor uso general sin censura) y DeepSeek-R1 (mejor razonamiento). Instala cualquiera con: ollama pull <nombre-del-modelo>',
+          answer: 'La última versión estable de Ollama es la v0.40.22 (5 de diciembre de 2026). Los modelos más nuevos son Qwen4-35B-A3B (Alibaba, 4 de diciembre de 2026), NVIDIA Nemotron 3.5 Super y Bolt, junto con Nemotron 3.5 Lightning para agentes siempre activos. Los mejores modelos de código abierto para Ollama en 2026 son Qwen3.8-27B (mejor general en hardware doméstico, 18 GB), Devstral Small 2 y Laguna XS 2.1 (mejor programación agéntica local; Kimi K2.6 es solo en la nube en Ollama), gpt-oss:20b (mejor pequeño / 16 GB, razonamiento ajustable), qwen3:30b (equilibrado), Gemma 4 (visión + herramientas), Llama 4 Scout (mejor contexto largo de 10M / multimodal), Dolphin 3.0 (mejor uso general sin censura) y DeepSeek-R1 (mejor razonamiento). Instala cualquiera con: ollama pull <nombre-del-modelo>',
           bullets: [
-            '→Última versión: Ollama v0.40.5 (14 de octubre de 2026) — Nemotron 3.5 Super y Bolt, modelos de decisión, llama.cpp y MLX actualizados. La v0.40.6 es preliminar',
+            '→Última versión: Ollama v0.40.22 (5 de diciembre de 2026) — Qwen4-35B-A3B, paginación de conversaciones en MLX, DeepSeek V4.1 Flash en hardware de Apple',
             '→Desde la v0.33: MLX es el motor por defecto en Apple Silicon (v0.40.0), modelos de Ollama en ChatGPT Desktop (v0.34.0), actualizaciones de modelos en segundo plano (v0.40.2)',
             '→Qwen3.8-27B — mejor general en hardware doméstico, 61,7 SWE-bench Pro (según Qwen), descarga de 18 GB',
             '→Devstral Small 2 (15 GB) y Laguna XS 2.1 (20 GB) — programación agéntica local; Kimi K2.6 y K2.7 Code son solo etiquetas en la nube',
@@ -681,7 +692,7 @@ schema: {
             '→Llama 4 Scout — contexto largo (10M tokens) + multimodal, ~55 GB en Q4',
             '→DeepSeek-R1 — mejor razonamiento/matemáticas; gpt-oss:20b para razonamiento ajustable (DeepSeek lanzó después DeepSeek-V4 — Flash/Pro — como generación abierta más reciente; R1/V3 siguen siendo válidos en local)',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
       },
       audience: 'Principiantes que ejecutan su primer LLM local en hardware de consumo',
@@ -725,8 +736,9 @@ schema: {
           id: 'whats-new-ollama-july-2026',
           title: '¿Cuál es la última versión de Ollama y qué ha cambiado?',
           content: [
-            '**Versión actual de Ollama: v0.40.5** (lanzada el 14 de octubre de 2026). Es la última versión estable, disponible en ollama.com/download. El 16 de octubre apareció una versión preliminar v0.40.6, todavía no marcada como estable. Actualiza con `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`) y confirma con `ollama --version`.',
+            '**Versión actual de Ollama: v0.40.22** (lanzada el 5 de diciembre de 2026). Es la última versión estable, disponible en ollama.com/download. Actualiza con `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`) y confirma con `ollama --version`.',
             '**Qué cambió en la serie v0.33–v0.40 (agosto–octubre de 2026):** v0.33.0 (21 de agosto) habilitó Claude Desktop como gateway de terceros y volvió más fiables los puntos de restauración de la caché KV. v0.34.0 (5 de septiembre) permitió usar modelos de Ollama en ChatGPT Desktop y aceleró la salida estructurada en Apple Silicon; v0.34.1 (14 de septiembre) dejó de marcar como experimental `ollama create` con safetensors en MLX. v0.40.0 (25 de septiembre) ejecuta por defecto con MLX en Apple Silicon las arquitecturas compatibles, como qwen3.8, gemma4 y qwen3.6. v0.35.0 (28 de septiembre) añadió los modelos de decisión mediante `/v1/systemone` —modelos que devuelven opciones, probabilidades y puntuaciones en lugar de texto, empezando por Nimble y Tev1— y v0.35.1 (29 de septiembre) incorporó los modelos multimodales Clef. v0.40.2 (8 de octubre) conserva copias de seguridad al actualizar modelos antiguos en segundo plano, v0.40.4 (12 de octubre) añadió `ollama run <modelo-de-decisión> --ask` y v0.40.5 (14 de octubre) sumó soporte para NVIDIA Nemotron 3.5 Super y acceso en la nube a los modelos de decisión Clef. Notas completas: github.com/ollama/ollama/releases.',
+            '**Qué cambió de la v0.40.6 a la v0.40.22 (16 de octubre - 5 de diciembre de 2026):** la v0.40.6 (16 de octubre) es una versión estable normal, no preliminar. La v0.40.8 (21 de octubre) añadió Flint, el modelo de programación de Recursive (mixture-of-experts de 40B, unos 2,5B de parámetros activos, Apache 2.0, contexto de 256K, 23 GB en Ollama; en el lanzamiento solo funcionaba en macOS). La v0.40.10 (23 de octubre) añadió Nemotron 3.5 Bolt E4B, un modelo visión-lenguaje más pequeño basado en Gemma 4, y la v0.40.11 (24 de octubre) la generación de voz en macOS. La v0.40.17 (10 de noviembre) añadió Inkling 2 Mini de Thinking Machines (26B de parámetros, 5,4B activos, unos 20 GB en un Mac; en esa versión solo Apple silicon). La v0.40.21 (4 de diciembre) añadió Qwen4-35B-A3B de Alibaba, y la v0.40.22 (5 de diciembre) incorporó la paginación de conversaciones en MLX (los chats inactivos se guardan en disco y se restauran; los que no se usan caducan a las 24 horas) y compatibilidad local con DeepSeek V4.1 Flash en hardware de Apple, que según Ollama requiere al menos 300 GB de VRAM. Notas completas: github.com/ollama/ollama/releases.',
             '**Modelos más nuevos de la biblioteca (2026):**',
           ],
           items: [
@@ -740,14 +752,18 @@ schema: {
             '**gpt-oss** (OpenAI, 2026) — MoE de pesos abiertos: gpt-oss:20b (21B total / 3,6B activos, se ejecuta en 16 GB, ~nivel o3-mini, razonamiento ajustable) y gpt-oss:120b (80 GB). Descarga: `ollama pull gpt-oss:20b`',
             '**Gemma 4** (Google, 2 de abril de 2026) — Tamaños multimodales E2B / E4B / E12B (26B MoE) / E27B (31B denso), todos con visión y tool calling. Ahora ~90% más rápido en Apple Silicon (actualización MLX de julio de 2026). E4B se ejecuta en ~6 GB de VRAM. Descarga: `ollama pull gemma4:e4b`',
           ],
-          codeBlock: '# Update Ollama to the latest version (v0.40.5)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.5\n\n# Pull the newest 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# Update Ollama to the latest version (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.22\n\n# Pull the newest 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: '¿Cuál es el historial de versiones de Ollama?',
-          content: '**Ollama publicó su primera versión, v0.0.1, el 8 de julio de 2023 y llegó a v0.40.5 el 14 de octubre de 2026.** La tabla recoge las versiones que cambiaron lo que se puede hacer con Ollama; todas las etiquetas, con sus notas completas, están en github.com/ollama/ollama/releases. La numeración saltó de v0.35 a v0.40 a finales de septiembre de 2026, por lo que v0.40.0 (25 de septiembre) aparece junto a las versiones v0.35 (28-29 de septiembre) en GitHub.',
+          content: '**Ollama publicó su primera versión, v0.0.1, el 8 de julio de 2023 y llegó a v0.40.22 el 5 de diciembre de 2026.** La tabla recoge las versiones que cambiaron lo que se puede hacer con Ollama; todas las etiquetas, con sus notas completas, están en github.com/ollama/ollama/releases. La numeración saltó de v0.35 a v0.40 a finales de septiembre de 2026, por lo que v0.40.0 (25 de septiembre) aparece junto a las versiones v0.35 (28-29 de septiembre) en GitHub.',
           rows: [
+            { 'Versión': 'v0.40.22', 'Fecha': '5 dic 2026', 'Cambio clave': 'Paginación de conversaciones MLX; DeepSeek V4.1 Flash' },
+            { 'Versión': 'v0.40.21', 'Fecha': '4 dic 2026', 'Cambio clave': 'Qwen4-35B-A3B' },
+            { 'Versión': 'v0.40.17', 'Fecha': '10 nov 2026', 'Cambio clave': 'Inkling 2 Mini' },
+            { 'Versión': 'v0.40.8', 'Fecha': '21 oct 2026', 'Cambio clave': 'Modelo de programación Flint' },
             { 'Versión': 'v0.40.5', 'Fecha': '14 oct 2026', 'Cambio clave': 'Nemotron 3.5 Super; modelos de decisión en la nube' },
             { 'Versión': 'v0.40.0', 'Fecha': '25 sep 2026', 'Cambio clave': 'MLX por defecto en Apple Silicon' },
             { 'Versión': 'v0.35.0', 'Fecha': '28 sep 2026', 'Cambio clave': 'Modelos de decisión vía /v1/systemone' },
@@ -804,6 +820,9 @@ schema: {
           title: '¿Qué modelos se añadieron a Ollama más recientemente?',
           content: 'Estos son los modelos más nuevos de la biblioteca de Ollama en julio de 2026, del más reciente al más antiguo. Confirma la disponibilidad con `ollama pull <modelo>` antes de construir flujos de trabajo — los nuevos modelos aparecen en ollama.com/library a los pocos días de su lanzamiento.',
           rows: [
+            { 'Modelo': '[qwen4](https://ollama.com/library/qwen4)', 'Lanzamiento': '4 de diciembre de 2026', 'Mejor para': 'Alibaba — MoE 35B/3B activos, Apache 2.0, contexto 1M, 37 GB (q4_K_M); no probado por PromptQuorum', 'Comando Ollama': 'ollama run qwen4' },
+            { 'Modelo': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Lanzamiento': '10 de noviembre de 2026', 'Mejor para': 'Thinking Machines — 26B/5,4B activos, visión + herramientas, build MLX de ~20 GB (Apple silicon)', 'Comando Ollama': 'ollama run inkling-2-mini' },
+            { 'Modelo': '[flint](https://ollama.com/library/flint)', 'Lanzamiento': '21 de octubre de 2026', 'Mejor para': 'Recursive — MoE 40B, ~2,5B activos, agentes de programación, Apache 2.0, 256K, 23 GB', 'Comando Ollama': 'ollama run flint' },
             { 'Modelo': '[nemotron-3.5-super](https://ollama.com/library/nemotron-3.5-super)', 'Lanzamiento': 'Octubre de 2026', 'Mejor para': 'NVIDIA — MoE visión-lenguaje, 120B/12B activos, contexto 1M, herramientas', 'Comando Ollama': 'ollama run nemotron-3.5-super' },
             { 'Modelo': '[nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt)', 'Lanzamiento': 'Octubre de 2026', 'Mejor para': 'NVIDIA — MoE 74B/9B activos para una GPU de 24 GB', 'Comando Ollama': 'ollama run nemotron-3.5-bolt' },
             { 'Modelo': '[nemotron-3.5-lightning](https://ollama.com/library/nemotron-3.5-lightning)', 'Lanzamiento': '11 de agosto de 2026', 'Mejor para': 'NVIDIA — MoE 30B/3B activos para agentes siempre activos', 'Comando Ollama': 'ollama run nemotron-3.5-lightning' },
@@ -945,18 +964,21 @@ schema: {
             { q: '¿Son todos los modelos de Ollama verdaderamente de código abierto?', a: 'No todos. La biblioteca de Ollama incluye modelos con licencias variadas. Llama 3.x/4.x usan la Meta Llama Community Licence (no aprobada por OSI como código abierto -- restringe el uso comercial por encima de 700M de usuarios activos mensuales). Mistral Small 3.1, Qwen3, Qwen3.8, Devstral Small 2 y Gemma 4 son Apache 2.0 (completamente de código abierto); Gemma 2 y Gemma 3 usan los Términos de uso de Gemma de Google, que no están aprobados por la OSI. Kimi K2.6 tiene licencia Modified MIT (compatible con uso comercial con cláusula de atribución). Laguna XS 2.1 usa OpenMDW-1.1 (permisiva, uso comercial permitido, no aprobada por OSI). Siempre verifica la licencia antes del despliegue comercial.' },
             { q: '¿Qué modelo Dolphin debería usar con Ollama?', a: 'Usa Dolphin 3.0 (`ollama pull dolphin3`), no el más antiguo `dolphin-mistral` (última actualización en 2024, basado en Mistral 0.2). Dolphin 3.0, mantenido por Cognitive Computations (Eric Hartford), está basado en Llama 3.1, no tiene filtrado de contenido integrado y está diseñado como modelo local de propósito general para programación, matemáticas, tareas agénticas y chat sin restricciones de contenido integradas. Al no incluir filtrado de seguridad propio, tú eres responsable del uso de sus resultados, y se aplican los términos de la licencia de Llama 3.1.' },
             { q: '¿Qué modelo de embeddings debería usar con Ollama para RAG?', a: '`nomic-embed-text` es la opción estándar -- un modelo de 137M de parámetros que genera embeddings de 768 dimensiones, se ejecuta en milisegundos por documento y está específicamente diseñado para tareas de recuperación. Descárgalo con `ollama pull nomic-embed-text`. Úsalo con el RAG integrado de Open WebUI, OllamaEmbeddings de LangChain o LlamaIndex.' },
-            { q: '¿Cuál es la última versión de Ollama?', a: 'La última versión estable de Ollama es la v0.40.5, publicada el 14 de octubre de 2026. El 16 de octubre apareció una versión preliminar v0.40.6 que todavía no está marcada como estable. Descárgala en ollama.com/download o actualiza con `curl https://ollama.ai/install.sh | sh` en Linux y `brew upgrade ollama` en macOS.' },
-            { q: '¿Dónde puedo ver el changelog y las notas de versión de Ollama?', a: 'Las notas de cada versión están en github.com/ollama/ollama/releases, con la fecha y el changelog de cada tag. Las entradas estables más recientes son v0.40.5 (14 de octubre de 2026 -- soporte de NVIDIA Nemotron 3.5 Super, acceso en la nube a los modelos de decisión), v0.40.4 (12 de octubre -- modelos de decisión en `ollama run --ask`, carga más rápida) y v0.40.0 (25 de septiembre -- MLX por defecto en Apple Silicon).' },
-            { q: '¿Cómo compruebo qué versión de Ollama tengo instalada?', a: 'Ejecuta `ollama --version` en la terminal. Devuelve una línea como `ollama version 0.40.5`. Si el número es inferior al de la versión actual, actualiza con `curl https://ollama.ai/install.sh | sh` (Linux) o `brew upgrade ollama` (macOS) y vuelve a ejecutar `ollama --version` para confirmarlo.' },
-            { q: '¿Cuándo se lanzó Ollama por primera vez?', a: 'La primera versión de Ollama, v0.0.1, se publicó en GitHub el 8 de julio de 2023, poco después de crearse el repositorio el 26 de junio de 2023. En octubre de 2026 el proyecto había llegado a v0.40.5. La lista completa está en github.com/ollama/ollama/releases.' },
-            { q: '¿Con qué frecuencia se actualiza la biblioteca de Ollama con nuevos modelos?', a: 'El equipo de Ollama añade nuevos modelos en días o semanas tras los lanzamientos principales. Laguna XS 2.1 (2 de julio de 2026), Kimi K2.7 Code, Kimi K2.6 y Qwen3.8 aparecieron a los pocos días de sus lanzamientos. La versión actual de Ollama es v0.40.5 (14 de octubre de 2026). Sigue el repositorio GitHub de Ollama ([github.com/ollama/ollama](https://github.com/ollama/ollama)) o la cuenta de Twitter/X de Ollama para anuncios de nuevos modelos.' },
+            { q: '¿Cuál es la última versión de Ollama?', a: 'La última versión estable de Ollama es la v0.40.22, publicada el 5 de diciembre de 2026. Descárgala en ollama.com/download o actualiza con `curl https://ollama.ai/install.sh | sh` en Linux y `brew upgrade ollama` en macOS.' },
+            { q: '¿Dónde puedo ver el changelog y las notas de versión de Ollama?', a: 'Las notas de cada versión están en github.com/ollama/ollama/releases, con la fecha y el changelog de cada tag. Las entradas estables más recientes son v0.40.22 (5 de diciembre de 2026 -- paginación de conversaciones en MLX, DeepSeek V4.1 Flash en hardware de Apple), v0.40.21 (4 de diciembre -- Qwen4-35B-A3B), v0.40.5 (14 de octubre de 2026 -- soporte de NVIDIA Nemotron 3.5 Super, acceso en la nube a los modelos de decisión), v0.40.4 (12 de octubre -- modelos de decisión en `ollama run --ask`, carga más rápida) y v0.40.0 (25 de septiembre -- MLX por defecto en Apple Silicon).' },
+            { q: '¿Cómo compruebo qué versión de Ollama tengo instalada?', a: 'Ejecuta `ollama --version` en la terminal. Devuelve una línea como `ollama version 0.40.22`. Si el número es inferior al de la versión actual, actualiza con `curl https://ollama.ai/install.sh | sh` (Linux) o `brew upgrade ollama` (macOS) y vuelve a ejecutar `ollama --version` para confirmarlo.' },
+            { q: '¿Cuándo se lanzó Ollama por primera vez?', a: 'La primera versión de Ollama, v0.0.1, se publicó en GitHub el 8 de julio de 2023, poco después de crearse el repositorio el 26 de junio de 2023. En diciembre de 2026 el proyecto había llegado a v0.40.22. La lista completa está en github.com/ollama/ollama/releases.' },
+            { q: '¿Con qué frecuencia se actualiza la biblioteca de Ollama con nuevos modelos?', a: 'El equipo de Ollama añade nuevos modelos en días o semanas tras los lanzamientos principales. Laguna XS 2.1 (2 de julio de 2026), Kimi K2.7 Code, Kimi K2.6 y Qwen3.8 aparecieron a los pocos días de sus lanzamientos. La versión actual de Ollama es v0.40.22 (5 de diciembre de 2026). Sigue el repositorio GitHub de Ollama ([github.com/ollama/ollama](https://github.com/ollama/ollama)) o la cuenta de Twitter/X de Ollama para anuncios de nuevos modelos.' },
             { q: '¿Cuál es la diferencia entre `ollama pull` y `ollama run`?', a: '`ollama pull` descarga el archivo del modelo al almacenamiento local (operación única). `ollama run` inicia una sesión interactiva inmediatamente después de descargar, o reutiliza el modelo ya descargado si está disponible. Puedes descargar una vez y ejecutar múltiples veces sin volver a descargar.' },
             { q: '¿Puedo ejecutar varios modelos simultáneamente en la misma máquina?', a: 'Sí, si tu hardware tiene suficiente VRAM. Usa ventanas de terminal o sesiones de shell separadas -- una ventana ejecuta `ollama run llama3.2` mientras otra ejecuta `ollama run qwen2.5:7b`. Ollama gestiona automáticamente el uso compartido de VRAM. Monitorea `nvidia-smi` o la actividad del sistema para evitar sobrecargas.' },
             { q: '¿Cómo actualizo un modelo a la última versión?', a: '`ollama pull [nombre-del-modelo]` verifica las actualizaciones y descarga la última versión si está disponible. Para revertir o usar versiones específicas, usa tags de versión: `ollama pull llama3.1:8b` o `ollama pull llama3.1:8b-instruct-q4_K_M`. Comprueba las versiones disponibles con `ollama show [nombre-del-modelo]`.' },
             { q: '¿Los modelos de código abierto en Ollama son realmente gratuitos para uso comercial?', a: 'La mayoría sí, pero no todos. Llama 3.x (Meta Llama Community Licence) restringe el uso comercial por encima de 700M de usuarios activos mensuales. Mistral Small 3.1, Qwen3 y Gemma 4 usan Apache 2.0 (completamente compatible con uso comercial); Gemma 2 y Gemma 3 usan los Términos de uso de Gemma de Google, que permiten el uso comercial bajo ciertas condiciones. Verifica siempre la licencia antes del despliegue empresarial -- consulta la página de Hugging Face del modelo o la entrada de la biblioteca de Ollama.' },
             { q: '¿Qué modelos de Ollama funcionan mejor para tareas en ruso?', a: 'Qwen3 / Qwen3.8 (`ollama run qwen3:8b` o `ollama run qwen3.8:27b`) y Mistral Small 3.1 (`ollama run mistral-small3.1`) incluyen ambos el ruso en su entrenamiento multilingüe nativo. Esta página no los clasifica para ruso; prueba ambos con tus propios prompts. Ninguno es de origen ruso.' },
-            { q: '¿Cuáles son los mejores nuevos modelos de Ollama en julio de 2026?', a: 'Las últimas incorporaciones son la familia Nemotron 3.5 de NVIDIA (Lightning: MoE de 30B con 3B activos; Super: MoE visión-lenguaje de 120B con 12B activos y hasta 1M de tokens de contexto; Bolt: 74B con 9B activos para una GPU de 24 GB), junto con Laguna XS 2.1 (Poolside, OpenMDW-1.1 -- programación agéntica de largo alcance, SWE-bench Verified 70,9%, 33B/3B activos MoE) y Kimi K2.7 Code (Moonshot AI -- modelo agéntico enfocado en programación basado en Kimi K2.6). Se suman a la alineación establecida de 2026: Kimi K2.6 (Modified MIT, MoE de frontera para programación, SWE-Bench Pro 58.6), Qwen3.8-27B (mejor general en hardware de consumo, 61,7 SWE-bench Pro), GLM-5.3 (744B/40B activos MoE, MIT, SWE-Bench Pro 58.4) y gpt-oss:20b (mejor pequeño / 16 GB, ~o3-mini). Algunos modelos recién listados, como mistral-large-4 y beam, son solo en la nube (etiqueta `:cloud`) y no se ejecutan en local. Comandos: ollama run nemotron-3.5-lightning, ollama run nemotron-3.5-super, ollama run laguna-xs-2.1, ollama run kimi-k2.7-code:cloud, ollama run qwen3.8:27b.' },
+            { q: '¿Cuáles son los modelos nuevos más recientes de Ollama?', a: 'Las últimas incorporaciones son la familia Nemotron 3.5 de NVIDIA (Lightning: MoE de 30B con 3B activos; Super: MoE visión-lenguaje de 120B con 12B activos y hasta 1M de tokens de contexto; Bolt: 74B con 9B activos para una GPU de 24 GB), junto con Laguna XS 2.1 (Poolside, OpenMDW-1.1 -- programación agéntica de largo alcance, SWE-bench Verified 70,9%, 33B/3B activos MoE) y Kimi K2.7 Code (Moonshot AI -- modelo agéntico enfocado en programación basado en Kimi K2.6). Se suman a la alineación establecida de 2026: Kimi K2.6 (Modified MIT, MoE de frontera para programación, SWE-Bench Pro 58.6), Qwen3.8-27B (mejor general en hardware de consumo, 61,7 SWE-bench Pro), GLM-5.3 (744B/40B activos MoE, MIT, SWE-Bench Pro 58.4) y gpt-oss:20b (mejor pequeño / 16 GB, ~o3-mini). Algunos modelos recién listados, como mistral-large-4 y beam, son solo en la nube (etiqueta `:cloud`) y no se ejecutan en local. Comandos: ollama run nemotron-3.5-lightning, ollama run nemotron-3.5-super, ollama run laguna-xs-2.1, ollama run kimi-k2.7-code:cloud, ollama run qwen3.8:27b.' },
             { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+            { q: "¿Cómo reduzco el uso de memoria con contexto largo en Ollama?", a: "Ollama puede guardar la caché K/V del contexto en 8 o 4 bits en lugar del f16 por defecto. Establece la variable de entorno `OLLAMA_KV_CACHE_TYPE` en `q8_0` (aproximadamente la mitad de memoria de caché que f16, con una pérdida de precisión muy pequeña según las FAQ de Ollama) o `q4_0` (aproximadamente un cuarto, con una pérdida pequeña o media que puede notarse más con contextos grandes). Requiere Flash Attention, que Ollama activa automáticamente cuando el backend y los dispositivos lo admiten, y es un ajuste global que afecta a todos los modelos. Fuente: docs.ollama.com/faq. PromptQuorum no ha probado el efecto en la calidad de los modelos de esta lista." },
+            { q: "¿Guarda Ollama mis conversaciones en el disco?", a: "Desde la v0.40.22 (5 de diciembre de 2026), el runtime MLX de Ollama pagina las conversaciones inactivas al disco y las restaura cuando vuelves, de modo que un chat largo no necesita reprocesar su prompt tras descargar el modelo o reiniciar Ollama. Según las notas de la versión, las conversaciones sin uso caducan a las 24 horas y pueden ocupar hasta el 10 % del sistema de archivos, mientras Ollama mantiene libre al menos el 5 % del disco; se puede cambiar el tamaño, la caducidad y la ubicación, o desactivar la paginación (consulta las FAQ de Ollama). Se aplica a los modelos que se ejecutan en el runtime MLX." },
+            { q: "¿Funciona Laguna XS 2.1 en macOS con Ollama?", a: "La página de Laguna XS 2.1 en la biblioteca de Ollama mostraba el 12 de diciembre de 2026 un aviso de que Ollama está investigando un problema al usar el modelo en macOS y que actualizará la página cuando se resuelva. Revisa esa página antes de descargar el modelo de 20 GB en un Mac. PromptQuorum no ha probado Laguna XS 2.1 en macOS." },
           ],
         },
         sources: {
@@ -976,15 +998,15 @@ schema: {
       schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Ollama última versión 2026: v0.40.5 + mejores modelos por caso de uso',
-        'description': '¿Buscas la última versión de Ollama y sus modelos? Consulta v0.40.5, el changelog completo, qué hay de nuevo y qué modelos vale la pena usar para chat, programación y razonamiento.',
+        'headline': 'Ollama última versión 2026: v0.40.22 + mejores modelos por caso de uso',
+        'description': '¿Buscas la última versión de Ollama y sus modelos? Consulta v0.40.22, el changelog completo, qué hay de nuevo y qué modelos vale la pena usar para chat, programación y razonamiento.',
         'url': 'https://www.promptquorum.com/es/local-llms/top-open-source-models-ollama',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-10-19',
+        'dateModified': '2026-12-12',
         'proficiencyLevel': 'Beginner',
         'about': [
           { '@type': 'Thing', 'name': 'Mejores modelos Ollama 2026' },
-          { '@type': 'Thing', 'name': 'Lista de modelos Ollama julio de 2026' },
+          { '@type': 'Thing', 'name': 'Lista de modelos Ollama 2026' },
           { '@type': 'Thing', 'name': 'DeepSeek-R1 Ollama' },
           { '@type': 'Thing', 'name': 'Gemma 4 Ollama' },
           { '@type': 'Thing', 'name': 'Qwen3.8 / Qwen3-Coder Ollama' },
@@ -1135,7 +1157,7 @@ schema: {
             'name': '¿Cuál es la última versión de Ollama?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La última versión estable de Ollama es la v0.40.5, publicada el 14 de octubre de 2026. El 16 de octubre apareció una versión preliminar v0.40.6 que todavía no está marcada como estable. Descárgala en ollama.com/download o actualiza con `curl https://ollama.ai/install.sh | sh` en Linux y `brew upgrade ollama` en macOS.',
+              'text': 'La última versión estable de Ollama es la v0.40.22, publicada el 5 de diciembre de 2026. Descárgala en ollama.com/download o actualiza con `curl https://ollama.ai/install.sh | sh` en Linux y `brew upgrade ollama` en macOS.',
             },
           },
           {
@@ -1143,7 +1165,7 @@ schema: {
             'name': '¿Dónde puedo ver el changelog y las notas de versión de Ollama?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Las notas de cada versión están en github.com/ollama/ollama/releases, con la fecha y el changelog de cada tag. Las entradas estables más recientes son v0.40.5 (14 de octubre de 2026 -- soporte de NVIDIA Nemotron 3.5 Super, acceso en la nube a los modelos de decisión), v0.40.4 (12 de octubre -- modelos de decisión en `ollama run --ask`, carga más rápida) y v0.40.0 (25 de septiembre -- MLX por defecto en Apple Silicon).',
+              'text': 'Las notas de cada versión están en github.com/ollama/ollama/releases, con la fecha y el changelog de cada tag. Las entradas estables más recientes son v0.40.22 (5 de diciembre de 2026 -- paginación de conversaciones en MLX, DeepSeek V4.1 Flash en hardware de Apple), v0.40.21 (4 de diciembre -- Qwen4-35B-A3B), v0.40.5 (14 de octubre de 2026 -- soporte de NVIDIA Nemotron 3.5 Super, acceso en la nube a los modelos de decisión), v0.40.4 (12 de octubre -- modelos de decisión en `ollama run --ask`, carga más rápida) y v0.40.0 (25 de septiembre -- MLX por defecto en Apple Silicon).',
             },
           },
           {
@@ -1151,7 +1173,7 @@ schema: {
             'name': '¿Cómo compruebo qué versión de Ollama tengo instalada?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ejecuta `ollama --version` en la terminal. Devuelve una línea como `ollama version 0.40.5`. Si el número es inferior al de la versión actual, actualiza con `curl https://ollama.ai/install.sh | sh` (Linux) o `brew upgrade ollama` (macOS) y vuelve a ejecutar `ollama --version` para confirmarlo.',
+              'text': 'Ejecuta `ollama --version` en la terminal. Devuelve una línea como `ollama version 0.40.22`. Si el número es inferior al de la versión actual, actualiza con `curl https://ollama.ai/install.sh | sh` (Linux) o `brew upgrade ollama` (macOS) y vuelve a ejecutar `ollama --version` para confirmarlo.',
             },
           },
           {
@@ -1159,7 +1181,7 @@ schema: {
             'name': '¿Cuándo se lanzó Ollama por primera vez?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La primera versión de Ollama, v0.0.1, se publicó en GitHub el 8 de julio de 2023, poco después de crearse el repositorio el 26 de junio de 2023. En octubre de 2026 el proyecto había llegado a v0.40.5. La lista completa está en github.com/ollama/ollama/releases.',
+              'text': 'La primera versión de Ollama, v0.0.1, se publicó en GitHub el 8 de julio de 2023, poco después de crearse el repositorio el 26 de junio de 2023. En diciembre de 2026 el proyecto había llegado a v0.40.22. La lista completa está en github.com/ollama/ollama/releases.',
             },
           },
           {
@@ -1167,7 +1189,7 @@ schema: {
             'name': '¿Con qué frecuencia se actualiza la biblioteca de Ollama con nuevos modelos?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'El equipo de Ollama añade nuevos modelos en días o semanas tras los lanzamientos principales. Laguna XS 2.1 (2 de julio de 2026), Kimi K2.7 Code, Kimi K2.6 y Qwen3.8 aparecieron a los pocos días de sus lanzamientos. La versión actual de Ollama es v0.40.5 (14 de octubre de 2026). Sigue el repositorio GitHub de Ollama ([github.com/ollama/ollama](https://github.com/ollama/ollama)) o la cuenta de Twitter/X de Ollama para anuncios de nuevos modelos.',
+              'text': 'El equipo de Ollama añade nuevos modelos en días o semanas tras los lanzamientos principales. Laguna XS 2.1 (2 de julio de 2026), Kimi K2.7 Code, Kimi K2.6 y Qwen3.8 aparecieron a los pocos días de sus lanzamientos. La versión actual de Ollama es v0.40.22 (5 de diciembre de 2026). Sigue el repositorio GitHub de Ollama ([github.com/ollama/ollama](https://github.com/ollama/ollama)) o la cuenta de Twitter/X de Ollama para anuncios de nuevos modelos.',
             },
           },
           {
@@ -1212,7 +1234,7 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': '¿Cuáles son los mejores nuevos modelos de Ollama en julio de 2026?',
+            'name': '¿Cuáles son los modelos nuevos más recientes de Ollama?',
             'acceptedAnswer': {
               '@type': 'Answer',
               'text': 'Las últimas incorporaciones son la familia Nemotron 3.5 de NVIDIA (Lightning: MoE de 30B con 3B activos; Super: MoE visión-lenguaje de 120B con 12B activos y hasta 1M de tokens de contexto; Bolt: 74B con 9B activos para una GPU de 24 GB), junto con Laguna XS 2.1 (Poolside, OpenMDW-1.1 -- programación agéntica de largo alcance, SWE-bench Verified 70,9%, 33B/3B activos MoE) y Kimi K2.7 Code (Moonshot AI -- modelo agéntico enfocado en programación basado en Kimi K2.6). Se suman a la alineación establecida de 2026: Kimi K2.6 (Modified MIT, MoE de frontera para programación, SWE-Bench Pro 58.6), Qwen3.8-27B (mejor general en hardware de consumo, 61,7 SWE-bench Pro), GLM-5.3 (744B/40B activos MoE, MIT, SWE-Bench Pro 58.4) y gpt-oss:20b (mejor pequeño / 16 GB, ~o3-mini). Algunos modelos recién listados, como mistral-large-4 y beam, son solo en la nube (etiqueta `:cloud`) y no se ejecutan en local. Comandos: ollama run nemotron-3.5-lightning, ollama run nemotron-3.5-super, ollama run laguna-xs-2.1, ollama run kimi-k2.7-code:cloud, ollama run qwen3.8:27b.',
@@ -1227,19 +1249,19 @@ schema: {
       designSkin: 'hub',
       freshness_tier: 'monthly',
       theme: 'Best Models',
-      title: 'Ollama Versão Mais Recente 2026: v0.40.5 + Melhores Modelos por Caso de Uso',
-      seoTitle: 'Ollama Versão Mais Recente 2026: v0.40.5 + 10 Melhores Modelos',
-      intro: 'A versão estável atual do Ollama é a v0.40.5 (14 de outubro de 2026), que adiciona o NVIDIA Nemotron 3.5 Super e Bolt, suporte a modelos de decisão e os motores llama.cpp e MLX atualizados; a v0.40.6 é uma pré-versão. Desde a v0.33.1 de agosto, o Ollama tornou o MLX o motor padrão no Apple Silicon (v0.40.0) e adicionou a integração com o ChatGPT Desktop (v0.34.0). O melhor modelo geral em hardware de consumo continua sendo o Qwen3.8-27B (61,7 no SWE-bench Pro segundo a Qwen, download de 18 GB, cabe em uma placa de 24 GB ou em um Mac de 32 GB); o melhor para programação depende da sua configuração — veja o detalhamento por caso de uso abaixo.',
-      metaDescription: 'A versão mais recente do Ollama é a v0.40.5. Veja o que mudou desde a v0.33, os modelos mais novos (Nemotron 3.5, GLM-5.3, Granite 4.2) e qual é o melhor para chat, código e visão.',
+      title: 'Ollama Versão Mais Recente 2026: v0.40.22 + Melhores Modelos por Caso de Uso',
+      seoTitle: 'Ollama Versão Mais Recente 2026: v0.40.22 + 10 Melhores Modelos',
+      intro: 'A versão estável atual do Ollama é a v0.40.22 (5 de dezembro de 2026), que adiciona suporte ao Qwen4-35B-A3B (v0.40.21), paginação de conversas no MLX e o DeepSeek V4.1 Flash em hardware Apple; o NVIDIA Nemotron 3.5 Super e o Bolt chegaram na v0.40.5. Desde a v0.33.1 de agosto, o Ollama tornou o MLX o motor padrão no Apple Silicon (v0.40.0) e adicionou a integração com o ChatGPT Desktop (v0.34.0). O melhor modelo geral em hardware de consumo continua sendo o Qwen3.8-27B (61,7 no SWE-bench Pro segundo a Qwen, download de 18 GB, cabe em uma placa de 24 GB ou em um Mac de 32 GB); o melhor para programação depende da sua configuração — veja o detalhamento por caso de uso abaixo.',
+      metaDescription: 'A versão mais recente do Ollama é a v0.40.22. Veja o que mudou desde a v0.33, os modelos mais novos (Nemotron 3.5, GLM-5.3, Granite 4.2) e qual é o melhor para chat, código e visão.',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-pt.webp',
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**A versão estável atual do Ollama é a v0.40.5 (14 de outubro de 2026); a v0.40.6 (16 de outubro) é uma pré-versão. Os modelos mais novos são o NVIDIA Nemotron 3.5 Super (120B, visão-linguagem) e o Bolt (MoE de 74B no total / 9B ativos, 25 GB) na v0.40.5, com o Nemotron 3.5 Lightning (MoE de 30B, 3B ativos) para agentes sempre ativos. O melhor modelo geral em hardware de consumo é o Qwen3.8-27B (61,7 no SWE-bench Pro segundo a Qwen, 18 GB, cabe em uma placa de 24 GB). Outras escolhas: Devstral Small 2 e Laguna XS 2.1 (programação agêntica local; o Kimi K2.6 é de escala de fronteira, mas só na nuvem no Ollama), gpt-oss:20b (melhor pequeno / 16 GB), qwen3:30b (equilibrado), DeepSeek-R1 (raciocínio), Gemma 4 (visão/chamada de ferramentas, agora também 12B e 31B), Granite 4.2 (IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0 (uso geral sem censura) e Llama 4 Scout (contexto longo de 10M / multimodal). A família Llama continua sendo a mais baixada.**',
+      leadAnswerBlock: '**A versão estável atual do Ollama é a v0.40.22 (5 de dezembro de 2026). Os modelos mais novos são o Qwen4-35B-A3B (Alibaba, 4 de dezembro de 2026), o NVIDIA Nemotron 3.5 Super (120B, visão-linguagem) e o Bolt (MoE de 74B no total / 9B ativos, 25 GB) na v0.40.5, com o Nemotron 3.5 Lightning (MoE de 30B, 3B ativos) para agentes sempre ativos. O melhor modelo geral em hardware de consumo é o Qwen3.8-27B (61,7 no SWE-bench Pro segundo a Qwen, 18 GB, cabe em uma placa de 24 GB). Outras escolhas: Devstral Small 2 e Laguna XS 2.1 (programação agêntica local; o Kimi K2.6 é de escala de fronteira, mas só na nuvem no Ollama), gpt-oss:20b (melhor pequeno / 16 GB), qwen3:30b (equilibrado), DeepSeek-R1 (raciocínio), Gemma 4 (visão/chamada de ferramentas, agora também 12B e 31B), Granite 4.2 (IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0 (uso geral sem censura) e Llama 4 Scout (contexto longo de 10M / multimodal). A família Llama continua sendo a mais baixada.**',
       quickAnswerTop: {
         pt: {
           question: 'Qual é a versão mais recente do Ollama e os melhores modelos em 2026?',
-          answer: 'A versão estável mais recente do Ollama é a v0.40.5 (14 de outubro de 2026); a v0.40.6 é uma pré-versão. Os modelos mais novos são o NVIDIA Nemotron 3.5 Super e Bolt, com o Nemotron 3.5 Lightning para agentes sempre ativos. Os melhores modelos open source para Ollama em 2026 são Qwen3.8-27B (melhor geral em hardware de consumo, 18 GB), Devstral Small 2 e Laguna XS 2.1 (melhor programação agêntica local; o Kimi K2.6 só existe na nuvem no Ollama), gpt-oss:20b (melhor pequeno / 16 GB, raciocínio ajustável), qwen3:30b (equilibrado), Gemma 4 (visão + chamada de ferramentas), Llama 4 Scout (melhor contexto longo de 10M / multimodal), Dolphin 3.0 (melhor uso geral sem censura) e DeepSeek-R1 (melhor raciocínio). Instale qualquer um com: ollama pull <nome-do-modelo>',
+          answer: 'A versão estável mais recente do Ollama é a v0.40.22 (5 de dezembro de 2026). Os modelos mais novos são o Qwen4-35B-A3B (Alibaba, 4 de dezembro de 2026), o NVIDIA Nemotron 3.5 Super e Bolt, com o Nemotron 3.5 Lightning para agentes sempre ativos. Os melhores modelos open source para Ollama em 2026 são Qwen3.8-27B (melhor geral em hardware de consumo, 18 GB), Devstral Small 2 e Laguna XS 2.1 (melhor programação agêntica local; o Kimi K2.6 só existe na nuvem no Ollama), gpt-oss:20b (melhor pequeno / 16 GB, raciocínio ajustável), qwen3:30b (equilibrado), Gemma 4 (visão + chamada de ferramentas), Llama 4 Scout (melhor contexto longo de 10M / multimodal), Dolphin 3.0 (melhor uso geral sem censura) e DeepSeek-R1 (melhor raciocínio). Instale qualquer um com: ollama pull <nome-do-modelo>',
           bullets: [
-            '→Versão mais recente: Ollama v0.40.5 (14 de outubro de 2026) — Nemotron 3.5 Super e Bolt, modelos de decisão, llama.cpp e MLX atualizados. A v0.40.6 é uma pré-versão',
+            '→Versão mais recente: Ollama v0.40.22 (5 de dezembro de 2026) — Qwen4-35B-A3B, paginação de conversas no MLX, DeepSeek V4.1 Flash em hardware Apple',
             '→Desde a v0.33: MLX é o motor padrão no Apple Silicon (v0.40.0), modelos do Ollama no ChatGPT Desktop (v0.34.0), upgrades de modelos em segundo plano (v0.40.2)',
             '→Qwen3.8-27B — melhor geral em hardware de consumo, 61,7 SWE-bench Pro (segundo a Qwen), download de 18 GB',
             '→Devstral Small 2 (15 GB) e Laguna XS 2.1 (20 GB) — programação agêntica local; Kimi K2.6 e K2.7 Code são apenas tags na nuvem',
@@ -1249,7 +1271,7 @@ schema: {
             '→Llama 4 Scout — contexto longo (10M tokens) + multimodal, ~55 GB com Q4',
             '→DeepSeek-R1 — melhor raciocínio/matemática; gpt-oss:20b para raciocínio ajustável (a DeepSeek lançou depois o DeepSeek-V4 — Flash/Pro — como geração aberta mais nova; R1/V3 continuam válidos para rodar localmente.)',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
       },
       readTime: '14 min de leitura',
@@ -1257,6 +1279,7 @@ schema: {
       primaryTerm: 'melhores modelos Ollama 2026',
       toc: [
         { label: 'Principais conclusões', anchor: '#key-takeaways' },
+        { label: 'Histórico de versões', anchor: '#ollama-version-history' },
         { label: 'Modelos mais populares no Ollama', anchor: '#most-popular-models-on-ollama' },
         { label: 'Melhores modelos por caso de uso', anchor: '#top-models-by-category' },
         { label: 'Modelos adicionados recentemente', anchor: '#new-july-2026' },
@@ -1291,12 +1314,13 @@ schema: {
           id: 'whats-new-ollama-july-2026',
           title: 'Qual é a versão mais recente do Ollama e o que mudou?',
           content: [
-            '**Versão atual do Ollama: v0.40.5** (lançada em 14 de outubro de 2026). É a versão estável mais recente, disponível em ollama.com/download; a v0.40.6 (16 de outubro) está marcada como pré-versão. Atualize com `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`) e confirme com `ollama --version`.',
+            '**Versão atual do Ollama: v0.40.22** (lançada em 5 de dezembro de 2026). É a versão estável mais recente, disponível em ollama.com/download. Atualize com `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`) e confirme com `ollama --version`.',
             '**O que mudou da v0.33.1 (26 de agosto) à v0.40.5 (14 de outubro):** a v0.34.0 (5 de setembro) tornou os modelos do Ollama utilizáveis no ChatGPT Desktop e acelerou a saída estruturada no Apple Silicon. A v0.34.1 (14 de setembro) tirou o `ollama create` com safetensors do MLX do estado experimental e acelerou `/api/tags`. A v0.34.2 (15 de setembro) adicionou um fluxo de configuração na primeira execução. A v0.34.4 (23 de setembro) adicionou saídas estruturadas em uma única passagem para modelos de raciocínio e processamento de prompts mais rápido do Qwen 3.8 no Apple Silicon. As v0.35.0 e v0.35.1 (28–29 de setembro) introduziram modelos de decisão via `/v1/systemone` e elevaram a busca na web para dez buscas por resposta. A v0.40.0 (25 de setembro) tornou o MLX o motor padrão no Apple Silicon para arquiteturas compatíveis como gemma4, qwen3.5 e qwen3.6. A v0.40.2 (8 de outubro) atualiza modelos em segundo plano na primeira execução e mantém backups. A v0.40.4 (12 de outubro) adicionou `ollama run --ask` para modelos de decisão e embeddings multimodais via llama-server. A v0.40.5 (14 de outubro) adicionou Nemotron 3.5 Super e Bolt e atualizou llama.cpp e MLX. Notas completas: github.com/ollama/ollama/releases.',
+            '**O que mudou da v0.40.6 à v0.40.22 (16 de outubro a 5 de dezembro de 2026):** a v0.40.6 (16 de outubro) é uma versão estável normal, não uma pré-versão. A v0.40.8 (21 de outubro) adicionou o Flint, modelo de programação da Recursive (mixture-of-experts de 40B, cerca de 2,5B de parâmetros ativos, Apache 2.0, contexto de 256K, 23 GB no Ollama; no lançamento só rodava no macOS). A v0.40.10 (23 de outubro) adicionou o Nemotron 3.5 Bolt E4B, um modelo visão-linguagem menor baseado no Gemma 4, e a v0.40.11 (24 de outubro) a geração de fala no macOS. A v0.40.17 (10 de novembro) adicionou o Inkling 2 Mini, da Thinking Machines (26B de parâmetros, 5,4B ativos, cerca de 20 GB em um Mac; nessa versão apenas Apple silicon). A v0.40.21 (4 de dezembro) adicionou o Qwen4-35B-A3B, da Alibaba, e a v0.40.22 (5 de dezembro) trouxe a paginação de conversas no MLX (chats inativos são salvos em disco e restaurados; os sem uso expiram após 24 horas) e suporte local ao DeepSeek V4.1 Flash em hardware Apple, que segundo o Ollama exige pelo menos 300 GB de VRAM. Notas completas: github.com/ollama/ollama/releases.',
             '**Modelos mais novos da biblioteca (2026):**',
           ],
           items: [
-            '**Nemotron 3.5 Super, Bolt e Lightning** (NVIDIA) — o Super é um modelo visão-linguagem de 120B (até 1M de contexto) adicionado na v0.40.5; o Bolt é um MoE visão-linguagem de 74B no total / 9B ativos para programação local e uso de ferramentas (25 GB, contexto de 256K); o Lightning é um MoE de 30B com 3B ativos para agentes sempre ativos (19–25 GB, contexto de 1M). Download: `ollama pull nemotron-3.5-lightning`',
+            '**Nemotron 3.5 Super, Bolt e Lightning** (NVIDIA) — o Super é um modelo visão-linguagem de 120B (até 1M de contexto) adicionado na v0.40.22; o Bolt é um MoE visão-linguagem de 74B no total / 9B ativos para programação local e uso de ferramentas (25 GB, contexto de 256K); o Lightning é um MoE de 30B com 3B ativos para agentes sempre ativos (19–25 GB, contexto de 1M). Download: `ollama pull nemotron-3.5-lightning`',
             '**Mistral Large 4** (Mistral AI) — MoE multimodal de pesos abertos com 1,05T de parâmetros no total / 52B ativos segundo sua página no Ollama: escala de datacenter, não uma escolha para hardware de consumo.',
             '**GLM-5.3** ([Z.ai](https://Z.ai)) — modelo principal de pesos abertos para programação e tarefas agênticas de longa duração; o GLM-5.3 Flash é o primeiro modelo nativamente multimodal. Download: `ollama pull glm-5.3`',
             '**Granite 4.2** (IBM, Apache 2.0) — 3B (2,2 GB), 8B (5,3 GB) e 30B (18 GB), contexto de 128K, multilíngue, código, RAG e uso de ferramentas. Download: `ollama pull granite4.2`',
@@ -1306,8 +1330,27 @@ schema: {
             '**gpt-oss** (OpenAI) — MoE de pesos abertos: gpt-oss:20b (21B no total / 3,6B ativos, 14 GB, nível ~o3-mini, raciocínio ajustável) e gpt-oss:120b (65 GB). Download: `ollama pull gpt-oss:20b`',
             '**Gemma 4** (Google) — E2B, E4B, 12B (contexto de 256K), MoE de 26B (4B ativos) e denso de 31B, todos com visão e chamada de ferramentas; o E4B roda com cerca de 6 GB. Download: `ollama pull gemma4:e4b`',
           ],
-          codeBlock: '# Atualizar o Ollama para a versão mais recente (v0.40.5)\ncurl https://ollama.ai/install.sh | sh\n\n# Ou no Mac: brew upgrade ollama\n\n# Ver a versão atual\nollama --version  # exibe: ollama version 0.40.5\n\n# Baixar os modelos mais novos de 2026\nollama pull nemotron-3.5-lightning\nollama pull granite4.2\nollama pull laguna-xs-2.1',
+          codeBlock: '# Atualizar o Ollama para a versão mais recente (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Ou no Mac: brew upgrade ollama\n\n# Ver a versão atual\nollama --version  # exibe: ollama version 0.40.22\n\n# Baixar os modelos mais novos de 2026\nollama pull nemotron-3.5-lightning\nollama pull granite4.2\nollama pull laguna-xs-2.1',
           codeLanguage: 'bash',
+        },
+        versionHistory: {
+          id: 'ollama-version-history',
+          title: 'Qual é o histórico de versões do Ollama?',
+          content: '**O Ollama publicou sua primeira versão, v0.0.1, em 8 de julho de 2023 e chegou à v0.40.22 em 5 de dezembro de 2026.** A tabela lista as versões que mudaram o que se pode fazer com o Ollama; todas as tags, com as notas completas, estão em github.com/ollama/ollama/releases. A numeração saltou de v0.35 para v0.40 no fim de setembro de 2026, por isso a v0.40.0 (25 de setembro) aparece ao lado das versões v0.35 (28-29 de setembro) no GitHub.',
+          rows: [
+            { 'Versão': 'v0.40.22', 'Data': '5 dez 2026', 'Mudança principal': 'Paginação de conversas MLX; DeepSeek V4.1 Flash' },
+            { 'Versão': 'v0.40.21', 'Data': '4 dez 2026', 'Mudança principal': 'Qwen4-35B-A3B' },
+            { 'Versão': 'v0.40.17', 'Data': '10 nov 2026', 'Mudança principal': 'Inkling 2 Mini' },
+            { 'Versão': 'v0.40.8', 'Data': '21 out 2026', 'Mudança principal': 'Modelo de programação Flint' },
+            { 'Versão': 'v0.40.5', 'Data': '14 out 2026', 'Mudança principal': 'Nemotron 3.5 Super; modelos de decisão na nuvem' },
+            { 'Versão': 'v0.40.0', 'Data': '25 set 2026', 'Mudança principal': 'MLX por padrão no Apple Silicon' },
+            { 'Versão': 'v0.35.0', 'Data': '28 set 2026', 'Mudança principal': 'Modelos de decisão via /v1/systemone' },
+            { 'Versão': 'v0.34.0', 'Data': '5 set 2026', 'Mudança principal': 'Modelos do Ollama no ChatGPT Desktop' },
+            { 'Versão': 'v0.33.0', 'Data': '21 ago 2026', 'Mudança principal': 'Gateway do Claude Desktop; cache KV' },
+            { 'Versão': 'v0.32.0', 'Data': '11 jul 2026', 'Mudança principal': 'Agente "Chat, Code & Work"' },
+            { 'Versão': 'v0.0.1', 'Data': '8 jul 2023', 'Mudança principal': 'Primeira versão pública' },
+          ],
+          columns: ['Versão', 'Data', 'Mudança principal'],
         },
         mostPopular: {
           id: 'most-popular-models-on-ollama',
@@ -1362,6 +1405,9 @@ schema: {
           title: 'Quais modelos foram adicionados ao Ollama mais recentemente?',
           content: 'Estes são os modelos mais novos da biblioteca do Ollama, do mais recente ao mais antigo. Confirme a disponibilidade com `ollama pull <modelo>` antes de montar fluxos de trabalho — modelos novos aparecem em ollama.com/library poucos dias após o lançamento.',
           rows: [
+            { 'Modelo': '[qwen4](https://ollama.com/library/qwen4)', 'Lançamento': '4 de dezembro de 2026', 'Ideal para': 'Alibaba — MoE 35B/3B ativos, Apache 2.0, contexto 1M, 37 GB (q4_K_M); não testado pela PromptQuorum', 'Comando do Ollama': 'ollama run qwen4' },
+            { 'Modelo': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Lançamento': '10 de novembro de 2026', 'Ideal para': 'Thinking Machines — 26B/5,4B ativos, visão + ferramentas, build MLX de ~20 GB (Apple silicon)', 'Comando do Ollama': 'ollama run inkling-2-mini' },
+            { 'Modelo': '[flint](https://ollama.com/library/flint)', 'Lançamento': '21 de outubro de 2026', 'Ideal para': 'Recursive — MoE 40B, ~2,5B ativos, agentes de programação, Apache 2.0, 256K, 23 GB', 'Comando do Ollama': 'ollama run flint' },
             { 'Modelo': 'nemotron-3.5-super', 'Lançamento': '14 de outubro de 2026', 'Ideal para': 'NVIDIA — visão-linguagem de 120B, código, raciocínio, ferramentas, até 1M de contexto', 'Comando do Ollama': 'ollama run nemotron-3.5-super' },
             { 'Modelo': 'nemotron-3.5-bolt', 'Lançamento': '14 de outubro de 2026', 'Ideal para': 'NVIDIA — MoE de 74B no total / 9B ativos, código local e ferramentas, 25 GB', 'Comando do Ollama': 'ollama run nemotron-3.5-bolt' },
             { 'Modelo': 'nemotron-3.5-lightning', 'Lançamento': '2026', 'Ideal para': 'NVIDIA — MoE de 30B, 3B ativos, agentes sempre ativos, contexto de 1M', 'Comando do Ollama': 'ollama run nemotron-3.5-lightning' },
@@ -1478,10 +1524,10 @@ schema: {
           id: 'faq',
           title: 'Perguntas frequentes',
           faqs: [
-            { q: 'Qual é a versão mais recente do Ollama?', a: 'A versão estável mais recente do Ollama é a v0.40.5, lançada em 14 de outubro de 2026. Em 16 de outubro surgiu uma pré-versão v0.40.6, ainda não marcada como estável. Baixe em ollama.com/download ou atualize com `curl https://ollama.ai/install.sh | sh` no Linux e `brew upgrade ollama` no macOS.' },
-            { q: 'Onde encontro o changelog e as notas de versão do Ollama?', a: 'As notas de cada versão ficam em github.com/ollama/ollama/releases, com a data e o changelog de cada tag. As entradas estáveis mais recentes são v0.40.5 (14 de outubro de 2026 -- suporte ao NVIDIA Nemotron 3.5 Super, acesso na nuvem aos modelos de decisão), v0.40.4 (12 de outubro -- modelos de decisão em `ollama run --ask`, carregamento mais rápido) e v0.40.0 (25 de setembro -- MLX por padrão no Apple Silicon).' },
-            { q: 'Como verifico qual versão do Ollama tenho instalada?', a: 'Rode `ollama --version` no terminal. Ele imprime uma linha como `ollama version 0.40.5`. Se o número for menor que o da versão atual, atualize com `curl https://ollama.ai/install.sh | sh` (Linux) ou `brew upgrade ollama` (macOS) e rode `ollama --version` de novo para confirmar.' },
-            { q: 'Quando o Ollama foi lançado pela primeira vez?', a: 'A primeira versão do Ollama, v0.0.1, foi publicada no GitHub em 8 de julho de 2023, pouco depois da criação do repositório em 26 de junho de 2023. Em outubro de 2026 o projeto havia chegado à v0.40.5. A lista completa está em github.com/ollama/ollama/releases.' },
+            { q: 'Qual é a versão mais recente do Ollama?', a: 'A versão estável mais recente do Ollama é a v0.40.22, lançada em 5 de dezembro de 2026. Baixe em ollama.com/download ou atualize com `curl https://ollama.ai/install.sh | sh` no Linux e `brew upgrade ollama` no macOS.' },
+            { q: 'Onde encontro o changelog e as notas de versão do Ollama?', a: 'As notas de cada versão ficam em github.com/ollama/ollama/releases, com a data e o changelog de cada tag. As entradas estáveis mais recentes são v0.40.22 (5 de dezembro de 2026 -- paginação de conversas no MLX, DeepSeek V4.1 Flash em hardware Apple), v0.40.21 (4 de dezembro -- Qwen4-35B-A3B), v0.40.5 (14 de outubro de 2026 -- suporte ao NVIDIA Nemotron 3.5 Super, acesso na nuvem aos modelos de decisão), v0.40.4 (12 de outubro -- modelos de decisão em `ollama run --ask`, carregamento mais rápido) e v0.40.0 (25 de setembro -- MLX por padrão no Apple Silicon).' },
+            { q: 'Como verifico qual versão do Ollama tenho instalada?', a: 'Rode `ollama --version` no terminal. Ele imprime uma linha como `ollama version 0.40.22`. Se o número for menor que o da versão atual, atualize com `curl https://ollama.ai/install.sh | sh` (Linux) ou `brew upgrade ollama` (macOS) e rode `ollama --version` de novo para confirmar.' },
+            { q: 'Quando o Ollama foi lançado pela primeira vez?', a: 'A primeira versão do Ollama, v0.0.1, foi publicada no GitHub em 8 de julho de 2023, pouco depois da criação do repositório em 26 de junho de 2023. Em dezembro de 2026 o projeto havia chegado à v0.40.22. A lista completa está em github.com/ollama/ollama/releases.' },
             { q: 'Qual é o melhor modelo Ollama em 2026?', a: 'Qwen3.8-27B é o melhor em geral em hardware de consumo (61,7 SWE-bench Pro, cabe em 24 GB com Q4). Para programação frontier: Kimi K2.6. Para modelo pequeno/16 GB: gpt-oss:20b. Para contexto longo: Llama 4 Scout.' },
             { q: 'Qual modelo Ollama é melhor para programação?', a: 'Qwen3.8-27B para o melhor desempenho denso (61,7 SWE-bench Pro). Kimi K2.6 para programação frontier (SWE-Bench Pro 58,6%). Devstral Small 24B para fluxos de trabalho agentivos em múltiplos arquivos. Codestral 22B para autocompletar em IDE (FIM).' },
             { q: 'Os modelos de código aberto no Ollama são realmente gratuitos para uso comercial?', a: 'A maioria sim, mas não todos. Llama 3.x (Meta Llama Community Licence) restringe o uso comercial acima de 700M de usuários ativos mensais. Mistral Small 3.1, Qwen3 e Gemma 4 usam Apache 2.0 (totalmente compatível com uso comercial); Gemma 2 e Gemma 3 usam os Termos de Uso do Gemma, do Google, que permitem uso comercial sob certas condições. Verifique sempre a licença antes da implantação empresarial.' },
@@ -1490,6 +1536,9 @@ schema: {
             { q: 'Qual é o nome oficial da empresa por trás do Ollama?', a: 'A empresa por trás do Ollama é a Ollama Inc. "Ollama" refere-se tanto à empresa quanto à ferramenta de linha de comando de código aberto e ao runtime de modelos que ela publica; a primeira versão pública do projeto, a v0.0.1, apareceu no GitHub em 8 de julho de 2023.' },
             { q: 'Quais modelos do Ollama funcionam melhor para tarefas em russo?', a: 'Qwen3/Qwen3.8 e Mistral Small 3.1 incluem russo em seu treinamento multilíngue nativo. Esta página não os classifica para russo; teste ambos com seus próprios prompts. Nenhum dos dois é de origem russa.' },
             { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+            { q: "Como reduzo o uso de memória com contexto longo no Ollama?", a: "O Ollama pode guardar o cache K/V do contexto em 8 ou 4 bits em vez do f16 padrão. Defina a variável de ambiente `OLLAMA_KV_CACHE_TYPE` como `q8_0` (cerca de metade da memória de cache do f16, com perda de precisão muito pequena segundo o FAQ do Ollama) ou `q4_0` (cerca de um quarto, com perda pequena a média que pode ser mais perceptível em contextos maiores). Exige Flash Attention, que o Ollama ativa automaticamente quando o backend e os dispositivos suportam, e é uma configuração global que vale para todos os modelos. Fonte: docs.ollama.com/faq. A PromptQuorum não testou o impacto na qualidade dos modelos desta lista." },
+            { q: "O Ollama salva minhas conversas no disco?", a: "Desde a v0.40.22 (5 de dezembro de 2026), o runtime MLX do Ollama pagina conversas inativas para o disco e as restaura quando você volta, então um chat longo não precisa reprocessar o prompt depois que o modelo foi descarregado ou o Ollama reiniciado. Segundo as notas da versão, conversas sem uso expiram após 24 horas e podem ocupar até 10% do sistema de arquivos, enquanto o Ollama mantém pelo menos 5% do disco livre; tamanho, expiração e local podem ser alterados, ou a paginação desativada (veja o FAQ do Ollama). Vale para modelos executados no runtime MLX." },
+            { q: "O Laguna XS 2.1 funciona no macOS com o Ollama?", a: "A página do Laguna XS 2.1 na biblioteca do Ollama exibia em 12 de dezembro de 2026 um aviso de que o Ollama está investigando um problema ao usar o modelo no macOS e atualizará a página quando for resolvido. Confira essa página antes de baixar o modelo de 20 GB em um Mac. A PromptQuorum não testou o Laguna XS 2.1 no macOS." },
           ],
         },
         sources: {
@@ -1504,14 +1553,14 @@ schema: {
             '[Mistral AI. "Introducing: Devstral 2 and Mistral Vibe CLI." mistral.ai](https://mistral.ai/news/devstral-2-vibe-cli/) -- SWE-bench Verified 68,0% para o Devstral Small 2, segundo a Mistral.',
             '[Ollama. (2026). "Ollama Model Library." ollama.com/library](https://ollama.com/library) -- Biblioteca oficial de modelos, contagem de downloads, tags e opções de quantização.',
             '[Poolside. (2026). "Introducing Laguna XS 2.1." poolside.ai](https://poolside.ai/blog/introducing-laguna-xs-2-1) -- Modelo MoE agêntico de 33B/3B ativos, SWE-bench Verified 70,9%, licença OpenMDW-1.1.',
-            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- Notas de versão oficiais, v0.40.5 (14 de outubro de 2026).',
+            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- Notas de versão oficiais, v0.40.22 (5 de dezembro de 2026).',
           ],
         },
       },
       schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        headline: 'Atualização do Ollama julho de 2026: versão mais recente e novos modelos',
+        headline: 'Atualização do Ollama: versão mais recente e novos modelos',
         description: 'Compare os 10 melhores LLMs de código aberto para Ollama em 2026: benchmarks, requisitos de RAM e configuração.',
         url: 'https://www.promptquorum.com/pt/local-llms/top-open-source-models-ollama',
         inLanguage: 'pt-BR',
@@ -1547,10 +1596,10 @@ schema: {
     de: {
       designSkin: 'hub',
       theme: 'Best Models',
-      title: 'Ollama Aktuelle Version 2026: v0.40.5 + Beste Modelle nach Anwendungsfall',
-      seoTitle: 'Ollama Aktuelle Version 2026: v0.40.5 + 10 beste Modelle',
-      intro: 'Die aktuelle stabile Ollama-Version ist v0.40.5 (14. Oktober 2026). Sie bringt NVIDIA Nemotron 3.5 Super und Bolt, Unterstützung für Entscheidungsmodelle sowie aktualisierte llama.cpp- und MLX-Engines; v0.40.6 ist eine Vorabversion. Seit v0.33.1 im August hat Ollama MLX auf Apple Silicon zur Standard-Engine gemacht (v0.40.0) und die ChatGPT-Desktop-Integration ergänzt (v0.34.0). Das beste Gesamtmodell auf Consumer-Hardware bleibt Qwen3.8-27B (61,7 SWE-bench Pro laut Qwen, 18 GB Download, passt auf eine 24-GB-Karte oder einen Mac mit 32 GB); das beste Coding-Modell hängt von deinem Setup ab — siehe die Aufschlüsselung nach Anwendungsfall unten.',
-      metaDescription: 'Die neueste Ollama-Version ist v0.40.5. Änderungen seit v0.33, die neuesten Modelle (Nemotron 3.5, GLM-5.3, Granite 4.2) und das beste Modell für Chat, Code und Vision.',
+      title: 'Ollama Aktuelle Version 2026: v0.40.22 + Beste Modelle nach Anwendungsfall',
+      seoTitle: 'Ollama Aktuelle Version 2026: v0.40.22 + 10 beste Modelle',
+      intro: 'Die aktuelle stabile Ollama-Version ist v0.40.22 (5. Dezember 2026). Sie bringt Unterstützung für Qwen4-35B-A3B (v0.40.21), MLX-Konversations-Paging und DeepSeek V4.1 Flash auf Apple-Hardware; NVIDIA Nemotron 3.5 Super und Bolt kamen mit v0.40.5. Seit v0.33.1 im August hat Ollama MLX auf Apple Silicon zur Standard-Engine gemacht (v0.40.0) und die ChatGPT-Desktop-Integration ergänzt (v0.34.0). Das beste Gesamtmodell auf Consumer-Hardware bleibt Qwen3.8-27B (61,7 SWE-bench Pro laut Qwen, 18 GB Download, passt auf eine 24-GB-Karte oder einen Mac mit 32 GB); das beste Coding-Modell hängt von deinem Setup ab — siehe die Aufschlüsselung nach Anwendungsfall unten.',
+      metaDescription: 'Die neueste Ollama-Version ist v0.40.22. Änderungen seit v0.33, die neuesten Modelle (Nemotron 3.5, GLM-5.3, Granite 4.2) und das beste Modell für Chat, Code und Vision.',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-de.webp',
       publishDate: '2026-04-11',
       readTime: '9 Min. Lesezeit',
@@ -1588,8 +1637,9 @@ schema: {
           id: 'whats-new-ollama-july-2026',
           title: 'Was ist die aktuelle Ollama-Version und was hat sich geändert?',
           content: [
-            '**Aktuelle Ollama-Version: v0.40.5** (veröffentlicht am 14. Oktober 2026). Das ist die neueste stabile Version, erhältlich über ollama.com/download. Am 16. Oktober erschien eine Vorabversion v0.40.6, die noch nicht als stabil markiert ist. Aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`) und bestätigen Sie mit `ollama --version`.',
+            '**Aktuelle Ollama-Version: v0.40.22** (veröffentlicht am 5. Dezember 2026). Das ist die neueste stabile Version, erhältlich über ollama.com/download. Aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` (macOS: `brew upgrade ollama`) und bestätigen Sie mit `ollama --version`.',
             '**Was sich in der v0.33–v0.40-Reihe geändert hat (August–Oktober 2026):** v0.33.0 (21. August) aktivierte Claude Desktop als Drittanbieter-Gateway und machte die Wiederherstellungspunkte des KV-Cache-Prefills zuverlässiger. v0.34.0 (5. September) erlaubte die Nutzung von Ollama-Modellen in ChatGPT Desktop und beschleunigte strukturierte Ausgaben auf Apple Silicon; v0.34.1 (14. September) stufte `ollama create` mit MLX-Safetensors nicht mehr als experimentell ein. v0.40.0 (25. September) führt unterstützte Architekturen wie qwen3.8, gemma4 und qwen3.6 auf Apple Silicon standardmäßig mit MLX aus. v0.35.0 (28. September) brachte Entscheidungsmodelle über `/v1/systemone` — Modelle, die statt Text Auswahlen, Wahrscheinlichkeiten und Scores liefern, zunächst Nimble und Tev1 — und v0.35.1 (29. September) die multimodalen Clef-Modelle. v0.40.2 (8. Oktober) behält beim Hintergrund-Upgrade älterer Modelle Sicherungen, v0.40.4 (12. Oktober) ergänzte `ollama run <Entscheidungsmodell> --ask`, und v0.40.5 (14. Oktober) fügte Unterstützung für NVIDIA Nemotron 3.5 Super sowie Cloud-Zugriff auf die Clef-Entscheidungsmodelle hinzu. Vollständige Notizen: github.com/ollama/ollama/releases.',
+            '**Was sich von v0.40.6 bis v0.40.22 geändert hat (16. Oktober bis 5. Dezember 2026):** v0.40.6 (16. Oktober) ist eine reguläre stabile Version, keine Vorabversion. v0.40.8 (21. Oktober) ergänzte Flint, das Coding-Modell von Recursive (40B-Mixture-of-Experts, rund 2,5B aktive Parameter, Apache 2.0, 256K Kontext, 23 GB bei Ollama; zum Release nur unter macOS lauffähig). v0.40.10 (23. Oktober) brachte Nemotron 3.5 Bolt E4B, ein kleineres Vision-Sprachmodell auf Basis von Gemma 4, und v0.40.11 (24. Oktober) die Sprachausgabe unter macOS. v0.40.17 (10. November) ergänzte Inkling 2 Mini von Thinking Machines (26B Parameter, 5,4B aktiv, rund 20 GB auf einem Mac; in dieser Version nur Apple Silicon). v0.40.21 (4. Dezember) ergänzte Qwen4-35B-A3B von Alibaba, und v0.40.22 (5. Dezember) brachte MLX-Konversations-Paging (inaktive Chats werden auf die Festplatte ausgelagert und wiederhergestellt, ungenutzte verfallen nach 24 Stunden) sowie lokale Unterstützung für DeepSeek V4.1 Flash auf Apple-Hardware, für die Ollama mindestens 300 GB VRAM nennt. Vollständige Notizen: github.com/ollama/ollama/releases.',
             '**Neueste Modelle in der Bibliothek (2026):**',
           ],
           items: [
@@ -1602,14 +1652,18 @@ schema: {
             '**gpt-oss** (OpenAI, 2026) — Open-Weight MoE: gpt-oss:20b (21B gesamt / 3,6B aktiv, läuft in 16 GB, ~o3-mini-Niveau, einstellbares Reasoning) und gpt-oss:120b (80 GB).',
             '**Gemma 4** (Google, 2. April 2026) — Multimodale Größen E2B / E4B / E12B (26B MoE) / E27B (31B dicht), alle mit Vision und Tool Calling. Jetzt ~90% schneller auf Apple Silicon (MLX-Update Juli 2026). E4B läuft in ~6 GB VRAM.',
           ],
-          codeBlock: '# Ollama auf die neueste Version aktualisieren (v0.40.5)\ncurl https://ollama.ai/install.sh | sh\n\n# Oder auf Mac: brew upgrade ollama\n\n# Aktuelle Version prüfen\nollama --version  # Ausgabe: ollama version 0.40.5\n\n# Die neuesten 2026-Modelle pullen\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# Ollama auf die neueste Version aktualisieren (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Oder auf Mac: brew upgrade ollama\n\n# Aktuelle Version prüfen\nollama --version  # Ausgabe: ollama version 0.40.22\n\n# Die neuesten 2026-Modelle pullen\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: 'Wie sieht die Versionshistorie von Ollama aus?',
-          content: '**Ollama veröffentlichte seine erste Version v0.0.1 am 8. Juli 2023 und erreichte v0.40.5 am 14. Oktober 2026.** Die Tabelle nennt die Versionen, die verändert haben, was sich mit Ollama tun lässt; alle Tags samt Release Notes stehen unter github.com/ollama/ollama/releases. Die Nummerierung sprang Ende September 2026 von v0.35 auf v0.40, deshalb steht v0.40.0 (25. September) auf GitHub neben den v0.35-Versionen (28.–29. September).',
+          content: '**Ollama veröffentlichte seine erste Version v0.0.1 am 8. Juli 2023 und erreichte v0.40.22 am 5. Dezember 2026.** Die Tabelle nennt die Versionen, die verändert haben, was sich mit Ollama tun lässt; alle Tags samt Release Notes stehen unter github.com/ollama/ollama/releases. Die Nummerierung sprang Ende September 2026 von v0.35 auf v0.40, deshalb steht v0.40.0 (25. September) auf GitHub neben den v0.35-Versionen (28.–29. September).',
           rows: [
+            { 'Version': 'v0.40.22', 'Datum': '5.12.2026', 'Kernänderung': 'MLX-Konversations-Paging; DeepSeek V4.1 Flash' },
+            { 'Version': 'v0.40.21', 'Datum': '4.12.2026', 'Kernänderung': 'Qwen4-35B-A3B' },
+            { 'Version': 'v0.40.17', 'Datum': '10.11.2026', 'Kernänderung': 'Inkling 2 Mini' },
+            { 'Version': 'v0.40.8', 'Datum': '21.10.2026', 'Kernänderung': 'Coding-Modell Flint' },
             { 'Version': 'v0.40.5', 'Datum': '14.10.2026', 'Kernänderung': 'Nemotron 3.5 Super; Cloud-Entscheidungsmodelle' },
             { 'Version': 'v0.40.0', 'Datum': '25.09.2026', 'Kernänderung': 'MLX standardmäßig auf Apple Silicon' },
             { 'Version': 'v0.35.0', 'Datum': '28.09.2026', 'Kernänderung': 'Entscheidungsmodelle über /v1/systemone' },
@@ -1627,7 +1681,7 @@ schema: {
             '**Ollama verfügt über eine vollständig öffentlich zugängliche Download-Statistik.** Nach Daten aus Juli 2026:',
             '**Llama 3.2 3B** ist immer noch das am häufigsten heruntergeladene Modell insgesamt, großteils aufgrund seiner Verwendung als Standard-Testmodell beim ersten Install. Llama 4 Scout ist jedoch seit März 2026 schnell in den Rankings aufgestiegen und ist jetzt die bevorzugte Wahl für Qualität.',
             '**Qwen3 und Qwen3.8** sind die am schnellsten wachsende Modellfamilie in der Ollama-Bibliothek, mit Qwen3 und dem neuen Qwen3.8 dicht Variante schnell Qwen3 verdrängt. DeepSeek-R1 sah große Spitzen nach der Veröffentlichung und bleibt für Reasoning-Aufgaben stark heruntergeladen. Dolphin 3.0 (Cognitive Computations, aufbauend auf Llama 3.1) bleibt das meistgepullte unzensierte Allzweck-Modell für Nutzer, die einen ungefilterten lokalen Assistenten wollen.',
-            '**Llama 4 Scout** wurde von Meta im April 2026 mit Scout (17B aktiv, 109B gesamt, MoE) und Maverick (17B aktiv, 400B gesamt) Varianten veröffentlicht. Llama 4 Scout ist jetzt stabil in der Ollama-Bibliothek (`ollama pull llama4:scout`). Die Llama 4 Familie nutzt Mixture-of-Experts (MoE) Architektur – nur 17B Parameter sind pro Token aktiv, aber mit 109B Gesamtparametern benötigt Scout ~55 GB VRAM bei Q4 (passt in 24 GB nur bei 1,78-Bit, ~20 tok/s). Scouts Stärken sind das 10M-Token-Kontextfenster und multimodale Eingabe, nicht die Consumer-Hardware-Tauglichkeit. Für leichte Setups (8 GB RAM) bleibt Llama 3.2 3B das einfachste Einstiegsmodell. Kimi K2.6 (Moonshot AI, Modified MIT-Lizenz, 32B aktiv / 1T gesamt MoE) erreichte SWE-Bench Pro 58.6 und liegt damit gleichauf mit GPT-5.5. Laguna XS 2.1 (Poolside) ist der neueste Herausforderer im agentischen Coding, speziell für langfristige lokale Coding-Sitzungen gebaut. Qwen3.8-27B erzielte 61,7 SWE-bench Pro als das beste Modell fuer Consumer-Hardware (passt in 24 GB bei Q4). OpenAIs Open-Weight gpt-oss:20b (21B gesamt / 3,6B aktiv MoE) läuft in 16 GB auf ~o3-mini-Niveau mit einstellbarem Reasoning. Die aktuelle Ollama-Version v0.40.5 (14. Oktober 2026) ergänzt Unterstützung für NVIDIA Nemotron 3.5 Super.Die Ollama-Bibliothek umfasst mehrere hundert Modelle, wobei Laguna XS 2.1 und Kimi K2.7 Code die neuesten Ergänzungen sind.',
+            '**Llama 4 Scout** wurde von Meta im April 2026 mit Scout (17B aktiv, 109B gesamt, MoE) und Maverick (17B aktiv, 400B gesamt) Varianten veröffentlicht. Llama 4 Scout ist jetzt stabil in der Ollama-Bibliothek (`ollama pull llama4:scout`). Die Llama 4 Familie nutzt Mixture-of-Experts (MoE) Architektur – nur 17B Parameter sind pro Token aktiv, aber mit 109B Gesamtparametern benötigt Scout ~55 GB VRAM bei Q4 (passt in 24 GB nur bei 1,78-Bit, ~20 tok/s). Scouts Stärken sind das 10M-Token-Kontextfenster und multimodale Eingabe, nicht die Consumer-Hardware-Tauglichkeit. Für leichte Setups (8 GB RAM) bleibt Llama 3.2 3B das einfachste Einstiegsmodell. Kimi K2.6 (Moonshot AI, Modified MIT-Lizenz, 32B aktiv / 1T gesamt MoE) erreichte SWE-Bench Pro 58.6 und liegt damit gleichauf mit GPT-5.5. Laguna XS 2.1 (Poolside) ist der neueste Herausforderer im agentischen Coding, speziell für langfristige lokale Coding-Sitzungen gebaut. Qwen3.8-27B erzielte 61,7 SWE-bench Pro als das beste Modell fuer Consumer-Hardware (passt in 24 GB bei Q4). OpenAIs Open-Weight gpt-oss:20b (21B gesamt / 3,6B aktiv MoE) läuft in 16 GB auf ~o3-mini-Niveau mit einstellbarem Reasoning. Die aktuelle Ollama-Version v0.40.22 (5. Dezember 2026) ergänzt Unterstützung für NVIDIA Nemotron 3.5 Super.Die Ollama-Bibliothek umfasst mehrere hundert Modelle, wobei Laguna XS 2.1 und Kimi K2.7 Code die neuesten Ergänzungen sind.',
             'Versionshinweis: Qwen3.6 und Qwen3.8 sind neuere Qwen-Generationen auf Ollama (qwen3.6:35b, ca. 24 GB; qwen3.8:27b, 18 GB); qwen3:30b und qwen3-coder:30b (je 19 GB) sind Optionen der Vorgängergeneration, die weiterhin funktionieren. Mistrals aktuelles Small-Modell ist Mistral Small 4, die Ollama-Bibliothek führte es bei der Prüfung jedoch nicht; mistral-small3.1 und mistral-small:24b (Mistral Small 3) bleiben dort die ladbaren Small-Modelle.',
           ],
         },
@@ -1663,6 +1717,9 @@ schema: {
           title: 'Welche Modelle wurden zuletzt zu Ollama hinzugefügt?',
           content: 'Dies sind die neuesten Modelle der Ollama-Bibliothek, das neueste zuerst. Prüfe die Verfügbarkeit mit `ollama pull <modell>`, bevor du Workflows darauf aufbaust — neue Modelle erscheinen innerhalb weniger Tage nach Veröffentlichung auf ollama.com/library.',
           rows: [
+            { 'Modell': '[qwen4](https://ollama.com/library/qwen4)', 'Veröffentlicht': '4. Dezember 2026', 'Ideal für': 'Alibaba — MoE 35B/3B aktiv, Apache 2.0, 1M Kontext, 37 GB (q4_K_M); von PromptQuorum nicht getestet', 'Ollama-Befehl': 'ollama run qwen4' },
+            { 'Modell': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Veröffentlicht': '10. November 2026', 'Ideal für': 'Thinking Machines — 26B/5,4B aktiv, Vision + Tools, MLX-Build ca. 20 GB (Apple Silicon)', 'Ollama-Befehl': 'ollama run inkling-2-mini' },
+            { 'Modell': '[flint](https://ollama.com/library/flint)', 'Veröffentlicht': '21. Oktober 2026', 'Ideal für': 'Recursive — MoE 40B, ~2,5B aktiv, Coding-Agenten, Apache 2.0, 256K, 23 GB', 'Ollama-Befehl': 'ollama run flint' },
             { 'Modell': 'nemotron-3.5-super', 'Veröffentlicht': '14. Oktober 2026', 'Ideal für': 'NVIDIA — 120B Vision-Language, Coding, Reasoning, Tool-Nutzung, bis 1M Kontext', 'Ollama-Befehl': 'ollama run nemotron-3.5-super' },
             { 'Modell': 'nemotron-3.5-bolt', 'Veröffentlicht': '14. Oktober 2026', 'Ideal für': 'NVIDIA — MoE 74B gesamt / 9B aktiv, lokales Coding und Tools, 25 GB', 'Ollama-Befehl': 'ollama run nemotron-3.5-bolt' },
             { 'Modell': 'nemotron-3.5-lightning', 'Veröffentlicht': '2026', 'Ideal für': 'NVIDIA — 30B-MoE, 3B aktiv, dauerhaft laufende Agenten, 1M Kontext', 'Ollama-Befehl': 'ollama run nemotron-3.5-lightning' },
@@ -1798,19 +1855,19 @@ ollama run -m deepseek-r1:7b "Lösen Sie 2^10"
           faqs: [
             {
               q: 'Was ist die neueste Ollama-Version?',
-              a: 'Die neueste stabile Ollama-Version ist v0.40.5, veröffentlicht am 14. Oktober 2026. Am 16. Oktober folgte eine Vorabversion v0.40.6, die noch nicht als stabil markiert ist. Laden Sie sie von ollama.com/download herunter oder aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` unter Linux und `brew upgrade ollama` unter macOS.',
+              a: 'Die neueste stabile Ollama-Version ist v0.40.22, veröffentlicht am 5. Dezember 2026. Laden Sie sie von ollama.com/download herunter oder aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` unter Linux und `brew upgrade ollama` unter macOS.',
             },
             {
               q: 'Wo finde ich das Ollama-Changelog und die Release Notes?',
-              a: 'Die Release Notes aller Versionen stehen unter github.com/ollama/ollama/releases, mit Datum und Changelog je Tag. Die neuesten stabilen Einträge sind v0.40.5 (14. Oktober 2026 -- Unterstützung für NVIDIA Nemotron 3.5 Super, Cloud-Zugriff auf Entscheidungsmodelle), v0.40.4 (12. Oktober -- Entscheidungsmodelle über `ollama run --ask`, schnelleres Laden) und v0.40.0 (25. September -- MLX standardmäßig auf Apple Silicon).',
+              a: 'Die Release Notes aller Versionen stehen unter github.com/ollama/ollama/releases, mit Datum und Changelog je Tag. Die neuesten stabilen Einträge sind v0.40.22 (5. Dezember 2026 -- MLX-Konversations-Paging, DeepSeek V4.1 Flash auf Apple-Hardware), v0.40.21 (4. Dezember -- Qwen4-35B-A3B), v0.40.5 (14. Oktober 2026 -- Unterstützung für NVIDIA Nemotron 3.5 Super, Cloud-Zugriff auf Entscheidungsmodelle), v0.40.4 (12. Oktober -- Entscheidungsmodelle über `ollama run --ask`, schnelleres Laden) und v0.40.0 (25. September -- MLX standardmäßig auf Apple Silicon).',
             },
             {
               q: 'Wie prüfe ich, welche Ollama-Version installiert ist?',
-              a: 'Führen Sie `ollama --version` im Terminal aus. Die Ausgabe lautet etwa `ollama version 0.40.5`. Liegt die Nummer unter der aktuellen Version, aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` (Linux) oder `brew upgrade ollama` (macOS) und prüfen Sie danach erneut mit `ollama --version`.',
+              a: 'Führen Sie `ollama --version` im Terminal aus. Die Ausgabe lautet etwa `ollama version 0.40.22`. Liegt die Nummer unter der aktuellen Version, aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` (Linux) oder `brew upgrade ollama` (macOS) und prüfen Sie danach erneut mit `ollama --version`.',
             },
             {
               q: 'Wann wurde Ollama erstmals veröffentlicht?',
-              a: 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Oktober 2026 war das Projekt bei v0.40.5 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
+              a: 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Oktober 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
             },
             {
               q: 'Wie viel RAM brauche ich für ein lokales Modell?',
@@ -1865,6 +1922,9 @@ ollama run -m deepseek-r1:7b "Lösen Sie 2^10"
               a: 'Ja, in vielen Fällen. Kleine und mittlere Unternehmen (KMU) in Deutschland können profitieren von: Datensouveränität (kein Cloud-Vendor Lock-in), Unterstützung bei der Umsetzung von IT-Sicherheitsstandards wie dem BSI IT-Grundschutz (die Erfüllung hängt von Ihrer Gesamtkonfiguration ab; keine Rechtsberatung), Skalierbarkeit auf Standard-Hardware und Einsparungen durch entfallende API-Gebühren. Qwen3 8B läuft auf einer typischen Office-GPU; Llama 3.1 8B kommt häufig für interne Tools, Customer-Service-Automation und Dokumentenverarbeitung zum Einsatz.',
             },
             { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+            { q: "Wie senke ich den Speicherbedarf bei langem Kontext in Ollama?", a: "Ollama kann den K/V-Kontext-Cache statt im Standard f16 mit 8 oder 4 Bit speichern. Setzen Sie die Umgebungsvariable `OLLAMA_KV_CACHE_TYPE` auf `q8_0` (etwa halber Cache-Speicher gegenüber f16, laut Ollama-FAQ mit sehr geringem Genauigkeitsverlust) oder `q4_0` (etwa ein Viertel, mit geringem bis mittlerem Verlust, der bei größeren Kontexten stärker auffallen kann). Voraussetzung ist Flash Attention, das Ollama automatisch aktiviert, wenn Backend und Geräte es unterstützen; die Einstellung gilt global für alle Modelle. Quelle: docs.ollama.com/faq. PromptQuorum hat die Auswirkung auf die Qualität der Modelle in dieser Liste nicht getestet." },
+            { q: "Speichert Ollama meine Unterhaltungen auf der Festplatte?", a: "Seit v0.40.22 (5. Dezember 2026) lagert die MLX-Laufzeit von Ollama inaktive Unterhaltungen auf die Festplatte aus und stellt sie wieder her, wenn Sie zurückkehren; ein langer Chat muss also nach dem Entladen des Modells oder einem Ollama-Neustart seinen Prompt nicht neu verarbeiten. Laut Release Notes verfallen ungenutzte Unterhaltungen nach 24 Stunden und dürfen bis zu 10 % des Dateisystems belegen, während Ollama mindestens 5 % des Datenträgers frei hält; Größe, Ablauf und Speicherort lassen sich ändern oder das Paging abschalten (siehe Ollama-FAQ). Es gilt für Modelle, die mit der MLX-Laufzeit laufen." },
+            { q: "Läuft Laguna XS 2.1 in Ollama unter macOS?", a: "Auf der Ollama-Bibliotheksseite zu Laguna XS 2.1 stand am 12. Dezember 2026 ein Hinweis, dass Ollama ein Problem bei der Nutzung des Modells unter macOS untersucht und die Seite nach der Lösung aktualisiert. Prüfen Sie diese Seite, bevor Sie das 20-GB-Modell auf einem Mac laden. PromptQuorum hat Laguna XS 2.1 unter macOS nicht getestet." },
           ],
         },
         relatedReading: {
@@ -1893,11 +1953,11 @@ ollama run -m deepseek-r1:7b "Lösen Sie 2^10"
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Ollama aktuelle Version 2026: v0.40.5 und die besten Modelle',
-        'description': 'Aktuelle Ollama-Version v0.40.5 (Oktober 2026), vollstaendiges Changelog und die neuesten Modelle: Laguna XS 2.1, Kimi K2.7 Code, Kimi K2.6, Qwen3.8. Verifizierte Benchmarks, RAM, Pull-Befehle.',
+        'headline': 'Ollama aktuelle Version 2026: v0.40.22 und die besten Modelle',
+        'description': 'Aktuelle Ollama-Version v0.40.22 (Oktober 2026), vollstaendiges Changelog und die neuesten Modelle: Laguna XS 2.1, Kimi K2.7 Code, Kimi K2.6, Qwen3.8. Verifizierte Benchmarks, RAM, Pull-Befehle.',
         'url': 'https://www.promptquorum.com/de/local-llms/top-open-source-models-ollama',
         'datePublished': '2026-04-11',
-        'dateModified': '2026-10-19',
+        'dateModified': '2026-12-12',
         'author': {
           '@type': 'Person',
           'name': 'Hans Kuepper',
@@ -1943,7 +2003,7 @@ schema: {
             'name': 'Was ist die neueste Ollama-Version?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Die neueste stabile Ollama-Version ist v0.40.5, veröffentlicht am 14. Oktober 2026. Am 16. Oktober folgte eine Vorabversion v0.40.6, die noch nicht als stabil markiert ist. Laden Sie sie von ollama.com/download herunter oder aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` unter Linux und `brew upgrade ollama` unter macOS.',
+              'text': 'Die neueste stabile Ollama-Version ist v0.40.22, veröffentlicht am 5. Dezember 2026. Laden Sie sie von ollama.com/download herunter oder aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` unter Linux und `brew upgrade ollama` unter macOS.',
             }
           },
           {
@@ -1951,7 +2011,7 @@ schema: {
             'name': 'Wo finde ich das Ollama-Changelog und die Release Notes?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Die Release Notes aller Versionen stehen unter github.com/ollama/ollama/releases, mit Datum und Changelog je Tag. Die neuesten stabilen Einträge sind v0.40.5 (14. Oktober 2026 -- Unterstützung für NVIDIA Nemotron 3.5 Super, Cloud-Zugriff auf Entscheidungsmodelle), v0.40.4 (12. Oktober -- Entscheidungsmodelle über `ollama run --ask`, schnelleres Laden) und v0.40.0 (25. September -- MLX standardmäßig auf Apple Silicon).',
+              'text': 'Die Release Notes aller Versionen stehen unter github.com/ollama/ollama/releases, mit Datum und Changelog je Tag. Die neuesten stabilen Einträge sind v0.40.22 (5. Dezember 2026 -- MLX-Konversations-Paging, DeepSeek V4.1 Flash auf Apple-Hardware), v0.40.21 (4. Dezember -- Qwen4-35B-A3B), v0.40.5 (14. Oktober 2026 -- Unterstützung für NVIDIA Nemotron 3.5 Super, Cloud-Zugriff auf Entscheidungsmodelle), v0.40.4 (12. Oktober -- Entscheidungsmodelle über `ollama run --ask`, schnelleres Laden) und v0.40.0 (25. September -- MLX standardmäßig auf Apple Silicon).',
             }
           },
           {
@@ -1959,7 +2019,7 @@ schema: {
             'name': 'Wie prüfe ich, welche Ollama-Version installiert ist?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Führen Sie `ollama --version` im Terminal aus. Die Ausgabe lautet etwa `ollama version 0.40.5`. Liegt die Nummer unter der aktuellen Version, aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` (Linux) oder `brew upgrade ollama` (macOS) und prüfen Sie danach erneut mit `ollama --version`.',
+              'text': 'Führen Sie `ollama --version` im Terminal aus. Die Ausgabe lautet etwa `ollama version 0.40.22`. Liegt die Nummer unter der aktuellen Version, aktualisieren Sie mit `curl https://ollama.ai/install.sh | sh` (Linux) oder `brew upgrade ollama` (macOS) und prüfen Sie danach erneut mit `ollama --version`.',
             }
           },
           {
@@ -1967,7 +2027,7 @@ schema: {
             'name': 'Wann wurde Ollama erstmals veröffentlicht?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Oktober 2026 war das Projekt bei v0.40.5 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
+              'text': 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Oktober 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
             }
           },
           {
@@ -2082,10 +2142,10 @@ schema: {
     fr: {
       designSkin: 'hub',
       theme: 'Best Models',
-      title: 'Ollama Dernière Version 2026 : v0.40.5 + Meilleurs Modèles par Cas d\'Usage',
-      seoTitle: 'Ollama Dernière Version 2026 : v0.40.5 + 10 Meilleurs Modèles',
-      intro: 'La version stable actuelle d\'Ollama est la v0.40.5 (14 octobre 2026), qui ajoute NVIDIA Nemotron 3.5 Super et Bolt, la prise en charge des modèles de décision et des moteurs llama.cpp et MLX mis à jour ; la v0.40.6 est une préversion. Depuis la v0.33.1 d\'août, Ollama a fait de MLX le moteur par défaut sur Apple Silicon (v0.40.0) et ajouté l\'intégration à ChatGPT Desktop (v0.34.0). Le meilleur modèle global sur matériel grand public reste Qwen3.8-27B (61,7 SWE-bench Pro selon Qwen, téléchargement de 18 Go, tient sur une carte de 24 Go ou un Mac de 32 Go) ; le meilleur pour coder dépend de votre configuration — voir le détail par cas d\'usage ci-dessous.',
-      metaDescription: 'La dernière version d\'Ollama est la v0.40.5. Découvrez ce qui a changé depuis la v0.33, les nouveaux modèles (Nemotron 3.5, GLM-5.3, Granite 4.2) et le meilleur pour le chat, le code et la vision.',
+      title: 'Ollama Dernière Version 2026 : v0.40.22 + Meilleurs Modèles par Cas d\'Usage',
+      seoTitle: 'Ollama Dernière Version 2026 : v0.40.22 + 10 Meilleurs Modèles',
+      intro: 'La version stable actuelle d\'Ollama est la v0.40.22 (5 décembre 2026), qui ajoute la prise en charge de Qwen4-35B-A3B (v0.40.21), la pagination des conversations MLX et DeepSeek V4.1 Flash sur matériel Apple ; NVIDIA Nemotron 3.5 Super et Bolt sont arrivés avec la v0.40.5. Depuis la v0.33.1 d\'août, Ollama a fait de MLX le moteur par défaut sur Apple Silicon (v0.40.0) et ajouté l\'intégration à ChatGPT Desktop (v0.34.0). Le meilleur modèle global sur matériel grand public reste Qwen3.8-27B (61,7 SWE-bench Pro selon Qwen, téléchargement de 18 Go, tient sur une carte de 24 Go ou un Mac de 32 Go) ; le meilleur pour coder dépend de votre configuration — voir le détail par cas d\'usage ci-dessous.',
+      metaDescription: 'La dernière version d\'Ollama est la v0.40.22. Découvrez ce qui a changé depuis la v0.33, les nouveaux modèles (Nemotron 3.5, GLM-5.3, Granite 4.2) et le meilleur pour le chat, le code et la vision.',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-fr.webp',
       publishDate: '2026-04-11',
       readTime: '9 min de lecture',
@@ -2123,9 +2183,10 @@ schema: {
           id: 'whats-new-ollama-july-2026',
           title: 'Quelle Est la Dernière Version d\'Ollama et Qu\'est-ce Qui a Changé ?',
           content: [
-            '**Version Ollama actuelle : v0.40.5** (publiée le 14 octobre 2026). C\'est la dernière version stable, disponible sur ollama.com/download. Une préversion v0.40.6 est apparue le 16 octobre mais n\'est pas encore marquée comme stable. Mettez à jour avec `curl https://ollama.ai/install.sh | sh` (macOS : `brew upgrade ollama`), puis vérifiez avec `ollama --version`.',
+            '**Version Ollama actuelle : v0.40.22** (publiée le 5 décembre 2026). C\'est la dernière version stable, disponible sur ollama.com/download. Mettez à jour avec `curl https://ollama.ai/install.sh | sh` (macOS : `brew upgrade ollama`), puis vérifiez avec `ollama --version`.',
             '**Ce qui a changé dans la série v0.33–v0.40 (août–octobre 2026) :** la v0.33.0 (21 août) a activé Claude Desktop comme passerelle tierce et fiabilisé les points de restauration du préremplissage du cache KV. La v0.34.0 (5 septembre) a permis d\'utiliser les modèles Ollama dans ChatGPT Desktop et accéléré la sortie structurée sur Apple Silicon ; la v0.34.1 (14 septembre) a retiré le statut expérimental de `ollama create` avec safetensors MLX. La v0.40.0 (25 septembre) exécute par défaut sur MLX, sous Apple Silicon, les architectures compatibles comme qwen3.8, gemma4 et qwen3.6. La v0.35.0 (28 septembre) a ajouté les modèles de décision via `/v1/systemone` — des modèles qui renvoient des choix, des probabilités et des scores plutôt que du texte, à commencer par Nimble et Tev1 — et la v0.35.1 (29 septembre) les modèles multimodaux Clef. La v0.40.2 (8 octobre) conserve des sauvegardes lors de la mise à niveau en arrière-plan des anciens modèles, la v0.40.4 (12 octobre) a ajouté `ollama run <modèle-de-décision> --ask`, et la v0.40.5 (14 octobre) a apporté la prise en charge de NVIDIA Nemotron 3.5 Super et l\'accès cloud aux modèles de décision Clef. Notes complètes : github.com/ollama/ollama/releases.',
-            '**Nouveaux modèles ajoutés depuis la dernière mise à jour (fin juin–juillet 2026) :**',
+            '**Ce qui a changé de la v0.40.6 à la v0.40.22 (16 octobre au 5 décembre 2026) :** la v0.40.6 (16 octobre) est une version stable ordinaire, pas une préversion. La v0.40.8 (21 octobre) a ajouté Flint, le modèle de code de Recursive (mixture-of-experts de 40B, environ 2,5B de paramètres actifs, Apache 2.0, contexte de 256K, 23 Go sur Ollama ; à sa sortie, il ne fonctionnait que sous macOS). La v0.40.10 (23 octobre) a ajouté Nemotron 3.5 Bolt E4B, un modèle vision-langage plus petit basé sur Gemma 4, et la v0.40.11 (24 octobre) la synthèse vocale sous macOS. La v0.40.17 (10 novembre) a ajouté Inkling 2 Mini de Thinking Machines (26B de paramètres, 5,4B actifs, environ 20 Go sur un Mac ; Apple silicon uniquement dans cette version). La v0.40.21 (4 décembre) a ajouté Qwen4-35B-A3B d\'Alibaba, et la v0.40.22 (5 décembre) la pagination des conversations MLX (les discussions inactives sont enregistrées sur disque puis restaurées ; celles qui ne sont pas reprises expirent après 24 heures) ainsi que la prise en charge locale de DeepSeek V4.1 Flash sur matériel Apple, pour lequel Ollama indique au moins 300 Go de VRAM. Notes complètes : github.com/ollama/ollama/releases.',
+            '**Nouveaux modèles ajoutés récemment :**',
           ],
           items: [
             '**Laguna XS 2.1** (Poolside, 2 juillet 2026) — 33B au total / 3B actif MoE conçu pour le codage agentique et le travail local de longue durée : planifier, écrire du code, exécuter des tests, itérer. Contexte 256K, licence OpenMDW-1.1. SWE-bench Verified 70,9%, SWE-bench Multilingual 63,1%. Téléchargement : `ollama pull laguna-xs-2.1`',
@@ -2137,14 +2198,18 @@ schema: {
             '**gpt-oss** (OpenAI, 2026) — MoE à poids ouverts : gpt-oss:20b (21B au total / 3,6B actif, tourne en 16 Go, ~niveau o3-mini, raisonnement reglable) et gpt-oss:120b (80 Go).',
             '**Gemma 4** (Google, 2 avril 2026) — Tailles multimodales E2B / E4B / E12B (26B MoE) / E27B (31B dense), toutes avec vision et appel d\'outils. Désormais ~90 % plus rapide sur Apple Silicon (mise à jour MLX de juillet 2026). E4B tourne en ~6 Go VRAM.',
           ],
-          codeBlock: '# Mettre à jour Ollama vers la dernière version (v0.40.5)\ncurl https://ollama.ai/install.sh | sh\n\n# Ou sur Mac : brew upgrade ollama\n\n# Vérifier la version actuelle\nollama --version  # Sortie : ollama version 0.40.5\n\n# Télécharger les nouveaux modèles de juillet 2026\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# Mettre à jour Ollama vers la dernière version (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Ou sur Mac : brew upgrade ollama\n\n# Vérifier la version actuelle\nollama --version  # Sortie : ollama version 0.40.22\n\n# Télécharger les nouveaux modèles de 2026\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: 'Quel est l\'historique des versions d\'Ollama ?',
-          content: '**Ollama a publié sa première version, la v0.0.1, le 8 juillet 2023 et a atteint la v0.40.5 le 14 octobre 2026.** Le tableau liste les versions qui ont changé ce que l\'on peut faire avec Ollama ; tous les tags, avec leurs notes complètes, sont sur github.com/ollama/ollama/releases. La numérotation est passée de v0.35 à v0.40 fin septembre 2026 : la v0.40.0 (25 septembre) figure donc à côté des versions v0.35 (28-29 septembre) sur GitHub.',
+          content: '**Ollama a publié sa première version, la v0.0.1, le 8 juillet 2023 et a atteint la v0.40.22 le 5 décembre 2026.** Le tableau liste les versions qui ont changé ce que l\'on peut faire avec Ollama ; tous les tags, avec leurs notes complètes, sont sur github.com/ollama/ollama/releases. La numérotation est passée de v0.35 à v0.40 fin septembre 2026 : la v0.40.0 (25 septembre) figure donc à côté des versions v0.35 (28-29 septembre) sur GitHub.',
           rows: [
+            { 'Version': 'v0.40.22', 'Date': '5 déc. 2026', 'Changement clé': 'Pagination des conversations MLX ; DeepSeek V4.1 Flash' },
+            { 'Version': 'v0.40.21', 'Date': '4 déc. 2026', 'Changement clé': 'Qwen4-35B-A3B' },
+            { 'Version': 'v0.40.17', 'Date': '10 nov. 2026', 'Changement clé': 'Inkling 2 Mini' },
+            { 'Version': 'v0.40.8', 'Date': '21 oct. 2026', 'Changement clé': 'Modèle de code Flint' },
             { 'Version': 'v0.40.5', 'Date': '14 oct. 2026', 'Changement clé': 'Nemotron 3.5 Super ; modèles de décision cloud' },
             { 'Version': 'v0.40.0', 'Date': '25 sept. 2026', 'Changement clé': 'MLX par défaut sur Apple Silicon' },
             { 'Version': 'v0.35.0', 'Date': '28 sept. 2026', 'Changement clé': 'Modèles de décision via /v1/systemone' },
@@ -2162,7 +2227,7 @@ schema: {
             '**Ollama dispose de statistiques de téléchargement entièrement publiques.** Selon les données de juillet 2026 :',
             '**Llama 3.2 3B** reste le modèle le plus téléchargé au total, largement dû à son utilisation comme modèle de test standard lors de la première installation. Pour la qualité sur materiel grand public, Qwen3.8-27B (61,7 SWE-bench Pro, tient en 24 Go en Q4) est désormais le meilleur choix global.',
             '**Qwen3 et Qwen3.8** sont la famille de modèles la plus en forte croissance dans la bibliothèque Ollama, avec Qwen3 et la nouvelle variante dense Qwen3.8 déplaçant rapidement Qwen3. DeepSeek-R1 a connu des pics majeurs après sa sortie et reste très téléchargé pour les tâches de raisonnement. Dolphin 3.0 (Cognitive Computations, construit sur Llama 3.1) reste le modèle non censuré polyvalent le plus téléchargé pour les utilisateurs souhaitant un assistant local sans filtrage.',
-            '**Llama 4 Scout** a été lancé par Meta en avril 2026 avec les variantes Scout (17B actif, 109B au total, MoE) et Maverick (17B actif, 400B au total). Llama 4 Scout est maintenant stable dans la bibliothèque Ollama (`ollama pull llama4:scout`). La famille Llama 4 utilise une architecture Mixture-of-Experts (MoE) – seuls 17B paramètres sont actifs par token, mais avec 109B paramètres au total Scout nécessite ~55 Go VRAM en Q4 (tient en 24 Go uniquement en 1,78 bit, ~20 tok/s). Les atouts de Scout sont sa fenêtre de contexte de 10M tokens et son entrée multimodale, pas son adéquation au materiel grand public. L\'écosystème Ollama s\'est considérablement étendu depuis avril 2026. Kimi K2.6 (Moonshot AI, licence Modified MIT, 32B actif / 1T au total MoE) a obtenu SWE-Bench Pro 58.6, à égalité avec GPT-5.5. Laguna XS 2.1 (Poolside) est le nouveau challenger en codage agentique, conçu spécifiquement pour les sessions de codage local de longue durée. Qwen3.8-27B a atteint 61,7 SWE-bench Pro en tant que meilleur modèle global sur materiel grand public (tient en 24 Go en Q4). Le gpt-oss:20b d\'OpenAI (21B au total / 3,6B actif MoE) tourne en 16 Go au ~niveau o3-mini avec raisonnement reglable. La version actuelle d\'Ollama, la v0.40.5 (14 octobre 2026), ajoute la prise en charge de NVIDIA Nemotron 3.5 Super.La bibliothèque Ollama référence maintenant plusieurs centaines de modèles, Laguna XS 2.1 et Kimi K2.7 Code étant les ajouts les plus récents depuis la mise à jour de juin.',
+            '**Llama 4 Scout** a été lancé par Meta en avril 2026 avec les variantes Scout (17B actif, 109B au total, MoE) et Maverick (17B actif, 400B au total). Llama 4 Scout est maintenant stable dans la bibliothèque Ollama (`ollama pull llama4:scout`). La famille Llama 4 utilise une architecture Mixture-of-Experts (MoE) – seuls 17B paramètres sont actifs par token, mais avec 109B paramètres au total Scout nécessite ~55 Go VRAM en Q4 (tient en 24 Go uniquement en 1,78 bit, ~20 tok/s). Les atouts de Scout sont sa fenêtre de contexte de 10M tokens et son entrée multimodale, pas son adéquation au materiel grand public. L\'écosystème Ollama s\'est considérablement étendu depuis avril 2026. Kimi K2.6 (Moonshot AI, licence Modified MIT, 32B actif / 1T au total MoE) a obtenu SWE-Bench Pro 58.6, à égalité avec GPT-5.5. Laguna XS 2.1 (Poolside) est le nouveau challenger en codage agentique, conçu spécifiquement pour les sessions de codage local de longue durée. Qwen3.8-27B a atteint 61,7 SWE-bench Pro en tant que meilleur modèle global sur materiel grand public (tient en 24 Go en Q4). Le gpt-oss:20b d\'OpenAI (21B au total / 3,6B actif MoE) tourne en 16 Go au ~niveau o3-mini avec raisonnement reglable. La version actuelle d\'Ollama, la v0.40.22 (5 décembre 2026), ajoute la prise en charge de NVIDIA Nemotron 3.5 Super.La bibliothèque Ollama référence maintenant plusieurs centaines de modèles, Laguna XS 2.1 et Kimi K2.7 Code étant les ajouts les plus récents depuis la mise à jour de juin.',
             'Note de version : Qwen3.6 et Qwen3.8 sont des générations de Qwen plus récentes sur Ollama (qwen3.6:35b, ~24 Go ; qwen3.8:27b, 18 Go) ; qwen3:30b et qwen3-coder:30b (19 Go chacun) sont des options de la génération précédente qui fonctionnent toujours. Le modèle Small actuel de Mistral est Mistral Small 4, mais la bibliothèque Ollama ne le listait pas lors de la vérification ; mistral-small3.1 et mistral-small:24b (Mistral Small 3) restent les modèles Small disponibles au téléchargement.',
           ],
         },
@@ -2197,6 +2262,9 @@ schema: {
           title: 'Quels modèles ont été ajoutés le plus récemment à Ollama ?',
           content: 'Voici les modèles les plus récents de la bibliothèque Ollama, du plus récent au plus ancien. Confirmez leur disponibilité avec `ollama pull <modèle>` avant de bâtir des workflows : les nouveaux modèles apparaissent sur ollama.com/library quelques jours après leur sortie.',
           rows: [
+            { 'Modèle': '[qwen4](https://ollama.com/library/qwen4)', 'Publié': '4 décembre 2026', 'Idéal pour': 'Alibaba — MoE 35B/3B actifs, Apache 2.0, contexte 1M, 37 Go (q4_K_M) ; non testé par PromptQuorum', 'Commande Ollama': 'ollama run qwen4' },
+            { 'Modèle': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Publié': '10 novembre 2026', 'Idéal pour': 'Thinking Machines — 26B/5,4B actifs, vision + outils, build MLX d\'environ 20 Go (Apple silicon)', 'Commande Ollama': 'ollama run inkling-2-mini' },
+            { 'Modèle': '[flint](https://ollama.com/library/flint)', 'Publié': '21 octobre 2026', 'Idéal pour': 'Recursive — MoE 40B, ~2,5B actifs, agents de code, Apache 2.0, 256K, 23 Go', 'Commande Ollama': 'ollama run flint' },
             { 'Modèle': 'nemotron-3.5-super', 'Publié': '14 octobre 2026', 'Idéal pour': 'NVIDIA — vision-langage 120B, code, raisonnement, outils, jusqu\'à 1M de contexte', 'Commande Ollama': 'ollama run nemotron-3.5-super' },
             { 'Modèle': 'nemotron-3.5-bolt', 'Publié': '14 octobre 2026', 'Idéal pour': 'NVIDIA — MoE 74B au total / 9B actifs, code local et outils, 25 Go', 'Commande Ollama': 'ollama run nemotron-3.5-bolt' },
             { 'Modèle': 'nemotron-3.5-lightning', 'Publié': '2026', 'Idéal pour': 'NVIDIA — MoE 30B, 3B actifs, agents toujours actifs, contexte 1M', 'Commande Ollama': 'ollama run nemotron-3.5-lightning' },
@@ -2331,19 +2399,19 @@ ollama run -m deepseek-r1:7b "Résoudre 2^10"
           faqs: [
             {
               q: 'Quelle est la dernière version d\'Ollama ?',
-              a: 'La dernière version stable d\'Ollama est la v0.40.5, publiée le 14 octobre 2026. Une préversion v0.40.6 a suivi le 16 octobre mais n\'est pas encore marquée comme stable. Téléchargez-la sur ollama.com/download ou mettez à jour avec `curl https://ollama.ai/install.sh | sh` sous Linux et `brew upgrade ollama` sous macOS.',
+              a: 'La dernière version stable d\'Ollama est la v0.40.22, publiée le 5 décembre 2026. Téléchargez-la sur ollama.com/download ou mettez à jour avec `curl https://ollama.ai/install.sh | sh` sous Linux et `brew upgrade ollama` sous macOS.',
             },
             {
               q: 'Où trouver le changelog et les notes de version d\'Ollama ?',
-              a: 'Les notes de version de chaque tag figurent sur github.com/ollama/ollama/releases, avec la date et le changelog. Les entrées stables les plus récentes sont la v0.40.5 (14 octobre 2026 -- prise en charge de NVIDIA Nemotron 3.5 Super, accès cloud aux modèles de décision), la v0.40.4 (12 octobre -- modèles de décision avec `ollama run --ask`, chargement plus rapide) et la v0.40.0 (25 septembre -- MLX par défaut sur Apple Silicon).',
+              a: 'Les notes de version de chaque tag figurent sur github.com/ollama/ollama/releases, avec la date et le changelog. Les entrées stables les plus récentes sont la v0.40.22 (5 décembre 2026 -- pagination des conversations MLX, DeepSeek V4.1 Flash sur matériel Apple), la v0.40.21 (4 décembre -- Qwen4-35B-A3B), v0.40.5 (14 octobre 2026 -- prise en charge de NVIDIA Nemotron 3.5 Super, accès cloud aux modèles de décision), la v0.40.4 (12 octobre -- modèles de décision avec `ollama run --ask`, chargement plus rapide) et la v0.40.0 (25 septembre -- MLX par défaut sur Apple Silicon).',
             },
             {
               q: 'Comment vérifier quelle version d\'Ollama est installée ?',
-              a: 'Exécutez `ollama --version` dans le terminal. La sortie ressemble à `ollama version 0.40.5`. Si le numéro est inférieur à la version actuelle, mettez à jour avec `curl https://ollama.ai/install.sh | sh` (Linux) ou `brew upgrade ollama` (macOS), puis relancez `ollama --version` pour confirmer.',
+              a: 'Exécutez `ollama --version` dans le terminal. La sortie ressemble à `ollama version 0.40.22`. Si le numéro est inférieur à la version actuelle, mettez à jour avec `curl https://ollama.ai/install.sh | sh` (Linux) ou `brew upgrade ollama` (macOS), puis relancez `ollama --version` pour confirmer.',
             },
             {
               q: 'Quand Ollama a-t-il été publié pour la première fois ?',
-              a: 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En octobre 2026, le projet en était à la v0.40.5. La liste complète se trouve sur github.com/ollama/ollama/releases.',
+              a: 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En octobre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.',
             },
             {
               q: 'Combien de RAM me faut-il pour un modèle local ?',
@@ -2398,6 +2466,9 @@ ollama run -m deepseek-r1:7b "Résoudre 2^10"
               a: 'Qwen3 / Qwen3.8 et Mistral Small 3.1 incluent tous deux le russe dans leurs données d\'entraînement multilingues natives. Cette page ne les classe pas pour le russe ; testez les deux avec vos propres prompts. Aucun des deux n\'est d\'origine russe.',
             },
             { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+            { q: "Comment réduire la mémoire utilisée par un long contexte dans Ollama ?", a: "Ollama peut stocker le cache K/V du contexte en 8 ou 4 bits au lieu du f16 par défaut. Définissez la variable d'environnement `OLLAMA_KV_CACHE_TYPE` sur `q8_0` (environ la moitié de la mémoire de cache de f16, avec une très faible perte de précision selon la FAQ d'Ollama) ou `q4_0` (environ un quart, avec une perte faible à moyenne, plus perceptible avec de grands contextes). Cela nécessite Flash Attention, qu'Ollama active automatiquement lorsque le backend et les appareils le permettent, et il s'agit d'un réglage global qui s'applique à tous les modèles. Source : docs.ollama.com/faq. PromptQuorum n'a pas testé l'effet sur la qualité des modèles de cette liste." },
+            { q: "Ollama enregistre-t-il mes conversations sur le disque ?", a: "Depuis la v0.40.22 (5 décembre 2026), le runtime MLX d'Ollama met les conversations inactives sur disque et les restaure à votre retour ; une longue discussion n'a donc pas à retraiter son prompt après le déchargement du modèle ou un redémarrage d'Ollama. Selon les notes de version, les conversations inutilisées expirent après 24 heures et peuvent occuper jusqu'à 10 % du système de fichiers, tandis qu'Ollama laisse au moins 5 % du disque libre ; la taille, l'expiration et l'emplacement sont modifiables, et la pagination peut être désactivée (voir la FAQ d'Ollama). Cela concerne les modèles exécutés sur le runtime MLX." },
+            { q: "Laguna XS 2.1 fonctionne-t-il sous macOS avec Ollama ?", a: "La page de Laguna XS 2.1 dans la bibliothèque d'Ollama affichait le 12 décembre 2026 un avis indiquant qu'Ollama étudie un problème d'utilisation du modèle sous macOS et mettra la page à jour une fois le problème résolu. Consultez cette page avant de télécharger le modèle de 20 Go sur un Mac. PromptQuorum n'a pas testé Laguna XS 2.1 sous macOS." },
           ],
         },
         relatedReading: {
@@ -2425,11 +2496,11 @@ ollama run -m deepseek-r1:7b "Résoudre 2^10"
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Ollama dernière version 2026 : v0.40.5 et les meilleurs modèles',
-        'description': 'Version actuelle d\'Ollama v0.40.5 (octobre 2026), changelog complet et modèles les plus récents : Nemotron 3.5, Laguna XS 2.1, Kimi K2.7 Code, Kimi K2.6, Qwen3.8, DeepSeek V4. Benchmarks vérifiés, RAM, commandes pull.',
+        'headline': 'Ollama dernière version 2026 : v0.40.22 et les meilleurs modèles',
+        'description': 'Version actuelle d\'Ollama v0.40.22 (octobre 2026), changelog complet et modèles les plus récents : Nemotron 3.5, Laguna XS 2.1, Kimi K2.7 Code, Kimi K2.6, Qwen3.8, DeepSeek V4. Benchmarks vérifiés, RAM, commandes pull.',
         'url': 'https://www.promptquorum.com/fr/local-llms/top-open-source-models-ollama',
         'datePublished': '2026-04-11',
-        'dateModified': '2026-10-19',
+        'dateModified': '2026-12-12',
         'author': {
           '@type': 'Person',
           'name': 'Hans Kuepper',
@@ -2475,7 +2546,7 @@ schema: {
             'name': 'Quelle est la dernière version d\'Ollama ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La dernière version stable d\'Ollama est la v0.40.5, publiée le 14 octobre 2026. Une préversion v0.40.6 a suivi le 16 octobre mais n\'est pas encore marquée comme stable. Téléchargez-la sur ollama.com/download ou mettez à jour avec `curl https://ollama.ai/install.sh | sh` sous Linux et `brew upgrade ollama` sous macOS.',
+              'text': 'La dernière version stable d\'Ollama est la v0.40.22, publiée le 5 décembre 2026. Téléchargez-la sur ollama.com/download ou mettez à jour avec `curl https://ollama.ai/install.sh | sh` sous Linux et `brew upgrade ollama` sous macOS.',
             }
           },
           {
@@ -2483,7 +2554,7 @@ schema: {
             'name': 'Où trouver le changelog et les notes de version d\'Ollama ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Les notes de version de chaque tag figurent sur github.com/ollama/ollama/releases, avec la date et le changelog. Les entrées stables les plus récentes sont la v0.40.5 (14 octobre 2026 -- prise en charge de NVIDIA Nemotron 3.5 Super, accès cloud aux modèles de décision), la v0.40.4 (12 octobre -- modèles de décision avec `ollama run --ask`, chargement plus rapide) et la v0.40.0 (25 septembre -- MLX par défaut sur Apple Silicon).',
+              'text': 'Les notes de version de chaque tag figurent sur github.com/ollama/ollama/releases, avec la date et le changelog. Les entrées stables les plus récentes sont la v0.40.22 (5 décembre 2026 -- pagination des conversations MLX, DeepSeek V4.1 Flash sur matériel Apple), la v0.40.21 (4 décembre -- Qwen4-35B-A3B), v0.40.5 (14 octobre 2026 -- prise en charge de NVIDIA Nemotron 3.5 Super, accès cloud aux modèles de décision), la v0.40.4 (12 octobre -- modèles de décision avec `ollama run --ask`, chargement plus rapide) et la v0.40.0 (25 septembre -- MLX par défaut sur Apple Silicon).',
             }
           },
           {
@@ -2491,7 +2562,7 @@ schema: {
             'name': 'Comment vérifier quelle version d\'Ollama est installée ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Exécutez `ollama --version` dans le terminal. La sortie ressemble à `ollama version 0.40.5`. Si le numéro est inférieur à la version actuelle, mettez à jour avec `curl https://ollama.ai/install.sh | sh` (Linux) ou `brew upgrade ollama` (macOS), puis relancez `ollama --version` pour confirmer.',
+              'text': 'Exécutez `ollama --version` dans le terminal. La sortie ressemble à `ollama version 0.40.22`. Si le numéro est inférieur à la version actuelle, mettez à jour avec `curl https://ollama.ai/install.sh | sh` (Linux) ou `brew upgrade ollama` (macOS), puis relancez `ollama --version` pour confirmer.',
             }
           },
           {
@@ -2499,7 +2570,7 @@ schema: {
             'name': 'Quand Ollama a-t-il été publié pour la première fois ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En octobre 2026, le projet en était à la v0.40.5. La liste complète se trouve sur github.com/ollama/ollama/releases.',
+              'text': 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En octobre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.',
             }
           },
           {
@@ -2614,10 +2685,10 @@ schema: {
     ja: {
       designSkin: 'hub',
       theme: 'Best Models',
-      title: 'Ollama最新バージョン2026：v0.40.5＋用途別おすすめモデル',
-      seoTitle: 'Ollama最新バージョン2026：v0.40.5＋おすすめ10モデル',
-      intro: '現在のOllama安定版はv0.40.5（2026年10月14日）で、NVIDIA Nemotron 3.5 SuperとBolt、判断モデルのサポート、更新されたllama.cppとMLXエンジンが加わりました。v0.40.6はプレリリースです。8月のv0.33.1以降、OllamaはApple SiliconでMLXを標準エンジンにし（v0.40.0）、ChatGPT Desktop連携を追加しました（v0.34.0）。コンシューマー向けハードウェアでの総合最高は引き続きQwen3.8-27B（Qwen公表のSWE-bench Pro 61.7、ダウンロード18GB、24GBカードまたは32GB Macに収まる）です。コーディング向けは環境次第です。以下の用途別の内訳を参照してください。',
-      metaDescription: 'Ollamaの最新バージョンはv0.40.5。v0.33以降の変更点、最新モデル（Nemotron 3.5、GLM-5.3、Granite 4.2）、チャット・コード・ビジョン向けの最適モデルを紹介します。',
+      title: 'Ollama最新バージョン2026：v0.40.22＋用途別おすすめモデル',
+      seoTitle: 'Ollama最新バージョン2026：v0.40.22＋おすすめ10モデル',
+      intro: '現在のOllama安定版はv0.40.22（2026年12月5日）で、Qwen4-35B-A3Bのサポート（v0.40.21）、MLXの会話ページング、Apple上のDeepSeek V4.1 Flashが加わりました。NVIDIA Nemotron 3.5 SuperとBoltはv0.40.5で追加されました。8月のv0.33.1以降、OllamaはApple SiliconでMLXを標準エンジンにし（v0.40.0）、ChatGPT Desktop連携を追加しました（v0.34.0）。コンシューマー向けハードウェアでの総合最高は引き続きQwen3.8-27B（Qwen公表のSWE-bench Pro 61.7、ダウンロード18GB、24GBカードまたは32GB Macに収まる）です。コーディング向けは環境次第です。以下の用途別の内訳を参照してください。',
+      metaDescription: 'Ollamaの最新バージョンはv0.40.22。v0.33以降の変更点、最新モデル（Nemotron 3.5、GLM-5.3、Granite 4.2）、チャット・コード・ビジョン向けの最適モデルを紹介します。',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-ja.webp',
       publishDate: '2026-04-11',
       readTime: '9分で読める',
@@ -2655,9 +2726,10 @@ schema: {
           id: 'whats-new-ollama-july-2026',
           title: 'Ollamaの最新バージョンと変更点は？',
           content: [
-            '**現在のOllamaバージョン：v0.40.5**（2026年10月14日リリース）。これが最新の安定版で、ollama.com/downloadから入手できます。10月16日にv0.40.6のプレリリースが公開されましたが、まだ安定版ではありません。`curl https://ollama.ai/install.sh | sh`（macOS：`brew upgrade ollama`）で更新し、`ollama --version`で確認してください。',
+            '**現在のOllamaバージョン：v0.40.22**（2026年12月5日リリース）。これが最新の安定版で、ollama.com/downloadから入手できます。`curl https://ollama.ai/install.sh | sh`（macOS：`brew upgrade ollama`）で更新し、`ollama --version`で確認してください。',
             '**v0.33〜v0.40系列の変更点（2026年8月〜10月）：** v0.33.0（8月21日）はClaude Desktopをサードパーティゲートウェイとして有効化し、KVキャッシュのプリフィル復元ポイントの信頼性を高めました。v0.34.0（9月5日）はChatGPT DesktopでOllamaモデルを使えるようにし、Apple Siliconでの構造化出力を高速化。v0.34.1（9月14日）はMLX safetensorsでの`ollama create`の実験扱いを解除しました。v0.40.0（9月25日）はApple Siliconでqwen3.8、gemma4、qwen3.6などの対応アーキテクチャを標準でMLXで実行します。v0.35.0（9月28日）は`/v1/systemone`経由の判断モデル（テキストではなく選択肢・確率・スコアを返すモデルで、最初はNimbleとTev1）を追加し、v0.35.1（9月29日）はマルチモーダルのClefモデルを追加しました。v0.40.2（10月8日）は旧モデルのバックグラウンド更新時にバックアップを保持し、v0.40.4（10月12日）は`ollama run <判断モデル> --ask`を追加、v0.40.5（10月14日）はNVIDIA Nemotron 3.5 Superのサポートと、Clef判断モデルのクラウド利用を追加しました。詳細なリリースノート：github.com/ollama/ollama/releases。',
-            '**今月追加された最新モデル（2026年7月）：**',
+            '**v0.40.6からv0.40.22までの変更点（2026年10月16日〜12月5日）：** v0.40.6（10月16日）はプレリリースではなく通常の安定版です。v0.40.8（10月21日）はRecursiveのコーディングモデルFlint（40B Mixture-of-Experts、アクティブ約2.5B、Apache 2.0、256Kコンテキスト、Ollamaで23GB。リリース時点ではmacOSのみ対応）を追加しました。v0.40.10（10月23日）はGemma 4ベースの小型ビジョン言語モデルNemotron 3.5 Bolt E4Bを、v0.40.11（10月24日）はmacOSでの音声生成を追加しました。v0.40.17（11月10日）はThinking MachinesのInkling 2 Mini（26Bパラメータ、アクティブ5.4B、Macで約20GB。このバージョンではApple Siliconのみ）を追加しました。v0.40.21（12月4日）はAlibabaのQwen4-35B-A3Bを追加し、v0.40.22（12月5日）はMLXの会話ページング（使用していない会話はディスクに保存されて復元され、未使用のものは24時間で失効）と、Apple上でのDeepSeek V4.1 Flashのローカル対応（Ollamaは300GB以上のVRAMが必要としています）を追加しました。全文：github.com/ollama/ollama/releases。',
+            '**最近追加された最新モデル：**',
           ],
           items: [
             '**Laguna XS 2.1**（Poolside、2026年7月2日）— エージェント型・長期タスクコーディング向けモデル：33B総パラメータ / 3B活性MoE、256Kトークンのコンテキストウィンドウ、SWE-bench Verified 70.9%、SWE-bench Multilingual 63.1%。OpenMDW-1.1ライセンス。プル：`ollama pull laguna-xs-2.1`、実行：`ollama run laguna-xs-2.1`',
@@ -2670,14 +2742,18 @@ schema: {
             '**Gemma 4**（Google、2026年4月2日）— マルチモーダルサイズ E2B / E4B / E12B（26B MoE）/ E27B（31B密度）、すべてビジョンとツール呼び出し対応。QAT重みを2026年6月5日に追加。v0.31.1のMLXバッチ行列積カーネル刷新でApple Silicon推論が約90%高速化。E4Bは~6GB VRAMで動作。',
             '**Dolphin 3.0**（Cognitive Computations、継続保守）— 検閲なし・汎用チャットモデル、Llama 3.1ベース、コンテンツフィルタリングなし。プル：`ollama pull dolphin3`（旧`dolphin-mistral`は2024年の古いモデルのため非推奨）。',
           ],
-          codeBlock: '# Ollamaを最新版にアップデート（v0.40.5）\ncurl https://ollama.ai/install.sh | sh\n\n# またはMac：brew upgrade ollama\n\n# 現在のバージョンを確認\nollama --version  # 出力：ollama version 0.40.5\n\n# 2026年7月の最新モデルをプル\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull dolphin3',
+          codeBlock: '# Ollamaを最新版にアップデート（v0.40.22）\ncurl https://ollama.ai/install.sh | sh\n\n# またはMac：brew upgrade ollama\n\n# 現在のバージョンを確認\nollama --version  # 出力：ollama version 0.40.22\n\n# 2026年の最新モデルをプル\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull dolphin3',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: 'Ollamaのバージョン履歴とリリースタイムラインは？',
-          content: '**Ollamaは2023年7月8日に最初のリリースv0.0.1を公開し、2026年10月14日にv0.40.5に到達しました。** 表はOllamaでできることを変えたリリースをまとめたものです。全タグとリリースノートはgithub.com/ollama/ollama/releasesにあります。2026年9月下旬にバージョン番号がv0.35からv0.40へ飛んだため、GitHub上ではv0.40.0（9月25日）がv0.35系（9月28〜29日）と並んでいます。',
+          content: '**Ollamaは2023年7月8日に最初のリリースv0.0.1を公開し、2026年12月5日にv0.40.22に到達しました。** 表はOllamaでできることを変えたリリースをまとめたものです。全タグとリリースノートはgithub.com/ollama/ollama/releasesにあります。2026年9月下旬にバージョン番号がv0.35からv0.40へ飛んだため、GitHub上ではv0.40.0（9月25日）がv0.35系（9月28〜29日）と並んでいます。',
           rows: [
+            { 'バージョン': 'v0.40.22', '公開日': '2026年12月5日', '主な変更': 'MLX会話ページング、DeepSeek V4.1 Flash' },
+            { 'バージョン': 'v0.40.21', '公開日': '2026年12月4日', '主な変更': 'Qwen4-35B-A3B' },
+            { 'バージョン': 'v0.40.17', '公開日': '2026年11月10日', '主な変更': 'Inkling 2 Mini' },
+            { 'バージョン': 'v0.40.8', '公開日': '2026年10月21日', '主な変更': 'コーディングモデルFlint' },
             { 'バージョン': 'v0.40.5', '公開日': '2026年10月14日', '主な変更': 'Nemotron 3.5 Super、クラウド判断モデル' },
             { 'バージョン': 'v0.40.0', '公開日': '2026年9月25日', '主な変更': 'Apple Siliconで標準MLX' },
             { 'バージョン': 'v0.35.0', '公開日': '2026年9月28日', '主な変更': '/v1/systemone経由の判断モデル' },
@@ -2695,7 +2771,7 @@ schema: {
             '**Ollamaは完全公開ダウンロード統計を提供。** 2026年7月データより：',
             '**Llama 3.2 3B**は全体で最多ダウンロード。主にチュートリアルとして使用。コンシューマー向け品質では、Qwen3.8-27B（61.7 SWE-bench Pro、Q4で24GBに収まる）が現在の総合最良の選択。',
             '**Qwen3・Qwen3.8**はOllama ライブラリで最速成長のモデルファミリー。Qwen3と新しいQwen 3.6密度バリアントがQwen3を急速に置き換え。DeepSeek-R1はリリース後に大きなスパイクを記録し、推論タスク向けに常に高ダウンロード状態。',
-            '**Meta Llama 4** 2026年4月リリースでScout（17B活性、109B合計、MoE）とMaverick（17B活性、400B合計）を展開。Ollama ライブラリで安定済み（`ollama pull llama4:scout`）。Llama 4はMoEアーキテクチャを採用し、トークンあたり17Bのみが活性だが、109B合計のためScoutはQ4で~55GB VRAMが必要（24GBは1.78ビットのみ、~20 tok/s）。Scoutの強みは10Mトークンのコンテキストとマルチモーダル入力であり、コンシューマーハードウェアへの適合性ではない。Ollama エコシステムは2026年4月に大幅拡張。Kimi K2.6（Moonshot AI、Modified MIT、32B活性/1T合計MoE）はSWE-Bench Pro 58.6を記録しGPT-5.5と同等。Qwen3.8-27Bは61.7 SWE-bench Proでコンシューマー向け総合最高を達成（Q4で24GBに収まる）。OpenAIのオープンウェイトgpt-oss:20b（21B合計/3.6B活性MoE）は16GBで~o3-miniレベル、推論調整可能で動作。現在のリリースであるOllama v0.40.5（2026年10月14日）はNVIDIA Nemotron 3.5 Superのサポートを追加しました。Ollama ライブラリは現在数百のモデルを参照しており、最新追加はLaguna XS 2.1（Poolside、エージェント型コーディング）とKimi K2.7 Code（Moonshot AI）です。',
+            '**Meta Llama 4** 2026年4月リリースでScout（17B活性、109B合計、MoE）とMaverick（17B活性、400B合計）を展開。Ollama ライブラリで安定済み（`ollama pull llama4:scout`）。Llama 4はMoEアーキテクチャを採用し、トークンあたり17Bのみが活性だが、109B合計のためScoutはQ4で~55GB VRAMが必要（24GBは1.78ビットのみ、~20 tok/s）。Scoutの強みは10Mトークンのコンテキストとマルチモーダル入力であり、コンシューマーハードウェアへの適合性ではない。Ollama エコシステムは2026年4月に大幅拡張。Kimi K2.6（Moonshot AI、Modified MIT、32B活性/1T合計MoE）はSWE-Bench Pro 58.6を記録しGPT-5.5と同等。Qwen3.8-27Bは61.7 SWE-bench Proでコンシューマー向け総合最高を達成（Q4で24GBに収まる）。OpenAIのオープンウェイトgpt-oss:20b（21B合計/3.6B活性MoE）は16GBで~o3-miniレベル、推論調整可能で動作。現在のリリースであるOllama v0.40.22（2026年12月5日）はNVIDIA Nemotron 3.5 Superのサポートを追加しました。Ollama ライブラリは現在数百のモデルを参照しており、最新追加はLaguna XS 2.1（Poolside、エージェント型コーディング）とKimi K2.7 Code（Moonshot AI）です。',
             'バージョン注記：Ollamaでは、Qwen3.6とQwen3.8がより新しいQwen世代です（qwen3.6:35bは約24GB、qwen3.8:27bは18GB）。qwen3:30bとqwen3-coder:30b（各19GB）は前世代の選択肢で、引き続き利用できます。Mistralの現行のSmallモデルはMistral Small 4ですが、確認時点でOllamaライブラリには掲載されていませんでした。そのため、mistral-small3.1とmistral-small:24b（Mistral Small 3）が、取得できるSmallモデルです。',
           ],
         },
@@ -2730,6 +2806,9 @@ schema: {
           title: 'Ollamaに最近追加されたモデルは？',
           content: 'Ollamaライブラリの最新モデルを新しい順に示します。ワークフローを組む前に`ollama pull <モデル>`で利用可否を確認してください。新モデルはリリースから数日でollama.com/libraryに掲載されます。',
           rows: [
+            { 'モデル': '[qwen4](https://ollama.com/library/qwen4)', 'リリース': '2026年12月4日', '最適な用途': 'Alibaba — MoE 35B/アクティブ3B、Apache 2.0、1Mコンテキスト、37GB（q4_K_M）。PromptQuorum未検証', 'Ollamaコマンド': 'ollama run qwen4' },
+            { 'モデル': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'リリース': '2026年11月10日', '最適な用途': 'Thinking Machines — 26B/アクティブ5.4B、ビジョン＋ツール、MLX版約20GB（Apple Silicon）', 'Ollamaコマンド': 'ollama run inkling-2-mini' },
+            { 'モデル': '[flint](https://ollama.com/library/flint)', 'リリース': '2026年10月21日', '最適な用途': 'Recursive — MoE 40B、アクティブ約2.5B、コーディングエージェント向け、Apache 2.0、256K、23GB', 'Ollamaコマンド': 'ollama run flint' },
             { 'モデル': 'nemotron-3.5-super', 'リリース': '2026年10月14日', '最適な用途': 'NVIDIA — 120Bビジョン言語、コーディング、推論、ツール利用、最大1Mコンテキスト', 'Ollamaコマンド': 'ollama run nemotron-3.5-super' },
             { 'モデル': 'nemotron-3.5-bolt', 'リリース': '2026年10月14日', '最適な用途': 'NVIDIA — 総計74B/アクティブ9BのMoE、ローカルのコーディングとツール、25GB', 'Ollamaコマンド': 'ollama run nemotron-3.5-bolt' },
             { 'モデル': 'nemotron-3.5-lightning', 'リリース': '2026年', '最適な用途': 'NVIDIA — 30B MoE、アクティブ3B、常時稼働エージェント、1Mコンテキスト', 'Ollamaコマンド': 'ollama run nemotron-3.5-lightning' },
@@ -2837,19 +2916,19 @@ ollama run -m deepseek-r1:7b "2^10を解く"
           faqs: [
             {
               q: 'Ollamaの最新バージョンは？',
-              a: 'Ollamaの最新安定版はv0.40.5（2026年10月14日リリース）です。10月16日にv0.40.6のプレリリースが続きましたが、まだ安定版ではありません。ollama.com/downloadからダウンロードするか、Linuxでは`curl https://ollama.ai/install.sh | sh`、macOSでは`brew upgrade ollama`で更新できます。',
+              a: 'Ollamaの最新安定版はv0.40.22（2026年12月5日リリース）です。ollama.com/downloadからダウンロードするか、Linuxでは`curl https://ollama.ai/install.sh | sh`、macOSでは`brew upgrade ollama`で更新できます。',
             },
             {
               q: 'Ollamaの変更履歴とリリースノートはどこで見られますか？',
-              a: '各バージョンのリリースノートはgithub.com/ollama/ollama/releasesにあり、タグごとに日付と変更履歴が記載されています。直近の安定版はv0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Superのサポート、判断モデルのクラウド利用）、v0.40.4（10月12日 -- `ollama run --ask`での判断モデル、読み込み高速化）、v0.40.0（9月25日 -- Apple Siliconで標準MLX）です。',
+              a: '各バージョンのリリースノートはgithub.com/ollama/ollama/releasesにあり、タグごとに日付と変更履歴が記載されています。直近の安定版はv0.40.22（2026年12月5日 -- MLXの会話ページング、Apple上のDeepSeek V4.1 Flash）、v0.40.21（12月4日 -- Qwen4-35B-A3B）、v0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Superのサポート、判断モデルのクラウド利用）、v0.40.4（10月12日 -- `ollama run --ask`での判断モデル、読み込み高速化）、v0.40.0（9月25日 -- Apple Siliconで標準MLX）です。',
             },
             {
               q: 'インストール済みのOllamaバージョンを確認するには？',
-              a: 'ターミナルで`ollama --version`を実行します。`ollama version 0.40.5`のような行が出力されます。番号が最新版より低い場合は、`curl https://ollama.ai/install.sh | sh`（Linux）または`brew upgrade ollama`（macOS）で更新し、再度`ollama --version`で確認してください。',
+              a: 'ターミナルで`ollama --version`を実行します。`ollama version 0.40.22`のような行が出力されます。番号が最新版より低い場合は、`curl https://ollama.ai/install.sh | sh`（Linux）または`brew upgrade ollama`（macOS）で更新し、再度`ollama --version`で確認してください。',
             },
             {
               q: 'Ollamaが最初にリリースされたのはいつですか？',
-              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年10月時点ではv0.40.5に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
+              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年10月時点ではv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
             },
             {
               q: '大きいモデルタグをプルしたがRAM満杯。何が？',
@@ -2880,19 +2959,19 @@ ollama run -m deepseek-r1:7b "2^10を解く"
           faqs: [
             {
               q: 'Ollamaの最新バージョンは？',
-              a: 'Ollamaの最新安定版はv0.40.5（2026年10月14日リリース）です。10月16日にv0.40.6のプレリリースが続きましたが、まだ安定版ではありません。ollama.com/downloadからダウンロードするか、Linuxでは`curl https://ollama.ai/install.sh | sh`、macOSでは`brew upgrade ollama`で更新できます。',
+              a: 'Ollamaの最新安定版はv0.40.22（2026年12月5日リリース）です。ollama.com/downloadからダウンロードするか、Linuxでは`curl https://ollama.ai/install.sh | sh`、macOSでは`brew upgrade ollama`で更新できます。',
             },
             {
               q: 'Ollamaの変更履歴とリリースノートはどこで見られますか？',
-              a: '各バージョンのリリースノートはgithub.com/ollama/ollama/releasesにあり、タグごとに日付と変更履歴が記載されています。直近の安定版はv0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Superのサポート、判断モデルのクラウド利用）、v0.40.4（10月12日 -- `ollama run --ask`での判断モデル、読み込み高速化）、v0.40.0（9月25日 -- Apple Siliconで標準MLX）です。',
+              a: '各バージョンのリリースノートはgithub.com/ollama/ollama/releasesにあり、タグごとに日付と変更履歴が記載されています。直近の安定版はv0.40.22（2026年12月5日 -- MLXの会話ページング、Apple上のDeepSeek V4.1 Flash）、v0.40.21（12月4日 -- Qwen4-35B-A3B）、v0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Superのサポート、判断モデルのクラウド利用）、v0.40.4（10月12日 -- `ollama run --ask`での判断モデル、読み込み高速化）、v0.40.0（9月25日 -- Apple Siliconで標準MLX）です。',
             },
             {
               q: 'インストール済みのOllamaバージョンを確認するには？',
-              a: 'ターミナルで`ollama --version`を実行します。`ollama version 0.40.5`のような行が出力されます。番号が最新版より低い場合は、`curl https://ollama.ai/install.sh | sh`（Linux）または`brew upgrade ollama`（macOS）で更新し、再度`ollama --version`で確認してください。',
+              a: 'ターミナルで`ollama --version`を実行します。`ollama version 0.40.22`のような行が出力されます。番号が最新版より低い場合は、`curl https://ollama.ai/install.sh | sh`（Linux）または`brew upgrade ollama`（macOS）で更新し、再度`ollama --version`で確認してください。',
             },
             {
               q: 'Ollamaが最初にリリースされたのはいつですか？',
-              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年10月時点ではv0.40.5に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
+              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年10月時点ではv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
             },
             {
               q: 'ローカルモデルに必要なRAM量は？',
@@ -2947,6 +3026,9 @@ ollama run -m deepseek-r1:7b "2^10を解く"
               a: '`ollama pull dolphin3`（Dolphin 3.0）を使用してください。Cognitive Computationsが保守する現行版で、Llama 3.1をベースにコンテンツフィルタリングなしで構築されています。旧版の`dolphin-mistral`は2024年リリースで更新が止まっています。組み込みの安全フィルタがないため、出力の利用についてはご自身が責任を負い、Llama 3.1のライセンス条件が適用されます。',
             },
             { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+            { q: "Ollamaで長いコンテキストのメモリ使用量を減らすには？", a: "OllamaはK/Vコンテキストキャッシュを、既定のf16ではなく8ビットまたは4ビットで保存できます。環境変数`OLLAMA_KV_CACHE_TYPE`を`q8_0`（キャッシュのメモリはf16の約半分で、OllamaのFAQによると精度の低下はごくわずか）または`q4_0`（約4分の1で、低下は小〜中程度、コンテキストが大きいほど目立つ場合があります）に設定します。Flash Attentionが必要で、バックエンドとデバイスが対応していればOllamaが自動で有効にします。この設定は全モデルに適用されるグローバル設定です。出典：docs.ollama.com/faq。PromptQuorumは、この一覧のモデルでの品質への影響を検証していません。" },
+            { q: "Ollamaは会話をディスクに保存しますか？", a: "v0.40.22（2026年12月5日）以降、OllamaのMLXランタイムは使用していない会話をディスクにページングし、戻ったときに復元します。モデルがアンロードされたりOllamaが再起動されたりしても、長いチャットのプロンプトを再処理する必要がありません。リリースノートによると、未使用の会話は24時間で失効し、ファイルシステムの最大10%を使用でき、Ollamaはディスクの5%以上を空けておきます。サイズ・有効期限・保存場所の変更やページングの無効化も可能です（OllamaのFAQ参照）。MLXランタイムで動くモデルが対象です。" },
+            { q: "Laguna XS 2.1はmacOSのOllamaで動きますか？", a: "OllamaライブラリのLaguna XS 2.1のページには、2026年12月12日時点で、macOSでこのモデルを使う際の問題を調査中であり、解決後にページを更新するという注意書きがありました。Macでこの20GBのモデルを取得する前に、そのページを確認してください。PromptQuorumはLaguna XS 2.1をmacOSで検証していません。" },
           ],
         },
         relatedReading: {
@@ -2974,11 +3056,11 @@ ollama run -m deepseek-r1:7b "2^10を解く"
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Ollama最新バージョン2026：v0.40.5と用途別ベストモデル',
-        'description': '現在のOllamaバージョンv0.40.5（2026年10月）、完全な変更履歴と最新モデル：Laguna XS 2.1、Kimi K2.7 Code、Qwen3.8、DeepSeek V4。検証済みベンチマーク、RAM、pullコマンド。',
+        'headline': 'Ollama最新バージョン2026：v0.40.22と用途別ベストモデル',
+        'description': '現在のOllamaバージョンv0.40.22（2026年10月）、完全な変更履歴と最新モデル：Laguna XS 2.1、Kimi K2.7 Code、Qwen3.8、DeepSeek V4。検証済みベンチマーク、RAM、pullコマンド。',
         'url': 'https://www.promptquorum.com/ja/local-llms/top-open-source-models-ollama',
         'datePublished': '2026-04-11',
-        'dateModified': '2026-10-19',
+        'dateModified': '2026-12-12',
         'author': {
           '@type': 'Organization',
           'name': 'PromptQuorum',
@@ -3135,10 +3217,10 @@ schema: {
     zh: {
       designSkin: 'hub',
       theme: 'Best Models',
-      title: 'Ollama最新版本2026：v0.40.5＋按用途选择最佳模型',
-      seoTitle: 'Ollama最新版本2026：v0.40.5＋10大最佳模型',
-      intro: '当前Ollama稳定版是v0.40.5（2026年10月14日），新增NVIDIA Nemotron 3.5 Super和Bolt、决策模型支持，并更新了llama.cpp和MLX引擎；v0.40.6为预发布版。自8月的v0.33.1以来，Ollama已让MLX成为Apple Silicon上的默认引擎（v0.40.0），并加入ChatGPT Desktop集成（v0.34.0）。消费级硬件上综合最佳仍是Qwen3.8-27B（Qwen公布的SWE-bench Pro为61.7，下载18GB，可放入24GB显卡或32GB Mac）；编程最佳取决于你的配置——见下方按用途划分的说明。',
-      metaDescription: 'Ollama最新版本为v0.40.5。了解v0.33以来的变化、最新模型（Nemotron 3.5、GLM-5.3、Granite 4.2），以及聊天、编程和视觉的最佳模型。',
+      title: 'Ollama最新版本2026：v0.40.22＋按用途选择最佳模型',
+      seoTitle: 'Ollama最新版本2026：v0.40.22＋10大最佳模型',
+      intro: '当前Ollama稳定版是v0.40.22（2026年12月5日），新增对Qwen4-35B-A3B的支持（v0.40.21）、MLX会话分页以及Apple硬件上的DeepSeek V4.1 Flash；NVIDIA Nemotron 3.5 Super和Bolt在v0.40.5中加入。自8月的v0.33.1以来，Ollama已让MLX成为Apple Silicon上的默认引擎（v0.40.0），并加入ChatGPT Desktop集成（v0.34.0）。消费级硬件上综合最佳仍是Qwen3.8-27B（Qwen公布的SWE-bench Pro为61.7，下载18GB，可放入24GB显卡或32GB Mac）；编程最佳取决于你的配置——见下方按用途划分的说明。',
+      metaDescription: 'Ollama最新版本为v0.40.22。了解v0.33以来的变化、最新模型（Nemotron 3.5、GLM-5.3、Granite 4.2），以及聊天、编程和视觉的最佳模型。',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-zh.webp',
       publishDate: '2026-04-11',
       readTime: '阅读约9分钟',
@@ -3180,8 +3262,9 @@ schema: {
           id: 'whats-new-ollama-july-2026',
           title: 'Ollama最新版本是什么？有哪些变化？',
           content: [
-            '**当前Ollama版本：v0.40.5**（2026年10月14日发布）。这是最新稳定版本，可通过ollama.com/download获取。v0.40.6预发布版于10月16日发布，但尚未标记为稳定版。使用`curl https://ollama.ai/install.sh | sh`（macOS：`brew upgrade ollama`）更新，然后用`ollama --version`确认。',
+            '**当前Ollama版本：v0.40.22**（2026年12月5日发布）。这是最新稳定版本，可通过ollama.com/download获取。使用`curl https://ollama.ai/install.sh | sh`（macOS：`brew upgrade ollama`）更新，然后用`ollama --version`确认。',
             '**v0.33–v0.40系列的变化（2026年8月–10月）：** v0.33.0（8月21日）启用Claude Desktop作为第三方网关，并提升了KV缓存预填充恢复点的可靠性。v0.34.0（9月5日）允许在ChatGPT Desktop中使用Ollama模型，并加快了Apple Silicon上的结构化输出；v0.34.1（9月14日）不再将MLX safetensors的`ollama create`标记为实验性。v0.40.0（9月25日）在Apple Silicon上默认用MLX运行qwen3.8、gemma4、qwen3.6等受支持架构。v0.35.0（9月28日）通过`/v1/systemone`加入决策模型——返回选项、概率和分数而非文本的模型，首批为Nimble和Tev1——v0.35.1（9月29日）加入多模态Clef模型。v0.40.2（10月8日）在后台升级旧模型时保留备份，v0.40.4（10月12日）新增`ollama run <决策模型> --ask`，v0.40.5（10月14日）新增NVIDIA Nemotron 3.5 Super支持以及Clef决策模型的云端访问。完整说明：github.com/ollama/ollama/releases。',
+            '**从v0.40.6到v0.40.22的变化（2026年10月16日至12月5日）：** v0.40.6（10月16日）是常规稳定版，不是预发布版。v0.40.8（10月21日）新增Recursive的编程模型Flint（40B混合专家，激活参数约2.5B，Apache 2.0，256K上下文，Ollama上23GB；发布时仅支持macOS）。v0.40.10（10月23日）新增基于Gemma 4的较小视觉语言模型Nemotron 3.5 Bolt E4B，v0.40.11（10月24日）新增macOS上的语音生成。v0.40.17（11月10日）新增Thinking Machines的Inkling 2 Mini（26B参数，激活5.4B，Mac上约20GB；该版本仅支持Apple Silicon）。v0.40.21（12月4日）新增阿里巴巴的Qwen4-35B-A3B，v0.40.22（12月5日）新增MLX会话分页（不活跃的对话会保存到磁盘并恢复，未使用的24小时后过期），以及Apple硬件上DeepSeek V4.1 Flash的本地支持，Ollama称其至少需要300GB显存。完整说明：github.com/ollama/ollama/releases。',
             '**自上次更新以来新增的最新模型（6月下旬-7月）：**',
           ],
           items: [
@@ -3194,14 +3277,18 @@ schema: {
             '**gpt-oss**（OpenAI、2026年）— 开放权重MoE：gpt-oss:20b（21B总数 / 3.6B活跃，16GB可运行，~o3-mini水平，推理可调）和gpt-oss:120b（80GB）。',
             '**Gemma 4**（Google、2026年4月2日）— 多模态尺寸 E2B / E4B / E12B（26B MoE）/ E27B（31B密集），全部支持视觉和工具调用。现在Apple Silicon上快约90%（2026年7月MLX更新）。E4B在~6GB显存下运行。',
           ],
-          codeBlock: '# 更新Ollama到最新版本（v0.40.5）\ncurl https://ollama.ai/install.sh | sh\n\n# 或Mac：brew upgrade ollama\n\n# 检查当前版本\nollama --version  # 输出：ollama version 0.40.5\n\n# 拉取2026年最新模型\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# 更新Ollama到最新版本（v0.40.22）\ncurl https://ollama.ai/install.sh | sh\n\n# 或Mac：brew upgrade ollama\n\n# 检查当前版本\nollama --version  # 输出：ollama version 0.40.22\n\n# 拉取2026年最新模型\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: 'Ollama的版本历史和发布时间线是什么？',
-          content: '**Ollama于2023年7月8日发布首个版本v0.0.1，并在2026年10月14日达到v0.40.5。** 下表列出了改变Ollama使用方式的版本；所有标签及完整发布说明见github.com/ollama/ollama/releases。2026年9月下旬版本号从v0.35跳到v0.40，因此GitHub上v0.40.0（9月25日）与v0.35系列（9月28-29日）并列。',
+          content: '**Ollama于2023年7月8日发布首个版本v0.0.1，并在2026年12月5日达到v0.40.22。** 下表列出了改变Ollama使用方式的版本；所有标签及完整发布说明见github.com/ollama/ollama/releases。2026年9月下旬版本号从v0.35跳到v0.40，因此GitHub上v0.40.0（9月25日）与v0.35系列（9月28-29日）并列。',
           rows: [
+            { '版本': 'v0.40.22', '发布日期': '2026年12月5日', '主要变化': 'MLX会话分页；DeepSeek V4.1 Flash' },
+            { '版本': 'v0.40.21', '发布日期': '2026年12月4日', '主要变化': 'Qwen4-35B-A3B' },
+            { '版本': 'v0.40.17', '发布日期': '2026年11月10日', '主要变化': 'Inkling 2 Mini' },
+            { '版本': 'v0.40.8', '发布日期': '2026年10月21日', '主要变化': '编程模型Flint' },
             { '版本': 'v0.40.5', '发布日期': '2026年10月14日', '主要变化': 'Nemotron 3.5 Super；云端决策模型' },
             { '版本': 'v0.40.0', '发布日期': '2026年9月25日', '主要变化': 'Apple Silicon默认使用MLX' },
             { '版本': 'v0.35.0', '发布日期': '2026年9月28日', '主要变化': '通过/v1/systemone使用决策模型' },
@@ -3214,11 +3301,11 @@ schema: {
         },
         mostPopular: {
           id: 'most-popular',
-          title: '最受欢迎的模型（2026年7月）',
+          title: '最受欢迎的模型',
           content: [
             '**Llama 3.2 3B** 仍为总下载量最高，主要作为初安装测试模型。在消费级硬件品质方面，Qwen3.8-27B（61.7 SWE-bench Pro、Q4下可装入24GB）仍为综合最佳选择。',
             '**Qwen3和Qwen3.8** 是Ollama库中增长最快的模型家族，Qwen3和新的Qwen 3.6密集变体正在快速取代Qwen3。DeepSeek-R1在发布后出现大幅增长，并保持推理任务的高下载量。**Dolphin 3.0**（Cognitive Computations、基于Llama 3.1构建）是希望获得无内容过滤本地助手的用户中下载量最高的无审查通用模型，拉取命令为`ollama pull dolphin3`（不是已过时的`dolphin-mistral`）。',
-            '**Meta Llama 4** 于2026年4月推出Scout（17B活跃、109B总数、MoE）和Maverick（17B活跃、400B总数）变体。Llama 4 Scout现已稳定在Ollama库中（`ollama pull llama4:scout`）。Llama 4采用Mixture-of-Experts（MoE）架构，每个token仅17B参数活跃，但因109B总参数，Scout在Q4下需~55GB显存（24GB仅限1.78位，~20 tok/s）。Scout的亮点是10M token上下文窗口和多模态输入，而非消费级硬件适配性。Ollama生态在2026年4月显著扩展。Kimi K2.6（Moonshot AI、Modified MIT许可、32B活跃/1T总数MoE）取得SWE-Bench Pro 58.6，与GPT-5.5持平。Laguna XS 2.1（Poolside）是智能体编程领域的最新挑战者，专为长周期本地编程会话构建。Qwen3.8-27B达到61.7 SWE-bench Pro，成为消费级硬件综合最佳（Q4下可装入24GB）。OpenAI的开放权重gpt-oss:20b（21B总数/3.6B活跃MoE）在16GB下以~o3-mini水平运行，推理可调。当前版本Ollama v0.40.5（2026年10月14日）新增NVIDIA Nemotron 3.5 Super支持。Ollama库现涵盖数百个精选模型，其中Laguna XS 2.1和Kimi K2.7 Code为最新新增。',
+            '**Meta Llama 4** 于2026年4月推出Scout（17B活跃、109B总数、MoE）和Maverick（17B活跃、400B总数）变体。Llama 4 Scout现已稳定在Ollama库中（`ollama pull llama4:scout`）。Llama 4采用Mixture-of-Experts（MoE）架构，每个token仅17B参数活跃，但因109B总参数，Scout在Q4下需~55GB显存（24GB仅限1.78位，~20 tok/s）。Scout的亮点是10M token上下文窗口和多模态输入，而非消费级硬件适配性。Ollama生态在2026年4月显著扩展。Kimi K2.6（Moonshot AI、Modified MIT许可、32B活跃/1T总数MoE）取得SWE-Bench Pro 58.6，与GPT-5.5持平。Laguna XS 2.1（Poolside）是智能体编程领域的最新挑战者，专为长周期本地编程会话构建。Qwen3.8-27B达到61.7 SWE-bench Pro，成为消费级硬件综合最佳（Q4下可装入24GB）。OpenAI的开放权重gpt-oss:20b（21B总数/3.6B活跃MoE）在16GB下以~o3-mini水平运行，推理可调。当前版本Ollama v0.40.22（2026年12月5日）新增NVIDIA Nemotron 3.5 Super支持。Ollama库现涵盖数百个精选模型，其中Laguna XS 2.1和Kimi K2.7 Code为最新新增。',
             '版本说明：Qwen3.6 和 Qwen3.8 是 Ollama 上较新的 Qwen 世代（qwen3.6:35b 约 24GB；qwen3.8:27b 为 18GB）；qwen3:30b 和 qwen3-coder:30b（各 19GB）是上一代选项，仍可正常使用。Mistral 当前的 Small 模型是 Mistral Small 4，但核查时 Ollama 库中未列出该模型；因此 mistral-small3.1 和 mistral-small:24b（Mistral Small 3）仍是可拉取的 Small 模型。',
           ],
         },
@@ -3253,6 +3340,9 @@ schema: {
           title: '最近有哪些模型加入了Ollama？',
           content: '以下是Ollama库中最新的模型，按从新到旧排列。在构建工作流前，请用`ollama pull <模型>`确认可用性——新模型通常在发布后数天内出现在ollama.com/library。',
           rows: [
+            { '模型': '[qwen4](https://ollama.com/library/qwen4)', '发布时间': '2026年12月4日', '最适合': '阿里巴巴 — 35B/激活3B MoE，Apache 2.0，1M上下文，37GB（q4_K_M）；PromptQuorum未测试', 'Ollama命令': 'ollama run qwen4' },
+            { '模型': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', '发布时间': '2026年11月10日', '最适合': 'Thinking Machines — 26B/激活5.4B，视觉+工具，MLX版约20GB（Apple Silicon）', 'Ollama命令': 'ollama run inkling-2-mini' },
+            { '模型': '[flint](https://ollama.com/library/flint)', '发布时间': '2026年10月21日', '最适合': 'Recursive — 40B MoE，激活约2.5B，面向编程代理，Apache 2.0，256K，23GB', 'Ollama命令': 'ollama run flint' },
             { '模型': 'nemotron-3.5-super', '发布时间': '2026年10月14日', '最适合': 'NVIDIA — 120B视觉-语言，编程、推理、工具使用，最高1M上下文', 'Ollama命令': 'ollama run nemotron-3.5-super' },
             { '模型': 'nemotron-3.5-bolt', '发布时间': '2026年10月14日', '最适合': 'NVIDIA — 总计74B/激活9B的MoE，本地编程和工具，25GB', 'Ollama命令': 'ollama run nemotron-3.5-bolt' },
             { '模型': 'nemotron-3.5-lightning', '发布时间': '2026年', '最适合': 'NVIDIA — 30B MoE，激活3B，常驻代理，1M上下文', 'Ollama命令': 'ollama run nemotron-3.5-lightning' },
@@ -3337,19 +3427,19 @@ schema: {
           faqs: [
             {
               q: 'Ollama最新版本是什么？',
-              a: 'Ollama最新稳定版本为v0.40.5，发布于2026年10月14日。v0.40.6预发布版于10月16日发布，但尚未标记为稳定版。可从ollama.com/download下载，或在Linux上用`curl https://ollama.ai/install.sh | sh`、在macOS上用`brew upgrade ollama`原地更新。',
+              a: 'Ollama最新稳定版本为v0.40.22，发布于2026年12月5日。可从ollama.com/download下载，或在Linux上用`curl https://ollama.ai/install.sh | sh`、在macOS上用`brew upgrade ollama`原地更新。',
             },
             {
               q: '在哪里可以查看Ollama更新日志和发布说明？',
-              a: '每个版本的发布说明都在github.com/ollama/ollama/releases，按标签列出日期和更新日志。最新的稳定版条目为v0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Super支持、决策模型云端访问）、v0.40.4（10月12日 -- `ollama run --ask`决策模型、加载更快）和v0.40.0（9月25日 -- Apple Silicon默认使用MLX）。',
+              a: '每个版本的发布说明都在github.com/ollama/ollama/releases，按标签列出日期和更新日志。最新的稳定版条目为v0.40.22（2026年12月5日 -- MLX会话分页、Apple硬件上的DeepSeek V4.1 Flash）、v0.40.21（12月4日 -- Qwen4-35B-A3B）、v0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Super支持、决策模型云端访问）、v0.40.4（10月12日 -- `ollama run --ask`决策模型、加载更快）和v0.40.0（9月25日 -- Apple Silicon默认使用MLX）。',
             },
             {
               q: '如何查看已安装的Ollama版本？',
-              a: '在终端运行`ollama --version`，会输出类似`ollama version 0.40.5`的一行。如果版本号低于当前版本，请用`curl https://ollama.ai/install.sh | sh`（Linux）或`brew upgrade ollama`（macOS）更新，然后再次运行`ollama --version`确认。',
+              a: '在终端运行`ollama --version`，会输出类似`ollama version 0.40.22`的一行。如果版本号低于当前版本，请用`curl https://ollama.ai/install.sh | sh`（Linux）或`brew upgrade ollama`（macOS）更新，然后再次运行`ollama --version`确认。',
             },
             {
               q: 'Ollama最早是什么时候发布的？',
-              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年10月，项目已发展到v0.40.5。完整版本列表见github.com/ollama/ollama/releases。',
+              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年10月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。',
             },
             {
               q: '中国企业使用本地LLM如何符合数据安全法？',
@@ -3380,19 +3470,19 @@ schema: {
           faqs: [
             {
               q: 'Ollama最新版本是什么？',
-              a: 'Ollama最新稳定版本为v0.40.5，发布于2026年10月14日。v0.40.6预发布版于10月16日发布，但尚未标记为稳定版。可从ollama.com/download下载，或在Linux上用`curl https://ollama.ai/install.sh | sh`、在macOS上用`brew upgrade ollama`原地更新。',
+              a: 'Ollama最新稳定版本为v0.40.22，发布于2026年12月5日。可从ollama.com/download下载，或在Linux上用`curl https://ollama.ai/install.sh | sh`、在macOS上用`brew upgrade ollama`原地更新。',
             },
             {
               q: '在哪里可以查看Ollama更新日志和发布说明？',
-              a: '每个版本的发布说明都在github.com/ollama/ollama/releases，按标签列出日期和更新日志。最新的稳定版条目为v0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Super支持、决策模型云端访问）、v0.40.4（10月12日 -- `ollama run --ask`决策模型、加载更快）和v0.40.0（9月25日 -- Apple Silicon默认使用MLX）。',
+              a: '每个版本的发布说明都在github.com/ollama/ollama/releases，按标签列出日期和更新日志。最新的稳定版条目为v0.40.22（2026年12月5日 -- MLX会话分页、Apple硬件上的DeepSeek V4.1 Flash）、v0.40.21（12月4日 -- Qwen4-35B-A3B）、v0.40.5（2026年10月14日 -- NVIDIA Nemotron 3.5 Super支持、决策模型云端访问）、v0.40.4（10月12日 -- `ollama run --ask`决策模型、加载更快）和v0.40.0（9月25日 -- Apple Silicon默认使用MLX）。',
             },
             {
               q: '如何查看已安装的Ollama版本？',
-              a: '在终端运行`ollama --version`，会输出类似`ollama version 0.40.5`的一行。如果版本号低于当前版本，请用`curl https://ollama.ai/install.sh | sh`（Linux）或`brew upgrade ollama`（macOS）更新，然后再次运行`ollama --version`确认。',
+              a: '在终端运行`ollama --version`，会输出类似`ollama version 0.40.22`的一行。如果版本号低于当前版本，请用`curl https://ollama.ai/install.sh | sh`（Linux）或`brew upgrade ollama`（macOS）更新，然后再次运行`ollama --version`确认。',
             },
             {
               q: 'Ollama最早是什么时候发布的？',
-              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年10月，项目已发展到v0.40.5。完整版本列表见github.com/ollama/ollama/releases。',
+              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年10月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。',
             },
             {
               q: '本地LLM需要多少RAM？',
@@ -3447,6 +3537,9 @@ schema: {
               a: 'Qwen3/Qwen 3.6和Mistral Small 3.1的原生多语言训练均包含俄语；本页不对二者的俄语表现排序；请用你自己的提示词分别测试。',
             },
             { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+            { q: "如何在Ollama中降低长上下文的内存占用？", a: "Ollama可以用8位或4位保存K/V上下文缓存，而不是默认的f16。将环境变量`OLLAMA_KV_CACHE_TYPE`设为`q8_0`（缓存内存约为f16的一半，据Ollama FAQ精度损失很小）或`q4_0`（约四分之一，损失为小到中等，上下文越大可能越明显）。它需要Flash Attention；在后端和设备支持时Ollama会自动启用。该设置是全局的，对所有模型生效。来源：docs.ollama.com/faq。PromptQuorum未测试其对本列表中模型质量的影响。" },
+            { q: "Ollama会把我的对话保存到磁盘吗？", a: "自v0.40.22（2026年12月5日）起，Ollama的MLX运行时会把不活跃的对话分页到磁盘，并在你返回时恢复，因此在模型被卸载或Ollama重启后，长对话无需重新处理提示词。据发布说明，未使用的对话24小时后过期，最多可占用文件系统的10%，同时Ollama至少保留5%的磁盘空闲；大小、过期时间和位置可以修改，也可以关闭分页（见Ollama FAQ）。它适用于在MLX运行时上运行的模型。" },
+            { q: "Laguna XS 2.1能在macOS上通过Ollama运行吗？", a: "Ollama库中Laguna XS 2.1的页面在2026年12月12日显示一条提示：Ollama正在调查在macOS上使用该模型的问题，解决后会更新页面。在Mac上拉取这个20GB的模型之前，请先查看该页面。PromptQuorum未在macOS上测试Laguna XS 2.1。" },
           ],
         },
         relatedReading: {
@@ -3477,11 +3570,11 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Ollama最新版本2026：v0.40.5与最佳模型',
-        'description': '当前Ollama版本v0.40.5（2026年10月）、完整更新日志及最新模型：Laguna XS 2.1、Kimi K2.7 Code、Qwen3.8、Kimi K2.6。验证基准、RAM需求、pull命令。',
+        'headline': 'Ollama最新版本2026：v0.40.22与最佳模型',
+        'description': '当前Ollama版本v0.40.22（2026年10月）、完整更新日志及最新模型：Laguna XS 2.1、Kimi K2.7 Code、Qwen3.8、Kimi K2.6。验证基准、RAM需求、pull命令。',
         'url': 'https://www.promptquorum.com/zh/local-llms/top-open-source-models-ollama',
         'datePublished': '2026-04-11',
-        'dateModified': '2026-10-19',
+        'dateModified': '2026-12-12',
         'author': {
           '@type': 'Organization',
           'name': 'PromptQuorum',
@@ -3639,24 +3732,24 @@ schema: {
     designSkin: 'hub',
       freshness_tier: 'monthly',
       next_seo_review_due: '2026-11-17',
-      next_refresh_due: '2026-11-17',
-      last_full_refresh: '2026-10-17',
-      current_models_mentioned: ['Nemotron 3.5 Lightning', 'Nemotron 3.5 Super', 'Nemotron 3.5 Bolt', 'Laguna XS 2.1', 'Kimi K2.7 Code', 'Dolphin 3.0', 'Qwen3.8-27B', 'qwen3:30b', 'qwen3-coder:30b', 'Kimi K2.6', 'gpt-oss:20b', 'gpt-oss:120b', 'DeepSeek-R1 distills', 'Gemma 4', 'GLM-5.3', 'Llama 4 Scout', 'Devstral Small 2 24B', 'Mistral Small 3.1', 'Phi-4 Mini'],
+      next_refresh_due: '2027-01-12',
+      last_full_refresh: '2026-12-12',
+      current_models_mentioned: ['Qwen4-35B-A3B', 'Flint', 'Inkling 2 Mini', 'Nemotron 3.5 Lightning', 'Nemotron 3.5 Super', 'Nemotron 3.5 Bolt', 'Laguna XS 2.1', 'Kimi K2.7 Code', 'Dolphin 3.0', 'Qwen3.8-27B', 'qwen3:30b', 'qwen3-coder:30b', 'Kimi K2.6', 'gpt-oss:20b', 'gpt-oss:120b', 'DeepSeek-R1 distills', 'Gemma 4', 'GLM-5.3', 'Llama 4 Scout', 'Devstral Small 2 24B', 'Mistral Small 3.1', 'Phi-4 Mini'],
       current_benchmarks_used: ['SWE-bench', 'SWE-bench Verified', 'SWE-bench Multilingual', 'SWE-Bench Pro', 'HumanEval', 'MATH'],
       theme: 'Best Models',
-      title: 'Ollama 최신 버전 2026: v0.40.5 + 용도별 최고 모델',
-      seoTitle: 'Ollama 최신 버전 2026: v0.40.5 + 최고 모델 10선',
-      intro: '현재 Ollama 안정 버전은 v0.40.5(2026년 10월 14일)로, NVIDIA Nemotron 3.5 Super와 Bolt, 의사결정 모델 지원, 업데이트된 llama.cpp 및 MLX 엔진이 추가되었습니다. v0.40.6은 프리릴리스입니다. 8월의 v0.33.1 이후 Ollama는 Apple Silicon에서 MLX를 기본 엔진으로 만들었고(v0.40.0) ChatGPT Desktop 연동을 추가했습니다(v0.34.0). 소비자용 하드웨어에서 종합 최고는 여전히 Qwen3.8-27B(Qwen 발표 SWE-bench Pro 61.7, 다운로드 18GB, 24GB 카드 또는 32GB Mac에 탑재 가능)이며, 코딩에 가장 좋은 모델은 환경에 따라 다릅니다. 아래 용도별 내용을 참고하세요.',
-      metaDescription: 'Ollama 최신 버전은 v0.40.5입니다. v0.33 이후 변경 사항, 최신 모델(Nemotron 3.5, GLM-5.3, Granite 4.2), 채팅·코딩·비전에 가장 좋은 모델을 확인하세요.',
+      title: 'Ollama 최신 버전 2026: v0.40.22 + 용도별 최고 모델',
+      seoTitle: 'Ollama 최신 버전 2026: v0.40.22 + 최고 모델 10선',
+      intro: '현재 Ollama 안정 버전은 v0.40.22(2026년 12월 5일)로, Qwen4-35B-A3B 지원(v0.40.21), MLX 대화 페이징, Apple 하드웨어의 DeepSeek V4.1 Flash가 추가되었습니다. NVIDIA Nemotron 3.5 Super와 Bolt는 v0.40.5에서 추가되었습니다. 8월의 v0.33.1 이후 Ollama는 Apple Silicon에서 MLX를 기본 엔진으로 만들었고(v0.40.0) ChatGPT Desktop 연동을 추가했습니다(v0.34.0). 소비자용 하드웨어에서 종합 최고는 여전히 Qwen3.8-27B(Qwen 발표 SWE-bench Pro 61.7, 다운로드 18GB, 24GB 카드 또는 32GB Mac에 탑재 가능)이며, 코딩에 가장 좋은 모델은 환경에 따라 다릅니다. 아래 용도별 내용을 참고하세요.',
+      metaDescription: 'Ollama 최신 버전은 v0.40.22입니다. v0.33 이후 변경 사항, 최신 모델(Nemotron 3.5, GLM-5.3, Granite 4.2), 채팅·코딩·비전에 가장 좋은 모델을 확인하세요.',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-ko.webp',
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**현재 Ollama 안정 버전은 v0.40.5(2026년 10월 14일)이며, v0.40.6(10월 16일)은 프리릴리스입니다. 최근 추가된 최신 모델은 v0.40.5의 NVIDIA Nemotron 3.5 Super(120B, 비전-언어)와 Bolt(총 74B/활성 9B MoE, 25GB), 그리고 상시 실행 에이전트용 Nemotron 3.5 Lightning(30B MoE, 활성 3B)입니다. 소비자용 하드웨어에서 종합 최고는 Qwen3.8-27B(Qwen 발표 SWE-bench Pro 61.7, 18GB, 24GB 카드에 탑재 가능)입니다. 그 밖의 추천: Devstral Small 2와 Laguna XS 2.1(로컬 에이전트 코딩; Kimi K2.6은 프런티어급이지만 Ollama에서는 클라우드 전용), gpt-oss:20b(소형 최고/16GB), qwen3:30b(균형형), DeepSeek-R1(추론), Gemma 4(비전/도구 호출, 이제 12B와 31B도 제공), Granite 4.2(IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0(무검열 범용), Llama 4 Scout(장문 컨텍스트 10M/멀티모달). 가장 많이 다운로드된 것은 여전히 Llama 계열입니다.**',
+      leadAnswerBlock: '**현재 Ollama 안정 버전은 v0.40.22(2026년 12월 5일)입니다. 최근 추가된 최신 모델은 Qwen4-35B-A3B(Alibaba, 2026년 12월 4일), v0.40.5의 NVIDIA Nemotron 3.5 Super(120B, 비전-언어)와 Bolt(총 74B/활성 9B MoE, 25GB), 그리고 상시 실행 에이전트용 Nemotron 3.5 Lightning(30B MoE, 활성 3B)입니다. 소비자용 하드웨어에서 종합 최고는 Qwen3.8-27B(Qwen 발표 SWE-bench Pro 61.7, 18GB, 24GB 카드에 탑재 가능)입니다. 그 밖의 추천: Devstral Small 2와 Laguna XS 2.1(로컬 에이전트 코딩; Kimi K2.6은 프런티어급이지만 Ollama에서는 클라우드 전용), gpt-oss:20b(소형 최고/16GB), qwen3:30b(균형형), DeepSeek-R1(추론), Gemma 4(비전/도구 호출, 이제 12B와 31B도 제공), Granite 4.2(IBM, Apache 2.0, 3B/8B/30B), Dolphin 3.0(무검열 범용), Llama 4 Scout(장문 컨텍스트 10M/멀티모달). 가장 많이 다운로드된 것은 여전히 Llama 계열입니다.**',
       quickAnswerTop: {
         ko: {
           question: 'Ollama 최신 버전과 2026년 최고의 모델은 무엇인가요?',
-          answer: 'Ollama 최신 안정 버전은 v0.40.5(2026년 10월 14일)이며 v0.40.6은 프리릴리스입니다. 최근 추가된 최신 모델은 NVIDIA Nemotron 3.5 Super와 Bolt, 그리고 상시 실행 에이전트용 Nemotron 3.5 Lightning입니다. 2026년 Ollama용 최고의 오픈소스 모델은 Qwen3.8-27B(소비자용 하드웨어 종합 최고, 18GB), Devstral Small 2와 Laguna XS 2.1(로컬 에이전트 코딩 최고; Kimi K2.6은 Ollama에서 클라우드 전용), gpt-oss:20b(소형 최고/16GB, 추론 조절 가능), qwen3:30b(균형형), Gemma 4(비전 + 도구 호출), Llama 4 Scout(장문 컨텍스트 10M/멀티모달 최고), Dolphin 3.0(무검열 범용 최고), DeepSeek-R1(추론 최고)입니다. 설치: ollama pull <모델 이름>',
+          answer: 'Ollama 최신 안정 버전은 v0.40.22(2026년 12월 5일)이며 최근 추가된 최신 모델은 Qwen4-35B-A3B(Alibaba, 2026년 12월 4일), NVIDIA Nemotron 3.5 Super와 Bolt, 그리고 상시 실행 에이전트용 Nemotron 3.5 Lightning입니다. 2026년 Ollama용 최고의 오픈소스 모델은 Qwen3.8-27B(소비자용 하드웨어 종합 최고, 18GB), Devstral Small 2와 Laguna XS 2.1(로컬 에이전트 코딩 최고; Kimi K2.6은 Ollama에서 클라우드 전용), gpt-oss:20b(소형 최고/16GB, 추론 조절 가능), qwen3:30b(균형형), Gemma 4(비전 + 도구 호출), Llama 4 Scout(장문 컨텍스트 10M/멀티모달 최고), Dolphin 3.0(무검열 범용 최고), DeepSeek-R1(추론 최고)입니다. 설치: ollama pull <모델 이름>',
           bullets: [
-            '→최신 버전: Ollama v0.40.5(2026년 10월 14일) — Nemotron 3.5 Super와 Bolt, 의사결정 모델, 업데이트된 llama.cpp 및 MLX. v0.40.6은 프리릴리스',
+            '→최신 버전: Ollama v0.40.22(2026년 12월 5일) — Qwen4-35B-A3B, MLX 대화 페이징, Apple 하드웨어의 DeepSeek V4.1 Flash',
             '→v0.33 이후: Apple Silicon에서 MLX가 기본 엔진(v0.40.0), ChatGPT Desktop에서 Ollama 모델 사용(v0.34.0), 백그라운드 모델 업그레이드(v0.40.2)',
             '→Qwen3.8-27B — 소비자용 하드웨어 종합 최고, SWE-bench Pro 61.7(Qwen 발표), 다운로드 18GB',
             '→Devstral Small 2(15GB)와 Laguna XS 2.1(20GB) — 로컬 에이전트 코딩; Kimi K2.6과 K2.7 Code는 클라우드 태그만 제공',
@@ -3666,7 +3759,7 @@ schema: {
             '→Llama 4 Scout — 장문 컨텍스트(10M 토큰) + 멀티모달, Q4 기준 약 55GB',
             '→DeepSeek-R1 — 추론/수학 최고; 추론 조절은 gpt-oss:20b (DeepSeek은 이후 DeepSeek-V4(Flash/Pro)를 더 새로운 오픈 웨이트 세대로 공개했으며, R1/V3는 로컬에서 계속 사용할 수 있습니다.)',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
       },
       audience: '소비자 하드웨어에서 처음으로 로컬 LLM을 실행하는 입문자',
@@ -3678,7 +3771,7 @@ schema: {
         { label: '버전 이력', anchor: '#ollama-version-history' },
         { label: 'Ollama에서 가장 인기 있는 모델', anchor: '#most-popular-models-on-ollama' },
         { label: '사용 사례별 상위 모델', anchor: '#top-models-by-category' },
-        { label: '2026년 7월 신규 추가', anchor: '#new-may-2026' },
+        { label: '신규 추가 모델', anchor: '#new-may-2026' },
         { label: 'DeepSeek-R1이란?', anchor: '#deepseek-r1' },
         { label: 'Ollama 비전 모델', anchor: '#vision-models' },
         { label: '전체 상위 10개 비교표', anchor: '#full-top-10-comparison' },
@@ -3710,8 +3803,9 @@ schema: {
           id: 'whats-new-ollama-july-2026',
           title: '최신 Ollama 버전은 무엇이며 무엇이 바뀌었습니까?',
           content: [
-            '**현재 Ollama 버전: v0.40.5**(2026년 10월 14일 출시). ollama.com/download에서 받을 수 있는 최신 안정 버전입니다. 10월 16일에 v0.40.6 프리릴리스가 공개되었지만 아직 안정 버전으로 표시되지 않았습니다. `curl https://ollama.ai/install.sh | sh`(macOS: `brew upgrade ollama`)로 업데이트한 뒤 `ollama --version`으로 확인하세요.',
+            '**현재 Ollama 버전: v0.40.22**(2026년 12월 5일 출시). ollama.com/download에서 받을 수 있는 최신 안정 버전입니다. `curl https://ollama.ai/install.sh | sh`(macOS: `brew upgrade ollama`)로 업데이트한 뒤 `ollama --version`으로 확인하세요.',
             '**v0.33~v0.40 시리즈의 변경 사항(2026년 8~10월):** v0.33.0(8월 21일)은 Claude Desktop을 서드파티 게이트웨이로 사용할 수 있게 했고 KV 캐시 프리필 복원 지점의 안정성을 높였습니다. v0.34.0(9월 5일)은 ChatGPT Desktop에서 Ollama 모델을 쓸 수 있게 했고 Apple Silicon의 구조화 출력을 빠르게 했으며, v0.34.1(9월 14일)은 MLX safetensors 기반 `ollama create`의 실험 표시를 없앴습니다. v0.40.0(9월 25일)은 Apple Silicon에서 qwen3.8, gemma4, qwen3.6 같은 지원 아키텍처를 기본적으로 MLX로 실행합니다. v0.35.0(9월 28일)은 `/v1/systemone`을 통한 결정 모델(텍스트 대신 선택지·확률·점수를 반환하는 모델, 첫 모델은 Nimble과 Tev1)을 추가했고, v0.35.1(9월 29일)은 멀티모달 Clef 모델을 추가했습니다. v0.40.2(10월 8일)는 이전 모델을 백그라운드에서 업그레이드할 때 백업을 유지하고, v0.40.4(10월 12일)는 `ollama run <결정-모델> --ask`를 추가했으며, v0.40.5(10월 14일)는 NVIDIA Nemotron 3.5 Super 지원과 Clef 결정 모델의 클라우드 액세스를 추가했습니다. 전체 노트: github.com/ollama/ollama/releases.',
+            '**v0.40.6에서 v0.40.22까지의 변경 사항(2026년 10월 16일~12월 5일):** v0.40.6(10월 16일)은 프리릴리스가 아닌 일반 안정 버전입니다. v0.40.8(10월 21일)에는 Recursive의 코딩 모델 Flint(40B 전문가 혼합, 활성 약 2.5B, Apache 2.0, 256K 컨텍스트, Ollama에서 23GB, 출시 시점에는 macOS만 지원)가 추가되었습니다. v0.40.10(10월 23일)에는 Gemma 4 기반의 더 작은 비전-언어 모델 Nemotron 3.5 Bolt E4B가, v0.40.11(10월 24일)에는 macOS의 음성 생성이 추가되었습니다. v0.40.17(11월 10일)에는 Thinking Machines의 Inkling 2 Mini(26B 파라미터, 활성 5.4B, Mac에서 약 20GB, 해당 버전에서는 Apple Silicon만 지원)가 추가되었습니다. v0.40.21(12월 4일)에는 Alibaba의 Qwen4-35B-A3B가 추가되었고, v0.40.22(12월 5일)에는 MLX 대화 페이징(비활성 대화는 디스크에 저장되었다가 복원되며, 사용하지 않은 대화는 24시간 후 만료)과 Apple 하드웨어에서의 DeepSeek V4.1 Flash 로컬 지원(Ollama는 최소 300GB VRAM이 필요하다고 밝힙니다)이 추가되었습니다. 전체 노트: github.com/ollama/ollama/releases.',
             '**지난 업데이트 이후 추가된 최신 모델(2026년 6월 말~7월):**',
           ],
           items: [
@@ -3725,14 +3819,18 @@ schema: {
             '**gpt-oss**(OpenAI, 2026년) — 오픈 웨이트 MoE: gpt-oss:20b(21B 전체 / 3.6B 활성, 16GB에서 실행, ~o3-mini 수준, 조정 가능한 추론)와 gpt-oss:120b(80GB). Pull: `ollama pull gpt-oss:20b`',
             '**Gemma 4**(Google, 2026년 4월 2일) — 멀티모달 크기 E2B / E4B / E12B(26B MoE) / E27B(31B 밀집), 모두 비전과 도구 호출 지원. Apple Silicon에서 이제 약 90% 빨라졌습니다(2026년 7월 MLX 업데이트). E4B는 ~6GB VRAM에서 실행됩니다. Pull: `ollama pull gemma4:e4b`',
           ],
-          codeBlock: '# Ollama를 최신 버전으로 업데이트 (v0.40.5)\ncurl https://ollama.ai/install.sh | sh\n\n# 또는 Mac에서: brew upgrade ollama\n\n# 현재 버전 확인\nollama --version  # 출력: ollama version 0.40.5\n\n# 2026년 7월 최신 모델 Pull\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# Ollama를 최신 버전으로 업데이트 (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# 또는 Mac에서: brew upgrade ollama\n\n# 현재 버전 확인\nollama --version  # 출력: ollama version 0.40.22\n\n# 2026년 최신 모델 Pull\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: 'Ollama 버전 이력과 릴리스 타임라인은 어떻게 되나요?',
-          content: '**Ollama는 2023년 7월 8일 첫 릴리스 v0.0.1을 공개했고 2026년 10월 14일 v0.40.5에 도달했습니다.** 표는 Ollama로 할 수 있는 일을 바꾼 릴리스를 정리한 것이며, 모든 태그와 전체 노트는 github.com/ollama/ollama/releases에 있습니다. 2026년 9월 하순에 버전 번호가 v0.35에서 v0.40으로 건너뛰어, GitHub에서는 v0.40.0(9월 25일)이 v0.35 릴리스(9월 28~29일)와 나란히 표시됩니다.',
+          content: '**Ollama는 2023년 7월 8일 첫 릴리스 v0.0.1을 공개했고 2026년 12월 5일 v0.40.22에 도달했습니다.** 표는 Ollama로 할 수 있는 일을 바꾼 릴리스를 정리한 것이며, 모든 태그와 전체 노트는 github.com/ollama/ollama/releases에 있습니다. 2026년 9월 하순에 버전 번호가 v0.35에서 v0.40으로 건너뛰어, GitHub에서는 v0.40.0(9월 25일)이 v0.35 릴리스(9월 28~29일)와 나란히 표시됩니다.',
           rows: [
+            { '버전': 'v0.40.22', '출시일': '2026년 12월 5일', '주요 변경': 'MLX 대화 페이징, DeepSeek V4.1 Flash' },
+            { '버전': 'v0.40.21', '출시일': '2026년 12월 4일', '주요 변경': 'Qwen4-35B-A3B' },
+            { '버전': 'v0.40.17', '출시일': '2026년 11월 10일', '주요 변경': 'Inkling 2 Mini' },
+            { '버전': 'v0.40.8', '출시일': '2026년 10월 21일', '주요 변경': '코딩 모델 Flint' },
             { '버전': 'v0.40.5', '출시일': '2026년 10월 14일', '주요 변경': 'Nemotron 3.5 Super, 클라우드 결정 모델' },
             { '버전': 'v0.40.0', '출시일': '2026년 9월 25일', '주요 변경': 'Apple Silicon 기본 MLX' },
             { '버전': 'v0.35.0', '출시일': '2026년 9월 28일', '주요 변경': '/v1/systemone 결정 모델' },
@@ -3787,9 +3885,12 @@ schema: {
         },
         newApril2026: {
           id: 'new-may-2026',
-          title: '신규 Ollama 모델 — 2026년 7월 릴리스',
-          content: '2026년 7월 기준 Ollama 라이브러리의 최신 모델을 최신순으로 정리한 목록입니다. 워크플로를 구축하기 전에 `ollama pull <model>`로 가용성을 확인하십시오 — 새 모델은 출시 후 며칠 내에 ollama.com/library에 등장합니다.',
+          title: '최근 Ollama에 추가된 모델',
+          content: 'Ollama 라이브러리의 최신 모델을 최신순으로 정리한 목록입니다. 워크플로를 구축하기 전에 `ollama pull <model>`로 가용성을 확인하십시오 — 새 모델은 출시 후 며칠 내에 ollama.com/library에 등장합니다.',
           rows: [
+            { 'Model': '[qwen4](https://ollama.com/library/qwen4)', 'Released': '2026년 12월 4일', 'Best For': 'Alibaba — 35B/활성 3B MoE, Apache 2.0, 1M 컨텍스트, 37GB(q4_K_M), PromptQuorum 미테스트', 'Ollama Command': 'ollama run qwen4' },
+            { 'Model': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Released': '2026년 11월 10일', 'Best For': 'Thinking Machines — 26B/활성 5.4B, 비전+도구, MLX 빌드 약 20GB(Apple Silicon)', 'Ollama Command': 'ollama run inkling-2-mini' },
+            { 'Model': '[flint](https://ollama.com/library/flint)', 'Released': '2026년 10월 21일', 'Best For': 'Recursive — 40B MoE, 활성 약 2.5B, 코딩 에이전트용, Apache 2.0, 256K, 23GB', 'Ollama Command': 'ollama run flint' },
             { 'Model': '[nemotron-3.5-super](https://ollama.com/library/nemotron-3.5-super)', 'Released': '2026년 10월', 'Best For': 'NVIDIA — 비전-언어 MoE, 120B/활성 12B, 1M 컨텍스트, 도구', 'Ollama Command': 'ollama run nemotron-3.5-super' },
             { 'Model': '[nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt)', 'Released': '2026년 10월', 'Best For': 'NVIDIA — 24GB GPU용 74B/활성 9B MoE', 'Ollama Command': 'ollama run nemotron-3.5-bolt' },
             { 'Model': '[nemotron-3.5-lightning](https://ollama.com/library/nemotron-3.5-lightning)', 'Released': '2026년 8월 11일', 'Best For': 'NVIDIA — 상시 실행 에이전트용 30B/활성 3B MoE', 'Ollama Command': 'ollama run nemotron-3.5-lightning' },
@@ -3924,19 +4025,19 @@ schema: {
           faqs: [
             {
               q: '최신 Ollama 버전은 무엇입니까?',
-              a: '최신 안정 버전은 v0.40.5이며 2026년 10월 14일에 출시되었습니다. 10월 16일에 v0.40.6 프리릴리스가 뒤이어 나왔지만 아직 안정 버전으로 표시되지 않았습니다. ollama.com/download에서 내려받거나 Linux에서는 `curl https://ollama.ai/install.sh | sh`, macOS에서는 `brew upgrade ollama`로 업데이트하세요.',
+              a: '최신 안정 버전은 v0.40.22이며 2026년 12월 5일에 출시되었습니다. ollama.com/download에서 내려받거나 Linux에서는 `curl https://ollama.ai/install.sh | sh`, macOS에서는 `brew upgrade ollama`로 업데이트하세요.',
             },
             {
               q: 'Ollama 변경 이력과 릴리스 노트는 어디에서 볼 수 있습니까?',
-              a: '모든 버전의 릴리스 노트는 github.com/ollama/ollama/releases에 있으며 태그별 날짜와 변경 이력이 정리되어 있습니다. 가장 최근 안정 버전 항목은 v0.40.5(2026년 10월 14일 -- NVIDIA Nemotron 3.5 Super 지원, 결정 모델 클라우드 액세스), v0.40.4(10월 12일 -- `ollama run --ask`로 결정 모델 사용, 더 빠른 로딩), v0.40.0(9월 25일 -- Apple Silicon에서 기본 MLX)입니다.',
+              a: '모든 버전의 릴리스 노트는 github.com/ollama/ollama/releases에 있으며 태그별 날짜와 변경 이력이 정리되어 있습니다. 가장 최근 안정 버전 항목은 v0.40.22(2026년 12월 5일 -- MLX 대화 페이징, Apple 하드웨어의 DeepSeek V4.1 Flash), v0.40.21(12월 4일 -- Qwen4-35B-A3B), v0.40.5(2026년 10월 14일 -- NVIDIA Nemotron 3.5 Super 지원, 결정 모델 클라우드 액세스), v0.40.4(10월 12일 -- `ollama run --ask`로 결정 모델 사용, 더 빠른 로딩), v0.40.0(9월 25일 -- Apple Silicon에서 기본 MLX)입니다.',
             },
             {
               q: '설치된 Ollama 버전은 어떻게 확인합니까?',
-              a: '터미널에서 `ollama --version`을 실행하십시오. `ollama version 0.40.5`과 같은 줄이 출력됩니다. 번호가 현재 릴리스보다 낮으면 `curl https://ollama.ai/install.sh | sh`(Linux) 또는 `brew upgrade ollama`(macOS)로 업데이트한 뒤 `ollama --version`을 다시 실행해 확인하십시오.',
+              a: '터미널에서 `ollama --version`을 실행하십시오. `ollama version 0.40.22`과 같은 줄이 출력됩니다. 번호가 현재 릴리스보다 낮으면 `curl https://ollama.ai/install.sh | sh`(Linux) 또는 `brew upgrade ollama`(macOS)로 업데이트한 뒤 `ollama --version`을 다시 실행해 확인하십시오.',
             },
             {
               q: 'Ollama는 언제 처음 출시되었나요?',
-              a: 'Ollama의 첫 릴리스 v0.0.1은 저장소가 만들어진 2023년 6월 26일 직후인 2023년 7월 8일 GitHub에 공개되었습니다. 2026년 10월 현재 v0.40.5까지 왔습니다. 전체 릴리스 목록은 github.com/ollama/ollama/releases에서 볼 수 있습니다.',
+              a: 'Ollama의 첫 릴리스 v0.0.1은 저장소가 만들어진 2023년 6월 26일 직후인 2023년 7월 8일 GitHub에 공개되었습니다. 2026년 10월 현재 v0.40.22까지 왔습니다. 전체 릴리스 목록은 github.com/ollama/ollama/releases에서 볼 수 있습니다.',
             },
             {
               q: 'Ollama 라이브러리에는 몇 개의 모델이 있습니까?',
@@ -3968,7 +4069,7 @@ schema: {
             },
             {
               q: 'Ollama 라이브러리는 얼마나 자주 새 모델로 업데이트됩니까?',
-              a: 'Ollama 팀은 주요 릴리스 후 며칠에서 몇 주 내에 새 모델을 추가합니다. Laguna XS 2.1(2026년 7월 2일), Kimi K2.7 Code, Kimi K2.6, Qwen 3.6은 모두 출시 후 며칠 내에 등장했습니다. 현재 Ollama 버전은 v0.40.5 (2026년 10월 14일)입니다. 새 모델 발표를 위해 Ollama GitHub 저장소([github.com/ollama/ollama](https://github.com/ollama/ollama)) 또는 Ollama Twitter/X 계정을 팔로우하십시오.',
+              a: 'Ollama 팀은 주요 릴리스 후 며칠에서 몇 주 내에 새 모델을 추가합니다. Laguna XS 2.1(2026년 7월 2일), Kimi K2.7 Code, Kimi K2.6, Qwen 3.6은 모두 출시 후 며칠 내에 등장했습니다. 현재 Ollama 버전은 v0.40.22 (2026년 12월 5일)입니다. 새 모델 발표를 위해 Ollama GitHub 저장소([github.com/ollama/ollama](https://github.com/ollama/ollama)) 또는 Ollama Twitter/X 계정을 팔로우하십시오.',
             },
             {
               q: '`ollama pull`과 `ollama run`의 차이는 무엇입니까?',
@@ -3987,7 +4088,7 @@ schema: {
               a: '대부분은 그렇지만 전부는 아닙니다. Llama 3.x(Meta Llama Community Licence)는 월간 활성 사용자 7억 명 초과 시 상업적 이용을 제한합니다. Mistral Small 3.1, Qwen3, Gemma 4는 Apache 2.0(완전 상업적 이용 허용)을 사용하며, Gemma 2와 Gemma 3는 조건부로 상업적 이용을 허용하는 Google의 Gemma 이용약관을 사용합니다. 기업 배포 전에 항상 라이선스를 확인하십시오 -- 모델의 Hugging Face 페이지나 Ollama 라이브러리 항목을 확인하십시오.',
             },
             {
-              q: '2026년 7월 Ollama의 최신 신규 모델은 무엇입니까?',
+              q: 'Ollama의 최신 신규 모델은 무엇입니까?',
               a: '최신 추가 모델은 Laguna XS 2.1(Poolside, OpenMDW-1.1 -- 에이전틱 장시간 코딩, SWE-bench Verified 70.9%, 33B/3B 활성 MoE)과 Kimi K2.7 Code(Moonshot AI -- Kimi K2.6 기반 코딩 특화 에이전틱 모델)입니다. 두 모델 모두 기존 7월 라인업에 합류합니다: Kimi K2.6(Modified MIT, 최전선 MoE 코딩, SWE-Bench Pro 58.6), Qwen3.8-27B(소비자 하드웨어 전반 최고, 61.7 SWE-bench Pro), GLM-5.3(744B/40B 활성 MoE, MIT, SWE-Bench Pro 58.4), gpt-oss:20b(소형 최강 / 16GB, ~o3-mini). Pull 명령: ollama run laguna-xs-2.1, ollama run kimi-k2.7-code:cloud, ollama run qwen3.8:27b, ollama run kimi-k2.6:cloud.',
             },
             {
@@ -3995,6 +4096,9 @@ schema: {
               a: 'Qwen3 / Qwen3.8(`ollama run qwen3:8b` 또는 `ollama run qwen3.8:27b`)과 Mistral Small 3.1(`ollama run mistral-small3.1`) 모두 네이티브 다국어 학습 데이터에 러시아어를 포함합니다. 이 페이지는 러시아어 성능 순위를 매기지 않습니다. 직접 작성한 프롬프트로 두 모델을 모두 시험해 보십시오. 두 모델 모두 러시아 출신은 아닙니다 -- 러시아에 특화된 규제상 데이터 거주 요건이 있는 경우, 모델 라이선스와 조직의 컴플라이언스 요구 사항을 별도로 확인하십시오. 이 문서는 러시아 데이터 현지화 법률을 다루지 않습니다.',
             },
             { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+            { q: "Ollama에서 긴 컨텍스트의 메모리 사용량을 줄이려면 어떻게 하나요?", a: "Ollama는 K/V 컨텍스트 캐시를 기본값 f16 대신 8비트 또는 4비트로 저장할 수 있습니다. 환경 변수 `OLLAMA_KV_CACHE_TYPE`을 `q8_0`(캐시 메모리가 f16의 약 절반이며 Ollama FAQ에 따르면 정밀도 손실은 매우 작음) 또는 `q4_0`(약 4분의 1이며 손실은 작거나 중간 정도로, 컨텍스트가 클수록 더 눈에 띌 수 있음)로 설정하세요. Flash Attention이 필요하며 백엔드와 장치가 지원하면 Ollama가 자동으로 켭니다. 이 설정은 모든 모델에 적용되는 전역 설정입니다. 출처: docs.ollama.com/faq. PromptQuorum은 이 목록의 모델에 대한 품질 영향을 테스트하지 않았습니다." },
+            { q: "Ollama는 내 대화를 디스크에 저장하나요?", a: "v0.40.22(2026년 12월 5일)부터 Ollama의 MLX 런타임은 비활성 대화를 디스크로 페이징하고 돌아오면 복원합니다. 그래서 모델이 언로드되거나 Ollama가 재시작된 뒤에도 긴 채팅의 프롬프트를 다시 처리할 필요가 없습니다. 릴리스 노트에 따르면 사용하지 않은 대화는 24시간 후 만료되고 파일 시스템의 최대 10%를 사용할 수 있으며, Ollama는 디스크의 5% 이상을 비워 둡니다. 크기, 만료, 위치를 바꾸거나 페이징을 끌 수도 있습니다(Ollama FAQ 참고). MLX 런타임에서 실행되는 모델에 적용됩니다." },
+            { q: "Laguna XS 2.1은 macOS의 Ollama에서 동작하나요?", a: "Ollama 라이브러리의 Laguna XS 2.1 페이지에는 2026년 12월 12일 기준으로, macOS에서 이 모델을 사용할 때의 문제를 조사 중이며 해결되면 페이지를 업데이트하겠다는 안내가 있었습니다. Mac에서 20GB 모델을 받기 전에 해당 페이지를 확인하세요. PromptQuorum은 Laguna XS 2.1을 macOS에서 테스트하지 않았습니다." },
           ],
         },
         sources: {
@@ -4009,14 +4113,14 @@ schema: {
             '[Ollama. (2026). "Ollama Model Library." ollama.com/library](https://ollama.com/library) -- 수백 개의 큐레이팅된 모델, 다운로드 수, 태그, 양자화 옵션이 있는 공식 모델 라이브러리.',
             '[Google AI for Developers. "Gemma documentation." ai.google.dev](https://ai.google.dev/gemma/docs) -- Gemma 4 계열. 2026년 4월 출시된 비전 + 도구 호출 기능.',
             '[Poolside. (2026). "Introducing Laguna XS 2.1." poolside.ai](https://poolside.ai/blog/introducing-laguna-xs-2-1) -- 33B/3B 활성 MoE 에이전틱 코딩 모델, SWE-bench Verified 70.9%, OpenMDW-1.1 라이선스.',
-            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 공식 릴리스 노트, v0.40.5 (2026년 10월 14일).',
+            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- 공식 릴리스 노트, v0.40.22 (2026년 12월 5일).',
           ],
         },
       },
       itemListSchema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        'name': 'Ollama 최고 오픈소스 모델 2026년 7월: Top 10 순위',
+        'name': 'Ollama 최고 오픈소스 모델 2026: Top 10 순위',
         'description': 'Ollama를 통해 이용 가능한 다운로드 수 및 성능 기준 상위 오픈소스 모델',
         'numberOfItems': 10,
         'itemListElement': [
@@ -4037,24 +4141,24 @@ schema: {
     designSkin: 'hub',
       freshness_tier: 'monthly',
       next_seo_review_due: '2026-11-17',
-      next_refresh_due: '2026-11-17',
-      last_full_refresh: '2026-10-17',
-      current_models_mentioned: ['Nemotron 3.5 Lightning', 'Nemotron 3.5 Super', 'Nemotron 3.5 Bolt', 'Laguna XS 2.1', 'Kimi K2.7 Code', 'Qwen3.8-27B', 'qwen3:30b', 'qwen3-coder:30b', 'Kimi K2.6', 'gpt-oss:20b', 'gpt-oss:120b', 'DeepSeek-R1 distills', 'Gemma 4', 'GLM-5.3', 'Llama 4 Scout', 'Devstral Small 2 24B', 'Dolphin 3.0', 'Mistral Small 3.1', 'Phi-4 Mini'],
+      next_refresh_due: '2027-01-12',
+      last_full_refresh: '2026-12-12',
+      current_models_mentioned: ['Qwen4-35B-A3B', 'Flint', 'Inkling 2 Mini', 'Nemotron 3.5 Lightning', 'Nemotron 3.5 Super', 'Nemotron 3.5 Bolt', 'Laguna XS 2.1', 'Kimi K2.7 Code', 'Qwen3.8-27B', 'qwen3:30b', 'qwen3-coder:30b', 'Kimi K2.6', 'gpt-oss:20b', 'gpt-oss:120b', 'DeepSeek-R1 distills', 'Gemma 4', 'GLM-5.3', 'Llama 4 Scout', 'Devstral Small 2 24B', 'Dolphin 3.0', 'Mistral Small 3.1', 'Phi-4 Mini'],
       current_benchmarks_used: ['SWE-bench', 'SWE-bench Verified', 'SWE-Bench Pro', 'SWE-bench Multilingual', 'HumanEval', 'MATH'],
       theme: 'Best Models',
-      title: 'أحدث إصدار من Ollama 2026: v0.40.5 + أفضل النماذج حسب حالة الاستخدام',
-      seoTitle: 'أحدث إصدار من Ollama 2026: v0.40.5 + أفضل 10 نماذج',
-      intro: 'الإصدار المستقر الحالي من Ollama هو v0.40.5 (14 أكتوبر 2026)، ويضيف NVIDIA Nemotron 3.5 Super وBolt ودعم نماذج القرار ومحركَي llama.cpp وMLX المحدَّثين؛ أما v0.40.6 فهو إصدار تمهيدي. منذ v0.33.1 في أغسطس، جعلت Ollama محرك MLX هو الافتراضي على Apple Silicon (v0.40.0) وأضافت تكامل ChatGPT Desktop (v0.34.0). يبقى الأفضل عموماً على العتاد الاستهلاكي هو Qwen3.8-27B (61.7 في SWE-bench Pro بحسب Qwen، تنزيل 18 GB، يتسع في بطاقة 24 GB أو جهاز Mac بذاكرة 32 GB)؛ أما الأفضل للبرمجة فيعتمد على إعدادك — راجع التفصيل حسب حالة الاستخدام أدناه.',
-      metaDescription: 'أحدث إصدار من Ollama هو v0.40.5. اطّلع على ما تغيّر منذ v0.33 وأحدث النماذج (Nemotron 3.5 وGLM-5.3 وGranite 4.2) وأفضل نموذج للمحادثة والبرمجة والرؤية.',
+      title: 'أحدث إصدار من Ollama 2026: v0.40.22 + أفضل النماذج حسب حالة الاستخدام',
+      seoTitle: 'أحدث إصدار من Ollama 2026: v0.40.22 + أفضل 10 نماذج',
+      intro: 'الإصدار المستقر الحالي من Ollama هو v0.40.22 (5 ديسمبر 2026)، ويضيف دعم Qwen4-35B-A3B (v0.40.21) وترحيل المحادثات الخاملة إلى القرص في MLX وDeepSeek V4.1 Flash على عتاد Apple؛ أما NVIDIA Nemotron 3.5 Super وBolt فوصلا في v0.40.5. منذ v0.33.1 في أغسطس، جعلت Ollama محرك MLX هو الافتراضي على Apple Silicon (v0.40.0) وأضافت تكامل ChatGPT Desktop (v0.34.0). يبقى الأفضل عموماً على العتاد الاستهلاكي هو Qwen3.8-27B (61.7 في SWE-bench Pro بحسب Qwen، تنزيل 18 GB، يتسع في بطاقة 24 GB أو جهاز Mac بذاكرة 32 GB)؛ أما الأفضل للبرمجة فيعتمد على إعدادك — راجع التفصيل حسب حالة الاستخدام أدناه.',
+      metaDescription: 'أحدث إصدار من Ollama هو v0.40.22. اطّلع على ما تغيّر منذ v0.33 وأحدث النماذج (Nemotron 3.5 وGLM-5.3 وGranite 4.2) وأفضل نموذج للمحادثة والبرمجة والرؤية.',
       heroImage: '/images/top-open-source-models-ollama-use-case-picks-hero-ar.webp',
       publishDate: '2026-04-04',
-      leadAnswerBlock: '**الإصدار المستقر الحالي من Ollama هو v0.40.5 (14 أكتوبر 2026)؛ وv0.40.6 (16 أكتوبر) إصدار تمهيدي. أحدث النماذج المضافة هي NVIDIA Nemotron 3.5 Super (بحجم 120B، رؤية-لغة) وBolt (MoE بإجمالي 74B ونشط 9B، 25 GB) في v0.40.5، إضافة إلى Nemotron 3.5 Lightning (MoE بحجم 30B ونشط 3B) للوكلاء العاملين دائماً. الأفضل عموماً على العتاد الاستهلاكي هو Qwen3.8-27B (61.7 في SWE-bench Pro بحسب Qwen، 18 GB، يتسع في بطاقة 24 GB). اختيارات أخرى: Devstral Small 2 وLaguna XS 2.1 (برمجة وكيلية محلية؛ Kimi K2.6 بحجم النماذج الرائدة لكنه سحابي فقط في Ollama)، وgpt-oss:20b (الأفضل صغيراً / 16 GB)، وqwen3:30b (متوازن)، وDeepSeek-R1 (استدلال)، وGemma 4 (رؤية/استدعاء أدوات، وصار متوفراً أيضاً بحجمي 12B و31B)، وGranite 4.2 (من IBM، Apache 2.0، بأحجام 3B/8B/30B)، وDolphin 3.0 (عام بلا رقابة)، وLlama 4 Scout (سياق طويل 10M / متعدد الوسائط). ويبقى الأكثر تنزيلاً هو عائلة Llama.**',
+      leadAnswerBlock: '**الإصدار المستقر الحالي من Ollama هو v0.40.22 (5 ديسمبر 2026). أحدث النماذج المضافة هي Qwen4-35B-A3B (Alibaba، 4 ديسمبر 2026)، NVIDIA Nemotron 3.5 Super (بحجم 120B، رؤية-لغة) وBolt (MoE بإجمالي 74B ونشط 9B، 25 GB) في v0.40.5، إضافة إلى Nemotron 3.5 Lightning (MoE بحجم 30B ونشط 3B) للوكلاء العاملين دائماً. الأفضل عموماً على العتاد الاستهلاكي هو Qwen3.8-27B (61.7 في SWE-bench Pro بحسب Qwen، 18 GB، يتسع في بطاقة 24 GB). اختيارات أخرى: Devstral Small 2 وLaguna XS 2.1 (برمجة وكيلية محلية؛ Kimi K2.6 بحجم النماذج الرائدة لكنه سحابي فقط في Ollama)، وgpt-oss:20b (الأفضل صغيراً / 16 GB)، وqwen3:30b (متوازن)، وDeepSeek-R1 (استدلال)، وGemma 4 (رؤية/استدعاء أدوات، وصار متوفراً أيضاً بحجمي 12B و31B)، وGranite 4.2 (من IBM، Apache 2.0، بأحجام 3B/8B/30B)، وDolphin 3.0 (عام بلا رقابة)، وLlama 4 Scout (سياق طويل 10M / متعدد الوسائط). ويبقى الأكثر تنزيلاً هو عائلة Llama.**',
       quickAnswerTop: {
         ar: {
           question: 'ما أحدث إصدار من Ollama وأفضل النماذج في 2026؟',
-          answer: 'أحدث إصدار مستقر من Ollama هو v0.40.5 (14 أكتوبر 2026)؛ وv0.40.6 إصدار تمهيدي. أحدث النماذج المضافة هي NVIDIA Nemotron 3.5 Super وBolt، إضافة إلى Nemotron 3.5 Lightning للوكلاء العاملين دائماً. أفضل نماذج المصدر المفتوح لـ Ollama في 2026 هي Qwen3.8-27B (الأفضل عموماً على العتاد الاستهلاكي، 18 GB)، وDevstral Small 2 وLaguna XS 2.1 (أفضل برمجة وكيلية محلية؛ Kimi K2.6 سحابي فقط في Ollama)، وgpt-oss:20b (الأفضل صغيراً / 16 GB، استدلال قابل للضبط)، وqwen3:30b (متوازن)، وGemma 4 (رؤية + استدعاء أدوات)، وLlama 4 Scout (الأفضل للسياق الطويل 10M / متعدد الوسائط)، وDolphin 3.0 (الأفضل للاستخدام العام بلا رقابة)، وDeepSeek-R1 (الأفضل للاستدلال). ثبّت أيّاً منها بالأمر: ollama pull <اسم-النموذج>',
+          answer: 'أحدث إصدار مستقر من Ollama هو v0.40.22 (5 ديسمبر 2026). أحدث النماذج المضافة هي Qwen4-35B-A3B (Alibaba، 4 ديسمبر 2026)، NVIDIA Nemotron 3.5 Super وBolt، إضافة إلى Nemotron 3.5 Lightning للوكلاء العاملين دائماً. أفضل نماذج المصدر المفتوح لـ Ollama في 2026 هي Qwen3.8-27B (الأفضل عموماً على العتاد الاستهلاكي، 18 GB)، وDevstral Small 2 وLaguna XS 2.1 (أفضل برمجة وكيلية محلية؛ Kimi K2.6 سحابي فقط في Ollama)، وgpt-oss:20b (الأفضل صغيراً / 16 GB، استدلال قابل للضبط)، وqwen3:30b (متوازن)، وGemma 4 (رؤية + استدعاء أدوات)، وLlama 4 Scout (الأفضل للسياق الطويل 10M / متعدد الوسائط)، وDolphin 3.0 (الأفضل للاستخدام العام بلا رقابة)، وDeepSeek-R1 (الأفضل للاستدلال). ثبّت أيّاً منها بالأمر: ollama pull <اسم-النموذج>',
           bullets: [
-            '→أحدث إصدار: Ollama v0.40.5 (14 أكتوبر 2026) — Nemotron 3.5 Super وBolt، ونماذج القرار، وllama.cpp وMLX المحدَّثان. v0.40.6 إصدار تمهيدي',
+            '→أحدث إصدار: Ollama v0.40.22 (5 ديسمبر 2026) — Qwen4-35B-A3B، وترحيل محادثات MLX إلى القرص، وDeepSeek V4.1 Flash على عتاد Apple',
             '→منذ v0.33: MLX هو المحرك الافتراضي على Apple Silicon (v0.40.0)، ونماذج Ollama في ChatGPT Desktop (v0.34.0)، وترقية النماذج في الخلفية (v0.40.2)',
             '→Qwen3.8-27B — الأفضل عموماً على العتاد الاستهلاكي، 61.7 في SWE-bench Pro (بحسب Qwen)، تنزيل 18 GB',
             '→Devstral Small 2 (15 GB) وLaguna XS 2.1 (20 GB) — برمجة وكيلية محلية؛ أما Kimi K2.6 وK2.7 Code فوسمان سحابيان فقط',
@@ -4064,7 +4168,7 @@ schema: {
             '→Llama 4 Scout — سياق طويل (10M رمز) + متعدد الوسائط، نحو 55 GB بتكميم Q4',
             '→DeepSeek-R1 — الأفضل للاستدلال والرياضيات؛ وgpt-oss:20b لاستدلال قابل للضبط (أصدرت DeepSeek لاحقاً DeepSeek-V4 — Flash/Pro — كجيل مفتوح الأوزان أحدث؛ ويبقى R1/V3 صالحَين للتشغيل محلياً.)',
           ],
-          updatedDate: '2026-10-19',
+          updatedDate: '2026-12-12',
         },
       },
       audience: 'المبتدئون الذين يشغّلون أول نموذج LLM محلي على عتاد المستهلك',
@@ -4076,7 +4180,7 @@ schema: {
         { label: 'سجل الإصدارات', anchor: '#ollama-version-history' },
         { label: 'أكثر النماذج شيوعًا على Ollama', anchor: '#most-popular-models-on-ollama' },
         { label: 'أفضل النماذج حسب حالة الاستخدام', anchor: '#top-models-by-category' },
-        { label: 'الجديد في يوليو 2026', anchor: '#new-july-2026' },
+        { label: 'الجديد في Ollama', anchor: '#new-july-2026' },
         { label: 'ما هو DeepSeek-R1؟', anchor: '#deepseek-r1' },
         { label: 'نماذج الرؤية على Ollama', anchor: '#vision-models' },
         { label: 'جدول مقارنة أفضل 10 نماذج', anchor: '#full-top-10-comparison' },
@@ -4106,11 +4210,12 @@ schema: {
         },
         whatsNew: {
           id: 'whats-new-ollama-july-2026',
-          title: 'الجديد في Ollama — تحديث يوليو 2026',
+          title: 'الجديد في Ollama — آخر التحديثات',
           content: [
-            '**إصدار Ollama الحالي: v0.40.5** (صدر في 14 أكتوبر 2026). هذا هو أحدث إصدار مستقر ويتوفر عبر ollama.com/download. ظهر إصدار تجريبي v0.40.6 في 16 أكتوبر لكنه لم يُصنَّف مستقرًا بعد. حدّث باستخدام `curl https://ollama.ai/install.sh | sh` (على macOS: `brew upgrade ollama`) ثم تحقق عبر `ollama --version`.',
+            '**إصدار Ollama الحالي: v0.40.22** (صدر في 5 ديسمبر 2026). هذا هو أحدث إصدار مستقر ويتوفر عبر ollama.com/download. حدّث باستخدام `curl https://ollama.ai/install.sh | sh` (على macOS: `brew upgrade ollama`) ثم تحقق عبر `ollama --version`.',
             '**ما الذي تغيّر في سلسلة v0.33–v0.40 (أغسطس–أكتوبر 2026):** فعّل v0.33.0 (21 أغسطس) استخدام Claude Desktop كبوابة طرف ثالث وجعل نقاط استعادة التعبئة المسبقة لذاكرة KV أكثر موثوقية. وسمح v0.34.0 (5 سبتمبر) باستخدام نماذج Ollama في ChatGPT Desktop وسرّع المخرجات المنظَّمة على Apple Silicon؛ وأزال v0.34.1 (14 سبتمبر) صفة التجريبي عن `ollama create` مع MLX safetensors. ويشغّل v0.40.0 (25 سبتمبر) البنى المدعومة مثل qwen3.8 وgemma4 وqwen3.6 افتراضيًا عبر MLX على Apple Silicon. وأضاف v0.35.0 (28 سبتمبر) نماذج القرار عبر `/v1/systemone` — نماذج تعيد خيارات واحتمالات ودرجات بدل النص، بدءًا بـ Nimble وTev1 — وأضاف v0.35.1 (29 سبتمبر) نماذج Clef متعددة الوسائط. ويحتفظ v0.40.2 (8 أكتوبر) بنسخ احتياطية عند ترقية النماذج القديمة في الخلفية، وأضاف v0.40.4 (12 أكتوبر) الأمر `ollama run <نموذج-قرار> --ask`، وأضاف v0.40.5 (14 أكتوبر) دعم NVIDIA Nemotron 3.5 Super والوصول السحابي إلى نماذج القرار Clef. الملاحظات الكاملة: github.com/ollama/ollama/releases.',
-            '**أحدث النماذج المضافة منذ آخر تحديث (أواخر يونيو–يوليو 2026):**',
+            '**ما الذي تغيّر من v0.40.6 إلى v0.40.22 (16 أكتوبر – 5 ديسمبر 2026):** v0.40.6 (16 أكتوبر) إصدار مستقر عادي وليس إصدارًا تمهيديًا. أضاف v0.40.8 (21 أكتوبر) نموذج البرمجة Flint من Recursive (خليط خبراء بحجم 40B، نحو 2.5B معاملات نشطة، Apache 2.0، سياق 256K، وحجمه 23 GB على Ollama؛ وكان يعمل عند صدوره على macOS فقط). وأضاف v0.40.10 (23 أكتوبر) النموذج Nemotron 3.5 Bolt E4B، وهو نموذج رؤية ولغة أصغر مبني على Gemma 4، وأضاف v0.40.11 (24 أكتوبر) توليد الكلام على macOS. وأضاف v0.40.17 (10 نوفمبر) النموذج Inkling 2 Mini من Thinking Machines (26B معاملًا، 5.4B نشطة، نحو 20 GB على Mac؛ ولكن على Apple Silicon فقط في ذلك الإصدار). وأضاف v0.40.21 (4 ديسمبر) النموذج Qwen4-35B-A3B من Alibaba، وأضاف v0.40.22 (5 ديسمبر) ترحيل محادثات MLX إلى القرص (تُحفظ المحادثات الخاملة على القرص وتُستعاد، وتنتهي صلاحية غير المستخدمة بعد 24 ساعة) إضافة إلى دعم محلي لـ DeepSeek V4.1 Flash على عتاد Apple، وتذكر Ollama أنه يحتاج إلى 300 GB على الأقل من VRAM. الملاحظات الكاملة: github.com/ollama/ollama/releases.',
+            '**أحدث النماذج المضافة:**',
           ],
           items: [
             '**Nemotron 3.5 Lightning وSuper وBolt** (NVIDIA، أغسطس–أكتوبر 2026) — Lightning (11 أغسطس) نموذج MoE بحجم 30B وبنشاط 3B للوكلاء العاملين دائمًا على وحدة GPU واحدة؛ وSuper نموذج MoE للرؤية واللغة بحجم 120B (نشاط 12B، سياق حتى مليون رمز، أدوات ووضع تفكير)؛ وBolt يختزل Super إلى 74B (نشاط 9B) ليناسب وحدة NVIDIA بسعة 24 جيجابايت. التنزيل: `ollama pull nemotron-3.5-lightning` و`ollama run nemotron-3.5-super` و`ollama run nemotron-3.5-bolt`',
@@ -4123,14 +4228,18 @@ schema: {
             '**gpt-oss** (OpenAI، 2026) — MoE مفتوح الأوزان: gpt-oss:20b (21B إجمالي / 3.6B نشط، يعمل في 16 GB، بمستوى ~o3-mini، استدلال قابل للضبط) وgpt-oss:120b (80 GB). للتنزيل: `ollama pull gpt-oss:20b`',
             '**Gemma 4** (Google، 2 أبريل 2026) — أحجام متعددة الوسائط E2B / E4B / E12B (26B MoE) / E27B (31B كثيف)، جميعها تدعم الرؤية واستدعاء الأدوات. أصبح الآن أسرع بنحو 90% على Apple Silicon (تحديث MLX يوليو 2026). يعمل E4B في ~6 GB VRAM. للتنزيل: `ollama pull gemma4:e4b`',
           ],
-          codeBlock: '# Update Ollama to the latest version (v0.40.5)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.5\n\n# Pull the newest July 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# Update Ollama to the latest version (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.22\n\n# Pull the newest 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
           id: 'ollama-version-history',
           title: 'ما هو سجل إصدارات Ollama والجدول الزمني لها؟',
-          content: '**نشرت Ollama أول إصدار لها، v0.0.1، في 8 يوليو 2023، ووصلت إلى v0.40.5 في 14 أكتوبر 2026.** يسرد الجدول الإصدارات التي غيّرت ما يمكنك فعله مع Ollama؛ وكل الوسوم مع ملاحظاتها الكاملة على github.com/ollama/ollama/releases. قفز ترقيم الإصدارات من v0.35 إلى v0.40 في أواخر سبتمبر 2026، لذا يظهر v0.40.0 (25 سبتمبر) بجوار إصدارات v0.35 (28-29 سبتمبر) على GitHub.',
+          content: '**نشرت Ollama أول إصدار لها، v0.0.1، في 8 يوليو 2023، ووصلت إلى v0.40.22 في 5 ديسمبر 2026.** يسرد الجدول الإصدارات التي غيّرت ما يمكنك فعله مع Ollama؛ وكل الوسوم مع ملاحظاتها الكاملة على github.com/ollama/ollama/releases. قفز ترقيم الإصدارات من v0.35 إلى v0.40 في أواخر سبتمبر 2026، لذا يظهر v0.40.0 (25 سبتمبر) بجوار إصدارات v0.35 (28-29 سبتمبر) على GitHub.',
           rows: [
+            { 'الإصدار': 'v0.40.22', 'التاريخ': '5 ديسمبر 2026', 'التغيير الرئيسي': 'ترحيل محادثات MLX؛ DeepSeek V4.1 Flash' },
+            { 'الإصدار': 'v0.40.21', 'التاريخ': '4 ديسمبر 2026', 'التغيير الرئيسي': 'Qwen4-35B-A3B' },
+            { 'الإصدار': 'v0.40.17', 'التاريخ': '10 نوفمبر 2026', 'التغيير الرئيسي': 'Inkling 2 Mini' },
+            { 'الإصدار': 'v0.40.8', 'التاريخ': '21 أكتوبر 2026', 'التغيير الرئيسي': 'نموذج البرمجة Flint' },
             { 'الإصدار': 'v0.40.5', 'التاريخ': '14 أكتوبر 2026', 'التغيير الرئيسي': 'Nemotron 3.5 Super؛ نماذج قرار سحابية' },
             { 'الإصدار': 'v0.40.0', 'التاريخ': '25 سبتمبر 2026', 'التغيير الرئيسي': 'MLX افتراضيًا على Apple Silicon' },
             { 'الإصدار': 'v0.35.0', 'التاريخ': '28 سبتمبر 2026', 'التغيير الرئيسي': 'نماذج القرار عبر /v1/systemone' },
@@ -4182,9 +4291,12 @@ schema: {
         },
         newApril2026: {
           id: 'new-july-2026',
-          title: 'نماذج Ollama الجديدة — إصدارات يوليو 2026',
-          content: 'هذه أحدث النماذج في مكتبة Ollama اعتبارًا من يوليو 2026، الأحدث أولاً. تأكّد من التوفّر عبر `ollama pull <model>` قبل بناء تدفقات العمل — تظهر النماذج الجديدة على ollama.com/library خلال أيام من الإطلاق.',
+          title: 'نماذج Ollama الجديدة — أحدث الإصدارات',
+          content: 'هذه أحدث النماذج في مكتبة Ollama، الأحدث أولاً. تأكّد من التوفّر عبر `ollama pull <model>` قبل بناء تدفقات العمل — تظهر النماذج الجديدة على ollama.com/library خلال أيام من الإطلاق.',
           rows: [
+            { 'Model': '[qwen4](https://ollama.com/library/qwen4)', 'Released': '4 ديسمبر 2026', 'Best For': 'Alibaba — MoE بحجم 35B/3B نشطة، Apache 2.0، سياق 1M، 37 GB (q4_K_M)؛ لم تختبره PromptQuorum', 'Ollama Command': 'ollama run qwen4' },
+            { 'Model': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Released': '10 نوفمبر 2026', 'Best For': 'Thinking Machines — 26B/5.4B نشطة، رؤية + أدوات، نسخة MLX بنحو 20 GB (Apple Silicon)', 'Ollama Command': 'ollama run inkling-2-mini' },
+            { 'Model': '[flint](https://ollama.com/library/flint)', 'Released': '21 أكتوبر 2026', 'Best For': 'Recursive — MoE بحجم 40B، نحو 2.5B نشطة، لوكلاء البرمجة، Apache 2.0، 256K، 23 GB', 'Ollama Command': 'ollama run flint' },
             { 'Model': '[nemotron-3.5-super](https://ollama.com/library/nemotron-3.5-super)', 'Released': 'أكتوبر 2026', 'Best For': 'NVIDIA — MoE للرؤية واللغة، 120B/نشاط 12B، سياق 1M، أدوات', 'Ollama Command': 'ollama run nemotron-3.5-super' },
             { 'Model': '[nemotron-3.5-bolt](https://ollama.com/library/nemotron-3.5-bolt)', 'Released': 'أكتوبر 2026', 'Best For': 'NVIDIA — MoE بحجم 74B/نشاط 9B لوحدة GPU بسعة 24 جيجابايت', 'Ollama Command': 'ollama run nemotron-3.5-bolt' },
             { 'Model': '[nemotron-3.5-lightning](https://ollama.com/library/nemotron-3.5-lightning)', 'Released': '11 أغسطس 2026', 'Best For': 'NVIDIA — MoE بحجم 30B/نشاط 3B لوكلاء يعملون دائمًا', 'Ollama Command': 'ollama run nemotron-3.5-lightning' },
@@ -4319,19 +4431,19 @@ schema: {
           faqs: [
             {
               q: 'ما هو أحدث إصدار من Ollama؟',
-              a: 'أحدث إصدار مستقر من Ollama هو v0.40.5، وقد صدر في 14 أكتوبر 2026. وتبعه إصدار تجريبي v0.40.6 في 16 أكتوبر لم يُصنَّف مستقرًا بعد. نزّله من ollama.com/download أو حدّث في مكانه باستخدام `curl https://ollama.ai/install.sh | sh` على Linux و`brew upgrade ollama` على macOS.',
+              a: 'أحدث إصدار مستقر من Ollama هو v0.40.22، وقد صدر في 5 ديسمبر 2026. نزّله من ollama.com/download أو حدّث في مكانه باستخدام `curl https://ollama.ai/install.sh | sh` على Linux و`brew upgrade ollama` على macOS.',
             },
             {
               q: 'أين أجد سجل تغييرات Ollama وملاحظات الإصدارات؟',
-              a: 'تتوفّر ملاحظات كل إصدار على github.com/ollama/ollama/releases، مع تاريخ كل وسم وسجل تغييراته. أحدث الإدخالات المستقرة هي v0.40.5 (14 أكتوبر 2026 -- دعم NVIDIA Nemotron 3.5 Super والوصول السحابي إلى نماذج القرار)، وv0.40.4 (12 أكتوبر -- نماذج القرار عبر `ollama run --ask` وتحميل أسرع)، وv0.40.0 (25 سبتمبر -- MLX افتراضيًا على Apple Silicon).',
+              a: 'تتوفّر ملاحظات كل إصدار على github.com/ollama/ollama/releases، مع تاريخ كل وسم وسجل تغييراته. أحدث الإدخالات المستقرة هي v0.40.22 (5 ديسمبر 2026 -- ترحيل محادثات MLX إلى القرص، وDeepSeek V4.1 Flash على عتاد Apple)، وv0.40.21 (4 ديسمبر -- Qwen4-35B-A3B)، وv0.40.5 (14 أكتوبر 2026 -- دعم NVIDIA Nemotron 3.5 Super والوصول السحابي إلى نماذج القرار)، وv0.40.4 (12 أكتوبر -- نماذج القرار عبر `ollama run --ask` وتحميل أسرع)، وv0.40.0 (25 سبتمبر -- MLX افتراضيًا على Apple Silicon).',
             },
             {
               q: 'كيف أتحقق من إصدار Ollama المثبّت لديّ؟',
-              a: 'نفّذ `ollama --version` في الطرفية. سيطبع سطرًا مثل `ollama version 0.40.5`. وإذا كان الرقم أقل من الإصدار الحالي، فحدّث عبر `curl https://ollama.ai/install.sh | sh` على Linux أو `brew upgrade ollama` على macOS، ثم نفّذ `ollama --version` مجددًا للتأكيد.',
+              a: 'نفّذ `ollama --version` في الطرفية. سيطبع سطرًا مثل `ollama version 0.40.22`. وإذا كان الرقم أقل من الإصدار الحالي، فحدّث عبر `curl https://ollama.ai/install.sh | sh` على Linux أو `brew upgrade ollama` على macOS، ثم نفّذ `ollama --version` مجددًا للتأكيد.',
             },
             {
               q: 'متى صدر Ollama لأول مرة؟',
-              a: 'نُشر أول إصدار من Ollama، وهو v0.0.1، على GitHub في 8 يوليو 2023، بعد إنشاء المستودع في 26 يونيو 2023 بوقت قصير. وبحلول أكتوبر 2026 وصل المشروع إلى v0.40.5. القائمة الكاملة على github.com/ollama/ollama/releases.',
+              a: 'نُشر أول إصدار من Ollama، وهو v0.0.1، على GitHub في 8 يوليو 2023، بعد إنشاء المستودع في 26 يونيو 2023 بوقت قصير. وبحلول أكتوبر 2026 وصل المشروع إلى v0.40.22. القائمة الكاملة على github.com/ollama/ollama/releases.',
             },
             {
               q: 'كم عدد النماذج في مكتبة Ollama؟',
@@ -4363,7 +4475,7 @@ schema: {
             },
             {
               q: 'كم مرة تُحدَّث مكتبة Ollama بنماذج جديدة؟',
-              a: 'يضيف فريق Ollama نماذج جديدة خلال أيام إلى أسابيع من الإصدارات الكبرى. ظهرت Laguna XS 2.1 (2 يوليو 2026) وKimi K2.7 Code وKimi K2.6 وQwen3.8 جميعها خلال أيام من إطلاقها. الإصدار الحالي من Ollama هو v0.32.0 (11 يوليو 2026). تابع مستودع Ollama على GitHub ([github.com/ollama/ollama](https://github.com/ollama/ollama)) أو حساب Ollama على Twitter/X لإعلانات النماذج الجديدة.',
+              a: 'يضيف فريق Ollama نماذج جديدة خلال أيام إلى أسابيع من الإصدارات الكبرى. ظهرت Laguna XS 2.1 (2 يوليو 2026) وKimi K2.7 Code وKimi K2.6 وQwen3.8 جميعها خلال أيام من إطلاقها. الإصدار الحالي من Ollama هو v0.40.22 (5 ديسمبر 2026). تابع مستودع Ollama على GitHub ([github.com/ollama/ollama](https://github.com/ollama/ollama)) أو حساب Ollama على Twitter/X لإعلانات النماذج الجديدة.',
             },
             {
               q: 'ما الفرق بين `ollama pull` و`ollama run`؟',
@@ -4386,6 +4498,9 @@ schema: {
               a: 'يتضمن كل من Qwen3 / Qwen3.8 (`ollama run qwen3:8b` أو `ollama run qwen3.8:27b`) وMistral Small 3.1 (`ollama run mistral-small3.1`) اللغة الروسية ضمن بيانات التدريب متعددة اللغات الأصلية لكل منهما. لا ترتّب هذه الصفحة النموذجين في اللغة الروسية؛ اختبر كليهما بمطالباتك الخاصة. لا ينتمي أي منهما لأصل روسي -- بالنسبة لمتطلبات إقامة البيانات التنظيمية الخاصة بروسيا، تحقّق من رخصة النموذج ومتطلبات الامتثال الخاصة بمؤسستك بشكل منفصل، إذ لا يتناول هذا المقال قانون توطين البيانات الروسي.',
             },
             { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+            { q: "كيف أقلّل استهلاك الذاكرة مع السياق الطويل في Ollama؟", a: "يمكن لـ Ollama تخزين ذاكرة K/V المؤقتة للسياق بدقة 8 بت أو 4 بت بدل f16 الافتراضي. اضبط متغير البيئة `OLLAMA_KV_CACHE_TYPE` على `q8_0` (نحو نصف ذاكرة f16 مع فقدان صغير جدًا في الدقة وفق الأسئلة الشائعة لدى Ollama) أو `q4_0` (نحو الربع مع فقدان صغير إلى متوسط قد يزداد وضوحًا مع السياقات الأكبر). يتطلب ذلك Flash Attention، الذي يفعّله Ollama تلقائيًا عندما يدعمه المحرك والأجهزة، وهو إعداد عام يسري على كل النماذج. المصدر: docs.ollama.com/faq. لم تختبر PromptQuorum أثر ذلك على جودة النماذج في هذه القائمة." },
+            { q: "هل يحفظ Ollama محادثاتي على القرص؟", a: "منذ v0.40.22 (5 ديسمبر 2026) ترحّل بيئة MLX في Ollama المحادثات الخاملة إلى القرص وتستعيدها عند عودتك، فلا تحتاج المحادثة الطويلة إلى إعادة معالجة موجّهها بعد تفريغ النموذج أو إعادة تشغيل Ollama. وفق ملاحظات الإصدار، تنتهي صلاحية المحادثات غير المستخدمة بعد 24 ساعة ويمكنها شغل ما يصل إلى 10% من نظام الملفات، بينما يُبقي Ollama 5% على الأقل من القرص خاليًا؛ ويمكن تغيير الحجم والمدة والموقع أو إيقاف الترحيل (راجع الأسئلة الشائعة لدى Ollama). ينطبق ذلك على النماذج العاملة على بيئة MLX." },
+            { q: "هل يعمل Laguna XS 2.1 على macOS عبر Ollama؟", a: "عرضت صفحة Laguna XS 2.1 في مكتبة Ollama بتاريخ 12 ديسمبر 2026 إشعارًا بأن Ollama يبحث في مشكلة عند استخدام النموذج على macOS وأنه سيحدّث الصفحة بعد حلها. راجع تلك الصفحة قبل تنزيل النموذج البالغ 20 GB على جهاز Mac. لم تختبر PromptQuorum النموذج Laguna XS 2.1 على macOS." },
           ],
         },
         sources: {
@@ -4400,14 +4515,14 @@ schema: {
             '[Ollama. (2026). "Ollama Model Library." ollama.com/library](https://ollama.com/library) -- مكتبة النماذج الرسمية بمئات النماذج المنسّقة وأعداد التنزيلات والوسوم وخيارات التكميم.',
             '[Google AI for Developers. "Gemma documentation." ai.google.dev](https://ai.google.dev/gemma/docs) -- عائلة Gemma 4؛ قدرات الرؤية + استدعاء الأدوات الصادرة في أبريل 2026.',
             '[Poolside. (2026). "Introducing Laguna XS 2.1." poolside.ai](https://poolside.ai/blog/introducing-laguna-xs-2-1) -- نموذج برمجة وكيلة MoE بحجم 33B/3B نشط، SWE-bench Verified 70.9%، رخصة OpenMDW-1.1.',
-            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- ملاحظات الإصدارات الرسمية، v0.40.5 (14 أكتوبر 2026).',
+            '[Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- ملاحظات الإصدارات الرسمية، v0.40.22 (5 ديسمبر 2026).',
           ],
         },
       },
       itemListSchema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        'name': 'أفضل نماذج Ollama مفتوحة المصدر -- يوليو 2026: أفضل 10 نماذج',
+        'name': 'أفضل نماذج Ollama مفتوحة المصدر -- 2026: أفضل 10 نماذج',
         'description': 'أكثر النماذج مفتوحة المصدر تنزيلًا وأفضلها أداءً المتاحة عبر Ollama',
         'numberOfItems': 10,
         'itemListElement': [
