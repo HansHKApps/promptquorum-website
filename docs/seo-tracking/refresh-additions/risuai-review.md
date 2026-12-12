@@ -27,3 +27,333 @@
 - 완전히 폐쇄형이고 클릭만으로 쓰는, 캐릭터 라이브러리가 내장되고 셀프 호스팅이나 API 키 설정이 전혀 없는 데스크톱 앱을 원한다면 — [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)가 그런 앱이었지만 서비스를 종료했습니다
 - **[Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026)**(서비스 종료) — 클릭만으로 쓰는 폐쇄형 데스크톱 앱(Windows/Mac)으로 Character Hub가 내장되어 있었습니다. RisuAI의 오픈소스, 백엔드 무관 방식보다 설정이 적은 대안이었습니다.
 - [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay-2026) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.
+
+## 2026-12-12 (vs origin/main)
+- Connects to hosted API providers (OpenAI, Claude, Gemini, DeepInfra, OpenRouter) or a self-hosted backend such as Ollama / text-generation-webui — it ships no model weights of its own
+- Connect a Model: Custom API, Ollama, Proxy
+- It is a frontend, not a model provider — connects to OpenAI, Claude, Gemini, DeepInfra, and OpenRouter as hosted options, or to a self-hosted backend such as Ollama or oobabooga\'s text-generation-webui
+- Current version v2026.10.295 (published November 9, 2026); the last push to the repository was on December 11, 2026, per the [GitHub API](https://api.github.com/repos/kwaroran/RisuAI) and [Releases](https://github.com/kwaroran/RisuAI/releases)
+- **Pick one route: the hosted web app needs only a browser, the desktop app needs Windows, macOS or Linux, and self-hosting needs Docker or Node.js 22.13+.** The latest release is v2026.10.295, published November 9, 2026 (GitHub Releases); the repository was last updated on December 11, 2026, so the 
+- December 11, 2026 (GitHub); no stale warning
+- Connect a Model in RisuAI: Custom API, Ollama and Proxy Settings
+- **Pick the model in RisuAI\'s Chat Bot settings: a listed provider with its API key, Ollama for a local model, or Custom API for your own endpoint.** The field names below come from the app\'s [settings source code](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelt
+- Open the settings, choose **Chat Bot** and stay on the **Model** tab. Set the main **Model** and the **Auxiliary Model**, which handles emotion images and auto suggestions.
+- For a hosted provider, select one of its models and enter the API key you got from that provider.
+- For a local model, select Ollama **Local**, then fill in **Ollama URL** and **Ollama Model**.
+- For your own endpoint or a reverse proxy, select **Custom API** and fill in **URL**, **Key/Password**, **Request Model** and **Format** (OpenAI Compatible, OpenAI Response API, Anthropic Claude, Mistral, Google Cloud or Cohere).
+- Open a character and send a short test message before you start a long chat.
+- Text you send to a hosted provider or to someone else\'s proxy is processed on their servers; a model on your own machine keeps prompts there. Use a proxy only if you trust its operator.
+- Because RisuAI ships no model of its own, there is no single "RisuAI subscription" to evaluate — budget for whichever backend you plan to use, and check that provider\'s own pricing page directly, since rates change independently of RisuAI\'s own release cycle.
+- **RisuAI and [SillyTavern](/local-llms/sillytavern-review) are both free, open-source roleplay frontends that readers often compare**, since both connect to a backend you choose and center on Lorebook-style memory systems. The clearest differences are license terms and whether a hosted web app exist
+- Self-hosted only (Node.js, Docker, Android via Termux); no hosted web app from the project
+- Mobile-friendly layout (README); needs your own self-hosted server
+- OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama, KoboldAI, text-generation-webui and more
+- KoboldCpp, Tabby, Ooba, OpenAI, OpenRouter, Claude, Mistral and more (README)
+- If a hosted web app matters to you, RisuAI is the more direct fit. If you want a large community extension ecosystem, evaluate [SillyTavern](/local-llms/sillytavern-review) directly. Both are free and open-source and ship no model weights; check current backend support on each repository before deci
+- You want to open a mobile-friendly roleplay client on a phone without running your own server
+- You need a specific backend integration, such as KoboldCpp, Tabby or llama.cpp, that [SillyTavern](/local-llms/sillytavern-review) documents and you do not find in RisuAI
+- You want to compare another open-source roleplay web client with a hosted version — see [Agnai](/power-local-llm/agnai-review) (AGPL-3.0)
+- RisuAI\'s documented backend connections (OpenAI, Claude, Gemini, DeepInfra, Ollama, OpenRouter, and self-hosted servers such as text-generation-webui) are not identical to every backend supported by other roleplay clients. Check the project\'s own README for the current, exact list before assuming 
+- The source code lists hosted providers including OpenAI, Anthropic\'s Claude, Google\'s Gemini, DeepInfra, OpenRouter, Mistral, Cohere and NovelAI, plus Ollama (local or cloud), Kobold, Ooba (text-generation-webui), AI Horde and a Custom API option for your own endpoint.
+- Both are free, open-source roleplay frontends that connect to a backend you choose. RisuAI adds a hosted web app; SillyTavern is self-hosted only, has a mobile-friendly layout and a large third-party extension ecosystem. See the [comparison section](#risuai-vs-sillytavern) above for details.
+- The latest release is v2026.10.295, published November 9, 2026, per [GitHub Releases](https://github.com/kwaroran/RisuAI/releases). The repository\'s last push was on December 11, 2026.
+- How do I set a custom API or reverse proxy in RisuAI?
+- Open the settings, choose Chat Bot, and select **Custom API** as the model. Then fill in URL, Key/Password, Request Model and Format. Leave Key/Password blank if the endpoint has none. Only use a proxy whose operator you trust, because it receives your prompts.
+- Can RisuAI use a local model, for example through Ollama?
+- Yes. The source code includes an Ollama Local option where you enter the Ollama URL and model name, and it also lists Kobold and Ooba. You run that server yourself; see the [VRAM guide](/local-llms/how-much-vram-local-llm) for model sizing.
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- RisuAI settings source code
+- Model, Custom API and Ollama fields as defined in the app.
+- https://github.com/SillyTavern/SillyTavern#readme
+- Backend list and mobile-friendly layout of SillyTavern.
+- Verbindet sich mit gehosteten API-Anbietern (OpenAI, Claude, Gemini, DeepInfra, OpenRouter) oder einem selbst gehosteten Backend wie Ollama / text-generation-webui — es liefert keine eigenen Modellgewichte mit
+- Modell verbinden: Custom API, Ollama, Proxy
+- Es ist ein Frontend, kein Modell-Anbieter — verbindet sich mit OpenAI, Claude, Gemini, DeepInfra und OpenRouter als gehostete Optionen oder mit einem selbst gehosteten Backend wie Ollama oder oobaboogas text-generation-webui
+- Aktuelle Version v2026.10.295 (veröffentlicht am 9. November 2026); der letzte Push ins Repository erfolgte am 11. Dezember 2026, laut [GitHub API](https://api.github.com/repos/kwaroran/RisuAI) und [Releases](https://github.com/kwaroran/RisuAI/releases)
+- **Wählen Sie einen Weg: Die gehostete Web-App braucht nur einen Browser, die Desktop-App Windows, macOS oder Linux, und Selbst-Hosting Docker oder Node.js 22.13+.** Die neueste Version ist v2026.10.295, veröffentlicht am 9. November 2026 (GitHub Releases); das Repository wurde zuletzt am 11. Dezembe
+- 11. Dezember 2026 (GitHub); keine Warnung
+- Modell in RisuAI verbinden: Custom API, Ollama und Proxy
+- **Das Modell wählen Sie in RisuAI unter den Chat-Bot-Einstellungen: einen aufgeführten Anbieter mit API-Schlüssel, Ollama für ein lokales Modell oder Custom API für einen eigenen Endpunkt.** Die Feldnamen stammen aus dem [Quellcode der Einstellungen](https://github.com/kwaroran/RisuAI/blob/main/src/
+- Öffnen Sie die Einstellungen, wählen Sie **Chat Bot** und bleiben Sie im Tab **Model**. Legen Sie das Hauptmodell (**Model**) und das **Auxiliary Model** für Emotionsbilder und automatische Vorschläge fest.
+- Für einen gehosteten Anbieter wählen Sie eines seiner Modelle und tragen den API-Schlüssel dieses Anbieters ein.
+- Für ein lokales Modell wählen Sie Ollama **Local** und füllen **Ollama URL** und **Ollama Model** aus.
+- Für einen eigenen Endpunkt oder Reverse Proxy wählen Sie **Custom API** und füllen **URL**, **Key/Password**, **Request Model** und **Format** aus (OpenAI Compatible, OpenAI Response API, Anthropic Claude, Mistral, Google Cloud oder Cohere).
+- Öffnen Sie einen Charakter und senden Sie eine kurze Testnachricht, bevor Sie einen langen Chat beginnen.
+- Was Sie an einen gehosteten Anbieter oder einen fremden Proxy senden, wird auf dessen Servern verarbeitet; bei einem Modell auf Ihrem eigenen Rechner bleiben die Prompts dort. Nutzen Sie einen Proxy nur, wenn Sie dem Betreiber vertrauen.
+- Da RisuAI kein eigenes Modell mitliefert, gibt es kein einzelnes "RisuAI-Abo" zu bewerten — kalkulieren Sie mit dem Backend, das Sie nutzen möchten, und prüfen Sie dessen eigene Preisseite direkt, da sich die Preise unabhängig vom Release-Zyklus von RisuAI ändern.
+- **RisuAI und [SillyTavern](/de/local-llms/sillytavern-review) sind häufig verglichene quelloffene Rollenspiel-Frontends**, da beide kostenlos sind, sich mit einem von Ihnen gewählten Backend verbinden und auf Lorebook-artigen Speichersystemen basieren. Die klarsten Unterschiede sind die Lizenzbeding
+- Nur selbst gehostet (Node.js, Docker, Android via Termux); keine Web-App vom Projekt
+- Mobilfreundliches Layout (README); eigener Server nötig
+- OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama, KoboldAI, text-generation-webui u. a.
+- KoboldCpp, Tabby, Ooba, OpenAI, OpenRouter, Claude, Mistral u. a. (README)
+- Wenn Ihnen eine gehostete Web-App wichtig ist, passt RisuAI direkter. Wenn Sie ein großes Community-Erweiterungs-Ökosystem wollen, prüfen Sie [SillyTavern](/de/local-llms/sillytavern-review). Beide sind kostenlos, quelloffen und liefern keine Modellgewichte mit; prüfen Sie vor der Entscheidung die a
+- Sie einen mobilfreundlichen Rollenspiel-Client auf dem Smartphone öffnen wollen, ohne einen eigenen Server zu betreiben
+- Sie eine bestimmte Backend-Anbindung wie KoboldCpp, Tabby oder llama.cpp brauchen, die [SillyTavern](/de/local-llms/sillytavern-review) dokumentiert und die Sie in RisuAI nicht finden
+- Sie einen weiteren quelloffenen Rollenspiel-Web-Client mit gehosteter Version vergleichen wollen — siehe [Agnai](/de/power-local-llm/agnai-review) (AGPL-3.0)
+- RisuAIs dokumentierte Backend-Verbindungen (OpenAI, Claude, Gemini, DeepInfra, Ollama, OpenRouter und selbst gehostete Server wie text-generation-webui) sind nicht identisch mit jedem Backend, das andere Rollenspiel-Clients unterstützen. Prüfen Sie das eigene README des Projekts auf die aktuelle, ge
+- Der Quellcode führt gehostete Anbieter wie OpenAI, Anthropics Claude, Googles Gemini, DeepInfra, OpenRouter, Mistral, Cohere und NovelAI auf, dazu Ollama (lokal oder Cloud), Kobold, Ooba (text-generation-webui), AI Horde und die Option Custom API für einen eigenen Endpunkt.
+- Beide sind kostenlose, quelloffene Rollenspiel-Frontends, die sich mit einem von Ihnen gewählten Backend verbinden. RisuAI bietet zusätzlich eine gehostete Web-App; SillyTavern ist nur selbst gehostet, hat ein mobilfreundliches Layout und ein großes Ökosystem an Erweiterungen von Drittanbietern. Sie
+- Das neueste Release ist v2026.10.295, veröffentlicht am 9. November 2026, laut [GitHub Releases](https://github.com/kwaroran/RisuAI/releases). Der letzte Push ins Repository erfolgte am 11. Dezember 2026.
+- Wie richte ich in RisuAI eine Custom API oder einen Reverse Proxy ein?
+- Öffnen Sie die Einstellungen, wählen Sie Chat Bot und als Modell **Custom API**. Füllen Sie dann URL, Key/Password, Request Model und Format aus. Lassen Sie Key/Password leer, wenn der Endpunkt keines hat. Nutzen Sie nur einen Proxy, dessen Betreiber Sie vertrauen, denn er erhält Ihre Prompts.
+- Kann RisuAI ein lokales Modell nutzen, zum Beispiel über Ollama?
+- Ja. Der Quellcode enthält die Option Ollama Local, in der Sie Ollama-URL und Modellnamen eintragen, und führt auch Kobold und Ooba auf. Diesen Server betreiben Sie selbst; zur Modellgröße siehe den [VRAM-Leitfaden](/de/local-llms/how-much-vram-local-llm).
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- RisuAI-Quellcode der Einstellungen
+- Felder für Modell, Custom API und Ollama, wie in der App definiert.
+- https://github.com/SillyTavern/SillyTavern#readme
+- Backend-Liste und mobilfreundliches Layout von SillyTavern.
+- Se connecte à des fournisseurs d\'API hébergés (OpenAI, Claude, Gemini, DeepInfra, OpenRouter) ou à un backend auto-hébergé comme Ollama / text-generation-webui — il ne fournit aucun poids de modèle
+- Connecter un modèle : Custom API, Ollama, proxy
+- C\'est un frontend, pas un fournisseur de modèle — se connecte à OpenAI, Claude, Gemini, DeepInfra et OpenRouter comme options hébergées, ou à un backend auto-hébergé comme Ollama ou text-generation-webui d\'oobabooga
+- Version actuelle v2026.10.295 (publiée le 9 novembre 2026) ; le dernier push dans le dépôt date du 11 décembre 2026, selon l\'[API GitHub](https://api.github.com/repos/kwaroran/RisuAI) et les [Releases](https://github.com/kwaroran/RisuAI/releases)
+- **Choisissez une voie : l\'application web hébergée n\'exige qu\'un navigateur, l\'application de bureau exige Windows, macOS ou Linux, et l\'auto-hébergement exige Docker ou Node.js 22.13+.** La dernière version est la v2026.10.295, publiée le 9 novembre 2026 (GitHub Releases) ; le dépôt a été mis 
+- 11 décembre 2026 (GitHub) ; aucun avertissement
+- Connecter un modèle dans RisuAI : Custom API, Ollama, proxy
+- **Choisissez le modèle dans les réglages Chat Bot de RisuAI : un fournisseur listé avec sa clé API, Ollama pour un modèle local, ou Custom API pour votre propre point d\'accès.** Les noms de champs viennent du [code source des réglages](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pa
+- Ouvrez les réglages, choisissez **Chat Bot** et restez sur l\'onglet **Model**. Définissez le **Model** principal et l\'**Auxiliary Model**, utilisé pour les images d\'émotion et les suggestions automatiques.
+- Pour un fournisseur hébergé, sélectionnez l\'un de ses modèles et saisissez la clé API obtenue auprès de lui.
+- Pour un modèle local, sélectionnez Ollama **Local**, puis renseignez **Ollama URL** et **Ollama Model**.
+- Pour votre propre point d\'accès ou un reverse proxy, sélectionnez **Custom API** et renseignez **URL**, **Key/Password**, **Request Model** et **Format** (OpenAI Compatible, OpenAI Response API, Anthropic Claude, Mistral, Google Cloud ou Cohere).
+- Ouvrez un personnage et envoyez un court message de test avant de commencer une longue conversation.
+- Ce que vous envoyez à un fournisseur hébergé ou au proxy d\'un tiers est traité sur ses serveurs ; avec un modèle sur votre propre machine, les prompts y restent. N\'utilisez un proxy que si vous faites confiance à son opérateur.
+- Comme RisuAI ne fournit aucun modèle, il n\'y a pas d\'« abonnement RisuAI » unique à évaluer — budgétisez selon le backend que vous prévoyez d\'utiliser, et vérifiez directement la page de tarification de ce fournisseur, car les tarifs changent indépendamment du cycle de release de RisuAI.
+- **RisuAI et [SillyTavern](/fr/local-llms/sillytavern-review) sont des frontends de jeu de rôle open source souvent comparés** : tous deux sont gratuits, se connectent à un backend de votre choix et reposent sur des mémoires de type Lorebook. Les différences les plus nettes sont la licence et l\'exis
+- Auto-hébergé (Node.js, Docker, Android via Termux) ; pas de web app du projet
+- Mise en page adaptée au mobile (README) ; votre propre serveur requis
+- OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama, KoboldAI, text-generation-webui, etc.
+- KoboldCpp, Tabby, Ooba, OpenAI, OpenRouter, Claude, Mistral, etc. (README)
+- Si une application web hébergée compte pour vous, RisuAI convient plus directement. Si vous voulez un vaste écosystème d\'extensions communautaires, évaluez [SillyTavern](/fr/local-llms/sillytavern-review). Les deux sont gratuits, open source et ne fournissent aucun poids de modèle ; vérifiez les ba
+- Vous voulez ouvrir sur un téléphone un client de jeu de rôle adapté au mobile sans gérer votre propre serveur
+- Vous avez besoin d\'une intégration précise, comme KoboldCpp, Tabby ou llama.cpp, que [SillyTavern](/fr/local-llms/sillytavern-review) documente et que vous ne trouvez pas dans RisuAI
+- Vous voulez comparer un autre client web de jeu de rôle open source avec une version hébergée — voir [Agnai](/fr/power-local-llm/agnai-review) (AGPL-3.0)
+- Les connexions backend documentées de RisuAI (OpenAI, Claude, Gemini, DeepInfra, Ollama, OpenRouter et serveurs auto-hébergés comme text-generation-webui) ne sont pas identiques à tous les backends pris en charge par d\'autres clients de jeu de rôle. Vérifiez le README propre du projet pour la liste
+- Le code source liste des fournisseurs hébergés comme OpenAI, Claude d\'Anthropic, Gemini de Google, DeepInfra, OpenRouter, Mistral, Cohere et NovelAI, ainsi qu\'Ollama (local ou cloud), Kobold, Ooba (text-generation-webui), AI Horde et une option Custom API pour votre propre point d\'accès.
+- Les deux sont des frontends de jeu de rôle gratuits et open source qui se connectent à un backend de votre choix. RisuAI ajoute une application web hébergée ; SillyTavern est uniquement auto-hébergé, propose une mise en page adaptée au mobile et un large écosystème d\'extensions tierces. Voir la [se
+- La dernière version est la v2026.10.295, publiée le 9 novembre 2026, selon les [Releases GitHub](https://github.com/kwaroran/RisuAI/releases). Le dernier push dans le dépôt date du 11 décembre 2026.
+- Comment configurer une API personnalisée ou un reverse proxy dans RisuAI ?
+- Ouvrez les réglages, choisissez Chat Bot et sélectionnez **Custom API** comme modèle. Renseignez ensuite URL, Key/Password, Request Model et Format. Laissez Key/Password vide si le point d\'accès n\'en a pas. N\'utilisez qu\'un proxy dont vous faites confiance à l\'opérateur, car il reçoit vos promp
+- RisuAI peut-il utiliser un modèle local, par exemple via Ollama ?
+- Oui. Le code source inclut une option Ollama Local où vous saisissez l\'URL Ollama et le nom du modèle, et liste aussi Kobold et Ooba. Vous exploitez ce serveur vous-même ; pour dimensionner le modèle, voir le [guide VRAM](/fr/local-llms/how-much-vram-local-llm).
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- Code source des réglages de RisuAI
+- Champs modèle, Custom API et Ollama tels que définis dans l\'application.
+- https://github.com/SillyTavern/SillyTavern#readme
+- Liste des backends et mise en page mobile de SillyTavern.
+- Se conecta a proveedores de API alojados (OpenAI, Claude, Gemini, DeepInfra, OpenRouter) o a un backend autoalojado como Ollama / text-generation-webui — no incluye pesos de modelo propios
+- Conectar un modelo: Custom API, Ollama, proxy
+- Es un frontend, no un proveedor de modelos — se conecta a OpenAI, Claude, Gemini, DeepInfra y OpenRouter como opciones alojadas, o a un backend autoalojado como Ollama o text-generation-webui de oobabooga
+- Versión actual v2026.10.295 (publicada el 9 de noviembre de 2026); el último push al repositorio fue el 11 de diciembre de 2026, según la [API de GitHub](https://api.github.com/repos/kwaroran/RisuAI) y los [Releases](https://github.com/kwaroran/RisuAI/releases)
+- **Elige una vía: la app web alojada solo necesita un navegador, la app de escritorio necesita Windows, macOS o Linux, y el autoalojamiento necesita Docker o Node.js 22.13+.** La última versión es la v2026.10.295, publicada el 9 de noviembre de 2026 (GitHub Releases); el repositorio se actualizó por 
+- 11 de diciembre de 2026 (GitHub); sin aviso
+- Conectar un modelo en RisuAI: Custom API, Ollama y proxy
+- **Elige el modelo en los ajustes Chat Bot de RisuAI: un proveedor de la lista con su clave API, Ollama para un modelo local o Custom API para tu propio endpoint.** Los nombres de los campos proceden del [código fuente de los ajustes](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages
+- Abre los ajustes, elige **Chat Bot** y quédate en la pestaña **Model**. Define el **Model** principal y el **Auxiliary Model**, que se usa para imágenes de emociones y sugerencias automáticas.
+- Para un proveedor alojado, selecciona uno de sus modelos e introduce la clave API que te haya dado.
+- Para un modelo local, selecciona Ollama **Local** y rellena **Ollama URL** y **Ollama Model**.
+- Para tu propio endpoint o un proxy inverso, selecciona **Custom API** y rellena **URL**, **Key/Password**, **Request Model** y **Format** (OpenAI Compatible, OpenAI Response API, Anthropic Claude, Mistral, Google Cloud o Cohere).
+- Abre un personaje y envía un mensaje corto de prueba antes de empezar un chat largo.
+- Lo que envías a un proveedor alojado o al proxy de otra persona se procesa en sus servidores; con un modelo en tu propio equipo, los prompts se quedan ahí. Usa un proxy solo si confías en quien lo gestiona.
+- Como RisuAI no incluye ningún modelo propio, no existe una única "suscripción de RisuAI" que evaluar — presupuesta según el backend que planees usar, y consulta directamente la página de precios de ese proveedor, ya que las tarifas cambian de forma independiente al ciclo de lanzamientos de RisuAI.
+- **RisuAI y [SillyTavern](/es/local-llms/sillytavern-review) son frontends de rol de código abierto que se comparan a menudo**: ambos son gratuitos, se conectan a un backend que tú eliges y se basan en memorias tipo Lorebook. Las diferencias más claras son la licencia y si existe una app web alojada.
+- Solo autoalojado (Node.js, Docker, Android con Termux); sin app web del proyecto
+- Diseño adaptado a móvil (README); necesita tu propio servidor
+- OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama, KoboldAI, text-generation-webui y más
+- KoboldCpp, Tabby, Ooba, OpenAI, OpenRouter, Claude, Mistral y más (README)
+- Si te importa tener una app web alojada, RisuAI encaja más directamente. Si quieres un gran ecosistema de extensiones de la comunidad, evalúa [SillyTavern](/es/local-llms/sillytavern-review). Ambos son gratuitos, de código abierto y no incluyen pesos de modelo; comprueba el soporte de backends en ca
+- Quieres abrir en el móvil un cliente de rol adaptado a pantallas pequeñas sin mantener tu propio servidor
+- Necesitas una integración concreta, como KoboldCpp, Tabby o llama.cpp, que [SillyTavern](/es/local-llms/sillytavern-review) documenta y que no encuentras en RisuAI
+- Quieres comparar otro cliente web de rol de código abierto con versión alojada — consulta [Agnai](/es/power-local-llm/agnai-review) (AGPL-3.0)
+- Las conexiones de backend documentadas de RisuAI (OpenAI, Claude, Gemini, DeepInfra, Ollama, OpenRouter y servidores autoalojados como text-generation-webui) no son idénticas a las de todos los backends compatibles con otros clientes de rol. Consulta el README propio del proyecto para la lista actua
+- El código fuente incluye proveedores alojados como OpenAI, Claude de Anthropic, Gemini de Google, DeepInfra, OpenRouter, Mistral, Cohere y NovelAI, además de Ollama (local o en la nube), Kobold, Ooba (text-generation-webui), AI Horde y la opción Custom API para tu propio endpoint.
+- Ambos son frontends de rol gratuitos y de código abierto que se conectan a un backend que tú eliges. RisuAI añade una app web alojada; SillyTavern es solo autoalojado, tiene un diseño adaptado a móvil y un amplio ecosistema de extensiones de terceros. Consulta la [sección de comparación](#risuai-vs-
+- La última versión es la v2026.10.295, publicada el 9 de noviembre de 2026, según los [Releases de GitHub](https://github.com/kwaroran/RisuAI/releases). El último push al repositorio fue el 11 de diciembre de 2026.
+- ¿Cómo configuro una API personalizada o un proxy inverso en RisuAI?
+- Abre los ajustes, elige Chat Bot y selecciona **Custom API** como modelo. Después rellena URL, Key/Password, Request Model y Format. Deja Key/Password vacío si el endpoint no tiene. Usa solo un proxy de cuyo operador te fíes, porque recibe tus prompts.
+- ¿Puede RisuAI usar un modelo local, por ejemplo con Ollama?
+- Sí. El código fuente incluye la opción Ollama Local, donde introduces la URL de Ollama y el nombre del modelo, y también lista Kobold y Ooba. Ese servidor lo ejecutas tú; para el tamaño del modelo consulta la [guía de VRAM](/es/local-llms/how-much-vram-local-llm).
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- Código fuente de ajustes de RisuAI
+- Campos de modelo, Custom API y Ollama tal como los define la app.
+- https://github.com/SillyTavern/SillyTavern#readme
+- Lista de backends y diseño adaptado a móvil de SillyTavern.
+- Conecta-se a provedores de API hospedados (OpenAI, Claude, Gemini, DeepInfra, OpenRouter) ou a um backend autogerenciado como o Ollama / text-generation-webui — não inclui pesos de modelo próprios
+- Conectar um modelo: Custom API, Ollama, proxy
+- É um frontend, não um provedor de modelo — conecta-se a OpenAI, Claude, Gemini, DeepInfra e OpenRouter como opções hospedadas, ou a um backend autogerenciado como o Ollama ou o text-generation-webui da oobabooga
+- Versão atual v2026.10.295 (publicada em 9 de novembro de 2026); o último push no repositório foi em 11 de dezembro de 2026, segundo a [API do GitHub](https://api.github.com/repos/kwaroran/RisuAI) e os [Releases](https://github.com/kwaroran/RisuAI/releases)
+- **Escolha um caminho: o app web hospedado só precisa de um navegador, o app desktop precisa de Windows, macOS ou Linux, e a auto-hospedagem precisa de Docker ou Node.js 22.13+.** A versão mais recente é a v2026.10.295, publicada em 9 de novembro de 2026 (GitHub Releases); o repositório foi atualizad
+- 11 de dezembro de 2026 (GitHub); sem aviso
+- Conectar um modelo no RisuAI: Custom API, Ollama e proxy
+- **Escolha o modelo nas configurações Chat Bot do RisuAI: um provedor da lista com a chave de API, Ollama para um modelo local ou Custom API para seu próprio endpoint.** Os nomes dos campos vêm do [código-fonte das configurações](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotS
+- Abra as configurações, escolha **Chat Bot** e fique na aba **Model**. Defina o **Model** principal e o **Auxiliary Model**, usado para imagens de emoção e sugestões automáticas.
+- Para um provedor hospedado, selecione um dos modelos dele e informe a chave de API que ele forneceu.
+- Para um modelo local, selecione Ollama **Local** e preencha **Ollama URL** e **Ollama Model**.
+- Para seu próprio endpoint ou um proxy reverso, selecione **Custom API** e preencha **URL**, **Key/Password**, **Request Model** e **Format** (OpenAI Compatible, OpenAI Response API, Anthropic Claude, Mistral, Google Cloud ou Cohere).
+- Abra um personagem e envie uma mensagem curta de teste antes de começar uma conversa longa.
+- O que você envia a um provedor hospedado ou ao proxy de outra pessoa é processado nos servidores dela; com um modelo no seu próprio computador, os prompts ficam nele. Use um proxy só se confiar em quem o opera.
+- Como o RisuAI não inclui nenhum modelo próprio, não existe uma única "assinatura do RisuAI" a avaliar — planeje o orçamento conforme o backend que pretende usar, e verifique diretamente a página de preços desse provedor, já que as taxas mudam independentemente do ciclo de lançamentos do RisuAI.
+- **RisuAI e [SillyTavern](/pt/local-llms/sillytavern-review) são frontends de roleplay open source muito comparados**: ambos são gratuitos, conectam-se a um backend à sua escolha e giram em torno de memórias no estilo Lorebook. As diferenças mais claras são a licença e a existência de um app web hosp
+- Só autogerenciado (Node.js, Docker, Android via Termux); sem app web do projeto
+- Layout adaptado para mobile (README); exige seu próprio servidor
+- OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama, KoboldAI, text-generation-webui e outros
+- KoboldCpp, Tabby, Ooba, OpenAI, OpenRouter, Claude, Mistral e outros (README)
+- Se um app web hospedado é importante para você, o RisuAI encaixa melhor. Se você quer um grande ecossistema de extensões da comunidade, avalie o [SillyTavern](/pt/local-llms/sillytavern-review). Ambos são gratuitos, open source e não trazem pesos de modelo; confira os backends suportados em cada rep
+- Você quer abrir no celular um cliente de roleplay adaptado a telas pequenas sem manter um servidor próprio
+- Você precisa de uma integração específica, como KoboldCpp, Tabby ou llama.cpp, que o [SillyTavern](/pt/local-llms/sillytavern-review) documenta e você não encontra no RisuAI
+- Você quer comparar outro cliente web de roleplay open source com versão hospedada — veja o [Agnai](/pt/power-local-llm/agnai-review) (AGPL-3.0)
+- As conexões de backend documentadas do RisuAI (OpenAI, Claude, Gemini, DeepInfra, Ollama, OpenRouter e servidores autogerenciados como o text-generation-webui) não são idênticas às de todos os backends suportados por outros clientes de roleplay. Verifique o próprio README do projeto para a lista atu
+- O código-fonte lista provedores hospedados como OpenAI, Claude da Anthropic, Gemini do Google, DeepInfra, OpenRouter, Mistral, Cohere e NovelAI, além de Ollama (local ou nuvem), Kobold, Ooba (text-generation-webui), AI Horde e a opção Custom API para o seu próprio endpoint.
+- Ambos são frontends de roleplay gratuitos e open source que se conectam a um backend à sua escolha. O RisuAI acrescenta um app web hospedado; o SillyTavern é apenas autogerenciado, tem layout adaptado para mobile e um amplo ecossistema de extensões de terceiros. Veja a [seção de comparação](#risuai-
+- O release mais recente é o v2026.10.295, publicado em 9 de novembro de 2026, segundo os [Releases do GitHub](https://github.com/kwaroran/RisuAI/releases). O último push no repositório foi em 11 de dezembro de 2026.
+- Como configuro uma API personalizada ou um proxy reverso no RisuAI?
+- Abra as configurações, escolha Chat Bot e selecione **Custom API** como modelo. Depois preencha URL, Key/Password, Request Model e Format. Deixe Key/Password em branco se o endpoint não tiver. Use apenas um proxy em cujo operador você confia, porque ele recebe seus prompts.
+- O RisuAI pode usar um modelo local, por exemplo com Ollama?
+- Sim. O código-fonte inclui a opção Ollama Local, em que você informa a URL do Ollama e o nome do modelo, e também lista Kobold e Ooba. Você mesmo executa esse servidor; para dimensionar o modelo, veja o [guia de VRAM](/pt/local-llms/how-much-vram-local-llm).
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- Código-fonte das configurações do RisuAI
+- Campos de modelo, Custom API e Ollama como definidos no app.
+- https://github.com/SillyTavern/SillyTavern#readme
+- Lista de backends e layout mobile do SillyTavern.
+- ホスト型APIプロバイダー(OpenAI、Claude、Gemini、DeepInfra、OpenRouter)、またはOllama / text-generation-webuiのようなセルフホスト型バックエンドに接続——独自のモデル重みは同梱しない
+- モデル接続:Custom API・Ollama・プロキシ
+- モデルプロバイダーではなくフロントエンドで、OpenAI、Claude、Gemini、DeepInfra、OpenRouterをホスト型オプションとして、またはOllamaやoobaboogaのtext-generation-webuiのようなセルフホスト型バックエンドに接続
+- 現在のバージョンはv2026.10.295(2026年11月9日公開)で、リポジトリへの最新のプッシュは2026年12月11日です([GitHub API](https://api.github.com/repos/kwaroran/RisuAI)と[Releases](https://github.com/kwaroran/RisuAI/releases)による)
+- **入手方法は1つ選びます。ホスト版ウェブアプリはブラウザだけ、デスクトップアプリはWindows・macOS・Linux、セルフホストはDockerまたはNode.js 22.13以上が必要です。** 最新リリースは2026年11月9日公開のv2026.10.295(GitHub Releases)で、リポジトリの最終更新は2026年12月11日です。プロジェクトは活発にメンテナンスされており、放置プロジェクトの警告は付いていません。
+- 2026年12月11日(GitHub)、放置警告なし
+- RisuAIでのモデル接続:Custom API、Ollama、プロキシ設定
+- **モデルはRisuAIのChat Bot設定で選びます。一覧のプロバイダーとAPIキー、ローカルモデル用のOllama、独自エンドポイント用のCustom APIのいずれかです。** 項目名は[設定画面のソースコード](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte)に基づきます。PromptQuorumはこれらの接続をテストしていません。
+- 設定を開いて**Chat Bot**を選び、**Model**タブでメインの**Model**と、感情画像や自動提案に使う**Auxiliary Model**を指定します。
+- ホスト型プロバイダーの場合は、そのモデルを選び、プロバイダーから取得したAPIキーを入力します。
+- ローカルモデルの場合はOllamaの**Local**を選び、**Ollama URL**と**Ollama Model**を入力します。
+- 独自エンドポイントやリバースプロキシの場合は**Custom API**を選び、**URL**、**Key/Password**、**Request Model**、**Format**(OpenAI Compatible、OpenAI Response API、Anthropic Claude、Mistral、Google Cloud、Cohere)を設定します。
+- キャラクターを開き、長い会話を始める前に短いテストメッセージを送ります。
+- ホスト型プロバイダーや他人のプロキシに送った内容は、そのサーバーで処理されます。自分のマシンのモデルを使えば、プロンプトはそのマシンに留まります。プロキシは運営者を信頼できる場合のみ使ってください。
+- **RisuAIと[SillyTavern](/ja/local-llms/sillytavern-review)は、よく比較されるオープンソースのロールプレイフロントエンドです。** どちらも無料で、選んだバックエンドに接続し、Lorebook型のメモリーを中心にしています。最も明確な違いはライセンス条件と、ホスト版ウェブアプリの有無です。
+- セルフホストのみ(Node.js、Docker、TermuxでAndroid)。公式ホスト版なし
+- モバイル対応レイアウト(README)。自分のサーバーが必要
+- OpenAI、Claude、Gemini、DeepInfra、OpenRouter、Ollama、KoboldAI、text-generation-webuiなど
+- KoboldCpp、Tabby、Ooba、OpenAI、OpenRouter、Claude、Mistralなど(README)
+- ホスト版ウェブアプリを重視するならRisuAIが合います。大きなコミュニティ拡張エコシステムを求めるなら[SillyTavern](/ja/local-llms/sillytavern-review)を検討してください。どちらも無料のオープンソースで、モデルの重みは同梱していません。決める前に各リポジトリで対応バックエンドを確認してください。
+- 自分でサーバーを運用せず、スマートフォンでモバイル対応のロールプレイクライアントを開きたい
+- KoboldCpp、Tabby、llama.cppなど特定のバックエンド連携が必要で、[SillyTavern](/ja/local-llms/sillytavern-review)には記載があるのにRisuAIに見当たらない
+- ホスト版のある別のオープンソース製ロールプレイWebクライアントと比較したい——[Agnai](/ja/power-local-llm/agnai-review)(AGPL-3.0)を参照
+- RisuAIの文書化されたバックエンド接続(OpenAI、Claude、Gemini、DeepInfra、Ollama、OpenRouter、およびtext-generation-webuiのようなセルフホスト型サーバー)は、他のロールプレイクライアントがサポートするすべてのバックエンドと同一ではありません。特定のバックエンドがサポートされていると想定する前に、プロジェクト自身のREADMEで現在の正確なリストを確認してください。
+- ソースコードには、OpenAI、AnthropicのClaude、GoogleのGemini、DeepInfra、OpenRouter、Mistral、Cohere、NovelAIなどのホスト型プロバイダーに加え、Ollama(ローカルまたはクラウド)、Kobold、Ooba(text-generation-webui)、AI Horde、独自エンドポイント用のCustom APIが記載されています。
+- どちらも、選んだバックエンドに接続する無料のオープンソース製ロールプレイフロントエンドです。RisuAIはホスト版ウェブアプリもあります。SillyTavernはセルフホストのみで、モバイル対応レイアウトと多くのサードパーティ拡張があります。詳しくは上の[比較セクション](#risuai-vs-sillytavern)をご覧ください。
+- 最新リリースはv2026.10.295で、[GitHub Releases](https://github.com/kwaroran/RisuAI/releases)によると2026年11月9日に公開されました。リポジトリへの最新のプッシュは2026年12月11日です。
+- RisuAIでCustom APIやリバースプロキシを設定するには?
+- 設定を開いてChat Botを選び、モデルに**Custom API**を指定します。続いてURL、Key/Password、Request Model、Formatを入力します。キーがないエンドポイントではKey/Passwordを空欄にします。プロキシはプロンプトを受け取るため、運営者を信頼できるものだけを使ってください。
+- RisuAIはOllamaなどのローカルモデルを使えますか?
+- はい。ソースコードにはOllamaのURLとモデル名を入力するOllama Localがあり、KoboldとOobaも記載されています。サーバーは自分で動かします。モデルサイズの目安は[VRAMガイド](/ja/local-llms/how-much-vram-local-llm)をご覧ください。
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- アプリで定義されたモデル、Custom API、Ollamaの項目。
+- https://github.com/SillyTavern/SillyTavern#readme
+- SillyTavernのバックエンド一覧とモバイル対応レイアウト。
+- 连接到托管API提供商(OpenAI、Claude、Gemini、DeepInfra、OpenRouter),或Ollama / text-generation-webui等自托管后端——它不附带任何自有模型权重
+- 连接模型：Custom API、Ollama、代理
+- 它是一个前端而非模型提供商——可连接OpenAI、Claude、Gemini、DeepInfra和OpenRouter作为托管选项,或连接Ollama或oobabooga的text-generation-webui等自托管后端
+- 当前版本为v2026.10.295(2026年11月9日发布);仓库最近一次推送是2026年12月11日,依据[GitHub API](https://api.github.com/repos/kwaroran/RisuAI)和[Releases](https://github.com/kwaroran/RisuAI/releases)
+- **三选一:托管网页应用只需浏览器,桌面应用需要 Windows、macOS 或 Linux,自托管需要 Docker 或 Node.js 22.13+。** 最新版本是 2026 年 11 月 9 日发布的 v2026.10.295(GitHub Releases);仓库最近一次更新在 2026 年 12 月 11 日,项目仍在积极维护,没有“疑似停更”警告。
+- 2026 年 12 月 11 日(GitHub);无停更警告
+- 在RisuAI中连接模型：Custom API、Ollama与代理设置
+- **在RisuAI的Chat Bot设置中选择模型：列表中的提供商加其API密钥、用于本地模型的Ollama，或用于自建端点的Custom API。** 字段名称来自[设置页源代码](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte)。PromptQuorum未测试过这些连接。
+- 打开设置，选择**Chat Bot**并停留在**Model**标签页。设置主模型**Model**，以及用于表情图片和自动建议的**Auxiliary Model**。
+- 使用托管提供商时，选择其某个模型，并填入从该提供商获得的API密钥。
+- 使用本地模型时，选择Ollama的**Local**，然后填写**Ollama URL**和**Ollama Model**。
+- 使用自建端点或反向代理时，选择**Custom API**，填写**URL**、**Key/Password**、**Request Model**和**Format**(OpenAI Compatible、OpenAI Response API、Anthropic Claude、Mistral、Google Cloud或Cohere)。
+- 打开一个角色，先发一条简短的测试消息，再开始长对话。
+- 发送给托管提供商或他人代理的内容会在对方服务器上处理；使用自己电脑上的模型时，提示词留在本机。只有信任运营者时才使用代理。
+- 由于RisuAI不附带任何自有模型,因此没有单一的"RisuAI订阅"可供评估——请根据你打算使用的后端做预算,并直接查看该提供商自己的定价页面,因为费率的变化与RisuAI自身的发布周期无关。
+- **RisuAI和[SillyTavern](/zh/local-llms/sillytavern-review)是常被比较的两款开源角色扮演前端**，两者都免费，都连接你自选的后端，并以Lorebook式记忆为核心。最明显的区别是许可证条款，以及是否提供托管网页应用。
+- 仅限自托管(Node.js、Docker、Termux安卓)；项目不提供网页版
+- OpenAI、Claude、Gemini、DeepInfra、OpenRouter、Ollama、KoboldAI、text-generation-webui等
+- KoboldCpp、Tabby、Ooba、OpenAI、OpenRouter、Claude、Mistral等(README)
+- 如果看重托管网页应用，RisuAI更直接；如果想要庞大的社区扩展生态，请评估[SillyTavern](/zh/local-llms/sillytavern-review)。两者都免费开源，均不附带模型权重；决定前请在各自仓库核对支持的后端。
+- 你想在手机上打开移动端友好的角色扮演客户端，而不用自己运行服务器
+- 你需要KoboldCpp、Tabby或llama.cpp等特定后端集成，[SillyTavern](/zh/local-llms/sillytavern-review)有记载而RisuAI中找不到
+- 你想比较另一款带托管版本的开源角色扮演网页客户端——请参阅[Agnai](/zh/power-local-llm/agnai-review)(AGPL-3.0)
+- RisuAI文档记载的后端连接(OpenAI、Claude、Gemini、DeepInfra、Ollama、OpenRouter以及text-generation-webui等自托管服务器)与其他角色扮演客户端支持的所有后端并不完全相同。在假设某个特定后端受支持之前,请查看项目自身的README以获取当前的准确列表。
+- 源代码列出的托管提供商包括OpenAI、Anthropic的Claude、Google的Gemini、DeepInfra、OpenRouter、Mistral、Cohere和NovelAI，另有Ollama(本地或云端)、Kobold、Ooba(text-generation-webui)、AI Horde，以及用于自建端点的Custom API选项。
+- 两者都是免费开源的角色扮演前端，都连接你自选的后端。RisuAI另有托管网页应用；SillyTavern只能自托管，具有移动端友好布局和丰富的第三方扩展生态。详见上方的[对比部分](#risuai-vs-sillytavern)。
+- 最新发布版是v2026.10.295,根据[GitHub Releases](https://github.com/kwaroran/RisuAI/releases)于2026年11月9日发布。仓库最近一次推送是2026年12月11日。
+- 打开设置，选择Chat Bot，将模型选为**Custom API**，然后填写URL、Key/Password、Request Model和Format。端点没有密钥时Key/Password留空。代理会收到你的提示词，只应使用你信任其运营者的代理。
+- RisuAI能使用本地模型吗，例如通过Ollama？
+- 可以。源代码包含Ollama Local选项，需填写Ollama URL和模型名称，也列出了Kobold和Ooba。服务器由你自己运行；模型大小可参考[VRAM指南](/zh/local-llms/how-much-vram-local-llm)。
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- 应用中定义的模型、Custom API和Ollama字段。
+- https://github.com/SillyTavern/SillyTavern#readme
+- SillyTavern的后端列表与移动端友好布局。
+- يتصل بمزوّدي واجهة برمجة تطبيقات مستضافين (OpenAI، وClaude، وGemini، وDeepInfra، وOpenRouter) أو بخلفية مستضافة ذاتيًا مثل Ollama / text-generation-webui — لا يأتي بأوزان نماذج خاصة به
+- ربط نموذج: Custom API وOllama والوكيل
+- إنه واجهة أمامية وليس مزوّد نموذج — يتصل بـ OpenAI وClaude وGemini وDeepInfra وOpenRouter كخيارات مستضافة، أو بخلفية مستضافة ذاتيًا مثل Ollama أو text-generation-webui من oobabooga
+- الإصدار الحالي v2026.10.295 (نُشر في 9 نوفمبر 2026)؛ وآخر دفعة (push) إلى المستودع كانت في 11 ديسمبر 2026، وفقًا لـ[واجهة برمجة تطبيقات GitHub](https://api.github.com/repos/kwaroran/RisuAI) و[Releases](https://github.com/kwaroran/RisuAI/releases)
+- **اختر طريقة واحدة: تطبيق الويب المستضاف يحتاج متصفحاً فقط، وتطبيق سطح المكتب يحتاج Windows أو macOS أو Linux، والاستضافة الذاتية تحتاج Docker أو Node.js 22.13+.** أحدث إصدار هو v2026.10.295 الصادر في 9 نوفمبر 2026 (GitHub Releases)؛ وآخر تحديث للمستودع كان في 11 ديسمبر 2026، فالمشروع يُصان بنشاط ول
+- 11 ديسمبر 2026 (GitHub)؛ بلا تحذير
+- ربط نموذج في RisuAI: إعدادات Custom API وOllama والوكيل
+- **تختار النموذج من إعدادات Chat Bot في RisuAI: مزوّدًا من القائمة مع مفتاح API، أو Ollama لنموذج محلي، أو Custom API لنقطة اتصالك الخاصة.** أسماء الحقول مأخوذة من [الشيفرة المصدرية للإعدادات](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte). لم تختبر PromptQuoru
+- افتح الإعدادات واختر **Chat Bot** وابقَ في تبويب **Model**. حدّد النموذج الرئيسي **Model** والنموذج المساعد **Auxiliary Model** المستخدم لصور المشاعر والاقتراحات التلقائية.
+- لمزوّد مستضاف، اختر أحد نماذجه وأدخل مفتاح API الذي حصلت عليه منه.
+- لنموذج محلي، اختر Ollama ثم **Local**، واملأ **Ollama URL** و**Ollama Model**.
+- لنقطة اتصالك الخاصة أو وكيل عكسي، اختر **Custom API** واملأ **URL** و**Key/Password** و**Request Model** و**Format** (OpenAI Compatible أو OpenAI Response API أو Anthropic Claude أو Mistral أو Google Cloud أو Cohere).
+- افتح شخصية وأرسل رسالة اختبار قصيرة قبل بدء محادثة طويلة.
+- ما ترسله إلى مزوّد مستضاف أو إلى وكيل شخص آخر يُعالَج على خوادمه؛ أما مع نموذج على جهازك فتبقى المطالبات عليه. لا تستخدم وكيلًا إلا إذا كنت تثق بمشغّله.
+- نظرًا لأن RisuAI لا يأتي بنموذج خاص به، فلا يوجد "اشتراك RisuAI" واحد لتقييمه — ضع ميزانية بناءً على الخلفية التي تخطط لاستخدامها، وتحقق مباشرة من صفحة أسعار ذلك المزوّد، لأن الأسعار تتغير بشكل مستقل عن دورة إصدارات RisuAI نفسها.
+- **يُقارَن كثيرًا بين RisuAI و[SillyTavern](/ar/local-llms/sillytavern-review)، وهما واجهتا لعب أدوار مفتوحتا المصدر**؛ فكلاهما مجاني ويتصل بخلفية تختارها ويعتمد على ذاكرة من نوع Lorebook. أوضح الفروق هي شروط الترخيص ووجود تطبيق ويب مستضاف.
+- استضافة ذاتية فقط (Node.js وDocker وTermux على Android)؛ لا تطبيق ويب من المشروع
+- تخطيط ملائم للمحمول (README)؛ يتطلب خادمك الخاص
+- OpenAI وClaude وGemini وDeepInfra وOpenRouter وOllama وKoboldAI وtext-generation-webui وغيرها
+- KoboldCpp وTabby وOoba وOpenAI وOpenRouter وClaude وMistral وغيرها (README)
+- إذا كان تطبيق الويب المستضاف مهمًا لك فإن RisuAI أنسب مباشرة. وإذا أردت منظومة إضافات مجتمعية كبيرة فقيّم [SillyTavern](/ar/local-llms/sillytavern-review). كلاهما مجاني ومفتوح المصدر ولا يأتي بأوزان نماذج؛ تحقق من الخلفيات المدعومة في كل مستودع قبل القرار.
+- تريد فتح عميل لعب أدوار ملائم للمحمول على هاتفك دون تشغيل خادم خاص
+- تحتاج إلى تكامل محدد مع خلفية مثل KoboldCpp أو Tabby أو llama.cpp يوثّقه [SillyTavern](/ar/local-llms/sillytavern-review) ولا تجده في RisuAI
+- تريد مقارنة عميل ويب آخر مفتوح المصدر للعب الأدوار له نسخة مستضافة — راجع [Agnai](/ar/power-local-llm/agnai-review) (AGPL-3.0)
+- اتصالات الخلفية الموثقة لـ RisuAI (OpenAI وClaude وGemini وDeepInfra وOllama وOpenRouter وخوادم مستضافة ذاتيًا مثل text-generation-webui) ليست مطابقة لكل خلفية تدعمها عملاء لعب الأدوار الأخرى. تحقق من ملف README الخاص بالمشروع للحصول على القائمة الحالية والدقيقة قبل افتراض دعم خلفية معينة.
+- تسرد الشيفرة المصدرية مزوّدين مستضافين منهم OpenAI وClaude من Anthropic وGemini من Google وDeepInfra وOpenRouter وMistral وCohere وNovelAI، إضافةً إلى Ollama (محليًا أو سحابيًا) وKobold وOoba (text-generation-webui) وAI Horde وخيار Custom API لنقطة اتصالك الخاصة.
+- كلاهما واجهة لعب أدوار مجانية ومفتوحة المصدر تتصل بخلفية تختارها. يضيف RisuAI تطبيق ويب مستضافًا؛ أما SillyTavern فيُستضاف ذاتيًا فقط، وله تخطيط ملائم للمحمول ومنظومة واسعة من إضافات الطرف الثالث. راجع [قسم المقارنة](#risuai-vs-sillytavern) أعلاه.
+- أحدث إصدار هو v2026.10.295، نُشر في 9 نوفمبر 2026 وفقًا لـ[GitHub Releases](https://github.com/kwaroran/RisuAI/releases). وآخر دفعة (push) إلى المستودع كانت في 11 ديسمبر 2026.
+- كيف أضبط واجهة API مخصصة أو وكيلًا عكسيًا في RisuAI؟
+- افتح الإعدادات واختر Chat Bot ثم حدّد **Custom API** نموذجًا. بعد ذلك املأ URL وKey/Password وRequest Model وFormat. اترك Key/Password فارغًا إن لم يكن لنقطة الاتصال مفتاح. استخدم فقط وكيلًا تثق بمشغّله لأنه يستقبل مطالباتك.
+- هل يستطيع RisuAI استخدام نموذج محلي، مثلًا عبر Ollama؟
+- نعم. تتضمن الشيفرة المصدرية خيار Ollama Local الذي تُدخل فيه عنوان Ollama واسم النموذج، وتسرد أيضًا Kobold وOoba. أنت من يشغّل هذا الخادم؛ ولتقدير حجم النموذج راجع [دليل VRAM](/ar/local-llms/how-much-vram-local-llm).
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- الشيفرة المصدرية لإعدادات RisuAI
+- حقول النموذج وCustom API وOllama كما يعرّفها التطبيق.
+- https://github.com/SillyTavern/SillyTavern#readme
+- ملف README لـ SillyTavern
+- قائمة الخلفيات والتخطيط الملائم للمحمول في SillyTavern.
+- 호스팅 API 제공업체(OpenAI, Claude, Gemini, DeepInfra, OpenRouter) 또는 Ollama / text-generation-webui 같은 자체 호스팅 백엔드에 연결 — 자체 모델 가중치는 포함하지 않음
+- 모델 연결: Custom API, Ollama, 프록시
+- 모델 제공업체가 아닌 프런트엔드로, 호스팅 옵션으로 OpenAI, Claude, Gemini, DeepInfra, OpenRouter에 연결되거나 Ollama나 oobabooga의 text-generation-webui 같은 자체 호스팅 백엔드에 연결됨
+- 현재 버전은 v2026.10.295(2026년 11월 9일 게시)이며, 저장소의 마지막 푸시는 2026년 12월 11일입니다([GitHub API](https://api.github.com/repos/kwaroran/RisuAI) 및 [Releases](https://github.com/kwaroran/RisuAI/releases) 기준)
+- **방법은 하나만 고르면 됩니다. 호스팅 웹 앱은 브라우저만, 데스크톱 앱은 Windows·macOS·Linux가, 자체 호스팅은 Docker 또는 Node.js 22.13+가 필요합니다.** 최신 릴리스는 2026년 11월 9일에 공개된 v2026.10.295이며(GitHub Releases), 저장소의 마지막 업데이트는 2026년 12월 11일이므로 프로젝트는 활발히 유지보수되고 있으며 방치 프로젝트 경고는 없습니다.
+- 2026년 12월 11일(GitHub); 방치 경고 없음
+- RisuAI에서 모델 연결하기: Custom API, Ollama, 프록시 설정
+- **모델은 RisuAI의 Chat Bot 설정에서 고릅니다. 목록의 제공업체와 API 키, 로컬 모델용 Ollama, 직접 만든 엔드포인트용 Custom API 중 하나를 선택합니다.** 항목 이름은 [설정 화면 소스 코드](https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte)를 따랐습니다. PromptQuorum은 이 연결들을 테스트하지 않았습니다.
+- 설정을 열고 **Chat Bot**을 선택한 뒤 **Model** 탭에서 주 모델 **Model**과, 감정 이미지 및 자동 제안에 쓰이는 **Auxiliary Model**을 지정합니다.
+- 호스팅 제공업체를 쓰려면 해당 모델을 고르고 그 업체에서 발급받은 API 키를 입력합니다.
+- 로컬 모델은 Ollama **Local**을 선택한 다음 **Ollama URL**과 **Ollama Model**을 입력합니다.
+- 직접 만든 엔드포인트나 리버스 프록시는 **Custom API**를 선택하고 **URL**, **Key/Password**, **Request Model**, **Format**(OpenAI Compatible, OpenAI Response API, Anthropic Claude, Mistral, Google Cloud, Cohere)을 입력합니다.
+- 긴 대화를 시작하기 전에 캐릭터를 열고 짧은 테스트 메시지를 보냅니다.
+- 호스팅 제공업체나 다른 사람의 프록시로 보낸 내용은 해당 서버에서 처리됩니다. 자신의 컴퓨터에 있는 모델을 쓰면 프롬프트가 그 컴퓨터에 남습니다. 운영자를 신뢰할 수 있는 프록시만 사용하십시오.
+- RisuAI는 자체 모델을 포함하지 않으므로, 평가할 단일 "RisuAI 구독"은 존재하지 않습니다 — 사용하려는 백엔드에 맞춰 예산을 세우고, 요금이 RisuAI 자체 릴리스 주기와 무관하게 변동하므로 해당 제공업체의 가격 페이지를 직접 확인하세요.
+- **RisuAI와 [SillyTavern](/ko/local-llms/sillytavern-review)은 자주 비교되는 오픈소스 롤플레이 프런트엔드입니다.** 둘 다 무료이고, 사용자가 고른 백엔드에 연결되며, Lorebook 방식의 메모리를 중심으로 합니다. 가장 뚜렷한 차이는 라이선스 조건과 호스팅 웹 앱의 유무입니다.
+- 자체 호스팅만 가능(Node.js, Docker, Termux 안드로이드), 공식 웹 앱 없음
+- 모바일 친화 레이아웃(README), 자체 서버 필요
+- OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama, KoboldAI, text-generation-webui 등
+- KoboldCpp, Tabby, Ooba, OpenAI, OpenRouter, Claude, Mistral 등(README)
+- 호스팅 웹 앱이 중요하다면 RisuAI가 더 잘 맞습니다. 큰 커뮤니티 확장 생태계를 원한다면 [SillyTavern](/ko/local-llms/sillytavern-review)을 검토하십시오. 둘 다 무료 오픈소스이며 모델 가중치를 포함하지 않습니다. 결정하기 전에 각 저장소에서 지원 백엔드를 확인하십시오.
+- 자체 서버를 운영하지 않고 휴대전화에서 모바일 친화적인 롤플레이 클라이언트를 열고 싶은 경우
+- KoboldCpp, Tabby, llama.cpp 같은 특정 백엔드 연동이 필요하고, [SillyTavern](/ko/local-llms/sillytavern-review)에는 문서화되어 있으나 RisuAI에서는 찾을 수 없는 경우
+- 호스팅 버전이 있는 다른 오픈소스 롤플레이 웹 클라이언트를 비교하고 싶은 경우 — [Agnai](/ko/power-local-llm/agnai-review)(AGPL-3.0)를 참고하십시오
+- RisuAI의 문서화된 백엔드 연결(OpenAI, Claude, Gemini, DeepInfra, Ollama, OpenRouter, 그리고 text-generation-webui 같은 자체 호스팅 서버)은 다른 롤플레이 클라이언트가 지원하는 모든 백엔드와 동일하지 않습니다. 특정 백엔드가 지원된다고 가정하기 전에 프로젝트 자체 README에서 현재의 정확한 목록을 확인하세요.
+- 소스 코드에는 OpenAI, Anthropic의 Claude, Google의 Gemini, DeepInfra, OpenRouter, Mistral, Cohere, NovelAI 같은 호스팅 제공업체와 함께 Ollama(로컬 또는 클라우드), Kobold, Ooba(text-generation-webui), AI Horde, 직접 만든 엔드포인트용 Custom API 옵션이 있습니다.
+- 둘 다 사용자가 고른 백엔드에 연결되는 무료 오픈소스 롤플레이 프런트엔드입니다. RisuAI는 호스팅 웹 앱을 추가로 제공합니다. SillyTavern은 자체 호스팅만 가능하며 모바일 친화 레이아웃과 다양한 서드파티 확장 생태계가 있습니다. 위의 [비교 섹션](#risuai-vs-sillytavern)을 참고하십시오.
+- 최신 릴리스는 v2026.10.295이며, [GitHub Releases](https://github.com/kwaroran/RisuAI/releases)에 따르면 2026년 11월 9일에 게시되었습니다. 저장소의 마지막 푸시는 2026년 12월 11일입니다.
+- RisuAI에서 커스텀 API나 리버스 프록시는 어떻게 설정하나요?
+- 설정을 열어 Chat Bot을 선택하고 모델로 **Custom API**를 지정합니다. 그런 다음 URL, Key/Password, Request Model, Format을 입력합니다. 키가 없는 엔드포인트라면 Key/Password를 비워 둡니다. 프록시는 프롬프트를 전달받으므로 운영자를 신뢰할 수 있는 것만 사용하십시오.
+- RisuAI에서 Ollama 같은 로컬 모델을 사용할 수 있나요?
+- 네. 소스 코드에는 Ollama URL과 모델 이름을 입력하는 Ollama Local 옵션이 있으며 Kobold와 Ooba도 포함되어 있습니다. 서버는 직접 실행해야 합니다. 모델 크기는 [VRAM 가이드](/ko/local-llms/how-much-vram-local-llm)를 참고하십시오.
+- https://github.com/kwaroran/RisuAI/blob/main/src/lib/Setting/Pages/BotSettings.svelte
+- 앱에 정의된 모델, Custom API, Ollama 항목입니다.
+- https://github.com/SillyTavern/SillyTavern#readme
+- SillyTavern의 백엔드 목록과 모바일 친화 레이아웃입니다.

@@ -9,8 +9,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-en.webp',
@@ -50,10 +50,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Created by Georgi Gerganov, first published in 2022 as a C/C++ port of OpenAI Whisper; now maintained under the ggml-org organization on GitHub.',
           'MIT-licensed, free, no paid tier, no account required.',
           'Runs on CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO, and more — no Python runtime needed.',
-          'Latest stable release: v1.9.5 (October 6, 2026); the repository\'s latest activity was on November 13, 2026, per the project\'s GitHub pages.',
+          'Latest stable release: v1.9.6 (November 23, 2026); the repository\'s latest activity was on December 11, 2026, per the project\'s GitHub pages.',
           'Best fit: embedded devices, Apple Silicon, and any deployment where a single self-contained binary beats a Python environment.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Runs on CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO, AMD ROCm, and Ascend NPU backends.',
           'No Python runtime required — it builds from C/C++ source with CMake; Python bindings exist as separate community projects.',
           'Supports real-time microphone transcription via its stream example, in addition to batch file transcription.',
-          'Latest stable release: v1.9.5, published October 6, 2026.',
+          'Latest stable release: v1.9.6, published November 23, 2026.',
           'Memory per model (README, developer-reported): about 273 MB for tiny, 388 MB for base, 852 MB for small, 2.1 GB for medium and 3.9 GB for large; a GPU is optional.',
         ],
         callouts: [
@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Use the official sources.',
-            whyItMatters: 'Source code: [ggml-org/whisper.cpp on GitHub](https://github.com/ggml-org/whisper.cpp) (versions: [releases page](https://github.com/ggml-org/whisper.cpp/releases)). The v1.9.5 release page lists no prebuilt binaries, so you build from source. Models: [GGML files on Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); the `download-ggml-model.sh` script in the repository fetches them for you.',
+            whyItMatters: 'Source code: [ggml-org/whisper.cpp on GitHub](https://github.com/ggml-org/whisper.cpp) (versions: [releases page](https://github.com/ggml-org/whisper.cpp/releases)). The v1.9.6 release page lists no files and links a nightly build, [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), which GitHub marks as a pre-release and which carries Windows and Ubuntu binaries; the steps below build from source. Models: [GGML files on Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); the `download-ggml-model.sh` script in the repository fetches them for you.',
           },
           {
             title: 'Clone the repository.',
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Build the project.',
-            whyItMatters: 'Run `cmake -B build` followed by `cmake --build build -j --config Release`. This compiles the CLI binaries (`whisper-cli`, `whisper-stream`, and others) into the `build/bin/` directory. No Python installation is required for this step.',
+            whyItMatters: 'Run `cmake -B build` followed by `cmake --build build -j --config Release`. This compiles the CLI binaries (`whisper-cli` and others) into the `build/bin/` directory. No Python installation is required for this step.',
           },
           {
             title: 'Transcribe a sample file.',
@@ -176,7 +176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(Optional) Try real-time transcription.',
-            whyItMatters: 'Build the streaming example and run `./build/bin/whisper-stream -m models/ggml-base.en.bin` to transcribe live microphone audio continuously instead of a fixed file.',
+            whyItMatters: 'The `whisper-stream` example needs the SDL2 library (for example `brew install sdl2` or `sudo apt-get install libsdl2-dev`). Build with `cmake -B build -DWHISPER_SDL2=ON` and `cmake --build build --config Release`, then run `./build/bin/whisper-stream -m models/ggml-base.en.bin` to transcribe live microphone audio.',
           },
         ],
       },
@@ -196,6 +196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Quantized models trade a little accuracy for less memory.** The README shows `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0`; it gives no memory figures for quantized files, so none are quoted here.',
+          '**large-v3-turbo:** the download script also offers this model. The project\'s [models README](https://github.com/ggml-org/whisper.cpp/tree/master/models) lists 1.5 GiB on disk, or 547 MiB for the `q5_0` quantized file; it gives no memory figure.',
           '**Apple Silicon:** the README says the Core ML encoder is "more than x3 faster" than CPU-only execution (developer-reported), and that plain inference otherwise runs on the GPU through Metal. Core ML needs an extra build flag and Python packages. We found no published large-v3 benchmark for Apple chips, so we quote no real-time factor.',
           '**NVIDIA GPU:** in a third-party test of large-v3 on an RTX 4070 Ti, the CUDA build ran at about 15x real-time (third-party figure, quoted in our [comparison](/power-local-llm/local-whisper-stt-comparison); not measured by PromptQuorum).',
           '**CPU only:** the README states no minimum CPU and gives no speed figures. Speed depends on your processor and the model, so time a few minutes of your own audio with tiny or base first.',
@@ -218,12 +219,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # Pick a specific GPU device (multi-GPU machines)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # Real-time transcription from the default microphone
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: 'Flags shown here (`-m` model path, `-f` input file, `-osrt` SRT output, `-tr` translate to English, `-g`/`--gpu-device` GPU selection, `-t` thread count) are documented in the project\'s own `--help` output and README. Always run `./build/bin/whisper-cli --help` to confirm the current flag set for the version you have installed, since CLI options can change between releases.',
+        note: 'Flags shown here (`-m` model path, `-f` input file, `-osrt` SRT output, `-tr` translate to English, `-dev`/`--device` GPU selection, `-t` thread count) are documented in the project\'s own `--help` output and README. Always run `./build/bin/whisper-cli --help` to confirm the current flag set for the version you have installed, since CLI options can change between releases.',
         items: [
           '**pywhispercpp** provides Python bindings for whisper.cpp for teams that want the Metal/CUDA acceleration but still prefer to call it from Python code rather than shelling out to the CLI binary.',
           '**whisper.cpp also ships a small local HTTP server example** (`whisper-server`) for teams that want to send audio over HTTP instead of invoking the CLI per file — useful for wiring whisper.cpp into an existing service without a Python dependency.',
@@ -251,7 +252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cpp is a transcription runtime, not a full conversational-AI or speaker-diarization product. It is the wrong tool for the following situations:',
         ],
         items: [
-          '**Speaker diarization ("who said what").** whisper.cpp transcribes what was said but does not natively separate or label different speakers in a multi-person recording. Diarization requires a separate model or pipeline (for example, pairing whisper.cpp\'s transcript with a diarization tool) layered on top.',
+          '**Full speaker diarization ("who said what").** whisper.cpp has two limited options: `--diarize` for stereo audio, and experimental tinydiarize (`-tdrz`, needs a `-tdrz` model such as `small.en-tdrz`), which marks speaker turns. It does not identify named speakers, so multi-person recordings usually need a separate diarization tool.',
           '**Sub-100-millisecond streaming latency at scale.** The built-in `whisper-stream` example works well for a single live microphone on one machine, but whisper.cpp is not a purpose-built, horizontally scaled streaming ASR service the way a dedicated real-time speech API is designed to be for many concurrent users.',
           '**Zero setup for non-technical users.** whisper.cpp is a command-line tool that most people build from source — the project\'s README documents a CMake build, and we did not find a graphical installer or app-store listing aimed at non-developers on the official repository. Users who want a point-and-click transcription app should look at a GUI application built on top of whisper.cpp, or a hosted transcription service, instead.',
           '**Squeezing the last bit of NVIDIA GPU throughput on a Python-first pipeline.** In a third-party test ([x2q.net](https://www.x2q.net/post/whisper-backend-shootout/); RTX 4070 Ti, large-v3), faster-whisper ran at about 23x real-time versus about 15x for whisper.cpp\'s CUDA path (our [comparison](/power-local-llm/local-whisper-stt-comparison) discusses it; we did not run these measurements ourselves) — if your deployment is already a Python service on an NVIDIA GPU, faster-whisper is often the better fit.',
@@ -319,15 +320,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Who maintains whisper.cpp today?',
-            a: 'The project is maintained under the ggml-org GitHub organization, founded by original creator Georgi Gerganov, with contributions from hundreds of community developers. It remains actively released: v1.9.5 was published October 6, 2026, and the repository\'s latest activity was November 13, 2026.',
+            a: 'The project is maintained under the ggml-org GitHub organization, founded by original creator Georgi Gerganov, with contributions from hundreds of community developers. It remains actively released: v1.9.6 was published November 23, 2026, and the repository\'s latest activity was December 11, 2026.',
           },
           {
             q: 'Does whisper.cpp separate different speakers in a recording?',
-            a: 'Not natively. whisper.cpp transcribes speech to text but does not perform speaker diarization on its own. For "who said what," pair it with a dedicated diarization tool or use WhisperX, which adds diarization on top of Whisper transcripts.',
+            a: 'Only in a limited way. `--diarize` works with stereo audio, and the experimental tinydiarize option (`-tdrz`) marks speaker turns with a matching model. It does not identify named speakers. For "who said what," pair it with a dedicated diarization tool or use WhisperX.',
           },
           {
             q: 'Is whisper.cpp safe to download?',
             a: 'Get it only from the official repository, [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp), and its [releases page](https://github.com/ggml-org/whisper.cpp/releases); avoid repackaged installers and unofficial mirrors. The code is open source (MIT), so you can read it and build it yourself, and you should verify the source or any published checksums before running downloaded files. We have not audited the code, and no download can be guaranteed safe.',
+          },
+          {
+            q: 'What is the latest version of whisper.cpp?',
+            a: 'v1.9.6, published November 23, 2026. Its notes list a version bump, a ggml sync and a fix for the CLI\'s word-highlight (`-owts`) output, among other changes. v1.9.5 (October 6, 2026) was a maintenance release that updated to ggml v0.26.0. See the [releases page](https://github.com/ggml-org/whisper.cpp/releases) before upgrading.',
           },
           {
             q: 'What changed in whisper.cpp v1.9.4 and v1.9.5?',
@@ -336,6 +341,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'How much RAM does whisper.cpp need?',
             a: 'About 273 MB for the tiny model, 388 MB for base, 852 MB for small, 2.1 GB for medium and 3.9 GB for large, according to the whisper.cpp README (developer-reported). The files on disk are 75 MiB, 142 MiB, 466 MiB, 1.5 GiB and 2.9 GiB. Real usage varies with the backend and build flags.',
+          },
+          {
+            q: 'Where can I download whisper.cpp for Windows or Linux?',
+            a: 'Use the official GitHub repository. The nightly build [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), linked from the v1.9.6 release notes and marked as a pre-release, carries Windows zips such as `whisper-bin-x64.zip` (plus CUDA, BLAS and Arm variants) and Ubuntu x64 and Arm archives. You can also build from source with CMake. PromptQuorum has not tested these binaries.',
+          },
+          {
+            q: 'Does whisper.cpp have an OpenAI-compatible server?',
+            a: '`whisper-server` serves `/inference` by default and accepts `response_format` values such as `json` and `verbose_json`. The `--inference-path` option lets you set the path to `/v1/audio/transcriptions`. Do not assume full OpenAI API compatibility; check the [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) and test your client. Add `--convert` (needs FFmpeg) to accept non-WAV files.',
           },
         ],
       },
@@ -350,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[whisper.cpp on GitHub](https://github.com/ggml-org/whisper.cpp) — official repository: README, install instructions, license, and release history.',
-          '[whisper.cpp releases](https://github.com/ggml-org/whisper.cpp/releases) — version history, including v1.9.5 (October 6, 2026).',
+          '[whisper.cpp releases](https://github.com/ggml-org/whisper.cpp/releases) — version history, including v1.9.6 (November 23, 2026).',
           '[whisper.cpp LICENSE](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) — MIT license text.',
           '[OpenAI Whisper announcement](https://openai.com/index/whisper/) — original 2022 release of the Whisper model.',
         ],
@@ -376,14 +389,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/whisper-cpp-review',
       inLanguage: 'en',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: 'Developers evaluating local, offline speech-to-text tools' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: 'Speech-to-text' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -403,8 +416,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-de.webp',
@@ -444,10 +457,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Entwickelt von Georgi Gerganov, erstmals 2022 als C/C++-Port von OpenAI Whisper veröffentlicht; heute unter der ggml-org-Organisation auf GitHub gepflegt.',
           'MIT-lizenziert, kostenlos, keine kostenpflichtige Stufe, kein Konto erforderlich.',
           'Läuft auf CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO und mehr — keine Python-Laufzeitumgebung nötig.',
-          'Aktuelle stabile Version: v1.9.5 (6. Oktober 2026); die letzte Aktivität im Repository war am 13. November 2026, laut den GitHub-Seiten des Projekts.',
+          'Aktuelle stabile Version: v1.9.6 (23. November 2026); die letzte Aktivität im Repository war am 11. Dezember 2026, laut den GitHub-Seiten des Projekts.',
           'Am besten geeignet für: eingebettete Geräte, Apple Silicon und jede Bereitstellung, bei der ein einzelnes eigenständiges Binary besser ist als eine Python-Umgebung.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -486,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Läuft auf CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO, AMD ROCm und Ascend-NPU-Backends.',
           'Keine Python-Laufzeit nötig – es wird mit CMake aus C/C++-Quellcode gebaut; Python-Bindings gibt es als separate Community-Projekte.',
           'Unterstützt Echtzeit-Mikrofontranskription über das Stream-Beispiel, zusätzlich zur Batch-Transkription von Dateien.',
-          'Aktuelle stabile Version: v1.9.5, veröffentlicht am 6. Oktober 2026.',
+          'Aktuelle stabile Version: v1.9.6, veröffentlicht am 23. November 2026.',
           'Speicherbedarf pro Modell (README, Herstellerangabe): etwa 273 MB für tiny, 388 MB für base, 852 MB für small, 2,1 GB für medium und 3,9 GB für large; eine GPU ist optional.',
         ],
         callouts: [
@@ -534,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Offizielle Quellen nutzen.',
-            whyItMatters: 'Quellcode: [ggml-org/whisper.cpp auf GitHub](https://github.com/ggml-org/whisper.cpp) (Versionen: [Releases-Seite](https://github.com/ggml-org/whisper.cpp/releases)). Die Release-Seite von v1.9.5 listet keine vorkompilierten Binärdateien, daher bauen Sie aus dem Quellcode. Modelle: [GGML-Dateien auf Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); das Skript `download-ggml-model.sh` im Repository lädt sie für Sie herunter.',
+            whyItMatters: 'Quellcode: [ggml-org/whisper.cpp auf GitHub](https://github.com/ggml-org/whisper.cpp) (Versionen: [Releases-Seite](https://github.com/ggml-org/whisper.cpp/releases)). Die Release-Seite von v1.9.6 listet keine Dateien und verlinkt den Nightly-Build [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), den GitHub als Vorabversion kennzeichnet und der Binärdateien für Windows und Ubuntu enthält; die folgenden Schritte bauen aus dem Quellcode. Modelle: [GGML-Dateien auf Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); das Skript `download-ggml-model.sh` im Repository lädt sie für Sie herunter.',
           },
           {
             title: 'Repository klonen.',
@@ -546,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Das Projekt bauen.',
-            whyItMatters: 'Führen Sie `cmake -B build` gefolgt von `cmake --build build -j --config Release` aus. Das kompiliert die CLI-Binaries (`whisper-cli`, `whisper-stream` und weitere) in das Verzeichnis `build/bin/`. Für diesen Schritt ist keine Python-Installation erforderlich.',
+            whyItMatters: 'Führen Sie `cmake -B build` gefolgt von `cmake --build build -j --config Release` aus. Das kompiliert die CLI-Binaries (`whisper-cli` und weitere) in das Verzeichnis `build/bin/`. Für diesen Schritt ist keine Python-Installation erforderlich.',
           },
           {
             title: 'Eine Beispieldatei transkribieren.',
@@ -570,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(Optional) Echtzeit-Transkription ausprobieren.',
-            whyItMatters: 'Bauen Sie das Streaming-Beispiel und führen Sie `./build/bin/whisper-stream -m models/ggml-base.en.bin` aus, um Live-Mikrofonaudio fortlaufend statt einer festen Datei zu transkribieren.',
+            whyItMatters: 'Das Beispiel `whisper-stream` benötigt die Bibliothek SDL2 (zum Beispiel `brew install sdl2` oder `sudo apt-get install libsdl2-dev`). Bauen Sie mit `cmake -B build -DWHISPER_SDL2=ON` und `cmake --build build --config Release` und führen Sie dann `./build/bin/whisper-stream -m models/ggml-base.en.bin` aus, um Live-Mikrofonaudio zu transkribieren.',
           },
         ],
       },
@@ -590,6 +603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Quantisierte Modelle tauschen etwas Genauigkeit gegen weniger Speicher.** Die README zeigt `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0`; für quantisierte Dateien nennt sie keine Speicherwerte, daher geben wir keine an.',
+          '**large-v3-turbo:** Auch dieses Modell bietet das Download-Skript an. Die [Modell-README](https://github.com/ggml-org/whisper.cpp/tree/master/models) des Projekts nennt 1,5 GiB auf der Festplatte beziehungsweise 547 MiB für die quantisierte `q5_0`-Datei; einen Speicherbedarf gibt sie nicht an.',
           '**Apple Silicon:** Laut README ist der Core-ML-Encoder „mehr als 3-mal schneller“ als die reine CPU-Ausführung (Herstellerangabe); ohne Core ML läuft die Inferenz über Metal auf der GPU. Core ML erfordert ein zusätzliches Build-Flag und Python-Pakete. Für Apple-Chips fanden wir keinen veröffentlichten large-v3-Benchmark und nennen deshalb keinen Echtzeitfaktor.',
           '**NVIDIA-GPU:** In einem Drittanbieter-Test von large-v3 auf einer RTX 4070 Ti lief der CUDA-Build mit etwa 15-facher Echtzeit (Drittanbieter-Wert, zitiert in unserem [Vergleich](/de/power-local-llm/local-whisper-stt-comparison); nicht von PromptQuorum gemessen).',
           '**Nur CPU:** Die README nennt keine Mindest-CPU und keine Geschwindigkeitswerte. Das Tempo hängt von Prozessor und Modell ab; messen Sie zuerst einige Minuten eigenes Audio mit tiny oder base.',
@@ -612,12 +626,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # Eine bestimmte GPU auswählen (Multi-GPU-Maschinen)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # Echtzeit-Transkription vom Standardmikrofon
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: 'Die hier gezeigten Flags (`-m` Modellpfad, `-f` Eingabedatei, `-osrt` SRT-Ausgabe, `-tr` ins Englische übersetzen, `-g`/`--gpu-device` GPU-Auswahl, `-t` Anzahl Threads) sind in der `--help`-Ausgabe und dem README des Projekts dokumentiert. Führen Sie immer `./build/bin/whisper-cli --help` aus, um den aktuellen Flag-Satz für Ihre installierte Version zu bestätigen, da sich CLI-Optionen zwischen Versionen ändern können.',
+        note: 'Die hier gezeigten Flags (`-m` Modellpfad, `-f` Eingabedatei, `-osrt` SRT-Ausgabe, `-tr` ins Englische übersetzen, `-dev`/`--device` GPU-Auswahl, `-t` Anzahl Threads) sind in der `--help`-Ausgabe und dem README des Projekts dokumentiert. Führen Sie immer `./build/bin/whisper-cli --help` aus, um den aktuellen Flag-Satz für Ihre installierte Version zu bestätigen, da sich CLI-Optionen zwischen Versionen ändern können.',
         items: [
           '**pywhispercpp** bietet Python-Bindings für whisper.cpp für Teams, die die Metal-/CUDA-Beschleunigung nutzen, aber lieber aus Python-Code aufrufen wollen als das CLI-Binary pro Datei aufzurufen.',
           '**whisper.cpp liefert außerdem ein kleines lokales HTTP-Server-Beispiel** (`whisper-server`) für Teams, die Audio über HTTP statt per CLI-Aufruf pro Datei senden wollen — nützlich, um whisper.cpp ohne Python-Abhängigkeit in einen bestehenden Dienst einzubinden.',
@@ -645,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cpp ist eine Transkriptions-Laufzeitumgebung, kein vollständiges Produkt für Konversations-KI oder Sprechertrennung. Für folgende Situationen ist es das falsche Werkzeug:',
         ],
         items: [
-          '**Sprechertrennung ("wer hat was gesagt").** whisper.cpp transkribiert, was gesagt wurde, trennt oder kennzeichnet aber nicht von sich aus verschiedene Sprecher in einer Aufnahme mit mehreren Personen. Sprechertrennung erfordert ein separates Modell oder eine Pipeline (zum Beispiel die Kombination des whisper.cpp-Transkripts mit einem Diarisierungswerkzeug), die darüber gelegt wird.',
+          '**Vollständige Sprechertrennung („wer hat was gesagt“).** whisper.cpp bietet zwei begrenzte Optionen: `--diarize` für Stereo-Audio und das experimentelle tinydiarize (`-tdrz`, benötigt ein `-tdrz`-Modell wie `small.en-tdrz`), das Sprecherwechsel markiert. Benannte Sprecher werden nicht erkannt, daher brauchen Aufnahmen mit mehreren Personen meist ein separates Diarisierungswerkzeug.',
           '**Streaming-Latenz unter 100 Millisekunden im großen Maßstab.** Das eingebaute Beispiel `whisper-stream` funktioniert gut für ein einzelnes Live-Mikrofon auf einer Maschine, aber whisper.cpp ist kein speziell gebauter, horizontal skalierter Echtzeit-Spracherkennungsdienst, wie er für viele gleichzeitige Nutzer bei einer dedizierten Echtzeit-Sprach-API konzipiert wäre.',
           '**Keine Einrichtung für nichttechnische Nutzer.** whisper.cpp ist ein Kommandozeilenwerkzeug, das die meisten aus dem Quellcode bauen – die README des Projekts dokumentiert einen CMake-Build, und im offiziellen Repository haben wir keinen grafischen Installer und keinen App-Store-Eintrag für Nicht-Entwickler gefunden. Wer eine Klick-und-los-Transkriptions-App will, sollte stattdessen eine auf whisper.cpp aufbauende GUI-Anwendung oder einen gehosteten Transkriptionsdienst prüfen.',
           '**Das letzte Quäntchen NVIDIA-GPU-Durchsatz in einer Python-Pipeline.** In einem Drittanbieter-Test ([x2q.net](https://www.x2q.net/post/whisper-backend-shootout/); RTX 4070 Ti, large-v3) lief faster-whisper mit etwa 23-facher Echtzeit, der CUDA-Pfad von whisper.cpp mit etwa 15-facher (unser [Vergleich](/de/power-local-llm/local-whisper-stt-comparison) behandelt das; wir haben diese Messungen nicht selbst durchgeführt) – wenn Ihr Einsatz ohnehin ein Python-Dienst auf einer NVIDIA-GPU ist, passt faster-whisper oft besser.',
@@ -713,15 +727,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wer pflegt whisper.cpp heute?',
-            a: 'Das Projekt wird unter der GitHub-Organisation ggml-org gepflegt, gegründet vom ursprünglichen Schöpfer Georgi Gerganov, mit Beiträgen von Hunderten Community-Entwicklern. Es wird weiterhin aktiv veröffentlicht: v1.9.5 erschien am 6. Oktober 2026, die letzte Aktivität im Repository war am 13. November 2026.',
+            a: 'Das Projekt wird unter der GitHub-Organisation ggml-org gepflegt, gegründet vom ursprünglichen Schöpfer Georgi Gerganov, mit Beiträgen von Hunderten Community-Entwicklern. Es wird weiter aktiv veröffentlicht: v1.9.6 erschien am 23. November 2026, und die letzte Aktivität im Repository war am 11. Dezember 2026.',
           },
           {
             q: 'Trennt whisper.cpp verschiedene Sprecher in einer Aufnahme?',
-            a: 'Nicht von sich aus. whisper.cpp transkribiert Sprache zu Text, führt aber keine eigenständige Sprechertrennung durch. Für "wer hat was gesagt" kombinieren Sie es mit einem dedizierten Diarisierungswerkzeug oder verwenden Sie WhisperX, das Sprechertrennung auf Whisper-Transkripte aufsetzt.',
+            a: 'Nur eingeschränkt. `--diarize` arbeitet mit Stereo-Audio, und die experimentelle Option tinydiarize (`-tdrz`) markiert mit einem passenden Modell Sprecherwechsel. Benannte Sprecher werden nicht erkannt. Für „wer hat was gesagt“ kombinieren Sie es mit einem dedizierten Diarisierungswerkzeug oder nutzen WhisperX.',
           },
           {
             q: 'Ist whisper.cpp sicher herunterzuladen?',
             a: 'Beziehen Sie es nur aus dem offiziellen Repository [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) und dessen [Releases-Seite](https://github.com/ggml-org/whisper.cpp/releases); meiden Sie neu verpackte Installer und inoffizielle Spiegel. Der Code ist Open Source (MIT), Sie können ihn also lesen und selbst bauen, und Sie sollten Quellcode oder veröffentlichte Prüfsummen prüfen, bevor Sie heruntergeladene Dateien ausführen. Wir haben den Code nicht auditiert, und kein Download lässt sich als sicher garantieren.',
+          },
+          {
+            q: 'Was ist die aktuelle Version von whisper.cpp?',
+            a: 'v1.9.6, veröffentlicht am 23. November 2026. Die Release-Notes nennen unter anderem eine neue Versionsnummer, einen ggml-Abgleich und eine Korrektur der Wort-Hervorhebung (`-owts`) der CLI. v1.9.5 (6. Oktober 2026) war eine Wartungsversion mit Umstieg auf ggml v0.26.0. Lesen Sie vor dem Update die [Releases-Seite](https://github.com/ggml-org/whisper.cpp/releases).',
           },
           {
             q: 'Was hat sich in whisper.cpp v1.9.4 und v1.9.5 geändert?',
@@ -730,6 +748,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Wie viel RAM braucht whisper.cpp?',
             a: 'Laut whisper.cpp-README etwa 273 MB für tiny, 388 MB für base, 852 MB für small, 2,1 GB für medium und 3,9 GB für large (Herstellerangabe). Auf der Festplatte belegen die Dateien 75 MiB, 142 MiB, 466 MiB, 1,5 GiB und 2,9 GiB. Der tatsächliche Verbrauch hängt von Backend und Build-Optionen ab.',
+          },
+          {
+            q: 'Wo lade ich whisper.cpp für Windows oder Linux herunter?',
+            a: 'Nutzen Sie das offizielle GitHub-Repository. Der Nightly-Build [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), in den Release-Notes von v1.9.6 verlinkt und als Vorabversion markiert, enthält Windows-Archive wie `whisper-bin-x64.zip` (dazu CUDA-, BLAS- und Arm-Varianten) sowie Ubuntu-Archive für x64 und Arm. Alternativ bauen Sie mit CMake aus dem Quellcode. PromptQuorum hat diese Binärdateien nicht getestet.',
+          },
+          {
+            q: 'Hat whisper.cpp einen OpenAI-kompatiblen Server?',
+            a: '`whisper-server` antwortet standardmäßig unter `/inference` und akzeptiert `response_format`-Werte wie `json` und `verbose_json`. Mit `--inference-path` können Sie den Pfad auf `/v1/audio/transcriptions` setzen. Gehen Sie nicht von voller OpenAI-API-Kompatibilität aus; prüfen Sie die [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) und testen Sie Ihren Client. Mit `--convert` (benötigt FFmpeg) werden auch Nicht-WAV-Dateien angenommen.',
           },
         ],
       },
@@ -744,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         items: [
           '[whisper.cpp auf GitHub](https://github.com/ggml-org/whisper.cpp) — offizielles Repository: README, Installationsanleitung, Lizenz und Versionshistorie.',
-          '[whisper.cpp-Releases](https://github.com/ggml-org/whisper.cpp/releases) – Versionsverlauf, darunter v1.9.5 (6. Oktober 2026).',
+          '[whisper.cpp-Releases](https://github.com/ggml-org/whisper.cpp/releases) – Versionsverlauf, darunter v1.9.6 (23. November 2026).',
           '[whisper.cpp-LIZENZ](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) — MIT-Lizenztext.',
           '[OpenAI-Whisper-Ankündigung](https://openai.com/index/whisper/) — ursprüngliche Veröffentlichung des Whisper-Modells 2022.',
         ],
@@ -770,14 +796,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/whisper-cpp-review',
       inLanguage: 'de',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: 'Entwickler, die lokale, offline Spracherkennungswerkzeuge evaluieren' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: 'Spracherkennung' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -797,8 +823,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-fr.webp',
@@ -838,10 +864,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Créé par Georgi Gerganov, publié pour la première fois en 2022 comme port C/C++ d\'OpenAI Whisper ; aujourd\'hui maintenu sous l\'organisation ggml-org sur GitHub.',
           'Sous licence MIT, gratuit, aucune offre payante, aucun compte requis.',
           'Fonctionne sur CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO et plus — aucun environnement Python nécessaire.',
-          'Dernière version stable : v1.9.5 (6 octobre 2026) ; la dernière activité du dépôt date du 13 novembre 2026, d\'après les pages GitHub du projet.',
+          'Dernière version stable : v1.9.6 (23 novembre 2026) ; la dernière activité du dépôt date du 11 décembre 2026, d\'après les pages GitHub du projet.',
           'Idéal pour : appareils embarqués, Apple Silicon, et tout déploiement où un binaire autonome unique vaut mieux qu\'un environnement Python.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -880,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Fonctionne sur CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO, AMD ROCm et backends Ascend NPU.',
           'Aucun environnement Python requis — il se compile depuis les sources C/C++ avec CMake ; des liaisons Python existent sous forme de projets communautaires distincts.',
           'Prend en charge la transcription micro en temps réel via son exemple de streaming, en plus de la transcription par lots de fichiers.',
-          'Dernière version stable : v1.9.5, publiée le 6 octobre 2026.',
+          'Dernière version stable : v1.9.6, publiée le 23 novembre 2026.',
           'Mémoire par modèle (README, chiffres du développeur) : environ 273 MB pour tiny, 388 MB pour base, 852 MB pour small, 2.1 GB pour medium et 3.9 GB pour large ; un GPU est facultatif.',
         ],
         callouts: [
@@ -928,7 +954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Utilisez les sources officielles.',
-            whyItMatters: 'Code source : [ggml-org/whisper.cpp sur GitHub](https://github.com/ggml-org/whisper.cpp) (versions : [page des releases](https://github.com/ggml-org/whisper.cpp/releases)). La page de la release v1.9.5 ne liste aucun binaire précompilé : vous compilez donc depuis les sources. Modèles : [fichiers GGML sur Hugging Face](https://huggingface.co/ggerganov/whisper.cpp) ; le script `download-ggml-model.sh` du dépôt les télécharge pour vous.',
+            whyItMatters: 'Code source : [ggml-org/whisper.cpp sur GitHub](https://github.com/ggml-org/whisper.cpp) (versions : [page des releases](https://github.com/ggml-org/whisper.cpp/releases)). La page de la v1.9.6 ne liste aucun fichier et renvoie vers le build nocturne [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), que GitHub marque comme préversion et qui contient des binaires Windows et Ubuntu ; les étapes ci-dessous compilent depuis les sources. Modèles : [fichiers GGML sur Hugging Face](https://huggingface.co/ggerganov/whisper.cpp) ; le script `download-ggml-model.sh` du dépôt les télécharge pour vous.',
           },
           {
             title: 'Cloner le dépôt.',
@@ -940,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Construire le projet.',
-            whyItMatters: 'Exécutez `cmake -B build` puis `cmake --build build -j --config Release`. Cela compile les binaires CLI (`whisper-cli`, `whisper-stream` et d\'autres) dans le répertoire `build/bin/`. Aucune installation Python n\'est requise pour cette étape.',
+            whyItMatters: 'Exécutez `cmake -B build` puis `cmake --build build -j --config Release`. Cela compile les binaires CLI (`whisper-cli` et d\'autres) dans le répertoire `build/bin/`. Aucune installation Python n\'est requise pour cette étape.',
           },
           {
             title: 'Transcrire un fichier d\'exemple.',
@@ -964,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(Optionnel) Essayer la transcription en temps réel.',
-            whyItMatters: 'Construisez l\'exemple de streaming et exécutez `./build/bin/whisper-stream -m models/ggml-base.en.bin` pour transcrire en continu l\'audio du micro en direct plutôt qu\'un fichier fixe.',
+            whyItMatters: 'L\'exemple `whisper-stream` nécessite la bibliothèque SDL2 (par exemple `brew install sdl2` ou `sudo apt-get install libsdl2-dev`). Compilez avec `cmake -B build -DWHISPER_SDL2=ON` puis `cmake --build build --config Release`, et lancez `./build/bin/whisper-stream -m models/ggml-base.en.bin` pour transcrire le micro en direct.',
           },
         ],
       },
@@ -984,6 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Les modèles quantifiés sacrifient un peu de précision pour réduire la mémoire.** Le README montre `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0` ; il ne donne pas de chiffres de mémoire pour les fichiers quantifiés, nous n\'en citons donc aucun.',
+          '**large-v3-turbo :** le script de téléchargement propose aussi ce modèle. Le [README des modèles](https://github.com/ggml-org/whisper.cpp/tree/master/models) indique 1.5 GiB sur disque, ou 547 MiB pour le fichier quantifié `q5_0` ; aucun besoin en mémoire n\'est donné.',
           '**Apple Silicon :** selon le README, l\'encodeur Core ML est « plus de 3 fois plus rapide » qu\'une exécution CPU seule (chiffre du développeur) ; sinon l\'inférence s\'exécute sur le GPU via Metal. Core ML demande un indicateur de compilation supplémentaire et des paquets Python. Nous n\'avons trouvé aucun benchmark publié de large-v3 sur puces Apple et ne citons donc aucun facteur temps réel.',
           '**GPU NVIDIA :** dans un test tiers de large-v3 sur une RTX 4070 Ti, la compilation CUDA tournait à environ 15 fois le temps réel (chiffre tiers, cité dans notre [comparatif](/fr/power-local-llm/local-whisper-stt-comparison) ; non mesuré par PromptQuorum).',
           '**CPU seul :** le README n\'indique ni CPU minimal ni chiffres de vitesse. La vitesse dépend du processeur et du modèle ; chronométrez d\'abord quelques minutes de votre propre audio avec tiny ou base.',
@@ -1006,12 +1033,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # Choisir un GPU spécifique (machines multi-GPU)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # Transcription en temps réel depuis le microphone par défaut
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: 'Les options montrées ici (`-m` chemin du modèle, `-f` fichier d\'entrée, `-osrt` sortie SRT, `-tr` traduire en anglais, `-g`/`--gpu-device` sélection du GPU, `-t` nombre de threads) sont documentées dans la sortie `--help` et le README du projet. Exécutez toujours `./build/bin/whisper-cli --help` pour confirmer le jeu d\'options actuel de votre version installée, car les options CLI peuvent changer d\'une version à l\'autre.',
+        note: 'Les options montrées ici (`-m` chemin du modèle, `-f` fichier d\'entrée, `-osrt` sortie SRT, `-tr` traduire en anglais, `-dev`/`--device` sélection du GPU, `-t` nombre de threads) sont documentées dans la sortie `--help` et le README du projet. Exécutez toujours `./build/bin/whisper-cli --help` pour confirmer le jeu d\'options actuel de votre version installée, car les options CLI peuvent changer d\'une version à l\'autre.',
         items: [
           '**pywhispercpp** fournit des bindings Python pour whisper.cpp, pour les équipes qui veulent l\'accélération Metal/CUDA tout en préférant appeler l\'outil depuis du code Python plutôt que d\'invoquer le binaire CLI fichier par fichier.',
           '**whisper.cpp fournit aussi un petit exemple de serveur HTTP local** (`whisper-server`) pour les équipes qui veulent envoyer l\'audio via HTTP plutôt que d\'invoquer la CLI par fichier — utile pour intégrer whisper.cpp dans un service existant sans dépendance Python.',
@@ -1039,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cpp est un environnement d\'exécution de transcription, pas un produit complet d\'IA conversationnelle ou de diarisation. C\'est le mauvais outil dans les situations suivantes :',
         ],
         items: [
-          '**Diarisation ("qui a dit quoi").** whisper.cpp transcrit ce qui a été dit, mais ne sépare ni n\'étiquette nativement les différents locuteurs dans un enregistrement à plusieurs personnes. La diarisation nécessite un modèle ou un pipeline séparé (par exemple, combiner la transcription de whisper.cpp avec un outil de diarisation) superposé par-dessus.',
+          '**Une séparation complète des locuteurs (« qui a dit quoi »).** whisper.cpp offre deux options limitées : `--diarize` pour l\'audio stéréo, et tinydiarize, expérimental (`-tdrz`, avec un modèle `-tdrz` comme `small.en-tdrz`), qui marque les changements de locuteur. Il n\'identifie pas les personnes, un enregistrement à plusieurs demande donc souvent un outil de diarisation séparé.',
           '**Latence de streaming sous 100 millisecondes à grande échelle.** L\'exemple intégré `whisper-stream` fonctionne bien pour un micro en direct unique sur une machine, mais whisper.cpp n\'est pas un service de reconnaissance vocale en temps réel conçu spécifiquement et mis à l\'échelle horizontalement, comme le serait une API vocale temps réel dédiée pour de nombreux utilisateurs simultanés.',
           '**Aucune installation clé en main pour les non-techniciens.** whisper.cpp est un outil en ligne de commande que la plupart des gens compilent depuis les sources — le README du projet documente une compilation CMake, et nous n\'avons trouvé dans le dépôt officiel ni installateur graphique ni fiche de boutique d\'applications destinée aux non-développeurs. Qui veut une application de transcription clic-et-go devrait regarder une application graphique construite sur whisper.cpp, ou un service de transcription hébergé.',
           '**Gratter le dernier point de débit GPU NVIDIA dans un pipeline Python.** Dans un test tiers ([x2q.net](https://www.x2q.net/post/whisper-backend-shootout/) ; RTX 4070 Ti, large-v3), faster-whisper tournait à environ 23 fois le temps réel contre environ 15 fois pour le chemin CUDA de whisper.cpp (notre [comparatif](/fr/power-local-llm/local-whisper-stt-comparison) en parle ; nous n\'avons pas réalisé ces mesures nous-mêmes) — si votre déploiement est déjà un service Python sur GPU NVIDIA, faster-whisper convient souvent mieux.',
@@ -1107,15 +1134,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qui maintient whisper.cpp aujourd\'hui ?',
-            a: 'Le projet est maintenu au sein de l\'organisation GitHub ggml-org, fondée par son créateur Georgi Gerganov, avec des contributions de centaines de développeurs de la communauté. Il reste activement publié : v1.9.5 est sortie le 6 octobre 2026 et la dernière activité du dépôt date du 13 novembre 2026.',
+            a: 'Le projet est maintenu au sein de l\'organisation GitHub ggml-org, fondée par son créateur Georgi Gerganov, avec des contributions de centaines de développeurs de la communauté. Il publie toujours activement : la v1.9.6 est sortie le 23 novembre 2026 et la dernière activité du dépôt date du 11 décembre 2026.',
           },
           {
             q: 'whisper.cpp sépare-t-il les différents locuteurs d\'un enregistrement ?',
-            a: 'Pas nativement. whisper.cpp transcrit la parole en texte mais n\'effectue pas de diarisation par lui-même. Pour "qui a dit quoi", combinez-le avec un outil de diarisation dédié ou utilisez WhisperX, qui ajoute la diarisation par-dessus les transcriptions Whisper.',
+            a: 'De façon limitée seulement. `--diarize` fonctionne avec l\'audio stéréo, et l\'option expérimentale tinydiarize (`-tdrz`) marque les changements de locuteur avec un modèle adapté. Elle n\'identifie pas les personnes. Pour « qui a dit quoi », associez un outil de diarisation dédié ou utilisez WhisperX.',
           },
           {
             q: 'whisper.cpp est-il sûr à télécharger ?',
             a: 'Récupérez-le uniquement depuis le dépôt officiel [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) et sa [page des releases](https://github.com/ggml-org/whisper.cpp/releases) ; évitez les installateurs reconditionnés et les miroirs non officiels. Le code est open source (MIT) : vous pouvez le lire et le compiler vous-même, et vous devriez vérifier les sources ou les sommes de contrôle publiées avant d\'exécuter un fichier téléchargé. Nous n\'avons pas audité le code, et aucun téléchargement ne peut être garanti sûr.',
+          },
+          {
+            q: 'Quelle est la dernière version de whisper.cpp ?',
+            a: 'La v1.9.6, publiée le 23 novembre 2026. Ses notes mentionnent notamment un changement de numéro de version, une synchronisation de ggml et une correction de la sortie avec mots surlignés (`-owts`) de la CLI. La v1.9.5 (6 octobre 2026) était une version de maintenance passant à ggml v0.26.0. Consultez la [page des releases](https://github.com/ggml-org/whisper.cpp/releases) avant de mettre à jour.',
           },
           {
             q: 'Qu\'est-ce qui a changé dans whisper.cpp v1.9.4 et v1.9.5 ?',
@@ -1124,6 +1155,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'De combien de RAM whisper.cpp a-t-il besoin ?',
             a: 'D\'après le README de whisper.cpp, environ 273 MB pour tiny, 388 MB pour base, 852 MB pour small, 2.1 GB pour medium et 3.9 GB pour large (chiffres du développeur). Sur disque, les fichiers pèsent 75 MiB, 142 MiB, 466 MiB, 1.5 GiB et 2.9 GiB. La consommation réelle varie selon le backend et les options de compilation.',
+          },
+          {
+            q: 'Où télécharger whisper.cpp pour Windows ou Linux ?',
+            a: 'Passez par le dépôt GitHub officiel. Le build nocturne [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), lié depuis les notes de la v1.9.6 et marqué comme préversion, contient des archives Windows comme `whisper-bin-x64.zip` (ainsi que des variantes CUDA, BLAS et Arm) et des archives Ubuntu x64 et Arm. Vous pouvez aussi compiler avec CMake. PromptQuorum n\'a pas testé ces binaires.',
+          },
+          {
+            q: 'whisper.cpp a-t-il un serveur compatible OpenAI ?',
+            a: '`whisper-server` répond par défaut sur `/inference` et accepte des valeurs `response_format` comme `json` et `verbose_json`. L\'option `--inference-path` permet de régler le chemin sur `/v1/audio/transcriptions`. Ne supposez pas une compatibilité complète avec l\'API OpenAI ; consultez le [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) et testez votre client. `--convert` (FFmpeg requis) accepte les fichiers non WAV.',
           },
         ],
       },
@@ -1138,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[whisper.cpp sur GitHub](https://github.com/ggml-org/whisper.cpp) — dépôt officiel : README, instructions d\'installation, licence et historique des versions.',
-          '[Releases de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — historique des versions, dont v1.9.5 (6 octobre 2026).',
+          '[Releases de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — historique des versions, dont v1.9.6 (23 novembre 2026).',
           '[LICENCE whisper.cpp](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) — texte de la licence MIT.',
           '[Annonce OpenAI Whisper](https://openai.com/index/whisper/) — publication originale du modèle Whisper en 2022.',
         ],
@@ -1164,14 +1203,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/whisper-cpp-review',
       inLanguage: 'fr',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: 'Développeurs évaluant des outils de reconnaissance vocale locale et hors ligne' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: 'Reconnaissance vocale' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -1191,8 +1230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-es.webp',
@@ -1232,10 +1271,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Creado por Georgi Gerganov, publicado por primera vez en 2022 como port en C/C++ de OpenAI Whisper; hoy mantenido bajo la organización ggml-org en GitHub.',
           'Con licencia MIT, gratuito, sin nivel de pago, sin cuenta requerida.',
           'Funciona en CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO y más — no necesita entorno Python.',
-          'Última versión estable: v1.9.5 (6 de octubre de 2026); la última actividad del repositorio fue el 13 de noviembre de 2026, según las páginas de GitHub del proyecto.',
+          'Última versión estable: v1.9.6 (23 de noviembre de 2026); la última actividad del repositorio fue el 11 de diciembre de 2026, según las páginas de GitHub del proyecto.',
           'Ideal para: dispositivos embebidos, Apple Silicon, y cualquier despliegue donde un binario autónomo único sea mejor que un entorno Python.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1274,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Funciona en CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO, AMD ROCm y backends Ascend NPU.',
           'No requiere Python: se compila desde código C/C++ con CMake; los enlaces (bindings) para Python existen como proyectos comunitarios independientes.',
           'Admite transcripción de micrófono en tiempo real mediante su ejemplo de streaming, además de la transcripción por lotes de archivos.',
-          'Última versión estable: v1.9.5, publicada el 6 de octubre de 2026.',
+          'Última versión estable: v1.9.6, publicada el 23 de noviembre de 2026.',
           'Memoria por modelo (README, cifras del desarrollador): unos 273 MB para tiny, 388 MB para base, 852 MB para small, 2.1 GB para medium y 3.9 GB para large; la GPU es opcional.',
         ],
         callouts: [
@@ -1322,7 +1361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Usa las fuentes oficiales.',
-            whyItMatters: 'Código fuente: [ggml-org/whisper.cpp en GitHub](https://github.com/ggml-org/whisper.cpp) (versiones: [página de releases](https://github.com/ggml-org/whisper.cpp/releases)). La página de la versión v1.9.5 no lista binarios precompilados, así que se compila desde el código fuente. Modelos: [archivos GGML en Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); el script `download-ggml-model.sh` del repositorio los descarga por ti.',
+            whyItMatters: 'Código fuente: [ggml-org/whisper.cpp en GitHub](https://github.com/ggml-org/whisper.cpp) (versiones: [página de releases](https://github.com/ggml-org/whisper.cpp/releases)). La página de la v1.9.6 no incluye archivos y enlaza la compilación nocturna [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), que GitHub marca como preliminar y que trae binarios para Windows y Ubuntu; los pasos siguientes compilan desde el código. Modelos: [archivos GGML en Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); el script `download-ggml-model.sh` del repositorio los descarga por ti.',
           },
           {
             title: 'Clonar el repositorio.',
@@ -1334,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Compilar el proyecto.',
-            whyItMatters: 'Ejecuta `cmake -B build` seguido de `cmake --build build -j --config Release`. Esto compila los binarios de CLI (`whisper-cli`, `whisper-stream` y otros) en el directorio `build/bin/`. Este paso no requiere instalación de Python.',
+            whyItMatters: 'Ejecuta `cmake -B build` seguido de `cmake --build build -j --config Release`. Esto compila los binarios de CLI (`whisper-cli` y otros) en el directorio `build/bin/`. Este paso no requiere instalación de Python.',
           },
           {
             title: 'Transcribir un archivo de ejemplo.',
@@ -1358,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(Opcional) Probar la transcripción en tiempo real.',
-            whyItMatters: 'Compila el ejemplo de streaming y ejecuta `./build/bin/whisper-stream -m models/ggml-base.en.bin` para transcribir de forma continua el audio del micrófono en vivo en lugar de un archivo fijo.',
+            whyItMatters: 'El ejemplo `whisper-stream` necesita la biblioteca SDL2 (por ejemplo `brew install sdl2` o `sudo apt-get install libsdl2-dev`). Compila con `cmake -B build -DWHISPER_SDL2=ON` y `cmake --build build --config Release`, y ejecuta `./build/bin/whisper-stream -m models/ggml-base.en.bin` para transcribir el micrófono en vivo.',
           },
         ],
       },
@@ -1378,6 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Los modelos cuantizados cambian algo de precisión por menos memoria.** El README muestra `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0`; no da cifras de memoria para los archivos cuantizados, así que aquí no citamos ninguna.',
+          '**large-v3-turbo:** el script de descarga también ofrece este modelo. El [README de modelos](https://github.com/ggml-org/whisper.cpp/tree/master/models) indica 1.5 GiB en disco, o 547 MiB para el archivo cuantizado `q5_0`; no da cifra de memoria.',
           '**Apple Silicon:** según el README, el codificador Core ML es «más de 3 veces más rápido» que la ejecución solo con CPU (cifra del desarrollador); sin Core ML la inferencia se ejecuta en la GPU mediante Metal. Core ML requiere una opción de compilación adicional y paquetes de Python. No encontramos ningún benchmark publicado de large-v3 en chips Apple, por lo que no damos factor de tiempo real.',
           '**GPU NVIDIA:** en una prueba de terceros con large-v3 en una RTX 4070 Ti, la compilación CUDA alcanzó unas 15 veces el tiempo real (cifra de terceros, citada en nuestra [comparativa](/es/power-local-llm/local-whisper-stt-comparison); no medida por PromptQuorum).',
           '**Solo CPU:** el README no indica una CPU mínima ni cifras de velocidad. La velocidad depende del procesador y del modelo; primero cronometra unos minutos de tu propio audio con tiny o base.',
@@ -1400,12 +1440,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # Elegir una GPU concreta (máquinas con varias GPU)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # Transcripción en tiempo real desde el micrófono predeterminado
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: 'Los indicadores mostrados aquí (`-m` ruta del modelo, `-f` archivo de entrada, `-osrt` salida SRT, `-tr` traducir al inglés, `-g`/`--gpu-device` selección de GPU, `-t` número de hilos) están documentados en la salida `--help` y en el README del proyecto. Ejecuta siempre `./build/bin/whisper-cli --help` para confirmar el conjunto de indicadores actual de tu versión instalada, ya que las opciones de la CLI pueden cambiar entre versiones.',
+        note: 'Los indicadores mostrados aquí (`-m` ruta del modelo, `-f` archivo de entrada, `-osrt` salida SRT, `-tr` traducir al inglés, `-dev`/`--device` selección de GPU, `-t` número de hilos) están documentados en la salida `--help` y en el README del proyecto. Ejecuta siempre `./build/bin/whisper-cli --help` para confirmar el conjunto de indicadores actual de tu versión instalada, ya que las opciones de la CLI pueden cambiar entre versiones.',
         items: [
           '**pywhispercpp** proporciona bindings de Python para whisper.cpp, para equipos que quieren la aceleración Metal/CUDA pero prefieren llamarlo desde código Python en vez de invocar el binario CLI archivo por archivo.',
           '**whisper.cpp también incluye un pequeño ejemplo de servidor HTTP local** (`whisper-server`) para equipos que quieren enviar audio por HTTP en lugar de invocar la CLI por archivo — útil para integrar whisper.cpp en un servicio existente sin depender de Python.',
@@ -1433,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cpp es un entorno de ejecución de transcripción, no un producto completo de IA conversacional o diarización de hablantes. Es la herramienta equivocada en estas situaciones:',
         ],
         items: [
-          '**Diarización de hablantes ("quién dijo qué").** whisper.cpp transcribe lo que se dijo, pero no separa ni etiqueta de forma nativa a distintos hablantes en una grabación con varias personas. La diarización requiere un modelo o pipeline aparte (por ejemplo, combinar la transcripción de whisper.cpp con una herramienta de diarización) superpuesto encima.',
+          '**Diarización completa de hablantes ("quién dijo qué").** whisper.cpp ofrece dos opciones limitadas: `--diarize` para audio estéreo y tinydiarize, experimental (`-tdrz`, requiere un modelo `-tdrz` como `small.en-tdrz`), que marca los cambios de hablante. No identifica a las personas, así que las grabaciones con varias voces suelen necesitar una herramienta de diarización aparte.',
           '**Latencia de streaming por debajo de 100 milisegundos a gran escala.** El ejemplo integrado `whisper-stream` funciona bien para un único micrófono en vivo en una máquina, pero whisper.cpp no es un servicio de reconocimiento de voz en tiempo real diseñado específicamente y escalado horizontalmente, como sí lo estaría una API de voz en tiempo real dedicada para muchos usuarios simultáneos.',
           '**Cero configuración para usuarios no técnicos.** whisper.cpp es una herramienta de línea de comandos que casi todos compilan desde el código fuente: el README del proyecto documenta una compilación con CMake y en el repositorio oficial no encontramos un instalador gráfico ni una ficha en tiendas de apps pensada para no desarrolladores. Quien quiera una app de transcripción de clic y listo debería mirar una aplicación con interfaz gráfica basada en whisper.cpp, o un servicio de transcripción alojado.',
           '**Exprimir hasta el último rendimiento de una GPU NVIDIA en un pipeline de Python.** En una prueba de terceros ([x2q.net](https://www.x2q.net/post/whisper-backend-shootout/); RTX 4070 Ti, large-v3), faster-whisper alcanzó unas 23 veces el tiempo real frente a unas 15 veces de la ruta CUDA de whisper.cpp (nuestra [comparativa](/es/power-local-llm/local-whisper-stt-comparison) lo trata; no realizamos estas mediciones nosotros) — si tu despliegue ya es un servicio de Python sobre GPU NVIDIA, faster-whisper suele encajar mejor.',
@@ -1501,15 +1541,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Quién mantiene whisper.cpp hoy?',
-            a: 'El proyecto se mantiene dentro de la organización de GitHub ggml-org, fundada por su creador original, Georgi Gerganov, con aportaciones de cientos de desarrolladores de la comunidad. Sigue publicándose de forma activa: v1.9.5 salió el 6 de octubre de 2026 y la última actividad del repositorio fue el 13 de noviembre de 2026.',
+            a: 'El proyecto se mantiene dentro de la organización de GitHub ggml-org, fundada por su creador original, Georgi Gerganov, con aportaciones de cientos de desarrolladores de la comunidad. Sigue publicando versiones: la v1.9.6 salió el 23 de noviembre de 2026 y la última actividad del repositorio fue el 11 de diciembre de 2026.',
           },
           {
             q: '¿whisper.cpp separa a los distintos hablantes de una grabación?',
-            a: 'No de forma nativa. whisper.cpp transcribe voz a texto, pero no realiza diarización de hablantes por sí mismo. Para "quién dijo qué", combínalo con una herramienta de diarización dedicada o usa WhisperX, que añade diarización sobre las transcripciones de Whisper.',
+            a: 'Solo de forma limitada. `--diarize` funciona con audio estéreo y la opción experimental tinydiarize (`-tdrz`) marca los cambios de hablante con un modelo compatible. No identifica a las personas. Para "quién dijo qué", combínalo con una herramienta de diarización o usa WhisperX.',
           },
           {
             q: '¿Es seguro descargar whisper.cpp?',
             a: 'Descárgalo solo del repositorio oficial [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) y de su [página de releases](https://github.com/ggml-org/whisper.cpp/releases); evita instaladores reempaquetados y réplicas no oficiales. El código es de código abierto (MIT), así que puedes leerlo y compilarlo tú mismo, y conviene comprobar el código fuente o las sumas de verificación publicadas antes de ejecutar archivos descargados. No hemos auditado el código y ninguna descarga puede garantizarse como segura.',
+          },
+          {
+            q: '¿Cuál es la última versión de whisper.cpp?',
+            a: 'La v1.9.6, publicada el 23 de noviembre de 2026. Sus notas incluyen, entre otros cambios, el nuevo número de versión, una sincronización de ggml y una corrección de la salida con palabras resaltadas (`-owts`) de la CLI. La v1.9.5 (6 de octubre de 2026) fue una versión de mantenimiento que pasó a ggml v0.26.0. Revisa la [página de releases](https://github.com/ggml-org/whisper.cpp/releases) antes de actualizar.',
           },
           {
             q: '¿Qué cambió en whisper.cpp v1.9.4 y v1.9.5?',
@@ -1518,6 +1562,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Cuánta RAM necesita whisper.cpp?',
             a: 'Según el README de whisper.cpp, unos 273 MB para tiny, 388 MB para base, 852 MB para small, 2.1 GB para medium y 3.9 GB para large (cifras del desarrollador). En disco, los archivos ocupan 75 MiB, 142 MiB, 466 MiB, 1.5 GiB y 2.9 GiB. El consumo real varía según el backend y las opciones de compilación.',
+          },
+          {
+            q: '¿Dónde descargo whisper.cpp para Windows o Linux?',
+            a: 'Usa el repositorio oficial de GitHub. La compilación nocturna [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), enlazada desde las notas de la v1.9.6 y marcada como preliminar, incluye archivos para Windows como `whisper-bin-x64.zip` (además de variantes CUDA, BLAS y Arm) y archivos para Ubuntu x64 y Arm. También puedes compilar con CMake. PromptQuorum no ha probado estos binarios.',
+          },
+          {
+            q: '¿Tiene whisper.cpp un servidor compatible con OpenAI?',
+            a: '`whisper-server` responde por defecto en `/inference` y admite valores de `response_format` como `json` y `verbose_json`. La opción `--inference-path` permite fijar la ruta en `/v1/audio/transcriptions`. No des por hecha la compatibilidad completa con la API de OpenAI; revisa el [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) y prueba tu cliente. `--convert` (requiere FFmpeg) acepta archivos que no sean WAV.',
           },
         ],
       },
@@ -1532,7 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fuentes',
         items: [
           '[whisper.cpp en GitHub](https://github.com/ggml-org/whisper.cpp) — repositorio oficial: README, instrucciones de instalación, licencia e historial de versiones.',
-          '[Releases de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — historial de versiones, incluida v1.9.5 (6 de octubre de 2026).',
+          '[Releases de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — historial de versiones, incluida v1.9.6 (23 de noviembre de 2026).',
           '[LICENCIA de whisper.cpp](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) — texto de la licencia MIT.',
           '[Anuncio de OpenAI Whisper](https://openai.com/index/whisper/) — publicación original del modelo Whisper en 2022.',
         ],
@@ -1558,14 +1610,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/whisper-cpp-review',
       inLanguage: 'es',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: 'Desarrolladores que evalúan herramientas de reconocimiento de voz local y sin conexión' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: 'Reconocimiento de voz' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -1585,8 +1637,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-ja.webp',
@@ -1626,10 +1678,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Georgi Gerganov氏が開発し、2022年にOpenAI WhisperのC/C++移植版として初公開。現在はGitHubのggml-org組織で保守。',
           'MITライセンス、無料、有料プランなし、アカウント不要。',
           'CPU、Apple Metal/Core ML、NVIDIA CUDA、Vulkan、OpenVINOなどで動作 ー Pythonランタイム不要。',
-          '最新の安定版:v1.9.5（2026年10月6日）。リポジトリの直近の更新は2026年11月13日で、プロジェクトのGitHubページに基づきます。',
+          '最新の安定版:v1.9.6（2026年11月23日）。リポジトリの直近の更新は2026年12月11日で、プロジェクトのGitHubページに基づきます。',
           '最適な用途:組み込みデバイス、Apple Silicon、Python環境よりも単一の自己完結バイナリを求める展開全般。',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1668,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'CPU、Apple Metal/Core ML、NVIDIA CUDA、Vulkan、OpenVINO、AMD ROCm、Ascend NPUバックエンドで動作。',
           'Pythonランタイムは不要です。CMakeでC/C++のソースからビルドします。Pythonバインディングはコミュニティの別プロジェクトとして存在します。',
           'streamingサンプルによりリアルタイムのマイク文字起こしにも対応し、ファイルのバッチ文字起こしもできる。',
-          '最新の安定版:v1.9.5、2026年10月6日公開。',
+          '最新の安定版:v1.9.6、2026年11月23日公開。',
           'モデル別のメモリ(README記載、開発元の公表値):tinyは約273 MB、baseは388 MB、smallは852 MB、mediumは2.1 GB、largeは3.9 GB。GPUは任意です。',
         ],
         callouts: [
@@ -1716,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '公式の配布元を使います。',
-            whyItMatters: 'ソースコード:[GitHubのggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)(バージョン:[Releasesページ](https://github.com/ggml-org/whisper.cpp/releases))。v1.9.5のリリースページにはビルド済みバイナリが掲載されていないため、ソースからビルドします。モデル:[Hugging FaceのGGMLファイル](https://huggingface.co/ggerganov/whisper.cpp)。リポジトリ内の`download-ggml-model.sh`スクリプトでも取得できます。',
+            whyItMatters: 'ソースコード:[GitHubのggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)(バージョン:[Releasesページ](https://github.com/ggml-org/whisper.cpp/releases))。v1.9.6のリリースページにはファイルがなく、ナイトリービルド[b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907)へのリンクがあります。このビルドはGitHubでプレリリース扱いで、WindowsとUbuntu向けのバイナリを含みます。以下の手順はソースからビルドします。モデル:[Hugging FaceのGGMLファイル](https://huggingface.co/ggerganov/whisper.cpp)。リポジトリの`download-ggml-model.sh`スクリプトで取得できます。',
           },
           {
             title: 'リポジトリをクローンする。',
@@ -1728,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'プロジェクトをビルドする。',
-            whyItMatters: '`cmake -B build` を実行し、続けて `cmake --build build -j --config Release` を実行します。これによりCLIバイナリ(`whisper-cli`、`whisper-stream`など)が `build/bin/` ディレクトリにコンパイルされます。このステップにPythonのインストールは不要です。',
+            whyItMatters: '`cmake -B build` を実行し、続けて `cmake --build build -j --config Release` を実行します。これによりCLIバイナリ(`whisper-cli`など)が `build/bin/` ディレクトリにコンパイルされます。このステップにPythonのインストールは不要です。',
           },
           {
             title: 'サンプルファイルを文字起こしする。',
@@ -1752,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(任意)リアルタイム文字起こしを試す。',
-            whyItMatters: 'ストリーミングサンプルをビルドし、`./build/bin/whisper-stream -m models/ggml-base.en.bin` を実行して、固定ファイルの代わりにライブマイク音声を継続的に文字起こしします。',
+            whyItMatters: '`whisper-stream`サンプルにはSDL2ライブラリが必要です(例:`brew install sdl2`または`sudo apt-get install libsdl2-dev`)。`cmake -B build -DWHISPER_SDL2=ON`と`cmake --build build --config Release`でビルドし、`./build/bin/whisper-stream -m models/ggml-base.en.bin`を実行するとマイク音声をリアルタイムで文字起こしできます。',
           },
         ],
       },
@@ -1772,6 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**量子化モデルは、精度をわずかに犠牲にしてメモリを減らします。** READMEには`./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0`の例がありますが、量子化ファイルのメモリ量は記載されていないため、ここでは数値を示しません。',
+          '**large-v3-turbo:** ダウンロードスクリプトはこのモデルも提供します。プロジェクトの[モデルREADME](https://github.com/ggml-org/whisper.cpp/tree/master/models)によると、ディスク上で1.5 GiB、量子化版`q5_0`は547 MiBです。メモリ使用量の記載はありません。',
           '**Apple Silicon:**READMEによると、Core MLエンコーダーはCPUのみの実行より「3倍以上高速」です(開発元の公表値)。Core MLを使わない場合、推論はMetal経由でGPU上で実行されます。Core MLには追加のビルドフラグとPythonパッケージが必要です。Appleチップでのlarge-v3の公開ベンチマークは見つからなかったため、リアルタイム係数は掲載しません。',
           '**NVIDIA GPU:**RTX 4070 Tiでlarge-v3を測定したサードパーティのテストでは、CUDAビルドは約15倍のリアルタイム速度でした(サードパーティの数値で、[比較記事](/ja/power-local-llm/local-whisper-stt-comparison)から引用。PromptQuorumの計測ではありません)。',
           '**CPUのみ:**READMEには最小CPUも速度の数値も記載がありません。速度はプロセッサーとモデルで変わるため、まずtinyかbaseで数分の手元の音声を計測してください。',
@@ -1794,12 +1847,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # 特定のGPUを指定(マルチGPUマシン)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # デフォルトマイクからのリアルタイム文字起こし
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: 'ここに示したフラグ(`-m` モデルパス、`-f` 入力ファイル、`-osrt` SRT出力、`-tr` 英語への翻訳、`-g`/`--gpu-device` GPU選択、`-t` スレッド数)は、プロジェクトの `--help` 出力とREADMEに記載されています。CLIオプションはバージョン間で変わる可能性があるため、常に `./build/bin/whisper-cli --help` を実行して、インストール済みバージョンの現在のフラグセットを確認してください。',
+        note: 'ここに示したフラグ(`-m` モデルパス、`-f` 入力ファイル、`-osrt` SRT出力、`-tr` 英語への翻訳、`-dev`/`--device` GPU選択、`-t` スレッド数)は、プロジェクトの `--help` 出力とREADMEに記載されています。CLIオプションはバージョン間で変わる可能性があるため、常に `./build/bin/whisper-cli --help` を実行して、インストール済みバージョンの現在のフラグセットを確認してください。',
         items: [
           '**pywhispercpp** はwhisper.cppのPythonバインディングを提供し、Metal/CUDAアクセラレーションを利用しつつ、ファイルごとにCLIバイナリを呼び出すのではなくPythonコードから呼び出したいチーム向け。',
           '**whisper.cppには小さなローカルHTTPサーバーのサンプル(`whisper-server`)も付属しており**、ファイルごとにCLIを呼び出すのではなくHTTP経由で音声を送りたいチームに有用 ー Pythonへの依存なしに既存サービスへwhisper.cppを組み込むのに役立つ。',
@@ -1827,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cppは文字起こしの実行環境であり、完全な対話型AIや話者分離の製品ではありません。以下の状況には向いていません。',
         ],
         items: [
-          '**話者分離(誰が何を言ったか)。** whisper.cppは発話内容を文字起こしするが、複数人の録音で異なる話者をネイティブに分離・ラベル付けすることはできない。話者分離には、whisper.cppの文字起こしを話者分離ツールと組み合わせるなど、別途モデルやパイプラインを重ねる必要がある。',
+          '**完全な話者分離(誰が何を言ったか)。** whisper.cppの機能は限定的で、ステレオ音声向けの`--diarize`と、話者の交代を示す実験的なtinydiarize(`-tdrz`、`small.en-tdrz`などの`-tdrz`モデルが必要)の2つです。話者の名前は特定しないため、複数人の録音には通常、別の話者分離ツールが必要です。',
           '**大規模での100ミリ秒未満のストリーミング遅延。** 組み込みの `whisper-stream` サンプルは1台のマシンでの単一のライブマイクにはよく機能するが、whisper.cppは、多数の同時ユーザー向けに専用のリアルタイム音声APIが設計されるような、専用に構築され水平にスケールされたストリーミング音声認識サービスではない。',
           '**非技術者向けのかんたんセットアップはありません。** whisper.cppはコマンドラインツールで、多くの人がソースからビルドして使います。プロジェクトのREADMEにはCMakeによるビルド手順があり、公式リポジトリでは非開発者向けのグラフィカルなインストーラーやアプリストアの掲載は確認できませんでした。クリックだけで使える文字起こしアプリが欲しい場合は、whisper.cpp上に作られたGUIアプリやホスト型の文字起こしサービスをご検討ください。',
           '**PythonファーストのパイプラインでNVIDIA GPUの性能を限界まで引き出したい場合。** サードパーティのテスト（[x2q.net](https://www.x2q.net/post/whisper-backend-shootout/)、RTX 4070 Ti、large-v3）では、faster-whisperは約23倍のリアルタイム速度、whisper.cppのCUDA経路は約15倍でした（当サイトの[比較記事](/ja/power-local-llm/local-whisper-stt-comparison)で扱っていますが、これらの測定は当サイトで実施したものではありません）。すでにNVIDIA GPU上のPythonサービスを運用しているなら、faster-whisperのほうが合うことが多いでしょう。',
@@ -1895,15 +1948,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'whisper.cppは現在誰が保守していますか?',
-            a: 'プロジェクトは、元の作者Georgi Gerganovが立ち上げたGitHub組織ggml-orgの下で保守され、数百人のコミュニティ開発者が貢献しています。リリースも活発で、v1.9.5は2026年10月6日に公開され、リポジトリの直近の更新は2026年11月13日です。',
+            a: 'プロジェクトは、元の作者Georgi Gerganovが立ち上げたGitHub組織ggml-orgの下で保守され、数百人のコミュニティ開発者が貢献しています。リリースも活発で、v1.9.6は2026年11月23日に公開され、リポジトリの直近の更新は2026年12月11日です。',
           },
           {
             q: 'whisper.cppは録音内の異なる話者を分離できますか?',
-            a: 'ネイティブにはできません。whisper.cppは発話をテキストに文字起こししますが、それ自体で話者分離を行うことはありません。「誰が何を言ったか」が必要な場合は、専用の話者分離ツールと組み合わせるか、Whisperの文字起こしに話者分離を追加するWhisperXを使用してください。',
+            a: '限定的にのみ可能です。`--diarize`はステレオ音声に対応し、実験的なtinydiarize(`-tdrz`)は対応モデルで話者の交代を示します。話者の名前は特定しません。「誰が何を言ったか」が必要な場合は、専用の話者分離ツールと組み合わせるか、WhisperXを使用してください。',
           },
           {
             q: 'whisper.cppはダウンロードしても安全ですか？',
             a: '公式リポジトリ[ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)とその[リリースページ](https://github.com/ggml-org/whisper.cpp/releases)からのみ入手し、再パッケージされたインストーラーや非公式ミラーは避けてください。コードはオープンソース（MIT）なので、自分で読んでビルドでき、ダウンロードしたファイルを実行する前にソースや公開されているチェックサムを確認することをおすすめします。当サイトはコードの監査を行っておらず、どのダウンロードも安全を保証することはできません。',
+          },
+          {
+            q: 'whisper.cppの最新バージョンは何ですか？',
+            a: '2026年11月23日公開のv1.9.6です。リリースノートには、バージョン番号の更新、ggmlの同期、CLIの単語ハイライト出力(`-owts`)の修正などが挙げられています。v1.9.5(2026年10月6日)はggml v0.26.0へ更新するメンテナンス版でした。更新前に[Releasesページ](https://github.com/ggml-org/whisper.cpp/releases)を確認してください。',
           },
           {
             q: 'whisper.cpp v1.9.4とv1.9.5では何が変わりましたか？',
@@ -1912,6 +1969,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'whisper.cppに必要なRAMはどれくらいですか?',
             a: 'whisper.cppのREADMEによると、tinyは約273 MB、baseは388 MB、smallは852 MB、mediumは2.1 GB、largeは3.9 GBです(開発元の公表値)。ディスク上のファイルサイズは75 MiB、142 MiB、466 MiB、1.5 GiB、2.9 GiBです。実際の使用量はバックエンドとビルドオプションで変わります。',
+          },
+          {
+            q: 'Windows版やLinux版のwhisper.cppはどこからダウンロードできますか？',
+            a: '公式のGitHubリポジトリを使ってください。v1.9.6のリリースノートからリンクされ、プレリリース扱いのナイトリービルド[b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907)には、`whisper-bin-x64.zip`などのWindows用ZIP(CUDA、BLAS、Arm版もあり)と、Ubuntuのx64・Arm用アーカイブがあります。CMakeでソースからビルドすることもできます。PromptQuorumはこれらのバイナリをテストしていません。',
+          },
+          {
+            q: 'whisper.cppにはOpenAI互換サーバーがありますか？',
+            a: '`whisper-server`は標準で`/inference`を提供し、`json`や`verbose_json`などの`response_format`を受け付けます。`--inference-path`でパスを`/v1/audio/transcriptions`に設定できます。OpenAI APIとの完全な互換性は前提にせず、[server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server)を確認してクライアントで試してください。`--convert`(FFmpegが必要)を付けるとWAV以外のファイルも受け付けます。',
           },
         ],
       },
@@ -1926,7 +1991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '出典',
         items: [
           '[GitHub上のwhisper.cpp](https://github.com/ggml-org/whisper.cpp) ー 公式リポジトリ:README、インストール手順、ライセンス、リリース履歴。',
-          '[whisper.cppのリリース](https://github.com/ggml-org/whisper.cpp/releases) ー バージョン履歴(v1.9.5(2026年10月6日)を含む)。',
+          '[whisper.cppのリリース](https://github.com/ggml-org/whisper.cpp/releases) ー バージョン履歴(v1.9.6(2026年11月23日)を含む)。',
           '[whisper.cppのLICENSE](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) ー MITライセンスの本文。',
           '[OpenAI Whisperの発表](https://openai.com/index/whisper/) ー 2022年のWhisperモデルの初回公開。',
         ],
@@ -1952,14 +2017,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/whisper-cpp-review',
       inLanguage: 'ja',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: 'ローカル・オフライン音声認識ツールを検討する開発者' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: '音声認識' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -1980,8 +2045,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-pt.webp',
@@ -2021,10 +2086,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Criado por Georgi Gerganov, publicado pela primeira vez em 2022 como port em C/C++ do OpenAI Whisper; hoje mantido sob a organização ggml-org no GitHub.',
           'Licenciado sob MIT, gratuito, sem plano pago, sem necessidade de conta.',
           'Roda em CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO e mais — não precisa de ambiente Python.',
-          'Última versão estável: v1.9.5 (6 de outubro de 2026); a última atividade do repositório foi em 13 de novembro de 2026, segundo as páginas do projeto no GitHub.',
+          'Última versão estável: v1.9.6 (23 de novembro de 2026); a última atividade do repositório foi em 11 de dezembro de 2026, segundo as páginas do projeto no GitHub.',
           'Ideal para: dispositivos embarcados, Apple Silicon, e qualquer implantação onde um binário autocontido único é melhor que um ambiente Python.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2063,7 +2128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Roda em CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO, AMD ROCm e backends Ascend NPU.',
           'Não exige Python: compila a partir do código C/C++ com CMake; os bindings para Python existem como projetos separados da comunidade.',
           'Suporta transcrição de microfone em tempo real via seu exemplo de streaming, além da transcrição em lote de arquivos.',
-          'Última versão estável: v1.9.5, publicada em 6 de outubro de 2026.',
+          'Última versão estável: v1.9.6, publicada em 23 de novembro de 2026.',
           'Memória por modelo (README, números do desenvolvedor): cerca de 273 MB para tiny, 388 MB para base, 852 MB para small, 2.1 GB para medium e 3.9 GB para large; a GPU é opcional.',
         ],
         callouts: [
@@ -2111,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Use as fontes oficiais.',
-            whyItMatters: 'Código-fonte: [ggml-org/whisper.cpp no GitHub](https://github.com/ggml-org/whisper.cpp) (versões: [página de releases](https://github.com/ggml-org/whisper.cpp/releases)). A página da versão v1.9.5 não lista binários pré-compilados, então você compila a partir do código-fonte. Modelos: [arquivos GGML no Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); o script `download-ggml-model.sh` do repositório baixa os modelos para você.',
+            whyItMatters: 'Código-fonte: [ggml-org/whisper.cpp no GitHub](https://github.com/ggml-org/whisper.cpp) (versões: [página de releases](https://github.com/ggml-org/whisper.cpp/releases)). A página da v1.9.6 não lista arquivos e aponta para o build noturno [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), que o GitHub marca como pré-lançamento e que traz binários para Windows e Ubuntu; os passos abaixo compilam a partir do código. Modelos: [arquivos GGML no Hugging Face](https://huggingface.co/ggerganov/whisper.cpp); o script `download-ggml-model.sh` do repositório baixa para você.',
           },
           {
             title: 'Clonar o repositório.',
@@ -2123,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Compilar o projeto.',
-            whyItMatters: 'Execute `cmake -B build` seguido de `cmake --build build -j --config Release`. Isso compila os binários de CLI (`whisper-cli`, `whisper-stream` e outros) no diretório `build/bin/`. Nenhuma instalação de Python é necessária para esta etapa.',
+            whyItMatters: 'Execute `cmake -B build` seguido de `cmake --build build -j --config Release`. Isso compila os binários de CLI (`whisper-cli` e outros) no diretório `build/bin/`. Nenhuma instalação de Python é necessária para esta etapa.',
           },
           {
             title: 'Transcrever um arquivo de exemplo.',
@@ -2147,7 +2212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(Opcional) Experimentar transcrição em tempo real.',
-            whyItMatters: 'Compile o exemplo de streaming e execute `./build/bin/whisper-stream -m models/ggml-base.en.bin` para transcrever continuamente o áudio do microfone ao vivo em vez de um arquivo fixo.',
+            whyItMatters: 'O exemplo `whisper-stream` precisa da biblioteca SDL2 (por exemplo `brew install sdl2` ou `sudo apt-get install libsdl2-dev`). Compile com `cmake -B build -DWHISPER_SDL2=ON` e `cmake --build build --config Release` e execute `./build/bin/whisper-stream -m models/ggml-base.en.bin` para transcrever o microfone ao vivo.',
           },
         ],
       },
@@ -2167,6 +2232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Modelos quantizados trocam um pouco de precisão por menos memória.** O README mostra `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0`; ele não traz números de memória para arquivos quantizados, então não citamos nenhum.',
+          '**large-v3-turbo:** o script de download também oferece esse modelo. O [README dos modelos](https://github.com/ggml-org/whisper.cpp/tree/master/models) indica 1.5 GiB em disco, ou 547 MiB para o arquivo quantizado `q5_0`; não há valor de memória.',
           '**Apple Silicon:** segundo o README, o encoder Core ML é “mais de 3 vezes mais rápido” que a execução somente em CPU (número do desenvolvedor); sem Core ML, a inferência roda na GPU via Metal. O Core ML exige uma opção de compilação extra e pacotes Python. Não encontramos benchmark publicado de large-v3 em chips Apple, por isso não citamos fator de tempo real.',
           '**GPU NVIDIA:** em um teste de terceiros com large-v3 em uma RTX 4070 Ti, o build CUDA rodou a cerca de 15 vezes o tempo real (número de terceiros, citado em nossa [comparação](/pt/power-local-llm/local-whisper-stt-comparison); não medido pela PromptQuorum).',
           '**Somente CPU:** o README não informa CPU mínima nem números de velocidade. A velocidade depende do processador e do modelo; primeiro cronometre alguns minutos do seu próprio áudio com tiny ou base.',
@@ -2189,12 +2255,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # Escolher uma GPU específica (máquinas com múltiplas GPUs)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # Transcrição em tempo real a partir do microfone padrão
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: 'As flags mostradas aqui (`-m` caminho do modelo, `-f` arquivo de entrada, `-osrt` saída SRT, `-tr` traduzir para inglês, `-g`/`--gpu-device` seleção de GPU, `-t` número de threads) estão documentadas na saída `--help` e no README do projeto. Execute sempre `./build/bin/whisper-cli --help` para confirmar o conjunto atual de flags da versão instalada, já que as opções de CLI podem mudar entre versões.',
+        note: 'As flags mostradas aqui (`-m` caminho do modelo, `-f` arquivo de entrada, `-osrt` saída SRT, `-tr` traduzir para inglês, `-dev`/`--device` seleção de GPU, `-t` número de threads) estão documentadas na saída `--help` e no README do projeto. Execute sempre `./build/bin/whisper-cli --help` para confirmar o conjunto atual de flags da versão instalada, já que as opções de CLI podem mudar entre versões.',
         items: [
           '**pywhispercpp** fornece bindings Python para o whisper.cpp, para equipes que querem a aceleração Metal/CUDA mas preferem chamar a partir de código Python em vez de invocar o binário CLI por arquivo.',
           '**O whisper.cpp também traz um pequeno exemplo de servidor HTTP local** (`whisper-server`) para equipes que querem enviar áudio via HTTP em vez de invocar a CLI por arquivo — útil para integrar o whisper.cpp a um serviço existente sem dependência de Python.',
@@ -2222,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O whisper.cpp é um ambiente de execução de transcrição, não um produto completo de IA conversacional ou diarização de falantes. É a ferramenta errada nas seguintes situações:',
         ],
         items: [
-          '**Diarização de falantes ("quem disse o quê").** O whisper.cpp transcreve o que foi dito, mas não separa nem rotula nativamente diferentes falantes em uma gravação com várias pessoas. A diarização exige um modelo ou pipeline separado (por exemplo, combinar a transcrição do whisper.cpp com uma ferramenta de diarização) sobreposto.',
+          '**Diarização completa de falantes ("quem disse o quê").** O whisper.cpp tem duas opções limitadas: `--diarize` para áudio estéreo e o tinydiarize, experimental (`-tdrz`, exige um modelo `-tdrz` como `small.en-tdrz`), que marca as trocas de falante. Ele não identifica pessoas, então gravações com várias vozes normalmente precisam de uma ferramenta de diarização separada.',
           '**Latência de streaming abaixo de 100 milissegundos em grande escala.** O exemplo embutido `whisper-stream` funciona bem para um único microfone ao vivo em uma máquina, mas o whisper.cpp não é um serviço de reconhecimento de voz em tempo real construído especificamente e escalado horizontalmente, como seria uma API de voz em tempo real dedicada para muitos usuários simultâneos.',
           '**Nenhuma configuração pronta para usuários não técnicos.** O whisper.cpp é uma ferramenta de linha de comando que a maioria das pessoas compila a partir do código-fonte: o README do projeto documenta uma compilação com CMake, e no repositório oficial não encontramos instalador gráfico nem página em loja de apps voltados a não desenvolvedores. Quem quer um app de transcrição de clicar e usar deve procurar um aplicativo com interface gráfica construído sobre o whisper.cpp, ou um serviço de transcrição hospedado.',
           '**Extrair o último pingo de desempenho de uma GPU NVIDIA num pipeline Python.** Em um teste de terceiros ([x2q.net](https://www.x2q.net/post/whisper-backend-shootout/); RTX 4070 Ti, large-v3), o faster-whisper rodou a cerca de 23 vezes o tempo real, contra cerca de 15 vezes do caminho CUDA do whisper.cpp (a nossa [comparação](/pt/power-local-llm/local-whisper-stt-comparison) trata do assunto; não fizemos essas medições nós mesmos). Se a sua implantação já é um serviço Python numa GPU NVIDIA, o faster-whisper geralmente se encaixa melhor.',
@@ -2290,15 +2356,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quem mantém o whisper.cpp hoje?',
-            a: 'O projeto é mantido na organização ggml-org no GitHub, fundada pelo criador original, Georgi Gerganov, com contribuições de centenas de desenvolvedores da comunidade. Ele continua sendo lançado ativamente: a v1.9.5 foi publicada em 6 de outubro de 2026 e a última atividade do repositório foi em 13 de novembro de 2026.',
+            a: 'O projeto é mantido na organização ggml-org no GitHub, fundada pelo criador original, Georgi Gerganov, com contribuições de centenas de desenvolvedores da comunidade. Ele continua lançando versões: a v1.9.6 saiu em 23 de novembro de 2026 e a última atividade do repositório foi em 11 de dezembro de 2026.',
           },
           {
             q: 'O whisper.cpp separa diferentes falantes em uma gravação?',
-            a: 'Não nativamente. O whisper.cpp transcreve voz em texto, mas não realiza diarização de falantes por conta própria. Para "quem disse o quê", combine-o com uma ferramenta de diarização dedicada ou use o WhisperX, que adiciona diarização sobre as transcrições do Whisper.',
+            a: 'Apenas de forma limitada. `--diarize` funciona com áudio estéreo, e a opção experimental tinydiarize (`-tdrz`) marca as trocas de falante com um modelo compatível. Ela não identifica pessoas. Para "quem disse o quê", combine com uma ferramenta de diarização dedicada ou use o WhisperX.',
           },
           {
             q: 'O whisper.cpp é seguro para baixar?',
             a: 'Baixe-o apenas do repositório oficial [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) e da sua [página de releases](https://github.com/ggml-org/whisper.cpp/releases); evite instaladores reempacotados e espelhos não oficiais. O código é aberto (MIT), então você pode lê-lo e compilá-lo por conta própria, e deve conferir o código-fonte ou os checksums publicados antes de executar arquivos baixados. Não auditamos o código, e nenhum download pode ser garantido como seguro.',
+          },
+          {
+            q: 'Qual é a versão mais recente do whisper.cpp?',
+            a: 'A v1.9.6, publicada em 23 de novembro de 2026. As notas citam, entre outras mudanças, o novo número de versão, uma sincronização do ggml e uma correção da saída com palavras destacadas (`-owts`) da CLI. A v1.9.5 (6 de outubro de 2026) foi uma versão de manutenção que passou para o ggml v0.26.0. Veja a [página de releases](https://github.com/ggml-org/whisper.cpp/releases) antes de atualizar.',
           },
           {
             q: 'O que mudou no whisper.cpp v1.9.4 e v1.9.5?',
@@ -2307,6 +2377,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Quanta RAM o whisper.cpp precisa?',
             a: 'Segundo o README do whisper.cpp, cerca de 273 MB para tiny, 388 MB para base, 852 MB para small, 2.1 GB para medium e 3.9 GB para large (números do desenvolvedor). No disco, os arquivos ocupam 75 MiB, 142 MiB, 466 MiB, 1.5 GiB e 2.9 GiB. O consumo real varia conforme o backend e as opções de compilação.',
+          },
+          {
+            q: 'Onde baixar o whisper.cpp para Windows ou Linux?',
+            a: 'Use o repositório oficial no GitHub. O build noturno [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907), linkado nas notas da v1.9.6 e marcado como pré-lançamento, traz arquivos para Windows como `whisper-bin-x64.zip` (além de variantes CUDA, BLAS e Arm) e arquivos para Ubuntu x64 e Arm. Também é possível compilar com CMake. A PromptQuorum não testou esses binários.',
+          },
+          {
+            q: 'O whisper.cpp tem um servidor compatível com a OpenAI?',
+            a: 'O `whisper-server` responde por padrão em `/inference` e aceita valores de `response_format` como `json` e `verbose_json`. A opção `--inference-path` permite definir o caminho como `/v1/audio/transcriptions`. Não presuma compatibilidade total com a API da OpenAI; consulte o [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) e teste seu cliente. `--convert` (requer FFmpeg) aceita arquivos que não são WAV.',
           },
         ],
       },
@@ -2321,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         items: [
           '[whisper.cpp no GitHub](https://github.com/ggml-org/whisper.cpp) — repositório oficial: README, instruções de instalação, licença e histórico de versões.',
-          '[Releases do whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — histórico de versões, incluindo a v1.9.5 (6 de outubro de 2026).',
+          '[Releases do whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — histórico de versões, incluindo a v1.9.6 (23 de novembro de 2026).',
           '[LICENÇA do whisper.cpp](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) — texto da licença MIT.',
           '[Anúncio do OpenAI Whisper](https://openai.com/index/whisper/) — publicação original do modelo Whisper em 2022.',
         ],
@@ -2347,14 +2425,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/whisper-cpp-review',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: 'Desenvolvedores avaliando ferramentas de reconhecimento de voz local e offline' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: 'Reconhecimento de voz' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -2374,8 +2452,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-ar.webp',
@@ -2415,10 +2493,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'طوّره Georgi Gerganov، ونُشر لأول مرة عام 2022 كنسخة C/C++ من OpenAI Whisper؛ ويُصان اليوم ضمن منظمة ggml-org على GitHub.',
           'برخصة MIT، مجاني، لا توجد فئة مدفوعة، لا حاجة لحساب.',
           'يعمل على المعالج المركزي، وApple Metal/Core ML، وNVIDIA CUDA، وVulkan، وOpenVINO والمزيد — لا حاجة لبيئة Python.',
-          'أحدث إصدار مستقر: v1.9.5 (6 أكتوبر 2026)؛ وكان آخر نشاط في المستودع بتاريخ 13 نوفمبر 2026، وفقًا لصفحات المشروع على GitHub.',
+          'أحدث إصدار مستقر: v1.9.6 (23 نوفمبر 2026)؛ وكان آخر نشاط في المستودع بتاريخ 11 ديسمبر 2026، وفقًا لصفحات المشروع على GitHub.',
           'الأنسب لـ: الأجهزة المدمجة، وApple Silicon، وأي عملية نشر يكون فيها ملف تنفيذي واحد مستقل أفضل من بيئة Python.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2457,7 +2535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يعمل على المعالج المركزي، وApple Metal/Core ML، وNVIDIA CUDA، وVulkan، وOpenVINO، وAMD ROCm، وخلفيات Ascend NPU.',
           'لا يتطلب بيئة Python — يُبنى من شيفرة C/C++ المصدرية باستخدام CMake؛ وتوجد روابط Python كمشاريع مجتمعية منفصلة.',
           'يدعم تفريغ الميكروفون في الوقت الفعلي عبر مثال البث الخاص به، إضافةً إلى تفريغ الملفات دفعةً واحدة.',
-          'أحدث إصدار مستقر: v1.9.5، نُشر في 6 أكتوبر 2026.',
+          'أحدث إصدار مستقر: v1.9.6، نُشر في 23 نوفمبر 2026.',
           'الذاكرة لكل نموذج (README، أرقام المطوّر): نحو 273 MB لـ tiny و388 MB لـ base و852 MB لـ small و2.1 GB لـ medium و3.9 GB لـ large؛ ووحدة GPU اختيارية.',
         ],
         callouts: [
@@ -2505,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'استخدم المصادر الرسمية.',
-            whyItMatters: 'الشيفرة المصدرية: [ggml-org/whisper.cpp على GitHub](https://github.com/ggml-org/whisper.cpp) (الإصدارات: [صفحة Releases](https://github.com/ggml-org/whisper.cpp/releases)). صفحة الإصدار v1.9.5 لا تعرض ملفات تنفيذية جاهزة، لذا تُبنى الأداة من المصدر. النماذج: [ملفات GGML على Hugging Face](https://huggingface.co/ggerganov/whisper.cpp)؛ كما ينزّلها السكربت `download-ggml-model.sh` الموجود في المستودع.',
+            whyItMatters: 'الشيفرة المصدرية: [ggml-org/whisper.cpp على GitHub](https://github.com/ggml-org/whisper.cpp) (الإصدارات: [صفحة Releases](https://github.com/ggml-org/whisper.cpp/releases)). لا تسرد صفحة الإصدار v1.9.6 أي ملفات، بل تشير إلى البناء الليلي [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907) الذي يصنفه GitHub إصدارًا تجريبيًا ويتضمن ملفات تنفيذية لنظامي Windows وUbuntu؛ أما الخطوات التالية فتبني من المصدر. النماذج: [ملفات GGML على Hugging Face](https://huggingface.co/ggerganov/whisper.cpp)؛ ويجلبها لك سكربت `download-ggml-model.sh` في المستودع.',
           },
           {
             title: 'استنساخ المستودع.',
@@ -2517,7 +2595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'بناء المشروع.',
-            whyItMatters: 'نفّذ `cmake -B build` ثم `cmake --build build -j --config Release`. يؤدي هذا إلى تجميع ملفات CLI التنفيذية (`whisper-cli` و`whisper-stream` وغيرها) في مجلد `build/bin/`. لا يتطلب هذا الخطوة تثبيت Python.',
+            whyItMatters: 'نفّذ `cmake -B build` ثم `cmake --build build -j --config Release`. يؤدي هذا إلى تجميع ملفات CLI التنفيذية (`whisper-cli` وغيرها) في مجلد `build/bin/`. لا يتطلب هذا الخطوة تثبيت Python.',
           },
           {
             title: 'تفريغ ملف عيّنة.',
@@ -2541,7 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(اختياري) تجربة التفريغ الصوتي في الوقت الفعلي.',
-            whyItMatters: 'ابنِ مثال البث ونفّذ `./build/bin/whisper-stream -m models/ggml-base.en.bin` لتفريغ صوت الميكروفون المباشر باستمرار بدلًا من ملف ثابت.',
+            whyItMatters: 'يحتاج مثال `whisper-stream` إلى مكتبة SDL2 (مثلًا `brew install sdl2` أو `sudo apt-get install libsdl2-dev`). ابنِه عبر `cmake -B build -DWHISPER_SDL2=ON` ثم `cmake --build build --config Release`، وبعدها شغّل `./build/bin/whisper-stream -m models/ggml-base.en.bin` لتفريغ صوت الميكروفون مباشرة.',
           },
         ],
       },
@@ -2561,6 +2639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**النماذج المكمَّمة (Quantized) تضحي بقليل من الدقة مقابل ذاكرة أقل.** يعرض README الأمر `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0`؛ لكنه لا يذكر أرقام ذاكرة للملفات المكمَّمة، لذلك لا نذكر أي رقم هنا.',
+          '**large-v3-turbo:** يوفّر سكربت التنزيل هذا النموذج أيضًا. ويذكر [ملف README الخاص بالنماذج](https://github.com/ggml-org/whisper.cpp/tree/master/models) حجم 1.5 GiB على القرص، أو 547 MiB للملف المكمَّم `q5_0`، دون ذكر حجم الذاكرة المطلوبة.',
           '**Apple Silicon:** بحسب README، فإن مشفّر Core ML أسرع «بأكثر من 3 مرات» من التنفيذ على CPU فقط (أرقام المطوّر)؛ وبدون Core ML يعمل الاستدلال على GPU عبر Metal. يتطلب Core ML خيار بناء إضافيًا وحزم Python. لم نجد اختبار أداء منشورًا لـ large-v3 على شرائح Apple، لذلك لا نذكر معامل الزمن الحقيقي.',
           '**GPU من NVIDIA:** في اختبار من جهة خارجية لنموذج large-v3 على RTX 4070 Ti، عملت نسخة CUDA بسرعة تقارب 15 ضعف الزمن الحقيقي (رقم من جهة خارجية، مقتبس من [مقارنتنا](/ar/power-local-llm/local-whisper-stt-comparison)؛ ولم تقسه PromptQuorum).',
           '**CPU فقط:** لا يذكر README حدًا أدنى للمعالج ولا أرقام سرعة. تعتمد السرعة على المعالج والنموذج، لذا قِس أولًا بضع دقائق من صوتك الخاص باستخدام tiny أو base.',
@@ -2583,12 +2662,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # اختيار معالج رسومي محدد (أجهزة متعددة المعالجات الرسومية)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # تفريغ صوتي في الوقت الفعلي من الميكروفون الافتراضي
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: 'الخيارات الموضحة هنا (`-m` مسار النموذج، `-f` ملف الإدخال، `-osrt` إخراج SRT، `-tr` الترجمة إلى الإنجليزية، `-g`/`--gpu-device` اختيار المعالج الرسومي، `-t` عدد الخيوط) موثقة في مخرجات `--help` وملف README الخاص بالمشروع. نفّذ دائمًا `./build/bin/whisper-cli --help` للتأكد من مجموعة الخيارات الحالية للإصدار المثبَّت لديك، لأن خيارات سطر الأوامر قد تتغير بين الإصدارات.',
+        note: 'الخيارات الموضحة هنا (`-m` مسار النموذج، `-f` ملف الإدخال، `-osrt` إخراج SRT، `-tr` الترجمة إلى الإنجليزية، `-dev`/`--device` اختيار المعالج الرسومي، `-t` عدد الخيوط) موثقة في مخرجات `--help` وملف README الخاص بالمشروع. نفّذ دائمًا `./build/bin/whisper-cli --help` للتأكد من مجموعة الخيارات الحالية للإصدار المثبَّت لديك، لأن خيارات سطر الأوامر قد تتغير بين الإصدارات.',
         items: [
           '**pywhispercpp** توفّر ارتباطات Python لـ whisper.cpp، للفرق التي تريد تسريع Metal/CUDA لكنها تفضّل الاستدعاء من شيفرة Python بدلًا من استدعاء الملف التنفيذي لكل ملف.',
           '**كما يقدّم whisper.cpp مثالًا صغيرًا لخادم HTTP محلي** (`whisper-server`) للفرق التي تريد إرسال الصوت عبر HTTP بدلًا من استدعاء سطر الأوامر لكل ملف — وهو مفيد لدمج whisper.cpp في خدمة قائمة دون الاعتماد على Python.',
@@ -2616,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cpp هو بيئة تشغيل للتفريغ الصوتي، وليس منتجًا كاملًا للذكاء الاصطناعي الحواري أو فصل المتحدثين. وهو الأداة الخاطئة في الحالات التالية:',
         ],
         items: [
-          '**فصل المتحدثين ("من قال ماذا").** يقوم whisper.cpp بتفريغ ما قيل، لكنه لا يفصل أو يصنّف بشكل أصلي المتحدثين المختلفين في تسجيل متعدد الأشخاص. يتطلب فصل المتحدثين نموذجًا أو خط معالجة منفصلًا (مثل دمج تفريغ whisper.cpp مع أداة فصل متحدثين) يُضاف فوقه.',
+          '**الفصل الكامل بين المتحدثين ("من قال ماذا").** يوفر whisper.cpp خيارين محدودين: `--diarize` للصوت المجسّم (ستيريو)، وtinydiarize التجريبي (`-tdrz`، ويتطلب نموذج `-tdrz` مثل `small.en-tdrz`) الذي يحدد تبدّل المتحدث. ولا يتعرّف على هوية المتحدثين، لذا تحتاج التسجيلات متعددة الأشخاص عادةً إلى أداة فصل متحدثين منفصلة.',
           '**زمن استجابة بث أقل من 100 ميلي ثانية على نطاق واسع.** يعمل مثال `whisper-stream` المدمج بشكل جيد لميكروفون مباشر واحد على جهاز واحد، لكن whisper.cpp ليس خدمة تحويل كلام في الوقت الفعلي مصمَّمة خصيصًا وموسَّعة أفقيًا كما تُصمَّم واجهة برمجة تطبيقات صوتية مخصصة في الوقت الفعلي لعدد كبير من المستخدمين المتزامنين.',
           '**لا إعداد جاهزًا للمستخدمين غير التقنيين.** whisper.cpp أداة سطر أوامر يبنيها معظم الناس من الشيفرة المصدرية — يوثّق ملف README للمشروع بناءً عبر CMake، ولم نجد في المستودع الرسمي مثبّتًا رسوميًا ولا صفحة في متجر تطبيقات موجهة لغير المطورين. ومن يريد تطبيق نسخ بنقرة واحدة فعليه البحث عن تطبيق بواجهة رسومية مبني فوق whisper.cpp أو خدمة نسخ مستضافة.',
           '**استخراج آخر قدر من أداء بطاقة NVIDIA في مسار عمل يعتمد على Python.** في اختبار من جهة خارجية ([x2q.net](https://www.x2q.net/post/whisper-backend-shootout/)؛ RTX 4070 Ti، large-v3) عمل faster-whisper بسرعة تقارب 23 ضعف الزمن الحقيقي مقابل نحو 15 ضعفًا لمسار CUDA في whisper.cpp (تناقش [مقارنتنا](/ar/power-local-llm/local-whisper-stt-comparison) ذلك؛ ولم نجرِ هذه القياسات بأنفسنا) — فإن كان نشرك خدمة Python على بطاقة NVIDIA أصلًا، فغالبًا يناسبك faster-whisper أكثر.',
@@ -2684,15 +2763,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'من يصون whisper.cpp اليوم؟',
-            a: 'يُصان المشروع ضمن منظمة ggml-org على GitHub التي أسسها المنشئ الأصلي Georgi Gerganov، بمساهمات مئات المطورين من المجتمع. ولا تزال إصداراته نشطة: نُشر v1.9.5 في 6 أكتوبر 2026، وكان آخر نشاط في المستودع في 13 نوفمبر 2026.',
+            a: 'يُصان المشروع ضمن منظمة ggml-org على GitHub التي أسسها المنشئ الأصلي Georgi Gerganov، بمساهمات مئات المطورين من المجتمع. ولا تزال إصداراته نشطة: نُشر v1.9.6 في 23 نوفمبر 2026، وكان آخر نشاط في المستودع في 11 ديسمبر 2026.',
           },
           {
             q: 'هل يفصل whisper.cpp المتحدثين المختلفين في تسجيل ما؟',
-            a: 'ليس بشكل أصلي. يقوم whisper.cpp بتفريغ الكلام إلى نص، لكنه لا يقوم بفصل المتحدثين بنفسه. لمعرفة "من قال ماذا"، ادمجه مع أداة فصل متحدثين مخصصة أو استخدم WhisperX، الذي يضيف فصل المتحدثين فوق تفريغات Whisper.',
+            a: 'بشكل محدود فقط. يعمل `--diarize` مع الصوت المجسّم، ويحدد خيار tinydiarize التجريبي (`-tdrz`) تبدّل المتحدث باستخدام نموذج مناسب. ولا يتعرّف على هوية المتحدثين. لمعرفة "من قال ماذا"، ادمجه مع أداة فصل متحدثين مخصصة أو استخدم WhisperX.',
           },
           {
             q: 'هل تنزيل whisper.cpp آمن؟',
             a: 'نزّله من المستودع الرسمي [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) و[صفحة إصداراته](https://github.com/ggml-org/whisper.cpp/releases) فقط، وتجنب المثبّتات المعاد تغليفها والمرايا غير الرسمية. الشيفرة مفتوحة المصدر (MIT) فيمكنك قراءتها وبناؤها بنفسك، ويُستحسن التحقق من الشيفرة المصدرية أو من المجاميع الاختبارية المنشورة قبل تشغيل أي ملفات منزّلة. لم ندقق الشيفرة، ولا يمكن ضمان أمان أي تنزيل.',
+          },
+          {
+            q: 'ما أحدث إصدار من whisper.cpp؟',
+            a: 'الإصدار v1.9.6 المنشور في 23 نوفمبر 2026. تذكر ملاحظاته، ضمن تغييرات أخرى، رفع رقم الإصدار ومزامنة ggml وإصلاح مخرج تمييز الكلمات (`-owts`) في أداة سطر الأوامر. وكان v1.9.5 (6 أكتوبر 2026) إصدار صيانة انتقل إلى ggml v0.26.0. راجع [صفحة Releases](https://github.com/ggml-org/whisper.cpp/releases) قبل الترقية.',
           },
           {
             q: 'ما الذي تغيّر في whisper.cpp الإصدارين v1.9.4 وv1.9.5؟',
@@ -2701,6 +2784,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'كم من الذاكرة (RAM) يحتاج whisper.cpp؟',
             a: 'بحسب README الخاص بـ whisper.cpp: نحو 273 MB لـ tiny و388 MB لـ base و852 MB لـ small و2.1 GB لـ medium و3.9 GB لـ large (أرقام المطوّر). وعلى القرص تشغل الملفات 75 MiB و142 MiB و466 MiB و1.5 GiB و2.9 GiB. ويختلف الاستهلاك الفعلي حسب الواجهة الخلفية وخيارات البناء.',
+          },
+          {
+            q: 'من أين أنزّل whisper.cpp لنظام Windows أو Linux؟',
+            a: 'استخدم مستودع GitHub الرسمي. يتضمن البناء الليلي [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907)، المشار إليه في ملاحظات v1.9.6 والمصنف إصدارًا تجريبيًا، أرشيفات لنظام Windows مثل `whisper-bin-x64.zip` (مع نسخ CUDA وBLAS وArm) وأرشيفات Ubuntu لمعالجات x64 وArm. ويمكنك أيضًا البناء من المصدر باستخدام CMake. لم تختبر PromptQuorum هذه الملفات التنفيذية.',
+          },
+          {
+            q: 'هل يملك whisper.cpp خادمًا متوافقًا مع OpenAI؟',
+            a: 'يقدّم `whisper-server` المسار `/inference` افتراضيًا ويقبل قيم `response_format` مثل `json` و`verbose_json`. ويتيح الخيار `--inference-path` ضبط المسار على `/v1/audio/transcriptions`. لا تفترض توافقًا كاملًا مع واجهة OpenAI البرمجية؛ راجع [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) واختبر تطبيقك العميل. ويتيح `--convert` (يتطلب FFmpeg) قبول ملفات غير WAV.',
           },
         ],
       },
@@ -2715,7 +2806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المصادر',
         items: [
           '[whisper.cpp على GitHub](https://github.com/ggml-org/whisper.cpp) — المستودع الرسمي: README، وتعليمات التثبيت، والرخصة، وسجل الإصدارات.',
-          '[إصدارات whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — سجل الإصدارات، بما فيها v1.9.5 (6 أكتوبر 2026).',
+          '[إصدارات whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — سجل الإصدارات، بما فيها v1.9.6 (23 نوفمبر 2026).',
           '[رخصة whisper.cpp](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) — نص رخصة MIT.',
           '[إعلان OpenAI عن Whisper](https://openai.com/index/whisper/) — الإصدار الأصلي لنموذج Whisper عام 2022.',
         ],
@@ -2741,14 +2832,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/whisper-cpp-review',
       inLanguage: 'ar',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: 'المطورون الذين يقيّمون أدوات تحويل الكلام إلى نص محليًا وبلا اتصال' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: 'تحويل الكلام إلى نص' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -2768,8 +2859,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-zh.webp',
@@ -2809,10 +2900,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '由Georgi Gerganov开发,2022年首次发布,作为OpenAI Whisper的C/C++移植版;目前由GitHub上的ggml-org组织维护。',
           '采用MIT许可证,免费,无付费套餐,无需账户。',
           '可在CPU、Apple Metal/Core ML、NVIDIA CUDA、Vulkan、OpenVINO等平台上运行——无需Python运行时。',
-          '最新稳定版本：v1.9.5（2026年10月6日）；仓库最近一次活动在2026年11月13日，依据项目的 GitHub 页面。',
+          '最新稳定版本：v1.9.6（2026年11月23日）；仓库最近一次活动在2026年12月11日，依据项目的 GitHub 页面。',
           '最适合场景:嵌入式设备、Apple Silicon,以及任何单一自包含二进制文件优于Python环境的部署场景。',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2851,7 +2942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '支持CPU、Apple Metal/Core ML、NVIDIA CUDA、Vulkan、OpenVINO、AMD ROCm及Ascend NPU等后端。',
           '无需 Python 运行环境——用 CMake 从 C/C++ 源码构建；Python 绑定由社区项目另行提供。',
           '通过其流式传输示例支持实时麦克风转录,同时也支持文件批量转录。',
-          '最新稳定版本：v1.9.5，发布于2026年10月6日。',
+          '最新稳定版本：v1.9.6，发布于2026年11月23日。',
           '各模型内存需求(README,开发者公布):tiny 约 273 MB,base 约 388 MB,small 约 852 MB,medium 约 2.1 GB,large 约 3.9 GB;GPU 为可选项。',
         ],
         callouts: [
@@ -2899,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '使用官方来源。',
-            whyItMatters: '源代码:[GitHub 上的 ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)(版本:[Releases 页面](https://github.com/ggml-org/whisper.cpp/releases))。v1.9.5 的发布页面未列出预编译二进制文件,因此需要从源码编译。模型:[Hugging Face 上的 GGML 文件](https://huggingface.co/ggerganov/whisper.cpp);仓库中的 `download-ggml-model.sh` 脚本也可以帮你下载。',
+            whyItMatters: '源代码:[GitHub 上的 ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)(版本:[Releases 页面](https://github.com/ggml-org/whisper.cpp/releases))。v1.9.6 的发布页面没有列出文件，而是链接到每夜构建 [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907)；该构建在 GitHub 上标记为预发布版本，附带 Windows 和 Ubuntu 二进制文件。以下步骤从源代码构建。模型:[Hugging Face 上的 GGML 文件](https://huggingface.co/ggerganov/whisper.cpp)；仓库中的 `download-ggml-model.sh` 脚本可为你下载。',
           },
           {
             title: '克隆仓库。',
@@ -2911,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '构建项目。',
-            whyItMatters: '运行`cmake -B build`,然后运行`cmake --build build -j --config Release`。这会将CLI二进制文件(`whisper-cli`、`whisper-stream`等)编译到`build/bin/`目录中。此步骤无需安装Python。',
+            whyItMatters: '运行`cmake -B build`,然后运行`cmake --build build -j --config Release`。这会将CLI二进制文件(`whisper-cli`等)编译到`build/bin/`目录中。此步骤无需安装Python。',
           },
           {
             title: '转录示例文件。',
@@ -2935,7 +3026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(可选)尝试实时转录。',
-            whyItMatters: '构建流式传输示例并运行`./build/bin/whisper-stream -m models/ggml-base.en.bin`,以持续转录实时麦克风音频,而非固定文件。',
+            whyItMatters: '`whisper-stream` 示例需要 SDL2 库(例如 `brew install sdl2` 或 `sudo apt-get install libsdl2-dev`)。用 `cmake -B build -DWHISPER_SDL2=ON` 和 `cmake --build build --config Release` 构建，然后运行 `./build/bin/whisper-stream -m models/ggml-base.en.bin` 即可实时转录麦克风音频。',
           },
         ],
       },
@@ -2955,6 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**量化模型以少量精度换取更低内存。** README 给出了示例 `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0`;但没有给出量化文件的内存数据,因此这里不引用任何数字。',
+          '**large-v3-turbo:** 下载脚本也提供此模型。项目的[模型 README](https://github.com/ggml-org/whisper.cpp/tree/master/models)列出其磁盘占用为 1.5 GiB，量化版 `q5_0` 为 547 MiB；未给出内存数值。',
           '**Apple Silicon:**据 README,Core ML 编码器比纯 CPU 执行“快 3 倍以上”(开发者公布);不使用 Core ML 时,推理通过 Metal 在 GPU 上运行。Core ML 需要额外的编译选项和 Python 包。我们没有找到 Apple 芯片上 large-v3 的公开基准测试,因此不给出实时倍率。',
           '**NVIDIA GPU:**在一项针对 RTX 4070 Ti 上 large-v3 的第三方测试中,CUDA 版本约为 15 倍实时速度(第三方数据,引自我们的[对比文章](/zh/power-local-llm/local-whisper-stt-comparison);非 PromptQuorum 实测)。',
           '**仅 CPU:**README 没有给出最低 CPU 要求,也没有速度数据。速度取决于处理器和模型,建议先用 tiny 或 base 试跑几分钟自己的音频。',
@@ -2977,12 +3069,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # 指定特定GPU(多GPU机器)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # 从默认麦克风进行实时转录
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: '这里展示的参数(`-m`模型路径、`-f`输入文件、`-osrt`SRT输出、`-tr`翻译为英语、`-g`/`--gpu-device`选择GPU、`-t`线程数)记录在项目的`--help`输出和README中。由于CLI选项可能在不同版本之间发生变化,请始终运行`./build/bin/whisper-cli --help`以确认你所安装版本的当前参数集。',
+        note: '这里展示的参数(`-m`模型路径、`-f`输入文件、`-osrt`SRT输出、`-tr`翻译为英语、`-dev`/`--device`选择GPU、`-t`线程数)记录在项目的`--help`输出和README中。由于CLI选项可能在不同版本之间发生变化,请始终运行`./build/bin/whisper-cli --help`以确认你所安装版本的当前参数集。',
         items: [
           '**pywhispercpp** 为whisper.cpp提供Python绑定,适合希望利用Metal/CUDA加速、但更倾向于从Python代码调用而非逐个文件调用CLI二进制文件的团队。',
           '**whisper.cpp还附带一个小型本地HTTP服务器示例**(`whisper-server`),适合希望通过HTTP发送音频而非逐个文件调用CLI的团队——便于在不依赖Python的情况下将whisper.cpp集成到现有服务中。',
@@ -3010,7 +3102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cpp是一个转录运行环境,而不是完整的对话式AI或说话人分离产品。在以下情况下它不是合适的工具:',
         ],
         items: [
-          '**说话人分离("谁说了什么")。** whisper.cpp会转录说了什么,但不会原生分离或标注多人录音中的不同说话人。说话人分离需要单独的模型或流水线(例如将whisper.cpp的转录结果与说话人分离工具结合)叠加在其之上。',
+          '**完整的说话人分离("谁说了什么")。** whisper.cpp 只提供两个有限的选项:针对立体声的 `--diarize`，以及实验性的 tinydiarize(`-tdrz`，需要 `small.en-tdrz` 这类 `-tdrz` 模型)，后者会标记说话人切换。它不识别具体是谁，因此多人录音通常仍需单独的说话人分离工具。',
           '**大规模场景下低于100毫秒的流式延迟。** 内置的`whisper-stream`示例适用于单台机器上的单个实时麦克风,但whisper.cpp并非专门为大量并发用户构建、可水平扩展的实时语音识别服务,而专用的实时语音API正是为此设计的。',
           '**对非技术用户没有开箱即用的安装方式。** whisper.cpp 是命令行工具，大多数人从源码构建——项目 README 记录了 CMake 构建方法，我们在官方仓库中没有找到面向非开发者的图形安装程序或应用商店页面。想要点击即用的转录应用，可以看看基于 whisper.cpp 构建的图形界面应用，或托管式转录服务。',
           '**在以 Python 为主的流水线中榨干 NVIDIA GPU 的最后一点吞吐。** 在一项第三方测试中（[x2q.net](https://www.x2q.net/post/whisper-backend-shootout/)；RTX 4070 Ti，large-v3），faster-whisper 约为 23 倍实时速度，whisper.cpp 的 CUDA 路径约为 15 倍（我们的[对比文章](/zh/power-local-llm/local-whisper-stt-comparison)讨论过这一点；这些测量并非由我们自己完成）——如果你的部署本来就是 NVIDIA GPU 上的 Python 服务，faster-whisper 往往更合适。',
@@ -3078,15 +3170,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '目前是谁在维护whisper.cpp?',
-            a: '该项目由 ggml-org GitHub 组织维护，该组织由原作者 Georgi Gerganov 创立，并有数百名社区开发者贡献。它仍在积极发布：v1.9.5 发布于2026年10月6日，仓库最近一次活动在2026年11月13日。',
+            a: '该项目由 ggml-org GitHub 组织维护，该组织由原作者 Georgi Gerganov 创立，并有数百名社区开发者贡献。它仍在积极发布：v1.9.6 发布于2026年11月23日，仓库最近一次活动在2026年12月11日。',
           },
           {
             q: 'whisper.cpp能否分离一段录音中的不同说话人?',
-            a: '并非原生支持。whisper.cpp会将语音转录为文本,但本身不执行说话人分离。若要实现"谁说了什么",请将其与专用的说话人分离工具结合使用,或使用WhisperX,它在Whisper转录基础上增加了说话人分离功能。',
+            a: '只能有限支持。`--diarize` 适用于立体声音频，实验性的 tinydiarize 选项(`-tdrz`)可配合相应模型标记说话人切换，但不识别具体身份。若要实现"谁说了什么"，请搭配专用的说话人分离工具，或使用 WhisperX。',
           },
           {
             q: 'whisper.cpp下载安全吗？',
             a: '请只从官方仓库 [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) 及其[发布页面](https://github.com/ggml-org/whisper.cpp/releases)获取，避开重新打包的安装程序和非官方镜像。代码是开源的（MIT），你可以自己阅读并构建，运行下载的文件之前应核对源码或已发布的校验和。我们没有审计过该代码，也无法保证任何下载是安全的。',
+          },
+          {
+            q: 'whisper.cpp 的最新版本是什么？',
+            a: '2026年11月23日发布的 v1.9.6。其发布说明包括版本号更新、ggml 同步，以及修复 CLI 的逐词高亮输出(`-owts`)等变化。v1.9.5(2026年10月6日)是升级到 ggml v0.26.0 的维护版本。升级前请查看[发布页面](https://github.com/ggml-org/whisper.cpp/releases)。',
           },
           {
             q: 'whisper.cpp v1.9.4和v1.9.5有哪些变化？',
@@ -3095,6 +3191,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'whisper.cpp 需要多少内存?',
             a: '据 whisper.cpp 的 README,tiny 约 273 MB,base 约 388 MB,small 约 852 MB,medium 约 2.1 GB,large 约 3.9 GB(开发者公布)。磁盘上的文件大小分别为 75 MiB、142 MiB、466 MiB、1.5 GiB 和 2.9 GiB。实际占用会因后端和编译选项而变化。',
+          },
+          {
+            q: '在哪里下载适用于 Windows 或 Linux 的 whisper.cpp？',
+            a: '请使用官方 GitHub 仓库。v1.9.6 发布说明中链接的每夜构建 [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907)(标记为预发布版本)附带 `whisper-bin-x64.zip` 等 Windows 压缩包(另有 CUDA、BLAS 和 Arm 版本)以及 Ubuntu x64 和 Arm 压缩包。也可以用 CMake 从源代码构建。PromptQuorum 未测试过这些二进制文件。',
+          },
+          {
+            q: 'whisper.cpp 有兼容 OpenAI 的服务器吗？',
+            a: '`whisper-server` 默认提供 `/inference` 接口，支持 `json`、`verbose_json` 等 `response_format` 取值。可用 `--inference-path` 将路径设为 `/v1/audio/transcriptions`。不要默认它与 OpenAI API 完全兼容；请查阅 [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server) 并测试你的客户端。添加 `--convert`(需要 FFmpeg)可接收非 WAV 文件。',
           },
         ],
       },
@@ -3109,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '资料来源',
         items: [
           '[GitHub上的whisper.cpp](https://github.com/ggml-org/whisper.cpp) ——官方仓库:README、安装说明、许可证和版本历史。',
-          '[whisper.cpp 发布页](https://github.com/ggml-org/whisper.cpp/releases)——版本历史，包括 v1.9.5（2026年10月6日）。',
+          '[whisper.cpp 发布页](https://github.com/ggml-org/whisper.cpp/releases)——版本历史，包括 v1.9.6（2026年10月6日）。',
           '[whisper.cpp许可证](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) ——MIT许可证文本。',
           '[OpenAI Whisper发布公告](https://openai.com/index/whisper/) ——Whisper模型2022年的原始发布。',
         ],
@@ -3135,14 +3239,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/whisper-cpp-review',
       inLanguage: 'zh',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: '正在评估本地离线语音识别工具的开发者' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: '语音识别' },
         { '@type': 'Thing', name: 'Local LLM' },
@@ -3163,8 +3267,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-14',
-    next_refresh_due: '2027-05-14',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/whisper-cpp-review-hero-ko.webp',
@@ -3204,10 +3308,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Georgi Gerganov가 개발했으며, 2022년 OpenAI Whisper의 C/C++ 포팅 버전으로 처음 공개됨. 현재는 GitHub의 ggml-org 조직에서 관리.',
           'MIT 라이선스, 무료, 유료 등급 없음, 계정 필요 없음.',
           'CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO 등에서 동작 — Python 런타임 불필요.',
-          '최신 안정 버전: v1.9.5(2026년 10월 6일). 저장소의 마지막 활동은 2026년 11월 13일이며, 프로젝트의 GitHub 페이지 기준입니다.',
+          '최신 안정 버전: v1.9.6(2026년 11월 23일). 저장소의 마지막 활동은 2026년 12월 11일이며, 프로젝트의 GitHub 페이지 기준입니다.',
           '가장 적합한 용도: 임베디드 기기, Apple Silicon, 그리고 Python 환경보다 단일 독립 실행형 바이너리가 나은 모든 배포 환경.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -3246,7 +3350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'CPU, Apple Metal/Core ML, NVIDIA CUDA, Vulkan, OpenVINO, AMD ROCm, Ascend NPU 백엔드에서 동작.',
           'Python 런타임이 필요 없으며, CMake로 C/C++ 소스에서 빌드합니다. Python 바인딩은 커뮤니티의 별도 프로젝트로 존재합니다.',
           '스트리밍 예제를 통해 실시간 마이크 전사를 지원하며, 파일 일괄 전사도 지원.',
-          '최신 안정 버전: v1.9.5, 2026년 10월 6일 게시.',
+          '최신 안정 버전: v1.9.6, 2026년 11월 23일 게시.',
           '모델별 메모리(README, 개발자 발표 수치): tiny 약 273 MB, base 약 388 MB, small 약 852 MB, medium 약 2.1 GB, large 약 3.9 GB이며 GPU는 선택 사항입니다.',
         ],
         callouts: [
@@ -3294,7 +3398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '공식 배포처를 사용합니다.',
-            whyItMatters: '소스 코드: [GitHub의 ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)(버전: [Releases 페이지](https://github.com/ggml-org/whisper.cpp/releases)). v1.9.5 릴리스 페이지에는 미리 빌드된 바이너리가 없으므로 소스에서 빌드합니다. 모델: [Hugging Face의 GGML 파일](https://huggingface.co/ggerganov/whisper.cpp). 저장소의 `download-ggml-model.sh` 스크립트로도 내려받을 수 있습니다.',
+            whyItMatters: '소스 코드: [GitHub의 ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)(버전: [Releases 페이지](https://github.com/ggml-org/whisper.cpp/releases)). v1.9.6 릴리스 페이지에는 파일이 없고 나이틀리 빌드 [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907)로 연결됩니다. 이 빌드는 GitHub에서 사전 릴리스로 표시되며 Windows와 Ubuntu용 바이너리를 포함합니다. 아래 단계는 소스에서 빌드합니다. 모델: [Hugging Face의 GGML 파일](https://huggingface.co/ggerganov/whisper.cpp). 저장소의 `download-ggml-model.sh` 스크립트가 대신 받아 줍니다.',
           },
           {
             title: '저장소를 클론합니다.',
@@ -3306,7 +3410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '프로젝트를 빌드합니다.',
-            whyItMatters: '`cmake -B build`를 실행한 뒤 `cmake --build build -j --config Release`를 실행합니다. 이렇게 하면 CLI 바이너리(`whisper-cli`, `whisper-stream` 등)가 `build/bin/` 디렉터리에 컴파일됩니다. 이 단계에는 Python 설치가 필요하지 않습니다.',
+            whyItMatters: '`cmake -B build`를 실행한 뒤 `cmake --build build -j --config Release`를 실행합니다. 이렇게 하면 CLI 바이너리(`whisper-cli` 등)가 `build/bin/` 디렉터리에 컴파일됩니다. 이 단계에는 Python 설치가 필요하지 않습니다.',
           },
           {
             title: '예제 파일을 전사합니다.',
@@ -3330,7 +3434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '(선택) 실시간 전사를 시도합니다.',
-            whyItMatters: '스트리밍 예제를 빌드하고 `./build/bin/whisper-stream -m models/ggml-base.en.bin`을 실행하여 고정된 파일 대신 실시간 마이크 오디오를 지속적으로 전사합니다.',
+            whyItMatters: '`whisper-stream` 예제에는 SDL2 라이브러리가 필요합니다(예: `brew install sdl2` 또는 `sudo apt-get install libsdl2-dev`). `cmake -B build -DWHISPER_SDL2=ON`과 `cmake --build build --config Release`로 빌드한 뒤 `./build/bin/whisper-stream -m models/ggml-base.en.bin`을 실행하면 마이크 음성을 실시간으로 전사합니다.',
           },
         ],
       },
@@ -3350,6 +3454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**양자화 모델은 정확도를 약간 포기하는 대신 메모리를 줄입니다.** README에는 `./build/bin/quantize models/ggml-base.en.bin models/ggml-base.en-q5_0.bin q5_0` 예시가 있지만 양자화 파일의 메모리 수치는 없으므로 여기서는 수치를 제시하지 않습니다.',
+          '**large-v3-turbo:** 다운로드 스크립트에서 이 모델도 받을 수 있습니다. 프로젝트의 [모델 README](https://github.com/ggml-org/whisper.cpp/tree/master/models)에 따르면 디스크에서 1.5 GiB, 양자화된 `q5_0` 파일은 547 MiB이며, 메모리 수치는 제시하지 않습니다.',
           '**Apple Silicon:** README에 따르면 Core ML 인코더는 CPU 단독 실행보다 \'3배 이상 빠릅니다\'(개발자 발표 수치). Core ML을 쓰지 않으면 추론은 Metal을 통해 GPU에서 실행됩니다. Core ML에는 추가 빌드 플래그와 Python 패키지가 필요합니다. Apple 칩에서의 large-v3 공개 벤치마크는 찾지 못했으므로 실시간 배율은 제시하지 않습니다.',
           '**NVIDIA GPU:** RTX 4070 Ti에서 large-v3를 측정한 제3자 테스트에서 CUDA 빌드는 약 15배 실시간 속도였습니다(제3자 수치이며 [비교 글](/ko/power-local-llm/local-whisper-stt-comparison)에서 인용, PromptQuorum이 측정한 값이 아닙니다).',
           '**CPU 전용:** README에는 최소 CPU 사양도 속도 수치도 없습니다. 속도는 프로세서와 모델에 따라 달라지므로 먼저 tiny나 base로 직접 가진 오디오 몇 분을 측정해 보십시오.',
@@ -3372,12 +3477,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 ./build/bin/whisper-cli -m models/ggml-medium.bin -f french-audio.wav -tr
 
 # 특정 GPU 선택(다중 GPU 머신)
-./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -g 0
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -dev 0
 
 # 기본 마이크로부터 실시간 전사
 ./build/bin/whisper-stream -m models/ggml-base.en.bin -t 8`,
         codeLanguage: 'bash',
-        note: '여기에 표시된 플래그(`-m` 모델 경로, `-f` 입력 파일, `-osrt` SRT 출력, `-tr` 영어 번역, `-g`/`--gpu-device` GPU 선택, `-t` 스레드 수)는 프로젝트의 `--help` 출력과 README에 문서화되어 있습니다. CLI 옵션은 버전에 따라 달라질 수 있으므로, 설치한 버전의 현재 플래그 세트를 확인하려면 항상 `./build/bin/whisper-cli --help`를 실행하십시오.',
+        note: '여기에 표시된 플래그(`-m` 모델 경로, `-f` 입력 파일, `-osrt` SRT 출력, `-tr` 영어 번역, `-dev`/`--device` GPU 선택, `-t` 스레드 수)는 프로젝트의 `--help` 출력과 README에 문서화되어 있습니다. CLI 옵션은 버전에 따라 달라질 수 있으므로, 설치한 버전의 현재 플래그 세트를 확인하려면 항상 `./build/bin/whisper-cli --help`를 실행하십시오.',
         items: [
           '**pywhispercpp**는 whisper.cpp의 Python 바인딩을 제공하여, Metal/CUDA 가속을 활용하면서도 파일마다 CLI 바이너리를 호출하는 대신 Python 코드에서 호출하려는 팀에 적합합니다.',
           '**whisper.cpp에는 작은 로컬 HTTP 서버 예제**(`whisper-server`)도 포함되어 있어, 파일마다 CLI를 호출하는 대신 HTTP를 통해 오디오를 전송하려는 팀에 유용합니다 — Python 의존성 없이 기존 서비스에 whisper.cpp를 통합하는 데 도움이 됩니다.',
@@ -3405,7 +3510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'whisper.cpp는 전사 실행 환경이지, 완전한 대화형 AI나 화자 분리 제품이 아닙니다. 다음과 같은 상황에서는 적합한 도구가 아닙니다.',
         ],
         items: [
-          '**화자 분리("누가 무엇을 말했는가").** whisper.cpp는 말한 내용을 전사하지만, 여러 사람이 등장하는 녹음에서 서로 다른 화자를 기본적으로 분리하거나 표시하지 않습니다. 화자 분리를 위해서는 (예를 들어 whisper.cpp의 전사 결과를 화자 분리 도구와 결합하는 등) 별도의 모델이나 파이프라인을 추가로 얹어야 합니다.',
+          '**완전한 화자 분리("누가 무엇을 말했는가").** whisper.cpp는 제한적인 두 가지 옵션만 제공합니다. 스테레오 오디오용 `--diarize`와, 화자 전환을 표시하는 실험적 tinydiarize(`-tdrz`, `small.en-tdrz` 같은 `-tdrz` 모델 필요)입니다. 화자가 누구인지는 식별하지 않으므로 여러 사람의 녹음에는 보통 별도의 화자 분리 도구가 필요합니다.',
           '**대규모 환경에서 100밀리초 미만의 스트리밍 지연.** 내장된 `whisper-stream` 예제는 한 대의 머신에서 하나의 실시간 마이크에는 잘 작동하지만, whisper.cpp는 다수의 동시 사용자를 위해 전용 실시간 음성 API가 설계되는 것과 같은, 특별히 설계되어 수평적으로 확장되는 실시간 음성 인식 서비스는 아닙니다.',
           '**비전문가를 위한 간편 설치는 없습니다.** whisper.cpp는 대부분 소스에서 빌드해 쓰는 명령줄 도구이며, 프로젝트 README에 CMake 빌드 방법이 문서화되어 있고 공식 저장소에서 비개발자용 그래픽 설치 프로그램이나 앱 스토어 등록은 찾지 못했습니다. 클릭만으로 쓰는 변환 앱을 원한다면 whisper.cpp 위에 만들어진 GUI 앱이나 호스팅형 변환 서비스를 살펴보십시오.',
           '**Python 중심 파이프라인에서 NVIDIA GPU 처리량을 끝까지 끌어내려는 경우.** 제3자 테스트([x2q.net](https://www.x2q.net/post/whisper-backend-shootout/); RTX 4070 Ti, large-v3)에서 faster-whisper는 약 23배 실시간 속도, whisper.cpp의 CUDA 경로는 약 15배였습니다([비교 글](/ko/power-local-llm/local-whisper-stt-comparison)에서 다루며, 이 측정은 저희가 직접 수행한 것이 아닙니다). 이미 NVIDIA GPU 위에서 Python 서비스를 운영 중이라면 faster-whisper가 더 잘 맞는 경우가 많습니다.',
@@ -3473,15 +3578,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'whisper.cpp는 현재 누가 관리합니까?',
-            a: '이 프로젝트는 원작자 Georgi Gerganov가 설립한 GitHub 조직 ggml-org에서 관리되며 수백 명의 커뮤니티 개발자가 기여합니다. 릴리스도 활발해서 v1.9.5가 2026년 10월 6일에 게시되었고 저장소의 마지막 활동은 2026년 11월 13일입니다.',
+            a: '이 프로젝트는 원작자 Georgi Gerganov가 설립한 GitHub 조직 ggml-org에서 관리되며 수백 명의 커뮤니티 개발자가 기여합니다. 릴리스도 활발해서 v1.9.6이 2026년 11월 23일에 게시되었고 저장소의 마지막 활동은 2026년 12월 11일입니다.',
           },
           {
             q: 'whisper.cpp는 녹음 속 서로 다른 화자를 분리합니까?',
-            a: '기본적으로는 분리하지 않습니다. whisper.cpp는 음성을 텍스트로 전사하지만 자체적으로 화자 분리를 수행하지는 않습니다. "누가 무엇을 말했는가"가 필요하다면 전용 화자 분리 도구와 결합하거나, Whisper 전사 결과 위에 화자 분리를 추가하는 WhisperX를 사용하십시오.',
+            a: '제한적으로만 가능합니다. `--diarize`는 스테레오 오디오에서 동작하며, 실험적 tinydiarize 옵션(`-tdrz`)은 해당 모델로 화자 전환을 표시합니다. 화자의 신원은 식별하지 않습니다. "누가 무엇을 말했는가"가 필요하면 전용 화자 분리 도구와 결합하거나 WhisperX를 사용하십시오.',
           },
           {
             q: 'whisper.cpp는 내려받아도 안전합니까?',
             a: '공식 저장소 [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp)와 [릴리스 페이지](https://github.com/ggml-org/whisper.cpp/releases)에서만 받고, 재포장된 설치 파일과 비공식 미러는 피하십시오. 코드는 오픈 소스(MIT)이므로 직접 읽고 빌드할 수 있으며, 내려받은 파일을 실행하기 전에 소스나 공개된 체크섬을 확인하는 것이 좋습니다. 저희는 코드를 감사하지 않았으며, 어떤 다운로드도 안전을 보장할 수 없습니다.',
+          },
+          {
+            q: 'whisper.cpp의 최신 버전은 무엇입니까?',
+            a: '2026년 11월 23일에 게시된 v1.9.6입니다. 릴리스 노트에는 버전 번호 갱신, ggml 동기화, CLI의 단어 강조 출력(`-owts`) 수정 등이 포함됩니다. v1.9.5(2026년 10월 6일)는 ggml v0.26.0으로 올린 유지보수 릴리스였습니다. 업그레이드 전에 [Releases 페이지](https://github.com/ggml-org/whisper.cpp/releases)를 확인하십시오.',
           },
           {
             q: 'whisper.cpp v1.9.4와 v1.9.5에서 무엇이 바뀌었습니까?',
@@ -3490,6 +3599,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'whisper.cpp에는 RAM이 얼마나 필요합니까?',
             a: 'whisper.cpp README에 따르면 tiny 약 273 MB, base 약 388 MB, small 약 852 MB, medium 약 2.1 GB, large 약 3.9 GB입니다(개발자 발표 수치). 디스크의 파일 크기는 75 MiB, 142 MiB, 466 MiB, 1.5 GiB, 2.9 GiB입니다. 실제 사용량은 백엔드와 빌드 옵션에 따라 달라집니다.',
+          },
+          {
+            q: 'Windows나 Linux용 whisper.cpp는 어디에서 받습니까?',
+            a: '공식 GitHub 저장소를 이용하십시오. v1.9.6 릴리스 노트에 연결되고 사전 릴리스로 표시된 나이틀리 빌드 [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907)에는 `whisper-bin-x64.zip` 같은 Windows 압축 파일(CUDA, BLAS, Arm 버전 포함)과 Ubuntu x64 및 Arm 압축 파일이 있습니다. CMake로 소스에서 빌드할 수도 있습니다. PromptQuorum은 이 바이너리를 테스트하지 않았습니다.',
+          },
+          {
+            q: 'whisper.cpp에는 OpenAI 호환 서버가 있습니까?',
+            a: '`whisper-server`는 기본적으로 `/inference`를 제공하며 `json`, `verbose_json` 같은 `response_format` 값을 받습니다. `--inference-path`로 경로를 `/v1/audio/transcriptions`로 설정할 수 있습니다. OpenAI API와 완전히 호환된다고 가정하지 말고 [server README](https://github.com/ggml-org/whisper.cpp/tree/master/examples/server)를 확인한 뒤 클라이언트를 시험하십시오. `--convert`(FFmpeg 필요)를 추가하면 WAV가 아닌 파일도 받습니다.',
           },
         ],
       },
@@ -3504,7 +3621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '출처',
         items: [
           '[GitHub의 whisper.cpp](https://github.com/ggml-org/whisper.cpp) — 공식 저장소: README, 설치 안내, 라이선스, 릴리스 이력.',
-          '[whisper.cpp 릴리스](https://github.com/ggml-org/whisper.cpp/releases) — 버전 이력, v1.9.5(2026년 10월 6일) 포함.',
+          '[whisper.cpp 릴리스](https://github.com/ggml-org/whisper.cpp/releases) — 버전 이력, v1.9.6(2026년 11월 23일) 포함.',
           '[whisper.cpp 라이선스](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) — MIT 라이선스 전문.',
           '[OpenAI Whisper 발표](https://openai.com/index/whisper/) — 2022년 Whisper 모델의 최초 공개.',
         ],
@@ -3530,14 +3647,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/whisper-cpp-review',
       inLanguage: 'ko',
       datePublished: '2026-09-05',
-      dateModified: '2026-11-14',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
       audience: { '@type': 'Audience', audienceType: '로컬·오프라인 음성 인식 도구를 검토하는 개발자' },
       about: [
-        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.5', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
+        { '@type': 'SoftwareApplication', name: 'whisper.cpp', applicationCategory: 'DeveloperApplication', operatingSystem: 'macOS, Windows, Linux', softwareVersion: '1.9.6', license: 'https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE', url: 'https://github.com/ggml-org/whisper.cpp', sameAs: ['https://github.com/ggml-org/whisper.cpp'] },
         { '@type': 'Thing', name: 'OpenAI Whisper', sameAs: ['https://github.com/openai/whisper', 'https://openai.com/index/whisper/'] },
         { '@type': 'Thing', name: '음성 인식' },
         { '@type': 'Thing', name: 'Local LLM' },

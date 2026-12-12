@@ -15,3 +15,272 @@
 - أحدث إصدار من Piper TTS على GitHub هو 1.9.1، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 根据项目的[Releases页面](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)，Piper TTS在GitHub上的最新版本为1.9.1，发布于2026年12月11日（2026年12月12日核对）。PromptQuorum未测试此版本。
 - 프로젝트의 [Releases 페이지](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)에 따르면 GitHub의 Piper TTS 최신 릴리스는 2026년 12월 11일에 공개된 1.9.1입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- Piper is worth using if you want fast, fully local text-to-speech that runs on CPU-only hardware, including a Raspberry Pi, without sending any text to a cloud API. It was created within the Rhasspy open-source voice-assistant project by Michael Hansen and is best known as the local text-to-speech e
+- Latest release: v1.9.1, published December 11, 2026, per the project\'s GitHub releases page.
+- Latest release: v1.9.1, published December 11, 2026.
+- **The original repository, [rhasspy/piper](https://github.com/rhasspy/piper), was widely adopted** in open-source home-automation and accessibility projects and collected over 11,000 GitHub stars under its MIT license. [Home Assistant](https://www.home-assistant.io/) uses Piper for text-to-speech in
+- **Command-line synthesis.** Run `python3 -m piper_tts` with a downloaded voice model to synthesize a WAV file or stream audio directly to your speakers.
+- Run `pip install piper-tts` in a Python environment (Python 3.9+ recommended). This installs the package (imported as `piper_tts`; named `piper` before version 1.9.0, and the old name still works with a deprecation warning) and its ONNX Runtime dependency; no GPU or CUDA setup is required for CPU-on
+- Run `python3 -m piper_tts.download_voices` with no arguments to list available voices, then `python3 -m piper_tts.download_voices en_US-lessac-medium` to download a specific one to the current directory.
+- Run `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'` to write a WAV file. If you have `ffplay` installed, drop the `-f` flag to hear the audio immediately instead of saving it.
+- For repeated use inside an application, `from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")` then `voice.synthesize_wav(text, wav_file)` avoids the CLI\'s per-call startup cost.
+- For a production or repeated-use setup, run Piper\'s HTTP web server mode so the voice model stays loaded in memory instead of reloading on every CLI invocation. Install the extra with `pip install \'piper-tts[http]\'`, start it with `python3 -m piper_tts.http_server -m en_US-lessac-medium` (port 50
+- **GPL-3.0 is a copyleft license, which is meaningfully different from MIT for commercial use.** The engine is free to use, including commercially, but each voice model carries its own terms, and some exclude commercial use. But GPL-3.0 requires that if you distribute a modified version of Piper\'s o
+- **There is no paid tier, subscription, or license fee for Piper itself.** The only costs are the hardware you run it on and your own development time. Voice models are downloaded separately from a shared [Hugging Face repository](https://huggingface.co/rhasspy/piper-voices/tree/main); check the lice
+- English narration research model (not a Piper-style voice catalog)
+- Yes. Home Assistant\'s local voice setup uses Piper for text-to-speech. The [Home Assistant documentation](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) says that on a Raspberry Pi, medium-quality models can generate 1.6 seconds of speech per second; PromptQuorum has not
+- The latest release is [v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), published on December 11, 2026, which is also the project\'s last upstream update checked for this page. It fixes a memory leak in long-running processes such as the web server. Version 1.9.0 renamed the Pyt
+- Which languages and voices does Piper support?
+- The project\'s [voice list](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) covers dozens of languages, including English, German, Spanish, French, Portuguese, Chinese, Japanese, Korean and Arabic. For US English, `en_US-joe-medium` is one voice whose dataset is listed as CC0. Each
+- Can I use Piper voices commercially?
+- It depends on the voice. The Piper project grants no license over voice models, so check each voice\'s `MODEL_CARD`, including the base voice it was fine-tuned from. The project keeps a [list of voices whose training chain permits commercial use](https://github.com/OHF-Voice/piper1-gpl/blob/main/doc
+- Does Piper do speech-to-text (STT)?
+- No. Piper only turns text into speech. For speech-to-text, pair it with [whisper.cpp](/power-local-llm/whisper-cpp-review) or [faster-whisper](/power-local-llm/faster-whisper-review).
+- Can I run Piper as a server or API?
+- Yes. Install `pip install \'piper-tts[http]\'` and run `python3 -m piper_tts.http_server -m en_US-lessac-medium`. The [HTTP server](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) listens on port 5000 by default, offers a test page in the browser and returns WAV audio from a POST
+- Where can I hear Piper voice samples?
+- The project publishes [audio samples for its voices](https://rhasspy.github.io/piper-samples/). Listen to the voice in your target language before you build on it.
+- Piper is a practical way to run local text-to-speech on modest hardware: it works on CPU alone and provides the speech output in Home Assistant\'s local voice pipeline. What has changed, and what every reader evaluating it in 2026 needs to know, is the license: the actively maintained repository mov
+- [piper1-gpl releases](https://github.com/OHF-Voice/piper1-gpl/releases) — version history, including v1.9.1 (December 11, 2026).
+- [Piper voice licensing](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) and [commercial-use voice list](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — the project\'s own notes on voice model terms.
+- [Voice list](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md), [audio samples](https://rhasspy.github.io/piper-samples/), [web server docs](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) and [changelog](https://github.com/OHF-Voice/piper1-gpl/blob/main/CHANGELOG
+- [Home Assistant: local voice assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper in the local voice pipeline.
+- [Piper vs Kokoro TTS](/power-local-llm/piper-vs-kokoro-tts) — a side-by-side look at two local text-to-speech options.
+- Piper lohnt sich, wenn Sie schnelle, vollständig lokale Sprachsynthese wollen, die auf reiner CPU-Hardware läuft — einschließlich eines Raspberry Pi — ohne Text an eine Cloud-API zu senden. Es entstand innerhalb des Open-Source-Sprachassistenten-Projekts Rhasspy durch Michael Hansen und ist vor alle
+- Aktuelle Version: v1.9.1, veröffentlicht am 11. Dezember 2026, laut der GitHub-Releases-Seite des Projekts.
+- Aktuelle Version: v1.9.1, veröffentlicht am 11. Dezember 2026.
+- **Das ursprüngliche Repository, [rhasspy/piper](https://github.com/rhasspy/piper), wurde in Open-Source-Projekten zu Heimautomatisierung und Barrierefreiheit breit eingesetzt** und sammelte unter seiner MIT-Lizenz über 11.000 GitHub-Sterne. [Home Assistant](https://www.home-assistant.io/) nutzt Pipe
+- **Sprachsynthese über die Kommandozeile.** Mit `python3 -m piper_tts` und einem heruntergeladenen Stimmmodell lässt sich eine WAV-Datei erzeugen oder Audio direkt an die Lautsprecher streamen.
+- `pip install piper-tts` in einer Python-Umgebung ausführen (Python 3.9+ empfohlen). Damit werden das Paket (Importname `piper_tts`; vor Version 1.9.0 `piper`, der alte Name funktioniert noch mit einer Deprecation-Warnung) und seine ONNX-Runtime-Abhängigkeit installiert; für reine CPU-Nutzung ist kei
+- `python3 -m piper_tts.download_voices` ohne Argumente ausführen, um verfügbare Stimmen aufzulisten, dann `python3 -m piper_tts.download_voices en_US-lessac-medium`, um eine bestimmte Stimme in das aktuelle Verzeichnis herunterzuladen.
+- `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'` ausführen, um eine WAV-Datei zu schreiben. Bei installiertem `ffplay` kann das Flag `-f` weggelassen werden, um das Audio sofort zu hören, statt es zu speichern.
+- Für wiederholte Nutzung innerhalb einer Anwendung vermeidet `from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")` gefolgt von `voice.synthesize_wav(text, wav_file)` die Startkosten der Kommandozeile bei jedem Aufruf.
+- Für Produktions- oder Dauerbetrieb den HTTP-Webserver-Modus von Piper ausführen, damit das Stimmmodell im Speicher bleibt, statt bei jedem Kommandozeilenaufruf neu geladen zu werden. Das Extra mit `pip install \'piper-tts[http]\'` installieren, den Server mit `python3 -m piper_tts.http_server -m en_
+- **GPL-3.0 ist eine Copyleft-Lizenz, die sich für die kommerzielle Nutzung deutlich von MIT unterscheidet.** Die Engine darf kostenlos genutzt werden, auch kommerziell; jedes Stimmmodell hat jedoch eigene Bedingungen, und manche schließen die kommerzielle Nutzung aus. GPL-3.0 verlangt aber, dass eine
+- **Für Piper selbst gibt es keine Bezahlstufe, kein Abonnement und keine Lizenzgebühr.** Die einzigen Kosten sind die Hardware, auf der es läuft, sowie die eigene Entwicklungszeit. Stimmmodelle werden separat aus einem gemeinsamen [Hugging-Face-Repository](https://huggingface.co/rhasspy/piper-voices/
+- Forschungsmodell für englische Erzählstimmen (kein Stimmkatalog wie Piper)
+- Ja. Die lokale Sprachsteuerung von Home Assistant nutzt Piper für die Sprachausgabe. Laut der [Home-Assistant-Dokumentation](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) erzeugen Modelle mittlerer Qualität auf einem Raspberry Pi 1,6 Sekunden Sprache pro Sekunde; PromptQ
+- Die neueste Version ist [v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), veröffentlicht am 11. Dezember 2026; das ist zugleich das letzte für diese Seite geprüfte Upstream-Update. Sie behebt ein Speicherleck in lang laufenden Prozessen wie dem Webserver. Mit Version 1.9.0 wurde
+- Gibt es deutsche Piper-Stimmen?
+- Ja. Die [Stimmenliste](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) enthält deutsche Stimmen (de_DE) wie `de_DE-thorsten-medium`, deren Datensatz als CC0 ausgewiesen ist. Andere Qualitätsstufen wie `de_DE-thorsten-high` gehen laut Projekt noch auf lessac-Daten zurück. Piper unte
+- Darf ich Piper-Stimmen kommerziell nutzen?
+- Das hängt von der Stimme ab. Das Piper-Projekt vergibt keine Lizenz an Stimmmodellen; prüfen Sie die `MODEL_CARD` jeder Stimme samt der Basisstimme, von der sie abgeleitet wurde. Das Projekt führt eine [Liste von Stimmen, deren Trainingskette die kommerzielle Nutzung erlaubt](https://github.com/OHF-
+- Kann Piper auch Sprache erkennen (STT)?
+- Nein. Piper wandelt nur Text in Sprache um. Für die Spracherkennung kombinieren Sie es mit [whisper.cpp](/de/power-local-llm/whisper-cpp-review) oder [faster-whisper](/de/power-local-llm/faster-whisper-review).
+- Kann ich Piper als Server oder API betreiben?
+- Ja. Installieren Sie `pip install \'piper-tts[http]\'` und starten Sie `python3 -m piper_tts.http_server -m en_US-lessac-medium`. Der [HTTP-Server](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) lauscht standardmäßig auf Port 5000, bietet eine Testseite im Browser und liefert WA
+- Wo kann ich Piper-Stimmen testen und anhören?
+- Das Projekt stellt [Hörbeispiele für seine Stimmen](https://rhasspy.github.io/piper-samples/) bereit. Hören Sie sich die Stimme in Ihrer Zielsprache an, bevor Sie darauf aufbauen.
+- Piper ist ein praktischer Weg zu lokaler Sprachsynthese auf bescheidener Hardware: Es läuft allein auf der CPU und liefert die Sprachausgabe in der lokalen Sprachpipeline von Home Assistant. Was sich geändert hat und was jeder, der Piper 2026 prüft, wissen muss, ist die Lizenz: Das aktiv gepflegte R
+- [piper1-gpl-Releases](https://github.com/OHF-Voice/piper1-gpl/releases) — Versionshistorie, einschließlich v1.9.1 (11. Dezember 2026).
+- [Stimmlizenzierung](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) und [kommerziell nutzbare Stimmen](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — Angaben des Projekts zu den Bedingungen der Stimmmodelle.
+- [Stimmenliste](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md), [Hörbeispiele](https://rhasspy.github.io/piper-samples/), [Webserver-Dokumentation](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) und [Änderungsprotokoll](https://github.com/OHF-Voice/piper1-gpl/b
+- [Home Assistant: lokaler Sprachassistent](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper in der lokalen Sprachpipeline.
+- [Piper vs. Kokoro TTS](/de/power-local-llm/piper-vs-kokoro-tts) — zwei lokale Sprachsynthese-Optionen im Vergleich.
+- Piper vaut le détour si vous voulez une synthèse vocale rapide et entièrement locale, fonctionnant sur du matériel CPU seul — y compris un Raspberry Pi — sans envoyer de texte à une API cloud. Il a été créé au sein du projet open source d\'assistant vocal Rhasspy par Michael Hansen et est surtout co
+- Dernière version : v1.9.1, publiée le 11 décembre 2026, selon la page des releases GitHub du projet.
+- Dernière version : v1.9.1, publiée le 11 décembre 2026.
+- **Le dépôt d\'origine, [rhasspy/piper](https://github.com/rhasspy/piper), a été largement adopté** par des projets open source de domotique et d\'accessibilité et a réuni plus de 11 000 étoiles GitHub sous sa licence MIT. [Home Assistant](https://www.home-assistant.io/) utilise Piper pour la synthès
+- **Synthèse en ligne de commande.** Exécuter `python3 -m piper_tts` avec un modèle de voix téléchargé pour synthétiser un fichier WAV ou diffuser l\'audio directement vers vos haut-parleurs.
+- Exécuter `pip install piper-tts` dans un environnement Python (Python 3.9+ recommandé). Cela installe le paquet (importé sous le nom `piper_tts` ; `piper` avant la version 1.9.0, ancien nom encore accepté avec un avertissement d\'obsolescence) et sa dépendance ONNX Runtime ; aucune configuration GPU
+- Exécuter `python3 -m piper_tts.download_voices` sans argument pour lister les voix disponibles, puis `python3 -m piper_tts.download_voices en_US-lessac-medium` pour en télécharger une dans le répertoire courant.
+- Exécuter `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'` pour écrire un fichier WAV. Avec `ffplay` installé, omettre `-f` pour entendre l\'audio immédiatement au lieu de l\'enregistrer.
+- Pour un usage répété dans une application, `from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")` puis `voice.synthesize_wav(text, wav_file)` évite le coût de démarrage de la CLI à chaque appel.
+- Pour une configuration en production ou à usage répété, exécuter le mode serveur web HTTP de Piper afin que le modèle de voix reste chargé en mémoire au lieu d\'être rechargé à chaque appel de la CLI. Installez l\'extra avec `pip install \'piper-tts[http]\'`, démarrez le serveur avec `python3 -m pip
+- **GPL-3.0 est une licence copyleft, ce qui la distingue nettement de MIT pour un usage commercial.** Le moteur est gratuit, y compris pour un usage commercial, mais chaque modèle de voix a ses propres conditions et certains excluent cet usage. Mais GPL-3.0 exige que si vous distribuez une version mo
+- **Il n\'y a aucune offre payante, abonnement ou frais de licence pour Piper lui-même.** Les seuls coûts sont le matériel sur lequel il fonctionne et votre propre temps de développement. Les modèles de voix sont téléchargés séparément depuis un [dépôt Hugging Face](https://huggingface.co/rhasspy/pipe
+- Modèle de recherche pour la narration en anglais (pas un catalogue de voix comme Piper)
+- Oui. La commande vocale locale de Home Assistant utilise Piper pour la synthèse vocale. Selon la [documentation de Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/), les modèles de qualité moyenne produisent sur un Raspberry Pi 1,6 seconde de parole par secon
+- La dernière version est [v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publiée le 11 décembre 2026 ; c\'est aussi la dernière mise à jour du projet vérifiée pour cette page. Elle corrige une fuite de mémoire dans les processus de longue durée comme le serveur web. La version 
+- Existe-t-il des voix Piper en français ?
+- Oui. La [liste des voix](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) propose des voix françaises (fr_FR) comme `fr_FR-siwis-medium` et `fr_FR-mls-medium`, dont les données sont indiquées en CC BY 4.0, avec obligation de citer la source. Piper couvre aussi des dizaines d\'autres
+- Puis-je utiliser les voix Piper à des fins commerciales ?
+- Cela dépend de la voix. Le projet Piper n\'accorde aucune licence sur les modèles de voix : vérifiez la `MODEL_CARD` de chaque voix, y compris la voix de base dont elle dérive. Le projet tient une [liste des voix dont toute la chaîne d\'entraînement autorise l\'usage commercial](https://github.com/O
+- Piper fait-il aussi la reconnaissance vocale (STT) ?
+- Non. Piper transforme uniquement du texte en parole. Pour la reconnaissance vocale, associez-le à [whisper.cpp](/fr/power-local-llm/whisper-cpp-review) ou [faster-whisper](/fr/power-local-llm/faster-whisper-review).
+- Peut-on utiliser Piper comme serveur ou API ?
+- Oui. Installez `pip install \'piper-tts[http]\'` puis lancez `python3 -m piper_tts.http_server -m en_US-lessac-medium`. Le [serveur HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) écoute par défaut sur le port 5000, propose une page de test dans le navigateur et renvoie un 
+- Où écouter et tester les voix Piper ?
+- Le projet publie des [échantillons audio de ses voix](https://rhasspy.github.io/piper-samples/). Écoutez la voix dans votre langue avant de construire dessus.
+- Piper est un moyen pratique d\'obtenir une synthèse vocale locale sur du matériel modeste : il fonctionne sur CPU seul et fournit la voix du pipeline vocal local de Home Assistant. Ce qui a changé, et que tout lecteur évaluant Piper en 2026 doit connaître, c\'est la licence : le dépôt activement mai
+- [Releases piper1-gpl](https://github.com/OHF-Voice/piper1-gpl/releases) — historique des versions, y compris v1.9.1 (11 décembre 2026).
+- [Licences des voix](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) et [voix utilisables commercialement](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — les précisions du projet sur les conditions des modèles de voix.
+- [Liste des voix](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md), [échantillons audio](https://rhasspy.github.io/piper-samples/), [documentation du serveur web](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) et [journal des modifications](https://github.com/OHF
+- [Home Assistant : assistant vocal local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper dans le pipeline vocal local.
+- [Piper ou Kokoro TTS](/fr/power-local-llm/piper-vs-kokoro-tts) — deux options de synthèse vocale locale comparées.
+- Piper merece la pena si quieres síntesis de voz rápida y totalmente local que funcione en hardware solo con CPU, incluida una Raspberry Pi, sin enviar texto a una API en la nube. Se creó dentro del proyecto de asistente de voz de código abierto Rhasspy por Michael Hansen y es conocido sobre todo com
+- Última versión: v1.9.1, publicada el 11 de diciembre de 2026, según la página de releases de GitHub del proyecto.
+- Última versión: v1.9.1, publicada el 11 de diciembre de 2026.
+- **El repositorio original, [rhasspy/piper](https://github.com/rhasspy/piper), fue muy adoptado** en proyectos de código abierto de domótica y accesibilidad y reunió más de 11.000 estrellas en GitHub bajo su licencia MIT. [Home Assistant](https://www.home-assistant.io/) usa Piper para la síntesis de 
+- **Síntesis por línea de comandos.** Ejecuta `python3 -m piper_tts` con un modelo de voz descargado para generar un archivo WAV o transmitir audio directamente a tus altavoces.
+- Ejecuta `pip install piper-tts` en un entorno Python (se recomienda Python 3.9+). Esto instala el paquete (se importa como `piper_tts`; antes de la versión 1.9.0 era `piper`, nombre que aún funciona con un aviso de obsolescencia) y su dependencia de ONNX Runtime; no se necesita configuración de GPU 
+- Ejecuta `python3 -m piper_tts.download_voices` sin argumentos para listar las voces disponibles, y luego `python3 -m piper_tts.download_voices en_US-lessac-medium` para descargar una voz concreta al directorio actual.
+- Ejecuta `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'` para escribir un archivo WAV. Con `ffplay` instalado, omite `-f` para escuchar el audio de inmediato en lugar de guardarlo.
+- Para uso repetido dentro de una aplicación, `from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")` seguido de `voice.synthesize_wav(text, wav_file)` evita el coste de arranque de la CLI en cada llamada.
+- Para una configuración de producción o de uso repetido, ejecuta el modo servidor web HTTP de Piper para que el modelo de voz permanezca cargado en memoria en lugar de recargarse en cada llamada a la CLI. Instala el extra con `pip install \'piper-tts[http]\'`, arranca el servidor con `python3 -m pipe
+- **GPL-3.0 es una licencia copyleft, lo cual es una diferencia real frente a MIT para uso comercial.** El motor es gratuito, también para uso comercial, pero cada modelo de voz tiene sus propias condiciones y algunos excluyen ese uso. Pero GPL-3.0 exige que, si distribuyes una versión modificada del 
+- **No hay nivel de pago, suscripción ni tarifa de licencia para Piper en sí.** Los únicos costes son el hardware en el que se ejecuta y tu propio tiempo de desarrollo. Los modelos de voz se descargan por separado desde un [repositorio compartido de Hugging Face](https://huggingface.co/rhasspy/piper-v
+- Modelo de investigación para narración en inglés (no es un catálogo de voces como Piper)
+- Sí. El control por voz local de Home Assistant usa Piper para la síntesis de voz. La [documentación de Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) indica que en una Raspberry Pi los modelos de calidad media generan 1,6 segundos de voz por segundo; Promp
+- La última versión es [v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publicada el 11 de diciembre de 2026, que es también la última actualización del proyecto comprobada para esta página. Corrige una fuga de memoria en procesos de larga duración como el servidor web. La versió
+- ¿Hay voces de Piper en español?
+- Sí. La [lista de voces](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) incluye voces en español de España, México y Argentina (es_ES, es_MX, es_AR), por ejemplo `es_ES-davefx-medium`, cuyo conjunto de datos figura como CC0. No todas permiten uso comercial. Piper cubre además decen
+- ¿Puedo usar las voces de Piper con fines comerciales?
+- Depende de la voz. El proyecto Piper no concede licencia sobre los modelos de voz: revisa la `MODEL_CARD` de cada voz, incluida la voz base de la que deriva. El proyecto mantiene una [lista de voces cuya cadena de entrenamiento permite el uso comercial](https://github.com/OHF-Voice/piper1-gpl/blob/m
+- ¿Piper hace reconocimiento de voz (STT)?
+- No. Piper solo convierte texto en voz. Para reconocimiento de voz, combínalo con [whisper.cpp](/es/power-local-llm/whisper-cpp-review) o [faster-whisper](/es/power-local-llm/faster-whisper-review).
+- ¿Puedo usar Piper como servidor o API?
+- Sí. Instala `pip install \'piper-tts[http]\'` y ejecuta `python3 -m piper_tts.http_server -m en_US-lessac-medium`. El [servidor HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) escucha por defecto en el puerto 5000, ofrece una página de prueba en el navegador y devuelve audi
+- ¿Dónde puedo escuchar muestras de las voces de Piper?
+- El proyecto publica [muestras de audio de sus voces](https://rhasspy.github.io/piper-samples/). Escucha la voz en tu idioma antes de basar un proyecto en ella.
+- Piper es una forma práctica de tener síntesis de voz local en hardware modesto: funciona solo con CPU y pone la voz del flujo de voz local de Home Assistant. Lo que sí ha cambiado, y lo que cualquiera que evalúe Piper en 2026 debe saber, es la licencia: el repositorio activamente mantenido pasó de M
+- [Releases de piper1-gpl](https://github.com/OHF-Voice/piper1-gpl/releases) — historial de versiones, incluida la v1.9.1 (11 de diciembre de 2026).
+- [Licencias de las voces](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) y [voces de uso comercial](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — notas del propio proyecto sobre las condiciones de los modelos de voz.
+- [Lista de voces](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md), [muestras de audio](https://rhasspy.github.io/piper-samples/), [documentación del servidor web](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) y [registro de cambios](https://github.com/OHF-Voice
+- [Home Assistant: asistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper en el flujo de voz local.
+- [Piper frente a Kokoro TTS](/es/power-local-llm/piper-vs-kokoro-tts) — dos opciones de síntesis de voz local comparadas.
+- クラウドAPIにテキストを送らず、Raspberry Piを含むCPUのみのハードウェアで動作する高速で完全にローカルな音声合成が欲しいなら、Piperは検討する価値があります。もともとはオープンソースの音声アシスタントプロジェクトRhasspyの中でMichael Hansen氏が開発し、Home Assistantの音声パイプラインで使われるローカルTTSエンジンとして最もよく知られています。今も保守されているかというと、答えはイエスです。2025年10月6日に元のリポジトリrhasspy/piperがアーカイブされた後も、開発はOpen Home Foundationの下、新しいリポジト
+- 最新リリース:v1.9.1、2026年12月11日公開(プロジェクトのGitHubリリースページより)。
+- 最新リリース:v1.9.1、2026年12月11日公開。
+- **元のリポジトリ[rhasspy/piper](https://github.com/rhasspy/piper)は、オープンソースのホームオートメーションとアクセシビリティのプロジェクトで広く採用されました。** MITライセンスの下で11,000を超えるGitHubスターを集めています。[Home Assistant](https://www.home-assistant.io/)は、ローカル音声パイプラインの音声合成にPiperを使っています。
+- **コマンドラインでの合成。** ダウンロード済みの声モデルとともに`python3 -m piper_tts`を実行すると、WAVファイルを生成したり、音声をスピーカーへ直接ストリーミングしたりできます。
+- Python環境(Python 3.9以上を推奨)で`pip install piper-tts`を実行します。これでパッケージ(インポート名は`piper_tts`。バージョン1.9.0より前は`piper`で、旧名も非推奨の警告付きで動作します)とそのONNX Runtime依存関係がインストールされます。CPUのみの利用であればGPUやCUDAのセットアップは不要です。
+- 引数なしで`python3 -m piper_tts.download_voices`を実行して利用可能な声を一覧表示し、次に`python3 -m piper_tts.download_voices en_US-lessac-medium`を実行して特定の声をカレントディレクトリにダウンロードします。
+- `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'`を実行してWAVファイルを書き出します。`ffplay`がインストールされていれば、`-f`フラグを省略することで保存する代わりにすぐに音声を聞けます。
+- アプリケーション内で繰り返し利用する場合、`from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")`の後に`voice.synthesize_wav(text, wav_file)`を呼ぶことで、呼び出しのたびに発生するCLIの起動コストを避けられます。
+- 本番環境や繰り返し利用する構成では、PiperのHTTP Webサーバーモードを実行し、CLI呼び出しのたびに再読み込みするのではなく、声モデルをメモリ上に保持し続けるようにします。 `pip install \'piper-tts[http]\'`で追加機能をインストールし、`python3 -m piper_tts.http_server -m en_US-lessac-medium`で起動します(既定ポートは5000)。`text`フィールドを持つJSONを`/synthesize`にPOSTします。
+- **GPL-3.0はコピーレフト・ライセンスであり、商用利用においてMITとは大きく異なります。** エンジン自体は商用を含めて無料で使えますが、声モデルごとに独自の条件があり、商用利用を認めないものもあります。しかし、GPL-3.0では、Piper自身のソースコードの改変版を配布する場合 — たとえば自社製品に組み込んだり静的リンクしたりしたフォークなど — その改変されたソースコードを同じGPL-3.0の条件で公開する必要があります。Piperを未改変の外部ツールとして使う(そのCLI・Pythonパッケージ・Webサーバーを別プロセスとして呼び出す)場合、通常は自社アプリケーションの他の
+- **Piper自体に有料プラン、サブスクリプション、ライセンス料はありません。** 実際にかかるコストは、実行するハードウェアと自身の開発時間のみです。声モデルは共有の[Hugging Faceリポジトリ](https://huggingface.co/rhasspy/piper-voices/tree/main)から個別にダウンロードします。声は異なるコミュニティメンバーによって提供されており、Piper本体と同じライセンスであるとは限らないため、再配布する前に各声に記載されたライセンスを確認してください。 このページの例で使う`en_US-lessac-medium`は、プロジェクトの[声
+- 英語ナレーション向けの研究モデル(Piperのような声の一覧ではない)
+- はい。Home Assistantのローカル音声操作は、音声合成にPiperを使います。[Home Assistantのドキュメント](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)によると、Raspberry Piでは中品質モデルが1秒あたり1.6秒分の音声を生成します。PromptQuorumはこの数値を検証していません。
+- 最新版は[v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)で、2026年12月11日に公開されました。これは本ページで確認した上流の最終更新でもあります。ウェブサーバーのような長時間稼働するプロセスのメモリリークが修正されています。1.9.0ではPythonパッケージ名が`piper`から`piper_tts`に変わりました。旧来のインポートは警告付きで動作しますが、2.0で削除される予定です。PromptQuorumはこれらのリリースを検証していません。
+- はい。[声の一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)に日本語(ja_JP)の`ja_JP-hi_fi_captain-medium`があります。Piper 1.7.0以降が必要で、日本語の音素化には`pip install \'piper-tts[ja]\'`を使います。[モデルカード](https://huggingface.co/rhasspy/piper-voices/blob/main/ja/ja_JP/hi_fi_captain/medium/MODEL_CARD)ではデータセットがCC
+- 声によって異なります。Piperプロジェクトは声モデルのライセンスを付与していないため、各声の`MODEL_CARD`と、元になった声も確認してください。プロジェクトは[学習の系譜全体が商用利用を認める声の一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md)を公開しており、`en_US-lessac-medium`は含まれていません。これは法的助言ではありません。
+- いいえ。Piperはテキストを音声に変換するだけです。音声認識には[whisper.cpp](/ja/power-local-llm/whisper-cpp-review)や[faster-whisper](/ja/power-local-llm/faster-whisper-review)を組み合わせます。
+- はい。`pip install \'piper-tts[http]\'`でインストールし、`python3 -m piper_tts.http_server -m en_US-lessac-medium`を実行します。[HTTPサーバー](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)は既定でポート5000を使い、ブラウザーの試用ページがあり、`/synthesize`へのPOSTにWAV音声を返します。
+- プロジェクトが[各声の音声サンプル](https://rhasspy.github.io/piper-samples/)を公開しています。採用する前に、使いたい言語の声を聞いて確認してください。
+- Piperは、控えめなハードウェアでローカル音声合成を動かす実用的な手段です。CPUだけで動作し、Home Assistantのローカル音声パイプラインで音声出力を担っています。変わったのは、そして2026年にPiperを評価するすべての人が知っておくべきなのは、ライセンスです。実際に保守されているリポジトリは、2025年にOpen Home Foundationへ開発が移行した際にMITからGPL-3.0-or-laterへ変わりました。これは、改変したPiperのソースコードをクローズドソース製品に組み込んで配布しようとしている人にとって実質的な違いです。それでも無料で、十分に文書化されて
+- [piper1-gplのリリース](https://github.com/OHF-Voice/piper1-gpl/releases) — v1.9.1(2026年12月11日)を含むバージョン履歴。
+- [声のライセンス](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)と[商用利用できる声の一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — 声モデルの条件に関するプロジェクトの説明。
+- [声の一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)、[音声サンプル](https://rhasspy.github.io/piper-samples/)、[ウェブサーバーの資料](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)、[変更履歴](https://github.com/OHF-Voice/piper1-gpl/blob/main/CHANGELOG.md)。
+- [Home Assistant:ローカル音声アシスタント](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — ローカル音声パイプラインでのPiper。
+- [Piper対Kokoro TTS](/ja/power-local-llm/piper-vs-kokoro-tts) — 2つのローカル音声合成の比較。
+- O Piper vale a pena se você quer síntese de voz rápida e totalmente local, que roda em hardware somente com CPU, incluindo um Raspberry Pi, sem enviar texto para uma API na nuvem. Ele foi criado dentro do projeto de assistente de voz de código aberto Rhasspy por Michael Hansen e é mais conhecido com
+- Última versão: v1.9.1, publicada em 11 de dezembro de 2026, segundo a página de releases do projeto no GitHub.
+- Última versão: v1.9.1, publicada em 11 de dezembro de 2026.
+- **O repositório original, [rhasspy/piper](https://github.com/rhasspy/piper), foi amplamente adotado** em projetos de código aberto de automação residencial e acessibilidade e reuniu mais de 11.000 estrelas no GitHub sob sua licença MIT. O [Home Assistant](https://www.home-assistant.io/) usa o Piper 
+- **Síntese via linha de comando.** Execute `python3 -m piper_tts` com um modelo de voz baixado para sintetizar um arquivo WAV ou transmitir áudio diretamente para os alto-falantes.
+- Execute `pip install piper-tts` em um ambiente Python (recomenda-se Python 3.9+). Isso instala o pacote (importado como `piper_tts`; antes da versão 1.9.0 era `piper`, nome que ainda funciona com um aviso de descontinuação) e sua dependência do ONNX Runtime; nenhuma configuração de GPU ou CUDA é nec
+- Execute `python3 -m piper_tts.download_voices` sem argumentos para listar as vozes disponíveis, depois `python3 -m piper_tts.download_voices en_US-lessac-medium` para baixar uma voz específica para o diretório atual.
+- Execute `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'` para escrever um arquivo WAV. Com o `ffplay` instalado, omita o `-f` para ouvir o áudio imediatamente em vez de salvá-lo.
+- Para uso repetido dentro de uma aplicação, `from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")` seguido de `voice.synthesize_wav(text, wav_file)` evita o custo de inicialização da CLI a cada chamada.
+- Para uma configuração de produção ou de uso repetido, execute o modo servidor web HTTP do Piper para que o modelo de voz permaneça carregado na memória em vez de ser recarregado a cada chamada da CLI. Instale o extra com `pip install \'piper-tts[http]\'`, inicie o servidor com `python3 -m piper_tts.
+- **A GPL-3.0 é uma licença copyleft, o que é uma diferença real em relação à MIT para uso comercial.** O mecanismo é gratuito, inclusive para uso comercial, mas cada modelo de voz tem condições próprias, e alguns excluem esse uso. Mas a GPL-3.0 exige que, se você distribuir uma versão modificada do p
+- **Não há plano pago, assinatura ou taxa de licença para o Piper em si.** Os únicos custos são o hardware em que ele roda e o seu próprio tempo de desenvolvimento. Os modelos de voz são baixados separadamente de um [repositório compartilhado no Hugging Face](https://huggingface.co/rhasspy/piper-voice
+- Modelo de pesquisa para narração em inglês (não é um catálogo de vozes como o Piper)
+- Sim. O controle por voz local do Home Assistant usa o Piper para a síntese de voz. A [documentação do Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) informa que, em um Raspberry Pi, modelos de qualidade média geram 1,6 segundo de fala por segundo; a Prompt
+- A versão mais recente é a [v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publicada em 11 de dezembro de 2026, que também é a última atualização do projeto verificada para esta página. Ela corrige um vazamento de memória em processos de longa duração, como o servidor web. A ve
+- O Piper tem vozes em português do Brasil?
+- Sim. A [lista de vozes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) inclui vozes pt_BR como `pt_BR-faber-medium`, `pt_BR-cadu-medium` e `pt_BR-jeff-medium`, com conjuntos de dados indicados como CC0. O Piper também cobre dezenas de outros idiomas.
+- Posso usar as vozes do Piper comercialmente?
+- Depende da voz. O projeto Piper não concede licença sobre os modelos de voz: verifique a `MODEL_CARD` de cada voz, incluindo a voz base da qual ela deriva. O projeto mantém uma [lista de vozes cuja cadeia de treinamento permite uso comercial](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CO
+- O Piper faz reconhecimento de fala (STT)?
+- Não. O Piper só converte texto em fala. Para reconhecimento de fala, combine-o com o [whisper.cpp](/pt/power-local-llm/whisper-cpp-review) ou o [faster-whisper](/pt/power-local-llm/faster-whisper-review).
+- Posso rodar o Piper como servidor ou API?
+- Sim. Instale `pip install \'piper-tts[http]\'` e execute `python3 -m piper_tts.http_server -m en_US-lessac-medium`. O [servidor HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) usa a porta 5000 por padrão, oferece uma página de teste no navegador e devolve áudio WAV a um POS
+- Onde ouvir amostras das vozes do Piper?
+- O projeto publica [amostras de áudio das vozes](https://rhasspy.github.io/piper-samples/). Ouça a voz no seu idioma antes de construir algo sobre ela.
+- O Piper é uma forma prática de ter síntese de voz local em hardware modesto: roda só na CPU e fornece a voz do pipeline de voz local do Home Assistant. O que mudou, e o que todo leitor que avaliar o Piper em 2026 precisa saber, é a licença: o repositório ativamente mantido passou de MIT para GPL-3.0
+- [Releases do piper1-gpl](https://github.com/OHF-Voice/piper1-gpl/releases) — histórico de versões, incluindo a v1.9.1 (11 de dezembro de 2026).
+- [Licenciamento de vozes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) e [vozes para uso comercial](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — notas do próprio projeto sobre as condições dos modelos de voz.
+- [Lista de vozes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md), [amostras de áudio](https://rhasspy.github.io/piper-samples/), [documentação do servidor web](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) e [registro de alterações](https://github.com/OHF-Voic
+- [Home Assistant: assistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — o Piper no pipeline de voz local.
+- [Piper ou Kokoro TTS](/pt/power-local-llm/piper-vs-kokoro-tts) — duas opções de síntese de voz local comparadas.
+- يستحق Piper الاستخدام إذا كنت تريد تحويل نص إلى كلام سريعًا ومحليًا بالكامل، يعمل على أجهزة تعتمد على CPU فقط — بما في ذلك Raspberry Pi — دون إرسال أي نص إلى واجهة برمجة سحابية. نشأ ضمن مشروع المساعد الصوتي مفتوح المصدر Rhasspy على يد Michael Hansen، وهو معروف بشكل خاص كمحرك TTS المحلي في خط أنابيب 
+- أحدث إصدار: v1.9.1، صدر في 11 ديسمبر 2026، وفق صفحة إصدارات المشروع على GitHub.
+- أحدث إصدار: v1.9.1، صدر في 11 ديسمبر 2026.
+- **نما المستودع الأصلي، [rhasspy/piper](https://github.com/rhasspy/piper)، وانتشر استخدامه** في مشاريع أتمتة المنازل والإتاحة مفتوحة المصدر، وجمع أكثر من 11,000 نجمة على GitHub تحت رخصة MIT. ويستخدم [Home Assistant](https://www.home-assistant.io/) محرك Piper لتحويل النص إلى كلام في خط الصوت المحلي لد
+- **التوليف عبر سطر الأوامر.** شغّل `python3 -m piper_tts` مع نموذج صوتي تم تنزيله لتوليف ملف WAV أو بث الصوت مباشرة إلى مكبرات الصوت.
+- شغّل `pip install piper-tts` في بيئة Python (يُنصح بإصدار 3.9 أو أحدث). يثبّت هذا الحزمة (تُستورد باسم `piper_tts`؛ وكان اسمها `piper` قبل الإصدار 1.9.0 ولا يزال الاسم القديم يعمل مع تحذير بالإهمال) واعتماديتها على ONNX Runtime؛ لا حاجة لإعداد GPU أو CUDA للاستخدام على CPU فقط.
+- شغّل `python3 -m piper_tts.download_voices` دون معاملات لعرض الأصوات المتاحة، ثم `python3 -m piper_tts.download_voices en_US-lessac-medium` لتنزيل صوت محدد إلى المجلد الحالي.
+- شغّل `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'` لكتابة ملف WAV. عند تثبيت `ffplay`، احذف العلامة `-f` لسماع الصوت فورًا بدلًا من حفظه.
+- للاستخدام المتكرر داخل تطبيق، يتجنب `from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")` متبوعًا بـ`voice.synthesize_wav(text, wav_file)` تكلفة بدء تشغيل سطر الأوامر عند كل استدعاء.
+- لإعداد إنتاجي أو استخدام متكرر، شغّل وضع خادم الويب HTTP الخاص بـPiper بحيث يبقى النموذج الصوتي محمَّلًا في الذاكرة بدلًا من إعادة تحميله عند كل استدعاء لسطر الأوامر. ثبّت الإضافة بالأمر `pip install \'piper-tts[http]\'`، وشغّل الخادم بالأمر `python3 -m piper_tts.http_server -m en_US-lessac-medium` 
+- **GPL-3.0 رخصة copyleft، وهذا فرق جوهري عن MIT للاستخدام التجاري.** المحرك مجاني للاستخدام، بما في ذلك تجاريًا، لكن لكل نموذج صوت شروطه الخاصة، وبعضها يمنع الاستخدام التجاري. لكن GPL-3.0 تشترط أنه إذا وزّعت نسخة معدّلة من الكود المصدري لـPiper نفسه — على سبيل المثال fork مدمج أو مرتبط ارتباطًا ثابتً
+- **لا توجد خطة مدفوعة أو اشتراك أو رسوم ترخيص لـPiper نفسه.** التكاليف الوحيدة هي العتاد الذي يعمل عليه ووقت التطوير الخاص بك. تُنزَّل النماذج الصوتية بشكل منفصل من [مستودع مشترك على Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main)؛ تحقق من الرخصة المذكورة لكل صوت على حدة قبل إعاد
+- نموذج بحثي للسرد بالإنجليزية (ليس فهرس أصوات مثل Piper)
+- نعم. يستخدم التحكم الصوتي المحلي في Home Assistant محرك Piper لتحويل النص إلى كلام. وتذكر [وثائق Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) أن نماذج الجودة المتوسطة على Raspberry Pi تولّد 1.6 ثانية من الكلام في الثانية؛ ولم تختبر PromptQuorum هذا الرقم
+- أحدث إصدار هو [v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) المنشور في 11 ديسمبر 2026، وهو أيضًا آخر تحديث للمشروع جرى التحقق منه لهذه الصفحة. يصلح تسربًا للذاكرة في العمليات طويلة التشغيل مثل خادم الويب. وقد غيّر الإصدار 1.9.0 اسم حزمة Python من `piper` إلى `piper_tts`؛ ولا 
+- هل توجد أصوات عربية في Piper؟
+- نعم. تتضمن [قائمة الأصوات](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) أصواتًا عربية (ar_JO) مثل `ar_JO-clartts-medium`، ورخصة مجموعة بياناتها CC BY 4.0 مع وجوب ذكر المصدر. ويغطي Piper أيضًا عشرات اللغات الأخرى.
+- هل يمكنني استخدام أصوات Piper تجاريًا؟
+- يعتمد ذلك على الصوت. لا يمنح مشروع Piper أي رخصة لنماذج الأصوات، لذا راجع `MODEL_CARD` لكل صوت، بما في ذلك الصوت الأساسي المشتق منه. ويحتفظ المشروع [بقائمة الأصوات التي تسمح سلسلة تدريبها كاملة بالاستخدام التجاري](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md)، ولا تشمل `e
+- هل يقوم Piper بتحويل الكلام إلى نص (STT)؟
+- لا. يحوّل Piper النص إلى كلام فقط. لتحويل الكلام إلى نص استخدمه مع [whisper.cpp](/ar/power-local-llm/whisper-cpp-review) أو [faster-whisper](/ar/power-local-llm/faster-whisper-review).
+- هل يمكن تشغيل Piper كخادم أو واجهة API؟
+- نعم. ثبّت `pip install \'piper-tts[http]\'` ثم شغّل `python3 -m piper_tts.http_server -m en_US-lessac-medium`. يستمع [خادم HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) على المنفذ 5000 افتراضيًا، ويوفر صفحة تجربة في المتصفح، ويعيد صوت WAV عند إرسال POST إلى `/synthesize`.
+- أين أستمع إلى عينات أصوات Piper؟
+- ينشر المشروع [عينات صوتية لأصواته](https://rhasspy.github.io/piper-samples/). استمع إلى الصوت بلغتك قبل أن تبني عليه.
+- يُعد Piper طريقة عملية لتشغيل تحويل النص إلى كلام محليًا على عتاد متواضع: فهو يعمل على CPU فقط ويوفر الصوت في خط الصوت المحلي لـHome Assistant. أما ما تغيّر، وما يحتاج كل من يقيّم Piper في 2026 إلى معرفته، فهو الرخصة: انتقل المستودع الذي يُصان فعليًا من MIT إلى GPL-3.0-or-later عند انتقال التطوير إل
+- [إصدارات piper1-gpl](https://github.com/OHF-Voice/piper1-gpl/releases) — سجل الإصدارات، بما في ذلك v1.9.1 (11 ديسمبر 2026).
+- [ترخيص الأصوات](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) و[الأصوات الصالحة تجاريًا](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — توضيحات المشروع لشروط نماذج الأصوات.
+- [قائمة الأصوات](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)، و[العينات الصوتية](https://rhasspy.github.io/piper-samples/)، و[وثائق خادم الويب](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)، و[سجل التغييرات](https://github.com/OHF-Voice/piper1-gpl/blob/main
+- [Home Assistant: المساعد الصوتي المحلي](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper في خط الصوت المحلي.
+- [Piper مقابل Kokoro TTS](/ar/power-local-llm/piper-vs-kokoro-tts) — مقارنة بين خيارين محليين لتحويل النص إلى كلام.
+- 如果你想要快速、完全本地化的语音合成,能在纯CPU硬件(包括Raspberry Pi)上运行,而无需将文本发送到云端API,Piper值得使用。它由Michael Hansen在开源语音助手项目Rhasspy中创建,最著名的身份是Home Assistant语音流程中使用的本地TTS引擎。是的,它仍在维护:原始仓库rhasspy/piper于2025年10月6日被归档后,活跃开发转移到了Open Home Foundation旗下的新仓库OHF-Voice/piper1-gpl继续进行。需要了解的关键变化是许可证——实际维护的仓库采用GPL-3.0-or-later,而非原来的MIT许可证,项
+- 最新版本:v1.9.1,于2026年12月11日发布,依据项目GitHub发布页面。
+- 最新版本:v1.9.1,于2026年12月11日发布。
+- **原始仓库[rhasspy/piper](https://github.com/rhasspy/piper)被开源家庭自动化与无障碍项目广泛采用**,在MIT许可证下积累了超过11,000个GitHub星标。[Home Assistant](https://www.home-assistant.io/)在其本地语音流程中使用Piper进行语音合成。
+- **命令行合成。** 使用已下载的语音模型运行`python3 -m piper_tts`,可生成WAV文件,或将音频直接流式输出到扬声器。
+- 在Python环境中运行`pip install piper-tts`(建议使用Python 3.9及以上版本)。这会安装软件包(导入名为`piper_tts`;1.9.0版之前为`piper`,旧名称仍可使用但会显示弃用警告)及其ONNX Runtime依赖;仅使用CPU时无需配置GPU或CUDA。
+- 不带参数运行`python3 -m piper_tts.download_voices`以列出可用语音,然后运行`python3 -m piper_tts.download_voices en_US-lessac-medium`将指定语音下载到当前目录。
+- 运行`python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'`以写出一个WAV文件。若已安装`ffplay`,可省略`-f`标志以立即听到音频,而不是保存它。
+- 在应用中重复使用时,先执行`from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")`,再调用`voice.synthesize_wav(text, wav_file)`,可以避免每次调用命令行都要承担的启动成本。
+- 在生产环境或重复使用的配置中,运行Piper的HTTP Web服务器模式,使语音模型保持加载在内存中,而不是每次命令行调用都重新加载。使用`pip install \'piper-tts[http]\'`安装附加组件,用`python3 -m piper_tts.http_server -m en_US-lessac-medium`启动服务器(默认端口5000),然后向`/synthesize` POST带`text`字段的JSON。
+- **GPL-3.0是一种著佐权(copyleft)许可证,这对商业使用而言与MIT有着实质区别。** 引擎本身可免费使用,包括商业用途,但每个语音模型有自己的条款,其中一些不允许商用。但GPL-3.0要求:如果你分发了Piper自身源代码的修改版本——例如集成或静态链接到你产品中的一个分支——你必须以相同的GPL-3.0条款开放该修改后的源代码。将Piper作为未经修改的外部工具使用(以独立进程方式调用其命令行、Python软件包或Web服务器)通常不会使你应用的其余代码受GPL约束,但确切的边界取决于你的代码与Piper代码的耦合紧密程度。本段说明的是该许可证的大致形态;这不是法律建议——在
+- **Piper本身没有付费方案、订阅或许可费用。** 唯一的成本是运行它的硬件以及你自己的开发时间。语音模型通过共享的[Hugging Face仓库](https://huggingface.co/rhasspy/piper-voices/tree/main)单独下载;在重新分发之前,请检查每个语音标注的许可证,因为这些语音由不同的社区成员贡献,并不保证与Piper代码采用相同的许可证。本页示例使用的`en_US-lessac-medium`,据项目的[语音授权说明](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSIN
+- 面向英语朗读的研究模型(并非Piper那样的语音目录)
+- 是的。Home Assistant的本地语音控制使用Piper进行语音合成。[Home Assistant文档](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)称,在Raspberry Pi上,中等质量模型每秒可生成1.6秒语音;PromptQuorum尚未测试该数值。
+- 最新版本是[v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1),发布于2026年12月11日,这也是本页核对到的项目最近一次上游更新。它修复了网页服务器等长时间运行进程中的内存泄漏。1.9.0版将Python包名从`piper`改为`piper_tts`;旧的导入方式目前仍可用但会给出警告,计划在2.0中移除。PromptQuorum尚未测试这些版本。
+- 支持。[语音列表](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)包含简体中文(zh_CN)语音,例如`zh_CN-chaowen-medium`,其数据集标注为CC0,需要Piper 1.5或更高版本。部分中文语音使用g2pW模型,对应`pip install \'piper-tts[zh]\'`。
+- 取决于具体语音。Piper项目不对语音模型授予任何许可,请查看每个语音的`MODEL_CARD`以及它所基于的语音。项目维护着一份[整个训练链均允许商用的语音列表](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md),其中不包括`en_US-lessac-medium`。本内容不构成法律建议。
+- 不能。Piper只把文本转换为语音。语音识别可搭配[whisper.cpp](/zh/power-local-llm/whisper-cpp-review)或[faster-whisper](/zh/power-local-llm/faster-whisper-review)。
+- 可以。安装`pip install \'piper-tts[http]\'`后运行`python3 -m piper_tts.http_server -m en_US-lessac-medium`。[HTTP服务器](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)默认监听5000端口,提供浏览器测试页面,向`/synthesize`发送POST即可获得WAV音频。
+- 项目提供[各语音的音频样例](https://rhasspy.github.io/piper-samples/)。在采用之前,请先试听目标语言的语音。
+- Piper是在配置一般的硬件上运行本地语音合成的实用方案:仅靠CPU即可运行,并为Home Assistant的本地语音流程提供语音输出。真正改变的、也是每个在2026年评估Piper的人都需要知道的,是许可证:实际维护的仓库在2025年随开发转移到Open Home Foundation时,从MIT变为了GPL-3.0-or-later,这对任何计划将修改后的Piper源代码集成并重新分发到闭源产品中的人而言,都是实质性的差异。它依然免费、文档完善,并保持活跃发布(v1.9.1,2026年12月11日),尽管其维护者自己也在公开寻求更多帮助。对于在CPU级硬件上进行快速、离线、通用的语音合成
+- [piper1-gpl发布记录](https://github.com/OHF-Voice/piper1-gpl/releases) —— 版本历史,包括v1.9.1(2026年12月11日)。
+- [语音授权说明](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)与[可商用语音列表](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — 项目对语音模型条款的说明。
+- [语音列表](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)、[音频样例](https://rhasspy.github.io/piper-samples/)、[网页服务器文档](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)和[更新日志](https://github.com/OHF-Voice/piper1-gpl/blob/main/CHANGELOG.md)。
+- [Home Assistant:本地语音助手](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — 本地语音流程中的Piper。
+- [Piper与Kokoro TTS对比](/zh/power-local-llm/piper-vs-kokoro-tts) — 两种本地语音合成方案的比较。
+- 텍스트를 클라우드 API로 보내지 않고 Raspberry Pi를 포함한 CPU 전용 하드웨어에서 동작하는 빠르고 완전한 로컬 음성 합성이 필요하다면 Piper를 검토할 가치가 있습니다. 오픈소스 음성 비서 프로젝트 Rhasspy 안에서 Michael Hansen이 개발했으며, Home Assistant 음성 파이프라인에서 쓰이는 로컬 TTS 엔진으로 가장 잘 알려져 있습니다. 지금도 관리되고 있는지에 대한 답은 예입니다. 2025년 10월 6일 원래 저장소 rhasspy/piper가 아카이브된 이후, Open Home Foundat
+- 최신 릴리스: v1.9.1, 2026년 12월 11일 공개 (프로젝트 GitHub 릴리스 페이지 기준).
+- 최신 릴리스: v1.9.1, 2026년 12월 11일 공개.
+- **원래 저장소인 [rhasspy/piper](https://github.com/rhasspy/piper)는 오픈소스 홈 오토메이션 및 접근성 프로젝트에서 널리 채택되었습니다.** MIT 라이선스 하에 11,000개 이상의 GitHub 스타를 모았습니다. [Home Assistant](https://www.home-assistant.io/)는 로컬 음성 파이프라인의 음성 합성에 Piper를 사용합니다.
+- **명령줄 합성.** 다운로드한 음성 모델과 함께 `python3 -m piper_tts`를 실행하면 WAV 파일을 생성하거나 오디오를 스피커로 직접 스트리밍할 수 있습니다.
+- Python 환경(Python 3.9 이상 권장)에서 `pip install piper-tts`를 실행합니다. 이렇게 하면 패키지(가져오기 이름은 `piper_tts`이며, 1.9.0 이전 이름은 `piper`로 지금도 사용 중단 경고와 함께 동작합니다)와 ONNX Runtime 의존성이 설치됩니다. CPU만 사용할 경우 별도의 GPU나 CUDA 설정은 필요하지 않습니다.
+- 인자 없이 `python3 -m piper_tts.download_voices`를 실행해 사용 가능한 음성을 나열한 다음, `python3 -m piper_tts.download_voices en_US-lessac-medium`을 실행해 특정 음성을 현재 디렉터리에 다운로드합니다.
+- `python3 -m piper_tts -m en_US-lessac-medium -f test.wav -- \'This is a test.\'`를 실행해 WAV 파일을 작성합니다. `ffplay`가 설치되어 있다면 `-f` 플래그를 생략해 저장 대신 바로 오디오를 들을 수 있습니다.
+- 애플리케이션 내에서 반복 사용할 경우, `from piper_tts import PiperVoice; voice = PiperVoice.load("en_US-lessac-medium.onnx")`에 이어 `voice.synthesize_wav(text, wav_file)`를 호출하면 매 호출마다 발생하는 CLI 시작 비용을 피할 수 있습니다.
+- 프로덕션이나 반복 사용 환경에서는 Piper의 HTTP 웹 서버 모드를 실행해, CLI를 호출할 때마다 다시 로드하는 대신 음성 모델을 메모리에 계속 유지하십시오. `pip install \'piper-tts[http]\'`로 추가 구성 요소를 설치하고 `python3 -m piper_tts.http_server -m en_US-lessac-medium`로 서버를 시작한 뒤(기본 포트 5000), `text` 필드가 담긴 JSON을 `/synthesize`로 POST합니다.
+- **GPL-3.0은 카피레프트 라이선스로, 상업적 이용에 있어 MIT와는 실질적으로 다릅니다.** 엔진은 상업적 용도를 포함해 무료로 쓸 수 있지만, 음성 모델마다 별도의 조건이 있으며 일부는 상업적 이용을 허용하지 않습니다. 하지만 GPL-3.0은 Piper 자체 소스 코드의 수정 버전을 배포하는 경우 — 예를 들어 제품에 통합하거나 정적으로 링크한 포크 — 그 수정된 소스 코드를 동일한 GPL-3.0 조건으로 공개할 것을 요구합니다. Piper를 수정하지 않은 외부 도구로 사용하는 경우(CLI, Python 패키지, 웹 서버를 
+- **Piper 자체에는 유료 플랜, 구독, 라이선스 비용이 없습니다.** 실제 비용은 이를 실행하는 하드웨어와 자신의 개발 시간뿐입니다. 음성 모델은 공유되는 [Hugging Face 저장소](https://huggingface.co/rhasspy/piper-voices/tree/main)에서 별도로 다운로드합니다. 음성은 서로 다른 커뮤니티 구성원이 기여한 것이며 Piper 코드와 동일한 라이선스임이 보장되지 않으므로, 재배포하기 전에 각 음성에 명시된 라이선스를 확인하십시오. 이 페이지 예시에서 쓰는 `en_US-lessac-m
+- 영어 내레이션 연구 모델(Piper 같은 음성 목록은 아님)
+- 예. Home Assistant의 로컬 음성 제어는 음성 합성에 Piper를 사용합니다. [Home Assistant 문서](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)에 따르면 Raspberry Pi에서 중간 품질 모델은 1초에 1.6초 분량의 음성을 생성합니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- 최신 버전은 2026년 12월 11일에 공개된 [v1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)이며, 이 페이지에서 확인한 마지막 업스트림 업데이트이기도 합니다. 웹 서버처럼 오래 실행되는 프로세스의 메모리 누수를 수정했습니다. 1.9.0 버전에서 Python 패키지 이름이 `piper`에서 `piper_tts`로 바뀌었습니다. 기존 가져오기는 경고와 함께 동작하며 2.0에서 제거될 예정입니다. PromptQuorum은 이 버전들을 테스트하지 않았습니다.
+- 예. [음성 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)에 한국어(ko_KR) 음성 `ko_KR-kss-medium`이 있으며 Piper 1.5 이상이 필요합니다. [모델 카드](https://huggingface.co/rhasspy/piper-voices/blob/main/ko/ko_KR/kss/medium/MODEL_CARD)에는 데이터셋 라이선스가 CC BY-NC-SA 4.0(비상업적)으로 표시되어 있습니다.
+- Piper 음성을 상업적으로 사용할 수 있습니까?
+- 음성에 따라 다릅니다. Piper 프로젝트는 음성 모델에 라이선스를 부여하지 않으므로, 각 음성의 `MODEL_CARD`와 기반이 된 음성까지 확인해야 합니다. 프로젝트는 [학습 계보 전체가 상업적 이용을 허용하는 음성 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md)을 관리하며 `en_US-lessac-medium`은 여기에 없습니다. 이는 법률 자문이 아닙니다.
+- 아니요. Piper는 텍스트를 음성으로 바꾸기만 합니다. 음성 인식에는 [whisper.cpp](/ko/power-local-llm/whisper-cpp-review)나 [faster-whisper](/ko/power-local-llm/faster-whisper-review)를 함께 사용하십시오.
+- Piper를 서버나 API로 실행할 수 있습니까?
+- 예. `pip install \'piper-tts[http]\'`를 설치하고 `python3 -m piper_tts.http_server -m en_US-lessac-medium`를 실행합니다. [HTTP 서버](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)는 기본 포트 5000에서 대기하고 브라우저 테스트 페이지를 제공하며, `/synthesize`에 POST하면 WAV 오디오를 반환합니다.
+- Piper 음성 샘플은 어디에서 들을 수 있습니까?
+- 프로젝트가 [음성별 오디오 샘플](https://rhasspy.github.io/piper-samples/)을 공개합니다. 도입하기 전에 원하는 언어의 음성을 들어 보십시오.
+- Piper는 평범한 하드웨어에서 로컬 음성 합성을 실행하는 실용적인 방법입니다. CPU만으로 동작하며 Home Assistant의 로컬 음성 파이프라인에서 음성 출력을 담당합니다. 변한 것, 그리고 2026년에 Piper를 평가하는 모든 사람이 알아야 할 것은 라이선스입니다. 2025년 개발이 Open Home Foundation으로 이전하면서 실제로 관리되는 저장소는 MIT에서 GPL-3.0-or-later로 바뀌었으며, 이는 수정된 Piper 소스 코드를 폐쇄 소스 제품에 통합해 재배포하려는 사람에게 실질적인 차이입니다. Pip
+- [piper1-gpl 릴리스](https://github.com/OHF-Voice/piper1-gpl/releases) — v1.9.1(2026년 12월 11일)을 포함한 버전 이력.
+- [음성 라이선스 안내](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)와 [상업적 이용 가능 음성](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — 음성 모델 조건에 대한 프로젝트의 설명.
+- [음성 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md), [오디오 샘플](https://rhasspy.github.io/piper-samples/), [웹 서버 문서](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md), [변경 기록](https://github.com/OHF-Voice/piper1-gpl/blob/main/CHANGELOG.md).
+- [Home Assistant: 로컬 음성 비서](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — 로컬 음성 파이프라인의 Piper.
+- [Piper 대 Kokoro TTS](/ko/power-local-llm/piper-vs-kokoro-tts) — 두 로컬 음성 합성 옵션 비교.
