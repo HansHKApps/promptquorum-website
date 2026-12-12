@@ -235,7 +235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'best-for-speed-enchanted',
           title: 'Why Choose Enchanted UI for a Native Apple App?',
           content: [
-            '**⚠️ No update since July 7, 2026 (over 5 months) -- this project may be unmaintained. Check the repository before relying on it.** The latest tagged release is v1.8.2 (June 15, 2026).',
+            '**⚠️ No update since July 7, 2026 (over 5 months) -- this project may be unmaintained. Check the repository before relying on it.** The latest tagged release is v1.8.2 (June 15, 2026). The repository README now says [Jaz](https://github.com/gluonfield/jaz) is the new iteration of this project; PromptQuorum has not tested Jaz.',
             `**Enchanted UI is a native iOS, macOS, and visionOS app for chatting with your local Ollama model -- install it from the App Store or build it from source, then point it at your Ollama server address.** The open-source project has ${st.en('enchanted')} GitHub stars and ships under the Apache-2.0 license, making it the most polished native option for Apple hardware in this guide.`,
             '**Key features:**',
             '- **Native Apple app**: Runs on iPhone, iPad, Mac, and Apple Vision Pro with a ChatGPT-style interface -- not a browser tab.',
@@ -277,10 +277,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '1. Install Continue from the VS Code marketplace.',
             '2. Point it to your Ollama instance (Config → Configure Continue → Add localhost:11434).',
             '3. Start typing code and press Tab to accept a completion.',
-            'Continue still works for developers who want code suggestions without sending code to cloud APIs, but a tool that keeps receiving updates is the safer long-term choice. Tabby, a self-hosted open-source code-completion server, is the closest alternative, but its repository has also been quiet since June 30, 2026 (latest release v0.32.0, January 25, 2026), so verify it before adopting it. See [Local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) for current options.',
+            'Continue still works for developers who want code suggestions without sending code to cloud APIs, but a tool that keeps receiving updates is the safer long-term choice. Tabby, a self-hosted open-source code-completion server, is the closest alternative, but its GitHub repository is now archived (read-only; last push June 30, 2026), so verify it before adopting it. See [Local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) for current options.',
           ],
           callouts: [
-            { type: '⚠️ Warning', text: 'Cursor acquired Continue in June 2026 and development stopped -- the extension still works with Ollama, but expect no new features or bug fixes. Tabby, the closest self-hosted alternative, has also had no repository activity since June 30, 2026.' },
+            { type: '⚠️ Warning', text: 'Cursor acquired Continue in June 2026 and development stopped -- the extension still works with Ollama, but expect no new features or bug fixes. Tabby, the closest self-hosted alternative, is also archived on GitHub (read-only; last push June 30, 2026).' },
             { type: '💡 Pro Tip', text: 'For code completion, Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) is a code-specialized model that suits completions better than general chat models like Llama 3.2. Select it in Continue\'s config after setup.' },
           ],
         },
@@ -292,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Ollama desktop app** -- Built-in chat for macOS and Windows: download models, drag in text files or PDFs, send images to multimodal models. Nothing else to install. Download it from [ollama.com/download](https://ollama.com/download).',
             `**Page Assist** -- Browser sidebar chat for Chrome and Firefox, ${st.en('page-assist')} GitHub stars (MIT). The lightest option: no extra server or Docker. Latest release v1.5.95 (December 6, 2026) on [GitHub](https://github.com/n4ze3m/page-assist).`,
             `**AnythingLLM** -- Desktop app and Docker image built around RAG workspaces, ${st.en('anythingllm')} GitHub stars (MIT). Latest release v1.21.0 (December 11, 2026) on [GitHub](https://github.com/Mintplex-Labs/anything-llm).`,
-            '**LM Studio** -- Closed-source desktop app (free for personal and business use) with built-in chat and a local OpenAI-compatible server at localhost:1234, so Open WebUI and other frontends can use it as a backend. See its [changelog](https://lmstudio.ai/changelog) (last update November 25, 2026).',
+            '**LM Studio** -- Closed-source desktop app (free for personal and business use) with built-in chat and a local OpenAI-compatible server at localhost:1234, so Open WebUI and other frontends can use it as a backend. See its [changelog](https://lmstudio.ai/changelog/lmstudio-v0.4.31) (version 0.4.31).',
             `**Cherry Studio** -- Multi-provider desktop client with built-in knowledge bases, ${st.en('cherry-studio')} GitHub stars (AGPL-3.0). Latest release v2.2.8 (December 10, 2026). Read the [Cherry Studio Review](/local-llms/cherry-studio-ai-desktop-client).`,
           ],
           callouts: [
@@ -398,6 +398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: 'Open WebUI. It is designed for multi-user deployment: authentication, separate conversation histories per user, shared knowledge bases, and admin controls. Deploy it on a shared server with Docker and all team members access it via browser. Requires 12+ GB RAM on the host server. Check the branding clause if more than 50 users will use it.',
             },
             { q: "What is the latest version of Open WebUI?", a: "The latest release of Open WebUI on GitHub is 0.14.0, published on 7 December 2026, according to the [project Releases page](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum has not tested this version." },
+            { q: "What is the best GUI for a local LLM?", a: "It depends on what you need. For the simplest GUI, use the Ollama desktop app (macOS and Windows): it downloads models and chats with them, with nothing else to install. For the most features (RAG, multi-user, web search), use Open WebUI in a browser. For an offline desktop GUI that manages its own models, use Jan AI (Windows, macOS, Linux) or LM Studio. On iPhone, iPad and Mac, Enchanted UI is a native app, but it has had no update since July 7, 2026. The same list answers the question of the best Ollama GUI: the announced Ollama desktop app covers macOS and Windows, so on Linux pair Ollama with Open WebUI or Page Assist. PromptQuorum has not tested these GUIs side by side; versions and licenses are in the sections above." },
           ],
         },
         relatedReading: {
@@ -540,6 +541,11 @@ schema: {
             'name': 'Which frontend is best for a team of 5+ developers?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUI. It is designed for multi-user deployment: authentication, separate conversation histories per user, shared knowledge bases, and admin controls. Deploy it on a shared server with Docker and all team members access it via browser. Requires 12+ GB RAM on the host server. Check the branding clause if more than 50 users will use it.' }
           },
+          {
+            '@type': 'Question',
+            'name': "What is the best GUI for a local LLM?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "It depends on what you need. For the simplest GUI, use the Ollama desktop app (macOS and Windows): it downloads models and chats with them, with nothing else to install. For the most features (RAG, multi-user, web search), use Open WebUI in a browser. For an offline desktop GUI that manages its own models, use Jan AI (Windows, macOS, Linux) or LM Studio. On iPhone, iPad and Mac, Enchanted UI is a native app, but it has had no update since July 7, 2026. The same list answers the question of the best Ollama GUI: the announced Ollama desktop app covers macOS and Windows, so on Linux pair Ollama with Open WebUI or Page Assist. PromptQuorum has not tested these GUIs side by side; versions and licenses are in the sections above." }
+          },
         ],
       },
     },
@@ -637,7 +643,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: 'Warum Enchanted UI als native Apple-App wählen?',
           content: [
-            '**⚠️ Kein Update seit dem 7. Juli 2026 (mehr als 5 Monate) -- dieses Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das Repository, bevor Sie sich darauf verlassen.** Die letzte getaggte Version ist v1.8.2 (15. Juni 2026).',
+            '**⚠️ Kein Update seit dem 7. Juli 2026 (mehr als 5 Monate) -- dieses Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das Repository, bevor Sie sich darauf verlassen.** Die letzte getaggte Version ist v1.8.2 (15. Juni 2026). Die README des Repositorys nennt jetzt [Jaz](https://github.com/gluonfield/jaz) als neue Iteration dieses Projekts; PromptQuorum hat Jaz nicht getestet.',
             `**Enchanted UI ist eine native iOS-, macOS- und visionOS-App zum Chatten mit Ihrem lokalen Ollama-Modell -- installieren Sie sie über den App Store oder bauen Sie sie aus dem Quellcode und verweisen Sie sie dann auf die Adresse Ihres Ollama-Servers.** Das Open-Source-Projekt hat über ${st.de('enchanted', 'bare')} GitHub-Sterne und steht unter der Apache-2.0-Lizenz; es ist die ausgereifteste native Option für Apple-Hardware in diesem Leitfaden.`,
             '**Wichtigste Funktionen:**',
             '- **Native Apple-App**: Läuft auf iPhone, iPad, Mac und Apple Vision Pro mit einer ChatGPT-ähnlichen Oberfläche -- kein Browser-Tab.',
@@ -679,10 +685,10 @@ schema: {
             '1. Installieren Sie Continue aus dem VS-Code-Marketplace.',
             '2. Verweisen Sie es auf Ihre Ollama-Instanz (Config → Configure Continue → Add localhost:11434).',
             '3. Tippen Sie Code und drücken Sie Tab, um eine Vervollständigung zu übernehmen.',
-            'Continue funktioniert weiterhin für Entwickler, die Code-Vorschläge ohne Cloud-APIs möchten; langfristig ist jedoch ein Tool mit laufenden Updates die sicherere Wahl. Tabby, ein selbst gehosteter Open-Source-Server für Code-Vervollständigung, ist die engste Alternative, doch auch dessen Repository ist seit dem 30. Juni 2026 ruhig (aktuelle Version v0.32.0, 25. Januar 2026) -- prüfen Sie es daher vor dem Einsatz. Aktuelle Optionen finden Sie unter [Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor).',
+            'Continue funktioniert weiterhin für Entwickler, die Code-Vorschläge ohne Cloud-APIs möchten; langfristig ist jedoch ein Tool mit laufenden Updates die sicherere Wahl. Tabby, ein selbst gehosteter Open-Source-Server für Code-Vervollständigung, ist die engste Alternative, doch dessen GitHub-Repository ist inzwischen archiviert (schreibgeschützt; letzter Push am 30. Juni 2026) -- prüfen Sie es daher vor dem Einsatz. Aktuelle Optionen finden Sie unter [Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor).',
           ],
           callouts: [
-            { type: '⚠️ Warnung', text: 'Cursor hat Continue im Juni 2026 übernommen, und die Entwicklung wurde eingestellt -- die Erweiterung funktioniert weiterhin mit Ollama, neue Funktionen oder Fehlerbehebungen sind aber nicht zu erwarten. Tabby, die engste selbst gehostete Alternative, zeigt ebenfalls seit dem 30. Juni 2026 keine Repository-Aktivität.' },
+            { type: '⚠️ Warnung', text: 'Cursor hat Continue im Juni 2026 übernommen, und die Entwicklung wurde eingestellt -- die Erweiterung funktioniert weiterhin mit Ollama, neue Funktionen oder Fehlerbehebungen sind aber nicht zu erwarten. Tabby, die engste selbst gehostete Alternative, ist ebenfalls auf GitHub archiviert (schreibgeschützt; letzter Push am 30. Juni 2026).' },
             { type: '💡 Profi-Tipp', text: 'Für Code-Vervollständigung eignet sich Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`), ein auf Code spezialisiertes Modell, besser als allgemeine Chat-Modelle wie Llama 3.2. Wählen Sie es nach der Einrichtung in der Continue-Konfiguration aus.' },
           ],
         },
@@ -694,7 +700,7 @@ schema: {
             '**Ollama-Desktop-App** -- Eingebauter Chat für macOS und Windows: Modelle herunterladen, Textdateien oder PDFs hineinziehen, Bilder an multimodale Modelle senden. Es muss nichts weiter installiert werden. Download unter [ollama.com/download](https://ollama.com/download).',
             `**Page Assist** -- Chat in der Browser-Seitenleiste für Chrome und Firefox, über ${st.de('page-assist', 'bare')} GitHub-Sterne (MIT). Die schlankste Option: kein zusätzlicher Server und kein Docker. Aktuelle Version v1.5.95 (6. Dezember 2026) auf [GitHub](https://github.com/n4ze3m/page-assist).`,
             `**AnythingLLM** -- Desktop-App und Docker-Image rund um RAG-Workspaces, über ${st.de('anythingllm', 'bare')} GitHub-Sterne (MIT). Aktuelle Version v1.21.0 (11. Dezember 2026) auf [GitHub](https://github.com/Mintplex-Labs/anything-llm).`,
-            '**LM Studio** -- Closed-Source-Desktop-App (kostenlos für private und geschäftliche Nutzung) mit eingebautem Chat und einem lokalen OpenAI-kompatiblen Server unter localhost:1234, den Open WebUI und andere Frontends als Backend nutzen können. Siehe das [Changelog](https://lmstudio.ai/changelog) (letztes Update 25. November 2026).',
+            '**LM Studio** -- Closed-Source-Desktop-App (kostenlos für private und geschäftliche Nutzung) mit eingebautem Chat und einem lokalen OpenAI-kompatiblen Server unter localhost:1234, den Open WebUI und andere Frontends als Backend nutzen können. Siehe das [Changelog](https://lmstudio.ai/changelog/lmstudio-v0.4.31) (Version 0.4.31).',
             `**Cherry Studio** -- Desktop-Client für mehrere Anbieter mit eingebauten Wissensdatenbanken, über ${st.de('cherry-studio', 'bare')} GitHub-Sterne (AGPL-3.0). Aktuelle Version v2.2.8 (10. Dezember 2026). Lesen Sie den [Cherry-Studio-Testbericht](/de/local-llms/cherry-studio-ai-desktop-client).`,
           ],
           callouts: [
@@ -808,6 +814,7 @@ schema: {
               a: 'In vielen Fällen ja. Eine Kombination aus Ollama und Open WebUI lässt sich vollständig auf eigener Hardware betreiben, ohne laufende API-Kosten, und passt damit zu den Datenhoheits- und IT-Sicherheitsanforderungen vieler mittelständischer Unternehmen in Deutschland, Österreich und der Schweiz (DACH). Für Teams sind Authentifizierung, Benutzerrollen und ein selbst angelegtes Admin-Konto wichtig; als Orientierung für den IT-Sicherheitsrahmen dient der BSI-Grundschutz. Achten Sie bei mehr als 50 Nutzern auf die Branding-Klausel von Open WebUI. Ob eine konkrete Installation die internen Sicherheits- und Datenschutzvorgaben erfüllt, müssen Ihre IT-Sicherheits- und Datenschutzverantwortlichen prüfen.',
             },
             { q: "Was ist die neueste Version von Open WebUI?", a: "Die neueste Version von Open WebUI auf GitHub ist 0.14.0, veröffentlicht am 7. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum hat diese Version nicht getestet." },
+            { q: "Was ist die beste GUI für ein lokales LLM?", a: "Das hängt von Ihrem Bedarf ab. Für die einfachste GUI nutzen Sie die Ollama-Desktop-App (macOS und Windows): Sie lädt Modelle herunter und chattet mit ihnen, ohne dass etwas Weiteres zu installieren ist. Für die meisten Funktionen (RAG, Mehrbenutzerbetrieb, Websuche) nutzen Sie Open WebUI im Browser. Für eine Offline-Desktop-GUI, die ihre Modelle selbst verwaltet, eignen sich Jan AI (Windows, macOS, Linux) oder LM Studio. Auf iPhone, iPad und Mac ist Enchanted UI eine native App, hat aber seit dem 7. Juli 2026 kein Update erhalten. Dieselbe Liste beantwortet auch die Frage nach der besten Ollama-GUI: Die angekündigte Ollama-Desktop-App gilt für macOS und Windows, unter Linux kombinieren Sie Ollama daher mit Open WebUI oder Page Assist. PromptQuorum hat diese GUIs nicht im direkten Vergleich getestet; Versionen und Lizenzen stehen in den Abschnitten oben." },
           ],
         },
         relatedReading: {
@@ -963,6 +970,11 @@ schema: {
             'name': 'Sind lokale LLM-Frontends für den deutschen Mittelstand geeignet?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'In vielen Fällen ja. Eine Kombination aus Ollama und Open WebUI lässt sich vollständig auf eigener Hardware betreiben, ohne laufende API-Kosten, und passt damit zu den Datenhoheits- und IT-Sicherheitsanforderungen vieler mittelständischer Unternehmen in Deutschland, Österreich und der Schweiz (DACH). Für Teams sind Authentifizierung, Benutzerrollen und ein selbst angelegtes Admin-Konto wichtig; als Orientierung für den IT-Sicherheitsrahmen dient der BSI-Grundschutz. Achten Sie bei mehr als 50 Nutzern auf die Branding-Klausel von Open WebUI. Ob eine konkrete Installation die internen Sicherheits- und Datenschutzvorgaben erfüllt, müssen Ihre IT-Sicherheits- und Datenschutzverantwortlichen prüfen.' }
           },
+          {
+            '@type': 'Question',
+            'name': "Was ist die beste GUI für ein lokales LLM?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "Das hängt von Ihrem Bedarf ab. Für die einfachste GUI nutzen Sie die Ollama-Desktop-App (macOS und Windows): Sie lädt Modelle herunter und chattet mit ihnen, ohne dass etwas Weiteres zu installieren ist. Für die meisten Funktionen (RAG, Mehrbenutzerbetrieb, Websuche) nutzen Sie Open WebUI im Browser. Für eine Offline-Desktop-GUI, die ihre Modelle selbst verwaltet, eignen sich Jan AI (Windows, macOS, Linux) oder LM Studio. Auf iPhone, iPad und Mac ist Enchanted UI eine native App, hat aber seit dem 7. Juli 2026 kein Update erhalten. Dieselbe Liste beantwortet auch die Frage nach der besten Ollama-GUI: Die angekündigte Ollama-Desktop-App gilt für macOS und Windows, unter Linux kombinieren Sie Ollama daher mit Open WebUI oder Page Assist. PromptQuorum hat diese GUIs nicht im direkten Vergleich getestet; Versionen und Lizenzen stehen in den Abschnitten oben." }
+          },
         ],
       },
     },
@@ -1060,7 +1072,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: 'Pourquoi choisir Enchanted UI comme app native Apple ?',
           content: [
-            '**⚠️ Aucune mise à jour depuis le 7 juillet 2026 (plus de 5 mois) -- ce projet est peut-être abandonné. Vérifiez le dépôt avant de vous y fier.** La dernière version publiée est la v1.8.2 (15 juin 2026).',
+            '**⚠️ Aucune mise à jour depuis le 7 juillet 2026 (plus de 5 mois) -- ce projet est peut-être abandonné. Vérifiez le dépôt avant de vous y fier.** La dernière version publiée est la v1.8.2 (15 juin 2026). Le README du dépôt indique désormais que [Jaz](https://github.com/gluonfield/jaz) est la nouvelle itération de ce projet ; PromptQuorum n\'a pas testé Jaz.',
             `**Enchanted UI est une application native iOS, macOS et visionOS pour discuter avec votre modèle Ollama local -- installez-la depuis l\'App Store ou compilez-la depuis le code source, puis indiquez-lui l\'adresse de votre serveur Ollama.** Le projet open source compte plus de ${st.fr('enchanted', 'bare')} étoiles GitHub et est publié sous licence Apache-2.0 ; c\'est l\'option native la plus soignée pour le matériel Apple dans ce guide.`,
             '**Fonctionnalités principales :**',
             '- **App Apple native** : fonctionne sur iPhone, iPad, Mac et Apple Vision Pro avec une interface façon ChatGPT -- pas un onglet de navigateur.',
@@ -1102,10 +1114,10 @@ schema: {
             '1. Installez Continue depuis le marketplace VS Code.',
             '2. Indiquez-lui votre instance Ollama (Config → Configure Continue → Add localhost:11434).',
             '3. Commencez à écrire du code et appuyez sur Tab pour accepter une complétion.',
-            'Continue fonctionne toujours pour les développeurs qui veulent des suggestions de code sans envoyer leur code à des API cloud, mais un outil qui continue de recevoir des mises à jour est un choix plus prudent à long terme. Tabby, un serveur de complétion de code open source et auto-hébergé, est l\'alternative la plus proche, mais son dépôt est lui aussi resté silencieux depuis le 30 juin 2026 (dernière version v0.32.0, 25 janvier 2026) ; vérifiez-le avant de l\'adopter. Consultez [LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) pour les options actuelles.',
+            'Continue fonctionne toujours pour les développeurs qui veulent des suggestions de code sans envoyer leur code à des API cloud, mais un outil qui continue de recevoir des mises à jour est un choix plus prudent à long terme. Tabby, un serveur de complétion de code open source et auto-hébergé, est l\'alternative la plus proche, mais son dépôt GitHub est désormais archivé (en lecture seule ; dernier push le 30 juin 2026) ; vérifiez-le avant de l\'adopter. Consultez [LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) pour les options actuelles.',
           ],
           callouts: [
-            { type: '⚠️ Avertissement', text: 'Cursor a racheté Continue en juin 2026 et le développement s\'est arrêté -- l\'extension fonctionne toujours avec Ollama, mais n\'attendez ni nouvelles fonctions ni corrections de bugs. Tabby, l\'alternative auto-hébergée la plus proche, n\'a lui aussi enregistré aucune activité sur son dépôt depuis le 30 juin 2026.' },
+            { type: '⚠️ Avertissement', text: 'Cursor a racheté Continue en juin 2026 et le développement s\'est arrêté -- l\'extension fonctionne toujours avec Ollama, mais n\'attendez ni nouvelles fonctions ni corrections de bugs. Tabby, l\'alternative auto-hébergée la plus proche, est lui aussi archivé sur GitHub (en lecture seule ; dernier push le 30 juin 2026).' },
             { type: '💡 Astuce', text: 'Pour la complétion de code, Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) est un modèle spécialisé en code, plus adapté aux complétions que des modèles de chat généralistes comme Llama 3.2. Sélectionnez-le dans la configuration de Continue après l\'installation.' },
           ],
         },
@@ -1117,7 +1129,7 @@ schema: {
             '**App de bureau Ollama** -- Chat intégré pour macOS et Windows : téléchargez des modèles, glissez-déposez des fichiers texte ou PDF, envoyez des images aux modèles multimodaux. Rien d\'autre à installer. Téléchargez-la sur [ollama.com/download](https://ollama.com/download).',
             `**Page Assist** -- Chat en barre latérale du navigateur pour Chrome et Firefox, plus de ${st.fr('page-assist', 'bare')} étoiles GitHub (MIT). L\'option la plus légère : ni serveur supplémentaire ni Docker. Dernière version v1.5.95 (6 décembre 2026) sur [GitHub](https://github.com/n4ze3m/page-assist).`,
             `**AnythingLLM** -- Application de bureau et image Docker construites autour d\'espaces de travail RAG, plus de ${st.fr('anythingllm', 'bare')} étoiles GitHub (MIT). Dernière version v1.21.0 (11 décembre 2026) sur [GitHub](https://github.com/Mintplex-Labs/anything-llm).`,
-            '**LM Studio** -- Application de bureau à code fermé (gratuite pour un usage personnel et professionnel) avec chat intégré et serveur local compatible OpenAI sur localhost:1234, que Open WebUI et d\'autres interfaces peuvent utiliser comme backend. Voir son [journal des modifications](https://lmstudio.ai/changelog) (dernière mise à jour le 25 novembre 2026).',
+            '**LM Studio** -- Application de bureau à code fermé (gratuite pour un usage personnel et professionnel) avec chat intégré et serveur local compatible OpenAI sur localhost:1234, que Open WebUI et d\'autres interfaces peuvent utiliser comme backend. Voir son [journal des modifications](https://lmstudio.ai/changelog/lmstudio-v0.4.31) (version 0.4.31).',
             `**Cherry Studio** -- Client de bureau multi-fournisseurs avec bases de connaissances intégrées, plus de ${st.fr('cherry-studio', 'bare')} étoiles GitHub (AGPL-3.0). Dernière version v2.2.8 (10 décembre 2026). Lisez l\'[avis sur Cherry Studio](/fr/local-llms/cherry-studio-ai-desktop-client).`,
           ],
           callouts: [
@@ -1223,6 +1235,7 @@ schema: {
               a: 'Open WebUI. Elle est conçue pour un déploiement multi-utilisateurs : authentification, historiques de conversation séparés par utilisateur, bases de connaissances partagées et contrôles d\'administration. Déployez-le sur un serveur partagé avec Docker et tous les membres de l\'équipe y accèdent via le navigateur. Il demande plus de 12 Go de RAM sur le serveur hôte. Vérifiez la clause de marque si plus de 50 utilisateurs doivent s\'en servir.',
             },
             { q: "Quelle est la dernière version de Open WebUI ?", a: "La dernière version de Open WebUI sur GitHub est la 0.14.0, publiée le 7 décembre 2026, selon la [page des Releases du projet](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum n'a pas testé cette version." },
+            { q: "Quelle est la meilleure interface graphique (GUI) pour un LLM local ?", a: "Cela dépend de vos besoins. Pour l'interface graphique la plus simple, utilisez l'app de bureau Ollama (macOS et Windows) : elle télécharge les modèles et discute avec eux, sans rien installer de plus. Pour le plus de fonctions (RAG, multi-utilisateurs, recherche web), utilisez Open WebUI dans un navigateur. Pour une interface de bureau hors ligne qui gère elle-même ses modèles, utilisez Jan AI (Windows, macOS, Linux) ou LM Studio. Sur iPhone, iPad et Mac, Enchanted UI est une app native, mais elle n'a reçu aucune mise à jour depuis le 7 juillet 2026. Cette même liste répond à la question de la meilleure interface graphique pour Ollama : l'app de bureau Ollama annoncée couvre macOS et Windows, donc sous Linux associez Ollama à Open WebUI ou à Page Assist. PromptQuorum n'a pas testé ces interfaces côte à côte ; les versions et les licences figurent dans les sections ci-dessus." },
           ],
         },
         relatedReading: {
@@ -1368,6 +1381,11 @@ schema: {
             'name': 'Quelle interface est la meilleure pour une équipe de 5 développeurs ou plus ?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUI. Elle est conçue pour un déploiement multi-utilisateurs : authentification, historiques de conversation séparés par utilisateur, bases de connaissances partagées et contrôles d\'administration. Déployez-le sur un serveur partagé avec Docker et tous les membres de l\'équipe y accèdent via le navigateur. Il demande plus de 12 Go de RAM sur le serveur hôte. Vérifiez la clause de marque si plus de 50 utilisateurs doivent s\'en servir.' }
           },
+          {
+            '@type': 'Question',
+            'name': "Quelle est la meilleure interface graphique (GUI) pour un LLM local ?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "Cela dépend de vos besoins. Pour l'interface graphique la plus simple, utilisez l'app de bureau Ollama (macOS et Windows) : elle télécharge les modèles et discute avec eux, sans rien installer de plus. Pour le plus de fonctions (RAG, multi-utilisateurs, recherche web), utilisez Open WebUI dans un navigateur. Pour une interface de bureau hors ligne qui gère elle-même ses modèles, utilisez Jan AI (Windows, macOS, Linux) ou LM Studio. Sur iPhone, iPad et Mac, Enchanted UI est une app native, mais elle n'a reçu aucune mise à jour depuis le 7 juillet 2026. Cette même liste répond à la question de la meilleure interface graphique pour Ollama : l'app de bureau Ollama annoncée couvre macOS et Windows, donc sous Linux associez Ollama à Open WebUI ou à Page Assist. PromptQuorum n'a pas testé ces interfaces côte à côte ; les versions et les licences figurent dans les sections ci-dessus." }
+          },
         ],
       },
     },
@@ -1465,7 +1483,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: 'Appleのネイティブアプリ用にEnchanted UIを選ぶ理由',
           content: [
-            '**⚠️ 2026年7月7日以降更新なし（5か月以上） -- このプロジェクトはメンテナンスされていない可能性があります。利用前にリポジトリを確認してください。** 最新のタグ付きリリースはv1.8.2（2026年6月15日）です。',
+            '**⚠️ 2026年7月7日以降更新なし（5か月以上） -- このプロジェクトはメンテナンスされていない可能性があります。利用前にリポジトリを確認してください。** 最新のタグ付きリリースはv1.8.2（2026年6月15日）です。リポジトリのREADMEには、[Jaz](https://github.com/gluonfield/jaz)がこのプロジェクトの新しいイテレーションであると記載されています。PromptQuorumはJazをテストしていません。',
             `**Enchanted UIは、ローカルのOllamaモデルとチャットするためのiOS・macOS・visionOS向けネイティブアプリです -- App Storeからインストールするかソースからビルドし、Ollamaサーバーのアドレスを指定します。** このオープンソースプロジェクトはGitHubスター${st.ja('enchanted', 'bare')}以上、ライセンスはApache-2.0で、このガイドの中ではApple端末向けに最も洗練されたネイティブの選択肢です。`,
             '**主な機能：**',
             '- **ネイティブAppleアプリ**：iPhone、iPad、Mac、Apple Vision ProでChatGPTのようなインターフェースを利用できます -- ブラウザのタブではありません。',
@@ -1507,10 +1525,10 @@ schema: {
             '1. VS CodeマーケットプレイスからContinueをインストールします。',
             '2. Ollamaインスタンスを指定します（Config → Configure Continue → localhost:11434を追加）。',
             '3. コードを入力し、Tabキーで補完を確定します。',
-            'コードをクラウドAPIに送りたくない開発者にとって、Continueは今も使えますが、更新が続くツールのほうが長期的には安全です。セルフホスト型のオープンソースのコード補完サーバーTabbyが最も近い代替ですが、こちらもリポジトリは2026年6月30日以降動きがない状態です（最新リリースはv0.32.0、2026年1月25日）。導入前に確認してください。最新の選択肢は[VS CodeとCursorで使うローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor)を参照してください。',
+            'コードをクラウドAPIに送りたくない開発者にとって、Continueは今も使えますが、更新が続くツールのほうが長期的には安全です。セルフホスト型のオープンソースのコード補完サーバーTabbyが最も近い代替ですが、こちらもGitHubリポジトリはアーカイブ済み（読み取り専用、最後のプッシュは2026年6月30日）です。導入前に確認してください。最新の選択肢は[VS CodeとCursorで使うローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor)を参照してください。',
           ],
           callouts: [
-            { type: '⚠️ 警告', text: 'Cursorは2026年6月にContinueを買収し、開発は停止しました -- 拡張機能はOllamaで引き続き動作しますが、新機能やバグ修正は期待できません。最も近いセルフホスト型の代替であるTabbyも、2026年6月30日以降リポジトリの動きがありません。' },
+            { type: '⚠️ 警告', text: 'Cursorは2026年6月にContinueを買収し、開発は停止しました -- 拡張機能はOllamaで引き続き動作しますが、新機能やバグ修正は期待できません。最も近いセルフホスト型の代替であるTabbyもGitHub上でアーカイブ済み（読み取り専用、最後のプッシュは2026年6月30日）です。' },
             { type: '💡 ヒント', text: 'コード補完には、Qwen2.5-Coder 7B（`ollama run qwen2.5-coder:7b`）のようなコード特化モデルのほうが、Llama 3.2などの汎用チャットモデルより向いています。セットアップ後にContinueの設定で選択してください。' },
           ],
         },
@@ -1522,7 +1540,7 @@ schema: {
             '**Ollamaデスクトップアプリ** -- macOSとWindows向けの内蔵チャット：モデルのダウンロード、テキストファイルやPDFのドラッグ＆ドロップ、マルチモーダルモデルへの画像送信ができます。追加のインストールは不要です。[ollama.com/download](https://ollama.com/download)からダウンロードできます。',
             `**Page Assist** -- ChromeとFirefox向けのブラウザサイドバーチャット、GitHubスターは${st.ja('page-assist', 'bare')}以上（MIT）。追加のサーバーやDockerが不要で、最も軽量な選択肢です。最新リリースはv1.5.95（2026年12月6日）、[GitHub](https://github.com/n4ze3m/page-assist)で入手できます。`,
             `**AnythingLLM** -- RAGワークスペースを中心に作られたデスクトップアプリとDockerイメージ、GitHubスターは${st.ja('anythingllm', 'bare')}以上（MIT）。最新リリースはv1.21.0（2026年12月11日）、[GitHub](https://github.com/Mintplex-Labs/anything-llm)で入手できます。`,
-            '**LM Studio** -- クローズドソースのデスクトップアプリ（個人・業務ともに無料）で、内蔵チャットとlocalhost:1234のOpenAI互換ローカルサーバーを備えているため、Open WebUIなどのフロントエンドがバックエンドとして使えます。[変更履歴](https://lmstudio.ai/changelog)を参照してください（最終更新は2026年11月25日）。',
+            '**LM Studio** -- クローズドソースのデスクトップアプリ（個人・業務ともに無料）で、内蔵チャットとlocalhost:1234のOpenAI互換ローカルサーバーを備えているため、Open WebUIなどのフロントエンドがバックエンドとして使えます。[変更履歴](https://lmstudio.ai/changelog/lmstudio-v0.4.31)を参照してください（バージョン0.4.31）。',
             `**Cherry Studio** -- 内蔵ナレッジベースを備えたマルチプロバイダー対応のデスクトップクライアント、GitHubスターは${st.ja('cherry-studio', 'bare')}以上（AGPL-3.0）。最新リリースはv2.2.8（2026年12月10日）。[Cherry Studioレビュー](/ja/local-llms/cherry-studio-ai-desktop-client)をお読みください。`,
           ],
           callouts: [
@@ -1625,6 +1643,7 @@ schema: {
               a: 'Open WebUIです。マルチユーザー展開向けに設計されています：認証、ユーザーごとの会話履歴、共有ナレッジベース、管理者コントロールを備えています。Dockerで共有サーバーにデプロイすれば、チーム全員がブラウザからアクセスできます。ホストサーバーにはRAM 12 GB以上が必要です。50人を超えるユーザーが使う場合は、ブランディング条項を確認してください。',
             },
             { q: "Open WebUIの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)によれば、GitHub上のOpen WebUIの最新リリースは0.14.0で、2026年12月7日に公開されています。PromptQuorumはこのバージョンをテストしていません。" },
+            { q: "ローカルLLMに最適なGUIは何ですか？", a: "必要なものによって異なります。最もシンプルなGUIならOllamaデスクトップアプリ（macOSとWindows）で、モデルのダウンロードとチャットができ、追加のインストールは不要です。機能の多さ（RAG、マルチユーザー、Web検索）ならブラウザで使うOpen WebUIが適しています。モデルを自分で管理するオフラインのデスクトップGUIならJan AI（Windows、macOS、Linux）またはLM Studioです。iPhone、iPad、MacではEnchanted UIがネイティブアプリですが、2026年7月7日以降更新がありません。この一覧は「Ollamaに最適なGUI」への答えでもあります。発表されているOllamaデスクトップアプリはmacOSとWindows向けのため、LinuxではOllamaをOpen WebUIまたはPage Assistと組み合わせてください。PromptQuorumはこれらのGUIを並べてテストしていません。バージョンとライセンスは上のセクションをご覧ください。" },
           ],
         },
         relatedReading: {
@@ -1770,6 +1789,11 @@ schema: {
             'name': '5人以上の開発チームに最適なフロントエンドはどれですか？',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUIです。マルチユーザー展開向けに設計されています：認証、ユーザーごとの会話履歴、共有ナレッジベース、管理者コントロールを備えています。Dockerで共有サーバーにデプロイすれば、チーム全員がブラウザからアクセスできます。ホストサーバーにはRAM 12 GB以上が必要です。50人を超えるユーザーが使う場合は、ブランディング条項を確認してください。' }
           },
+          {
+            '@type': 'Question',
+            'name': "ローカルLLMに最適なGUIは何ですか？",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "必要なものによって異なります。最もシンプルなGUIならOllamaデスクトップアプリ（macOSとWindows）で、モデルのダウンロードとチャットができ、追加のインストールは不要です。機能の多さ（RAG、マルチユーザー、Web検索）ならブラウザで使うOpen WebUIが適しています。モデルを自分で管理するオフラインのデスクトップGUIならJan AI（Windows、macOS、Linux）またはLM Studioです。iPhone、iPad、MacではEnchanted UIがネイティブアプリですが、2026年7月7日以降更新がありません。この一覧は「Ollamaに最適なGUI」への答えでもあります。発表されているOllamaデスクトップアプリはmacOSとWindows向けのため、LinuxではOllamaをOpen WebUIまたはPage Assistと組み合わせてください。PromptQuorumはこれらのGUIを並べてテストしていません。バージョンとライセンスは上のセクションをご覧ください。" }
+          },
         ],
       },
     },
@@ -1867,7 +1891,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: '为什么选择Enchanted UI作为Apple原生应用？',
           content: [
-            '**⚠️ 自2026年7月7日起没有更新（已超过5个月）——该项目可能已无人维护。依赖它之前请先查看其代码仓库。** 最新的标签版本为v1.8.2（2026年6月15日）。',
+            '**⚠️ 自2026年7月7日起没有更新（已超过5个月）——该项目可能已无人维护。依赖它之前请先查看其代码仓库。** 最新的标签版本为v1.8.2（2026年6月15日）。该仓库的README现在注明[Jaz](https://github.com/gluonfield/jaz)是本项目的新一代版本；PromptQuorum未测试Jaz。',
             `**Enchanted UI是用于与本地Ollama模型聊天的iOS、macOS和visionOS原生应用——可从App Store安装或从源代码构建，然后指向你的Ollama服务器地址即可。** 这个开源项目拥有${st.zh('enchanted')} GitHub星，采用Apache-2.0许可，是本指南中Apple硬件上最精致的原生选项。`,
             '**主要功能：**',
             '- **Apple原生应用**：可在iPhone、iPad、Mac和Apple Vision Pro上运行，提供ChatGPT式界面——不是浏览器标签页。',
@@ -1909,10 +1933,10 @@ schema: {
             '1. 从VS Code Marketplace安装Continue。',
             '2. 指向你的Ollama实例（Config → Configure Continue → 添加localhost:11434）。',
             '3. 开始输入代码，按Tab接受补全。',
-            '对于希望获得代码建议又不想把代码发送到云端API的开发者，Continue仍然可用，但持续获得更新的工具才是更稳妥的长期选择。Tabby是自托管的开源代码补全服务器，是最接近的替代方案，但其代码仓库自2026年6月30日起同样处于沉寂状态（最新版本v0.32.0，发布于2026年1月25日），采用前请先自行核实。当前可选方案请参阅[本地LLM与VS Code和Cursor](/zh/local-llms/local-llms-with-vscode-cursor)。',
+            '对于希望获得代码建议又不想把代码发送到云端API的开发者，Continue仍然可用，但持续获得更新的工具才是更稳妥的长期选择。Tabby是自托管的开源代码补全服务器，是最接近的替代方案，但其GitHub代码仓库现已归档（只读，最后一次推送于2026年6月30日），采用前请先自行核实。当前可选方案请参阅[本地LLM与VS Code和Cursor](/zh/local-llms/local-llms-with-vscode-cursor)。',
           ],
           callouts: [
-            { type: '⚠️ 警告', text: 'Cursor于2026年6月收购了Continue，开发随即停止——扩展仍可配合Ollama使用，但不要期待新功能或错误修复。最接近的自托管替代方案Tabby自2026年6月30日起也没有代码仓库活动。' },
+            { type: '⚠️ 警告', text: 'Cursor于2026年6月收购了Continue，开发随即停止——扩展仍可配合Ollama使用，但不要期待新功能或错误修复。最接近的自托管替代方案Tabby也已在GitHub上归档（只读，最后一次推送于2026年6月30日）。' },
             { type: '💡 专业建议', text: '做代码补全时，Qwen2.5-Coder 7B（`ollama run qwen2.5-coder:7b`）是针对代码优化的模型，比Llama 3.2等通用聊天模型更适合补全。设置完成后在Continue的配置中选择它。' },
           ],
         },
@@ -1924,7 +1948,7 @@ schema: {
             '**Ollama桌面应用** -- macOS和Windows内置聊天：下载模型、拖入文本文件或PDF、向多模态模型发送图片，无需额外安装。可从[ollama.com/download](https://ollama.com/download)下载。',
             `**Page Assist** -- 适用于Chrome和Firefox的浏览器侧边栏聊天，${st.zh('page-assist')} GitHub星（MIT）。最轻量的选择：无需额外服务器或Docker。最新版本v1.5.95（2026年12月6日），见[GitHub](https://github.com/n4ze3m/page-assist)。`,
             `**AnythingLLM** -- 围绕RAG工作区构建的桌面应用和Docker镜像，${st.zh('anythingllm')} GitHub星（MIT）。最新版本v1.21.0（2026年12月11日），见[GitHub](https://github.com/Mintplex-Labs/anything-llm)。`,
-            '**LM Studio** -- 闭源桌面应用（个人和商业使用均免费），内置聊天，并在localhost:1234提供本地OpenAI兼容服务器，因此Open WebUI等前端可将其用作后端。见其[更新日志](https://lmstudio.ai/changelog)（最近更新于2026年11月25日）。',
+            '**LM Studio** -- 闭源桌面应用（个人和商业使用均免费），内置聊天，并在localhost:1234提供本地OpenAI兼容服务器，因此Open WebUI等前端可将其用作后端。见其[更新日志](https://lmstudio.ai/changelog/lmstudio-v0.4.31)（版本0.4.31）。',
             `**Cherry Studio** -- 多提供商桌面客户端，内置知识库，${st.zh('cherry-studio')} GitHub星（AGPL-3.0）。最新版本v2.2.8（2026年12月10日）。请阅读[Cherry Studio评测](/zh/local-llms/cherry-studio-ai-desktop-client)。`,
           ],
           callouts: [
@@ -2029,6 +2053,7 @@ schema: {
               a: 'Open WebUI。它为多用户部署而设计——具备身份验证、按用户区分的对话历史、共享知识库和管理员控制功能。将其部署在共享服务器的Docker中，全体团队成员即可通过浏览器访问。宿主服务器需要12 GB以上RAM。如果将有超过50名用户使用，请留意其品牌条款。',
             },
             { q: "Open WebUI的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)，Open WebUI在GitHub上的最新版本为0.14.0，发布于2026年12月7日。PromptQuorum未测试此版本。" },
+            { q: "本地LLM最好的图形界面（GUI）是什么？", a: "这取决于您的需求。最简单的GUI是Ollama桌面应用（macOS和Windows）：它可下载模型并与之聊天，无需额外安装。功能最多（RAG、多用户、网页搜索）的是在浏览器中使用的Open WebUI。若需要自行管理模型的离线桌面GUI，可选Jan AI（Windows、macOS、Linux）或LM Studio。在iPhone、iPad和Mac上，Enchanted UI是原生应用，但自2026年7月7日起没有更新。这份清单同样回答了“最佳Ollama GUI”的问题：已发布的Ollama桌面应用覆盖macOS和Windows，因此在Linux上请将Ollama与Open WebUI或Page Assist搭配使用。PromptQuorum未将这些GUI并排测试；版本和许可证见上文各节。" },
           ],
         },
         relatedReading: {
@@ -2174,6 +2199,11 @@ schema: {
             'name': '5人以上的开发团队最适合用哪个前端？',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUI。它为多用户部署而设计——具备身份验证、按用户区分的对话历史、共享知识库和管理员控制功能。将其部署在共享服务器的Docker中，全体团队成员即可通过浏览器访问。宿主服务器需要12 GB以上RAM。如果将有超过50名用户使用，请留意其品牌条款。' }
           },
+          {
+            '@type': 'Question',
+            'name': "本地LLM最好的图形界面（GUI）是什么？",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "这取决于您的需求。最简单的GUI是Ollama桌面应用（macOS和Windows）：它可下载模型并与之聊天，无需额外安装。功能最多（RAG、多用户、网页搜索）的是在浏览器中使用的Open WebUI。若需要自行管理模型的离线桌面GUI，可选Jan AI（Windows、macOS、Linux）或LM Studio。在iPhone、iPad和Mac上，Enchanted UI是原生应用，但自2026年7月7日起没有更新。这份清单同样回答了“最佳Ollama GUI”的问题：已发布的Ollama桌面应用覆盖macOS和Windows，因此在Linux上请将Ollama与Open WebUI或Page Assist搭配使用。PromptQuorum未将这些GUI并排测试；版本和许可证见上文各节。" }
+          },
         ],
       },
     },
@@ -2273,7 +2303,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: '¿Por qué elegir Enchanted UI como app nativa de Apple?',
           content: [
-            '**⚠️ Sin actualizaciones desde el 7 de julio de 2026 (más de 5 meses): este proyecto puede estar sin mantenimiento. Revisa el repositorio antes de depender de él.** La última versión etiquetada es la v1.8.2 (15 de junio de 2026).',
+            '**⚠️ Sin actualizaciones desde el 7 de julio de 2026 (más de 5 meses): este proyecto puede estar sin mantenimiento. Revisa el repositorio antes de depender de él.** La última versión etiquetada es la v1.8.2 (15 de junio de 2026). El README del repositorio indica ahora que [Jaz](https://github.com/gluonfield/jaz) es la nueva iteración de este proyecto; PromptQuorum no ha probado Jaz.',
             `**Enchanted UI es una app nativa de iOS, macOS y visionOS para chatear con tu modelo Ollama local: instálala desde la App Store o compílala desde el código fuente y conéctala a la dirección de tu servidor Ollama.** El proyecto de código abierto tiene más de ${st.es('enchanted', 'bare')} estrellas en GitHub y se distribuye bajo la licencia Apache-2.0, lo que la convierte en la opción nativa más pulida para hardware Apple de esta guía.`,
             '**Características principales:**',
             '- **App nativa de Apple**: funciona en iPhone, iPad, Mac y Apple Vision Pro con una interfaz al estilo ChatGPT, no en una pestaña del navegador.',
@@ -2315,10 +2345,10 @@ schema: {
             '1. Instala Continue desde el marketplace de VS Code.',
             '2. Apúntalo a tu instancia de Ollama (Config → Configure Continue → Add localhost:11434).',
             '3. Empieza a escribir código y pulsa Tab para aceptar un completado.',
-            'Continue sigue sirviendo a desarrolladores que quieren sugerencias de código sin enviar código a APIs en la nube, pero una herramienta que siga recibiendo actualizaciones es la opción más segura a largo plazo. Tabby, un servidor de autocompletado de código autoalojado y de código abierto, es la alternativa más cercana, pero su repositorio también está inactivo desde el 30 de junio de 2026 (última versión v0.32.0, 25 de enero de 2026), así que compruébalo antes de adoptarlo. Consulta [LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) para ver las opciones actuales.',
+            'Continue sigue sirviendo a desarrolladores que quieren sugerencias de código sin enviar código a APIs en la nube, pero una herramienta que siga recibiendo actualizaciones es la opción más segura a largo plazo. Tabby, un servidor de autocompletado de código autoalojado y de código abierto, es la alternativa más cercana, pero su repositorio de GitHub ya está archivado (solo lectura; último push el 30 de junio de 2026), así que compruébalo antes de adoptarlo. Consulta [LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) para ver las opciones actuales.',
           ],
           callouts: [
-            { type: '⚠️ Advertencia', text: 'Cursor adquirió Continue en junio de 2026 y el desarrollo se detuvo: la extensión sigue funcionando con Ollama, pero no esperes nuevas funciones ni correcciones de errores. Tabby, la alternativa autoalojada más cercana, tampoco registra actividad en su repositorio desde el 30 de junio de 2026.' },
+            { type: '⚠️ Advertencia', text: 'Cursor adquirió Continue en junio de 2026 y el desarrollo se detuvo: la extensión sigue funcionando con Ollama, pero no esperes nuevas funciones ni correcciones de errores. Tabby, la alternativa autoalojada más cercana, también está archivado en GitHub (solo lectura; último push el 30 de junio de 2026).' },
             { type: '💡 Consejo profesional', text: 'Para completar código, Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) es un modelo especializado en código que rinde mejor en completados que modelos de chat generales como Llama 3.2. Selecciónalo en la configuración de Continue después de la instalación.' },
           ],
         },
@@ -2330,7 +2360,7 @@ schema: {
             '**App de escritorio de Ollama** -- Chat integrado para macOS y Windows: descarga modelos, arrastra archivos de texto o PDF y envía imágenes a modelos multimodales. No hay que instalar nada más. Descárgala desde [ollama.com/download](https://ollama.com/download).',
             `**Page Assist** -- Chat en barra lateral del navegador para Chrome y Firefox, con más de ${st.es('page-assist', 'bare')} estrellas en GitHub (MIT). La opción más ligera: sin servidor adicional ni Docker. Última versión v1.5.95 (6 de diciembre de 2026) en [GitHub](https://github.com/n4ze3m/page-assist).`,
             `**AnythingLLM** -- App de escritorio e imagen de Docker construidas en torno a espacios de trabajo RAG, con más de ${st.es('anythingllm', 'bare')} estrellas en GitHub (MIT). Última versión v1.21.0 (11 de diciembre de 2026) en [GitHub](https://github.com/Mintplex-Labs/anything-llm).`,
-            '**LM Studio** -- App de escritorio de código cerrado (gratuita para uso personal y empresarial) con chat integrado y un servidor local compatible con OpenAI en localhost:1234, de modo que Open WebUI y otros frontends pueden usarla como backend. Consulta su [registro de cambios](https://lmstudio.ai/changelog) (última actualización: 25 de noviembre de 2026).',
+            '**LM Studio** -- App de escritorio de código cerrado (gratuita para uso personal y empresarial) con chat integrado y un servidor local compatible con OpenAI en localhost:1234, de modo que Open WebUI y otros frontends pueden usarla como backend. Consulta su [registro de cambios](https://lmstudio.ai/changelog/lmstudio-v0.4.31) (versión 0.4.31).',
             `**Cherry Studio** -- Cliente de escritorio multiproveedor con bases de conocimiento integradas, con más de ${st.es('cherry-studio', 'bare')} estrellas en GitHub (AGPL-3.0). Última versión v2.2.8 (10 de diciembre de 2026). Lee la [reseña de Cherry Studio](/es/local-llms/cherry-studio-ai-desktop-client).`,
           ],
           callouts: [
@@ -2436,6 +2466,7 @@ schema: {
               a: 'Open WebUI. Está diseñado para despliegue multiusuario: autenticación, historiales de conversación separados por usuario, bases de conocimiento compartidas y controles de administración. Despliégalo en un servidor compartido con Docker y todos los miembros del equipo acceden desde el navegador. Requiere 12 GB o más de RAM en el servidor anfitrión. Revisa la cláusula de marca si lo van a usar más de 50 usuarios.',
             },
             { q: "¿Cuál es la última versión de Open WebUI?", a: "La última versión de Open WebUI en GitHub es la 0.14.0, publicada el 7 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). PromptQuorum no ha probado esta versión." },
+            { q: "¿Cuál es la mejor interfaz gráfica (GUI) para un LLM local?", a: "Depende de lo que necesites. Para la GUI más sencilla, usa la app de escritorio de Ollama (macOS y Windows): descarga modelos y chatea con ellos, sin instalar nada más. Para más funciones (RAG, multiusuario, búsqueda web), usa Open WebUI en el navegador. Para una GUI de escritorio sin conexión que gestiona sus propios modelos, usa Jan AI (Windows, macOS, Linux) o LM Studio. En iPhone, iPad y Mac, Enchanted UI es una app nativa, pero no recibe actualizaciones desde el 7 de julio de 2026. La misma lista responde a la pregunta por la mejor GUI para Ollama: la app de escritorio de Ollama anunciada cubre macOS y Windows, así que en Linux combina Ollama con Open WebUI o Page Assist. PromptQuorum no ha probado estas GUI una al lado de otra; las versiones y licencias están en las secciones anteriores." },
           ],
         },
         relatedReading: {
@@ -2581,6 +2612,11 @@ schema: {
             'name': '¿Qué frontend es mejor para un equipo de 5 o más desarrolladores?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUI. Está diseñado para despliegue multiusuario: autenticación, historiales de conversación separados por usuario, bases de conocimiento compartidas y controles de administración. Despliégalo en un servidor compartido con Docker y todos los miembros del equipo acceden desde el navegador. Requiere 12 GB o más de RAM en el servidor anfitrión. Revisa la cláusula de marca si lo van a usar más de 50 usuarios.' }
           },
+          {
+            '@type': 'Question',
+            'name': "¿Cuál es la mejor interfaz gráfica (GUI) para un LLM local?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "Depende de lo que necesites. Para la GUI más sencilla, usa la app de escritorio de Ollama (macOS y Windows): descarga modelos y chatea con ellos, sin instalar nada más. Para más funciones (RAG, multiusuario, búsqueda web), usa Open WebUI en el navegador. Para una GUI de escritorio sin conexión que gestiona sus propios modelos, usa Jan AI (Windows, macOS, Linux) o LM Studio. En iPhone, iPad y Mac, Enchanted UI es una app nativa, pero no recibe actualizaciones desde el 7 de julio de 2026. La misma lista responde a la pregunta por la mejor GUI para Ollama: la app de escritorio de Ollama anunciada cubre macOS y Windows, así que en Linux combina Ollama con Open WebUI o Page Assist. PromptQuorum no ha probado estas GUI una al lado de otra; las versiones y licencias están en las secciones anteriores." }
+          },
         ],
       },
     },
@@ -2681,7 +2717,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: 'لماذا تختار Enchanted UI لتطبيق Apple أصلي؟',
           content: [
-            '**⚠️ لا تحديثات منذ 7 يوليو 2026 (أكثر من 5 أشهر) -- قد يكون هذا المشروع غير مُصان. تحقق من المستودع قبل الاعتماد عليه.** أحدث إصدار موسوم هو v1.8.2 (15 يونيو 2026).',
+            '**⚠️ لا تحديثات منذ 7 يوليو 2026 (أكثر من 5 أشهر) -- قد يكون هذا المشروع غير مُصان. تحقق من المستودع قبل الاعتماد عليه.** أحدث إصدار موسوم هو v1.8.2 (15 يونيو 2026). يذكر ملف README في المستودع الآن أن [Jaz](https://github.com/gluonfield/jaz) هو الإصدار الجديد من هذا المشروع؛ لم تختبر PromptQuorum تطبيق Jaz.',
             `**Enchanted UI تطبيق أصلي لأنظمة iOS وmacOS وvisionOS للدردشة مع نموذج Ollama المحلي -- ثبّته من App Store أو ابنِه من المصدر، ثم وجّهه إلى عنوان خادم Ollama لديك.** للمشروع المفتوح المصدر أكثر من ${st.ar('enchanted', 'bare')} نجمة على GitHub ويصدر بترخيص Apache-2.0، وهو أكثر الخيارات الأصلية صقلاً لعتاد Apple في هذا الدليل.`,
             '**الميزات الرئيسية:**',
             '- **تطبيق Apple أصلي**: يعمل على iPhone وiPad وMac وApple Vision Pro بواجهة شبيهة بـ ChatGPT -- وليس تبويب متصفح.',
@@ -2723,10 +2759,10 @@ schema: {
             '1. ثبّت Continue من سوق VS Code.',
             '2. وجّهه إلى مثيل Ollama لديك (Config → Configure Continue → Add localhost:11434).',
             '3. ابدأ كتابة الكود واضغط Tab لقبول الإكمال.',
-            'ما زال Continue يعمل للمطورين الذين يريدون اقتراحات كود دون إرسال الكود إلى واجهات API سحابية، لكن الأداة التي تواصل تلقي التحديثات خيار أكثر أماناً على المدى الطويل. Tabby خادم مفتوح المصدر مستضاف ذاتياً لإكمال الكود وهو أقرب بديل، لكن مستودعه هو الآخر هادئ منذ 30 يونيو 2026 (آخر إصدار v0.32.0 في 25 يناير 2026)، فتحقق منه قبل اعتماده. راجع [نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) للخيارات الحالية.',
+            'ما زال Continue يعمل للمطورين الذين يريدون اقتراحات كود دون إرسال الكود إلى واجهات API سحابية، لكن الأداة التي تواصل تلقي التحديثات خيار أكثر أماناً على المدى الطويل. Tabby خادم مفتوح المصدر مستضاف ذاتياً لإكمال الكود وهو أقرب بديل، لكن مستودعه على GitHub أصبح مؤرشفاً (للقراءة فقط؛ آخر دفع في 30 يونيو 2026)، فتحقق منه قبل اعتماده. راجع [نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) للخيارات الحالية.',
           ],
           callouts: [
-            { type: '⚠️ تحذير', text: 'استحوذت Cursor على Continue في يونيو 2026 وتوقف التطوير -- ما زال الامتداد يعمل مع Ollama، لكن لا تتوقع ميزات جديدة أو إصلاحات للأخطاء. وTabby، أقرب بديل مستضاف ذاتياً، لم يشهد مستودعه أي نشاط منذ 30 يونيو 2026.' },
+            { type: '⚠️ تحذير', text: 'استحوذت Cursor على Continue في يونيو 2026 وتوقف التطوير -- ما زال الامتداد يعمل مع Ollama، لكن لا تتوقع ميزات جديدة أو إصلاحات للأخطاء. وTabby، أقرب بديل مستضاف ذاتياً، مستودعه مؤرشف أيضاً على GitHub (للقراءة فقط؛ آخر دفع في 30 يونيو 2026).' },
             { type: '💡 نصيحة احترافية', text: 'لإكمال الكود، يُعد Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) نموذجاً متخصصاً في الكود ويناسب الإكمال أكثر من النماذج العامة للدردشة مثل Llama 3.2. اخترْه في إعدادات Continue بعد التهيئة.' },
           ],
         },
@@ -2738,7 +2774,7 @@ schema: {
             '**تطبيق Ollama المكتبي** -- دردشة مدمجة لأنظمة macOS وWindows: نزّل النماذج، واسحب الملفات النصية أو PDF، وأرسل الصور إلى النماذج متعددة الوسائط. لا شيء آخر لتثبيته. نزّله من [ollama.com/download](https://ollama.com/download).',
             `**Page Assist** -- دردشة في الشريط الجانبي للمتصفح (Chrome وFirefox)، أكثر من ${st.ar('page-assist', 'bare')} نجمة على GitHub (MIT). أخف خيار: بلا خادم إضافي أو Docker. آخر إصدار v1.5.95 (6 ديسمبر 2026) على [GitHub](https://github.com/n4ze3m/page-assist).`,
             `**AnythingLLM** -- تطبيق مكتبي وصورة Docker مبنيان حول مساحات عمل RAG، أكثر من ${st.ar('anythingllm', 'bare')} نجمة على GitHub (MIT). آخر إصدار v1.21.0 (11 ديسمبر 2026) على [GitHub](https://github.com/Mintplex-Labs/anything-llm).`,
-            '**LM Studio** -- تطبيق مكتبي مغلق المصدر (مجاني للاستخدام الشخصي والتجاري) مع دردشة مدمجة وخادم محلي متوافق مع OpenAI على localhost:1234، فيمكن لـ Open WebUI وغيره من الواجهات استخدامه كخلفية. راجع [سجل التغييرات](https://lmstudio.ai/changelog) (آخر تحديث 25 نوفمبر 2026).',
+            '**LM Studio** -- تطبيق مكتبي مغلق المصدر (مجاني للاستخدام الشخصي والتجاري) مع دردشة مدمجة وخادم محلي متوافق مع OpenAI على localhost:1234، فيمكن لـ Open WebUI وغيره من الواجهات استخدامه كخلفية. راجع [سجل التغييرات](https://lmstudio.ai/changelog/lmstudio-v0.4.31) (الإصدار 0.4.31).',
             `**Cherry Studio** -- عميل مكتبي متعدد المزودين مع قواعد معرفة مدمجة، أكثر من ${st.ar('cherry-studio', 'bare')} نجمة على GitHub (AGPL-3.0). آخر إصدار v2.2.8 (10 ديسمبر 2026). اقرأ [مراجعة Cherry Studio](/ar/local-llms/cherry-studio-ai-desktop-client).`,
           ],
           callouts: [
@@ -2844,6 +2880,7 @@ schema: {
               a: 'Open WebUI. صُممت للنشر متعدد المستخدمين: مصادقة، وسجلات محادثة منفصلة لكل مستخدم، وقواعد معرفة مشتركة، وضوابط مسؤول. انشرها على خادم مشترك مع Docker ويصل إليها جميع أعضاء الفريق عبر المتصفح. تتطلب 12+ GB من RAM على الخادم المضيف. راجع بند العلامة التجارية إذا كان أكثر من 50 مستخدماً سيستخدمها.',
             },
             { q: "ما أحدث إصدار من Open WebUI؟", a: "أحدث إصدار من Open WebUI على GitHub هو 0.14.0، نُشر في 7 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). لم تختبر PromptQuorum هذا الإصدار." },
+            { q: "ما أفضل واجهة رسومية (GUI) لنموذج LLM محلي؟", a: "يعتمد ذلك على احتياجك. لأبسط واجهة رسومية، استخدم تطبيق Ollama المكتبي (macOS وWindows): فهو ينزّل النماذج ويدردش معها دون تثبيت أي شيء إضافي. لأكبر عدد من الميزات (RAG، تعدد المستخدمين، البحث على الويب)، استخدم Open WebUI في المتصفح. ولواجهة مكتبية تعمل دون اتصال وتدير نماذجها بنفسها، استخدم Jan AI (Windows وmacOS وLinux) أو LM Studio. وعلى iPhone وiPad وMac، يُعد Enchanted UI تطبيقاً أصلياً، لكنه لم يتلقَّ أي تحديث منذ 7 يوليو 2026. وتجيب القائمة نفسها عن سؤال أفضل واجهة رسومية لـ Ollama: تطبيق Ollama المكتبي المعلن عنه يغطي macOS وWindows، لذا على Linux اجمع Ollama مع Open WebUI أو Page Assist. لم تختبر PromptQuorum هذه الواجهات جنباً إلى جنب؛ وتجد الإصدارات والتراخيص في الأقسام أعلاه." },
           ],
         },
         relatedReading: {
@@ -2989,6 +3026,11 @@ schema: {
             'name': 'أي واجهة أفضل لفريق من 5 مطورين أو أكثر؟',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUI. صُممت للنشر متعدد المستخدمين: مصادقة، وسجلات محادثة منفصلة لكل مستخدم، وقواعد معرفة مشتركة، وضوابط مسؤول. انشرها على خادم مشترك مع Docker ويصل إليها جميع أعضاء الفريق عبر المتصفح. تتطلب 12+ GB من RAM على الخادم المضيف. راجع بند العلامة التجارية إذا كان أكثر من 50 مستخدماً سيستخدمها.' }
           },
+          {
+            '@type': 'Question',
+            'name': "ما أفضل واجهة رسومية (GUI) لنموذج LLM محلي؟",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "يعتمد ذلك على احتياجك. لأبسط واجهة رسومية، استخدم تطبيق Ollama المكتبي (macOS وWindows): فهو ينزّل النماذج ويدردش معها دون تثبيت أي شيء إضافي. لأكبر عدد من الميزات (RAG، تعدد المستخدمين، البحث على الويب)، استخدم Open WebUI في المتصفح. ولواجهة مكتبية تعمل دون اتصال وتدير نماذجها بنفسها، استخدم Jan AI (Windows وmacOS وLinux) أو LM Studio. وعلى iPhone وiPad وMac، يُعد Enchanted UI تطبيقاً أصلياً، لكنه لم يتلقَّ أي تحديث منذ 7 يوليو 2026. وتجيب القائمة نفسها عن سؤال أفضل واجهة رسومية لـ Ollama: تطبيق Ollama المكتبي المعلن عنه يغطي macOS وWindows، لذا على Linux اجمع Ollama مع Open WebUI أو Page Assist. لم تختبر PromptQuorum هذه الواجهات جنباً إلى جنب؛ وتجد الإصدارات والتراخيص في الأقسام أعلاه." }
+          },
         ],
       },
     },
@@ -3089,7 +3131,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: 'Por que escolher o Enchanted UI como app nativo para Apple?',
           content: [
-            '**⚠️ Sem atualização desde 7 de julho de 2026 (há mais de 5 meses) -- este projeto pode estar sem manutenção. Verifique o repositório antes de depender dele.** A versão mais recente com tag é a v1.8.2 (15 de junho de 2026).',
+            '**⚠️ Sem atualização desde 7 de julho de 2026 (há mais de 5 meses) -- este projeto pode estar sem manutenção. Verifique o repositório antes de depender dele.** A versão mais recente com tag é a v1.8.2 (15 de junho de 2026). O README do repositório agora diz que o [Jaz](https://github.com/gluonfield/jaz) é a nova iteração deste projeto; a PromptQuorum não testou o Jaz.',
             `**O Enchanted UI é um app nativo para iOS, macOS e visionOS para conversar com o seu modelo Ollama local -- instale pela App Store ou compile a partir do código-fonte e aponte para o endereço do seu servidor Ollama.** O projeto de código aberto tem mais de ${st.pt('enchanted', 'bare')} estrelas no GitHub e usa a licença Apache-2.0, sendo a opção nativa mais refinada para hardware Apple neste guia.`,
             '**Principais recursos:**',
             '- **App nativo da Apple**: roda no iPhone, iPad, Mac e Apple Vision Pro com uma interface no estilo ChatGPT -- não é uma aba do navegador.',
@@ -3131,10 +3173,10 @@ schema: {
             '1. Instale o Continue pelo marketplace do VS Code.',
             '2. Aponte para a sua instância do Ollama (Config → Configure Continue → Add localhost:11434).',
             '3. Comece a digitar código e pressione Tab para aceitar uma sugestão.',
-            'O Continue ainda atende desenvolvedores que querem sugestões de código sem enviar código para APIs na nuvem, mas uma ferramenta que continua recebendo atualizações é a escolha mais segura a longo prazo. O Tabby, um servidor de autocompletar código de código aberto e auto-hospedado, é a alternativa mais próxima, mas seu repositório também está parado desde 30 de junho de 2026 (versão mais recente v0.32.0, de 25 de janeiro de 2026), então verifique-o antes de adotá-lo. Veja [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) para opções atuais.',
+            'O Continue ainda atende desenvolvedores que querem sugestões de código sem enviar código para APIs na nuvem, mas uma ferramenta que continua recebendo atualizações é a escolha mais segura a longo prazo. O Tabby, um servidor de autocompletar código de código aberto e auto-hospedado, é a alternativa mais próxima, mas seu repositório no GitHub agora está arquivado (somente leitura; último push em 30 de junho de 2026), então verifique-o antes de adotá-lo. Veja [LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) para opções atuais.',
           ],
           callouts: [
-            { type: '⚠️ Aviso', text: 'A Cursor adquiriu o Continue em junho de 2026 e o desenvolvimento parou -- a extensão ainda funciona com o Ollama, mas não espere novos recursos nem correções de bugs. O Tabby, a alternativa auto-hospedada mais próxima, também não tem atividade no repositório desde 30 de junho de 2026.' },
+            { type: '⚠️ Aviso', text: 'A Cursor adquiriu o Continue em junho de 2026 e o desenvolvimento parou -- a extensão ainda funciona com o Ollama, mas não espere novos recursos nem correções de bugs. O Tabby, a alternativa auto-hospedada mais próxima, também está arquivado no GitHub (somente leitura; último push em 30 de junho de 2026).' },
             { type: '💡 Dica profissional', text: 'Para completar código, o Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) é um modelo especializado em código, mais adequado para sugestões do que modelos de chat gerais como o Llama 3.2. Selecione-o na configuração do Continue depois de instalar.' },
           ],
         },
@@ -3146,7 +3188,7 @@ schema: {
             '**App desktop do Ollama** -- Chat integrado para macOS e Windows: baixe modelos, arraste arquivos de texto ou PDFs e envie imagens para modelos multimodais. Nada mais para instalar. Baixe em [ollama.com/download](https://ollama.com/download).',
             `**Page Assist** -- Chat em barra lateral do navegador para Chrome e Firefox, com mais de ${st.pt('page-assist', 'bare')} estrelas no GitHub (MIT). A opção mais leve: sem servidor extra nem Docker. Versão mais recente v1.5.95 (6 de dezembro de 2026) no [GitHub](https://github.com/n4ze3m/page-assist).`,
             `**AnythingLLM** -- App desktop e imagem Docker construídos em torno de workspaces de RAG, com mais de ${st.pt('anythingllm', 'bare')} estrelas no GitHub (MIT). Versão mais recente v1.21.0 (11 de dezembro de 2026) no [GitHub](https://github.com/Mintplex-Labs/anything-llm).`,
-            '**LM Studio** -- App desktop de código fechado (gratuito para uso pessoal e comercial) com chat integrado e um servidor local compatível com OpenAI em localhost:1234, que o Open WebUI e outros frontends podem usar como backend. Veja o [changelog](https://lmstudio.ai/changelog) (última atualização em 25 de novembro de 2026).',
+            '**LM Studio** -- App desktop de código fechado (gratuito para uso pessoal e comercial) com chat integrado e um servidor local compatível com OpenAI em localhost:1234, que o Open WebUI e outros frontends podem usar como backend. Veja o [changelog](https://lmstudio.ai/changelog/lmstudio-v0.4.31) (versão 0.4.31).',
             `**Cherry Studio** -- Cliente desktop multiprovedor com bases de conhecimento integradas e mais de ${st.pt('cherry-studio', 'bare')} estrelas no GitHub (AGPL-3.0). Versão mais recente v2.2.8 (10 de dezembro de 2026). Leia a [análise do Cherry Studio](/pt/local-llms/cherry-studio-ai-desktop-client).`,
           ],
           callouts: [
@@ -3250,6 +3292,7 @@ schema: {
               a: 'Open WebUI. Foi projetado para implantação multiusuário: autenticação, históricos de conversa separados por usuário, bases de conhecimento compartilhadas e controles de administração. Implante em um servidor compartilhado com Docker e todos os membros da equipe acessam pelo navegador. Exige 12 GB ou mais de RAM no servidor host. Confira a cláusula de marca se mais de 50 usuários forem usá-lo.',
             },
             { q: "Qual é a versão mais recente do Open WebUI?", a: "A versão mais recente do Open WebUI no GitHub é a 0.14.0, publicada em 7 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/open-webui/open-webui/releases/tag/v0.14.0). A PromptQuorum não testou esta versão." },
+            { q: "Qual é a melhor interface gráfica (GUI) para um LLM local?", a: "Depende do que você precisa. Para a GUI mais simples, use o app desktop do Ollama (macOS e Windows): ele baixa modelos e conversa com eles, sem nada extra para instalar. Para mais recursos (RAG, multiusuário, busca na web), use o Open WebUI no navegador. Para uma GUI desktop offline que gerencia os próprios modelos, use o Jan AI (Windows, macOS, Linux) ou o LM Studio. No iPhone, iPad e Mac, o Enchanted UI é um app nativo, mas não recebe atualização desde 7 de julho de 2026. A mesma lista responde à pergunta sobre a melhor GUI para Ollama: o app desktop do Ollama anunciado cobre macOS e Windows, então no Linux combine o Ollama com o Open WebUI ou o Page Assist. A PromptQuorum não testou essas GUIs lado a lado; versões e licenças estão nas seções acima." },
           ],
         },
         relatedReading: {
@@ -3395,6 +3438,11 @@ schema: {
             'name': 'Qual frontend é o melhor para uma equipe de 5 ou mais desenvolvedores?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUI. Foi projetado para implantação multiusuário: autenticação, históricos de conversa separados por usuário, bases de conhecimento compartilhadas e controles de administração. Implante em um servidor compartilhado com Docker e todos os membros da equipe acessam pelo navegador. Exige 12 GB ou mais de RAM no servidor host. Confira a cláusula de marca se mais de 50 usuários forem usá-lo.' }
           },
+          {
+            '@type': 'Question',
+            'name': "Qual é a melhor interface gráfica (GUI) para um LLM local?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "Depende do que você precisa. Para a GUI mais simples, use o app desktop do Ollama (macOS e Windows): ele baixa modelos e conversa com eles, sem nada extra para instalar. Para mais recursos (RAG, multiusuário, busca na web), use o Open WebUI no navegador. Para uma GUI desktop offline que gerencia os próprios modelos, use o Jan AI (Windows, macOS, Linux) ou o LM Studio. No iPhone, iPad e Mac, o Enchanted UI é um app nativo, mas não recebe atualização desde 7 de julho de 2026. A mesma lista responde à pergunta sobre a melhor GUI para Ollama: o app desktop do Ollama anunciado cobre macOS e Windows, então no Linux combine o Ollama com o Open WebUI ou o Page Assist. A PromptQuorum não testou essas GUIs lado a lado; versões e licenças estão nas seções acima." }
+          },
         ],
       },
     },
@@ -3495,7 +3543,7 @@ schema: {
           id: 'best-for-speed-enchanted',
           title: '네이티브 Apple 앱으로 Enchanted UI를 선택해야 하는 이유는 무엇입니까?',
           content: [
-            '**⚠️ 2026년 7월 7일 이후 업데이트 없음(5개월 이상) -- 이 프로젝트는 유지보수가 중단되었을 수 있습니다. 사용하기 전에 저장소를 확인하십시오.** 마지막 태그 릴리스는 v1.8.2(2026년 6월 15일)입니다.',
+            '**⚠️ 2026년 7월 7일 이후 업데이트 없음(5개월 이상) -- 이 프로젝트는 유지보수가 중단되었을 수 있습니다. 사용하기 전에 저장소를 확인하십시오.** 마지막 태그 릴리스는 v1.8.2(2026년 6월 15일)입니다. 저장소 README는 이제 [Jaz](https://github.com/gluonfield/jaz)가 이 프로젝트의 새로운 버전이라고 밝히고 있습니다. PromptQuorum은 Jaz를 테스트하지 않았습니다.',
             `**Enchanted UI는 로컬 Ollama 모델과 채팅하기 위한 네이티브 iOS, macOS, visionOS 앱입니다 -- App Store에서 설치하거나 소스에서 빌드한 뒤 Ollama 서버 주소를 지정하면 됩니다.** 오픈소스 프로젝트이며 GitHub 스타가 ${st.ko('enchanted', 'bare')}개 이상이고 Apache-2.0 라이선스로 배포되어, 이 가이드에서 Apple 하드웨어용으로 가장 다듬어진 네이티브 옵션입니다.`,
             '**주요 기능:**',
             '- **네이티브 Apple 앱**: iPhone, iPad, Mac, Apple Vision Pro에서 브라우저 탭이 아닌 ChatGPT 스타일 인터페이스로 실행됩니다.',
@@ -3537,10 +3585,10 @@ schema: {
             '1. VS Code 마켓플레이스에서 Continue를 설치합니다.',
             '2. Ollama 인스턴스를 지정합니다(Config → Configure Continue → Add localhost:11434).',
             '3. 코드를 입력하다가 Tab 키를 눌러 완성안을 수락합니다.',
-            'Continue는 코드를 클라우드 API로 보내지 않고 코드 제안을 받으려는 개발자에게 여전히 쓸 만하지만, 계속 업데이트되는 도구가 장기적으로는 더 안전한 선택입니다. 자체 호스팅 오픈소스 코드 완성 서버인 Tabby가 가장 가까운 대안이지만, 이 저장소도 2026년 6월 30일 이후 활동이 없으므로(최신 릴리스 v0.32.0, 2026년 1월 25일) 도입 전에 확인하십시오. 현재 선택지는 [VS Code 및 Cursor와 함께 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)을 참고하십시오.',
+            'Continue는 코드를 클라우드 API로 보내지 않고 코드 제안을 받으려는 개발자에게 여전히 쓸 만하지만, 계속 업데이트되는 도구가 장기적으로는 더 안전한 선택입니다. 자체 호스팅 오픈소스 코드 완성 서버인 Tabby가 가장 가까운 대안이지만, 이 저장소도 GitHub에서 보관(archived) 처리되어 읽기 전용이므로(마지막 푸시 2026년 6월 30일) 도입 전에 확인하십시오. 현재 선택지는 [VS Code 및 Cursor와 함께 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor)을 참고하십시오.',
           ],
           callouts: [
-            { type: '⚠️ 경고', text: '2026년 6월 Cursor가 Continue를 인수한 뒤 개발이 중단되었습니다 -- 확장 프로그램은 Ollama와 계속 동작하지만 새 기능이나 버그 수정은 기대하지 마십시오. 가장 가까운 자체 호스팅 대안인 Tabby도 2026년 6월 30일 이후 저장소 활동이 없습니다.' },
+            { type: '⚠️ 경고', text: '2026년 6월 Cursor가 Continue를 인수한 뒤 개발이 중단되었습니다 -- 확장 프로그램은 Ollama와 계속 동작하지만 새 기능이나 버그 수정은 기대하지 마십시오. 가장 가까운 자체 호스팅 대안인 Tabby도 GitHub에서 보관(archived) 처리되어 읽기 전용입니다(마지막 푸시 2026년 6월 30일).' },
             { type: '💡 Pro Tip', text: '코드 완성에는 코드 특화 모델인 Qwen2.5-Coder 7B(`ollama run qwen2.5-coder:7b`)가 Llama 3.2 같은 범용 채팅 모델보다 더 잘 맞습니다. 설정 후 Continue의 config에서 이 모델을 선택하십시오.' },
           ],
         },
@@ -3552,7 +3600,7 @@ schema: {
             '**Ollama 데스크톱 앱** -- macOS와 Windows용 내장 채팅: 모델 내려받기, 텍스트 파일이나 PDF 끌어다 놓기, 멀티모달 모델에 이미지 보내기를 지원합니다. 추가 설치가 필요 없습니다. [ollama.com/download](https://ollama.com/download)에서 받으십시오.',
             `**Page Assist** -- Chrome과 Firefox용 브라우저 사이드바 채팅, GitHub 스타 ${st.ko('page-assist', 'bare')}개 이상(MIT). 가장 가벼운 옵션으로, 별도 서버나 Docker가 필요 없습니다. 최신 릴리스 v1.5.95(2026년 12월 6일), [GitHub](https://github.com/n4ze3m/page-assist).`,
             `**AnythingLLM** -- RAG 워크스페이스 중심의 데스크톱 앱 및 Docker 이미지, GitHub 스타 ${st.ko('anythingllm', 'bare')}개 이상(MIT). 최신 릴리스 v1.21.0(2026년 12월 11일), [GitHub](https://github.com/Mintplex-Labs/anything-llm).`,
-            '**LM Studio** -- 폐쇄형 소스 데스크톱 앱(개인 및 업무용 무료)으로, 내장 채팅과 localhost:1234의 로컬 OpenAI 호환 서버를 제공하므로 Open WebUI 등 다른 프론트엔드가 백엔드로 쓸 수 있습니다. [변경 내역](https://lmstudio.ai/changelog)을 참고하십시오(마지막 업데이트 2026년 11월 25일).',
+            '**LM Studio** -- 폐쇄형 소스 데스크톱 앱(개인 및 업무용 무료)으로, 내장 채팅과 localhost:1234의 로컬 OpenAI 호환 서버를 제공하므로 Open WebUI 등 다른 프론트엔드가 백엔드로 쓸 수 있습니다. [변경 내역](https://lmstudio.ai/changelog/lmstudio-v0.4.31)을 참고하십시오(버전 0.4.31).',
             `**Cherry Studio** -- 지식 베이스를 내장한 다중 공급자 데스크톱 클라이언트, GitHub 스타 ${st.ko('cherry-studio', 'bare')}개 이상(AGPL-3.0). 최신 릴리스 v2.2.8(2026년 12월 10일). [Cherry Studio 리뷰](/ko/local-llms/cherry-studio-ai-desktop-client)를 읽어 보십시오.`,
           ],
           callouts: [
@@ -3658,6 +3706,7 @@ schema: {
               a: 'Open WebUI입니다. 다중 사용자 배포를 염두에 두고 설계되어 인증, 사용자별 대화 기록 분리, 공유 지식 베이스, 관리자 제어를 갖추고 있습니다. Docker로 공유 서버에 배포하면 모든 팀원이 브라우저로 접속합니다. 호스트 서버에는 RAM 12 GB 이상이 필요합니다. 사용자가 50명을 넘을 경우 브랜딩 조항을 확인하십시오.',
             },
             { q: "Open WebUI의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)에 따르면 GitHub의 Open WebUI 최신 릴리스는 2026년 12월 7일에 공개된 0.14.0입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+            { q: "로컬 LLM에 가장 좋은 GUI는 무엇인가요?", a: "필요한 기능에 따라 다릅니다. 가장 간단한 GUI는 Ollama 데스크톱 앱(macOS, Windows)으로, 모델을 내려받아 대화할 수 있으며 추가로 설치할 것이 없습니다. 기능이 가장 많은(RAG, 다중 사용자, 웹 검색) 것은 브라우저에서 쓰는 Open WebUI입니다. 모델을 직접 관리하는 오프라인 데스크톱 GUI로는 Jan AI(Windows, macOS, Linux)나 LM Studio를 쓰십시오. iPhone, iPad, Mac에서는 Enchanted UI가 네이티브 앱이지만 2026년 7월 7일 이후 업데이트가 없습니다. 같은 목록이 최고의 Ollama GUI라는 질문에도 답이 됩니다. 발표된 Ollama 데스크톱 앱은 macOS와 Windows를 지원하므로, Linux에서는 Ollama를 Open WebUI 또는 Page Assist와 함께 쓰십시오. PromptQuorum은 이 GUI들을 나란히 테스트하지 않았습니다. 버전과 라이선스는 위 섹션에 있습니다." },
           ],
         },
         relatedReading: {
@@ -3802,6 +3851,11 @@ schema: {
             '@type': 'Question',
             'name': '개발자 5명 이상의 팀에는 어떤 프론트엔드가 가장 좋습니까?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Open WebUI입니다. 다중 사용자 배포를 염두에 두고 설계되어 인증, 사용자별 대화 기록 분리, 공유 지식 베이스, 관리자 제어를 갖추고 있습니다. Docker로 공유 서버에 배포하면 모든 팀원이 브라우저로 접속합니다. 호스트 서버에는 RAM 12 GB 이상이 필요합니다. 사용자가 50명을 넘을 경우 브랜딩 조항을 확인하십시오.' }
+          },
+          {
+            '@type': 'Question',
+            'name': "로컬 LLM에 가장 좋은 GUI는 무엇인가요?",
+            'acceptedAnswer': { '@type': 'Answer', 'text': "필요한 기능에 따라 다릅니다. 가장 간단한 GUI는 Ollama 데스크톱 앱(macOS, Windows)으로, 모델을 내려받아 대화할 수 있으며 추가로 설치할 것이 없습니다. 기능이 가장 많은(RAG, 다중 사용자, 웹 검색) 것은 브라우저에서 쓰는 Open WebUI입니다. 모델을 직접 관리하는 오프라인 데스크톱 GUI로는 Jan AI(Windows, macOS, Linux)나 LM Studio를 쓰십시오. iPhone, iPad, Mac에서는 Enchanted UI가 네이티브 앱이지만 2026년 7월 7일 이후 업데이트가 없습니다. 같은 목록이 최고의 Ollama GUI라는 질문에도 답이 됩니다. 발표된 Ollama 데스크톱 앱은 macOS와 Windows를 지원하므로, Linux에서는 Ollama를 Open WebUI 또는 Page Assist와 함께 쓰십시오. PromptQuorum은 이 GUI들을 나란히 테스트하지 않았습니다. 버전과 라이선스는 위 섹션에 있습니다." }
           },
         ],
       },
