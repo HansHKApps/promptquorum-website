@@ -1,0 +1,481 @@
+
+## 2026-12-12 (vs HEAD)
+- **Newest release**: Qwen4-35B-A3B (December 4, 2026) -- Qwen\'s first open Qwen4 model, 35B total / 3B active MoE with a 1M-token context; Ollama\'s q4_K_M build is 37 GB, so it needs a 48 GB-class machine.
+- **Newest Q3 coding release**: Poolside Laguna XS 2.1 (July 2, 2026) -- agentic, long-horizon coding model, 33B total / 3B active MoE, SWE-bench Verified 70.9%.
+- Which Local LLM Models Arrived in Late 2026?
+- These four additions were checked on December 12, 2026 against the official Qwen4 repository and the Ollama library. Release dates are given only where the developer states them, and sizes are Ollama download sizes. PromptQuorum has not tested these models.
+- Qwen\'s first open Qwen4 model: 35B total / 3B active MoE, 1M-token context, text and image input. All weights must fit in memory: Ollama\'s q4_K_M build is 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Autumn 2026 (Ollama listing)
+- Open 30B MoE with 3B active parameters built for always-on agents; 1M-token context, text input; Ollama builds are 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Autumn 2026 (Ollama listing)
+- Sizes 3B (2.2 GB), 8B (5.3 GB) and 30B (18 GB), 128K context, text input, Apache 2.0 licence
+- ollama pull granite4.2:8b
+- Experimental preview of the Qwen4 architecture: 125B total / 6B active multimodal MoE; Ollama offers only a 105 GB MLX build with a 256K context window
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Official repository: open model list and release news.
+- Ollama. (2026). "Model library." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Download sizes, context windows and tags for qwen4, nemotron-3.5-lightning, granite4.2 and qwen3.8-flash-next.
+- Lanzamientos de finales de 2026
+- **Lanzamiento más reciente**: Qwen4-35B-A3B (4 de diciembre de 2026) -- primer modelo Qwen4 abierto de Qwen, MoE de 35B totales / 3B activos con contexto de 1M de tokens; la versión q4_K_M de Ollama pesa 37 GB, por lo que necesita un equipo de clase 48 GB.
+- Visión-lenguaje nativa, 89.2% GPQA Diamond, contexto de 262K (ampliable a 1M) -- sustituye a Qwen3.6-27B como mejor modelo local general; la RAM pasó de ~17 GB a ~24 GB
+- Programación agéntica de largo horizonte -- MoE de 33B totales / 3B activos, contexto de 256K, SWE-bench Verified 70.9%; licencia OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- Modelo agéntico centrado en programación basado en Kimi K2.6, ajustado para sesiones largas de código
+- ollama pull kimi-k2.7-code
+- Especialista en programación algorítmica, 93.5% LiveCodeBench; licencia MIT. Hermano más ligero DeepSeek V4 Flash (MoE de 13B activos / 284B totales) para GPU más pequeñas
+- ollama pull deepseek-v4-pro
+- Modelo de programación de frontera, SWE-Bench Pro 58.6, SWE-bench Verified 80.2% (empata con GPT-5.5); MoE (32B activos / 1T totales); licencia MIT modificada
+- MoE de 744B totales / 40B activos, licencia MIT, SWE-Bench Pro 58.4 -- líder en generación de código estructurado antes de que GLM-5.2 lo superara
+- gpt-oss:20b / gpt-oss:120b
+- MoE de pesos abiertos: gpt-oss:20b (21B totales / 3.6B activos, funciona con 16 GB, nivel ~o3-mini, razonamiento ajustable); gpt-oss:120b necesita 80 GB
+- ¿Qué modelos LLM locales llegaron a finales de 2026?
+- Estas cuatro incorporaciones se comprobaron el 12 de diciembre de 2026 con el repositorio oficial de Qwen4 y la biblioteca de Ollama. Las fechas de lanzamiento solo se indican cuando el desarrollador las da, y los tamaños son los de descarga en Ollama. PromptQuorum no ha probado estos modelos.
+- Primer modelo Qwen4 abierto de Qwen: MoE de 35B totales / 3B activos, contexto de 1M de tokens, entrada de texto e imagen. Todos los pesos deben caber en memoria: la versión q4_K_M de Ollama pesa 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Otoño de 2026 (listado de Ollama)
+- MoE abierto de 30B con 3B de parámetros activos, pensado para agentes siempre activos; contexto de 1M de tokens, entrada de texto; las versiones de Ollama pesan 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Otoño de 2026 (listado de Ollama)
+- Tamaños de 3B (2.2 GB), 8B (5.3 GB) y 30B (18 GB), contexto de 128K, entrada de texto, licencia Apache 2.0
+- ollama pull granite4.2:8b
+- Vista previa experimental de la arquitectura de Qwen4: MoE multimodal de 125B totales / 6B activos; Ollama solo ofrece una versión MLX de 105 GB con ventana de contexto de 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Repositorio oficial: lista de modelos abiertos y novedades.
+- Ollama. (2026). "Biblioteca de modelos." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Tamaños de descarga, ventanas de contexto y etiquetas de qwen4, nemotron-3.5-lightning, granite4.2 y qwen3.8-flash-next.
+- **أحدث إصدار**: Qwen4-35B-A3B (4 ديسمبر 2026) -- أول نموذج Qwen4 مفتوح من Qwen، MoE بإجمالي 35B / 3B نشط وسياق 1M رمز؛ نسخة q4_K_M في Ollama حجمها 37 GB، لذا يحتاج إلى جهاز من فئة 48 GB.
+- رؤية ولغة أصيلتان، 89.2% في GPQA Diamond، سياق 262K (قابل للتوسيع إلى 1M) -- يحل محل Qwen3.6-27B بوصفه أفضل نموذج محلي عموماً؛ ارتفعت الذاكرة المطلوبة من نحو 17 GB إلى نحو 24 GB
+- برمجة وكيلية بعيدة المدى -- MoE بإجمالي 33B / 3B نشط، سياق 256K، SWE-bench Verified 70.9%؛ ترخيص OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- نموذج وكيلي موجّه للبرمجة مبني على Kimi K2.6 ومضبوط لجلسات البرمجة الطويلة
+- ollama pull kimi-k2.7-code
+- متخصص في البرمجة الخوارزمية، 93.5% في LiveCodeBench؛ ترخيص MIT. له شقيق أخف هو DeepSeek V4 Flash (MoE بـ 13B نشط / 284B إجمالي) لوحدات GPU الأصغر
+- ollama pull deepseek-v4-pro
+- نموذج برمجة متقدم، SWE-Bench Pro 58.6، وSWE-bench Verified 80.2% (يعادل GPT-5.5)؛ MoE (32B نشط / 1T إجمالي)؛ ترخيص MIT معدّل
+- MoE بإجمالي 744B / 40B نشط، ترخيص MIT، SWE-Bench Pro 58.4 -- رائد توليد الشيفرة المنظمة قبل أن يتفوق عليه GLM-5.2
+- gpt-oss:20b / gpt-oss:120b
+- MoE مفتوح الأوزان: gpt-oss:20b (21B إجمالي / 3.6B نشط، يعمل بـ 16 GB، بمستوى ~o3-mini، استدلال قابل للضبط)؛ أما gpt-oss:120b فيحتاج 80 GB
+- ما نماذج LLM المحلية التي ظهرت في أواخر 2026؟
+- تم التحقق من هذه الإضافات الأربع في 12 ديسمبر 2026 مقابل مستودع Qwen4 الرسمي ومكتبة Ollama. لا تُذكر تواريخ الإصدار إلا حيث يعلنها المطوّر، والأحجام هي أحجام التنزيل في Ollama. لم تختبر PromptQuorum هذه النماذج.
+- أول نموذج Qwen4 مفتوح من Qwen: MoE بإجمالي 35B / 3B نشط، سياق 1M رمز، إدخال نص وصورة. يجب أن تتسع جميع الأوزان في الذاكرة: نسخة q4_K_M في Ollama حجمها 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- MoE مفتوح بحجم 30B مع 3B معامل نشط، مصمم لوكلاء يعملون باستمرار؛ سياق 1M رمز، إدخال نص؛ حجم نسخ Ollama بين 19 و25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- أحجام 3B (2.2 GB) و8B (5.3 GB) و30B (18 GB)، سياق 128K، إدخال نص، ترخيص Apache 2.0
+- ollama pull granite4.2:8b
+- معاينة تجريبية لمعمارية Qwen4: MoE متعدد الوسائط بإجمالي 125B / 6B نشط؛ يوفّر Ollama نسخة MLX واحدة فقط بحجم 105 GB ونافذة سياق 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- المستودع الرسمي: قائمة النماذج المفتوحة والأخبار.
+- Ollama. (2026). "مكتبة النماذج." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- أحجام التنزيل ونوافذ السياق والوسوم لـ qwen4 وnemotron-3.5-lightning وgranite4.2 وqwen3.8-flash-next.
+- Lançamentos do fim de 2026
+- **Lançamento mais recente**: Qwen4-35B-A3B (4 de dezembro de 2026) -- primeiro modelo Qwen4 aberto da Qwen, MoE de 35B totais / 3B ativos com contexto de 1M de tokens; a versão q4_K_M do Ollama tem 37 GB, então exige uma máquina da classe de 48 GB.
+- Visão-linguagem nativa, 89,2% GPQA Diamond, contexto de 262K (expansível a 1M) -- substitui o Qwen3.6-27B como melhor modelo local geral; a RAM subiu de ~17 GB para ~24 GB
+- Programação agêntica de longo horizonte -- MoE de 33B totais / 3B ativos, contexto de 256K, SWE-bench Verified 70,9%; licença OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- Modelo agêntico focado em programação, baseado no Kimi K2.6 e ajustado para sessões longas de código
+- ollama pull kimi-k2.7-code
+- Especialista em programação algorítmica, 93,5% LiveCodeBench; licença MIT. Irmão mais leve DeepSeek V4 Flash (MoE de 13B ativos / 284B totais) para GPUs menores
+- ollama pull deepseek-v4-pro
+- Modelo de programação de fronteira, SWE-Bench Pro 58,6, SWE-bench Verified 80,2% (empata com o GPT-5.5); MoE (32B ativos / 1T totais); licença MIT modificada
+- MoE de 744B totais / 40B ativos, licença MIT, SWE-Bench Pro 58,4 -- líder em geração de código estruturado até o GLM-5.2 superá-lo
+- gpt-oss:20b / gpt-oss:120b
+- MoE de pesos abertos: gpt-oss:20b (21B totais / 3,6B ativos, roda com 16 GB, nível ~o3-mini, raciocínio ajustável); o gpt-oss:120b precisa de 80 GB
+- Quais modelos LLM locais chegaram no fim de 2026?
+- Estas quatro adições foram conferidas em 12 de dezembro de 2026 com o repositório oficial do Qwen4 e a biblioteca do Ollama. As datas de lançamento só aparecem quando o desenvolvedor as informa, e os tamanhos são os de download no Ollama. A PromptQuorum não testou esses modelos.
+- Primeiro modelo Qwen4 aberto da Qwen: MoE de 35B totais / 3B ativos, contexto de 1M de tokens, entrada de texto e imagem. Todos os pesos precisam caber na memória: a versão q4_K_M do Ollama tem 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Outono de 2026 (listagem do Ollama)
+- MoE aberto de 30B com 3B de parâmetros ativos, feito para agentes sempre ativos; contexto de 1M de tokens, entrada de texto; as versões do Ollama têm 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Outono de 2026 (listagem do Ollama)
+- Tamanhos de 3B (2,2 GB), 8B (5,3 GB) e 30B (18 GB), contexto de 128K, entrada de texto, licença Apache 2.0
+- ollama pull granite4.2:8b
+- Prévia experimental da arquitetura do Qwen4: MoE multimodal de 125B totais / 6B ativos; o Ollama oferece apenas uma versão MLX de 105 GB com janela de contexto de 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- **最新リリース**：Qwen4-35B-A3B（2026年12月4日）-- Qwen初の公開Qwen4モデル。MoE（総計35B／アクティブ3B）、1Mトークンのコンテキスト。Ollamaのq4_K_Mビルドは37GBのため、48GBクラスのマシンが必要です。
+- ネイティブなビジョン言語対応、GPQA Diamond 89.2%、262Kコンテキスト（1Mまで拡張可）-- 総合ベストのローカルモデルとしてQwen3.6-27Bに代わる。必要RAMは約17GBから約24GBに増加
+- エージェント型の長期コーディング -- MoE（総計33B／アクティブ3B）、256Kコンテキスト、SWE-bench Verified 70.9%、OpenMDW-1.1ライセンス
+- ollama pull laguna-xs-2.1
+- Kimi K2.6をベースにしたコーディング特化のエージェント型モデル。長時間のコーディングセッション向けに調整
+- ollama pull kimi-k2.7-code
+- アルゴリズム系コーディングの専門モデル、LiveCodeBench 93.5%、MITライセンス。小型GPU向けの軽量版DeepSeek V4 Flash（MoE、アクティブ13B／総計284B）もあり
+- ollama pull deepseek-v4-pro
+- フロンティア級のコーディングモデル、SWE-Bench Pro 58.6、SWE-bench Verified 80.2%（GPT-5.5と同等）、MoE（アクティブ32B／総計1T）、修正MITライセンス
+- MoE（総計744B／アクティブ40B）、MITライセンス、SWE-Bench Pro 58.4 -- GLM-5.2に抜かれるまで構造化コード生成のトップ
+- gpt-oss:20b / gpt-oss:120b
+- オープンウェイトMoE：gpt-oss:20b（総計21B／アクティブ3.6B、16GBで動作、o3-mini相当、推論量を調整可能）、gpt-oss:120bは80GBが必要
+- 2026年後半にはどんなローカルLLMが登場したか？
+- この4件の追加は、2026年12月12日にQwen4の公式リポジトリとOllamaライブラリで確認しました。リリース日は開発元が明示している場合のみ記載し、サイズはOllamaのダウンロードサイズです。PromptQuorumはこれらのモデルをテストしていません。
+- Qwenで初の公開Qwen4モデル：MoE（総計35B／アクティブ3B）、1Mトークンのコンテキスト、テキストと画像の入力。重みはすべてメモリに載せる必要があり、Ollamaのq4_K_Mビルドは37GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- 常時稼働エージェント向けの公開30B MoE（アクティブパラメータ3B）、1Mトークンのコンテキスト、テキスト入力。Ollamaのビルドは19〜25GB
+- ollama pull nemotron-3.5-lightning:30b
+- サイズは3B（2.2GB）、8B（5.3GB）、30B（18GB）、128Kコンテキスト、テキスト入力、Apache 2.0ライセンス
+- ollama pull granite4.2:8b
+- Qwen4アーキテクチャの実験的プレビュー：マルチモーダルMoE（総計125B／アクティブ6B）。Ollamaで提供されるのは256Kコンテキストの105GB MLXビルドのみ
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 公式リポジトリ：公開モデル一覧とニュース。
+- Ollama. (2026). "モデルライブラリ." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- qwen4、nemotron-3.5-lightning、granite4.2、qwen3.8-flash-nextのダウンロードサイズ、コンテキストウィンドウ、タグ。
+- **Neuester Release**: Qwen4-35B-A3B (4. Dezember 2026) -- Qwens erstes offenes Qwen4-Modell, MoE mit 35B gesamt / 3B aktiv und 1M Token Kontext; Ollamas q4_K_M-Build ist 37 GB groß und braucht daher einen Rechner der 48-GB-Klasse.
+- Native Vision-Language-Fähigkeit, 89,2 % GPQA Diamond, 262K Kontext (erweiterbar auf 1M) -- löst Qwen3.6-27B als bestes lokales Gesamtmodell ab; der RAM-Bedarf stieg von ~17 GB auf ~24 GB
+- Agentisches Coding mit langem Horizont -- MoE mit 33B gesamt / 3B aktiv, 256K Kontext, SWE-bench Verified 70,9 %; OpenMDW-1.1-Lizenz
+- ollama pull laguna-xs-2.1
+- Auf Coding ausgerichtetes agentisches Modell auf Basis von Kimi K2.6, für lange Coding-Sitzungen abgestimmt
+- ollama pull kimi-k2.7-code
+- Spezialist für algorithmisches Coding, 93,5 % LiveCodeBench; MIT-Lizenz. Leichteres Schwestermodell DeepSeek V4 Flash (MoE mit 13B aktiv / 284B gesamt) für kleinere GPUs
+- ollama pull deepseek-v4-pro
+- Frontier-Coding-Modell, SWE-Bench Pro 58,6, SWE-bench Verified 80,2 % (gleichauf mit GPT-5.5); MoE (32B aktiv / 1T gesamt); modifizierte MIT-Lizenz
+- MoE mit 744B gesamt / 40B aktiv, MIT-Lizenz, SWE-Bench Pro 58,4 -- führend bei strukturierter Code-Generierung, bis GLM-5.2 es ablöste
+- gpt-oss:20b / gpt-oss:120b
+- Open-Weight-MoE: gpt-oss:20b (21B gesamt / 3,6B aktiv, läuft mit 16 GB, ~o3-mini-Niveau, einstellbares Reasoning); gpt-oss:120b benötigt 80 GB
+- Welche lokalen LLM-Modelle kamen Ende 2026 hinzu?
+- Diese vier Neuzugänge wurden am 12. Dezember 2026 anhand des offiziellen Qwen4-Repositorys und der Ollama-Bibliothek geprüft. Veröffentlichungsdaten stehen nur dort, wo der Entwickler sie nennt, und die Größen sind Ollama-Downloadgrößen. PromptQuorum hat diese Modelle nicht getestet.
+- Erstes offenes Qwen4-Modell von Qwen: MoE mit 35B gesamt / 3B aktiv, 1M Token Kontext, Text- und Bildeingabe. Alle Gewichte müssen in den Speicher passen: Ollamas q4_K_M-Build ist 37 GB groß
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Herbst 2026 (Ollama-Listing)
+- Offenes 30B-MoE mit 3B aktiven Parametern für dauerhaft laufende Agenten; 1M Token Kontext, Texteingabe; die Ollama-Builds sind 19-25 GB groß
+- ollama pull nemotron-3.5-lightning:30b
+- Herbst 2026 (Ollama-Listing)
+- Größen 3B (2,2 GB), 8B (5,3 GB) und 30B (18 GB), 128K Kontext, Texteingabe, Apache-2.0-Lizenz
+- ollama pull granite4.2:8b
+- Experimentelle Vorschau der Qwen4-Architektur: multimodales MoE mit 125B gesamt / 6B aktiv; Ollama bietet nur einen 105 GB großen MLX-Build mit 256K Kontextfenster
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Offizielles Repository: Liste offener Modelle und Neuigkeiten.
+- Ollama. (2026). "Modellbibliothek." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Downloadgrößen, Kontextfenster und Tags für qwen4, nemotron-3.5-lightning, granite4.2 und qwen3.8-flash-next.
+- **最新发布**：Qwen4-35B-A3B（2026年12月4日）-- Qwen首个开放的Qwen4模型，MoE（总计35B／激活3B），1M令牌上下文；Ollama的q4_K_M版本为37 GB，因此需要48 GB级别的机器。
+- 原生视觉语言，GPQA Diamond 89.2%，262K上下文（可扩展至1M）-- 取代Qwen3.6-27B成为综合最佳本地模型；所需内存从约17 GB增至约24 GB
+- 智能体式长周期编程 -- MoE（总计33B／激活3B），256K上下文，SWE-bench Verified 70.9%；OpenMDW-1.1许可证
+- ollama pull laguna-xs-2.1
+- 基于Kimi K2.6的编程型智能体模型，针对长时间编程会话调优
+- ollama pull kimi-k2.7-code
+- 算法编程专家，LiveCodeBench 93.5%；MIT许可证。另有面向较小GPU的轻量版DeepSeek V4 Flash（MoE，激活13B／总计284B）
+- ollama pull deepseek-v4-pro
+- 前沿编程模型，SWE-Bench Pro 58.6，SWE-bench Verified 80.2%（与GPT-5.5持平）；MoE（激活32B／总计1T）；修改版MIT许可证
+- MoE（总计744B／激活40B），MIT许可证，SWE-Bench Pro 58.4 -- 在GLM-5.2超越之前是结构化代码生成的领先者
+- gpt-oss:20b / gpt-oss:120b
+- 开放权重MoE：gpt-oss:20b（总计21B／激活3.6B，16 GB即可运行，约o3-mini水平，推理强度可调）；gpt-oss:120b需要80 GB
+- 这四项新增内容已于2026年12月12日对照Qwen4官方仓库和Ollama库核实。仅在开发方给出发布日期时才列出日期，大小为Ollama下载大小。PromptQuorum尚未测试这些模型。
+- Qwen首个开放的Qwen4模型：MoE（总计35B／激活3B），1M令牌上下文，支持文本和图像输入。全部权重都必须装入内存：Ollama的q4_K_M版本为37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- 开放的30B MoE，激活参数3B，专为持续运行的智能体打造；1M令牌上下文，文本输入；Ollama版本为19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- 规格为3B（2.2 GB）、8B（5.3 GB）和30B（18 GB），128K上下文，文本输入，Apache 2.0许可证
+- ollama pull granite4.2:8b
+- Qwen4架构的实验性预览：多模态MoE（总计125B／激活6B）；Ollama仅提供105 GB的MLX版本，上下文窗口256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 官方仓库：开放模型列表与发布消息。
+- Ollama. (2026). "模型库." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- qwen4、nemotron-3.5-lightning、granite4.2和qwen3.8-flash-next的下载大小、上下文窗口与标签。
+- **Dernière release** : Qwen4-35B-A3B (4 décembre 2026) -- premier modèle Qwen4 ouvert de Qwen, MoE de 35B au total / 3B actifs avec un contexte de 1M tokens ; la version q4_K_M d\'Ollama pèse 37 GB et demande donc une machine de classe 48 GB.
+- Vision-langage native, 89.2 % GPQA Diamond, contexte de 262K (extensible à 1M) -- remplace Qwen3.6-27B comme meilleur modèle local généraliste ; la RAM est passée d\'environ 17 GB à environ 24 GB
+- Codage agentique à long horizon -- MoE de 33B au total / 3B actifs, contexte de 256K, SWE-bench Verified 70.9 % ; licence OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- Modèle agentique axé sur le code, bâti sur Kimi K2.6 et réglé pour de longues sessions de programmation
+- ollama pull kimi-k2.7-code
+- Spécialiste du code algorithmique, 93.5 % LiveCodeBench ; licence MIT. Version plus légère DeepSeek V4 Flash (MoE de 13B actifs / 284B au total) pour les GPU plus modestes
+- ollama pull deepseek-v4-pro
+- Modèle de code de pointe, SWE-Bench Pro 58.6, SWE-bench Verified 80.2 % (à égalité avec GPT-5.5) ; MoE (32B actifs / 1T au total) ; licence MIT modifiée
+- MoE de 744B au total / 40B actifs, licence MIT, SWE-Bench Pro 58.4 -- leader de la génération de code structuré avant que GLM-5.2 ne le dépasse
+- gpt-oss:20b / gpt-oss:120b
+- MoE à poids ouverts : gpt-oss:20b (21B au total / 3.6B actifs, tourne avec 16 GB, niveau ~o3-mini, raisonnement réglable) ; gpt-oss:120b exige 80 GB
+- Quels modèles LLM locaux sont arrivés fin 2026 ?
+- Ces quatre ajouts ont été vérifiés le 12 décembre 2026 d\'après le dépôt officiel de Qwen4 et la bibliothèque Ollama. Les dates de publication ne sont indiquées que lorsque le développeur les donne, et les tailles sont celles de téléchargement dans Ollama. PromptQuorum n\'a pas testé ces modèles.
+- Premier modèle Qwen4 ouvert de Qwen : MoE de 35B au total / 3B actifs, contexte de 1M tokens, entrée texte et image. Tous les poids doivent tenir en mémoire : la version q4_K_M d\'Ollama pèse 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Automne 2026 (liste Ollama)
+- MoE ouvert de 30B avec 3B de paramètres actifs, conçu pour des agents toujours actifs ; contexte de 1M tokens, entrée texte ; les versions Ollama pèsent 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Automne 2026 (liste Ollama)
+- Tailles 3B (2.2 GB), 8B (5.3 GB) et 30B (18 GB), contexte de 128K, entrée texte, licence Apache 2.0
+- ollama pull granite4.2:8b
+- Aperçu expérimental de l\'architecture Qwen4 : MoE multimodal de 125B au total / 6B actifs ; Ollama ne propose qu\'une version MLX de 105 GB avec une fenêtre de contexte de 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Dépôt officiel : liste des modèles ouverts et actualités.
+- Ollama. (2026). "Bibliothèque de modèles." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Tailles de téléchargement, fenêtres de contexte et tags de qwen4, nemotron-3.5-lightning, granite4.2 et qwen3.8-flash-next.
+- **최신 출시**: Qwen4-35B-A3B(2026년 12월 4일) -- Qwen의 첫 공개 Qwen4 모델로 MoE(총 35B / 활성 3B), 1M 토큰 컨텍스트. Ollama의 q4_K_M 빌드는 37 GB이므로 48 GB급 기기가 필요합니다.
+- 네이티브 비전-언어 지원, GPQA Diamond 89.2%, 262K 컨텍스트(1M까지 확장 가능) -- 종합 최고의 로컬 모델로 Qwen3.6-27B를 대체. 필요 RAM이 약 17 GB에서 약 24 GB로 증가
+- 에이전트형 장기 코딩 -- MoE(총 33B / 활성 3B), 256K 컨텍스트, SWE-bench Verified 70.9%, OpenMDW-1.1 라이선스
+- ollama pull laguna-xs-2.1
+- Kimi K2.6를 기반으로 한 코딩 특화 에이전트 모델로, 장시간 코딩 세션에 맞춰 조정됨
+- ollama pull kimi-k2.7-code
+- 알고리즘 코딩 전문 모델, LiveCodeBench 93.5%, MIT 라이선스. 소형 GPU용 경량 형제 모델 DeepSeek V4 Flash(MoE, 활성 13B / 총 284B)
+- ollama pull deepseek-v4-pro
+- 프런티어급 코딩 모델, SWE-Bench Pro 58.6, SWE-bench Verified 80.2%(GPT-5.5와 동률), MoE(활성 32B / 총 1T), 수정 MIT 라이선스
+- MoE(총 744B / 활성 40B), MIT 라이선스, SWE-Bench Pro 58.4 -- GLM-5.2가 앞서기 전까지 구조화된 코드 생성 선두
+- gpt-oss:20b / gpt-oss:120b
+- 오픈 웨이트 MoE: gpt-oss:20b(총 21B / 활성 3.6B, 16 GB에서 실행, o3-mini급, 추론 강도 조절 가능), gpt-oss:120b는 80 GB 필요
+- 2026년 하반기에는 어떤 로컬 LLM이 등장했습니까?
+- 이 네 가지 추가 모델은 2026년 12월 12일에 Qwen4 공식 저장소와 Ollama 라이브러리를 기준으로 확인했습니다. 출시일은 개발사가 밝힌 경우에만 적었고, 크기는 Ollama 다운로드 크기입니다. PromptQuorum은 이 모델들을 테스트하지 않았습니다.
+- Qwen의 첫 공개 Qwen4 모델: MoE(총 35B / 활성 3B), 1M 토큰 컨텍스트, 텍스트 및 이미지 입력. 모든 가중치가 메모리에 들어가야 하며 Ollama의 q4_K_M 빌드는 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- 상시 실행 에이전트를 위한 공개 30B MoE(활성 파라미터 3B), 1M 토큰 컨텍스트, 텍스트 입력, Ollama 빌드는 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- 크기 3B(2.2 GB), 8B(5.3 GB), 30B(18 GB), 128K 컨텍스트, 텍스트 입력, Apache 2.0 라이선스
+- ollama pull granite4.2:8b
+- Qwen4 아키텍처의 실험적 프리뷰: 멀티모달 MoE(총 125B / 활성 6B), Ollama는 256K 컨텍스트의 105 GB MLX 빌드만 제공
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 공식 저장소: 공개 모델 목록과 소식.
+- Ollama. (2026). "모델 라이브러리." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- qwen4, nemotron-3.5-lightning, granite4.2, qwen3.8-flash-next의 다운로드 크기, 컨텍스트 윈도우, 태그.
+
+## 2026-12-12 (vs HEAD)
+- The most significant local LLM releases this year include Alibaba Qwen4-35B-A3B (December 2026, first open Qwen4), Alibaba Qwen3.8-27B (August 2026, now best-overall), Poolside Laguna XS 2.1 (July 2026), Z.ai GLM-5.2 (June 2026), Moonshot Kimi K2.7 Code and Kimi K2.6 (June/April 2026), Alibaba Qwen3
+- **The most significant local LLM releases this year include Alibaba Qwen4-35B-A3B (December 2026, first open Qwen4), Alibaba Qwen3.8-27B (August 2026, now best-overall), Poolside Laguna XS 2.1 (July 2026), Z.ai GLM-5.2 (June 2026), Moonshot Kimi K2.7 Code and Kimi K2.6 (2026), Alibaba Qwen3.6 (June 
+- **Newest release**: Qwen4-35B-A3B (December 4, 2026) -- Qwen\'s first open Qwen4 model, 35B total / 3B active MoE with a 1M-token context; Ollama\'s q4_K_M build is 37 GB, so it needs a 48 GB-class machine.
+- **Newest Q3 coding release**: Poolside Laguna XS 2.1 (July 2, 2026) -- agentic, long-horizon coding model, 33B total / 3B active MoE, SWE-bench Verified 70.9%.
+- Which Local LLM Models Arrived in Late 2026?
+- These four additions were checked on December 12, 2026 against the official Qwen4 repository and the Ollama library. Release dates are given only where the developer states them, and sizes are Ollama download sizes. PromptQuorum has not tested these models.
+- Qwen\'s first open Qwen4 model: 35B total / 3B active MoE, 1M-token context, text and image input. All weights must fit in memory: Ollama\'s q4_K_M build is 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Autumn 2026 (Ollama listing)
+- Open 30B MoE with 3B active parameters built for always-on agents; 1M-token context, text input; Ollama builds are 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Autumn 2026 (Ollama listing)
+- Sizes 3B (2.2 GB), 8B (5.3 GB) and 30B (18 GB), 128K context, text input, Apache 2.0 licence
+- ollama pull granite4.2:8b
+- Experimental preview of the Qwen4 architecture: 125B total / 6B active multimodal MoE; Ollama offers only a 105 GB MLX build with a 256K context window
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Official repository: open model list and release news.
+- Ollama. (2026). "Model library." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Download sizes, context windows and tags for qwen4, nemotron-3.5-lightning, granite4.2 and qwen3.8-flash-next.
+- Los lanzamientos de LLM locales más significativos de este año incluyen Alibaba Qwen4-35B-A3B (diciembre de 2026, primer Qwen4 abierto), Alibaba Qwen3.8-27B (agosto de 2026, ahora el mejor en general), Poolside Laguna XS 2.1 (julio de 2026), Z.ai GLM-5.2 (junio de 2026), Moonshot Kimi K2.7 Code y Ki
+- **Los lanzamientos de LLM locales más significativos de este año incluyen Alibaba Qwen4-35B-A3B (diciembre de 2026, primer Qwen4 abierto), Alibaba Qwen3.8-27B (agosto de 2026, ahora el mejor en general), Poolside Laguna XS 2.1 (julio de 2026), Z.ai GLM-5.2 (junio de 2026), Moonshot Kimi K2.7 Code y 
+- Lanzamientos de finales de 2026
+- **Lanzamiento más reciente**: Qwen4-35B-A3B (4 de diciembre de 2026) -- primer modelo Qwen4 abierto de Qwen, MoE de 35B totales / 3B activos con contexto de 1M de tokens; la versión q4_K_M de Ollama pesa 37 GB, por lo que necesita un equipo de clase 48 GB.
+- **Mejor modelo open-weights**: Z.ai GLM-5.2 (junio de 2026) -- 51 puntos en el índice independiente Artificial Analysis Intelligence Index v4.1, modelo open-weights nº1 y 4º en general; licencia MIT.
+- **Mejor modelo local en general**: Alibaba Qwen3.8-27B -- 89.2% GPQA Diamond, visión-lenguaje nativa, contexto de 262K (ampliable a 1M), sucesor de Qwen3.6-27B.
+- La brecha de calidad entre los modelos ejecutables localmente y los modelos frontier en la nube se ha reducido a aproximadamente 18-24 meses de capacidad equivalente.
+- Once lanzamientos superaron la ola del Q1 2026 y ahora definen el estado del arte actual de los modelos ejecutables localmente: Qwen3.8-27B para uso general, GLM-5.2 para capacidad bruta, Kimi K2.6 y Laguna XS 2.1 para programación y gpt-oss:20b para razonamiento con poca memoria. Consulta [Mejores 
+- Visión-lenguaje nativa, 89.2% GPQA Diamond, contexto de 262K (ampliable a 1M) -- sustituye a Qwen3.6-27B como mejor modelo local general; la RAM pasó de ~17 GB a ~24 GB
+- Programación agéntica de largo horizonte -- MoE de 33B totales / 3B activos, contexto de 256K, SWE-bench Verified 70.9%; licencia OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- Modelo agéntico centrado en programación basado en Kimi K2.6, ajustado para sesiones largas de código
+- ollama pull kimi-k2.7-code
+- Especialista en programación algorítmica, 93.5% LiveCodeBench; licencia MIT. Hermano más ligero DeepSeek V4 Flash (MoE de 13B activos / 284B totales) para GPU más pequeñas
+- ollama pull deepseek-v4-pro
+- Modelo de programación de frontera, SWE-Bench Pro 58.6, SWE-bench Verified 80.2% (empata con GPT-5.5); MoE (32B activos / 1T totales); licencia MIT modificada
+- MoE de 744B totales / 40B activos, licencia MIT, SWE-Bench Pro 58.4 -- líder en generación de código estructurado antes de que GLM-5.2 lo superara
+- gpt-oss:20b / gpt-oss:120b
+- MoE de pesos abiertos: gpt-oss:20b (21B totales / 3.6B activos, funciona con 16 GB, nivel ~o3-mini, razonamiento ajustable); gpt-oss:120b necesita 80 GB
+- ¿Qué modelos LLM locales llegaron a finales de 2026?
+- Estas cuatro incorporaciones se comprobaron el 12 de diciembre de 2026 con el repositorio oficial de Qwen4 y la biblioteca de Ollama. Las fechas de lanzamiento solo se indican cuando el desarrollador las da, y los tamaños son los de descarga en Ollama. PromptQuorum no ha probado estos modelos.
+- Primer modelo Qwen4 abierto de Qwen: MoE de 35B totales / 3B activos, contexto de 1M de tokens, entrada de texto e imagen. Todos los pesos deben caber en memoria: la versión q4_K_M de Ollama pesa 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Otoño de 2026 (listado de Ollama)
+- MoE abierto de 30B con 3B de parámetros activos, pensado para agentes siempre activos; contexto de 1M de tokens, entrada de texto; las versiones de Ollama pesan 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Otoño de 2026 (listado de Ollama)
+- Tamaños de 3B (2.2 GB), 8B (5.3 GB) y 30B (18 GB), contexto de 128K, entrada de texto, licencia Apache 2.0
+- ollama pull granite4.2:8b
+- Vista previa experimental de la arquitectura de Qwen4: MoE multimodal de 125B totales / 6B activos; Ollama solo ofrece una versión MLX de 105 GB con ventana de contexto de 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Repositorio oficial: lista de modelos abiertos y novedades.
+- Ollama. (2026). "Biblioteca de modelos." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Tamaños de descarga, ventanas de contexto y etiquetas de qwen4, nemotron-3.5-lightning, granite4.2 y qwen3.8-flash-next.
+- تشمل أهم إصدارات نماذج LLM المحلية لهذا العام Alibaba Qwen4-35B-A3B (ديسمبر 2026، أول Qwen4 مفتوح)، وAlibaba Qwen3.8-27B (أغسطس 2026، وهو الآن الأفضل عموماً)، وPoolside Laguna XS 2.1 (يوليو 2026)، وZ.ai GLM-5.2 (يونيو 2026)، وMoonshot Kimi K2.7 Code وKimi K2.6 (يونيو/أبريل 2026)، وAlibaba Qwen3.6 (ي
+- **تشمل أهم إصدارات نماذج LLM المحلية لهذا العام Alibaba Qwen4-35B-A3B (ديسمبر 2026، أول Qwen4 مفتوح)، وAlibaba Qwen3.8-27B (أغسطس 2026، وهو الآن الأفضل عموماً)، وPoolside Laguna XS 2.1 (يوليو 2026)، وZ.ai GLM-5.2 (يونيو 2026)، وMoonshot Kimi K2.7 Code وKimi K2.6 (يونيو/أبريل 2026)، وAlibaba Qwen3.6 
+- **أحدث إصدار**: Qwen4-35B-A3B (4 ديسمبر 2026) -- أول نموذج Qwen4 مفتوح من Qwen، MoE بإجمالي 35B / 3B نشط وسياق 1M رمز؛ نسخة q4_K_M في Ollama حجمها 37 GB، لذا يحتاج إلى جهاز من فئة 48 GB.
+- **أفضل نموذج مفتوح الأوزان**: Z.ai GLM-5.2 (يونيو 2026) -- 51 نقطة على مؤشر Artificial Analysis Intelligence Index v4.1 المستقل، النموذج مفتوح الأوزان رقم 1 والرابع إجمالاً؛ رخصة MIT.
+- **أفضل نموذج محلي عام**: Alibaba Qwen3.8-27B -- 89.2% في GPQA Diamond، رؤية ولغة أصيلتان، سياق 262K (قابل للتوسيع إلى 1M)، خليفة Qwen3.6-27B.
+- تقلّصت فجوة الجودة بين النماذج القابلة للتشغيل محلياً والنماذج الرائدة السحابية إلى نحو 18-24 شهراً من القدرة المكافئة.
+- تجاوزت أحد عشر إصداراً موجة الربع الأول 2026 وباتت تحدد الآن أحدث ما توصلت إليه النماذج القابلة للتشغيل محلياً، بقيادة Qwen3.8-27B للاستخدام العام، وGLM-5.2 للقدرة الخام، وKimi K2.6 وLaguna XS 2.1 للبرمجة، وgpt-oss:20b للاستدلال بذاكرة صغيرة. راجع [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-lo
+- رؤية ولغة أصيلتان، 89.2% في GPQA Diamond، سياق 262K (قابل للتوسيع إلى 1M) -- يحل محل Qwen3.6-27B بوصفه أفضل نموذج محلي عموماً؛ ارتفعت الذاكرة المطلوبة من نحو 17 GB إلى نحو 24 GB
+- برمجة وكيلية بعيدة المدى -- MoE بإجمالي 33B / 3B نشط، سياق 256K، SWE-bench Verified 70.9%؛ ترخيص OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- نموذج وكيلي موجّه للبرمجة مبني على Kimi K2.6 ومضبوط لجلسات البرمجة الطويلة
+- ollama pull kimi-k2.7-code
+- متخصص في البرمجة الخوارزمية، 93.5% في LiveCodeBench؛ ترخيص MIT. له شقيق أخف هو DeepSeek V4 Flash (MoE بـ 13B نشط / 284B إجمالي) لوحدات GPU الأصغر
+- ollama pull deepseek-v4-pro
+- نموذج برمجة متقدم، SWE-Bench Pro 58.6، وSWE-bench Verified 80.2% (يعادل GPT-5.5)؛ MoE (32B نشط / 1T إجمالي)؛ ترخيص MIT معدّل
+- MoE بإجمالي 744B / 40B نشط، ترخيص MIT، SWE-Bench Pro 58.4 -- رائد توليد الشيفرة المنظمة قبل أن يتفوق عليه GLM-5.2
+- gpt-oss:20b / gpt-oss:120b
+- MoE مفتوح الأوزان: gpt-oss:20b (21B إجمالي / 3.6B نشط، يعمل بـ 16 GB، بمستوى ~o3-mini، استدلال قابل للضبط)؛ أما gpt-oss:120b فيحتاج 80 GB
+- ما نماذج LLM المحلية التي ظهرت في أواخر 2026؟
+- تم التحقق من هذه الإضافات الأربع في 12 ديسمبر 2026 مقابل مستودع Qwen4 الرسمي ومكتبة Ollama. لا تُذكر تواريخ الإصدار إلا حيث يعلنها المطوّر، والأحجام هي أحجام التنزيل في Ollama. لم تختبر PromptQuorum هذه النماذج.
+- أول نموذج Qwen4 مفتوح من Qwen: MoE بإجمالي 35B / 3B نشط، سياق 1M رمز، إدخال نص وصورة. يجب أن تتسع جميع الأوزان في الذاكرة: نسخة q4_K_M في Ollama حجمها 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- MoE مفتوح بحجم 30B مع 3B معامل نشط، مصمم لوكلاء يعملون باستمرار؛ سياق 1M رمز، إدخال نص؛ حجم نسخ Ollama بين 19 و25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- أحجام 3B (2.2 GB) و8B (5.3 GB) و30B (18 GB)، سياق 128K، إدخال نص، ترخيص Apache 2.0
+- ollama pull granite4.2:8b
+- معاينة تجريبية لمعمارية Qwen4: MoE متعدد الوسائط بإجمالي 125B / 6B نشط؛ يوفّر Ollama نسخة MLX واحدة فقط بحجم 105 GB ونافذة سياق 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- إصدارات النماذج مفتوحة الأوزان الملحوظة من يناير إلى أبريل 2026. جميع النماذج أدناه متوفرة بصيغ تكميم مختلفة -- راجع [دليل التكميم](/ar/local-llms/llm-quantization-explained) لمعرفة التفاصيل حول الفروق بين Q4 وQ5:
+- **تحسّن السنتين في جودة النماذج القابلة للتشغيل محلياً كبير.** يضاهي نموذج 7B (Qwen3 8B، 74% MMLU) أداء اختبار نموذج 13B من أوائل 2024. ويضاهي نموذج 70B (Llama 3.3 70B، 82% MMLU) أداء GPT-4 (2023) -- نموذج كان يتطلب قبل 3 سنوات بنية تحتية لخوادم بمليارات الدولارات يعمل الآن على Mac Studio. لتوصيات ا
+- Llama 4 Scout هو نموذج خليط من الخبراء (17B نشط / 109B معامل إجمالي، 16 خبيراً) بسياق طويل (يصل إلى 10M رمز مُعلَن) ودعم متعدد الوسائط. أصبح متوفراً في مكتبة Ollama منذ يونيو 2026 عبر `ollama pull llama4:scout`، رغم أنه يحتاج نحو 55 GB من VRAM عند تكميم Q4 -- خارج متناول معظم عتاد المستهلكين.
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- المستودع الرسمي: قائمة النماذج المفتوحة والأخبار.
+- Ollama. (2026). "مكتبة النماذج." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- أحجام التنزيل ونوافذ السياق والوسوم لـ qwen4 وnemotron-3.5-lightning وgranite4.2 وqwen3.8-flash-next.
+- Llama 4 Scout هو نموذج خليط من الخبراء (17B نشط / 109B معامل إجمالي، 16 خبيراً) بسياق طويل (يصل إلى 10M رمز مُعلَن) ودعم متعدد الوسائط. أصبح متوفراً في مكتبة Ollama منذ يونيو 2026 عبر `ollama pull llama4:scout`، رغم أنه يحتاج نحو 55 GB من VRAM عند تكميم Q4 -- خارج متناول معظم عتاد المستهلكين.
+- Os lançamentos de LLM local mais significativos deste ano incluem Alibaba Qwen4-35B-A3B (dezembro de 2026, primeiro Qwen4 aberto), Alibaba Qwen3.8-27B (agosto de 2026, agora o melhor geral), Poolside Laguna XS 2.1 (julho de 2026), Z.ai GLM-5.2 (junho de 2026), Moonshot Kimi K2.7 Code e Kimi K2.6 (ju
+- **Os lançamentos de LLM local mais significativos deste ano incluem Alibaba Qwen4-35B-A3B (dezembro de 2026, primeiro Qwen4 aberto), Alibaba Qwen3.8-27B (agosto de 2026, agora o melhor geral), Poolside Laguna XS 2.1 (julho de 2026), Z.ai GLM-5.2 (junho de 2026), Moonshot Kimi K2.7 Code e Kimi K2.6 (
+- Lançamentos do fim de 2026
+- **Lançamento mais recente**: Qwen4-35B-A3B (4 de dezembro de 2026) -- primeiro modelo Qwen4 aberto da Qwen, MoE de 35B totais / 3B ativos com contexto de 1M de tokens; a versão q4_K_M do Ollama tem 37 GB, então exige uma máquina da classe de 48 GB.
+- Onze lançamentos superaram a onda do T1 2026 e agora definem o estado da arte dos modelos executáveis localmente: Qwen3.8-27B para uso geral, GLM-5.2 para capacidade bruta, Kimi K2.6 e Laguna XS 2.1 para programação e gpt-oss:20b para raciocínio com pouca memória. Veja [Melhores LLMs locais 2026](/p
+- Visão-linguagem nativa, 89,2% GPQA Diamond, contexto de 262K (expansível a 1M) -- substitui o Qwen3.6-27B como melhor modelo local geral; a RAM subiu de ~17 GB para ~24 GB
+- Programação agêntica de longo horizonte -- MoE de 33B totais / 3B ativos, contexto de 256K, SWE-bench Verified 70,9%; licença OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- Modelo agêntico focado em programação, baseado no Kimi K2.6 e ajustado para sessões longas de código
+- ollama pull kimi-k2.7-code
+- Especialista em programação algorítmica, 93,5% LiveCodeBench; licença MIT. Irmão mais leve DeepSeek V4 Flash (MoE de 13B ativos / 284B totais) para GPUs menores
+- ollama pull deepseek-v4-pro
+- Modelo de programação de fronteira, SWE-Bench Pro 58,6, SWE-bench Verified 80,2% (empata com o GPT-5.5); MoE (32B ativos / 1T totais); licença MIT modificada
+- MoE de 744B totais / 40B ativos, licença MIT, SWE-Bench Pro 58,4 -- líder em geração de código estruturado até o GLM-5.2 superá-lo
+- gpt-oss:20b / gpt-oss:120b
+- MoE de pesos abertos: gpt-oss:20b (21B totais / 3,6B ativos, roda com 16 GB, nível ~o3-mini, raciocínio ajustável); o gpt-oss:120b precisa de 80 GB
+- Quais modelos LLM locais chegaram no fim de 2026?
+- Estas quatro adições foram conferidas em 12 de dezembro de 2026 com o repositório oficial do Qwen4 e a biblioteca do Ollama. As datas de lançamento só aparecem quando o desenvolvedor as informa, e os tamanhos são os de download no Ollama. A PromptQuorum não testou esses modelos.
+- Primeiro modelo Qwen4 aberto da Qwen: MoE de 35B totais / 3B ativos, contexto de 1M de tokens, entrada de texto e imagem. Todos os pesos precisam caber na memória: a versão q4_K_M do Ollama tem 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Outono de 2026 (listagem do Ollama)
+- MoE aberto de 30B com 3B de parâmetros ativos, feito para agentes sempre ativos; contexto de 1M de tokens, entrada de texto; as versões do Ollama têm 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Outono de 2026 (listagem do Ollama)
+- Tamanhos de 3B (2,2 GB), 8B (5,3 GB) e 30B (18 GB), contexto de 128K, entrada de texto, licença Apache 2.0
+- ollama pull granite4.2:8b
+- Prévia experimental da arquitetura do Qwen4: MoE multimodal de 125B totais / 6B ativos; o Ollama oferece apenas uma versão MLX de 105 GB com janela de contexto de 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- 今年の主なローカルLLMリリースには、Alibaba Qwen4-35B-A3B（2026年12月、初の公開Qwen4）、Alibaba Qwen3.8-27B（2026年8月、現在の総合ベスト）、Poolside Laguna XS 2.1（2026年7月）、Z.ai GLM-5.2（2026年6月）、Moonshot Kimi K2.7 CodeとKimi K2.6（2026年6月／4月）、Alibaba Qwen3.6（2026年6月、後継に置き換え）、Google Gemma 4（2026年6月）、DeepSeek V4 Pro／FlashとZ.ai GLM-5.1（2026年4月）、
+- **最新リリース**：Qwen4-35B-A3B（2026年12月4日）-- Qwen初の公開Qwen4モデル。MoE（総計35B／アクティブ3B）、1Mトークンのコンテキスト。Ollamaのq4_K_Mビルドは37GBのため、48GBクラスのマシンが必要です。
+- **トップオープンウェイトモデル**：Z.ai GLM-5.2（2026年6月）-- 独立系ベンチマーク Artificial Analysis Intelligence Index v4.1 で51ポイント、オープンウェイトモデル第1位・総合4位、MITライセンス。
+- **総合ベストのローカルモデル**：Alibaba Qwen3.8-27B -- GPQA Diamond 89.2%、ネイティブなビジョン言語対応、262Kコンテキスト（1Mまで拡張可）、Qwen3.6-27Bの後継。
+- ローカル実行可能モデルとフロンティアクラウドモデルの品質ギャップは、約18～24か月相当の能力に縮小。
+- Q1 2026の波を超えた11のリリースが、ローカル実行可能モデルの最新状態を定義しています。総合ではQwen3.8-27B、純粋な能力ではGLM-5.2、コーディングではKimi K2.6とLaguna XS 2.1、省メモリの推論ではgpt-oss:20bが主役です。最新の総合ランキングは [ベストローカルLLM2026](/ja/local-llms/best-local-llms-2026)、GLM-5.2の詳細解説は [GLM-5.2：フロンティアに立つオープンウェイト](/ja/local-llms/glm-5-2-open-weights-frontier-2026) を参照して
+- ネイティブなビジョン言語対応、GPQA Diamond 89.2%、262Kコンテキスト（1Mまで拡張可）-- 総合ベストのローカルモデルとしてQwen3.6-27Bに代わる。必要RAMは約17GBから約24GBに増加
+- エージェント型の長期コーディング -- MoE（総計33B／アクティブ3B）、256Kコンテキスト、SWE-bench Verified 70.9%、OpenMDW-1.1ライセンス
+- ollama pull laguna-xs-2.1
+- Kimi K2.6をベースにしたコーディング特化のエージェント型モデル。長時間のコーディングセッション向けに調整
+- ollama pull kimi-k2.7-code
+- アルゴリズム系コーディングの専門モデル、LiveCodeBench 93.5%、MITライセンス。小型GPU向けの軽量版DeepSeek V4 Flash（MoE、アクティブ13B／総計284B）もあり
+- ollama pull deepseek-v4-pro
+- フロンティア級のコーディングモデル、SWE-Bench Pro 58.6、SWE-bench Verified 80.2%（GPT-5.5と同等）、MoE（アクティブ32B／総計1T）、修正MITライセンス
+- MoE（総計744B／アクティブ40B）、MITライセンス、SWE-Bench Pro 58.4 -- GLM-5.2に抜かれるまで構造化コード生成のトップ
+- gpt-oss:20b / gpt-oss:120b
+- オープンウェイトMoE：gpt-oss:20b（総計21B／アクティブ3.6B、16GBで動作、o3-mini相当、推論量を調整可能）、gpt-oss:120bは80GBが必要
+- 2026年後半にはどんなローカルLLMが登場したか？
+- この4件の追加は、2026年12月12日にQwen4の公式リポジトリとOllamaライブラリで確認しました。リリース日は開発元が明示している場合のみ記載し、サイズはOllamaのダウンロードサイズです。PromptQuorumはこれらのモデルをテストしていません。
+- Qwenで初の公開Qwen4モデル：MoE（総計35B／アクティブ3B）、1Mトークンのコンテキスト、テキストと画像の入力。重みはすべてメモリに載せる必要があり、Ollamaのq4_K_Mビルドは37GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- 常時稼働エージェント向けの公開30B MoE（アクティブパラメータ3B）、1Mトークンのコンテキスト、テキスト入力。Ollamaのビルドは19〜25GB
+- ollama pull nemotron-3.5-lightning:30b
+- サイズは3B（2.2GB）、8B（5.3GB）、30B（18GB）、128Kコンテキスト、テキスト入力、Apache 2.0ライセンス
+- ollama pull granite4.2:8b
+- Qwen4アーキテクチャの実験的プレビュー：マルチモーダルMoE（総計125B／アクティブ6B）。Ollamaで提供されるのは256Kコンテキストの105GB MLXビルドのみ
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 公式リポジトリ：公開モデル一覧とニュース。
+- Ollama. (2026). "モデルライブラリ." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- qwen4、nemotron-3.5-lightning、granite4.2、qwen3.8-flash-nextのダウンロードサイズ、コンテキストウィンドウ、タグ。
+- Zu den bedeutendsten lokalen LLM-Releases dieses Jahres zählen Alibaba Qwen4-35B-A3B (Dezember 2026, erstes offenes Qwen4), Alibaba Qwen3.8-27B (August 2026, jetzt bestes Gesamtmodell), Poolside Laguna XS 2.1 (Juli 2026), Z.ai GLM-5.2 (Juni 2026), Moonshot Kimi K2.7 Code und Kimi K2.6 (Juni/April 20
+- **Neuester Release**: Qwen4-35B-A3B (4. Dezember 2026) -- Qwens erstes offenes Qwen4-Modell, MoE mit 35B gesamt / 3B aktiv und 1M Token Kontext; Ollamas q4_K_M-Build ist 37 GB groß und braucht daher einen Rechner der 48-GB-Klasse.
+- **Bestes Open-Weights-Modell**: Z.ai GLM-5.2 (Juni 2026) -- 51 Punkte im unabhängigen Artificial Analysis Intelligence Index v4.1, Nr. 1 unter Open-Weights-Modellen und Platz 4 insgesamt; MIT-Lizenz.
+- **Bestes lokales Allround-Modell**: Alibaba Qwen3.8-27B -- 89,2 % GPQA Diamond, native Vision-Language-Fähigkeit, 262K Kontext (erweiterbar auf 1M), Nachfolger von Qwen3.6-27B.
+- Die Qualitätslücke hat sich zwischen lokal lauffähigen Modellen und Frontier Cloud-Modellen auf etwa 18-24 Monate äquivalenter Kapazität verengt.
+- Elf Releases haben die Q1-2026-Welle überholt und definieren jetzt den aktuellen Stand der Technik für lokal lauffähige Modelle: Qwen3.8-27B für den allgemeinen Einsatz, GLM-5.2 für rohe Leistungsfähigkeit, Kimi K2.6 und Laguna XS 2.1 für Coding sowie gpt-oss:20b für Reasoning mit kleinem Speicherbe
+- Native Vision-Language-Fähigkeit, 89,2 % GPQA Diamond, 262K Kontext (erweiterbar auf 1M) -- löst Qwen3.6-27B als bestes lokales Gesamtmodell ab; der RAM-Bedarf stieg von ~17 GB auf ~24 GB
+- Agentisches Coding mit langem Horizont -- MoE mit 33B gesamt / 3B aktiv, 256K Kontext, SWE-bench Verified 70,9 %; OpenMDW-1.1-Lizenz
+- ollama pull laguna-xs-2.1
+- Auf Coding ausgerichtetes agentisches Modell auf Basis von Kimi K2.6, für lange Coding-Sitzungen abgestimmt
+- ollama pull kimi-k2.7-code
+- Spezialist für algorithmisches Coding, 93,5 % LiveCodeBench; MIT-Lizenz. Leichteres Schwestermodell DeepSeek V4 Flash (MoE mit 13B aktiv / 284B gesamt) für kleinere GPUs
+- ollama pull deepseek-v4-pro
+- Frontier-Coding-Modell, SWE-Bench Pro 58,6, SWE-bench Verified 80,2 % (gleichauf mit GPT-5.5); MoE (32B aktiv / 1T gesamt); modifizierte MIT-Lizenz
+- MoE mit 744B gesamt / 40B aktiv, MIT-Lizenz, SWE-Bench Pro 58,4 -- führend bei strukturierter Code-Generierung, bis GLM-5.2 es ablöste
+- gpt-oss:20b / gpt-oss:120b
+- Open-Weight-MoE: gpt-oss:20b (21B gesamt / 3,6B aktiv, läuft mit 16 GB, ~o3-mini-Niveau, einstellbares Reasoning); gpt-oss:120b benötigt 80 GB
+- Welche lokalen LLM-Modelle kamen Ende 2026 hinzu?
+- Diese vier Neuzugänge wurden am 12. Dezember 2026 anhand des offiziellen Qwen4-Repositorys und der Ollama-Bibliothek geprüft. Veröffentlichungsdaten stehen nur dort, wo der Entwickler sie nennt, und die Größen sind Ollama-Downloadgrößen. PromptQuorum hat diese Modelle nicht getestet.
+- Erstes offenes Qwen4-Modell von Qwen: MoE mit 35B gesamt / 3B aktiv, 1M Token Kontext, Text- und Bildeingabe. Alle Gewichte müssen in den Speicher passen: Ollamas q4_K_M-Build ist 37 GB groß
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Herbst 2026 (Ollama-Listing)
+- Offenes 30B-MoE mit 3B aktiven Parametern für dauerhaft laufende Agenten; 1M Token Kontext, Texteingabe; die Ollama-Builds sind 19-25 GB groß
+- ollama pull nemotron-3.5-lightning:30b
+- Herbst 2026 (Ollama-Listing)
+- Größen 3B (2,2 GB), 8B (5,3 GB) und 30B (18 GB), 128K Kontext, Texteingabe, Apache-2.0-Lizenz
+- ollama pull granite4.2:8b
+- Experimentelle Vorschau der Qwen4-Architektur: multimodales MoE mit 125B gesamt / 6B aktiv; Ollama bietet nur einen 105 GB großen MLX-Build mit 256K Kontextfenster
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Offizielles Repository: Liste offener Modelle und Neuigkeiten.
+- Ollama. (2026). "Modellbibliothek." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Downloadgrößen, Kontextfenster und Tags für qwen4, nemotron-3.5-lightning, granite4.2 und qwen3.8-flash-next.
+- 今年最重要的本地LLM发布包括：Alibaba Qwen4-35B-A3B（2026年12月，首个开放的Qwen4）、Alibaba Qwen3.8-27B（2026年8月，现为综合最佳）、Poolside Laguna XS 2.1（2026年7月）、Z.ai GLM-5.2（2026年6月）、Moonshot Kimi K2.7 Code与Kimi K2.6（2026年6月／4月）、Alibaba Qwen3.6（2026年6月，已被取代）、Google Gemma 4（2026年6月）、DeepSeek V4 Pro/Flash与Z.ai GLM-5.1（2026年4月）、OpenAI 
+- **最新发布**：Qwen4-35B-A3B（2026年12月4日）-- Qwen首个开放的Qwen4模型，MoE（总计35B／激活3B），1M令牌上下文；Ollama的q4_K_M版本为37 GB，因此需要48 GB级别的机器。
+- **顶级开源权重模型**：Z.ai GLM-5.2（2026年6月）-- 在独立基准Artificial Analysis Intelligence Index v4.1中获得51分，开源权重模型第1名、总榜第4名；MIT许可。
+- **最佳综合本地模型**：Alibaba Qwen3.8-27B -- GPQA Diamond达89.2%，原生视觉语言，262K上下文（可扩展至1M），为Qwen3.6-27B的继任者。
+- 本地运行模型与前沿云API的质量差距已缩小至约18-24个月相当的能力。
+- 11款发布已超越Q1 2026浪潮，定义了当前本地可运行模型的技术前沿：综合使用首选Qwen3.8-27B，原始能力首选GLM-5.2，编程首选Kimi K2.6与Laguna XS 2.1，小内存推理首选gpt-oss:20b。完整的最新排名参见[2026最佳本地LLM](/zh/local-llms/best-local-llms-2026)，GLM-5.2深度解析参见[GLM-5.2：站上前沿的开源权重模型](/zh/local-llms/glm-5-2-open-weights-frontier-2026)。
+- 原生视觉语言，GPQA Diamond 89.2%，262K上下文（可扩展至1M）-- 取代Qwen3.6-27B成为综合最佳本地模型；所需内存从约17 GB增至约24 GB
+- 智能体式长周期编程 -- MoE（总计33B／激活3B），256K上下文，SWE-bench Verified 70.9%；OpenMDW-1.1许可证
+- ollama pull laguna-xs-2.1
+- 基于Kimi K2.6的编程型智能体模型，针对长时间编程会话调优
+- ollama pull kimi-k2.7-code
+- 算法编程专家，LiveCodeBench 93.5%；MIT许可证。另有面向较小GPU的轻量版DeepSeek V4 Flash（MoE，激活13B／总计284B）
+- ollama pull deepseek-v4-pro
+- 前沿编程模型，SWE-Bench Pro 58.6，SWE-bench Verified 80.2%（与GPT-5.5持平）；MoE（激活32B／总计1T）；修改版MIT许可证
+- MoE（总计744B／激活40B），MIT许可证，SWE-Bench Pro 58.4 -- 在GLM-5.2超越之前是结构化代码生成的领先者
+- gpt-oss:20b / gpt-oss:120b
+- 开放权重MoE：gpt-oss:20b（总计21B／激活3.6B，16 GB即可运行，约o3-mini水平，推理强度可调）；gpt-oss:120b需要80 GB
+- 这四项新增内容已于2026年12月12日对照Qwen4官方仓库和Ollama库核实。仅在开发方给出发布日期时才列出日期，大小为Ollama下载大小。PromptQuorum尚未测试这些模型。
+- Qwen首个开放的Qwen4模型：MoE（总计35B／激活3B），1M令牌上下文，支持文本和图像输入。全部权重都必须装入内存：Ollama的q4_K_M版本为37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- 开放的30B MoE，激活参数3B，专为持续运行的智能体打造；1M令牌上下文，文本输入；Ollama版本为19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- 规格为3B（2.2 GB）、8B（5.3 GB）和30B（18 GB），128K上下文，文本输入，Apache 2.0许可证
+- ollama pull granite4.2:8b
+- Qwen4架构的实验性预览：多模态MoE（总计125B／激活6B）；Ollama仅提供105 GB的MLX版本，上下文窗口256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 官方仓库：开放模型列表与发布消息。
+- Ollama. (2026). "模型库." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- qwen4、nemotron-3.5-lightning、granite4.2和qwen3.8-flash-next的下载大小、上下文窗口与标签。
+- Parmi les mises à jour les plus importantes des LLM locaux de cette année figurent Alibaba Qwen4-35B-A3B (décembre 2026, premier Qwen4 ouvert), Alibaba Qwen3.8-27B (août 2026, désormais le meilleur modèle généraliste), Poolside Laguna XS 2.1 (juillet 2026), Z.ai GLM-5.2 (juin 2026), Moonshot Kimi K2
+- **Dernière release** : Qwen4-35B-A3B (4 décembre 2026) -- premier modèle Qwen4 ouvert de Qwen, MoE de 35B au total / 3B actifs avec un contexte de 1M tokens ; la version q4_K_M d\'Ollama pèse 37 GB et demande donc une machine de classe 48 GB.
+- **Meilleur modèle open-weights** : Z.ai GLM-5.2 (juin 2026) -- 51 points sur l\'Artificial Analysis Intelligence Index v4.1 indépendant, modèle open-weights nº1 et 4e au classement général ; licence MIT.
+- **Meilleur modèle local généraliste** : Alibaba Qwen3.8-27B -- 89.2 % GPQA Diamond, vision-langage native, contexte de 262K (extensible à 1M), successeur de Qwen3.6-27B.
+- L\'écart de qualité entre les modèles exécutables localement et les modèles cloud frontier s\'est réduit à environ 18-24 mois de capacité équivalente.
+- Onze releases ont dépassé la vague du Q1 2026 et définissent désormais l\'état de l\'art des modèles exécutables localement : Qwen3.8-27B pour un usage généraliste, GLM-5.2 pour la capacité brute, Kimi K2.6 et Laguna XS 2.1 pour le code, et gpt-oss:20b pour le raisonnement à faible empreinte mémoire
+- Vision-langage native, 89.2 % GPQA Diamond, contexte de 262K (extensible à 1M) -- remplace Qwen3.6-27B comme meilleur modèle local généraliste ; la RAM est passée d\'environ 17 GB à environ 24 GB
+- Codage agentique à long horizon -- MoE de 33B au total / 3B actifs, contexte de 256K, SWE-bench Verified 70.9 % ; licence OpenMDW-1.1
+- ollama pull laguna-xs-2.1
+- Modèle agentique axé sur le code, bâti sur Kimi K2.6 et réglé pour de longues sessions de programmation
+- ollama pull kimi-k2.7-code
+- Spécialiste du code algorithmique, 93.5 % LiveCodeBench ; licence MIT. Version plus légère DeepSeek V4 Flash (MoE de 13B actifs / 284B au total) pour les GPU plus modestes
+- ollama pull deepseek-v4-pro
+- Modèle de code de pointe, SWE-Bench Pro 58.6, SWE-bench Verified 80.2 % (à égalité avec GPT-5.5) ; MoE (32B actifs / 1T au total) ; licence MIT modifiée
+- MoE de 744B au total / 40B actifs, licence MIT, SWE-Bench Pro 58.4 -- leader de la génération de code structuré avant que GLM-5.2 ne le dépasse
+- gpt-oss:20b / gpt-oss:120b
+- MoE à poids ouverts : gpt-oss:20b (21B au total / 3.6B actifs, tourne avec 16 GB, niveau ~o3-mini, raisonnement réglable) ; gpt-oss:120b exige 80 GB
+- Quels modèles LLM locaux sont arrivés fin 2026 ?
+- Ces quatre ajouts ont été vérifiés le 12 décembre 2026 d\'après le dépôt officiel de Qwen4 et la bibliothèque Ollama. Les dates de publication ne sont indiquées que lorsque le développeur les donne, et les tailles sont celles de téléchargement dans Ollama. PromptQuorum n\'a pas testé ces modèles.
+- Premier modèle Qwen4 ouvert de Qwen : MoE de 35B au total / 3B actifs, contexte de 1M tokens, entrée texte et image. Tous les poids doivent tenir en mémoire : la version q4_K_M d\'Ollama pèse 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- Automne 2026 (liste Ollama)
+- MoE ouvert de 30B avec 3B de paramètres actifs, conçu pour des agents toujours actifs ; contexte de 1M tokens, entrée texte ; les versions Ollama pèsent 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- Automne 2026 (liste Ollama)
+- Tailles 3B (2.2 GB), 8B (5.3 GB) et 30B (18 GB), contexte de 128K, entrée texte, licence Apache 2.0
+- ollama pull granite4.2:8b
+- Aperçu expérimental de l\'architecture Qwen4 : MoE multimodal de 125B au total / 6B actifs ; Ollama ne propose qu\'une version MLX de 105 GB avec une fenêtre de contexte de 256K
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Dépôt officiel : liste des modèles ouverts et actualités.
+- Ollama. (2026). "Bibliothèque de modèles." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- Tailles de téléchargement, fenêtres de contexte et tags de qwen4, nemotron-3.5-lightning, granite4.2 et qwen3.8-flash-next.
+- 올해의 가장 중요한 로컬 LLM 출시 모델로는 Alibaba Qwen4-35B-A3B(2026년 12월, 첫 공개 Qwen4), Alibaba Qwen3.8-27B(2026년 8월, 현재 종합 최고), Poolside Laguna XS 2.1(2026년 7월), Z.ai GLM-5.2(2026년 6월), Moonshot Kimi K2.7 Code와 Kimi K2.6(2026년 6월/4월), Alibaba Qwen3.6(2026년 6월, 대체됨), Google Gemma 4(2026년 6월), DeepSeek V4 Pro/Flash와
+- **올해의 가장 중요한 로컬 LLM 출시 모델로는 Alibaba Qwen4-35B-A3B(2026년 12월, 첫 공개 Qwen4), Alibaba Qwen3.8-27B(2026년 8월, 현재 종합 최고), Poolside Laguna XS 2.1(2026년 7월), Z.ai GLM-5.2(2026년 6월), Moonshot Kimi K2.7 Code와 Kimi K2.6(2026년 6월/4월), Alibaba Qwen3.6(2026년 6월, 대체됨), Google Gemma 4(2026년 6월), DeepSeek V4 Pro/Flas
+- **최신 출시**: Qwen4-35B-A3B(2026년 12월 4일) -- Qwen의 첫 공개 Qwen4 모델로 MoE(총 35B / 활성 3B), 1M 토큰 컨텍스트. Ollama의 q4_K_M 빌드는 37 GB이므로 48 GB급 기기가 필요합니다.
+- **최고의 오픈 웨이트 모델**: Z.ai GLM-5.2 (2026년 6월) -- 독립 벤치마크인 Artificial Analysis Intelligence Index v4.1에서 51점을 기록, 오픈 웨이트 모델 1위이자 전체 4위, MIT 라이선스.
+- **최고의 종합 로컬 모델**: Alibaba Qwen3.8-27B -- GPQA Diamond 89.2%, 네이티브 비전-언어 지원, 262K 컨텍스트(1M까지 확장 가능), Qwen3.6-27B의 후속 모델입니다.
+- 로컬에서 실행 가능한 모델과 최첨단 클라우드 모델 사이의 품질 격차는 약 18~24개월의 성능 차이로 좁혀졌습니다.
+- 11개의 출시 모델이 2026년 Q1의 물결을 넘어서며 로컬에서 실행 가능한 모델의 현재 최첨단 기술 수준을 정의하고 있습니다. 종합 용도에는 Qwen3.8-27B, 순수 성능에는 GLM-5.2, 코딩에는 Kimi K2.6과 Laguna XS 2.1, 적은 메모리의 추론에는 gpt-oss:20b가 앞서 있습니다. 전체 최신 순위는 [최고의 로컬 LLM 2026](/ko/local-llms/best-local-llms-2026)을, GLM-5.2 심층 분석은 [GLM-5.2: 최첨단의 오픈 웨이트 모델](/ko/local-llms/g
+- 네이티브 비전-언어 지원, GPQA Diamond 89.2%, 262K 컨텍스트(1M까지 확장 가능) -- 종합 최고의 로컬 모델로 Qwen3.6-27B를 대체. 필요 RAM이 약 17 GB에서 약 24 GB로 증가
+- 에이전트형 장기 코딩 -- MoE(총 33B / 활성 3B), 256K 컨텍스트, SWE-bench Verified 70.9%, OpenMDW-1.1 라이선스
+- ollama pull laguna-xs-2.1
+- Kimi K2.6를 기반으로 한 코딩 특화 에이전트 모델로, 장시간 코딩 세션에 맞춰 조정됨
+- ollama pull kimi-k2.7-code
+- 알고리즘 코딩 전문 모델, LiveCodeBench 93.5%, MIT 라이선스. 소형 GPU용 경량 형제 모델 DeepSeek V4 Flash(MoE, 활성 13B / 총 284B)
+- ollama pull deepseek-v4-pro
+- 프런티어급 코딩 모델, SWE-Bench Pro 58.6, SWE-bench Verified 80.2%(GPT-5.5와 동률), MoE(활성 32B / 총 1T), 수정 MIT 라이선스
+- MoE(총 744B / 활성 40B), MIT 라이선스, SWE-Bench Pro 58.4 -- GLM-5.2가 앞서기 전까지 구조화된 코드 생성 선두
+- gpt-oss:20b / gpt-oss:120b
+- 오픈 웨이트 MoE: gpt-oss:20b(총 21B / 활성 3.6B, 16 GB에서 실행, o3-mini급, 추론 강도 조절 가능), gpt-oss:120b는 80 GB 필요
+- 2026년 하반기에는 어떤 로컬 LLM이 등장했습니까?
+- 이 네 가지 추가 모델은 2026년 12월 12일에 Qwen4 공식 저장소와 Ollama 라이브러리를 기준으로 확인했습니다. 출시일은 개발사가 밝힌 경우에만 적었고, 크기는 Ollama 다운로드 크기입니다. PromptQuorum은 이 모델들을 테스트하지 않았습니다.
+- Qwen의 첫 공개 Qwen4 모델: MoE(총 35B / 활성 3B), 1M 토큰 컨텍스트, 텍스트 및 이미지 입력. 모든 가중치가 메모리에 들어가야 하며 Ollama의 q4_K_M 빌드는 37 GB
+- ollama pull qwen4:35b-a3b-q4_K_M
+- 상시 실행 에이전트를 위한 공개 30B MoE(활성 파라미터 3B), 1M 토큰 컨텍스트, 텍스트 입력, Ollama 빌드는 19-25 GB
+- ollama pull nemotron-3.5-lightning:30b
+- 크기 3B(2.2 GB), 8B(5.3 GB), 30B(18 GB), 128K 컨텍스트, 텍스트 입력, Apache 2.0 라이선스
+- ollama pull granite4.2:8b
+- Qwen4 아키텍처의 실험적 프리뷰: 멀티모달 MoE(총 125B / 활성 6B), Ollama는 256K 컨텍스트의 105 GB MLX 빌드만 제공
+- ollama pull qwen3.8-flash-next:125b-mlx
+- Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 공식 저장소: 공개 모델 목록과 소식.
+- Ollama. (2026). "모델 라이브러리." [ollama.com/library/qwen4](https://ollama.com/library/qwen4) -- qwen4, nemotron-3.5-lightning, granite4.2, qwen3.8-flash-next의 다운로드 크기, 컨텍스트 윈도우, 태그.
