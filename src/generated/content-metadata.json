@@ -5678,7 +5678,7 @@
       "images": []
     },
     "best-local-ai-app-low-end-pc": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -5696,7 +5696,7 @@
       "images": [
         {
           "url": "/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg",
-          "title": "Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, requires compile), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (4 GB floor, unreleased since Feb 2025)."
+          "title": "Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, requires compile), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (unreleased since Feb 2025)."
         },
         {
           "url": "/images/best-local-ai-app-low-end-pc-ram-budget-en.svg",
