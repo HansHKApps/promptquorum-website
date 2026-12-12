@@ -660,20 +660,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/q1-2026-model-releases-timeline-en.svg",
-          "title": "Q1 2026 local LLM releases timeline: Phi-4 Mini (January, 3.8B), Gemma 3 (February, vision-capable on all sizes), Llama 4 Scout (March, MoE architecture), and Mistral Small 3.2 (April). All released to Ollama within days of open-weight announcement."
-        },
-        {
-          "url": "/images/model-comparison-2026-en.svg",
-          "title": "April 2026 local LLM model comparison: Llama 3.3 70B leads at 82% MMLU with 42GB VRAM, Qwen3 8B provides best multilingual support at 74% MMLU and 5GB VRAM, Gemma 3 9B adds vision capabilities, DeepSeek-R1 7B specializes in reasoning tasks at 52% MATH. All runnable via Ollama."
-        },
-        {
-          "url": "/images/llm-quality-improvement-2024-2026-en.svg",
-          "title": "Local LLM quality improvement 2024-2026: 7B-class models improved from 64% MMLU (Mistral Small, early 2024) to 74% (Qwen3 8B, April 2026). 70B-class improved from 75% (Llama 3.3 70B) to 82% (Llama 3.3 70B). Every 18-24 months, local model quality advances by one model generation."
-        }
-      ]
+      "images": []
     },
     "glm-5-2-open-weights-frontier-2026": {
       "dateModified": "2026-12-11",
