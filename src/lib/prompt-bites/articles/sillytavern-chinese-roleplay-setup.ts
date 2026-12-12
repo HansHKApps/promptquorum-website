@@ -10,9 +10,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Best local models for Chinese roleplay in SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. UTF-8 character cards and Ollama API bridge setup.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-en.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     last_full_refresh: '2026-08-27',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-27',
@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M: largest dense Qwen3, about 20 GB',
-          'Yi-34B Q4_K_M: best character depth, 21 GB RAM',
+          'Yi-34B Q4_K_M: popular for character voice, 21 GB RAM',
           'Qwen3 8B Q4_K_M: best for 8 GB VRAM',
           'SillyTavern → API type: OpenAI-compatible → URL: http://127.0.0.1:11434/v1',
           'Character cards: paste Chinese text directly, save as UTF-8',
@@ -119,16 +119,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Four models cover the main hardware tiers. Qwen3-32B is the largest dense Qwen3 model and needs about 20 GB at Q4_K_M (a high-memory GPU or a Mac with enough unified memory); its Chinese prose quality is not rated here, so compare model cards and test it yourself. Yi-34B is the runner-up for users who prioritise character voice and emotional range over raw fluency. Qwen3 8B is the practical choice for anyone with a standard gaming GPU.',
         ],
-        comparisonTable: {
-          columns: ['Model', 'VRAM / RAM', 'Best For'],
-          rows: [
-            { 'Model': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Best For': 'Largest dense Qwen3' },
-            { 'Model': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Best For': 'Emotional depth, character voice' },
-            { 'Model': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', 'Best For': 'Balance of quality + speed' },
-            { 'Model': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', 'Best For': 'RTX 3060, 8 GB VRAM cards' },
-            { 'Model': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', 'Best For': 'Fastest, limited context (8K)' },
-          ],
-        },
+        columns: ['Model', 'VRAM / RAM', 'Best For'],
+        rows: [
+          { 'Model': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Best For': 'Largest dense Qwen3' },
+          { 'Model': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Best For': 'Emotional depth, character voice' },
+          { 'Model': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', 'Best For': 'Balance of quality + speed' },
+          { 'Model': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', 'Best For': 'RTX 3060, 8 GB VRAM cards' },
+          { 'Model': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', 'Best For': 'Smallest, limited context (8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-en.webp',
         imageCaption: 'Best Models for Chinese Roleplay -- Hardware tier and use case',
       },
@@ -190,21 +188,21 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
           {
             q: 'Can Qwen3 8B handle long roleplay sessions in Chinese?',
-            a: 'Yes. Qwen3 8B supports long context natively, but the default context window in Ollama is much smaller and must be raised (see the Ollama documentation). For long sessions with world-lore or extensive dialogue history, increase the context window in SillyTavern\'s API settings and use Qwen3-14B or higher for better coherence across 10K+ tokens.',
+            a: 'Yes. Qwen3 8B supports long context natively, but the default context window in Ollama is much smaller and must be raised (see the Ollama documentation). For long sessions with world-lore or extensive dialogue history, raise it in Ollama itself (a Modelfile with <code>PARAMETER num_ctx</code>), because the OpenAI-compatible endpoint cannot set it from SillyTavern, and use Qwen3-14B or higher for better coherence across 10K+ tokens.',
           },
           {
             q: 'Does SillyTavern support Chinese character names and descriptions?',
-            a: 'Yes. SillyTavern stores all character data as UTF-8 JSON. You can write names, descriptions, greeting messages, and example dialogue entirely in Chinese. The UI renders Chinese characters correctly without any plugin.',
+            a: 'Yes. SillyTavern keeps character data as UTF-8 text, usually embedded in a PNG card, and can also import and export JSON. You can write names, descriptions, greeting messages, and example dialogue entirely in Chinese. The UI renders Chinese characters correctly without any plugin.',
           },
           {
             q: 'Is Yi-34B better than Qwen3-14B for Chinese roleplay?',
-            a: 'Yi-34B produces more expressive and emotionally varied character responses, especially for emotionally complex or literary scenes. Qwen3-14B is generally faster and requires less RAM. For pure roleplay immersion, Yi-34B wins; for speed and lower hardware requirements, Qwen3-14B is the better choice.',
+            a: 'There is no established winner. Yi-34B is often picked for character voice, but it is older and needs more memory. Qwen3-14B needs less memory and is generally faster. Test both with your own character cards.',
           },
           {
             q: 'Why is the model outputting mixed Chinese and English?',
@@ -212,11 +210,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Can I use traditional Chinese instead of simplified?',
-            a: 'Yes. Replace 简体中文 with 繁體中文 in the system prompt. Qwen3 handles traditional Chinese well. Yi-34B also supports traditional Chinese but with slightly lower consistency than simplified. ChatGLM3 was primarily trained on simplified Chinese and is not recommended for traditional Chinese use.',
+            a: 'Yes. Replace 简体中文 with 繁體中文 in the system prompt. Qwen3 handles traditional Chinese well. For Yi-34B and ChatGLM3, test traditional-character output on your own cards before relying on it.',
           },
           {
             q: 'Does this work on a Mac?',
-            a: 'Yes. Ollama on Apple Silicon runs Qwen3 8B and 14B via Metal (MLX backend). Qwen3-32B Q4_K_M needs about 20 GB for the weights plus headroom for context, so a Mac with 32 GB or more unified memory is a practical starting point. Use `ollama pull qwen3:32b` and connect SillyTavern the same way.',
+            a: 'Yes. Ollama on Apple Silicon runs Qwen3 8B and 14B via Metal. Qwen3-32B Q4_K_M needs about 20 GB for the weights plus headroom for context, so a Mac with 32 GB or more unified memory is a practical starting point. Use <code>ollama pull qwen3:32b</code> and connect SillyTavern the same way.',
           },
         ],
       },
@@ -228,7 +226,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'Best models for Chinese roleplay in SillyTavern: Qwen3-32B for high-memory setups, Yi-34B for character depth, ChatGLM for speed. Character card encoding, API bridge to Ollama.',
       url: 'https://www.promptquorum.com/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'en',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -253,12 +251,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         {
           '@type': 'Question',
           name: 'Can Qwen3 8B handle long roleplay sessions in Chinese?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Yes. Qwen3 8B supports long context natively, but the default context window in Ollama is much smaller and must be raised (see the Ollama documentation). For long sessions, increase the context window in SillyTavern API settings and use Qwen3-14B or higher for better coherence across 10K+ tokens.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes. Qwen3 8B supports long context natively, but the default context window in Ollama is much smaller and must be raised (see the Ollama documentation). For long sessions, raise it in Ollama itself (a Modelfile with PARAMETER num_ctx), because the OpenAI-compatible endpoint cannot set it from SillyTavern, and use Qwen3-14B or higher for better coherence across 10K+ tokens.' },
         },
         {
           '@type': 'Question',
           name: 'Does SillyTavern support Chinese character names and descriptions?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Yes. SillyTavern stores all character data as UTF-8 JSON. You can write names, descriptions, and dialogue entirely in Chinese. The UI renders Chinese characters correctly without any plugin.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes. SillyTavern keeps character data as UTF-8 text, usually embedded in a PNG card, and can also import and export JSON. You can write names, descriptions, and dialogue entirely in Chinese. The UI renders Chinese characters correctly without any plugin.' },
         },
         {
           '@type': 'Question',
@@ -276,9 +274,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Beste Modelle für chinesisches Rollenspiel in SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Charakterkarten-UTF-8 und Ollama-API-Verbindung.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-de.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Chinesischsprachige Nutzer, die SillyTavern mit lokalen LLMs für Rollenspiele einrichten',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -369,7 +367,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M: größtes dichtes Qwen3, ca. 20 GB',
-          'Yi-34B Q4_K_M: beste Charaktertiefe, 21 GB RAM',
+          'Yi-34B Q4_K_M: beliebt für Charakterstimmen, 21 GB RAM',
           'Qwen3 8B Q4_K_M: beste Wahl für 8 GB VRAM',
           'SillyTavern → API-Typ: OpenAI-kompatibel → URL: http://127.0.0.1:11434/v1',
           'Charakterkarten: Chinesischen Text direkt einfügen, als UTF-8 speichern',
@@ -382,16 +380,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Vier Modelle decken die wichtigsten Hardware-Stufen ab. Qwen3-32B ist das größte dichte Qwen3-Modell und benötigt bei Q4_K_M etwa 20 GB (Grafikkarte oder Mac mit ausreichend Unified Memory); die chinesische Prosaqualität wird hier nicht bewertet, vergleichen Sie daher die Model Cards und testen Sie selbst. Yi-34B ist die zweite Wahl für Nutzer, die Charakterstimme und emotionale Tiefe priorisieren. Qwen3 8B ist die praktische Wahl für Standard-Gaming-GPUs.',
         ],
-        comparisonTable: {
-          columns: ['Modell', 'VRAM / RAM', 'Ideal für'],
-          rows: [
-            { 'Modell': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Ideal für': 'Größtes dichtes Qwen3' },
-            { 'Modell': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Ideal für': 'Emotionale Tiefe, Charakterstimme' },
-            { 'Modell': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9,5 GB VRAM', 'Ideal für': 'Balance aus Qualität und Geschwindigkeit' },
-            { 'Modell': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5,5 GB VRAM', 'Ideal für': 'RTX 3060, 8-GB-VRAM-Karten' },
-            { 'Modell': 'ChatGLM3-6B', 'VRAM / RAM': '4,5 GB VRAM', 'Ideal für': 'Schnellste Inferenz, begrenzter Kontext (8K)' },
-          ],
-        },
+        columns: ['Modell', 'VRAM / RAM', 'Ideal für'],
+        rows: [
+          { 'Modell': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Ideal für': 'Größtes dichtes Qwen3' },
+          { 'Modell': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Ideal für': 'Emotionale Tiefe, Charakterstimme' },
+          { 'Modell': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9,5 GB VRAM', 'Ideal für': 'Balance aus Qualität und Geschwindigkeit' },
+          { 'Modell': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5,5 GB VRAM', 'Ideal für': 'RTX 3060, 8-GB-VRAM-Karten' },
+          { 'Modell': 'ChatGLM3-6B', 'VRAM / RAM': '4,5 GB VRAM', 'Ideal für': 'Kleinstes Modell, begrenzter Kontext (8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-de.webp',
         imageCaption: 'Beste Modelle für Chinesisches Rollenspiel -- Hardware-Stufe und Anwendungsfall',
       },
@@ -452,17 +448,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: 'Häufige Fragen',
         faqs: [
           {
             q: 'Kann Qwen3 8B lange Rollenspiel-Sitzungen auf Chinesisch verarbeiten?',
-            a: 'Ja. Qwen3 8B unterstützt von Haus aus langen Kontext, aber das Standard-Kontextfenster in Ollama ist deutlich kleiner und muss erhöht werden (siehe die Ollama-Dokumentation). Für lange Sitzungen den Kontextfenster in den SillyTavern-API-Einstellungen erhöhen und Qwen3-14B oder höher für bessere Kohärenz bei 10K+ Token verwenden.',
+            a: 'Ja. Qwen3 8B unterstützt von Haus aus langen Kontext, aber das Standard-Kontextfenster in Ollama ist deutlich kleiner und muss erhöht werden (siehe die Ollama-Dokumentation). Für lange Sitzungen das Kontextfenster direkt in Ollama erhöhen (Modelfile mit <code>PARAMETER num_ctx</code>), da der OpenAI-kompatible Endpunkt es nicht von SillyTavern aus setzen kann, und Qwen3-14B oder höher für bessere Kohärenz bei 10K+ Token verwenden.',
           },
           {
             q: 'Unterstützt SillyTavern chinesische Charakternamen und -beschreibungen?',
-            a: 'Ja. SillyTavern speichert alle Charakterdaten als UTF-8-JSON. Namen, Beschreibungen, Begrüßungsnachrichten und Beispieldialoge können vollständig auf Chinesisch verfasst werden. Die Oberfläche rendert chinesische Zeichen korrekt ohne Plugin.',
+            a: 'Ja. SillyTavern speichert Charakterdaten als UTF-8-Text, meist eingebettet in eine PNG-Karte, und kann auch JSON importieren und exportieren. Namen, Beschreibungen, Begrüßungsnachrichten und Beispieldialoge können vollständig auf Chinesisch verfasst werden. Die Oberfläche rendert chinesische Zeichen korrekt ohne Plugin.',
           },
           {
             q: 'Warum gibt das Modell gemischtes Chinesisch und Englisch aus?',
@@ -470,7 +466,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Muss ich bei der Nutzung von SillyTavern die DSGVO beachten?',
-            a: 'Da SillyTavern und Ollama vollständig lokal laufen und keine Daten an externe Server senden, ist die DSGVO-Relevanz minimal. Trotzdem sollten Sie gemäß DSGVO-Artikel 5 keine personenbezogenen Daten Dritter in Rollenspiele einfließen lassen, ohne deren Einwilligung.',
+            a: 'Das hängt von Ihrer Nutzung ab. Rein persönliche oder familiäre Tätigkeiten fallen nicht unter die DSGVO (Art. 2 Abs. 2 Buchst. c). Bei beruflicher Nutzung kann sie gelten, sobald Sie personenbezogene Daten verarbeiten, auch lokal. Prüfen Sie außerdem, ob wirklich alles lokal läuft: Ollama-Cloud-Modelle und externe APIs senden Eingaben an Server. Geben Sie möglichst keine Daten über reale Dritte ein. Dies ist keine Rechtsberatung.',
           },
         ],
       },
@@ -482,7 +478,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'Beste Modelle für chinesisches Rollenspiel in SillyTavern: Qwen3-32B für Systeme mit viel Speicher, Yi-34B für Charaktertiefe, ChatGLM für Geschwindigkeit. Charakterkarten-Kodierung und Ollama-API-Bridge.',
       url: 'https://www.promptquorum.com/de/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'de',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -524,9 +520,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Meilleurs modèles pour le roleplay en chinois sur SillyTavern : Qwen3-32B, Yi-34B, ChatGLM. Encodage UTF-8 des cartes et connexion API Ollama.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-fr.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs chinois configurant SillyTavern avec des LLM locaux pour le jeu de rôle',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -630,16 +626,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "Quatre modèles couvrent les principaux niveaux matériels. Qwen3-32B est le plus grand modèle dense de Qwen3 et demande environ 20 Go en Q4_K_M (GPU ou Mac avec assez de mémoire unifiée) ; la qualité de sa prose chinoise reste non évaluée ici, comparez donc les fiches de modèle et testez-le vous-même. Yi-34B est le second choix pour les utilisateurs qui privilégient la voix des personnages et la profondeur émotionnelle. Qwen3 8B est le choix pratique pour un GPU de jeu standard.",
         ],
-        comparisonTable: {
-          columns: ['Modèle', 'VRAM / RAM', 'Idéal pour'],
-          rows: [
-            { 'Modèle': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 Go', 'Idéal pour': 'Plus grand modèle dense de Qwen3' },
-            { 'Modèle': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 Go RAM', 'Idéal pour': 'Profondeur émotionnelle, voix de personnage' },
-            { 'Modèle': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9,5 Go VRAM', 'Idéal pour': 'Équilibre qualité + vitesse' },
-            { 'Modèle': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5,5 Go VRAM', 'Idéal pour': 'RTX 3060, cartes 8 Go VRAM' },
-            { 'Modèle': 'ChatGLM3-6B', 'VRAM / RAM': '4,5 Go VRAM', 'Idéal pour': 'Inférence la plus rapide, contexte limité (8K)' },
-          ],
-        },
+        columns: ['Modèle', 'VRAM / RAM', 'Idéal pour'],
+        rows: [
+          { 'Modèle': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 Go', 'Idéal pour': 'Plus grand modèle dense de Qwen3' },
+          { 'Modèle': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 Go RAM', 'Idéal pour': 'Profondeur émotionnelle, voix de personnage' },
+          { 'Modèle': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9,5 Go VRAM', 'Idéal pour': 'Équilibre qualité + vitesse' },
+          { 'Modèle': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5,5 Go VRAM', 'Idéal pour': 'RTX 3060, cartes 8 Go VRAM' },
+          { 'Modèle': 'ChatGLM3-6B', 'VRAM / RAM': '4,5 Go VRAM', 'Idéal pour': 'Le plus petit, contexte limité (8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-fr.webp',
         imageCaption: 'Meilleurs Modèles pour le Roleplay Chinois -- Niveau matériel et cas d\'usage',
       },
@@ -700,13 +694,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
           {
             q: 'Qwen3 8B peut-il gérer de longues sessions de jeu de rôle en chinois ?',
-            a: "Oui. Qwen3 8B prend en charge nativement un long contexte, mais la fenêtre de contexte par défaut d'Ollama est bien plus petite et doit être augmentée (voir la documentation d'Ollama). Pour les longues sessions, augmentez la fenêtre de contexte dans les paramètres API de SillyTavern et utilisez Qwen3-14B ou supérieur pour une meilleure cohérence au-delà de 10K tokens.",
+            a: "Oui. Qwen3 8B prend en charge nativement un long contexte, mais la fenêtre de contexte par défaut d'Ollama est bien plus petite et doit être augmentée (voir la documentation d'Ollama). Pour les longues sessions, augmentez-la directement dans Ollama (un Modelfile avec `PARAMETER num_ctx`), car le point de terminaison compatible OpenAI ne permet pas de la régler depuis SillyTavern, et utilisez Qwen3-14B ou supérieur pour une meilleure cohérence au-delà de 10K tokens.",
           },
           {
             q: 'Pourquoi le modèle produit-il du chinois et de l\'anglais mélangés ?',
@@ -714,7 +708,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Puis-je utiliser le chinois traditionnel au lieu du simplifié ?',
-            a: "Oui. Remplacez 简体中文 par 繁體中文 dans le prompt système. Qwen3 gère bien le chinois traditionnel. Yi-34B supporte également le chinois traditionnel mais avec une cohérence légèrement inférieure au simplifié.",
+            a: "Oui. Remplacez 简体中文 par 繁體中文 dans le prompt système. Qwen3 gère bien le chinois traditionnel. Pour Yi-34B, testez la sortie en caractères traditionnels avec vos propres cartes avant de vous y fier.",
           },
         ],
       },
@@ -726,7 +720,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'Meilleurs modèles pour le jeu de rôle chinois dans SillyTavern : Qwen3-32B pour les machines à grande mémoire, Yi-34B pour la profondeur des personnages. Encodage des cartes et bridge API Ollama.',
       url: 'https://www.promptquorum.com/fr/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'fr',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -763,9 +757,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'SillyTavernで中国語ロールプレイに最適なローカルモデルを解説します。Qwen3-32Bは大容量メモリ向け、Yi-34Bはキャラクター感情表現に優れ、ChatGLM3-6Bは最速推論。キャラクターカードのUTF-8設定とOllama APIブリッジの接続方法も説明します。',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ja.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'ローカルLLMでSillyTavernを使った中国語ロールプレイを設定する中国語ユーザー',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -836,7 +830,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M：Qwen3で最大の密モデル、約20GB',
-          'Yi-34B Q4_K_M：最高のキャラクター深度、RAM 21GB',
+          'Yi-34B Q4_K_M：キャラクターボイスで人気、RAM 21GB',
           'Qwen3 8B Q4_K_M：8GB VRAMに最適',
           'SillyTavern → APIタイプ：OpenAI互換 → URL：http://127.0.0.1:11434/v1',
           'キャラクターカード：中国語テキストを直接貼り付け、UTF-8で保存',
@@ -849,16 +843,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '4つのモデルが主要なハードウェアレベルをカバーしています。Qwen3-32BはQwen3で最大の密モデルで、Q4_K_Mで約20GB必要です（大容量メモリのGPU、または十分なユニファイドメモリを持つMac）。中国語の文章品質はここでは評価しておらず、モデルカードを比較して自分で試してください。Yi-34Bはキャラクターの声と感情の深さを優先するユーザーに最適です。Qwen3 8Bは標準的なゲーミングGPUの実用的な選択肢です。',
         ],
-        comparisonTable: {
-          columns: ['モデル', 'VRAM / RAM', '最適な用途'],
-          rows: [
-            { 'モデル': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': 'RAM ~20GB', '最適な用途': 'Qwenで最大の密モデル' },
-            { 'モデル': 'Yi-34B Q4_K_M', 'VRAM / RAM': 'RAM 21GB', '最適な用途': '感情的深度、キャラクターの声' },
-            { 'モデル': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': 'VRAM 9.5GB', '最適な用途': '品質と速度のバランス' },
-            { 'モデル': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': 'VRAM 5.5GB', '最適な用途': 'RTX 3060、8GB VRAMカード' },
-            { 'モデル': 'ChatGLM3-6B', 'VRAM / RAM': 'VRAM 4.5GB', '最適な用途': '最速推論、限られたコンテキスト(8K)' },
-          ],
-        },
+        columns: ['モデル', 'VRAM / RAM', '最適な用途'],
+        rows: [
+          { 'モデル': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': 'RAM ~20GB', '最適な用途': 'Qwen3で最大の密モデル' },
+          { 'モデル': 'Yi-34B Q4_K_M', 'VRAM / RAM': 'RAM 21GB', '最適な用途': '感情的深度、キャラクターの声' },
+          { 'モデル': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': 'VRAM 9.5GB', '最適な用途': '品質と速度のバランス' },
+          { 'モデル': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': 'VRAM 5.5GB', '最適な用途': 'RTX 3060、8GB VRAMカード' },
+          { 'モデル': 'ChatGLM3-6B', 'VRAM / RAM': 'VRAM 4.5GB', '最適な用途': '最小のモデル、限られたコンテキスト(8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ja.webp',
         imageCaption: '中国語ロールプレイ向けベストモデル -- ハードウェア階層と用途',
       },
@@ -919,13 +911,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
           {
             q: 'Qwen3 8Bは中国語の長いロールプレイセッションを処理できますか？',
-            a: 'はい。Qwen3 8Bはネイティブで長いコンテキストをサポートしていますが、Ollamaのデフォルトのコンテキストウィンドウはずっと小さく、引き上げる必要があります（Ollamaのドキュメントを参照）。長いセッションには、SillyTavernのAPI設定でコンテキストウィンドウを増やし、10K+トークン以上の一貫性向上のためQwen3-14B以上を使用してください。',
+            a: 'はい。Qwen3 8Bはネイティブで長いコンテキストをサポートしていますが、Ollamaのデフォルトのコンテキストウィンドウはずっと小さく、引き上げる必要があります（Ollamaのドキュメントを参照）。長いセッションには、コンテキストウィンドウはOllama側で増やし（<code>PARAMETER num_ctx</code>を指定したModelfile。OpenAI互換エンドポイントではSillyTavernから設定できません）、10K+トークン以上の一貫性向上のためQwen3-14B以上を使用してください。',
           },
           {
             q: 'なぜモデルが中国語と英語が混在した出力をするのですか？',
@@ -933,7 +925,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '繁体字中国語は使えますか？',
-            a: 'はい。システムプロンプトで简体中文を繁體中文に置き換えてください。Qwen3は繁体字中国語を適切に処理します。Yi-34Bも繁体字中国語をサポートしていますが、簡体字よりも一貫性がやや低いです。',
+            a: 'はい。システムプロンプトで简体中文を繁體中文に置き換えてください。Qwen3は繁体字中国語を適切に処理します。Yi-34Bは、実際に使う前に自分のキャラクターカードで繁体字の出力を確認してください。',
           },
         ],
       },
@@ -945,7 +937,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'SillyTavernで中国語ロールプレイに最適なモデル：Qwen3-32Bは大容量メモリ向け、Yi-34Bはキャラクター深度。キャラクターカードのエンコードとOllama APIブリッジ。',
       url: 'https://www.promptquorum.com/ja/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'ja',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -982,9 +974,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'SillyTavern本地中文角色扮演完整配置指南：Qwen3-32B适合大内存设备，Yi-34B角色情感层次最丰富，ChatGLM3-6B速度最快（8 GB显存可运行）。角色卡UTF-8中文编码设置与Ollama API桥接步骤详解，助您搭建流畅的中文本地角色扮演环境。',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-zh.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: '使用本地 LLM 在 SillyTavern 进行中文角色扮演的用户',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -1055,7 +1047,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M：Qwen3 中最大的稠密模型，约 20 GB',
-          'Yi-34B Q4_K_M：最佳角色深度，21 GB 内存',
+          'Yi-34B Q4_K_M：常用于塑造角色声音，21 GB 内存',
           'Qwen3 8B Q4_K_M：8GB 显存首选',
           'SillyTavern → API 类型：OpenAI 兼容 → URL：http://127.0.0.1:11434/v1',
           '角色卡：直接粘贴中文文本，保存为 UTF-8',
@@ -1068,16 +1060,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '四款模型覆盖主要硬件档次。Qwen3-32B 是 Qwen3 中最大的稠密模型，Q4_K_M 约需 20 GB（大显存显卡或统一内存足够的 Mac）；其中文散文质量此处未做评分，建议对比模型卡片并自行测试。Yi-34B 适合重视角色声音和情感层次的用户。Qwen3 8B 是标准游戏显卡的实用之选。',
         ],
-        comparisonTable: {
-          columns: ['模型', '显存 / 内存', '最适场景'],
-          rows: [
-            { '模型': 'Qwen3-32B Q4_K_M', '显存 / 内存': '~20 GB 内存', '最适场景': 'Qwen3 中最大的稠密模型' },
-            { '模型': 'Yi-34B Q4_K_M', '显存 / 内存': '21 GB 内存', '最适场景': '情感深度，角色声音' },
-            { '模型': 'Qwen3-14B Q4_K_M', '显存 / 内存': '9.5 GB 显存', '最适场景': '质量与速度的平衡' },
-            { '模型': 'Qwen3 8B Q4_K_M', '显存 / 内存': '5.5 GB 显存', '最适场景': 'RTX 3060，8GB 显存显卡' },
-            { '模型': 'ChatGLM3-6B', '显存 / 内存': '4.5 GB 显存', '最适场景': '速度最快，上下文有限（8K）' },
-          ],
-        },
+        columns: ['模型', '显存 / 内存', '最适场景'],
+        rows: [
+          { '模型': 'Qwen3-32B Q4_K_M', '显存 / 内存': '~20 GB 内存', '最适场景': 'Qwen3 中最大的稠密模型' },
+          { '模型': 'Yi-34B Q4_K_M', '显存 / 内存': '21 GB 内存', '最适场景': '情感深度，角色声音' },
+          { '模型': 'Qwen3-14B Q4_K_M', '显存 / 内存': '9.5 GB 显存', '最适场景': '质量与速度的平衡' },
+          { '模型': 'Qwen3 8B Q4_K_M', '显存 / 内存': '5.5 GB 显存', '最适场景': 'RTX 3060，8GB 显存显卡' },
+          { '模型': 'ChatGLM3-6B', '显存 / 内存': '4.5 GB 显存', '最适场景': '体量最小，上下文有限（8K）' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-zh.webp',
         imageCaption: '中文角色扮演最佳模型 -- 硬件档位与使用场景',
       },
@@ -1138,17 +1128,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: '常见问题',
         faqs: [
           {
             q: 'Qwen3 8B 能处理长篇中文角色扮演吗？',
-            a: '可以。Qwen3 8B 原生支持长上下文，但 Ollama 默认的上下文窗口要小得多，需要手动调大（参见 Ollama 文档）。长篇对话可在 SillyTavern API 设置中增大上下文窗口，10K+ token 的一致性建议升级到 Qwen3-14B 或更高。',
+            a: '可以。Qwen3 8B 原生支持长上下文，但 Ollama 默认的上下文窗口要小得多，需要手动调大（参见 Ollama 文档）。长篇对话需在 Ollama 端增大上下文窗口（在 Modelfile 中设置 <code>PARAMETER num_ctx</code>，OpenAI 兼容接口无法从 SillyTavern 设置），10K+ token 的一致性建议升级到 Qwen3-14B 或更高。',
           },
           {
             q: 'SillyTavern 支持中文角色名和描述吗？',
-            a: '支持。SillyTavern 将所有角色数据存储为 UTF-8 JSON，姓名、描述、开场白、示例对话均可用中文书写。界面无需插件即可正确显示中文字符。',
+            a: '支持。SillyTavern 以 UTF-8 文本保存角色数据（通常嵌入 PNG 角色卡中，也可导入和导出 JSON），姓名、描述、开场白、示例对话均可用中文书写。界面无需插件即可正确显示中文字符。',
           },
           {
             q: '为什么模型输出中英文混杂？',
@@ -1156,15 +1146,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '能用繁体中文吗？',
-            a: '可以。将系统提示词中的 简体中文 替换为 繁體中文。Qwen3 对繁体中文支持良好。Yi-34B 也支持繁体中文，但一致性略低于简体。ChatGLM3 主要在简体中文上训练，不推荐用于繁体中文场景。',
+            a: '可以。将系统提示词中的 简体中文 替换为 繁體中文。Qwen3 对繁体中文支持良好。使用 Yi-34B 或 ChatGLM3 时，请先用自己的角色卡测试繁体输出。',
           },
           {
             q: '在 Mac 上能用吗？',
-            a: '可以。Apple Silicon 上的 Ollama 通过 Metal 后端运行 Qwen3 8B 和 14B。Qwen3-32B Q4_K_M 权重约需 20 GB，另需为上下文预留空间，因此 32 GB 及以上统一内存的 Mac 是比较实用的起点。运行 `ollama pull qwen3:32b`，SillyTavern 连接方式相同。',
+            a: '可以。Apple Silicon 上的 Ollama 通过 Metal 后端运行 Qwen3 8B 和 14B。Qwen3-32B Q4_K_M 权重约需 20 GB，另需为上下文预留空间，因此 32 GB 及以上统一内存的 Mac 是比较实用的起点。运行 <code>ollama pull qwen3:32b</code>，SillyTavern 连接方式相同。',
           },
           {
             q: '模型中文角色扮演效果怎么评估？',
-            a: '重点看三点：(1) 是否坚持用中文回复而不夹杂英文；(2) 是否保持角色一致性，不出现 OOC（出戏）；(3) 用词是否符合设定语境（古风/现代/科幻）。Qwen3 系列与 Yi-34B 在这三点上的表现因模型和设置而异，建议用自己的角色卡对比测试；Yi-34B 在情感表达上有优势。',
+            a: '重点看三点：(1) 是否坚持用中文回复而不夹杂英文；(2) 是否保持角色一致性，不出现 OOC（出戏）；(3) 用词是否符合设定语境（古风/现代/科幻）。Qwen3 系列与 Yi-34B 在这三点上的表现因模型和设置而异，建议用自己的角色卡对比测试。',
           },
         ],
       },
@@ -1183,7 +1173,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'SillyTavern 中文角色扮演最佳本地模型：Qwen3-32B 适合大内存设备，Yi-34B 角色深度突出。角色卡中文设置与 Ollama API 桥接。',
       url: 'https://www.promptquorum.com/zh/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'zh',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1212,7 +1202,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         {
           '@type': 'Question',
           name: 'SillyTavern 支持中文角色名和描述吗？',
-          acceptedAnswer: { '@type': 'Answer', text: '支持。SillyTavern 将所有角色数据存储为 UTF-8 JSON，姓名、描述、开场白、示例对话均可用中文书写，无需插件。' },
+          acceptedAnswer: { '@type': 'Answer', text: '支持。SillyTavern 以 UTF-8 文本保存角色数据（通常嵌入 PNG 角色卡中，也可导入和导出 JSON），姓名、描述、开场白、示例对话均可用中文书写，无需插件。' },
         },
       ],
     },
@@ -1226,9 +1216,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Melhores modelos locais para roleplay em chinês no SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Configuração de cartões UTF-8 e ponte API com Ollama.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-pt.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Usuários de língua chinesa configurando SillyTavern com LLMs locais para roleplay',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -1305,7 +1295,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M: maior modelo denso do Qwen3, cerca de 20 GB',
-          'Yi-34B Q4_K_M: melhor profundidade de personagem, 21 GB de RAM',
+          'Yi-34B Q4_K_M: popular pela voz de personagem, 21 GB de RAM',
           'Qwen3 8B Q4_K_M: melhor para 8 GB de VRAM',
           'SillyTavern → Tipo de API: compatível com OpenAI → URL: http://127.0.0.1:11434/v1',
           'Cartões de personagem: cole o texto em chinês diretamente, salve como UTF-8',
@@ -1318,16 +1308,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Quatro modelos cobrem os principais níveis de hardware. Qwen3-32B é o maior modelo denso do Qwen3 e precisa de cerca de 20 GB em Q4_K_M (GPU ou Mac com memória unificada suficiente); a qualidade da sua prosa em chinês não é avaliada aqui, então compare os model cards e teste você mesmo. Yi-34B é a segunda opção para usuários que priorizam a voz e a profundidade emocional dos personagens. Qwen3 8B é a escolha prática para qualquer GPU de gaming padrão.',
         ],
-        comparisonTable: {
-          columns: ['Modelo', 'VRAM / RAM', 'Melhor para'],
-          rows: [
-            { 'Modelo': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Melhor para': 'Maior modelo denso do Qwen3' },
-            { 'Modelo': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Melhor para': 'Profundidade emocional, voz de personagem' },
-            { 'Modelo': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9,5 GB VRAM', 'Melhor para': 'Equilíbrio qualidade + velocidade' },
-            { 'Modelo': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5,5 GB VRAM', 'Melhor para': 'RTX 3060, GPUs de 8 GB VRAM' },
-            { 'Modelo': 'ChatGLM3-6B', 'VRAM / RAM': '4,5 GB VRAM', 'Melhor para': 'Mais rápido, contexto limitado (8K)' },
-          ],
-        },
+        columns: ['Modelo', 'VRAM / RAM', 'Melhor para'],
+        rows: [
+          { 'Modelo': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Melhor para': 'Maior modelo denso do Qwen3' },
+          { 'Modelo': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Melhor para': 'Profundidade emocional, voz de personagem' },
+          { 'Modelo': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9,5 GB VRAM', 'Melhor para': 'Equilíbrio qualidade + velocidade' },
+          { 'Modelo': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5,5 GB VRAM', 'Melhor para': 'RTX 3060, GPUs de 8 GB VRAM' },
+          { 'Modelo': 'ChatGLM3-6B', 'VRAM / RAM': '4,5 GB VRAM', 'Melhor para': 'O menor, contexto limitado (8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-pt.webp',
         imageCaption: 'Melhores Modelos para Roleplay em Chinês -- Nível de hardware e caso de uso',
       },
@@ -1388,21 +1376,21 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
           {
             q: 'Qwen3 8B consegue lidar com sessões longas de roleplay em chinês?',
-            a: 'Sim. O Qwen3 8B suporta contexto longo nativamente, mas a janela de contexto padrão do Ollama é bem menor e precisa ser aumentada (veja a documentação do Ollama). Para sessões longas com lore extenso ou histórico de diálogo, aumente a janela de contexto nas configurações de API do SillyTavern e use Qwen3-14B ou superior para melhor coerência com 10K+ tokens.',
+            a: 'Sim. O Qwen3 8B suporta contexto longo nativamente, mas a janela de contexto padrão do Ollama é bem menor e precisa ser aumentada (veja a documentação do Ollama). Para sessões longas com lore extenso ou histórico de diálogo, aumente-a no próprio Ollama (um Modelfile com <code>PARAMETER num_ctx</code>), pois o endpoint compatível com OpenAI não permite defini-la pelo SillyTavern, e use Qwen3-14B ou superior para melhor coerência com 10K+ tokens.',
           },
           {
             q: 'SillyTavern suporta nomes e descrições de personagens em chinês?',
-            a: 'Sim. SillyTavern armazena todos os dados de personagem como JSON UTF-8. Você pode escrever nomes, descrições, mensagens de boas-vindas e diálogos de exemplo inteiramente em chinês. A interface renderiza os caracteres chineses corretamente sem nenhum plugin.',
+            a: 'Sim. O SillyTavern guarda os dados de personagem como texto UTF-8, geralmente embutido em um cartão PNG, e também importa e exporta JSON. Você pode escrever nomes, descrições, mensagens de boas-vindas e diálogos de exemplo inteiramente em chinês. A interface renderiza os caracteres chineses corretamente sem nenhum plugin.',
           },
           {
             q: 'Yi-34B é melhor que Qwen3-14B para roleplay em chinês?',
-            a: 'Yi-34B produz respostas de personagem mais expressivas e emocionalmente variadas, especialmente para cenas complexas ou literárias. Qwen3-14B costuma ser mais rápido e requer menos RAM. Para imersão pura no roleplay, Yi-34B vence; para velocidade e menores requisitos de hardware, Qwen3-14B é a melhor escolha.',
+            a: 'Não há um vencedor comprovado. O Yi-34B costuma ser escolhido pela voz de personagem, mas é mais antigo e exige mais memória. O Qwen3-14B exige menos memória e costuma ser mais rápido. Teste os dois com seus próprios cartões de personagem.',
           },
           {
             q: 'Por que o modelo está produzindo chinês e inglês misturados?',
@@ -1410,11 +1398,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Posso usar chinês tradicional em vez de simplificado?',
-            a: 'Sim. Substitua 简体中文 por 繁體中文 no system prompt. Qwen3 gerencia bem o chinês tradicional. Yi-34B também suporta chinês tradicional, mas com consistência ligeiramente inferior ao simplificado. ChatGLM3 foi treinado principalmente em chinês simplificado e não é recomendado para uso em chinês tradicional.',
+            a: 'Sim. Substitua 简体中文 por 繁體中文 no system prompt. Qwen3 gerencia bem o chinês tradicional. Com Yi-34B e ChatGLM3, teste a saída em caracteres tradicionais com seus próprios cartões antes de confiar nela.',
           },
           {
             q: 'Funciona no Mac?',
-            a: 'Sim. Ollama no Apple Silicon executa Qwen3 8B e 14B via Metal (backend MLX). O Qwen3-32B Q4_K_M precisa de cerca de 20 GB para os pesos, mais folga para o contexto; por isso, um Mac com 32 GB ou mais de memória unificada é um ponto de partida prático. Execute `ollama pull qwen3:32b` e conecte o SillyTavern da mesma forma.',
+            a: 'Sim. Ollama no Apple Silicon executa Qwen3 8B e 14B via Metal. O Qwen3-32B Q4_K_M precisa de cerca de 20 GB para os pesos, mais folga para o contexto; por isso, um Mac com 32 GB ou mais de memória unificada é um ponto de partida prático. Execute <code>ollama pull qwen3:32b</code> e conecte o SillyTavern da mesma forma.',
           },
         ],
       },
@@ -1426,7 +1414,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'Melhores modelos para roleplay em chinês no SillyTavern: Qwen3-32B para máquinas com muita memória, Yi-34B para profundidade de personagem, ChatGLM para velocidade. Codificação de cartões e ponte API para Ollama.',
       url: 'https://www.promptquorum.com/pt/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'pt-BR',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1469,9 +1457,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Mejores modelos locales para roleplay en chino en SillyTavern 2026: Qwen3-32B, Yi-34B, ChatGLM. Configuración de tarjetas UTF-8 y puente API con Ollama.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-es.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios de habla china que configuran SillyTavern con LLMs locales para roleplay',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -1548,7 +1536,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M: el modelo denso más grande de Qwen3, unos 20 GB',
-          'Yi-34B Q4_K_M: mejor profundidad de personaje, 21 GB RAM',
+          'Yi-34B Q4_K_M: popular por la voz de personaje, 21 GB RAM',
           'Qwen3 8B Q4_K_M: mejor para 8 GB VRAM',
           'SillyTavern → Tipo API: compatible con OpenAI → URL: http://127.0.0.1:11434/v1',
           'Tarjetas de personaje: pega el texto en chino directamente, guarda como UTF-8',
@@ -1561,16 +1549,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Cuatro modelos cubren los niveles de hardware principales. Qwen3-32B es el modelo denso más grande de Qwen3 y necesita unos 20 GB en Q4_K_M (GPU o Mac con suficiente memoria unificada); la calidad de su prosa en chino no se evalúa aquí, así que compara las model cards y pruébalo tú mismo. Yi-34B es la segunda opción para usuarios que priorizan la voz y la profundidad emocional de los personajes. Qwen3 8B es la opción práctica para cualquier GPU de gaming estándar.',
         ],
-        comparisonTable: {
-          columns: ['Modelo', 'VRAM / RAM', 'Mejor para'],
-          rows: [
-            { 'Modelo': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Mejor para': 'El modelo denso más grande de Qwen3' },
-            { 'Modelo': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Mejor para': 'Profundidad emocional, voz de personaje' },
-            { 'Modelo': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', 'Mejor para': 'Equilibrio calidad + velocidad' },
-            { 'Modelo': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', 'Mejor para': 'RTX 3060, GPUs de 8 GB VRAM' },
-            { 'Modelo': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', 'Mejor para': 'Más rápido, contexto limitado (8K)' },
-          ],
-        },
+        columns: ['Modelo', 'VRAM / RAM', 'Mejor para'],
+        rows: [
+          { 'Modelo': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'Mejor para': 'El modelo denso más grande de Qwen3' },
+          { 'Modelo': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'Mejor para': 'Profundidad emocional, voz de personaje' },
+          { 'Modelo': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', 'Mejor para': 'Equilibrio calidad + velocidad' },
+          { 'Modelo': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', 'Mejor para': 'RTX 3060, GPUs de 8 GB VRAM' },
+          { 'Modelo': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', 'Mejor para': 'El más pequeño, contexto limitado (8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-es.webp',
         imageCaption: 'Mejores Modelos para Roleplay en Chino -- Nivel de hardware y caso de uso',
       },
@@ -1631,21 +1617,21 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
           {
             q: '¿Qwen3 8B puede manejar sesiones largas de roleplay en chino?',
-            a: 'Sí. Qwen3 8B admite contexto largo de forma nativa, pero la ventana de contexto predeterminada de Ollama es mucho menor y hay que aumentarla (consulta la documentación de Ollama). Para sesiones largas con lore extenso o historial de diálogo, aumenta la ventana de contexto en los ajustes de API de SillyTavern y usa Qwen3-14B o superior para mejor coherencia con 10K+ tokens.',
+            a: 'Sí. Qwen3 8B admite contexto largo de forma nativa, pero la ventana de contexto predeterminada de Ollama es mucho menor y hay que aumentarla (consulta la documentación de Ollama). Para sesiones largas con lore extenso o historial de diálogo, auméntala en el propio Ollama (un Modelfile con <code>PARAMETER num_ctx</code>), ya que el endpoint compatible con OpenAI no permite fijarla desde SillyTavern, y usa Qwen3-14B o superior para mejor coherencia con 10K+ tokens.',
           },
           {
             q: '¿SillyTavern admite nombres y descripciones de personajes en chino?',
-            a: 'Sí. SillyTavern almacena todos los datos de personajes como JSON UTF-8. Puedes escribir nombres, descripciones, mensajes de bienvenida y diálogos de ejemplo completamente en chino. La interfaz muestra los caracteres chinos correctamente sin ningún plugin.',
+            a: 'Sí. SillyTavern guarda los datos de personajes como texto UTF-8, normalmente incrustado en una tarjeta PNG, y también importa y exporta JSON. Puedes escribir nombres, descripciones, mensajes de bienvenida y diálogos de ejemplo completamente en chino. La interfaz muestra los caracteres chinos correctamente sin ningún plugin.',
           },
           {
             q: '¿Es Yi-34B mejor que Qwen3-14B para roleplay en chino?',
-            a: 'Yi-34B produce respuestas de personaje más expresivas y emocionalmente variadas, especialmente para escenas complejas o literarias. Qwen3-14B suele ser más rápido y requiere menos RAM. Para inmersión pura en el roleplay, gana Yi-34B; para velocidad y menores requisitos de hardware, Qwen3-14B es la mejor opción.',
+            a: 'No hay un ganador demostrado. Yi-34B suele elegirse por la voz de personaje, pero es más antiguo y necesita más memoria. Qwen3-14B necesita menos memoria y suele ser más rápido. Prueba ambos con tus propias tarjetas de personaje.',
           },
           {
             q: '¿Por qué el modelo produce chino y inglés mezclados?',
@@ -1653,11 +1639,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Puedo usar chino tradicional en lugar de simplificado?',
-            a: 'Sí. Reemplaza 简体中文 por 繁體中文 en el system prompt. Qwen3 maneja bien el chino tradicional. Yi-34B también admite chino tradicional pero con una consistencia ligeramente inferior al simplificado. ChatGLM3 fue entrenado principalmente con chino simplificado y no se recomienda para uso en chino tradicional.',
+            a: 'Sí. Reemplaza 简体中文 por 繁體中文 en el system prompt. Qwen3 maneja bien el chino tradicional. Con Yi-34B y ChatGLM3, prueba la salida en caracteres tradicionales con tus propias tarjetas antes de fiarte.',
           },
           {
             q: '¿Funciona en Mac?',
-            a: 'Sí. Ollama en Apple Silicon ejecuta Qwen3 8B y 14B a través de Metal (backend MLX). Qwen3-32B Q4_K_M necesita unos 20 GB para los pesos más margen para el contexto, así que un Mac con 32 GB o más de memoria unificada es un punto de partida práctico. Ejecuta `ollama pull qwen3:32b` y conecta SillyTavern de la misma manera.',
+            a: 'Sí. Ollama en Apple Silicon ejecuta Qwen3 8B y 14B a través de Metal. Qwen3-32B Q4_K_M necesita unos 20 GB para los pesos más margen para el contexto, así que un Mac con 32 GB o más de memoria unificada es un punto de partida práctico. Ejecuta <code>ollama pull qwen3:32b</code> y conecta SillyTavern de la misma manera.',
           },
         ],
       },
@@ -1669,7 +1655,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'Mejores modelos para roleplay en chino en SillyTavern: Qwen3-32B para equipos con mucha memoria, Yi-34B para profundidad de personaje, ChatGLM para velocidad. Codificación de tarjetas y puente API a Ollama.',
       url: 'https://www.promptquorum.com/es/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'es',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1712,9 +1698,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: '⁨Qwen3-32B Q4⁩_⁨K⁩_⁨M⁩ يحتاج حوالي 20 GB وهو خيار قوي للعب الأدوار الصيني في ⁨SillyTavern. Yi-34B⁩ لـ ⁨21 GB RAM⁩، ⁨Qwen3 8B⁩ لـ ⁨8 GB VRAM⁩ عبر ⁨Ollama⁩.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ar.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'المستخدمون العرب الذين يضبطون SillyTavern مع نماذج لغة محلية للعب الأدوار باللغة الصينية',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -1761,7 +1747,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M: أكبر نموذج كثيف في Qwen3، حوالي 20 GB',
-          'Yi-34B Q4_K_M: أفضل عمق شخصية، 21 GB RAM',
+          'Yi-34B Q4_K_M: شائع لصوت الشخصيات، 21 GB RAM',
           'Qwen3 8B Q4_K_M: الأفضل لـ 8 GB VRAM',
           'SillyTavern ← نوع API: متوافق مع OpenAI ← URL: http://127.0.0.1:11434/v1',
           'بطاقات الشخصية: الصق النص الصيني مباشرةً، احفظ بـ UTF-8',
@@ -1774,16 +1760,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'يغطي أربعة نماذج مستويات الأجهزة الرئيسية. Qwen3-32B هو أكبر نموذج كثيف في Qwen3 ويحتاج حوالي 20 GB بصيغة Q4_K_M (بطاقة GPU أو Mac بذاكرة موحدة كافية)؛ جودة نثره الصيني غير مقيّمة هنا، لذا قارن بطاقات النماذج وجرّبه بنفسك. Yi-34B هو الخيار الثاني للمستخدمين الذين يُعطون الأولوية لصوت الشخصية وعمقها العاطفي. Qwen3 8B هو الخيار العملي لأي بطاقة GPU للألعاب.',
         ],
-        comparisonTable: {
-          columns: ['النموذج', 'VRAM / RAM', 'الأفضل لـ'],
-          rows: [
-            { 'النموذج': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'الأفضل لـ': 'أكبر نموذج كثيف في Qwen3' },
-            { 'النموذج': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'الأفضل لـ': 'العمق العاطفي، صوت الشخصية' },
-            { 'النموذج': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', 'الأفضل لـ': 'توازن جودة + سرعة' },
-            { 'النموذج': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', 'الأفضل لـ': 'RTX 3060، GPU بـ 8 GB VRAM' },
-            { 'النموذج': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', 'الأفضل لـ': 'أسرع، سياق محدود (8K)' },
-          ],
-        },
+        columns: ['النموذج', 'VRAM / RAM', 'الأفضل لـ'],
+        rows: [
+          { 'النموذج': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', 'الأفضل لـ': 'أكبر نموذج كثيف في Qwen3' },
+          { 'النموذج': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', 'الأفضل لـ': 'العمق العاطفي، صوت الشخصية' },
+          { 'النموذج': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', 'الأفضل لـ': 'توازن جودة + سرعة' },
+          { 'النموذج': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', 'الأفضل لـ': 'RTX 3060، GPU بـ 8 GB VRAM' },
+          { 'النموذج': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', 'الأفضل لـ': 'الأصغر، سياق محدود (8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ar.webp',
         imageCaption: 'أفضل النماذج لتمثيل الأدوار بالصينية -- مستوى الجهاز وحالة الاستخدام',
       },
@@ -1844,21 +1828,21 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
           {
             q: 'هل يستطيع Qwen3 8B التعامل مع جلسات لعب أدوار طويلة باللغة الصينية؟',
-            a: 'نعم. يدعم Qwen3 8B سياقًا طويلًا أصلًا، لكن نافذة السياق الافتراضية في Ollama أصغر بكثير وتجب زيادتها (راجع وثائق Ollama). للجلسات الطويلة التي تحتوي على لور موسّع أو سجل حوار طويل، وسّع نافذة السياق في إعدادات API في SillyTavern واستخدم Qwen3-14B أو أعلى لاتساق أفضل مع 10K+ رمز.',
+            a: 'نعم. يدعم Qwen3 8B سياقًا طويلًا أصلًا، لكن نافذة السياق الافتراضية في Ollama أصغر بكثير وتجب زيادتها (راجع وثائق Ollama). للجلسات الطويلة التي تحتوي على لور موسّع أو سجل حوار طويل، وسّع نافذة السياق في Ollama نفسه (ملف Modelfile يحتوي على <code>PARAMETER num_ctx</code>)، لأن واجهة OpenAI المتوافقة لا تتيح ضبطها من SillyTavern، واستخدم Qwen3-14B أو أعلى لاتساق أفضل مع 10K+ رمز.',
           },
           {
             q: 'هل يدعم SillyTavern أسماء ووصف الشخصيات بالصينية؟',
-            a: 'نعم. يخزّن SillyTavern جميع بيانات الشخصيات كـ JSON بترميز UTF-8. يمكنك كتابة الأسماء والأوصاف ورسائل الترحيب وحوارات الأمثلة بالصينية بالكامل. تعرض الواجهة الحروف الصينية بشكل صحيح دون أي مكوّن إضافي.',
+            a: 'نعم. يحفظ SillyTavern بيانات الشخصيات نصًا بترميز UTF-8، مضمّنًا عادةً في بطاقة PNG، ويمكنه أيضًا استيراد JSON وتصديره. يمكنك كتابة الأسماء والأوصاف ورسائل الترحيب وحوارات الأمثلة بالصينية بالكامل. تعرض الواجهة الحروف الصينية بشكل صحيح دون أي مكوّن إضافي.',
           },
           {
             q: 'هل Yi-34B أفضل من Qwen3-14B للعب الأدوار بالصينية؟',
-            a: 'يُنتج Yi-34B استجابات شخصية أكثر تعبيرًا وتنوعًا عاطفيًا، خاصةً للمشاهد المعقدة أو الأدبية. Qwen3-14B عادةً أسرع ويتطلب ذاكرة RAM أقل. للانغماس الكامل في اللعب، يفوز Yi-34B؛ للسرعة ومتطلبات الأجهزة الأقل، Qwen3-14B هو الخيار الأفضل.',
+            a: 'لا يوجد فائز مثبت. يُختار Yi-34B غالبًا لصوت الشخصية، لكنه أقدم ويحتاج ذاكرة أكبر. أما Qwen3-14B فيحتاج ذاكرة أقل وهو أسرع عادةً. جرّب الاثنين مع بطاقات شخصياتك.',
           },
           {
             q: 'لماذا ينتج النموذج خليطًا من الصينية والإنجليزية؟',
@@ -1866,11 +1850,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام الصينية التقليدية بدلًا من المبسطة؟',
-            a: 'نعم. استبدل 简体中文 بـ 繁體中文 في موجّه النظام. يتعامل Qwen3 مع الصينية التقليدية بشكل جيد. يدعم Yi-34B أيضًا الصينية التقليدية لكن باتساق أقل قليلًا من المبسطة. دُرِّب ChatGLM3 أساسًا على الصينية المبسطة ولا يُنصح به للاستخدام بالصينية التقليدية.',
+            a: 'نعم. استبدل 简体中文 بـ 繁體中文 في موجّه النظام. يتعامل Qwen3 مع الصينية التقليدية بشكل جيد. مع Yi-34B وChatGLM3، اختبر مخرجات الأحرف التقليدية على بطاقاتك قبل الاعتماد عليها.',
           },
           {
             q: 'هل يعمل على Mac؟',
-            a: 'نعم. Ollama على Apple Silicon يشغّل Qwen3 8B و 14B عبر Metal (واجهة MLX الخلفية). يحتاج Qwen3-32B Q4_K_M حوالي 20 GB للأوزان مع هامش للسياق، لذا فإن Mac بذاكرة موحدة 32 GB أو أكثر نقطة بداية عملية. نفّذ `ollama pull qwen3:32b` وصل SillyTavern بنفس الطريقة.',
+            a: 'نعم. Ollama على Apple Silicon يشغّل Qwen3 8B و 14B عبر Metal. يحتاج Qwen3-32B Q4_K_M حوالي 20 GB للأوزان مع هامش للسياق، لذا فإن Mac بذاكرة موحدة 32 GB أو أكثر نقطة بداية عملية. نفّذ <code>ollama pull qwen3:32b</code> وصل SillyTavern بنفس الطريقة.',
           },
         ],
       },
@@ -1882,7 +1866,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'أفضل النماذج للعب الأدوار بالصينية في SillyTavern: Qwen3-32B للأجهزة ذات الذاكرة الكبيرة، Yi-34B لعمق الشخصية، ChatGLM للسرعة. ترميز البطاقات وجسر API إلى Ollama.',
       url: 'https://www.promptquorum.com/ar/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'ar',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1925,9 +1909,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'SillyTavern에서 중국어 롤플레이를 위한 최고의 로컬 모델 2026: Qwen3-32B, Yi-34B, ChatGLM. UTF-8 캐릭터 카드 설정 및 Ollama API 브릿지 구성법.',
     heroImage: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ko.webp',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-12',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-26',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     audience: 'SillyTavern과 로컬 LLM으로 중국어 롤플레이를 설정하는 한국어 사용자',
     parentArticle: '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay',
@@ -1981,7 +1965,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         isTldr: true,
         items: [
           'Qwen3-32B Q4_K_M: Qwen3에서 가장 큰 dense 모델, 약 20 GB',
-          'Yi-34B Q4_K_M: 최고의 캐릭터 깊이, 21 GB RAM 필요',
+          'Yi-34B Q4_K_M: 캐릭터 음성으로 인기, 21 GB RAM 필요',
           'Qwen3 8B Q4_K_M: 8 GB VRAM에 최적',
           'SillyTavern → API 유형: OpenAI 호환 → URL: http://127.0.0.1:11434/v1',
           '캐릭터 카드: 중국어 텍스트를 직접 붙여넣고 UTF-8로 저장',
@@ -1994,16 +1978,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '네 가지 모델이 주요 하드웨어 수준을 커버합니다. Qwen3-32B는 Qwen3에서 가장 큰 dense 모델로 Q4_K_M 기준 약 20 GB가 필요합니다(메모리가 큰 GPU 또는 통합 메모리가 충분한 Mac). 중국어 산문 품질은 여기서 평가하지 않았으므로 모델 카드를 비교하고 직접 테스트해 보십시오. Yi-34B는 캐릭터 음성과 감정적 깊이를 우선시하는 사용자를 위한 두 번째 선택입니다. Qwen3 8B는 일반 게이밍 GPU에 적합한 실용적인 옵션입니다.',
         ],
-        comparisonTable: {
-          columns: ['모델', 'VRAM / RAM', '최적 용도'],
-          rows: [
-            { '모델': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', '최적 용도': 'Qwen3에서 가장 큰 dense 모델' },
-            { '모델': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', '최적 용도': '감정적 깊이, 캐릭터 음성' },
-            { '모델': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', '최적 용도': '품질과 속도의 균형' },
-            { '모델': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', '최적 용도': 'RTX 3060, 8 GB VRAM GPU' },
-            { '모델': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', '최적 용도': '더 빠름, 제한된 컨텍스트 (8K)' },
-          ],
-        },
+        columns: ['모델', 'VRAM / RAM', '최적 용도'],
+        rows: [
+          { '모델': 'Qwen3-32B Q4_K_M', 'VRAM / RAM': '~20 GB', '최적 용도': 'Qwen3에서 가장 큰 dense 모델' },
+          { '모델': 'Yi-34B Q4_K_M', 'VRAM / RAM': '21 GB RAM', '최적 용도': '감정적 깊이, 캐릭터 음성' },
+          { '모델': 'Qwen3-14B Q4_K_M', 'VRAM / RAM': '9.5 GB VRAM', '최적 용도': '품질과 속도의 균형' },
+          { '모델': 'Qwen3 8B Q4_K_M', 'VRAM / RAM': '5.5 GB VRAM', '최적 용도': 'RTX 3060, 8 GB VRAM GPU' },
+          { '모델': 'ChatGLM3-6B', 'VRAM / RAM': '4.5 GB VRAM', '최적 용도': '가장 작음, 제한된 컨텍스트 (8K)' },
+        ],
         image: '/images/sillytavern-chinese-roleplay-setup-model-comparison-hero-ko.webp',
         imageCaption: '중국어 롤플레이를 위한 최고의 모델 -- 하드웨어 등급 및 사용 사례',
       },
@@ -2064,21 +2046,21 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
 - 如有动作描写，用括号标注，如：（她轻轻叹气）`,
         codeLanguage: 'text',
       },
-      faqSection: {
+      faq: {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
           {
             q: 'Qwen3 8B는 긴 중국어 롤플레이 세션을 처리할 수 있습니까?',
-            a: '예. Qwen3 8B는 긴 컨텍스트를 기본적으로 지원하지만 Ollama의 기본 컨텍스트 창은 훨씬 작아 늘려야 합니다(Ollama 문서 참조). 방대한 설정이나 긴 대화 기록이 있는 긴 세션의 경우, SillyTavern의 API 설정에서 컨텍스트 창을 늘리고 10K+ 토큰에서 더 나은 일관성을 위해 Qwen3-14B 이상을 사용하십시오.',
+            a: '예. Qwen3 8B는 긴 컨텍스트를 기본적으로 지원하지만 Ollama의 기본 컨텍스트 창은 훨씬 작아 늘려야 합니다(Ollama 문서 참조). 방대한 설정이나 긴 대화 기록이 있는 긴 세션의 경우, 컨텍스트 창은 Ollama에서 직접 늘리고(<code>PARAMETER num_ctx</code>를 넣은 Modelfile, OpenAI 호환 엔드포인트로는 SillyTavern에서 설정할 수 없음) 10K+ 토큰에서 더 나은 일관성을 위해 Qwen3-14B 이상을 사용하십시오.',
           },
           {
             q: 'SillyTavern은 중국어 캐릭터 이름과 설명을 지원합니까?',
-            a: '예. SillyTavern은 모든 캐릭터 데이터를 UTF-8 JSON으로 저장합니다. 이름, 설명, 환영 메시지, 대화 예시를 완전히 중국어로 작성할 수 있습니다. 인터페이스는 별도의 플러그인 없이 중국어 문자를 올바르게 표시합니다.',
+            a: '예. SillyTavern은 캐릭터 데이터를 UTF-8 텍스트로 저장하며, 보통 PNG 카드에 포함되고 JSON 가져오기와 내보내기도 지원합니다. 이름, 설명, 환영 메시지, 대화 예시를 완전히 중국어로 작성할 수 있습니다. 인터페이스는 별도의 플러그인 없이 중국어 문자를 올바르게 표시합니다.',
           },
           {
             q: 'Yi-34B가 중국어 롤플레이에서 Qwen3-14B보다 낫습니까?',
-            a: 'Yi-34B는 특히 복잡하거나 문학적인 장면에서 더 표현적이고 감정적으로 다양한 캐릭터 응답을 생성합니다. Qwen3-14B는 일반적으로 더 빠르고 RAM이 덜 필요합니다. 순수한 롤플레이 몰입감을 위해서는 Yi-34B가 우수하고, 속도와 낮은 하드웨어 요구 사항을 위해서는 Qwen3-14B가 최선입니다.',
+            a: '확실히 더 낫다고 입증된 쪽은 없습니다. Yi-34B는 캐릭터 음성 때문에 자주 선택되지만 더 오래된 모델이고 메모리가 더 필요합니다. Qwen3-14B는 메모리가 덜 필요하고 대체로 더 빠릅니다. 직접 만든 캐릭터 카드로 둘 다 시험해 보십시오.',
           },
           {
             q: '모델이 중국어와 영어를 혼합하여 출력하는 이유는 무엇입니까?',
@@ -2086,11 +2068,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '간체 대신 번체 중국어를 사용할 수 있습니까?',
-            a: '예. 시스템 프롬프트에서 简体中文을 繁體中文으로 교체하십시오. Qwen3는 번체 중국어를 잘 처리합니다. Yi-34B도 번체 중국어를 지원하지만 간체보다 일관성이 약간 낮습니다. ChatGLM3는 주로 간체 중국어로 학습되었으므로 번체 사용에는 권장되지 않습니다.',
+            a: '예. 시스템 프롬프트에서 简体中文을 繁體中文으로 교체하십시오. Qwen3는 번체 중국어를 잘 처리합니다. Yi-34B와 ChatGLM3는 사용하기 전에 직접 만든 캐릭터 카드로 번체 출력을 시험해 보십시오.',
           },
           {
             q: 'Mac에서 작동합니까?',
-            a: '예. Apple Silicon의 Ollama는 Metal(MLX 백엔드)을 통해 Qwen3 8B와 14B를 실행합니다. Qwen3-32B Q4_K_M은 가중치에 약 20 GB가 필요하고 컨텍스트용 여유 공간도 필요하므로 통합 메모리 32 GB 이상의 Mac이 현실적인 출발점입니다. `ollama pull qwen3:32b`를 실행하고 동일한 방법으로 SillyTavern을 연결하십시오.',
+            a: '예. Apple Silicon의 Ollama는 Metal을 통해 Qwen3 8B와 14B를 실행합니다. Qwen3-32B Q4_K_M은 가중치에 약 20 GB가 필요하고 컨텍스트용 여유 공간도 필요하므로 통합 메모리 32 GB 이상의 Mac이 현실적인 출발점입니다. <code>ollama pull qwen3:32b</code>를 실행하고 동일한 방법으로 SillyTavern을 연결하십시오.',
           },
         ],
       },
@@ -2110,7 +2092,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'SillyTavern에서 중국어 롤플레이를 위한 최고의 모델: Qwen3-32B는 대용량 메모리용, 캐릭터 깊이를 위한 Yi-34B, 속도를 위한 ChatGLM. 카드 인코딩 및 Ollama로의 API 브릿지.',
       url: 'https://www.promptquorum.com/ko/prompt-bites/sillytavern-chinese-roleplay-setup',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-12',
       inLanguage: 'ko',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
