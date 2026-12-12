@@ -6,13 +6,19 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { starsFor } from '@/lib/power-local-llm/app-facts'
+
+const ST = {
+  en: starsFor('en'), de: starsFor('de'), fr: starsFor('fr'), ja: starsFor('ja'), zh: starsFor('zh'),
+  es: starsFor('es'), pt: starsFor('pt'), ar: starsFor('ar'), ko: starsFor('ko'),
+}
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-en.webp',
@@ -42,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AI is a free, open-source (MIT license) app that runs GGUF language models entirely on your iPhone, iPad, or Android device, with no cloud dependency for chat.** Built by developer Asghar Ghorbani and hosted on [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (over 8,000 stars at review time), it ships with quick-download access to models like Gemma 2, Qwen, Phi, and Danube 3, and can load any other GGUF file you source from Hugging Face. The core app costs nothing; an optional in-app marketplace called PalsHub sells premium assistant presets, but chatting with a downloaded model is free.',
+      `**PocketPal AI is a free, open-source (MIT license) app that runs GGUF language models entirely on your iPhone, iPad, or Android device, with no cloud dependency for chat.** Built by developer Asghar Ghorbani and hosted on [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (over ${ST.en('pocketpal-ai','bare')} stars at review time), it ships with quick-download access to models like Gemma 2, Qwen, Phi, and Danube 3, and can load any other GGUF file you source from Hugging Face. The core app costs nothing; an optional in-app marketplace called PalsHub sells premium assistant presets, but chatting with a downloaded model is free. Hands-free voice conversation and the local API server require PocketPal Plus, an optional one-time purchase in the App Store and Google Play builds, per the project README.`,
     quickAnswerTop: {
       en: {
         question: 'Is PocketPal AI worth installing for private, offline AI chat?',
@@ -53,9 +59,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Available on the [App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) (iPhone/iPad) and [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) (Android).',
           'Ships with one-tap downloads for Gemma 2, Qwen, Phi, and Danube 3, plus support for any custom GGUF file from Hugging Face.',
           'Built by a single developer, Asghar Ghorbani, as a personal open-source project — not a funded company.',
-          'Optional PalsHub marketplace sells premium assistant presets via in-app purchase; the base chat app itself has no paywall.',
+          'Optional paid extras: PalsHub premium presets and PocketPal Plus (a one-time purchase in the store builds for hands-free voice conversation and the local API server); chatting with a downloaded model has no paywall.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -97,12 +103,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Runs GGUF models via llama.cpp entirely on-device — no account, no server round-trip to chat.',
           'Ships with quick-download access to Gemma 2, Qwen, Phi, and Danube 3; any other GGUF model from Hugging Face can be loaded manually.',
           'Available on the App Store (iPhone/iPad) and Google Play (Android); no Mac, Windows, or Linux release.',
-          'The base app has no subscription; an optional PalsHub marketplace sells premium assistant presets via in-app purchase.',
+          'The base app has no subscription; optional paid extras are PalsHub premium presets and PocketPal Plus, a one-time purchase in the store builds for hands-free voice and the local API server.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the public [GitHub repository](https://github.com/a-ghorbani/pocketpal-ai), the project\'s in-repo documentation, and the App Store and Google Play listings, checked in September 2026. PromptQuorum has not conducted independent hands-on benchmarking of PocketPal AI for this review — performance figures below are general local-LLM hardware guidance, not measurements specific to this app.',
+            text: 'This review is based on the public [GitHub repository](https://github.com/a-ghorbani/pocketpal-ai), the project\'s in-repo documentation, and the App Store and Google Play listings. PromptQuorum has not conducted independent hands-on benchmarking of PocketPal AI for this review — performance figures below are general local-LLM hardware guidance, not measurements specific to this app.',
           },
         ],
       },
@@ -120,13 +126,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Built PocketPal AI?',
         content: [
           '**PocketPal AI was created by Asghar Ghorbani, who started it as a personal side project to run small language models on his own phone before open-sourcing it once it attracted outside interest.** Ghorbani wrote about the project\'s origin and motivation in a [Medium post, "PocketPal AI: Tiny LLMs in the Pocket"](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75), describing the goal as putting the power of small language models directly in his pocket.',
-          'The project is maintained in the developer\'s spare time rather than by a funded company or dedicated team — the repository\'s own setup documentation notes this directly, which is worth knowing before expecting enterprise-grade support response times. The GitHub repository ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) has accumulated over 8,000 stars and more than 850 forks at review time, and it continues to receive regular releases covering new model support, UI changes, and feature additions such as internet search integration, chat pinning, and export to Markdown.',
+          `The project is maintained in the developer\'s spare time rather than by a funded company or dedicated team — the repository\'s own setup documentation notes this directly, which is worth knowing before expecting enterprise-grade support response times. The GitHub repository ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) has accumulated over ${ST.en('pocketpal-ai','bare')} stars and more than 1,200 forks at review time, and it continues to receive regular releases covering new model support, UI changes, and feature additions such as internet search integration, chat pinning, and export to Markdown.`,
         ],
         items: [
           'Developer: Asghar Ghorbani (GitHub: [a-ghorbani](https://github.com/a-ghorbani)), working independently rather than as a company.',
           'Started as a personal project to run small language models on-device; open-sourced after gaining public interest.',
           'License: MIT — permissive open source, free to use, fork, and modify.',
-          'Over 8,000 GitHub stars and more than 850 forks at review time, with an active issue tracker and pull request history.',
+          `Over ${ST.en('pocketpal-ai','bare')} GitHub stars and more than 1,200 forks at review time, with an active issue tracker and pull request history.`,
           'Development pace: frequent point releases adding model-runtime updates, new UI features, and expanded language support, maintained on a volunteer basis.',
         ],
       },
@@ -215,13 +221,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'How Much Does PocketPal AI Cost?',
         content: [
-          '**PocketPal AI is free to download and free to use for chatting with a locally downloaded model — there is no subscription, and the source code is public under the MIT license.** The only paid component found in the app is PalsHub, an in-app marketplace where community members can publish and sell premium "Pals" (customizable assistant presets); PalsHub in-app purchases are available on the iOS and Android app depending on region.',
+          '**PocketPal AI is free to download and free to use for chatting with a locally downloaded model — there is no subscription, and the source code is public under the MIT license.** Two optional paid components exist: PalsHub, an in-app marketplace where community members publish and sell premium "Pals" (customizable assistant presets), and PocketPal Plus, a one-time purchase in the App Store and Google Play builds that adds hands-free voice conversation and a local API server (per the [project README](https://github.com/a-ghorbani/pocketpal-ai)). Builds compiled from source and the APK on GitHub Releases include the Plus features without a purchase. PromptQuorum has not tested either purchase.',
           'Because the app and its model-running functionality are open source and free, the only ongoing cost to the user is the storage space and bandwidth needed to download GGUF model files — a 3–4B parameter quantized model is typically a few gigabytes, and larger models are proportionally bigger.',
         ],
         items: [
           '**Base app:** Free, no subscription, MIT-licensed open source.',
           '**Chatting with downloaded models:** Free — no per-message or per-token charge, since inference runs on your own device.',
           '**PalsHub marketplace:** Optional in-app purchases for premium community-made assistant presets; the base chat functionality does not require this.',
+          '**PocketPal Plus:** Optional one-time purchase in the store builds for hands-free voice conversation and the local API server; the base chat functionality does not require it.',
           '**Storage cost:** Not monetary, but real — each downloaded GGUF model consumes device storage, typically several gigabytes per model.',
         ],
       },
@@ -233,6 +240,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals and PalsHub.** "Pals" are customizable assistant presets (system prompt, model, and behavior bundled together); PalsHub is a marketplace where users can share or sell their own Pals.',
+          '**PocketPal Plus.** An optional one-time purchase in the App Store and Google Play builds that adds hands-free voice conversation and a local API server; builds compiled from source and the APK on GitHub Releases include both without a purchase.',
+          '**Voice input and on-device voices.** Dictation uses on-device Whisper speech recognition (whisper.cpp); text-to-speech can use on-device neural voices such as Kokoro, Kitten and Supertonic, or the phone\'s system voices.',
+          '**Local API server.** The loaded model can be served over an OpenAI-compatible HTTP API (/v1/chat/completions); by default only apps on the same device can reach it, and access from other devices or web pages is a separate switch.',
           '**Talents (tool-calling).** The app supports an agent-style flow where a model can invoke defined tools mid-conversation rather than only generating plain text.',
           '**Internet search in chat.** Recent releases let a chat search the web using a user-supplied API key from providers such as Brave, Tavily, or Exa — this is optional and requires the user\'s own key, not a bundled search service.',
           '**Text-to-speech output.** The app can read responses aloud, with support expanding across dozens of languages in recent releases.',
@@ -340,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is PocketPal AI free?',
-            a: 'Yes. PocketPal AI is free to download and free to use for chatting with a downloaded model, and the app is open source under the MIT license. An optional in-app marketplace, PalsHub, sells premium community-made assistant presets, but the core chat functionality has no subscription or paywall.',
+            a: 'Yes, for chat. PocketPal AI is free to download and free to use for chatting with a downloaded model, and the app is open source under the MIT license. Two optional paid extras exist: PalsHub premium presets and PocketPal Plus, a one-time purchase in the store builds that adds hands-free voice conversation and the local API server.',
           },
           {
             q: 'Who developed PocketPal AI?',
@@ -378,7 +388,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Can I run large models like 70B parameter models on PocketPal AI?',
             a: 'No. Phone hardware, including current flagship devices, does not have enough RAM to practically run models at that scale locally. PocketPal AI is built for small and mid-size models (roughly up to 8B parameters); users who need larger models should use a desktop workstation or a cloud API instead.',
           },
-          { q: "What is the latest version of PocketPal AI?", a: "The latest release of PocketPal AI on GitHub is 1.25.1, published on 2 December 2026, according to the [project Releases page](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1) (checked 12 December 2026). PromptQuorum has not tested this version." },
+          { q: "What is the latest version of PocketPal AI?", a: "The latest release of PocketPal AI on GitHub is 1.25.1, published on 2 December 2026, according to the [project Releases page](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1). The most recent code change on the main branch is dated 10 December 2026 (per the [commit history](https://github.com/a-ghorbani/pocketpal-ai/commits/main)). PromptQuorum has not tested this version." },
+          { q: "Is PocketPal AI safe?", a: "PocketPal AI is MIT-licensed and its source code is public, so anyone can inspect what the app does. According to the project README, chats and documents leave the device only through features you turn on, such as web search and page reading, a remote server, or a system voice that the phone runs online; model and voice downloads, PalsHub and purchases, device-compatibility rules and the opt-in benchmark leaderboard use the network but do not attach your chats. PromptQuorum has not audited the app or tested these statements; install it only from its App Store or Google Play listing and read the privacy note in the [README](https://github.com/a-ghorbani/pocketpal-ai)." },
+          { q: "Is PocketPal AI available in German, French, Spanish or Japanese?", a: "According to the project README, the interface is available in 16 languages, and the repository includes translations for German, French, Spanish, Japanese, Korean, Chinese, Portuguese and Arabic, among others. The language a chat answers in depends on the model you load; PromptQuorum has not tested answer quality in languages other than English." },
+          { q: "Does PocketPal AI support voice input and a local API?", a: "Yes, per the README: dictation uses on-device Whisper speech recognition, replies can be read aloud with on-device voices or the phone's system voices, and hands-free voice conversation plus a local OpenAI-compatible API server are part of PocketPal Plus. By default only apps on the same device can reach the API server; access from other devices or web pages is a separate setting, according to the [project's API documentation](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)." },
         ],
       },
       verdict: {
@@ -396,6 +409,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PocketPal AI on the App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — iOS/iPadOS availability.',
           '[PocketPal AI on Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) — Android availability.',
           '["PocketPal AI: Tiny LLMs in the Pocket" by Asghar Ghorbani, Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — project origin and developer motivation.',
+          '[PocketPal AI README](https://github.com/a-ghorbani/pocketpal-ai#readme) — features, PocketPal Plus, privacy note and supported interface languages.',
+          '[PocketPal AI local API server documentation](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — endpoints, authentication and web-app access rules.',
         ],
       },
       relatedReading: {
@@ -419,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/pocketpal-ai-review',
       inLanguage: 'en',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -447,8 +462,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-de.webp',
@@ -478,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AI ist eine kostenlose, quelloffene App (MIT-Lizenz), die GGUF-Sprachmodelle vollständig auf Ihrem iPhone, iPad oder Android-Gerät ausführt — ohne Cloud-Abhängigkeit für den Chat.** Entwickelt von Asghar Ghorbani und auf [GitHub](https://github.com/a-ghorbani/pocketpal-ai) gehostet (zum Zeitpunkt dieser Rezension über 8.000 Sterne), bietet die App den schnellen Download von Modellen wie Gemma 2, Qwen, Phi und Danube 3 sowie die Möglichkeit, jede andere GGUF-Datei von Hugging Face zu laden. Die Kern-App kostet nichts; ein optionaler In-App-Marktplace namens PalsHub verkauft Premium-Assistenten-Presets, aber das Chatten mit einem heruntergeladenen Modell ist kostenlos.',
+      `**PocketPal AI ist eine kostenlose, quelloffene App (MIT-Lizenz), die GGUF-Sprachmodelle vollständig auf Ihrem iPhone, iPad oder Android-Gerät ausführt — ohne Cloud-Abhängigkeit für den Chat.** Entwickelt von Asghar Ghorbani und auf [GitHub](https://github.com/a-ghorbani/pocketpal-ai) gehostet (zum Zeitpunkt dieser Rezension über ${ST.de('pocketpal-ai','bare')} Sterne), bietet die App den schnellen Download von Modellen wie Gemma 2, Qwen, Phi und Danube 3 sowie die Möglichkeit, jede andere GGUF-Datei von Hugging Face zu laden. Die Kern-App kostet nichts; ein optionaler In-App-Marktplace namens PalsHub verkauft Premium-Assistenten-Presets, aber das Chatten mit einem heruntergeladenen Modell ist kostenlos. Hands-free-Sprachunterhaltung und der lokale API-Server setzen laut README des Projekts PocketPal Plus voraus, einen optionalen Einmalkauf in den Versionen für App Store und Google Play.`,
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich PocketPal AI für privaten, offline lauffähigen KI-Chat?',
@@ -489,9 +504,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Verfügbar im [App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) (iPhone/iPad) und bei [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) (Android).',
           'Bietet Ein-Tipp-Downloads für Gemma 2, Qwen, Phi und Danube 3 sowie Unterstützung für beliebige GGUF-Dateien von Hugging Face.',
           'Entwickelt von einer einzelnen Person, Asghar Ghorbani, als privates Open-Source-Projekt — kein finanziertes Unternehmen.',
-          'Der optionale PalsHub-Marktplace verkauft Premium-Assistenten-Presets per In-App-Kauf; die Basis-Chat-App selbst hat keine Bezahlschranke.',
+          'Optionale kostenpflichtige Extras: PalsHub-Premium-Presets und PocketPal Plus (Einmalkauf in den Store-Versionen für Hands-free-Sprachunterhaltung und lokalen API-Server); der Chat mit einem heruntergeladenen Modell hat keine Bezahlschranke.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -533,12 +548,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Führt GGUF-Modelle über llama.cpp vollständig auf dem Gerät aus — kein Konto, kein Serverumweg für den Chat.',
           'Bietet Ein-Tipp-Downloads für Gemma 2, Qwen, Phi und Danube 3; jedes andere GGUF-Modell von Hugging Face lässt sich manuell laden.',
           'Verfügbar im App Store (iPhone/iPad) und bei Google Play (Android); keine Mac-, Windows- oder Linux-Version.',
-          'Die Basis-App verlangt kein Abo; ein optionaler PalsHub-Marktplace verkauft Premium-Assistenten-Presets per In-App-Kauf.',
+          'Die Basis-App verlangt kein Abo; optionale kostenpflichtige Extras sind PalsHub-Premium-Presets und PocketPal Plus, ein Einmalkauf in den Store-Versionen für Hands-free-Sprache und lokalen API-Server.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension basiert auf dem öffentlichen [GitHub-Repository](https://github.com/a-ghorbani/pocketpal-ai), der projektinternen Dokumentation sowie den Einträgen im App Store und bei Google Play, geprüft im September 2026. PromptQuorum hat für diese Rezension keine eigenen Hands-on-Benchmarks von PocketPal AI durchgeführt — die Leistungsangaben unten sind allgemeine Hardware-Richtwerte für lokale LLMs, keine app-spezifischen Messungen.',
+            text: 'Diese Rezension basiert auf dem öffentlichen [GitHub-Repository](https://github.com/a-ghorbani/pocketpal-ai), der projektinternen Dokumentation sowie den Einträgen im App Store und bei Google Play. PromptQuorum hat für diese Rezension keine eigenen Hands-on-Benchmarks von PocketPal AI durchgeführt — die Leistungsangaben unten sind allgemeine Hardware-Richtwerte für lokale LLMs, keine app-spezifischen Messungen.',
           },
         ],
       },
@@ -556,13 +571,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wer hat PocketPal AI entwickelt?',
         content: [
           '**PocketPal AI wurde von Asghar Ghorbani entwickelt, der die App zunächst als privates Nebenprojekt startete, um kleine Sprachmodelle auf seinem eigenen Handy auszuführen, bevor er sie nach wachsendem öffentlichen Interesse quelloffen veröffentlichte.** Ghorbani beschrieb den Ursprung und die Motivation des Projekts in einem [Medium-Beitrag, „PocketPal AI: Tiny LLMs in the Pocket"](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75), in dem er das Ziel beschreibt, die Leistungsfähigkeit kleiner Sprachmodelle direkt in seine Tasche zu bringen.',
-          'Das Projekt wird in der Freizeit des Entwicklers gepflegt, nicht von einem finanzierten Unternehmen oder einem festen Team — die projekteigene Einrichtungsdokumentation weist ausdrücklich darauf hin, was wichtig zu wissen ist, bevor man Support-Reaktionszeiten wie bei einem Unternehmen erwartet. Das GitHub-Repository ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) hat zum Zeitpunkt dieser Rezension über 8.000 Sterne und mehr als 850 Forks gesammelt und erhält weiterhin regelmäßig neue Versionen mit neuer Modellunterstützung, Oberflächenänderungen und Funktionserweiterungen wie Internetsuche im Chat, angehefteten Chats und Markdown-Export.',
+          `Das Projekt wird in der Freizeit des Entwicklers gepflegt, nicht von einem finanzierten Unternehmen oder einem festen Team — die projekteigene Einrichtungsdokumentation weist ausdrücklich darauf hin, was wichtig zu wissen ist, bevor man Support-Reaktionszeiten wie bei einem Unternehmen erwartet. Das GitHub-Repository ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) hat zum Zeitpunkt dieser Rezension über ${ST.de('pocketpal-ai','bare')} Sterne und mehr als 1.200 Forks gesammelt und erhält weiterhin regelmäßig neue Versionen mit neuer Modellunterstützung, Oberflächenänderungen und Funktionserweiterungen wie Internetsuche im Chat, angehefteten Chats und Markdown-Export.`,
         ],
         items: [
           'Entwickler: Asghar Ghorbani (GitHub: [a-ghorbani](https://github.com/a-ghorbani)), unabhängig tätig statt als Unternehmen.',
           'Gestartet als privates Projekt zum lokalen Ausführen kleiner Sprachmodelle; nach öffentlichem Interesse quelloffen veröffentlicht.',
           'Lizenz: MIT — permissiv, kostenlos nutzbar, veränderbar und weiterverwendbar.',
-          'Über 8.000 GitHub-Sterne und mehr als 850 Forks zum Zeitpunkt dieser Rezension, mit aktivem Issue-Tracker und Pull-Request-Historie.',
+          `Über ${ST.de('pocketpal-ai','bare')} GitHub-Sterne und mehr als 1.200 Forks zum Zeitpunkt dieser Rezension, mit aktivem Issue-Tracker und Pull-Request-Historie.`,
           'Entwicklungstempo: häufige Punkt-Releases mit Laufzeit-Updates, neuen Oberflächenfunktionen und erweiterter Sprachunterstützung, ehrenamtlich gepflegt.',
         ],
       },
@@ -651,13 +666,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Was kostet PocketPal AI?',
         content: [
-          '**PocketPal AI ist kostenlos herunterladbar und kostenlos für den Chat mit einem lokal heruntergeladenen Modell nutzbar — es gibt kein Abo, und der Quellcode ist unter der MIT-Lizenz öffentlich.** Die einzige kostenpflichtige Komponente in der App ist PalsHub, ein In-App-Marktplace, auf dem Community-Mitglieder Premium-„Pals" (anpassbare Assistenten-Presets) veröffentlichen und verkaufen können; PalsHub-In-App-Käufe stehen je nach Region auf iOS und Android zur Verfügung.',
+          '**PocketPal AI ist kostenlos herunterladbar und kostenlos für den Chat mit einem lokal heruntergeladenen Modell nutzbar — es gibt kein Abo, und der Quellcode ist unter der MIT-Lizenz öffentlich.** Es gibt zwei optionale kostenpflichtige Komponenten: PalsHub, einen In-App-Marktplace, auf dem Community-Mitglieder Premium-„Pals" (anpassbare Assistenten-Presets) veröffentlichen und verkaufen, und PocketPal Plus, einen Einmalkauf in den Versionen für App Store und Google Play, der Hands-free-Sprachunterhaltung und einen lokalen API-Server ergänzt (laut [Projekt-README](https://github.com/a-ghorbani/pocketpal-ai)). Aus dem Quellcode gebaute Versionen und das APK auf GitHub Releases enthalten die Plus-Funktionen ohne Kauf. PromptQuorum hat keinen der beiden Käufe getestet.',
           'Da App und Modellausführung quelloffen und kostenlos sind, entstehen dem Nutzer nur Kosten für den Speicherplatz und die Bandbreite zum Herunterladen von GGUF-Modelldateien — ein quantisiertes 3–4B-Parameter-Modell umfasst typischerweise einige Gigabyte, größere Modelle entsprechend mehr.',
         ],
         items: [
           '**Basis-App:** Kostenlos, kein Abo, MIT-lizenzierte Open-Source-Software.',
           '**Chatten mit heruntergeladenen Modellen:** Kostenlos — keine Gebühr pro Nachricht oder Token, da die Inferenz auf dem eigenen Gerät läuft.',
           '**PalsHub-Marktplace:** Optionale In-App-Käufe für Premium-Assistenten-Presets aus der Community; die Basis-Chat-Funktion setzt dies nicht voraus.',
+          '**PocketPal Plus:** Optionaler Einmalkauf in den Store-Versionen für Hands-free-Sprachunterhaltung und lokalen API-Server; die Basis-Chat-Funktion setzt ihn nicht voraus.',
           '**Speicherkosten:** Kein Geld, aber real — jedes heruntergeladene GGUF-Modell belegt Gerätespeicher, typischerweise mehrere Gigabyte pro Modell.',
         ],
       },
@@ -669,6 +685,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals und PalsHub.** „Pals" sind anpassbare Assistenten-Presets (System-Prompt, Modell und Verhalten gebündelt); PalsHub ist ein Marktplace, auf dem Nutzer eigene Pals teilen oder verkaufen können.',
+          '**PocketPal Plus.** Ein optionaler Einmalkauf in den Versionen für App Store und Google Play, der Hands-free-Sprachunterhaltung und einen lokalen API-Server ergänzt; aus dem Quellcode gebaute Versionen und das APK auf GitHub Releases enthalten beides ohne Kauf.',
+          '**Spracheingabe und Stimmen auf dem Gerät.** Das Diktat nutzt die Whisper-Spracherkennung auf dem Gerät (whisper.cpp); die Sprachausgabe kann neuronale Stimmen auf dem Gerät wie Kokoro, Kitten und Supertonic oder die Systemstimmen des Telefons verwenden.',
+          '**Lokaler API-Server.** Das geladene Modell lässt sich über eine OpenAI-kompatible HTTP-API bereitstellen (/v1/chat/completions); standardmäßig erreichen ihn nur Apps auf demselben Gerät, der Zugriff von anderen Geräten oder Webseiten ist ein separater Schalter.',
           '**Talents (Tool-Aufrufe).** Die App unterstützt einen agentenartigen Ablauf, bei dem ein Modell mitten im Gespräch definierte Werkzeuge aufrufen kann, statt nur reinen Text zu erzeugen.',
           '**Internetsuche im Chat.** Neuere Versionen erlauben es, im Chat mit einem eigenen API-Schlüssel von Anbietern wie Brave, Tavily oder Exa im Web zu suchen — optional und mit eigenem Schlüssel, nicht als gebündelter Suchdienst.',
           '**Sprachausgabe (Text-to-Speech).** Die App kann Antworten vorlesen, mit in neueren Versionen wachsender Sprachunterstützung.',
@@ -776,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist PocketPal AI kostenlos?',
-            a: 'Ja. PocketPal AI ist kostenlos herunterladbar und kostenlos für den Chat mit einem heruntergeladenen Modell nutzbar, und die App ist unter der MIT-Lizenz quelloffen. Ein optionaler In-App-Marktplace, PalsHub, verkauft Premium-Assistenten-Presets aus der Community, aber die Kern-Chat-Funktion hat kein Abo und keine Bezahlschranke.',
+            a: 'Ja, für den Chat. PocketPal AI ist kostenlos herunterladbar und kostenlos für den Chat mit einem heruntergeladenen Modell nutzbar, und die App ist unter der MIT-Lizenz quelloffen. Es gibt zwei optionale kostenpflichtige Extras: PalsHub-Premium-Presets und PocketPal Plus, einen Einmalkauf in den Store-Versionen, der Hands-free-Sprachunterhaltung und den lokalen API-Server ergänzt.',
           },
           {
             q: 'Wer hat PocketPal AI entwickelt?',
@@ -814,7 +833,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Kann ich große Modelle wie 70B-Parameter-Modelle mit PocketPal AI ausführen?',
             a: 'Nein. Handy-Hardware, auch aktuelle Spitzengeräte, hat nicht genug RAM, um Modelle dieser Größenordnung praktisch lokal auszuführen. PocketPal AI ist für kleine und mittelgroße Modelle ausgelegt (bis etwa 8B Parameter); wer größere Modelle benötigt, sollte stattdessen eine Desktop-Workstation oder eine Cloud-API nutzen.',
           },
-          { q: "Was ist die neueste Version von PocketPal AI?", a: "Die neueste Version von PocketPal AI auf GitHub ist 1.25.1, veröffentlicht am 2. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Was ist die neueste Version von PocketPal AI?", a: "Die neueste Version von PocketPal AI auf GitHub ist 1.25.1, veröffentlicht am 2. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1). Die jüngste Code-Änderung im Hauptzweig stammt vom 10. Dezember 2026 (laut [Commit-Verlauf](https://github.com/a-ghorbani/pocketpal-ai/commits/main)). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Ist PocketPal AI sicher?", a: "PocketPal AI steht unter der MIT-Lizenz, und der Quellcode ist öffentlich, sodass jeder prüfen kann, was die App tut. Laut README des Projekts verlassen Chats und Dokumente das Gerät nur über Funktionen, die Sie selbst aktivieren, etwa Websuche und Seitenlesen, einen Remote-Server oder eine Systemstimme, die das Telefon online ausführt; Modell- und Stimmen-Downloads, PalsHub und Käufe, Regeln zur Gerätekompatibilität und die optionale Benchmark-Bestenliste nutzen das Netz, hängen aber keine Chats an. PromptQuorum hat die App nicht auditiert und diese Angaben nicht getestet; installieren Sie sie nur über den Eintrag im App Store oder bei Google Play und lesen Sie den Datenschutzhinweis im [README](https://github.com/a-ghorbani/pocketpal-ai)." },
+          { q: "Gibt es PocketPal AI auf Deutsch, Französisch, Spanisch oder Japanisch?", a: "Laut README des Projekts steht die Oberfläche in 16 Sprachen zur Verfügung, und das Repository enthält unter anderem Übersetzungen für Deutsch, Französisch, Spanisch, Japanisch, Koreanisch, Chinesisch, Portugiesisch und Arabisch. In welcher Sprache ein Chat antwortet, hängt vom geladenen Modell ab; PromptQuorum hat die Antwortqualität in anderen Sprachen als Englisch nicht getestet." },
+          { q: "Unterstützt PocketPal AI Spracheingabe und eine lokale API?", a: "Ja, laut README: Das Diktat nutzt die Whisper-Spracherkennung auf dem Gerät, Antworten können mit Stimmen auf dem Gerät oder den Systemstimmen des Telefons vorgelesen werden, und Hands-free-Sprachunterhaltung sowie ein lokaler OpenAI-kompatibler API-Server gehören zu PocketPal Plus. Standardmäßig erreichen nur Apps auf demselben Gerät den API-Server; der Zugriff von anderen Geräten oder Webseiten ist eine eigene Einstellung, laut der [API-Dokumentation des Projekts](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)." },
         ],
       },
       verdict: {
@@ -832,6 +854,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PocketPal AI im App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — Verfügbarkeit für iOS/iPadOS.',
           '[PocketPal AI bei Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) — Verfügbarkeit für Android.',
           '["PocketPal AI: Tiny LLMs in the Pocket" von Asghar Ghorbani, Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — Projektursprung und Motivation des Entwicklers.',
+          '[PocketPal AI README](https://github.com/a-ghorbani/pocketpal-ai#readme) — Funktionen, PocketPal Plus, Datenschutzhinweis und unterstützte Oberflächensprachen.',
+          '[Dokumentation des lokalen API-Servers von PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — Endpunkte, Authentifizierung und Zugriffsregeln für Web-Apps.',
         ],
       },
       relatedReading: {
@@ -855,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/pocketpal-ai-review',
       inLanguage: 'de',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -883,8 +907,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-fr.webp',
@@ -914,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AI est une application gratuite et open source (licence MIT) qui exécute des modèles de langage GGUF entièrement sur votre iPhone, iPad ou appareil Android, sans dépendance au cloud pour le chat.** Développée par Asghar Ghorbani et hébergée sur [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (plus de 8 000 étoiles au moment de ce test), elle propose le téléchargement rapide de modèles comme Gemma 2, Qwen, Phi et Danube 3, et peut charger tout autre fichier GGUF récupéré sur Hugging Face. L\'application de base ne coûte rien ; une place de marché intégrée facultative, PalsHub, vend des préréglages d\'assistant premium, mais discuter avec un modèle téléchargé est gratuit.',
+      `**PocketPal AI est une application gratuite et open source (licence MIT) qui exécute des modèles de langage GGUF entièrement sur votre iPhone, iPad ou appareil Android, sans dépendance au cloud pour le chat.** Développée par Asghar Ghorbani et hébergée sur [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (plus de ${ST.fr('pocketpal-ai','bare')} étoiles au moment de ce test), elle propose le téléchargement rapide de modèles comme Gemma 2, Qwen, Phi et Danube 3, et peut charger tout autre fichier GGUF récupéré sur Hugging Face. L\'application de base ne coûte rien ; une place de marché intégrée facultative, PalsHub, vend des préréglages d\'assistant premium, mais discuter avec un modèle téléchargé est gratuit. La conversation vocale mains libres et le serveur d\'API local nécessitent PocketPal Plus, un achat unique optionnel dans les versions App Store et Google Play, selon le README du projet.`,
     quickAnswerTop: {
       fr: {
         question: 'PocketPal AI vaut-elle la peine pour un chat IA privé et hors ligne ?',
@@ -925,9 +949,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Disponible sur l\'[App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) (iPhone/iPad) et sur [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) (Android).',
           'Propose le téléchargement en un geste de Gemma 2, Qwen, Phi et Danube 3, ainsi que la prise en charge de tout fichier GGUF personnalisé issu de Hugging Face.',
           'Développée par une seule personne, Asghar Ghorbani, comme projet personnel open source — pas une entreprise financée.',
-          'La place de marché optionnelle PalsHub vend des préréglages d\'assistant premium via achat intégré ; l\'application de chat de base elle-même n\'a aucune barrière de paiement.',
+          'Extras payants optionnels : les préréglages premium PalsHub et PocketPal Plus (achat unique dans les versions des stores, pour la conversation vocale mains libres et le serveur d\'API local) ; discuter avec un modèle téléchargé n\'a pas de paywall.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -969,12 +993,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Exécute des modèles GGUF via llama.cpp entièrement sur l\'appareil — aucun compte, aucun aller-retour serveur pour discuter.',
           'Propose le téléchargement en un geste de Gemma 2, Qwen, Phi et Danube 3 ; tout autre modèle GGUF de Hugging Face peut être chargé manuellement.',
           'Disponible sur l\'App Store (iPhone/iPad) et sur Google Play (Android) ; aucune version Mac, Windows ou Linux.',
-          'L\'application de base n\'a aucun abonnement ; une place de marché optionnelle, PalsHub, vend des préréglages d\'assistant premium via achat intégré.',
+          'L\'application de base n\'a pas d\'abonnement ; les extras payants optionnels sont les préréglages premium PalsHub et PocketPal Plus, un achat unique dans les versions des stores pour la voix mains libres et le serveur d\'API local.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s\'appuie sur le [dépôt GitHub](https://github.com/a-ghorbani/pocketpal-ai) public, la documentation intégrée au projet, ainsi que les fiches App Store et Google Play, vérifiées en septembre 2026. PromptQuorum n\'a pas mené de benchmark pratique indépendant de PocketPal AI pour ce test — les chiffres de performance ci-dessous sont des repères matériels génériques pour les LLM locaux, pas des mesures spécifiques à cette application.',
+            text: 'Ce test s\'appuie sur le [dépôt GitHub](https://github.com/a-ghorbani/pocketpal-ai) public, la documentation intégrée au projet, ainsi que les fiches App Store et Google Play. PromptQuorum n\'a pas mené de benchmark pratique indépendant de PocketPal AI pour ce test — les chiffres de performance ci-dessous sont des repères matériels génériques pour les LLM locaux, pas des mesures spécifiques à cette application.',
           },
         ],
       },
@@ -992,13 +1016,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qui a créé PocketPal AI ?',
         content: [
           '**PocketPal AI a été créée par Asghar Ghorbani, qui l\'a d\'abord conçue comme projet personnel pour exécuter de petits modèles de langage sur son propre téléphone, avant de la publier en open source après avoir suscité un intérêt extérieur.** Ghorbani a raconté l\'origine et la motivation du projet dans un [billet Medium, « PocketPal AI: Tiny LLMs in the Pocket »](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75), décrivant l\'objectif comme celui de mettre la puissance des petits modèles de langage directement dans sa poche.',
-          'Le projet est maintenu sur le temps libre du développeur plutôt que par une entreprise financée ou une équipe dédiée — la documentation de mise en route du dépôt le précise directement, ce qui mérite d\'être su avant d\'attendre des délais de support de niveau entreprise. Le dépôt GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) a accumulé plus de 8 000 étoiles et plus de 850 forks au moment de ce test, et continue de recevoir régulièrement de nouvelles versions apportant la prise en charge de nouveaux modèles, des changements d\'interface et des ajouts de fonctionnalités comme la recherche internet intégrée, l\'épinglage de conversations et l\'export en Markdown.',
+          `Le projet est maintenu sur le temps libre du développeur plutôt que par une entreprise financée ou une équipe dédiée — la documentation de mise en route du dépôt le précise directement, ce qui mérite d\'être su avant d\'attendre des délais de support de niveau entreprise. Le dépôt GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) a accumulé plus de ${ST.fr('pocketpal-ai','bare')} étoiles et plus de 1 200 forks au moment de ce test, et continue de recevoir régulièrement de nouvelles versions apportant la prise en charge de nouveaux modèles, des changements d\'interface et des ajouts de fonctionnalités comme la recherche internet intégrée, l\'épinglage de conversations et l\'export en Markdown.`,
         ],
         items: [
           'Développeur : Asghar Ghorbani (GitHub : [a-ghorbani](https://github.com/a-ghorbani)), travaillant de façon indépendante plutôt qu\'en entreprise.',
           'Débuté comme projet personnel pour exécuter de petits modèles de langage sur l\'appareil ; publié en open source après avoir suscité l\'intérêt du public.',
           'Licence : MIT — permissive, libre d\'utilisation, de modification et de redistribution.',
-          'Plus de 8 000 étoiles GitHub et plus de 850 forks au moment de ce test, avec un suivi de tickets actif et un historique de pull requests.',
+          `Plus de ${ST.fr('pocketpal-ai','bare')} étoiles GitHub et plus de 1 200 forks au moment de ce test, avec un suivi de tickets actif et un historique de pull requests.`,
           'Rythme de développement : versions ponctuelles fréquentes ajoutant des mises à jour du moteur d\'exécution, de nouvelles fonctionnalités d\'interface et une prise en charge linguistique élargie, maintenues sur une base bénévole.',
         ],
       },
@@ -1087,13 +1111,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Combien coûte PocketPal AI ?',
         content: [
-          '**PocketPal AI est gratuite à télécharger et gratuite pour discuter avec un modèle téléchargé localement — il n\'y a aucun abonnement, et le code source est public sous licence MIT.** Le seul composant payant trouvé dans l\'application est PalsHub, une place de marché intégrée où les membres de la communauté peuvent publier et vendre des « Pals » premium (préréglages d\'assistant personnalisables) ; les achats intégrés PalsHub sont disponibles sur iOS et Android selon les régions.',
+          '**PocketPal AI se télécharge gratuitement et s\'utilise gratuitement pour discuter avec un modèle téléchargé localement — il n\'y a pas d\'abonnement, et le code source est public sous licence MIT.** Deux composants payants optionnels existent : PalsHub, une place de marché intégrée où des membres de la communauté publient et vendent des « Pals » premium (préréglages d\'assistant personnalisables), et PocketPal Plus, un achat unique dans les versions App Store et Google Play qui ajoute la conversation vocale mains libres et un serveur d\'API local (selon le [README du projet](https://github.com/a-ghorbani/pocketpal-ai)). Les versions compilées depuis les sources et l\'APK des GitHub Releases incluent les fonctions Plus sans achat. PromptQuorum n\'a testé aucun des deux achats.',
           'Comme l\'application et sa fonction d\'exécution de modèles sont open source et gratuites, le seul coût continu pour l\'utilisateur est l\'espace de stockage et la bande passante nécessaires pour télécharger les fichiers de modèle GGUF — un modèle quantifié de 3 à 4 milliards de paramètres pèse typiquement quelques gigaoctets, et les modèles plus grands proportionnellement plus.',
         ],
         items: [
           '**Application de base :** Gratuite, aucun abonnement, logicielle open source sous licence MIT.',
           '**Chat avec des modèles téléchargés :** Gratuit — aucun frais par message ou par jeton, puisque l\'inférence tourne sur votre propre appareil.',
           '**Place de marché PalsHub :** Achats intégrés optionnels pour des préréglages d\'assistant premium créés par la communauté ; la fonction de chat de base n\'en a pas besoin.',
+          '**PocketPal Plus :** achat unique optionnel dans les versions des stores pour la conversation vocale mains libres et le serveur d\'API local ; le chat de base n\'en dépend pas.',
           '**Coût de stockage :** Non monétaire, mais bien réel — chaque modèle GGUF téléchargé occupe de l\'espace de stockage sur l\'appareil, typiquement plusieurs gigaoctets par modèle.',
         ],
       },
@@ -1105,6 +1130,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals et PalsHub.** Les « Pals » sont des préréglages d\'assistant personnalisables (invite système, modèle et comportement regroupés) ; PalsHub est une place de marché où les utilisateurs peuvent partager ou vendre leurs propres Pals.',
+          '**PocketPal Plus.** Un achat unique optionnel dans les versions App Store et Google Play qui ajoute la conversation vocale mains libres et un serveur d\'API local ; les versions compilées depuis les sources et l\'APK des GitHub Releases incluent les deux sans achat.',
+          '**Saisie vocale et voix sur l\'appareil.** La dictée utilise la reconnaissance vocale Whisper sur l\'appareil (whisper.cpp) ; la synthèse vocale peut employer des voix neuronales sur l\'appareil comme Kokoro, Kitten et Supertonic, ou les voix système du téléphone.',
+          '**Serveur d\'API local.** Le modèle chargé peut être exposé via une API HTTP compatible OpenAI (/v1/chat/completions) ; par défaut, seules les applications du même appareil y accèdent, et l\'accès depuis d\'autres appareils ou des pages web est un réglage distinct.',
           '**Talents (appel d\'outils).** L\'application prend en charge un fonctionnement de type agent, où un modèle peut invoquer des outils définis en cours de conversation plutôt que de simplement générer du texte brut.',
           '**Recherche internet dans le chat.** Les versions récentes permettent à un chat de rechercher sur le web avec une clé API fournie par l\'utilisateur auprès de fournisseurs comme Brave, Tavily ou Exa — c\'est optionnel et nécessite la propre clé de l\'utilisateur, pas un service de recherche intégré.',
           '**Synthèse vocale.** L\'application peut lire les réponses à voix haute, avec une prise en charge linguistique qui s\'étend sur les versions récentes.',
@@ -1212,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PocketPal AI est-elle gratuite ?',
-            a: 'Oui. PocketPal AI est gratuite à télécharger et gratuite pour discuter avec un modèle téléchargé, et l\'application est open source sous licence MIT. Une place de marché intégrée optionnelle, PalsHub, vend des préréglages d\'assistant premium créés par la communauté, mais la fonction de chat de base n\'a ni abonnement ni barrière de paiement.',
+            a: 'Oui, pour le chat. PocketPal AI se télécharge gratuitement et s\'utilise gratuitement pour discuter avec un modèle téléchargé, et l\'application est open source sous licence MIT. Deux extras payants optionnels existent : les préréglages premium PalsHub et PocketPal Plus, un achat unique dans les versions des stores qui ajoute la conversation vocale mains libres et le serveur d\'API local.',
           },
           {
             q: 'Qui a développé PocketPal AI ?',
@@ -1250,7 +1278,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Puis-je exécuter de grands modèles comme des modèles à 70 milliards de paramètres avec PocketPal AI ?',
             a: 'Non. Le matériel des téléphones, y compris les appareils haut de gamme actuels, n\'a pas assez de RAM pour exécuter en pratique des modèles de cette taille localement. PocketPal AI est conçue pour des modèles petits et moyens (environ jusqu\'à 8 milliards de paramètres) ; ceux ayant besoin de modèles plus grands devraient utiliser un poste de travail de bureau ou une API cloud à la place.',
           },
-          { q: "Quelle est la dernière version de PocketPal AI ?", a: "La dernière version de PocketPal AI sur GitHub est la 1.25.1, publiée le 2 décembre 2026, selon la [page des Releases du projet](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
+          { q: "Quelle est la dernière version de PocketPal AI ?", a: "La dernière version de PocketPal AI sur GitHub est la 1.25.1, publiée le 2 décembre 2026, selon la [page des Releases du projet](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1). La modification de code la plus récente sur la branche principale date du 10 décembre 2026 (selon l'[historique des commits](https://github.com/a-ghorbani/pocketpal-ai/commits/main)). PromptQuorum n'a pas testé cette version." },
+          { q: "PocketPal AI est-il sûr ?", a: "PocketPal AI est sous licence MIT et son code source est public : chacun peut vérifier ce que fait l'application. Selon le README du projet, les discussions et documents ne quittent l'appareil que par les fonctions que vous activez, comme la recherche web et la lecture de pages, un serveur distant ou une voix système que le téléphone exécute en ligne ; les téléchargements de modèles et de voix, PalsHub et les achats, les règles de compatibilité des appareils et le classement de benchmarks optionnel utilisent le réseau mais n'y joignent pas vos discussions. PromptQuorum n'a pas audité l'application ni testé ces déclarations ; installez-la uniquement depuis sa fiche App Store ou Google Play et lisez la note de confidentialité du [README](https://github.com/a-ghorbani/pocketpal-ai)." },
+          { q: "PocketPal AI existe-t-il en français, allemand, espagnol ou japonais ?", a: "Selon le README du projet, l'interface est disponible en 16 langues, et le dépôt contient notamment des traductions en allemand, français, espagnol, japonais, coréen, chinois, portugais et arabe. La langue des réponses dépend du modèle chargé ; PromptQuorum n'a pas testé la qualité des réponses dans d'autres langues que l'anglais." },
+          { q: "PocketPal AI gère-t-il la saisie vocale et une API locale ?", a: "Oui, selon le README : la dictée utilise la reconnaissance vocale Whisper sur l'appareil, les réponses peuvent être lues par des voix sur l'appareil ou par les voix système du téléphone, et la conversation vocale mains libres ainsi qu'un serveur d'API local compatible OpenAI font partie de PocketPal Plus. Par défaut, seules les applications du même appareil atteignent le serveur d'API ; l'accès depuis d'autres appareils ou des pages web est un réglage distinct, selon la [documentation de l'API du projet](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)." },
         ],
       },
       verdict: {
@@ -1268,6 +1299,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PocketPal AI sur l\'App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — disponibilité iOS/iPadOS.',
           '[PocketPal AI sur Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) — disponibilité Android.',
           '[« PocketPal AI: Tiny LLMs in the Pocket » par Asghar Ghorbani, Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — origine du projet et motivation du développeur.',
+          '[README de PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai#readme) — fonctions, PocketPal Plus, note de confidentialité et langues de l\'interface.',
+          '[Documentation du serveur d\'API local de PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — points d\'accès, authentification et règles d\'accès des applications web.',
         ],
       },
       relatedReading: {
@@ -1291,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/pocketpal-ai-review',
       inLanguage: 'fr',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1319,8 +1352,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-es.webp',
@@ -1350,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AI es una app gratuita y de código abierto (licencia MIT) que ejecuta modelos de lenguaje GGUF completamente en tu iPhone, iPad o dispositivo Android, sin dependencia de la nube para chatear.** Creada por el desarrollador Asghar Ghorbani y alojada en [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (más de 8.000 estrellas al momento de esta reseña), incluye descarga rápida de modelos como Gemma 2, Qwen, Phi y Danube 3, y puede cargar cualquier otro archivo GGUF que obtengas de Hugging Face. La app base no cuesta nada; un mercado opcional dentro de la app, PalsHub, vende ajustes preestablecidos de asistente premium, pero chatear con un modelo descargado es gratis.',
+      `**PocketPal AI es una app gratuita y de código abierto (licencia MIT) que ejecuta modelos de lenguaje GGUF completamente en tu iPhone, iPad o dispositivo Android, sin dependencia de la nube para chatear.** Creada por el desarrollador Asghar Ghorbani y alojada en [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (más de ${ST.es('pocketpal-ai','bare')} estrellas al momento de esta reseña), incluye descarga rápida de modelos como Gemma 2, Qwen, Phi y Danube 3, y puede cargar cualquier otro archivo GGUF que obtengas de Hugging Face. La app base no cuesta nada; un mercado opcional dentro de la app, PalsHub, vende ajustes preestablecidos de asistente premium, pero chatear con un modelo descargado es gratis. La conversación de voz manos libres y el servidor de API local requieren PocketPal Plus, una compra única opcional en las versiones de App Store y Google Play, según el README del proyecto.`,
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena instalar PocketPal AI para chatear con IA de forma privada y sin conexión?',
@@ -1361,9 +1394,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Disponible en la [App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) (iPhone/iPad) y en [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) (Android).',
           'Incluye descarga con un toque de Gemma 2, Qwen, Phi y Danube 3, además de soporte para cualquier archivo GGUF personalizado de Hugging Face.',
           'Desarrollada por una sola persona, Asghar Ghorbani, como proyecto personal de código abierto, no una empresa financiada.',
-          'El mercado opcional PalsHub vende ajustes preestablecidos de asistente premium mediante compra dentro de la app; la app de chat base no tiene ninguna barrera de pago.',
+          'Extras de pago opcionales: los ajustes premium de PalsHub y PocketPal Plus (compra única en las versiones de las tiendas, para la conversación de voz manos libres y el servidor de API local); chatear con un modelo descargado no tiene muro de pago.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1405,12 +1438,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ejecuta modelos GGUF mediante llama.cpp completamente en el dispositivo — sin cuenta, sin ida y vuelta al servidor para chatear.',
           'Incluye descarga con un toque de Gemma 2, Qwen, Phi y Danube 3; cualquier otro modelo GGUF de Hugging Face se puede cargar manualmente.',
           'Disponible en la App Store (iPhone/iPad) y en Google Play (Android); no hay versión para Mac, Windows ni Linux.',
-          'La app base no tiene suscripción; un mercado opcional, PalsHub, vende ajustes preestablecidos de asistente premium mediante compra dentro de la app.',
+          'La app base no tiene suscripción; los extras de pago opcionales son los ajustes premium de PalsHub y PocketPal Plus, una compra única en las versiones de las tiendas para voz manos libres y servidor de API local.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el [repositorio de GitHub](https://github.com/a-ghorbani/pocketpal-ai) público, la documentación del propio proyecto y las fichas de la App Store y Google Play, revisadas en septiembre de 2026. PromptQuorum no ha realizado pruebas propias independientes de PocketPal AI para esta reseña — las cifras de rendimiento a continuación son orientación general de hardware para LLM locales, no mediciones específicas de esta app.',
+            text: 'Esta reseña se basa en el [repositorio de GitHub](https://github.com/a-ghorbani/pocketpal-ai) público, la documentación del propio proyecto y las fichas de la App Store y Google Play. PromptQuorum no ha realizado pruebas propias independientes de PocketPal AI para esta reseña — las cifras de rendimiento a continuación son orientación general de hardware para LLM locales, no mediciones específicas de esta app.',
           },
         ],
       },
@@ -1428,13 +1461,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Quién creó PocketPal AI?',
         content: [
           '**PocketPal AI fue creada por Asghar Ghorbani, quien la empezó como proyecto personal para ejecutar modelos de lenguaje pequeños en su propio teléfono, antes de publicarla como código abierto al despertar interés externo.** Ghorbani escribió sobre el origen y la motivación del proyecto en una [entrada de Medium, "PocketPal AI: Tiny LLMs in the Pocket"](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75), describiendo el objetivo como llevar el poder de los modelos de lenguaje pequeños directamente al bolsillo.',
-          'El proyecto se mantiene en el tiempo libre del desarrollador y no por una empresa financiada ni un equipo dedicado — la propia documentación de puesta en marcha del repositorio lo indica directamente, algo importante de saber antes de esperar tiempos de respuesta de soporte de nivel empresarial. El repositorio de GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) ha acumulado más de 8.000 estrellas y más de 850 bifurcaciones al momento de esta reseña, y sigue recibiendo lanzamientos regulares con soporte de nuevos modelos, cambios de interfaz y funciones nuevas como búsqueda en internet, chats fijados y exportación a Markdown.',
+          `El proyecto se mantiene en el tiempo libre del desarrollador y no por una empresa financiada ni un equipo dedicado — la propia documentación de puesta en marcha del repositorio lo indica directamente, algo importante de saber antes de esperar tiempos de respuesta de soporte de nivel empresarial. El repositorio de GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) ha acumulado más de ${ST.es('pocketpal-ai','bare')} estrellas y más de 1.200 bifurcaciones al momento de esta reseña, y sigue recibiendo lanzamientos regulares con soporte de nuevos modelos, cambios de interfaz y funciones nuevas como búsqueda en internet, chats fijados y exportación a Markdown.`,
         ],
         items: [
           'Desarrollador: Asghar Ghorbani (GitHub: [a-ghorbani](https://github.com/a-ghorbani)), trabajando de forma independiente en lugar de como empresa.',
           'Comenzó como proyecto personal para ejecutar modelos de lenguaje pequeños en el dispositivo; publicado como código abierto tras despertar interés público.',
           'Licencia: MIT — permisiva, de uso, modificación y redistribución libres.',
-          'Más de 8.000 estrellas en GitHub y más de 850 bifurcaciones al momento de esta reseña, con seguimiento de incidencias activo e historial de pull requests.',
+          `Más de ${ST.es('pocketpal-ai','bare')} estrellas en GitHub y más de 1.200 bifurcaciones al momento de esta reseña, con seguimiento de incidencias activo e historial de pull requests.`,
           'Ritmo de desarrollo: versiones puntuales frecuentes que añaden actualizaciones del motor, nuevas funciones de interfaz y soporte de idiomas ampliado, mantenidas de forma voluntaria.',
         ],
       },
@@ -1523,13 +1556,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: '¿Cuánto cuesta PocketPal AI?',
         content: [
-          '**PocketPal AI es gratuita de descargar y gratuita de usar para chatear con un modelo descargado localmente — no hay suscripción, y el código fuente es público bajo licencia MIT.** El único componente de pago encontrado en la app es PalsHub, un mercado dentro de la app donde miembros de la comunidad pueden publicar y vender "Pals" premium (ajustes preestablecidos de asistente personalizables); las compras dentro de la app de PalsHub están disponibles en iOS y Android según la región.',
+          '**PocketPal AI se descarga gratis y es gratuita para chatear con un modelo descargado localmente: no hay suscripción y el código fuente es público bajo la licencia MIT.** Existen dos componentes de pago opcionales: PalsHub, un mercado dentro de la app donde miembros de la comunidad publican y venden "Pals" premium (ajustes preestablecidos de asistente personalizables), y PocketPal Plus, una compra única en las versiones de App Store y Google Play que añade conversación de voz manos libres y un servidor de API local (según el [README del proyecto](https://github.com/a-ghorbani/pocketpal-ai)). Las versiones compiladas desde el código fuente y el APK de GitHub Releases incluyen las funciones Plus sin compra. PromptQuorum no ha probado ninguna de las dos compras.',
           'Como la app y su función de ejecutar modelos son de código abierto y gratuitas, el único coste continuo para el usuario es el espacio de almacenamiento y el ancho de banda necesarios para descargar archivos de modelo GGUF — un modelo cuantizado de 3.000 a 4.000 millones de parámetros suele pesar unos pocos gigabytes, y los modelos más grandes proporcionalmente más.',
         ],
         items: [
           '**App base:** Gratis, sin suscripción, software de código abierto bajo licencia MIT.',
           '**Chatear con modelos descargados:** Gratis — sin cargo por mensaje ni por token, ya que la inferencia corre en tu propio dispositivo.',
           '**Mercado PalsHub:** Compras dentro de la app opcionales para ajustes preestablecidos de asistente premium creados por la comunidad; la función de chat base no lo requiere.',
+          '**PocketPal Plus:** compra única opcional en las versiones de las tiendas para la conversación de voz manos libres y el servidor de API local; el chat básico no la necesita.',
           '**Coste de almacenamiento:** No es monetario, pero es real — cada modelo GGUF descargado ocupa almacenamiento del dispositivo, típicamente varios gigabytes por modelo.',
         ],
       },
@@ -1541,6 +1575,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals y PalsHub.** Los "Pals" son ajustes preestablecidos de asistente personalizables (mensaje de sistema, modelo y comportamiento agrupados); PalsHub es un mercado donde los usuarios pueden compartir o vender sus propios Pals.',
+          '**PocketPal Plus.** Una compra única opcional en las versiones de App Store y Google Play que añade conversación de voz manos libres y un servidor de API local; las versiones compiladas desde el código fuente y el APK de GitHub Releases incluyen ambos sin compra.',
+          '**Entrada de voz y voces en el dispositivo.** El dictado usa reconocimiento de voz Whisper en el dispositivo (whisper.cpp); la síntesis de voz puede usar voces neuronales en el dispositivo como Kokoro, Kitten y Supertonic, o las voces del sistema del teléfono.',
+          '**Servidor de API local.** El modelo cargado puede servirse mediante una API HTTP compatible con OpenAI (/v1/chat/completions); por defecto solo las apps del mismo dispositivo pueden acceder, y el acceso desde otros dispositivos o páginas web es un ajuste aparte.',
           '**Talents (llamadas a herramientas).** La app admite un flujo tipo agente donde un modelo puede invocar herramientas definidas a mitad de conversación en lugar de solo generar texto plano.',
           '**Búsqueda en internet en el chat.** Las versiones recientes permiten que un chat busque en la web usando una clave de API propia del usuario de proveedores como Brave, Tavily o Exa — es opcional y requiere la clave propia del usuario, no un servicio de búsqueda incluido.',
           '**Salida de texto a voz.** La app puede leer las respuestas en voz alta, con soporte de idiomas en expansión en versiones recientes.',
@@ -1648,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es gratis PocketPal AI?',
-            a: 'Sí. PocketPal AI es gratuita de descargar y gratuita de usar para chatear con un modelo descargado, y la app es de código abierto bajo licencia MIT. Un mercado opcional dentro de la app, PalsHub, vende ajustes preestablecidos de asistente premium creados por la comunidad, pero la función de chat principal no tiene suscripción ni barrera de pago.',
+            a: 'Sí, para chatear. PocketPal AI se descarga gratis y es gratuita para chatear con un modelo descargado, y la app es de código abierto bajo la licencia MIT. Existen dos extras de pago opcionales: los ajustes premium de PalsHub y PocketPal Plus, una compra única en las versiones de las tiendas que añade la conversación de voz manos libres y el servidor de API local.',
           },
           {
             q: '¿Quién desarrolló PocketPal AI?',
@@ -1686,7 +1723,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Puedo ejecutar modelos grandes como de 70.000 millones de parámetros en PocketPal AI?',
             a: 'No. El hardware de los teléfonos, incluidos los dispositivos de gama alta actuales, no tiene suficiente RAM para ejecutar en la práctica modelos de esa escala localmente. PocketPal AI está pensada para modelos pequeños y medianos (hasta aproximadamente 8.000 millones de parámetros); quienes necesiten modelos más grandes deberían usar una estación de trabajo de escritorio o una API en la nube en su lugar.',
           },
-          { q: "¿Cuál es la última versión de PocketPal AI?", a: "La última versión de PocketPal AI en GitHub es la 1.25.1, publicada el 2 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
+          { q: "¿Cuál es la última versión de PocketPal AI?", a: "La última versión de PocketPal AI en GitHub es la 1.25.1, publicada el 2 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1). El cambio de código más reciente en la rama principal es del 10 de diciembre de 2026 (según el [historial de commits](https://github.com/a-ghorbani/pocketpal-ai/commits/main)). PromptQuorum no ha probado esta versión." },
+          { q: "¿Es seguro PocketPal AI?", a: "PocketPal AI usa la licencia MIT y su código fuente es público, así que cualquiera puede revisar lo que hace la app. Según el README del proyecto, los chats y documentos solo salen del dispositivo mediante funciones que tú activas, como la búsqueda web y la lectura de páginas, un servidor remoto o una voz del sistema que el teléfono ejecuta en línea; las descargas de modelos y voces, PalsHub y las compras, las reglas de compatibilidad de dispositivos y la clasificación de benchmarks opcional usan la red, pero no adjuntan tus chats. PromptQuorum no ha auditado la app ni probado estas afirmaciones; instálala solo desde su ficha de App Store o Google Play y lee la nota de privacidad del [README](https://github.com/a-ghorbani/pocketpal-ai)." },
+          { q: "¿PocketPal AI está disponible en español, alemán, francés o japonés?", a: "Según el README del proyecto, la interfaz está disponible en 16 idiomas, y el repositorio incluye traducciones al alemán, francés, español, japonés, coreano, chino, portugués y árabe, entre otros. El idioma en que responde un chat depende del modelo que cargues; PromptQuorum no ha probado la calidad de las respuestas en idiomas distintos del inglés." },
+          { q: "¿PocketPal AI admite entrada de voz y una API local?", a: "Sí, según el README: el dictado usa reconocimiento de voz Whisper en el dispositivo, las respuestas pueden leerse en voz alta con voces del dispositivo o las voces del sistema del teléfono, y la conversación de voz manos libres y un servidor de API local compatible con OpenAI forman parte de PocketPal Plus. Por defecto solo las apps del mismo dispositivo acceden al servidor de API; el acceso desde otros dispositivos o páginas web es un ajuste aparte, según la [documentación de la API del proyecto](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)." },
         ],
       },
       verdict: {
@@ -1704,6 +1744,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PocketPal AI en la App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — disponibilidad en iOS/iPadOS.',
           '[PocketPal AI en Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) — disponibilidad en Android.',
           '["PocketPal AI: Tiny LLMs in the Pocket" por Asghar Ghorbani, Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — origen del proyecto y motivación del desarrollador.',
+          '[README de PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai#readme) — funciones, PocketPal Plus, nota de privacidad e idiomas de la interfaz.',
+          '[Documentación del servidor de API local de PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — endpoints, autenticación y reglas de acceso para apps web.',
         ],
       },
       relatedReading: {
@@ -1727,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/pocketpal-ai-review',
       inLanguage: 'es',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1755,8 +1797,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-ja.webp',
@@ -1786,7 +1828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AIは、GGUF言語モデルをiPhone・iPad・Android端末上で完全にローカル実行する、無料・オープンソース（MITライセンス）のアプリです。チャットにクラウド依存はありません。** 開発者はAsghar Ghorbani氏で、[GitHub](https://github.com/a-ghorbani/pocketpal-ai)でホストされており（本レビュー時点で8,000スター超）、Gemma 2、Qwen、Phi、Danube 3などのワンタップダウンロードに対応し、Hugging Faceから取得した他のGGUFファイルも読み込めます。本体アプリは無料で、PalsHubというオプションのアプリ内マーケットプレイスがプレミアムアシスタントプリセットを販売していますが、ダウンロード済みモデルとのチャット自体は無料です。',
+      `**PocketPal AIは、GGUF言語モデルをiPhone・iPad・Android端末上で完全にローカル実行する、無料・オープンソース（MITライセンス）のアプリです。チャットにクラウド依存はありません。** 開発者はAsghar Ghorbani氏で、[GitHub](https://github.com/a-ghorbani/pocketpal-ai)でホストされており（本レビュー時点で${ST.ja('pocketpal-ai','bare')}スター超）、Gemma 2、Qwen、Phi、Danube 3などのワンタップダウンロードに対応し、Hugging Faceから取得した他のGGUFファイルも読み込めます。本体アプリは無料で、PalsHubというオプションのアプリ内マーケットプレイスがプレミアムアシスタントプリセットを販売していますが、ダウンロード済みモデルとのチャット自体は無料です。ハンズフリー音声会話とローカルAPIサーバーには、プロジェクトのREADMEによると、App StoreおよびGoogle Play版の任意の買い切り購入であるPocketPal Plusが必要です。`,
     quickAnswerTop: {
       ja: {
         question: 'プライベートかつオフラインのAIチャットにPocketPal AIは導入する価値がありますか？',
@@ -1797,9 +1839,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498)（iPhone/iPad）と[Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)（Android）で提供。',
           'Gemma 2、Qwen、Phi、Danube 3のワンタップダウンロードに加え、Hugging Faceの任意のカスタムGGUFファイルに対応。',
           '単独の開発者Asghar Ghorbani氏によって、資金提供を受けた企業ではなく個人のオープンソースプロジェクトとして開発。',
-          'オプションのPalsHubマーケットプレイスがアプリ内課金でプレミアムアシスタントプリセットを販売。本体のチャットアプリ自体には課金の壁はない。',
+          '任意の有料オプション：PalsHubのプレミアムプリセットと、PocketPal Plus（ストア版の買い切り購入で、ハンズフリー音声会話とローカルAPIサーバーを利用可能）。ダウンロード済みモデルとのチャット自体に課金の壁はありません。',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1841,12 +1883,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'llama.cppを介してGGUFモデルを端末上で完全実行 — チャットにアカウントもサーバー通信も不要。',
           'Gemma 2、Qwen、Phi、Danube 3のワンタップダウンロードに対応。Hugging Faceの他のGGUFモデルは手動で読み込み可能。',
           'App Store（iPhone/iPad）とGoogle Play（Android）で提供。Mac・Windows・Linux版はなし。',
-          '本体アプリにサブスクリプションはなし。オプションのPalsHubマーケットプレイスがアプリ内課金でプレミアムアシスタントプリセットを販売。',
+          '基本アプリにサブスクリプションはありません。任意の有料オプションは、PalsHubのプレミアムプリセットと、ストア版の買い切り購入でハンズフリー音声とローカルAPIサーバーを利用できるPocketPal Plusです。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、公開されている[GitHubリポジトリ](https://github.com/a-ghorbani/pocketpal-ai)、プロジェクト内のドキュメント、App StoreおよびGoogle Playの掲載情報に基づいており、2026年9月に確認しました。PromptQuorumは本レビューのためにPocketPal AIの独自のハンズオンベンチマークを実施していません。以下の性能に関する記述は、このアプリ固有の測定値ではなく、ローカルLLM全般に関するハードウェアの一般的な目安です。',
+            text: '本レビューは、公開されている[GitHubリポジトリ](https://github.com/a-ghorbani/pocketpal-ai)、プロジェクト内のドキュメント、App StoreおよびGoogle Playの掲載情報に基づいており。PromptQuorumは本レビューのためにPocketPal AIの独自のハンズオンベンチマークを実施していません。以下の性能に関する記述は、このアプリ固有の測定値ではなく、ローカルLLM全般に関するハードウェアの一般的な目安です。',
           },
         ],
       },
@@ -1864,13 +1906,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PocketPal AIを作ったのは誰？',
         content: [
           '**PocketPal AIは、自分のスマートフォンで小型言語モデルを動かすための個人プロジェクトとして始めたAsghar Ghorbani氏が、外部からの関心を集めた後にオープンソース化して作成しました。** Ghorbani氏は、プロジェクトの起源と動機について[Mediumの記事「PocketPal AI: Tiny LLMs in the Pocket」](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75)で、小型言語モデルの力をそのままポケットに入れることが目標だったと述べています。',
-          'このプロジェクトは、資金提供を受けた企業や専任チームではなく、開発者の空き時間に維持されています。リポジトリ自体のセットアップ用ドキュメントにもその旨が明記されており、企業並みのサポート対応速度を期待する前に知っておくべき点です。GitHubリポジトリ（[a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)）は本レビュー時点で8,000スター超、850フォーク超を集めており、新モデル対応、UI変更、インターネット検索連携やチャットのピン留め、Markdownエクスポートといった機能追加を含む定期的なリリースを継続的に受けています。',
+          `このプロジェクトは、資金提供を受けた企業や専任チームではなく、開発者の空き時間に維持されています。リポジトリ自体のセットアップ用ドキュメントにもその旨が明記されており、企業並みのサポート対応速度を期待する前に知っておくべき点です。GitHubリポジトリ（[a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)）は本レビュー時点で${ST.ja('pocketpal-ai','bare')}スター超、1,200フォーク超を集めており、新モデル対応、UI変更、インターネット検索連携やチャットのピン留め、Markdownエクスポートといった機能追加を含む定期的なリリースを継続的に受けています。`,
         ],
         items: [
           '開発者：Asghar Ghorbani氏（GitHub：[a-ghorbani](https://github.com/a-ghorbani)）。企業ではなく個人で開発。',
           '自分の端末で小型言語モデルを動かす個人プロジェクトとして開始。公的な関心を集めた後にオープンソース化。',
           'ライセンス：MIT — 自由な利用・改変・再配布が可能な寛容なライセンス。',
-          '本レビュー時点でGitHubスター8,000超、フォーク850超。Issueトラッカーとプルリクエスト履歴も活発。',
+          `本レビュー時点でGitHubスター${ST.ja('pocketpal-ai','bare')}超、フォーク1,200超。Issueトラッカーとプルリクエスト履歴も活発。`,
           '開発ペース：ランタイム更新、新しいUI機能、対応言語の拡張などを盛り込んだ頻繁なポイントリリースを、ボランティアベースで維持。',
         ],
       },
@@ -1959,13 +2001,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'PocketPal AIの料金は？',
         content: [
-          '**PocketPal AIは無料でダウンロードでき、ローカルにダウンロードしたモデルとのチャットも無料です。サブスクリプションはなく、ソースコードはMITライセンスの下で公開されています。** アプリ内で確認できる唯一の有料要素はPalsHubで、コミュニティメンバーがプレミアムな「Pals」（カスタマイズ可能なアシスタントプリセット）を公開・販売できるアプリ内マーケットプレイスです。PalsHubのアプリ内課金は地域によりiOSとAndroidの両方で利用できます。',
+          '**PocketPal AIはダウンロードも、ローカルにダウンロードしたモデルとのチャットも無料です。サブスクリプションはなく、ソースコードはMITライセンスで公開されています。**任意の有料要素は2つあります。1つは、コミュニティメンバーがプレミアムな「Pals」（カスタマイズ可能なアシスタントプリセット）を公開・販売できるアプリ内マーケットプレイスのPalsHub、もう1つは、App StoreおよびGoogle Play版でハンズフリー音声会話とローカルAPIサーバーを追加する買い切り購入のPocketPal Plusです（[プロジェクトのREADME](https://github.com/a-ghorbani/pocketpal-ai)による）。ソースからビルドした版とGitHub ReleasesのAPKには、購入なしでPlusの機能が含まれます。PromptQuorumはどちらの購入もテストしていません。',
           'アプリ本体とモデル実行機能はオープンソースかつ無料であるため、ユーザーにとって継続的にかかるコストは、GGUFモデルファイルをダウンロードするためのストレージ容量と帯域だけです。3〜4Bパラメータの量子化モデルは通常数ギガバイト程度で、より大きなモデルはそれに比例して大きくなります。',
         ],
         items: [
           '**本体アプリ：** 無料、サブスクリプションなし、MITライセンスのオープンソースソフトウェア。',
           '**ダウンロード済みモデルとのチャット：** 無料 — 推論は自分の端末上で行われるため、メッセージやトークンごとの課金はなし。',
           '**PalsHubマーケットプレイス：** コミュニティが作成したプレミアムアシスタントプリセットのオプションのアプリ内課金。基本的なチャット機能には不要。',
+          '**PocketPal Plus：**ストア版の任意の買い切り購入。ハンズフリー音声会話とローカルAPIサーバー用で、基本のチャット機能には不要です。',
           '**ストレージコスト：** 金銭的ではないが実際にかかるコスト。ダウンロードしたGGUFモデルごとに端末のストレージを消費し、通常はモデルあたり数ギガバイト。',
         ],
       },
@@ -1977,6 +2020,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**PalsとPalsHub。**「Pals」はシステムプロンプト・モデル・振る舞いをまとめたカスタマイズ可能なアシスタントプリセットで、PalsHubはユーザーが自分のPalsを共有・販売できるマーケットプレイスです。',
+          '**PocketPal Plus。**App StoreおよびGoogle Play版の任意の買い切り購入で、ハンズフリー音声会話とローカルAPIサーバーが追加されます。ソースからビルドした版とGitHub ReleasesのAPKには、購入なしで両方が含まれます。',
+          '**音声入力とオンデバイスの音声。**ディクテーションにはオンデバイスのWhisper音声認識（whisper.cpp）を使用します。読み上げには、Kokoro、Kitten、Supertonicなどのオンデバイスのニューラル音声、または端末のシステム音声を利用できます。',
+          '**ローカルAPIサーバー。**読み込んだモデルをOpenAI互換のHTTP API（/v1/chat/completions）として提供できます。デフォルトでは同じ端末上のアプリだけがアクセスでき、他の端末やWebページからのアクセスは別のスイッチで許可します。',
           '**Talents（ツール呼び出し）。** 単なるプレーンテキスト生成ではなく、会話の途中でモデルが定義済みのツールを呼び出せるエージェント的なフローに対応しています。',
           '**チャット内インターネット検索。** 最近のリリースでは、Brave、Tavily、Exaなどのプロバイダーからユーザー自身が取得したAPIキーを使って、チャットからWeb検索ができます。これはオプションで、組み込みの検索サービスではなく利用者自身のキーが必要です。',
           '**音声読み上げ（TTS）。** 応答を音声で読み上げる機能があり、最近のリリースで対応言語が拡大しています。',
@@ -2084,7 +2130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PocketPal AIは無料ですか？',
-            a: 'はい。PocketPal AIは無料でダウンロードでき、ダウンロードしたモデルとのチャットも無料です。アプリはMITライセンスのオープンソースです。オプションのアプリ内マーケットプレイスPalsHubがコミュニティ製のプレミアムアシスタントプリセットを販売していますが、基本のチャット機能にサブスクリプションや課金の壁はありません。',
+            a: 'はい、チャットは無料です。PocketPal AIはダウンロードも、ダウンロード済みモデルとのチャットも無料で、アプリはMITライセンスのオープンソースです。任意の有料オプションは2つあり、PalsHubのプレミアムプリセットと、ストア版の買い切り購入でハンズフリー音声会話とローカルAPIサーバーを追加するPocketPal Plusです。',
           },
           {
             q: 'PocketPal AIを開発したのは誰ですか？',
@@ -2122,7 +2168,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'PocketPal AIで70Bパラメータのような大規模モデルを実行できますか？',
             a: 'いいえ。現行のフラッグシップ端末を含め、スマートフォンのハードウェアにはその規模のモデルを実用的にローカル実行するのに十分なRAMがありません。PocketPal AIは小型・中型モデル（およそ8Bパラメータ程度まで）向けに作られています。より大きなモデルが必要な場合は、代わりにデスクトップワークステーションやクラウドAPIを利用してください。',
           },
-          { q: "PocketPal AIの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1)によれば、GitHub上のPocketPal AIの最新リリースは1.25.1で、2026年12月2日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: "PocketPal AIの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1)によれば、GitHub上のPocketPal AIの最新リリースは1.25.1で、2026年12月2日に公開されています。メインブランチへの直近のコード変更は2026年12月10日です（[コミット履歴](https://github.com/a-ghorbani/pocketpal-ai/commits/main)による）。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: "PocketPal AIは安全ですか？", a: "PocketPal AIはMITライセンスで、ソースコードが公開されているため、誰でもアプリの動作を確認できます。プロジェクトのREADMEによると、チャットやドキュメントが端末の外に出るのは、ウェブ検索やページ読み取り、リモートサーバー、端末がオンラインで実行するシステム音声など、ユーザーがオンにした機能を使う場合に限られます。モデルや音声のダウンロード、PalsHubと購入、端末の互換性ルール、任意のベンチマークリーダーボードはネットワークを使いますが、チャットは添付されません。PromptQuorumはこのアプリの監査も、これらの記述のテストも行っていません。App StoreまたはGoogle Playの公式ページからインストールし、[README](https://github.com/a-ghorbani/pocketpal-ai)のプライバシーに関する注記をご確認ください。" },
+          { q: "PocketPal AIは日本語で使えますか？", a: "プロジェクトのREADMEによると、インターフェースは16言語で利用でき、リポジトリにはドイツ語、フランス語、スペイン語、日本語、韓国語、中国語、ポルトガル語、アラビア語などの翻訳が含まれています。チャットの回答言語は読み込んだモデルによって決まります。PromptQuorumは英語以外の回答品質をテストしていません。" },
+          { q: "PocketPal AIは音声入力とローカルAPIに対応していますか？", a: "はい、READMEによると対応しています。ディクテーションにはオンデバイスのWhisper音声認識を使用し、返信はオンデバイスの音声または端末のシステム音声で読み上げられます。ハンズフリー音声会話とOpenAI互換のローカルAPIサーバーはPocketPal Plusに含まれます。デフォルトでは同じ端末上のアプリだけがAPIサーバーにアクセスでき、他の端末やWebページからのアクセスは別の設定です（[プロジェクトのAPIドキュメント](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)による）。" },
         ],
       },
       verdict: {
@@ -2140,6 +2189,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store上のPocketPal AI](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — iOS/iPadOSでの提供状況。',
           '[Google Play上のPocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai) — Androidでの提供状況。',
           '[「PocketPal AI: Tiny LLMs in the Pocket」Asghar Ghorbani著、Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — プロジェクトの起源と開発者の動機。',
+          '[PocketPal AIのREADME](https://github.com/a-ghorbani/pocketpal-ai#readme) — 機能、PocketPal Plus、プライバシーに関する注記、対応するインターフェース言語。',
+          '[PocketPal AIのローカルAPIサーバーのドキュメント](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — エンドポイント、認証、Webアプリからのアクセスルール。',
         ],
       },
       relatedReading: {
@@ -2163,7 +2214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/pocketpal-ai-review',
       inLanguage: 'ja',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2192,8 +2243,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-pt.webp',
@@ -2223,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**O PocketPal AI é um app gratuito e de código aberto (licença MIT) que executa modelos de linguagem GGUF inteiramente no seu iPhone, iPad ou dispositivo Android, sem dependência de nuvem para o chat.** Criado pelo desenvolvedor Asghar Ghorbani e hospedado no [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (mais de 8.000 estrelas no momento desta análise), ele oferece download rápido de modelos como Gemma 2, Qwen, Phi e Danube 3, além de poder carregar qualquer outro arquivo GGUF obtido no Hugging Face. O app base não custa nada; um marketplace opcional dentro do app, o PalsHub, vende predefinições de assistente premium, mas conversar com um modelo baixado é gratuito.',
+      `**O PocketPal AI é um app gratuito e de código aberto (licença MIT) que executa modelos de linguagem GGUF inteiramente no seu iPhone, iPad ou dispositivo Android, sem dependência de nuvem para o chat.** Criado pelo desenvolvedor Asghar Ghorbani e hospedado no [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (mais de ${ST.pt('pocketpal-ai','bare')} estrelas no momento desta análise), ele oferece download rápido de modelos como Gemma 2, Qwen, Phi e Danube 3, além de poder carregar qualquer outro arquivo GGUF obtido no Hugging Face. O app base não custa nada; um marketplace opcional dentro do app, o PalsHub, vende predefinições de assistente premium, mas conversar com um modelo baixado é gratuito. A conversa por voz mãos livres e o servidor de API local exigem o PocketPal Plus, uma compra única opcional nas versões da App Store e do Google Play, segundo o README do projeto.`,
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena instalar o PocketPal AI para chat de IA privado e offline?',
@@ -2234,9 +2285,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Disponível na [App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) (iPhone/iPad) e no [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) (Android).',
           'Traz download com um toque de Gemma 2, Qwen, Phi e Danube 3, além de suporte a qualquer arquivo GGUF personalizado do Hugging Face.',
           'Desenvolvido por uma única pessoa, Asghar Ghorbani, como projeto pessoal de código aberto — não uma empresa financiada.',
-          'O marketplace opcional PalsHub vende predefinições de assistente premium via compra no app; o app de chat base em si não tem nenhuma barreira de pagamento.',
+          'Extras pagos opcionais: as predefinições premium do PalsHub e o PocketPal Plus (compra única nas versões das lojas, para conversa por voz mãos livres e servidor de API local); conversar com um modelo baixado não tem paywall.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2278,12 +2329,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Executa modelos GGUF via llama.cpp inteiramente no dispositivo — sem conta, sem ida e volta a servidor para conversar.',
           'Traz download com um toque de Gemma 2, Qwen, Phi e Danube 3; qualquer outro modelo GGUF do Hugging Face pode ser carregado manualmente.',
           'Disponível na App Store (iPhone/iPad) e no Google Play (Android); não há versão para Mac, Windows ou Linux.',
-          'O app base não tem assinatura; um marketplace opcional, o PalsHub, vende predefinições de assistente premium via compra no app.',
+          'O app base não tem assinatura; os extras pagos opcionais são as predefinições premium do PalsHub e o PocketPal Plus, uma compra única nas versões das lojas para voz mãos livres e servidor de API local.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no [repositório do GitHub](https://github.com/a-ghorbani/pocketpal-ai) público, na documentação do próprio projeto e nas fichas da App Store e do Google Play, verificadas em setembro de 2026. A PromptQuorum não realizou testes práticos independentes do PocketPal AI para esta análise — os números de desempenho abaixo são orientações gerais de hardware para LLMs locais, não medições específicas deste app.',
+            text: 'Esta análise se baseia no [repositório do GitHub](https://github.com/a-ghorbani/pocketpal-ai) público, na documentação do próprio projeto e nas fichas da App Store e do Google Play. A PromptQuorum não realizou testes práticos independentes do PocketPal AI para esta análise — os números de desempenho abaixo são orientações gerais de hardware para LLMs locais, não medições específicas deste app.',
           },
         ],
       },
@@ -2301,13 +2352,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quem criou o PocketPal AI?',
         content: [
           '**O PocketPal AI foi criado por Asghar Ghorbani, que começou o projeto como algo pessoal para rodar modelos de linguagem pequenos no próprio celular, antes de publicá-lo como código aberto após despertar interesse externo.** Ghorbani escreveu sobre a origem e a motivação do projeto em uma [publicação no Medium, "PocketPal AI: Tiny LLMs in the Pocket"](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75), descrevendo o objetivo como levar o poder de modelos de linguagem pequenos direto para o bolso.',
-          'O projeto é mantido no tempo livre do desenvolvedor, e não por uma empresa financiada ou equipe dedicada — a própria documentação de início do repositório deixa isso claro, o que vale saber antes de esperar tempos de resposta de suporte no nível empresarial. O repositório no GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) acumulou mais de 8.000 estrelas e mais de 850 forks no momento desta análise, e continua recebendo lançamentos regulares com suporte a novos modelos, mudanças de interface e novos recursos, como busca na internet integrada, fixação de conversas e exportação em Markdown.',
+          `O projeto é mantido no tempo livre do desenvolvedor, e não por uma empresa financiada ou equipe dedicada — a própria documentação de início do repositório deixa isso claro, o que vale saber antes de esperar tempos de resposta de suporte no nível empresarial. O repositório no GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) acumulou mais de ${ST.pt('pocketpal-ai','bare')} estrelas e mais de 1.200 forks no momento desta análise, e continua recebendo lançamentos regulares com suporte a novos modelos, mudanças de interface e novos recursos, como busca na internet integrada, fixação de conversas e exportação em Markdown.`,
         ],
         items: [
           'Desenvolvedor: Asghar Ghorbani (GitHub: [a-ghorbani](https://github.com/a-ghorbani)), trabalhando de forma independente, não como empresa.',
           'Começou como projeto pessoal para rodar modelos de linguagem pequenos no dispositivo; publicado como código aberto após despertar interesse público.',
           'Licença: MIT — permissiva, de uso, modificação e redistribuição livres.',
-          'Mais de 8.000 estrelas no GitHub e mais de 850 forks no momento desta análise, com rastreamento de issues ativo e histórico de pull requests.',
+          `Mais de ${ST.pt('pocketpal-ai','bare')} estrelas no GitHub e mais de 1.200 forks no momento desta análise, com rastreamento de issues ativo e histórico de pull requests.`,
           'Ritmo de desenvolvimento: lançamentos pontuais frequentes com atualizações do motor de execução, novos recursos de interface e suporte a idiomas ampliado, mantidos de forma voluntária.',
         ],
       },
@@ -2396,13 +2447,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'Quanto custa o PocketPal AI?',
         content: [
-          '**O PocketPal AI é gratuito para baixar e gratuito para conversar com um modelo baixado localmente — não há assinatura, e o código-fonte é público sob licença MIT.** O único componente pago encontrado no app é o PalsHub, um marketplace dentro do app onde membros da comunidade podem publicar e vender "Pals" premium (predefinições de assistente personalizáveis); as compras no app do PalsHub estão disponíveis em iOS e Android dependendo da região.',
+          '**O PocketPal AI é gratuito para baixar e gratuito para conversar com um modelo baixado localmente — não há assinatura, e o código-fonte é público sob a licença MIT.** Existem dois componentes pagos opcionais: o PalsHub, um marketplace dentro do app em que membros da comunidade publicam e vendem "Pals" premium (predefinições de assistente personalizáveis), e o PocketPal Plus, uma compra única nas versões da App Store e do Google Play que adiciona conversa por voz mãos livres e um servidor de API local (segundo o [README do projeto](https://github.com/a-ghorbani/pocketpal-ai)). Versões compiladas a partir do código-fonte e o APK do GitHub Releases incluem os recursos Plus sem compra. A PromptQuorum não testou nenhuma das duas compras.',
           'Como o app e sua função de execução de modelos são de código aberto e gratuitos, o único custo contínuo para o usuário é o espaço de armazenamento e a banda necessários para baixar os arquivos de modelo GGUF — um modelo quantizado de 3 a 4 bilhões de parâmetros costuma pesar alguns gigabytes, e modelos maiores proporcionalmente mais.',
         ],
         items: [
           '**App base:** Gratuito, sem assinatura, software de código aberto sob licença MIT.',
           '**Conversar com modelos baixados:** Gratuito — sem cobrança por mensagem ou token, já que a inferência roda no seu próprio dispositivo.',
           '**Marketplace PalsHub:** Compras opcionais no app para predefinições de assistente premium criadas pela comunidade; a função de chat base não exige isso.',
+          '**PocketPal Plus:** compra única opcional nas versões das lojas para conversa por voz mãos livres e servidor de API local; o chat básico não depende dela.',
           '**Custo de armazenamento:** Não é monetário, mas é real — cada modelo GGUF baixado ocupa armazenamento do dispositivo, tipicamente vários gigabytes por modelo.',
         ],
       },
@@ -2414,6 +2466,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals e PalsHub.** "Pals" são predefinições de assistente personalizáveis (prompt de sistema, modelo e comportamento agrupados); o PalsHub é um marketplace onde os usuários podem compartilhar ou vender seus próprios Pals.',
+          '**PocketPal Plus.** Uma compra única opcional nas versões da App Store e do Google Play que adiciona conversa por voz mãos livres e um servidor de API local; versões compiladas a partir do código-fonte e o APK do GitHub Releases incluem ambos sem compra.',
+          '**Entrada de voz e vozes no dispositivo.** O ditado usa o reconhecimento de voz Whisper no dispositivo (whisper.cpp); a síntese de fala pode usar vozes neurais no dispositivo, como Kokoro, Kitten e Supertonic, ou as vozes do sistema do celular.',
+          '**Servidor de API local.** O modelo carregado pode ser servido por uma API HTTP compatível com a OpenAI (/v1/chat/completions); por padrão, só apps no mesmo dispositivo conseguem acessá-lo, e o acesso a partir de outros dispositivos ou páginas web é uma configuração separada.',
           '**Talents (chamadas de ferramentas).** O app suporta um fluxo do tipo agente, em que um modelo pode invocar ferramentas definidas no meio da conversa em vez de apenas gerar texto simples.',
           '**Busca na internet no chat.** Versões recentes permitem que um chat pesquise na web usando uma chave de API própria do usuário, de provedores como Brave, Tavily ou Exa — isso é opcional e exige a chave do próprio usuário, não um serviço de busca embutido.',
           '**Saída de texto para fala.** O app pode ler as respostas em voz alta, com suporte a idiomas em expansão em versões recentes.',
@@ -2521,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O PocketPal AI é gratuito?',
-            a: 'Sim. O PocketPal AI é gratuito para baixar e gratuito para conversar com um modelo baixado, e o app é de código aberto sob licença MIT. Um marketplace opcional dentro do app, o PalsHub, vende predefinições de assistente premium criadas pela comunidade, mas a função de chat principal não tem assinatura nem barreira de pagamento.',
+            a: 'Sim, para conversar. O PocketPal AI é gratuito para baixar e gratuito para conversar com um modelo baixado, e o app é de código aberto sob a licença MIT. Existem dois extras pagos opcionais: as predefinições premium do PalsHub e o PocketPal Plus, uma compra única nas versões das lojas que adiciona a conversa por voz mãos livres e o servidor de API local.',
           },
           {
             q: 'Quem desenvolveu o PocketPal AI?',
@@ -2559,7 +2614,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Posso rodar modelos grandes, como modelos de 70B parâmetros, no PocketPal AI?',
             a: 'Não. O hardware de celulares, incluindo os aparelhos topo de linha atuais, não tem RAM suficiente para rodar na prática modelos dessa escala localmente. O PocketPal AI é feito para modelos pequenos e médios (até aproximadamente 8B parâmetros); quem precisa de modelos maiores deve usar uma workstation de desktop ou uma API na nuvem.',
           },
-          { q: "Qual é a versão mais recente do PocketPal AI?", a: "A versão mais recente do PocketPal AI no GitHub é a 1.25.1, publicada em 2 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
+          { q: "Qual é a versão mais recente do PocketPal AI?", a: "A versão mais recente do PocketPal AI no GitHub é a 1.25.1, publicada em 2 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1). A alteração de código mais recente no branch principal é de 10 de dezembro de 2026 (segundo o [histórico de commits](https://github.com/a-ghorbani/pocketpal-ai/commits/main)). A PromptQuorum não testou esta versão." },
+          { q: "O PocketPal AI é seguro?", a: "O PocketPal AI usa a licença MIT e seu código-fonte é público, então qualquer pessoa pode verificar o que o app faz. Segundo o README do projeto, chats e documentos só saem do dispositivo por recursos que você ativa, como busca na web e leitura de páginas, um servidor remoto ou uma voz do sistema que o celular executa online; downloads de modelos e vozes, PalsHub e compras, regras de compatibilidade de dispositivos e o ranking de benchmarks opcional usam a rede, mas não anexam seus chats. A PromptQuorum não auditou o app nem testou essas afirmações; instale-o apenas pela página da App Store ou do Google Play e leia a nota de privacidade no [README](https://github.com/a-ghorbani/pocketpal-ai)." },
+          { q: "O PocketPal AI está disponível em português, alemão, francês ou japonês?", a: "Segundo o README do projeto, a interface está disponível em 16 idiomas, e o repositório inclui traduções para alemão, francês, espanhol, japonês, coreano, chinês, português e árabe, entre outros. O idioma em que um chat responde depende do modelo carregado; a PromptQuorum não testou a qualidade das respostas em outros idiomas além do inglês." },
+          { q: "O PocketPal AI aceita entrada de voz e uma API local?", a: "Sim, segundo o README: o ditado usa o reconhecimento de voz Whisper no dispositivo, as respostas podem ser lidas em voz alta por vozes no dispositivo ou pelas vozes do sistema do celular, e a conversa por voz mãos livres e um servidor de API local compatível com a OpenAI fazem parte do PocketPal Plus. Por padrão, só apps no mesmo dispositivo acessam o servidor de API; o acesso a partir de outros dispositivos ou páginas web é uma configuração separada, segundo a [documentação da API do projeto](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)." },
         ],
       },
       verdict: {
@@ -2577,6 +2635,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PocketPal AI na App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — disponibilidade para iOS/iPadOS.',
           '[PocketPal AI no Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) — disponibilidade para Android.',
           '["PocketPal AI: Tiny LLMs in the Pocket" por Asghar Ghorbani, Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — origem do projeto e motivação do desenvolvedor.',
+          '[README do PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai#readme) — recursos, PocketPal Plus, nota de privacidade e idiomas da interface.',
+          '[Documentação do servidor de API local do PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — endpoints, autenticação e regras de acesso para apps web.',
         ],
       },
       relatedReading: {
@@ -2600,7 +2660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/pocketpal-ai-review',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2628,8 +2688,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-ar.webp',
@@ -2659,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AI تطبيق مجاني ومفتوح المصدر (ترخيص MIT) يشغّل نماذج لغوية بصيغة GGUF بالكامل على جهاز iPhone أو iPad أو Android الخاص بك، دون أي اعتماد على السحابة للمحادثة.** طوّره Asghar Ghorbani واستضافه على [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (بأكثر من 8,000 نجمة وقت إعداد هذه المراجعة)، ويوفّر تنزيلًا سريعًا لنماذج مثل Gemma 2 وQwen وPhi وDanube 3، ويمكنه تحميل أي ملف GGUF آخر تحصل عليه من Hugging Face. التطبيق الأساسي لا يكلّف شيئًا؛ ويبيع سوق اختياري داخل التطبيق باسم PalsHub إعدادات مساعد مدفوعة، لكن المحادثة مع نموذج تم تنزيله مجانية.',
+      `**PocketPal AI تطبيق مجاني ومفتوح المصدر (ترخيص MIT) يشغّل نماذج لغوية بصيغة GGUF بالكامل على جهاز iPhone أو iPad أو Android الخاص بك، دون أي اعتماد على السحابة للمحادثة.** طوّره Asghar Ghorbani واستضافه على [GitHub](https://github.com/a-ghorbani/pocketpal-ai) (بأكثر من ${ST.ar('pocketpal-ai','bare')} نجمة وقت إعداد هذه المراجعة)، ويوفّر تنزيلًا سريعًا لنماذج مثل Gemma 2 وQwen وPhi وDanube 3، ويمكنه تحميل أي ملف GGUF آخر تحصل عليه من Hugging Face. التطبيق الأساسي لا يكلّف شيئًا؛ ويبيع سوق اختياري داخل التطبيق باسم PalsHub إعدادات مساعد مدفوعة، لكن المحادثة مع نموذج تم تنزيله مجانية. تتطلب المحادثة الصوتية دون استخدام اليدين وخادم API المحلي تطبيق PocketPal Plus، وهو عملية شراء اختيارية لمرة واحدة في نسختي App Store وGoogle Play، بحسب ملف README الخاص بالمشروع.`,
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق تثبيت PocketPal AI للمحادثة الخاصة وغير المتصلة بالإنترنت مع الذكاء الاصطناعي؟',
@@ -2670,9 +2730,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'متاح على [App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) (iPhone/iPad) وعلى [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) (Android).',
           'يوفّر تنزيلًا بلمسة واحدة لنماذج Gemma 2 وQwen وPhi وDanube 3، إضافة إلى دعم أي ملف GGUF مخصص من Hugging Face.',
           'طوّره شخص واحد، Asghar Ghorbani، كمشروع شخصي مفتوح المصدر — وليس شركة ممولة.',
-          'يبيع سوق PalsHub الاختياري إعدادات مساعد مدفوعة عبر الشراء داخل التطبيق؛ أما تطبيق المحادثة الأساسي نفسه فلا يحتوي على أي حاجز دفع.',
+          'إضافات مدفوعة اختيارية: إعدادات PalsHub المتميزة وPocketPal Plus (شراء لمرة واحدة في نسخ المتجرين للمحادثة الصوتية دون استخدام اليدين وخادم API المحلي)؛ أما الدردشة مع نموذج تم تنزيله فلا تتطلب أي دفع.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2714,12 +2774,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يشغّل نماذج GGUF عبر llama.cpp بالكامل على الجهاز — دون حساب ودون أي اتصال بخادم للمحادثة.',
           'يوفّر تنزيلًا بلمسة واحدة لنماذج Gemma 2 وQwen وPhi وDanube 3؛ ويمكن تحميل أي نموذج GGUF آخر من Hugging Face يدويًا.',
           'متاح على App Store (iPhone/iPad) وGoogle Play (Android)؛ لا توجد نسخة لـ Mac أو Windows أو Linux.',
-          'التطبيق الأساسي بلا اشتراك؛ ويبيع سوق PalsHub الاختياري إعدادات مساعد مدفوعة عبر الشراء داخل التطبيق.',
+          'لا يتطلب التطبيق الأساسي اشتراكًا؛ والإضافات المدفوعة الاختيارية هي إعدادات PalsHub المتميزة وPocketPal Plus، وهو شراء لمرة واحدة في نسخ المتجرين للصوت دون استخدام اليدين وخادم API المحلي.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى [مستودع GitHub](https://github.com/a-ghorbani/pocketpal-ai) العام، ووثائق المشروع الداخلية، وصفحتَي App Store وGoogle Play، وقد تم التحقق منها في سبتمبر 2026. لم تُجرِ PromptQuorum اختبارات عملية مستقلة على PocketPal AI لهذه المراجعة — أرقام الأداء أدناه إرشادات عامة للأجهزة الخاصة بنماذج اللغة المحلية، وليست قياسات خاصة بهذا التطبيق.',
+            text: 'تستند هذه المراجعة إلى [مستودع GitHub](https://github.com/a-ghorbani/pocketpal-ai) العام، ووثائق المشروع الداخلية، وصفحتَي App Store وGoogle Play. لم تُجرِ PromptQuorum اختبارات عملية مستقلة على PocketPal AI لهذه المراجعة — أرقام الأداء أدناه إرشادات عامة للأجهزة الخاصة بنماذج اللغة المحلية، وليست قياسات خاصة بهذا التطبيق.',
           },
         ],
       },
@@ -2737,13 +2797,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'من طوّر PocketPal AI؟',
         content: [
           '**أنشأ PocketPal AI المطوّر Asghar Ghorbani، الذي بدأه كمشروع جانبي شخصي لتشغيل نماذج لغوية صغيرة على هاتفه الخاص، قبل أن ينشره مفتوح المصدر بعد أن جذب اهتمامًا خارجيًا.** كتب Ghorbani عن أصل المشروع ودافعه في [منشور على Medium بعنوان "PocketPal AI: Tiny LLMs in the Pocket"](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75)، واصفًا الهدف بأنه وضع قوة النماذج اللغوية الصغيرة مباشرة في الجيب.',
-          'يُصان المشروع في وقت فراغ المطوّر، وليس من قِبل شركة ممولة أو فريق مخصص — وتوثيق الإعداد الخاص بالمستودع نفسه يوضح ذلك صراحة، وهو أمر يستحق معرفته قبل توقّع أوقات استجابة دعم على مستوى الشركات. جمع مستودع GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) أكثر من 8,000 نجمة وأكثر من 850 نسخة فرعية (fork) وقت إعداد هذه المراجعة، ولا يزال يتلقى إصدارات منتظمة تشمل دعم نماذج جديدة، وتغييرات في الواجهة، وإضافات وظيفية مثل البحث عبر الإنترنت، وتثبيت المحادثات، والتصدير إلى Markdown.',
+          `يُصان المشروع في وقت فراغ المطوّر، وليس من قِبل شركة ممولة أو فريق مخصص — وتوثيق الإعداد الخاص بالمستودع نفسه يوضح ذلك صراحة، وهو أمر يستحق معرفته قبل توقّع أوقات استجابة دعم على مستوى الشركات. جمع مستودع GitHub ([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)) أكثر من ${ST.ar('pocketpal-ai','bare')} نجمة وأكثر من 1,200 نسخة فرعية (fork) وقت إعداد هذه المراجعة، ولا يزال يتلقى إصدارات منتظمة تشمل دعم نماذج جديدة، وتغييرات في الواجهة، وإضافات وظيفية مثل البحث عبر الإنترنت، وتثبيت المحادثات، والتصدير إلى Markdown.`,
         ],
         items: [
           'المطوّر: Asghar Ghorbani (GitHub: [a-ghorbani](https://github.com/a-ghorbani))، يعمل بشكل مستقل وليس كشركة.',
           'بدأ كمشروع شخصي لتشغيل نماذج لغوية صغيرة على الجهاز؛ نُشر مفتوح المصدر بعد اكتسابه اهتمامًا عامًا.',
           'الترخيص: MIT — تساهلي، يتيح الاستخدام والتعديل وإعادة التوزيع بحرية.',
-          'أكثر من 8,000 نجمة على GitHub وأكثر من 850 نسخة فرعية وقت إعداد هذه المراجعة، مع متتبّع مشكلات نشط وسجل طلبات دمج (pull requests).',
+          `أكثر من ${ST.ar('pocketpal-ai','bare')} نجمة على GitHub وأكثر من 1,200 نسخة فرعية وقت إعداد هذه المراجعة، مع متتبّع مشكلات نشط وسجل طلبات دمج (pull requests).`,
           'وتيرة التطوير: إصدارات نقطية متكررة تضيف تحديثات لمحرك التشغيل، وميزات واجهة جديدة، ودعم لغات موسّعًا، تُصان على أساس تطوعي.',
         ],
       },
@@ -2832,13 +2892,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'كم تكلفة PocketPal AI؟',
         content: [
-          '**PocketPal AI مجاني للتنزيل ومجاني للمحادثة مع نموذج تم تنزيله محليًا — لا يوجد اشتراك، والكود المصدري متاح للعامة بموجب ترخيص MIT.** المكوّن المدفوع الوحيد الموجود في التطبيق هو PalsHub، وهو سوق داخل التطبيق يمكن لأعضاء المجتمع من خلاله نشر وبيع "Pals" مدفوعة (إعدادات مساعد قابلة للتخصيص)؛ وتتوفر مشتريات PalsHub داخل التطبيق على iOS وAndroid وفقًا للمنطقة.',
+          '**تنزيل PocketPal AI مجاني، والدردشة مع نموذج تم تنزيله محليًا مجانية كذلك — لا يوجد اشتراك، والشيفرة المصدرية متاحة للعموم بترخيص MIT.** وهناك مكوّنان مدفوعان اختياريان: PalsHub، وهو سوق داخل التطبيق ينشر فيه أعضاء المجتمع "Pals" متميزة (إعدادات مساعد قابلة للتخصيص) ويبيعونها، وPocketPal Plus، وهو شراء لمرة واحدة في نسختي App Store وGoogle Play يضيف المحادثة الصوتية دون استخدام اليدين وخادم API محليًا (بحسب [README المشروع](https://github.com/a-ghorbani/pocketpal-ai)). أما النسخ المبنية من الشيفرة المصدرية وملف APK على GitHub Releases فتتضمن ميزات Plus دون شراء. لم تختبر PromptQuorum أيًّا من الشراءين.',
           'بما أن التطبيق ووظيفة تشغيل النماذج فيه مفتوحان المصدر ومجانيان، فإن التكلفة المستمرة الوحيدة على المستخدم هي مساحة التخزين والنطاق الترددي اللازمان لتنزيل ملفات نماذج GGUF — يبلغ حجم النموذج المكمّم من 3 إلى 4 مليارات معلمة عادةً بضعة غيغابايتات، والنماذج الأكبر أكبر حجمًا بما يتناسب مع ذلك.',
         ],
         items: [
           '**التطبيق الأساسي:** مجاني، بدون اشتراك، برمجية مفتوحة المصدر بترخيص MIT.',
           '**المحادثة مع النماذج التي تم تنزيلها:** مجانية — دون رسوم لكل رسالة أو رمز (توكن)، إذ يعمل الاستدلال على جهازك الخاص.',
           '**سوق PalsHub:** مشتريات اختيارية داخل التطبيق لإعدادات مساعد مدفوعة من المجتمع؛ وظيفة المحادثة الأساسية لا تتطلب ذلك.',
+          '**PocketPal Plus:** شراء اختياري لمرة واحدة في نسخ المتجرين للمحادثة الصوتية دون استخدام اليدين وخادم API المحلي؛ ولا تعتمد عليه وظيفة الدردشة الأساسية.',
           '**تكلفة التخزين:** ليست مالية، لكنها حقيقية — كل نموذج GGUF يتم تنزيله يستهلك مساحة تخزين على الجهاز، عادةً عدة غيغابايتات لكل نموذج.',
         ],
       },
@@ -2850,6 +2911,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals وPalsHub.** "Pals" هي إعدادات مساعد قابلة للتخصيص (تجمع بين أمر النظام والنموذج والسلوك)؛ وPalsHub سوق يمكن للمستخدمين من خلاله مشاركة أو بيع "Pals" الخاصة بهم.',
+          '**PocketPal Plus.** شراء اختياري لمرة واحدة في نسختي App Store وGoogle Play يضيف المحادثة الصوتية دون استخدام اليدين وخادم API محليًا؛ وتتضمن النسخ المبنية من الشيفرة المصدرية وملف APK على GitHub Releases كليهما دون شراء.',
+          '**الإدخال الصوتي والأصوات على الجهاز.** يستخدم الإملاء التعرف على الكلام Whisper على الجهاز (whisper.cpp)؛ ويمكن للقراءة الصوتية استخدام أصوات عصبية على الجهاز مثل Kokoro وKitten وSupertonic، أو أصوات النظام في الهاتف.',
+          '**خادم API محلي.** يمكن تقديم النموذج المحمَّل عبر واجهة HTTP متوافقة مع OpenAI (/v1/chat/completions)؛ وافتراضيًا لا يصل إليه سوى التطبيقات على الجهاز نفسه، أما الوصول من أجهزة أخرى أو صفحات الويب فيتطلب إعدادًا منفصلًا.',
           '**Talents (استدعاء الأدوات).** يدعم التطبيق تدفقًا شبيهًا بالوكيل (agent) حيث يمكن للنموذج استدعاء أدوات محددة في منتصف المحادثة بدلًا من توليد نص عادي فقط.',
           '**البحث عبر الإنترنت داخل المحادثة.** تتيح الإصدارات الحديثة للمحادثة البحث في الويب باستخدام مفتاح واجهة برمجة تطبيقات يوفّره المستخدم من مزوّدين مثل Brave أوTavily أوExa — وهذا اختياري ويتطلب مفتاح المستخدم الخاص، وليس خدمة بحث مضمّنة.',
           '**تحويل النص إلى كلام.** يمكن للتطبيق قراءة الردود بصوت عالٍ، مع دعم لغات آخذ في التوسع في الإصدارات الحديثة.',
@@ -2957,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل PocketPal AI مجاني؟',
-            a: 'نعم. PocketPal AI مجاني للتنزيل ومجاني للمحادثة مع نموذج تم تنزيله، والتطبيق مفتوح المصدر بترخيص MIT. يبيع سوق اختياري داخل التطبيق باسم PalsHub إعدادات مساعد مدفوعة من المجتمع، لكن وظيفة المحادثة الأساسية لا تحتوي على اشتراك أو حاجز دفع.',
+            a: 'نعم، للدردشة. تنزيل PocketPal AI مجاني، والدردشة مع نموذج تم تنزيله مجانية، والتطبيق مفتوح المصدر بترخيص MIT. وتوجد إضافتان مدفوعتان اختياريتان: إعدادات PalsHub المتميزة وPocketPal Plus، وهو شراء لمرة واحدة في نسخ المتجرين يضيف المحادثة الصوتية دون استخدام اليدين وخادم API المحلي.',
           },
           {
             q: 'من طوّر PocketPal AI؟',
@@ -2995,7 +3059,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يمكنني تشغيل نماذج كبيرة مثل نماذج 70 مليار معلمة على PocketPal AI؟',
             a: 'لا. لا تملك أجهزة الهواتف، بما فيها الأجهزة الرائدة الحالية، ذاكرة وصول عشوائي كافية لتشغيل نماذج بهذا الحجم عمليًا محليًا. صُمم PocketPal AI للنماذج الصغيرة والمتوسطة (حتى نحو 8 مليارات معلمة تقريبًا)؛ وينبغي لمن يحتاج نماذج أكبر استخدام محطة عمل لسطح المكتب أو واجهة برمجة تطبيقات سحابية بدلًا من ذلك.',
           },
-          { q: "ما أحدث إصدار من PocketPal AI؟", a: "أحدث إصدار من PocketPal AI على GitHub هو 1.25.1، نُشر في 2 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "ما أحدث إصدار من PocketPal AI؟", a: "أحدث إصدار من PocketPal AI على GitHub هو 1.25.1، نُشر في 2 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1). وآخر تغيير في الشيفرة على الفرع الرئيسي يعود إلى 10 ديسمبر 2026 (وفقًا لـ[سجل الإيداعات](https://github.com/a-ghorbani/pocketpal-ai/commits/main)). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "هل PocketPal AI آمن؟", a: "يعمل PocketPal AI بترخيص MIT وشيفرته المصدرية متاحة للعموم، لذا يمكن لأي شخص فحص ما يفعله التطبيق. وبحسب README المشروع، لا تغادر المحادثات والمستندات الجهاز إلا عبر ميزات تفعّلها بنفسك، مثل البحث في الويب وقراءة الصفحات أو خادم بعيد أو صوت نظام يشغّله الهاتف عبر الإنترنت؛ أما تنزيل النماذج والأصوات وPalsHub والمشتريات وقواعد توافق الأجهزة ولوحة المتصدرين الاختيارية للاختبارات فتستخدم الشبكة دون إرفاق محادثاتك. لم تُجرِ PromptQuorum تدقيقًا للتطبيق ولم تختبر هذه الإفادات؛ ثبّته من صفحته في App Store أو Google Play فقط، واقرأ ملاحظة الخصوصية في [README](https://github.com/a-ghorbani/pocketpal-ai)." },
+          { q: "هل يتوفر PocketPal AI بالعربية؟", a: "بحسب README المشروع، تتوفر الواجهة بـ16 لغة، ويتضمن المستودع ترجمات للألمانية والفرنسية والإسبانية واليابانية والكورية والصينية والبرتغالية والعربية وغيرها. أما لغة إجابات الدردشة فتعتمد على النموذج المحمَّل؛ ولم تختبر PromptQuorum جودة الإجابات بغير الإنجليزية." },
+          { q: "هل يدعم PocketPal AI الإدخال الصوتي وواجهة API محلية؟", a: "نعم، بحسب README: يستخدم الإملاء التعرف على الكلام Whisper على الجهاز، ويمكن قراءة الردود بأصوات على الجهاز أو بأصوات النظام في الهاتف، وتدخل المحادثة الصوتية دون استخدام اليدين وخادم API محلي متوافق مع OpenAI ضمن PocketPal Plus. وافتراضيًا لا يصل إلى خادم API سوى التطبيقات على الجهاز نفسه؛ أما الوصول من أجهزة أخرى أو صفحات الويب فهو إعداد منفصل، وفقًا لـ[وثائق API الخاصة بالمشروع](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)." },
         ],
       },
       verdict: {
@@ -3013,6 +3080,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[PocketPal AI على App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — التوفر على iOS/iPadOS.',
           '[PocketPal AI على Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai) — التوفر على Android.',
           '["PocketPal AI: Tiny LLMs in the Pocket" بقلم Asghar Ghorbani، Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — أصل المشروع ودافع المطوّر.',
+          '[README الخاص بـPocketPal AI](https://github.com/a-ghorbani/pocketpal-ai#readme) — الميزات وPocketPal Plus وملاحظة الخصوصية ولغات الواجهة المدعومة.',
+          '[وثائق خادم API المحلي في PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — نقاط النهاية والمصادقة وقواعد وصول تطبيقات الويب.',
         ],
       },
       relatedReading: {
@@ -3036,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/pocketpal-ai-review',
       inLanguage: 'ar',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -3064,8 +3133,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-zh.webp',
@@ -3095,7 +3164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AI 是一款免费开源（MIT 许可证）应用，可完全在你的 iPhone、iPad 或 Android 设备上运行 GGUF 语言模型，聊天时不依赖云端。** 由开发者 Asghar Ghorbani 打造，托管在 [GitHub](https://github.com/a-ghorbani/pocketpal-ai)（测评时星标数超过 8,000），支持一键下载 Gemma 2、Qwen、Phi、Danube 3 等模型，也可加载从 Hugging Face 获取的任何其他 GGUF 文件。基础应用完全免费；一个名为 PalsHub 的可选应用内市场出售高级助手预设，但与已下载模型聊天本身是免费的。',
+      `**PocketPal AI 是一款免费开源（MIT 许可证）应用，可完全在你的 iPhone、iPad 或 Android 设备上运行 GGUF 语言模型，聊天时不依赖云端。** 由开发者 Asghar Ghorbani 打造，托管在 [GitHub](https://github.com/a-ghorbani/pocketpal-ai)（测评时星标数超过 ${ST.zh('pocketpal-ai','bare')}），支持一键下载 Gemma 2、Qwen、Phi、Danube 3 等模型，也可加载从 Hugging Face 获取的任何其他 GGUF 文件。基础应用完全免费；一个名为 PalsHub 的可选应用内市场出售高级助手预设，但与已下载模型聊天本身是免费的。根据项目 README，免提语音对话和本地 API 服务器需要 PocketPal Plus，这是 App Store 和 Google Play 版本中的可选一次性购买项目。`,
     quickAnswerTop: {
       zh: {
         question: '为了私密、离线的 AI 聊天，值得安装 PocketPal AI 吗？',
@@ -3106,9 +3175,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可在 [App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498)（iPhone/iPad）和 [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)（Android）下载。',
           '支持一键下载 Gemma 2、Qwen、Phi 和 Danube 3，并支持从 Hugging Face 加载任意自定义 GGUF 文件。',
           '由单一开发者 Asghar Ghorbani 作为个人开源项目开发——而非受资助的公司。',
-          '可选的 PalsHub 市场通过应用内购买出售高级助手预设；基础聊天应用本身没有任何付费门槛。',
+          '可选付费附加项：PalsHub 高级预设，以及 PocketPal Plus（商店版本中的一次性购买，用于免提语音对话和本地 API 服务器）；与已下载模型聊天没有付费门槛。',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -3150,12 +3219,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '通过 llama.cpp 完全在设备上运行 GGUF 模型——聊天无需账号，也无需服务器往返。',
           '支持一键下载 Gemma 2、Qwen、Phi 和 Danube 3；来自 Hugging Face 的其他任何 GGUF 模型均可手动加载。',
           '可在 App Store（iPhone/iPad）和 Google Play（Android）下载；没有 Mac、Windows 或 Linux 版本。',
-          '基础应用没有订阅费；一个名为 PalsHub 的可选市场通过应用内购买出售高级助手预设。',
+          '基础应用没有订阅；可选付费附加项为 PalsHub 高级预设，以及 PocketPal Plus（商店版本中的一次性购买，用于免提语音和本地 API 服务器）。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本测评基于公开的 [GitHub 仓库](https://github.com/a-ghorbani/pocketpal-ai)、项目内文档以及 App Store 和 Google Play 的页面信息，核实时间为 2026 年 9 月。PromptQuorum 并未针对本测评对 PocketPal AI 进行独立的实机基准测试——以下性能数据是本地 LLM 的通用硬件参考，而非针对该应用的具体实测。',
+            text: '本测评基于公开的 [GitHub 仓库](https://github.com/a-ghorbani/pocketpal-ai)、项目内文档以及 App Store 和 Google Play 的页面信息。PromptQuorum 并未针对本测评对 PocketPal AI 进行独立的实机基准测试——以下性能数据是本地 LLM 的通用硬件参考，而非针对该应用的具体实测。',
           },
         ],
       },
@@ -3173,13 +3242,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PocketPal AI 是谁开发的？',
         content: [
           '**PocketPal AI 由 Asghar Ghorbani 创建，他最初将其作为个人副业项目，用于在自己的手机上运行小型语言模型，在引起外界关注后将其开源。** Ghorbani 在一篇 [Medium 文章《PocketPal AI: Tiny LLMs in the Pocket》](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75)中讲述了项目的起源和动机，将目标描述为把小型语言模型的能力直接装进口袋。',
-          '该项目在开发者的业余时间维护，而非由受资助的公司或专职团队负责——仓库自身的入门文档也直接说明了这一点，在期待企业级支持响应速度之前值得了解这一点。截至本测评时，GitHub 仓库（[a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)）已累计获得超过 8,000 个星标和超过 850 次分叉，并持续收到常规更新，包括新模型支持、界面改动以及互联网搜索、聊天置顶、导出为 Markdown 等新功能。',
+          `该项目在开发者的业余时间维护，而非由受资助的公司或专职团队负责——仓库自身的入门文档也直接说明了这一点，在期待企业级支持响应速度之前值得了解这一点。截至本测评时，GitHub 仓库（[a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)）已累计获得超过 ${ST.zh('pocketpal-ai','bare')} 个星标和超过 1,200 次分叉，并持续收到常规更新，包括新模型支持、界面改动以及互联网搜索、聊天置顶、导出为 Markdown 等新功能。`,
         ],
         items: [
           '开发者：Asghar Ghorbani（GitHub：[a-ghorbani](https://github.com/a-ghorbani)），以个人身份独立开发，而非以公司名义。',
           '起初是在设备上运行小型语言模型的个人项目；获得公众关注后开源发布。',
           '许可证：MIT——宽松许可，可自由使用、修改和再分发。',
-          '截至本测评时，GitHub 星标数超过 8,000，分叉数超过 850，问题跟踪活跃，拉取请求历史丰富。',
+          `截至本测评时，GitHub 星标数超过 ${ST.zh('pocketpal-ai','bare')}，分叉数超过 1,200，问题跟踪活跃，拉取请求历史丰富。`,
           '开发节奏：频繁发布小版本更新，涵盖运行时更新、新界面功能以及不断扩展的语言支持，均以志愿方式维护。',
         ],
       },
@@ -3268,13 +3337,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'PocketPal AI 收费吗？',
         content: [
-          '**PocketPal AI 免费下载，与本地下载的模型聊天也完全免费——没有订阅费，源代码基于 MIT 许可证公开。** 应用中唯一发现的付费组成部分是 PalsHub，一个应用内市场，社区成员可在其中发布并出售高级“Pals”（可自定义的助手预设）；PalsHub 的应用内购买在 iOS 和 Android 上均可用，具体取决于所在地区。',
+          '**PocketPal AI 可免费下载，并可免费与本地下载的模型聊天——没有订阅，源代码以 MIT 许可证公开。**另有两个可选的付费组件：PalsHub 是应用内市场，社区成员可在其中发布并出售高级“Pals”（可自定义的助手预设）；PocketPal Plus 是 App Store 和 Google Play 版本中的一次性购买项目，可增加免提语音对话和本地 API 服务器（依据[项目 README](https://github.com/a-ghorbani/pocketpal-ai)）。从源代码构建的版本以及 GitHub Releases 上的 APK 无需购买即包含 Plus 功能。PromptQuorum 未测试这两项购买。',
           '由于应用及其模型运行功能是开源且免费的，用户唯一持续产生的成本是下载 GGUF 模型文件所需的存储空间和带宽——一个 30 亿到 40 亿参数的量化模型通常有几个 GB，更大的模型体积也相应更大。',
         ],
         items: [
           '**基础应用：** 免费，无订阅，MIT 许可证开源软件。',
           '**与已下载模型聊天：** 免费——由于推理在你自己的设备上运行，不按消息或按 token 收费。',
           '**PalsHub 市场：** 针对社区制作的高级助手预设的可选应用内购买；基础聊天功能不需要它。',
+          '**PocketPal Plus：**商店版本中可选的一次性购买，用于免提语音对话和本地 API 服务器；基础聊天功能不需要它。',
           '**存储成本：** 并非金钱成本，但确实存在——每个下载的 GGUF 模型都会占用设备存储，通常每个模型占用数 GB。',
         ],
       },
@@ -3286,6 +3356,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals 与 PalsHub。**“Pals”是将系统提示词、模型和行为打包在一起的可自定义助手预设；PalsHub 是一个市场，用户可在其中分享或出售自己的 Pals。',
+          '**PocketPal Plus。**App Store 和 Google Play 版本中可选的一次性购买项目，增加免提语音对话和本地 API 服务器；从源代码构建的版本和 GitHub Releases 上的 APK 无需购买即包含这两项。',
+          '**语音输入与设备端语音。**听写使用设备端 Whisper 语音识别（whisper.cpp）；朗读可使用 Kokoro、Kitten、Supertonic 等设备端神经语音，或手机的系统语音。',
+          '**本地 API 服务器。**已加载的模型可通过兼容 OpenAI 的 HTTP API（/v1/chat/completions）提供服务；默认只有同一设备上的应用可以访问，其他设备或网页的访问需单独开启。',
           '**Talents（工具调用）。** 该应用支持类似智能体（agent）的流程，模型可以在对话中途调用预定义工具，而不仅仅是生成纯文本。',
           '**聊天内互联网搜索。** 近期版本允许聊天使用用户自行提供的 API 密钥（来自 Brave、Tavily 或 Exa 等提供商）在网络上进行搜索——这是可选功能，需要用户自己的密钥，而非内置搜索服务。',
           '**文本转语音输出。** 该应用可以朗读回复内容，近期版本支持的语言数量也在扩展。',
@@ -3393,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PocketPal AI 是免费的吗？',
-            a: '是的。PocketPal AI 免费下载，与已下载模型聊天也完全免费，该应用基于 MIT 许可证开源。一个可选的应用内市场 PalsHub 会出售社区制作的高级助手预设，但核心聊天功能没有订阅费或付费门槛。',
+            a: '是的，聊天免费。PocketPal AI 可免费下载，并可免费与已下载的模型聊天，应用以 MIT 许可证开源。另有两个可选的付费附加项：PalsHub 高级预设，以及 PocketPal Plus（商店版本中的一次性购买，增加免提语音对话和本地 API 服务器）。',
           },
           {
             q: 'PocketPal AI 是谁开发的？',
@@ -3431,7 +3504,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '我可以在 PocketPal AI 上运行 700 亿参数这样的大模型吗？',
             a: '不可以。即使是当前的旗舰机型，手机硬件也没有足够的内存来实际支撑该规模模型的本地运行。PocketPal AI 是为中小型模型（大约最多 80 亿参数）设计的；需要更大模型的用户应改用台式工作站或云端 API。',
           },
-          { q: "PocketPal AI的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1)，PocketPal AI在GitHub上的最新版本为1.25.1，发布于2026年12月2日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
+          { q: "PocketPal AI的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1)，PocketPal AI在GitHub上的最新版本为1.25.1，发布于2026年12月2日。主分支最近一次代码变更为2026年12月10日（依据[提交历史](https://github.com/a-ghorbani/pocketpal-ai/commits/main)）。PromptQuorum未测试此版本。" },
+          { q: "PocketPal AI 安全吗？", a: "PocketPal AI 采用 MIT 许可证，源代码公开，任何人都可以检查应用的行为。根据项目 README，聊天和文档只会通过你主动开启的功能离开设备，例如网页搜索和页面读取、远程服务器，或手机在线运行的系统语音；模型和语音下载、PalsHub 与购买、设备兼容性规则以及可选的基准测试排行榜会使用网络，但不会附带你的聊天内容。PromptQuorum 未对该应用进行审计，也未测试这些说法；请仅通过 App Store 或 Google Play 的官方页面安装，并阅读 [README](https://github.com/a-ghorbani/pocketpal-ai) 中的隐私说明。" },
+          { q: "PocketPal AI 有中文版吗？", a: "根据项目 README，界面提供 16 种语言，仓库中包含德语、法语、西班牙语、日语、韩语、中文、葡萄牙语、阿拉伯语等翻译。聊天使用哪种语言回答取决于加载的模型；PromptQuorum 未测试非英语回答的质量。" },
+          { q: "PocketPal AI 支持语音输入和本地 API 吗？", a: "支持，依据 README：听写使用设备端 Whisper 语音识别，回复可用设备端语音或手机系统语音朗读，免提语音对话和兼容 OpenAI 的本地 API 服务器属于 PocketPal Plus。默认只有同一设备上的应用可以访问 API 服务器；其他设备或网页的访问是单独的设置（依据[项目的 API 文档](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md)）。" },
         ],
       },
       verdict: {
@@ -3449,6 +3525,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store 上的 PocketPal AI](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) —— iOS/iPadOS 可用性。',
           '[Google Play 上的 PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai) —— Android 可用性。',
           '[《PocketPal AI: Tiny LLMs in the Pocket》，Asghar Ghorbani 著，Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) —— 项目起源与开发者动机。',
+          '[PocketPal AI README](https://github.com/a-ghorbani/pocketpal-ai#readme) — 功能、PocketPal Plus、隐私说明和支持的界面语言。',
+          '[PocketPal AI 本地 API 服务器文档](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — 接口、身份验证和网页应用访问规则。',
         ],
       },
       relatedReading: {
@@ -3472,7 +3550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/pocketpal-ai-review',
       inLanguage: 'zh',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -3501,8 +3579,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pocketpal-ai-review-hero-ko.webp',
@@ -3532,7 +3610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Gemma 2', 'Qwen', 'Phi', 'Danube 3'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
     leadAnswerBlock:
-      '**PocketPal AI는 GGUF 언어 모델을 iPhone, iPad 또는 Android 기기에서 완전히 실행하는 무료 오픈소스(MIT 라이선스) 앱으로, 채팅에 클라우드 의존성이 없습니다.** 개발자 Asghar Ghorbani가 만들었으며 [GitHub](https://github.com/a-ghorbani/pocketpal-ai)에서 호스팅되고 있습니다(리뷰 시점 기준 8,000개 이상의 스타). Gemma 2, Qwen, Phi, Danube 3 등의 모델을 원탭으로 다운로드할 수 있으며, Hugging Face에서 받은 다른 GGUF 파일도 불러올 수 있습니다. 기본 앱은 무료이며, PalsHub라는 선택적 인앱 마켓플레이스가 프리미엄 어시스턴트 프리셋을 판매하지만, 다운로드한 모델과의 채팅 자체는 무료입니다.',
+      `**PocketPal AI는 GGUF 언어 모델을 iPhone, iPad 또는 Android 기기에서 완전히 실행하는 무료 오픈소스(MIT 라이선스) 앱으로, 채팅에 클라우드 의존성이 없습니다.** 개발자 Asghar Ghorbani가 만들었으며 [GitHub](https://github.com/a-ghorbani/pocketpal-ai)에서 호스팅되고 있습니다(리뷰 시점 기준 ${ST.ko('pocketpal-ai','bare')}개 이상의 스타). Gemma 2, Qwen, Phi, Danube 3 등의 모델을 원탭으로 다운로드할 수 있으며, Hugging Face에서 받은 다른 GGUF 파일도 불러올 수 있습니다. 기본 앱은 무료이며, PalsHub라는 선택적 인앱 마켓플레이스가 프리미엄 어시스턴트 프리셋을 판매하지만, 다운로드한 모델과의 채팅 자체는 무료입니다. 프로젝트 README에 따르면 핸즈프리 음성 대화와 로컬 API 서버에는 App Store 및 Google Play 버전의 선택적 1회 구매 항목인 PocketPal Plus가 필요합니다.`,
     quickAnswerTop: {
       ko: {
         question: '프라이빗하고 오프라인으로 작동하는 AI 채팅을 위해 PocketPal AI를 설치할 가치가 있습니까?',
@@ -3543,9 +3621,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store](https://apps.apple.com/us/app/pocketpal-ai/id6502579498)(iPhone/iPad)와 [Google Play](https://play.google.com/store/apps/details?id=com.pocketpalai)(Android)에서 이용 가능합니다.',
           'Gemma 2, Qwen, Phi, Danube 3를 원탭으로 다운로드할 수 있으며, Hugging Face의 커스텀 GGUF 파일도 지원합니다.',
           '자금을 지원받는 기업이 아니라 Asghar Ghorbani 한 사람이 개인 오픈소스 프로젝트로 개발했습니다.',
-          '선택적 PalsHub 마켓플레이스는 인앱 구매로 프리미엄 어시스턴트 프리셋을 판매하지만, 기본 채팅 앱 자체에는 어떠한 결제 장벽도 없습니다.',
+          '선택적 유료 추가 기능: PalsHub 프리미엄 프리셋과 PocketPal Plus(스토어 버전의 1회 구매로, 핸즈프리 음성 대화와 로컬 API 서버 제공). 다운로드한 모델과의 채팅에는 유료 장벽이 없습니다.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -3587,12 +3665,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'llama.cpp를 통해 GGUF 모델을 기기에서 완전히 실행합니다 — 계정도, 채팅을 위한 서버 왕복도 필요 없습니다.',
           'Gemma 2, Qwen, Phi, Danube 3를 원탭으로 다운로드할 수 있으며, Hugging Face의 다른 GGUF 모델은 수동으로 불러올 수 있습니다.',
           'App Store(iPhone/iPad)와 Google Play(Android)에서 이용 가능합니다. Mac, Windows, Linux 버전은 없습니다.',
-          '기본 앱에는 구독료가 없습니다. 선택적 PalsHub 마켓플레이스가 인앱 구매로 프리미엄 어시스턴트 프리셋을 판매합니다.',
+          '기본 앱에는 구독이 없으며, 선택적 유료 추가 기능은 PalsHub 프리미엄 프리셋과 PocketPal Plus(스토어 버전의 1회 구매로 핸즈프리 음성과 로컬 API 서버 제공)입니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 공개된 [GitHub 저장소](https://github.com/a-ghorbani/pocketpal-ai), 프로젝트 자체 문서, App Store 및 Google Play 등록 정보를 바탕으로 하며, 2026년 9월에 확인했습니다. PromptQuorum은 이 리뷰를 위해 PocketPal AI에 대한 자체 실측 벤치마크를 실시하지 않았습니다 — 아래의 성능 수치는 이 앱에 특화된 측정치가 아니라 로컬 LLM 전반에 대한 일반적인 하드웨어 가이드입니다.',
+            text: '이 리뷰는 공개된 [GitHub 저장소](https://github.com/a-ghorbani/pocketpal-ai), 프로젝트 자체 문서, App Store 및 Google Play 등록 정보를 바탕으로 하며. PromptQuorum은 이 리뷰를 위해 PocketPal AI에 대한 자체 실측 벤치마크를 실시하지 않았습니다 — 아래의 성능 수치는 이 앱에 특화된 측정치가 아니라 로컬 LLM 전반에 대한 일반적인 하드웨어 가이드입니다.',
           },
         ],
       },
@@ -3610,13 +3688,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PocketPal AI는 누가 만들었는가?',
         content: [
           '**PocketPal AI는 자신의 스마트폰에서 소형 언어 모델을 실행하기 위한 개인 프로젝트로 시작한 Asghar Ghorbani가 만들었으며, 외부의 관심을 끈 뒤 오픈소스로 공개했습니다.** Ghorbani는 [Medium 게시물 "PocketPal AI: Tiny LLMs in the Pocket"](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75)에서 프로젝트의 기원과 동기를 설명하며, 소형 언어 모델의 힘을 그대로 주머니에 넣는 것이 목표였다고 밝혔습니다.',
-          '이 프로젝트는 자금을 지원받는 회사나 전담 팀이 아니라 개발자의 여가 시간에 유지 관리됩니다 — 저장소 자체의 시작 문서에도 이 점이 명시되어 있으며, 기업 수준의 지원 응답 속도를 기대하기 전에 알아둘 만한 사실입니다. GitHub 저장소([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai))는 이 리뷰 시점 기준 8,000개 이상의 스타와 850개 이상의 포크를 축적했으며, 새로운 모델 지원, UI 변경, 인터넷 검색 연동·채팅 고정·Markdown 내보내기 같은 기능 추가를 포함한 정기적인 릴리스를 계속 받고 있습니다.',
+          `이 프로젝트는 자금을 지원받는 회사나 전담 팀이 아니라 개발자의 여가 시간에 유지 관리됩니다 — 저장소 자체의 시작 문서에도 이 점이 명시되어 있으며, 기업 수준의 지원 응답 속도를 기대하기 전에 알아둘 만한 사실입니다. GitHub 저장소([a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai))는 이 리뷰 시점 기준 ${ST.ko('pocketpal-ai','bare')}개 이상의 스타와 1,200개 이상의 포크를 축적했으며, 새로운 모델 지원, UI 변경, 인터넷 검색 연동·채팅 고정·Markdown 내보내기 같은 기능 추가를 포함한 정기적인 릴리스를 계속 받고 있습니다.`,
         ],
         items: [
           '개발자: Asghar Ghorbani(GitHub: [a-ghorbani](https://github.com/a-ghorbani)), 기업이 아닌 독립적으로 활동.',
           '기기에서 소형 언어 모델을 실행하기 위한 개인 프로젝트로 시작; 대중의 관심을 얻은 뒤 오픈소스로 공개.',
           '라이선스: MIT — 자유로운 사용, 수정, 재배포를 허용하는 관대한 라이선스.',
-          '이 리뷰 시점 기준 GitHub 스타 8,000개 이상, 포크 850개 이상, 활발한 이슈 트래커와 풀 리퀘스트 이력.',
+          `이 리뷰 시점 기준 GitHub 스타 ${ST.ko('pocketpal-ai','bare')}개 이상, 포크 1,200개 이상, 활발한 이슈 트래커와 풀 리퀘스트 이력.`,
           '개발 속도: 런타임 업데이트, 새로운 UI 기능, 확장된 언어 지원을 담은 잦은 포인트 릴리스를 자원봉사 기반으로 유지 관리.',
         ],
       },
@@ -3705,13 +3783,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pricing',
         title: 'PocketPal AI의 가격은?',
         content: [
-          '**PocketPal AI는 다운로드가 무료이며, 로컬에 다운로드한 모델과의 채팅도 무료입니다 — 구독료가 없으며 소스 코드는 MIT 라이선스로 공개되어 있습니다.** 앱에서 발견된 유일한 유료 구성 요소는 PalsHub로, 커뮤니티 회원이 프리미엄 "Pals"(맞춤형 어시스턴트 프리셋)를 게시하고 판매할 수 있는 인앱 마켓플레이스입니다. PalsHub의 인앱 구매는 지역에 따라 iOS와 Android 모두에서 이용 가능합니다.',
+          '**PocketPal AI는 무료로 다운로드할 수 있고, 로컬에 다운로드한 모델과의 채팅도 무료입니다. 구독은 없으며 소스 코드는 MIT 라이선스로 공개되어 있습니다.** 선택적 유료 구성 요소는 두 가지입니다. 하나는 커뮤니티 구성원이 프리미엄 "Pals"(맞춤형 어시스턴트 프리셋)를 게시하고 판매하는 앱 내 마켓플레이스 PalsHub이고, 다른 하나는 App Store 및 Google Play 버전에서 핸즈프리 음성 대화와 로컬 API 서버를 추가하는 1회 구매 항목 PocketPal Plus입니다([프로젝트 README](https://github.com/a-ghorbani/pocketpal-ai) 기준). 소스에서 빌드한 버전과 GitHub Releases의 APK에는 구매 없이 Plus 기능이 포함됩니다. PromptQuorum은 두 구매 항목 모두 테스트하지 않았습니다.',
           '앱과 모델 실행 기능이 오픈소스이자 무료이므로, 사용자에게 발생하는 유일한 지속적 비용은 GGUF 모델 파일을 다운로드하는 데 필요한 저장 공간과 대역폭입니다 — 양자화된 30~40억 매개변수 모델은 일반적으로 몇 기가바이트 정도이며, 더 큰 모델은 그에 비례해 더 큽니다.',
         ],
         items: [
           '**기본 앱:** 무료, 구독 없음, MIT 라이선스 오픈소스 소프트웨어.',
           '**다운로드한 모델과의 채팅:** 무료 — 추론이 자신의 기기에서 실행되므로 메시지나 토큰당 요금이 없습니다.',
           '**PalsHub 마켓플레이스:** 커뮤니티가 제작한 프리미엄 어시스턴트 프리셋에 대한 선택적 인앱 구매이며, 기본 채팅 기능에는 필요하지 않습니다.',
+          '**PocketPal Plus:** 스토어 버전의 선택적 1회 구매로, 핸즈프리 음성 대화와 로컬 API 서버용입니다. 기본 채팅 기능에는 필요하지 않습니다.',
           '**저장 비용:** 금전적이지는 않지만 실질적인 비용입니다 — 다운로드한 각 GGUF 모델은 기기 저장 공간을 차지하며, 일반적으로 모델당 몇 기가바이트입니다.',
         ],
       },
@@ -3723,6 +3802,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Pals와 PalsHub.** "Pals"는 시스템 프롬프트, 모델, 동작을 하나로 묶은 맞춤형 어시스턴트 프리셋이며, PalsHub는 사용자가 자신만의 Pals를 공유하거나 판매할 수 있는 마켓플레이스입니다.',
+          '**PocketPal Plus.** App Store 및 Google Play 버전의 선택적 1회 구매 항목으로, 핸즈프리 음성 대화와 로컬 API 서버를 추가합니다. 소스에서 빌드한 버전과 GitHub Releases의 APK에는 구매 없이 두 기능이 모두 포함됩니다.',
+          '**음성 입력과 기기 내 음성.** 받아쓰기는 기기 내 Whisper 음성 인식(whisper.cpp)을 사용하며, 읽어 주기는 Kokoro, Kitten, Supertonic 같은 기기 내 신경망 음성이나 휴대폰의 시스템 음성을 사용할 수 있습니다.',
+          '**로컬 API 서버.** 로드한 모델을 OpenAI 호환 HTTP API(/v1/chat/completions)로 제공할 수 있습니다. 기본적으로 같은 기기의 앱만 접근할 수 있으며, 다른 기기나 웹페이지의 접근은 별도 스위치로 허용합니다.',
           '**Talents(도구 호출).** 이 앱은 단순한 텍스트 생성이 아니라, 대화 도중 모델이 정의된 도구를 호출할 수 있는 에이전트형 흐름을 지원합니다.',
           '**채팅 내 인터넷 검색.** 최근 릴리스에서는 Brave, Tavily, Exa 같은 제공업체의 사용자 자체 API 키를 사용해 채팅에서 웹을 검색할 수 있습니다 — 이는 선택 사항이며 내장된 검색 서비스가 아니라 사용자 본인의 키가 필요합니다.',
           '**텍스트 음성 변환(TTS).** 이 앱은 응답을 소리 내어 읽어줄 수 있으며, 최근 릴리스에서 지원 언어가 확대되고 있습니다.',
@@ -3830,7 +3912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PocketPal AI는 무료입니까?',
-            a: '네. PocketPal AI는 다운로드가 무료이며 다운로드한 모델과의 채팅도 무료이고, 이 앱은 MIT 라이선스로 오픈소스입니다. 선택적 인앱 마켓플레이스인 PalsHub가 커뮤니티가 제작한 프리미엄 어시스턴트 프리셋을 판매하지만, 핵심 채팅 기능에는 구독료나 결제 장벽이 없습니다.',
+            a: '네, 채팅은 무료입니다. PocketPal AI는 무료로 다운로드할 수 있고 다운로드한 모델과의 채팅도 무료이며, 앱은 MIT 라이선스 오픈소스입니다. 선택적 유료 추가 기능은 두 가지로, PalsHub 프리미엄 프리셋과 스토어 버전의 1회 구매로 핸즈프리 음성 대화와 로컬 API 서버를 추가하는 PocketPal Plus입니다.',
           },
           {
             q: 'PocketPal AI는 누가 개발했습니까?',
@@ -3868,7 +3950,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'PocketPal AI에서 700억 매개변수 같은 대형 모델을 실행할 수 있습니까?',
             a: '아니요. 최신 플래그십 기기를 포함해 스마트폰 하드웨어는 그 규모의 모델을 로컬에서 실제로 실행할 만큼 충분한 RAM을 갖추고 있지 않습니다. PocketPal AI는 소형 및 중형 모델(약 80억 매개변수까지)을 위해 설계되었습니다. 더 큰 모델이 필요한 사용자는 대신 데스크톱 워크스테이션이나 클라우드 API를 사용해야 합니다.',
           },
-          { q: "PocketPal AI의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1)에 따르면 GitHub의 PocketPal AI 최신 릴리스는 2026년 12월 2일에 공개된 1.25.1입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "PocketPal AI의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/a-ghorbani/pocketpal-ai/releases/tag/v1.25.1)에 따르면 GitHub의 PocketPal AI 최신 릴리스는 2026년 12월 2일에 공개된 1.25.1입니다. 메인 브랜치의 가장 최근 코드 변경은 2026년 12월 10일입니다([커밋 기록](https://github.com/a-ghorbani/pocketpal-ai/commits/main) 기준). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "PocketPal AI는 안전한가요?", a: "PocketPal AI는 MIT 라이선스이며 소스 코드가 공개되어 있어 누구나 앱의 동작을 확인할 수 있습니다. 프로젝트 README에 따르면 채팅과 문서는 웹 검색과 페이지 읽기, 원격 서버, 휴대폰이 온라인으로 실행하는 시스템 음성처럼 사용자가 직접 켠 기능을 통해서만 기기를 벗어납니다. 모델과 음성 다운로드, PalsHub와 구매, 기기 호환성 규칙, 선택적 벤치마크 리더보드는 네트워크를 사용하지만 채팅을 첨부하지 않습니다. PromptQuorum은 이 앱을 감사하지 않았고 이러한 설명을 테스트하지도 않았습니다. App Store 또는 Google Play의 공식 페이지에서 설치하시고 [README](https://github.com/a-ghorbani/pocketpal-ai)의 개인정보 관련 안내를 읽어 보시기 바랍니다." },
+          { q: "PocketPal AI는 한국어를 지원하나요?", a: "프로젝트 README에 따르면 인터페이스는 16개 언어로 제공되며, 저장소에는 독일어, 프랑스어, 스페인어, 일본어, 한국어, 중국어, 포르투갈어, 아랍어 등의 번역이 포함되어 있습니다. 채팅이 어떤 언어로 답하는지는 로드한 모델에 따라 달라지며, PromptQuorum은 영어 이외 답변의 품질을 테스트하지 않았습니다." },
+          { q: "PocketPal AI는 음성 입력과 로컬 API를 지원하나요?", a: "네, README에 따르면 지원합니다. 받아쓰기는 기기 내 Whisper 음성 인식을 사용하고, 답변은 기기 내 음성이나 휴대폰의 시스템 음성으로 읽어 줄 수 있으며, 핸즈프리 음성 대화와 OpenAI 호환 로컬 API 서버는 PocketPal Plus에 포함됩니다. 기본적으로 같은 기기의 앱만 API 서버에 접근할 수 있으며, 다른 기기나 웹페이지의 접근은 별도 설정입니다([프로젝트의 API 문서](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) 기준)." },
         ],
       },
       verdict: {
@@ -3886,6 +3971,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store의 PocketPal AI](https://apps.apple.com/us/app/pocketpal-ai/id6502579498) — iOS/iPadOS 이용 가능 여부.',
           '[Google Play의 PocketPal AI](https://play.google.com/store/apps/details?id=com.pocketpalai) — Android 이용 가능 여부.',
           '[Asghar Ghorbani, "PocketPal AI: Tiny LLMs in the Pocket", Medium](https://medium.com/@ghorbani59/pocketpal-ai-tiny-llms-in-the-pocket-6a65d0271a75) — 프로젝트 기원과 개발자의 동기.',
+          '[PocketPal AI README](https://github.com/a-ghorbani/pocketpal-ai#readme) — 기능, PocketPal Plus, 개인정보 관련 안내, 지원되는 인터페이스 언어.',
+          '[PocketPal AI 로컬 API 서버 문서](https://github.com/a-ghorbani/pocketpal-ai/blob/main/docs/local-api-server.md) — 엔드포인트, 인증, 웹 앱 접근 규칙.',
         ],
       },
       relatedReading: {
@@ -3909,7 +3996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/pocketpal-ai-review',
       inLanguage: 'ko',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
