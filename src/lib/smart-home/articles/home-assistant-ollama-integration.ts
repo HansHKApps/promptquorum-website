@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Connect Ollama to Home Assistant: Local AI Assistant (2026)',
     seoTitle: 'Ollama + Home Assistant 2026: Local AI Setup',
     intro:
-      'Home Assistant has a built-in Ollama integration that turns a model served by Ollama into a conversation agent, so you can control devices in natural language with a locally downloaded model. This guide covers prerequisites, adding the integration, choosing a model, setting up the conversation agent, controlling devices and troubleshooting.',
+      'The official Ollama integration for Home Assistant turns a model served by Ollama into a conversation agent, so you can control devices in natural language with a locally downloaded model. This guide covers prerequisites, adding the integration, choosing a model, setting up the conversation agent, controlling devices and troubleshooting.',
     metaDescription:
       'Connect Ollama to Home Assistant step by step: add the integration, pick a model, set the conversation agent, and control devices in natural language. No cloud.',
     heroImage: '/images/home-assistant-ollama-integration-setup-steps-hero-en.webp',
@@ -68,7 +68,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant ships an official Ollama integration, so no custom component is needed',
-          'Run the Ollama server on a computer in your network and enter its URL, port 11434 by default',
+          'Ollama runs on a machine on your LAN; give Home Assistant its address (default port 11434)',
           'Add a conversation agent and choose a model that supports tools',
           'Select Device control under AI tools: a new Ollama agent starts with no tool sets',
           'Check exposed entities: Home Assistant exposes common devices such as lights and covers automatically by default',
@@ -95,14 +95,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant up and reachable on your LAN, with an administrator account.',
           'Ollama installed on a computer in your network, see [how to install Ollama](/local-llms/how-to-install-ollama).',
           'Ollama reachable from Home Assistant: it listens on 127.0.0.1:11434 by default, so set OLLAMA_HOST if Home Assistant runs on another machine.',
-          'A model that supports tools. If it is not on the server yet, Home Assistant downloads it when you save the agent.',
+          'A model that supports tools. A missing model is fetched by Home Assistant at the moment you save the agent.',
         ],
       },
       addIntegration: {
         id: 'add-integration',
         title: 'How Do You Add the Ollama Integration?',
         content:
-          '**In Home Assistant go to Settings → Devices & services → Add Integration → Ollama and enter the server URL, such as http://<host>:11434.** An API key is only needed if your Ollama server requires one. The integration then lets you add conversation agents and AI tasks.',
+          '**Open Settings → Devices & services, choose Add Integration, pick Ollama and type the server URL, for example http://<host>:11434.** An API key is only needed if your Ollama server requires one. The integration then lets you add conversation agents and AI tasks.',
         columns: ['Step', 'Action', 'Result'],
         rows: [
           { 'Step': '1', 'Action': 'Settings → Devices & Services → Add Integration', 'Result': 'Integration picker opens' },
@@ -122,6 +122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Smaller models answer faster on modest hardware but are more likely to make mistakes, so expose only the entities you need.',
           'The context window size defaults to 8192 tokens and includes your exposed entities; larger homes may need more, which uses more memory.',
           'For a smart-home shortlist, see [best local LLM models for smart home control](/smart-home/best-local-llm-models-smart-home).',
+          'Keep alive defaults to -1, so the model stays loaded in memory after a message; Max history messages defaults to 20.',
         ],
       },
       configureAgent: {
@@ -135,6 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Settings → Voice assistants, edit or create an assistant, and select the Ollama agent as its conversation agent.',
           'Review the exposed entities and remove anything the model should not control, such as garage doors.',
           'Save, then test from the Assist chat box before adding voice.',
+          'Optional: if a small model chats poorly with AI tools selected, add a second agent with no tools for conversation and give it its own assistant.',
         ],
       },
       controlDevices: {
@@ -147,6 +149,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant exposes common devices, including covers such as garage doors, to Assist by default. Locks and alarm panels stay unexposed until you add them.',
           'Do not give a voice assistant the Home Assistant tool set: it can reach all of Home Assistant and does not ask before acting.',
           'For context-aware automations beyond direct commands, see [AI automations with a local LLM](/smart-home/ai-automations-local-llm).',
+          'Start with a read-only question such as whether a light is on, then switch one harmless test device.',
+          'For local voice, Home Assistant can use Whisper for speech recognition and Piper for spoken replies.',
         ],
       },
       troubleshooting: {
@@ -159,6 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Slow responses:** switch to a smaller model, lower the context window or add a GPU, see [best hardware for a local smart home](/smart-home/best-hardware-for-local-smart-home).',
           '**Model ignores devices:** check that Device control is selected, the model supports tools, the entities are exposed and the Ollama agent is active.',
           '**Wrong actions:** expose fewer entities and add instructions that limit what the agent should do.',
+          '**Securing the port:** a local Ollama server asks for no password by default, so use a firewall to let only the Home Assistant machine reach it.',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-en.webp',
         imageCaption: 'Troubleshooting Common Issues -- Connectivity, model choice, or exposure',
@@ -173,8 +178,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Can the model control any device in Home Assistant?', a: 'With Device control, only entities exposed to Assist. Note that Home Assistant exposes common devices automatically by default, so review the list. The separate Home Assistant tool set reaches everything and works only for administrators.' },
           { q: 'Does the Ollama integration work offline?', a: 'Yes, once a local model is downloaded: Ollama runs it on your hardware and Home Assistant talks to it over your network. Downloading models and using Ollama cloud models need internet access.' },
           { q: 'Which Home Assistant version does this guide refer to?', a: 'It follows the current [Ollama integration documentation](https://www.home-assistant.io/integrations/ollama/). Home Assistant 2026.12.2 was released on 10 December 2026 ([release notes](https://github.com/home-assistant/core/releases/tag/2026.12.2)). PromptQuorum has not tested this version.' },
-          { q: 'Is there an Ollama add-on for Home Assistant?', a: 'The integration does not include the Ollama server. The official documentation asks you to install Ollama on a computer in your network and then connect the integration to its URL.' },
+          { q: 'Is there an Ollama add-on for Home Assistant?', a: 'The integration does not include the Ollama server. The official documentation asks you to install Ollama on a computer in your network and then connect the integration to its URL. Community add-ons, such as [SirUli\'s Ollama add-on](https://github.com/SirUli/homeassistant-ollama-addon), package the server for Home Assistant OS; PromptQuorum has not tested them.' },
           { q: 'Can Ollama use MCP servers in Home Assistant?', a: 'Yes. The [Model Context Protocol Client integration](https://www.home-assistant.io/integrations/mcp/) passes the tools of an MCP server to a conversation agent such as Ollama, once you select them under AI tools. The separate [Model Context Protocol integration](https://www.home-assistant.io/integrations/mcp_server/) works the other way and lets AI apps control Home Assistant.' },
+          { q: 'What are Ollama AI tasks in Home Assistant?', a: 'An [AI task](https://www.home-assistant.io/integrations/ai_task/) lets an automation or script send a single job to a model, for example to describe a camera image with a model that supports images. An AI task does not use AI tools, so it cannot control devices.' },
         ],
       },
       relatedReading: {
@@ -327,6 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'النماذج الصغيرة أسرع على الأجهزة المتواضعة لكنها أكثر خطأً، فاعرض الكيانات الضرورية فقط.',
           'حجم نافذة السياق الافتراضي 8192 رمزًا ويشمل الكيانات المعروضة؛ قد تحتاج المنازل الكبيرة إلى أكثر، مما يستهلك ذاكرة أكبر.',
           'للاطلاع على قائمة مختصرة، راجع [أفضل نماذج LLM المحلية للمنزل الذكي](/ar/smart-home/best-local-llm-models-smart-home).',
+          'القيمة الافتراضية لـ «Keep alive» هي ‎-1، فيبقى النموذج محمّلًا في الذاكرة بعد الرسالة؛ و«Max history messages» قيمتها 20.',
         ],
       },
       configureAgent: {
@@ -340,6 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'من الإعدادات ← المساعدات الصوتية، عدّل مساعدًا أو أنشئه واختر عامل Ollama.',
           'راجع الكيانات المعروضة وأزل ما لا ينبغي أن يتحكم فيه النموذج، مثل أبواب المرآب.',
           'احفظ ثم اختبر في دردشة Assist قبل إضافة الصوت.',
+          'اختياري: إذا كانت محادثة نموذج صغير ضعيفة مع تفعيل الأدوات، فأنشئ عاملًا ثانيًا دون أدوات مع مساعد خاص به.',
         ],
       },
       controlDevices: {
@@ -352,6 +360,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يعرض Home Assistant افتراضيًا على Assist أجهزة شائعة، منها أبواب المرآب (covers). أما الأقفال وأنظمة الإنذار فلا تُعرض حتى تضيفها.',
           'لا تمنح مساعدًا صوتيًا مجموعة «Home Assistant»: فهي تصل إلى كل شيء ولا تطلب تأكيدًا.',
           'لأتمتة واعية بالسياق، راجع [أتمتة الذكاء الاصطناعي مع نموذج LLM محلي](/ar/smart-home/ai-automations-local-llm).',
+          'ابدأ بسؤال للقراءة فقط، مثل هل المصباح مضاء، ثم شغّل جهاز اختبار غير خطر.',
+          'للصوت المحلي يمكن لـ Home Assistant استخدام Whisper للتعرف على الكلام وPiper للردود المنطوقة.',
         ],
       },
       troubleshooting: {
@@ -364,6 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**استجابات بطيئة:** استخدم نموذجًا أصغر أو قلّص نافذة السياق أو أضف GPU، راجع [أفضل جهاز للمنزل الذكي المحلي](/ar/smart-home/best-hardware-for-local-smart-home).',
           '**النموذج يتجاهل الأجهزة:** تأكد من تفعيل «Device control» ودعم النموذج للأدوات وعرض الكيانات ونشاط عامل Ollama.',
           '**إجراءات خاطئة:** اعرض كيانات أقل وحدد في التعليمات ما يجب أن يفعله العامل.',
+          '**تأمين المنفذ:** خادم Ollama المحلي لا يطلب كلمة مرور افتراضيًا، فاسمح في الجدار الناري لجهاز Home Assistant وحده.',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-ar.webp',
         imageCaption: 'حل المشكلات الشائعة -- الاتصال، اختيار النموذج، أو التعريض',
@@ -378,8 +389,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يمكن للنموذج التحكم في أي جهاز في Home Assistant؟', a: 'مع «Device control» يصل فقط إلى الكيانات المعروضة على Assist. ويعرض Home Assistant أجهزة شائعة تلقائيًا، فراجع القائمة. أما مجموعة «Home Assistant» المنفصلة فتصل إلى كل شيء ولا تعمل إلا للمسؤولين.' },
           { q: 'هل يعمل تكامل Ollama دون اتصال بالإنترنت؟', a: 'نعم، بعد تنزيل نموذج محلي: يشغّله Ollama على جهازك ويتصل به Home Assistant عبر شبكتك. أما تنزيل النماذج واستخدام نماذج Ollama السحابية فيحتاجان إلى الإنترنت.' },
           { q: 'إلى أي إصدار من Home Assistant يشير هذا الدليل؟', a: 'يتبع [الوثائق الحالية لتكامل Ollama](https://www.home-assistant.io/integrations/ollama/). صدر Home Assistant 2026.12.2 في 10 ديسمبر 2026 ([ملاحظات الإصدار](https://github.com/home-assistant/core/releases/tag/2026.12.2)). لم تختبر PromptQuorum هذا الإصدار.' },
-          { q: 'هل توجد إضافة Ollama لـ Home Assistant؟', a: 'لا يتضمن التكامل خادم Ollama. تطلب الوثائق الرسمية تثبيت Ollama على حاسوب في شبكتك ثم ربط التكامل بعنوانه.' },
+          { q: 'هل توجد إضافة Ollama لـ Home Assistant؟', a: 'لا يتضمن التكامل خادم Ollama. تطلب الوثائق الرسمية تثبيت Ollama على حاسوب في شبكتك ثم ربط التكامل بعنوانه. توجد إضافات مجتمعية، مثل [إضافة SirUli](https://github.com/SirUli/homeassistant-ollama-addon)، تحزم الخادم لنظام Home Assistant OS؛ ولم تختبرها PromptQuorum.' },
           { q: 'هل يمكن لـ Ollama استخدام خوادم MCP في Home Assistant؟', a: 'نعم. يمرر [تكامل Model Context Protocol Client](https://www.home-assistant.io/integrations/mcp/) أدوات خادم MCP إلى عامل محادثة مثل Ollama بعد اختيارها ضمن «AI tools». أما [تكامل Model Context Protocol](https://www.home-assistant.io/integrations/mcp_server/) المنفصل فيعمل بالعكس ويتيح لتطبيقات الذكاء الاصطناعي التحكم في Home Assistant.' },
+          { q: 'ما هي مهام الذكاء الاصطناعي لـ Ollama في Home Assistant؟', a: 'تتيح [مهمة الذكاء الاصطناعي](https://www.home-assistant.io/integrations/ai_task/) لأتمتة أو برنامج نصي إرسال مهمة واحدة إلى نموذج، مثل وصف صورة كاميرا بنموذج يدعم الصور. وهي لا تستخدم الأدوات، فلا يمكنها التحكم في الأجهزة.' },
         ],
       },
       relatedReading: {
@@ -532,6 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kleinere Modelle antworten auf bescheidener Hardware schneller, machen aber eher Fehler; geben Sie daher nur nötige Entitäten frei.',
           'Das Kontextfenster beträgt standardmäßig 8192 Token und enthält die freigegebenen Entitäten; größere Haushalte brauchen eventuell mehr, was mehr Speicher belegt.',
           'Eine Auswahl fürs Smart Home finden Sie unter [beste lokale LLM-Modelle für die Smart-Home-Steuerung](/de/smart-home/best-local-llm-models-smart-home).',
+          '„Keep alive“ steht standardmäßig auf -1, das Modell bleibt also nach einer Nachricht im Speicher; „Max history messages“ steht auf 20.',
         ],
       },
       configureAgent: {
@@ -545,6 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Unter Einstellungen → Sprachassistenten einen Assistenten bearbeiten oder anlegen und den Ollama-Agenten als Konversations-Agenten wählen.',
           'Freigegebene Entitäten prüfen und alles entfernen, was das Modell nicht steuern soll, etwa Garagentore.',
           'Speichern und im Assist-Chat testen, bevor Sie Sprache hinzufügen.',
+          'Optional: Plaudert ein kleines Modell mit ausgewählten AI tools schlecht, legen Sie einen zweiten Agenten ohne Tools mit eigenem Assistenten an.',
         ],
       },
       controlDevices: {
@@ -557,6 +571,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant gibt gängige Geräte, auch Abdeckungen wie Garagentore, standardmäßig für Assist frei. Schlösser und Alarmanlagen bleiben gesperrt, bis Sie sie freigeben.',
           'Geben Sie einem Sprachassistenten nicht das Tool-Set „Home Assistant“: Es erreicht ganz Home Assistant und fragt vor Aktionen nicht nach.',
           'Für kontextbezogene Automatisierungen siehe [KI-Automatisierungen mit einem lokalen LLM](/de/smart-home/ai-automations-local-llm).',
+          'Beginnen Sie mit einer reinen Abfrage, etwa ob ein Licht an ist, und schalten Sie dann ein harmloses Testgerät.',
+          'Für lokale Sprache kann Home Assistant Whisper zur Spracherkennung und Piper für gesprochene Antworten nutzen.',
         ],
       },
       troubleshooting: {
@@ -569,6 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Langsame Antworten:** kleineres Modell wählen, Kontextfenster verkleinern oder eine GPU ergänzen, siehe [beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home).',
           '**Modell ignoriert Geräte:** prüfen, ob „Device control“ gewählt ist, das Modell Tools unterstützt, die Entitäten freigegeben sind und der Ollama-Agent aktiv ist.',
           '**Falsche Aktionen:** weniger Entitäten freigeben und in den Anweisungen den Aufgabenbereich begrenzen.',
+          '**Port absichern:** Ein lokaler Ollama-Server verlangt standardmäßig kein Passwort; lassen Sie per Firewall nur den Home-Assistant-Rechner zu.',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-de.webp',
         imageCaption: 'Fehlerbehebung Häufiger Probleme -- Konnektivität, Modellwahl oder Freigabe',
@@ -583,8 +600,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Kann das Modell jedes Gerät in Home Assistant steuern?', a: 'Mit „Device control“ nur für Assist freigegebene Entitäten. Home Assistant gibt gängige Geräte standardmäßig automatisch frei, prüfen Sie also die Liste. Das separate Tool-Set „Home Assistant“ erreicht alles und funktioniert nur für Administratoren.' },
           { q: 'Funktioniert die Ollama-Integration offline?', a: 'Ja, sobald ein lokales Modell geladen ist: Ollama führt es auf Ihrer Hardware aus, und Home Assistant spricht es über Ihr Netzwerk an. Für Modell-Downloads und Ollama-Cloud-Modelle ist Internet nötig.' },
           { q: 'Auf welche Home-Assistant-Version bezieht sich dieser Leitfaden?', a: 'Er folgt der aktuellen [Dokumentation der Ollama-Integration](https://www.home-assistant.io/integrations/ollama/). Home Assistant 2026.12.2 erschien am 10. Dezember 2026 ([Versionshinweise](https://github.com/home-assistant/core/releases/tag/2026.12.2)). PromptQuorum hat diese Version nicht getestet.' },
-          { q: 'Gibt es ein Ollama-Add-on für Home Assistant?', a: 'Die Integration enthält den Ollama-Server nicht. Laut offizieller Dokumentation installieren Sie Ollama auf einem Rechner im Netzwerk und verbinden die Integration mit dessen URL.' },
+          { q: 'Gibt es ein Ollama-Add-on für Home Assistant?', a: 'Die Integration enthält den Ollama-Server nicht. Laut offizieller Dokumentation installieren Sie Ollama auf einem Rechner im Netzwerk und verbinden die Integration mit dessen URL. Community-Add-ons wie das [Ollama-Add-on von SirUli](https://github.com/SirUli/homeassistant-ollama-addon) bringen den Server auf Home Assistant OS; PromptQuorum hat sie nicht getestet.' },
           { q: 'Kann Ollama in Home Assistant MCP-Server nutzen?', a: 'Ja. Die [Integration „Model Context Protocol Client“](https://www.home-assistant.io/integrations/mcp/) reicht die Werkzeuge eines MCP-Servers an einen Konversations-Agenten wie Ollama weiter, sobald Sie sie unter „AI tools“ auswählen. Die separate [Integration „Model Context Protocol“](https://www.home-assistant.io/integrations/mcp_server/) arbeitet umgekehrt und lässt KI-Apps Home Assistant steuern.' },
+          { q: 'Was sind Ollama-KI-Aufgaben in Home Assistant?', a: 'Mit einer [KI-Aufgabe](https://www.home-assistant.io/integrations/ai_task/) schickt eine Automatisierung oder ein Skript einen einzelnen Auftrag an ein Modell, etwa die Beschreibung eines Kamerabilds mit einem bildfähigen Modell. KI-Aufgaben nutzen keine AI tools und können daher keine Geräte steuern.' },
         ],
       },
       relatedReading: {
@@ -737,6 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los modelos pequeños responden antes en hardware modesto, pero se equivocan más; expón solo las entidades necesarias.',
           'La ventana de contexto es de 8192 tokens por defecto e incluye las entidades expuestas; una casa grande puede necesitar más, con más memoria.',
           'Para una selección, consulta [mejores modelos LLM locales para el hogar inteligente](/es/smart-home/best-local-llm-models-smart-home).',
+          '«Keep alive» vale -1 por defecto, así que el modelo sigue cargado en memoria tras un mensaje; «Max history messages» vale 20.',
         ],
       },
       configureAgent: {
@@ -750,6 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'En Ajustes → Asistentes de voz, edita o crea un asistente y elige el agente de Ollama como agente de conversación.',
           'Revisa las entidades expuestas y quita lo que el modelo no deba controlar, como puertas de garaje.',
           'Guarda y prueba en el chat de Assist antes de añadir voz.',
+          'Opcional: si un modelo pequeño conversa mal con herramientas activas, crea un segundo agente sin herramientas con su propio asistente.',
         ],
       },
       controlDevices: {
@@ -762,6 +782,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant expone por defecto dispositivos comunes, incluidas puertas de garaje (covers), a Assist. Cerraduras y alarmas no se exponen hasta que las añadas.',
           'No des a un asistente de voz el conjunto «Home Assistant»: llega a todo Home Assistant y no pide confirmación.',
           'Para automatizaciones con contexto, consulta [automatizaciones con IA con un LLM local](/es/smart-home/ai-automations-local-llm).',
+          'Empieza con una consulta de solo lectura, como si una luz está encendida, y luego acciona un dispositivo de prueba inofensivo.',
+          'Para voz local, Home Assistant puede usar Whisper para reconocer el habla y Piper para las respuestas habladas.',
         ],
       },
       troubleshooting: {
@@ -774,6 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Respuestas lentas:** usa un modelo menor, reduce la ventana de contexto o añade una GPU, consulta [mejor hardware para un hogar inteligente local](/es/smart-home/best-hardware-for-local-smart-home).',
           '**El modelo ignora dispositivos:** revisa que «Device control» esté marcado, que el modelo admita herramientas, que las entidades estén expuestas y que el agente de Ollama esté activo.',
           '**Acciones erróneas:** expón menos entidades y limita en las instrucciones lo que debe hacer el agente.',
+          '**Proteger el puerto:** un servidor Ollama local no pide contraseña por defecto; permite con un cortafuegos solo el equipo de Home Assistant.',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-es.webp',
         imageCaption: 'Solución de Problemas Comunes -- Conectividad, elección de modelo o exposición',
@@ -788,8 +811,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Puede el modelo controlar cualquier dispositivo en Home Assistant?', a: 'Con «Device control», solo las entidades expuestas a Assist. Home Assistant expone por defecto dispositivos comunes, así que revisa la lista. El conjunto «Home Assistant», aparte, llega a todo y solo funciona para administradores.' },
           { q: '¿Funciona la integración de Ollama sin conexión?', a: 'Sí, una vez descargado un modelo local: Ollama lo ejecuta en tu hardware y Home Assistant habla con él por tu red. Descargar modelos y usar modelos en la nube de Ollama requiere internet.' },
           { q: '¿A qué versión de Home Assistant se refiere esta guía?', a: 'Sigue la [documentación actual de la integración de Ollama](https://www.home-assistant.io/integrations/ollama/). Home Assistant 2026.12.2 se publicó el 10 de diciembre de 2026 ([notas de la versión](https://github.com/home-assistant/core/releases/tag/2026.12.2)). PromptQuorum no ha probado esta versión.' },
-          { q: '¿Existe un complemento de Ollama para Home Assistant?', a: 'La integración no incluye el servidor Ollama. La documentación oficial pide instalar Ollama en un equipo de tu red y conectar la integración a su URL.' },
+          { q: '¿Existe un complemento de Ollama para Home Assistant?', a: 'La integración no incluye el servidor Ollama. La documentación oficial pide instalar Ollama en un equipo de tu red y conectar la integración a su URL. Complementos de la comunidad, como el [de SirUli](https://github.com/SirUli/homeassistant-ollama-addon), empaquetan el servidor para Home Assistant OS; PromptQuorum no los ha probado.' },
           { q: '¿Puede Ollama usar servidores MCP en Home Assistant?', a: 'Sí. La [integración Model Context Protocol Client](https://www.home-assistant.io/integrations/mcp/) entrega las herramientas de un servidor MCP a un agente como el de Ollama, cuando las seleccionas en «AI tools». La [integración Model Context Protocol](https://www.home-assistant.io/integrations/mcp_server/), aparte, funciona al revés y deja que apps de IA controlen Home Assistant.' },
+          { q: '¿Qué son las tareas de IA de Ollama en Home Assistant?', a: 'Una [tarea de IA](https://www.home-assistant.io/integrations/ai_task/) permite que una automatización o un script envíe un único encargo a un modelo, por ejemplo describir una imagen de cámara con un modelo que admita imágenes. No usa herramientas, así que no puede controlar dispositivos.' },
         ],
       },
       relatedReading: {
@@ -942,6 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '작은 모델은 보통 하드웨어에서 더 빠르지만 실수가 많으므로 필요한 엔티티만 노출하십시오.',
           '컨텍스트 창 기본값은 8192토큰이며 노출 엔티티를 포함합니다. 큰 집은 더 필요할 수 있고 메모리를 더 씁니다.',
           '추천 후보는 [스마트 홈 제어를 위한 로컬 LLM 모델](/ko/smart-home/best-local-llm-models-smart-home)을 참조하십시오.',
+          '"Keep alive" 기본값은 -1이라 메시지 후에도 모델이 메모리에 남으며, "Max history messages" 기본값은 20입니다.',
         ],
       },
       configureAgent: {
@@ -955,6 +980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '설정 → 음성 어시스턴트에서 어시스턴트를 편집하거나 만들고 Ollama 에이전트를 지정하십시오.',
           '노출 엔티티를 검토해 차고 문처럼 모델이 제어하면 안 되는 것을 제거하십시오.',
           '저장한 후 음성을 추가하기 전에 Assist 채팅에서 테스트하십시오.',
+          '선택 사항: 도구를 켠 작은 모델이 대화를 잘 못하면, 도구 없는 두 번째 에이전트와 전용 어시스턴트를 만드십시오.',
         ],
       },
       controlDevices: {
@@ -967,6 +993,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant는 차고 문(covers)을 포함한 일반 기기를 기본적으로 Assist에 노출합니다. 잠금장치와 경보 패널은 직접 추가해야 노출됩니다.',
           '음성 어시스턴트에는 "Home Assistant" 도구 세트를 주지 마십시오. 전체에 접근하며 실행 전에 확인하지 않습니다.',
           '상황 인식 자동화는 [로컬 LLM으로 AI 자동화](/ko/smart-home/ai-automations-local-llm)를 참조하십시오.',
+          '조명이 켜져 있는지 묻는 읽기 전용 질문부터 시작한 뒤, 위험 없는 테스트 기기 하나를 작동하십시오.',
+          '로컬 음성에는 음성 인식용 Whisper와 음성 답변용 Piper를 Home Assistant에서 사용할 수 있습니다.',
         ],
       },
       troubleshooting: {
@@ -979,6 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**느린 응답:** 더 작은 모델을 쓰거나 컨텍스트 창을 줄이거나 GPU를 추가하십시오. [로컬 스마트 홈 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home)를 참조하십시오.',
           '**기기를 무시함:** "Device control" 선택, 모델의 도구 지원, 엔티티 노출, Ollama 에이전트 활성 여부를 확인하십시오.',
           '**잘못된 동작:** 노출 엔티티를 줄이고 지침에서 에이전트의 역할을 제한하십시오.',
+          '**포트 보호:** 로컬 Ollama 서버는 기본적으로 암호를 요구하지 않으므로, 방화벽에서 Home Assistant 컴퓨터만 허용하십시오.',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-ko.webp',
         imageCaption: '일반적인 문제 해결 -- 연결, 모델 선택, 또는 노출 설정',
@@ -993,8 +1022,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '모델이 Home Assistant의 모든 기기를 제어할 수 있습니까?', a: '"Device control"에서는 Assist에 노출된 엔티티만 제어합니다. Home Assistant는 일반 기기를 기본적으로 자동 노출하므로 목록을 확인하십시오. 별도의 "Home Assistant" 도구 세트는 전체에 접근하며 관리자에게만 작동합니다.' },
           { q: 'Ollama 통합은 오프라인에서 작동합니까?', a: '네, 로컬 모델을 내려받은 뒤에는 작동합니다. Ollama가 하드웨어에서 실행하고 Home Assistant가 네트워크로 통신합니다. 모델 다운로드와 Ollama 클라우드 모델에는 인터넷이 필요합니다.' },
           { q: '이 가이드는 어떤 Home Assistant 버전을 기준으로 합니까?', a: '[최신 Ollama 통합 문서](https://www.home-assistant.io/integrations/ollama/)를 따릅니다. Home Assistant 2026.12.2는 2026년 12월 10일에 출시되었습니다([릴리스 노트](https://github.com/home-assistant/core/releases/tag/2026.12.2)). PromptQuorum은 이 버전을 테스트하지 않았습니다.' },
-          { q: 'Home Assistant용 Ollama 애드온이 있습니까?', a: '통합에는 Ollama 서버가 포함되지 않습니다. 공식 문서는 네트워크의 컴퓨터에 Ollama를 설치한 뒤 통합을 해당 URL에 연결하라고 안내합니다.' },
+          { q: 'Home Assistant용 Ollama 애드온이 있습니까?', a: '통합에는 Ollama 서버가 포함되지 않습니다. 공식 문서는 네트워크의 컴퓨터에 Ollama를 설치한 뒤 통합을 해당 URL에 연결하라고 안내합니다. [SirUli의 Ollama 애드온](https://github.com/SirUli/homeassistant-ollama-addon) 같은 커뮤니티 애드온은 Home Assistant OS용으로 서버를 패키징합니다. PromptQuorum은 테스트하지 않았습니다.' },
           { q: 'Ollama가 Home Assistant에서 MCP 서버를 사용할 수 있습니까?', a: '네. [Model Context Protocol Client 통합](https://www.home-assistant.io/integrations/mcp/)은 MCP 서버의 도구를 "AI tools"에서 선택하면 Ollama 같은 대화 에이전트에 전달합니다. 별도의 [Model Context Protocol 통합](https://www.home-assistant.io/integrations/mcp_server/)은 반대로 AI 앱이 Home Assistant를 제어하게 합니다.' },
+          { q: 'Home Assistant의 Ollama AI 작업이란 무엇입니까?', a: '[AI 작업](https://www.home-assistant.io/integrations/ai_task/)은 자동화나 스크립트가 모델에 단일 작업을 보내는 기능으로, 예를 들어 이미지를 지원하는 모델로 카메라 화면을 설명하게 할 수 있습니다. 도구를 사용하지 않으므로 기기를 제어할 수 없습니다.' },
         ],
       },
       relatedReading: {
@@ -1147,6 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les petits modèles répondent plus vite sur du matériel modeste mais se trompent davantage : n\'exposez que le nécessaire.',
           'La fenêtre de contexte vaut 8192 tokens par défaut et contient les entités exposées ; une grande maison peut en demander plus, avec plus de mémoire.',
           'Pour une sélection, voir [meilleurs modèles LLM locaux pour la maison connectée](/fr/smart-home/best-local-llm-models-smart-home).',
+          '« Keep alive » vaut -1 par défaut : le modèle reste chargé en mémoire après un message ; « Max history messages » vaut 20.',
         ],
       },
       configureAgent: {
@@ -1160,6 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dans Paramètres → Assistants vocaux, modifiez ou créez un assistant et choisissez l\'agent Ollama.',
           'Passez en revue les entités exposées et retirez ce que le modèle ne doit pas piloter, comme les portes de garage.',
           'Enregistrez, puis testez dans le chat Assist avant d\'ajouter la voix.',
+          'Facultatif : si un petit modèle discute mal avec des outils activés, créez un second agent sans outils avec son propre assistant.',
         ],
       },
       controlDevices: {
@@ -1172,6 +1204,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant expose par défaut à Assist des appareils courants, y compris les portes de garage (covers). Serrures et alarmes restent non exposées tant que vous ne les ajoutez pas.',
           'Ne donnez pas à un assistant vocal le jeu « Home Assistant » : il atteint tout Home Assistant et agit sans demander.',
           'Pour des automatisations contextuelles, voir [automatisations IA avec un LLM local](/fr/smart-home/ai-automations-local-llm).',
+          'Commencez par une question en lecture seule, par exemple si une lampe est allumée, puis actionnez un appareil de test sans risque.',
+          'Pour la voix en local, Home Assistant peut utiliser Whisper pour la reconnaissance et Piper pour les réponses parlées.',
         ],
       },
       troubleshooting: {
@@ -1184,6 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Réponses lentes :** prenez un modèle plus petit, réduisez la fenêtre de contexte ou ajoutez un GPU, voir [meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home).',
           '**Le modèle ignore les appareils :** vérifiez « Device control », la prise en charge des outils, l\'exposition des entités et l\'agent actif.',
           '**Mauvaises actions :** exposez moins d\'entités et limitez dans les instructions ce que l\'agent doit faire.',
+          '**Protéger le port :** un serveur Ollama local ne demande pas de mot de passe par défaut ; n\'autorisez au pare-feu que la machine Home Assistant.',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-fr.webp',
         imageCaption: 'Résoudre les Problèmes Courants -- Connectivité, choix du modèle ou exposition',
@@ -1198,8 +1233,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Le modèle peut-il contrôler n\'importe quel appareil dans Home Assistant ?', a: 'Avec « Device control », seulement les entités exposées à Assist. Home Assistant expose par défaut des appareils courants : vérifiez la liste. Le jeu d\'outils « Home Assistant », distinct, atteint tout et ne fonctionne que pour les administrateurs.' },
           { q: 'L\'intégration Ollama fonctionne-t-elle hors ligne ?', a: 'Oui, une fois un modèle local téléchargé : Ollama l\'exécute sur votre matériel et Home Assistant lui parle par votre réseau. Télécharger des modèles et utiliser les modèles cloud d\'Ollama demande internet.' },
           { q: 'À quelle version de Home Assistant ce guide se réfère-t-il ?', a: 'Il suit la [documentation actuelle de l\'intégration Ollama](https://www.home-assistant.io/integrations/ollama/). Home Assistant 2026.12.2 est sorti le 10 décembre 2026 ([notes de version](https://github.com/home-assistant/core/releases/tag/2026.12.2)). PromptQuorum n\'a pas testé cette version.' },
-          { q: 'Existe-t-il un module complémentaire Ollama pour Home Assistant ?', a: 'L\'intégration ne contient pas le serveur Ollama. La documentation officielle demande d\'installer Ollama sur une machine du réseau puis de relier l\'intégration à son URL.' },
+          { q: 'Existe-t-il un module complémentaire Ollama pour Home Assistant ?', a: 'L\'intégration ne contient pas le serveur Ollama. La documentation officielle demande d\'installer Ollama sur une machine du réseau puis de relier l\'intégration à son URL. Des modules communautaires, comme [celui de SirUli](https://github.com/SirUli/homeassistant-ollama-addon), embarquent le serveur sur Home Assistant OS ; PromptQuorum ne les a pas testés.' },
           { q: 'Ollama peut-il utiliser des serveurs MCP dans Home Assistant ?', a: 'Oui. L\'[intégration Model Context Protocol Client](https://www.home-assistant.io/integrations/mcp/) transmet les outils d\'un serveur MCP à un agent comme Ollama, une fois sélectionnés sous « AI tools ». L\'[intégration Model Context Protocol](https://www.home-assistant.io/integrations/mcp_server/), distincte, fait l\'inverse et laisse des applications IA piloter Home Assistant.' },
+          { q: 'Que sont les tâches IA d\'Ollama dans Home Assistant ?', a: 'Une [tâche IA](https://www.home-assistant.io/integrations/ai_task/) permet à une automatisation ou un script d\'envoyer un travail unique à un modèle, par exemple décrire une image de caméra avec un modèle gérant les images. Elle n\'utilise pas d\'outils et ne peut donc pas piloter d\'appareils.' },
         ],
       },
       relatedReading: {
@@ -1352,6 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '小型モデルは控えめなハードウェアでも速い一方、間違いが増えるため、必要なエンティティだけ公開します。',
           'コンテキストウィンドウの既定値は 8192 トークンで、公開エンティティも含みます。大きな家ではより多く必要になり、メモリ消費も増えます。',
           '候補は[スマートホーム制御向けローカルLLMモデル](/ja/smart-home/best-local-llm-models-smart-home)を参照。',
+          '「Keep alive」の既定値は -1 で、メッセージ後もモデルはメモリに残ります。「Max history messages」の既定値は 20 です。',
         ],
       },
       configureAgent: {
@@ -1365,6 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '設定 → 音声アシスタント でアシスタントを編集または作成し、Ollama エージェントを指定する。',
           '公開エンティティを確認し、ガレージドアなど制御させたくないものを外す。',
           '保存し、音声を加える前に Assist のチャットでテストする。',
+          '任意：ツールを有効にした小型モデルの会話がうまくない場合は、ツールなしの2つ目のエージェントと専用アシスタントを作ります。',
         ],
       },
       controlDevices: {
@@ -1377,6 +1415,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant はガレージドア（covers）を含む一般的な機器を既定で Assist に公開します。鍵や警報パネルは追加するまで公開されません。',
           '音声アシスタントに「Home Assistant」ツールセットを与えないでください。全体にアクセスでき、実行前の確認がありません。',
           '文脈に応じた自動化は[ローカルLLMによるAI自動化](/ja/smart-home/ai-automations-local-llm)を参照。',
+          '照明がついているかを尋ねる読み取りだけの質問から始め、次に危険のないテスト機器を1つ操作します。',
+          'ローカル音声には、音声認識に Whisper、音声応答に Piper を Home Assistant で使えます。',
         ],
       },
       troubleshooting: {
@@ -1389,6 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**応答が遅い：** 小型モデルにする、コンテキストウィンドウを減らす、GPU を追加する。[ローカルスマートホーム向けハードウェア](/ja/smart-home/best-hardware-for-local-smart-home)を参照。',
           '**機器を無視する：**「Device control」の選択、モデルのツール対応、エンティティの公開、Ollama エージェントの有効化を確認します。',
           '**誤った動作：** 公開エンティティを減らし、指示でエージェントの役割を限定します。',
+          '**ポートの保護：** ローカルの Ollama サーバーは既定でパスワードを要求しないため、ファイアウォールで Home Assistant のマシンだけを許可します。',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-ja.webp',
         imageCaption: 'よくある問題のトラブルシューティング -- 接続性、モデル選択、または公開設定',
@@ -1403,8 +1444,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'モデルは Home Assistant のどの機器でも制御できますか？', a: '「Device control」では Assist に公開したエンティティだけです。一般的な機器は既定で自動公開されるため、一覧を確認してください。別の「Home Assistant」ツールセットは全体にアクセスでき、管理者のみ利用できます。' },
           { q: 'Ollama 統合はオフラインで動きますか？', a: 'はい、ローカルモデルをダウンロード済みなら動きます。Ollama が自分のハードウェアで実行し、Home Assistant がネットワーク経由で通信します。モデルのダウンロードと Ollama のクラウドモデルにはインターネットが必要です。' },
           { q: 'このガイドはどのバージョンの Home Assistant を対象にしていますか？', a: '[現行の Ollama 統合ドキュメント](https://www.home-assistant.io/integrations/ollama/)に沿っています。Home Assistant 2026.12.2 は2026年12月10日にリリースされました（[リリースノート](https://github.com/home-assistant/core/releases/tag/2026.12.2)）。PromptQuorum はこのバージョンをテストしていません。' },
-          { q: 'Home Assistant 用の Ollama アドオンはありますか？', a: '統合には Ollama サーバーは含まれません。公式ドキュメントでは、ネットワーク内のコンピューターに Ollama をインストールし、統合をその URL に接続するよう案内しています。' },
+          { q: 'Home Assistant 用の Ollama アドオンはありますか？', a: '統合には Ollama サーバーは含まれません。公式ドキュメントでは、ネットワーク内のコンピューターに Ollama をインストールし、統合をその URL に接続するよう案内しています。 [SirUli の Ollama アドオン](https://github.com/SirUli/homeassistant-ollama-addon)のようなコミュニティ製アドオンは、サーバーを Home Assistant OS 向けにまとめています。PromptQuorum は検証していません。' },
           { q: 'Ollama は Home Assistant で MCP サーバーを使えますか？', a: 'はい。[Model Context Protocol Client 統合](https://www.home-assistant.io/integrations/mcp/)は、「AI tools」で選択すると MCP サーバーのツールを Ollama などの会話エージェントに渡します。別の [Model Context Protocol 統合](https://www.home-assistant.io/integrations/mcp_server/)は逆向きで、AIアプリが Home Assistant を制御します。' },
+          { q: 'Home Assistant の Ollama AI タスクとは何ですか？', a: '[AI タスク](https://www.home-assistant.io/integrations/ai_task/)は、自動化やスクリプトがモデルに単発の処理を依頼する機能です。たとえば画像対応モデルでカメラ画像を説明させられます。ツールは使わないため、機器は制御できません。' },
         ],
       },
       relatedReading: {
@@ -1557,6 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Modelos menores respondem mais rápido em hardware modesto, mas erram mais; exponha só o necessário.',
           'A janela de contexto é de 8192 tokens por padrão e inclui as entidades expostas; casas grandes podem precisar de mais, com mais memória.',
           'Para uma seleção, veja [melhores modelos LLM locais para casa inteligente](/pt/smart-home/best-local-llm-models-smart-home).',
+          '"Keep alive" é -1 por padrão, então o modelo continua carregado na memória após uma mensagem; "Max history messages" é 20.',
         ],
       },
       configureAgent: {
@@ -1570,6 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Em Configurações → Assistentes de voz, edite ou crie um assistente e escolha o agente do Ollama.',
           'Revise as entidades expostas e remova o que o modelo não deve controlar, como portões de garagem.',
           'Salve e teste no chat do Assist antes de adicionar voz.',
+          'Opcional: se um modelo pequeno conversar mal com ferramentas ativas, crie um segundo agente sem ferramentas com seu próprio assistente.',
         ],
       },
       controlDevices: {
@@ -1582,6 +1626,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O Home Assistant expõe por padrão ao Assist dispositivos comuns, inclusive portões de garagem (covers). Fechaduras e alarmes só são expostos se você adicionar.',
           'Não dê a um assistente de voz o conjunto "Home Assistant": ele alcança todo o Home Assistant e não pede confirmação.',
           'Para automações com contexto, veja [automações de IA com um LLM local](/pt/smart-home/ai-automations-local-llm).',
+          'Comece com uma pergunta somente de leitura, como se uma luz está acesa, e depois acione um dispositivo de teste inofensivo.',
+          'Para voz local, o Home Assistant pode usar o Whisper para reconhecimento de fala e o Piper para respostas faladas.',
         ],
       },
       troubleshooting: {
@@ -1594,6 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Respostas lentas:** use um modelo menor, reduza a janela de contexto ou adicione uma GPU, veja [melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home).',
           '**O modelo ignora dispositivos:** confira se "Device control" está marcado, se o modelo suporta ferramentas, se as entidades estão expostas e se o agente do Ollama está ativo.',
           '**Ações erradas:** exponha menos entidades e limite nas instruções o que o agente deve fazer.',
+          '**Proteger a porta:** um servidor Ollama local não pede senha por padrão; libere no firewall apenas a máquina do Home Assistant.',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-pt.webp',
         imageCaption: 'Solução de Problemas Comuns -- Conectividade, escolha do modelo ou exposição',
@@ -1608,8 +1655,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O modelo pode controlar qualquer dispositivo no Home Assistant?', a: 'Com "Device control", apenas entidades expostas ao Assist. O Home Assistant expõe por padrão dispositivos comuns, então revise a lista. O conjunto "Home Assistant", separado, alcança tudo e só funciona para administradores.' },
           { q: 'A integração do Ollama funciona offline?', a: 'Sim, depois de baixar um modelo local: o Ollama o executa no seu hardware e o Home Assistant fala com ele pela sua rede. Baixar modelos e usar modelos em nuvem do Ollama exige internet.' },
           { q: 'A qual versão do Home Assistant este guia se refere?', a: 'Ele segue a [documentação atual da integração Ollama](https://www.home-assistant.io/integrations/ollama/). O Home Assistant 2026.12.2 foi lançado em 10 de dezembro de 2026 ([notas da versão](https://github.com/home-assistant/core/releases/tag/2026.12.2)). A PromptQuorum não testou esta versão.' },
-          { q: 'Existe um complemento do Ollama para o Home Assistant?', a: 'A integração não inclui o servidor Ollama. A documentação oficial pede instalar o Ollama em uma máquina da rede e conectar a integração à URL dele.' },
+          { q: 'Existe um complemento do Ollama para o Home Assistant?', a: 'A integração não inclui o servidor Ollama. A documentação oficial pede instalar o Ollama em uma máquina da rede e conectar a integração à URL dele. Complementos da comunidade, como o [de SirUli](https://github.com/SirUli/homeassistant-ollama-addon), empacotam o servidor para o Home Assistant OS; a PromptQuorum não os testou.' },
           { q: 'O Ollama pode usar servidores MCP no Home Assistant?', a: 'Sim. A [integração Model Context Protocol Client](https://www.home-assistant.io/integrations/mcp/) entrega as ferramentas de um servidor MCP a um agente como o do Ollama, quando selecionadas em "AI tools". A [integração Model Context Protocol](https://www.home-assistant.io/integrations/mcp_server/), separada, faz o contrário e permite que apps de IA controlem o Home Assistant.' },
+          { q: 'O que são as tarefas de IA do Ollama no Home Assistant?', a: 'Uma [tarefa de IA](https://www.home-assistant.io/integrations/ai_task/) permite que uma automação ou script envie um único trabalho a um modelo, por exemplo descrever uma imagem de câmera com um modelo que aceite imagens. Ela não usa ferramentas, então não controla dispositivos.' },
         ],
       },
       relatedReading: {
@@ -1762,6 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '小模型在普通硬件上更快，但更容易出错，因此只暴露必要的实体。',
           '上下文窗口默认 8192 个 token，包含暴露的实体；大户型可能需要更多，也占用更多内存。',
           '精选清单见[智能家居控制的本地 LLM 模型](/zh/smart-home/best-local-llm-models-smart-home)。',
+          '“Keep alive”默认为 -1，消息结束后模型仍保留在内存中；“Max history messages”默认为 20。',
         ],
       },
       configureAgent: {
@@ -1775,6 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '在 设置 → 语音助手 中编辑或创建助手，选择 Ollama 代理。',
           '检查已暴露的实体，移除不应由模型控制的项目，例如车库门。',
           '保存后先在 Assist 聊天框测试，再添加语音。',
+          '可选：如果启用工具后小模型聊天效果差，再创建一个不带工具的第二代理，并配置单独的助手。',
         ],
       },
       controlDevices: {
@@ -1787,6 +1837,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant 默认把常见设备（包括车库门等 cover 类实体）暴露给 Assist。门锁和报警面板需手动添加才会暴露。',
           '不要给语音助手“Home Assistant”工具集：它能访问整个系统，且执行前不会询问。',
           '情境感知自动化参见[用本地 LLM 实现 AI 自动化](/zh/smart-home/ai-automations-local-llm)。',
+          '先从只读问题开始，例如某盏灯是否开着，再操作一个无风险的测试设备。',
+          '本地语音方面，Home Assistant 可用 Whisper 做语音识别，用 Piper 生成语音回复。',
         ],
       },
       troubleshooting: {
@@ -1799,6 +1851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**响应缓慢：** 换更小的模型、缩小上下文窗口或加装 GPU，参见[本地智能家居硬件](/zh/smart-home/best-hardware-for-local-smart-home)。',
           '**模型忽略设备：** 确认已选“Device control”、模型支持工具、实体已暴露且 Ollama 代理处于启用状态。',
           '**动作错误：** 减少暴露的实体，并在指令中限定代理的任务。',
+          '**保护端口：** 本地 Ollama 服务器默认不要求密码，请用防火墙只允许 Home Assistant 所在机器访问。',
         ],
         image: '/images/home-assistant-ollama-integration-troubleshooting-hero-zh.webp',
         imageCaption: '常见问题排查 -- 连接性、模型选择或暴露设置',
@@ -1813,8 +1866,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '模型能控制 Home Assistant 里的任意设备吗？', a: '使用“Device control”时只能控制暴露给 Assist 的实体。常见设备默认会自动暴露，请检查列表。另有“Home Assistant”工具集可访问全部内容，且仅对管理员有效。' },
           { q: 'Ollama 集成能离线工作吗？', a: '能，前提是已下载本地模型：Ollama 在你的硬件上运行它，Home Assistant 通过网络与之通信。下载模型和使用 Ollama 云端模型需要联网。' },
           { q: '本指南针对哪个 Home Assistant 版本？', a: '依据现行的 [Ollama 集成文档](https://www.home-assistant.io/integrations/ollama/)。Home Assistant 2026.12.2 于2026年12月10日发布（[发布说明](https://github.com/home-assistant/core/releases/tag/2026.12.2)）。PromptQuorum 未测试此版本。' },
-          { q: 'Home Assistant 有 Ollama 加载项吗？', a: '该集成不包含 Ollama 服务器。官方文档要求在网络中的电脑上安装 Ollama，再让集成连接其 URL。' },
+          { q: 'Home Assistant 有 Ollama 加载项吗？', a: '该集成不包含 Ollama 服务器。官方文档要求在网络中的电脑上安装 Ollama，再让集成连接其 URL。 [SirUli 的 Ollama 加载项](https://github.com/SirUli/homeassistant-ollama-addon)等社区加载项把服务器打包到 Home Assistant OS；PromptQuorum 未测试过。' },
           { q: 'Ollama 能在 Home Assistant 中使用 MCP 服务器吗？', a: '能。[Model Context Protocol Client 集成](https://www.home-assistant.io/integrations/mcp/)会把 MCP 服务器的工具交给 Ollama 等对话代理，前提是在“AI tools”中选中。另一个 [Model Context Protocol 集成](https://www.home-assistant.io/integrations/mcp_server/)方向相反，让 AI 应用控制 Home Assistant。' },
+          { q: 'Home Assistant 中的 Ollama AI 任务是什么？', a: '[AI 任务](https://www.home-assistant.io/integrations/ai_task/)让自动化或脚本向模型发送单个任务，例如用支持图像的模型描述摄像头画面。它不使用工具，因此无法控制设备。' },
         ],
       },
       relatedReading: {
