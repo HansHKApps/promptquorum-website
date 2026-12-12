@@ -55,7 +55,7 @@ export const app: ToolRecord = {
   // Not set because the sources say nothing or only for some paths: voice input, image input (remote models only), file chat.
   compare: { builtInEngine: true, ollama: true, customEndpoint: true, mcp: true, offline: true, importModels: true, modelDownloads: true },
   verdict: 'Best for people who want one free, open-source assistant with memory and tools across phone, desktop and browser and who are happy to use cloud providers or their own server by default; the on-device path is optional and narrower (text only, shorter tool list), the project\'s own pages differ on how chats are stored, the iPhone build lagged at 3.0.0, and PromptQuorum has not run it.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-24', // newest GitHub push (GitHub API pushed_at); latest release v3.3.0 on 2026-10-02
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-10', // GitHub newest activity (release v3.3.0 2026-10-02), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/SimonSchubert/Kai/releases',
 }
