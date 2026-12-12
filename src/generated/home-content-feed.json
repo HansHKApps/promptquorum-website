@@ -16690,7 +16690,7 @@
     "title": "How to Run Qwen2.5-VL and Qwen3-VL Locally in 2026: Document OCR & Vision Guide",
     "excerpt": "Run Qwen2.5-VL and Qwen3-VL locally via Ollama: verified tags, download sizes, licences, setup steps and document OCR. Qwen2-VL is superseded.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16699,7 +16699,7 @@
     "title": "Qwen2.5-VL und Qwen3-VL lokal betreiben 2026: Leitfaden für Dokumenten-OCR und Bildverständnis",
     "excerpt": "Qwen2.5-VL und Qwen3-VL lokal mit Ollama betreiben: geprüfte Tags, Download-Größen, Lizenzen, Einrichtung und Dokumenten-OCR. Qwen2-VL ist überholt.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/de/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16708,7 +16708,7 @@
     "title": "Exécuter Qwen2.5-VL et Qwen3-VL en local en 2026 : guide de l'OCR de documents et de la vision",
     "excerpt": "Exécutez Qwen2.5-VL et Qwen3-VL en local avec Ollama : tags, tailles et licences vérifiés, installation et OCR de documents. Qwen2-VL est dépassé.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/fr/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16717,7 +16717,7 @@
     "title": "Qwen2.5-VLとQwen3-VLをローカルで動かす方法【2026年版】：ドキュメントOCRとビジョンガイド",
     "excerpt": "Qwen2.5-VLとQwen3-VLをOllamaでローカル実行：確認済みのタグ・サイズ・ライセンス、手順、ドキュメントOCR。Qwen2-VLは旧世代です。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/ja/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16726,7 +16726,7 @@
     "title": "2026年如何在本地运行Qwen2.5-VL和Qwen3-VL：文档OCR与视觉指南",
     "excerpt": "通过Ollama在本地运行Qwen2.5-VL和Qwen3-VL：核实过的标签、下载大小、许可证、配置步骤与文档OCR。Qwen2-VL已被取代。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/zh/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16735,7 +16735,7 @@
     "title": "Cómo ejecutar Qwen2.5-VL y Qwen3-VL en local en 2026: guía de OCR de documentos y visión",
     "excerpt": "Ejecuta Qwen2.5-VL y Qwen3-VL en local con Ollama: etiquetas, tamaños y licencias verificados, instalación y OCR de documentos. Qwen2-VL está superado.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/es/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16744,7 +16744,7 @@
     "title": "Como executar o Qwen2.5-VL e o Qwen3-VL localmente em 2026: guia de OCR de documentos e visão",
     "excerpt": "Execute o Qwen2.5-VL e o Qwen3-VL localmente com Ollama: tags, tamanhos e licenças verificados, instalação e OCR de documentos. O Qwen2-VL foi superado.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/pt/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16753,7 +16753,7 @@
     "title": "كيفية تشغيل ⁨Qwen2.5-VL⁩ و⁨Qwen3-VL⁩ محليًا في ⁨2026⁩: دليل ⁨OCR⁩ للمستندات والرؤية",
     "excerpt": "شغّل ⁨Qwen2.5-VL⁩ و⁨Qwen3-VL⁩ محليًا عبر ⁨Ollama⁩: وسوم وأحجام وتراخيص تم التحقق منها، وخطوات الإعداد، و⁨OCR⁩ للمستندات. ⁨Qwen2-VL⁩ تجاوزه الزمن.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/ar/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16762,7 +16762,7 @@
     "title": "2026년 Qwen2.5-VL과 Qwen3-VL 로컬 실행 방법: 문서 OCR 및 비전 가이드",
     "excerpt": "Ollama로 Qwen2.5-VL과 Qwen3-VL을 로컬 실행: 확인된 태그·다운로드 크기·라이선스, 설정 단계, 문서 OCR. Qwen2-VL은 구세대입니다.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-11",
     "url": "/ko/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -66262,7 +66262,7 @@
     "title": "Best MoE Models for Local Coding?",
     "excerpt": "gpt-oss-20b runs in 16 GB, Qwen3-Coder-30B-A3B in 24 GB, Qwen3.6-35B-A3B in 32 GB. Compare active parameters, Ollama sizes and SWE-bench scores.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66271,7 +66271,7 @@
     "title": "Beste MoE-Modelle für lokales Coding?",
     "excerpt": "gpt-oss-20b läuft mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Aktive Parameter, Ollama-Größen und SWE-bench im Vergleich.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66280,7 +66280,7 @@
     "title": "Meilleurs modèles MoE pour le codage local ?",
     "excerpt": "gpt-oss-20b tient dans 16 Go, Qwen3-Coder-30B-A3B dans 24 Go, Qwen3.6-35B-A3B dans 32 Go. Paramètres actifs, tailles Ollama et scores SWE-bench comparés.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66289,7 +66289,7 @@
     "title": "ローカルコーディングに最適な MoE モデルは？",
     "excerpt": "gpt-oss-20bは16GB、Qwen3-Coder-30B-A3Bは24GB、Qwen3.6-35B-A3Bは32GBで動作。アクティブパラメータ、Ollamaのサイズ、SWE-benchを比較。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66298,7 +66298,7 @@
     "title": "本地编程最佳 MoE 模型是什么？",
     "excerpt": "gpt-oss-20b 可在 16GB 运行，Qwen3-Coder-30B-A3B 需 24GB，Qwen3.6-35B-A3B 需 32GB。对比激活参数、Ollama 体积与 SWE-bench 成绩。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66307,7 +66307,7 @@
     "title": "¿Los mejores modelos MoE para coding local?",
     "excerpt": "gpt-oss-20b cabe en 16 GB, Qwen3-Coder-30B-A3B en 24 GB y Qwen3.6-35B-A3B en 32 GB. Parámetros activos, tamaños en Ollama y SWE-bench comparados.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66316,7 +66316,7 @@
     "title": "Melhores modelos MoE para programação local?",
     "excerpt": "gpt-oss-20b roda em 16 GB, Qwen3-Coder-30B-A3B em 24 GB e Qwen3.6-35B-A3B em 32 GB. Parâmetros ativos, tamanhos no Ollama e SWE-bench comparados.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66325,7 +66325,7 @@
     "title": "أفضل نماذج ⁨MoE⁩ للبرمجة المحلية؟",
     "excerpt": "يعمل ⁨gpt-oss-20b⁩ بذاكرة ⁨16 GB⁩ و⁨Qwen3-Coder-30B-A3B⁩ بذاكرة ⁨24 GB⁩ و⁨Qwen3.6-35B-A3B⁩ بذاكرة ⁨32 GB.⁩ مقارنة المعاملات النشطة وأحجام ⁨Ollama⁩ ونتائج ⁨SWE-bench.⁩",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66334,7 +66334,7 @@
     "title": "로컬 코딩을 위한 최적 MoE 모델은?",
     "excerpt": "gpt-oss-20b는 16GB, Qwen3-Coder-30B-A3B는 24GB, Qwen3.6-35B-A3B는 32GB에서 실행됩니다. 활성 파라미터, Ollama 크기, SWE-bench를 비교합니다.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -68449,7 +68449,7 @@
     "title": "Best Qwen Model for Coding?",
     "excerpt": "Best Qwen model for coding: Qwen3.8-27B on 24 GB, Qwen2.5-Coder 14B on 12 GB, 7B on 8 GB. There is no Qwen3-Coder 14B. Sizes, Ollama tags, VRAM.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68458,7 +68458,7 @@
     "title": "Bestes Qwen-Modell für Coding?",
     "excerpt": "Bestes Qwen-Modell für Coding: Qwen3.8-27B bei 24 GB, Qwen2.5-Coder 14B bei 12 GB, 7B bei 8 GB. Ein Qwen3-Coder 14B existiert nicht. Größen, Ollama-Tags, VRAM.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68467,7 +68467,7 @@
     "title": "Meilleur modèle Qwen pour le codage ?",
     "excerpt": "Meilleur modèle Qwen pour coder : Qwen3.8-27B à 24 Go, Qwen2.5-Coder 14B à 12 Go, 7B à 8 Go. Qwen3-Coder 14B n’existe pas. Tailles, tags Ollama, VRAM.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68476,7 +68476,7 @@
     "title": "コーディングに最適なQwenモデルは？",
     "excerpt": "コーディング向けQwen：24 GBはQwen3.8-27B、12 GBはQwen2.5-Coder 14B、8 GBは7B。Qwen3-Coder 14Bは存在しません。サイズ・Ollamaタグ・VRAMを整理。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68485,7 +68485,7 @@
     "title": "编程最佳Qwen模型是哪个？",
     "excerpt": "编程最佳Qwen模型：24 GB选Qwen3.8-27B，12 GB选Qwen2.5-Coder 14B，8 GB选7B。不存在Qwen3-Coder 14B。尺寸、Ollama标签与显存对照。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68494,7 +68494,7 @@
     "title": "¿Cuál es el mejor modelo Qwen para programar?",
     "excerpt": "Mejor modelo Qwen para programar: Qwen3.8-27B con 24 GB, Qwen2.5-Coder 14B con 12 GB, 7B con 8 GB. No existe Qwen3-Coder 14B. Tamaños, tags de Ollama, VRAM.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68503,7 +68503,7 @@
     "title": "Qual é o melhor modelo Qwen para programar?",
     "excerpt": "Melhor modelo Qwen para programar: Qwen3.8-27B com 24 GB, Qwen2.5-Coder 14B com 12 GB, 7B com 8 GB. Não existe Qwen3-Coder 14B. Tamanhos, tags do Ollama, VRAM.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68512,7 +68512,7 @@
     "title": "ما هو أفضل نموذج Qwen للبرمجة؟",
     "excerpt": "أفضل نموذج Qwen للبرمجة: Qwen3.8-27B عند 24 GB، وQwen2.5-Coder 14B عند 12 GB، و7B عند 8 GB. لا يوجد Qwen3-Coder 14B. الأحجام ووسوم Ollama وVRAM.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
@@ -68521,7 +68521,7 @@
     "title": "코딩에 가장 좋은 Qwen 모델은?",
     "excerpt": "코딩용 최고의 Qwen 모델: 24 GB는 Qwen3.8-27B, 12 GB는 Qwen2.5-Coder 14B, 8 GB는 7B. Qwen3-Coder 14B는 없습니다. 크기, Ollama 태그, VRAM 정리.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/best-qwen-model-for-coding",
     "cluster": "prompt-bites"
   },
