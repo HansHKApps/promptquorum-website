@@ -114,3 +114,25 @@
 - OpenCode Go는 무엇이며 가격은 얼마인가요?
 - OpenCode Go는 OpenCode Console의 오픈 웨이트 모델 구독으로, Go는 월 $10, Go Plus는 월 $40입니다([opencode.ai/llms.txt](https://opencode.ai/llms.txt) 기준). 에이전트 자체는 무료이므로 선택 사항입니다. PromptQuorum은 테스트하지 않았습니다.
 - https://opencode.ai/v1/docs/providers
+
+## 2026-12-12 (vs HEAD~1)
+- Which local models work with OpenCode?
+- OpenCode\'s docs do not name a best local model. They show discovered examples such as `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, and `ollama pull qwen3:8b` for Ollama ([models docs](https://opencode.ai/docs/models), [providers docs](https://open
+- Welche lokalen Modelle funktionieren mit OpenCode?
+- Die OpenCode-Dokumentation nennt kein bestes lokales Modell. Sie zeigt erkannte Beispiele wie `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct` sowie `ollama pull qwen3:8b` für Ollama ([Modell-Doku](https://opencode.ai/docs/models), [Provider-Doku](https
+- Quelle est la dernière version d\'OpenCode ?
+- La dernière version d\'OpenCode sur GitHub est la 2.5.1, publiée le 9 décembre 2026, selon la [page des Releases du projet](https://github.com/anomalyco/opencode/releases/tag/v2.5.1). PromptQuorum n'a pas testé cette version.
+- Quels modèles locaux fonctionnent avec OpenCode ?
+- La documentation d\'OpenCode ne désigne aucun meilleur modèle local. Elle montre des exemples détectés comme `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, ainsi que `ollama pull qwen3:8b` pour Ollama ([doc des modèles](https://opencode.ai/docs/model
+- ¿Qué modelos locales funcionan con OpenCode?
+- La documentación de OpenCode no nombra un mejor modelo local. Muestra ejemplos detectados como `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, y `ollama pull qwen3:8b` para Ollama ([doc de modelos](https://opencode.ai/docs/models), [doc de proveedores
+- Quais modelos locais funcionam com o OpenCode?
+- A documentação do OpenCode não indica um melhor modelo local. Ela mostra exemplos descobertos como `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, e `ollama pull qwen3:8b` para o Ollama ([doc de modelos](https://opencode.ai/docs/models), [doc de prove
+- OpenCodeで使えるローカルモデルは何ですか？
+- OpenCodeのドキュメントは、最適なローカルモデルを示していません。自動検出される例として `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`、およびOllama向けの `ollama pull qwen3:8b` が示されています([モデルのドキュメント](https://opencode.ai/docs/models)、[プロバイダーのドキュメント](https://opencode.ai/docs/providers))。OpenCodeはOll
+- 根据项目的 [Releases 页面](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)，OpenCode 在 GitHub 上的最新版本为 2.5.1，发布于 2026 年 12 月 9 日。PromptQuorum 未测试过此版本。
+- OpenCode 文档没有指明最佳本地模型。文档给出的自动发现示例包括 `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`，以及 Ollama 的 `ollama pull qwen3:8b`（[模型文档](https://opencode.ai/docs/models)、[提供商文档](https://opencode.ai/docs/providers)）。OpenCode 会从 Ollama 和 LM Studio 读取上下文、视觉和工具调用能力，因
+- ما النماذج المحلية التي تعمل مع OpenCode؟
+- لا تذكر وثائق OpenCode أفضل نموذج محلي. فهي تعرض أمثلة تُكتشف تلقائيًا مثل `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`، و`ollama pull qwen3:8b` لـ Ollama ([وثائق النماذج](https://opencode.ai/docs/models)، [وثائق المزوّدين](https://opencode.ai/docs/
+- OpenCode에서 사용할 수 있는 로컬 모델은 무엇인가요?
+- OpenCode 문서는 최고의 로컬 모델을 지정하지 않습니다. 자동 검색되는 예시로 `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`가 나오고, Ollama용으로 `ollama pull qwen3:8b`가 안내됩니다([모델 문서](https://opencode.ai/docs/models), [프로바이더 문서](https://opencode.ai/docs/providers)). OpenCode는 Ollama와 LM
