@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 import { SUPPORTED_LANGS } from '@/components/search/search-utils'
-import { buildAllSearchEntries } from '@/lib/search/build-search-entries'
+import { readSearchEntries } from '@/lib/search/read-search-entries'
 
 // Per-locale search index, e.g. /api/search-index/de. All 9 locales are
 // pre-rendered at build time via generateStaticParams, so this is fully
@@ -22,7 +22,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ lan
   }
   const lang = requestedLang as (typeof SUPPORTED_LANGS)[number]
 
-  const entries = buildAllSearchEntries().filter((e) => e.lang === lang)
+  const entries = readSearchEntries(lang)
 
   return NextResponse.json(entries, {
     headers: { 'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=3600' },
