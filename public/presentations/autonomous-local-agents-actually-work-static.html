@@ -429,7 +429,7 @@
                         items: [
                             '<strong>Two stacks land real work:</strong> Cline + Ollama and Continue.dev Agent mode — both scoped to one editor, one model, one approval gate.',
                             '<strong>Three stacks fail surprisingly:</strong> LangGraph (brittle past 4–5 steps), OpenInterpreter (too eager to execute shell), MetaGPT (multi-agent role-play breaks down).',
-                            '<strong>One stack is unusable:</strong> AutoGPT-local — stalled project, broken dependencies, planning loop drifts within minutes.',
+                            '<strong>One stack is unusable:</strong> AutoGPT-local — 0–2 of 15 runs; the unscoped planning loop drifts within minutes.',
                             '<strong>Tool-call reliability = model property:</strong> Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B work. Models under 7B fail in all stacks.',
                             '<strong>The supervised assistant model wins in 2026.</strong> Agents that stop for approval finish more tasks than unattended autonomous agents.',
                             '<strong>Supervision cost is the real metric.</strong> 3–12 approvals = shippable. 40+ approvals = you are doing the work, not the agent.'
@@ -443,7 +443,7 @@
                             '<strong>Tasks tested:</strong> topic research, multi-file refactor, email-draft triage, scrape-and-summarize, bug debugging.',
                             '<strong>Hardware:</strong> Apple M5 Max 64 GB and 2× NVIDIA RTX 3090 24 GB — both run Qwen3-Coder 30B at >15 tokens/s.',
                             '<strong>Verdict shape:</strong> 2 stacks reliable on all 5 tasks, 3 reliable on 1–2 tasks, 1 unusable.',
-                            '<strong>Cost:</strong> $0 API fees. ~$0.05–$0.30 in electricity per task. Local inference only.',
+                            '<strong>Cost:</strong> $0 API fees. Electricity about $0.06 per hour at 350 W (US average 18.17¢/kWh, September 2026).',
                             '<strong>Smart config:</strong> auto-approve read tools; require manual approval for writes and shell commands.'
                         ]
                     },
@@ -470,7 +470,7 @@
                             '<strong>Shines on:</strong> multi-file refactors, exploratory bug debugging, scoped research producing markdown.',
                             '<strong>Stumbles on:</strong> non-coding tasks needing external HTTP without an MCP server wired in.',
                             '<strong>Supervision cost:</strong> ~5–12 approvals per task. Set write/shell to require manual approval.',
-                            '<strong>Token tip:</strong> switch to a 128K-context model for tasks touching >6 files.'
+                            '<strong>Token tip:</strong> raise the context window (64K or more) for tasks touching >6 files.'
                         ]
                     },
                     {
@@ -563,7 +563,7 @@
                         items: [
                             'Optimising for autonomy — \'How long unattended\' is wrong; \'how few approvals to land the task\' is right.',
                             'Using small models for tool-call work — anything below 7B emits malformed calls; use Qwen3-Coder 30B or similar.',
-                            '32K context for multi-file work — Cline streams full files; 8-file task blows through 32K fast; use 128K models.',
+                            '32K context for multi-file work — Cline streams full files; an 8-file task blows through 32K fast; raise the context window.',
                             'Auto-approving everything — auto-approve reads only; manual for writes and shell commands always.',
                             'Production database writes from an agent — read-only role by default; writable only when explicitly needed.',
                             'Building custom LangGraph before trying Cline — 90% of \'I need custom agent\' use cases fit Cline + MCP servers.'
@@ -593,7 +593,7 @@
                         items: [
                             '<strong>Zwei Stacks liefern echte Arbeit:</strong> Cline + Ollama und Continue.dev Agent mode — beide auf einen Editor, ein Modell, ein Approval-Gate beschränkt.',
                             '<strong>Drei Stacks scheitern überraschend:</strong> LangGraph (fragil ab Schritt 4–5), OpenInterpreter (führt Shell-Befehle zu eifrig aus), MetaGPT (Multi-Agent-Rollenspiel bricht ab).',
-                            '<strong>Ein Stack ist unbrauchbar:</strong> AutoGPT-local — stagniertes Projekt, kaputte Abhängigkeiten, Planungsschleife driftet in Minuten.',
+                            '<strong>Ein Stack ist unbrauchbar:</strong> AutoGPT-local — 0–2 von 15 Läufen; die offene Planungsschleife driftet in Minuten.',
                             '<strong>Tool-Call-Zuverlässigkeit = Modell-Eigenschaft:</strong> Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B funktionieren. Modelle unter 7B versagen in allen Stacks.',
                             '<strong>Das Modell "beaufsichtigter Assistent" gewinnt 2026.</strong> Agenten, die bei der Genehmigung stoppen, erledigen mehr Aufgaben.',
                             '<strong>Überwachungskosten sind die echte Metrik.</strong> 3–12 Genehmigungen = lieferbar. 40+ = Sie machen die Arbeit, nicht der Agent.'
@@ -607,7 +607,7 @@
                             '<strong>Getestete Aufgaben:</strong> Themenrecherche, Multi-Datei-Refactoring, E-Mail-Triage, Scrape-and-Summarize, Bug-Debugging.',
                             '<strong>Hardware:</strong> Apple M5 Max 64 GB und 2× NVIDIA RTX 3090 24 GB.',
                             '<strong>Verdikt-Profil:</strong> 2 Stacks zuverlässig auf allen 5 Aufgaben, 3 auf 1–2 Aufgaben, 1 unbrauchbar.',
-                            '<strong>Kosten:</strong> 0 € API-Gebühren. ~0,05–0,30 € Strom pro Aufgabe. Nur lokale Inferenz.',
+                            '<strong>Kosten:</strong> 0 $ API-Gebühren. Strom etwa 0,06 $ pro Stunde bei 350 W (US-Schnitt 18,17 Cent/kWh, September 2026).',
                             '<strong>Konfiguration:</strong> Read-Tools auto-genehmigen; Write/Shell manuell genehmigen.'
                         ]
                     },
@@ -634,7 +634,7 @@
                             '<strong>Stark bei:</strong> Multi-Datei-Refactoring, Bug-Debugging, fokussierter Recherche mit Markdown-Ausgabe.',
                             '<strong>Schwach bei:</strong> Nicht-Coding-Aufgaben, die externen HTTP ohne MCP-Server benötigen.',
                             '<strong>Überwachungskosten:</strong> ~5–12 Genehmigungen pro Aufgabe. Write/Shell auf manuelle Genehmigung setzen.',
-                            '<strong>Token-Tipp:</strong> Bei Aufgaben mit >6 Dateien auf ein 128K-Kontextmodell wechseln.'
+                            '<strong>Token-Tipp:</strong> bei Aufgaben mit mehr als 6 Dateien das Kontextfenster vergrößern (ab 64K).'
                         ]
                     },
                     {
@@ -727,7 +727,7 @@
                         items: [
                             'Für Autonomie optimieren — "Wie lange unbeaufsichtigt" ist falsch; "wie wenige Genehmigungen für die Aufgabe" ist richtig.',
                             'Kleine Modelle für Tool-Call-Arbeit nutzen — unter 7B werden fehlerhafte Calls emittiert; Qwen3-Coder 30B oder ähnliches verwenden.',
-                            '32K-Kontext für Multi-Datei-Arbeit — Cline streamt ganze Dateien; 8-Datei-Aufgabe überschreitet 32K schnell; 128K-Modelle nutzen.',
+                            '32K-Kontext für Multi-Datei-Arbeit — Cline streamt ganze Dateien; eine 8-Datei-Aufgabe sprengt 32K schnell; Kontextfenster vergrößern.',
                             'Alles auto-genehmigen — nur Reads auto-genehmigen; Writes und Shell immer manuell.',
                             'Produktionsdatenbank-Schreibvorgänge von einem Agenten — standardmäßig Read-Only; Schreibzugriff nur wenn explizit benötigt.',
                             'Eigenes LangGraph bauen, bevor Cline probiert — 90% der "Ich brauche Custom Agent"-Fälle passen zu Cline + MCP Server.'
@@ -757,7 +757,7 @@
                         items: [
                             '<strong>Deux stacks livrent du vrai travail :</strong> Cline + Ollama et Continue.dev Agent mode — tous deux limités à un éditeur, un modèle, une porte d\'approbation.',
                             '<strong>Trois stacks échouent de façon surprenante :</strong> LangGraph (fragile au-delà de 4–5 étapes), OpenInterpreter (trop prompt à exécuter du shell), MetaGPT (le jeu de rôles multi-agents s\'effondre).',
-                            '<strong>Un stack est inutilisable :</strong> AutoGPT-local — projet stagnant, dépendances cassées, boucle de planification dérive en minutes.',
+                            '<strong>Un stack est inutilisable :</strong> AutoGPT-local — 0–2 exécutions sur 15 ; la boucle de planification ouverte dérive en quelques minutes.',
                             '<strong>Fiabilité des appels d\'outils = propriété du modèle :</strong> Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B fonctionnent. Les modèles sous 7B échouent dans tous les stacks.',
                             '<strong>Le modèle "assistant supervisé" gagne en 2026.</strong> Les agents qui s\'arrêtent pour approbation terminent plus de tâches.',
                             '<strong>Le coût de supervision est la vraie métrique.</strong> 3–12 approbations = livrable. 40+ = c\'est vous qui faites le travail, pas l\'agent.'
@@ -771,7 +771,7 @@
                             '<strong>Tâches testées :</strong> recherche thématique, refactoring multi-fichiers, triage d\'e-mails, scrape-and-summarize, débogage de bugs.',
                             '<strong>Matériel :</strong> Apple M5 Max 64 Go et 2× NVIDIA RTX 3090 24 Go.',
                             '<strong>Profil des verdicts :</strong> 2 stacks fiables sur les 5 tâches, 3 fiables sur 1–2 tâches, 1 inutilisable.',
-                            '<strong>Coût :</strong> 0 € de frais API. ~0,05–0,30 € d\'électricité par tâche. Inférence locale uniquement.',
+                            '<strong>Coût :</strong> 0 $ de frais API. Électricité environ 0,06 $ par heure à 350 W (moyenne US 18,17 cents/kWh, septembre 2026).',
                             '<strong>Config intelligente :</strong> auto-approuver les outils de lecture ; approbation manuelle pour les écritures et les commandes shell.'
                         ]
                     },
@@ -798,7 +798,7 @@
                             '<strong>Excelle dans :</strong> refactoring multi-fichiers, débogage exploratoire, recherche ciblée produisant du markdown.',
                             '<strong>Peine sur :</strong> tâches non-coding nécessitant HTTP externe sans serveur MCP.',
                             '<strong>Coût de supervision :</strong> ~5–12 approbations par tâche. Écriture/shell en approbation manuelle.',
-                            '<strong>Conseil tokens :</strong> passer à un modèle 128K pour les tâches touchant >6 fichiers.'
+                            '<strong>Conseil tokens :</strong> élargir la fenêtre de contexte (64K ou plus) au-delà de 6 fichiers.'
                         ]
                     },
                     {
@@ -891,7 +891,7 @@
                         items: [
                             'Optimiser pour l\'autonomie — "Combien de temps sans surveillance" est faux ; "combien d\'approbations pour terminer la tâche" est juste.',
                             'Utiliser de petits modèles pour les appels d\'outils — sous 7B, les appels sont malformés ; utiliser Qwen3-Coder 30B ou similaire.',
-                            'Contexte 32K pour le travail multi-fichiers — Cline streame des fichiers entiers ; une tâche à 8 fichiers dépasse 32K vite ; utiliser des modèles 128K.',
+                            'Contexte 32K pour le travail multi-fichiers — Cline streame des fichiers entiers ; 8 fichiers dépassent vite 32K ; élargir la fenêtre.',
                             'Tout auto-approuver — auto-approuver uniquement les lectures ; toujours manuel pour les écritures et les commandes shell.',
                             'Écritures de base de données de production depuis un agent — read-only par défaut ; inscriptible seulement si explicitement nécessaire.',
                             'Construire un LangGraph personnalisé avant d\'essayer Cline — 90% des cas "besoin d\'agent personnalisé" rentrent dans Cline + serveurs MCP.'
@@ -921,7 +921,7 @@
                         items: [
                             '<strong>2つのスタックが実際の作業を完成：</strong>Cline + OllamaとContinue.dev Agentモード — 両方とも1つのエディタ、1つのモデル、1つの承認ゲートに限定。',
                             '<strong>3つのスタックが予想外に失敗：</strong>LangGraph（4〜5ステップ以降は脆弱）、OpenInterpreter（シェルを積極的に実行しすぎ）、MetaGPT（マルチエージェントロールプレイが崩壊）。',
-                            '<strong>1つのスタックは使用不可：</strong>AutoGPT-local — 停滞したプロジェクト、壊れた依存関係、計画ループが数分で漂流。',
+                            '<strong>1つのスタックは使用不可：</strong>AutoGPT-local — 15回中0～2回。範囲を絞らない計画ループが数分で漂流。',
                             '<strong>ツール呼び出し信頼性 = モデルの特性：</strong>Qwen3-Coder 30B、GLM-4.7 32B、Gemma 4 27B、Llama 3.3 70Bは機能する。7B未満のモデルはすべてのスタックで失敗。',
                             '<strong>2026年は「監督付きアシスタント」モデルが勝つ。</strong>承認のために停止するエージェントの方が多くのタスクを完成させる。',
                             '<strong>監督コストが真の指標。</strong>3〜12回の承認 = 出荷可能。40回以上 = あなたが作業しており、エージェントではない。'
@@ -935,7 +935,7 @@
                             '<strong>テストしたタスク：</strong>テーマ調査、マルチファイルリファクタ、メール下書きトリアージ、スクレイプ＆要約、バグデバッグ。',
                             '<strong>ハードウェア：</strong>Apple M5 Max 64 GBおよび2× NVIDIA RTX 3090 24 GB。',
                             '<strong>評決の形状：</strong>2スタックがすべての5タスクで信頼できる、3スタックが1〜2タスクで信頼できる、1スタックは使用不可。',
-                            '<strong>コスト：</strong>API费用 $0。タスクあたり電力費約$0.05〜$0.30。ローカル推論のみ。',
+                            '<strong>コスト：</strong>API費用 $0。電気代は350Wで1時間約$0.06（米国平均18.17セント/kWh、2026年9月）。',
                             '<strong>スマート設定：</strong>読み取りツールを自動承認；書き込みとシェルコマンドは手動承認。'
                         ]
                     },
@@ -962,7 +962,7 @@
                             '<strong>得意：</strong>マルチファイルリファクタ、探索的バグデバッグ、マークダウンを生成する範囲調査。',
                             '<strong>苦手：</strong>MCPサーバーなしで外部HTTPが必要な非コーディングタスク。',
                             '<strong>監督コスト：</strong>タスクあたり〜5〜12回の承認。書き込み/シェルを手動承認に設定。',
-                            '<strong>トークンヒント：</strong>>6ファイルのタスクには128Kコンテキストモデルに切り替える。'
+                            '<strong>トークンヒント：</strong>6ファイルを超えるタスクではコンテキスト長を増やす（64K以上）。'
                         ]
                     },
                     {
@@ -1055,7 +1055,7 @@
                         items: [
                             '自律性に最適化する — "無監視でどれだけ長く"は誤り；"タスクを完成させるのに承認が何回必要か"が正しい。',
                             'ツール呼び出し作業に小さなモデルを使用 — 7B未満は不正なコールを出す；Qwen3-Coder 30B以上を使用。',
-                            'マルチファイル作業に32Kコンテキスト — Clineはファイル全体をストリーム；8ファイルのタスクはすぐに32Kを超える；128Kモデルを使用。',
+                            'マルチファイル作業に32Kコンテキスト — Clineはファイル全体を読み込むため8ファイルですぐ32Kを超える。コンテキスト長を増やす。',
                             'すべてを自動承認 — 読み取りのみ自動承認；書き込みとシェルコマンドは常に手動。',
                             'エージェントからのプロダクションDB書き込み — デフォルトで読み取り専用；明示的に必要な場合のみ書き込み可能。',
                             'Clineを試す前にカスタムLangGraphを構築 — "カスタムエージェントが必要"の90%はCline + MCPサーバーで対応可能。'
@@ -1085,7 +1085,7 @@
                         items: [
                             '<strong>两个框架完成真实工作：</strong>Cline + Ollama 和 Continue.dev Agent模式 — 两者都限制在一个编辑器、一个模型、一个批准门控。',
                             '<strong>三个框架意外失败：</strong>LangGraph（4-5步后脆弱）、OpenInterpreter（过于积极执行shell）、MetaGPT（多代理角色扮演崩溃）。',
-                            '<strong>一个框架无法使用：</strong>AutoGPT-local — 停滞的项目，损坏的依赖，计划循环在几分钟内漂移。',
+                            '<strong>一个框架无法使用：</strong>AutoGPT-local — 15次运行仅0–2次成功；无边界的规划循环几分钟内就漂移。',
                             '<strong>工具调用可靠性 = 模型属性：</strong>Qwen3-Coder 30B、GLM-4.7 32B、Gemma 4 27B、Llama 3.3 70B有效。7B以下模型在所有框架中失败。',
                             '<strong>2026年"监督助手"模式获胜。</strong>为批准而停止的代理比无人看管的自主代理完成更多任务。',
                             '<strong>监督成本是真实指标。</strong>3-12次批准 = 可交付。40次以上 = 你在做工作，不是代理。'
@@ -1099,7 +1099,7 @@
                             '<strong>测试任务：</strong>主题研究、多文件重构、邮件草稿分类、抓取摘要、Bug调试。',
                             '<strong>硬件：</strong>Apple M5 Max 64 GB 和 2× NVIDIA RTX 3090 24 GB。',
                             '<strong>评决分布：</strong>2个框架在全部5项任务中可靠，3个在1-2项任务可靠，1个无法使用。',
-                            '<strong>成本：</strong>API费用 $0。每项任务约$0.05-$0.30的电费。仅本地推理。',
+                            '<strong>成本：</strong>API费用 $0。350W负载电费约每小时$0.06（美国均价18.17美分/kWh，2026年9月）。',
                             '<strong>智能配置：</strong>自动批准读取工具；写入和shell命令需要手动批准。'
                         ]
                     },
@@ -1126,7 +1126,7 @@
                             '<strong>擅长：</strong>多文件重构、探索性Bug调试、生成Markdown的范围调研。',
                             '<strong>不足：</strong>需要外部HTTP但没有连接MCP服务器的非编码任务。',
                             '<strong>监督成本：</strong>每任务约5-12次批准。将写入/shell设置为手动批准。',
-                            '<strong>Token提示：</strong>涉及>6个文件的任务切换到128K上下文模型。'
+                            '<strong>Token提示：</strong>涉及超过6个文件的任务请调高上下文长度（64K以上）。'
                         ]
                     },
                     {
@@ -1219,7 +1219,7 @@
                         items: [
                             '优化自主性 — "无监督多长时间"是错的；"完成任务需要多少次批准"才是对的。',
                             '对工具调用工作使用小模型 — 7B以下会发出格式错误的调用；使用Qwen3-Coder 30B或类似模型。',
-                            '多文件工作使用32K上下文 — Cline流式传输完整文件；8文件任务很快突破32K；使用128K模型。',
+                            '多文件工作只用32K上下文 — Cline流式传输完整文件，8文件任务很快突破32K；请调高上下文长度。',
                             '自动批准一切 — 只自动批准读取；写入和shell命令始终手动。',
                             '从代理进行生产数据库写入 — 默认只读；仅在明确需要时可写。',
                             '在尝试Cline之前构建自定义LangGraph — 90%的"需要自定义代理"用例适合Cline + MCP服务器。'

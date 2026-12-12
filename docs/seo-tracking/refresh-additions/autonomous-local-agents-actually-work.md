@@ -1,0 +1,1035 @@
+
+## 2026-12-12 (vs origin/main)
+- **In May 2026, two local agent stacks land real work without constant babysitting: Cline + Ollama and Continue.dev Agent mode. Both are scoped and run a tool-calling model (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) inside a single editor with explicit approval gates. Three stacks fail in surprising
+- Some do, most do not. The two reliable stacks are Cline + Ollama (autonomous coding agent inside VS Code with per-step approval) and Continue.dev Agent mode (lighter agent loop in the same IDE). Both succeed because they are scoped — one editor, one model, one approval gate — not because the underly
+- Making Multi-Step Runs Reliable
+- What Changed Since the Tests
+- **Cost:** $0 in API fees. Electricity is the marginal cost: at the US average residential rate of 18.17¢/kWh (EIA, September 2026), a 350 W load costs about $0.06 per hour.
+- **What it is:** Cline is a VS Code extension that turns the editor into an agent surface. The model proposes a plan in Plan mode, executes it in Act mode through tools for reading, searching, editing and running commands, and asks for approval between steps unless tools are on an allow-list. Since v
+- **Where it stumbles:** non-coding tasks that depend on websites. Cline can fetch web content, but working through logged-in pages or mail needs an MCP server or a browser agent — and at that point you are configuring several things to do what a smaller, scoped tool would do directly.
+- **Token cost:** high. Full file contents stream into the conversation as the agent reads them, so a 12-file refactor fills a 32K window fast. The 32K figure is a setting, not the model\'s limit: Qwen3-Coder 30B supports up to 256K in the Ollama library. Raise the context length for non-trivial work 
+- Run Cline against Qwen3-Coder 30B (Q4_K_M) for coding tasks. For sessions that touch more than 6 files, raise the context window: Ollama recommends at least 64,000 tokens for agents and coding tools, set with OLLAMA_CONTEXT_LENGTH. More context needs more memory, so check ollama ps.
+- **Project status:** Continue joined Cursor, and the continuedev/continue repository is now read-only and no longer actively maintained. The final 2.0.0 release (19 June 2026) still installs under Apache 2.0, but expect no further bug or security fixes. For a new setup, start with Cline.
+- **Token cost:** noticeably lower than Cline, because plans are shorter and less file content enters the conversation. A 32K-context model finishes most tasks comfortably.
+- **Since this test:** the Open Interpreter repository now ships a Rust coding agent forked from OpenAI Codex, with read-only and workspace-write sandbox modes. The verdict above describes the earlier Python code-execution tool. PromptQuorum has not tested the new agent.
+- **AutoGen/AG2 + Ollama:** native tool calling against Ollama has been supported since Ollama 0.3.1 in the classic `autogen` API, now called AG2 Classic (`pip install autogen[ollama]`, maintenance mode). AG2 v1.0 (July 2026) is a different API under `import ag2`. Setup was more reliable than CrewAI\'
+- **For the current picture:** the project as a whole is very active (the latest platform release, v0.12.3, is dated 9 December 2026), but that activity is concentrated in the hosted AutoGPT Platform, not the classic CLI agent evaluated here. See our full [AutoGPT Review 2026](/power-local-llm/autogpt
+- How to Make Multi-Step Local Agent Runs More Reliable
+- **Errors compound: if each step succeeded 95% of the time and failures were independent, 5 steps would finish about 77% of the time and 10 steps about 60%.** Shorter runs and hard checks help more than longer prompts.
+- **Set the context length on purpose.** Ollama picks a default from your VRAM: 4K below 24 GiB, 32K from 24 to 48 GiB, 256K at 48 GiB or more. It recommends at least 64,000 tokens for agents and coding tools.
+- **Cap loops.** Stop the run when the same tool is called with the same arguments three times in a row.
+- **Check the effect, not the claim.** Read the git diff or run the tests; an agent can report success without having changed anything.
+- **Validate tool arguments.** Reject a call that does not match the schema and send the error back to the model.
+- **Split long jobs.** Commit after each sub-task, so a bad step costs one revert instead of the whole session.
+- For choosing the model underneath, see [Best Local Models for Tool Calling](/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama with Qwen3-Coder 30B and a context window of 64K or more
+- Continue.dev Agent mode in the same install (no longer maintained)
+- What Changed Since These Tests: Releases and Project Status
+- **Several of the tools tested above have changed materially since our May 2026 tests, and none of the verdicts have been re-run.** Check the current status before you install anything.
+- Extension rebuilt on the Cline SDK (version 4); v4.1.28 dated 26 November 2026
+- Tool names differ from older guides
+- Joined Cursor; repository read-only; final release 2.0.0 (19 June 2026)
+- Installs still work; no further fixes
+- Repository now ships a Rust coding agent forked from OpenAI Codex
+- Not the Python tool we tested
+- v1.0 (27 July 2026) moved the classic autogen API to AG2 Classic (maintenance mode)
+- Check which package a tutorial uses
+- Repository archived; Microsoft directs new users to Agent Framework
+- Do not start new work on it
+- Last release v0.8.1 (April 2024); last repository push January 2026
+- Quiet for more than 3 months
+- Both published releases in December 2026
+- **Newer or other local-agent frameworks** include Microsoft Agent Framework (Python and .NET, with an Ollama client), smolagents (agents that act by writing code), Pydantic AI (typed outputs), AgentScope (sandbox support) and Stanford\'s OpenJarvis (on-device personal agents). PromptQuorum has not t
+- **Tool-call reliability will keep climbing.** The step from Llama 3 to Llama 3.3, from Qwen2.5 to Qwen3 and from Gemma 3 to Gemma 4 all point at one thing: tool-call training is the cheapest and highest-impact post-training pass. Expect 7B-class models to become reliable tool-callers during 2027, wh
+- **Honest hedge:** any of these could be wrong. Newer open-weight models released since our May 2026 tests could change the supervision-cost equation, and the verdicts here have not been re-run against them.
+- **Mistake 3: a small context window for multi-file work.** Cline streams full file contents into the conversation; an 8-file task can blow through 32K tokens before reasoning. Raise the context length (Ollama recommends at least 64,000 tokens for agents) and confirm with ollama ps that the model sti
+- [LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview) — orchestration library, state-machine semantics, human-in-the-loop interrupts.
+- [OpenInterpreter GitHub Repository](https://github.com/openinterpreter/openinterpreter) — code-execution agent, safety modes, local model integration.
+- [MetaGPT GitHub Repository](https://github.com/FoundationAgents/MetaGPT) — multi-agent framework, role definitions, local provider configuration.
+- [Continue repository](https://github.com/continuedev/continue) and [continue.dev](https://continue.dev) — read-only notice, final 2.0.0 release, move to Cursor.
+- [AutoGen repository](https://github.com/microsoft/autogen) — archive notice; [AG2 releases](https://github.com/ag2ai/ag2/releases) — v1.0 and AG2 Classic split.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — local model support.
+- [Ollama context length](https://docs.ollama.com/context-length) — VRAM-based defaults and the 64,000-token recommendation.
+- [EIA Electric Power Monthly, table 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — US average residential electricity price, September 2026.
+- Cline\'s own safeguard against the circular-tool-call pattern this article measures: the agent called a tool, got a result it couldn\'t use, and repeated the same (or an equivalent) call enough times that Cline stopped and asked for human input instead of looping silently. It is not a bug — it is th
+- Cline + Ollama is the default pick for coding-shaped tasks (refactors, debugging, multi-file work). Pair it with Qwen3-Coder 30B for everyday work and raise its context window, or use Llama 3.3 70B, when a task needs more than 32K. Continue.dev Agent mode is the lighter alternative for single-file o
+- Tool-call reliability will keep climbing — expect 7B-class models to become reliable tool-callers during 2027. Plan horizons will lengthen from ~5 reliable steps to 8–10. Multi-agent systems will not have their breakthrough — the structural problems (handoff state, persona drift, redundant work) are
+- Can I run an AI agent completely locally and self-hosted?
+- Yes. A model served by Ollama on your own machine plus an open-source harness such as Cline (Apache-2.0) runs the agent loop locally. Set OLLAMA_NO_CLOUD=1 to turn off Ollama\'s cloud features. Web fetching, MCP servers and any API provider you add can still send data out, so check each tool you ena
+- How do local agents handle memory, and how should I evaluate it?
+- Three layers are common: the context window, files in the project that the agent reads at the start of a task, and a separate memory layer such as Mem0 or Letta. PromptQuorum has not tested those layers. Evaluate on your own tasks: can the agent recall a decision from an earlier session, does it rep
+- How can I safely run code that a local agent generates?
+- Run it in a disposable container or virtual machine with only the workspace mounted, no secrets and no network by default. A microVM (for example Firecracker) or gVisor isolates more strongly than a plain container. If the agent must install dependencies, allow only a package mirror or an allow-list
+- Can a local AI agent automate my browser?
+- Partly. Cline can fetch web pages. Clicking through sites and filling forms needs a browser agent such as [Nanobrowser](/power-local-llm/nanobrowser-review) or the Browser Use library; neither was part of the tests above. Web pages can carry hidden instructions (prompt injection), so approve every f
+- **En mayo de 2026, dos stacks de agentes locales completan trabajo real sin supervisión constante: Cline + Ollama y Continue.dev en modo Agent. Ambos son acotados y ejecutan un modelo con tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de un único editor con puertas de aprobación exp
+- Algunos sí, la mayoría no. Los dos stacks fiables son Cline + Ollama (agente de codificación autónomo en VS Code con aprobación por paso) y Continue.dev en modo Agent (bucle de agente más ligero en el mismo IDE). Ambos funcionan porque están acotados: un editor, un modelo, una puerta de aprobación. 
+- Tareas de varios pasos fiables
+- Qué ha cambiado desde las pruebas
+- **Coste:** 0 $ en tarifas de API. La electricidad es el coste marginal: con la tarifa residencial media de EE. UU. de 18,17 centavos/kWh (EIA, septiembre de 2026), una carga de 350 W cuesta unos 0,06 $ por hora.
+- **Qué es:** Cline es una extensión de VS Code que convierte el editor en una superficie de agente. El modelo propone un plan en modo Plan, lo ejecuta en modo Act con herramientas para leer, buscar, editar y ejecutar comandos, y pide aprobación entre pasos salvo que las herramientas estén en la lista
+- **Donde tropieza:** tareas ajenas al código que dependen de sitios web. Cline puede obtener contenido web, pero trabajar con páginas con inicio de sesión o con correo requiere un servidor MCP o un agente de navegador, y entonces estás configurando varias cosas para hacer lo que haría directamente un
+- **Coste de tokens:** alto. El contenido completo de los archivos entra en la conversación mientras el agente los lee, así que una refactorización de 12 archivos llena rápido una ventana de 32K. Los 32K son un ajuste, no el límite del modelo: Qwen3-Coder 30B admite hasta 256K en la biblioteca de Olla
+- Usa Cline con Qwen3-Coder 30B (Q4_K_M) para tareas de código. En sesiones que tocan más de 6 archivos, amplía la ventana de contexto: Ollama recomienda al menos 64.000 tokens para agentes y herramientas de código, ajustable con OLLAMA_CONTEXT_LENGTH. Más contexto exige más memoria; compruébalo con o
+- **Estado del proyecto:** Continue se ha unido a Cursor, y el repositorio continuedev/continue es ahora de solo lectura y ya no se mantiene activamente. La versión final 2.0.0 (19 de junio de 2026) se sigue pudiendo instalar bajo Apache 2.0, pero no esperes más correcciones de errores ni de seguridad
+- **Coste de tokens:** notablemente menor que Cline, porque los planes son más cortos y entra menos contenido de archivos en la conversación. Un modelo con 32K de contexto completa la mayoría de las tareas con comodidad.
+- **Desde esta prueba:** el repositorio de Open Interpreter distribuye ahora un agente de código en Rust, bifurcado de OpenAI Codex, con modos de sandbox de solo lectura y de escritura en el espacio de trabajo. El veredicto anterior describe la herramienta previa de ejecución de código en Python. Prom
+- **AutoGen/AG2 + Ollama:** la llamada nativa a herramientas con Ollama se admite desde Ollama 0.3.1 en la API clásica `autogen`, ahora llamada AG2 Classic (`pip install autogen[ollama]`, en modo de mantenimiento). AG2 v1.0 (julio de 2026) es una API distinta bajo `import ag2`. La configuración fue má
+- **Panorama actual:** el proyecto en su conjunto está muy activo (la última versión de la plataforma, v0.12.3, es del 9 de diciembre de 2026), pero esa actividad se concentra en el AutoGPT Platform alojado, no en el agente CLI clásico evaluado aquí. Consulta nuestra [reseña completa de AutoGPT 2026](
+- Cómo hacer más fiables las tareas de varios pasos con agentes locales
+- **Los errores se acumulan: si cada paso saliera bien el 95 % de las veces y los fallos fueran independientes, 5 pasos terminarían bien en torno al 77 % y 10 pasos en torno al 60 %.** Las tareas cortas y las comprobaciones estrictas ayudan más que los prompts largos.
+- **Fija la longitud de contexto a propósito.** Ollama elige el valor por defecto según la VRAM: 4K por debajo de 24 GiB, 32K entre 24 y 48 GiB, 256K con 48 GiB o más. Recomienda al menos 64.000 tokens para agentes y herramientas de código.
+- **Limita los bucles.** Detén la ejecución cuando se llame tres veces seguidas a la misma herramienta con los mismos argumentos.
+- **Comprueba el efecto, no la afirmación.** Revisa el diff de git o ejecuta las pruebas; un agente puede declarar éxito sin haber cambiado nada.
+- **Valida los argumentos de las herramientas.** Rechaza la llamada que no cumpla el esquema y devuelve el error al modelo.
+- **Divide los trabajos largos.** Haz un commit tras cada subtarea para que un paso malo cueste un solo revert.
+- Para elegir el modelo, consulta [los mejores modelos locales para tool calling](/es/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama con Qwen3-Coder 30B y una ventana de contexto de 64K o más
+- Continue.dev en modo Agent en la misma instalación (ya sin mantenimiento)
+- Qué ha cambiado desde estas pruebas: versiones y estado de los proyectos
+- **Varias de las herramientas probadas han cambiado de forma sustancial desde nuestras pruebas de mayo de 2026, y ningún veredicto se ha repetido.** Comprueba el estado actual antes de instalar nada.
+- Extensión reconstruida sobre el Cline SDK (versión 4); v4.1.28 del 26 de noviembre de 2026
+- Nombres de herramientas distintos
+- Se unió a Cursor; repositorio de solo lectura; versión final 2.0.0 (19 de junio de 2026)
+- Funciona, pero sin más correcciones
+- El repositorio ofrece ahora un agente de código en Rust bifurcado de OpenAI Codex
+- No es la herramienta Python probada
+- v1.0 (27 de julio de 2026) movió la API clásica autogen a AG2 Classic (mantenimiento)
+- Revisa qué paquete usa cada tutorial
+- Repositorio archivado; Microsoft remite a los nuevos usuarios a Agent Framework
+- No inicies proyectos nuevos con él
+- Última versión v0.8.1 (abril de 2024); último push en enero de 2026
+- Sin actividad desde hace más de 3 meses
+- Ambos publicaron versiones en diciembre de 2026
+- **Otros marcos de agentes locales, o más recientes,** son Microsoft Agent Framework (Python y .NET, con cliente para Ollama), smolagents (agentes que actúan escribiendo código), Pydantic AI (salidas tipadas), AgentScope (con sandbox) y OpenJarvis de Stanford (agentes personales en el propio disposit
+- **La fiabilidad de las llamadas a herramientas seguirá aumentando.** El salto de Llama 3 a Llama 3.3, de Qwen2.5 a Qwen3 y de Gemma 3 a Gemma 4 apunta a lo mismo: el entrenamiento de tool-calling es el paso de postentrenamiento más barato y de mayor impacto. Cabe esperar que los modelos de clase 7B 
+- **Advertencia honesta:** cualquiera de estas predicciones podría fallar. Los modelos de pesos abiertos publicados después de nuestras pruebas de mayo de 2026 podrían cambiar la ecuación del coste de supervisión, y los veredictos de aquí no se han repetido con ellos.
+- **Error 3: una ventana de contexto pequeña para trabajo multiarchivo.** Cline introduce el contenido completo de los archivos en la conversación; una tarea de 8 archivos puede agotar 32K tokens antes de razonar. Aumenta la longitud de contexto (Ollama recomienda al menos 64.000 tokens para agentes) 
+- [Documentación de LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — librería de orquestación, semántica de máquinas de estado, interrupciones de humano en el bucle.
+- [Repositorio de OpenInterpreter en GitHub](https://github.com/openinterpreter/openinterpreter) — agente de ejecución de código, modos de seguridad, integración de modelos locales.
+- [Repositorio de MetaGPT en GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multiagente, definiciones de roles, configuración de proveedor local.
+- [Repositorio de Continue](https://github.com/continuedev/continue) y [continue.dev](https://continue.dev): aviso de solo lectura, versión final 2.0.0 y paso a Cursor.
+- [Repositorio de AutoGen](https://github.com/microsoft/autogen): aviso de archivo; [versiones de AG2](https://github.com/ag2ai/ag2/releases): v1.0 y separación de AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): soporte de modelos locales.
+- [Longitud de contexto en Ollama](https://docs.ollama.com/context-length): valores por defecto según VRAM y recomendación de 64.000 tokens.
+- [EIA Electric Power Monthly, tabla 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): precio medio residencial de la electricidad en EE. UU., septiembre de 2026.
+- Es la propia salvaguarda de Cline contra el patrón de llamadas a herramientas en bucle que mide este artículo: el agente llamó a una herramienta, obtuvo un resultado que no pudo usar, y repitió la misma llamada (o una equivalente) las veces suficientes como para que Cline se detuviera y pidiera inte
+- Cline + Ollama es la elección por defecto para tareas de tipo codificación (refactorizaciones, depuración, trabajo de múltiples archivos). Combínalo con Qwen3-Coder 30B para trabajo cotidiano y amplía su ventana de contexto, o usa Llama 3.3 70B, cuando una tarea necesite más de 32K. Continue.dev en 
+- La fiabilidad de las llamadas a herramientas seguirá aumentando: los modelos de clase 7B se convertirán probablemente en tool-callers fiables durante 2027. Los horizontes de plan se alargarán de ~5 pasos fiables a 8–10. Los sistemas multiagente no tendrán su gran avance: los problemas estructurales 
+- ¿Puedo ejecutar un agente de IA totalmente en local y autoalojado?
+- Sí. Un modelo servido por Ollama en tu propio equipo más un entorno de código abierto como Cline (Apache-2.0) ejecuta el bucle del agente en local. Define OLLAMA_NO_CLOUD=1 para desactivar las funciones en la nube de Ollama. La descarga de páginas web, los servidores MCP y cualquier proveedor de API
+- ¿Cómo gestionan la memoria los agentes locales y cómo evaluarla?
+- Son habituales tres capas: la ventana de contexto, archivos del proyecto que el agente lee al empezar y una capa de memoria aparte como Mem0 o Letta. PromptQuorum no ha probado esas capas. Evalúa con tus propias tareas: ¿recuerda una decisión de una sesión anterior?, ¿sustituye los datos obsoletos?,
+- ¿Cómo ejecutar con seguridad el código que genera un agente local?
+- Ejecútalo en un contenedor o máquina virtual desechable, con solo el espacio de trabajo montado, sin secretos y sin red por defecto. Una microVM (por ejemplo Firecracker) o gVisor aíslan más que un contenedor normal. Si el agente debe instalar dependencias, permite solo un espejo de paquetes o una l
+- ¿Puede un agente de IA local automatizar mi navegador?
+- En parte. Cline puede obtener páginas web. Navegar haciendo clic y rellenar formularios requiere un agente de navegador como [Nanobrowser](/es/power-local-llm/nanobrowser-review) o la biblioteca Browser Use; ninguno formó parte de las pruebas anteriores. Las páginas web pueden contener instrucciones
+- **En mai 2026, deux stacks d\'agents locaux accomplissent du travail réel sans surveillance constante : Cline + Ollama et Continue.dev Agent mode. Les deux sont limités et exécutent un modèle de tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) à l\'intérieur d\'un seul éditeur avec des porte
+- Certains oui, la plupart non. Les deux stacks fiables sont Cline + Ollama (agent de codage autonome dans VS Code avec approbation par étape) et Continue.dev Agent mode (boucle d\'agent plus légère dans le même IDE). Tous deux réussissent parce qu\'ils sont limités — un éditeur, un modèle, une porte 
+- Fiabiliser les tâches à étapes
+- Ce qui a changé depuis les tests
+- **Coût :** 0 $ en frais d\'API. L\'électricité est le coût marginal : au tarif résidentiel moyen américain de 18,17 cents/kWh (EIA, septembre 2026), une charge de 350 W coûte environ 0,06 $ par heure.
+- **Ce que c\'est :** Cline est une extension VS Code qui transforme l\'éditeur en surface d\'agent. Le modèle propose un plan en mode Plan, l\'exécute en mode Act avec des outils pour lire, rechercher, modifier et lancer des commandes, et demande une approbation entre les étapes sauf si les outils so
+- **Où ça trébuche :** les tâches hors code qui dépendent de sites web. Cline peut récupérer du contenu web, mais travailler sur des pages avec connexion ou sur la messagerie demande un serveur MCP ou un agent de navigateur : vous configurez alors plusieurs choses pour faire ce qu\'un outil plus petit
+- **Coût en tokens :** élevé. Le contenu complet des fichiers entre dans la conversation à mesure que l\'agent les lit, si bien qu\'un refactoring de 12 fichiers remplit vite une fenêtre de 32K. Ces 32K sont un réglage, pas la limite du modèle : Qwen3-Coder 30B gère jusqu\'à 256K dans la bibliothèque 
+- Utilisez Cline avec Qwen3-Coder 30B (Q4_K_M) pour le code. Pour les sessions touchant plus de 6 fichiers, élargissez la fenêtre de contexte : Ollama recommande au moins 64 000 tokens pour les agents et les outils de code, via OLLAMA_CONTEXT_LENGTH. Plus de contexte demande plus de mémoire : vérifiez
+- **État du projet :** Continue a rejoint Cursor, et le dépôt continuedev/continue est désormais en lecture seule et n\'est plus activement maintenu. La dernière version 2.0.0 (19 juin 2026) s\'installe toujours sous Apache 2.0, mais n\'attendez plus de correctifs de bugs ou de sécurité. Pour une nouv
+- **Coût en tokens :** nettement inférieur à celui de Cline, car les plans sont plus courts et moins de contenu de fichiers entre dans la conversation. Un modèle à 32K de contexte termine la plupart des tâches sans difficulté.
+- **Depuis ce test :** le dépôt Open Interpreter fournit désormais un agent de code en Rust, dérivé d\'OpenAI Codex, avec des modes sandbox en lecture seule et en écriture dans l\'espace de travail. Le verdict ci-dessus porte sur l\'ancien outil d\'exécution de code en Python. PromptQuorum n\'a pas te
+- **AutoGen/AG2 + Ollama :** l\'appel natif d\'outils avec Ollama est pris en charge depuis Ollama 0.3.1 dans l\'API classique `autogen`, désormais appelée AG2 Classic (`pip install autogen[ollama]`, en mode maintenance). AG2 v1.0 (juillet 2026) est une API différente, sous `import ag2`. La mise en pl
+- **La situation actuelle :** le projet dans son ensemble est très actif (la dernière version de la plateforme, v0.12.3, date du 9 décembre 2026), mais cette activité se concentre sur l\'AutoGPT Platform hébergée, pas sur l\'agent CLI classique évalué ici. Consultez notre [revue complète AutoGPT 2026]
+- Comment fiabiliser les tâches à plusieurs étapes d\'un agent local
+- **Les erreurs se cumulent : si chaque étape réussissait 95 % du temps et que les échecs étaient indépendants, 5 étapes aboutiraient environ 77 % du temps et 10 étapes environ 60 %.** Des tâches courtes et des contrôles stricts aident plus que de longs prompts.
+- **Fixez la longueur de contexte vous-même.** Ollama choisit la valeur par défaut selon la VRAM : 4K sous 24 GiB, 32K de 24 à 48 GiB, 256K à partir de 48 GiB. Il recommande au moins 64 000 tokens pour les agents et les outils de code.
+- **Limitez les boucles.** Arrêtez l\'exécution quand le même outil est appelé trois fois de suite avec les mêmes arguments.
+- **Vérifiez l\'effet, pas l\'affirmation.** Lisez le diff git ou lancez les tests ; un agent peut annoncer une réussite sans rien avoir modifié.
+- **Validez les arguments des outils.** Rejetez un appel non conforme au schéma et renvoyez l\'erreur au modèle.
+- **Découpez les longs travaux.** Faites un commit après chaque sous-tâche : une mauvaise étape ne coûte alors qu\'un revert.
+- Pour choisir le modèle, voir [les meilleurs modèles locaux pour l\'appel d\'outils](/fr/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama avec Qwen3-Coder 30B et une fenêtre de contexte de 64K ou plus
+- Continue.dev Agent mode dans la même installation (n\'est plus maintenu)
+- Ce qui a changé depuis ces tests : versions et état des projets
+- **Plusieurs des outils testés ont changé en profondeur depuis nos tests de mai 2026, et aucun verdict n\'a été refait.** Vérifiez l\'état actuel avant d\'installer quoi que ce soit.
+- Extension reconstruite sur le Cline SDK (version 4) ; v4.1.28 du 26 novembre 2026
+- Noms d\'outils différents
+- A rejoint Cursor ; dépôt en lecture seule ; dernière version 2.0.0 (19 juin 2026)
+- Fonctionne, sans nouveaux correctifs
+- Le dépôt fournit désormais un agent de code en Rust dérivé d\'OpenAI Codex
+- Ce n\'est plus l\'outil Python testé
+- v1.0 (27 juillet 2026) a déplacé l\'API autogen classique vers AG2 Classic (maintenance)
+- Vérifiez le paquet de chaque tutoriel
+- Dépôt archivé ; Microsoft oriente les nouveaux utilisateurs vers Agent Framework
+- N\'y démarrez pas de nouveau projet
+- Dernière version v0.8.1 (avril 2024) ; dernier push en janvier 2026
+- Inactif depuis plus de 3 mois
+- Tous deux ont publié des versions en décembre 2026
+- **D\'autres frameworks d\'agents locaux, parfois plus récents :** Microsoft Agent Framework (Python et .NET, avec client Ollama), smolagents (agents qui agissent en écrivant du code), Pydantic AI (sorties typées), AgentScope (avec sandbox) et OpenJarvis de Stanford (agents personnels sur l\'appareil
+- **La fiabilité des appels d\'outils continuera de progresser.** Le passage de Llama 3 à Llama 3.3, de Qwen2.5 à Qwen3 et de Gemma 3 à Gemma 4 montre la même chose : l\'entraînement aux appels d\'outils est la passe de post-entraînement la moins coûteuse et la plus efficace. On peut s\'attendre à des
+- **Réserve honnête :** chacune de ces prévisions peut se révéler fausse. Les modèles à poids ouverts publiés depuis nos tests de mai 2026 pourraient changer l\'équation du coût de supervision, et les verdicts présentés ici n\'ont pas été refaits avec eux.
+- **Erreur 3 : une petite fenêtre de contexte pour du travail multi-fichiers.** Cline injecte le contenu complet des fichiers dans la conversation ; une tâche de 8 fichiers peut dépasser 32K tokens avant même le raisonnement. Augmentez la longueur de contexte (Ollama recommande au moins 64 000 tokens 
+- [Documentation LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — bibliothèque d\'orchestration, sémantique de machine d\'état, interruptions humaines dans la boucle.
+- [Référentiel OpenInterpreter GitHub](https://github.com/openinterpreter/openinterpreter) — agent d\'exécution de code, modes de sécurité, intégration de modèle local.
+- [Référentiel MetaGPT GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multi-agents, définitions de rôle, configuration du fournisseur local.
+- [Dépôt Continue](https://github.com/continuedev/continue) et [continue.dev](https://continue.dev) — avis de lecture seule, version finale 2.0.0, arrivée chez Cursor.
+- [Dépôt AutoGen](https://github.com/microsoft/autogen) — avis d\'archivage ; [versions AG2](https://github.com/ag2ai/ag2/releases) — v1.0 et séparation d\'AG2 Classic.
+- [Microsoft Agent Framework : Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — prise en charge des modèles locaux.
+- [Longueur de contexte d\'Ollama](https://docs.ollama.com/context-length) — valeurs par défaut selon la VRAM et recommandation de 64 000 tokens.
+- [EIA Electric Power Monthly, tableau 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen de l\'électricité aux États-Unis, septembre 2026.
+- C\'est le garde-fou propre à Cline contre le schéma d\'appels d\'outils en boucle mesuré dans cet article : l\'agent a appelé un outil, obtenu un résultat inutilisable, et répété le même appel (ou un équivalent) suffisamment de fois pour que Cline s\'arrête et demande une intervention humaine plutôt
+- Cline + Ollama est le choix par défaut pour les tâches de type codage (refontes, débogage, travail multi-fichiers). Associez-le à Qwen3-Coder 30B pour le travail quotidien et élargissez sa fenêtre de contexte, ou utilisez Llama 3.3 70B, quand une tâche dépasse 32K. Continue.dev Agent mode est l\'alt
+- La fiabilité des appels d\'outils continuera à monter — attendez-vous à ce que les modèles de classe 7B deviennent des outils de tool-calling fiables courant 2027. Les horizons du plan s\'allongeront de ~5 étapes fiables à 8–10. Les systèmes multi-agents n\'auront pas leur percée — les problèmes str
+- Puis-je exécuter un agent IA autonome entièrement en local et auto-hébergé ?
+- Oui. Un modèle servi par Ollama sur votre machine, associé à un harnais open source comme Cline (Apache-2.0), fait tourner la boucle de l\'agent en local. Définissez OLLAMA_NO_CLOUD=1 pour désactiver les fonctions cloud d\'Ollama. La récupération de pages web, les serveurs MCP et tout fournisseur d\
+- Comment les agents locaux gèrent-ils la mémoire et comment l\'évaluer ?
+- Trois couches sont courantes : la fenêtre de contexte, des fichiers du projet lus au début de la tâche et une couche de mémoire séparée comme Mem0 ou Letta. PromptQuorum n\'a pas testé ces couches. Évaluez sur vos propres tâches : l\'agent retrouve-t-il une décision d\'une session précédente, rempla
+- Comment exécuter sans danger le code généré par un agent local ?
+- Exécutez-le dans un conteneur ou une machine virtuelle jetable, avec seulement l\'espace de travail monté, sans secrets et sans réseau par défaut. Une microVM (par exemple Firecracker) ou gVisor isole plus fortement qu\'un conteneur ordinaire. Si l\'agent doit installer des dépendances, n\'autorisez
+- Un agent autonome local peut-il automatiser mon navigateur ?
+- En partie. Cline peut récupérer des pages web. Cliquer sur des sites et remplir des formulaires demande un agent de navigateur comme [Nanobrowser](/fr/power-local-llm/nanobrowser-review) ou la bibliothèque Browser Use ; aucun des deux ne faisait partie des tests ci-dessus. Une page web peut contenir
+- 6つのローカルAIエージェントスタックを30日間テストしました。2つは本番実務に適しています。3つは予想外に失敗します。1つは実質的に使用不可能です。以下は名前が付けられた失敗を伴う具体的な評決です。その後Continue.devは開発を終了しているため（最終版2.0.0）、新規導入はClineから始めることをおすすめします。
+- **プロジェクトの状況**: ContinueはCursorに合流し、continuedev/continueリポジトリは読み取り専用となり、積極的な保守は終了しました。最終版2.0.0（2026年6月19日）はApache 2.0のまま導入できますが、今後の不具合修正やセキュリティ修正は期待できません。新しく導入する場合はClineから始めてください。
+- **このテスト以降**: Open Interpreterのリポジトリは現在、OpenAI Codexから派生したRust製コーディングエージェントを配布しており、読み取り専用と作業フォルダー書き込みのサンドボックスモードがあります。以下の評価は以前のPython版コード実行ツールに関するものです。PromptQuorumは新しいエージェントをテストしていません。
+- ローカルエージェントの多段階タスクを安定させる方法
+- **誤りは積み重なります。各ステップの成功率が95%で失敗が独立だと仮定すると、5ステップの完走は約77%、10ステップでは約60%です。**長いプロンプトより、短いタスクと厳格な確認のほうが効果があります。
+- **コンテキスト長は自分で決めます。**Ollamaの既定値はVRAMで決まり、24 GiB未満は4K、24～48 GiBは32K、48 GiB以上は256Kです。エージェントやコーディングツールには64,000トークン以上が推奨されています。
+- **ループに上限を設けます。**同じツールが同じ引数で3回続けて呼ばれたら停止します。
+- **報告ではなく結果を確認します。**git diffを読むかテストを実行してください。エージェントは何も変えていなくても成功と報告することがあります。
+- **ツールの引数を検証します。**スキーマに合わない呼び出しは拒否し、エラーをモデルに返します。
+- **長い作業は分割します。**サブタスクごとにcommitすれば、誤ったステップはrevert一回で戻せます。
+- モデル選びは[ツール呼び出しに適したローカルモデル](/ja/power-local-llm/best-local-models-tool-calling-2026)を参照してください。
+- このテスト以降の変化：リリースとプロジェクトの状況
+- **上で扱ったツールのいくつかは2026年5月のテスト以降に大きく変わりました。評価はやり直していません。**インストール前に現在の状況を確認してください。
+- 拡張機能をCline SDKで再構築（バージョン4）。v4.1.28は2026年11月26日
+- Cursorに合流。リポジトリは読み取り専用。最終版2.0.0（2026年6月19日）
+- 現在のリポジトリはOpenAI Codexから派生したRust製コーディングエージェント
+- v1.0（2026年7月27日）で従来のautogen APIをAG2 Classic（保守モード）へ分離
+- リポジトリはアーカイブ。新規利用者にはAgent Frameworkを案内
+- 最新リリースはv0.8.1（2024年4月）。最後のpushは2026年1月
+- **その他の、または新しいローカルエージェント向けフレームワーク**には、Microsoft Agent Framework（Pythonと.NET、Ollamaクライアントあり）、smolagents（コードを書いて行動するエージェント）、Pydantic AI（型付き出力）、AgentScope（サンドボックス対応）、スタンフォードのOpenJarvis（端末上の個人エージェント）があります。PromptQuorumはいずれもテストしていません。
+- • **ツール呼び出し**: 2027年中には7Bクラスのモデルでも安定して呼び出せるようになり、必要なハードウェアが下がると予想します。
+- • **計画の長さ**: 安定して進められる約5ステップは8～10ステップへ伸びる見込みです。
+- • **マルチエージェント**: 引き継ぎ状態や役割のぶれという構造的な問題は残ると考えます。
+- • **留意点**: 2026年5月のテスト以降に公開された新しいオープンウェイトモデルで状況が変わる可能性があります。評価はやり直していません。
+- [Continueのリポジトリ](https://github.com/continuedev/continue)と[continue.dev](https://continue.dev)：読み取り専用の告知、最終版2.0.0、Cursorへの合流。
+- [AutoGenのリポジトリ](https://github.com/microsoft/autogen)：アーカイブの告知。[AG2のリリース](https://github.com/ag2ai/ag2/releases)：v1.0とAG2 Classicの分離。
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama)：ローカルモデル対応。
+- [Ollamaのコンテキスト長](https://docs.ollama.com/context-length)：VRAM別の既定値と64,000トークンの推奨。
+- これは、本記事で計測している「循環的なツール呼び出し」パターンに対する Cline 自身の安全機構です。エージェントがツールを呼び出し、使えない結果を得て、同じ（または同等の）呼び出しを一定回数繰り返したため、Cline が黙ってループし続ける代わりに停止し、人間の入力を求めた状態です。バグではなく、承認ゲートが設計どおりに機能している証拠です。対処法は、Cline に対してより狭い範囲の次の指示を与えること（元の広いタスクを繰り返すのではなく、対象のファイルや関数名を具体的に指定する）、またはローカルモデルのコンテキストウィンドウが残っているか確認することです（32K コンテキストのモデルは
+- まず、ハードウェアに載るモデルを決めてください。エージェント本体の負荷は小さく、必要なメモリはモデルとコンテキスト長で決まります。64,000トークン以上のコンテキストにはより多くのメモリが必要です。ollama psでGPUに収まっているか確認し、収まらない場合は小さなモデルを使い、タスクを短く分けてください。
+- 2026年にどんな新しいエージェント関連のリリースがありましたか？
+- 主なものは次のとおりです。ClineはSDKを基盤とする第4版になりました。AG2はv1.0（2026年7月）で従来のautogen APIをAG2 Classicに分離しました。MicrosoftのAutoGenはアーカイブされ、後継はAgent Frameworkです。ContinueはCursorに合流し、開発を終了しました。新機能よりも、自分のタスクで失敗の仕方を確認することが重要です。
+- AIエージェントを完全にローカル・セルフホストで動かせますか？
+- 動かせます。自分のマシンのOllamaで提供するモデルと、Cline（Apache-2.0）のようなオープンソースのツールを組み合わせれば、エージェントのループはローカルで実行されます。OLLAMA_NO_CLOUD=1でOllamaのクラウド機能を無効にできます。ただしWeb取得、MCPサーバー、追加したAPIプロバイダーはデータを外部に送る可能性があるため、有効にするツールは一つずつ確認してください。
+- ローカルエージェントの記憶はどう扱い、どう評価すればよいですか？
+- 一般的には三つの層があります。コンテキストウィンドウ、作業開始時に読み込むプロジェクト内のファイル、Mem0やLettaのような別の記憶レイヤーです。PromptQuorumはこれらのレイヤーをテストしていません。自分のタスクで評価してください。以前のセッションの決定を思い出せるか、古い情報を置き換えるか、記憶の有無で承認回数がどう変わるかを見ます。
+- ローカルエージェントが生成したコードを安全に実行するには？
+- 作業フォルダーだけをマウントし、秘密情報を置かず、ネットワークを既定で遮断した使い捨てのコンテナか仮想マシンで実行します。microVM（Firecrackerなど）やgVisorは通常のコンテナより強く隔離します。依存関係の導入が必要なら、パッケージミラーか許可リストだけを開けてください。リスクは下がりますが、なくなるわけではありません。
+- ローカルAIエージェントはブラウザーを自動操作できますか？
+- 部分的に可能です。ClineはWebページを取得できます。サイト上のクリックやフォーム入力には[Nanobrowser](/ja/power-local-llm/nanobrowser-review)やBrowser Useライブラリのようなブラウザーエージェントが必要で、どちらも上記テストの対象外です。Webページには隠れた指示（プロンプトインジェクション）が含まれることがあるため、送信は毎回承認し、銀行や管理者のアカウントには使わないでください。
+- ツール呼び出しの信頼性は向上し続け、2027年中には7Bクラスのモデルでも安定して呼び出せるようになると予想しています。多段階の計画も長くなるでしょう。一方、引き継ぎ状態や役割のぶれといったマルチエージェントの構造的な問題はモデルの規模では解決しにくく、実タスクでの無監督の自律は2027年も難しいと考えます。予測は外れる可能性があります。
+- **Im Mai 2026 landen zwei lokale Agent-Stacks echte Arbeit ohne ständiges Babysitting: Cline + Ollama und Continue.dev Agent mode. Beide sind scoped und führen ein Tool-Calling-Modell (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) in einem einzelnen Editor mit expliziten Approval Gates aus. Drei Stacks
+- Einige tun es, die meisten nicht. Die zwei zuverlässigen Stacks sind Cline + Ollama (autonomer Coding-Agent in VS Code mit Pro-Schritt-Approval) und Continue.dev Agent mode (leichterer Agent-Loop in der gleichen IDE). Beide erfolgreich, weil sie scoped sind — ein Editor, ein Modell, ein Approval Gat
+- Zuverlässige mehrstufige Läufe
+- Was sich seit den Tests geändert hat
+- **Kosten:** 0 $ an API-Gebühren. Strom ist der einzige Grenzkostenfaktor: Beim durchschnittlichen US-Haushaltstarif von 18,17 Cent/kWh (EIA, September 2026) kostet eine Last von 350 W etwa 0,06 $ pro Stunde.
+- **Was es ist:** Cline ist eine VS-Code-Erweiterung, die den Editor zur Agenten-Oberfläche macht. Das Modell schlägt im Plan-Modus einen Plan vor, führt ihn im Act-Modus mit Werkzeugen zum Lesen, Suchen, Bearbeiten und Ausführen von Befehlen aus und bittet zwischen den Schritten um Freigabe, sofern d
+- **Wo es hakt:** Aufgaben jenseits von Code, die von Websites abhängen. Cline kann Webinhalte abrufen, für angemeldete Seiten oder E-Mail braucht es aber einen MCP-Server oder einen Browser-Agenten. Dann richten Sie mehrere Dinge ein, um zu erledigen, was ein kleineres, eng begrenztes Werkzeug direkt
+- **Token-Kosten:** hoch. Vollständige Dateiinhalte wandern beim Lesen in den Chatverlauf, ein Refactoring über 12 Dateien füllt ein 32K-Fenster daher schnell. Die 32K sind eine Einstellung, nicht die Grenze des Modells: Qwen3-Coder 30B unterstützt laut Ollama-Bibliothek bis zu 256K. Erhöhen Sie für a
+- Nutzen Sie Cline mit Qwen3-Coder 30B (Q4_K_M) für Programmieraufgaben. Bei Sitzungen mit mehr als 6 Dateien vergrößern Sie das Kontextfenster: Ollama empfiehlt für Agenten und Coding-Werkzeuge mindestens 64.000 Token, einstellbar über OLLAMA_CONTEXT_LENGTH. Mehr Kontext braucht mehr Speicher, prüfen
+- **Projektstatus:** Continue ist zu Cursor gewechselt, und das Repository continuedev/continue ist jetzt schreibgeschützt und wird nicht mehr aktiv gepflegt. Die letzte Version 2.0.0 (19. Juni 2026) lässt sich weiterhin unter Apache 2.0 installieren, Fehler- oder Sicherheitskorrekturen sind aber nich
+- **Token-Kosten:** deutlich niedriger als bei Cline, weil die Pläne kürzer sind und weniger Dateiinhalt in den Verlauf gelangt. Ein Modell mit 32K Kontext erledigt die meisten Aufgaben bequem.
+- **Seit diesem Test:** Das Open-Interpreter-Repository liefert jetzt einen in Rust geschriebenen Coding-Agenten, einen Fork von OpenAI Codex, mit Sandbox-Modi für reinen Lesezugriff und Schreibzugriff im Arbeitsbereich. Das Urteil oben beschreibt das frühere Python-Werkzeug zur Codeausführung. Prompt
+- **AutoGen/AG2 + Ollama:** Natives Tool-Calling mit Ollama wird seit Ollama 0.3.1 in der klassischen `autogen`-API unterstützt, die jetzt AG2 Classic heißt (`pip install autogen[ollama]`, Wartungsmodus). AG2 v1.0 (Juli 2026) ist eine andere API unter `import ag2`. Die Einrichtung war in unseren infor
+- **Zum aktuellen Bild:** Das Projekt als Ganzes ist sehr aktiv (die neueste Plattform-Version v0.12.3 stammt vom 9. Dezember 2026), die Aktivität konzentriert sich aber auf die gehostete AutoGPT Platform, nicht auf den hier bewerteten klassischen CLI-Agenten. Unsere vollständige [AutoGPT Review 2026]
+- So werden mehrstufige Läufe lokaler Agenten zuverlässiger
+- **Fehler summieren sich: Gelänge jeder Schritt zu 95 % und wären die Fehler unabhängig, käme ein Lauf mit 5 Schritten in etwa 77 % der Fälle durch, einer mit 10 Schritten in etwa 60 %.** Kurze Läufe und harte Prüfungen helfen mehr als längere Prompts.
+- **Kontextlänge bewusst festlegen.** Ollama wählt den Standard nach VRAM: 4K unter 24 GiB, 32K von 24 bis 48 GiB, 256K ab 48 GiB. Für Agenten und Coding-Werkzeuge empfiehlt es mindestens 64.000 Token.
+- **Schleifen begrenzen.** Brechen Sie ab, wenn dasselbe Werkzeug dreimal nacheinander mit denselben Argumenten aufgerufen wird.
+- **Wirkung prüfen, nicht die Behauptung.** Lesen Sie den git-Diff oder führen Sie die Tests aus; ein Agent kann Erfolg melden, ohne etwas geändert zu haben.
+- **Werkzeug-Argumente validieren.** Weisen Sie Aufrufe ab, die nicht zum Schema passen, und geben Sie den Fehler an das Modell zurück.
+- **Lange Aufgaben teilen.** Committen Sie nach jeder Teilaufgabe, dann kostet ein Fehlschritt nur einen Revert.
+- Zur Wahl des Modells siehe [die besten lokalen Modelle für Tool-Calling](/de/power-local-llm/best-local-models-tool-calling-2026).
+- Ich will einen lokalen Agenten für Coding (Refactoring, Debugging, mehrere Dateien) in VS Code
+- Cline + Ollama mit Qwen3-Coder 30B und einem Kontextfenster ab 64K
+- Ich nutze Continue.dev schon für Autocomplete und will einen leichten Agenten
+- Continue.dev Agent-Modus (wird nicht mehr gepflegt, für Neues: Cline)
+- Ich will einen Agenten, der Browser, Datenbank und Dateien nutzt
+- Cline + Ollama mit MCP-Servern (Dateisystem, sqlite, puppeteer)
+- Ich will eine lokale Code-Interpreter-REPL: schreiben, ausführen, wiederholen
+- OpenInterpreter, aber nie unbeaufsichtigt
+- Ich habe einen Produktionsablauf mit festen Werkzeugen und brauche Orchestrierung
+- LangGraph + Ollama mit echter Testsuite für den Graphen
+- Ich will ein Multi-Agenten-Framework für eine Pipeline mit festen Schritten
+- CrewAI Flows oder AG2 mit typisierten Schritten und Testsuite
+- Ich will unbeaufsichtigte Agenten, die über Nacht liefern
+- Abwarten. Die Stacks von 2026 leisten das nicht; nutzen Sie beaufsichtigte.
+- Ich will AutoGPT oder MetaGPT für echte Arbeit prüfen
+- Beide nicht unbeaufsichtigt nutzen: AutoGPT Classic erhält keine neuen Funktionen
+- Was sich seit diesen Tests geändert hat: Versionen und Projektstatus
+- **Mehrere getestete Werkzeuge haben sich seit unseren Tests vom Mai 2026 wesentlich verändert, und kein Urteil wurde wiederholt.** Prüfen Sie den aktuellen Stand, bevor Sie etwas installieren.
+- Erweiterung auf dem Cline SDK neu aufgebaut (Version 4); v4.1.28 vom 26. November 2026
+- Andere Werkzeugnamen als früher
+- Zu Cursor gewechselt; Repository schreibgeschützt; letzte Version 2.0.0 (19. Juni 2026)
+- Läuft, aber keine Korrekturen mehr
+- Repository liefert jetzt einen Rust-Coding-Agenten als Fork von OpenAI Codex
+- Nicht das getestete Python-Werkzeug
+- v1.0 (27. Juli 2026) verlegte die klassische autogen-API nach AG2 Classic (Wartungsmodus)
+- Paket im jeweiligen Tutorial prüfen
+- Repository archiviert; Microsoft verweist Neueinsteiger auf Agent Framework
+- Keine neuen Projekte damit beginnen
+- Letzte Version v0.8.1 (April 2024); letzter Push im Januar 2026
+- Seit mehr als 3 Monaten still
+- Beide haben im Dezember 2026 neue Versionen veröffentlicht
+- **Weitere oder neuere Frameworks für lokale Agenten** sind Microsoft Agent Framework (Python und .NET, mit Ollama-Client), smolagents (Agenten, die durch Code handeln), Pydantic AI (typisierte Ausgaben), AgentScope (mit Sandbox) und OpenJarvis aus Stanford (persönliche Agenten auf dem Gerät). Prompt
+- **Die Zuverlässigkeit von Tool-Calls wird weiter steigen.** Der Sprung von Llama 3 zu Llama 3.3, von Qwen2.5 zu Qwen3 und von Gemma 3 zu Gemma 4 zeigt dasselbe: Tool-Call-Training ist der günstigste und wirksamste Nachtrainingsschritt. Im Laufe von 2027 dürften 7B-Modelle Werkzeuge zuverlässig aufru
+- **Ehrlicher Vorbehalt:** Jede dieser Prognosen kann falsch sein. Offene Modelle, die nach unseren Tests vom Mai 2026 erschienen sind, könnten die Rechnung beim Überwachungsaufwand verändern; die Urteile hier wurden mit ihnen nicht wiederholt.
+- **Fehler 3: ein kleines Kontextfenster für Arbeit über mehrere Dateien.** Cline lädt vollständige Dateiinhalte in den Verlauf; eine Aufgabe mit 8 Dateien kann 32K Token verbrauchen, bevor das Modell überlegt. Erhöhen Sie die Kontextlänge (Ollama empfiehlt für Agenten mindestens 64.000 Token) und prü
+- [LangGraph Dokumentation](https://docs.langchain.com/oss/python/langgraph/overview) — Orchestrierungs-Library, State-Machine-Semantik, Human-in-the-Loop Interrupts.
+- [OpenInterpreter GitHub-Repository](https://github.com/openinterpreter/openinterpreter) — Code-Execution-Agent, Sicherheit-Modi, lokale Modell-Integration.
+- [MetaGPT GitHub-Repository](https://github.com/FoundationAgents/MetaGPT) — Multi-Agent-Framework, Rollendefinitionen, lokale Provider-Konfiguration.
+- [Continue-Repository](https://github.com/continuedev/continue) und [continue.dev](https://continue.dev): Schreibschutz-Hinweis, letzte Version 2.0.0, Wechsel zu Cursor.
+- [AutoGen-Repository](https://github.com/microsoft/autogen): Archivierungshinweis; [AG2-Releases](https://github.com/ag2ai/ag2/releases): v1.0 und Abspaltung von AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): Unterstützung lokaler Modelle.
+- [Ollama-Kontextlänge](https://docs.ollama.com/context-length): VRAM-abhängige Standardwerte und Empfehlung von 64.000 Token.
+- [EIA Electric Power Monthly, Tabelle 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): durchschnittlicher US-Haushaltsstrompreis, September 2026.
+- Das ist Clines eigene Schutzmaßnahme gegen das zirkuläre Tool-Call-Muster, das dieser Artikel misst: Der Agent hat ein Tool aufgerufen, ein unbrauchbares Ergebnis erhalten und denselben (oder einen gleichwertigen) Aufruf so oft wiederholt, dass Cline anhält und um menschliche Eingabe bittet, statt s
+- Cline + Ollama ist die Standardwahl für Code-formige Aufgaben (Refactors, Debugging, Multi-Datei-Arbeit). Koppeln mit Qwen3-Coder 30B für alltägliche Arbeit und vergrößern Sie sein Kontextfenster oder nutzen Sie Llama 3.3 70B, wenn eine Aufgabe mehr als 32K braucht. Continue.dev Agent mode ist die l
+- Tool-Call-Zuverlässigkeit wird weiter steigen — erwarten 7B-Klasse-Modelle, zuverlässige Tool-Caller im Laufe von 2027 zu werden. Plan-Horizonte werden sich von ~5 zuverlässigen Schritte zu 8–10 längern. Multi-Agent-Systeme werden nicht ihren Durchbruch haben — die strukturellen Probleme (Handoff-Zu
+- Kann ich einen KI-Agenten vollständig lokal und selbst gehostet betreiben?
+- Ja. Ein mit Ollama auf dem eigenen Rechner bereitgestelltes Modell plus ein Open-Source-Werkzeug wie Cline (Apache-2.0) führt die Agentenschleife lokal aus. Mit OLLAMA_NO_CLOUD=1 schalten Sie die Cloud-Funktionen von Ollama ab. Webabrufe, MCP-Server und hinzugefügte API-Anbieter können trotzdem Date
+- Wie gehen lokale Agenten mit Gedächtnis um und wie bewerte ich das?
+- Üblich sind drei Ebenen: das Kontextfenster, Projektdateien, die der Agent zu Beginn liest, und eine separate Speicherschicht wie Mem0 oder Letta. PromptQuorum hat diese Schichten nicht getestet. Bewerten Sie mit eigenen Aufgaben: Erinnert sich der Agent an eine Entscheidung aus einer früheren Sitzu
+- Wie führe ich von einem lokalen Agenten erzeugten Code sicher aus?
+- Führen Sie ihn in einem Wegwerf-Container oder einer virtuellen Maschine aus, nur mit dem Arbeitsverzeichnis, ohne Geheimnisse und standardmäßig ohne Netzwerk. Eine microVM (etwa Firecracker) oder gVisor isoliert stärker als ein normaler Container. Muss der Agent Abhängigkeiten installieren, erlaube
+- Kann ein lokaler KI-Agent meinen Browser automatisieren?
+- Teilweise. Cline kann Webseiten abrufen. Durch Websites zu klicken und Formulare auszufüllen erfordert einen Browser-Agenten wie [Nanobrowser](/de/power-local-llm/nanobrowser-review) oder die Bibliothek Browser Use; beide waren nicht Teil der Tests oben. Webseiten können versteckte Anweisungen entha
+- **在2026年5月，两个本地代理框架可靠地完成真实工作而无需持续监督：Cline + Ollama 和 Continue.dev Agent模式。两者都界限明确，在单个编辑器内运行Tool-calling模型，具有明确的批准门控。三个框架以令人惊讶的方式失败——LangGraph + Ollama（长期编排不稳定）、OpenInterpreter（过度执行shell命令）和MetaGPT本地（多代理角色扮演在两次交接后失效）。在我们2026年5月的评估中，一个框架的表现最差：AutoGPT-local——依赖与Python 3.11/Ollama 0.3.x发生冲突，规划循环在每次试运行中都
+- **完全开源：** Ollama（MIT）、Cline（Apache-2.0）、Continue.dev（Apache）、所有模型都是开放权重。
+- **关键限制：** 超出所设上下文窗口的内容模型无法处理（Qwen3-Coder 30B最高支持256K，32K只是一种设置）。实时网络数据需要借助网页抓取工具。30分钟以上的运行变得不可预测。
+- **项目状态：** Continue已并入Cursor，continuedev/continue仓库现为只读，不再积极维护。最终版本2.0.0（2026年6月19日）仍可按Apache 2.0安装，但不会再有错误或安全修复。新部署请从Cline开始。
+- **本次测试之后：** Open Interpreter仓库现在发布的是从OpenAI Codex分叉的Rust编程代理，提供只读和工作区可写两种沙箱模式。下文结论针对的是此前的Python代码执行工具。PromptQuorum未测试新代理。
+- **错误会累积：假设每一步成功率为95%且各步失败相互独立，5步任务完整成功约77%，10步约60%。**缩短任务、严格检查比加长提示词更有效。
+- **主动设置上下文长度。**Ollama按显存决定默认值：低于24 GiB为4K，24至48 GiB为32K，48 GiB及以上为256K。官方建议代理和编程工具至少使用64,000 token。
+- **限制循环。**同一工具以相同参数连续调用三次时停止运行。
+- **核对结果而不是说法。**查看git diff或运行测试；代理可能什么都没改却报告成功。
+- **校验工具参数。**拒绝不符合schema的调用，并把错误返回给模型。
+- **拆分长任务。**每个子任务后提交一次commit，出错时只需回退一步。
+- 模型选择请参见[适合工具调用的本地模型](/zh/power-local-llm/best-local-models-tool-calling-2026)。
+- **上文涉及的多个工具在2026年5月测试之后发生了明显变化，相关结论未重新测试。**安装前请先确认当前状态。
+- 扩展基于Cline SDK重建（第4版）；v4.1.28发布于2026年11月26日
+- 并入Cursor；仓库只读；最终版本2.0.0（2026年6月19日）
+- 仓库现在提供从OpenAI Codex分叉的Rust编程代理
+- v1.0（2026年7月27日）将经典autogen API移至AG2 Classic（维护模式）
+- 仓库已归档；Microsoft建议新用户使用Agent Framework
+- 最新版本v0.8.1（2024年4月）；最后一次推送在2026年1月
+- **其他或较新的本地代理框架**包括Microsoft Agent Framework（Python与.NET，提供Ollama客户端）、smolagents（通过编写代码执行动作）、Pydantic AI（类型化输出）、AgentScope（支持沙箱）以及斯坦福的OpenJarvis（设备端个人代理）。PromptQuorum未测试其中任何一个。
+- • **工具调用：** 预计2027年内7B级模型也能稳定调用工具，硬件门槛随之降低。
+- • **规划长度：** 目前约5步的可靠范围有望延长到8至10步。
+- • **多代理：** 交接状态和角色漂移等结构性问题预计依然存在。
+- • **注意：** 2026年5月测试之后发布的新开放权重模型可能改变结论，本文未重新测试。
+- 这是Cline自身针对本文测量的"循环工具调用"模式的保护机制：代理调用了一个工具，得到无法使用的结果，并重复相同（或等效）调用足够多次，导致Cline停止并请求人工输入，而不是静默循环。这不是bug——而是审批机制按设计运行。解决方法：给Cline一个更精确的下一步指令（明确指定文件或函数名，而不是重复原来宽泛的任务），或检查本地模型剩余的上下文窗口是否足够（32K上下文模型在流式传输完整文件时可能中途耗尽空间——多文件任务请调高上下文长度（至少64,000 token））。如果在同一文件上反复出现，模型可能在幻觉一个不存在的路径或符号——重新提示前请自己打开文件确认。
+- 《数据安全法》（2021）要求企业保护关键数据、防止数据非法出境。本地推理满足这些要求：数据保留在公司网络，无外部API调用。对于处理关键数据的企业，本地部署有助于减少数据外流，但单靠它并不等于合规；审计日志和权限控制也需要单独设计。是否符合法律要求请咨询法律专业人士。
+- 先确定硬件能装下哪个模型。代理框架本身开销很小，内存需求主要取决于模型和上下文长度；64,000 token以上的上下文需要更多内存。用ollama ps确认模型是否完全在GPU上，否则换更小的模型，并把任务拆短。
+- 主要变化如下：Cline升级为基于SDK的第4版；AG2 v1.0（2026年7月）将经典autogen API分离为AG2 Classic；Microsoft的AutoGen已归档，继任者是Agent Framework；Continue并入Cursor并停止开发。比新功能更重要的是用自己的任务检验它们会如何失败。
+- 可以。在自己的电脑上用Ollama提供模型，再配合Cline（Apache-2.0）这类开源工具，代理循环即在本地运行。设置OLLAMA_NO_CLOUD=1可关闭Ollama的云功能。但网页抓取、MCP服务器以及您添加的任何API提供商仍可能向外发送数据，请逐一检查启用的工具。
+- 常见有三层：上下文窗口、任务开始时读取的项目文件，以及Mem0或Letta等独立记忆层。PromptQuorum未测试这些记忆层。请用自己的任务评估：能否记起之前会话中的决定，是否会更新过时信息，有无记忆时分别需要多少次批准。
+- 在一次性容器或虚拟机中运行，只挂载工作目录，不放任何密钥，默认断网。microVM（如Firecracker）或gVisor的隔离强于普通容器。若代理需要安装依赖，只开放软件包镜像或白名单。这能降低风险，但无法完全消除。
+- 部分可以。Cline能抓取网页。要在网站上点击和填写表单，需要[Nanobrowser](/zh/power-local-llm/nanobrowser-review)或Browser Use库之类的浏览器代理，两者都不在上述测试范围内。网页可能藏有指令（提示注入），请逐次批准提交操作，不要让这类代理接触银行或管理员账户。
+- 工具调用的可靠性会继续提升，预计2027年内7B级模型也能稳定调用工具，可靠的规划步数也会变长。但交接状态、角色漂移等多代理结构性问题很难靠模型规模解决，真实任务上的无监督自主在2027年仍不太可能。这些预测可能出错。
+- **Em maio de 2026, dois stacks de agentes locais completam trabalho real sem babysitting constante: Cline + Ollama e Continue.dev no modo Agent. Ambos são delimitados e executam um modelo com tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de um único editor com portas de aprovação e
+- Alguns sim, a maioria não. Os dois stacks confiáveis são Cline + Ollama (agente de codificação autônomo dentro do VS Code com aprovação por passo) e Continue.dev no modo Agent (loop de agente mais leve no mesmo IDE). Ambos funcionam porque são delimitados — um editor, um modelo, uma porta de aprovaç
+- Tarefas de vários passos confiáveis
+- O que mudou desde os testes
+- **Custo:** US$ 0 em taxas de API. A eletricidade é o custo marginal: na tarifa residencial média dos EUA de 18,17 centavos/kWh (EIA, setembro de 2026), uma carga de 350 W custa cerca de US$ 0,06 por hora.
+- **O que é:** o Cline é uma extensão do VS Code que transforma o editor em uma superfície de agente. O modelo propõe um plano no modo Plan, executa no modo Act com ferramentas para ler, buscar, editar e rodar comandos, e pede aprovação entre os passos, a menos que as ferramentas estejam na allow-list
+- **Onde ele tropeça:** tarefas fora de código que dependem de sites. O Cline consegue buscar conteúdo web, mas trabalhar em páginas com login ou em e-mail exige um servidor MCP ou um agente de navegador, e aí você configura várias coisas para fazer o que uma ferramenta menor e delimitada faria direta
+- **Custo de tokens:** alto. O conteúdo completo dos arquivos entra na conversa conforme o agente os lê, então uma refatoração de 12 arquivos enche rápido uma janela de 32K. Os 32K são uma configuração, não o limite do modelo: o Qwen3-Coder 30B suporta até 256K na biblioteca do Ollama. Para trabalho n
+- Use o Cline com o Qwen3-Coder 30B (Q4_K_M) para código. Em sessões que tocam mais de 6 arquivos, amplie a janela de contexto: o Ollama recomenda pelo menos 64.000 tokens para agentes e ferramentas de código, ajustável com OLLAMA_CONTEXT_LENGTH. Mais contexto exige mais memória; confira com ollama ps
+- **Status do projeto:** o Continue passou a integrar o Cursor, e o repositório continuedev/continue agora é somente leitura e não é mais mantido ativamente. A versão final 2.0.0 (19 de junho de 2026) ainda pode ser instalada sob Apache 2.0, mas não espere mais correções de bugs ou de segurança. Para 
+- **Custo de tokens:** bem menor que o do Cline, porque os planos são mais curtos e menos conteúdo de arquivos entra na conversa. Um modelo com 32K de contexto conclui a maioria das tarefas com folga.
+- **Desde este teste:** o repositório do Open Interpreter agora entrega um agente de código em Rust, derivado do OpenAI Codex, com modos de sandbox somente leitura e de escrita no workspace. O veredicto acima descreve a ferramenta anterior de execução de código em Python. A PromptQuorum não testou o n
+- **AutoGen/AG2 + Ollama:** o tool-calling nativo com o Ollama é suportado desde o Ollama 0.3.1 na API clássica `autogen`, hoje chamada AG2 Classic (`pip install autogen[ollama]`, em modo de manutenção). O AG2 v1.0 (julho de 2026) é uma API diferente, em `import ag2`. A configuração foi mais confiável
+- **O panorama atual:** o projeto como um todo está muito ativo (a versão mais recente da plataforma, v0.12.3, é de 9 de dezembro de 2026), mas essa atividade se concentra no AutoGPT Platform hospedado, não no agente CLI clássico avaliado aqui. Veja nossa [análise completa do AutoGPT 2026](/pt/power-l
+- Como tornar mais confiáveis as tarefas de vários passos com agentes locais
+- **Os erros se acumulam: se cada passo desse certo 95% das vezes e as falhas fossem independentes, 5 passos terminariam bem em cerca de 77% das vezes e 10 passos em cerca de 60%.** Execuções curtas e verificações rígidas ajudam mais que prompts longos.
+- **Defina o tamanho do contexto de propósito.** O Ollama escolhe o padrão pela VRAM: 4K abaixo de 24 GiB, 32K de 24 a 48 GiB, 256K com 48 GiB ou mais. Ele recomenda pelo menos 64.000 tokens para agentes e ferramentas de código.
+- **Limite os loops.** Interrompa a execução quando a mesma ferramenta for chamada três vezes seguidas com os mesmos argumentos.
+- **Confira o efeito, não a afirmação.** Leia o diff do git ou rode os testes; um agente pode declarar sucesso sem ter mudado nada.
+- **Valide os argumentos das ferramentas.** Recuse a chamada que não siga o schema e devolva o erro ao modelo.
+- **Divida trabalhos longos.** Faça um commit após cada subtarefa, para que um passo ruim custe só um revert.
+- Para escolher o modelo, veja [os melhores modelos locais para tool calling](/pt/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama com Qwen3-Coder 30B e janela de contexto de 64K ou mais
+- Modo Agent do Continue.dev na mesma instalação (não é mais mantido)
+- O que mudou desde estes testes: versões e status dos projetos
+- **Várias das ferramentas testadas mudaram de forma relevante desde nossos testes de maio de 2026, e nenhum veredicto foi refeito.** Confira o status atual antes de instalar qualquer coisa.
+- Extensão reconstruída sobre o Cline SDK (versão 4); v4.1.28 de 26 de novembro de 2026
+- Nomes de ferramentas diferentes
+- Passou ao Cursor; repositório somente leitura; versão final 2.0.0 (19 de junho de 2026)
+- Funciona, mas sem novas correções
+- O repositório agora entrega um agente de código em Rust derivado do OpenAI Codex
+- Não é a ferramenta Python testada
+- v1.0 (27 de julho de 2026) moveu a API autogen clássica para o AG2 Classic (manutenção)
+- Veja qual pacote o tutorial usa
+- Repositório arquivado; a Microsoft indica o Agent Framework a novos usuários
+- Não comece projetos novos com ele
+- Última versão v0.8.1 (abril de 2024); último push em janeiro de 2026
+- Parado há mais de 3 meses
+- Ambos publicaram versões em dezembro de 2026
+- **Outros frameworks de agentes locais, alguns mais novos,** são Microsoft Agent Framework (Python e .NET, com cliente Ollama), smolagents (agentes que agem escrevendo código), Pydantic AI (saídas tipadas), AgentScope (com sandbox) e OpenJarvis, de Stanford (agentes pessoais no próprio dispositivo). 
+- **A confiabilidade das chamadas de ferramentas vai continuar subindo.** O salto do Llama 3 para o Llama 3.3, do Qwen2.5 para o Qwen3 e do Gemma 3 para o Gemma 4 aponta para a mesma coisa: o treinamento de tool-calling é a etapa de pós-treinamento mais barata e de maior impacto. Espere modelos de cla
+- **Ressalva honesta:** qualquer uma dessas previsões pode estar errada. Modelos de pesos abertos lançados depois dos nossos testes de maio de 2026 podem mudar a equação do custo de supervisão, e os veredictos daqui não foram refeitos com eles.
+- **Erro 3: janela de contexto pequena para trabalho com vários arquivos.** O Cline joga o conteúdo completo dos arquivos na conversa; uma tarefa de 8 arquivos pode estourar 32K tokens antes do raciocínio. Aumente o tamanho do contexto (o Ollama recomenda pelo menos 64.000 tokens para agentes) e confi
+- [Documentação do LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — biblioteca de orquestração, semântica de máquina de estados, interrupts de humano no loop.
+- [Repositório do OpenInterpreter no GitHub](https://github.com/openinterpreter/openinterpreter) — agente de execução de código, modos de segurança, integração de modelos locais.
+- [Repositório do MetaGPT no GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multiagente, definições de papéis, configuração de provedor local.
+- [Repositório do Continue](https://github.com/continuedev/continue) e [continue.dev](https://continue.dev): aviso de somente leitura, versão final 2.0.0, ida para o Cursor.
+- [Repositório do AutoGen](https://github.com/microsoft/autogen): aviso de arquivamento; [versões do AG2](https://github.com/ag2ai/ag2/releases): v1.0 e separação do AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): suporte a modelos locais.
+- [Tamanho de contexto no Ollama](https://docs.ollama.com/context-length): padrões por VRAM e recomendação de 64.000 tokens.
+- [EIA Electric Power Monthly, tabela 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): preço residencial médio de eletricidade nos EUA, setembro de 2026.
+- É a proteção própria do Cline contra o padrão de chamadas de ferramenta em loop que este artigo mede: o agente chamou uma ferramenta, recebeu um resultado que não conseguiu usar, e repetiu a mesma chamada (ou uma equivalente) vezes suficientes para o Cline parar e pedir intervenção humana em vez de 
+- Cline + Ollama é a escolha padrão para tarefas no formato de codificação (refatorações, depuração, trabalho multiarquivo). Combine-o com Qwen3-Coder 30B para trabalho do dia a dia e amplie a janela de contexto, ou use o Llama 3.3 70B, quando a tarefa precisar de mais de 32K. O modo Agent do Continue
+- A confiabilidade das chamadas de ferramentas vai continuar subindo — espere que modelos de classe 7B se tornem tool-callers confiáveis ao longo de 2027. Os horizontes de plano vão se alongar de ~5 passos confiáveis para 8–10. Os sistemas multiagente não terão seu grande avanço — os problemas estrutu
+- Posso rodar um agente de IA totalmente local e auto-hospedado?
+- Sim. Um modelo servido pelo Ollama na sua máquina, com um harness open source como o Cline (Apache-2.0), roda o ciclo do agente localmente. Defina OLLAMA_NO_CLOUD=1 para desligar os recursos em nuvem do Ollama. Busca de páginas, servidores MCP e qualquer provedor de API que você adicionar ainda pode
+- Como agentes locais lidam com memória e como avaliar isso?
+- São comuns três camadas: a janela de contexto, arquivos do projeto que o agente lê no início e uma camada de memória separada, como Mem0 ou Letta. A PromptQuorum não testou essas camadas. Avalie com suas próprias tarefas: o agente lembra uma decisão de uma sessão anterior, substitui fatos desatualiz
+- Como executar com segurança o código gerado por um agente local?
+- Execute em um contêiner ou máquina virtual descartável, com apenas o workspace montado, sem segredos e sem rede por padrão. Uma microVM (por exemplo, Firecracker) ou o gVisor isolam mais que um contêiner comum. Se o agente precisar instalar dependências, libere só um espelho de pacotes ou uma allow-
+- Um agente de IA local consegue automatizar meu navegador?
+- Em parte. O Cline consegue buscar páginas. Clicar em sites e preencher formulários exige um agente de navegador como o [Nanobrowser](/pt/power-local-llm/nanobrowser-review) ou a biblioteca Browser Use; nenhum dos dois fez parte dos testes acima. Páginas podem trazer instruções ocultas (injeção de pr
+- **في مايو 2026، يُتمّ اثنان من أطر عمل الوكلاء المحليين العمل الفعلي دون إشراف مستمر: Cline + Ollama وContinue.dev في وضع Agent. كلاهما محدود النطاق ويُشغّل نموذجاً بقدرة استدعاء الأدوات (Qwen3-Coder 30B وGLM-4.7 32B وGemma 4 27B) داخل محرر واحد مع بوابات موافقة صريحة. يفشل ثلاثة أطر عمل بطرق مفاجئة
+- بعضها نعم، وأغلبها لا. الإطاران الموثوقان هما Cline + Ollama (وكيل برمجة مستقل داخل VS Code مع موافقة لكل خطوة) وContinue.dev في وضع Agent (حلقة وكيل أخف في البيئة ذاتها). يعملان لأنهما محدودا النطاق — محرر واحد، نموذج واحد، بوابة موافقة واحدة — لا لأن التقنية الأساسية باتت وافية أخيراً للاستقلالية 
+- موثوقية المهام متعددة الخطوات
+- ما الذي تغيّر بعد الاختبارات
+- **التكلفة:** لا رسوم لواجهة برمجية. الكهرباء هي التكلفة الإضافية: بمتوسط التعرفة المنزلية في الولايات المتحدة 18.17 سنتاً لكل kWh (EIA، سبتمبر 2026)، يكلّف حمل بقدرة 350W نحو 0.06 دولار في الساعة.
+- **ما هو:** Cline امتداد لـVS Code يحوّل المحرر إلى سطح عمل للوكيل. يقترح النموذج خطة في وضع Plan، وينفّذها في وضع Act بأدوات للقراءة والبحث والتحرير وتشغيل الأوامر، ويطلب الموافقة بين الخطوات ما لم تكن الأدوات في قائمة السماح. منذ الإصدار 4 يعمل الامتداد على Cline SDK، لذا تختلف أسماء الأدوات عن الأ
+- **أين يتعثر:** المهام غير البرمجية المعتمدة على مواقع الويب. يستطيع Cline جلب محتوى الويب، لكن العمل على صفحات تتطلب تسجيل الدخول أو على البريد يحتاج خادم MCP أو وكيل متصفح، وعندها تُعدّ عدة أشياء لإنجاز ما تنجزه مباشرةً أداة أصغر وأكثر تحديداً.
+- **تكلفة الرموز:** مرتفعة. يدخل محتوى الملفات كاملاً إلى المحادثة كلما قرأها الوكيل، فتمتلئ نافذة 32K سريعاً عند إعادة هيكلة 12 ملفاً. رقم 32K إعداد وليس حدّ النموذج: يدعم Qwen3-Coder 30B حتى 256K في مكتبة Ollama. للأعمال غير البسيطة ارفع طول السياق إن سمحت الذاكرة.
+- شغّل Cline مع Qwen3-Coder 30B (Q4_K_M) لمهام البرمجة. في الجلسات التي تمس أكثر من 6 ملفات وسّع نافذة السياق: يوصي Ollama بما لا يقل عن 64,000 رمز للوكلاء وأدوات البرمجة، ويُضبط عبر OLLAMA_CONTEXT_LENGTH. السياق الأكبر يحتاج ذاكرة أكثر، فتحقّق باستخدام ollama ps.
+- **حالة المشروع:** انضم Continue إلى Cursor، وأصبح مستودع continuedev/continue للقراءة فقط ولم يعد يُصان بنشاط. ما زال الإصدار الأخير 2.0.0 (19 يونيو 2026) قابلاً للتثبيت برخصة Apache 2.0، لكن لا تنتظر إصلاحات أخطاء أو أمان بعد الآن. للتثبيت الجديد ابدأ بـCline.
+- **تكلفة الرموز:** أقل بوضوح من Cline لأن الخطط أقصر ويدخل المحادثة محتوى ملفات أقل. يُكمل نموذج بسياق 32K معظم المهام بارتياح.
+- **بعد هذا الاختبار:** يقدّم مستودع Open Interpreter الآن وكيل برمجة مكتوباً بلغة Rust ومتفرعاً من OpenAI Codex، مع وضعَي عزل: القراءة فقط والكتابة داخل مساحة العمل. الحكم أعلاه يخص الأداة السابقة لتنفيذ الشيفرة بلغة Python. لم تختبر PromptQuorum الوكيل الجديد.
+- **AutoGen/AG2 + Ollama:** استدعاء الأدوات الأصلي مع Ollama مدعوم منذ Ollama 0.3.1 في واجهة `autogen` الكلاسيكية المسماة الآن AG2 Classic (`pip install autogen[ollama]`، في وضع الصيانة). أما AG2 v1.0 (يوليو 2026) فواجهة مختلفة تحت `import ag2`. كان الإعداد أكثر موثوقية من CrewAI في اختباراتنا غير الر
+- **الصورة الراهنة:** المشروع ككل نشط جداً (أحدث إصدار للمنصة v0.12.3 بتاريخ 9 ديسمبر 2026)، لكن النشاط يتركز في AutoGPT Platform المستضافة لا في وكيل سطر الأوامر الكلاسيكي المُقيَّم هنا. راجع [مراجعتنا الكاملة لـ AutoGPT 2026](/ar/power-local-llm/autogpt-local-review) حول الانقسام بين الكلاسيكي وPlat
+- كيف تجعل مهام الوكيل المحلي متعددة الخطوات أكثر موثوقية
+- **الأخطاء تتراكم: لو نجحت كل خطوة بنسبة 95% وكانت الإخفاقات مستقلة، لاكتملت مهمة من 5 خطوات بنحو 77% من المرات، ومن 10 خطوات بنحو 60%.** المهام القصيرة والفحوص الصارمة أنفع من المطالبات الأطول.
+- **اضبط طول السياق بنفسك.** يختار Ollama القيمة الافتراضية حسب VRAM: ‏4K دون 24 GiB، و32K من 24 إلى 48 GiB، و256K من 48 GiB فأكثر. ويوصي بما لا يقل عن 64,000 رمز للوكلاء وأدوات البرمجة.
+- **ضع حداً للتكرار.** أوقف التنفيذ عند استدعاء الأداة نفسها بالمعاملات نفسها ثلاث مرات متتالية.
+- **تحقّق من الأثر لا من الادعاء.** اقرأ diff في git أو شغّل الاختبارات؛ فقد يعلن الوكيل النجاح دون أن يغيّر شيئاً.
+- **تحقّق من معاملات الأدوات.** ارفض الاستدعاء المخالف للمخطط وأعد الخطأ إلى النموذج.
+- **قسّم الأعمال الطويلة.** نفّذ commit بعد كل مهمة فرعية، فلا تكلّف الخطوة الخاطئة سوى revert واحد.
+- لاختيار النموذج راجع [أفضل النماذج المحلية لاستدعاء الأدوات](/ar/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama مع Qwen3-Coder 30B ونافذة سياق 64K أو أكثر
+- وضع Agent في Continue.dev في نفس التثبيت (لم يعد يُصان)
+- ما الذي تغيّر بعد هذه الاختبارات: الإصدارات وحالة المشاريع
+- **تغيّرت عدة أدوات اختُبرت أعلاه تغيّراً جوهرياً بعد اختباراتنا في مايو 2026، ولم يُعد أي حكم.** تحقّق من الحالة الراهنة قبل تثبيت أي شيء.
+- أعيد بناء الامتداد على Cline SDK (الإصدار 4)؛ v4.1.28 بتاريخ 26 نوفمبر 2026
+- انضم إلى Cursor؛ المستودع للقراءة فقط؛ الإصدار الأخير 2.0.0 (19 يونيو 2026)
+- يعمل لكن بلا إصلاحات جديدة
+- يقدّم المستودع الآن وكيل برمجة بلغة Rust متفرعاً من OpenAI Codex
+- ليس أداة Python التي اختبرناها
+- v1.0 (27 يوليو 2026) نقل واجهة autogen الكلاسيكية إلى AG2 Classic (صيانة)
+- تحقّق من الحزمة في كل شرح
+- المستودع مؤرشف؛ وتوجّه Microsoft المستخدمين الجدد إلى Agent Framework
+- آخر إصدار v0.8.1 (أبريل 2024)؛ آخر دفع للمستودع في يناير 2026
+- أصدر كلاهما نسخاً في ديسمبر 2026
+- **من أطر الوكلاء المحلية الأخرى أو الأحدث:** Microsoft Agent Framework (Python و.NET مع عميل Ollama)، وsmolagents (وكلاء يتصرفون بكتابة الشيفرة)، وPydantic AI (مخرجات محددة الأنواع)، وAgentScope (مع بيئة معزولة)، وOpenJarvis من Stanford (وكلاء شخصيون على الجهاز). لم تختبر PromptQuorum أياً منها.
+- **موثوقية استدعاء الأدوات ستواصل الارتفاع.** القفزة من Llama 3 إلى Llama 3.3 ومن Qwen2.5 إلى Qwen3 ومن Gemma 3 إلى Gemma 4 تشير إلى الأمر نفسه: التدريب على استدعاء الأدوات هو أرخص خطوة تدريب لاحق وأكثرها تأثيراً. نتوقع خلال 2027 أن تصبح نماذج فئة 7B موثوقة في استدعاء الأدوات، ما يخفض متطلبات الأجهزة
+- **تحفّظ صريح:** قد يكون أي من هذه التوقعات خاطئاً. النماذج ذات الأوزان المفتوحة الصادرة بعد اختباراتنا في مايو 2026 قد تغيّر معادلة تكلفة الإشراف، ولم تُعد الأحكام الواردة هنا باستخدامها.
+- **الخطأ الثالث: نافذة سياق صغيرة لعمل متعدد الملفات.** يضخ Cline محتوى الملفات كاملاً في المحادثة؛ وقد تتجاوز مهمة من 8 ملفات 32K رمز قبل التفكير. ارفع طول السياق (يوصي Ollama بما لا يقل عن 64,000 رمز للوكلاء) وتأكد عبر ollama ps من أن النموذج ما زال يتسع في ذاكرة GPU.
+- [وثائق LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — مكتبة التنسيق، ودلالات آلة الحالات، ومقاطعات البشر في الحلقة.
+- [مستودع OpenInterpreter على GitHub](https://github.com/openinterpreter/openinterpreter) — وكيل تنفيذ الكود، وأوضاع الأمان، وتكامل النماذج المحلية.
+- [مستودع MetaGPT على GitHub](https://github.com/FoundationAgents/MetaGPT) — إطار متعدد الوكلاء، وتعريفات الأدوار، وإعداد المزوّد المحلي.
+- [مستودع Continue](https://github.com/continuedev/continue) و[continue.dev](https://continue.dev) — إشعار القراءة فقط، الإصدار الأخير 2.0.0، الانضمام إلى Cursor.
+- [مستودع AutoGen](https://github.com/microsoft/autogen) — إشعار الأرشفة؛ [إصدارات AG2](https://github.com/ag2ai/ag2/releases) — v1.0 وفصل AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — دعم النماذج المحلية.
+- [طول السياق في Ollama](https://docs.ollama.com/context-length) — القيم الافتراضية حسب VRAM وتوصية 64,000 رمز.
+- [EIA Electric Power Monthly، الجدول 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط سعر الكهرباء المنزلية في الولايات المتحدة، سبتمبر 2026.
+- هذه آلية حماية خاصة بـ Cline ضد نمط استدعاءات الأدوات الدائرية الذي يقيسه هذا المقال: استدعى الوكيل أداةً، وحصل على نتيجة لم يستطع استخدامها، وكرر نفس الاستدعاء (أو ما يعادله) عدداً كافياً من المرات حتى توقف Cline وطلب تدخلاً بشرياً بدلاً من الاستمرار في الحلقة بصمت. هذا ليس خطأً برمجياً — بل بوابة 
+- Cline + Ollama هو الاختيار الافتراضي لمهام ذات طابع برمجي (إعادة هيكلة، وتصحيح أخطاء، وعمل متعدد الملفات). اجمعه مع Qwen3-Coder 30B للعمل اليومي ووسّع نافذة سياقه، أو استخدم Llama 3.3 70B، حين تحتاج المهمة أكثر من 32K. وضع Agent في Continue.dev هو البديل الأخف للمهام ذات الملف أو الملفين. كلاهما محد
+- موثوقية استدعاء الأدوات ستواصل الارتفاع — تتوقع أن تصبح نماذج فئة 7B أدوات استدعاء موثوقة خلال 2027. آفاق الخطط ستمتد من ~5 خطوات موثوقة إلى 8–10. الأنظمة متعددة الوكلاء لن تحقق اختراقها الكبير — المشاكل البنيوية (حالة النقل وانجراف الشخصية والعمل المكرر) ليست مسألة مقياس نموذج. الاستقلالية دون إشرا
+- هل يمكنني تشغيل وكيل ذكاء اصطناعي محلياً بالكامل وباستضافة ذاتية؟
+- نعم. نموذج يقدّمه Ollama على جهازك مع أداة مفتوحة المصدر مثل Cline (رخصة Apache-2.0) يشغّل حلقة الوكيل محلياً. اضبط OLLAMA_NO_CLOUD=1 لإيقاف ميزات Ollama السحابية. لكن جلب صفحات الويب وخوادم MCP وأي مزوّد واجهة برمجية تضيفه قد ترسل البيانات إلى الخارج، فراجع كل أداة تفعّلها.
+- كيف يتعامل الوكلاء المحليون مع الذاكرة وكيف أقيّمها؟
+- الشائع ثلاث طبقات: نافذة السياق، وملفات في المشروع يقرأها الوكيل في بداية المهمة، وطبقة ذاكرة منفصلة مثل Mem0 أو Letta. لم تختبر PromptQuorum هذه الطبقات. قيّمها بمهامك: هل يتذكر الوكيل قراراً من جلسة سابقة؟ وهل يستبدل المعلومات القديمة؟ وكم موافقة تحتاج المهمة مع الذاكرة ودونها؟
+- كيف أشغّل بأمان الشيفرة التي يولّدها وكيل محلي؟
+- شغّلها في حاوية أو آلة افتراضية مؤقتة، مع تركيب مساحة العمل فقط، ودون أسرار، ودون شبكة افتراضياً. توفّر microVM (مثل Firecracker) أو gVisor عزلاً أقوى من الحاوية العادية. وإن احتاج الوكيل إلى تثبيت اعتماديات فاسمح بمرآة حزم أو قائمة سماح فقط. هذا يقلل الخطر ولا يزيله.
+- هل يستطيع وكيل ذكاء اصطناعي محلي أتمتة متصفحي؟
+- جزئياً. يستطيع Cline جلب صفحات الويب. أما النقر داخل المواقع وملء النماذج فيحتاج وكيل متصفح مثل [Nanobrowser](/ar/power-local-llm/nanobrowser-review) أو مكتبة Browser Use؛ ولم يكن أي منهما ضمن الاختبارات أعلاه. قد تحمل صفحات الويب تعليمات مخفية (حقن المطالبات)، لذا وافق على كل إرسال وأبعد هذه الوكلا
+- **2026년 5월 기준, 두 가지 로컬 에이전트 스택이 지속적인 감독 없이 실제 작업을 완수합니다: Cline + Ollama와 Continue.dev Agent 모드입니다. 두 스택 모두 범위가 제한되어 있고, 하나의 에디터 내에서 명시적인 승인 게이트를 통해 tool-calling 모델(Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B)을 실행합니다. 세 가지 스택은 놀라운 방식으로 실패합니다. LangGraph + Ollama(오케스트레이션이 긴 계획 범위에서 취약함), OpenInterpreter(
+- 일부는 그렇고 대부분은 그렇지 않습니다. 두 가지 신뢰할 수 있는 스택은 Cline + Ollama(VS Code에서 단계별 승인을 갖춘 자율 코딩 에이전트)와 Continue.dev Agent 모드(동일 IDE에서의 더 가벼운 에이전트 루프)입니다. 두 스택 모두 제한된 범위 덕분에 작동합니다. 하나의 에디터, 하나의 모델, 하나의 승인 게이트이지, 기반 기술이 마침내 무감독 자율성에 충분할 만큼 발전했기 때문이 아닙니다. "완전 자율"로 제시된 프레임워크(AutoGPT-local, MetaGPT, 맞춤형 LangGraph 오케스
+- **비용:** API 수수료는 0입니다. 추가 비용은 전기료뿐입니다. 미국 평균 주거용 요금 kWh당 18.17센트(EIA, 2026년 9월) 기준으로 350W 부하는 시간당 약 $0.06입니다.
+- **무엇인가:** Cline은 에디터를 에이전트 작업 공간으로 바꾸는 VS Code 확장 프로그램입니다. 모델은 Plan 모드에서 계획을 제안하고, Act 모드에서 읽기·검색·편집·명령 실행 도구로 실행하며, 도구가 허용 목록에 없으면 단계 사이에 승인을 요청합니다. 버전 4부터 확장 프로그램은 Cline SDK에서 동작하므로 도구 이름이 이전 가이드와 다릅니다(read_files, search_codebase, editor, apply_patch, run_commands).
+- **어려움을 겪는 곳:** 웹사이트에 의존하는 비코딩 작업입니다. Cline은 웹 콘텐츠를 가져올 수 있지만, 로그인이 필요한 페이지나 메일 작업에는 MCP 서버나 브라우저 에이전트가 필요합니다. 그러면 더 작고 범위가 좁은 도구가 바로 할 일을 위해 여러 가지를 설정하게 됩니다.
+- **토큰 비용:** 높습니다. 에이전트가 파일을 읽을 때 전체 내용이 대화에 들어가므로 12개 파일 리팩터링은 32K 창을 금방 채웁니다. 32K는 설정값이지 모델의 한계가 아닙니다. Ollama 라이브러리에 따르면 Qwen3-Coder 30B는 최대 256K를 지원합니다. 간단하지 않은 작업에는 메모리가 허용하는 한 context 길이를 늘리십시오.
+- 코딩 작업에는 Qwen3-Coder 30B(Q4_K_M)로 Cline을 실행하십시오. 6개가 넘는 파일을 건드리는 세션에서는 context 창을 늘리십시오. Ollama는 에이전트와 코딩 도구에 최소 64,000 토큰을 권장하며 OLLAMA_CONTEXT_LENGTH로 설정합니다. context가 커지면 메모리가 더 필요하므로 ollama ps로 확인하십시오.
+- **프로젝트 상태:** Continue는 Cursor에 합류했으며, continuedev/continue 저장소는 이제 읽기 전용이고 더 이상 적극적으로 유지 관리되지 않습니다. 마지막 2.0.0 릴리스(2026년 6월 19일)는 Apache 2.0으로 계속 설치할 수 있지만 버그·보안 수정은 더 기대하기 어렵습니다. 새로 설치한다면 Cline으로 시작하십시오.
+- **토큰 비용:** 계획이 짧고 대화에 들어가는 파일 내용이 적어 Cline보다 눈에 띄게 낮습니다. 32K context 모델로 대부분의 작업을 여유 있게 마칩니다.
+- **이 테스트 이후:** Open Interpreter 저장소는 이제 OpenAI Codex에서 포크한 Rust 코딩 에이전트를 제공하며, 읽기 전용과 작업 공간 쓰기 샌드박스 모드가 있습니다. 위 평가는 이전의 Python 코드 실행 도구에 관한 것입니다. PromptQuorum은 새 에이전트를 테스트하지 않았습니다.
+- **AutoGen/AG2 + Ollama:** Ollama 네이티브 tool-calling은 클래식 `autogen` API에서 Ollama 0.3.1부터 지원되며, 이 API는 이제 AG2 Classic이라고 부릅니다(`pip install autogen[ollama]`, 유지보수 모드). AG2 v1.0(2026년 7월)은 `import ag2`를 쓰는 다른 API입니다. 저희의 비공식 테스트에서는 CrewAI보다 설정이 안정적이었습니다(구성 요소가 적고 클라이언트 클래스가 하나, `api_type="ollama"`). 그러나 
+- **현재 상황:** 프로젝트 전체는 매우 활발하지만(최신 플랫폼 릴리스 v0.12.3은 2026년 12월 9일), 활동은 호스팅형 AutoGPT Platform에 집중되어 있고 여기서 평가한 클래식 CLI 에이전트가 아닙니다. 클래식과 Platform의 구분, MIT/Polyform 라이선스 차이, 클래식 AutoGPT를 Ollama에 연결하는 방법은 [AutoGPT 리뷰 2026](/ko/power-local-llm/autogpt-local-review)을 참고하십시오.
+- 여러 단계의 로컬 에이전트 작업을 더 안정적으로 만드는 방법
+- **오류는 누적됩니다. 각 단계의 성공률이 95%이고 실패가 서로 독립이라면 5단계 작업은 약 77%, 10단계는 약 60%만 끝까지 성공합니다.** 긴 프롬프트보다 짧은 작업과 엄격한 확인이 더 효과적입니다.
+- **context 길이를 직접 정하십시오.** Ollama의 기본값은 VRAM에 따라 정해집니다. 24 GiB 미만은 4K, 24~48 GiB는 32K, 48 GiB 이상은 256K입니다. 에이전트와 코딩 도구에는 최소 64,000 토큰을 권장합니다.
+- **반복을 제한하십시오.** 같은 도구가 같은 인수로 세 번 연속 호출되면 실행을 중단하십시오.
+- **주장이 아니라 결과를 확인하십시오.** git diff를 읽거나 테스트를 실행하십시오. 에이전트는 아무것도 바꾸지 않고도 성공했다고 보고할 수 있습니다.
+- **도구 인수를 검증하십시오.** 스키마에 맞지 않는 호출은 거부하고 오류를 모델에 돌려주십시오.
+- **긴 작업은 나누십시오.** 하위 작업마다 commit하면 잘못된 단계는 revert 한 번으로 되돌릴 수 있습니다.
+- 모델 선택은 [tool calling에 좋은 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026)을 참고하십시오.
+- Qwen3-Coder 30B와 64K 이상의 context 창을 사용하는 Cline + Ollama
+- 동일한 설치에서 Continue.dev Agent 모드 (유지 관리 종료)
+- 테스트 이후 달라진 점: 릴리스와 프로젝트 상태
+- **위에서 테스트한 도구 가운데 여러 개가 2026년 5월 테스트 이후 크게 달라졌으며, 어떤 평가도 다시 실행하지 않았습니다.** 설치하기 전에 현재 상태를 확인하십시오.
+- 확장 프로그램을 Cline SDK 기반으로 재구축(버전 4); v4.1.28은 2026년 11월 26일
+- Cursor에 합류; 저장소 읽기 전용; 마지막 릴리스 2.0.0(2026년 6월 19일)
+- 저장소가 이제 OpenAI Codex에서 포크한 Rust 코딩 에이전트를 제공
+- v1.0(2026년 7월 27일)에서 클래식 autogen API를 AG2 Classic으로 이전(유지보수)
+- 저장소 보관 처리; Microsoft는 신규 사용자에게 Agent Framework를 안내
+- 마지막 릴리스 v0.8.1(2024년 4월); 마지막 push는 2026년 1월
+- **그 밖의 또는 더 새로운 로컬 에이전트 프레임워크**로는 Microsoft Agent Framework(Python·.NET, Ollama 클라이언트 제공), smolagents(코드를 작성해 행동하는 에이전트), Pydantic AI(타입 지정 출력), AgentScope(샌드박스 지원), Stanford의 OpenJarvis(기기 내 개인 에이전트)가 있습니다. PromptQuorum은 이들을 테스트하지 않았습니다.
+- **Tool 호출 신뢰성은 계속 높아질 것입니다.** Llama 3에서 Llama 3.3, Qwen2.5에서 Qwen3, Gemma 3에서 Gemma 4로의 발전은 같은 방향을 가리킵니다. tool-calling 훈련은 가장 저렴하고 효과가 큰 사후 훈련 단계입니다. 2027년 중에는 7B급 모델도 도구를 안정적으로 호출해 에이전트에 필요한 하드웨어 기준이 크게 낮아질 것으로 예상합니다.
+- **솔직한 단서:** 이 예측은 틀릴 수 있습니다. 2026년 5월 테스트 이후 공개된 오픈 웨이트 모델이 감독 비용의 계산을 바꿀 수 있으며, 여기의 평가는 해당 모델로 다시 실행하지 않았습니다.
+- **실수 3: 여러 파일 작업에 작은 context 창 사용.** Cline은 전체 파일 내용을 대화에 넣기 때문에 8개 파일 작업은 추론 전에 32K 토큰을 넘길 수 있습니다. context 길이를 늘리고(Ollama는 에이전트에 최소 64,000 토큰 권장) 모델이 여전히 GPU 메모리에 들어가는지 ollama ps로 확인하십시오.
+- [LangGraph 문서](https://docs.langchain.com/oss/python/langgraph/overview) — 오케스트레이션 라이브러리, 상태 머신 시맨틱, 인간-루프 중단.
+- [OpenInterpreter GitHub 리포지터리](https://github.com/openinterpreter/openinterpreter) — 코드 실행 에이전트, 보안 모드, 로컬 모델 통합.
+- [MetaGPT GitHub 리포지터리](https://github.com/FoundationAgents/MetaGPT) — 멀티에이전트 프레임워크, 역할 정의, 로컬 제공자 설정.
+- [Continue 저장소](https://github.com/continuedev/continue)와 [continue.dev](https://continue.dev) — 읽기 전용 안내, 마지막 2.0.0 릴리스, Cursor 합류.
+- [AutoGen 저장소](https://github.com/microsoft/autogen) — 보관 안내; [AG2 릴리스](https://github.com/ag2ai/ag2/releases) — v1.0과 AG2 Classic 분리.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — 로컬 모델 지원.
+- [Ollama context 길이](https://docs.ollama.com/context-length) — VRAM별 기본값과 64,000 토큰 권장.
+- [EIA Electric Power Monthly, 표 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 미국 평균 주거용 전기 요금, 2026년 9월.
+- 이 문서가 측정하는 순환 도구 호출 패턴에 대한 Cline 자체의 안전장치입니다. 에이전트가 도구를 호출했지만 사용할 수 없는 결과를 받았고, 동일한(또는 동등한) 호출을 충분히 여러 번 반복하여 Cline이 조용히 계속 반복하는 대신 멈추고 사람의 입력을 요청한 상태입니다. 버그가 아니라 승인 게이트가 설계대로 작동하는 것입니다. 해결하려면 Cline에게 더 좁은 범위의 다음 지시를 내리십시오(원래의 광범위한 작업을 반복하는 대신 정확한 파일이나 함수 이름을 지정하십시오). 또는 로컬 모델에 남은 컨텍스트 윈도우가 충분한지 확인하
+- Cline + Ollama는 코딩 유형 작업(리팩터링, 디버깅, 다중 파일 작업)의 기본 선택입니다. 일상 작업에는 Qwen3-Coder 30B, 32K를 넘는 작업에는 context 창을 늘리거나 Llama 3.3 70B를 사용하십시오. Continue.dev Agent 모드는 1–2개 파일 작업을 위한 더 가벼운 대안입니다. 두 스택 모두 범위가 제한되고 명시적인 승인 게이트와 함께 에디터 안에서 실행됩니다. Continue.dev는 더 이상 유지 관리되지 않으므로(마지막 버전 2.0.0) 새로 설치할 때는 Cline을 권합니다
+- Tool 호출 신뢰성이 계속 증가할 것입니다. 7B 클래스 모델이 2027년 중에 신뢰할 수 있는 tool-caller가 될 가능성이 높습니다. 계획 범위가 ~5단계의 신뢰할 수 있는 범위에서 8–10단계로 늘어날 것입니다. 멀티에이전트 시스템은 큰 돌파구를 갖지 못할 것입니다. 구조적 문제(핸드오프 상태, 페르소나 표류, 중복 작업)는 모델 크기 문제가 아닙니다. 실제 작업에서의 무감독 자율성은 2027년에도 가능성이 낮습니다. 더 나은 도구 표면과 더 부드러운 승인을 가진 "Cline 2.0"이 현실적인 경로입니다.
+- AI 에이전트를 완전히 로컬에서 직접 호스팅해 실행할 수 있습니까?
+- 가능합니다. 자신의 컴퓨터에서 Ollama로 제공하는 모델과 Cline(Apache-2.0) 같은 오픈 소스 도구를 쓰면 에이전트 루프가 로컬에서 실행됩니다. OLLAMA_NO_CLOUD=1로 Ollama의 클라우드 기능을 끌 수 있습니다. 다만 웹 가져오기, MCP 서버, 추가한 API 제공자는 여전히 데이터를 외부로 보낼 수 있으므로 활성화한 도구를 하나씩 확인하십시오.
+- 로컬 에이전트는 메모리를 어떻게 다루며 어떻게 평가해야 합니까?
+- 흔히 세 층을 씁니다. context 창, 작업 시작 시 에이전트가 읽는 프로젝트 파일, Mem0나 Letta 같은 별도 메모리 계층입니다. PromptQuorum은 이 계층들을 테스트하지 않았습니다. 자신의 작업으로 평가하십시오. 이전 세션의 결정을 기억하는지, 오래된 사실을 갱신하는지, 메모리가 있을 때와 없을 때 승인이 몇 번 필요한지 확인합니다.
+- 로컬 에이전트가 생성한 코드를 안전하게 실행하려면 어떻게 합니까?
+- 작업 공간만 마운트하고 비밀 정보 없이 기본적으로 네트워크를 차단한 일회용 컨테이너나 가상 머신에서 실행하십시오. microVM(예: Firecracker)이나 gVisor는 일반 컨테이너보다 격리가 강합니다. 에이전트가 의존성을 설치해야 하면 패키지 미러나 허용 목록만 열어 주십시오. 위험은 줄지만 없어지지는 않습니다.
+- 로컬 AI 에이전트가 브라우저를 자동화할 수 있습니까?
+- 부분적으로 가능합니다. Cline은 웹 페이지를 가져올 수 있습니다. 사이트를 클릭하고 양식을 작성하려면 [Nanobrowser](/ko/power-local-llm/nanobrowser-review)나 Browser Use 라이브러리 같은 브라우저 에이전트가 필요하며, 둘 다 위 테스트에는 포함되지 않았습니다. 웹 페이지에는 숨은 지시(프롬프트 인젝션)가 있을 수 있으므로 모든 제출을 직접 승인하고 은행·관리자 계정에는 사용하지 마십시오.
+
+## 2026-12-12 (vs origin/main)
+- **In May 2026, two local agent stacks land real work without constant babysitting: Cline + Ollama and Continue.dev Agent mode. Both are scoped and run a tool-calling model (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) inside a single editor with explicit approval gates. Three stacks fail in surprising
+- Some do, most do not. The two reliable stacks are Cline + Ollama (autonomous coding agent inside VS Code with per-step approval) and Continue.dev Agent mode (lighter agent loop in the same IDE). Both succeed because they are scoped — one editor, one model, one approval gate — not because the underly
+- Making Multi-Step Runs Reliable
+- What Changed Since the Tests
+- **One stack is unusable testing:** AutoGPT-local — dependencies did not resolve against Python 3.11/Ollama 0.3.x, the planning loop drifted into circular tool calls in all 5 evaluation runs at time of testing. Check the GitHub repository for current activity before drawing permanent conclusions.
+- **Cost:** $0 in API fees. Electricity is the marginal cost: at the US average residential rate of 18.17¢/kWh (EIA, September 2026), a 350 W load costs about $0.06 per hour.
+- **What it is:** Cline is a VS Code extension that turns the editor into an agent surface. The model proposes a plan in Plan mode, executes it in Act mode through tools for reading, searching, editing and running commands, and asks for approval between steps unless tools are on an allow-list. Since v
+- **Where it stumbles:** non-coding tasks that depend on websites. Cline can fetch web content, but working through logged-in pages or mail needs an MCP server or a browser agent — and at that point you are configuring several things to do what a smaller, scoped tool would do directly.
+- **Token cost:** high. Full file contents stream into the conversation as the agent reads them, so a 12-file refactor fills a 32K window fast. The 32K figure is a setting, not the model\'s limit: Qwen3-Coder 30B supports up to 256K in the Ollama library. Raise the context length for non-trivial work 
+- Run Cline against Qwen3-Coder 30B (Q4_K_M) for coding tasks. For sessions that touch more than 6 files, raise the context window: Ollama recommends at least 64,000 tokens for agents and coding tools, set with OLLAMA_CONTEXT_LENGTH. More context needs more memory, so check ollama ps.
+- **Project status:** Continue joined Cursor, and the continuedev/continue repository is now read-only and no longer actively maintained. The final 2.0.0 release (19 June 2026) still installs under Apache 2.0, but expect no further bug or security fixes. For a new setup, start with Cline.
+- **Token cost:** noticeably lower than Cline, because plans are shorter and less file content enters the conversation. A 32K-context model finishes most tasks comfortably.
+- **Since this test:** the Open Interpreter repository now ships a Rust coding agent forked from OpenAI Codex, with read-only and workspace-write sandbox modes. The verdict above describes the earlier Python code-execution tool. PromptQuorum has not tested the new agent.
+- **AutoGen/AG2 + Ollama:** native tool calling against Ollama has been supported since Ollama 0.3.1 in the classic `autogen` API, now called AG2 Classic (`pip install autogen[ollama]`, maintenance mode). AG2 v1.0 (July 2026) is a different API under `import ag2`. Setup was more reliable than CrewAI\'
+- **For the current picture:** the project as a whole is very active (the latest platform release, v0.12.3, is dated 9 December 2026), but that activity is concentrated in the hosted AutoGPT Platform, not the classic CLI agent evaluated here. See our full [AutoGPT Review 2026](/power-local-llm/autogpt
+- How to Make Multi-Step Local Agent Runs More Reliable
+- **Errors compound: if each step succeeded 95% of the time and failures were independent, 5 steps would finish about 77% of the time and 10 steps about 60%.** Shorter runs and hard checks help more than longer prompts.
+- **Set the context length on purpose.** Ollama picks a default from your VRAM: 4K below 24 GiB, 32K from 24 to 48 GiB, 256K at 48 GiB or more. It recommends at least 64,000 tokens for agents and coding tools.
+- **Cap loops.** Stop the run when the same tool is called with the same arguments three times in a row.
+- **Check the effect, not the claim.** Read the git diff or run the tests; an agent can report success without having changed anything.
+- **Validate tool arguments.** Reject a call that does not match the schema and send the error back to the model.
+- **Split long jobs.** Commit after each sub-task, so a bad step costs one revert instead of the whole session.
+- For choosing the model underneath, see [Best Local Models for Tool Calling](/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama with Qwen3-Coder 30B and a context window of 64K or more
+- Continue.dev Agent mode in the same install (no longer maintained)
+- What Changed Since These Tests: Releases and Project Status
+- **Several of the tools tested above have changed materially since our May 2026 tests, and none of the verdicts have been re-run.** Check the current status before you install anything.
+- Extension rebuilt on the Cline SDK (version 4); v4.1.28 dated 26 November 2026
+- Tool names differ from older guides
+- Joined Cursor; repository read-only; final release 2.0.0 (19 June 2026)
+- Installs still work; no further fixes
+- Repository now ships a Rust coding agent forked from OpenAI Codex
+- Not the Python tool we tested
+- v1.0 (27 July 2026) moved the classic autogen API to AG2 Classic (maintenance mode)
+- Check which package a tutorial uses
+- Repository archived; Microsoft directs new users to Agent Framework
+- Do not start new work on it
+- Last release v0.8.1 (April 2024); last repository push January 2026
+- Quiet for more than 3 months
+- Both published releases in December 2026
+- **Newer or other local-agent frameworks** include Microsoft Agent Framework (Python and .NET, with an Ollama client), smolagents (agents that act by writing code), Pydantic AI (typed outputs), AgentScope (sandbox support) and Stanford\'s OpenJarvis (on-device personal agents). PromptQuorum has not t
+- **Tool-call reliability will keep climbing.** The step from Llama 3 to Llama 3.3, from Qwen2.5 to Qwen3 and from Gemma 3 to Gemma 4 all point at one thing: tool-call training is the cheapest and highest-impact post-training pass. Expect 7B-class models to become reliable tool-callers during 2027, wh
+- **Honest hedge:** any of these could be wrong. Newer open-weight models released since our May 2026 tests could change the supervision-cost equation, and the verdicts here have not been re-run against them.
+- **Mistake 3: a small context window for multi-file work.** Cline streams full file contents into the conversation; an 8-file task can blow through 32K tokens before reasoning. Raise the context length (Ollama recommends at least 64,000 tokens for agents) and confirm with ollama ps that the model sti
+- [LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview) — orchestration library, state-machine semantics, human-in-the-loop interrupts.
+- [OpenInterpreter GitHub Repository](https://github.com/openinterpreter/openinterpreter) — code-execution agent, safety modes, local model integration.
+- [MetaGPT GitHub Repository](https://github.com/FoundationAgents/MetaGPT) — multi-agent framework, role definitions, local provider configuration.
+- [Continue repository](https://github.com/continuedev/continue) and [continue.dev](https://continue.dev) — read-only notice, final 2.0.0 release, move to Cursor.
+- [AutoGen repository](https://github.com/microsoft/autogen) — archive notice; [AG2 releases](https://github.com/ag2ai/ag2/releases) — v1.0 and AG2 Classic split.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — local model support.
+- [Ollama context length](https://docs.ollama.com/context-length) — VRAM-based defaults and the 64,000-token recommendation.
+- [EIA Electric Power Monthly, table 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — US average residential electricity price, September 2026.
+- Cline\'s own safeguard against the circular-tool-call pattern this article measures: the agent called a tool, got a result it couldn\'t use, and repeated the same (or an equivalent) call enough times that Cline stopped and asked for human input instead of looping silently. It is not a bug — it is th
+- Cline + Ollama is the default pick for coding-shaped tasks (refactors, debugging, multi-file work). Pair it with Qwen3-Coder 30B for everyday work and raise its context window, or use Llama 3.3 70B, when a task needs more than 32K. Continue.dev Agent mode is the lighter alternative for single-file o
+- Tool-call reliability will keep climbing — expect 7B-class models to become reliable tool-callers during 2027. Plan horizons will lengthen from ~5 reliable steps to 8–10. Multi-agent systems will not have their breakthrough — the structural problems (handoff state, persona drift, redundant work) are
+- Can I run an AI agent completely locally and self-hosted?
+- Yes. A model served by Ollama on your own machine plus an open-source harness such as Cline (Apache-2.0) runs the agent loop locally. Set OLLAMA_NO_CLOUD=1 to turn off Ollama\'s cloud features. Web fetching, MCP servers and any API provider you add can still send data out, so check each tool you ena
+- How do local agents handle memory, and how should I evaluate it?
+- Three layers are common: the context window, files in the project that the agent reads at the start of a task, and a separate memory layer such as Mem0 or Letta. PromptQuorum has not tested those layers. Evaluate on your own tasks: can the agent recall a decision from an earlier session, does it rep
+- How can I safely run code that a local agent generates?
+- Run it in a disposable container or virtual machine with only the workspace mounted, no secrets and no network by default. A microVM (for example Firecracker) or gVisor isolates more strongly than a plain container. If the agent must install dependencies, allow only a package mirror or an allow-list
+- Can a local AI agent automate my browser?
+- Partly. Cline can fetch web pages. Clicking through sites and filling forms needs a browser agent such as [Nanobrowser](/power-local-llm/nanobrowser-review) or the Browser Use library; neither was part of the tests above. Web pages can carry hidden instructions (prompt injection), so approve every f
+- **En mayo de 2026, dos stacks de agentes locales completan trabajo real sin supervisión constante: Cline + Ollama y Continue.dev en modo Agent. Ambos son acotados y ejecutan un modelo con tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de un único editor con puertas de aprobación exp
+- Algunos sí, la mayoría no. Los dos stacks fiables son Cline + Ollama (agente de codificación autónomo en VS Code con aprobación por paso) y Continue.dev en modo Agent (bucle de agente más ligero en el mismo IDE). Ambos funcionan porque están acotados: un editor, un modelo, una puerta de aprobación. 
+- Tareas de varios pasos fiables
+- Qué ha cambiado desde las pruebas
+- **Un stack resultó inutilizable en las pruebas de mayo de 2026:** AutoGPT-local — las dependencias no se resolvieron con Python 3.11/Ollama 0.3.x, el bucle de planificación derivó hacia llamadas circulares en las 5 ejecuciones de evaluación. Consulte el repositorio de GitHub para ver la actividad ac
+- **Coste:** 0 $ en tarifas de API. La electricidad es el coste marginal: con la tarifa residencial media de EE. UU. de 18,17 centavos/kWh (EIA, septiembre de 2026), una carga de 350 W cuesta unos 0,06 $ por hora.
+- **Qué es:** Cline es una extensión de VS Code que convierte el editor en una superficie de agente. El modelo propone un plan en modo Plan, lo ejecuta en modo Act con herramientas para leer, buscar, editar y ejecutar comandos, y pide aprobación entre pasos salvo que las herramientas estén en la lista
+- **Donde tropieza:** tareas ajenas al código que dependen de sitios web. Cline puede obtener contenido web, pero trabajar con páginas con inicio de sesión o con correo requiere un servidor MCP o un agente de navegador, y entonces estás configurando varias cosas para hacer lo que haría directamente un
+- **Coste de tokens:** alto. El contenido completo de los archivos entra en la conversación mientras el agente los lee, así que una refactorización de 12 archivos llena rápido una ventana de 32K. Los 32K son un ajuste, no el límite del modelo: Qwen3-Coder 30B admite hasta 256K en la biblioteca de Olla
+- Usa Cline con Qwen3-Coder 30B (Q4_K_M) para tareas de código. En sesiones que tocan más de 6 archivos, amplía la ventana de contexto: Ollama recomienda al menos 64.000 tokens para agentes y herramientas de código, ajustable con OLLAMA_CONTEXT_LENGTH. Más contexto exige más memoria; compruébalo con o
+- **Estado del proyecto:** Continue se ha unido a Cursor, y el repositorio continuedev/continue es ahora de solo lectura y ya no se mantiene activamente. La versión final 2.0.0 (19 de junio de 2026) se sigue pudiendo instalar bajo Apache 2.0, pero no esperes más correcciones de errores ni de seguridad
+- **Coste de tokens:** notablemente menor que Cline, porque los planes son más cortos y entra menos contenido de archivos en la conversación. Un modelo con 32K de contexto completa la mayoría de las tareas con comodidad.
+- **Desde esta prueba:** el repositorio de Open Interpreter distribuye ahora un agente de código en Rust, bifurcado de OpenAI Codex, con modos de sandbox de solo lectura y de escritura en el espacio de trabajo. El veredicto anterior describe la herramienta previa de ejecución de código en Python. Prom
+- **AutoGen/AG2 + Ollama:** la llamada nativa a herramientas con Ollama se admite desde Ollama 0.3.1 en la API clásica `autogen`, ahora llamada AG2 Classic (`pip install autogen[ollama]`, en modo de mantenimiento). AG2 v1.0 (julio de 2026) es una API distinta bajo `import ag2`. La configuración fue má
+- **Panorama actual:** el proyecto en su conjunto está muy activo (la última versión de la plataforma, v0.12.3, es del 9 de diciembre de 2026), pero esa actividad se concentra en el AutoGPT Platform alojado, no en el agente CLI clásico evaluado aquí. Consulta nuestra [reseña completa de AutoGPT 2026](
+- Cómo hacer más fiables las tareas de varios pasos con agentes locales
+- **Los errores se acumulan: si cada paso saliera bien el 95 % de las veces y los fallos fueran independientes, 5 pasos terminarían bien en torno al 77 % y 10 pasos en torno al 60 %.** Las tareas cortas y las comprobaciones estrictas ayudan más que los prompts largos.
+- **Fija la longitud de contexto a propósito.** Ollama elige el valor por defecto según la VRAM: 4K por debajo de 24 GiB, 32K entre 24 y 48 GiB, 256K con 48 GiB o más. Recomienda al menos 64.000 tokens para agentes y herramientas de código.
+- **Limita los bucles.** Detén la ejecución cuando se llame tres veces seguidas a la misma herramienta con los mismos argumentos.
+- **Comprueba el efecto, no la afirmación.** Revisa el diff de git o ejecuta las pruebas; un agente puede declarar éxito sin haber cambiado nada.
+- **Valida los argumentos de las herramientas.** Rechaza la llamada que no cumpla el esquema y devuelve el error al modelo.
+- **Divide los trabajos largos.** Haz un commit tras cada subtarea para que un paso malo cueste un solo revert.
+- Para elegir el modelo, consulta [los mejores modelos locales para tool calling](/es/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama con Qwen3-Coder 30B y una ventana de contexto de 64K o más
+- Continue.dev en modo Agent en la misma instalación (ya sin mantenimiento)
+- Qué ha cambiado desde estas pruebas: versiones y estado de los proyectos
+- **Varias de las herramientas probadas han cambiado de forma sustancial desde nuestras pruebas de mayo de 2026, y ningún veredicto se ha repetido.** Comprueba el estado actual antes de instalar nada.
+- Extensión reconstruida sobre el Cline SDK (versión 4); v4.1.28 del 26 de noviembre de 2026
+- Nombres de herramientas distintos
+- Se unió a Cursor; repositorio de solo lectura; versión final 2.0.0 (19 de junio de 2026)
+- Funciona, pero sin más correcciones
+- El repositorio ofrece ahora un agente de código en Rust bifurcado de OpenAI Codex
+- No es la herramienta Python probada
+- v1.0 (27 de julio de 2026) movió la API clásica autogen a AG2 Classic (mantenimiento)
+- Revisa qué paquete usa cada tutorial
+- Repositorio archivado; Microsoft remite a los nuevos usuarios a Agent Framework
+- No inicies proyectos nuevos con él
+- Última versión v0.8.1 (abril de 2024); último push en enero de 2026
+- Sin actividad desde hace más de 3 meses
+- Ambos publicaron versiones en diciembre de 2026
+- **Otros marcos de agentes locales, o más recientes,** son Microsoft Agent Framework (Python y .NET, con cliente para Ollama), smolagents (agentes que actúan escribiendo código), Pydantic AI (salidas tipadas), AgentScope (con sandbox) y OpenJarvis de Stanford (agentes personales en el propio disposit
+- **La fiabilidad de las llamadas a herramientas seguirá aumentando.** El salto de Llama 3 a Llama 3.3, de Qwen2.5 a Qwen3 y de Gemma 3 a Gemma 4 apunta a lo mismo: el entrenamiento de tool-calling es el paso de postentrenamiento más barato y de mayor impacto. Cabe esperar que los modelos de clase 7B 
+- **Advertencia honesta:** cualquiera de estas predicciones podría fallar. Los modelos de pesos abiertos publicados después de nuestras pruebas de mayo de 2026 podrían cambiar la ecuación del coste de supervisión, y los veredictos de aquí no se han repetido con ellos.
+- **Error 3: una ventana de contexto pequeña para trabajo multiarchivo.** Cline introduce el contenido completo de los archivos en la conversación; una tarea de 8 archivos puede agotar 32K tokens antes de razonar. Aumenta la longitud de contexto (Ollama recomienda al menos 64.000 tokens para agentes) 
+- [Documentación de LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — librería de orquestación, semántica de máquinas de estado, interrupciones de humano en el bucle.
+- [Repositorio de OpenInterpreter en GitHub](https://github.com/openinterpreter/openinterpreter) — agente de ejecución de código, modos de seguridad, integración de modelos locales.
+- [Repositorio de MetaGPT en GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multiagente, definiciones de roles, configuración de proveedor local.
+- [Repositorio de Continue](https://github.com/continuedev/continue) y [continue.dev](https://continue.dev): aviso de solo lectura, versión final 2.0.0 y paso a Cursor.
+- [Repositorio de AutoGen](https://github.com/microsoft/autogen): aviso de archivo; [versiones de AG2](https://github.com/ag2ai/ag2/releases): v1.0 y separación de AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): soporte de modelos locales.
+- [Longitud de contexto en Ollama](https://docs.ollama.com/context-length): valores por defecto según VRAM y recomendación de 64.000 tokens.
+- [EIA Electric Power Monthly, tabla 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): precio medio residencial de la electricidad en EE. UU., septiembre de 2026.
+- Es la propia salvaguarda de Cline contra el patrón de llamadas a herramientas en bucle que mide este artículo: el agente llamó a una herramienta, obtuvo un resultado que no pudo usar, y repitió la misma llamada (o una equivalente) las veces suficientes como para que Cline se detuviera y pidiera inte
+- Cline + Ollama es la elección por defecto para tareas de tipo codificación (refactorizaciones, depuración, trabajo de múltiples archivos). Combínalo con Qwen3-Coder 30B para trabajo cotidiano y amplía su ventana de contexto, o usa Llama 3.3 70B, cuando una tarea necesite más de 32K. Continue.dev en 
+- La fiabilidad de las llamadas a herramientas seguirá aumentando: los modelos de clase 7B se convertirán probablemente en tool-callers fiables durante 2027. Los horizontes de plan se alargarán de ~5 pasos fiables a 8–10. Los sistemas multiagente no tendrán su gran avance: los problemas estructurales 
+- ¿Puedo ejecutar un agente de IA totalmente en local y autoalojado?
+- Sí. Un modelo servido por Ollama en tu propio equipo más un entorno de código abierto como Cline (Apache-2.0) ejecuta el bucle del agente en local. Define OLLAMA_NO_CLOUD=1 para desactivar las funciones en la nube de Ollama. La descarga de páginas web, los servidores MCP y cualquier proveedor de API
+- ¿Cómo gestionan la memoria los agentes locales y cómo evaluarla?
+- Son habituales tres capas: la ventana de contexto, archivos del proyecto que el agente lee al empezar y una capa de memoria aparte como Mem0 o Letta. PromptQuorum no ha probado esas capas. Evalúa con tus propias tareas: ¿recuerda una decisión de una sesión anterior?, ¿sustituye los datos obsoletos?,
+- ¿Cómo ejecutar con seguridad el código que genera un agente local?
+- Ejecútalo en un contenedor o máquina virtual desechable, con solo el espacio de trabajo montado, sin secretos y sin red por defecto. Una microVM (por ejemplo Firecracker) o gVisor aíslan más que un contenedor normal. Si el agente debe instalar dependencias, permite solo un espejo de paquetes o una l
+- ¿Puede un agente de IA local automatizar mi navegador?
+- En parte. Cline puede obtener páginas web. Navegar haciendo clic y rellenar formularios requiere un agente de navegador como [Nanobrowser](/es/power-local-llm/nanobrowser-review) o la biblioteca Browser Use; ninguno formó parte de las pruebas anteriores. Las páginas web pueden contener instrucciones
+- **En mai 2026, deux stacks d\'agents locaux accomplissent du travail réel sans surveillance constante : Cline + Ollama et Continue.dev Agent mode. Les deux sont limités et exécutent un modèle de tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) à l\'intérieur d\'un seul éditeur avec des porte
+- Certains oui, la plupart non. Les deux stacks fiables sont Cline + Ollama (agent de codage autonome dans VS Code avec approbation par étape) et Continue.dev Agent mode (boucle d\'agent plus légère dans le même IDE). Tous deux réussissent parce qu\'ils sont limités — un éditeur, un modèle, une porte 
+- Fiabiliser les tâches à étapes
+- Ce qui a changé depuis les tests
+- **Un stack est inutilisable dans nos tests :** AutoGPT-local — les dépendances ne se résolvaient pas avec Python 3.11/Ollama 0.3.x, la boucle de planification a dérivé vers des appels d\'outils circulaires dans les 5 essais d\'évaluation. Consultez le dépôt GitHub pour l\'activité actuelle avant d\'
+- **Coût :** 0 $ en frais d\'API. L\'électricité est le coût marginal : au tarif résidentiel moyen américain de 18,17 cents/kWh (EIA, septembre 2026), une charge de 350 W coûte environ 0,06 $ par heure.
+- **Ce que c\'est :** Cline est une extension VS Code qui transforme l\'éditeur en surface d\'agent. Le modèle propose un plan en mode Plan, l\'exécute en mode Act avec des outils pour lire, rechercher, modifier et lancer des commandes, et demande une approbation entre les étapes sauf si les outils so
+- **Où ça trébuche :** les tâches hors code qui dépendent de sites web. Cline peut récupérer du contenu web, mais travailler sur des pages avec connexion ou sur la messagerie demande un serveur MCP ou un agent de navigateur : vous configurez alors plusieurs choses pour faire ce qu\'un outil plus petit
+- **Coût en tokens :** élevé. Le contenu complet des fichiers entre dans la conversation à mesure que l\'agent les lit, si bien qu\'un refactoring de 12 fichiers remplit vite une fenêtre de 32K. Ces 32K sont un réglage, pas la limite du modèle : Qwen3-Coder 30B gère jusqu\'à 256K dans la bibliothèque 
+- Utilisez Cline avec Qwen3-Coder 30B (Q4_K_M) pour le code. Pour les sessions touchant plus de 6 fichiers, élargissez la fenêtre de contexte : Ollama recommande au moins 64 000 tokens pour les agents et les outils de code, via OLLAMA_CONTEXT_LENGTH. Plus de contexte demande plus de mémoire : vérifiez
+- **État du projet :** Continue a rejoint Cursor, et le dépôt continuedev/continue est désormais en lecture seule et n\'est plus activement maintenu. La dernière version 2.0.0 (19 juin 2026) s\'installe toujours sous Apache 2.0, mais n\'attendez plus de correctifs de bugs ou de sécurité. Pour une nouv
+- **Coût en tokens :** nettement inférieur à celui de Cline, car les plans sont plus courts et moins de contenu de fichiers entre dans la conversation. Un modèle à 32K de contexte termine la plupart des tâches sans difficulté.
+- **Depuis ce test :** le dépôt Open Interpreter fournit désormais un agent de code en Rust, dérivé d\'OpenAI Codex, avec des modes sandbox en lecture seule et en écriture dans l\'espace de travail. Le verdict ci-dessus porte sur l\'ancien outil d\'exécution de code en Python. PromptQuorum n\'a pas te
+- **AutoGen/AG2 + Ollama :** l\'appel natif d\'outils avec Ollama est pris en charge depuis Ollama 0.3.1 dans l\'API classique `autogen`, désormais appelée AG2 Classic (`pip install autogen[ollama]`, en mode maintenance). AG2 v1.0 (juillet 2026) est une API différente, sous `import ag2`. La mise en pl
+- **La situation actuelle :** le projet dans son ensemble est très actif (la dernière version de la plateforme, v0.12.3, date du 9 décembre 2026), mais cette activité se concentre sur l\'AutoGPT Platform hébergée, pas sur l\'agent CLI classique évalué ici. Consultez notre [revue complète AutoGPT 2026]
+- Comment fiabiliser les tâches à plusieurs étapes d\'un agent local
+- **Les erreurs se cumulent : si chaque étape réussissait 95 % du temps et que les échecs étaient indépendants, 5 étapes aboutiraient environ 77 % du temps et 10 étapes environ 60 %.** Des tâches courtes et des contrôles stricts aident plus que de longs prompts.
+- **Fixez la longueur de contexte vous-même.** Ollama choisit la valeur par défaut selon la VRAM : 4K sous 24 GiB, 32K de 24 à 48 GiB, 256K à partir de 48 GiB. Il recommande au moins 64 000 tokens pour les agents et les outils de code.
+- **Limitez les boucles.** Arrêtez l\'exécution quand le même outil est appelé trois fois de suite avec les mêmes arguments.
+- **Vérifiez l\'effet, pas l\'affirmation.** Lisez le diff git ou lancez les tests ; un agent peut annoncer une réussite sans rien avoir modifié.
+- **Validez les arguments des outils.** Rejetez un appel non conforme au schéma et renvoyez l\'erreur au modèle.
+- **Découpez les longs travaux.** Faites un commit après chaque sous-tâche : une mauvaise étape ne coûte alors qu\'un revert.
+- Pour choisir le modèle, voir [les meilleurs modèles locaux pour l\'appel d\'outils](/fr/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama avec Qwen3-Coder 30B et une fenêtre de contexte de 64K ou plus
+- Continue.dev Agent mode dans la même installation (n\'est plus maintenu)
+- Ce qui a changé depuis ces tests : versions et état des projets
+- **Plusieurs des outils testés ont changé en profondeur depuis nos tests de mai 2026, et aucun verdict n\'a été refait.** Vérifiez l\'état actuel avant d\'installer quoi que ce soit.
+- Extension reconstruite sur le Cline SDK (version 4) ; v4.1.28 du 26 novembre 2026
+- Noms d\'outils différents
+- A rejoint Cursor ; dépôt en lecture seule ; dernière version 2.0.0 (19 juin 2026)
+- Fonctionne, sans nouveaux correctifs
+- Le dépôt fournit désormais un agent de code en Rust dérivé d\'OpenAI Codex
+- Ce n\'est plus l\'outil Python testé
+- v1.0 (27 juillet 2026) a déplacé l\'API autogen classique vers AG2 Classic (maintenance)
+- Vérifiez le paquet de chaque tutoriel
+- Dépôt archivé ; Microsoft oriente les nouveaux utilisateurs vers Agent Framework
+- N\'y démarrez pas de nouveau projet
+- Dernière version v0.8.1 (avril 2024) ; dernier push en janvier 2026
+- Inactif depuis plus de 3 mois
+- Tous deux ont publié des versions en décembre 2026
+- **D\'autres frameworks d\'agents locaux, parfois plus récents :** Microsoft Agent Framework (Python et .NET, avec client Ollama), smolagents (agents qui agissent en écrivant du code), Pydantic AI (sorties typées), AgentScope (avec sandbox) et OpenJarvis de Stanford (agents personnels sur l\'appareil
+- **La fiabilité des appels d\'outils continuera de progresser.** Le passage de Llama 3 à Llama 3.3, de Qwen2.5 à Qwen3 et de Gemma 3 à Gemma 4 montre la même chose : l\'entraînement aux appels d\'outils est la passe de post-entraînement la moins coûteuse et la plus efficace. On peut s\'attendre à des
+- **Réserve honnête :** chacune de ces prévisions peut se révéler fausse. Les modèles à poids ouverts publiés depuis nos tests de mai 2026 pourraient changer l\'équation du coût de supervision, et les verdicts présentés ici n\'ont pas été refaits avec eux.
+- **Erreur 3 : une petite fenêtre de contexte pour du travail multi-fichiers.** Cline injecte le contenu complet des fichiers dans la conversation ; une tâche de 8 fichiers peut dépasser 32K tokens avant même le raisonnement. Augmentez la longueur de contexte (Ollama recommande au moins 64 000 tokens 
+- [Documentation LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — bibliothèque d\'orchestration, sémantique de machine d\'état, interruptions humaines dans la boucle.
+- [Référentiel OpenInterpreter GitHub](https://github.com/openinterpreter/openinterpreter) — agent d\'exécution de code, modes de sécurité, intégration de modèle local.
+- [Référentiel MetaGPT GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multi-agents, définitions de rôle, configuration du fournisseur local.
+- [Dépôt Continue](https://github.com/continuedev/continue) et [continue.dev](https://continue.dev) — avis de lecture seule, version finale 2.0.0, arrivée chez Cursor.
+- [Dépôt AutoGen](https://github.com/microsoft/autogen) — avis d\'archivage ; [versions AG2](https://github.com/ag2ai/ag2/releases) — v1.0 et séparation d\'AG2 Classic.
+- [Microsoft Agent Framework : Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — prise en charge des modèles locaux.
+- [Longueur de contexte d\'Ollama](https://docs.ollama.com/context-length) — valeurs par défaut selon la VRAM et recommandation de 64 000 tokens.
+- [EIA Electric Power Monthly, tableau 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen de l\'électricité aux États-Unis, septembre 2026.
+- C\'est le garde-fou propre à Cline contre le schéma d\'appels d\'outils en boucle mesuré dans cet article : l\'agent a appelé un outil, obtenu un résultat inutilisable, et répété le même appel (ou un équivalent) suffisamment de fois pour que Cline s\'arrête et demande une intervention humaine plutôt
+- Cline + Ollama est le choix par défaut pour les tâches de type codage (refontes, débogage, travail multi-fichiers). Associez-le à Qwen3-Coder 30B pour le travail quotidien et élargissez sa fenêtre de contexte, ou utilisez Llama 3.3 70B, quand une tâche dépasse 32K. Continue.dev Agent mode est l\'alt
+- La fiabilité des appels d\'outils continuera à monter — attendez-vous à ce que les modèles de classe 7B deviennent des outils de tool-calling fiables courant 2027. Les horizons du plan s\'allongeront de ~5 étapes fiables à 8–10. Les systèmes multi-agents n\'auront pas leur percée — les problèmes str
+- Puis-je exécuter un agent IA autonome entièrement en local et auto-hébergé ?
+- Oui. Un modèle servi par Ollama sur votre machine, associé à un harnais open source comme Cline (Apache-2.0), fait tourner la boucle de l\'agent en local. Définissez OLLAMA_NO_CLOUD=1 pour désactiver les fonctions cloud d\'Ollama. La récupération de pages web, les serveurs MCP et tout fournisseur d\
+- Comment les agents locaux gèrent-ils la mémoire et comment l\'évaluer ?
+- Trois couches sont courantes : la fenêtre de contexte, des fichiers du projet lus au début de la tâche et une couche de mémoire séparée comme Mem0 ou Letta. PromptQuorum n\'a pas testé ces couches. Évaluez sur vos propres tâches : l\'agent retrouve-t-il une décision d\'une session précédente, rempla
+- Comment exécuter sans danger le code généré par un agent local ?
+- Exécutez-le dans un conteneur ou une machine virtuelle jetable, avec seulement l\'espace de travail monté, sans secrets et sans réseau par défaut. Une microVM (par exemple Firecracker) ou gVisor isole plus fortement qu\'un conteneur ordinaire. Si l\'agent doit installer des dépendances, n\'autorisez
+- Un agent autonome local peut-il automatiser mon navigateur ?
+- En partie. Cline peut récupérer des pages web. Cliquer sur des sites et remplir des formulaires demande un agent de navigateur comme [Nanobrowser](/fr/power-local-llm/nanobrowser-review) ou la bibliothèque Browser Use ; aucun des deux ne faisait partie des tests ci-dessus. Une page web peut contenir
+- 6つのローカルAIエージェントスタックを30日間テストしました。2つは本番実務に適しています。3つは予想外に失敗します。1つは実質的に使用不可能です。以下は名前が付けられた失敗を伴う具体的な評決です。その後Continue.devは開発を終了しているため（最終版2.0.0）、新規導入はClineから始めることをおすすめします。
+- **プロジェクトの状況**: ContinueはCursorに合流し、continuedev/continueリポジトリは読み取り専用となり、積極的な保守は終了しました。最終版2.0.0（2026年6月19日）はApache 2.0のまま導入できますが、今後の不具合修正やセキュリティ修正は期待できません。新しく導入する場合はClineから始めてください。
+- **このテスト以降**: Open Interpreterのリポジトリは現在、OpenAI Codexから派生したRust製コーディングエージェントを配布しており、読み取り専用と作業フォルダー書き込みのサンドボックスモードがあります。以下の評価は以前のPython版コード実行ツールに関するものです。PromptQuorumは新しいエージェントをテストしていません。
+- ローカルエージェントの多段階タスクを安定させる方法
+- **誤りは積み重なります。各ステップの成功率が95%で失敗が独立だと仮定すると、5ステップの完走は約77%、10ステップでは約60%です。**長いプロンプトより、短いタスクと厳格な確認のほうが効果があります。
+- **コンテキスト長は自分で決めます。**Ollamaの既定値はVRAMで決まり、24 GiB未満は4K、24～48 GiBは32K、48 GiB以上は256Kです。エージェントやコーディングツールには64,000トークン以上が推奨されています。
+- **ループに上限を設けます。**同じツールが同じ引数で3回続けて呼ばれたら停止します。
+- **報告ではなく結果を確認します。**git diffを読むかテストを実行してください。エージェントは何も変えていなくても成功と報告することがあります。
+- **ツールの引数を検証します。**スキーマに合わない呼び出しは拒否し、エラーをモデルに返します。
+- **長い作業は分割します。**サブタスクごとにcommitすれば、誤ったステップはrevert一回で戻せます。
+- モデル選びは[ツール呼び出しに適したローカルモデル](/ja/power-local-llm/best-local-models-tool-calling-2026)を参照してください。
+- • **個人情報の処理**: エージェントが住所、社会保障番号、クレジットカード情報を処理する場合。GDPR、METIの指針、中国のデータセキュリティ法などの対象となる場合は、監査証跡が求められることがあります。具体的な要件は専門家に確認してください。
+- 3. **セキュリティと責任が不透明です**：規制環境（GDPR、METI、中国のデータセキュリティ法）では、エージェントの行動を証明可能な方法で監査することが求められる場合があります。現在のツールはその能力を持たないか、監視コストが禁止的に高い。
+- このテスト以降の変化：リリースとプロジェクトの状況
+- **上で扱ったツールのいくつかは2026年5月のテスト以降に大きく変わりました。評価はやり直していません。**インストール前に現在の状況を確認してください。
+- 拡張機能をCline SDKで再構築（バージョン4）。v4.1.28は2026年11月26日
+- Cursorに合流。リポジトリは読み取り専用。最終版2.0.0（2026年6月19日）
+- 現在のリポジトリはOpenAI Codexから派生したRust製コーディングエージェント
+- v1.0（2026年7月27日）で従来のautogen APIをAG2 Classic（保守モード）へ分離
+- リポジトリはアーカイブ。新規利用者にはAgent Frameworkを案内
+- 最新リリースはv0.8.1（2024年4月）。最後のpushは2026年1月
+- **その他の、または新しいローカルエージェント向けフレームワーク**には、Microsoft Agent Framework（Pythonと.NET、Ollamaクライアントあり）、smolagents（コードを書いて行動するエージェント）、Pydantic AI（型付き出力）、AgentScope（サンドボックス対応）、スタンフォードのOpenJarvis（端末上の個人エージェント）があります。PromptQuorumはいずれもテストしていません。
+- • **ツール呼び出し**: 2027年中には7Bクラスのモデルでも安定して呼び出せるようになり、必要なハードウェアが下がると予想します。
+- • **計画の長さ**: 安定して進められる約5ステップは8～10ステップへ伸びる見込みです。
+- • **マルチエージェント**: 引き継ぎ状態や役割のぶれという構造的な問題は残ると考えます。
+- • **留意点**: 2026年5月のテスト以降に公開された新しいオープンウェイトモデルで状況が変わる可能性があります。評価はやり直していません。
+- [Continueのリポジトリ](https://github.com/continuedev/continue)と[continue.dev](https://continue.dev)：読み取り専用の告知、最終版2.0.0、Cursorへの合流。
+- [AutoGenのリポジトリ](https://github.com/microsoft/autogen)：アーカイブの告知。[AG2のリリース](https://github.com/ag2ai/ag2/releases)：v1.0とAG2 Classicの分離。
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama)：ローカルモデル対応。
+- [Ollamaのコンテキスト長](https://docs.ollama.com/context-length)：VRAM別の既定値と64,000トークンの推奨。
+- これは、本記事で計測している「循環的なツール呼び出し」パターンに対する Cline 自身の安全機構です。エージェントがツールを呼び出し、使えない結果を得て、同じ（または同等の）呼び出しを一定回数繰り返したため、Cline が黙ってループし続ける代わりに停止し、人間の入力を求めた状態です。バグではなく、承認ゲートが設計どおりに機能している証拠です。対処法は、Cline に対してより狭い範囲の次の指示を与えること（元の広いタスクを繰り返すのではなく、対象のファイルや関数名を具体的に指定する）、またはローカルモデルのコンテキストウィンドウが残っているか確認することです（32K コンテキストのモデルは
+- まず、ハードウェアに載るモデルを決めてください。エージェント本体の負荷は小さく、必要なメモリはモデルとコンテキスト長で決まります。64,000トークン以上のコンテキストにはより多くのメモリが必要です。ollama psでGPUに収まっているか確認し、収まらない場合は小さなモデルを使い、タスクを短く分けてください。
+- 2026年にどんな新しいエージェント関連のリリースがありましたか？
+- 主なものは次のとおりです。ClineはSDKを基盤とする第4版になりました。AG2はv1.0（2026年7月）で従来のautogen APIをAG2 Classicに分離しました。MicrosoftのAutoGenはアーカイブされ、後継はAgent Frameworkです。ContinueはCursorに合流し、開発を終了しました。新機能よりも、自分のタスクで失敗の仕方を確認することが重要です。
+- AIエージェントを完全にローカル・セルフホストで動かせますか？
+- 動かせます。自分のマシンのOllamaで提供するモデルと、Cline（Apache-2.0）のようなオープンソースのツールを組み合わせれば、エージェントのループはローカルで実行されます。OLLAMA_NO_CLOUD=1でOllamaのクラウド機能を無効にできます。ただしWeb取得、MCPサーバー、追加したAPIプロバイダーはデータを外部に送る可能性があるため、有効にするツールは一つずつ確認してください。
+- ローカルエージェントの記憶はどう扱い、どう評価すればよいですか？
+- 一般的には三つの層があります。コンテキストウィンドウ、作業開始時に読み込むプロジェクト内のファイル、Mem0やLettaのような別の記憶レイヤーです。PromptQuorumはこれらのレイヤーをテストしていません。自分のタスクで評価してください。以前のセッションの決定を思い出せるか、古い情報を置き換えるか、記憶の有無で承認回数がどう変わるかを見ます。
+- ローカルエージェントが生成したコードを安全に実行するには？
+- 作業フォルダーだけをマウントし、秘密情報を置かず、ネットワークを既定で遮断した使い捨てのコンテナか仮想マシンで実行します。microVM（Firecrackerなど）やgVisorは通常のコンテナより強く隔離します。依存関係の導入が必要なら、パッケージミラーか許可リストだけを開けてください。リスクは下がりますが、なくなるわけではありません。
+- ローカルAIエージェントはブラウザーを自動操作できますか？
+- 部分的に可能です。ClineはWebページを取得できます。サイト上のクリックやフォーム入力には[Nanobrowser](/ja/power-local-llm/nanobrowser-review)やBrowser Useライブラリのようなブラウザーエージェントが必要で、どちらも上記テストの対象外です。Webページには隠れた指示（プロンプトインジェクション）が含まれることがあるため、送信は毎回承認し、銀行や管理者のアカウントには使わないでください。
+- ツール呼び出しの信頼性は向上し続け、2027年中には7Bクラスのモデルでも安定して呼び出せるようになると予想しています。多段階の計画も長くなるでしょう。一方、引き継ぎ状態や役割のぶれといったマルチエージェントの構造的な問題はモデルの規模では解決しにくく、実タスクでの無監督の自律は2027年も難しいと考えます。予測は外れる可能性があります。
+- **Im Mai 2026 landen zwei lokale Agent-Stacks echte Arbeit ohne ständiges Babysitting: Cline + Ollama und Continue.dev Agent mode. Beide sind scoped und führen ein Tool-Calling-Modell (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) in einem einzelnen Editor mit expliziten Approval Gates aus. Drei Stacks
+- Einige tun es, die meisten nicht. Die zwei zuverlässigen Stacks sind Cline + Ollama (autonomer Coding-Agent in VS Code mit Pro-Schritt-Approval) und Continue.dev Agent mode (leichterer Agent-Loop in der gleichen IDE). Beide erfolgreich, weil sie scoped sind — ein Editor, ein Modell, ein Approval Gat
+- Zuverlässige mehrstufige Läufe
+- Was sich seit den Tests geändert hat
+- **Ein Stack ist in unseren Tests unbrauchbar:** AutoGPT-local — Abhängigkeiten ließen sich nicht gegen Python 3.11/Ollama 0.3.x auflösen, die Planungsschleife driftete in allen 5 Evaluationsläufen in zirkuläre Tool Calls. Prüfe das GitHub-Repository auf aktuelle Aktivität, bevor du dauerhafte Schlüs
+- **Kosten:** 0 $ an API-Gebühren. Strom ist der einzige Grenzkostenfaktor: Beim durchschnittlichen US-Haushaltstarif von 18,17 Cent/kWh (EIA, September 2026) kostet eine Last von 350 W etwa 0,06 $ pro Stunde.
+- **Was es ist:** Cline ist eine VS-Code-Erweiterung, die den Editor zur Agenten-Oberfläche macht. Das Modell schlägt im Plan-Modus einen Plan vor, führt ihn im Act-Modus mit Werkzeugen zum Lesen, Suchen, Bearbeiten und Ausführen von Befehlen aus und bittet zwischen den Schritten um Freigabe, sofern d
+- **Wo es hakt:** Aufgaben jenseits von Code, die von Websites abhängen. Cline kann Webinhalte abrufen, für angemeldete Seiten oder E-Mail braucht es aber einen MCP-Server oder einen Browser-Agenten. Dann richten Sie mehrere Dinge ein, um zu erledigen, was ein kleineres, eng begrenztes Werkzeug direkt
+- **Token-Kosten:** hoch. Vollständige Dateiinhalte wandern beim Lesen in den Chatverlauf, ein Refactoring über 12 Dateien füllt ein 32K-Fenster daher schnell. Die 32K sind eine Einstellung, nicht die Grenze des Modells: Qwen3-Coder 30B unterstützt laut Ollama-Bibliothek bis zu 256K. Erhöhen Sie für a
+- Nutzen Sie Cline mit Qwen3-Coder 30B (Q4_K_M) für Programmieraufgaben. Bei Sitzungen mit mehr als 6 Dateien vergrößern Sie das Kontextfenster: Ollama empfiehlt für Agenten und Coding-Werkzeuge mindestens 64.000 Token, einstellbar über OLLAMA_CONTEXT_LENGTH. Mehr Kontext braucht mehr Speicher, prüfen
+- **Projektstatus:** Continue ist zu Cursor gewechselt, und das Repository continuedev/continue ist jetzt schreibgeschützt und wird nicht mehr aktiv gepflegt. Die letzte Version 2.0.0 (19. Juni 2026) lässt sich weiterhin unter Apache 2.0 installieren, Fehler- oder Sicherheitskorrekturen sind aber nich
+- **Token-Kosten:** deutlich niedriger als bei Cline, weil die Pläne kürzer sind und weniger Dateiinhalt in den Verlauf gelangt. Ein Modell mit 32K Kontext erledigt die meisten Aufgaben bequem.
+- **Seit diesem Test:** Das Open-Interpreter-Repository liefert jetzt einen in Rust geschriebenen Coding-Agenten, einen Fork von OpenAI Codex, mit Sandbox-Modi für reinen Lesezugriff und Schreibzugriff im Arbeitsbereich. Das Urteil oben beschreibt das frühere Python-Werkzeug zur Codeausführung. Prompt
+- **AutoGen/AG2 + Ollama:** Natives Tool-Calling mit Ollama wird seit Ollama 0.3.1 in der klassischen `autogen`-API unterstützt, die jetzt AG2 Classic heißt (`pip install autogen[ollama]`, Wartungsmodus). AG2 v1.0 (Juli 2026) ist eine andere API unter `import ag2`. Die Einrichtung war in unseren infor
+- **Zum aktuellen Bild:** Das Projekt als Ganzes ist sehr aktiv (die neueste Plattform-Version v0.12.3 stammt vom 9. Dezember 2026), die Aktivität konzentriert sich aber auf die gehostete AutoGPT Platform, nicht auf den hier bewerteten klassischen CLI-Agenten. Unsere vollständige [AutoGPT Review 2026]
+- So werden mehrstufige Läufe lokaler Agenten zuverlässiger
+- **Fehler summieren sich: Gelänge jeder Schritt zu 95 % und wären die Fehler unabhängig, käme ein Lauf mit 5 Schritten in etwa 77 % der Fälle durch, einer mit 10 Schritten in etwa 60 %.** Kurze Läufe und harte Prüfungen helfen mehr als längere Prompts.
+- **Kontextlänge bewusst festlegen.** Ollama wählt den Standard nach VRAM: 4K unter 24 GiB, 32K von 24 bis 48 GiB, 256K ab 48 GiB. Für Agenten und Coding-Werkzeuge empfiehlt es mindestens 64.000 Token.
+- **Schleifen begrenzen.** Brechen Sie ab, wenn dasselbe Werkzeug dreimal nacheinander mit denselben Argumenten aufgerufen wird.
+- **Wirkung prüfen, nicht die Behauptung.** Lesen Sie den git-Diff oder führen Sie die Tests aus; ein Agent kann Erfolg melden, ohne etwas geändert zu haben.
+- **Werkzeug-Argumente validieren.** Weisen Sie Aufrufe ab, die nicht zum Schema passen, und geben Sie den Fehler an das Modell zurück.
+- **Lange Aufgaben teilen.** Committen Sie nach jeder Teilaufgabe, dann kostet ein Fehlschritt nur einen Revert.
+- Zur Wahl des Modells siehe [die besten lokalen Modelle für Tool-Calling](/de/power-local-llm/best-local-models-tool-calling-2026).
+- Ich will einen lokalen Agenten für Coding (Refactoring, Debugging, mehrere Dateien) in VS Code
+- Cline + Ollama mit Qwen3-Coder 30B und einem Kontextfenster ab 64K
+- Ich nutze Continue.dev schon für Autocomplete und will einen leichten Agenten
+- Continue.dev Agent-Modus (wird nicht mehr gepflegt, für Neues: Cline)
+- Ich will einen Agenten, der Browser, Datenbank und Dateien nutzt
+- Cline + Ollama mit MCP-Servern (Dateisystem, sqlite, puppeteer)
+- Ich will eine lokale Code-Interpreter-REPL: schreiben, ausführen, wiederholen
+- OpenInterpreter, aber nie unbeaufsichtigt
+- Ich habe einen Produktionsablauf mit festen Werkzeugen und brauche Orchestrierung
+- LangGraph + Ollama mit echter Testsuite für den Graphen
+- Ich will ein Multi-Agenten-Framework für eine Pipeline mit festen Schritten
+- CrewAI Flows oder AG2 mit typisierten Schritten und Testsuite
+- Ich will unbeaufsichtigte Agenten, die über Nacht liefern
+- Abwarten. Die Stacks von 2026 leisten das nicht; nutzen Sie beaufsichtigte.
+- Ich will AutoGPT oder MetaGPT für echte Arbeit prüfen
+- Beide nicht unbeaufsichtigt nutzen: AutoGPT Classic erhält keine neuen Funktionen
+- Was sich seit diesen Tests geändert hat: Versionen und Projektstatus
+- **Mehrere getestete Werkzeuge haben sich seit unseren Tests vom Mai 2026 wesentlich verändert, und kein Urteil wurde wiederholt.** Prüfen Sie den aktuellen Stand, bevor Sie etwas installieren.
+- Erweiterung auf dem Cline SDK neu aufgebaut (Version 4); v4.1.28 vom 26. November 2026
+- Andere Werkzeugnamen als früher
+- Zu Cursor gewechselt; Repository schreibgeschützt; letzte Version 2.0.0 (19. Juni 2026)
+- Läuft, aber keine Korrekturen mehr
+- Repository liefert jetzt einen Rust-Coding-Agenten als Fork von OpenAI Codex
+- Nicht das getestete Python-Werkzeug
+- v1.0 (27. Juli 2026) verlegte die klassische autogen-API nach AG2 Classic (Wartungsmodus)
+- Paket im jeweiligen Tutorial prüfen
+- Repository archiviert; Microsoft verweist Neueinsteiger auf Agent Framework
+- Keine neuen Projekte damit beginnen
+- Letzte Version v0.8.1 (April 2024); letzter Push im Januar 2026
+- Seit mehr als 3 Monaten still
+- Beide haben im Dezember 2026 neue Versionen veröffentlicht
+- **Weitere oder neuere Frameworks für lokale Agenten** sind Microsoft Agent Framework (Python und .NET, mit Ollama-Client), smolagents (Agenten, die durch Code handeln), Pydantic AI (typisierte Ausgaben), AgentScope (mit Sandbox) und OpenJarvis aus Stanford (persönliche Agenten auf dem Gerät). Prompt
+- **Die Zuverlässigkeit von Tool-Calls wird weiter steigen.** Der Sprung von Llama 3 zu Llama 3.3, von Qwen2.5 zu Qwen3 und von Gemma 3 zu Gemma 4 zeigt dasselbe: Tool-Call-Training ist der günstigste und wirksamste Nachtrainingsschritt. Im Laufe von 2027 dürften 7B-Modelle Werkzeuge zuverlässig aufru
+- **Ehrlicher Vorbehalt:** Jede dieser Prognosen kann falsch sein. Offene Modelle, die nach unseren Tests vom Mai 2026 erschienen sind, könnten die Rechnung beim Überwachungsaufwand verändern; die Urteile hier wurden mit ihnen nicht wiederholt.
+- **Fehler 3: ein kleines Kontextfenster für Arbeit über mehrere Dateien.** Cline lädt vollständige Dateiinhalte in den Verlauf; eine Aufgabe mit 8 Dateien kann 32K Token verbrauchen, bevor das Modell überlegt. Erhöhen Sie die Kontextlänge (Ollama empfiehlt für Agenten mindestens 64.000 Token) und prü
+- [LangGraph Dokumentation](https://docs.langchain.com/oss/python/langgraph/overview) — Orchestrierungs-Library, State-Machine-Semantik, Human-in-the-Loop Interrupts.
+- [OpenInterpreter GitHub-Repository](https://github.com/openinterpreter/openinterpreter) — Code-Execution-Agent, Sicherheit-Modi, lokale Modell-Integration.
+- [MetaGPT GitHub-Repository](https://github.com/FoundationAgents/MetaGPT) — Multi-Agent-Framework, Rollendefinitionen, lokale Provider-Konfiguration.
+- [Continue-Repository](https://github.com/continuedev/continue) und [continue.dev](https://continue.dev): Schreibschutz-Hinweis, letzte Version 2.0.0, Wechsel zu Cursor.
+- [AutoGen-Repository](https://github.com/microsoft/autogen): Archivierungshinweis; [AG2-Releases](https://github.com/ag2ai/ag2/releases): v1.0 und Abspaltung von AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): Unterstützung lokaler Modelle.
+- [Ollama-Kontextlänge](https://docs.ollama.com/context-length): VRAM-abhängige Standardwerte und Empfehlung von 64.000 Token.
+- [EIA Electric Power Monthly, Tabelle 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): durchschnittlicher US-Haushaltsstrompreis, September 2026.
+- Das ist Clines eigene Schutzmaßnahme gegen das zirkuläre Tool-Call-Muster, das dieser Artikel misst: Der Agent hat ein Tool aufgerufen, ein unbrauchbares Ergebnis erhalten und denselben (oder einen gleichwertigen) Aufruf so oft wiederholt, dass Cline anhält und um menschliche Eingabe bittet, statt s
+- Cline + Ollama ist die Standardwahl für Code-formige Aufgaben (Refactors, Debugging, Multi-Datei-Arbeit). Koppeln mit Qwen3-Coder 30B für alltägliche Arbeit und vergrößern Sie sein Kontextfenster oder nutzen Sie Llama 3.3 70B, wenn eine Aufgabe mehr als 32K braucht. Continue.dev Agent mode ist die l
+- Tool-Call-Zuverlässigkeit wird weiter steigen — erwarten 7B-Klasse-Modelle, zuverlässige Tool-Caller im Laufe von 2027 zu werden. Plan-Horizonte werden sich von ~5 zuverlässigen Schritte zu 8–10 längern. Multi-Agent-Systeme werden nicht ihren Durchbruch haben — die strukturellen Probleme (Handoff-Zu
+- Kann ich einen KI-Agenten vollständig lokal und selbst gehostet betreiben?
+- Ja. Ein mit Ollama auf dem eigenen Rechner bereitgestelltes Modell plus ein Open-Source-Werkzeug wie Cline (Apache-2.0) führt die Agentenschleife lokal aus. Mit OLLAMA_NO_CLOUD=1 schalten Sie die Cloud-Funktionen von Ollama ab. Webabrufe, MCP-Server und hinzugefügte API-Anbieter können trotzdem Date
+- Wie gehen lokale Agenten mit Gedächtnis um und wie bewerte ich das?
+- Üblich sind drei Ebenen: das Kontextfenster, Projektdateien, die der Agent zu Beginn liest, und eine separate Speicherschicht wie Mem0 oder Letta. PromptQuorum hat diese Schichten nicht getestet. Bewerten Sie mit eigenen Aufgaben: Erinnert sich der Agent an eine Entscheidung aus einer früheren Sitzu
+- Wie führe ich von einem lokalen Agenten erzeugten Code sicher aus?
+- Führen Sie ihn in einem Wegwerf-Container oder einer virtuellen Maschine aus, nur mit dem Arbeitsverzeichnis, ohne Geheimnisse und standardmäßig ohne Netzwerk. Eine microVM (etwa Firecracker) oder gVisor isoliert stärker als ein normaler Container. Muss der Agent Abhängigkeiten installieren, erlaube
+- Kann ein lokaler KI-Agent meinen Browser automatisieren?
+- Teilweise. Cline kann Webseiten abrufen. Durch Websites zu klicken und Formulare auszufüllen erfordert einen Browser-Agenten wie [Nanobrowser](/de/power-local-llm/nanobrowser-review) oder die Bibliothek Browser Use; beide waren nicht Teil der Tests oben. Webseiten können versteckte Anweisungen entha
+- **在2026年5月，两个本地代理框架可靠地完成真实工作而无需持续监督：Cline + Ollama 和 Continue.dev Agent模式。两者都界限明确，在单个编辑器内运行Tool-calling模型，具有明确的批准门控。三个框架以令人惊讶的方式失败——LangGraph + Ollama（长期编排不稳定）、OpenInterpreter（过度执行shell命令）和MetaGPT本地（多代理角色扮演在两次交接后失效）。在我们2026年5月的评估中，一个框架的表现最差：AutoGPT-local——依赖与Python 3.11/Ollama 0.3.x发生冲突，规划循环在每次试运行中都
+- **完全开源：** Ollama（MIT）、Cline（Apache-2.0）、Continue.dev（Apache）、所有模型都是开放权重。
+- **关键限制：** 超出所设上下文窗口的内容模型无法处理（Qwen3-Coder 30B最高支持256K，32K只是一种设置）。实时网络数据需要借助网页抓取工具。30分钟以上的运行变得不可预测。
+- **项目状态：** Continue已并入Cursor，continuedev/continue仓库现为只读，不再积极维护。最终版本2.0.0（2026年6月19日）仍可按Apache 2.0安装，但不会再有错误或安全修复。新部署请从Cline开始。
+- **本次测试之后：** Open Interpreter仓库现在发布的是从OpenAI Codex分叉的Rust编程代理，提供只读和工作区可写两种沙箱模式。下文结论针对的是此前的Python代码执行工具。PromptQuorum未测试新代理。
+- **错误会累积：假设每一步成功率为95%且各步失败相互独立，5步任务完整成功约77%，10步约60%。**缩短任务、严格检查比加长提示词更有效。
+- **主动设置上下文长度。**Ollama按显存决定默认值：低于24 GiB为4K，24至48 GiB为32K，48 GiB及以上为256K。官方建议代理和编程工具至少使用64,000 token。
+- **限制循环。**同一工具以相同参数连续调用三次时停止运行。
+- **核对结果而不是说法。**查看git diff或运行测试；代理可能什么都没改却报告成功。
+- **校验工具参数。**拒绝不符合schema的调用，并把错误返回给模型。
+- **拆分长任务。**每个子任务后提交一次commit，出错时只需回退一步。
+- 模型选择请参见[适合工具调用的本地模型](/zh/power-local-llm/best-local-models-tool-calling-2026)。
+- • **个人信息处理：** 代理处理地址、社会保障号、信用卡时。在 GDPR 或中国数据相关法律适用的场景下，可能需要审计记录，具体要求请咨询法律专业人士。
+- 3. **安全和责任不透明：** 在监管环境（GDPR、METI、中国数据法）中，可能需要以可证明方式审计代理行为。现有工具缺乏这种能力或监督成本禁止性高。
+- **上文涉及的多个工具在2026年5月测试之后发生了明显变化，相关结论未重新测试。**安装前请先确认当前状态。
+- 扩展基于Cline SDK重建（第4版）；v4.1.28发布于2026年11月26日
+- 并入Cursor；仓库只读；最终版本2.0.0（2026年6月19日）
+- 仓库现在提供从OpenAI Codex分叉的Rust编程代理
+- v1.0（2026年7月27日）将经典autogen API移至AG2 Classic（维护模式）
+- 仓库已归档；Microsoft建议新用户使用Agent Framework
+- 最新版本v0.8.1（2024年4月）；最后一次推送在2026年1月
+- **其他或较新的本地代理框架**包括Microsoft Agent Framework（Python与.NET，提供Ollama客户端）、smolagents（通过编写代码执行动作）、Pydantic AI（类型化输出）、AgentScope（支持沙箱）以及斯坦福的OpenJarvis（设备端个人代理）。PromptQuorum未测试其中任何一个。
+- • **工具调用：** 预计2027年内7B级模型也能稳定调用工具，硬件门槛随之降低。
+- • **规划长度：** 目前约5步的可靠范围有望延长到8至10步。
+- • **多代理：** 交接状态和角色漂移等结构性问题预计依然存在。
+- • **注意：** 2026年5月测试之后发布的新开放权重模型可能改变结论，本文未重新测试。
+- 这是Cline自身针对本文测量的"循环工具调用"模式的保护机制：代理调用了一个工具，得到无法使用的结果，并重复相同（或等效）调用足够多次，导致Cline停止并请求人工输入，而不是静默循环。这不是bug——而是审批机制按设计运行。解决方法：给Cline一个更精确的下一步指令（明确指定文件或函数名，而不是重复原来宽泛的任务），或检查本地模型剩余的上下文窗口是否足够（32K上下文模型在流式传输完整文件时可能中途耗尽空间——多文件任务请调高上下文长度（至少64,000 token））。如果在同一文件上反复出现，模型可能在幻觉一个不存在的路径或符号——重新提示前请自己打开文件确认。
+- 《数据安全法》（2021）要求企业保护关键数据、防止数据非法出境。本地推理满足这些要求：数据保留在公司网络，无外部API调用。对于处理关键数据的企业，本地部署有助于减少数据外流，但单靠它并不等于合规；审计日志和权限控制也需要单独设计。是否符合法律要求请咨询法律专业人士。
+- 先确定硬件能装下哪个模型。代理框架本身开销很小，内存需求主要取决于模型和上下文长度；64,000 token以上的上下文需要更多内存。用ollama ps确认模型是否完全在GPU上，否则换更小的模型，并把任务拆短。
+- 主要变化如下：Cline升级为基于SDK的第4版；AG2 v1.0（2026年7月）将经典autogen API分离为AG2 Classic；Microsoft的AutoGen已归档，继任者是Agent Framework；Continue并入Cursor并停止开发。比新功能更重要的是用自己的任务检验它们会如何失败。
+- 可以。在自己的电脑上用Ollama提供模型，再配合Cline（Apache-2.0）这类开源工具，代理循环即在本地运行。设置OLLAMA_NO_CLOUD=1可关闭Ollama的云功能。但网页抓取、MCP服务器以及您添加的任何API提供商仍可能向外发送数据，请逐一检查启用的工具。
+- 常见有三层：上下文窗口、任务开始时读取的项目文件，以及Mem0或Letta等独立记忆层。PromptQuorum未测试这些记忆层。请用自己的任务评估：能否记起之前会话中的决定，是否会更新过时信息，有无记忆时分别需要多少次批准。
+- 在一次性容器或虚拟机中运行，只挂载工作目录，不放任何密钥，默认断网。microVM（如Firecracker）或gVisor的隔离强于普通容器。若代理需要安装依赖，只开放软件包镜像或白名单。这能降低风险，但无法完全消除。
+- 部分可以。Cline能抓取网页。要在网站上点击和填写表单，需要[Nanobrowser](/zh/power-local-llm/nanobrowser-review)或Browser Use库之类的浏览器代理，两者都不在上述测试范围内。网页可能藏有指令（提示注入），请逐次批准提交操作，不要让这类代理接触银行或管理员账户。
+- 工具调用的可靠性会继续提升，预计2027年内7B级模型也能稳定调用工具，可靠的规划步数也会变长。但交接状态、角色漂移等多代理结构性问题很难靠模型规模解决，真实任务上的无监督自主在2027年仍不太可能。这些预测可能出错。
+- **Em maio de 2026, dois stacks de agentes locais completam trabalho real sem babysitting constante: Cline + Ollama e Continue.dev no modo Agent. Ambos são delimitados e executam um modelo com tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de um único editor com portas de aprovação e
+- Alguns sim, a maioria não. Os dois stacks confiáveis são Cline + Ollama (agente de codificação autônomo dentro do VS Code com aprovação por passo) e Continue.dev no modo Agent (loop de agente mais leve no mesmo IDE). Ambos funcionam porque são delimitados — um editor, um modelo, uma porta de aprovaç
+- Tarefas de vários passos confiáveis
+- O que mudou desde os testes
+- **Um stack é inutilizável nos nossos testes:** AutoGPT-local — as dependências não se resolveram com Python 3.11/Ollama 0.3.x, o loop de planejamento derivou para chamadas circulares de ferramentas em todas as 5 execuções de avaliação. Consulte o repositório no GitHub para ver a atividade atual ante
+- **Custo:** US$ 0 em taxas de API. A eletricidade é o custo marginal: na tarifa residencial média dos EUA de 18,17 centavos/kWh (EIA, setembro de 2026), uma carga de 350 W custa cerca de US$ 0,06 por hora.
+- **O que é:** o Cline é uma extensão do VS Code que transforma o editor em uma superfície de agente. O modelo propõe um plano no modo Plan, executa no modo Act com ferramentas para ler, buscar, editar e rodar comandos, e pede aprovação entre os passos, a menos que as ferramentas estejam na allow-list
+- **Onde ele tropeça:** tarefas fora de código que dependem de sites. O Cline consegue buscar conteúdo web, mas trabalhar em páginas com login ou em e-mail exige um servidor MCP ou um agente de navegador, e aí você configura várias coisas para fazer o que uma ferramenta menor e delimitada faria direta
+- **Custo de tokens:** alto. O conteúdo completo dos arquivos entra na conversa conforme o agente os lê, então uma refatoração de 12 arquivos enche rápido uma janela de 32K. Os 32K são uma configuração, não o limite do modelo: o Qwen3-Coder 30B suporta até 256K na biblioteca do Ollama. Para trabalho n
+- Use o Cline com o Qwen3-Coder 30B (Q4_K_M) para código. Em sessões que tocam mais de 6 arquivos, amplie a janela de contexto: o Ollama recomenda pelo menos 64.000 tokens para agentes e ferramentas de código, ajustável com OLLAMA_CONTEXT_LENGTH. Mais contexto exige mais memória; confira com ollama ps
+- **Status do projeto:** o Continue passou a integrar o Cursor, e o repositório continuedev/continue agora é somente leitura e não é mais mantido ativamente. A versão final 2.0.0 (19 de junho de 2026) ainda pode ser instalada sob Apache 2.0, mas não espere mais correções de bugs ou de segurança. Para 
+- **Custo de tokens:** bem menor que o do Cline, porque os planos são mais curtos e menos conteúdo de arquivos entra na conversa. Um modelo com 32K de contexto conclui a maioria das tarefas com folga.
+- **Desde este teste:** o repositório do Open Interpreter agora entrega um agente de código em Rust, derivado do OpenAI Codex, com modos de sandbox somente leitura e de escrita no workspace. O veredicto acima descreve a ferramenta anterior de execução de código em Python. A PromptQuorum não testou o n
+- **AutoGen/AG2 + Ollama:** o tool-calling nativo com o Ollama é suportado desde o Ollama 0.3.1 na API clássica `autogen`, hoje chamada AG2 Classic (`pip install autogen[ollama]`, em modo de manutenção). O AG2 v1.0 (julho de 2026) é uma API diferente, em `import ag2`. A configuração foi mais confiável
+- **O panorama atual:** o projeto como um todo está muito ativo (a versão mais recente da plataforma, v0.12.3, é de 9 de dezembro de 2026), mas essa atividade se concentra no AutoGPT Platform hospedado, não no agente CLI clássico avaliado aqui. Veja nossa [análise completa do AutoGPT 2026](/pt/power-l
+- Como tornar mais confiáveis as tarefas de vários passos com agentes locais
+- **Os erros se acumulam: se cada passo desse certo 95% das vezes e as falhas fossem independentes, 5 passos terminariam bem em cerca de 77% das vezes e 10 passos em cerca de 60%.** Execuções curtas e verificações rígidas ajudam mais que prompts longos.
+- **Defina o tamanho do contexto de propósito.** O Ollama escolhe o padrão pela VRAM: 4K abaixo de 24 GiB, 32K de 24 a 48 GiB, 256K com 48 GiB ou mais. Ele recomenda pelo menos 64.000 tokens para agentes e ferramentas de código.
+- **Limite os loops.** Interrompa a execução quando a mesma ferramenta for chamada três vezes seguidas com os mesmos argumentos.
+- **Confira o efeito, não a afirmação.** Leia o diff do git ou rode os testes; um agente pode declarar sucesso sem ter mudado nada.
+- **Valide os argumentos das ferramentas.** Recuse a chamada que não siga o schema e devolva o erro ao modelo.
+- **Divida trabalhos longos.** Faça um commit após cada subtarefa, para que um passo ruim custe só um revert.
+- Para escolher o modelo, veja [os melhores modelos locais para tool calling](/pt/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama com Qwen3-Coder 30B e janela de contexto de 64K ou mais
+- Modo Agent do Continue.dev na mesma instalação (não é mais mantido)
+- O que mudou desde estes testes: versões e status dos projetos
+- **Várias das ferramentas testadas mudaram de forma relevante desde nossos testes de maio de 2026, e nenhum veredicto foi refeito.** Confira o status atual antes de instalar qualquer coisa.
+- Extensão reconstruída sobre o Cline SDK (versão 4); v4.1.28 de 26 de novembro de 2026
+- Nomes de ferramentas diferentes
+- Passou ao Cursor; repositório somente leitura; versão final 2.0.0 (19 de junho de 2026)
+- Funciona, mas sem novas correções
+- O repositório agora entrega um agente de código em Rust derivado do OpenAI Codex
+- Não é a ferramenta Python testada
+- v1.0 (27 de julho de 2026) moveu a API autogen clássica para o AG2 Classic (manutenção)
+- Veja qual pacote o tutorial usa
+- Repositório arquivado; a Microsoft indica o Agent Framework a novos usuários
+- Não comece projetos novos com ele
+- Última versão v0.8.1 (abril de 2024); último push em janeiro de 2026
+- Parado há mais de 3 meses
+- Ambos publicaram versões em dezembro de 2026
+- **Outros frameworks de agentes locais, alguns mais novos,** são Microsoft Agent Framework (Python e .NET, com cliente Ollama), smolagents (agentes que agem escrevendo código), Pydantic AI (saídas tipadas), AgentScope (com sandbox) e OpenJarvis, de Stanford (agentes pessoais no próprio dispositivo). 
+- **A confiabilidade das chamadas de ferramentas vai continuar subindo.** O salto do Llama 3 para o Llama 3.3, do Qwen2.5 para o Qwen3 e do Gemma 3 para o Gemma 4 aponta para a mesma coisa: o treinamento de tool-calling é a etapa de pós-treinamento mais barata e de maior impacto. Espere modelos de cla
+- **Ressalva honesta:** qualquer uma dessas previsões pode estar errada. Modelos de pesos abertos lançados depois dos nossos testes de maio de 2026 podem mudar a equação do custo de supervisão, e os veredictos daqui não foram refeitos com eles.
+- **Erro 3: janela de contexto pequena para trabalho com vários arquivos.** O Cline joga o conteúdo completo dos arquivos na conversa; uma tarefa de 8 arquivos pode estourar 32K tokens antes do raciocínio. Aumente o tamanho do contexto (o Ollama recomenda pelo menos 64.000 tokens para agentes) e confi
+- [Documentação do LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — biblioteca de orquestração, semântica de máquina de estados, interrupts de humano no loop.
+- [Repositório do OpenInterpreter no GitHub](https://github.com/openinterpreter/openinterpreter) — agente de execução de código, modos de segurança, integração de modelos locais.
+- [Repositório do MetaGPT no GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multiagente, definições de papéis, configuração de provedor local.
+- [Repositório do Continue](https://github.com/continuedev/continue) e [continue.dev](https://continue.dev): aviso de somente leitura, versão final 2.0.0, ida para o Cursor.
+- [Repositório do AutoGen](https://github.com/microsoft/autogen): aviso de arquivamento; [versões do AG2](https://github.com/ag2ai/ag2/releases): v1.0 e separação do AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): suporte a modelos locais.
+- [Tamanho de contexto no Ollama](https://docs.ollama.com/context-length): padrões por VRAM e recomendação de 64.000 tokens.
+- [EIA Electric Power Monthly, tabela 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): preço residencial médio de eletricidade nos EUA, setembro de 2026.
+- É a proteção própria do Cline contra o padrão de chamadas de ferramenta em loop que este artigo mede: o agente chamou uma ferramenta, recebeu um resultado que não conseguiu usar, e repetiu a mesma chamada (ou uma equivalente) vezes suficientes para o Cline parar e pedir intervenção humana em vez de 
+- Cline + Ollama é a escolha padrão para tarefas no formato de codificação (refatorações, depuração, trabalho multiarquivo). Combine-o com Qwen3-Coder 30B para trabalho do dia a dia e amplie a janela de contexto, ou use o Llama 3.3 70B, quando a tarefa precisar de mais de 32K. O modo Agent do Continue
+- A confiabilidade das chamadas de ferramentas vai continuar subindo — espere que modelos de classe 7B se tornem tool-callers confiáveis ao longo de 2027. Os horizontes de plano vão se alongar de ~5 passos confiáveis para 8–10. Os sistemas multiagente não terão seu grande avanço — os problemas estrutu
+- Posso rodar um agente de IA totalmente local e auto-hospedado?
+- Sim. Um modelo servido pelo Ollama na sua máquina, com um harness open source como o Cline (Apache-2.0), roda o ciclo do agente localmente. Defina OLLAMA_NO_CLOUD=1 para desligar os recursos em nuvem do Ollama. Busca de páginas, servidores MCP e qualquer provedor de API que você adicionar ainda pode
+- Como agentes locais lidam com memória e como avaliar isso?
+- São comuns três camadas: a janela de contexto, arquivos do projeto que o agente lê no início e uma camada de memória separada, como Mem0 ou Letta. A PromptQuorum não testou essas camadas. Avalie com suas próprias tarefas: o agente lembra uma decisão de uma sessão anterior, substitui fatos desatualiz
+- Como executar com segurança o código gerado por um agente local?
+- Execute em um contêiner ou máquina virtual descartável, com apenas o workspace montado, sem segredos e sem rede por padrão. Uma microVM (por exemplo, Firecracker) ou o gVisor isolam mais que um contêiner comum. Se o agente precisar instalar dependências, libere só um espelho de pacotes ou uma allow-
+- Um agente de IA local consegue automatizar meu navegador?
+- Em parte. O Cline consegue buscar páginas. Clicar em sites e preencher formulários exige um agente de navegador como o [Nanobrowser](/pt/power-local-llm/nanobrowser-review) ou a biblioteca Browser Use; nenhum dos dois fez parte dos testes acima. Páginas podem trazer instruções ocultas (injeção de pr
+- **في مايو 2026، يُتمّ اثنان من أطر عمل الوكلاء المحليين العمل الفعلي دون إشراف مستمر: Cline + Ollama وContinue.dev في وضع Agent. كلاهما محدود النطاق ويُشغّل نموذجاً بقدرة استدعاء الأدوات (Qwen3-Coder 30B وGLM-4.7 32B وGemma 4 27B) داخل محرر واحد مع بوابات موافقة صريحة. يفشل ثلاثة أطر عمل بطرق مفاجئة
+- بعضها نعم، وأغلبها لا. الإطاران الموثوقان هما Cline + Ollama (وكيل برمجة مستقل داخل VS Code مع موافقة لكل خطوة) وContinue.dev في وضع Agent (حلقة وكيل أخف في البيئة ذاتها). يعملان لأنهما محدودا النطاق — محرر واحد، نموذج واحد، بوابة موافقة واحدة — لا لأن التقنية الأساسية باتت وافية أخيراً للاستقلالية 
+- موثوقية المهام متعددة الخطوات
+- ما الذي تغيّر بعد الاختبارات
+- **إطار عمل واحد عديم الفائدة في اختباراتنا:** AutoGPT المحلي — لم تُحلّ الاعتماديات مع Python 3.11/Ollama 0.3.x، وانجرفت حلقة التخطيط نحو استدعاءات أدوات دائرية في جميع عمليات التقييم الخمس. راجع مستودع GitHub لمعرفة النشاط الحالي قبل استخلاص استنتاجات دائمة.
+- **التكلفة:** لا رسوم لواجهة برمجية. الكهرباء هي التكلفة الإضافية: بمتوسط التعرفة المنزلية في الولايات المتحدة 18.17 سنتاً لكل kWh (EIA، سبتمبر 2026)، يكلّف حمل بقدرة 350W نحو 0.06 دولار في الساعة.
+- **ما هو:** Cline امتداد لـVS Code يحوّل المحرر إلى سطح عمل للوكيل. يقترح النموذج خطة في وضع Plan، وينفّذها في وضع Act بأدوات للقراءة والبحث والتحرير وتشغيل الأوامر، ويطلب الموافقة بين الخطوات ما لم تكن الأدوات في قائمة السماح. منذ الإصدار 4 يعمل الامتداد على Cline SDK، لذا تختلف أسماء الأدوات عن الأ
+- **أين يتعثر:** المهام غير البرمجية المعتمدة على مواقع الويب. يستطيع Cline جلب محتوى الويب، لكن العمل على صفحات تتطلب تسجيل الدخول أو على البريد يحتاج خادم MCP أو وكيل متصفح، وعندها تُعدّ عدة أشياء لإنجاز ما تنجزه مباشرةً أداة أصغر وأكثر تحديداً.
+- **تكلفة الرموز:** مرتفعة. يدخل محتوى الملفات كاملاً إلى المحادثة كلما قرأها الوكيل، فتمتلئ نافذة 32K سريعاً عند إعادة هيكلة 12 ملفاً. رقم 32K إعداد وليس حدّ النموذج: يدعم Qwen3-Coder 30B حتى 256K في مكتبة Ollama. للأعمال غير البسيطة ارفع طول السياق إن سمحت الذاكرة.
+- شغّل Cline مع Qwen3-Coder 30B (Q4_K_M) لمهام البرمجة. في الجلسات التي تمس أكثر من 6 ملفات وسّع نافذة السياق: يوصي Ollama بما لا يقل عن 64,000 رمز للوكلاء وأدوات البرمجة، ويُضبط عبر OLLAMA_CONTEXT_LENGTH. السياق الأكبر يحتاج ذاكرة أكثر، فتحقّق باستخدام ollama ps.
+- **حالة المشروع:** انضم Continue إلى Cursor، وأصبح مستودع continuedev/continue للقراءة فقط ولم يعد يُصان بنشاط. ما زال الإصدار الأخير 2.0.0 (19 يونيو 2026) قابلاً للتثبيت برخصة Apache 2.0، لكن لا تنتظر إصلاحات أخطاء أو أمان بعد الآن. للتثبيت الجديد ابدأ بـCline.
+- **تكلفة الرموز:** أقل بوضوح من Cline لأن الخطط أقصر ويدخل المحادثة محتوى ملفات أقل. يُكمل نموذج بسياق 32K معظم المهام بارتياح.
+- **بعد هذا الاختبار:** يقدّم مستودع Open Interpreter الآن وكيل برمجة مكتوباً بلغة Rust ومتفرعاً من OpenAI Codex، مع وضعَي عزل: القراءة فقط والكتابة داخل مساحة العمل. الحكم أعلاه يخص الأداة السابقة لتنفيذ الشيفرة بلغة Python. لم تختبر PromptQuorum الوكيل الجديد.
+- **AutoGen/AG2 + Ollama:** استدعاء الأدوات الأصلي مع Ollama مدعوم منذ Ollama 0.3.1 في واجهة `autogen` الكلاسيكية المسماة الآن AG2 Classic (`pip install autogen[ollama]`، في وضع الصيانة). أما AG2 v1.0 (يوليو 2026) فواجهة مختلفة تحت `import ag2`. كان الإعداد أكثر موثوقية من CrewAI في اختباراتنا غير الر
+- **الصورة الراهنة:** المشروع ككل نشط جداً (أحدث إصدار للمنصة v0.12.3 بتاريخ 9 ديسمبر 2026)، لكن النشاط يتركز في AutoGPT Platform المستضافة لا في وكيل سطر الأوامر الكلاسيكي المُقيَّم هنا. راجع [مراجعتنا الكاملة لـ AutoGPT 2026](/ar/power-local-llm/autogpt-local-review) حول الانقسام بين الكلاسيكي وPlat
+- كيف تجعل مهام الوكيل المحلي متعددة الخطوات أكثر موثوقية
+- **الأخطاء تتراكم: لو نجحت كل خطوة بنسبة 95% وكانت الإخفاقات مستقلة، لاكتملت مهمة من 5 خطوات بنحو 77% من المرات، ومن 10 خطوات بنحو 60%.** المهام القصيرة والفحوص الصارمة أنفع من المطالبات الأطول.
+- **اضبط طول السياق بنفسك.** يختار Ollama القيمة الافتراضية حسب VRAM: ‏4K دون 24 GiB، و32K من 24 إلى 48 GiB، و256K من 48 GiB فأكثر. ويوصي بما لا يقل عن 64,000 رمز للوكلاء وأدوات البرمجة.
+- **ضع حداً للتكرار.** أوقف التنفيذ عند استدعاء الأداة نفسها بالمعاملات نفسها ثلاث مرات متتالية.
+- **تحقّق من الأثر لا من الادعاء.** اقرأ diff في git أو شغّل الاختبارات؛ فقد يعلن الوكيل النجاح دون أن يغيّر شيئاً.
+- **تحقّق من معاملات الأدوات.** ارفض الاستدعاء المخالف للمخطط وأعد الخطأ إلى النموذج.
+- **قسّم الأعمال الطويلة.** نفّذ commit بعد كل مهمة فرعية، فلا تكلّف الخطوة الخاطئة سوى revert واحد.
+- لاختيار النموذج راجع [أفضل النماذج المحلية لاستدعاء الأدوات](/ar/power-local-llm/best-local-models-tool-calling-2026).
+- Cline + Ollama مع Qwen3-Coder 30B ونافذة سياق 64K أو أكثر
+- وضع Agent في Continue.dev في نفس التثبيت (لم يعد يُصان)
+- ما الذي تغيّر بعد هذه الاختبارات: الإصدارات وحالة المشاريع
+- **تغيّرت عدة أدوات اختُبرت أعلاه تغيّراً جوهرياً بعد اختباراتنا في مايو 2026، ولم يُعد أي حكم.** تحقّق من الحالة الراهنة قبل تثبيت أي شيء.
+- أعيد بناء الامتداد على Cline SDK (الإصدار 4)؛ v4.1.28 بتاريخ 26 نوفمبر 2026
+- انضم إلى Cursor؛ المستودع للقراءة فقط؛ الإصدار الأخير 2.0.0 (19 يونيو 2026)
+- يعمل لكن بلا إصلاحات جديدة
+- يقدّم المستودع الآن وكيل برمجة بلغة Rust متفرعاً من OpenAI Codex
+- ليس أداة Python التي اختبرناها
+- v1.0 (27 يوليو 2026) نقل واجهة autogen الكلاسيكية إلى AG2 Classic (صيانة)
+- تحقّق من الحزمة في كل شرح
+- المستودع مؤرشف؛ وتوجّه Microsoft المستخدمين الجدد إلى Agent Framework
+- آخر إصدار v0.8.1 (أبريل 2024)؛ آخر دفع للمستودع في يناير 2026
+- أصدر كلاهما نسخاً في ديسمبر 2026
+- **من أطر الوكلاء المحلية الأخرى أو الأحدث:** Microsoft Agent Framework (Python و.NET مع عميل Ollama)، وsmolagents (وكلاء يتصرفون بكتابة الشيفرة)، وPydantic AI (مخرجات محددة الأنواع)، وAgentScope (مع بيئة معزولة)، وOpenJarvis من Stanford (وكلاء شخصيون على الجهاز). لم تختبر PromptQuorum أياً منها.
+- **موثوقية استدعاء الأدوات ستواصل الارتفاع.** القفزة من Llama 3 إلى Llama 3.3 ومن Qwen2.5 إلى Qwen3 ومن Gemma 3 إلى Gemma 4 تشير إلى الأمر نفسه: التدريب على استدعاء الأدوات هو أرخص خطوة تدريب لاحق وأكثرها تأثيراً. نتوقع خلال 2027 أن تصبح نماذج فئة 7B موثوقة في استدعاء الأدوات، ما يخفض متطلبات الأجهزة
+- **تحفّظ صريح:** قد يكون أي من هذه التوقعات خاطئاً. النماذج ذات الأوزان المفتوحة الصادرة بعد اختباراتنا في مايو 2026 قد تغيّر معادلة تكلفة الإشراف، ولم تُعد الأحكام الواردة هنا باستخدامها.
+- **الخطأ الثالث: نافذة سياق صغيرة لعمل متعدد الملفات.** يضخ Cline محتوى الملفات كاملاً في المحادثة؛ وقد تتجاوز مهمة من 8 ملفات 32K رمز قبل التفكير. ارفع طول السياق (يوصي Ollama بما لا يقل عن 64,000 رمز للوكلاء) وتأكد عبر ollama ps من أن النموذج ما زال يتسع في ذاكرة GPU.
+- [وثائق LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — مكتبة التنسيق، ودلالات آلة الحالات، ومقاطعات البشر في الحلقة.
+- [مستودع OpenInterpreter على GitHub](https://github.com/openinterpreter/openinterpreter) — وكيل تنفيذ الكود، وأوضاع الأمان، وتكامل النماذج المحلية.
+- [مستودع MetaGPT على GitHub](https://github.com/FoundationAgents/MetaGPT) — إطار متعدد الوكلاء، وتعريفات الأدوار، وإعداد المزوّد المحلي.
+- [مستودع Continue](https://github.com/continuedev/continue) و[continue.dev](https://continue.dev) — إشعار القراءة فقط، الإصدار الأخير 2.0.0، الانضمام إلى Cursor.
+- [مستودع AutoGen](https://github.com/microsoft/autogen) — إشعار الأرشفة؛ [إصدارات AG2](https://github.com/ag2ai/ag2/releases) — v1.0 وفصل AG2 Classic.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — دعم النماذج المحلية.
+- [طول السياق في Ollama](https://docs.ollama.com/context-length) — القيم الافتراضية حسب VRAM وتوصية 64,000 رمز.
+- [EIA Electric Power Monthly، الجدول 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط سعر الكهرباء المنزلية في الولايات المتحدة، سبتمبر 2026.
+- هذه آلية حماية خاصة بـ Cline ضد نمط استدعاءات الأدوات الدائرية الذي يقيسه هذا المقال: استدعى الوكيل أداةً، وحصل على نتيجة لم يستطع استخدامها، وكرر نفس الاستدعاء (أو ما يعادله) عدداً كافياً من المرات حتى توقف Cline وطلب تدخلاً بشرياً بدلاً من الاستمرار في الحلقة بصمت. هذا ليس خطأً برمجياً — بل بوابة 
+- Cline + Ollama هو الاختيار الافتراضي لمهام ذات طابع برمجي (إعادة هيكلة، وتصحيح أخطاء، وعمل متعدد الملفات). اجمعه مع Qwen3-Coder 30B للعمل اليومي ووسّع نافذة سياقه، أو استخدم Llama 3.3 70B، حين تحتاج المهمة أكثر من 32K. وضع Agent في Continue.dev هو البديل الأخف للمهام ذات الملف أو الملفين. كلاهما محد
+- موثوقية استدعاء الأدوات ستواصل الارتفاع — تتوقع أن تصبح نماذج فئة 7B أدوات استدعاء موثوقة خلال 2027. آفاق الخطط ستمتد من ~5 خطوات موثوقة إلى 8–10. الأنظمة متعددة الوكلاء لن تحقق اختراقها الكبير — المشاكل البنيوية (حالة النقل وانجراف الشخصية والعمل المكرر) ليست مسألة مقياس نموذج. الاستقلالية دون إشرا
+- هل يمكنني تشغيل وكيل ذكاء اصطناعي محلياً بالكامل وباستضافة ذاتية؟
+- نعم. نموذج يقدّمه Ollama على جهازك مع أداة مفتوحة المصدر مثل Cline (رخصة Apache-2.0) يشغّل حلقة الوكيل محلياً. اضبط OLLAMA_NO_CLOUD=1 لإيقاف ميزات Ollama السحابية. لكن جلب صفحات الويب وخوادم MCP وأي مزوّد واجهة برمجية تضيفه قد ترسل البيانات إلى الخارج، فراجع كل أداة تفعّلها.
+- كيف يتعامل الوكلاء المحليون مع الذاكرة وكيف أقيّمها؟
+- الشائع ثلاث طبقات: نافذة السياق، وملفات في المشروع يقرأها الوكيل في بداية المهمة، وطبقة ذاكرة منفصلة مثل Mem0 أو Letta. لم تختبر PromptQuorum هذه الطبقات. قيّمها بمهامك: هل يتذكر الوكيل قراراً من جلسة سابقة؟ وهل يستبدل المعلومات القديمة؟ وكم موافقة تحتاج المهمة مع الذاكرة ودونها؟
+- كيف أشغّل بأمان الشيفرة التي يولّدها وكيل محلي؟
+- شغّلها في حاوية أو آلة افتراضية مؤقتة، مع تركيب مساحة العمل فقط، ودون أسرار، ودون شبكة افتراضياً. توفّر microVM (مثل Firecracker) أو gVisor عزلاً أقوى من الحاوية العادية. وإن احتاج الوكيل إلى تثبيت اعتماديات فاسمح بمرآة حزم أو قائمة سماح فقط. هذا يقلل الخطر ولا يزيله.
+- هل يستطيع وكيل ذكاء اصطناعي محلي أتمتة متصفحي؟
+- جزئياً. يستطيع Cline جلب صفحات الويب. أما النقر داخل المواقع وملء النماذج فيحتاج وكيل متصفح مثل [Nanobrowser](/ar/power-local-llm/nanobrowser-review) أو مكتبة Browser Use؛ ولم يكن أي منهما ضمن الاختبارات أعلاه. قد تحمل صفحات الويب تعليمات مخفية (حقن المطالبات)، لذا وافق على كل إرسال وأبعد هذه الوكلا
+- **2026년 5월 기준, 두 가지 로컬 에이전트 스택이 지속적인 감독 없이 실제 작업을 완수합니다: Cline + Ollama와 Continue.dev Agent 모드입니다. 두 스택 모두 범위가 제한되어 있고, 하나의 에디터 내에서 명시적인 승인 게이트를 통해 tool-calling 모델(Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B)을 실행합니다. 세 가지 스택은 놀라운 방식으로 실패합니다. LangGraph + Ollama(오케스트레이션이 긴 계획 범위에서 취약함), OpenInterpreter(
+- 일부는 그렇고 대부분은 그렇지 않습니다. 두 가지 신뢰할 수 있는 스택은 Cline + Ollama(VS Code에서 단계별 승인을 갖춘 자율 코딩 에이전트)와 Continue.dev Agent 모드(동일 IDE에서의 더 가벼운 에이전트 루프)입니다. 두 스택 모두 제한된 범위 덕분에 작동합니다. 하나의 에디터, 하나의 모델, 하나의 승인 게이트이지, 기반 기술이 마침내 무감독 자율성에 충분할 만큼 발전했기 때문이 아닙니다. "완전 자율"로 제시된 프레임워크(AutoGPT-local, MetaGPT, 맞춤형 LangGraph 오케스
+- **당사 테스트에서 하나의 스택은 사용 불가였습니다:** AutoGPT-local — 의존성이 Python 3.11/Ollama 0.3.x에서 해결되지 않았고, 5회 평가 실행 모두에서 계획 루프가 순환 tool 호출로 표류했습니다. 영구적인 결론을 내리기 전에 GitHub 저장소에서 현재 활동을 확인하십시오.
+- **비용:** API 수수료는 0입니다. 추가 비용은 전기료뿐입니다. 미국 평균 주거용 요금 kWh당 18.17센트(EIA, 2026년 9월) 기준으로 350W 부하는 시간당 약 $0.06입니다.
+- **무엇인가:** Cline은 에디터를 에이전트 작업 공간으로 바꾸는 VS Code 확장 프로그램입니다. 모델은 Plan 모드에서 계획을 제안하고, Act 모드에서 읽기·검색·편집·명령 실행 도구로 실행하며, 도구가 허용 목록에 없으면 단계 사이에 승인을 요청합니다. 버전 4부터 확장 프로그램은 Cline SDK에서 동작하므로 도구 이름이 이전 가이드와 다릅니다(read_files, search_codebase, editor, apply_patch, run_commands).
+- **어려움을 겪는 곳:** 웹사이트에 의존하는 비코딩 작업입니다. Cline은 웹 콘텐츠를 가져올 수 있지만, 로그인이 필요한 페이지나 메일 작업에는 MCP 서버나 브라우저 에이전트가 필요합니다. 그러면 더 작고 범위가 좁은 도구가 바로 할 일을 위해 여러 가지를 설정하게 됩니다.
+- **토큰 비용:** 높습니다. 에이전트가 파일을 읽을 때 전체 내용이 대화에 들어가므로 12개 파일 리팩터링은 32K 창을 금방 채웁니다. 32K는 설정값이지 모델의 한계가 아닙니다. Ollama 라이브러리에 따르면 Qwen3-Coder 30B는 최대 256K를 지원합니다. 간단하지 않은 작업에는 메모리가 허용하는 한 context 길이를 늘리십시오.
+- 코딩 작업에는 Qwen3-Coder 30B(Q4_K_M)로 Cline을 실행하십시오. 6개가 넘는 파일을 건드리는 세션에서는 context 창을 늘리십시오. Ollama는 에이전트와 코딩 도구에 최소 64,000 토큰을 권장하며 OLLAMA_CONTEXT_LENGTH로 설정합니다. context가 커지면 메모리가 더 필요하므로 ollama ps로 확인하십시오.
+- **프로젝트 상태:** Continue는 Cursor에 합류했으며, continuedev/continue 저장소는 이제 읽기 전용이고 더 이상 적극적으로 유지 관리되지 않습니다. 마지막 2.0.0 릴리스(2026년 6월 19일)는 Apache 2.0으로 계속 설치할 수 있지만 버그·보안 수정은 더 기대하기 어렵습니다. 새로 설치한다면 Cline으로 시작하십시오.
+- **토큰 비용:** 계획이 짧고 대화에 들어가는 파일 내용이 적어 Cline보다 눈에 띄게 낮습니다. 32K context 모델로 대부분의 작업을 여유 있게 마칩니다.
+- **이 테스트 이후:** Open Interpreter 저장소는 이제 OpenAI Codex에서 포크한 Rust 코딩 에이전트를 제공하며, 읽기 전용과 작업 공간 쓰기 샌드박스 모드가 있습니다. 위 평가는 이전의 Python 코드 실행 도구에 관한 것입니다. PromptQuorum은 새 에이전트를 테스트하지 않았습니다.
+- **AutoGen/AG2 + Ollama:** Ollama 네이티브 tool-calling은 클래식 `autogen` API에서 Ollama 0.3.1부터 지원되며, 이 API는 이제 AG2 Classic이라고 부릅니다(`pip install autogen[ollama]`, 유지보수 모드). AG2 v1.0(2026년 7월)은 `import ag2`를 쓰는 다른 API입니다. 저희의 비공식 테스트에서는 CrewAI보다 설정이 안정적이었습니다(구성 요소가 적고 클라이언트 클래스가 하나, `api_type="ollama"`). 그러나 
+- **현재 상황:** 프로젝트 전체는 매우 활발하지만(최신 플랫폼 릴리스 v0.12.3은 2026년 12월 9일), 활동은 호스팅형 AutoGPT Platform에 집중되어 있고 여기서 평가한 클래식 CLI 에이전트가 아닙니다. 클래식과 Platform의 구분, MIT/Polyform 라이선스 차이, 클래식 AutoGPT를 Ollama에 연결하는 방법은 [AutoGPT 리뷰 2026](/ko/power-local-llm/autogpt-local-review)을 참고하십시오.
+- 여러 단계의 로컬 에이전트 작업을 더 안정적으로 만드는 방법
+- **오류는 누적됩니다. 각 단계의 성공률이 95%이고 실패가 서로 독립이라면 5단계 작업은 약 77%, 10단계는 약 60%만 끝까지 성공합니다.** 긴 프롬프트보다 짧은 작업과 엄격한 확인이 더 효과적입니다.
+- **context 길이를 직접 정하십시오.** Ollama의 기본값은 VRAM에 따라 정해집니다. 24 GiB 미만은 4K, 24~48 GiB는 32K, 48 GiB 이상은 256K입니다. 에이전트와 코딩 도구에는 최소 64,000 토큰을 권장합니다.
+- **반복을 제한하십시오.** 같은 도구가 같은 인수로 세 번 연속 호출되면 실행을 중단하십시오.
+- **주장이 아니라 결과를 확인하십시오.** git diff를 읽거나 테스트를 실행하십시오. 에이전트는 아무것도 바꾸지 않고도 성공했다고 보고할 수 있습니다.
+- **도구 인수를 검증하십시오.** 스키마에 맞지 않는 호출은 거부하고 오류를 모델에 돌려주십시오.
+- **긴 작업은 나누십시오.** 하위 작업마다 commit하면 잘못된 단계는 revert 한 번으로 되돌릴 수 있습니다.
+- 모델 선택은 [tool calling에 좋은 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026)을 참고하십시오.
+- Qwen3-Coder 30B와 64K 이상의 context 창을 사용하는 Cline + Ollama
+- 동일한 설치에서 Continue.dev Agent 모드 (유지 관리 종료)
+- 테스트 이후 달라진 점: 릴리스와 프로젝트 상태
+- **위에서 테스트한 도구 가운데 여러 개가 2026년 5월 테스트 이후 크게 달라졌으며, 어떤 평가도 다시 실행하지 않았습니다.** 설치하기 전에 현재 상태를 확인하십시오.
+- 확장 프로그램을 Cline SDK 기반으로 재구축(버전 4); v4.1.28은 2026년 11월 26일
+- Cursor에 합류; 저장소 읽기 전용; 마지막 릴리스 2.0.0(2026년 6월 19일)
+- 저장소가 이제 OpenAI Codex에서 포크한 Rust 코딩 에이전트를 제공
+- v1.0(2026년 7월 27일)에서 클래식 autogen API를 AG2 Classic으로 이전(유지보수)
+- 저장소 보관 처리; Microsoft는 신규 사용자에게 Agent Framework를 안내
+- 마지막 릴리스 v0.8.1(2024년 4월); 마지막 push는 2026년 1월
+- **그 밖의 또는 더 새로운 로컬 에이전트 프레임워크**로는 Microsoft Agent Framework(Python·.NET, Ollama 클라이언트 제공), smolagents(코드를 작성해 행동하는 에이전트), Pydantic AI(타입 지정 출력), AgentScope(샌드박스 지원), Stanford의 OpenJarvis(기기 내 개인 에이전트)가 있습니다. PromptQuorum은 이들을 테스트하지 않았습니다.
+- **Tool 호출 신뢰성은 계속 높아질 것입니다.** Llama 3에서 Llama 3.3, Qwen2.5에서 Qwen3, Gemma 3에서 Gemma 4로의 발전은 같은 방향을 가리킵니다. tool-calling 훈련은 가장 저렴하고 효과가 큰 사후 훈련 단계입니다. 2027년 중에는 7B급 모델도 도구를 안정적으로 호출해 에이전트에 필요한 하드웨어 기준이 크게 낮아질 것으로 예상합니다.
+- **솔직한 단서:** 이 예측은 틀릴 수 있습니다. 2026년 5월 테스트 이후 공개된 오픈 웨이트 모델이 감독 비용의 계산을 바꿀 수 있으며, 여기의 평가는 해당 모델로 다시 실행하지 않았습니다.
+- **실수 3: 여러 파일 작업에 작은 context 창 사용.** Cline은 전체 파일 내용을 대화에 넣기 때문에 8개 파일 작업은 추론 전에 32K 토큰을 넘길 수 있습니다. context 길이를 늘리고(Ollama는 에이전트에 최소 64,000 토큰 권장) 모델이 여전히 GPU 메모리에 들어가는지 ollama ps로 확인하십시오.
+- [LangGraph 문서](https://docs.langchain.com/oss/python/langgraph/overview) — 오케스트레이션 라이브러리, 상태 머신 시맨틱, 인간-루프 중단.
+- [OpenInterpreter GitHub 리포지터리](https://github.com/openinterpreter/openinterpreter) — 코드 실행 에이전트, 보안 모드, 로컬 모델 통합.
+- [MetaGPT GitHub 리포지터리](https://github.com/FoundationAgents/MetaGPT) — 멀티에이전트 프레임워크, 역할 정의, 로컬 제공자 설정.
+- [Continue 저장소](https://github.com/continuedev/continue)와 [continue.dev](https://continue.dev) — 읽기 전용 안내, 마지막 2.0.0 릴리스, Cursor 합류.
+- [AutoGen 저장소](https://github.com/microsoft/autogen) — 보관 안내; [AG2 릴리스](https://github.com/ag2ai/ag2/releases) — v1.0과 AG2 Classic 분리.
+- [Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — 로컬 모델 지원.
+- [Ollama context 길이](https://docs.ollama.com/context-length) — VRAM별 기본값과 64,000 토큰 권장.
+- [EIA Electric Power Monthly, 표 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 미국 평균 주거용 전기 요금, 2026년 9월.
+- 이 문서가 측정하는 순환 도구 호출 패턴에 대한 Cline 자체의 안전장치입니다. 에이전트가 도구를 호출했지만 사용할 수 없는 결과를 받았고, 동일한(또는 동등한) 호출을 충분히 여러 번 반복하여 Cline이 조용히 계속 반복하는 대신 멈추고 사람의 입력을 요청한 상태입니다. 버그가 아니라 승인 게이트가 설계대로 작동하는 것입니다. 해결하려면 Cline에게 더 좁은 범위의 다음 지시를 내리십시오(원래의 광범위한 작업을 반복하는 대신 정확한 파일이나 함수 이름을 지정하십시오). 또는 로컬 모델에 남은 컨텍스트 윈도우가 충분한지 확인하
+- Cline + Ollama는 코딩 유형 작업(리팩터링, 디버깅, 다중 파일 작업)의 기본 선택입니다. 일상 작업에는 Qwen3-Coder 30B, 32K를 넘는 작업에는 context 창을 늘리거나 Llama 3.3 70B를 사용하십시오. Continue.dev Agent 모드는 1–2개 파일 작업을 위한 더 가벼운 대안입니다. 두 스택 모두 범위가 제한되고 명시적인 승인 게이트와 함께 에디터 안에서 실행됩니다. Continue.dev는 더 이상 유지 관리되지 않으므로(마지막 버전 2.0.0) 새로 설치할 때는 Cline을 권합니다
+- Tool 호출 신뢰성이 계속 증가할 것입니다. 7B 클래스 모델이 2027년 중에 신뢰할 수 있는 tool-caller가 될 가능성이 높습니다. 계획 범위가 ~5단계의 신뢰할 수 있는 범위에서 8–10단계로 늘어날 것입니다. 멀티에이전트 시스템은 큰 돌파구를 갖지 못할 것입니다. 구조적 문제(핸드오프 상태, 페르소나 표류, 중복 작업)는 모델 크기 문제가 아닙니다. 실제 작업에서의 무감독 자율성은 2027년에도 가능성이 낮습니다. 더 나은 도구 표면과 더 부드러운 승인을 가진 "Cline 2.0"이 현실적인 경로입니다.
+- AI 에이전트를 완전히 로컬에서 직접 호스팅해 실행할 수 있습니까?
+- 가능합니다. 자신의 컴퓨터에서 Ollama로 제공하는 모델과 Cline(Apache-2.0) 같은 오픈 소스 도구를 쓰면 에이전트 루프가 로컬에서 실행됩니다. OLLAMA_NO_CLOUD=1로 Ollama의 클라우드 기능을 끌 수 있습니다. 다만 웹 가져오기, MCP 서버, 추가한 API 제공자는 여전히 데이터를 외부로 보낼 수 있으므로 활성화한 도구를 하나씩 확인하십시오.
+- 로컬 에이전트는 메모리를 어떻게 다루며 어떻게 평가해야 합니까?
+- 흔히 세 층을 씁니다. context 창, 작업 시작 시 에이전트가 읽는 프로젝트 파일, Mem0나 Letta 같은 별도 메모리 계층입니다. PromptQuorum은 이 계층들을 테스트하지 않았습니다. 자신의 작업으로 평가하십시오. 이전 세션의 결정을 기억하는지, 오래된 사실을 갱신하는지, 메모리가 있을 때와 없을 때 승인이 몇 번 필요한지 확인합니다.
+- 로컬 에이전트가 생성한 코드를 안전하게 실행하려면 어떻게 합니까?
+- 작업 공간만 마운트하고 비밀 정보 없이 기본적으로 네트워크를 차단한 일회용 컨테이너나 가상 머신에서 실행하십시오. microVM(예: Firecracker)이나 gVisor는 일반 컨테이너보다 격리가 강합니다. 에이전트가 의존성을 설치해야 하면 패키지 미러나 허용 목록만 열어 주십시오. 위험은 줄지만 없어지지는 않습니다.
+- 로컬 AI 에이전트가 브라우저를 자동화할 수 있습니까?
+- 부분적으로 가능합니다. Cline은 웹 페이지를 가져올 수 있습니다. 사이트를 클릭하고 양식을 작성하려면 [Nanobrowser](/ko/power-local-llm/nanobrowser-review)나 Browser Use 라이브러리 같은 브라우저 에이전트가 필요하며, 둘 다 위 테스트에는 포함되지 않았습니다. 웹 페이지에는 숨은 지시(프롬프트 인젝션)가 있을 수 있으므로 모든 제출을 직접 승인하고 은행·관리자 계정에는 사용하지 마십시오.

@@ -9,8 +9,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Local AI Agents in 2026: What Actually Works (And What Still Fails)',
@@ -28,7 +28,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -50,12 +49,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local llm agent comparison',
     ],
     leadAnswerBlock:
-      '**In May 2026, two local agent stacks land real work without constant babysitting: Cline + Ollama and Continue.dev Agent mode. Both are scoped, well-maintained, and run a tool-calling model (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) inside a single editor with explicit approval gates. Three stacks fail in surprising ways — LangGraph + Ollama (orchestration is brittle on long horizons), OpenInterpreter (executes shell commands too eagerly to leave unattended), and MetaGPT local (multi-agent role-play loses the plot past two hand-offs). One stack was effectively unusable in our May 2026 evaluation: AutoGPT-local — dependencies conflicted with Python 3.11/Ollama 0.3.x, and the planning loop drifted into circular tool calls in every trial run. Check current project status before drawing permanent conclusions. Multi-agent orchestration frameworks evaluated separately — CrewAI and AutoGen/AG2 — confirm rather than break this pattern: both work for scripted, typed-step pipelines and hit the same handoff-state drift as MetaGPT once asked to divide up open-ended work on their own. The pattern is consistent: scoped, opinionated harnesses around one strong tool-calling model beat ambitious autonomous agents on every task we ran.**',
+      '**In May 2026, two local agent stacks land real work without constant babysitting: Cline + Ollama and Continue.dev Agent mode. Both are scoped and run a tool-calling model (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) inside a single editor with explicit approval gates. Three stacks fail in surprising ways — LangGraph + Ollama (orchestration is brittle on long horizons), OpenInterpreter (executes shell commands too eagerly to leave unattended), and MetaGPT local (multi-agent role-play loses the plot past two hand-offs). One stack was effectively unusable in our May 2026 evaluation: AutoGPT-local — dependencies conflicted with Python 3.11/Ollama 0.3.x, and the planning loop drifted into circular tool calls in every trial run. Check current project status before drawing permanent conclusions. Multi-agent orchestration frameworks evaluated separately — CrewAI and AutoGen/AG2 — confirm rather than break this pattern: both work for scripted, typed-step pipelines and hit the same handoff-state drift as MetaGPT once asked to divide up open-ended work on their own. The pattern is consistent: scoped, opinionated harnesses around one strong tool-calling model beat ambitious autonomous agents on every task we ran.** Since those tests, Continue.dev has stopped active development (final release 2.0.0), so new setups should start with Cline.',
     quickAnswerTop: {
       en: {
         question: 'Do autonomous local AI agents actually work in 2026?',
         answer:
-          'Some do, most do not. The two reliable stacks are Cline + Ollama (autonomous coding agent inside VS Code with per-step approval) and Continue.dev Agent mode (lighter agent loop in the same IDE). Both succeed because they are scoped — one editor, one model, one approval gate — not because the underlying technology is finally good enough for unattended autonomy. The frameworks pitched as "fully autonomous" (AutoGPT-local, MetaGPT, custom LangGraph orchestrators) still drift into circular tool calls, hallucinate file paths, or get stuck on long-horizon planning. The right model in 2026 is "supervised assistant" — agents that propose multi-step actions and stop for approval — not "autonomous worker". Anything sold as autonomous is a demo, not a product.',
+          'Some do, most do not. The two reliable stacks are Cline + Ollama (autonomous coding agent inside VS Code with per-step approval) and Continue.dev Agent mode (lighter agent loop in the same IDE). Both succeed because they are scoped — one editor, one model, one approval gate — not because the underlying technology is finally good enough for unattended autonomy. The frameworks pitched as "fully autonomous" (AutoGPT-local, MetaGPT, custom LangGraph orchestrators) still drift into circular tool calls, hallucinate file paths, or get stuck on long-horizon planning. The right model in 2026 is "supervised assistant" — agents that propose multi-step actions and stop for approval — not "autonomous worker". Anything sold as autonomous is a demo, not a product. Since those tests, Continue.dev has stopped active development (final release 2.0.0), so new setups should start with Cline.',
         bullets: [
           'Two stacks ship real work: Cline + Ollama and Continue.dev Agent. Both are scoped to a single IDE, run one tool-calling model, and require human approval per step.',
           'Three stacks fail in non-obvious ways: LangGraph + Ollama (brittle on long horizons), OpenInterpreter (too eager to execute shell), MetaGPT local (multi-agent role-play breaks down).',
@@ -65,7 +64,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Supervision cost is the metric that matters. The "best" agent is the one whose approvals you actually read — not the one with the longest autonomous run.',
           'The 2027 outlook: longer-horizon planning will improve incrementally. Unsupervised autonomy on real tasks is not happening this year, regardless of what the demos show.',
         ],
-        updatedDate: '2026-07-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -80,10 +79,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'What Fails: MetaGPT Local', anchor: '#metagpt' },
       { label: 'Multi-Agent Orchestration: CrewAI & AutoGen/AG2', anchor: '#multi-agent-orchestration' },
       { label: 'AutoGPT-Local: Weakest Fit for Autonomy', anchor: '#autogpt' },
+      { label: 'Making Multi-Step Runs Reliable', anchor: '#guardrails' },
       { label: 'Why Agent Demos Look Better Than Reality', anchor: '#demos-vs-reality' },
       { label: 'Supervision Cost Is the Real Metric', anchor: '#supervision-cost' },
       { label: 'Tasks You Should Never Trust an Agent With', anchor: '#never-trust' },
       { label: 'Decision: Pick Your Stack', anchor: '#decision' },
+      { label: 'What Changed Since the Tests', anchor: '#what-changed' },
       { label: 'What 2027 Probably Brings', anchor: '#outlook' },
       { label: 'Common Mistakes', anchor: '#common-mistakes' },
       { label: 'Sources', anchor: '#sources' },
@@ -99,7 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Two stacks land real work in May 2026:** Cline + Ollama (autonomous coding agent inside VS Code) and Continue.dev Agent mode. Both are scoped to one editor, one model, and one approval gate per step.',
           '**Three stacks fail in surprising ways:** LangGraph + Ollama orchestration is brittle past 4–5 step horizons, OpenInterpreter executes shell commands too eagerly to leave unattended, MetaGPT local multi-agent role-play breaks down past two hand-offs.',
-          '**One stack is unusable testing:** AutoGPT-local — dependencies did not resolve against Python 3.11/Ollama 0.3.x, the planning loop drifted into circular tool calls in all 5 evaluation runs, and no maintainer responded to open issues at time of testing. Check the GitHub repository for current activity before drawing permanent conclusions.',
+          '**One stack is unusable testing:** AutoGPT-local — dependencies did not resolve against Python 3.11/Ollama 0.3.x, the planning loop drifted into circular tool calls in all 5 evaluation runs at time of testing. Check the GitHub repository for current activity before drawing permanent conclusions.',
           '**CrewAI and AutoGen/AG2 confirm the pattern, they do not break it.** Evaluated separately from the six-stack cohort: CrewAI Flows and AutoGen/AG2\'s scripted conversation patterns work for deterministic pipelines (same as LangGraph); their autonomous "Crew"/multi-agent conversation modes hit the same handoff-state drift as MetaGPT.',
           '**Tool-call reliability is a property of the model, not the harness.** Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, and Llama 3.3 70B emit clean tool calls in every reliable stack. Models under 7B (e.g. Gemma 3 2B) emit malformed calls regardless of which agent wraps them.',
           '**The "supervised assistant" model wins in 2026.** Agents that propose multi-step actions and stop for approval finish more tasks than agents that try to run unattended. This is a properties-of-2026-LLMs limit, not a UX preference.',
@@ -117,7 +118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Models:** Qwen3-Coder 30B (primary), GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B (the four reliable tool-callers in May 2026). GLM-5.1/5.2, Kimi K2.6, and DeepSeek V4 have since emerged as newer-generation open-weight tool-callers; the verdicts above were measured against the May 2026 model set and have not been re-run against them.',
           '**Verdict shape:** 2 stacks reliable across all 5 tasks, 3 stacks reliable on 1–2 tasks each, 1 stack unusable.',
           '**Cross-app reach:** the two reliable stacks extend past the editor via MCP servers (filesystem, sqlite/database, browser) — turning a single-app coding agent into a local-first, multi-step agent that reads, decides, and acts across tools without leaving your machine.',
-          '**Cost:** $0 in API fees. ~$0.10–$0.30 in electricity per multi-step task on a 350W desktop GPU rig (under $0.05 on a Mac).',
+          '**Cost:** $0 in API fees. Electricity is the marginal cost: at the US average residential rate of 18.17¢/kWh (EIA, September 2026), a 350 W load costs about $0.06 per hour.',
           '**Supervision pattern that works:** auto-approve read tools, manual approve every write/shell tool, review the audit log after long sessions.',
         ],
       },
@@ -206,18 +207,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Cline + Ollama is the only stack that landed every task type with predictable supervision cost.** It works because it is scoped: one IDE (VS Code), one model, one approval gate per step.',
         items: [
-          '**What it is:** Cline is a VS Code extension that turns the editor into an autonomous agent surface. The model proposes a plan in Plan mode, executes it in Act mode through a tool surface (read_file, write_to_file, replace_in_file, execute_command, list_files, search_files), and asks for approval between steps unless tools are on an allow-list.',
+          '**What it is:** Cline is a VS Code extension that turns the editor into an agent surface. The model proposes a plan in Plan mode, executes it in Act mode through tools for reading, searching, editing and running commands, and asks for approval between steps unless tools are on an allow-list. Since version 4 the extension runs on the Cline SDK, so tool names differ from older guides (read_files, search_codebase, editor, apply_patch, run_commands).',
           '**Why it works:** the harness is opinionated. The tool surface is small and stable, the approval flow is in your face (every step is a card you accept or reject), and the model only ever sees the editor — not the whole machine. Failures are recoverable because the latest action is always one click of revert away.',
           '**Where it shines:** multi-file refactors (rename a service across 12 files in one task), exploratory bug debugging ("find why this test is flaky" — Cline reads adjacent test files, traces dependencies, proposes a hypothesis, edits, runs the test), and scoped research that produces a markdown deliverable inside the project.',
-          '**Where it stumbles:** non-coding tasks that require external HTTP (no native browser). Email-draft triage works only if you wire in an MCP server or shell tools — and at that point you are configuring three things to do what a smaller, scoped tool would do directly.',
+          '**Where it stumbles:** non-coding tasks that depend on websites. Cline can fetch web content, but working through logged-in pages or mail needs an MCP server or a browser agent — and at that point you are configuring several things to do what a smaller, scoped tool would do directly.',
           '**Supervision cost:** ~5–12 approvals per task. Most are read tools (cheap, fast accept). The expensive ones are write_to_file and execute_command — set those to require manual approval and you will catch the rare bad call before it lands.',
-          '**Token cost:** high. Full file contents stream into the conversation as the agent reads them. A 12-file refactor on Qwen3-Coder 30B at 32K context burns through the window fast — switch to a 128K-context model (DeepSeek-V3, Llama 3.3 70B) for non-trivial work. (DeepSeek has since released DeepSeek-V4 — Flash/Pro — as a newer open-weight generation; R1/V3 remain valid to run locally.)',
+          '**Token cost:** high. Full file contents stream into the conversation as the agent reads them, so a 12-file refactor fills a 32K window fast. The 32K figure is a setting, not the model\'s limit: Qwen3-Coder 30B supports up to 256K in the Ollama library. Raise the context length for non-trivial work if your memory allows it.',
           'For deeper Cline configuration including auto-approve allow-lists, see [Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Run Cline against Qwen3-Coder 30B (Q4_K_M, ~17 GB VRAM) for coding tasks. For tasks that touch more than 6 files in one session, switch to DeepSeek-V3 or another 128K-context model — the 32K window on Qwen3-Coder will fill before the agent finishes.',
+            text: 'Run Cline against Qwen3-Coder 30B (Q4_K_M) for coding tasks. For sessions that touch more than 6 files, raise the context window: Ollama recommends at least 64,000 tokens for agents and coding tools, set with OLLAMA_CONTEXT_LENGTH. More context needs more memory, so check ollama ps.',
           },
         ],
       },
@@ -227,12 +228,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Continue.dev Agent mode is the right pick when Cline is overkill.** Same IDE, same model class, smaller surface — fewer approvals, shorter plan horizon, lower token consumption.',
         items: [
+          '**Project status:** Continue joined Cursor, and the continuedev/continue repository is now read-only and no longer actively maintained. The final 2.0.0 release (19 June 2026) still installs under Apache 2.0, but expect no further bug or security fixes. For a new setup, start with Cline.',
           '**What it is:** Continue.dev is primarily an autocomplete and chat extension for VS Code and JetBrains, with an Agent mode that adds tool calls (file read/write, codebase search, terminal execution) and a multi-step plan loop. The agent is more constrained than Cline\'s — fewer tools, shorter default horizons, less aggressive autonomous behaviour.',
           '**Why it works:** Continue.dev\'s author audience is autocomplete users, so Agent mode inherits a "small, fast, in your face" UX. Every edit lands as a diff preview before the model touches the file. Plans rarely exceed 3–5 steps, which keeps token consumption modest and the audit trail short.',
           '**Where it shines:** single-file or two-file tasks, "explain this codebase region", "rewrite this function with these constraints", "add a test for this method". The agent runs without dragging the whole codebase into the conversation, so a 32K-context model is comfortable.',
           '**Where it stumbles:** plans longer than 5 steps. Multi-file refactors that need 8+ edits sometimes stop after 2–3 files and ask the user to continue. This is not a bug — it is the harness being conservative about plan horizon — but it means you supervise more often than with Cline on the same task.',
           '**Supervision cost:** ~4–8 approvals per task, weighted toward diff previews (high signal, fast accept).',
-          '**Token cost:** noticeably lower than Cline because Continue.dev uses its TF-IDF + embeddings index to retrieve relevant chunks instead of streaming whole files. A 32K-context model finishes most tasks comfortably.',
+          '**Token cost:** noticeably lower than Cline, because plans are shorter and less file content enters the conversation. A 32K-context model finishes most tasks comfortably.',
           'When to pick Continue.dev Agent over Cline: when the task fits in 2–3 files, when token budget is tight, when you already use Continue.dev for autocomplete and want one tool not two.',
         ],
       },
@@ -262,6 +264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**OpenInterpreter executes shell commands too eagerly to leave unattended.** It is genuinely useful as a babysat REPL — you describe a task, it writes Python or shell, you watch it run — and genuinely unsafe to walk away from.',
         items: [
+          '**Since this test:** the Open Interpreter repository now ships a Rust coding agent forked from OpenAI Codex, with read-only and workspace-write sandbox modes. The verdict above describes the earlier Python code-execution tool. PromptQuorum has not tested the new agent.',
           '**What it is:** OpenInterpreter is a CLI that lets a model write and execute code (Python, shell, JavaScript, R) on your machine. The interactive prompt asks for confirmation before running each block — by default. The framing is "ChatGPT Code Interpreter, locally".',
           '**Why it fails as an autonomous agent:** the safety prompt is per-block, and the model regularly proposes shell commands that look benign but produce permanent state changes (`rm` in deep paths, `pip install` into the system Python, `git reset --hard`). Confirming each block becomes the work — you cannot skim because the cost of approving the wrong block is unbounded.',
           '**Auto-confirm mode exists.** It is also where every horror story comes from. We do not recommend running OpenInterpreter with auto-confirm on a machine that has anything you care about.',
@@ -293,7 +296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**CrewAI + Ollama:** the easiest of the multi-agent frameworks to point at a local model — Ollama and LiteLLM integrations are documented and mature. CrewAI\'s two-layer design matters: "Crews" (autonomous role-playing agents that negotiate their own next step) inherit the same handoff-state drift as MetaGPT; "Flows" (event-driven, developer-defined step sequences with agents as typed nodes) behave more like LangGraph and hold up because the developer — not the model — decides what happens next.',
           '**CrewAI reliability:** we did not run a large-enough sample to quantify this ourselves; anecdotal reports from CrewAI users online cluster around a meaningful reliability gap for unattended runs — treat any specific percentage, including figures you see cited elsewhere, as directional rather than a measured benchmark. The most common silent failure is a model-name mismatch between the CrewAI config and what Ollama actually has pulled; when the Ollama server is not running, the failure surfaces on the first tool call with no earlier warning.',
-          '**AutoGen/AG2 + Ollama:** native tool calling against Ollama has been supported since Ollama 0.3.1 (`pip install pyautogen[ollama]`), with an OpenAI-compatible endpoint path available on AG2 0.28+ and Ollama 0.5.7+. Setup is more reliable than CrewAI\'s in our informal testing — fewer moving parts, one client class (`api_type="ollama"`) — but the underlying multi-agent conversation pattern (agents debating a plan across turns) hits the same persona-drift ceiling as MetaGPT past a handful of turns.',
+          '**AutoGen/AG2 + Ollama:** native tool calling against Ollama has been supported since Ollama 0.3.1 in the classic `autogen` API, now called AG2 Classic (`pip install autogen[ollama]`, maintenance mode). AG2 v1.0 (July 2026) is a different API under `import ag2`. Setup was more reliable than CrewAI\'s in our informal testing — fewer moving parts, one client class (`api_type="ollama"`) — but the multi-agent conversation pattern hits the same persona-drift ceiling as MetaGPT past a handful of turns.',
           '**Where both frameworks actually deliver:** deterministic pipelines with a fixed number of typed steps and a test suite — a data-enrichment job that restarts cleanly from any step, a support-ticket router with three fixed tools. That is the same shape LangGraph wins at, for the same reason: the human decided the control flow, the model only fills in typed slots.',
           '**Where both frameworks fail like MetaGPT:** "give the crew a goal and let the agents figure out the division of labour" tasks. Handoff state — what one agent learned, what it passed the next — is still the weak link, regardless of which framework wraps it.',
           '**Verdict:** if "best local multi-agent orchestration framework" means a framework for a production pipeline with typed steps, CrewAI Flows or AutoGen/AG2 are reasonable choices alongside LangGraph — pick based on your team\'s Python conventions, not a scored bake-off, since all three converge on the same reliability ceiling once the workflow is scripted. If it means autonomous agents that divide up an open-ended task on their own, none of the three are there yet.',
@@ -309,7 +312,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**What we saw in May 2026:** classic AutoGPT-local\'s generic OpenAI-compatible setup did not line up cleanly with our Ollama build at the time, and the internal planning prompts — tuned against an earlier generation of models — produced malformed plans on the open-weight models we tested. That is a scoped, dated finding from our own run, not a claim about the project\'s current maintenance status.',
           '**The planning loop drifts:** in the runs that started, the agent typically entered a circular tool-call pattern within 2–4 minutes — re-reading the same files, re-running the same searches, never converging on the task. This is the well-known failure mode of unscoped autonomous loops, exactly the thing scoped harnesses (Cline, Continue.dev) avoid by design, and it is a harder problem for local, often smaller, open-weight models than for large hosted ones.',
           '**Verdict:** classic AutoGPT-local is a poor fit for unattended local agent work in 2026 — its unscoped planning-loop architecture is the weaker pattern next to scoped harnesses like Cline and Continue.dev, covered above. That is a comparative, architectural verdict, not a claim that the AutoGPT project itself is unmaintained or abandoned — it isn\'t.',
-          '**For the current picture:** the project as a whole is very active (hundreds of open issues, commits landing the same week we last checked), but that activity is concentrated in the paid, hosted AutoGPT Platform, not the classic CLI agent evaluated here. See our full [AutoGPT Review 2026](/power-local-llm/autogpt-local-review) for the classic-vs-Platform split, the MIT/Polyform license difference, and how to point classic AutoGPT at Ollama if you want to experiment with it anyway.',
+          '**For the current picture:** the project as a whole is very active (the latest platform release, v0.12.3, is dated 9 December 2026), but that activity is concentrated in the hosted AutoGPT Platform, not the classic CLI agent evaluated here. See our full [AutoGPT Review 2026](/power-local-llm/autogpt-local-review) for the classic-vs-Platform split, the MIT/Polyform license difference, and how to point classic AutoGPT at Ollama if you want to experiment with it anyway.',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: 'How to Make Multi-Step Local Agent Runs More Reliable',
+        content:
+          '**Errors compound: if each step succeeded 95% of the time and failures were independent, 5 steps would finish about 77% of the time and 10 steps about 60%.** Shorter runs and hard checks help more than longer prompts.',
+        items: [
+          '**Set the context length on purpose.** Ollama picks a default from your VRAM: 4K below 24 GiB, 32K from 24 to 48 GiB, 256K at 48 GiB or more. It recommends at least 64,000 tokens for agents and coding tools.',
+          '**Cap loops.** Stop the run when the same tool is called with the same arguments three times in a row.',
+          '**Check the effect, not the claim.** Read the git diff or run the tests; an agent can report success without having changed anything.',
+          '**Validate tool arguments.** Reject a call that does not match the schema and send the error back to the model.',
+          '**Split long jobs.** Commit after each sub-task, so a bad step costs one revert instead of the whole session.',
+          'For choosing the model underneath, see [Best Local Models for Tool Calling](/power-local-llm/best-local-models-tool-calling-2026).',
         ],
       },
       demosVsReality: {
@@ -368,8 +385,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Most people should install Cline + Ollama and stop.** The decision tree below covers the cases where another stack is the right pick.',
         columns: ['Your situation', 'Pick'],
         rows: [
-          { 'Your situation': 'I want a local agent for coding tasks (refactor, debug, multi-file edits) inside VS Code', 'Pick': 'Cline + Ollama with Qwen3-Coder 30B (or DeepSeek-V3 for 128K context)' },
-          { 'Your situation': 'I already use Continue.dev for autocomplete and want a lighter agent for small tasks', 'Pick': 'Continue.dev Agent mode in the same install' },
+          { 'Your situation': 'I want a local agent for coding tasks (refactor, debug, multi-file edits) inside VS Code', 'Pick': 'Cline + Ollama with Qwen3-Coder 30B and a context window of 64K or more' },
+          { 'Your situation': 'I already use Continue.dev for autocomplete and want a lighter agent for small tasks', 'Pick': 'Continue.dev Agent mode in the same install (no longer maintained)' },
           { 'Your situation': 'I want an agent that can drive a browser, query a database, and read files', 'Pick': 'Cline + Ollama with MCP servers wired in (filesystem, sqlite, puppeteer)' },
           { 'Your situation': 'I want a local "code interpreter" REPL — write code, run code, iterate', 'Pick': 'OpenInterpreter, but do not leave it unattended' },
           { 'Your situation': 'I have a production workflow with deterministic tools and need orchestration', 'Pick': 'LangGraph + Ollama, with a real test suite for the graph' },
@@ -380,17 +397,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: 'Decision flow for picking a local AI agent stack: Cline + Ollama for multi-file coding, Continue.dev Agent for lighter tasks, LangGraph/CrewAI Flows/AutoGen-AG2 for scripted production pipelines, and no stack yet for fully unsupervised autonomy.',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: 'What Changed Since These Tests: Releases and Project Status',
+        content:
+          '**Several of the tools tested above have changed materially since our May 2026 tests, and none of the verdicts have been re-run.** Check the current status before you install anything.',
+        columns: ['Project', 'What changed', 'What it means'],
+        rows: [
+          { 'Project': 'Cline', 'What changed': 'Extension rebuilt on the Cline SDK (version 4); v4.1.28 dated 26 November 2026', 'What it means': 'Tool names differ from older guides' },
+          { 'Project': 'Continue.dev', 'What changed': 'Joined Cursor; repository read-only; final release 2.0.0 (19 June 2026)', 'What it means': 'Installs still work; no further fixes' },
+          { 'Project': 'OpenInterpreter', 'What changed': 'Repository now ships a Rust coding agent forked from OpenAI Codex', 'What it means': 'Not the Python tool we tested' },
+          { 'Project': 'AG2', 'What changed': 'v1.0 (27 July 2026) moved the classic autogen API to AG2 Classic (maintenance mode)', 'What it means': 'Check which package a tutorial uses' },
+          { 'Project': 'Microsoft AutoGen', 'What changed': 'Repository archived; Microsoft directs new users to Agent Framework', 'What it means': 'Do not start new work on it' },
+          { 'Project': 'MetaGPT', 'What changed': 'Last release v0.8.1 (April 2024); last repository push January 2026', 'What it means': 'Quiet for more than 3 months' },
+          { 'Project': 'LangGraph and CrewAI', 'What changed': 'Both published releases in December 2026', 'What it means': 'Actively developed' },
+        ],
+        items: [
+          '**Newer or other local-agent frameworks** include Microsoft Agent Framework (Python and .NET, with an Ollama client), smolagents (agents that act by writing code), Pydantic AI (typed outputs), AgentScope (sandbox support) and Stanford\'s OpenJarvis (on-device personal agents). PromptQuorum has not tested any of them.',
+        ],
+      },
       outlook: {
         id: 'outlook',
         title: 'What 2027 Probably Brings',
         content:
           '**Long-horizon planning will improve incrementally; unsupervised autonomy on real tasks is not happening this year.** Two specific predictions, framed conservatively.',
         items: [
-          '**Tool-call reliability will keep climbing.** The trend from Llama 3 → Llama 3.3, Qwen3 → Qwen3, and the Gemma 3 → Gemma 4 step-change all point at one thing: tool-call training is the cheapest and highest-impact post-training pass. Expect 7B-class models to become reliable tool-callers in late 2026 / early 2027, which lowers the hardware bar for agents meaningfully.',
+          '**Tool-call reliability will keep climbing.** The step from Llama 3 to Llama 3.3, from Qwen2.5 to Qwen3 and from Gemma 3 to Gemma 4 all point at one thing: tool-call training is the cheapest and highest-impact post-training pass. Expect 7B-class models to become reliable tool-callers during 2027, which would lower the hardware bar for agents meaningfully.',
           '**Plan horizons will lengthen.** Today\'s ~5-step reliable horizon will probably reach 8–10 steps without the drift problems. This makes Cline-style scoped agents better; it does not make AutoGPT-style unscoped agents work.',
           '**Multi-agent systems will not have their breakthrough.** The structural problem (handoff state, persona drift, redundant work) is not a model-scale issue. Single-agent harnesses with longer scratchpads will keep beating multi-agent role-play.',
           '**The "supervised assistant" model wins.** The agents that ship work in 2027 will look like Cline 2.0 — better tool surfaces, smoother approvals, longer plan horizons — not like a successful AutoGPT relaunch.',
-          '**Honest hedge:** any of these could be wrong. The technology is moving fast enough that a model release in Q3 2026 could change the supervision-cost equation. Re-evaluate this article in November 2026.',
+          '**Honest hedge:** any of these could be wrong. Newer open-weight models released since our May 2026 tests could change the supervision-cost equation, and the verdicts here have not been re-run against them.',
         ],
       },
       commonMistakes: {
@@ -399,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Mistake 1: optimising for autonomy.** "How long can it run unattended" is the wrong metric. "How few approvals to land the task" is the right one. Picking a stack on autonomy benchmarks gets you AutoGPT; picking on supervision-cost gets you Cline.',
           '**Mistake 2: small models for tool-call work.** Anything below 7B (e.g. Gemma 3 2B) — and most 7B–13B general-purpose models without tool-call fine-tuning — emits malformed tool calls. Use Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, or Llama 3.3 70B and stop fighting the harness.',
-          '**Mistake 3: 32K context for multi-file work.** Cline streams full file contents into the conversation; an 8-file task can blow through 32K tokens before reasoning. Use a 128K-context model (DeepSeek-V3, Llama 3.3 70B) for non-trivial multi-file tasks.',
+          '**Mistake 3: a small context window for multi-file work.** Cline streams full file contents into the conversation; an 8-file task can blow through 32K tokens before reasoning. Raise the context length (Ollama recommends at least 64,000 tokens for agents) and confirm with ollama ps that the model still fits in GPU memory.',
           '**Mistake 4: auto-approve everything.** The "approve all" toggle is the on-ramp to "the agent deleted my files". Auto-approve read tools only; require manual approval for writes and shell.',
           '**Mistake 5: production database writes from an agent.** Run a read-only role by default. A separate writable role lives only for the duration of tasks that explicitly need it. The cost of one bad write is unbounded.',
           '**Mistake 6: building a custom LangGraph orchestrator before trying Cline.** 90% of "I need a custom agent" use cases are scoped enough that Cline + a few MCP servers is the right answer. Build custom only when the workflow shape is genuinely incompatible with existing harnesses.',
@@ -413,12 +449,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Cline GitHub Repository](https://github.com/cline/cline) — autonomous coding agent, tool surface documentation, auto-approve configuration.',
           '[Continue.dev Documentation](https://docs.continue.dev/) — agent mode, codebase indexing, provider configuration.',
-          '[LangGraph Documentation](https://langchain-ai.github.io/langgraph/) — orchestration library, state-machine semantics, human-in-the-loop interrupts.',
-          '[OpenInterpreter GitHub Repository](https://github.com/OpenInterpreter/open-interpreter) — code-execution agent, safety modes, local model integration.',
-          '[MetaGPT GitHub Repository](https://github.com/geekan/MetaGPT) — multi-agent framework, role definitions, local provider configuration.',
+          '[LangGraph Documentation](https://docs.langchain.com/oss/python/langgraph/overview) — orchestration library, state-machine semantics, human-in-the-loop interrupts.',
+          '[OpenInterpreter GitHub Repository](https://github.com/openinterpreter/openinterpreter) — code-execution agent, safety modes, local model integration.',
+          '[MetaGPT GitHub Repository](https://github.com/FoundationAgents/MetaGPT) — multi-agent framework, role definitions, local provider configuration.',
           '[CrewAI Documentation](https://docs.crewai.com/) — Crews vs Flows architecture, Ollama/LiteLLM local model integration.',
           '[AG2 (AutoGen) Ollama Guide](https://docs.ag2.ai/latest/docs/user-guide/models/ollama/) — native tool calling, OpenAI-compatible endpoint configuration for local models.',
           '[Ollama Model Library](https://ollama.com/library) — available local models, tool-call support flags, quantization options.',
+          '[Continue repository](https://github.com/continuedev/continue) and [continue.dev](https://continue.dev) — read-only notice, final 2.0.0 release, move to Cursor.',
+          '[AutoGen repository](https://github.com/microsoft/autogen) — archive notice; [AG2 releases](https://github.com/ag2ai/ag2/releases) — v1.0 and AG2 Classic split.',
+          '[Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — local model support.',
+          '[Ollama context length](https://docs.ollama.com/context-length) — VRAM-based defaults and the 64,000-token recommendation.',
+          '[EIA Electric Power Monthly, table 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — US average residential electricity price, September 2026.',
         ],
       },
       faq: {
@@ -427,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Cline says "hit repeated tool call failures, try guiding it with a new prompt" — what does this mean?',
-            a: 'Cline\'s own safeguard against the circular-tool-call pattern this article measures: the agent called a tool, got a result it couldn\'t use, and repeated the same (or an equivalent) call enough times that Cline stopped and asked for human input instead of looping silently. It is not a bug — it is the approval gate working as designed. Fix it by giving Cline a narrower next instruction (name the exact file or function instead of repeating the original broad task), or by checking whether the underlying local model has enough context window left (a 32K-context model streaming full files can run out of room mid-task — switch to a 128K-context model like DeepSeek-V3 for multi-file work). If it recurs on the same file repeatedly, the model may be hallucinating a path or symbol that does not exist — open the file yourself to confirm it is real before re-prompting.',
+            a: 'Cline\'s own safeguard against the circular-tool-call pattern this article measures: the agent called a tool, got a result it couldn\'t use, and repeated the same (or an equivalent) call enough times that Cline stopped and asked for human input instead of looping silently. It is not a bug — it is the approval gate working as designed. Fix it by giving Cline a narrower next instruction (name the exact file or function instead of repeating the original broad task), or by checking whether the underlying local model has enough context window left (a 32K-context model streaming full files can run out of room mid-task — raise the context length (at least 64,000 tokens) for multi-file work). If it recurs on the same file repeatedly, the model may be hallucinating a path or symbol that does not exist — open the file yourself to confirm it is real before re-prompting.',
           },
           {
             q: 'Are autonomous AI agents actually useful in 2026?',
@@ -439,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which agent stack is most reliable for real work in 2026?',
-            a: 'Cline + Ollama is the default pick for coding-shaped tasks (refactors, debugging, multi-file work). Pair it with Qwen3-Coder 30B for everyday work or DeepSeek-V3 / Llama 3.3 70B when you need 128K context. Continue.dev Agent mode is the lighter alternative for single-file or two-file tasks. Both are scoped, well-maintained, and run inside the editor with explicit approval gates.',
+            a: 'Cline + Ollama is the default pick for coding-shaped tasks (refactors, debugging, multi-file work). Pair it with Qwen3-Coder 30B for everyday work and raise its context window, or use Llama 3.3 70B, when a task needs more than 32K. Continue.dev Agent mode is the lighter alternative for single-file or two-file tasks. Both are scoped and run inside the editor with explicit approval gates. Continue.dev is no longer maintained (final release 2.0.0), so prefer Cline for new setups.',
           },
           {
             q: 'How much supervision do agents really need in 2026?',
@@ -471,7 +512,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Will agents improve significantly in 2027?',
-            a: 'Tool-call reliability will keep climbing — expect 7B-class models to become reliable tool-callers in late 2026 / early 2027. Plan horizons will lengthen from ~5 reliable steps to 8–10. Multi-agent systems will not have their breakthrough — the structural problems (handoff state, persona drift, redundant work) are not a model-scale issue. Unsupervised autonomy on real tasks is unlikely in 2027; "Cline 2.0" — better tool surfaces, smoother approvals — is the realistic path.',
+            a: 'Tool-call reliability will keep climbing — expect 7B-class models to become reliable tool-callers during 2027. Plan horizons will lengthen from ~5 reliable steps to 8–10. Multi-agent systems will not have their breakthrough — the structural problems (handoff state, persona drift, redundant work) are not a model-scale issue. Unsupervised autonomy on real tasks is unlikely in 2027; "Cline 2.0" — better tool surfaces, smoother approvals — is the realistic path.',
+          },
+          {
+            q: 'Can I run an AI agent completely locally and self-hosted?',
+            a: 'Yes. A model served by Ollama on your own machine plus an open-source harness such as Cline (Apache-2.0) runs the agent loop locally. Set OLLAMA_NO_CLOUD=1 to turn off Ollama\'s cloud features. Web fetching, MCP servers and any API provider you add can still send data out, so check each tool you enable.',
+          },
+          {
+            q: 'How do local agents handle memory, and how should I evaluate it?',
+            a: 'Three layers are common: the context window, files in the project that the agent reads at the start of a task, and a separate memory layer such as Mem0 or Letta. PromptQuorum has not tested those layers. Evaluate on your own tasks: can the agent recall a decision from an earlier session, does it replace outdated facts, and how many approvals does the task need with and without memory?',
+          },
+          {
+            q: 'How can I safely run code that a local agent generates?',
+            a: 'Run it in a disposable container or virtual machine with only the workspace mounted, no secrets and no network by default. A microVM (for example Firecracker) or gVisor isolates more strongly than a plain container. If the agent must install dependencies, allow only a package mirror or an allow-list. This lowers risk but does not remove it.',
+          },
+          {
+            q: 'Can a local AI agent automate my browser?',
+            a: 'Partly. Cline can fetch web pages. Clicking through sites and filling forms needs a browser agent such as [Nanobrowser](/power-local-llm/nanobrowser-review) or the Browser Use library; neither was part of the tests above. Web pages can carry hidden instructions (prompt injection), so approve every form submission and keep such agents away from banking and admin accounts.',
           },
         ],
       },
@@ -495,8 +552,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Agentes de IA locales en 2026: lo que realmente funciona (y lo que sigue fallando)',
@@ -514,7 +571,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -536,12 +592,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparativa de agentes llm locales',
     ],
     leadAnswerBlock:
-      '**En mayo de 2026, dos stacks de agentes locales completan trabajo real sin supervisión constante: Cline + Ollama y Continue.dev en modo Agent. Ambos son acotados, bien mantenidos y ejecutan un modelo con tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de un único editor con puertas de aprobación explícitas. Tres stacks fallan de formas sorprendentes: LangGraph + Ollama (la orquestación es frágil en horizontes largos), OpenInterpreter (ejecuta comandos de shell con demasiada facilidad para dejarlo desatendido) y MetaGPT local (el juego de roles multiagente pierde el hilo tras dos traspasos). Un stack resultó prácticamente inutilizable en nuestra evaluación de mayo de 2026: AutoGPT-local — las dependencias entraron en conflicto con Python 3.11/Ollama 0.3.x, y el bucle de planificación derivó hacia llamadas circulares de herramientas en cada prueba. Verifique el estado actual del proyecto antes de sacar conclusiones permanentes. Los frameworks de orquestación multiagente evaluados por separado —CrewAI y AutoGen/AG2— confirman este patrón en lugar de romperlo: ambos funcionan para pipelines de pasos tipados y guionizados, y sufren la misma deriva de estado de traspaso que MetaGPT en cuanto se les pide dividir trabajo abierto por su cuenta. El patrón es consistente: los harnesses acotados y con criterio propio alrededor de un modelo fuerte con tool-calling superan a los agentes autónomos ambiciosos en cada tarea que ejecutamos.**',
+      '**En mayo de 2026, dos stacks de agentes locales completan trabajo real sin supervisión constante: Cline + Ollama y Continue.dev en modo Agent. Ambos son acotados y ejecutan un modelo con tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de un único editor con puertas de aprobación explícitas. Tres stacks fallan de formas sorprendentes: LangGraph + Ollama (la orquestación es frágil en horizontes largos), OpenInterpreter (ejecuta comandos de shell con demasiada facilidad para dejarlo desatendido) y MetaGPT local (el juego de roles multiagente pierde el hilo tras dos traspasos). Un stack resultó prácticamente inutilizable en nuestra evaluación de mayo de 2026: AutoGPT-local — las dependencias entraron en conflicto con Python 3.11/Ollama 0.3.x, y el bucle de planificación derivó hacia llamadas circulares de herramientas en cada prueba. Verifique el estado actual del proyecto antes de sacar conclusiones permanentes. Los frameworks de orquestación multiagente evaluados por separado —CrewAI y AutoGen/AG2— confirman este patrón en lugar de romperlo: ambos funcionan para pipelines de pasos tipados y guionizados, y sufren la misma deriva de estado de traspaso que MetaGPT en cuanto se les pide dividir trabajo abierto por su cuenta. El patrón es consistente: los harnesses acotados y con criterio propio alrededor de un modelo fuerte con tool-calling superan a los agentes autónomos ambiciosos en cada tarea que ejecutamos.** Desde esas pruebas, Continue.dev ha dejado de desarrollarse (versión final 2.0.0), así que las instalaciones nuevas deberían empezar con Cline.',
     quickAnswerTop: {
       es: {
         question: '¿Los agentes de IA autónomos locales realmente funcionan en 2026?',
         answer:
-          'Algunos sí, la mayoría no. Los dos stacks fiables son Cline + Ollama (agente de codificación autónomo en VS Code con aprobación por paso) y Continue.dev en modo Agent (bucle de agente más ligero en el mismo IDE). Ambos funcionan porque están acotados: un editor, un modelo, una puerta de aprobación. No porque la tecnología subyacente sea por fin suficientemente buena para la autonomía sin supervisión. Los frameworks presentados como "completamente autónomos" (AutoGPT-local, MetaGPT, orquestadores LangGraph personalizados) siguen derivando hacia llamadas circulares de herramientas, alucinando rutas de archivos o quedándose bloqueados en la planificación de horizontes largos. El modelo correcto en 2026 es el de "asistente supervisado": agentes que proponen acciones en múltiples pasos y se detienen para pedir aprobación, no "trabajador autónomo". Todo lo que se vende como autónomo es una demo, no un producto.',
+          'Algunos sí, la mayoría no. Los dos stacks fiables son Cline + Ollama (agente de codificación autónomo en VS Code con aprobación por paso) y Continue.dev en modo Agent (bucle de agente más ligero en el mismo IDE). Ambos funcionan porque están acotados: un editor, un modelo, una puerta de aprobación. No porque la tecnología subyacente sea por fin suficientemente buena para la autonomía sin supervisión. Los frameworks presentados como "completamente autónomos" (AutoGPT-local, MetaGPT, orquestadores LangGraph personalizados) siguen derivando hacia llamadas circulares de herramientas, alucinando rutas de archivos o quedándose bloqueados en la planificación de horizontes largos. El modelo correcto en 2026 es el de "asistente supervisado": agentes que proponen acciones en múltiples pasos y se detienen para pedir aprobación, no "trabajador autónomo". Todo lo que se vende como autónomo es una demo, no un producto. Desde esas pruebas, Continue.dev ha dejado de desarrollarse (versión final 2.0.0), así que las instalaciones nuevas deberían empezar con Cline.',
         bullets: [
           'Dos stacks entregan trabajo real: Cline + Ollama y Continue.dev Agent. Ambos están acotados a un único IDE, ejecutan un modelo con tool-calling y requieren aprobación humana por paso.',
           'Tres stacks fallan de formas no evidentes: LangGraph + Ollama (frágil en horizontes largos), OpenInterpreter (demasiado ansioso por ejecutar shell), MetaGPT local (el juego de roles multiagente se rompe).',
@@ -551,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El coste de supervisión es la métrica que importa. El "mejor" agente es aquel cuyas aprobaciones realmente lees, no el que tiene la ejecución autónoma más larga.',
           'Las perspectivas para 2027: la planificación a largo plazo mejorará de forma incremental. La autonomía sin supervisión en tareas reales no va a ocurrir este año, independientemente de lo que muestren los demos.',
         ],
-        updatedDate: '2026-07-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -566,10 +622,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lo que falla: MetaGPT Local', anchor: '#metagpt' },
       { label: 'Orquestación multiagente: CrewAI y AutoGen/AG2', anchor: '#multi-agent-orchestration' },
       { label: 'AutoGPT-Local: el peor encaje para la autonomía', anchor: '#autogpt' },
+      { label: 'Tareas de varios pasos fiables', anchor: '#guardrails' },
       { label: 'Por qué los demos de agentes parecen mejores que la realidad', anchor: '#demos-vs-reality' },
       { label: 'El coste de supervisión es la métrica real', anchor: '#supervision-cost' },
       { label: 'Tareas que nunca debes confiar a un agente', anchor: '#never-trust' },
       { label: 'Decisión: elige tu stack', anchor: '#decision' },
+      { label: 'Qué ha cambiado desde las pruebas', anchor: '#what-changed' },
       { label: 'Lo que probablemente traerá 2027', anchor: '#outlook' },
       { label: 'Errores comunes', anchor: '#common-mistakes' },
       { label: 'Fuentes', anchor: '#sources' },
@@ -585,7 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Dos stacks entregan trabajo real en mayo de 2026:** Cline + Ollama (agente de codificación autónomo en VS Code) y Continue.dev en modo Agent. Ambos están acotados a un editor, un modelo y una puerta de aprobación por paso.',
           '**Tres stacks fallan de formas sorprendentes:** la orquestación de LangGraph + Ollama es frágil más allá de horizontes de 4–5 pasos, OpenInterpreter ejecuta comandos de shell con demasiada facilidad para dejarlo desatendido, y el juego de roles multiagente de MetaGPT local se rompe tras dos traspasos.',
-          '**Un stack resultó inutilizable en las pruebas de mayo de 2026:** AutoGPT-local — las dependencias no se resolvieron con Python 3.11/Ollama 0.3.x, el bucle de planificación derivó hacia llamadas circulares en las 5 ejecuciones de evaluación y ningún mantenedor respondió a los problemas abiertos en el momento de las pruebas. Consulte el repositorio de GitHub para ver la actividad actual antes de sacar conclusiones permanentes.',
+          '**Un stack resultó inutilizable en las pruebas de mayo de 2026:** AutoGPT-local — las dependencias no se resolvieron con Python 3.11/Ollama 0.3.x, el bucle de planificación derivó hacia llamadas circulares en las 5 ejecuciones de evaluación. Consulte el repositorio de GitHub para ver la actividad actual antes de sacar conclusiones permanentes.',
           '**CrewAI y AutoGen/AG2 confirman el patrón, no lo rompen.** Evaluados por separado del conjunto de seis stacks: CrewAI Flows y los patrones guionizados de AutoGen/AG2 funcionan para pipelines deterministas (igual que LangGraph); sus modos autónomos de "Crew"/conversación multiagente sufren la misma deriva de estado de traspaso que MetaGPT.',
           '**La fiabilidad de las llamadas a herramientas es una propiedad del modelo, no del harness.** Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B y Llama 3.3 70B emiten llamadas a herramientas limpias en cada stack fiable. Los modelos por debajo de 7B (p. ej. Gemma 3 2B) emiten llamadas malformadas independientemente del agente que los envuelva.',
           '**El modelo de "asistente supervisado" gana en 2026.** Los agentes que proponen acciones en múltiples pasos y se detienen para pedir aprobación completan más tareas que los agentes que intentan ejecutarse sin supervisión. Es un límite de las propiedades de los LLM de 2026, no una preferencia de UX.',
@@ -603,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelos:** Qwen3-Coder 30B (principal), GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B (los cuatro tool-callers fiables en mayo de 2026). GLM-5.1/5.2, Kimi K2.6 y DeepSeek V4 han surgido desde entonces como tool-callers de pesos abiertos de nueva generación; los veredictos anteriores se midieron con el conjunto de modelos de mayo de 2026 y no se han vuelto a ejecutar con ellos.',
           '**Forma del veredicto:** 2 stacks fiables en las 5 tareas, 3 stacks fiables en 1–2 tareas cada uno, 1 stack inutilizable.',
           '**Alcance multiaplicación:** los dos stacks fiables van más allá del editor mediante servidores MCP (sistema de archivos, sqlite/base de datos, navegador) — convirtiendo un agente de codificación de una sola app en un agente local-first y multipaso que lee, decide y actúa entre herramientas sin salir de tu equipo.',
-          '**Coste:** 0 € en tarifas de API. ~0,10–0,30 € en electricidad por tarea de varios pasos en un equipo de escritorio con GPU de 350W (menos de 0,05 € en un Mac).',
+          '**Coste:** 0 $ en tarifas de API. La electricidad es el coste marginal: con la tarifa residencial media de EE. UU. de 18,17 centavos/kWh (EIA, septiembre de 2026), una carga de 350 W cuesta unos 0,06 $ por hora.',
           '**Patrón de supervisión que funciona:** aprobar automáticamente las herramientas de lectura, aprobar manualmente cada herramienta de escritura/shell, revisar el registro de auditoría tras sesiones largas.',
         ],
       },
@@ -692,18 +750,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Cline + Ollama es el único stack que completó cada tipo de tarea con un coste de supervisión predecible.** Funciona porque está acotado: un IDE (VS Code), un modelo, una puerta de aprobación por paso.',
         items: [
-          '**Qué es:** Cline es una extensión de VS Code que convierte el editor en una superficie de agente autónomo. El modelo propone un plan en modo Plan, lo ejecuta en modo Act a través de una superficie de herramientas (read_file, write_to_file, replace_in_file, execute_command, list_files, search_files) y solicita aprobación entre pasos, a menos que las herramientas estén en una lista de permitidas.',
+          '**Qué es:** Cline es una extensión de VS Code que convierte el editor en una superficie de agente. El modelo propone un plan en modo Plan, lo ejecuta en modo Act con herramientas para leer, buscar, editar y ejecutar comandos, y pide aprobación entre pasos salvo que las herramientas estén en la lista de permitidas. Desde la versión 4 la extensión funciona sobre el Cline SDK, así que los nombres de las herramientas difieren de las guías antiguas (read_files, search_codebase, editor, apply_patch, run_commands).',
           '**Por qué funciona:** el harness tiene criterio propio. La superficie de herramientas es pequeña y estable, el flujo de aprobación es visible (cada paso es una tarjeta que aceptas o rechazas) y el modelo solo ve el editor, no toda la máquina. Los fallos son recuperables porque la última acción siempre está a un clic de revertir.',
           '**Donde destaca:** refactorizaciones de múltiples archivos (renombrar un servicio en 12 archivos en una sola tarea), depuración exploratoria de bugs ("encuentra por qué este test es inestable": Cline lee archivos de test adyacentes, rastrea dependencias, propone una hipótesis, edita, ejecuta el test) e investigación acotada que produce un entregable en markdown dentro del proyecto.',
-          '**Donde tropieza:** tareas que no son de codificación y que requieren HTTP externo (sin navegador nativo). El triaje de borradores de correo solo funciona si conectas un servidor MCP o herramientas de shell, y en ese punto estás configurando tres cosas para hacer lo que haría directamente una herramienta más pequeña y acotada.',
+          '**Donde tropieza:** tareas ajenas al código que dependen de sitios web. Cline puede obtener contenido web, pero trabajar con páginas con inicio de sesión o con correo requiere un servidor MCP o un agente de navegador, y entonces estás configurando varias cosas para hacer lo que haría directamente una herramienta más pequeña y acotada.',
           '**Coste de supervisión:** ~5–12 aprobaciones por tarea. La mayoría son herramientas de lectura (baratas, aceptación rápida). Las costosas son write_to_file y execute_command: configúralas para requerir aprobación manual y capturarás la rara llamada errónea antes de que aterrice.',
-          '**Coste de tokens:** alto. Los contenidos completos de los archivos se transmiten a la conversación mientras el agente los lee. Una refactorización de 12 archivos con Qwen3-Coder 30B en contexto de 32K agota la ventana rápido: cambia a un modelo con contexto de 128K (DeepSeek-V3, Llama 3.3 70B) para trabajo no trivial. (DeepSeek ha lanzado desde entonces DeepSeek-V4 —Flash/Pro— como nueva generación de pesos abiertos; R1/V3 siguen siendo válidos para ejecutar en local.)',
+          '**Coste de tokens:** alto. El contenido completo de los archivos entra en la conversación mientras el agente los lee, así que una refactorización de 12 archivos llena rápido una ventana de 32K. Los 32K son un ajuste, no el límite del modelo: Qwen3-Coder 30B admite hasta 256K en la biblioteca de Ollama. Para trabajo no trivial, aumenta la longitud de contexto si tu memoria lo permite.',
           'Para una configuración más detallada de Cline, incluidas las listas de aprobación automática, consulta [Continue.dev vs Cline vs Aider: mejor agente de codificación local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Ejecuta Cline con Qwen3-Coder 30B (Q4_K_M, ~17 GB VRAM) para tareas de codificación. Para tareas que tocan más de 6 archivos en una sesión, cambia a DeepSeek-V3 u otro modelo con contexto de 128K: la ventana de 32K de Qwen3-Coder se llenará antes de que el agente termine.',
+            text: 'Usa Cline con Qwen3-Coder 30B (Q4_K_M) para tareas de código. En sesiones que tocan más de 6 archivos, amplía la ventana de contexto: Ollama recomienda al menos 64.000 tokens para agentes y herramientas de código, ajustable con OLLAMA_CONTEXT_LENGTH. Más contexto exige más memoria; compruébalo con ollama ps.',
           },
         ],
       },
@@ -713,12 +771,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Continue.dev en modo Agent es la elección correcta cuando Cline es excesivo.** Mismo IDE, misma clase de modelo, superficie más pequeña: menos aprobaciones, horizonte de plan más corto, menor consumo de tokens.',
         items: [
+          '**Estado del proyecto:** Continue se ha unido a Cursor, y el repositorio continuedev/continue es ahora de solo lectura y ya no se mantiene activamente. La versión final 2.0.0 (19 de junio de 2026) se sigue pudiendo instalar bajo Apache 2.0, pero no esperes más correcciones de errores ni de seguridad. Para una instalación nueva, empieza con Cline.',
           '**Qué es:** Continue.dev es principalmente una extensión de autocompletado y chat para VS Code y JetBrains, con un modo Agent que añade llamadas a herramientas (lectura/escritura de archivos, búsqueda en la base de código, ejecución en terminal) y un bucle de plan en múltiples pasos. El agente es más restringido que el de Cline: menos herramientas, horizontes predeterminados más cortos, comportamiento autónomo menos agresivo.',
           '**Por qué funciona:** la audiencia de Continue.dev son usuarios de autocompletado, por lo que el modo Agent hereda una UX de "pequeño, rápido, visible". Cada edición aterriza como una vista previa del diff antes de que el modelo toque el archivo. Los planes rara vez superan los 3–5 pasos, lo que mantiene el consumo de tokens modesto y el historial de auditoría corto.',
           '**Donde destaca:** tareas de uno o dos archivos, "explica esta región de la base de código", "reescribe esta función con estas restricciones", "añade un test para este método". El agente se ejecuta sin arrastrar toda la base de código a la conversación, por lo que un modelo con contexto de 32K es cómodo.',
           '**Donde tropieza:** planes de más de 5 pasos. Las refactorizaciones de múltiples archivos que necesitan 8 o más ediciones a veces se detienen tras 2–3 archivos y piden al usuario que continúe. Esto no es un bug: el harness es conservador respecto al horizonte del plan, pero significa que supervisas con más frecuencia que con Cline en la misma tarea.',
           '**Coste de supervisión:** ~4–8 aprobaciones por tarea, con peso en las vistas previas de diff (señal alta, aceptación rápida).',
-          '**Coste de tokens:** notablemente menor que Cline porque Continue.dev usa su índice TF-IDF + embeddings para recuperar fragmentos relevantes en lugar de transmitir archivos completos. Un modelo con contexto de 32K completa la mayoría de las tareas cómodamente.',
+          '**Coste de tokens:** notablemente menor que Cline, porque los planes son más cortos y entra menos contenido de archivos en la conversación. Un modelo con 32K de contexto completa la mayoría de las tareas con comodidad.',
           'Cuándo elegir Continue.dev Agent sobre Cline: cuando la tarea cabe en 2–3 archivos, cuando el presupuesto de tokens es ajustado, cuando ya usas Continue.dev para autocompletado y quieres una herramienta en vez de dos.',
         ],
       },
@@ -748,6 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**OpenInterpreter ejecuta comandos de shell con demasiada facilidad para dejarlo desatendido.** Es genuinamente útil como REPL supervisado: describes una tarea, escribe Python o shell, lo observas ejecutarse, y genuinamente peligroso para alejarte de él.',
         items: [
+          '**Desde esta prueba:** el repositorio de Open Interpreter distribuye ahora un agente de código en Rust, bifurcado de OpenAI Codex, con modos de sandbox de solo lectura y de escritura en el espacio de trabajo. El veredicto anterior describe la herramienta previa de ejecución de código en Python. PromptQuorum no ha probado el nuevo agente.',
           '**Qué es:** OpenInterpreter es una CLI que permite a un modelo escribir y ejecutar código (Python, shell, JavaScript, R) en tu máquina. El prompt interactivo solicita confirmación antes de ejecutar cada bloque, por defecto. El encuadre es "Code Interpreter de ChatGPT, en local".',
           '**Por qué falla como agente autónomo:** el prompt de seguridad es por bloque y el modelo propone regularmente comandos de shell que parecen benignos pero producen cambios de estado permanentes (`rm` en rutas profundas, `pip install` en el Python del sistema, `git reset --hard`). Confirmar cada bloque se convierte en el trabajo: no puedes hojear porque el coste de aprobar el bloque incorrecto es ilimitado.',
           '**El modo de confirmación automática existe.** Y es también de donde proviene cada historia de terror. No recomendamos ejecutar OpenInterpreter con confirmación automática en una máquina que tenga algo que te importe.',
@@ -779,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**CrewAI + Ollama:** el más fácil de los frameworks multiagente para apuntar a un modelo local — las integraciones de Ollama y LiteLLM están documentadas y maduras. El diseño de dos capas de CrewAI importa: las "Crews" (agentes autónomos con juego de roles que negocian su propio siguiente paso) heredan la misma deriva de estado de traspaso que MetaGPT; los "Flows" (secuencias de pasos definidas por el desarrollador, orientadas a eventos, con agentes como nodos tipados) se comportan más como LangGraph y se sostienen porque es el desarrollador —no el modelo— quien decide qué ocurre después.',
           '**Fiabilidad de CrewAI:** no realizamos una muestra lo bastante grande como para cuantificar esto nosotros mismos; los informes anecdóticos de usuarios de CrewAI en línea apuntan a una brecha de fiabilidad significativa para ejecuciones sin supervisión — trata cualquier porcentaje concreto, incluidas cifras que veas citadas en otros sitios, como orientativo y no como una medición. El fallo silencioso más común es un desajuste de nombre de modelo entre la configuración de CrewAI y lo que Ollama realmente tiene descargado; cuando el servidor de Ollama no está en marcha, el fallo aparece en la primera llamada a herramienta sin ningún aviso previo.',
-          '**AutoGen/AG2 + Ollama:** el tool-calling nativo contra Ollama se soporta desde Ollama 0.3.1 (`pip install pyautogen[ollama]`), con una vía de endpoint compatible con OpenAI disponible en AG2 0.28+ y Ollama 0.5.7+. La configuración es más fiable que la de CrewAI en nuestras pruebas informales — menos piezas móviles, una única clase de cliente (`api_type="ollama"`) — pero el patrón subyacente de conversación multiagente (agentes debatiendo un plan a lo largo de turnos) choca con el mismo techo de deriva de persona que MetaGPT tras unos pocos turnos.',
+          '**AutoGen/AG2 + Ollama:** la llamada nativa a herramientas con Ollama se admite desde Ollama 0.3.1 en la API clásica `autogen`, ahora llamada AG2 Classic (`pip install autogen[ollama]`, en modo de mantenimiento). AG2 v1.0 (julio de 2026) es una API distinta bajo `import ag2`. La configuración fue más fiable que la de CrewAI en nuestras pruebas informales (menos piezas móviles, una única clase de cliente, `api_type="ollama"`), pero el patrón de conversación multiagente choca con el mismo techo de deriva de rol que MetaGPT tras unos pocos turnos.',
           '**Dónde ambos frameworks realmente cumplen:** pipelines deterministas con un número fijo de pasos tipados y una suite de tests — un trabajo de enriquecimiento de datos que se reinicia limpiamente desde cualquier paso, un enrutador de tickets de soporte con tres herramientas fijas. Es la misma forma en la que gana LangGraph, por la misma razón: el humano decidió el flujo de control, el modelo solo rellena espacios tipados.',
           '**Dónde ambos frameworks fallan como MetaGPT:** tareas del tipo "dale a la crew un objetivo y deja que los agentes decidan la división del trabajo". El estado de traspaso —lo que un agente aprendió, lo que le pasó al siguiente— sigue siendo el eslabón débil, sin importar qué framework lo envuelva.',
           '**Veredicto:** si "mejor framework de orquestación multiagente local" significa un framework para un pipeline de producción con pasos tipados, CrewAI Flows o AutoGen/AG2 son elecciones razonables junto a LangGraph — elige según las convenciones de Python de tu equipo, no según un bake-off puntuado, ya que los tres convergen en el mismo techo de fiabilidad una vez que el flujo de trabajo está guionizado. Si significa agentes autónomos que dividen una tarea abierta por su cuenta, ninguno de los tres está ahí todavía.',
@@ -795,7 +855,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qué vimos en mayo de 2026:** la configuración genérica compatible con OpenAI del AutoGPT-local clásico no encajaba bien con nuestro Ollama en ese momento, y los prompts de planificación internos —ajustados para una generación anterior de modelos— produjeron planes malformados en los modelos de pesos abiertos que probamos. Ese es un hallazgo acotado y fechado de nuestra propia prueba, no una afirmación sobre el estado de mantenimiento actual del proyecto.',
           '**El bucle de planificación deriva:** en las ejecuciones que arrancaron, el agente típicamente entraba en un patrón de llamada circular de herramientas en 2–4 minutos —releyendo los mismos archivos, repitiendo las mismas búsquedas, sin converger nunca en la tarea. Este es el modo de fallo bien conocido de los bucles autónomos sin acotar, justo lo que los harnesses acotados (Cline, Continue.dev) evitan por diseño, y es un problema más difícil para los modelos de pesos abiertos locales, a menudo más pequeños, que para los grandes modelos alojados.',
           '**Veredicto:** el AutoGPT-local clásico encaja mal con el trabajo de agente local sin supervisión en 2026 — su arquitectura de bucle de planificación sin acotar es el patrón más débil frente a harnesses acotados como Cline y Continue.dev, cubiertos arriba. Ese es un veredicto comparativo y arquitectónico, no una afirmación de que el proyecto AutoGPT en sí no tenga mantenimiento o esté abandonado — no lo está.',
-          '**Panorama actual:** el proyecto en su conjunto está muy activo (cientos de issues abiertos, commits llegando la misma semana en que lo revisamos por última vez), pero esa actividad se concentra en el AutoGPT Platform de pago y alojado, no en el agente CLI clásico evaluado aquí. Consulta nuestra [reseña completa de AutoGPT 2026](/es/power-local-llm/autogpt-local-review) para la división entre clásico y Platform, la diferencia de licencia MIT/Polyform y cómo apuntar el AutoGPT clásico a Ollama si quieres experimentar con él de todos modos.',
+          '**Panorama actual:** el proyecto en su conjunto está muy activo (la última versión de la plataforma, v0.12.3, es del 9 de diciembre de 2026), pero esa actividad se concentra en el AutoGPT Platform alojado, no en el agente CLI clásico evaluado aquí. Consulta nuestra [reseña completa de AutoGPT 2026](/es/power-local-llm/autogpt-local-review) para la división entre clásico y Platform, la diferencia de licencia MIT/Polyform y cómo apuntar el AutoGPT clásico a Ollama si quieres experimentar con él.',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: 'Cómo hacer más fiables las tareas de varios pasos con agentes locales',
+        content:
+          '**Los errores se acumulan: si cada paso saliera bien el 95 % de las veces y los fallos fueran independientes, 5 pasos terminarían bien en torno al 77 % y 10 pasos en torno al 60 %.** Las tareas cortas y las comprobaciones estrictas ayudan más que los prompts largos.',
+        items: [
+          '**Fija la longitud de contexto a propósito.** Ollama elige el valor por defecto según la VRAM: 4K por debajo de 24 GiB, 32K entre 24 y 48 GiB, 256K con 48 GiB o más. Recomienda al menos 64.000 tokens para agentes y herramientas de código.',
+          '**Limita los bucles.** Detén la ejecución cuando se llame tres veces seguidas a la misma herramienta con los mismos argumentos.',
+          '**Comprueba el efecto, no la afirmación.** Revisa el diff de git o ejecuta las pruebas; un agente puede declarar éxito sin haber cambiado nada.',
+          '**Valida los argumentos de las herramientas.** Rechaza la llamada que no cumpla el esquema y devuelve el error al modelo.',
+          '**Divide los trabajos largos.** Haz un commit tras cada subtarea para que un paso malo cueste un solo revert.',
+          'Para elegir el modelo, consulta [los mejores modelos locales para tool calling](/es/power-local-llm/best-local-models-tool-calling-2026).',
         ],
       },
       demosVsReality: {
@@ -854,8 +928,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La mayoría de las personas debería instalar Cline + Ollama y no continuar.** El árbol de decisión a continuación cubre los casos donde otro stack es la elección correcta.',
         columns: ['Tu situación', 'Elige'],
         rows: [
-          { 'Tu situación': 'Quiero un agente local para tareas de codificación (refactorización, depuración, ediciones de múltiples archivos) en VS Code', 'Elige': 'Cline + Ollama con Qwen3-Coder 30B (o DeepSeek-V3 para contexto de 128K)' },
-          { 'Tu situación': 'Ya uso Continue.dev para autocompletado y quiero un agente más ligero para tareas pequeñas', 'Elige': 'Continue.dev en modo Agent en la misma instalación' },
+          { 'Tu situación': 'Quiero un agente local para tareas de codificación (refactorización, depuración, ediciones de múltiples archivos) en VS Code', 'Elige': 'Cline + Ollama con Qwen3-Coder 30B y una ventana de contexto de 64K o más' },
+          { 'Tu situación': 'Ya uso Continue.dev para autocompletado y quiero un agente más ligero para tareas pequeñas', 'Elige': 'Continue.dev en modo Agent en la misma instalación (ya sin mantenimiento)' },
           { 'Tu situación': 'Quiero un agente que pueda controlar un navegador, consultar una base de datos y leer archivos', 'Elige': 'Cline + Ollama con servidores MCP conectados (sistema de archivos, sqlite, puppeteer)' },
           { 'Tu situación': 'Quiero un REPL local de "code interpreter": escribir código, ejecutar código, iterar', 'Elige': 'OpenInterpreter, pero no lo dejes desatendido' },
           { 'Tu situación': 'Tengo un flujo de trabajo de producción con herramientas deterministas y necesito orquestación', 'Elige': 'LangGraph + Ollama, con una suite de tests real para el grafo' },
@@ -866,17 +940,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: 'Flujo de decisión para elegir un stack de agente de IA local: Cline + Ollama para codificación multiarchivo, Continue.dev Agent para tareas más ligeras, LangGraph/CrewAI Flows/AutoGen-AG2 para pipelines de producción con pasos guionados, y ningún stack todavía para autonomía totalmente no supervisada.',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: 'Qué ha cambiado desde estas pruebas: versiones y estado de los proyectos',
+        content:
+          '**Varias de las herramientas probadas han cambiado de forma sustancial desde nuestras pruebas de mayo de 2026, y ningún veredicto se ha repetido.** Comprueba el estado actual antes de instalar nada.',
+        columns: ['Proyecto', 'Qué cambió', 'Qué implica'],
+        rows: [
+          { 'Proyecto': 'Cline', 'Qué cambió': 'Extensión reconstruida sobre el Cline SDK (versión 4); v4.1.28 del 26 de noviembre de 2026', 'Qué implica': 'Nombres de herramientas distintos' },
+          { 'Proyecto': 'Continue.dev', 'Qué cambió': 'Se unió a Cursor; repositorio de solo lectura; versión final 2.0.0 (19 de junio de 2026)', 'Qué implica': 'Funciona, pero sin más correcciones' },
+          { 'Proyecto': 'OpenInterpreter', 'Qué cambió': 'El repositorio ofrece ahora un agente de código en Rust bifurcado de OpenAI Codex', 'Qué implica': 'No es la herramienta Python probada' },
+          { 'Proyecto': 'AG2', 'Qué cambió': 'v1.0 (27 de julio de 2026) movió la API clásica autogen a AG2 Classic (mantenimiento)', 'Qué implica': 'Revisa qué paquete usa cada tutorial' },
+          { 'Proyecto': 'Microsoft AutoGen', 'Qué cambió': 'Repositorio archivado; Microsoft remite a los nuevos usuarios a Agent Framework', 'Qué implica': 'No inicies proyectos nuevos con él' },
+          { 'Proyecto': 'MetaGPT', 'Qué cambió': 'Última versión v0.8.1 (abril de 2024); último push en enero de 2026', 'Qué implica': 'Sin actividad desde hace más de 3 meses' },
+          { 'Proyecto': 'LangGraph y CrewAI', 'Qué cambió': 'Ambos publicaron versiones en diciembre de 2026', 'Qué implica': 'En desarrollo activo' },
+        ],
+        items: [
+          '**Otros marcos de agentes locales, o más recientes,** son Microsoft Agent Framework (Python y .NET, con cliente para Ollama), smolagents (agentes que actúan escribiendo código), Pydantic AI (salidas tipadas), AgentScope (con sandbox) y OpenJarvis de Stanford (agentes personales en el propio dispositivo). PromptQuorum no ha probado ninguno.',
+        ],
+      },
       outlook: {
         id: 'outlook',
         title: 'Lo que probablemente traerá 2027',
         content:
           '**La planificación a largo plazo mejorará de forma incremental; la autonomía sin supervisión en tareas reales no va a ocurrir este año.** Dos predicciones específicas, formuladas con prudencia.',
         items: [
-          '**La fiabilidad de las llamadas a herramientas seguirá aumentando.** La tendencia de Llama 3 → Llama 3.3, Qwen3 → Qwen3 y el salto de Gemma 3 → Gemma 4 apuntan todos a lo mismo: el entrenamiento de tool-calling es el paso de post-entrenamiento más barato y de mayor impacto. Los modelos de clase 7B probablemente se convertirán en tool-callers fiables a finales de 2026 / principios de 2027, lo que bajará significativamente la barra de hardware para los agentes.',
+          '**La fiabilidad de las llamadas a herramientas seguirá aumentando.** El salto de Llama 3 a Llama 3.3, de Qwen2.5 a Qwen3 y de Gemma 3 a Gemma 4 apunta a lo mismo: el entrenamiento de tool-calling es el paso de postentrenamiento más barato y de mayor impacto. Cabe esperar que los modelos de clase 7B sean fiables llamando herramientas durante 2027, lo que bajaría bastante el listón de hardware para los agentes.',
           '**Los horizontes de plan se alargarán.** El horizonte fiable actual de ~5 pasos probablemente alcanzará los 8–10 pasos sin los problemas de deriva. Esto hace mejores a los agentes acotados estilo Cline; no hace que funcionen los agentes sin acotar estilo AutoGPT.',
           '**Los sistemas multiagente no tendrán su gran avance.** El problema estructural (estado de traspaso, deriva de persona, trabajo redundante) no es una cuestión de escala del modelo. Los harnesses de agente único con scratchpads más largos seguirán superando al juego de roles multiagente.',
           '**El modelo de "asistente supervisado" gana.** Los agentes que entreguen trabajo en 2027 parecerán un Cline 2.0: mejores superficies de herramientas, aprobaciones más fluidas, horizontes de plan más largos, no un relanzamiento exitoso de AutoGPT.',
-          '**Advertencia honesta:** cualquiera de estas predicciones podría estar equivocada. La tecnología avanza lo suficientemente rápido como para que una versión de modelo en el tercer trimestre de 2026 pudiera cambiar la ecuación del coste de supervisión. Vuelve a evaluar este artículo en noviembre de 2026.',
+          '**Advertencia honesta:** cualquiera de estas predicciones podría fallar. Los modelos de pesos abiertos publicados después de nuestras pruebas de mayo de 2026 podrían cambiar la ecuación del coste de supervisión, y los veredictos de aquí no se han repetido con ellos.',
         ],
       },
       commonMistakes: {
@@ -885,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Error 1: optimizar para la autonomía.** "¿Cuánto tiempo puede ejecutarse sin supervisión?" es la métrica incorrecta. "¿Cuántas aprobaciones para completar la tarea?" es la correcta. Elegir un stack según benchmarks de autonomía te da AutoGPT; elegir según el coste de supervisión te da Cline.',
           '**Error 2: modelos pequeños para trabajo de tool-calling.** Cualquier cosa por debajo de 7B (p. ej. Gemma 3 2B) —y la mayoría de los modelos de propósito general de 7B–13B sin fine-tuning de tool-calling— emite llamadas a herramientas malformadas. Usa Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B o Llama 3.3 70B y deja de pelear con el harness.',
-          '**Error 3: contexto de 32K para trabajo de múltiples archivos.** Cline transmite el contenido completo de los archivos a la conversación; una tarea de 8 archivos puede agotar los 32K tokens antes de razonar. Usa un modelo con contexto de 128K (DeepSeek-V3, Llama 3.3 70B) para tareas de múltiples archivos no triviales.',
+          '**Error 3: una ventana de contexto pequeña para trabajo multiarchivo.** Cline introduce el contenido completo de los archivos en la conversación; una tarea de 8 archivos puede agotar 32K tokens antes de razonar. Aumenta la longitud de contexto (Ollama recomienda al menos 64.000 tokens para agentes) y confirma con ollama ps que el modelo sigue cabiendo en la memoria de la GPU.',
           '**Error 4: aprobar todo automáticamente.** El interruptor de "aprobar todo" es la rampa de entrada a "el agente borró mis archivos". Aprueba automáticamente solo las herramientas de lectura; exige aprobación manual para escrituras y shell.',
           '**Error 5: escrituras en bases de datos de producción desde un agente.** Ejecuta un rol de solo lectura por defecto. Un rol de escritura separado existe solo durante la duración de las tareas que lo requieran explícitamente. El coste de una escritura errónea es ilimitado.',
           '**Error 6: construir un orquestador LangGraph personalizado antes de probar Cline.** El 90% de los casos de uso de "necesito un agente personalizado" están suficientemente acotados como para que Cline + unos pocos servidores MCP sea la respuesta correcta. Construye algo personalizado solo cuando la forma del flujo de trabajo sea genuinamente incompatible con los harnesses existentes.',
@@ -899,12 +992,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Repositorio de Cline en GitHub](https://github.com/cline/cline) — agente de codificación autónomo, documentación de la superficie de herramientas, configuración de aprobación automática.',
           '[Documentación de Continue.dev](https://docs.continue.dev/) — modo agent, indexación de la base de código, configuración de proveedores.',
-          '[Documentación de LangGraph](https://langchain-ai.github.io/langgraph/) — librería de orquestación, semántica de máquinas de estado, interrupciones de humano en el bucle.',
-          '[Repositorio de OpenInterpreter en GitHub](https://github.com/OpenInterpreter/open-interpreter) — agente de ejecución de código, modos de seguridad, integración de modelos locales.',
-          '[Repositorio de MetaGPT en GitHub](https://github.com/geekan/MetaGPT) — framework multiagente, definiciones de roles, configuración de proveedor local.',
+          '[Documentación de LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — librería de orquestación, semántica de máquinas de estado, interrupciones de humano en el bucle.',
+          '[Repositorio de OpenInterpreter en GitHub](https://github.com/openinterpreter/openinterpreter) — agente de ejecución de código, modos de seguridad, integración de modelos locales.',
+          '[Repositorio de MetaGPT en GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multiagente, definiciones de roles, configuración de proveedor local.',
           '[Documentación de CrewAI](https://docs.crewai.com/) — arquitectura Crews vs Flows, integración local con Ollama/LiteLLM.',
           '[Guía de Ollama en AG2 (AutoGen)](https://docs.ag2.ai/latest/docs/user-guide/models/ollama/) — tool-calling nativo, configuración de endpoint compatible con OpenAI para modelos locales.',
           '[Biblioteca de modelos de Ollama](https://ollama.com/library) — modelos locales disponibles, indicadores de soporte de tool-calling, opciones de cuantización.',
+          '[Repositorio de Continue](https://github.com/continuedev/continue) y [continue.dev](https://continue.dev): aviso de solo lectura, versión final 2.0.0 y paso a Cursor.',
+          '[Repositorio de AutoGen](https://github.com/microsoft/autogen): aviso de archivo; [versiones de AG2](https://github.com/ag2ai/ag2/releases): v1.0 y separación de AG2 Classic.',
+          '[Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): soporte de modelos locales.',
+          '[Longitud de contexto en Ollama](https://docs.ollama.com/context-length): valores por defecto según VRAM y recomendación de 64.000 tokens.',
+          '[EIA Electric Power Monthly, tabla 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): precio medio residencial de la electricidad en EE. UU., septiembre de 2026.',
         ],
       },
       faq: {
@@ -913,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Qué significa cuando Cline dice "hit repeated tool call failures, try guiding it with a new prompt"?',
-            a: 'Es la propia salvaguarda de Cline contra el patrón de llamadas a herramientas en bucle que mide este artículo: el agente llamó a una herramienta, obtuvo un resultado que no pudo usar, y repitió la misma llamada (o una equivalente) las veces suficientes como para que Cline se detuviera y pidiera intervención humana en vez de seguir en bucle en silencio. No es un error — es el approval gate funcionando como está diseñado. Solucionalo dando a Cline una instrucción más acotada (nombra el archivo o la función exacta en vez de repetir la tarea original amplia), o revisando si al modelo local le queda suficiente contexto (un modelo de 32K puede quedarse sin espacio a mitad de tarea si transmite archivos completos — cambia a un modelo de 128K como DeepSeek-V3 para trabajo multi-archivo). Si se repite siempre en el mismo archivo, el modelo puede estar alucinando una ruta o símbolo que no existe — abre el archivo tú mismo para confirmarlo antes de volver a pedir.',
+            a: 'Es la propia salvaguarda de Cline contra el patrón de llamadas a herramientas en bucle que mide este artículo: el agente llamó a una herramienta, obtuvo un resultado que no pudo usar, y repitió la misma llamada (o una equivalente) las veces suficientes como para que Cline se detuviera y pidiera intervención humana en vez de seguir en bucle en silencio. No es un error — es el approval gate funcionando como está diseñado. Solucionalo dando a Cline una instrucción más acotada (nombra el archivo o la función exacta en vez de repetir la tarea original amplia), o revisando si al modelo local le queda suficiente contexto (un modelo de 32K puede quedarse sin espacio a mitad de tarea si transmite archivos completos — aumenta la longitud de contexto (al menos 64.000 tokens) para trabajo multiarchivo). Si se repite siempre en el mismo archivo, el modelo puede estar alucinando una ruta o símbolo que no existe — abre el archivo tú mismo para confirmarlo antes de volver a pedir.',
           },
           {
             q: '¿Son realmente útiles los agentes de IA autónomos en 2026?',
@@ -925,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué stack de agentes es el más fiable para trabajo real en 2026?',
-            a: 'Cline + Ollama es la elección por defecto para tareas de tipo codificación (refactorizaciones, depuración, trabajo de múltiples archivos). Combínalo con Qwen3-Coder 30B para trabajo cotidiano o DeepSeek-V3 / Llama 3.3 70B cuando necesites contexto de 128K. Continue.dev en modo Agent es la alternativa más ligera para tareas de uno o dos archivos. Ambos están acotados, bien mantenidos y se ejecutan dentro del editor con puertas de aprobación explícitas.',
+            a: 'Cline + Ollama es la elección por defecto para tareas de tipo codificación (refactorizaciones, depuración, trabajo de múltiples archivos). Combínalo con Qwen3-Coder 30B para trabajo cotidiano y amplía su ventana de contexto, o usa Llama 3.3 70B, cuando una tarea necesite más de 32K. Continue.dev en modo Agent es la alternativa más ligera para tareas de uno o dos archivos. Ambos están acotados y se ejecutan dentro del editor con puertas de aprobación explícitas. Continue.dev ya no se mantiene (versión final 2.0.0), así que para instalaciones nuevas es preferible Cline.',
           },
           {
             q: '¿Cuánta supervisión necesitan realmente los agentes en 2026?',
@@ -957,7 +1055,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Mejorarán los agentes significativamente en 2027?',
-            a: 'La fiabilidad de las llamadas a herramientas seguirá aumentando: los modelos de clase 7B se convertirán probablemente en tool-callers fiables a finales de 2026 / principios de 2027. Los horizontes de plan se alargarán de ~5 pasos fiables a 8–10. Los sistemas multiagente no tendrán su gran avance: los problemas estructurales (estado de traspaso, deriva de persona, trabajo redundante) no son una cuestión de escala del modelo. La autonomía sin supervisión en tareas reales es improbable en 2027; "Cline 2.0", con mejores superficies de herramientas y aprobaciones más fluidas, es el camino realista.',
+            a: 'La fiabilidad de las llamadas a herramientas seguirá aumentando: los modelos de clase 7B se convertirán probablemente en tool-callers fiables durante 2027. Los horizontes de plan se alargarán de ~5 pasos fiables a 8–10. Los sistemas multiagente no tendrán su gran avance: los problemas estructurales (estado de traspaso, deriva de persona, trabajo redundante) no son una cuestión de escala del modelo. La autonomía sin supervisión en tareas reales es improbable en 2027; "Cline 2.0", con mejores superficies de herramientas y aprobaciones más fluidas, es el camino realista.',
+          },
+          {
+            q: '¿Puedo ejecutar un agente de IA totalmente en local y autoalojado?',
+            a: 'Sí. Un modelo servido por Ollama en tu propio equipo más un entorno de código abierto como Cline (Apache-2.0) ejecuta el bucle del agente en local. Define OLLAMA_NO_CLOUD=1 para desactivar las funciones en la nube de Ollama. La descarga de páginas web, los servidores MCP y cualquier proveedor de API que añadas pueden seguir enviando datos fuera, así que revisa cada herramienta que actives.',
+          },
+          {
+            q: '¿Cómo gestionan la memoria los agentes locales y cómo evaluarla?',
+            a: 'Son habituales tres capas: la ventana de contexto, archivos del proyecto que el agente lee al empezar y una capa de memoria aparte como Mem0 o Letta. PromptQuorum no ha probado esas capas. Evalúa con tus propias tareas: ¿recuerda una decisión de una sesión anterior?, ¿sustituye los datos obsoletos?, ¿cuántas aprobaciones requiere la tarea con y sin memoria?',
+          },
+          {
+            q: '¿Cómo ejecutar con seguridad el código que genera un agente local?',
+            a: 'Ejecútalo en un contenedor o máquina virtual desechable, con solo el espacio de trabajo montado, sin secretos y sin red por defecto. Una microVM (por ejemplo Firecracker) o gVisor aíslan más que un contenedor normal. Si el agente debe instalar dependencias, permite solo un espejo de paquetes o una lista de permitidos. Esto reduce el riesgo, pero no lo elimina.',
+          },
+          {
+            q: '¿Puede un agente de IA local automatizar mi navegador?',
+            a: 'En parte. Cline puede obtener páginas web. Navegar haciendo clic y rellenar formularios requiere un agente de navegador como [Nanobrowser](/es/power-local-llm/nanobrowser-review) o la biblioteca Browser Use; ninguno formó parte de las pruebas anteriores. Las páginas web pueden contener instrucciones ocultas (inyección de prompts), así que aprueba cada envío y mantén estos agentes lejos de cuentas bancarias y de administración.',
           },
         ],
       },
@@ -984,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/autonomous-local-agents-actually-work',
       inLanguage: 'es',
       datePublished: '2026-05-24',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -993,8 +1107,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Agents locaux en 2026 : Ce qui fonctionne réellement (et ce qui échoue)',
@@ -1012,7 +1126,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -1034,12 +1147,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparaison agents llm locaux',
     ],
     leadAnswerBlock:
-      '**En mai 2026, deux stacks d\'agents locaux accomplissent du travail réel sans surveillance constante : Cline + Ollama et Continue.dev Agent mode. Les deux sont limités, bien maintenus, et exécutent un modèle de tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) à l\'intérieur d\'un seul éditeur avec des portes d\'approbation explicites. Trois stacks échouent de façon surprenante — LangGraph + Ollama (l\'orchestration est fragile sur les longs horizons), OpenInterpreter (exécute les commandes shell trop facilement pour être laissé sans surveillance), et MetaGPT local (le jeu de rôles multi-agents perd le fil après deux échanges). Un stack s\'est révélé pratiquement inutilisable dans notre évaluation de mai 2026 : AutoGPT-local — les dépendances entraient en conflit avec Python 3.11/Ollama 0.3.x, et la boucle de planification dérivait vers des appels d\'outils circulaires à chaque essai. Vérifiez l\'état actuel du projet avant d\'en tirer des conclusions définitives. Les frameworks d\'orchestration multi-agents évalués séparément — CrewAI et AutoGen/AG2 — confirment ce schéma plutôt que de le briser : les deux fonctionnent pour des pipelines scriptés à étapes typées et subissent la même dérive d\'état de remise que MetaGPT dès qu\'on leur demande de diviser un travail ouvert par eux-mêmes. Le schéma est cohérent : les harnesses limités et opinionnés autour d\'un modèle de tool-calling puissant battent les agents autonomes ambitieux sur chaque tâche que nous avons testée.**',
+      '**En mai 2026, deux stacks d\'agents locaux accomplissent du travail réel sans surveillance constante : Cline + Ollama et Continue.dev Agent mode. Les deux sont limités et exécutent un modèle de tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) à l\'intérieur d\'un seul éditeur avec des portes d\'approbation explicites. Trois stacks échouent de façon surprenante — LangGraph + Ollama (l\'orchestration est fragile sur les longs horizons), OpenInterpreter (exécute les commandes shell trop facilement pour être laissé sans surveillance), et MetaGPT local (le jeu de rôles multi-agents perd le fil après deux échanges). Un stack s\'est révélé pratiquement inutilisable dans notre évaluation de mai 2026 : AutoGPT-local — les dépendances entraient en conflit avec Python 3.11/Ollama 0.3.x, et la boucle de planification dérivait vers des appels d\'outils circulaires à chaque essai. Vérifiez l\'état actuel du projet avant d\'en tirer des conclusions définitives. Les frameworks d\'orchestration multi-agents évalués séparément — CrewAI et AutoGen/AG2 — confirment ce schéma plutôt que de le briser : les deux fonctionnent pour des pipelines scriptés à étapes typées et subissent la même dérive d\'état de remise que MetaGPT dès qu\'on leur demande de diviser un travail ouvert par eux-mêmes. Le schéma est cohérent : les harnesses limités et opinionnés autour d\'un modèle de tool-calling puissant battent les agents autonomes ambitieux sur chaque tâche que nous avons testée.** Depuis ces tests, Continue.dev n\'est plus développé (dernière version 2.0.0) : les nouvelles installations devraient commencer par Cline.',
     quickAnswerTop: {
       fr: {
         question: 'Les agents IA autonomes locaux fonctionnent-ils réellement en 2026 ?',
         answer:
-          'Certains oui, la plupart non. Les deux stacks fiables sont Cline + Ollama (agent de codage autonome dans VS Code avec approbation par étape) et Continue.dev Agent mode (boucle d\'agent plus légère dans le même IDE). Tous deux réussissent parce qu\'ils sont limités — un éditeur, un modèle, une porte d\'approbation — pas parce que la technologie sous-jacente est enfin assez bonne pour l\'autonomie sans surveillance. Les frameworks présentés comme « entièrement autonomes » (AutoGPT-local, MetaGPT, orchestrateurs LangGraph personnalisés) dérivent toujours vers des appels d\'outils circulaires, hallucinent des chemins de fichiers, ou se bloquent sur la planification d\'horizons longs. Le bon modèle en 2026 est « assistant supervisé » — des agents qui proposent des actions multi-étapes et s\'arrêtent pour approbation — pas « travailleur autonome ». Tout ce qui se vend comme autonome est une démo, pas un produit.',
+          'Certains oui, la plupart non. Les deux stacks fiables sont Cline + Ollama (agent de codage autonome dans VS Code avec approbation par étape) et Continue.dev Agent mode (boucle d\'agent plus légère dans le même IDE). Tous deux réussissent parce qu\'ils sont limités — un éditeur, un modèle, une porte d\'approbation — pas parce que la technologie sous-jacente est enfin assez bonne pour l\'autonomie sans surveillance. Les frameworks présentés comme « entièrement autonomes » (AutoGPT-local, MetaGPT, orchestrateurs LangGraph personnalisés) dérivent toujours vers des appels d\'outils circulaires, hallucinent des chemins de fichiers, ou se bloquent sur la planification d\'horizons longs. Le bon modèle en 2026 est « assistant supervisé » — des agents qui proposent des actions multi-étapes et s\'arrêtent pour approbation — pas « travailleur autonome ». Tout ce qui se vend comme autonome est une démo, pas un produit. Depuis ces tests, Continue.dev n\'est plus développé (dernière version 2.0.0) : les nouvelles installations devraient commencer par Cline.',
         bullets: [
           'Deux stacks livrent du travail réel : Cline + Ollama et Continue.dev Agent. Les deux sont limités à un seul IDE, exécutent un modèle de tool-calling, et nécessitent une approbation humaine par étape.',
           'Trois stacks échouent de façon non-évidente : LangGraph + Ollama (fragile sur les longs horizons), OpenInterpreter (trop pressé d\'exécuter le shell), MetaGPT local (le jeu de rôles multi-agents s\'effondre).',
@@ -1049,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le coût de supervision est la métrique qui compte. Le « meilleur » agent est celui dont vous lisez réellement les approbations — pas celui avec la plus longue exécution autonome.',
           'Les perspectives pour 2027 : la planification à long horizon s\'améliorera graduellement. L\'autonomie sans supervision sur les tâches réelles ne se produit pas cette année, indépendamment de ce que les démos montrent.',
         ],
-        updatedDate: '2026-07-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1064,10 +1177,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ce qui échoue : MetaGPT Local', anchor: '#metagpt' },
       { label: 'Orchestration multi-agents : CrewAI et AutoGen/AG2', anchor: '#multi-agent-orchestration' },
       { label: 'AutoGPT-Local : l\'ajustement le plus faible pour l\'autonomie', anchor: '#autogpt' },
+      { label: 'Fiabiliser les tâches à étapes', anchor: '#guardrails' },
       { label: 'Pourquoi les démos des agents semblent meilleures que la réalité', anchor: '#demos-vs-reality' },
       { label: 'Le coût de supervision est la vraie métrique', anchor: '#supervision-cost' },
       { label: 'Les tâches que vous ne devriez jamais confier à un agent', anchor: '#never-trust' },
       { label: 'Décision : Choisissez votre stack', anchor: '#decision' },
+      { label: 'Ce qui a changé depuis les tests', anchor: '#what-changed' },
       { label: 'Ce que 2027 apportera probablement', anchor: '#outlook' },
       { label: 'Erreurs courantes', anchor: '#common-mistakes' },
       { label: 'Sources', anchor: '#sources' },
@@ -1083,7 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Deux stacks livrent du travail réel en mai 2026 :** Cline + Ollama (agent de codage autonome dans VS Code) et Continue.dev Agent mode. Les deux sont limités à un éditeur, un modèle, et une porte d\'approbation par étape.',
           '**Trois stacks échouent de façon surprenante :** LangGraph + Ollama, l\'orchestration est fragile au-delà de 4–5 étapes, OpenInterpreter exécute les commandes shell trop facilement pour être laissé sans surveillance, MetaGPT local, le jeu de rôles multi-agents s\'effondre après deux échanges.',
-          '**Un stack est inutilisable dans nos tests :** AutoGPT-local — les dépendances ne se résolvaient pas avec Python 3.11/Ollama 0.3.x, la boucle de planification a dérivé vers des appels d\'outils circulaires dans les 5 essais d\'évaluation, et aucun mainteneur n\'a répondu aux problèmes ouverts au moment des tests. Consultez le dépôt GitHub pour l\'activité actuelle avant d\'en tirer des conclusions définitives.',
+          '**Un stack est inutilisable dans nos tests :** AutoGPT-local — les dépendances ne se résolvaient pas avec Python 3.11/Ollama 0.3.x, la boucle de planification a dérivé vers des appels d\'outils circulaires dans les 5 essais d\'évaluation. Consultez le dépôt GitHub pour l\'activité actuelle avant d\'en tirer des conclusions définitives.',
           '**CrewAI et AutoGen/AG2 confirment le schéma, ils ne le brisent pas.** Évalués séparément du groupe de six stacks : CrewAI Flows et les schémas scriptés d\'AutoGen/AG2 fonctionnent pour les pipelines déterministes (comme LangGraph) ; leurs modes autonomes « Crew »/conversation multi-agents subissent la même dérive d\'état de remise que MetaGPT.',
           '**La fiabilité des appels d\'outils est une propriété du modèle, pas du harness.** Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, et Llama 3.3 70B émettent des appels d\'outils propres dans chaque stack fiable. Les modèles sous 7B (p. ex. Gemma 3 2B) émettent des appels malformés indépendamment du harness qui les enveloppe.',
           '**Le modèle « assistant supervisé » gagne en 2026.** Les agents qui proposent des actions multi-étapes et s\'arrêtent pour approbation terminent plus de tâches que les agents qui essaient de s\'exécuter sans surveillance. C\'est une limite des propriétés des LLM de 2026, pas une préférence UX.',
@@ -1101,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modèles :** Qwen3-Coder 30B (primaire), GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B (les quatre outils de tool-calling fiables en mai 2026). GLM-5.1/5.2, Kimi K2.6, et DeepSeek V4 ont depuis émergé comme outils de tool-calling à poids ouverts de nouvelle génération ; les verdicts ci-dessus ont été mesurés avec l\'ensemble de modèles de mai 2026 et n\'ont pas été retestés avec eux.',
           '**Forme du verdict :** 2 stacks fiables sur les 5 tâches, 3 stacks fiables sur 1–2 tâches chacun, 1 stack inutilisable.',
           '**Portée multi-apps :** les deux stacks fiables dépassent l\'éditeur via des serveurs MCP (système de fichiers, sqlite/base de données, navigateur) — transformant un agent de codage mono-app en un agent local-first et multi-étapes qui lit, décide et agit entre plusieurs outils sans quitter votre machine.',
-          '**Coût :** 0 € en frais API. ~0,10–0,30 € en électricité par tâche multi-étapes sur un rig GPU de bureau 350W (moins de 0,05 € sur un Mac).',
+          '**Coût :** 0 $ en frais d\'API. L\'électricité est le coût marginal : au tarif résidentiel moyen américain de 18,17 cents/kWh (EIA, septembre 2026), une charge de 350 W coûte environ 0,06 $ par heure.',
           '**Schéma de supervision qui fonctionne :** approbation automatique des outils de lecture, approbation manuelle de chaque outil d\'écriture/shell, examen du journal d\'audit après les sessions longues.',
         ],
       },
@@ -1190,18 +1305,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Cline + Ollama est le seul stack qui a réalisé chaque type de tâche avec un coût de supervision prévisible.** Il fonctionne parce qu\'il est limité : un IDE (VS Code), un modèle, une porte d\'approbation par étape.',
         items: [
-          '**Ce que c\'est :** Cline est une extension VS Code qui transforme l\'éditeur en surface d\'agent autonome. Le modèle propose un plan en Plan mode, l\'exécute en Act mode via une surface d\'outils (read_file, write_to_file, replace_in_file, execute_command, list_files, search_files), et demande une approbation entre les étapes sauf si les outils sont sur une liste d\'approbation.',
+          '**Ce que c\'est :** Cline est une extension VS Code qui transforme l\'éditeur en surface d\'agent. Le modèle propose un plan en mode Plan, l\'exécute en mode Act avec des outils pour lire, rechercher, modifier et lancer des commandes, et demande une approbation entre les étapes sauf si les outils sont sur la liste d\'autorisation. Depuis la version 4, l\'extension repose sur le Cline SDK : les noms d\'outils diffèrent des anciens guides (read_files, search_codebase, editor, apply_patch, run_commands).',
           '**Pourquoi ça fonctionne :** le harness est opinionnaire. La surface d\'outils est petite et stable, le flux d\'approbation est en avant (chaque étape est une carte que vous acceptez ou rejetez), et le modèle ne voit que l\'éditeur — pas la machine entière. Les échecs sont récupérables parce que la dernière action est toujours à un clic d\'annulation.',
           '**Où ça brille :** refontes multi-fichiers (renommer un service sur 12 fichiers en une tâche), débogage exploratoire de bugs (« découvrir pourquoi ce test est instable » — Cline lit les fichiers de test adjacents, retrace les dépendances, propose une hypothèse, édite, exécute le test), et recherche limitée qui produit un livrable markdown à l\'intérieur du projet.',
-          '**Où ça trébuche :** tâches non-codage qui nécessitent HTTP externe (pas de navigateur natif). Le triage de brouillons d\'e-mails fonctionne seulement si vous connectez un serveur MCP ou des outils shell — et à ce moment-là vous configurez trois choses pour faire ce qu\'un outil plus petit et limité ferait directement.',
+          '**Où ça trébuche :** les tâches hors code qui dépendent de sites web. Cline peut récupérer du contenu web, mais travailler sur des pages avec connexion ou sur la messagerie demande un serveur MCP ou un agent de navigateur : vous configurez alors plusieurs choses pour faire ce qu\'un outil plus petit et ciblé ferait directement.',
           '**Coût de supervision :** ~5–12 approbations par tâche. La plupart sont des outils de lecture (bon marché, acceptation rapide). Les coûteux sont write_to_file et execute_command — réglez-les pour exiger une approbation manuelle et vous attraperez l\'appel rare mauvais avant qu\'il se produise.',
-          '**Coût des tokens :** élevé. Les contenus de fichier complets entrent dans la conversation alors que l\'agent les lit. Une refonte de 12 fichiers sur Qwen3-Coder 30B à 32K context épuise la fenêtre rapidement — basculez vers un modèle 128K-context (DeepSeek-V3, Llama 3.3 70B) pour le travail non-trivial. (DeepSeek a depuis publié DeepSeek-V4 — Flash/Pro — comme nouvelle génération à poids ouverts ; R1/V3 restent utilisables en local.)',
+          '**Coût en tokens :** élevé. Le contenu complet des fichiers entre dans la conversation à mesure que l\'agent les lit, si bien qu\'un refactoring de 12 fichiers remplit vite une fenêtre de 32K. Ces 32K sont un réglage, pas la limite du modèle : Qwen3-Coder 30B gère jusqu\'à 256K dans la bibliothèque Ollama. Pour un travail non trivial, augmentez la longueur de contexte si votre mémoire le permet.',
           'Pour la configuration Cline plus approfondie, y compris les listes d\'approbation automatique, voir [Continue.dev vs Cline vs Aider : Meilleur agent de codage local en 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Exécutez Cline contre Qwen3-Coder 30B (Q4_K_M, ~17 GB VRAM) pour les tâches de codage. Pour les tâches qui touchent plus de 6 fichiers en une session, basculez vers DeepSeek-V3 ou un autre modèle 128K-context — la fenêtre 32K sur Qwen3-Coder sera pleine avant que l\'agent ne termine.',
+            text: 'Utilisez Cline avec Qwen3-Coder 30B (Q4_K_M) pour le code. Pour les sessions touchant plus de 6 fichiers, élargissez la fenêtre de contexte : Ollama recommande au moins 64 000 tokens pour les agents et les outils de code, via OLLAMA_CONTEXT_LENGTH. Plus de contexte demande plus de mémoire : vérifiez avec ollama ps.',
           },
         ],
       },
@@ -1211,12 +1326,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Continue.dev Agent mode est le bon choix quand Cline est excessif.** Même IDE, même classe de modèle, surface plus petite — moins d\'approbations, horizon du plan plus court, consommation de tokens inférieure.',
         items: [
+          '**État du projet :** Continue a rejoint Cursor, et le dépôt continuedev/continue est désormais en lecture seule et n\'est plus activement maintenu. La dernière version 2.0.0 (19 juin 2026) s\'installe toujours sous Apache 2.0, mais n\'attendez plus de correctifs de bugs ou de sécurité. Pour une nouvelle installation, commencez par Cline.',
           '**Ce que c\'est :** Continue.dev est principalement une extension d\'autocomplétion et de chat pour VS Code et JetBrains, avec un Agent mode qui ajoute des appels d\'outils (lecture/écriture de fichiers, recherche dans la base de code, exécution de terminal) et une boucle de plan multi-étapes. L\'agent est plus contraint que celui de Cline — moins d\'outils, horizons par défaut plus courts, comportement autonome moins agressif.',
           '**Pourquoi ça fonctionne :** l\'audience d\'auteur de Continue.dev est les utilisateurs d\'autocomplétion, donc Agent mode hérite d\'une UX « petit, rapide, en avant ». Chaque édition atterrit comme un aperçu diff avant que le modèle ne touche le fichier. Les plans dépassent rarement 3–5 étapes, ce qui garde la consommation de tokens modeste et la piste d\'audit courte.',
           '**Où ça brille :** tâches à un ou deux fichiers, « expliquer cette région de base de code », « réécrire cette fonction avec ces contraintes », « ajouter un test pour cette méthode ». L\'agent s\'exécute sans traîner la base de code entière dans la conversation, donc un modèle 32K-context est confortable.',
           '**Où ça trébuche :** plans plus longs que 5 étapes. Les refontes multi-fichiers qui ont besoin de 8+ éditions s\'arrêtent parfois après 2–3 fichiers et demandent à l\'utilisateur de continuer. Ce n\'est pas un bug — c\'est le harness étant conservateur sur l\'horizon du plan — mais cela signifie que vous supervisez plus souvent que avec Cline sur la même tâche.',
           '**Coût de supervision :** ~4–8 approbations par tâche, pondérées vers les aperçus diff (signal élevé, acceptation rapide).',
-          '**Coût des tokens :** notablement inférieur à Cline parce que Continue.dev utilise son indice TF-IDF + embeddings pour récupérer les chunks pertinents plutôt que de diffuser des fichiers entiers. Un modèle 32K-context termine confortablement la plupart des tâches.',
+          '**Coût en tokens :** nettement inférieur à celui de Cline, car les plans sont plus courts et moins de contenu de fichiers entre dans la conversation. Un modèle à 32K de contexte termine la plupart des tâches sans difficulté.',
           'Quand choisir Continue.dev Agent plutôt que Cline : quand la tâche tient en 2–3 fichiers, quand le budget de tokens est serré, quand vous utilisez déjà Continue.dev pour l\'autocomplétion et voulez un outil et non deux.',
         ],
       },
@@ -1246,6 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**OpenInterpreter exécute les commandes shell trop facilement pour être laissé sans surveillance.** Il est réellement utile comme un REPL baby-sat — vous décrivez une tâche, il écrit du Python ou du shell, vous regardez s\'exécuter — et réellement dangereux à s\'en éloigner.',
         items: [
+          '**Depuis ce test :** le dépôt Open Interpreter fournit désormais un agent de code en Rust, dérivé d\'OpenAI Codex, avec des modes sandbox en lecture seule et en écriture dans l\'espace de travail. Le verdict ci-dessus porte sur l\'ancien outil d\'exécution de code en Python. PromptQuorum n\'a pas testé le nouvel agent.',
           '**Ce que c\'est :** OpenInterpreter est une CLI qui permet à un modèle d\'écrire et d\'exécuter du code (Python, shell, JavaScript, R) sur votre machine. L\'invite interactive demande une confirmation avant d\'exécuter chaque bloc — par défaut. Le cadrage est « Code Interpreter ChatGPT, localement ».',
           '**Pourquoi ça échoue comme agent autonome :** le prompt de sécurité est par bloc, et le modèle propose régulièrement les commandes shell qui semblent bénignes mais produisent des changements d\'état permanents (`rm` dans les chemins profonds, `pip install` dans le Python système, `git reset --hard`). Confirmer chaque bloc devient le travail — vous ne pouvez pas skimmer parce que le coût d\'approuver le mauvais bloc est non borné.',
           '**Le mode auto-confirm existe.** C\'est aussi d\'où chaque histoire d\'horreur vient. Nous ne recommandons pas d\'exécuter OpenInterpreter avec auto-confirm sur une machine qui a quelque chose dont vous vous souciez.',
@@ -1277,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**CrewAI + Ollama :** le plus facile des frameworks multi-agents à pointer vers un modèle local — les intégrations Ollama et LiteLLM sont documentées et matures. La conception à deux couches de CrewAI compte : les « Crews » (agents autonomes en jeu de rôles qui négocient leur propre étape suivante) héritent de la même dérive d\'état de remise que MetaGPT ; les « Flows » (séquences d\'étapes définies par le développeur, pilotées par événements, avec des agents comme nœuds typés) se comportent plus comme LangGraph et tiennent la route parce que c\'est le développeur — pas le modèle — qui décide de ce qui se passe ensuite.',
           '**Fiabilité de CrewAI :** nous n\'avons pas mené un échantillon assez large pour quantifier cela nous-mêmes ; les retours d\'expérience d\'utilisateurs de CrewAI en ligne convergent vers un écart de fiabilité significatif pour les exécutions non surveillées — considérez tout pourcentage précis, y compris ceux cités ailleurs, comme indicatif et non comme une mesure. L\'échec silencieux le plus courant est une divergence de nom de modèle entre la config CrewAI et ce qu\'Ollama a réellement téléchargé ; quand le serveur Ollama n\'est pas lancé, l\'échec apparaît au premier appel d\'outil sans avertissement préalable.',
-          '**AutoGen/AG2 + Ollama :** le tool-calling natif contre Ollama est supporté depuis Ollama 0.3.1 (`pip install pyautogen[ollama]`), avec une voie de endpoint compatible OpenAI disponible sur AG2 0.28+ et Ollama 0.5.7+. La configuration est plus fiable que celle de CrewAI dans nos tests informels — moins de pièces mobiles, une seule classe client (`api_type="ollama"`) — mais le schéma sous-jacent de conversation multi-agents (des agents débattant d\'un plan à travers les tours) heurte le même plafond de dérive de persona que MetaGPT après quelques tours.',
+          '**AutoGen/AG2 + Ollama :** l\'appel natif d\'outils avec Ollama est pris en charge depuis Ollama 0.3.1 dans l\'API classique `autogen`, désormais appelée AG2 Classic (`pip install autogen[ollama]`, en mode maintenance). AG2 v1.0 (juillet 2026) est une API différente, sous `import ag2`. La mise en place s\'est révélée plus fiable que celle de CrewAI dans nos tests informels (moins de pièces mobiles, une seule classe client, `api_type="ollama"`), mais la conversation multi-agents atteint le même plafond de dérive de rôle que MetaGPT après quelques tours.',
           '**Où les deux frameworks livrent réellement :** des pipelines déterministes avec un nombre fixe d\'étapes typées et une suite de tests — un travail d\'enrichissement de données qui redémarre proprement depuis n\'importe quelle étape, un routeur de tickets de support avec trois outils fixes. C\'est la même forme où LangGraph gagne, pour la même raison : l\'humain a décidé du flux de contrôle, le modèle ne fait que remplir des slots typés.',
           '**Où les deux frameworks échouent comme MetaGPT :** les tâches du type « donnez à la crew un objectif et laissez les agents décider de la division du travail ». L\'état de remise — ce qu\'un agent a appris, ce qu\'il a transmis au suivant — reste le maillon faible, peu importe le framework qui l\'enveloppe.',
           '**Verdict :** si « meilleur framework d\'orchestration multi-agents local » signifie un framework pour un pipeline de production à étapes typées, CrewAI Flows ou AutoGen/AG2 sont des choix raisonnables aux côtés de LangGraph — choisissez selon les conventions Python de votre équipe, pas selon un bake-off noté, puisque les trois convergent vers le même plafond de fiabilité une fois le flux de travail scripté. Si cela signifie des agents autonomes qui divisent une tâche ouverte par eux-mêmes, aucun des trois n\'y est encore.',
@@ -1293,7 +1410,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ce que nous avons vu en mai 2026 :** la configuration générique compatible OpenAI d\'AutoGPT-local classic ne s\'alignait pas proprement avec notre installation Ollama à l\'époque, et les prompts de planification internes — calibrés sur une génération de modèles antérieure — produisaient des plans malformés sur les modèles à poids ouverts que nous avons testés. C\'est un constat limité et daté issu de notre propre test, pas une affirmation sur l\'état de maintenance actuel du projet.',
           '**La boucle de planification dévie :** dans les exécutions qui ont commencé, l\'agent entre généralement dans un schéma d\'appel d\'outil circulaire en 2–4 minutes — relisant les mêmes fichiers, réexécutant les mêmes recherches, ne convergeant jamais sur la tâche. C\'est le mode d\'échec bien connu des boucles autonomes non limitées, exactement la chose que les harnesses limités (Cline, Continue.dev) évitent par conception, et c\'est un problème plus difficile pour les modèles à poids ouverts locaux, souvent plus petits, que pour les grands modèles hébergés.',
           '**Verdict :** AutoGPT-local classic s\'ajuste mal au travail d\'agent local sans surveillance en 2026 — son architecture de boucle de planification non limitée est le schéma le plus faible face aux harnesses limités comme Cline et Continue.dev, couverts ci-dessus. C\'est un verdict comparatif et architectural, pas une affirmation que le projet AutoGPT lui-même n\'est pas maintenu ou est abandonné — il ne l\'est pas.',
-          '**Pour le tableau actuel :** le projet dans son ensemble est très actif (des centaines de problèmes ouverts, des commits arrivant la même semaine que notre dernière vérification), mais cette activité se concentre sur AutoGPT Platform, la version payante et hébergée, pas sur l\'agent CLI classic évalué ici. Consultez notre [revue complète AutoGPT 2026](/fr/power-local-llm/autogpt-local-review) pour la scission classic vs Platform, la différence de licence MIT/Polyform, et comment pointer AutoGPT classic vers Ollama si vous voulez tout de même l\'essayer.',
+          '**La situation actuelle :** le projet dans son ensemble est très actif (la dernière version de la plateforme, v0.12.3, date du 9 décembre 2026), mais cette activité se concentre sur l\'AutoGPT Platform hébergée, pas sur l\'agent CLI classique évalué ici. Consultez notre [revue complète AutoGPT 2026](/fr/power-local-llm/autogpt-local-review) pour la scission classic/Platform, la différence de licence MIT/Polyform et la façon de pointer AutoGPT classic vers Ollama si vous voulez tout de même l\'essayer.',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: 'Comment fiabiliser les tâches à plusieurs étapes d\'un agent local',
+        content:
+          '**Les erreurs se cumulent : si chaque étape réussissait 95 % du temps et que les échecs étaient indépendants, 5 étapes aboutiraient environ 77 % du temps et 10 étapes environ 60 %.** Des tâches courtes et des contrôles stricts aident plus que de longs prompts.',
+        items: [
+          '**Fixez la longueur de contexte vous-même.** Ollama choisit la valeur par défaut selon la VRAM : 4K sous 24 GiB, 32K de 24 à 48 GiB, 256K à partir de 48 GiB. Il recommande au moins 64 000 tokens pour les agents et les outils de code.',
+          '**Limitez les boucles.** Arrêtez l\'exécution quand le même outil est appelé trois fois de suite avec les mêmes arguments.',
+          '**Vérifiez l\'effet, pas l\'affirmation.** Lisez le diff git ou lancez les tests ; un agent peut annoncer une réussite sans rien avoir modifié.',
+          '**Validez les arguments des outils.** Rejetez un appel non conforme au schéma et renvoyez l\'erreur au modèle.',
+          '**Découpez les longs travaux.** Faites un commit après chaque sous-tâche : une mauvaise étape ne coûte alors qu\'un revert.',
+          'Pour choisir le modèle, voir [les meilleurs modèles locaux pour l\'appel d\'outils](/fr/power-local-llm/best-local-models-tool-calling-2026).',
         ],
       },
       demosVsReality: {
@@ -1352,8 +1483,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La plupart des gens devraient installer Cline + Ollama et arrêter.** L\'arbre de décision ci-dessous couvre les cas où un autre stack est le bon choix.',
         columns: ['Votre situation', 'Choisir'],
         rows: [
-          { 'Votre situation': 'Je veux un agent local pour les tâches de codage (refonte, débogage, éditions multi-fichiers) dans VS Code', 'Choisir': 'Cline + Ollama avec Qwen3-Coder 30B (ou DeepSeek-V3 pour context 128K)' },
-          { 'Votre situation': 'J\'utilise déjà Continue.dev pour l\'autocomplétion et je veux un agent plus léger pour les petites tâches', 'Choisir': 'Continue.dev Agent mode dans la même installation' },
+          { 'Votre situation': 'Je veux un agent local pour les tâches de codage (refonte, débogage, éditions multi-fichiers) dans VS Code', 'Choisir': 'Cline + Ollama avec Qwen3-Coder 30B et une fenêtre de contexte de 64K ou plus' },
+          { 'Votre situation': 'J\'utilise déjà Continue.dev pour l\'autocomplétion et je veux un agent plus léger pour les petites tâches', 'Choisir': 'Continue.dev Agent mode dans la même installation (n\'est plus maintenu)' },
           { 'Votre situation': 'Je veux un agent qui peut piloter un navigateur, interroger une base de données, et lire les fichiers', 'Choisir': 'Cline + Ollama avec les serveurs MCP connectés (système de fichiers, sqlite, puppeteer)' },
           { 'Votre situation': 'Je veux un REPL local « code interpreter » — écrire du code, exécuter du code, itérer', 'Choisir': 'OpenInterpreter, mais ne le laissez pas sans surveillance' },
           { 'Votre situation': 'J\'ai un flux de travail de production avec des outils déterministes et j\'ai besoin d\'orchestration', 'Choisir': 'LangGraph + Ollama, avec une vraie suite de tests pour le graphe' },
@@ -1364,17 +1495,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: 'Arbre de décision pour choisir un stack d\'agent IA local : Cline + Ollama pour le codage multi-fichiers, Continue.dev Agent pour les tâches plus légères, LangGraph/CrewAI Flows/AutoGen-AG2 pour les pipelines de production scriptés, et aucun stack encore pour l\'autonomie totalement non supervisée.',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: 'Ce qui a changé depuis ces tests : versions et état des projets',
+        content:
+          '**Plusieurs des outils testés ont changé en profondeur depuis nos tests de mai 2026, et aucun verdict n\'a été refait.** Vérifiez l\'état actuel avant d\'installer quoi que ce soit.',
+        columns: ['Projet', 'Ce qui a changé', 'Conséquence'],
+        rows: [
+          { 'Projet': 'Cline', 'Ce qui a changé': 'Extension reconstruite sur le Cline SDK (version 4) ; v4.1.28 du 26 novembre 2026', 'Conséquence': 'Noms d\'outils différents' },
+          { 'Projet': 'Continue.dev', 'Ce qui a changé': 'A rejoint Cursor ; dépôt en lecture seule ; dernière version 2.0.0 (19 juin 2026)', 'Conséquence': 'Fonctionne, sans nouveaux correctifs' },
+          { 'Projet': 'OpenInterpreter', 'Ce qui a changé': 'Le dépôt fournit désormais un agent de code en Rust dérivé d\'OpenAI Codex', 'Conséquence': 'Ce n\'est plus l\'outil Python testé' },
+          { 'Projet': 'AG2', 'Ce qui a changé': 'v1.0 (27 juillet 2026) a déplacé l\'API autogen classique vers AG2 Classic (maintenance)', 'Conséquence': 'Vérifiez le paquet de chaque tutoriel' },
+          { 'Projet': 'Microsoft AutoGen', 'Ce qui a changé': 'Dépôt archivé ; Microsoft oriente les nouveaux utilisateurs vers Agent Framework', 'Conséquence': 'N\'y démarrez pas de nouveau projet' },
+          { 'Projet': 'MetaGPT', 'Ce qui a changé': 'Dernière version v0.8.1 (avril 2024) ; dernier push en janvier 2026', 'Conséquence': 'Inactif depuis plus de 3 mois' },
+          { 'Projet': 'LangGraph et CrewAI', 'Ce qui a changé': 'Tous deux ont publié des versions en décembre 2026', 'Conséquence': 'Développement actif' },
+        ],
+        items: [
+          '**D\'autres frameworks d\'agents locaux, parfois plus récents :** Microsoft Agent Framework (Python et .NET, avec client Ollama), smolagents (agents qui agissent en écrivant du code), Pydantic AI (sorties typées), AgentScope (avec sandbox) et OpenJarvis de Stanford (agents personnels sur l\'appareil). PromptQuorum n\'en a testé aucun.',
+        ],
+      },
       outlook: {
         id: 'outlook',
         title: 'Ce que 2027 apportera probablement',
         content:
           '**La planification d\'horizons longs s\'améliorera graduellement ; l\'autonomie sans supervision sur les tâches réelles ne se produit pas cette année.** Deux prédictions spécifiques, formulées prudemment.',
         items: [
-          '**La fiabilité des appels d\'outils continuera à monter.** La tendance de Llama 3 → Llama 3.3, Qwen3 → Qwen3, et l\'étape de changement Gemma 3 → Gemma 4 pointent tous vers une chose : l\'entraînement des appels d\'outils est le passage de post-entraînement le moins coûteux et le plus impactant. Attendez-vous à ce que les modèles de classe 7B deviennent des outils de tool-calling fiables en fin 2026 / début 2027, ce qui abaisse significativement la barre de matériel pour les agents.',
+          '**La fiabilité des appels d\'outils continuera de progresser.** Le passage de Llama 3 à Llama 3.3, de Qwen2.5 à Qwen3 et de Gemma 3 à Gemma 4 montre la même chose : l\'entraînement aux appels d\'outils est la passe de post-entraînement la moins coûteuse et la plus efficace. On peut s\'attendre à des modèles de classe 7B fiables sur les appels d\'outils courant 2027, ce qui abaisserait nettement le matériel requis.',
           '**Les horizons du plan s\'allongeront.** L\'horizon fiable actuel d\'~5 étapes atteindra probablement 8–10 étapes sans les problèmes de dérive. Cela rend les agents limités de style Cline meilleurs ; cela ne rend pas les agents non limités de style AutoGPT fonctionner.',
           '**Les systèmes multi-agents n\'auront pas leur percée.** Le problème structurel (état de remise, dérive de persona, travail redondant) n\'est pas une question d\'échelle de modèle. Les harnesses d\'agent unique avec les scratchpads plus longs continueront à battre le jeu de rôles multi-agents.',
           '**Le modèle « assistant supervisé » gagne.** Les agents qui livrent du travail en 2027 ressembleront à Cline 2.0 — les meilleures surfaces d\'outils, les approbations plus lisses, les horizons de plan plus longs — pas comme un relancement réussi d\'AutoGPT.',
-          '**Couverture honnête :** n\'importe lequel de ceux-ci pourrait être faux. La technologie se déplace assez rapidement qu\'une version de modèle en Q3 2026 pourrait changer l\'équation de coût de supervision. Réévaluez cet article en novembre 2026.',
+          '**Réserve honnête :** chacune de ces prévisions peut se révéler fausse. Les modèles à poids ouverts publiés depuis nos tests de mai 2026 pourraient changer l\'équation du coût de supervision, et les verdicts présentés ici n\'ont pas été refaits avec eux.',
         ],
       },
       commonMistakes: {
@@ -1383,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Erreur 1 : optimiser pour l\'autonomie.** « Combien de temps peut-il s\'exécuter sans surveillance » est la mauvaise métrique. « Combien d\'approbations pour atterrir la tâche » est la bonne. Choisir un stack sur les benchmarks d\'autonomie vous obtient AutoGPT ; choisir sur le coût de supervision vous obtient Cline.',
           '**Erreur 2 : petits modèles pour le travail des appels d\'outils.** N\'importe quoi sous 7B (p. ex. Gemma 3 2B) — et la plupart des modèles de 7B–13B de but général sans fine-tuning des appels d\'outils — émet des appels d\'outils malformés. Utilisez Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, ou Llama 3.3 70B et arrêtez de combattre le harness.',
-          '**Erreur 3 : context 32K pour le travail multi-fichiers.** Cline diffuse les contenus de fichier complets dans la conversation ; une tâche de 8 fichiers peut faire exploser les tokens 32K avant le raisonnement. Utilisez un modèle 128K-context (DeepSeek-V3, Llama 3.3 70B) pour les tâches non-triviales multi-fichiers.',
+          '**Erreur 3 : une petite fenêtre de contexte pour du travail multi-fichiers.** Cline injecte le contenu complet des fichiers dans la conversation ; une tâche de 8 fichiers peut dépasser 32K tokens avant même le raisonnement. Augmentez la longueur de contexte (Ollama recommande au moins 64 000 tokens pour les agents) et vérifiez avec ollama ps que le modèle tient toujours en mémoire GPU.',
           '**Erreur 4 : auto-approuver tout.** Le toggle « approuver tout » est la rampe d\'accès à « l\'agent a supprimé mes fichiers ». Auto-approuvez seulement les outils de lecture ; exigez une approbation manuelle pour les écritures et le shell.',
           '**Erreur 5 : écritures de base de données de production d\'un agent.** Exécutez un rôle de lecture seule par défaut. Un rôle inscriptible séparé existe seulement pour la durée des tâches qui l\'exigent explicitement. Le coût d\'une mauvaise écriture est non borné.',
           '**Erreur 6 : construire un orchestrateur LangGraph personnalisé avant d\'essayer Cline.** 90% des cas d\'usage « j\'ai besoin d\'un agent personnalisé » sont suffisamment limités que Cline + quelques serveurs MCP est la bonne réponse. Construisez personnalisé seulement quand la forme du flux de travail est réellement incompatible avec les harnesses existants.',
@@ -1397,12 +1547,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Référentiel Cline GitHub](https://github.com/cline/cline) — agent de codage autonome, documentation de surface d\'outils, configuration d\'approbation automatique.',
           '[Documentation Continue.dev](https://docs.continue.dev/) — mode agent, indexation de base de code, configuration du fournisseur.',
-          '[Documentation LangGraph](https://langchain-ai.github.io/langgraph/) — bibliothèque d\'orchestration, sémantique de machine d\'état, interruptions humaines dans la boucle.',
-          '[Référentiel OpenInterpreter GitHub](https://github.com/OpenInterpreter/open-interpreter) — agent d\'exécution de code, modes de sécurité, intégration de modèle local.',
-          '[Référentiel MetaGPT GitHub](https://github.com/geekan/MetaGPT) — framework multi-agents, définitions de rôle, configuration du fournisseur local.',
+          '[Documentation LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — bibliothèque d\'orchestration, sémantique de machine d\'état, interruptions humaines dans la boucle.',
+          '[Référentiel OpenInterpreter GitHub](https://github.com/openinterpreter/openinterpreter) — agent d\'exécution de code, modes de sécurité, intégration de modèle local.',
+          '[Référentiel MetaGPT GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multi-agents, définitions de rôle, configuration du fournisseur local.',
           '[Documentation CrewAI](https://docs.crewai.com/) — architecture Crews vs Flows, intégration locale Ollama/LiteLLM.',
           '[Guide Ollama d\'AG2 (AutoGen)](https://docs.ag2.ai/latest/docs/user-guide/models/ollama/) — tool-calling natif, configuration d\'endpoint compatible OpenAI pour les modèles locaux.',
           '[Bibliothèque de modèles Ollama](https://ollama.com/library) — modèles locaux disponibles, drapeaux de support des appels d\'outils, options de quantification.',
+          '[Dépôt Continue](https://github.com/continuedev/continue) et [continue.dev](https://continue.dev) — avis de lecture seule, version finale 2.0.0, arrivée chez Cursor.',
+          '[Dépôt AutoGen](https://github.com/microsoft/autogen) — avis d\'archivage ; [versions AG2](https://github.com/ag2ai/ag2/releases) — v1.0 et séparation d\'AG2 Classic.',
+          '[Microsoft Agent Framework : Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — prise en charge des modèles locaux.',
+          '[Longueur de contexte d\'Ollama](https://docs.ollama.com/context-length) — valeurs par défaut selon la VRAM et recommandation de 64 000 tokens.',
+          '[EIA Electric Power Monthly, tableau 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — prix résidentiel moyen de l\'électricité aux États-Unis, septembre 2026.',
         ],
       },
       faq: {
@@ -1411,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Que signifie le message de Cline « hit repeated tool call failures, try guiding it with a new prompt » ?',
-            a: 'C\'est le garde-fou propre à Cline contre le schéma d\'appels d\'outils en boucle mesuré dans cet article : l\'agent a appelé un outil, obtenu un résultat inutilisable, et répété le même appel (ou un équivalent) suffisamment de fois pour que Cline s\'arrête et demande une intervention humaine plutôt que de boucler silencieusement. Ce n\'est pas un bug — c\'est le mécanisme d\'approbation qui fonctionne comme prévu. Corrigez-le en donnant à Cline une instruction plus précise (nommez le fichier ou la fonction exacte plutôt que de répéter la tâche initiale trop large), ou vérifiez si le modèle local dispose d\'assez de contexte restant (un modèle à contexte 32K peut manquer d\'espace en cours de tâche s\'il diffuse des fichiers entiers — passez à un modèle à 128K comme DeepSeek-V3 pour le travail multi-fichiers). Si cela se reproduit toujours sur le même fichier, le modèle hallucine peut-être un chemin ou un symbole qui n\'existe pas — ouvrez le fichier vous-même pour vérifier avant de relancer.',
+            a: 'C\'est le garde-fou propre à Cline contre le schéma d\'appels d\'outils en boucle mesuré dans cet article : l\'agent a appelé un outil, obtenu un résultat inutilisable, et répété le même appel (ou un équivalent) suffisamment de fois pour que Cline s\'arrête et demande une intervention humaine plutôt que de boucler silencieusement. Ce n\'est pas un bug — c\'est le mécanisme d\'approbation qui fonctionne comme prévu. Corrigez-le en donnant à Cline une instruction plus précise (nommez le fichier ou la fonction exacte plutôt que de répéter la tâche initiale trop large), ou vérifiez si le modèle local dispose d\'assez de contexte restant (un modèle à contexte 32K peut manquer d\'espace en cours de tâche s\'il diffuse des fichiers entiers — augmentez la longueur de contexte (au moins 64 000 tokens) pour le travail multi-fichiers). Si cela se reproduit toujours sur le même fichier, le modèle hallucine peut-être un chemin ou un symbole qui n\'existe pas — ouvrez le fichier vous-même pour vérifier avant de relancer.',
           },
           {
             q: 'Les agents IA autonomes sont-ils vraiment utiles en 2026 ?',
@@ -1423,7 +1578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel stack d\'agents est le plus fiable pour le travail réel en 2026 ?',
-            a: 'Cline + Ollama est le choix par défaut pour les tâches de type codage (refontes, débogage, travail multi-fichiers). Associez-le à Qwen3-Coder 30B pour le travail quotidien ou DeepSeek-V3 / Llama 3.3 70B quand vous avez besoin de context 128K. Continue.dev Agent mode est l\'alternative plus légère pour les tâches à un ou deux fichiers. Les deux sont limités, bien maintenus, et exécutent à l\'intérieur de l\'éditeur avec des portes d\'approbation explicites.',
+            a: 'Cline + Ollama est le choix par défaut pour les tâches de type codage (refontes, débogage, travail multi-fichiers). Associez-le à Qwen3-Coder 30B pour le travail quotidien et élargissez sa fenêtre de contexte, ou utilisez Llama 3.3 70B, quand une tâche dépasse 32K. Continue.dev Agent mode est l\'alternative plus légère pour les tâches à un ou deux fichiers. Les deux sont limités et s\'exécutent dans l\'éditeur avec des portes d\'approbation explicites. Continue.dev n\'est plus maintenu (dernière version 2.0.0) : préférez Cline pour une nouvelle installation.',
           },
           {
             q: 'Combien de supervision les agents ont-ils vraiment besoin en 2026 ?',
@@ -1455,7 +1610,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les agents s\'amélioreront-ils significativement en 2027 ?',
-            a: 'La fiabilité des appels d\'outils continuera à monter — attendez-vous à ce que les modèles de classe 7B deviennent des outils de tool-calling fiables en fin 2026 / début 2027. Les horizons du plan s\'allongeront de ~5 étapes fiables à 8–10. Les systèmes multi-agents n\'auront pas leur percée — les problèmes structurels (état de remise, dérive de persona, travail redondant) ne sont pas une question d\'échelle de modèle. L\'autonomie sans supervision sur les tâches réelles est improbable en 2027 ; « Cline 2.0 » — meilleures surfaces d\'outils, approbations plus lisses — est le chemin réaliste.',
+            a: 'La fiabilité des appels d\'outils continuera à monter — attendez-vous à ce que les modèles de classe 7B deviennent des outils de tool-calling fiables courant 2027. Les horizons du plan s\'allongeront de ~5 étapes fiables à 8–10. Les systèmes multi-agents n\'auront pas leur percée — les problèmes structurels (état de remise, dérive de persona, travail redondant) ne sont pas une question d\'échelle de modèle. L\'autonomie sans supervision sur les tâches réelles est improbable en 2027 ; « Cline 2.0 » — meilleures surfaces d\'outils, approbations plus lisses — est le chemin réaliste.',
+          },
+          {
+            q: 'Puis-je exécuter un agent IA autonome entièrement en local et auto-hébergé ?',
+            a: 'Oui. Un modèle servi par Ollama sur votre machine, associé à un harnais open source comme Cline (Apache-2.0), fait tourner la boucle de l\'agent en local. Définissez OLLAMA_NO_CLOUD=1 pour désactiver les fonctions cloud d\'Ollama. La récupération de pages web, les serveurs MCP et tout fournisseur d\'API ajouté peuvent toutefois envoyer des données à l\'extérieur : vérifiez chaque outil activé.',
+          },
+          {
+            q: 'Comment les agents locaux gèrent-ils la mémoire et comment l\'évaluer ?',
+            a: 'Trois couches sont courantes : la fenêtre de contexte, des fichiers du projet lus au début de la tâche et une couche de mémoire séparée comme Mem0 ou Letta. PromptQuorum n\'a pas testé ces couches. Évaluez sur vos propres tâches : l\'agent retrouve-t-il une décision d\'une session précédente, remplace-t-il les informations périmées, combien d\'approbations faut-il avec et sans mémoire ?',
+          },
+          {
+            q: 'Comment exécuter sans danger le code généré par un agent local ?',
+            a: 'Exécutez-le dans un conteneur ou une machine virtuelle jetable, avec seulement l\'espace de travail monté, sans secrets et sans réseau par défaut. Une microVM (par exemple Firecracker) ou gVisor isole plus fortement qu\'un conteneur ordinaire. Si l\'agent doit installer des dépendances, n\'autorisez qu\'un miroir de paquets ou une liste blanche. Cela réduit le risque sans le supprimer.',
+          },
+          {
+            q: 'Un agent autonome local peut-il automatiser mon navigateur ?',
+            a: 'En partie. Cline peut récupérer des pages web. Cliquer sur des sites et remplir des formulaires demande un agent de navigateur comme [Nanobrowser](/fr/power-local-llm/nanobrowser-review) ou la bibliothèque Browser Use ; aucun des deux ne faisait partie des tests ci-dessus. Une page web peut contenir des instructions cachées (injection de prompt) : approuvez chaque envoi et tenez ces agents à l\'écart des comptes bancaires et d\'administration.',
           },
         ],
       },
@@ -1478,8 +1649,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'ローカルAIエージェント2026年：実際に機能するもの（そして失敗するもの）',
@@ -1497,7 +1668,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -1519,7 +1689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local llm agent comparison',
     ],
     leadAnswerBlock:
-      '6つのローカルAIエージェントスタックを30日間テストしました。2つは本番実務に適しています。3つは予想外に失敗します。1つは実質的に使用不可能です。以下は名前が付けられた失敗を伴う具体的な評決です。',
+      '6つのローカルAIエージェントスタックを30日間テストしました。2つは本番実務に適しています。3つは予想外に失敗します。1つは実質的に使用不可能です。以下は名前が付けられた失敗を伴う具体的な評決です。その後Continue.devは開発を終了しているため（最終版2.0.0）、新規導入はClineから始めることをおすすめします。',
     gammaEmbedUrl: '/presentations/autonomous-local-agents-actually-work-static.html',
     gammaDescription: 'スライドデッキは以下をカバー：6つのローカルエージェントスタックのうち4つが失敗する理由（名前付き評決）、30日間テスト方法論（6スタック×5タスク）、実際の指標としての監視コスト（3〜12対40以上の承認）、エージェントが無人で実行してはいけないタスク、最適なスタック選択の決定表。PDFをローカルAIエージェント評価参照カードとしてダウンロード。',
     sections: {
@@ -1641,6 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueAgent: {
         title: 'Continue.dev: IDE統合が最優先の場合',
         content: [
+          '**プロジェクトの状況**: ContinueはCursorに合流し、continuedev/continueリポジトリは読み取り専用となり、積極的な保守は終了しました。最終版2.0.0（2026年6月19日）はApache 2.0のまま導入できますが、今後の不具合修正やセキュリティ修正は期待できません。新しく導入する場合はClineから始めてください。',
           'Continue.dev は VS Code、JetBrains IDE、その他のエディタで動作する IDE 統合プラットフォームです。複数の LLM プロバイダ（OpenAI、Anthropic、ローカル Ollama）をサポートします。',
           '**成功率**: Task 1（コード生成）100%、Task 4（ドキュメント解析）100%、Task 5（メールトリアージ）85%。Task 2（デバッグ）と Task 3（リファクタリング）では約 60% の成功率。',
           '**失敗の理由**: ローカルモデル（Qwen3-Coder）では、複雑なコンテキストでのデバッグとリファクタリングが難しい。API ベースのモデルを使用する場合、精度は向上します。',
@@ -1661,6 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       openinterpreter: {
         title: 'OpenInterpreter: セキュリティリスクが高い',
         content: [
+          '**このテスト以降**: Open Interpreterのリポジトリは現在、OpenAI Codexから派生したRust製コーディングエージェントを配布しており、読み取り専用と作業フォルダー書き込みのサンドボックスモードがあります。以下の評価は以前のPython版コード実行ツールに関するものです。PromptQuorumは新しいエージェントをテストしていません。',
           'OpenInterpreter は、LLM にシステムコマンド（Python、JavaScript、shell）をリアルタイムで実行させるフレームワークです。「コード実行」の柔軟性が高い反面、セキュリティリスクが深刻です。',
           '**成功率**: Task 1（コード生成）では 100% に見えますが、実行許可なしでシステムコマンドを実行する傾向があるため、本番環境では使用不可能です。Task 3（リファクタリング）、Task 4（解析）では 0% 成功。',
           '**失敗の理由**: サンドボックス化なしでファイルシステムにアクセスしすぎます。誤ったコマンド実行が予想以上に発生します。',
@@ -1687,6 +1859,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**セットアップの複雑さ**: 中程度。ただし、実際の動作は期待値とズレが大きいです。',
           '**これはアーキテクチャの評価であり、プロジェクト放棄の話ではありません**: 上記はクラシックなAutoGPT CLIエージェントのアンスコープド・ループ・アーキテクチャに対する評価です。AutoGPTのGitHubリポジトリ自体は現在も活発に更新が続いています。運営組織はその後、有償のホスティング製品「AutoGPT Platform」への機能開発に軸足を移しており、元のCLIエージェントは `classic/` フォルダに残ってメンテナンスとセキュリティ関連のコミットは受けていますが、新機能は追加されていません。',
           '**実務推奨**: クラシック版AutoGPTは単純な探索タスク用の実験的プロトタイプに留め、実務的なワークフロー自動化には向きません。クラシック版とPlatform版の違い、ライセンスの違い、Ollamaでクラシック版AutoGPTを動かす方法については、[AutoGPTレビュー](/ja/power-local-llm/autogpt-local-review) で詳しく解説しています。',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: 'ローカルエージェントの多段階タスクを安定させる方法',
+        content:
+          '**誤りは積み重なります。各ステップの成功率が95%で失敗が独立だと仮定すると、5ステップの完走は約77%、10ステップでは約60%です。**長いプロンプトより、短いタスクと厳格な確認のほうが効果があります。',
+        items: [
+          '**コンテキスト長は自分で決めます。**Ollamaの既定値はVRAMで決まり、24 GiB未満は4K、24～48 GiBは32K、48 GiB以上は256Kです。エージェントやコーディングツールには64,000トークン以上が推奨されています。',
+          '**ループに上限を設けます。**同じツールが同じ引数で3回続けて呼ばれたら停止します。',
+          '**報告ではなく結果を確認します。**git diffを読むかテストを実行してください。エージェントは何も変えていなくても成功と報告することがあります。',
+          '**ツールの引数を検証します。**スキーマに合わない呼び出しは拒否し、エラーをモデルに返します。',
+          '**長い作業は分割します。**サブタスクごとにcommitすれば、誤ったステップはrevert一回で戻せます。',
+          'モデル選びは[ツール呼び出しに適したローカルモデル](/ja/power-local-llm/best-local-models-tool-calling-2026)を参照してください。',
         ],
       },
       demosVsReality: {
@@ -1718,7 +1904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '以下のいずれかに当てはまる場合、ローカルAIエージェントを本番環境で使用しないでください：',
           '• **金銭的なトランザクション**: エージェントが決済、振込、価格設定を行う場合。エラーの代償が大きすぎます。',
-          '• **個人情報の処理**: エージェントが住所、社会保障番号、クレジットカード情報を処理する場合。GDPR / METI / 中国のデータセキュリティ法では、監査証跡が必須です。',
+          '• **個人情報の処理**: エージェントが住所、社会保障番号、クレジットカード情報を処理する場合。GDPR、METIの指針、中国のデータセキュリティ法などの対象となる場合は、監査証跡が求められることがあります。具体的な要件は専門家に確認してください。',
           '• **重要インフラ**: 医療、電力網、輸送システムのコマンド実行。失敗の代償が人命に関わります。',
           '• **法的文書の作成**: エージェントが契約書や規制文書を生成する場合。法的責任は人間にあり、エージェントの出力を監査できない場合は使用不可。',
           '• **本番運用メンテナンス**: エージェントが本番データベースで DELETE、DROP、ALTER を実行する場合。必ず手動レビューを実施してください。',
@@ -1731,21 +1917,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ローカル AI エージェントは成熟していません。** 以下が明らかです：',
           '1. **2 つのスタックだけが信頼できます**：Cline + Ollama（コード関連）と Continue.dev（IDE統合）。どちらも、人間の監視が常に必要です。',
           '2. **残りの 4 つは実験的です**：LangGraph、AutoGPT、OpenInterpreter、MetaGPT はすべて、本番環境での使用にはリスクが高すぎます。',
-          '3. **セキュリティと責任が不透明です**：規制環境（GDPR、METI、中国のデータセキュリティ法）では、エージェントの行動を証明可能な方法で監査する必要があります。現在のツールはその能力を持たないか、監視コストが禁止的に高い。',
+          '3. **セキュリティと責任が不透明です**：規制環境（GDPR、METI、中国のデータセキュリティ法）では、エージェントの行動を証明可能な方法で監査することが求められる場合があります。現在のツールはその能力を持たないか、監視コストが禁止的に高い。',
           '4. **監視コストが隠れています**：デモでは自動化に見えますが、現実には、人間の監視なしで 2 時間以上の実行は予測不可能です。',
         ],
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: 'ローカルAIエージェントスタックを選ぶための意思決定フロー：複数ファイルのコーディングにはCline + Ollama、軽いタスクにはContinue.dev Agent、スクリプト化された本番パイプラインにはLangGraph/CrewAI Flows/AutoGen-AG2、完全に監視なしの自律性にはまだ対応するスタックはない。',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: 'このテスト以降の変化：リリースとプロジェクトの状況',
+        content:
+          '**上で扱ったツールのいくつかは2026年5月のテスト以降に大きく変わりました。評価はやり直していません。**インストール前に現在の状況を確認してください。',
+        columns: ['プロジェクト', '何が変わったか', '意味'],
+        rows: [
+          { 'プロジェクト': 'Cline', '何が変わったか': '拡張機能をCline SDKで再構築（バージョン4）。v4.1.28は2026年11月26日', '意味': 'ツール名が従来の解説と異なる' },
+          { 'プロジェクト': 'Continue.dev', '何が変わったか': 'Cursorに合流。リポジトリは読み取り専用。最終版2.0.0（2026年6月19日）', '意味': '導入は可能だが今後の修正はない' },
+          { 'プロジェクト': 'OpenInterpreter', '何が変わったか': '現在のリポジトリはOpenAI Codexから派生したRust製コーディングエージェント', '意味': 'テストしたPython版とは別物' },
+          { 'プロジェクト': 'AG2', '何が変わったか': 'v1.0（2026年7月27日）で従来のautogen APIをAG2 Classic（保守モード）へ分離', '意味': '解説がどのパッケージか確認' },
+          { 'プロジェクト': 'Microsoft AutoGen', '何が変わったか': 'リポジトリはアーカイブ。新規利用者にはAgent Frameworkを案内', '意味': '新規開発には使わない' },
+          { 'プロジェクト': 'MetaGPT', '何が変わったか': '最新リリースはv0.8.1（2024年4月）。最後のpushは2026年1月', '意味': '3か月以上動きがない' },
+          { 'プロジェクト': 'LangGraphとCrewAI', '何が変わったか': 'どちらも2026年12月にリリースを公開', '意味': '活発に開発中' },
+        ],
+        items: [
+          '**その他の、または新しいローカルエージェント向けフレームワーク**には、Microsoft Agent Framework（Pythonと.NET、Ollamaクライアントあり）、smolagents（コードを書いて行動するエージェント）、Pydantic AI（型付き出力）、AgentScope（サンドボックス対応）、スタンフォードのOpenJarvis（端末上の個人エージェント）があります。PromptQuorumはいずれもテストしていません。',
+        ],
+      },
       outlook: {
-        title: '今後の見通し（2026年下半期）',
+        title: '2027年の見通し',
         content: [
-          '現在の軌跡に基づいて、以下の改善が予想されます：',
-          '• **Tool-calling の改善**: LangGraph と MetaGPT は、より信頼性の高い Tool-calling メカニズムを統合すると予想されます。これにより、複数ステップのワークフローの失敗率が低下します。',
-          '• **メモリ管理**: LangGraph がメモリ使用量の最適化に投資すれば、30 分以上の実行が現実的になります。',
-          '• **セキュリティサンドボックス**: OpenInterpreter のような「任意コード実行」フレームワークは、強制的なサンドボックス化を導入しない限り、本番環境では使用禁止のままです。',
-          '• **規制フレームワークの統合**: GDPR、METI、中国のデータセキュリティ法への対応が組み込まれるまで、エンタープライズ採用は制限されたままです。',
-          '**予測**: 2026 年第 4 四半期までに、Cline と LangGraph が本番環境向けの「ほぼ安全」なスタックになる可能性があります。OpenInterpreter と MetaGPT は、設計上の課題（サンドボックス化なしのコード実行、過度なマルチエージェント調整オーバーヘッド）から、主流採用にはまだ時間がかかると見られます。AutoGPT については、この評価はクラシックCLIエージェントのみを指します。プロジェクト全体としては、有償のホスティング製品「AutoGPT Platform」への投資が続いており活発です。',
+          'ここからは予測であり、保証ではありません。',
+          '• **ツール呼び出し**: 2027年中には7Bクラスのモデルでも安定して呼び出せるようになり、必要なハードウェアが下がると予想します。',
+          '• **計画の長さ**: 安定して進められる約5ステップは8～10ステップへ伸びる見込みです。',
+          '• **マルチエージェント**: 引き継ぎ状態や役割のぶれという構造的な問題は残ると考えます。',
+          '• **留意点**: 2026年5月のテスト以降に公開された新しいオープンウェイトモデルで状況が変わる可能性があります。評価はやり直していません。',
         ],
       },
       commonMistakes: {
@@ -1782,6 +1986,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '  • MetaGPT: metagpt 0.6.0',
           '**タスクリポジトリ**: GitHub で利用可能（エンタープライズクライアント向けの NDA 下）',
           '**再現可能性**: すべてのテストは 3 回実施され、結果は確認されています。ローカルハードウェアと API ベースのモデルでの実行パスが異なるため、具体的なセットアップ詳細はドキュメント化されています。',
+          '[Continueのリポジトリ](https://github.com/continuedev/continue)と[continue.dev](https://continue.dev)：読み取り専用の告知、最終版2.0.0、Cursorへの合流。',
+          '[AutoGenのリポジトリ](https://github.com/microsoft/autogen)：アーカイブの告知。[AG2のリリース](https://github.com/ag2ai/ag2/releases)：v1.0とAG2 Classicの分離。',
+          '[Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama)：ローカルモデル対応。',
+          '[Ollamaのコンテキスト長](https://docs.ollama.com/context-length)：VRAM別の既定値と64,000トークンの推奨。',
         ],
       },
       relatedReading: {
@@ -1802,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
         {
           q: 'Cline が「hit repeated tool call failures, try guiding it with a new prompt」と表示するのはどういう意味ですか？',
-          a: 'これは、本記事で計測している「循環的なツール呼び出し」パターンに対する Cline 自身の安全機構です。エージェントがツールを呼び出し、使えない結果を得て、同じ（または同等の）呼び出しを一定回数繰り返したため、Cline が黙ってループし続ける代わりに停止し、人間の入力を求めた状態です。バグではなく、承認ゲートが設計どおりに機能している証拠です。対処法は、Cline に対してより狭い範囲の次の指示を与えること（元の広いタスクを繰り返すのではなく、対象のファイルや関数名を具体的に指定する）、またはローカルモデルのコンテキストウィンドウが残っているか確認することです（32K コンテキストのモデルはファイル全体をストリーミングするとタスク途中で容量不足になることがあります — マルチファイル作業には DeepSeek-V3 のような 128K コンテキストのモデルに切り替えてください）。同じファイルで繰り返し発生する場合、モデルが存在しないパスやシンボルを幻覚している可能性があるため、再プロンプトする前に自分でファイルを開いて確認してください。',
+          a: 'これは、本記事で計測している「循環的なツール呼び出し」パターンに対する Cline 自身の安全機構です。エージェントがツールを呼び出し、使えない結果を得て、同じ（または同等の）呼び出しを一定回数繰り返したため、Cline が黙ってループし続ける代わりに停止し、人間の入力を求めた状態です。バグではなく、承認ゲートが設計どおりに機能している証拠です。対処法は、Cline に対してより狭い範囲の次の指示を与えること（元の広いタスクを繰り返すのではなく、対象のファイルや関数名を具体的に指定する）、またはローカルモデルのコンテキストウィンドウが残っているか確認することです（32K コンテキストのモデルはファイル全体をストリーミングするとタスク途中で容量不足になることがあります — マルチファイル作業ではコンテキスト長を増やしてください（64,000トークン以上））。同じファイルで繰り返し発生する場合、モデルが存在しないパスやシンボルを幻覚している可能性があるため、再プロンプトする前に自分でファイルを開いて確認してください。',
         },
         {
           q: 'ローカル AI エージェントと「クラウド API」ベースのエージェント（OpenAI Assistants API など）の主な違いは何ですか？',
@@ -1826,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'リソース制限（GPU、メモリ）がある場合、どのスタックが適していますか？',
-          a: '8GB VRAM 以下の環境では：Cline + Ollama（Qwen2.5-Coder 7B または 14B）が最適。もしくは Continue.dev で API ベースモデルを使用。LangGraph は複雑さによって 16GB 以上が推奨。MetaGPT は複数エージェント間通信のため 24GB 以上が必要。OpenInterpreter は任意コード実行のため、推奨リソースは明確ですが、セキュリティの問題のため避けるべき。',
+          a: 'まず、ハードウェアに載るモデルを決めてください。エージェント本体の負荷は小さく、必要なメモリはモデルとコンテキスト長で決まります。64,000トークン以上のコンテキストにはより多くのメモリが必要です。ollama psでGPUに収まっているか確認し、収まらない場合は小さなモデルを使い、タスクを短く分けてください。',
         },
         {
           q: 'このテストで使用されたモデルは何ですか？このテストで別のモデルを使用できますか？',
@@ -1837,13 +2045,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           a: '完全に減らすことはできませんが、最小化することはできます：（1）事前テスト：本番環境に移行する前に、同じスタックで同じタスク 3～5 回実行し、失敗パターンを把握、（2）エラーハンドリング：予想される失敗モードに対応する自動リトライロジックを実装、（3）出力検証：エージェントの出力をスキーマに対して自動検証し、不一致を即座に表示、（4）段階的導入：監視下で運用開始し、2～4 週間の安定性を確認した後に自動化レベルを段階的に引き上げる。',
         },
         {
-          q: '2026 年下半期に「最高」の新しいエージェントフレームワークがリリースされると期待されていますか？',
-          a: 'まだ発表されていませんが、業界の傾向としては：（1）LangGraph 0.6.x は強化されたメモリ管理、（2）Cline の複数エージェントサポート（現在は単一エージェント）、（3）新興企業による専用「ローカルエージェント」フレームワーク（OpenAI の Swarm の競合）。ただし、本当の改善は「単なる新機能」ではなく、「本番環境での失敗の予測可能性」「規制対応」「監視コストの削減」です。これらの対応なしに、どのフレームワークも「デモから本番へ」の段階を越えられません。',
+          q: '2026年にどんな新しいエージェント関連のリリースがありましたか？',
+          a: '主なものは次のとおりです。ClineはSDKを基盤とする第4版になりました。AG2はv1.0（2026年7月）で従来のautogen APIをAG2 Classicに分離しました。MicrosoftのAutoGenはアーカイブされ、後継はAgent Frameworkです。ContinueはCursorに合流し、開発を終了しました。新機能よりも、自分のタスクで失敗の仕方を確認することが重要です。',
         },
         {
           q: 'ローカルエージェントを複数エージェント構成（LangGraph + Cline の組み合わせなど）で運用することはできますか？',
           a: 'はい、技術的には可能ですが、複雑さと監視コストが指数関数的に増加します。例えば、Cline でコード生成、LangGraph で複数ステップの検証を実施する構成は、各フレームワークのエラーが蓄積します。実務的な推奨は：（1）タスク 1～3 では Cline のみ、（2）複雑なワークフロー（4 ステップ以上）では、事前に専門家コンサルを受けてから LangGraph との組み合わせを検討。ほとんどの組織は単一スタック（Cline または Continue.dev）で十分です。',
         },
+          {
+            q: 'AIエージェントを完全にローカル・セルフホストで動かせますか？',
+            a: '動かせます。自分のマシンのOllamaで提供するモデルと、Cline（Apache-2.0）のようなオープンソースのツールを組み合わせれば、エージェントのループはローカルで実行されます。OLLAMA_NO_CLOUD=1でOllamaのクラウド機能を無効にできます。ただしWeb取得、MCPサーバー、追加したAPIプロバイダーはデータを外部に送る可能性があるため、有効にするツールは一つずつ確認してください。',
+          },
+          {
+            q: 'ローカルエージェントの記憶はどう扱い、どう評価すればよいですか？',
+            a: '一般的には三つの層があります。コンテキストウィンドウ、作業開始時に読み込むプロジェクト内のファイル、Mem0やLettaのような別の記憶レイヤーです。PromptQuorumはこれらのレイヤーをテストしていません。自分のタスクで評価してください。以前のセッションの決定を思い出せるか、古い情報を置き換えるか、記憶の有無で承認回数がどう変わるかを見ます。',
+          },
+          {
+            q: 'ローカルエージェントが生成したコードを安全に実行するには？',
+            a: '作業フォルダーだけをマウントし、秘密情報を置かず、ネットワークを既定で遮断した使い捨てのコンテナか仮想マシンで実行します。microVM（Firecrackerなど）やgVisorは通常のコンテナより強く隔離します。依存関係の導入が必要なら、パッケージミラーか許可リストだけを開けてください。リスクは下がりますが、なくなるわけではありません。',
+          },
+          {
+            q: 'ローカルAIエージェントはブラウザーを自動操作できますか？',
+            a: '部分的に可能です。ClineはWebページを取得できます。サイト上のクリックやフォーム入力には[Nanobrowser](/ja/power-local-llm/nanobrowser-review)やBrowser Useライブラリのようなブラウザーエージェントが必要で、どちらも上記テストの対象外です。Webページには隠れた指示（プロンプトインジェクション）が含まれることがあるため、送信は毎回承認し、銀行や管理者のアカウントには使わないでください。',
+          },
+          {
+            q: '2027年にエージェントは大きく進化しますか？',
+            a: 'ツール呼び出しの信頼性は向上し続け、2027年中には7Bクラスのモデルでも安定して呼び出せるようになると予想しています。多段階の計画も長くなるでしょう。一方、引き継ぎ状態や役割のぶれといったマルチエージェントの構造的な問題はモデルの規模では解決しにくく、実タスクでの無監督の自律は2027年も難しいと考えます。予測は外れる可能性があります。',
+          },
       ],
       },
     },
@@ -1857,7 +2085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ja',
       image: 'https://www.promptquorum.com/og-images/autonomous-local-agents-actually-work.png',
       datePublished: '2026-05-07',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-12',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -1921,8 +2149,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Lokale KI-Agenten in 2026: Was funktioniert (und was noch fehlschlägt)',
@@ -1940,7 +2168,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -1962,12 +2189,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lokale llm agent vergleich',
     ],
     leadAnswerBlock:
-      '**Im Mai 2026 landen zwei lokale Agent-Stacks echte Arbeit ohne ständiges Babysitting: Cline + Ollama und Continue.dev Agent mode. Beide sind scoped, gut gewartet und führen ein Tool-Calling-Modell (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) in einem einzelnen Editor mit expliziten Approval Gates aus. Drei Stacks fehlschlagen auf überraschende Weise — LangGraph + Ollama (Orchestrierung ist zerbrechlich über lange Horizonte), OpenInterpreter (führt Shell-Befehle zu eifrig aus, um unbeaufsichtigt gelassen zu werden), und MetaGPT lokal (Multi-Agent-Rollenspiel verliert den Plot nach zwei Hand-offs). Ein Stack war in unserer Mai-2026-Evaluation praktisch unbrauchbar: AutoGPT-local — Abhängigkeiten kollidierten mit Python 3.11/Ollama 0.3.x, und die Planungsschleife driftete bei jedem Testlauf in zirkuläre Tool Calls. Prüfe den aktuellen Projektstatus, bevor du dauerhafte Schlüsse ziehst. Separat evaluierte Multi-Agent-Orchestrierungs-Frameworks — CrewAI und AutoGen/AG2 — bestätigen dieses Muster, statt es zu brechen: beide funktionieren für geskriptete Pipelines mit typisierten Schritten und erleiden dasselbe Handoff-State-Drift wie MetaGPT, sobald sie gebeten werden, offene Arbeit selbststaendig aufzuteilen. Das Muster ist konsistent: scoped, eigensinnige Harnesses um ein starkes Tool-Calling-Modell schlagen ehrgeizige autonome Agenten bei jeder Aufgabe, die wir führten, ab.**',
+      '**Im Mai 2026 landen zwei lokale Agent-Stacks echte Arbeit ohne ständiges Babysitting: Cline + Ollama und Continue.dev Agent mode. Beide sind scoped und führen ein Tool-Calling-Modell (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) in einem einzelnen Editor mit expliziten Approval Gates aus. Drei Stacks fehlschlagen auf überraschende Weise — LangGraph + Ollama (Orchestrierung ist zerbrechlich über lange Horizonte), OpenInterpreter (führt Shell-Befehle zu eifrig aus, um unbeaufsichtigt gelassen zu werden), und MetaGPT lokal (Multi-Agent-Rollenspiel verliert den Plot nach zwei Hand-offs). Ein Stack war in unserer Mai-2026-Evaluation praktisch unbrauchbar: AutoGPT-local — Abhängigkeiten kollidierten mit Python 3.11/Ollama 0.3.x, und die Planungsschleife driftete bei jedem Testlauf in zirkuläre Tool Calls. Prüfe den aktuellen Projektstatus, bevor du dauerhafte Schlüsse ziehst. Separat evaluierte Multi-Agent-Orchestrierungs-Frameworks — CrewAI und AutoGen/AG2 — bestätigen dieses Muster, statt es zu brechen: beide funktionieren für geskriptete Pipelines mit typisierten Schritten und erleiden dasselbe Handoff-State-Drift wie MetaGPT, sobald sie gebeten werden, offene Arbeit selbststaendig aufzuteilen. Das Muster ist konsistent: scoped, eigensinnige Harnesses um ein starkes Tool-Calling-Modell schlagen ehrgeizige autonome Agenten bei jeder Aufgabe, die wir führten, ab.** Seit diesen Tests wird Continue.dev nicht mehr weiterentwickelt (letzte Version 2.0.0), Neuinstallationen sollten daher mit Cline beginnen.',
     quickAnswerTop: {
       de: {
         question: 'Funktionieren autonome lokale KI-Agenten 2026 wirklich?',
         answer:
-          'Einige tun es, die meisten nicht. Die zwei zuverlässigen Stacks sind Cline + Ollama (autonomer Coding-Agent in VS Code mit Pro-Schritt-Approval) und Continue.dev Agent mode (leichterer Agent-Loop in der gleichen IDE). Beide erfolgreich, weil sie scoped sind — ein Editor, ein Modell, ein Approval Gate — nicht, weil die zugrunde liegende Technologie endlich gut genug für unbeaufsichtigte Autonomie ist. Die Frameworks, die als „vollständig autonom" gepriesen werden (AutoGPT-local, MetaGPT, Custom-LangGraph-Orchestratoren), treiben immer noch in zirkuläre Tool Calls, halluzinieren Dateipfade oder bleiben in der Planung langer Horizonte stecken. Das richtige Modell in 2026 ist „beaufsichtigter Assistent" — Agenten, die Multi-Schritt-Aktionen vorschlagen und auf Approval anhalten — nicht „autonomer Arbeiter". Alles, das als autonom verkauft wird, ist eine Demo, nicht ein Produkt.',
+          'Einige tun es, die meisten nicht. Die zwei zuverlässigen Stacks sind Cline + Ollama (autonomer Coding-Agent in VS Code mit Pro-Schritt-Approval) und Continue.dev Agent mode (leichterer Agent-Loop in der gleichen IDE). Beide erfolgreich, weil sie scoped sind — ein Editor, ein Modell, ein Approval Gate — nicht, weil die zugrunde liegende Technologie endlich gut genug für unbeaufsichtigte Autonomie ist. Die Frameworks, die als „vollständig autonom" gepriesen werden (AutoGPT-local, MetaGPT, Custom-LangGraph-Orchestratoren), treiben immer noch in zirkuläre Tool Calls, halluzinieren Dateipfade oder bleiben in der Planung langer Horizonte stecken. Das richtige Modell in 2026 ist „beaufsichtigter Assistent" — Agenten, die Multi-Schritt-Aktionen vorschlagen und auf Approval anhalten — nicht „autonomer Arbeiter". Alles, das als autonom verkauft wird, ist eine Demo, nicht ein Produkt. Seit diesen Tests wird Continue.dev nicht mehr weiterentwickelt (letzte Version 2.0.0), Neuinstallationen sollten daher mit Cline beginnen.',
         bullets: [
           'Zwei Stacks liefern echte Arbeit: Cline + Ollama und Continue.dev Agent. Beide sind auf eine einzelne IDE scoped, führen ein Tool-Calling-Modell durch und erfordern manuelles Approval pro Schritt.',
           'Drei Stacks fehlschlagen auf nicht offensichtliche Weise: LangGraph + Ollama (zerbrechlich über lange Horizonte), OpenInterpreter (zu eifrig bei Shell-Ausführung), MetaGPT lokal (Multi-Agent-Rollenspiel bricht ab).',
@@ -1977,7 +2204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Überwachungskosten sind die Metrik, die zählt. Der „beste" Agent ist der, dessen Approvals du tatsächlich liest — nicht der mit dem längsten autonomen Lauf.',
           'Der Outlook für 2027: Planung über längere Horizonte wird schrittweise verbessern. Unbeaufsichtigte Autonomie bei echten Aufgaben passiert nicht dieses Jahr, unabhängig davon, was die Demos zeigen.',
         ],
-        updatedDate: '2026-07-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1992,10 +2219,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Was fehlschlägt: MetaGPT Lokal', anchor: '#metagpt' },
       { label: 'Multi-Agent-Orchestrierung: CrewAI & AutoGen/AG2', anchor: '#multi-agent-orchestration' },
       { label: 'AutoGPT-Lokal: schwächste Eignung für Autonomie', anchor: '#autogpt' },
+      { label: 'Zuverlässige mehrstufige Läufe', anchor: '#guardrails' },
       { label: 'Warum Agent-Demos besser aussehen als die Wirklichkeit', anchor: '#demos-vs-reality' },
       { label: 'Überwachungskosten sind die echte Metrik', anchor: '#supervision-cost' },
       { label: 'Aufgaben, denen du nie einen Agent vertrauen solltest', anchor: '#never-trust' },
       { label: 'Entscheidung: Wähle deinen Stack', anchor: '#decision' },
+      { label: 'Was sich seit den Tests geändert hat', anchor: '#what-changed' },
       { label: 'Was 2027 wahrscheinlich bringt', anchor: '#outlook' },
       { label: 'Häufige Fehler', anchor: '#common-mistakes' },
       { label: 'Quellen', anchor: '#sources' },
@@ -2011,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Zwei Stacks landen echte Arbeit im Mai 2026:** Cline + Ollama (autonomer Coding-Agent in VS Code) und Continue.dev Agent mode. Beide sind auf einen Editor, ein Modell und ein Approval Gate pro Schritt scoped.',
           '**Drei Stacks fehlschlagen auf überraschende Weise:** LangGraph + Ollama-Orchestrierung ist über 4–5-Schritt-Horizonte zerbrechlich, OpenInterpreter führt Shell-Befehle zu eifrig aus, um unbeaufsichtigt gelassen zu werden, MetaGPT lokal Multi-Agent-Rollenspiel bricht nach zwei Hand-offs ab.',
-          '**Ein Stack ist in unseren Tests unbrauchbar:** AutoGPT-local — Abhängigkeiten ließen sich nicht gegen Python 3.11/Ollama 0.3.x auflösen, die Planungsschleife driftete in allen 5 Evaluationsläufen in zirkuläre Tool Calls, und zum Testzeitpunkt antwortete kein Maintainer auf offene Issues. Prüfe das GitHub-Repository auf aktuelle Aktivität, bevor du dauerhafte Schlüsse ziehst.',
+          '**Ein Stack ist in unseren Tests unbrauchbar:** AutoGPT-local — Abhängigkeiten ließen sich nicht gegen Python 3.11/Ollama 0.3.x auflösen, die Planungsschleife driftete in allen 5 Evaluationsläufen in zirkuläre Tool Calls. Prüfe das GitHub-Repository auf aktuelle Aktivität, bevor du dauerhafte Schlüsse ziehst.',
           '**CrewAI und AutoGen/AG2 bestaetigen das Muster, sie brechen es nicht.** Separat vom Sechs-Stack-Kohort evaluiert: CrewAI Flows und die geskripteten Muster von AutoGen/AG2 funktionieren fuer deterministische Pipelines (wie LangGraph); ihre autonomen Crew-/Multi-Agent-Konversationsmodi erleiden dasselbe Handoff-State-Drift wie MetaGPT.',
           '**Tool-Call-Zuverlässigkeit ist eine Eigenschaft des Modells, nicht des Harness.** Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B und Llama 3.3 70B geben saubere Tool Calls in jedem zuverlässigen Stack aus. Modelle unter 7B (z. B. Gemma 3 2B) geben malformed calls aus, egal welcher Agent sie umhüllt.',
           '**Das „beaufsichtigte Assistenten"-Modell gewinnt 2026.** Agenten, die Multi-Schritt-Aktionen vorschlagen und auf Approval anhalten, erledigen mehr Aufgaben als Agenten, die unbeaufsichtigt laufen wollen. Das ist eine Eigenschaft von 2026-LLMs, nicht eine UX-Präferenz.',
@@ -2029,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelle:** Qwen3-Coder 30B (Primär), GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B (die vier zuverlässigen Tool-Caller im Mai 2026). GLM-5.1/5.2, Kimi K2.6 und DeepSeek V4 sind seither als neuere Open-Weight-Tool-Caller-Generation aufgetaucht; die obigen Verdikte wurden mit dem Mai-2026-Modell-Set gemessen und nicht mit ihnen erneut getestet.',
           '**Verdikt-Form:** 2 Stacks zuverlässig über alle 5 Aufgaben, 3 Stacks zuverlässig bei 1–2 Aufgaben jeweils, 1 Stack unbrauchbar.',
           '**App-übergreifende Reichweite:** die zwei zuverlässigen Stacks reichen über den Editor hinaus via MCP-Server (Dateisystem, sqlite/Datenbank, Browser) — und machen aus einem Single-App-Coding-Agent einen local-first, mehrstufigen Agenten, der über mehrere Tools hinweg liest, entscheidet und handelt, ohne die eigene Maschine zu verlassen.',
-          '**Kosten:** 0 $ in API-Gebühren. ~0,10–0,30 $ Elektrizität pro Multi-Schritt-Aufgabe auf einer 350W-Desktop-GPU-Anlage (unter 0,05 $ auf einem Mac).',
+          '**Kosten:** 0 $ an API-Gebühren. Strom ist der einzige Grenzkostenfaktor: Beim durchschnittlichen US-Haushaltstarif von 18,17 Cent/kWh (EIA, September 2026) kostet eine Last von 350 W etwa 0,06 $ pro Stunde.',
           '**Überwachungsmuster, das funktioniert:** auto-approve Lese-Tools, manuell approve jeden Schreib-/Shell-Tool, überprüfe das Audit-Log nach langen Sitzungen.',
         ],
       },
@@ -2118,18 +2347,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Cline + Ollama ist der einzige Stack, der jeden Aufgabentyp mit vorhersehbaren Überwachungskosten landet.** Es funktioniert, weil es scoped ist: eine IDE (VS Code), ein Modell, ein Approval Gate pro Schritt.',
         items: [
-          '**Was es ist:** Cline ist eine VS Code-Erweiterung, die den Editor in eine autonome Agent-Oberfläche verwandelt. Das Modell schlägt einen Plan im Plan-Modus vor, führt ihn im Act-Modus über eine Tool-Oberfläche (read_file, write_to_file, replace_in_file, execute_command, list_files, search_files) durch und fragt zwischen den Schritten um Approval, es sei denn, Tools befinden sich auf einer Allow-List.',
+          '**Was es ist:** Cline ist eine VS-Code-Erweiterung, die den Editor zur Agenten-Oberfläche macht. Das Modell schlägt im Plan-Modus einen Plan vor, führt ihn im Act-Modus mit Werkzeugen zum Lesen, Suchen, Bearbeiten und Ausführen von Befehlen aus und bittet zwischen den Schritten um Freigabe, sofern die Werkzeuge nicht auf der Allow-List stehen. Seit Version 4 läuft die Erweiterung auf dem Cline SDK, daher heißen die Werkzeuge anders als in älteren Anleitungen (read_files, search_codebase, editor, apply_patch, run_commands).',
           '**Warum es funktioniert:** das Harness ist eigensinnig. Die Tool-Oberfläche ist klein und stabil, der Approval-Fluss ist dir im Gesicht (jeder Schritt ist eine Karte, die du akzeptierst oder ablehnst), und das Modell sieht nur den Editor — nicht die ganze Maschine. Fehler sind erholbar, weil die neueste Aktion immer ein Klick auf Revert entfernt ist.',
           '**Wo es glänzt:** Multi-Datei-Umstrukturierungen (umbenennen ein Service über 12 Dateien in einer Aufgabe), explorative Bug-Debugging („finde, warum dieser Test flaky ist" — Cline liest angrenzende Test-Dateien, verfolgt Abhängigkeiten, schlägt eine Hypothese vor, bearbeitet, führt den Test durch), und scoped Research, das ein Markdown-Deliverable in dem Projekt produziert.',
-          '**Wo es stolpert:** nicht-Code-Aufgaben, die externe HTTP erfordern (kein natives Browser). E-Mail-Draft-Triage funktioniert nur, wenn du einen MCP-Server oder Shell-Tools verdrahtest — und an diesem Punkt konfigurierst du drei Dinge, um das zu tun, was ein kleineres, scoped-Tool direkt tun würde.',
+          '**Wo es hakt:** Aufgaben jenseits von Code, die von Websites abhängen. Cline kann Webinhalte abrufen, für angemeldete Seiten oder E-Mail braucht es aber einen MCP-Server oder einen Browser-Agenten. Dann richten Sie mehrere Dinge ein, um zu erledigen, was ein kleineres, eng begrenztes Werkzeug direkt könnte.',
           '**Überwachungskosten:** ~5–12 Approvals pro Aufgabe. Die meisten sind Lese-Tools (billig, schnelles Akzeptieren). Die teuren sind write_to_file und execute_command — stelle diese auf manuelles Approval-Erfordernis und du wirst den seltenen schlechten Call vor dem Landen fangen.',
-          '**Token-Kosten:** hoch. Vollständige Datei-Inhalte streamen in das Gespräch, während der Agent sie liest. Eine 12-Datei-Umstrukturierung auf Qwen3-Coder 30B bei 32K context brennt das Fenster schnell durch — wechsle zu einem 128K-Context-Modell (DeepSeek-V3, Llama 3.3 70B) für nicht-triviale Arbeit. (DeepSeek hat inzwischen DeepSeek-V4 — Flash/Pro — als neuere offene Generation veröffentlicht; R1/V3 bleiben weiterhin lokal nutzbar.)',
+          '**Token-Kosten:** hoch. Vollständige Dateiinhalte wandern beim Lesen in den Chatverlauf, ein Refactoring über 12 Dateien füllt ein 32K-Fenster daher schnell. Die 32K sind eine Einstellung, nicht die Grenze des Modells: Qwen3-Coder 30B unterstützt laut Ollama-Bibliothek bis zu 256K. Erhöhen Sie für anspruchsvolle Arbeit die Kontextlänge, wenn Ihr Speicher das zulässt.',
           'Für tiefere Cline-Konfiguration einschließlich auto-approve Allow-Lists, siehe [Continue.dev vs Cline vs Aider: Bester lokaler Coding-Agent in 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Führe Cline gegen Qwen3-Coder 30B (Q4_K_M, ~17 GB VRAM) für Code-Aufgaben durch. Für Aufgaben, die mehr als 6 Dateien in einer Sitzung berühren, wechsle zu DeepSeek-V3 oder einem anderen 128K-Context-Modell — das 32K-Fenster auf Qwen3-Coder wird gefüllt, bevor der Agent fertig ist.',
+            text: 'Nutzen Sie Cline mit Qwen3-Coder 30B (Q4_K_M) für Programmieraufgaben. Bei Sitzungen mit mehr als 6 Dateien vergrößern Sie das Kontextfenster: Ollama empfiehlt für Agenten und Coding-Werkzeuge mindestens 64.000 Token, einstellbar über OLLAMA_CONTEXT_LENGTH. Mehr Kontext braucht mehr Speicher, prüfen Sie das mit ollama ps.',
           },
         ],
       },
@@ -2139,12 +2368,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Continue.dev Agent mode ist die richtige Wahl, wenn Cline overkill ist.** Gleiche IDE, gleiche Modell-Klasse, kleinere Oberfläche — weniger Approvals, kürzerer Plan-Horizont, niedrigerer Token-Verbrauch.',
         items: [
+          '**Projektstatus:** Continue ist zu Cursor gewechselt, und das Repository continuedev/continue ist jetzt schreibgeschützt und wird nicht mehr aktiv gepflegt. Die letzte Version 2.0.0 (19. Juni 2026) lässt sich weiterhin unter Apache 2.0 installieren, Fehler- oder Sicherheitskorrekturen sind aber nicht mehr zu erwarten. Für eine Neuinstallation beginnen Sie mit Cline.',
           '**Was es ist:** Continue.dev ist in erster Linie eine Autocomplete- und Chat-Erweiterung für VS Code und JetBrains, mit einem Agent-Modus, der Tool Calls (Datei-Lese-/Schreibe-, Codebasis-Suche, Terminal-Ausführung) und eine Multi-Schritt-Plan-Schleife hinzufügt. Der Agent ist enger beschränkt als Clines — weniger Tools, kürzere Default-Horizonte, weniger aggressives autonomes Verhalten.',
           '**Warum es funktioniert:** Continue.devs Autoren-Publikum sind Autocomplete-Benutzer, also erbt Agent mode eine „klein, schnell, dir im Gesicht" UX. Jede Bearbeitung landet als Diff-Vorschau, bevor das Modell die Datei berührt. Pläne überschreiten selten 3–5 Schritte, was den Token-Verbrauch bescheiden hält und die Audit-Trail kurz.',
           '**Wo es glänzt:** Single-Datei oder zwei-Datei-Aufgaben, „erkläre diese Codebasis-Region", „schreibe diese Funktion mit diesen Einschränkungen um", „füge einen Test für diese Methode hinzu". Der Agent läuft ohne die ganze Codebasis in das Gespräch zu ziehen, so dass ein 32K-Context-Modell komfortabel ist.',
           '**Wo es stolpert:** Pläne länger als 5 Schritte. Multi-Datei-Refactors, die 8+ Edits benötigen, stoppen manchmal nach 2–3 Dateien und bitten den Benutzer weiterzumachen. Das ist kein Bug — das Harness ist konservativ über Plan-Horizont — aber das bedeutet, dass du auf die gleiche Aufgabe öfter übersiehst als mit Cline.',
           '**Überwachungskosten:** ~4–8 Approvals pro Aufgabe, gewichtet zu Diff-Vorschauen (hohes Signal, schnelles Akzeptieren).',
-          '**Token-Kosten:** merklich niedriger als Cline, weil Continue.dev seinen TF-IDF + Embeddings-Index nutzt, um relevante Chunks abzurufen, anstatt ganze Dateien zu streamen. Ein 32K-Context-Modell erledigt die meisten Aufgaben komfortabel.',
+          '**Token-Kosten:** deutlich niedriger als bei Cline, weil die Pläne kürzer sind und weniger Dateiinhalt in den Verlauf gelangt. Ein Modell mit 32K Kontext erledigt die meisten Aufgaben bequem.',
           'Wann Continue.dev Agent über Cline wählen: wenn die Aufgabe in 2–3 Dateien passt, wenn das Token-Budget eng ist, wenn du bereits Continue.dev für Autocomplete verwendest und ein Tool nicht zwei möchtest.',
         ],
       },
@@ -2174,6 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**OpenInterpreter führt Shell-Befehle zu eifrig aus, um unbeaufsichtigt gelassen zu werden.** Es ist wirklich nützlich als beaufsichtigtes REPL — du beschreibst eine Aufgabe, es schreibt Python oder Shell, du siehst es laufen — und wirklich unsicher, um zu gehen.',
         items: [
+          '**Seit diesem Test:** Das Open-Interpreter-Repository liefert jetzt einen in Rust geschriebenen Coding-Agenten, einen Fork von OpenAI Codex, mit Sandbox-Modi für reinen Lesezugriff und Schreibzugriff im Arbeitsbereich. Das Urteil oben beschreibt das frühere Python-Werkzeug zur Codeausführung. PromptQuorum hat den neuen Agenten nicht getestet.',
           '**Was es ist:** OpenInterpreter ist eine CLI, die ein Modell Code (Python, Shell, JavaScript, R) auf deiner Maschine schreiben und ausführen lässt. Der interaktive Prompt fragt um Bestätigung vor der Ausführung jedes Blocks — standardmäßig. Der Frame ist „ChatGPT Code Interpreter, lokal".',
           '**Warum es als autonomer Agent fehlschlägt:** der Sicherheits-Prompt ist pro-Block, und das Modell schlägt regelmäßig Shell-Befehle vor, die harmlos aussehen, aber permanente State-Änderungen produzieren (`rm` in tiefen Pfaden, `pip install` in das System-Python, `git reset --hard`). Jeden Block zu bestätigen wird die Arbeit — du kannst nicht skimmen, weil die Kosten für die Genehmigung des falschen Blocks unbegrenzt sind.',
           '**Auto-confirm Mode existiert.** Es ist auch, wo jede Horror-Story kommt. Wir empfehlen nicht, OpenInterpreter mit Auto-confirm auf einer Maschine zu laufen, die etwas hat, das du magst.',
@@ -2205,7 +2436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**CrewAI + Ollama:** das am einfachsten auf ein lokales Modell auszurichtende Multi-Agent-Framework — die Ollama- und LiteLLM-Integrationen sind dokumentiert und ausgereift. CrewAIs zweistufiges Design ist entscheidend: Crews (autonome Rollenspiel-Agenten, die ihren eigenen naechsten Schritt aushandeln) erben denselben Handoff-State-Drift wie MetaGPT; Flows (event-gesteuerte, vom Entwickler definierte Schrittfolgen mit Agenten als typisierten Nodes) verhalten sich eher wie LangGraph und halten stand, weil der Entwickler — nicht das Modell — entscheidet, was als Naechstes passiert.',
           '**CrewAI-Zuverlaessigkeit:** Wir haben keine ausreichend grosse Stichprobe gefahren, um das selbst zu beziffern; anekdotische Berichte von CrewAI-Nutzern im Netz deuten auf eine deutliche Zuverlaessigkeitsluecke bei unbeaufsichtigten Durchlaeufen hin — behandeln Sie jede konkrete Prozentzahl, auch anderswo zitierte, als Richtwert, nicht als Messung. Der haeufigste stille Fehler ist eine Modellnamen-Diskrepanz zwischen der CrewAI-Konfiguration und dem, was Ollama tatsaechlich heruntergeladen hat; wenn der Ollama-Server nicht laeuft, zeigt sich der Fehler beim ersten Tool Call ohne vorherige Warnung.',
-          '**AutoGen/AG2 + Ollama:** natives Tool-Calling gegen Ollama wird seit Ollama 0.3.1 unterstuetzt (`pip install pyautogen[ollama]`), mit einem OpenAI-kompatiblen Endpoint-Pfad verfuegbar ab AG2 0.28+ und Ollama 0.5.7+. Das Setup ist in unseren informellen Tests zuverlaessiger als das von CrewAI — weniger bewegliche Teile, eine einzige Client-Klasse (`api_type="ollama"`) — aber das zugrunde liegende Multi-Agent-Konversationsmuster (Agenten, die ueber Turns hinweg einen Plan diskutieren) stoesst nach wenigen Turns an dieselbe Persona-Drift-Grenze wie MetaGPT.',
+          '**AutoGen/AG2 + Ollama:** Natives Tool-Calling mit Ollama wird seit Ollama 0.3.1 in der klassischen `autogen`-API unterstützt, die jetzt AG2 Classic heißt (`pip install autogen[ollama]`, Wartungsmodus). AG2 v1.0 (Juli 2026) ist eine andere API unter `import ag2`. Die Einrichtung war in unseren informellen Tests zuverlässiger als bei CrewAI (weniger bewegliche Teile, eine Client-Klasse, `api_type="ollama"`), doch das Gesprächsmuster mehrerer Agenten stößt nach wenigen Runden an dieselbe Rollen-Drift wie MetaGPT.',
           '**Wo beide Frameworks tatsaechlich liefern:** deterministische Pipelines mit einer festen Anzahl typisierter Schritte und einer Test-Suite — ein Datenanreicherungs-Job, der sauber von jedem Schritt neu starten kann, ein Support-Ticket-Router mit drei festen Tools. Das ist dieselbe Form, in der LangGraph gewinnt, aus demselben Grund: der Mensch hat den Kontrollfluss entschieden, das Modell fuellt nur typisierte Slots aus.',
           '**Wo beide Frameworks wie MetaGPT scheitern:** Aufgaben nach dem Muster gib der Crew ein Ziel und lass die Agenten die Arbeitsteilung selbst herausfinden. Der Handoff-State — was ein Agent gelernt hat, was er an den naechsten weitergegeben hat — bleibt das schwache Glied, unabhaengig davon, welches Framework es umhuellt.',
           '**Verdikt:** wenn bestes lokales Multi-Agent-Orchestrierungs-Framework ein Framework fuer eine Production-Pipeline mit typisierten Schritten meint, sind CrewAI Flows oder AutoGen/AG2 vernuenftige Wahlen neben LangGraph — waehle nach den Python-Konventionen deines Teams, nicht nach einem bewerteten Bake-off, da alle drei zum selben Zuverlaessigkeits-Limit konvergieren, sobald der Workflow geskriptet ist. Wenn es autonome Agenten meint, die eine offene Aufgabe selbststaendig aufteilen, ist keines der drei so weit.',
@@ -2221,7 +2452,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Was wir im Mai 2026 gesehen haben:** Das generische, OpenAI-kompatible Setup des klassischen AutoGPT-local passte damals nicht sauber zu unserem Ollama-Build, und die internen Planungs-Prompts — abgestimmt auf eine frühere Modellgeneration — produzierten fehlerhafte Pläne bei den Open-Weight-Modellen, die wir testeten. Das ist ein begrenzter, datierter Befund aus unserem eigenen Testlauf, keine Aussage über den aktuellen Wartungsstatus des Projekts.',
           '**Die Planungsschleife driftet:** in den Durchläufen, die starteten, trat der Agent typischerweise in einen zirkulären Tool-Call-Pattern innerhalb von 2–4 Minuten ein — die gleichen Dateien erneut lesend, die gleichen Suchen erneut führend, niemals auf der Aufgabe konvergierend. Das ist der bekannte Fehler-Modus von unscoped autonomen Schleifen, genau das, was Scoped Harnesses (Cline, Continue.dev) per Design vermeiden — und für lokale, oft kleinere Open-Weight-Modelle ein härteres Problem als für große gehostete Modelle.',
           '**Verdikt:** klassisches AutoGPT-local eignet sich 2026 schlecht für unbeaufsichtigte lokale Agentenarbeit — seine unscoped Planungsschleifen-Architektur ist das schwächere Muster neben Scoped Harnesses wie Cline und Continue.dev, die oben behandelt wurden. Das ist ein vergleichendes, architektonisches Verdikt, keine Aussage, dass das AutoGPT-Projekt selbst unmaintained oder aufgegeben ist — das ist es nicht.',
-          '**Zum aktuellen Bild:** das Projekt als Ganzes ist sehr aktiv (Hunderte offener Issues, Commits, die in derselben Woche unserer letzten Prüfung eingingen), aber diese Aktivität konzentriert sich auf die kostenpflichtige, gehostete AutoGPT Platform, nicht auf den hier evaluierten klassischen CLI-Agenten. Siehe unsere vollständige [AutoGPT Review 2026](/de/power-local-llm/autogpt-local-review) für die Aufspaltung Classic vs. Platform, den MIT/Polyform-Lizenzunterschied und wie man klassisches AutoGPT auf Ollama zeigt, falls man trotzdem damit experimentieren möchte.',
+          '**Zum aktuellen Bild:** Das Projekt als Ganzes ist sehr aktiv (die neueste Plattform-Version v0.12.3 stammt vom 9. Dezember 2026), die Aktivität konzentriert sich aber auf die gehostete AutoGPT Platform, nicht auf den hier bewerteten klassischen CLI-Agenten. Unsere vollständige [AutoGPT Review 2026](/de/power-local-llm/autogpt-local-review) erklärt die Aufteilung in Classic und Platform, den Lizenzunterschied MIT/Polyform und wie man klassisches AutoGPT auf Ollama richtet.',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: 'So werden mehrstufige Läufe lokaler Agenten zuverlässiger',
+        content:
+          '**Fehler summieren sich: Gelänge jeder Schritt zu 95 % und wären die Fehler unabhängig, käme ein Lauf mit 5 Schritten in etwa 77 % der Fälle durch, einer mit 10 Schritten in etwa 60 %.** Kurze Läufe und harte Prüfungen helfen mehr als längere Prompts.',
+        items: [
+          '**Kontextlänge bewusst festlegen.** Ollama wählt den Standard nach VRAM: 4K unter 24 GiB, 32K von 24 bis 48 GiB, 256K ab 48 GiB. Für Agenten und Coding-Werkzeuge empfiehlt es mindestens 64.000 Token.',
+          '**Schleifen begrenzen.** Brechen Sie ab, wenn dasselbe Werkzeug dreimal nacheinander mit denselben Argumenten aufgerufen wird.',
+          '**Wirkung prüfen, nicht die Behauptung.** Lesen Sie den git-Diff oder führen Sie die Tests aus; ein Agent kann Erfolg melden, ohne etwas geändert zu haben.',
+          '**Werkzeug-Argumente validieren.** Weisen Sie Aufrufe ab, die nicht zum Schema passen, und geben Sie den Fehler an das Modell zurück.',
+          '**Lange Aufgaben teilen.** Committen Sie nach jeder Teilaufgabe, dann kostet ein Fehlschritt nur einen Revert.',
+          'Zur Wahl des Modells siehe [die besten lokalen Modelle für Tool-Calling](/de/power-local-llm/best-local-models-tool-calling-2026).',
         ],
       },
       demosVsReality: {
@@ -2278,19 +2523,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Entscheidung: Wähle deinen Stack',
         content:
           '**Die meisten Menschen sollten Cline + Ollama installieren und anhalten.** Der Entscheidungs-Baum unten deckt die Fälle ab, wo ein anderer Stack die richtige Wahl ist.',
-        columns: ['Your situation', 'Pick'],
+        columns: ['Ihre Situation', 'Wahl'],
         rows: [
-          { 'Your situation': 'I want a local agent for coding tasks (refactor, debug, multi-file edits) inside VS Code', 'Pick': 'Cline + Ollama with Qwen3-Coder 30B (or DeepSeek-V3 for 128K context)' },
-          { 'Your situation': 'I already use Continue.dev for autocomplete and want a lighter agent for small tasks', 'Pick': 'Continue.dev Agent mode in the same install' },
-          { 'Your situation': 'I want an agent that can drive a browser, query a database, and read files', 'Pick': 'Cline + Ollama with MCP servers wired in (filesystem, sqlite, puppeteer)' },
-          { 'Your situation': 'I want a local "code interpreter" REPL — write code, run code, iterate', 'Pick': 'OpenInterpreter, but do not leave it unattended' },
-          { 'Your situation': 'I have a production workflow with deterministic tools and need orchestration', 'Pick': 'LangGraph + Ollama, with a real test suite for the graph' },
-          { 'Your situation': 'I want a multi-agent orchestration framework (CrewAI, AutoGen/AG2) for a production pipeline with fixed steps', 'Pick': 'CrewAI Flows or AutoGen/AG2 with typed steps and a test suite - same reliability ceiling as LangGraph, pick based on your team convention' },
-          { 'Your situation': 'I want autonomous unsupervised agents that ship work overnight', 'Pick': 'Wait. The 2026 stack does not deliver this. Use supervised stacks instead.' },
-          { 'Your situation': 'I want to evaluate AutoGPT or MetaGPT for real work', 'Pick': 'Skip both for unattended work. Classic AutoGPT-local is feature-frozen (see our full review); MetaGPT\'s multi-agent abstraction does not hold up.' },
+          { 'Ihre Situation': 'Ich will einen lokalen Agenten für Coding (Refactoring, Debugging, mehrere Dateien) in VS Code', 'Wahl': 'Cline + Ollama mit Qwen3-Coder 30B und einem Kontextfenster ab 64K' },
+          { 'Ihre Situation': 'Ich nutze Continue.dev schon für Autocomplete und will einen leichten Agenten', 'Wahl': 'Continue.dev Agent-Modus (wird nicht mehr gepflegt, für Neues: Cline)' },
+          { 'Ihre Situation': 'Ich will einen Agenten, der Browser, Datenbank und Dateien nutzt', 'Wahl': 'Cline + Ollama mit MCP-Servern (Dateisystem, sqlite, puppeteer)' },
+          { 'Ihre Situation': 'Ich will eine lokale Code-Interpreter-REPL: schreiben, ausführen, wiederholen', 'Wahl': 'OpenInterpreter, aber nie unbeaufsichtigt' },
+          { 'Ihre Situation': 'Ich habe einen Produktionsablauf mit festen Werkzeugen und brauche Orchestrierung', 'Wahl': 'LangGraph + Ollama mit echter Testsuite für den Graphen' },
+          { 'Ihre Situation': 'Ich will ein Multi-Agenten-Framework für eine Pipeline mit festen Schritten', 'Wahl': 'CrewAI Flows oder AG2 mit typisierten Schritten und Testsuite' },
+          { 'Ihre Situation': 'Ich will unbeaufsichtigte Agenten, die über Nacht liefern', 'Wahl': 'Abwarten. Die Stacks von 2026 leisten das nicht; nutzen Sie beaufsichtigte.' },
+          { 'Ihre Situation': 'Ich will AutoGPT oder MetaGPT für echte Arbeit prüfen', 'Wahl': 'Beide nicht unbeaufsichtigt nutzen: AutoGPT Classic erhält keine neuen Funktionen' },
         ],
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: 'Entscheidungsbaum zur Wahl eines lokalen KI-Agenten-Stacks: Cline + Ollama für Multi-Datei-Coding, Continue.dev Agent für leichtere Aufgaben, LangGraph/CrewAI Flows/AutoGen-AG2 für skriptbasierte Produktions-Pipelines, und noch kein Stack für vollständig unbeaufsichtigte Autonomie.',
+      },
+      whatChanged: {
+        id: 'what-changed',
+        title: 'Was sich seit diesen Tests geändert hat: Versionen und Projektstatus',
+        content:
+          '**Mehrere getestete Werkzeuge haben sich seit unseren Tests vom Mai 2026 wesentlich verändert, und kein Urteil wurde wiederholt.** Prüfen Sie den aktuellen Stand, bevor Sie etwas installieren.',
+        columns: ['Projekt', 'Was sich geändert hat', 'Bedeutung'],
+        rows: [
+          { 'Projekt': 'Cline', 'Was sich geändert hat': 'Erweiterung auf dem Cline SDK neu aufgebaut (Version 4); v4.1.28 vom 26. November 2026', 'Bedeutung': 'Andere Werkzeugnamen als früher' },
+          { 'Projekt': 'Continue.dev', 'Was sich geändert hat': 'Zu Cursor gewechselt; Repository schreibgeschützt; letzte Version 2.0.0 (19. Juni 2026)', 'Bedeutung': 'Läuft, aber keine Korrekturen mehr' },
+          { 'Projekt': 'OpenInterpreter', 'Was sich geändert hat': 'Repository liefert jetzt einen Rust-Coding-Agenten als Fork von OpenAI Codex', 'Bedeutung': 'Nicht das getestete Python-Werkzeug' },
+          { 'Projekt': 'AG2', 'Was sich geändert hat': 'v1.0 (27. Juli 2026) verlegte die klassische autogen-API nach AG2 Classic (Wartungsmodus)', 'Bedeutung': 'Paket im jeweiligen Tutorial prüfen' },
+          { 'Projekt': 'Microsoft AutoGen', 'Was sich geändert hat': 'Repository archiviert; Microsoft verweist Neueinsteiger auf Agent Framework', 'Bedeutung': 'Keine neuen Projekte damit beginnen' },
+          { 'Projekt': 'MetaGPT', 'Was sich geändert hat': 'Letzte Version v0.8.1 (April 2024); letzter Push im Januar 2026', 'Bedeutung': 'Seit mehr als 3 Monaten still' },
+          { 'Projekt': 'LangGraph und CrewAI', 'Was sich geändert hat': 'Beide haben im Dezember 2026 neue Versionen veröffentlicht', 'Bedeutung': 'Aktiv entwickelt' },
+        ],
+        items: [
+          '**Weitere oder neuere Frameworks für lokale Agenten** sind Microsoft Agent Framework (Python und .NET, mit Ollama-Client), smolagents (Agenten, die durch Code handeln), Pydantic AI (typisierte Ausgaben), AgentScope (mit Sandbox) und OpenJarvis aus Stanford (persönliche Agenten auf dem Gerät). PromptQuorum hat keines davon getestet.',
+        ],
       },
       outlook: {
         id: 'outlook',
@@ -2298,11 +2562,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Langzeitplanung wird schrittweise verbessern; unbeaufsichtigte Autonomie bei echten Aufgaben passiert nicht dieses Jahr.** Zwei spezifische Vorhersagen, konservativ framed.',
         items: [
-          '**Tool-Call-Zuverlässigkeit wird weiter steigen.** Der Trend von Llama 3 → Llama 3.3, Qwen3 → Qwen3, und die Gemma 3 → Gemma 4 Step-Change alle Punkt auf eine Sache: Tool-Call-Training ist der billigste und höchste-Impact Post-Training Pass. Erwarten 7B-Klasse-Modelle, zuverlässige Tool-Caller zu werden, im späten 2026/frühen 2027, was die Hardware-Leiste sinnvoll senkt.',
+          '**Die Zuverlässigkeit von Tool-Calls wird weiter steigen.** Der Sprung von Llama 3 zu Llama 3.3, von Qwen2.5 zu Qwen3 und von Gemma 3 zu Gemma 4 zeigt dasselbe: Tool-Call-Training ist der günstigste und wirksamste Nachtrainingsschritt. Im Laufe von 2027 dürften 7B-Modelle Werkzeuge zuverlässig aufrufen, was die Hardware-Hürde für Agenten spürbar senken würde.',
           '**Plan-Horizonte werden sich längern.** Heutiger ~5-Schritt zuverlässiger Horizont wird wahrscheinlich 8–10 Schritte ohne die Drift-Probleme erreichen. Das macht Cline-Stil Scoped Agents besser; es macht nicht AutoGPT-Stil Unscoped Agents funktionieren.',
           '**Multi-Agent-Systeme werden nicht ihren Durchbruch haben.** Das strukturelle Problem (Handoff-Zustand, Persona-Drift, redundante Arbeit) ist kein Modell-Skalierungs-Problem. Single-Agent-Harnesses mit längeren Scratchpads werden Multi-Agent-Rollenspiele weiter schlagen.',
           '**Das „beaufsichtigte Assistenten"-Modell gewinnt.** Die Agenten, die 2027 Arbeit liefern, sehen wie Cline 2.0 aus — bessere Tool-Oberflächen, glattere Approvals, längere Plan-Horizonte — nicht wie eine erfolgreiche AutoGPT-Neustart.',
-          '**Ehrliche Absicherung:** jede dieser könnte falsch sein. Die Technologie bewegt sich schnell genug, dass eine Modell-Freigabe im Q3 2026 die Überwachungs-Kosten-Gleichung ändern könnte. Überprüfe diesen Artikel im November 2026 erneut.',
+          '**Ehrlicher Vorbehalt:** Jede dieser Prognosen kann falsch sein. Offene Modelle, die nach unseren Tests vom Mai 2026 erschienen sind, könnten die Rechnung beim Überwachungsaufwand verändern; die Urteile hier wurden mit ihnen nicht wiederholt.',
         ],
       },
       commonMistakes: {
@@ -2311,7 +2575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Fehler 1: Optimierung für Autonomie.** „Wie lange kann es unbeaufsichtigt laufen" ist die falsche Metrik. „Wie wenig Approvals zum Landen der Aufgabe" ist die richtige. Ein Stack auf Autonomie-Benchmarks wählen bekommt dir AutoGPT; wählen auf Überwachungs-Kosten bekommt dir Cline.',
           '**Fehler 2: Kleine Modelle für Tool-Call-Arbeit.** Alles unter 7B (z. B. Gemma 3 2B) — und die meisten 7B–13B General-Purpose-Modelle ohne Tool-Call Fine-Tuning — strahlten malformed Tool Calls. Verwende Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, oder Llama 3.3 70B und höre auf, mit dem Harness zu kämpfen.',
-          '**Fehler 3: 32K Context für Multi-Datei-Arbeit.** Cline streamt volle Datei-Inhalte in das Gespräch; eine 8-Datei-Aufgabe kann 32K Tokens durchbrennen, bevor Überlegung. Verwende einen 128K-Context-Modell (DeepSeek-V3, Llama 3.3 70B) für nicht-triviale Multi-Datei-Aufgaben.',
+          '**Fehler 3: ein kleines Kontextfenster für Arbeit über mehrere Dateien.** Cline lädt vollständige Dateiinhalte in den Verlauf; eine Aufgabe mit 8 Dateien kann 32K Token verbrauchen, bevor das Modell überlegt. Erhöhen Sie die Kontextlänge (Ollama empfiehlt für Agenten mindestens 64.000 Token) und prüfen Sie mit ollama ps, ob das Modell noch in den GPU-Speicher passt.',
           '**Fehler 4: Auto-approve alles.** Der „alle genehmigen"-Toggle ist die Einfahrt zu „der Agent löschte meine Dateien". Auto-approve nur Lese-Tools; erfordere manuelle Genehmigung für Schreib- und Shell-Tools.',
           '**Fehler 5: Production-Datenbank-Schreiben von einem Agent.** Laufe eine Read-Only-Rolle standardmäßig. Eine separate schreibbare Rolle lebt nur für die Dauer von Aufgaben, die sie explizit benötigen. Die Kosten eines schlechten Schreibens sind unbegrenzt.',
           '**Fehler 6: Building einer Custom LangGraph Orchestrator, bevor Cline versucht.** 90% von „Ich brauche einen Custom Agent"-Usecases sind scoped genug, dass Cline + ein paar MCP-Server die richtige Antwort ist. Baue Custom nur, wenn die Workflow-Form wirklich inkompatibel mit bestehenden Harnesses ist.',
@@ -2325,12 +2589,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Cline GitHub-Repository](https://github.com/cline/cline) — autonomer Coding-Agent, Tool-Oberflächen-Dokumentation, Auto-Approve-Konfiguration.',
           '[Continue.dev Dokumentation](https://docs.continue.dev/) — Agent-Modus, Codebasis-Indexierung, Provider-Konfiguration.',
-          '[LangGraph Dokumentation](https://langchain-ai.github.io/langgraph/) — Orchestrierungs-Library, State-Machine-Semantik, Human-in-the-Loop Interrupts.',
-          '[OpenInterpreter GitHub-Repository](https://github.com/OpenInterpreter/open-interpreter) — Code-Execution-Agent, Sicherheit-Modi, lokale Modell-Integration.',
-          '[MetaGPT GitHub-Repository](https://github.com/geekan/MetaGPT) — Multi-Agent-Framework, Rollendefinitionen, lokale Provider-Konfiguration.',
+          '[LangGraph Dokumentation](https://docs.langchain.com/oss/python/langgraph/overview) — Orchestrierungs-Library, State-Machine-Semantik, Human-in-the-Loop Interrupts.',
+          '[OpenInterpreter GitHub-Repository](https://github.com/openinterpreter/openinterpreter) — Code-Execution-Agent, Sicherheit-Modi, lokale Modell-Integration.',
+          '[MetaGPT GitHub-Repository](https://github.com/FoundationAgents/MetaGPT) — Multi-Agent-Framework, Rollendefinitionen, lokale Provider-Konfiguration.',
           '[CrewAI-Dokumentation](https://docs.crewai.com/) — Crews-vs-Flows-Architektur, lokale Ollama/LiteLLM-Integration.',
           '[AG2 (AutoGen) Ollama-Guide](https://docs.ag2.ai/latest/docs/user-guide/models/ollama/) — natives Tool-Calling, OpenAI-kompatible Endpoint-Konfiguration fuer lokale Modelle.',
           '[Ollama Modell-Bibliothek](https://ollama.com/library) — verfügbare lokale Modelle, Tool-Call-Support-Flags, Quantisierungs-Optionen.',
+          '[Continue-Repository](https://github.com/continuedev/continue) und [continue.dev](https://continue.dev): Schreibschutz-Hinweis, letzte Version 2.0.0, Wechsel zu Cursor.',
+          '[AutoGen-Repository](https://github.com/microsoft/autogen): Archivierungshinweis; [AG2-Releases](https://github.com/ag2ai/ag2/releases): v1.0 und Abspaltung von AG2 Classic.',
+          '[Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): Unterstützung lokaler Modelle.',
+          '[Ollama-Kontextlänge](https://docs.ollama.com/context-length): VRAM-abhängige Standardwerte und Empfehlung von 64.000 Token.',
+          '[EIA Electric Power Monthly, Tabelle 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): durchschnittlicher US-Haushaltsstrompreis, September 2026.',
         ],
       },
       faq: {
@@ -2339,7 +2608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Was bedeutet die Cline-Meldung "hit repeated tool call failures, try guiding it with a new prompt"?',
-            a: 'Das ist Clines eigene Schutzmaßnahme gegen das zirkuläre Tool-Call-Muster, das dieser Artikel misst: Der Agent hat ein Tool aufgerufen, ein unbrauchbares Ergebnis erhalten und denselben (oder einen gleichwertigen) Aufruf so oft wiederholt, dass Cline anhält und um menschliche Eingabe bittet, statt still weiterzuloopen. Das ist kein Bug — das ist das Approval-Gate, das wie vorgesehen funktioniert. Beheben Sie es, indem Sie Cline eine engere nächste Anweisung geben (nennen Sie die genaue Datei oder Funktion, statt die ursprüngliche breite Aufgabe zu wiederholen), oder prüfen Sie, ob dem lokalen Modell noch genug Kontextfenster bleibt (ein Modell mit 32K-Kontext kann bei vollständigem Datei-Streaming mitten in der Aufgabe der Platz ausgehen — wechseln Sie für Multi-Datei-Arbeit zu einem 128K-Kontext-Modell wie DeepSeek-V3). Tritt es wiederholt bei derselben Datei auf, halluziniert das Modell möglicherweise einen nicht existierenden Pfad oder ein Symbol — öffnen Sie die Datei selbst, um dies vor einem erneuten Prompt zu bestätigen.',
+            a: 'Das ist Clines eigene Schutzmaßnahme gegen das zirkuläre Tool-Call-Muster, das dieser Artikel misst: Der Agent hat ein Tool aufgerufen, ein unbrauchbares Ergebnis erhalten und denselben (oder einen gleichwertigen) Aufruf so oft wiederholt, dass Cline anhält und um menschliche Eingabe bittet, statt still weiterzuloopen. Das ist kein Bug — das ist das Approval-Gate, das wie vorgesehen funktioniert. Beheben Sie es, indem Sie Cline eine engere nächste Anweisung geben (nennen Sie die genaue Datei oder Funktion, statt die ursprüngliche breite Aufgabe zu wiederholen), oder prüfen Sie, ob dem lokalen Modell noch genug Kontextfenster bleibt (ein Modell mit 32K-Kontext kann bei vollständigem Datei-Streaming mitten in der Aufgabe der Platz ausgehen — erhöhen Sie für Arbeit über mehrere Dateien die Kontextlänge (mindestens 64.000 Token)). Tritt es wiederholt bei derselben Datei auf, halluziniert das Modell möglicherweise einen nicht existierenden Pfad oder ein Symbol — öffnen Sie die Datei selbst, um dies vor einem erneuten Prompt zu bestätigen.',
           },
           {
             q: 'Sind autonome KI-Agenten 2026 wirklich nützlich?',
@@ -2351,7 +2620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welcher Agent-Stack ist am zuverlässigsten für echte Arbeit in 2026?',
-            a: 'Cline + Ollama ist die Standardwahl für Code-formige Aufgaben (Refactors, Debugging, Multi-Datei-Arbeit). Koppeln mit Qwen3-Coder 30B für alltägliche Arbeit oder DeepSeek-V3/Llama 3.3 70B, wenn du 128K Context benötigst. Continue.dev Agent mode ist die leichtere Alternative für Single-Datei oder Zwei-Datei-Aufgaben. Beide sind scoped, gut gewartet, und laufen im Editor mit expliziten Approval Gates.',
+            a: 'Cline + Ollama ist die Standardwahl für Code-formige Aufgaben (Refactors, Debugging, Multi-Datei-Arbeit). Koppeln mit Qwen3-Coder 30B für alltägliche Arbeit und vergrößern Sie sein Kontextfenster oder nutzen Sie Llama 3.3 70B, wenn eine Aufgabe mehr als 32K braucht. Continue.dev Agent mode ist die leichtere Alternative für Single-Datei oder Zwei-Datei-Aufgaben. Beide sind eng begrenzt und laufen im Editor mit ausdrücklichen Freigaben. Continue.dev wird nicht mehr gepflegt (letzte Version 2.0.0), für Neuinstallationen ist Cline vorzuziehen.',
           },
           {
             q: 'Wie viel Überwachung benötigen Agenten wirklich 2026?',
@@ -2383,7 +2652,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Werden Agenten 2027 wesentlich verbessern?',
-            a: 'Tool-Call-Zuverlässigkeit wird weiter steigen — erwarten 7B-Klasse-Modelle, zuverlässige Tool-Caller im späten 2026/frühen 2027 zu werden. Plan-Horizonte werden sich von ~5 zuverlässigen Schritte zu 8–10 längern. Multi-Agent-Systeme werden nicht ihren Durchbruch haben — die strukturellen Probleme (Handoff-Zustand, Persona-Drift, redundante Arbeit) sind nicht eine Modell-Skalierungs-Problem. Unbeaufsichtigte Autonomie bei echten Aufgaben ist unwahrscheinlich in 2027; „Cline 2.0" — bessere Tool-Oberflächen, glattere Approvals — ist der realistische Pfad.',
+            a: 'Tool-Call-Zuverlässigkeit wird weiter steigen — erwarten 7B-Klasse-Modelle, zuverlässige Tool-Caller im Laufe von 2027 zu werden. Plan-Horizonte werden sich von ~5 zuverlässigen Schritte zu 8–10 längern. Multi-Agent-Systeme werden nicht ihren Durchbruch haben — die strukturellen Probleme (Handoff-Zustand, Persona-Drift, redundante Arbeit) sind nicht eine Modell-Skalierungs-Problem. Unbeaufsichtigte Autonomie bei echten Aufgaben ist unwahrscheinlich in 2027; „Cline 2.0" — bessere Tool-Oberflächen, glattere Approvals — ist der realistische Pfad.',
+          },
+          {
+            q: 'Kann ich einen KI-Agenten vollständig lokal und selbst gehostet betreiben?',
+            a: 'Ja. Ein mit Ollama auf dem eigenen Rechner bereitgestelltes Modell plus ein Open-Source-Werkzeug wie Cline (Apache-2.0) führt die Agentenschleife lokal aus. Mit OLLAMA_NO_CLOUD=1 schalten Sie die Cloud-Funktionen von Ollama ab. Webabrufe, MCP-Server und hinzugefügte API-Anbieter können trotzdem Daten nach außen senden, prüfen Sie daher jedes aktivierte Werkzeug.',
+          },
+          {
+            q: 'Wie gehen lokale Agenten mit Gedächtnis um und wie bewerte ich das?',
+            a: 'Üblich sind drei Ebenen: das Kontextfenster, Projektdateien, die der Agent zu Beginn liest, und eine separate Speicherschicht wie Mem0 oder Letta. PromptQuorum hat diese Schichten nicht getestet. Bewerten Sie mit eigenen Aufgaben: Erinnert sich der Agent an eine Entscheidung aus einer früheren Sitzung, ersetzt er veraltete Fakten, und wie viele Freigaben braucht die Aufgabe mit und ohne Gedächtnis?',
+          },
+          {
+            q: 'Wie führe ich von einem lokalen Agenten erzeugten Code sicher aus?',
+            a: 'Führen Sie ihn in einem Wegwerf-Container oder einer virtuellen Maschine aus, nur mit dem Arbeitsverzeichnis, ohne Geheimnisse und standardmäßig ohne Netzwerk. Eine microVM (etwa Firecracker) oder gVisor isoliert stärker als ein normaler Container. Muss der Agent Abhängigkeiten installieren, erlauben Sie nur einen Paketspiegel oder eine Allow-List. Das senkt das Risiko, beseitigt es aber nicht.',
+          },
+          {
+            q: 'Kann ein lokaler KI-Agent meinen Browser automatisieren?',
+            a: 'Teilweise. Cline kann Webseiten abrufen. Durch Websites zu klicken und Formulare auszufüllen erfordert einen Browser-Agenten wie [Nanobrowser](/de/power-local-llm/nanobrowser-review) oder die Bibliothek Browser Use; beide waren nicht Teil der Tests oben. Webseiten können versteckte Anweisungen enthalten (Prompt Injection), geben Sie daher jedes Absenden frei und halten Sie solche Agenten von Bank- und Admin-Konten fern.',
           },
         ],
       },
@@ -2406,8 +2691,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: '本地AI代理2026：实际可行的方案（以及失败的原因）',
@@ -2425,7 +2710,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -2447,7 +2731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local llm agent comparison',
     ],
     leadAnswerBlock:
-      '**在2026年5月，两个本地代理框架可靠地完成真实工作而无需持续监督：Cline + Ollama 和 Continue.dev Agent模式。两者都界限明确、维护良好，在单个编辑器内运行Tool-calling模型，具有明确的批准门控。三个框架以令人惊讶的方式失败——LangGraph + Ollama（长期编排不稳定）、OpenInterpreter（过度执行shell命令）和MetaGPT本地（多代理角色扮演在两次交接后失效）。在我们2026年5月的评估中，一个框架的表现最差：AutoGPT-local——依赖与Python 3.11/Ollama 0.3.x发生冲突，规划循环在每次试运行中都陷入循环Tool调用。得出定论前请核实项目的最新状态。规律是一致的：有界限、有观点的框架包裹一个强Tool-calling模型，在每项任务上都胜过雄心勃勃的自主代理。**',
+      '**在2026年5月，两个本地代理框架可靠地完成真实工作而无需持续监督：Cline + Ollama 和 Continue.dev Agent模式。两者都界限明确，在单个编辑器内运行Tool-calling模型，具有明确的批准门控。三个框架以令人惊讶的方式失败——LangGraph + Ollama（长期编排不稳定）、OpenInterpreter（过度执行shell命令）和MetaGPT本地（多代理角色扮演在两次交接后失效）。在我们2026年5月的评估中，一个框架的表现最差：AutoGPT-local——依赖与Python 3.11/Ollama 0.3.x发生冲突，规划循环在每次试运行中都陷入循环Tool调用。得出定论前请核实项目的最新状态。规律是一致的：有界限、有观点的框架包裹一个强Tool-calling模型，在每项任务上都胜过雄心勃勃的自主代理。**此后Continue.dev已停止开发（最终版本2.0.0），新部署建议从Cline开始。',
     gammaEmbedUrl: '/presentations/autonomous-local-agents-actually-work-static.html',
     gammaDescription: '幻灯片涵盖：6个本地代理框架中4个失败的原因（具名评决）、30天测试方法论（6框架×5任务）、监督成本作为真实指标（3-12次对比40+次批准）、代理永远不应无监督运行的任务，以及选择正确框架的决策表。下载PDF作为本地AI代理评估参考卡。',
     sections: {
@@ -2482,8 +2766,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**硬件要求：** 8GB VRAM（Qwen2.5-Coder 7B），16GB用于30B模型，24GB用于生产设置和多任务。',
           '**监督成本：** Cline：每任务15分钟。LangGraph：45分钟。AutoGPT：60分钟。OpenInterpreter：90分钟。MetaGPT：120分钟。',
           '**最可靠的组合：** Apple M5 Max 64GB + Qwen3-Coder 30B + Cline。或任何具有24GB VRAM的Linux GPU机器。',
-          '**完全开源：** Ollama（MIT）、Cline（MIT）、Continue.dev（Apache）、所有模型都是开放权重。',
-          '**关键限制：** 模型无法处理超过其上下文长度的文件（32K对于Qwen3-Coder）。无法访问实时网络数据。30分钟以上的运行变得不可预测。',
+          '**完全开源：** Ollama（MIT）、Cline（Apache-2.0）、Continue.dev（Apache）、所有模型都是开放权重。',
+          '**关键限制：** 超出所设上下文窗口的内容模型无法处理（Qwen3-Coder 30B最高支持256K，32K只是一种设置）。实时网络数据需要借助网页抓取工具。30分钟以上的运行变得不可预测。',
           '**企业准备：** 两个框架在受监督模式下可用于生产。其他五个只适合原型或研究。',
           '**跨应用覆盖：** 两个可靠框架通过MCP服务器(文件系统、sqlite/数据库、浏览器)延伸到编辑器之外——把单一应用的编码代理变成一个local-first、多步骤的代理，能在不离开你的机器的情况下跨工具读取、决策并执行操作。',
         ],
@@ -2577,6 +2861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueAgent: {
         title: 'Continue.dev：IDE集成优先',
         content: [
+          '**项目状态：** Continue已并入Cursor，continuedev/continue仓库现为只读，不再积极维护。最终版本2.0.0（2026年6月19日）仍可按Apache 2.0安装，但不会再有错误或安全修复。新部署请从Cline开始。',
           'Continue.dev是在VS Code、JetBrains IDE和其他编辑器中工作的IDE集成平台。支持多个LLM提供商（OpenAI、Anthropic、本地Ollama）。',
           '**成功率：** 任务1（代码生成）100%、任务4（文档解析）100%、任务5（邮件分类）85%。任务2（调试）和任务3（重构）约60%成功率。',
           '**失败原因：** 本地模型（Qwen3-Coder）在复杂上下文中调试和重构困难。使用API模型时准确性提高。',
@@ -2597,6 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       openinterpreter: {
         title: 'OpenInterpreter：安全风险高',
         content: [
+          '**本次测试之后：** Open Interpreter仓库现在发布的是从OpenAI Codex分叉的Rust编程代理，提供只读和工作区可写两种沙箱模式。下文结论针对的是此前的Python代码执行工具。PromptQuorum未测试新代理。',
           'OpenInterpreter是让LLM实时执行系统命令（Python、JavaScript、shell）的框架。虽然代码执行灵活，但安全风险极端。',
           '**成功率：** 任务1（代码生成）看起来100%，但倾向于执行未经许可的系统命令，生产环境无法使用。任务3和任务4成功率0%。',
           '**失败原因：** 在无沙箱的情况下过度访问文件系统。错误命令执行比预期频繁。',
@@ -2623,6 +2909,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**设置复杂性：** 中等。但实际行为与预期值严重偏离。',
           '**这是架构层面的评价，而非项目被放弃**：以上结论针对的是经典版AutoGPT CLI代理的无边界循环架构，不代表项目本身停滞。AutoGPT的GitHub仓库目前仍在活跃更新。运营团队后续将主要功能开发精力转向了另一款付费托管产品"AutoGPT Platform"；原始CLI代理如今保留在`classic/`目录中，仍会收到维护和安全相关的提交，但不再获得新功能。',
           '**生产推荐：** 经典版AutoGPT仅适合简单探索任务的实验原型，不适合实务工作流自动化。关于经典版与Platform版的区别、许可证差异，以及如何在Ollama上运行经典版AutoGPT，请参见我们的[AutoGPT评测](/zh/power-local-llm/autogpt-local-review)。',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: '如何让本地代理的多步任务更可靠',
+        content:
+          '**错误会累积：假设每一步成功率为95%且各步失败相互独立，5步任务完整成功约77%，10步约60%。**缩短任务、严格检查比加长提示词更有效。',
+        items: [
+          '**主动设置上下文长度。**Ollama按显存决定默认值：低于24 GiB为4K，24至48 GiB为32K，48 GiB及以上为256K。官方建议代理和编程工具至少使用64,000 token。',
+          '**限制循环。**同一工具以相同参数连续调用三次时停止运行。',
+          '**核对结果而不是说法。**查看git diff或运行测试；代理可能什么都没改却报告成功。',
+          '**校验工具参数。**拒绝不符合schema的调用，并把错误返回给模型。',
+          '**拆分长任务。**每个子任务后提交一次commit，出错时只需回退一步。',
+          '模型选择请参见[适合工具调用的本地模型](/zh/power-local-llm/best-local-models-tool-calling-2026)。',
         ],
       },
       demosVsReality: {
@@ -2654,7 +2954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '如果符合以下任何条件，不要在生产中使用本地AI代理：',
           '• **金融交易：** 代理执行支付、转账、定价时。错误代价太大。',
-          '• **个人信息处理：** 代理处理地址、社会保障号、信用卡时。GDPR / 中国数据法要求审计证跡。',
+          '• **个人信息处理：** 代理处理地址、社会保障号、信用卡时。在 GDPR 或中国数据相关法律适用的场景下，可能需要审计记录，具体要求请咨询法律专业人士。',
           '• **关键基础设施：** 医疗、电网、运输系统的命令执行。失败后果关系人命。',
           '• **法律文件生成：** 代理生成合同或监管文件时。法律责任在人，代理输出无法审计则无法使用。',
           '• **生产运维维护：** 代理在生产数据库执行DELETE、DROP、ALTER时。必须进行手动审查。',
@@ -2667,21 +2967,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**本地AI代理尚未成熟。** 以下是明确的：',
           '1. **仅两个框架可靠：** Cline + Ollama（代码相关）和Continue.dev（IDE集成）。两者都需要持续人工监督。',
           '2. **其余四个是实验性的：** LangGraph、AutoGPT、OpenInterpreter、MetaGPT都对生产使用风险太高。',
-          '3. **安全和责任不透明：** 在监管环境（GDPR、METI、中国数据法）中，需要以可证明方式审计代理行为。现有工具缺乏这种能力或监督成本禁止性高。',
+          '3. **安全和责任不透明：** 在监管环境（GDPR、METI、中国数据法）中，可能需要以可证明方式审计代理行为。现有工具缺乏这种能力或监督成本禁止性高。',
           '4. **监督成本被隐藏：** 演示中看起来自动化，现实中无监督运行超过2小时变得不可预测。',
         ],
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: '选择本地AI代理堆栈的决策流程：多文件编码选Cline + Ollama，较轻任务选Continue.dev Agent，脚本化生产流水线选LangGraph/CrewAI Flows/AutoGen-AG2，完全无监督自主目前尚无可用堆栈。',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: '测试之后的变化：版本与项目状态',
+        content:
+          '**上文涉及的多个工具在2026年5月测试之后发生了明显变化，相关结论未重新测试。**安装前请先确认当前状态。',
+        columns: ['项目', '发生了什么变化', '意味着什么'],
+        rows: [
+          { '项目': 'Cline', '发生了什么变化': '扩展基于Cline SDK重建（第4版）；v4.1.28发布于2026年11月26日', '意味着什么': '工具名称与旧教程不同' },
+          { '项目': 'Continue.dev', '发生了什么变化': '并入Cursor；仓库只读；最终版本2.0.0（2026年6月19日）', '意味着什么': '仍可安装，但不再修复' },
+          { '项目': 'OpenInterpreter', '发生了什么变化': '仓库现在提供从OpenAI Codex分叉的Rust编程代理', '意味着什么': '已不是我们测试的Python工具' },
+          { '项目': 'AG2', '发生了什么变化': 'v1.0（2026年7月27日）将经典autogen API移至AG2 Classic（维护模式）', '意味着什么': '留意教程使用的是哪个包' },
+          { '项目': 'Microsoft AutoGen', '发生了什么变化': '仓库已归档；Microsoft建议新用户使用Agent Framework', '意味着什么': '不要用它启动新项目' },
+          { '项目': 'MetaGPT', '发生了什么变化': '最新版本v0.8.1（2024年4月）；最后一次推送在2026年1月', '意味着什么': '超过3个月没有动静' },
+          { '项目': 'LangGraph与CrewAI', '发生了什么变化': '两者在2026年12月都发布了新版本', '意味着什么': '开发活跃' },
+        ],
+        items: [
+          '**其他或较新的本地代理框架**包括Microsoft Agent Framework（Python与.NET，提供Ollama客户端）、smolagents（通过编写代码执行动作）、Pydantic AI（类型化输出）、AgentScope（支持沙箱）以及斯坦福的OpenJarvis（设备端个人代理）。PromptQuorum未测试其中任何一个。',
+        ],
+      },
       outlook: {
-        title: '2026年下半期展望',
+        title: '2027年展望',
         content: [
-          '基于当前轨迹，预计以下改进：',
-          '• **Tool-calling改进：** LangGraph和MetaGPT预计集成更可靠的Tool-calling机制。多步工作流失败率降低。',
-          '• **内存管理：** 如果LangGraph优化内存使用，30分钟以上运行变得现实。',
-          '• **安全沙箱：** OpenInterpreter类"任意代码执行"框架除非实施强制沙箱，否则生产禁用。',
-          '• **监管框架集成：** GDPR、METI、中国数据法支持内置前，企业采用受限。',
-          '**预测：** 到2026年第4季度，Cline和LangGraph可能成为生产的"接近安全"堆栈。OpenInterpreter和MetaGPT受限于自身的设计问题（无沙箱代码执行、多代理协调开销过大），距离主流采用可能还需要更长时间。至于AutoGPT，这一评估仅针对经典版CLI代理——项目整体仍很活跃，投入持续集中在付费托管产品"AutoGPT Platform"上。',
+          '以下为预测，并非保证。',
+          '• **工具调用：** 预计2027年内7B级模型也能稳定调用工具，硬件门槛随之降低。',
+          '• **规划长度：** 目前约5步的可靠范围有望延长到8至10步。',
+          '• **多代理：** 交接状态和角色漂移等结构性问题预计依然存在。',
+          '• **注意：** 2026年5月测试之后发布的新开放权重模型可能改变结论，本文未重新测试。',
         ],
       },
       commonMistakes: {
@@ -2726,7 +3044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Cline提示"hit repeated tool call failures, try guiding it with a new prompt"是什么意思？',
-            a: '这是Cline自身针对本文测量的"循环工具调用"模式的保护机制：代理调用了一个工具，得到无法使用的结果，并重复相同（或等效）调用足够多次，导致Cline停止并请求人工输入，而不是静默循环。这不是bug——而是审批机制按设计运行。解决方法：给Cline一个更精确的下一步指令（明确指定文件或函数名，而不是重复原来宽泛的任务），或检查本地模型剩余的上下文窗口是否足够（32K上下文模型在流式传输完整文件时可能中途耗尽空间——多文件任务请切换到128K上下文模型，如DeepSeek-V3）。如果在同一文件上反复出现，模型可能在幻觉一个不存在的路径或符号——重新提示前请自己打开文件确认。',
+            a: '这是Cline自身针对本文测量的"循环工具调用"模式的保护机制：代理调用了一个工具，得到无法使用的结果，并重复相同（或等效）调用足够多次，导致Cline停止并请求人工输入，而不是静默循环。这不是bug——而是审批机制按设计运行。解决方法：给Cline一个更精确的下一步指令（明确指定文件或函数名，而不是重复原来宽泛的任务），或检查本地模型剩余的上下文窗口是否足够（32K上下文模型在流式传输完整文件时可能中途耗尽空间——多文件任务请调高上下文长度（至少64,000 token））。如果在同一文件上反复出现，模型可能在幻觉一个不存在的路径或符号——重新提示前请自己打开文件确认。',
           },
           {
             q: '本地AI代理和"云API"代理（如OpenAI Assistants API）的主要区别是什么？',
@@ -2742,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '本地LLM部署如何遵守中国数据安全法？',
-            a: '《数据安全法》（2021）要求企业保护关键数据、防止数据非法出境。本地推理满足这些要求：数据保留在公司网络，无外部API调用。对于处理关键数据的企业，本地部署是合规基础。结合Cline审计日志和明确的Tool-calling权限控制，可满足企业合规需求。',
+            a: '《数据安全法》（2021）要求企业保护关键数据、防止数据非法出境。本地推理满足这些要求：数据保留在公司网络，无外部API调用。对于处理关键数据的企业，本地部署有助于减少数据外流，但单靠它并不等于合规；审计日志和权限控制也需要单独设计。是否符合法律要求请咨询法律专业人士。',
           },
           {
             q: '本地推理时如何确保企业安全？',
@@ -2750,7 +3068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '资源受限（GPU、内存）时选择哪个堆栈？',
-            a: '8GB VRAM及以下：Cline + Ollama（Qwen2.5-Coder 7B或14B）或Continue.dev + API模型。LangGraph需16GB以上。MetaGPT多代理通信需24GB以上。OpenInterpreter任意代码执行推荐资源不明确，但安全问题优先排除。',
+            a: '先确定硬件能装下哪个模型。代理框架本身开销很小，内存需求主要取决于模型和上下文长度；64,000 token以上的上下文需要更多内存。用ollama ps确认模型是否完全在GPU上，否则换更小的模型，并把任务拆短。',
           },
           {
             q: '此测试使用的模型是什么？能用其他模型吗？',
@@ -2761,12 +3079,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '无法完全消除，但可最小化：（1）预测试：生产前用同框架同任务运行3～5次，学习失败模式；（2）错误处理：为预期失败实现自动重试；（3）输出验证：代理输出自动与schema验证，不匹配立即显示；（4）逐步上线：监督运行开始，验证2～4周稳定后逐步自动化。',
           },
           {
-            q: '2026年下半期期望新的代理框架发布吗？',
-            a: '尚无公告，但行业趋势：（1）LangGraph 0.6.x优化内存、（2）Cline多代理支持（目前单代理）、（3）初创公司新建"本地代理"框架（竞争OpenAI Swarm）。但真正改进不是"新功能"，而是"生产失败可预测性""监管支持""监督成本减少"。无这些，任何框架都难以从演示进入生产。',
+            q: '2026年有哪些新的代理相关发布？',
+            a: '主要变化如下：Cline升级为基于SDK的第4版；AG2 v1.0（2026年7月）将经典autogen API分离为AG2 Classic；Microsoft的AutoGen已归档，继任者是Agent Framework；Continue并入Cursor并停止开发。比新功能更重要的是用自己的任务检验它们会如何失败。',
           },
           {
             q: '能否在多代理配置中运行本地代理（如Cline + LangGraph组合）？',
             a: '技术上可行，但复杂性和监督成本指数增长。例如Cline代码生成、LangGraph多步验证配置，各框架错误积累。实务建议：（1）任务1～3仅用Cline；（2）复杂工作流（4步以上）先咨询专家再考虑LangGraph组合。大多数组织单堆栈（Cline或Continue.dev）足够。',
+          },
+          {
+            q: '能否完全在本地、自托管地运行AI代理？',
+            a: '可以。在自己的电脑上用Ollama提供模型，再配合Cline（Apache-2.0）这类开源工具，代理循环即在本地运行。设置OLLAMA_NO_CLOUD=1可关闭Ollama的云功能。但网页抓取、MCP服务器以及您添加的任何API提供商仍可能向外发送数据，请逐一检查启用的工具。',
+          },
+          {
+            q: '本地代理如何处理记忆，应该怎样评估？',
+            a: '常见有三层：上下文窗口、任务开始时读取的项目文件，以及Mem0或Letta等独立记忆层。PromptQuorum未测试这些记忆层。请用自己的任务评估：能否记起之前会话中的决定，是否会更新过时信息，有无记忆时分别需要多少次批准。',
+          },
+          {
+            q: '如何安全地运行本地代理生成的代码？',
+            a: '在一次性容器或虚拟机中运行，只挂载工作目录，不放任何密钥，默认断网。microVM（如Firecracker）或gVisor的隔离强于普通容器。若代理需要安装依赖，只开放软件包镜像或白名单。这能降低风险，但无法完全消除。',
+          },
+          {
+            q: '本地AI代理能自动操作浏览器吗？',
+            a: '部分可以。Cline能抓取网页。要在网站上点击和填写表单，需要[Nanobrowser](/zh/power-local-llm/nanobrowser-review)或Browser Use库之类的浏览器代理，两者都不在上述测试范围内。网页可能藏有指令（提示注入），请逐次批准提交操作，不要让这类代理接触银行或管理员账户。',
+          },
+          {
+            q: '2027年代理会有大幅进步吗？',
+            a: '工具调用的可靠性会继续提升，预计2027年内7B级模型也能稳定调用工具，可靠的规划步数也会变长。但交接状态、角色漂移等多代理结构性问题很难靠模型规模解决，真实任务上的无监督自主在2027年仍不太可能。这些预测可能出错。',
           },
         ],
       },
@@ -2794,7 +3132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'zh',
       image: 'https://www.promptquorum.com/og-images/autonomous-local-agents-actually-work.png',
       datePublished: '2026-05-07',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-12',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -2859,8 +3197,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Agentes de IA locais em 2026: o que realmente funciona (e o que ainda falha)',
@@ -2878,7 +3216,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -2900,12 +3237,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comparação de agentes llm locais',
     ],
     leadAnswerBlock:
-      '**Em maio de 2026, dois stacks de agentes locais completam trabalho real sem babysitting constante: Cline + Ollama e Continue.dev no modo Agent. Ambos são delimitados, bem mantidos e executam um modelo com tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de um único editor com portas de aprovação explícitas. Três stacks falham de formas surpreendentes — LangGraph + Ollama (a orquestração é frágil em horizontes longos), OpenInterpreter (executa comandos de shell ansiosamente demais para deixar sem supervisão) e MetaGPT local (o role-play multiagente perde o fio depois de dois repasses). Um stack foi praticamente inutilizável na nossa avaliação de maio de 2026: AutoGPT-local — as dependências entraram em conflito com Python 3.11/Ollama 0.3.x, e o loop de planejamento derivou para chamadas circulares de ferramentas em toda execução de teste. Verifique o status atual do projeto antes de tirar conclusões permanentes. Frameworks de orquestração multiagente avaliados separadamente — CrewAI e AutoGen/AG2 — confirmam esse padrão em vez de quebrá-lo: ambos funcionam para pipelines roteirizados com etapas tipadas e sofrem a mesma deriva de estado de repasse que o MetaGPT quando pedidos para dividir trabalho aberto por conta própria. O padrão é consistente: harnesses delimitados e opinativos em torno de um modelo forte com tool-calling superam agentes autônomos ambiciosos em todas as tarefas que executamos.**',
+      '**Em maio de 2026, dois stacks de agentes locais completam trabalho real sem babysitting constante: Cline + Ollama e Continue.dev no modo Agent. Ambos são delimitados e executam um modelo com tool-calling (Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B) dentro de um único editor com portas de aprovação explícitas. Três stacks falham de formas surpreendentes — LangGraph + Ollama (a orquestração é frágil em horizontes longos), OpenInterpreter (executa comandos de shell ansiosamente demais para deixar sem supervisão) e MetaGPT local (o role-play multiagente perde o fio depois de dois repasses). Um stack foi praticamente inutilizável na nossa avaliação de maio de 2026: AutoGPT-local — as dependências entraram em conflito com Python 3.11/Ollama 0.3.x, e o loop de planejamento derivou para chamadas circulares de ferramentas em toda execução de teste. Verifique o status atual do projeto antes de tirar conclusões permanentes. Frameworks de orquestração multiagente avaliados separadamente — CrewAI e AutoGen/AG2 — confirmam esse padrão em vez de quebrá-lo: ambos funcionam para pipelines roteirizados com etapas tipadas e sofrem a mesma deriva de estado de repasse que o MetaGPT quando pedidos para dividir trabalho aberto por conta própria. O padrão é consistente: harnesses delimitados e opinativos em torno de um modelo forte com tool-calling superam agentes autônomos ambiciosos em todas as tarefas que executamos.** Desde esses testes, o Continue.dev deixou de ser desenvolvido (versão final 2.0.0), então instalações novas devem começar pelo Cline.',
     quickAnswerTop: {
       pt: {
         question: 'Os agentes de IA autônomos locais realmente funcionam em 2026?',
         answer:
-          'Alguns sim, a maioria não. Os dois stacks confiáveis são Cline + Ollama (agente de codificação autônomo dentro do VS Code com aprovação por passo) e Continue.dev no modo Agent (loop de agente mais leve no mesmo IDE). Ambos funcionam porque são delimitados — um editor, um modelo, uma porta de aprovação — não porque a tecnologia subjacente seja finalmente boa o suficiente para autonomia sem supervisão. Os frameworks vendidos como "totalmente autônomos" (AutoGPT-local, MetaGPT, orquestradores LangGraph personalizados) ainda derivam para chamadas circulares de ferramentas, alucinam caminhos de arquivos ou ficam presos no planejamento de horizonte longo. O modelo certo em 2026 é o de "assistente supervisionado" — agentes que propõem ações em múltiplos passos e param para aprovação — não "trabalhador autônomo". Qualquer coisa vendida como autônoma é um demo, não um produto.',
+          'Alguns sim, a maioria não. Os dois stacks confiáveis são Cline + Ollama (agente de codificação autônomo dentro do VS Code com aprovação por passo) e Continue.dev no modo Agent (loop de agente mais leve no mesmo IDE). Ambos funcionam porque são delimitados — um editor, um modelo, uma porta de aprovação — não porque a tecnologia subjacente seja finalmente boa o suficiente para autonomia sem supervisão. Os frameworks vendidos como "totalmente autônomos" (AutoGPT-local, MetaGPT, orquestradores LangGraph personalizados) ainda derivam para chamadas circulares de ferramentas, alucinam caminhos de arquivos ou ficam presos no planejamento de horizonte longo. O modelo certo em 2026 é o de "assistente supervisionado" — agentes que propõem ações em múltiplos passos e param para aprovação — não "trabalhador autônomo". Qualquer coisa vendida como autônoma é um demo, não um produto. Desde esses testes, o Continue.dev deixou de ser desenvolvido (versão final 2.0.0), então instalações novas devem começar pelo Cline.',
         bullets: [
           'Dois stacks entregam trabalho real: Cline + Ollama e Continue.dev Agent. Ambos são delimitados a um único IDE, executam um modelo com tool-calling e exigem aprovação humana por passo.',
           'Três stacks falham de formas não óbvias: LangGraph + Ollama (frágil em horizontes longos), OpenInterpreter (ansioso demais para executar shell), MetaGPT local (o role-play multiagente desmorona).',
@@ -2915,7 +3252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O custo de supervisão é a métrica que importa. O "melhor" agente é aquele cujas aprovações você realmente lê — não o que tem a execução autônoma mais longa.',
           'Perspectiva para 2027: o planejamento de horizonte longo melhorará de forma incremental. Autonomia sem supervisão em tarefas reais não vai acontecer este ano, independentemente do que os demos mostrem.',
         ],
-        updatedDate: '2026-07-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2930,10 +3267,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'O que falha: MetaGPT Local', anchor: '#metagpt' },
       { label: 'Orquestração multiagente: CrewAI e AutoGen/AG2', anchor: '#multi-agent-orchestration' },
       { label: 'AutoGPT-Local: o encaixe mais fraco para autonomia', anchor: '#autogpt' },
+      { label: 'Tarefas de vários passos confiáveis', anchor: '#guardrails' },
       { label: 'Por que os demos de agentes parecem melhores que a realidade', anchor: '#demos-vs-reality' },
       { label: 'O custo de supervisão é a métrica real', anchor: '#supervision-cost' },
       { label: 'Tarefas que você nunca deve confiar a um agente', anchor: '#never-trust' },
       { label: 'Decisão: escolha seu stack', anchor: '#decision' },
+      { label: 'O que mudou desde os testes', anchor: '#what-changed' },
       { label: 'O que 2027 provavelmente trará', anchor: '#outlook' },
       { label: 'Erros comuns', anchor: '#common-mistakes' },
       { label: 'Fontes', anchor: '#sources' },
@@ -2949,7 +3288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Dois stacks entregam trabalho real em maio de 2026:** Cline + Ollama (agente de codificação autônomo dentro do VS Code) e Continue.dev no modo Agent. Ambos são delimitados a um editor, um modelo e uma porta de aprovação por passo.',
           '**Três stacks falham de formas surpreendentes:** a orquestração de LangGraph + Ollama é frágil além de horizontes de 4–5 passos, o OpenInterpreter executa comandos de shell ansiosamente demais para deixar sem supervisão, o role-play multiagente do MetaGPT local desmorona depois de dois repasses.',
-          '**Um stack é inutilizável nos nossos testes:** AutoGPT-local — as dependências não se resolveram com Python 3.11/Ollama 0.3.x, o loop de planejamento derivou para chamadas circulares de ferramentas em todas as 5 execuções de avaliação, e nenhum mantenedor respondeu às issues abertas no momento dos testes. Consulte o repositório no GitHub para ver a atividade atual antes de tirar conclusões permanentes.',
+          '**Um stack é inutilizável nos nossos testes:** AutoGPT-local — as dependências não se resolveram com Python 3.11/Ollama 0.3.x, o loop de planejamento derivou para chamadas circulares de ferramentas em todas as 5 execuções de avaliação. Consulte o repositório no GitHub para ver a atividade atual antes de tirar conclusões permanentes.',
           '**CrewAI e AutoGen/AG2 confirmam o padrão, não o quebram.** Avaliados separadamente do conjunto original de seis stacks: o CrewAI Flows e os padrões roteirizados do AutoGen/AG2 funcionam para pipelines determinísticos (assim como o LangGraph); seus modos autônomos de "Crew"/conversa multiagente sofrem a mesma deriva de estado de repasse do MetaGPT.',
           '**A confiabilidade das chamadas de ferramentas é uma propriedade do modelo, não do harness.** Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B e Llama 3.3 70B emitem chamadas de ferramentas limpas em todos os stacks confiáveis. Modelos abaixo de 7B (ex.: Gemma 3 2B) emitem chamadas malformadas, independentemente de qual agente os envolve.',
           '**O modelo de "assistente supervisionado" vence em 2026.** Agentes que propõem ações em múltiplos passos e param para aprovação concluem mais tarefas do que agentes que tentam rodar sem supervisão. Este é um limite das propriedades dos LLMs de 2026, não uma preferência de UX.',
@@ -2967,7 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelos:** Qwen3-Coder 30B (primário), GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B (os quatro tool-callers confiáveis em maio de 2026). GLM-5.1/5.2, Kimi K2.6 e DeepSeek V4 surgiram desde então como uma nova geração de tool-callers de peso aberto; os vereditos acima foram medidos com o conjunto de modelos de maio de 2026 e não foram retestados com eles.',
           '**Formato do veredito:** 2 stacks confiáveis em todas as 5 tarefas, 3 stacks confiáveis em 1–2 tarefas cada, 1 stack inutilizável.',
           '**Alcance multiaplicativo:** os dois stacks confiáveis vão além do editor via servidores MCP (sistema de arquivos, sqlite/banco de dados, navegador) — transformando um agente de codificação de um único app em um agente local-first e multipasso que lê, decide e age entre ferramentas sem sair da sua máquina.',
-          '**Custo:** $0 em taxas de API. ~$0,10–$0,30 em eletricidade por tarefa de múltiplos passos em uma máquina desktop com GPU de 350W (menos de $0,05 em um Mac).',
+          '**Custo:** US$ 0 em taxas de API. A eletricidade é o custo marginal: na tarifa residencial média dos EUA de 18,17 centavos/kWh (EIA, setembro de 2026), uma carga de 350 W custa cerca de US$ 0,06 por hora.',
           '**Padrão de supervisão que funciona:** aprovar automaticamente ferramentas de leitura, aprovar manualmente toda ferramenta de escrita/shell, revisar o log de auditoria após sessões longas.',
         ],
       },
@@ -3056,18 +3395,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Cline + Ollama é o único stack que concluiu cada tipo de tarefa com custo de supervisão previsível.** Ele funciona porque é delimitado: um IDE (VS Code), um modelo, uma porta de aprovação por passo.',
         items: [
-          '**O que é:** Cline é uma extensão do VS Code que transforma o editor em uma superfície de agente autônomo. O modelo propõe um plano no modo Plan, executa-o no modo Act através de uma superfície de ferramentas (read_file, write_to_file, replace_in_file, execute_command, list_files, search_files) e pede aprovação entre os passos, a menos que as ferramentas estejam em uma allow-list.',
+          '**O que é:** o Cline é uma extensão do VS Code que transforma o editor em uma superfície de agente. O modelo propõe um plano no modo Plan, executa no modo Act com ferramentas para ler, buscar, editar e rodar comandos, e pede aprovação entre os passos, a menos que as ferramentas estejam na allow-list. Desde a versão 4 a extensão roda sobre o Cline SDK, então os nomes das ferramentas diferem dos guias antigos (read_files, search_codebase, editor, apply_patch, run_commands).',
           '**Por que funciona:** o harness é opinativo. A superfície de ferramentas é pequena e estável, o fluxo de aprovação fica na sua cara (cada passo é um card que você aceita ou rejeita) e o modelo só enxerga o editor — não a máquina inteira. As falhas são recuperáveis porque a última ação está sempre a um clique de revert de distância.',
           '**Onde ele brilha:** refatorações multiarquivo (renomear um serviço em 12 arquivos em uma tarefa), depuração exploratória de bugs ("descubra por que este teste está instável" — o Cline lê arquivos de teste adjacentes, rastreia dependências, propõe uma hipótese, edita, roda o teste) e pesquisa delimitada que produz um entregável em markdown dentro do projeto.',
-          '**Onde ele tropeça:** tarefas não relacionadas a código que exigem HTTP externo (sem navegador nativo). A triagem de rascunho de e-mail só funciona se você conectar um servidor MCP ou ferramentas de shell — e nesse ponto você está configurando três coisas para fazer o que uma ferramenta menor e delimitada faria diretamente.',
+          '**Onde ele tropeça:** tarefas fora de código que dependem de sites. O Cline consegue buscar conteúdo web, mas trabalhar em páginas com login ou em e-mail exige um servidor MCP ou um agente de navegador, e aí você configura várias coisas para fazer o que uma ferramenta menor e delimitada faria diretamente.',
           '**Custo de supervisão:** ~5–12 aprovações por tarefa. A maioria são ferramentas de leitura (baratas, aceitação rápida). As caras são write_to_file e execute_command — configure essas para exigir aprovação manual e você vai pegar a rara chamada ruim antes que ela aconteça.',
-          '**Custo de tokens:** alto. O conteúdo completo dos arquivos é transmitido para a conversa à medida que o agente os lê. Uma refatoração de 12 arquivos no Qwen3-Coder 30B a 32K de contexto consome a janela rápido — mude para um modelo com contexto de 128K (DeepSeek-V3, Llama 3.3 70B) para trabalho não trivial. (Desde então, a DeepSeek lançou o DeepSeek-V4 — Flash/Pro — como nova geração de pesos abertos; R1/V3 continuam válidos para uso local.)',
+          '**Custo de tokens:** alto. O conteúdo completo dos arquivos entra na conversa conforme o agente os lê, então uma refatoração de 12 arquivos enche rápido uma janela de 32K. Os 32K são uma configuração, não o limite do modelo: o Qwen3-Coder 30B suporta até 256K na biblioteca do Ollama. Para trabalho não trivial, aumente o tamanho do contexto se a memória permitir.',
           'Para uma configuração mais profunda do Cline, incluindo allow-lists de aprovação automática, veja [Continue.dev vs Cline vs Aider: melhor agente de codificação local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Rode o Cline com Qwen3-Coder 30B (Q4_K_M, ~17 GB de VRAM) para tarefas de codificação. Para tarefas que tocam mais de 6 arquivos em uma sessão, mude para o DeepSeek-V3 ou outro modelo com contexto de 128K — a janela de 32K do Qwen3-Coder vai encher antes de o agente terminar.',
+            text: 'Use o Cline com o Qwen3-Coder 30B (Q4_K_M) para código. Em sessões que tocam mais de 6 arquivos, amplie a janela de contexto: o Ollama recomenda pelo menos 64.000 tokens para agentes e ferramentas de código, ajustável com OLLAMA_CONTEXT_LENGTH. Mais contexto exige mais memória; confira com ollama ps.',
           },
         ],
       },
@@ -3077,12 +3416,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O modo Agent do Continue.dev é a escolha certa quando o Cline é exagero.** Mesmo IDE, mesma classe de modelo, superfície menor — menos aprovações, horizonte de plano mais curto, menor consumo de tokens.',
         items: [
+          '**Status do projeto:** o Continue passou a integrar o Cursor, e o repositório continuedev/continue agora é somente leitura e não é mais mantido ativamente. A versão final 2.0.0 (19 de junho de 2026) ainda pode ser instalada sob Apache 2.0, mas não espere mais correções de bugs ou de segurança. Para uma instalação nova, comece pelo Cline.',
           '**O que é:** Continue.dev é principalmente uma extensão de autocompletar e chat para VS Code e JetBrains, com um modo Agent que adiciona chamadas de ferramentas (leitura/escrita de arquivos, busca no codebase, execução no terminal) e um loop de plano de múltiplos passos. O agente é mais restrito que o do Cline — menos ferramentas, horizontes padrão mais curtos, comportamento autônomo menos agressivo.',
           '**Por que funciona:** o público autor do Continue.dev são usuários de autocompletar, então o modo Agent herda uma UX "pequena, rápida, na sua cara". Cada edição aparece como uma pré-visualização de diff antes de o modelo tocar no arquivo. Os planos raramente excedem 3–5 passos, o que mantém o consumo de tokens modesto e o rastro de auditoria curto.',
           '**Onde ele brilha:** tarefas de um ou dois arquivos, "explique esta região do codebase", "reescreva esta função com estas restrições", "adicione um teste para este método". O agente roda sem arrastar o codebase inteiro para a conversa, então um modelo com contexto de 32K fica confortável.',
           '**Onde ele tropeça:** planos maiores que 5 passos. Refatorações multiarquivo que precisam de 8+ edições às vezes param após 2–3 arquivos e pedem ao usuário para continuar. Isso não é um bug — é o harness sendo conservador sobre o horizonte de plano — mas significa que você supervisiona com mais frequência do que com o Cline na mesma tarefa.',
           '**Custo de supervisão:** ~4–8 aprovações por tarefa, com peso em pré-visualizações de diff (alto sinal, aceitação rápida).',
-          '**Custo de tokens:** visivelmente menor que o do Cline porque o Continue.dev usa seu índice TF-IDF + embeddings para recuperar trechos relevantes em vez de transmitir arquivos inteiros. Um modelo com contexto de 32K conclui a maioria das tarefas confortavelmente.',
+          '**Custo de tokens:** bem menor que o do Cline, porque os planos são mais curtos e menos conteúdo de arquivos entra na conversa. Um modelo com 32K de contexto conclui a maioria das tarefas com folga.',
           'Quando escolher o Continue.dev Agent em vez do Cline: quando a tarefa cabe em 2–3 arquivos, quando o orçamento de tokens é apertado, quando você já usa o Continue.dev para autocompletar e quer uma ferramenta, não duas.',
         ],
       },
@@ -3112,6 +3452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**OpenInterpreter executa comandos de shell ansiosamente demais para deixar sem supervisão.** Ele é genuinamente útil como um REPL supervisionado — você descreve uma tarefa, ele escreve Python ou shell, você observa rodar — e genuinamente inseguro para se afastar.',
         items: [
+          '**Desde este teste:** o repositório do Open Interpreter agora entrega um agente de código em Rust, derivado do OpenAI Codex, com modos de sandbox somente leitura e de escrita no workspace. O veredicto acima descreve a ferramenta anterior de execução de código em Python. A PromptQuorum não testou o novo agente.',
           '**O que é:** OpenInterpreter é uma CLI que permite a um modelo escrever e executar código (Python, shell, JavaScript, R) na sua máquina. O prompt interativo pede confirmação antes de rodar cada bloco — por padrão. O enquadramento é "ChatGPT Code Interpreter, localmente".',
           '**Por que falha como agente autônomo:** o prompt de segurança é por bloco, e o modelo regularmente propõe comandos de shell que parecem inofensivos mas produzem mudanças permanentes de estado (`rm` em caminhos profundos, `pip install` no Python do sistema, `git reset --hard`). Confirmar cada bloco torna-se o trabalho — você não pode passar os olhos porque o custo de aprovar o bloco errado é ilimitado.',
           '**O modo de confirmação automática existe.** É também de onde vem toda história de horror. Não recomendamos rodar o OpenInterpreter com confirmação automática em uma máquina que tenha algo com que você se importa.',
@@ -3143,7 +3484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**CrewAI + Ollama:** o mais fácil dos frameworks multiagente para apontar a um modelo local — as integrações Ollama e LiteLLM são documentadas e maduras. O design de duas camadas do CrewAI importa: as "Crews" (agentes autônomos em role-play que negociam seu próprio próximo passo) herdam a mesma deriva de estado de repasse do MetaGPT; os "Flows" (sequências de etapas definidas pelo desenvolvedor, orientadas a eventos, com agentes como nós tipados) se comportam mais como o LangGraph e se sustentam porque é o desenvolvedor — não o modelo — quem decide o que acontece a seguir.',
           '**Confiabilidade do CrewAI:** não rodamos uma amostra grande o suficiente para quantificar isso nós mesmos; relatos anedóticos de usuários do CrewAI online apontam para uma lacuna de confiabilidade significativa em execuções sem supervisão — trate qualquer percentual específico, incluindo números citados em outros lugares, como indicativo, não como medição. A falha silenciosa mais comum é uma incompatibilidade de nome de modelo entre a configuração do CrewAI e o que o Ollama realmente baixou; quando o servidor Ollama não está rodando, a falha aparece na primeira chamada de ferramenta sem aviso prévio.',
-          '**AutoGen/AG2 + Ollama:** o tool-calling nativo contra o Ollama é suportado desde o Ollama 0.3.1 (`pip install pyautogen[ollama]`), com um caminho de endpoint compatível com OpenAI disponível no AG2 0.28+ e Ollama 0.5.7+. A configuração é mais confiável que a do CrewAI em nossos testes informais — menos peças móveis, uma única classe de cliente (`api_type="ollama"`) — mas o padrão subjacente de conversa multiagente (agentes debatendo um plano ao longo de turnos) esbarra no mesmo teto de deriva de persona do MetaGPT depois de alguns turnos.',
+          '**AutoGen/AG2 + Ollama:** o tool-calling nativo com o Ollama é suportado desde o Ollama 0.3.1 na API clássica `autogen`, hoje chamada AG2 Classic (`pip install autogen[ollama]`, em modo de manutenção). O AG2 v1.0 (julho de 2026) é uma API diferente, em `import ag2`. A configuração foi mais confiável que a do CrewAI em nossos testes informais (menos peças móveis, uma única classe de cliente, `api_type="ollama"`), mas a conversa multiagente esbarra no mesmo teto de deriva de papel do MetaGPT depois de alguns turnos.',
           '**Onde os dois frameworks realmente entregam:** pipelines determinísticos com um número fixo de etapas tipadas e uma suíte de testes — um trabalho de enriquecimento de dados que reinicia de forma limpa a partir de qualquer etapa, um roteador de tickets de suporte com três ferramentas fixas. É a mesma forma em que o LangGraph vence, pelo mesmo motivo: o humano decidiu o fluxo de controle, o modelo só preenche slots tipados.',
           '**Onde os dois frameworks falham como o MetaGPT:** tarefas do tipo "dê à crew um objetivo e deixe os agentes decidirem a divisão do trabalho". O estado de repasse — o que um agente aprendeu, o que passou para o próximo — continua sendo o elo fraco, não importa qual framework o envolva.',
           '**Veredito:** se "melhor framework de orquestração multiagente local" significa um framework para um pipeline de produção com etapas tipadas, o CrewAI Flows ou o AutoGen/AG2 são escolhas razoáveis ao lado do LangGraph — escolha com base nas convenções Python da sua equipe, não em um bake-off pontuado, já que os três convergem para o mesmo teto de confiabilidade uma vez que o fluxo de trabalho é roteirizado. Se significa agentes autônomos que dividem uma tarefa aberta por conta própria, nenhum dos três chegou lá ainda.',
@@ -3159,7 +3500,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O que vimos em maio de 2026:** a configuração genérica compatível com OpenAI do AutoGPT-local clássico não bateu bem com o nosso Ollama na época, e os prompts internos de planejamento — ajustados para uma geração anterior de modelos — produziram planos malformados nos modelos de pesos abertos que testamos. Esse é um achado delimitado e datado da nossa própria execução, não uma afirmação sobre o status de manutenção atual do projeto.',
           '**O loop de planejamento deriva:** nas execuções que começaram, o agente normalmente entrou em um padrão circular de chamadas de ferramentas em 2–4 minutos — relendo os mesmos arquivos, refazendo as mesmas buscas, nunca convergindo na tarefa. Este é o conhecido modo de falha de loops autônomos sem delimitação, exatamente o que os harnesses delimitados (Cline, Continue.dev) evitam por design, e é um problema mais difícil para modelos de pesos abertos locais, muitas vezes menores, do que para grandes modelos hospedados.',
           '**Veredito:** o AutoGPT-local clássico é um mau encaixe para trabalho de agente local sem supervisão em 2026 — sua arquitetura de loop de planejamento sem delimitação é o padrão mais fraco perto de harnesses delimitados como Cline e Continue.dev, cobertos acima. Esse é um veredito comparativo e arquitetural, não uma afirmação de que o próprio projeto AutoGPT está sem manutenção ou abandonado — não está.',
-          '**Sobre o panorama atual:** o projeto como um todo está muito ativo (centenas de issues abertas, commits chegando na mesma semana da nossa última checagem), mas essa atividade está concentrada no AutoGPT Platform pago e hospedado, não no agente CLI clássico avaliado aqui. Veja nossa [análise completa do AutoGPT 2026](/pt/power-local-llm/autogpt-local-review) para a divisão entre clássico e Platform, a diferença de licença MIT/Polyform e como apontar o AutoGPT clássico para o Ollama caso você queira experimentar mesmo assim.',
+          '**O panorama atual:** o projeto como um todo está muito ativo (a versão mais recente da plataforma, v0.12.3, é de 9 de dezembro de 2026), mas essa atividade se concentra no AutoGPT Platform hospedado, não no agente CLI clássico avaliado aqui. Veja nossa [análise completa do AutoGPT 2026](/pt/power-local-llm/autogpt-local-review) sobre a divisão entre clássico e Platform, a diferença de licença MIT/Polyform e como apontar o AutoGPT clássico para o Ollama.',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: 'Como tornar mais confiáveis as tarefas de vários passos com agentes locais',
+        content:
+          '**Os erros se acumulam: se cada passo desse certo 95% das vezes e as falhas fossem independentes, 5 passos terminariam bem em cerca de 77% das vezes e 10 passos em cerca de 60%.** Execuções curtas e verificações rígidas ajudam mais que prompts longos.',
+        items: [
+          '**Defina o tamanho do contexto de propósito.** O Ollama escolhe o padrão pela VRAM: 4K abaixo de 24 GiB, 32K de 24 a 48 GiB, 256K com 48 GiB ou mais. Ele recomenda pelo menos 64.000 tokens para agentes e ferramentas de código.',
+          '**Limite os loops.** Interrompa a execução quando a mesma ferramenta for chamada três vezes seguidas com os mesmos argumentos.',
+          '**Confira o efeito, não a afirmação.** Leia o diff do git ou rode os testes; um agente pode declarar sucesso sem ter mudado nada.',
+          '**Valide os argumentos das ferramentas.** Recuse a chamada que não siga o schema e devolva o erro ao modelo.',
+          '**Divida trabalhos longos.** Faça um commit após cada subtarefa, para que um passo ruim custe só um revert.',
+          'Para escolher o modelo, veja [os melhores modelos locais para tool calling](/pt/power-local-llm/best-local-models-tool-calling-2026).',
         ],
       },
       demosVsReality: {
@@ -3218,8 +3573,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A maioria das pessoas deve instalar o Cline + Ollama e parar.** A árvore de decisão abaixo cobre os casos em que outro stack é a escolha certa.',
         columns: ['Sua situação', 'Escolha'],
         rows: [
-          { 'Sua situação': 'Quero um agente local para tarefas de codificação (refatoração, depuração, edições multiarquivo) dentro do VS Code', 'Escolha': 'Cline + Ollama com Qwen3-Coder 30B (ou DeepSeek-V3 para contexto de 128K)' },
-          { 'Sua situação': 'Já uso o Continue.dev para autocompletar e quero um agente mais leve para tarefas pequenas', 'Escolha': 'Modo Agent do Continue.dev na mesma instalação' },
+          { 'Sua situação': 'Quero um agente local para tarefas de codificação (refatoração, depuração, edições multiarquivo) dentro do VS Code', 'Escolha': 'Cline + Ollama com Qwen3-Coder 30B e janela de contexto de 64K ou mais' },
+          { 'Sua situação': 'Já uso o Continue.dev para autocompletar e quero um agente mais leve para tarefas pequenas', 'Escolha': 'Modo Agent do Continue.dev na mesma instalação (não é mais mantido)' },
           { 'Sua situação': 'Quero um agente que consiga controlar um navegador, consultar um banco de dados e ler arquivos', 'Escolha': 'Cline + Ollama com servidores MCP conectados (sistema de arquivos, sqlite, puppeteer)' },
           { 'Sua situação': 'Quero um REPL local de "code interpreter" — escrever código, rodar código, iterar', 'Escolha': 'OpenInterpreter, mas não o deixe sem supervisão' },
           { 'Sua situação': 'Tenho um fluxo de trabalho de produção com ferramentas determinísticas e preciso de orquestração', 'Escolha': 'LangGraph + Ollama, com uma suíte de testes real para o grafo' },
@@ -3230,17 +3585,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: 'Fluxo de decisão para escolher um stack de agente de IA local: Cline + Ollama para codificação multiarquivo, Continue.dev Agent para tarefas mais leves, LangGraph/CrewAI Flows/AutoGen-AG2 para pipelines de produção com etapas roteirizadas, e nenhum stack ainda para autonomia totalmente não supervisionada.',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: 'O que mudou desde estes testes: versões e status dos projetos',
+        content:
+          '**Várias das ferramentas testadas mudaram de forma relevante desde nossos testes de maio de 2026, e nenhum veredicto foi refeito.** Confira o status atual antes de instalar qualquer coisa.',
+        columns: ['Projeto', 'O que mudou', 'O que significa'],
+        rows: [
+          { 'Projeto': 'Cline', 'O que mudou': 'Extensão reconstruída sobre o Cline SDK (versão 4); v4.1.28 de 26 de novembro de 2026', 'O que significa': 'Nomes de ferramentas diferentes' },
+          { 'Projeto': 'Continue.dev', 'O que mudou': 'Passou ao Cursor; repositório somente leitura; versão final 2.0.0 (19 de junho de 2026)', 'O que significa': 'Funciona, mas sem novas correções' },
+          { 'Projeto': 'OpenInterpreter', 'O que mudou': 'O repositório agora entrega um agente de código em Rust derivado do OpenAI Codex', 'O que significa': 'Não é a ferramenta Python testada' },
+          { 'Projeto': 'AG2', 'O que mudou': 'v1.0 (27 de julho de 2026) moveu a API autogen clássica para o AG2 Classic (manutenção)', 'O que significa': 'Veja qual pacote o tutorial usa' },
+          { 'Projeto': 'Microsoft AutoGen', 'O que mudou': 'Repositório arquivado; a Microsoft indica o Agent Framework a novos usuários', 'O que significa': 'Não comece projetos novos com ele' },
+          { 'Projeto': 'MetaGPT', 'O que mudou': 'Última versão v0.8.1 (abril de 2024); último push em janeiro de 2026', 'O que significa': 'Parado há mais de 3 meses' },
+          { 'Projeto': 'LangGraph e CrewAI', 'O que mudou': 'Ambos publicaram versões em dezembro de 2026', 'O que significa': 'Desenvolvimento ativo' },
+        ],
+        items: [
+          '**Outros frameworks de agentes locais, alguns mais novos,** são Microsoft Agent Framework (Python e .NET, com cliente Ollama), smolagents (agentes que agem escrevendo código), Pydantic AI (saídas tipadas), AgentScope (com sandbox) e OpenJarvis, de Stanford (agentes pessoais no próprio dispositivo). A PromptQuorum não testou nenhum deles.',
+        ],
+      },
       outlook: {
         id: 'outlook',
         title: 'O que 2027 provavelmente trará',
         content:
           '**O planejamento de horizonte longo melhorará de forma incremental; autonomia sem supervisão em tarefas reais não vai acontecer este ano.** Duas previsões específicas, formuladas com prudência.',
         items: [
-          '**A confiabilidade das chamadas de ferramentas vai continuar subindo.** A tendência de Llama 3 → Llama 3.3, Qwen3 → Qwen3 e o salto de Gemma 3 → Gemma 4 apontam todos para uma coisa: o treinamento de tool-calling é o passo de pós-treinamento mais barato e de maior impacto. Espere que modelos de classe 7B se tornem tool-callers confiáveis no fim de 2026 / início de 2027, o que baixa significativamente a barra de hardware para agentes.',
+          '**A confiabilidade das chamadas de ferramentas vai continuar subindo.** O salto do Llama 3 para o Llama 3.3, do Qwen2.5 para o Qwen3 e do Gemma 3 para o Gemma 4 aponta para a mesma coisa: o treinamento de tool-calling é a etapa de pós-treinamento mais barata e de maior impacto. Espere modelos de classe 7B confiáveis em chamadas de ferramentas ao longo de 2027, o que reduziria bastante a exigência de hardware.',
           '**Os horizontes de plano vão se alongar.** O horizonte confiável atual de ~5 passos provavelmente alcançará 8–10 passos sem os problemas de deriva. Isso torna os agentes delimitados estilo Cline melhores; não faz os agentes sem delimitação estilo AutoGPT funcionarem.',
           '**Os sistemas multiagente não terão seu grande avanço.** O problema estrutural (estado de repasse, deriva de persona, trabalho redundante) não é uma questão de escala do modelo. Harnesses de agente único com scratchpads mais longos vão continuar superando o role-play multiagente.',
           '**O modelo de "assistente supervisionado" vence.** Os agentes que entregarem trabalho em 2027 vão parecer um Cline 2.0 — melhores superfícies de ferramentas, aprovações mais fluidas, horizontes de plano mais longos — não um relançamento bem-sucedido do AutoGPT.',
-          '**Ressalva honesta:** qualquer uma dessas previsões pode estar errada. A tecnologia avança rápido o suficiente para que um lançamento de modelo no terceiro trimestre de 2026 possa mudar a equação do custo de supervisão. Reavalie este artigo em novembro de 2026.',
+          '**Ressalva honesta:** qualquer uma dessas previsões pode estar errada. Modelos de pesos abertos lançados depois dos nossos testes de maio de 2026 podem mudar a equação do custo de supervisão, e os veredictos daqui não foram refeitos com eles.',
         ],
       },
       commonMistakes: {
@@ -3249,7 +3623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Erro 1: otimizar para a autonomia.** "Por quanto tempo ele consegue rodar sem supervisão" é a métrica errada. "Com quão poucas aprovações conclui a tarefa" é a certa. Escolher um stack por benchmarks de autonomia te dá o AutoGPT; escolher por custo de supervisão te dá o Cline.',
           '**Erro 2: modelos pequenos para trabalho de tool-calling.** Qualquer coisa abaixo de 7B (ex.: Gemma 3 2B) — e a maioria dos modelos de propósito geral de 7B–13B sem fine-tuning de tool-calling — emite chamadas de ferramentas malformadas. Use Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B ou Llama 3.3 70B e pare de brigar com o harness.',
-          '**Erro 3: contexto de 32K para trabalho multiarquivo.** O Cline transmite o conteúdo completo dos arquivos para a conversa; uma tarefa de 8 arquivos pode estourar 32K tokens antes do raciocínio. Use um modelo com contexto de 128K (DeepSeek-V3, Llama 3.3 70B) para tarefas multiarquivo não triviais.',
+          '**Erro 3: janela de contexto pequena para trabalho com vários arquivos.** O Cline joga o conteúdo completo dos arquivos na conversa; uma tarefa de 8 arquivos pode estourar 32K tokens antes do raciocínio. Aumente o tamanho do contexto (o Ollama recomenda pelo menos 64.000 tokens para agentes) e confirme com ollama ps que o modelo ainda cabe na memória da GPU.',
           '**Erro 4: aprovar tudo automaticamente.** O botão "aprovar tudo" é a rampa de entrada para "o agente apagou meus arquivos". Aprove automaticamente apenas as ferramentas de leitura; exija aprovação manual para escritas e shell.',
           '**Erro 5: escritas em banco de dados de produção a partir de um agente.** Rode um papel somente leitura por padrão. Um papel gravável separado vive apenas pela duração das tarefas que explicitamente precisam dele. O custo de uma escrita ruim é ilimitado.',
           '**Erro 6: construir um orquestrador LangGraph personalizado antes de experimentar o Cline.** 90% dos casos de uso de "preciso de um agente personalizado" são delimitados o suficiente para que o Cline + alguns servidores MCP seja a resposta certa. Construa algo personalizado apenas quando o formato do fluxo de trabalho for genuinamente incompatível com os harnesses existentes.',
@@ -3263,12 +3637,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Repositório do Cline no GitHub](https://github.com/cline/cline) — agente de codificação autônomo, documentação da superfície de ferramentas, configuração de aprovação automática.',
           '[Documentação do Continue.dev](https://docs.continue.dev/) — modo agent, indexação do codebase, configuração de provedores.',
-          '[Documentação do LangGraph](https://langchain-ai.github.io/langgraph/) — biblioteca de orquestração, semântica de máquina de estados, interrupts de humano no loop.',
-          '[Repositório do OpenInterpreter no GitHub](https://github.com/OpenInterpreter/open-interpreter) — agente de execução de código, modos de segurança, integração de modelos locais.',
-          '[Repositório do MetaGPT no GitHub](https://github.com/geekan/MetaGPT) — framework multiagente, definições de papéis, configuração de provedor local.',
+          '[Documentação do LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — biblioteca de orquestração, semântica de máquina de estados, interrupts de humano no loop.',
+          '[Repositório do OpenInterpreter no GitHub](https://github.com/openinterpreter/openinterpreter) — agente de execução de código, modos de segurança, integração de modelos locais.',
+          '[Repositório do MetaGPT no GitHub](https://github.com/FoundationAgents/MetaGPT) — framework multiagente, definições de papéis, configuração de provedor local.',
           '[Documentação do CrewAI](https://docs.crewai.com/) — arquitetura Crews vs Flows, integração local com Ollama/LiteLLM.',
           '[Guia do Ollama no AG2 (AutoGen)](https://docs.ag2.ai/latest/docs/user-guide/models/ollama/) — tool-calling nativo, configuração de endpoint compatível com OpenAI para modelos locais.',
           '[Biblioteca de modelos do Ollama](https://ollama.com/library) — modelos locais disponíveis, indicadores de suporte a tool-calling, opções de quantização.',
+          '[Repositório do Continue](https://github.com/continuedev/continue) e [continue.dev](https://continue.dev): aviso de somente leitura, versão final 2.0.0, ida para o Cursor.',
+          '[Repositório do AutoGen](https://github.com/microsoft/autogen): aviso de arquivamento; [versões do AG2](https://github.com/ag2ai/ag2/releases): v1.0 e separação do AG2 Classic.',
+          '[Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama): suporte a modelos locais.',
+          '[Tamanho de contexto no Ollama](https://docs.ollama.com/context-length): padrões por VRAM e recomendação de 64.000 tokens.',
+          '[EIA Electric Power Monthly, tabela 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a): preço residencial médio de eletricidade nos EUA, setembro de 2026.',
         ],
       },
       faq: {
@@ -3277,7 +3656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O que significa quando o Cline diz "hit repeated tool call failures, try guiding it with a new prompt"?',
-            a: 'É a proteção própria do Cline contra o padrão de chamadas de ferramenta em loop que este artigo mede: o agente chamou uma ferramenta, recebeu um resultado que não conseguiu usar, e repetiu a mesma chamada (ou uma equivalente) vezes suficientes para o Cline parar e pedir intervenção humana em vez de continuar em loop silenciosamente. Não é um bug — é o approval gate funcionando como projetado. Resolva dando ao Cline uma instrução mais específica (nomeie o arquivo ou a função exata em vez de repetir a tarefa original ampla), ou verifique se o modelo local ainda tem contexto suficiente (um modelo de 32K de contexto pode ficar sem espaço no meio da tarefa ao transmitir arquivos inteiros — mude para um modelo de 128K, como o DeepSeek-V3, para trabalho com múltiplos arquivos). Se isso se repetir sempre no mesmo arquivo, o modelo pode estar alucinando um caminho ou símbolo que não existe — abra o arquivo você mesmo para confirmar antes de pedir novamente.',
+            a: 'É a proteção própria do Cline contra o padrão de chamadas de ferramenta em loop que este artigo mede: o agente chamou uma ferramenta, recebeu um resultado que não conseguiu usar, e repetiu a mesma chamada (ou uma equivalente) vezes suficientes para o Cline parar e pedir intervenção humana em vez de continuar em loop silenciosamente. Não é um bug — é o approval gate funcionando como projetado. Resolva dando ao Cline uma instrução mais específica (nomeie o arquivo ou a função exata em vez de repetir a tarefa original ampla), ou verifique se o modelo local ainda tem contexto suficiente (um modelo de 32K de contexto pode ficar sem espaço no meio da tarefa ao transmitir arquivos inteiros — aumente o tamanho do contexto (pelo menos 64.000 tokens) para trabalho com vários arquivos). Se isso se repetir sempre no mesmo arquivo, o modelo pode estar alucinando um caminho ou símbolo que não existe — abra o arquivo você mesmo para confirmar antes de pedir novamente.',
           },
           {
             q: 'Os agentes de IA autônomos são realmente úteis em 2026?',
@@ -3289,7 +3668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual stack de agentes é o mais confiável para trabalho real em 2026?',
-            a: 'Cline + Ollama é a escolha padrão para tarefas no formato de codificação (refatorações, depuração, trabalho multiarquivo). Combine-o com Qwen3-Coder 30B para trabalho do dia a dia ou DeepSeek-V3 / Llama 3.3 70B quando você precisar de contexto de 128K. O modo Agent do Continue.dev é a alternativa mais leve para tarefas de um ou dois arquivos. Ambos são delimitados, bem mantidos e rodam dentro do editor com portas de aprovação explícitas.',
+            a: 'Cline + Ollama é a escolha padrão para tarefas no formato de codificação (refatorações, depuração, trabalho multiarquivo). Combine-o com Qwen3-Coder 30B para trabalho do dia a dia e amplie a janela de contexto, ou use o Llama 3.3 70B, quando a tarefa precisar de mais de 32K. O modo Agent do Continue.dev é a alternativa mais leve para tarefas de um ou dois arquivos. Ambos são delimitados e rodam dentro do editor com portas de aprovação explícitas. O Continue.dev não é mais mantido (versão final 2.0.0), então prefira o Cline em instalações novas.',
           },
           {
             q: 'Quanta supervisão os agentes realmente precisam em 2026?',
@@ -3321,7 +3700,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Os agentes vão melhorar significativamente em 2027?',
-            a: 'A confiabilidade das chamadas de ferramentas vai continuar subindo — espere que modelos de classe 7B se tornem tool-callers confiáveis no fim de 2026 / início de 2027. Os horizontes de plano vão se alongar de ~5 passos confiáveis para 8–10. Os sistemas multiagente não terão seu grande avanço — os problemas estruturais (estado de repasse, deriva de persona, trabalho redundante) não são uma questão de escala do modelo. Autonomia sem supervisão em tarefas reais é improvável em 2027; "Cline 2.0" — melhores superfícies de ferramentas, aprovações mais fluidas — é o caminho realista.',
+            a: 'A confiabilidade das chamadas de ferramentas vai continuar subindo — espere que modelos de classe 7B se tornem tool-callers confiáveis ao longo de 2027. Os horizontes de plano vão se alongar de ~5 passos confiáveis para 8–10. Os sistemas multiagente não terão seu grande avanço — os problemas estruturais (estado de repasse, deriva de persona, trabalho redundante) não são uma questão de escala do modelo. Autonomia sem supervisão em tarefas reais é improvável em 2027; "Cline 2.0" — melhores superfícies de ferramentas, aprovações mais fluidas — é o caminho realista.',
+          },
+          {
+            q: 'Posso rodar um agente de IA totalmente local e auto-hospedado?',
+            a: 'Sim. Um modelo servido pelo Ollama na sua máquina, com um harness open source como o Cline (Apache-2.0), roda o ciclo do agente localmente. Defina OLLAMA_NO_CLOUD=1 para desligar os recursos em nuvem do Ollama. Busca de páginas, servidores MCP e qualquer provedor de API que você adicionar ainda podem enviar dados para fora, então revise cada ferramenta ativada.',
+          },
+          {
+            q: 'Como agentes locais lidam com memória e como avaliar isso?',
+            a: 'São comuns três camadas: a janela de contexto, arquivos do projeto que o agente lê no início e uma camada de memória separada, como Mem0 ou Letta. A PromptQuorum não testou essas camadas. Avalie com suas próprias tarefas: o agente lembra uma decisão de uma sessão anterior, substitui fatos desatualizados e de quantas aprovações a tarefa precisa com e sem memória?',
+          },
+          {
+            q: 'Como executar com segurança o código gerado por um agente local?',
+            a: 'Execute em um contêiner ou máquina virtual descartável, com apenas o workspace montado, sem segredos e sem rede por padrão. Uma microVM (por exemplo, Firecracker) ou o gVisor isolam mais que um contêiner comum. Se o agente precisar instalar dependências, libere só um espelho de pacotes ou uma allow-list. Isso reduz o risco, mas não o elimina.',
+          },
+          {
+            q: 'Um agente de IA local consegue automatizar meu navegador?',
+            a: 'Em parte. O Cline consegue buscar páginas. Clicar em sites e preencher formulários exige um agente de navegador como o [Nanobrowser](/pt/power-local-llm/nanobrowser-review) ou a biblioteca Browser Use; nenhum dos dois fez parte dos testes acima. Páginas podem trazer instruções ocultas (injeção de prompt), então aprove cada envio e mantenha esses agentes longe de contas bancárias e administrativas.',
           },
         ],
       },
@@ -3348,7 +3743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/autonomous-local-agents-actually-work',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -3357,8 +3752,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'وكلاء الذكاء الاصطناعي المحليون في ⁨2026⁩: ما يعمل فعلاً (وما يستمر في الفشل)',
@@ -3376,7 +3771,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -3398,12 +3792,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'مقارنة وكلاء نماذج اللغة المحلية',
     ],
     leadAnswerBlock:
-      '**في مايو 2026، يُتمّ اثنان من أطر عمل الوكلاء المحليين العمل الفعلي دون إشراف مستمر: Cline + Ollama وContinue.dev في وضع Agent. كلاهما محدود النطاق وجيد الصيانة ويُشغّل نموذجاً بقدرة استدعاء الأدوات (Qwen3-Coder 30B وGLM-4.7 32B وGemma 4 27B) داخل محرر واحد مع بوابات موافقة صريحة. يفشل ثلاثة أطر عمل بطرق مفاجئة: LangGraph + Ollama (تنسيق هش على آفاق طويلة)، وOpenInterpreter (ينفّذ أوامر الصدفة بسرعة لا تصلح معها للعمل دون إشراف)، وMetaGPT المحلي (يضيع تمثيل الأدوار متعدد الوكلاء بعد عمليتَي نقل). وإطار عمل واحد كان عديم الفائدة عملياً في تقييمنا لمايو 2026: AutoGPT المحلي — تعارضت الاعتماديات مع Python 3.11/Ollama 0.3.x، وانجرفت حلقة التخطيط نحو استدعاءات دائرية للأدوات في كل تشغيل تجريبي. تحقّق من الحالة الراهنة للمشروع قبل استخلاص استنتاجات دائمة. وإطارا تنسيق الوكلاء المتعددين المُقيَّمان بشكل منفصل — CrewAI وAutoGen/AG2 — يؤكدان هذا النمط بدل أن يكسراه: كلاهما يعمل في خطوط الإنتاج المكتوبة سلفاً ذات الخطوات المحددة النوع، ويعانيان من انجراف حالة التسليم ذاته الذي يعانيه MetaGPT عندما يُطلب منهما تقسيم عمل مفتوح بمفردهما. النمط ثابت: الأطر المحدودة والمُعِدّة مسبقاً حول نموذج قوي بقدرة استدعاء الأدوات تتفوق على الوكلاء المستقلين الطموحين في كل مهمة نفّذناها.**',
+      '**في مايو 2026، يُتمّ اثنان من أطر عمل الوكلاء المحليين العمل الفعلي دون إشراف مستمر: Cline + Ollama وContinue.dev في وضع Agent. كلاهما محدود النطاق ويُشغّل نموذجاً بقدرة استدعاء الأدوات (Qwen3-Coder 30B وGLM-4.7 32B وGemma 4 27B) داخل محرر واحد مع بوابات موافقة صريحة. يفشل ثلاثة أطر عمل بطرق مفاجئة: LangGraph + Ollama (تنسيق هش على آفاق طويلة)، وOpenInterpreter (ينفّذ أوامر الصدفة بسرعة لا تصلح معها للعمل دون إشراف)، وMetaGPT المحلي (يضيع تمثيل الأدوار متعدد الوكلاء بعد عمليتَي نقل). وإطار عمل واحد كان عديم الفائدة عملياً في تقييمنا لمايو 2026: AutoGPT المحلي — تعارضت الاعتماديات مع Python 3.11/Ollama 0.3.x، وانجرفت حلقة التخطيط نحو استدعاءات دائرية للأدوات في كل تشغيل تجريبي. تحقّق من الحالة الراهنة للمشروع قبل استخلاص استنتاجات دائمة. وإطارا تنسيق الوكلاء المتعددين المُقيَّمان بشكل منفصل — CrewAI وAutoGen/AG2 — يؤكدان هذا النمط بدل أن يكسراه: كلاهما يعمل في خطوط الإنتاج المكتوبة سلفاً ذات الخطوات المحددة النوع، ويعانيان من انجراف حالة التسليم ذاته الذي يعانيه MetaGPT عندما يُطلب منهما تقسيم عمل مفتوح بمفردهما. النمط ثابت: الأطر المحدودة والمُعِدّة مسبقاً حول نموذج قوي بقدرة استدعاء الأدوات تتفوق على الوكلاء المستقلين الطموحين في كل مهمة نفّذناها.** بعد تلك الاختبارات توقف تطوير Continue.dev (الإصدار الأخير 2.0.0)، لذا يُنصح بأن يبدأ التثبيت الجديد بـCline.',
     quickAnswerTop: {
       ar: {
         question: 'هل تعمل وكلاء الذكاء الاصطناعي المستقلون المحليون فعلاً في 2026؟',
         answer:
-          'بعضها نعم، وأغلبها لا. الإطاران الموثوقان هما Cline + Ollama (وكيل برمجة مستقل داخل VS Code مع موافقة لكل خطوة) وContinue.dev في وضع Agent (حلقة وكيل أخف في البيئة ذاتها). يعملان لأنهما محدودا النطاق — محرر واحد، نموذج واحد، بوابة موافقة واحدة — لا لأن التقنية الأساسية باتت وافية أخيراً للاستقلالية دون إشراف. الأطر المُقدَّمة باعتبارها "مستقلة كلياً" (AutoGPT المحلي وMetaGPT ومنسّقات LangGraph المخصّصة) لا تزال تنجرف نحو استدعاءات أدوات دائرية، وتهلوس في مسارات الملفات، أو تتعطّل في التخطيط طويل الأمد. النموذج الصحيح في 2026 هو "المساعد تحت الإشراف" — وكلاء يقترحون إجراءات متعددة الخطوات ويتوقفون للموافقة — لا "العامل المستقل". كل ما يُباع باعتباره مستقلاً هو عرض تجريبي، لا منتج.',
+          'بعضها نعم، وأغلبها لا. الإطاران الموثوقان هما Cline + Ollama (وكيل برمجة مستقل داخل VS Code مع موافقة لكل خطوة) وContinue.dev في وضع Agent (حلقة وكيل أخف في البيئة ذاتها). يعملان لأنهما محدودا النطاق — محرر واحد، نموذج واحد، بوابة موافقة واحدة — لا لأن التقنية الأساسية باتت وافية أخيراً للاستقلالية دون إشراف. الأطر المُقدَّمة باعتبارها "مستقلة كلياً" (AutoGPT المحلي وMetaGPT ومنسّقات LangGraph المخصّصة) لا تزال تنجرف نحو استدعاءات أدوات دائرية، وتهلوس في مسارات الملفات، أو تتعطّل في التخطيط طويل الأمد. النموذج الصحيح في 2026 هو "المساعد تحت الإشراف" — وكلاء يقترحون إجراءات متعددة الخطوات ويتوقفون للموافقة — لا "العامل المستقل". كل ما يُباع باعتباره مستقلاً هو عرض تجريبي، لا منتج. بعد تلك الاختبارات توقف تطوير Continue.dev (الإصدار الأخير 2.0.0)، لذا يُنصح بأن يبدأ التثبيت الجديد بـCline.',
         bullets: [
           'اثنان يُسلّمان عملاً حقيقياً: Cline + Ollama وContinue.dev Agent. كلاهما محدود النطاق لبيئة تطوير واحدة، ويُشغّل نموذجاً بقدرة استدعاء الأدوات، ويستلزم موافقة بشرية لكل خطوة.',
           'ثلاثة تفشل بطرق غير واضحة: LangGraph + Ollama (هش على آفاق طويلة)، وOpenInterpreter (متسرّع جداً في تنفيذ الصدفة)، وMetaGPT المحلي (تمثيل الأدوار متعدد الوكلاء ينهار).',
@@ -3413,7 +3807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تكلفة الإشراف هي المقياس المهم. "أفضل" وكيل هو ذاك الذي تقرأ موافقاته فعلاً، لا الذي لديه أطول تشغيل مستقل.',
           'التوقعات لـ2027: التخطيط طويل الأمد سيتحسن تدريجياً. الاستقلالية دون إشراف في المهام الحقيقية لن تحدث هذا العام بغض النظر عمّا تُظهره العروض.',
         ],
-        updatedDate: '2026-07-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -3428,10 +3822,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ما يفشل: MetaGPT المحلي', anchor: '#metagpt' },
       { label: 'تنسيق الوكلاء المتعددين: CrewAI وAutoGen/AG2', anchor: '#multi-agent-orchestration' },
       { label: 'AutoGPT المحلي: الأضعف ملاءمةً للاستقلالية', anchor: '#autogpt' },
+      { label: 'موثوقية المهام متعددة الخطوات', anchor: '#guardrails' },
       { label: 'لماذا تبدو عروض الوكلاء أفضل من الواقع', anchor: '#demos-vs-reality' },
       { label: 'تكلفة الإشراف هي المقياس الحقيقي', anchor: '#supervision-cost' },
       { label: 'مهام لا ينبغي أن تعهد بها لوكيل أبداً', anchor: '#never-trust' },
       { label: 'القرار: اختر إطار عملك', anchor: '#decision' },
+      { label: 'ما الذي تغيّر بعد الاختبارات', anchor: '#what-changed' },
       { label: 'ما الذي سيجلبه 2027 على الأرجح', anchor: '#outlook' },
       { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
       { label: 'المصادر', anchor: '#sources' },
@@ -3447,7 +3843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**اثنان يُسلّمان عملاً حقيقياً في مايو 2026:** Cline + Ollama (وكيل برمجة مستقل داخل VS Code) وContinue.dev في وضع Agent. كلاهما محدود النطاق لمحرر واحد ونموذج واحد وبوابة موافقة لكل خطوة.',
           '**ثلاثة يفشلون بطرق مفاجئة:** تنسيق LangGraph + Ollama هش ما وراء آفاق 4–5 خطوات، وOpenInterpreter ينفّذ أوامر الصدفة بسرعة تجعله خطراً دون إشراف، وتمثيل الأدوار متعدد الوكلاء في MetaGPT المحلي ينهار بعد عمليتَي نقل.',
-          '**إطار عمل واحد عديم الفائدة في اختباراتنا:** AutoGPT المحلي — لم تُحلّ الاعتماديات مع Python 3.11/Ollama 0.3.x، وانجرفت حلقة التخطيط نحو استدعاءات أدوات دائرية في جميع عمليات التقييم الخمس، ولم يرد أي مُعتمد على المشكلات المفتوحة وقت الاختبار. راجع مستودع GitHub لمعرفة النشاط الحالي قبل استخلاص استنتاجات دائمة.',
+          '**إطار عمل واحد عديم الفائدة في اختباراتنا:** AutoGPT المحلي — لم تُحلّ الاعتماديات مع Python 3.11/Ollama 0.3.x، وانجرفت حلقة التخطيط نحو استدعاءات أدوات دائرية في جميع عمليات التقييم الخمس. راجع مستودع GitHub لمعرفة النشاط الحالي قبل استخلاص استنتاجات دائمة.',
           '**CrewAI وAutoGen/AG2 يؤكدان النمط ولا يكسرانه.** بتقييم منفصل عن مجموعة الأطر الستة: يعمل CrewAI Flows وأنماط AutoGen/AG2 المكتوبة سلفاً في خطوط الإنتاج الحتمية (كما LangGraph)؛ أما أنماطهما المستقلة من نوع "Crew"/محادثة متعددة الوكلاء فتعاني من انجراف حالة التسليم ذاته الذي يعانيه MetaGPT.',
           '**موثوقية استدعاء الأدوات خاصية نموذجية لا إطارية.** Qwen3-Coder 30B وGLM-4.7 32B وGemma 4 27B وLlama 3.3 70B تُصدر استدعاءات أدوات نظيفة في كل الأطر الموثوقة. النماذج دون 7B (مثل Gemma 3 2B) تُصدر استدعاءات مشوّهة بصرف النظر عن الوكيل الذي يلفّها.',
           '**نموذج "المساعد تحت الإشراف" يفوز في 2026.** الوكلاء الذين يقترحون إجراءات متعددة الخطوات ويتوقفون للموافقة يُكملون مهاماً أكثر ممن يحاولون العمل دون إشراف. هذا حد لخصائص نماذج اللغة في 2026، لا تفضيل واجهة.',
@@ -3465,7 +3861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**النماذج:** Qwen3-Coder 30B (الرئيسي)، وGLM-4.7 32B، وGemma 4 27B، وLlama 3.3 70B (الأدوات الاستدعائية الموثوقة الأربعة في مايو 2026). ظهرت منذئذٍ GLM-5.1/5.2 وKimi K2.6 وDeepSeek V4 كجيل جديد من نماذج استدعاء الأدوات مفتوحة الأوزان؛ قِيست الأحكام أعلاه وفق مجموعة نماذج مايو 2026 ولم تُختبر مجدداً معها.',
           '**شكل الحكم:** إطاران موثوقان في المهام الخمس، وثلاثة موثوقان في 1–2 مهمة لكل منهما، وإطار واحد عديم الفائدة.',
           '**النطاق العابر للتطبيقات:** يمتد الإطاران الموثوقان إلى ما وراء المحرر عبر خوادم ⁨MCP⁩ (نظام الملفات، وقاعدة بيانات ⁨sqlite⁩، والمتصفح) — ليتحوّل وكيل برمجة أحادي التطبيق إلى وكيل ⁨local-first⁩ متعدد الخطوات يقرأ ويقرر وينفّذ عبر أدوات متعددة دون مغادرة جهازك.',
-          '**التكلفة:** 0 دولار في رسوم الواجهة البرمجية. ~0.10–0.30 دولار كهرباء لكل مهمة متعددة الخطوات على جهاز سطح مكتب بوحدة GPU بـ350W (أقل من 0.05 دولار على Mac).',
+          '**التكلفة:** لا رسوم لواجهة برمجية. الكهرباء هي التكلفة الإضافية: بمتوسط التعرفة المنزلية في الولايات المتحدة 18.17 سنتاً لكل kWh (EIA، سبتمبر 2026)، يكلّف حمل بقدرة 350W نحو 0.06 دولار في الساعة.',
           '**نمط الإشراف الناجح:** الموافقة التلقائية على أدوات القراءة، والموافقة اليدوية على كل أداة كتابة/صدفة، ومراجعة سجل التدقيق بعد الجلسات الطويلة.',
         ],
       },
@@ -3554,18 +3950,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Cline + Ollama هو الإطار الوحيد الذي أكمل كل نوع من أنواع المهام بتكلفة إشراف متوقعة.** يعمل لأنه محدود النطاق: بيئة تطوير واحدة (VS Code)، ونموذج واحد، وبوابة موافقة لكل خطوة.',
         items: [
-          '**ما هو:** تطبيق Cline امتداد لـVS Code يحوّل المحرر إلى سطح وكيل مستقل. يقترح النموذج خطة في وضع Plan، وينفّذها في وضع Act عبر سطح أدوات (read_file وwrite_to_file وreplace_in_file وexecute_command وlist_files وsearch_files)، ويطلب الموافقة بين الخطوات ما لم تكن الأدوات في قائمة السماح.',
+          '**ما هو:** Cline امتداد لـVS Code يحوّل المحرر إلى سطح عمل للوكيل. يقترح النموذج خطة في وضع Plan، وينفّذها في وضع Act بأدوات للقراءة والبحث والتحرير وتشغيل الأوامر، ويطلب الموافقة بين الخطوات ما لم تكن الأدوات في قائمة السماح. منذ الإصدار 4 يعمل الامتداد على Cline SDK، لذا تختلف أسماء الأدوات عن الأدلة القديمة (read_files وsearch_codebase وeditor وapply_patch وrun_commands).',
           '**لماذا يعمل:** الإطار له رأي مسبق. سطح الأدوات صغير ومستقر، وتدفق الموافقة في مواجهتك (كل خطوة بطاقة تقبلها أو ترفضها)، والنموذج لا يرى سوى المحرر لا الجهاز كله. الإخفاقات قابلة للاسترداد لأن الإجراء الأخير دائماً على بُعد نقرة من الاسترجاع.',
           '**أين يتألق:** إعادة الهيكلة متعددة الملفات (إعادة تسمية خدمة في 12 ملفاً في مهمة واحدة)، وتصحيح الأخطاء الاستكشافي ("اعرف لماذا هذا الاختبار غير مستقر" — يقرأ Cline الملفات المجاورة ويتتبع التبعيات ويقترح فرضية ويُعدّل ويُشغّل الاختبار)، والبحث المحدود الذي ينتج تسليمة markdown داخل المشروع.',
-          '**أين يتعثر:** المهام غير البرمجية التي تتطلب HTTP خارجي (لا متصفح أصلي). فرز مسودات البريد يعمل فقط إن وصّلت خادم MCP أو أدوات صدفة، وعندها أنت تُعدّ ثلاثة أشياء لتفعل ما تفعله مباشرةً أداة أصغر وأكثر تحديداً.',
+          '**أين يتعثر:** المهام غير البرمجية المعتمدة على مواقع الويب. يستطيع Cline جلب محتوى الويب، لكن العمل على صفحات تتطلب تسجيل الدخول أو على البريد يحتاج خادم MCP أو وكيل متصفح، وعندها تُعدّ عدة أشياء لإنجاز ما تنجزه مباشرةً أداة أصغر وأكثر تحديداً.',
           '**تكلفة الإشراف:** ~5–12 موافقة لكل مهمة. معظمها أدوات قراءة (رخيصة، قبول سريع). الغالية هي write_to_file وexecute_command — اضبطها لتستلزم موافقة يدوية وستلتقط الاستدعاء الخاطئ النادر قبل حدوثه.',
-          '**تكلفة الرموز:** مرتفعة. يُنقل محتوى الملفات كاملاً إلى المحادثة كلما قرأها الوكيل. إعادة هيكلة 12 ملفاً بـQwen3-Coder 30B بسياق 32K تستنزف النافذة سريعاً — انتقل لنموذج بسياق 128K (DeepSeek-V3 أو Llama 3.3 70B) للعمل غير البسيط. (أصدرت DeepSeek منذ ذلك الحين DeepSeek-V4 — Flash/Pro — كجيل جديد بأوزان مفتوحة؛ يظل R1/V3 صالحًا للتشغيل محليًا.)',
+          '**تكلفة الرموز:** مرتفعة. يدخل محتوى الملفات كاملاً إلى المحادثة كلما قرأها الوكيل، فتمتلئ نافذة 32K سريعاً عند إعادة هيكلة 12 ملفاً. رقم 32K إعداد وليس حدّ النموذج: يدعم Qwen3-Coder 30B حتى 256K في مكتبة Ollama. للأعمال غير البسيطة ارفع طول السياق إن سمحت الذاكرة.',
           'للإعداد المعمّق لـCline بما في ذلك قوائم الموافقة التلقائية، راجع [Continue.dev مقابل Cline مقابل Aider: أفضل وكيل برمجة محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'شغّل Cline مع Qwen3-Coder 30B (Q4_K_M، ~17 GB VRAM) لمهام البرمجة. للمهام التي تمس أكثر من 6 ملفات في جلسة، انتقل لـDeepSeek-V3 أو نموذج آخر بسياق 128K — نافذة 32K لـQwen3-Coder ستمتلئ قبل أن ينتهي الوكيل.',
+            text: 'شغّل Cline مع Qwen3-Coder 30B (Q4_K_M) لمهام البرمجة. في الجلسات التي تمس أكثر من 6 ملفات وسّع نافذة السياق: يوصي Ollama بما لا يقل عن 64,000 رمز للوكلاء وأدوات البرمجة، ويُضبط عبر OLLAMA_CONTEXT_LENGTH. السياق الأكبر يحتاج ذاكرة أكثر، فتحقّق باستخدام ollama ps.',
           },
         ],
       },
@@ -3575,12 +3971,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**وضع Agent في Continue.dev هو الاختيار الصحيح حين يكون Cline مبالغاً.** نفس البيئة، نفس فئة النموذج، سطح أصغر — موافقات أقل، وأفق تخطيط أقصر، واستهلاك رموز أدنى.',
         items: [
+          '**حالة المشروع:** انضم Continue إلى Cursor، وأصبح مستودع continuedev/continue للقراءة فقط ولم يعد يُصان بنشاط. ما زال الإصدار الأخير 2.0.0 (19 يونيو 2026) قابلاً للتثبيت برخصة Apache 2.0، لكن لا تنتظر إصلاحات أخطاء أو أمان بعد الآن. للتثبيت الجديد ابدأ بـCline.',
           '**ما هو:** تطبيق Continue.dev أساساً امتداد إكمال تلقائي ودردشة لـVS Code وJetBrains، مع وضع Agent يضيف استدعاءات أدوات (قراءة/كتابة ملفات، والبحث في قاعدة الكود، والتنفيذ في الطرفية) وحلقة تخطيط متعددة الخطوات. الوكيل أكثر تقييداً من Cline — أدوات أقل، وآفاق افتراضية أقصر، وسلوك مستقل أقل عدوانية.',
           '**لماذا يعمل:** جمهور Continue.dev هم مستخدمو الإكمال التلقائي، فوضع Agent يرث واجهة "صغيرة وسريعة وأمامك". كل تعديل يظهر كمعاينة فرق قبل أن يلمس النموذج الملف. الخطط نادراً ما تتجاوز 3–5 خطوات، مما يُبقي استهلاك الرموز معتدلاً وسجل التدقيق قصيراً.',
           '**أين يتألق:** مهام ملف أو ملفين، و"اشرح هذه المنطقة من قاعدة الكود"، و"أعد كتابة هذه الدالة بهذه القيود"، و"أضف اختباراً لهذه الطريقة". يعمل الوكيل دون سحب قاعدة الكود كاملة للمحادثة، فنموذج بسياق 32K مريح.',
           '**أين يتعثر:** الخطط التي تتجاوز 5 خطوات. إعادة الهيكلة متعددة الملفات التي تحتاج 8+ تعديلات تتوقف أحياناً بعد 2–3 ملفات وتطلب من المستخدم المتابعة. هذا ليس خطأً — الإطار محافظ على أفق الخطة — لكنه يعني إشرافاً أكثر تكراراً مقارنةً بـCline في المهمة ذاتها.',
           '**تكلفة الإشراف:** ~4–8 موافقات لكل مهمة، مع ثقل في معاينات الفرق (إشارة عالية، قبول سريع).',
-          '**تكلفة الرموز:** أقل ملحوظاً من Cline لأن Continue.dev يستخدم فهرسه TF-IDF + المُضمَّنات لاسترداد مقاطع ذات صلة بدلاً من نقل الملفات كاملة. نموذج بسياق 32K يُكمل معظم المهام بارتياح.',
+          '**تكلفة الرموز:** أقل بوضوح من Cline لأن الخطط أقصر ويدخل المحادثة محتوى ملفات أقل. يُكمل نموذج بسياق 32K معظم المهام بارتياح.',
           'متى تختار Continue.dev Agent على Cline: حين تسع المهمة في 2–3 ملفات، وحين تكون ميزانية الرموز ضيّقة، وحين تستخدم Continue.dev للإكمال التلقائي وتريد أداة واحدة لا اثنتين.',
         ],
       },
@@ -3610,6 +4007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**تطبيق OpenInterpreter ينفّذ أوامر الصدفة بسرعة لا تصلح معها للعمل دون إشراف.** هو مفيد حقاً بوصفه REPL خاضعاً للإشراف — تصف مهمة، يكتب Python أو صدفة، تراقب التنفيذ — وخطير حقاً حين تبتعد عنه.',
         items: [
+          '**بعد هذا الاختبار:** يقدّم مستودع Open Interpreter الآن وكيل برمجة مكتوباً بلغة Rust ومتفرعاً من OpenAI Codex، مع وضعَي عزل: القراءة فقط والكتابة داخل مساحة العمل. الحكم أعلاه يخص الأداة السابقة لتنفيذ الشيفرة بلغة Python. لم تختبر PromptQuorum الوكيل الجديد.',
           '**ما هو:** تطبيق OpenInterpreter واجهة سطر أوامر تُتيح لنموذج كتابة وتنفيذ كود (Python والصدفة وJavaScript وR) على جهازك. يطلب الموجّه التفاعلي تأكيداً قبل تشغيل كل كتلة — افتراضياً. الإطار "كود ChatGPT Interpreter، محلياً".',
           '**لماذا يفشل كوكيل مستقل:** موجّه الأمان لكل كتلة، والنموذج يقترح بانتظام أوامر صدفة تبدو حميدة لكنها تُنتج تغييرات حالة دائمة (rm في مسارات عميقة، وpip install على Python النظام، وgit reset --hard). تأكيد كل كتلة يصبح العمل ذاته — لا تستطيع التصفّح السريع لأن تكلفة الموافقة على الكتلة الخاطئة غير محدودة.',
           '**وضع التأكيد التلقائي موجود.** ومنه تأتي كل قصة رعب. لا نوصي بتشغيل OpenInterpreter بتأكيد تلقائي على جهاز يحتوي أي شيء تكترث له.',
@@ -3641,7 +4039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**CrewAI + Ollama:** أسهل أطر الوكلاء المتعددين توجيهاً نحو نموذج محلي — تكاملات Ollama وLiteLLM موثّقة وناضجة. تصميم CrewAI ذو الطبقتين مهم: "Crews" (وكلاء مستقلون يمثّلون أدواراً ويتفاوضون على خطوتهم التالية بأنفسهم) يرثون انجراف حالة التسليم ذاته الذي يعانيه MetaGPT؛ أما "Flows" (تسلسلات خطوات يحددها المطوّر وتُدار بالأحداث، بوكلاء كعُقد محددة النوع) فتتصرف أشبه بـLangGraph وتصمد لأن المطوّر — لا النموذج — هو من يقرر ما يحدث تالياً.',
           '**موثوقية CrewAI:** لم نُجرِ عينة كبيرة بما يكفي لقياس ذلك بأنفسنا؛ تشير تقارير غير رسمية من مستخدمي CrewAI على الإنترنت إلى فجوة موثوقية ملموسة في عمليات التشغيل دون إشراف — تعامل مع أي نسبة محددة، بما في ذلك الأرقام المذكورة في مصادر أخرى، على أنها إرشادية لا قياسية. أكثر الإخفاقات الصامتة شيوعاً هو عدم تطابق اسم النموذج بين إعدادات CrewAI وما حمّله Ollama فعلياً؛ وعندما لا يعمل خادم Ollama، يظهر الخلل عند أول استدعاء أداة دون أي تحذير سابق.',
-          '**AutoGen/AG2 + Ollama:** استدعاء الأدوات الأصلي مقابل Ollama مدعوم منذ Ollama 0.3.1 (`pip install pyautogen[ollama]`)، مع مسار نقطة نهاية متوافقة مع OpenAI متاح بدءاً من AG2 0.28+ وOllama 0.5.7+. الإعداد أكثر موثوقية من CrewAI في اختباراتنا غير الرسمية — أجزاء متحركة أقل، وفئة عميل واحدة (`api_type="ollama"`) — لكن نمط المحادثة متعددة الوكلاء الأساسي (وكلاء يتناقشون حول خطة عبر أدوار) يصطدم بسقف انجراف الشخصية ذاته الذي يصطدم به MetaGPT بعد بضعة أدوار.',
+          '**AutoGen/AG2 + Ollama:** استدعاء الأدوات الأصلي مع Ollama مدعوم منذ Ollama 0.3.1 في واجهة `autogen` الكلاسيكية المسماة الآن AG2 Classic (`pip install autogen[ollama]`، في وضع الصيانة). أما AG2 v1.0 (يوليو 2026) فواجهة مختلفة تحت `import ag2`. كان الإعداد أكثر موثوقية من CrewAI في اختباراتنا غير الرسمية (أجزاء أقل وفئة عميل واحدة `api_type="ollama"`)، لكن محادثة الوكلاء المتعددين تصطدم بسقف انحراف الأدوار نفسه الذي يصطدم به MetaGPT بعد بضعة أدوار.',
           '**أين يُنجز الإطاران فعلياً:** خطوط إنتاج حتمية بعدد ثابت من الخطوات المحددة النوع وحزمة اختبارات — مهمة إثراء بيانات تُعاد تشغيلها بنظافة من أي خطوة، أو موجّه تذاكر دعم بثلاث أدوات ثابتة. إنه نفس الشكل الذي يفوز فيه LangGraph، لنفس السبب: الإنسان قرر تدفق التحكم، والنموذج يملأ فقط فتحات محددة النوع.',
           '**أين يفشل الإطاران كما يفشل MetaGPT:** مهام من نوع "أعطِ الفريق هدفاً ودع الوكلاء يقررون تقسيم العمل بأنفسهم". حالة التسليم — ما تعلّمه وكيل وما نقله للتالي — تبقى الحلقة الأضعف، بصرف النظر عن الإطار الذي يلفّها.',
           '**الحكم:** إذا كان "أفضل إطار تنسيق للوكلاء المتعددين محلياً" يعني إطاراً لخط إنتاج بخطوات محددة النوع، فإن CrewAI Flows أو AutoGen/AG2 خياران معقولان إلى جانب LangGraph — اختر بناءً على أعراف بايثون في فريقك، لا وفق منافسة مُقيَّمة، لأن الثلاثة تتقارب نحو سقف الموثوقية ذاته بمجرد أن يصبح سير العمل مكتوباً سلفاً. أما إذا كان يعني وكلاء مستقلين يقسّمون مهمة مفتوحة بأنفسهم، فلا أحد من الثلاثة وصل إلى ذلك بعد.',
@@ -3657,7 +4055,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ما رأيناه في مايو 2026:** لم يتوافق إعداد AutoGPT المحلي الكلاسيكي العام المتوافق مع OpenAI بسلاسة مع إعداد Ollama لدينا آنذاك، وأنتجت مطالبات التخطيط الداخلية — المضبوطة على جيل سابق من النماذج — خططاً مشوّهة على نماذج الأوزان المفتوحة التي اختبرناها. هذه ملاحظة محدودة النطاق ومؤرخة من تشغيلنا الخاص، لا ادعاء حول حالة صيانة المشروع الراهنة.',
           '**حلقة التخطيط تنجرف:** في التشغيلات التي بدأت، دخل الوكيل عادةً في نمط استدعاء أدوات دائري في 2–4 دقائق — يُعيد قراءة نفس الملفات ويُعيد نفس البحوث دون أن يتقارب نحو المهمة. هذا هو وضع الفشل المعروف لحلقات الاستقلالية غير المحدودة، وهو بالضبط ما تتجنبه الأطر المحدودة (Cline وContinue.dev) بالتصميم، وهو مشكلة أصعب على نماذج الأوزان المفتوحة المحلية، الأصغر غالباً، مقارنةً بالنماذج المستضافة الكبيرة.',
           '**الحكم:** AutoGPT المحلي الكلاسيكي ملاءمة ضعيفة لعمل الوكيل المحلي دون إشراف في 2026 — إذ إن بنية حلقة التخطيط غير المحدودة النطاق فيه هي النمط الأضعف مقارنةً بالأطر المحدودة النطاق مثل Cline وContinue.dev المذكورَين أعلاه. هذا حكم مقارَن ومتعلق بالبنية، لا ادعاء بأن مشروع AutoGPT نفسه بلا صيانة أو مهجور — فهو ليس كذلك.',
-          '**عن الصورة الراهنة:** المشروع ككل نشط جداً (مئات المشكلات المفتوحة، والتزامات تصل في نفس الأسبوع الذي راجعناه فيه آخر مرة)، لكن هذا النشاط يتركّز في AutoGPT Platform المدفوع والمستضاف، لا في وكيل سطر الأوامر الكلاسيكي المُقيَّم هنا. راجع [مراجعتنا الكاملة لـ AutoGPT 2026](/ar/power-local-llm/autogpt-local-review) للاطلاع على الانقسام بين الكلاسيكي وPlatform، واختلاف ترخيص MIT/Polyform، وكيفية توجيه AutoGPT الكلاسيكي نحو Ollama إن أردت تجربته رغم ذلك.',
+          '**الصورة الراهنة:** المشروع ككل نشط جداً (أحدث إصدار للمنصة v0.12.3 بتاريخ 9 ديسمبر 2026)، لكن النشاط يتركز في AutoGPT Platform المستضافة لا في وكيل سطر الأوامر الكلاسيكي المُقيَّم هنا. راجع [مراجعتنا الكاملة لـ AutoGPT 2026](/ar/power-local-llm/autogpt-local-review) حول الانقسام بين الكلاسيكي وPlatform، واختلاف ترخيص MIT/Polyform، وكيفية توجيه AutoGPT الكلاسيكي نحو Ollama.',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: 'كيف تجعل مهام الوكيل المحلي متعددة الخطوات أكثر موثوقية',
+        content:
+          '**الأخطاء تتراكم: لو نجحت كل خطوة بنسبة 95% وكانت الإخفاقات مستقلة، لاكتملت مهمة من 5 خطوات بنحو 77% من المرات، ومن 10 خطوات بنحو 60%.** المهام القصيرة والفحوص الصارمة أنفع من المطالبات الأطول.',
+        items: [
+          '**اضبط طول السياق بنفسك.** يختار Ollama القيمة الافتراضية حسب VRAM: ‏4K دون 24 GiB، و32K من 24 إلى 48 GiB، و256K من 48 GiB فأكثر. ويوصي بما لا يقل عن 64,000 رمز للوكلاء وأدوات البرمجة.',
+          '**ضع حداً للتكرار.** أوقف التنفيذ عند استدعاء الأداة نفسها بالمعاملات نفسها ثلاث مرات متتالية.',
+          '**تحقّق من الأثر لا من الادعاء.** اقرأ diff في git أو شغّل الاختبارات؛ فقد يعلن الوكيل النجاح دون أن يغيّر شيئاً.',
+          '**تحقّق من معاملات الأدوات.** ارفض الاستدعاء المخالف للمخطط وأعد الخطأ إلى النموذج.',
+          '**قسّم الأعمال الطويلة.** نفّذ commit بعد كل مهمة فرعية، فلا تكلّف الخطوة الخاطئة سوى revert واحد.',
+          'لاختيار النموذج راجع [أفضل النماذج المحلية لاستدعاء الأدوات](/ar/power-local-llm/best-local-models-tool-calling-2026).',
         ],
       },
       demosVsReality: {
@@ -3716,8 +4128,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**معظم الناس ينبغي أن يثبّتوا Cline + Ollama ويتوقفوا.** شجرة القرار أدناه تغطي الحالات التي يكون فيها إطار آخر هو الاختيار الصحيح.',
         columns: ['وضعك', 'الاختيار'],
         rows: [
-          { 'وضعك': 'أريد وكيلاً محلياً لمهام البرمجة (إعادة هيكلة، تصحيح أخطاء، تعديلات متعددة الملفات) في VS Code', 'الاختيار': 'Cline + Ollama مع Qwen3-Coder 30B (أو DeepSeek-V3 لسياق 128K)' },
-          { 'وضعك': 'أستخدم Continue.dev للإكمال التلقائي وأريد وكيلاً أخف للمهام الصغيرة', 'الاختيار': 'وضع Agent في Continue.dev في نفس التثبيت' },
+          { 'وضعك': 'أريد وكيلاً محلياً لمهام البرمجة (إعادة هيكلة، تصحيح أخطاء، تعديلات متعددة الملفات) في VS Code', 'الاختيار': 'Cline + Ollama مع Qwen3-Coder 30B ونافذة سياق 64K أو أكثر' },
+          { 'وضعك': 'أستخدم Continue.dev للإكمال التلقائي وأريد وكيلاً أخف للمهام الصغيرة', 'الاختيار': 'وضع Agent في Continue.dev في نفس التثبيت (لم يعد يُصان)' },
           { 'وضعك': 'أريد وكيلاً يستطيع التحكم في متصفح والاستعلام من قاعدة بيانات وقراءة ملفات', 'الاختيار': 'Cline + Ollama مع خوادم MCP متصلة (نظام ملفات، sqlite، puppeteer)' },
           { 'وضعك': 'أريد REPL محلياً لـ"مترجم الكود" — كتابة كود وتشغيله والتكرار', 'الاختيار': 'OpenInterpreter، لكن لا تتركه دون إشراف' },
           { 'وضعك': 'لديّ سير عمل إنتاجي بأدوات حتمية وأحتاج تنسيقاً', 'الاختيار': 'LangGraph + Ollama، مع مجموعة اختبار حقيقية للرسم البياني' },
@@ -3728,17 +4140,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: 'مخطط القرار لاختيار حزمة وكيل ذكاء اصطناعي محلي: Cline + Ollama للبرمجة متعددة الملفات، وContinue.dev Agent للمهام الأخف، وLangGraph/CrewAI Flows/AutoGen-AG2 لخطوط الإنتاج المُبرمجة، ولا توجد حزمة بعد للاستقلالية الكاملة غير الخاضعة للإشراف.',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: 'ما الذي تغيّر بعد هذه الاختبارات: الإصدارات وحالة المشاريع',
+        content:
+          '**تغيّرت عدة أدوات اختُبرت أعلاه تغيّراً جوهرياً بعد اختباراتنا في مايو 2026، ولم يُعد أي حكم.** تحقّق من الحالة الراهنة قبل تثبيت أي شيء.',
+        columns: ['المشروع', 'ما الذي تغيّر', 'ما يعنيه ذلك'],
+        rows: [
+          { 'المشروع': 'Cline', 'ما الذي تغيّر': 'أعيد بناء الامتداد على Cline SDK (الإصدار 4)؛ v4.1.28 بتاريخ 26 نوفمبر 2026', 'ما يعنيه ذلك': 'أسماء الأدوات تغيّرت' },
+          { 'المشروع': 'Continue.dev', 'ما الذي تغيّر': 'انضم إلى Cursor؛ المستودع للقراءة فقط؛ الإصدار الأخير 2.0.0 (19 يونيو 2026)', 'ما يعنيه ذلك': 'يعمل لكن بلا إصلاحات جديدة' },
+          { 'المشروع': 'OpenInterpreter', 'ما الذي تغيّر': 'يقدّم المستودع الآن وكيل برمجة بلغة Rust متفرعاً من OpenAI Codex', 'ما يعنيه ذلك': 'ليس أداة Python التي اختبرناها' },
+          { 'المشروع': 'AG2', 'ما الذي تغيّر': 'v1.0 (27 يوليو 2026) نقل واجهة autogen الكلاسيكية إلى AG2 Classic (صيانة)', 'ما يعنيه ذلك': 'تحقّق من الحزمة في كل شرح' },
+          { 'المشروع': 'Microsoft AutoGen', 'ما الذي تغيّر': 'المستودع مؤرشف؛ وتوجّه Microsoft المستخدمين الجدد إلى Agent Framework', 'ما يعنيه ذلك': 'لا تبدأ به عملاً جديداً' },
+          { 'المشروع': 'MetaGPT', 'ما الذي تغيّر': 'آخر إصدار v0.8.1 (أبريل 2024)؛ آخر دفع للمستودع في يناير 2026', 'ما يعنيه ذلك': 'خامل منذ أكثر من 3 أشهر' },
+          { 'المشروع': 'LangGraph وCrewAI', 'ما الذي تغيّر': 'أصدر كلاهما نسخاً في ديسمبر 2026', 'ما يعنيه ذلك': 'تطوير نشط' },
+        ],
+        items: [
+          '**من أطر الوكلاء المحلية الأخرى أو الأحدث:** Microsoft Agent Framework (Python و.NET مع عميل Ollama)، وsmolagents (وكلاء يتصرفون بكتابة الشيفرة)، وPydantic AI (مخرجات محددة الأنواع)، وAgentScope (مع بيئة معزولة)، وOpenJarvis من Stanford (وكلاء شخصيون على الجهاز). لم تختبر PromptQuorum أياً منها.',
+        ],
+      },
       outlook: {
         id: 'outlook',
         title: 'ما الذي سيجلبه 2027 على الأرجح',
         content:
           '**التخطيط طويل الأمد سيتحسن تدريجياً؛ الاستقلالية دون إشراف في المهام الحقيقية لن تحدث هذا العام.** توقّعان محددان، صيغا بحذر.',
         items: [
-          '**موثوقية استدعاء الأدوات ستواصل الارتفاع.** اتجاه Llama 3 → Llama 3.3 وQwen3 → Qwen3 والقفزة من Gemma 3 → Gemma 4 تشير جميعها لشيء واحد: تدريب استدعاء الأدوات هو خطوة التدريب اللاحق الأرخص والأعلى تأثيراً. تتوقع أن تصبح نماذج فئة 7B أدوات استدعاء موثوقة بنهاية 2026/بداية 2027، مما يخفض معيار الأجهزة للوكلاء بشكل ملحوظ.',
+          '**موثوقية استدعاء الأدوات ستواصل الارتفاع.** القفزة من Llama 3 إلى Llama 3.3 ومن Qwen2.5 إلى Qwen3 ومن Gemma 3 إلى Gemma 4 تشير إلى الأمر نفسه: التدريب على استدعاء الأدوات هو أرخص خطوة تدريب لاحق وأكثرها تأثيراً. نتوقع خلال 2027 أن تصبح نماذج فئة 7B موثوقة في استدعاء الأدوات، ما يخفض متطلبات الأجهزة بشكل ملموس.',
           '**آفاق الخطط ستمتد.** الأفق الموثوق الحالي ~5 خطوات سيصل على الأرجح إلى 8–10 خطوات دون مشاكل الانجراف. هذا يُحسّن الوكلاء المحدودة أسلوب Cline؛ لا يجعل الوكلاء غير المحدودة أسلوب AutoGPT تعمل.',
           '**الأنظمة متعددة الوكلاء لن تحقق اختراقها الكبير.** المشكلة البنيوية (حالة النقل، وانجراف الشخصية، والعمل المكرر) ليست مسألة مقياس نموذج. أطر الوكيل الواحد بورقات تدوين أطول ستواصل التفوق على تمثيل الأدوار متعدد الوكلاء.',
           '**نموذج "المساعد تحت الإشراف" يفوز.** الوكلاء الذين يُسلّمون عملاً في 2027 سيشبهون Cline 2.0 — أسطح أدوات أفضل، وموافقات أكثر سلاسة، وآفاق خطط أطول — لا إعادة إطلاق ناجحة لـAutoGPT.',
-          '**تحذير صريح:** أي من هذه التوقعات قد تكون خاطئة. التقنية تتطور بسرعة كافية لأن يُغيّر إصدار نموذج في الربع الثالث من 2026 معادلة تكلفة الإشراف. أعد تقييم هذا المقال في نوفمبر 2026.',
+          '**تحفّظ صريح:** قد يكون أي من هذه التوقعات خاطئاً. النماذج ذات الأوزان المفتوحة الصادرة بعد اختباراتنا في مايو 2026 قد تغيّر معادلة تكلفة الإشراف، ولم تُعد الأحكام الواردة هنا باستخدامها.',
         ],
       },
       commonMistakes: {
@@ -3747,7 +4178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الخطأ الأول: تحسين الاستقلالية.** "كم يعمل دون إشراف؟" هو المقياس الخاطئ. "بكم موافقة يُكمل المهمة؟" هو الصحيح. اختيار إطار بناءً على معايير الاستقلالية يُعطيك AutoGPT؛ الاختيار بناءً على تكلفة الإشراف يُعطيك Cline.',
           '**الخطأ الثاني: نماذج صغيرة لعمل استدعاء الأدوات.** أي شيء دون 7B (مثل Gemma 3 2B) — ومعظم نماذج الأغراض العامة من 7B–13B بلا ضبط دقيق لاستدعاء الأدوات — تُصدر استدعاءات مشوّهة. استخدم Qwen3-Coder 30B أو GLM-4.7 32B أو Gemma 4 27B أو Llama 3.3 70B وأوقف نزالك مع الإطار.',
-          '**الخطأ الثالث: سياق 32K للعمل متعدد الملفات.** Cline ينقل محتوى الملفات كاملاً للمحادثة؛ مهمة 8 ملفات قد تتجاوز 32K رمز قبل التفكير. استخدم نموذجاً بسياق 128K (DeepSeek-V3 أو Llama 3.3 70B) للمهام متعددة الملفات غير البسيطة.',
+          '**الخطأ الثالث: نافذة سياق صغيرة لعمل متعدد الملفات.** يضخ Cline محتوى الملفات كاملاً في المحادثة؛ وقد تتجاوز مهمة من 8 ملفات 32K رمز قبل التفكير. ارفع طول السياق (يوصي Ollama بما لا يقل عن 64,000 رمز للوكلاء) وتأكد عبر ollama ps من أن النموذج ما زال يتسع في ذاكرة GPU.',
           '**الخطأ الرابع: الموافقة التلقائية على كل شيء.** زر "الموافقة على الكل" هو المنحدر الذي يقود إلى "الوكيل حذف ملفاتي". وافق تلقائياً على أدوات القراءة فحسب؛ استلزم موافقة يدوية للكتابة والصدفة.',
           '**الخطأ الخامس: الكتابة في قواعد بيانات الإنتاج من وكيل.** شغّل دوراً للقراءة فقط افتراضياً. دور كتابة منفصل موجود فقط لمدة المهام التي تستلزمه صراحةً. تكلفة كتابة خاطئة غير محدودة.',
           '**الخطأ السادس: بناء منسّق LangGraph مخصّص قبل تجربة Cline.** 90% من حالات استخدام "أحتاج وكيلاً مخصّصاً" محدودة بما يكفي لأن Cline + بضعة خوادم MCP هو الجواب الصحيح. ابنِ شيئاً مخصّصاً فقط حين يكون شكل سير العمل غير متوافق حقاً مع الأطر الموجودة.',
@@ -3761,12 +4192,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مستودع Cline على GitHub](https://github.com/cline/cline) — وكيل برمجة مستقل، وثائق سطح الأدوات، وإعداد الموافقة التلقائية.',
           '[وثائق Continue.dev](https://docs.continue.dev/) — وضع Agent، وفهرسة قاعدة الكود، وإعداد المزوّدين.',
-          '[وثائق LangGraph](https://langchain-ai.github.io/langgraph/) — مكتبة التنسيق، ودلالات آلة الحالات، ومقاطعات البشر في الحلقة.',
-          '[مستودع OpenInterpreter على GitHub](https://github.com/OpenInterpreter/open-interpreter) — وكيل تنفيذ الكود، وأوضاع الأمان، وتكامل النماذج المحلية.',
-          '[مستودع MetaGPT على GitHub](https://github.com/geekan/MetaGPT) — إطار متعدد الوكلاء، وتعريفات الأدوار، وإعداد المزوّد المحلي.',
+          '[وثائق LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) — مكتبة التنسيق، ودلالات آلة الحالات، ومقاطعات البشر في الحلقة.',
+          '[مستودع OpenInterpreter على GitHub](https://github.com/openinterpreter/openinterpreter) — وكيل تنفيذ الكود، وأوضاع الأمان، وتكامل النماذج المحلية.',
+          '[مستودع MetaGPT على GitHub](https://github.com/FoundationAgents/MetaGPT) — إطار متعدد الوكلاء، وتعريفات الأدوار، وإعداد المزوّد المحلي.',
           '[توثيق CrewAI](https://docs.crewai.com/) — بنية Crews مقابل Flows، والتكامل المحلي مع Ollama/LiteLLM.',
           '[دليل Ollama في AG2 (AutoGen)](https://docs.ag2.ai/latest/docs/user-guide/models/ollama/) — استدعاء الأدوات الأصلي، وإعداد نقطة نهاية متوافقة مع OpenAI للنماذج المحلية.',
           '[مكتبة نماذج Ollama](https://ollama.com/library) — النماذج المحلية المتاحة، ومؤشرات دعم استدعاء الأدوات، وخيارات التكميم.',
+          '[مستودع Continue](https://github.com/continuedev/continue) و[continue.dev](https://continue.dev) — إشعار القراءة فقط، الإصدار الأخير 2.0.0، الانضمام إلى Cursor.',
+          '[مستودع AutoGen](https://github.com/microsoft/autogen) — إشعار الأرشفة؛ [إصدارات AG2](https://github.com/ag2ai/ag2/releases) — v1.0 وفصل AG2 Classic.',
+          '[Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — دعم النماذج المحلية.',
+          '[طول السياق في Ollama](https://docs.ollama.com/context-length) — القيم الافتراضية حسب VRAM وتوصية 64,000 رمز.',
+          '[EIA Electric Power Monthly، الجدول 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — متوسط سعر الكهرباء المنزلية في الولايات المتحدة، سبتمبر 2026.',
         ],
       },
       faq: {
@@ -3775,7 +4211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ماذا تعني رسالة Cline: "hit repeated tool call failures, try guiding it with a new prompt"؟',
-            a: 'هذه آلية حماية خاصة بـ Cline ضد نمط استدعاءات الأدوات الدائرية الذي يقيسه هذا المقال: استدعى الوكيل أداةً، وحصل على نتيجة لم يستطع استخدامها، وكرر نفس الاستدعاء (أو ما يعادله) عدداً كافياً من المرات حتى توقف Cline وطلب تدخلاً بشرياً بدلاً من الاستمرار في الحلقة بصمت. هذا ليس خطأً برمجياً — بل بوابة الموافقة تعمل كما هو مصمم لها. أصلح المشكلة بإعطاء Cline تعليمة أضيق للخطوة التالية (حدد اسم الملف أو الدالة بالضبط بدلاً من تكرار المهمة الأصلية الواسعة)، أو تحقق مما إذا كان النموذج المحلي لديه نافذة سياق كافية متبقية (نموذج بسياق 32K قد ينفد مساحته في منتصف المهمة عند بث ملفات كاملة — انتقل إلى نموذج بسياق 128K مثل DeepSeek-V3 للعمل متعدد الملفات). إذا تكرر الأمر دائماً على نفس الملف، فقد يكون النموذج يهلوس مساراً أو رمزاً غير موجود — افتح الملف بنفسك للتأكد قبل إعادة المطالبة.',
+            a: 'هذه آلية حماية خاصة بـ Cline ضد نمط استدعاءات الأدوات الدائرية الذي يقيسه هذا المقال: استدعى الوكيل أداةً، وحصل على نتيجة لم يستطع استخدامها، وكرر نفس الاستدعاء (أو ما يعادله) عدداً كافياً من المرات حتى توقف Cline وطلب تدخلاً بشرياً بدلاً من الاستمرار في الحلقة بصمت. هذا ليس خطأً برمجياً — بل بوابة الموافقة تعمل كما هو مصمم لها. أصلح المشكلة بإعطاء Cline تعليمة أضيق للخطوة التالية (حدد اسم الملف أو الدالة بالضبط بدلاً من تكرار المهمة الأصلية الواسعة)، أو تحقق مما إذا كان النموذج المحلي لديه نافذة سياق كافية متبقية (نموذج بسياق 32K قد ينفد مساحته في منتصف المهمة عند بث ملفات كاملة — ارفع طول السياق (64,000 رمز على الأقل) للعمل متعدد الملفات). إذا تكرر الأمر دائماً على نفس الملف، فقد يكون النموذج يهلوس مساراً أو رمزاً غير موجود — افتح الملف بنفسك للتأكد قبل إعادة المطالبة.',
           },
           {
             q: 'هل وكلاء الذكاء الاصطناعي المستقلون مفيدون فعلاً في 2026؟',
@@ -3787,7 +4223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي إطار وكيل هو الأكثر موثوقية للعمل الحقيقي في 2026؟',
-            a: 'Cline + Ollama هو الاختيار الافتراضي لمهام ذات طابع برمجي (إعادة هيكلة، وتصحيح أخطاء، وعمل متعدد الملفات). اجمعه مع Qwen3-Coder 30B للعمل اليومي أو DeepSeek-V3/Llama 3.3 70B حين تحتاج سياق 128K. وضع Agent في Continue.dev هو البديل الأخف للمهام ذات الملف أو الملفين. كلاهما محدود النطاق وجيد الصيانة ويعمل داخل المحرر ببوابات موافقة صريحة.',
+            a: 'Cline + Ollama هو الاختيار الافتراضي لمهام ذات طابع برمجي (إعادة هيكلة، وتصحيح أخطاء، وعمل متعدد الملفات). اجمعه مع Qwen3-Coder 30B للعمل اليومي ووسّع نافذة سياقه، أو استخدم Llama 3.3 70B، حين تحتاج المهمة أكثر من 32K. وضع Agent في Continue.dev هو البديل الأخف للمهام ذات الملف أو الملفين. كلاهما محدود النطاق ويعمل داخل المحرر ببوابات موافقة صريحة. لم يعد Continue.dev يُصان (الإصدار الأخير 2.0.0)، لذا يُفضّل Cline للتثبيت الجديد.',
           },
           {
             q: 'كم قدر الإشراف الذي تحتاجه الوكلاء فعلاً في 2026؟',
@@ -3819,7 +4255,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ستتحسن الوكلاء بشكل ملحوظ في 2027؟',
-            a: 'موثوقية استدعاء الأدوات ستواصل الارتفاع — تتوقع أن تصبح نماذج فئة 7B أدوات استدعاء موثوقة بنهاية 2026/بداية 2027. آفاق الخطط ستمتد من ~5 خطوات موثوقة إلى 8–10. الأنظمة متعددة الوكلاء لن تحقق اختراقها الكبير — المشاكل البنيوية (حالة النقل وانجراف الشخصية والعمل المكرر) ليست مسألة مقياس نموذج. الاستقلالية دون إشراف في المهام الحقيقية مستبعدة في 2027؛ "Cline 2.0" — أسطح أدوات أفضل وموافقات أكثر سلاسة — هو المسار الواقعي.',
+            a: 'موثوقية استدعاء الأدوات ستواصل الارتفاع — تتوقع أن تصبح نماذج فئة 7B أدوات استدعاء موثوقة خلال 2027. آفاق الخطط ستمتد من ~5 خطوات موثوقة إلى 8–10. الأنظمة متعددة الوكلاء لن تحقق اختراقها الكبير — المشاكل البنيوية (حالة النقل وانجراف الشخصية والعمل المكرر) ليست مسألة مقياس نموذج. الاستقلالية دون إشراف في المهام الحقيقية مستبعدة في 2027؛ "Cline 2.0" — أسطح أدوات أفضل وموافقات أكثر سلاسة — هو المسار الواقعي.',
+          },
+          {
+            q: 'هل يمكنني تشغيل وكيل ذكاء اصطناعي محلياً بالكامل وباستضافة ذاتية؟',
+            a: 'نعم. نموذج يقدّمه Ollama على جهازك مع أداة مفتوحة المصدر مثل Cline (رخصة Apache-2.0) يشغّل حلقة الوكيل محلياً. اضبط OLLAMA_NO_CLOUD=1 لإيقاف ميزات Ollama السحابية. لكن جلب صفحات الويب وخوادم MCP وأي مزوّد واجهة برمجية تضيفه قد ترسل البيانات إلى الخارج، فراجع كل أداة تفعّلها.',
+          },
+          {
+            q: 'كيف يتعامل الوكلاء المحليون مع الذاكرة وكيف أقيّمها؟',
+            a: 'الشائع ثلاث طبقات: نافذة السياق، وملفات في المشروع يقرأها الوكيل في بداية المهمة، وطبقة ذاكرة منفصلة مثل Mem0 أو Letta. لم تختبر PromptQuorum هذه الطبقات. قيّمها بمهامك: هل يتذكر الوكيل قراراً من جلسة سابقة؟ وهل يستبدل المعلومات القديمة؟ وكم موافقة تحتاج المهمة مع الذاكرة ودونها؟',
+          },
+          {
+            q: 'كيف أشغّل بأمان الشيفرة التي يولّدها وكيل محلي؟',
+            a: 'شغّلها في حاوية أو آلة افتراضية مؤقتة، مع تركيب مساحة العمل فقط، ودون أسرار، ودون شبكة افتراضياً. توفّر microVM (مثل Firecracker) أو gVisor عزلاً أقوى من الحاوية العادية. وإن احتاج الوكيل إلى تثبيت اعتماديات فاسمح بمرآة حزم أو قائمة سماح فقط. هذا يقلل الخطر ولا يزيله.',
+          },
+          {
+            q: 'هل يستطيع وكيل ذكاء اصطناعي محلي أتمتة متصفحي؟',
+            a: 'جزئياً. يستطيع Cline جلب صفحات الويب. أما النقر داخل المواقع وملء النماذج فيحتاج وكيل متصفح مثل [Nanobrowser](/ar/power-local-llm/nanobrowser-review) أو مكتبة Browser Use؛ ولم يكن أي منهما ضمن الاختبارات أعلاه. قد تحمل صفحات الويب تعليمات مخفية (حقن المطالبات)، لذا وافق على كل إرسال وأبعد هذه الوكلاء عن الحسابات المصرفية والإدارية.',
           },
         ],
       },
@@ -3846,7 +4298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/autonomous-local-agents-actually-work',
       inLanguage: 'ar',
       datePublished: '2026-05-07',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -3855,8 +4307,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2026-11-07',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: '2026년 로컬 AI 에이전트: 실제로 작동하는 것과 여전히 실패하는 것',
@@ -3874,7 +4326,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Gemma 4 27B',
       'GLM-4.7 32B',
       'Llama 3.3 70B',
-      'DeepSeek-V3',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -3896,12 +4347,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 llm 에이전트 비교',
     ],
     leadAnswerBlock:
-      '**2026년 5월 기준, 두 가지 로컬 에이전트 스택이 지속적인 감독 없이 실제 작업을 완수합니다: Cline + Ollama와 Continue.dev Agent 모드입니다. 두 스택 모두 범위가 제한되어 있고, 잘 유지 관리되며, 하나의 에디터 내에서 명시적인 승인 게이트를 통해 tool-calling 모델(Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B)을 실행합니다. 세 가지 스택은 놀라운 방식으로 실패합니다. LangGraph + Ollama(오케스트레이션이 긴 계획 범위에서 취약함), OpenInterpreter(감독 없이 방치하기엔 너무 쉽게 셸 명령을 실행함), MetaGPT local(두 번의 핸드오프 후 멀티에이전트 역할극이 방향을 잃음)입니다. 2026년 5월 평가에서 한 가지 스택은 사실상 사용 불가였습니다: AutoGPT-local — 의존성이 Python 3.11/Ollama 0.3.x와 충돌했고, 계획 루프가 모든 시험 실행에서 순환 tool 호출로 표류했습니다. 영구적인 결론을 내리기 전에 현재 프로젝트 상태를 확인하십시오. 별도로 평가한 멀티에이전트 오케스트레이션 프레임워크인 CrewAI와 AutoGen/AG2는 이 패턴을 깨뜨리는 것이 아니라 확인해줍니다. 둘 다 타입이 지정된 단계로 스크립트화된 파이프라인에서는 작동하지만, 개방형 작업의 분담을 스스로 결정하도록 요청받으면 MetaGPT와 동일한 핸드오프 상태 표류를 겪습니다. 패턴은 일관됩니다: 강력한 tool-calling 모델 주변에 범위가 제한된 주견 있는 하네스가 우리가 실행한 모든 작업에서 야심 찬 자율 에이전트를 능가합니다.**',
+      '**2026년 5월 기준, 두 가지 로컬 에이전트 스택이 지속적인 감독 없이 실제 작업을 완수합니다: Cline + Ollama와 Continue.dev Agent 모드입니다. 두 스택 모두 범위가 제한되어 있고, 하나의 에디터 내에서 명시적인 승인 게이트를 통해 tool-calling 모델(Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B)을 실행합니다. 세 가지 스택은 놀라운 방식으로 실패합니다. LangGraph + Ollama(오케스트레이션이 긴 계획 범위에서 취약함), OpenInterpreter(감독 없이 방치하기엔 너무 쉽게 셸 명령을 실행함), MetaGPT local(두 번의 핸드오프 후 멀티에이전트 역할극이 방향을 잃음)입니다. 2026년 5월 평가에서 한 가지 스택은 사실상 사용 불가였습니다: AutoGPT-local — 의존성이 Python 3.11/Ollama 0.3.x와 충돌했고, 계획 루프가 모든 시험 실행에서 순환 tool 호출로 표류했습니다. 영구적인 결론을 내리기 전에 현재 프로젝트 상태를 확인하십시오. 별도로 평가한 멀티에이전트 오케스트레이션 프레임워크인 CrewAI와 AutoGen/AG2는 이 패턴을 깨뜨리는 것이 아니라 확인해줍니다. 둘 다 타입이 지정된 단계로 스크립트화된 파이프라인에서는 작동하지만, 개방형 작업의 분담을 스스로 결정하도록 요청받으면 MetaGPT와 동일한 핸드오프 상태 표류를 겪습니다. 패턴은 일관됩니다: 강력한 tool-calling 모델 주변에 범위가 제한된 주견 있는 하네스가 우리가 실행한 모든 작업에서 야심 찬 자율 에이전트를 능가합니다.** 이 테스트 이후 Continue.dev는 개발이 중단되었으므로(마지막 버전 2.0.0) 새로 설치할 때는 Cline으로 시작하는 것이 좋습니다.',
     quickAnswerTop: {
       ko: {
         question: '2026년에 로컬 자율 AI 에이전트가 실제로 작동합니까?',
         answer:
-          '일부는 그렇고 대부분은 그렇지 않습니다. 두 가지 신뢰할 수 있는 스택은 Cline + Ollama(VS Code에서 단계별 승인을 갖춘 자율 코딩 에이전트)와 Continue.dev Agent 모드(동일 IDE에서의 더 가벼운 에이전트 루프)입니다. 두 스택 모두 제한된 범위 덕분에 작동합니다. 하나의 에디터, 하나의 모델, 하나의 승인 게이트이지, 기반 기술이 마침내 무감독 자율성에 충분할 만큼 발전했기 때문이 아닙니다. "완전 자율"로 제시된 프레임워크(AutoGPT-local, MetaGPT, 맞춤형 LangGraph 오케스트레이터)는 여전히 순환 tool 호출로 표류하거나, 파일 경로를 환각하거나, 긴 계획 범위에서 막힙니다. 2026년의 올바른 모델은 "감독받는 어시스턴트"입니다. 다단계 행동을 제안하고 승인을 위해 멈추는 에이전트이지, "자율 작업자"가 아닙니다. 자율적이라고 판매되는 모든 것은 데모이지 제품이 아닙니다.',
+          '일부는 그렇고 대부분은 그렇지 않습니다. 두 가지 신뢰할 수 있는 스택은 Cline + Ollama(VS Code에서 단계별 승인을 갖춘 자율 코딩 에이전트)와 Continue.dev Agent 모드(동일 IDE에서의 더 가벼운 에이전트 루프)입니다. 두 스택 모두 제한된 범위 덕분에 작동합니다. 하나의 에디터, 하나의 모델, 하나의 승인 게이트이지, 기반 기술이 마침내 무감독 자율성에 충분할 만큼 발전했기 때문이 아닙니다. "완전 자율"로 제시된 프레임워크(AutoGPT-local, MetaGPT, 맞춤형 LangGraph 오케스트레이터)는 여전히 순환 tool 호출로 표류하거나, 파일 경로를 환각하거나, 긴 계획 범위에서 막힙니다. 2026년의 올바른 모델은 "감독받는 어시스턴트"입니다. 다단계 행동을 제안하고 승인을 위해 멈추는 에이전트이지, "자율 작업자"가 아닙니다. 자율적이라고 판매되는 모든 것은 데모이지 제품이 아닙니다. 이 테스트 이후 Continue.dev는 개발이 중단되었으므로(마지막 버전 2.0.0) 새로 설치할 때는 Cline으로 시작하는 것이 좋습니다.',
         bullets: [
           '실제 작업을 완수하는 두 스택: Cline + Ollama와 Continue.dev Agent. 두 스택 모두 단일 IDE로 범위가 제한되고, tool-calling 모델을 실행하며, 단계마다 인간 승인이 필요합니다.',
           '세 가지 스택이 명확하지 않은 방식으로 실패합니다: LangGraph + Ollama(긴 계획 범위에서 취약), OpenInterpreter(셸 실행에 너무 적극적), MetaGPT local(멀티에이전트 역할극 붕괴).',
@@ -3911,7 +4362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '감독 비용이 중요한 지표입니다. "최고의" 에이전트는 자율 실행 시간이 가장 긴 것이 아니라, 실제로 승인을 읽게 되는 것입니다.',
           '2027년 전망: 장기 계획이 점진적으로 개선될 것입니다. 실제 작업에서의 무감독 자율성은 데모가 무엇을 보여주든 올해는 실현되지 않을 것입니다.',
         ],
-        updatedDate: '2026-07-14',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -3926,10 +4377,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '실패하는 것: MetaGPT Local', anchor: '#metagpt' },
       { label: '멀티에이전트 오케스트레이션: CrewAI 및 AutoGen/AG2', anchor: '#multi-agent-orchestration' },
       { label: 'AutoGPT-Local: 자율성에 가장 적합하지 않음', anchor: '#autogpt' },
+      { label: '다단계 작업 안정화', anchor: '#guardrails' },
       { label: '에이전트 데모가 현실보다 나아 보이는 이유', anchor: '#demos-vs-reality' },
       { label: '감독 비용이 진정한 지표', anchor: '#supervision-cost' },
       { label: '에이전트에게 절대 맡기지 말아야 할 작업', anchor: '#never-trust' },
       { label: '결정: 스택 선택', anchor: '#decision' },
+      { label: '테스트 이후 달라진 점', anchor: '#what-changed' },
       { label: '2027년이 가져올 것들', anchor: '#outlook' },
       { label: '흔한 실수', anchor: '#common-mistakes' },
       { label: '출처', anchor: '#sources' },
@@ -3945,7 +4398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**2026년 5월 실제 작업을 완수하는 두 가지 스택:** Cline + Ollama(VS Code에서의 자율 코딩 에이전트)와 Continue.dev Agent 모드입니다. 두 스택 모두 하나의 에디터, 하나의 모델, 단계별 하나의 승인 게이트로 범위가 제한됩니다.',
           '**세 가지 스택이 놀라운 방식으로 실패합니다:** LangGraph + Ollama 오케스트레이션은 4–5단계를 초과하는 계획 범위에서 취약하고, OpenInterpreter는 감독 없이 방치하기엔 너무 쉽게 셸 명령을 실행하며, MetaGPT local의 멀티에이전트 역할극은 두 번의 핸드오프 후 붕괴됩니다.',
-          '**당사 테스트에서 하나의 스택은 사용 불가였습니다:** AutoGPT-local — 의존성이 Python 3.11/Ollama 0.3.x에서 해결되지 않았고, 5회 평가 실행 모두에서 계획 루프가 순환 tool 호출로 표류했으며, 테스트 당시 열린 이슈에 응답한 유지 관리자가 없었습니다. 영구적인 결론을 내리기 전에 GitHub 저장소에서 현재 활동을 확인하십시오.',
+          '**당사 테스트에서 하나의 스택은 사용 불가였습니다:** AutoGPT-local — 의존성이 Python 3.11/Ollama 0.3.x에서 해결되지 않았고, 5회 평가 실행 모두에서 계획 루프가 순환 tool 호출로 표류했습니다. 영구적인 결론을 내리기 전에 GitHub 저장소에서 현재 활동을 확인하십시오.',
           '**CrewAI와 AutoGen/AG2는 패턴을 확인해줄 뿐 깨뜨리지 않습니다.** 6개 스택 코호트와 별도로 평가한 결과: CrewAI Flows와 AutoGen/AG2의 스크립트화된 패턴은 (LangGraph와 마찬가지로) 결정론적 파이프라인에서 작동합니다. 이들의 자율적인 "Crew"/멀티에이전트 대화 모드는 MetaGPT와 동일한 핸드오프 상태 표류를 겪습니다.',
           '**Tool 호출 신뢰성은 하네스가 아닌 모델의 특성입니다.** Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B는 신뢰할 수 있는 모든 스택에서 깔끔한 tool 호출을 실행합니다. 7B 이하 모델(예: Gemma 3 2B)은 이를 감싸는 에이전트에 관계없이 잘못 형성된 호출을 실행합니다.',
           '**2026년에는 "감독받는 어시스턴트" 모델이 승리합니다.** 다단계 행동을 제안하고 승인을 위해 멈추는 에이전트가 감독 없이 실행하려는 에이전트보다 더 많은 작업을 완수합니다. 이것은 2026년 LLM 특성의 한계이지 UX 선호도가 아닙니다.',
@@ -3963,7 +4416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모델:** Qwen3-Coder 30B(주), GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B(2026년 5월 기준 신뢰할 수 있는 4가지 tool-caller). 이후 GLM-5.1/5.2, Kimi K2.6, DeepSeek V4가 차세대 오픈웨이트 tool-caller로 등장했습니다. 위 평가는 2026년 5월 모델 세트로 측정되었으며 이들 모델로 재검증되지 않았습니다.',
           '**평가 형태:** 2개 스택이 5가지 작업 모두에서 신뢰할 수 있고, 3개 스택은 각 1–2가지 작업에서 신뢰할 수 있으며, 1개 스택은 사용 불가입니다.',
           '**앱 간 확장 범위:** 신뢰할 수 있는 2개 스택은 MCP 서버(파일시스템, sqlite/데이터베이스, 브라우저)를 통해 에디터를 넘어 확장되어, 단일 앱 코딩 에이전트를 여러 도구에 걸쳐 읽고 판단하고 실행하는 local-first 다단계 에이전트로 바꿔줍니다.',
-          '**비용:** API 수수료 0원. 350W GPU 데스크톱에서 다단계 작업당 약 전기 비용 ~150–450원(Mac에서는 75원 미만).',
+          '**비용:** API 수수료는 0입니다. 추가 비용은 전기료뿐입니다. 미국 평균 주거용 요금 kWh당 18.17센트(EIA, 2026년 9월) 기준으로 350W 부하는 시간당 약 $0.06입니다.',
           '**효과적인 감독 패턴:** 읽기 도구는 자동 승인, 모든 쓰기/셸 도구는 수동 승인, 긴 세션 후 감사 로그 검토.',
         ],
       },
@@ -4052,18 +4505,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Cline + Ollama는 예측 가능한 감독 비용으로 모든 유형의 작업을 완수한 유일한 스택입니다.** 하나의 IDE(VS Code), 하나의 모델, 단계별 하나의 승인 게이트로 범위가 제한되어 있기 때문에 작동합니다.',
         items: [
-          '**무엇인가:** Cline은 VS Code를 자율 에이전트 표면으로 변환하는 VS Code 확장 프로그램입니다. 모델은 Plan 모드에서 계획을 제안하고, Act 모드에서 도구 표면(read_file, write_to_file, replace_in_file, execute_command, list_files, search_files)을 통해 실행하며, 도구가 허용 목록에 있지 않는 한 단계 사이에서 승인을 요청합니다.',
+          '**무엇인가:** Cline은 에디터를 에이전트 작업 공간으로 바꾸는 VS Code 확장 프로그램입니다. 모델은 Plan 모드에서 계획을 제안하고, Act 모드에서 읽기·검색·편집·명령 실행 도구로 실행하며, 도구가 허용 목록에 없으면 단계 사이에 승인을 요청합니다. 버전 4부터 확장 프로그램은 Cline SDK에서 동작하므로 도구 이름이 이전 가이드와 다릅니다(read_files, search_codebase, editor, apply_patch, run_commands).',
           '**왜 작동하는가:** 하네스에 주견이 있습니다. 도구 표면이 작고 안정적이며, 승인 흐름이 보입니다(각 단계가 수락하거나 거부하는 카드임). 모델은 전체 머신이 아닌 에디터만 봅니다. 마지막 동작이 항상 한 번의 클릭으로 되돌릴 수 있으므로 실패가 복구 가능합니다.',
           '**뛰어난 곳:** 다중 파일 리팩터링(단일 작업에서 12개 파일의 서비스 이름 변경), 탐색적 버그 디버깅("이 테스트가 불안정한 이유 찾기": Cline이 인접한 테스트 파일을 읽고, 의존성을 추적하고, 가설을 제안하고, 편집하고, 테스트를 실행함), 프로젝트 내에서 markdown 결과물을 생성하는 범위 제한적 리서치.',
-          '**어려움을 겪는 곳:** 외부 HTTP가 필요한 비코딩 작업(네이티브 브라우저 없음). 이메일 초안 트리아지는 MCP 서버나 셸 도구를 연결해야만 작동하며, 그 시점에는 더 작고 범위가 제한된 도구가 직접 할 수 있는 일을 위해 세 가지를 설정하고 있는 것입니다.',
+          '**어려움을 겪는 곳:** 웹사이트에 의존하는 비코딩 작업입니다. Cline은 웹 콘텐츠를 가져올 수 있지만, 로그인이 필요한 페이지나 메일 작업에는 MCP 서버나 브라우저 에이전트가 필요합니다. 그러면 더 작고 범위가 좁은 도구가 바로 할 일을 위해 여러 가지를 설정하게 됩니다.',
           '**감독 비용:** 작업당 약 5–12번 승인. 대부분은 읽기 도구(저렴하고 빠른 수락)입니다. 비용이 드는 것은 write_to_file과 execute_command입니다. 수동 승인이 필요하도록 설정하면 드문 잘못된 호출이 실행되기 전에 잡을 수 있습니다.',
-          '**토큰 비용:** 높음. 에이전트가 파일을 읽는 동안 전체 파일 내용이 대화로 스트리밍됩니다. 32K context의 Qwen3-Coder 30B로 12개 파일 리팩터링은 윈도우를 빠르게 소진합니다. 사소하지 않은 작업에는 128K context 모델(DeepSeek-V3, Llama 3.3 70B)로 전환하십시오. (DeepSeek는 이후 오픈 웨이트 신세대 모델인 DeepSeek-V4—Flash/Pro—를 출시했습니다. R1/V3는 계속 로컬에서 사용할 수 있습니다.)',
+          '**토큰 비용:** 높습니다. 에이전트가 파일을 읽을 때 전체 내용이 대화에 들어가므로 12개 파일 리팩터링은 32K 창을 금방 채웁니다. 32K는 설정값이지 모델의 한계가 아닙니다. Ollama 라이브러리에 따르면 Qwen3-Coder 30B는 최대 256K를 지원합니다. 간단하지 않은 작업에는 메모리가 허용하는 한 context 길이를 늘리십시오.',
           '자동 승인 목록을 포함한 더 자세한 Cline 설정은 [Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코딩 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local)를 참조하십시오.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '코딩 작업에는 Qwen3-Coder 30B (Q4_K_M, ~17 GB VRAM)로 Cline을 실행하십시오. 한 세션에서 6개 이상의 파일을 건드리는 작업에는 DeepSeek-V3 또는 다른 128K context 모델로 전환하십시오. Qwen3-Coder의 32K 윈도우는 에이전트가 완료하기 전에 가득 찹니다.',
+            text: '코딩 작업에는 Qwen3-Coder 30B(Q4_K_M)로 Cline을 실행하십시오. 6개가 넘는 파일을 건드리는 세션에서는 context 창을 늘리십시오. Ollama는 에이전트와 코딩 도구에 최소 64,000 토큰을 권장하며 OLLAMA_CONTEXT_LENGTH로 설정합니다. context가 커지면 메모리가 더 필요하므로 ollama ps로 확인하십시오.',
           },
         ],
       },
@@ -4073,12 +4526,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Continue.dev Agent 모드는 Cline이 과도할 때 올바른 선택입니다.** 동일한 IDE, 동일한 모델 클래스, 더 작은 표면: 더 적은 승인, 더 짧은 계획 범위, 더 낮은 토큰 소비.',
         items: [
+          '**프로젝트 상태:** Continue는 Cursor에 합류했으며, continuedev/continue 저장소는 이제 읽기 전용이고 더 이상 적극적으로 유지 관리되지 않습니다. 마지막 2.0.0 릴리스(2026년 6월 19일)는 Apache 2.0으로 계속 설치할 수 있지만 버그·보안 수정은 더 기대하기 어렵습니다. 새로 설치한다면 Cline으로 시작하십시오.',
           '**무엇인가:** Continue.dev는 주로 VS Code와 JetBrains용 자동 완성 및 채팅 확장 프로그램으로, tool 호출(파일 읽기/쓰기, 코드베이스 검색, 터미널 실행)과 다단계 계획 루프를 추가하는 Agent 모드가 있습니다. 에이전트는 Cline보다 더 제한적입니다. 더 적은 도구, 더 짧은 기본 계획 범위, 덜 공격적인 자율 동작.',
           '**왜 작동하는가:** Continue.dev의 대상 사용자는 자동 완성 사용자이므로 Agent 모드는 "작고, 빠르고, 보임"이라는 UX를 상속합니다. 각 편집은 모델이 파일을 건드리기 전에 diff 미리보기로 표시됩니다. 계획이 3–5단계를 거의 넘지 않으므로 토큰 소비가 적당하고 감사 기록이 짧습니다.',
           '**뛰어난 곳:** 1–2개 파일 작업, "이 코드베이스 영역 설명", "이 제약으로 이 함수 재작성", "이 메서드에 대한 테스트 추가". 에이전트가 전체 코드베이스를 대화로 끌어오지 않고 실행되므로 32K context 모델이 편안합니다.',
           '**어려움을 겪는 곳:** 5단계 이상의 계획. 8개 이상의 편집이 필요한 다중 파일 리팩터링은 2–3개 파일 후 멈추고 사용자에게 계속하도록 요청하는 경우가 있습니다. 이것은 버그가 아닙니다. 하네스가 계획 범위에 대해 보수적이지만, 동일한 작업에서 Cline보다 더 자주 감독함을 의미합니다.',
           '**감독 비용:** 작업당 약 4–8번 승인, diff 미리보기에 가중치(신호가 높고 빠른 수락).',
-          '**토큰 비용:** Continue.dev가 전체 파일을 스트리밍하는 대신 TF-IDF + 임베딩 인덱스를 사용해 관련 스니펫을 검색하기 때문에 Cline보다 현저히 낮습니다. 32K context 모델이 대부분의 작업을 편안하게 완수합니다.',
+          '**토큰 비용:** 계획이 짧고 대화에 들어가는 파일 내용이 적어 Cline보다 눈에 띄게 낮습니다. 32K context 모델로 대부분의 작업을 여유 있게 마칩니다.',
           'Cline 대신 Continue.dev Agent를 선택하는 경우: 작업이 2–3개 파일 내에 들어맞을 때, 토큰 예산이 타이트할 때, 이미 자동 완성을 위해 Continue.dev를 사용하고 있어 두 개 대신 하나의 도구를 원할 때.',
         ],
       },
@@ -4108,6 +4562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**OpenInterpreter는 감독 없이 방치하기엔 너무 쉽게 셸 명령을 실행합니다.** 감독받는 REPL로는 진정으로 유용합니다. 작업을 설명하면 Python이나 셸을 작성하고 실행되는 것을 관찰합니다. 자리를 비우면 진정으로 위험합니다.',
         items: [
+          '**이 테스트 이후:** Open Interpreter 저장소는 이제 OpenAI Codex에서 포크한 Rust 코딩 에이전트를 제공하며, 읽기 전용과 작업 공간 쓰기 샌드박스 모드가 있습니다. 위 평가는 이전의 Python 코드 실행 도구에 관한 것입니다. PromptQuorum은 새 에이전트를 테스트하지 않았습니다.',
           '**무엇인가:** OpenInterpreter는 모델이 사용자의 머신에서 코드(Python, 셸, JavaScript, R)를 작성하고 실행할 수 있게 하는 CLI입니다. 대화형 프롬프트는 기본적으로 각 블록을 실행하기 전에 확인을 요청합니다. 프레이밍은 "ChatGPT Code Interpreter, 로컬"입니다.',
           '**자율 에이전트로 실패하는 이유:** 보안 프롬프트가 블록별이며 모델은 정기적으로 무해해 보이지만 영구적인 상태 변경을 생성하는 셸 명령을 제안합니다(`rm` on deep paths, `pip install` into system Python, `git reset --hard`). 각 블록을 확인하는 것이 작업이 됩니다. 잘못된 블록을 승인하는 비용이 무제한이기 때문에 훑어볼 수 없습니다.',
           '**자동 확인 모드가 존재합니다.** 그리고 그것이 모든 공포 이야기가 나오는 곳입니다. 중요한 것이 있는 머신에서 자동 확인으로 OpenInterpreter를 실행하는 것은 권장하지 않습니다.',
@@ -4139,7 +4594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**CrewAI + Ollama:** 로컬 모델을 겨냥하기 가장 쉬운 멀티에이전트 프레임워크입니다. Ollama 및 LiteLLM 통합이 문서화되어 있고 성숙합니다. CrewAI의 2계층 설계가 중요합니다. "Crews"(스스로 다음 단계를 협상하는 자율 역할극 에이전트)는 MetaGPT와 동일한 핸드오프 상태 표류를 물려받습니다. "Flows"(개발자가 정의한 이벤트 기반 단계 시퀀스로, 에이전트를 타입이 지정된 노드로 사용)는 LangGraph처럼 동작하며, 모델이 아닌 개발자가 다음에 일어날 일을 결정하기 때문에 안정적입니다.',
           '**CrewAI 신뢰성:** 저희는 이를 직접 수치화할 만큼 충분히 큰 표본으로 테스트하지 않았습니다. CrewAI 사용자들의 온라인상 일화적 보고는 감독 없는 실행에서 상당한 신뢰성 격차가 있다는 데 몰려 있습니다 — 다른 곳에서 인용된 수치를 포함해 구체적인 퍼센트는 측정값이 아니라 참고용 방향성으로 받아들이십시오. 가장 흔한 무음 실패는 CrewAI 설정과 실제로 Ollama가 다운로드한 모델 이름 사이의 불일치입니다. Ollama 서버가 실행되지 않을 때 실패는 사전 경고 없이 첫 번째 tool 호출에서 드러납니다.',
-          '**AutoGen/AG2 + Ollama:** Ollama에 대한 네이티브 tool-calling은 Ollama 0.3.1부터 지원됩니다(`pip install pyautogen[ollama]`). OpenAI 호환 엔드포인트 경로는 AG2 0.28+ 및 Ollama 0.5.7+에서 사용할 수 있습니다. 설정은 저희의 비공식 테스트에서 CrewAI보다 더 신뢰할 수 있었습니다. 움직이는 부품이 적고 클라이언트 클래스가 하나뿐입니다(`api_type="ollama"`). 하지만 근본적인 멀티에이전트 대화 패턴(여러 턴에 걸쳐 계획을 논의하는 에이전트)은 몇 턴 후 MetaGPT와 동일한 페르소나 표류 한계에 부딪힙니다.',
+          '**AutoGen/AG2 + Ollama:** Ollama 네이티브 tool-calling은 클래식 `autogen` API에서 Ollama 0.3.1부터 지원되며, 이 API는 이제 AG2 Classic이라고 부릅니다(`pip install autogen[ollama]`, 유지보수 모드). AG2 v1.0(2026년 7월)은 `import ag2`를 쓰는 다른 API입니다. 저희의 비공식 테스트에서는 CrewAI보다 설정이 안정적이었습니다(구성 요소가 적고 클라이언트 클래스가 하나, `api_type="ollama"`). 그러나 멀티에이전트 대화 패턴은 몇 턴이 지나면 MetaGPT와 같은 역할 표류 한계에 부딪힙니다.',
           '**두 프레임워크가 실제로 성과를 내는 곳:** 고정된 수의 타입이 지정된 단계와 테스트 스위트를 갖춘 결정론적 파이프라인입니다. 어느 단계에서든 깔끔하게 재시작되는 데이터 보강 작업, 세 가지 고정 tool을 갖춘 지원 티켓 라우터 등이 그 예입니다. 이는 LangGraph가 승리하는 것과 동일한 형태이며, 이유도 같습니다. 인간이 제어 흐름을 결정했고, 모델은 타입이 지정된 슬롯을 채우기만 합니다.',
           '**두 프레임워크가 MetaGPT처럼 실패하는 곳:** "크루에게 목표를 주고 에이전트들이 스스로 작업 분담을 결정하게 하라"는 식의 작업입니다. 핸드오프 상태, 즉 한 에이전트가 배운 것과 다음 에이전트에게 전달한 것은 어느 프레임워크가 감싸든 여전히 약한 고리입니다.',
           '**결론:** "최고의 로컬 멀티에이전트 오케스트레이션 프레임워크"가 타입이 지정된 단계를 가진 프로덕션 파이프라인용 프레임워크를 의미한다면, CrewAI Flows나 AutoGen/AG2는 LangGraph와 함께 합리적인 선택입니다. 워크플로가 스크립트화되면 세 가지 모두 동일한 신뢰성 한계로 수렴하므로, 점수를 매기는 대결이 아니라 팀의 Python 관례에 따라 선택하십시오. 개방형 작업을 스스로 분담하는 자율 에이전트를 의미한다면, 세 가지 중 어느 것도 아직 거기에 도달하지 못했습니다.',
@@ -4155,7 +4610,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**2026년 5월에 확인한 것:** 클래식 AutoGPT-local의 범용 OpenAI 호환 설정은 당시 당사 Ollama 빌드와 깔끔하게 맞지 않았고, 이전 세대 모델에 맞춰진 내부 계획 프롬프트는 저희가 테스트한 오픈 웨이트 모델에서 잘못 형성된 계획을 만들어냈습니다. 이는 저희 자체 실행에서 나온 범위가 제한된, 특정 시점의 결과이지 프로젝트의 현재 유지 관리 상태에 관한 주장이 아닙니다.',
           '**계획 루프 표류:** 시작된 실행에서 에이전트는 일반적으로 2–4분 내에 순환 tool 호출 패턴에 진입하였습니다. 동일한 파일을 다시 읽고, 동일한 검색을 다시 실행하고, 작업으로 수렴하지 않습니다. 이것은 범위가 제한되지 않은 자율 루프의 잘 알려진 실패 모드이며, 정확히 범위가 제한된 하네스(Cline, Continue.dev)가 설계상 피하는 것이고, 대형 호스팅 모델보다 흔히 더 작은 로컬 오픈 웨이트 모델에게 더 어려운 문제입니다.',
           '**평가:** 클래식 AutoGPT-local은 2026년 감독 없는 로컬 에이전트 작업에 적합하지 않습니다. 범위가 제한되지 않은 계획 루프 아키텍처가 위에서 다룬 Cline, Continue.dev 같은 범위 제한 하네스에 비해 더 약한 패턴이기 때문입니다. 이는 비교적이고 아키텍처적인 평가이지, AutoGPT 프로젝트 자체가 유지 관리되지 않거나 방치되었다는 주장이 아닙니다. 실제로는 그렇지 않습니다.',
-          '**현재 상황:** 프로젝트 전체는 매우 활발합니다(수백 개의 열린 이슈, 저희가 마지막으로 확인한 것과 같은 주에 들어오는 커밋들). 하지만 그 활동은 유료 호스팅 제품인 AutoGPT Platform에 집중되어 있으며, 여기서 평가한 클래식 CLI 에이전트에는 집중되어 있지 않습니다. 클래식과 Platform의 구분, MIT/Polyform 라이선스 차이, 그리고 그래도 실험해보고 싶다면 클래식 AutoGPT를 Ollama로 연결하는 방법은 저희의 전체 [AutoGPT 리뷰 2026](/ko/power-local-llm/autogpt-local-review)을 참고하십시오.',
+          '**현재 상황:** 프로젝트 전체는 매우 활발하지만(최신 플랫폼 릴리스 v0.12.3은 2026년 12월 9일), 활동은 호스팅형 AutoGPT Platform에 집중되어 있고 여기서 평가한 클래식 CLI 에이전트가 아닙니다. 클래식과 Platform의 구분, MIT/Polyform 라이선스 차이, 클래식 AutoGPT를 Ollama에 연결하는 방법은 [AutoGPT 리뷰 2026](/ko/power-local-llm/autogpt-local-review)을 참고하십시오.',
+        ],
+      },
+      guardrails: {
+        id: 'guardrails',
+        title: '여러 단계의 로컬 에이전트 작업을 더 안정적으로 만드는 방법',
+        content:
+          '**오류는 누적됩니다. 각 단계의 성공률이 95%이고 실패가 서로 독립이라면 5단계 작업은 약 77%, 10단계는 약 60%만 끝까지 성공합니다.** 긴 프롬프트보다 짧은 작업과 엄격한 확인이 더 효과적입니다.',
+        items: [
+          '**context 길이를 직접 정하십시오.** Ollama의 기본값은 VRAM에 따라 정해집니다. 24 GiB 미만은 4K, 24~48 GiB는 32K, 48 GiB 이상은 256K입니다. 에이전트와 코딩 도구에는 최소 64,000 토큰을 권장합니다.',
+          '**반복을 제한하십시오.** 같은 도구가 같은 인수로 세 번 연속 호출되면 실행을 중단하십시오.',
+          '**주장이 아니라 결과를 확인하십시오.** git diff를 읽거나 테스트를 실행하십시오. 에이전트는 아무것도 바꾸지 않고도 성공했다고 보고할 수 있습니다.',
+          '**도구 인수를 검증하십시오.** 스키마에 맞지 않는 호출은 거부하고 오류를 모델에 돌려주십시오.',
+          '**긴 작업은 나누십시오.** 하위 작업마다 commit하면 잘못된 단계는 revert 한 번으로 되돌릴 수 있습니다.',
+          '모델 선택은 [tool calling에 좋은 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026)을 참고하십시오.',
         ],
       },
       demosVsReality: {
@@ -4214,8 +4683,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**대부분의 사람들은 Cline + Ollama를 설치하고 더 이상 읽지 말아야 합니다.** 아래 결정 트리는 다른 스택이 올바른 선택인 경우를 다룹니다.',
         columns: ['상황', '선택'],
         rows: [
-          { '상황': 'VS Code에서 코딩 유형 작업(리팩터링, 디버깅, 다중 파일 편집)을 위한 로컬 에이전트가 필요함', '선택': 'Qwen3-Coder 30B(또는 128K context에 DeepSeek-V3)와 함께 Cline + Ollama' },
-          { '상황': '자동 완성에 이미 Continue.dev를 사용하고 있고 소규모 작업을 위한 더 가벼운 에이전트를 원함', '선택': '동일한 설치에서 Continue.dev Agent 모드' },
+          { '상황': 'VS Code에서 코딩 유형 작업(리팩터링, 디버깅, 다중 파일 편집)을 위한 로컬 에이전트가 필요함', '선택': 'Qwen3-Coder 30B와 64K 이상의 context 창을 사용하는 Cline + Ollama' },
+          { '상황': '자동 완성에 이미 Continue.dev를 사용하고 있고 소규모 작업을 위한 더 가벼운 에이전트를 원함', '선택': '동일한 설치에서 Continue.dev Agent 모드 (유지 관리 종료)' },
           { '상황': '브라우저를 제어하고, 데이터베이스를 쿼리하고, 파일을 읽을 수 있는 에이전트가 필요함', '선택': 'MCP 서버(파일 시스템, sqlite, puppeteer)가 연결된 Cline + Ollama' },
           { '상황': '"코드 인터프리터" 로컬 REPL이 필요함: 코드 작성, 코드 실행, 반복', '선택': 'OpenInterpreter, 단 감독 없이 방치하지 않기' },
           { '상황': '결정론적 도구가 있는 프로덕션 워크플로가 있고 오케스트레이션이 필요함', '선택': '그래프에 대한 실제 테스트 스위트와 함께 LangGraph + Ollama' },
@@ -4226,17 +4695,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/autonomous-local-agents-actually-work-decision-flow-en.svg',
         imageCaption: '로컬 AI 에이전트 스택 선택을 위한 의사 결정 흐름: 다중 파일 코딩에는 Cline + Ollama, 가벼운 작업에는 Continue.dev Agent, 스크립트화된 프로덕션 파이프라인에는 LangGraph/CrewAI Flows/AutoGen-AG2, 완전 무감독 자율성에는 아직 지원 스택 없음.',
       },
+      whatChanged: {
+        id: 'what-changed',
+        title: '테스트 이후 달라진 점: 릴리스와 프로젝트 상태',
+        content:
+          '**위에서 테스트한 도구 가운데 여러 개가 2026년 5월 테스트 이후 크게 달라졌으며, 어떤 평가도 다시 실행하지 않았습니다.** 설치하기 전에 현재 상태를 확인하십시오.',
+        columns: ['프로젝트', '달라진 점', '의미'],
+        rows: [
+          { '프로젝트': 'Cline', '달라진 점': '확장 프로그램을 Cline SDK 기반으로 재구축(버전 4); v4.1.28은 2026년 11월 26일', '의미': '도구 이름이 이전 가이드와 다름' },
+          { '프로젝트': 'Continue.dev', '달라진 점': 'Cursor에 합류; 저장소 읽기 전용; 마지막 릴리스 2.0.0(2026년 6월 19일)', '의미': '설치는 가능하나 추가 수정 없음' },
+          { '프로젝트': 'OpenInterpreter', '달라진 점': '저장소가 이제 OpenAI Codex에서 포크한 Rust 코딩 에이전트를 제공', '의미': '테스트한 Python 도구가 아님' },
+          { '프로젝트': 'AG2', '달라진 점': 'v1.0(2026년 7월 27일)에서 클래식 autogen API를 AG2 Classic으로 이전(유지보수)', '의미': '튜토리얼이 쓰는 패키지 확인' },
+          { '프로젝트': 'Microsoft AutoGen', '달라진 점': '저장소 보관 처리; Microsoft는 신규 사용자에게 Agent Framework를 안내', '의미': '새 작업에는 사용하지 않기' },
+          { '프로젝트': 'MetaGPT', '달라진 점': '마지막 릴리스 v0.8.1(2024년 4월); 마지막 push는 2026년 1월', '의미': '3개월 넘게 조용함' },
+          { '프로젝트': 'LangGraph, CrewAI', '달라진 점': '둘 다 2026년 12월에 릴리스 공개', '의미': '활발히 개발 중' },
+        ],
+        items: [
+          '**그 밖의 또는 더 새로운 로컬 에이전트 프레임워크**로는 Microsoft Agent Framework(Python·.NET, Ollama 클라이언트 제공), smolagents(코드를 작성해 행동하는 에이전트), Pydantic AI(타입 지정 출력), AgentScope(샌드박스 지원), Stanford의 OpenJarvis(기기 내 개인 에이전트)가 있습니다. PromptQuorum은 이들을 테스트하지 않았습니다.',
+        ],
+      },
       outlook: {
         id: 'outlook',
         title: '2027년이 가져올 것들',
         content:
           '**장기 계획이 점진적으로 개선될 것입니다. 실제 작업에서의 무감독 자율성은 올해 실현되지 않을 것입니다.** 두 가지 구체적인 예측을 신중하게 제시합니다.',
         items: [
-          '**Tool 호출 신뢰성이 계속 증가할 것입니다.** Llama 3 → Llama 3.3, Qwen3 → Qwen3, Gemma 3 → Gemma 4 점프의 트렌드는 모두 같은 방향을 가리킵니다. Tool-calling 훈련은 가장 저렴하고 가장 영향력 있는 사후 훈련 단계입니다. 7B 클래스 모델은 2026년 말/2027년 초에 신뢰할 수 있는 tool-caller가 될 가능성이 높아 에이전트의 하드웨어 장벽을 크게 낮출 것입니다.',
+          '**Tool 호출 신뢰성은 계속 높아질 것입니다.** Llama 3에서 Llama 3.3, Qwen2.5에서 Qwen3, Gemma 3에서 Gemma 4로의 발전은 같은 방향을 가리킵니다. tool-calling 훈련은 가장 저렴하고 효과가 큰 사후 훈련 단계입니다. 2027년 중에는 7B급 모델도 도구를 안정적으로 호출해 에이전트에 필요한 하드웨어 기준이 크게 낮아질 것으로 예상합니다.',
           '**계획 범위가 늘어날 것입니다.** 현재 ~5단계의 신뢰할 수 있는 범위가 표류 문제 없이 8–10단계에 도달할 가능성이 높습니다. 이것은 Cline 스타일의 범위가 제한된 에이전트를 더 낫게 만들지만, AutoGPT 스타일의 범위가 제한되지 않은 에이전트를 작동하게 만들지는 않습니다.',
           '**멀티에이전트 시스템은 큰 돌파구를 갖지 못할 것입니다.** 구조적 문제(핸드오프 상태, 페르소나 표류, 중복 작업)는 모델 크기 문제가 아닙니다. 더 긴 스크래치패드를 가진 단일 에이전트 하네스가 멀티에이전트 역할극을 계속 능가할 것입니다.',
           '**"감독받는 어시스턴트" 모델이 승리합니다.** 2027년에 작업을 제공하는 에이전트는 Cline 2.0처럼 보일 것입니다. 더 나은 도구 표면, 더 부드러운 승인, 더 긴 계획 범위이며, AutoGPT의 성공적인 재출시가 아닙니다.',
-          '**정직한 경고:** 이 예측 중 하나가 틀릴 수 있습니다. 기술이 2026년 3분기의 모델 릴리스가 감독 비용 방정식을 바꿀 수 있을 만큼 충분히 빠르게 발전합니다. 2026년 11월에 이 기사를 다시 평가하십시오.',
+          '**솔직한 단서:** 이 예측은 틀릴 수 있습니다. 2026년 5월 테스트 이후 공개된 오픈 웨이트 모델이 감독 비용의 계산을 바꿀 수 있으며, 여기의 평가는 해당 모델로 다시 실행하지 않았습니다.',
         ],
       },
       commonMistakes: {
@@ -4245,7 +4733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**실수 1: 자율성 최적화.** "감독 없이 얼마나 오래 실행할 수 있나?"는 잘못된 지표입니다. "작업을 완수하기 위한 승인 횟수?"가 올바릅니다. 자율성 벤치마크로 스택을 선택하면 AutoGPT가 됩니다. 감독 비용으로 선택하면 Cline이 됩니다.',
           '**실수 2: tool-calling 작업에 소형 모델 사용.** 7B 이하(예: Gemma 3 2B) 및 tool-calling fine-tuning 없는 대부분의 7B–13B 범용 모델은 잘못 형성된 tool 호출을 실행합니다. Qwen3-Coder 30B, GLM-4.7 32B, Gemma 4 27B, Llama 3.3 70B를 사용하고 하네스와 싸우는 것을 멈추십시오.',
-          '**실수 3: 다중 파일 작업에 32K context 사용.** Cline이 전체 파일 내용을 대화로 스트리밍합니다. 8개 파일 작업이 추론 전에 32K 토큰을 소진할 수 있습니다. 사소하지 않은 다중 파일 작업에는 128K context 모델(DeepSeek-V3, Llama 3.3 70B)을 사용하십시오.',
+          '**실수 3: 여러 파일 작업에 작은 context 창 사용.** Cline은 전체 파일 내용을 대화에 넣기 때문에 8개 파일 작업은 추론 전에 32K 토큰을 넘길 수 있습니다. context 길이를 늘리고(Ollama는 에이전트에 최소 64,000 토큰 권장) 모델이 여전히 GPU 메모리에 들어가는지 ollama ps로 확인하십시오.',
           '**실수 4: 모든 것을 자동으로 승인.** "모두 승인" 스위치는 "에이전트가 내 파일을 삭제했다"로 이어지는 진입로입니다. 읽기 도구만 자동 승인하고, 쓰기와 셸에는 수동 승인을 요구하십시오.',
           '**실수 5: 에이전트에서 프로덕션 데이터베이스 쓰기.** 기본적으로 읽기 전용 역할을 실행하십시오. 별도의 쓰기 역할은 명시적으로 필요한 작업 기간 동안만 존재합니다. 잘못된 쓰기의 비용은 무제한입니다.',
           '**실수 6: Cline을 먼저 시도하기 전에 맞춤형 LangGraph 오케스트레이터 구축.** "맞춤형 에이전트가 필요하다"는 사용 사례의 90%는 Cline + 몇 가지 MCP 서버가 올바른 답변일 만큼 충분히 범위가 제한됩니다. 워크플로 형태가 기존 하네스와 진정으로 호환되지 않을 때만 맞춤형을 구축하십시오.',
@@ -4259,12 +4747,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Cline GitHub 리포지터리](https://github.com/cline/cline) — 자율 코딩 에이전트, 도구 표면 문서, 자동 승인 설정.',
           '[Continue.dev 문서](https://docs.continue.dev/) — agent 모드, 코드베이스 인덱싱, 제공자 설정.',
-          '[LangGraph 문서](https://langchain-ai.github.io/langgraph/) — 오케스트레이션 라이브러리, 상태 머신 시맨틱, 인간-루프 중단.',
-          '[OpenInterpreter GitHub 리포지터리](https://github.com/OpenInterpreter/open-interpreter) — 코드 실행 에이전트, 보안 모드, 로컬 모델 통합.',
-          '[MetaGPT GitHub 리포지터리](https://github.com/geekan/MetaGPT) — 멀티에이전트 프레임워크, 역할 정의, 로컬 제공자 설정.',
+          '[LangGraph 문서](https://docs.langchain.com/oss/python/langgraph/overview) — 오케스트레이션 라이브러리, 상태 머신 시맨틱, 인간-루프 중단.',
+          '[OpenInterpreter GitHub 리포지터리](https://github.com/openinterpreter/openinterpreter) — 코드 실행 에이전트, 보안 모드, 로컬 모델 통합.',
+          '[MetaGPT GitHub 리포지터리](https://github.com/FoundationAgents/MetaGPT) — 멀티에이전트 프레임워크, 역할 정의, 로컬 제공자 설정.',
           '[CrewAI 문서](https://docs.crewai.com/) — Crews 대 Flows 아키텍처, 로컬 Ollama/LiteLLM 통합.',
           '[AG2(AutoGen) Ollama 가이드](https://docs.ag2.ai/latest/docs/user-guide/models/ollama/) — 네이티브 tool-calling, 로컬 모델용 OpenAI 호환 엔드포인트 설정.',
           '[Ollama 모델 라이브러리](https://ollama.com/library) — 사용 가능한 로컬 모델, tool-calling 지원 표시, 양자화 옵션.',
+          '[Continue 저장소](https://github.com/continuedev/continue)와 [continue.dev](https://continue.dev) — 읽기 전용 안내, 마지막 2.0.0 릴리스, Cursor 합류.',
+          '[AutoGen 저장소](https://github.com/microsoft/autogen) — 보관 안내; [AG2 릴리스](https://github.com/ag2ai/ag2/releases) — v1.0과 AG2 Classic 분리.',
+          '[Microsoft Agent Framework: Ollama](https://learn.microsoft.com/en-us/agent-framework/agents/providers/ollama) — 로컬 모델 지원.',
+          '[Ollama context 길이](https://docs.ollama.com/context-length) — VRAM별 기본값과 64,000 토큰 권장.',
+          '[EIA Electric Power Monthly, 표 5.6.a](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 미국 평균 주거용 전기 요금, 2026년 9월.',
         ],
       },
       faq: {
@@ -4273,7 +4766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Cline이 "hit repeated tool call failures, try guiding it with a new prompt"라고 표시하면 무슨 뜻입니까?',
-            a: '이 문서가 측정하는 순환 도구 호출 패턴에 대한 Cline 자체의 안전장치입니다. 에이전트가 도구를 호출했지만 사용할 수 없는 결과를 받았고, 동일한(또는 동등한) 호출을 충분히 여러 번 반복하여 Cline이 조용히 계속 반복하는 대신 멈추고 사람의 입력을 요청한 상태입니다. 버그가 아니라 승인 게이트가 설계대로 작동하는 것입니다. 해결하려면 Cline에게 더 좁은 범위의 다음 지시를 내리십시오(원래의 광범위한 작업을 반복하는 대신 정확한 파일이나 함수 이름을 지정하십시오). 또는 로컬 모델에 남은 컨텍스트 윈도우가 충분한지 확인하십시오(32K 컨텍스트 모델은 전체 파일을 스트리밍할 때 작업 도중 공간이 부족해질 수 있습니다 — 다중 파일 작업에는 DeepSeek-V3와 같은 128K 컨텍스트 모델로 전환하십시오). 동일한 파일에서 반복적으로 발생하면 모델이 존재하지 않는 경로나 심볼을 환각하고 있을 수 있습니다 — 다시 프롬프트하기 전에 직접 파일을 열어 확인하십시오.',
+            a: '이 문서가 측정하는 순환 도구 호출 패턴에 대한 Cline 자체의 안전장치입니다. 에이전트가 도구를 호출했지만 사용할 수 없는 결과를 받았고, 동일한(또는 동등한) 호출을 충분히 여러 번 반복하여 Cline이 조용히 계속 반복하는 대신 멈추고 사람의 입력을 요청한 상태입니다. 버그가 아니라 승인 게이트가 설계대로 작동하는 것입니다. 해결하려면 Cline에게 더 좁은 범위의 다음 지시를 내리십시오(원래의 광범위한 작업을 반복하는 대신 정확한 파일이나 함수 이름을 지정하십시오). 또는 로컬 모델에 남은 컨텍스트 윈도우가 충분한지 확인하십시오(32K 컨텍스트 모델은 전체 파일을 스트리밍할 때 작업 도중 공간이 부족해질 수 있습니다 — 여러 파일 작업에는 context 길이를 늘리십시오(최소 64,000 토큰)). 동일한 파일에서 반복적으로 발생하면 모델이 존재하지 않는 경로나 심볼을 환각하고 있을 수 있습니다 — 다시 프롬프트하기 전에 직접 파일을 열어 확인하십시오.',
           },
           {
             q: '2026년에 자율 AI 에이전트가 실제로 유용합니까?',
@@ -4285,7 +4778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '2026년 실제 작업을 위해 가장 신뢰할 수 있는 에이전트 스택은 무엇입니까?',
-            a: 'Cline + Ollama는 코딩 유형 작업(리팩터링, 디버깅, 다중 파일 작업)의 기본 선택입니다. 일상 작업에는 Qwen3-Coder 30B, 128K context가 필요할 때는 DeepSeek-V3 / Llama 3.3 70B와 결합하십시오. Continue.dev Agent 모드는 1–2개 파일 작업을 위한 더 가벼운 대안입니다. 두 스택 모두 범위가 제한되고, 잘 유지 관리되며, 명시적인 승인 게이트와 함께 에디터 내에서 실행됩니다.',
+            a: 'Cline + Ollama는 코딩 유형 작업(리팩터링, 디버깅, 다중 파일 작업)의 기본 선택입니다. 일상 작업에는 Qwen3-Coder 30B, 32K를 넘는 작업에는 context 창을 늘리거나 Llama 3.3 70B를 사용하십시오. Continue.dev Agent 모드는 1–2개 파일 작업을 위한 더 가벼운 대안입니다. 두 스택 모두 범위가 제한되고 명시적인 승인 게이트와 함께 에디터 안에서 실행됩니다. Continue.dev는 더 이상 유지 관리되지 않으므로(마지막 버전 2.0.0) 새로 설치할 때는 Cline을 권합니다.',
           },
           {
             q: '2026년 에이전트에는 실제로 얼마나 많은 감독이 필요합니까?',
@@ -4317,7 +4810,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '에이전트가 2027년에 크게 개선됩니까?',
-            a: 'Tool 호출 신뢰성이 계속 증가할 것입니다. 7B 클래스 모델이 2026년 말/2027년 초에 신뢰할 수 있는 tool-caller가 될 가능성이 높습니다. 계획 범위가 ~5단계의 신뢰할 수 있는 범위에서 8–10단계로 늘어날 것입니다. 멀티에이전트 시스템은 큰 돌파구를 갖지 못할 것입니다. 구조적 문제(핸드오프 상태, 페르소나 표류, 중복 작업)는 모델 크기 문제가 아닙니다. 실제 작업에서의 무감독 자율성은 2027년에도 가능성이 낮습니다. 더 나은 도구 표면과 더 부드러운 승인을 가진 "Cline 2.0"이 현실적인 경로입니다.',
+            a: 'Tool 호출 신뢰성이 계속 증가할 것입니다. 7B 클래스 모델이 2027년 중에 신뢰할 수 있는 tool-caller가 될 가능성이 높습니다. 계획 범위가 ~5단계의 신뢰할 수 있는 범위에서 8–10단계로 늘어날 것입니다. 멀티에이전트 시스템은 큰 돌파구를 갖지 못할 것입니다. 구조적 문제(핸드오프 상태, 페르소나 표류, 중복 작업)는 모델 크기 문제가 아닙니다. 실제 작업에서의 무감독 자율성은 2027년에도 가능성이 낮습니다. 더 나은 도구 표면과 더 부드러운 승인을 가진 "Cline 2.0"이 현실적인 경로입니다.',
+          },
+          {
+            q: 'AI 에이전트를 완전히 로컬에서 직접 호스팅해 실행할 수 있습니까?',
+            a: '가능합니다. 자신의 컴퓨터에서 Ollama로 제공하는 모델과 Cline(Apache-2.0) 같은 오픈 소스 도구를 쓰면 에이전트 루프가 로컬에서 실행됩니다. OLLAMA_NO_CLOUD=1로 Ollama의 클라우드 기능을 끌 수 있습니다. 다만 웹 가져오기, MCP 서버, 추가한 API 제공자는 여전히 데이터를 외부로 보낼 수 있으므로 활성화한 도구를 하나씩 확인하십시오.',
+          },
+          {
+            q: '로컬 에이전트는 메모리를 어떻게 다루며 어떻게 평가해야 합니까?',
+            a: '흔히 세 층을 씁니다. context 창, 작업 시작 시 에이전트가 읽는 프로젝트 파일, Mem0나 Letta 같은 별도 메모리 계층입니다. PromptQuorum은 이 계층들을 테스트하지 않았습니다. 자신의 작업으로 평가하십시오. 이전 세션의 결정을 기억하는지, 오래된 사실을 갱신하는지, 메모리가 있을 때와 없을 때 승인이 몇 번 필요한지 확인합니다.',
+          },
+          {
+            q: '로컬 에이전트가 생성한 코드를 안전하게 실행하려면 어떻게 합니까?',
+            a: '작업 공간만 마운트하고 비밀 정보 없이 기본적으로 네트워크를 차단한 일회용 컨테이너나 가상 머신에서 실행하십시오. microVM(예: Firecracker)이나 gVisor는 일반 컨테이너보다 격리가 강합니다. 에이전트가 의존성을 설치해야 하면 패키지 미러나 허용 목록만 열어 주십시오. 위험은 줄지만 없어지지는 않습니다.',
+          },
+          {
+            q: '로컬 AI 에이전트가 브라우저를 자동화할 수 있습니까?',
+            a: '부분적으로 가능합니다. Cline은 웹 페이지를 가져올 수 있습니다. 사이트를 클릭하고 양식을 작성하려면 [Nanobrowser](/ko/power-local-llm/nanobrowser-review)나 Browser Use 라이브러리 같은 브라우저 에이전트가 필요하며, 둘 다 위 테스트에는 포함되지 않았습니다. 웹 페이지에는 숨은 지시(프롬프트 인젝션)가 있을 수 있으므로 모든 제출을 직접 승인하고 은행·관리자 계정에는 사용하지 마십시오.',
           },
         ],
       },
@@ -4344,7 +4853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/autonomous-local-agents-actually-work',
       inLanguage: 'ko',
       datePublished: '2026-05-07',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
