@@ -34753,7 +34753,7 @@
     "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
     "excerpt": "faster-whisper review: the MIT-licensed CTranslate2-based Python library for fast local speech-to-text. History, install steps, real Python code, license, and when to use whisper.cpp instead.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34762,7 +34762,7 @@
     "title": "faster-whisper-Rezension: Lokale Spracherkennung mit CTranslate2-Beschleunigung",
     "excerpt": "faster-whisper-Rezension: die MIT-lizenzierte, CTranslate2-basierte Python-Bibliothek für schnelle lokale Spracherkennung. Geschichte, Installation, echter Python-Code, Lizenz und wann whisper.cpp die bessere Wahl ist.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34771,7 +34771,7 @@
     "title": "faster-whisper: avis — reconnaissance vocale locale accélérée par CTranslate2",
     "excerpt": "Avis faster-whisper : la bibliothèque Python sous licence MIT basée sur CTranslate2 pour une reconnaissance vocale locale rapide. Histoire, installation, vrai code Python, licence, et quand préférer whisper.cpp.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34780,7 +34780,7 @@
     "title": "faster-whisperレビュー:CTranslate2で高速化したローカル音声認識",
     "excerpt": "faster-whisperレビュー:CTranslate2ベースのMITライセンスPythonライブラリによる高速ローカル音声認識。歴史、インストール手順、実際のPythonコード、ライセンス、whisper.cppを選ぶべき場面を解説。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34789,7 +34789,7 @@
     "title": "faster-whisper评测:CTranslate2加速的本地语音识别",
     "excerpt": "faster-whisper评测:基于CTranslate2的MIT许可证Python库,用于快速本地语音识别。历史、安装步骤、真实Python代码、许可证,以及何时应选择whisper.cpp。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34798,7 +34798,7 @@
     "title": "faster-whisper: análisis — reconocimiento de voz local acelerado con CTranslate2",
     "excerpt": "Análisis de faster-whisper: la biblioteca Python con licencia MIT basada en CTranslate2 para reconocimiento de voz local rápido. Historia, instalación, código Python real, licencia y cuándo usar whisper.cpp.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34807,7 +34807,7 @@
     "title": "faster-whisper: análise — reconhecimento de voz local acelerado com CTranslate2",
     "excerpt": "Análise do faster-whisper: a biblioteca Python com licença MIT baseada em CTranslate2 para reconhecimento de voz local rápido. História, instalação, código Python real, licença e quando usar o whisper.cpp.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34816,7 +34816,7 @@
     "title": "مراجعة faster-whisper: تحويل كلام محلي مُسرَّع بـ CTranslate2",
     "excerpt": "مراجعة faster-whisper: مكتبة Python برخصة MIT مبنية على CTranslate2 لتحويل كلام محلي سريع. التاريخ، خطوات التثبيت، كود Python حقيقي، الرخصة، ومتى تختار whisper.cpp بدلًا منه.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34825,7 +34825,7 @@
     "title": "faster-whisper 리뷰: CTranslate2로 가속한 로컬 음성 인식",
     "excerpt": "faster-whisper 리뷰: CTranslate2 기반 MIT 라이선스 Python 라이브러리로 빠른 로컬 음성 인식을 구현합니다. 역사, 설치 단계, 실제 Python 코드, 라이선스, whisper.cpp를 선택해야 할 때를 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },

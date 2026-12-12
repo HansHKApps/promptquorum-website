@@ -9,8 +9,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-en.webp',
@@ -37,8 +37,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'faster-whisper vs whisper',
       'faster-whisper license',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisper is a free, MIT-licensed Python reimplementation of OpenAI\'s Whisper speech-to-text model, created by Guillaume Klein and maintained under SYSTRAN, that uses the CTranslate2 inference engine to run transcription roughly 4x faster than the original implementation while using less memory.** It supports NVIDIA GPUs (via CUDA, with float16 or int8 compute types) and CPUs (via int8 quantization), and includes a built-in Silero VAD (voice activity detection) filter to skip silence automatically. For a benchmark comparing it directly against whisper.cpp on real hardware, see PromptQuorum\'s [whisper.cpp vs faster-whisper comparison](/power-local-llm/local-whisper-stt-comparison).',
     quickAnswerTop: {
@@ -51,9 +51,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'MIT-licensed, free, no paid tier, no account required.',
           'Up to ~4x faster transcription than the original openai-whisper package, with lower memory use via int8 quantization.',
           'Latest stable release: v1.2.1 (October 31, 2025), per the project\'s GitHub releases page.',
+          'Last upstream update: the repository was last pushed to on November 25, 2026; the latest tagged release is v1.2.1 (October 31, 2025), per GitHub.',
           'Best fit: Python pipelines on NVIDIA GPUs or CPUs that want speed and low VRAM without leaving the Python ecosystem.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -92,6 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Supports NVIDIA CUDA GPUs (float16/int8) and CPU (int8) compute types.',
           'Built-in Silero VAD (voice activity detection) filter to automatically skip silent segments.',
           'Latest stable release: v1.2.1, published October 31, 2025.',
+          'Last upstream update: the repository was last pushed to on November 25, 2026; the latest tagged release is v1.2.1 (October 31, 2025), per GitHub.',
         ],
         callouts: [
           {
@@ -226,7 +228,7 @@ for segment in segments:
         ],
         items: [
           '**Python-free or cross-platform binary deployment.** faster-whisper is a Python library with a CTranslate2 native dependency — it is not designed to be a single, dependency-free binary the way whisper.cpp is. If you need to target a Raspberry Pi, an iOS app, or a WebAssembly page without a Python runtime, [whisper.cpp](/power-local-llm/whisper-cpp-review) is the better fit.',
-          '**Apple Silicon GPU acceleration.** faster-whisper\'s CTranslate2 backend supports CPU and NVIDIA CUDA, but has no Apple Metal GPU acceleration path — on a Mac, faster-whisper falls back to CPU-only inference. [PromptQuorum\'s benchmark](/power-local-llm/local-whisper-stt-comparison) found whisper.cpp with Metal acceleration meaningfully faster than faster-whisper on CPU-only on Apple Silicon.',
+          '**Apple Silicon GPU acceleration.** faster-whisper\'s CTranslate2 backend supports CPU and NVIDIA CUDA, and its own documentation lists only the devices `cpu`, `cuda` and `auto`. CTranslate2 4.9.0 (10 November 2026) added an experimental, opt-in Apple Metal backend (`device=\"mps\"`; `device=\"auto\"` still selects the CPU), but faster-whisper does not document it and PromptQuorum has not tested it — so on a Mac, plan on CPU-only inference. [PromptQuorum\'s benchmark](/power-local-llm/local-whisper-stt-comparison) found whisper.cpp with Metal acceleration meaningfully faster than faster-whisper on CPU-only on Apple Silicon.',
           '**Speaker diarization ("who said what").** faster-whisper transcribes what was said but does not natively separate or label different speakers in a multi-person recording. For diarization, pair its transcripts with a dedicated tool, or use [WhisperX](https://github.com/m-bain/whisperX), which layers diarization on top of Whisper transcripts.',
           '**Zero setup for non-technical users.** faster-whisper is a Python library aimed at developers building pipelines, not an end-user application with a graphical interface. Users who want a point-and-click transcription app should look at an application built on top of faster-whisper or whisper.cpp, or a hosted transcription service, instead.',
         ],
@@ -273,7 +275,7 @@ for segment in segments:
           },
           {
             q: 'Do I need a GPU to run faster-whisper?',
-            a: 'No. faster-whisper supports CPU inference via int8 quantization, though it runs fastest on an NVIDIA GPU with CUDA using float16 or int8_float16 compute types. It has no Apple Metal GPU acceleration path, so on a Mac it runs on CPU only.',
+            a: 'No. faster-whisper supports CPU inference via int8 quantization, though it runs fastest on an NVIDIA GPU with CUDA using float16 or int8_float16 compute types. On a Mac it runs on the CPU by default: faster-whisper documents only the `cpu`, `cuda` and `auto` devices, and the Apple Metal backend added in CTranslate2 4.9.0 (`device=\"mps\"`) is experimental and opt-in. PromptQuorum has not tested it.',
           },
           {
             q: 'How much faster is faster-whisper than the original OpenAI Whisper?',
@@ -299,7 +301,31 @@ for segment in segments:
             q: 'Who maintains faster-whisper today?',
             a: 'The project was created by Guillaume Klein in March 2023 and is now maintained under the SYSTRAN GitHub organization. Its latest stable release is v1.2.1, published October 31, 2025.',
           },
-          { q: "What is the latest version of faster-whisper?", a: "The latest release of faster-whisper on GitHub is 1.2.1, published on 31 October 2025, according to the [project Releases page](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) (checked 12 December 2026). PromptQuorum has not tested this version." },
+          { q: "What is the latest version of faster-whisper?", a: "The latest release of faster-whisper on GitHub is 1.2.1, published on 31 October 2025, according to the [project Releases page](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1). The [repository](https://github.com/SYSTRAN/faster-whisper) itself was last pushed to on 25 November 2026, after that release, so development continues between tagged versions. PromptQuorum has not tested this version." },
+          {
+            q: 'Which Whisper models can faster-whisper load by name?',
+            a: 'When you pass a name, faster-whisper downloads CTranslate2-converted models from the Hugging Face Hub: tiny, base, small, medium (each also as an English-only .en variant), large-v1, large-v2, large-v3, distil-large-v2, distil-large-v3, distil-large-v3.5 and large-v3-turbo (alias turbo). The list comes from the model table in the project\'s [utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py). Smaller sizes need less memory and run faster, and accuracy rises with size. You can convert your own fine-tuned Whisper model with ct2-transformers-converter.',
+          },
+          {
+            q: 'Which CUDA version does faster-whisper need?',
+            a: 'The project README lists cuBLAS for CUDA 12 and cuDNN 9 for CUDA 12 as the GPU requirements and states that the latest CTranslate2 versions support only CUDA 12 and cuDNN 9. For older setups it suggests pinning ctranslate2 to 4.4.0 (CUDA 12 with cuDNN 8) or 3.24.0 (CUDA 11 with cuDNN 8). Neither the faster-whisper README nor the [CTranslate2 installation guide](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md) mentions CUDA 13, and PromptQuorum has not tested it.',
+          },
+          {
+            q: 'Does faster-whisper run on Windows, macOS and AMD GPUs?',
+            a: 'faster-whisper is a pip package and its README names no operating-system restriction; CTranslate2 publishes wheels for Linux, Windows and macOS. Unlike openai-whisper it needs no separate FFmpeg install, because audio is decoded with the bundled PyAV library. NVIDIA GPU acceleration needs the CUDA 12 libraries described above, and on a Mac it runs on the CPU by default. CTranslate2 also offers ROCm Python wheels for AMD RDNA 2 and RDNA 3 GPUs on its [releases page](https://github.com/OpenNMT/CTranslate2/releases); faster-whisper does not document ROCm and PromptQuorum has not tested it.',
+          },
+          {
+            q: 'What is faster-whisper-xxl?',
+            a: 'Faster-Whisper-XXL is a standalone command-line build based on faster-whisper that the independent maintainer Purfview publishes in the [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) repository for people who do not want to install Python. It is a separate project, not part of the SYSTRAN/faster-whisper library, and its README says it ships tweaked defaults and experimental settings. PromptQuorum has not tested it.',
+          },
+          {
+            q: 'What do the faster-whisper README benchmarks actually show?',
+            a: 'For 13 minutes of audio with the large-v2 model on an NVIDIA RTX 3070 Ti 8 GB (CUDA 12.4, beam size 5, faster-whisper v1.1.0), the README reports: openai/whisper fp16 2 min 23 s, faster-whisper fp16 1 min 3 s, int8 59 s, and 17 s with batch_size=8 (6,090 MB VRAM); whisper.cpp with Flash Attention took 1 min 5 s. The \"up to 4x\" headline therefore sits between the single-stream gain (about 2.3x) and the batched gain (about 8.4x) in this table. The README also warns to compare at the same beam size, because openai/whisper defaults to 1 and faster-whisper to 5. These are developer-reported figures; PromptQuorum did not reproduce them.',
+          },
+          {
+            q: 'Does faster-whisper support Korean, Japanese and other languages?',
+            a: 'faster-whisper runs the multilingual Whisper models, so it is not limited to English. Pass a language code such as `language=\"ko\"` to `.transcribe()`; if you leave it unset, the language is detected from the first 30 seconds of audio, as the project\'s docstring states. The English-only .en models (for example base.en) are the exception. Accuracy per language is set by the Whisper model, not by faster-whisper, and PromptQuorum has not measured it.',
+          },
         ],
       },
       verdict: {
@@ -316,6 +342,9 @@ for segment in segments:
           '[faster-whisper releases](https://github.com/SYSTRAN/faster-whisper/releases) — version history, including v1.2.1 (October 31, 2025).',
           '[faster-whisper LICENSE](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) — MIT license text.',
           '[CTranslate2 on GitHub](https://github.com/OpenNMT/CTranslate2) — the inference engine faster-whisper is built on.',
+          '[CTranslate2 4.9.0 release notes](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — introduces the experimental Apple Metal backend (November 10, 2026).',
+          '[CTranslate2 hardware support](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — supported CPUs, NVIDIA GPUs, AMD ROCm and Apple Metal.',
+          '[faster-whisper README](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — requirements (Python, CUDA 12, cuDNN 9), benchmark tables and community integrations.',
           '[OpenAI Whisper announcement](https://openai.com/index/whisper/) — original 2022 release of the Whisper model.',
         ],
       },
@@ -340,7 +369,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/power-local-llm/faster-whisper-review',
       inLanguage: 'en',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -367,8 +396,8 @@ for segment in segments:
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-de.webp',
@@ -395,8 +424,8 @@ for segment in segments:
       'faster-whisper vs whisper',
       'faster-whisper lizenz',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisper ist eine kostenlose, MIT-lizenzierte Python-Neuimplementierung des Spracherkennungsmodells Whisper von OpenAI, entwickelt von Guillaume Klein und unter SYSTRAN gepflegt, die mit der Inferenz-Engine CTranslate2 Transkription rund viermal schneller ausführt als die ursprüngliche Implementierung, bei geringerem Speicherverbrauch.** Es unterstützt NVIDIA-GPUs (über CUDA, mit den Compute-Typen float16 oder int8) und CPUs (über int8-Quantisierung) und enthält einen eingebauten Silero-VAD-Filter (Sprachaktivitätserkennung), der Stille automatisch überspringt. Einen direkten Benchmark-Vergleich mit whisper.cpp auf echter Hardware finden Sie im [Whisper.cpp-vs-faster-whisper-Vergleich](/de/power-local-llm/local-whisper-stt-comparison) von PromptQuorum.',
     quickAnswerTop: {
@@ -409,9 +438,10 @@ for segment in segments:
           'MIT-lizenziert, kostenlos, keine kostenpflichtige Stufe, kein Konto erforderlich.',
           'Bis zu ~4x schnellere Transkription als das ursprüngliche openai-whisper-Paket, bei geringerem Speicherverbrauch durch int8-Quantisierung.',
           'Aktuelle stabile Version: v1.2.1 (31. Oktober 2025), laut der GitHub-Releases-Seite des Projekts.',
+          'Letztes Upstream-Update: Das Repository wurde zuletzt am 25. November 2026 aktualisiert; die neueste getaggte Version ist v1.2.1 (31. Oktober 2025), laut GitHub.',
           'Am besten geeignet für: Python-Pipelines auf NVIDIA-GPUs oder CPUs, die Geschwindigkeit und geringen VRAM-Verbrauch wollen, ohne das Python-Ökosystem zu verlassen.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -450,6 +480,7 @@ for segment in segments:
           'Unterstützt NVIDIA-CUDA-GPUs (float16/int8) und CPU (int8) als Compute-Typen.',
           'Eingebauter Silero-VAD-Filter (Sprachaktivitätserkennung), der stille Segmente automatisch überspringt.',
           'Aktuelle stabile Version: v1.2.1, veröffentlicht am 31. Oktober 2025.',
+          'Letztes Upstream-Update: Das Repository wurde zuletzt am 25. November 2026 aktualisiert; die neueste getaggte Version ist v1.2.1 (31. Oktober 2025), laut GitHub.',
         ],
         callouts: [
           {
@@ -584,7 +615,7 @@ for segment in segments:
         ],
         items: [
           '**Python-freie oder plattformübergreifende Binary-Bereitstellung.** faster-whisper ist eine Python-Bibliothek mit einer nativen CTranslate2-Abhängigkeit — es ist nicht als einzelnes, abhängigkeitsfreies Binary konzipiert, wie es whisper.cpp ist. Wenn Sie einen Raspberry Pi, eine iOS-App oder eine WebAssembly-Seite ohne Python-Laufzeitumgebung ansprechen müssen, ist [whisper.cpp](/de/power-local-llm/whisper-cpp-review) die bessere Wahl.',
-          '**Apple-Silicon-GPU-Beschleunigung.** Das CTranslate2-Backend von faster-whisper unterstützt CPU und NVIDIA CUDA, hat aber keinen Apple-Metal-GPU-Beschleunigungspfad — auf einem Mac fällt faster-whisper auf reine CPU-Inferenz zurück. [PromptQuorums Benchmark](/de/power-local-llm/local-whisper-stt-comparison) fand whisper.cpp mit Metal-Beschleunigung deutlich schneller als faster-whisper nur auf CPU auf Apple Silicon.',
+          '**Apple-Silicon-GPU-Beschleunigung.** Das CTranslate2-Backend von faster-whisper unterstützt CPU und NVIDIA CUDA, und die eigene Dokumentation nennt nur die Geräte `cpu`, `cuda` und `auto`. CTranslate2 4.9.0 (10. November 2026) hat ein experimentelles Apple-Metal-Backend ergänzt, das nur auf ausdrückliche Anforderung läuft (`device=\"mps\"`; `device=\"auto\"` wählt weiterhin die CPU). faster-whisper dokumentiert es jedoch nicht, und PromptQuorum hat es nicht getestet — rechnen Sie auf einem Mac daher mit reiner CPU-Inferenz. [PromptQuorums Benchmark](/de/power-local-llm/local-whisper-stt-comparison) fand whisper.cpp mit Metal-Beschleunigung deutlich schneller als faster-whisper nur auf CPU auf Apple Silicon.',
           '**Sprechertrennung ("wer hat was gesagt").** faster-whisper transkribiert, was gesagt wurde, trennt oder kennzeichnet aber nicht von sich aus verschiedene Sprecher in einer Aufnahme mit mehreren Personen. Für Sprechertrennung kombinieren Sie die Transkripte mit einem dedizierten Werkzeug oder verwenden Sie [WhisperX](https://github.com/m-bain/whisperX), das Sprechertrennung auf Whisper-Transkripte aufsetzt.',
           '**Null Einrichtungsaufwand für technisch weniger versierte Nutzer.** faster-whisper ist eine Python-Bibliothek für Entwickler, die Pipelines bauen, keine Endanwendung mit grafischer Oberfläche. Wer eine Point-and-Click-Transkriptions-App will, sollte stattdessen eine Anwendung auf Basis von faster-whisper oder whisper.cpp oder einen gehosteten Transkriptionsdienst in Betracht ziehen.',
         ],
@@ -631,7 +662,7 @@ for segment in segments:
           },
           {
             q: 'Brauche ich eine GPU, um faster-whisper auszuführen?',
-            a: 'Nein. faster-whisper unterstützt CPU-Inferenz über int8-Quantisierung, läuft aber am schnellsten auf einer NVIDIA-GPU mit CUDA unter Verwendung der Compute-Typen float16 oder int8_float16. Es hat keinen Apple-Metal-GPU-Beschleunigungspfad, läuft auf einem Mac also nur auf der CPU.',
+            a: 'Nein. faster-whisper unterstützt CPU-Inferenz über int8-Quantisierung, läuft aber am schnellsten auf einer NVIDIA-GPU mit CUDA unter Verwendung der Compute-Typen float16 oder int8_float16. Auf einem Mac läuft es standardmäßig auf der CPU: faster-whisper dokumentiert nur die Geräte `cpu`, `cuda` und `auto`, und das mit CTranslate2 4.9.0 ergänzte Apple-Metal-Backend (`device=\"mps\"`) ist experimentell und muss ausdrücklich gewählt werden. PromptQuorum hat es nicht getestet.',
           },
           {
             q: 'Wie viel schneller ist faster-whisper als das ursprüngliche OpenAI Whisper?',
@@ -657,7 +688,31 @@ for segment in segments:
             q: 'Wer pflegt faster-whisper heute?',
             a: 'Das Projekt wurde im März 2023 von Guillaume Klein entwickelt und wird heute unter der SYSTRAN-Organisation auf GitHub gepflegt. Die aktuelle stabile Version ist v1.2.1, veröffentlicht am 31. Oktober 2025.',
           },
-          { q: "Was ist die neueste Version von faster-whisper?", a: "Die neueste Version von faster-whisper auf GitHub ist 1.2.1, veröffentlicht am 31. Oktober 2025, laut der [Releases-Seite des Projekts](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Was ist die neueste Version von faster-whisper?", a: "Die neueste Version von faster-whisper auf GitHub ist 1.2.1, veröffentlicht am 31. Oktober 2025, laut der [Releases-Seite des Projekts](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1). Das [Repository](https://github.com/SYSTRAN/faster-whisper) selbst wurde zuletzt am 25. November 2026 aktualisiert, also nach diesem Release; die Entwicklung geht zwischen den getaggten Versionen weiter. PromptQuorum hat diese Version nicht getestet." },
+          {
+            q: 'Welche Whisper-Modelle kann faster-whisper per Namen laden?',
+            a: 'Wenn Sie einen Namen übergeben, lädt faster-whisper CTranslate2-konvertierte Modelle vom Hugging Face Hub herunter: tiny, base, small, medium (jeweils auch als rein englische .en-Variante), large-v1, large-v2, large-v3, distil-large-v2, distil-large-v3, distil-large-v3.5 sowie large-v3-turbo (Alias turbo). Die Liste stammt aus der Modelltabelle in der [utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py) des Projekts. Kleinere Größen brauchen weniger Speicher und laufen schneller, die Genauigkeit steigt mit der Größe. Ein eigenes feinabgestimmtes Whisper-Modell können Sie mit ct2-transformers-converter selbst umwandeln.',
+          },
+          {
+            q: 'Welche CUDA-Version braucht faster-whisper?',
+            a: 'Die README des Projekts nennt als GPU-Voraussetzung cuBLAS für CUDA 12 und cuDNN 9 für CUDA 12 und hält fest, dass die neuesten CTranslate2-Versionen nur CUDA 12 und cuDNN 9 unterstützen. Für ältere Setups empfiehlt sie, ctranslate2 auf 4.4.0 (CUDA 12 mit cuDNN 8) oder 3.24.0 (CUDA 11 mit cuDNN 8) festzulegen. Weder die README von faster-whisper noch die [CTranslate2-Installationsanleitung](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md) erwähnt CUDA 13, und PromptQuorum hat es nicht getestet.',
+          },
+          {
+            q: 'Läuft faster-whisper unter Windows, macOS und mit AMD-GPUs?',
+            a: 'faster-whisper ist ein pip-Paket, dessen README keine Betriebssystem-Einschränkung nennt; CTranslate2 veröffentlicht Wheels für Linux, Windows und macOS. Anders als openai-whisper braucht es kein separat installiertes FFmpeg, weil die Audiodaten mit der mitgelieferten Bibliothek PyAV dekodiert werden. Die Beschleunigung auf NVIDIA-GPUs setzt die oben genannten CUDA-12-Bibliotheken voraus, auf einem Mac läuft es standardmäßig auf der CPU. CTranslate2 bietet auf seiner [Releases-Seite](https://github.com/OpenNMT/CTranslate2/releases) außerdem ROCm-Python-Wheels für AMD-GPUs der Serien RDNA 2 und RDNA 3 an; faster-whisper dokumentiert ROCm nicht, und PromptQuorum hat es nicht getestet.',
+          },
+          {
+            q: 'Was ist faster-whisper-xxl?',
+            a: 'Faster-Whisper-XXL ist ein eigenständiges Kommandozeilenprogramm auf Basis von faster-whisper, das der unabhängige Entwickler Purfview im Repository [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) für Nutzer ohne Python-Installation veröffentlicht. Es ist ein separates Projekt und nicht Teil der Bibliothek SYSTRAN/faster-whisper; laut seiner README bringt es angepasste Standardwerte und experimentelle Einstellungen mit. PromptQuorum hat es nicht getestet.',
+          },
+          {
+            q: 'Was zeigen die Benchmarks in der README von faster-whisper tatsächlich?',
+            a: 'Für 13 Minuten Audio mit dem Modell large-v2 auf einer NVIDIA RTX 3070 Ti mit 8 GB (CUDA 12.4, Beam-Größe 5, faster-whisper v1.1.0) nennt die README: openai/whisper mit fp16 2 min 23 s, faster-whisper mit fp16 1 min 3 s, mit int8 59 s und mit batch_size=8 17 s (6.090 MB VRAM); whisper.cpp mit Flash Attention brauchte 1 min 5 s. Die Überschrift „bis zu 4x“ liegt damit zwischen dem Gewinn im Einzelmodus (etwa 2,3x) und dem Gewinn mit Batching (etwa 8,4x). Die README mahnt außerdem, mit gleicher Beam-Größe zu vergleichen, da openai/whisper standardmäßig 1 und faster-whisper 5 nutzt. Es sind Angaben des Projekts selbst; PromptQuorum hat sie nicht nachgemessen.',
+          },
+          {
+            q: 'Unterstützt faster-whisper Koreanisch, Japanisch und andere Sprachen?',
+            a: 'faster-whisper führt die mehrsprachigen Whisper-Modelle aus und ist nicht auf Englisch beschränkt. Übergeben Sie an `.transcribe()` einen Sprachcode wie `language=\"ko\"`; ohne Angabe wird die Sprache laut Docstring des Projekts in den ersten 30 Sekunden des Audios erkannt. Die rein englischen .en-Modelle (etwa base.en) sind die Ausnahme. Die Genauigkeit je Sprache bestimmt das Whisper-Modell, nicht faster-whisper, und PromptQuorum hat sie nicht gemessen.',
+          },
         ],
       },
       verdict: {
@@ -674,6 +729,9 @@ for segment in segments:
           '[faster-whisper-Releases](https://github.com/SYSTRAN/faster-whisper/releases) — Versionshistorie, einschließlich v1.2.1 (31. Oktober 2025).',
           '[faster-whisper-LIZENZ](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) — MIT-Lizenztext.',
           '[CTranslate2 auf GitHub](https://github.com/OpenNMT/CTranslate2) — die Inferenz-Engine, auf der faster-whisper aufbaut.',
+          '[CTranslate2 4.9.0 Release Notes](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — führt das experimentelle Apple-Metal-Backend ein (10. November 2026).',
+          '[CTranslate2 Hardware-Unterstützung](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — unterstützte CPUs, NVIDIA-GPUs, AMD ROCm und Apple Metal.',
+          '[faster-whisper README](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — Voraussetzungen (Python, CUDA 12, cuDNN 9), Benchmark-Tabellen und Community-Integrationen.',
           '[OpenAI-Whisper-Ankündigung](https://openai.com/index/whisper/) — ursprüngliche Veröffentlichung des Whisper-Modells 2022.',
         ],
       },
@@ -698,7 +756,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/de/power-local-llm/faster-whisper-review',
       inLanguage: 'de',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -725,8 +783,8 @@ for segment in segments:
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-fr.webp',
@@ -753,8 +811,8 @@ for segment in segments:
       'faster-whisper vs whisper',
       'licence faster-whisper',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisper est une réimplémentation gratuite, sous licence MIT, en Python, du modèle de reconnaissance vocale Whisper d\'OpenAI, créée par Guillaume Klein et maintenue sous SYSTRAN, qui utilise le moteur d\'inférence CTranslate2 pour transcrire environ 4 fois plus vite que l\'implémentation originale, avec une consommation mémoire réduite.** Elle prend en charge les GPU NVIDIA (via CUDA, avec les types de calcul float16 ou int8) et les CPU (via la quantification int8), et inclut un filtre VAD (détection d\'activité vocale) Silero intégré pour ignorer automatiquement les silences. Pour un comparatif chiffré face à whisper.cpp sur du matériel réel, voir le [comparatif whisper.cpp vs faster-whisper](/fr/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.',
     quickAnswerTop: {
@@ -767,9 +825,10 @@ for segment in segments:
           'Sous licence MIT, gratuit, aucune offre payante, aucun compte requis.',
           'Jusqu\'à ~4x plus rapide en transcription que le paquet openai-whisper d\'origine, avec une consommation mémoire réduite via la quantification int8.',
           'Dernière version stable : v1.2.1 (31 octobre 2025), selon la page des releases GitHub du projet.',
+          'Dernière mise à jour en amont : le dépôt a reçu son dernier push le 25 novembre 2026 ; la dernière version étiquetée est la v1.2.1 (31 octobre 2025), selon GitHub.',
           'Idéal pour : les pipelines Python sur GPU NVIDIA ou CPU qui veulent de la vitesse et peu de VRAM sans quitter l\'écosystème Python.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -808,6 +867,7 @@ for segment in segments:
           'Prend en charge les GPU NVIDIA CUDA (float16/int8) et le CPU (int8) comme types de calcul.',
           'Filtre VAD (détection d\'activité vocale) Silero intégré pour ignorer automatiquement les segments silencieux.',
           'Dernière version stable : v1.2.1, publiée le 31 octobre 2025.',
+          'Dernière mise à jour en amont : le dépôt a reçu son dernier push le 25 novembre 2026 ; la dernière version étiquetée est la v1.2.1 (31 octobre 2025), selon GitHub.',
         ],
         callouts: [
           {
@@ -942,7 +1002,7 @@ for segment in segments:
         ],
         items: [
           '**Déploiement sans Python ou en binaire multiplateforme.** faster-whisper est une bibliothèque Python avec une dépendance native CTranslate2 — elle n\'est pas conçue pour être un binaire unique et sans dépendance comme l\'est whisper.cpp. Si vous devez cibler un Raspberry Pi, une application iOS ou une page WebAssembly sans environnement Python, [whisper.cpp](/fr/power-local-llm/whisper-cpp-review) est mieux adapté.',
-          '**Accélération GPU sur Apple Silicon.** Le backend CTranslate2 de faster-whisper prend en charge le CPU et NVIDIA CUDA, mais n\'a aucun chemin d\'accélération GPU Apple Metal — sur un Mac, faster-whisper retombe sur une inférence CPU uniquement. [Le comparatif de PromptQuorum](/fr/power-local-llm/local-whisper-stt-comparison) a constaté que whisper.cpp avec accélération Metal est nettement plus rapide que faster-whisper en CPU seul sur Apple Silicon.',
+          '**Accélération GPU sur Apple Silicon.** Le backend CTranslate2 de faster-whisper prend en charge le CPU et NVIDIA CUDA, et sa propre documentation ne cite que les périphériques `cpu`, `cuda` et `auto`. CTranslate2 4.9.0 (10 novembre 2026) a ajouté un backend Apple Metal expérimental, à activer explicitement (`device=\"mps\"` ; `device=\"auto\"` choisit toujours le CPU), mais faster-whisper ne le documente pas et PromptQuorum ne l\'a pas testé — sur un Mac, comptez donc sur une inférence CPU uniquement. [Le comparatif de PromptQuorum](/fr/power-local-llm/local-whisper-stt-comparison) a constaté que whisper.cpp avec accélération Metal est nettement plus rapide que faster-whisper en CPU seul sur Apple Silicon.',
           '**Diarisation ("qui a dit quoi").** faster-whisper transcrit ce qui a été dit, mais ne sépare ni n\'étiquette nativement les différents locuteurs dans un enregistrement à plusieurs personnes. Pour la diarisation, combinez ses transcriptions avec un outil dédié, ou utilisez [WhisperX](https://github.com/m-bain/whisperX), qui superpose la diarisation aux transcriptions Whisper.',
           '**Zéro configuration pour les utilisateurs non techniques.** faster-whisper est une bibliothèque Python destinée aux développeurs qui construisent des pipelines, pas une application destinée à l\'utilisateur final avec une interface graphique. Ceux qui veulent une application de transcription en quelques clics devraient plutôt se tourner vers une application construite sur faster-whisper ou whisper.cpp, ou vers un service de transcription hébergé.',
         ],
@@ -989,7 +1049,7 @@ for segment in segments:
           },
           {
             q: 'Ai-je besoin d\'un GPU pour exécuter faster-whisper ?',
-            a: 'Non. faster-whisper prend en charge l\'inférence CPU via la quantification int8, mais tourne le plus vite sur un GPU NVIDIA avec CUDA en utilisant les types de calcul float16 ou int8_float16. Il n\'a aucun chemin d\'accélération GPU Apple Metal, donc sur un Mac il tourne uniquement sur CPU.',
+            a: 'Non. faster-whisper prend en charge l\'inférence CPU via la quantification int8, mais tourne le plus vite sur un GPU NVIDIA avec CUDA en utilisant les types de calcul float16 ou int8_float16. Sur un Mac, il tourne par défaut sur le CPU : faster-whisper ne documente que les périphériques `cpu`, `cuda` et `auto`, et le backend Apple Metal ajouté dans CTranslate2 4.9.0 (`device=\"mps\"`) est expérimental et à activer explicitement. PromptQuorum ne l\'a pas testé.',
           },
           {
             q: 'De combien faster-whisper est-il plus rapide que l\'OpenAI Whisper original ?',
@@ -1015,7 +1075,31 @@ for segment in segments:
             q: 'Qui maintient faster-whisper aujourd\'hui ?',
             a: 'Le projet a été créé par Guillaume Klein en mars 2023 et est aujourd\'hui maintenu sous l\'organisation SYSTRAN sur GitHub. Sa dernière version stable est la v1.2.1, publiée le 31 octobre 2025.',
           },
-          { q: "Quelle est la dernière version de faster-whisper ?", a: "La dernière version de faster-whisper sur GitHub est la 1.2.1, publiée le 31 octobre 2025, selon la [page des Releases du projet](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
+          { q: "Quelle est la dernière version de faster-whisper ?", a: "La dernière version de faster-whisper sur GitHub est la 1.2.1, publiée le 31 octobre 2025, selon la [page des Releases du projet](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1). Le [dépôt](https://github.com/SYSTRAN/faster-whisper) lui-même a reçu son dernier push le 25 novembre 2026, après cette version ; le développement se poursuit entre les versions étiquetées. PromptQuorum n'a pas testé cette version." },
+          {
+            q: 'Quels modèles Whisper faster-whisper peut-il charger par leur nom ?',
+            a: 'Lorsque vous passez un nom, faster-whisper télécharge des modèles convertis pour CTranslate2 depuis le Hugging Face Hub : tiny, base, small, medium (chacun aussi en variante .en réservée à l\'anglais), large-v1, large-v2, large-v3, distil-large-v2, distil-large-v3, distil-large-v3.5 et large-v3-turbo (alias turbo). La liste provient de la table des modèles du fichier [utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py) du projet. Les petites tailles demandent moins de mémoire et vont plus vite, la précision augmente avec la taille. Vous pouvez convertir votre propre modèle Whisper affiné avec ct2-transformers-converter.',
+          },
+          {
+            q: 'Quelle version de CUDA faut-il pour faster-whisper ?',
+            a: 'Le README du projet indique comme prérequis GPU cuBLAS pour CUDA 12 et cuDNN 9 pour CUDA 12, et précise que les dernières versions de CTranslate2 ne prennent en charge que CUDA 12 et cuDNN 9. Pour les anciennes installations, il suggère de figer ctranslate2 à la version 4.4.0 (CUDA 12 avec cuDNN 8) ou 3.24.0 (CUDA 11 avec cuDNN 8). Ni le README de faster-whisper ni le [guide d\'installation de CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md) ne mentionnent CUDA 13, et PromptQuorum ne l\'a pas testé.',
+          },
+          {
+            q: 'faster-whisper fonctionne-t-il sous Windows, macOS et avec les GPU AMD ?',
+            a: 'faster-whisper est un paquet pip dont le README ne mentionne aucune restriction de système d\'exploitation ; CTranslate2 publie des wheels pour Linux, Windows et macOS. Contrairement à openai-whisper, il n\'exige pas d\'installation séparée de FFmpeg, car l\'audio est décodé avec la bibliothèque PyAV fournie. L\'accélération sur GPU NVIDIA suppose les bibliothèques CUDA 12 décrites plus haut, et sur un Mac il tourne par défaut sur le CPU. CTranslate2 propose aussi, sur sa [page des releases](https://github.com/OpenNMT/CTranslate2/releases), des wheels Python ROCm pour les GPU AMD RDNA 2 et RDNA 3 ; faster-whisper ne documente pas ROCm et PromptQuorum ne l\'a pas testé.',
+          },
+          {
+            q: 'Qu\'est-ce que faster-whisper-xxl ?',
+            a: 'Faster-Whisper-XXL est un programme autonome en ligne de commande, basé sur faster-whisper, que le mainteneur indépendant Purfview publie dans le dépôt [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) pour les personnes qui ne veulent pas installer Python. C\'est un projet distinct, qui ne fait pas partie de la bibliothèque SYSTRAN/faster-whisper ; son README indique qu\'il embarque des valeurs par défaut modifiées et des réglages expérimentaux. PromptQuorum ne l\'a pas testé.',
+          },
+          {
+            q: 'Que montrent réellement les benchmarks du README de faster-whisper ?',
+            a: 'Pour 13 minutes d\'audio avec le modèle large-v2 sur une NVIDIA RTX 3070 Ti de 8 Go (CUDA 12.4, beam size 5, faster-whisper v1.1.0), le README indique : openai/whisper en fp16 2 min 23 s, faster-whisper en fp16 1 min 3 s, en int8 59 s, et 17 s avec batch_size=8 (6 090 Mo de VRAM) ; whisper.cpp avec Flash Attention a pris 1 min 5 s. Le titre « jusqu\'à 4x » se situe donc entre le gain en flux unique (environ 2,3x) et le gain avec batching (environ 8,4x). Le README recommande aussi de comparer avec la même beam size, car openai/whisper utilise 1 par défaut et faster-whisper 5. Ce sont des chiffres publiés par le projet ; PromptQuorum ne les a pas reproduits.',
+          },
+          {
+            q: 'faster-whisper prend-il en charge le coréen, le japonais et d\'autres langues ?',
+            a: 'faster-whisper exécute les modèles Whisper multilingues et n\'est donc pas limité à l\'anglais. Passez un code de langue comme `language=\"ko\"` à `.transcribe()` ; sans indication, la langue est détectée sur les 30 premières secondes de l\'audio, comme le précise la docstring du projet. Les modèles .en réservés à l\'anglais (par exemple base.en) font exception. La précision par langue dépend du modèle Whisper, pas de faster-whisper, et PromptQuorum ne l\'a pas mesurée.',
+          },
         ],
       },
       verdict: {
@@ -1032,6 +1116,9 @@ for segment in segments:
           '[Releases faster-whisper](https://github.com/SYSTRAN/faster-whisper/releases) — historique des versions, y compris v1.2.1 (31 octobre 2025).',
           '[LICENCE faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) — texte de la licence MIT.',
           '[CTranslate2 sur GitHub](https://github.com/OpenNMT/CTranslate2) — le moteur d\'inférence sur lequel faster-whisper est construit.',
+          '[Notes de version CTranslate2 4.9.0](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — introduit le backend Apple Metal expérimental (10 novembre 2026).',
+          '[Matériel pris en charge par CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — CPU, GPU NVIDIA, AMD ROCm et Apple Metal pris en charge.',
+          '[README de faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — prérequis (Python, CUDA 12, cuDNN 9), tableaux de benchmarks et intégrations communautaires.',
           '[Annonce OpenAI Whisper](https://openai.com/index/whisper/) — publication originale du modèle Whisper en 2022.',
         ],
       },
@@ -1056,7 +1143,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/fr/power-local-llm/faster-whisper-review',
       inLanguage: 'fr',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1083,8 +1170,8 @@ for segment in segments:
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-es.webp',
@@ -1111,8 +1198,8 @@ for segment in segments:
       'faster-whisper vs whisper',
       'licencia faster-whisper',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisper es una reimplementación gratuita en Python, con licencia MIT, del modelo de reconocimiento de voz Whisper de OpenAI, creada por Guillaume Klein y mantenida bajo SYSTRAN, que usa el motor de inferencia CTranslate2 para transcribir aproximadamente 4 veces más rápido que la implementación original, con menor consumo de memoria.** Es compatible con GPU NVIDIA (mediante CUDA, con tipos de cómputo float16 o int8) y CPU (mediante cuantización int8), e incluye un filtro VAD (detección de actividad de voz) Silero integrado que omite automáticamente los silencios. Para un comparativo directo frente a whisper.cpp con hardware real, consulta el [comparativo whisper.cpp vs faster-whisper](/es/power-local-llm/local-whisper-stt-comparison) de PromptQuorum.',
     quickAnswerTop: {
@@ -1125,9 +1212,10 @@ for segment in segments:
           'Con licencia MIT, gratuito, sin nivel de pago, sin cuenta requerida.',
           'Hasta ~4x más rápido en transcripción que el paquete openai-whisper original, con menor uso de memoria gracias a la cuantización int8.',
           'Última versión estable: v1.2.1 (31 de octubre de 2025), según la página de releases de GitHub del proyecto.',
+          'Última actualización upstream: el repositorio recibió su último push el 25 de noviembre de 2026; la última versión etiquetada es la v1.2.1 (31 de octubre de 2025), según GitHub.',
           'Ideal para: pipelines de Python en GPU NVIDIA o CPU que quieren velocidad y poco VRAM sin salir del ecosistema Python.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1166,6 +1254,7 @@ for segment in segments:
           'Compatible con GPU NVIDIA CUDA (float16/int8) y CPU (int8) como tipos de cómputo.',
           'Filtro VAD (detección de actividad de voz) Silero integrado que omite automáticamente los segmentos silenciosos.',
           'Última versión estable: v1.2.1, publicada el 31 de octubre de 2025.',
+          'Última actualización upstream: el repositorio recibió su último push el 25 de noviembre de 2026; la última versión etiquetada es la v1.2.1 (31 de octubre de 2025), según GitHub.',
         ],
         callouts: [
           {
@@ -1300,7 +1389,7 @@ for segment in segments:
         ],
         items: [
           '**Despliegue sin Python o en binario multiplataforma.** faster-whisper es una biblioteca de Python con una dependencia nativa de CTranslate2 — no está diseñada para ser un binario único y sin dependencias como whisper.cpp. Si necesitas apuntar a una Raspberry Pi, una app de iOS o una página WebAssembly sin entorno Python, [whisper.cpp](/es/power-local-llm/whisper-cpp-review) es la mejor opción.',
-          '**Aceleración por GPU en Apple Silicon.** El backend CTranslate2 de faster-whisper admite CPU y NVIDIA CUDA, pero no tiene ninguna ruta de aceleración por GPU Apple Metal — en un Mac, faster-whisper recurre a la inferencia solo en CPU. [El comparativo de PromptQuorum](/es/power-local-llm/local-whisper-stt-comparison) encontró que whisper.cpp con aceleración Metal es notablemente más rápido que faster-whisper solo en CPU en Apple Silicon.',
+          '**Aceleración por GPU en Apple Silicon.** El backend CTranslate2 de faster-whisper admite CPU y NVIDIA CUDA, y su propia documentación solo menciona los dispositivos `cpu`, `cuda` y `auto`. CTranslate2 4.9.0 (10 de noviembre de 2026) añadió un backend experimental de Apple Metal que hay que activar de forma explícita (`device=\"mps\"`; `device=\"auto\"` sigue eligiendo la CPU), pero faster-whisper no lo documenta y PromptQuorum no lo ha probado — en un Mac, cuenta con inferencia solo en CPU. [El comparativo de PromptQuorum](/es/power-local-llm/local-whisper-stt-comparison) encontró que whisper.cpp con aceleración Metal es notablemente más rápido que faster-whisper solo en CPU en Apple Silicon.',
           '**Diarización de hablantes ("quién dijo qué").** faster-whisper transcribe lo que se dijo, pero no separa ni etiqueta de forma nativa a distintos hablantes en una grabación con varias personas. Para diarización, combina sus transcripciones con una herramienta dedicada, o usa [WhisperX](https://github.com/m-bain/whisperX), que añade diarización sobre las transcripciones de Whisper.',
           '**Cero configuración para usuarios no técnicos.** faster-whisper es una biblioteca de Python pensada para desarrolladores que construyen pipelines, no una aplicación de usuario final con interfaz gráfica. Quien quiera una app de transcripción de un clic debería recurrir en su lugar a una aplicación construida sobre faster-whisper o whisper.cpp, o a un servicio de transcripción alojado.',
         ],
@@ -1347,7 +1436,7 @@ for segment in segments:
           },
           {
             q: '¿Necesito una GPU para ejecutar faster-whisper?',
-            a: 'No. faster-whisper admite inferencia en CPU mediante cuantización int8, aunque va más rápido en una GPU NVIDIA con CUDA usando los tipos de cómputo float16 o int8_float16. No tiene ninguna ruta de aceleración por GPU Apple Metal, así que en un Mac funciona solo en CPU.',
+            a: 'No. faster-whisper admite inferencia en CPU mediante cuantización int8, aunque va más rápido en una GPU NVIDIA con CUDA usando los tipos de cómputo float16 o int8_float16. En un Mac funciona por defecto en la CPU: faster-whisper documenta solo los dispositivos `cpu`, `cuda` y `auto`, y el backend de Apple Metal añadido en CTranslate2 4.9.0 (`device=\"mps\"`) es experimental y hay que activarlo de forma explícita. PromptQuorum no lo ha probado.',
           },
           {
             q: '¿Cuánto más rápido es faster-whisper que el OpenAI Whisper original?',
@@ -1373,7 +1462,31 @@ for segment in segments:
             q: '¿Quién mantiene faster-whisper hoy?',
             a: 'El proyecto fue creado por Guillaume Klein en marzo de 2023 y hoy se mantiene bajo la organización SYSTRAN en GitHub. Su última versión estable es la v1.2.1, publicada el 31 de octubre de 2025.',
           },
-          { q: "¿Cuál es la última versión de faster-whisper?", a: "La última versión de faster-whisper en GitHub es la 1.2.1, publicada el 31 de octubre de 2025, según la [página de Releases del proyecto](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
+          { q: "¿Cuál es la última versión de faster-whisper?", a: "La última versión de faster-whisper en GitHub es la 1.2.1, publicada el 31 de octubre de 2025, según la [página de Releases del proyecto](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1). El [repositorio](https://github.com/SYSTRAN/faster-whisper) recibió su último push el 25 de noviembre de 2026, después de esa versión; el desarrollo continúa entre las versiones etiquetadas. PromptQuorum no ha probado esta versión." },
+          {
+            q: '¿Qué modelos de Whisper puede cargar faster-whisper por nombre?',
+            a: 'Cuando le pasas un nombre, faster-whisper descarga modelos convertidos a CTranslate2 desde el Hugging Face Hub: tiny, base, small, medium (cada uno también en variante .en solo para inglés), large-v1, large-v2, large-v3, distil-large-v2, distil-large-v3, distil-large-v3.5 y large-v3-turbo (alias turbo). La lista sale de la tabla de modelos de [utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py) del proyecto. Los tamaños pequeños necesitan menos memoria y van más rápido, y la precisión sube con el tamaño. Puedes convertir tu propio modelo Whisper ajustado con ct2-transformers-converter.',
+          },
+          {
+            q: '¿Qué versión de CUDA necesita faster-whisper?',
+            a: 'El README del proyecto indica como requisito de GPU cuBLAS para CUDA 12 y cuDNN 9 para CUDA 12, y señala que las últimas versiones de CTranslate2 solo admiten CUDA 12 y cuDNN 9. Para instalaciones antiguas sugiere fijar ctranslate2 en la 4.4.0 (CUDA 12 con cuDNN 8) o en la 3.24.0 (CUDA 11 con cuDNN 8). Ni el README de faster-whisper ni la [guía de instalación de CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md) mencionan CUDA 13, y PromptQuorum no lo ha probado.',
+          },
+          {
+            q: '¿Funciona faster-whisper en Windows, macOS y con GPU de AMD?',
+            a: 'faster-whisper es un paquete de pip y su README no nombra ninguna restricción de sistema operativo; CTranslate2 publica wheels para Linux, Windows y macOS. A diferencia de openai-whisper, no necesita instalar FFmpeg aparte, porque el audio se decodifica con la biblioteca PyAV incluida. La aceleración en GPU NVIDIA requiere las bibliotecas CUDA 12 descritas arriba, y en un Mac funciona por defecto en la CPU. CTranslate2 también ofrece en su [página de releases](https://github.com/OpenNMT/CTranslate2/releases) wheels de Python con ROCm para GPU AMD RDNA 2 y RDNA 3; faster-whisper no documenta ROCm y PromptQuorum no lo ha probado.',
+          },
+          {
+            q: '¿Qué es faster-whisper-xxl?',
+            a: 'Faster-Whisper-XXL es un programa independiente de línea de comandos basado en faster-whisper que el mantenedor independiente Purfview publica en el repositorio [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) para quienes no quieren instalar Python. Es un proyecto aparte, no forma parte de la biblioteca SYSTRAN/faster-whisper, y su README indica que incluye valores por defecto modificados y ajustes experimentales. PromptQuorum no lo ha probado.',
+          },
+          {
+            q: '¿Qué muestran realmente los benchmarks del README de faster-whisper?',
+            a: 'Para 13 minutos de audio con el modelo large-v2 en una NVIDIA RTX 3070 Ti de 8 GB (CUDA 12.4, beam size 5, faster-whisper v1.1.0), el README indica: openai/whisper en fp16 2 min 23 s, faster-whisper en fp16 1 min 3 s, en int8 59 s y 17 s con batch_size=8 (6,090 MB de VRAM); whisper.cpp con Flash Attention tardó 1 min 5 s. El titular «hasta 4x» queda así entre la mejora de un solo flujo (unas 2.3x) y la mejora con batching (unas 8.4x). El README también advierte de comparar con el mismo beam size, porque openai/whisper usa 1 por defecto y faster-whisper 5. Son cifras publicadas por el propio proyecto; PromptQuorum no las ha reproducido.',
+          },
+          {
+            q: '¿Admite faster-whisper coreano, japonés y otros idiomas?',
+            a: 'faster-whisper ejecuta los modelos Whisper multilingües, así que no se limita al inglés. Pasa un código de idioma como `language=\"ko\"` a `.transcribe()`; si no lo indicas, el idioma se detecta en los primeros 30 segundos del audio, como señala la docstring del proyecto. Los modelos .en solo para inglés (por ejemplo base.en) son la excepción. La precisión por idioma depende del modelo Whisper, no de faster-whisper, y PromptQuorum no la ha medido.',
+          },
         ],
       },
       verdict: {
@@ -1390,6 +1503,9 @@ for segment in segments:
           '[Releases de faster-whisper](https://github.com/SYSTRAN/faster-whisper/releases) — historial de versiones, incluida la v1.2.1 (31 de octubre de 2025).',
           '[LICENCIA de faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) — texto de la licencia MIT.',
           '[CTranslate2 en GitHub](https://github.com/OpenNMT/CTranslate2) — el motor de inferencia sobre el que se construye faster-whisper.',
+          '[Notas de la versión 4.9.0 de CTranslate2](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — introduce el backend experimental de Apple Metal (10 de noviembre de 2026).',
+          '[Hardware compatible con CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — CPU, GPU NVIDIA, AMD ROCm y Apple Metal compatibles.',
+          '[README de faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — requisitos (Python, CUDA 12, cuDNN 9), tablas de benchmarks e integraciones de la comunidad.',
           '[Anuncio de OpenAI Whisper](https://openai.com/index/whisper/) — publicación original del modelo Whisper en 2022.',
         ],
       },
@@ -1414,7 +1530,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/es/power-local-llm/faster-whisper-review',
       inLanguage: 'es',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1441,8 +1557,8 @@ for segment in segments:
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-ja.webp',
@@ -1469,8 +1585,8 @@ for segment in segments:
       'faster-whisper vs whisper',
       'faster-whisper ライセンス',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisperは、Guillaume Klein氏が開発し、SYSTRANの下で保守されている、OpenAIの音声認識モデルWhisperの無料・MITライセンスのPython再実装で、推論エンジンCTranslate2を使用し、オリジナル実装よりも約4倍速く文字起こしを実行し、メモリ使用量も抑えています。** NVIDIA GPU(CUDA経由、float16またはint8の計算タイプ)とCPU(int8量子化経由)に対応し、無音区間を自動的にスキップする組み込みのSilero VAD(音声区間検出)フィルターを備えています。実際のハードウェアでwhisper.cppと直接比較したベンチマークは、PromptQuorumの[whisper.cpp対faster-whisper比較記事](/ja/power-local-llm/local-whisper-stt-comparison)をご覧ください。',
     quickAnswerTop: {
@@ -1483,9 +1599,10 @@ for segment in segments:
           'MITライセンス、無料、有料プランなし、アカウント不要。',
           'オリジナルのopenai-whisperパッケージと比べ最大約4倍高速な文字起こし、int8量子化によるメモリ使用量の削減。',
           '最新の安定版:v1.2.1(2025年10月31日)、プロジェクトのGitHubリリースページより。',
+          '最終アップストリーム更新：リポジトリの最終pushは2026年11月25日で、最新のタグ付きリリースはv1.2.1（2025年10月31日）です（GitHubによる）。',
           '最適な用途:Pythonエコシステムを離れずに速度と低VRAM使用量を求める、NVIDIA GPUまたはCPU上のPythonパイプライン。',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1524,6 +1641,7 @@ for segment in segments:
           'NVIDIA CUDA GPU(float16/int8)とCPU(int8)の計算タイプに対応。',
           '無音セグメントを自動的にスキップする組み込みのSilero VAD(音声区間検出)フィルター。',
           '最新の安定版:v1.2.1、2025年10月31日公開。',
+          '最終アップストリーム更新：リポジトリの最終pushは2026年11月25日で、最新のタグ付きリリースはv1.2.1（2025年10月31日）です（GitHubによる）。',
         ],
         callouts: [
           {
@@ -1658,7 +1776,7 @@ for segment in segments:
         ],
         items: [
           '**Python不要またはクロスプラットフォームのバイナリ展開。** faster-whisperはネイティブのCTranslate2依存関係を持つPythonライブラリであり、whisper.cppのような単一の依存関係のないバイナリとして設計されていません。Raspberry Pi、iOSアプリ、Python環境のないWebAssemblyページを対象とする必要がある場合は、[whisper.cpp](/ja/power-local-llm/whisper-cpp-review)の方が適しています。',
-          '**Apple SiliconのGPUアクセラレーション。** faster-whisperのCTranslate2バックエンドはCPUとNVIDIA CUDAに対応していますが、Apple MetalのGPUアクセラレーションパスはありません ー Macでは、faster-whisperはCPUのみの推論にフォールバックします。[PromptQuorumのベンチマーク](/ja/power-local-llm/local-whisper-stt-comparison)では、Apple SiliconにおいてMetalアクセラレーションを備えたwhisper.cppが、CPUのみのfaster-whisperよりも明らかに高速であることが判明しました。',
+          '**Apple SiliconのGPUアクセラレーション。** faster-whisperのCTranslate2バックエンドはCPUとNVIDIA CUDAに対応しており、公式ドキュメントに記載されているデバイスは`cpu`、`cuda`、`auto`のみです。CTranslate2 4.9.0（2026年11月10日）で実験的なApple Metalバックエンドが追加されましたが、明示的に指定した場合のみ有効で（`device="mps"`。`device="auto"`は引き続きCPUを選択します）、faster-whisperには記載がなく、PromptQuorumも検証していません。そのためMacではCPUのみの推論を前提にしてください。[PromptQuorumのベンチマーク](/ja/power-local-llm/local-whisper-stt-comparison)では、Apple SiliconにおいてMetalアクセラレーションを備えたwhisper.cppが、CPUのみのfaster-whisperよりも明らかに高速であることが判明しました。',
           '**話者分離(誰が何を言ったか)。** faster-whisperは発話内容を文字起こしするが、複数人の録音で異なる話者をネイティブに分離・ラベル付けすることはできない。話者分離には、専用ツールと文字起こし結果を組み合わせるか、Whisperの文字起こしに話者分離を追加する[WhisperX](https://github.com/m-bain/whisperX)を使用してください。',
           '**非技術者向けのゼロセットアップ。** faster-whisperはパイプラインを構築する開発者向けのPythonライブラリであり、グラフィカルインターフェースを備えたエンドユーザー向けアプリケーションではありません。ワンクリックの文字起こしアプリが欲しいユーザーは、faster-whisperやwhisper.cppを基にしたアプリケーション、またはホスト型の文字起こしサービスを検討すべきです。',
         ],
@@ -1705,7 +1823,7 @@ for segment in segments:
           },
           {
             q: 'faster-whisperの実行にGPUは必要ですか?',
-            a: 'いいえ。faster-whisperはint8量子化によりCPU推論に対応していますが、float16またはint8_float16の計算タイプを使うNVIDIA GPU上のCUDAで最も高速に動作します。Apple MetalのGPUアクセラレーションパスはないため、MacではCPUのみで動作します。',
+            a: 'いいえ。faster-whisperはint8量子化によりCPU推論に対応していますが、float16またはint8_float16の計算タイプを使うNVIDIA GPU上のCUDAで最も高速に動作します。Macでは標準でCPUで動作します。faster-whisperが記載しているデバイスは`cpu`、`cuda`、`auto`のみで、CTranslate2 4.9.0で追加されたApple Metalバックエンド（`device="mps"`）は実験的で、明示的な指定が必要です。PromptQuorumは検証していません。',
           },
           {
             q: 'faster-whisperはオリジナルのOpenAI Whisperよりどれくらい高速ですか?',
@@ -1731,7 +1849,31 @@ for segment in segments:
             q: 'faster-whisperは現在誰が保守していますか?',
             a: 'このプロジェクトは2023年3月にGuillaume Klein氏によって開発され、現在はGitHubのSYSTRAN組織で保守されています。最新の安定版はv1.2.1で、2025年10月31日に公開されました。',
           },
-          { q: "faster-whisperの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1)によれば、GitHub上のfaster-whisperの最新リリースは1.2.1で、2025年10月31日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: "faster-whisperの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1)によれば、GitHub上のfaster-whisperの最新リリースは1.2.1で、2025年10月31日に公開されています。[リポジトリ](https://github.com/SYSTRAN/faster-whisper)自体は、そのリリース後の2026年11月25日に最後にpushされており、タグ付きバージョンの間も開発は続いています。PromptQuorumはこのバージョンをテストしていません。" },
+          {
+            q: 'faster-whisperは名前を指定してどのWhisperモデルを読み込めますか？',
+            a: '名前を渡すと、faster-whisperはCTranslate2形式に変換済みのモデルをHugging Face Hubからダウンロードします。tiny、base、small、medium（いずれも英語専用の.enバリアントあり）、large-v1、large-v2、large-v3、distil-large-v2、distil-large-v3、distil-large-v3.5、large-v3-turbo（別名turbo）が使えます。一覧はプロジェクトの[utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py)にあるモデル表に基づいています。小さいサイズほどメモリ使用量が少なく高速で、サイズが大きいほど精度が上がります。独自にファインチューニングしたWhisperモデルは、ct2-transformers-converterで変換できます。',
+          },
+          {
+            q: 'faster-whisperにはどのCUDAバージョンが必要ですか？',
+            a: 'プロジェクトのREADMEは、GPU利用の要件としてCUDA 12用のcuBLASとCUDA 12用のcuDNN 9を挙げ、最新のCTranslate2はCUDA 12とcuDNN 9のみをサポートすると記しています。古い環境向けには、ctranslate2を4.4.0（CUDA 12とcuDNN 8）または3.24.0（CUDA 11とcuDNN 8）に固定する方法を案内しています。faster-whisperのREADMEにも[CTranslate2のインストールガイド](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md)にもCUDA 13への言及はなく、PromptQuorumも検証していません。',
+          },
+          {
+            q: 'faster-whisperはWindows、macOS、AMD GPUで動きますか？',
+            a: 'faster-whisperはpipパッケージで、READMEにOSの制限は記載されていません。CTranslate2はLinux、Windows、macOS向けのwheelを公開しています。openai-whisperと違い、音声はバンドルされたPyAVライブラリでデコードされるため、FFmpegを別途インストールする必要はありません。NVIDIA GPUでの高速化には上記のCUDA 12ライブラリが必要で、Macでは標準でCPUで動作します。CTranslate2は[リリースページ](https://github.com/OpenNMT/CTranslate2/releases)で、AMD RDNA 2およびRDNA 3 GPU向けのROCm版Python wheelも提供していますが、faster-whisperはROCmを記載しておらず、PromptQuorumも検証していません。',
+          },
+          {
+            q: 'faster-whisper-xxlとは何ですか？',
+            a: 'Faster-Whisper-XXLは、独立した開発者Purfview氏がリポジトリ[whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win)で公開している、faster-whisperをベースにしたスタンドアロンのコマンドラインプログラムで、Pythonをインストールしたくない人向けです。SYSTRAN/faster-whisperライブラリとは別のプロジェクトで、READMEによれば調整済みのデフォルト値と実験的な設定が含まれます。PromptQuorumは検証していません。',
+          },
+          {
+            q: 'faster-whisperのREADMEのベンチマークは実際に何を示していますか？',
+            a: 'READMEは、NVIDIA RTX 3070 Ti 8GB（CUDA 12.4、ビームサイズ5、faster-whisper v1.1.0）でlarge-v2モデルを使い13分の音声を処理した結果として、openai/whisperのfp16が2分23秒、faster-whisperのfp16が1分3秒、int8が59秒、batch_size=8では17秒（VRAM 6,090 MB）と報告しています。Flash Attentionを使うwhisper.cppは1分5秒でした。したがって見出しの「最大4倍」は、この表のシングルストリームの向上（約2.3倍）とバッチ処理での向上（約8.4倍）の間に位置します。READMEは、openai/whisperの既定のビームサイズが1、faster-whisperが5であるため、同じビームサイズで比較するよう注意も促しています。これらはプロジェクト自身の報告値であり、PromptQuorumは再現していません。',
+          },
+          {
+            q: 'faster-whisperは韓国語や日本語など他の言語に対応していますか？',
+            a: 'faster-whisperは多言語のWhisperモデルを実行するため、英語に限定されません。`.transcribe()`に`language="ko"`のような言語コードを渡します。指定しない場合は、プロジェクトのdocstringにあるとおり、音声の最初の30秒から言語が検出されます。英語専用の.enモデル（例：base.en）は例外です。言語ごとの精度はfaster-whisperではなくWhisperモデルで決まり、PromptQuorumは測定していません。',
+          },
         ],
       },
       verdict: {
@@ -1748,6 +1890,9 @@ for segment in segments:
           '[faster-whisperのリリース](https://github.com/SYSTRAN/faster-whisper/releases) ー v1.2.1(2025年10月31日)を含むバージョン履歴。',
           '[faster-whisperのLICENSE](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) ー MITライセンスの本文。',
           '[GitHub上のCTranslate2](https://github.com/OpenNMT/CTranslate2) ー faster-whisperが基盤とする推論エンジン。',
+          '[CTranslate2 4.9.0リリースノート](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — 実験的なApple Metalバックエンドの導入（2026年11月10日）。',
+          '[CTranslate2のハードウェアサポート](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — 対応するCPU、NVIDIA GPU、AMD ROCm、Apple Metal。',
+          '[faster-whisper README](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — 要件（Python、CUDA 12、cuDNN 9）、ベンチマーク表、コミュニティ統合。',
           '[OpenAI Whisperの発表](https://openai.com/index/whisper/) ー 2022年のWhisperモデルの初回公開。',
         ],
       },
@@ -1772,7 +1917,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/ja/power-local-llm/faster-whisper-review',
       inLanguage: 'ja',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1800,8 +1945,8 @@ for segment in segments:
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-pt.webp',
@@ -1828,8 +1973,8 @@ for segment in segments:
       'faster-whisper vs whisper',
       'licença faster-whisper',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**O faster-whisper é uma reimplementação gratuita em Python, com licença MIT, do modelo de reconhecimento de voz Whisper da OpenAI, criada por Guillaume Klein e mantida sob SYSTRAN, que usa o motor de inferência CTranslate2 para transcrever aproximadamente 4 vezes mais rápido que a implementação original, com menor consumo de memória.** Ele é compatível com GPUs NVIDIA (via CUDA, com tipos de computação float16 ou int8) e CPUs (via quantização int8), e inclui um filtro VAD (detecção de atividade de voz) Silero integrado que ignora automaticamente os silêncios. Para um comparativo direto com o whisper.cpp em hardware real, veja o [comparativo whisper.cpp vs faster-whisper](/pt/power-local-llm/local-whisper-stt-comparison) da PromptQuorum.',
     quickAnswerTop: {
@@ -1842,9 +1987,10 @@ for segment in segments:
           'Licenciado sob MIT, gratuito, sem plano pago, sem necessidade de conta.',
           'Até ~4x mais rápido em transcrição que o pacote openai-whisper original, com menor uso de memória graças à quantização int8.',
           'Última versão estável: v1.2.1 (31 de outubro de 2025), segundo a página de releases do projeto no GitHub.',
+          'Última atualização upstream: o repositório recebeu seu último push em 25 de novembro de 2026; a última versão marcada é a v1.2.1 (31 de outubro de 2025), segundo o GitHub.',
           'Ideal para: pipelines Python em GPU NVIDIA ou CPU que querem velocidade e pouco VRAM sem sair do ecossistema Python.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1883,6 +2029,7 @@ for segment in segments:
           'Compatível com GPUs NVIDIA CUDA (float16/int8) e CPU (int8) como tipos de computação.',
           'Filtro VAD (detecção de atividade de voz) Silero integrado que ignora automaticamente segmentos silenciosos.',
           'Última versão estável: v1.2.1, publicada em 31 de outubro de 2025.',
+          'Última atualização upstream: o repositório recebeu seu último push em 25 de novembro de 2026; a última versão marcada é a v1.2.1 (31 de outubro de 2025), segundo o GitHub.',
         ],
         callouts: [
           {
@@ -2017,7 +2164,7 @@ for segment in segments:
         ],
         items: [
           '**Implantação sem Python ou em binário multiplataforma.** O faster-whisper é uma biblioteca Python com uma dependência nativa do CTranslate2 — não foi projetado para ser um binário único e sem dependências como o whisper.cpp. Se você precisa mirar em um Raspberry Pi, um app iOS ou uma página WebAssembly sem ambiente Python, o [whisper.cpp](/pt/power-local-llm/whisper-cpp-review) é a melhor opção.',
-          '**Aceleração por GPU no Apple Silicon.** O backend CTranslate2 do faster-whisper suporta CPU e NVIDIA CUDA, mas não tem nenhum caminho de aceleração por GPU Apple Metal — em um Mac, o faster-whisper recorre à inferência apenas em CPU. [O benchmark da PromptQuorum](/pt/power-local-llm/local-whisper-stt-comparison) constatou que o whisper.cpp com aceleração Metal é bem mais rápido que o faster-whisper apenas em CPU no Apple Silicon.',
+          '**Aceleração por GPU no Apple Silicon.** O backend CTranslate2 do faster-whisper suporta CPU e NVIDIA CUDA, e a própria documentação lista apenas os dispositivos `cpu`, `cuda` e `auto`. O CTranslate2 4.9.0 (10 de novembro de 2026) adicionou um backend experimental do Apple Metal, que precisa ser ativado explicitamente (`device="mps"`; `device="auto"` continua escolhendo a CPU), mas o faster-whisper não o documenta e a PromptQuorum não o testou — em um Mac, conte com inferência apenas em CPU. [O benchmark da PromptQuorum](/pt/power-local-llm/local-whisper-stt-comparison) constatou que o whisper.cpp com aceleração Metal é bem mais rápido que o faster-whisper apenas em CPU no Apple Silicon.',
           '**Diarização de falantes ("quem disse o quê").** O faster-whisper transcreve o que foi dito, mas não separa nem rotula nativamente diferentes falantes em uma gravação com várias pessoas. Para diarização, combine suas transcrições com uma ferramenta dedicada, ou use o [WhisperX](https://github.com/m-bain/whisperX), que adiciona diarização sobre as transcrições do Whisper.',
           '**Configuração zero para usuários não técnicos.** O faster-whisper é uma biblioteca Python voltada para desenvolvedores que constroem pipelines, não uma aplicação de usuário final com interface gráfica. Quem quiser um app de transcrição de clicar-e-usar deve procurar uma aplicação construída sobre o faster-whisper ou o whisper.cpp, ou um serviço de transcrição hospedado.',
         ],
@@ -2064,7 +2211,7 @@ for segment in segments:
           },
           {
             q: 'Preciso de uma GPU para rodar o faster-whisper?',
-            a: 'Não. O faster-whisper suporta inferência em CPU via quantização int8, embora rode mais rápido em uma GPU NVIDIA com CUDA usando os tipos de computação float16 ou int8_float16. Ele não tem nenhum caminho de aceleração por GPU Apple Metal, então em um Mac roda apenas em CPU.',
+            a: 'Não. O faster-whisper suporta inferência em CPU via quantização int8, embora rode mais rápido em uma GPU NVIDIA com CUDA usando os tipos de computação float16 ou int8_float16. Em um Mac, ele roda na CPU por padrão: o faster-whisper documenta apenas os dispositivos `cpu`, `cuda` e `auto`, e o backend do Apple Metal adicionado no CTranslate2 4.9.0 (`device="mps"`) é experimental e precisa ser ativado explicitamente. A PromptQuorum não o testou.',
           },
           {
             q: 'Quanto mais rápido é o faster-whisper que o OpenAI Whisper original?',
@@ -2090,7 +2237,31 @@ for segment in segments:
             q: 'Quem mantém o faster-whisper hoje?',
             a: 'O projeto foi criado por Guillaume Klein em março de 2023 e hoje é mantido sob a organização SYSTRAN no GitHub. Sua última versão estável é a v1.2.1, publicada em 31 de outubro de 2025.',
           },
-          { q: "Qual é a versão mais recente do faster-whisper?", a: "A versão mais recente do faster-whisper no GitHub é a 1.2.1, publicada em 31 de outubro de 2025, segundo a [página de Releases do projeto](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
+          { q: "Qual é a versão mais recente do faster-whisper?", a: "A versão mais recente do faster-whisper no GitHub é a 1.2.1, publicada em 31 de outubro de 2025, segundo a [página de Releases do projeto](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1). O [repositório](https://github.com/SYSTRAN/faster-whisper) recebeu seu último push em 25 de novembro de 2026, depois dessa versão; o desenvolvimento continua entre as versões marcadas. A PromptQuorum não testou esta versão." },
+          {
+            q: 'Quais modelos Whisper o faster-whisper consegue carregar pelo nome?',
+            a: 'Quando você passa um nome, o faster-whisper baixa modelos convertidos para CTranslate2 do Hugging Face Hub: tiny, base, small, medium (cada um também na variante .en, só para inglês), large-v1, large-v2, large-v3, distil-large-v2, distil-large-v3, distil-large-v3.5 e large-v3-turbo (apelido turbo). A lista vem da tabela de modelos do [utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py) do projeto. Tamanhos menores usam menos memória e rodam mais rápido, e a precisão aumenta com o tamanho. Você pode converter seu próprio modelo Whisper ajustado com o ct2-transformers-converter.',
+          },
+          {
+            q: 'Qual versão do CUDA o faster-whisper exige?',
+            a: 'O README do projeto lista como requisitos de GPU o cuBLAS para CUDA 12 e o cuDNN 9 para CUDA 12, e afirma que as versões mais recentes do CTranslate2 suportam apenas CUDA 12 e cuDNN 9. Para configurações antigas, sugere fixar o ctranslate2 na 4.4.0 (CUDA 12 com cuDNN 8) ou na 3.24.0 (CUDA 11 com cuDNN 8). Nem o README do faster-whisper nem o [guia de instalação do CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md) mencionam o CUDA 13, e a PromptQuorum não o testou.',
+          },
+          {
+            q: 'O faster-whisper roda no Windows, no macOS e em GPUs AMD?',
+            a: 'O faster-whisper é um pacote pip e o README não cita nenhuma restrição de sistema operacional; o CTranslate2 publica wheels para Linux, Windows e macOS. Ao contrário do openai-whisper, ele não exige uma instalação separada do FFmpeg, porque o áudio é decodificado com a biblioteca PyAV incluída. A aceleração em GPU NVIDIA exige as bibliotecas CUDA 12 descritas acima, e em um Mac ele roda na CPU por padrão. O CTranslate2 também oferece, em sua [página de releases](https://github.com/OpenNMT/CTranslate2/releases), wheels Python com ROCm para GPUs AMD RDNA 2 e RDNA 3; o faster-whisper não documenta ROCm e a PromptQuorum não o testou.',
+          },
+          {
+            q: 'O que é o faster-whisper-xxl?',
+            a: 'O Faster-Whisper-XXL é um programa autônomo de linha de comando baseado no faster-whisper, que o mantenedor independente Purfview publica no repositório [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) para quem não quer instalar Python. É um projeto separado, que não faz parte da biblioteca SYSTRAN/faster-whisper, e o README dele informa que traz valores padrão ajustados e configurações experimentais. A PromptQuorum não o testou.',
+          },
+          {
+            q: 'O que os benchmarks do README do faster-whisper realmente mostram?',
+            a: 'Para 13 minutos de áudio com o modelo large-v2 em uma NVIDIA RTX 3070 Ti de 8 GB (CUDA 12.4, beam size 5, faster-whisper v1.1.0), o README informa: openai/whisper em fp16 2 min 23 s, faster-whisper em fp16 1 min 3 s, em int8 59 s e 17 s com batch_size=8 (6,090 MB de VRAM); o whisper.cpp com Flash Attention levou 1 min 5 s. O título «até 4x» fica, portanto, entre o ganho em fluxo único (cerca de 2.3x) e o ganho com batching (cerca de 8.4x). O README também recomenda comparar com o mesmo beam size, pois o openai/whisper usa 1 por padrão e o faster-whisper usa 5. São números divulgados pelo próprio projeto; a PromptQuorum não os reproduziu.',
+          },
+          {
+            q: 'O faster-whisper suporta coreano, japonês e outros idiomas?',
+            a: 'O faster-whisper executa os modelos Whisper multilíngues, então não se limita ao inglês. Passe um código de idioma como `language="ko"` para `.transcribe()`; se você não informar, o idioma é detectado nos primeiros 30 segundos do áudio, conforme a docstring do projeto. Os modelos .en, só para inglês (por exemplo, base.en), são a exceção. A precisão por idioma é definida pelo modelo Whisper, não pelo faster-whisper, e a PromptQuorum não a mediu.',
+          },
         ],
       },
       verdict: {
@@ -2107,6 +2278,9 @@ for segment in segments:
           '[Releases do faster-whisper](https://github.com/SYSTRAN/faster-whisper/releases) — histórico de versões, incluindo a v1.2.1 (31 de outubro de 2025).',
           '[LICENÇA do faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) — texto da licença MIT.',
           '[CTranslate2 no GitHub](https://github.com/OpenNMT/CTranslate2) — o motor de inferência sobre o qual o faster-whisper é construído.',
+          '[Notas da versão 4.9.0 do CTranslate2](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — introduz o backend experimental do Apple Metal (10 de novembro de 2026).',
+          '[Suporte de hardware do CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — CPUs, GPUs NVIDIA, AMD ROCm e Apple Metal suportados.',
+          '[README do faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — requisitos (Python, CUDA 12, cuDNN 9), tabelas de benchmarks e integrações da comunidade.',
           '[Anúncio do OpenAI Whisper](https://openai.com/index/whisper/) — publicação original do modelo Whisper em 2022.',
         ],
       },
@@ -2131,7 +2305,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/pt/power-local-llm/faster-whisper-review',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2158,8 +2332,8 @@ for segment in segments:
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-ar.webp',
@@ -2186,8 +2360,8 @@ for segment in segments:
       'faster-whisper مقابل whisper',
       'رخصة faster-whisper',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisper هو إعادة تنفيذ مجانية برخصة MIT بلغة Python لنموذج تحويل الكلام إلى نص Whisper من OpenAI، طوّره Guillaume Klein ويُصان ضمن SYSTRAN، ويستخدم محرك الاستدلال CTranslate2 لتشغيل التفريغ الصوتي بسرعة أكبر بنحو 4 أضعاف من التنفيذ الأصلي، مع استهلاك أقل للذاكرة.** يدعم معالجات NVIDIA GPU (عبر CUDA، بأنواع حساب float16 أو int8) والمعالج المركزي (عبر الضغط الكمّي int8)، ويتضمن مرشح Silero VAD (كشف النشاط الصوتي) مدمجًا يتخطى الصمت تلقائيًا. للاطلاع على مقارنة أداء مباشرة مع whisper.cpp على أجهزة حقيقية، راجع [مقارنة whisper.cpp مقابل faster-whisper](/ar/power-local-llm/local-whisper-stt-comparison) من PromptQuorum.',
     quickAnswerTop: {
@@ -2200,9 +2374,10 @@ for segment in segments:
           'برخصة MIT، مجاني، لا توجد فئة مدفوعة، لا حاجة لحساب.',
           'أسرع بحتى نحو 4 أضعاف في التفريغ الصوتي مقارنة بحزمة openai-whisper الأصلية، مع استخدام أقل للذاكرة بفضل الضغط الكمّي int8.',
           'أحدث إصدار مستقر: v1.2.1 (31 أكتوبر 2025)، وفقًا لصفحة إصدارات GitHub الخاصة بالمشروع.',
+          'آخر تحديث من المصدر: جرى آخر دفع إلى المستودع في 25 نوفمبر 2026، وأحدث إصدار موسوم هو v1.2.1 (31 أكتوبر 2025)، بحسب GitHub.',
           'الأنسب لـ: خطوط معالجة Python على معالجات NVIDIA GPU أو المعالج المركزي التي تريد السرعة وقلة استهلاك VRAM دون مغادرة نظام Python البيئي.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2241,6 +2416,7 @@ for segment in segments:
           'يدعم معالجات NVIDIA CUDA GPU (float16/int8) والمعالج المركزي (int8) كأنواع حساب.',
           'مرشح Silero VAD (كشف النشاط الصوتي) مدمج يتخطى المقاطع الصامتة تلقائيًا.',
           'أحدث إصدار مستقر: v1.2.1، صدر في 31 أكتوبر 2025.',
+          'آخر تحديث من المصدر: جرى آخر دفع إلى المستودع في 25 نوفمبر 2026، وأحدث إصدار موسوم هو v1.2.1 (31 أكتوبر 2025)، بحسب GitHub.',
         ],
         callouts: [
           {
@@ -2375,7 +2551,7 @@ for segment in segments:
         ],
         items: [
           '**النشر الخالي من Python أو كملف تنفيذي متعدد المنصات.** faster-whisper مكتبة Python لها اعتمادية أصلية على CTranslate2 — وهي غير مصممة لتكون ملفًا تنفيذيًا واحدًا خاليًا من الاعتماديات كما هو الحال مع whisper.cpp. إذا كنت بحاجة لاستهداف Raspberry Pi أو تطبيق iOS أو صفحة WebAssembly دون بيئة Python، فإن [whisper.cpp](/ar/power-local-llm/whisper-cpp-review) هو الخيار الأنسب.',
-          '**تسريع المعالج الرسومي على Apple Silicon.** تدعم خلفية CTranslate2 في faster-whisper المعالج المركزي وNVIDIA CUDA، لكن ليس لديها أي مسار تسريع لمعالج Apple Metal الرسومي — على جهاز Mac، يعود faster-whisper إلى الاستدلال على المعالج المركزي فقط. وجد [قياس أداء PromptQuorum](/ar/power-local-llm/local-whisper-stt-comparison) أن whisper.cpp بتسريع Metal أسرع بشكل ملحوظ من faster-whisper على المعالج المركزي فقط في Apple Silicon.',
+          '**تسريع المعالج الرسومي على Apple Silicon.** تدعم خلفية CTranslate2 في faster-whisper المعالج المركزي وNVIDIA CUDA، ولا تذكر وثائقها سوى الأجهزة `cpu` و`cuda` و`auto`. أضاف CTranslate2 4.9.0 (10 نوفمبر 2026) خلفية تجريبية لـ Apple Metal تُفعَّل صراحةً فقط (`device="mps"`؛ ويظل `device="auto"` يختار المعالج المركزي)، لكن faster-whisper لا يوثّقها ولم تختبرها PromptQuorum — لذا على جهاز Mac توقّع الاستدلال على المعالج المركزي فقط. وجد [قياس أداء PromptQuorum](/ar/power-local-llm/local-whisper-stt-comparison) أن whisper.cpp بتسريع Metal أسرع بشكل ملحوظ من faster-whisper على المعالج المركزي فقط في Apple Silicon.',
           '**فصل المتحدثين ("من قال ماذا").** يقوم faster-whisper بتفريغ ما قيل، لكنه لا يفصل أو يصنّف بشكل أصلي المتحدثين المختلفين في تسجيل متعدد الأشخاص. لفصل المتحدثين، ادمج نتائج التفريغ مع أداة مخصصة، أو استخدم [WhisperX](https://github.com/m-bain/whisperX)، الذي يضيف فصل المتحدثين فوق تفريغات Whisper.',
           '**إعداد بلا أي تعقيد للمستخدمين غير التقنيين.** faster-whisper مكتبة Python موجهة للمطورين الذين يبنون خطوط معالجة، وليست تطبيقًا للمستخدم النهائي بواجهة رسومية. من يريد تطبيق تفريغ بنقرة واحدة ينبغي أن يبحث عن تطبيق مبني فوق faster-whisper أو whisper.cpp، أو خدمة تفريغ مستضافة بدلًا من ذلك.',
         ],
@@ -2422,7 +2598,7 @@ for segment in segments:
           },
           {
             q: 'هل أحتاج إلى معالج رسومي لتشغيل faster-whisper؟',
-            a: 'لا. يدعم faster-whisper الاستدلال على المعالج المركزي عبر الضغط الكمّي int8، لكنه يعمل بأقصى سرعة على معالج NVIDIA GPU مع CUDA باستخدام أنواع الحساب float16 أو int8_float16. وليس لديه أي مسار تسريع لمعالج Apple Metal الرسومي، لذا يعمل على جهاز Mac على المعالج المركزي فقط.',
+            a: 'لا. يدعم faster-whisper الاستدلال على المعالج المركزي عبر الضغط الكمّي int8، لكنه يعمل بأقصى سرعة على معالج NVIDIA GPU مع CUDA باستخدام أنواع الحساب float16 أو int8_float16. وعلى جهاز Mac يعمل افتراضيًا على المعالج المركزي: إذ يوثّق faster-whisper الأجهزة `cpu` و`cuda` و`auto` فقط، وخلفية Apple Metal المضافة في CTranslate2 4.9.0 (`device="mps"`) تجريبية وتتطلب تفعيلًا صريحًا. لم تختبرها PromptQuorum.',
           },
           {
             q: 'ما مقدار سرعة faster-whisper مقارنة بـ OpenAI Whisper الأصلي؟',
@@ -2448,7 +2624,31 @@ for segment in segments:
             q: 'من يصون faster-whisper اليوم؟',
             a: 'طُوِّر المشروع بواسطة Guillaume Klein في مارس 2023 ويُصان اليوم ضمن منظمة SYSTRAN على GitHub. أحدث إصدار مستقر له هو v1.2.1، الصادر في 31 أكتوبر 2025.',
           },
-          { q: "ما أحدث إصدار من faster-whisper؟", a: "أحدث إصدار من faster-whisper على GitHub هو 1.2.1، نُشر في 31 أكتوبر 2025، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "ما أحدث إصدار من faster-whisper؟", a: "أحدث إصدار من faster-whisper على GitHub هو 1.2.1، نُشر في 31 أكتوبر 2025، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1). أما [المستودع](https://github.com/SYSTRAN/faster-whisper) نفسه فقد جرى آخر دفع (push) إليه في 25 نوفمبر 2026، أي بعد ذلك الإصدار، فالتطوير مستمر بين الإصدارات الموسومة. لم تختبر PromptQuorum هذا الإصدار." },
+          {
+            q: 'ما نماذج Whisper التي يستطيع faster-whisper تحميلها بالاسم؟',
+            a: 'عند تمرير اسم، ينزّل faster-whisper نماذج محوَّلة إلى CTranslate2 من Hugging Face Hub: ‏tiny وbase وsmall وmedium (ولكلٍّ منها نسخة .en للإنجليزية فقط) وlarge-v1 وlarge-v2 وlarge-v3 وdistil-large-v2 وdistil-large-v3 وdistil-large-v3.5 وlarge-v3-turbo (واسمه المستعار turbo). القائمة مأخوذة من جدول النماذج في ملف [utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py) الخاص بالمشروع. الأحجام الأصغر تحتاج ذاكرة أقل وتعمل أسرع، وتزداد الدقة مع الحجم. ويمكنك تحويل نموذج Whisper المضبوط الخاص بك باستخدام ct2-transformers-converter.',
+          },
+          {
+            q: 'ما إصدار CUDA الذي يتطلبه faster-whisper؟',
+            a: 'يذكر ملف README الخاص بالمشروع أن متطلبات المعالج الرسومي هي cuBLAS لـ CUDA 12 وcuDNN 9 لـ CUDA 12، ويوضح أن أحدث إصدارات CTranslate2 تدعم CUDA 12 وcuDNN 9 فقط. وللإعدادات الأقدم يقترح تثبيت ctranslate2 على الإصدار 4.4.0 (CUDA 12 مع cuDNN 8) أو 3.24.0 (CUDA 11 مع cuDNN 8). لا يذكر README الخاص بـ faster-whisper ولا [دليل تثبيت CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md) شيئًا عن CUDA 13، ولم تختبره PromptQuorum.',
+          },
+          {
+            q: 'هل يعمل faster-whisper على Windows وmacOS ومعالجات AMD الرسومية؟',
+            a: 'faster-whisper حزمة pip ولا يذكر README أي قيد على نظام التشغيل؛ وتنشر CTranslate2 حزم wheel لأنظمة Linux وWindows وmacOS. وعلى عكس openai-whisper لا يحتاج إلى تثبيت FFmpeg منفصل، لأن الصوت يُفكّ ترميزه بمكتبة PyAV المضمّنة. ويتطلب التسريع على معالجات NVIDIA الرسومية مكتبات CUDA 12 الموصوفة أعلاه، وعلى جهاز Mac يعمل افتراضيًا على المعالج المركزي. كما توفّر CTranslate2 في [صفحة الإصدارات](https://github.com/OpenNMT/CTranslate2/releases) حزم Python مع ROCm لمعالجات AMD الرسومية RDNA 2 وRDNA 3؛ ولا يوثّق faster-whisper دعم ROCm ولم تختبره PromptQuorum.',
+          },
+          {
+            q: 'ما هو faster-whisper-xxl؟',
+            a: 'Faster-Whisper-XXL برنامج مستقل بسطر الأوامر مبني على faster-whisper، ينشره المطوّر المستقل Purfview في مستودع [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) لمن لا يريد تثبيت Python. وهو مشروع منفصل وليس جزءًا من مكتبة SYSTRAN/faster-whisper، ويذكر README الخاص به أنه يأتي بقيم افتراضية معدَّلة وإعدادات تجريبية. لم تختبره PromptQuorum.',
+          },
+          {
+            q: 'ماذا تُظهر اختبارات الأداء في README الخاص بـ faster-whisper فعلًا؟',
+            a: 'لتفريغ 13 دقيقة من الصوت بنموذج large-v2 على NVIDIA RTX 3070 Ti بذاكرة 8 GB (‏CUDA 12.4، وbeam size 5، وfaster-whisper v1.1.0) يذكر README: openai/whisper بدقة fp16 استغرق 2 د 23 ث، وfaster-whisper بدقة fp16 استغرق 1 د 3 ث، وبدقة int8 استغرق 59 ث، وبـ batch_size=8 استغرق 17 ث (6,090 MB من VRAM)؛ أما whisper.cpp مع Flash Attention فاستغرق 1 د 5 ث. وبذلك يقع عنوان «حتى 4 أضعاف» بين مكسب المسار الواحد (نحو 2.3 ضعف) ومكسب المعالجة الدفعية (نحو 8.4 ضعف). ويحذّر README أيضًا من المقارنة بحجم beam مختلف، لأن openai/whisper يستخدم 1 افتراضيًا وfaster-whisper يستخدم 5. هذه أرقام أعلنها المشروع نفسه، ولم تعد PromptQuorum إنتاجها.',
+          },
+          {
+            q: 'هل يدعم faster-whisper الكورية واليابانية ولغات أخرى؟',
+            a: 'يشغّل faster-whisper نماذج Whisper متعددة اللغات، فهو غير مقيَّد بالإنجليزية. مرّر رمز لغة مثل `language="ko"` إلى `.transcribe()`؛ وإن لم تحدده فسيُكتشف تلقائيًا من أول 30 ثانية من الصوت، كما يذكر docstring الخاص بالمشروع. أما نماذج .en الخاصة بالإنجليزية فقط (مثل base.en) فهي الاستثناء. وتحدد دقة كل لغة نموذج Whisper لا faster-whisper، ولم تقِسها PromptQuorum.',
+          },
         ],
       },
       verdict: {
@@ -2465,6 +2665,9 @@ for segment in segments:
           '[إصدارات faster-whisper](https://github.com/SYSTRAN/faster-whisper/releases) — سجل الإصدارات، بما في ذلك v1.2.1 (31 أكتوبر 2025).',
           '[رخصة faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) — نص رخصة MIT.',
           '[CTranslate2 على GitHub](https://github.com/OpenNMT/CTranslate2) — محرك الاستدلال الذي يُبنى عليه faster-whisper.',
+          '[ملاحظات إصدار CTranslate2 4.9.0](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — تقدّم خلفية Apple Metal التجريبية (10 نوفمبر 2026).',
+          '[دعم العتاد في CTranslate2](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — المعالجات المركزية ومعالجات NVIDIA الرسومية وAMD ROCm وApple Metal المدعومة.',
+          '[README الخاص بـ faster-whisper](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — المتطلبات (Python وCUDA 12 وcuDNN 9) وجداول الأداء والتكاملات المجتمعية.',
           '[إعلان OpenAI عن Whisper](https://openai.com/index/whisper/) — الإصدار الأصلي لنموذج Whisper عام 2022.',
         ],
       },
@@ -2489,7 +2692,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/ar/power-local-llm/faster-whisper-review',
       inLanguage: 'ar',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2516,8 +2719,8 @@ for segment in segments:
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-zh.webp',
@@ -2544,8 +2747,8 @@ for segment in segments:
       'faster-whisper vs whisper',
       'faster-whisper 许可证',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisper是一款免费的、采用MIT许可证的Python重新实现,基于OpenAI的语音识别模型Whisper,由Guillaume Klein开发并由SYSTRAN维护,使用CTranslate2推理引擎将转录速度提升至原始实现的约4倍,同时降低内存占用。** 它支持NVIDIA GPU(通过CUDA,采用float16或int8计算类型)和CPU(通过int8量化),并内置Silero VAD(语音活动检测)过滤器,可自动跳过静音部分。若需在真实硬件上与whisper.cpp进行直接性能对比,请参阅PromptQuorum的[whisper.cpp对比faster-whisper](/zh/power-local-llm/local-whisper-stt-comparison)。',
     quickAnswerTop: {
@@ -2558,9 +2761,10 @@ for segment in segments:
           '采用MIT许可证,免费,无付费套餐,无需账户。',
           '相比原始openai-whisper包最高提速约4倍,并通过int8量化降低内存占用。',
           '最新稳定版本:v1.2.1(2025年10月31日),根据项目GitHub发布页面信息。',
+          '上游最近更新：代码仓库最近一次推送是2026年11月25日；最新带标签版本为v1.2.1（2025年10月31日），来源：GitHub。',
           '最适合场景:在NVIDIA GPU或CPU上运行的Python流水线,追求速度和低显存占用,同时不离开Python生态系统。',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2599,6 +2803,7 @@ for segment in segments:
           '支持NVIDIA CUDA GPU(float16/int8)和CPU(int8)作为计算类型。',
           '内置Silero VAD(语音活动检测)过滤器,自动跳过静音片段。',
           '最新稳定版本:v1.2.1,于2025年10月31日发布。',
+          '上游最近更新：代码仓库最近一次推送是2026年11月25日；最新带标签版本为v1.2.1（2025年10月31日），来源：GitHub。',
         ],
         callouts: [
           {
@@ -2733,7 +2938,7 @@ for segment in segments:
         ],
         items: [
           '**不依赖Python或跨平台二进制部署。** faster-whisper是一个带有原生CTranslate2依赖的Python库——它并非设计成像whisper.cpp那样单一、无依赖的二进制文件。如果你需要面向Raspberry Pi、iOS应用或没有Python环境的WebAssembly页面,[whisper.cpp](/zh/power-local-llm/whisper-cpp-review)更适合。',
-          '**Apple Silicon GPU加速。** faster-whisper的CTranslate2后端支持CPU和NVIDIA CUDA,但没有Apple Metal GPU加速路径——在Mac上,faster-whisper会回退到仅CPU推理。[PromptQuorum的测评](/zh/power-local-llm/local-whisper-stt-comparison)发现,在Apple Silicon上,带有Metal加速的whisper.cpp明显快于仅使用CPU的faster-whisper。',
+          '**Apple Silicon GPU加速。** faster-whisper的CTranslate2后端支持CPU和NVIDIA CUDA，其自身文档只列出`cpu`、`cuda`和`auto`三种设备。CTranslate2 4.9.0（2026年11月10日）新增了实验性的Apple Metal后端，需要显式启用（`device="mps"`；`device="auto"`仍会选择CPU），但faster-whisper没有记录它，PromptQuorum也未测试——因此在Mac上请按仅CPU推理来规划。[PromptQuorum的测评](/zh/power-local-llm/local-whisper-stt-comparison)发现,在Apple Silicon上,带有Metal加速的whisper.cpp明显快于仅使用CPU的faster-whisper。',
           '**说话人分离("谁说了什么")。** faster-whisper会转录说了什么,但不会原生分离或标注多人录音中的不同说话人。要实现说话人分离,请将其转录结果与专用工具结合,或使用[WhisperX](https://github.com/m-bain/whisperX),它在Whisper转录基础上叠加了说话人分离功能。',
           '**面向非技术用户的零配置体验。** faster-whisper是面向构建流水线的开发者的Python库,而不是带图形界面的终端用户应用程序。想要一键式转录应用的用户,应该寻找基于faster-whisper或whisper.cpp构建的应用程序,或托管式转录服务。',
         ],
@@ -2780,7 +2985,7 @@ for segment in segments:
           },
           {
             q: '运行faster-whisper需要GPU吗?',
-            a: '不需要。faster-whisper通过int8量化支持CPU推理,不过在使用float16或int8_float16计算类型的NVIDIA GPU上运行CUDA时速度最快。它没有Apple Metal GPU加速路径,因此在Mac上仅在CPU上运行。',
+            a: '不需要。faster-whisper通过int8量化支持CPU推理,不过在使用float16或int8_float16计算类型的NVIDIA GPU上运行CUDA时速度最快。在Mac上默认仅在CPU上运行：faster-whisper只记录了`cpu`、`cuda`和`auto`设备，CTranslate2 4.9.0新增的Apple Metal后端（`device="mps"`）属于实验性功能，需要显式启用。PromptQuorum未测试。',
           },
           {
             q: 'faster-whisper比原始OpenAI Whisper快多少?',
@@ -2806,7 +3011,31 @@ for segment in segments:
             q: '目前是谁在维护faster-whisper?',
             a: '该项目由Guillaume Klein于2023年3月创建,目前由GitHub上的SYSTRAN组织维护。其最新稳定版本为v1.2.1,于2025年10月31日发布。',
           },
-          { q: "faster-whisper的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1)，faster-whisper在GitHub上的最新版本为1.2.1，发布于2025年10月31日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
+          { q: "faster-whisper的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1)，faster-whisper在GitHub上的最新版本为1.2.1，发布于2025年10月31日。[代码仓库](https://github.com/SYSTRAN/faster-whisper)本身在该版本之后的2026年11月25日有过最近一次推送，说明带标签的版本之间开发仍在继续。PromptQuorum未测试此版本。" },
+          {
+            q: 'faster-whisper可以按名称加载哪些Whisper模型？',
+            a: '传入名称后，faster-whisper会从Hugging Face Hub下载已转换为CTranslate2格式的模型：tiny、base、small、medium（均另有仅限英语的.en变体）、large-v1、large-v2、large-v3、distil-large-v2、distil-large-v3、distil-large-v3.5，以及large-v3-turbo（别名turbo）。该列表来自项目[utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py)中的模型表。尺寸越小，占用内存越少、运行越快；尺寸越大，精度越高。你也可以用ct2-transformers-converter转换自己微调的Whisper模型。',
+          },
+          {
+            q: 'faster-whisper需要哪个版本的CUDA？',
+            a: '项目README把适用于CUDA 12的cuBLAS和适用于CUDA 12的cuDNN 9列为GPU运行要求，并说明最新版CTranslate2仅支持CUDA 12和cuDNN 9。对于较旧的环境，它建议把ctranslate2固定为4.4.0（CUDA 12配cuDNN 8）或3.24.0（CUDA 11配cuDNN 8）。faster-whisper的README和[CTranslate2安装指南](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md)都没有提到CUDA 13，PromptQuorum也未测试。',
+          },
+          {
+            q: 'faster-whisper能在Windows、macOS和AMD GPU上运行吗？',
+            a: 'faster-whisper是pip包，其README没有注明操作系统限制；CTranslate2为Linux、Windows和macOS发布了wheel。与openai-whisper不同，它不需要单独安装FFmpeg，因为音频由内置的PyAV库解码。在NVIDIA GPU上加速需要上文所述的CUDA 12库；在Mac上默认使用CPU运行。CTranslate2还在其[发布页面](https://github.com/OpenNMT/CTranslate2/releases)提供面向AMD RDNA 2和RDNA 3 GPU的ROCm版Python wheel；faster-whisper没有记录ROCm，PromptQuorum也未测试。',
+          },
+          {
+            q: 'faster-whisper-xxl是什么？',
+            a: 'Faster-Whisper-XXL是基于faster-whisper的独立命令行程序，由独立开发者Purfview发布在[whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win)仓库中，面向不想安装Python的用户。它是一个独立项目，不属于SYSTRAN/faster-whisper库；其README称它带有调整过的默认值和实验性设置。PromptQuorum未测试。',
+          },
+          {
+            q: 'faster-whisper的README基准测试实际说明了什么？',
+            a: '对于13分钟音频，使用large-v2模型，在NVIDIA RTX 3070 Ti 8 GB上（CUDA 12.4、beam size 5、faster-whisper v1.1.0），README给出的结果是：openai/whisper的fp16为2分23秒，faster-whisper的fp16为1分3秒，int8为59秒，batch_size=8时为17秒（6,090 MB显存）；启用Flash Attention的whisper.cpp用时1分5秒。因此“最高4倍”的标题数字介于该表中单路处理的提升（约2.3倍）与批处理的提升（约8.4倍）之间。README还提醒应使用相同的beam size来比较，因为openai/whisper默认为1，faster-whisper默认为5。这些是项目自己发布的数据，PromptQuorum没有复现。',
+          },
+          {
+            q: 'faster-whisper支持韩语、日语等其他语言吗？',
+            a: 'faster-whisper运行多语言Whisper模型，因此不限于英语。向`.transcribe()`传入语言代码，例如`language="ko"`；如果不设置，会按项目docstring所述，从音频前30秒检测语言。仅限英语的.en模型（例如base.en）除外。各语言的精度由Whisper模型决定，而不是faster-whisper，PromptQuorum没有测量过。',
+          },
         ],
       },
       verdict: {
@@ -2823,6 +3052,9 @@ for segment in segments:
           '[faster-whisper发布记录](https://github.com/SYSTRAN/faster-whisper/releases) ——版本历史,包括v1.2.1(2025年10月31日)。',
           '[faster-whisper许可证](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) ——MIT许可证文本。',
           '[GitHub上的CTranslate2](https://github.com/OpenNMT/CTranslate2) ——faster-whisper所基于的推理引擎。',
+          '[CTranslate2 4.9.0发布说明](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — 引入实验性的Apple Metal后端（2026年11月10日）。',
+          '[CTranslate2硬件支持](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — 支持的CPU、NVIDIA GPU、AMD ROCm和Apple Metal。',
+          '[faster-whisper README](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — 运行要求（Python、CUDA 12、cuDNN 9）、基准测试表和社区集成。',
           '[OpenAI Whisper发布公告](https://openai.com/index/whisper/) ——Whisper模型2022年的原始发布。',
         ],
       },
@@ -2847,7 +3079,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/zh/power-local-llm/faster-whisper-review',
       inLanguage: 'zh',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2875,8 +3107,8 @@ for segment in segments:
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-03-05',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/faster-whisper-review-hero-ko.webp',
@@ -2903,8 +3135,8 @@ for segment in segments:
       'faster-whisper vs whisper',
       'faster-whisper 라이선스',
     ],
-    current_models_mentioned: ['Whisper large-v3', 'Whisper base', 'Whisper tiny', 'distil-large-v3'],
-    current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
+    current_models_mentioned: ['Whisper large-v3', 'Whisper large-v3-turbo', 'Whisper base', 'Whisper tiny', 'distil-large-v3', 'distil-large-v3.5'],
+    current_hardware_mentioned: ['NVIDIA GPU', 'CPU', 'Apple Silicon (CPU)', 'AMD ROCm (CTranslate2 wheels)'],
     leadAnswerBlock:
       '**faster-whisper는 Guillaume Klein이 개발하고 SYSTRAN에서 관리하는 무료 MIT 라이선스 Python 재구현체로, OpenAI의 음성 인식 모델 Whisper를 기반으로 하며 추론 엔진 CTranslate2를 사용해 원본 구현보다 약 4배 빠르게 전사를 수행하면서 메모리 사용량도 줄입니다.** NVIDIA GPU(CUDA를 통해 float16 또는 int8 연산 유형 사용)와 CPU(int8 양자화 사용)를 지원하며, 무음 구간을 자동으로 건너뛰는 내장 Silero VAD(음성 활동 감지) 필터를 포함합니다. 실제 하드웨어에서 whisper.cpp와 직접 비교한 벤치마크는 PromptQuorum의 [whisper.cpp 대 faster-whisper 비교](/ko/power-local-llm/local-whisper-stt-comparison)에서 확인할 수 있습니다.',
     quickAnswerTop: {
@@ -2917,9 +3149,10 @@ for segment in segments:
           'MIT 라이선스, 무료, 유료 등급 없음, 계정 필요 없음.',
           '원본 openai-whisper 패키지 대비 최대 약 4배 빠른 전사, int8 양자화로 메모리 사용량 감소.',
           '최신 안정 버전: v1.2.1(2025년 10월 31일), 프로젝트의 GitHub 릴리스 페이지 기준.',
+          '마지막 업스트림 업데이트: 저장소의 마지막 push는 2026년 11월 25일이며, 최신 태그 릴리스는 v1.2.1(2025년 10월 31일)입니다(GitHub 기준).',
           '가장 적합한 용도: Python 생태계를 벗어나지 않으면서 속도와 낮은 VRAM 사용량을 원하는 NVIDIA GPU 또는 CPU 위의 Python 파이프라인.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2958,6 +3191,7 @@ for segment in segments:
           'NVIDIA CUDA GPU(float16/int8)와 CPU(int8)를 연산 유형으로 지원.',
           '무음 구간을 자동으로 건너뛰는 내장 Silero VAD(음성 활동 감지) 필터.',
           '최신 안정 버전: v1.2.1, 2025년 10월 31일 공개.',
+          '마지막 업스트림 업데이트: 저장소의 마지막 push는 2026년 11월 25일이며, 최신 태그 릴리스는 v1.2.1(2025년 10월 31일)입니다(GitHub 기준).',
         ],
         callouts: [
           {
@@ -3092,7 +3326,7 @@ for segment in segments:
         ],
         items: [
           '**Python이 필요 없거나 크로스 플랫폼 바이너리 배포.** faster-whisper는 네이티브 CTranslate2 의존성을 가진 Python 라이브러리입니다 — whisper.cpp처럼 단일 의존성 없는 바이너리로 설계되지 않았습니다. Raspberry Pi, iOS 앱, 또는 Python 환경이 없는 WebAssembly 페이지를 대상으로 해야 한다면 [whisper.cpp](/ko/power-local-llm/whisper-cpp-review)가 더 적합합니다.',
-          '**Apple Silicon GPU 가속.** faster-whisper의 CTranslate2 백엔드는 CPU와 NVIDIA CUDA를 지원하지만 Apple Metal GPU 가속 경로는 없습니다 — Mac에서는 faster-whisper가 CPU 전용 추론으로 대체됩니다. [PromptQuorum의 벤치마크](/ko/power-local-llm/local-whisper-stt-comparison)는 Apple Silicon에서 Metal 가속을 사용하는 whisper.cpp가 CPU만 사용하는 faster-whisper보다 눈에 띄게 빠르다는 것을 확인했습니다.',
+          '**Apple Silicon GPU 가속.** faster-whisper의 CTranslate2 백엔드는 CPU와 NVIDIA CUDA를 지원하며, 자체 문서에는 `cpu`, `cuda`, `auto` 장치만 나와 있습니다. CTranslate2 4.9.0(2026년 11월 10일)이 실험적인 Apple Metal 백엔드를 추가했으나 명시적으로 지정해야 하며(`device="mps"`; `device="auto"`는 여전히 CPU를 선택합니다), faster-whisper는 이를 문서화하지 않았고 PromptQuorum도 테스트하지 않았습니다 — 따라서 Mac에서는 CPU 전용 추론을 전제로 하십시오. [PromptQuorum의 벤치마크](/ko/power-local-llm/local-whisper-stt-comparison)는 Apple Silicon에서 Metal 가속을 사용하는 whisper.cpp가 CPU만 사용하는 faster-whisper보다 눈에 띄게 빠르다는 것을 확인했습니다.',
           '**화자 분리("누가 무엇을 말했는가").** faster-whisper는 말한 내용을 전사하지만, 여러 사람이 등장하는 녹음에서 서로 다른 화자를 기본적으로 분리하거나 표시하지 않습니다. 화자 분리를 위해서는 전사 결과를 전용 도구와 결합하거나, Whisper 전사 결과 위에 화자 분리를 추가하는 [WhisperX](https://github.com/m-bain/whisperX)를 사용하십시오.',
           '**비기술 사용자를 위한 제로 설정.** faster-whisper는 파이프라인을 구축하는 개발자를 위한 Python 라이브러리이지, 그래픽 인터페이스를 갖춘 최종 사용자 애플리케이션이 아닙니다. 원클릭 전사 앱을 원하는 사용자는 대신 faster-whisper나 whisper.cpp 기반의 애플리케이션이나 호스팅형 전사 서비스를 찾아야 합니다.',
         ],
@@ -3139,7 +3373,7 @@ for segment in segments:
           },
           {
             q: 'faster-whisper를 실행하는 데 GPU가 필요합니까?',
-            a: '아니요. faster-whisper는 int8 양자화를 통해 CPU 추론을 지원하지만, float16 또는 int8_float16 연산 유형을 사용하는 NVIDIA GPU에서 CUDA를 활용할 때 가장 빠르게 동작합니다. Apple Metal GPU 가속 경로는 없으므로 Mac에서는 CPU에서만 동작합니다.',
+            a: '아니요. faster-whisper는 int8 양자화를 통해 CPU 추론을 지원하지만, float16 또는 int8_float16 연산 유형을 사용하는 NVIDIA GPU에서 CUDA를 활용할 때 가장 빠르게 동작합니다. Mac에서는 기본적으로 CPU에서 동작합니다. faster-whisper는 `cpu`, `cuda`, `auto` 장치만 문서화하며, CTranslate2 4.9.0에서 추가된 Apple Metal 백엔드(`device="mps"`)는 실험적이고 명시적으로 지정해야 합니다. PromptQuorum은 테스트하지 않았습니다.',
           },
           {
             q: 'faster-whisper는 원본 OpenAI Whisper보다 얼마나 빠릅니까?',
@@ -3165,7 +3399,31 @@ for segment in segments:
             q: 'faster-whisper는 현재 누가 관리합니까?',
             a: '이 프로젝트는 2023년 3월 Guillaume Klein이 만들었으며 현재는 GitHub의 SYSTRAN 조직에서 관리하고 있습니다. 최신 안정 버전은 v1.2.1이며, 2025년 10월 31일에 공개되었습니다.',
           },
-          { q: "faster-whisper의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1)에 따르면 GitHub의 faster-whisper 최신 릴리스는 2025년 10월 31일에 공개된 1.2.1입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "faster-whisper의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1)에 따르면 GitHub의 faster-whisper 최신 릴리스는 2025년 10월 31일에 공개된 1.2.1입니다. [저장소](https://github.com/SYSTRAN/faster-whisper) 자체는 그 릴리스 이후인 2026년 11월 25일에 마지막으로 push되었으므로, 태그가 붙은 버전 사이에도 개발은 계속되고 있습니다. PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          {
+            q: 'faster-whisper는 이름으로 어떤 Whisper 모델을 불러올 수 있나요?',
+            a: '이름을 전달하면 faster-whisper가 CTranslate2로 변환된 모델을 Hugging Face Hub에서 내려받습니다. tiny, base, small, medium(각각 영어 전용 .en 변형도 있음), large-v1, large-v2, large-v3, distil-large-v2, distil-large-v3, distil-large-v3.5, large-v3-turbo(별칭 turbo)를 사용할 수 있습니다. 이 목록은 프로젝트 [utils.py](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/utils.py)의 모델 표에서 가져온 것입니다. 작은 크기일수록 메모리를 적게 쓰고 빠르며, 크기가 클수록 정확도가 높아집니다. 직접 파인튜닝한 Whisper 모델은 ct2-transformers-converter로 변환할 수 있습니다.',
+          },
+          {
+            q: 'faster-whisper에는 어떤 CUDA 버전이 필요한가요?',
+            a: '프로젝트 README는 GPU 요구 사항으로 CUDA 12용 cuBLAS와 CUDA 12용 cuDNN 9를 제시하며, 최신 CTranslate2 버전은 CUDA 12와 cuDNN 9만 지원한다고 밝힙니다. 이전 환경에서는 ctranslate2를 4.4.0(CUDA 12와 cuDNN 8) 또는 3.24.0(CUDA 11과 cuDNN 8)으로 고정할 것을 제안합니다. faster-whisper README와 [CTranslate2 설치 안내](https://github.com/OpenNMT/CTranslate2/blob/master/docs/installation.md) 어디에도 CUDA 13에 대한 언급은 없으며, PromptQuorum도 테스트하지 않았습니다.',
+          },
+          {
+            q: 'faster-whisper는 Windows, macOS, AMD GPU에서 동작하나요?',
+            a: 'faster-whisper는 pip 패키지이며 README에 운영체제 제한이 명시되어 있지 않습니다. CTranslate2는 Linux, Windows, macOS용 wheel을 배포합니다. openai-whisper와 달리 오디오를 함께 포함된 PyAV 라이브러리로 디코딩하므로 FFmpeg를 따로 설치할 필요가 없습니다. NVIDIA GPU 가속에는 위에서 설명한 CUDA 12 라이브러리가 필요하며, Mac에서는 기본적으로 CPU에서 동작합니다. CTranslate2는 [릴리스 페이지](https://github.com/OpenNMT/CTranslate2/releases)에서 AMD RDNA 2·RDNA 3 GPU용 ROCm Python wheel도 제공하지만, faster-whisper는 ROCm을 문서화하지 않으며 PromptQuorum도 테스트하지 않았습니다.',
+          },
+          {
+            q: 'faster-whisper-xxl이란 무엇인가요?',
+            a: 'Faster-Whisper-XXL은 독립 개발자 Purfview가 [whisper-standalone-win](https://github.com/Purfview/whisper-standalone-win) 저장소에서 배포하는, faster-whisper 기반의 독립 실행형 명령줄 프로그램으로 Python을 설치하고 싶지 않은 사용자를 위한 것입니다. SYSTRAN/faster-whisper 라이브러리와는 별개의 프로젝트이며, 해당 README에 따르면 조정된 기본값과 실험적 설정이 포함되어 있습니다. PromptQuorum은 테스트하지 않았습니다.',
+          },
+          {
+            q: 'faster-whisper README의 벤치마크는 실제로 무엇을 보여 주나요?',
+            a: 'README는 NVIDIA RTX 3070 Ti 8GB(CUDA 12.4, beam size 5, faster-whisper v1.1.0)에서 large-v2 모델로 13분 분량의 오디오를 처리한 결과를 이렇게 제시합니다. openai/whisper fp16은 2분 23초, faster-whisper fp16은 1분 3초, int8은 59초, batch_size=8에서는 17초(VRAM 6,090 MB)이며, Flash Attention을 쓴 whisper.cpp는 1분 5초였습니다. 따라서 "최대 4배"라는 표제는 이 표의 단일 스트림 향상(약 2.3배)과 배치 처리 향상(약 8.4배) 사이에 있습니다. 또한 README는 openai/whisper의 기본 beam size가 1이고 faster-whisper는 5이므로 같은 beam size로 비교하라고 경고합니다. 이는 프로젝트가 직접 발표한 수치이며, PromptQuorum이 재현한 것은 아닙니다.',
+          },
+          {
+            q: 'faster-whisper는 한국어, 일본어 등 다른 언어를 지원하나요?',
+            a: 'faster-whisper는 다국어 Whisper 모델을 실행하므로 영어에만 한정되지 않습니다. `.transcribe()`에 `language="ko"`와 같은 언어 코드를 전달하십시오. 지정하지 않으면 프로젝트 docstring에 나온 대로 오디오의 처음 30초에서 언어를 감지합니다. 영어 전용 .en 모델(예: base.en)은 예외입니다. 언어별 정확도는 faster-whisper가 아니라 Whisper 모델이 결정하며, PromptQuorum은 이를 측정하지 않았습니다.',
+          },
         ],
       },
       verdict: {
@@ -3182,6 +3440,9 @@ for segment in segments:
           '[faster-whisper 릴리스](https://github.com/SYSTRAN/faster-whisper/releases) — v1.2.1(2025년 10월 31일)을 포함한 버전 이력.',
           '[faster-whisper 라이선스](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) — MIT 라이선스 전문.',
           '[GitHub의 CTranslate2](https://github.com/OpenNMT/CTranslate2) — faster-whisper가 기반으로 하는 추론 엔진.',
+          '[CTranslate2 4.9.0 릴리스 노트](https://github.com/OpenNMT/CTranslate2/releases/tag/v4.9.0) — 실험적인 Apple Metal 백엔드 도입(2026년 11월 10일).',
+          '[CTranslate2 하드웨어 지원](https://github.com/OpenNMT/CTranslate2/blob/master/docs/hardware_support.md) — 지원되는 CPU, NVIDIA GPU, AMD ROCm, Apple Metal.',
+          '[faster-whisper README](https://github.com/SYSTRAN/faster-whisper/blob/master/README.md) — 요구 사항(Python, CUDA 12, cuDNN 9), 벤치마크 표, 커뮤니티 통합.',
           '[OpenAI Whisper 발표](https://openai.com/index/whisper/) — 2022년 Whisper 모델의 최초 공개.',
         ],
       },
@@ -3206,7 +3467,7 @@ for segment in segments:
       url: 'https://www.promptquorum.com/ko/power-local-llm/faster-whisper-review',
       inLanguage: 'ko',
       datePublished: '2026-09-05',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
