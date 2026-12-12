@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { ollama: true, mcp: true, multiAgent: true, toolCalling: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-04', // GitHub release v2.66.0 (PyPI and GitHub releases API), read 2026-11-06
+  lastUpstreamUpdate: '2026-12-11', // GitHub release v2.81.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/pydantic/pydantic-ai/releases',
 }
