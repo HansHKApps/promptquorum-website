@@ -19,8 +19,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-en.webp',
@@ -61,9 +61,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Verified on GitHub: the last tagged release (v1.10.1) was published on 9 February 2025, and the last commit on the `dev` branch is from 2 March 2026 — check the repository for the current state.',
           'Free and open source under the AGPL-3.0 license; no official paid tier or hosted plan exists.',
           'The extension ecosystem — especially the ControlNet extension for pose and composition guidance — is the main reason it remains widely used despite slower core development.',
-          'Actively maintained alternatives: ComfyUI, InvokeAI and SD.Next all had pushes on 2026-11-02, while Forge, the fork built on AUTOMATIC1111, has had no push since 31 July 2025.',
+          'Actively maintained alternatives: ComfyUI, InvokeAI and SD.Next all had pushes on 2026-12-12, while Forge, the fork built on AUTOMATIC1111, has had no push since 31 July 2025.',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licensed under AGPL-3.0. Self-hosted only, with no official paid tier or hosted plan.',
           'Its main codebase has slowed since mid-2024: the last tagged release (v1.10.1) was published on 9 February 2025, and the last commit on the `dev` branch is from 2 March 2026 — check GitHub for the current state.',
           'The extension ecosystem, especially the ControlNet extension for pose/composition guidance, is its biggest remaining advantage — one of the largest and most documented sets of community add-ons of any local image-generation UI.',
-          'Actively maintained alternatives include ComfyUI, InvokeAI and SD.Next (pushes on 2026-11-02); Forge, the AUTOMATIC1111 fork, has had no push since 31 July 2025.',
+          'Actively maintained alternatives include ComfyUI, InvokeAI and SD.Next (pushes on 2026-12-12); Forge, the AUTOMATIC1111 fork, has had no push since 31 July 2025.',
         ],
         callouts: [
           {
@@ -156,17 +156,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Signal': 'Last tagged release', 'Verified status': 'v1.10.1 — code from July 27, 2024; release notes published February 9, 2025', 'Source': '[GitHub releases](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { 'Signal': '`master` branch last commit', 'Verified status': 'July 27, 2024', 'Source': '[GitHub commit history](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { 'Signal': '`dev` branch last commit', 'Verified status': '2 March 2026 (merge of PR #17313); no commits on `dev` since', 'Source': 'GitHub commit history (verify current date before citing)' },
-          { 'Signal': 'Open issues', 'Verified status': '2,429 open (GitHub issue search, 2026-11-02)', 'Source': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { 'Signal': 'Open issues', 'Verified status': '2,427 open (GitHub issue search)', 'Source': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { 'Signal': 'Fork maintainer\'s own assessment', 'Verified status': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes" — a direct quote from the Forge project\'s own README', 'Source': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Signal': 'Forge (fork) last push', 'Verified status': '31 July 2025; its latest GitHub release is dated 5 February 2024', 'Source': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Signal': 'ControlNet extension last push', 'Verified status': '12 August 2024; no GitHub releases', 'Source': '[sd-webui-controlnet on GitHub](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          'This section states what could be verified directly against the GitHub API on 2026-11-02, rather than repeating secondhand claims. AUTOMATIC1111 has had no update since 2 March 2026: the stable `master` branch, which most one-click installers and documentation point to, has not changed since 27 July 2024, and the `dev` branch has no commits after 2 March 2026. The repository is not archived and the maintainer has not announced that it is abandoned, but it should be treated as possibly unmaintained.',
+          'This section states what could be verified directly against the GitHub API on 2026-12-12, rather than repeating secondhand claims. AUTOMATIC1111 has had no update since 2 March 2026: the stable `master` branch, which most one-click installers and documentation point to, has not changed since 27 July 2024, and the `dev` branch has no commits after 2 March 2026. The repository is not archived and the maintainer has not announced that it is abandoned, but it should be treated as possibly unmaintained.',
           'The most credible outside signal comes from lllyasviel, the developer of Forge, a fork built on AUTOMATIC1111\'s codebase. Forge\'s README says it will "sync with original WebUI every 90 days, or when important fixes," because "original SD-WebUI is almost static now." That is a fork maintainer\'s description of AUTOMATIC1111\'s pace, not a rumor. Forge itself has had no push since 31 July 2025, so it is no longer evidence of an active alternative.',
-          'None of this means AUTOMATIC1111 stops working. It remains functional for Stable Diffusion 1.5 and SDXL workflows, and its install base and tutorial coverage are still larger than most alternatives\'. The practical implication is about the future: readers who need support for newer model architectures or bug-fix turnaround should compare ComfyUI, InvokeAI and SD.Next, which all had pushes on 2026-11-02, using the comparison table below.',
+          'None of this means AUTOMATIC1111 stops working. It remains functional for Stable Diffusion 1.5 and SDXL workflows, and its install base and tutorial coverage are still larger than most alternatives\'. The practical implication is about the future: readers who need support for newer model architectures or bug-fix turnaround should compare ComfyUI, InvokeAI and SD.Next, which all had pushes on 2026-12-12, using the comparison table below.',
         ],
-        note: 'GitHub activity data changes continuously: the figures above were verified against the GitHub API on 2026-11-02. Check [the repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui) for the current numbers before relying on this table for a time-sensitive decision.',
+        note: 'GitHub activity data changes continuously: the figures above were verified against the GitHub API on 2026-12-12. Check [the repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui) for the current numbers before relying on this table for a time-sensitive decision.',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key trade-off': 'Smaller community and tutorial base than AUTOMATIC1111 despite feature parity or advantages',
           },
         ],
-        note: 'Maintenance pace is based on public push and release activity verified on GitHub on 2026-11-02 and can change — check each project\'s own repository before choosing based on activity level alone. See [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) for the underlying model comparison and [Local AI Image Generation vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud) for local-vs-cloud trade-offs.',
+        note: 'Maintenance pace is based on public push and release activity verified on GitHub on 2026-12-12 and can change — check each project\'s own repository before choosing based on activity level alone. See [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) for the underlying model comparison and [Local AI Image Generation vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud) for local-vs-cloud trade-offs.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -321,6 +321,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Is the ControlNet extension for AUTOMATIC1111 still maintained?',
             a: 'The sd-webui-controlnet repository was last pushed to on 12 August 2024 and has no GitHub releases. It is still widely used, but check its repository and open issues before relying on it for a production workflow.',
           },
+          {
+            q: 'Does AUTOMATIC1111 support Stable Diffusion 3?',
+            a: 'According to the project\'s [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md), version 1.10.0 (published 27 July 2024) added Stable Diffusion 3 support. The Euler sampler is recommended, DDIM and other timestamp samplers are not supported, and the T5 text model is disabled by default and can be enabled in settings. The changelog lists no support for newer model architectures, and the project has had no update since 2 March 2026. PromptQuorum has not tested SD3 in AUTOMATIC1111.',
+          },
+          {
+            q: 'How do I open AUTOMATIC1111 at 127.0.0.1:7860 and use its API?',
+            a: 'By default the web interface listens on port 7860 of your own computer, so `http://127.0.0.1:7860` opens it once the launch script has finished; the `--port` argument changes the port. Starting it with the `--api` command-line argument enables the API, and its interactive documentation is then available at `http://127.0.0.1:7860/docs`. The `--listen` argument makes the server reachable from other computers on your network, so use it only on networks you trust. Source: the project\'s [command-line wiki page](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings).',
+          },
+          {
+            q: 'Which AUTOMATIC1111 alternatives have recent releases?',
+            a: 'According to GitHub, ComfyUI published v0.48.0 on 9 December 2026 and InvokeAI published v7.0.0 on 6 December 2026, and ComfyUI, InvokeAI and SD.Next all had pushes on 12 December 2026. The latest GitHub release of Forge is dated 5 February 2024 and that of Fooocus (v2.5.5) 12 August 2024. PromptQuorum has not tested these versions.',
+          },
         ],
       },
       verdict: {
@@ -356,8 +368,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-de.webp',
@@ -398,9 +410,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Auf GitHub geprüft: Die letzte getaggte Version (v1.10.1) wurde am 9. Februar 2025 veröffentlicht, der letzte Commit im `dev`-Branch stammt vom 2. März 2026 — den aktuellen Stand finden Sie im Repository.',
           'Kostenlos und Open Source unter der AGPL-3.0-Lizenz; es gibt keine offizielle kostenpflichtige Stufe oder gehostete Version.',
           'Das Extension-Ökosystem — insbesondere die ControlNet-Extension für Posen- und Kompositionssteuerung — ist der Hauptgrund, warum es trotz langsamerer Kernentwicklung breit genutzt bleibt.',
-          'Aktiv gepflegte Alternativen: ComfyUI, InvokeAI und SD.Next hatten am 2026-11-02 Pushes, während Forge, der auf AUTOMATIC1111 aufbauende Fork, seit dem 31. Juli 2025 keinen Push mehr hatte.',
+          'Aktiv gepflegte Alternativen: ComfyUI, InvokeAI und SD.Next hatten am 2026-12-12 Pushes, während Forge, der auf AUTOMATIC1111 aufbauende Fork, seit dem 31. Juli 2025 keinen Push mehr hatte.',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -431,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lizenziert unter AGPL-3.0. Ausschließlich Self-Hosting, ohne offizielle kostenpflichtige Stufe oder gehostete Version.',
           'Die Hauptcodebasis ist seit Mitte 2024 langsamer geworden: Die letzte getaggte Version (v1.10.1) wurde am 9. Februar 2025 veröffentlicht, der letzte Commit im `dev`-Branch stammt vom 2. März 2026 — den aktuellen Stand finden Sie auf GitHub.',
           'Das Extension-Ökosystem, insbesondere die ControlNet-Extension für Posen-/Kompositionssteuerung, ist der größte verbleibende Vorteil — eines der größten und am besten dokumentierten Sets an Community-Erweiterungen jeder lokalen Bildgenerierungs-UI.',
-          'Aktiv gepflegte Alternativen sind unter anderem ComfyUI, InvokeAI und SD.Next (Pushes am 2026-11-02); Forge, der AUTOMATIC1111-Fork, hatte seit dem 31. Juli 2025 keinen Push.',
+          'Aktiv gepflegte Alternativen sind unter anderem ComfyUI, InvokeAI und SD.Next (Pushes am 2026-12-12); Forge, der AUTOMATIC1111-Fork, hatte seit dem 31. Juli 2025 keinen Push.',
         ],
         callouts: [
           {
@@ -493,17 +505,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Signal': 'Letzter getaggter Release', 'Verifizierter Status': 'v1.10.1 — Code vom 27. Juli 2024; Release Notes veröffentlicht am 9. Februar 2025', 'Quelle': '[GitHub Releases](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { 'Signal': 'Letzter Commit im `master`-Branch', 'Verifizierter Status': '27. Juli 2024', 'Quelle': '[GitHub-Commit-Verlauf](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { 'Signal': 'Letzter Commit im `dev`-Branch', 'Verifizierter Status': '2. März 2026 (Merge von PR #17313); seitdem keine Commits auf `dev`', 'Quelle': 'GitHub-Commit-Verlauf (aktuelles Datum vor Zitat prüfen)' },
-          { 'Signal': 'Offene Issues', 'Verifizierter Status': '2.429 offen (GitHub-Issue-Suche, 2026-11-02)', 'Quelle': '[GitHub Issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { 'Signal': 'Offene Issues', 'Verifizierter Status': '2.427 offen (GitHub-Issue-Suche)', 'Quelle': '[GitHub Issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { 'Signal': 'Einschätzung des Fork-Maintainers', 'Verifizierter Status': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes" — Originalzitat aus dem README des Forge-Projekts', 'Quelle': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Signal': 'Forge (Fork): letzter Push', 'Verifizierter Status': '31. Juli 2025; das neueste GitHub-Release datiert vom 5. Februar 2024', 'Quelle': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Signal': 'ControlNet-Erweiterung: letzter Push', 'Verifizierter Status': '12. August 2024; keine GitHub-Releases', 'Quelle': '[sd-webui-controlnet auf GitHub](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          'Dieser Abschnitt nennt, was sich am 2026-11-02 direkt über die GitHub-API prüfen ließ, statt Aussagen aus zweiter Hand zu wiederholen. AUTOMATIC1111 hat seit dem 2. März 2026 kein Update erhalten: Der stabile `master`-Branch, auf den die meisten Ein-Klick-Installer und Dokumentationen verweisen, hat sich seit dem 27. Juli 2024 nicht geändert, und der `dev`-Branch hat keine Commits nach dem 2. März 2026. Das Repository ist nicht archiviert, und der Maintainer hat es nicht als aufgegeben erklärt, dennoch sollte es als möglicherweise ungepflegt gelten.',
+          'Dieser Abschnitt nennt, was sich am 2026-12-12 direkt über die GitHub-API prüfen ließ, statt Aussagen aus zweiter Hand zu wiederholen. AUTOMATIC1111 hat seit dem 2. März 2026 kein Update erhalten: Der stabile `master`-Branch, auf den die meisten Ein-Klick-Installer und Dokumentationen verweisen, hat sich seit dem 27. Juli 2024 nicht geändert, und der `dev`-Branch hat keine Commits nach dem 2. März 2026. Das Repository ist nicht archiviert, und der Maintainer hat es nicht als aufgegeben erklärt, dennoch sollte es als möglicherweise ungepflegt gelten.',
           'Das glaubwürdigste Signal von außen kommt von lllyasviel, dem Entwickler von Forge, einem Fork auf Basis der AUTOMATIC1111-Codebasis. Forges README sagt, es werde „sync with original WebUI every 90 days, or when important fixes“, weil „original SD-WebUI is almost static now“. Das ist die Beschreibung des Entwicklungstempos von AUTOMATIC1111 durch einen Fork-Maintainer, kein Gerücht. Forge selbst hat seit dem 31. Juli 2025 keinen Push erhalten und ist damit kein Beleg mehr für eine aktive Alternative.',
-          'All das bedeutet nicht, dass AUTOMATIC1111 aufhört zu funktionieren. Es bleibt für Stable-Diffusion-1.5- und SDXL-Workflows funktionsfähig, und Nutzerbasis und Tutorial-Abdeckung sind weiterhin größer als bei den meisten Alternativen. Die praktische Folge betrifft die Zukunft: Wer Unterstützung für neuere Modellarchitekturen oder schnelle Fehlerbehebung braucht, sollte ComfyUI, InvokeAI und SD.Next vergleichen, die am 2026-11-02 alle Pushes hatten – siehe die Vergleichstabelle unten.',
+          'All das bedeutet nicht, dass AUTOMATIC1111 aufhört zu funktionieren. Es bleibt für Stable-Diffusion-1.5- und SDXL-Workflows funktionsfähig, und Nutzerbasis und Tutorial-Abdeckung sind weiterhin größer als bei den meisten Alternativen. Die praktische Folge betrifft die Zukunft: Wer Unterstützung für neuere Modellarchitekturen oder schnelle Fehlerbehebung braucht, sollte ComfyUI, InvokeAI und SD.Next vergleichen, die am 2026-12-12 alle Pushes hatten – siehe die Vergleichstabelle unten.',
         ],
-        note: 'GitHub-Aktivitätsdaten ändern sich laufend: Die obigen Angaben wurden am 2026-11-02 über die GitHub-API geprüft. Prüfen Sie [das Repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui) auf aktuelle Zahlen, bevor Sie sich bei einer zeitkritischen Entscheidung auf diese Tabelle verlassen.',
+        note: 'GitHub-Aktivitätsdaten ändern sich laufend: Die obigen Angaben wurden am 2026-12-12 über die GitHub-API geprüft. Prüfen Sie [das Repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui) auf aktuelle Zahlen, bevor Sie sich bei einer zeitkritischen Entscheidung auf diese Tabelle verlassen.',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -590,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtigster Kompromiss': 'Kleinere Community und Tutorial-Basis als AUTOMATIC1111 trotz gleichwertiger oder besserer Funktionen',
           },
         ],
-        note: 'Das Wartungstempo beruht auf öffentlicher Push- und Release-Aktivität, die am 2026-11-02 auf GitHub geprüft wurde, und kann sich ändern — prüfen Sie das jeweilige Repository, bevor Sie allein nach der Aktivität entscheiden. Siehe [Stable-Diffusion-Review](/power-local-llm/stable-diffusion-review) für den Modellvergleich und [Lokale KI-Bildgenerierung vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud) für Vor- und Nachteile von lokal gegenüber Cloud.',
+        note: 'Das Wartungstempo beruht auf öffentlicher Push- und Release-Aktivität, die am 2026-12-12 auf GitHub geprüft wurde, und kann sich ändern — prüfen Sie das jeweilige Repository, bevor Sie allein nach der Aktivität entscheiden. Siehe [Stable-Diffusion-Review](/power-local-llm/stable-diffusion-review) für den Modellvergleich und [Lokale KI-Bildgenerierung vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud) für Vor- und Nachteile von lokal gegenüber Cloud.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -658,6 +670,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wird die ControlNet-Erweiterung für AUTOMATIC1111 noch gepflegt?',
             a: 'Das Repository sd-webui-controlnet erhielt seinen letzten Push am 12. August 2024 und hat keine GitHub-Releases. Die Erweiterung ist weiterhin weit verbreitet, doch prüfen Sie Repository und offene Issues, bevor Sie sich in einem Produktions-Workflow darauf verlassen.',
           },
+          {
+            q: 'Unterstützt AUTOMATIC1111 Stable Diffusion 3?',
+            a: 'Laut [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) des Projekts brachte Version 1.10.0 (veröffentlicht am 27. Juli 2024) Unterstützung für Stable Diffusion 3. Empfohlen wird der Euler-Sampler; DDIM und andere Timestep-Sampler werden nicht unterstützt, und das T5-Textmodell ist standardmäßig deaktiviert und lässt sich in den Einstellungen aktivieren. Der CHANGELOG nennt keine Unterstützung für neuere Modellarchitekturen, und das Projekt hat seit dem 2. März 2026 kein Update erhalten. PromptQuorum hat SD3 in AUTOMATIC1111 nicht getestet.',
+          },
+          {
+            q: 'Wie öffne ich AUTOMATIC1111 unter 127.0.0.1:7860 und nutze die API?',
+            a: 'Standardmäßig lauscht die Weboberfläche auf Port 7860 Ihres eigenen Rechners; nach Abschluss des Start-Skripts öffnet `http://127.0.0.1:7860` also die Oberfläche, und das Argument `--port` ändert den Port. Starten Sie sie mit dem Kommandozeilenargument `--api`, ist die API aktiv, und ihre interaktive Dokumentation steht unter `http://127.0.0.1:7860/docs` bereit. Mit `--listen` ist der Server auch für andere Rechner im Netzwerk erreichbar; nutzen Sie das nur in Netzwerken, denen Sie vertrauen. Quelle: [Kommandozeilen-Wiki des Projekts](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings).',
+          },
+          {
+            q: 'Welche Alternativen zu AUTOMATIC1111 haben aktuelle Releases?',
+            a: 'Laut GitHub veröffentlichte ComfyUI am 9. Dezember 2026 die Version v0.48.0 und InvokeAI am 6. Dezember 2026 die Version v7.0.0; ComfyUI, InvokeAI und SD.Next hatten am 12. Dezember 2026 alle Pushes. Das neueste GitHub-Release von Forge stammt vom 5. Februar 2024, das von Fooocus (v2.5.5) vom 12. August 2024. PromptQuorum hat diese Versionen nicht getestet.',
+          },
         ],
       },
       verdict: {
@@ -693,8 +717,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-es.webp',
@@ -735,9 +759,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Verificado en GitHub: la última versión etiquetada (v1.10.1) se publicó el 9 de febrero de 2025, y el último commit de la rama `dev` es del 2 de marzo de 2026 — consulta el repositorio para ver el estado actual.',
           'Gratuito y de código abierto bajo la licencia AGPL-3.0; no existe ningún nivel de pago oficial ni plan alojado.',
           'El ecosistema de extensiones —especialmente la extensión ControlNet para guiar pose y composición— es la principal razón por la que sigue siendo ampliamente usado pese al desarrollo más lento del núcleo.',
-          'Alternativas con mantenimiento activo: ComfyUI, InvokeAI y SD.Next tuvieron pushes el 2026-11-02, mientras que Forge, el fork basado en AUTOMATIC1111, no ha recibido ninguno desde el 31 de julio de 2025.',
+          'Alternativas con mantenimiento activo: ComfyUI, InvokeAI y SD.Next tuvieron pushes el 2026-12-12, mientras que Forge, el fork basado en AUTOMATIC1111, no ha recibido ninguno desde el 31 de julio de 2025.',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -768,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Con licencia AGPL-3.0. Solo de autoalojamiento, sin ningún nivel de pago oficial ni plan alojado.',
           'Su código principal se ha ralentizado desde mediados de 2024: la última versión etiquetada (v1.10.1) se publicó el 9 de febrero de 2025, y el último commit de la rama `dev` es del 2 de marzo de 2026 — consulta GitHub para ver el estado actual.',
           'El ecosistema de extensiones, especialmente la extensión ControlNet para guiar pose/composición, es su mayor ventaja restante — uno de los conjuntos más grandes y mejor documentados de complementos de la comunidad de cualquier UI de generación local de imágenes.',
-          'Entre las alternativas con mantenimiento activo están ComfyUI, InvokeAI y SD.Next (pushes el 2026-11-02); Forge, el fork de AUTOMATIC1111, no ha recibido ningún push desde el 31 de julio de 2025.',
+          'Entre las alternativas con mantenimiento activo están ComfyUI, InvokeAI y SD.Next (pushes el 2026-12-12); Forge, el fork de AUTOMATIC1111, no ha recibido ningún push desde el 31 de julio de 2025.',
         ],
         callouts: [
           {
@@ -830,17 +854,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Señal': 'Última versión etiquetada', 'Estado verificado': 'v1.10.1 — código del 27 de julio de 2024; notas de versión publicadas el 9 de febrero de 2025', 'Fuente': '[GitHub releases](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { 'Señal': 'Último commit en la rama `master`', 'Estado verificado': '27 de julio de 2024', 'Fuente': '[Historial de commits de GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { 'Señal': 'Último commit en la rama `dev`', 'Estado verificado': '2 de marzo de 2026 (fusión de la PR #17313); sin commits en `dev` desde entonces', 'Fuente': 'Historial de commits de GitHub (verifica la fecha actual antes de citarlo)' },
-          { 'Señal': 'Issues abiertos', 'Estado verificado': '2.429 abiertas (búsqueda de issues de GitHub, 2026-11-02)', 'Fuente': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { 'Señal': 'Issues abiertos', 'Estado verificado': '2.427 abiertas (búsqueda de issues de GitHub)', 'Fuente': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { 'Señal': 'Valoración propia del mantenedor del fork', 'Estado verificado': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes" — cita textual del propio README del proyecto Forge', 'Fuente': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Señal': 'Fork Forge: último push', 'Estado verificado': '31 de julio de 2025; su última release de GitHub es del 5 de febrero de 2024', 'Fuente': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Señal': 'Extensión ControlNet: último push', 'Estado verificado': '12 de agosto de 2024; sin releases de GitHub', 'Fuente': '[sd-webui-controlnet en GitHub](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          'Esta sección recoge lo que pudo verificarse directamente con la API de GitHub el 2026-11-02, en lugar de repetir afirmaciones de segunda mano. AUTOMATIC1111 no recibe actualizaciones desde el 2 de marzo de 2026: la rama estable `master`, a la que apuntan la mayoría de instaladores de un clic y de la documentación, no ha cambiado desde el 27 de julio de 2024, y la rama `dev` no tiene commits posteriores al 2 de marzo de 2026. El repositorio no está archivado y el mantenedor no ha anunciado su abandono, pero debe tratarse como posiblemente sin mantenimiento.',
+          'Esta sección recoge lo que pudo verificarse directamente con la API de GitHub el 2026-12-12, en lugar de repetir afirmaciones de segunda mano. AUTOMATIC1111 no recibe actualizaciones desde el 2 de marzo de 2026: la rama estable `master`, a la que apuntan la mayoría de instaladores de un clic y de la documentación, no ha cambiado desde el 27 de julio de 2024, y la rama `dev` no tiene commits posteriores al 2 de marzo de 2026. El repositorio no está archivado y el mantenedor no ha anunciado su abandono, pero debe tratarse como posiblemente sin mantenimiento.',
           'La señal externa más creíble viene de lllyasviel, el desarrollador de Forge, un fork construido sobre el código de AUTOMATIC1111. El README de Forge dice que se sincronizará «with original WebUI every 90 days, or when important fixes», porque «original SD-WebUI is almost static now». Es el mantenedor de un fork describiendo el ritmo de AUTOMATIC1111, no un rumor. El propio Forge no ha recibido ningún push desde el 31 de julio de 2025, así que ya no prueba que exista una alternativa activa.',
-          'Nada de esto significa que AUTOMATIC1111 deje de funcionar. Sigue siendo funcional para flujos de Stable Diffusion 1.5 y SDXL, y su base instalada y su cobertura de tutoriales siguen siendo mayores que las de la mayoría de alternativas. La implicación práctica es de futuro: quien necesite soporte para arquitecturas de modelo más nuevas o correcciones rápidas debería comparar ComfyUI, InvokeAI y SD.Next, que tuvieron pushes el 2026-11-02, con la tabla comparativa de abajo.',
+          'Nada de esto significa que AUTOMATIC1111 deje de funcionar. Sigue siendo funcional para flujos de Stable Diffusion 1.5 y SDXL, y su base instalada y su cobertura de tutoriales siguen siendo mayores que las de la mayoría de alternativas. La implicación práctica es de futuro: quien necesite soporte para arquitecturas de modelo más nuevas o correcciones rápidas debería comparar ComfyUI, InvokeAI y SD.Next, que tuvieron pushes el 2026-12-12, con la tabla comparativa de abajo.',
         ],
-        note: 'Los datos de actividad de GitHub cambian continuamente: las cifras anteriores se verificaron con la API de GitHub el 2026-11-02. Consulta [el repositorio](https://github.com/AUTOMATIC1111/stable-diffusion-webui) para ver las cifras actuales antes de apoyarte en esta tabla para una decisión urgente.',
+        note: 'Los datos de actividad de GitHub cambian continuamente: las cifras anteriores se verificaron con la API de GitHub el 2026-12-12. Consulta [el repositorio](https://github.com/AUTOMATIC1111/stable-diffusion-webui) para ver las cifras actuales antes de apoyarte en esta tabla para una decisión urgente.',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -927,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Compromiso clave': 'Comunidad y base de tutoriales más pequeñas que AUTOMATIC1111 pese a igualar o superar sus funciones',
           },
         ],
-        note: 'El ritmo de mantenimiento se basa en la actividad pública de push y releases verificada en GitHub el 2026-11-02 y puede cambiar — consulta el repositorio de cada proyecto antes de elegir solo por su nivel de actividad. Consulta la [reseña de Stable Diffusion](/power-local-llm/stable-diffusion-review) para la comparación de modelos y [Generación local de imágenes con IA frente a la nube](/power-local-llm/local-ai-image-generation-vs-cloud) para las ventajas e inconvenientes de local frente a nube.',
+        note: 'El ritmo de mantenimiento se basa en la actividad pública de push y releases verificada en GitHub el 2026-12-12 y puede cambiar — consulta el repositorio de cada proyecto antes de elegir solo por su nivel de actividad. Consulta la [reseña de Stable Diffusion](/power-local-llm/stable-diffusion-review) para la comparación de modelos y [Generación local de imágenes con IA frente a la nube](/power-local-llm/local-ai-image-generation-vs-cloud) para las ventajas e inconvenientes de local frente a nube.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -995,6 +1019,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Sigue manteniéndose la extensión ControlNet para AUTOMATIC1111?',
             a: 'El repositorio sd-webui-controlnet recibió su último push el 12 de agosto de 2024 y no tiene releases de GitHub. Se sigue usando mucho, pero revisa su repositorio y sus issues abiertas antes de depender de ella en un flujo de producción.',
           },
+          {
+            q: '¿AUTOMATIC1111 admite Stable Diffusion 3?',
+            a: 'Según el [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) del proyecto, la versión 1.10.0 (publicada el 27 de julio de 2024) añadió compatibilidad con Stable Diffusion 3. Se recomienda el sampler Euler; DDIM y otros samplers de pasos de tiempo no están admitidos, y el modelo de texto T5 viene desactivado por defecto y se puede activar en los ajustes. El changelog no menciona compatibilidad con arquitecturas de modelo más recientes, y el proyecto no recibe actualizaciones desde el 2 de marzo de 2026. PromptQuorum no ha probado SD3 en AUTOMATIC1111.',
+          },
+          {
+            q: '¿Cómo abro AUTOMATIC1111 en 127.0.0.1:7860 y uso su API?',
+            a: 'Por defecto, la interfaz web escucha en el puerto 7860 de tu propio equipo, así que `http://127.0.0.1:7860` la abre cuando termina el script de arranque; el argumento `--port` cambia el puerto. Si la inicias con el argumento de línea de comandos `--api`, se activa la API y su documentación interactiva queda disponible en `http://127.0.0.1:7860/docs`. El argumento `--listen` hace que el servidor sea accesible desde otros equipos de tu red, así que úsalo solo en redes de confianza. Fuente: la [página del wiki sobre la línea de comandos](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings).',
+          },
+          {
+            q: '¿Qué alternativas a AUTOMATIC1111 tienen versiones recientes?',
+            a: 'Según GitHub, ComfyUI publicó la v0.48.0 el 9 de diciembre de 2026 e InvokeAI publicó la v7.0.0 el 6 de diciembre de 2026; ComfyUI, InvokeAI y SD.Next tuvieron pushes el 12 de diciembre de 2026. La última versión de Forge en GitHub es del 5 de febrero de 2024 y la de Fooocus (v2.5.5), del 12 de agosto de 2024. PromptQuorum no ha probado estas versiones.',
+          },
         ],
       },
       verdict: {
@@ -1030,8 +1066,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-fr.webp',
@@ -1072,9 +1108,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vérifié sur GitHub : la dernière version étiquetée (v1.10.1) a été publiée le 9 février 2025, et le dernier commit de la branche `dev` date du 2 mars 2026 — consultez le dépôt pour l\'état actuel.',
           'Gratuit et open source sous licence AGPL-3.0 ; il n\'existe aucun palier payant officiel ni offre hébergée.',
           'L\'écosystème d\'extensions — notamment l\'extension ControlNet pour guider pose et composition — est la principale raison pour laquelle il reste largement utilisé malgré un développement de base plus lent.',
-          'Alternatives activement maintenues : ComfyUI, InvokeAI et SD.Next ont reçu des pushes le 2026-11-02, tandis que Forge, le fork bâti sur AUTOMATIC1111, n\'en a reçu aucun depuis le 31 juillet 2025.',
+          'Alternatives activement maintenues : ComfyUI, InvokeAI et SD.Next ont reçu des pushes le 2026-12-12, tandis que Forge, le fork bâti sur AUTOMATIC1111, n\'en a reçu aucun depuis le 31 juillet 2025.',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1105,7 +1141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sous licence AGPL-3.0. Uniquement auto-hébergé, sans aucun palier payant officiel ni offre hébergée.',
           'Sa base de code principale a ralenti depuis mi-2024 : la dernière version étiquetée (v1.10.1) a été publiée le 9 février 2025, et le dernier commit de la branche `dev` date du 2 mars 2026 — consultez GitHub pour l\'état actuel.',
           'L\'écosystème d\'extensions, notamment l\'extension ControlNet pour guider pose/composition, reste son plus grand atout — l\'un des plus vastes catalogues d\'extensions communautaires parmi les interfaces de génération d\'images en local.',
-          'Parmi les alternatives activement maintenues figurent ComfyUI, InvokeAI et SD.Next (pushes le 2026-11-02) ; Forge, le fork d\'AUTOMATIC1111, n\'a reçu aucun push depuis le 31 juillet 2025.',
+          'Parmi les alternatives activement maintenues figurent ComfyUI, InvokeAI et SD.Next (pushes le 2026-12-12) ; Forge, le fork d\'AUTOMATIC1111, n\'a reçu aucun push depuis le 31 juillet 2025.',
         ],
         callouts: [
           {
@@ -1167,17 +1203,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Signal': 'Dernière version taguée', 'État vérifié': 'v1.10.1 — code du 27 juillet 2024 ; notes de version publiées le 9 février 2025', 'Source': '[GitHub releases](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { 'Signal': 'Dernier commit sur la branche `master`', 'État vérifié': '27 juillet 2024', 'Source': '[Historique de commits GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { 'Signal': 'Dernier commit sur la branche `dev`', 'État vérifié': '2 mars 2026 (fusion de la PR #17313) ; aucun commit sur `dev` depuis', 'Source': 'Historique de commits GitHub (vérifiez la date actuelle avant de citer)' },
-          { 'Signal': 'Issues ouvertes', 'État vérifié': '2 429 ouvertes (recherche d\'issues GitHub, 2026-11-02)', 'Source': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { 'Signal': 'Issues ouvertes', 'État vérifié': '2 427 ouvertes (recherche d\'issues GitHub)', 'Source': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { 'Signal': 'Évaluation du mainteneur du fork', 'État vérifié': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes" — citation directe du README du projet Forge', 'Source': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Signal': 'Fork Forge : dernier push', 'État vérifié': '31 juillet 2025 ; sa dernière release GitHub date du 5 février 2024', 'Source': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Signal': 'Extension ControlNet : dernier push', 'État vérifié': '12 août 2024 ; aucune release GitHub', 'Source': '[sd-webui-controlnet sur GitHub](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          'Cette section indique ce qui a pu être vérifié directement auprès de l\'API GitHub le 2026-11-02, plutôt que de répéter des affirmations de seconde main. AUTOMATIC1111 n\'a reçu aucune mise à jour depuis le 2 mars 2026 : la branche stable `master`, vers laquelle pointent la plupart des installeurs en un clic et de la documentation, n\'a pas changé depuis le 27 juillet 2024, et la branche `dev` n\'a aucun commit après le 2 mars 2026. Le dépôt n\'est pas archivé et le mainteneur n\'a pas annoncé son abandon, mais il faut le considérer comme potentiellement non maintenu.',
+          'Cette section indique ce qui a pu être vérifié directement auprès de l\'API GitHub le 2026-12-12, plutôt que de répéter des affirmations de seconde main. AUTOMATIC1111 n\'a reçu aucune mise à jour depuis le 2 mars 2026 : la branche stable `master`, vers laquelle pointent la plupart des installeurs en un clic et de la documentation, n\'a pas changé depuis le 27 juillet 2024, et la branche `dev` n\'a aucun commit après le 2 mars 2026. Le dépôt n\'est pas archivé et le mainteneur n\'a pas annoncé son abandon, mais il faut le considérer comme potentiellement non maintenu.',
           'Le signal extérieur le plus crédible vient de lllyasviel, développeur de Forge, un fork bâti sur la base de code d\'AUTOMATIC1111. Le README de Forge indique qu\'il se synchronisera « with original WebUI every 90 days, or when important fixes », parce que « original SD-WebUI is almost static now ». C\'est le mainteneur d\'un fork qui décrit le rythme d\'AUTOMATIC1111, pas une rumeur. Forge lui-même n\'a reçu aucun push depuis le 31 juillet 2025 : il ne prouve donc plus l\'existence d\'une alternative active.',
-          'Rien de tout cela ne signifie qu\'AUTOMATIC1111 cesse de fonctionner. Il reste utilisable pour les workflows Stable Diffusion 1.5 et SDXL, et sa base installée et sa couverture de tutoriels restent supérieures à celles de la plupart des alternatives. L\'implication pratique concerne l\'avenir : qui a besoin de nouvelles architectures de modèles ou de corrections rapides devrait comparer ComfyUI, InvokeAI et SD.Next, tous poussés le 2026-11-02, grâce au tableau comparatif ci-dessous.',
+          'Rien de tout cela ne signifie qu\'AUTOMATIC1111 cesse de fonctionner. Il reste utilisable pour les workflows Stable Diffusion 1.5 et SDXL, et sa base installée et sa couverture de tutoriels restent supérieures à celles de la plupart des alternatives. L\'implication pratique concerne l\'avenir : qui a besoin de nouvelles architectures de modèles ou de corrections rapides devrait comparer ComfyUI, InvokeAI et SD.Next, tous poussés le 2026-12-12, grâce au tableau comparatif ci-dessous.',
         ],
-        note: 'Les données d\'activité GitHub évoluent en continu : les chiffres ci-dessus ont été vérifiés auprès de l\'API GitHub le 2026-11-02. Consultez [le dépôt](https://github.com/AUTOMATIC1111/stable-diffusion-webui) pour les valeurs actuelles avant de vous fier à ce tableau pour une décision urgente.',
+        note: 'Les données d\'activité GitHub évoluent en continu : les chiffres ci-dessus ont été vérifiés auprès de l\'API GitHub le 2026-12-12. Consultez [le dépôt](https://github.com/AUTOMATIC1111/stable-diffusion-webui) pour les valeurs actuelles avant de vous fier à ce tableau pour une décision urgente.',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -1264,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Compromis clé': 'Communauté et base de tutoriels plus restreintes qu\'AUTOMATIC1111 malgré des fonctionnalités équivalentes ou supérieures',
           },
         ],
-        note: 'Le rythme de maintenance repose sur l\'activité publique de push et de release vérifiée sur GitHub le 2026-11-02 et peut changer — consultez le dépôt de chaque projet avant de choisir sur la seule base de l\'activité. Voir l\'[avis Stable Diffusion](/power-local-llm/stable-diffusion-review) pour la comparaison des modèles et [Génération d\'images IA locale vs cloud](/power-local-llm/local-ai-image-generation-vs-cloud) pour les compromis local/cloud.',
+        note: 'Le rythme de maintenance repose sur l\'activité publique de push et de release vérifiée sur GitHub le 2026-12-12 et peut changer — consultez le dépôt de chaque projet avant de choisir sur la seule base de l\'activité. Voir l\'[avis Stable Diffusion](/power-local-llm/stable-diffusion-review) pour la comparaison des modèles et [Génération d\'images IA locale vs cloud](/power-local-llm/local-ai-image-generation-vs-cloud) pour les compromis local/cloud.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1332,6 +1368,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'L\'extension ControlNet pour AUTOMATIC1111 est-elle toujours maintenue ?',
             a: 'Le dépôt sd-webui-controlnet a reçu son dernier push le 12 août 2024 et n\'a aucune release GitHub. Elle reste très utilisée, mais consultez son dépôt et ses issues ouvertes avant de vous y fier pour un workflow de production.',
           },
+          {
+            q: 'AUTOMATIC1111 prend-il en charge Stable Diffusion 3 ?',
+            a: 'Selon le [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) du projet, la version 1.10.0 (publiée le 27 juillet 2024) a ajouté la prise en charge de Stable Diffusion 3. Le sampler Euler est recommandé, DDIM et les autres samplers à pas de temps ne sont pas pris en charge, et le modèle de texte T5 est désactivé par défaut et peut être activé dans les réglages. Le changelog ne mentionne aucune prise en charge d\'architectures de modèles plus récentes, et le projet n\'a reçu aucune mise à jour depuis le 2 mars 2026. PromptQuorum n\'a pas testé SD3 dans AUTOMATIC1111.',
+          },
+          {
+            q: 'Comment ouvrir AUTOMATIC1111 sur 127.0.0.1:7860 et utiliser son API ?',
+            a: 'Par défaut, l\'interface web écoute sur le port 7860 de votre propre ordinateur : `http://127.0.0.1:7860` l\'ouvre donc une fois le script de lancement terminé, et l\'argument `--port` change le port. Lancée avec l\'argument de ligne de commande `--api`, l\'interface active l\'API, dont la documentation interactive est alors disponible à `http://127.0.0.1:7860/docs`. L\'argument `--listen` rend le serveur accessible depuis d\'autres ordinateurs du réseau ; ne l\'utilisez que sur des réseaux de confiance. Source : la [page wiki sur la ligne de commande](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings).',
+          },
+          {
+            q: 'Quelles alternatives à AUTOMATIC1111 ont des versions récentes ?',
+            a: 'D\'après GitHub, ComfyUI a publié la v0.48.0 le 9 décembre 2026 et InvokeAI la v7.0.0 le 6 décembre 2026 ; ComfyUI, InvokeAI et SD.Next ont tous reçu des pushes le 12 décembre 2026. La dernière version GitHub de Forge date du 5 février 2024, celle de Fooocus (v2.5.5) du 12 août 2024. PromptQuorum n\'a pas testé ces versions.',
+          },
         ],
       },
       verdict: {
@@ -1367,8 +1415,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-ja.webp',
@@ -1409,9 +1457,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GitHubで確認済み:最後のタグ付きリリース(v1.10.1)は2025年2月9日に公開され、`dev`ブランチの最後のコミットは2026年3月2日です。現在の状態はリポジトリで確認してください。',
           'AGPL-3.0ライセンスの下で無料かつオープンソース。公式の有料プランやホスティングプランは存在しません。',
           '拡張機能エコシステム、特にポーズや構図を誘導するControlNet拡張機能が、中核開発の減速にもかかわらず広く使われ続けている主な理由です。',
-          '積極的にメンテナンスされている代替:ComfyUI、InvokeAI、SD.Nextは2026-11-02にプッシュがありました。一方、AUTOMATIC1111をベースにしたフォークのForgeは2025年7月31日以降プッシュがありません。',
+          '積極的にメンテナンスされている代替:ComfyUI、InvokeAI、SD.Nextは2026-12-12にプッシュがありました。一方、AUTOMATIC1111をベースにしたフォークのForgeは2025年7月31日以降プッシュがありません。',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1442,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AGPL-3.0ライセンスの下で提供。セルフホスト専用で、公式の有料プランやホスティングプランはありません。',
           'メインのコードベースは2024年半ば以降ペースが落ちています。最後のタグ付きリリース(v1.10.1)は2025年2月9日に公開され、`dev`ブランチの最後のコミットは2026年3月2日です。現在の状態はGitHubで確認してください。',
           '拡張機能エコシステム、特にポーズ／構図誘導のためのControlNet拡張機能は、残された最大の強みです。ローカル画像生成UIの中でも最大級かつ最もドキュメント化されたコミュニティ拡張機能群の一つです。',
-          '積極的にメンテナンスされている代替には、ComfyUI、InvokeAI、SD.Next(2026-11-02にプッシュ)があります。AUTOMATIC1111のフォークであるForgeは、2025年7月31日以降プッシュがありません。',
+          '積極的にメンテナンスされている代替には、ComfyUI、InvokeAI、SD.Next(2026-12-12にプッシュ)があります。AUTOMATIC1111のフォークであるForgeは、2025年7月31日以降プッシュがありません。',
         ],
         callouts: [
           {
@@ -1504,17 +1552,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'シグナル': '最後にタグ付けされたリリース', '検証済みの状況': 'v1.10.1 — コードは2024年7月27日のもの。リリースノートは2025年2月9日に公開', '出典': '[GitHubリリース](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { 'シグナル': '`master`ブランチの最終コミット', '検証済みの状況': '2024年7月27日', '出典': '[GitHubコミット履歴](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { 'シグナル': '`dev`ブランチの最終コミット', '検証済みの状況': '2026年3月2日(PR #17313のマージ)。それ以降`dev`へのコミットなし', '出典': 'GitHubコミット履歴（引用前に最新日付を確認）' },
-          { 'シグナル': 'オープンなIssue数', '検証済みの状況': '2,429件がオープン(GitHub Issue検索、2026-11-02)', '出典': '[GitHub Issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { 'シグナル': 'オープンなIssue数', '検証済みの状況': '2,427件がオープン(GitHub Issue検索)', '出典': '[GitHub Issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { 'シグナル': 'フォーク開発者自身の評価', '検証済みの状況': '「Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes」— Forgeプロジェクト自身のREADMEからの直接引用', '出典': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'シグナル': 'Forge(フォーク)の最終プッシュ', '検証済みの状況': '2025年7月31日。最新のGitHubリリースは2024年2月5日付', '出典': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'シグナル': 'ControlNet拡張の最終プッシュ', '検証済みの状況': '2024年8月12日。GitHubリリースなし', '出典': '[GitHubのsd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          'このセクションは、二次情報を繰り返すのではなく、2026-11-02にGitHub APIで直接確認できた内容を示します。AUTOMATIC1111は2026年3月2日以降更新されていません。ワンクリックインストーラーや多くのドキュメントが指す安定版の`master`ブランチは2024年7月27日から変わっておらず、`dev`ブランチにも2026年3月2日より後のコミットはありません。リポジトリはアーカイブされておらず、メンテナーが放棄を表明したわけでもありませんが、メンテナンスされていない可能性があるものとして扱うべきです。',
+          'このセクションは、二次情報を繰り返すのではなく、2026-12-12にGitHub APIで直接確認できた内容を示します。AUTOMATIC1111は2026年3月2日以降更新されていません。ワンクリックインストーラーや多くのドキュメントが指す安定版の`master`ブランチは2024年7月27日から変わっておらず、`dev`ブランチにも2026年3月2日より後のコミットはありません。リポジトリはアーカイブされておらず、メンテナーが放棄を表明したわけでもありませんが、メンテナンスされていない可能性があるものとして扱うべきです。',
           '最も信頼できる外部のシグナルは、AUTOMATIC1111のコードベースを土台にしたフォークForgeの開発者、lllyasvielによるものです。ForgeのREADMEは「sync with original WebUI every 90 days, or when important fixes」と述べており、その理由として「original SD-WebUI is almost static now」を挙げています。これは噂ではなく、フォークのメンテナーによるAUTOMATIC1111の開発ペースの説明です。Forge自身も2025年7月31日以降プッシュがなく、活発な代替の証拠にはもうなりません。',
-          'これはAUTOMATIC1111が動かなくなるという意味ではありません。Stable Diffusion 1.5とSDXLのワークフローでは引き続き機能し、利用者数とチュートリアルの量も、ほとんどの代替より多いままです。実際の影響は将来にあります。新しいモデルアーキテクチャへの対応や迅速なバグ修正が必要な読者は、2026-11-02にプッシュがあったComfyUI、InvokeAI、SD.Nextを、下の比較表で比べてください。',
+          'これはAUTOMATIC1111が動かなくなるという意味ではありません。Stable Diffusion 1.5とSDXLのワークフローでは引き続き機能し、利用者数とチュートリアルの量も、ほとんどの代替より多いままです。実際の影響は将来にあります。新しいモデルアーキテクチャへの対応や迅速なバグ修正が必要な読者は、2026-12-12にプッシュがあったComfyUI、InvokeAI、SD.Nextを、下の比較表で比べてください。',
         ],
-        note: 'GitHubの活動データは絶えず変化します。上記の数値は2026-11-02にGitHub APIで確認したものです。時間的に重要な判断にこの表を使う前に、[リポジトリ](https://github.com/AUTOMATIC1111/stable-diffusion-webui)で最新の数値を確認してください。',
+        note: 'GitHubの活動データは絶えず変化します。上記の数値は2026-12-12にGitHub APIで確認したものです。時間的に重要な判断にこの表を使う前に、[リポジトリ](https://github.com/AUTOMATIC1111/stable-diffusion-webui)で最新の数値を確認してください。',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -1601,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主なトレードオフ': '機能面で同等かそれ以上にもかかわらず、AUTOMATIC1111よりコミュニティとチュートリアル基盤は小規模',
           },
         ],
-        note: '保守のペースは、2026-11-02にGitHubで確認した公開のプッシュとリリースの活動に基づいており、変わる可能性があります。活動量だけで選ぶ前に、各プロジェクトのリポジトリを確認してください。基盤モデルの比較は[Stable Diffusionレビュー](/power-local-llm/stable-diffusion-review)、ローカルとクラウドの得失は[ローカルAI画像生成とクラウドの比較](/power-local-llm/local-ai-image-generation-vs-cloud)をご覧ください。',
+        note: '保守のペースは、2026-12-12にGitHubで確認した公開のプッシュとリリースの活動に基づいており、変わる可能性があります。活動量だけで選ぶ前に、各プロジェクトのリポジトリを確認してください。基盤モデルの比較は[Stable Diffusionレビュー](/power-local-llm/stable-diffusion-review)、ローカルとクラウドの得失は[ローカルAI画像生成とクラウドの比較](/power-local-llm/local-ai-image-generation-vs-cloud)をご覧ください。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1669,6 +1717,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'AUTOMATIC1111用のControlNet拡張は今もメンテナンスされていますか?',
             a: 'sd-webui-controlnetリポジトリの最後のプッシュは2024年8月12日で、GitHubリリースはありません。今も広く使われていますが、本番のワークフローで頼る前に、リポジトリとオープンなIssueを確認してください。',
           },
+          {
+            q: 'AUTOMATIC1111はStable Diffusion 3に対応していますか？',
+            a: 'プロジェクトの[CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md)によると、バージョン1.10.0(2024年7月27日公開)でStable Diffusion 3のサポートが追加されました。Eulerサンプラーが推奨で、DDIMなどのタイムステップ系サンプラーは非対応、T5テキストモデルは既定で無効のため設定で有効にします。それより新しいモデルアーキテクチャへの対応はCHANGELOGに記載がなく、プロジェクトは2026年3月2日以降更新されていません。PromptQuorumはAUTOMATIC1111でのSD3を検証していません。',
+          },
+          {
+            q: '127.0.0.1:7860でAUTOMATIC1111を開く方法と、APIの使い方は？',
+            a: '既定では、Web UIは自分のコンピューターのポート7860で待ち受けます。起動スクリプトが完了したら`http://127.0.0.1:7860`で開け、`--port`引数でポートを変更できます。コマンドライン引数`--api`を付けて起動するとAPIが有効になり、対話型ドキュメントは`http://127.0.0.1:7860/docs`で確認できます。`--listen`を付けると同じネットワーク内の他のコンピューターからもアクセスできるため、信頼できるネットワークでのみ使用してください。出典：プロジェクトの[コマンドラインWikiページ](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings)。',
+          },
+          {
+            q: 'AUTOMATIC1111の代替で、最近リリースがあるのはどれですか？',
+            a: 'GitHubによると、ComfyUIは2026年12月9日にv0.48.0を、InvokeAIは2026年12月6日にv7.0.0を公開しており、ComfyUI、InvokeAI、SD.Nextはいずれも2026年12月12日にプッシュがありました。ForgeのGitHub最新リリースは2024年2月5日、Fooocus(v2.5.5)は2024年8月12日です。PromptQuorumはこれらのバージョンを検証していません。',
+          },
         ],
       },
       verdict: {
@@ -1704,8 +1764,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-pt.webp',
@@ -1746,9 +1806,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Verificado no GitHub: a última versão com tag (v1.10.1) foi publicada em 9 de fevereiro de 2025, e o último commit da branch `dev` é de 2 de março de 2026 — consulte o repositório para ver o estado atual.',
           'Gratuito e de código aberto sob a licença AGPL-3.0; não existe nenhum nível pago oficial nem plano hospedado.',
           'O ecossistema de extensões — especialmente a extensão ControlNet para orientar pose e composição — é o principal motivo pelo qual continua amplamente usado apesar do desenvolvimento mais lento do núcleo.',
-          'Alternativas com manutenção ativa: ComfyUI, InvokeAI e SD.Next tiveram pushes em 2026-11-02, enquanto o Forge, o fork baseado no AUTOMATIC1111, não recebe push desde 31 de julho de 2025.',
+          'Alternativas com manutenção ativa: ComfyUI, InvokeAI e SD.Next tiveram pushes em 2026-12-12, enquanto o Forge, o fork baseado no AUTOMATIC1111, não recebe push desde 31 de julho de 2025.',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1779,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licenciado sob AGPL-3.0. Somente autoalojado, sem nenhum nível pago oficial nem plano hospedado.',
           'Seu código principal desacelerou desde meados de 2024: a última versão com tag (v1.10.1) foi publicada em 9 de fevereiro de 2025, e o último commit da branch `dev` é de 2 de março de 2026 — consulte o GitHub para ver o estado atual.',
           'O ecossistema de extensões, especialmente a extensão ControlNet para orientar pose/composição, é sua maior vantagem restante — um dos maiores e mais bem documentados conjuntos de complementos da comunidade entre as UIs de geração local de imagens.',
-          'Entre as alternativas com manutenção ativa estão ComfyUI, InvokeAI e SD.Next (pushes em 2026-11-02); o Forge, o fork do AUTOMATIC1111, não recebe push desde 31 de julho de 2025.',
+          'Entre as alternativas com manutenção ativa estão ComfyUI, InvokeAI e SD.Next (pushes em 2026-12-12); o Forge, o fork do AUTOMATIC1111, não recebe push desde 31 de julho de 2025.',
         ],
         callouts: [
           {
@@ -1841,17 +1901,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Sinal': 'Último release com tag', 'Status verificado': 'v1.10.1 — código de 27 de julho de 2024; notas de lançamento publicadas em 9 de fevereiro de 2025', 'Fonte': '[GitHub releases](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { 'Sinal': 'Último commit na branch `master`', 'Status verificado': '27 de julho de 2024', 'Fonte': '[Histórico de commits do GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { 'Sinal': 'Último commit na branch `dev`', 'Status verificado': '2 de março de 2026 (merge da PR #17313); sem commits na `dev` desde então', 'Fonte': 'Histórico de commits do GitHub (verifique a data atual antes de citar)' },
-          { 'Sinal': 'Issues abertas', 'Status verificado': '2.429 abertas (busca de issues do GitHub, 2026-11-02)', 'Fonte': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { 'Sinal': 'Issues abertas', 'Status verificado': '2.427 abertas (busca de issues do GitHub)', 'Fonte': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { 'Sinal': 'Avaliação do próprio mantenedor do fork', 'Status verificado': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes" — citação direta do próprio README do projeto Forge', 'Fonte': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Sinal': 'Fork Forge: último push', 'Status verificado': '31 de julho de 2025; a última release do GitHub é de 5 de fevereiro de 2024', 'Fonte': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'Sinal': 'Extensão ControlNet: último push', 'Status verificado': '12 de agosto de 2024; sem releases no GitHub', 'Fonte': '[sd-webui-controlnet no GitHub](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          'Esta seção apresenta o que foi possível verificar diretamente na API do GitHub em 2026-11-02, em vez de repetir afirmações de segunda mão. O AUTOMATIC1111 não recebe atualizações desde 2 de março de 2026: a branch estável `master`, para a qual apontam a maioria dos instaladores de um clique e da documentação, não muda desde 27 de julho de 2024, e a branch `dev` não tem commits depois de 2 de março de 2026. O repositório não está arquivado e o mantenedor não anunciou seu abandono, mas ele deve ser tratado como possivelmente sem manutenção.',
+          'Esta seção apresenta o que foi possível verificar diretamente na API do GitHub em 2026-12-12, em vez de repetir afirmações de segunda mão. O AUTOMATIC1111 não recebe atualizações desde 2 de março de 2026: a branch estável `master`, para a qual apontam a maioria dos instaladores de um clique e da documentação, não muda desde 27 de julho de 2024, e a branch `dev` não tem commits depois de 2 de março de 2026. O repositório não está arquivado e o mantenedor não anunciou seu abandono, mas ele deve ser tratado como possivelmente sem manutenção.',
           'O sinal externo mais crível vem de lllyasviel, desenvolvedor do Forge, um fork construído sobre o código do AUTOMATIC1111. O README do Forge diz que ele vai se sincronizar «with original WebUI every 90 days, or when important fixes», porque «original SD-WebUI is almost static now». É o mantenedor de um fork descrevendo o ritmo do AUTOMATIC1111, não um boato. O próprio Forge não recebe push desde 31 de julho de 2025, portanto já não comprova uma alternativa ativa.',
-          'Nada disso significa que o AUTOMATIC1111 deixe de funcionar. Ele continua funcional para fluxos com Stable Diffusion 1.5 e SDXL, e sua base instalada e a cobertura de tutoriais ainda são maiores que as da maioria das alternativas. A implicação prática é para o futuro: quem precisa de suporte a arquiteturas de modelo mais novas ou de correções rápidas deve comparar ComfyUI, InvokeAI e SD.Next, que tiveram pushes em 2026-11-02, usando a tabela comparativa abaixo.',
+          'Nada disso significa que o AUTOMATIC1111 deixe de funcionar. Ele continua funcional para fluxos com Stable Diffusion 1.5 e SDXL, e sua base instalada e a cobertura de tutoriais ainda são maiores que as da maioria das alternativas. A implicação prática é para o futuro: quem precisa de suporte a arquiteturas de modelo mais novas ou de correções rápidas deve comparar ComfyUI, InvokeAI e SD.Next, que tiveram pushes em 2026-12-12, usando a tabela comparativa abaixo.',
         ],
-        note: 'Os dados de atividade do GitHub mudam continuamente: os números acima foram verificados na API do GitHub em 2026-11-02. Consulte [o repositório](https://github.com/AUTOMATIC1111/stable-diffusion-webui) para ver os números atuais antes de basear uma decisão urgente nesta tabela.',
+        note: 'Os dados de atividade do GitHub mudam continuamente: os números acima foram verificados na API do GitHub em 2026-12-12. Consulte [o repositório](https://github.com/AUTOMATIC1111/stable-diffusion-webui) para ver os números atuais antes de basear uma decisão urgente nesta tabela.',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -1938,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Principal trade-off': 'Comunidade e base de tutoriais menores que o AUTOMATIC1111 apesar da paridade ou vantagem em recursos',
           },
         ],
-        note: 'O ritmo de manutenção baseia-se na atividade pública de push e releases verificada no GitHub em 2026-11-02 e pode mudar — consulte o repositório de cada projeto antes de escolher apenas pelo nível de atividade. Veja a [análise do Stable Diffusion](/power-local-llm/stable-diffusion-review) para a comparação de modelos e [Geração local de imagens com IA vs. nuvem](/power-local-llm/local-ai-image-generation-vs-cloud) para os prós e contras de local vs. nuvem.',
+        note: 'O ritmo de manutenção baseia-se na atividade pública de push e releases verificada no GitHub em 2026-12-12 e pode mudar — consulte o repositório de cada projeto antes de escolher apenas pelo nível de atividade. Veja a [análise do Stable Diffusion](/power-local-llm/stable-diffusion-review) para a comparação de modelos e [Geração local de imagens com IA vs. nuvem](/power-local-llm/local-ai-image-generation-vs-cloud) para os prós e contras de local vs. nuvem.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2006,6 +2066,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'A extensão ControlNet para o AUTOMATIC1111 ainda é mantida?',
             a: 'O repositório sd-webui-controlnet recebeu seu último push em 12 de agosto de 2024 e não tem releases no GitHub. Ela continua muito usada, mas consulte o repositório e as issues abertas antes de depender dela em um fluxo de produção.',
           },
+          {
+            q: 'O AUTOMATIC1111 oferece suporte ao Stable Diffusion 3?',
+            a: 'Segundo o [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) do projeto, a versão 1.10.0 (publicada em 27 de julho de 2024) adicionou suporte ao Stable Diffusion 3. O sampler Euler é recomendado; DDIM e outros samplers de timestep não são suportados, e o modelo de texto T5 vem desativado por padrão e pode ser ativado nas configurações. O changelog não lista suporte a arquiteturas de modelo mais novas, e o projeto não recebe atualizações desde 2 de março de 2026. O PromptQuorum não testou o SD3 no AUTOMATIC1111.',
+          },
+          {
+            q: 'Como abrir o AUTOMATIC1111 em 127.0.0.1:7860 e usar a API?',
+            a: 'Por padrão, a interface web escuta na porta 7860 do seu próprio computador; assim, `http://127.0.0.1:7860` a abre quando o script de inicialização termina, e o argumento `--port` muda a porta. Se você iniciá-la com o argumento de linha de comando `--api`, a API é ativada e a documentação interativa fica disponível em `http://127.0.0.1:7860/docs`. O argumento `--listen` torna o servidor acessível a outros computadores da sua rede; use-o apenas em redes em que você confia. Fonte: a [página da wiki sobre linha de comando](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings).',
+          },
+          {
+            q: 'Quais alternativas ao AUTOMATIC1111 têm lançamentos recentes?',
+            a: 'Segundo o GitHub, o ComfyUI publicou a v0.48.0 em 9 de dezembro de 2026 e o InvokeAI publicou a v7.0.0 em 6 de dezembro de 2026; ComfyUI, InvokeAI e SD.Next tiveram pushes em 12 de dezembro de 2026. O último lançamento do Forge no GitHub é de 5 de fevereiro de 2024 e o do Fooocus (v2.5.5), de 12 de agosto de 2024. O PromptQuorum não testou essas versões.',
+          },
         ],
       },
       verdict: {
@@ -2041,8 +2113,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-ar.webp',
@@ -2083,9 +2155,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تم التحقق على GitHub: نُشر آخر إصدار موسوم (v1.10.1) في 9 فبراير 2025، وآخر التزام في فرع `dev` بتاريخ 2 مارس 2026 — راجع المستودع لمعرفة الحالة الراهنة.',
           'مجاني ومفتوح المصدر بموجب ترخيص AGPL-3.0؛ لا يوجد أي مستوى مدفوع رسمي أو خطة استضافة.',
           'نظام الإضافات — وخصوصًا إضافة ControlNet لتوجيه الوضعية والتكوين — هو السبب الرئيسي وراء استمرار استخدامه على نطاق واسع رغم تباطؤ تطوير النواة.',
-          'بدائل مصانة بنشاط: تلقّت ComfyUI وInvokeAI وSD.Next دفعات تعديلات في 2026-11-02، بينما لم يتلقَّ Forge، النسخة المتفرعة المبنية على AUTOMATIC1111، أي دفعة منذ 31 يوليو 2025.',
+          'بدائل مصانة بنشاط: تلقّت ComfyUI وInvokeAI وSD.Next دفعات تعديلات في 2026-12-12، بينما لم يتلقَّ Forge، النسخة المتفرعة المبنية على AUTOMATIC1111، أي دفعة منذ 31 يوليو 2025.',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2116,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مرخّص بموجب AGPL-3.0. استضافة ذاتية فقط، دون أي مستوى مدفوع رسمي أو خطة استضافة.',
           'تباطأت شيفرته الرئيسية منذ منتصف 2024: نُشر آخر إصدار موسوم (v1.10.1) في 9 فبراير 2025، وآخر التزام في فرع `dev` بتاريخ 2 مارس 2026 — راجع GitHub لمعرفة الحالة الراهنة.',
           'يظل نظام الإضافات، وخصوصًا إضافة ControlNet لتوجيه الوضعية/التكوين، أكبر ميزة متبقية له — أحد أكبر مجموعات الإضافات المجتمعية وأكثرها توثيقًا بين واجهات توليد الصور المحلية.',
-          'من البدائل المصانة بنشاط ComfyUI وInvokeAI وSD.Next (دفعات تعديلات في 2026-11-02)؛ أما Forge، النسخة المتفرعة من AUTOMATIC1111، فلم يتلقَّ أي دفعة منذ 31 يوليو 2025.',
+          'من البدائل المصانة بنشاط ComfyUI وInvokeAI وSD.Next (دفعات تعديلات في 2026-12-12)؛ أما Forge، النسخة المتفرعة من AUTOMATIC1111، فلم يتلقَّ أي دفعة منذ 31 يوليو 2025.',
         ],
         callouts: [
           {
@@ -2178,17 +2250,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المؤشر': 'آخر إصدار موسوم', 'الحالة الموثقة': 'v1.10.1 — الشيفرة بتاريخ 27 يوليو 2024؛ نُشرت ملاحظات الإصدار في 9 فبراير 2025', 'المصدر': '[إصدارات GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { 'المؤشر': 'آخر تحديث في فرع `master`', 'الحالة الموثقة': '27 يوليو 2024', 'المصدر': '[سجل تحديثات GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { 'المؤشر': 'آخر تحديث في فرع `dev`', 'الحالة الموثقة': '2 مارس 2026 (دمج PR #17313)؛ لا التزامات في `dev` منذ ذلك الحين', 'المصدر': 'سجل تحديثات GitHub (تحقق من التاريخ الحالي قبل الاستشهاد به)' },
-          { 'المؤشر': 'المشكلات (issues) المفتوحة', 'الحالة الموثقة': '2,429 مفتوحة (بحث المشكلات في GitHub، 2026-11-02)', 'المصدر': '[مشكلات GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { 'المؤشر': 'المشكلات (issues) المفتوحة', 'الحالة الموثقة': '2,427 مفتوحة (بحث المشكلات في GitHub)', 'المصدر': '[مشكلات GitHub](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { 'المؤشر': 'تقييم مطوّر النسخة المشتقة نفسه', 'الحالة الموثقة': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes" — اقتباس مباشر من ملف README الخاص بمشروع Forge نفسه', 'المصدر': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'المؤشر': 'Forge (نسخة متفرعة): آخر دفعة', 'الحالة الموثقة': '31 يوليو 2025؛ وأحدث إصدار له على GitHub بتاريخ 5 فبراير 2024', 'المصدر': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { 'المؤشر': 'إضافة ControlNet: آخر دفعة', 'الحالة الموثقة': '12 أغسطس 2024؛ لا توجد إصدارات على GitHub', 'المصدر': '[sd-webui-controlnet على GitHub](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          'يعرض هذا القسم ما أمكن التحقق منه مباشرة عبر واجهة GitHub البرمجية في 2026-11-02، بدل تكرار ادعاءات من مصادر ثانوية. لم يتلقَّ AUTOMATIC1111 أي تحديث منذ 2 مارس 2026: فرع `master` المستقر، الذي تشير إليه أغلب مثبّتات النقرة الواحدة والوثائق، لم يتغيّر منذ 27 يوليو 2024، ولا توجد في فرع `dev` أي التزامات بعد 2 مارس 2026. المستودع غير مؤرشف ولم يعلن المشرف التخلي عنه، لكن ينبغي التعامل معه على أنه قد يكون غير مصان.',
+          'يعرض هذا القسم ما أمكن التحقق منه مباشرة عبر واجهة GitHub البرمجية في 2026-12-12، بدل تكرار ادعاءات من مصادر ثانوية. لم يتلقَّ AUTOMATIC1111 أي تحديث منذ 2 مارس 2026: فرع `master` المستقر، الذي تشير إليه أغلب مثبّتات النقرة الواحدة والوثائق، لم يتغيّر منذ 27 يوليو 2024، ولا توجد في فرع `dev` أي التزامات بعد 2 مارس 2026. المستودع غير مؤرشف ولم يعلن المشرف التخلي عنه، لكن ينبغي التعامل معه على أنه قد يكون غير مصان.',
           'أوثق إشارة خارجية تأتي من lllyasviel، مطوّر Forge، وهو نسخة متفرعة مبنية على شيفرة AUTOMATIC1111. يقول README الخاص بـ Forge إنه سيتزامن «with original WebUI every 90 days, or when important fixes» لأن «original SD-WebUI is almost static now». هذا وصف من مشرف نسخة متفرعة لوتيرة AUTOMATIC1111، وليس شائعة. وForge نفسه لم يتلقَّ أي دفعة منذ 31 يوليو 2025، فلم يعد دليلًا على وجود بديل نشط.',
-          'لا يعني ذلك كله أن AUTOMATIC1111 سيتوقف عن العمل. فهو ما زال يعمل مع سير عمل Stable Diffusion 1.5 وSDXL، وما زالت قاعدة مستخدميه وتغطية الشروحات أكبر من معظم البدائل. والأثر العملي يخص المستقبل: من يحتاج إلى دعم معماريات نماذج أحدث أو إلى إصلاح سريع للأخطاء عليه مقارنة ComfyUI وInvokeAI وSD.Next، التي تلقّت جميعها دفعات تعديلات في 2026-11-02، عبر جدول المقارنة أدناه.',
+          'لا يعني ذلك كله أن AUTOMATIC1111 سيتوقف عن العمل. فهو ما زال يعمل مع سير عمل Stable Diffusion 1.5 وSDXL، وما زالت قاعدة مستخدميه وتغطية الشروحات أكبر من معظم البدائل. والأثر العملي يخص المستقبل: من يحتاج إلى دعم معماريات نماذج أحدث أو إلى إصلاح سريع للأخطاء عليه مقارنة ComfyUI وInvokeAI وSD.Next، التي تلقّت جميعها دفعات تعديلات في 2026-12-12، عبر جدول المقارنة أدناه.',
         ],
-        note: 'تتغيّر بيانات نشاط GitHub باستمرار: تم التحقق من الأرقام أعلاه عبر واجهة GitHub البرمجية في 2026-11-02. راجع [المستودع](https://github.com/AUTOMATIC1111/stable-diffusion-webui) لمعرفة الأرقام الحالية قبل الاعتماد على هذا الجدول في قرار عاجل.',
+        note: 'تتغيّر بيانات نشاط GitHub باستمرار: تم التحقق من الأرقام أعلاه عبر واجهة GitHub البرمجية في 2026-12-12. راجع [المستودع](https://github.com/AUTOMATIC1111/stable-diffusion-webui) لمعرفة الأرقام الحالية قبل الاعتماد على هذا الجدول في قرار عاجل.',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -2275,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المفاضلة الرئيسية': 'مجتمع وقاعدة دروس تعليمية أصغر من AUTOMATIC1111 رغم تكافؤ الميزات أو تفوّقها',
           },
         ],
-        note: 'تستند وتيرة الصيانة إلى نشاط الدفعات والإصدارات العام الذي تم التحقق منه على GitHub في 2026-11-02، وقد تتغيّر — راجع مستودع كل مشروع قبل الاختيار بناءً على مستوى النشاط وحده. انظر [مراجعة Stable Diffusion](/power-local-llm/stable-diffusion-review) لمقارنة النماذج الأساسية، و[توليد الصور بالذكاء الاصطناعي محليًا مقابل السحابة](/power-local-llm/local-ai-image-generation-vs-cloud) لمفاضلات المحلي مقابل السحابي.',
+        note: 'تستند وتيرة الصيانة إلى نشاط الدفعات والإصدارات العام الذي تم التحقق منه على GitHub في 2026-12-12، وقد تتغيّر — راجع مستودع كل مشروع قبل الاختيار بناءً على مستوى النشاط وحده. انظر [مراجعة Stable Diffusion](/power-local-llm/stable-diffusion-review) لمقارنة النماذج الأساسية، و[توليد الصور بالذكاء الاصطناعي محليًا مقابل السحابة](/power-local-llm/local-ai-image-generation-vs-cloud) لمفاضلات المحلي مقابل السحابي.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2343,6 +2415,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل ما زالت إضافة ControlNet لـ AUTOMATIC1111 مصانة؟',
             a: 'تلقّى مستودع sd-webui-controlnet آخر دفعة في 12 أغسطس 2024 ولا توجد له إصدارات على GitHub. ما زالت شائعة الاستخدام، لكن راجع مستودعها ومشكلاتها المفتوحة قبل الاعتماد عليها في سير عمل إنتاجي.',
           },
+          {
+            q: 'هل يدعم AUTOMATIC1111 نموذج Stable Diffusion 3؟',
+            a: 'وفق ملف [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) الخاص بالمشروع، أضاف الإصدار 1.10.0 (نُشر في 27 يوليو 2024) دعم Stable Diffusion 3. يُوصى بمُعيّن العينات Euler، ولا يُدعم DDIM وغيره من مُعيّنات الخطوات الزمنية، ونموذج النص T5 معطّل افتراضياً ويمكن تفعيله من الإعدادات. لا يذكر ملف التغييرات دعماً لمعماريات نماذج أحدث، ولم يتلقَّ المشروع أي تحديث منذ 2 مارس 2026. لم تختبر PromptQuorum نموذج SD3 داخل AUTOMATIC1111.',
+          },
+          {
+            q: 'كيف أفتح AUTOMATIC1111 على 127.0.0.1:7860 وأستخدم واجهته البرمجية؟',
+            a: 'افتراضياً تستمع الواجهة على المنفذ 7860 في جهازك أنت، لذا يفتحها العنوان `http://127.0.0.1:7860` بعد انتهاء سكربت التشغيل، ويغيّر الوسيط `--port` المنفذ. عند التشغيل بوسيط سطر الأوامر `--api` تُفعَّل الواجهة البرمجية وتتوفر وثائقها التفاعلية على `http://127.0.0.1:7860/docs`. يتيح الوسيط `--listen` الوصول إلى الخادم من أجهزة أخرى في شبكتك، فاستخدمه في شبكات موثوقة فقط. المصدر: [صفحة ويكي سطر الأوامر](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings) في المشروع.',
+          },
+          {
+            q: 'أي بدائل AUTOMATIC1111 لديها إصدارات حديثة؟',
+            a: 'وفق GitHub، نشرت ComfyUI الإصدار v0.48.0 في 9 ديسمبر 2026 ونشرت InvokeAI الإصدار v7.0.0 في 6 ديسمبر 2026، وكان لدى ComfyUI وInvokeAI وSD.Next جميعاً دفعات تعديلات في 12 ديسمبر 2026. أحدث إصدار لـ Forge على GitHub مؤرخ في 5 فبراير 2024، وأحدث إصدار لـ Fooocus (v2.5.5) في 12 أغسطس 2024. لم تختبر PromptQuorum هذه الإصدارات.',
+          },
         ],
       },
       verdict: {
@@ -2378,8 +2462,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-zh.webp',
@@ -2420,9 +2504,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '已在 GitHub 上核实：最新的带标签版本（v1.10.1）发布于 2025 年 2 月 9 日，`dev` 分支的最后一次提交是 2026 年 3 月 2 日——请查看仓库了解当前状态。',
           '在AGPL-3.0许可下免费且开源；不存在任何官方付费层级或托管方案。',
           '扩展生态系统——尤其是用于引导姿势和构图的ControlNet扩展——是它在核心开发放缓的情况下仍被广泛使用的主要原因。',
-          '仍在积极维护的替代品：ComfyUI、InvokeAI 和 SD.Next 都在 2026-11-02 有推送，而基于 AUTOMATIC1111 的分支 Forge 自 2025 年 7 月 31 日起没有推送。',
+          '仍在积极维护的替代品：ComfyUI、InvokeAI 和 SD.Next 都在 2026-12-12 有推送，而基于 AUTOMATIC1111 的分支 Forge 自 2025 年 7 月 31 日起没有推送。',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2453,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '采用AGPL-3.0许可。仅支持自托管，没有任何官方付费层级或托管方案。',
           '其主代码库自 2024 年中以来明显放缓：最新的带标签版本（v1.10.1）发布于 2025 年 2 月 9 日，`dev` 分支的最后一次提交是 2026 年 3 月 2 日——请查看 GitHub 了解当前状态。',
           '扩展生态系统，尤其是用于姿势/构图引导的ControlNet扩展，是它保留下来的最大优势——在所有本地图像生成界面中，属于规模最大、文档最完善的社区扩展集合之一。',
-          '仍在积极维护的替代品包括 ComfyUI、InvokeAI 和 SD.Next（2026-11-02 有推送）；AUTOMATIC1111 的分支 Forge 自 2025 年 7 月 31 日起没有推送。',
+          '仍在积极维护的替代品包括 ComfyUI、InvokeAI 和 SD.Next（2026-12-12 有推送）；AUTOMATIC1111 的分支 Forge 自 2025 年 7 月 31 日起没有推送。',
         ],
         callouts: [
           {
@@ -2515,17 +2599,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '信号': '最后一个带标签的版本', '经核实的状态': 'v1.10.1——代码来自2024年7月27日；发布说明于2025年2月9日公布', '来源': '[GitHub releases](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { '信号': '`master`分支的最后一次提交', '经核实的状态': '2024年7月27日', '来源': '[GitHub提交历史](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { '信号': '`dev`分支的最后一次提交', '经核实的状态': '2026 年 3 月 2 日（合并 PR #17313）；此后 `dev` 没有新提交', '来源': 'GitHub提交历史（引用前请核实当前日期）' },
-          { '信号': '开放的Issue数量', '经核实的状态': '2,429 个开放（GitHub issue 搜索，2026-11-02）', '来源': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { '信号': '开放的Issue数量', '经核实的状态': '2,427 个开放（GitHub issue 搜索）', '来源': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { '信号': '分支维护者自己的评价', '经核实的状态': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes"——直接引自Forge项目自己的README', '来源': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { '信号': 'Forge（分支）最后一次推送', '经核实的状态': '2025 年 7 月 31 日；其最新的 GitHub release 日期为 2024 年 2 月 5 日', '来源': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { '信号': 'ControlNet 扩展最后一次推送', '经核实的状态': '2024 年 8 月 12 日；没有 GitHub release', '来源': '[GitHub 上的 sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          '本节说明的是 2026-11-02 能直接通过 GitHub API 核实的内容，而不是转述二手说法。AUTOMATIC1111 自 2026 年 3 月 2 日起没有更新：多数一键安装包和文档所指向的稳定 `master` 分支自 2024 年 7 月 27 日起没有变化，`dev` 分支在 2026 年 3 月 2 日之后也没有提交。仓库没有被归档，维护者也没有宣布放弃，但应将其视为可能已无人维护。',
+          '本节说明的是 2026-12-12 能直接通过 GitHub API 核实的内容，而不是转述二手说法。AUTOMATIC1111 自 2026 年 3 月 2 日起没有更新：多数一键安装包和文档所指向的稳定 `master` 分支自 2024 年 7 月 27 日起没有变化，`dev` 分支在 2026 年 3 月 2 日之后也没有提交。仓库没有被归档，维护者也没有宣布放弃，但应将其视为可能已无人维护。',
           '最可信的外部信号来自 Forge 的开发者 lllyasviel，Forge 是基于 AUTOMATIC1111 代码库的分支。Forge 的 README 写道它会“sync with original WebUI every 90 days, or when important fixes”，原因是“original SD-WebUI is almost static now”。这是分支维护者对 AUTOMATIC1111 开发节奏的描述，而不是传言。Forge 自身也已自 2025 年 7 月 31 日起没有推送，因此它不再能证明存在活跃的替代品。',
-          '这并不意味着 AUTOMATIC1111 会停止工作。它在 Stable Diffusion 1.5 和 SDXL 工作流中仍然可用，其用户基数和教程覆盖面也仍然大于多数替代品。实际影响在于未来：需要支持更新模型架构或快速修复漏洞的读者，应使用下面的对比表比较在 2026-11-02 都有推送的 ComfyUI、InvokeAI 和 SD.Next。',
+          '这并不意味着 AUTOMATIC1111 会停止工作。它在 Stable Diffusion 1.5 和 SDXL 工作流中仍然可用，其用户基数和教程覆盖面也仍然大于多数替代品。实际影响在于未来：需要支持更新模型架构或快速修复漏洞的读者，应使用下面的对比表比较在 2026-12-12 都有推送的 ComfyUI、InvokeAI 和 SD.Next。',
         ],
-        note: 'GitHub 活跃度数据在不断变化：上述数字已于 2026-11-02 通过 GitHub API 核实。在依据此表做出时间敏感的决定之前，请查看[仓库](https://github.com/AUTOMATIC1111/stable-diffusion-webui)获取当前数值。',
+        note: 'GitHub 活跃度数据在不断变化：上述数字已于 2026-12-12 通过 GitHub API 核实。在依据此表做出时间敏感的决定之前，请查看[仓库](https://github.com/AUTOMATIC1111/stable-diffusion-webui)获取当前数值。',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -2612,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '主要权衡': '尽管在功能上与AUTOMATIC1111相当甚至更优，但社区和教程基础更小',
           },
         ],
-        note: '维护节奏基于 2026-11-02 在 GitHub 上核实的公开推送和发布记录，可能会变化——仅凭活跃度做选择之前，请查看各项目自己的仓库。底层模型对比请见[Stable Diffusion 评测](/power-local-llm/stable-diffusion-review)，本地与云端的取舍请见[本地 AI 图像生成与云端对比](/power-local-llm/local-ai-image-generation-vs-cloud)。',
+        note: '维护节奏基于 2026-12-12 在 GitHub 上核实的公开推送和发布记录，可能会变化——仅凭活跃度做选择之前，请查看各项目自己的仓库。底层模型对比请见[Stable Diffusion 评测](/power-local-llm/stable-diffusion-review)，本地与云端的取舍请见[本地 AI 图像生成与云端对比](/power-local-llm/local-ai-image-generation-vs-cloud)。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2680,6 +2764,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'AUTOMATIC1111 的 ControlNet 扩展还在维护吗？',
             a: 'sd-webui-controlnet 仓库最后一次推送是在 2024 年 8 月 12 日，没有 GitHub release。它仍被广泛使用，但在生产工作流中依赖它之前，请查看其仓库和未解决的 issue。',
           },
+          {
+            q: 'AUTOMATIC1111 支持 Stable Diffusion 3 吗？',
+            a: '根据项目的 [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md)，1.10.0 版本（2024 年 7 月 27 日发布）加入了对 Stable Diffusion 3 的支持。推荐使用 Euler 采样器，DDIM 等时间步采样器不受支持，T5 文本模型默认关闭，可在设置中启用。该 CHANGELOG 未列出对更新模型架构的支持，项目自 2026 年 3 月 2 日起也没有更新。PromptQuorum 没有在 AUTOMATIC1111 中测试过 SD3。',
+          },
+          {
+            q: '如何通过 127.0.0.1:7860 打开 AUTOMATIC1111 并使用其 API？',
+            a: '默认情况下，网页界面监听你自己电脑的 7860 端口，启动脚本运行完成后，访问 `http://127.0.0.1:7860` 即可打开，`--port` 参数可更改端口。使用命令行参数 `--api` 启动会启用 API，其交互式文档位于 `http://127.0.0.1:7860/docs`。`--listen` 参数会让同一网络中的其他电脑也能访问该服务，请仅在可信网络中使用。来源：项目的[命令行 Wiki 页面](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings)。',
+          },
+          {
+            q: 'AUTOMATIC1111 的替代品中，哪些有近期发布的版本？',
+            a: '据 GitHub 显示，ComfyUI 于 2026 年 12 月 9 日发布 v0.48.0，InvokeAI 于 2026 年 12 月 6 日发布 v7.0.0，ComfyUI、InvokeAI 和 SD.Next 均在 2026 年 12 月 12 日有推送。Forge 在 GitHub 上的最新发布日期是 2024 年 2 月 5 日，Fooocus（v2.5.5）是 2024 年 8 月 12 日。PromptQuorum 没有测试过这些版本。',
+          },
         ],
       },
       verdict: {
@@ -2715,8 +2811,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-02',
-    next_refresh_due: '2027-05-02',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/automatic1111-review-hero-ko.webp',
@@ -2757,9 +2853,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GitHub에서 확인됨: 마지막 태그 릴리스(v1.10.1)는 2025년 2월 9일에 공개되었고, `dev` 브랜치의 마지막 커밋은 2026년 3월 2일입니다. 현재 상태는 저장소에서 확인하시기 바랍니다.',
           'AGPL-3.0 라이선스 아래 무료이자 오픈소스이며, 공식 유료 등급이나 호스팅 플랜은 존재하지 않습니다.',
           '확장 기능 생태계 — 특히 포즈와 구도를 유도하는 ControlNet 확장 기능 — 이 핵심 개발 속도가 느려졌음에도 여전히 널리 사용되는 주된 이유입니다.',
-          '활발히 유지보수되는 대안: ComfyUI, InvokeAI, SD.Next는 2026-11-02에 푸시가 있었으며, AUTOMATIC1111을 기반으로 한 포크 Forge는 2025년 7월 31일 이후 푸시가 없습니다.',
+          '활발히 유지보수되는 대안: ComfyUI, InvokeAI, SD.Next는 2026-12-12에 푸시가 있었으며, AUTOMATIC1111을 기반으로 한 포크 Forge는 2025년 7월 31일 이후 푸시가 없습니다.',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2790,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AGPL-3.0 라이선스로 제공됩니다. 오직 셀프 호스팅만 가능하며 공식 유료 등급이나 호스팅 플랜은 없습니다.',
           '핵심 코드베이스는 2024년 중반 이후 속도가 느려졌습니다. 마지막 태그 릴리스(v1.10.1)는 2025년 2월 9일에 공개되었고, `dev` 브랜치의 마지막 커밋은 2026년 3월 2일입니다. 현재 상태는 GitHub에서 확인하시기 바랍니다.',
           '확장 기능 생태계, 특히 포즈/구도 유도를 위한 ControlNet 확장 기능은 남아 있는 가장 큰 강점입니다 — 로컬 이미지 생성 UI 중에서도 가장 크고 문서화가 잘된 커뮤니티 확장 기능 모음 중 하나입니다.',
-          '활발히 유지보수되는 대안으로는 ComfyUI, InvokeAI, SD.Next(2026-11-02 푸시)가 있으며, AUTOMATIC1111의 포크인 Forge는 2025년 7월 31일 이후 푸시가 없습니다.',
+          '활발히 유지보수되는 대안으로는 ComfyUI, InvokeAI, SD.Next(2026-12-12 푸시)가 있으며, AUTOMATIC1111의 포크인 Forge는 2025년 7월 31일 이후 푸시가 없습니다.',
         ],
         callouts: [
           {
@@ -2852,17 +2948,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '신호': '마지막으로 태그가 지정된 릴리스', '검증된 상태': 'v1.10.1 — 코드는 2024년 7월 27일 기준; 릴리스 노트는 2025년 2월 9일 공개', '출처': '[GitHub releases](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases)' },
           { '신호': '`master` 브랜치의 마지막 커밋', '검증된 상태': '2024년 7월 27일', '출처': '[GitHub 커밋 기록](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commits/master)' },
           { '신호': '`dev` 브랜치의 마지막 커밋', '검증된 상태': '2026년 3월 2일(PR #17313 병합). 이후 `dev`에 커밋 없음', '출처': 'GitHub 커밋 기록(인용 전 최신 날짜 확인 필요)' },
-          { '신호': '열려 있는 이슈 수', '검증된 상태': '2,429건 열림(GitHub 이슈 검색, 2026-11-02)', '출처': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
+          { '신호': '열려 있는 이슈 수', '검증된 상태': '2,427건 열림(GitHub 이슈 검색)', '출처': '[GitHub issues](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues)' },
           { '신호': '포크 유지관리자 자신의 평가', '검증된 상태': '"Because original SD-WebUI is almost static now, Forge will sync with original WebUI every 90 days, or when important fixes" — Forge 프로젝트 자체 README에서 직접 인용', '출처': '[Forge README](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { '신호': 'Forge(포크) 마지막 푸시', '검증된 상태': '2025년 7월 31일. 최신 GitHub 릴리스는 2024년 2월 5일자', '출처': '[Forge on GitHub](https://github.com/lllyasviel/stable-diffusion-webui-forge)' },
           { '신호': 'ControlNet 확장 마지막 푸시', '검증된 상태': '2024년 8월 12일. GitHub 릴리스 없음', '출처': '[GitHub의 sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)' },
         ],
         content: [
-          '이 섹션은 2차 정보를 반복하는 대신 2026-11-02에 GitHub API로 직접 확인할 수 있었던 내용을 정리합니다. AUTOMATIC1111은 2026년 3월 2일 이후 업데이트가 없습니다. 대부분의 원클릭 설치 프로그램과 문서가 가리키는 안정판 `master` 브랜치는 2024년 7월 27일 이후 바뀌지 않았고, `dev` 브랜치에도 2026년 3월 2일 이후 커밋이 없습니다. 저장소는 보관(archived) 처리되지 않았고 메인테이너가 포기를 선언하지도 않았지만, 유지보수되지 않을 수 있는 프로젝트로 취급해야 합니다.',
+          '이 섹션은 2차 정보를 반복하는 대신 2026-12-12에 GitHub API로 직접 확인할 수 있었던 내용을 정리합니다. AUTOMATIC1111은 2026년 3월 2일 이후 업데이트가 없습니다. 대부분의 원클릭 설치 프로그램과 문서가 가리키는 안정판 `master` 브랜치는 2024년 7월 27일 이후 바뀌지 않았고, `dev` 브랜치에도 2026년 3월 2일 이후 커밋이 없습니다. 저장소는 보관(archived) 처리되지 않았고 메인테이너가 포기를 선언하지도 않았지만, 유지보수되지 않을 수 있는 프로젝트로 취급해야 합니다.',
           '가장 신뢰할 만한 외부 신호는 AUTOMATIC1111 코드베이스 위에 만들어진 포크 Forge의 개발자 lllyasviel에게서 나옵니다. Forge의 README는 "sync with original WebUI every 90 days, or when important fixes"라고 밝히며, 그 이유로 "original SD-WebUI is almost static now"를 듭니다. 이는 소문이 아니라 포크 메인테이너가 AUTOMATIC1111의 개발 속도를 설명한 것입니다. Forge 자신도 2025년 7월 31일 이후 푸시가 없어, 더 이상 활발한 대안의 증거가 되지 못합니다.',
-          '이것이 AUTOMATIC1111이 작동을 멈춘다는 뜻은 아닙니다. Stable Diffusion 1.5와 SDXL 워크플로에서는 여전히 작동하며, 사용자 기반과 튜토리얼 범위도 대부분의 대안보다 큽니다. 실질적인 영향은 앞으로의 일입니다. 더 새로운 모델 아키텍처 지원이나 빠른 버그 수정이 필요하다면, 아래 비교표를 이용해 2026-11-02에 모두 푸시가 있었던 ComfyUI, InvokeAI, SD.Next를 비교해 보시기 바랍니다.',
+          '이것이 AUTOMATIC1111이 작동을 멈춘다는 뜻은 아닙니다. Stable Diffusion 1.5와 SDXL 워크플로에서는 여전히 작동하며, 사용자 기반과 튜토리얼 범위도 대부분의 대안보다 큽니다. 실질적인 영향은 앞으로의 일입니다. 더 새로운 모델 아키텍처 지원이나 빠른 버그 수정이 필요하다면, 아래 비교표를 이용해 2026-12-12에 모두 푸시가 있었던 ComfyUI, InvokeAI, SD.Next를 비교해 보시기 바랍니다.',
         ],
-        note: 'GitHub 활동 데이터는 계속 바뀝니다. 위 수치는 2026-11-02에 GitHub API로 확인한 것입니다. 시간에 민감한 결정에 이 표를 사용하기 전에 [저장소](https://github.com/AUTOMATIC1111/stable-diffusion-webui)에서 현재 수치를 확인하시기 바랍니다.',
+        note: 'GitHub 활동 데이터는 계속 바뀝니다. 위 수치는 2026-12-12에 GitHub API로 확인한 것입니다. 시간에 민감한 결정에 이 표를 사용하기 전에 [저장소](https://github.com/AUTOMATIC1111/stable-diffusion-webui)에서 현재 수치를 확인하시기 바랍니다.',
       },
       extensionsControlnet: {
         id: 'extensions-controlnet',
@@ -2949,7 +3045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 트레이드오프': '기능 면에서 동등하거나 앞섬에도 불구하고 AUTOMATIC1111보다 커뮤니티와 튜토리얼 기반이 작음',
           },
         ],
-        note: '유지보수 속도는 2026-11-02에 GitHub에서 확인한 공개 푸시 및 릴리스 활동을 기준으로 하며 바뀔 수 있습니다. 활동 수준만으로 고르기 전에 각 프로젝트의 저장소를 확인하시기 바랍니다. 기반 모델 비교는 [Stable Diffusion 리뷰](/power-local-llm/stable-diffusion-review), 로컬과 클라우드의 장단점은 [로컬 AI 이미지 생성과 클라우드 비교](/power-local-llm/local-ai-image-generation-vs-cloud)를 참고하십시오.',
+        note: '유지보수 속도는 2026-12-12에 GitHub에서 확인한 공개 푸시 및 릴리스 활동을 기준으로 하며 바뀔 수 있습니다. 활동 수준만으로 고르기 전에 각 프로젝트의 저장소를 확인하시기 바랍니다. 기반 모델 비교는 [Stable Diffusion 리뷰](/power-local-llm/stable-diffusion-review), 로컬과 클라우드의 장단점은 [로컬 AI 이미지 생성과 클라우드 비교](/power-local-llm/local-ai-image-generation-vs-cloud)를 참고하십시오.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -3016,6 +3112,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'AUTOMATIC1111용 ControlNet 확장은 아직 유지보수되고 있나요?',
             a: 'sd-webui-controlnet 저장소의 마지막 푸시는 2024년 8월 12일이며 GitHub 릴리스는 없습니다. 여전히 널리 쓰이지만, 프로덕션 워크플로에서 의존하기 전에 저장소와 열려 있는 이슈를 확인하시기 바랍니다.',
+          },
+          {
+            q: 'AUTOMATIC1111은 Stable Diffusion 3를 지원합니까?',
+            a: '프로젝트의 [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md)에 따르면 버전 1.10.0(2024년 7월 27일 공개)에서 Stable Diffusion 3 지원이 추가되었습니다. Euler 샘플러가 권장되며 DDIM 등 타임스텝 샘플러는 지원되지 않고, T5 텍스트 모델은 기본적으로 꺼져 있어 설정에서 켤 수 있습니다. 더 새로운 모델 아키텍처 지원은 CHANGELOG에 기재되어 있지 않으며, 프로젝트는 2026년 3월 2일 이후 업데이트가 없습니다. PromptQuorum은 AUTOMATIC1111에서 SD3를 테스트하지 않았습니다.',
+          },
+          {
+            q: '127.0.0.1:7860에서 AUTOMATIC1111을 여는 방법과 API 사용법은 무엇입니까?',
+            a: '기본적으로 웹 인터페이스는 사용자 컴퓨터의 7860 포트에서 대기하므로, 실행 스크립트가 끝나면 `http://127.0.0.1:7860`으로 열 수 있으며 `--port` 인수로 포트를 바꿀 수 있습니다. 명령줄 인수 `--api`로 실행하면 API가 활성화되고 대화형 문서는 `http://127.0.0.1:7860/docs`에서 확인할 수 있습니다. `--listen` 인수를 쓰면 같은 네트워크의 다른 컴퓨터에서도 접속할 수 있으므로 신뢰할 수 있는 네트워크에서만 사용하시기 바랍니다. 출처: 프로젝트의 [명령줄 위키 페이지](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings).',
+          },
+          {
+            q: '최근 릴리스가 있는 AUTOMATIC1111 대안은 무엇입니까?',
+            a: 'GitHub에 따르면 ComfyUI는 2026년 12월 9일에 v0.48.0을, InvokeAI는 2026년 12월 6일에 v7.0.0을 공개했으며, ComfyUI, InvokeAI, SD.Next는 모두 2026년 12월 12일에 푸시가 있었습니다. Forge의 최신 GitHub 릴리스는 2024년 2월 5일, Fooocus(v2.5.5)는 2024년 8월 12일입니다. PromptQuorum은 이 버전들을 테스트하지 않았습니다.',
           },
         ],
       },
