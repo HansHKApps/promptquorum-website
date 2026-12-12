@@ -39,3 +39,140 @@
 - ⚠️ **لا تحديث منذ 15 مايو 2026: لم يشهد Open-LLM-VTuber أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Open-LLM-VTuber (الإصدار 1.2.1) رفيق محادثة صوتية مجاني ومفتوح المصدر مع شخصية Live2D، تثبّته وتشغّله بنفسك على Windows أو macOS أو Linux.** وفق المش
 - ⚠️ **自 2026年5月15日 以来没有更新：Open-LLM-VTuber 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **Open-LLM-VTuber（1.2.1 版）是一款带 Live2D 虚拟形象的免费开源语音聊天伴侣，由你在 Windows、macOS 或 Linux 上自行安装并运行。** 据项目称，所有组件都使用本地方案时可完全离线运行，但需要通过终端部署，且仓库自2026年2月11日以来没有功能性变更。
 - ⚠️ **2026년 5월 15일 이후 업데이트가 없습니다. Open-LLM-VTuber은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **Open-LLM-VTuber(버전 1.2.1)는 Live2D 아바타가 있는 무료 오픈소스 음성 채팅 동반자로, Windows, macOS, Linux에 직접 설치해 실행합니다.** 프로젝트에 따르면 모든 구성 요소를 로컬로 두면 완전히 오프라인으로 동작하지만, 설치는 터미널에서 해야 하며 저장소에는 2026년 2월 11일 이후 
+
+## 2026-12-12 (vs HEAD~1)
+- Open-LLM-VTuber is a free, open-source project that lets you talk to a language model by voice while a Live2D character answers on screen. You run it yourself on Windows, macOS or Linux and pick the speech recognition, language model and voice components. This review is based on the project website,
+- This review is based on the [project website](https://open-llm-vtuber.github.io), the [GitHub repository](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) and its release pages. PromptQuorum has not installed or run the software, so audio quality, latency and avatar behavior are not assessed.
+- **Maintenance outlook.** The README says a full v2.0 rewrite is in early planning and asks for no v1 feature requests; whether v1 will receive further fixes is not stated. The repository also has a v2 branch whose newest commit (11 January 2026) resets the v1 code for the rewrite; no v2 release exis
+- The latest release of Open-LLM-VTuber on GitHub is 1.2.1, published on 26 August 2025, according to the [project Releases page](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1). PromptQuorum has not tested this version.
+- Does Open-LLM-VTuber support Japanese and other languages?
+- The README lists text-to-speech translation, for example chatting in Chinese while the AI answers with a Japanese voice. Which languages work depends on the speech recognition, language model and voice you choose, because each is a separate component. PromptQuorum has not tested recognition or voice
+- Has Open-LLM-VTuber v2.0 been released?
+- No release is listed: the latest release is 1.2.1 (26 August 2025). The README describes v2.0 as a complete rewrite in early discussion and planning, and the repository has a v2 branch whose newest commit, from 11 January 2026, resets the v1 code for the rewrite. PromptQuorum has not tested any v2 c
+- Is the Live2D avatar of Open-LLM-VTuber open source?
+- The project's code is MIT-licensed, but the bundled Live2D sample models are licensed separately by Live2D Inc. under the [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/) and are not covered by the MIT license. The [README](https://gith
+- [Open-LLM-VTuber website](https://open-llm-vtuber.github.io) — project overview and feature list.
+- [Quick Start guide](https://open-llm-vtuber.github.io/en/docs/quick-start) — requirements, installation steps and desktop client notes.
+- [Open-LLM-VTuber on GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README, MIT license, Live2D notice and commit history.
+- [Backend releases](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — version 1.2.1 and download files.
+- [Desktop client releases](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — Windows and macOS installers.
+- Open-LLM-VTuber ist ein kostenloses Open-Source-Projekt, mit dem Sie per Sprache mit einem Sprachmodell sprechen, während eine Live2D-Figur auf dem Bildschirm antwortet. Sie betreiben es selbst unter Windows, macOS oder Linux und wählen Spracherkennung, Sprachmodell und Stimme selbst aus. Diese Reze
+- Diese Rezension stützt sich auf die [Projektwebsite](https://open-llm-vtuber.github.io), das [GitHub-Repository](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) und die Release-Seiten. PromptQuorum hat die Software weder installiert noch ausgeführt; Audioqualität, Latenz und Avatar-Verhalten wur
+- **Pflegeaussichten.** Die README sagt, ein komplettes v2.0 sei in früher Planung, und bittet um keine v1-Funktionswünsche; ob v1 weitere Korrekturen erhält, steht dort nicht. Das Repository hat außerdem einen v2-Branch, dessen neuester Commit (11. Januar 2026) den v1-Code für die Neuentwicklung zurü
+- Die neueste Version von Open-LLM-VTuber auf GitHub ist 1.2.1, veröffentlicht am 26. August 2025, laut der [Releases-Seite des Projekts](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1). PromptQuorum hat diese Version nicht getestet.
+- Unterstützt Open-LLM-VTuber Japanisch und andere Sprachen?
+- Die README nennt eine Übersetzung für die Sprachausgabe, zum Beispiel auf Chinesisch zu chatten, während die KI mit japanischer Stimme antwortet. Welche Sprachen funktionieren, hängt von der gewählten Spracherkennung, dem Sprachmodell und der Stimme ab, denn jede ist eine eigene Komponente. PromptQu
+- Ist Open-LLM-VTuber v2.0 bereits erschienen?
+- Nein, es ist kein Release aufgeführt: Das neueste Release ist 1.2.1 (26. August 2025). Die README beschreibt v2.0 als komplette Neuentwicklung in früher Diskussions- und Planungsphase, und das Repository hat einen v2-Branch, dessen neuester Commit vom 11. Januar 2026 den v1-Code für die Neuentwicklu
+- Ist der Live2D-Avatar von Open-LLM-VTuber Open Source?
+- Der Code des Projekts steht unter der MIT-Lizenz, die mitgelieferten Live2D-Beispielmodelle werden jedoch separat von Live2D Inc. unter der [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/) lizenziert und fallen nicht unter die MIT-Lizen
+- [Website von Open-LLM-VTuber](https://open-llm-vtuber.github.io) — Projektüberblick und Funktionsliste.
+- [Schnellstart-Anleitung](https://open-llm-vtuber.github.io/en/docs/quick-start) — Voraussetzungen, Installationsschritte und Hinweise zum Desktop-Client.
+- [Open-LLM-VTuber auf GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README, MIT-Lizenz, Live2D-Hinweis und Commit-Verlauf.
+- [Backend-Releases](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — Version 1.2.1 und Download-Dateien.
+- [Desktop-Client-Releases](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — Installer für Windows und macOS.
+- Open-LLM-VTuber es un proyecto gratuito y de código abierto que permite hablar por voz con un modelo de lenguaje mientras un personaje Live2D responde en pantalla. Lo ejecutas tú mismo en Windows, macOS o Linux y eliges los componentes de reconocimiento de voz, modelo de lenguaje y voz. Esta reseña 
+- Esta reseña se basa en el [sitio del proyecto](https://open-llm-vtuber.github.io), el [repositorio de GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) y sus páginas de versiones. PromptQuorum no ha instalado ni ejecutado el software, así que no se evalúan la calidad del audio, la latencia
+- **Perspectivas de mantenimiento.** El README dice que una reescritura completa v2.0 está en planificación inicial y pide no abrir solicitudes de funciones para la v1; no indica si la v1 recibirá más correcciones. El repositorio también tiene una rama v2 cuyo último commit (11 de enero de 2026) reini
+- La última versión de Open-LLM-VTuber en GitHub es la 1.2.1, publicada el 26 de agosto de 2025, según la [página de Releases del proyecto](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1). PromptQuorum no ha probado esta versión.
+- ¿Open-LLM-VTuber admite japonés y otros idiomas?
+- El README menciona la traducción para la salida de voz, por ejemplo chatear en chino mientras la IA responde con una voz japonesa. Los idiomas que funcionan dependen del reconocimiento de voz, del modelo de lenguaje y de la voz que elijas, porque cada uno es un componente independiente. PromptQuorum
+- ¿Ya se ha publicado Open-LLM-VTuber v2.0?
+- No figura ninguna versión: la última es la 1.2.1 (26 de agosto de 2025). El README describe la v2.0 como una reescritura completa en fase inicial de debate y planificación, y el repositorio tiene una rama v2 cuyo último commit, del 11 de enero de 2026, reinicia el código de la v1 para la reescritura
+- ¿El avatar Live2D de Open-LLM-VTuber es de código abierto?
+- El código del proyecto tiene licencia MIT, pero los modelos de muestra de Live2D incluidos están licenciados aparte por Live2D Inc. bajo el [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/) y no están cubiertos por la licencia MIT. El [R
+- [Sitio web de Open-LLM-VTuber](https://open-llm-vtuber.github.io) — descripción del proyecto y lista de funciones.
+- [Guía de inicio](https://open-llm-vtuber.github.io/en/docs/quick-start) — requisitos, pasos de instalación y notas del cliente de escritorio.
+- [Open-LLM-VTuber en GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README, licencia MIT, aviso de Live2D e historial de commits.
+- [Versiones del backend](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — versión 1.2.1 y archivos de descarga.
+- [Versiones del cliente de escritorio](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — instaladores para Windows y macOS.
+- Open-LLM-VTuber est un projet libre et gratuit qui permet de parler à un modèle de langage à voix haute pendant qu’un personnage Live2D répond à l’écran. Vous l’exécutez vous-même sous Windows, macOS ou Linux et choisissez les composants de reconnaissance vocale, de modèle de langage et de voix. Ce 
+- Ce test s’appuie sur le [site du projet](https://open-llm-vtuber.github.io), le [dépôt GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) et ses pages de versions. PromptQuorum n’a ni installé ni exécuté le logiciel : la qualité audio, la latence et le comportement de l’avatar ne sont donc 
+- **Perspectives de maintenance.** Le README indique qu’une réécriture complète en v2.0 est en phase de planification et demande de ne pas soumettre de demandes de fonctions pour la v1 ; il ne dit pas si la v1 recevra d’autres correctifs. Le dépôt possède aussi une branche v2 dont le dernier commit (1
+- La dernière version de Open-LLM-VTuber sur GitHub est la 1.2.1, publiée le 26 août 2025, selon la [page des Releases du projet](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1). PromptQuorum n'a pas testé cette version.
+- Open-LLM-VTuber prend-il en charge le japonais et d'autres langues ?
+- Le README mentionne la traduction pour la sortie vocale, par exemple discuter en chinois pendant que l'IA répond avec une voix japonaise. Les langues utilisables dépendent de la reconnaissance vocale, du modèle de langage et de la voix que vous choisissez, car chacun est un composant distinct. Promp
+- Open-LLM-VTuber v2.0 est-il sorti ?
+- Non, aucune version n'est listée : la dernière est la 1.2.1 (26 août 2025). Le README décrit la v2.0 comme une réécriture complète en phase initiale de discussion et de planification, et le dépôt possède une branche v2 dont le dernier commit, du 11 janvier 2026, réinitialise le code v1 pour la réécr
+- L'avatar Live2D d'Open-LLM-VTuber est-il open source ?
+- Le code du projet est sous licence MIT, mais les modèles d'exemple Live2D fournis sont placés sous une licence distincte de Live2D Inc., le [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/), et ne sont pas couverts par la licence MIT. Se
+- [Site d’Open-LLM-VTuber](https://open-llm-vtuber.github.io) — présentation du projet et liste des fonctions.
+- [Guide de démarrage](https://open-llm-vtuber.github.io/en/docs/quick-start) — prérequis, étapes d’installation et notes sur le client de bureau.
+- [Open-LLM-VTuber sur GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README, licence MIT, mention Live2D et historique des commits.
+- [Versions du backend](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — version 1.2.1 et fichiers à télécharger.
+- [Versions du client de bureau](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — installeurs Windows et macOS.
+- Open-LLM-VTuberは、音声で言語モデルと会話し、画面上のLive2Dキャラクターが返答する無料のオープンソースプロジェクトです。Windows、macOS、Linuxで自分で動かし、音声認識・言語モデル・音声合成の各部品を自分で選びます。本レビューは、プロジェクトのウェブサイト、GitHubリポジトリ、リリースページに基づいており、PromptQuorumは実機での動作テストを行っていません。
+- 本レビューは、[プロジェクトのウェブサイト](https://open-llm-vtuber.github.io)、[GitHubリポジトリ](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)、およびリリースページに基づきます。PromptQuorumはソフトウェアをインストールも実行もしていないため、音質、遅延、アバターの挙動は評価していません。
+- **保守の見通し。** READMEはv2.0への全面書き直しが初期の計画段階にあるとし、v1への機能要望は控えるよう求めていますが、v1に今後修正が入るかは書かれていません。リポジトリにはv2ブランチもあり、その最新コミット（2026年1月11日）は書き直しのためにv1のコードをリセットしていますが、v2のリリースはありません。
+- プロジェクトの[Releasesページ](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1)によれば、GitHub上のOpen-LLM-VTuberの最新リリースは1.2.1で、2025年8月26日に公開されています。PromptQuorumはこのバージョンをテストしていません。
+- Open-LLM-VTuberは日本語など他の言語に対応していますか？
+- READMEには音声出力用の翻訳機能が挙げられており、たとえば中国語でチャットしながらAIは日本語の声で答える使い方ができます。対応する言語は、選ぶ音声認識・言語モデル・音声の各部品によって決まります。PromptQuorumは、どの言語でも認識精度や音声品質をテストしていません。
+- Open-LLM-VTuber v2.0はもう公開されていますか？
+- 公開されたリリースはありません。最新リリースは1.2.1（2025年8月26日）です。READMEはv2.0を、議論と計画の初期段階にある全面書き直しと説明しており、リポジトリにはv2ブランチがあり、その最新コミット（2026年1月11日）は書き直しのためにv1のコードをリセットしています。PromptQuorumはv2のコードをテストしていません。
+- Open-LLM-VTuberのLive2Dアバターはオープンソースですか？
+- プロジェクトのコードはMITライセンスですが、同梱のLive2Dサンプルモデルは、Live2D Inc.が[Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/)の下で別途ライセンスしており、MITライセンスの対象外です。[README](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)によれば、中規模・大規模の企業が商用利用する場合は追加の許諾が必要になることがあります。自
+- [Open-LLM-VTuberのウェブサイト](https://open-llm-vtuber.github.io) — プロジェクト概要と機能一覧。
+- [クイックスタートガイド](https://open-llm-vtuber.github.io/en/docs/quick-start) — 要件、インストール手順、デスクトップクライアントの注意。
+- [GitHubのOpen-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README、MITライセンス、Live2Dの注記、コミット履歴。
+- [バックエンドのリリース](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — バージョン1.2.1とダウンロードファイル。
+- [デスクトップクライアントのリリース](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — WindowsとmacOSのインストーラー。
+- O Open-LLM-VTuber é um projeto gratuito e de código aberto que permite conversar por voz com um modelo de linguagem enquanto um personagem Live2D responde na tela. Você mesmo o executa no Windows, macOS ou Linux e escolhe os componentes de reconhecimento de voz, modelo de linguagem e voz. Esta análi
+- Esta análise se baseia no [site do projeto](https://open-llm-vtuber.github.io), no [repositório do GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) e nas páginas de versões. A PromptQuorum não instalou nem executou o software, portanto qualidade de áudio, latência e comportamento do avata
+- **Perspectiva de manutenção.** O README diz que uma reescrita completa v2.0 está em planejamento inicial e pede que não se abram solicitações de recursos para a v1; não informa se a v1 receberá novas correções. O repositório também tem uma branch v2 cujo commit mais recente (11 de janeiro de 2026) r
+- A versão mais recente do Open-LLM-VTuber no GitHub é a 1.2.1, publicada em 26 de agosto de 2025, segundo a [página de Releases do projeto](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1). A PromptQuorum não testou esta versão.
+- O Open-LLM-VTuber oferece suporte a japonês e outros idiomas?
+- O README menciona a tradução para a saída de voz, por exemplo conversar em chinês enquanto a IA responde com uma voz japonesa. Os idiomas que funcionam dependem do reconhecimento de fala, do modelo de linguagem e da voz que você escolher, pois cada um é um componente separado. A PromptQuorum não tes
+- O Open-LLM-VTuber v2.0 já foi lançado?
+- Não há nenhum lançamento listado: o mais recente é o 1.2.1 (26 de agosto de 2025). O README descreve a v2.0 como uma reescrita completa em fase inicial de discussão e planejamento, e o repositório tem uma branch v2 cujo commit mais recente, de 11 de janeiro de 2026, reinicia o código da v1 para a re
+- O avatar Live2D do Open-LLM-VTuber é de código aberto?
+- O código do projeto usa a licença MIT, mas os modelos de exemplo da Live2D incluídos são licenciados separadamente pela Live2D Inc. sob o [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/) e não são cobertos pela licença MIT. Segundo o [R
+- [Site do Open-LLM-VTuber](https://open-llm-vtuber.github.io) — visão geral do projeto e lista de recursos.
+- [Guia de início](https://open-llm-vtuber.github.io/en/docs/quick-start) — requisitos, passos de instalação e notas sobre o cliente desktop.
+- [Open-LLM-VTuber no GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README, licença MIT, aviso da Live2D e histórico de commits.
+- [Versões do backend](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — versão 1.2.1 e arquivos para download.
+- [Versões do cliente desktop](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — instaladores para Windows e macOS.
+- Open-LLM-VTuber مشروع مجاني ومفتوح المصدر يتيح لك التحدث صوتيًا مع نموذج لغوي بينما تردّ شخصية Live2D على الشاشة. تشغّله بنفسك على Windows أو macOS أو Linux وتختار مكوّنات التعرف على الكلام والنموذج اللغوي والصوت. تستند هذه المراجعة إلى موقع المشروع ومستودع GitHub وصفحات الإصدارات؛ ولم تختبر PromptQ
+- تستند هذه المراجعة إلى [موقع المشروع](https://open-llm-vtuber.github.io) و[مستودع GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) وصفحات الإصدارات. لم تثبّت PromptQuorum البرنامج ولم تشغّله، لذا لم تُقيَّم جودة الصوت ولا زمن الاستجابة ولا سلوك الشخصية.
+- **آفاق الصيانة.** يقول README إن إعادة الكتابة الكاملة v2.0 في مرحلة تخطيط مبكرة ويطلب عدم تقديم طلبات ميزات للإصدار v1؛ ولا يذكر هل سيحصل v1 على إصلاحات أخرى. ولدى المستودع أيضًا فرع v2 يعيد أحدث commit فيه (11 يناير 2026) ضبط شيفرة v1 تمهيدًا لإعادة الكتابة؛ ولا يوجد إصدار v2.
+- أحدث إصدار من Open-LLM-VTuber على GitHub هو 1.2.1، نُشر في 26 أغسطس 2025، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1). لم تختبر PromptQuorum هذا الإصدار.
+- هل يدعم Open-LLM-VTuber اليابانية ولغات أخرى؟
+- يذكر ملف README ميزة الترجمة لمخرجات الصوت، مثل المحادثة بالصينية بينما يردّ الذكاء الاصطناعي بصوت ياباني. وتعتمد اللغات التي تعمل على ما تختاره من التعرّف على الكلام ونموذج اللغة والصوت، لأن كل منها مكوّن مستقل. لم تختبر PromptQuorum جودة التعرّف أو الصوت في أي لغة.
+- هل صدر Open-LLM-VTuber v2.0؟
+- لا يوجد إصدار منشور: أحدث إصدار هو 1.2.1 (26 أغسطس 2025). يصف README الإصدار v2.0 بأنه إعادة كتابة كاملة في مرحلة نقاش وتخطيط مبكرة، ولدى المستودع فرع v2 يعيد أحدث commit فيه (11 يناير 2026) ضبط شيفرة v1 تمهيدًا لإعادة الكتابة. لم تختبر PromptQuorum أي شيفرة من v2.
+- هل شخصية Live2D في Open-LLM-VTuber مفتوحة المصدر؟
+- شيفرة المشروع بترخيص MIT، لكن نماذج Live2D التجريبية المرفقة مرخّصة بشكل منفصل من Live2D Inc. بموجب [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/) ولا يشملها ترخيص MIT. وبحسب [README](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber
+- [موقع Open-LLM-VTuber](https://open-llm-vtuber.github.io) — نظرة عامة على المشروع وقائمة الميزات.
+- [دليل البدء السريع](https://open-llm-vtuber.github.io/en/docs/quick-start) — المتطلبات وخطوات التثبيت وملاحظات عميل سطح المكتب.
+- [Open-LLM-VTuber على GitHub](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README وترخيص MIT وإشعار Live2D وسجل الالتزامات.
+- [إصدارات الخادم الخلفي](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — الإصدار 1.2.1 وملفات التنزيل.
+- [إصدارات عميل سطح المكتب](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — مثبّتات Windows وmacOS.
+- Open-LLM-VTuber 是一个免费开源项目，可以用语音与语言模型对话，同时由屏幕上的 Live2D 角色作答。你在 Windows、macOS 或 Linux 上自行运行，并自选语音识别、语言模型和语音合成组件。本评测基于项目网站、GitHub 仓库及其发布页面；PromptQuorum 没有对该软件做实机测试。
+- 本评测基于[项目网站](https://open-llm-vtuber.github.io)、[GitHub 仓库](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)及其发布页面。PromptQuorum 没有安装或运行该软件，因此未评估音质、延迟和形象表现。
+- **维护前景。** README 称 v2.0 全面重写仍处于早期规划阶段，并请大家不要为 v1 提功能需求；是否还会为 v1 提供修复，文中没有说明。仓库还有一个 v2 分支，其最新提交（2026年1月11日）为重写重置了 v1 代码；目前没有 v2 版本。
+- 根据项目的[Releases页面](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1)，Open-LLM-VTuber在GitHub上的最新版本为1.2.1，发布于2025年8月26日。PromptQuorum未测试此版本。
+- Open-LLM-VTuber 支持日语和其他语言吗？
+- README 提到语音输出的翻译功能，例如用中文聊天、AI 用日语声音回答。可用的语言取决于你选择的语音识别、语言模型和语音，因为它们是各自独立的组件。PromptQuorum 未在任何语言下测试识别或语音质量。
+- Open-LLM-VTuber v2.0 发布了吗？
+- 没有列出相关版本：最新版本是 1.2.1（2025年8月26日）。README 称 v2.0 是全面重写，仍处于早期讨论和规划阶段；仓库有一个 v2 分支，其最新提交（2026年1月11日）为重写而重置了 v1 代码。PromptQuorum 未测试任何 v2 代码。
+- Open-LLM-VTuber 的 Live2D 形象是开源的吗？
+- 项目代码采用 MIT 许可证，但随附的 Live2D 示例模型由 Live2D Inc. 依据 [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/) 另行授权，不在 MIT 许可证范围内。据 [README](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)，中大型企业商用时可能需要额外许可；你自行导入的模型有各自的许可证。
+- [Open-LLM-VTuber 网站](https://open-llm-vtuber.github.io) — 项目概述和功能列表。
+- [快速开始指南](https://open-llm-vtuber.github.io/en/docs/quick-start) — 运行要求、安装步骤和桌面客户端说明。
+- [GitHub 上的 Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README、MIT 许可、Live2D 声明和提交历史。
+- [后端发布页](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — 1.2.1 版和下载文件。
+- [桌面客户端发布页](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — Windows 和 macOS 安装包。
+- Open-LLM-VTuber는 음성으로 언어 모델과 대화하고 화면의 Live2D 캐릭터가 답하는 무료 오픈소스 프로젝트입니다. Windows, macOS, Linux에서 직접 실행하며 음성 인식, 언어 모델, 음성 합성 구성 요소를 직접 고릅니다. 이 리뷰는 프로젝트 웹사이트, GitHub 저장소, 릴리스 페이지를 바탕으로 하며, PromptQuorum은 소프트웨어를 직접 사용해 테스트하지 않았습니다.
+- 이 리뷰는 [프로젝트 웹사이트](https://open-llm-vtuber.github.io), [GitHub 저장소](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber), 릴리스 페이지를 바탕으로 합니다. PromptQuorum은 소프트웨어를 설치하거나 실행하지 않았으므로 음질, 지연 시간, 아바타 동작은 평가하지 않았습니다.
+- **유지 관리 전망.** README는 v2.0 전면 재작성이 초기 기획 단계라고 하며 v1 기능 요청을 삼가 달라고 하지만, v1에 추가 수정이 있을지는 밝히지 않습니다. 저장소에는 v2 브랜치도 있으며, 그 최신 커밋(2026년 1월 11일)은 재작성을 위해 v1 코드를 초기화합니다. v2 릴리스는 없습니다.
+- 프로젝트의 [Releases 페이지](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1)에 따르면 GitHub의 Open-LLM-VTuber 최신 릴리스는 2025년 8월 26일에 공개된 1.2.1입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Open-LLM-VTuber는 일본어 등 다른 언어를 지원하나요?
+- README는 음성 출력용 번역 기능을 언급하며, 예를 들어 중국어로 채팅하는 동안 AI가 일본어 목소리로 답하게 할 수 있습니다. 어떤 언어가 동작하는지는 선택하는 음성 인식, 언어 모델, 음성에 따라 달라지며, 각각이 별도의 구성 요소이기 때문입니다. PromptQuorum은 어떤 언어에서도 인식 정확도나 음성 품질을 테스트하지 않았습니다.
+- Open-LLM-VTuber v2.0은 출시되었나요?
+- 나열된 릴리스는 없습니다. 최신 릴리스는 1.2.1(2025년 8월 26일)입니다. README는 v2.0을 초기 논의 및 기획 단계의 전면 재작성이라고 설명하며, 저장소에는 v2 브랜치가 있고 그 최신 커밋(2026년 1월 11일)은 재작성을 위해 v1 코드를 초기화합니다. PromptQuorum은 v2 코드를 테스트하지 않았습니다.
+- Open-LLM-VTuber의 Live2D 아바타는 오픈소스인가요?
+- 프로젝트 코드는 MIT 라이선스이지만, 포함된 Live2D 샘플 모델은 Live2D Inc.가 [Live2D Free Material License Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/)에 따라 별도로 라이선스하며 MIT 라이선스 대상이 아닙니다. [README](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)에 따르면 중견·대기업이 상업적으로 사용할 때는 추가 허가가 필요할 수 
+- [Open-LLM-VTuber 웹사이트](https://open-llm-vtuber.github.io) — 프로젝트 개요와 기능 목록.
+- [빠른 시작 가이드](https://open-llm-vtuber.github.io/en/docs/quick-start) — 요구 사항, 설치 단계, 데스크톱 클라이언트 안내.
+- [GitHub의 Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) — README, MIT 라이선스, Live2D 고지, 커밋 기록.
+- [백엔드 릴리스](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases) — 버전 1.2.1과 다운로드 파일.
+- [데스크톱 클라이언트 릴리스](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Web/releases) — Windows와 macOS 설치 파일.

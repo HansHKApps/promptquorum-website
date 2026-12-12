@@ -14,7 +14,7 @@ export const app: ToolRecord = {
   platforms: ['win', 'linux', 'mac'],
   worksWith: null,
   engine: 'builtin',
-  license: 'Apache 2.0',
+  license: 'BSD 3-Clause', // LICENSE file on master is BSD 3-Clause (GitHub API spdx BSD-3-Clause), read 2026-12-12
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per github.com/xinntao/Real-ESRGAN README: the NCNN-based portable executables run with no CUDA/PyTorch environment (Intel/AMD/Nvidia GPU via Vulkan, or CPU); no minimum RAM/VRAM figure is documented. Verified 2026-09-13
   stars: 36700,
@@ -35,6 +35,6 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'real-esrgan-ai-image-upscaler-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2024-08-06', // GitHub last push, read 2026-12-12
+  lastUpstreamUpdate: '2024-08-06', // GitHub pushed_at, read 2026-12-12 (latest release v0.3.0, 2022-09-20)
   lastUpstreamUpdateSource: 'https://github.com/xinntao/Real-ESRGAN',
 }

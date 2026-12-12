@@ -44,6 +44,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true, cpuInference: true },
   lastVerifiedDate: '2026-09-20',
-  lastUpstreamUpdate: '2026-11-14', // GitHub API (latest release v1.0.0 2026-11-13; last push 2026-11-14), read 2026-11-14
+  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest release b13171 on 2026-12-11; last push 2026-12-12), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/ggml-org/llama.cpp',
 }
