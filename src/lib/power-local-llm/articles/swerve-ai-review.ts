@@ -21,11 +21,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-en.webp',
     title: 'Swerve Review: AI Story and Character Chat for iPhone',
-    seoTitle: 'Swerve AI Review: Privacy, Price, 18+ Rating and Android',
+    seoTitle: 'Swerve AI Safety, Privacy, Price, 18+ Rating and Android',
     intro:
       'Swerve: AI Chat & Stories is an iPhone app from MSPW Labs, Inc. where you talk to AI characters and play branching stories. This review covers what its App Store listing, website, privacy notice and terms document, what they leave unsaid, and how it compares with roleplay apps that run on a computer you control.',
     metaDescription:
-      'Swerve AI review for iPhone: free download with in-app purchases, 18+ rating, what the privacy notice says about chats, and Android and web status.',
+      'Is Swerve AI safe and free? What its privacy notice says about chats, the 18+ rating, in-app purchases and the Android waitlist status.',
     twitterDescription:
       'Swerve AI review: freemium iPhone roleplay app. Price, 18+ rating, what the privacy notice says about chats, and why Android and web are waitlists.',
     audience:
