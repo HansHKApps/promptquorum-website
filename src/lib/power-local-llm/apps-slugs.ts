@@ -367,6 +367,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   't3-code':                                't3-code',
   'browser-use':                            'browser-use',
   'nanobrowser':                            'nanobrowser',
+  'pagegrok': 'pagegrok',
   'cc-switch':                              'cc-switch',
   'aqbot':                                  'aqbot',
   'oriveo':                                 'oriveo',
