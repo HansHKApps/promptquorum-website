@@ -66262,7 +66262,7 @@
     "title": "Best MoE Models for Local Coding?",
     "excerpt": "gpt-oss-20b runs in 16 GB, Qwen3-Coder-30B-A3B in 24 GB, Qwen3.6-35B-A3B in 32 GB. Compare active parameters, Ollama sizes and SWE-bench scores.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66271,7 +66271,7 @@
     "title": "Beste MoE-Modelle für lokales Coding?",
     "excerpt": "gpt-oss-20b läuft mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Aktive Parameter, Ollama-Größen und SWE-bench im Vergleich.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66280,7 +66280,7 @@
     "title": "Meilleurs modèles MoE pour le codage local ?",
     "excerpt": "gpt-oss-20b tient dans 16 Go, Qwen3-Coder-30B-A3B dans 24 Go, Qwen3.6-35B-A3B dans 32 Go. Paramètres actifs, tailles Ollama et scores SWE-bench comparés.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66289,7 +66289,7 @@
     "title": "ローカルコーディングに最適な MoE モデルは？",
     "excerpt": "gpt-oss-20bは16GB、Qwen3-Coder-30B-A3Bは24GB、Qwen3.6-35B-A3Bは32GBで動作。アクティブパラメータ、Ollamaのサイズ、SWE-benchを比較。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66298,7 +66298,7 @@
     "title": "本地编程最佳 MoE 模型是什么？",
     "excerpt": "gpt-oss-20b 可在 16GB 运行，Qwen3-Coder-30B-A3B 需 24GB，Qwen3.6-35B-A3B 需 32GB。对比激活参数、Ollama 体积与 SWE-bench 成绩。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66307,7 +66307,7 @@
     "title": "¿Los mejores modelos MoE para coding local?",
     "excerpt": "gpt-oss-20b cabe en 16 GB, Qwen3-Coder-30B-A3B en 24 GB y Qwen3.6-35B-A3B en 32 GB. Parámetros activos, tamaños en Ollama y SWE-bench comparados.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66316,7 +66316,7 @@
     "title": "Melhores modelos MoE para programação local?",
     "excerpt": "gpt-oss-20b roda em 16 GB, Qwen3-Coder-30B-A3B em 24 GB e Qwen3.6-35B-A3B em 32 GB. Parâmetros ativos, tamanhos no Ollama e SWE-bench comparados.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66325,7 +66325,7 @@
     "title": "أفضل نماذج ⁨MoE⁩ للبرمجة المحلية؟",
     "excerpt": "يعمل ⁨gpt-oss-20b⁩ بذاكرة ⁨16 GB⁩ و⁨Qwen3-Coder-30B-A3B⁩ بذاكرة ⁨24 GB⁩ و⁨Qwen3.6-35B-A3B⁩ بذاكرة ⁨32 GB.⁩ مقارنة المعاملات النشطة وأحجام ⁨Ollama⁩ ونتائج ⁨SWE-bench.⁩",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
@@ -66334,7 +66334,7 @@
     "title": "로컬 코딩을 위한 최적 MoE 모델은?",
     "excerpt": "gpt-oss-20b는 16GB, Qwen3-Coder-30B-A3B는 24GB, Qwen3.6-35B-A3B는 32GB에서 실행됩니다. 활성 파라미터, Ollama 크기, SWE-bench를 비교합니다.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/best-moe-models-local-coding",
     "cluster": "prompt-bites"
   },
