@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   reviewSlug: 'karakeep-review', // dedicated PromptQuorum review — added 2026-09-18
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, semanticSearch: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-06', // GitHub release v0.36.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/karakeep-app/karakeep',
 }
