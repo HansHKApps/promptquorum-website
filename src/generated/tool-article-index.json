@@ -264,7 +264,7 @@
         "slug": "localai-explained",
         "title": "LocalAI Explained: The Self-Hosted OpenAI API Alternative (2026)",
         "url": "/power-local-llm/localai-explained",
-        "dateModified": "2026-09-06",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -350,7 +350,7 @@
         "slug": "tensorrt-llm-explained",
         "title": "TensorRT-LLM Explained: NVIDIA's GPU-Optimized Inference Engine (2026)",
         "url": "/power-local-llm/tensorrt-llm-explained",
-        "dateModified": "2026-11-07",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -379,18 +379,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "vllm-explained",
-        "title": "vLLM Explained: High-Throughput LLM Serving with PagedAttention (2026)",
-        "url": "/power-local-llm/vllm-explained",
-        "dateModified": "2026-11-22",
+        "slug": "sglang-explained",
+        "title": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
+        "url": "/power-local-llm/sglang-explained",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "sglang-explained",
-        "title": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
-        "url": "/power-local-llm/sglang-explained",
-        "dateModified": "2026-09-06",
+        "slug": "vllm-explained",
+        "title": "vLLM Explained: High-Throughput LLM Serving with PagedAttention (2026)",
+        "url": "/power-local-llm/vllm-explained",
+        "dateModified": "2026-11-22",
         "tier": "about"
       },
       {
@@ -522,7 +522,7 @@
         "slug": "sglang-explained",
         "title": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
         "url": "/power-local-llm/sglang-explained",
-        "dateModified": "2026-09-06",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -667,6 +667,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "llamafile-explained",
+        "title": "llamafile Explained 2026: One File, Six Operating Systems",
+        "url": "/power-local-llm/llamafile-explained",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "locally-uncensored-review",
         "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
         "url": "/power-local-llm/locally-uncensored-review",
@@ -707,14 +715,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "llamafile-explained",
-        "title": "llamafile Explained 2026: One File, Six Operating Systems",
-        "url": "/power-local-llm/llamafile-explained",
-        "dateModified": "2026-09-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "bodega-one-code-review-2026",
         "title": "Bodega One Code Review: A Local-First BYOLLM Coding IDE",
         "url": "/power-local-llm/bodega-one-code-review",
@@ -732,7 +732,7 @@
         "slug": "llamafile-explained",
         "title": "llamafile Explained 2026: One File, Six Operating Systems",
         "url": "/power-local-llm/llamafile-explained",
-        "dateModified": "2026-09-06",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -786,7 +786,7 @@
         "slug": "mlx-lm-explained",
         "title": "MLX-LM Explained 2026: Apple's Own LLM Toolkit for Apple Silicon",
         "url": "/power-local-llm/mlx-lm-explained",
-        "dateModified": "2026-09-07",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5319,6 +5319,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "llamafile-explained",
+        "title": "llamafile Explained 2026: One File, Six Operating Systems",
+        "url": "/power-local-llm/llamafile-explained",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llamatik-review",
         "title": "Llamatik Review: Free Open-Source Offline AI Chatbot for Android, iPhone and Desktop",
         "url": "/power-local-llm/llamatik-review",
@@ -5330,6 +5338,14 @@
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "localai-explained",
+        "title": "LocalAI Explained: The Self-Hosted OpenAI API Alternative (2026)",
+        "url": "/power-local-llm/localai-explained",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -5371,22 +5387,6 @@
         "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
         "url": "/power-local-llm/local-whisper-stt-comparison",
         "dateModified": "2026-11-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "buzz-captions-review",
-        "title": "Buzz Review: Free Offline Whisper Transcription and Captions",
-        "url": "/power-local-llm/buzz-captions-review",
-        "dateModified": "2026-10-24",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "transcriptionsuite-review",
-        "title": "TranscriptionSuite Review: Free Local Speech-to-Text with Speaker Labels",
-        "url": "/power-local-llm/transcriptionsuite-review",
-        "dateModified": "2026-10-18",
         "tier": "about"
       }
     ],
@@ -13299,18 +13299,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-run-serve-compared",
-        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
-        "url": "/power-local-llm/local-llm-run-serve-compared",
-        "dateModified": "2026-11-20",
+        "slug": "tensorrt-llm-explained",
+        "title": "TensorRT-LLM Explained: NVIDIA's GPU-Optimized Inference Engine (2026)",
+        "url": "/power-local-llm/tensorrt-llm-explained",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "tensorrt-llm-explained",
-        "title": "TensorRT-LLM Explained: NVIDIA's GPU-Optimized Inference Engine (2026)",
-        "url": "/power-local-llm/tensorrt-llm-explained",
-        "dateModified": "2026-11-07",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-11-20",
         "tier": "about"
       },
       {

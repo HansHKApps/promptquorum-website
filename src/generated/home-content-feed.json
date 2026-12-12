@@ -38398,7 +38398,7 @@
     "title": "LocalAI Explained: The Self-Hosted OpenAI API Alternative (2026)",
     "excerpt": "LocalAI is the free, MIT-licensed, self-hosted engine that puts an OpenAI-compatible API in front of llama.cpp, vLLM, Stable Diffusion, and Whisper backends for text, image, and audio.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38407,7 +38407,7 @@
     "title": "LocalAI erklärt: Die selbstgehostete Alternative zur OpenAI-API (2026)",
     "excerpt": "LocalAI ist die kostenlose, MIT-lizenzierte, selbstgehostete Engine, die eine OpenAI-kompatible API vor llama.cpp-, vLLM-, Stable-Diffusion- und Whisper-Backends für Text, Bild und Audio stellt.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38416,7 +38416,7 @@
     "title": "LocalAI expliqué : l'alternative auto-hébergée à l'API OpenAI (2026)",
     "excerpt": "LocalAI est le moteur gratuit, sous licence MIT et auto-hébergé qui place une API compatible OpenAI devant des backends llama.cpp, vLLM, Stable Diffusion et Whisper pour texte, image et audio.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38425,7 +38425,7 @@
     "title": "LocalAIとは：セルフホスト型OpenAI API代替エンジンを解説（2026年版）",
     "excerpt": "LocalAIは、llama.cpp・vLLM・Stable Diffusion・WhisperバックエンドをOpenAI互換APIの背後に配置する、無料でMITライセンスのセルフホスト型エンジンです。テキスト・画像・音声に対応します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38434,7 +38434,7 @@
     "title": "LocalAI 详解：自托管的 OpenAI API 替代方案（2026）",
     "excerpt": "LocalAI 是免费、MIT 许可的自托管引擎,在 llama.cpp、vLLM、Stable Diffusion 和 Whisper 等后端之前提供 OpenAI 兼容 API,覆盖文本、图像与音频。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38443,7 +38443,7 @@
     "title": "LocalAI explicado: la alternativa autoalojada a la API de OpenAI (2026)",
     "excerpt": "LocalAI es el motor gratuito, con licencia MIT y autoalojado que coloca una API compatible con OpenAI delante de backends de llama.cpp, vLLM, Stable Diffusion y Whisper para texto, imagen y audio.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38452,7 +38452,7 @@
     "title": "LocalAI explicado: a alternativa auto-hospedada à API da OpenAI (2026)",
     "excerpt": "LocalAI é o motor gratuito, sob licença MIT e auto-hospedado que coloca uma API compatível com a OpenAI na frente de backends llama.cpp, vLLM, Stable Diffusion e Whisper para texto, imagem e áudio.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38461,7 +38461,7 @@
     "title": "شرح LocalAI: البديل المستضاف ذاتيًا لواجهة OpenAI API (2026)",
     "excerpt": "LocalAI محرك مجاني ومرخّص بموجب MIT وقابل للاستضافة الذاتية، يضع واجهة متوافقة مع OpenAI أمام خلفيات llama.cpp و vLLM و Stable Diffusion و Whisper للنصوص والصور والصوت.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38470,7 +38470,7 @@
     "title": "LocalAI 완벽 해설: 셀프호스팅 OpenAI API 대안 (2026)",
     "excerpt": "LocalAI는 llama.cpp, vLLM, Stable Diffusion, Whisper 백엔드 앞에 OpenAI 호환 API를 두는 무료, MIT 라이선스 셀프호스팅 엔진입니다. 텍스트, 이미지, 오디오를 다룹니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/localai-explained",
     "cluster": "power-local-llm"
   },
@@ -38479,7 +38479,7 @@
     "title": "TensorRT-LLM Explained: NVIDIA's GPU-Optimized Inference Engine (2026)",
     "excerpt": "NVIDIA's open-source TensorRT-LLM library for NVIDIA GPUs: what it is, how it compares to vLLM and llama.cpp, and what changed in release 1.2.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38488,7 +38488,7 @@
     "title": "TensorRT-LLM erklärt: NVIDIAs GPU-optimierte Inference-Engine (2026)",
     "excerpt": "NVIDIAs Open-Source-Bibliothek TensorRT-LLM für NVIDIA-GPUs: Was sie ist, wie sie sich zu vLLM und llama.cpp verhält und was sich in Version 1.2 änderte.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38497,7 +38497,7 @@
     "title": "TensorRT-LLM expliqué : le moteur d'inférence optimisé GPU de NVIDIA (2026)",
     "excerpt": "La bibliothèque open source TensorRT-LLM de NVIDIA pour GPU NVIDIA : définition, comparaison avec vLLM et llama.cpp, et nouveautés de la version 1.2.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38506,7 +38506,7 @@
     "title": "TensorRT-LLMとは:NVIDIAのGPU最適化推論エンジンを解説(2026年版)",
     "excerpt": "NVIDIA GPU向けオープンソースライブラリTensorRT-LLMを解説。vLLM・llama.cppとの比較と、バージョン1.2でのワークフロー変更点を紹介します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38515,7 +38515,7 @@
     "title": "TensorRT-LLM详解:NVIDIA的GPU优化推理引擎(2026版)",
     "excerpt": "介绍NVIDIA开源的GPU推理库TensorRT-LLM:它是什么、与vLLM和llama.cpp的对比,以及1.2版本中引擎构建流程的变化。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38524,7 +38524,7 @@
     "title": "TensorRT-LLM explicado: el motor de inferencia optimizado para GPU de NVIDIA (2026)",
     "excerpt": "La biblioteca de código abierto TensorRT-LLM de NVIDIA para GPU NVIDIA: qué es, cómo se compara con vLLM y llama.cpp y qué cambió en la versión 1.2.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38533,7 +38533,7 @@
     "title": "TensorRT-LLM explicado: o motor de inferência otimizado para GPU da NVIDIA (2026)",
     "excerpt": "A biblioteca de código aberto TensorRT-LLM da NVIDIA para GPUs NVIDIA: o que é, como se compara ao vLLM e ao llama.cpp e o que mudou na versão 1.2.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38542,7 +38542,7 @@
     "title": "شرح TensorRT-LLM: محرك الاستدلال من NVIDIA المُحسَّن لوحدات GPU (2026)",
     "excerpt": "مكتبة TensorRT-LLM مفتوحة المصدر من NVIDIA لوحدات GPU من NVIDIA: ما هي، وكيف تقارن بـ vLLM وllama.cpp، وما الذي تغيّر في الإصدار 1.2.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38551,7 +38551,7 @@
     "title": "TensorRT-LLM 완벽 정리: NVIDIA의 GPU 최적화 추론 엔진(2026년)",
     "excerpt": "NVIDIA GPU용 오픈소스 라이브러리 TensorRT-LLM을 설명합니다. vLLM·llama.cpp와의 비교와 1.2 버전에서 달라진 워크플로를 다룹니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-07",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/tensorrt-llm-explained",
     "cluster": "power-local-llm"
   },
@@ -38560,7 +38560,7 @@
     "title": "llamafile Explained 2026: One File, Six Operating Systems",
     "excerpt": "llamafile is a free, Apache 2.0 project from Mozilla that packages models and llama.cpp into one cross-platform executable. See how Cosmopolitan Libc works, GPU support, and setup steps.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38569,7 +38569,7 @@
     "title": "llamafile im Überblick 2026: Eine Datei, sechs Betriebssysteme",
     "excerpt": "llamafile ist ein kostenloses, Apache-2.0-lizenziertes Mozilla-Projekt, das Modelle und llama.cpp in eine plattformübergreifende ausführbare Datei verpackt. Cosmopolitan Libc, GPU-Support und Einrichtung im Überblick.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38578,7 +38578,7 @@
     "title": "llamafile expliqué 2026 : un fichier, six systèmes d'exploitation",
     "excerpt": "llamafile est un projet gratuit sous licence Apache 2.0 de Mozilla qui regroupe des modèles et llama.cpp dans un exécutable multiplateforme. Cosmopolitan Libc, support GPU et configuration.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38587,7 +38587,7 @@
     "title": "llamafile徹底解説2026:1つのファイルで6つのOSに対応",
     "excerpt": "llamafileはMozilla発の無料・Apache 2.0ライセンスプロジェクトで、モデルとllama.cppを1つのクロスプラットフォーム実行ファイルにまとめます。Cosmopolitan Libc、GPUサポート、セットアップ手順を解説します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38596,7 +38596,7 @@
     "title": "llamafile详解2026:一个文件,六个操作系统",
     "excerpt": "llamafile是Mozilla推出的免费Apache 2.0项目,将模型和llama.cpp打包成一个跨平台可执行文件。了解Cosmopolitan Libc的原理、GPU支持和设置步骤。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38605,7 +38605,7 @@
     "title": "llamafile 2026: un archivo, seis sistemas operativos",
     "excerpt": "llamafile es un proyecto gratuito con licencia Apache 2.0 de Mozilla que empaqueta modelos y llama.cpp en un ejecutable multiplataforma. Cosmopolitan Libc, soporte de GPU y configuración.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38614,7 +38614,7 @@
     "title": "llamafile explicado 2026: um arquivo, seis sistemas operacionais",
     "excerpt": "O llamafile é um projeto gratuito, licenciado sob Apache 2.0, da Mozilla, que empacota modelos e o llama.cpp em um único executável multiplataforma. Veja como funciona o Cosmopolitan Libc, o suporte a GPU e os passos de configuração.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38623,7 +38623,7 @@
     "title": "شرح llamafile 2026: ملف واحد، ستة أنظمة تشغيل",
     "excerpt": "llamafile مشروع مجاني برخصة Apache 2.0 من Mozilla يحزم النماذج ومحرك llama.cpp في ملف تنفيذي واحد متعدد المنصات. تعرف على آلية عمل Cosmopolitan Libc، ودعم وحدة معالجة الرسوميات، وخطوات الإعداد.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38632,7 +38632,7 @@
     "title": "llamafile 완벽 해설 2026: 파일 하나로 여섯 개 운영체제 지원",
     "excerpt": "llamafile은 Mozilla가 시작한 무료 Apache 2.0 라이선스 프로젝트로, 모델과 llama.cpp를 하나의 크로스 플랫폼 실행 파일로 묶습니다. Cosmopolitan Libc의 원리, GPU 지원, 설정 방법을 확인하세요.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/llamafile-explained",
     "cluster": "power-local-llm"
   },
@@ -38641,7 +38641,7 @@
     "title": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
     "excerpt": "SGLang is the free, Apache 2.0-licensed serving framework built around RadixAttention KV-cache reuse and engine-level structured output. What it is, how it compares to vLLM, and how to run it.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38650,7 +38650,7 @@
     "title": "SGLang erklärt: RadixAttention und strukturiertes LLM-Serving (2026)",
     "excerpt": "SGLang ist das kostenlose, Apache-2.0-lizenzierte Serving-Framework rund um RadixAttention-KV-Cache-Wiederverwendung und Structured Output auf Engine-Ebene. Was es ist, Vergleich zu vLLM, und wie man es betreibt.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38659,7 +38659,7 @@
     "title": "SGLang expliqué : RadixAttention et serving LLM structuré (2026)",
     "excerpt": "SGLang est le framework de serving gratuit, sous licence Apache 2.0, construit autour de la réutilisation du cache KV RadixAttention et de la sortie structurée au niveau moteur. Ce que c'est, comparaison avec vLLM, et comment l'exécuter.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38668,7 +38668,7 @@
     "title": "SGLangとは:RadixAttentionと構造化LLMサービング解説(2026)",
     "excerpt": "SGLangは、RadixAttentionによるKVキャッシュ再利用とエンジンレベルの構造化出力を中核とする、無料・Apache 2.0ライセンスのサービングフレームワークです。概要、vLLMとの比較、実行方法を解説します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38677,7 +38677,7 @@
     "title": "SGLang 详解:RadixAttention 与结构化 LLM 服务(2026)",
     "excerpt": "SGLang 是围绕 RadixAttention KV 缓存复用和引擎层结构化输出构建的免费、Apache 2.0 许可服务框架。介绍其原理、与 vLLM 的对比以及运行方法。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38686,7 +38686,7 @@
     "title": "SGLang explicado: RadixAttention y serving estructurado de LLM (2026)",
     "excerpt": "SGLang es el framework de serving gratuito, con licencia Apache 2.0, construido alrededor de la reutilización de caché KV con RadixAttention y salida estructurada a nivel de motor. Qué es, comparación con vLLM y cómo ejecutarlo.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38695,7 +38695,7 @@
     "title": "SGLang explicado: RadixAttention e serving estruturado de LLM (2026)",
     "excerpt": "SGLang é o framework de serving gratuito, licenciado sob Apache 2.0, construído em torno da reutilização de cache KV com RadixAttention e saída estruturada no nível do engine. O que é, comparação com vLLM e como executá-lo.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38704,7 +38704,7 @@
     "title": "شرح SGLang: RadixAttention وخدمة النماذج اللغوية المُهيكلة (2026)",
     "excerpt": "SGLang هو إطار عمل الخدمة المجاني، المرخّص بموجب Apache 2.0، المبني حول إعادة استخدام ذاكرة KV عبر RadixAttention والمخرجات المُهيكلة على مستوى المحرك. ما هو، ومقارنته بـ vLLM، وكيفية تشغيله.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38713,7 +38713,7 @@
     "title": "SGLang 완벽 해설: RadixAttention과 구조화 LLM 서빙 (2026)",
     "excerpt": "SGLang은 RadixAttention 기반 KV 캐시 재사용과 엔진 수준 구조화된 출력을 중심으로 만들어진 무료, Apache 2.0 라이선스 서빙 프레임워크입니다. 무엇인지, vLLM과 어떻게 비교되는지, 실행 방법을 알아봅니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/sglang-explained",
     "cluster": "power-local-llm"
   },
@@ -38722,7 +38722,7 @@
     "title": "MLX-LM Explained 2026: Apple's Own LLM Toolkit for Apple Silicon",
     "excerpt": "MLX-LM is Apple's free, MIT-licensed package for running and fine-tuning LLMs on Apple Silicon Macs. See how MLX's unified memory works, install steps, and comparison to llama.cpp.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38731,7 +38731,7 @@
     "title": "MLX-LM erklärt 2026: Apples eigenes LLM-Toolkit für Apple Silicon",
     "excerpt": "MLX-LM ist Apples kostenloses, MIT-lizenziertes Paket zum Ausführen und Feintunen von LLMs auf Apple-Silicon-Macs. So funktioniert der Unified Memory von MLX, Installationsschritte und Vergleich zu llama.cpp.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38740,7 +38740,7 @@
     "title": "MLX-LM expliqué 2026 : l'outil LLM propre à Apple pour Apple Silicon",
     "excerpt": "MLX-LM est le package gratuit sous licence MIT d'Apple pour exécuter et affiner des LLM sur les Mac Apple Silicon. Fonctionnement de la mémoire unifiée de MLX, installation et comparaison à llama.cpp.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38749,7 +38749,7 @@
     "title": "MLX-LMとは 2026年版：Apple SiliconのためのApple独自LLMツールキット",
     "excerpt": "MLX-LMは、Apple Silicon MacでLLMを実行・ファインチューニングするためのApple製の無料・MITライセンスパッケージです。MLXのユニファイドメモリの仕組み、インストール手順、llama.cppとの比較を解説します。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38758,7 +38758,7 @@
     "title": "MLX-LM详解2026：Apple为Apple Silicon打造的专属LLM工具包",
     "excerpt": "MLX-LM是Apple推出的免费MIT许可软件包,用于在Apple Silicon Mac上运行和微调LLM。了解MLX统一内存的工作原理、安装步骤,以及与llama.cpp的对比。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38767,7 +38767,7 @@
     "title": "MLX-LM explicado 2026: el kit de herramientas LLM de Apple para Apple Silicon",
     "excerpt": "MLX-LM es el paquete gratuito con licencia MIT de Apple para ejecutar y ajustar LLM en Mac con Apple Silicon. Cómo funciona la memoria unificada de MLX, pasos de instalación y comparación con llama.cpp.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38776,7 +38776,7 @@
     "title": "MLX-LM Explicado 2026: o Kit de Ferramentas de LLM da Própria Apple para Apple Silicon",
     "excerpt": "O MLX-LM é o pacote gratuito e licenciado sob MIT da Apple para executar e fazer fine-tuning de LLMs em Macs com Apple Silicon. Veja como funciona a memória unificada do MLX, os passos de instalação e a comparação com o llama.cpp.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38785,7 +38785,7 @@
     "title": "شرح MLX-LM لعام 2026: أداة LLM الخاصة بشركة Apple لشرائح Apple Silicon",
     "excerpt": "MLX-LM هي حزمة Apple المجانية المرخصة بموجب MIT لتشغيل النماذج اللغوية الكبيرة وضبطها الدقيق على أجهزة Mac بشريحة Apple Silicon. تعرف على كيفية عمل الذاكرة الموحدة في MLX، وخطوات التثبيت، والمقارنة مع llama.cpp.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -38794,7 +38794,7 @@
     "title": "MLX-LM 완벽 정리 2026: Apple Silicon을 위한 Apple 자체 LLM 툴킷",
     "excerpt": "MLX-LM은 Apple Silicon Mac에서 LLM을 실행하고 파인튜닝하기 위한 Apple의 무료 MIT 라이선스 패키지입니다. MLX의 unified memory 작동 방식, 설치 단계, llama.cpp와의 비교를 확인하세요.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/mlx-lm-explained",
     "cluster": "power-local-llm"
   },
@@ -80599,7 +80599,7 @@
     "title": "Connect Ollama to Home Assistant: Local AI Assistant (2026)",
     "excerpt": "Connect Ollama to Home Assistant step by step: add the integration, pick a model, set the conversation agent, and control devices in natural language. No cloud.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80608,7 +80608,7 @@
     "title": "Ollama mit Home Assistant verbinden: Lokaler KI-Assistent (2026)",
     "excerpt": "Ollama mit Home Assistant verbinden 2026: Integration hinzufügen, Modell wählen, Konversations-Agent setzen. Geräte in natürlicher Sprache steuern.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/de/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80617,7 +80617,7 @@
     "title": "Connecter Ollama à Home Assistant : Assistant IA Local (2026)",
     "excerpt": "Ollama + Home Assistant 2026 : ajoutez l'intégration, choisissez un modèle, configurez l'agent de conversation. Contrôle en langage naturel.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/fr/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80626,7 +80626,7 @@
     "title": "Ollama を Home Assistant に接続する：ローカルAIアシスタント（2026）",
     "excerpt": "Ollama を Home Assistant に順を追って接続（2026）：統合を追加し、モデルを選び、会話エージェントを設定して機器を自然言語で制御。日本語で家電を完全ローカルに操作できるプライベートなAI音声制御。クラウドなし。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/ja/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80635,7 +80635,7 @@
     "title": "把 Ollama 连接到 Home Assistant：本地 AI 助手（2026）",
     "excerpt": "把 Ollama 逐步接入 Home Assistant（2026）：添加集成、选择模型并配置对话代理，以自然语言指令控制所有智能家居设备。所有数据始终留在本地硬件上运行，完全无需云端服务，有效保护家庭隐私与数据安全。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/zh/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80644,7 +80644,7 @@
     "title": "Conectar Ollama a Home Assistant: Asistente de IA Local (2026)",
     "excerpt": "Conecta Ollama a Home Assistant 2026: añade la integración, elige un modelo y controla dispositivos en lenguaje natural. Sin nube.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/es/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80653,7 +80653,7 @@
     "title": "Conectar o Ollama ao Home Assistant: Assistente de IA Local (2026)",
     "excerpt": "Conecte o Ollama ao Home Assistant 2026: adicione a integração, escolha um modelo e controle dispositivos em linguagem natural.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/pt/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80662,7 +80662,7 @@
     "title": "ربط ⁨Ollama⁩ بـ ⁨Home Assistant⁩: مساعد ذكاء اصطناعي محلي (⁨2026⁩)",
     "excerpt": "ربط Ollama بـ Home Assistant على المنفذ 11434: أضف التكامل، اختر نموذجًا صغيرًا يدعم function-calling، وعيّنه عامل Assist للتحكم بالأجهزة محليًا.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/ar/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80671,7 +80671,7 @@
     "title": "Ollama를 Home Assistant에 연결하기: 로컬 AI 어시스턴트 (2026)",
     "excerpt": "Ollama를 Home Assistant에 단계별로 연결하기: 통합 추가, 모델 선택, 대화 에이전트 설정, 자연어로 기기 제어. 클라우드 없음.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-11",
     "url": "/ko/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80761,7 +80761,7 @@
     "title": "Local Speech-to-Text for Smart Homes: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper guide: faster-whisper vs whisper.cpp over Wyoming, Piper TTS voices, model sizes, and where the MacWhisper app fits in.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80770,7 +80770,7 @@
     "title": "Lokales Sprache-zu-Text fürs Smart Home: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper: faster-whisper vs whisper.cpp über Wyoming, Piper-TTS-Stimmen, Modellgrößen und die Rolle der MacWhisper-App im Überblick.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/de/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80779,7 +80779,7 @@
     "title": "Reconnaissance Vocale Locale pour la Maison Connectée : Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper : faster-whisper vs whisper.cpp via Wyoming, voix Piper TTS, tailles de modèle et place de l’app MacWhisper dans le tableau.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/fr/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80788,7 +80788,7 @@
     "title": "スマートホーム向けのローカル音声認識：Whisper + HA（2026）",
     "excerpt": "Home Assistant の Whisper を faster-whisper と whisper.cpp で比較。Wyoming 接続、Piper TTS、モデルサイズ、MacWhisper の位置づけを解説。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ja/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80797,7 +80797,7 @@
     "title": "智能家居的本地语音转文字：Whisper + HA（2026）",
     "excerpt": "对比 Home Assistant 中的 faster-whisper 与 whisper.cpp：Wyoming 接入、Piper TTS 语音、模型大小，以及 MacWhisper 的定位。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/zh/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80806,7 +80806,7 @@
     "title": "Voz-a-Texto Local para Smart Homes: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper: faster-whisper vs whisper.cpp con Wyoming, voces de Piper TTS, tamaños de modelo y el lugar de la app MacWhisper en el panorama.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/es/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80815,7 +80815,7 @@
     "title": "Voz-para-Texto Local para Casas Inteligentes: Whisper + HA (2026)",
     "excerpt": "Home Assistant Whisper: faster-whisper vs whisper.cpp via Wyoming, vozes do Piper TTS, tamanhos de modelo e onde o app MacWhisper se encaixa no cenário.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/pt/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80824,7 +80824,7 @@
     "title": "تحويل الكلام إلى نص محليًا للمنازل الذكية: ⁨Whisper + HA⁩ (⁨2026⁩)",
     "excerpt": "قارن faster-whisper وwhisper.cpp في Home Assistant عبر Wyoming، مع أصوات Piper TTS وأحجام النماذج ومكان تطبيق MacWhisper.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ar/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -80833,7 +80833,7 @@
     "title": "스마트 홈용 로컬 음성→텍스트: Whisper + HA (2026)",
     "excerpt": "Home Assistant용 faster-whisper와 whisper.cpp 비교. Wyoming 연결, Piper TTS 음성, 모델 크기, MacWhisper의 위치까지 정리했습니다.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ko/smart-home/local-whisper-home-assistant",
     "cluster": "smart-home"
   },
@@ -81166,7 +81166,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: Which Is Right? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa compared: local vs cloud, Matter and Thread, voice and Gemini, privacy, cost and setup, plus who each fits.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81175,7 +81175,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: Was ist richtig? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa im Vergleich: lokal oder Cloud, Matter und Thread, Sprache, Datenschutz, Kosten und Aufwand – wer passt zu wem?",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/de/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81184,7 +81184,7 @@
     "title": "Home Assistant vs Alexa vs Google Home : Lequel choisir ? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa : local ou cloud, Matter et Thread, voix, confidentialité, coût et mise en place. Lequel convient à qui ?",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/fr/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81193,7 +81193,7 @@
     "title": "Home Assistant 対 Alexa 対 Google Home：どれが正解？（2026）",
     "excerpt": "Home Assistant と Google Home、Alexa を比較。ローカルかクラウドか、Matter、音声、プライバシー、費用、設定の手間まで、向いている人を整理します。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ja/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81202,7 +81202,7 @@
     "title": "Home Assistant 对 Alexa 对 Google Home：哪个适合你？（2026）",
     "excerpt": "Home Assistant 与 Google Home、Alexa 对比：本地还是云端、Matter、语音、隐私、成本和上手难度，帮你判断各自适合哪类用户。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/zh/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81211,7 +81211,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: ¿Cuál es el adecuado? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa: local o nube, Matter y Thread, voz, privacidad, coste y configuración. Descubre cuál encaja contigo.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/es/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81220,7 +81220,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: Qual é o Certo? (2026)",
     "excerpt": "Home Assistant vs Google Home vs Alexa: local ou nuvem, Matter e Thread, voz, privacidade, custo e configuração. Veja qual combina com você.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/pt/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81229,7 +81229,7 @@
     "title": "⁨Home Assistant⁩ مقابل ⁨Alexa⁩ مقابل ⁨Google Home⁩: أيهم الأنسب؟ (⁨2026⁩)",
     "excerpt": "مقارنة بين Home Assistant وGoogle Home وAlexa: محلي أم سحابي، وMatter وThread، والصوت والخصوصية والتكلفة وجهد الإعداد، ومن يناسبه كل خيار.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ar/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },
@@ -81238,7 +81238,7 @@
     "title": "Home Assistant vs Alexa vs Google Home: 어떤 것이 맞습니까? (2026)",
     "excerpt": "Home Assistant와 Google Home, Alexa 비교: 로컬과 클라우드, Matter, 음성, 개인정보, 비용, 설정 난이도까지 어떤 사용자에게 맞는지 정리했습니다.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-11",
     "url": "/ko/smart-home/home-assistant-vs-alexa-vs-google",
     "cluster": "smart-home"
   },

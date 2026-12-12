@@ -9990,7 +9990,7 @@
       "images": []
     },
     "localai-explained": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10008,7 +10008,7 @@
       "images": []
     },
     "tensorrt-llm-explained": {
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10026,7 +10026,7 @@
       "images": []
     },
     "llamafile-explained": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10044,7 +10044,7 @@
       "images": []
     },
     "sglang-explained": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10062,7 +10062,7 @@
       "images": []
     },
     "mlx-lm-explained": {
-      "dateModified": "2026-09-07",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-07",
       "hasSections": true,
@@ -18478,7 +18478,7 @@
       ]
     },
     "home-assistant-ollama-integration": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18532,7 +18532,7 @@
       ]
     },
     "local-whisper-home-assistant": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18649,7 +18649,7 @@
       ]
     },
     "home-assistant-vs-alexa-vs-google": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
