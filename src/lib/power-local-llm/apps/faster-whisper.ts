@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per github.com/SYSTRAN/faster-whisper README: CPU inference (with int8 quantization) is a first-class documented mode alongside GPU; no fixed RAM/VRAM minimum stated, usage scales with model size chosen, verified 2026-09-13
-  stars: 25200,
+  stars: 27457,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['audio'],
@@ -34,10 +34,10 @@ export const app: ToolRecord = {
     ko: 'CTranslate2 양자화를 통한 빠른 Whisper 전사',
   },
   reviewSlug: 'faster-whisper-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-20', version: 'v1.2.1', versionSourceUrl: 'https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1' },
+  pqReview: { date: '2026-12-12', version: 'v1.2.1', versionSourceUrl: 'https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { cpuUsable: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-25', // GitHub last push, read 2026-12-12
+  lastUpstreamUpdate: '2026-11-25', // GitHub last push (pushed_at), read 2026-12-12; latest release v1.2.1 2025-10-31
   lastUpstreamUpdateSource: 'https://github.com/SYSTRAN/faster-whisper',
 }
