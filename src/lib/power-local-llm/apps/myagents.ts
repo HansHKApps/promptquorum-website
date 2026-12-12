@@ -84,6 +84,7 @@
 
 import type { ToolRecord } from './types'
 
+// 2026-12-12: relicensed to Apache-2.0 (v0.6.0); v0.6.1 released. The 2026-11-18 notes above describe the older state.
 export const app: ToolRecord = {
   slug: 'myagents',
   name: 'MyAgents',
@@ -93,7 +94,7 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win'],
   worksWith: ['Claude Agent SDK', 'Codex', 'Anthropic API', 'OpenAI API', 'Grok (xAI)', 'Google Antigravity', 'Feishu', 'DingTalk', 'Telegram'],
   engine: 'external',
-  license: 'AGPL-3.0', // github.com/hAcKlyc/MyAgents license field and LICENSE file, checked 2026-11-18
+  license: 'Apache-2.0', // LICENSE file; relicensed from AGPL-3.0 in v0.6.0 (2026-12-10), checked 2026-12-12
   price: 'free', // myagents.io JSON-LD: offers price "0" USD, isAccessibleForFree true; checked 2026-11-18
   hardware: null, // no local model inference happens through MyAgents; every runtime calls a cloud subscription or API
   stars: 594, // github.com/hAcKlyc/MyAgents, checked 2026-11-18
@@ -106,17 +107,17 @@ export const app: ToolRecord = {
     github: 'https://github.com/hAcKlyc/MyAgents',
   },
   installEffort: 'installer',
-  installEvidence: 'github.com/hAcKlyc/MyAgents/releases/tag/v0.5.13, checked 2026-11-18: assets include MyAgents_0.5.13_aarch64.dmg and MyAgents_0.5.13_x64.dmg for macOS (Apple Silicon and Intel) and MyAgents_0.5.13_x64-setup.exe for Windows — a double-click installer on every officially supported OS. No Linux build artifact is published, despite a build_linux.sh script existing in the repository.',
+  installEvidence: 'github.com/hAcKlyc/MyAgents/releases/tag/v0.6.1, checked 2026-12-12: assets include MyAgents_0.6.1_aarch64.dmg and MyAgents_0.6.1_x64.dmg for macOS (Apple Silicon and Intel) and MyAgents_0.6.1_x64-setup.exe for Windows — a double-click installer on every officially supported OS. No Linux build artifact is published, despite a build_linux.sh script existing in the repository.',
   tagline: {
-    en: 'Free, open-source (AGPL-3.0), local-first desktop "Agent workbench and task system" for macOS and Windows — runs Claude Agent SDK, Codex, and other agent runtimes, schedules recurring agent tasks, and links your own computers into a peer-to-peer AgentNet; no local model inference',
-    de: 'Kostenloser, quelloffener (AGPL-3.0), local-first Desktop-„Agent-Arbeitsbereich und Aufgabensystem" für macOS und Windows — führt Claude Agent SDK, Codex und andere Agenten-Runtimes aus, plant wiederkehrende Agenten-Aufgaben und verbindet die eigenen Computer zu einem Peer-to-Peer-AgentNet; keine lokale Modell-Inferenz',
-    fr: 'Espace de travail et système de tâches pour agents IA, gratuit, open source (AGPL-3.0) et local-first, pour macOS et Windows — exécute Claude Agent SDK, Codex et d\'autres runtimes d\'agents, planifie des tâches d\'agent récurrentes et relie vos propres ordinateurs en un AgentNet pair à pair ; aucune inférence de modèle locale',
-    ja: '無料・オープンソース（AGPL-3.0）のローカルファースト型デスクトップ「エージェント作業台＆タスクシステム」（macOS・Windows対応）— Claude Agent SDK、Codexなどのエージェントランタイムを実行し、定期的なエージェントタスクをスケジュールし、自分のパソコンをピアツーピアのAgentNetで接続。ローカルでのモデル推論は行わない',
-    zh: '免费开源（AGPL-3.0）、本地优先的桌面"Agent 工作台与任务系统"，支持 macOS 和 Windows —— 运行 Claude Agent SDK、Codex 等多种 Agent Runtime，调度周期性的 Agent 任务，并通过 AgentNet 将你自己的多台电脑连成点对点网络；不进行本地模型推理',
-    es: 'Espacio de trabajo y sistema de tareas para agentes de IA, gratuito, de código abierto (AGPL-3.0) y local-first, para macOS y Windows — ejecuta Claude Agent SDK, Codex y otros runtimes de agentes, programa tareas de agente recurrentes y conecta tus propios ordenadores en una AgentNet de igual a igual; sin inferencia de modelo local',
-    pt: 'Espaço de trabalho e sistema de tarefas para agentes de IA, gratuito, de código aberto (AGPL-3.0) e local-first, para macOS e Windows — executa Claude Agent SDK, Codex e outros runtimes de agentes, agenda tarefas de agente recorrentes e conecta seus próprios computadores em uma AgentNet ponto a ponto; sem inferência de modelo local',
-    ar: 'مساحة عمل ونظام مهام للوكلاء الذكيين، مجاني ومفتوح المصدر (AGPL-3.0) ومحلي أولاً، لنظامي macOS وWindows — يشغّل Claude Agent SDK وCodex وبيئات تشغيل وكلاء أخرى، ويجدول مهام وكلاء متكررة، ويربط أجهزة الكمبيوتر الخاصة بك في شبكة AgentNet من نظير إلى نظير؛ دون أي استدلال نموذج محلي',
-    ko: '무료 오픈소스(AGPL-3.0), 로컬 퍼스트 데스크톱 "에이전트 워크벤치 및 태스크 시스템" — macOS와 Windows 지원. Claude Agent SDK, Codex 등 여러 에이전트 런타임을 실행하고, 반복되는 에이전트 작업을 예약하며, 자신의 컴퓨터들을 피어투피어 AgentNet으로 연결함. 로컬 모델 추론은 지원하지 않음',
+    en: 'Free, open-source (Apache-2.0), local-first desktop "Agent workbench and task system" for macOS and Windows — runs Claude Agent SDK, Codex, and other agent runtimes, schedules recurring agent tasks, and links your own computers into a peer-to-peer AgentNet; no local model inference',
+    de: 'Kostenloser, quelloffener (Apache-2.0), local-first Desktop-„Agent-Arbeitsbereich und Aufgabensystem" für macOS und Windows — führt Claude Agent SDK, Codex und andere Agenten-Runtimes aus, plant wiederkehrende Agenten-Aufgaben und verbindet die eigenen Computer zu einem Peer-to-Peer-AgentNet; keine lokale Modell-Inferenz',
+    fr: 'Espace de travail et système de tâches pour agents IA, gratuit, open source (Apache-2.0) et local-first, pour macOS et Windows — exécute Claude Agent SDK, Codex et d\'autres runtimes d\'agents, planifie des tâches d\'agent récurrentes et relie vos propres ordinateurs en un AgentNet pair à pair ; aucune inférence de modèle locale',
+    ja: '無料・オープンソース（Apache-2.0）のローカルファースト型デスクトップ「エージェント作業台＆タスクシステム」（macOS・Windows対応）— Claude Agent SDK、Codexなどのエージェントランタイムを実行し、定期的なエージェントタスクをスケジュールし、自分のパソコンをピアツーピアのAgentNetで接続。ローカルでのモデル推論は行わない',
+    zh: '免费开源（Apache-2.0）、本地优先的桌面"Agent 工作台与任务系统"，支持 macOS 和 Windows —— 运行 Claude Agent SDK、Codex 等多种 Agent Runtime，调度周期性的 Agent 任务，并通过 AgentNet 将你自己的多台电脑连成点对点网络；不进行本地模型推理',
+    es: 'Espacio de trabajo y sistema de tareas para agentes de IA, gratuito, de código abierto (Apache-2.0) y local-first, para macOS y Windows — ejecuta Claude Agent SDK, Codex y otros runtimes de agentes, programa tareas de agente recurrentes y conecta tus propios ordenadores en una AgentNet de igual a igual; sin inferencia de modelo local',
+    pt: 'Espaço de trabalho e sistema de tarefas para agentes de IA, gratuito, de código aberto (Apache-2.0) e local-first, para macOS e Windows — executa Claude Agent SDK, Codex e outros runtimes de agentes, agenda tarefas de agente recorrentes e conecta seus próprios computadores em uma AgentNet ponto a ponto; sem inferência de modelo local',
+    ar: 'مساحة عمل ونظام مهام للوكلاء الذكيين، مجاني ومفتوح المصدر (Apache-2.0) ومحلي أولاً، لنظامي macOS وWindows — يشغّل Claude Agent SDK وCodex وبيئات تشغيل وكلاء أخرى، ويجدول مهام وكلاء متكررة، ويربط أجهزة الكمبيوتر الخاصة بك في شبكة AgentNet من نظير إلى نظير؛ دون أي استدلال نموذج محلي',
+    ko: '무료 오픈소스(Apache-2.0), 로컬 퍼스트 데스크톱 "에이전트 워크벤치 및 태스크 시스템" — macOS와 Windows 지원. Claude Agent SDK, Codex 등 여러 에이전트 런타임을 실행하고, 반복되는 에이전트 작업을 예약하며, 자신의 컴퓨터들을 피어투피어 AgentNet으로 연결함. 로컬 모델 추론은 지원하지 않음',
   },
   reviewSlug: 'myagents-review',
   // Comparison attributes (agents-automation group, no segment table defined yet — see compare-schema.ts):
@@ -124,12 +125,12 @@ export const app: ToolRecord = {
   // on 2026-11-18; a missing key means not stated there, never false.
   compare: { multiAgent: true, memory: true, toolCalling: true },
   pqReview: {
-    date: '2026-11-18',
-    version: '0.5.13',
+    date: '2026-12-12',
+    version: '0.6.1',
     versionSourceUrl: 'https://github.com/hAcKlyc/MyAgents/releases',
   },
   verdict: 'Best for someone who already uses Claude Code, Codex, or another cloud-subscription coding agent and wants one free desktop app to schedule recurring agent tasks, message agents through Feishu/DingTalk/Telegram, and hand work between their own computers over AgentNet — weaker fit for anyone who wants local model inference (Ollama, LM Studio, or any self-hosted backend is not supported) or who needs a stated company or jurisdiction behind the product.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-07', // github.com/hAcKlyc/MyAgents/releases/tag/v0.5.13, published 2026-11-07, same day as the repo's `pushed_at`; checked 2026-11-18
-  lastUpstreamUpdateSource: 'https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.13',
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // github.com/hAcKlyc/MyAgents/releases/tag/v0.6.1, checked 2026-12-12
+  lastUpstreamUpdateSource: 'https://github.com/hAcKlyc/MyAgents/releases/tag/v0.6.1',
 }

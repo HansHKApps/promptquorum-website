@@ -27,7 +27,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/All-Hands-AI/OpenHands',
   },
   installEffort: 'one-command', // see InstallEffortKey in ./types.ts
-  installEvidence: 'README: npm install -g @openhands/agent-canvas (needs Node 24+, uv, Docker for sandboxes). Releases ship Agent Canvas .dmg/.exe/.AppImage/.deb, but docs.openhands.dev labels the desktop app a "preview build", so it is not counted. checked 2026-10-09',
+  installEvidence: 'README: npm install -g @openhands/agent-canvas (needs Node 24+, uv; runs without a sandbox by default, Docker sandbox optional). Releases ship Agent Canvas .dmg/.exe/.AppImage/.deb, but docs.openhands.dev labels the desktop app a "preview build", so it is not counted. checked 2026-10-09',
   tagline: {
     en: 'AI software engineer agent (formerly OpenDevin)',
     de: 'KI-Software-Entwickler-Agent (ehemals OpenDevin)',
@@ -40,8 +40,8 @@ export const app: ToolRecord = {
     ko: 'AI 소프트웨어 개발 에이전트 (이전 이름: OpenDevin)',
   },
   reviewSlug: 'openhands-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-20', version: 'v1.20.0', versionSourceUrl: 'https://github.com/OpenHands/OpenHands/releases/tag/v1.20.0' },
+  pqReview: { date: '2026-12-12', version: 'v1.54.0', versionSourceUrl: 'https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0' },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-06', // GitHub API (latest release or push, whichever is newer), read 2026-11-06
+  lastUpstreamUpdate: '2026-12-12', // GitHub release v1.54.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/OpenHands/OpenHands',
 }
