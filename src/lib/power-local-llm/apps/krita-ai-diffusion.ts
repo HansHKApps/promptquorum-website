@@ -4,6 +4,7 @@
 // release asset krita_ai_diffusion-1.53.0.zip "for Krita 5"). interstice.cloud is both the plugin's homepage (GitHub homepage field) and the paid online GPU service run by
 // Cosmic Interstice UG (haftungsbeschränkt), Mannheim (imprint). Local use needs Krita 5.2+ and either the plugin's managed ComfyUI server or an existing ComfyUI server.
 // Not an LLM: the plugin drives diffusion image models (README: Flux 2, Z-Image, Stable Diffusion 1.5/XL, Illustrious). Listed because the directory already carries local image generators.
+// Re-checked 2026-12-12: releases/latest is still v1.53.0 (Krita 5); pre-release v2.0.0-beta (Krita 6) published 2026-12-07; newest default-branch commit 2026-12-12; GPL-3.0.
 // No hands-on testing by PromptQuorum.
 
 import type { ToolRecord } from './types'
@@ -20,7 +21,7 @@ export const app: ToolRecord = {
   license: 'GPL 3.0',
   price: 'freemium', // plugin and local use free; optional Interstice.cloud token packs (EUR 10 for 5,000 tokens, EUR 28 for 15,000, no subscription) read 2026-10-30
   hardware: { ramGb: null, vramGb: 6, cpuOnly: true }, // README: "at least 6 GB VRAM (NVIDIA) is recommended"; docs: NVIDIA RTX 2060 or better, Apple Silicon M1-M5, Intel Arc 8 GB+, AMD via ROCm, CPU "works but is very slow"; at least 10 GB disk for the server, models can take 50 GB or more; read 2026-10-30
-  stars: 10807, // GitHub API read 2026-10-30
+  stars: 11024, // GitHub API read 2026-10-30
   addedDate: '2026-10-30',
   status: 'listed',
   uses: ['image'],
@@ -43,12 +44,12 @@ export const app: ToolRecord = {
   compare: { inpainting: true }, // README (read 2026-10-30): "Inpainting: Use selections for generative fill, expand, to add or remove objects"; other attributes not stated there, so left unset
   reviewSlug: 'krita-ai-diffusion-review',
   pqReview: {
-    date: '2026-10-30',
+    date: '2026-12-12',
     version: '1.53.0',
     versionSourceUrl: 'https://github.com/Acly/krita-ai-diffusion/releases/latest',
   },
   verdict: 'Best for painters who already work in Krita and want selection-based generative fill and live painting with open models on their own GPU; limited by a plugin install that needs Krita 5.2 or newer plus a multi-gigabyte model download, a 6 GB VRAM recommendation, and no PromptQuorum testing of output quality, speed or privacy claims.',
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-10-03', // newest default-branch commit; latest release v1.53.0 published 2026-08-22
+  lastUpstreamUpdate: '2026-12-12', // newest default-branch commit; latest stable v1.53.0 published 2026-08-22, v2.0.0-beta 2026-12-07
   lastUpstreamUpdateSource: 'https://github.com/Acly/krita-ai-diffusion/commits/main',
 }
