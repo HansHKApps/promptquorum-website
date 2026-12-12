@@ -19,6 +19,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "local-llm-model-updates-2026",
+        "title": "Local LLM Model Updates 2026: Every Major Open-Weight Release This Year",
+        "url": "/local-llms/local-llm-model-updates-2026",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "small-local-llm-models",
         "title": "Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally",
         "url": "/local-llms/small-local-llm-models",
@@ -70,14 +78,6 @@
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
         "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-beginner-local-llm-models",
-        "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
-        "url": "/local-llms/best-beginner-local-llm-models",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
