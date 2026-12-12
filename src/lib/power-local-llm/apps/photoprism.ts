@@ -53,7 +53,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/photoprism/photoprism/releases',
   },
   verdict: 'Best for self-hosters comfortable with Docker who want a private, searchable photo library with local AI tagging and face recognition and can accept a free Community edition; limited by a terminal-based setup, no native desktop or phone app from the project, location lookups and maps that contact outside servers, and AI quality and speed claims PromptQuorum could not test.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // GitHub API pushed_at 2026-10-24 (develop); latest stable release 261007-65faaae5d published 2026-10-07
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-11', // GitHub newest activity (release 261029-963b58c50 2026-10-29), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/photoprism/photoprism',
 }
