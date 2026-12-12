@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'is PearAI open source',
       'PearAI pricing',
     ],
-    leadAnswerBlock: '**PearAI is a free, open-source AI-powered code editor forked from VS Code, with its chat and agent features built on a fork of Continue.dev\'s codebase.** It publicly admitted in September 2024 to initially shipping under an improper closed license that copied Continue.dev\'s and VS Code\'s code, apologized, and reverted to an open license within days — a documented, resolved incident, not an ongoing dispute.',
+    leadAnswerBlock: '⚠️ **No update since 20 May 2025: PearAI has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **PearAI is a free, open-source AI-powered code editor forked from VS Code, with its chat and agent features built on a fork of Continue.dev\'s codebase.** It publicly admitted in September 2024 to initially shipping under an improper closed license that copied Continue.dev\'s and VS Code\'s code, apologized, and reverted to an open license within days — a documented, resolved incident, not an ongoing dispute.',
     quickAnswerTop: {
       en: {
         question: 'Is PearAI free and is it actually open source?',
@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ist PearAI Open Source',
       'PearAI Preise',
     ],
-    leadAnswerBlock: '**PearAI ist ein kostenloser, quelloffener KI-Code-Editor als Fork von VS Code, dessen Chat- und Agenten-Funktionen auf einem Fork von Continue.devs Codebasis aufbauen.** Im September 2024 räumte das Unternehmen öffentlich ein, anfänglich unter einer unzulässigen geschlossenen Lizenz ausgeliefert zu haben, die Code von Continue.dev und VS Code kopierte, entschuldigte sich und wechselte innerhalb weniger Tage zu einer offenen Lizenz zurück — ein dokumentierter, abgeschlossener Vorfall, kein andauernder Streit.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 20. Mai 2025: Bei PearAI hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **PearAI ist ein kostenloser, quelloffener KI-Code-Editor als Fork von VS Code, dessen Chat- und Agenten-Funktionen auf einem Fork von Continue.devs Codebasis aufbauen.** Im September 2024 räumte das Unternehmen öffentlich ein, anfänglich unter einer unzulässigen geschlossenen Lizenz ausgeliefert zu haben, die Code von Continue.dev und VS Code kopierte, entschuldigte sich und wechselte innerhalb weniger Tage zu einer offenen Lizenz zurück — ein dokumentierter, abgeschlossener Vorfall, kein andauernder Streit.',
     quickAnswerTop: {
       de: {
         question: 'Ist PearAI kostenlos und tatsächlich Open Source?',
@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PearAI est-il open source',
       'tarifs PearAI',
     ],
-    leadAnswerBlock: '**PearAI est un éditeur de code gratuit et open source propulsé par l\'IA, forké depuis VS Code, dont les fonctions de chat et d\'agent reposent sur un fork de la base de code de Continue.dev.** Il a publiquement reconnu en septembre 2024 avoir initialement livré une licence fermée inappropriée, copiant le code de Continue.dev et de VS Code, s\'est excusé, et est revenu à une licence ouverte en quelques jours — un incident documenté et résolu, non un différend en cours.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 20 mai 2025 : PearAI est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **PearAI est un éditeur de code gratuit et open source propulsé par l\'IA, forké depuis VS Code, dont les fonctions de chat et d\'agent reposent sur un fork de la base de code de Continue.dev.** Il a publiquement reconnu en septembre 2024 avoir initialement livré une licence fermée inappropriée, copiant le code de Continue.dev et de VS Code, s\'est excusé, et est revenu à une licence ouverte en quelques jours — un incident documenté et résolu, non un différend en cours.',
     quickAnswerTop: {
       fr: {
         question: 'PearAI est-il gratuit et réellement open source ?',
@@ -775,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PearAI オープンソース',
       'PearAI 価格',
     ],
-    leadAnswerBlock: '**PearAIは、VS Codeからフォークされた無料・オープンソースのAI搭載コードエディタで、そのチャット・エージェント機能はContinue.devのコードベースのフォークをベースに構築されています。** 2024年9月、当初はContinue.devとVS Codeのコードを複製した不適切なクローズドライセンスの下で出荷していたことを公に認め、謝罪し、数日以内にオープンライセンスに戻しました — これは進行中の紛争ではなく、記録に残る解決済みの出来事です。',
+    leadAnswerBlock: '⚠️ **2025年5月20日以降更新がありません。PearAIは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **PearAIは、VS Codeからフォークされた無料・オープンソースのAI搭載コードエディタで、そのチャット・エージェント機能はContinue.devのコードベースのフォークをベースに構築されています。** 2024年9月、当初はContinue.devとVS Codeのコードを複製した不適切なクローズドライセンスの下で出荷していたことを公に認め、謝罪し、数日以内にオープンライセンスに戻しました — これは進行中の紛争ではなく、記録に残る解決済みの出来事です。',
     quickAnswerTop: {
       ja: {
         question: 'PearAIは無料で、本当にオープンソースなのですか？',
@@ -1025,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PearAI 是否开源',
       'PearAI 定价',
     ],
-    leadAnswerBlock: '**PearAI是一款免费、开源的AI驱动代码编辑器，从VS Code分支而来，其聊天与代理功能构建在Continue.dev代码库的分支之上。** 2024年9月，PearAI公开承认最初发布时曾使用不当的封闭许可证，复制了Continue.dev和VS Code的代码，随后道歉并在数天内恢复为开放许可证——这是一起已记录、已解决的事件,而非仍在持续的争端。',
+    leadAnswerBlock: '⚠️ **自 2025年5月20日 以来没有更新：PearAI 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **PearAI是一款免费、开源的AI驱动代码编辑器，从VS Code分支而来，其聊天与代理功能构建在Continue.dev代码库的分支之上。** 2024年9月，PearAI公开承认最初发布时曾使用不当的封闭许可证，复制了Continue.dev和VS Code的代码，随后道歉并在数天内恢复为开放许可证——这是一起已记录、已解决的事件,而非仍在持续的争端。',
     quickAnswerTop: {
       zh: {
         question: 'PearAI是免费的吗？它真的是开源的吗？',
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'es PearAI open source',
       'precio de PearAI',
     ],
-    leadAnswerBlock: '**PearAI es un editor de código gratuito y open source impulsado por IA, forkeado de VS Code, con sus funciones de chat y agente construidas sobre un fork del código de Continue.dev.** En septiembre de 2024 admitió públicamente que al lanzarse usó inicialmente una licencia cerrada indebida que copiaba código de Continue.dev y de VS Code, se disculpó, y volvió a una licencia abierta en cuestión de días — un incidente documentado y resuelto, no una disputa en curso.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 20 de mayo de 2025: PearAI lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **PearAI es un editor de código gratuito y open source impulsado por IA, forkeado de VS Code, con sus funciones de chat y agente construidas sobre un fork del código de Continue.dev.** En septiembre de 2024 admitió públicamente que al lanzarse usó inicialmente una licencia cerrada indebida que copiaba código de Continue.dev y de VS Code, se disculpó, y volvió a una licencia abierta en cuestión de días — un incidente documentado y resuelto, no una disputa en curso.',
     quickAnswerTop: {
       es: {
         question: '¿PearAI es gratis y realmente es open source?',
@@ -1525,7 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PearAI é open source',
       'preço do PearAI',
     ],
-    leadAnswerBlock: '**O PearAI é um editor de código gratuito e open source com IA, um fork do VS Code, cujas funções de chat e agente são construídas sobre um fork do código-base do Continue.dev.** Em setembro de 2024, admitiu publicamente que, no início, distribuiu uma licença fechada indevida que copiava código do Continue.dev e do VS Code, pediu desculpas e voltou para uma licença aberta em questão de dias — um incidente documentado e resolvido, não uma disputa em andamento.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 20 de maio de 2025: o PearAI está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O PearAI é um editor de código gratuito e open source com IA, um fork do VS Code, cujas funções de chat e agente são construídas sobre um fork do código-base do Continue.dev.** Em setembro de 2024, admitiu publicamente que, no início, distribuiu uma licença fechada indevida que copiava código do Continue.dev e do VS Code, pediu desculpas e voltou para uma licença aberta em questão de dias — um incidente documentado e resolvido, não uma disputa em andamento.',
     quickAnswerTop: {
       pt: {
         question: 'O PearAI é gratuito e realmente é open source?',
@@ -1775,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'هل PearAI مفتوح المصدر',
       'أسعار PearAI',
     ],
-    leadAnswerBlock: '**PearAI هو محرر أكواد مجاني ومفتوح المصدر مدعوم بالذكاء الاصطناعي، مأخوذ كنسخة معدَّلة من VS Code، وميزاته للدردشة والوكيل الذكي مبنية على نسخة معدَّلة من قاعدة كود Continue.dev.** اعترف علنًا في سبتمبر 2024 بأنه في البداية أطلق نسخة برخصة مغلقة غير لائقة نسخت كود Continue.dev وVS Code، ثم اعتذر وعاد إلى رخصة مفتوحة خلال أيام — وهي حادثة موثّقة ومحلولة، وليست نزاعًا مستمرًا.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 20 مايو 2025: لم يشهد PearAI أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **PearAI هو محرر أكواد مجاني ومفتوح المصدر مدعوم بالذكاء الاصطناعي، مأخوذ كنسخة معدَّلة من VS Code، وميزاته للدردشة والوكيل الذكي مبنية على نسخة معدَّلة من قاعدة كود Continue.dev.** اعترف علنًا في سبتمبر 2024 بأنه في البداية أطلق نسخة برخصة مغلقة غير لائقة نسخت كود Continue.dev وVS Code، ثم اعتذر وعاد إلى رخصة مفتوحة خلال أيام — وهي حادثة موثّقة ومحلولة، وليست نزاعًا مستمرًا.',
     quickAnswerTop: {
       ar: {
         question: 'هل PearAI مجاني وهل هو فعلاً مفتوح المصدر؟',
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'PearAI 오픈소스 여부',
       'PearAI 가격',
     ],
-    leadAnswerBlock: '**PearAI는 VS Code에서 포크된 무료 오픈소스 AI 코드 에디터로, 채팅과 에이전트 기능은 Continue.dev 코드베이스의 포크를 기반으로 구축되었습니다.** 2024년 9월, Continue.dev와 VS Code의 코드를 복제한 부적절한 비공개 라이선스로 처음 출시했음을 공개적으로 인정하고 사과한 뒤, 며칠 만에 오픈 라이선스로 되돌렸습니다 — 이는 진행 중인 분쟁이 아니라 문서화되고 해결된 사건입니다.',
+    leadAnswerBlock: '⚠️ **2025년 5월 20일 이후 업데이트가 없습니다. PearAI은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **PearAI는 VS Code에서 포크된 무료 오픈소스 AI 코드 에디터로, 채팅과 에이전트 기능은 Continue.dev 코드베이스의 포크를 기반으로 구축되었습니다.** 2024년 9월, Continue.dev와 VS Code의 코드를 복제한 부적절한 비공개 라이선스로 처음 출시했음을 공개적으로 인정하고 사과한 뒤, 며칠 만에 오픈 라이선스로 되돌렸습니다 — 이는 진행 중인 분쟁이 아니라 문서화되고 해결된 사건입니다.',
     quickAnswerTop: {
       ko: {
         question: 'PearAI는 무료이며 실제로 오픈소스입니까?',
