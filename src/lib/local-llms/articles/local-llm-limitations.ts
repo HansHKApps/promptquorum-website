@@ -3051,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "title": "Welche Hardware brauchen Sie für lokale LLMs?",
           "content": [
             "**Der Speicher ist die wichtigste Hardwaregrenze lokaler KI.** Modell und Kontext müssen in den VRAM (bei Apple Silicon in den gemeinsamen Speicher) passen, damit es schnell läuft. Mehr Kontext braucht mehr Speicher. Mehr dazu im [Hardware-Ratgeber für lokale LLMs](/de/local-llms/local-llm-hardware-guide).",
-            "Ein 70B-Modell in Q4-Quantisierung braucht etwa 40–48 GB. Apples Mac Studio vom August 2026 bietet bis zu 128 GB mit M5 Max (Basismodell ab $2,499) und bis zu 512 GB mit M5 Ultra.",
+            "Ein 70B-Modell in Q4-Quantisierung braucht etwa 40–48 GB. Apples Mac Studio vom August 2026 bietet bis zu 128 GB mit M5 Max (Basismodell ab 2.999 €, Stand August 2026) und bis zu 512 GB mit M5 Ultra.",
             "Ohne passende GPU bleiben Sie bei kleinen Modellen von etwa 3B–8B. Laptops drosseln bei Dauerlast, und das Modell konkurriert mit anderen Programmen um Speicher."
           ],
           "columns": [
@@ -3278,7 +3278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "Kennzahl": "Kosten",
               "Lokales LLM (CPU)": "Strom und vorhandener PC",
-              "Lokales LLM (GPU)": "$800–2,000+ Hardware",
+              "Lokales LLM (GPU)": "900–2.200 €+ Hardware",
               "Cloud-API": "$5–50/Monat (wenig Nutzung)"
             },
             {
@@ -3299,11 +3299,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Ist ein lokales LLM schneller als eine Cloud-API?",
-              "a": "Auf normaler Hardware meist nicht. Geschätzt läuft ein 7B-Modell auf der CPU mit 10–25 Token/s, eine Cloud-API mit 80–150 Token/s. Eine schnelle GPU wie die RTX 4090 (gebraucht etwa $2,000–$2,600) kann bei kleinen Modellen mithalten."
+              "a": "Auf normaler Hardware meist nicht. Geschätzt läuft ein 7B-Modell auf der CPU mit 10–25 Token/s, eine Cloud-API mit 80–150 Token/s. Eine schnelle GPU wie die RTX 4090 (gebraucht etwa 2.900–3.800 €) kann bei kleinen Modellen mithalten."
             },
             {
               "q": "Ist ein lokales LLM günstiger als eine API?",
-              "a": "Das hängt vom Volumen ab. Teilen Sie den Hardwarepreis (oft $800–2,000) durch Ihre monatliche API-Rechnung minus Strom, dann erhalten Sie die Monate bis zur Amortisation. Bei $5–50 im Monat ist die Cloud oft günstiger."
+              "a": "Das hängt vom Volumen ab. Teilen Sie den Hardwarepreis (oft 900–2.200 €) durch Ihre monatliche API-Rechnung minus Strom, dann erhalten Sie die Monate bis zur Amortisation. Bei $5–50 im Monat ist die Cloud oft günstiger."
             },
             {
               "q": "Wann lokales LLM statt Cloud?",
@@ -3355,7 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Was kostet ein lokales LLM?",
-              "a": "Software und viele Open-Weight-Modelle sind im Rahmen ihrer Lizenzen kostenlos herunterladbar. Kosten entstehen durch Hardware, oft $800–2,000, und Strom. Zum Vergleich: Die Listenpreise für Claude liegen bei $0,10–8 je Million Eingabe-Token und $0,50–40 je Million Ausgabe-Token."
+              "a": "Software und viele Open-Weight-Modelle sind im Rahmen ihrer Lizenzen kostenlos herunterladbar. Kosten entstehen durch Hardware, oft 900–2.200 €, und Strom. Zum Vergleich: Die Listenpreise für Claude liegen bei $0,10–8 je Million Eingabe-Token und $0,50–40 je Million Ausgabe-Token."
             },
             {
               "q": "Ollama oder LM Studio?",
@@ -3740,7 +3740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "title": "Quel matériel faut-il pour un LLM local ?",
           "content": [
             "**La mémoire est la principale limite matérielle de l'IA locale.** Le modèle et son contexte doivent tenir en VRAM (mémoire unifiée sur Apple Silicon) pour être rapides. Plus de contexte demande plus de mémoire. Voir le [guide matériel des LLM locaux](/fr/local-llms/local-llm-hardware-guide).",
-            "Un modèle 70B quantifié en Q4 demande environ 40–48 Go. Le Mac Studio d'août 2026 propose jusqu'à 128 Go avec M5 Max (à partir de $2,499 en version de base) et jusqu'à 512 Go avec M5 Ultra.",
+            "Un modèle 70B quantifié en Q4 demande environ 40–48 Go. Le Mac Studio d'août 2026 propose jusqu'à 128 Go avec M5 Max (à partir de 2 999 € en version de base, situation en août 2026) et jusqu'à 512 Go avec M5 Ultra.",
             "Sans GPU adapté, restez sur de petits modèles d'environ 3B–8B. Les portables se brident sous charge prolongée et le modèle dispute la mémoire aux autres programmes."
           ],
           "columns": [
@@ -3967,7 +3967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "Mesure": "Coût",
               "LLM local (CPU)": "Électricité et PC existant",
-              "LLM local (GPU)": "$800–2,000+ de matériel",
+              "LLM local (GPU)": "900–2 200 €+ de matériel",
               "API cloud": "$5–50/mois (usage léger)"
             },
             {
@@ -3988,11 +3988,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Un LLM local est-il plus rapide qu'une API cloud ?",
-              "a": "En général non sur du matériel courant. Estimation : 10–25 tokens/s pour un 7B sur CPU, 80–150 tokens/s dans le cloud. Un GPU rapide comme la RTX 4090 (environ $2,000–$2,600 d'occasion) peut rivaliser avec de petits modèles."
+              "a": "En général non sur du matériel courant. Estimation : 10–25 tokens/s pour un 7B sur CPU, 80–150 tokens/s dans le cloud. Un GPU rapide comme la RTX 4090 (environ 2 900–3 800 € d'occasion) peut rivaliser avec de petits modèles."
             },
             {
               "q": "Un LLM local coûte-t-il moins cher qu'une API ?",
-              "a": "Cela dépend du volume. Divisez le prix du matériel (souvent $800–2,000) par votre facture API mensuelle moins l'électricité pour obtenir le nombre de mois d'amortissement. À $5–50 par mois, le cloud est souvent moins cher."
+              "a": "Cela dépend du volume. Divisez le prix du matériel (souvent 900–2 200 €) par votre facture API mensuelle moins l'électricité pour obtenir le nombre de mois d'amortissement. À $5–50 par mois, le cloud est souvent moins cher."
             },
             {
               "q": "Quand choisir le local plutôt que le cloud ?",
@@ -4044,7 +4044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "Combien coûte un LLM local ?",
-              "a": "Le logiciel et de nombreux modèles open weight se téléchargent gratuitement, selon leurs licences. Le coût, c'est le matériel, souvent $800–2,000, et l'électricité. À titre de comparaison, les tarifs publics de Claude vont de $0,10 à 8 par million de tokens en entrée et de $0,50 à 40 en sortie."
+              "a": "Le logiciel et de nombreux modèles open weight se téléchargent gratuitement, selon leurs licences. Le coût, c'est le matériel, souvent 900–2 200 €, et l'électricité. À titre de comparaison, les tarifs publics de Claude vont de $0,10 à 8 par million de tokens en entrée et de $0,50 à 40 en sortie."
             },
             {
               "q": "Ollama ou LM Studio ?",
@@ -4429,7 +4429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "title": "ローカルLLMに必要なハードウェア",
           "content": [
             "**ローカルAIの最大の制約はメモリです。** 高速に動かすには、モデルとコンテキストがVRAM（Apple Siliconではユニファイドメモリ）に収まる必要があります。コンテキストが長いほどメモリを使います。[ローカルLLMのハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)も参照してください。",
-            "Q4量子化の70Bモデルには約40〜48 GB必要です。2026年8月のMac Studioは、M5 Maxで最大128 GB（基本モデルは$2,499から）、M5 Ultraで最大512 GBを選べます。",
+            "Q4量子化の70Bモデルには約40〜48 GB必要です。2026年8月のMac Studioは、M5 Maxで最大128 GB（基本モデルは¥419,800から、2026年8月時点）、M5 Ultraで最大512 GBを選べます。",
             "適したGPUがなければ、3B〜8B程度の小型モデルにとどめます。ノートPCは長時間の負荷で性能が落ち、他のアプリとメモリを取り合います。"
           ],
           "columns": [
@@ -4656,7 +4656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "項目": "費用",
               "ローカルLLM（CPU）": "電気代と手持ちPC",
-              "ローカルLLM（GPU）": "機器 $800〜2,000以上",
+              "ローカルLLM（GPU）": "機器 ¥120,000〜300,000以上",
               "クラウドAPI": "$5〜50/月（軽い利用）"
             },
             {
@@ -4677,11 +4677,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "ローカルLLMの速度はクラウドAPIより速いですか？",
-              "a": "一般的な機器ではたいてい遅いです。目安は7BでCPU毎秒10〜25トークン、クラウドは80〜150トークンです。RTX 4090（中古で約$2,000〜$2,600）のような高速GPUなら小型モデルで並ぶことがあります。"
+              "a": "一般的な機器ではたいてい遅いです。目安は7BでCPU毎秒10〜25トークン、クラウドは80〜150トークンです。RTX 4090（中古で約¥270,000以上）のような高速GPUなら小型モデルで並ぶことがあります。"
             },
             {
               "q": "ローカルLLMはAPIより安いですか？",
-              "a": "利用量次第です。機器代（多くは$800〜2,000）を、毎月のAPI料金から電気代を引いた額で割ると回収までの月数になります。月$5〜50の利用ならクラウドが安いことが多いです。"
+              "a": "利用量次第です。機器代（多くは¥120,000〜300,000）を、毎月のAPI料金から電気代を引いた額で割ると回収までの月数になります。月$5〜50の利用ならクラウドが安いことが多いです。"
             },
             {
               "q": "ローカルLLMが向いているのはどんなときですか？",
@@ -4733,7 +4733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               "q": "ローカルLLMの費用はいくらですか？",
-              "a": "ソフトと多くのオープンウェイトモデルは、ライセンスの範囲で無料でダウンロードできます。かかるのは機器代（多くは$800〜2,000）と電気代です。参考までに、Claudeの定価は100万トークンあたり入力$0.10〜8、出力$0.50〜40です。"
+              "a": "ソフトと多くのオープンウェイトモデルは、ライセンスの範囲で無料でダウンロードできます。かかるのは機器代（多くは¥120,000〜300,000）と電気代です。参考までに、Claudeの定価は100万トークンあたり入力$0.10〜8、出力$0.50〜40です。"
             },
             {
               "q": "OllamaとLM Studioのどちらを使うべきですか？",
