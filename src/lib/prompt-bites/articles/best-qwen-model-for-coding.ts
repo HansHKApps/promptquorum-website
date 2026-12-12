@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB: Qwen2.5-Coder 7B (4.7 GB, 88.4 HumanEval)',
           'Qwen3-Coder has no 7B, 14B or 32B size: those belong to Qwen2.5-Coder',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -105,6 +105,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Qwen Coder or DeepSeek Coder?', a: 'Qwen has the newer local coding models. For the like-for-like comparison on a 12 GB GPU, read <a href="/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes, Qwen4-35B-A3B. According to the <a href=\"https://github.com/QwenLM/Qwen4\">official Qwen4 repository</a>, Qwen released its open weights on 4 December 2026. The <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> lists 35B parameters with 3B activated, an Apache 2.0 license and a native context of 1,048,576 tokens. It is included in the table above. PromptQuorum has not tested Qwen4-35B-A3B." },
           { q: "How much memory does Qwen4-35B-A3B need?", a: "The Ollama tag <code>qwen4:35b-a3b</code> is a 36–37 GB download with a 1M-token context window, so it does not fit a 24 GB GPU. A mixture-of-experts model activates only about 3B parameters per token, but all weights must still be in memory, and long contexts add KV cache on top. PromptQuorum has not tested it." },
+          { q: "Is there a Qwen4-Coder?", a: "No. Qwen has not published a Qwen4-Coder. The <a href=\"https://github.com/QwenLM/Qwen4\">Qwen4 repository</a> and the Qwen organization on Hugging Face list only Qwen4-35B-A3B (plus an FP8 variant), a general model. The newest dedicated Qwen coder is Qwen3-Coder-Next (80B, 3B active, 52 GB on Ollama); at 7B and 14B it is still Qwen2.5-Coder. PromptQuorum has not tested Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -144,7 +145,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB: Qwen2.5-Coder 7B (4,7 GB, 88,4 HumanEval)',
           'Qwen3-Coder gibt es nicht als 7B, 14B oder 32B: Diese Größen gehören zu Qwen2.5-Coder',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -217,6 +218,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Qwen Coder oder DeepSeek Coder?', a: 'Qwen hat die neueren lokalen Coding-Modelle. Den direkten Vergleich auf einer 12-GB-GPU finden Sie in <a href="/de/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs. DeepSeek Coder</a>.' },
           { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja, Qwen4-35B-A3B. Laut dem <a href=\"https://github.com/QwenLM/Qwen4\">offiziellen Qwen4-Repository</a> hat Qwen die offenen Gewichte am 4. Dezember 2026 veröffentlicht. Die <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Model Card</a> nennt 35B Parameter mit 3B aktiven, die Lizenz Apache 2.0 und einen nativen Kontext von 1.048.576 Tokens. Das Modell steht in der Tabelle oben. PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
           { q: "Wie viel Speicher braucht Qwen4-35B-A3B?", a: "Der Ollama-Tag <code>qwen4:35b-a3b</code> ist ein Download von 36–37 GB mit 1M-Token-Kontext und passt daher nicht auf eine 24-GB-GPU. Ein Mixture-of-Experts-Modell aktiviert pro Token nur etwa 3B Parameter, alle Gewichte müssen aber trotzdem im Speicher liegen, und bei langem Kontext kommt KV-Cache hinzu. PromptQuorum hat es nicht getestet." },
+          { q: "Gibt es ein Qwen4-Coder?", a: "Nein. Qwen hat kein Qwen4-Coder veröffentlicht. Das <a href=\"https://github.com/QwenLM/Qwen4\">Qwen4-Repository</a> und die Qwen-Organisation auf Hugging Face führen nur Qwen4-35B-A3B (plus eine FP8-Variante) auf, ein allgemeines Modell. Der neueste dedizierte Qwen-Coder ist Qwen3-Coder-Next (80B, 3B aktiv, 52 GB auf Ollama); bei 7B und 14B bleibt es Qwen2.5-Coder. PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
         ],
       },
       relatedReading: {
@@ -256,7 +258,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 Go : Qwen2.5-Coder 7B (4,7 Go, 88,4 HumanEval)',
           'Qwen3-Coder n’existe pas en 7B, 14B ou 32B : ces tailles appartiennent à Qwen2.5-Coder',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -329,6 +331,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Qwen Coder ou DeepSeek Coder ?', a: 'Qwen propose les modèles de codage locaux les plus récents. Pour la comparaison directe sur un GPU de 12 Go, lisez <a href="/fr/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui, Qwen4-35B-A3B. Selon le <a href=\"https://github.com/QwenLM/Qwen4\">dépôt officiel Qwen4</a>, Qwen a publié les poids ouverts le 4 décembre 2026. La <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">fiche du modèle</a> indique 35B paramètres dont 3B actifs, une licence Apache 2.0 et un contexte natif de 1 048 576 tokens. Le modèle figure dans le tableau ci-dessus. PromptQuorum n’a pas testé Qwen4-35B-A3B." },
           { q: "De quelle mémoire Qwen4-35B-A3B a-t-il besoin ?", a: "Le tag Ollama <code>qwen4:35b-a3b</code> représente un téléchargement de 36–37 Go avec une fenêtre de contexte de 1M tokens ; il ne tient donc pas sur un GPU de 24 Go. Un modèle à mélange d’experts n’active qu’environ 3B paramètres par token, mais tous les poids doivent rester en mémoire, et un long contexte ajoute du cache KV. PromptQuorum ne l’a pas testé." },
+          { q: "Existe-t-il un Qwen4-Coder ?", a: "Non. Qwen n’a pas publié de Qwen4-Coder. Le <a href=\"https://github.com/QwenLM/Qwen4\">dépôt Qwen4</a> et l’organisation Qwen sur Hugging Face ne listent que Qwen4-35B-A3B (et une variante FP8), un modèle généraliste. Le modèle Qwen dédié au code le plus récent est Qwen3-Coder-Next (80B, 3B actifs, 52 Go sur Ollama) ; en 7B et 14B, il s’agit toujours de Qwen2.5-Coder. PromptQuorum n’a pas testé Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -368,7 +371,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB：Qwen2.5-Coder 7B（4.7 GB、HumanEval 88.4）',
           'Qwen3-Coderに7B・14B・32Bはありません。これらはQwen2.5-Coderのサイズです',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -441,6 +444,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Qwen CoderとDeepSeek Coderはどちらが良いですか？', a: 'Qwenの方が新しいローカルコーディングモデルを揃えています。12 GB GPUでの直接比較は<a href="/ja/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder対DeepSeek Coder</a>をご覧ください。' },
           { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい、Qwen4-35B-A3Bです。<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4の公式リポジトリ</a>によると、Qwenは2026年12月4日にオープンウェイトを公開しました。<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">モデルカード</a>には、35Bパラメータ（アクティブ3B）、Apache 2.0ライセンス、ネイティブ1,048,576トークンのコンテキストと記載されています。上の表に掲載しています。PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
           { q: "Qwen4-35B-A3Bにはどれくらいのメモリが必要ですか？", a: "Ollamaタグ<code>qwen4:35b-a3b</code>はダウンロードサイズが36–37 GB、コンテキストは1Mトークンで、24 GBのGPUには収まりません。Mixture-of-Expertsモデルはトークンごとに約3Bパラメータしかアクティブにしませんが、重みはすべてメモリに載せる必要があり、長いコンテキストではKVキャッシュがさらに加わります。PromptQuorumはテストしていません。" },
+          { q: "Qwen4-Coderはありますか？", a: "ありません。QwenはQwen4-Coderを公開していません。<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4リポジトリ</a>とHugging FaceのQwen組織に掲載されているのは、汎用モデルのQwen4-35B-A3B（とFP8版）だけです。コード専用の最新QwenはQwen3-Coder-Next（80B、アクティブ3B、Ollamaで52 GB）で、7Bと14BではQwen2.5-Coderのままです。PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -480,7 +484,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB：Qwen2.5-Coder 7B（4.7 GB，HumanEval 88.4）',
           'Qwen3-Coder没有7B、14B或32B：这些尺寸属于Qwen2.5-Coder',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -553,6 +557,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '选Qwen Coder还是DeepSeek Coder？', a: 'Qwen拥有更新的本地编程模型。12 GB GPU上的直接对比请阅读<a href="/zh/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder与DeepSeek Coder对比</a>。' },
           { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有，即Qwen4-35B-A3B。据<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4官方仓库</a>，Qwen于2026年12月4日发布了其开放权重。<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">模型卡</a>列出35B参数（激活3B）、Apache 2.0许可证和1,048,576 token的原生上下文。该模型已列入上方表格。PromptQuorum未测试Qwen4-35B-A3B。" },
           { q: "Qwen4-35B-A3B需要多少内存？", a: "Ollama标签<code>qwen4:35b-a3b</code>的下载大小为36–37 GB，上下文窗口为1M token，因此放不进24 GB显卡。混合专家模型每个token只激活约3B参数，但全部权重仍须放入内存，长上下文还会额外增加KV缓存。PromptQuorum未测试该模型。" },
+          { q: "有Qwen4-Coder吗？", a: "没有。Qwen尚未发布Qwen4-Coder。<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4仓库</a>和Hugging Face上的Qwen组织只列出了通用模型Qwen4-35B-A3B（以及FP8版本）。最新的专用Qwen编程模型是Qwen3-Coder-Next（80B，激活3B，Ollama上52 GB）；7B和14B规格仍是Qwen2.5-Coder。PromptQuorum尚未测试Qwen4-35B-A3B。" },
         ],
       },
       relatedReading: {
@@ -592,7 +597,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB: Qwen2.5-Coder 7B (4,7 GB, 88,4 HumanEval)',
           'Qwen3-Coder no tiene tamaños 7B, 14B ni 32B: esos pertenecen a Qwen2.5-Coder',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -665,6 +670,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '¿Qwen Coder o DeepSeek Coder?', a: 'Qwen tiene los modelos de programación locales más recientes. Para la comparación directa en una GPU de 12 GB, lee <a href="/es/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí, Qwen4-35B-A3B. Según el <a href=\"https://github.com/QwenLM/Qwen4\">repositorio oficial de Qwen4</a>, Qwen publicó los pesos abiertos el 4 de diciembre de 2026. La <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> indica 35B parámetros con 3B activos, licencia Apache 2.0 y un contexto nativo de 1.048.576 tokens. Está incluido en la tabla de arriba. PromptQuorum no ha probado Qwen4-35B-A3B." },
           { q: "¿Cuánta memoria necesita Qwen4-35B-A3B?", a: "El tag de Ollama <code>qwen4:35b-a3b</code> es una descarga de 36–37 GB con una ventana de contexto de 1M de tokens, así que no cabe en una GPU de 24 GB. Un modelo de mezcla de expertos activa solo unos 3B parámetros por token, pero todos los pesos deben seguir en memoria, y un contexto largo añade caché KV. PromptQuorum no lo ha probado." },
+          { q: "¿Existe Qwen4-Coder?", a: "No. Qwen no ha publicado un Qwen4-Coder. El <a href=\"https://github.com/QwenLM/Qwen4\">repositorio de Qwen4</a> y la organización Qwen en Hugging Face solo listan Qwen4-35B-A3B (más una variante FP8), un modelo general. El modelo Qwen dedicado a código más reciente es Qwen3-Coder-Next (80B, 3B activos, 52 GB en Ollama); en 7B y 14B sigue siendo Qwen2.5-Coder. PromptQuorum no ha probado Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -704,7 +710,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB: Qwen2.5-Coder 7B (4,7 GB, 88,4 HumanEval)',
           'O Qwen3-Coder não tem tamanhos 7B, 14B ou 32B: eles pertencem ao Qwen2.5-Coder',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -777,6 +783,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Qwen Coder ou DeepSeek Coder?', a: 'A Qwen tem os modelos de programação locais mais recentes. Para a comparação direta em uma GPU de 12 GB, leia <a href="/pt/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder vs DeepSeek Coder</a>.' },
           { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim, o Qwen4-35B-A3B. Segundo o <a href=\"https://github.com/QwenLM/Qwen4\">repositório oficial do Qwen4</a>, a Qwen publicou os pesos abertos em 4 de dezembro de 2026. O <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> lista 35B parâmetros com 3B ativos, licença Apache 2.0 e contexto nativo de 1.048.576 tokens. Ele está na tabela acima. O PromptQuorum não testou o Qwen4-35B-A3B." },
           { q: "De quanta memória o Qwen4-35B-A3B precisa?", a: "A tag do Ollama <code>qwen4:35b-a3b</code> é um download de 36–37 GB com janela de contexto de 1M de tokens, então não cabe em uma GPU de 24 GB. Um modelo de mistura de especialistas ativa só cerca de 3B parâmetros por token, mas todos os pesos continuam precisando estar na memória, e um contexto longo soma cache KV. O PromptQuorum não o testou." },
+          { q: "Existe um Qwen4-Coder?", a: "Não. A Qwen não publicou um Qwen4-Coder. O <a href=\"https://github.com/QwenLM/Qwen4\">repositório do Qwen4</a> e a organização Qwen no Hugging Face listam apenas o Qwen4-35B-A3B (mais uma variante FP8), um modelo geral. O Qwen dedicado a código mais recente é o Qwen3-Coder-Next (80B, 3B ativos, 52 GB no Ollama); em 7B e 14B continua sendo o Qwen2.5-Coder. A PromptQuorum não testou o Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -816,7 +823,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB: Qwen2.5-Coder 7B (4.7 GB، HumanEval 88.4)',
           'لا يوجد لـQwen3-Coder حجم 7B أو 14B أو 32B: هذه الأحجام تخص Qwen2.5-Coder',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -889,6 +896,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Qwen Coder أم DeepSeek Coder؟', a: 'لدى Qwen نماذج البرمجة المحلية الأحدث. للمقارنة المباشرة على بطاقة 12 GB اقرأ <a href="/ar/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder مقابل DeepSeek Coder</a>.' },
           { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم، Qwen4-35B-A3B. وفق <a href=\"https://github.com/QwenLM/Qwen4\">المستودع الرسمي لـ Qwen4</a>، نشرت Qwen الأوزان المفتوحة في 4 ديسمبر 2026. وتذكر <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">بطاقة النموذج</a> 35B معامل منها 3B نشطة، وترخيص Apache 2.0، وسياقًا أصليًا بطول 1,048,576 رمز. وهو مدرج في الجدول أعلاه. لم يختبر PromptQuorum نموذج Qwen4-35B-A3B." },
           { q: "كم من الذاكرة يحتاج Qwen4-35B-A3B؟", a: "وسم Ollama <code>qwen4:35b-a3b</code> حجم تنزيله 36–37 GB مع نافذة سياق بطول 1M رمز، لذا لا يتسع في وحدة معالجة رسومية بسعة 24 GB. نموذج مزيج الخبراء يُفعِّل نحو 3B معامل فقط لكل رمز، لكن كل الأوزان تظل في الذاكرة، ويضيف السياق الطويل ذاكرة KV إضافية. لم يختبره PromptQuorum." },
+          { q: "هل يوجد Qwen4-Coder؟", a: "لا. لم تنشر Qwen نموذج Qwen4-Coder. يسرد <a href=\"https://github.com/QwenLM/Qwen4\">مستودع Qwen4</a> ومؤسسة Qwen على Hugging Face نموذج Qwen4-35B-A3B فقط (مع نسخة FP8)، وهو نموذج عام. أحدث نموذج Qwen مخصص للبرمجة هو Qwen3-Coder-Next (80B، 3B نشطة، 52 GB على Ollama)، وعند حجمي 7B و14B يبقى Qwen2.5-Coder. لم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -928,7 +936,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '8 GB: Qwen2.5-Coder 7B(4.7 GB, HumanEval 88.4)',
           'Qwen3-Coder에는 7B, 14B, 32B 크기가 없습니다. 이 크기들은 Qwen2.5-Coder의 것입니다',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1001,6 +1009,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Qwen Coder와 DeepSeek Coder 중 무엇이 나은가요?', a: 'Qwen에 더 새로운 로컬 코딩 모델이 있습니다. 12 GB GPU에서의 직접 비교는 <a href="/ko/prompt-bites/qwen-coder-vs-deepseek-coder" class="text-primary hover:underline">Qwen Coder 대 DeepSeek Coder</a>를 읽어 보십시오.' },
           { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네, Qwen4-35B-A3B입니다. <a href=\"https://github.com/QwenLM/Qwen4\">Qwen4 공식 저장소</a>에 따르면 Qwen은 2026년 12월 4일 오픈 웨이트를 공개했습니다. <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">모델 카드</a>에는 35B 파라미터(활성 3B), Apache 2.0 라이선스, 기본 1,048,576 토큰 컨텍스트가 기재되어 있습니다. 위 표에 포함되어 있습니다. PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
           { q: "Qwen4-35B-A3B에는 메모리가 얼마나 필요한가요?", a: "Ollama 태그 <code>qwen4:35b-a3b</code>는 다운로드 크기가 36–37 GB이고 컨텍스트 창은 1M 토큰이라 24 GB GPU에는 들어가지 않습니다. 전문가 혼합(MoE) 모델은 토큰당 약 3B 파라미터만 활성화하지만 모든 가중치는 여전히 메모리에 있어야 하며, 긴 컨텍스트는 KV 캐시를 추가로 요구합니다. PromptQuorum은 테스트하지 않았습니다." },
+          { q: "Qwen4-Coder가 있습니까?", a: "없습니다. Qwen은 Qwen4-Coder를 공개하지 않았습니다. <a href=\"https://github.com/QwenLM/Qwen4\">Qwen4 저장소</a>와 Hugging Face의 Qwen 조직에는 범용 모델인 Qwen4-35B-A3B(와 FP8 변형)만 있습니다. 코딩 전용 최신 Qwen은 Qwen3-Coder-Next(80B, 활성 3B, Ollama 52 GB)이며, 7B와 14B에서는 여전히 Qwen2.5-Coder입니다. PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {
