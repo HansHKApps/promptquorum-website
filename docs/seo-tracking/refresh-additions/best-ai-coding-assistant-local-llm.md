@@ -939,3 +939,54 @@
 - 로컬 LLM 코딩 어시스턴트가 항상 올바른 답은 아닙니다. 클라우드를 사용해야 할 때:\n\n**GPU 하드웨어가 없는 경우.** 로컬 LLM은 최소 8GB VRAM(또는 Mac에서 16GB 통합 메모리)이 필요합니다. 전용 GPU 없이 8GB RAM의 기본 노트북을 사용하는 경우 클라우드 도구가 유일한 옵션입니다.\n\n**코드가 공개 또는 오픈소스인 경우.** FOSS 프로젝트에서는 프라이버시가 중요하지 않습니다. 무료 또는 저렴한 클라우드 도구(교육 프로그램을 통한 GitHub Copilot, Codeium 무료 티어)가 하드
 - 로컬 LLM에는 어떤 코딩 에이전트나 IDE가 가장 잘 맞나요?
 - 각 벤더 페이지에 따르면 로컬 모델을 쓸 수 있는 선택지는 세 가지입니다. [Cline](https://docs.cline.bot/provider-config/ollama)(VS Code, CLI, 데스크톱용 오픈소스 에이전트로 Ollama와 LM Studio가 문서화됨), Cursor(OpenAI 호환 커스텀 엔드포인트), 구 Windsurf인 Devin Desktop(제품 페이지에 Ollama와 LM Studio 언급, [요금](https://devin.ai/blog/windsurf-pricing-plans))입니다. Conti
+
+## 2026-12-12 (vs HEAD)
+- Most AI coding tool comparisons ignore a crucial reality: code privacy. GitHub Copilot, Cursor\'s cloud mode, and others send your code to third-party servers for processing. For proprietary code, NDA-protected work, or regulated industries, this is a deal-breaker.\n\nThere are four reasons to care 
+- No network round-trip to a cloud service
+- **Sourcegraph ended Cody Free and Cody Pro on July 23, 2025; Cody is now sold as an enterprise product only, so individual-developer pricing quoted in this section no longer applies.**\n\nSourcegraph Cody is a VS Code and JetBrains extension ($59/user/month) focused on team collaboration. Cody uses 
+- What local AI should I use for programming (AI-assisted coding)?
+- Pick an agent or IDE extension first, then a model that fits your memory. The [Ollama library](https://ollama.com/library/qwen3-coder) lists qwen3-coder as 30b (19 GB, 256K context) and 480b, and [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder) from 0.5b to 32b, so smaller coder models exis
+- La mayoría de comparativas de herramientas de codificación IA ignoran una realidad crucial: la privacidad del código. GitHub Copilot, el modo nube de Cursor y otras herramientas envían tu código a servidores de terceros para su procesamiento. Para código propietario, trabajos protegidos por NDA o in
+- Sin viaje de ida y vuelta de red a un servicio en la nube
+- **Sourcegraph terminó Cody Free y Cody Pro el 23 de julio de 2025; Cody ahora solo se vende como producto empresarial, por lo que los precios para desarrolladores individuales citados en esta sección ya no se aplican.**\n\nSourcegraph Cody es una extensión para VS Code y JetBrains ($59/usuario/mes) 
+- ¿Qué IA local sirve para programar (code LLM)?
+- Elige primero un agente o extensión de IDE y después un modelo que quepa en tu memoria. La [biblioteca de Ollama](https://ollama.com/library/qwen3-coder) lista qwen3-coder como 30b (19 GB, contexto de 256K) y 480b, y [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder) de 0.5b a 32b, así que ha
+- تتجاهل معظم مقارنات أدوات البرمجة بالذكاء الاصطناعي حقيقة جوهرية: خصوصية الكود. يرسل GitHub Copilot ووضع السحابة في Cursor وأدوات أخرى كودك إلى خوادم طرف ثالث للمعالجة. للكود المملوك، أو العمل المحمي باتفاقية عدم إفصاح، أو الصناعات المنظَّمة، هذا عائق حاسم.\n\nهناك أربعة أسباب للاهتمام بدعم LLM المح
+- لا رحلة ذهاب وعودة عبر الشبكة إلى خدمة سحابية
+- **أنهت Sourcegraph خطتي Cody Free وCody Pro في 23 يوليو 2025؛ يُباع Cody الآن كمنتج للمؤسسات فقط، لذا لم تعد أسعار المطورين الأفراد المذكورة في هذا القسم سارية.**\n\nSourcegraph Cody إضافة لـ VS Code وJetBrains (59 دولارات/مستخدم/شهر) موجَّهة نحو تعاون الفرق. يستخدم Cody سياق المستودع الكامل لفهم مش
+- أي ذكاء اصطناعي محلي أستخدم للبرمجة؟
+- اختر أولًا وكيلًا أو إضافة IDE، ثم نموذجًا يناسب ذاكرتك. تُدرج [مكتبة Ollama](https://ollama.com/library/qwen3-coder) النموذج qwen3-coder بحجم 30b (19 GB، سياق 256K) و480b، وتُدرج [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder) من 0.5b إلى 32b، فثمة نماذج برمجة أصغر للعتاد المتواضع. لم تخت
+- يعيد windsurf.com التوجيه الآن إلى صفحة Devin Desktop على devin.ai. يذكر [إعلان أسعار Devin](https://devin.ai/blog/windsurf-pricing-plans) خطة Free بـ 0 دولار وPro بـ 20 دولارًا شهريًا وMax بـ 200 دولار شهريًا، لذا فإن رقم 15 دولارًا السابق لخطة Pro قديم. وتذكر صفحة المنتج Ollama وLM Studio لتشغيل ا
+- A maioria dos comparativos de ferramentas de codificação IA ignora uma realidade crucial: a privacidade do código. GitHub Copilot, o modo nuvem do Cursor e outras ferramentas enviam seu código a servidores de terceiros para processamento. Para código proprietário, trabalhos protegidos por NDA, ou se
+- Sem ida e volta de rede até um serviço na nuvem
+- **Preços verificados nas fontes oficiais:** Cursor (a partir de US$ 8/mês) — cursor.com/pricing; Continue.dev (gratuito) — continue.dev, open source Apache 2.0 confirmado, sem tier premium; Sourcegraph Cody (US$ 59/usuário/mês) — sourcegraph.com/cody/pricing; Tabnine (US$ 39/mês Pro) — tabnine.com/p
+- **A Sourcegraph encerrou o Cody Free e o Cody Pro em 23 de julho de 2025; o Cody agora é vendido apenas como produto empresarial, então os preços para desenvolvedores individuais citados nesta seção não se aplicam mais.**\n\nSourcegraph Cody é uma extensão para VS Code e JetBrains (US$ 59/usuário/mê
+- Qual IA local usar para programar?
+- Escolha primeiro um agente ou extensão de IDE e depois um modelo que caiba na sua memória. A [biblioteca do Ollama](https://ollama.com/library/qwen3-coder) lista o qwen3-coder como 30b (19 GB, contexto de 256K) e 480b, e o [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder) de 0.5b a 32b, entã
+- Die meisten KI-Codierungs-Tool-Vergleiche ignorieren eine entscheidende Realität: Code-Datenschutz. GitHub Copilot, Cursors Cloud-Modus und andere senden Ihren Code zur Verarbeitung an Third-Party-Server. Für proprietären Code, NDA-geschütztes Material oder regulierte Branchen ist dies ein Deal-Brea
+- Kein Netzwerk-Roundtrip zu einem Cloud-Dienst
+- **Sourcegraph hat Cody Free und Cody Pro am 23. Juli 2025 beendet; Cody wird jetzt nur noch als Enterprise-Produkt verkauft, daher gelten die hier genannten Preise für Einzelentwickler nicht mehr.**\n\nSourcegraph Cody ist eine VS Code und JetBrains Erweiterung (59 $/Benutzer/Monat) fokussiert auf T
+- Welche lokale KI eignet sich für KI-unterstütztes Coding?
+- Wählen Sie zuerst einen Agenten oder eine IDE-Erweiterung und dann ein Modell, das in Ihren Speicher passt. Die [Ollama-Bibliothek](https://ollama.com/library/qwen3-coder) führt qwen3-coder als 30b (19 GB, 256K Kontext) und 480b, und [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder) von 0.5b
+- La plupart des comparaisons d\'outils de codage IA ignorent une réalité cruciale : la confidentialité du code. GitHub Copilot, le mode cloud de Cursor et d\'autres envoient votre code à des serveurs tiers pour traitement. Pour le code propriétaire, le travail protégé par NDA ou les industries réglem
+- Pas d\'aller-retour réseau vers un service cloud
+- **Sourcegraph a mis fin à Cody Free et Cody Pro le 23 juillet 2025 ; Cody n’est plus vendu que comme produit entreprise, les tarifs développeur individuel cités dans cette section ne s’appliquent donc plus.**\n\nSourcegraph Cody est une extension VS Code et JetBrains (59 $/utilisateur/mois) axée sur
+- Quelle IA locale utiliser pour programmer ?
+- Choisissez d'abord un agent ou une extension d'IDE, puis un modèle qui tient dans votre mémoire. La [bibliothèque Ollama](https://ollama.com/library/qwen3-coder) liste qwen3-coder en 30b (19 Go, contexte 256K) et 480b, et [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder) de 0.5b à 32b ; il e
+- ほとんどのAIコーディングツール比較は重要な現実を無視しています：コードプライバシー。GitHub Copilot、Cursorのクラウドモード、その他は処理のためにあなたのコードをサードパーティサーバーに送信します。独自のコード、NDA保護された作業、または規制業界では決定的な問題です。\n\nAIコーディングツールにおけるローカルLLM対応を気にする4つの理由：\n\n**プライバシー。** あなたのコードはマシンを離れません。独自アルゴリズム、セキュリティトークン、顧客データ、ビジネスロジックはローカルに留まります。\n\n**コスト。** 多くのクラウドAIコーディングツールはユーザー
+- プログラミングにはどのローカルAIを使えばよいですか？
+- まずエージェントまたはIDE拡張を選び、次にメモリに収まるモデルを選んでください。[Ollamaライブラリ](https://ollama.com/library/qwen3-coder)にはqwen3-coderが30b（19GB、256Kコンテキスト）と480bで、[Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder)が0.5bから32bまで掲載されているため、控えめなハードウェア向けの小さなコーダーモデルもあります。PromptQuorumは、これらのモデルをこのガイドのツールでテストしていません。ご自身のコードをこなせる最小の
+- 大多数AI编程工具比较忽视一个关键现实：代码隐私。GitHub Copilot、Cursor云模式和其他工具将代码发送到第三方服务器进行处理。对于专有代码、保密协议保护的工作或受规制行业，这是交易破裂者。\n\n在AI编程工具中关心本地LLM支持有四个原因：\n\n**隐私。** 代码不离开你的机器。专有算法、安全令牌、客户数据和业务逻辑保持本地。不上传到OpenAI、Anthropic或Codeium服务器。\n\n**成本。** 许多云AI编程工具按用户或按用量计费，并可能设有使用限制。本地LLM在硬件投资后成本为零。\n\n**离线工作。** 火车、飞机、无互联网的客户现场或意图隔离的网
+- 先选一个代理或 IDE 扩展，再选一个能放进你内存的模型。[Ollama 模型库](https://ollama.com/library/qwen3-coder)列出 qwen3-coder 为 30b（19 GB，256K 上下文）和 480b，[Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder)则提供 0.5b 到 32b，因此配置一般的硬件也有更小的代码模型可选。PromptQuorum 尚未用本指南中的工具测试这些模型；请从能处理你自己代码的最小模型开始，只有不够用时再升级。
+- 대부분의 AI 코딩 도구 비교는 중요한 현실을 무시합니다. 바로 코드 프라이버시입니다. GitHub Copilot, Cursor의 클라우드 모드 등은 처리를 위해 코드를 제3자 서버로 전송합니다. 독점 코드, NDA 보호 작업, 규제 산업의 경우 이는 결정적 문제입니다.\n\nAI 코딩 도구에서 로컬 LLM 지원을 중요하게 여겨야 하는 네 가지 이유가 있습니다:\n\n**프라이버시.** 코드가 장치를 떠나지 않습니다. 독점 알고리즘, 보안 토큰, 고객 데이터, 비즈니스 로직이 로컬에 유지됩니다. OpenAI, Anthropic, C
+- **Sourcegraph는 2025년 7월 23일 Cody Free와 Cody Pro를 종료했습니다. Cody는 이제 엔터프라이즈 제품으로만 판매되므로 이 섹션에 인용된 개인 개발자용 가격은 더 이상 적용되지 않습니다.**\n\nSourcegraph Cody는 팀 협업에 초점을 맞춘 VS Code 및 JetBrains 확장 기능($59/사용자/월)입니다. Cody는 코드베이스 전체 컨텍스트를 활용하여 프로젝트를 이해하며, 대규모 리팩터링 및 다중 파일 변경에 강력합니다. 팀을 위해 Cody는 관리자 컨트롤, 감사 로그, 컴플라이언스
+- **Windsurf는 현재 Devin Desktop이라는 이름으로 판매되며, windsurf.com은 devin.ai/desktop으로 리디렉션됩니다.** [Devin 요금 안내](https://devin.ai/blog/windsurf-pricing-plans)에 따르면 무료 티어와 월 $20 Pro 플랜이 있습니다. 제품 페이지는 로컬 모델용으로 Ollama와 LM Studio를 모두 언급합니다. 비공개 소스이며 이름이 바뀌었으므로 현재 로컬 모델 세부 사항은 공식 문서를 확인하십시오.\n\n### 사양\n- **가격:** 무료 
+- 로컬 LLM 코딩 어시스턴트가 항상 올바른 답은 아닙니다. 클라우드를 사용해야 할 때:\n\n**GPU 하드웨어가 없는 경우.** 로컬 LLM은 최소 8GB VRAM(또는 Mac에서 16GB 통합 메모리)이 필요합니다. 전용 GPU 없이 8GB RAM의 기본 노트북을 사용하는 경우 클라우드 도구가 유일한 옵션입니다.\n\n**코드가 공개 또는 오픈소스인 경우.** FOSS 프로젝트에서는 프라이버시가 중요하지 않습니다. 무료 또는 저렴한 클라우드 도구(교육 프로그램을 통한 GitHub Copilot, Codeium 무료 티어)가 하드
+- 로컬 LLM에는 어떤 코딩 에이전트나 IDE가 가장 잘 맞습니까?
+- 먼저 에이전트나 IDE 확장을 고른 뒤 메모리에 들어가는 모델을 선택하십시오. [Ollama 라이브러리](https://ollama.com/library/qwen3-coder)에는 qwen3-coder가 30b(19GB, 256K 컨텍스트)와 480b로, [Qwen2.5-Coder](https://ollama.com/library/qwen2.5-coder)가 0.5b~32b로 나와 있어 사양이 낮은 하드웨어용 작은 코더 모델도 있습니다. PromptQuorum은 이 모델들을 이 가이드의 도구와 함께 테스트하지 않았습니다. 자신의 코
+- Windsurf는 아직도 Windsurf라는 이름입니까? Pro는 지금 얼마입니까?
+- 코딩 어시스턴트용으로 Ollama에는 어떤 Qwen coder 태그가 있습니까?
+- Continue.dev를 대체할 만한, 활발히 유지보수되는 도구가 있습니까?
+- Continue.dev는 JetBrains IDE에서 작동합니까?
+- Continue.dev는 읽기 전용이 되기 전에 JetBrains 플러그인을 배포했으며 여전히 설치할 수 있지만 수정을 받지 않습니다. Cline의 README는 VS Code 확장, CLI, 데스크톱 앱을 나열하므로 JetBrains 지원은 Cline 문서를 확인하십시오.
+- 여기서 비교한 모델보다 더 새로운 Qwen 모델이 있습니까?
