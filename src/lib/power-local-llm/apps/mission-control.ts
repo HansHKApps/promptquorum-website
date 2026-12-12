@@ -41,7 +41,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-09-20', version: 'v2.3.0', versionSourceUrl: 'https://github.com/builderz-labs/mission-control/releases/tag/v2.3.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, mcp: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-12', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-05', // GitHub release v2.4.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/builderz-labs/mission-control',
 }
