@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How does it compare with PocketPal AI?',
             a: 'PocketPal AI is a free MIT-licensed on-device chat client, while LLM Hub is a wider suite with an agent, media generation, and a paid Premium tier under a noncommercial source-available license.',
           },
-          { q: "What is the latest version of LLM Hub?", a: "The latest release of LLM Hub on GitHub is 4.8.3-apk, published on 11 December 2026, according to the [project Releases page](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (checked 12 December 2026). PromptQuorum has not tested this version." },
+          { q: "What is the latest version of LLM Hub?", a: "The latest release of LLM Hub on GitHub is 4.8.3, published on 11 December 2026, according to the [project Releases page](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (checked 12 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       verdict: {
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wie schneidet sie im Vergleich zu PocketPal AI ab?',
             a: 'PocketPal AI ist ein kostenloser, MIT-lizenzierter Chat-Client auf dem Gerät, während LLM Hub eine breitere Suite mit Agent, Mediengenerierung und kostenpflichtiger Premium-Stufe unter einer nichtkommerziellen, „source-available“ Lizenz ist.',
           },
-          { q: "Was ist die neueste Version von LLM Hub?", a: "Die neueste Version von LLM Hub auf GitHub ist 4.8.3-apk, veröffentlicht am 11. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Was ist die neueste Version von LLM Hub?", a: "Die neueste Version von LLM Hub auf GitHub ist 4.8.3, veröffentlicht am 11. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       verdict: {
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cómo se compara con PocketPal AI?',
             a: 'PocketPal AI es un cliente de chat gratuito en el dispositivo con licencia MIT, mientras que LLM Hub es una suite más amplia con un agente, generación de contenido multimedia y un nivel Premium de pago, bajo una licencia no comercial de código disponible.',
           },
-          { q: "¿Cuál es la última versión de LLM Hub?", a: "La última versión de LLM Hub en GitHub es la 4.8.3-apk, publicada el 11 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
+          { q: "¿Cuál es la última versión de LLM Hub?", a: "La última versión de LLM Hub en GitHub es la 4.8.3, publicada el 11 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       verdict: {
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Comment se compare-t-elle à PocketPal AI ?',
             a: 'PocketPal AI est un client de chat gratuit sous licence MIT sur l\'appareil, tandis que LLM Hub est une suite plus large avec un agent, la génération de médias et une offre Premium payante, sous une licence non commerciale à code source disponible.',
           },
-          { q: "Quelle est la dernière version de LLM Hub ?", a: "La dernière version de LLM Hub sur GitHub est la 4.8.3-apk, publiée le 11 décembre 2026, selon la [page des Releases du projet](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
+          { q: "Quelle est la dernière version de LLM Hub ?", a: "La dernière version de LLM Hub sur GitHub est la 4.8.3, publiée le 11 décembre 2026, selon la [page des Releases du projet](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       verdict: {
@@ -2570,7 +2570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Como ele se compara ao PocketPal AI?',
             a: 'O PocketPal AI é um cliente de chat gratuito no dispositivo com licença MIT, enquanto o LLM Hub é uma suíte mais ampla, com agente, geração de mídia e uma camada Premium paga, sob uma licença não comercial com código disponível para leitura.',
           },
-          { q: "Qual é a versão mais recente do LLM Hub?", a: "A versão mais recente do LLM Hub no GitHub é a 4.8.3-apk, publicada em 11 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
+          { q: "Qual é a versão mais recente do LLM Hub?", a: "A versão mais recente do LLM Hub no GitHub é a 4.8.3, publicada em 11 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       verdict: {
@@ -2997,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف يقارن بـ PocketPal AI؟',
             a: 'PocketPal AI عميل دردشة مجاني على الجهاز بترخيص MIT، بينما LLM Hub مجموعة أوسع تضم وكيلاً وتوليد وسائط ومستوى Premium مدفوعاً بترخيص غير تجاري متاح مصدرياً.',
           },
-          { q: "ما أحدث إصدار من LLM Hub؟", a: "أحدث إصدار من LLM Hub على GitHub هو 4.8.3-apk، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "ما أحدث إصدار من LLM Hub؟", a: "أحدث إصدار من LLM Hub على GitHub هو 4.8.3، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       verdict: {
@@ -3851,7 +3851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'PocketPal AI와 비교하면 어떤가요?',
             a: 'PocketPal AI는 MIT 라이선스의 무료 온디바이스 채팅 클라이언트이고, LLM Hub는 에이전트, 미디어 생성, 유료 Premium 등급을 갖춘 더 폭넓은 모음이며 비상업용 소스 공개 라이선스를 따릅니다.',
           },
-          { q: "LLM Hub의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk)에 따르면 GitHub의 LLM Hub 최신 릴리스는 2026년 12월 11일에 공개된 4.8.3-apk입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "LLM Hub의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/timmyy123/LLM-Hub/releases/tag/android-v4.8.3-apk)에 따르면 GitHub의 LLM Hub 최신 릴리스는 2026년 12월 11일에 공개된 4.8.3입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       verdict: {
