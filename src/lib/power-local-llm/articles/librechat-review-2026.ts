@@ -149,8 +149,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts: the model can generate and the UI can render React components, HTML pages, and Mermaid diagrams directly inside the conversation',
           'RAG API: a separate companion service for document upload and retrieval-augmented chat over your own files',
           'Image generation and editing: integrations for providers such as GPT Image, Stable Diffusion, and Flux, plus MCP-based image tools',
-          'Multi-user authentication: email/password, OAuth2 (Google, GitHub, Discord, and other providers), and LDAP for organizational directories',
+          'Multi-user authentication: email/password, OAuth2 social logins, OpenID Connect, SAML, LDAP, and passkeys, plus two-factor authentication for email and LDAP accounts',
           'Conversation search and multilingual UI, supporting use as a shared, team-facing deployment rather than a single-user tool',
+          'Web search: combines a search provider, a page scraper, and an optional reranker. SearXNG can be self-hosted; the other documented services are external APIs, so search queries leave your server',
+          'Memory: an opt-in feature, enabled in librechat.yaml, that stores a small set of facts about a user and adds them to new messages',
+          'Administration: a browser-based admin panel for users, groups, roles, and configuration overrides, plus built-in moderation and token-spend tools',
         ],
       },
       testing: {
@@ -171,6 +174,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: 'How Do You Self-Host LibreChat?',
         content: 'The documented quick-start deploys LibreChat with Docker Compose, which starts the app, MongoDB, and supporting services together.',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'Install Git and Docker (Docker Desktop is the simplest route on Windows and macOS). The official guide asks for at least 1 GiB of RAM and 1 vCPU and recommends making at least 2 GB available to Docker.',
           'Clone the repository: git clone https://github.com/LibreChat-AI/LibreChat.git, then cd LibreChat.',
@@ -274,6 +287,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — LibreChat Acquisition Announcement', description: 'Announcement of the November 2025 acquisition.' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'LibreChat Docker Installation Guide', description: 'Requirements and current install steps.' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'LibreChat v0.8.9 Changelog', description: 'Release notes for the version named in this review.' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — Authentication', description: 'Supported sign-in methods.' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — Web Search', description: 'Search services and self-hosting options.' },
         ],
       },
       relatedReading: {
@@ -429,8 +444,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts: das Modell kann React-Komponenten, HTML-Seiten und Mermaid-Diagramme generieren, die die Oberfläche direkt im Gespräch rendert',
           'RAG-API: ein separater Begleitdienst für Dokumenten-Upload und Retrieval-Augmented Chat über eigene Dateien',
           'Bildgenerierung und -bearbeitung: Integrationen für Anbieter wie GPT Image, Stable Diffusion und Flux, plus MCP-basierte Bild-Tools',
-          'Multi-User-Authentifizierung: E-Mail/Passwort, OAuth2 (Google, GitHub, Discord und weitere Anbieter) und LDAP für Unternehmensverzeichnisse',
+          'Multi-User-Authentifizierung: E-Mail/Passwort, OAuth2-Social-Logins, OpenID Connect, SAML, LDAP und Passkeys, dazu Zwei-Faktor-Authentifizierung für E-Mail- und LDAP-Konten',
           'Gesprächssuche und mehrsprachige Oberfläche, geeignet für den Einsatz als geteiltes, teamorientiertes Deployment statt als Einzelnutzer-Tool',
+          'Websuche: kombiniert einen Suchanbieter, einen Seiten-Scraper und optional einen Reranker. SearXNG lässt sich selbst hosten; die übrigen dokumentierten Dienste sind externe APIs, Suchanfragen verlassen also Ihren Server',
+          'Memory: eine optionale, in librechat.yaml aktivierte Funktion, die wenige Fakten über einen Nutzer speichert und neuen Nachrichten beifügt',
+          'Verwaltung: ein browserbasiertes Admin-Panel für Nutzer, Gruppen, Rollen und Konfigurations-Overrides, dazu eingebaute Moderations- und Token-Verbrauchs-Werkzeuge',
         ],
       },
       testing: {
@@ -451,6 +469,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: 'Wie hostet man LibreChat selbst?',
         content: 'Der dokumentierte Schnellstart stellt LibreChat mit Docker Compose bereit, das App, MongoDB und unterstützende Dienste gemeinsam startet.',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'Git und Docker installieren (unter Windows und macOS ist Docker Desktop der einfachste Weg). Die offizielle Anleitung verlangt mindestens 1 GiB RAM und 1 vCPU und empfiehlt, Docker mindestens 2 GB Arbeitsspeicher bereitzustellen.',
           'Das Repository klonen: git clone https://github.com/LibreChat-AI/LibreChat.git, dann cd LibreChat.',
@@ -556,6 +584,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — Mitteilung zur Übernahme von LibreChat', description: 'Bekanntgabe der Übernahme vom November 2025.' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'LibreChat Docker-Installationsanleitung', description: 'Voraussetzungen und aktuelle Installationsschritte.' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'LibreChat v0.8.9 Changelog', description: 'Versionshinweise zur in diesem Test genannten Version.' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — Authentifizierung', description: 'Unterstützte Anmeldeverfahren.' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — Websuche', description: 'Suchdienste und Self-Hosting-Optionen.' },
         ],
       },
       relatedReading: {
@@ -711,8 +741,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts : le modèle peut générer, et l\'interface afficher, des composants React, des pages HTML et des diagrammes Mermaid directement dans la conversation',
           'API RAG : un service compagnon distinct pour le téléversement de documents et le chat augmenté par récupération sur vos propres fichiers',
           'Génération et édition d\'images : intégrations avec des fournisseurs comme GPT Image, Stable Diffusion et Flux, plus des outils d\'image basés sur MCP',
-          'Authentification multi-utilisateur : e-mail/mot de passe, OAuth2 (Google, GitHub, Discord et autres fournisseurs) et LDAP pour les annuaires d\'organisation',
+          'Authentification multi-utilisateurs : e-mail/mot de passe, connexions sociales OAuth2, OpenID Connect, SAML, LDAP et clés d\'accès, avec double authentification pour les comptes e-mail et LDAP',
           'Recherche dans les conversations et interface multilingue, adaptées à un déploiement partagé et orienté équipe plutôt qu\'à un outil mono-utilisateur',
+          'Recherche web : associe un fournisseur de recherche, un extracteur de pages et, en option, un reranker. SearXNG peut être auto-hébergé ; les autres services documentés sont des API externes, les requêtes de recherche quittent donc votre serveur',
+          'Mémoire : fonction optionnelle, activée dans librechat.yaml, qui conserve quelques faits sur un utilisateur et les ajoute aux nouveaux messages',
+          'Administration : un panneau web pour les utilisateurs, groupes, rôles et surcharges de configuration, avec des outils intégrés de modération et de suivi de la consommation de jetons',
         ],
       },
       testing: {
@@ -733,6 +766,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: 'Comment auto-héberger LibreChat ?',
         content: 'Le démarrage rapide documenté déploie LibreChat avec Docker Compose, qui démarre ensemble l\'application, MongoDB et les services de support.',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'Installez Git et Docker (Docker Desktop est la voie la plus simple sous Windows et macOS). Le guide officiel demande au moins 1 Gio de RAM et 1 vCPU et recommande d\'allouer au moins 2 Go à Docker.',
           'Clonez le dépôt : git clone https://github.com/LibreChat-AI/LibreChat.git, puis cd LibreChat.',
@@ -836,6 +879,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — Annonce de l\'acquisition de LibreChat', description: 'Annonce de l\'acquisition de novembre 2025.' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'Guide d\'installation Docker de LibreChat', description: 'Prérequis et étapes d\'installation actuelles.' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'Notes de version LibreChat v0.8.9', description: 'Notes de la version citée dans ce test.' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — Authentification', description: 'Méthodes de connexion prises en charge.' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — Recherche web', description: 'Services de recherche et options d\'auto-hébergement.' },
         ],
       },
       relatedReading: {
@@ -991,8 +1036,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts：モデルが生成し、UIが会話内で直接レンダリングするReactコンポーネント、HTMLページ、Mermaid図',
           'RAG API：自分のファイルに対するドキュメントアップロードと検索拡張チャットのための別立ての付属サービス',
           '画像生成・編集：GPT Image、Stable Diffusion、Fluxなどのプロバイダー統合、およびMCPベースの画像ツール',
-          'マルチユーザー認証：メール/パスワード、OAuth2（Google、GitHub、Discordなど）、組織ディレクトリ向けのLDAP',
+          'マルチユーザー認証：メール／パスワード、OAuth2のソーシャルログイン、OpenID Connect、SAML、LDAP、パスキーに対応し、メールとLDAPのアカウントでは二要素認証も利用できます',
           '会話検索と多言語UI。単独ユーザー向けツールではなく、共有・チーム向けデプロイとしての利用をサポート',
+          'Web検索：検索プロバイダー、ページ取得ツール、任意のリランカーを組み合わせます。SearXNGはセルフホストできますが、ドキュメントにある他のサービスは外部APIのため、検索クエリはサーバーの外に送られます',
+          'メモリ：librechat.yamlで有効にする任意の機能で、ユーザーに関する少数の事実を保存し、新しいメッセージに付加します',
+          '管理機能：ユーザー、グループ、ロール、設定の上書きを扱うブラウザ版の管理パネルと、組み込みのモデレーションおよびトークン消費の管理ツール',
         ],
       },
       testing: {
@@ -1013,6 +1061,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: 'LibreChatをセルフホストする方法',
         content: '公式ドキュメントのクイックスタートでは、Docker ComposeでLibreChatをデプロイし、アプリ・MongoDB・サポートサービスをまとめて起動します。',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'GitとDockerをインストールします（WindowsとmacOSではDocker Desktopが最も簡単です）。公式ガイドは最低1 GiBのRAMと1 vCPUを求め、Dockerに2 GB以上のメモリを割り当てることを推奨しています。',
           'リポジトリをクローンします：git clone https://github.com/LibreChat-AI/LibreChat.git、続けて cd LibreChat。',
@@ -1116,6 +1174,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — LibreChat買収の発表', description: '2025年11月の買収発表。' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'LibreChat Dockerインストールガイド', description: '要件と現在の導入手順。' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'LibreChat v0.8.9 変更履歴', description: '本レビューで挙げたバージョンのリリースノート。' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — 認証', description: '対応するサインイン方式。' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — Web検索', description: '検索サービスとセルフホストの選択肢。' },
         ],
       },
       relatedReading: {
@@ -1271,8 +1331,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts：模型可以生成、界面可以在对话内直接渲染 React 组件、HTML 页面和 Mermaid 图表',
           'RAG API：一个独立的配套服务，用于上传文档并针对你自己的文件进行检索增强聊天',
           '图像生成与编辑：与 GPT Image、Stable Diffusion、Flux 等提供商的集成，以及基于 MCP 的图像工具',
-          '多用户认证：邮箱/密码、OAuth2（Google、GitHub、Discord 及其他提供商），以及面向企业目录的 LDAP',
+          '多用户认证：邮箱/密码、OAuth2 社交登录、OpenID Connect、SAML、LDAP 和通行密钥，邮箱与 LDAP 账户还支持双因素认证',
           '会话搜索与多语言界面，支持将其作为共享的、面向团队的部署使用，而非单用户工具',
+          '联网搜索：由搜索提供商、网页抓取器和可选的重排序器组成。SearXNG 可以自托管；文档中的其他服务是外部 API，因此搜索请求会离开你的服务器',
+          '记忆：在 librechat.yaml 中启用的可选功能，保存关于用户的少量事实并附加到新消息中',
+          '管理：基于浏览器的管理面板，用于管理用户、用户组、角色和配置覆盖项，另有内置的内容审核和 token 用量工具',
         ],
       },
       testing: {
@@ -1293,6 +1356,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: '如何自托管 LibreChat？',
         content: '官方文档记录的快速入门使用 Docker Compose 部署 LibreChat，一并启动应用、MongoDB 和配套服务。',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           '安装 Git 和 Docker（在 Windows 和 macOS 上用 Docker Desktop 最简单）。官方指南要求至少 1 GiB 内存和 1 个 vCPU，并建议为 Docker 分配至少 2 GB 内存。',
           '克隆仓库：git clone https://github.com/LibreChat-AI/LibreChat.git，然后 cd LibreChat。',
@@ -1396,6 +1469,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse —— 收购 LibreChat 公告', description: '2025 年 11 月的收购公告。' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'LibreChat Docker 安装指南', description: '环境要求和当前安装步骤。' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'LibreChat v0.8.9 更新日志', description: '本评测所提版本的发布说明。' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — 认证', description: '支持的登录方式。' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — 联网搜索', description: '搜索服务与自托管选项。' },
         ],
       },
       relatedReading: {
@@ -1551,8 +1626,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts: el modelo puede generar, y la interfaz renderizar, componentes React, páginas HTML y diagramas Mermaid directamente dentro de la conversación',
           'API de RAG: un servicio complementario separado para la subida de documentos y el chat aumentado por recuperación sobre tus propios archivos',
           'Generación y edición de imágenes: integraciones con proveedores como GPT Image, Stable Diffusion y Flux, más herramientas de imagen basadas en MCP',
-          'Autenticación multiusuario: correo/contraseña, OAuth2 (Google, GitHub, Discord y otros proveedores) y LDAP para directorios organizativos',
+          'Autenticación multiusuario: correo/contraseña, inicios de sesión sociales OAuth2, OpenID Connect, SAML, LDAP y passkeys, con doble factor para cuentas de correo y LDAP',
           'Búsqueda de conversaciones e interfaz multilingüe, adecuada para un despliegue compartido y orientado a equipo en lugar de una herramienta de un solo usuario',
+          'Búsqueda web: combina un proveedor de búsqueda, un extractor de páginas y, de forma opcional, un reranker. SearXNG se puede autoalojar; los demás servicios documentados son API externas, así que las consultas de búsqueda salen de tu servidor',
+          'Memoria: función opcional, activada en librechat.yaml, que guarda unos pocos datos sobre un usuario y los añade a los mensajes nuevos',
+          'Administración: un panel web para usuarios, grupos, roles y ajustes de configuración, además de herramientas integradas de moderación y control del consumo de tokens',
         ],
       },
       testing: {
@@ -1573,6 +1651,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: '¿Cómo autoalojar LibreChat?',
         content: 'El inicio rápido documentado despliega LibreChat con Docker Compose, que arranca juntos la app, MongoDB y los servicios de soporte.',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'Instala Git y Docker (en Windows y macOS, Docker Desktop es la vía más sencilla). La guía oficial pide al menos 1 GiB de RAM y 1 vCPU y recomienda asignar a Docker al menos 2 GB.',
           'Clona el repositorio: git clone https://github.com/LibreChat-AI/LibreChat.git y después cd LibreChat.',
@@ -1676,6 +1764,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — Anuncio de la adquisición de LibreChat', description: 'Anuncio de la adquisición de noviembre de 2025.' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'Guía de instalación de LibreChat con Docker', description: 'Requisitos y pasos de instalación actuales.' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'Registro de cambios de LibreChat v0.8.9', description: 'Notas de la versión citada en este análisis.' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — Autenticación', description: 'Métodos de inicio de sesión admitidos.' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — Búsqueda web', description: 'Servicios de búsqueda y opciones de autoalojamiento.' },
         ],
       },
       relatedReading: {
@@ -1831,8 +1921,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts: o modelo pode gerar, e a interface renderizar, componentes React, páginas HTML e diagramas Mermaid diretamente dentro da conversa',
           'API de RAG: um serviço complementar separado para upload de documentos e chat aumentado por recuperação sobre seus próprios arquivos',
           'Geração e edição de imagens: integrações com provedores como GPT Image, Stable Diffusion e Flux, além de ferramentas de imagem baseadas em MCP',
-          'Autenticação multiusuário: e-mail/senha, OAuth2 (Google, GitHub, Discord e outros provedores) e LDAP para diretórios organizacionais',
+          'Autenticação multiusuário: e-mail/senha, logins sociais OAuth2, OpenID Connect, SAML, LDAP e passkeys, com autenticação em dois fatores para contas de e-mail e LDAP',
           'Busca de conversas e interface multilíngue, adequadas para uso como implantação compartilhada voltada para equipes, em vez de ferramenta de usuário único',
+          'Busca na web: combina um provedor de busca, um extrator de páginas e, opcionalmente, um reranker. O SearXNG pode ser auto-hospedado; os demais serviços documentados são APIs externas, então as consultas de busca saem do seu servidor',
+          'Memória: recurso opcional, ativado no librechat.yaml, que guarda poucos fatos sobre um usuário e os acrescenta às novas mensagens',
+          'Administração: um painel no navegador para usuários, grupos, funções e ajustes de configuração, além de ferramentas integradas de moderação e de consumo de tokens',
         ],
       },
       testing: {
@@ -1853,6 +1946,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: 'Como auto-hospedar o LibreChat?',
         content: 'O quick-start documentado implanta o LibreChat com Docker Compose, que sobe juntos o app, o MongoDB e os serviços de suporte.',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'Instale o Git e o Docker (no Windows e no macOS, o Docker Desktop é o caminho mais simples). O guia oficial pede pelo menos 1 GiB de RAM e 1 vCPU e recomenda disponibilizar ao menos 2 GB ao Docker.',
           'Clone o repositório: git clone https://github.com/LibreChat-AI/LibreChat.git e depois cd LibreChat.',
@@ -1956,6 +2059,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — Anúncio da aquisição do LibreChat', description: 'Anúncio da aquisição de novembro de 2025.' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'Guia de instalação do LibreChat com Docker', description: 'Requisitos e passos atuais de instalação.' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'Changelog do LibreChat v0.8.9', description: 'Notas da versão citada nesta análise.' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — Autenticação', description: 'Métodos de login compatíveis.' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — Busca na web', description: 'Serviços de busca e opções de auto-hospedagem.' },
         ],
       },
       relatedReading: {
@@ -2111,8 +2216,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts: يمكن للنموذج توليد مكوّنات React وصفحات HTML ومخططات Mermaid، وتعرضها الواجهة مباشرة داخل المحادثة',
           'واجهة RAG API: خدمة مصاحبة منفصلة لرفع المستندات والدردشة المعزّزة بالاسترجاع على ملفاتك الخاصة',
           'توليد الصور وتحريرها: تكاملات مع مزوّدين مثل GPT Image وStable Diffusion وFlux، إضافة إلى أدوات صور قائمة على MCP',
-          'المصادقة متعددة المستخدمين: بريد إلكتروني/كلمة مرور، وOAuth2 (Google وGitHub وDiscord ومزوّدون آخرون)، وLDAP لأدلة المؤسسات',
+          'مصادقة متعددة المستخدمين: البريد الإلكتروني وكلمة المرور، وتسجيل الدخول الاجتماعي عبر OAuth2، وOpenID Connect وSAML وLDAP ومفاتيح المرور، مع المصادقة الثنائية لحسابات البريد وLDAP',
           'بحث في المحادثات وواجهة متعددة اللغات، تدعم الاستخدام كنشر مشترك موجّه للفرق بدلاً من أداة أحادية المستخدم',
+          'البحث على الويب: يجمع بين مزوّد بحث وأداة لاستخراج محتوى الصفحات ومُعيد ترتيب اختياري. يمكن استضافة SearXNG ذاتياً، أما الخدمات الأخرى الموثّقة فهي واجهات API خارجية، لذا تغادر استعلامات البحث خادمك',
+          'الذاكرة: ميزة اختيارية تُفعَّل في librechat.yaml، تحفظ عدداً قليلاً من الحقائق عن المستخدم وتضيفها إلى الرسائل الجديدة',
+          'الإدارة: لوحة إدارة عبر المتصفح للمستخدمين والمجموعات والأدوار وتجاوزات الإعدادات، إضافة إلى أدوات مدمجة للإشراف على المحتوى واستهلاك الرموز (tokens)',
         ],
       },
       testing: {
@@ -2133,6 +2241,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: 'كيف تستضيف LibreChat ذاتياً؟',
         content: 'ينشر دليل البدء السريع الموثّق LibreChat باستخدام Docker Compose، الذي يشغّل التطبيق وMongoDB والخدمات المساندة معاً.',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'ثبّت Git وDocker (أسهل طريقة على Windows وmacOS هي Docker Desktop). يطلب الدليل الرسمي ما لا يقل عن 1 GiB من RAM و1 vCPU، ويوصي بإتاحة 2 GB على الأقل لـDocker.',
           'انسخ المستودع: git clone https://github.com/LibreChat-AI/LibreChat.git ثم cd LibreChat.',
@@ -2236,6 +2354,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — إعلان الاستحواذ على LibreChat', description: 'إعلان استحواذ نوفمبر 2025.' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'دليل تثبيت LibreChat عبر Docker', description: 'المتطلبات وخطوات التثبيت الحالية.' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'سجل تغييرات LibreChat v0.8.9', description: 'ملاحظات الإصدار المذكور في هذه المراجعة.' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — المصادقة', description: 'طرق تسجيل الدخول المدعومة.' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — البحث على الويب', description: 'خدمات البحث وخيارات الاستضافة الذاتية.' },
         ],
       },
       relatedReading: {
@@ -2391,8 +2511,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Artifacts: 모델이 생성하고 UI가 대화 안에서 직접 렌더링하는 React 컴포넌트, HTML 페이지, Mermaid 다이어그램',
           'RAG API: 자신의 파일에 대해 문서를 업로드하고 검색 증강 채팅을 하기 위한 별도의 부속 서비스',
           '이미지 생성 및 편집: GPT Image, Stable Diffusion, Flux 등 프로바이더와의 통합, 그리고 MCP 기반 이미지 도구',
-          '멀티유저 인증: 이메일/비밀번호, OAuth2(Google, GitHub, Discord 및 기타 프로바이더), 조직 디렉터리를 위한 LDAP',
+          '멀티 유저 인증: 이메일/비밀번호, OAuth2 소셜 로그인, OpenID Connect, SAML, LDAP, 패스키를 지원하며 이메일과 LDAP 계정에는 2단계 인증을 사용할 수 있습니다',
           '대화 검색과 다국어 UI를 지원해, 단일 사용자 도구가 아닌 공유형 팀 지향 배포로 활용 가능',
+          '웹 검색: 검색 프로바이더, 페이지 스크레이퍼, 선택 사항인 리랭커를 조합합니다. SearXNG는 셀프호스팅할 수 있지만 문서의 다른 서비스는 외부 API이므로 검색어가 서버 밖으로 전송됩니다',
+          '메모리: librechat.yaml에서 켜는 선택 기능으로, 사용자에 관한 소수의 사실을 저장해 새 메시지에 함께 전달합니다',
+          '관리: 사용자, 그룹, 역할, 설정 재정의를 다루는 브라우저 기반 관리 패널과 내장 모더레이션 및 토큰 사용량 도구',
         ],
       },
       testing: {
@@ -2413,6 +2536,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-self-host-librechat',
         title: 'LibreChat를 셀프호스팅하는 방법은?',
         content: '공식 문서의 퀵스타트는 Docker Compose로 LibreChat를 배포하며, 앱, MongoDB, 지원 서비스를 함께 시작합니다.',
+      codeBlock: `# librechat.yaml
+endpoints:
+  custom:
+    - name: 'Ollama'
+      apiKey: 'ollama'
+      baseURL: 'http://host.docker.internal:11434/v1/'
+      models:
+        default: ['llama3:latest']
+        fetch: true`,
+      codeLanguage: 'yaml',
         numberedItems: [
           'Git과 Docker를 설치합니다(Windows와 macOS에서는 Docker Desktop이 가장 간단합니다). 공식 가이드는 최소 1 GiB RAM과 1 vCPU를 요구하며 Docker에 2 GB 이상의 메모리를 할당하도록 권장합니다.',
           '저장소를 복제합니다: git clone https://github.com/LibreChat-AI/LibreChat.git 후 cd LibreChat.',
@@ -2516,6 +2649,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://clickhouse.com/blog/clickhouse-acquires-librechat', title: 'ClickHouse — LibreChat 인수 발표', description: '2025년 11월 인수 발표.' },
           { url: 'https://www.librechat.ai/docs/local/docker', title: 'LibreChat Docker 설치 가이드', description: '요구 사항과 현재 설치 절차.' },
           { url: 'https://www.librechat.ai/changelog/v0.8.9', title: 'LibreChat v0.8.9 변경 내역', description: '이 리뷰에서 언급한 버전의 릴리스 노트.' },
+          { url: 'https://www.librechat.ai/docs/features/authentication', title: 'LibreChat — 인증', description: '지원되는 로그인 방식.' },
+          { url: 'https://www.librechat.ai/docs/features/web_search', title: 'LibreChat — 웹 검색', description: '검색 서비스와 셀프호스팅 선택지.' },
         ],
       },
       relatedReading: {
