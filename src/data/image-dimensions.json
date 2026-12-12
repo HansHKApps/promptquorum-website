@@ -51874,6 +51874,16 @@
     "width": 800,
     "height": 350
   },
+  "/images/sillytavern-vs-agnai-vs-risuai-character-cards-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
+  "/images/sillytavern-vs-agnai-vs-risuai-character-cards-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
   "/images/sillytavern-vs-agnai-vs-risuai-comparison-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -51894,12 +51904,32 @@
     "width": 800,
     "height": 380
   },
+  "/images/sillytavern-vs-agnai-vs-risuai-decision-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 380
+  },
+  "/images/sillytavern-vs-agnai-vs-risuai-decision-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 380
+  },
   "/images/sillytavern-vs-agnai-vs-risuai-models-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 350
   },
   "/images/sillytavern-vs-agnai-vs-risuai-models-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
+  "/images/sillytavern-vs-agnai-vs-risuai-models-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
+  "/images/sillytavern-vs-agnai-vs-risuai-models-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 350

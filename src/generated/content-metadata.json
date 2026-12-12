@@ -5258,7 +5258,7 @@
       ]
     },
     "autonomous-local-agents-actually-work": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6694,7 +6694,7 @@
       ]
     },
     "sillytavern-vs-agnai-vs-risuai-roleplay": {
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6716,19 +6716,19 @@
         },
         {
           "url": "/images/sillytavern-vs-agnai-vs-risuai-roleplay-comparison-hero-en.webp",
-          "title": "Feature comparison: SillyTavern offers deepest lore books and extensions, multi-character group chat (mature), no multi-user mode. Agnai adds credible multi-user/shared-server mode, simpler lore books. RisuAI simplest setup (5 min), mobile apps built-in, lighter feature set. All three load Tavern v2 character cards."
+          "title": "Feature comparison: SillyTavern offers the most detailed lore books and extensions. Agnai is built for group chats with several people. RisuAI is the simplest start, with a web app and desktop installers. All three read Tavern v2 character cards."
         },
         {
           "url": "/images/sillytavern-vs-agnai-vs-risuai-character-cards-en.svg",
-          "title": "Tavern v2 character card format: PNG + embedded JSON metadata. Contains name, description, personality, scenario, first message, example dialogue, system prompt. Interoperable across SillyTavern, Agnai, RisuAI (all load the same spec). V3 spec (May 2026) adds native lore embedding & multi-language support, backward-compatible. Community cards from chub.ai work in all three frontends."
+          "title": "Tavern v2 character card format: a PNG with embedded JSON metadata holding name, description, personality, scenario, first message, example dialogue, and system prompt. SillyTavern, Agnai, and RisuAI read it. Character Card V3 is a later, additive specification."
         },
         {
           "url": "/images/sillytavern-vs-agnai-vs-risuai-models-en.svg",
-          "title": "Recommended models (all 3 frontends): Llama 3.3 70B is the standard (best all-round, 42 GB VRAM, voice consistency). Qwen3 32B is the popular pick for 24 GB rigs (nearly 70B quality). Command A+ for dialogue specialists (group scenes, high VRAM). Hermes 3 for uncensored 70B work. Avoid models <13B without creative fine-tunes."
+          "title": "Model options for all three frontends: Llama 3.3 70B (about 43 GB at Q4_K_M), Qwen3 32B (about 20 GB, fits a 24 GB card), Hermes 3 70B (fewer refusals), Command A+ (218B parameters, server hardware)."
         },
         {
           "url": "/images/sillytavern-vs-agnai-vs-risuai-decision-en.svg",
-          "title": "Decision flowchart: (1) Sharing with other writers? → Yes: Agnai (multi-user only). (2) Want deep customisation? → Yes: SillyTavern. (3) Mobile-first? → Yes: RisuAI (packaged iOS/Android apps). Default if unsure: SillyTavern (80% of users settle here eventually). Character cards transfer between all three — switching overhead is minimal."
+          "title": "Decision flowchart: (1) Several people in one chat? Yes: Agnai. (2) Want deep customisation? Yes: SillyTavern. (3) Want the quickest start? Yes: RisuAI. Default if unsure: SillyTavern. Character cards move between all three."
         }
       ]
     },
@@ -10315,7 +10315,7 @@
       "images": []
     },
     "fooocus-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,

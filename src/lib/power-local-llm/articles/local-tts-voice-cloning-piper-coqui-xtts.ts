@@ -406,7 +406,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Quality:** commercial services can sound more consistent and expressive. Compare with your own text.',
           '**Latency:** local synthesis avoids the network round trip; the actual time depends on your hardware.',
-          '**Cost:** cloud services charge by subscription or usage; local TTS costs hardware and power. ElevenLabs charges $5–99/month by tier. Local TTS costs $0 after one-time hardware. At scale (millions of characters/month), local is significantly cheaper.',
+          '**Cost:** cloud services charge by subscription or usage; local TTS costs hardware and power. ElevenLabs charges $6–990/month by tier. Local TTS costs $0 after one-time hardware. At scale (millions of characters/month), local is significantly cheaper.',
           '**Voice cloning:** cloud services and local models both clone voices; consent rules apply to both.',
           '**Privacy:** fully local synthesis keeps your text and audio on your machine; a cloud API processes them on the provider\'s servers.',
           '**Offline:** local engines work without internet after download; a cloud API needs a connection.',
@@ -830,7 +830,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Qualität:** Kommerzielle Dienste können gleichmäßiger und ausdrucksstärker klingen. Vergleichen Sie mit eigenem Text.',
           '**Latenz:** Lokale Synthese spart den Netzwerk-Umweg; die Zeit hängt von der Hardware ab.',
-          '**Kosten:** Cloud-Dienste rechnen per Abo oder Nutzung ab; lokal zahlen Sie Hardware und Strom. ElevenLabs berechnet 5–99 €/Monat nach Tarif. Lokales TTS kostet 0 € nach einmaliger Hardware.',
+          '**Kosten:** Cloud-Dienste rechnen per Abo oder Nutzung ab; lokal zahlen Sie Hardware und Strom. ElevenLabs berechnet 6–990 $/Monat nach Tarif. Lokales TTS kostet 0 € nach einmaliger Hardware.',
           '**Voice-Cloning:** Cloud und lokale Modelle klonen Stimmen; die Einwilligung ist in beiden Fällen nötig.',
           '**Datenschutz:** Vollständig lokale Synthese hält Text und Audio auf Ihrem Rechner; eine Cloud-API verarbeitet sie auf Anbieterservern.',
           '**Offline:** Lokale Engines laufen nach dem Download ohne Internet; eine Cloud-API braucht eine Verbindung.',
@@ -1262,7 +1262,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Qualité :** les services commerciaux peuvent sembler plus réguliers et expressifs. Comparez avec vos textes.',
           '**Latence :** la synthèse locale évite l\'aller-retour réseau ; le délai dépend du matériel.',
-          '**Coût :** le cloud facture par abonnement ou à l\'usage ; en local, matériel et électricité. ElevenLabs facture 5–99 €/mois par palier. Le TTS local coûte 0 € après l\'achat matériel unique.',
+          '**Coût :** le cloud facture par abonnement ou à l\'usage ; en local, matériel et électricité. ElevenLabs facture 6–990 $/mois par palier. Le TTS local coûte 0 € après l\'achat matériel unique.',
           '**Clonage vocal :** cloud et modèles locaux clonent des voix ; le consentement s\'impose dans les deux cas.',
           '**Confidentialité :** une synthèse entièrement locale garde texte et audio sur votre machine ; une API cloud les traite sur les serveurs du fournisseur.',
           '**Hors ligne :** les moteurs locaux fonctionnent sans Internet après téléchargement ; une API cloud exige une connexion.',
@@ -1677,7 +1677,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**品質：** 商用サービスのほうが安定して表情豊かなことがあります。自分の文章で比較してください。',
           '**遅延：** ローカル合成はネットワーク往復がありません。時間はハードウェア次第です。',
-          '**費用：** クラウドは定額や従量課金、ローカルは機器と電気代です。ElevenLabsは月5〜99ドルのティア制。ローカルTTSは一度のハードウェア購入後0ドル。',
+          '**費用：** クラウドは定額や従量課金、ローカルは機器と電気代です。ElevenLabsは月6〜990ドルのティア制。ローカルTTSは一度のハードウェア購入後0ドル。',
           '**クローン：** どちらも声を複製でき、本人の同意はどちらでも必要です。',
           '**プライバシー：** 完全ローカルの合成では文章と音声が手元に残ります。クラウドAPIは事業者のサーバーで処理します。',
           '**オフライン：** ローカルはダウンロード後はネット不要、クラウドAPIは接続が必要です。',
@@ -2101,7 +2101,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**质量：** 商业服务可能更稳定、更有表现力，请用自己的文本比较。',
           '**延迟：** 本地合成省去网络往返，耗时取决于硬件。',
-          '**成本：** 云服务按订阅或用量收费，本地则是硬件和电费。ElevenLabs按套餐收费5〜99美元/月。本地TTS在一次性硬件后成本为0美元。',
+          '**成本：** 云服务按订阅或用量收费，本地则是硬件和电费。ElevenLabs按套餐收费6〜990美元/月。本地TTS在一次性硬件后成本为0美元。',
           '**声音克隆：** 两者都能克隆声音，都需要本人同意。',
           '**隐私：** 完全本地合成时文本和音频留在本机；云 API 会在服务商服务器上处理。',
           '**离线：** 本地引擎下载后无需联网；云 API 需要连接。',
@@ -2646,7 +2646,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Calidad:** los servicios comerciales pueden sonar más constantes y expresivos. Compara con tus textos.',
           '**Latencia:** la síntesis local evita el viaje de red; el tiempo depende del hardware.',
-          '**Coste:** la nube cobra por suscripción o uso; en local, hardware y electricidad. ElevenLabs cobra $5–99/mes por nivel. El TTS local cuesta $0 después del hardware inicial. A escala (millones de caracteres/mes), lo local es significativamente más barato.',
+          '**Coste:** la nube cobra por suscripción o uso; en local, hardware y electricidad. ElevenLabs cobra $6–990/mes por nivel. El TTS local cuesta $0 después del hardware inicial. A escala (millones de caracteres/mes), lo local es significativamente más barato.',
           '**Clonación:** nube y modelos locales clonan voces; el consentimiento es necesario en ambos casos.',
           '**Privacidad:** la síntesis totalmente local mantiene texto y audio en tu equipo; una API en la nube los procesa en servidores del proveedor.',
           '**Sin conexión:** los motores locales funcionan sin internet tras la descarga; una API en la nube necesita conexión.',
@@ -3131,7 +3131,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**품질:** 상용 서비스가 더 안정적이고 표현력이 좋을 수 있습니다. 직접 문장으로 비교하십시오.',
           '**지연 시간:** 로컬 합성은 네트워크 왕복이 없으며 시간은 하드웨어에 따릅니다.',
-          '**비용:** 클라우드는 구독이나 사용량 과금, 로컬은 장비와 전기 비용입니다. ElevenLabs는 월 $5~99 요금을 청구합니다. 로컬 TTS는 초기 하드웨어 이후 $0입니다.',
+          '**비용:** 클라우드는 구독이나 사용량 과금, 로컬은 장비와 전기 비용입니다. ElevenLabs는 월 $6~990 요금을 청구합니다. 로컬 TTS는 초기 하드웨어 이후 $0입니다.',
           '**음성 복제:** 양쪽 모두 가능하며 어느 쪽이든 본인 동의가 필요합니다.',
           '**개인정보:** 완전한 로컬 합성은 텍스트와 오디오를 기기에 남깁니다. 클라우드 API는 제공업체 서버에서 처리합니다.',
           '**오프라인:** 로컬 엔진은 다운로드 후 인터넷이 필요 없고 클라우드 API는 연결이 필요합니다.',
@@ -3695,7 +3695,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Qualidade:** serviços comerciais podem soar mais consistentes e expressivos. Compare com seus textos.',
           '**Latência:** a síntese local evita a ida à rede; o tempo depende do hardware.',
-          '**Custo:** a nuvem cobra por assinatura ou uso; no local, hardware e energia. ElevenLabs cobra US$ 5–99/mês por nível. O TTS local custa US$ 0 após o hardware inicial.',
+          '**Custo:** a nuvem cobra por assinatura ou uso; no local, hardware e energia. ElevenLabs cobra US$ 6–990/mês por nível. O TTS local custa US$ 0 após o hardware inicial.',
           '**Clonagem:** nuvem e modelos locais clonam vozes; o consentimento é necessário nos dois casos.',
           '**Privacidade:** a síntese totalmente local mantém texto e áudio no seu computador; uma API em nuvem os processa nos servidores do provedor.',
           '**Offline:** motores locais funcionam sem internet após o download; uma API em nuvem precisa de conexão.',
@@ -4251,7 +4251,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**الجودة:** قد تبدو الخدمات التجارية أكثر ثباتًا وتعبيرًا. قارن بنصوصك.',
           '**الاستجابة:** التوليد المحلي يتجنب رحلة الشبكة؛ والزمن يتوقف على العتاد.',
-          '**التكلفة:** السحابة باشتراك أو حسب الاستخدام؛ ومحليًا العتاد والكهرباء. ElevenLabs يُقيّد 5–99 دولار/شهر. TTS المحلي بدون تكلفة بعد الأجهزة الأولية.',
+          '**التكلفة:** السحابة باشتراك أو حسب الاستخدام؛ ومحليًا العتاد والكهرباء. ElevenLabs يُقيّد 6–990 دولار/شهر. TTS المحلي بدون تكلفة بعد الأجهزة الأولية.',
           '**الاستنساخ:** كلاهما يستنسخ الأصوات، والموافقة لازمة في الحالتين.',
           '**الخصوصية:** التوليد المحلي الكامل يبقي النص والصوت على جهازك؛ وواجهة السحابة تعالجها على خوادم المزود.',
           '**دون اتصال:** المحركات المحلية تعمل دون إنترنت بعد التنزيل؛ والسحابة تحتاج اتصالًا.',
