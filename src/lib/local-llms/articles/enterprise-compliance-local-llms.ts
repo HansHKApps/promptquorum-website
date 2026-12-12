@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "This page maps the main legal and audit frameworks that apply when a company runs an LLM on its own hardware: what each one says, which parts are law and which are guidance, and what a local deployment changes. It is general information, not legal advice; check your situation with qualified counsel and the primary sources linked below.",
     "metaDescription": "What GDPR, the EU AI Act, HIPAA, LGPD, PIPL and SOC 2 ask of a local LLM deployment, with current EU AI Act dates. Not legal advice.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**Running an LLM on hardware you control changes who processes the data during inference, but it does not by itself make a deployment compliant: lawful basis, security measures, documentation, individual rights and your role under the EU AI Act still apply. This page is general information, not legal advice.**",
     "audience": "Engineers deploying local LLMs in production or enterprise environments",
     "readTime": "13 min read",
@@ -111,7 +111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What does the EU AI Act require, and when?",
         "items": [
           "**Status:** Regulation (EU) 2024/1689 entered into force on 1 August 2024. Prohibited practices (Art. 5) have applied since 2 February 2025; obligations for general-purpose AI models since 2 August 2025.",
-          "**Digital omnibus:** Regulation (EU) 2026/1744 amends the AI Act. It was published in the Official Journal on 24 July 2026 and entered into force on 27 July 2026, according to the European Parliament Legislative Train and law-firm summaries; verify against the Official Journal text.",
+          "**Digital omnibus:** Regulation (EU) 2026/1744 amends the AI Act. It was published in the Official Journal on 24 July 2026 (OJ L, 2026/1744) and entered into force on 27 July 2026. It also adds Art. 5 prohibitions on AI systems that generate or manipulate non-consensual intimate material or child sexual abuse material, under the conditions set out in the text, applying from 2 December 2026.",
           "**New dates under the amendment:** Annex III stand-alone high-risk systems from 2 December 2027, instead of 2 August 2026; Annex I product-embedded high-risk systems from 2 August 2028; marking of AI-generated content (Art. 50(2)) for systems placed on the market before 2 August 2026 postponed to 2 December 2026.",
           "**Role matters:** most duties depend on whether you are a provider or a deployer and on the risk class. A company that runs an open-weight model internally is usually a deployer, but placing your own AI system on the market or substantially changing a high-risk one can make you a provider (Art. 25). Classify each use case.",
           "**Local does not exempt:** running a model on-premises does not remove AI Act duties. Documentation, human oversight and transparency duties attach to the use case, not to the hosting location.",
@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "What GDPR, the EU AI Act, HIPAA, LGPD, PIPL and SOC 2 ask of a local LLM deployment, with current EU AI Act dates. Not legal advice.",
       "url": "https://www.promptquorum.com/local-llms/enterprise-compliance-local-llms",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Esta página ordena los principales marcos legales y de auditoría que se aplican cuando una empresa ejecuta un LLM en su propio hardware: qué dice cada uno, qué es ley y qué es guía, y qué cambia con un despliegue local. Es información general, no asesoría legal; consulta tu caso con un profesional cualificado y con las fuentes primarias enlazadas abajo.",
     "metaDescription": "Qué piden el RGPD, la Ley de IA de la UE, HIPAA, LGPD, PIPL y SOC 2 a un LLM local, con las fechas vigentes de la Ley de IA. No es asesoría legal.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**Ejecutar un LLM en hardware que controlas cambia quién trata los datos durante la inferencia, pero por sí solo no hace que un despliegue cumpla la normativa: la base jurídica, las medidas de seguridad, la documentación, los derechos de las personas y tu papel según la Ley de IA de la UE siguen aplicándose. Esta página es información general, no asesoría legal.**",
     "audience": "Ingenieros que despliegan LLMs locales en entornos de producción o empresariales",
     "readTime": "13 min de lectura",
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "¿Qué exige la Ley de IA de la UE y desde cuándo?",
         "items": [
           "**Situación:** el Reglamento (UE) 2024/1689 entró en vigor el 1 de agosto de 2024. Las prácticas prohibidas (art. 5) se aplican desde el 2 de febrero de 2025; las obligaciones para modelos de IA de uso general desde el 2 de agosto de 2025.",
-          "**Ómnibus digital:** el Reglamento (UE) 2026/1744 modifica la Ley de IA. Según el Legislative Train del Parlamento Europeo y resúmenes de despachos de abogados, se publicó en el Diario Oficial el 24 de julio de 2026 y entró en vigor el 27 de julio de 2026; verifícalo con el texto del Diario Oficial.",
+          "**Ómnibus digital:** el Reglamento (UE) 2026/1744 modifica la Ley de IA. Se publicó en el Diario Oficial el 24 de julio de 2026 (DO L, 2026/1744) y entró en vigor el 27 de julio de 2026. También añade al art. 5 prohibiciones sobre sistemas de IA que generan o manipulan material íntimo no consentido o material de abuso sexual infantil, en las condiciones que fija el texto, aplicables desde el 2 de diciembre de 2026.",
           "**Nuevas fechas tras la modificación:** sistemas de alto riesgo independientes del anexo III desde el 2 de diciembre de 2027 en lugar del 2 de agosto de 2026; sistemas de alto riesgo integrados en productos del anexo I desde el 2 de agosto de 2028; el marcado de contenido generado por IA (art. 50.2) para sistemas comercializados antes del 2 de agosto de 2026 se aplaza al 2 de diciembre de 2026.",
           "**El papel importa:** la mayoría de las obligaciones dependen de si eres proveedor o responsable del despliegue y de la clase de riesgo. Una empresa que ejecuta internamente un modelo de pesos abiertos suele ser responsable del despliegue, pero comercializar tu propio sistema de IA o modificar sustancialmente uno de alto riesgo puede convertirte en proveedor (art. 25). Clasifica cada caso de uso.",
           "**Lo local no exime:** ejecutar un modelo en tus instalaciones no elimina las obligaciones de la Ley de IA. La documentación, la supervisión humana y la transparencia dependen del caso de uso, no del lugar de alojamiento.",
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Qué piden el RGPD, la Ley de IA de la UE, HIPAA, LGPD, PIPL y SOC 2 a un LLM local, con las fechas vigentes de la Ley de IA. No es asesoría legal.",
       "url": "https://www.promptquorum.com/es/local-llms/enterprise-compliance-local-llms",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "تعرض هذه الصفحة أهم الأطر القانونية وأطر التدقيق التي ترتبط بتشغيل شركة لنموذج LLM على أجهزتها الخاصة: ما يقوله كل إطار، وما هو قانون وما هو إرشاد، وما الذي يتغير بالنشر المحلي. هذه معلومات عامة وليست استشارة قانونية؛ تحقق من حالتك مع مختص مؤهل ومن المصادر الأولية المرتبطة أدناه.",
     "metaDescription": "ما تطلبه GDPR وقانون الذكاء الاصطناعي الأوروبي وHIPAA وLGPD وPIPL وSOC 2 من نشر LLM محلي، مع المواعيد الحالية. ليست استشارة قانونية.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**تشغيل LLM على أجهزة تتحكم بها يغيّر من يعالج البيانات أثناء الاستدلال، لكنه لا يجعل النشر ممتثلًا بمفرده: الأساس القانوني وإجراءات الأمان والتوثيق وحقوق الأفراد ودورك بموجب قانون الذكاء الاصطناعي الأوروبي تبقى سارية. هذه الصفحة معلومات عامة وليست استشارة قانونية.**",
     "audience": "المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات",
     "readTime": "13 دقيقة للقراءة",
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ماذا يتطلب قانون الذكاء الاصطناعي الأوروبي ومتى؟",
         "items": [
           "**الوضع:** دخلت اللائحة (EU) 2024/1689 حيز النفاذ في 1 أغسطس 2024. تنطبق الممارسات المحظورة (المادة 5) منذ 2 فبراير 2025؛ والتزامات النماذج العامة الغرض منذ 2 أغسطس 2025.",
-          "**الحزمة الرقمية الشاملة:** تعدّل اللائحة (EU) 2026/1744 قانون الذكاء الاصطناعي. وفق Legislative Train التابع للبرلمان الأوروبي وملخصات مكاتب محاماة، نُشرت في الجريدة الرسمية في 24 يوليو 2026 ودخلت حيز النفاذ في 27 يوليو 2026؛ تحقق من نص الجريدة الرسمية.",
+          "**الحزمة الرقمية الشاملة:** تعدّل اللائحة (EU) 2026/1744 قانون الذكاء الاصطناعي. نُشرت في الجريدة الرسمية في 24 يوليو 2026 (OJ L, 2026/1744) ودخلت حيز النفاذ في 27 يوليو 2026. وتضيف أيضًا إلى المادة 5 حظرًا على أنظمة الذكاء الاصطناعي التي تولّد أو تتلاعب بمواد حميمة دون موافقة أو بمواد الاعتداء الجنسي على الأطفال، وفق الشروط المحددة في النص، ويُطبَّق من 2 ديسمبر 2026.",
           "**المواعيد الجديدة بعد التعديل:** الأنظمة المستقلة عالية المخاطر في الملحق III من 2 ديسمبر 2027 بدلًا من 2 أغسطس 2026؛ والأنظمة المدمجة في منتجات الملحق I من 2 أغسطس 2028؛ وتأجّل وسم المحتوى المولَّد بالذكاء الاصطناعي (المادة 50(2)) للأنظمة المطروحة قبل 2 أغسطس 2026 إلى 2 ديسمبر 2026.",
           "**الدور مهم:** تعتمد معظم الالتزامات على كونك مزوّدًا أو مشغّلًا وعلى فئة المخاطر. الشركة التي تشغّل نموذجًا مفتوح الأوزان داخليًا تكون عادةً مشغّلًا، لكن طرح نظامك الخاص في السوق أو تعديل نظام عالي المخاطر تعديلًا جوهريًا قد يجعلك مزوّدًا (المادة 25). صنّف كل حالة استخدام.",
           "**المحلي لا يعفي:** تشغيل نموذج داخل مقرّك لا يزيل التزامات قانون الذكاء الاصطناعي. التوثيق والإشراف البشري والشفافية ترتبط بحالة الاستخدام لا بمكان الاستضافة.",
@@ -922,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "url": "https://www.promptquorum.com/ar/local-llms/enterprise-compliance-local-llms",
       "inLanguage": "ar",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -1043,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Esta página organiza os principais marcos legais e de auditoria que se aplicam quando uma empresa executa um LLM no próprio hardware: o que cada um diz, o que é lei e o que é orientação, e o que muda com uma implantação local. São informações gerais, não aconselhamento jurídico; confirme seu caso com um profissional qualificado e com as fontes primárias linkadas abaixo.",
     "metaDescription": "O que LGPD, GDPR, Lei de IA da UE, HIPAA, PIPL e SOC 2 pedem de um LLM local, com as datas vigentes da Lei de IA. Não é aconselhamento jurídico.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**Executar um LLM em hardware que você controla muda quem trata os dados durante a inferência, mas isso sozinho não torna uma implantação conforme: base legal, medidas de segurança, documentação, direitos dos titulares e seu papel na Lei de IA da UE continuam valendo. Esta página é informação geral, não aconselhamento jurídico.**",
     "audience": "Engenheiros implantando LLMs locais em ambientes de produção ou empresariais",
     "readTime": "13 min de leitura",
@@ -1137,7 +1137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que a Lei de IA da UE exige e desde quando?",
         "items": [
           "**Situação:** o Regulamento (UE) 2024/1689 entrou em vigor em 1 de agosto de 2024. As práticas proibidas (art. 5) valem desde 2 de fevereiro de 2025; as obrigações para modelos de IA de uso geral desde 2 de agosto de 2025.",
-          "**Omnibus digital:** o Regulamento (UE) 2026/1744 altera a Lei de IA. Segundo o Legislative Train do Parlamento Europeu e resumos de escritórios de advocacia, foi publicado no Jornal Oficial em 24 de julho de 2026 e entrou em vigor em 27 de julho de 2026; confira no texto do Jornal Oficial.",
+          "**Omnibus digital:** o Regulamento (UE) 2026/1744 altera a Lei de IA. Foi publicado no Jornal Oficial em 24 de julho de 2026 (JO L, 2026/1744) e entrou em vigor em 27 de julho de 2026. Ele também acrescenta ao art. 5 proibições de sistemas de IA que geram ou manipulam material íntimo não consentido ou material de abuso sexual infantil, nas condições definidas no texto, aplicáveis a partir de 2 de dezembro de 2026.",
           "**Novas datas após a alteração:** sistemas de alto risco autônomos do anexo III a partir de 2 de dezembro de 2027, em vez de 2 de agosto de 2026; sistemas de alto risco incorporados a produtos do anexo I a partir de 2 de agosto de 2028; a marcação de conteúdo gerado por IA (art. 50(2)) para sistemas colocados no mercado antes de 2 de agosto de 2026 foi adiada para 2 de dezembro de 2026.",
           "**O papel importa:** a maioria dos deveres depende de você ser fornecedor ou implantador e da classe de risco. Uma empresa que executa internamente um modelo de pesos abertos costuma ser implantadora, mas colocar no mercado o próprio sistema de IA ou modificar substancialmente um de alto risco pode torná-la fornecedora (art. 25). Classifique cada caso de uso.",
           "**Local não isenta:** executar um modelo localmente não remove os deveres da Lei de IA. Documentação, supervisão humana e transparência acompanham o caso de uso, não o local de hospedagem.",
@@ -1282,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ".key-takeaways"
         ]
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-12"
     },
     "faqSchema": {
       "@context": "https://schema.org",
@@ -1385,7 +1385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Diese Seite ordnet die wichtigsten Rechts- und Prüfrahmen ein, die gelten, wenn ein Unternehmen ein LLM auf eigener Hardware betreibt: was jeder Rahmen sagt, was Gesetz und was Leitlinie ist und was sich durch einen lokalen Betrieb ändert. Es sind allgemeine Informationen, keine Rechtsberatung; klären Sie Ihren Fall mit qualifizierter Rechtsberatung und anhand der unten verlinkten Primärquellen.",
     "metaDescription": "Was DSGVO, EU-KI-Verordnung, HIPAA, LGPD, PIPL und SOC 2 von lokalen LLMs verlangen, mit aktuellen Fristen der KI-Verordnung. Keine Rechtsberatung.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**Ein LLM auf eigener Hardware zu betreiben, ändert, wer die Daten bei der Inferenz verarbeitet. Das macht einen Betrieb aber nicht von selbst rechtskonform: Rechtsgrundlage, Sicherheitsmaßnahmen, Dokumentation, Betroffenenrechte und Ihre Rolle nach der EU-KI-Verordnung gelten weiter. Diese Seite ist keine Rechtsberatung.**",
     "audience": "Ingenieure und Compliance-Beauftragte, die Local LLMs in Produktionsumgebungen bereitstellen",
     "readTime": "15 Min. Lesezeit",
@@ -1479,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was verlangt die EU-KI-Verordnung und ab wann?",
         "items": [
           "**Stand:** Die Verordnung (EU) 2024/1689 ist am 1. August 2024 in Kraft getreten. Verbotene Praktiken (Art. 5) gelten seit dem 2. Februar 2025; Pflichten für KI-Modelle mit allgemeinem Verwendungszweck seit dem 2. August 2025.",
-          "**Digital-Omnibus:** Die Verordnung (EU) 2026/1744 ändert die KI-Verordnung. Nach dem Legislative Train des Europäischen Parlaments und Zusammenfassungen von Kanzleien wurde sie am 24. Juli 2026 im Amtsblatt veröffentlicht und ist am 27. Juli 2026 in Kraft getreten; prüfen Sie dies am Text des Amtsblatts.",
+          "**Digital-Omnibus:** Die Verordnung (EU) 2026/1744 ändert die KI-Verordnung. Sie wurde am 24. Juli 2026 im Amtsblatt veröffentlicht (ABl. L, 2026/1744) und ist am 27. Juli 2026 in Kraft getreten. Außerdem ergänzt sie in Art. 5 Verbote für KI-Systeme, die nicht einvernehmliches intimes Material oder Darstellungen sexuellen Kindesmissbrauchs erzeugen oder manipulieren, unter den im Text genannten Voraussetzungen; diese Verbote gelten ab dem 2. Dezember 2026.",
           "**Neue Fristen nach der Änderung:** eigenständige Hochrisiko-Systeme nach Anhang III ab dem 2. Dezember 2027 statt 2. August 2026; in Produkte eingebettete Hochrisiko-Systeme nach Anhang I ab dem 2. August 2028; die Kennzeichnung KI-generierter Inhalte (Art. 50 Abs. 2) für vor dem 2. August 2026 in Verkehr gebrachte Systeme ist auf den 2. Dezember 2026 verschoben.",
           "**Die Rolle entscheidet:** Die meisten Pflichten hängen davon ab, ob Sie Anbieter oder Betreiber sind, und von der Risikoklasse. Wer ein Open-Weight-Modell intern betreibt, ist meist Betreiber; ein eigenes KI-System in Verkehr zu bringen oder ein Hochrisiko-System wesentlich zu verändern, kann Sie zum Anbieter machen (Art. 25). Ordnen Sie jeden Anwendungsfall ein.",
           "**Lokal befreit nicht:** Der Betrieb vor Ort hebt die Pflichten der KI-Verordnung nicht auf. Dokumentation, menschliche Aufsicht und Transparenz hängen am Anwendungsfall, nicht am Hosting-Ort.",
@@ -1606,7 +1606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Was DSGVO, EU-KI-Verordnung, HIPAA, LGPD, PIPL und SOC 2 von lokalen LLMs verlangen, mit aktuellen Fristen der KI-Verordnung. Keine Rechtsberatung.",
       "url": "https://www.promptquorum.com/de/local-llms/enterprise-compliance-local-llms",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -1725,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "Cette page présente les principaux cadres juridiques et d'audit applicables quand une entreprise exécute un LLM sur son propre matériel : ce que dit chacun, ce qui relève de la loi ou de simples recommandations, et ce que change un déploiement local. Ce sont des informations générales, pas un avis juridique ; vérifiez votre situation avec un conseil qualifié et les sources primaires indiquées ci-dessous.",
     "metaDescription": "Ce que le RGPD, le règlement européen sur l'IA, HIPAA, la LGPD, la PIPL et SOC 2 demandent à un LLM local, avec les dates à jour. Pas un avis juridique.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**Exécuter un LLM sur du matériel que vous contrôlez change qui traite les données pendant l'inférence, mais cela ne rend pas à lui seul un déploiement conforme : base légale, mesures de sécurité, documentation, droits des personnes et votre rôle au titre du règlement européen sur l'IA continuent de s'appliquer. Cette page est une information générale, pas un avis juridique.**",
     "audience": "Ingénieurs déploient Local LLMs dans des environnements de production ou d'entreprise",
     "readTime": "12 min de lecture",
@@ -1819,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Que demande le règlement européen sur l'IA, et à partir de quand ?",
         "items": [
           "**Situation :** le règlement (UE) 2024/1689 est entré en vigueur le 1er août 2024. Les pratiques interdites (art. 5) s'appliquent depuis le 2 février 2025 ; les obligations pour les modèles d'IA à usage général depuis le 2 août 2025.",
-          "**Omnibus numérique :** le règlement (UE) 2026/1744 modifie le règlement sur l'IA. Selon le Legislative Train du Parlement européen et des synthèses de cabinets d'avocats, il a été publié au Journal officiel le 24 juillet 2026 et est entré en vigueur le 27 juillet 2026 ; vérifiez sur le texte du Journal officiel.",
+          "**Omnibus numérique :** le règlement (UE) 2026/1744 modifie le règlement sur l'IA. Il a été publié au Journal officiel le 24 juillet 2026 (JO L, 2026/1744) et est entré en vigueur le 27 juillet 2026. Il ajoute aussi à l'article 5 des interdictions visant les systèmes d'IA qui génèrent ou manipulent des contenus intimes non consentis ou des contenus pédocriminels, dans les conditions prévues par le texte, applicables à partir du 2 décembre 2026.",
           "**Nouvelles dates après la modification :** systèmes à haut risque autonomes de l'annexe III à partir du 2 décembre 2027 au lieu du 2 août 2026 ; systèmes à haut risque intégrés à des produits de l'annexe I à partir du 2 août 2028 ; le marquage des contenus générés par IA (art. 50, par. 2) pour les systèmes mis sur le marché avant le 2 août 2026 est reporté au 2 décembre 2026.",
           "**Le rôle compte :** la plupart des obligations dépendent de votre qualité de fournisseur ou de déployeur et de la classe de risque. Une entreprise qui exécute en interne un modèle à poids ouverts est généralement déployeur, mais mettre sur le marché son propre système d'IA ou modifier substantiellement un système à haut risque peut faire de vous un fournisseur (art. 25). Classez chaque cas d'usage.",
           "**Le local n'exonère pas :** exécuter un modèle sur site ne supprime pas les obligations du règlement sur l'IA. Documentation, contrôle humain et transparence se rattachent au cas d'usage, pas au lieu d'hébergement.",
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "Ce que le RGPD, le règlement européen sur l'IA, HIPAA, la LGPD, la PIPL et SOC 2 demandent à un LLM local, avec les dates à jour. Pas un avis juridique.",
       "url": "https://www.promptquorum.com/fr/local-llms/enterprise-compliance-local-llms",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
@@ -2065,7 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "自社ハードウェアでLLMを動かす企業に関わる主な法的枠組みと監査枠組みを整理します。各枠組みの内容、法律とガイドラインの区別、ローカル運用で何が変わるかを扱います。一般的な情報であり法的助言ではありません。個別の状況は専門家と、下記の一次情報で確認してください。",
     "metaDescription": "GDPR、EU AI法、HIPAA、LGPD、PIPL、SOC 2がローカルLLMに求めること。EU AI法の最新日程付き。法的助言ではありません。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**自社で管理するハードウェアでLLMを動かすと、推論時にデータを処理する主体は変わりますが、それだけで適合が成立するわけではありません。適法性の根拠、安全管理措置、文書化、本人の権利、EU AI法上の立場は引き続き問われます。本ページは一般的な情報であり、法的助言ではありません。**",
     "audience": "エンタープライズLocal LLMs本番環境を展開するエンジニア",
     "readTime": "13分で読める",
@@ -2159,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "EU AI法は何を求め、いつから適用されますか?",
         "items": [
           "**現状:** 規則(EU)2024/1689は2024年8月1日に発効しました。禁止行為(第5条)は2025年2月2日から、汎用AIモデルの義務は2025年8月2日から適用されています。",
-          "**デジタル・オムニバス:** 規則(EU)2026/1744がAI法を改正しました。欧州議会のLegislative Trainと法律事務所の解説によれば、2026年7月24日に官報に掲載され、2026年7月27日に発効しています。官報の本文で確認してください。",
+          "**デジタル・オムニバス:** 規則(EU)2026/1744がAI法を改正しました。2026年7月24日に官報(OJ L, 2026/1744)に掲載され、2026年7月27日に発効しています。あわせて第5条に、同意のない性的な画像などや児童性的虐待コンテンツを生成・加工するAIシステムに関する禁止が、本文の定める条件のもとで追加され、2026年12月2日から適用されます。",
           "**改正後の新しい日程:** 附属書IIIの単独の高リスクシステムは2026年8月2日ではなく2027年12月2日から、附属書Iの製品組込み型は2028年8月2日から。2026年8月2日より前に市場に投入されたシステムのAI生成コンテンツの表示(第50条2項)は2026年12月2日に延期されました。",
           "**立場が重要:** 義務の多くは、提供者か導入者か、そしてリスク区分によって決まります。オープンウェイトのモデルを社内で動かす企業は通常は導入者ですが、自社のAIシステムを市場に出す、または高リスクシステムを大きく変更すると提供者になる場合があります(第25条)。ユースケースごとに分類してください。",
           "**ローカルでも免除されません:** オンプレミスで動かしてもAI法上の義務はなくなりません。文書化、人間による監督、透明性は、ホスティング場所ではなくユースケースに付随します。",
@@ -2286,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "GDPR、EU AI法、HIPAA、LGPD、PIPL、SOC 2がローカルLLMに求めること。EU AI法の最新日程付き。法的助言ではありません。",
       "url": "https://www.promptquorum.com/ja/local-llms/enterprise-compliance-local-llms",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -2404,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "本文梳理企业在自有硬件上运行大模型时涉及的主要法律与审计框架:各自的内容、哪些是法律、哪些只是指引,以及本地部署带来的变化。以下为一般性信息,不构成法律意见;请结合您的具体情况,咨询合格的法律专业人士并核对下方一手来源。",
     "metaDescription": "GDPR、欧盟《人工智能法》、HIPAA、LGPD、PIPL 与 SOC 2 对本地大模型部署的要求,含最新适用日期。不构成法律意见。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**在自己掌控的硬件上运行大模型,会改变推理阶段由谁处理数据,但这本身并不会使部署自动合规:处理的法律依据、安全措施、文档记录、个人权利以及您在欧盟《人工智能法》下的角色仍然适用。本文为一般性信息,不构成法律意见。**",
     "audience": "在生产或企业环境中部署 Local LLMs 的工程师",
     "readTime": "阅读约13分钟",
@@ -2498,7 +2498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "欧盟《人工智能法》有什么要求,从何时适用?",
         "items": [
           "**现状:** 条例(EU)2024/1689 于2024年8月1日生效。禁止性行为(第5条)自2025年2月2日起适用;通用人工智能模型的义务自2025年8月2日起适用。",
-          "**数字综合法案:** 条例(EU)2026/1744 修订了《人工智能法》。据欧洲议会 Legislative Train 和律所摘要,该条例于2026年7月24日刊登于《官方公报》,并于2026年7月27日生效;请以《官方公报》文本为准核对。",
+          "**数字综合法案:** 条例(EU)2026/1744 修订了《人工智能法》。该条例于2026年7月24日刊登于《官方公报》(OJ L, 2026/1744),并于2026年7月27日生效。它还在第5条中新增禁令,按文本规定的条件,针对生成或篡改未经同意的私密内容或儿童性虐待内容的人工智能系统,自2026年12月2日起适用。",
           "**修订后的新日期:** 附件三中的独立高风险系统自2027年12月2日起适用(原为2026年8月2日);附件一中嵌入产品的高风险系统自2028年8月2日起适用;对2026年8月2日前投放市场的系统,AI 生成内容的标识(第50条第2款)推迟至2026年12月2日。",
           "**角色很关键:** 多数义务取决于您是提供者还是部署者,以及风险等级。在内部运行开放权重模型的公司通常是部署者,但把自有 AI 系统投放市场,或对高风险系统作实质性修改,可能使您成为提供者(第25条)。请按用例逐一分类。",
           "**本地部署并不免除:** 在本地运行模型不会消除《人工智能法》的义务。文档、人工监督和透明度义务取决于用例,而非托管位置。",
@@ -2625,7 +2625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "GDPR、欧盟《人工智能法》、HIPAA、LGPD、PIPL 与 SOC 2 对本地大模型部署的要求,含最新适用日期。不构成法律意见。",
       "url": "https://www.promptquorum.com/zh/local-llms/enterprise-compliance-local-llms",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Organization",
         "name": "PromptQuorum"
@@ -2743,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "이 페이지는 기업이 자체 하드웨어에서 LLM을 실행할 때 관련되는 주요 법률 및 감사 체계를 정리합니다. 각 체계의 내용, 법률과 지침의 구분, 로컬 도입으로 달라지는 점을 다룹니다. 일반 정보이며 법률 자문이 아닙니다. 개별 상황은 자격 있는 전문가와 아래 1차 출처로 확인하십시오.",
     "metaDescription": "GDPR, EU AI법, HIPAA, LGPD, PIPL, SOC 2가 로컬 LLM 도입에 요구하는 사항과 최신 EU AI법 일정. 법률 자문이 아닙니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "leadAnswerBlock": "**직접 관리하는 하드웨어에서 LLM을 실행하면 추론 시 데이터를 처리하는 주체가 달라지지만, 그것만으로 도입이 규정을 충족하는 것은 아닙니다. 처리의 법적 근거, 보안 조치, 문서화, 정보주체의 권리, EU AI법상 역할은 그대로 적용됩니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다.**",
     "audience": "프로덕션 또는 기업 환경에서 로컬 LLM을 배포하는 엔지니어",
     "readTime": "13분 읽기",
@@ -2837,7 +2837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "EU AI법은 무엇을 요구하며 언제부터 적용됩니까?",
         "items": [
           "**현황:** 규정 (EU) 2024/1689는 2024년 8월 1일 발효되었습니다. 금지 관행(제5조)은 2025년 2월 2일부터, 범용 AI 모델 의무는 2025년 8월 2일부터 적용됩니다.",
-          "**디지털 옴니버스:** 규정 (EU) 2026/1744가 AI법을 개정합니다. 유럽의회 Legislative Train과 법률 사무소 요약에 따르면 2026년 7월 24일 관보에 게재되어 2026년 7월 27일 발효되었습니다. 관보 본문으로 확인하십시오.",
+          "**디지털 옴니버스:** 규정 (EU) 2026/1744가 AI법을 개정합니다. 2026년 7월 24일 관보(OJ L, 2026/1744)에 게재되어 2026년 7월 27일 발효되었습니다. 또한 제5조에, 동의 없는 성적 합성물 등 사적 콘텐츠나 아동 성착취물을 생성·조작하는 AI 시스템에 대한 금지를 본문이 정한 조건에 따라 추가하며, 2026년 12월 2일부터 적용됩니다.",
           "**개정 후 새 일정:** 부속서 III의 독립형 고위험 시스템은 2026년 8월 2일이 아니라 2027년 12월 2일부터, 부속서 I의 제품 내장형은 2028년 8월 2일부터입니다. 2026년 8월 2일 이전에 시장에 출시된 시스템의 AI 생성 콘텐츠 표시(제50조 제2항)는 2026년 12월 2일로 연기되었습니다.",
           "**역할이 중요합니다:** 대부분의 의무는 공급자인지 배포자인지와 위험 등급에 따라 달라집니다. 오픈 웨이트 모델을 사내에서 실행하는 기업은 보통 배포자이지만, 자체 AI 시스템을 시장에 출시하거나 고위험 시스템을 실질적으로 변경하면 공급자가 될 수 있습니다(제25조). 사용 사례별로 분류하십시오.",
           "**로컬이라고 면제되지 않습니다:** 온프레미스로 실행해도 AI법상 의무는 사라지지 않습니다. 문서화, 인간의 감독, 투명성 의무는 호스팅 위치가 아니라 사용 사례에 따릅니다.",
@@ -2965,7 +2965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "description": "GDPR, EU AI법, HIPAA, LGPD, PIPL, SOC 2가 로컬 LLM 도입에 요구하는 사항과 최신 EU AI법 일정. 법률 자문이 아닙니다.",
       "url": "https://www.promptquorum.com/local-llms/enterprise-compliance-local-llms",
       "datePublished": "2026-04-04",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Person",
         "name": "Hans Kuepper",
