@@ -17,3 +17,41 @@
 - 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。
 - 여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?
 - 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- **Check before running Laguna XS 2.1 on a Mac**: Ollama\'s model page says, as of December 12, 2026, that it is investigating an issue using Laguna XS 2.1 on macOS.
+- **Larger sibling for big-memory machines**: Laguna S 2.1 (Poolside) — 118B total / 8B active MoE, 256K context, OpenMDW-1.1 license; Ollama\'s Q4_K_M build is 75 GB or more, so it is not a 24 GB pick. `ollama run laguna-s-2.1`.
+- **Newest Qwen release, not ranked here yet**: Qwen4-35B-A3B (December 4, 2026) — Apache 2.0, 35B total / 3B active MoE, 1M-token context, 37 GB on Ollama. Qwen says it is stronger at coding for front-end, 3D and game deliverables but publishes its benchmark scores only as an image. PromptQuorum has 
+- If you want a 3B-active MoE for long agentic sessions, pick Laguna XS 2.1 (256K context); if you want an EU-origin, Apache 2.0 model at a smaller footprint, choose Devstral Small 2, which Ollama lists with a 384K context window.
+- **Comprueba antes de ejecutar Laguna XS 2.1 en un Mac**: la página del modelo en Ollama indica, a 12 de diciembre de 2026, que están investigando un problema al usar Laguna XS 2.1 en macOS.
+- **Hermano mayor para equipos con mucha memoria**: Laguna S 2.1 (Poolside) — MoE de 118B totales / 8B activos, contexto de 256K, licencia OpenMDW-1.1; la versión Q4_K_M de Ollama ocupa 75 GB o más, así que no es una opción de 24 GB. `ollama run laguna-s-2.1`.
+- **Lanzamiento más reciente de Qwen, aún sin clasificar aquí**: Qwen4-35B-A3B (4 de diciembre de 2026) — Apache 2.0, MoE de 35B totales / 3B activos, contexto de 1M de tokens, 37 GB en Ollama. Qwen afirma que programa mejor entregables de front-end, 3D y juegos, pero publica sus puntuaciones solo com
+- Si quieres un MoE de 3B activos para sesiones agénticas largas, elige Laguna XS 2.1 (contexto de 256K); si prefieres un modelo de origen europeo con Apache 2.0 y menor huella, elige Devstral Small 2, que Ollama lista con una ventana de contexto de 384K.
+- **تحقّق قبل تشغيل Laguna XS 2.1 على Mac**: تذكر صفحة النموذج في Ollama، حتى 12 ديسمبر 2026، أنها تحقق في مشكلة عند استخدام Laguna XS 2.1 على macOS.
+- **شقيق أكبر للأجهزة ذات الذاكرة الكبيرة**: Laguna S 2.1 (من Poolside) — MoE بإجمالي 118B / 8B نشط، سياق 256K، ترخيص OpenMDW-1.1؛ نسخة Q4_K_M في Ollama بحجم 75 GB أو أكثر، فهو ليس خياراً لبطاقة 24 GB. `ollama run laguna-s-2.1`.
+- **أحدث إصدار من Qwen، لم يُصنَّف هنا بعد**: Qwen4-35B-A3B (4 ديسمبر 2026) — Apache 2.0، MoE بإجمالي 35B / 3B نشط، سياق 1M رمز، حجمه 37 GB على Ollama. تقول Qwen إنه أقوى في مخرجات البرمجة للواجهات الأمامية وثلاثية الأبعاد والألعاب لكنها تنشر درجاته في صورة فقط. لم تختبره PromptQuorum.
+- إن أردت نموذج MoE بـ 3B معامل نشط لجلسات وكيلية طويلة فاختر Laguna XS 2.1 (سياق 256K)؛ وإن أردت نموذجاً أوروبي المنشأ بترخيص Apache 2.0 وبحجم أصغر فاختر Devstral Small 2، الذي تدرجه Ollama بنافذة سياق 384K.
+- **Confira antes de rodar o Laguna XS 2.1 em um Mac**: a página do modelo no Ollama diz, em 12 de dezembro de 2026, que está investigando um problema ao usar o Laguna XS 2.1 no macOS.
+- **Irmão maior para máquinas com muita memória**: Laguna S 2.1 (Poolside) — MoE de 118B totais / 8B ativos, contexto de 256K, licença OpenMDW-1.1; a versão Q4_K_M do Ollama tem 75 GB ou mais, então não é uma escolha para 24 GB. `ollama run laguna-s-2.1`.
+- **Lançamento mais recente da Qwen, ainda sem ranking aqui**: Qwen4-35B-A3B (4 de dezembro de 2026) — Apache 2.0, MoE de 35B totais / 3B ativos, contexto de 1M de tokens, 37 GB no Ollama. A Qwen diz que ele programa melhor entregáveis de front-end, 3D e jogos, mas publica as pontuações apenas como im
+- Se você quer um MoE de 3B ativos para sessões agênticas longas, escolha o Laguna XS 2.1 (contexto de 256K); se prefere um modelo de origem europeia com Apache 2.0 e menor consumo de memória, escolha o Devstral Small 2, que o Ollama lista com janela de contexto de 384K.
+- **Prüfen, bevor Sie Laguna XS 2.1 auf einem Mac starten**: Die Ollama-Modellseite teilt mit (Stand 12. Dezember 2026), dass ein Problem bei der Nutzung von Laguna XS 2.1 unter macOS untersucht wird.
+- **Größeres Schwestermodell für Rechner mit viel Speicher**: Laguna S 2.1 (Poolside) — MoE mit 118B gesamt / 8B aktiv, 256K Kontext, OpenMDW-1.1-Lizenz; Ollamas Q4_K_M-Build ist 75 GB oder größer, also keine Wahl für 24 GB. `ollama run laguna-s-2.1`.
+- **Neuester Qwen-Release, hier noch nicht eingestuft**: Qwen4-35B-A3B (4. Dezember 2026) — Apache 2.0, MoE mit 35B gesamt / 3B aktiv, 1M Token Kontext, 37 GB bei Ollama. Laut Qwen ist es beim Coding von Frontend-, 3D- und Spiele-Ergebnissen stärker, veröffentlicht die Benchmark-Werte aber nur als Bil
+- Wer ein MoE-Modell mit 3B aktiven Parametern für lange agentische Sitzungen will, wählt Laguna XS 2.1 (256K Kontext); wer ein europäisches Apache-2.0-Modell mit kleinerem Speicherbedarf will, wählt Devstral Small 2, das Ollama mit 384K Kontextfenster listet.
+- **À vérifier avant d\'exécuter Laguna XS 2.1 sur un Mac** : la page du modèle sur Ollama indique, au 12 décembre 2026, qu\'un problème d\'utilisation de Laguna XS 2.1 sous macOS est à l\'étude.
+- **Grand frère pour machines à grande mémoire** : Laguna S 2.1 (Poolside) — MoE de 118B au total / 8B actifs, contexte de 256K, licence OpenMDW-1.1 ; la version Q4_K_M d\'Ollama pèse 75 GB ou plus, ce n\'est donc pas un choix pour 24 GB. `ollama run laguna-s-2.1`.
+- **Dernière release Qwen, pas encore classée ici** : Qwen4-35B-A3B (4 décembre 2026) — Apache 2.0, MoE de 35B au total / 3B actifs, contexte de 1M tokens, 37 GB sur Ollama. Qwen affirme qu\'il code mieux les livrables front-end, 3D et jeux, mais ne publie ses scores que sous forme d\'image. PromptQuo
+- Si vous voulez un MoE à 3B actifs pour de longues sessions agentiques, choisissez Laguna XS 2.1 (contexte de 256K) ; si vous voulez un modèle d\'origine européenne sous Apache 2.0 avec une empreinte plus petite, choisissez Devstral Small 2, qu\'Ollama liste avec une fenêtre de contexte de 384K.
+- **MacでLaguna XS 2.1を動かす前に確認**：Ollamaのモデルページは、2026年12月12日時点で、macOSでのLaguna XS 2.1の利用に関する問題を調査中としています。
+- **大容量メモリ向けの上位モデル**：Laguna S 2.1（Poolside）-- MoE（総計118B／アクティブ8B）、256Kコンテキスト、OpenMDW-1.1ライセンス。OllamaのQ4_K_Mビルドは75GB以上のため、24GB向けではありません。`ollama run laguna-s-2.1`。
+- **最新のQwenリリース（本ページではまだ順位付けしていません）**：Qwen4-35B-A3B（2026年12月4日）-- Apache 2.0、MoE（総計35B／アクティブ3B）、1Mトークンのコンテキスト、Ollamaで37GB。Qwenはフロントエンド、3D、ゲームの成果物のコーディングが強化されたとしていますが、ベンチマークスコアは画像でのみ公開されています。PromptQuorumはテストしていません。
+- 長いエージェントセッション向けにアクティブ3BのMoEが欲しいならLaguna XS 2.1（256Kコンテキスト）、より小さなフットプリントのEU発Apache 2.0モデルが欲しいならDevstral Small 2を選びます。Ollamaは後者を384Kのコンテキストウィンドウで掲載しています。
+- **在Mac上运行Laguna XS 2.1前请先确认**：Ollama的模型页面表示，截至2026年12月12日，正在调查在macOS上使用Laguna XS 2.1的一个问题。
+- **面向大内存机器的更大型号**：Laguna S 2.1（Poolside）-- MoE（总计118B／激活8B），256K上下文，OpenMDW-1.1许可证；Ollama的Q4_K_M版本为75 GB或更大，因此不适合24 GB显卡。`ollama run laguna-s-2.1`。
+- **Qwen最新发布，本页尚未排名**：Qwen4-35B-A3B（2026年12月4日）-- Apache 2.0，MoE（总计35B／激活3B），1M令牌上下文，Ollama上为37 GB。Qwen称其在前端、3D和游戏交付物的编程上更强，但基准分数只以图片形式发布。PromptQuorum尚未测试。
+- 如果想要用于长时间代理会话的3B激活MoE，选择Laguna XS 2.1（256K上下文）；如果想要占用更小、源自欧盟的Apache 2.0模型，选择Devstral Small 2，Ollama列出其上下文窗口为384K。
+- **Mac에서 Laguna XS 2.1을 실행하기 전에 확인**: Ollama 모델 페이지는 2026년 12월 12일 기준으로 macOS에서 Laguna XS 2.1을 사용할 때 발생하는 문제를 조사 중이라고 밝히고 있습니다.
+- **대용량 메모리 기기용 상위 모델**: Laguna S 2.1(Poolside) — MoE(총 118B / 활성 8B), 256K 컨텍스트, OpenMDW-1.1 라이선스. Ollama의 Q4_K_M 빌드는 75 GB 이상이므로 24 GB용이 아닙니다. `ollama run laguna-s-2.1`.
+- **가장 최근의 Qwen 출시, 이 페이지에서는 아직 순위를 매기지 않음**: Qwen4-35B-A3B(2026년 12월 4일) — Apache 2.0, MoE(총 35B / 활성 3B), 1M 토큰 컨텍스트, Ollama에서 37 GB. Qwen은 프런트엔드, 3D, 게임 결과물 코딩이 강화되었다고 하지만 벤치마크 점수는 이미지로만 공개합니다. PromptQuorum은 테스트하지 않았습니다.
+- 긴 에이전트 세션을 위한 활성 3B MoE가 필요하면 Laguna XS 2.1(256K 컨텍스트)을, 더 작은 크기의 EU 출신 Apache 2.0 모델을 원하면 Ollama가 384K 컨텍스트 창으로 표기하는 Devstral Small 2를 선택하세요.
