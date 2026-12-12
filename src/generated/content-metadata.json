@@ -1145,7 +1145,7 @@
       ]
     },
     "local-llms-with-vscode-cursor": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1264,7 +1264,7 @@
       ]
     },
     "gpu-vs-cpu-vs-apple-silicon": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -15847,7 +15847,7 @@
       "images": []
     },
     "bestOllamaModelsRtx3060": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -15987,7 +15987,7 @@
       ]
     },
     "bestOllamaModelsCpuOnly": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16248,7 +16248,7 @@
       "images": []
     },
     "bestLocalLlmCoding12gbVram": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16275,7 +16275,7 @@
       ]
     },
     "bestModelsAmd5700x3070ti": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16293,7 +16293,7 @@
       "images": []
     },
     "radeon6800mLocalLlm": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16329,7 +16329,7 @@
       "images": []
     },
     "bestLocalLlm16gbRamLaptop": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,

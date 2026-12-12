@@ -2826,6 +2826,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-llms-with-vscode-cursor",
+        "title": "Local LLMs With VS Code and Cursor: Setup and Best Practices",
+        "url": "/local-llms/local-llms-with-vscode-cursor",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-coding-models-2026",
         "title": "Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral",
@@ -2862,14 +2870,6 @@
         "slug": "autonomous-local-agents-actually-work",
         "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
         "url": "/power-local-llm/autonomous-local-agents-actually-work",
-        "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-models-tool-calling-2026",
-        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
-        "url": "/power-local-llm/best-local-models-tool-calling-2026",
         "dateModified": "2026-11-20",
         "tier": "about"
       }
@@ -12063,17 +12063,17 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "multimodal-local-llms",
-        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
-        "url": "/local-llms/multimodal-local-llms",
+        "slug": "gpu-vs-cpu-vs-apple-silicon",
+        "title": "GPU vs CPU vs Apple Silicon for Local LLMs 2026: Which Wins?",
+        "url": "/local-llms/gpu-vs-cpu-vs-apple-silicon",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "local-llms",
-        "slug": "top-open-source-models-ollama",
-        "title": "Ollama Latest Version 2026: v0.40.5 + Best Models by Use Case",
-        "url": "/local-llms/top-open-source-models-ollama",
+        "slug": "multimodal-local-llms",
+        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
+        "url": "/local-llms/multimodal-local-llms",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }

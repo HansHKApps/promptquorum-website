@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       theme: 'Tools & Interfaces',
       title: 'Local LLMs With VS Code and Cursor: Setup and Best Practices',
       heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-en.webp',
-      dateModified: '2026-10-17',
+      dateModified: '2026-12-11',
       seoTitle: 'Local LLMs in VS Code and Cursor: 2026 Setup Guide',
       intro: 'Continue.dev is discontinued: Cursor acquired its team in June 2026, the final release was v2.0.0 on June 19, 2026, and the repository is read-only. It still runs against Ollama but receives no fixes or security updates. Cline (Apache 2.0, actively maintained) is the closest free alternative. VS Code and Cursor (an AI-first code editor) can both use local LLMs for code completions and suggestions, via Continue.dev extension (VS Code) or direct integration (Cursor). Local code completions are practical for 7B-13B models and require 8-16 GB RAM. This guide covers setup, best models, and performance tuning.',
       metaDescription: 'Use Ollama with VS Code via Continue.dev for local code completions -- no API key needed. Best models, VRAM requirements, and Cursor integration for 2026.',
@@ -129,6 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Does local code completion work offline?', a: 'Yes. If you have pulled the model in Ollama, completions work entirely offline.' },
             { q: 'Can I use local LLMs for code review and chat in VS Code?', a: 'Yes. Continue.dev provides both tab completion and an inline chat mode. Highlight code in your editor, press Cmd/Ctrl+I, and type a question or instruction. The local model responds within the editor context. This works for code review, refactoring suggestions, and explanation requests.' },
             { q: 'What happens if Ollama is not running when I open VS Code?', a: 'Continue.dev will display a connection error and completions will not appear. Start Ollama with `ollama serve` in a terminal before opening VS Code. On macOS, you can set Ollama to start automatically at login in the Ollama menu bar settings.' },
+            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
           ],
         },
         relatedReading: {
@@ -416,6 +417,7 @@ schema: {
               q: 'Funktioniert lokale Code-Vervollständigung offline?',
               a: 'Ja. Falls Sie das Modell in Ollama gepullt haben, funktionieren Vervollständigungen vollständig offline.',
             },
+            { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
           ],
         },
         countrySpecific: {
@@ -664,6 +666,7 @@ schema: {
               q: 'Les complétions de code locales fonctionnent-elles hors ligne ?',
               a: 'Oui. Si vous avez tiré le modèle dans Ollama, les complétions fonctionnent entièrement hors ligne.',
             },
+            { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
           ],
         },
         relatedReading: {
@@ -896,6 +899,7 @@ schema: {
               q: 'ローカルコード補完はオフラインで機能しますか？',
               a: 'はい。Ollamaでモデルを取得した場合、補完は完全にオフライン機能。',
             },
+            { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
           ],
         },
         countrySpecific: {
@@ -1144,6 +1148,7 @@ schema: {
               q: '本地代码补全在离线工作吗？',
               a: '可以。如果您已在Ollama中提取模型，补全完全离线工作。',
             },
+            { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
           ],
         },
         relatedReading: {
@@ -1381,6 +1386,7 @@ schema: {
               q: '¿Las completaciones de código locales funcionan sin conexión?',
               a: 'Sí. Si has descargado el modelo en Ollama, las completaciones funcionan completamente sin conexión.',
             },
+            { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
           ],
         },
         relatedReading: {
@@ -1618,6 +1624,7 @@ schema: {
               q: 'هل تعمل إكمالات الشيفرة المحلية دون اتصال؟',
               a: 'نعم. إذا نزّلت النموذج في Ollama، تعمل الإكمالات دون اتصال بالكامل.',
             },
+            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
           ],
         },
         relatedReading: {
@@ -1855,6 +1862,7 @@ schema: {
               q: 'Os completamentos de código locais funcionam offline?',
               a: 'Sim. Se você baixou o modelo no Ollama, os completamentos funcionam totalmente offline.',
             },
+            { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
           ],
         },
         relatedReading: {
@@ -2085,6 +2093,7 @@ schema: {
               q: '로컬 코드 자동 완성은 오프라인에서 작동합니까?',
               a: '예. Ollama에서 모델을 이미 pull한 경우 자동 완성은 완전히 오프라인으로 동작합니다.',
             },
+            { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
           ],
         },
         relatedReading: {

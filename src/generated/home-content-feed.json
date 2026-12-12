@@ -10534,7 +10534,7 @@
     "title": "Local LLMs With VS Code and Cursor: Setup and Best Practices",
     "excerpt": "Use Ollama with VS Code via Continue.dev for local code completions -- no API key needed. Best models, VRAM requirements, and Cursor integration for 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/local-llms/local-llms-with-vscode-cursor",
     "cluster": "local-llms"
   },
@@ -10858,7 +10858,7 @@
     "title": "GPU vs CPU vs Apple Silicon for Local LLMs 2026: Which Wins?",
     "excerpt": "NVIDIA RTX 50-series vs Apple M5 vs CPU-only for local LLMs — real speed comparisons, power draw, and cost per tok/s. One clear winner per budget.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10867,7 +10867,7 @@
     "title": "GPU vs CPU vs Apple Silicon für lokale LLMs 2026: Was gewinnt?",
     "excerpt": "NVIDIA RTX 50 vs Apple M5 vs nur CPU für lokale LLMs — Geschwindigkeit, Stromverbrauch, Kosten pro Tok/s. Klarer Sieger je Budget. Stromkosten 0,35 EUR/kWh.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/de/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10876,7 +10876,7 @@
     "title": "GPU vs CPU vs Apple Silicon pour les LLM locaux 2026 : Lequel gagne ?",
     "excerpt": "NVIDIA RTX 50 vs Apple M5 vs CPU seul pour les LLM locaux — comparaisons de vitesse, consommation et coût par tok/s. Un gagnant clair par budget.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10885,7 +10885,7 @@
     "title": "GPU vs CPU vs Apple Silicon ローカルLLM 2026：どれが勝つ？",
     "excerpt": "Apple M5 vs NVIDIA RTX 50 vs CPUのみ — ローカルLLMの実速度、消費電力、tok/s当たりコスト比較。2026年版。MacユーザーにはApple Siliconが断然おすすめ。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10894,7 +10894,7 @@
     "title": "GPU vs CPU vs Apple Silicon 本地大模型 2026：哪个更强？",
     "excerpt": "Apple M5 vs NVIDIA RTX 50 vs 仅CPU — 本地大模型实际速度、功耗、每Tok/s成本对比（2026年版）。Qwen3在Apple MLX上有优化。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10903,7 +10903,7 @@
     "title": "GPU vs CPU vs Apple Silicon para LLMs locales 2026: ¿Cuál gana?",
     "excerpt": "NVIDIA RTX 50 vs Apple M5 vs solo CPU para LLMs locales — comparativas de velocidad, consumo y coste por tok/s. Un ganador claro por presupuesto.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/es/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10912,7 +10912,7 @@
     "title": "GPU vs CPU vs Apple Silicon para LLMs locais 2026: Qual vence?",
     "excerpt": "NVIDIA RTX 50 vs Apple M5 vs somente CPU para LLMs locais — comparações reais de velocidade, consumo e custo por tok/s. Um vencedor claro por orçamento.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10921,7 +10921,7 @@
     "title": "⁨GPU⁩ مقابل ⁨CPU⁩ مقابل ⁨Apple Silicon⁩ لنماذج ⁨LLM⁩ المحلية ⁨2026⁩: أيها يفوز؟",
     "excerpt": "⁨NVIDIA RTX 50⁩ مقابل ⁨Apple M5⁩ مقابل ⁨CPU⁩ فقط لنماذج ⁨LLM⁩ المحلية — مقارنات سرعة حقيقية واستهلاك الطاقة وتكلفة الرمز. فائز واضح لكل ميزانية.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -10930,7 +10930,7 @@
     "title": "GPU vs CPU vs Apple Silicon 로컬 LLM 2026: 어느 것이 이기나?",
     "excerpt": "NVIDIA RTX 50 vs Apple M5 vs CPU만 — 로컬 LLM 실제 속도, 전력 소비, tok/s당 비용 비교 (2026). 예산별 명확한 승자.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/local-llms/gpu-vs-cpu-vs-apple-silicon",
     "cluster": "local-llms"
   },
@@ -64723,7 +64723,7 @@
     "title": "Best Ollama Models for RTX 3060 12 GB?",
     "excerpt": "RTX 3060 12 GB: Qwen3 8B (6 GB VRAM, ~40 tok/s) for general tasks, Phi-4 Q4_K_M for reasoning, Mistral Nemo 12B for chat. All run at 30–40 tok/s. Quick answer from PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64732,7 +64732,7 @@
     "title": "Beste Ollama-Modelle für RTX 3060 12 GB?",
     "excerpt": "RTX 3060 12 GB: Qwen3 8B (6 GB VRAM, ~40 Tok/s) für Allzweck, Phi-4 Q4_K_M für Reasoning, Mistral Nemo 12B für Chat. Schnelle Antwort von PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64741,7 +64741,7 @@
     "title": "Meilleurs modèles Ollama pour RTX 3060 12 Go ?",
     "excerpt": "RTX 3060 12 Go : Qwen3 8B (6 Go de VRAM, ~40 tok/s) pour l'usage général, Phi-4 Q4_K_M pour le raisonnement, Mistral Nemo 12B pour le chat. Réponse rapide par PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64750,7 +64750,7 @@
     "title": "RTX 3060 12 GB向け最良Ollamaモデルは？",
     "excerpt": "RTX 3060 12 GBは汎用用途にQwen3 8B（6 GB VRAM、約40トークン/秒）、推論にPhi-4 Q4_K_M、チャットにMistral Nemo 12Bが最適です。PromptQuorumの解説。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64759,7 +64759,7 @@
     "title": "RTX 3060 12 GB最佳Ollama模型？",
     "excerpt": "RTX 3060 12 GB：Qwen3 8B（6 GB显存，约40 tok/s）适合通用任务，Phi-4 Q4_K_M适合推理，Mistral Nemo 12B适合聊天。PromptQuorum快速解答。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64768,7 +64768,7 @@
     "title": "¿Mejores modelos Ollama para RTX 3060 12 GB?",
     "excerpt": "RTX 3060 12 GB: Qwen3 8B (6 GB de VRAM, ~40 tok/s) para uso general, Phi-4 Q4_K_M para razonamiento, Mistral Nemo 12B para chat. Respuesta rápida de PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64777,7 +64777,7 @@
     "title": "Melhores modelos Ollama para RTX 3060 12 GB?",
     "excerpt": "RTX 3060 12 GB: Qwen3 8B (6 GB de VRAM, ~40 tok/s) para uso geral, Phi-4 Q4_K_M para raciocínio, Mistral Nemo 12B para chat. Resposta rápida do PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64786,7 +64786,7 @@
     "title": "أفضل نماذج ⁨Ollama⁩ لـ⁨RTX 3060 12 GB⁩؟",
     "excerpt": "⁨RTX 3060 12 GB⁩: ⁨Qwen3 8B⁩ (⁨6 GB VRAM⁩، ⁨~40⁩ رمز/ثانية) للاستخدام العام، ⁨Phi-4 Q4⁩_⁨K⁩_⁨M⁩ للاستدلال، ⁨Mistral Nemo 12B⁩ للدردشة. إجابة سريعة من ⁨PromptQuorum⁩.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -64795,7 +64795,7 @@
     "title": "RTX 3060 12 GB에 최적인 Ollama 모델은?",
     "excerpt": "RTX 3060 12 GB: 범용 작업에는 Qwen3 8B (6 GB VRAM, 약 40 토큰/초), 추론에는 Phi-4 Q4_K_M, 채팅에는 Mistral Nemo 12B가 최적입니다. PromptQuorum의 빠른 답변.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/best-ollama-models-rtx-3060-12gb",
     "cluster": "prompt-bites"
   },
@@ -65290,7 +65290,7 @@
     "title": "Best Ollama Models for CPU Only?",
     "excerpt": "Fastest Ollama model on CPU: Qwen3 0.6B (~35 tok/s). Best quality: Phi-4 Mini (~7 tok/s, 4 GB RAM). Gemma 3 1B runs in 2 GB. No GPU needed.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65299,7 +65299,7 @@
     "title": "Die besten Ollama-Modelle nur für die CPU?",
     "excerpt": "Schnellstes CPU-only Ollama-Modell: Qwen3 0.6B (~35 tok/s). Beste Qualität: Phi-4 Mini (~7 tok/s, 4 GB RAM). Gemma 3 1B läuft mit 2 GB. Ohne GPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65308,7 +65308,7 @@
     "title": "Meilleurs modèles Ollama en mode CPU uniquement ?",
     "excerpt": "Modèle Ollama CPU le plus rapide : Qwen3 0.6B (~35 tok/s). Meilleure qualité : Phi-4 Mini (~7 tok/s, 4 Go RAM). Gemma 3 1B tient dans 2 Go. Sans GPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65317,7 +65317,7 @@
     "title": "CPU専用で使えるOllamaの最適モデルは？",
     "excerpt": "CPUで最速のOllamaモデルはQwen3 0.6B（約35 tok/s）。品質重視はPhi-4 Mini（約7 tok/s、RAM 4 GB）。Gemma 3 1Bは2 GBで動作。GPU不要。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65326,7 +65326,7 @@
     "title": "仅用 CPU 运行 Ollama 的最佳模型？",
     "excerpt": "CPU上最快的Ollama模型：Qwen3 0.6B（约35 tok/s）。质量最佳：Phi-4 Mini（约7 tok/s，4 GB内存）。Gemma 3 1B仅需2 GB。无需GPU。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65335,7 +65335,7 @@
     "title": "¿Los mejores modelos de Ollama solo para CPU?",
     "excerpt": "Modelo Ollama más rápido en CPU: Qwen3 0.6B (~35 tok/s). Mejor calidad: Phi-4 Mini (~7 tok/s, 4 GB de RAM). Gemma 3 1B cabe en 2 GB. Sin GPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65344,7 +65344,7 @@
     "title": "Melhores modelos Ollama somente para CPU?",
     "excerpt": "Modelo Ollama mais rápido na CPU: Qwen3 0.6B (~35 tok/s). Melhor qualidade: Phi-4 Mini (~7 tok/s, 4 GB de RAM). Gemma 3 1B cabe em 2 GB. Sem GPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65353,7 +65353,7 @@
     "title": "أفضل نماذج ⁨Ollama⁩ للـ⁨CPU⁩ فقط؟",
     "excerpt": "أسرع نموذج Ollama على CPU: Qwen3 0.6B (~35 رمز/ثانية). أفضل جودة: Phi-4 Mini (~7 رمز/ثانية، 4 GB RAM). Gemma 3 1B يعمل بـ2 GB. بدون GPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -65362,7 +65362,7 @@
     "title": "CPU 전용 최고의 Ollama 모델은 무엇입니까?",
     "excerpt": "CPU에서 가장 빠른 Ollama 모델: Qwen3 0.6B(~35 tok/s). 최고 품질: Phi-4 Mini(~7 tok/s, RAM 4 GB). Gemma 3 1B는 2 GB로 동작. GPU 불필요.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/best-ollama-models-cpu-only",
     "cluster": "prompt-bites"
   },
@@ -66343,7 +66343,7 @@
     "title": "Best Local LLM for Coding with 12 GB VRAM?",
     "excerpt": "Gemma 4 12B is the best coding model for 12 GB VRAM: 7.7–8.0 GB download, 72.0% LiveCodeBench v6 (Google). Qwen2.5-Coder 14B and Ornith 9B as alternatives.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66352,7 +66352,7 @@
     "title": "Bestes lokales LLM für Coding mit 12 GB VRAM?",
     "excerpt": "Gemma 4 12B ist das beste Coding-Modell für 12 GB VRAM: 7,7–8,0 GB Download, 72,0 % LiveCodeBench v6 (Google). Alternativen: Qwen2.5-Coder 14B, Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66361,7 +66361,7 @@
     "title": "Meilleur LLM local pour le coding avec 12 Go de VRAM ?",
     "excerpt": "Gemma 4 12B, meilleur modèle de code pour 12 Go de VRAM : 7,7–8,0 Go, 72,0 % LiveCodeBench v6 (Google). Alternatives : Qwen2.5-Coder 14B, Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66370,7 +66370,7 @@
     "title": "12 GB VRAMでコーディングに最適なローカルLLMは？",
     "excerpt": "12GB VRAMのコーディングにはGemma 4 12Bが最適：ダウンロード7.7〜8.0GB、LiveCodeBench v6で72.0%（Google公表）。代替はQwen2.5-Coder 14BとOrnith 9B。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66379,7 +66379,7 @@
     "title": "12 GB VRAM 编程最佳本地 LLM 是哪款？",
     "excerpt": "12GB显存最佳编程模型是Gemma 4 12B：下载7.7–8.0GB，LiveCodeBench v6得分72.0%（Google公布）。备选：Qwen2.5-Coder 14B与Ornith 9B。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66388,7 +66388,7 @@
     "title": "¿Mejor LLM local para programar con 12 GB de VRAM?",
     "excerpt": "Gemma 4 12B es el mejor modelo de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0 % en LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B, Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66397,7 +66397,7 @@
     "title": "Melhor LLM local para programação com 12 GB de VRAM?",
     "excerpt": "Gemma 4 12B é o melhor modelo de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0% no LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B e Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66406,7 +66406,7 @@
     "title": "ما أفضل نموذج لغوي كبير محلي للبرمجة بـ⁨12⁩ جيجابايت ⁨VRAM⁩؟",
     "excerpt": "Gemma 4 12B أفضل نموذج برمجة لـ12 GB VRAM: تنزيل 7.7–8.0 GB و72.0% في LiveCodeBench v6 (حسب Google). البدائل: Qwen2.5-Coder 14B وOrnith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66415,7 +66415,7 @@
     "title": "12 GB VRAM으로 코딩에 최적인 로컬 LLM은?",
     "excerpt": "12GB VRAM 코딩에는 Gemma 4 12B가 최적: 다운로드 7.7–8.0GB, LiveCodeBench v6 72.0%(Google 발표). 대안은 Qwen2.5-Coder 14B와 Ornith 9B.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/best-local-llm-coding-12gb-vram",
     "cluster": "prompt-bites"
   },
@@ -66424,7 +66424,7 @@
     "title": "Best Local LLM for Coding on AMD 5700X + RTX 3070 Ti?",
     "excerpt": "Best local coding LLMs for a Ryzen 7 5700X and RTX 3070 Ti 8 GB: Qwen3 8B (5.2 GB) for chat, Qwen2.5-Coder 7B (4.7 GB) for autocomplete.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66433,7 +66433,7 @@
     "title": "Bestes lokales Coding-LLM für AMD 5700X + RTX 3070 Ti?",
     "excerpt": "Beste lokale Coding-LLMs für Ryzen 7 5700X und RTX 3070 Ti 8 GB: Qwen3 8B (5,2 GB) für Chat, Qwen2.5-Coder 7B (4,7 GB) für Autovervollständigung.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66442,7 +66442,7 @@
     "title": "Meilleur LLM local pour coder avec AMD 5700X + RTX 3070 Ti ?",
     "excerpt": "Meilleurs LLM de code locaux pour Ryzen 7 5700X et RTX 3070 Ti 8 Go : Qwen3 8B (5,2 Go) pour le chat, Qwen2.5-Coder 7B (4,7 Go) pour l'autocomplétion.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66451,7 +66451,7 @@
     "title": "AMD 5700X + RTX 3070 Tiでコーディングに最適なローカルLLMは？",
     "excerpt": "Ryzen 7 5700XとRTX 3070 Ti 8GBに最適なコーディング用ローカルLLM。チャットはQwen3 8B（5.2GB）、補完はQwen2.5-Coder 7B（4.7GB）。Ollamaタグ付き。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66460,7 +66460,7 @@
     "title": "AMD 5700X + RTX 3070 Ti 最适合哪款本地编程 LLM？",
     "excerpt": "锐龙 7 5700X + RTX 3070 Ti 8GB 的本地编程 LLM：聊天用 Qwen3 8B（5.2GB），补全用 Qwen2.5-Coder 7B（4.7GB），附 Ollama 标签。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66469,7 +66469,7 @@
     "title": "¿Mejor LLM local para programar con AMD 5700X + RTX 3070 Ti?",
     "excerpt": "Mejores LLM locales para programar con un Ryzen 7 5700X y RTX 3070 Ti de 8 GB: Qwen3 8B (5,2 GB) para chat, Qwen2.5-Coder 7B (4,7 GB) para autocompletado.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66478,7 +66478,7 @@
     "title": "Melhor LLM local para programar com AMD 5700X + RTX 3070 Ti?",
     "excerpt": "Melhores LLMs locais para programar com Ryzen 7 5700X e RTX 3070 Ti de 8 GB: Qwen3 8B (5,2 GB) para chat, Qwen2.5-Coder 7B (4,7 GB) para autocompletar.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66487,7 +66487,7 @@
     "title": "ما أفضل نموذج لغوي محلي للبرمجة على AMD 5700X + RTX 3070 Ti؟",
     "excerpt": "أفضل نماذج LLM المحلية للمبرمجين مع Ryzen 7 5700X وRTX 3070 Ti بسعة 8 GB: Qwen3 8B (5.2 GB) للدردشة وQwen2.5-Coder 7B (4.7 GB) للإكمال التلقائي.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66496,7 +66496,7 @@
     "title": "AMD 5700X + RTX 3070 Ti에서 코딩용으로 가장 좋은 로컬 LLM은?",
     "excerpt": "라이젠 7 5700X와 RTX 3070 Ti 8GB용 코딩 로컬 LLM: 채팅은 Qwen3 8B(5.2GB), 자동 완성은 Qwen2.5-Coder 7B(4.7GB). Ollama 태그 포함.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/best-models-amd-5700x-3070ti",
     "cluster": "prompt-bites"
   },
@@ -66505,7 +66505,7 @@
     "title": "Can You Run Local LLMs on a Radeon RX 6800M?",
     "excerpt": "Yes. The Radeon RX 6800M (12 GB VRAM) runs 8B models via Vulkan on Windows and Linux; ROCm is unofficial. Also covers the desktop RX 6800 (16 GB).",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66514,7 +66514,7 @@
     "title": "Können Sie lokale LLMs auf einer Radeon RX 6800M ausführen?",
     "excerpt": "Ja. Die Radeon RX 6800M (12 GB VRAM) führt 8B-Modelle per Vulkan unter Windows und Linux aus; ROCm ist inoffiziell. Mit Vergleich zur Desktop-RX 6800.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66523,7 +66523,7 @@
     "title": "Peut-on faire tourner des LLMs locaux sur une Radeon RX 6800M ?",
     "excerpt": "Oui. La Radeon RX 6800M (12 Go de VRAM) exécute des modèles 8B via Vulkan sous Windows et Linux ; ROCm est non officiel. Inclut la RX 6800 de bureau.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66532,7 +66532,7 @@
     "title": "Radeon RX 6800M でローカル LLM を実行できますか？",
     "excerpt": "はい。Radeon RX 6800M（12 GB VRAM）は Windows・Linux の Vulkan で 8B モデルを実行可能。ROCm は非公式。デスクトップ RX 6800（16 GB）との違いも解説。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66541,7 +66541,7 @@
     "title": "可以在 Radeon RX 6800M 上运行本地 LLM 吗？",
     "excerpt": "可以。Radeon RX 6800M（12 GB 显存）在 Windows 和 Linux 上通过 Vulkan 运行 8B 模型；ROCm 为非官方支持。另含桌面版 RX 6800（16 GB）对比。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66550,7 +66550,7 @@
     "title": "¿Puedes ejecutar LLMs locales en una Radeon RX 6800M?",
     "excerpt": "Sí. La Radeon RX 6800M (12 GB de VRAM) ejecuta modelos 8B con Vulkan en Windows y Linux; ROCm no es oficial. Incluye la RX 6800 de escritorio (16 GB).",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66559,7 +66559,7 @@
     "title": "Você pode executar LLMs locais em uma Radeon RX 6800M?",
     "excerpt": "Sim. A Radeon RX 6800M (12 GB de VRAM) roda modelos 8B via Vulkan no Windows e no Linux; o ROCm não é oficial. Inclui a RX 6800 de desktop (16 GB).",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66568,7 +66568,7 @@
     "title": "هل يمكنك تشغيل نماذج اللغة المحلية على ⁨Radeon RX 6800M⁩؟",
     "excerpt": "نعم. تشغّل ⁨Radeon RX 6800M⁩ (⁨12 GB VRAM⁩) نماذج ⁨8B⁩ عبر ⁨Vulkan⁩ على ⁨Windows⁩ و⁨Linux⁩؛ ودعم ⁨ROCm⁩ غير رسمي. يشمل مقارنة مع ⁨RX 6800⁩ المكتبية.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66577,7 +66577,7 @@
     "title": "Radeon RX 6800M에서 로컬 LLM을 실행할 수 있습니까?",
     "excerpt": "예. Radeon RX 6800M(12 GB VRAM)은 Windows와 Linux에서 Vulkan으로 8B 모델을 실행합니다. ROCm은 비공식입니다. 데스크톱 RX 6800(16 GB) 비교도 포함합니다.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/radeon-6800m-local-llm",
     "cluster": "prompt-bites"
   },
@@ -66667,7 +66667,7 @@
     "title": "Best Local LLM for a 16 GB RAM Laptop (2026)?",
     "excerpt": "Best local LLMs for a 16 GB laptop: Qwen3.5 9B (all-rounder), Gemma 4 12B (strongest that fits), Qwen3.5 4B for weak machines. Sizes and CPU speeds.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66676,7 +66676,7 @@
     "title": "Bestes lokales LLM für einen 16-GB-RAM-Laptop (2026)?",
     "excerpt": "Beste lokale LLMs für einen 16-GB-Laptop: Qwen3.5 9B (Allrounder), Gemma 4 12B (stärkstes, das passt), Qwen3.5 4B für schwache Rechner. Größen, CPU-Tempo.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/de/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66685,7 +66685,7 @@
     "title": "Meilleur LLM local pour un laptop avec 16 Go de RAM (2026) ?",
     "excerpt": "Meilleurs LLM locaux pour laptop 16 Go : Qwen3.5 9B (polyvalent), Gemma 4 12B (le plus puissant qui tient), Qwen3.5 4B pour machines faibles. Tailles, CPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/fr/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66694,7 +66694,7 @@
     "title": "16 GB RAM ラップトップに最適なローカル LLM は？（2026）",
     "excerpt": "16 GB ラップトップに最適なローカル LLM：Qwen3.5 9B（オールラウンダー）、Gemma 4 12B（収まる最強）、非力なマシンには Qwen3.5 4B。サイズと CPU 速度。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ja/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66703,7 +66703,7 @@
     "title": "16 GB 内存笔记本最适合哪款本地 LLM？（2026）",
     "excerpt": "16 GB 笔记本最佳本地 LLM：Qwen3.5 9B（全能）、Gemma 4 12B（能装下的最强）、弱机选 Qwen3.5 4B。含模型大小与 CPU 速度。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/zh/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66712,7 +66712,7 @@
     "title": "¿Qué LLM Local es Mejor para un Laptop con 16 GB de RAM (2026)?",
     "excerpt": "Mejores LLM locales para laptop de 16 GB: Qwen3.5 9B (todoterreno), Gemma 4 12B (el más potente que cabe), Qwen3.5 4B para equipos débiles. Tamaños y CPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/es/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66721,7 +66721,7 @@
     "title": "Qual é o Melhor LLM Local para um Notebook com 16 GB de RAM (2026)?",
     "excerpt": "Melhores LLMs locais para notebook de 16 GB: Qwen3.5 9B (generalista), Gemma 4 12B (o mais forte que cabe), Qwen3.5 4B para máquinas fracas. Tamanhos, CPU.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/pt/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66730,7 +66730,7 @@
     "title": "ما أفضل نموذج لغوي كبير محلي لحاسب محمول بـ⁨16⁩ جيجابايت ⁨RAM⁩؟ (⁨2026⁩)",
     "excerpt": "أفضل نماذج LLM المحلية لحاسب محمول بذاكرة 16 جيجابايت: Qwen3.5 9B (شامل) وGemma 4 12B (الأقوى الذي يتسع) وQwen3.5 4B للأجهزة الضعيفة. الأحجام والسرعة.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ar/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
@@ -66739,7 +66739,7 @@
     "title": "16 GB RAM 노트북에 가장 적합한 로컬 LLM은 무엇입니까? (2026)",
     "excerpt": "16 GB 노트북 최적 로컬 LLM: Qwen3.5 9B(범용), Gemma 4 12B(들어가는 가장 강력한 모델), 저사양 기기는 Qwen3.5 4B. 모델 크기와 CPU 속도 정리.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-11",
     "url": "/ko/prompt-bites/best-local-llm-16gb-ram-laptop",
     "cluster": "prompt-bites"
   },
