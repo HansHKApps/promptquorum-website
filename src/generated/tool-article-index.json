@@ -27,6 +27,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-local-llms-for-coding",
+        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
+        "url": "/local-llms/best-local-llms-for-coding",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-rag-tools",
         "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
         "url": "/local-llms/best-local-rag-tools",
@@ -70,14 +78,6 @@
         "slug": "llamacpp-vs-ollama-vs-vllm",
         "title": "llama.cpp vs Ollama vs vLLM 2026: Speed, Setup and GPUs",
         "url": "/local-llms/llamacpp-vs-ollama-vs-vllm",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lobechat-review",
-        "title": "LobeHub Review (Formerly LobeChat): Agent Workspace With Desktop Apps and Self-Hosting",
-        "url": "/local-llms/lobechat-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -2794,6 +2794,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-local-llms-for-coding",
+        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
+        "url": "/local-llms/best-local-llms-for-coding",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-coding-models-2026",
         "title": "Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral",
@@ -2855,14 +2863,6 @@
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
         "url": "/local-llms/best-ai-coding-assistant-local-llm",
         "dateModified": "2026-11-09",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-for-coding",
-        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
-        "url": "/local-llms/best-local-llms-for-coding",
-        "dateModified": "2026-11-06",
         "tier": "about"
       }
     ],
@@ -9983,9 +9983,9 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "glm-5-2-open-weights-frontier-2026",
-        "title": "GLM-5.2, GLM-5.3 and GLM-5.4 in 2026: Which Z.ai Models Have Open Weights, and What They Need to Run",
-        "url": "/local-llms/glm-5-2-open-weights-frontier-2026",
+        "slug": "best-local-llms-for-coding",
+        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
+        "url": "/local-llms/best-local-llms-for-coding",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -12001,6 +12001,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-local-llms-for-coding",
+        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
+        "url": "/local-llms/best-local-llms-for-coding",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "multimodal-local-llms",
         "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
         "url": "/local-llms/multimodal-local-llms",
@@ -12028,14 +12036,6 @@
         "slug": "exo-review",
         "title": "exo Review: Distributed AI Inference Across Multiple Devices",
         "url": "/power-local-llm/exo-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
