@@ -14,3 +14,301 @@
 - A versão mais recente do tgpt no GitHub é a 2.17.0, publicada em 6 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão.
 - أحدث إصدار من tgpt على GitHub هو 2.17.0، نُشر في 6 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 프로젝트의 [Releases 페이지](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0)에 따르면 GitHub의 tgpt 최신 릴리스는 2026년 12월 6일에 공개된 2.17.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- **tgpt is a free, open-source, Go-based command-line AI chatbot tool that works without requiring you to configure your own API key, by default routing your prompt through a free public proxy backend (currently opencode.ai\'s "zen" API) using a shared public key rather than a personal one.** It also
+- tgpt\'s default provider, called "opencode," routes your prompt through a free public proxy (opencode.ai\'s "zen" API) using a shared public key rather than a personal one — that is specifically how the "no API key needed" mode works, not magic or a bypass of any provider\'s terms. This free mode ha
+- Also supports 30+ alternative providers, including bring-your-own-key options for OpenAI, DeepSeek, Groq, and Gemini
+- Over ${st.en('tgpt','bare')} GitHub stars, with release v2.17.0 published December 6, 2026
+- Also supports 30+ alternative providers, including bring-your-own-key options for OpenAI, DeepSeek, Groq, and Gemini
+- Over ${st.en('tgpt','bare')} GitHub stars and 370+ forks; latest release v2.17.0 shipped December 6, 2026
+- Scale: over ${st.en('tgpt','bare')} GitHub stars and 370+ forks, with latest release v2.17.0 shipped December 6, 2026 and repository activity as recent as December 12, 2026
+- Which model answers depends on the provider: the model of the free default backend "opencode" has changed between releases (the project documentation names deepseek-v4-flash-free, while the source code\'s built-in default is `deepseek-v4.1-flash-free`), and you can pin one with the `OPENCODE_MODEL` 
+- Image generation (`-img`/`--image`), via providers including pollinations and anyapi, per its own documentation
+- Cloud providers, including the free default, need an internet connection. Errors such as "could not resolve host" usually point to DNS, a VPN, a firewall or being offline rather than to tgpt itself. Behind a proxy, set the `HTTP_PROXY`, `HTTPS_PROXY` or `ALL_PROXY` environment variable; the `~/.conf
+- Yes, via its `-img`/`--image` flag, using providers including pollinations and anyapi, per its own documentation.
+- It depends on the provider. The free default, "opencode", has changed its model between releases — the project documentation names deepseek-v4-flash-free, and the source code\'s built-in default is `deepseek-v4.1-flash-free`. Set `OPENCODE_MODEL` to pin one, or pick another provider with `--provider
+- Can tgpt save and resume chats?
+- Yes. Release 2.17.0 added saved interactive sessions: `--session <name>` starts or resumes a named session, `-r`/`--resume` reopens the latest one, and `--list-sessions` and `--delete-session <name>` manage them, per the [release notes](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0). Promp
+- Can tgpt use local models?
+- Yes, through local providers in the [provider list](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (local models), LiteLLM (a gateway proxy whose default endpoint is `http://localhost:4000`) and Rapid-MLX (local inference on Apple Silicon, added in 2.17.0). The free default \"
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- tgpt v2.17.0 release notes
+- Release of December 6, 2026 adding saved sessions and six providers.
+- **tgpt ist ein kostenloses, quelloffenes, in Go geschriebenes Kommandozeilen-KI-Chatbot-Tool, das ohne die Konfiguration eines eigenen API-Schlüssels funktioniert, indem es Ihre Anfrage standardmäßig über ein kostenloses öffentliches Proxy-Backend leitet (derzeit die "zen"-API von opencode.ai) und d
+- Der Standardanbieter von tgpt, genannt "opencode," leitet Ihre Anfrage über einen kostenlosen öffentlichen Proxy (die "zen"-API von opencode.ai) und verwendet dabei einen gemeinsam genutzten öffentlichen Schlüssel statt eines persönlichen — genau so funktioniert der Modus "ohne API-Schlüssel benötig
+- Unterstützt zudem 30+ alternative Anbieter, einschließlich Bring-your-own-Key-Optionen für OpenAI, DeepSeek, Groq und Gemini
+- Über ${st.de('tgpt','bare')} GitHub-Stars, mit Release v2.17.0 vom 6. Dezember 2026
+- Unterstützt zudem 30+ alternative Anbieter, einschließlich Bring-your-own-Key-Optionen für OpenAI, DeepSeek, Groq und Gemini
+- Über ${st.de('tgpt','bare')} GitHub-Stars und 370+ Forks; neuestes Release v2.17.0 vom 6. Dezember 2026
+- Umfang: über ${st.de('tgpt','bare')} GitHub-Stars und 370+ Forks, neuestes Release v2.17.0 vom 6. Dezember 2026, jüngste Repository-Aktivität am 12. Dezember 2026
+- Welches Modell antwortet, hängt vom Anbieter ab: Das Modell des kostenlosen Standard-Backends "opencode" hat sich zwischen Releases geändert (die Projektdokumentation nennt deepseek-v4-flash-free, der eingebaute Standard im Quellcode ist `deepseek-v4.1-flash-free`); mit der Umgebungsvariable `OPENCO
+- Bildgenerierung (`-img`/`--image`), über Anbieter einschließlich pollinations und anyapi, gemäß eigener Dokumentation
+- Cloud-Anbieter, auch der kostenlose Standard, benötigen eine Internetverbindung. Fehler wie "could not resolve host" deuten meist auf DNS, VPN, Firewall oder fehlende Verbindung hin und nicht auf tgpt selbst. Hinter einem Proxy setzen Sie die Umgebungsvariable `HTTP_PROXY`, `HTTPS_PROXY` oder `ALL_P
+- Ja, über das `-img`/`--image`-Flag, unter Verwendung von Anbietern einschließlich pollinations und anyapi, gemäß eigener Dokumentation.
+- Das hängt vom Anbieter ab. Beim kostenlosen Standard "opencode" hat sich das Modell zwischen Releases geändert — die Projektdokumentation nennt deepseek-v4-flash-free, der eingebaute Standard im Quellcode ist `deepseek-v4.1-flash-free`. Mit `OPENCODE_MODEL` legen Sie eines fest, oder Sie wählen mit 
+- Kann tgpt Chats speichern und fortsetzen?
+- Ja. Release 2.17.0 hat gespeicherte interaktive Sitzungen eingeführt: `--session <name>` startet oder setzt eine benannte Sitzung fort, `-r`/`--resume` öffnet die letzte erneut, und `--list-sessions` sowie `--delete-session <name>` verwalten sie, laut den [Release Notes](https://github.com/aandrew-m
+- Kann tgpt lokale Modelle nutzen?
+- Ja, über lokale Anbieter aus der [Anbieterliste](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (lokale Modelle), LiteLLM (ein Gateway-Proxy mit dem Standard-Endpunkt `http://localhost:4000`) und Rapid-MLX (lokale Inferenz auf Apple Silicon, neu in 2.17.0). Der kostenlose Stan
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- tgpt v2.17.0 Release Notes
+- Release vom 6. Dezember 2026 mit gespeicherten Sitzungen und sechs neuen Anbietern.
+- Plus de ${st.fr('tgpt','bare')} étoiles GitHub, avec la version v2.17.0 publiée le 6 décembre 2026
+- Plus de ${st.fr('tgpt','bare')} étoiles GitHub et plus de 370 forks ; dernière version v2.17.0 publiée le 6 décembre 2026
+- Échelle : plus de ${st.fr('tgpt','bare')} étoiles GitHub et plus de 370 forks, dernière version v2.17.0 publiée le 6 décembre 2026, activité la plus récente du dépôt le 12 décembre 2026
+- Le modèle qui répond dépend du fournisseur : celui du backend gratuit par défaut « opencode » a changé d\'une version à l\'autre (la documentation du projet indique deepseek-v4-flash-free, tandis que la valeur par défaut intégrée au code source est `deepseek-v4.1-flash-free`) et vous pouvez en impos
+- Génération d\'images (`-img`/`--image`), via des fournisseurs incluant pollinations et anyapi, selon sa propre documentation
+- Les fournisseurs cloud, y compris le fournisseur gratuit par défaut, nécessitent une connexion internet. Des erreurs comme « could not resolve host » indiquent généralement un problème de DNS, de VPN, de pare-feu ou une absence de connexion, plutôt que tgpt lui-même. Derrière un proxy, définissez la
+- Oui, via son indicateur `-img`/`--image`, en utilisant des fournisseurs incluant pollinations et anyapi, selon sa propre documentation.
+- Cela dépend du fournisseur. Le fournisseur gratuit par défaut, « opencode », a changé de modèle d\'une version à l\'autre — la documentation du projet indique deepseek-v4-flash-free et la valeur par défaut intégrée au code source est `deepseek-v4.1-flash-free`. Définissez `OPENCODE_MODEL` pour en im
+- tgpt peut-il enregistrer et reprendre des conversations ?
+- Oui. La version 2.17.0 a ajouté des sessions interactives enregistrées : `--session <nom>` démarre ou reprend une session nommée, `-r`/`--resume` rouvre la dernière, et `--list-sessions` ainsi que `--delete-session <nom>` les gèrent, selon les [notes de version](https://github.com/aandrew-me/tgpt/re
+- tgpt peut-il utiliser des modèles locaux ?
+- Oui, via des fournisseurs locaux de la [liste des fournisseurs](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md) : Ollama (modèles locaux), LiteLLM (un proxy passerelle dont le point de terminaison par défaut est `http://localhost:4000`) et Rapid-MLX (inférence locale sur Apple Silicon,
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- Notes de version tgpt v2.17.0
+- Version du 6 décembre 2026 ajoutant les sessions enregistrées et six fournisseurs.
+- **tgptは、無料でオープンソース、Go製のコマンドラインAIチャットボットツールで、自分のAPIキーを設定しなくても、デフォルトで無料の公開プロキシバックエンド（現在はopencode.aiの「zen」API）にプロンプトを送ることで動作します。個人用ではなく共有の公開キーを使用する点がポイントです。** OpenAIやDeepSeekなど自前のAPIキーを使う選択肢を含め、30以上の代替プロバイダーにも対応しており、実行時依存のない単一のGoバイナリとして配布されています。
+- tgptのデフォルトプロバイダーである「opencode」は、個人用ではなく共有の公開キーを使って、無料の公開プロキシ（opencode.aiの「zen」API）にプロンプトを送ります——これが「APIキー不要」モードの具体的な仕組みであり、魔法でもプロバイダーの利用規約を回避しているわけでもありません。この無料モードには公開されたレート制限保証や稼働率SLAがなく、tgpt自身のIssueトラッカーには、プロジェクトの歴史を通じて無料バックエンドでのレート制限エラーやゲートウェイエラーが繰り返し記録されています。そのためツールには`--rotate`フォールバックフラグと、自前のAPIキーを
+- 自前のAPIキーを使う選択肢を含め、OpenAI、DeepSeek、Groq、Geminiなど30以上の代替プロバイダーにも対応
+- GitHubスターは${st.ja('tgpt','bare')}超、v2.17.0が2026年12月6日にリリースされている
+- 自前のAPIキーを使う選択肢を含め、OpenAI、DeepSeek、Groq、Geminiなど30以上の代替プロバイダーにも対応
+- GitHubスターは${st.ja('tgpt','bare')}超、フォークは370超。最新リリースv2.17.0は2026年12月6日に公開
+- 規模：GitHubスター${st.ja('tgpt','bare')}超、フォーク370超。最新リリースv2.17.0は2026年12月6日、リポジトリの直近の更新は2026年12月12日
+- どのモデルが応答するかはプロバイダー次第です。無料の標準バックエンド「opencode」のモデルはリリースごとに変わっています（プロジェクトのドキュメントにはdeepseek-v4-flash-free、ソースコードの組み込み既定値は`deepseek-v4.1-flash-free`と記載）。環境変数`OPENCODE_MODEL`で指定できます
+- 画像生成（`-img`/`--image`）——自身のドキュメントによればpollinations、anyapiなどのプロバイダー経由
+- 無料の標準プロバイダーを含むクラウドプロバイダーには、インターネット接続が必要です。「could not resolve host」のようなエラーは、tgpt自体ではなく、DNS、VPN、ファイアウォール、オフライン状態を示していることが多いです。プロキシ環境では、環境変数`HTTP_PROXY`、`HTTPS_PROXY`または`ALL_PROXY`を設定してください。`~/.config/tgpt/proxy.txt`ファイルによる方法は、v2.17.0の後にリポジトリのmainブランチから削除されています。
+- はい。`-img`/`--image`フラグを通じて、自身のドキュメントによればpollinations、anyapiなどのプロバイダーを使用します。
+- プロバイダー次第です。無料の標準プロバイダー「opencode」はリリースごとにモデルが変わっており、プロジェクトのドキュメントにはdeepseek-v4-flash-free、ソースコードの組み込み既定値は`deepseek-v4.1-flash-free`とあります。`OPENCODE_MODEL`で固定するか、`--provider`で別のプロバイダーを選べます。
+- はい。リリース2.17.0で対話セッションの保存が追加されました。`--session <名前>`で名前付きセッションを開始または再開し、`-r`/`--resume`で直近のセッションを開き直し、`--list-sessions`と`--delete-session <名前>`で管理できます（[リリースノート](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0)による）。PromptQuorumはこの機能をテストしていません。
+- はい。[プロバイダー一覧](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md)にあるローカル向けプロバイダーを使えます。Ollama（ローカルモデル）、LiteLLM（既定のエンドポイントが`http://localhost:4000`のゲートウェイプロキシ）、Rapid-MLX（Apple Silicon上のローカル推論、2.17.0で追加）です。無料の標準プロバイダー「opencode」はクラウドサービスです。PromptQuorumはこれらのローカルプロバイダーをテストしていません。
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- セッション保存と6つのプロバイダーを追加した2026年12月6日のリリース。
+- **tgpt是一款免费、开源、基于Go语言开发的命令行AI聊天机器人工具，无需配置自己的API密钥即可使用——默认情况下，它会把你的提示词发送到一个免费的公共代理后端（目前是opencode.ai的"zen" API），使用的是共享的公共密钥，而不是个人密钥。** 它还支持30个以上的替代提供方，包括OpenAI、DeepSeek等的自带密钥选项，以单个无运行时依赖的Go二进制文件形式分发。
+- tgpt的默认提供方称为"opencode"，它会通过一个免费的公共代理（opencode.ai的"zen" API），使用共享的公共密钥而非个人密钥来转发你的提示词——这正是"无需API密钥"模式的具体运作方式，既非魔法，也不是绕过任何提供方的服务条款。这个免费模式没有公开的速率限制保证或正常运行时间SLA，tgpt自己的issue跟踪记录显示，项目历史上免费后端曾多次出现速率限制和网关错误，这也是该工具还提供`--rotate`回退标志以及30个以上替代提供方（包括自带密钥选项）的原因。
+- 还支持30个以上替代提供方，包括OpenAI、DeepSeek、Groq和Gemini的自带密钥选项
+- GitHub星标超过${st.zh('tgpt','bare')}，v2.17.0版本于2026年12月6日发布
+- 还支持30个以上替代提供方，包括OpenAI、DeepSeek、Groq和Gemini的自带密钥选项
+- GitHub星标超过${st.zh('tgpt','bare')}，fork数超过370；最新版本v2.17.0于2026年12月6日发布
+- 规模：GitHub星标超过${st.zh('tgpt','bare')}，fork数超过370，最新版本v2.17.0于2026年12月6日发布，仓库最近一次活动在2026年12月12日
+- 由哪个模型回答取决于提供商：免费默认后端“opencode”的模型在不同版本之间发生过变化（项目文档写的是 deepseek-v4-flash-free，而源码内置的默认值是 `deepseek-v4.1-flash-free`），可以用环境变量 `OPENCODE_MODEL` 指定
+- 图像生成（`-img`/`--image`），根据其自身文档，可通过pollinations、anyapi等提供方实现
+- 云端提供商（包括免费默认提供商）都需要联网。类似“could not resolve host”的错误通常指向 DNS、VPN、防火墙或离线状态，而不是 tgpt 本身。如果在代理之后，请设置 `HTTP_PROXY`、`HTTPS_PROXY` 或 `ALL_PROXY` 环境变量；通过 `~/.config/tgpt/proxy.txt` 文件配置的方式已在 v2.17.0 之后从仓库主分支中移除。
+- 支持，通过`-img`/`--image`标志实现，根据其自身文档，可使用pollinations、anyapi等提供方。
+- 取决于提供商。免费默认提供商“opencode”的模型在不同版本之间发生过变化——项目文档写的是 deepseek-v4-flash-free，源码内置的默认值是 `deepseek-v4.1-flash-free`。可设置 `OPENCODE_MODEL` 来固定模型，或用 `--provider` 选择其他提供商。
+- 可以。2.17.0 版本新增了已保存的交互会话：`--session <名称>` 启动或恢复命名会话，`-r`/`--resume` 重新打开最近一次会话，`--list-sessions` 和 `--delete-session <名称>` 用于管理会话（依据[发布说明](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0)）。PromptQuorum 未测试此功能。
+- 可以，通过[提供商列表](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md)中的本地提供商：Ollama（本地模型）、LiteLLM（默认端点为 `http://localhost:4000` 的网关代理）和 Rapid-MLX（Apple Silicon 上的本地推理，2.17.0 新增）。免费默认提供商“opencode”是云服务。PromptQuorum 未测试这些本地提供商。
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- 2026年12月6日发布的版本，新增会话保存和六个提供商。
+- Más de ${st.es('tgpt','bare')} estrellas en GitHub, con la versión v2.17.0 publicada el 6 de diciembre de 2026
+- Más de ${st.es('tgpt','bare')} estrellas en GitHub y más de 370 forks; última versión v2.17.0 publicada el 6 de diciembre de 2026
+- Escala: más de ${st.es('tgpt','bare')} estrellas en GitHub y más de 370 forks, última versión v2.17.0 publicada el 6 de diciembre de 2026 y actividad más reciente del repositorio el 12 de diciembre de 2026
+- El modelo que responde depende del proveedor: el del backend gratuito por defecto «opencode» ha cambiado entre versiones (la documentación del proyecto indica deepseek-v4-flash-free, mientras que el valor por defecto integrado en el código fuente es `deepseek-v4.1-flash-free`) y puedes fijar uno con
+- Generación de imágenes (`-img`/`--image`), a través de proveedores como pollinations y anyapi, según su propia documentación
+- Los proveedores en la nube, incluido el gratuito por defecto, necesitan conexión a internet. Errores como «could not resolve host» suelen apuntar a DNS, VPN, cortafuegos o falta de conexión, más que a tgpt. Detrás de un proxy, define la variable de entorno `HTTP_PROXY`, `HTTPS_PROXY` o `ALL_PROXY`; 
+- Sí, mediante su indicador `-img`/`--image`, usando proveedores como pollinations y anyapi, según su propia documentación.
+- Depende del proveedor. El proveedor gratuito por defecto, «opencode», ha cambiado de modelo entre versiones: la documentación del proyecto indica deepseek-v4-flash-free y el valor por defecto integrado en el código fuente es `deepseek-v4.1-flash-free`. Define `OPENCODE_MODEL` para fijar uno, o elige
+- ¿Puede tgpt guardar y reanudar chats?
+- Sí. La versión 2.17.0 añadió sesiones interactivas guardadas: `--session <nombre>` inicia o reanuda una sesión con nombre, `-r`/`--resume` reabre la última, y `--list-sessions` y `--delete-session <nombre>` las gestionan, según las [notas de la versión](https://github.com/aandrew-me/tgpt/releases/ta
+- ¿Puede tgpt usar modelos locales?
+- Sí, mediante proveedores locales de la [lista de proveedores](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (modelos locales), LiteLLM (un proxy pasarela cuyo endpoint por defecto es `http://localhost:4000`) y Rapid-MLX (inferencia local en Apple Silicon, añadido en la 2.17.0
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- Notas de la versión tgpt v2.17.0
+- Versión del 6 de diciembre de 2026 que añade sesiones guardadas y seis proveedores.
+- Mais de ${st.pt('tgpt','bare')} estrelas no GitHub, com a versão v2.17.0 lançada em 6 de dezembro de 2026
+- Mais de ${st.pt('tgpt','bare')} estrelas no GitHub e mais de 370 forks; versão mais recente v2.17.0 lançada em 6 de dezembro de 2026
+- Escala: mais de ${st.pt('tgpt','bare')} estrelas no GitHub e mais de 370 forks, versão mais recente v2.17.0 lançada em 6 de dezembro de 2026 e atividade mais recente do repositório em 12 de dezembro de 2026
+- Qual modelo responde depende do provedor: o do backend gratuito padrão "opencode" mudou entre versões (a documentação do projeto cita deepseek-v4-flash-free, enquanto o padrão embutido no código-fonte é `deepseek-v4.1-flash-free`) e você pode fixar um com a variável de ambiente `OPENCODE_MODEL`
+- Geração de imagens (`-img`/`--image`), via provedores incluindo pollinations e anyapi, segundo sua própria documentação
+- Provedores na nuvem, inclusive o gratuito padrão, precisam de conexão com a internet. Erros como "could not resolve host" costumam indicar DNS, VPN, firewall ou falta de conexão, e não o tgpt em si. Atrás de um proxy, defina a variável de ambiente `HTTP_PROXY`, `HTTPS_PROXY` ou `ALL_PROXY`; o método
+- Sim, via sua flag `-img`/`--image`, usando provedores incluindo pollinations e anyapi, segundo sua própria documentação.
+- Depende do provedor. O provedor gratuito padrão, "opencode", mudou de modelo entre versões — a documentação do projeto cita deepseek-v4-flash-free e o padrão embutido no código-fonte é `deepseek-v4.1-flash-free`. Defina `OPENCODE_MODEL` para fixar um, ou escolha outro provedor com `--provider`.
+- O tgpt consegue salvar e retomar conversas?
+- Sim. A versão 2.17.0 adicionou sessões interativas salvas: `--session <nome>` inicia ou retoma uma sessão nomeada, `-r`/`--resume` reabre a mais recente, e `--list-sessions` e `--delete-session <nome>` as gerenciam, segundo as [notas da versão](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- O tgpt consegue usar modelos locais?
+- Sim, por meio de provedores locais da [lista de provedores](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (modelos locais), LiteLLM (um proxy gateway cujo endpoint padrão é `http://localhost:4000`) e Rapid-MLX (inferência local no Apple Silicon, adicionado na 2.17.0). O prove
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- Notas da versão tgpt v2.17.0
+- Versão de 6 de dezembro de 2026 que adiciona sessões salvas e seis provedores.
+- أكثر من ${st.ar('tgpt','bare')} نجمة على GitHub، مع إصدار v2.17.0 الصادر في 6 ديسمبر 2026
+- أكثر من ${st.ar('tgpt','bare')} نجمة على GitHub وأكثر من 370 نسخة متفرعة (fork)؛ أحدث إصدار v2.17.0 صدر في 6 ديسمبر 2026
+- الحجم: أكثر من ${st.ar('tgpt','bare')} نجمة على GitHub وأكثر من 370 نسخة متفرعة، وأحدث إصدار v2.17.0 صدر في 6 ديسمبر 2026، وآخر نشاط في المستودع في 12 ديسمبر 2026
+- يعتمد النموذج الذي يجيب على المزوّد: فقد تغيّر نموذج الواجهة الخلفية المجانية الافتراضية "opencode" بين الإصدارات (توثيق المشروع يذكر deepseek-v4-flash-free بينما القيمة الافتراضية المضمّنة في الشيفرة المصدرية هي `deepseek-v4.1-flash-free`)، ويمكنك تثبيت نموذج بمتغير البيئة `OPENCODE_MODEL`
+- توليد الصور (`-img`/`--image`)، عبر مزوّدين منهم pollinations وanyapi، وفق وثائقها الخاصة
+- يحتاج المزوّدون السحابيون، ومنهم المزوّد المجاني الافتراضي، إلى اتصال بالإنترنت. وأخطاء مثل "could not resolve host" تشير عادةً إلى DNS أو VPN أو جدار حماية أو انقطاع الاتصال، لا إلى tgpt نفسه. خلف وكيل (proxy) اضبط متغير البيئة `HTTP_PROXY` أو `HTTPS_PROXY` أو `ALL_PROXY`؛ وقد أُزيلت طريقة الملف `~
+- نعم، عبر علامة `-img`/`--image`، باستخدام مزوّدين منهم pollinations وanyapi، وفق وثائقها الخاصة.
+- يعتمد على المزوّد. المزوّد المجاني الافتراضي "opencode" غيّر نموذجه بين الإصدارات — يذكر توثيق المشروع deepseek-v4-flash-free، والقيمة الافتراضية المضمّنة في الشيفرة المصدرية هي `deepseek-v4.1-flash-free`. اضبط `OPENCODE_MODEL` لتثبيت نموذج، أو اختر مزوّدًا آخر بـ `--provider`.
+- هل يستطيع tgpt حفظ المحادثات واستئنافها؟
+- نعم. أضاف الإصدار 2.17.0 جلسات تفاعلية محفوظة: يبدأ `--session <الاسم>` جلسة مسماة أو يستأنفها، ويعيد `-r`/`--resume` فتح آخر جلسة، ويديرها `--list-sessions` و`--delete-session <الاسم>`، وفق [ملاحظات الإصدار](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0). لم تختبر PromptQuorum هذه الميزة.
+- هل يستطيع tgpt استخدام نماذج محلية؟
+- نعم، عبر المزوّدين المحليين في [قائمة المزوّدين](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (نماذج محلية) وLiteLLM (وكيل بوابة نقطته الافتراضية `http://localhost:4000`) وRapid-MLX (استدلال محلي على Apple Silicon، أُضيف في 2.17.0). أما المزوّد المجاني الافتراضي \"opencode\"
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- ملاحظات إصدار tgpt v2.17.0
+- إصدار 6 ديسمبر 2026 الذي أضاف حفظ الجلسات وستة مزوّدين.
+- **tgpt는 Go로 작성된 무료 오픈소스 명령줄 AI 챗봇 도구로, 자체 API 키를 설정하지 않아도 작동합니다. 기본적으로 무료 공개 프록시 백엔드(현재는 opencode.ai의 "zen" API)를 통해 프롬프트를 개인 키가 아닌 공유 공개 키로 전달하는 방식입니다.** OpenAI, DeepSeek 등에 대한 자체 API 키 옵션을 포함해 30개 이상의 대체 제공자도 지원하며, 런타임 의존성이 없는 단일 Go 바이너리로 배포됩니다.
+- tgpt의 기본 제공자인 "opencode"는 개인 키가 아닌 공유 공개 키를 사용해 무료 공개 프록시(opencode.ai의 "zen" API)로 프롬프트를 전달합니다 — 이것이 바로 "API 키 불필요" 모드의 구체적인 작동 방식이며, 마법도 아니고 어떤 제공자의 이용약관을 우회하는 것도 아닙니다. 이 무료 모드에는 공개된 속도 제한 보장이나 가동 시간 SLA가 없으며, tgpt 자체 이슈 트래커에는 프로젝트 역사 전반에 걸쳐 무료 백엔드에서 속도 제한 및 게이트웨이 오류가 반복적으로 발생했다는 기록이 있습니다. 이 때문에 이 
+- OpenAI, DeepSeek, Groq, Gemini에 대한 자체 API 키 옵션을 포함해 30개 이상의 대체 제공자도 지원
+- GitHub 스타 ${st.ko('tgpt','bare')}개 이상, v2.17.0이 2026년 12월 6일에 릴리스됨
+- OpenAI, DeepSeek, Groq, Gemini에 대한 자체 API 키 옵션을 포함해 30개 이상의 대체 제공자도 지원
+- GitHub 스타 ${st.ko('tgpt','bare')}개 이상, 포크 370개 이상; 최신 릴리스 v2.17.0은 2026년 12월 6일에 출시됨
+- 규모: GitHub 스타 ${st.ko('tgpt','bare')}개 이상, 포크 370개 이상, 최신 릴리스 v2.17.0은 2026년 12월 6일, 저장소의 가장 최근 활동은 2026년 12월 12일
+- 어떤 모델이 답하는지는 제공자에 따라 다릅니다. 무료 기본 백엔드 "opencode"의 모델은 릴리스마다 바뀌었으며(프로젝트 문서에는 deepseek-v4-flash-free, 소스 코드에 내장된 기본값은 `deepseek-v4.1-flash-free`), 환경 변수 `OPENCODE_MODEL`로 고정할 수 있습니다
+- 이미지 생성(`-img`/`--image`) — 자체 문서에 따르면 pollinations, anyapi 등의 제공자를 통해 지원됨
+- 무료 기본 제공자를 포함한 클라우드 제공자는 인터넷 연결이 필요합니다. "could not resolve host" 같은 오류는 보통 tgpt 자체보다 DNS, VPN, 방화벽 또는 오프라인 상태를 가리킵니다. 프록시 환경에서는 `HTTP_PROXY`, `HTTPS_PROXY` 또는 `ALL_PROXY` 환경 변수를 설정하세요. `~/.config/tgpt/proxy.txt` 파일 방식은 v2.17.0 이후 저장소의 main 브랜치에서 제거되었습니다.
+- 네, `-img`/`--image` 플래그를 통해 지원되며, 자체 문서에 따르면 pollinations, anyapi 등의 제공자를 사용합니다.
+- 제공자에 따라 다릅니다. 무료 기본 제공자 "opencode"는 릴리스마다 모델이 바뀌었으며, 프로젝트 문서에는 deepseek-v4-flash-free, 소스 코드에 내장된 기본값은 `deepseek-v4.1-flash-free`입니다. `OPENCODE_MODEL`로 고정하거나 `--provider`로 다른 제공자를 고를 수 있습니다.
+- tgpt는 대화를 저장하고 다시 이어갈 수 있나요?
+- 네. 릴리스 2.17.0에서 저장되는 대화형 세션이 추가되었습니다. `--session <이름>`은 이름 있는 세션을 시작하거나 이어가고, `-r`/`--resume`은 가장 최근 세션을 다시 열며, `--list-sessions`와 `--delete-session <이름>`으로 관리합니다([릴리스 노트](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0) 기준). PromptQuorum은 이 기능을 테스트하지 않았습니다.
+- 네, [제공자 목록](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md)의 로컬 제공자를 통해 가능합니다. Ollama(로컬 모델), LiteLLM(기본 엔드포인트가 `http://localhost:4000`인 게이트웨이 프록시), Rapid-MLX(Apple Silicon의 로컬 추론, 2.17.0에서 추가)가 있습니다. 무료 기본 제공자 \"opencode\"는 클라우드 서비스입니다. PromptQuorum은 이러한 로컬 제공자를 테스트하지 않았습니다.
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- 세션 저장과 제공자 여섯 개를 추가한 2026년 12월 6일 릴리스.
+
+## 2026-12-12 (vs HEAD)
+- **tgpt is a free, open-source, Go-based command-line AI chatbot tool that works without requiring you to configure your own API key, by default routing your prompt through a free public proxy backend (currently opencode.ai\'s "zen" API) using a shared public key rather than a personal one.** It also
+- tgpt\'s default provider, called "opencode," routes your prompt through a free public proxy (opencode.ai\'s "zen" API) using a shared public key rather than a personal one — that is specifically how the "no API key needed" mode works, not magic or a bypass of any provider\'s terms. This free mode ha
+- Also supports 30+ alternative providers, including bring-your-own-key options for OpenAI, DeepSeek, Groq, and Gemini
+- Over ${st.en('tgpt','bare')} GitHub stars, with release v2.17.0 published December 6, 2026
+- Also supports 30+ alternative providers, including bring-your-own-key options for OpenAI, DeepSeek, Groq, and Gemini
+- Over ${st.en('tgpt','bare')} GitHub stars and 370+ forks; latest release v2.17.0 shipped December 6, 2026
+- Scale: over ${st.en('tgpt','bare')} GitHub stars and 370+ forks, with latest release v2.17.0 shipped December 6, 2026 and repository activity as recent as December 12, 2026
+- Which model answers depends on the provider: the model of the free default backend "opencode" has changed between releases (the project documentation names deepseek-v4-flash-free, while the source code\'s built-in default is `deepseek-v4.1-flash-free`), and you can pin one with the `OPENCODE_MODEL` 
+- Image generation (`-img`/`--image`), via providers including pollinations and anyapi, per its own documentation
+- Cloud providers, including the free default, need an internet connection. Errors such as "could not resolve host" usually point to DNS, a VPN, a firewall or being offline rather than to tgpt itself. Behind a proxy, set the `HTTP_PROXY`, `HTTPS_PROXY` or `ALL_PROXY` environment variable; the `~/.conf
+- Yes, via its `-img`/`--image` flag, using providers including pollinations and anyapi, per its own documentation.
+- It depends on the provider. The free default, "opencode", has changed its model between releases — the project documentation names deepseek-v4-flash-free, and the source code\'s built-in default is `deepseek-v4.1-flash-free`. Set `OPENCODE_MODEL` to pin one, or pick another provider with `--provider
+- Can tgpt save and resume chats?
+- Yes. Release 2.17.0 added saved interactive sessions: `--session <name>` starts or resumes a named session, `-r`/`--resume` reopens the latest one, and `--list-sessions` and `--delete-session <name>` manage them, per the [release notes](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0). Promp
+- Can tgpt use local models?
+- Yes, through local providers in the [provider list](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (local models), LiteLLM (a gateway proxy whose default endpoint is `http://localhost:4000`) and Rapid-MLX (local inference on Apple Silicon, added in 2.17.0). The free default \"
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- tgpt v2.17.0 release notes
+- Release of December 6, 2026 adding saved sessions and six providers.
+- **tgpt ist ein kostenloses, quelloffenes, in Go geschriebenes Kommandozeilen-KI-Chatbot-Tool, das ohne die Konfiguration eines eigenen API-Schlüssels funktioniert, indem es Ihre Anfrage standardmäßig über ein kostenloses öffentliches Proxy-Backend leitet (derzeit die "zen"-API von opencode.ai) und d
+- Der Standardanbieter von tgpt, genannt "opencode," leitet Ihre Anfrage über einen kostenlosen öffentlichen Proxy (die "zen"-API von opencode.ai) und verwendet dabei einen gemeinsam genutzten öffentlichen Schlüssel statt eines persönlichen — genau so funktioniert der Modus "ohne API-Schlüssel benötig
+- Unterstützt zudem 30+ alternative Anbieter, einschließlich Bring-your-own-Key-Optionen für OpenAI, DeepSeek, Groq und Gemini
+- Über ${st.de('tgpt','bare')} GitHub-Stars, mit Release v2.17.0 vom 6. Dezember 2026
+- Unterstützt zudem 30+ alternative Anbieter, einschließlich Bring-your-own-Key-Optionen für OpenAI, DeepSeek, Groq und Gemini
+- Über ${st.de('tgpt','bare')} GitHub-Stars und 370+ Forks; neuestes Release v2.17.0 vom 6. Dezember 2026
+- Umfang: über ${st.de('tgpt','bare')} GitHub-Stars und 370+ Forks, neuestes Release v2.17.0 vom 6. Dezember 2026, jüngste Repository-Aktivität am 12. Dezember 2026
+- Welches Modell antwortet, hängt vom Anbieter ab: Das Modell des kostenlosen Standard-Backends "opencode" hat sich zwischen Releases geändert (die Projektdokumentation nennt deepseek-v4-flash-free, der eingebaute Standard im Quellcode ist `deepseek-v4.1-flash-free`); mit der Umgebungsvariable `OPENCO
+- Bildgenerierung (`-img`/`--image`), über Anbieter einschließlich pollinations und anyapi, gemäß eigener Dokumentation
+- Cloud-Anbieter, auch der kostenlose Standard, benötigen eine Internetverbindung. Fehler wie "could not resolve host" deuten meist auf DNS, VPN, Firewall oder fehlende Verbindung hin und nicht auf tgpt selbst. Hinter einem Proxy setzen Sie die Umgebungsvariable `HTTP_PROXY`, `HTTPS_PROXY` oder `ALL_P
+- Ja, über das `-img`/`--image`-Flag, unter Verwendung von Anbietern einschließlich pollinations und anyapi, gemäß eigener Dokumentation.
+- Das hängt vom Anbieter ab. Beim kostenlosen Standard "opencode" hat sich das Modell zwischen Releases geändert — die Projektdokumentation nennt deepseek-v4-flash-free, der eingebaute Standard im Quellcode ist `deepseek-v4.1-flash-free`. Mit `OPENCODE_MODEL` legen Sie eines fest, oder Sie wählen mit 
+- Kann tgpt Chats speichern und fortsetzen?
+- Ja. Release 2.17.0 hat gespeicherte interaktive Sitzungen eingeführt: `--session <name>` startet oder setzt eine benannte Sitzung fort, `-r`/`--resume` öffnet die letzte erneut, und `--list-sessions` sowie `--delete-session <name>` verwalten sie, laut den [Release Notes](https://github.com/aandrew-m
+- Kann tgpt lokale Modelle nutzen?
+- Ja, über lokale Anbieter aus der [Anbieterliste](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (lokale Modelle), LiteLLM (ein Gateway-Proxy mit dem Standard-Endpunkt `http://localhost:4000`) und Rapid-MLX (lokale Inferenz auf Apple Silicon, neu in 2.17.0). Der kostenlose Stan
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- tgpt v2.17.0 Release Notes
+- Release vom 6. Dezember 2026 mit gespeicherten Sitzungen und sechs neuen Anbietern.
+- Plus de ${st.fr('tgpt','bare')} étoiles GitHub, avec la version v2.17.0 publiée le 6 décembre 2026
+- Plus de ${st.fr('tgpt','bare')} étoiles GitHub et plus de 370 forks ; dernière version v2.17.0 publiée le 6 décembre 2026
+- Échelle : plus de ${st.fr('tgpt','bare')} étoiles GitHub et plus de 370 forks, dernière version v2.17.0 publiée le 6 décembre 2026, activité la plus récente du dépôt le 12 décembre 2026
+- Le modèle qui répond dépend du fournisseur : celui du backend gratuit par défaut « opencode » a changé d\'une version à l\'autre (la documentation du projet indique deepseek-v4-flash-free, tandis que la valeur par défaut intégrée au code source est `deepseek-v4.1-flash-free`) et vous pouvez en impos
+- Génération d\'images (`-img`/`--image`), via des fournisseurs incluant pollinations et anyapi, selon sa propre documentation
+- Les fournisseurs cloud, y compris le fournisseur gratuit par défaut, nécessitent une connexion internet. Des erreurs comme « could not resolve host » indiquent généralement un problème de DNS, de VPN, de pare-feu ou une absence de connexion, plutôt que tgpt lui-même. Derrière un proxy, définissez la
+- Oui, via son indicateur `-img`/`--image`, en utilisant des fournisseurs incluant pollinations et anyapi, selon sa propre documentation.
+- Cela dépend du fournisseur. Le fournisseur gratuit par défaut, « opencode », a changé de modèle d\'une version à l\'autre — la documentation du projet indique deepseek-v4-flash-free et la valeur par défaut intégrée au code source est `deepseek-v4.1-flash-free`. Définissez `OPENCODE_MODEL` pour en im
+- tgpt peut-il enregistrer et reprendre des conversations ?
+- Oui. La version 2.17.0 a ajouté des sessions interactives enregistrées : `--session <nom>` démarre ou reprend une session nommée, `-r`/`--resume` rouvre la dernière, et `--list-sessions` ainsi que `--delete-session <nom>` les gèrent, selon les [notes de version](https://github.com/aandrew-me/tgpt/re
+- tgpt peut-il utiliser des modèles locaux ?
+- Oui, via des fournisseurs locaux de la [liste des fournisseurs](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md) : Ollama (modèles locaux), LiteLLM (un proxy passerelle dont le point de terminaison par défaut est `http://localhost:4000`) et Rapid-MLX (inférence locale sur Apple Silicon,
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- Notes de version tgpt v2.17.0
+- Version du 6 décembre 2026 ajoutant les sessions enregistrées et six fournisseurs.
+- **tgptは、無料でオープンソース、Go製のコマンドラインAIチャットボットツールで、自分のAPIキーを設定しなくても、デフォルトで無料の公開プロキシバックエンド（現在はopencode.aiの「zen」API）にプロンプトを送ることで動作します。個人用ではなく共有の公開キーを使用する点がポイントです。** OpenAIやDeepSeekなど自前のAPIキーを使う選択肢を含め、30以上の代替プロバイダーにも対応しており、実行時依存のない単一のGoバイナリとして配布されています。
+- tgptのデフォルトプロバイダーである「opencode」は、個人用ではなく共有の公開キーを使って、無料の公開プロキシ（opencode.aiの「zen」API）にプロンプトを送ります——これが「APIキー不要」モードの具体的な仕組みであり、魔法でもプロバイダーの利用規約を回避しているわけでもありません。この無料モードには公開されたレート制限保証や稼働率SLAがなく、tgpt自身のIssueトラッカーには、プロジェクトの歴史を通じて無料バックエンドでのレート制限エラーやゲートウェイエラーが繰り返し記録されています。そのためツールには`--rotate`フォールバックフラグと、自前のAPIキーを
+- 自前のAPIキーを使う選択肢を含め、OpenAI、DeepSeek、Groq、Geminiなど30以上の代替プロバイダーにも対応
+- GitHubスターは${st.ja('tgpt','bare')}超、v2.17.0が2026年12月6日にリリースされている
+- 自前のAPIキーを使う選択肢を含め、OpenAI、DeepSeek、Groq、Geminiなど30以上の代替プロバイダーにも対応
+- GitHubスターは${st.ja('tgpt','bare')}超、フォークは370超。最新リリースv2.17.0は2026年12月6日に公開
+- 規模：GitHubスター${st.ja('tgpt','bare')}超、フォーク370超。最新リリースv2.17.0は2026年12月6日、リポジトリの直近の更新は2026年12月12日
+- どのモデルが応答するかはプロバイダー次第です。無料の標準バックエンド「opencode」のモデルはリリースごとに変わっています（プロジェクトのドキュメントにはdeepseek-v4-flash-free、ソースコードの組み込み既定値は`deepseek-v4.1-flash-free`と記載）。環境変数`OPENCODE_MODEL`で指定できます
+- 画像生成（`-img`/`--image`）——自身のドキュメントによればpollinations、anyapiなどのプロバイダー経由
+- 無料の標準プロバイダーを含むクラウドプロバイダーには、インターネット接続が必要です。「could not resolve host」のようなエラーは、tgpt自体ではなく、DNS、VPN、ファイアウォール、オフライン状態を示していることが多いです。プロキシ環境では、環境変数`HTTP_PROXY`、`HTTPS_PROXY`または`ALL_PROXY`を設定してください。`~/.config/tgpt/proxy.txt`ファイルによる方法は、v2.17.0の後にリポジトリのmainブランチから削除されています。
+- はい。`-img`/`--image`フラグを通じて、自身のドキュメントによればpollinations、anyapiなどのプロバイダーを使用します。
+- プロバイダー次第です。無料の標準プロバイダー「opencode」はリリースごとにモデルが変わっており、プロジェクトのドキュメントにはdeepseek-v4-flash-free、ソースコードの組み込み既定値は`deepseek-v4.1-flash-free`とあります。`OPENCODE_MODEL`で固定するか、`--provider`で別のプロバイダーを選べます。
+- はい。リリース2.17.0で対話セッションの保存が追加されました。`--session <名前>`で名前付きセッションを開始または再開し、`-r`/`--resume`で直近のセッションを開き直し、`--list-sessions`と`--delete-session <名前>`で管理できます（[リリースノート](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0)による）。PromptQuorumはこの機能をテストしていません。
+- はい。[プロバイダー一覧](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md)にあるローカル向けプロバイダーを使えます。Ollama（ローカルモデル）、LiteLLM（既定のエンドポイントが`http://localhost:4000`のゲートウェイプロキシ）、Rapid-MLX（Apple Silicon上のローカル推論、2.17.0で追加）です。無料の標準プロバイダー「opencode」はクラウドサービスです。PromptQuorumはこれらのローカルプロバイダーをテストしていません。
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- セッション保存と6つのプロバイダーを追加した2026年12月6日のリリース。
+- **tgpt是一款免费、开源、基于Go语言开发的命令行AI聊天机器人工具，无需配置自己的API密钥即可使用——默认情况下，它会把你的提示词发送到一个免费的公共代理后端（目前是opencode.ai的"zen" API），使用的是共享的公共密钥，而不是个人密钥。** 它还支持30个以上的替代提供方，包括OpenAI、DeepSeek等的自带密钥选项，以单个无运行时依赖的Go二进制文件形式分发。
+- tgpt的默认提供方称为"opencode"，它会通过一个免费的公共代理（opencode.ai的"zen" API），使用共享的公共密钥而非个人密钥来转发你的提示词——这正是"无需API密钥"模式的具体运作方式，既非魔法，也不是绕过任何提供方的服务条款。这个免费模式没有公开的速率限制保证或正常运行时间SLA，tgpt自己的issue跟踪记录显示，项目历史上免费后端曾多次出现速率限制和网关错误，这也是该工具还提供`--rotate`回退标志以及30个以上替代提供方（包括自带密钥选项）的原因。
+- 还支持30个以上替代提供方，包括OpenAI、DeepSeek、Groq和Gemini的自带密钥选项
+- GitHub星标超过${st.zh('tgpt','bare')}，v2.17.0版本于2026年12月6日发布
+- 还支持30个以上替代提供方，包括OpenAI、DeepSeek、Groq和Gemini的自带密钥选项
+- GitHub星标超过${st.zh('tgpt','bare')}，fork数超过370；最新版本v2.17.0于2026年12月6日发布
+- 规模：GitHub星标超过${st.zh('tgpt','bare')}，fork数超过370，最新版本v2.17.0于2026年12月6日发布，仓库最近一次活动在2026年12月12日
+- 由哪个模型回答取决于提供商：免费默认后端“opencode”的模型在不同版本之间发生过变化（项目文档写的是 deepseek-v4-flash-free，而源码内置的默认值是 `deepseek-v4.1-flash-free`），可以用环境变量 `OPENCODE_MODEL` 指定
+- 图像生成（`-img`/`--image`），根据其自身文档，可通过pollinations、anyapi等提供方实现
+- 云端提供商（包括免费默认提供商）都需要联网。类似“could not resolve host”的错误通常指向 DNS、VPN、防火墙或离线状态，而不是 tgpt 本身。如果在代理之后，请设置 `HTTP_PROXY`、`HTTPS_PROXY` 或 `ALL_PROXY` 环境变量；通过 `~/.config/tgpt/proxy.txt` 文件配置的方式已在 v2.17.0 之后从仓库主分支中移除。
+- 支持，通过`-img`/`--image`标志实现，根据其自身文档，可使用pollinations、anyapi等提供方。
+- 取决于提供商。免费默认提供商“opencode”的模型在不同版本之间发生过变化——项目文档写的是 deepseek-v4-flash-free，源码内置的默认值是 `deepseek-v4.1-flash-free`。可设置 `OPENCODE_MODEL` 来固定模型，或用 `--provider` 选择其他提供商。
+- 可以。2.17.0 版本新增了已保存的交互会话：`--session <名称>` 启动或恢复命名会话，`-r`/`--resume` 重新打开最近一次会话，`--list-sessions` 和 `--delete-session <名称>` 用于管理会话（依据[发布说明](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0)）。PromptQuorum 未测试此功能。
+- 可以，通过[提供商列表](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md)中的本地提供商：Ollama（本地模型）、LiteLLM（默认端点为 `http://localhost:4000` 的网关代理）和 Rapid-MLX（Apple Silicon 上的本地推理，2.17.0 新增）。免费默认提供商“opencode”是云服务。PromptQuorum 未测试这些本地提供商。
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- 2026年12月6日发布的版本，新增会话保存和六个提供商。
+- Más de ${st.es('tgpt','bare')} estrellas en GitHub, con la versión v2.17.0 publicada el 6 de diciembre de 2026
+- Más de ${st.es('tgpt','bare')} estrellas en GitHub y más de 370 forks; última versión v2.17.0 publicada el 6 de diciembre de 2026
+- Escala: más de ${st.es('tgpt','bare')} estrellas en GitHub y más de 370 forks, última versión v2.17.0 publicada el 6 de diciembre de 2026 y actividad más reciente del repositorio el 12 de diciembre de 2026
+- El modelo que responde depende del proveedor: el del backend gratuito por defecto «opencode» ha cambiado entre versiones (la documentación del proyecto indica deepseek-v4-flash-free, mientras que el valor por defecto integrado en el código fuente es `deepseek-v4.1-flash-free`) y puedes fijar uno con
+- Generación de imágenes (`-img`/`--image`), a través de proveedores como pollinations y anyapi, según su propia documentación
+- Los proveedores en la nube, incluido el gratuito por defecto, necesitan conexión a internet. Errores como «could not resolve host» suelen apuntar a DNS, VPN, cortafuegos o falta de conexión, más que a tgpt. Detrás de un proxy, define la variable de entorno `HTTP_PROXY`, `HTTPS_PROXY` o `ALL_PROXY`; 
+- Sí, mediante su indicador `-img`/`--image`, usando proveedores como pollinations y anyapi, según su propia documentación.
+- Depende del proveedor. El proveedor gratuito por defecto, «opencode», ha cambiado de modelo entre versiones: la documentación del proyecto indica deepseek-v4-flash-free y el valor por defecto integrado en el código fuente es `deepseek-v4.1-flash-free`. Define `OPENCODE_MODEL` para fijar uno, o elige
+- ¿Puede tgpt guardar y reanudar chats?
+- Sí. La versión 2.17.0 añadió sesiones interactivas guardadas: `--session <nombre>` inicia o reanuda una sesión con nombre, `-r`/`--resume` reabre la última, y `--list-sessions` y `--delete-session <nombre>` las gestionan, según las [notas de la versión](https://github.com/aandrew-me/tgpt/releases/ta
+- ¿Puede tgpt usar modelos locales?
+- Sí, mediante proveedores locales de la [lista de proveedores](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (modelos locales), LiteLLM (un proxy pasarela cuyo endpoint por defecto es `http://localhost:4000`) y Rapid-MLX (inferencia local en Apple Silicon, añadido en la 2.17.0
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- Notas de la versión tgpt v2.17.0
+- Versión del 6 de diciembre de 2026 que añade sesiones guardadas y seis proveedores.
+- Mais de ${st.pt('tgpt','bare')} estrelas no GitHub, com a versão v2.17.0 lançada em 6 de dezembro de 2026
+- Mais de ${st.pt('tgpt','bare')} estrelas no GitHub e mais de 370 forks; versão mais recente v2.17.0 lançada em 6 de dezembro de 2026
+- Escala: mais de ${st.pt('tgpt','bare')} estrelas no GitHub e mais de 370 forks, versão mais recente v2.17.0 lançada em 6 de dezembro de 2026 e atividade mais recente do repositório em 12 de dezembro de 2026
+- Qual modelo responde depende do provedor: o do backend gratuito padrão "opencode" mudou entre versões (a documentação do projeto cita deepseek-v4-flash-free, enquanto o padrão embutido no código-fonte é `deepseek-v4.1-flash-free`) e você pode fixar um com a variável de ambiente `OPENCODE_MODEL`
+- Geração de imagens (`-img`/`--image`), via provedores incluindo pollinations e anyapi, segundo sua própria documentação
+- Provedores na nuvem, inclusive o gratuito padrão, precisam de conexão com a internet. Erros como "could not resolve host" costumam indicar DNS, VPN, firewall ou falta de conexão, e não o tgpt em si. Atrás de um proxy, defina a variável de ambiente `HTTP_PROXY`, `HTTPS_PROXY` ou `ALL_PROXY`; o método
+- Sim, via sua flag `-img`/`--image`, usando provedores incluindo pollinations e anyapi, segundo sua própria documentação.
+- Depende do provedor. O provedor gratuito padrão, "opencode", mudou de modelo entre versões — a documentação do projeto cita deepseek-v4-flash-free e o padrão embutido no código-fonte é `deepseek-v4.1-flash-free`. Defina `OPENCODE_MODEL` para fixar um, ou escolha outro provedor com `--provider`.
+- O tgpt consegue salvar e retomar conversas?
+- Sim. A versão 2.17.0 adicionou sessões interativas salvas: `--session <nome>` inicia ou retoma uma sessão nomeada, `-r`/`--resume` reabre a mais recente, e `--list-sessions` e `--delete-session <nome>` as gerenciam, segundo as [notas da versão](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- O tgpt consegue usar modelos locais?
+- Sim, por meio de provedores locais da [lista de provedores](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (modelos locais), LiteLLM (um proxy gateway cujo endpoint padrão é `http://localhost:4000`) e Rapid-MLX (inferência local no Apple Silicon, adicionado na 2.17.0). O prove
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- Notas da versão tgpt v2.17.0
+- Versão de 6 de dezembro de 2026 que adiciona sessões salvas e seis provedores.
+- أكثر من ${st.ar('tgpt','bare')} نجمة على GitHub، مع إصدار v2.17.0 الصادر في 6 ديسمبر 2026
+- أكثر من ${st.ar('tgpt','bare')} نجمة على GitHub وأكثر من 370 نسخة متفرعة (fork)؛ أحدث إصدار v2.17.0 صدر في 6 ديسمبر 2026
+- الحجم: أكثر من ${st.ar('tgpt','bare')} نجمة على GitHub وأكثر من 370 نسخة متفرعة، وأحدث إصدار v2.17.0 صدر في 6 ديسمبر 2026، وآخر نشاط في المستودع في 12 ديسمبر 2026
+- يعتمد النموذج الذي يجيب على المزوّد: فقد تغيّر نموذج الواجهة الخلفية المجانية الافتراضية "opencode" بين الإصدارات (توثيق المشروع يذكر deepseek-v4-flash-free بينما القيمة الافتراضية المضمّنة في الشيفرة المصدرية هي `deepseek-v4.1-flash-free`)، ويمكنك تثبيت نموذج بمتغير البيئة `OPENCODE_MODEL`
+- توليد الصور (`-img`/`--image`)، عبر مزوّدين منهم pollinations وanyapi، وفق وثائقها الخاصة
+- يحتاج المزوّدون السحابيون، ومنهم المزوّد المجاني الافتراضي، إلى اتصال بالإنترنت. وأخطاء مثل "could not resolve host" تشير عادةً إلى DNS أو VPN أو جدار حماية أو انقطاع الاتصال، لا إلى tgpt نفسه. خلف وكيل (proxy) اضبط متغير البيئة `HTTP_PROXY` أو `HTTPS_PROXY` أو `ALL_PROXY`؛ وقد أُزيلت طريقة الملف `~
+- نعم، عبر علامة `-img`/`--image`، باستخدام مزوّدين منهم pollinations وanyapi، وفق وثائقها الخاصة.
+- يعتمد على المزوّد. المزوّد المجاني الافتراضي "opencode" غيّر نموذجه بين الإصدارات — يذكر توثيق المشروع deepseek-v4-flash-free، والقيمة الافتراضية المضمّنة في الشيفرة المصدرية هي `deepseek-v4.1-flash-free`. اضبط `OPENCODE_MODEL` لتثبيت نموذج، أو اختر مزوّدًا آخر بـ `--provider`.
+- هل يستطيع tgpt حفظ المحادثات واستئنافها؟
+- نعم. أضاف الإصدار 2.17.0 جلسات تفاعلية محفوظة: يبدأ `--session <الاسم>` جلسة مسماة أو يستأنفها، ويعيد `-r`/`--resume` فتح آخر جلسة، ويديرها `--list-sessions` و`--delete-session <الاسم>`، وفق [ملاحظات الإصدار](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0). لم تختبر PromptQuorum هذه الميزة.
+- هل يستطيع tgpt استخدام نماذج محلية؟
+- نعم، عبر المزوّدين المحليين في [قائمة المزوّدين](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md): Ollama (نماذج محلية) وLiteLLM (وكيل بوابة نقطته الافتراضية `http://localhost:4000`) وRapid-MLX (استدلال محلي على Apple Silicon، أُضيف في 2.17.0). أما المزوّد المجاني الافتراضي \"opencode\"
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- ملاحظات إصدار tgpt v2.17.0
+- إصدار 6 ديسمبر 2026 الذي أضاف حفظ الجلسات وستة مزوّدين.
+- **tgpt는 Go로 작성된 무료 오픈소스 명령줄 AI 챗봇 도구로, 자체 API 키를 설정하지 않아도 작동합니다. 기본적으로 무료 공개 프록시 백엔드(현재는 opencode.ai의 "zen" API)를 통해 프롬프트를 개인 키가 아닌 공유 공개 키로 전달하는 방식입니다.** OpenAI, DeepSeek 등에 대한 자체 API 키 옵션을 포함해 30개 이상의 대체 제공자도 지원하며, 런타임 의존성이 없는 단일 Go 바이너리로 배포됩니다.
+- tgpt의 기본 제공자인 "opencode"는 개인 키가 아닌 공유 공개 키를 사용해 무료 공개 프록시(opencode.ai의 "zen" API)로 프롬프트를 전달합니다 — 이것이 바로 "API 키 불필요" 모드의 구체적인 작동 방식이며, 마법도 아니고 어떤 제공자의 이용약관을 우회하는 것도 아닙니다. 이 무료 모드에는 공개된 속도 제한 보장이나 가동 시간 SLA가 없으며, tgpt 자체 이슈 트래커에는 프로젝트 역사 전반에 걸쳐 무료 백엔드에서 속도 제한 및 게이트웨이 오류가 반복적으로 발생했다는 기록이 있습니다. 이 때문에 이 
+- OpenAI, DeepSeek, Groq, Gemini에 대한 자체 API 키 옵션을 포함해 30개 이상의 대체 제공자도 지원
+- GitHub 스타 ${st.ko('tgpt','bare')}개 이상, v2.17.0이 2026년 12월 6일에 릴리스됨
+- OpenAI, DeepSeek, Groq, Gemini에 대한 자체 API 키 옵션을 포함해 30개 이상의 대체 제공자도 지원
+- GitHub 스타 ${st.ko('tgpt','bare')}개 이상, 포크 370개 이상; 최신 릴리스 v2.17.0은 2026년 12월 6일에 출시됨
+- 규모: GitHub 스타 ${st.ko('tgpt','bare')}개 이상, 포크 370개 이상, 최신 릴리스 v2.17.0은 2026년 12월 6일, 저장소의 가장 최근 활동은 2026년 12월 12일
+- 어떤 모델이 답하는지는 제공자에 따라 다릅니다. 무료 기본 백엔드 "opencode"의 모델은 릴리스마다 바뀌었으며(프로젝트 문서에는 deepseek-v4-flash-free, 소스 코드에 내장된 기본값은 `deepseek-v4.1-flash-free`), 환경 변수 `OPENCODE_MODEL`로 고정할 수 있습니다
+- 이미지 생성(`-img`/`--image`) — 자체 문서에 따르면 pollinations, anyapi 등의 제공자를 통해 지원됨
+- 무료 기본 제공자를 포함한 클라우드 제공자는 인터넷 연결이 필요합니다. "could not resolve host" 같은 오류는 보통 tgpt 자체보다 DNS, VPN, 방화벽 또는 오프라인 상태를 가리킵니다. 프록시 환경에서는 `HTTP_PROXY`, `HTTPS_PROXY` 또는 `ALL_PROXY` 환경 변수를 설정하세요. `~/.config/tgpt/proxy.txt` 파일 방식은 v2.17.0 이후 저장소의 main 브랜치에서 제거되었습니다.
+- 네, `-img`/`--image` 플래그를 통해 지원되며, 자체 문서에 따르면 pollinations, anyapi 등의 제공자를 사용합니다.
+- 제공자에 따라 다릅니다. 무료 기본 제공자 "opencode"는 릴리스마다 모델이 바뀌었으며, 프로젝트 문서에는 deepseek-v4-flash-free, 소스 코드에 내장된 기본값은 `deepseek-v4.1-flash-free`입니다. `OPENCODE_MODEL`로 고정하거나 `--provider`로 다른 제공자를 고를 수 있습니다.
+- tgpt는 대화를 저장하고 다시 이어갈 수 있나요?
+- 네. 릴리스 2.17.0에서 저장되는 대화형 세션이 추가되었습니다. `--session <이름>`은 이름 있는 세션을 시작하거나 이어가고, `-r`/`--resume`은 가장 최근 세션을 다시 열며, `--list-sessions`와 `--delete-session <이름>`으로 관리합니다([릴리스 노트](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0) 기준). PromptQuorum은 이 기능을 테스트하지 않았습니다.
+- 네, [제공자 목록](https://github.com/aandrew-me/tgpt/blob/main/md/providers.md)의 로컬 제공자를 통해 가능합니다. Ollama(로컬 모델), LiteLLM(기본 엔드포인트가 `http://localhost:4000`인 게이트웨이 프록시), Rapid-MLX(Apple Silicon의 로컬 추론, 2.17.0에서 추가)가 있습니다. 무료 기본 제공자 \"opencode\"는 클라우드 서비스입니다. PromptQuorum은 이러한 로컬 제공자를 테스트하지 않았습니다.
+- https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0
+- 세션 저장과 제공자 여섯 개를 추가한 2026년 12월 6일 릴리스.

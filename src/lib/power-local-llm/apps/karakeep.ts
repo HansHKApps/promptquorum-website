@@ -16,11 +16,11 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 29118, // github.com/karakeep-app/karakeep, verified 2026-09-18
+  stars: 31204, // github.com/karakeep-app/karakeep, verified 2026-12-12
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['docs'],
-  url: 'karakeep.app',
+  url: 'karakeep.com',
   tagline: {
     en: 'Self-hostable bookmark-and-notes app with AI-based automatic tagging, summarization, and full-text search',
     de: 'Selbst hostbare Lesezeichen- und Notiz-App mit KI-basierter automatischer Verschlagwortung, Zusammenfassung und Volltextsuche',
