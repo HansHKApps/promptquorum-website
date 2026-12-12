@@ -67,17 +67,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pagegrok-review",
-        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
-        "url": "/power-local-llm/pagegrok-review",
+        "slug": "mobile-llm-models-phi4-gemma-smollm",
+        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
+        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "vanta-client-review",
-        "title": "Vanta Review: Local AI and Self-Hosted Chat for iPhone and iPad",
-        "url": "/power-local-llm/vanta-client-review",
+        "slug": "pagegrok-review",
+        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
+        "url": "/power-local-llm/pagegrok-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -120,6 +120,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "mobile-llm-models-phi4-gemma-smollm",
+        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
+        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "70b-models-consumer-hardware",
         "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
@@ -156,14 +164,6 @@
         "slug": "llamacpp-vs-ollama-vs-vllm",
         "title": "llama.cpp vs Ollama vs vLLM 2026: Speed, Setup and GPUs",
         "url": "/local-llms/llamacpp-vs-ollama-vs-vllm",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lm-studio-vs-jan-ai",
-        "title": "Jan AI vs LM Studio: Which Is Better for Local LLMs?",
-        "url": "/local-llms/lm-studio-vs-jan-ai",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -492,7 +492,7 @@
         "slug": "mobile-llm-models-phi4-gemma-smollm",
         "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
         "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -6092,7 +6092,7 @@
         "slug": "mobile-llm-models-phi4-gemma-smollm",
         "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
         "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -6175,6 +6175,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "mobile-llm-models-phi4-gemma-smollm",
+        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
+        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "anythingllm-mobile-review",
         "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
         "url": "/power-local-llm/anythingllm-mobile-review",
@@ -6194,14 +6202,6 @@
         "slug": "maid-review",
         "title": "Maid Review: Open-Source Local LLM Chat App for Android",
         "url": "/power-local-llm/maid-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mobile-llm-models-phi4-gemma-smollm",
-        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
-        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -6490,7 +6490,7 @@
         "slug": "mobile-llm-models-phi4-gemma-smollm",
         "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
         "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
     ],
@@ -12054,6 +12054,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "mobile-llm-models-phi4-gemma-smollm",
+        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
+        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -12068,17 +12076,9 @@
         "url": "/local-llms/best-beginner-local-llm-models",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gpu-vs-cpu-vs-apple-silicon",
-        "title": "GPU vs CPU vs Apple Silicon for Local LLMs 2026: Which Wins?",
-        "url": "/local-llms/gpu-vs-cpu-vs-apple-silicon",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 69,
+    "totalCount": 70,
     "capped": true
   },
   "Newelle": {
