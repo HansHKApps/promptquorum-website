@@ -1,0 +1,115 @@
+
+## 2026-12-12 (vs HEAD)
+- Is there a Qwen4 small model for 8 GB machines yet?
+- Not as of this update. The official [Qwen4 repository](https://github.com/QwenLM/Qwen4) lists Qwen4-35B-A3B (added 4 December 2026) as the only open Qwen4 model, and it is far too large for an 8 GB machine. Until Qwen publishes smaller Qwen4 weights, the picks on this page stay the practical choice.
+- Is Qwen4-35B-A3B a small model because it only activates 3B parameters?
+- No. A mixture-of-experts model computes with about 3B active parameters per token, but all 35B parameters must still be held in memory. By arithmetic, 35 billion weights at roughly 4.9 bits each come to about 21 GB before context cache, so it targets 24 GB-class machines rather than 8 GB ones. See [
+- How can I estimate whether a small model fits my RAM before downloading?
+- Multiply the parameter count by the bits per weight and divide by 8. A 4B model at about 4.9 bits per weight (Q4_K_M) needs roughly 2.4 GB for weights alone. Add the context cache and runtime overhead, and expect the real download in the Ollama library to be larger, because some files also include e
+- Is there a Qwen4 small model for 8 GB machines yet?
+- Not as of this update. The official [Qwen4 repository](https://github.com/QwenLM/Qwen4) lists Qwen4-35B-A3B (added 4 December 2026) as the only open Qwen4 model, and it is far too large for an 8 GB machine. Until Qwen publishes smaller Qwen4 weights, the picks on this page stay the practical choice.
+- Is Qwen4-35B-A3B a small model because it only activates 3B parameters?
+- No. A mixture-of-experts model computes with about 3B active parameters per token, but all 35B parameters must still be held in memory. By arithmetic, 35 billion weights at roughly 4.9 bits each come to about 21 GB before context cache, so it targets 24 GB-class machines rather than 8 GB ones. See [
+- How can I estimate whether a small model fits my RAM before downloading?
+- Multiply the parameter count by the bits per weight and divide by 8. A 4B model at about 4.9 bits per weight (Q4_K_M) needs roughly 2.4 GB for weights alone. Add the context cache and runtime overhead, and expect the real download in the Ollama library to be larger, because some files also include e
+- Qwen4 official repository -- github.com/QwenLM/Qwen4 (open model list and release news)
+- ¿Existe ya un modelo pequeño de Qwen4 para equipos de 8 GB?
+- No a fecha de esta actualización. El [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4) enumera Qwen4-35B-A3B (añadido el 4 de diciembre de 2026) como único modelo Qwen4 abierto, y es demasiado grande para un equipo de 8 GB. Hasta que Qwen publique pesos de Qwen4 más pequeños, las opcio
+- ¿Es Qwen4-35B-A3B un modelo pequeño porque solo activa 3B de parámetros?
+- No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4,9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de
+- ¿Cómo estimo antes de descargar si un modelo pequeño cabe en mi RAM?
+- Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4,9 bits por peso (Q4_K_M) necesita unos 2,4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos 
+- ¿Existe ya un modelo pequeño de Qwen4 para equipos de 8 GB?
+- No a fecha de esta actualización. El [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4) enumera Qwen4-35B-A3B (añadido el 4 de diciembre de 2026) como único modelo Qwen4 abierto, y es demasiado grande para un equipo de 8 GB. Hasta que Qwen publique pesos de Qwen4 más pequeños, las opcio
+- ¿Es Qwen4-35B-A3B un modelo pequeño porque solo activa 3B de parámetros?
+- No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4,9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de
+- ¿Cómo estimo antes de descargar si un modelo pequeño cabe en mi RAM?
+- Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4,9 bits por peso (Q4_K_M) necesita unos 2,4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos 
+- Repositorio oficial de Qwen4 -- github.com/QwenLM/Qwen4 (lista de modelos abiertos y novedades)
+- هل يوجد نموذج Qwen4 صغير لأجهزة 8 GB حتى الآن؟
+- ليس حتى وقت هذا التحديث. يسرد [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) النموذج Qwen4-35B-A3B (أُضيف في 4 ديسمبر 2026) بوصفه النموذج المفتوح الوحيد من Qwen4، وهو أكبر بكثير من أن يناسب جهازاً بسعة 8 GB. إلى أن تنشر Qwen أوزان Qwen4 أصغر، تبقى اختيارات هذه الصفحة هي الخيار العملي. لم تخت
+- هل Qwen4-35B-A3B نموذج صغير لأنه ينشّط 3B معامل فقط؟
+- لا. يحسب نموذج مزيج الخبراء بنحو 3B معامل نشط لكل رمز، لكن جميع معاملاته البالغة 35B يجب أن تبقى في الذاكرة. حسابياً، 35 مليار وزن بنحو 4.9 بت لكل وزن تعادل نحو 21 GB قبل ذاكرة السياق، لذا فهو موجّه لأجهزة فئة 24 GB لا 8 GB. الصيغة في [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained).
+- كيف أقدّر قبل التنزيل ما إذا كان نموذج صغير سيتسع في ذاكرتي؟
+- اضرب عدد المعاملات في عدد البتات لكل وزن ثم اقسم على 8. نموذج 4B بنحو 4.9 بت لكل وزن (Q4_K_M) يحتاج إلى نحو 2.4 GB للأوزان وحدها. أضف ذاكرة السياق وكلفة التشغيل؛ ويكون التنزيل الفعلي في مكتبة Ollama أكبر لأن بعض الملفات تتضمن أيضاً التضمينات أو أجزاء الرؤية. التفاصيل في [شرح تكميم LLM](/ar/local-llm
+- هل يوجد نموذج Qwen4 صغير لأجهزة 8 GB حتى الآن؟
+- ليس حتى وقت هذا التحديث. يسرد [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) النموذج Qwen4-35B-A3B (أُضيف في 4 ديسمبر 2026) بوصفه النموذج المفتوح الوحيد من Qwen4، وهو أكبر بكثير من أن يناسب جهازاً بسعة 8 GB. إلى أن تنشر Qwen أوزان Qwen4 أصغر، تبقى اختيارات هذه الصفحة هي الخيار العملي. لم تخت
+- هل Qwen4-35B-A3B نموذج صغير لأنه ينشّط 3B معامل فقط؟
+- لا. يحسب نموذج مزيج الخبراء بنحو 3B معامل نشط لكل رمز، لكن جميع معاملاته البالغة 35B يجب أن تبقى في الذاكرة. حسابياً، 35 مليار وزن بنحو 4.9 بت لكل وزن تعادل نحو 21 GB قبل ذاكرة السياق، لذا فهو موجّه لأجهزة فئة 24 GB لا 8 GB. الصيغة في [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained).
+- كيف أقدّر قبل التنزيل ما إذا كان نموذج صغير سيتسع في ذاكرتي؟
+- اضرب عدد المعاملات في عدد البتات لكل وزن ثم اقسم على 8. نموذج 4B بنحو 4.9 بت لكل وزن (Q4_K_M) يحتاج إلى نحو 2.4 GB للأوزان وحدها. أضف ذاكرة السياق وكلفة التشغيل؛ ويكون التنزيل الفعلي في مكتبة Ollama أكبر لأن بعض الملفات تتضمن أيضاً التضمينات أو أجزاء الرؤية. التفاصيل في [شرح تكميم LLM](/ar/local-llm
+- مستودع Qwen4 الرسمي -- github.com/QwenLM/Qwen4 (قائمة النماذج المفتوحة والأخبار)
+- Já existe um modelo pequeno do Qwen4 para máquinas de 8 GB?
+- Não na data desta atualização. O [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4) lista o Qwen4-35B-A3B (adicionado em 4 de dezembro de 2026) como único modelo Qwen4 aberto, e ele é grande demais para uma máquina de 8 GB. Até a Qwen publicar pesos menores do Qwen4, as escolhas desta p
+- O Qwen4-35B-A3B é um modelo pequeno porque ativa só 3B de parâmetros?
+- Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4,9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 2
+- Como estimar antes de baixar se um modelo pequeno cabe na minha RAM?
+- Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4,9 bits por peso (Q4_K_M) precisa de uns 2,4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também inclu
+- Já existe um modelo pequeno do Qwen4 para máquinas de 8 GB?
+- Não na data desta atualização. O [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4) lista o Qwen4-35B-A3B (adicionado em 4 de dezembro de 2026) como único modelo Qwen4 aberto, e ele é grande demais para uma máquina de 8 GB. Até a Qwen publicar pesos menores do Qwen4, as escolhas desta p
+- O Qwen4-35B-A3B é um modelo pequeno porque ativa só 3B de parâmetros?
+- Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4,9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 2
+- Como estimar antes de baixar se um modelo pequeno cabe na minha RAM?
+- Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4,9 bits por peso (Q4_K_M) precisa de uns 2,4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também inclu
+- Repositório oficial do Qwen4 -- github.com/QwenLM/Qwen4 (lista de modelos abertos e novidades)
+- Gibt es schon ein kleines Qwen4-Modell für Rechner mit 8 GB?
+- Stand dieser Aktualisierung nicht. Das offizielle [Qwen4-Repository](https://github.com/QwenLM/Qwen4) führt Qwen4-35B-A3B (hinzugefügt am 4. Dezember 2026) als einziges offenes Qwen4-Modell auf, und es ist für einen 8-GB-Rechner viel zu groß. Bis Qwen kleinere Qwen4-Gewichte veröffentlicht, bleiben 
+- Ist Qwen4-35B-A3B ein kleines Modell, weil nur 3B Parameter aktiv sind?
+- Nein. Ein Mixture-of-Experts-Modell rechnet pro Token mit etwa 3B aktiven Parametern, aber alle 35B Parameter müssen trotzdem im Speicher liegen. Rechnerisch ergeben 35 Milliarden Gewichte mit rund 4,9 Bit je Gewicht etwa 21 GB, noch ohne Kontext-Cache; das Modell zielt daher auf Rechner der 24-GB-K
+- Wie schätze ich vor dem Download, ob ein kleines Modell in meinen RAM passt?
+- Multiplizieren Sie die Parameterzahl mit den Bit je Gewicht und teilen Sie durch 8. Ein 4B-Modell mit etwa 4,9 Bit je Gewicht (Q4_K_M) braucht allein für die Gewichte rund 2,4 GB. Hinzu kommen Kontext-Cache und Laufzeit-Overhead; der tatsächliche Download in der Ollama-Bibliothek ist größer, weil ma
+- Gibt es schon ein kleines Qwen4-Modell für Rechner mit 8 GB?
+- Stand dieser Aktualisierung nicht. Das offizielle [Qwen4-Repository](https://github.com/QwenLM/Qwen4) führt Qwen4-35B-A3B (hinzugefügt am 4. Dezember 2026) als einziges offenes Qwen4-Modell auf, und es ist für einen 8-GB-Rechner viel zu groß. Bis Qwen kleinere Qwen4-Gewichte veröffentlicht, bleiben 
+- Ist Qwen4-35B-A3B ein kleines Modell, weil nur 3B Parameter aktiv sind?
+- Nein. Ein Mixture-of-Experts-Modell rechnet pro Token mit etwa 3B aktiven Parametern, aber alle 35B Parameter müssen trotzdem im Speicher liegen. Rechnerisch ergeben 35 Milliarden Gewichte mit rund 4,9 Bit je Gewicht etwa 21 GB, noch ohne Kontext-Cache; das Modell zielt daher auf Rechner der 24-GB-K
+- Wie schätze ich vor dem Download, ob ein kleines Modell in meinen RAM passt?
+- Multiplizieren Sie die Parameterzahl mit den Bit je Gewicht und teilen Sie durch 8. Ein 4B-Modell mit etwa 4,9 Bit je Gewicht (Q4_K_M) braucht allein für die Gewichte rund 2,4 GB. Hinzu kommen Kontext-Cache und Laufzeit-Overhead; der tatsächliche Download in der Ollama-Bibliothek ist größer, weil ma
+- Offizielles Qwen4-Repository -- github.com/QwenLM/Qwen4 (Liste offener Modelle und Neuigkeiten)
+- Existe-t-il déjà un petit modèle Qwen4 pour les machines de 8 GB ?
+- Pas à la date de cette mise à jour. Le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4) ne liste que Qwen4-35B-A3B (ajouté le 4 décembre 2026) comme modèle Qwen4 ouvert, et il est bien trop gros pour une machine de 8 GB. Tant que Qwen n\'a pas publié de poids Qwen4 plus petits, les choix de c
+- Qwen4-35B-A3B est-il un petit modèle puisqu\'il n\'active que 3B de paramètres ?
+- Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4,9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de l
+- Comment estimer avant le téléchargement si un petit modèle tient dans ma RAM ?
+- Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4,9 bits par poids (Q4_K_M) demande environ 2,4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros,
+- Existe-t-il déjà un petit modèle Qwen4 pour les machines de 8 GB ?
+- Pas à la date de cette mise à jour. Le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4) ne liste que Qwen4-35B-A3B (ajouté le 4 décembre 2026) comme modèle Qwen4 ouvert, et il est bien trop gros pour une machine de 8 GB. Tant que Qwen n\'a pas publié de poids Qwen4 plus petits, les choix de c
+- Qwen4-35B-A3B est-il un petit modèle puisqu\'il n\'active que 3B de paramètres ?
+- Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4,9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de l
+- Comment estimer avant le téléchargement si un petit modèle tient dans ma RAM ?
+- Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4,9 bits par poids (Q4_K_M) demande environ 2,4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros,
+- Dépôt officiel Qwen4 -- github.com/QwenLM/Qwen4 (liste des modèles ouverts et actualités)
+- 8GBのマシン向けの小型Qwen4モデルはもうありますか？
+- この更新時点ではありません。公式の[Qwen4リポジトリ](https://github.com/QwenLM/Qwen4)で公開されているQwen4モデルはQwen4-35B-A3B（2026年12月4日追加）のみで、8GBのマシンには大きすぎます。Qwenがより小さなQwen4の重みを公開するまでは、このページの推奨が実用的な選択です。PromptQuorumはQwen4をテストしていません。
+- アクティブなパラメータが3Bだけなら、Qwen4-35B-A3Bは小型モデルですか？
+- いいえ。Mixture-of-Expertsモデルはトークンごとに約3Bのアクティブパラメータで計算しますが、35B分のパラメータはすべてメモリに載せる必要があります。計算上、1重みあたり約4.9ビットで350億個の重みは、コンテキストキャッシュを除いて約21GBになるため、8GBではなく24GBクラスのマシン向けです。計算式は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)にあります。
+- ダウンロード前に、小型モデルが自分のRAMに収まるか見積もるには？
+- パラメータ数に1重みあたりのビット数を掛け、8で割ります。1重みあたり約4.9ビット（Q4_K_M）の4Bモデルは、重みだけで約2.4GB必要です。これにコンテキストキャッシュと実行時のオーバーヘッドが加わり、Ollamaライブラリの実際のダウンロードサイズは、埋め込みやビジョン部分を含むファイルもあるため、これより大きくなります。詳細は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)をご覧ください。
+- 8GBのマシン向けの小型Qwen4モデルはもうありますか？
+- この更新時点ではありません。公式の[Qwen4リポジトリ](https://github.com/QwenLM/Qwen4)で公開されているQwen4モデルはQwen4-35B-A3B（2026年12月4日追加）のみで、8GBのマシンには大きすぎます。Qwenがより小さなQwen4の重みを公開するまでは、このページの推奨が実用的な選択です。PromptQuorumはQwen4をテストしていません。
+- アクティブなパラメータが3Bだけなら、Qwen4-35B-A3Bは小型モデルですか？
+- いいえ。Mixture-of-Expertsモデルはトークンごとに約3Bのアクティブパラメータで計算しますが、35B分のパラメータはすべてメモリに載せる必要があります。計算上、1重みあたり約4.9ビットで350億個の重みは、コンテキストキャッシュを除いて約21GBになるため、8GBではなく24GBクラスのマシン向けです。計算式は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)にあります。
+- ダウンロード前に、小型モデルが自分のRAMに収まるか見積もるには？
+- パラメータ数に1重みあたりのビット数を掛け、8で割ります。1重みあたり約4.9ビット（Q4_K_M）の4Bモデルは、重みだけで約2.4GB必要です。これにコンテキストキャッシュと実行時のオーバーヘッドが加わり、Ollamaライブラリの実際のダウンロードサイズは、埋め込みやビジョン部分を含むファイルもあるため、これより大きくなります。詳細は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)をご覧ください。
+- Qwen4公式リポジトリ -- github.com/QwenLM/Qwen4（公開モデル一覧とニュース）
+- 截至本次更新还没有。官方[Qwen4仓库](https://github.com/QwenLM/Qwen4)列出的唯一开放Qwen4模型是Qwen4-35B-A3B（2026年12月4日添加），对8GB机器来说太大。在Qwen发布更小的Qwen4权重之前，本页的推荐仍是实用选择。PromptQuorum尚未测试Qwen4。
+- Qwen4-35B-A3B只激活3B参数，它算小模型吗？
+- 不算。混合专家模型每个token只用约3B激活参数计算，但全部35B参数仍须放在内存中。按算术，350亿个权重按每个约4.9位计算约为21 GB（不含上下文缓存），因此它面向24 GB级别的机器，而不是8 GB机器。公式见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。
+- 把参数量乘以每权重位数再除以8。每权重约4.9位（Q4_K_M）的4B模型仅权重就需约2.4 GB。再加上上下文缓存和运行开销；Ollama库中的实际下载体积会更大，因为有些文件还包含嵌入或视觉部分。详情见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。
+- 截至本次更新还没有。官方[Qwen4仓库](https://github.com/QwenLM/Qwen4)列出的唯一开放Qwen4模型是Qwen4-35B-A3B（2026年12月4日添加），对8GB机器来说太大。在Qwen发布更小的Qwen4权重之前，本页的推荐仍是实用选择。PromptQuorum尚未测试Qwen4。
+- Qwen4-35B-A3B只激活3B参数，它算小模型吗？
+- 不算。混合专家模型每个token只用约3B激活参数计算，但全部35B参数仍须放在内存中。按算术，350亿个权重按每个约4.9位计算约为21 GB（不含上下文缓存），因此它面向24 GB级别的机器，而不是8 GB机器。公式见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。
+- 把参数量乘以每权重位数再除以8。每权重约4.9位（Q4_K_M）的4B模型仅权重就需约2.4 GB。再加上上下文缓存和运行开销；Ollama库中的实际下载体积会更大，因为有些文件还包含嵌入或视觉部分。详情见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。
+- Qwen4官方仓库 -- github.com/QwenLM/Qwen4（开放模型列表与发布消息）
+- 8GB 기기용 Qwen4 소형 모델이 벌써 나왔습니까?
+- 이번 업데이트 시점에는 없습니다. 공식 [Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 나와 있는 공개 Qwen4 모델은 Qwen4-35B-A3B(2026년 12월 4일 추가) 하나뿐이며, 8GB 기기에는 너무 큽니다. Qwen이 더 작은 Qwen4 가중치를 공개하기 전까지는 이 페이지의 추천이 실용적인 선택입니다. PromptQuorum은 Qwen4를 테스트하지 않았습니다.
+- 활성 파라미터가 3B뿐이면 Qwen4-35B-A3B도 소형 모델입니까?
+- 아닙니다. 전문가 혼합 모델은 토큰마다 약 3B의 활성 파라미터로 계산하지만 35B 파라미터 전체를 메모리에 올려야 합니다. 계산상 가중치당 약 4.9비트로 350억 개는 컨텍스트 캐시를 빼고도 약 21GB이므로 8GB가 아니라 24GB급 기기를 대상으로 합니다. 계산식은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)에 있습니다.
+- 다운로드 전에 소형 모델이 내 RAM에 들어가는지 어떻게 추정합니까?
+- 파라미터 수에 가중치당 비트 수를 곱한 뒤 8로 나눕니다. 가중치당 약 4.9비트(Q4_K_M)인 4B 모델은 가중치만으로 약 2.4GB가 필요합니다. 여기에 컨텍스트 캐시와 실행 오버헤드가 더해지며, 일부 파일에는 임베딩이나 비전 부분도 포함되므로 Ollama 라이브러리의 실제 다운로드 크기는 더 큽니다. 자세한 내용은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)을 참고하십시오.
+- 8GB 기기용 Qwen4 소형 모델이 벌써 나왔습니까?
+- 이번 업데이트 시점에는 없습니다. 공식 [Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 나와 있는 공개 Qwen4 모델은 Qwen4-35B-A3B(2026년 12월 4일 추가) 하나뿐이며, 8GB 기기에는 너무 큽니다. Qwen이 더 작은 Qwen4 가중치를 공개하기 전까지는 이 페이지의 추천이 실용적인 선택입니다. PromptQuorum은 Qwen4를 테스트하지 않았습니다.
+- 활성 파라미터가 3B뿐이면 Qwen4-35B-A3B도 소형 모델입니까?
+- 아닙니다. 전문가 혼합 모델은 토큰마다 약 3B의 활성 파라미터로 계산하지만 35B 파라미터 전체를 메모리에 올려야 합니다. 계산상 가중치당 약 4.9비트로 350억 개는 컨텍스트 캐시를 빼고도 약 21GB이므로 8GB가 아니라 24GB급 기기를 대상으로 합니다. 계산식은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)에 있습니다.
+- 다운로드 전에 소형 모델이 내 RAM에 들어가는지 어떻게 추정합니까?
+- 파라미터 수에 가중치당 비트 수를 곱한 뒤 8로 나눕니다. 가중치당 약 4.9비트(Q4_K_M)인 4B 모델은 가중치만으로 약 2.4GB가 필요합니다. 여기에 컨텍스트 캐시와 실행 오버헤드가 더해지며, 일부 파일에는 임베딩이나 비전 부분도 포함되므로 Ollama 라이브러리의 실제 다운로드 크기는 더 큽니다. 자세한 내용은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)을 참고하십시오.
+- Qwen4 공식 저장소 -- github.com/QwenLM/Qwen4 (공개 모델 목록과 소식)
