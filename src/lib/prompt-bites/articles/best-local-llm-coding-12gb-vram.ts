@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Hardware-Specific',
     title: 'Best Local LLM for Coding with 12 GB VRAM?',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     seoTitle: 'Best Coding Model for 12 GB VRAM: Gemma 4 12B (2026)',
     metaDescription: 'Gemma 4 12B is the best coding model for 12 GB VRAM: 7.7–8.0 GB download, 72.0% LiveCodeBench v6 (Google). Qwen2.5-Coder 14B and Ornith 9B as alternatives.',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-en.webp',
@@ -137,6 +137,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Can I use fill-in-the-middle (FIM) autocomplete with these models on Ollama?',
             a: 'Qwen2.5-Coder 14B supports FIM. Ollama accepts the text after the cursor in the <code>suffix</code> field of <code>/api/generate</code> for models whose template supports it. Check each model\'s Ollama page for insert support before wiring it into an editor; for autocomplete, Qwen2.5-Coder is the safer choice.',
           },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -157,7 +158,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Gemma 4 12B ist das beste Coding-Modell für 12 GB VRAM: 7,7–8,0 GB Download, 72,0 % LiveCodeBench v6 (Google). Alternativen: Qwen2.5-Coder 14B, Ornith 9B.',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-de.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -237,6 +238,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Kann ich Fill-in-the-Middle (FIM) für Autovervollständigung mit diesen Modellen in Ollama nutzen?',
             a: 'Qwen2.5-Coder 14B unterstützt FIM. Ollama nimmt den Text nach dem Cursor im Feld <code>suffix</code> von <code>/api/generate</code> entgegen, sofern das Template des Modells es unterstützt. Prüfen Sie die Ollama-Seite jedes Modells auf Insert-Unterstützung, bevor Sie es in einen Editor einbinden; für Autovervollständigung ist Qwen2.5-Coder die sicherere Wahl.',
           },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
         ],
       },
       relatedReading: {
@@ -257,7 +259,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Gemma 4 12B, meilleur modèle de code pour 12 Go de VRAM : 7,7–8,0 Go, 72,0 % LiveCodeBench v6 (Google). Alternatives : Qwen2.5-Coder 14B, Ornith 9B.',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-fr.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -337,6 +339,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Puis-je utiliser l\'autocomplétion fill-in-the-middle (FIM) avec ces modèles sur Ollama ?',
             a: 'Qwen2.5-Coder 14B gère le FIM. Ollama reçoit le texte après le curseur dans le champ <code>suffix</code> de <code>/api/generate</code> pour les modèles dont le template le permet. Vérifiez la page Ollama de chaque modèle pour la prise en charge de l\'insertion avant de l\'intégrer à un éditeur ; pour l\'autocomplétion, Qwen2.5-Coder est le choix le plus sûr.',
           },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -357,7 +360,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: '12GB VRAMのコーディングにはGemma 4 12Bが最適：ダウンロード7.7〜8.0GB、LiveCodeBench v6で72.0%（Google公表）。代替はQwen2.5-Coder 14BとOrnith 9B。',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-ja.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -437,6 +440,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'OllamaでこれらのモデルのFIM（fill-in-the-middle）補完は使えますか？',
             a: 'Qwen2.5-Coder 14BはFIMに対応しています。テンプレートが対応しているモデルでは、Ollamaは<code>/api/generate</code>の<code>suffix</code>フィールドでカーソル以降のテキストを受け取ります。エディタに組み込む前に、各モデルのOllamaページで挿入対応を確認してください。オートコンプリートにはQwen2.5-Coderが無難です。',
           },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -457,7 +461,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: '12GB显存最佳编程模型是Gemma 4 12B：下载7.7–8.0GB，LiveCodeBench v6得分72.0%（Google公布）。备选：Qwen2.5-Coder 14B与Ornith 9B。',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-zh.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -537,6 +541,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '在Ollama上能对这些模型使用FIM（fill-in-the-middle）自动补全吗？',
             a: 'Qwen2.5-Coder 14B支持FIM。对于模板支持的模型，Ollama通过<code>/api/generate</code>的<code>suffix</code>字段接收光标之后的文本。接入编辑器之前，请先在各模型的Ollama页面确认是否支持insert；做自动补全时Qwen2.5-Coder更稳妥。',
           },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
         ],
       },
       relatedReading: {
@@ -557,7 +562,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Gemma 4 12B es el mejor modelo de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0 % en LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B, Ornith 9B.',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-es.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -637,6 +642,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '¿Puedo usar autocompletado fill-in-the-middle (FIM) con estos modelos en Ollama?',
             a: 'Qwen2.5-Coder 14B admite FIM. Ollama recibe el texto posterior al cursor en el campo <code>suffix</code> de <code>/api/generate</code> en los modelos cuya plantilla lo permite. Revisa la página de Ollama de cada modelo para confirmar el soporte de inserción antes de integrarlo en un editor; para autocompletar, Qwen2.5-Coder es la opción más segura.',
           },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -657,7 +663,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Gemma 4 12B é o melhor modelo de código para 12 GB de VRAM: 7,7–8,0 GB, 72,0% no LiveCodeBench v6 (Google). Alternativas: Qwen2.5-Coder 14B e Ornith 9B.',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-pt.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -737,6 +743,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Posso usar autocompletar fill-in-the-middle (FIM) com esses modelos no Ollama?',
             a: 'O Qwen2.5-Coder 14B suporta FIM. O Ollama recebe o texto depois do cursor no campo <code>suffix</code> de <code>/api/generate</code> em modelos cujo template permite. Confira a página de cada modelo no Ollama quanto ao suporte a inserção antes de integrá-lo a um editor; para autocompletar, o Qwen2.5-Coder é a escolha mais segura.',
           },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -757,7 +764,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Gemma 4 12B أفضل نموذج برمجة لـ12 GB VRAM: تنزيل 7.7–8.0 GB و72.0% في LiveCodeBench v6 (حسب Google). البدائل: Qwen2.5-Coder 14B وOrnith 9B.',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-ar.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     quickAnswerTop: {
@@ -837,6 +844,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'هل يمكنني استخدام الإكمال التلقائي fill-in-the-middle (FIM) مع هذه النماذج في Ollama؟',
             a: 'يدعم Qwen2.5-Coder 14B خاصية FIM. تستقبل Ollama النص الذي يلي المؤشر في الحقل <code>suffix</code> ضمن <code>/api/generate</code> للنماذج التي يدعمها قالبها. تحقق من صفحة كل نموذج في Ollama بشأن دعم الإدراج قبل ربطه بمحرر؛ وللإكمال التلقائي يبقى Qwen2.5-Coder الخيار الأكثر أمانًا.',
           },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
         ],
       },
       relatedReading: {
@@ -857,7 +865,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: '12GB VRAM 코딩에는 Gemma 4 12B가 최적: 다운로드 7.7–8.0GB, LiveCodeBench v6 72.0%(Google 발표). 대안은 Qwen2.5-Coder 14B와 Ornith 9B.',
     heroImage: '/images/best-local-llm-coding-12gb-vram-model-vram-comparison-hero-ko.webp',
     publishDate: '2026-05-18',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-11',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     targetKeywords: [
@@ -956,6 +964,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Ollama에서 이 모델들로 FIM(fill-in-the-middle) 자동완성을 쓸 수 있나요?',
             a: 'Qwen2.5-Coder 14B는 FIM을 지원합니다. 템플릿이 지원하는 모델이라면 Ollama가 <code>/api/generate</code>의 <code>suffix</code> 필드로 커서 뒤 텍스트를 받습니다. 에디터에 연결하기 전에 각 모델의 Ollama 페이지에서 insert 지원을 확인하세요. 자동완성에는 Qwen2.5-Coder가 더 안전합니다.',
           },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {
