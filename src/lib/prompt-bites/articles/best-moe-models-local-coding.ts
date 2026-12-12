@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Model Comparisons',
     title: 'Beste MoE-Modelle für lokales Coding?',
-    seoTitle: 'MoE-Modelle 2026: lokales Coding mit 16–32 GB',
+    seoTitle: 'MoE-Modelle 2026: lokales Coding mit 16–32 GB VRAM',
     metaDescription: 'MoE-Modelle (Mixture of Experts) fürs Coding: gpt-oss-20b mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Ollama-Größen, SWE-bench.',
     heroImage: '/images/best-moe-models-local-coding-moe-comparison-hero-de.webp',
     publishDate: '2026-05-18',

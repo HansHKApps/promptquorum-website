@@ -17,8 +17,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       theme: 'Best Models',
       title: 'LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)',
       seoTitle: 'Q4_K_M Meaning: 4-Bit GGUF vs Q8_0 and Q4_0 (2026)',
-      intro: '**Choose quantization by VRAM: 6–8 GB → Q4_K_M (~4.5 GB for 7B, <1% quality loss), 16 GB → Q5_K_M, 24+ GB → Q8_0.** Head-to-head comparisons of Q4_0 vs Q4_K_M, Q8_0 vs Q8_K_XL, and advanced techniques including CPU offloading and multi-GPU layer splitting are covered below.',
-      metaDescription: 'Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model with 1–3% quality loss. See how Q4_K_S, Q4_0, Q5_K_M and Q8_0 compare by VRAM.',
+      intro: '**Choose quantization by VRAM: 6–8 GB → Q4_K_M (~4.5 GB for 7B, a small quality loss), 16 GB → Q5_K_M, 24+ GB → Q8_0.** Head-to-head comparisons of Q4_0 vs Q4_K_M, Q8_0 vs Q8_K_XL, and advanced techniques including CPU offloading and multi-GPU layer splitting are covered below.',
+      metaDescription: 'Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_0, Q5_K_M and Q8_0 compare by VRAM needs.',
       heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-en.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-12',
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Quantization converts 16-bit model weights to 4-bit or 8-bit, reducing RAM by 50-75%.',
             '**Q4_K_M** is the standard recommended level -- best balance of quality and RAM for consumer hardware.',
             'A 7B model at FP16 = ~14 GB RAM. At Q4_K_M = ~4.5 GB. At Q8_0 = ~7 GB.',
-            'Quality loss at Q4_K_M is 1-3% on MMLU benchmarks compared to FP16 -- imperceptible in most practical tasks.',
+            'Quality loss at Q4_K_M is roughly 1-3% compared to FP16 (rule of thumb) -- imperceptible in most practical tasks.',
             'GGUF is the file format that stores quantized models for llama.cpp, Ollama, and LM Studio.',
           ],
         },
@@ -289,11 +289,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'quality-loss',
           title: 'How Much Quality Do You Actually Lose with Quantization?',
           content: [
-            '**Q4_K_M loses 1-3% on MMLU benchmarks vs FP16 -- imperceptible in most practical tasks. Q3_K_S loses 5-10% and is noticeable on math and reasoning.** Quality loss from quantization is measured by comparing benchmark scores between full-precision and quantized versions. These ranges are approximate rules of thumb, not a sourced benchmark; results vary by model and task, and PromptQuorum has not measured them:',
+            '**Q4_K_M loses roughly 1-3% vs FP16 -- imperceptible in most practical tasks. Q3_K_S loses 5-10% and is noticeable on math and reasoning.** Quality loss from quantization is measured by comparing benchmark scores between full-precision and quantized versions. These ranges are approximate rules of thumb, not a sourced benchmark; results vary by model and task, and PromptQuorum has not measured them:',
             'Quantization reduces memory usage but can degrade output quality. Well-engineered prompts compensate: techniques like few-shot examples and explicit output constraints help quantized models maintain accuracy. See [prompt engineering techniques](https://www.promptquorum.com/prompt-engineering) for methods that work at any quantization level.',
           ],
           items: [
-            '**Q4_K_M vs FP16**: 1-3% degradation on MMLU. In practical tasks, this difference is imperceptible.',
+            '**Q4_K_M vs FP16**: roughly 1-3% degradation. In practical tasks, this difference is imperceptible.',
             '**Q3_K_S vs FP16**: 5-10% degradation. Noticeable on complex reasoning and math tasks. A model that correctly solves a math problem at FP16 may fail at Q3_K_S.',
             '**Q2_K vs FP16**: 15-25% degradation. Significant quality loss across all task types. Only use when RAM constraint is absolute.',
             '**Q8_0 vs FP16**: under 0.5% degradation -- essentially identical for all practical purposes.',
@@ -422,8 +422,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'How Does LLM Quantization Apply Across Different Regions?',
           items: [
             '**EU (GDPR, Article 44)** -- Cross-border AI data transfers require adequacy decisions or Standard Contractual Clauses. Q4_K_M quantization enables 7B models to run on 8 GB edge devices, eliminating third-party cloud API calls entirely.',
-            '**Japan (METI AI Governance Guidelines 2024)** -- Japan\'s Ministry of Economy, Trade and Industry requires AI governance documentation for enterprise deployments. Quantized models on domestic infrastructure satisfy METI\'s "controllability" requirements -- the model weights stay on-premises. Q4_K_M quantization makes 13B-32B models feasible on 16-32 GB corporate servers without GPU clusters. Qwen3 and Llama 3 are the most-deployed families in Japanese enterprise settings.',
-            '**China (CAC Generative AI Regulations 2023)** -- China\'s Cyberspace Administration requires security assessments for publicly deployed AI and data localization for user data. Quantized Chinese-native models (Qwen3, Baichuan2, Yi) run entirely on domestic hardware, satisfying CAC localization requirements. Q4_K_M and Q5_K_M quantization reduce hardware costs by 60-70% versus FP16, making on-premises CAC compliance economically viable for mid-sized enterprises.',
+            '**Japan** -- Running quantized models on your own domestic servers keeps model weights and prompts on-premises, which can support AI governance work such as that described in METI\'s guidelines; it does not by itself satisfy any requirement. Q4_K_M makes 13B-class models feasible on 16 GB-class servers.',
+            '**China** -- China\'s 2023 Generative AI Measures can impose filing or security-assessment duties on public-facing services; whether they apply to you is a question for your legal adviser. Quantized models such as Qwen3 can run on domestic hardware, but that does not by itself establish compliance.',
           ],
         },
         commonMistakes: {
@@ -886,14 +886,14 @@ schema: {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4_K_M es la cuantización estándar para LLMs locales: un modelo de 7B ocupa unos 4,5 GB en lugar de ~14 GB en FP16, con un 1–3% de pérdida de calidad en MMLU.' },
+            { type: 'one-sentence', text: 'Q4_K_M es la cuantización estándar para LLMs locales: un modelo de 7B ocupa unos 4,5 GB en lugar de ~14 GB en FP16, con una pérdida de calidad de aproximadamente 1–3%.' },
             { type: 'plain-terms', text: 'La cuantización reduce el tamaño de un modelo de IA guardando sus números con menos detalle. Q4_K_M es el nivel que casi todo el mundo debería elegir: el modelo cabe en hardware normal y la diferencia de calidad apenas se nota en el día a día. Si le sobra VRAM, entran en juego Q5_K_M o Q8_0.' },
           ],
           items: [
             'La cuantización convierte los pesos del modelo de 16 bits a 4 u 8 bits, reduciendo la RAM entre un 50–75%.',
             '**Q4_K_M** es el nivel estándar recomendado — mejor equilibrio entre calidad y RAM para hardware de consumo.',
             'Un modelo 7B en FP16 = ~14 GB de RAM. En Q4_K_M = ~4,5 GB. En Q8_0 = ~7 GB.',
-            'La pérdida de calidad en Q4_K_M es del 1–3% en benchmarks MMLU frente a FP16 — imperceptible en la mayoría de tareas prácticas.',
+            'La pérdida de calidad en Q4_K_M es de aproximadamente 1–3% frente a FP16 (regla orientativa) — imperceptible en la mayoría de tareas prácticas.',
             'GGUF es el formato de archivo que almacena modelos cuantizados para llama.cpp, Ollama y LM Studio.',
           ],
         },
@@ -1049,11 +1049,11 @@ schema: {
           id: 'quality-loss',
           title: '¿Cuánta calidad se pierde realmente con la cuantización?',
           content: [
-            '**Q4_K_M pierde un 1–3% en benchmarks MMLU frente a FP16 — imperceptible en la mayoría de tareas prácticas. Q3_K_S pierde un 5–10% y es notorio en matemáticas y razonamiento.** La pérdida de calidad por cuantización se mide comparando puntuaciones de benchmarks entre versiones de precisión completa y cuantizadas. Estos rangos son reglas orientativas, no un benchmark con fuente; varían según el modelo y la tarea, y PromptQuorum no los ha medido:',
+            '**Q4_K_M pierde aproximadamente un 1–3% frente a FP16 — imperceptible en la mayoría de tareas prácticas. Q3_K_S pierde un 5–10% y es notorio en matemáticas y razonamiento.** La pérdida de calidad por cuantización se mide comparando puntuaciones de benchmarks entre versiones de precisión completa y cuantizadas. Estos rangos son reglas orientativas, no un benchmark con fuente; varían según el modelo y la tarea, y PromptQuorum no los ha medido:',
             'La cuantización reduce el uso de memoria pero puede degradar la calidad de las respuestas. Los prompts bien diseñados compensan esto: técnicas como ejemplos few-shot y restricciones de salida explícitas ayudan a los modelos cuantizados a mantener la precisión. Consulta las [técnicas de prompt engineering](https://www.promptquorum.com/prompt-engineering) para métodos que funcionan a cualquier nivel de cuantización.',
           ],
           items: [
-            '**Q4_K_M vs FP16**: degradación del 1–3% en MMLU. En tareas prácticas, esta diferencia es imperceptible.',
+            '**Q4_K_M vs FP16**: degradación aproximada del 1–3%. En tareas prácticas, esta diferencia es imperceptible.',
             '**Q3_K_S vs FP16**: degradación del 5–10%. Notoria en razonamiento complejo y tareas matemáticas. Un modelo que resuelve correctamente un problema matemático en FP16 puede fallar en Q3_K_S.',
             '**Q2_K vs FP16**: degradación del 15–25%. Pérdida de calidad significativa en todos los tipos de tareas. Usar solo cuando la restricción de RAM es absoluta.',
             '**Q8_0 vs FP16**: menos del 0,5% de degradación — esencialmente idéntico para todos los propósitos prácticos.',
@@ -1178,8 +1178,8 @@ schema: {
           title: 'Cuantización de LLM: contexto regional',
           items: [
             '**UE (RGPD, Artículo 44)** — Las transferencias transfronterizas de datos de IA requieren decisiones de adecuación o Cláusulas Contractuales Estándar. La cuantización Q4_K_M permite que modelos 7B se ejecuten en dispositivos edge de 8 GB, eliminando por completo las llamadas a APIs de nube de terceros.',
-            '**Japón (Directrices de Gobernanza de IA de METI 2024)** — El Ministerio de Economía, Comercio e Industria de Japón requiere documentación de gobernanza de IA para despliegues empresariales. Los modelos cuantizados en infraestructura doméstica satisfacen los requisitos de "controlabilidad" de METI — los pesos del modelo permanecen en las instalaciones. La cuantización Q4_K_M hace viables modelos de 13B-32B en servidores corporativos de 16-32 GB sin clústeres de GPU. Qwen3 y Llama 3 son las familias más desplegadas en entornos empresariales japoneses.',
-            '**China (Regulaciones de IA Generativa del CAC 2023)** — La Administración del Ciberespacio de China requiere evaluaciones de seguridad para la IA desplegada públicamente y localización de datos para datos de usuarios. Los modelos chinos nativos cuantizados (Qwen3, Baichuan2, Yi) se ejecutan completamente en hardware doméstico, satisfaciendo los requisitos de localización del CAC. La cuantización Q4_K_M y Q5_K_M reduce los costos de hardware en un 60-70% frente a FP16, haciendo económicamente viable el cumplimiento del CAC en instalaciones propias para empresas medianas.',
+            '**Japón** — Ejecutar modelos cuantizados en servidores propios mantiene los pesos y los prompts en las instalaciones, lo que puede apoyar el trabajo de gobernanza de IA descrito en las directrices de METI; por sí solo no cumple ningún requisito. Q4_K_M hace viables modelos de clase 13B en servidores de 16 GB.',
+            '**China** — Las Medidas de IA Generativa de 2023 pueden imponer obligaciones de registro o evaluación de seguridad a los servicios abiertos al público; si se aplican a tu caso, consúltalo con un asesor legal. Modelos cuantizados como Qwen3 pueden ejecutarse en hardware local, pero eso por sí solo no garantiza el cumplimiento.',
           ],
         },
         commonMistakes: {
@@ -1585,14 +1585,14 @@ schema: {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: '‏Q4_K_M هو الكمّ الافتراضي للنماذج المحلية: يشغل نموذج بحجم 7B نحو 4.5 غيغابايت بدل نحو 14 غيغابايت عند FP16، بخسارة جودة تتراوح بين 1% و3% على MMLU.' },
+            { type: 'one-sentence', text: '‏Q4_K_M هو الكمّ الافتراضي للنماذج المحلية: يشغل نموذج بحجم 7B نحو 4.5 غيغابايت بدل نحو 14 غيغابايت عند FP16، بخسارة جودة تقريبية بين 1% و3%.' },
             { type: 'plain-terms', text: 'الكمّ يصغّر حجم النموذج بتخزين الأرقام داخله بدقة أقل. وQ4_K_M هو المستوى الذي ينبغي لأغلب الناس اختياره: يتّسع النموذج على عتاد عادي ولا يكاد فارق الجودة يُلاحَظ في الاستخدام اليومي. وإن توفّرت ذاكرة VRAM إضافية فيمكن التفكير في Q5_K_M أو Q8_0.' },
           ],
           items: [
             'يحوّل التكميم أوزان النموذج من 16 بت إلى 4 أو 8 بت، مقلِّصاً RAM بنسبة 50–75%.',
             '**Q4_K_M** هو المستوى القياسي الموصى به — أفضل توازن بين الجودة وRAM للعتاد الاستهلاكي.',
             'نموذج 7B بصيغة FP16 = ~14 GB من RAM. بصيغة Q4_K_M = ~4.5 GB. بصيغة Q8_0 = ~7 GB.',
-            'فقدان الجودة في Q4_K_M يبلغ 1–3% في اختبارات MMLU مقابل FP16 — غير محسوس في معظم المهام العملية.',
+            'فقدان الجودة في Q4_K_M يبلغ تقريبًا 1–3% مقابل FP16 (قاعدة تقريبية) — غير محسوس في معظم المهام العملية.',
             'GGUF هي صيغة الملف التي تخزّن النماذج المكمَّمة لـ llama.cpp وOllama وLM Studio.',
           ],
         },
@@ -1748,11 +1748,11 @@ schema: {
           id: 'quality-loss',
           title: 'كم من الجودة يُفقَد فعلاً مع التكميم؟',
           content: [
-            '**تفقد Q4_K_M 1–3% في اختبارات MMLU مقابل FP16 — غير محسوس في معظم المهام العملية. تفقد Q3_K_S 5–10% وهو ملحوظ في الرياضيات والاستدلال.** يُقاس فقدان الجودة بالتكميم بمقارنة نتائج المعايير بين نسخ الدقة الكاملة والمكمَّمة. هذه النطاقات قواعد تقريبية وليست معيار قياس موثّقاً بمصدر؛ تختلف حسب النموذج والمهمة، ولم تقسها PromptQuorum:',
+            '**تفقد Q4_K_M تقريبًا 1–3% مقابل FP16 — غير محسوس في معظم المهام العملية. تفقد Q3_K_S 5–10% وهو ملحوظ في الرياضيات والاستدلال.** يُقاس فقدان الجودة بالتكميم بمقارنة نتائج المعايير بين نسخ الدقة الكاملة والمكمَّمة. هذه النطاقات قواعد تقريبية وليست معيار قياس موثّقاً بمصدر؛ تختلف حسب النموذج والمهمة، ولم تقسها PromptQuorum:',
             'يقلّص التكميم استخدام الذاكرة لكنه قد يدهور جودة الردود. تعوّض الموجّهات المصممة جيداً ذلك: تقنيات مثل الأمثلة قليلة اللقطات وقيود المخرجات الصريحة تساعد النماذج المكمَّمة على الحفاظ على الدقة. راجع [تقنيات هندسة الموجّهات](https://www.promptquorum.com/ar/prompt-engineering) للطرق التي تعمل عند أي مستوى تكميم.',
           ],
           items: [
-            '**Q4_K_M مقابل FP16**: تدهور 1–3% في MMLU. في المهام العملية، هذا الفرق غير محسوس.',
+            '**Q4_K_M مقابل FP16**: تدهور تقريبي 1–3%. في المهام العملية، هذا الفرق غير محسوس.',
             '**Q3_K_S مقابل FP16**: تدهور 5–10%. ملحوظ في الاستدلال المعقد والمهام الرياضية. نموذج يحل مسألة رياضية بشكل صحيح في FP16 قد يفشل في Q3_K_S.',
             '**Q2_K مقابل FP16**: تدهور 15–25%. فقدان جودة كبير في جميع أنواع المهام. استخدم فقط عندما يكون قيد RAM مطلقاً.',
             '**Q8_0 مقابل FP16**: تدهور أقل من 0.5% — مطابق أساساً لجميع الأغراض العملية.',
@@ -1877,8 +1877,8 @@ schema: {
           title: 'تكميم LLM: السياق الإقليمي',
           items: [
             '**الاتحاد الأوروبي (GDPR، المادة 44)** — تتطلب عمليات نقل بيانات الذكاء الاصطناعي عبر الحدود قرارات كفاية أو بنوداً تعاقدية قياسية. يتيح تكميم Q4_K_M تشغيل نماذج 7B على أجهزة طرفية بسعة 8 GB، ملغياً تماماً استدعاءات واجهات السحابة من أطراف ثالثة.',
-            '**اليابان (إرشادات حوكمة الذكاء الاصطناعي من METI 2024)** — تتطلب وزارة الاقتصاد والتجارة والصناعة اليابانية توثيق حوكمة الذكاء الاصطناعي لعمليات النشر المؤسسية. النماذج المكمَّمة على بنية تحتية محلية تلبّي متطلبات "القابلية للتحكم" من METI — تبقى أوزان النموذج في الموقع. يجعل تكميم Q4_K_M نماذج 13B-32B قابلة للتطبيق على خوادم الشركات بسعة 16-32 GB دون عناقيد GPU. Qwen3 وLlama 3 هما العائلتان الأكثر نشراً في البيئات المؤسسية اليابانية.',
-            '**الصين (لوائح الذكاء الاصطناعي التوليدي من CAC 2023)** — تتطلب إدارة الفضاء السيبراني الصينية تقييمات أمان للذكاء الاصطناعي المنشور علناً وتوطين البيانات لبيانات المستخدمين. النماذج الصينية الأصلية المكمَّمة (Qwen3، Baichuan2، Yi) تعمل بالكامل على عتاد محلي، ملبيةً متطلبات التوطين من CAC. يقلّص تكميم Q4_K_M وQ5_K_M تكاليف العتاد بنسبة 60-70% مقابل FP16، مما يجعل الامتثال لـ CAC في الموقع قابلاً للتطبيق اقتصادياً للشركات المتوسطة.',
+            '**اليابان** — تشغيل النماذج المكمَّمة على خوادمك الخاصة يُبقي الأوزان والمدخلات في الموقع، وقد يدعم أعمال حوكمة الذكاء الاصطناعي الواردة في إرشادات METI، لكنه لا يفي وحده بأي متطلب. يجعل تكميم Q4_K_M نماذج فئة 13B ممكنة على خوادم بسعة 16 GB.',
+            '**الصين** — قد تفرض تدابير الذكاء الاصطناعي التوليدي لعام 2023 التزامات تسجيل أو تقييم أمني على الخدمات الموجهة للعموم؛ ومدى انطباقها عليك مسألة لمستشارك القانوني. يمكن تشغيل نماذج مكمَّمة مثل Qwen3 على عتاد محلي، لكن ذلك لا يثبت الامتثال بحد ذاته.',
           ],
         },
         commonMistakes: {
@@ -2476,7 +2476,7 @@ schema: {
             'A quantização converte os pesos do modelo de 16 bits para 4 ou 8 bits, reduzindo a RAM em 50–75%.',
             '**Q4_K_M** é o nível padrão recomendado — melhor equilíbrio entre qualidade e RAM para hardware de consumo.',
             'Um modelo 7B em FP16 = ~14 GB de RAM. Em Q4_K_M = ~4,5 GB. Em Q8_0 = ~7 GB.',
-            'A perda de qualidade no Q4_K_M é de 1–3% nos benchmarks MMLU em comparação com FP16 — imperceptível na maioria das tarefas práticas.',
+            'A perda de qualidade no Q4_K_M é de aproximadamente 1–3% em comparação com FP16 (regra aproximada) — imperceptível na maioria das tarefas práticas.',
             'GGUF é o formato de arquivo que armazena modelos quantizados para llama.cpp, Ollama e LM Studio.',
           ],
         },
@@ -2627,11 +2627,11 @@ schema: {
           id: 'quality-loss',
           title: 'Quanta qualidade você realmente perde com a quantização?',
           content: [
-            '**Q4_K_M perde 1–3% nos benchmarks MMLU vs FP16 — imperceptível na maioria das tarefas práticas. Q3_K_S perde 5–10% e é perceptível em matemática e raciocínio.** A perda de qualidade da quantização é medida comparando pontuações de benchmarks entre versões de precisão total e quantizadas. Essas faixas são regras aproximadas, não um benchmark com fonte; variam conforme o modelo e a tarefa, e a PromptQuorum não as mediu:',
+            '**Q4_K_M perde aproximadamente 1–3% vs FP16 — imperceptível na maioria das tarefas práticas. Q3_K_S perde 5–10% e é perceptível em matemática e raciocínio.** A perda de qualidade da quantização é medida comparando pontuações de benchmarks entre versões de precisão total e quantizadas. Essas faixas são regras aproximadas, não um benchmark com fonte; variam conforme o modelo e a tarefa, e a PromptQuorum não as mediu:',
             'A quantização reduz o uso de memória, mas pode degradar a qualidade das respostas. Prompts bem elaborados compensam isso: técnicas como exemplos few-shot e restrições explícitas de saída ajudam os modelos quantizados a manter a precisão. Veja [técnicas de prompt engineering](https://www.promptquorum.com/prompt-engineering) para métodos que funcionam em qualquer nível de quantização.',
           ],
           items: [
-            '**Q4_K_M vs FP16**: Degradação de 1–3% no MMLU. Em tarefas práticas, essa diferença é imperceptível.',
+            '**Q4_K_M vs FP16**: Degradação aproximada de 1–3%. Em tarefas práticas, essa diferença é imperceptível.',
             '**Q3_K_S vs FP16**: Degradação de 5–10%. Perceptível em raciocínio complexo e matemática.',
             '**Q2_K vs FP16**: Degradação de 15–25%. Perda de qualidade significativa em todos os tipos de tarefas. Use apenas quando a restrição de RAM for absoluta.',
             '**Q8_0 vs FP16**: Menos de 0,5% de degradação — essencialmente idêntico para todos os fins práticos.',
@@ -2759,8 +2759,8 @@ schema: {
           items: [
             '**Brasil (LGPD / ANPD)** — A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e as diretrizes da ANPD exigem tratamento de dados pessoais sensíveis com controles adequados. A quantização Q4_K_M permite que modelos 7B sejam executados em dispositivos de borda de 8 GB, eliminando chamadas à API de nuvem de terceiros. A inferência local on-premises evita o envio de dados a processadores externos, mas a conformidade com a LGPD depende da configuração como um todo.',
             '**UE (GDPR, Artigo 44)** — Transferências internacionais de dados de IA exigem decisões de adequação ou Cláusulas Contratuais Padrão. A quantização Q4_K_M permite que modelos 7B sejam executados em dispositivos de borda de 8 GB, eliminando chamadas à API de nuvem.',
-            '**Japão (Diretrizes de Governança de IA do METI 2024)** — O Ministério da Economia, Comércio e Indústria do Japão exige documentação de governança de IA para deploys empresariais. Modelos quantizados em infraestrutura doméstica atendem aos requisitos de "controlabilidade" do METI — os pesos do modelo permanecem on-premises. A quantização Q4_K_M viabiliza modelos de 13B-32B em servidores corporativos de 16-32 GB sem clusters de GPU. Qwen3 e Llama 3 são as famílias mais utilizadas em ambientes corporativos japoneses.',
-            '**China (Regulamentos de IA Generativa CAC 2023)** — A quantização Q4_K_M e Q5_K_M reduz os custos de hardware em 60–70% versus FP16, tornando a conformidade on-premises com a CAC economicamente viável para médias empresas.',
+            '**Japão** — Rodar modelos quantizados em servidores próprios mantém os pesos e os prompts on-premises, o que pode apoiar o trabalho de governança de IA descrito nas diretrizes do METI; por si só não atende a nenhum requisito. O Q4_K_M viabiliza modelos da classe 13B em servidores de 16 GB.',
+            '**China** — As Medidas de IA Generativa de 2023 podem impor obrigações de registro ou avaliação de segurança a serviços voltados ao público; se elas se aplicam a você é uma questão para seu assessor jurídico. Modelos quantizados como o Qwen3 podem rodar em hardware local, mas isso por si só não comprova conformidade.',
           ],
         },
         commonMistakes: {
@@ -2889,7 +2889,7 @@ schema: {
       title: 'LLM-Quantisierung erklärt: Q4_K_M vs Q4_0 vs Q8_0 (2026)',
       seoTitle: 'LLM-Quantisierung: Q4_K_M, Q8_0 und Q4_0 erklärt',
       intro: 'Vollständiger Leitfaden zur Wahl der richtigen LLM-Quantisierung für Ihre Hardware: Q4_K_M für 6–8 GB VRAM, Q5_K_M für 16 GB, Q8_0 für 24+ GB. Umfasst GGUF-Format erklärt, Qualitätsverlust-Aufschlüsselung nach Quantisierungsstufe und erweiterte Techniken (CPU-Offloading und Multi-GPU-Layer-Splitting). Erfahren Sie, wie Sie Llama 3.3 70B auf RTX 4090 via Offloading, 2× RTX 4090 via Layer Splitting oder Mac Studio mit M5 Ultra nativ ausführen. Der Leitfaden enthält jetzt Direktvergleiche von Q4_0 vs Q4_K_M, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M und Q8_0 vs Q8_K_XL. Aktualisiert im August 2026.',
-      metaDescription: 'LLM-Quantisierung einfach erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell bei 1–3% Qualitätsverlust. Vergleich mit Q4_K_S, Q5_K_M und Q8_0 nach VRAM.',
+      metaDescription: 'LLM-Quantisierung einfach erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell. Der Qualitäts-Kompromiss und der Vergleich mit Q4_K_S, Q5_K_M und Q8_0 nach VRAM.',
       heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-de.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-12',
@@ -2933,14 +2933,14 @@ schema: {
 
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4_K_M ist die Standardquantisierung für lokale LLMs: ein 7B-Modell belegt damit rund 4,5 GB statt ~14 GB bei FP16, bei 1–3% Qualitätsverlust auf MMLU.' },
+            { type: 'one-sentence', text: 'Q4_K_M ist die Standardquantisierung für lokale LLMs: ein 7B-Modell belegt damit rund 4,5 GB statt ~14 GB bei FP16, bei grob 1–3% Qualitätsverlust.' },
             { type: 'plain-terms', text: 'Quantisierung schrumpft ein KI-Modell, indem die Zahlen darin gröber gespeichert werden. Q4_K_M ist die Stufe, die fast alle nehmen sollten: das Modell passt auf normale Hardware und der Qualitätsunterschied ist im Alltag kaum zu merken. Ist mehr VRAM frei, kommen Q5_K_M oder Q8_0 infrage.' },
           ],
           items: [
             'Quantisierung konvertiert 16-Bit-Modellgewichte zu 4-Bit oder 8-Bit und reduziert RAM um 50-75%.',
             '**Q4_K_M** ist die Standard-Quantisierungsstufe -- beste Balance zwischen Qualität und RAM für Consumer-Hardware.',
             'Ein 7B-Modell bei FP16 = ~14 GB RAM. Bei Q4_K_M = ~4,5 GB. Bei Q8_0 = ~7 GB.',
-            'Qualitätsverlust bei Q4_K_M liegt bei 1-3% auf MMLU-Benchmarks gegenüber FP16 -- in praktischen Aufgaben kaum wahrnehmbar.',
+            'Qualitätsverlust bei Q4_K_M liegt grob bei 1-3% gegenüber FP16 (Faustregel) -- in praktischen Aufgaben kaum wahrnehmbar.',
             'GGUF ist das Dateiformat, das quantisierte Modelle für llama.cpp, Ollama und LM Studio speichert.',
           ],
         },
@@ -3100,7 +3100,7 @@ schema: {
             'Quantisierung reduziert den Speicherverbrauch, kann aber die Ausgabequalität verschlechtern. Gut konstruierte Prompts gleichen dies aus: Techniken wie Few-Shot-Beispiele und explizite Output-Einschränkungen helfen quantisierten Modellen, ihre Genauigkeit zu halten. Unter [Prompt-Engineering-Techniken](https://www.promptquorum.com/prompt-engineering) finden Sie Methoden, die bei jedem Quantisierungsniveau funktionieren.',
           ],
           items: [
-            '**Q4_K_M vs. FP16**: 1-3% Abbau bei MMLU. Bei praktischen Aufgaben ist dieser Unterschied kaum wahrnehmbar.',
+            '**Q4_K_M vs. FP16**: grob 1-3% Abbau. Bei praktischen Aufgaben ist dieser Unterschied kaum wahrnehmbar.',
             '**Q3_K_S vs. FP16**: 5-10% Abbau. Merklich bei komplexem Reasoning und Mathe-Aufgaben. Ein Modell, das eine Mathe-Aufgabe bei FP16 löst, kann bei Q3_K_S fehlschlagen.',
             '**Q2_K vs. FP16**: 15-25% Abbau. Signifikanter Qualitätsverlust bei allen Aufgabentypen. Nur verwenden, wenn RAM-Beschränkung absolut ist.',
             '**Q8_0 vs. FP16**: unter 0,5% Abbau -- praktisch identisch für alle praktischen Zwecke.',
@@ -3217,8 +3217,8 @@ schema: {
           content: 'Quantisierungsüberlegungen variieren nach Jurisdiktion aufgrund von regulatorischen, Souveränitäts- und Compliance-Anforderungen:',
           items: [
             '**EU/DSGVO** -- Organisationen, die in der EU tätig sind, bevorzugen das lokale Ausführen quantisierter Modelle, um Grenzüberschreitung von Daten unter DSGVO Artikel 5 und 44 zu vermeiden. Quantisierung ermöglicht es 7B-Modellen, auf Edge-Geräten mit 6 GB RAM zu laufen und unterstützt DSGVO-Prinzipien zur "Datensparsamkeit". Keine Cloud-APIs für Inference nötig. Ob ein Einsatz DSGVO-konform ist oder die Anforderungen des BSI-Grundschutz erfüllt, hängt vom gesamten Aufbau ab, nicht von der Quantisierungsstufe.',
-            '**Japan/METI** -- Japans Ministerium für Wirtschaft, Handel und Industrie (METI) fördert einheimische KI-Souveränität. Quantisierte Qwen3- und Llama-Modelle laufen auf japanischer Unternehmensinfrastruktur ohne Drittanbieter-Verarbeitung. Q4_K_M-Quantisierung macht 13B+ Modelle auf 16-GB-Unternehmensservern machbar. Japanische Behörden bevorzugen lokale Inference für sensible Anwendungen.',
-            '**China** -- Lokale Betriebsfähigkeit ist für die meisten KI-Anwendungen rechtlich erforderlich unter CAC-Regulierungen. Quantisierung unterstützt das Ausführen großer China-nativer Modelle (Qwen3, Baichuan) auf inländischer Hardware mit niedrigeren Infrastrukturkosten. Q4_K_M- und Q5_K_M-Quantisierung ermöglichen lokale On-Premises-Compliance.',
+            '**Japan** -- Wer quantisierte Modelle auf eigenen Servern betreibt, behält Gewichte und Prompts vor Ort. Das kann die KI-Governance unterstützen, wie sie in den METI-Leitlinien beschrieben ist, erfüllt aber für sich keine Anforderung. Q4_K_M macht Modelle der 13B-Klasse auf 16-GB-Servern machbar.',
+            '**China** -- Chinas Maßnahmen für generative KI von 2023 können öffentlich angebotenen Diensten Melde- oder Sicherheitsbewertungspflichten auferlegen; ob sie im Einzelfall gelten, ist mit einer Rechtsberatung zu klären. Quantisierte Modelle wie Qwen3 laufen auf inländischer Hardware, das allein belegt aber keine Compliance.',
           ],
         },
         commonMistakes: {
@@ -3329,7 +3329,7 @@ schema: {
             },
             {
               q: 'Ist Quantisierung für den deutschen Mittelstand geeignet?',
-              a: 'Ja. Kleine und mittlere Unternehmen (KMU) in Deutschland, Österreich und der Schweiz können quantisierte Modelle auf lokalen Servern ausführen, um Abhängigkeit von Cloud-Anbietern zu verringern und Compliance-Anforderungen zu erfüllen. Q4_K_M-Quantisierung ermöglicht 7B- und 13B-Modelle auf Standard-Unternehmenshardware (16 GB RAM). Dies ist besonders vorteilhaft für Branchen wie Recht, Beratung, Finanzdienstleistungen und Fertigung, in denen Datensicherheit und lokale Speicherung kritisch sind.',
+              a: 'Ja. Kleine und mittlere Unternehmen (KMU) in Deutschland, Österreich und der Schweiz können quantisierte Modelle auf lokalen Servern ausführen, um Abhängigkeit von Cloud-Anbietern zu verringern und die Umsetzung von Compliance-Anforderungen zu unterstützen. Q4_K_M-Quantisierung ermöglicht 7B- und 13B-Modelle auf Standard-Unternehmenshardware (16 GB RAM). Dies ist besonders vorteilhaft für Branchen wie Recht, Beratung, Finanzdienstleistungen und Fertigung, in denen Datensicherheit und lokale Speicherung kritisch sind.',
             },
             {
               q: 'Kann ich Llama 3.3 70B auf einer einzelnen RTX 4090 ausführen?',
@@ -3557,7 +3557,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Ist Quantisierung für den deutschen Mittelstand geeignet?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja. KMU können quantisierte Modelle lokal ausführen, um Abhängigkeit von Cloud-Anbietern zu verringern und Compliance-Anforderungen zu erfüllen.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja. KMU können quantisierte Modelle lokal ausführen, um Abhängigkeit von Cloud-Anbietern zu verringern und die Umsetzung von Compliance-Anforderungen zu unterstützen.' },
           },
           {
             '@type': 'Question',
@@ -3621,7 +3621,7 @@ schema: {
       title: 'Quantification LLM expliquée : Q4_K_M vs Q4_0 vs Q8_0 (2026)',
       seoTitle: 'Q4_K_M : signification, taille et comparaison avec Q8_0',
       intro: 'Guide complet de la quantification LLM (Q4_K_M, Q5_K_M, Q8_0, GGUF) et des techniques avancées de réduction VRAM : offloading CPU et layer splitting multi-GPU. Ce guide inclut désormais des comparatifs directs Q4_0 vs Q4_K_M, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M et Q8_0 vs Q8_K_XL. Apprenez à exécuter Llama 3.3 70B sur RTX 4090 via offloading, 2× RTX 4090 via layer splitting ou Mac Studio avec M5 Ultra nativement. La combinaison de ces techniques permet une inférence locale à l\'échelle entreprise. Mis à jour en août 2026.',
-      metaDescription: 'Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B, 1 à 3 % de perte de qualité. Comparatif Q4_K_S, Q5_K_M et Q8_0 selon la VRAM.',
+      metaDescription: 'Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B. Compromis de qualité et comparatif avec Q4_K_S, Q5_K_M et Q8_0 selon la VRAM.',
       heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-fr.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-12',
@@ -3667,14 +3667,14 @@ schema: {
 
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4_K_M est la quantification par défaut des LLM locaux : un modèle 7B occupe environ 4,5 Go au lieu de ~14 Go en FP16, pour 1–3% de perte de qualité sur MMLU.' },
+            { type: 'one-sentence', text: 'Q4_K_M est la quantification par défaut des LLM locaux : un modèle 7B occupe environ 4,5 Go au lieu de ~14 Go en FP16, pour environ 1–3% de perte de qualité.' },
             { type: 'plain-terms', text: 'La quantification réduit la taille d\'un modèle d\'IA en stockant ses nombres de façon plus grossière. Q4_K_M est le niveau que presque tout le monde devrait choisir : le modèle tient sur du matériel ordinaire et la différence de qualité se remarque à peine au quotidien. S\'il reste de la VRAM, Q5_K_M ou Q8_0 entrent en jeu.' },
           ],
           items: [
             'La quantification convertit les poids 16 bits en 4 bits ou 8 bits, réduisant la RAM de 50-75%.',
             '**Q4_K_M** est le niveau standard recommandé -- meilleur équilibre entre qualité et RAM pour le matériel grand public.',
             'Un modèle 7B en FP16 = ~14 GB RAM. En Q4_K_M = ~4.5 GB. En Q8_0 = ~7 GB.',
-            'La perte de qualité en Q4_K_M est de 1-3% sur les benchmarks MMLU par rapport à FP16 -- imperceptible dans la plupart des tâches pratiques.',
+            'La perte de qualité en Q4_K_M est d\'environ 1-3% par rapport à FP16 (ordre de grandeur) -- imperceptible dans la plupart des tâches pratiques.',
             'GGUF est le format de fichier qui stocke les modèles quantifiés pour llama.cpp, Ollama et LM Studio.',
           ],
         },
@@ -3834,7 +3834,7 @@ schema: {
             'La quantisation réduit l\'utilisation de la mémoire mais peut dégrader la qualité des sorties. Des prompts bien conçus compensent : les techniques comme les exemples few-shot et les contraintes de sortie explicites aident les modèles quantisés à maintenir leur précision. Consultez les [techniques de prompt engineering](https://www.promptquorum.com/prompt-engineering) pour des méthodes qui fonctionnent à tout niveau de quantisation.',
           ],
           items: [
-            '**Q4_K_M vs FP16** : dégradation de 1-3% sur MMLU. Dans les tâches pratiques, cette différence est imperceptible.',
+            '**Q4_K_M vs FP16** : dégradation d\'environ 1-3%. Dans les tâches pratiques, cette différence est imperceptible.',
             '**Q3_K_S vs FP16** : dégradation de 5-10%. Notable sur les tâches de raisonnement complexe et mathématiques. Un modèle qui résout correctement un problème mathématique en FP16 peut échouer en Q3_K_S.',
             '**Q2_K vs FP16** : dégradation de 15-25%. Perte de qualité significative pour tous les types de tâches. Utilisez uniquement si la contrainte de RAM est absolue.',
             '**Q8_0 vs FP16** : dégradation inférieure à 0.5% -- pratiquement identique pour tous les objectifs pratiques.',
@@ -3945,8 +3945,8 @@ schema: {
           content: 'Les considérations de quantification varient selon la juridiction en raison des cadres réglementaires, de souveraineté et de conformité :',
           items: [
             '**UE/RGPD** -- Les organisations opérant dans l\'UE préfèrent exécuter localement les modèles quantifiés pour éviter le transfert de données transfrontalier en vertu des articles 5 et 44 du RGPD. La quantification permet aux modèles 7B de s\'exécuter sur des appareils edge avec 6 GB de RAM, soutenant les principes RGPD de "minimisation des données". Pas besoin d\'API cloud pour l\'inférence.',
-            '**Japon/METI** -- Le Ministère japonais de l\'économie, du commerce et de l\'industrie (METI) promeut la souveraineté de l\'IA intérieure. Les modèles quantifiés Qwen3 et Llama s\'exécutent sur l\'infrastructure d\'entreprise japonaise sans traitement tiers. La quantification Q4_K_M rend les modèles 13B+ viables sur les serveurs d\'entreprise 16 GB.',
-            '**Chine** -- L\'exploitation locale est légalement requise pour la plupart des applications d\'IA en vertu de la réglementation CAC. La quantification soutient l\'exécution de grands modèles natifs chinois (Qwen3, Baichuan) sur du matériel national avec des coûts d\'infrastructure réduits. La quantification Q4_K_M et Q5_K_M permet la conformité on-premises locale.',
+            '**Japon** -- Exécuter des modèles quantifiés sur vos propres serveurs garde les poids et les prompts sur site, ce qui peut soutenir la gouvernance de l\'IA décrite dans les lignes directrices du METI, sans satisfaire à lui seul aucune exigence. Q4_K_M rend les modèles de classe 13B viables sur des serveurs de 16 Go.',
+            '**Chine** -- Les mesures chinoises de 2023 sur l\'IA générative peuvent imposer des obligations de déclaration ou d\'évaluation de sécurité aux services ouverts au public ; leur application à votre cas relève de votre conseil juridique. Des modèles quantifiés comme Qwen3 tournent sur du matériel local, ce qui ne prouve pas à lui seul la conformité.',
           ],
         },
         commonMistakes: {
@@ -4377,14 +4377,14 @@ schema: {
 
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4_K_Mはローカルモデルの標準的な量子化です。7BモデルがFP16の約14 GBに対して約4.5 GBに収まり、MMLUでの品質劣化は1〜3%にとどまります。' },
+            { type: 'one-sentence', text: 'Q4_K_Mはローカルモデルの標準的な量子化です。7BモデルがFP16の約14 GBに対して約4.5 GBに収まり、品質劣化はおおよそ1〜3%です（目安）。' },
             { type: 'plain-terms', text: '量子化とは、モデル内部の数値を粗く保存してサイズを小さくする仕組みです。Q4_K_Mはほとんどの人が選ぶべき水準で、普通のパソコンに収まり、日常的な用途では品質の違いをほとんど感じません。VRAMに余裕があればQ5_K_MやQ8_0も選択肢になります。' },
           ],
           items: [
             '量子化はモデルの重みを16ビットから4～8ビットに圧縮し、RAM使用量を50～75%削減する技術です。',
             '**Q4_K_M**は標準推奨レベル -- 品質とRAMのバランスが最適な一般的なユースケース向けです。',
             '7Bモデルの例：FP16 = 約14GB RAM、Q4_K_M = 約4.5GB、Q8_0 = 約7GB。',
-            'Q4_K_MでのMMLUベンチマーク品質低下は1～3% -- 実際の用途ではほぼ無視できるレベルです。',
+            'Q4_K_Mの品質低下はおおよそ1～3%（目安） -- 実際の用途ではほぼ無視できるレベルです。',
             'GGUFはllama.cpp、Ollama、LM Studioなどが量子化モデルを保存するための標準ファイル形式です。',
           ],
         },
@@ -4544,7 +4544,7 @@ schema: {
             '量子化はメモリ使用量を削減しますが、出力品質を低下させることがあります。適切に設計されたプロンプトがそれを補います：Few-Shot例や明示的な出力制約などのテクニックは、量子化モデルの精度維持に役立ちます。どの量子化レベルでも機能する手法については[プロンプトエンジニアリングテクニック](https://www.promptquorum.com/prompt-engineering)をご覧ください。',
           ],
           items: [
-            '**Q4_K_M対FP16**：MMLUで1～3%の低下。実際のタスクでは、この差はほぼ無視できます。',
+            '**Q4_K_M対FP16**：おおよそ1～3%の低下。実際のタスクでは、この差はほぼ無視できます。',
             '**Q3_K_S対FP16**：5～10%の低下。複雑な推論と数学タスクで顕著です。FP16で数学問題を正しく解くモデルがQ3_K_Sで失敗することもあります。',
             '**Q2_K対FP16**：15～25%の低下。すべてのタスクタイプで著しい品質低下。RAM制約が絶対的な場合のみ使用してください。',
             '**Q8_0対FP16**：0.5%未満の低下 -- 実際のすべての目的で本質的に同一です。',
@@ -4654,7 +4654,7 @@ schema: {
           title: 'ローカルLLM量子化の地域別コンテキスト',
           content: '量子化に関する考慮事項は、規制、主権、コンプライアンスフレームワークにより管轄権によって異なります：',
           items: [
-            '**日本 (METI)**：日本の経済産業省（METI）は国内AI主権を推進しています。量子化されたQwen3およびLlamaモデルは、第三者による処理なしに日本のエンタープライズインフラストラクチャで実行されます。Q4_K_M量子化により、16GBのコーポレートサーバーで13B以上のモデルが実行可能になります。METIのAIガバナンス2024フレームワークは、エンタープライズ展開向けにローカル推論を推奨しています。',
+            '**日本**：量子化モデルを自社サーバーで実行すると、重みとプロンプトを社内に保持でき、METIのガイドラインが示すAIガバナンスの取り組みに役立つ場合がありますが、それだけで要件を満たすわけではありません。Q4_K_Mなら16GB級のサーバーで13B級モデルを実行できます。',
             '**アジア太平洋地域**：東アジア全体（中国、台湾、韓国）では、データ主権と規制遵守のためにローカル推論が優先されています。VRAM効率とコスト削減のため、量子化は重要な実装パターンです。',
             '**グローバル**：コスト効率と推論速度のバランスを求める組織にとって、量子化は引き続き最良の選択肢です。',
           ],
@@ -5087,14 +5087,14 @@ schema: {
 
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4_K_M 是本地 LLM 的标准量化级别：7B 模型约占 4.5 GB，而 FP16 需要约 14 GB，在 MMLU 上的质量损失为 1–3%。' },
+            { type: 'one-sentence', text: 'Q4_K_M 是本地 LLM 的标准量化级别：7B 模型约占 4.5 GB，而 FP16 需要约 14 GB，质量损失大约为 1–3%（经验值）。' },
             { type: 'plain-terms', text: '量化就是把模型内部的数字存得更粗略，从而缩小体积。Q4_K_M 是绝大多数人应该选择的级别：模型能装进普通电脑，日常使用几乎察觉不到质量差别。如果显存有富余，可以考虑 Q5_K_M 或 Q8_0。' },
           ],
           items: [
             '量化将模型权重从32位压缩到4～8位，RAM使用量减少50～75%。',
             '**Q4_K_M**是标准推荐级别----质量与RAM的最佳平衡，适用于消费级硬件。',
             '7B模型示例：FP16 = 约14GB RAM、Q4_K_M = 约4.5GB、Q8_0 = 约7GB。',
-            'Q4_K_M的MMLU基准质量损失为1～3%，与FP16相比----在大多数实际任务中难以察觉。',
+            'Q4_K_M的质量损失大约为1～3%（经验值），与FP16相比----在大多数实际任务中难以察觉。',
             'GGUF是llama.cpp、Ollama和LM Studio用于存储量化模型的文件格式。',
           ],
         },
@@ -5254,7 +5254,7 @@ schema: {
             '量化减少了内存使用，但可能降低输出质量。设计良好的提示词可以弥补这一点：少样本示例和明确的输出约束等技术有助于量化模型保持精度。查看[Prompt工程技术](https://www.promptquorum.com/prompt-engineering)，了解适用于任何量化级别的方法。',
           ],
           items: [
-            '**Q4_K_M对FP16**：MMLU上1～3%的性能下降。在实际任务中，此差异难以察觉。',
+            '**Q4_K_M对FP16**：大约1～3%的性能下降。在实际任务中，此差异难以察觉。',
             '**Q3_K_S对FP16**：5～10%的性能下降。在复杂推理和数学任务中明显。在FP16上正确解决数学问题的模型在Q3_K_S上可能失败。',
             '**Q2_K对FP16**：15～25%的性能下降。在所有任务类型中质量损失显著。仅在RAM限制绝对时使用。',
             '**Q8_0对FP16**：性能下降不足0.5%----实际上对所有实际目的而言相同。',
@@ -5364,8 +5364,8 @@ schema: {
           title: '本地LLM量化的地域背景',
           content: '量化的考量因地区而异，涉及法规、主权和合规框架：',
           items: [
-            '**中国（数据安全法）**：中国2021年《数据安全法》要求大多数AI应用实现本地运行。量化支持在国内硬件上运行大型中文原生模型（Qwen3、百川），降低基础设施成本。Q4_K_M和Q5_K_M量化在8GB～16GB GPU上实现了符合《数据安全法》的合规部署。金融机构、医疗组织和政府部门使用量化模型来满足数据驻留要求。',
-            '**亚太地区（跨境数据）**：东南亚和亚太地区各国实施严格的数据驻留框架。量化降低了部署成本，使组织能够在国内服务器上合规地运行多语言模型。新加坡、印度尼西亚和泰国的金融和医疗组织优先采用本地量化模型以避免跨境数据传输。',
+            '**中国**：中国2023年《生成式人工智能服务管理暂行办法》可能对面向公众的服务提出备案或安全评估义务；是否适用请咨询法律顾问。Qwen3等量化模型可以在国内硬件上运行，但这本身并不证明合规。',
+            '**亚太地区（跨境数据）**：东南亚和亚太地区各国实施严格的数据驻留框架。量化降低了部署成本，使组织能够在国内服务器上运行多语言模型。新加坡、印度尼西亚和泰国的金融和医疗组织优先采用本地量化模型以避免跨境数据传输。',
             '**企业部署（金融/医疗/法律）**：银行、医院和律师事务所使用量化模型处理敏感数据。Q4_K_M和Q5_K_M量化使这些组织能够在本地服务器上部署LLM；是否符合GDPR、HIPAA和本地数据保护法取决于整体部署方式。成本和合规性是驱动力，量化通过减少硬件投资和消除云提供商数据处理依赖来解决两者。',
           ],
         },
@@ -6047,14 +6047,14 @@ schema: {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4_K_M은 로컬 LLM의 표준 양자화입니다. 7B 모델이 FP16의 약 14 GB 대신 약 4.5 GB를 차지하며, MMLU 기준 품질 손실은 1~3%입니다.' },
+            { type: 'one-sentence', text: 'Q4_K_M은 로컬 LLM의 표준 양자화입니다. 7B 모델이 FP16의 약 14 GB 대신 약 4.5 GB를 차지하며, 품질 손실은 대략 1~3%입니다.' },
             { type: 'plain-terms', text: '양자화는 모델 안의 숫자를 더 거칠게 저장해 크기를 줄이는 방식입니다. Q4_K_M은 거의 모든 사용자가 선택하면 되는 수준으로, 일반적인 하드웨어에 들어가고 일상적인 사용에서는 품질 차이를 거의 느끼기 어렵습니다. VRAM에 여유가 있다면 Q5_K_M이나 Q8_0을 고려할 수 있습니다.' },
           ],
           items: [
             '양자화는 16비트 모델 가중치를 4비트 또는 8비트로 변환하여 RAM을 50–75% 절약합니다.',
             '**Q4_K_M**은 표준 권장 수준으로, 소비자용 하드웨어에서 품질과 RAM의 최적 균형을 제공합니다.',
             'FP16 기준 7B 모델 = 약 14 GB RAM. Q4_K_M = 약 4.5 GB. Q8_0 = 약 7 GB.',
-            'Q4_K_M의 품질 손실은 FP16 대비 MMLU 벤치마크에서 1–3%로, 대부분의 실용적인 작업에서 체감하기 어렵습니다.',
+            'Q4_K_M의 품질 손실은 FP16 대비 대략 1–3%로, 대부분의 실용적인 작업에서 체감하기 어렵습니다.',
             'GGUF는 llama.cpp, Ollama, LM Studio를 위한 양자화 모델 파일 형식입니다.',
           ],
         },
@@ -6210,11 +6210,11 @@ schema: {
           id: 'quality-loss',
           title: '양자화로 실제로 품질이 얼마나 저하됩니까?',
           content: [
-            '**Q4_K_M은 FP16 대비 MMLU 벤치마크에서 1–3% 손실이 발생하며 대부분의 실용적 작업에서 차이를 체감하기 어렵습니다. Q3_K_S는 5–10% 손실로 수학 및 추론 작업에서 차이가 눈에 띕니다.** 양자화로 인한 품질 손실은 전체 정밀도와 양자화 버전의 벤치마크 점수를 비교하여 측정합니다. 아래 수치는 출처가 있는 벤치마크가 아닌 대략적인 기준이며, 모델과 작업에 따라 다르고 PromptQuorum이 측정한 값이 아닙니다.',
+            '**Q4_K_M은 FP16 대비 대략 1–3% 손실이 발생하며 대부분의 실용적 작업에서 차이를 체감하기 어렵습니다. Q3_K_S는 5–10% 손실로 수학 및 추론 작업에서 차이가 눈에 띕니다.** 양자화로 인한 품질 손실은 전체 정밀도와 양자화 버전의 벤치마크 점수를 비교하여 측정합니다. 아래 수치는 출처가 있는 벤치마크가 아닌 대략적인 기준이며, 모델과 작업에 따라 다르고 PromptQuorum이 측정한 값이 아닙니다.',
             '양자화는 메모리 사용량을 줄이지만 출력 품질이 저하될 수 있습니다. 잘 설계된 프롬프트로 보완이 가능합니다: 퓨샷 예시 및 명시적 출력 제약 조건 같은 기법은 양자화된 모델의 정확도 유지에 도움이 됩니다. 모든 양자화 수준에서 효과적인 방법은 [프롬프트 엔지니어링 기법](https://www.promptquorum.com/prompt-engineering)을 참고하십시오.',
           ],
           items: [
-            '**Q4_K_M vs FP16**: MMLU에서 1–3% 저하. 실용적 작업에서는 이 차이를 체감하기 어렵습니다.',
+            '**Q4_K_M vs FP16**: 대략 1–3% 저하. 실용적 작업에서는 이 차이를 체감하기 어렵습니다.',
             '**Q3_K_S vs FP16**: 5–10% 저하. 복잡한 추론 및 수학 작업에서 차이가 눈에 띕니다. FP16에서는 수학 문제를 정확히 푸는 모델이 Q3_K_S에서는 실패할 수 있습니다.',
             '**Q2_K vs FP16**: 15–25% 저하. 모든 작업 유형에서 품질 손실이 두드러집니다. RAM 제약이 절대적일 때만 사용하십시오.',
             '**Q8_0 vs FP16**: 0.5% 미만 저하 — 모든 실용적 목적에서 사실상 동일합니다.',
@@ -6339,8 +6339,8 @@ schema: {
           title: 'LLM 양자화: 지역별 맥락',
           items: [
             '**EU (GDPR, 제44조)** — 국경 간 AI 데이터 전송에는 적정성 결정 또는 표준 계약 조항이 필요합니다. Q4_K_M 양자화를 통해 7B 모델을 8 GB 엣지 디바이스에서 실행하면 제3자 클라우드 API 호출을 완전히 없앨 수 있습니다.',
-            '**일본 (METI AI 거버넌스 가이드라인 2024)** — 일본 경제산업성은 기업 배포에 AI 거버넌스 문서를 요구합니다. 국내 인프라의 양자화된 모델은 METI의 "제어 가능성" 요건을 충족합니다 — 모델 가중치가 온프레미스에 유지됩니다. Q4_K_M 양자화를 통해 GPU 클러스터 없이 16–32 GB 기업 서버에서 13B–32B 모델이 실용적으로 작동합니다. Qwen3와 Llama 3는 일본 기업 환경에서 가장 많이 배포되는 모델 계열입니다.',
-            '**중국 (CAC 생성형 AI 규정 2023)** — 중국 사이버공간 관리국은 공개 배포 AI에 대한 보안 평가와 사용자 데이터 현지화를 요구합니다. 양자화된 중국어 네이티브 모델(Qwen3, Baichuan2, Yi)은 국내 하드웨어에서 완전히 실행되어 CAC 현지화 요건을 충족합니다. Q4_K_M 및 Q5_K_M 양자화는 FP16 대비 하드웨어 비용을 60–70% 절감하여 중견 기업의 온프레미스 CAC 준수를 경제적으로 실현 가능하게 합니다.',
+            '**일본** — 양자화 모델을 자체 서버에서 실행하면 가중치와 프롬프트가 온프레미스에 남아 METI 가이드라인이 설명하는 AI 거버넌스 작업에 도움이 될 수 있지만, 그 자체로 어떤 요건을 충족하는 것은 아닙니다. Q4_K_M을 사용하면 16 GB급 서버에서 13B급 모델을 운용할 수 있습니다.',
+            '**중국** — 2023년 생성형 AI 관리 방안은 대중 대상 서비스에 신고 또는 보안 평가 의무를 부과할 수 있으며, 적용 여부는 법률 자문을 받아 확인해야 합니다. Qwen3 같은 양자화 모델은 국내 하드웨어에서 실행할 수 있지만, 그것만으로 준수가 입증되지는 않습니다.',
           ],
         },
         commonMistakes: {

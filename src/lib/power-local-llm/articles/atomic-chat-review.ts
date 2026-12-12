@@ -14,9 +14,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Privacy-conscious users, developers, and non-technical people evaluating Atomic Chat as a local AI app, a local OpenAI-compatible API for agents, or both',
     primaryTerm: 'Atomic Chat',
     title: 'Atomic Chat Review: Local AI, Agents, and API',
-    seoTitle: 'Atomic Chat Review: Safety, Privacy, Free Local AI App',
+    seoTitle: 'Atomic Chat Review: Privacy and Free Local AI App',
     intro: 'Atomic Chat is a free, open-source app for running AI models directly on your own device — no account, no subscription, and local inference that does not require a cloud provider. It runs on macOS, Windows, Linux, iOS, and Android, browses over 1,000 models from Hugging Face, exposes a local OpenAI-compatible API for developers and agents, and also supports optional cloud models from providers such as OpenAI and Anthropic if you choose to connect one.',
-    metaDescription: 'Is Atomic Chat safe? Review of the free, open-source local AI app: public code, vendor privacy claims, optional cloud models, Android and iPhone.',
+    metaDescription: 'Atomic Chat review: free, open-source local AI app. Public code, vendor privacy claims, optional cloud models, and what to know on Android and iPhone.',
     readTime: '14 min read',
     targetKeywords: [
       'Atomic Chat review',
