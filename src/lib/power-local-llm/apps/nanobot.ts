@@ -19,7 +19,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // an agent loop that calls out to an OpenAI-compatible, local Ollama, or local vLLM backend rather than running inference in-process — GPU need (if any) depends entirely on the chosen backend, verified 2026-09-14
-  stars: 49657, // fast-growing count on an ~9-month-old repo; corroborated by organic-scale fork/issue/contributor activity (8,700 forks, 868 open issues, 100+ contributors, regular releases) rather than independently star-history-audited, GitHub API read 2026-10-30
+  stars: 50723, // fast-growing count on an ~9-month-old repo; corroborated by organic-scale fork/issue/contributor activity (8,820 forks, 633 open issues and PRs, 300+ contributors, regular releases) rather than independently star-history-audited, GitHub API read 2026-12-12
   addedDate: '2026-09-14',
   status: 'listed',
   uses: ['agent', 'chat'],
@@ -40,10 +40,10 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'nanobot-review', // dedicated PromptQuorum review — added 2026-09-14
   mcpSupport: true, // tagline claims "MCP tools" as a first-class feature — verified 2026-09-14
-  pqReview: { date: '2026-10-30', version: 'v0.4.0', versionSourceUrl: 'https://github.com/HKUDS/nanobot/releases/tag/v0.4.0' },
+  pqReview: { date: '2026-12-12', version: 'v0.5.0', versionSourceUrl: 'https://github.com/HKUDS/nanobot/releases/tag/v0.5.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, memory: true, toolUse: true },
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-07', // GitHub release v0.5.0, read 2026-12-12
+  lastUpstreamUpdate: '2026-12-12', // newer of release v0.5.0 (2026-12-07) and last push (2026-12-12), GitHub API read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/HKUDS/nanobot',
 }
