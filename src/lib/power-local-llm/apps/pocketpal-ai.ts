@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // per github.com/a-ghorbani/pocketpal-ai README + pocketpal-ai-review.ts: app itself has no fixed RAM floor (2-4B models need ~3-4GB free RAM, 7-8B need 6-8GB+, per general GGUF sizing guidance, not app-specific); runs CPU-only by default with optional Metal (iOS)/Hexagon NPU (Android) acceleration, no GPU required. Verified 2026-09-13
-  stars: 8200,
+  stars: 10348,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['phone', 'chat'],
@@ -44,6 +44,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { voice: true, offline: true, importModels: true, modelDownloads: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-02', // GitHub release v1.25.1, read 2026-12-12
+  lastUpstreamUpdate: '2026-12-10', // latest main-branch commit (newer than release v1.25.1 of 2026-12-02), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/a-ghorbani/pocketpal-ai',
 }

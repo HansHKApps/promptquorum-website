@@ -10,11 +10,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     en: {
       designSkin: 'hub',
       freshness_tier: 'monthly',
-      last_full_refresh: '2026-11-02',
-      next_refresh_due: '2026-12-02',
+      last_full_refresh: '2026-12-12',
+      next_refresh_due: '2027-01-01',
       next_seo_review_due: '2027-01-01',
       last_seo_review: '2026-11-02',
-      current_models_mentioned: ['Qwen3.8-27B', 'Gemma 4 E2B', 'Gemma 4 26B-A4B', 'Gemma 4 12B', 'Qwen2.5-Coder 7B', 'Phi-4-mini', 'Nemotron 3.5 Lightning', 'Granite 4.2', 'Devstral Small 2 24B'],
+      current_models_mentioned: ['Qwen3.8-27B', 'Gemma 4 E2B', 'Gemma 4 26B-A4B', 'Gemma 4 12B', 'Qwen2.5-Coder 7B', 'Phi-4-mini', 'Nemotron 3.5 Lightning', 'Granite 4.2', 'Devstral Small 2 24B', 'Qwen4-35B-A3B'],
       current_benchmarks_used: ['MMLU', 'HumanEval', 'GSM8K', 'SWE-bench Pro', 'LiveCodeBench v6', 'AIME 2026', 'GPQA Diamond', 'EvalPlus'],
       current_hardware_mentioned: ['RTX 4090', 'RTX 3090', 'Mac unified memory (32 GB+)', 'Raspberry Pi 5'],
       theme: 'Best Models',
@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       metaDescription: 'Best local LLMs 2026 ranked: Qwen3.8-27B is the best 27B model (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B for reasoning, Qwen2.5-Coder 7B for code.',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-en.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**The best local LLMs in 2026 are Qwen3.8-27B (best overall, native vision-language, ~24 GB RAM), Gemma 4 E2B (best small, ~2 GB RAM), Gemma 4 26B-A4B (best reasoning, 16–19 GB RAM), Qwen2.5-Coder 7B (best small coding model, ~5 GB RAM), and Phi-4-mini (best CPU-only, ~2.5 GB RAM).**',
       audience: 'Beginners running their first local LLM on consumer hardware',
       readTime: '10 min read',
@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Best CPU-only:** Phi-4-mini — 67.3% MMLU, ~2.5 GB RAM, 30–50 tok/s on any CPU (`ollama run phi4-mini`)',
           '**Best small:** Gemma 4 E2B — 2.3B effective params, ~2 GB RAM, 128K context (`ollama pull gemma4:e2b`)',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: 'Key Takeaways', anchor: '#key-takeaways' },
@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '#1 Qwen3.8-27B -- Best Overall Local LLM in 2026',
           content: [
             '**Qwen3.8-27B is the best local LLM for most users in 2026.** It scores 89.2% on GPQA Diamond, 61.7% on SWE-bench Pro, and 90.3% on LiveCodeBench v6, while fitting in ~24 GB of RAM at Q4_K_M quantization. The 262K native context window (extensible to 1M tokens) handles long documents. Unlike the previous Qwen3.6 27B, it is a native vision-language model — it understands images and video directly, not just text.',
-            'The dense 28B architecture (Apache 2.0) replaces Qwen3.6 27B, which is now superseded. Its RAM footprint grew from ~17 GB to ~24 GB, so 16-17 GB machines that fit the old model comfortably will want the smaller Qwen3.6-35B-A3B MoE variant or a different model instead — see the Which Model section below. For most users with 24 GB+ VRAM or 32 GB+ Mac unified memory (macOS reserves about 8 GB), Qwen3.8-27B provides the best quality-per-gigabyte of any dense model in 2026, with the added benefit of vision support.',
+            'The dense 27B architecture (Apache 2.0) replaces Qwen3.6 27B, which is now superseded. Its RAM footprint grew from ~17 GB to ~24 GB, so 16-17 GB machines that fit the old model comfortably will want Gemma 4 12B (7.7–8.0 GB on Ollama) or another smaller model instead (the Qwen3.6-35B-A3B MoE is not a smaller option: its Ollama download is 23 GB) — see the Which Model section below. For most users with 24 GB+ VRAM or 32 GB+ Mac unified memory (macOS reserves about 8 GB), Qwen3.8-27B provides the best quality-per-gigabyte of any dense model in 2026, with the added benefit of vision support.',
           ],
           rows: [
             { 'Spec': 'GPQA Diamond', 'Value': '89.2%' },
@@ -185,7 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**Under 4 GB RAM (CPU-only)**: Phi-4-mini (`ollama run phi4-mini`) — best instruction-following at minimal RAM.',
             '**2–4 GB RAM (tiny/edge)**: Gemma 4 E2B (`ollama pull gemma4:e2b`) — smallest viable model, 128K context.',
-            '**8–16 GB RAM (most laptops)**: Phi-4-mini or the Qwen3.6-35B-A3B MoE variant — Qwen3.8-27B\'s ~24 GB footprint does not fit this tier at all.',
+            '**8–16 GB RAM (most laptops)**: Phi-4-mini or Gemma 4 12B (`ollama pull gemma4:12b`, 7.7–8.0 GB) — Qwen3.8-27B\'s ~24 GB footprint does not fit this tier at all.',
             '**24 GB+ VRAM/RAM (best overall quality)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) — best overall quality at this tier, native vision-language support.',
             '**Coding tasks**: Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) — or 32B if you have 24+ GB RAM.',
             '**Reasoning / math / logic**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`) — requires 16–19 GB RAM, 88.3% AIME 2026, near-4B generation speed.',
@@ -254,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'How much RAM do I need for Qwen3.8-27B?',
-              a: 'Qwen3.8-27B requires approximately 24 GB of RAM at Q4_K_M quantization (the Ollama download itself is 18 GB; the rest is headroom for the context window). A 24 GB VRAM card (RTX 4090, RTX 3090) or a Mac with 32 GB+ unified memory (about 8 GB stays with macOS) fits it, though headroom is tighter than the previous Qwen3.6 27B needed (~17 GB). Pull with `ollama pull qwen3.8:27b`. If your hardware has less than 24 GB, use the Qwen3.6-35B-A3B MoE variant or a smaller model instead.',
+              a: 'Qwen3.8-27B requires approximately 24 GB of RAM at Q4_K_M quantization (the Ollama download itself is 18 GB; the rest is headroom for the context window). A 24 GB VRAM card (RTX 4090, RTX 3090) or a Mac with 32 GB+ unified memory (about 8 GB stays with macOS) fits it, though headroom is tighter than the previous Qwen3.6 27B needed (~17 GB). Pull with `ollama pull qwen3.8:27b`. If your hardware has less than 24 GB, use Gemma 4 12B (7.7–8.0 GB on Ollama) or another smaller model instead; the Qwen3.6-35B-A3B MoE variant is a 23 GB download and does not fit smaller machines either.',
             },
             {
               q: 'Is Gemma 4 26B-A4B better than Qwen3.8-27B?',
@@ -297,6 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: "The base Qwen3 family's officially published scores (Qwen Team Technical Report) are: Qwen3-8B scores 72.0% on HumanEval and 84.2% on GSM8K; Qwen3-32B (post-trained) scores 81.4% on AIME 2024 and 72.9% on AIME 2025. These are distinct from the Qwen3.8-27B pick above — Alibaba's Qwen3.8-27B model card does not publish HumanEval, GSM8K, or MMLU numbers for that specific model (see the previous question), so anyone comparing Qwen3 sizes against DeepSeek or Llama on those exact benchmarks should use the Qwen3-8B/32B scores above, not Qwen3.8-27B's undisclosed fields. For current, continuously-updated open-weight rankings across Qwen, DeepSeek, and Llama on MMLU, HumanEval, and MATH, check the live [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard) — standings shift as new checkpoints are submitted, so this page reports what each lab's own model card discloses rather than a live leaderboard snapshot that would go stale within days.",
             },
             { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+            { q: "How much memory does Qwen4-35B-A3B need compared with Qwen3.8-27B?", a: "According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen4-35B-A3B is an Apache 2.0 mixture-of-experts model with 35B total and 3B active parameters and a 1M-token context window. The default `qwen4` tag on [Ollama](https://ollama.com/library/qwen4) (q4_K_M) is a 37 GB download, about twice the 18 GB download of `qwen3.8:27b`, and a mixture-of-experts model still loads every expert into memory. Qwen has published its scores only as an image, so this page quotes no numbers, and PromptQuorum has not tested Qwen4-35B-A3B. It is the only open Qwen4 model so far, so there is no small Qwen4 for 8–16 GB machines yet, and the ranking above stays unchanged." },            { q: "Which other new open-weight models are too large or too specialized for the top five?", a: "PromptQuorum has not tested any of these. Qwen3.8-Flash-Next (125B total, about 6B active, 256K context) is listed on [Ollama](https://ollama.com/library/qwen3.8-flash-next) only as a 105 GB MLX build. Laguna XS 2.1 is a 33B mixture-of-experts model with 3B active parameters, a 20 GB Ollama download and 256K context, aimed at agentic coding. Devstral Small 2 is a 15 GB download with a 384K context window listed on Ollama, which suits 16 GB coding machines. OpenAI's gpt-oss comes as `gpt-oss:20b` (about 14 GB) and `gpt-oss:120b` (65 GB). They are options for specific hardware or coding workflows, not replacements for the five picks above." },
           ],
         },
         sources: {
@@ -316,7 +317,7 @@ schema: {
         'url': 'https://www.promptquorum.com/local-llms/best-local-llms-2026',
         headline: 'Best Local LLMs 2026: Qwen3.8-27B, Gemma 4 26B-A4B, Qwen2.5-Coder, Phi-4-mini Ranked',
         description: 'Best local LLMs 2026 ranked: Qwen3.8-27B is the best 27B model (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B for reasoning, Qwen2.5-Coder 7B for code.',
-        dateModified: '2026-12-11',
+        dateModified: '2026-12-12',
         'datePublished': '2026-04-04',
         author: { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -355,7 +356,7 @@ schema: {
       metaDescription: 'Mejores LLM locales 2026: Qwen3.8-27B gana en general (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B para razonar, Qwen2.5-Coder 7B para código.',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-es.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**Los mejores LLMs locales en 2026: Qwen3.8-27B (general, ~24 GB de RAM), Gemma 4 26B-A4B (razonamiento, 16–19 GB), Qwen2.5-Coder 7B (código, ~5 GB), Phi-4-mini (solo CPU, ~2,5 GB) y Gemma 4 E2B (modelo pequeño, ~2 GB).**',
       audience: 'Principiantes que ejecutan su primer LLM local en hardware de consumo',
       readTime: '10 min de lectura',
@@ -371,7 +372,7 @@ schema: {
           '**Mejor solo CPU:** Phi-4-mini -- 67,3% MMLU, ~2,5 GB de RAM, 30-50 tok/seg en cualquier CPU (`ollama run phi4-mini`)',
           '**Mejor pequeño:** Gemma 4 E2B -- 2,3B parámetros efectivos, ~2 GB de RAM, contexto 128K (`ollama pull gemma4:e2b`)',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: 'Puntos clave', anchor: '#key-takeaways' },
@@ -422,7 +423,7 @@ schema: {
           title: '#1 Qwen3.8-27B -- Mejor LLM local en general en 2026',
           content: [
             '**Qwen3.8-27B es el mejor LLM local para la mayoría de usuarios en 2026.** Obtiene un 89,2% en GPQA Diamond y un 61,7% en SWE-bench Pro mientras cabe en ~24 GB de RAM con cuantización Q4_K_M. A diferencia del anterior Qwen3.6 27B, es un modelo de visión-lenguaje nativo -- entiende imágenes y vídeo directamente, no solo texto. La ventana de contexto nativa de 262K tokens (extensible a 1M) gestiona documentos largos.',
-            'Esta arquitectura densa de 27B sustituye a la generación anterior de Qwen3 (ahora descontinuada). Requiere bastante más RAM que su predecesor, así que las máquinas con 16 GB querrán usar la variante MoE Qwen3.6-35B-A3B o un modelo más pequeño -- consulta la sección "¿Qué modelo deberías usar?" más abajo. Para la mayoría de usuarios con 24 GB+ de VRAM, Qwen3.8-27B ofrece la mejor calidad por gigabyte de cualquier modelo denso en 2026.',
+            'Esta arquitectura densa de 27B sustituye a la generación anterior de Qwen3 (ahora descontinuada). Requiere bastante más RAM que su predecesor, así que las máquinas con 16 GB querrán usar Gemma 4 12B (unos 8 GB en Ollama) u otro modelo más pequeño (la variante MoE Qwen3.6-35B-A3B no es más pequeña: su descarga en Ollama pesa 23 GB) -- consulta la sección "¿Qué modelo deberías usar?" más abajo. Para la mayoría de usuarios con 24 GB+ de VRAM, Qwen3.8-27B ofrece la mejor calidad por gigabyte de cualquier modelo denso en 2026.',
           ],
           rows: [
             { 'Especificación': 'GPQA Diamond', 'Valor': '89.2%' },
@@ -515,7 +516,7 @@ schema: {
           items: [
             '**Menos de 4 GB RAM (solo CPU)**: Phi-4-mini (`ollama run phi4-mini`) -- mejor seguimiento de instrucciones con poca RAM.',
             '**2-4 GB RAM (tiny/edge)**: Gemma 4 E2B (`ollama pull gemma4:e2b`) -- el modelo viable más pequeño, contexto 128K.',
-            '**8-16 GB RAM (la mayoría de portátiles)**: Phi-4-mini o la variante MoE Qwen3.6-35B-A3B -- Qwen3.8-27B ya no cabe cómodamente en este nivel (~24 GB).',
+            '**8-16 GB RAM (la mayoría de portátiles)**: Phi-4-mini o Gemma 4 12B (`ollama pull gemma4:12b`, unos 8 GB) -- Qwen3.8-27B ya no cabe cómodamente en este nivel (~24 GB).',
             '**24 GB+ VRAM/RAM (mejor calidad general)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) -- mejor calidad general en este nivel.',
             '**Tareas de código**: Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) en equipos pequeños; Devstral Small 2 (`ollama run devstral-small-2`) con 16 GB; Qwen3.8-27B con 24+ GB de RAM -- consulta [Mejores LLMs locales para código](/es/local-llms/best-local-llms-for-coding).',
             '**Razonamiento / matemáticas / lógica**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`) -- requiere 16–19 GB de RAM, 88.3% en AIME 2026.',
@@ -582,7 +583,7 @@ schema: {
             },
             {
               q: '¿Cuánta RAM necesito para Qwen3.8-27B?',
-              a: 'Qwen3.8-27B requiere ~24 GB de RAM con cuantización Q4_K_M. Una GPU con 24 GB de VRAM (RTX 4090, RTX 3090) o un Mac con 32+ GB de memoria unificada (macOS reserva unos 8 GB) lo ejecuta; en tarjetas de 16 GB va justo. Ya está disponible en la librería oficial de Ollama: `ollama pull qwen3.8:27b`. Con menos de 16 GB, usa la variante MoE Qwen3.6-35B-A3B o un modelo más pequeño.',
+              a: 'Qwen3.8-27B requiere ~24 GB de RAM con cuantización Q4_K_M. Una GPU con 24 GB de VRAM (RTX 4090, RTX 3090) o un Mac con 32+ GB de memoria unificada (macOS reserva unos 8 GB) lo ejecuta; en tarjetas de 16 GB va justo. Ya está disponible en la librería oficial de Ollama: `ollama pull qwen3.8:27b`. Con menos de 16 GB, usa Gemma 4 12B (unos 8 GB en Ollama) u otro modelo más pequeño; la variante MoE Qwen3.6-35B-A3B tampoco encaja, porque su descarga pesa 23 GB.',
             },
             {
               q: '¿Es Gemma 4 26B-A4B mejor que Qwen3.8-27B?',
@@ -625,6 +626,7 @@ schema: {
               a: 'Qwen3.8-27B y Gemma 4 26B-A4B se acercan a modelos frontera en la nube anteriores en trabajo solo de texto, pero los modelos frontera actuales siguen estando por delante en razonamiento complejo y tareas de visión. Elige modelos locales para privacidad, coste y velocidad (sin latencia de API); elige un modelo frontera en la nube para máxima capacidad y tareas multimodales.',
             },
             { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+            { q: "¿Cuánta memoria necesita Qwen4-35B-A3B en comparación con Qwen3.8-27B?", a: "Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen4-35B-A3B es un modelo de mezcla de expertos con licencia Apache 2.0, 35B de parámetros totales, 3B activos y una ventana de contexto de 1M de tokens. La etiqueta `qwen4` por defecto en [Ollama](https://ollama.com/library/qwen4) (q4_K_M) es una descarga de 37 GB, casi el doble de los 18 GB de `qwen3.8:27b`, y un modelo de mezcla de expertos sigue cargando todos los expertos en memoria. Qwen ha publicado sus resultados solo como imagen, por lo que esta página no cita cifras, y PromptQuorum no ha probado Qwen4-35B-A3B. Es el único modelo Qwen4 abierto hasta ahora, así que todavía no hay un Qwen4 pequeño para equipos de 8–16 GB y la clasificación anterior no cambia." },            { q: "¿Qué otros modelos nuevos de pesos abiertos son demasiado grandes o especializados para el top cinco?", a: "PromptQuorum no ha probado ninguno de ellos. Qwen3.8-Flash-Next (125B en total, unos 6B activos, contexto de 256K) figura en [Ollama](https://ollama.com/library/qwen3.8-flash-next) solo como una compilación MLX de 105 GB. Laguna XS 2.1 es un modelo de mezcla de expertos de 33B con 3B activos, una descarga de 20 GB en Ollama y contexto de 256K, orientado a la programación con agentes. Devstral Small 2 es una descarga de 15 GB con una ventana de contexto de 384K según Ollama, adecuada para equipos de 16 GB dedicados a programar. gpt-oss de OpenAI existe como `gpt-oss:20b` (unos 14 GB) y `gpt-oss:120b` (65 GB). Son opciones para hardware o flujos de programación concretos, no sustitutos de las cinco recomendaciones anteriores." },
           ],
         },
         sources: {
@@ -644,7 +646,7 @@ schema: {
         'url': 'https://www.promptquorum.com/es/local-llms/best-local-llms-2026',
         headline: 'Mejores LLMs locales en 2026: Qwen3.8-27B, Gemma 4 y Phi-4-mini clasificados',
         description: 'Mejores LLM locales 2026: Qwen3.8-27B gana en general (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B para razonar, Qwen2.5-Coder 7B para código.',
-        dateModified: '2026-12-11',
+        dateModified: '2026-12-12',
         'datePublished': '2026-04-04',
         author: { '@type': 'Person', 'name': 'Hans Kuepper' },
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
@@ -684,7 +686,7 @@ schema: {
       metaDescription: 'أفضل نماذج ⁨LLM⁩ المحلية ⁨2026⁩: يتصدر ⁨Qwen3.8-27B⁩ (⁨89.2% GPQA Diamond⁩، ⁨24 GB⁩). ⁨Gemma 4 26B-A4B⁩ للاستدلال و⁨Qwen2.5-Coder 7B⁩ للبرمجة.',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-ar.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**أفضل نماذج LLM المحلية في 2026 هي Qwen3.8-27B (الأفضل عموماً)، وGemma 4 26B-A4B (الأفضل للاستدلال)، وQwen2.5-Coder 7B (الأفضل للبرمجة بين النماذج الصغيرة)، وPhi-4-mini (الأفضل لوحدة المعالجة المركزية فقط)، وGemma 4 E2B (أفضل نموذج صغير).**',
       audience: 'المبتدئون الذين يشغّلون أول نموذج LLM محلي على عتاد استهلاكي',
       readTime: '10 دقائق للقراءة',
@@ -700,7 +702,7 @@ schema: {
           '**الأفضل لوحدة المعالجة المركزية فقط:** Phi-4-mini -- 67.3% MMLU، ~2.5 GB من RAM، 30-50 tok/ثانية على أي CPU (`ollama run phi4-mini`)',
           '**الأفضل صغيراً:** Gemma 4 E2B -- 2.3B معامل فعّال، ~2 GB من RAM، سياق 128K (`ollama pull gemma4:e2b`)',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
@@ -751,7 +753,7 @@ schema: {
           title: '#1 Qwen3.8-27B -- أفضل نموذج LLM محلي عموماً في 2026',
           content: [
             '**Qwen3.8-27B هو أفضل نموذج LLM محلي لمعظم المستخدمين في 2026.** يحقق 89.2% في GPQA Diamond و61.7% في SWE-bench Pro بينما يناسب ~24 GB من RAM بتكميم Q4_K_M. بخلاف Qwen3.6 27B السابق، فهو نموذج رؤية-لغة أصلي -- يفهم الصور والفيديو مباشرة، وليس النص فقط. نافذة سياق أصلية 262K (قابلة للتمديد إلى 1M).',
-            'تحلّ هذه البنية الكثيفة 27B محل جيل Qwen3 السابق (المتقادم الآن). تتطلب RAM أكبر بكثير من سابقتها، لذا فإن الأجهزة بـ 16 GB ستحتاج إلى نسخة MoE من Qwen3.6-35B-A3B أو نموذج أصغر -- راجع قسم "أي نموذج يجب أن تستخدم" أدناه. للمستخدمين بـ 24 GB+ من VRAM، يوفّر Qwen3.8-27B أفضل نسبة جودة لكل غيغابايت بين النماذج الكثيفة في 2026.',
+            'تحلّ هذه البنية الكثيفة 27B محل جيل Qwen3 السابق (المتقادم الآن). تتطلب RAM أكبر بكثير من سابقتها، لذا فإن الأجهزة بـ 16 GB ستحتاج إلى Gemma 4 12B (نحو 8 GB على Ollama) أو نموذج أصغر آخر (نسخة MoE من Qwen3.6-35B-A3B ليست أصغر: حجم تنزيلها على Ollama هو 23 GB) -- راجع قسم "أي نموذج يجب أن تستخدم" أدناه. للمستخدمين بـ 24 GB+ من VRAM، يوفّر Qwen3.8-27B أفضل نسبة جودة لكل غيغابايت بين النماذج الكثيفة في 2026.',
           ],
           rows: [
             { 'المواصفة': 'GPQA Diamond', 'القيمة': '89.2%' },
@@ -844,7 +846,7 @@ schema: {
           items: [
             '**أقل من 4 GB، وحدة المعالجة المركزية فقط**: Phi-4-mini (`ollama run phi4-mini`) -- ~2.5 GB من RAM، 30-50 tok/ثانية على CPU.',
             '**2-4 GB، نموذج صغير**: Gemma 4 E2B (`ollama pull gemma4:e2b`) -- ~2 GB من RAM، نافذة سياق 128K.',
-            '**8-16 GB من RAM**: Phi-4-mini أو نسخة MoE من Qwen3.6-35B-A3B -- لم يعد Qwen3.8-27B (~24 GB) يناسب هذه الفئة بشكل مريح.',
+            '**8-16 GB من RAM**: Phi-4-mini أو Gemma 4 12B (`ollama pull gemma4:12b`، نحو 8 GB) -- لم يعد Qwen3.8-27B (~24 GB) يناسب هذه الفئة بشكل مريح.',
             '**24 GB+ من VRAM/RAM (أفضل جودة عامة)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) -- أفضل جودة عامة.',
             '**مهام البرمجة**: Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) للأجهزة الصغيرة؛ وDevstral Small 2 (`ollama run devstral-small-2`) مع 16 GB؛ وQwen3.8-27B مع 24+ GB من RAM -- راجع [أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding).',
             '**الاستدلال/الرياضيات**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`) -- 16–19 GB من RAM، 88.3% في AIME 2026.',
@@ -911,7 +913,7 @@ schema: {
             },
             {
               q: 'كم من RAM أحتاج لـ Qwen3.8-27B؟',
-              a: 'يتطلب Qwen3.8-27B نحو 24 GB من RAM بتكميم Q4_K_M؛ بطاقة بـ 24 GB من VRAM (RTX 4090، RTX 3090) أو Mac بذاكرة موحدة 32 GB+ (يحتفظ macOS بنحو 8 GB) تكفي لتشغيله؛ ضيقة على بطاقات 16 GB. متوفر بالفعل في مكتبة Ollama الرسمية: `ollama pull qwen3.8:27b`. إذا كان لديك أقل من 16 GB، استخدم نسخة MoE من Qwen3.6-35B-A3B أو نموذجاً أصغر.',
+              a: 'يتطلب Qwen3.8-27B نحو 24 GB من RAM بتكميم Q4_K_M؛ بطاقة بـ 24 GB من VRAM (RTX 4090، RTX 3090) أو Mac بذاكرة موحدة 32 GB+ (يحتفظ macOS بنحو 8 GB) تكفي لتشغيله؛ ضيقة على بطاقات 16 GB. متوفر بالفعل في مكتبة Ollama الرسمية: `ollama pull qwen3.8:27b`. إذا كان لديك أقل من 16 GB، استخدم Gemma 4 12B (نحو 8 GB على Ollama) أو نموذجاً أصغر؛ ولا تناسب نسخة MoE من Qwen3.6-35B-A3B الأجهزة الأصغر أيضاً لأن حجم تنزيلها 23 GB.',
             },
             {
               q: 'هل Gemma 4 26B-A4B أفضل من Qwen3.8-27B؟',
@@ -954,6 +956,7 @@ schema: {
               a: 'يقترب Qwen3.8-27B وGemma 4 26B-A4B من نماذج حدود سحابية سابقة في المهام النصية، لكن نماذج الحدود السحابية الحالية لا تزال متقدمة في الاستدلال المعقد ومهام الرؤية. اختر النماذج المحلية للخصوصية، والسرعة (دون كمون API)، والتكلفة؛ واختر نموذج حدود سحابياً لأقصى قدرة والمهام متعددة الوسائط.',
             },
             { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+            { q: "كم من الذاكرة يحتاج Qwen4-35B-A3B مقارنةً بـ Qwen3.8-27B؟", a: "وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، فإن Qwen4-35B-A3B نموذج مزيج خبراء بترخيص Apache 2.0 يضم 35B معاملاً في المجموع و3B نشطة، مع نافذة سياق بحجم 1M رمز. الوسم الافتراضي `qwen4` على [Ollama](https://ollama.com/library/qwen4) (بتكميم q4_K_M) حجم تنزيله 37 GB، أي نحو ضعف 18 GB لـ `qwen3.8:27b`، ولا يزال نموذج مزيج الخبراء يحمّل كل الخبراء في الذاكرة. نشرت Qwen نتائجها على هيئة صورة فقط، لذلك لا تذكر هذه الصفحة أي أرقام، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B. وهو حتى الآن النموذج المفتوح الوحيد من Qwen4، فلا يوجد بعد Qwen4 صغير للأجهزة ذات 8–16 GB، ويبقى الترتيب أعلاه كما هو." },            { q: "ما النماذج المفتوحة الأوزان الجديدة الأخرى التي تفوق المراكز الخمسة الأولى حجماً أو تخصصاً؟", a: "لم تختبر PromptQuorum أياً منها. يظهر Qwen3.8-Flash-Next (125B في المجموع، نحو 6B نشطة، سياق 256K) على [Ollama](https://ollama.com/library/qwen3.8-flash-next) فقط بنسخة MLX حجمها 105 GB. أما Laguna XS 2.1 فهو نموذج مزيج خبراء بـ 33B معاملاً منها 3B نشطة، وتنزيله على Ollama 20 GB وسياقه 256K، وهو موجّه للبرمجة الوكيلية. ويبلغ تنزيل Devstral Small 2 نحو 15 GB مع نافذة سياق 384K كما يدرجها Ollama، ويناسب أجهزة البرمجة ذات 16 GB. ويتوفر gpt-oss من OpenAI بالصيغتين `gpt-oss:20b` (نحو 14 GB) و`gpt-oss:120b` (65 GB). وهي خيارات لعتاد أو لمسارات برمجة محددة، لا بدائل للاختيارات الخمسة أعلاه." },
           ],
         },
         sources: {
@@ -974,7 +977,7 @@ schema: {
         'inLanguage': 'ar',
         headline: 'أفضل نماذج ⁨LLM⁩ المحلية في ⁨2026⁩: تصنيف ⁨Qwen3.8-27B⁩ و⁨Gemma 4⁩ و⁨Phi-4-mini⁩',
         description: 'أفضل نماذج LLM المحلية في 2026: Qwen3.8-27B، وGemma 4 26B-A4B، وQwen2.5-Coder 7B، وPhi-4-mini، وGemma 4 E2B -- مع متطلبات RAM ودرجات القياس.',
-        dateModified: '2026-12-11',
+        dateModified: '2026-12-12',
         'datePublished': '2026-04-04',
         author: { '@type': 'Person', 'name': 'Hans Kuepper' },
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
@@ -1013,7 +1016,7 @@ schema: {
       metaDescription: 'Melhores LLM locais 2026: Qwen3.8-27B vence no geral (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B para raciocínio, Qwen2.5-Coder 7B para código.',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-pt.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**Os melhores LLMs locais em 2026 são Qwen3.8-27B (melhor no geral), Gemma 4 26B-A4B (melhor para raciocínio), Qwen2.5-Coder 7B (melhor modelo pequeno para código), Phi-4-mini (melhor apenas com CPU) e Gemma 4 E2B (melhor modelo pequeno).**',
       audience: 'Iniciantes rodando seu primeiro LLM local em hardware de consumo',
       readTime: '10 min de leitura',
@@ -1029,7 +1032,7 @@ schema: {
           '**Melhor apenas CPU:** Phi-4-mini -- 67,3% MMLU, ~2,5 GB de RAM, 30-50 tok/s em qualquer CPU (`ollama run phi4-mini`)',
           '**Melhor pequeno:** Gemma 4 E2B -- 2,3B de parâmetros efetivos, ~2 GB de RAM, contexto 128K (`ollama pull gemma4:e2b`)',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: 'Pontos-chave', anchor: '#key-takeaways' },
@@ -1079,7 +1082,7 @@ schema: {
           title: '#1 Qwen3.8-27B -- Melhor LLM local no geral em 2026',
           content: [
             '**Qwen3.8-27B é o melhor modelo de pesos abertos para inferência local em 2026.** Obtém 89.2% no GPQA Diamond e 61.7% no SWE-bench Pro, com ~24 GB de RAM em Q4_K_M. Diferente do Qwen3.6 27B anterior, é um modelo de visão-linguagem nativo -- entende imagens e vídeo diretamente, não apenas texto. Usa janela de contexto nativa de 262K tokens (extensível a 1M).',
-            'Essa arquitetura densa de 27B substitui a geração anterior do Qwen3 (agora descontinuada) e exige bem mais RAM. Máquinas com 16 GB devem considerar a variante MoE Qwen3.6-35B-A3B ou um modelo menor.',
+            'Essa arquitetura densa de 27B substitui a geração anterior do Qwen3 (agora descontinuada) e exige bem mais RAM. Máquinas com 16 GB devem considerar o Gemma 4 12B (cerca de 8 GB no Ollama) ou outro modelo menor (a variante MoE Qwen3.6-35B-A3B não é menor: o download no Ollama tem 23 GB).',
           ],
           rows: [
             { 'Especificação': 'GPQA Diamond', 'Valor': '89.2%' },
@@ -1167,7 +1170,7 @@ schema: {
           items: [
             '**Menos de 4 GB de RAM (apenas CPU)**: Phi-4-mini (`ollama run phi4-mini`) -- melhor seguimento de instruções com RAM mínima.',
             '**2-4 GB de RAM (minúsculo/edge)**: Gemma 4 E2B (`ollama pull gemma4:e2b`) -- menor modelo viável, contexto 128K.',
-            '**8-16 GB de RAM (maioria dos laptops)**: Phi-4-mini ou a variante MoE Qwen3.6-35B-A3B -- Qwen3.8-27B (~24 GB) não cabe mais confortavelmente nesse nível.',
+            '**8-16 GB de RAM (maioria dos laptops)**: Phi-4-mini ou o Gemma 4 12B (`ollama pull gemma4:12b`, cerca de 8 GB) -- Qwen3.8-27B (~24 GB) não cabe mais confortavelmente nesse nível.',
             '**24 GB+ de VRAM/RAM (melhor qualidade geral)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) -- melhor qualidade geral nesse nível.',
             '**Tarefas de código**: Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) em máquinas pequenas; Devstral Small 2 (`ollama run devstral-small-2`) com 16 GB; Qwen3.8-27B com 24+ GB de RAM -- veja [Melhores LLMs locais para código](/pt/local-llms/best-local-llms-for-coding).',
             '**Raciocínio / matemática / lógica**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`) -- requer 16–19 GB de RAM, 88.3% no AIME 2026.',
@@ -1217,6 +1220,7 @@ schema: {
             { q: 'Por que a tabela de benchmarks não mostra a pontuação de MMLU, HumanEval ou AIME do Qwen3.8-27B?', a: 'A ficha oficial do modelo Qwen3.8-27B, publicada pela Alibaba, não divulga pontuações de MMLU, HumanEval ou AIME para este modelo -- esses dados são realmente não divulgados, não uma omissão desta página. Os benchmarks que a Alibaba divulgou são GPQA Diamond (89,2%), SWE-bench Pro (61,7%), LiveCodeBench v6 (90,3%) e Terminal-Bench 2.1 (73,0%), todos mostrados acima. Se você precisa de um modelo de tamanho semelhante com pontuação de MMLU/HumanEval divulgada, o Qwen2.5-Coder 7B (88% HumanEval) e o Phi-4-mini (67,3% MMLU) informam esses números. Para outros tamanhos do Qwen3 (8B, 14B, 32B) e como a família se compara ao DeepSeek e ao Llama, veja [Qwen vs Llama vs Mistral](/pt/local-llms/qwen-vs-llama-vs-mistral).' },
             { q: 'Quais são as pontuações de HumanEval, GSM8K e AIME da família Qwen3, e qual sua posição no Hugging Face Open LLM Leaderboard?', a: 'As pontuações oficiais publicadas pela equipe Qwen (Technical Report) são: Qwen3-8B obtém 72,0% em HumanEval e 84,2% em GSM8K; Qwen3-32B (pós-treinado) obtém 81,4% em AIME 2024 e 72,9% em AIME 2025. Esses números são distintos da escolha Qwen3.8-27B acima -- a ficha do Qwen3.8-27B da Alibaba não divulga HumanEval, GSM8K ou MMLU para esse modelo específico (veja a pergunta anterior), então, ao comparar tamanhos do Qwen3 com DeepSeek ou Llama nesses benchmarks exatos, use os números do Qwen3-8B/32B acima, não os campos não divulgados do Qwen3.8-27B. Para classificações de modelos abertos continuamente atualizadas entre Qwen, DeepSeek e Llama em MMLU, HumanEval e MATH, consulte o [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard) ao vivo -- as posições mudam conforme novos checkpoints são enviados, por isso esta página informa o que a ficha oficial de cada laboratório divulga, não uma captura de um leaderboard ao vivo que ficaria desatualizada em poucos dias.' },
             { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+            { q: "Quanta memória o Qwen4-35B-A3B precisa em comparação com o Qwen3.8-27B?", a: "Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), o Qwen4-35B-A3B é um modelo de mistura de especialistas com licença Apache 2.0, 35B de parâmetros no total, 3B ativos e janela de contexto de 1M de tokens. A tag padrão `qwen4` no [Ollama](https://ollama.com/library/qwen4) (q4_K_M) é um download de 37 GB, quase o dobro dos 18 GB do `qwen3.8:27b`, e um modelo de mistura de especialistas ainda carrega todos os especialistas na memória. A Qwen publicou seus resultados apenas como imagem, por isso esta página não cita números, e a PromptQuorum não testou o Qwen4-35B-A3B. É o único modelo Qwen4 aberto até agora, então ainda não existe um Qwen4 pequeno para máquinas de 8–16 GB, e o ranking acima continua o mesmo." },            { q: "Quais outros novos modelos de pesos abertos são grandes ou especializados demais para o top cinco?", a: "A PromptQuorum não testou nenhum deles. O Qwen3.8-Flash-Next (125B no total, cerca de 6B ativos, contexto de 256K) aparece no [Ollama](https://ollama.com/library/qwen3.8-flash-next) apenas como um build MLX de 105 GB. O Laguna XS 2.1 é um modelo de mistura de especialistas de 33B com 3B ativos, download de 20 GB no Ollama e contexto de 256K, voltado a programação com agentes. O Devstral Small 2 é um download de 15 GB com janela de contexto de 384K listada no Ollama, adequado a máquinas de 16 GB para programar. O gpt-oss da OpenAI existe como `gpt-oss:20b` (cerca de 14 GB) e `gpt-oss:120b` (65 GB). São opções para hardware ou fluxos de programação específicos, não substitutos das cinco escolhas acima." },
           ],
         },
         notSureLocalIsRight: {
@@ -1294,7 +1298,7 @@ schema: {
       metaDescription: 'Beste lokale LLMs 2026 im Vergleich: Qwen3.8-27B gewinnt (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B für Reasoning, Qwen2.5-Coder 7B für Code.',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-de.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**Die besten lokalen LLMs 2026 sind Qwen3.8-27B (bestes Gesamtmodell, natives Vision-Language, ~24 GB RAM), Gemma 4 26B-A4B (bestes Reasoning, 16–19 GB RAM), Qwen2.5-Coder 7B (beste Codierung, ~5 GB RAM), Phi-4-mini (bestes CPU-only-Modell, ~2,5 GB RAM) und Gemma 4 E2B (bestes kleines Modell, ~2 GB RAM).**',
       audience: 'Anfänger, die ihr erstes lokales LLM auf Consumer-Hardware ausführen',
       readTime: '10 Min. Lesezeit',
@@ -1310,7 +1314,7 @@ schema: {
           '**Bestes CPU-only:** Phi-4-mini -- 67,3% MMLU, ~2,5 GB RAM, 30-50 tok/s auf jeder CPU (`ollama run phi4-mini`)',
           '**Bestes kleines Modell:** Gemma 4 E2B -- 2,3B effektive Parameter, ~2 GB RAM, 128K Kontext (`ollama pull gemma4:e2b`)',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: 'Wichtigste Erkenntnisse', anchor: '#key-takeaways' },
@@ -1339,7 +1343,7 @@ schema: {
         howWeRanked: {
           id: 'how-we-ranked', title: 'So haben wir diese Modelle bewertet', content: ['Die Bewertungen basieren auf von den Labs selbst veröffentlichten Benchmarks sowie unabhängigen Community-Messungen: MMLU (allgemeines Wissen), HumanEval und SWE-bench Verified (Codierungsfähigkeit), AIME (Mathematik-Wettkampf) und GPQA Diamond (Reasoning auf Graduiertenniveau). Die Ergebnisse stammen aus offiziellen Modellkarten und Community-Benchmark-Trackern ab Q3 2026.', 'Hardware-Anforderungen werden für Q4_K_M-Quantisierung berechnet -- die Standard-Anfängereinstellung, die Qualität und RAM-Nutzung ausgleicht. Eine Einführung in die Quantisierung finden Sie unter [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained).', 'Alle Modelle sind über Ollama verfügbar. Weitere Informationen zur Installation finden Sie unter [So installieren Sie Ollama](/de/local-llms/how-to-install-ollama).'], image: '/images/best-local-llms-2026-ranked-comparison-hero-de.webp', imageCaption: 'Die 5 besten lokalen LLMs 2026: Qwen3.8-27B führt insgesamt mit 89.2% GPQA Diamond und ~24 GB RAM, gefolgt von Gemma 4 26B-A4B (88,3% AIME, 16–19 GB), Qwen2.5-Coder 7B (88% HumanEval, ~5 GB), Phi-4-mini (~2,5 GB) und Gemma 4 E2B (~2 GB).', imageAlt: 'Ranking der besten lokalen LLMs 2026: Qwen3.8-27B führt, dahinter Gemma 4 und Phi-4-mini' },
         llama33: {
-          id: 'qwen3-8-27b', title: '#1 Qwen3.8-27B -- Bestes lokales LLM 2026', content: ['Qwen3.8-27B ist das beste lokale LLM für die meisten Benutzer 2026. 89,2% GPQA Diamond, 61,7% SWE-bench Pro, und passt in ~24 GB RAM bei Q4_K_M. Anders als das vorherige Qwen3.6 27B ist es ein natives Vision-Language-Modell -- es versteht Bilder und Videos direkt, nicht nur Text. Natives 262K-Kontextfenster (erweiterbar auf 1M). ', 'Diese dichte 27B-Architektur ersetzt die vorherige Qwen3-Generation (nun veraltet) und benötigt deutlich mehr RAM. Maschinen mit 16 GB sollten stattdessen die MoE-Variante Qwen3.6-35B-A3B oder ein kleineres Modell nutzen.'], rows: [{ 'Spezifikation': 'GPQA Diamond', 'Wert': '89,2%' }, { 'Spezifikation': 'SWE-bench Pro', 'Wert': '61,7%' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~24 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '262K Token (bis 1M erweitert)' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull qwen3.8:27b' }], columns: ['Spezifikation', 'Wert'] },
+          id: 'qwen3-8-27b', title: '#1 Qwen3.8-27B -- Bestes lokales LLM 2026', content: ['Qwen3.8-27B ist das beste lokale LLM für die meisten Benutzer 2026. 89,2% GPQA Diamond, 61,7% SWE-bench Pro, und passt in ~24 GB RAM bei Q4_K_M. Anders als das vorherige Qwen3.6 27B ist es ein natives Vision-Language-Modell -- es versteht Bilder und Videos direkt, nicht nur Text. Natives 262K-Kontextfenster (erweiterbar auf 1M). ', 'Diese dichte 27B-Architektur ersetzt die vorherige Qwen3-Generation (nun veraltet) und benötigt deutlich mehr RAM. Maschinen mit 16 GB sollten stattdessen Gemma 4 12B (rund 8 GB bei Ollama) oder ein anderes kleineres Modell nutzen; die MoE-Variante Qwen3.6-35B-A3B ist nicht kleiner, ihr Ollama-Download umfasst 23 GB.'], rows: [{ 'Spezifikation': 'GPQA Diamond', 'Wert': '89,2%' }, { 'Spezifikation': 'SWE-bench Pro', 'Wert': '61,7%' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~24 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '262K Token (bis 1M erweitert)' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull qwen3.8:27b' }], columns: ['Spezifikation', 'Wert'] },
         qwen25_72: {
           id: 'gemma-4-26b-a4b', title: '#2 Gemma 4 26B-A4B -- Bestes Reasoning', content: ['Gemma 4 26B-A4B ist das beste lokale Modell für reasoning-intensive Aufgaben 2026. 88.3% AIME 2026 -- durch ein Mixture-of-Experts-Design, das nur ~4B Parameter pro Token aktiviert und dabei nahezu die Geschwindigkeit eines 4B-Modells erreicht, obwohl alle 26B Parameter im Speicher liegen.', 'Der Ollama-Download ist 16–19 GB groß (Ollama nennt die Quantisierung des Standard-Tags nicht); planen Sie entsprechend RAM plus Puffer für den Kontext ein; passt auf eine RTX 4090 oder einen Mac mit 32 GB+ Unified Memory (macOS belegt etwa 8 GB). Siehe [DeepSeek vs. Qwen Coding-Vergleich](/de/power-local-llm/deepseek-vs-qwen-coding-local-2026).'], rows: [{ 'Spezifikation': 'AIME-2026-Ergebnis', 'Wert': '88.3%' }, { 'Spezifikation': 'Aktive Parameter', 'Wert': '~4B von 26B (MoE)' }, { 'Spezifikation': 'Erforderlicher RAM (Ollama-Downloadgröße)', 'Wert': '16–19 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '256K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull gemma4:26b' }], columns: ['Spezifikation', 'Wert'] },
         mistralSmall: { id: 'qwen25-coder-7b', title: '#3 Qwen2.5-Coder 7B -- Beste Code-Generierung', content: ['Qwen2.5-Coder 7B ist ein starkes kleines lokales Modell für Code: 88% HumanEval, ~5 GB bei Q4_K_M, trainiert auf 80+ Programmiersprachen.', 'Für 24+ GB RAM ist Qwen3.8-27B (61,7 SWE-bench Pro laut Qwen, 18 GB bei Ollama, `ollama run qwen3.8`) die stärkere Coding-Wahl, und Devstral Small 2 (15 GB) passt auf 16-GB-Rechner. Die 7B-Variante ist ein schneller, leichter Einstieg. Siehe [Beste lokale LLMs für Codierung](/de/local-llms/best-local-llms-for-coding).'], rows: [{ 'Spezifikation': 'HumanEval-Ergebnis', 'Wert': '88%' }, { 'Spezifikation': 'EvalPlus-Ergebnis', 'Wert': '78%' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~5 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '128K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama run qwen2.5-coder:7b' }], columns: ['Spezifikation', 'Wert'] },
@@ -1349,7 +1353,7 @@ schema: {
         fullBenchmark: {
           id: 'full-benchmark-comparison', title: 'Vollständiger Benchmark-Vergleich: Top 5 lokale LLMs 2026', rows: [{ 'Modell': 'Qwen3.8-27B', 'MMLU': '—', 'HumanEval': '—', 'RAM': '~24 GB', 'Beste Für': 'Gesamt (SWE-bench Pro 61.7%)' }, { 'Modell': 'Gemma 4 26B-A4B', 'MMLU': '—', 'HumanEval': '—', 'RAM': '16–19 GB', 'Beste Für': 'Reasoning, AIME (88,3%)' }, { 'Modell': 'Qwen2.5-Coder 7B', 'MMLU': '—', 'HumanEval': '88%', 'RAM': '~5 GB', 'Beste Für': 'Code-Generierung' }, { 'Modell': 'Phi-4-mini 3.8B', 'MMLU': '67,3%', 'HumanEval': '—', 'RAM': '~2,5 GB', 'Beste Für': 'CPU-only, Edge' }, { 'Modell': 'Gemma 4 E2B', 'MMLU': '—', 'HumanEval': '—', 'RAM': '~2 GB', 'Beste Für': 'Klein / SBC' }], columns: ['Modell', 'MMLU', 'HumanEval', 'RAM', 'Beste Für'] },
         whichModel: {
-          id: 'which-model-should-you-use', title: 'Welches lokale LLM sollten Sie 2026 verwenden?', items: ['**<4 GB RAM, CPU-only**: Phi-4-mini (`ollama run phi4-mini`) -- beste Qualität ohne GPU.', '**2-4 GB RAM, winzig**: Gemma 4 E2B (`ollama pull gemma4:e2b`) -- ideal für Edge und SBC.', '**8-16 GB RAM**: Phi-4-mini oder die MoE-Variante Qwen3.6-35B-A3B -- Qwen3.8-27B passt mit ~24 GB nicht mehr komfortabel in diese Stufe.', '**24 GB+ VRAM/RAM (beste Gesamtqualität)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) -- beste Gesamtqualität auf dieser Stufe, natives Vision-Language-Modell.', '**Codierung**: Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) auf kleinen Rechnern; Devstral Small 2 (`ollama run devstral-small-2`) mit 16 GB; Qwen3.8-27B mit 24+ GB RAM -- weitere Informationen finden Sie unter [Beste lokale LLMs für Codierung](/de/local-llms/best-local-llms-for-coding).', '**Reasoning/Mathematik**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`, 16–19 GB RAM) -- 88,3% AIME 2026.', '**Nicht-englische Sprachen**: Qwen3.8-27B -- weitere Informationen finden Sie unter [Qwen vs. Llama vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral).'], image: '/images/best-local-llms-2026-ram-tier-picker-hero-de.webp', imageCaption: 'RAM-Stufen-Übersicht für lokale LLMs: Gemma 4 E2B passt in ~2 GB, Phi-4-mini in ~2,5 GB, Qwen2.5-Coder 7B in ~5 GB, Gemma 4 26B-A4B in 16–19 GB, und Qwen3.8-27B benötigt ~24 GB (24 GB+ empfohlen).', imageAlt: 'RAM-Stufen für lokale LLMs: von etwa 2 GB mit Gemma 4 E2B bis etwa 24 GB mit Qwen3.8-27B' },
+          id: 'which-model-should-you-use', title: 'Welches lokale LLM sollten Sie 2026 verwenden?', items: ['**<4 GB RAM, CPU-only**: Phi-4-mini (`ollama run phi4-mini`) -- beste Qualität ohne GPU.', '**2-4 GB RAM, winzig**: Gemma 4 E2B (`ollama pull gemma4:e2b`) -- ideal für Edge und SBC.', '**8-16 GB RAM**: Phi-4-mini oder Gemma 4 12B (`ollama pull gemma4:12b`, rund 8 GB) -- Qwen3.8-27B passt mit ~24 GB nicht mehr komfortabel in diese Stufe.', '**24 GB+ VRAM/RAM (beste Gesamtqualität)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) -- beste Gesamtqualität auf dieser Stufe, natives Vision-Language-Modell.', '**Codierung**: Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) auf kleinen Rechnern; Devstral Small 2 (`ollama run devstral-small-2`) mit 16 GB; Qwen3.8-27B mit 24+ GB RAM -- weitere Informationen finden Sie unter [Beste lokale LLMs für Codierung](/de/local-llms/best-local-llms-for-coding).', '**Reasoning/Mathematik**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`, 16–19 GB RAM) -- 88,3% AIME 2026.', '**Nicht-englische Sprachen**: Qwen3.8-27B -- weitere Informationen finden Sie unter [Qwen vs. Llama vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral).'], image: '/images/best-local-llms-2026-ram-tier-picker-hero-de.webp', imageCaption: 'RAM-Stufen-Übersicht für lokale LLMs: Gemma 4 E2B passt in ~2 GB, Phi-4-mini in ~2,5 GB, Qwen2.5-Coder 7B in ~5 GB, Gemma 4 26B-A4B in 16–19 GB, und Qwen3.8-27B benötigt ~24 GB (24 GB+ empfohlen).', imageAlt: 'RAM-Stufen für lokale LLMs: von etwa 2 GB mit Gemma 4 E2B bis etwa 24 GB mit Qwen3.8-27B' },
         regionalContext: {
           id: 'regional-context', title: 'Beste lokale LLMs nach Region', content: ['**Europäische Union (DSGVO)**: Die Datenschutz-Grundverordnung (DSGVO) der EU erlaubt lokale Inferenz als Teil einer rechtmäßigen Datenverarbeitung (Artikel 28). Organisationen, die personenbezogene Daten verarbeiten (Mitarbeiterdaten, Kundeninformationen, Gesundheitsdaten), sollten beachten, dass Qwen3.8-27B und Gemma 4 26B-A4B vollständig auf lokaler Hardware laufen ohne Datenübertragung an Cloud-Services -- das entfällt die Frage der Drittlandsübermittlung und unterstützt (erfüllt aber nicht allein) die Sicherheitspflichten aus Artikel 32. Dies steht im Gegensatz zu Cloud-LLM-APIs, die Anfragen möglicherweise speichern oder protokollieren. Dies ist keine Rechtsberatung; die tatsächliche DSGVO-Konformität hängt von Ihrer gesamten Verarbeitung ab.', '**Deutschland, Österreich und die Schweiz (DACH-Region)**: Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat Grundschutz-Kataloge veröffentlicht, die lokale Deployment als empfohlen für sensible Unternehmensanwendungen einstufen. Für Organisationen in Deutschland, Österreich und der Schweiz, die mit vertraulichen Daten arbeiten (Finanzinstitute, Versicherungen, Gesundheitswesen), können Qwen3.8-27B und Gemma 4 26B-A4B als lokale Alternative zu Cloud-basierten Lösungen einen Teil der BSI-Grundschutz-Empfehlungen unterstützen -- eine vollständige BSI-Konformität ist eine organisatorische Feststellung, keine Modelleigenschaft.', '**Japan (METI/MIC-Leitlinien)**: Japans Ministerium für Wirtschaft, Handel und Industrie (METI) und das Ministerium für Inneres und Kommunikation (MIC) haben die freiwilligen „AI Guidelines for Business“ veröffentlicht (Version 1.0, 19. April 2024; [Mitteilung des METI](https://www.meti.go.jp/english/press/2024/0419_002.html)). Sie schreiben kein lokales Deployment vor, doch ein Modell auf eigener Hardware kann Kundendaten in den Systemen der Organisation halten und unterstützt damit die dort beschriebenen Erwartungen an den Umgang mit Daten; ob eine Organisation sie erfüllt, hängt von ihrem Gesamtaufbau ab, nicht allein vom Modell. Qwen3.8-27B mit nativer Unterstützung für Japanisch ist ein starker Kandidat für japanische Organisationen, die Kundendaten verarbeiten.', '**China (Datensicherheitsgesetz)**: Chinas Datensicherheitsgesetz von 2021 (DSL) verlangt Datenlokalität und Governance-Kontrollen für sensible Kategorien (Finanzen, Telekommunikation, Bildung). Qwen3.8-27B wird von Alibaba (einem chinesischen Unternehmen) entwickelt und ist für Mandarin-Chinesisch optimiert, was es zur nativen Wahl macht. Gemma 4 26B-A4B (von Google entwickelt) eignet sich für reasoning-intensive Aufgaben, benötigt aber Mandarin-Feinabstimmung für chinesischsprachige Dokumente.'] },
         commonMistakes: {
@@ -1358,11 +1362,12 @@ schema: {
         relatedReading: {
           id: 'related-reading', title: 'Weiterführende Literatur', items: ['[Beste Anfänger-Modelle für lokale LLMs](/de/local-llms/best-beginner-local-llm-models) -- Grundmodelle für neue Benutzer', '[So installieren Sie Ollama](/de/local-llms/how-to-install-ollama) -- Installation und Modelleinrichtung', '[Beste lokale LLMs für Codierung](/de/local-llms/best-local-llms-for-coding) -- Für Codierung optimierte Modellvergleiche', '[Beschränkungen lokaler LLMs](/de/local-llms/local-llm-limitations) -- Modellbeschränkungen verstehen', '[Qwen vs. Llama vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral) -- Detaillierter Benchmark-Vergleich aller drei Modellfamilien bei jeder Größe', '[Lokaler LLM Hardware-Leitfaden](/de/local-llms/local-llm-hardware-guide) -- VRAM und GPU-Anforderungen zum Ausführen von 70B-Modellen einschließlich Dual RTX 4090 und Mac Studio-Konfigurationen', '[MLX vs Ollama vs llama.cpp auf Mac 2026](/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Framework-Vergleich für Apple Silicon: Geschwindigkeit, Setup-Zeit und Ökosystem-Überlegungen.', '[Beste AMD Mini-PCs für lokale LLM 2026](/de/local-llms/best-amd-mini-pc-local-llm-2026) -- AMD Ryzen AI Max+ 395: 64–128GB Unified Memory, 50 TOPS NPU, €1.200–2.600.', '[Beste 7B-Modelle für Consumer-Hardware](/de/local-llms/best-7b-models-consumer-hardware) -- beste 7B-Modelle für Consumer-Hardware', '[Die besten lokalen LLMs für Geschäftskorrespondenz 2026: E-Mail, Angebote und Markenstimme](/de/local-llms/best-local-llms-business-writing) -- beste lokale LLMs für Geschäftskorrespondenz', '[Lokale LLM-Modell-Updates 2026](/de/local-llms/local-llm-model-updates-2026) -- vollständige Zeitleiste aller wichtigen Open-Weight-Releases mit Ollama-Verfügbarkeit'] },
         faqSection: {
-          id: 'common-questions', title: 'Häufig gestellte Fragen', faqs: [{ q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." }, { q: 'Was ist das beste lokale LLM 2026?', a: 'Qwen3.8-27B ist 2026 das beste lokale LLM: 89.2% GPQA Diamond, 61.7% SWE-bench Pro, ~24 GB RAM und 262K Kontext. Für spezifische Anwendungsfälle: Gemma 4 26B-A4B für Reasoning (88,3% AIME 2026, 16–19 GB RAM), Qwen2.5-Coder 7B für Code (~5 GB), Phi-4-mini für CPU-only (~2,5 GB) und Gemma 4 E2B für kleine Geräte (~2 GB).' }, { q: 'Wie viel RAM brauche ich für Qwen3.8-27B?', a: 'Qwen3.8-27B erfordert etwa ~24 GB RAM bei Q4_K_M-Quantisierung. Eine GPU mit 24 GB VRAM (RTX 4090, RTX 3090) oder ein Mac mit 32 GB+ Unified Memory (macOS belegt etwa 8 GB) läuft; bei 16 GB wird es knapp. Es ist bereits offiziell in der Ollama-Bibliothek verfügbar: `ollama pull qwen3.8:27b`. Bei weniger als 16 GB verwenden Sie die MoE-Variante Qwen3.6-35B-A3B oder ein kleineres Modell.' }, { q: 'Ist Gemma 4 26B-A4B besser als Qwen3.8-27B?', a: 'Das hängt von der Aufgabe ab. Gemma 4 26B-A4B ist das einzige der beiden Modelle mit veröffentlichtem AIME-2026-Wert (88.3%) und generiert dank Mixture-of-Experts-Design nahezu mit der Geschwindigkeit eines 4B-Modells. Bei den Benchmarks, die beide Hersteller veröffentlichen, liegt Qwen3.8-27B vorn: GPQA Diamond 89.2% gegenüber 82.3% und LiveCodeBench v6 90.3% gegenüber 77.1% (Herstellerangaben, jeweils mit eigenem Evaluierungs-Setup). Für allgemeine Aufgaben (Schreiben, Analyse, Mehrsprachigkeit, Vision) ist Qwen3.8-27B vielseitiger und nativ multimodal. Gemma 4 26B-A4B benötigt 16–19 GB (Download-Größe in Ollama), Qwen3.8-27B ~24 GB RAM -- beide laden alle Parameter in den Speicher, unabhängig von den aktiven.' }, { q: 'Was ist das beste lokale LLM für 8 GB RAM?', a: 'Phi-4-mini (~2,5-3,5 GB bei Q4_K_M) ist die beste Wahl für 8-GB-Maschinen und lässt viel Platz für Systemprozesse. Weder Qwen3.8-27B (~24 GB) noch Gemma 4 26B-A4B (16–19 GB) passen in 8 GB -- dafür braucht es 16-24 GB oder mehr.' }, { q: 'Was ist das beste lokale LLM für Codierung 2026?', a: 'Qwen2.5-Coder 7B erreicht 88% HumanEval und ist eine starke Wahl unter 10 GB RAM; es wurde gezielt auf Code trainiert. Mit 24+ GB RAM ist Qwen3.8-27B (61,7 SWE-bench Pro laut Qwen, 18 GB) die stärkere Coding-Wahl, und Devstral Small 2 (15 GB) passt auf 16 GB.' }, { q: 'Welche neueren lokalen Modelle sind seit September erschienen?', a: 'Drei bemerkenswerte Neuzugänge bei Ollama: Gemma 4 gibt es jetzt auch als 12B-Modell (256K Kontext, etwa 8 GB) und als dichtes 31B-Modell (256K Kontext, 19–20 GB) neben E2B, E4B und 26B-A4B; NVIDIA Nemotron 3.5 Lightning (`ollama run nemotron-3.5-lightning`) ist ein 30B-Mixture-of-Experts-Modell mit 3B aktiven Parametern, 19–25 GB, gebaut für dauerhaft laufende Agenten mit bis zu 1M Kontext; und IBM Granite 4.2 (`ollama run granite4.2`, Apache 2.0, 128K Kontext) gibt es in 3B (2,2 GB), 8B (5,3 GB) und 30B (18 GB). Keines ändert die obigen Empfehlungen: Qwen3.8-27B bleibt die beste Gesamtwahl für 24 GB, doch Granite 4.2 8B und Gemma 4 12B sind auf Rechnern mit 8–16 GB einen Test wert.' }, { q: 'Sind diese Modelle kostenlos zur kommerziellen Nutzung?', a: 'Ja, alle fünf Modelle sind für kommerzielle Nutzung genehmigt: Qwen3.8-27B, Qwen2.5-Coder 7B und Gemma 4 (sowohl 26B-A4B als auch E2B) stehen laut ihren offiziellen Modellkarten unter der Apache-2.0-Lizenz, und Phi-4-mini ist MIT-lizenziert. Überprüfen Sie immer die Lizenzbedingungen für Ihre Gerichtsbarkeit vor dem Deployment.' }, { q: 'Was bedeutet Q4_K_M-Quantisierung?', a: 'Q4_K_M ist ein 4-Bit-Quantisierungsschema (eine Methode, um Modellgewichte zu komprimieren), das von llama.cpp und Ollama angeboten wird. Es reduziert Qwen3.8-27B von ~56 GB (volle BF16-Präzision) auf ~24 GB (quantisiert) mit minimalem Qualitätsverlust. Ollama wendet Q4_K_M automatisch an.' }, { q: 'Kann ich diese Modelle vollständig offline ausführen?', a: 'Ja. Alle fünf Modelle laufen vollständig offline, sobald sie auf Ihre Maschine heruntergeladen sind. Laden Sie über Ollama herunter, laden Sie lokal und Inferenz findet zu 100% auf Ihrer Hardware ohne Netzwerkaufrufe statt. Dies ist ein Schlüsselvorteil gegenüber Cloud-APIs: gut geeignet für vertrauliche Dokumente, isolierte Netzwerke und datenschutzsensible Workloads (die DSGVO-Konformität hängt weiterhin von Ihrem Gesamtaufbau ab, nicht allein vom Modell).' }, { q: 'Warum zeigt die Benchmark-Tabelle keinen MMLU-, HumanEval- oder AIME-Wert für Qwen3.8-27B?', a: 'Die offizielle Qwen3.8-27B-Modellkarte von Alibaba veröffentlicht keine MMLU-, HumanEval- oder AIME-Werte für dieses Modell -- diese Angaben sind tatsächlich nicht offengelegt, keine Auslassung dieser Seite. Die von Alibaba veröffentlichten Benchmarks sind GPQA Diamond (89,2%), SWE-bench Pro (61,7%), LiveCodeBench v6 (90,3%) und Terminal-Bench 2.1 (73,0%), alle oben aufgeführt. Falls Sie ein ähnlich großes Modell mit veröffentlichtem MMLU-/HumanEval-Wert benötigen: Qwen2.5-Coder 7B (88% HumanEval) und Phi-4-mini (67,3% MMLU) geben diese Werte an. Weitere Qwen3-Größen (8B, 14B, 32B) und der Vergleich mit DeepSeek und Llama finden Sie unter [Qwen vs. Llama vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral).' }, { q: 'Wie hoch sind die HumanEval-, GSM8K- und AIME-Werte der Qwen3-Familie, und wie schneidet sie im Hugging Face Open LLM Leaderboard ab?', a: 'Die offiziell vom Qwen-Team veröffentlichten Werte (Technical Report) lauten: Qwen3-8B erreicht 72,0% bei HumanEval und 84,2% bei GSM8K; Qwen3-32B (nach dem Post-Training) erreicht 81,4% bei AIME 2024 und 72,9% bei AIME 2025. Diese Zahlen unterscheiden sich von der oben empfohlenen Auswahl Qwen3.8-27B -- die Qwen3.8-27B-Modellkarte von Alibaba veröffentlicht für dieses spezifische Modell keine HumanEval-, GSM8K- oder MMLU-Werte (siehe vorherige Frage). Wer Qwen3-Größen mit DeepSeek oder Llama bei genau diesen Benchmarks vergleichen möchte, sollte die Qwen3-8B/32B-Werte oben verwenden, nicht die nicht offengelegten Felder von Qwen3.8-27B. Für laufend aktualisierte Open-Weight-Rankings zwischen Qwen, DeepSeek und Llama bei MMLU, HumanEval und MATH siehe das live [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard) -- die Platzierungen verändern sich mit jedem neu eingereichten Checkpoint, weshalb diese Seite meldet, was jede Modellkarte offiziell offenlegt, statt eine Momentaufnahme eines Live-Leaderboards, die innerhalb weniger Tage veraltet wäre.' }, { q: 'Wie vergleichen sich diese Modelle mit aktuellen Frontier-Cloud-Modellen?', a: 'Qwen3.8-27B und Gemma 4 26B-A4B nähern sich bei Text der Leistung früherer Frontier-Cloud-Modelle. Aktuelle Frontier-Cloud-Modelle bleiben bei komplexem Reasoning und Vision-Aufgaben voraus. Für Nur-Text-Arbeit lohnen sich lokale Modelle vor allem wegen Datenschutz, Kosten und Geschwindigkeit.' }, { q: 'Muss ich bei der Verwendung von lokalen LLMs die DSGVO beachten?', a: 'Ja. Die Datenschutz-Grundverordnung (DSGVO) der EU erlaubt lokale Inferenz als Teil einer rechtmäßigen Datenverarbeitung (Artikel 28), schreibt aber weiterhin Datenschutzmaßnahmen vor (Artikel 32). Lokale LLMs wie Qwen3.8-27B und Gemma 4 26B-A4B laufen vollständig auf lokaler Hardware ohne externe Datenübertragung -- das entfällt die Frage der Drittlandsübermittlung, die eine Cloud-API aufwerfen würde, und unterstützt (erfüllt aber nicht allein) die Sicherheitsanforderungen aus Artikel 32. Die tatsächliche DSGVO-Konformität hängt weiterhin von Ihrer Organisation ab: 1) Modellherkunft dokumentieren, 2) lokale Hardware-Sicherheit gewährleisten, 3) Zugriffskontrolle implementieren, 4) den Datenschutzbeauftragten (falls erforderlich) informieren. Dies ist keine Rechtsberatung; konsultieren Sie für Ihre konkrete Verarbeitung eine Datenschutz-Fachperson.' }, { q: 'Sind diese Modelle für den deutschen Mittelstand geeignet?', a: 'Sie können eine gute Grundlage sein. Qwen3.8-27B und Gemma 4 26B-A4B unterstützen typische IT-Sicherheitsanforderungen im Mittelstand: 1) BSI-Grundschutz: Lokales Deployment erfüllt einen Teil der BSI-Anforderungen zu Datenschutz und Systemzugang, eine vollständige Grundschutz-Konformität hängt aber von der gesamten Systemumgebung ab, nicht vom Modell allein, 2) DACH-Kompatibilität: Modelle laufen auf Standard-Unternehmens-Infrastruktur, 3) Kosteneffizienz: Nach Initial-Hardware-Investment keine Cloud-Gebühren, 4) Datensouveränität: Alle Daten bleiben on-premise.' }] },
+          id: 'common-questions', title: 'Häufig gestellte Fragen', faqs: [{ q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+            { q: "Wie viel Speicher braucht Qwen4-35B-A3B im Vergleich zu Qwen3.8-27B?", a: "Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) ist Qwen4-35B-A3B ein Mixture-of-Experts-Modell unter Apache 2.0 mit 35B Gesamt- und 3B aktiven Parametern sowie einem Kontextfenster von 1M Token. Das Standard-Tag `qwen4` bei [Ollama](https://ollama.com/library/qwen4) (q4_K_M) ist ein Download von 37 GB, etwa doppelt so groß wie die 18 GB von `qwen3.8:27b`, und ein Mixture-of-Experts-Modell lädt weiterhin alle Experten in den Speicher. Qwen hat seine Ergebnisse nur als Bild veröffentlicht, weshalb diese Seite keine Zahlen nennt, und PromptQuorum hat Qwen4-35B-A3B nicht getestet. Es ist bisher das einzige offene Qwen4-Modell, ein kleines Qwen4 für Rechner mit 8–16 GB gibt es also noch nicht, und die obige Rangliste bleibt unverändert." },            { q: "Welche anderen neuen Open-Weight-Modelle sind zu groß oder zu spezialisiert für die Top fünf?", a: "PromptQuorum hat keines davon getestet. Qwen3.8-Flash-Next (125B gesamt, rund 6B aktiv, 256K Kontext) ist bei [Ollama](https://ollama.com/library/qwen3.8-flash-next) nur als 105-GB-MLX-Build gelistet. Laguna XS 2.1 ist ein Mixture-of-Experts-Modell mit 33B Parametern und 3B aktiven, einem Ollama-Download von 20 GB und 256K Kontext, ausgelegt für agentisches Programmieren. Devstral Small 2 ist ein Download von 15 GB mit einem bei Ollama gelisteten Kontextfenster von 384K und passt zu Programmier-Rechnern mit 16 GB. gpt-oss von OpenAI gibt es als `gpt-oss:20b` (rund 14 GB) und `gpt-oss:120b` (65 GB). Sie sind Optionen für bestimmte Hardware oder Programmier-Workflows, kein Ersatz für die fünf Empfehlungen oben." }, { q: 'Was ist das beste lokale LLM 2026?', a: 'Qwen3.8-27B ist 2026 das beste lokale LLM: 89.2% GPQA Diamond, 61.7% SWE-bench Pro, ~24 GB RAM und 262K Kontext. Für spezifische Anwendungsfälle: Gemma 4 26B-A4B für Reasoning (88,3% AIME 2026, 16–19 GB RAM), Qwen2.5-Coder 7B für Code (~5 GB), Phi-4-mini für CPU-only (~2,5 GB) und Gemma 4 E2B für kleine Geräte (~2 GB).' }, { q: 'Wie viel RAM brauche ich für Qwen3.8-27B?', a: 'Qwen3.8-27B erfordert etwa ~24 GB RAM bei Q4_K_M-Quantisierung. Eine GPU mit 24 GB VRAM (RTX 4090, RTX 3090) oder ein Mac mit 32 GB+ Unified Memory (macOS belegt etwa 8 GB) läuft; bei 16 GB wird es knapp. Es ist bereits offiziell in der Ollama-Bibliothek verfügbar: `ollama pull qwen3.8:27b`. Bei weniger als 16 GB verwenden Sie Gemma 4 12B (rund 8 GB bei Ollama) oder ein kleineres Modell; die MoE-Variante Qwen3.6-35B-A3B passt mit 23 GB Download ebenfalls nicht.' }, { q: 'Ist Gemma 4 26B-A4B besser als Qwen3.8-27B?', a: 'Das hängt von der Aufgabe ab. Gemma 4 26B-A4B ist das einzige der beiden Modelle mit veröffentlichtem AIME-2026-Wert (88.3%) und generiert dank Mixture-of-Experts-Design nahezu mit der Geschwindigkeit eines 4B-Modells. Bei den Benchmarks, die beide Hersteller veröffentlichen, liegt Qwen3.8-27B vorn: GPQA Diamond 89.2% gegenüber 82.3% und LiveCodeBench v6 90.3% gegenüber 77.1% (Herstellerangaben, jeweils mit eigenem Evaluierungs-Setup). Für allgemeine Aufgaben (Schreiben, Analyse, Mehrsprachigkeit, Vision) ist Qwen3.8-27B vielseitiger und nativ multimodal. Gemma 4 26B-A4B benötigt 16–19 GB (Download-Größe in Ollama), Qwen3.8-27B ~24 GB RAM -- beide laden alle Parameter in den Speicher, unabhängig von den aktiven.' }, { q: 'Was ist das beste lokale LLM für 8 GB RAM?', a: 'Phi-4-mini (~2,5-3,5 GB bei Q4_K_M) ist die beste Wahl für 8-GB-Maschinen und lässt viel Platz für Systemprozesse. Weder Qwen3.8-27B (~24 GB) noch Gemma 4 26B-A4B (16–19 GB) passen in 8 GB -- dafür braucht es 16-24 GB oder mehr.' }, { q: 'Was ist das beste lokale LLM für Codierung 2026?', a: 'Qwen2.5-Coder 7B erreicht 88% HumanEval und ist eine starke Wahl unter 10 GB RAM; es wurde gezielt auf Code trainiert. Mit 24+ GB RAM ist Qwen3.8-27B (61,7 SWE-bench Pro laut Qwen, 18 GB) die stärkere Coding-Wahl, und Devstral Small 2 (15 GB) passt auf 16 GB.' }, { q: 'Welche neueren lokalen Modelle sind seit September erschienen?', a: 'Drei bemerkenswerte Neuzugänge bei Ollama: Gemma 4 gibt es jetzt auch als 12B-Modell (256K Kontext, etwa 8 GB) und als dichtes 31B-Modell (256K Kontext, 19–20 GB) neben E2B, E4B und 26B-A4B; NVIDIA Nemotron 3.5 Lightning (`ollama run nemotron-3.5-lightning`) ist ein 30B-Mixture-of-Experts-Modell mit 3B aktiven Parametern, 19–25 GB, gebaut für dauerhaft laufende Agenten mit bis zu 1M Kontext; und IBM Granite 4.2 (`ollama run granite4.2`, Apache 2.0, 128K Kontext) gibt es in 3B (2,2 GB), 8B (5,3 GB) und 30B (18 GB). Keines ändert die obigen Empfehlungen: Qwen3.8-27B bleibt die beste Gesamtwahl für 24 GB, doch Granite 4.2 8B und Gemma 4 12B sind auf Rechnern mit 8–16 GB einen Test wert.' }, { q: 'Sind diese Modelle kostenlos zur kommerziellen Nutzung?', a: 'Ja, alle fünf Modelle sind für kommerzielle Nutzung genehmigt: Qwen3.8-27B, Qwen2.5-Coder 7B und Gemma 4 (sowohl 26B-A4B als auch E2B) stehen laut ihren offiziellen Modellkarten unter der Apache-2.0-Lizenz, und Phi-4-mini ist MIT-lizenziert. Überprüfen Sie immer die Lizenzbedingungen für Ihre Gerichtsbarkeit vor dem Deployment.' }, { q: 'Was bedeutet Q4_K_M-Quantisierung?', a: 'Q4_K_M ist ein 4-Bit-Quantisierungsschema (eine Methode, um Modellgewichte zu komprimieren), das von llama.cpp und Ollama angeboten wird. Es reduziert Qwen3.8-27B von ~56 GB (volle BF16-Präzision) auf ~24 GB (quantisiert) mit minimalem Qualitätsverlust. Ollama wendet Q4_K_M automatisch an.' }, { q: 'Kann ich diese Modelle vollständig offline ausführen?', a: 'Ja. Alle fünf Modelle laufen vollständig offline, sobald sie auf Ihre Maschine heruntergeladen sind. Laden Sie über Ollama herunter, laden Sie lokal und Inferenz findet zu 100% auf Ihrer Hardware ohne Netzwerkaufrufe statt. Dies ist ein Schlüsselvorteil gegenüber Cloud-APIs: gut geeignet für vertrauliche Dokumente, isolierte Netzwerke und datenschutzsensible Workloads (die DSGVO-Konformität hängt weiterhin von Ihrem Gesamtaufbau ab, nicht allein vom Modell).' }, { q: 'Warum zeigt die Benchmark-Tabelle keinen MMLU-, HumanEval- oder AIME-Wert für Qwen3.8-27B?', a: 'Die offizielle Qwen3.8-27B-Modellkarte von Alibaba veröffentlicht keine MMLU-, HumanEval- oder AIME-Werte für dieses Modell -- diese Angaben sind tatsächlich nicht offengelegt, keine Auslassung dieser Seite. Die von Alibaba veröffentlichten Benchmarks sind GPQA Diamond (89,2%), SWE-bench Pro (61,7%), LiveCodeBench v6 (90,3%) und Terminal-Bench 2.1 (73,0%), alle oben aufgeführt. Falls Sie ein ähnlich großes Modell mit veröffentlichtem MMLU-/HumanEval-Wert benötigen: Qwen2.5-Coder 7B (88% HumanEval) und Phi-4-mini (67,3% MMLU) geben diese Werte an. Weitere Qwen3-Größen (8B, 14B, 32B) und der Vergleich mit DeepSeek und Llama finden Sie unter [Qwen vs. Llama vs. Mistral](/de/local-llms/qwen-vs-llama-vs-mistral).' }, { q: 'Wie hoch sind die HumanEval-, GSM8K- und AIME-Werte der Qwen3-Familie, und wie schneidet sie im Hugging Face Open LLM Leaderboard ab?', a: 'Die offiziell vom Qwen-Team veröffentlichten Werte (Technical Report) lauten: Qwen3-8B erreicht 72,0% bei HumanEval und 84,2% bei GSM8K; Qwen3-32B (nach dem Post-Training) erreicht 81,4% bei AIME 2024 und 72,9% bei AIME 2025. Diese Zahlen unterscheiden sich von der oben empfohlenen Auswahl Qwen3.8-27B -- die Qwen3.8-27B-Modellkarte von Alibaba veröffentlicht für dieses spezifische Modell keine HumanEval-, GSM8K- oder MMLU-Werte (siehe vorherige Frage). Wer Qwen3-Größen mit DeepSeek oder Llama bei genau diesen Benchmarks vergleichen möchte, sollte die Qwen3-8B/32B-Werte oben verwenden, nicht die nicht offengelegten Felder von Qwen3.8-27B. Für laufend aktualisierte Open-Weight-Rankings zwischen Qwen, DeepSeek und Llama bei MMLU, HumanEval und MATH siehe das live [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard) -- die Platzierungen verändern sich mit jedem neu eingereichten Checkpoint, weshalb diese Seite meldet, was jede Modellkarte offiziell offenlegt, statt eine Momentaufnahme eines Live-Leaderboards, die innerhalb weniger Tage veraltet wäre.' }, { q: 'Wie vergleichen sich diese Modelle mit aktuellen Frontier-Cloud-Modellen?', a: 'Qwen3.8-27B und Gemma 4 26B-A4B nähern sich bei Text der Leistung früherer Frontier-Cloud-Modelle. Aktuelle Frontier-Cloud-Modelle bleiben bei komplexem Reasoning und Vision-Aufgaben voraus. Für Nur-Text-Arbeit lohnen sich lokale Modelle vor allem wegen Datenschutz, Kosten und Geschwindigkeit.' }, { q: 'Muss ich bei der Verwendung von lokalen LLMs die DSGVO beachten?', a: 'Ja. Die Datenschutz-Grundverordnung (DSGVO) der EU erlaubt lokale Inferenz als Teil einer rechtmäßigen Datenverarbeitung (Artikel 28), schreibt aber weiterhin Datenschutzmaßnahmen vor (Artikel 32). Lokale LLMs wie Qwen3.8-27B und Gemma 4 26B-A4B laufen vollständig auf lokaler Hardware ohne externe Datenübertragung -- das entfällt die Frage der Drittlandsübermittlung, die eine Cloud-API aufwerfen würde, und unterstützt (erfüllt aber nicht allein) die Sicherheitsanforderungen aus Artikel 32. Die tatsächliche DSGVO-Konformität hängt weiterhin von Ihrer Organisation ab: 1) Modellherkunft dokumentieren, 2) lokale Hardware-Sicherheit gewährleisten, 3) Zugriffskontrolle implementieren, 4) den Datenschutzbeauftragten (falls erforderlich) informieren. Dies ist keine Rechtsberatung; konsultieren Sie für Ihre konkrete Verarbeitung eine Datenschutz-Fachperson.' }, { q: 'Sind diese Modelle für den deutschen Mittelstand geeignet?', a: 'Sie können eine gute Grundlage sein. Qwen3.8-27B und Gemma 4 26B-A4B unterstützen typische IT-Sicherheitsanforderungen im Mittelstand: 1) BSI-Grundschutz: Lokales Deployment erfüllt einen Teil der BSI-Anforderungen zu Datenschutz und Systemzugang, eine vollständige Grundschutz-Konformität hängt aber von der gesamten Systemumgebung ab, nicht vom Modell allein, 2) DACH-Kompatibilität: Modelle laufen auf Standard-Unternehmens-Infrastruktur, 3) Kosteneffizienz: Nach Initial-Hardware-Investment keine Cloud-Gebühren, 4) Datensouveränität: Alle Daten bleiben on-premise.' }] },
         sources: {
           id: 'sources', title: 'Quellen', items: ['**Hugging Face.** (2026). "Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard](https://huggingface.co/spaces/open-llm-leaderboard) -- Echtzeit MMLU-, HumanEval- und MATH-Benchmark-Platzierungen über alle Open-Weight-Modelle.', '**Ollama.** (2026). "Ollama Model Library." [ollama.com/library](https://ollama.com/library) -- Verfügbare Modelle mit Download-Größen, Quantisierungsoptionen und Ollama-Befehlen.', '**Alibaba Qwen Team.** (2026). "Qwen3.8-27B Model Card." [huggingface.co/Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) -- Offizielle Benchmark-Ergebnisse (GPQA Diamond, SWE-bench Pro, LiveCodeBench v6), Lizenz und Vision-Language-Fähigkeiten von Qwen3.8-27B.', '**Qwen Team.** "Qwen3 Technical Report." [arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388) -- Offizielle HumanEval-, GSM8K- und AIME-Werte für die Basismodelle Qwen3-8B und Qwen3-32B.'] },
       },
-schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'https://www.promptquorum.com/de/local-llms/best-local-llms-2026', 'inLanguage': 'de', headline: 'Beste lokale LLMs 2026: Qwen3.8-27B, Gemma 4 und Phi-4-mini im Ranking', description: 'Beste lokale LLMs 2026 im Vergleich: Qwen3.8-27B gewinnt (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B für Reasoning, Qwen2.5-Coder 7B für Code.', datePublished: '2026-04-04', dateModified: '2026-12-11', author: { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, proficiencyLevel: 'Beginner', about: [{ '@type': 'Thing', name: 'Qwen3.8-27B' }, { '@type': 'Thing', name: 'Gemma 4 26B-A4B' }, { '@type': 'Thing', name: 'Qwen2.5-Coder 7B' }, { '@type': 'Thing', name: 'Phi-4-mini' }, { '@type': 'Thing', name: 'MMLU-Benchmark' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
+schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'https://www.promptquorum.com/de/local-llms/best-local-llms-2026', 'inLanguage': 'de', headline: 'Beste lokale LLMs 2026: Qwen3.8-27B, Gemma 4 und Phi-4-mini im Ranking', description: 'Beste lokale LLMs 2026 im Vergleich: Qwen3.8-27B gewinnt (89.2% GPQA Diamond, 24 GB). Gemma 4 26B-A4B für Reasoning, Qwen2.5-Coder 7B für Code.', datePublished: '2026-04-04', dateModified: '2026-12-12', author: { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' }, publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' }, proficiencyLevel: 'Beginner', about: [{ '@type': 'Thing', name: 'Qwen3.8-27B' }, { '@type': 'Thing', name: 'Gemma 4 26B-A4B' }, { '@type': 'Thing', name: 'Qwen2.5-Coder 7B' }, { '@type': 'Thing', name: 'Phi-4-mini' }, { '@type': 'Thing', name: 'MMLU-Benchmark' }], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] } },
       itemListSchema: { '@context': 'https://schema.org', '@type': 'ItemList', 'inLanguage': 'de', name: 'Beste lokale LLMs 2026 -- Benchmark-Vergleich', numberOfItems: 5, itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Qwen3.8-27B', description: 'GPQA Diamond 89.2%, SWE-bench Pro 61.7%. ~24 GB RAM bei Q4_K_M. 262K Kontext. Bestes lokales LLM 2026.' }, { '@type': 'ListItem', position: 2, name: 'Gemma 4 26B-A4B', description: 'AIME 2026: 88,3%. 16–19 GB RAM. MoE-Architektur, ~4B aktive Parameter. Bestes Reasoning.' }, { '@type': 'ListItem', position: 3, name: 'Qwen2.5-Coder 7B', description: 'HumanEval 88%, EvalPlus 78%. ~5 GB RAM. Für Code-Generierung gebaut.' }, { '@type': 'ListItem', position: 4, name: 'Phi-4-mini 3.8B', description: 'MMLU 67.3%. ~2,5 GB RAM. 30-50 Token/Sekunde auf CPU. Bestes CPU-only/Edge-Modell.' }, { '@type': 'ListItem', position: 5, name: 'Gemma 4 E2B', description: '2,3B effektive Parameter. ~2 GB VRAM. 128K Kontext. Bestes kleines Modell für SBC.' }] },
     },
 
@@ -1376,7 +1381,7 @@ schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'http
       metaDescription: 'Meilleur LLM local 2026 : Qwen3.8-27B en tête (89,2 % GPQA Diamond, 24 GB). Gemma 4 26B-A4B pour le raisonnement, Qwen2.5-Coder 7B pour le code.',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-fr.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**Meilleurs LLM locaux en 2026 : Qwen3.8-27B (global, vision-langage native, ~24 Go de RAM), Gemma 4 26B-A4B (raisonnement, 16–19 Go), Qwen2.5-Coder 7B (code, ~5 Go), Phi-4-mini (CPU uniquement, ~2,5 Go) et Gemma 4 E2B (petit modèle, ~2 Go).**',
       audience: 'Débutants qui utilisent leur premier LLM local sur du matériel grand public',
       readTime: '10 min de lecture',
@@ -1392,7 +1397,7 @@ schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'http
           '**Meilleur CPU uniquement :** Phi-4-mini -- 67,3 % MMLU, ~2,5 GB RAM, 30-50 tok/s sur n\'importe quel CPU (`ollama run phi4-mini`)',
           '**Meilleur petit modèle :** Gemma 4 E2B -- 2,3 Md de paramètres effectifs, ~2 GB RAM, contexte 128K (`ollama pull gemma4:e2b`)',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: 'Points clés', anchor: '#key-takeaways' },
@@ -1444,7 +1449,7 @@ schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'http
           title: '#1 Qwen3.8-27B -- Meilleur LLM local global en 2026',
           content: [
             '**Qwen3.8-27B est le meilleur LLM local pour la plupart des utilisateurs en 2026.** 89,2 % GPQA Diamond, 61,7 % SWE-bench Pro -- tient dans ~24 GB RAM avec Q4_K_M. Contrairement au précédent Qwen3.6 27B, c\'est un modèle vision-langage natif -- il comprend les images et la vidéo directement, pas seulement le texte. Contexte natif de 262K tokens (extensible à 1M).',
-            'Cette architecture dense de 27B remplace la génération précédente de Qwen3 (désormais obsolète) et nécessite bien plus de RAM. Les machines avec 16 GB devraient plutôt utiliser la variante MoE Qwen3.6-35B-A3B ou un modèle plus petit.',
+            'Cette architecture dense de 27B remplace la génération précédente de Qwen3 (désormais obsolète) et nécessite bien plus de RAM. Les machines avec 16 GB devraient plutôt utiliser Gemma 4 12B (environ 8 GB sur Ollama) ou un autre modèle plus petit ; la variante MoE Qwen3.6-35B-A3B pèse 23 GB en téléchargement Ollama et n\'est donc pas une option plus légère.',
           ],
           rows: [
             { 'Spécification': 'GPQA Diamond', 'Valeur': '89,2 %' },
@@ -1536,7 +1541,7 @@ schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'http
           items: [
             '**<4 GB RAM (CPU uniquement)**: Phi-4-mini (`ollama run phi4-mini`) -- meilleur suivi d\'instructions avec un minimum de RAM.',
             '**2-4 GB RAM (tiny/edge)**: Gemma 4 E2B (`ollama pull gemma4:e2b`) -- modèle viable le plus petit, contexte 128K.',
-            '**8-16 GB RAM**: Phi-4-mini ou la variante MoE Qwen3.6-35B-A3B -- Qwen3.8-27B (~24 GB) ne tient plus confortablement à ce niveau.',
+            '**8-16 GB RAM**: Phi-4-mini ou Gemma 4 12B (`ollama pull gemma4:12b`, environ 8 GB) -- Qwen3.8-27B (~24 GB) ne tient plus confortablement à ce niveau.',
             '**24 GB+ VRAM/RAM (meilleure qualité globale)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) -- meilleure qualité globale à ce niveau.',
             '**Tâches de code**: Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`) sur petites machines ; Devstral Small 2 (`ollama run devstral-small-2`) avec 16 GB ; Qwen3.8-27B avec 24+ GB RAM -- consultez [Meilleurs LLM locaux pour coder](/fr/local-llms/best-local-llms-for-coding).',
             '**Raisonnement / mathématiques**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`, 16–19 GB RAM) -- 88,3 % AIME 2026.',
@@ -1573,6 +1578,7 @@ schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'http
             { q: 'Quels sont les scores HumanEval, GSM8K et AIME de la famille Qwen3, et quel est son classement dans le Hugging Face Open LLM Leaderboard ?', a: 'Les scores officiels publiés par l\'équipe Qwen (Technical Report) sont : Qwen3-8B obtient 72,0 % sur HumanEval et 84,2 % sur GSM8K ; Qwen3-32B (post-entraîné) obtient 81,4 % sur AIME 2024 et 72,9 % sur AIME 2025. Ces chiffres sont distincts du choix Qwen3.8-27B mentionné plus haut -- la fiche modèle Qwen3.8-27B d\'Alibaba ne publie pas de score HumanEval, GSM8K ou MMLU pour ce modèle précis (voir la question précédente), donc pour comparer les tailles de Qwen3 à DeepSeek ou Llama sur ces benchmarks exacts, utilisez les scores Qwen3-8B/32B ci-dessus, pas les champs non divulgués de Qwen3.8-27B. Pour des classements de modèles ouverts mis à jour en continu entre Qwen, DeepSeek et Llama sur MMLU, HumanEval et MATH, consultez le [Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard) en direct -- les positions évoluent à chaque nouveau checkpoint soumis, donc cette page rapporte ce que la fiche officielle de chaque laboratoire divulgue, plutôt qu\'un instantané d\'un classement en direct qui serait obsolète en quelques jours.' },
             { q: 'Comment ces modèles se comparent-ils aux modèles frontier cloud actuels ?', a: 'Qwen3.8-27B et Gemma 4 26B-A4B approchent d\'anciens modèles frontier sur le texte, mais les modèles frontier actuels restent devant sur le raisonnement complexe et la vision. Choisissez le local pour la confidentialité, le coût et la vitesse.' },
             { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+            { q: "De combien de mémoire Qwen4-35B-A3B a-t-il besoin par rapport à Qwen3.8-27B ?", a: "Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen4-35B-A3B est un modèle à mélange d'experts sous licence Apache 2.0, avec 35B de paramètres au total, 3B actifs et une fenêtre de contexte de 1M de tokens. Le tag `qwen4` par défaut sur [Ollama](https://ollama.com/library/qwen4) (q4_K_M) représente un téléchargement de 37 GB, soit près du double des 18 GB de `qwen3.8:27b`, et un modèle à mélange d'experts charge toujours tous les experts en mémoire. Qwen n'a publié ses scores que sous forme d'image, cette page ne cite donc aucun chiffre, et PromptQuorum n'a pas testé Qwen4-35B-A3B. C'est jusqu'ici le seul modèle Qwen4 ouvert : il n'existe pas encore de petit Qwen4 pour les machines de 8–16 GB, et le classement ci-dessus reste inchangé." },            { q: "Quels autres nouveaux modèles à poids ouverts sont trop gros ou trop spécialisés pour le top cinq ?", a: "PromptQuorum n'a testé aucun d'entre eux. Qwen3.8-Flash-Next (125B au total, environ 6B actifs, contexte de 256K) n'est listé sur [Ollama](https://ollama.com/library/qwen3.8-flash-next) que sous la forme d'un build MLX de 105 GB. Laguna XS 2.1 est un modèle à mélange d'experts de 33B avec 3B actifs, un téléchargement Ollama de 20 GB et un contexte de 256K, conçu pour le codage agentique. Devstral Small 2 est un téléchargement de 15 GB avec une fenêtre de contexte de 384K listée sur Ollama, adapté aux machines de 16 GB dédiées au code. gpt-oss d'OpenAI existe en `gpt-oss:20b` (environ 14 GB) et `gpt-oss:120b` (65 GB). Ce sont des options pour du matériel ou des flux de codage précis, pas des remplaçants des cinq choix ci-dessus." },
           ],
         },
         commonMistakes: {
@@ -1644,7 +1650,7 @@ schema: {
         'url': 'https://www.promptquorum.com/fr/local-llms/best-local-llms-2026',
         headline: 'Meilleurs LLMs locaux en 2026 : Qwen3.8-27B, Gemma 4 et Phi-4-mini classés',
         description: 'Meilleur LLM local 2026 : Qwen3.8-27B en tête (89,2 % GPQA Diamond, 24 GB). Gemma 4 26B-A4B pour le raisonnement, Qwen2.5-Coder 7B pour le code.',
-        dateModified: '2026-12-11',
+        dateModified: '2026-12-12',
         'datePublished': '2026-04-04',
         author: { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1668,7 +1674,7 @@ schema: {
       metaDescription: '2026年のローカルLLMランキング。Qwen3.8-27B（GPQA Diamond 89.2%、約24GB）とGemma 4 26B-A4Bを比較し、コード用・CPU用のおすすめモデルも紹介します。',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-ja.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**2026年現在、最良のローカルLLMはQwen3.8-27B（総合最高、ネイティブのビジョン言語対応、約24GBのRAM）、Gemma 4 26B-A4B（推論最高、16〜19GBのRAM）、Qwen2.5-Coder 7B（コーディング最高、約5GBのRAM）、Phi-4-mini（CPU専用最高、約2.5GBのRAM）、Gemma 4 E2B（小型モデル最高、約2GBのRAM）です。**',
       audience: 'コンシューマー向けハードウェアで初めてローカルLLMを実行する初心者',
       readTime: '10分で読める',
@@ -1684,7 +1690,7 @@ schema: {
           '**CPU専用最高:** Phi-4-mini -- MMLU 67.3%、約2.5GB RAM、どのCPUでも30〜50 tok/秒（`ollama run phi4-mini`）',
           '**小型最高:** Gemma 4 E2B -- 有効パラメータ2.3B、約2GB RAM、128Kコンテキスト（`ollama pull gemma4:e2b`）',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: '重要ポイント', anchor: '#key-takeaways' },
@@ -1736,7 +1742,7 @@ schema: {
           title: '#1 Qwen3.8-27B -- 2026年の総合性能最高ローカルLLM',
           content: [
             'Qwen3.8-27Bは、2026年時点でほとんどのユーザーにとって最高のローカルLLMです。GPQA Diamond 89.2%、SWE-bench Pro 61.7%を達成し、Q4_K_Mで約24GBのRAMに収まります。従来のQwen3.6 27Bと異なり、ネイティブのビジョン言語モデルです——テキストだけでなく画像や動画も直接理解します。ネイティブ262Kトークン（拡張で1Mまで）のコンテキストウィンドウを備えています。',
-            'この高密度27Bアーキテクチャは前世代のQwen3（現在は非推奨）を置き換えるもので、必要なRAMは大幅に増えています。16GBのマシンにはMoEバリアントのQwen3.6-35B-A3Bまたはより小型のモデルをお勧めします。',
+            'この高密度27Bアーキテクチャは前世代のQwen3（現在は非推奨）を置き換えるもので、必要なRAMは大幅に増えています。16GBのマシンにはGemma 4 12B（Ollamaで約8GB）またはより小型のモデルをお勧めします。MoEバリアントのQwen3.6-35B-A3BはOllamaのダウンロードが23GBあり、小型の選択肢ではありません。',
           ],
           rows: [
             { '仕様': 'GPQA Diamond', '値': '89.2%' },
@@ -1828,7 +1834,7 @@ schema: {
           items: [
             '**4GB未満、CPU専用**: Phi-4-mini（`ollama run phi4-mini`）-- CPUのみでの最高品質。',
             '**2～4GB、小型/エッジ**: Gemma 4 E2B（`ollama pull gemma4:e2b`）-- 小型クラスで最高。',
-            '**8～16GB RAM**: Phi-4-miniまたはMoEバリアントのQwen3.6-35B-A3B -- Qwen3.8-27B（約24GB）はこの帯域には収まりにくくなりました。',
+            '**8～16GB RAM**: Phi-4-miniまたはGemma 4 12B（`ollama pull gemma4:12b`、約8GB） -- Qwen3.8-27B（約24GB）はこの帯域には収まりにくくなりました。',
             '**24GB以上のVRAM/RAM（総合性能最高）**: Qwen3.8-27B（`ollama pull qwen3.8:27b`）-- 総合性能最高。',
             '**コードタスク**: 小型マシンではQwen2.5-Coder 7B（`ollama run qwen2.5-coder:7b`）、16GBならDevstral Small 2（`ollama run devstral-small-2`）、24GB以上のRAMならQwen3.8-27B。詳細は[Best Local LLMs for Coding](/ja/local-llms/best-local-llms-for-coding)を参照。',
             '**推論/数学**: Gemma 4 26B-A4B（16〜19GB RAM、AIME 2026 88.3%）。',
@@ -1852,7 +1858,7 @@ schema: {
           title: 'よくある質問',
           faqs: [
             { q: '2026年の最高のローカルLLMは何ですか？', a: 'Qwen3.8-27Bが2026年時点の総合最高のローカルLLMです -- GPQA Diamond 89.2%、SWE-bench Pro 61.7%、Q4_K_Mで約24GB RAM、262Kコンテキスト。用途別では、推論と数学にはGemma 4 26B-A4B（AIME 2026 88.3%、16〜19GB RAM）、コーディングにはQwen2.5-Coder 7B（約5GB RAM）、CPU専用にはPhi-4-mini（約2.5GB RAM）、最小RAMフットプリントにはGemma 4 E2B（約2GB RAM）が最適です。' },
-            { q: 'Qwen3.8-27Bにはどれくらいのメモリが必要ですか？', a: 'Qwen3.8-27BはQ4_K_M量子化で約24GBのRAMが必要です。24GBのVRAMを搭載したGPU（RTX 4090、RTX 3090）や32GB以上のユニファイドメモリを持つMac（macOSが約8GBを使用）であれば動作し、16GBのカードでは厳しくなります。Ollama公式ライブラリに既に登録されています: `ollama pull qwen3.8:27b`。16GB未満の場合はMoEバリアントのQwen3.6-35B-A3Bまたはより小型のモデルを使用してください。' },
+            { q: 'Qwen3.8-27Bにはどれくらいのメモリが必要ですか？', a: 'Qwen3.8-27BはQ4_K_M量子化で約24GBのRAMが必要です。24GBのVRAMを搭載したGPU（RTX 4090、RTX 3090）や32GB以上のユニファイドメモリを持つMac（macOSが約8GBを使用）であれば動作し、16GBのカードでは厳しくなります。Ollama公式ライブラリに既に登録されています: `ollama pull qwen3.8:27b`。16GB未満の場合はGemma 4 12B（Ollamaで約8GB）またはより小型のモデルを使用してください。MoEバリアントのQwen3.6-35B-A3Bはダウンロードが23GBあるため、こちらも収まりません。' },
             { q: 'Gemma 4 26B-A4BはQwen3.8-27Bより優れていますか？', a: '用途によります。Gemma 4 26B-A4Bは、両者のうちAIME 2026のスコア（88.3%）が公表されている唯一のモデルで、Mixture-of-Experts設計により4Bモデルに近い速度で生成します。両社が公表しているベンチマークではQwen3.8-27Bが上回ります：GPQA Diamondは89.2%対82.3%、LiveCodeBench v6は90.3%対77.1%です（各社の公表値で、評価条件はそれぞれ異なります）。汎用タスク（文章作成、分析、多言語、画像理解）ではQwen3.8-27Bの方が幅広く対応でき、ネイティブにマルチモーダルです。必要なメモリは、Gemma 4 26B-A4Bが16〜19GB（Ollamaのダウンロードサイズ）、Qwen3.8-27Bが約24GB RAMで、両モデルとも活性パラメータ数に関わらず全パラメータをメモリに読み込みます。' },
             { q: '8GB RAM向けの最高のローカルLLMは何ですか？', a: 'Phi-4-miniが8GB RAMマシン向けの推奨モデルです -- Q4_K_Mで約2.5〜3.5GBに収まり、他のアプリケーション用に十分な余裕を残しながら、サイズの割に良好な命令追従品質を維持します。Qwen3.8-27B（約24GB）もGemma 4 26B-A4B（16〜19GB）も8GBマシンには収まらず、16〜24GB以上の帯域が必要です。' },
             { q: '2026年のコーディング向け最高のローカルLLMは何ですか？', a: 'Qwen2.5-Coder 7BはHumanEvalで88%を達成し、10GB未満のRAMでは堅実な選択肢です。コード専用に学習されています。24GB以上のRAMがあるならQwen3.8-27B（Qwen公表のSWE-bench Pro 61.7、18GB）がより強力なコーディング向けの選択肢で、16GBにはDevstral Small 2（15GB）が適しています。詳細は[Best Local LLMs for Coding](/ja/local-llms/best-local-llms-for-coding)を参照してください。' },
@@ -1864,6 +1870,7 @@ schema: {
             { q: 'Qwen3ファミリーのHumanEval・GSM8K・AIMEスコアはいくつですか？Hugging Face Open LLM Leaderboardでの順位は？', a: 'Qwenチームが公式に公開している数値（Technical Report）は次の通りです：Qwen3-8BはHumanEvalで72.0%、GSM8Kで84.2%。Qwen3-32B（post-trained）はAIME 2024で81.4%、AIME 2025で72.9%です。これらは上記のQwen3.8-27Bの数値とは別物です——AlibabaのQwen3.8-27Bモデルカードはこの特定モデルのHumanEval・GSM8K・MMLUスコアを公開していません（前の質問を参照）。そのためQwen3のサイズをDeepSeekやLlamaとこれらの正確なベンチマークで比較する場合は、Qwen3.8-27Bの非公開項目ではなく、上記のQwen3-8B/32Bの数値を使用してください。Qwen・DeepSeek・LlamaのMMLU・HumanEval・MATHにおける継続更新されるオープンウェイトモデルのランキングは、ライブの[Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard)を参照してください——新しいチェックポイントが提出されるたびに順位は変動するため、本ページは数日で古くなるライブリーダーボードのスナップショットではなく、各ラボの公式モデルカードが開示している数値を報告しています。' },
             { q: 'これらのモデルは現在のフロンティアクラウドモデルとどう比較されますか？', a: 'Qwen3.8-27BとGemma 4 26B-A4Bは、テキストのみのベンチマークにおいて過去のフロンティアクラウドモデルに近づいていますが、現在のフロンティアクラウドモデルは複雑な推論、視覚タスク、現実世界の指示追従において依然としてリードしています。テキストのみの作業（分析、コーディング、文章作成）ではローカルモデルは競争力があり、プライバシーとゼロレイテンシーを提供します。最大限の能力やマルチモーダルタスクが必要な場合はフロンティアクラウドモデルを、プライバシー、コスト、速度を重視する場合はローカルモデルを選んでください。' },
             { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+            { q: "Qwen4-35B-A3BはQwen3.8-27Bと比べてどれくらいのメモリが必要ですか？", a: "[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwen4-35B-A3BはApache 2.0ライセンスのMixture-of-Expertsモデルで、総パラメータ35B、アクティブ3B、コンテキストウィンドウは1Mトークンです。[Ollama](https://ollama.com/library/qwen4)のデフォルトタグ`qwen4`（q4_K_M）のダウンロードは37GBで、`qwen3.8:27b`の18GBの約2倍であり、Mixture-of-Expertsモデルでもすべてのエキスパートがメモリに読み込まれます。Qwenはスコアを画像でしか公開していないため、このページでは数値を引用しておらず、PromptQuorumはQwen4-35B-A3Bをテストしていません。これまでに公開されたオープンなQwen4はこのモデルのみで、8〜16GBのマシン向けの小型Qwen4はまだありません。上記のランキングは変わりません。" },            { q: "上位5モデルに入れるには大きすぎる、または用途が限られる新しいオープンウェイトモデルには何がありますか？", a: "PromptQuorumはこれらをいずれもテストしていません。Qwen3.8-Flash-Next（総パラメータ125B、アクティブ約6B、コンテキスト256K）は、[Ollama](https://ollama.com/library/qwen3.8-flash-next)では105GBのMLXビルドとしてのみ掲載されています。Laguna XS 2.1は総パラメータ33B、アクティブ3BのMixture-of-Expertsモデルで、Ollamaのダウンロードは20GB、コンテキストは256Kで、エージェント型のコーディング向けです。Devstral Small 2はダウンロード15GBで、Ollamaには384Kのコンテキストウィンドウが掲載されており、16GBのコーディング用マシンに向いています。OpenAIのgpt-ossは`gpt-oss:20b`（約14GB）と`gpt-oss:120b`（65GB）があります。これらは特定のハードウェアやコーディング用途向けの選択肢であり、上記5つの推奨モデルに代わるものではありません。" },
           ],
         },
         commonMistakes: {
@@ -1921,7 +1928,7 @@ schema: {
         'url': 'https://www.promptquorum.com/ja/local-llms/best-local-llms-2026',
         headline: '2026年 最高のローカルLLM：Qwen3.8-27B、Gemma 4、Phi-4-miniをランク付け',
         description: '2026年の最高のローカルLLM：Qwen3.8-27B（総合最高、GPQA Diamond 89.2%、約24GB）、Gemma 4 26B-A4B（推論最高）、Qwen2.5-Coder 7B（コード HumanEval 88%）、Phi-4-mini（CPU専用）、Gemma 4 E2B（小型）。',
-        dateModified: '2026-12-11',
+        dateModified: '2026-12-12',
         'datePublished': '2026-04-04',
         author: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -1958,7 +1965,7 @@ schema: {
       metaDescription: '2026年本地大模型排名：Qwen3.8-27B综合最佳（GPQA Diamond 89.2%，约24GB），Gemma 4 26B-A4B擅长推理，Qwen2.5-Coder 7B擅长代码。',
       heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-zh.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       leadAnswerBlock: '**截至2026年，最佳本地大语言模型是Qwen3.8-27B（综合最佳，原生视觉-语言能力，约24GB内存）、Gemma 4 26B-A4B（推理最佳，16-19GB内存）、Qwen2.5-Coder 7B（代码最佳，约5GB内存）、Phi-4-mini（仅CPU最佳，约2.5GB内存）和Gemma 4 E2B（小型模型最佳，约2GB内存）。**',
       audience: '在消费级硬件上首次运行本地大语言模型的初学者',
       readTime: '阅读约10分钟',
@@ -1974,7 +1981,7 @@ schema: {
           '**仅CPU最佳：** Phi-4-mini——MMLU 67.3%，约2.5GB内存，任何CPU上30-50 tok/秒（`ollama run phi4-mini`）',
           '**小型最佳：** Gemma 4 E2B——2.3B有效参数，约2GB内存，128K上下文（`ollama pull gemma4:e2b`）',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
       toc: [
         { label: '核心要点', anchor: '#key-takeaways' },
@@ -2026,7 +2033,7 @@ schema: {
           title: '#1 Qwen3.8-27B -- 2026年综合性能最佳的本地大模型',
           content: [
             'Qwen3.8-27B是2026年适合大多数用户的最佳本地大语言模型。它在GPQA Diamond上得分89.2%、SWE-bench Pro上得分61.7%，在Q4_K_M量化下约需24GB RAM。与上一代Qwen3.6 27B不同，它是原生视觉-语言模型——可以直接理解图像和视频，而不仅仅是文本。原生262K标记上下文窗口（可扩展至1M）。',
-            '这一密集27B架构取代了上一代Qwen3（现已过时），所需RAM大幅增加。16GB内存的机器应改用MoE变体Qwen3.6-35B-A3B或更小的模型。',
+            '这一密集27B架构取代了上一代Qwen3（现已过时），所需RAM大幅增加。16GB内存的机器应改用Gemma 4 12B（Ollama上约8GB）或其他更小的模型；MoE变体Qwen3.6-35B-A3B并不更小，其Ollama下载大小为23GB。',
           ],
           rows: [
             { '规格': 'GPQA Diamond', '值': '89.2%' },
@@ -2118,7 +2125,7 @@ schema: {
           items: [
             '**4GB以下RAM、仅CPU**：Phi-4-mini（`ollama run phi4-mini`）----低RAM下的最佳推理。',
             '**2～4GB RAM、小型/边缘**：Gemma 4 E2B（`ollama pull gemma4:e2b`）----SBC的最佳选择。',
-            '**8～16GB RAM**：Phi-4-mini或MoE变体Qwen3.6-35B-A3B----Qwen3.8-27B（约24GB）已不再适合这一档位。',
+            '**8～16GB RAM**：Phi-4-mini或Gemma 4 12B（`ollama pull gemma4:12b`，约8GB）----Qwen3.8-27B（约24GB）已不再适合这一档位。',
             '**24GB以上显存/RAM（综合性能最佳）**：Qwen3.8-27B（`ollama pull qwen3.8:27b`）----综合性能最佳。',
             '**代码任务**：小型设备用Qwen2.5-Coder 7B（`ollama run qwen2.5-coder:7b`）；16GB用Devstral Small 2（`ollama run devstral-small-2`）；24GB以上RAM用Qwen3.8-27B。详见[Best Local LLMs for Coding](/zh/local-llms/best-local-llms-for-coding)。',
             '**推理/数学**：Gemma 4 26B-A4B（16-19GB RAM）----AIME 2026得分88.3%。',
@@ -2142,7 +2149,7 @@ schema: {
           title: '常见问题',
           faqs: [
             { q: '2026年最佳的本地大语言模型是什么？', a: 'Qwen3.8-27B是2026年综合性能最佳的本地大语言模型——GPQA Diamond 89.2%，SWE-bench Pro 61.7%，Q4_K_M量化下约需24GB RAM，262K上下文。针对具体场景：推理和数学任务首选Gemma 4 26B-A4B（AIME 2026得分88.3%，需16-19GB RAM），代码任务首选Qwen2.5-Coder 7B（约需5GB RAM），仅CPU环境首选Phi-4-mini（约需2.5GB RAM），最小内存占用首选Gemma 4 E2B（约需2GB RAM）。' },
-            { q: '运行Qwen3.8-27B需要多少内存？', a: 'Qwen3.8-27B在Q4_K_M量化下大约需要24GB内存。配备24GB显存的GPU（RTX 4090、RTX 3090）或拥有32GB以上统一内存的Mac（macOS约占用8GB）可以运行；16GB显卡则较为紧张。已正式收录于Ollama官方库：`ollama pull qwen3.8:27b`。如果硬件内存低于16GB，请改用MoE变体Qwen3.6-35B-A3B或更小的模型。' },
+            { q: '运行Qwen3.8-27B需要多少内存？', a: 'Qwen3.8-27B在Q4_K_M量化下大约需要24GB内存。配备24GB显存的GPU（RTX 4090、RTX 3090）或拥有32GB以上统一内存的Mac（macOS约占用8GB）可以运行；16GB显卡则较为紧张。已正式收录于Ollama官方库：`ollama pull qwen3.8:27b`。如果硬件内存低于16GB，请改用Gemma 4 12B（Ollama上约8GB）或更小的模型；MoE变体Qwen3.6-35B-A3B的下载大小为23GB，同样放不下。' },
             { q: 'Gemma 4 26B-A4B比Qwen3.8-27B更好吗？', a: '取决于任务。Gemma 4 26B-A4B是两者中唯一公布了AIME 2026得分（88.3%）的模型，得益于Mixture-of-Experts设计，生成速度接近4B模型。在两家厂商都公布的基准上，Qwen3.8-27B领先：GPQA Diamond为89.2%对82.3%，LiveCodeBench v6为90.3%对77.1%（均为厂商自报，评测设置各不相同）。对于通用任务（写作、分析、多语言、视觉），Qwen3.8-27B能力更全面，且原生支持多模态。Gemma 4 26B-A4B需要16-19GB（Ollama下载大小），Qwen3.8-27B约需24GB RAM——两者都会将全部参数加载到内存中，无论激活参数数量多少。' },
             { q: '8GB内存下最佳的本地大语言模型是什么？', a: 'Phi-4-mini是8GB内存机器的推荐选择——在Q4_K_M量化下仅占用约2.5-3.5GB，为其他应用留出充足空间，同时在其体积下保持良好的指令遵循质量。Qwen3.8-27B（约24GB）和Gemma 4 26B-A4B（16-19GB）都无法在8GB机器上运行；这些需要16-24GB以上的档位。' },
             { q: '2026年最佳的本地代码大语言模型是什么？', a: 'Qwen2.5-Coder 7B在HumanEval上得分88%，是10GB以内内存的可靠选择，并专门基于代码训练。对于24GB以上内存，Qwen3.8-27B（Qwen公布的SWE-bench Pro为61.7，18GB）是更强的编程选择，Devstral Small 2（15GB）适合16GB设备。详见[最佳代码本地LLM](/zh/local-llms/best-local-llms-for-coding)。' },
@@ -2154,6 +2161,7 @@ schema: {
             { q: 'Qwen3系列的HumanEval、GSM8K和AIME分数是多少？它在Hugging Face Open LLM Leaderboard上排名如何？', a: 'Qwen团队官方公布的分数（Technical Report）为：Qwen3-8B在HumanEval上得72.0%，GSM8K上得84.2%；Qwen3-32B（post-trained）在AIME 2024上得81.4%，AIME 2025上得72.9%。这些数字与上文推荐的Qwen3.8-27B不同——阿里巴巴的Qwen3.8-27B模型卡并未公布该特定模型的HumanEval、GSM8K或MMLU分数（见上一问题）。因此，若要在这些具体基准上比较Qwen3各规格与DeepSeek或Llama，请使用上方的Qwen3-8B/32B分数，而非Qwen3.8-27B未公开的字段。要查看Qwen、DeepSeek、Llama在MMLU、HumanEval和MATH上持续更新的开放权重模型排名，请参考实时的[Hugging Face Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard)——排名会随新检查点的提交而变化，因此本页报告的是各实验室官方模型卡公布的数据，而非几天内就会过时的实时排行榜快照。' },
             { q: '这些模型与当前的前沿云端模型相比如何？', a: 'Qwen3.8-27B和Gemma 4 26B-A4B在纯文本基准测试上接近以往的前沿云端模型，但当前的前沿云端模型在复杂推理、视觉任务和真实世界指令遵循方面仍然领先。对于纯文本工作（分析、编码、写作），本地模型具有竞争力，并提供隐私保护和零延迟。需要最大能力或多模态任务时选择前沿云端模型；注重隐私、成本和速度时选择本地模型。' },
             { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+            { q: "Qwen4-35B-A3B与Qwen3.8-27B相比需要多少内存？", a: "据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen4-35B-A3B 是采用 Apache 2.0 许可的混合专家模型，总参数 35B、激活参数 3B，上下文窗口为 1M 令牌。[Ollama](https://ollama.com/library/qwen4) 上默认的 `qwen4` 标签（q4_K_M）下载大小为 37GB，约为 `qwen3.8:27b` 的 18GB 的两倍，而且混合专家模型仍需把所有专家加载进内存。Qwen 仅以图片形式发布了评分，因此本页不引用任何数字，PromptQuorum 也未测试 Qwen4-35B-A3B。它是目前唯一开放的 Qwen4 模型，面向 8–16GB 内存机器的小型 Qwen4 尚不存在，上方排名保持不变。" },            { q: "还有哪些新的开放权重模型对前五名来说过大或过于专门？", a: "PromptQuorum 未测试其中任何一个。Qwen3.8-Flash-Next（总参数 125B，激活约 6B，上下文 256K）在 [Ollama](https://ollama.com/library/qwen3.8-flash-next) 上仅提供 105GB 的 MLX 构建。Laguna XS 2.1 是总参数 33B、激活 3B 的混合专家模型，Ollama 下载大小为 20GB，上下文 256K，面向智能体式编程。Devstral Small 2 下载大小为 15GB，Ollama 列出的上下文窗口为 384K，适合 16GB 内存的编程机器。OpenAI 的 gpt-oss 提供 `gpt-oss:20b`（约 14GB）和 `gpt-oss:120b`（65GB）。它们是面向特定硬件或编程工作流的选择，并不取代上方的五个推荐。" },
           ],
         },
         commonMistakes: {
@@ -2211,7 +2219,7 @@ schema: {
         'url': 'https://www.promptquorum.com/zh/local-llms/best-local-llms-2026',
         headline: '2026年最佳本地大语言模型：Qwen3.8-27B、Gemma 4与Phi-4-mini排名',
         description: '2026年本地大模型排名：Qwen3.8-27B综合最佳（GPQA Diamond 89.2%，约24GB），Gemma 4 26B-A4B擅长推理，Qwen2.5-Coder 7B擅长代码。',
-        dateModified: '2026-12-11',
+        dateModified: '2026-12-12',
         'datePublished': '2026-04-04',
         author: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -2242,8 +2250,8 @@ schema: {
   ko: {
     designSkin: 'hub',
   freshness_tier: 'monthly',
-  last_full_refresh: '2026-10-17',
-  next_refresh_due: '2026-11-16',
+  last_full_refresh: '2026-12-12',
+  next_refresh_due: '2027-01-01',
   next_seo_review_due: '2027-01-01',
   last_seo_review: '2026-10-17',
   current_models_mentioned: ['Qwen3.8-27B', 'Gemma 4 26B-A4B', 'Qwen2.5-Coder 7B', 'Phi-4-mini', 'Gemma 4 E2B'],
@@ -2256,7 +2264,7 @@ schema: {
   metaDescription: '2026년 로컬 LLM 순위: Qwen3.8-27B(GPQA Diamond 89.2%), Gemma 4 26B-A4B, Qwen2.5-Coder 7B, Phi-4-mini 비교.',
   heroImage: '/images/best-local-llms-2026-ranked-comparison-hero-ko.webp',
   publishDate: '2026-04-04',
-  dateModified: '2026-12-11',
+  dateModified: '2026-12-12',
   leadAnswerBlock: '**2026년 최고의 로컬 LLM은 Qwen3.8-27B(종합 1위), Gemma 4 26B-A4B(추론 1위), Qwen2.5-Coder 7B(소형 코딩 1위), Phi-4-mini(CPU 전용 1위), Gemma 4 E2B(소형 모델 1위)입니다.**',
   audience: '소비자용 하드웨어에서 처음으로 로컬 LLM을 실행하는 초보자',
   readTime: '10분 분량',
@@ -2272,7 +2280,7 @@ schema: {
       '**CPU 전용 최고:** Phi-4-mini -- MMLU 67.3%, 약 2.5GB RAM, 모든 CPU에서 30~50 tok/초 (`ollama run phi4-mini`)',
       '**소형 최고:** Gemma 4 E2B -- 유효 파라미터 2.3B, 약 2GB RAM, 128K 컨텍스트 (`ollama pull gemma4:e2b`)',
     ],
-    updatedDate: '2026-11-02',
+    updatedDate: '2026-12-12',
   },
   toc: [
     { label: '핵심 요약', anchor: '#key-takeaways' },
@@ -2297,7 +2305,7 @@ schema: {
     'inLanguage': 'ko',
     headline: '2026년 최고의 로컬 LLM: Qwen3.8-27B, Gemma 4, Phi-4-mini 순위',
     description: '2026년 로컬 LLM 순위: Qwen3.8-27B(GPQA Diamond 89.2%), Gemma 4 26B-A4B, Qwen2.5-Coder 7B, Phi-4-mini 비교.',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-12',
     'datePublished': '2026-04-04',
     author: { '@type': 'Organization', 'name': 'PromptQuorum' },
     publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -2357,7 +2365,7 @@ schema: {
       title: '#1 Qwen3.8-27B -- 2026년 종합 최고 로컬 LLM',
       content: [
         '**Qwen3.8-27B는 2026년 대부분의 사용자에게 최고의 로컬 LLM입니다.** GPQA Diamond 89.2%, SWE-bench Pro 61.7%를 기록하며, Q4_K_M 기준 RAM 약 24GB에 들어갑니다. 이전 Qwen3.6 27B와 달리 네이티브 비전-언어 모델로, 텍스트뿐 아니라 이미지와 영상도 직접 이해합니다. 네이티브 262K 토큰 컨텍스트 윈도우(확장 시 1M)를 갖추고 있습니다.',
-        '이 고밀도 27B 아키텍처는 이전 세대 Qwen3(현재는 지원 종료)를 대체하며, 필요한 RAM이 크게 늘었습니다. RAM 16GB 기기는 대신 MoE 변형인 Qwen3.6-35B-A3B나 더 작은 모델을 사용하는 것이 좋습니다.',
+        '이 고밀도 27B 아키텍처는 이전 세대 Qwen3(현재는 지원 종료)를 대체하며, 필요한 RAM이 크게 늘었습니다. RAM 16GB 기기는 대신 Gemma 4 12B(Ollama 기준 약 8GB)나 다른 더 작은 모델을 사용하는 것이 좋습니다. MoE 변형인 Qwen3.6-35B-A3B는 Ollama 다운로드가 23GB라 더 작은 선택지가 아닙니다.',
       ],
       rows: [
         { 'Spec': 'GPQA Diamond', 'Value': '89.2%' },
@@ -2449,7 +2457,7 @@ schema: {
       items: [
         '**RAM 4GB 미만 CPU 전용**: Phi-4-mini (`ollama run phi4-mini`) -- CPU에서 30~50 tok/sec.',
         '**RAM 2~4GB 소형/엣지**: Gemma 4 E2B (`ollama pull gemma4:e2b`) -- SBC와 엣지 환경에 적합.',
-        '**RAM 8~16GB**: Phi-4-mini 또는 MoE 변형 Qwen3.6-35B-A3B -- Qwen3.8-27B(약 24GB)는 이 구간에 더 이상 편하게 들어가지 않습니다.',
+        '**RAM 8~16GB**: Phi-4-mini 또는 Gemma 4 12B(`ollama pull gemma4:12b`, 약 8GB) -- Qwen3.8-27B(약 24GB)는 이 구간에 더 이상 편하게 들어가지 않습니다.',
         '**VRAM/RAM 24GB 이상(종합 최고 품질)**: Qwen3.8-27B (`ollama pull qwen3.8:27b`) -- 종합 최고 품질.',
         '**코딩 작업**: 소형 기기에서는 Qwen2.5-Coder 7B (`ollama run qwen2.5-coder:7b`), 16GB에서는 Devstral Small 2 (`ollama run devstral-small-2`), RAM 24GB 이상이면 Qwen3.8-27B. [코딩용 최고 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) 참조.',
         '**추론/수학 작업**: Gemma 4 26B-A4B (`ollama pull gemma4:26b`) -- RAM 16~19GB, AIME 2026 88.3%.',
@@ -2517,7 +2525,7 @@ schema: {
         },
         {
           q: 'Qwen3.8-27B를 실행하려면 RAM이 얼마나 필요합니까?',
-          a: 'Qwen3.8-27B는 Q4_K_M 양자화 기준 약 24GB의 RAM이 필요합니다. VRAM 24GB GPU(RTX 4090, RTX 3090) 또는 통합 메모리 32GB 이상 Mac(macOS가 약 8GB 사용)이면 실행되며, 16GB 카드에서는 빠듯합니다. 이미 공식 Ollama 라이브러리에 등록되어 있습니다: `ollama pull qwen3.8:27b`. RAM이 16GB 미만이면 MoE 변형 Qwen3.6-35B-A3B나 더 작은 모델을 사용하십시오.',
+          a: 'Qwen3.8-27B는 Q4_K_M 양자화 기준 약 24GB의 RAM이 필요합니다. VRAM 24GB GPU(RTX 4090, RTX 3090) 또는 통합 메모리 32GB 이상 Mac(macOS가 약 8GB 사용)이면 실행되며, 16GB 카드에서는 빠듯합니다. 이미 공식 Ollama 라이브러리에 등록되어 있습니다: `ollama pull qwen3.8:27b`. RAM이 16GB 미만이면 Gemma 4 12B(Ollama 기준 약 8GB)나 더 작은 모델을 사용하십시오. MoE 변형 Qwen3.6-35B-A3B는 다운로드가 23GB라 이 경우에도 맞지 않습니다.',
         },
         {
           q: 'Gemma 4 26B-A4B가 Qwen3.8-27B보다 낫습니까?',
@@ -2560,6 +2568,7 @@ schema: {
           a: 'Qwen3.8-27B와 Gemma 4 26B-A4B는 텍스트 작업에서 과거 프론티어 클라우드 모델 수준에 근접합니다. 현재 프론티어 클라우드 모델은 복잡한 추론과 비전 작업에서 여전히 앞서 있습니다. 개인 정보 보호, 비용 절감, 속도(API 지연 없음)를 위해서는 로컬 모델을, 최대 성능과 멀티모달 작업을 위해서는 프론티어 클라우드 모델을 선택하십시오.',
         },
         { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+            { q: "Qwen4-35B-A3B는 Qwen3.8-27B에 비해 메모리가 얼마나 필요합니까?", a: "[Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen4-35B-A3B는 Apache 2.0 라이선스의 전문가 혼합(MoE) 모델로, 전체 파라미터 35B, 활성 파라미터 3B, 컨텍스트 윈도우 1M 토큰입니다. [Ollama](https://ollama.com/library/qwen4)의 기본 `qwen4` 태그(q4_K_M)는 다운로드가 37GB로 `qwen3.8:27b`의 18GB의 약 두 배이며, 전문가 혼합 모델도 모든 전문가를 메모리에 올립니다. Qwen은 점수를 이미지로만 공개했기 때문에 이 페이지는 수치를 인용하지 않으며, PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다. 지금까지 공개된 오픈 Qwen4는 이 모델뿐이어서 RAM 8~16GB 기기용 소형 Qwen4는 아직 없고, 위의 순위는 달라지지 않습니다." },            { q: "상위 다섯 모델에 넣기에는 너무 크거나 용도가 특화된 새 오픈 웨이트 모델에는 무엇이 있습니까?", a: "PromptQuorum은 이들 중 어느 것도 테스트하지 않았습니다. Qwen3.8-Flash-Next(전체 125B, 활성 약 6B, 컨텍스트 256K)는 [Ollama](https://ollama.com/library/qwen3.8-flash-next)에 105GB MLX 빌드로만 올라와 있습니다. Laguna XS 2.1은 전체 33B, 활성 3B의 전문가 혼합 모델로 Ollama 다운로드 20GB, 컨텍스트 256K이며 에이전트형 코딩을 겨냥합니다. Devstral Small 2는 다운로드 15GB에 Ollama가 384K 컨텍스트 윈도우를 표기하며, 16GB 코딩용 기기에 적합합니다. OpenAI의 gpt-oss는 `gpt-oss:20b`(약 14GB)와 `gpt-oss:120b`(65GB)로 제공됩니다. 이들은 특정 하드웨어나 코딩 워크플로를 위한 선택지이며, 위의 다섯 추천을 대체하지 않습니다." },
       ],
     },
     sources: {

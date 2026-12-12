@@ -28,3 +28,277 @@
 - ⚠️ **自 2024年8月6日 以来没有更新：Real-ESRGAN 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** Real-ESRGAN是腾讯ARC实验室推出的免费开源（Apache 2.0）AI图像放大工具，完全在本地硬件上放大照片并修复细节——可通过Python命令行工具、无需安装的NCNN-Vulkan可执行文件运行，也可直接集成在ComfyUI、AUTOMATIC1111 WebUI以及独立应用Upscayl中。它内置通用、动漫专用和人脸修复模型，支持Nvidia、AMD和Apple Silicon GPU，无需账号、订阅或联网即可使用。
 - ⚠️ **لا تحديث منذ 6 أغسطس 2024: لم يشهد Real-ESRGAN أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (Apache 2.0) من Tencent ARC Lab تُكبّر الصور وتستعيد التفاصيل بالكامل على الجهاز المحلي 
 - ⚠️ **2024년 8월 6일 이후 업데이트가 없습니다. Real-ESRGAN은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** Real-ESRGAN은 Tencent ARC Lab이 만든 무료 오픈소스(Apache 2.0) AI 이미지 업스케일러로, Python 명령줄 도구, 설치가 필요 없는 NCNN-Vulkan 실행 파일, 또는 ComfyUI, AUTOMATIC1111 WebUI, 독립 앱 Upscayl에 직접 통합된 형태로 사진을 확대하고 디테일을 로컬 하드웨어
+
+## 2026-12-12 (vs HEAD)
+- Real-ESRGAN is a free, open-source (BSD 3-Clause) AI upscaler that enlarges images and restores detail entirely on your own hardware, with no subscription and no upload to a cloud service. It ships as a Python package, a standalone executable that needs no GPU driver setup, and the model underneath 
+- Real-ESRGAN upscales images locally for free under BSD 3-Clause. Compare it to Upscayl, waifu2x, and Topaz Gigapixel, and see exact install steps.
+- ⚠️ **No update since 6 August 2024: Real-ESRGAN has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** Real-ESRGAN is a free, open-source (BSD 3-Clause) AI image upscaler from Tencent ARC Lab that enlarges photos and restores detail entirely on l
+- It is free, but it looks unmaintained. Real-ESRGAN is released under the BSD 3-Clause license with no paid tier, but its GitHub repository has had no commit since 6 August 2024 and the latest release, v0.3.0, dates from 20 September 2022. Upscayl, an app built on its models, is still active.
+- License: BSD 3-Clause — commercial use is allowed if you keep the copyright notice, the license conditions, and the disclaimer
+- Real-ESRGAN is a free, open-source (BSD 3-Clause) AI image upscaler that enlarges images and restores detail on local hardware, available as a Python tool, a no-install executable, or built into apps like Upscayl, ComfyUI, and AUTOMATIC1111 WebUI.
+- BSD 3-Clause license — free for personal and commercial use, source code fully open
+- Works on Intel, AMD, and Nvidia GPUs through the Vulkan-based executable (Windows, Linux, macOS); the Python package needs PyTorch 1.7 or newer
+- Unclear, and probably not. Real-ESRGAN, published by researchers at Tencent ARC Lab, is not archived, but its last commit on GitHub is from 6 August 2024 and its latest release, v0.3.0, is from 20 September 2022 (GitHub repository and Releases page). More than 600 issues and pull requests are open, 
+- The code still works as a standalone tool, and the downstream app Upscayl (AGPL-3.0) shows repository activity into December 2026. ComfyUI\'s Load Upscale Model node reads checkpoints from its models/upscale_models folder (ComfyUI documentation), so a downloaded Real-ESRGAN file can be used there; P
+- Last commit 6 Aug 2024; latest release v0.3.0 on 20 Sep 2022; many open issues
+- Upscayl (AGPL-3.0) is active on GitHub; ComfyUI loads Real-ESRGAN files from its upscale_models folder
+- Real-ESRGAN works as a model that other tools embed, so a quiet repository does not break existing installs. For new problems, check whether the app built on top of it (for example Upscayl) has a fix, because the upstream repository has not changed since 6 August 2024.
+- Real-ESRGAN ([github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)) is an open-source, BSD 3-Clause-licensed AI super-resolution model that takes a low-resolution or degraded image as input and outputs a larger, sharper version. It was developed by researchers at Tencent ARC Lab a
+- A GPU makes it substantially faster. The portable executable uses Vulkan on Intel, AMD, and Nvidia GPUs, and the Python route uses PyTorch. It also runs on CPU, but expect processing to take much longer per image, especially on high-resolution inputs.
+- Doubtful. The repository is not archived, but its last commit is from 6 August 2024 and its latest release (v0.3.0) from 20 September 2022, so it may be unmaintained. Apps built on its models, such as Upscayl, are still active.
+- Yes. It is released under the BSD 3-Clause license, which is free for both personal and commercial use with no per-image fee, no subscription, and no account requirement.
+- BSD 3-Clause, a permissive open-source license. You can use, modify, and redistribute it, including in commercial products, as long as you preserve the license and copyright notice.
+- A GPU makes it much faster, but it also runs on CPU. The Python package uses PyTorch (CUDA on Nvidia GPUs), and the portable NCNN executable uses Vulkan on Intel, AMD, and Nvidia GPUs.
+- The latest release of Real-ESRGAN on GitHub is v0.3.0, published on 20 September 2022, according to the [project Releases page](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0). PromptQuorum has not tested this version.
+- Where can I download Real-ESRGAN for Windows or Mac?
+- The project README links portable realesrgan-ncnn-vulkan downloads for Windows, Linux, and macOS (build 20220424) that include all binaries and models and need neither CUDA nor PyTorch. The [Releases page](https://github.com/xinntao/Real-ESRGAN/releases) hosts the model files. PromptQuorum has not t
+- Is there a GUI for Real-ESRGAN?
+- Real-ESRGAN itself is a command-line tool. [Upscayl](https://upscayl.org) is a separate open-source desktop app (AGPL-3.0) that puts Real-ESRGAN-based models behind a graphical interface.
+- How do I use Real-ESRGAN in ComfyUI?
+- ComfyUI\'s Load Upscale Model node reads upscale model files from the ComfyUI/models/upscale_models folder ([ComfyUI documentation](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)). Place a downloaded Real-ESRGAN .pth checkpoint there and connect the node to an upscale step. PromptQuorum h
+- Can I use Real-ESRGAN commercially, and what does the license require?
+- Real-ESRGAN uses the BSD 3-Clause license ([LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)), which permits commercial use and modification if you keep the copyright notice, the license conditions, and the disclaimer, and do not use the authors\' names to endorse a derived produ
+- Real-ESRGAN License (BSD 3-Clause)
+- The full text of the BSD 3-Clause License that Real-ESRGAN is released under.
+- Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Upscaler, der Bilder vollständig auf der eigenen Hardware vergrößert und Details wiederherstellt — ohne Abo und ohne Upload an einen Cloud-Dienst. Er läuft als Python-Paket, als eigenständige ausführbare Datei ohne GPU-Treiber-Setup und
+- Real-ESRGAN skaliert Bilder lokal und kostenlos unter BSD 3-Clause. Vergleich mit Upscayl, waifu2x und Topaz Gigapixel, inklusive exakter Installationsschritte.
+- ⚠️ **Kein Update seit dem 6. August 2024: Bei Real-ESRGAN hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Bild-Upscaler von Tencent ARC Lab, der Fotos 
+- Kostenlos ja, aber es wirkt nicht mehr gepflegt. Real-ESRGAN steht unter der BSD-3-Clause-Lizenz und hat keine Bezahlstufe, doch im GitHub-Repository gibt es seit dem 6. August 2024 keinen Commit mehr, und das neueste Release v0.3.0 stammt vom 20. September 2022. Upscayl, eine auf seinen Modellen au
+- Lizenz: BSD 3-Clause — kommerzielle Nutzung ist erlaubt, wenn Sie Copyright-Hinweis, Lizenzbedingungen und Haftungsausschluss beibehalten
+- Real-ESRGAN ist ein kostenloser, quelloffener (BSD 3-Clause) KI-Bild-Upscaler, der Bilder auf lokaler Hardware vergrößert und Details wiederherstellt — verfügbar als Python-Tool, als installationsfreie ausführbare Datei oder eingebaut in Apps wie Upscayl, ComfyUI und AUTOMATIC1111 WebUI.
+- BSD-3-Clause-Lizenz — kostenlos für private und kommerzielle Nutzung, Quellcode vollständig offen
+- Läuft über die Vulkan-basierte ausführbare Datei auf Intel-, AMD- und Nvidia-GPUs (Windows, Linux, macOS); das Python-Paket benötigt PyTorch 1.7 oder neuer
+- Unklar, wahrscheinlich nicht. Real-ESRGAN, veröffentlicht von Forschern des Tencent ARC Lab, ist nicht archiviert, aber der letzte Commit auf GitHub stammt vom 6. August 2024 und das neueste Release v0.3.0 vom 20. September 2022 (GitHub-Repository und Releases-Seite). Über 600 Issues und Pull Reques
+- Der Code funktioniert weiterhin als eigenständiges Werkzeug, und die darauf aufbauende App Upscayl (AGPL-3.0) zeigt Repository-Aktivität bis Dezember 2026. Der Knoten „Load Upscale Model“ von ComfyUI liest Checkpoints aus dem Ordner models/upscale_models (ComfyUI-Dokumentation), sodass sich eine her
+- Nicht archiviert, aber ruhig
+- Letzter Commit 6. Aug. 2024; neuestes Release v0.3.0 vom 20. Sep. 2022; viele offene Issues
+- Upscayl (AGPL-3.0) ist auf GitHub aktiv; ComfyUI lädt Real-ESRGAN-Dateien aus upscale_models
+- Real-ESRGAN dient als Modell, das andere Werkzeuge einbetten; ein ruhiges Repository beschädigt daher bestehende Installationen nicht. Bei neuen Problemen sollten Sie prüfen, ob die darauf aufbauende App (zum Beispiel Upscayl) eine Lösung hat, denn das Upstream-Repository hat sich seit dem 6. August
+- Real-ESRGAN ([github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)) ist ein quelloffenes, BSD-3-Clause-lizenziertes KI-Super-Resolution-Modell, das ein niedrig aufgelöstes oder beschädigtes Bild als Eingabe nimmt und eine größere, schärfere Version ausgibt. Es wurde von Forschern 
+- Eine GPU macht es deutlich schneller. Die portable ausführbare Datei nutzt Vulkan auf Intel-, AMD- und Nvidia-GPUs, der Python-Weg nutzt PyTorch. Es läuft auch auf der CPU, aber die Verarbeitung dauert pro Bild deutlich länger, besonders bei hochauflösenden Bildern.
+- Fraglich. Das Repository ist nicht archiviert, aber der letzte Commit stammt vom 6. August 2024 und das neueste Release (v0.3.0) vom 20. September 2022, daher wird es möglicherweise nicht mehr gepflegt. Auf seinen Modellen aufbauende Apps wie Upscayl sind weiterhin aktiv.
+- Ja. Es wird unter der BSD-3-Clause-Lizenz veröffentlicht, die für private und kommerzielle Nutzung kostenlos ist — ohne Kosten pro Bild, ohne Abo und ohne Kontopflicht.
+- BSD 3-Clause, eine freizügige Open-Source-Lizenz. Sie können es nutzen, verändern und weiterverbreiten, auch in kommerziellen Produkten, solange Sie Lizenz- und Copyright-Hinweis erhalten.
+- Eine GPU macht es viel schneller, aber es läuft auch auf der CPU. Das Python-Paket nutzt PyTorch (CUDA auf Nvidia-GPUs), die portable NCNN-Datei nutzt Vulkan auf Intel-, AMD- und Nvidia-GPUs.
+- Die neueste Version von Real-ESRGAN auf GitHub ist v0.3.0, veröffentlicht am 20. September 2022, laut der [Releases-Seite des Projekts](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0). PromptQuorum hat diese Version nicht getestet.
+- Wo kann ich Real-ESRGAN für Windows oder Mac herunterladen?
+- Die README des Projekts verlinkt portable realesrgan-ncnn-vulkan-Downloads für Windows, Linux und macOS (Build 20220424), die alle Binärdateien und Modelle enthalten und weder CUDA noch PyTorch benötigen. Die [Releases-Seite](https://github.com/xinntao/Real-ESRGAN/releases) stellt die Modelldateien 
+- Gibt es eine grafische Oberfläche für Real-ESRGAN?
+- Real-ESRGAN selbst ist ein Kommandozeilenwerkzeug. [Upscayl](https://upscayl.org) ist eine eigenständige Open-Source-Desktop-App (AGPL-3.0), die Real-ESRGAN-basierte Modelle hinter einer grafischen Oberfläche bereitstellt.
+- Wie nutze ich Real-ESRGAN in ComfyUI?
+- Der Knoten „Load Upscale Model“ von ComfyUI liest Upscale-Modelldateien aus dem Ordner ComfyUI/models/upscale_models ([ComfyUI-Dokumentation](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)). Legen Sie dort einen heruntergeladenen Real-ESRGAN-.pth-Checkpoint ab und verbinden Sie den Knoten
+- Darf ich Real-ESRGAN kommerziell nutzen, und was verlangt die Lizenz?
+- Real-ESRGAN steht unter der BSD-3-Clause-Lizenz ([LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)). Sie erlaubt kommerzielle Nutzung und Änderung, wenn Sie den Copyright-Hinweis, die Lizenzbedingungen und den Haftungsausschluss beibehalten und die Namen der Autoren nicht zur Bew
+- Real-ESRGAN-Lizenz (BSD 3-Clause)
+- Der vollständige Text der BSD 3-Clause License, unter der Real-ESRGAN veröffentlicht wird.
+- Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) qui agrandit les images et restaure les détails entièrement sur votre propre matériel, sans abonnement ni envoi vers un service cloud. Il se présente sous forme de paquet Python, d\'exécutable autonome ne nécessitant aucu
+- Real-ESRGAN agrandit les images localement et gratuitement sous licence BSD 3-Clause. Comparaison avec Upscayl, waifu2x et Topaz Gigapixel, avec les étapes d\'installation exactes.
+- ⚠️ **Aucune mise à jour depuis le 6 août 2024 : Real-ESRGAN est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) du Tencent ARC Lab qui agrandit les photos et
+- Il est gratuit, mais il semble ne plus être maintenu. Real-ESRGAN est publié sous licence BSD 3-Clause, sans offre payante, mais son dépôt GitHub n\'a reçu aucun commit depuis le 6 août 2024 et la dernière version, v0.3.0, date du 20 septembre 2022. Upscayl, une application fondée sur ses modèles, r
+- Licence : BSD 3-Clause — l\'usage commercial est autorisé si vous conservez la mention de copyright, les conditions de la licence et la clause de non-responsabilité
+- Real-ESRGAN est un upscaler d\'images IA gratuit et open source (BSD 3-Clause) qui agrandit les images et restaure les détails sur du matériel local, disponible en outil Python, en exécutable sans installation, ou intégré dans des applications comme Upscayl, ComfyUI et AUTOMATIC1111 WebUI.
+- Licence BSD 3-Clause — gratuite pour usage personnel et commercial, code source entièrement ouvert
+- Fonctionne sur GPU Intel, AMD et Nvidia grâce à l\'exécutable basé sur Vulkan (Windows, Linux, macOS) ; le paquet Python exige PyTorch 1.7 ou plus récent
+- Incertain, et probablement non. Real-ESRGAN, publié par des chercheurs du Tencent ARC Lab, n\'est pas archivé, mais son dernier commit sur GitHub date du 6 août 2024 et sa dernière version, v0.3.0, du 20 septembre 2022 (dépôt GitHub et page Releases). Plus de 600 issues et pull requests sont ouverte
+- Le code fonctionne toujours comme outil autonome, et l\'application Upscayl (AGPL-3.0), qui s\'appuie dessus, montre une activité du dépôt jusqu\'en décembre 2026. Le nœud « Load Upscale Model » de ComfyUI lit les checkpoints du dossier models/upscale_models (documentation de ComfyUI) : un fichier R
+- Dernier commit 6 août 2024 ; dernière version v0.3.0 le 20 sept. 2022 ; nombreuses issues ouvertes
+- Upscayl (AGPL-3.0) est actif sur GitHub ; ComfyUI charge les fichiers Real-ESRGAN depuis upscale_models
+- Real-ESRGAN sert de modèle que d\'autres outils intègrent : un dépôt calme ne casse donc pas les installations existantes. Pour de nouveaux problèmes, vérifiez si l\'application construite dessus (par exemple Upscayl) propose un correctif, car le dépôt d\'origine n\'a pas changé depuis le 6 août 202
+- Real-ESRGAN ([github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)) est un modèle de super-résolution IA open source, sous licence BSD 3-Clause, qui prend une image basse résolution ou dégradée en entrée et produit une version plus grande et plus nette. Il a été développé par des 
+- Un GPU l\'accélère nettement. L\'exécutable portable utilise Vulkan sur GPU Intel, AMD et Nvidia, et la voie Python utilise PyTorch. Il fonctionne aussi sur CPU, mais le traitement prend beaucoup plus de temps par image, surtout sur les entrées haute résolution.
+- C\'est douteux. Le dépôt n\'est pas archivé, mais son dernier commit date du 6 août 2024 et sa dernière version (v0.3.0) du 20 septembre 2022 : il n\'est peut-être plus maintenu. Les applications fondées sur ses modèles, comme Upscayl, restent actives.
+- Oui. Il est publié sous licence BSD 3-Clause, gratuite pour un usage personnel comme commercial, sans frais par image, sans abonnement et sans obligation de compte.
+- BSD 3-Clause, une licence open source permissive. Vous pouvez l\'utiliser, le modifier et le redistribuer, y compris dans des produits commerciaux, tant que vous conservez la licence et l\'avis de copyright.
+- Un GPU l\'accélère beaucoup, mais il fonctionne aussi sur CPU. Le paquet Python utilise PyTorch (CUDA sur GPU Nvidia) et l\'exécutable NCNN portable utilise Vulkan sur GPU Intel, AMD et Nvidia.
+- La dernière version de Real-ESRGAN sur GitHub est la v0.3.0, publiée le 20 septembre 2022, d\'après la [page Releases du projet](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0). PromptQuorum n\'a pas testé cette version.
+- Où télécharger Real-ESRGAN pour Windows ou Mac ?
+- Le README du projet renvoie vers des téléchargements portables de realesrgan-ncnn-vulkan pour Windows, Linux et macOS (build 20220424), qui contiennent tous les binaires et modèles et n\'exigent ni CUDA ni PyTorch. La [page Releases](https://github.com/xinntao/Real-ESRGAN/releases) héberge les fichi
+- Existe-t-il une interface graphique pour Real-ESRGAN ?
+- Real-ESRGAN lui-même est un outil en ligne de commande. [Upscayl](https://upscayl.org) est une application de bureau open source distincte (AGPL-3.0) qui place des modèles basés sur Real-ESRGAN derrière une interface graphique.
+- Comment utiliser Real-ESRGAN dans ComfyUI ?
+- Le nœud « Load Upscale Model » de ComfyUI lit les fichiers de modèles d\'agrandissement dans le dossier ComfyUI/models/upscale_models ([documentation de ComfyUI](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)). Placez-y un checkpoint .pth de Real-ESRGAN téléchargé et reliez le nœud à une 
+- Puis-je utiliser Real-ESRGAN à titre commercial, et que demande la licence ?
+- Real-ESRGAN utilise la licence BSD 3-Clause ([LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)), qui autorise l\'usage commercial et la modification si vous conservez la mention de copyright, les conditions de la licence et la clause de non-responsabilité, et si vous n\'utilisez 
+- Licence Real-ESRGAN (BSD 3-Clause)
+- Le texte complet de la licence BSD 3-Clause sous laquelle Real-ESRGAN est publié.
+- Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) que amplía imágenes y restaura detalles totalmente en tu propio hardware, sin suscripción y sin subir nada a un servicio en la nube. Se distribuye como paquete de Python, como ejecutable independiente sin neces
+- Real-ESRGAN amplía imágenes localmente y gratis bajo licencia BSD 3-Clause. Comparativa con Upscayl, waifu2x y Topaz Gigapixel, con los pasos exactos de instalación.
+- ⚠️ **Sin actualizaciones desde el 6 de agosto de 2024: Real-ESRGAN lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) de Tencent ARC Lab que amplía 
+- Es gratis, pero parece que ya no tiene mantenimiento. Real-ESRGAN se publica bajo la licencia BSD 3-Clause y no tiene plan de pago, pero su repositorio de GitHub no recibe ningún commit desde el 6 de agosto de 2024 y la última versión, v0.3.0, es del 20 de septiembre de 2022. Upscayl, una app basada
+- Licencia: BSD 3-Clause — el uso comercial está permitido si conservas el aviso de copyright, las condiciones de la licencia y el descargo de responsabilidad
+- Real-ESRGAN es un upscaler de imágenes con IA gratuito y de código abierto (BSD 3-Clause) que amplía imágenes y restaura detalles en hardware local, disponible como herramienta de Python, como ejecutable sin instalación, o integrado en apps como Upscayl, ComfyUI y AUTOMATIC1111 WebUI.
+- Licencia BSD 3-Clause — gratuita para uso personal y comercial, código fuente totalmente abierto
+- Funciona en GPU Intel, AMD y Nvidia mediante el ejecutable basado en Vulkan (Windows, Linux, macOS); el paquete de Python requiere PyTorch 1.7 o superior
+- No está claro, y probablemente no. Real-ESRGAN, publicado por investigadores de Tencent ARC Lab, no está archivado, pero su último commit en GitHub es del 6 de agosto de 2024 y su última versión, v0.3.0, del 20 de septiembre de 2022 (repositorio de GitHub y página de Releases). Hay más de 600 issues
+- El código sigue funcionando como herramienta independiente, y la app Upscayl (AGPL-3.0), que se basa en él, muestra actividad en su repositorio hasta diciembre de 2026. El nodo «Load Upscale Model» de ComfyUI lee los checkpoints de la carpeta models/upscale_models (documentación de ComfyUI), así que
+- Estado del repositorio de GitHub
+- No archivado, pero inactivo
+- Último commit 6 ago 2024; última versión v0.3.0 del 20 sep 2022; muchos issues abiertos
+- Upscayl (AGPL-3.0) está activo en GitHub; ComfyUI carga archivos de Real-ESRGAN desde upscale_models
+- Real-ESRGAN funciona como un modelo que otras herramientas integran, así que un repositorio inactivo no rompe las instalaciones existentes. Ante problemas nuevos, comprueba si la app construida sobre él (por ejemplo Upscayl) tiene una solución, porque el repositorio original no ha cambiado desde el 
+- Real-ESRGAN ([github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)) es un modelo de superresolución con IA de código abierto, con licencia BSD 3-Clause, que toma una imagen de baja resolución o degradada como entrada y genera una versión más grande y nítida. Fue desarrollado por i
+- Una GPU lo acelera mucho. El ejecutable portátil usa Vulkan en GPU Intel, AMD y Nvidia, y la vía de Python usa PyTorch. También funciona en CPU, pero el procesamiento tarda mucho más por imagen, sobre todo con entradas de alta resolución.
+- Es dudoso. El repositorio no está archivado, pero su último commit es del 6 de agosto de 2024 y su última versión (v0.3.0) del 20 de septiembre de 2022, por lo que podría no tener mantenimiento. Las apps basadas en sus modelos, como Upscayl, siguen activas.
+- Sí. Se publica bajo licencia BSD 3-Clause, gratuita tanto para uso personal como comercial, sin coste por imagen, sin suscripción y sin requisito de cuenta.
+- BSD 3-Clause, una licencia de código abierto permisiva. Puedes usarlo, modificarlo y redistribuirlo, incluso en productos comerciales, siempre que conserves la licencia y el aviso de copyright.
+- Una GPU lo acelera mucho, pero también funciona en CPU. El paquete de Python usa PyTorch (CUDA en GPU Nvidia) y el ejecutable NCNN portátil usa Vulkan en GPU Intel, AMD y Nvidia.
+- La última versión de Real-ESRGAN en GitHub es la v0.3.0, publicada el 20 de septiembre de 2022, según la [página de Releases del proyecto](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0). PromptQuorum no ha probado esta versión.
+- ¿Dónde puedo descargar Real-ESRGAN para Windows o Mac?
+- El README del proyecto enlaza descargas portátiles de realesrgan-ncnn-vulkan para Windows, Linux y macOS (build 20220424) que incluyen todos los binarios y modelos y no necesitan CUDA ni PyTorch. La [página de Releases](https://github.com/xinntao/Real-ESRGAN/releases) aloja los archivos de modelos. 
+- ¿Existe una interfaz gráfica para Real-ESRGAN?
+- Real-ESRGAN en sí es una herramienta de línea de comandos. [Upscayl](https://upscayl.org) es una app de escritorio de código abierto independiente (AGPL-3.0) que ofrece modelos basados en Real-ESRGAN con una interfaz gráfica.
+- ¿Cómo uso Real-ESRGAN en ComfyUI?
+- El nodo «Load Upscale Model» de ComfyUI lee los archivos de modelos de escalado de la carpeta ComfyUI/models/upscale_models ([documentación de ComfyUI](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)). Coloca ahí un checkpoint .pth de Real-ESRGAN descargado y conecta el nodo a un paso de e
+- ¿Puedo usar Real-ESRGAN con fines comerciales y qué exige la licencia?
+- Real-ESRGAN usa la licencia BSD 3-Clause ([LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)), que permite el uso comercial y la modificación si conservas el aviso de copyright, las condiciones de la licencia y el descargo de responsabilidad, y no usas el nombre de los autores par
+- Licencia de Real-ESRGAN (BSD 3-Clause)
+- El texto completo de la licencia BSD 3-Clause bajo la que se publica Real-ESRGAN.
+- Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) que amplia imagens e restaura detalhes totalmente no seu próprio hardware, sem assinatura e sem enviar nada para um serviço na nuvem. É distribuído como pacote Python, como executável independente sem necessidade 
+- Real-ESRGAN amplia imagens localmente e de graça sob licença BSD 3-Clause. Comparação com Upscayl, waifu2x e Topaz Gigapixel, com os passos exatos de instalação.
+- ⚠️ **Sem atualizações desde 6 de agosto de 2024: o Real-ESRGAN está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) do Tencent ARC Lab que amplia fotos e re
+- É gratuito, mas parece não ter mais manutenção. O Real-ESRGAN é publicado sob a licença BSD 3-Clause, sem plano pago, mas o repositório no GitHub não recebe nenhum commit desde 6 de agosto de 2024 e a versão mais recente, v0.3.0, é de 20 de setembro de 2022. O Upscayl, um aplicativo baseado em seus 
+- Licença: BSD 3-Clause — o uso comercial é permitido se você mantiver o aviso de copyright, as condições da licença e o aviso de isenção de responsabilidade
+- Real-ESRGAN é um upscaler de imagens com IA gratuito e de código aberto (BSD 3-Clause) que amplia imagens e restaura detalhes em hardware local, disponível como ferramenta Python, como executável sem instalação, ou integrado em apps como Upscayl, ComfyUI e AUTOMATIC1111 WebUI.
+- Licença BSD 3-Clause — gratuita para uso pessoal e comercial, código-fonte totalmente aberto
+- Funciona em GPUs Intel, AMD e Nvidia por meio do executável baseado em Vulkan (Windows, Linux, macOS); o pacote Python exige PyTorch 1.7 ou superior
+- Incerto, e provavelmente não. O Real-ESRGAN, publicado por pesquisadores do Tencent ARC Lab, não está arquivado, mas o último commit no GitHub é de 6 de agosto de 2024 e a versão mais recente, v0.3.0, é de 20 de setembro de 2022 (repositório do GitHub e página de Releases). Há mais de 600 issues e p
+- O código ainda funciona como ferramenta independente, e o aplicativo Upscayl (AGPL-3.0), que se baseia nele, mostra atividade no repositório até dezembro de 2026. O nó «Load Upscale Model» do ComfyUI lê checkpoints da pasta models/upscale_models (documentação do ComfyUI), então um arquivo do Real-ES
+- Não arquivado, mas parado
+- Último commit em 6 ago 2024; versão mais recente v0.3.0 de 20 set 2022; muitas issues abertas
+- Upscayl (AGPL-3.0) está ativo no GitHub; o ComfyUI carrega arquivos do Real-ESRGAN de upscale_models
+- O Real-ESRGAN funciona como um modelo que outras ferramentas incorporam, então um repositório parado não quebra instalações existentes. Para problemas novos, verifique se o aplicativo construído sobre ele (por exemplo, o Upscayl) tem uma correção, pois o repositório original não muda desde 6 de agos
+- Real-ESRGAN ([github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)) é um modelo de super-resolução com IA de código aberto, sob licença BSD 3-Clause, que recebe uma imagem de baixa resolução ou degradada como entrada e gera uma versão maior e mais nítida. Foi desenvolvido por pesq
+- Uma GPU o torna bem mais rápido. O executável portátil usa Vulkan em GPUs Intel, AMD e Nvidia, e o caminho em Python usa PyTorch. Ele também roda na CPU, mas o processamento leva muito mais tempo por imagem, principalmente com entradas de alta resolução.
+- É duvidoso. O repositório não está arquivado, mas o último commit é de 6 de agosto de 2024 e a versão mais recente (v0.3.0) é de 20 de setembro de 2022, então pode não ter mais manutenção. Aplicativos baseados em seus modelos, como o Upscayl, continuam ativos.
+- Sim. É publicado sob licença BSD 3-Clause, gratuita tanto para uso pessoal quanto comercial, sem custo por imagem, sem assinatura e sem exigência de conta.
+- BSD 3-Clause, uma licença de código aberto permissiva. Você pode usar, modificar e redistribuir, inclusive em produtos comerciais, desde que preserve a licença e o aviso de copyright.
+- Uma GPU o torna muito mais rápido, mas ele também roda na CPU. O pacote Python usa PyTorch (CUDA em GPUs Nvidia) e o executável NCNN portátil usa Vulkan em GPUs Intel, AMD e Nvidia.
+- A versão mais recente do Real-ESRGAN no GitHub é a v0.3.0, publicada em 20 de setembro de 2022, segundo a [página de Releases do projeto](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0). A PromptQuorum não testou esta versão.
+- Onde baixar o Real-ESRGAN para Windows ou Mac?
+- O README do projeto aponta downloads portáteis do realesrgan-ncnn-vulkan para Windows, Linux e macOS (build 20220424), que incluem todos os binários e modelos e não precisam de CUDA nem de PyTorch. A [página de Releases](https://github.com/xinntao/Real-ESRGAN/releases) hospeda os arquivos de modelos
+- Existe uma interface gráfica para o Real-ESRGAN?
+- O Real-ESRGAN em si é uma ferramenta de linha de comando. O [Upscayl](https://upscayl.org) é um aplicativo de desktop de código aberto separado (AGPL-3.0) que oferece modelos baseados no Real-ESRGAN em uma interface gráfica.
+- Como usar o Real-ESRGAN no ComfyUI?
+- O nó «Load Upscale Model» do ComfyUI lê arquivos de modelos de ampliação da pasta ComfyUI/models/upscale_models ([documentação do ComfyUI](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)). Coloque ali um checkpoint .pth do Real-ESRGAN baixado e conecte o nó a uma etapa de ampliação. A Prom
+- Posso usar o Real-ESRGAN comercialmente e o que a licença exige?
+- O Real-ESRGAN usa a licença BSD 3-Clause ([LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)), que permite uso comercial e modificação se você mantiver o aviso de copyright, as condições da licença e o aviso de isenção de responsabilidade, e não usar o nome dos autores para promov
+- Licença do Real-ESRGAN (BSD 3-Clause)
+- O texto completo da licença BSD 3-Clause sob a qual o Real-ESRGAN é publicado.
+- Real-ESRGANは無料でオープンソース（BSD 3-Clause）のAIアップスケーラーで、サブスクリプションなし、クラウドへのアップロードなしで、自分のハードウェア上だけで画像を拡大し詳細を復元します。Pythonパッケージ、GPUドライバー設定不要のスタンドアロン実行ファイル、そしてUpscaylやComfyUIといったツールのアップスケールボタンの裏側で動くモデルとして提供されています。
+- Real-ESRGANはBSD 3-Clauseライセンスの下、無料でローカルに画像をアップスケールします。Upscayl、waifu2x、Topaz Gigapixelとの比較と正確なインストール手順を掲載。
+- ⚠️ **2024年8月6日以降更新がありません。Real-ESRGANは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** Real-ESRGANはTencent ARC Lab発の無料・オープンソース（BSD 3-Clause）AI画像アップスケーラーで、Pythonコマンドラインツール、インストール不要のNCNN-Vulkan実行ファイル、またはComfyUI・AUTOMATIC1111 WebUI・スタンドアロンアプリUpscaylへの組み込みという形で、写真の拡大と詳細復元をローカルハードウェア上だけで実行します。汎用モデ
+- 無料ですが、メンテナンスされていないようです。Real-ESRGANはBSD 3-Clauseライセンスで公開され有料プランはありませんが、GitHubリポジトリには2024年8月6日以降コミットがなく、最新リリースv0.3.0は2022年9月20日のものです。そのモデルを使うアプリUpscaylは引き続き活発です。
+- ライセンス：BSD 3-Clause — 著作権表示・ライセンス条件・免責事項を保持すれば商用利用できます
+- Real-ESRGANは無料・オープンソース（BSD 3-Clause）のAI画像アップスケーラーで、ローカルハードウェア上で画像を拡大し詳細を復元します。Pythonツール、インストール不要の実行ファイル、またはUpscayl・ComfyUI・AUTOMATIC1111 WebUIなどのアプリへの組み込みとして利用できます。
+- BSD 3-Clauseライセンス — 個人利用・商用利用ともに無料、ソースコードは完全に公開
+- Vulkanベースの実行ファイルによりIntel・AMD・NvidiaのGPUで動作します（Windows、Linux、macOS）。Pythonパッケージにはバージョン1.7以降のPyTorchが必要です
+- はっきりしませんが、おそらくメンテナンスされていません。Tencent ARC Labの研究者が公開したReal-ESRGANはアーカイブされていませんが、GitHubの最終コミットは2024年8月6日、最新リリースv0.3.0は2022年9月20日です（GitHubリポジトリとReleasesページ）。600件を超えるIssueとプルリクエストが未解決のため、新しい問題の修正は期待しないでください。
+- コードは単体のツールとして今も動作し、これを基にしたアプリUpscayl（AGPL-3.0）のリポジトリは2026年12月まで更新されています。ComfyUIの「Load Upscale Model」ノードはmodels/upscale_modelsフォルダからチェックポイントを読み込むため（ComfyUIドキュメント）、ダウンロードしたReal-ESRGANのファイルを使えます。PromptQuorumではこの動作を検証していません。
+- 最終コミット2024年8月6日、最新リリースv0.3.0は2022年9月20日、未解決Issueが多数
+- Upscayl（AGPL-3.0）はGitHubで活発。ComfyUIはupscale_modelsフォルダのReal-ESRGANファイルを読み込み
+- Real-ESRGANは他のツールが組み込むモデルとして機能するため、リポジトリが静かでも既存のインストールは壊れません。新しい問題が起きたら、これを基にしたアプリ（たとえばUpscayl）に修正があるか確認してください。上流リポジトリは2024年8月6日以降変わっていません。
+- Real-ESRGAN（github.com/xinntao/Real-ESRGAN）は、低解像度または劣化した画像を入力として受け取り、より大きく鮮明なバージョンを出力する、オープンソースでBSD 3-ClauseライセンスのAI超解像モデルです。Tencent ARC Labの研究者によって開発され、2021年のICCV Workshopsで「Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data」として発表されました。単純な補間（バイキュービックやLanczosによるリサイズ）とは異
+- GPUがあると大幅に速くなります。ポータブル実行ファイルはIntel・AMD・NvidiaのGPUでVulkanを使い、Python版はPyTorchを使います。CPUでも動作しますが、特に高解像度の入力では1枚あたりの処理にずっと時間がかかります。
+- 疑わしいです。リポジトリはアーカイブされていませんが、最終コミットは2024年8月6日、最新リリース（v0.3.0）は2022年9月20日で、メンテナンスされていない可能性があります。そのモデルを使うUpscaylなどのアプリは引き続き活発です。
+- はい。個人利用・商用利用ともに無料なBSD 3-Clauseライセンスの下で公開されており、画像ごとの費用・サブスクリプション・アカウント登録義務はありません。
+- BSD 3-Clause、寛容なオープンソースライセンスです。ライセンスと著作権表示を保持する限り、商用製品を含めて使用・改変・再配布できます。
+- GPUがあるとはるかに速くなりますが、CPUでも動作します。PythonパッケージはPyTorch（NvidiaではCUDA）を使い、ポータブルなNCNN実行ファイルはIntel・AMD・NvidiaのGPUでVulkanを使います。
+- GitHub上のReal-ESRGANの最新リリースはv0.3.0で、2022年9月20日に公開されています（[プロジェクトのReleasesページ](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0)による）。PromptQuorumはこのバージョンをテストしていません。
+- Real-ESRGANはWindowsやMac向けにどこでダウンロードできますか？
+- プロジェクトのREADMEには、Windows・Linux・macOS向けのポータブルなrealesrgan-ncnn-vulkan（ビルド20220424）へのリンクがあります。必要なバイナリとモデルがすべて含まれ、CUDAもPyTorchも不要です。モデルファイルは[Releasesページ](https://github.com/xinntao/Real-ESRGAN/releases)にあります。PromptQuorumはmacOS版をテストしていません。
+- Real-ESRGAN自体はコマンドラインツールです。[Upscayl](https://upscayl.org)は別のオープンソースのデスクトップアプリ（AGPL-3.0）で、Real-ESRGANベースのモデルをグラフィカルな画面から使えます。
+- ComfyUIでReal-ESRGANを使うには？
+- ComfyUIの「Load Upscale Model」ノードは、ComfyUI/models/upscale_modelsフォルダからアップスケールモデルのファイルを読み込みます（[ComfyUIドキュメント](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)）。ダウンロードしたReal-ESRGANの.pthチェックポイントをそこに置き、ノードをアップスケール処理につなぎます。PromptQuorumはこのワークフローをテストしていません。
+- Real-ESRGANは商用利用できますか？ライセンスは何を求めますか？
+- Real-ESRGANはBSD 3-Clauseライセンス（[LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)）で、著作権表示・ライセンス条件・免責事項を保持し、作者名を派生製品の宣伝に使わなければ、商用利用と改変が認められます。個々のモデルファイルに別のライセンスが適用される場合がありますが、PromptQuorumは確認していません。これは法的助言ではありません。
+- Real-ESRGANのライセンス（BSD 3-Clause）
+- Real-ESRGANが公開されているBSD 3-Clause Licenseの全文。
+- Real-ESRGAN是一款免费、开源（BSD 3-Clause）的AI图像放大工具，完全在你自己的硬件上放大图像并修复细节，无需订阅，也无需上传到云端服务。它以Python包、无需配置GPU驱动的独立可执行文件形式提供，也是Upscayl、ComfyUI等工具"放大"按钮背后所用的模型。
+- Real-ESRGAN在BSD 3-Clause许可下免费本地放大图像。对比Upscayl、waifu2x和Topaz Gigapixel，附精确安装步骤。
+- ⚠️ **自 2024年8月6日 以来没有更新：Real-ESRGAN 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** Real-ESRGAN是腾讯ARC实验室推出的免费开源（BSD 3-Clause）AI图像放大工具，完全在本地硬件上放大照片并修复细节——可通过Python命令行工具、无需安装的NCNN-Vulkan可执行文件运行，也可直接集成在ComfyUI、AUTOMATIC1111 WebUI以及独立应用Upscayl中。它内置通用、动漫专用和人脸修复模型，通过Vulkan支持Intel、AMD和Nvidia GPU，无需账号、订阅或联网即可使用。
+- 免费，但看起来已无人维护。Real-ESRGAN采用BSD 3-Clause许可证发布，没有付费版本，但其GitHub仓库自2024年8月6日起没有新提交，最新版本v0.3.0发布于2022年9月20日。基于其模型的应用Upscayl仍然活跃。
+- 许可证：BSD 3-Clause — 保留版权声明、许可条件和免责声明即可商用
+- Real-ESRGAN是一款免费开源（BSD 3-Clause）的AI图像放大工具，可在本地硬件上放大图像并修复细节，提供Python工具、无需安装的可执行文件，或集成在Upscayl、ComfyUI、AUTOMATIC1111 WebUI等应用中。
+- BSD 3-Clause许可证 — 个人和商业使用均免费，源代码完全开放
+- 通过基于Vulkan的可执行文件在Intel、AMD和Nvidia GPU上运行（Windows、Linux、macOS）；Python包需要PyTorch 1.7或更高版本
+- 不确定，很可能没有。Real-ESRGAN由腾讯ARC实验室的研究人员发布，没有被归档，但GitHub上的最后一次提交是2024年8月6日，最新版本v0.3.0发布于2022年9月20日（GitHub仓库和Releases页面）。仍有600多个未处理的issue和拉取请求，因此不要指望新问题会得到修复。
+- 代码作为独立工具仍可使用，基于它的应用Upscayl（AGPL-3.0）的仓库直到2026年12月仍有更新。ComfyUI的“Load Upscale Model”节点会从models/upscale_models文件夹读取检查点（ComfyUI文档），因此下载的Real-ESRGAN文件可以在那里使用；PromptQuorum未测试过。
+- 最后提交2024年8月6日；最新版本v0.3.0发布于2022年9月20日；大量issue未处理
+- Upscayl（AGPL-3.0）在GitHub上活跃；ComfyUI从upscale_models文件夹加载Real-ESRGAN文件
+- Real-ESRGAN作为被其他工具嵌入的模型使用，因此仓库不活跃并不会破坏已有安装。遇到新问题时，请先查看基于它的应用（例如Upscayl）是否已有修复，因为上游仓库自2024年8月6日起没有变化。
+- Real-ESRGAN（github.com/xinntao/Real-ESRGAN）是一款开源、采用BSD 3-Clause许可证的AI超分辨率模型，输入低分辨率或劣化的图像，输出更大、更清晰的版本。它由腾讯ARC实验室的研究人员开发，并以《Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data》为题发表于2021年的ICCV Workshops。与简单的插值（双三次或Lanczos缩放）不同，它使用训练好的神经网络重建纹理、边缘和细微结构等合理细节，而不只是拉伸现有像素。
+- 有GPU会明显更快。便携可执行文件在Intel、AMD和Nvidia GPU上使用Vulkan，Python方式使用PyTorch。它也能在CPU上运行，但每张图片的处理时间会长得多，尤其是高分辨率输入。
+- 存疑。仓库没有被归档，但最后一次提交是2024年8月6日，最新版本（v0.3.0）发布于2022年9月20日，可能已无人维护。基于其模型的应用（如Upscayl）仍然活跃。
+- 是的。它以BSD 3-Clause许可证发布，个人和商业使用均免费，没有每图像费用、订阅费用，也无需账号。
+- BSD 3-Clause，一种宽松的开源许可证。只要保留许可证和版权声明，你可以使用、修改和再分发它，包括用于商业产品。
+- 有GPU会快得多，但也能在CPU上运行。Python包使用PyTorch（Nvidia GPU上使用CUDA），便携NCNN可执行文件在Intel、AMD和Nvidia GPU上使用Vulkan。
+- 根据[项目Releases页面](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0)，Real-ESRGAN在GitHub上的最新版本是v0.3.0，发布于2022年9月20日。PromptQuorum未测试过该版本。
+- 在哪里下载适用于Windows或Mac的Real-ESRGAN？
+- 项目README提供了适用于Windows、Linux和macOS的便携版realesrgan-ncnn-vulkan下载链接（构建20220424），包含全部二进制文件和模型，不需要CUDA或PyTorch。模型文件托管在[Releases页面](https://github.com/xinntao/Real-ESRGAN/releases)。PromptQuorum未测试macOS版本。
+- Real-ESRGAN本身是命令行工具。[Upscayl](https://upscayl.org)是另一个开源桌面应用（AGPL-3.0），它为基于Real-ESRGAN的模型提供了图形界面。
+- 如何在ComfyUI中使用Real-ESRGAN？
+- ComfyUI的“Load Upscale Model”节点会从ComfyUI/models/upscale_models文件夹读取放大模型文件（[ComfyUI文档](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)）。把下载的Real-ESRGAN .pth检查点放在那里，再将该节点连接到放大步骤。PromptQuorum未测试过此工作流。
+- Real-ESRGAN可以商用吗？许可证有什么要求？
+- Real-ESRGAN采用BSD 3-Clause许可证（[LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)），只要保留版权声明、许可条件和免责声明，且不使用作者姓名为衍生产品背书，就允许商用和修改。个别模型文件可能适用单独的许可证，PromptQuorum未逐一核查。这不构成法律意见。
+- Real-ESRGAN许可证（BSD 3-Clause）
+- Real-ESRGAN发布所依据的BSD 3-Clause License完整文本。
+- Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) تُكبّر الصور وتستعيد التفاصيل بالكامل على جهازك الخاص، دون اشتراك ودون رفع أي شيء إلى خدمة سحابية. تتوفر كحزمة Python، وكملف تنفيذي مستقل لا يحتاج إلى إعداد تعريفات GPU، وهي النموذج الذي يعمل خلف زر التكبير في أدوات مث
+- تُكبّر Real-ESRGAN الصور محلياً ومجاناً بموجب ترخيص BSD 3-Clause. مقارنة مع Upscayl و waifu2x و Topaz Gigapixel، مع خطوات التثبيت الدقيقة.
+- ⚠️ **لا تحديث منذ 6 أغسطس 2024: لم يشهد Real-ESRGAN أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) من Tencent ARC Lab تُكبّر الصور وتستعيد التفاصيل بالكامل على الجهاز المحل
+- هي مجانية لكنها تبدو غير مصانة. يُنشر Real-ESRGAN بترخيص BSD 3-Clause دون خطة مدفوعة، لكن مستودعه على GitHub لم يتلقَّ أي commit منذ 6 أغسطس 2024، وأحدث إصدار v0.3.0 يعود إلى 20 سبتمبر 2022. أما Upscayl، وهو تطبيق مبني على نماذجه، فما زال نشطاً.
+- الترخيص: BSD 3-Clause — الاستخدام التجاري مسموح إذا أبقيت إشعار حقوق النشر وشروط الترخيص وإخلاء المسؤولية
+- Real-ESRGAN أداة تكبير صور بالذكاء الاصطناعي مجانية ومفتوحة المصدر (BSD 3-Clause) تُكبّر الصور وتستعيد التفاصيل على الجهاز المحلي، متوفرة كأداة Python، أو ملف تنفيذي دون تثبيت، أو مدمجة في تطبيقات مثل Upscayl و ComfyUI و AUTOMATIC1111 WebUI.
+- ترخيص BSD 3-Clause — مجاني للاستخدام الشخصي والتجاري، والكود المصدري مفتوح بالكامل
+- يعمل على معالجات Intel و AMD و Nvidia عبر الملف التنفيذي المعتمد على Vulkan (Windows وLinux وmacOS)؛ وتتطلب حزمة Python إصدار PyTorch 1.7 أو أحدث
+- الأمر غير واضح، والأرجح لا. مشروع Real-ESRGAN الذي نشره باحثو Tencent ARC Lab ليس مؤرشفاً، لكن آخر commit له على GitHub يعود إلى 6 أغسطس 2024 وأحدث إصدار v0.3.0 إلى 20 سبتمبر 2022 (مستودع GitHub وصفحة Releases). هناك أكثر من 600 issue وpull request مفتوحة، فلا تتوقع إصلاحات للمشكلات الجديدة.
+- ما زال الكود يعمل كأداة مستقلة، ويُظهر مستودع تطبيق Upscayl (AGPL-3.0) المبني عليه نشاطاً حتى ديسمبر 2026. تقرأ عقدة «Load Upscale Model» في ComfyUI ملفات النماذج من المجلد models/upscale_models (وثائق ComfyUI)، لذا يمكن استخدام ملف Real-ESRGAN منزَّل هناك؛ ولم تختبر PromptQuorum ذلك.
+- آخر commit في 6 أغسطس 2024؛ أحدث إصدار v0.3.0 في 20 سبتمبر 2022؛ مشكلات مفتوحة كثيرة
+- الاعتماد في الأدوات الأخرى
+- Upscayl (AGPL-3.0) نشط على GitHub؛ ويحمّل ComfyUI ملفات Real-ESRGAN من upscale_models
+- يعمل Real-ESRGAN كنموذج تدمجه أدوات أخرى، لذا لا يؤدي هدوء المستودع إلى تعطل التثبيتات القائمة. عند ظهور مشكلات جديدة، تحقق مما إذا كان التطبيق المبني عليه (مثل Upscayl) يوفر إصلاحاً، لأن المستودع الأصلي لم يتغير منذ 6 أغسطس 2024.
+- Real-ESRGAN ([github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)) نموذج تكبير دقة بالذكاء الاصطناعي مفتوح المصدر، مرخّص بموجب BSD 3-Clause، يأخذ صورة منخفضة الدقة أو متدهورة كمدخل وينتج نسخة أكبر وأوضح. طوّره باحثون من Tencent ARC Lab ونُشر بعنوان "Real-ESRGAN: Training Real-Wor
+- تجعله وحدة معالجة الرسومات أسرع بكثير. يستخدم الملف التنفيذي المحمول Vulkan على معالجات Intel و AMD و Nvidia، ويستخدم مسار Python مكتبة PyTorch. ويعمل أيضاً على المعالج المركزي، لكن المعالجة تستغرق وقتاً أطول بكثير لكل صورة، خصوصاً مع الصور عالية الدقة.
+- هذا موضع شك. المستودع ليس مؤرشفاً، لكن آخر commit يعود إلى 6 أغسطس 2024 وأحدث إصدار (v0.3.0) إلى 20 سبتمبر 2022، لذا قد لا يكون مصاناً. أما التطبيقات المبنية على نماذجه مثل Upscayl فما زالت نشطة.
+- نعم. تُنشر بموجب ترخيص BSD 3-Clause، وهو مجاني للاستخدام الشخصي والتجاري معاً، دون تكلفة لكل صورة، ودون اشتراك، ودون شرط إنشاء حساب.
+- BSD 3-Clause، وهو ترخيص مفتوح المصدر متساهل. يمكنك استخدامه وتعديله وإعادة توزيعه، بما في ذلك في منتجات تجارية، طالما حافظت على الترخيص وإشعار حقوق النشر.
+- تجعله وحدة معالجة الرسومات أسرع بكثير، لكنه يعمل أيضاً على المعالج المركزي. تستخدم حزمة Python مكتبة PyTorch (CUDA على معالجات Nvidia)، ويستخدم الملف التنفيذي NCNN المحمول Vulkan على معالجات Intel و AMD و Nvidia.
+- أحدث إصدار من Real-ESRGAN على GitHub هو v0.3.0 الذي نُشر في 20 سبتمبر 2022، بحسب [صفحة Releases للمشروع](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0). لم تختبر PromptQuorum هذا الإصدار.
+- أين أنزّل Real-ESRGAN لنظام Windows أو Mac؟
+- يربط ملف README للمشروع بتنزيلات محمولة لـ realesrgan-ncnn-vulkan لأنظمة Windows وLinux وmacOS (بناء 20220424) تتضمن جميع الملفات التنفيذية والنماذج ولا تحتاج إلى CUDA أو PyTorch. وتستضيف [صفحة Releases](https://github.com/xinntao/Real-ESRGAN/releases) ملفات النماذج. لم تختبر PromptQuorum نسخة macOS
+- هل توجد واجهة رسومية لـ Real-ESRGAN؟
+- Real-ESRGAN نفسه أداة سطر أوامر. أما [Upscayl](https://upscayl.org) فهو تطبيق سطح مكتب مفتوح المصدر منفصل (AGPL-3.0) يقدّم نماذج مبنية على Real-ESRGAN عبر واجهة رسومية.
+- كيف أستخدم Real-ESRGAN في ComfyUI؟
+- تقرأ عقدة «Load Upscale Model» في ComfyUI ملفات نماذج التكبير من المجلد ComfyUI/models/upscale_models ([وثائق ComfyUI](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)). ضع هناك ملف Real-ESRGAN بصيغة .pth بعد تنزيله، ثم صِل العقدة بخطوة التكبير. لم تختبر PromptQuorum سير العمل هذا.
+- هل يمكنني استخدام Real-ESRGAN تجارياً، وماذا يشترط الترخيص؟
+- يستخدم Real-ESRGAN ترخيص BSD 3-Clause ([LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE))، وهو يسمح بالاستخدام التجاري والتعديل إذا أبقيت إشعار حقوق النشر وشروط الترخيص وإخلاء المسؤولية ولم تستخدم أسماء المؤلفين للترويج لمنتج مشتق. لم تراجع PromptQuorum التراخيص المنفصلة التي قد 
+- ترخيص Real-ESRGAN (BSD 3-Clause)
+- النص الكامل لترخيص BSD 3-Clause الذي تُنشر بموجبه Real-ESRGAN.
+- Real-ESRGAN은 무료 오픈소스(BSD 3-Clause) AI 업스케일러로, 구독이나 클라우드 업로드 없이 자신의 하드웨어에서 완전히 이미지를 확대하고 디테일을 복원합니다. Python 패키지, GPU 드라이버 설정이 필요 없는 독립 실행 파일, 그리고 Upscayl과 ComfyUI 같은 도구의 업스케일 버튼 뒤에서 동작하는 모델로 제공됩니다.
+- Real-ESRGAN은 BSD 3-Clause 라이선스로 무료로 로컬에서 이미지를 업스케일합니다. Upscayl, waifu2x, Topaz Gigapixel과 비교하고 정확한 설치 단계를 확인하세요.
+- ⚠️ **2024년 8월 6일 이후 업데이트가 없습니다. Real-ESRGAN은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** Real-ESRGAN은 Tencent ARC Lab이 만든 무료 오픈소스(BSD 3-Clause) AI 이미지 업스케일러로, Python 명령줄 도구, 설치가 필요 없는 NCNN-Vulkan 실행 파일, 또는 ComfyUI, AUTOMATIC1111 WebUI, 독립 앱 Upscayl에 직접 통합된 형태로 사진을 확대하고 디테일을 로컬 하드
+- 무료이지만 유지 관리가 중단된 것으로 보입니다. Real-ESRGAN은 BSD 3-Clause 라이선스로 공개되며 유료 요금제가 없지만, GitHub 저장소에는 2024년 8월 6일 이후 커밋이 없고 최신 릴리스 v0.3.0은 2022년 9월 20일에 나왔습니다. 이 모델을 바탕으로 한 앱 Upscayl은 여전히 활발합니다.
+- 라이선스: BSD 3-Clause — 저작권 고지, 라이선스 조건, 면책 조항을 유지하면 상업적 이용이 가능합니다
+- Real-ESRGAN은 무료 오픈소스(BSD 3-Clause) AI 이미지 업스케일러로, 로컬 하드웨어에서 이미지를 확대하고 디테일을 복원하며, Python 도구, 설치가 필요 없는 실행 파일, 또는 Upscayl, ComfyUI, AUTOMATIC1111 WebUI 같은 앱에 통합된 형태로 사용할 수 있습니다.
+- BSD 3-Clause 라이선스 — 개인 및 상업적 사용 모두 무료, 소스 코드 완전 공개
+- Vulkan 기반 실행 파일로 Intel, AMD, Nvidia GPU에서 동작합니다(Windows, Linux, macOS). Python 패키지는 PyTorch 1.7 이상이 필요합니다
+- 불분명하며 아마도 아닙니다. Tencent ARC Lab 연구진이 공개한 Real-ESRGAN은 보관(archive) 처리되지는 않았지만, GitHub의 마지막 커밋은 2024년 8월 6일이고 최신 릴리스 v0.3.0은 2022년 9월 20일입니다(GitHub 저장소 및 Releases 페이지). 600개가 넘는 이슈와 풀 리퀘스트가 열려 있으므로 새로운 문제의 수정은 기대하지 마십시오.
+- 코드는 단독 도구로 여전히 동작하며, 이를 기반으로 한 앱 Upscayl(AGPL-3.0)의 저장소는 2026년 12월까지 활동이 확인됩니다. ComfyUI의 \'Load Upscale Model\' 노드는 models/upscale_models 폴더에서 체크포인트를 읽으므로(ComfyUI 문서) 내려받은 Real-ESRGAN 파일을 그곳에서 사용할 수 있습니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- 마지막 커밋 2024년 8월 6일, 최신 릴리스 v0.3.0은 2022년 9월 20일, 열린 이슈 많음
+- Upscayl(AGPL-3.0)은 GitHub에서 활발하며 ComfyUI는 upscale_models 폴더의 Real-ESRGAN 파일을 로드
+- Real-ESRGAN은 다른 도구가 내장하는 모델로 쓰이므로 저장소가 조용해도 기존 설치는 깨지지 않습니다. 새로운 문제가 생기면 이를 기반으로 한 앱(예: Upscayl)에 수정이 있는지 확인하십시오. 원본 저장소는 2024년 8월 6일 이후 변경되지 않았습니다.
+- Real-ESRGAN([github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN))은 저해상도 또는 손상된 이미지를 입력으로 받아 더 크고 선명한 버전을 출력하는, BSD 3-Clause 라이선스의 오픈소스 AI 초해상도 모델입니다. Tencent ARC Lab 연구진이 개발했으며 2021년 ICCV Workshops에서 "Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Dat
+- GPU가 있으면 훨씬 빨라집니다. 휴대용 실행 파일은 Intel, AMD, Nvidia GPU에서 Vulkan을 사용하고 Python 방식은 PyTorch를 사용합니다. CPU에서도 실행되지만 특히 고해상도 입력에서는 이미지당 처리 시간이 훨씬 길어집니다.
+- 의문입니다. 저장소는 보관 처리되지 않았지만 마지막 커밋은 2024년 8월 6일, 최신 릴리스(v0.3.0)는 2022년 9월 20일이므로 유지 관리가 중단되었을 수 있습니다. 이 모델을 바탕으로 한 Upscayl 같은 앱은 여전히 활발합니다.
+- 네. 개인 및 상업적 용도 모두 무료인 BSD 3-Clause 라이선스로 배포되며, 이미지당 비용, 구독료, 계정 요구 사항이 없습니다.
+- BSD 3-Clause, 관대한 오픈소스 라이선스입니다. 라이선스와 저작권 표시를 유지하는 한 상업 제품을 포함해 사용, 수정, 재배포할 수 있습니다.
+- GPU가 있으면 훨씬 빠르지만 CPU에서도 실행됩니다. Python 패키지는 PyTorch(Nvidia GPU에서는 CUDA)를 사용하고, 휴대용 NCNN 실행 파일은 Intel, AMD, Nvidia GPU에서 Vulkan을 사용합니다.
+- [프로젝트 Releases 페이지](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0)에 따르면 GitHub의 Real-ESRGAN 최신 릴리스는 2022년 9월 20일에 공개된 v0.3.0입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Windows나 Mac용 Real-ESRGAN은 어디에서 내려받나요?
+- 프로젝트 README에는 Windows, Linux, macOS용 휴대용 realesrgan-ncnn-vulkan(빌드 20220424) 다운로드 링크가 있으며, 모든 바이너리와 모델이 포함되어 CUDA나 PyTorch가 필요 없습니다. 모델 파일은 [Releases 페이지](https://github.com/xinntao/Real-ESRGAN/releases)에서 받을 수 있습니다. PromptQuorum은 macOS 빌드를 테스트하지 않았습니다.
+- Real-ESRGAN 자체는 명령줄 도구입니다. [Upscayl](https://upscayl.org)은 Real-ESRGAN 기반 모델을 그래픽 인터페이스로 제공하는 별도의 오픈소스 데스크톱 앱(AGPL-3.0)입니다.
+- ComfyUI에서 Real-ESRGAN은 어떻게 사용하나요?
+- ComfyUI의 \'Load Upscale Model\' 노드는 ComfyUI/models/upscale_models 폴더에서 업스케일 모델 파일을 읽습니다([ComfyUI 문서](https://docs.comfy.org/built-in-nodes/UpscaleModelLoader)). 내려받은 Real-ESRGAN .pth 체크포인트를 그곳에 넣고 노드를 업스케일 단계에 연결합니다. PromptQuorum은 이 워크플로를 테스트하지 않았습니다.
+- Real-ESRGAN을 상업적으로 사용할 수 있나요? 라이선스는 무엇을 요구하나요?
+- Real-ESRGAN은 BSD 3-Clause 라이선스([LICENSE](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE))를 사용하며, 저작권 고지, 라이선스 조건, 면책 조항을 유지하고 파생 제품 홍보에 저자 이름을 사용하지 않으면 상업적 이용과 수정이 허용됩니다. 개별 모델 파일에는 별도의 라이선스가 적용될 수 있으나 PromptQuorum은 이를 검토하지 않았습니다. 이는 법률 자문이 아닙니다.
+- Real-ESRGAN 라이선스(BSD 3-Clause)
+- Real-ESRGAN이 배포되는 BSD 3-Clause License의 전문.
