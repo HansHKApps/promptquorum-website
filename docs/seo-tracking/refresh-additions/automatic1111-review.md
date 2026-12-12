@@ -1,0 +1,118 @@
+
+## 2026-12-12 (vs HEAD~1)
+- Actively maintained alternatives: ComfyUI, InvokeAI and SD.Next all had pushes on 2026-12-12, while Forge, the fork built on AUTOMATIC1111, has had no push since 31 July 2025.
+- Actively maintained alternatives include ComfyUI, InvokeAI and SD.Next (pushes on 2026-12-12); Forge, the AUTOMATIC1111 fork, has had no push since 31 July 2025.
+- 2,427 open (GitHub issue search)
+- This section states what could be verified directly against the GitHub API on 2026-12-12, rather than repeating secondhand claims. AUTOMATIC1111 has had no update since 2 March 2026: the stable `master` branch, which most one-click installers and documentation point to, has not changed since 27 July
+- None of this means AUTOMATIC1111 stops working. It remains functional for Stable Diffusion 1.5 and SDXL workflows, and its install base and tutorial coverage are still larger than most alternatives\'. The practical implication is about the future: readers who need support for newer model architectur
+- GitHub activity data changes continuously: the figures above were verified against the GitHub API on 2026-12-12. Check [the repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui) for the current numbers before relying on this table for a time-sensitive decision.
+- Maintenance pace is based on public push and release activity verified on GitHub on 2026-12-12 and can change — check each project\'s own repository before choosing based on activity level alone. See [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) for the underlying model compari
+- Does AUTOMATIC1111 support Stable Diffusion 3?
+- According to the project\'s [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md), version 1.10.0 (published 27 July 2024) added Stable Diffusion 3 support. The Euler sampler is recommended, DDIM and other timestamp samplers are not supported, and the T5 text mod
+- How do I open AUTOMATIC1111 at 127.0.0.1:7860 and use its API?
+- By default the web interface listens on port 7860 of your own computer, so `http://127.0.0.1:7860` opens it once the launch script has finished; the `--port` argument changes the port. Starting it with the `--api` command-line argument enables the API, and its interactive documentation is then avail
+- Which AUTOMATIC1111 alternatives have recent releases?
+- According to GitHub, ComfyUI published v0.48.0 on 9 December 2026 and InvokeAI published v7.0.0 on 6 December 2026, and ComfyUI, InvokeAI and SD.Next all had pushes on 12 December 2026. The latest GitHub release of Forge is dated 5 February 2024 and that of Fooocus (v2.5.5) 12 August 2024. PromptQuo
+- Aktiv gepflegte Alternativen: ComfyUI, InvokeAI und SD.Next hatten am 2026-12-12 Pushes, während Forge, der auf AUTOMATIC1111 aufbauende Fork, seit dem 31. Juli 2025 keinen Push mehr hatte.
+- Aktiv gepflegte Alternativen sind unter anderem ComfyUI, InvokeAI und SD.Next (Pushes am 2026-12-12); Forge, der AUTOMATIC1111-Fork, hatte seit dem 31. Juli 2025 keinen Push.
+- 2.427 offen (GitHub-Issue-Suche)
+- Dieser Abschnitt nennt, was sich am 2026-12-12 direkt über die GitHub-API prüfen ließ, statt Aussagen aus zweiter Hand zu wiederholen. AUTOMATIC1111 hat seit dem 2. März 2026 kein Update erhalten: Der stabile `master`-Branch, auf den die meisten Ein-Klick-Installer und Dokumentationen verweisen, hat
+- All das bedeutet nicht, dass AUTOMATIC1111 aufhört zu funktionieren. Es bleibt für Stable-Diffusion-1.5- und SDXL-Workflows funktionsfähig, und Nutzerbasis und Tutorial-Abdeckung sind weiterhin größer als bei den meisten Alternativen. Die praktische Folge betrifft die Zukunft: Wer Unterstützung für 
+- GitHub-Aktivitätsdaten ändern sich laufend: Die obigen Angaben wurden am 2026-12-12 über die GitHub-API geprüft. Prüfen Sie [das Repository](https://github.com/AUTOMATIC1111/stable-diffusion-webui) auf aktuelle Zahlen, bevor Sie sich bei einer zeitkritischen Entscheidung auf diese Tabelle verlassen.
+- Das Wartungstempo beruht auf öffentlicher Push- und Release-Aktivität, die am 2026-12-12 auf GitHub geprüft wurde, und kann sich ändern — prüfen Sie das jeweilige Repository, bevor Sie allein nach der Aktivität entscheiden. Siehe [Stable-Diffusion-Review](/power-local-llm/stable-diffusion-review) fü
+- Unterstützt AUTOMATIC1111 Stable Diffusion 3?
+- Laut [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) des Projekts brachte Version 1.10.0 (veröffentlicht am 27. Juli 2024) Unterstützung für Stable Diffusion 3. Empfohlen wird der Euler-Sampler; DDIM und andere Timestep-Sampler werden nicht unterstützt, und
+- Wie öffne ich AUTOMATIC1111 unter 127.0.0.1:7860 und nutze die API?
+- Standardmäßig lauscht die Weboberfläche auf Port 7860 Ihres eigenen Rechners; nach Abschluss des Start-Skripts öffnet `http://127.0.0.1:7860` also die Oberfläche, und das Argument `--port` ändert den Port. Starten Sie sie mit dem Kommandozeilenargument `--api`, ist die API aktiv, und ihre interaktiv
+- Welche Alternativen zu AUTOMATIC1111 haben aktuelle Releases?
+- Laut GitHub veröffentlichte ComfyUI am 9. Dezember 2026 die Version v0.48.0 und InvokeAI am 6. Dezember 2026 die Version v7.0.0; ComfyUI, InvokeAI und SD.Next hatten am 12. Dezember 2026 alle Pushes. Das neueste GitHub-Release von Forge stammt vom 5. Februar 2024, das von Fooocus (v2.5.5) vom 12. Au
+- Alternativas con mantenimiento activo: ComfyUI, InvokeAI y SD.Next tuvieron pushes el 2026-12-12, mientras que Forge, el fork basado en AUTOMATIC1111, no ha recibido ninguno desde el 31 de julio de 2025.
+- Entre las alternativas con mantenimiento activo están ComfyUI, InvokeAI y SD.Next (pushes el 2026-12-12); Forge, el fork de AUTOMATIC1111, no ha recibido ningún push desde el 31 de julio de 2025.
+- 2.427 abiertas (búsqueda de issues de GitHub)
+- Esta sección recoge lo que pudo verificarse directamente con la API de GitHub el 2026-12-12, en lugar de repetir afirmaciones de segunda mano. AUTOMATIC1111 no recibe actualizaciones desde el 2 de marzo de 2026: la rama estable `master`, a la que apuntan la mayoría de instaladores de un clic y de la
+- Nada de esto significa que AUTOMATIC1111 deje de funcionar. Sigue siendo funcional para flujos de Stable Diffusion 1.5 y SDXL, y su base instalada y su cobertura de tutoriales siguen siendo mayores que las de la mayoría de alternativas. La implicación práctica es de futuro: quien necesite soporte pa
+- Los datos de actividad de GitHub cambian continuamente: las cifras anteriores se verificaron con la API de GitHub el 2026-12-12. Consulta [el repositorio](https://github.com/AUTOMATIC1111/stable-diffusion-webui) para ver las cifras actuales antes de apoyarte en esta tabla para una decisión urgente.
+- El ritmo de mantenimiento se basa en la actividad pública de push y releases verificada en GitHub el 2026-12-12 y puede cambiar — consulta el repositorio de cada proyecto antes de elegir solo por su nivel de actividad. Consulta la [reseña de Stable Diffusion](/power-local-llm/stable-diffusion-review
+- ¿AUTOMATIC1111 admite Stable Diffusion 3?
+- Según el [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) del proyecto, la versión 1.10.0 (publicada el 27 de julio de 2024) añadió compatibilidad con Stable Diffusion 3. Se recomienda el sampler Euler; DDIM y otros samplers de pasos de tiempo no están admit
+- ¿Cómo abro AUTOMATIC1111 en 127.0.0.1:7860 y uso su API?
+- Por defecto, la interfaz web escucha en el puerto 7860 de tu propio equipo, así que `http://127.0.0.1:7860` la abre cuando termina el script de arranque; el argumento `--port` cambia el puerto. Si la inicias con el argumento de línea de comandos `--api`, se activa la API y su documentación interacti
+- ¿Qué alternativas a AUTOMATIC1111 tienen versiones recientes?
+- Según GitHub, ComfyUI publicó la v0.48.0 el 9 de diciembre de 2026 e InvokeAI publicó la v7.0.0 el 6 de diciembre de 2026; ComfyUI, InvokeAI y SD.Next tuvieron pushes el 12 de diciembre de 2026. La última versión de Forge en GitHub es del 5 de febrero de 2024 y la de Fooocus (v2.5.5), del 12 de agos
+- Alternatives activement maintenues : ComfyUI, InvokeAI et SD.Next ont reçu des pushes le 2026-12-12, tandis que Forge, le fork bâti sur AUTOMATIC1111, n\'en a reçu aucun depuis le 31 juillet 2025.
+- Parmi les alternatives activement maintenues figurent ComfyUI, InvokeAI et SD.Next (pushes le 2026-12-12) ; Forge, le fork d\'AUTOMATIC1111, n\'a reçu aucun push depuis le 31 juillet 2025.
+- 2 427 ouvertes (recherche d\'issues GitHub)
+- Cette section indique ce qui a pu être vérifié directement auprès de l\'API GitHub le 2026-12-12, plutôt que de répéter des affirmations de seconde main. AUTOMATIC1111 n\'a reçu aucune mise à jour depuis le 2 mars 2026 : la branche stable `master`, vers laquelle pointent la plupart des installeurs e
+- Rien de tout cela ne signifie qu\'AUTOMATIC1111 cesse de fonctionner. Il reste utilisable pour les workflows Stable Diffusion 1.5 et SDXL, et sa base installée et sa couverture de tutoriels restent supérieures à celles de la plupart des alternatives. L\'implication pratique concerne l\'avenir : qui 
+- Les données d\'activité GitHub évoluent en continu : les chiffres ci-dessus ont été vérifiés auprès de l\'API GitHub le 2026-12-12. Consultez [le dépôt](https://github.com/AUTOMATIC1111/stable-diffusion-webui) pour les valeurs actuelles avant de vous fier à ce tableau pour une décision urgente.
+- Le rythme de maintenance repose sur l\'activité publique de push et de release vérifiée sur GitHub le 2026-12-12 et peut changer — consultez le dépôt de chaque projet avant de choisir sur la seule base de l\'activité. Voir l\'[avis Stable Diffusion](/power-local-llm/stable-diffusion-review) pour la 
+- AUTOMATIC1111 prend-il en charge Stable Diffusion 3 ?
+- Selon le [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) du projet, la version 1.10.0 (publiée le 27 juillet 2024) a ajouté la prise en charge de Stable Diffusion 3. Le sampler Euler est recommandé, DDIM et les autres samplers à pas de temps ne sont pas pri
+- Comment ouvrir AUTOMATIC1111 sur 127.0.0.1:7860 et utiliser son API ?
+- Par défaut, l\'interface web écoute sur le port 7860 de votre propre ordinateur : `http://127.0.0.1:7860` l\'ouvre donc une fois le script de lancement terminé, et l\'argument `--port` change le port. Lancée avec l\'argument de ligne de commande `--api`, l\'interface active l\'API, dont la documenta
+- Quelles alternatives à AUTOMATIC1111 ont des versions récentes ?
+- D\'après GitHub, ComfyUI a publié la v0.48.0 le 9 décembre 2026 et InvokeAI la v7.0.0 le 6 décembre 2026 ; ComfyUI, InvokeAI et SD.Next ont tous reçu des pushes le 12 décembre 2026. La dernière version GitHub de Forge date du 5 février 2024, celle de Fooocus (v2.5.5) du 12 août 2024. PromptQuorum n\
+- 積極的にメンテナンスされている代替:ComfyUI、InvokeAI、SD.Nextは2026-12-12にプッシュがありました。一方、AUTOMATIC1111をベースにしたフォークのForgeは2025年7月31日以降プッシュがありません。
+- 積極的にメンテナンスされている代替には、ComfyUI、InvokeAI、SD.Next(2026-12-12にプッシュ)があります。AUTOMATIC1111のフォークであるForgeは、2025年7月31日以降プッシュがありません。
+- 2,427件がオープン(GitHub Issue検索)
+- このセクションは、二次情報を繰り返すのではなく、2026-12-12にGitHub APIで直接確認できた内容を示します。AUTOMATIC1111は2026年3月2日以降更新されていません。ワンクリックインストーラーや多くのドキュメントが指す安定版の`master`ブランチは2024年7月27日から変わっておらず、`dev`ブランチにも2026年3月2日より後のコミットはありません。リポジトリはアーカイブされておらず、メンテナーが放棄を表明したわけでもありませんが、メンテナンスされていない可能性があるものとして扱うべきです。
+- これはAUTOMATIC1111が動かなくなるという意味ではありません。Stable Diffusion 1.5とSDXLのワークフローでは引き続き機能し、利用者数とチュートリアルの量も、ほとんどの代替より多いままです。実際の影響は将来にあります。新しいモデルアーキテクチャへの対応や迅速なバグ修正が必要な読者は、2026-12-12にプッシュがあったComfyUI、InvokeAI、SD.Nextを、下の比較表で比べてください。
+- GitHubの活動データは絶えず変化します。上記の数値は2026-12-12にGitHub APIで確認したものです。時間的に重要な判断にこの表を使う前に、[リポジトリ](https://github.com/AUTOMATIC1111/stable-diffusion-webui)で最新の数値を確認してください。
+- 保守のペースは、2026-12-12にGitHubで確認した公開のプッシュとリリースの活動に基づいており、変わる可能性があります。活動量だけで選ぶ前に、各プロジェクトのリポジトリを確認してください。基盤モデルの比較は[Stable Diffusionレビュー](/power-local-llm/stable-diffusion-review)、ローカルとクラウドの得失は[ローカルAI画像生成とクラウドの比較](/power-local-llm/local-ai-image-generation-vs-cloud)をご覧ください。
+- AUTOMATIC1111はStable Diffusion 3に対応していますか？
+- プロジェクトの[CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md)によると、バージョン1.10.0(2024年7月27日公開)でStable Diffusion 3のサポートが追加されました。Eulerサンプラーが推奨で、DDIMなどのタイムステップ系サンプラーは非対応、T5テキストモデルは既定で無効のため設定で有効にします。それより新しいモデルアーキテクチャへの対応はCHANGELOGに記載がなく、プロジェクトは2026年3月2日以降更新されていません。Prompt
+- 127.0.0.1:7860でAUTOMATIC1111を開く方法と、APIの使い方は？
+- 既定では、Web UIは自分のコンピューターのポート7860で待ち受けます。起動スクリプトが完了したら`http://127.0.0.1:7860`で開け、`--port`引数でポートを変更できます。コマンドライン引数`--api`を付けて起動するとAPIが有効になり、対話型ドキュメントは`http://127.0.0.1:7860/docs`で確認できます。`--listen`を付けると同じネットワーク内の他のコンピューターからもアクセスできるため、信頼できるネットワークでのみ使用してください。出典：プロジェクトの[コマンドラインWikiページ](https://github.com/AUT
+- AUTOMATIC1111の代替で、最近リリースがあるのはどれですか？
+- GitHubによると、ComfyUIは2026年12月9日にv0.48.0を、InvokeAIは2026年12月6日にv7.0.0を公開しており、ComfyUI、InvokeAI、SD.Nextはいずれも2026年12月12日にプッシュがありました。ForgeのGitHub最新リリースは2024年2月5日、Fooocus(v2.5.5)は2024年8月12日です。PromptQuorumはこれらのバージョンを検証していません。
+- Alternativas com manutenção ativa: ComfyUI, InvokeAI e SD.Next tiveram pushes em 2026-12-12, enquanto o Forge, o fork baseado no AUTOMATIC1111, não recebe push desde 31 de julho de 2025.
+- Entre as alternativas com manutenção ativa estão ComfyUI, InvokeAI e SD.Next (pushes em 2026-12-12); o Forge, o fork do AUTOMATIC1111, não recebe push desde 31 de julho de 2025.
+- 2.427 abertas (busca de issues do GitHub)
+- Esta seção apresenta o que foi possível verificar diretamente na API do GitHub em 2026-12-12, em vez de repetir afirmações de segunda mão. O AUTOMATIC1111 não recebe atualizações desde 2 de março de 2026: a branch estável `master`, para a qual apontam a maioria dos instaladores de um clique e da doc
+- Nada disso significa que o AUTOMATIC1111 deixe de funcionar. Ele continua funcional para fluxos com Stable Diffusion 1.5 e SDXL, e sua base instalada e a cobertura de tutoriais ainda são maiores que as da maioria das alternativas. A implicação prática é para o futuro: quem precisa de suporte a arqui
+- Os dados de atividade do GitHub mudam continuamente: os números acima foram verificados na API do GitHub em 2026-12-12. Consulte [o repositório](https://github.com/AUTOMATIC1111/stable-diffusion-webui) para ver os números atuais antes de basear uma decisão urgente nesta tabela.
+- O ritmo de manutenção baseia-se na atividade pública de push e releases verificada no GitHub em 2026-12-12 e pode mudar — consulte o repositório de cada projeto antes de escolher apenas pelo nível de atividade. Veja a [análise do Stable Diffusion](/power-local-llm/stable-diffusion-review) para a com
+- O AUTOMATIC1111 oferece suporte ao Stable Diffusion 3?
+- Segundo o [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) do projeto, a versão 1.10.0 (publicada em 27 de julho de 2024) adicionou suporte ao Stable Diffusion 3. O sampler Euler é recomendado; DDIM e outros samplers de timestep não são suportados, e o model
+- Como abrir o AUTOMATIC1111 em 127.0.0.1:7860 e usar a API?
+- Por padrão, a interface web escuta na porta 7860 do seu próprio computador; assim, `http://127.0.0.1:7860` a abre quando o script de inicialização termina, e o argumento `--port` muda a porta. Se você iniciá-la com o argumento de linha de comando `--api`, a API é ativada e a documentação interativa 
+- Quais alternativas ao AUTOMATIC1111 têm lançamentos recentes?
+- Segundo o GitHub, o ComfyUI publicou a v0.48.0 em 9 de dezembro de 2026 e o InvokeAI publicou a v7.0.0 em 6 de dezembro de 2026; ComfyUI, InvokeAI e SD.Next tiveram pushes em 12 de dezembro de 2026. O último lançamento do Forge no GitHub é de 5 de fevereiro de 2024 e o do Fooocus (v2.5.5), de 12 de 
+- بدائل مصانة بنشاط: تلقّت ComfyUI وInvokeAI وSD.Next دفعات تعديلات في 2026-12-12، بينما لم يتلقَّ Forge، النسخة المتفرعة المبنية على AUTOMATIC1111، أي دفعة منذ 31 يوليو 2025.
+- من البدائل المصانة بنشاط ComfyUI وInvokeAI وSD.Next (دفعات تعديلات في 2026-12-12)؛ أما Forge، النسخة المتفرعة من AUTOMATIC1111، فلم يتلقَّ أي دفعة منذ 31 يوليو 2025.
+- 2,427 مفتوحة (بحث المشكلات في GitHub)
+- يعرض هذا القسم ما أمكن التحقق منه مباشرة عبر واجهة GitHub البرمجية في 2026-12-12، بدل تكرار ادعاءات من مصادر ثانوية. لم يتلقَّ AUTOMATIC1111 أي تحديث منذ 2 مارس 2026: فرع `master` المستقر، الذي تشير إليه أغلب مثبّتات النقرة الواحدة والوثائق، لم يتغيّر منذ 27 يوليو 2024، ولا توجد في فرع `dev` أي التز
+- لا يعني ذلك كله أن AUTOMATIC1111 سيتوقف عن العمل. فهو ما زال يعمل مع سير عمل Stable Diffusion 1.5 وSDXL، وما زالت قاعدة مستخدميه وتغطية الشروحات أكبر من معظم البدائل. والأثر العملي يخص المستقبل: من يحتاج إلى دعم معماريات نماذج أحدث أو إلى إصلاح سريع للأخطاء عليه مقارنة ComfyUI وInvokeAI وSD.Next، ال
+- تتغيّر بيانات نشاط GitHub باستمرار: تم التحقق من الأرقام أعلاه عبر واجهة GitHub البرمجية في 2026-12-12. راجع [المستودع](https://github.com/AUTOMATIC1111/stable-diffusion-webui) لمعرفة الأرقام الحالية قبل الاعتماد على هذا الجدول في قرار عاجل.
+- تستند وتيرة الصيانة إلى نشاط الدفعات والإصدارات العام الذي تم التحقق منه على GitHub في 2026-12-12، وقد تتغيّر — راجع مستودع كل مشروع قبل الاختيار بناءً على مستوى النشاط وحده. انظر [مراجعة Stable Diffusion](/power-local-llm/stable-diffusion-review) لمقارنة النماذج الأساسية، و[توليد الصور بالذكاء الاص
+- هل يدعم AUTOMATIC1111 نموذج Stable Diffusion 3؟
+- وفق ملف [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md) الخاص بالمشروع، أضاف الإصدار 1.10.0 (نُشر في 27 يوليو 2024) دعم Stable Diffusion 3. يُوصى بمُعيّن العينات Euler، ولا يُدعم DDIM وغيره من مُعيّنات الخطوات الزمنية، ونموذج النص T5 معطّل افتراضياً ويمكن ت
+- كيف أفتح AUTOMATIC1111 على 127.0.0.1:7860 وأستخدم واجهته البرمجية؟
+- افتراضياً تستمع الواجهة على المنفذ 7860 في جهازك أنت، لذا يفتحها العنوان `http://127.0.0.1:7860` بعد انتهاء سكربت التشغيل، ويغيّر الوسيط `--port` المنفذ. عند التشغيل بوسيط سطر الأوامر `--api` تُفعَّل الواجهة البرمجية وتتوفر وثائقها التفاعلية على `http://127.0.0.1:7860/docs`. يتيح الوسيط `--listen` ا
+- أي بدائل AUTOMATIC1111 لديها إصدارات حديثة؟
+- وفق GitHub، نشرت ComfyUI الإصدار v0.48.0 في 9 ديسمبر 2026 ونشرت InvokeAI الإصدار v7.0.0 في 6 ديسمبر 2026، وكان لدى ComfyUI وInvokeAI وSD.Next جميعاً دفعات تعديلات في 12 ديسمبر 2026. أحدث إصدار لـ Forge على GitHub مؤرخ في 5 فبراير 2024، وأحدث إصدار لـ Fooocus (v2.5.5) في 12 أغسطس 2024. لم تختبر Promp
+- 仍在积极维护的替代品：ComfyUI、InvokeAI 和 SD.Next 都在 2026-12-12 有推送，而基于 AUTOMATIC1111 的分支 Forge 自 2025 年 7 月 31 日起没有推送。
+- 仍在积极维护的替代品包括 ComfyUI、InvokeAI 和 SD.Next（2026-12-12 有推送）；AUTOMATIC1111 的分支 Forge 自 2025 年 7 月 31 日起没有推送。
+- 2,427 个开放（GitHub issue 搜索）
+- 本节说明的是 2026-12-12 能直接通过 GitHub API 核实的内容，而不是转述二手说法。AUTOMATIC1111 自 2026 年 3 月 2 日起没有更新：多数一键安装包和文档所指向的稳定 `master` 分支自 2024 年 7 月 27 日起没有变化，`dev` 分支在 2026 年 3 月 2 日之后也没有提交。仓库没有被归档，维护者也没有宣布放弃，但应将其视为可能已无人维护。
+- 这并不意味着 AUTOMATIC1111 会停止工作。它在 Stable Diffusion 1.5 和 SDXL 工作流中仍然可用，其用户基数和教程覆盖面也仍然大于多数替代品。实际影响在于未来：需要支持更新模型架构或快速修复漏洞的读者，应使用下面的对比表比较在 2026-12-12 都有推送的 ComfyUI、InvokeAI 和 SD.Next。
+- GitHub 活跃度数据在不断变化：上述数字已于 2026-12-12 通过 GitHub API 核实。在依据此表做出时间敏感的决定之前，请查看[仓库](https://github.com/AUTOMATIC1111/stable-diffusion-webui)获取当前数值。
+- 维护节奏基于 2026-12-12 在 GitHub 上核实的公开推送和发布记录，可能会变化——仅凭活跃度做选择之前，请查看各项目自己的仓库。底层模型对比请见[Stable Diffusion 评测](/power-local-llm/stable-diffusion-review)，本地与云端的取舍请见[本地 AI 图像生成与云端对比](/power-local-llm/local-ai-image-generation-vs-cloud)。
+- AUTOMATIC1111 支持 Stable Diffusion 3 吗？
+- 根据项目的 [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md)，1.10.0 版本（2024 年 7 月 27 日发布）加入了对 Stable Diffusion 3 的支持。推荐使用 Euler 采样器，DDIM 等时间步采样器不受支持，T5 文本模型默认关闭，可在设置中启用。该 CHANGELOG 未列出对更新模型架构的支持，项目自 2026 年 3 月 2 日起也没有更新。PromptQuorum 没有在 AUTOMATIC1111 中测试过 SD3。
+- 如何通过 127.0.0.1:7860 打开 AUTOMATIC1111 并使用其 API？
+- 默认情况下，网页界面监听你自己电脑的 7860 端口，启动脚本运行完成后，访问 `http://127.0.0.1:7860` 即可打开，`--port` 参数可更改端口。使用命令行参数 `--api` 启动会启用 API，其交互式文档位于 `http://127.0.0.1:7860/docs`。`--listen` 参数会让同一网络中的其他电脑也能访问该服务，请仅在可信网络中使用。来源：项目的[命令行 Wiki 页面](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-an
+- AUTOMATIC1111 的替代品中，哪些有近期发布的版本？
+- 据 GitHub 显示，ComfyUI 于 2026 年 12 月 9 日发布 v0.48.0，InvokeAI 于 2026 年 12 月 6 日发布 v7.0.0，ComfyUI、InvokeAI 和 SD.Next 均在 2026 年 12 月 12 日有推送。Forge 在 GitHub 上的最新发布日期是 2024 年 2 月 5 日，Fooocus（v2.5.5）是 2024 年 8 月 12 日。PromptQuorum 没有测试过这些版本。
+- 활발히 유지보수되는 대안: ComfyUI, InvokeAI, SD.Next는 2026-12-12에 푸시가 있었으며, AUTOMATIC1111을 기반으로 한 포크 Forge는 2025년 7월 31일 이후 푸시가 없습니다.
+- 활발히 유지보수되는 대안으로는 ComfyUI, InvokeAI, SD.Next(2026-12-12 푸시)가 있으며, AUTOMATIC1111의 포크인 Forge는 2025년 7월 31일 이후 푸시가 없습니다.
+- 이 섹션은 2차 정보를 반복하는 대신 2026-12-12에 GitHub API로 직접 확인할 수 있었던 내용을 정리합니다. AUTOMATIC1111은 2026년 3월 2일 이후 업데이트가 없습니다. 대부분의 원클릭 설치 프로그램과 문서가 가리키는 안정판 `master` 브랜치는 2024년 7월 27일 이후 바뀌지 않았고, `dev` 브랜치에도 2026년 3월 2일 이후 커밋이 없습니다. 저장소는 보관(archived) 처리되지 않았고 메인테이너가 포기를 선언하지도 않았지만, 유지보수되지 않을 수 있는 프로젝트로 취급해야 합니다.
+- 이것이 AUTOMATIC1111이 작동을 멈춘다는 뜻은 아닙니다. Stable Diffusion 1.5와 SDXL 워크플로에서는 여전히 작동하며, 사용자 기반과 튜토리얼 범위도 대부분의 대안보다 큽니다. 실질적인 영향은 앞으로의 일입니다. 더 새로운 모델 아키텍처 지원이나 빠른 버그 수정이 필요하다면, 아래 비교표를 이용해 2026-12-12에 모두 푸시가 있었던 ComfyUI, InvokeAI, SD.Next를 비교해 보시기 바랍니다.
+- GitHub 활동 데이터는 계속 바뀝니다. 위 수치는 2026-12-12에 GitHub API로 확인한 것입니다. 시간에 민감한 결정에 이 표를 사용하기 전에 [저장소](https://github.com/AUTOMATIC1111/stable-diffusion-webui)에서 현재 수치를 확인하시기 바랍니다.
+- 유지보수 속도는 2026-12-12에 GitHub에서 확인한 공개 푸시 및 릴리스 활동을 기준으로 하며 바뀔 수 있습니다. 활동 수준만으로 고르기 전에 각 프로젝트의 저장소를 확인하시기 바랍니다. 기반 모델 비교는 [Stable Diffusion 리뷰](/power-local-llm/stable-diffusion-review), 로컬과 클라우드의 장단점은 [로컬 AI 이미지 생성과 클라우드 비교](/power-local-llm/local-ai-image-generation-vs-cloud)를 참고하십시오.
+- AUTOMATIC1111은 Stable Diffusion 3를 지원합니까?
+- 프로젝트의 [CHANGELOG](https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/dev/CHANGELOG.md)에 따르면 버전 1.10.0(2024년 7월 27일 공개)에서 Stable Diffusion 3 지원이 추가되었습니다. Euler 샘플러가 권장되며 DDIM 등 타임스텝 샘플러는 지원되지 않고, T5 텍스트 모델은 기본적으로 꺼져 있어 설정에서 켤 수 있습니다. 더 새로운 모델 아키텍처 지원은 CHANGELOG에 기재되어 있지 않으며, 프로젝트는 2026년 3월 
+- 127.0.0.1:7860에서 AUTOMATIC1111을 여는 방법과 API 사용법은 무엇입니까?
+- 기본적으로 웹 인터페이스는 사용자 컴퓨터의 7860 포트에서 대기하므로, 실행 스크립트가 끝나면 `http://127.0.0.1:7860`으로 열 수 있으며 `--port` 인수로 포트를 바꿀 수 있습니다. 명령줄 인수 `--api`로 실행하면 API가 활성화되고 대화형 문서는 `http://127.0.0.1:7860/docs`에서 확인할 수 있습니다. `--listen` 인수를 쓰면 같은 네트워크의 다른 컴퓨터에서도 접속할 수 있으므로 신뢰할 수 있는 네트워크에서만 사용하시기 바랍니다. 출처: 프로젝트의 [명령줄 위키 페이지](h
+- 최근 릴리스가 있는 AUTOMATIC1111 대안은 무엇입니까?
+- GitHub에 따르면 ComfyUI는 2026년 12월 9일에 v0.48.0을, InvokeAI는 2026년 12월 6일에 v7.0.0을 공개했으며, ComfyUI, InvokeAI, SD.Next는 모두 2026년 12월 12일에 푸시가 있었습니다. Forge의 최신 GitHub 릴리스는 2024년 2월 5일, Fooocus(v2.5.5)는 2024년 8월 12일입니다. PromptQuorum은 이 버전들을 테스트하지 않았습니다.
