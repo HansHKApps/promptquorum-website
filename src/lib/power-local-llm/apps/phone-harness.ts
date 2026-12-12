@@ -58,7 +58,7 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for developers who already use a coding agent such as Claude Code or Codex and want it to operate a real iPhone or Android phone without jailbreaking it or installing anything on the phone; limited by OCR that reads text but not unlabeled icons, no multi-touch or Face ID flows, iPhone control that needs a Mac, a very young project (first commit August 2026, version 0.3.x) and cloud-phone logging that its own privacy policy describes.',
-  lastVerifiedDate: '2026-11-08',
-  lastUpstreamUpdate: '2026-11-03', // GitHub API: last push 2026-11-03 (newer than release 0.3.3 on 2026-11-02), read 2026-11-08
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-11', // GitHub newest activity (release 0.3.3 2026-11-02), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/phone-harness/phone-harness',
 }
