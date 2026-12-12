@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -433,6 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Will iOS 19 or Android 16 break this setup?',
             a: 'Unlikely for the core stack (Whisper, local LLM, TTS) — these are user-space apps that depend on standard APIs (mic capture, TTS, network). What may break: Shortcuts integrations if Apple changes the Shortcuts API; Termux on Android if Android 16 tightens background process restrictions further (Android has been tightening these every release). Keep apps updated and verify after each major OS update.',
           },
+          { q: "Is there a newer Gemma than Gemma 3 for phones?", a: "Yes. According to [Google's announcement](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google released Gemma 4, which includes the small E2B and E4B models built for phones and other edge devices. This page compares Gemma 3, and PromptQuorum has not tested Gemma 4 E2B or E4B." },
         ],
       },
       relatedReading: {
@@ -452,7 +453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -873,6 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wird iOS 19 oder Android 16 dieses Setup unterbrechen?',
             a: 'Unwahrscheinlich für den Kern-Stack (Whisper, lokales LLM, TTS) — diese sind Benutzerraum-Apps, die auf Standard-APIs (Mikrofon-Erfassung, TTS, Netzwerk) abhängen. Was kann unterbrechen: Shortcuts-Integrationen, wenn Apple die Shortcuts-API ändert; Termux auf Android, wenn Android 16 Hintergrund-Prozess-Beschränkungen weiter spannt (Android spannt diese jede Version an). Halten Sie Apps aktualisiert und überprüfen Sie nach jeder großen OS-Update.',
           },
+          { q: "Gibt es für Smartphones ein neueres Gemma als Gemma 3?", a: "Ja. Laut [Googles Ankündigung](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) hat Google Gemma 4 veröffentlicht, das die kleinen Modelle E2B und E4B für Smartphones und andere Edge-Geräte enthält. Diese Seite vergleicht Gemma 3, und PromptQuorum hat Gemma 4 E2B und E4B nicht getestet." },
         ],
       },
       relatedReading: {
@@ -910,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: 'lokale LLMs' },
@@ -936,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1357,6 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'iOS 19 ou Android 16 cassera-t-il ce setup ?',
             a: 'Improbable pour la pile principale (Whisper, LLM local, TTS) — ce sont des applications en espace utilisateur qui dépendent d\'API standard (capture microphone, TTS, réseau). Ce qui peut casser : intégrations Raccourcis si Apple change l\'API Raccourcis ; Termux sur Android si Android 16 renforce davantage les restrictions de processus en arrière-plan (Android le fait à chaque version). Gardez les applications à jour et vérifiez après chaque grande mise à jour du système d\'exploitation.',
           },
+          { q: "Existe-t-il un Gemma plus récent que Gemma 3 pour les téléphones ?", a: "Oui. Selon [l'annonce de Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google a publié Gemma 4, qui comprend les petits modèles E2B et E4B conçus pour les téléphones et autres appareils embarqués. Cette page compare Gemma 3, et PromptQuorum n'a pas testé Gemma 4 E2B ni E4B." },
         ],
       },
       relatedReading: {
@@ -1394,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: 'LLMs locaux' },
@@ -1420,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1841,6 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'iOS 19またはAndroid 16はこのセットアップを分割しますか？',
             a: 'コアスタック（Whisper、ローカルLLM、TTS）の可能性は低い—これらはマイク・キャプチャ、TTS、ネットワークなど（これらは標準API）に依存するユーザースペースアプリです。破砕可能：ショートカット統合、Appleがショートカット APIを変更する場合；Termux on Android（Android 16がバックグラウンドプロセス制限をさらに厳しくする場合）。アプリをアップグレードしたままにして、各メジャーOSアップデート後に確認してください。',
           },
+          { q: "スマートフォン向けにGemma 3より新しいGemmaはありますか？", a: "はい。[Googleの発表](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)によれば、GoogleはGemma 4を公開しており、スマートフォンなどのエッジデバイス向けの小型モデルE2BとE4Bが含まれています。このページはGemma 3を比較したもので、PromptQuorumはGemma 4のE2BとE4Bをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -1878,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: 'ローカルLLM' },
@@ -1904,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2325,6 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'iOS 19或Android 16会破坏这个设置吗？',
             a: '对于核心堆栈（Whisper、本地LLM、TTS），不太可能—这些是依赖标准API（麦克风捕获、TTS、网络）的用户空间应用。什么可能会破坏：如果Apple更改快捷方式API，快捷方式集成；Termux在Android上，如果Android 16进一步收紧后台进程限制（Android每次发布都进行收紧）。保持应用最新并在每次主要OS更新后验证。',
           },
+          { q: "手机上有比Gemma 3更新的Gemma吗？", a: "有。根据[Google的发布公告](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)，Google发布了Gemma 4，其中包含面向手机和其他边缘设备的小型模型E2B和E4B。本页对比的是Gemma 3，PromptQuorum未测试Gemma 4的E2B和E4B。" },
         ],
       },
       relatedReading: {
@@ -2362,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: '本地LLM' },
@@ -2388,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2809,6 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿iOS 19 o Android 16 romperán esta configuración?',
             a: 'Es poco probable para el stack principal (Whisper, LLM local, TTS) — estas son apps en espacio de usuario que dependen de APIs estándar (captura de micrófono, TTS, red). Lo que puede romperse: las integraciones de Atajos si Apple cambia la API de Atajos; Termux en Android si Android 16 restringe aún más los procesos en segundo plano (Android los ha ido restringiendo en cada versión). Mantén las apps actualizadas y verifica tras cada actualización mayor del sistema operativo.',
           },
+          { q: "¿Hay un Gemma más reciente que Gemma 3 para teléfonos?", a: "Sí. Según [el anuncio de Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google lanzó Gemma 4, que incluye los modelos pequeños E2B y E4B diseñados para teléfonos y otros dispositivos de borde. Esta página compara Gemma 3, y PromptQuorum no ha probado Gemma 4 E2B ni E4B." },
         ],
       },
       relatedReading: {
@@ -2846,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: 'LLM locales' },
@@ -2872,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3293,6 +3299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'iOS 19 또는 Android 16이 이 설정을 망칩니까?',
             a: '주요 스택(Whisper, 로컬 LLM, TTS)에는 거의 그렇지 않습니다 — 이것들은 표준 API(마이크 캡처, TTS, 네트워크)에 의존하는 사용자 공간 앱입니다. 망가질 수 있는 것: Apple이 단축어 API를 변경하면 단축어 통합; Android 16이 백그라운드 프로세스를 더 제한하면 Android에서 Termux(Android는 각 버전에서 이를 점진적으로 제한해 왔습니다). 앱을 업데이트하고 각 주요 OS 업데이트 후 확인하십시오.',
           },
+          { q: "스마트폰용으로 Gemma 3보다 새로운 Gemma가 있나요?", a: "네. [Google의 발표](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)에 따르면 Google은 스마트폰과 기타 엣지 기기를 위한 소형 모델 E2B와 E4B가 포함된 Gemma 4를 출시했습니다. 이 페이지는 Gemma 3를 비교한 것이며, PromptQuorum은 Gemma 4 E2B와 E4B를 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {
@@ -3330,7 +3337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: '로컬 LLM' },
@@ -3356,7 +3363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3777,6 +3784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'O iOS 19 ou o Android 16 vão quebrar essa configuração?',
             a: 'É improvável para o stack principal (Whisper, LLM local, TTS) — esses são apps em espaço de usuário que dependem de APIs padrão (captura de microfone, TTS, rede). O que pode quebrar: as integrações de Atalhos se a Apple mudar a API de Atalhos; o Termux no Android se o Android 16 restringir ainda mais os processos em segundo plano (o Android vem restringindo isso a cada versão). Mantenha os apps atualizados e verifique após cada atualização maior do sistema operacional.',
           },
+          { q: "Existe um Gemma mais recente que o Gemma 3 para celulares?", a: "Sim. Segundo [o anúncio do Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), o Google lançou o Gemma 4, que inclui os modelos pequenos E2B e E4B criados para celulares e outros dispositivos de borda. Esta página compara o Gemma 3, e a PromptQuorum não testou o Gemma 4 E2B nem o E4B." },
         ],
       },
       relatedReading: {
@@ -3814,7 +3822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: 'LLM locais' },
@@ -3841,7 +3849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-08-29',
+    dateModified: '2026-12-11',
     next_refresh_due: '2026-11-08',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -4262,6 +4270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل iOS 19 أو Android 16 سيكسران هذا الإعداد؟',
             a: 'من المستبعد للحزمة الرئيسية ‏(Whisper ونموذج LLM المحلي وTTS)‏ — هذه تطبيقات في مساحة المستخدم تعتمد على APIs قياسية ‏(التقاط الميكروفون، TTS، الشبكة)‏. ما قد ينكسر: تكاملات Shortcuts إذا غيّرت Apple API الخاصة بها؛ Termux على Android إذا قيّد Android 16 العمليات الخلفية أكثر ‏(Android يشدّد القيود في كل إصدار)‏. حافظ على تحديث التطبيقات وتحقق بعد كل تحديث رئيسي للنظام.',
           },
+          { q: "هل يوجد Gemma أحدث من Gemma 3 للهواتف؟", a: "نعم. وفقًا لـ[إعلان Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)، أصدرت Google نموذج Gemma 4 الذي يتضمن النموذجين الصغيرين E2B وE4B المصمَّمين للهواتف والأجهزة الطرفية الأخرى. تقارن هذه الصفحة Gemma 3، ولم تختبر PromptQuorum النموذجين Gemma 4 E2B وE4B." },
         ],
       },
       relatedReading: {
@@ -4299,7 +4308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
       },
       datePublished: '2026-05-08',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-11',
       about: [
         { '@type': 'Thing', name: 'Whisper STT' },
         { '@type': 'Thing', name: 'نماذج LLM محلية' },
