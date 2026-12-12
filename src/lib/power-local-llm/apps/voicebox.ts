@@ -52,7 +52,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/jamiepine/voicebox/releases/latest',
   },
   verdict: 'Best for people who want voice cloning, text-to-speech and dictation in one free local app and will accept a download with large model files; limited by no pre-built Linux build, auto-paste only confirmed on macOS, the last tagged release dating from April 2026, and quality, speed and privacy claims PromptQuorum could not test.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-07', // newest default-branch commit (GitHub API, read 2026-10-26); latest tagged release v0.5.0 published 2026-04-25
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub newest activity (release v0.7.3 2026-12-11), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/jamiepine/voicebox/commits/main',
 }
