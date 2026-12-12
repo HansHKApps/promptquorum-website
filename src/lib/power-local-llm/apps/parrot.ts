@@ -45,8 +45,8 @@ export const app: ToolRecord = {
   // Comparison attributes: each value taken from the project's own README/site on 2026-10-18; a missing key = not stated there, never false.
   // languages: README says "Supports 9 languages" (it lists US and UK English separately); streaming: "audio starts playing before the full text has been synthesized"; cpuUsable: "runs on any modern CPU with no GPU required".
   compare: { languages: 9, streaming: true, cpuUsable: true },
-  lastVerifiedDate: '2026-10-18',
+  lastVerifiedDate: '2026-12-12',
   // Latest commit on main (merged PR #8); last release v26.2.4 is 2026-02-25. Branch pushes are not releases.
-  lastUpstreamUpdate: '2026-04-28',
+  lastUpstreamUpdate: '2026-12-03', // GitHub release v26.12.1, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/rishiskhare/parrot/commits/main',
 }
