@@ -12,13 +12,13 @@ export const app: ToolRecord = {
   interfaces: ['web'],
   locality: 'hybrid',
   platforms: ['web'],
-  worksWith: ['KoboldAI'],
+  worksWith: ['KoboldAI', 'Ollama', 'LM Studio'],
   engine: 'external',
   license: 'AGPL-3.0',
   reviewSlug: 'agnai-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per github.com/agnaistic/agnai README: self-host deps are Node.js/MongoDB/Redis only, no stated RAM/GPU floor — Agnai is a chat frontend that connects to an external backend (KoboldAI, NovelAI, OpenAI, etc.), the frontend itself needs no GPU; verified 2026-09-13
-  stars: 790, // GitHub API 2026-10-30
+  stars: 799, // GitHub API 2026-10-30
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],

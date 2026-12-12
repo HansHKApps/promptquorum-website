@@ -32,9 +32,9 @@
   <!-- Row 3: Device Support -->
   <text x="30" y="171" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">Device support</text>
   <circle cx="230" cy="167" r="5" fill="#34A853"/>
-  <text x="248" y="171" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#34A853">Widest (integrations)</text>
+  <text x="248" y="171" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#34A853">Broad (integrations)</text>
   <circle cx="440" cy="167" r="5" fill="#34A853"/>
-  <text x="458" y="171" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#34A853">Widest (voice)</text>
+  <text x="458" y="171" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#34A853">Broad (voice)</text>
   <circle cx="620" cy="167" r="5" fill="#F4B400"/>
   <text x="638" y="171" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#F4B400">Broad</text>
   <line x1="20" y1="183" x2="780" y2="183" stroke="#F7F2FA" stroke-width="1"/>
