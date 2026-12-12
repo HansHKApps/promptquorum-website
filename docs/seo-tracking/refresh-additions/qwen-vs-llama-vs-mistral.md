@@ -3099,3 +3099,1026 @@
 - 코딩용 8B 선택. 다국어, 5 GB RAM(Q4_K_M).
 - 여전히 널리 사용됨. 86% MMLU, 88.4% HumanEval, 우수한 영어 지시 따르기, 43 GB RAM(Q4_K_M).
 - 아래 슬라이드 덱에서 다루는 내용: Qwen3.8-27B vs Llama 4 Scout vs Mistral 벤치마크 비교(SWE-bench, MoE VRAM 현실), 작업별 최적 모델(24 GB 만능 선택, 코딩, 다국어, 장문 컨텍스트, RAM 효율), MoE 티어를 포함한 규모별 비교, 에이전틱 코딩용 Devstral, IDE용 Codestral, Ollama 빠른 시작 명령어. 로컬 LLM 모델 선택 참조 카드로 PDF를 다운로드하십시오.
+
+## 2026-12-12 (vs origin/main)
+- Qwen3.8-27B vs Llama 4 vs Mistral 2026: Our Coding Pick is Qwen
+- Qwen3.8-27B is our all-round pick for consumer hardware: 61.7 SWE-bench Pro (as reported by Qwen), fits 24 GB at Q4. Llama 4 Scout 17B (MoE, 10M context, multimodal) is the long-context / multimodal pick but needs ~67 GB VRAM at Q4; Mistral Small 3.1 24B still delivers strong quality per GB of RAM a
+- Qwen3.8-27B, our coding pick: 61.7 SWE-bench Pro, fits 24 GB. Llama 4 Scout: 10M context, ~67 GB VRAM. Mistral Small 3.1: 80.6% MMLU on 15 GB. Best per task?
+- **In this comparison, Qwen3.8-27B is the strongest all-rounder on consumer hardware: 61.7 SWE-bench Pro (as reported by Qwen), fits 24 GB at Q4. Llama 4 Scout adds 10M context and multimodal input but needs ~67 GB VRAM; Mistral Small 3.1 24B fits 15 GB.**
+- Qwen3.8-27B is our all-round pick for consumer hardware (61.7 SWE-bench Pro, fits 24 GB at Q4). Llama 4 Scout is the long-context / multimodal pick (17B active, 10M context) but needs ~67 GB VRAM at Q4. Llama 3.3 70B remains strong for English reasoning. Mistral Small 3.1 is our pick for quality per
+- Qwen3.8-27B — our all-round pick for consumer hardware, top dense coding pick here (61.7 SWE-bench Pro), fits 24 GB at Q4
+- Llama 4 Scout 17B (MoE) — long-context (10M tokens) & multimodal pick, ~67 GB VRAM at Q4
+- Mistral Small 3.1 24B — strong quality per GB of RAM (15 GB), 80.6% MMLU
+- Qwen3.8-27B ist unsere Allround-Wahl für Consumer-Hardware (61,7 SWE-bench Pro, passt in 24 GB bei Q4). Llama 4 Scout ist die Wahl fuer langen Kontext und Multimodalitaet (17B aktiv, 10M Token), benoetigt aber ~67 GB VRAM bei Q4. Mistral Small 3.1 ist unsere Wahl fuer Qualitaet pro RAM.
+- Qwen3.8-27B — unsere Allround-Wahl für Consumer-Hardware, starkes dichtes Coding (61,7 SWE-bench Pro), passt in 24 GB bei Q4
+- Llama 4 Scout 17B (MoE) — Wahl fuer langen Kontext (10M Token) & multimodal, ~67 GB VRAM bei Q4
+- Mistral Small 3.1 24B — starke Qualitaet pro GB RAM (15 GB), 80.6% MMLU
+- Qwen3.8-27B est notre choix polyvalent sur matériel grand public (61,7 SWE-bench Pro, tient dans 24 Go en Q4). Llama 4 Scout est le choix contexte long / multimodal (17B actif, 10M tokens) mais nécessite ~67 Go VRAM en Q4. Mistral Small 3.1 est notre choix pour la qualite par GB RAM.
+- Qwen3.8-27B — notre choix polyvalent sur matériel grand public, code dense élevé (61,7 SWE-bench Pro), tient dans 24 Go en Q4
+- Llama 4 Scout 17B (MoE) — choix contexte long (10M tokens) & multimodal, ~67 Go VRAM en Q4
+- Mistral Small 3.1 24B — bonne qualite par Go RAM (15 Go), 80.6% MMLU
+- Qwen3.8-27Bはコンシューマーハードウェア向けの当サイトの総合的な選択です（61.7 SWE-bench Pro、Q4で24 GBに収まります）。Llama 4 Scoutは長コンテキスト・マルチモーダル向けの選択肢です（17B有効、10Mトークン）が、Q4では~67 GB VRAMが必要です。Mistral Small 3.1はGB当たりの品質に優れます。
+- Qwen3.8-27B — コンシューマーハードウェア向けの総合的な選択、密モデルコーディングの有力候補（61.7 SWE-bench Pro）、Q4で24 GBに収まる
+- Llama 4 Scout 17B（MoE）— 長コンテキスト（10Mトークン）・マルチモーダル向けの選択肢、Q4で~67 GB VRAM
+- Mistral Small 3.1 24B — GB当たりの品質に優れる（15 GB）、80.6% MMLU
+- Qwen3.8-27B是我们在消费级硬件上的综合之选（61.7 SWE-bench Pro，Q4下可装入24 GB）。Llama 4 Scout是长上下文/多模态的选择（17B活跃、10M令牌），但Q4下需要~67 GB显存。Mistral Small 3.1在显存比下质量出色。
+- Qwen3.8-27B — 消费级硬件上的综合之选，密集模型编程表现突出（61.7 SWE-bench Pro），Q4下可装入24 GB
+- Llama 4 Scout 17B（MoE）— 长上下文（10M令牌）与多模态的选择，Q4下~67 GB显存
+- Mistral Small 3.1 24B — 显存比质量出色（15 GB），80.6% MMLU
+- Qwen3.8-27B is our coding pick for consumer hardware (61.7 SWE-bench Pro, fits 24 GB at Q4); Llama 4 Scout leads on long context and multimodal (10M context, MoE, ~67 GB at Q4).
+- **Coding**: Qwen3.8-27B is our coding pick (61.7 SWE-bench Pro, as reported by Qwen). For agentic coding: Mistral Devstral Small 2. For IDE autocomplete: Mistral Codestral 22B.
+- **Efficiency (quality per GB of RAM)**: Mistral Small 3.1 24B reports 80.6% MMLU (Mistral) and needs about 15 GB RAM.
+- **Languages beyond English**: Qwen3 supports 119 languages natively; Llama and Mistral are primarily English-optimized.
+- **MoE long-context (new in 2026)**: Llama 4 Scout (17B active / 109B total, 16 experts, multimodal) offers a 10M token context but needs ~67 GB VRAM at Q4 -- it does not fit a 24 GB consumer GPU at normal quants (only at 1.78-bit, ~20 tok/s, Unsloth).
+- **Legacy models still relevant**: Mistral Small 24B, Qwen2.5 14B, and Llama 3.1 8B remain widely deployed. The "Legacy Benchmark Reference" section below covers when to upgrade vs when to stay.
+- 📌 Looking for the older comparison? Jump to Mistral 24B vs Qwen2.5 14B vs Llama 3.1 8B Legacy Benchmarks below.
+- Qwen3 (April 2025), Qwen3.8-27B (SWE-bench 61.7%), Qwen4-35B-A3B
+- Scout (17B active/109B MoE, 16 experts, 10M ctx, multimodal, ~67 GB VRAM Q4), Maverick (17B active/400B MoE), Legacy: 3.3 70B
+- Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (agentic), Codestral 22B (FIM/IDE)
+- Benchmark comparison: Qwen3.8-27B (61.7 SWE-bench Pro, reported by Qwen) is our coding pick and fits 24 GB at Q4. SWE-bench (real-world multi-file coding) is now more relevant than HumanEval for evaluating coding models. Llama 4 Scout uses a 16-expert MoE architecture (17B active / 109B total) but n
+- **Qwen3 (April 2025) and Qwen3.8-27B (August 2026) from Alibaba are our coding picks.** Qwen reports 61.7 SWE-bench Pro and 89.2% GPQA Diamond for Qwen3.8-27B — a vendor figure, and unlike the earlier Qwen 3.6 27B it superseded, it is a native vision-language model (understands images and video, not
+- **Strengths**: [coding](/local-llms/best-local-llms-for-coding) (Python, JavaScript, SQL, SWE-bench results published), mathematical reasoning, 119-language native support, JSON mode, function calling, up to 128K context for the 8B and larger dense models.
+- Qwen3 multilingual support: 119 native languages (Chinese, Japanese, Korean, Arabic, German, French + more) versus Llama 3.x and Mistral as English-primary local LLMs.
+- **Llama 4 (April 2025) introduced MoE architecture to the Llama family.** Scout (17B active / 109B total, 16 experts, multimodal) offers a 10M token context window — the longest context among the models compared here — but needs ~67 GB VRAM at Q4 and does not fit a 24 GB consumer GPU at normal quant
+- **Strengths**: 10M context window (Scout), multimodal input, strong English instruction-following, very broad ecosystem support, Llama 3.3 70B still widely fine-tuned.
+- **Weaknesses**: high VRAM demand (~67 GB at Q4) puts Scout out of reach for a single 24 GB consumer GPU at normal quants; no native multilingual support (Qwen3 lists far more languages); Llama 4 Scout benchmarks still emerging. Llama 3.3 70B and Llama 3.1 8B remain available and are still widely fin
+- **Mistral AI produces compact, efficient models and now offers specialized variants.** Mistral Small 3.1 at 24B reports 80.6% MMLU and 69.3% MATH (Mistral; Meta reports 86% and 77% for Llama 3.3 70B) while requiring about 15 GB RAM -- strong quality per GB of RAM. Devstral Small 2 (Mistral AI, 2026)
+- **Strengths**: strong quality-to-RAM ratio (Small 3.1), Devstral for agentic coding, Codestral for IDE/FIM, strong function calling and tool use, Apache 2.0 licence on several models (check each model\'s licence before commercial use), European provenance (France).
+- **Weaknesses**: Mistral 7B v0.3 is generally regarded as behind Qwen3 8B and Llama 3.1 8B; fewer size options at the frontier than Qwen or Llama (though specialization partially offsets this).
+- Mistral Small 3.1 efficiency: 15 GB RAM at Q4_K_M versus about 43 GB for Llama 3.3 70B -- strong quality per GB of RAM. Plus: Devstral (agentic) and Codestral (IDE autocomplete).
+- For reasoning-heavy tasks (math, logic, code review): DeepSeek-R1 (MIT licence, 7B-32B distills) is also worth testing. Consider it alongside these three for analytical workflows. (DeepSeek has since released DeepSeek-V4 — Flash/Pro — as a newer open-weight generation; R1/V3 remain valid to run loca
+- 61.7 SWE-bench Pro — vendor-reported; our coding pick
+- Strong English instruction-following; Llama 3.3 70B reports ~86% MMLU (indicative; check the model card)
+- 119 native languages; Llama and Mistral are English-primary
+- 80.6% MMLU (Mistral) at about 15 GB
+- 10M token context window, the longest in this comparison
+- Well documented with broad community support
+- Task winner matrix: Our picks: Qwen3.8-27B for dense coding (61.7 SWE-bench Pro, reported by Qwen); Devstral for agentic coding; Codestral for IDE autocomplete; Llama 4 Scout is the long-context pick; Mistral Small 3.1 strong quality per GB.
+- **3B-4B class**: Qwen3 4B and Phi-4 Mini 3.8B are generally regarded as stronger than Llama 3.2 3B on coding and math, while Llama 3.2 3B is a common choice for general English use; compare the model cards.
+- **7B-8B class**: Qwen3 8B (~5 GB) and Llama 3.1 8B (~5.5 GB) are both generally regarded as stronger than Mistral 7B v0.3. Qwen3 8B leads on [coding](/local-llms/best-local-llms-for-coding); Llama 3.1 8B leads on English instruction-following.
+- **14B-24B class**: Qwen3 14B and Mistral Small 3.1 24B are the primary options. Mistral Small 3.1 is the larger of the two and needs more RAM; compare both on your own tasks. Devstral Small 2 is our pick for developers doing agentic coding at this tier.
+- **MoE class (new in 2025-2026)**: Llama 4 Scout (17B active / 109B total, 16 experts) and Qwen3.6-35B-A3B (3B active / 35B total, 73.4 SWE-bench Verified) use Mixture-of-Experts architecture — only a fraction of parameters activate per token. Scout needs ~67 GB VRAM at Q4 (it fits a 24 GB GPU only a
+- **70B class**: Llama 3.3 70B is a well-known locally-runnable dense model at this size and a good choice for English-first general tasks. For coding and multilingual work, compare Qwen3 32B or Qwen3.8-27B first, which need far less RAM.
+- Five local LLM classes: 3-4B (Llama 3.2 3B, ~2 GB), 7-8B (Qwen3 8B, ~5 GB), MoE long-context (Llama 4 Scout, ~67 GB at Q4), 14-24B (Mistral Small 3.1, ~15 GB), 70B (Llama 3.3 70B, ~43 GB at Q4) -- all runnable via Ollama.
+- Mistral Small 24B vs Qwen2.5 14B vs Llama 3.1 8B: Legacy Benchmark Reference
+- Many developers still run the previous generation: Mistral Small 24B (2024), Qwen2.5 14B (2024), and Llama 3.1 8B (2024). These models remain available on Ollama and are widely deployed in production. This section compares them directly for teams who haven\'t upgraded yet, and explains when upgradin
+- Quality per RAM (legacy tier)
+- Well documented, easy start
+- **Mistral Small 24B** is the largest of the three (24B, about 14 GB at Q4). It suits machines with 16 GB or more where quality matters more than headroom.
+- **Qwen2.5 14B** reports 83.5% HumanEval and 80.0% MATH (Qwen) in about 9 GB. It suits developers with 12–16 GB who prioritize code generation.
+- **Llama 3.1 8B** has very broad ecosystem support, with many fine-tunes and tutorials. Best for first-time users or teams that need broad community resources.
+- **When to upgrade Qwen2.5 14B → Qwen3.8-27B**: if you need stronger agentic coding (Qwen reports 61.7 SWE-bench Pro for Qwen3.8-27B) and have a 24 GB GPU or a 32 GB Mac.
+- **When to upgrade Llama 3.1 8B → Llama 4 Scout**: only if you have ~67 GB+ VRAM at Q4 (Scout\'s 16-expert MoE activates 17B/109B params but needs ~67 GB at Q4; it fits a 24 GB GPU only at 1.78-bit, ~20 tok/s, Unsloth) and you need its 10M-token context (vs Llama 3.3\'s 128K) or multimodal input. On 
+- **Stay on legacy models if**: your fine-tunes are built on Llama 3.1 8B or Qwen2.5 (migration cost > benefit), production stability matters more than benchmarks (legacy models are battle-tested), or your workload doesn\'t require the new capabilities (general chat, summarization, basic Q&A).
+- • **Have 8 GB RAM, doing general chat**: Stay on Llama 3.1 8B or Mistral 7B v0.3.
+- • **Have 12-16 GB RAM, doing coding**: Stay on Qwen2.5 14B or try Devstral Small 2 (15 GB); Qwen3.8-27B needs a 24 GB card.
+- • **Have 24 GB VRAM**: Use Qwen3.8-27B (fits 24 GB at Q4) as our all-round pick for consumer hardware. Reserve Llama 4 Scout (MoE, 10M context, ~67 GB at Q4) for multi-GPU or workstation rigs that need its long context or multimodal input.
+- **Japan and METI**: METI\'s AI governance guidelines for business encourage documenting model provenance and performance for enterprise deployments, and Qwen3, Llama 3.x/4 and Mistral all publish model cards or technical reports you can cite. Running a model on private infrastructure keeps data insi
+- **China and CAC**: China\'s 2023 Interim Measures for generative AI services, administered by the Cyberspace Administration of China (CAC), mainly concern services offered to the public in China; whether a given deployment is covered depends on how it is offered, so confirm with local counsel. Qwen3
+- Misreading MoE VRAM. Llama 4 Scout has 109B total parameters but only 17B active per token — yet at Q4 it still needs ~67 GB VRAM (all experts must be resident), not the ~15 GB a 17B dense model would use. It does not fit a 24 GB consumer GPU at normal quants (only at 1.78-bit, ~20 tok/s, Unsloth). 
+- Mistral Small 3.1 overlooked: Many users skip Small 3.1 (24B) thinking it requires 30+ GB RAM. Its default download on Ollama is about 15 GB, so it fits a 24 GB GPU.
+- Our all-round pick for consumer hardware: Qwen3.8-27B (61.7 SWE-bench Pro, fits 24 GB at Q4). For coding and multilingual tasks: Qwen3.8-27B or Qwen3 8B. For long-context (10M tokens) or multimodal input: Llama 4 Scout (needs ~67 GB VRAM at Q4). For maximum quality per GB of RAM: Mistral Small 3.1. 
+- Llama 4 Scout uses a 16-expert Mixture-of-Experts (MoE) architecture — 17B parameters are active per token out of 109B total, and it is multimodal. All experts must stay resident, so at Q4 it needs ~67 GB VRAM (not the ~15 GB a 17B dense model would use) and does not fit a 24 GB consumer GPU at norm
+- Move to Qwen3.8-27B (61.7 SWE-bench Pro as reported by Qwen) if you have a 24 GB GPU or a 32 GB Mac; it is our dense coding pick. Qwen3.8 currently ships only as a 27B model on Ollama (18 GB), so Qwen3 8B and 14B remain the right Qwen picks for 8–16 GB machines. Stay on Qwen3 only if an existing fin
+- Yes, all can run 7B models at Q4 quantization on 8 GB. Qwen3 8B uses ~5 GB, Llama 3.1 8B uses ~5.5 GB, Mistral 7B uses ~4.5 GB at Q4_K_M. Llama 4 Scout (MoE) does NOT fit 8 GB — it needs ~67 GB VRAM at Q4.
+- No, not for the consumer picks. RTX 5070 (12 GB) runs 7B models comfortably. A 24 GB GPU runs Qwen3.8-27B at Q4 (our all-round pick for consumer hardware). Llama 4 Scout needs ~67 GB at Q4 — a multi-GPU or workstation rig, not a single consumer card. RTX 5090 is overkill unless running 70B+ dense mo
+- Qwen3 8B for 8GB tier. Qwen3.8-27B (61.7 SWE-bench Pro) as the top dense coding pick here. Devstral Small 2 for agentic multi-file workflows. Codestral 22B for IDE autocomplete (FIM).
+- Mistral Small 3.1 24B at Q4_K_M (15 GB) -- our quality pick at 16 GB RAM (80.6% MMLU). Alternatively: Qwen3 14B at Q4_K_M (9 GB) for coding with headroom to spare. Qwen3.8-27B (top dense coding pick here, 61.7 SWE-bench Pro) needs ~24 GB and does not fit 16 GB. Avoid Llama 3.3 70B on 16 GB -- it req
+- Is there a Qwen 4 27B, or another newer model than the ones compared here?
+- Ollama lists no 27B version of Qwen4. Qwen released [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) in December 2026 (Apache 2.0, 35B total and 3B active parameters, 1M context); its default download on [Ollama](https://ollama.com/library/qwen4) is about 36–37 GB, so it does not fit a 24 
+- Mistral Small 4, Medium 3.5 or Large 4 vs Qwen3.8-27B: which runs locally?
+- On a single 24 GB GPU, Qwen3.8-27B is the practical choice. [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) is a mixture-of-experts model with 119B total and 6.5B active parameters (Apache 2.0, 256K context). [Mistral Medium 3.5](https://huggingface.co/mistralai/Mistral
+- Llama vs Mistral vs Qwen for enterprise and multilingual use: which is best?
+- No family wins for every company; licence, languages and hardware decide. Qwen3 covers 119 languages and dialects and its dense models are Apache 2.0. Mistral Small 3.1 is Apache 2.0, lists about two dozen languages and fits a 24 GB GPU. Llama 3.3 lists 8 languages under Meta\'s community licence, a
+- Mistral Small 24B vs Qwen2.5 14B vs Llama 3.1 8B: tool calling and reasoning?
+- All three support tool calling in Ollama. Downloads are about 14 GB for Mistral Small 24B, 9 GB for Qwen2.5 14B and 4.9 GB for Llama 3.1 8B. Qwen reports 80.0% MATH and 83.5% HumanEval for Qwen2.5-14B-Instruct; Meta reports 51.9% MATH, 72.6% HumanEval, 82.6% API-Bank and 76.1% BFCL tool-use scores f
+- Which local LLM supports the most languages?
+- Among these families, Qwen3 lists the widest coverage with 119 languages and dialects. Llama 3.3 lists 8, Llama 4 lists 12, and Mistral Small 3.1 lists about two dozen.
+- Which local LLM is efficient with limited VRAM?
+- Mistral Small 3.1 24B needs about 15 GB and Mistral reports 80.6% MMLU for it. With less memory, look at Qwen3 8B (about 5 GB) or Llama 3.2 3B (about 2 GB).
+- Can Qwen replace cloud models for coding?
+- For many routine tasks in Python, JavaScript or SQL it can be enough; Qwen reports 61.7 SWE-bench Pro for Qwen3.8-27B. For complex multi-file refactoring, frontier cloud models usually keep an edge, so test with your own tasks.
+- Is Mistral 7B still worth using?
+- It remains usable on systems with little memory, at about 4.5 GB at Q4. Qwen3 8B and Llama 3.1 8B are generally regarded as stronger at a similar size.
+- What are the Llama licence restrictions?
+- The Llama Community License allows free commercial use below 700 million monthly active users; above that you need a separate licence from Meta. The Llama 4 licence also restricts multimodal models for EU-based users and companies. Check the current text before you deploy.
+- Can I run these models completely offline?
+- Yes, for inference. After the model download, Qwen, Llama and Mistral run through Ollama or LM Studio without an internet connection or API key. Check the telemetry and update settings of your tool if you have strict requirements.
+- Which model family is easiest to start with?
+- Llama 3.2 3B is a common first model: it is about 2 GB, has many beginner tutorials and starts with ollama run llama3.2:3b.
+- Which models support tool calling?
+- All three families support tool calling in Ollama. Mistral describes Mistral Small 3.1 as built for function calling; test reliability with your own tool schemas.
+- Which GGUF chat model should I download?
+- It depends on memory. For about 8 GB use Qwen3 8B or Llama 3.2 3B at Q4_K_M, for 16 GB Qwen3 14B (about 9 GB), and for a 24 GB GPU Mistral Small 3.1 (about 15 GB) or Qwen3.8-27B (about 18 GB).
+- What does MoE mean in Llama 4 Scout?
+- Mixture-of-Experts means only part of the parameters is active for each token: 17B of 109B in Scout. All experts must still be in memory, so Scout needs about 67 GB at Q4.
+- What is the difference between SWE-bench and HumanEval?
+- HumanEval has 164 single-function Python problems. SWE-bench uses real GitHub issues that often need changes across files. SWE-bench Pro and Verified are different variants and should not be compared directly.
+- Which model fits 12 GB of VRAM?
+- Qwen3 14B (about 9 GB) fits. Mistral Small 3.1 (about 15 GB) does not fit completely, and Llama 4 Scout needs about 67 GB.
+- [Meta AI. (2025). Llama 4 Model Card.](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) -- Official benchmark and architecture for Llama 4 Scout/Maverick MoE, 10M context window.
+- [Mistral AI. (2026). Devstral Small 2.](https://ollama.com/library/devstral-small-2) -- Architecture and benchmarks for agentic coding model.
+- [Mistral AI. (2025). Codestral.](https://ollama.com/library/codestral) -- FIM-optimized coding model for IDE autocomplete.
+- [Meta AI. (2024). Llama 3.3 Model Card.](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Official benchmark data for Llama 3.3 70B (legacy, still widely used).
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- **2026-05-17:** Added Legacy Benchmark Reference section comparing Mistral Small 24B, Qwen2.5 14B, and Llama 3.1 8B. Updated title to bridge legacy and current model searches.
+- Full benchmark comparison: Qwen3.8-27B (61.7 SWE-bench Pro, our pick for 24 GB), Llama 4 Scout (MoE, 10M context, ~67 GB VRAM), Mistral Small 24B + legacy Mistral 24B/Qwen2.5 14B/Llama 3.1 8B.
+- Note your available VRAM: 5 GB (8B models), 24 GB (gpt-oss:20b / mid-tier), 24 GB (Qwen3.8-27B at Q4), 40+ GB (70B+), or ~67 GB+ (Llama 4 Scout at Q4).
+- Qwen3.8-27B reports 61.7 SWE-bench Pro (Qwen) and is our all-round pick for 24 GB, Llama 4 Scout is the long-context pick (10M tokens) but needs ~67 GB at Q4, Mistral focuses on quality per GB (Small 3.1 at 15 GB).
+- Qwen3 for coding, multilingual and all-round use, Llama 4 Scout for long-context/multimodal (needs ~67 GB), Llama 3.3 for English reasoning, Mistral Small 3.1 for RAM-constrained, Devstral for agentic coding, Codestral for IDE.
+- Use Ollama: `ollama run qwen3:8b`, `ollama run llama4:scout`, `ollama run mistral-small3.1`, or `ollama run devstral-small-2` to download and run.
+- Our dense-model pick for coding. 61.7 SWE-bench Pro (Qwen-reported), 119+ languages, 18 GB download on Ollama (Q4_K_M), 24 GB card recommended.
+- Our pick for long-context and multimodal. 17B active / 109B total, 16 experts, 10M token context, multimodal, ~67 GB VRAM at Q4 (fits 24 GB only at 1.78-bit).
+- Strong quality per GB of RAM. 80.6% MMLU, about 15 GB RAM (Q4_K_M).
+- Our pick for agentic coding workflows. Purpose-built for multi-file editing, tool calling, debugging loops, 15 GB, 65.8% SWE-bench Verified (Mistral-reported).
+- Our pick for IDE autocomplete (FIM). Fill-in-the-middle optimized for Continue.dev, Cursor, VSCode extensions, 15 GB RAM.
+- Our 8B pick for coding, multilingual, 5 GB RAM (Q4_K_M).
+- Still widely used. 86% MMLU, 88.4% HumanEval, strong English instruction-following, 43 GB RAM (Q4_K_M).
+- The slide deck below covers: Qwen3.8-27B vs Llama 4 Scout vs Mistral benchmark comparison (SWE-bench, MoE VRAM realities), which model wins by task (all-round pick on 24 GB, coding, multilingual, long-context, RAM efficiency), size-by-size comparison including MoE tier, Devstral for agentic coding, 
+- Qwen3.8-27B vs Llama 4 vs Mistral 2026: Qwen para programar
+- Qwen3.8-27B es nuestra elección polivalente para hardware de consumo: 61,7% en SWE-bench (según Qwen), cabe en 24 GB a Q4. Llama 4 Scout 17B (MoE, contexto de 10M, multimodal) es la opción para contexto largo / multimodal, pero requiere ~67 GB de VRAM a Q4; Mistral Small 3.1 24B ofrece una buena rel
+- Qwen3.8-27B, nuestra opción para programar: 61,7 SWE-bench Pro, cabe en 24 GB. Llama 4 Scout: contexto 10M, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU en 15 GB.
+- **En esta comparativa, Qwen3.8-27B es el más versátil en hardware de consumo: 61,7 SWE-bench Pro (según Qwen), cabe en 24 GB a Q4. Llama 4 Scout aporta contexto de 10M y entrada multimodal, pero necesita ~67 GB de VRAM; Mistral Small 3.1 24B cabe en 15 GB.**
+- Qwen vs Llama vs Mistral: ¿qué LLM local usar en 2026?
+- Qwen3.8-27B es la opción más completa de esta comparativa en hardware de consumo (61,7 SWE-bench Pro, cabe en 24 GB en Q4). Llama 4 Scout es la elección para contexto largo y multimodal (17B activos, 10M de contexto), pero necesita ~67 GB en Q4. Llama 3.3 70B sigue siendo sólido en inglés. Mistral S
+- Qwen3.8-27B: la opción más completa en hardware de consumo, 61,7 SWE-bench Pro, cabe en 24 GB en Q4
+- Llama 4 Scout 17B (MoE): contexto largo (10M tokens) y multimodal, ~67 GB en Q4
+- Mistral Small 3.1 24B: buena calidad por GB (15 GB), 80,6% MMLU según Mistral
+- Programación: Qwen3.8-27B o Devstral. Contexto largo o multimodal: Scout. Poca RAM: Mistral.
+- Todos en Ollama: ollama pull qwen3 / llama4 / mistral
+- Qwen3.8-27B ist unsere Allround-Wahl für Consumer-Hardware (61,7 SWE-bench Pro, passt in 24 GB bei Q4). Llama 4 Scout ist die Wahl fuer langen Kontext und Multimodalitaet (17B aktiv, 10M Token), benoetigt aber ~67 GB VRAM bei Q4. Mistral Small 3.1 ist unsere Wahl fuer Qualitaet pro RAM.
+- Qwen3.8-27B — unsere Allround-Wahl für Consumer-Hardware, starkes dichtes Coding (61,7 SWE-bench Pro), passt in 24 GB bei Q4
+- Llama 4 Scout 17B (MoE) — Wahl fuer langen Kontext (10M Token) & multimodal, ~67 GB VRAM bei Q4
+- Mistral Small 3.1 24B — starke Qualitaet pro GB RAM (15 GB), 80,6% MMLU
+- Qwen3.8-27B est notre choix polyvalent sur matériel grand public (61,7 SWE-bench Pro, tient dans 24 Go en Q4). Llama 4 Scout est le choix contexte long / multimodal (17B actif, 10M tokens) mais nécessite ~67 Go VRAM en Q4. Mistral Small 3.1 est notre choix pour la qualite par GB RAM.
+- Qwen3.8-27B — notre choix polyvalent sur matériel grand public, code dense élevé (61,7 SWE-bench Pro), tient dans 24 Go en Q4
+- Llama 4 Scout 17B (MoE) — choix contexte long (10M tokens) & multimodal, ~67 Go VRAM en Q4
+- Mistral Small 3.1 24B — bonne qualite par Go RAM (15 Go), 80,6% MMLU
+- Qwen3.8-27Bはコンシューマーハードウェア向けの当サイトの総合的な選択です（61.7 SWE-bench Pro、Q4で24 GBに収まります）。Llama 4 Scoutは長コンテキスト・マルチモーダル向けの選択肢です（17B有効、10Mトークン）が、Q4では~67 GB VRAMが必要です。Mistral Small 3.1はGB当たりの品質に優れます。
+- Qwen3.8-27B — コンシューマーハードウェア向けの総合的な選択、密モデルコーディングの有力候補（61.7 SWE-bench Pro）、Q4で24 GBに収まる
+- Llama 4 Scout 17B（MoE）— 長コンテキスト（10Mトークン）・マルチモーダル向けの選択肢、Q4で~67 GB VRAM
+- Mistral Small 3.1 24B — GB当たりの品質に優れる（15 GB）、80,6% MMLU
+- Qwen3.8-27B是我们在消费级硬件上的综合之选（61.7 SWE-bench Pro，Q4下可装入24 GB）。Llama 4 Scout是长上下文/多模态的选择（17B活跃、10M令牌），但Q4下需要~67 GB显存。Mistral Small 3.1在显存比下质量出色。
+- Qwen3.8-27B — 消费级硬件上的综合之选，密集模型编程表现突出（61.7 SWE-bench Pro），Q4下可装入24 GB
+- Llama 4 Scout 17B（MoE）— 长上下文（10M令牌）与多模态的选择，Q4下~67 GB显存
+- Mistral Small 3.1 24B — 显存比质量出色（15 GB），80,6% MMLU
+- Qwen3.8-27B es nuestra opción para programar en hardware de consumo (61,7 SWE-bench Pro, cabe en 24 GB en Q4); Llama 4 Scout lidera en contexto largo y multimodal (10M de contexto, MoE, ~67 GB en Q4).
+- **Programación**: Qwen3.8-27B es nuestra opción para programar (61,7 SWE-bench Pro, según Qwen). Para programación agentiva: Mistral Devstral Small 2. Para autocompletado en IDE: Mistral Codestral 22B.
+- **Eficiencia (calidad por GB de RAM)**: Mistral Small 3.1 24B registra un 80,6% en MMLU (Mistral) y necesita unos 15 GB de RAM.
+- **Idiomas más allá del inglés**: Qwen3 soporta 119 idiomas de forma nativa; Llama y Mistral están principalmente optimizados para inglés.
+- **Contexto largo MoE (nuevo en 2026)**: Llama 4 Scout (17B activo / 109B total, 16 expertos, multimodal) ofrece un contexto de 10M tokens, pero requiere ~67 GB de VRAM a Q4 -- no cabe en una GPU de consumo de 24 GB con cuantizaciones normales (solo a 1,78-bit, ~20 tok/s, Unsloth).
+- **Modelos heredados aún relevantes**: Mistral Small 24B, Qwen2.5 14B y Llama 3.1 8B siguen ampliamente desplegados. La sección "Referencia de benchmarks heredados" a continuación cubre cuándo actualizar versus cuándo quedarse.
+- 📌 ¿Buscas la comparativa anterior? Salta a los benchmarks heredados de Mistral 24B vs Qwen2.5 14B vs Llama 3.1 8B más abajo.
+- Qwen3 (abril 2025), Qwen3.8-27B (SWE-bench 61,7%), Qwen4-35B-A3B
+- Scout (17B activo/109B MoE, 16 expertos, contexto 10M, multimodal, ~67 GB VRAM Q4), Maverick (17B activo/400B MoE), Legado: 3.3 70B
+- Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (agentivo), Codestral 22B (FIM/IDE)
+- Comparativa de benchmarks: Qwen3.8-27B (61,7 SWE-bench Pro, según Qwen) es nuestra opción para programar y cabe en 24 GB a Q4. SWE-bench (resolución real de incidencias de GitHub en múltiples archivos) es ahora más relevante que HumanEval para evaluar modelos de programación. Llama 4 Scout usa una a
+- **Qwen3 (abril 2025) y Qwen3.8-27B (agosto 2026) de Alibaba son nuestras opciones para programar.** Qwen informa de un 61,7% en SWE-bench Pro y un 89,2% en GPQA Diamond para Qwen3.8-27B — el resultado más sólido entre los modelos densos de programación comparados aquí, y a diferencia del anterior Qw
+- **Fortalezas**: [programación](/es/local-llms/best-local-llms-for-coding) (Python, JavaScript, SQL, resultados SWE-bench publicados), razonamiento matemático, soporte nativo de 119 idiomas, modo JSON, llamadas a funciones, hasta 128K de contexto en los modelos densos de 8B o más.
+- Soporte multilingüe de Qwen3: 119 idiomas nativos (chino, japonés, coreano, árabe, alemán, francés y más) frente a Llama 3.x y Mistral como LLM locales con inglés como idioma principal.
+- **Llama 4 (abril 2025) introdujo la arquitectura MoE en la familia Llama.** Scout (17B activo / 109B total, 16 expertos, multimodal) ofrece una ventana de contexto de 10M tokens — el contexto más largo entre los modelos comparados aquí — pero requiere ~67 GB de VRAM a Q4 y no cabe en una GPU de cons
+- **Fortalezas**: ventana de contexto de 10M (Scout), entrada multimodal, buen seguimiento de instrucciones en inglés, un soporte de ecosistema muy amplio, Llama 3.3 70B aún muy ajustado.
+- **Debilidades**: alta demanda de VRAM (~67 GB a Q4) deja a Scout fuera del alcance de una sola GPU de consumo de 24 GB con cuantizaciones normales; sin soporte multilingüe nativo (Qwen3 declara muchos más idiomas además del inglés); los benchmarks de Llama 4 Scout aún están en desarrollo. Llama 3.3 
+- **Mistral AI produce modelos eficientes en parámetros y ahora ofrece variantes especializadas.** Mistral Small 3.1 a 24B registra un 80,6% en MMLU y un 69,3% en MATH (Mistral; Meta publica 86% y 77% para Llama 3.3 70B) con unos 15 GB de RAM -- una buena relación calidad-RAM. Devstral Small 2 (Mistra
+- **Fortalezas**: buena relación calidad-RAM (Small 3.1), Devstral para programación agentiva, Codestral para IDE/FIM, sólido soporte de llamadas a funciones y herramientas, licencia Apache 2.0 en varios modelos (revisa la licencia de cada modelo antes de un uso comercial), procedencia europea (Franci
+- **Debilidades**: Mistral 7B v0.3 es ahora superado en benchmarks por Qwen3 8B y Llama 3.1 8B; menos opciones de tamaño en la frontera que Qwen o Llama (aunque la especialización compensa parcialmente esto).
+- Eficiencia de Mistral Small 3.1: 15 GB de RAM en Q4_K_M frente a unos 43 GB de Llama 3.3 70B -- buena calidad por GB de RAM. Además: Devstral (agentivo) y Codestral (autocompletado IDE).
+- El tool calling (llamadas a funciones) permite a un modelo invocar APIs y herramientas externas en flujos de trabajo agentivos. Las tres familias lo soportan de forma nativa.
+- Para tareas intensivas en razonamiento (matemáticas, lógica, revisión de código): DeepSeek-R1 (licencia MIT, destilados de 7B-32B) también merece una prueba. Considera incluirlo junto a estas tres para flujos de trabajo analíticos. (DeepSeek ha lanzado desde entonces DeepSeek-V4 —Flash/Pro— como nue
+- 61,7 SWE-bench Pro — cifra de Qwen; nuestra opción para programar
+- Buen seguimiento de instrucciones; Llama 3.3 70B indica ~86% MMLU (orientativo)
+- 119 idiomas nativos; Llama y Mistral son inglés-prioritarios
+- 80,6% MMLU (Mistral) con unos 15 GB
+- Ventana de contexto de 10M tokens — la más larga de esta comparación
+- Bien documentado y con amplio soporte comunitario
+- Matriz de ganadores por tarea: Qwen3.8-27B gana en programación densa (61,7 SWE-bench Pro); Devstral gana en agentivo; Codestral gana en autocompletado IDE; Llama 4 Scout es la opción para contexto largo; Mistral Small 3.1 buena calidad por GB.
+- **Clase 3B-4B**: Qwen3 4B y Phi-4 Mini 3.8B suelen considerarse más fuertes que Llama 3.2 3B en programación y matemáticas; Llama 3.2 3B es una elección habitual para uso general en inglés. Compara las fichas.
+- **Clase 7B-8B**: Qwen3 8B (~5 GB) y Llama 3.1 8B (~5,5 GB) suelen considerarse más fuertes que Mistral 7B v0.3. Qwen3 8B lidera en [programación](/es/local-llms/best-local-llms-for-coding); Llama 3.1 8B lidera en seguimiento de instrucciones en inglés.
+- **Clase 14B-24B**: Qwen3 14B y Mistral Small 3.1 24B son las opciones principales. Mistral Small 3.1 es el modelo más grande y requiere más RAM; compara ambos con tus tareas. Devstral Small 2 es nuestra opción para desarrolladores que hacen programación agentiva en este nivel.
+- **Clase MoE (nueva en 2025-2026)**: Llama 4 Scout (17B activo / 109B total, 16 expertos) y Qwen3.6-35B-A3B (3B activo / 35B total, 73,4 SWE-bench Verified) usan arquitectura Mixture-of-Experts — solo una fracción de parámetros se activa por token. Scout requiere ~67 GB de VRAM a Q4 (cabe en una GPU 
+- Cinco clases de LLM local: 3-4B (Llama 3.2 3B, ~2 GB), 7-8B (Qwen3 8B, ~5 GB), MoE contexto largo (Llama 4 Scout, ~67 GB a Q4), 14-24B (Mistral Small 3.1, ~15 GB), 70B (Llama 3.3 70B, ~43 GB a Q4) -- todos ejecutables mediante Ollama.
+- Mistral Small 24B vs Qwen2.5 14B vs Llama 3.1 8B: Referencia de benchmarks heredados
+- Muchos desarrolladores aún ejecutan la generación anterior: Mistral Small 24B (2024), Qwen2.5 14B (2024) y Llama 3.1 8B (2024). Estos modelos siguen disponibles en Ollama y están ampliamente desplegados en producción. Esta sección los compara directamente para los equipos que aún no han actualizado 
+- Buena calidad por RAM (nivel heredado)
+- **Mistral Small 24B** es el más grande de los tres (24B, unos 14 GB en Q4). Encaja en equipos de 16 GB o más donde la calidad importa más que el margen.
+- **Qwen2.5 14B** registra un 83,5% en HumanEval y un 80,0% en MATH (Qwen) con unos 9 GB. Encaja para desarrolladores con 12–16 GB que priorizan generar código.
+- **Llama 3.1 8B** cuenta con un soporte de ecosistema muy amplio: muchos ajustes finos, tutoriales y ayuda de la comunidad. Ideal para usuarios principiantes o equipos que necesitan recursos comunitarios amplios.
+- **Cuándo actualizar Qwen2.5 14B → Qwen3.8-27B**: si necesitas más capacidad de programación agentiva (Qwen informa de 61,7 en SWE-bench Pro para Qwen3.8-27B) y tienes una GPU de 24 GB o un Mac de 32 GB.
+- **Cuándo actualizar Llama 3.1 8B → Llama 4 Scout**: solo si tienes ~67 GB+ de VRAM a Q4 (el MoE de 16 expertos de Scout activa 17B/109B parámetros pero requiere ~67 GB a Q4; cabe en una GPU de 24 GB solo a 1,78-bit, ~20 tok/s, Unsloth) y necesitas su contexto de 10M tokens (vs 128K de Llama 3.3) o e
+- **Quédate en los modelos heredados si**: tus ajustes finos están construidos sobre Llama 3.1 8B o Qwen2.5 (el coste de migración supera el beneficio), la estabilidad en producción importa más que los benchmarks (los modelos heredados están probados en batalla), o tu carga de trabajo no requiere las 
+- • **Tienes 8 GB de RAM, haces chat general**: Quédate en Llama 3.1 8B o Mistral 7B v0.3.
+- • **Tienes 12-16 GB de RAM, haces programación**: quédate en Qwen2.5 14B o prueba Devstral Small 2 (15 GB); Qwen3.8-27B necesita una tarjeta de 24 GB.
+- • **Tienes 24 GB de VRAM**: Usa Qwen3.8-27B (cabe en 24 GB a Q4) para una opción polivalente en hardware de consumo. Reserva Llama 4 Scout (MoE, contexto 10M, ~67 GB a Q4) para equipos multi-GPU o estaciones de trabajo que necesiten su contexto largo o entrada multimodal.
+- **Japón y METI**: las directrices de gobernanza de IA del METI para empresas recomiendan documentar el origen y el rendimiento de los modelos en despliegues empresariales; Qwen3, Llama 3.x/4 y Mistral publican fichas de modelo o informes técnicos que puedes citar. Desplegar en infraestructura privad
+- **China y CAC**: las Medidas Provisionales de 2023 para servicios de IA generativa, administradas por la Cyberspace Administration of China (CAC), se refieren sobre todo a servicios ofrecidos al público en China; que un despliegue concreto quede cubierto depende de cómo se ofrezca, así que confírmal
+- Malinterpretar la VRAM de MoE. Llama 4 Scout tiene 109B parámetros totales pero solo 17B activos por token — aun así, a Q4 requiere ~67 GB de VRAM (todos los expertos deben residir en memoria), no los ~15 GB que usaría un modelo denso de 17B. No cabe en una GPU de consumo de 24 GB con cuantizaciones
+- Quedarse en tamaños antiguos de Qwen3 cuando tu hardware admite Qwen3.8-27B. Qwen3.8 solo se ofrece como modelo de 27B (18 GB en Ollama), así que Qwen3 8B y 14B siguen siendo adecuados para equipos pequeños; con una GPU de 24 GB o un Mac de 32 GB, pasa a Qwen3.8-27B salvo que un ajuste fino te ate a
+- Mistral Small 3.1 pasado por alto: Muchos usuarios omiten Small 3.1 (24B) pensando que requiere 30+ GB de RAM. Su descarga predeterminada en Ollama es de unos 15 GB, así que cabe en una GPU de 24 GB.
+- Nuestra elección polivalente en hardware de consumo: Qwen3.8-27B (61,7 SWE-bench Pro, cabe en 24 GB a Q4). Para programación y tareas multilingües: Qwen3.8-27B o Qwen3 8B. Para contexto largo (10M tokens) o entrada multimodal: Llama 4 Scout (requiere ~67 GB de VRAM a Q4). Para máxima calidad por GB 
+- Llama 4 Scout usa una arquitectura Mixture-of-Experts (MoE) de 16 expertos — 17B parámetros activos por token de un total de 109B, y es multimodal. Todos los expertos deben residir en memoria, así que a Q4 requiere ~67 GB de VRAM (no los ~15 GB de un modelo denso de 17B) y no cabe en una GPU de cons
+- Pasa a Qwen3.8-27B (61,7 en SWE-bench Pro según Qwen) si tienes una GPU de 24 GB o un Mac de 32 GB; es nuestra elección de modelo denso para código en esta comparación. Qwen3.8 se ofrece ahora en Ollama solo como modelo de 27B (18 GB), así que Qwen3 8B y 14B siguen siendo las opciones Qwen adecuadas
+- Sí, todos pueden ejecutar modelos de 7B a cuantización Q4 con 8 GB. Qwen3 8B usa ~5 GB, Llama 3.1 8B usa ~5,5 GB, Mistral 7B usa ~4,5 GB a Q4_K_M. Llama 4 Scout (MoE) NO cabe en 8 GB — requiere ~67 GB de VRAM a Q4.
+- No, no para las opciones de consumo. La RTX 5070 (12 GB) ejecuta modelos de 7B cómodamente. Una GPU de 24 GB ejecuta Qwen3.8-27B a Q4 (nuestra elección polivalente para hardware de consumo). Llama 4 Scout requiere ~67 GB a Q4 — un equipo multi-GPU o estación de trabajo, no una sola tarjeta de consum
+- Qwen3 8B para el nivel de 8 GB. Qwen3.8-27B (61,7 SWE-bench Pro) como nuestra opción densa para programar. Devstral Small 2 para flujos de trabajo agentivos en múltiples archivos. Codestral 22B para autocompletado en IDE (FIM).
+- Mistral Small 3.1 24B a Q4_K_M (15 GB) -- nuestra elección de calidad con 16 GB de RAM (80,6% MMLU). Alternativamente: Qwen3 14B a Q4_K_M (9 GB) para programación con margen de sobra. Qwen3.8-27B (nuestra opción densa para programar, 61,7 SWE-bench Pro) necesita ~24 GB y no cabe en 16 GB. Evita Llam
+- ¿Existe un Qwen 4 27B u otro modelo más nuevo que los comparados aquí?
+- Ollama no lista ninguna versión de 27B de Qwen4. Qwen publicó [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) en diciembre de 2026 (Apache 2.0, 35B parámetros totales y 3B activos, contexto de 1M); su descarga por defecto en [Ollama](https://ollama.com/library/qwen4) ocupa unos 36–37 GB, 
+- Mistral Small 4, Medium 3.5 o Large 4 frente a Qwen3.8-27B: ¿cuál se ejecuta en local?
+- En una sola GPU de 24 GB, Qwen3.8-27B es la opción práctica. [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) es un modelo de mezcla de expertos con 119B parámetros totales y 6,5B activos (Apache 2.0, contexto de 256K). [Mistral Medium 3.5](https://huggingface.co/mistral
+- Llama, Mistral o Qwen para uso empresarial y multilingüe: ¿cuál es mejor?
+- Ninguna familia gana en todas las empresas; deciden la licencia, los idiomas y el hardware. Qwen3 cubre 119 idiomas y dialectos, y sus modelos densos usan Apache 2.0. Mistral Small 3.1 usa Apache 2.0, indica unas dos docenas de idiomas y cabe en una GPU de 24 GB. Llama 3.3 indica 8 idiomas bajo la l
+- Mistral Small 24B, Qwen2.5 14B o Llama 3.1 8B: ¿qué tal en tool calling y razonamiento?
+- Los tres admiten tool calling en Ollama. Las descargas ocupan unos 14 GB (Mistral Small 24B), 9 GB (Qwen2.5 14B) y 4,9 GB (Llama 3.1 8B). Qwen publica un 80,0% en MATH y un 83,5% en HumanEval para Qwen2.5-14B-Instruct; Meta publica un 51,9% en MATH, 72,6% en HumanEval, 82,6% en API-Bank y 76,1% en B
+- ¿Qué LLM local admite más idiomas?
+- De estas familias, Qwen3 declara la mayor cobertura, con 119 idiomas y dialectos. Llama 3.3 indica 8, Llama 4 indica 12 y Mistral Small 3.1 unas dos docenas.
+- ¿Qué LLM local es eficiente con poca VRAM?
+- Mistral Small 3.1 24B necesita unos 15 GB y Mistral declara un 80,6 % en MMLU. Con menos memoria, mira Qwen3 8B (unos 5 GB) o Llama 3.2 3B (unos 2 GB).
+- ¿Puede Qwen sustituir a los modelos en la nube para programar?
+- Para muchas tareas rutinarias en Python, JavaScript o SQL puede bastar; Qwen declara 61,7 en SWE-bench Pro para Qwen3.8-27B. En refactorizaciones complejas de varios archivos, los modelos de frontera en la nube suelen conservar ventaja, así que prueba con tus tareas.
+- ¿Merece la pena todavía Mistral 7B?
+- Sigue siendo utilizable en equipos con poca memoria, con unos 4,5 GB a Q4. Qwen3 8B y Llama 3.1 8B suelen considerarse más fuertes con un tamaño parecido.
+- ¿Qué restricciones tiene la licencia de Llama?
+- La Llama Community License permite el uso comercial gratuito por debajo de 700 millones de usuarios activos al mes; por encima se necesita otra licencia de Meta. La licencia de Llama 4 además restringe los modelos multimodales a usuarios y empresas de la UE. Revisa el texto vigente antes de desplega
+- ¿Puedo ejecutar estos modelos totalmente sin conexión?
+- Sí, para la inferencia. Tras descargar el modelo, Qwen, Llama y Mistral funcionan con Ollama o LM Studio sin internet ni clave de API. Revisa los ajustes de telemetría y actualizaciones de tu herramienta si tienes requisitos estrictos.
+- ¿Con qué familia es más fácil empezar?
+- Llama 3.2 3B es un primer modelo habitual: ocupa unos 2 GB, tiene muchos tutoriales para principiantes y se inicia con ollama run llama3.2:3b.
+- ¿Qué modelos admiten tool calling?
+- Las tres familias admiten tool calling en Ollama. Mistral describe Mistral Small 3.1 como preparado para llamadas a funciones; comprueba la fiabilidad con tus propios esquemas.
+- ¿Qué modelo GGUF de chat descargo?
+- Depende de la memoria. Con unos 8 GB usa Qwen3 8B o Llama 3.2 3B en Q4_K_M, con 16 GB Qwen3 14B (unos 9 GB) y con una GPU de 24 GB Mistral Small 3.1 (unos 15 GB) o Qwen3.8-27B (unos 18 GB).
+- ¿Qué significa MoE en Llama 4 Scout?
+- Mixture-of-Experts significa que solo una parte de los parámetros se activa en cada token: 17B de 109B en Scout. Aun así todos los expertos deben estar en memoria, por lo que Scout necesita unos 67 GB a Q4.
+- ¿En qué se diferencian SWE-bench y HumanEval?
+- HumanEval tiene 164 problemas de Python de una sola función. SWE-bench usa incidencias reales de GitHub que a menudo exigen cambios en varios archivos. SWE-bench Pro y Verified son variantes distintas y no deben compararse directamente.
+- ¿Qué modelo cabe en 12 GB de VRAM?
+- Qwen3 14B (unos 9 GB) cabe. Mistral Small 3.1 (unos 15 GB) no cabe entero y Llama 4 Scout necesita unos 67 GB.
+- [Meta AI. (2025). Llama 4 Model Card.](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) -- Benchmark oficial y arquitectura de Llama 4 Scout/Maverick MoE, ventana de contexto de 10M.
+- [Mistral AI. (2026). Devstral Small 2.](https://ollama.com/library/devstral-small-2) -- Arquitectura y benchmarks del modelo de programación agentiva.
+- [Mistral AI. (2025). Codestral.](https://ollama.com/library/codestral) -- Modelo de programación optimizado FIM para autocompletado en IDE.
+- [Meta AI. (2024). Llama 3.3 Model Card.](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Datos de benchmark oficiales de Llama 3.3 70B (legado, aún muy usado).
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- **2026-05-17:** Añadida la sección "Referencia de benchmarks heredados" comparando Mistral Small 24B, Qwen2.5 14B y Llama 3.1 8B. Título actualizado para conectar búsquedas de modelos heredados y actuales.
+- Comparativa completa de benchmarks: Qwen3.8-27B (61,7 SWE-bench Pro, nuestra elección para 24 GB), Llama 4 Scout (MoE, contexto 10M, ~67 GB VRAM), Mistral Small 24B + modelos heredados Mistral 24B/Qwen2.5 14B/Llama 3.1 8B.
+- Anota tu VRAM disponible: 5 GB (modelos 8B), 24 GB (gpt-oss:20b / gama media), 24 GB (Qwen3.8-27B a Q4), 40+ GB (70B+) o ~67 GB+ (Llama 4 Scout a Q4).
+- Qwen3.8-27B declara 61,7 en SWE-bench Pro (Qwen) y es nuestra elección polivalente para 24 GB, Llama 4 Scout es la opción de contexto (10M tokens) pero requiere ~67 GB a Q4, Mistral se centra en la calidad por GB (Small 3.1 a 15 GB).
+- Qwen3 para programación/multilingüe y uso general, Llama 4 Scout para contexto largo/multimodal (requiere ~67 GB), Llama 3.3 para razonamiento en inglés, Mistral Small 3.1 para RAM limitada, Devstral para programación agentiva, Codestral para IDE.
+- Usa Ollama: `ollama run qwen3:8b`, `ollama run llama4:scout`, `ollama run mistral-small3.1` o `ollama run devstral-small-2` para descargar y ejecutar.
+- Comparativa de familias de modelos: Qwen3, Llama 4 y Mistral
+- Nuestra opción densa para programación. 61,7 SWE-bench Pro (cifra de Qwen), 119 idiomas, descarga de 18 GB en Ollama (Q4_K_M), tarjeta de 24 GB recomendada.
+- Nuestra opción para contexto largo y multimodal. 17B activo / 109B total, 16 expertos, contexto de 10M tokens, multimodal, ~67 GB VRAM a Q4 (cabe en 24 GB solo a 1,78-bit).
+- Buena calidad por GB de RAM. 80,6% MMLU, unos 15 GB RAM (Q4_K_M).
+- Nuestra opción para flujos de trabajo de programación agentiva. Diseñado para edición de múltiples archivos, tool calling, bucles de depuración, 16 GB RAM.
+- Nuestra opción para autocompletado en IDE (FIM). Optimizado para relleno en el medio con soporte para Continue.dev, Cursor, extensiones de VSCode, 15 GB RAM.
+- Nuestra opción 8B para programación, multilingüe, 5 GB RAM (Q4_K_M).
+- Aún muy usado. 86% MMLU, 88.4% HumanEval, buen seguimiento de instrucciones en inglés, 43 GB RAM (Q4_K_M).
+- La presentación a continuación cubre: comparativa de benchmarks Qwen3.8-27B vs Llama 4 Scout vs Mistral (SWE-bench, realidades de VRAM en MoE), qué modelo gana por tarea (elección polivalente en 24 GB, programación, multilingüe, contexto largo, eficiencia de RAM), comparativa por tamaño incluyendo e
+- ⁨Qwen3.8-27B vs Llama 4 vs Mistral 2026⁩: ⁨Qwen⁩ اختيارنا للبرمجة
+- Qwen3.8-27B هو اختيارنا الشامل للأجهزة الاستهلاكية: 61.7% في SWE-bench (وفق Qwen)، يتسع في 24 GB بـ Q4. Llama 4 Scout 17B (MoE، سياق 10M، متعدد الوسائط) هو الخيار للسياق الطويل/متعدد الوسائط، لكنه يتطلب ~67 GB من VRAM بـ Q4؛ يقدّم Mistral Small 3.1 24B نسبة جيدة بين الجودة وRAM بـ 15 GB. يتميّز Qwen
+- ⁨Qwen3.8-27B⁩ اختيارنا للبرمجة: ⁨61.7 SWE-bench Pro⁩ على ⁨24 GB. Llama 4 Scout⁩: سياق ⁨10M. Mistral Small 3.1⁩: ⁨80.6% MMLU⁩ على ⁨15 GB⁩. أي نموذج يفوز؟
+- **في هذه المقارنة، يُعد Qwen3.8-27B اختيارنا الشامل للأجهزة الاستهلاكية: 61.7 SWE-bench Pro (وفق Qwen)، يتسع في 24 GB بـ Q4. يوفّر Llama 4 Scout سياقًا بطول 10M ومدخلات متعددة الوسائط لكنه يتطلب ~67 GB من VRAM؛ ويتسع Mistral Small 3.1 24B في 15 GB.**
+- Qwen3.8-27B هو اختيارنا الشامل للأجهزة الاستهلاكية (61.7 SWE-bench Pro، يتسع في 24 GB بـ Q4). Llama 4 Scout هو الخيار للسياق الطويل/متعدد الوسائط (17B نشط، سياق 10M) لكنه يتطلب ~67 GB من VRAM بـ Q4. يبقى Llama 3.3 70B قويًا للاستدلال بالإنجليزية. وMistral Small 3.1 هو اختيارنا للجودة مقابل RAM. الجم
+- Qwen3.8-27B — اختيارنا الشامل للأجهزة الاستهلاكية، خيارنا الكثيف للبرمجة (61.7 SWE-bench Pro)، يتسع في 24 GB بـ Q4
+- Llama 4 Scout 17B (MoE) — الخيار للسياق الطويل (10M token) ومتعدد الوسائط، ~67 GB VRAM بـ Q4
+- Mistral Small 3.1 24B — نسبة جيدة بين الجودة وRAM (15 GB)، 80.6% MMLU
+- Qwen3.8-27B هو اختيارنا للبرمجة على أجهزة المستهلكين (61.7 SWE-bench Pro، يناسب 24 جيجابايت بضغط Q4)؛ ويتصدر Llama 4 Scout في السياق الطويل ومتعدد الوسائط (10M سياق، MoE، ~55 جيجابايت بضغط Q4).
+- **البرمجة**: Qwen3.8-27B هو اختيارنا للبرمجة (61.7 SWE-bench Pro وفق Qwen). للبرمجة بالوكلاء: Mistral Devstral Small 2. للإكمال التلقائي في IDE: Mistral Codestral 22B.
+- **الكفاءة (الجودة لكل GB من RAM)**: يقدّم Mistral Small 3.1 24B 80.6% في MMLU (حسب Mistral) ويحتاج إلى نحو 15 GB من RAM.
+- **اللغات غير الإنجليزية**: يدعم Qwen3 119 لغة أصليًا؛ Llama وMistral محسّنان أساسًا للإنجليزية.
+- **سياق MoE الطويل (جديد في 2026)**: Llama 4 Scout (17B نشط / 109B إجمالي، 16 خبيرًا، متعدد الوسائط) يقدّم سياق 10M token، لكنه يتطلب ~67 GB من VRAM بـ Q4 -- لا يتسع في بطاقة رسوم استهلاكية بسعة 24 GB بالتكميمات العادية (إلا بدقة 1.78 بت، ~20 token/ثانية, Unsloth).
+- **نماذج قديمة لا تزال ذات صلة**: Mistral Small 24B وQwen2.5 14B وLlama 3.1 8B لا تزال منتشرة على نطاق واسع. يغطي قسم "مرجع المعايير القديمة" أدناه متى تُرقّي مقابل متى تبقى.
+- 📌 هل تبحث عن المقارنة السابقة؟ انتقل إلى المعايير القديمة لـ Mistral 24B مقابل Qwen2.5 14B مقابل Llama 3.1 8B أدناه.
+- Qwen3 (أبريل 2025)، Qwen 3.5 (متعدد الوسائط)، Qwen3.8-27B (SWE-bench 61.7%), Qwen4-35B-A3B
+- Scout (17B نشط/109B MoE، 16 خبيرًا، سياق 10M، متعدد الوسائط، ~67 GB VRAM Q4)، Maverick (17B نشط/400B MoE)، القديم: 3.3 70B
+- مقارنة المعايير: Qwen3.8-27B (61.7 SWE-bench Pro وفق Qwen) هو اختيارنا للبرمجة الكثيفة ويتسع في 24 GB بـ Q4. SWE-bench (حل مشكلات GitHub الحقيقية عبر ملفات متعددة) أصبح الآن أكثر صلة من HumanEval لتقييم نماذج البرمجة. يستخدم Llama 4 Scout بنية MoE من 16 خبيرًا (17B نشط / 109B إجمالي) لكنه يتطلب ~67 
+- **Qwen3 (أبريل 2025) وQwen3.8-27B (أغسطس 2026) من Alibaba هما اختيارانا للبرمجة.** تُبلغ Qwen عن 61.7% في SWE-bench Pro و89.2% في GPQA Diamond لنموذج Qwen3.8-27B — وهو رقم أعلنته Qwen، وخلافًا لسابقه Qwen 3.6 27B الذي حل محله، فهو نموذج رؤية-لغة أصلي (يفهم الصور والفيديو، وليس النص فقط). تتضمن عائلة
+- **نقاط القوة**: [البرمجة](/ar/local-llms/best-local-llms-for-coding) (Python، JavaScript، SQL، متصدر SWE-bench)، الاستدلال الرياضي، الدعم الأصلي لـ 119 لغة، وضع JSON، استدعاء الدوال، سياق حتى 128K للنماذج الكثيفة من 8B فأكبر.
+- الدعم متعدد اللغات لـ Qwen3: 119 لغة أصلية (الصينية واليابانية والكورية والعربية والألمانية والفرنسية والمزيد) مقابل Llama 3.x وMistral كنماذج LLM محلية لغتها الأساسية الإنجليزية.
+- **قدّم Llama 4 (أبريل 2025) بنية MoE إلى عائلة Llama.** يقدّم Scout (17B نشط / 109B إجمالي، 16 خبيرًا، متعدد الوسائط) نافذة سياق 10M token — أطول سياق بين النماذج المقارَنة هنا — لكنه يتطلب ~67 GB من VRAM بـ Q4 ولا يتسع في بطاقة رسوم استهلاكية بسعة 24 GB بالتكميمات العادية (إلا بدقة 1.78 بت، ~20 tok
+- **نقاط القوة**: نافذة سياق 10M (Scout)، إدخال متعدد الوسائط، اتباع قوي للتعليمات بالإنجليزية، دعم نظام بيئي واسع جدًا، Llama 3.3 70B لا يزال مضبوطًا جدًا.
+- **نقاط الضعف**: طلب VRAM عالٍ (~67 GB بـ Q4) يُخرج Scout عن متناول بطاقة رسوم استهلاكية واحدة بسعة 24 GB بالتكميمات العادية؛ بلا دعم متعدد اللغات أصلي (يذكر Qwen3 لغات أكثر بكثير)؛ معايير Llama 4 Scout لا تزال قيد التطوير. لا يزال Llama 3.3 70B وLlama 3.1 8B متاحين وهما أكثر النماذج الأساسية ضبطًا.
+- **تنتج Mistral AI أكثر النماذج كفاءةً في المعاملات في هذه المقارنة وتقدّم الآن متغيرات متخصصة.** يقدّم Mistral Small 3.1 عند 24B 80.6% في MMLU و69.3% في MATH (حسب Mistral؛ وتذكر Meta أن Llama 3.3 70B يحقق 86% و77%) بنحو 15 GB من RAM -- نسبة جيدة بين الجودة وRAM. Devstral Small 2 (Mistral AI، 2026) م
+- **نقاط القوة**: نسبة جيدة بين الجودة وRAM (Small 3.1)، Devstral للبرمجة بالوكلاء، Codestral لـ IDE/FIM، دعم قوي لاستدعاء الدوال والأدوات، ترخيص Apache 2.0 في عدة نماذج (راجع ترخيص كل نموذج قبل الاستخدام التجاري)، منشأ أوروبي (فرنسا).
+- **نقاط الضعف**: Mistral 7B v0.3 صار الآن متجاوزًا في المعايير من Qwen3 8B وLlama 3.1 8B؛ خيارات أحجام أقل في الطليعة من Qwen أو Llama (رغم أن التخصص يعوّض هذا جزئيًا).
+- كفاءة Mistral Small 3.1: 15 GB من RAM عند Q4_K_M مقابل نحو 43 GB لـ Llama 3.3 70B -- جودة جيدة لكل GB من RAM. إضافةً إلى: Devstral (بالوكلاء) وCodestral (إكمال تلقائي في IDE).
+- يتيح استدعاء الأدوات (استدعاء الدوال) للنموذج استدعاء واجهات API وأدوات خارجية في سير العمل بالوكلاء. تدعمه العائلات الثلاث أصليًا.
+- للمهام كثيفة الاستدلال (الرياضيات، المنطق، مراجعة الكود): يستحق DeepSeek-R1 (ترخيص MIT، نسخ 7B-32B المقطّرة) التجربة أيضًا. فكّر في تضمينه إلى جانب هذه الثلاث لسير العمل التحليلي. (أصدرت DeepSeek منذ ذلك الحين DeepSeek-V4 — Flash/Pro — كجيل جديد بأوزان مفتوحة؛ يظل R1/V3 صالحًا للتشغيل محليًا.)
+- 61.7 SWE-bench Pro — رقم من Qwen؛ اختيارنا للبرمجة
+- تتبّع قوي للتعليمات بالإنجليزية؛ يُبلغ Llama 3.3 70B عن ~86% MMLU (تقريبي؛ راجع بطاقة النموذج)
+- 119 لغة أصلية؛ Llama وMistral أولويتهما الإنجليزية
+- 80.6% في MMLU (حسب Mistral) بنحو 15 GB
+- موثّق جيدًا وبدعم مجتمعي واسع
+- مصفوفة الفائزين حسب المهمة: يفوز Qwen3.8-27B في البرمجة الكثيفة (61.7 SWE-bench Pro)؛ يفوز Devstral في البرمجة بالوكلاء؛ يفوز Codestral في الإكمال التلقائي في IDE؛ Llama 4 Scout هو خيار السياق الطويل؛ Mistral Small 3.1 جودة جيدة لكل GB.
+- **فئة 3B-4B**: يُنظر عمومًا إلى Qwen3 4B وPhi-4 Mini 3.8B على أنهما أقوى من Llama 3.2 3B في البرمجة والرياضيات. للاستخدام العام بالإنجليزية، Llama 3.2 3B أكثر موثوقية.
+- **فئة 7B-8B**: يُنظر عمومًا إلى Qwen3 8B (~5 GB) وLlama 3.1 8B (~5.5 GB) على أنهما أقوى من Mistral 7B v0.3. يتصدر Qwen3 8B في [البرمجة](/ar/local-llms/best-local-llms-for-coding)؛ ويتصدر Llama 3.1 8B في اتباع التعليمات بالإنجليزية.
+- **فئة 14B-24B**: Qwen3 14B وMistral Small 3.1 24B هما الخياران الرئيسيان. Mistral Small 3.1 هو النموذج الأكبر ويتطلب مزيدًا من RAM؛ قارن بينهما على مهامك. Devstral Small 2 هو اختيارنا للمطورين الذين يقومون بالبرمجة بالوكلاء في هذا المستوى.
+- **فئة MoE (جديدة في 2025-2026)**: يستخدم Llama 4 Scout (17B نشط / 109B إجمالي، 16 خبيرًا) وQwen3.6-35B-A3B (3B نشط / 35B إجمالي، 73.4 SWE-bench Verified) بنية Mixture-of-Experts — تُفعَّل فقط نسبة من المعاملات لكل token. يتطلب Scout ~67 GB من VRAM بـ Q4 (يتسع في بطاقة رسوم بسعة 24 GB إلا بدقة 1.78 ب
+- خمس فئات لنموذج LLM المحلي: 3-4B (Llama 3.2 3B، ~2 GB)، 7-8B (Qwen3 8B، ~5 GB)، MoE سياق طويل (Llama 4 Scout، ~67 GB بـ Q4)، 14-24B (Mistral Small 3.1، ~15 GB)، 70B (Llama 3.3 70B، ~43 GB بـ Q4) -- جميعها قابلة للتشغيل عبر Ollama.
+- Mistral Small 24B مقابل Qwen2.5 14B مقابل Llama 3.1 8B: مرجع المعايير القديمة
+- لا يزال كثير من المطورين يشغّلون الجيل السابق: Mistral Small 24B (2024) وQwen2.5 14B (2024) وLlama 3.1 8B (2024). لا تزال هذه النماذج متاحة في Ollama ومنتشرة على نطاق واسع في الإنتاج. يقارنها هذا القسم مباشرة للفرق التي لم تُرقِّ بعد ويوضح متى يكون من المنطقي الترقية إلى Qwen 3 أو Llama 4 أو Mistral
+- جودة جيدة لكل RAM (مستوى قديم)
+- **Mistral Small 24B** هو الأكبر بين الثلاثة (24B، نحو 14 GB بـ Q4). يناسب الأجهزة بسعة 16 GB أو أكثر حيث تهم الجودة أكثر من هامش الذاكرة.
+- **Qwen2.5 14B** يحقق 83.5% في HumanEval و80.0% في MATH (حسب Qwen) بنحو 9 GB. يناسب المطورين بسعة 12–16 GB الذين يُولون توليد الكود الأولوية.
+- **Llama 3.1 8B** يملك دعم نظام بيئي واسعًا جدًا — مزيد من الضبط الدقيق، ومزيد من الدروس، ومزيد من مساعدة المجتمع. مثالي للمستخدمين المبتدئين أو الفرق التي تحتاج إلى موارد مجتمعية واسعة.
+- **متى تُرقّي Qwen2.5 14B ← Qwen3.8-27B**: إذا احتجت قدرة أقوى على البرمجة بالوكلاء (تذكر Qwen أن Qwen3.8-27B يحقق 61.7 في SWE-bench Pro) ولديك بطاقة بسعة 24 GB أو جهاز Mac بسعة 32 GB.
+- **متى تُرقّي Llama 3.1 8B ← Llama 4 Scout**: فقط إذا كان لديك ~67 GB+ من VRAM بـ Q4 (يُفعّل MoE من 16 خبيرًا في Scout 17B/109B معامل لكنه يتطلب ~67 GB بـ Q4؛ يتسع في بطاقة رسوم بسعة 24 GB إلا بدقة 1.78 بت، ~20 token/ثانية, Unsloth) وتحتاج إلى سياق 10M token (مقابل 128K لـ Llama 3.3) أو إدخال متعدد ا
+- **ابقَ على النماذج القديمة إذا**: بُني ضبطك الدقيق على Llama 3.1 8B أو Qwen2.5 (تكلفة الترحيل تفوق الفائدة)، أو كان الاستقرار في الإنتاج يهم أكثر من المعايير (النماذج القديمة مختبرة في الميدان)، أو لم يتطلب عبء عملك القدرات الجديدة (دردشة عامة، تلخيص، أسئلة وأجوبة أساسية).
+- • **لديك 8 GB من RAM، تقوم بدردشة عامة**: ابقَ على Llama 3.1 8B أو Mistral 7B v0.3.
+- • **لديك 12-16 GB من RAM، تقوم بالبرمجة**: ابقَ على Qwen2.5 14B أو جرّب Devstral Small 2 (15 GB)؛ يحتاج Qwen3.8-27B إلى بطاقة بسعة 24 GB.
+- • **لديك 24 GB من VRAM**: استخدم Qwen3.8-27B (يتسع في 24 GB بـ Q4) كخيار شامل على الأجهزة الاستهلاكية. احجز Llama 4 Scout (MoE، سياق 10M، ~67 GB بـ Q4) للفرق متعددة بطاقات الرسوم أو محطات العمل التي تحتاج إلى سياقه الطويل أو إدخاله متعدد الوسائط.
+- **اليابان وMETI**: تشجّع إرشادات حوكمة الذكاء الاصطناعي الصادرة عن METI الشركات على توثيق مصدر النماذج وأدائها عند النشر المؤسسي، وتنشر Qwen3 وLlama 3.x/4 وMistral جميعها بطاقات نماذج أو تقارير تقنية يمكنك الاستشهاد بها. يُبقي التشغيل على بنية تحتية خاصة البيانات داخل شبكتك، لكن انطباق أي التزامات إ
+- **الصين وCAC**: تتعلق التدابير المؤقتة لعام 2023 لخدمات الذكاء الاصطناعي التوليدي، التي تديرها إدارة الفضاء السيبراني في الصين (CAC)، بالخدمات المقدّمة للجمهور داخل الصين في المقام الأول؛ ويعتمد شمول أي نشر بعينه على طريقة تقديمه، فتأكد من ذلك مع مستشار محلي. صُمّم Qwen3 (Alibaba) ليراعي الاستخدام ب
+- سوء فهم VRAM لـ MoE. لـ Llama 4 Scout 109B معامل إجمالي لكن 17B فقط نشط لكل token — ومع ذلك، بـ Q4 يتطلب ~67 GB من VRAM (يجب أن يقيم كل الخبراء في الذاكرة)، لا ~15 GB التي يستخدمها نموذج كثيف بحجم 17B. لا يتسع في بطاقة رسوم استهلاكية بسعة 24 GB بالتكميمات العادية (إلا بدقة 1.78 بت، ~20 token/ثانية, 
+- البقاء على أحجام Qwen3 الأقدم بينما يستطيع عتادك تشغيل Qwen3.8-27B. يتوفر Qwen3.8 بحجم 27B فقط (18 GB على Ollama)، لذا يبقى Qwen3 8B و14B مناسبين للأجهزة الأصغر؛ ومع بطاقة بسعة 24 GB أو جهاز Mac بسعة 32 GB انتقل إلى Qwen3.8-27B ما لم يربطك ضبط دقيق بـ Qwen3.
+- تجاهل Mistral Small 3.1: يتخطّى كثير من المستخدمين Small 3.1 (24B) ظنًّا أنه يتطلب 30+ GB من RAM. حجم تنزيله الافتراضي على Ollama نحو 15 GB، لذا يتسع في GPU بسعة 24 GB.
+- هل Qwen أفضل من Llama في الاستدلال؟
+- تُعدّ نماذج Qwen عمومًا قوية في الرياضيات والاستدلال متعدد اللغات، بينما يُعدّ Llama 3.x أقوى في اتباع التعليمات بالإنجليزية. تختلف النتائج المنشورة حسب حجم النموذج وإصدار المعيار، لذا قارن بطاقات النماذج (مثل Qwen3 32B أو Qwen3.8-27B مقابل Llama 3.3 70B) على المهام التي تهمك.
+- اختيارنا الشامل للأجهزة الاستهلاكية: Qwen3.8-27B (61.7 SWE-bench Pro، يتسع في 24 GB بـ Q4). للبرمجة والمهام متعددة اللغات: Qwen3.8-27B أو Qwen3 8B. للسياق الطويل (10M token) أو الإدخال متعدد الوسائط: Llama 4 Scout (يتطلب ~67 GB من VRAM بـ Q4). لأقصى جودة لكل GB من RAM: Mistral Small 3.1. اختبر بأوام
+- يستخدم Llama 4 Scout بنية Mixture-of-Experts (MoE) من 16 خبيرًا — 17B معامل نشط لكل token من إجمالي 109B، وهو متعدد الوسائط. يجب أن يقيم كل الخبراء في الذاكرة، لذا بـ Q4 يتطلب ~67 GB من VRAM (لا ~15 GB لنموذج كثيف بحجم 17B) ولا يتسع في بطاقة رسوم استهلاكية بسعة 24 GB بالتكميمات العادية — إلا بدقة 1.
+- هل أبقى على Qwen3 أم أنتقل إلى Qwen3.8؟
+- انتقل إلى Qwen3.8-27B (61.7 SWE-bench Pro بحسب Qwen) إذا كانت لديك بطاقة GPU بسعة 24 GB أو جهاز Mac بذاكرة 32 GB؛ فهو اختيارنا من النماذج الكثيفة للبرمجة في هذه المقارنة. يتوفر Qwen3.8 حاليًا على Ollama كنموذج 27B فقط (18 GB)، لذا يبقى Qwen3 8B وQwen3 14B الخيارين المناسبين للأجهزة بسعة 8–16 GB. ابق
+- نعم، يمكنها جميعًا تشغيل نماذج 7B بتكميم Q4 بـ 8 GB. يستخدم Qwen3 8B ~5 GB، وLlama 3.1 8B ~5.5 GB، وMistral 7B ~4.5 GB بـ Q4_K_M. Llama 4 Scout (MoE) لا يتسع في 8 GB — يتطلب ~67 GB من VRAM بـ Q4.
+- لا، ليس للخيارات الاستهلاكية. تشغّل RTX 5070 (12 GB) نماذج 7B بأريحية. بطاقة رسوم بسعة 24 GB تشغّل Qwen3.8-27B بـ Q4 (اختيارنا الشامل للأجهزة الاستهلاكية). يتطلب Llama 4 Scout ~67 GB بـ Q4 — فريق متعدد بطاقات الرسوم أو محطة عمل، لا بطاقة استهلاكية واحدة. RTX 5090 مبالغة ما لم تشغّل نماذج كثيفة بحجم 
+- Qwen3 8B لمستوى 8 GB. Qwen3.8-27B (61.7 SWE-bench Pro) كخيارنا الكثيف للبرمجة. Devstral Small 2 لسير العمل بالوكلاء عبر ملفات متعددة. Codestral 22B للإكمال التلقائي في IDE (FIM).
+- Mistral Small 3.1 24B بـ Q4_K_M (15 GB) -- اختيارنا للجودة بـ 16 GB من RAM (80.6% MMLU). بديلًا: Qwen3 14B بـ Q4_K_M (9 GB) للبرمجة مع هامش إضافي. يحتاج Qwen3.8-27B (خيارنا الكثيف للبرمجة، 61.7 SWE-bench Pro) إلى ~24 GB ولا يتسع في 16 GB. تجنّب Llama 3.3 70B في 16 GB -- يتطلب 43 GB.
+- هل يوجد Qwen 4 27B أو نموذج أحدث من النماذج المقارَنة هنا؟
+- لا يعرض Ollama إصدار 27B من Qwen4. أصدرت Qwen نموذج [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) في ديسمبر 2026 (رخصة Apache 2.0، بإجمالي 35B معامل منها 3B نشطة، وسياق 1M)؛ ويبلغ حجم تنزيله الافتراضي على [Ollama](https://ollama.com/library/qwen4) نحو 36–37 GB، لذا لا يتسع في بطاقة بسعة
+- Mistral Small 4 أو Medium 3.5 أو Large 4 مقابل Qwen3.8-27B: أيها يعمل محليًا؟
+- على بطاقة رسوم واحدة بسعة 24 GB يُعد Qwen3.8-27B الخيار العملي. [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) نموذج مزيج خبراء بإجمالي 119B معامل منها 6.5B نشطة (رخصة Apache 2.0، سياق 256K). و[Mistral Medium 3.5](https://huggingface.co/mistralai/Mistral-Medium-3.5-128
+- Llama أم Mistral أم Qwen للمؤسسات والمهام متعددة اللغات: أيها أفضل؟
+- لا توجد عائلة تفوز في كل مؤسسة؛ فالرخصة واللغات والعتاد هي ما يحسم. يغطي Qwen3 نحو 119 لغة ولهجة، ونماذجه الكثيفة برخصة Apache 2.0. ونموذج Mistral Small 3.1 برخصة Apache 2.0، ويذكر نحو عشرين لغة وأكثر، ويتسع في بطاقة بسعة 24 GB. ويذكر Llama 3.3 ثماني لغات ضمن رخصة Meta المجتمعية، وتقيّد رخصة Llama 4
+- Mistral Small 24B وQwen2.5 14B وLlama 3.1 8B: ماذا عن استدعاء الأدوات والاستدلال؟
+- تدعم النماذج الثلاثة استدعاء الأدوات في Ollama. يبلغ حجم التنزيل نحو 14 GB لنموذج Mistral Small 24B، و9 GB لنموذج Qwen2.5 14B، و4.9 GB لنموذج Llama 3.1 8B. تذكر Qwen أن Qwen2.5-14B-Instruct يحقق 80.0% في MATH و83.5% في HumanEval؛ وتذكر Meta أن Llama 3.1 8B Instruct يحقق 51.9% في MATH و72.6% في Human
+- أي نموذج LLM محلي يدعم أكبر عدد من اللغات؟
+- بين هذه العائلات يعلن Qwen3 أوسع تغطية بـ 119 لغة ولهجة. يذكر Llama 3.3 ثماني لغات، وLlama 4 اثنتي عشرة، وMistral Small 3.1 نحو دزينتين.
+- أي نموذج محلي كفء مع VRAM محدودة؟
+- يحتاج Mistral Small 3.1 24B إلى نحو 15 GB وتذكر Mistral أنه يحقق 80.6% في MMLU. مع ذاكرة أقل جرّب Qwen3 8B (نحو 5 GB) أو Llama 3.2 3B (نحو 2 GB).
+- هل يمكن أن يحل Qwen محل النماذج السحابية في البرمجة؟
+- قد يكفي لكثير من المهام المعتادة في Python وJavaScript وSQL؛ وتذكر Qwen أن Qwen3.8-27B يحقق 61.7 في SWE-bench Pro. في إعادة هيكلة معقدة متعددة الملفات تحتفظ النماذج السحابية المتقدمة عادةً بأفضلية، فاختبر بمهامك.
+- هل ما زال Mistral 7B يستحق الاستخدام؟
+- يبقى صالحًا للأجهزة قليلة الذاكرة، بنحو 4.5 GB عند Q4. يُنظر عمومًا إلى Qwen3 8B وLlama 3.1 8B على أنهما أقوى بحجم مقارب.
+- تسمح Llama Community License بالاستخدام التجاري المجاني دون 700 مليون مستخدم نشط شهريًا؛ وفوق ذلك تلزم رخصة منفصلة من Meta. كما تقيّد رخصة Llama 4 النماذج متعددة الوسائط على المستخدمين والشركات في الاتحاد الأوروبي. راجع النص الحالي قبل النشر.
+- هل يمكنني تشغيل هذه النماذج دون اتصال تمامًا؟
+- نعم، للاستدلال. بعد تنزيل النموذج تعمل Qwen وLlama وMistral عبر Ollama أو LM Studio دون إنترنت ودون مفتاح API. تحقق من إعدادات القياس عن بُعد والتحديثات إن كانت لديك متطلبات صارمة.
+- Llama 3.2 3B خيار أول شائع: حجمه نحو 2 GB وله دروس كثيرة للمبتدئين ويبدأ بالأمر ollama run llama3.2:3b.
+- أي النماذج تدعم استدعاء الأدوات؟
+- العائلات الثلاث تدعم استدعاء الأدوات في Ollama. وتصف Mistral نموذج Mistral Small 3.1 بأنه مهيأ لاستدعاء الدوال؛ اختبر موثوقيته بمخططات أدواتك.
+- أي نموذج دردشة GGUF أنزّل؟
+- يعتمد على الذاكرة. مع نحو 8 GB استخدم Qwen3 8B أو Llama 3.2 3B بتكميم Q4_K_M، ومع 16 GB استخدم Qwen3 14B (نحو 9 GB)، ومع GPU بسعة 24 GB استخدم Mistral Small 3.1 (نحو 15 GB) أو Qwen3.8-27B (نحو 18 GB).
+- ماذا تعني MoE في Llama 4 Scout؟
+- تعني Mixture-of-Experts أن جزءًا فقط من المعاملات ينشط مع كل token: 17B من 109B في Scout. ومع ذلك يجب أن يبقى جميع الخبراء في الذاكرة، لذلك يحتاج Scout إلى نحو 67 GB عند Q4.
+- ما الفرق بين SWE-bench وHumanEval؟
+- يضم HumanEval 164 مسألة Python من دالة واحدة. أما SWE-bench فيستخدم مشكلات حقيقية من GitHub تتطلب غالبًا تعديلات في عدة ملفات. وSWE-bench Pro وVerified نسختان مختلفتان لا ينبغي مقارنتهما مباشرة.
+- أي نموذج يتسع في 12 GB من VRAM؟
+- يتسع Qwen3 14B (نحو 9 GB). لا يتسع Mistral Small 3.1 (نحو 15 GB) بالكامل، ويحتاج Llama 4 Scout إلى نحو 67 GB.
+- [Meta AI. (2025). Llama 4 Model Card.](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) -- المعيار الرسمي وبنية Llama 4 Scout/Maverick MoE، نافذة سياق 10M.
+- [Mistral AI. (2026). Devstral Small 2.](https://ollama.com/library/devstral-small-2) -- بنية ومعايير نموذج البرمجة بالوكلاء.
+- [Mistral AI. (2025). Codestral.](https://ollama.com/library/codestral) -- نموذج البرمجة المحسّن لـ FIM للإكمال التلقائي في IDE.
+- [Meta AI. (2024). Llama 3.3 Model Card.](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- بيانات المعايير الرسمية لـ Llama 3.3 70B (قديم، لا يزال مستخدمًا كثيرًا).
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- **2026-05-17:** أُضيف قسم "مرجع المعايير القديمة" يقارن Mistral Small 24B وQwen2.5 14B وLlama 3.1 8B. حُدّث العنوان لربط عمليات البحث عن النماذج القديمة والحالية.
+- مقارنة معايير كاملة: Qwen3.8-27B (61.7 SWE-bench Pro، اختيارنا لـ 24 GB)، Llama 4 Scout (MoE، سياق 10M، ~67 GB VRAM)، Mistral Small 24B + النماذج القديمة Mistral 24B/Qwen2.5 14B/Llama 3.1 8B.
+- سجّل VRAM المتاح لديك: 5 GB (نماذج 8B)، 24 GB (gpt-oss:20b / متوسط المواصفات)، 24 GB (Qwen3.8-27B بـ Q4)، 40+ GB (70B+) أو ~67 GB+ (Llama 4 Scout بـ Q4).
+- تذكر Qwen أن Qwen3.8-27B يحقق 61.7 في SWE-bench Pro وهو اختيارنا الشامل لـ 24 GB، Llama 4 Scout هو خيار السياق (10M token) لكنه يتطلب ~67 GB بـ Q4، يعظّم Mistral الجودة لكل GB (Small 3.1 عند 15 GB).
+- Qwen3 للبرمجة/متعدد اللغات والاستخدام العام، Llama 4 Scout للسياق الطويل/متعدد الوسائط (يتطلب ~67 GB)، Llama 3.3 للاستدلال بالإنجليزية، Mistral Small 3.1 لـ RAM المحدود، Devstral للبرمجة بالوكلاء، Codestral لـ IDE.
+- استخدم Ollama: `ollama run qwen3:8b`، `ollama run llama4:scout`، `ollama run mistral-small3.1` أو `ollama run devstral-small-2` للتنزيل والتشغيل.
+- اختيارنا من النماذج الكثيفة للبرمجة. 61.7 SWE-bench Pro (رقم أعلنته Qwen)، 119 لغة، حجم تنزيل 18 GB على Ollama (Q4_K_M)، يُوصى ببطاقة 24 GB.
+- اختيارنا للسياق الطويل ومتعدد الوسائط. 17B نشط / 109B إجمالي، 16 خبيرًا، سياق 10M token، متعدد الوسائط، ~67 GB VRAM بـ Q4 (يتسع في 24 GB إلا بدقة 1.78 بت).
+- جودة جيدة لكل GB من RAM. 80.6% MMLU، 74% HumanEval، جودة شبه 70B بـ 15 GB RAM (Q4_K_M).
+- اختيارنا لسير عمل البرمجة بالوكلاء. مصمم لتحرير الملفات المتعددة واستدعاء الأدوات وحلقات التصحيح، 16 GB RAM.
+- اختيارنا للإكمال التلقائي في IDE (FIM). محسّن للملء في الوسط بدعم Continue.dev وCursor وإضافات VSCode، 15 GB RAM.
+- اختيارنا من فئة 8B للبرمجة. 
+- لا يزال مستخدمًا كثيرًا. 86% MMLU، 88.4% HumanEval، اتباع جيد للتعليمات بالإنجليزية، 43 GB RAM (Q4_K_M).
+- يغطي العرض التقديمي أدناه: مقارنة معايير Qwen3.8-27B مقابل Llama 4 Scout مقابل Mistral (SWE-bench، وقائع VRAM في MoE)، وأي نموذج يفوز حسب المهمة (الاختيار الشامل في 24 GB، البرمجة، متعدد اللغات، السياق الطويل، كفاءة RAM)، ومقارنة حسب الحجم تشمل مستوى MoE، وDevstral للبرمجة بالوكلاء، وCodestral لـ ID
+- Qwen3.8-27B vs Llama 4 vs Mistral 2026: Qwen para programar
+- O Qwen3.8-27B é a nossa escolha versátil para hardware de consumo: 61,7 no SWE-bench Pro (segundo a Qwen), cabe em 24 GB a Q4. O Llama 4 Scout 17B (MoE, contexto de 10M, multimodal) é a opção para contexto longo/multimodal, mas requer ~67 GB de VRAM a Q4; o Mistral Small 3.1 24B oferece boa relação 
+- Qwen3.8-27B, nossa opção para programar: 61,7 SWE-bench Pro, cabe em 24 GB. Llama 4 Scout: contexto 10M, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU em 15 GB.
+- **Nesta comparação, o Qwen3.8-27B é o mais versátil em hardware de consumo: 61,7 SWE-bench Pro (segundo a Qwen), cabe em 24 GB a Q4. O Llama 4 Scout traz contexto de 10M e multimodalidade, mas exige ~67 GB de VRAM; o Mistral Small 3.1 24B cabe em 15 GB.**
+- O Qwen3.8-27B é a nossa escolha versátil para hardware de consumo (61,7 SWE-bench Pro, cabe em 24 GB a Q4). O Llama 4 Scout é a opção para contexto longo/multimodal (17B ativo, contexto 10M) mas requer ~67 GB de VRAM a Q4. O Llama 3.3 70B continua forte para raciocínio em inglês. O Mistral Small 3.1
+- Qwen3.8-27B — a nossa escolha versátil para hardware de consumo, nossa opção densa para programar (61,7 SWE-bench Pro), cabe em 24 GB a Q4
+- Llama 4 Scout 17B (MoE) — opção para contexto longo (10M tokens) e multimodal, ~67 GB de VRAM a Q4
+- Mistral Small 3.1 24B — boa relação qualidade-RAM (15 GB), 80,6% MMLU
+- Qwen3.8-27B é nossa opção para programar em hardware de consumidor (61,7 SWE-bench Pro, cabe em 24 GB no Q4); Llama 4 Scout lidera em contexto longo e multimodal (10M de contexto, MoE, ~67 GB no Q4).
+- **Qwen3.8-27B é a nossa escolha versátil para hardware de consumo**: 61,7 SWE-bench Pro (segundo a Qwen), cabe em 24 GB a Q4.
+- **Llama 4 Scout 17B (MoE)**: nossa opção para contexto longo (10M tokens) e multimodal — mas requer ~67 GB de VRAM a Q4, não cabe em uma GPU de consumo de 24 GB com quantizações normais.
+- **Mistral Small 3.1 24B**: boa qualidade por GB de RAM (15 GB), 80,6% MMLU — ideal para hardware com pouca memória.
+- 📌 Procurando a comparação anterior? Vá para os benchmarks legados de Mistral 24B vs Qwen2.5 14B vs Llama 3.1 8B mais abaixo.
+- Scout (17B ativos/109B MoE, 16 especialistas, contexto de 10M, multimodal, ~67 GB de VRAM em Q4), Maverick (17B ativos/400B MoE); legado: 3.3 70B
+- Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (agêntico), Codestral 22B (FIM/IDE)
+- Comparação de benchmarks: o Qwen3.8-27B (61,7 SWE-bench Pro, segundo a Qwen) é nossa opção para programar entre os modelos densos e cabe em 24 GB a Q4. O SWE-bench (programação real em vários arquivos) é hoje mais relevante que o HumanEval para avaliar modelos de código. O Llama 4 Scout usa uma arqu
+- **O Qwen3 (abril de 2025) e o Qwen3.8-27B (agosto de 2026), da Alibaba, são nossas opções para programar.** A Qwen informa 61,7 no SWE-bench Pro e 89,2% no GPQA Diamond para o Qwen3.8-27B — o resultado mais sólido entre os modelos densos para código comparados aqui — e, ao contrário do Qwen 3.6 27B 
+- **Pontos fortes**: [programação](/pt/local-llms/best-local-llms-for-coding) (Python, JavaScript, SQL, com resultados SWE-bench publicados), raciocínio matemático, suporte nativo a 119 idiomas, modo JSON, chamada de funções, até 128K de contexto nos modelos densos de 8B ou mais.
+- Suporte multilíngue do Qwen3: 119 idiomas nativos (chinês, japonês, coreano, árabe, alemão, francês e mais), enquanto Llama 3.x e Mistral são LLMs locais com foco em inglês.
+- **O Llama 4 (abril de 2025) trouxe a arquitetura MoE para a família Llama.** O Scout (17B ativos / 109B total, 16 especialistas, multimodal) oferece uma janela de contexto de 10M tokens — a maior entre os modelos comparados localmente — mas precisa de ~67 GB de VRAM a Q4 e não cabe em uma GPU de con
+- **Pontos fortes**: janela de contexto de 10M (Scout), entrada multimodal, bom seguimento de instruções em inglês, um suporte de ecossistema muito amplo entre as famílias abertas, Llama 3.3 70B ainda muito ajustado (fine-tuned).
+- **Pontos fracos**: a alta demanda de VRAM (~67 GB a Q4) deixa o Scout fora do alcance de uma única GPU de consumo de 24 GB com quantizações normais; sem suporte multilíngue nativo (o Qwen3 declara muito mais idiomas não ingleses); benchmarks do Llama 4 Scout ainda surgindo. O Llama 3.3 70B e o Llama
+- **A Mistral AI produz modelos eficientes em parâmetros e agora oferece variantes especializadas.** O Mistral Small 3.1, com 24B, entrega 80,6% no MMLU e 69,3% no MATH (Mistral; a Meta informa 86% e 77% para o Llama 3.3 70B) com cerca de 15 GB de RAM — uma boa relação qualidade/RAM. O Devstral Small 
+- **Pontos fortes**: boa relação qualidade/RAM (Small 3.1), Devstral para programação agêntica, Codestral para IDE/FIM, boa chamada de funções e uso de ferramentas, licença Apache 2.0 limpa nos modelos principais, origem europeia (França).
+- **Pontos fracos**: o Mistral 7B v0.3 é hoje superado em benchmarks pelo Qwen3 8B e pelo Llama 3.1 8B; menos opções de tamanho no topo do que Qwen ou Llama (embora a especialização compense em parte).
+- Eficiência do Mistral Small 3.1: 15 GB de RAM em Q4_K_M, contra cerca de 43 GB do Llama 3.3 70B — boa qualidade por GB de RAM. Além disso: Devstral (agêntico) e Codestral (autocompletar em IDE).
+- Para tarefas pesadas em raciocínio (matemática, lógica, revisão de código): o DeepSeek-R1 (licença MIT, destilados de 7B-32B) também merece um teste. Considere-o junto com elas em fluxos analíticos. (A DeepSeek lançou depois o DeepSeek-V4 — Flash/Pro — como geração mais nova de pesos abertos; R1/V3 
+- 61,7 SWE-bench Pro — dado da Qwen; nossa opção para programar
+- 119 idiomas nativos; Llama e Mistral focam em inglês
+- 80,6% MMLU (Mistral) com cerca de 15 GB
+- Janela de 10M tokens — a maior desta comparação
+- Bem documentado e com amplo apoio da comunidade
+- Matriz de vencedores por tarefa: o Qwen3.8-27B vence em programação densa (61,7 SWE-bench Pro); o Devstral vence em agêntico; o Codestral vence em autocompletar de IDE; o Llama 4 Scout é a opção para contexto longo; o Mistral Small 3.1 oferece boa qualidade por GB.
+- **Classe 3B-4B**: Qwen3 4B e Phi-4 Mini 3.8B costumam ser vistos como mais fortes que o Llama 3.2 3B em programação e matemática; o Llama 3.2 3B é uma escolha comum para uso geral em inglês. Compare as fichas.
+- **Classe 7B-8B**: Qwen3 8B (~5 GB) e Llama 3.1 8B (~5,5 GB) costumam ser vistos como mais fortes que o Mistral 7B v0.3. O Qwen3 8B lidera em [programação](/pt/local-llms/best-local-llms-for-coding); o Llama 3.1 8B lidera em seguimento de instruções em inglês.
+- **Classe 14B-24B**: Qwen3 14B e Mistral Small 3.1 24B são as principais opções. O Mistral Small 3.1 é o modelo maior e exige mais RAM; compare os dois nas suas tarefas. O Devstral Small 2 é a nossa escolha para quem faz programação agêntica nessa faixa.
+- **Classe MoE**: Llama 4 Scout (17B ativos / 109B total, 16 especialistas) e Qwen3.6-35B-A3B (3B ativos / 35B total) usam Mixture-of-Experts — só uma fração dos parâmetros é ativada por token. O Scout precisa de ~67 GB de VRAM a Q4 (cabe em uma GPU de 24 GB só a 1,78 bit, ~20 tok/s, Unsloth), então é
+- Cinco classes de LLM local: 3-4B (Llama 3.2 3B, ~2 GB), 7-8B (Qwen3 8B, ~5 GB), MoE de contexto longo (Llama 4 Scout, ~67 GB a Q4), 14-24B (Mistral Small 3.1, ~15 GB), 70B (Llama 3.3 70B, ~43 GB a Q4) — todas executáveis via Ollama.
+- Mistral Small 24B vs Qwen2.5 14B vs Llama 3.1 8B: referência de benchmarks legados
+- Muitos desenvolvedores ainda usam a geração anterior: Mistral Small 24B (2024), Qwen2.5 14B (2024) e Llama 3.1 8B (2024). Esses modelos continuam disponíveis no Ollama e muito usados em produção. Esta seção os compara diretamente para equipes que ainda não migraram e explica quando vale atualizar pa
+- Boa qualidade por RAM (faixa legada)
+- **O Mistral Small 24B** é o maior dos três (24B, cerca de 14 GB a Q4). Serve a máquinas de 16 GB ou mais em que a qualidade importa mais que a folga.
+- **O Qwen2.5 14B** registra 83,5% no HumanEval e 80,0% no MATH (Qwen) com cerca de 9 GB. Serve a quem desenvolve com 12–16 GB e prioriza geração de código.
+- **O Llama 3.1 8B** tem um suporte de ecossistema muito amplo — muitos fine-tunes, tutoriais e ajuda da comunidade. Ideal para iniciantes ou equipes que precisam de muitos recursos da comunidade.
+- **Quando migrar do Qwen2.5 14B para o Qwen3.8-27B**: se precisar de mais capacidade em programação agêntica (a Qwen informa 61,7 no SWE-bench Pro para o Qwen3.8-27B) e tiver uma placa de 24 GB ou um Mac de 32 GB.
+- **Quando migrar do Llama 3.1 8B para o Llama 4 Scout**: só se tiver ~67 GB+ de VRAM a Q4 (o MoE de 16 especialistas ativa 17B/109B parâmetros, mas precisa de ~67 GB a Q4; cabe em uma GPU de 24 GB só a 1,78 bit, ~20 tok/s, Unsloth) e precisar do contexto de 10M tokens (contra 128K do Llama 3.3) ou da
+- **Fique nos modelos legados se**: seus fine-tunes são baseados no Llama 3.1 8B ou no Qwen2.5 (custo de migração > benefício), a estabilidade em produção importa mais que benchmarks, ou sua carga de trabalho não exige as novas capacidades (chat geral, resumo, perguntas e respostas básicas).
+- • **Tem 8 GB de RAM, faz chat geral**: fique no Llama 3.1 8B ou no Mistral 7B v0.3.
+- • **Tem 12-16 GB de RAM, faz programação**: fique no Qwen2.5 14B ou experimente o Devstral Small 2 (15 GB); o Qwen3.8-27B exige uma placa de 24 GB.
+- • **Tem 24 GB de VRAM**: use o Qwen3.8-27B para uma opção versátil em hardware de consumo. Reserve o Llama 4 Scout (MoE, contexto de 10M, ~67 GB a Q4) para estações com várias GPUs que precisem de contexto longo ou entrada multimodal.
+- **Japão e METI**: as diretrizes de governança de IA do METI para empresas incentivam documentar a origem e o desempenho dos modelos em implantações corporativas; Qwen3, Llama 3.x/4 e Mistral publicam model cards ou relatórios técnicos que você pode citar. Implantar em infraestrutura privada mantém o
+- **China e CAC**: as Medidas Provisórias de 2023 para serviços de IA generativa, administradas pela Cyberspace Administration of China (CAC), tratam principalmente de serviços oferecidos ao público na China; se uma implantação específica é coberta depende de como ela é oferecida — confirme com assess
+- Ler errado a VRAM de modelos MoE. O Llama 4 Scout tem 109B de parâmetros totais mas só 17B ativos por token — ainda assim, a Q4 precisa de ~67 GB de VRAM (todos os especialistas ficam residentes), e não dos ~15 GB de um modelo denso de 17B. Não cabe em uma GPU de consumo de 24 GB com quantizações no
+- Deixar de lado o Mistral Small 3.1: muitos usuários o descartam por achar que exige 30+ GB de RAM. O download padrão no Ollama tem cerca de 15 GB, portanto cabe em uma GPU de 24 GB.
+- Preciso de uma RTX 5090 para rodar esses modelos?
+- Não para as opções de consumo. Uma RTX 5070 (12 GB) roda modelos de 7B com folga. Uma GPU de 24 GB roda o Qwen3.8-27B a Q4. O Llama 4 Scout precisa de cerca de 67 GB a Q4, ou seja, várias GPUs ou uma estação de trabalho. A RTX 5090 é exagero, a menos que você rode modelos densos de 70B ou mais.
+- Qual quantização devo usar?
+- Comece com Q4_K_M (4 bits), um bom equilíbrio entre qualidade e velocidade. Use Q5_K_M se tiver folga de VRAM e precisar de mais qualidade, e Q3_K_S em dispositivos limitados.
+- Nossa escolha versátil em hardware de consumo: Qwen3.8-27B (61,7 SWE-bench Pro, cabe em 24 GB a Q4). Para programação e multilíngue: Qwen3.8-27B ou Qwen3 8B. Para contexto longo (10M tokens) ou multimodal: Llama 4 Scout (requer ~67 GB de VRAM a Q4). Para máxima qualidade por GB de RAM: Mistral Small
+- O Llama 4 Scout usa uma arquitetura Mixture-of-Experts (MoE) de 16 especialistas — 17B parâmetros ativos por token de um total de 109B, e é multimodal. Todos os especialistas devem residir na memória, então a Q4 requer ~67 GB de VRAM (não os ~15 GB de um modelo denso de 17B). Sua atração é a janela 
+- Migre para o Qwen3.8-27B (61,7 no SWE-bench Pro, segundo a Qwen) se tiver uma GPU de 24 GB ou um Mac de 32 GB; é o nossa opção densa para código nesta comparação. O Qwen3.8 hoje só existe no Ollama como modelo de 27B (18 GB), então Qwen3 8B e 14B continuam sendo as escolhas Qwen certas para máquinas
+- Existe um Qwen 4 27B ou outro modelo mais novo que os comparados aqui?
+- O Ollama não lista uma versão de 27B do Qwen4. A Qwen lançou o [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) em dezembro de 2026 (Apache 2.0, 35B parâmetros no total e 3B ativos, contexto de 1M); o download padrão no [Ollama](https://ollama.com/library/qwen4) tem cerca de 36–37 GB, entã
+- Sim, todos podem executar modelos de 7B-8B a quantização Q4 com 8 GB. O Qwen3 8B usa ~5 GB, o Llama 3.1 8B usa ~5,5 GB, o Mistral 7B usa ~4,5 GB a Q4_K_M. O Llama 4 Scout (MoE) NÃO cabe em 8 GB — requer ~67 GB de VRAM a Q4.
+- Qwen3 8B para o nível de 8 GB. Qwen3.8-27B (61,7 SWE-bench Pro) como nossa opção densa para programar. Devstral Small 2 para fluxos de trabalho agentivos em múltiplos arquivos. Codestral 22B para autocompletar em IDE (FIM).
+- Qual modelo devo usar com 16 GB de RAM?
+- Mistral Small 3.1 24B a Q4_K_M (15 GB) — nossa escolha de qualidade com 16 GB de RAM (80,6% MMLU). Alternativa: Qwen3 14B a Q4_K_M (9 GB) para programar com folga. O Qwen3.8-27B precisa de cerca de 24 GB e não cabe em 16 GB.
+- Mistral Small 4, Medium 3.5 ou Large 4 contra Qwen3.8-27B: qual roda localmente?
+- Em uma única GPU de 24 GB, o Qwen3.8-27B é a escolha prática. O [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) é um modelo de mistura de especialistas com 119B parâmetros no total e 6,5B ativos (Apache 2.0, contexto de 256K). O [Mistral Medium 3.5](https://huggingface.
+- Llama, Mistral ou Qwen para uso corporativo e multilíngue: qual é melhor?
+- Nenhuma família vence em toda empresa; licença, idiomas e hardware decidem. O Qwen3 cobre 119 idiomas e dialetos, e os modelos densos usam Apache 2.0. O Mistral Small 3.1 usa Apache 2.0, lista cerca de duas dúzias de idiomas e cabe em uma GPU de 24 GB. O Llama 3.3 lista 8 idiomas sob a licença comun
+- Mistral Small 24B, Qwen2.5 14B e Llama 3.1 8B: como vão em tool calling e raciocínio?
+- Os três suportam tool calling no Ollama. Os downloads têm cerca de 14 GB (Mistral Small 24B), 9 GB (Qwen2.5 14B) e 4,9 GB (Llama 3.1 8B). A Qwen informa 80,0% em MATH e 83,5% em HumanEval para o Qwen2.5-14B-Instruct; a Meta informa 51,9% em MATH, 72,6% em HumanEval, 82,6% em API-Bank e 76,1% em BFCL
+- Qual LLM local oferece suporte a mais idiomas?
+- Entre essas famílias, o Qwen3 declara a maior cobertura, com 119 idiomas e dialetos. O Llama 3.3 lista 8, o Llama 4 lista 12 e o Mistral Small 3.1 cerca de duas dúzias.
+- Qual LLM local é eficiente com pouca VRAM?
+- O Mistral Small 3.1 24B precisa de cerca de 15 GB e a Mistral declara 80,6% no MMLU. Com menos memória, veja o Qwen3 8B (cerca de 5 GB) ou o Llama 3.2 3B (cerca de 2 GB).
+- O Qwen pode substituir modelos na nuvem para programação?
+- Para muitas tarefas rotineiras em Python, JavaScript ou SQL pode ser suficiente; a Qwen declara 61,7 no SWE-bench Pro para o Qwen3.8-27B. Em refatorações complexas de vários arquivos, os modelos de fronteira na nuvem costumam manter vantagem, então teste com suas tarefas.
+- Ainda vale a pena usar o Mistral 7B?
+- Ele continua utilizável em sistemas com pouca memória, com cerca de 4,5 GB em Q4. O Qwen3 8B e o Llama 3.1 8B costumam ser vistos como mais fortes com tamanho parecido.
+- Quais são as restrições da licença do Llama?
+- A Llama Community License permite uso comercial gratuito abaixo de 700 milhões de usuários ativos por mês; acima disso é preciso outra licença da Meta. A licença do Llama 4 também restringe os modelos multimodais para usuários e empresas da UE. Confira o texto atual antes de implantar.
+- Posso rodar esses modelos totalmente offline?
+- Sim, para inferência. Depois do download, Qwen, Llama e Mistral rodam no Ollama ou no LM Studio sem internet e sem chave de API. Verifique as configurações de telemetria e atualização da ferramenta se tiver requisitos rígidos.
+- Qual família é mais fácil para começar?
+- O Llama 3.2 3B é um primeiro modelo comum: tem cerca de 2 GB, muitos tutoriais para iniciantes e inicia com ollama run llama3.2:3b.
+- Quais modelos oferecem tool calling?
+- As três famílias oferecem tool calling no Ollama. A Mistral descreve o Mistral Small 3.1 como preparado para chamadas de função; teste a confiabilidade com seus próprios esquemas.
+- Qual modelo GGUF de chat devo baixar?
+- Depende da memória. Com cerca de 8 GB use Qwen3 8B ou Llama 3.2 3B em Q4_K_M, com 16 GB o Qwen3 14B (cerca de 9 GB) e com uma GPU de 24 GB o Mistral Small 3.1 (cerca de 15 GB) ou o Qwen3.8-27B (cerca de 18 GB).
+- O que significa MoE no Llama 4 Scout?
+- Mixture-of-Experts significa que só parte dos parâmetros é ativada a cada token: 17B de 109B no Scout. Mesmo assim todos os especialistas precisam estar na memória, por isso o Scout precisa de cerca de 67 GB em Q4.
+- Qual é a diferença entre SWE-bench e HumanEval?
+- O HumanEval tem 164 problemas de Python de uma única função. O SWE-bench usa issues reais do GitHub que muitas vezes exigem mudanças em vários arquivos. SWE-bench Pro e Verified são variantes diferentes e não devem ser comparadas diretamente.
+- Qual modelo cabe em 12 GB de VRAM?
+- O Qwen3 14B (cerca de 9 GB) cabe. O Mistral Small 3.1 (cerca de 15 GB) não cabe por inteiro e o Llama 4 Scout precisa de cerca de 67 GB.
+- [Meta AI. (2025). Llama 4 Model Card.](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) -- Benchmarks e arquitetura oficiais do Llama 4 Scout/Maverick MoE, contexto de 10M.
+- [Mistral AI. (2025). Codestral.](https://ollama.com/library/codestral) -- Modelo de programação otimizado para FIM no autocompletar de IDE.
+- [Meta AI. (2024). Llama 3.3 Model Card.](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Dados oficiais de benchmark do Llama 3.3 70B (legado, ainda muito usado).
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- Anote sua VRAM disponível: 5 GB (modelos 8B), 24 GB (gpt-oss:20b / nível intermediário), 24 GB (Qwen3.8-27B a Q4), 40+ GB (70B+), ou ~67 GB+ (Llama 4 Scout a Q4).
+- Qwen3.8-27B declara 61,7 no SWE-bench Pro (Qwen) e é a nossa escolha versátil para 24 GB, Llama 4 Scout é a opção em contexto (10M tokens) mas precisa de ~67 GB a Q4, Mistral foca na qualidade por GB (Small 3.1 a 15 GB).
+- Qwen3 para programação/multilíngue e uso geral, Llama 4 Scout para contexto longo/multimodal (precisa de ~67 GB), Llama 3.3 para raciocínio em inglês, Mistral Small 3.1 para RAM limitada, Devstral para programação agentiva, Codestral para IDE.
+- Use o Ollama: `ollama run qwen3:8b`, `ollama run llama4:scout`, `ollama run mistral-small3.1`, ou `ollama run devstral-small-2` para baixar e executar.
+- Nossa opção densa para programação. 61,7 SWE-bench Pro (multi-arquivo do mundo real), visão-linguagem nativa, 119 idiomas nativos, 24 GB de RAM (Q4_K_M).
+- Nossa opção para contexto longo e multimodal. 17B ativos / 109B total, 16 especialistas, contexto de 10M tokens, multimodal, ~67 GB de VRAM a Q4 (cabe em 24 GB apenas a 1,78-bit).
+- Boa qualidade por GB de RAM. 80,6% MMLU, cerca de 15 GB de RAM (Q4_K_M).
+- Nossa opção para fluxos de trabalho de programação agentiva. Feito especificamente para edição multi-arquivo, chamadas de ferramentas, ciclos de depuração, 16 GB de RAM.
+- Nossa opção para autocompletar em IDE (FIM). Otimizado para fill-in-the-middle em extensões do Continue.dev, Cursor, VSCode, 15 GB de RAM.
+- Nossa opção 8B para programação, multilíngue, 5 GB de RAM (Q4_K_M).
+- Ainda muito utilizado. 86% MMLU, 88.4% HumanEval, bom seguimento de instruções em inglês, 43 GB de RAM (Q4_K_M).
+- Qwen3.8-27B: 61,7 SWE-bench Pro, nossa escolha para 24 GB. Llama 4 Scout: MoE, contexto 10M, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU. Comparação completa com benchmarks.
+- A apresentação abaixo cobre: comparação de benchmarks Qwen3.8-27B vs Llama 4 Scout vs Mistral (SWE-bench, realidades de VRAM em MoE), qual modelo vence por tarefa (escolha versátil em 24 GB, programação, multilíngue, contexto longo, eficiência de RAM) e comandos de início rápido com Ollama. Baixe o 
+- Qwen3.8-27B vs Llama 4 vs Mistral 2026: unsere Coding-Wahl: Qwen
+- Qwen3.8-27B ist in diesem Vergleich der stärkste Allrounder auf Consumer-Hardware: 61,7 SWE-bench Pro (laut Qwen), passt bei Q4 in 24 GB. Llama 4 Scout 17B (MoE, 10M Kontext, multimodal) ist die Wahl für langen Kontext und Multimodalität, braucht aber ~67 GB VRAM bei Q4; Mistral Small 3.1 24B bietet
+- Qwen3.8-27B, unsere Coding-Wahl: 61,7 SWE-bench Pro, läuft auf 24 GB. Llama 4 Scout: 10M-Kontext, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU auf 15 GB.
+- **In diesem Vergleich ist Qwen3.8-27B der stärkste Allrounder auf Consumer-Hardware: 61,7 SWE-bench Pro (Qwen-Angabe), passt bei Q4 in 24 GB. Llama 4 Scout bietet 10M Kontext und Multimodalität, braucht aber ~67 GB VRAM; Mistral Small 3.1 24B passt in 15 GB.**
+- Qwen3.8-27B ist unsere Coding-Wahl für Consumer-Hardware (61,7 SWE-bench Pro, passt in 24 GB bei Q4); Llama 4 Scout führt bei langem Kontext und Multimodal (10M Kontext, MoE, ~67 GB bei Q4).
+- **Effizienz (Qualität pro GB RAM)**: Mistral Small 3.1 24B meldet 80,6 % MMLU (Mistral) und benötigt rund 15 GB RAM.
+- **Sprachen jenseits von Englisch**: Qwen3 unterstützt nativ 119 Sprachen; Llama und Mistral sind primär englischoptimiert.
+- **Anfänger auf 8 GB RAM**: Llama 3.2 3B oder Mistral 7B sind gut dokumentierte Optionen mit breiter Community.
+- **Legacy-Modelle noch relevant**: Mistral Small 24B, Qwen2.5 14B und Llama 3.1 8B sind noch weit verbreitet. Die häufigen Fragen unten vergleichen die drei bei Tool Calling und Reasoning.
+- 📌 Suchen Sie den älteren Vergleich? Mistral Small 24B vs Qwen2.5 14B vs Llama 3.1 8B finden Sie unten in den häufigen Fragen.
+- 0.6B, 1.7B, 4B, 8B, 14B, 30B-A3B, 32B, 235B-A22B, Qwen3.8-27B
+- 1B, 3B, 8B, 70B, Llama 4 Scout, Maverick
+- 7B, Small 3.1 (24B), Small 4 (119B), Large 4
+- Qwen3: Stark bei Coding, Mathematik und nicht-englischen Sprachen
+- **Qwen3 von Alibaba gehört bei Coding-Benchmarks zu den stärksten Modellfamilien.** Alibaba meldet für Qwen3.8-27B 61,7 SWE-bench Pro (Herstellerangabe, nicht von PromptQuorum gemessen).
+- **Stärken**: Coding (Python, JavaScript, SQL), mathematisches Reasoning, 119-Sprachen-Unterstützung, JSON-Modus, Function Calling, [bis zu 128K Kontext](/local-llms/local-llm-hardware-guide) bei den dichten Modellen ab 8B.
+- Qwen3 Mehrsprachigkeits-Vergleich: 119 native Sprachen (Chinesisch, Japanisch, Koreanisch, Arabisch, Deutsch, Französisch + weitere) vs. Llama 3.x und Mistral als englischzentrierte lokale LLMs.
+- Llama 3.x: Allgemeine englische Aufgaben und breite Ökosystem-Unterstützung
+- **Metas Llama 3.x Familie ist sehr breit unterstützt.** Für Llama gibt es viele Tools, Fine-Tunes, Quantisierungen und Community-Leitfäden. Für Llama 3.3 70B meldet Meta rund 86 % MMLU (Herstellerangabe).
+- **Stärken**: Sehr breite Ökosystem-Unterstützung (die gängigen lokalen LLM-Tools unterstützen Llama), starke Instruktions-Befolgung, 128K Kontextfenster auf 3.1/3.2/3.3-Varianten, Community-getestete Zuverlässigkeit.
+- **Schwächen**: Keine native mehrsprachige Unterstützung jenseits grundlegender Funktionalität; für Coding und Mathematik werden bei ähnlicher Größe oft Qwen3 4B oder Phi-4 Mini gewählt; vergleichen Sie die Modellkarten.
+- Mistral: Effizienz und kleine Modelle
+- **Mistral AI produziert parameter-effiziente Modelle.** Mistral Small 3.1 bei 24B meldet 80,6 % MMLU und 69,3 % MATH (Mistral; Meta nennt 86 % und 77 % für Llama 3.3 70B) bei rund 15 GB RAM -- ein starkes Verhältnis von Qualität zu RAM.
+- **Stärken**: starkes Verhältnis von Qualität zu RAM (Small 3.1), starke Function Calling und Tool-Nutzung, Apache-2.0-Lizenz bei mehreren Modellen (Lizenz je Modell vor dem kommerziellen Einsatz prüfen), europäische Herkunft (Frankreich).
+- **Schwächen**: Mistral 7B v0.3 gilt inzwischen als schwächer als Qwen3 8B und Llama 3.1 8B; weniger Größenoptionen als Qwen oder Llama.
+- Mistral Small 3.1 Effizienz: 15 GB RAM bei Q4_K_M gegenüber rund 43 GB bei Llama 3.3 70B -- gute Qualität pro GB RAM.
+- Tool Calling (Funktionsaufrufe) ermöglicht es einem Modell, externe APIs und Tools in agentic Workflows aufzurufen. Alle drei Familien unterstützen dies nativ.
+- Für Reasoning-intensive Tasks (Mathe, Logik, Code-Review): Auch DeepSeek-R1 (MIT-Lizenz, Distillate mit 7B-32B) ist einen Test wert. (DeepSeek hat inzwischen DeepSeek-V4 — Flash/Pro — als neuere offene Generation veröffentlicht; R1/V3 bleiben weiterhin lokal nutzbar.)
+- Qwen3.8-27B: 61,7 SWE-bench Pro (Qwen-Angabe), unsere Coding-Wahl
+- Starkes englisches Instruction-Following; Llama 3.3 70B gibt ~86% MMLU an (Richtwert; Modellkarte prüfen)
+- 119 native Sprachen; Llama und Mistral sind englisch-primär
+- 80,6 % MMLU (Mistral) bei rund 15 GB
+- Gut dokumentiert, breite Community-Unterstützung
+- Aufgaben-Gewinner-Tabelle: Unsere Wahl: Qwen3 für Coding und mehrsprachige Aufgaben, Mistral Small 3.1 für Qualität pro GB RAM.
+- **3B-4B Klasse**: Qwen3 4B und [Phi-4 Mini 3.8B](/local-llms/best-beginner-local-llm-models) gelten beim Coding und bei Mathematik als stärker als Llama 3.2 3B, das oft für allgemeine englische Nutzung gewählt wird; vergleichen Sie die Modellkarten.
+- **7B-8B Klasse**: Qwen3 8B und Llama 3.1 8B gelten beide als stärker als Mistral 7B v0.3. Qwen3 8B führt beim Coding; Llama 3.1 8B führt bei englischer Instruktions-Befolgung.
+- **14B-24B Klasse**: Qwen3 14B und Mistral Small 3.1 24B sind die Hauptoptionen. Mistral Small 3.1 ist das größere Modell und braucht mehr RAM; Qwen3 14B kommt für Coding und Mehrsprachigkeit mit weniger RAM aus. Testen Sie beide mit eigenen Aufgaben.
+- **70B Klasse**: Llama 3.3 70B ist ein bekanntes lokal lauffähiges dichte Modell dieser Größe und eine gute Wahl für englisch-fokussierte allgemeine Aufgaben. Für Coding und Mehrsprachigkeit vergleichen Sie zuerst Qwen3 32B oder Qwen3.8-27B, die deutlich weniger RAM benötigen.
+- Vier lokale LLM-Größenklassen: 3-4B (Llama 3.2 3B, ~2 GB RAM), 7-8B (Qwen3 8B, ~4,7 GB), 14-24B (Mistral Small 3.1, ~15 GB), 70B (Llama 3.3 70B, ~43 GB bei Q4) -- alle via Ollama.
+- **Llama 3 Model Card** (Meta AI, 2024) -- [huggingface.co/meta-llama](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Llama 3.3 70B Spezifikationen, Evaluierungsergebnisse und Lizenzbedingungen.
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.3 70B model card](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Ollama. devstral-small-2](https://ollama.com/library/devstral-small-2)
+- **Japan (METI)**: Die KI-Governance-Leitlinien des METI für Unternehmen empfehlen, Modellherkunft und Leistung bei Unternehmenseinsätzen zu dokumentieren; Qwen3, Llama 3.x/4 und Mistral veröffentlichen alle Model Cards oder technische Berichte, die Sie dafür heranziehen können. Der Betrieb auf priva
+- **China (CAC)**: Die 2023 erlassenen Interim Measures für generative KI-Dienste, die von der Cyberspace Administration of China (CAC) umgesetzt werden, betreffen vor allem Dienste, die der Öffentlichkeit in China angeboten werden; ob ein konkreter Einsatz darunter fällt, hängt von der Art des Angebo
+- Qwen3-Modelle gelten als stark beim Coding; Qwen3.8-27B meldet 61,7 SWE-bench Pro (Qwen-Angabe). Für den Vergleich mit Llama und Mistral prüfen Sie bitte die Modellkarten der Größe, die Sie betreiben (Qwen3 8B, 14B, 32B). In der 7B-8B-Klasse gelten Qwen3 8B und Llama 3.1 8B beide als deutlich stärke
+- Qwen3 unterstützt nativ 119 Sprachen, darunter Arabisch, Japanisch, Koreanisch, Chinesisch und alle wichtigen europäischen Sprachen. Llama 3.3 listet 8 Sprachen, Llama 4 listet 12. Mistral-Modelle konzentrieren sich primär auf Englisch und große europäische Sprachen.
+- Mit 8 GB RAM verwenden Sie Llama 3.2 3B (Q4, ~2 GB) für allgemeine Aufgaben oder Qwen3 8B (Q4, ~4,7 GB) für Coding. Installieren Sie mit: ollama pull llama3.2:3b oder ollama pull qwen3:8b.
+- Mistral Small 3.1 24B gilt als sehr effizient: Es benötigt nur 15 GB RAM und erreicht laut Mistral 80,6 % MMLU.
+- Lohnt sich Mistral 7B 2026 noch?
+- Für Systeme mit nur 4-5 GB VRAM bleibt Mistral 7B v0.3 eine brauchbare Option. Qwen3 8B und Llama 3.1 8B gelten jedoch als deutlich stärker bei ähnlichem Speicherbedarf. Der Vorteil von Mistral 7B ist seine lange etablierte Community-Unterstützung und Tool-Integration.
+- Llama 3.2 3B hat eine große Community und viele Anfänger-Tutorials. Führen Sie es aus mit ollama run llama3.2:3b (erfordert 8 GB RAM, keine GPU erforderlich). Gängige Local-LLM-Tools (Ollama, LM Studio, OpenWebUI) unterstützen Llama-Modelle standardmäßig.
+- Wie vergleichen sich Mistral Small 24B, Qwen2.5 14B und Llama 3.1 8B bei Tool Calling und Reasoning?
+- Alle drei unterstützen Tool Calling in Ollama. Die Downloads sind rund 14 GB (Mistral Small 24B), 9 GB (Qwen2.5 14B) und 4,9 GB (Llama 3.1 8B) groß. Qwen meldet für Qwen2.5-14B-Instruct 80,0 % MATH und 83,5 % HumanEval; Meta meldet für Llama 3.1 8B Instruct 51,9 % MATH, 72,6 % HumanEval sowie 82,6 %
+- Alle drei Familien unterstützen Tool Calling (Function Calling) nativ. Mistral beschreibt Mistral Small 3.1 als auf Function Calling ausgelegt; testen Sie die Zuverlässigkeit mit Ihren eigenen Tool-Schemas. Qwen3 und Llama 3.3 70B unterstützen Tool Calling nativ.
+- Bei 7B: Llama 3.2 3B-instruct-Q4_K_M oder Qwen3-8B-instruct-Q4_K_M. Bei 14B: Qwen3-14B-instruct-Q4_K_M (9 GB). Bei 24B: Mistral-Small-3.1-24B-instruct-Q4_K_M (15 GB). Für eine einzelne GPU: Qwen3-32B-instruct-Q4_K_M (20 GB). Aktuelle Benchmarks finden Sie auf den Modellkarten.
+- Qwen-Modelle gelten als stark beim mathematischen und logischen Reasoning, Llama 3.x beim englischen Instruction-Following; die veröffentlichten Werte unterscheiden sich je nach Modellgröße und Benchmark-Version, vergleichen Sie die Modellkarten (z. B. Qwen3 32B oder Qwen3.8-27B gegenüber Llama 3.3 
+- Gibt es ein Qwen 4 27B oder ein anderes neueres Modell als die hier verglichenen?
+- Ollama führt keine 27B-Version von Qwen4. Qwen hat [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) im Dezember 2026 veröffentlicht (Apache 2.0, 35B Parameter insgesamt und 3B aktiv, 1M Kontext); der Standard-Download bei [Ollama](https://ollama.com/library/qwen4) ist rund 36–37 GB groß un
+- Mistral Small 4, Medium 3.5 oder Large 4 gegen Qwen3.8-27B: Was läuft lokal?
+- Auf einer einzelnen GPU mit 24 GB ist Qwen3.8-27B die praktikable Wahl. [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) ist ein Mixture-of-Experts-Modell mit 119B Parametern insgesamt und 6,5B aktiven (Apache 2.0, 256K Kontext). [Mistral Medium 3.5](https://huggingface.
+- Llama, Mistral oder Qwen für Unternehmen und mehrsprachige Aufgaben: Was ist am besten?
+- Keine Familie gewinnt in jedem Unternehmen; Lizenz, Sprachen und Hardware entscheiden. Qwen3 deckt 119 Sprachen und Dialekte ab, die dichten Modelle stehen unter Apache 2.0. Mistral Small 3.1 steht unter Apache 2.0, nennt rund zwei Dutzend Sprachen und passt in eine 24-GB-GPU. Llama 3.3 nennt 8 Spra
+- Was ist Llama 4 Scout und wie unterscheidet es sich von Llama 3.3?
+- Llama 4 Scout ist ein Mixture-of-Experts-Modell mit 17B aktiven von 109B Parametern, multimodal und mit 10M Token Kontext. Es braucht bei Q4 rund 67 GB VRAM. Llama 3.3 70B ist ein dichtes Textmodell mit rund 43 GB.
+- Soll ich bei Qwen3 bleiben oder auf Qwen3.8 wechseln?
+- Mit 24-GB-GPU oder 32-GB-Mac lohnt sich ein Test von Qwen3.8-27B (Qwen meldet 61,7 SWE-bench Pro, 18 GB Download). Für 8 bis 16 GB bleiben Qwen3 8B und 14B die passenden Qwen-Modelle.
+- Wie schnell ist Mistral auf Consumer-Hardware?
+- Eine einzelne Zahl gibt es nicht: Die Token pro Sekunde hängen von Modellgröße, Quantisierung, GPU oder CPU und Laufzeitumgebung ab. Messen Sie auf Ihrem System, zum Beispiel mit ollama run <model> --verbose.
+- Brauche ich eine RTX 5090?
+- Nicht für die Consumer-Modelle. 12 GB reichen für 7B-Modelle, 24 GB für Qwen3.8-27B bei Q4. Llama 4 Scout braucht rund 67 GB und damit mehr als eine einzelne Consumer-Karte.
+- Welche Quantisierung sollte ich verwenden?
+- Beginnen Sie mit Q4_K_M. Mit Speicherreserve lohnt sich Q5_K_M, für sehr knappe Geräte Q3_K_S.
+- Welches Modell passt zu 16 GB RAM?
+- Mistral Small 3.1 24B bei Q4_K_M belegt rund 15 GB und lässt wenig Reserve; Qwen3 14B (rund 9 GB) ist die entspanntere Wahl. Qwen3.8-27B braucht rund 24 GB.
+- Was bedeutet MoE bei Llama 4 Scout?
+- Mixture-of-Experts heißt, dass pro Token nur ein Teil der Parameter aktiv ist: bei Scout 17B von 109B. Alle Experten müssen trotzdem im Speicher liegen, daher rund 67 GB bei Q4.
+- Was ist der Unterschied zwischen SWE-bench und HumanEval?
+- HumanEval umfasst 164 Python-Aufgaben mit je einer Funktion. SWE-bench nutzt echte GitHub-Issues, die oft Änderungen in mehreren Dateien verlangen. SWE-bench Pro und Verified sind verschiedene Varianten und nicht direkt vergleichbar.
+- Welches Modell passt in 12 GB VRAM?
+- Qwen3 14B (rund 9 GB) passt. Mistral Small 3.1 (rund 15 GB) passt nicht vollständig, Llama 4 Scout braucht rund 67 GB.
+- **2026-05-17:** Vergleich älterer Modelle (Mistral Small 24B, Qwen2.5 14B, Llama 3.1 8B) ergänzt. Titel aktualisiert, um Legacy- und aktuelle Modellsuchen zu überbrücken.
+- Vollständiger Benchmark-Vergleich: Qwen3.8-27B (61,7 SWE-bench Pro, unsere Wahl für 24 GB), Llama 4 Scout (MoE, 10M context, ~67 GB VRAM), Mistral Small 24B + Legacy-Modelle Mistral 24B/Qwen2.5 14B/Llama 3.1 8B.
+- Open-Weight-Modellfamilie von Alibaba mit 119-Sprachen-Unterstützung und Coding-Ausrichtung.
+- Metas Open-Weight-Modellfamilie mit sehr breiter Ökosystem-Unterstützung.
+- Identifizieren Sie, ob Ihr Hauptanwendungsfall Coding, mehrsprachiger Text, englisches allgemeines Q&A oder kreatives Schreiben ist. Unsere Wahl: Qwen3 für Coding und Mehrsprachigkeit, Llama 3.x für allgemeine englische Aufgaben.
+- Installieren Sie Ollama (einzelner Befehl auf macOS/Linux/Windows). Pullen Sie Ihr ausgewähltes Modell: ollama pull qwen3:8b (Coding) oder ollama pull llama3.2:3b (allgemein). Führen aus: ollama run <model>.
+- Bestätigen Sie, dass die Lizenz geeignet ist: Qwen3 sowie Mistral 7B und Mistral Small verwenden Apache 2.0 (permissiv). Llama-Modelle verwenden die Llama Community License (kostenlos unterhalb 700M MAU, erfordert Abkommen über dieser).
+- Llama 3.3 70B -- RAM: 43 GB (Q4_K_M)
+- Mistral Small 3.1 24B -- RAM: 15 GB (Q4_K_M)
+- Mistral 7B v0.3 -- RAM: 4,5 GB (Q4_K_M)
+- Qwen3.8-27B vs Llama 4 vs Mistral 2026 : Qwen, notre choix code
+- Qwen3.8-27B est notre choix polyvalent sur matériel grand public : 61.7 SWE-bench Pro (chiffre Qwen), tient dans 24 GB en Q4. Llama 4 Scout 17B (MoE, contexte 10M, multimodal) est le choix contexte long / multimodal mais nécessite ~67 GB VRAM en Q4 ; Mistral Small 3.1 24B offre un bon rapport qualit
+- Qwen3.8-27B, notre choix pour le code : 61,7 SWE-bench Pro, tient dans 24 Go. Llama 4 Scout : contexte 10M, ~67 Go VRAM. Mistral Small 3.1 : 80,6 % MMLU à 15 Go.
+- **Dans cette comparaison, Qwen3.8-27B est le plus polyvalent sur matériel grand public : 61.7 SWE-bench Pro (chiffre Qwen), tient dans 24 GB en Q4. Llama 4 Scout apporte un contexte 10M et le multimodal, mais exige ~67 GB VRAM ; Mistral Small 3.1 24B tient dans 15 GB.**
+- Qwen3.8-27B s\'impose pour le code sur hardware grand public (61,7 SWE-bench Pro, tient en 24 Go en Q4) ; Llama 4 Scout s’impose pour le contexte long et le multimodal (10M de tokens, MoE, ~67 Go en Q4).
+- **Codage dense** : Qwen3.8-27B, notre choix : 61,7 SWE-bench Pro (chiffre Qwen).
+- **Contexte long MoE** : Llama 4 Scout (17B actif, 109B total, 16 experts, multimodal) nécessite ~67 GB VRAM en Q4 — il ne tient pas sur un GPU grand public de 24 GB en quantification normale (seulement en 1,78-bit, ~20 tok/s, Unsloth).
+- **Raisonnement général** : Qwen3.8-27B est notre choix polyvalent sur matériel grand public (tient dans 24 GB). Llama 4 Scout comparable mais bien plus gourmand en VRAM.
+- **Langues au-delà de l\'anglais** : la famille Qwen3 couvre 119 langues et dialectes ; Llama et Mistral principalement optimisés pour l\'anglais.
+- **Contexte long** : Llama 4 Scout supporte 10M tokens de contexte ; Qwen3.8-27B, 256K.
+- **Efficacité matériel contraint** : Mistral Small 3.1 24B  : 80,6 % MMLU selon Mistral avec environ 15 GB.
+- **Débuter sur 8 GB RAM** : Llama 3.2 3B ou Mistral Small ; pour 24 GB, Qwen3.8-27B est notre choix polyvalent.
+- 17B actif/109B total (16 experts, ~67 GB VRAM Q4)
+- SWE-bench est le benchmark principal pour les tâches de codage multi-fichier en production. Qwen3.8-27B affiche 61.7 SWE-bench Pro (chiffre Qwen) et tient dans 24 GB en Q4, tandis que Devstral Small 2 est conçu pour le codage agentic. Llama 4 Scout est le choix contexte long / multimodal mais nécess
+- Benchmarks : Qwen3.8-27B (61.7 SWE-bench Pro, chiffre Qwen) est notre choix pour le codage dense et tient dans 24 GB en Q4 ; Llama 4 Scout (MoE) vise le contexte long mais exige ~67 GB VRAM en Q4.
+- **Qwen3.8-27B affiche 61.7 SWE-bench Pro (chiffre Qwen) — un résultat de codage publié par Qwen dans cette comparaison.**
+- **Forces** : Codage dense élevé (61.7 SWE-bench Pro selon Qwen), famille Qwen3 à 119 langues, contexte 256K (Qwen3.8-27B), tool calling.
+- **Llama 4 Scout (17B actif, 109B total MoE, 16 experts, multimodal) de Meta est le choix contexte long / multimodal en 2026.** L\'architecture MoE n\'active que 17B paramètres par token, mais tous les experts doivent rester en mémoire : en Q4 il nécessite ~67 GB VRAM et ne tient pas sur un GPU grand
+- **Forces** : contexte 10M tokens (le plus long de cette comparaison), entrée multimodale, support écosystème très large, fort suivi des instructions, excellent pour contexte très long.
+- **Faiblesses** : VRAM élevée (~67 GB en Q4) hors de portée d\'un seul GPU grand public de 24 GB.
+- **Mistral Small 3.1 24B fournit un bon rapport qualité-VRAM (80,6% MMLU sur 15 GB) — idéal pour matériel contraint.**
+- **Forces** : Bon rapport qualité-VRAM (80,6% MMLU à 15 GB), excellent tool calling, licence Apache 2.0 sur plusieurs modèles (vérifiez la licence de chaque modèle avant tout usage commercial), origine européenne (France), très peu de dépendances.
+- 61.7 SWE-bench Pro (chiffre Qwen) — notre choix pour le code
+- MoE 17B actif, contexte 10M tokens, multimodal (~67 GB en Q4)
+- 119 langues natives ; Llama/Mistral anglais-prioritaires
+- 80,6 % MMLU (Mistral) pour environ 15 GB
+- Bien documenté, large support communautaire
+- Gagnants par tâche : Notre choix : Qwen3.8-27B pour le codage dense (61.7 SWE-bench Pro) et multilingue ; Devstral pour l’agentic multi-fichier ; Llama 4 Scout pour le contexte long / multimodal (10M tokens, ~67 GB en Q4) ; Mistral pour l’efficacité RAM.
+- **Classes 14B-24B** : Qwen3 14B et Devstral Small 2 (agentic) sont les choix de codage. Mistral Small 3.1 24B offre un bon rapport qualité-VRAM (80,6% MMLU sur 15 GB).
+- **Architecture MoE (Llama 4 Scout)** : 17B paramètres actifs, 109B totaux, 16 experts, multimodal. Contexte 10M tokens. Nécessite ~67 GB VRAM en Q4 (ne tient sur un GPU de 24 GB qu\'en 1,78-bit, ~20 tok/s, Unsloth). Adapté aux tâches nécessitant très long contexte ou entrée multimodale.
+- **Classes 32B-70B** : Qwen3 32B (~20 GB en Q4) et Llama 3.3 70B (~43 GB en Q4) sont les options denses de grande taille ; pour le codage, comparez d\'abord les fiches de Qwen3 32B et Qwen3.8-27B ; Llama 3.3 70B reste un choix solide pour l\'anglais. Valeurs indicatives ; consultez les fiches des mod
+- Cinq classes de taille : 3-7B (Qwen3 8B codage, Llama 3.2 3B basique), 14-24B (Qwen 14B codage, Mistral 15 GB efficacité), MoE (Llama 4 Scout 10M contexte, ~67 GB en Q4), 32-70B (Qwen3 32B, Llama 3.3 70B), tout via Ollama.
+- # Llama 4 Scout (contexte long, multimodal)\nollama run llama4:scout\n\n# Qwen3 (codage)\nollama run qwen3:8b\n\n# Devstral Small (agentic multi-fichier)\nollama run devstral-small-2\n\n# Mistral Small 3.1 (efficacité RAM)\nollama run mistral-small3.1\n\n# Llama 3.3 (anglais, large support écosystèm
+- Chaque commande télécharge et exécute le modèle. Pas d\'API requise, pas de GPU obligatoire (un CPU suffit, mais plus lentement).
+- **Japon (METI)** : les lignes directrices du METI sur la gouvernance de l\'IA encouragent les entreprises à documenter la provenance et les performances des modèles ; Qwen3, Llama 3.x/4 et Mistral publient tous des fiches de modèle ou des rapports techniques utilisables à cette fin. Un déploiement s
+- **Chine (CAC)** : les mesures provisoires de 2023 sur les services d\'IA générative, appliquées par la Cyberspace Administration of China (CAC), visent surtout les services proposés au public en Chine ; leur application à un déploiement donné dépend de la manière dont il est offert, à confirmer avec
+- **Mal interpréter la VRAM MoE** : Llama 4 Scout n\'active que 17B paramètres par token mais nécessite ~67 GB VRAM en Q4 (tous les experts doivent résider en mémoire), pas les ~15 GB d\'un modèle dense de 17B. Il ne tient pas sur un GPU de 24 GB en quantification normale.
+- Meta AI. (2024). "Llama 4 Scout Model Card." [ollama.com/library/llama4](https://ollama.com/library/llama4) — Architecture MoE, contexte 10M tokens, benchmarks.
+- Mistral AI. (2024). "Mistral Small 3.1 Technical Brief." [Model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503) — Efficacité RAM, architecture, benchmarks.
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.3 70B model card](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Ollama. devstral-small-2](https://ollama.com/library/devstral-small-2)
+- Qwen3.8-27B affiche 61,7 SWE-bench Pro (chiffre Qwen) — un codage dense élevé dans cette comparaison. Devstral Small 2 est conçu pour le codage agentic multi-fichier (65,8 % SWE-bench Verified selon Mistral). Llama 4 Scout excelle en contexte très long mais est moins orienté codage.
+- Dépend du cas. Scout : contexte 10M, multimodal, mais ~67 GB VRAM en Q4 (ne tient pas sur 24 GB en quantification normale). Qwen3.8-27B : notre choix polyvalent sur matériel grand public, codage dense élevé (61,7 SWE-bench Pro selon Qwen), multilingue, tient dans 24 GB. Choisissez Scout si contexte 
+- Mixture-of-Experts : 109B total paramètres, mais seuls 17B actifs par token. Tous les experts restent en mémoire, donc en Q4 Scout nécessite ~67 GB VRAM (pas les ~15 GB d\'un dense 17B), permet contexte 10M et entrée multimodale. Compromis : VRAM élevée et moins optimal en codage que les architectur
+- Famille Qwen3 : 119 langues (chinois, japonais, arabe, allemand, français, coréen + autres). Llama 4 : 12 langues listées ; Llama 3.3 : 8. Mistral Small : principalement anglais + grandes langues UE.
+- Qwen3 14B (9 GB). Mistral Small 3.1 (15 GB) ne tient pas entièrement. Llama 4 Scout NE tient PAS sur 12 GB — il nécessite ~67 GB VRAM en Q4. Pour 24 GB, Qwen3.8-27B est notre choix polyvalent.
+- Mistral Small 3.1 vaut-il 15 GB pour 80,6% MMLU ?
+- Oui si VRAM limité. Pour tâches non-codage, Mistral Small 24B affiche 80,6 % MMLU (Mistral). Pour codage, Qwen3.8-27B (61,7 SWE-bench Pro selon Qwen) est notre choix dans cette comparaison. Choisissez Mistral si efficacité priori, Qwen si codage priori.
+- Llama 3.2 3B : bonne documentation, large communauté. Exécutez : ollama run llama3.2:3b (nécessite 8 GB RAM, pas GPU). Les outils courants (Ollama, LM Studio, OpenWebUI) prennent en charge Llama par défaut.
+- Existe-t-il un Qwen 4 27B ou un modèle plus récent que ceux comparés ici ?
+- Ollama ne liste aucune version 27B de Qwen4. Qwen a publié [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) en décembre 2026 (Apache 2.0, 35B paramètres au total et 3B actifs, contexte 1M) ; son téléchargement par défaut sur [Ollama](https://ollama.com/library/qwen4) pèse environ 36–37 GB 
+- Mistral Small 4, Medium 3.5 ou Large 4 face à Qwen3.8-27B : lequel tourne en local ?
+- Sur un seul GPU de 24 GB, Qwen3.8-27B est le choix pratique. [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) est un modèle à mélange d\'experts de 119B paramètres au total dont 6,5B actifs (Apache 2.0, contexte 256K). [Mistral Medium 3.5](https://huggingface.co/mistrala
+- Llama, Mistral ou Qwen en entreprise et en multilingue : lequel choisir ?
+- Aucune famille ne l\'emporte partout ; la licence, les langues et le matériel tranchent. Qwen3 couvre 119 langues et dialectes et ses modèles denses sont sous Apache 2.0. Mistral Small 3.1 est sous Apache 2.0, annonce environ deux douzaines de langues et tient sur un GPU de 24 GB. Llama 3.3 annonce 
+- Mistral Small 24B, Qwen2.5 14B, Llama 3.1 8B : appels d\'outils et raisonnement ?
+- Les trois gèrent les appels d\'outils dans Ollama. Les téléchargements pèsent environ 14 GB (Mistral Small 24B), 9 GB (Qwen2.5 14B) et 4,9 GB (Llama 3.1 8B). Qwen annonce 80,0 % au MATH et 83,5 % au HumanEval pour Qwen2.5-14B-Instruct ; Meta annonce 51,9 % au MATH, 72,6 % au HumanEval, 82,6 % à API-
+- Qwen ou Llama : lequel convient à mon usage ?
+- Notre choix polyvalent sur matériel grand public est Qwen3.8-27B (61,7 SWE-bench Pro selon Qwen, tient dans 24 GB en Q4). Pour un contexte très long ou l’entrée multimodale, voyez Llama 4 Scout (environ 67 GB de VRAM). Testez avec vos propres prompts.
+- Faut-il rester sur Qwen3 ou passer à Qwen3.8 ?
+- Avec un GPU de 24 GB ou un Mac de 32 GB, essayez Qwen3.8-27B (18 GB à télécharger). Pour 8 à 16 GB, Qwen3 8B et 14B restent les bons choix Qwen.
+- Quelle est la vitesse de Mistral sur du matériel grand public ?
+- Il n’existe pas de chiffre unique : les tokens par seconde dépendent de la taille du modèle, de la quantification, du GPU ou CPU et du runtime. Mesurez sur votre machine, par exemple avec ollama run <model> --verbose.
+- Les trois tournent-ils avec 8 GB de VRAM ?
+- Oui pour les petits modèles en Q4 : Qwen3 8B, Llama 3.1 8B et Mistral 7B. Llama 4 Scout ne tient pas, il lui faut environ 67 GB.
+- Pas pour les modèles grand public. 12 GB suffisent pour du 7B et 24 GB pour Qwen3.8-27B en Q4. Llama 4 Scout demande environ 67 GB, plus qu’une seule carte grand public.
+- Quelle quantification utiliser ?
+- Commencez par Q4_K_M. Avec de la marge, passez à Q5_K_M ; sur une machine très limitée, Q3_K_S.
+- Quel modèle avec 16 GB de RAM ?
+- Mistral Small 3.1 24B en Q4_K_M occupe environ 15 GB et laisse peu de marge ; Qwen3 14B (environ 9 GB) est plus confortable. Qwen3.8-27B demande environ 24 GB.
+- Qwen est-il meilleur que Llama pour le raisonnement ?
+- Les modèles Qwen sont généralement jugés solides en mathématiques et Llama 3.x en suivi d’instructions en anglais. Les scores varient selon la taille et la version du benchmark : comparez les fiches des modèles.
+- Mistral 7B vaut-il encore la peine ?
+- Il reste utilisable avec peu de mémoire, environ 4,5 GB en Q4. Qwen3 8B et Llama 3.1 8B sont généralement jugés plus forts à taille comparable.
+- Quelles sont les restrictions de la licence Llama ?
+- La Llama Community License autorise l’usage commercial gratuit sous 700 millions d’utilisateurs actifs mensuels ; au-delà, une licence distincte de Meta est requise. La licence Llama 4 restreint aussi les modèles multimodaux pour les utilisateurs et entreprises établis dans l’UE. Vérifiez le texte e
+- Quels modèles gèrent les appels d’outils ?
+- Les trois familles les gèrent dans Ollama. Mistral présente Mistral Small 3.1 comme conçu pour l’appel de fonctions ; testez la fiabilité avec vos propres schémas.
+- Quel modèle de chat GGUF télécharger ?
+- Cela dépend de la mémoire. Vers 8 GB, Qwen3 8B ou Llama 3.2 3B en Q4_K_M ; avec 16 GB, Qwen3 14B (environ 9 GB) ; avec un GPU de 24 GB, Mistral Small 3.1 (environ 15 GB) ou Qwen3.8-27B (environ 18 GB).
+- Comparaison complète : Qwen3.8-27B (61,7 SWE-bench Pro, notre choix sur 24 Go), Llama 4 Scout (MoE, contexte 10M, ~67 Go VRAM), Mistral Small 24B + Mistral 24B/Qwen2.5 14B/Llama 3.1 8B legacy.
+- Codage dense / polyvalent ? → Qwen3.8-27B. Contexte très long ou multimodal ? → Llama 4 Scout (10M tokens, ~67 GB VRAM). Efficacité RAM ? → Mistral Small. Multilingue ? → Qwen3.8-27B (119 langues).
+- 8 GB : Llama 3.2 3B ou Qwen3 8B. 12 GB : Qwen3 14B (9 GB) ou Mistral Small 3.1 (15 GB). 24 GB : Qwen3.8-27B (choix polyvalent). 40+ GB : Llama 3.3 70B. ~67 GB+ : Llama 4 Scout en Q4.
+- SWE-bench Pro 61.7 (chiffre Qwen), vision-langage native, 18 GB sur Ollama (Q4_K_M), carte de 24 GB recommandée — codage dense élevé
+- RAM ~67 GB en Q4 — contexte long (10M tokens) et multimodal
+- RAM 15 GB, 65,8 % SWE-bench Verified (chiffre Mistral) — agentic multi-fichier
+- RAM 15 GB — efficacité RAM
+- RAM 43 GB — large contexte 128K
+- Présentation : Qwen3.8-27B vs Llama 4 Scout vs Mistral benchmarks, quelle famille gagne par tâche (choix polyvalent sur 24 Go, codage dense, agentic, contexte long, efficacité), architecture MoE et réalités VRAM expliquées, commandes Ollama démarrage. Télécharger PDF référence modèles LLM locaux.
+- この比較では、Qwen3.8-27Bが一般向けハードウェア向けの当サイトの万能な選択です。SWE-bench Pro 61.7（Qwen公表、Qwen公表値）で、Q4なら24 GBに収まります。Llama 4 Scout 17B（MoE、10Mコンテキスト、マルチモーダル）は長コンテキストとマルチモーダル向けですが、Q4で約67 GBのVRAMが必要です。Mistral Small 3.1 24Bは14 GBで品質対RAM比に優れます。Qwen3はコーディングと119言語、Llama 4 Scoutはコンテキスト長（10Mトークン）とマルチモーダル、Mistralは限られたハードウェアでの品質
+- Qwen3.8-27BはSWE-bench Pro 61.7で24 GBに収まります。Llama 4 Scoutは10Mコンテキスト、Mistral Small 3.1はMMLU 80.6%。用途別に比較します。
+- **この比較ではQwen3.8-27Bが当サイトの万能な選択です（SWE-bench Pro 61.7、Q4で24 GB）。Llama 4 Scoutは10Mコンテキスト対応ですが約67 GBのVRAMが必要で、Mistral Small 3.1 24Bは14 GBで動作します。**
+- コンシューマーハードウェアでのコーディングは当サイトではQwen3.8-27Bを選択（SWE-bench 61.7%、Q4で24 GBに収まる）。長文コンテキストとマルチモーダルはLlama 4 Scout（コンテキスト10M、MoE、Q4で約67 GB）がリード。
+- これらはローカルで動かせる人気のあるオープンウェイトAIモデルファミリーの3つです。Qwen3（Alibaba製）はコーディングが得意、Llama 4（Meta製）は非常に長い文書や画像を処理でき、Mistral（フランスのAI）は効率的な小型モデルを提供しています。すべて無料でダウンロード・オフライン実行が可能です。
+- **効率（RAM 1 GBあたりの品質）**：Mistral Small 3.1 24BはMMLU 80.6%（Mistral公表）で、約15 GBのRAMで動作します。
+- **英語以外の言語**：Qwen3は119言語をネイティブにサポート；LlamaとMistralは主に英語最適化。
+- **8 GB RAMの初心者**：Llama 3.2 3BまたはMistral 7Bは文書とコミュニティ支援が充実した選択肢。
+- 0.6B、1.7B、4B、8B、14B、30B-A3B、32B、235B-A22B、Qwen3.8-27B
+- 1B、3B、8B、70B、Llama 4 Scout, Maverick
+- 7B、Small 3.1（24B）、Small 4 (119B), Large 4
+- **AlibabaのQwen3は、コーディング系ベンチマークで強いモデルファミリーの一つです。** AlibabaはQwen3.8-27Bについて61.7 SWE-bench Proを報告しており、Qwenの公表値です（メーカー報告値で、PromptQuorumの測定値ではありません）。
+- **強み**：コーディング（Python、JavaScript、SQL）、数学的推論、119言語ネイティブサポート、JSONモード、Function Calling、[8B以上の密モデルは最大128Kコンテキスト](/local-llms/local-llm-hardware-guide)。
+- Qwen3多言語対応比較：119のネイティブ言語（中国語、日本語、韓国語、アラビア語、ドイツ語、フランス語など）対Llama 3.xおよびMistralの英語優先ローカルLLM。
+- Llama 3.x：一般的な英語タスクと幅広いエコシステムサポート
+- **MetaのLlama 3** .xファミリーは非常に広くサポートされています。Llama向けには多くのツール、ファインチューン、量子化、コミュニティガイドがあります。MetaはLlama 3.3 70Bについて約86%のMMLUを公表しています（ベンダー公表値）。
+- **強み**：非常に幅広いエコシステムサポート（主要なローカルLLMツールがLlamaに対応）、強い指示追従、3.1/3.2/3.3バリアントで128Kコンテキスト、コミュニティテスト済みの信頼性。
+- **Mistral AIはパラメータ効率の良いモデルを提供しています。** Mistral Small 3.1は24BでMMLU 80.6%、MATH 69.3%（Mistral公表。MetaはLlama 3.3 70Bを86%と77%と公表）を示し、必要なRAMは約15 GBです----品質対RAM比に優れます。
+- **強み**：優れた品質対RAM比（Small 3.1）、強いFunction CallingとTool使用、複数のモデルでApache 2.0ライセンス（商用利用の前に各モデルのライセンスを確認）、ヨーロッパ（フランス）発祥。
+- **弱み**：Mistral 7B v0.3はQwen3 8BやLlama 3.1 8Bより弱いとされるようになりました；Qwenやllamaより少ないサイズオプション。
+- Mistral Small 3.1の効率性：Q4_K_Mで15GB RAM、Llama 3.3 70Bは約43GB--GBあたりの品質に優れます。
+- ツール呼び出し（関数呼び出し）により、モデルはエージェント ワークフロー内で外部APIとツールを呼び出すことができます。3つのファミリー すべてがこれをネイティブにサポートします。
+- 推論集約的なタスク（数学、ロジック、コード レビュー）の場合：DeepSeek-R1（MIT ライセンス、7B-32Bの蒸留版）も試す価値があります。 (DeepSeekはその後、オープンウェイトの新世代としてDeepSeek-V4—Flash/Pro—をリリースしました。R1/V3は引き続きローカルで利用可能です。)
+- Qwen3.8-27Bは61.7 SWE-bench Pro（Qwen報告値）。Qwenの公表値で、当サイトのコーディングの選択
+- 英語の指示追従が強い。Llama 3.3 70Bは約86% MMLUと報告（目安。モデルカードで確認）
+- 119ネイティブ言語；LlamaとMistralは英語優先
+- 約15 GBでMMLU 80.6%（Mistral公表）
+- タスク別の当サイトの選択：コーディングと多言語はQwen3；Mistral Small 3.1がRAM当たり品質に優れる。
+- **3B～4Bクラス**：Qwen3 4Bおよび[Phi-4 Mini 3.8B](/local-llms/best-beginner-local-llm-models)はコーディングと数学でLlama 3.2 3Bより強いとされます。一般的な英語用途ではLlama 3.2 3Bがよく選ばれます。モデルカードを比較してください。
+- **7B～8Bクラス**：Qwen3 8BおよびLlama 3.1 8BはいずれもMistral 7B v0.3より強いとされます。Qwen3 8Bはコーディングで先導；Llama 3.1 8Bは英語指示追従で先導。
+- **14B～24Bクラス**：Qwen3 14BとMistral Small 3.1 24Bが主な選択肢。Mistral Small 3.1はより大きなモデルで、より多くのRAMが必要です。自分のタスクで比較してください。Qwen3 14Bはより低いRAMでコーディングと多言語に優れている。
+- **70Bクラス**：Llama 3.3 70Bはこのサイズでよく知られたローカル実行可能な密モデルで、英語中心の一般的なタスクに適しています。コーディングや多言語では、必要なRAMがはるかに少ないQwen3 32BまたはQwen3.8-27Bを先に比較してください。
+- 4つのローカルLLMサイズクラス：3-4B（Llama 3.2 3B、約2GB RAM）、7-8B（Qwen3 8B、約4.7GB）、14-24B（Mistral Small 3.1、約15GB）、70B（Llama 3.3 70B、Q4で約43 GB）。
+- **Llama 3 Model Card**（Meta AI、2024）-- [huggingface.co/meta-llama](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Llama 3.3 70B仕様、評価結果、ライセンス条件。
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.3 70B model card](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Ollama. devstral-small-2](https://ollama.com/library/devstral-small-2)
+- **日本（METI AIガバナンス）**：METIのAIガバナンス指針は、企業での導入にあたりモデルの出所や性能を文書化することを促しています。Qwen3、Llama 3.x/4、Mistralはいずれもモデルカードや技術レポートを公開しており、参照できます。社内ネットワーク内の自社インフラで運用すればデータは自社環境にとどまりますが、報告などの義務が生じるかどうかは用途次第ですので、法務の専門家に確認してください。Qwen3は119言語のうち日本語のネイティブなトークン化に対応しており、日本語のタスクで有力な候補です。
+- **中国（CAC）**：2023年の生成AIサービス暫定措置（中国サイバースペース管理局＝CACが所管）は主に中国国内の一般向けサービスを対象としており、個別の運用が対象になるかは提供形態によります。現地の専門家に確認してください。Qwen3（Alibaba）は119のネイティブ言語の中で中国語での利用を想定して作られています。中国でデータを処理する場合は、クラウドAPIを使う前にデータ所在地と越境移転の要件を確認してください。
+- Qwen3系はコーディングに強いとされています。Qwen3.8-27Bは61.7 SWE-bench Proと報告されています（Qwen報告値）。LlamaやMistralとの比較は、実行するサイズ（Qwen3 8B、14B、32B）のモデルカードを確認してください。7B～8Bクラスでは、Qwen3 8BとLlama 3.1 8BはいずれもMistral 7B v0.3より強いとされています。
+- Qwen3は、アラビア語、日本語、韓国語、中国語、すべての主要ヨーロッパ言語を含む119言語をネイティブにサポート。Llama 3.3は8言語、Llama 4は12言語を掲げています。Mistralモデルは主に英語と主要ヨーロッパ言語に焦点を当てる。
+- 8 GB RAMで、一般的なタスクの場合はLlama 3.2 3B（Q4、〜2 GB）またはコーディングの場合はQwen3 8B（Q4、〜4.7 GB）を使用。以下でインストール：ollama pull llama3.2:3b またはollama pull qwen3:8b。
+- Mistral Small 3.1 24Bは非常に効率的とされています：わずか15 GB RAMで動作し、Mistral公表のMMLUは80.6%です。
+- Mistral 7Bは2026年でも使う価値がありますか？
+- VRAMが4～5 GBしかないシステムでは、Mistral 7B v0.3は今も使える選択肢です。ただし、同程度のメモリで動くQwen3 8BとLlama 3.1 8Bのほうが大幅に高性能とされています。Mistral 7Bの利点は、長く定着したコミュニティサポートとツール連携です。
+- Llama 3.2 3Bは大きなコミュニティと多くの初心者チュートリアルを持つ。以下で実行：ollama run llama3.2:3b（8 GB RAM必須、GPU不要）。すべてのメジャーLocal LLMツール（Ollama、LM Studio、OpenWebUI）はデフォルトでLlamaモデルをサポート。
+- Mistral Small 24B、Qwen2.5 14B、Llama 3.1 8Bのツール呼び出しと推論は？
+- 3モデルともOllamaでツール呼び出しに対応しています。ダウンロード容量はMistral Small 24Bが約14 GB、Qwen2.5 14Bが約9 GB、Llama 3.1 8Bが約4.9 GBです。QwenはQwen2.5-14B-InstructのMATHを80.0%、HumanEvalを83.5%と公表し、MetaはLlama 3.1 8B InstructのMATHを51.9%、HumanEvalを72.6%、ツール利用のAPI-Bankを82.6%、BFCLを76.1%と公表しています。測定条件がメーカーごとに異なるため目安として扱い、自分のツール定義で試してください。
+- どのモデルのツール呼び出しサポートが充実していますか？
+- 3つのファミリーはすべて、ツール呼び出し（関数呼び出し）をネイティブにサポート。MistralはMistral Small 3.1を関数呼び出し対応のモデルとして説明しています。信頼性は自分のツールスキーマで確認してください。Qwen3およびLlama 3.3 70Bはツール呼び出しをネイティブサポート。
+- 7Bで：Llama 3.2 3B-instruct-Q4_K_MまたはQwen3-8B-instruct-Q4_K_M。14Bで：Qwen3-14B-instruct-Q4_K_M（9GB）。24Bで：Mistral-Small-3.1-24B-instruct-Q4_K_M（15GB）。シングルGPU向け：Qwen3-32B-instruct-Q4_K_M（20GB）。最新のベンチマークはモデルカードで確認してください。
+- Mistral Small 3.1 24B at Q4_K_M（15GB）は、16GB RAMで総合品質の高い選択肢です。または：Qwen3 14B at Q4_K_M（9GB）は、より長いコンテキストのためより多くのスペースを残します。Llama 3.3 70Bを16GBで避ける----43GBが必要で、CPUに大幅にオフロードされます。
+- Qwen 4 27Bや、ここで比較したモデルより新しいモデルはありますか？
+- OllamaにはQwen4の27B版は掲載されていません。Qwenは2026年12月に[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)を公開しました（Apache 2.0、総35B／アクティブ3B、コンテキスト1M）。[Ollama](https://ollama.com/library/qwen4)の標準ダウンロードは約36〜37 GBで、この量子化では24 GBのGPUに収まりません。Metaの新しいオープンウェイトモデルは[Muse Glimmer 30B](https://ollama.com/library/muse
+- Mistral Small 4、Medium 3.5、Large 4とQwen3.8-27B：ローカルで動くのは？
+- 24 GBのGPU 1枚ならQwen3.8-27Bが現実的です。[Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)は総パラメータ119B、アクティブ6.5BのMixture-of-Expertsモデルです（Apache 2.0、256Kコンテキスト）。[Mistral Medium 3.5](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B)は修正MITライセンスの128B密モデルで、Mistral公表のSWE-bench Ve
+- 企業利用と多言語対応ではLlama・Mistral・Qwenのどれがよいですか？
+- どの企業にも当てはまる勝者はなく、ライセンス、対応言語、ハードウェアで決まります。Qwen3は119の言語と方言に対応し、密モデルはApache 2.0です。Mistral Small 3.1はApache 2.0で、約20数言語を掲げ、24 GBのGPUに収まります。Llama 3.3はMetaのコミュニティライセンスで8言語を掲げ、Llama 4のライセンスはEU拠点の利用者と企業に対してマルチモーダルモデルを制限しています。自社の文書と言語で候補を試し、各ライセンスを確認してください。
+- Llama 4 ScoutとはLlama 3.3とどう違いますか？
+- Llama 4 Scoutは109Bのうち17Bが有効になるMixture-of-Expertsモデルで、マルチモーダルに対応し、10Mトークンのコンテキストを持ちます。Q4で約67 GBのVRAMが必要です。Llama 3.3 70Bはテキスト向けの密モデルで約43 GBです。
+- Qwen3のままにすべきですか、Qwen3.8に移行すべきですか？
+- 24 GBのGPUか32 GBのMacがあれば、Qwen3.8-27B（ダウンロード18 GB、QwenはSWE-bench Pro 61.7と公表）を試す価値があります。8～16 GBではQwen3 8Bと14Bが引き続き適しています。
+- 一般向けハードウェアでMistralはどのくらい速いですか？
+- 一つの数値はありません。トークン毎秒はモデルサイズ、量子化、GPUやCPU、ランタイムで変わります。ollama run <model> --verboseなどで自分の環境を測定してください。
+- 一般向けモデルには不要です。7Bは12 GB、Qwen3.8-27BはQ4で24 GBが目安です。Llama 4 Scoutは約67 GBが必要で、一般向けカード1枚では足りません。
+- まずQ4_K_Mから始めてください。余裕があればQ5_K_M、メモリが非常に少ない場合はQ3_K_Sです。
+- 推論ではQwenのほうがLlamaより優れていますか？
+- 一般にQwenは数学、Llama 3.xは英語の指示追従に強いとされます。スコアはモデルサイズやベンチマークの版で異なるため、モデルカードを比較してください。
+- Mixture-of-Expertsは、トークンごとに一部のパラメータだけが働く仕組みです。Scoutは109Bのうち17Bです。ただし全エキスパートをメモリに載せる必要があり、Q4で約67 GBになります。
+- SWE-benchとHumanEvalの違いは何ですか？
+- HumanEvalは関数1つのPython問題164問です。SWE-benchは実際のGitHubの課題を使い、複数ファイルの変更が必要なことが多くあります。SWE-bench ProとVerifiedは別の版で、直接比較はできません。
+- Qwen3 14B（約9 GB）は収まります。Mistral Small 3.1（約15 GB）は全体は収まらず、Llama 4 Scoutは約67 GBが必要です。
+- 完全なベンチマーク比較：Qwen3.8-27B（61.7 SWE-bench Pro、24 GB向けの選択）、Llama 4 Scout（MoE、10Mコンテキスト、~67 GB VRAM）、Mistral Small 24B + レガシーモデル。
+- Alibabaオープンウェイトモデルファミリー、119言語サポートとコーディング重視の設計。
+- Metaオープンウェイトモデルファミリーおよび非常に幅広いエコシステムサポート。
+- メインユースケースがコーディング、多言語テキスト、英語一般的なQ&A、または創造的なライティングかどうかを識別。当サイトの選択は、コーディングと多言語がQwen3、英語の一般的なタスクがLlama 3.xです。
+- Ollama install（macOS/Linux/Windows上で単一コマンド）。chosen model：ollama pull qwen3:8b（coding）またはollama pull llama3.2:3b（general）をプル。実行：ollama run <model>。
+- ライセンスが適切かどうかを確認：Qwen3、Mistral 7B、Mistral Smallはapache 2.0（permissive）を使用。Llamaモデルはllama Community License（700M MAU下の無料、上で契約が必須）を使用。
+- Llama 3.3 70B -- RAM: 43 GB (Q4_K_M)
+- Mistral Small 3.1 24B -- RAM: 15 GB (Q4_K_M)
+- Mistral 7B v0.3 -- RAM: 4.5 GB (Q4_K_M)
+- 在本次对比中，Qwen3.8-27B是我们在消费级硬件上的全能之选：SWE-bench Pro 61.7（Qwen公布，Qwen公布数值），Q4量化下24 GB即可运行。Llama 4 Scout 17B（MoE、10M上下文、多模态）适合长上下文和多模态场景，但Q4下需约67 GB显存；Mistral Small 3.1 24B以14 GB提供出色的质量与内存比。Qwen3擅长编码和119种语言，Llama 4 Scout擅长上下文长度（10M令牌）和多模态，Mistral擅长在受限硬件上保持质量。三个系列都可以通过Ollama运行。
+- Qwen3.8-27B在SWE-bench Pro得分61.7，24 GB可运行。Llama 4 Scout支持10M上下文，Mistral Small 3.1的MMLU为80.6%。按任务对比。
+- **本次对比中，Qwen3.8-27B最为全能（SWE-bench Pro 61.7，Q4下24 GB可运行）。Llama 4 Scout支持10M上下文，但需约67 GB显存；Mistral Small 3.1 24B仅需15 GB。**
+- Qwen3.8-27B是我们在消费级硬件上的编程之选（SWE-bench 61.7%，Q4适合24 GB显存）；Llama 4 Scout在长上下文和多模态方面领先（上下文10M，MoE，Q4约67 GB）。
+- **效率（每GB RAM的质量）**：Mistral Small 3.1 24B的MMLU为80.6%（Mistral公布），约需15 GB RAM。
+- **英文以外的语言**：Qwen3原生支持119种语言；Llama和Mistral主要是英文优化。
+- **8 GB RAM的初学者**：Llama 3.2 3B或Mistral 7B是文档和社区支持充分的选择。
+- 0.6B、1.7B、4B、8B、14B、30B-A3B、32B、235B-A22B、Qwen3.8-27B
+- 1B、3B、8B、70B、Llama 4 Scout, Maverick
+- 7B、Small 3.1（24B）、Small 4 (119B), Large 4
+- **阿里巴巴的Qwen3是编码基准上表现强劲的模型系列之一。** 阿里巴巴报告Qwen3.8-27B在SWE-bench Pro上为61.7，这是厂商公布数值（非PromptQuorum测量）。
+- **优势**：编码（Python、JavaScript、SQL）、数学推理、119种语言原生支持、JSON模式、函数调用、[8B及以上稠密模型最高128K上下文](/local-llms/local-llm-hardware-guide)。
+- Qwen3多语言支持对比：119种原生语言（中文、日语、韩语、阿拉伯语、德语、法语等）与以英语为主的Llama 3.x和Mistral本地LLM对比。
+- **Meta的Llama 3** .x族支持非常广泛，有大量为Llama编写的工具、微调、量化和社区指南。Meta公布Llama 3.3 70B的MMLU约为86%（厂商数据）。
+- **优势**：非常广泛的生态系统支持（主流本地LLM工具支持Llama）、强指导遵循、3.1/3.2/3.3变体中的128K上下文、社区测试的可靠性。
+- **Mistral AI提供参数效率高的模型。** Mistral Small 3.1在24B处公布MMLU 80.6%、MATH 69.3%（Meta公布Llama 3.3 70B为86%和77%），约需15 GB RAM----质量对RAM比出色。
+- **优势**：出色的质量对RAM比（Small 3.1）、强函数调用和工具使用、多个模型采用Apache 2.0许可（商用前请核对各模型的许可）、欧洲（法国）原产地。
+- **劣势**：Mistral 7B v0.3现在通常被认为弱于Qwen3 8B和Llama 3.1 8B；比Qwen或Llama的大小选项少。
+- Mistral Small 3.1效率优势：Q4_K_M下约需14GB内存，而Llama 3.3 70B约需43GB----每GB内存的质量表现出色。
+- 工具调用（函数调用）让模型能在代理工作流中调用外部API和工具。三个系列都原生支持此功能。
+- 对于推理密集型任务（数学、逻辑、代码审查）：DeepSeek-R1（MIT许可证，7B-32B蒸馏版）也值得一试。 (DeepSeek 此后发布了开源权重新一代模型 DeepSeek-V4——Flash/Pro;R1/V3 仍可在本地正常使用。)
+- Qwen3.8-27B报告61.7 SWE-bench Pro（Qwen公布数值），是我们的编程之选
+- 英文指令跟随能力强；Llama 3.3 70B报告约86% MMLU（仅供参考，请查阅模型卡）
+- 119种原生语言；Llama和Mistral是英文优先
+- 约15 GB，MMLU 80.6%（Mistral公布）
+- 按任务获胜者矩阵：我们的选择：编程和多语言任务用Qwen3；Mistral Small 3.1在每GB内存质量中领先。
+- **3B-4B级**：Qwen3 4B和[Phi-4 Mini 3.8B](/local-llms/best-beginner-local-llm-models)通常被认为在编码和数学上强于Llama 3.2 3B；一般英文用途常选Llama 3.2 3B。请对比模型卡。
+- **7B-8B级**：Qwen3 8B和Llama 3.1 8B通常都被认为强于Mistral 7B v0.3。Qwen3 8B在编码上领先；Llama 3.1 8B在英文指导遵循上领先。
+- **14B-24B级**：Qwen3 14B和Mistral Small 3.1 24B是主要选项。Mistral Small 3.1是更大的模型，需要更多RAM；请用自己的任务对比。Qwen3 14B在较低RAM处更好的编码和多语言。
+- **70B级**：Llama 3.3 70B是这一规模下广为人知的本地可运行稠密模型，适合以英文为主的一般任务。对于编码和多语言，请先对比所需内存少得多的Qwen3 32B或Qwen3.8-27B。
+- 四种本地LLM规模类别：3-4B（Llama 3.2 3B，约2GB内存）、7-8B（Qwen3 8B，约4.7GB）、14-24B（Mistral Small 3.1，约15GB）、70B（Llama 3.3 70B，Q4约43 GB）。
+- **Llama 3 Model Card**（Meta AI，2024）-- [huggingface.co/meta-llama](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) -- Llama 3.3 70B规格、评估结果和许可条款。
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.3 70B model card](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Ollama. devstral-small-2](https://ollama.com/library/devstral-small-2)
+- **日本（METI AI治理）**：METI的AI治理指南鼓励企业在部署时记录模型来源和性能；Qwen3、Llama 3.x/4和Mistral都发布了模型卡或技术报告，可供引用。在私有基础设施上运行可以让数据留在自己的网络内，但是否另有报告等义务取决于具体用途，请向法律顾问确认。Qwen3在其119种语言中原生支持日文分词，是日文任务的自然候选。
+- **中国（CAC）**：2023年《生成式人工智能服务管理暂行办法》由国家互联网信息办公室（CAC）负责实施，主要针对向中国公众提供的服务；具体部署是否适用取决于提供方式，请向当地法律顾问确认。Qwen3（Alibaba）在其119种原生语言中以中文使用场景为设计考虑之一。如果你在中国处理数据，使用云端API前请核对数据本地化和跨境传输要求。
+- Qwen3系列在编码方面通常表现出色；Qwen3.8-27B报告61.7 SWE-bench Pro（Qwen公布数值）。与Llama、Mistral对比时，请查阅你所运行大小（Qwen3 8B、14B、32B）的模型卡。在7B-8B级别，Qwen3 8B和Llama 3.1 8B通常被认为显著优于Mistral 7B v0.3。
+- Qwen3原生支持119种语言，包括阿拉伯语、日语、韩语、中文和所有主要欧洲语言。Llama 3.3列出8种语言，Llama 4列出12种。Mistral模型主要关注英语和主要欧洲语言。
+- 有8 GB RAM时，对一般任务使用Llama 3.2 3B（Q4，约2 GB）或编码使用Qwen3 8B（Q4，约4.7 GB）。安装方式：ollama pull llama3.2:3b 或 ollama pull qwen3:8b。
+- Mistral Small 3.1 24B通常被认为很高效：仅需15 GB RAM，Mistral公布的MMLU为80.6%。
+- 对于仅有4-5 GB VRAM的系统，Mistral 7B v0.3仍是可用的选项。不过，内存需求相近的Qwen3 8B和Llama 3.1 8B通常被认为明显更强。Mistral 7B的优势是长期建立的社区支持和工具集成。
+- Llama 3.2 3B拥有庞大的社区和丰富的初学者教程。使用以下命令运行：ollama run llama3.2:3b（需要8 GB RAM，无GPU）。所有主要本地LLM工具（Ollama、LM Studio、OpenWebUI）默认支持Llama模型。
+- Mistral Small 24B、Qwen2.5 14B与Llama 3.1 8B的工具调用和推理表现如何？
+- 三者在Ollama中都支持工具调用。下载体积约为：Mistral Small 24B 14 GB、Qwen2.5 14B 9 GB、Llama 3.1 8B 4.9 GB。Qwen公布Qwen2.5-14B-Instruct的MATH为80.0%、HumanEval为83.5%；Meta公布Llama 3.1 8B Instruct的MATH为51.9%、HumanEval为72.6%，工具使用方面API-Bank为82.6%、BFCL为76.1%。各厂商测试条件不同，数字仅供参考，请用自己的工具定义实测。
+- 三个系列都原生支持工具调用（函数调用）。Mistral将Mistral Small 3.1描述为支持函数调用的模型；可靠性请用您自己的工具模式测试。Qwen3和Llama 3.3 70B原生支持工具调用。
+- 7B：Llama 3.2 3B-instruct-Q4_K_M或Qwen3-8B-instruct-Q4_K_M。14B：Qwen3-14B-instruct-Q4_K_M（9GB）。24B：Mistral-Small-3.1-24B-instruct-Q4_K_M（15GB）。单GPU之选：Qwen3-32B-instruct-Q4_K_M（20GB）。请查阅模型卡获取最新基准。
+- Mistral Small 3.1 24B at Q4_K_M（15GB）是16GB RAM上整体质量较好的选择。或者：Qwen3 14B at Q4_K_M（9GB）为更长的上下文留出更多空间。避免在16GB上运行Llama 3.3 70B----需要43GB，会大量卸载到CPU。
+- 通常认为Qwen模型在数学和逻辑推理方面较强，Llama 3.x在英文指令跟随方面较强；已发布的分数因模型大小和基准版本而异，请对比各模型卡（例如Qwen3 32B或Qwen3.8-27B对比Llama 3.3 70B）。链式思维推理任务也值得测试DeepSeek-R1（MIT，7B-32B）。
+- 有没有Qwen 4 27B，或比本文所比较的更新的模型？
+- Ollama未列出Qwen4的27B版本。Qwen于2026年12月发布了[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（Apache 2.0，总参数35B、激活3B，1M上下文）；其在[Ollama](https://ollama.com/library/qwen4)上的默认下载约36–37 GB，因此在该量化下装不进24 GB显卡。Meta较新的开放权重模型是[Muse Glimmer 30B](https://ollama.com/library/muse-glimmer)（Apache 2.0，Ollama上18 G
+- Mistral Small 4、Medium 3.5、Large 4与Qwen3.8-27B：哪个能本地运行？
+- 在单张24 GB显卡上，Qwen3.8-27B是现实的选择。[Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)是总参数119B、激活6.5B的混合专家模型（Apache 2.0，256K上下文）。[Mistral Medium 3.5](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B)是128B稠密模型，采用修改版MIT许可证，Mistral公布的SWE-bench Verified为77.6%。[Mistral Large 
+- 企业和多语言场景下，Llama、Mistral、Qwen哪个更好？
+- 没有适用于所有企业的赢家，取决于许可证、语言和硬件。Qwen3覆盖119种语言和方言，其稠密模型采用Apache 2.0。Mistral Small 3.1采用Apache 2.0，列出约二十多种语言，可装入24 GB显卡。Llama 3.3在Meta社区许可证下列出8种语言，Llama 4许可证限制欧盟用户和企业使用其多模态模型。请用自己的文档和语言测试候选模型，并核对各自的许可证。
+- 什么是Llama 4 Scout？它与Llama 3.3有何不同？
+- Llama 4 Scout是混合专家模型，109B参数中每次激活17B，支持多模态，上下文为10M令牌，Q4下约需67 GB显存。Llama 3.3 70B是纯文本稠密模型，约需43 GB。
+- 如果有24 GB显卡或32 GB的Mac，值得试用Qwen3.8-27B（下载18 GB，Qwen公布SWE-bench Pro为61.7）。8至16 GB的机器仍适合Qwen3 8B和14B。
+- 没有单一数值：每秒令牌数取决于模型大小、量化、GPU或CPU以及运行时。请在自己的设备上测量，例如使用 ollama run <model> --verbose。
+- 消费级模型不需要。7B模型用12 GB即可，Qwen3.8-27B在Q4下用24 GB。Llama 4 Scout约需67 GB，单张消费级显卡不够。
+- 先用Q4_K_M。显存有余可用Q5_K_M，内存很紧张时用Q3_K_S。
+- 混合专家指每个令牌只激活部分参数：Scout是109B中的17B。但所有专家都必须载入内存，所以Q4下约需67 GB。
+- SWE-bench和HumanEval有什么区别？
+- HumanEval是164道单函数Python题。SWE-bench使用真实的GitHub问题，常需要跨文件修改。SWE-bench Pro与Verified是不同版本，不应直接比较。
+- Qwen3 14B（约9 GB）可以。Mistral Small 3.1（约15 GB）无法完全放下，Llama 4 Scout约需67 GB。
+- 完整基准对比：Qwen3.8-27B（61.7 SWE-bench Pro、24 GB之选）、Llama 4 Scout（MoE、10M上下文、~67 GB显存）、Mistral Small 24B + 遗产模型。
+- Alibaba开放权重模型族，支持119种语言并侧重编码。
+- Meta开放权重模型族，具有非常广泛的生态系统支持。
+- 确定您的主要用例是编码、多语言文本、英文一般Q&A还是创意写作。我们的选择：编码和多语言用Qwen3，英文一般任务用Llama 3.x。
+- 安装Ollama（macOS/Linux/Windows上的单个命令）。拉取所选模型：ollama pull qwen3:8b（编码）或ollama pull llama3.2:3b（一般）。运行：ollama run <model>。
+- 确认许可证是否合适：Qwen3、Mistral 7B和Mistral Small使用Apache 2.0（宽松）。Llama模型使用Llama Community许可证（700M MAU以下免费，需要上方协议）。
+- Llama 3.3 70B -- RAM: 43 GB (Q4_K_M)
+- Mistral Small 3.1 24B -- RAM: 15 GB (Q4_K_M)
+- Mistral 7B v0.3 -- RAM: 4.5 GB (Q4_K_M)
+- Qwen3.8-27B는 소비자용 하드웨어에서 저희가 꼽는 만능 선택입니다. 61.7 SWE-bench Pro(Qwen 발표 수치)를 기록하며 Q4에서 24 GB에 탑재됩니다. Llama 4 Scout 17B(MoE, 10M 컨텍스트, 멀티모달)는 장문 컨텍스트/멀티모달 선택지이나 Q4에서 ~67 GB VRAM이 필요합니다. Mistral Small 3.1 24B는 14 GB로 우수한 RAM 대비 품질 비율을 제공합니다. Qwen3는 코딩과 119개 언어에 탁월하고, Llama 4 Scout는 컨텍스트 길이(10M 토큰)와 멀티모달에
+- Qwen3.8-27B 61.7 SWE-bench Pro(24GB), Llama 4 Scout 10M 컨텍스트, Mistral 80.6% MMLU. 작업별 비교.
+- **이 비교에서 Qwen3.8-27B는 소비자용 하드웨어에서 저희가 꼽는 만능 선택입니다(61.7 SWE-bench Pro, Q4 24 GB). Llama 4 Scout는 10M 컨텍스트와 멀티모달을 지원하나 ~67 GB VRAM이 필요하고, Mistral Small 3.1 24B는 14 GB입니다.**
+- Qwen3.8-27B는 소비자용 하드웨어에서 저희가 꼽는 만능 선택입니다(61.7 SWE-bench Pro, Q4에서 24 GB 탑재). Llama 4 Scout는 장문 컨텍스트/멀티모달 선택지(17B 활성, 10M 컨텍스트)이나 Q4에서 ~67 GB VRAM이 필요합니다. Llama 3.3 70B는 영어 추론에서 여전히 강력합니다. Mistral Small 3.1은 RAM 대비 품질에서 저희의 선택입니다. 모두 Ollama를 통해 실행 가능합니다.
+- Qwen3.8-27B — 소비자용 하드웨어 만능 선택, 밀집 코딩 선택(61.7 SWE-bench Pro), Q4에서 24 GB 탑재
+- Llama 4 Scout 17B(MoE) — 장문 컨텍스트(10M 토큰) 및 멀티모달 선택지, Q4에서 ~67 GB VRAM
+- Mistral Small 3.1 24B — 우수한 RAM 대비 품질(15 GB), 80.6% MMLU
+- Qwen3.8-27B은 소비자용 하드웨어 코딩에서 저희의 선택(SWE-bench 61.7%, Q4에서 24 GB에 적합). Llama 4 Scout는 긴 컨텍스트와 멀티모달에서 선두(10M 컨텍스트, MoE, Q4에서 ~67 GB).
+- **코딩**: Qwen3.8-27B가 저희의 코딩 선택(SWE-bench Pro 61.7, Qwen 발표 수치). 에이전틱 코딩: Mistral Devstral Small 2. IDE 자동완성: Mistral Codestral 22B.
+- **효율성(GB당 품질)**: Mistral Small 3.1 24B는 MMLU 80.6%(Mistral 발표)이며 약 15 GB RAM이 필요합니다.
+- **영어 이외 언어**: Qwen3는 119개 언어를 기본 지원합니다. Llama와 Mistral은 주로 영어에 최적화되어 있습니다.
+- **MoE 장문 컨텍스트(2026년 신규)**: Llama 4 Scout(17B 활성/109B 전체, 16개 전문가, 멀티모달)는 10M 토큰 컨텍스트를 제공하지만 Q4에서 ~67 GB VRAM이 필요합니다. 일반 양자화에서는 24 GB 소비자용 GPU에 맞지 않습니다(1.78비트에서만 가능, ~20 tok/s, Unsloth).
+- **레거시 모델도 여전히 관련성**: Mistral Small 24B, Qwen2.5 14B, Llama 3.1 8B는 여전히 광범위하게 배포되고 있습니다. 아래의 "레거시 벤치마크 참조" 섹션에서 업그레이드 시기와 유지 시기를 다룹니다.
+- 📌 이전 비교를 찾고 계신가요? 아래의 Mistral 24B vs Qwen2.5 14B vs Llama 3.1 8B 레거시 벤치마크로 바로 이동하세요.
+- Qwen3 (2025년 4월), Qwen3.8-27B (SWE-bench 61.7%), Qwen4-35B-A3B
+- Scout (17B 활성/109B MoE, 16개 전문가, 10M 컨텍스트, 멀티모달, ~67 GB VRAM Q4), Maverick (17B 활성/400B MoE), 레거시: 3.3 70B
+- Small 3.1 (24B), Small 4 (119B), Devstral Small 2 (에이전틱), Codestral 22B (FIM/IDE)
+- 벤치마크 비교: Qwen3.8-27B(61.7 SWE-bench Pro, Qwen 발표)가 저희의 밀집 코딩 선택이며 Q4에서 24 GB에 탑재됩니다. SWE-bench(실세계 다중 파일 코딩)는 이제 코딩 모델 평가에서 HumanEval보다 더 중요합니다. Llama 4 Scout는 16개 전문가 MoE 아키텍처(17B 활성/109B 전체)를 사용하지만 Q4에서 ~67 GB VRAM이 필요합니다.
+- **Alibaba의 Qwen3(2025년 4월)와 Qwen3.8-27B(2026년 8월)은 저희의 코딩 선택입니다.** Qwen은 Qwen3.8-27B가 SWE-bench Pro에서 61.7%, GPQA Diamond에서 89.2%를 기록했다고 발표했으며, 이는 벤더 발표 수치입니다. 이전의 Qwen 3.6 27B와 달리 네이티브 비전-언어 모델로, 이미지와 동영상을 텍스트뿐 아니라 직접 이해합니다. Qwen3 패밀리에는 밀집 모델과 MoE 변형(30B-A3B, 235B-A22B)이 모두 포함됩니다.
+- **강점**: [코딩](/ko/local-llms/best-local-llms-for-coding)(Python, JavaScript, SQL, SWE-bench 결과 공개), 수학적 추론, 119개 언어 기본 지원, JSON 모드, 함수 호출, 8B 이상 밀집 모델은 최대 128K 컨텍스트.
+- Qwen3 다국어 지원: 119개 기본 언어(중국어, 일본어, 한국어, 아랍어, 독일어, 프랑스어 등) 대비 영어 위주의 로컬 LLM인 Llama 3.x와 Mistral.
+- **Llama 4(2025년 4월)는 Llama 패밀리에 MoE 아키텍처를 도입했습니다.** Scout(17B 활성/109B 전체, 16개 전문가, 멀티모달)는 1000만 토큰 컨텍스트 윈도우를 제공합니다. 여기서 비교한 모델 중 가장 긴 컨텍스트이지만 Q4에서 ~67 GB VRAM이 필요하며, 일반 양자화에서는 24 GB 소비자용 GPU에 맞지 않습니다(1.78비트에서만 가능, ~20 tok/s, Unsloth). Maverick(17B 활성/400B 전체)은 멀티 GPU 설정을 대상으로 합니다. Llama 3.3 70B는 여전히
+- **강점**: 1000만 컨텍스트 윈도우(Scout), 멀티모달 입력, 강력한 영어 지시 따르기, 매우 넓은 생태계 지원, Llama 3.3 70B 여전히 광범위하게 미세 조정 중.
+- **약점**: 높은 VRAM 요구량(Q4에서 ~67 GB)으로 Scout는 일반 양자화에서 단일 24 GB 소비자용 GPU로 실행 불가. 기본 다국어 지원 없음(Qwen3가 비영어 분야에서 크게 앞섬). Llama 4 Scout 벤치마크 아직 수집 중. Llama 3.3 70B와 Llama 3.1 8B는 여전히 이용 가능하며 널리 미세 조정되는 기반 모델입니다.
+- **Mistral AI는 이 비교에서 파라미터 효율적인 모델을 생산하며 이제 전문화된 변형을 제공합니다.** Mistral Small 3.1 24B는 MMLU 80.6%, MATH 69.3%(Mistral 발표, Meta는 Llama 3.3 70B를 86%, 77%로 발표)를 약 15 GB RAM으로 달성합니다. 우수한 RAM 대비 품질 비율입니다. Devstral Small 2(Mistral AI, 2026)는 에이전틱 코딩(다중 파일 편집, 툴 호출, 디버깅 루프)을 위해 특별히 제작되었습니다. Codestral 22B는 IDE
+- **강점**: 우수한 RAM 대비 품질 비율(Small 3.1), 에이전틱 코딩용 Devstral, IDE/FIM용 Codestral, 강력한 함수 호출 및 툴 사용, 여러 모델에 Apache 2.0 라이선스(상업적 사용 전 각 모델의 라이선스를 확인하십시오), 유럽 출처(프랑스).
+- **약점**: Mistral 7B v0.3는 이제 Qwen3 8B 및 Llama 3.1 8B에 벤치마크에서 밀립니다. Qwen이나 Llama보다 프런티어에서 크기 옵션이 적습니다(단, 전문화가 부분적으로 이를 보완).
+- Mistral Small 3.1 효율성: Q4_K_M에서 15 GB RAM, Llama 3.3 70B는 약 43 GB — GB당 품질이 우수합니다. 추가: Devstral(에이전틱)과 Codestral(IDE 자동완성).
+- 툴 호출(함수 호출)을 통해 모델은 에이전틱 워크플로우에서 외부 API와 도구를 호출할 수 있습니다. 세 패밀리 모두 이를 기본 지원합니다.
+- 추론 집중 작업(수학, 논리, 코드 리뷰)의 경우: DeepSeek-R1(MIT 라이선스, 7B-32B 증류 버전)도 시험해 볼 만합니다. 분석 워크플로우에서는 이 세 모델과 함께 고려하십시오. (DeepSeek는 이후 오픈 웨이트 신세대 모델인 DeepSeek-V4—Flash/Pro—를 출시했습니다. R1/V3는 계속 로컬에서 사용할 수 있습니다.)
+- 61.7 SWE-bench Pro — Qwen 발표 수치, 저희의 코딩 선택
+- 영어 지시 따르기에 강함, Llama 3.3 70B는 ~86% MMLU로 보고됨(참고용, 모델 카드 확인)
+- 119개 기본 언어; Llama와 Mistral은 영어 위주
+- 약 15 GB에서 MMLU 80.6%(Mistral 발표)
+- 작업별 선택 매트릭스: 밀집 코딩은 Qwen3.8-27B(61.7 SWE-bench Pro, Qwen 발표); 에이전틱은 Devstral; IDE 자동완성은 Codestral; Llama 4 Scout는 장문 컨텍스트 선택; Mistral Small 3.1이 우수한 GB당 품질.
+- **3B-4B급**: Qwen3 4B와 Phi-4 Mini 3.8B는 코딩과 수학에서 Llama 3.2 3B보다 강한 것으로 평가되며, Llama 3.2 3B는 일반 영어 용도로 흔히 선택됩니다. 모델 카드를 비교하십시오.
+- **7B-8B급**: Qwen3 8B(~5 GB)와 Llama 3.1 8B(~5.5 GB) 모두 Mistral 7B v0.3보다 강한 것으로 평가됩니다. Qwen3 8B는 [코딩](/ko/local-llms/best-local-llms-for-coding)에서 선두이고, Llama 3.1 8B는 영어 지시 따르기에서 선두입니다.
+- **14B-24B급**: Qwen3 14B와 Mistral Small 3.1 24B가 주요 옵션입니다. Mistral Small 3.1은 더 큰 모델이라 RAM이 더 필요합니다. 직접 작업으로 비교하십시오. Devstral Small 2는 이 티어에서 에이전틱 코딩을 하는 개발자에게 저희의 선택입니다.
+- **MoE급(2025-2026년 신규)**: Llama 4 Scout(17B 활성/109B 전체, 16개 전문가)와 Qwen3.6-35B-A3B(3B 활성/35B 전체, 73.4 SWE-bench Verified)는 Mixture-of-Experts 아키텍처를 사용합니다. 토큰당 파라미터의 일부만 활성화됩니다. Scout는 Q4에서 ~67 GB VRAM이 필요합니다(24 GB GPU에는 1.78비트에서만 맞고, ~20 tok/s, Unsloth). 따라서 소비자 VRAM 효율보다는 장문 컨텍스트/멀티모달 선택지입니다. 더 작은 Mo
+- **70B급**: Llama 3.3 70B는 이 크기에서 로컬 실행이 가능한 잘 알려진 밀집 모델이며, 영어 위주 일반 작업에 좋은 선택입니다. 코딩과 다국어는 RAM이 훨씬 적게 필요한 Qwen3 32B 또는 Qwen3.8-27B를 먼저 비교하십시오.
+- 5개 로컬 LLM 클래스: 3-4B(Llama 3.2 3B, ~2 GB), 7-8B(Qwen3 8B, ~5 GB), MoE 장문 컨텍스트(Llama 4 Scout, Q4에서 ~67 GB), 14-24B(Mistral Small 3.1, ~15 GB), 70B(Llama 3.3 70B, Q4에서 ~43 GB) — 모두 Ollama를 통해 실행 가능.
+- Mistral Small 24B vs Qwen2.5 14B vs Llama 3.1 8B: 레거시 벤치마크 참조
+- 많은 개발자들이 여전히 이전 세대를 실행합니다: Mistral Small 24B(2024), Qwen2.5 14B(2024), Llama 3.1 8B(2024). 이 모델들은 Ollama에서 계속 이용 가능하며 프로덕션에서 광범위하게 배포되고 있습니다. 이 섹션에서는 아직 업그레이드하지 않은 팀을 위해 직접 비교하고, Qwen 3, Llama 4 또는 현재 Mistral로 업그레이드하는 것이 적절한 시기를 설명합니다. 발표된 수치는 Qwen2.5-14B-Instruct가 MATH 80.0%, HumanEval 83.5%(Qwen),
+- **Mistral Small 24B**는 세 모델 중 가장 큽니다(24B, Q4에서 약 14 GB). 여유 메모리보다 품질이 중요한 16 GB 이상 머신에 적합합니다.
+- **Qwen2.5 14B**는 약 9 GB로 HumanEval 83.5%, MATH 80.0%(Qwen 발표)를 기록합니다. 코드 생성을 우선하는 12–16 GB 개발자에게 적합합니다.
+- **Llama 3.1 8B**는 매우 넓은 생태계 지원을 갖추고 있습니다. 많은 파인튜닝, 많은 튜토리얼, 많은 커뮤니티 도움. 처음 사용자나 광범위한 커뮤니티 자원이 필요한 팀에 최적입니다.
+- **Qwen2.5 14B → Qwen3.8-27B 업그레이드 시기**: 더 강한 에이전틱 코딩이 필요하고(Qwen 발표 기준 Qwen3.8-27B는 SWE-bench Pro 61.7) 24 GB GPU나 32 GB Mac이 있는 경우입니다.
+- **Llama 3.1 8B → Llama 4 Scout 업그레이드 시기**: Q4에서 ~67 GB+ VRAM이 있는 경우에만(Scout의 16개 전문가 MoE는 17B/109B 파라미터를 활성화하지만 Q4에서 ~67 GB가 필요하고, 1.78비트에서만 24 GB GPU에 맞음, ~20 tok/s, Unsloth) 그리고 10M 토큰 컨텍스트(Llama 3.3의 128K 대비) 또는 멀티모달 입력이 필요한 경우. 단일 24 GB 소비자용 GPU에서는 Qwen3.8-27B(Q4에서 24 GB 탑재)가 더 나은 업그레이드입니다.
+- • **RAM 8 GB, 일반 채팅**: Llama 3.1 8B 또는 Mistral 7B v0.3 유지.
+- • **RAM 12-16 GB, 코딩**: Qwen2.5 14B를 유지하거나 Devstral Small 2(15 GB)를 시험하십시오. Qwen3.8-27B는 24 GB 카드가 필요합니다.
+- • **VRAM 24 GB**: Qwen3.8-27B(Q4에서 24 GB 탑재) 사용 — 소비자용 하드웨어 만능 선택. Llama 4 Scout(MoE, 10M 컨텍스트, Q4에서 ~67 GB)는 장문 컨텍스트나 멀티모달 입력이 필요한 멀티 GPU 또는 워크스테이션 리그용.
+- **일본 및 METI**: METI의 AI 거버넌스 지침은 기업 배포 시 모델의 출처와 성능을 문서화하도록 권장하며, Qwen3, Llama 3.x/4, Mistral 모두 인용할 수 있는 모델 카드나 기술 보고서를 공개합니다. 비공개 인프라에서 운영하면 데이터가 자체 네트워크 안에 머물지만, 보고 등의 의무가 적용되는지는 사용 목적에 따라 다르므로 법률 전문가에게 확인하십시오. Qwen3는 119개 언어 중 일본어 기본 토큰화를 지원하여 일본어 워크로드의 유력한 후보입니다.
+- **중국 및 CAC**: 중국 인터넷정보판공실(CAC)이 관할하는 2023년 생성형 AI 서비스 잠정 조치는 주로 중국 내 일반 대중에게 제공되는 서비스를 대상으로 하며, 개별 배포가 적용 대상인지는 제공 방식에 따라 다르므로 현지 전문가에게 확인하십시오. Qwen3(Alibaba)는 119개 기본 언어 중 중국어 사용을 염두에 두고 만들어졌습니다. Kimi K2.6(Moonshot AI, 1T 전체/32B 활성 MoE, Modified MIT 라이선스, Moonshot 발표 기준 58.6 SWE-Bench Pro)도 중국 출처이지
+- MoE VRAM 오독. Llama 4 Scout는 109B 총 파라미터이지만 토큰당 17B만 활성화됩니다. 그러나 Q4에서 여전히 ~67 GB VRAM이 필요합니다(모든 전문가가 상주해야 함). 17B 밀집 모델이 사용할 ~14 GB가 아닙니다. 일반 양자화에서는 24 GB 소비자용 GPU에 맞지 않습니다(1.78비트에서만 가능, ~20 tok/s, Unsloth). 활성 파라미터 수가 아닌 실제 VRAM 발자국과 벤치마크로 비교하십시오.
+- 하드웨어가 Qwen3.8-27B를 감당하는데도 이전 Qwen3 크기를 유지하는 것. Qwen3.8은 27B 모델로만 제공되므로(Ollama 18 GB) 작은 머신에는 Qwen3 8B와 14B가 여전히 적합합니다. 24 GB GPU나 32 GB Mac이 있다면, 파인튜닝에 묶여 있지 않는 한 Qwen3.8-27B로 옮기십시오.
+- Mistral Small 3.1 간과: 많은 사용자들이 Small 3.1(24B)이 30+ GB RAM을 요구한다고 생각해 건너뜁니다. Ollama 기본 다운로드가 약 15 GB이므로 24 GB GPU에 들어갑니다.
+- 소비자용 하드웨어 만능 선택: Qwen3.8-27B(61.7 SWE-bench Pro, Q4에서 24 GB 탑재). 코딩과 다국어 작업: Qwen3.8-27B 또는 Qwen3 8B. 장문 컨텍스트(10M 토큰) 또는 멀티모달 입력: Llama 4 Scout(Q4에서 ~67 GB VRAM 필요). GB당 최대 품질: Mistral Small 3.1. 실제 워크로드의 샘플 프롬프트로 테스트하십시오.
+- Llama 4 Scout는 16개 전문가 Mixture-of-Experts(MoE) 아키텍처를 사용합니다. 109B 전체 파라미터 중 토큰당 17B가 활성화되며 멀티모달입니다. 모든 전문가가 상주해야 하므로 Q4에서 ~67 GB VRAM이 필요합니다(17B 밀집 모델이 사용할 ~14 GB가 아님). 일반 양자화에서는 24 GB 소비자용 GPU에 맞지 않습니다. 1.78비트에서만 가능(~20 tok/s, Unsloth). 장점은 10M 토큰 컨텍스트 윈도우로, 여기서 비교한 모델 중 가장 깁니다. Llama 3.3 70B는 밀집 모델
+- Qwen3를 유지해야 합니까, Qwen3.8로 옮겨야 합니까?
+- Qwen3.8-27B(Qwen 발표 기준 61.7 SWE-bench Pro)로 옮기십시오. 24 GB GPU나 32 GB Mac이 있다면 이 비교에서 저희가 꼽는 밀집 코딩 모델입니다. Qwen3.8은 현재 Ollama에서 27B 모델로만 제공되므로(18 GB), 8–16 GB 기기에서는 Qwen3 8B와 14B가 여전히 적합한 선택입니다. 기존 파인튜닝이나 워크플로우가 Qwen3의 특정 동작에 의존하는 경우에만 Qwen3에 머무르십시오.
+- 네, 모두 8 GB에서 Q4 양자화로 7B 모델을 실행할 수 있습니다. Qwen3 8B는 ~5 GB, Llama 3.1 8B는 ~5.5 GB, Mistral 7B는 Q4_K_M에서 ~4.5 GB를 사용합니다. Llama 4 Scout(MoE)는 8 GB에 맞지 않습니다. Q4에서 ~67 GB VRAM이 필요합니다.
+- 소비자용 선택에는 필요하지 않습니다. RTX 5070(12 GB)으로 7B 모델을 편안하게 실행합니다. 24 GB GPU로 Q4에서 Qwen3.8-27B를 실행할 수 있습니다(소비자용 하드웨어 만능 선택). Llama 4 Scout는 Q4에서 ~67 GB가 필요하며, 단일 소비자용 카드가 아닌 멀티 GPU 또는 워크스테이션 리그입니다. RTX 5090은 70B+ 밀집 모델을 실행하지 않는 한 과도합니다.
+- 8GB 티어: Qwen3 8B. 밀집 코딩 선택: Qwen3.8-27B(61.7 SWE-bench Pro). 에이전틱 다중 파일 워크플로우: Devstral Small 2. IDE 자동완성(FIM): Codestral 22B.
+- Mistral Small 3.1 24B(Q4_K_M에서 15 GB) — 16 GB RAM에서 저희의 품질 선택(80.6% MMLU). 대안: 여유 있는 코딩을 위해 Q4_K_M(9 GB)에서 Qwen3 14B. Qwen3.8-27B(저희의 밀집 코딩 선택, 61.7 SWE-bench Pro)는 ~24 GB가 필요해 16 GB에는 맞지 않습니다. 16 GB에서 Llama 3.3 70B는 피하십시오 — 43 GB가 필요합니다.
+- Qwen 4 27B나 여기서 비교한 것보다 새로운 모델이 있습니까?
+- Ollama에는 Qwen4의 27B 버전이 없습니다. Qwen은 2026년 12월에 [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)를 공개했습니다(Apache 2.0, 총 35B·활성 3B 파라미터, 1M 컨텍스트). [Ollama](https://ollama.com/library/qwen4)의 기본 다운로드는 약 36–37 GB이므로 해당 양자화로는 24 GB GPU에 들어가지 않습니다. Meta의 더 새로운 오픈 웨이트 모델은 [Muse Glimmer 30B](https:
+- Mistral Small 4, Medium 3.5, Large 4와 Qwen3.8-27B 중 로컬에서 돌아가는 것은 무엇입니까?
+- 24 GB GPU 한 장이라면 Qwen3.8-27B가 현실적인 선택입니다. [Mistral Small 4](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)는 총 119B, 활성 6.5B 파라미터의 Mixture-of-Experts 모델입니다(Apache 2.0, 256K 컨텍스트). [Mistral Medium 3.5](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B)는 수정 MIT 라이선스의 128B 밀집 모델이며, M
+- 기업용·다국어 용도로는 Llama, Mistral, Qwen 중 어느 것이 좋습니까?
+- 모든 기업에 맞는 승자는 없으며 라이선스, 언어, 하드웨어가 결정합니다. Qwen3는 119개 언어와 방언을 지원하며 밀집 모델은 Apache 2.0입니다. Mistral Small 3.1은 Apache 2.0이고 20여 개 언어를 명시하며 24 GB GPU에 들어갑니다. Llama 3.3은 Meta 커뮤니티 라이선스로 8개 언어를 명시하고, Llama 4 라이선스는 EU 소재 사용자와 기업의 멀티모달 모델 사용을 제한합니다. 자체 문서와 언어로 후보를 시험하고 각 라이선스를 확인하십시오.
+- Mistral Small 24B, Qwen2.5 14B, Llama 3.1 8B의 도구 호출과 추론은 어떻습니까?
+- 세 모델 모두 Ollama에서 도구 호출을 지원합니다. 다운로드 크기는 Mistral Small 24B 약 14 GB, Qwen2.5 14B 약 9 GB, Llama 3.1 8B 약 4.9 GB입니다. Qwen은 Qwen2.5-14B-Instruct의 MATH 80.0%, HumanEval 83.5%를 발표했고, Meta는 Llama 3.1 8B Instruct의 MATH 51.9%, HumanEval 72.6%, 도구 사용 지표 API-Bank 82.6%, BFCL 76.1%를 발표했습니다. 업체마다 시험 조건이 다르므로 참고치로
+- 가장 많은 언어를 지원하는 로컬 LLM은 무엇인가요?
+- 이 세 패밀리 중 Qwen3가 119개 언어·방언으로 가장 넓은 범위를 밝히고 있습니다. Llama 3.3은 8개, Llama 4는 12개, Mistral Small 3.1은 약 24개입니다.
+- VRAM이 제한적일 때 효율적인 로컬 LLM은 무엇인가요?
+- Mistral Small 3.1 24B는 약 15 GB가 필요하며 Mistral은 MMLU 80.6%를 발표했습니다. 메모리가 더 적다면 Qwen3 8B(약 5 GB)나 Llama 3.2 3B(약 2 GB)를 고려하십시오.
+- Qwen이 코딩에서 클라우드 모델을 대체할 수 있나요?
+- Python, JavaScript, SQL의 일상적인 작업에는 충분할 수 있습니다. Qwen은 Qwen3.8-27B의 SWE-bench Pro를 61.7로 발표했습니다. 복잡한 다중 파일 리팩터링은 보통 최신 클라우드 모델이 앞서므로 직접 작업으로 시험하십시오.
+- Q4에서 약 4.5 GB라 메모리가 적은 시스템에서 여전히 쓸 수 있습니다. 비슷한 크기의 Qwen3 8B와 Llama 3.1 8B가 더 강한 것으로 평가됩니다.
+- Llama Community License는 월간 활성 사용자 7억 명 미만이면 상업적 이용이 무료이며, 그 이상은 Meta의 별도 라이선스가 필요합니다. Llama 4 라이선스는 EU에 기반한 사용자와 기업의 멀티모달 모델 이용도 제한합니다. 배포 전에 최신 조항을 확인하십시오.
+- 이 모델들을 완전히 오프라인으로 실행할 수 있나요?
+- 추론은 가능합니다. 모델을 내려받은 뒤에는 Qwen, Llama, Mistral을 인터넷 연결이나 API 키 없이 Ollama나 LM Studio로 실행할 수 있습니다. 요구 사항이 엄격하다면 도구의 원격 측정과 업데이트 설정을 확인하십시오.
+- Llama 3.2 3B가 첫 모델로 자주 쓰입니다. 약 2 GB이고 입문자용 자료가 많으며 ollama run llama3.2:3b로 실행합니다.
+- 세 패밀리 모두 Ollama에서 도구 호출을 지원합니다. Mistral은 Mistral Small 3.1이 함수 호출에 맞게 만들어졌다고 설명합니다. 안정성은 직접 사용하는 도구 스키마로 확인하십시오.
+- 어떤 GGUF 채팅 모델을 내려받아야 하나요?
+- 메모리에 따라 다릅니다. 약 8 GB라면 Q4_K_M의 Qwen3 8B나 Llama 3.2 3B, 16 GB라면 Qwen3 14B(약 9 GB), 24 GB GPU라면 Mistral Small 3.1(약 15 GB)이나 Qwen3.8-27B(약 18 GB)입니다.
+- Llama 4 Scout의 MoE는 무슨 뜻인가요?
+- Mixture-of-Experts는 토큰마다 파라미터의 일부만 활성화된다는 뜻입니다. Scout는 109B 중 17B입니다. 그래도 모든 전문가가 메모리에 있어야 하므로 Q4에서 약 67 GB가 필요합니다.
+- SWE-bench와 HumanEval은 어떻게 다른가요?
+- HumanEval은 함수 하나짜리 Python 문제 164개입니다. SWE-bench는 여러 파일을 고쳐야 하는 경우가 많은 실제 GitHub 이슈를 사용합니다. SWE-bench Pro와 Verified는 서로 다른 버전이므로 직접 비교해서는 안 됩니다.
+- 12 GB VRAM에 맞는 모델은 무엇인가요?
+- Qwen3 14B(약 9 GB)는 맞습니다. Mistral Small 3.1(약 15 GB)은 전부 올라가지 않으며 Llama 4 Scout는 약 67 GB가 필요합니다.
+- [Meta AI. (2025). Llama 4 모델 카드.](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — Llama 4 Scout/Maverick MoE, 10M 컨텍스트 윈도우의 공식 벤치마크 및 아키텍처.
+- [Mistral AI. (2026). Devstral Small 2.](https://ollama.com/library/devstral-small-2) — 에이전틱 코딩 모델의 아키텍처 및 벤치마크.
+- [Mistral AI. (2025). Codestral.](https://ollama.com/library/codestral) — IDE 자동완성을 위한 FIM 최적화 코딩 모델.
+- [Meta AI. (2024). Llama 3.3 모델 카드.](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) — Llama 3.3 70B의 공식 벤치마크 데이터(레거시, 여전히 널리 사용됨).
+- [Qwen. Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen. Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/)
+- [Qwen. Qwen2.5 announcement](https://qwenlm.github.io/blog/qwen2.5-llm/)
+- [Qwen. Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Meta. Llama 3.1 8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama. llama4](https://ollama.com/library/llama4)
+- [Ollama. muse-glimmer](https://ollama.com/library/muse-glimmer)
+- [Mistral AI. Mistral Small 3.1 model card](https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503)
+- [Mistral AI. Mistral Small 4 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- **2026-05-17:** Mistral Small 24B, Qwen2.5 14B, Llama 3.1 8B를 비교하는 레거시 벤치마크 참조 섹션 추가. 레거시 및 현재 모델 검색을 연결하도록 제목 업데이트.
+- 전체 벤치마크 비교: Qwen3.8-27B(61.7 SWE-bench Pro, 24 GB 선택), Llama 4 Scout(MoE, 10M 컨텍스트, ~67 GB VRAM), Mistral Small 24B + 레거시 Mistral 24B/Qwen2.5 14B/Llama 3.1 8B.
+- 이용 가능한 VRAM을 확인하십시오: 5 GB(8B 모델), 24 GB(gpt-oss:20b/중급), 24 GB(Q4에서 Qwen3.8-27B), 40+ GB(70B+), 또는 ~67 GB+(Q4에서 Llama 4 Scout).
+- Qwen3.8-27B는 SWE-bench Pro 61.7(Qwen 발표, 24 GB 만능 선택), Llama 4 Scout는 컨텍스트 선택(10M 토큰, Q4에서 ~67 GB 필요), Mistral이 GB당 품질 극대화(Small 3.1, 15 GB).
+- 코딩/다국어/범용: Qwen3. 장문 컨텍스트/멀티모달(~67 GB 필요): Llama 4 Scout. 영어 추론: Llama 3.3. RAM 제한: Mistral Small 3.1. 에이전틱 코딩: Devstral. IDE: Codestral.
+- Ollama 사용: `ollama run qwen3:8b`, `ollama run llama4:scout`, `ollama run mistral-small3.1`, 또는 `ollama run devstral-small-2`로 다운로드하여 실행하십시오.
+- 코딩용 밀집 모델 선택. 61.7 SWE-bench Pro(Qwen 발표 수치), 119개 언어, Ollama 18 GB 다운로드(Q4_K_M), 24 GB 카드 권장.
+- 장문 컨텍스트 및 멀티모달 선택. 17B 활성/109B 전체, 16개 전문가, 10M 토큰 컨텍스트, 멀티모달, Q4에서 ~67 GB VRAM(24 GB에는 1.78비트에서만 맞음).
+- 우수한 GB당 품질. 80.6% MMLU, 약 15 GB RAM(Q4_K_M).
+- 에이전틱 코딩 워크플로우 선택. 다중 파일 편집, 툴 호출, 디버깅 루프를 위해 특별 제작됨, 16 GB RAM.
+- IDE 자동완성(FIM) 선택. Continue.dev, Cursor, VSCode 확장을 위한 fill-in-the-middle 최적화, 15 GB RAM.
+- 코딩용 8B 선택. 다국어, 5 GB RAM(Q4_K_M).
+- 여전히 널리 사용됨. 86% MMLU, 88.4% HumanEval, 우수한 영어 지시 따르기, 43 GB RAM(Q4_K_M).
+- 아래 슬라이드 덱에서 다루는 내용: Qwen3.8-27B vs Llama 4 Scout vs Mistral 벤치마크 비교(SWE-bench, MoE VRAM 현실), 작업별 최적 모델(24 GB 만능 선택, 코딩, 다국어, 장문 컨텍스트, RAM 효율), MoE 티어를 포함한 규모별 비교, 에이전틱 코딩용 Devstral, IDE용 Codestral, Ollama 빠른 시작 명령어. 로컬 LLM 모델 선택 참조 카드로 PDF를 다운로드하십시오.
