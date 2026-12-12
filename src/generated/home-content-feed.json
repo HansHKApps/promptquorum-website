@@ -34267,7 +34267,7 @@
     "title": "Continue.dev Review: Why the Open-Source Coding Assistant Shut Down",
     "excerpt": "Continue.dev shut down in June 2026 after Cursor acquired Continue Dev, Inc. Here is what it did, why it ended, and where its 35,800 GitHub stars' worth of users went next.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34276,7 +34276,7 @@
     "title": "Continue.dev Review: Warum der Open-Source-Coding-Assistent eingestellt wurde",
     "excerpt": "Continue.dev wurde im Juni 2026 eingestellt, nachdem Cursor Continue Dev, Inc. übernommen hatte. Hier lesen Sie, was das Tool konnte, warum es endete, und wohin die Nutzer der 35.800 GitHub-Stars als Nächstes gingen.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34285,7 +34285,7 @@
     "title": "Continue.dev Review : pourquoi l'assistant de code open source a fermé",
     "excerpt": "Continue.dev a fermé en juin 2026 après le rachat de Continue Dev, Inc. par Cursor. Voici ce que faisait l'outil, pourquoi il s'est arrêté, et où sont partis les utilisateurs de ses 35 800 étoiles GitHub.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34294,7 +34294,7 @@
     "title": "Continue.devレビュー：オープンソースのコーディングアシスタントが終了した理由",
     "excerpt": "Continue.devは、CursorがContinue Dev, Inc.を買収した後、2026年6月に終了しました。何をするツールだったのか、なぜ終了したのか、GitHubスター35,800超のユーザーがどこへ移ったのかをまとめました。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34303,7 +34303,7 @@
     "title": "Continue.dev评测：这款开源编程助手为何停止运营",
     "excerpt": "Continue.dev在Cursor收购Continue Dev, Inc.之后，于2026年6月停止运营。以下是它曾经的功能、停止运营的原因，以及其35,800个GitHub星标背后的用户后来去了哪里。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34312,7 +34312,7 @@
     "title": "Continue.dev Review: por qué cerró el asistente de código open source",
     "excerpt": "Continue.dev cerró en junio de 2026 después de que Cursor adquiriera Continue Dev, Inc. Esto es lo que hacía, por qué terminó, y a dónde fueron los usuarios de sus 35.800 estrellas en GitHub.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34321,7 +34321,7 @@
     "title": "Continue.dev Review: por que o assistente de código open source encerrou",
     "excerpt": "O Continue.dev encerrou as atividades em junho de 2026, após a Cursor adquirir a Continue Dev, Inc. Veja o que a ferramenta fazia, por que terminou, e para onde foram os usuários por trás de suas 35.800 estrelas no GitHub.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34330,7 +34330,7 @@
     "title": "مراجعة Continue.dev: لماذا توقف مساعد البرمجة مفتوح المصدر",
     "excerpt": "توقف Continue.dev في يونيو 2026 بعد استحواذ Cursor على شركة Continue Dev, Inc. إليك ما كان يفعله، ولماذا انتهى، وإلى أين انتقل مستخدمو أكثر من 35,800 نجمة على GitHub.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34339,7 +34339,7 @@
     "title": "Continue.dev 리뷰: 오픈소스 코딩 어시스턴트가 종료된 이유",
     "excerpt": "Continue.dev는 Cursor가 Continue Dev, Inc.를 인수한 후 2026년 6월 서비스를 종료했습니다. 이 도구가 무엇을 했는지, 왜 끝났는지, GitHub 스타 35,800개 이상을 보유했던 사용자들이 어디로 갔는지 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/continue-dev-review",
     "cluster": "power-local-llm"
   },
@@ -34753,7 +34753,7 @@
     "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
     "excerpt": "faster-whisper review: the MIT-licensed CTranslate2-based Python library for fast local speech-to-text. History, install steps, real Python code, license, and when to use whisper.cpp instead.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34762,7 +34762,7 @@
     "title": "faster-whisper-Rezension: Lokale Spracherkennung mit CTranslate2-Beschleunigung",
     "excerpt": "faster-whisper-Rezension: die MIT-lizenzierte, CTranslate2-basierte Python-Bibliothek für schnelle lokale Spracherkennung. Geschichte, Installation, echter Python-Code, Lizenz und wann whisper.cpp die bessere Wahl ist.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34771,7 +34771,7 @@
     "title": "faster-whisper: avis — reconnaissance vocale locale accélérée par CTranslate2",
     "excerpt": "Avis faster-whisper : la bibliothèque Python sous licence MIT basée sur CTranslate2 pour une reconnaissance vocale locale rapide. Histoire, installation, vrai code Python, licence, et quand préférer whisper.cpp.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34780,7 +34780,7 @@
     "title": "faster-whisperレビュー:CTranslate2で高速化したローカル音声認識",
     "excerpt": "faster-whisperレビュー:CTranslate2ベースのMITライセンスPythonライブラリによる高速ローカル音声認識。歴史、インストール手順、実際のPythonコード、ライセンス、whisper.cppを選ぶべき場面を解説。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34789,7 +34789,7 @@
     "title": "faster-whisper评测:CTranslate2加速的本地语音识别",
     "excerpt": "faster-whisper评测:基于CTranslate2的MIT许可证Python库,用于快速本地语音识别。历史、安装步骤、真实Python代码、许可证,以及何时应选择whisper.cpp。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34798,7 +34798,7 @@
     "title": "faster-whisper: análisis — reconocimiento de voz local acelerado con CTranslate2",
     "excerpt": "Análisis de faster-whisper: la biblioteca Python con licencia MIT basada en CTranslate2 para reconocimiento de voz local rápido. Historia, instalación, código Python real, licencia y cuándo usar whisper.cpp.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34807,7 +34807,7 @@
     "title": "faster-whisper: análise — reconhecimento de voz local acelerado com CTranslate2",
     "excerpt": "Análise do faster-whisper: a biblioteca Python com licença MIT baseada em CTranslate2 para reconhecimento de voz local rápido. História, instalação, código Python real, licença e quando usar o whisper.cpp.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34816,7 +34816,7 @@
     "title": "مراجعة faster-whisper: تحويل كلام محلي مُسرَّع بـ CTranslate2",
     "excerpt": "مراجعة faster-whisper: مكتبة Python برخصة MIT مبنية على CTranslate2 لتحويل كلام محلي سريع. التاريخ، خطوات التثبيت، كود Python حقيقي، الرخصة، ومتى تختار whisper.cpp بدلًا منه.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -34825,7 +34825,7 @@
     "title": "faster-whisper 리뷰: CTranslate2로 가속한 로컬 음성 인식",
     "excerpt": "faster-whisper 리뷰: CTranslate2 기반 MIT 라이선스 Python 라이브러리로 빠른 로컬 음성 인식을 구현합니다. 역사, 설치 단계, 실제 Python 코드, 라이선스, whisper.cpp를 선택해야 할 때를 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/faster-whisper-review",
     "cluster": "power-local-llm"
   },
@@ -39046,7 +39046,7 @@
     "title": "Multica Review: A Workspace for AI Coding Agents",
     "excerpt": "Multica is a self-hosted workspace for assigning and reviewing work from AI coding agents like Claude Code and Cursor. Install, pricing, license, and star-count facts for 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39055,7 +39055,7 @@
     "title": "Multica Review: Arbeitsbereich für KI-Coding-Agenten",
     "excerpt": "Multica ist ein selbst gehosteter Arbeitsbereich zum Zuweisen und Prüfen von Arbeit durch KI-Coding-Agenten wie Claude Code und Cursor. Installation, Preise, Lizenz und Sterne-Fakten für 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39064,7 +39064,7 @@
     "title": "Multica: avis sur cet espace de travail pour agents IA",
     "excerpt": "Multica est un espace de travail auto-hébergé pour assigner et réviser le travail d'agents de codage IA comme Claude Code et Cursor. Installation, tarifs, licence et étoiles GitHub pour 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39073,7 +39073,7 @@
     "title": "Multicaレビュー:AIコーディングエージェント管理ワークスペース",
     "excerpt": "MulticaはClaude CodeやCursorなどAIコーディングエージェントの作業を割り当て・レビューするセルフホスト型ワークスペース。2026年版のインストール、料金、ライセンス、スター数の実態を解説。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39082,7 +39082,7 @@
     "title": "Multica评测:AI编程智能体协作工作台",
     "excerpt": "Multica是一个自托管工作台,用于分配和审查Claude Code、Cursor等AI编程智能体完成的工作。2026年安装、定价、许可证与星标数真相解析。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39091,7 +39091,7 @@
     "title": "Multica: reseña del espacio de trabajo para agentes IA",
     "excerpt": "Multica es un espacio de trabajo autoalojado para asignar y revisar el trabajo de agentes de codificación de IA como Claude Code y Cursor. Instalación, precios, licencia y estrellas de GitHub para 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39100,7 +39100,7 @@
     "title": "Multica: análise do workspace para agentes de IA",
     "excerpt": "Multica é um workspace auto-hospedado para atribuir e revisar o trabalho de agentes de codificação de IA como Claude Code e Cursor. Instalação, preços, licença e estrelas do GitHub em 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39109,7 +39109,7 @@
     "title": "مراجعة Multica: مساحة عمل لوكلاء البرمجة بالذكاء الاصطناعي",
     "excerpt": "Multica مساحة عمل ذاتية الاستضافة لتعيين ومراجعة عمل وكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCursor. التثبيت والتسعير والترخيص وحقائق نجوم GitHub لعام 2026.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39118,7 +39118,7 @@
     "title": "Multica 리뷰: AI 코딩 에이전트 관리 워크스페이스",
     "excerpt": "Multica는 Claude Code, Cursor 같은 AI 코딩 에이전트의 작업을 배정하고 검토하는 셀프호스팅 워크스페이스입니다. 2026년 설치, 요금, 라이선스, 스타 수 실태를 정리했습니다.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-09-14",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/multica-review",
     "cluster": "power-local-llm"
   },
@@ -39856,7 +39856,7 @@
     "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
     "excerpt": "SwarmUI (formerly StableSwarmUI) is a free, MIT-licensed multi-GPU web UI built on ComfyUI. Setup, SwarmUI vs ComfyUI, supported models and install steps.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39865,7 +39865,7 @@
     "title": "SwarmUI-Rezension: Die Multi-GPU-Weboberfläche für Stable Diffusion",
     "excerpt": "SwarmUI (früher StableSwarmUI) ist eine kostenlose, MIT-lizenzierte Multi-GPU-Weboberfläche auf ComfyUI-Basis. Installation, SwarmUI vs. ComfyUI und Modelle.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39874,7 +39874,7 @@
     "title": "Avis SwarmUI: l'interface web multi-GPU pour Stable Diffusion",
     "excerpt": "SwarmUI (ex-StableSwarmUI) est une interface web multi-GPU gratuite sous licence MIT, basée sur ComfyUI. Installation, SwarmUI vs ComfyUI et modèles.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39883,7 +39883,7 @@
     "title": "SwarmUIレビュー:マルチGPU対応のStable Diffusion用Web UI",
     "excerpt": "SwarmUI(旧StableSwarmUI)は、ComfyUIをベースにした無料のMITライセンス対応マルチGPU Web UIです。インストール手順(使い方)とComfyUIとの違いを解説。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39892,7 +39892,7 @@
     "title": "SwarmUI评测:支持多GPU的Stable Diffusion网页界面",
     "excerpt": "SwarmUI(原StableSwarmUI)是基于ComfyUI的免费、MIT许可多GPU网页界面。涵盖安装方法、SwarmUI与ComfyUI的区别以及支持的模型。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39901,7 +39901,7 @@
     "title": "Reseña de SwarmUI: la interfaz web multi-GPU para Stable Diffusion",
     "excerpt": "SwarmUI (antes StableSwarmUI) es una interfaz web multi-GPU gratuita con licencia MIT basada en ComfyUI. Instalación, SwarmUI vs. ComfyUI y modelos.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39910,7 +39910,7 @@
     "title": "Análise do SwarmUI: a interface web multi-GPU para Stable Diffusion",
     "excerpt": "SwarmUI (antes StableSwarmUI) é uma interface web multi-GPU gratuita, com licença MIT, baseada no ComfyUI. Instalação, SwarmUI vs ComfyUI e modelos.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39919,7 +39919,7 @@
     "title": "مراجعة SwarmUI: واجهة الويب متعددة GPU لـ Stable Diffusion",
     "excerpt": "SwarmUI (سابقًا StableSwarmUI) واجهة ويب مجانية متعددة GPU بترخيص MIT مبنية على ComfyUI. التثبيت والفرق بين SwarmUI وComfyUI والنماذج المدعومة.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39928,7 +39928,7 @@
     "title": "SwarmUI 리뷰: 멀티 GPU를 지원하는 Stable Diffusion 웹 UI",
     "excerpt": "SwarmUI(구 StableSwarmUI)는 ComfyUI 기반의 무료 MIT 라이선스 멀티 GPU 웹 UI입니다. 설치 방법, SwarmUI와 ComfyUI의 차이, 지원 모델을 정리했습니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-09",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39937,7 +39937,7 @@
     "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
     "excerpt": "Fooocus review 2026: the beginner-friendly local Stable Diffusion UI from ControlNet creator lllyasviel — real VRAM requirements, GPL-3.0 license, and honest maintenance status (LTS/bug-fixes-only since 2024).",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -39946,7 +39946,7 @@
     "title": "Fooocus-Rezension: Die einfachste lokale Stable-Diffusion-Oberfläche",
     "excerpt": "Fooocus-Rezension 2026: die einsteigerfreundliche lokale Stable-Diffusion-UI von ControlNet-Entwickler lllyasviel — reale VRAM-Anforderungen, GPL-3.0-Lizenz und ehrlicher Wartungsstatus (LTS/nur Bugfixes seit 2024).",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -39955,7 +39955,7 @@
     "title": "Fooocus: test de l'interface Stable Diffusion locale la plus simple",
     "excerpt": "Fooocus, test 2026 : l'UI Stable Diffusion locale la plus accessible aux débutants, du créateur de ControlNet lllyasviel — besoins réels en VRAM, licence GPL-3.0 et état de maintenance honnête (LTS/correctifs seuls depuis 2024).",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -39964,7 +39964,7 @@
     "title": "Fooocusレビュー:最もシンプルなローカルStable Diffusion UI",
     "excerpt": "Fooocusレビュー2026:ControlNet開発者lllyasvielによる初心者向けローカルStable Diffusion UI — 実際のVRAM要件、GPL-3.0ライセンス、正直なメンテナンス状況(2024年以降LTS/バグ修正のみ)。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -39973,7 +39973,7 @@
     "title": "Fooocus评测:最简单的本地Stable Diffusion界面",
     "excerpt": "Fooocus评测2026:ControlNet开发者lllyasviel打造的新手友好型本地Stable Diffusion UI——真实VRAM需求、GPL-3.0许可证,以及诚实的维护状态(2024年起仅提供LTS/漏洞修复)。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -39982,7 +39982,7 @@
     "title": "Fooocus: Análisis de la interfaz local de Stable Diffusion más sencilla",
     "excerpt": "Fooocus, análisis 2026: la UI local de Stable Diffusion más fácil para principiantes, del creador de ControlNet, lllyasviel — requisitos reales de VRAM, licencia GPL-3.0 y estado de mantenimiento honesto (LTS/solo bugs desde 2024).",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -39991,7 +39991,7 @@
     "title": "Fooocus: Análise da interface local de Stable Diffusion mais simples",
     "excerpt": "Fooocus, análise 2026: a UI local de Stable Diffusion mais fácil para iniciantes, do criador do ControlNet, lllyasviel — requisitos reais de VRAM, licença GPL-3.0 e status de manutenção honesto (LTS/apenas correções desde 2024).",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -40000,7 +40000,7 @@
     "title": "مراجعة Fooocus: أبسط واجهة محلية لـ Stable Diffusion",
     "excerpt": "مراجعة Fooocus 2026: أسهل واجهة محلية لـ Stable Diffusion للمبتدئين، من مطوّر ControlNet لللyasviel — متطلبات VRAM الحقيقية، رخصة GPL-3.0، وحالة صيانة صريحة (LTS/إصلاح أخطاء فقط منذ 2024).",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -40009,7 +40009,7 @@
     "title": "Fooocus 리뷰: 가장 간단한 로컬 Stable Diffusion UI",
     "excerpt": "Fooocus 리뷰 2026: ControlNet 개발자 lllyasviel이 만든 초보자 친화적 로컬 Stable Diffusion UI — 실제 VRAM 요구 사항, GPL-3.0 라이선스, 그리고 정직한 유지 관리 상태(2024년 이후 LTS/버그 수정만 진행).",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/fooocus-review",
     "cluster": "power-local-llm"
   },
@@ -52249,7 +52249,7 @@
     "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
     "excerpt": "Krita AI Diffusion review: GPL-3.0 plugin for Krita with inpainting, live painting and upscaling on your own GPU or Interstice.cloud. Not tested.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52258,7 +52258,7 @@
     "title": "Krita AI Diffusion im Test: Quelloffenes KI-Mal-Plugin",
     "excerpt": "Krita AI Diffusion im Test: GPL-3.0-Plugin für Krita mit Inpainting, Live-Malen und Upscaling auf eigener GPU oder Interstice.cloud. Nicht getestet.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52267,7 +52267,7 @@
     "title": "Test de Krita AI Diffusion : plugin de peinture IA open source",
     "excerpt": "Test de Krita AI Diffusion : plugin GPL-3.0 pour Krita avec inpainting, peinture en direct et upscaling sur votre GPU ou Interstice.cloud. Non testé.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52276,7 +52276,7 @@
     "title": "Krita AI Diffusionレビュー：オープンソースのAIペイントプラグイン",
     "excerpt": "Krita AI Diffusionレビュー：Krita向けGPL-3.0プラグイン。インペイント、ライブペイント、アップスケールを自分のGPUまたはInterstice.cloudで。未検証。",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52285,7 +52285,7 @@
     "title": "Krita AI Diffusion 评测：开源 AI 绘画插件",
     "excerpt": "Krita AI Diffusion 评测：GPL-3.0 的 Krita 插件，支持局部重绘、实时绘画和放大，可用自己的 GPU 或 Interstice.cloud。未实测。",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52294,7 +52294,7 @@
     "title": "Análisis de Krita AI Diffusion: plugin de pintura con IA de código abierto",
     "excerpt": "Análisis de Krita AI Diffusion: plugin GPL-3.0 para Krita con inpainting, pintura en vivo y ampliación en tu GPU o en Interstice.cloud. Sin probar.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52303,7 +52303,7 @@
     "title": "Análise do Krita AI Diffusion: plugin de pintura com IA de código aberto",
     "excerpt": "Análise do Krita AI Diffusion: plugin GPL-3.0 para Krita com inpainting, pintura ao vivo e ampliação na sua GPU ou na Interstice.cloud. Não testado.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52312,7 +52312,7 @@
     "title": "مراجعة Krita AI Diffusion: إضافة رسم بالذكاء الاصطناعي مفتوحة المصدر",
     "excerpt": "مراجعة Krita AI Diffusion: إضافة GPL-3.0 لبرنامج Krita للتلوين الداخلي والرسم المباشر والتكبير على بطاقتك أو Interstice.cloud. لم تُختبر عملياً.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -52321,7 +52321,7 @@
     "title": "Krita AI Diffusion 리뷰: 오픈소스 AI 그림 플러그인",
     "excerpt": "Krita AI Diffusion 리뷰: 인페인팅, 라이브 페인팅, 업스케일을 내 GPU 또는 Interstice.cloud에서 쓰는 Krita용 GPL-3.0 플러그인. 미테스트.",
     "publishDate": "2026-10-30",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/krita-ai-diffusion-review",
     "cluster": "power-local-llm"
   },

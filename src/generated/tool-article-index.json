@@ -1649,6 +1649,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "multica-review",
+        "title": "Multica Review: A Workspace for AI Coding Agents",
+        "url": "/power-local-llm/multica-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "phone-harness-review",
         "title": "Phone Harness Review: Let a Coding Agent Use Your iPhone or Android Phone",
         "url": "/power-local-llm/phone-harness-review",
@@ -1661,14 +1669,6 @@
         "title": "Kruvo Review: A Desktop AI Coworker That Asks Before It Acts",
         "url": "/power-local-llm/kruvo-review",
         "dateModified": "2026-10-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "multica-review",
-        "title": "Multica Review: A Workspace for AI Coding Agents",
-        "url": "/power-local-llm/multica-review",
-        "dateModified": "2026-09-14",
         "tier": "mentioned"
       },
       {
@@ -2798,7 +2798,7 @@
         "slug": "continue-dev-review",
         "title": "Continue.dev Review: Why the Open-Source Coding Assistant Shut Down",
         "url": "/power-local-llm/continue-dev-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -3027,6 +3027,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "continue-dev-review",
+        "title": "Continue.dev Review: Why the Open-Source Coding Assistant Shut Down",
+        "url": "/power-local-llm/continue-dev-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -3047,14 +3055,6 @@
         "title": "Ollama Local AI Review: Android LLM Runner and LAN API Proxy",
         "url": "/power-local-llm/ollama-local-ai-review",
         "dateModified": "2026-10-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "continue-dev-review",
-        "title": "Continue.dev Review: Why the Open-Source Coding Assistant Shut Down",
-        "url": "/power-local-llm/continue-dev-review",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -5319,6 +5319,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "faster-whisper-review",
+        "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
+        "url": "/power-local-llm/faster-whisper-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llamafile-explained",
         "title": "llamafile Explained 2026: One File, Six Operating Systems",
         "url": "/power-local-llm/llamafile-explained",
@@ -5380,14 +5388,6 @@
         "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
         "dateModified": "2026-11-19",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "build-local-voice-assistant-2026",
-        "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
-        "url": "/power-local-llm/build-local-voice-assistant-2026",
-        "dateModified": "2026-11-09",
-        "tier": "about"
       }
     ],
     "totalCount": 34,
@@ -5400,7 +5400,7 @@
         "slug": "faster-whisper-review",
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -7219,9 +7219,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fooocus-review",
+        "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
+        "url": "/power-local-llm/fooocus-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "invokeai-review",
         "title": "InvokeAI Review: Professional-Grade Stable Diffusion Studio",
         "url": "/power-local-llm/invokeai-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -7256,22 +7272,6 @@
         "url": "/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay",
         "dateModified": "2026-11-21",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-image-generation-vs-cloud",
-        "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
-        "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
-        "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-images-video-compared",
-        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
-        "url": "/power-local-llm/local-llm-images-video-compared",
-        "dateModified": "2026-11-20",
-        "tier": "about"
       }
     ],
     "totalCount": 36,
@@ -7285,6 +7285,14 @@
         "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
         "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-11-03",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "fooocus-review",
+        "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
+        "url": "/power-local-llm/fooocus-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -7308,6 +7316,14 @@
         "slug": "locally-uncensored-review",
         "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
         "url": "/power-local-llm/locally-uncensored-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -7342,22 +7358,6 @@
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "phantasm-review",
-        "title": "Phantasm Review: Self-Hosted AI Chat App for iPhone",
-        "url": "/power-local-llm/phantasm-review",
-        "dateModified": "2026-11-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "automatic1111-review",
-        "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
-        "url": "/power-local-llm/automatic1111-review",
-        "dateModified": "2026-11-02",
-        "tier": "about"
       }
     ],
     "totalCount": 28,
@@ -7383,9 +7383,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fooocus-review",
+        "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
+        "url": "/power-local-llm/fooocus-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "invokeai-review",
         "title": "InvokeAI Review: Professional-Grade Stable Diffusion Studio",
         "url": "/power-local-llm/invokeai-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -7428,22 +7444,6 @@
         "url": "/power-local-llm/lm-mini-review",
         "dateModified": "2026-10-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "draw-things-review",
-        "title": "Draw Things Review: Local-First Image AI with Optional Cloud",
-        "url": "/power-local-llm/draw-things-review",
-        "dateModified": "2026-10-09",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-10-09",
-        "tier": "about"
       }
     ],
     "totalCount": 16,
@@ -7470,7 +7470,15 @@
         "slug": "fooocus-review",
         "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
         "url": "/power-local-llm/fooocus-review",
-        "dateModified": "2026-09-06",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -7495,14 +7503,6 @@
         "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
         "url": "/power-local-llm/automatic1111-review",
         "dateModified": "2026-11-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-10-09",
         "tier": "about"
       },
       {
@@ -7556,7 +7556,7 @@
         "slug": "stableswarmui-review",
         "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
         "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-10-09",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -7579,6 +7579,14 @@
         "title": "ControlNet Review: Structural Control for Stable Diffusion",
         "url": "/power-local-llm/controlnet-review",
         "dateModified": "2026-09-06",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "fooocus-review",
+        "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
+        "url": "/power-local-llm/fooocus-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -7615,19 +7623,19 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "fooocus-review",
-        "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
-        "url": "/power-local-llm/fooocus-review",
-        "dateModified": "2026-09-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "stable-diffusion-review",
         "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
         "url": "/power-local-llm/stable-diffusion-review",
         "dateModified": "2026-09-05",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "krita-ai-diffusion-review",
+        "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
+        "url": "/power-local-llm/krita-ai-diffusion-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -7643,14 +7651,6 @@
         "title": "Apple Silicon vs NVIDIA GPU for Local LLMs 2026: Performance, Cost, Workflow Compared",
         "url": "/local-llms/apple-silicon-vs-nvidia-gpu-local-llm",
         "dateModified": "2026-11-28",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-image-generation-vs-cloud",
-        "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
-        "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
-        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -10124,7 +10124,7 @@
         "slug": "multica-review",
         "title": "Multica Review: A Workspace for AI Coding Agents",
         "url": "/power-local-llm/multica-review",
-        "dateModified": "2026-09-14",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10860,7 +10860,7 @@
         "slug": "krita-ai-diffusion-review",
         "title": "Krita AI Diffusion Review: Open-Source AI Painting Plugin",
         "url": "/power-local-llm/krita-ai-diffusion-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
