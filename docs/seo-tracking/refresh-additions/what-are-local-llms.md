@@ -1,0 +1,621 @@
+
+## 2026-12-12 (vs origin/main)
+- A local LLM is an AI language model that runs entirely on your own hardware -- no API calls, and prompts are processed on your machine instead of being sent to a cloud provider. You download the model weights as a file, run an inference engine like Ollama or LM Studio, and the model responds from yo
+- **Local LLMs run all inference on your own hardware at zero token cost, with prompts processed on your own machine.** Cloud APIs (GPT-6, Claude Opus 5.5, Gemini 4) deliver higher quality with minimal setup.
+- How Do Local AI and Local LLMs Relate?
+- How Do You Set Up a Local LLM?
+- A local LLM is an AI language model that runs entirely on your own CPU or GPU using a downloaded model file and an inference engine like Ollama or LM Studio, so prompts and responses are processed on your machine, not by a cloud provider.
+- Instead of sending your questions to a company\'s servers over the internet like ChatGPT does, a local LLM runs the whole AI model on your own computer. You download the model as a file, run a small program that loads it, and chat with it -- offline once downloaded, with prompts processed on your ma
+- A local LLM runs on your own CPU or GPU -- no internet needed after download, no API costs, and no prompts sent to a cloud provider.
+- Local models on consumer hardware are usually slower than cloud APIs: a 7B model on a modern laptop produces roughly 15-40 tokens/sec (estimate).
+- **A local LLM (large language model) is an AI model that runs on hardware you control -- your laptop, desktop, or on-premise server.** The model weights are stored as a file on your disk, and all processing happens on your own CPU or GPU. The model itself does not need to send prompts or responses t
+- The term "local" distinguishes these models from cloud-hosted services like OpenAI GPT-6, Anthropic Claude Opus 5.5, or Google Gemini 4, which process your prompts on remote servers and return results over the internet.
+- Local LLMs range from small 1B-parameter models that run on a phone to 70B-parameter models that require a workstation with 48 GB of VRAM. The most commonly used beginner models -- Meta Llama 3.2 3B, Microsoft Phi-4 Mini, and Google Gemma 4 E2B -- run on any laptop with 8 GB of RAM.
+- How Do Local AI and Local LLMs Relate?
+- **"Local AI" and "local LLM" are often used to mean the same thing, but local AI is the broader term.** Local AI covers any AI that runs on your own device: text models, image generation (Stable Diffusion), speech recognition (Whisper) and translation models. A local LLM is the text part.
+- You will also see the terms local model, on-device AI and self-hosted LLM. All of them describe the same setup: the model file and the inference engine sit on hardware you control.
+- **Local AI**: AI running on your device in general, including images and speech.
+- **Local LLM**: a model that reads and writes text. This page is about it.
+- **Self-hosted LLM**: stresses that you or your company install and run it.
+- **On-premises LLM**: a company runs the model on its own servers.
+- Local AI means any AI that runs on your own device, and a local LLM is the kind that generates text.
+- Local AI is the large category and a local LLM is one member of it. Local model and self-hosted LLM are other names for much the same thing.
+- How Do You Set Up a Local LLM?
+- **Setting up a local LLM takes four steps: check your hardware, install an inference engine, download a model, run it.** An ordinary PC or laptop is enough, and a first setup usually takes about 10 minutes plus download time.
+- **Check your hardware:** with 8 GB RAM start with a 3B model; with 16 GB you can run 7B to 13B models at 4-bit quantization. A GPU is optional.
+- **Install an inference engine:** Ollama installs with one installer or command, LM Studio has a graphical interface. Both support macOS, Windows and Linux.
+- **Download a model:** in Ollama run `ollama pull llama3.2:3b`; in LM Studio search for a GGUF file inside the app.
+- **Run and check it:** start chatting with `ollama run llama3.2:3b`. Ollama also serves an OpenAI-compatible API at `http://localhost:11434`.
+- The order is the same on a company server; only the hardware size and access control change.
+- Fine-tuning is a separate task from setup. Most users run a pre-trained model as it is.
+- **Answers are generated token by token.** The engine splits your prompt into tokens, the model predicts a likely next token, and the step repeats until the answer is complete. The weights do not change while you chat, so the model does not learn from your conversations.
+- Speed and RAM figures on this page are rough estimates that vary by hardware and settings; PromptQuorum has not benchmarked them. Rule of thumb: you need somewhat more free memory than the size of the model file.
+- GPU acceleration dramatically improves speed. As a rough estimate, an NVIDIA RTX 4070 Ti (12 GB VRAM) runs a 7B model at 80-120 tokens/sec -- 4-8× faster than CPU-only mode. Apple Silicon Macs (M-series) use unified memory and achieve 40-80 tokens/sec on 7B models without a discrete GPU. For laptop 
+- Prompts stay on your machine for local inference
+- $0.10-$50 per 1M tokens depending on model
+- Usually faster; varies by model and load
+- Usually higher (GPT-6, Claude Opus 5.5)
+- Local LLM vs Cloud API comparison: local runs at $0 per token with prompts processed on your machine at 10-120 tok/sec, while Cloud API costs $0.10-$50 per 1M tokens, is usually faster and requires an active internet connection.
+- What is the difference between local AI and a local LLM?
+- Local AI is the broader term: any AI running on your own device, including image generation and speech recognition. A local LLM is the part that understands and writes text.
+- What kinds of local AI are there?
+- Four common kinds: language models (Llama, Qwen, Phi), image models (Stable Diffusion), speech recognition (Whisper) and embedding models for document search. Ollama and LM Studio are mainly tools for language models.
+- Can a local LLM match GPT-6 quality?
+- Not for the most demanding tasks. Large cloud models such as GPT-6 and Claude Opus 5.5 are generally ahead on complex reasoning and coding. A large local model such as Llama 3.3 70B needs about 48 GB of memory. For summaries, translation and everyday writing, a well-quantized 13B-34B model is often 
+- No. Ollama, LM Studio and llama.cpp can run on the CPU alone. A GPU is much faster: as a rough estimate, an RTX 4060 (8 GB VRAM) runs a 7B model at 60-90 tokens/sec versus 10-20 on a CPU. Apple Silicon Macs use their unified memory and need no separate GPU.
+- Minimum: 8 GB RAM for a 7B model at Q4 quantization. More comfortable: 16 GB RAM and a GPU with 8 GB or more of VRAM.
+- How long does it take to set up a local LLM?
+- Usually about 10 minutes plus the download. A 3B model is about 2 GB and a 7B model about 4.5 GB at 4-bit quantization.
+- From the [Ollama library](https://ollama.com/library) with one command, from [Hugging Face](https://huggingface.co/models) for GGUF and safetensors files, or through the model browser in LM Studio. See [How to Install Ollama](/local-llms/how-to-install-ollama) and [How to Install LM Studio](/local-l
+- The inference itself runs on your machine, so prompts are not sent to a cloud provider for processing. Apps and plugins around the model can still send data, so check telemetry and cloud sync. See the [Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist).
+- A local LLM runs on your CPU or GPU. A cloud AI API (OpenAI, Anthropic, Google) processes your prompts on remote servers and charges per token.
+- Tools such as Ollama and llama.cpp and many open-weight models cost nothing to download, and there is no per-token fee. You pay for hardware and electricity, and each model has its own license terms. Cloud APIs listed by OpenAI, Anthropic and Google range from about $0.10 to $50 per 1M tokens for st
+- Do local LLMs need an internet connection?
+- Only to download the software and the model. After that, chatting works offline. Features such as web search still need a connection.
+- Do local LLMs learn from your chats or know current events?
+- No. The weights stay as they were after training, so the model has a knowledge cutoff and does not learn from conversations. To use your own documents, connect them with retrieval (RAG).
+- What does local inference mean?
+- Inference is the step where a trained model produces an answer. Local inference means this calculation runs on your own CPU or GPU instead of a provider server.
+- GGUF is a file format from the llama.cpp project that holds model weights and metadata in one file. It is common for quantized local models, for example Q4_K_M, Q5_K_M and Q8_0.
+- Quantization lowers the numerical precision of the weights, for example from 16-bit to 4-bit, which shrinks file size and memory needs by about 50-75%. A 7B model goes from about 14 GB (FP16) to about 4.5 GB (Q4_K_M), with some quality loss.
+- llama.cpp is an open-source C/C++ inference library that runs quantized models on CPU and GPU. Many local tools build on it, and it supports NVIDIA CUDA, AMD ROCm and Apple Metal.
+- A local LLM is any model you run on your own hardware. A fine-tuned model was trained further on specific data. Fine-tuned models can also run locally as merged GGUF files or with LoRA adapters.
+- Can a company run a local LLM on its own server?
+- Yes. The setup is the same as on a PC, with larger hardware and access control. Ollama can serve a small team; engines such as vLLM are built for many simultaneous requests.
+- How well do local LLMs handle languages other than English?
+- It depends on the training data. Multilingual model families such as Qwen are usually steadier than English-focused ones. Some languages also use more tokens per sentence, so less text fits into the same context window.
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- C/C++ library for running quantized models locally
+- [Hugging Face Model Hub](https://huggingface.co/models) -- model repository with more than 3 million models, including GGUF and safetensors files
+- [Ollama Library](https://ollama.com/library) -- models you can download with one command
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- OpenAI list prices per 1M tokens
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- Anthropic list prices per 1M tokens
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- Google list prices per 1M tokens
+- Assuming all local models are equally private -- some interfaces or plugins may still log data.
+- Not understanding that model quality varies dramatically -- not all local models match GPT-6 on complex tasks.
+- An AI model that runs on your own hardware without internet or API calls, with prompts processed on your own machine and no per-token cost.
+- Un LLM local es un modelo de lenguaje de IA que se ejecuta completamente en tu propio hardware: sin llamadas a API, y tus prompts se procesan en tu equipo en lugar de enviarse a un proveedor en la nube. Descarga los pesos del modelo como un archivo, ejecuta un motor de inferencia como Ollama o LM St
+- **Los LLM locales ejecutan toda la inferencia en tu propio hardware con coste cero por token y con los prompts procesados en tu equipo.** Las API en la nube (GPT-6, Claude Opus 5.5, Gemini 4) ofrecen mayor calidad con una configuración mínima.
+- ¿Qué relación hay entre IA local y LLM local?
+- ¿Cómo se configura un LLM local?
+- Un LLM local es un modelo de lenguaje de IA que se ejecuta completamente en tu propia CPU o GPU usando un archivo de modelo descargado y un motor de inferencia como Ollama o LM Studio, de modo que las consultas y respuestas se procesan en tu equipo y no en un proveedor en la nube.
+- En lugar de enviar tus preguntas a los servidores de una empresa por internet como hace ChatGPT, un LLM local ejecuta todo el modelo de IA en tu propio ordenador. Descargas el modelo como un archivo, ejecutas un pequeño programa que lo carga, y conversas con él -- sin conexión una vez descargado, co
+- Un LLM local se ejecuta en tu propia CPU o GPU: sin internet tras la descarga, sin costes de API y sin enviar prompts a un proveedor en la nube.
+- En hardware de consumo, los modelos locales suelen ser más lentos que las API en la nube: un modelo de 7B en un portátil moderno produce unos 15-40 tokens/seg (estimación).
+- **Un LLM local (modelo de lenguaje grande) es un modelo de IA que se ejecuta en hardware bajo tu control: tu portátil, ordenador de escritorio o servidor local.** Los pesos del modelo se almacenan como un archivo en tu disco, y todo el procesamiento ocurre en tu propia CPU o GPU. El modelo en sí no 
+- El término "local" distingue estos modelos de los servicios alojados en la nube, como OpenAI GPT-6, Anthropic Claude Opus 5.5 o Google Gemini 4, que procesan tus prompts en servidores remotos y devuelven los resultados por internet.
+- Los LLM locales van desde pequeños modelos de 1B parámetros que funcionan en un teléfono hasta modelos de 70B parámetros que requieren una estación de trabajo con 48 GB de VRAM. Los modelos para principiantes más utilizados -- Meta Llama 3.2 3B, Microsoft Phi-4 Mini y Google Gemma 4 E2B -- funcionan
+- ¿Qué relación hay entre IA local y LLM local?
+- **«IA local» y «LLM local» se usan a menudo como sinónimos, pero IA local es el término más amplio.** La IA local abarca cualquier IA que se ejecuta en tu dispositivo: modelos de texto, generación de imágenes (Stable Diffusion), reconocimiento de voz (Whisper) y traducción. El LLM local es la parte 
+- También verás los términos modelo local, IA en el dispositivo y LLM autoalojado. Todos describen lo mismo: el archivo del modelo y el motor de inferencia están en hardware que tú controlas.
+- **IA local**: IA que se ejecuta en tu dispositivo en general, incluidas imagen y voz.
+- **LLM local**: un modelo que lee y escribe texto. Es el tema de esta página.
+- **LLM autoalojado**: subraya que tú o tu empresa lo instaláis y gestionáis.
+- **LLM on-premise**: una empresa ejecuta el modelo en sus propios servidores.
+- La IA local es cualquier IA que se ejecuta en tu dispositivo, y un LLM local es la que genera texto.
+- IA local es la categoría grande y el LLM local es uno de sus miembros. Modelo local y LLM autoalojado son otros nombres para casi lo mismo.
+- ¿Cómo se configura un LLM local?
+- **Configurar un LLM local requiere cuatro pasos: comprobar el hardware, instalar un motor de inferencia, descargar un modelo y ejecutarlo.** Basta un PC o portátil normal, y la primera configuración suele llevar unos 10 minutos más la descarga.
+- **Comprueba el hardware:** con 8 GB de RAM empieza con un modelo de 3B; con 16 GB puedes usar modelos de 7B a 13B con cuantización de 4 bits. La GPU es opcional.
+- **Instala un motor de inferencia:** Ollama se instala con un instalador o un comando y LM Studio tiene interfaz gráfica. Ambos funcionan en macOS, Windows y Linux.
+- **Descarga un modelo:** en Ollama ejecuta `ollama pull llama3.2:3b`; en LM Studio busca un archivo GGUF dentro de la aplicación.
+- **Ejecútalo y pruébalo:** conversa con `ollama run llama3.2:3b`. Ollama ofrece además una API compatible con OpenAI en `http://localhost:11434`.
+- En un servidor de empresa el orden es el mismo; solo cambian el tamaño del hardware y el control de acceso.
+- El fine-tuning es una tarea aparte. La mayoría de usuarios ejecuta un modelo ya entrenado tal cual.
+- **Las respuestas se generan token a token.** El motor divide tu prompt en tokens, el modelo predice un siguiente token probable y el paso se repite hasta completar la respuesta. Los pesos no cambian mientras conversas, así que el modelo no aprende de tus chats.
+- Las cifras de velocidad y RAM de esta página son estimaciones aproximadas que dependen del hardware y la configuración; PromptQuorum no las ha medido. Regla práctica: necesitas algo más de memoria libre que el tamaño del archivo del modelo.
+- La aceleración por GPU mejora la velocidad de forma drástica. Como estimación aproximada, una NVIDIA RTX 4070 Ti (12 GB de VRAM) ejecuta un modelo de 7B a 80-120 tokens/seg: entre 4 y 8 veces más rápido que en modo solo CPU. Los Mac con Apple Silicon (serie M) usan memoria unificada y alcanzan 40-80
+- Los prompts permanecen en tu equipo durante la inferencia local
+- $0,10-$50 por 1M de tokens según el modelo
+- Suele ser más rápida; depende del modelo y la carga
+- Normalmente superior (GPT-6, Claude Opus 5.5)
+- Comparación LLM local vs API en la nube: el local funciona a $0 por token con los prompts procesados en la máquina a 10-120 tok/seg, mientras que la API en la nube cuesta $0,10-$50 por 1M de tokens, suele ser más rápida y requiere conexión activa a internet.
+- ¿En qué se diferencian la IA local y un LLM local?
+- IA local es el término amplio: cualquier IA en tu dispositivo, incluidas imagen y voz. Un LLM local es la parte que entiende y escribe texto.
+- ¿Qué tipos de IA local existen?
+- Cuatro habituales: modelos de lenguaje (Llama, Qwen, Phi), de imagen (Stable Diffusion), de reconocimiento de voz (Whisper) y de embeddings para buscar en documentos. Ollama y LM Studio se usan sobre todo para modelos de lenguaje.
+- ¿Puede un LLM local igualar la calidad de GPT-6?
+- No en las tareas más exigentes. Los grandes modelos en la nube como GPT-6 y Claude Opus 5.5 suelen ir por delante en razonamiento complejo y código. Un modelo local grande como Llama 3.3 70B necesita unos 48 GB de memoria. Para resúmenes, traducción y redacción diaria, un modelo de 13B-34B bien cuan
+- No. Ollama, LM Studio y llama.cpp pueden funcionar solo con CPU. Una GPU es mucho más rápida: como estimación, una RTX 4060 (8 GB de VRAM) ejecuta un modelo de 7B a 60-90 tokens/seg frente a 10-20 en CPU. Los Mac con Apple Silicon usan memoria unificada y no necesitan GPU aparte.
+- Mínimo: 8 GB de RAM para un modelo de 7B con cuantización Q4. Más cómodo: 16 GB de RAM y una GPU con 8 GB o más de VRAM.
+- ¿Cuánto se tarda en configurar un LLM local?
+- Normalmente unos 10 minutos más la descarga. Un modelo de 3B ocupa unos 2 GB y uno de 7B unos 4,5 GB en 4 bits.
+- ¿Dónde descargo los modelos?
+- En la [biblioteca de Ollama](https://ollama.com/library) con un comando, en [Hugging Face](https://huggingface.co/models) (archivos GGUF y safetensors) o desde el navegador de modelos de LM Studio. Consulta [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) y [Cómo instalar LM Studio](/es/
+- La inferencia se ejecuta en tu equipo, así que los prompts no se envían a un proveedor en la nube para procesarlos. Las apps y plugins alrededor del modelo sí pueden enviar datos: revisa la telemetría y la sincronización. Consulta la [lista de seguridad y privacidad](/es/local-llms/local-llm-securit
+- El LLM local se ejecuta en tu CPU o GPU. Una API en la nube (OpenAI, Anthropic, Google) procesa tus prompts en servidores remotos y cobra por token.
+- ¿Son gratis los LLM locales?
+- Herramientas como Ollama y llama.cpp y muchos modelos de pesos abiertos se descargan gratis y no hay coste por token. Pagas el hardware y la electricidad, y cada modelo tiene su licencia. Las API de OpenAI, Anthropic y Google cuestan aproximadamente de $0,10 a $50 por 1M de tokens en los modelos est
+- ¿Necesitan internet los LLM locales?
+- Solo para descargar el software y el modelo. Después se puede conversar sin conexión. Funciones como la búsqueda web sí requieren conexión.
+- ¿Aprenden de tus chats o conocen la actualidad?
+- No. Los pesos quedan como tras el entrenamiento, por lo que el modelo tiene una fecha de corte y no aprende de las conversaciones. Para usar tus documentos, conéctalos mediante recuperación (RAG).
+- ¿Qué significa inferencia local?
+- La inferencia es el paso en el que un modelo entrenado genera una respuesta. Inferencia local significa que ese cálculo se hace en tu CPU o GPU y no en el servidor de un proveedor.
+- GGUF es un formato de archivo del proyecto llama.cpp que guarda pesos y metadatos en un solo archivo. Es habitual en modelos cuantizados, por ejemplo Q4_K_M, Q5_K_M y Q8_0.
+- Reduce la precisión numérica de los pesos, por ejemplo de 16 a 4 bits, y con ello el tamaño y la memoria en un 50-75% aproximadamente. Un modelo de 7B pasa de unos 14 GB (FP16) a unos 4,5 GB (Q4_K_M), con cierta pérdida de calidad.
+- Es una biblioteca de inferencia C/C++ de código abierto que ejecuta modelos cuantizados en CPU y GPU. Muchas herramientas locales se basan en ella y admite NVIDIA CUDA, AMD ROCm y Apple Metal.
+- Un LLM local es cualquier modelo que ejecutas en tu hardware. Un modelo ajustado se ha entrenado además con datos específicos y también puede ejecutarse en local como GGUF combinado o con adaptadores LoRA.
+- ¿Puede una empresa ejecutar un LLM local en su propio servidor?
+- Sí. La configuración es la misma que en un PC, con hardware mayor y control de acceso. Ollama sirve a un equipo pequeño; motores como vLLM están pensados para muchas peticiones simultáneas.
+- ¿Cómo funcionan los LLM locales en idiomas distintos del inglés?
+- Depende de los datos de entrenamiento. Familias multilingües como Qwen suelen ser más estables que las centradas en inglés. Además, algunos idiomas gastan más tokens por frase, así que cabe menos texto en la misma ventana de contexto.
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- biblioteca C/C++ para ejecutar modelos cuantizados en local
+- [Hugging Face Model Hub](https://huggingface.co/models) -- repositorio con más de 3 millones de modelos, incluidos GGUF y safetensors
+- [Ollama Library](https://ollama.com/library) -- modelos que se descargan con un comando
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- precios de lista de OpenAI por 1M de tokens
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- precios de lista de Anthropic por 1M de tokens
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- precios de lista de Google por 1M de tokens
+- Asumir que todos los modelos locales son igualmente privados: algunas interfaces o complementos pueden seguir registrando datos.
+- No entender que la calidad de los modelos varía drásticamente: no todos los modelos locales igualan a GPT-6 en tareas complejas.
+- نموذج LLM المحلي هو نموذج لغة ذكاء اصطناعي يعمل بالكامل على عتادك الخاص: بلا استدعاءات API، وتُعالَج موجّهاتك على جهازك بدلًا من إرسالها إلى مزوّد سحابي. نزّل أوزان النموذج كملف، شغّل محرك استدلال مثل Ollama أو LM Studio، فيستجيب النموذج من CPU أو GPU لديك. من بين أكثر النماذج عملية للمبتدئين Llama 
+- **تشغّل نماذج LLM المحلية كل الاستدلال على عتادك الخاص بتكلفة صفرية لكل token مع معالجة الموجّهات على جهازك.** تقدّم واجهات API السحابية (GPT-6، Claude Opus 5.5، Gemini 4) جودة أعلى بإعداد أدنى.
+- ما العلاقة بين الذكاء الاصطناعي المحلي و LLM المحلي؟
+- كيف تُعِدّ نموذج LLM محليًا؟
+- نموذج LLM المحلي هو نموذج لغة ذكاء اصطناعي يعمل بالكامل على CPU أو GPU الخاص بك باستخدام ملف نموذج تم تنزيله ومحرك استدلال مثل Ollama أو LM Studio، بحيث تُعالَج استفساراتك وردوده على جهازك لا لدى مزوّد سحابي.
+- بدلاً من إرسال أسئلتك إلى خوادم شركة عبر الإنترنت كما يفعل ChatGPT، يشغّل نموذج LLM المحلي نموذج الذكاء الاصطناعي بالكامل على جهازك الخاص. تنزّل النموذج كملف، وتشغّل برنامجاً صغيراً يحمّله، وتتحدث معه -- دون اتصال بعد التنزيل، مع معالجة الموجّهات على جهازك ودون أي تكلفة لكل رسالة.
+- يعمل نموذج LLM المحلي على CPU أو GPU الخاص بك: بلا إنترنت بعد التنزيل، وبلا تكاليف API، وبلا إرسال الموجّهات إلى مزوّد سحابي.
+- النماذج المحلية على العتاد الاستهلاكي أبطأ عادةً من واجهات API السحابية: نموذج 7B على حاسوب محمول حديث ينتج نحو 15-40 token/ثانية (تقدير).
+- **نموذج LLM المحلي (نموذج لغة كبير) هو نموذج ذكاء اصطناعي يعمل على عتاد تحت سيطرتك: حاسوبك المحمول، أو المكتبي، أو خادم محلي.** تُخزّن أوزان النموذج كملف على قرصك، وتحدث كل المعالجة على CPU أو GPU الخاص بك. لا يحتاج النموذج نفسه إلى إرسال الموجّهات أو الردود إلى خادم خارجي.
+- يميّز مصطلح "محلي" هذه النماذج عن الخدمات المستضافة في السحابة، مثل OpenAI GPT-6، أو Anthropic Claude Opus 5.5، أو Google Gemini 4، التي تعالج موجّهاتك على خوادم بعيدة وتعيد النتائج عبر الإنترنت.
+- تتراوح نماذج LLM المحلية من نماذج صغيرة 1B معاملات تعمل على هاتف إلى نماذج 70B معاملات تتطلب محطة عمل بذاكرة VRAM سعة 48 GB. أكثر النماذج استخدامًا للمبتدئين -- Meta Llama 3.2 3B، وMicrosoft Phi-4 Mini، وGoogle Gemma 4 E2B -- تعمل على أي حاسوب محمول بذاكرة 8 GB من RAM.
+- ما العلاقة بين الذكاء الاصطناعي المحلي و LLM المحلي؟
+- **كثيرًا ما يُستخدم «الذكاء الاصطناعي المحلي» و«LLM المحلي» بالمعنى نفسه، لكن الأول هو المصطلح الأوسع.** يشمل الذكاء الاصطناعي المحلي كل ذكاء اصطناعي يعمل على جهازك: نماذج النص، وتوليد الصور (Stable Diffusion)، والتعرف على الكلام (Whisper)، والترجمة. و LLM المحلي هو الجزء النصي.
+- ستصادف أيضًا تعبيرات مثل النموذج المحلي، والذكاء الاصطناعي على الجهاز، و LLM المستضاف ذاتيًا. كلها تصف الإعداد نفسه: ملف النموذج ومحرك الاستدلال على عتاد تتحكم به.
+- **الذكاء الاصطناعي المحلي**: كل ذكاء اصطناعي يعمل على جهازك، بما فيه الصور والكلام.
+- **LLM المحلي**: نموذج يقرأ النص ويكتبه، وهو موضوع هذه الصفحة.
+- **LLM المستضاف ذاتيًا**: يؤكد أنك أنت أو شركتك من يثبّته ويشغّله.
+- **LLM داخل مقر الشركة**: تشغّل الشركة النموذج على خوادمها.
+- الذكاء الاصطناعي المحلي هو أي ذكاء اصطناعي يعمل على جهازك، و LLM المحلي هو النوع الذي يولّد النص.
+- الذكاء الاصطناعي المحلي هو الفئة الكبرى و LLM المحلي أحد أفرادها. النموذج المحلي و LLM المستضاف ذاتيًا اسمان آخران لشيء قريب جدًا.
+- كيف تُعِدّ نموذج LLM محليًا؟
+- **يتم إعداد نموذج LLM محلي في أربع خطوات: فحص العتاد، وتثبيت محرك استدلال، وتنزيل نموذج، وتشغيله.** يكفي حاسوب عادي، ويستغرق الإعداد الأول عادةً نحو 10 دقائق إضافةً إلى وقت التنزيل.
+- **فحص العتاد:** مع 8 GB من RAM ابدأ بنموذج 3B، ومع 16 GB يمكنك تشغيل نماذج من 7B إلى 13B بتكميم 4 بت. الـ GPU اختيارية.
+- **تثبيت محرك استدلال:** يُثبَّت Ollama بمثبّت أو بأمر واحد، ولدى LM Studio واجهة رسومية. كلاهما يعمل على macOS و Windows و Linux.
+- **تنزيل نموذج:** في Ollama نفّذ `ollama pull llama3.2:3b`، وفي LM Studio ابحث عن ملف GGUF داخل التطبيق.
+- **التشغيل والتحقق:** ابدأ المحادثة بالأمر `ollama run llama3.2:3b`. يوفّر Ollama أيضًا API متوافقة مع OpenAI على `http://localhost:11434`.
+- على خادم الشركة يبقى الترتيب نفسه، ولا يتغير إلا حجم العتاد وضبط الوصول.
+- الضبط الدقيق (fine-tuning) مهمة منفصلة. يشغّل معظم المستخدمين نموذجًا مدرَّبًا مسبقًا كما هو.
+- **تُولَّد الإجابات token بعد token.** يقسّم المحرك الموجّه إلى tokens، ويتنبأ النموذج بالـ token التالي المرجّح، وتتكرر الخطوة حتى تكتمل الإجابة. لا تتغير الأوزان أثناء المحادثة، لذا لا يتعلم النموذج من محادثاتك.
+- أرقام السرعة و RAM في هذه الصفحة تقديرات تقريبية تختلف حسب العتاد والإعدادات، ولم تقم PromptQuorum بقياسها. قاعدة عملية: تحتاج إلى ذاكرة حرة أكبر قليلًا من حجم ملف النموذج.
+- تبقى الموجّهات على جهازك أثناء الاستدلال المحلي
+- $0.10-$50 لكل مليون token حسب النموذج
+- أسرع عادةً، وتتفاوت حسب النموذج والحمل
+- أعلى عادةً (GPT-6، Claude Opus 5.5)
+- مقارنة LLM محلي مقابل API سحابية: يعمل النموذج المحلي بتكلفة $0 لكل token مع معالجة الموجّهات على الجهاز بسرعة 10-120 tok/ثانية، بينما تكلّف API السحابية $0.10-$50 لكل مليون token وتكون أسرع عادةً، وتتطلب اتصالًا نشطًا بالإنترنت.
+- ما الفرق بين الذكاء الاصطناعي المحلي و LLM المحلي؟
+- الذكاء الاصطناعي المحلي هو المصطلح الأوسع: أي ذكاء اصطناعي على جهازك، بما فيه توليد الصور والتعرف على الكلام. أما LLM المحلي فهو الجزء الذي يفهم النص ويكتبه.
+- ما أنواع الذكاء الاصطناعي المحلي؟
+- أربعة أنواع شائعة: نماذج اللغة (Llama و Qwen و Phi)، ونماذج الصور (Stable Diffusion)، والتعرف على الكلام (Whisper)، ونماذج التضمين للبحث في المستندات. يُستخدم Ollama و LM Studio أساسًا لنماذج اللغة.
+- هل يمكن لنموذج LLM محلي أن يضاهي جودة GPT-6؟
+- ليس في المهام الأكثر تطلبًا. تتقدم النماذج السحابية الكبيرة مثل GPT-6 و Claude Opus 5.5 عادةً في الاستدلال المعقد والبرمجة. ويحتاج نموذج محلي كبير مثل Llama 3.3 70B إلى نحو 48 GB من الذاكرة. أما للتلخيص والترجمة والكتابة اليومية فغالبًا يكفي نموذج 13B-34B جيد التكميم.
+- لا. يمكن لـ Ollama و LM Studio و llama.cpp العمل على CPU وحده. الـ GPU أسرع بكثير: كتقدير تقريبي، تشغّل RTX 4060 (8 GB من VRAM) نموذج 7B بسرعة 60-90 token/ثانية مقابل 10-20 على CPU. وتستخدم أجهزة Apple Silicon الذاكرة الموحّدة ولا تحتاج GPU منفصلة.
+- الحد الأدنى: 8 GB من RAM لنموذج 7B بتكميم Q4. والأكثر راحة: 16 GB من RAM و GPU بذاكرة VRAM سعة 8 GB أو أكثر.
+- كم يستغرق إعداد نموذج LLM محلي؟
+- نحو 10 دقائق عادةً إضافةً إلى التنزيل. حجم نموذج 3B نحو 2 GB ونموذج 7B نحو 4.5 GB بتكميم 4 بت.
+- من [مكتبة Ollama](https://ollama.com/library) بأمر واحد، أو من [Hugging Face](https://huggingface.co/models) (ملفات GGUF و safetensors)، أو عبر متصفح النماذج في LM Studio. راجع [تثبيت Ollama](/ar/local-llms/how-to-install-ollama) و[تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio).
+- يجري الاستدلال على جهازك، فلا تُرسل الموجّهات إلى مزوّد سحابي لمعالجتها. لكن التطبيقات والإضافات المحيطة بالنموذج قد ترسل بيانات، فتحقق من القياس عن بُعد والمزامنة السحابية. راجع [قائمة أمان وخصوصية LLM المحلية](/ar/local-llms/local-llm-security-privacy-checklist).
+- ما الفرق بين LLM محلي وواجهة API سحابية؟
+- يعمل LLM المحلي على CPU أو GPU لديك، بينما تعالج واجهة API السحابية (OpenAI و Anthropic و Google) موجّهاتك على خوادم بعيدة وتتقاضى رسومًا لكل token.
+- هل نماذج LLM المحلية مجانية؟
+- أدوات مثل Ollama و llama.cpp وكثير من النماذج ذات الأوزان المفتوحة تُنزَّل مجانًا ولا رسوم لكل token. تدفع ثمن العتاد والكهرباء، ولكل نموذج ترخيصه. وتتراوح أسعار API لدى OpenAI و Anthropic و Google بين نحو $0.10 و $50 لكل مليون token للنماذج القياسية.
+- هل تحتاج نماذج LLM المحلية إلى الإنترنت؟
+- فقط لتنزيل البرنامج والنموذج. بعد ذلك تعمل المحادثة دون اتصال، أما ميزات مثل البحث في الويب فتحتاج اتصالًا.
+- هل تتعلم من محادثاتك أو تعرف الأحداث الجارية؟
+- لا. تبقى الأوزان كما كانت بعد التدريب، فللنموذج تاريخ انتهاء معرفة ولا يتعلم من المحادثات. لاستخدام مستنداتك اربطها عبر الاسترجاع (RAG).
+- ما معنى الاستدلال المحلي؟
+- الاستدلال هو الخطوة التي ينتج فيها نموذج مدرَّب إجابة. والاستدلال المحلي يعني أن هذا الحساب يجري على CPU أو GPU لديك لا على خادم مزوّد.
+- GGUF صيغة ملف من مشروع llama.cpp تحفظ الأوزان والبيانات الوصفية في ملف واحد، وهي شائعة في النماذج المكمَّمة مثل Q4_K_M و Q5_K_M و Q8_0.
+- يقلل الدقة العددية للأوزان، مثلًا من 16 بت إلى 4 بت، فيصغر حجم الملف ومتطلبات الذاكرة بنحو 50-75%. ينتقل نموذج 7B من نحو 14 GB (FP16) إلى نحو 4.5 GB (Q4_K_M) مع بعض الفقد في الجودة.
+- مكتبة استدلال C/C++ مفتوحة المصدر تشغّل النماذج المكمَّمة على CPU و GPU. تعتمد عليها أدوات محلية كثيرة، وتدعم NVIDIA CUDA و AMD ROCm و Apple Metal.
+- ما الفرق بين LLM محلي ونموذج مضبوط دقيقًا (fine-tuned)؟
+- LLM المحلي هو أي نموذج تشغّله على عتادك. النموذج المضبوط دُرِّب إضافيًا على بيانات محددة، ويمكن تشغيله محليًا أيضًا كملف GGUF مدمج أو بمحوّلات LoRA.
+- هل يمكن لشركة تشغيل LLM محلي على خادمها؟
+- نعم. الإعداد نفسه كما على الحاسوب الشخصي مع عتاد أكبر وضبط للوصول. يكفي Ollama لفريق صغير، أما محركات مثل vLLM فمصممة لطلبات متزامنة كثيرة.
+- ما مدى جودة النماذج المحلية بلغات غير الإنجليزية؟
+- يعتمد ذلك على بيانات التدريب. العائلات متعددة اللغات مثل Qwen أكثر ثباتًا عادةً من المركّزة على الإنجليزية. كما تستهلك العربية tokens أكثر للجملة، فيتسع سياق النموذج لنص أقل.
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- مكتبة C/C++ لتشغيل النماذج المكمَّمة محليًا
+- [Hugging Face Model Hub](https://huggingface.co/models) -- مستودع يضم أكثر من 3 ملايين نموذج، منها ملفات GGUF و safetensors
+- [Ollama Library](https://ollama.com/library) -- نماذج تُنزَّل بأمر واحد
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- أسعار OpenAI لكل مليون token
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- أسعار Anthropic لكل مليون token
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- أسعار Google لكل مليون token
+- افتراض أن جميع النماذج المحلية خاصة بالقدر نفسه: قد تظل بعض الواجهات أو الإضافات تسجّل البيانات.
+- عدم إدراك أن جودة النماذج تتفاوت بشكل كبير: ليست كل النماذج المحلية تضاهي GPT-6 في المهام المعقدة.
+- نموذج ذكاء اصطناعي يعمل على عتادك الخاص دون إنترنت أو استدعاءات API، مع معالجة الموجّهات على جهازك وتكلفة صفرية لكل token.
+- Um LLM local é um modelo de linguagem de IA que roda inteiramente no seu próprio hardware: sem chamadas de API, e os prompts são processados na sua máquina em vez de enviados a um provedor de nuvem. Você baixa os pesos do modelo como um arquivo, roda um motor de inferência como o Ollama ou o LM Stud
+- **Os LLMs locais rodam toda a inferência no seu próprio hardware com custo zero por token e os prompts processados na sua máquina.** As APIs em nuvem (GPT-6, Claude Opus 5.5, Gemini 4) oferecem maior qualidade com uma configuração mínima.
+- Qual a relação entre IA local e LLM local?
+- Como configurar um LLM local?
+- Um LLM local é um modelo de linguagem de IA que roda inteiramente na sua própria CPU ou GPU usando um arquivo de modelo baixado e um motor de inferência como Ollama ou LM Studio, de forma que perguntas e respostas são processadas na sua máquina, não por um provedor de nuvem.
+- Em vez de enviar suas perguntas para os servidores de uma empresa pela internet como o ChatGPT faz, um LLM local roda todo o modelo de IA no seu próprio computador. Você baixa o modelo como um arquivo, roda um pequeno programa que o carrega, e conversa com ele -- offline depois do download, com os p
+- Um LLM local roda na sua própria CPU ou GPU: sem internet após o download, sem custos de API e sem enviar prompts a um provedor de nuvem.
+- Em hardware de consumo, modelos locais costumam ser mais lentos que APIs em nuvem: um modelo de 7B em um notebook moderno produz cerca de 15-40 tokens/seg (estimativa).
+- **Um LLM local (modelo de linguagem grande) é um modelo de IA que roda em hardware sob o seu controle: seu notebook, desktop ou servidor local.** Os pesos do modelo são armazenados como um arquivo no seu disco, e todo o processamento ocorre na sua própria CPU ou GPU. O modelo em si não precisa envia
+- O termo "local" distingue esses modelos dos serviços hospedados na nuvem, como OpenAI GPT-6, Anthropic Claude Opus 5.5 ou Google Gemini 4, que processam seus prompts em servidores remotos e devolvem os resultados pela internet.
+- Os LLMs locais vão de pequenos modelos de 1B parâmetros que funcionam em um celular até modelos de 70B parâmetros que exigem uma estação de trabalho com 48 GB de VRAM. Os modelos para iniciantes mais usados -- Meta Llama 3.2 3B, Microsoft Phi-4 Mini e Google Gemma 4 E2B -- funcionam em qualquer note
+- Qual a relação entre IA local e LLM local?
+- **"IA local" e "LLM local" são usados muitas vezes como sinônimos, mas IA local é o termo mais amplo.** A IA local abrange qualquer IA que roda no seu dispositivo: modelos de texto, geração de imagens (Stable Diffusion), reconhecimento de fala (Whisper) e tradução. O LLM local é a parte de texto.
+- Você também verá os termos modelo local, IA no dispositivo e LLM auto-hospedado. Todos descrevem a mesma coisa: o arquivo do modelo e o motor de inferência ficam em hardware que você controla.
+- **IA local**: IA rodando no seu dispositivo em geral, incluindo imagem e voz.
+- **LLM local**: um modelo que lê e escreve texto. É o assunto desta página.
+- **LLM auto-hospedado**: destaca que você ou sua empresa instalam e operam o modelo.
+- **LLM on-premises**: a empresa roda o modelo em seus próprios servidores.
+- IA local é qualquer IA que roda no seu dispositivo, e um LLM local é a que gera texto.
+- IA local é a categoria grande e o LLM local é um de seus membros. Modelo local e LLM auto-hospedado são outros nomes para quase a mesma coisa.
+- Como configurar um LLM local?
+- **Configurar um LLM local leva quatro passos: conferir o hardware, instalar um motor de inferência, baixar um modelo e rodar.** Um PC ou notebook comum basta, e a primeira configuração costuma levar cerca de 10 minutos, fora o download.
+- **Confira o hardware:** com 8 GB de RAM comece com um modelo de 3B; com 16 GB dá para rodar modelos de 7B a 13B em quantização de 4 bits. A GPU é opcional.
+- **Instale um motor de inferência:** o Ollama se instala com um instalador ou um comando e o LM Studio tem interface gráfica. Ambos funcionam em macOS, Windows e Linux.
+- **Baixe um modelo:** no Ollama rode `ollama pull llama3.2:3b`; no LM Studio procure um arquivo GGUF dentro do aplicativo.
+- **Rode e teste:** converse com `ollama run llama3.2:3b`. O Ollama também oferece uma API compatível com a OpenAI em `http://localhost:11434`.
+- Em um servidor de empresa a ordem é a mesma; mudam apenas o tamanho do hardware e o controle de acesso.
+- Fine-tuning é uma tarefa separada. A maioria dos usuários roda um modelo já treinado como está.
+- **As respostas são geradas token por token.** O motor divide o prompt em tokens, o modelo prevê um próximo token provável e o passo se repete até a resposta ficar completa. Os pesos não mudam durante a conversa, então o modelo não aprende com seus chats.
+- Os números de velocidade e RAM desta página são estimativas aproximadas que variam com o hardware e as configurações; a PromptQuorum não os mediu. Regra prática: é preciso um pouco mais de memória livre do que o tamanho do arquivo do modelo.
+- A aceleração por GPU melhora a velocidade drasticamente. Como estimativa aproximada, uma NVIDIA RTX 4070 Ti (12 GB de VRAM) roda um modelo de 7B a 80-120 tokens/seg: entre 4 e 8 vezes mais rápido que no modo apenas CPU. Os Macs com Apple Silicon (série M) usam memória unificada e alcançam 40-80 toke
+- Os prompts ficam na sua máquina na inferência local
+- US$ 0,10-50 por 1M de tokens conforme o modelo
+- Costuma ser mais rápida; varia com o modelo e a carga
+- Normalmente superior (GPT-6, Claude Opus 5.5)
+- Comparação LLM local vs API em nuvem: o local roda a US$ 0 por token com os prompts processados na máquina, a 10-120 tok/seg, enquanto a API em nuvem custa US$ 0,10-50 por 1M de tokens, costuma ser mais rápida e exige conexão ativa com a internet.
+- Qual a diferença entre IA local e LLM local?
+- IA local é o termo amplo: qualquer IA no seu dispositivo, incluindo imagem e voz. O LLM local é a parte que entende e escreve texto.
+- Que tipos de IA local existem?
+- Quatro comuns: modelos de linguagem (Llama, Qwen, Phi), de imagem (Stable Diffusion), de reconhecimento de fala (Whisper) e de embeddings para busca em documentos. Ollama e LM Studio são usados principalmente para modelos de linguagem.
+- Um LLM local pode igualar a qualidade do GPT-6?
+- Não nas tarefas mais exigentes. Grandes modelos em nuvem como GPT-6 e Claude Opus 5.5 costumam estar à frente em raciocínio complexo e código. Um modelo local grande como o Llama 3.3 70B precisa de cerca de 48 GB de memória. Para resumos, tradução e escrita do dia a dia, um modelo de 13B-34B bem qua
+- Não. Ollama, LM Studio e llama.cpp funcionam só com CPU. Uma GPU é bem mais rápida: como estimativa, uma RTX 4060 (8 GB de VRAM) roda um modelo de 7B a 60-90 tokens/seg, contra 10-20 na CPU. Macs com Apple Silicon usam memória unificada e não precisam de GPU separada.
+- Mínimo: 8 GB de RAM para um modelo de 7B em quantização Q4. Mais confortável: 16 GB de RAM e uma GPU com 8 GB ou mais de VRAM.
+- Quanto tempo leva para configurar um LLM local?
+- Em geral cerca de 10 minutos, fora o download. Um modelo de 3B tem cerca de 2 GB e um de 7B cerca de 4,5 GB em 4 bits.
+- Na [biblioteca do Ollama](https://ollama.com/library) com um comando, no [Hugging Face](https://huggingface.co/models) (arquivos GGUF e safetensors) ou pelo navegador de modelos do LM Studio. Veja [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) e [Como instalar o LM Studio](/pt/local-
+- A inferência roda na sua máquina, então os prompts não são enviados a um provedor de nuvem para processamento. Aplicativos e plugins em volta do modelo podem enviar dados: confira telemetria e sincronização. Veja a [lista de segurança e privacidade](/pt/local-llms/local-llm-security-privacy-checklis
+- Qual a diferença entre um LLM local e uma API de IA em nuvem?
+- O LLM local roda na sua CPU ou GPU. Uma API em nuvem (OpenAI, Anthropic, Google) processa seus prompts em servidores remotos e cobra por token.
+- LLMs locais são gratuitos?
+- Ferramentas como Ollama e llama.cpp e muitos modelos de pesos abertos são baixados de graça e não há cobrança por token. Você paga o hardware e a energia, e cada modelo tem sua licença. As APIs da OpenAI, Anthropic e Google custam cerca de US$ 0,10 a US$ 50 por 1M de tokens nos modelos padrão.
+- LLMs locais precisam de internet?
+- Só para baixar o programa e o modelo. Depois a conversa funciona offline. Recursos como busca na web ainda exigem conexão.
+- Eles aprendem com seus chats ou sabem das notícias atuais?
+- Não. Os pesos ficam como estavam após o treino, então o modelo tem uma data de corte e não aprende com as conversas. Para usar seus documentos, conecte-os por recuperação (RAG).
+- O que significa inferência local?
+- Inferência é o passo em que um modelo treinado gera uma resposta. Inferência local significa que esse cálculo roda na sua CPU ou GPU, não no servidor de um provedor.
+- GGUF é um formato de arquivo do projeto llama.cpp que guarda pesos e metadados em um só arquivo. É comum em modelos quantizados, como Q4_K_M, Q5_K_M e Q8_0.
+- Ela reduz a precisão numérica dos pesos, por exemplo de 16 para 4 bits, diminuindo o tamanho e a memória em cerca de 50-75%. Um modelo de 7B passa de cerca de 14 GB (FP16) para cerca de 4,5 GB (Q4_K_M), com alguma perda de qualidade.
+- É uma biblioteca de inferência C/C++ de código aberto que roda modelos quantizados em CPU e GPU. Muitas ferramentas locais se baseiam nela, e ela suporta NVIDIA CUDA, AMD ROCm e Apple Metal.
+- Qual a diferença entre um LLM local e um modelo ajustado (fine-tuned)?
+- LLM local é qualquer modelo que você roda no seu hardware. Um modelo ajustado foi treinado a mais com dados específicos e também pode rodar localmente como GGUF combinado ou com adaptadores LoRA.
+- Uma empresa pode rodar um LLM local no próprio servidor?
+- Sim. A configuração é a mesma de um PC, com hardware maior e controle de acesso. O Ollama atende uma equipe pequena; motores como o vLLM são feitos para muitas requisições simultâneas.
+- Como os LLMs locais se saem em idiomas além do inglês?
+- Depende dos dados de treino. Famílias multilíngues como o Qwen costumam ser mais estáveis que as focadas em inglês. Alguns idiomas também gastam mais tokens por frase, então cabe menos texto na mesma janela de contexto.
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- biblioteca C/C++ para rodar modelos quantizados localmente
+- [Hugging Face Model Hub](https://huggingface.co/models) -- repositório com mais de 3 milhões de modelos, incluindo GGUF e safetensors
+- [Ollama Library](https://ollama.com/library) -- modelos que se baixam com um comando
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- preços de tabela da OpenAI por 1M de tokens
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- preços de tabela da Anthropic por 1M de tokens
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- preços de tabela do Google por 1M de tokens
+- Supor que todos os modelos locais são igualmente privados: algumas interfaces ou plugins podem ainda registrar dados.
+- Não entender que a qualidade dos modelos varia drasticamente: nem todos os modelos locais igualam o GPT-6 em tarefas complexas.
+- Un LLM local est un modèle de langage IA exécuté entièrement sur votre propre matériel -- sans appels API, et vos prompts sont traités sur votre machine au lieu d\'être envoyés à un fournisseur cloud. Téléchargez les poids du modèle, lancez un moteur d\'inférence comme Ollama ou LM Studio, et obtene
+- **Les LLMs locaux exécutent toute l\'inférence sur votre propre matériel à coût zéro par token, avec les prompts traités sur votre machine.** Les API cloud (GPT-6, Claude Opus 5.5, Gemini 4) offrent une meilleure qualité avec une configuration minimale.
+- IA locale et LLM local : quel lien ?
+- Comment installer un LLM local ?
+- Un modèle IA qui s\'exécute sur votre propre matériel sans internet ni appels API, avec les prompts traités sur votre machine et un coût par token nul.
+- Un LLM local est un modèle de langage IA qui s'exécute entièrement sur votre propre CPU ou GPU à l'aide d'un fichier de modèle téléchargé et d'un moteur d'inférence comme Ollama ou LM Studio, de sorte que vos requêtes et réponses sont traitées sur votre machine, et non chez un fournisseur cloud.
+- Au lieu d'envoyer vos questions aux serveurs d'une entreprise via internet comme le fait ChatGPT, un LLM local exécute tout le modèle d'IA sur votre propre ordinateur. Vous téléchargez le modèle sous forme de fichier, lancez un petit programme qui le charge, et discutez avec lui -- hors ligne après 
+- LLM local = exécution sur votre CPU/GPU, zéro coût API, aucun prompt envoyé à un fournisseur cloud.
+- Sur du matériel grand public, les modèles locaux sont généralement plus lents que les API cloud : un modèle 7B sur un laptop récent produit environ 15-40 tokens/sec (estimation).
+- **Un LLM local est un modèle IA fonctionnant sur votre propre matériel -- laptop, desktop, serveur local.** Les poids sont stockés comme fichier, tous les calculs se font sur votre CPU ou GPU. Le modèle lui-même n\'a pas besoin d\'envoyer vos prompts à un serveur externe.
+- Ce terme les distingue des services cloud comme GPT-6, Claude Opus 5.5 ou Gemini 4, qui traitent vos prompts sur des serveurs distants.
+- Les LLMs locaux vont de modèles 1B sur téléphone à 70B nécessitant 48 GB VRAM. Les plus accessibles : Llama 3.2 3B, Phi-4 Mini, Gemma 4 E2B (tous sur un laptop 8 GB).
+- IA locale et LLM local : quel lien ?
+- **On emploie souvent « IA locale » et « LLM local » comme synonymes, mais IA locale est le terme le plus large.** L\'IA locale couvre toute IA exécutée sur votre appareil : modèles de texte, génération d\'images (Stable Diffusion), reconnaissance vocale (Whisper) et traduction. Le LLM local en est l
+- Vous verrez aussi les termes modèle local, IA embarquée et LLM auto-hébergé. Tous désignent la même configuration : le fichier modèle et le moteur d\'inférence se trouvent sur du matériel que vous contrôlez.
+- **IA locale** : toute IA exécutée sur votre appareil, images et voix comprises.
+- **LLM local** : un modèle qui lit et écrit du texte. C\'est le sujet de cette page.
+- **LLM auto-hébergé** : insiste sur le fait que vous ou votre entreprise l\'installez et l\'exploitez.
+- **LLM sur site** : une entreprise exécute le modèle sur ses propres serveurs.
+- L\'IA locale désigne toute IA exécutée sur votre appareil, et un LLM local est celle qui génère du texte.
+- L\'IA locale est la grande catégorie et le LLM local en est un membre. Modèle local et LLM auto-hébergé sont d\'autres noms pour à peu près la même chose.
+- Comment installer un LLM local ?
+- **L\'installation d\'un LLM local se fait en quatre étapes : vérifier le matériel, installer un moteur d\'inférence, télécharger un modèle, le lancer.** Un PC ou un laptop ordinaire suffit, et la première installation prend en général environ 10 minutes, hors téléchargement.
+- **Vérifiez le matériel :** avec 8 GB de RAM, commencez par un modèle 3B ; avec 16 GB, vous pouvez faire tourner des modèles 7B à 13B en quantification 4-bit. Le GPU est facultatif.
+- **Installez un moteur d\'inférence :** Ollama s\'installe avec un installateur ou une commande, LM Studio propose une interface graphique. Les deux fonctionnent sous macOS, Windows et Linux.
+- **Téléchargez un modèle :** dans Ollama, lancez `ollama pull llama3.2:3b` ; dans LM Studio, cherchez un fichier GGUF dans l\'application.
+- **Lancez et vérifiez :** discutez avec `ollama run llama3.2:3b`. Ollama expose aussi une API compatible OpenAI sur `http://localhost:11434`.
+- Sur un serveur d\'entreprise, l\'ordre est le même ; seuls changent la taille du matériel et le contrôle des accès.
+- Le fine-tuning est une tâche distincte. La plupart des utilisateurs exécutent un modèle pré-entraîné tel quel.
+- **La réponse est générée token par token.** Le moteur découpe votre prompt en tokens, le modèle prédit un token suivant probable et l\'étape se répète jusqu\'à la fin de la réponse. Les poids ne changent pas pendant la discussion : le modèle n\'apprend donc pas de vos conversations.
+- Les chiffres de vitesse et de RAM de cette page sont des estimations qui varient selon le matériel et les réglages ; PromptQuorum ne les a pas mesurés. Règle pratique : il faut un peu plus de mémoire libre que la taille du fichier modèle.
+- Oui, énormément. À titre indicatif, NVIDIA RTX 4070 Ti (12 GB VRAM) : 80-120 tokens/sec (4-8× plus rapide). Apple Silicon Macs (M1-M5) : 40-80 tokens/sec sans GPU discret grâce à la mémoire unifiée. Voir [LLMs locaux sur laptop](/fr/local-llms/local-llm-on-laptop) pour tips matériel spécifiques.
+- Les prompts restent sur votre machine en inférence locale
+- Souvent plus rapide ; variable
+- Souvent supérieure (GPT-6, Claude Opus 5.5)
+- Comparaison LLM local vs API cloud : le local tourne à 0 $ par token, avec des prompts traités sur la machine, à 10-120 tok/sec, tandis que l\'API cloud coûte 0,10-50 $ par million de tokens, est généralement plus rapide et nécessite une connexion internet active.
+- Quelle différence entre IA locale et LLM local ?
+- L\'IA locale est le terme large : toute IA sur votre appareil, images et voix comprises. Le LLM local est la partie qui comprend et écrit du texte.
+- Quels types d\'IA locale existe-t-il ?
+- Quatre courants : les modèles de langage (Llama, Qwen, Phi), d\'images (Stable Diffusion), de reconnaissance vocale (Whisper) et d\'embeddings pour chercher dans des documents. Ollama et LM Studio servent surtout aux modèles de langage.
+- Un LLM local peut-il égaler GPT-6 ?
+- Pas pour les tâches les plus exigeantes. Les grands modèles cloud comme GPT-6 et Claude Opus 5.5 sont généralement devant en raisonnement complexe et en code. Un grand modèle local comme Llama 3.3 70B demande environ 48 GB de mémoire. Pour les résumés, la traduction et la rédaction courante, un modè
+- Faut-il un GPU pour un LLM local ?
+- Non. Ollama, LM Studio et llama.cpp peuvent tourner sur le seul CPU. Un GPU est bien plus rapide : à titre indicatif, une RTX 4060 (8 GB de VRAM) fait tourner un modèle 7B à 60-90 tokens/sec contre 10-20 sur CPU. Les Mac Apple Silicon utilisent leur mémoire unifiée et n\'ont pas besoin de GPU séparé
+- Quel matériel faut-il pour un LLM local ?
+- Minimum : 8 GB de RAM pour un modèle 7B en quantification Q4. Plus confortable : 16 GB de RAM et un GPU avec 8 GB de VRAM ou plus.
+- Combien de temps pour installer un LLM local ?
+- En général environ 10 minutes, hors téléchargement. Un modèle 3B pèse environ 2 GB et un 7B environ 4,5 GB en 4-bit.
+- Où télécharger les modèles ?
+- Depuis la [bibliothèque Ollama](https://ollama.com/library) en une commande, sur [Hugging Face](https://huggingface.co/models) (fichiers GGUF et safetensors) ou via le navigateur de modèles de LM Studio. Voir [Installer Ollama](/fr/local-llms/how-to-install-ollama) et [Installer LM Studio](/fr/local
+- Un LLM local est-il privé ?
+- L\'inférence s\'exécute sur votre machine : vos prompts ne sont donc pas envoyés à un fournisseur cloud pour être traités. Les applications et plugins autour du modèle peuvent toutefois transmettre des données : vérifiez télémétrie et synchronisation. Voir la [checklist sécurité et confidentialité](
+- Quelle différence entre un LLM local et une API d\'IA cloud ?
+- Le LLM local tourne sur votre CPU ou GPU. Une API cloud (OpenAI, Anthropic, Google) traite vos prompts sur des serveurs distants et facture au token.
+- Les LLM locaux sont-ils gratuits ?
+- Des outils comme Ollama et llama.cpp et de nombreux modèles à poids ouverts se téléchargent gratuitement, sans frais par token. Vous payez le matériel et l\'électricité, et chaque modèle a sa licence. Les API d\'OpenAI, d\'Anthropic et de Google coûtent environ de 0,10 à 50 $ par million de tokens p
+- Un LLM local a-t-il besoin d\'Internet ?
+- Seulement pour télécharger le logiciel et le modèle. Ensuite, la discussion fonctionne hors ligne. Des fonctions comme la recherche web exigent toujours une connexion.
+- Apprend-il de vos discussions ou connaît-il l\'actualité ?
+- Non. Les poids restent tels qu\'après l\'entraînement : le modèle a une date limite de connaissances et n\'apprend pas des conversations. Pour vos documents, connectez-les par recherche augmentée (RAG).
+- Que signifie inférence locale ?
+- L\'inférence est l\'étape où un modèle entraîné produit une réponse. L\'inférence locale signifie que ce calcul se fait sur votre CPU ou GPU et non sur le serveur d\'un fournisseur.
+- Qu\'est-ce que le format GGUF ?
+- GGUF est un format de fichier du projet llama.cpp qui réunit poids et métadonnées dans un seul fichier. Il est courant pour les modèles quantifiés comme Q4_K_M, Q5_K_M et Q8_0.
+- Qu\'est-ce que la quantification ?
+- Elle abaisse la précision numérique des poids, par exemple de 16 à 4 bits, ce qui réduit taille et mémoire d\'environ 50-75%. Un modèle 7B passe d\'environ 14 GB (FP16) à environ 4,5 GB (Q4_K_M), avec une certaine perte de qualité.
+- Qu\'est-ce que llama.cpp ?
+- Une bibliothèque d\'inférence C/C++ open source qui exécute des modèles quantifiés sur CPU et GPU. De nombreux outils locaux s\'appuient dessus ; elle prend en charge NVIDIA CUDA, AMD ROCm et Apple Metal.
+- Quelle différence entre un LLM local et un modèle affiné (fine-tuned) ?
+- Un LLM local est tout modèle que vous exécutez sur votre matériel. Un modèle affiné a été entraîné en plus sur des données précises et peut aussi tourner en local, en GGUF fusionné ou avec des adaptateurs LoRA.
+- Une entreprise peut-elle héberger un LLM local sur son serveur ?
+- Oui. L\'installation est la même que sur un PC, avec un matériel plus grand et un contrôle des accès. Ollama suffit à une petite équipe ; des moteurs comme vLLM sont conçus pour de nombreuses requêtes simultanées.
+- Les LLM locaux sont-ils bons en français et dans d\'autres langues ?
+- Cela dépend des données d\'entraînement. Les familles multilingues comme Qwen sont en général plus stables que celles centrées sur l\'anglais. Certaines langues consomment aussi plus de tokens par phrase, donc moins de texte tient dans la même fenêtre de contexte.
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- bibliothèque C/C++ pour exécuter des modèles quantifiés en local
+- [Hugging Face Model Hub](https://huggingface.co/models) -- dépôt de plus de 3 millions de modèles, dont des fichiers GGUF et safetensors
+- [Ollama Library](https://ollama.com/library) -- modèles téléchargeables en une commande
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- tarifs OpenAI par million de tokens
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- tarifs Anthropic par million de tokens
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- tarifs Google par million de tokens
+- Supposer tout LLM local également privé -- certaines interfaces ou extensions peuvent journaliser des données.
+- Ignorer variation qualité modèles -- tous ne rivalisent pas GPT-6 complexe.
+- ローカルLLM（大規模言語モデル）とは、あなたのハードウェア上で完全に実行されるAIモデルです。API呼び出しは不要で、プロンプトはクラウド事業者に送られず、手元のマシンで処理されます。モデルの重みをダウンロードしてOllamaやLM Studioなどの推論エンジンを実行すれば、あなたのCPUまたはGPUから直接応答が得られます。初心者向けの実用的なモデルにはLlama 3.2 3BやPhi-4 Miniなどがあります。
+- **ローカルLLMはすべての推論を自分のハードウェア上で実行し、トークンあたりのコストはゼロで、プロンプトは手元のマシンで処理されます。** クラウドAPI（GPT-6、Claude Opus 5.5、Gemini 4）は最小限のセットアップでより高い品質を提供します。
+- ローカルLLMとは、ダウンロードしたモデルファイルとOllamaやLM Studioのような推論エンジンを使い、自分のCPUまたはGPU上で完全に実行されるAI言語モデルであり、質問と応答はクラウド事業者ではなく手元のマシンで処理されます。
+- ChatGPTのようにインターネット経由で企業のサーバーに質問を送るのではなく、ローカルLLMはAIモデル全体を自分のコンピューター上で実行します。モデルをファイルとしてダウンロードし、それを読み込む小さなプログラムを実行して会話します -- ダウンロード後はオフラインで、プロンプトは手元で処理され、メッセージごとの費用もかかりません。
+- ローカルLLM＝自分のCPU/GPUで実行、API費用ゼロ、プロンプトをクラウド事業者に送らない。
+- 一般向けの機器では、ローカルモデルは通常クラウドAPIより遅く、最近のノートPCの7Bモデルはおよそ15～40トークン/秒です（目安）。
+- **ローカルLLM（大規模言語モデル）は、あなたが制御するハードウェア上で実行されるAIモデルです。** ノートパソコン、デスクトップ、またはオンプレミスサーバーでも構いません。モデルの重みはファイルとしてディスク上に保存され、すべての処理はあなた自身のCPUまたはGPU上で行われます。モデル自体は、プロンプトや応答を外部サーバーに送る必要がありません。
+- こうしたモデルを「ローカル」と呼ぶのは、GPT-6、Claude Opus 5.5、Gemini 4などのクラウドサービスとの違いを強調するためです。これらクラウドサービスはプロンプトをリモートサーバーで処理してインターネット経由で結果を返します。
+- ローカルLLMは多様です。電話で動作する1Bパラメータモデルから、48GB VRAM を要する70Bパラメータモデルまで。初心者向けの一般的なモデル--Meta Llama 3.2 3B、Microsoft Phi-4 Mini、Google Gemma 4 E2B--はいずれも8GB RAMのノートパソコンで動作します。
+- **「ローカルAI」と「ローカルLLM」は同じ意味で使われがちですが、ローカルAIのほうが広い言葉です。** ローカルAIは手元の機器で動くAI全般を指し、テキストのモデル、画像生成（Stable Diffusion）、音声認識（Whisper）、翻訳などを含みます。ローカルLLMはそのうちのテキスト部分です。
+- ローカルモデル、オンデバイスAI、セルフホストLLMという呼び方もあります。いずれも、モデルファイルと推論エンジンを自分が管理するハードウェアに置く構成を指します。
+- **ローカルAI**：画像や音声を含む、手元の機器で動くAI全般。
+- **ローカルLLM**：テキストを読み書きするモデル。このページの主題です。
+- **セルフホストLLM**：自分や自社で導入・運用する点を強調した呼び方です。
+- **オンプレミスLLM**：企業が自社サーバーで動かす場合を指します。
+- ローカルAIは手元の機器で動くAI全般で、ローカルLLMはそのうちテキストを生成するものです。
+- ローカルAIが大きな分類で、ローカルLLMはその一つです。ローカルモデルやセルフホストLLMも、ほぼ同じものの別名です。
+- **ローカルLLMの構築は4ステップです：ハードウェアの確認、推論エンジンの導入、モデルのダウンロード、実行。** 一般的なPCやノートPCで足り、初回の設定はダウンロード時間を除けば通常10分ほどです。
+- **ハードウェアを確認：** RAM 8GBなら3Bモデルから、16GBなら4ビット量子化の7B～13Bモデルを実行できます。GPUは必須ではありません。
+- **推論エンジンを導入：** Ollamaはインストーラーまたはコマンド1つで導入でき、LM Studioはグラフィカルな画面があります。どちらもmacOS、Windows、Linuxに対応します。
+- **モデルをダウンロード：** Ollamaでは `ollama pull llama3.2:3b` を実行し、LM Studioではアプリ内でGGUFファイルを検索します。
+- **実行して確認：** `ollama run llama3.2:3b` で会話を始めます。Ollamaは `http://localhost:11434` でOpenAI互換APIも提供します。
+- 社内サーバーでも手順は同じで、変わるのはハードウェアの規模とアクセス制御だけです。
+- ファインチューニングは構築とは別の作業です。多くの利用者は学習済みモデルをそのまま使います。
+- **回答は1トークンずつ生成されます。** エンジンがプロンプトをトークンに分割し、モデルが次に来そうなトークンを予測し、回答が完成するまで繰り返します。会話中に重みは変わらないため、モデルは会話から学習しません。
+- このページの速度とRAMの数値は、ハードウェアや設定で変わるおおよその目安であり、PromptQuorumは測定していません。目安として、モデルファイルのサイズより少し多い空きメモリが必要です。
+- はい、劇的に改善します。目安として、NVIDIA RTX 4070 Ti（12GB VRAM）は7Bモデルを80～120トークン/秒で実行（CPU のみの4～8倍高速）。Apple Silicon Mac（Mシリーズ）は統合メモリを使用し、専用GPUなしで7Bモデルで40～80トークン/秒を達成します。ラップトップユーザー向けに、[ラップトップでローカルLLMを実行](/ja/local-llms/local-llm-on-laptop)でハードウェア固有のアドバイスをご覧ください。
+- 通常は上（GPT-6、Claude Opus 5.5）
+- ローカルLLMとクラウドAPIの比較：ローカルはプロンプトを手元で処理し、$0/トークン、10～120 tok/secで動作し、クラウドAPIは$0.10～50/100万トークンで通常はより高速だが、インターネット接続が必須。
+- ローカルAIは画像生成や音声認識を含む、手元の機器で動くAI全般です。ローカルLLMはそのうち、テキストを理解して書く部分を指します。
+- 主に4種類です。言語モデル（Llama、Qwen、Phi）、画像モデル（Stable Diffusion）、音声認識（Whisper）、文書検索用の埋め込みモデルです。OllamaとLM Studioは主に言語モデル向けです。
+- 難度の高い作業では達しません。GPT-6やClaude Opus 5.5などの大規模クラウドモデルは、複雑な推論やコーディングで一般に上です。Llama 3.3 70Bのような大きなローカルモデルには約48GBのメモリが必要です。要約、翻訳、日常の文章作成なら、量子化した13B～34Bモデルで足りることが多いです。
+- いいえ。Ollama、LM Studio、llama.cppはCPUだけでも動きます。GPUはずっと高速で、目安としてRTX 4060（VRAM 8GB）は7Bモデルを60～90トークン/秒、CPUは10～20トークン/秒です。Apple Silicon Macはユニファイドメモリを使うため別のGPUは不要です。
+- 最低限はQ4量子化の7BモデルでRAM 8GBです。快適に使うなら16GBのRAMと、8GB以上のVRAMを持つGPUです。
+- 通常はダウンロードを除いて10分ほどです。4ビット量子化で3Bモデルは約2GB、7Bモデルは約4.5GBです。
+- [Ollamaライブラリ](https://ollama.com/library)ならコマンド1つ、[Hugging Face](https://huggingface.co/models)ではGGUFやsafetensorsファイルを入手でき、LM Studioのモデルブラウザも使えます。[Ollamaのインストール](/ja/local-llms/how-to-install-ollama)と[LM Studioのインストール](/ja/local-llms/how-to-install-lm-studio)をご覧ください。
+- 推論は手元のマシンで行われるため、プロンプトは処理のためにクラウド事業者へ送られません。ただし周辺のアプリやプラグインがデータを送ることはあるので、テレメトリとクラウド同期を確認してください。[セキュリティ・プライバシーチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist)も参照してください。
+- ローカルLLMとクラウドAIのAPIは何が違いますか？
+- ローカルLLMは自分のCPUやGPUで動きます。クラウドAPI（OpenAI、Anthropic、Google）はプロンプトをリモートサーバーで処理し、トークンごとに課金します。
+- Ollamaやllama.cppなどのツールと多くのオープンウェイトモデルは無料で入手でき、トークン課金もありません。費用はハードウェアと電気代で、モデルごとにライセンスがあります。OpenAI、Anthropic、GoogleのAPIは標準モデルで100万トークンあたりおよそ$0.10～50です。
+- ソフトとモデルのダウンロードにだけ必要です。その後の会話はオフラインで動きます。ウェブ検索などの機能には接続が必要です。
+- 会話から学習したり、最新の出来事を知っていますか？
+- いいえ。重みは学習後のままなので知識には区切りがあり、会話から学習しません。自分の文書を使うには検索拡張（RAG）で接続します。
+- 推論とは、学習済みモデルが回答を作る処理です。ローカル推論は、その計算を事業者のサーバーではなく自分のCPUやGPUで行うことです。
+- llama.cppプロジェクトのファイル形式で、重みとメタデータを1つのファイルにまとめます。Q4_K_M、Q5_K_M、Q8_0などの量子化モデルでよく使われます。
+- 重みの数値精度を16ビットから4ビットなどに下げ、ファイルサイズとメモリを約50～75%減らします。7Bモデルは約14GB（FP16）から約4.5GB（Q4_K_M）になり、品質は多少下がります。
+- CPUとGPUで量子化モデルを動かすオープンソースのC/C++推論ライブラリです。多くのローカルツールの土台で、NVIDIA CUDA、AMD ROCm、Apple Metalに対応します。
+- ローカルLLMとファインチューニング済みモデルの違いは？
+- ローカルLLMは自分のハードウェアで動かすモデル全般です。ファインチューニング済みモデルは特定のデータで追加学習したもので、結合したGGUFやLoRAアダプターでローカル実行もできます。
+- 企業は自社サーバーでローカルLLMを運用できますか？
+- はい。手順はPCと同じで、ハードウェアが大きくなりアクセス制御が加わります。少人数ならOllama、同時リクエストが多い場合はvLLMのようなエンジンが向いています。
+- 学習データ次第です。Qwenのような多言語モデルは、英語中心のモデルより安定する傾向があります。日本語は1文あたりのトークンが多く、同じコンテキスト長に入る文章量は少なくなります。
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- 量子化モデルをローカルで動かすC/C++ライブラリ
+- [Hugging Face Model Hub](https://huggingface.co/models) -- GGUFやsafetensorsを含む300万以上のモデルがあるリポジトリ
+- [Ollama Library](https://ollama.com/library) -- コマンド1つで入手できるモデル
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- OpenAIの100万トークンあたりの定価
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- Anthropicの100万トークンあたりの定価
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- Googleの100万トークンあたりの定価
+- すべてのローカルLLMが等しくプライベートだと想定--インターフェースやプラグインによってはデータをログ記録する可能性。
+- モデル品質の差異を理解していない--すべてのローカルモデルが複雑タスクでGPT-6に対抗できるわけではありません。
+- 本地LLM（大型语言模型）是在您自己的硬件上完全运行的AI模型。无需API调用，提示词在您的机器上处理，而不是发送给云服务商。下载模型权重，运行推理引擎如Ollama或LM Studio，从您的CPU或GPU获取直接响应。适合初学者的实用模型包括Llama 3.2 3B和Phi-4 Mini。
+- **本地LLM完全在您自己的硬件上运行推理，每个token零成本，提示词在您自己的机器上处理。** 云API（GPT-6、Claude Opus 5.5、Gemini 4）以最少的设置提供更高的质量。
+- 本地LLM是完全在您自己的CPU或GPU上运行的AI语言模型，使用下载的模型文件和Ollama或LM Studio等推理引擎，因此提问和回答在您的设备上处理，而不是由云服务商处理。
+- 1. 本地LLM = 在您的CPU/GPU上运行，无API成本，提示词不发送给云服务商。
+- 4. 消费级硬件上本地模型通常比云API慢：新款笔记本运行7B模型约15-40 tokens/秒（估计值）。
+- **本地LLM（大型语言模型）是在您控制的硬件上运行的AI模型。** 可以是笔记本、台式机或本地服务器。模型权重存储为磁盘文件，所有处理在您自己的CPU或GPU上进行。模型本身不需要把提示词或回答发送到外部服务器。
+- "本地"一词区分这些模型与OpenAI GPT-6、Anthropic Claude Opus 5.5、Google Gemini 4等云服务，云服务在远程服务器处理您的提示并通过互联网返回结果。
+- 本地LLM种类丰富：从运行在手机上的1B参数模型到需要48GB VRAM的70B参数模型。初学者常用：Meta Llama 3.2 3B、Microsoft Phi-4 Mini、Google Gemma 4 E2B（全部可在8GB RAM笔记本上运行）。
+- **“本地AI”和“本地LLM”常被当作同义词，但本地AI的范围更广。** 本地AI指在自己设备上运行的任何AI：文本模型、图像生成（Stable Diffusion）、语音识别（Whisper）和翻译模型。本地LLM是其中处理文本的部分。
+- 您还会看到本地模型、端侧AI和自托管LLM等说法。它们描述的是同一种做法：模型文件和推理引擎放在您控制的硬件上。
+- **本地AI**：在设备上运行的AI总称，包括图像和语音。
+- **自托管LLM**：强调由您或公司自行安装和运行。
+- **本地部署（私有化）LLM**：企业在自己的服务器上运行模型。
+- 本地AI是在自己设备上运行的任何AI，本地LLM是其中负责生成文本的一类。
+- 本地AI是大类，本地LLM是其中一员。本地模型和自托管LLM基本是同一事物的其他叫法。
+- **搭建本地LLM分四步：检查硬件、安装推理引擎、下载模型、运行。** 普通电脑或笔记本即可，首次设置通常约10分钟（不含下载时间）。
+- **检查硬件：** 8 GB RAM可从3B模型开始；16 GB可运行4位量化的7B至13B模型。GPU不是必需的。
+- **安装推理引擎：** Ollama用安装包或一条命令即可安装，LM Studio提供图形界面。两者都支持macOS、Windows和Linux。
+- **下载模型：** 在Ollama中执行 `ollama pull llama3.2:3b`；在LM Studio中于应用内搜索GGUF文件。
+- **运行并检查：** 用 `ollama run llama3.2:3b` 开始对话。Ollama还在 `http://localhost:11434` 提供OpenAI兼容API。
+- 在公司服务器上步骤相同，只是硬件规模和访问控制不同。
+- 微调是独立于搭建的工作。多数用户直接使用已训练好的模型。
+- **回答是逐个token生成的。** 引擎把提示词切分为token，模型预测下一个可能的token，如此重复直到回答完成。聊天时权重不会改变，因此模型不会从您的对话中学习。
+- 本页的速度和RAM数字是大致估计，会随硬件和设置而变化；PromptQuorum未进行实测。经验法则：可用内存需略大于模型文件大小。
+- 是的，大幅加快。大致估计，NVIDIA RTX 4070 Ti（12GB VRAM）运行7B模型80-120 tokens/秒（仅CPU的4-8倍）。Apple Silicon Mac（M系列）使用统一内存达到7B模型40-80 tokens/秒，无独立GPU。笔记本用户见[在笔记本上运行本地LLM](/zh/local-llms/local-llm-on-laptop)获取硬件特定建议。
+- 按token计费（$0.10-50/100万tokens）
+- 通常更高（GPT-6、Claude Opus 5.5）
+- 本地LLM与云API对比：本地以每token $0的成本运行，提示词在设备上处理，速度10-120 tokens/秒；云API每100万tokens收费$0.10-50，通常更快，但需要持续联网。
+- **量化**：降低模型精度以减少RAM需求。7B FP16全精度约14GB RAM。7B Q4_K_M量子化（4位）约4.5GB，品质损失最小。初学者指南使用Q4_K_M或Q5_K_M。
+- 本地AI是更广的说法，指设备上运行的任何AI，包括图像生成和语音识别。本地LLM是其中理解和生成文本的部分。
+- 常见四类：语言模型（Llama、Qwen、Phi）、图像模型（Stable Diffusion）、语音识别（Whisper）和用于文档检索的嵌入模型。Ollama和LM Studio主要用于语言模型。
+- 在要求最高的任务上达不到。GPT-6和Claude Opus 5.5等大型云模型在复杂推理和编程上通常领先。像Llama 3.3 70B这样的大型本地模型需要约48 GB内存。对摘要、翻译和日常写作，量化良好的13B-34B模型往往够用。
+- 不需要。Ollama、LM Studio和llama.cpp可仅用CPU运行。GPU快得多：大致估计，RTX 4060（8 GB VRAM）运行7B模型为60-90 tokens/秒，CPU为10-20。Apple Silicon Mac使用统一内存，无需独立GPU。
+- 最低：运行Q4量化的7B模型需8 GB RAM。更舒适：16 GB RAM加8 GB以上VRAM的GPU。
+- 通常约10分钟（不含下载）。4位量化下3B模型约2 GB，7B模型约4.5 GB。
+- 可用一条命令从[Ollama模型库](https://ollama.com/library)下载，从[Hugging Face](https://huggingface.co/models)获取GGUF和safetensors文件，或使用LM Studio的模型浏览器。见[安装Ollama](/zh/local-llms/how-to-install-ollama)和[安装LM Studio](/zh/local-llms/how-to-install-lm-studio)。
+- 推理在您的机器上进行，因此提示词不会发送给云服务商处理。但模型周边的应用和插件可能传输数据，请检查遥测和云同步。见[本地LLM安全隐私检查清单](/zh/local-llms/local-llm-security-privacy-checklist)。
+- 本地LLM运行在您的CPU或GPU上。云API（OpenAI、Anthropic、Google）在远程服务器处理提示词，并按token收费。
+- Ollama、llama.cpp等工具和许多开放权重模型可免费下载，也没有按token收费。您需支付硬件和电费，各模型有各自的许可条款。OpenAI、Anthropic和Google的标准模型API价格约为每100万tokens $0.10至$50。
+- 只在下载软件和模型时需要。之后可离线对话，联网搜索等功能仍需网络。
+- 不会。权重停留在训练结束时的状态，因此模型有知识截止时间，也不会从对话中学习。要使用自己的文档，可通过检索增强（RAG）接入。
+- 推理是已训练模型生成回答的过程。本地推理指这一计算在您自己的CPU或GPU上完成，而不是服务商的服务器上。
+- GGUF是llama.cpp项目的文件格式，把权重和元数据放在一个文件中，常用于Q4_K_M、Q5_K_M、Q8_0等量化模型。
+- 量化降低权重的数值精度（如从16位到4位），使文件和内存需求减少约50-75%。7B模型从约14 GB（FP16）降到约4.5 GB（Q4_K_M），质量会有一定损失。
+- llama.cpp是开源的C/C++推理库，可在CPU和GPU上运行量化模型。许多本地工具基于它，支持NVIDIA CUDA、AMD ROCm和Apple Metal。
+- 本地LLM是您在自己硬件上运行的任何模型。微调模型是在特定数据上进一步训练的模型，也可以用合并后的GGUF或LoRA适配器在本地运行。
+- 可以。步骤与个人电脑相同，只是硬件更大并需访问控制。小团队可用Ollama；vLLM等引擎面向大量并发请求。
+- 取决于训练数据。Qwen等多语言模型通常比偏重英语的模型更稳定。部分语言每句消耗的token更多，同样的上下文长度能容纳的文字更少。
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- 在本地运行量化模型的C/C++库
+- [Hugging Face Model Hub](https://huggingface.co/models) -- 收录超过300万个模型的仓库，含GGUF和safetensors文件
+- [Ollama Library](https://ollama.com/library) -- 一条命令即可下载的模型
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- OpenAI每100万tokens标价
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- Anthropic每100万tokens标价
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- Google每100万tokens标价
+- 1. 假设所有本地LLM隐私级别相等--某些界面或插件可能仍记录数据。
+- 3. 不理解模型质量差异--并非所有本地模型在复杂任务上与GPT-6匹敌。
+- Ein lokales LLM ist ein KI-Sprachmodell, das vollständig auf Ihrer eigenen Hardware ausgeführt wird -- keine API-Aufrufe, und Ihre Prompts werden auf Ihrem Rechner verarbeitet, statt an einen Cloud-Anbieter gesendet zu werden. Sie laden die Modellgewichte als Datei herunter, führen eine Inferenz-Eng
+- **Lokale LLMs führen die gesamte Inferenz auf Ihrer eigenen Hardware bei null Kosten pro Token aus, wobei die Prompts auf Ihrem Rechner verarbeitet werden.** Cloud-APIs (GPT-6, Claude Opus 5.5, Gemini 4) bieten höhere Qualität bei minimaler Einrichtung.
+- Wie hängen lokale KI und lokale LLMs zusammen?
+- Wie richten Sie ein lokales LLM ein?
+- Ein lokales LLM ist ein KI-Sprachmodell, das vollständig auf Ihrer eigenen CPU oder GPU läuft und dabei eine heruntergeladene Modelldatei sowie eine Inferenz-Engine wie Ollama oder LM Studio nutzt, sodass Anfragen und Antworten auf Ihrem Gerät und nicht bei einem Cloud-Anbieter verarbeitet werden.
+- Statt Ihre Fragen wie bei ChatGPT über das Internet an die Server eines Unternehmens zu senden, führt ein lokales LLM das gesamte KI-Modell auf Ihrem eigenen Computer aus. Sie laden das Modell als Datei herunter, starten ein kleines Programm, das es lädt, und unterhalten sich damit -- nach dem Downl
+- Ein lokales LLM wird auf Ihrer eigenen CPU oder GPU ausgeführt -- nach dem Download ohne Internet, ohne API-Kosten und ohne Prompts an einen Cloud-Anbieter.
+- Auf Consumer-Hardware sind lokale Modelle meist langsamer als Cloud-APIs: Ein 7B-Modell auf einem modernen Laptop erzeugt etwa 15-40 Tokens/Sek. (Schätzung).
+- **Ein lokales LLM (großes Sprachmodell) ist ein KI-Modell, das auf Hardware unter Ihrer Kontrolle ausgeführt wird -- Ihrem Laptop, Desktop oder lokalen Server.** Die Modellgewichte werden als Datei auf Ihrem Datenträger gespeichert, und alle Verarbeitungsvorgänge erfolgen auf Ihrer eigenen CPU oder 
+- Der Begriff \"lokal\" unterscheidet diese Modelle von Cloud-Diensten wie OpenAI GPT-6, Anthropic Claude Opus 5.5 oder Google Gemini 4, die Ihre Prompts auf entfernten Servern verarbeiten und Ergebnisse über das Internet zurückgeben.
+- Lokale LLMs reichen von kleinen 1B-Parametern-Modellen, die auf einem Telefon laufen, bis zu 70B-Parametern-Modellen, die eine Workstation mit 48 GB VRAM benötigen. Die am häufigsten verwendeten Anfänger-Modelle -- Meta Llama 3.2 3B, Microsoft Phi-4 Mini und Google Gemma 4 E2B -- laufen auf jedem La
+- Wie hängen lokale KI und lokale LLMs zusammen?
+- **„Lokale KI“ und „lokales LLM“ werden oft gleich verwendet, lokale KI ist aber der weitere Begriff.** Lokale KI umfasst jede KI auf dem eigenen Gerät: Textmodelle, Bilderzeugung (Stable Diffusion), Spracherkennung (Whisper) und Übersetzung. Das lokale LLM ist der Textteil davon.
+- Sie begegnen auch den Begriffen lokales Modell, On-Device-KI und selbst gehostetes LLM. Alle meinen denselben Aufbau: Modelldatei und Inferenz-Engine liegen auf Hardware unter Ihrer Kontrolle.
+- **Lokale KI**: KI auf dem eigenen Gerät allgemein, einschließlich Bild und Sprache.
+- **Lokales LLM**: ein Modell, das Text liest und schreibt. Darum geht es auf dieser Seite.
+- **Selbst gehostetes LLM**: betont, dass Sie oder Ihr Unternehmen es installieren und betreiben.
+- **On-Premises-LLM**: Ein Unternehmen betreibt das Modell auf eigenen Servern.
+- Lokale KI ist jede KI auf dem eigenen Gerät, und ein lokales LLM ist die Art, die Text erzeugt.
+- Lokale KI ist die große Kategorie, das lokale LLM ein Teil davon. Lokales Modell und selbst gehostetes LLM sind andere Namen für weitgehend dasselbe.
+- Wie richten Sie ein lokales LLM ein?
+- **Ein lokales LLM richten Sie in vier Schritten ein: Hardware prüfen, Inferenz-Engine installieren, Modell herunterladen, ausführen.** Ein normaler PC oder Laptop genügt, die erste Einrichtung dauert meist etwa 10 Minuten zuzüglich Download.
+- **Hardware prüfen:** Mit 8 GB RAM beginnen Sie mit einem 3B-Modell; mit 16 GB laufen 7B- bis 13B-Modelle in 4-Bit-Quantisierung. Eine GPU ist optional.
+- **Inferenz-Engine installieren:** Ollama installieren Sie per Installer oder Befehl, LM Studio bietet eine grafische Oberfläche. Beide laufen unter macOS, Windows und Linux.
+- **Modell herunterladen:** In Ollama führen Sie `ollama pull llama3.2:3b` aus; in LM Studio suchen Sie in der App nach einer GGUF-Datei.
+- **Ausführen und prüfen:** Chatten Sie mit `ollama run llama3.2:3b`. Ollama stellt zudem eine OpenAI-kompatible API unter `http://localhost:11434` bereit.
+- Auf einem Firmenserver ist die Reihenfolge gleich; nur Hardwaregröße und Zugriffssteuerung ändern sich.
+- Fine-Tuning ist eine eigene Aufgabe. Die meisten Nutzer führen ein vortrainiertes Modell unverändert aus.
+- **Antworten entstehen Token für Token.** Die Engine zerlegt Ihren Prompt in Tokens, das Modell sagt ein wahrscheinliches nächstes Token voraus, und der Schritt wiederholt sich, bis die Antwort fertig ist. Die Gewichte ändern sich beim Chatten nicht, das Modell lernt also nicht aus Ihren Gesprächen.
+- Die Geschwindigkeits- und RAM-Werte auf dieser Seite sind grobe Schätzungen, die je nach Hardware und Einstellungen abweichen; PromptQuorum hat sie nicht gemessen. Faustregel: Sie brauchen etwas mehr freien Speicher, als die Modelldatei groß ist.
+- GPU-Beschleunigung verbessert die Geschwindigkeit dramatisch. Als grobe Schätzung führt eine NVIDIA RTX 4070 Ti (12 GB VRAM) ein 7B-Modell mit 80-120 Tokens/Sek. aus, also 4-8× schneller als nur CPU-Modus. Apple Silicon Macs (M-Serie) verwenden einheitlichen Speicher und erreichen auf 7B-Modellen 40
+- Bei lokaler Inferenz bleiben Prompts auf Ihrem Rechner
+- 0,10-50 US-Dollar pro 1 Mio. Tokens je nach Modell
+- Meist schneller; je nach Modell und Last
+- Meist höher (GPT-6, Claude Opus 5.5)
+- Vergleich lokales LLM vs. Cloud-API: Lokal läuft es für 0 € pro Token, wobei die Prompts auf dem Gerät verarbeitet werden, bei 10-120 Tokens/Sek., während die Cloud-API 0,10-50 US-Dollar pro 1 Mio. Tokens kostet, meist schneller ist und eine aktive Internetverbindung benötigt.
+- Was ist der Unterschied zwischen lokaler KI und einem lokalen LLM?
+- Lokale KI ist der weite Begriff: jede KI auf dem eigenen Gerät, auch Bilderzeugung und Spracherkennung. Das lokale LLM ist der Teil, der Text versteht und schreibt.
+- Welche Arten lokaler KI gibt es?
+- Vier gängige: Sprachmodelle (Llama, Qwen, Phi), Bildmodelle (Stable Diffusion), Spracherkennung (Whisper) und Embedding-Modelle für die Dokumentensuche. Ollama und LM Studio dienen vor allem Sprachmodellen.
+- Kann ein lokales LLM die Qualität von GPT-6 erreichen?
+- Bei den anspruchsvollsten Aufgaben nicht. Große Cloud-Modelle wie GPT-6 und Claude Opus 5.5 liegen bei komplexem Schlussfolgern und Code meist vorn. Ein großes lokales Modell wie Llama 3.3 70B braucht etwa 48 GB Speicher. Für Zusammenfassungen, Übersetzungen und Alltagstexte reicht oft ein gut quant
+- Brauche ich eine GPU für ein lokales LLM?
+- Nein. Ollama, LM Studio und llama.cpp laufen auch allein auf der CPU. Eine GPU ist deutlich schneller: als Schätzung schafft eine RTX 4060 (8 GB VRAM) bei einem 7B-Modell 60-90 Tokens/Sek. statt 10-20 auf der CPU. Apple-Silicon-Macs nutzen ihren Unified Memory und brauchen keine separate GPU.
+- Welche Hardware brauche ich für ein lokales LLM?
+- Minimum: 8 GB RAM für ein 7B-Modell mit Q4-Quantisierung. Komfortabler: 16 GB RAM und eine GPU mit 8 GB VRAM oder mehr.
+- Wie lange dauert die Einrichtung eines lokalen LLM?
+- Meist etwa 10 Minuten zuzüglich Download. Ein 3B-Modell ist in 4-Bit rund 2 GB groß, ein 7B-Modell rund 4,5 GB.
+- Aus der [Ollama-Bibliothek](https://ollama.com/library) mit einem Befehl, von [Hugging Face](https://huggingface.co/models) (GGUF- und safetensors-Dateien) oder über den Modellbrowser von LM Studio. Siehe [Ollama installieren](/de/local-llms/how-to-install-ollama) und [LM Studio installieren](/de/lo
+- Ist ein lokales LLM privat?
+- Die Inferenz läuft auf Ihrem Rechner, Prompts gehen also nicht zur Verarbeitung an einen Cloud-Anbieter. Apps und Plugins rund um das Modell können jedoch Daten senden: Prüfen Sie Telemetrie und Cloud-Synchronisierung. Siehe die [Sicherheits- und Datenschutz-Checkliste](/de/local-llms/local-llm-secu
+- Was unterscheidet ein lokales LLM von einer Cloud-KI-API?
+- Das lokale LLM läuft auf Ihrer CPU oder GPU. Eine Cloud-API (OpenAI, Anthropic, Google) verarbeitet Ihre Prompts auf entfernten Servern und rechnet pro Token ab.
+- Sind lokale LLMs kostenlos?
+- Werkzeuge wie Ollama und llama.cpp und viele Open-Weight-Modelle lassen sich kostenlos laden, und es fällt keine Gebühr pro Token an. Sie zahlen Hardware und Strom, und jedes Modell hat eigene Lizenzbedingungen. Die APIs von OpenAI, Anthropic und Google kosten bei Standardmodellen etwa 0,10 bis 50 U
+- Brauchen lokale LLMs Internet?
+- Nur zum Herunterladen von Software und Modell. Danach funktioniert das Chatten offline. Funktionen wie die Websuche brauchen weiterhin eine Verbindung.
+- Lernen sie aus Chats oder kennen sie aktuelle Ereignisse?
+- Nein. Die Gewichte bleiben wie nach dem Training, das Modell hat also einen Wissensstichtag und lernt nicht aus Gesprächen. Eigene Dokumente binden Sie per Retrieval (RAG) an.
+- Was bedeutet lokale Inferenz?
+- Inferenz ist der Schritt, in dem ein trainiertes Modell eine Antwort erzeugt. Lokale Inferenz heißt, dass diese Berechnung auf Ihrer CPU oder GPU statt auf dem Server eines Anbieters läuft.
+- GGUF ist ein Dateiformat des llama.cpp-Projekts, das Gewichte und Metadaten in einer Datei hält. Es ist bei quantisierten Modellen wie Q4_K_M, Q5_K_M und Q8_0 verbreitet.
+- Sie senkt die numerische Genauigkeit der Gewichte, etwa von 16 auf 4 Bit, und verringert Dateigröße und Speicherbedarf um rund 50-75%. Ein 7B-Modell schrumpft von etwa 14 GB (FP16) auf etwa 4,5 GB (Q4_K_M), mit etwas Qualitätsverlust.
+- Eine quelloffene C/C++-Inferenzbibliothek, die quantisierte Modelle auf CPU und GPU ausführt. Viele lokale Werkzeuge bauen darauf auf; sie unterstützt NVIDIA CUDA, AMD ROCm und Apple Metal.
+- Was unterscheidet ein lokales LLM von einem feinabgestimmten Modell?
+- Ein lokales LLM ist jedes Modell, das Sie auf eigener Hardware ausführen. Ein feinabgestimmtes Modell wurde auf bestimmten Daten weitertrainiert und läuft ebenfalls lokal, als zusammengeführte GGUF-Datei oder mit LoRA-Adaptern.
+- Kann ein Unternehmen ein lokales LLM auf eigenem Server betreiben?
+- Ja. Die Einrichtung entspricht der am PC, mit größerer Hardware und Zugriffssteuerung. Ollama genügt für ein kleines Team; Engines wie vLLM sind für viele gleichzeitige Anfragen gebaut.
+- Wie gut sind lokale LLMs auf Deutsch und in anderen Sprachen?
+- Das hängt von den Trainingsdaten ab. Mehrsprachige Familien wie Qwen sind meist stabiler als auf Englisch ausgerichtete. Manche Sprachen verbrauchen zudem mehr Tokens pro Satz, sodass weniger Text in dasselbe Kontextfenster passt.
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- C/C++-Bibliothek, um quantisierte Modelle lokal auszuführen
+- [Hugging Face Model Hub](https://huggingface.co/models) -- Repository mit mehr als 3 Millionen Modellen, darunter GGUF- und safetensors-Dateien
+- [Ollama Library](https://ollama.com/library) -- Modelle, die sich mit einem Befehl laden lassen
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- Listenpreise von OpenAI pro 1 Mio. Tokens
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- Listenpreise von Anthropic pro 1 Mio. Tokens
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- Listenpreise von Google pro 1 Mio. Tokens
+- Die Annahme, dass alle lokalen Modelle gleich privat sind -- einige Schnittstellen oder Plugins können noch immer Daten protokollieren.
+- Nicht verstehen, dass die Modellqualität drastisch variiert -- nicht alle lokalen Modelle erreichen GPT-6 auf komplexen Aufgaben.
+- 로컬 LLM은 API 호출 없이 자체 하드웨어에서 실행되는 AI 언어 모델이며, 프롬프트는 클라우드 업체로 전송되지 않고 내 기기에서 처리됩니다. 모델 가중치를 파일로 다운로드하고 Ollama 또는 LM Studio와 같은 추론 엔진을 실행하면, 모델이 CPU 또는 GPU만으로 응답합니다. 초보자에게 가장 실용적인 모델은 Llama 3.2 3B와 Phi-4 Mini입니다.
+- **로컬 LLM은 모든 추론을 자체 하드웨어에서 실행하며 토큰 비용이 없고 프롬프트를 내 기기에서 처리합니다.** 클라우드 API(GPT-6, Claude Opus 5.5, Gemini 4)는 최소한의 설정으로 더 높은 품질을 제공합니다.
+- 인터넷 연결이나 API 호출 없이 자체 하드웨어에서 실행되는 AI 모델로, 프롬프트를 내 기기에서 처리하며 토큰당 비용이 없습니다.
+- 로컬 LLM은 다운로드한 모델 파일과 Ollama나 LM Studio 같은 추론 엔진을 사용해 자체 CPU 또는 GPU에서 완전히 실행되는 AI 언어 모델로, 질문과 응답이 클라우드 업체가 아닌 내 기기에서 처리됩니다.
+- ChatGPT처럼 인터넷을 통해 회사 서버로 질문을 보내는 대신, 로컬 LLM은 전체 AI 모델을 자신의 컴퓨터에서 실행합니다. 모델을 파일로 다운로드하고, 그것을 불러오는 작은 프로그램을 실행한 뒤, 대화를 나눕니다 -- 내려받은 뒤에는 오프라인에서, 프롬프트를 내 기기에서 처리하며, 메시지당 비용도 들지 않습니다.
+- 로컬 LLM은 자체 CPU 또는 GPU에서 실행됩니다 — 다운로드 후 인터넷 불필요, API 비용 없음, 프롬프트를 클라우드 업체로 보내지 않음.
+- 소비자용 하드웨어의 로컬 모델은 대체로 클라우드 API보다 느립니다. 최신 노트북의 7B 모델은 초당 약 15~40 토큰 수준입니다(추정치).
+- **로컬 LLM(대형 언어 모델)은 노트북, 데스크톱, 온프레미스 서버 등 사용자가 직접 제어하는 하드웨어에서 실행되는 AI 모델입니다.** 모델 가중치는 디스크의 파일로 저장되며, 모든 처리는 사용자의 CPU 또는 GPU에서 이루어집니다. 모델 자체는 프롬프트나 응답을 외부 서버로 보낼 필요가 없습니다.
+- "로컬"이라는 용어는 이러한 모델을 OpenAI GPT-6, Anthropic Claude Opus 5.5, Google Gemini 4와 같이 원격 서버에서 프롬프트를 처리하고 인터넷을 통해 결과를 반환하는 클라우드 호스팅 서비스와 구분합니다.
+- 로컬 LLM의 규모는 스마트폰에서 실행 가능한 1B 파라미터 소형 모델부터 48 GB VRAM을 갖춘 워크스테이션이 필요한 70B 파라미터 모델까지 다양합니다. 가장 널리 사용되는 초보자용 모델인 Meta Llama 3.2 3B, Microsoft Phi-4 Mini, Google Gemma 4 E2B는 8 GB RAM을 갖춘 모든 노트북에서 실행 가능합니다.
+- **답변은 토큰 단위로 생성됩니다.** 엔진이 프롬프트를 토큰으로 나누고, 모델이 다음에 올 토큰을 예측하는 과정을 답변이 끝날 때까지 반복합니다. 대화하는 동안 가중치는 바뀌지 않으므로 모델은 대화 내용을 학습하지 않습니다.
+- 이 페이지의 속도와 RAM 수치는 하드웨어와 설정에 따라 달라지는 대략적인 추정치이며, PromptQuorum이 직접 측정한 값이 아닙니다. 일반적으로 모델 파일 크기보다 여유 메모리가 조금 더 필요합니다.
+- GPU 가속은 속도를 크게 향상시킵니다. 대략적인 추정으로, NVIDIA RTX 4070 Ti(12 GB VRAM)는 7B 모델을 초당 80~120 토큰으로 실행하며, 이는 CPU 전용 모드보다 4~8배 빠릅니다. Apple Silicon Mac(M 시리즈)은 통합 메모리를 사용하며 별도의 GPU 없이도 7B 모델에서 초당 40~80 토큰을 달성합니다. 노트북 사용자의 경우 하드웨어별 팁은 [노트북에서 로컬 LLM 실행하기](/ko/local-llms/local-llm-on-laptop)를 참조하세요.
+- 대체로 더 높음 (GPT-6, Claude Opus 5.5)
+- 로컬 LLM과 클라우드 API 비교: 로컬은 프롬프트를 기기에서 처리하고 토큰당 $0으로 초당 10~120 토큰을 처리하며, 클라우드 API는 100만 토큰당 $0.10~$50이며 대체로 더 빠르지만 활성 인터넷 연결이 필요합니다.
+- 로컬 AI가 더 넓은 개념입니다. 이미지 생성과 음성 인식을 포함해 내 기기에서 실행되는 인공지능 전반을 뜻합니다. 로컬 LLM은 그중 텍스트를 이해하고 생성하는 언어 모델입니다.
+- 크게 네 가지입니다. 언어 모델(Llama, Qwen, Phi), 이미지 생성 모델(Stable Diffusion), 음성 인식 모델(Whisper), 문서 검색용 임베딩 모델입니다. Ollama와 LM Studio는 주로 언어 모델에 씁니다.
+- 로컬 LLM이 GPT-6 수준의 품질을 낼 수 있나요?
+- 가장 까다로운 작업에서는 어렵습니다. GPT-6와 Claude Opus 5.5 같은 대형 클라우드 모델이 복잡한 추론과 코딩에서 대체로 앞섭니다. Llama 3.3 70B 같은 대형 로컬 모델은 약 48 GB의 메모리가 필요합니다. 요약, 번역, 일상적인 글쓰기에는 잘 양자화한 13B~34B 모델로 충분한 경우가 많습니다.
+- 아닙니다. Ollama, LM Studio, llama.cpp는 CPU만으로도 실행됩니다. GPU는 훨씬 빠릅니다. 대략적인 추정으로 RTX 4060(8 GB VRAM)은 7B 모델을 초당 60~90 토큰, CPU는 10~20 토큰으로 처리합니다. Apple Silicon Mac은 통합 메모리를 사용하므로 별도 GPU가 없어도 됩니다.
+- 최소 사양은 Q4 양자화 7B 모델 기준 RAM 8 GB입니다. 여유 있게 쓰려면 RAM 16 GB와 VRAM 8 GB 이상의 GPU를 권장합니다. 70B 모델에는 40 GB 이상의 VRAM 또는 통합 메모리가 필요합니다.
+- 다운로드를 제외하면 보통 10분 안팎입니다. 4비트 양자화 기준 3B 모델은 약 2 GB, 7B 모델은 약 4.5 GB입니다.
+- [Ollama 모델 라이브러리](https://ollama.com/library)에서는 명령 한 줄로 받을 수 있고, [Hugging Face](https://huggingface.co/models)에서는 GGUF와 safetensors 파일을 받을 수 있으며, LM Studio의 모델 브라우저도 쓸 수 있습니다. [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)과 [LM Studio 설치 방법](/ko/local-llms/how-to-install-lm-studio)을 참조하세요.
+- 추론은 내 기기에서 실행되므로 처리를 위해 프롬프트를 클라우드 업체로 보내지 않습니다. 다만 모델 주변의 앱이나 플러그인은 데이터를 전송할 수 있으므로 텔레메트리와 클라우드 동기화를 확인하세요. [로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist)를 참고하세요.
+- 로컬 LLM과 클라우드 AI API는 어떻게 다른가요?
+- 로컬 LLM은 내 CPU나 GPU에서 실행됩니다. 클라우드 API(OpenAI, Anthropic, Google)는 원격 서버에서 프롬프트를 처리하고 토큰당 요금을 부과합니다.
+- Ollama, llama.cpp 같은 도구와 많은 오픈 웨이트 모델은 무료로 내려받을 수 있고 토큰당 요금도 없습니다. 하드웨어와 전기 요금은 들며 모델마다 라이선스 조건이 있습니다. OpenAI, Anthropic, Google의 표준 모델 API는 100만 토큰당 약 $0.10~$50입니다.
+- 프로그램과 모델을 내려받을 때만 필요합니다. 이후 대화는 오프라인에서 동작하며, 웹 검색 같은 기능은 연결이 필요합니다.
+- 아닙니다. 가중치는 학습이 끝난 상태 그대로이므로 지식에 기준 시점이 있고 대화에서 배우지 않습니다. 내 문서를 활용하려면 검색 증강(RAG)으로 연결합니다.
+- 추론은 학습이 끝난 모델이 답변을 만드는 단계입니다. 로컬 추론은 이 계산을 업체 서버가 아니라 내 CPU나 GPU에서 수행한다는 뜻입니다.
+- llama.cpp 프로젝트의 파일 형식으로, 가중치와 메타데이터를 한 파일에 담습니다. Q4_K_M, Q5_K_M, Q8_0 같은 양자화 모델에 널리 쓰입니다.
+- 가중치의 수치 정밀도를 16비트에서 4비트 등으로 낮춰 파일 크기와 메모리 요구량을 약 50~75% 줄이는 방법입니다. 7B 모델은 약 14 GB(FP16)에서 약 4.5 GB(Q4_K_M)가 되며 품질이 다소 낮아집니다.
+- CPU와 GPU에서 양자화 모델을 실행하는 오픈소스 C/C++ 추론 라이브러리입니다. 많은 로컬 도구가 이를 기반으로 하며 NVIDIA CUDA, AMD ROCm, Apple Metal을 지원합니다.
+- 로컬 LLM을 직접 학습시킬 수 있나요? 파인튜닝 모델과는 무엇이 다른가요?
+- 로컬 LLM은 내 하드웨어에서 실행하는 모든 모델이고, 파인튜닝 모델은 특정 데이터로 추가 학습한 모델입니다. 파인튜닝에는 학습 데이터와 추가 VRAM이 필요하며 LoRA를 쓰면 요구 사양을 낮출 수 있습니다. 문서 내용만 반영하려면 RAG가 더 간단합니다.
+- 가능합니다. 구조는 개인 PC와 같고 하드웨어 규모와 접근 권한 설정이 달라집니다. 소규모 팀은 Ollama로도 되며, 동시 요청이 많으면 vLLM 같은 서빙 엔진을 검토합니다.
+- 학습 데이터에 따라 차이가 큽니다. Qwen처럼 다국어 데이터를 많이 학습한 계열이 영어 중심 모델보다 대체로 안정적입니다. 한글은 문장당 토큰을 더 소비해 같은 컨텍스트 길이에 담기는 글이 적습니다.
+- [llama.cpp (GitHub)](https://github.com/ggml-org/llama.cpp) -- 양자화 모델을 로컬에서 실행하는 C/C++ 라이브러리
+- [Hugging Face Model Hub](https://huggingface.co/models) -- GGUF와 safetensors를 포함해 300만 개 이상의 모델이 있는 저장소
+- [Ollama Library](https://ollama.com/library) -- 명령 한 줄로 받을 수 있는 모델
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) -- OpenAI의 100만 토큰당 정가
+- [Claude API Pricing](https://platform.claude.com/docs/en/about-claude/pricing) -- Anthropic의 100만 토큰당 정가
+- [Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing) -- Google의 100만 토큰당 정가
+- 모든 로컬 모델이 동등하게 프라이버시를 보장한다고 가정하는 것 — 일부 인터페이스나 플러그인은 여전히 데이터를 기록할 수 있습니다.
+- 모델 품질이 크게 다를 수 있다는 점을 이해하지 못하는 것 — 모든 로컬 모델이 복잡한 작업에서 GPT-6와 동등하지 않습니다.
+- 로컬 LLM이 무엇인지 이해하는 것이 첫 번째 단계입니다. 효과적으로 사용하는 방법을 이해하는 것이 두 번째 단계입니다: [프롬프트 엔지니어링 가이드](https://www.promptquorum.com/ko/prompt-engineering)는 80가지 기법을 다룹니다.

@@ -6970,7 +6970,7 @@
     "title": "What Is Local AI? How Local LLMs Run AI Models on Your Own Hardware",
     "excerpt": "Local AI runs models on your own hardware, no internet needed. Local LLMs are its language models. Learn how they work and when to use them. Guide for 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -6979,7 +6979,7 @@
     "title": "Was ist lokale KI? Wie lokale LLMs KI-Modelle auf Ihrer eigenen Hardware ausführen",
     "excerpt": "Lokale KI läuft offline auf Ihrer Hardware, lokale LLMs sind die Sprachmodelle dahinter. Vorteile, Funktionsweise und Einstieg ohne Cloud.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -6988,7 +6988,7 @@
     "title": "Qu'est-ce que l'IA locale ? Comment les LLMs locaux exécutent des modèles IA sur votre propre matériel",
     "excerpt": "IA locale : vos données restent sur votre machine, pas de coût par token, usage hors ligne. Les LLMs locaux en sont les modèles de langage. Démarrez avec Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -6997,7 +6997,7 @@
     "title": "ローカルAIとローカルLLMとは？自分のハードウェアでAIモデルを実行する方法",
     "excerpt": "ローカルAIはネット不要で自分のPC上で動くAI、ローカルLLMはその言語モデル。プライバシー・コスト・始め方をOllamaとLM Studioで解説。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -7006,7 +7006,7 @@
     "title": "什么是本地AI？本地LLM如何在自己的硬件上运行AI模型",
     "excerpt": "本地AI：数据留在本机、无按token费用、可离线使用，本地LLM是其语言模型。比较优劣，用Ollama和LM Studio立即开始。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -7015,7 +7015,7 @@
     "title": "¿Qué es la IA local? Cómo los LLM locales ejecutan modelos de IA en tu propio hardware",
     "excerpt": "La IA local ejecuta modelos en tu propio hardware, sin internet. Los LLM locales son sus modelos de lenguaje. Aprende cómo funcionan y cuándo usarlos. Guía 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -7024,7 +7024,7 @@
     "title": "O que é IA local? Como LLMs locais rodam modelos de IA no seu próprio hardware",
     "excerpt": "A IA local roda modelos no seu próprio hardware, sem internet. Os LLMs locais são seus modelos de linguagem. Veja como funcionam e quando usá-los. Guia 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -7033,7 +7033,7 @@
     "title": "ما هو الذكاء الاصطناعي المحلي؟ كيف تشغّل نماذج ⁨LLM⁩ المحلية نماذج الذكاء الاصطناعي على عتادك الخاص",
     "excerpt": "يعمل الذكاء الاصطناعي المحلي بالكامل على عتادك بلا إنترنت، ونماذج ⁨LLM⁩ المحلية هي نماذجه اللغوية. نموذج ⁨7B⁩ بـ ⁨Q4⁩ يحتاج ⁨8 GB RAM⁩ فقط. دليل ⁨Ollama⁩ و⁨LM Studio⁩ لعام ⁨2026⁩.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -7042,7 +7042,7 @@
     "title": "로컬 AI와 로컬 LLM이란? 내 하드웨어에서 AI 모델을 실행하는 방법",
     "excerpt": "로컬 AI는 인터넷 없이 내 하드웨어에서 실행되는 AI이고, 로컬 LLM은 그중 텍스트를 다루는 언어 모델입니다. 개념, 필요한 하드웨어, 4단계 구축 순서까지 정리한 2026년 가이드.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/what-are-local-llms",
     "cluster": "local-llms"
   },
@@ -13045,7 +13045,7 @@
     "title": "How Much VRAM for Local LLM? 7B to 70B Charts (2026)",
     "excerpt": "Real VRAM by model size at Q4, based on actual GGUF file sizes: 7B needs ~4GB, 13B ~8GB, 22B ~13GB, 70B ~42GB. Free calculator plus Q5/Q8 charts.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -13054,7 +13054,7 @@
     "title": "VRAM-Richtlinie: 7B=4GB, 70B=42GB (2026 Guide)",
     "excerpt": "Echter VRAM-Bedarf bei Q4 laut echten GGUF-Dateigrößen: 7B ~4GB, 13B ~8GB, 22B ~13GB, 70B ~42GB. Kostenloser Rechner, Q5/Q8-Tabellen und Formel.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -13063,7 +13063,7 @@
     "title": "Règle empirique VRAM : 7B=4GB, 70B=42GB (Guide 2026)",
     "excerpt": "VRAM réelle par taille en Q4, d'après des fichiers GGUF réels : 7B ~4 GB, 13B ~8 GB, 22B ~13 GB, 70B ~42 GB. Calculatrice gratuite, tableaux Q5/Q8.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -13072,7 +13072,7 @@
     "title": "VRAM目安：7B=4GB、70B=42GB（2026ガイド）",
     "excerpt": "実際のGGUFファイルサイズに基づくQ4のVRAM目安：7Bは約4GB、13Bは約8GB、22Bは約13GB、70Bは約42GB。無料計算ツールとQ5/Q8の早見表付き。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -13081,7 +13081,7 @@
     "title": "显存经验法则：7B=4GB、70B=42GB（2026指南）",
     "excerpt": "基于真实GGUF文件大小的Q4显存参考值：7B约需4GB，13B约需8GB，22B约需13GB，70B约需42GB。附免费计算器和Q5/Q8对照表。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -13090,7 +13090,7 @@
     "title": "¿Cuánta VRAM para un LLM local? Tablas 7B a 70B (2026)",
     "excerpt": "VRAM real por tamaño en Q4, según archivos GGUF reales: 7B ~4 GB, 13B ~8 GB, 22B ~13 GB, 70B ~42 GB. Calculadora gratis, tablas Q5/Q8 y fórmula.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -13099,7 +13099,7 @@
     "title": "Quanta VRAM para um LLM local? Tabelas de 7B a 70B (2026)",
     "excerpt": "VRAM real por tamanho em Q4, com base em arquivos GGUF reais: 7B ~4 GB, 13B ~8 GB, 22B ~13 GB, 70B ~42 GB. Calculadora grátis e tabelas Q5/Q8.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -13108,16 +13108,16 @@
     "title": "كم تحتاج من ⁨VRAM⁩ لنموذج ⁨LLM⁩ محلي؟ جداول من ⁨7B⁩ إلى ⁨70B⁩ (⁨2026⁩)",
     "excerpt": "VRAM الحقيقية حسب حجم النموذج في Q4 بحسب أحجام ملفات GGUF: 7B ~4 GB و13B ~8 GB و22B ~13 GB و70B ~42 GB. حاسبة مجانية وجداول Q5/Q8.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 LLM에 VRAM이 얼마나 필요합니까? 7B~70B 차트 (2026)",
-    "excerpt": "로컬 LLM에 필요한 정확한 VRAM: 7B는 6~8GB, 13B는 10~14GB, 70B는 Q4에서 40~48GB. Q2~Q8 양자화, 배치 크기, 컨텍스트별 차트 포함.",
+    "excerpt": "실제 GGUF 파일 기준 Q4 VRAM: 7B 약 4GB, 13B 약 8GB, 22B 약 13GB, 70B 약 42GB. 무료 계산기와 Q5·Q8 표, KV 캐시 수치, 계산 공식 제공.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/how-much-vram-local-llm",
     "cluster": "local-llms"
   },
@@ -28838,81 +28838,81 @@
   {
     "lang": "en",
     "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-    "excerpt": "nanobot v0.4.0 is a free, MIT-licensed self-hosted AI agent with MCP, memory, and chat channels like WhatsApp and Slack. What its docs cover and skip.",
+    "excerpt": "nanobot v0.5.0 is a free, MIT-licensed self-hosted AI agent with MCP, memory, and chat channels like WhatsApp and Slack. What its docs cover and skip.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Nanobot Review: Ein selbst gehostetes KI-Agent-Framework",
-    "excerpt": "nanobot v0.4.0: kostenloser, selbst gehosteter KI-Agent (MIT) mit MCP, Gedächtnis und Chat-Kanälen wie WhatsApp. Was die Doku abdeckt – und was nicht.",
+    "excerpt": "nanobot v0.5.0: kostenloser, selbst gehosteter KI-Agent (MIT) mit MCP, Gedächtnis und Chat-Kanälen wie WhatsApp. Was die Doku abdeckt – und was nicht.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Nanobot : un framework d'agent IA auto-hébergé",
-    "excerpt": "nanobot v0.4.0 : agent IA auto-hébergé, gratuit (MIT), avec MCP, mémoire et canaux de chat dont WhatsApp. Ce que sa documentation couvre — et omet.",
+    "excerpt": "nanobot v0.5.0 : agent IA auto-hébergé, gratuit (MIT), avec MCP, mémoire et canaux de chat dont WhatsApp. Ce que sa documentation couvre — et omet.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "nanobotレビュー：セルフホスト型AIエージェントフレームワーク",
-    "excerpt": "nanobot v0.4.0はHKUDS製の無料・MITライセンスのセルフホスト型AIエージェント。MCP、記憶、WhatsAppなどのチャット連携を備える。ドキュメントの記載範囲を整理。",
+    "excerpt": "nanobot v0.5.0はHKUDS製の無料・MITライセンスのセルフホスト型AIエージェント。MCP、記憶、WhatsAppなどのチャット連携を備える。ドキュメントの記載範囲を整理。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "nanobot评测：自托管AI智能体框架",
-    "excerpt": "nanobot v0.4.0是HKUDS开发的免费、MIT许可的自托管AI智能体，支持MCP、记忆及WhatsApp等聊天渠道。梳理其文档已记载与未记载的功能。",
+    "excerpt": "nanobot v0.5.0是HKUDS开发的免费、MIT许可的自托管AI智能体，支持MCP、记忆及WhatsApp等聊天渠道。梳理其文档已记载与未记载的功能。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Nanobot: un framework de agente de IA autoalojado",
-    "excerpt": "nanobot v0.4.0: agente de IA autoalojado, gratuito (MIT), con MCP, memoria y canales de chat como WhatsApp. Qué cubre su documentación y qué no.",
+    "excerpt": "nanobot v0.5.0: agente de IA autoalojado, gratuito (MIT), con MCP, memoria y canales de chat como WhatsApp. Qué cubre su documentación y qué no.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Nanobot: um framework de agente de IA auto-hospedado",
-    "excerpt": "nanobot v0.4.0: agente de IA auto-hospedado, gratuito (MIT), com MCP, memória e canais de chat como WhatsApp. O que a documentação cobre e o que não.",
+    "excerpt": "nanobot v0.5.0: agente de IA auto-hospedado, gratuito (MIT), com MCP, memória e canais de chat como WhatsApp. O que a documentação cobre e o que não.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة nanobot: إطار وكلاء ذكاء اصطناعي ذاتي الاستضافة",
-    "excerpt": "nanobot v0.4.0 وكيل ذكاء اصطناعي ذاتي الاستضافة ومجاني بترخيص MIT مع MCP وذاكرة وقنوات دردشة مثل WhatsApp. ما الذي يغطيه توثيقه وما الذي لا يغطيه.",
+    "excerpt": "nanobot v0.5.0 وكيل ذكاء اصطناعي ذاتي الاستضافة ومجاني بترخيص MIT مع MCP وذاكرة وقنوات دردشة مثل WhatsApp. ما الذي يغطيه توثيقه وما الذي لا يغطيه.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "nanobot 리뷰: 셀프호스팅 AI 에이전트 프레임워크",
-    "excerpt": "nanobot v0.4.0은 HKUDS가 만든 무료 MIT 라이선스 셀프호스팅 AI 에이전트로, MCP·메모리·WhatsApp 등 채팅 채널을 지원합니다. 문서가 다루는 범위를 정리합니다.",
+    "excerpt": "nanobot v0.5.0은 HKUDS가 만든 무료 MIT 라이선스 셀프호스팅 AI 에이전트로, MCP·메모리·WhatsApp 등 채팅 채널을 지원합니다. 문서가 다루는 범위를 정리합니다.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -43256,81 +43256,81 @@
   {
     "lang": "en",
     "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
-    "excerpt": "Argos Translate review: free MIT-licensed offline translation for Python and the command line, installed with pip. Maintenance warning. Not tested.",
+    "excerpt": "Argos Translate review: free MIT-licensed offline translation for Python and the command line, installed with pip. Setup, limits, privacy. Not tested.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Argos Translate Rezension: Kostenlose Offline-Übersetzung für Python und die Kommandozeile",
-    "excerpt": "Argos Translate Rezension: kostenlose Offline-Übersetzung (MIT) für Python und Kommandozeile, per pip installiert. Wartungshinweis. Nicht getestet.",
+    "excerpt": "Argos Translate Rezension: kostenlose Offline-Übersetzung (MIT) für Python und Kommandozeile, per pip installiert. Einrichtung, Grenzen. Nicht getestet.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Test d’Argos Translate : traduction hors ligne gratuite pour Python et la ligne de commande",
-    "excerpt": "Test d’Argos Translate : traduction hors ligne gratuite (MIT) pour Python et la ligne de commande, via pip. Avertissement de maintenance. Non testé.",
+    "excerpt": "Test d’Argos Translate : traduction hors ligne gratuite (MIT) pour Python et la ligne de commande, via pip. Installation, limites. Non testé.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Argos Translateレビュー：Pythonとコマンドラインでのオフライン無料翻訳",
-    "excerpt": "Argos Translateレビュー：PythonとコマンドラインのMIT無料オフライン翻訳。pipでインストール。保守に関する注意あり。未テスト。",
+    "excerpt": "Argos Translateレビュー：PythonとコマンドラインのMIT無料オフライン翻訳。pipで導入。設定、制限、プライバシーを解説。未テスト。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Argos Translate评测：适用于Python和命令行的免费离线翻译",
-    "excerpt": "Argos Translate评测：适用于Python和命令行的免费MIT许可离线翻译库，用pip安装。含维护警告，PromptQuorum未做测试。",
+    "excerpt": "Argos Translate评测：适用于Python和命令行的免费MIT许可离线翻译库，用pip安装。介绍设置、局限与隐私。PromptQuorum未做测试。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de Argos Translate: traducción sin conexión gratuita para Python y la línea de comandos",
-    "excerpt": "Reseña de Argos Translate: traducción sin conexión gratuita (licencia MIT) para Python y la terminal, con pip. Aviso de mantenimiento. Sin probar.",
+    "excerpt": "Reseña de Argos Translate: traducción sin conexión gratuita (MIT) para Python y la terminal, con pip. Instalación, límites y privacidad. Sin probar.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise do Argos Translate: tradução offline gratuita para Python e linha de comando",
-    "excerpt": "Análise do Argos Translate: tradução offline gratuita com licença MIT para Python e linha de comando, instalada com pip. Aviso de manutenção. Não testado.",
+    "excerpt": "Análise do Argos Translate: tradução offline gratuita (MIT) para Python e linha de comando, com pip. Instalação, limites e privacidade. Não testado.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Argos Translate: ترجمة مجانية دون اتصال لـ Python وسطر الأوامر",
-    "excerpt": "مراجعة Argos Translate: ترجمة مجانية دون اتصال بترخيص MIT لـ Python وسطر الأوامر، تُثبَّت بـ pip. تنبيه صيانة. لم تُختبر.",
+    "excerpt": "مراجعة Argos Translate: ترجمة مجانية دون اتصال بترخيص MIT لـ Python وسطر الأوامر، تُثبَّت بـ pip. الإعداد والقيود والخصوصية. لم تُختبر.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Argos Translate 리뷰: Python과 명령줄용 무료 오프라인 번역",
-    "excerpt": "Argos Translate 리뷰: Python과 명령줄용 MIT 무료 오프라인 번역, pip로 설치. 유지보수 경고 있음. 직접 테스트하지 않았습니다.",
+    "excerpt": "Argos Translate 리뷰: Python과 명령줄용 MIT 무료 오프라인 번역, pip로 설치. 설정, 한계, 개인정보 보호를 정리. 직접 테스트하지 않았습니다.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
@@ -68530,7 +68530,7 @@
     "title": "DeepSeek-V3 Local Hardware Requirements?",
     "excerpt": "DeepSeek-V3 needs ~405 GB RAM at Q4_K_M or 8× H200 GPUs at FP8. See RAM, GPU and Mac specs plus local alternatives such as V4-Flash and R1-Distill.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68539,7 +68539,7 @@
     "title": "DeepSeek-V3 lokale Hardware-Anforderungen?",
     "excerpt": "DeepSeek-V3 braucht ~405 GB RAM bei Q4_K_M oder 8× H200-GPUs in FP8. RAM-, GPU- und Mac-Specs plus lokale Alternativen wie V4-Flash und R1-Distill.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68548,7 +68548,7 @@
     "title": "Prérequis matériels pour DeepSeek-V3 en local ?",
     "excerpt": "DeepSeek-V3 exige ~405 Go de RAM en Q4_K_M ou 8× GPU H200 en FP8. Specs RAM, GPU et Mac, plus alternatives locales comme V4-Flash et R1-Distill.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68557,7 +68557,7 @@
     "title": "DeepSeek V3のローカル実行ハードウェア要件は？",
     "excerpt": "DeepSeek-V3はQ4_K_Mで約405 GBのRAM、FP8ではH200 GPU 8基が必要。RAM・GPU・Macのスペックと、V4-FlashやR1-Distillなどローカル代替案を解説。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68566,7 +68566,7 @@
     "title": "DeepSeek V3本地运行硬件要求？",
     "excerpt": "DeepSeek V3在Q4_K_M下需约405 GB内存，FP8需8张H200 GPU。含内存、GPU、Mac规格，以及V4-Flash、R1-Distill等本地替代方案。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68575,7 +68575,7 @@
     "title": "¿Cuáles son los requisitos de hardware para ejecutar DeepSeek-V3 en local?",
     "excerpt": "DeepSeek-V3 necesita ~405 GB de RAM en Q4_K_M u 8× GPU H200 en FP8. Specs de RAM, GPU y Mac, más alternativas locales como V4-Flash y R1-Distill.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68584,7 +68584,7 @@
     "title": "Quais são os requisitos de hardware para rodar o DeepSeek-V3 localmente?",
     "excerpt": "DeepSeek-V3 precisa de ~405 GB de RAM em Q4_K_M ou 8× GPUs H200 em FP8. Specs de RAM, GPU e Mac, mais alternativas locais como V4-Flash e R1-Distill.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68593,7 +68593,7 @@
     "title": "ما هي متطلبات الأجهزة لتشغيل ⁨DeepSeek-V3⁩ محلياً؟",
     "excerpt": "يحتاج DeepSeek-V3 إلى نحو 405 GB من RAM بصيغة Q4_K_M أو 8 وحدات H200 GPU بصيغة FP8. مواصفات RAM وGPU وMac وبدائل محلية مثل V4-Flash وR1-Distill.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -68602,7 +68602,7 @@
     "title": "DeepSeek V3를 로컬에서 실행하려면 어떤 하드웨어가 필요합니까?",
     "excerpt": "DeepSeek V3는 Q4_K_M에서 약 405 GB RAM, FP8에서는 H200 GPU 8장이 필요합니다. RAM·GPU·Mac 사양과 V4-Flash 등 로컬 대안을 정리했습니다.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/deepseek-v3-local-hardware-requirements",
     "cluster": "prompt-bites"
   },
@@ -81812,9 +81812,9 @@
   {
     "lang": "en",
     "title": "Minisforum UM890 Pro Review (2026): Specs, Price & Local AI Performance",
-    "excerpt": "Official UM890 Pro specs & price: Ryzen 9 8945HS, Radeon 780M, 32GB/64GB/96GB configs, OCuLink eGPU, dual 2.5GbE. Runs Home Assistant + 7B local LLM.",
+    "excerpt": "Official UM890 Pro specs & price: Ryzen 9 8945HS, Radeon 780M, up to 96 GB DDR5, OCuLink eGPU, dual 2.5GbE. Runs Home Assistant + 7B local LLM.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81823,7 +81823,7 @@
     "title": "Minisforum-UM890-Pro-Rezension (2026): Lokaler-KI-Heimserver",
     "excerpt": "Offizielle Minisforum UM890 Pro Specs 2026: Ryzen 9 8945HS, Radeon 780M, bis zu 96 GB DDR5, OCuLink-eGPU, zwei 2,5GbE. Für Home Assistant + 7B-LLM.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/de/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81832,7 +81832,7 @@
     "title": "Test Minisforum UM890 Pro (2026) : serveur IA local",
     "excerpt": "Specs officielles Minisforum UM890 Pro 2026 : Ryzen 9 8945HS, Radeon 780M, 96 GB DDR5 max, eGPU OCuLink, deux 2.5GbE. Pour Home Assistant + LLM 7B local.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/fr/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81841,7 +81841,7 @@
     "title": "Minisforum UM890 Pro レビュー（2026）: ローカルAIホームサーバー",
     "excerpt": "Minisforum UM890 Pro公式スペック2026：Ryzen 9 8945HS、Radeon 780M、最大96 GB DDR5、OCuLink eGPU、2.5GbE×2。HA＋ローカル7B LLM。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/ja/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81850,7 +81850,7 @@
     "title": "Minisforum UM890 Pro 评测（2026）：本地 AI 家庭服务器",
     "excerpt": "Minisforum UM890 Pro官方规格2026：Ryzen 9 8945HS、Radeon 780M、最高96 GB DDR5、OCuLink eGPU、双2.5GbE。运行HA与本地7B LLM。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/zh/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81859,7 +81859,7 @@
     "title": "Análisis Minisforum UM890 Pro (2026): servidor de IA local",
     "excerpt": "Specs oficiales Minisforum UM890 Pro 2026: Ryzen 9 8945HS, Radeon 780M, hasta 96 GB DDR5, eGPU OCuLink, dos 2.5GbE. Para Home Assistant + LLM local 7B.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/es/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81868,7 +81868,7 @@
     "title": "Análise Minisforum UM890 Pro (2026): servidor de IA local",
     "excerpt": "Specs oficiais Minisforum UM890 Pro 2026: Ryzen 9 8945HS, Radeon 780M, até 96 GB DDR5, eGPU OCuLink, duas 2.5GbE. Roda Home Assistant + um LLM local 7B.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/pt/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81877,7 +81877,7 @@
     "title": "مراجعة Minisforum UM890 Pro (2026): خادم منزلي بذكاء اصطناعي محلي",
     "excerpt": "المواصفات الرسمية لـMinisforum UM890 Pro 2026: Ryzen 9 8945HS، Radeon 780M، حتى 96 GB DDR5، eGPU عبر OCuLink. يشغّل Home Assistant + LLM محلي 7B.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/ar/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81886,7 +81886,7 @@
     "title": "Minisforum UM890 Pro 리뷰(2026): 로컬 AI 홈 서버",
     "excerpt": "Minisforum UM890 Pro 공식 사양: Ryzen 9 8945HS, Radeon 780M, 최대 96GB DDR5, OCuLink eGPU, 2.5GbE×2. HA + 로컬 7B LLM.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-12",
     "url": "/ko/smart-home/minisforum-um890-pro-local-ai-review",
     "cluster": "smart-home"
   },
