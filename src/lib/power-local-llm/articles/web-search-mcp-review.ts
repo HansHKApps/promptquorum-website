@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'MCP server no API key search',
     ],
-    leadAnswerBlock: '**web-search-mcp is a free, open-source, self-hosted Model Context Protocol (MCP) server that gives a local LLM in a client like LM Studio or LibreChat a working web-search tool, without requiring a search API key.** It runs on your own machine as a small Node.js process, but each search it performs is a live request to a public search engine (prioritized Bing, then Brave, then DuckDuckGo) — the tool is self-hosted, but the searches it returns are not offline or private in the sense of never leaving your machine.',
+    leadAnswerBlock: '⚠️ **No update since 8 August 2025: web-search-mcp has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **web-search-mcp is a free, open-source, self-hosted Model Context Protocol (MCP) server that gives a local LLM in a client like LM Studio or LibreChat a working web-search tool, without requiring a search API key.** It runs on your own machine as a small Node.js process, but each search it performs is a live request to a public search engine (prioritized Bing, then Brave, then DuckDuckGo) — the tool is self-hosted, but the searches it returns are not offline or private in the sense of never leaving your machine.',
     quickAnswerTop: {
       en: {
         question: 'What is web-search-mcp and how much does it cost?',
@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'MCP-Server ohne API-Schlüssel Suche',
     ],
-    leadAnswerBlock: '**web-search-mcp ist ein kostenloser, quelloffener, selbst gehosteter Model-Context-Protocol-(MCP)-Server, der einem lokalen LLM in einem Client wie LM Studio oder LibreChat ein funktionierendes Web-Suche-Tool gibt, ohne dass ein Such-API-Schlüssel erforderlich ist.** Er läuft als kleiner Node.js-Prozess auf dem eigenen Rechner, doch jede ausgeführte Suche ist eine Live-Anfrage an eine öffentliche Suchmaschine (priorisiert Bing, dann Brave, dann DuckDuckGo) — das Tool ist selbst gehostet, aber die von ihm gelieferten Suchergebnisse sind nicht offline oder privat in dem Sinne, dass sie den eigenen Rechner nie verlassen.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 8. August 2025: Bei web-search-mcp hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **web-search-mcp ist ein kostenloser, quelloffener, selbst gehosteter Model-Context-Protocol-(MCP)-Server, der einem lokalen LLM in einem Client wie LM Studio oder LibreChat ein funktionierendes Web-Suche-Tool gibt, ohne dass ein Such-API-Schlüssel erforderlich ist.** Er läuft als kleiner Node.js-Prozess auf dem eigenen Rechner, doch jede ausgeführte Suche ist eine Live-Anfrage an eine öffentliche Suchmaschine (priorisiert Bing, dann Brave, dann DuckDuckGo) — das Tool ist selbst gehostet, aber die von ihm gelieferten Suchergebnisse sind nicht offline oder privat in dem Sinne, dass sie den eigenen Rechner nie verlassen.',
     quickAnswerTop: {
       de: {
         question: 'Was ist web-search-mcp und was kostet es?',
@@ -524,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'serveur MCP sans clé API recherche',
     ],
-    leadAnswerBlock: "**web-search-mcp est un serveur Model Context Protocol (MCP) gratuit, open source et auto-hébergé qui donne à un LLM local, dans un client comme LM Studio ou LibreChat, un outil de recherche web fonctionnel, sans exiger de clé API de recherche.** Il s'exécute sur votre propre machine sous forme d'un petit processus Node.js, mais chaque recherche qu'il effectue est une requête en direct vers un moteur de recherche public (priorité à Bing, puis Brave, puis DuckDuckGo) — l'outil est auto-hébergé, mais les recherches qu'il retourne ne sont ni hors ligne ni privées au sens où elles ne quitteraient jamais votre machine.",
+    leadAnswerBlock: "⚠️ **Aucune mise à jour depuis le 8 août 2025 : web-search-mcp est inactif depuis plus de trois mois et n'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **web-search-mcp est un serveur Model Context Protocol (MCP) gratuit, open source et auto-hébergé qui donne à un LLM local, dans un client comme LM Studio ou LibreChat, un outil de recherche web fonctionnel, sans exiger de clé API de recherche.** Il s'exécute sur votre propre machine sous forme d'un petit processus Node.js, mais chaque recherche qu'il effectue est une requête en direct vers un moteur de recherche public (priorité à Bing, puis Brave, puis DuckDuckGo) — l'outil est auto-hébergé, mais les recherches qu'il retourne ne sont ni hors ligne ni privées au sens où elles ne quitteraient jamais votre machine.",
     quickAnswerTop: {
       fr: {
         question: "Qu'est-ce que web-search-mcp et combien coûte-t-il ?",
@@ -774,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'MCPサーバー APIキー不要 検索',
     ],
-    leadAnswerBlock: '**web-search-mcpは、LM StudioやLibreChatのようなクライアント内のローカルLLMに、検索APIキーを必要とせず動作するWeb検索ツールを与える、無料・オープンソース・セルフホスト型のModel Context Protocol（MCP）サーバーです。** 自分のマシン上で小さなNode.jsプロセスとして動作しますが、実行する各検索は公開の検索エンジン（優先順位はBing、次にBrave、次にDuckDuckGo）へのライブリクエストです — ツール自体はセルフホストですが、返される検索結果は「自分のマシンから一切出ない」という意味でのオフラインやプライベートではありません。',
+    leadAnswerBlock: '⚠️ **2025年8月8日以降更新がありません。web-search-mcpは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **web-search-mcpは、LM StudioやLibreChatのようなクライアント内のローカルLLMに、検索APIキーを必要とせず動作するWeb検索ツールを与える、無料・オープンソース・セルフホスト型のModel Context Protocol（MCP）サーバーです。** 自分のマシン上で小さなNode.jsプロセスとして動作しますが、実行する各検索は公開の検索エンジン（優先順位はBing、次にBrave、次にDuckDuckGo）へのライブリクエストです — ツール自体はセルフホストですが、返される検索結果は「自分のマシンから一切出ない」という意味でのオフラインやプライベートではありません。',
     quickAnswerTop: {
       ja: {
         question: 'web-search-mcpとは何ですか、また料金はいくらですか？',
@@ -1024,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'MCP 服务器 无需 API 密钥 搜索',
     ],
-    leadAnswerBlock: '**web-search-mcp 是一款免费、开源、自托管的 Model Context Protocol（MCP）服务器,为 LM Studio 或 LibreChat 等客户端中的本地 LLM 提供可用的网络搜索工具,无需搜索 API 密钥。** 它作为一个小型 Node.js 进程运行在你自己的机器上,但它执行的每次搜索都是对公共搜索引擎的实时请求(优先顺序为 Bing、Brave、DuckDuckGo)——该工具本身是自托管的,但它返回的搜索结果并非在“绝不离开本机”意义上的离线或私密。',
+    leadAnswerBlock: '⚠️ **自 2025年8月8日 以来没有更新：web-search-mcp 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **web-search-mcp 是一款免费、开源、自托管的 Model Context Protocol（MCP）服务器,为 LM Studio 或 LibreChat 等客户端中的本地 LLM 提供可用的网络搜索工具,无需搜索 API 密钥。** 它作为一个小型 Node.js 进程运行在你自己的机器上,但它执行的每次搜索都是对公共搜索引擎的实时请求(优先顺序为 Bing、Brave、DuckDuckGo)——该工具本身是自托管的,但它返回的搜索结果并非在“绝不离开本机”意义上的离线或私密。',
     quickAnswerTop: {
       zh: {
         question: 'web-search-mcp 是什么?费用是多少?',
@@ -1274,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'servidor MCP sin clave API búsqueda',
     ],
-    leadAnswerBlock: '**web-search-mcp es un servidor Model Context Protocol (MCP) gratuito, de código abierto y autoalojado que le da a un LLM local en un cliente como LM Studio o LibreChat una herramienta de búsqueda web funcional, sin requerir una clave API de búsqueda.** Se ejecuta en tu propia máquina como un pequeño proceso Node.js, pero cada búsqueda que realiza es una solicitud en vivo a un motor de búsqueda público (prioriza Bing, luego Brave, luego DuckDuckGo) — la herramienta está autoalojada, pero las búsquedas que devuelve no son sin conexión ni privadas en el sentido de nunca salir de tu máquina.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 8 de agosto de 2025: web-search-mcp lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **web-search-mcp es un servidor Model Context Protocol (MCP) gratuito, de código abierto y autoalojado que le da a un LLM local en un cliente como LM Studio o LibreChat una herramienta de búsqueda web funcional, sin requerir una clave API de búsqueda.** Se ejecuta en tu propia máquina como un pequeño proceso Node.js, pero cada búsqueda que realiza es una solicitud en vivo a un motor de búsqueda público (prioriza Bing, luego Brave, luego DuckDuckGo) — la herramienta está autoalojada, pero las búsquedas que devuelve no son sin conexión ni privadas en el sentido de nunca salir de tu máquina.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es web-search-mcp y cuánto cuesta?',
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'servidor MCP sem chave de API busca',
     ],
-    leadAnswerBlock: '**O web-search-mcp é um servidor Model Context Protocol (MCP) gratuito, de código aberto e auto-hospedado que dá a um LLM local, em um cliente como LM Studio ou LibreChat, uma ferramenta de busca web funcional, sem exigir uma chave de API de busca.** Ele roda na sua própria máquina como um pequeno processo Node.js, mas cada busca que executa é uma solicitação ao vivo a um mecanismo de busca público (priorizando Bing, depois Brave, depois DuckDuckGo) — a ferramenta é auto-hospedada, mas as buscas que ela retorna não são offline nem privadas no sentido de nunca saírem da sua máquina.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 8 de agosto de 2025: o web-search-mcp está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O web-search-mcp é um servidor Model Context Protocol (MCP) gratuito, de código aberto e auto-hospedado que dá a um LLM local, em um cliente como LM Studio ou LibreChat, uma ferramenta de busca web funcional, sem exigir uma chave de API de busca.** Ele roda na sua própria máquina como um pequeno processo Node.js, mas cada busca que executa é uma solicitação ao vivo a um mecanismo de busca público (priorizando Bing, depois Brave, depois DuckDuckGo) — a ferramenta é auto-hospedada, mas as buscas que ela retorna não são offline nem privadas no sentido de nunca saírem da sua máquina.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o web-search-mcp e quanto custa?',
@@ -1774,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'خادم MCP بدون مفتاح API بحث',
     ],
-    leadAnswerBlock: '**web-search-mcp هو خادم Model Context Protocol (MCP) مجاني ومفتوح المصدر وذاتي الاستضافة، يمنح نموذج LLM محلياً في عميل مثل LM Studio أو LibreChat أداة بحث ويب عاملة، دون الحاجة إلى مفتاح API للبحث.** يعمل على جهازك الخاص كعملية Node.js صغيرة، لكن كل عملية بحث ينفذها هي طلب مباشر إلى محرك بحث عام (بأولوية Bing، ثم Brave، ثم DuckDuckGo) — الأداة ذاتية الاستضافة، لكن عمليات البحث التي تعيدها ليست غير متصلة بالإنترنت أو خاصة بمعنى أنها لا تغادر جهازك أبداً.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 8 أغسطس 2025: لم يشهد web-search-mcp أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **web-search-mcp هو خادم Model Context Protocol (MCP) مجاني ومفتوح المصدر وذاتي الاستضافة، يمنح نموذج LLM محلياً في عميل مثل LM Studio أو LibreChat أداة بحث ويب عاملة، دون الحاجة إلى مفتاح API للبحث.** يعمل على جهازك الخاص كعملية Node.js صغيرة، لكن كل عملية بحث ينفذها هي طلب مباشر إلى محرك بحث عام (بأولوية Bing، ثم Brave، ثم DuckDuckGo) — الأداة ذاتية الاستضافة، لكن عمليات البحث التي تعيدها ليست غير متصلة بالإنترنت أو خاصة بمعنى أنها لا تغادر جهازك أبداً.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو web-search-mcp وكم تكلفته؟',
@@ -2024,7 +2024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'web-search-mcp LM Studio',
       'MCP 서버 API 키 없이 검색',
     ],
-    leadAnswerBlock: '**web-search-mcp는 LM Studio나 LibreChat 같은 클라이언트의 로컬 LLM에 검색 API 키 없이도 작동하는 웹 검색 도구를 제공하는, 무료이며 오픈소스이고 자체 호스팅되는 Model Context Protocol(MCP) 서버입니다.** 사용자의 컴퓨터에서 작은 Node.js 프로세스로 실행되지만, 실행되는 각 검색은 공개 검색 엔진(우선순위는 Bing, 그다음 Brave, 그다음 DuckDuckGo)에 대한 실시간 요청입니다 — 이 도구 자체는 자체 호스팅되지만, 반환되는 검색 결과는 "사용자의 기기를 전혀 벗어나지 않는다"는 의미의 오프라인이나 비공개가 아닙니다.',
+    leadAnswerBlock: '⚠️ **2025년 8월 8일 이후 업데이트가 없습니다. web-search-mcp은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **web-search-mcp는 LM Studio나 LibreChat 같은 클라이언트의 로컬 LLM에 검색 API 키 없이도 작동하는 웹 검색 도구를 제공하는, 무료이며 오픈소스이고 자체 호스팅되는 Model Context Protocol(MCP) 서버입니다.** 사용자의 컴퓨터에서 작은 Node.js 프로세스로 실행되지만, 실행되는 각 검색은 공개 검색 엔진(우선순위는 Bing, 그다음 Brave, 그다음 DuckDuckGo)에 대한 실시간 요청입니다 — 이 도구 자체는 자체 호스팅되지만, 반환되는 검색 결과는 "사용자의 기기를 전혀 벗어나지 않는다"는 의미의 오프라인이나 비공개가 아닙니다.',
     quickAnswerTop: {
       ko: {
         question: 'web-search-mcp란 무엇이며 비용은 얼마입니까?',
