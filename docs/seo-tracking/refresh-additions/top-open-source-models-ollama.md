@@ -345,3 +345,135 @@
 - عرضت صفحة Laguna XS 2.1 في مكتبة Ollama بتاريخ 12 ديسمبر 2026 إشعارًا بأن Ollama يبحث في مشكلة عند استخدام النموذج على macOS وأنه سيحدّث الصفحة بعد حلها. راجع تلك الصفحة قبل تنزيل النموذج البالغ 20 GB على جهاز Mac. لم تختبر PromptQuorum النموذج Laguna XS 2.1 على macOS.
 - [Ollama. (2026). "Ollama Releases." github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) -- ملاحظات الإصدارات الرسمية، v0.40.22 (5 ديسمبر 2026).
 - أفضل نماذج Ollama مفتوحة المصدر -- 2026: أفضل 10 نماذج
+
+## 2026-12-12 (vs HEAD)
+- Is there a newer Qwen model than the ones compared here?
+- Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.
+- How do I reduce memory use for long context in Ollama?
+- Ollama can store the K/V context cache in 8-bit or 4-bit instead of the default f16. Set the environment variable `OLLAMA_KV_CACHE_TYPE` to `q8_0` (about half the cache memory of f16, with a very small loss in precision according to the Ollama FAQ) or `q4_0` (about a quarter, with a small to medium 
+- Does Ollama save my conversations to disk?
+- Since v0.40.22 (December 5, 2026), Ollama\'s MLX runtime pages inactive conversations to disk and restores them when you return, so a long chat does not need its prompt reprocessed after the model was unloaded or Ollama restarted. According to the release notes, unused conversations expire after 24 
+- Does Laguna XS 2.1 work on macOS in Ollama?
+- Ollama\'s library page for Laguna XS 2.1 carried a notice on December 12, 2026 that Ollama is investigating an issue using the model on macOS and will update the page once it is resolved. Check that page before pulling the 20 GB model on a Mac. PromptQuorum has not tested Laguna XS 2.1 on macOS.
+- # Actualiza Ollama a la última versión (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# O en Mac: brew upgrade ollama\n\n# Comprueba tu versión actual\nollama --version  # muestra: ollama version 0.40.22\n\n# Descarga los modelos más recientes de 2026\nollama pull laguna-xs-2.1\nollama pull k
+- ¿Hay un modelo Qwen más reciente que los comparados aquí?
+- Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B.
+- ¿Cómo reduzco el uso de memoria con contexto largo en Ollama?
+- Ollama puede guardar la caché K/V del contexto en 8 o 4 bits en lugar del f16 por defecto. Establece la variable de entorno `OLLAMA_KV_CACHE_TYPE` en `q8_0` (aproximadamente la mitad de memoria de caché que f16, con una pérdida de precisión muy pequeña según las FAQ de Ollama) o `q4_0` (aproximadame
+- ¿Guarda Ollama mis conversaciones en el disco?
+- Desde la v0.40.22 (5 de diciembre de 2026), el runtime MLX de Ollama pagina las conversaciones inactivas al disco y las restaura cuando vuelves, de modo que un chat largo no necesita reprocesar su prompt tras descargar el modelo o reiniciar Ollama. Según las notas de la versión, las conversaciones s
+- ¿Funciona Laguna XS 2.1 en macOS con Ollama?
+- La página de Laguna XS 2.1 en la biblioteca de Ollama mostraba el 12 de diciembre de 2026 un aviso de que Ollama está investigando un problema al usar el modelo en macOS y que actualizará la página cuando se resuelva. Revisa esa página antes de descargar el modelo de 20 GB en un Mac. PromptQuorum no
+- Gibt es ein neueres Qwen-Modell als die hier verglichenen?
+- Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet.
+- Wie senke ich den Speicherbedarf bei langem Kontext in Ollama?
+- Ollama kann den K/V-Kontext-Cache statt im Standard f16 mit 8 oder 4 Bit speichern. Setzen Sie die Umgebungsvariable `OLLAMA_KV_CACHE_TYPE` auf `q8_0` (etwa halber Cache-Speicher gegenüber f16, laut Ollama-FAQ mit sehr geringem Genauigkeitsverlust) oder `q4_0` (etwa ein Viertel, mit geringem bis mit
+- Speichert Ollama meine Unterhaltungen auf der Festplatte?
+- Seit v0.40.22 (5. Dezember 2026) lagert die MLX-Laufzeit von Ollama inaktive Unterhaltungen auf die Festplatte aus und stellt sie wieder her, wenn Sie zurückkehren; ein langer Chat muss also nach dem Entladen des Modells oder einem Ollama-Neustart seinen Prompt nicht neu verarbeiten. Laut Release No
+- Läuft Laguna XS 2.1 in Ollama unter macOS?
+- Auf der Ollama-Bibliotheksseite zu Laguna XS 2.1 stand am 12. Dezember 2026 ein Hinweis, dass Ollama ein Problem bei der Nutzung des Modells unter macOS untersucht und die Seite nach der Lösung aktualisiert. Prüfen Sie diese Seite, bevor Sie das 20-GB-Modell auf einem Mac laden. PromptQuorum hat Lag
+- Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?
+- Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.
+- Comment réduire la mémoire utilisée par un long contexte dans Ollama ?
+- Ollama peut stocker le cache K/V du contexte en 8 ou 4 bits au lieu du f16 par défaut. Définissez la variable d\'environnement `OLLAMA_KV_CACHE_TYPE` sur `q8_0` (environ la moitié de la mémoire de cache de f16, avec une très faible perte de précision selon la FAQ d\'Ollama) ou `q4_0` (environ un qua
+- Ollama enregistre-t-il mes conversations sur le disque ?
+- Depuis la v0.40.22 (5 décembre 2026), le runtime MLX d\'Ollama met les conversations inactives sur disque et les restaure à votre retour ; une longue discussion n\'a donc pas à retraiter son prompt après le déchargement du modèle ou un redémarrage d\'Ollama. Selon les notes de version, les conversat
+- Laguna XS 2.1 fonctionne-t-il sous macOS avec Ollama ?
+- La page de Laguna XS 2.1 dans la bibliothèque d\'Ollama affichait le 12 décembre 2026 un avis indiquant qu\'Ollama étudie un problème d\'utilisation du modèle sous macOS et mettra la page à jour une fois le problème résolu. Consultez cette page avant de télécharger le modèle de 20 Go sur un Mac. Pro
+- ここで比較しているモデルより新しいQwenモデルはありますか？
+- はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。
+- Ollamaで長いコンテキストのメモリ使用量を減らすには？
+- OllamaはK/Vコンテキストキャッシュを、既定のf16ではなく8ビットまたは4ビットで保存できます。環境変数`OLLAMA_KV_CACHE_TYPE`を`q8_0`（キャッシュのメモリはf16の約半分で、OllamaのFAQによると精度の低下はごくわずか）または`q4_0`（約4分の1で、低下は小〜中程度、コンテキストが大きいほど目立つ場合があります）に設定します。Flash Attentionが必要で、バックエンドとデバイスが対応していればOllamaが自動で有効にします。この設定は全モデルに適用されるグローバル設定です。出典：docs.ollama.com/faq。PromptQuo
+- v0.40.22（2026年12月5日）以降、OllamaのMLXランタイムは使用していない会話をディスクにページングし、戻ったときに復元します。モデルがアンロードされたりOllamaが再起動されたりしても、長いチャットのプロンプトを再処理する必要がありません。リリースノートによると、未使用の会話は24時間で失効し、ファイルシステムの最大10%を使用でき、Ollamaはディスクの5%以上を空けておきます。サイズ・有効期限・保存場所の変更やページングの無効化も可能です（OllamaのFAQ参照）。MLXランタイムで動くモデルが対象です。
+- Laguna XS 2.1はmacOSのOllamaで動きますか？
+- OllamaライブラリのLaguna XS 2.1のページには、2026年12月12日時点で、macOSでこのモデルを使う際の問題を調査中であり、解決後にページを更新するという注意書きがありました。Macでこの20GBのモデルを取得する前に、そのページを確認してください。PromptQuorumはLaguna XS 2.1をmacOSで検証していません。
+- 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。
+- Ollama可以用8位或4位保存K/V上下文缓存，而不是默认的f16。将环境变量`OLLAMA_KV_CACHE_TYPE`设为`q8_0`（缓存内存约为f16的一半，据Ollama FAQ精度损失很小）或`q4_0`（约四分之一，损失为小到中等，上下文越大可能越明显）。它需要Flash Attention；在后端和设备支持时Ollama会自动启用。该设置是全局的，对所有模型生效。来源：docs.ollama.com/faq。PromptQuorum未测试其对本列表中模型质量的影响。
+- 自v0.40.22（2026年12月5日）起，Ollama的MLX运行时会把不活跃的对话分页到磁盘，并在你返回时恢复，因此在模型被卸载或Ollama重启后，长对话无需重新处理提示词。据发布说明，未使用的对话24小时后过期，最多可占用文件系统的10%，同时Ollama至少保留5%的磁盘空闲；大小、过期时间和位置可以修改，也可以关闭分页（见Ollama FAQ）。它适用于在MLX运行时上运行的模型。
+- Laguna XS 2.1能在macOS上通过Ollama运行吗？
+- Ollama库中Laguna XS 2.1的页面在2026年12月12日显示一条提示：Ollama正在调查在macOS上使用该模型的问题，解决后会更新页面。在Mac上拉取这个20GB的模型之前，请先查看该页面。PromptQuorum未在macOS上测试Laguna XS 2.1。
+- # حدّث Ollama إلى أحدث إصدار (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# أو على Mac: brew upgrade ollama\n\n# تحقق من إصدارك الحالي\nollama --version  # المخرجات: ollama version 0.40.22\n\n# نزّل أحدث نماذج 2026\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull ne
+
+## 2026-12-12 (vs HEAD)
+- Is there a newer Qwen model than the ones compared here?
+- Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.
+- How do I reduce memory use for long context in Ollama?
+- Ollama can store the K/V context cache in 8-bit or 4-bit instead of the default f16. Set the environment variable `OLLAMA_KV_CACHE_TYPE` to `q8_0` (about half the cache memory of f16, with a very small loss in precision according to the Ollama FAQ) or `q4_0` (about a quarter, with a small to medium 
+- Does Ollama save my conversations to disk?
+- Since v0.40.22 (December 5, 2026), Ollama\'s MLX runtime pages inactive conversations to disk and restores them when you return, so a long chat does not need its prompt reprocessed after the model was unloaded or Ollama restarted. According to the release notes, unused conversations expire after 24 
+- Does Laguna XS 2.1 work on macOS in Ollama?
+- Ollama\'s library page for Laguna XS 2.1 carried a notice on December 12, 2026 that Ollama is investigating an issue using the model on macOS and will update the page once it is resolved. Check that page before pulling the 20 GB model on a Mac. PromptQuorum has not tested Laguna XS 2.1 on macOS.
+- # Actualiza Ollama a la última versión (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# O en Mac: brew upgrade ollama\n\n# Comprueba tu versión actual\nollama --version  # muestra: ollama version 0.40.22\n\n# Descarga los modelos más recientes de 2026\nollama pull laguna-xs-2.1\nollama pull k
+- **La popularidad en Ollama se mide por el número de descargas visibles en la página de biblioteca de cada modelo.** Los modelos más descargados siguen siendo dominados por la familia Llama de Meta -- Llama 3.2 3B es el modelo más descargado en general, en gran parte por su uso como modelo de prueba 
+- Estos son los modelos más nuevos de la biblioteca de Ollama, del más reciente al más antiguo. Confirma la disponibilidad con `ollama pull <modelo>` antes de construir flujos de trabajo — los nuevos modelos aparecen en ollama.com/library a los pocos días de su lanzamiento.
+- Estos modelos en Ollama admiten entrada de imágenes (multimodal): Gemma 4 admite tanto visión COMO tool calling — único entre los modelos de visión en Ollama, y ahora se ejecuta casi un 90% más rápido en Apple Silicon tras la actualización MLX de julio.
+- Los recuentos de descargas siguen favoreciendo a Llama 3.x por la prevalencia de tutoriales. Para nuevos proyectos en 2026, prefiere Qwen3.8-27B (mejor general en hardware de consumo), Kimi K2.6 o Laguna XS 2.1 (programación), gpt-oss:20b y qwen3:30b.
+- Mejores modelos Ollama 2026: Qwen3.8-27B (mejor general, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (programación agéntica), gpt-oss:20b. Llama 4 Scout para contexto de 10M tokens (~55 GB).
+- Mejores modelos de código abierto en Ollama -- 2026
+- ¿Hay un modelo Qwen más reciente que los comparados aquí?
+- Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B.
+- ¿Cómo reduzco el uso de memoria con contexto largo en Ollama?
+- Ollama puede guardar la caché K/V del contexto en 8 o 4 bits en lugar del f16 por defecto. Establece la variable de entorno `OLLAMA_KV_CACHE_TYPE` en `q8_0` (aproximadamente la mitad de memoria de caché que f16, con una pérdida de precisión muy pequeña según las FAQ de Ollama) o `q4_0` (aproximadame
+- ¿Guarda Ollama mis conversaciones en el disco?
+- Desde la v0.40.22 (5 de diciembre de 2026), el runtime MLX de Ollama pagina las conversaciones inactivas al disco y las restaura cuando vuelves, de modo que un chat largo no necesita reprocesar su prompt tras descargar el modelo o reiniciar Ollama. Según las notas de la versión, las conversaciones s
+- ¿Funciona Laguna XS 2.1 en macOS con Ollama?
+- La página de Laguna XS 2.1 en la biblioteca de Ollama mostraba el 12 de diciembre de 2026 un aviso de que Ollama está investigando un problema al usar el modelo en macOS y que actualizará la página cuando se resuelva. Revisa esa página antes de descargar el modelo de 20 GB en un Mac. PromptQuorum no
+- Melhores Modelos de Código Aberto no Ollama -- 2026
+- **Ollama verfügt über eine vollständig öffentlich zugängliche Download-Statistik.** Nach diesen Zahlen:
+- Ollama-Modellauswahl nach Anwendungsfall: 2026. Chat: qwen3.8:27b, Codierung: kimi-k2.6 / laguna-xs-2.1, Reasoning: deepseek-r1:7b.
+- Diese Modelle auf Ollama unterstützen Bildeingabe (multimodal). Gemma 4 unterstützt sowohl Vision ALS AUCH Tool Calling – einzigartig unter Vision-Modellen auf Ollama – und läuft nach dem Juli-MLX-Update jetzt fast 90% schneller auf Apple Silicon.
+- Download-Zählungen bevorzugen immer noch Llama 3.x aufgrund der Häufigkeit von Tutorials. Für neue Projekte im Jahr 2026 sind Qwen3.8-27B (bestes Modell fuer Consumer-Hardware), Kimi K2.6 oder Laguna XS 2.1 (Codierung), gpt-oss:20b und qwen3:30b zu bevorzugen.
+- Beste Ollama-Modelle 2026: Qwen3.8-27B (bestes Modell, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (agentische Codierung), gpt-oss:20b. Llama 4 Scout für 10M-Token-Kontext (~55 GB).
+- Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Dezember 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.
+- Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Dezember 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.
+- Gibt es ein neueres Qwen-Modell als die hier verglichenen?
+- Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet.
+- Wie senke ich den Speicherbedarf bei langem Kontext in Ollama?
+- Ollama kann den K/V-Kontext-Cache statt im Standard f16 mit 8 oder 4 Bit speichern. Setzen Sie die Umgebungsvariable `OLLAMA_KV_CACHE_TYPE` auf `q8_0` (etwa halber Cache-Speicher gegenüber f16, laut Ollama-FAQ mit sehr geringem Genauigkeitsverlust) oder `q4_0` (etwa ein Viertel, mit geringem bis mit
+- Speichert Ollama meine Unterhaltungen auf der Festplatte?
+- Seit v0.40.22 (5. Dezember 2026) lagert die MLX-Laufzeit von Ollama inaktive Unterhaltungen auf die Festplatte aus und stellt sie wieder her, wenn Sie zurückkehren; ein langer Chat muss also nach dem Entladen des Modells oder einem Ollama-Neustart seinen Prompt nicht neu verarbeiten. Laut Release No
+- Läuft Laguna XS 2.1 in Ollama unter macOS?
+- Auf der Ollama-Bibliotheksseite zu Laguna XS 2.1 stand am 12. Dezember 2026 ein Hinweis, dass Ollama ein Problem bei der Nutzung des Modells unter macOS untersucht und die Seite nach der Lösung aktualisiert. Prüfen Sie diese Seite, bevor Sie das 20-GB-Modell auf einem Mac laden. PromptQuorum hat Lag
+- **Ollama dispose de statistiques de téléchargement entièrement publiques.** Selon ces données :
+- Sélection Ollama par cas d\'usage : 2026. Chat : llama4:scout, codage : qwen3.8:27b ou laguna-xs-2.1, raisonnement : deepseek-r1:7b.
+- La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En décembre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.
+- La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En décembre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.
+- Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?
+- Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.
+- Comment réduire la mémoire utilisée par un long contexte dans Ollama ?
+- Ollama peut stocker le cache K/V du contexte en 8 ou 4 bits au lieu du f16 par défaut. Définissez la variable d\'environnement `OLLAMA_KV_CACHE_TYPE` sur `q8_0` (environ la moitié de la mémoire de cache de f16, avec une très faible perte de précision selon la FAQ d\'Ollama) ou `q4_0` (environ un qua
+- Ollama enregistre-t-il mes conversations sur le disque ?
+- Depuis la v0.40.22 (5 décembre 2026), le runtime MLX d\'Ollama met les conversations inactives sur disque et les restaure à votre retour ; une longue discussion n\'a donc pas à retraiter son prompt après le déchargement du modèle ou un redémarrage d\'Ollama. Selon les notes de version, les conversat
+- Laguna XS 2.1 fonctionne-t-il sous macOS avec Ollama ?
+- La page de Laguna XS 2.1 dans la bibliothèque d\'Ollama affichait le 12 décembre 2026 un avis indiquant qu\'Ollama étudie un problème d\'utilisation du modèle sous macOS et mettra la page à jour une fois le problème résolu. Consultez cette page avant de télécharger le modèle de 20 Go sur un Mac. Pro
+- **Ollamaは完全公開ダウンロード統計を提供。** そのデータより：
+- 用途別Ollamaモデル選択：2026年。チャット：llama4:scout、コーディング：qwen3.8:27b、推論：deepseek-r1:7b。
+- Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年12月にはv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。
+- Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年12月にはv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。
+- ここで比較しているモデルより新しいQwenモデルはありますか？
+- はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。
+- Ollamaで長いコンテキストのメモリ使用量を減らすには？
+- OllamaはK/Vコンテキストキャッシュを、既定のf16ではなく8ビットまたは4ビットで保存できます。環境変数`OLLAMA_KV_CACHE_TYPE`を`q8_0`（キャッシュのメモリはf16の約半分で、OllamaのFAQによると精度の低下はごくわずか）または`q4_0`（約4分の1で、低下は小〜中程度、コンテキストが大きいほど目立つ場合があります）に設定します。Flash Attentionが必要で、バックエンドとデバイスが対応していればOllamaが自動で有効にします。この設定は全モデルに適用されるグローバル設定です。出典：docs.ollama.com/faq。PromptQuo
+- v0.40.22（2026年12月5日）以降、OllamaのMLXランタイムは使用していない会話をディスクにページングし、戻ったときに復元します。モデルがアンロードされたりOllamaが再起動されたりしても、長いチャットのプロンプトを再処理する必要がありません。リリースノートによると、未使用の会話は24時間で失効し、ファイルシステムの最大10%を使用でき、Ollamaはディスクの5%以上を空けておきます。サイズ・有効期限・保存場所の変更やページングの無効化も可能です（OllamaのFAQ参照）。MLXランタイムで動くモデルが対象です。
+- Laguna XS 2.1はmacOSのOllamaで動きますか？
+- OllamaライブラリのLaguna XS 2.1のページには、2026年12月12日時点で、macOSでこのモデルを使う際の問題を調査中であり、解決後にページを更新するという注意書きがありました。Macでこの20GBのモデルを取得する前に、そのページを確認してください。PromptQuorumはLaguna XS 2.1をmacOSで検証していません。
+- 按用途选择Ollama：2026年。聊天llama4:scout，编码kimi-k2.6 / laguna-xs-2.1，推理deepseek-r1:7b。
+- Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年12月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。
+- Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年12月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。
+- 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。
+- Ollama可以用8位或4位保存K/V上下文缓存，而不是默认的f16。将环境变量`OLLAMA_KV_CACHE_TYPE`设为`q8_0`（缓存内存约为f16的一半，据Ollama FAQ精度损失很小）或`q4_0`（约四分之一，损失为小到中等，上下文越大可能越明显）。它需要Flash Attention；在后端和设备支持时Ollama会自动启用。该设置是全局的，对所有模型生效。来源：docs.ollama.com/faq。PromptQuorum未测试其对本列表中模型质量的影响。
+- 自v0.40.22（2026年12月5日）起，Ollama的MLX运行时会把不活跃的对话分页到磁盘，并在你返回时恢复，因此在模型被卸载或Ollama重启后，长对话无需重新处理提示词。据发布说明，未使用的对话24小时后过期，最多可占用文件系统的10%，同时Ollama至少保留5%的磁盘空闲；大小、过期时间和位置可以修改，也可以关闭分页（见Ollama FAQ）。它适用于在MLX运行时上运行的模型。
+- Laguna XS 2.1能在macOS上通过Ollama运行吗？
+- Ollama库中Laguna XS 2.1的页面在2026年12月12日显示一条提示：Ollama正在调查在macOS上使用该模型的问题，解决后会更新页面。在Mac上拉取这个20GB的模型之前，请先查看该页面。PromptQuorum未在macOS上测试Laguna XS 2.1。
+- **Ollama에서의 인기는 각 모델의 라이브러리 페이지에 표시되는 다운로드 수로 측정됩니다.** 다운로드 상위 모델은 여전히 Meta의 Llama 계열이 주도하고 있습니다 -- Llama 3.2 3B가 첫 설치 테스트 모델로 많이 사용되어 전체 다운로드 1위입니다. 그러나 Llama 4 Scout는 2026년 4월 출시 이후 빠르게 순위를 올리고 있습니다.
+- **이미지 이해**: `ollama run gemma4:e4b` -- 비전 + 도구 호출(2026년 7월 MLX 업데이트 이후 Apple Silicon에서 약 90% 빨라짐). 또는 전용 비전용 `ollama run llama3.2-vision:11b`.
+- Ollama에서 이미지 입력(멀티모달)을 지원하는 모델은 다음과 같습니다: Gemma 4는 비전과 도구 호출을 모두 지원합니다 — Ollama의 비전 모델 중 유일하며, 7월 MLX 업데이트 이후 Apple Silicon에서 거의 90% 더 빠르게 실행됩니다.
+- 튜토리얼이 많아 Llama 3.x의 다운로드 수는 여전히 높습니다. 2026년 신규 프로젝트에는 Qwen3.8-27B(소비자 하드웨어 전반 최고), Kimi K2.6 또는 Laguna XS 2.1(코딩), gpt-oss:20b, qwen3:30b를 권장합니다.
+- 2026년 상위 Ollama 모델: Qwen3.8-27B(전반 최고, Q4에서 24GB), Kimi K2.6, Laguna XS 2.1(에이전틱 코딩), gpt-oss:20b. 1,000만 토큰 컨텍스트에는 Llama 4 Scout(~55GB).
+- Ollama의 첫 릴리스 v0.0.1은 저장소가 만들어진 2023년 6월 26일 직후인 2023년 7월 8일 GitHub에 공개되었습니다. 2026년 12월에는 v0.40.22까지 왔습니다. 전체 릴리스 목록은 github.com/ollama/ollama/releases에서 볼 수 있습니다.
+- # حدّث Ollama إلى أحدث إصدار (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# أو على Mac: brew upgrade ollama\n\n# تحقق من إصدارك الحالي\nollama --version  # المخرجات: ollama version 0.40.22\n\n# نزّل أحدث نماذج 2026\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull ne
+- **تُقاس الشعبية على Ollama بعدد التنزيلات الظاهر في صفحة مكتبة كل نموذج.** لا تزال النماذج الأكثر تنزيلاً تهيمن عليها عائلة Llama من Meta -- إذ يُعدّ Llama 3.2 3B الأكثر تنزيلاً عمومًا، ويعود ذلك إلى حدٍّ كبير لاستخدامه كنموذج اختبار أول للتثبيت. غير أن Llama 4 Scout صعد بسرعة منذ إطلاقه في أبريل 20
+- تدعم النماذج التالية على Ollama إدخال الصور (متعدد الوسائط): يدعم Gemma 4 الرؤية واستدعاء الأدوات معًا — وهو فريد بين نماذج الرؤية على Ollama، وأصبح الآن يعمل أسرع بنحو 90% على Apple Silicon بعد تحديث MLX في يوليو.
+- لا تزال أعداد التنزيلات تميل لصالح Llama 3.x بسبب شيوع الدروس. للمشاريع الجديدة في 2026، يُفضَّل Qwen3.8-27B (أفضل خيار عام على عتاد المستهلك) وKimi K2.6 أو Laguna XS 2.1 (البرمجة) وgpt-oss:20b وqwen3:30b.
+- أفضل نماذج Ollama 2026: Qwen3.8-27B (أفضل خيار عام، 24 GB Q4)، Kimi K2.6، Laguna XS 2.1 (برمجة وكيلة)، gpt-oss:20b. وLlama 4 Scout لسياق 10M توكن (~55 GB).
+- نُشر أول إصدار من Ollama، وهو v0.0.1، على GitHub في 8 يوليو 2023، بعد إنشاء المستودع في 26 يونيو 2023 بوقت قصير. وبحلول ديسمبر 2026 وصل المشروع إلى v0.40.22. القائمة الكاملة على github.com/ollama/ollama/releases.
