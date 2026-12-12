@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: 1, vramGb: null, cpuOnly: true }, // per github.com/danny-avila/LibreChat discussion #3941 (official maintainer answer): Docker deployment minimum is "1 GiB RAM and 1 vCPU" (2GB+ recommended with all features enabled); no GPU required — LibreChat is a chat UI that calls external/API model backends, verified 2026-09-13
-  stars: 42808,
+  stars: 48136,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],
@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, ollama: true, customEndpoint: true, mcp: true, fileChat: true, multiUser: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest release or push, whichever is newer), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/LibreChat-AI/LibreChat',
 }
