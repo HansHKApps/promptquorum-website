@@ -12,9 +12,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: 'Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: 'Best Small LLM 2026: Top 4B Models & Smallest to Run Locally',
       intro: 'The best small local LLM in 2026 is Qwen3.5 4B for machines with 8 GB of RAM or more, followed by Gemma 4 E4B (multimodal, Google) and Microsoft Phi-4 Mini 3.8B (lightest at 2.5 GB). For 4 GB machines, Qwen3.5 2B is the best fit, and Qwen3.5 0.8B (about 1.2 GB) is the smallest model worth running locally. Scores are vendor-reported and use different evaluation setups, so treat comparisons as directional; this page replaces the older Qwen2.5 3B and Llama 3.2 picks, which newer 2B-4B models have overtaken.',
@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: 'Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally',
         description: 'The best small local LLM in 2026 is Qwen3.5 4B for 8 GB machines; Qwen3.5 2B fits 4 GB machines, and Qwen3.5 0.8B is the smallest model worth running.',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         url: 'https://www.promptquorum.com/local-llms/small-local-llm-models',
         author: {
           '@type': 'Person',
@@ -229,6 +229,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Yes for simple RAG. Qwen3.5 4B and Phi-4 Mini can answer questions over retrieved document chunks reliably. For RAG over large knowledge bases requiring multi-hop reasoning, 7B+ models perform more consistently. GPT4All\'s LocalDocs feature runs a small model for document Q&A and works well for personal document collections.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is there a Qwen4 small model for 8 GB machines yet?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Not as of this update. The official [Qwen4 repository](https://github.com/QwenLM/Qwen4) lists Qwen4-35B-A3B (added 4 December 2026) as the only open Qwen4 model, and it is far too large for an 8 GB machine. Until Qwen publishes smaller Qwen4 weights, the picks on this page stay the practical choice. PromptQuorum has not tested Qwen4.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is Qwen4-35B-A3B a small model because it only activates 3B parameters?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No. A mixture-of-experts model computes with about 3B active parameters per token, but all 35B parameters must still be held in memory. By arithmetic, 35 billion weights at roughly 4.9 bits each come to about 21 GB before context cache, so it targets 24 GB-class machines rather than 8 GB ones. See [LLM quantization explained](/local-llms/llm-quantization-explained) for the formula.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How can I estimate whether a small model fits my RAM before downloading?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Multiply the parameter count by the bits per weight and divide by 8. A 4B model at about 4.9 bits per weight (Q4_K_M) needs roughly 2.4 GB for weights alone. Add the context cache and runtime overhead, and expect the real download in the Ollama library to be larger, because some files also include embeddings or vision parts. Details are in [LLM quantization explained](/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -533,6 +557,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: 'Do small models work for RAG (retrieval-augmented generation)?',
               a: 'Yes for simple RAG. Qwen3.5 4B and Phi-4 Mini can answer questions over retrieved document chunks reliably. For RAG over large knowledge bases requiring multi-hop reasoning, 7B+ models perform more consistently. GPT4All\'s LocalDocs feature runs a small model for document Q&A and works well for personal document collections.',
             },
+            {
+              q: 'Is there a Qwen4 small model for 8 GB machines yet?',
+              a: 'Not as of this update. The official [Qwen4 repository](https://github.com/QwenLM/Qwen4) lists Qwen4-35B-A3B (added 4 December 2026) as the only open Qwen4 model, and it is far too large for an 8 GB machine. Until Qwen publishes smaller Qwen4 weights, the picks on this page stay the practical choice. PromptQuorum has not tested Qwen4.',
+            },
+            {
+              q: 'Is Qwen4-35B-A3B a small model because it only activates 3B parameters?',
+              a: 'No. A mixture-of-experts model computes with about 3B active parameters per token, but all 35B parameters must still be held in memory. By arithmetic, 35 billion weights at roughly 4.9 bits each come to about 21 GB before context cache, so it targets 24 GB-class machines rather than 8 GB ones. See [LLM quantization explained](/local-llms/llm-quantization-explained) for the formula.',
+            },
+            {
+              q: 'How can I estimate whether a small model fits my RAM before downloading?',
+              a: 'Multiply the parameter count by the bits per weight and divide by 8. A 4B model at about 4.9 bits per weight (Q4_K_M) needs roughly 2.4 GB for weights alone. Add the context cache and runtime overhead, and expect the real download in the Ollama library to be larger, because some files also include embeddings or vision parts. Details are in [LLM quantization explained](/local-llms/llm-quantization-explained).',
+            },
           ],
         },
         sources: {
@@ -545,6 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ollama Library: gemma4 -- ollama.com/library/gemma4 (tags, download sizes, benchmark table)',
             'Microsoft Phi-4-mini-instruct Model Card -- huggingface.co/microsoft/Phi-4-mini-instruct (MMLU, MMLU-Pro, GPQA, license)',
             'Ollama Library: phi4-mini -- ollama.com/library/phi4-mini (download size, context)',
+            'Qwen4 official repository -- github.com/QwenLM/Qwen4 (open model list and release news)',
           ],
         },
       },
@@ -554,9 +591,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: 'Mejores LLM locales pequeños 2026: top modelos de 4B y el más pequeño para ejecutar en local',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: 'Mejor LLM local pequeño 2026: top 4B y el más pequeño',
       intro: 'El mejor LLM local pequeño en 2026 es Qwen3.5 4B para equipos con 8 GB de RAM o más, seguido de Gemma 4 E4B (multimodal, de Google) y Microsoft Phi-4 Mini 3.8B (el más ligero, con 2.5 GB). Para equipos de 4 GB, Qwen3.5 2B es la mejor opción, y Qwen3.5 0.8B (unos 1.2 GB) es el modelo más pequeño que vale la pena ejecutar en local. Las puntuaciones son reportadas por los propios proveedores y usan configuraciones de evaluación distintas, así que toma las comparaciones como orientativas; esta página sustituye a las recomendaciones anteriores de Qwen2.5 3B y Llama 3.2, que los modelos más nuevos de 2B-4B ya han superado.',
@@ -592,7 +629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: 'Mejores LLM locales pequeños 2026: top modelos de 4B y el más pequeño para ejecutar en local',
         description: 'El mejor LLM local pequeño en 2026 es Qwen3.5 4B para equipos de 8 GB; Qwen3.5 2B encaja en equipos de 4 GB, y Qwen3.5 0.8B es el modelo más pequeño que vale la pena ejecutar.',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         'url': 'https://www.promptquorum.com/es/local-llms/small-local-llm-models',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
@@ -734,6 +771,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'acceptedAnswer': {
               '@type': 'Answer',
               'text': 'Sí, para RAG sencillo. Qwen3.5 4B y Phi-4 Mini pueden responder preguntas sobre fragmentos de documentos recuperados de forma fiable. Para RAG sobre bases de conocimiento grandes que requieren razonamiento de varios saltos, los modelos de 7B o más rinden con más consistencia. La función LocalDocs de GPT4All ejecuta un modelo pequeño para preguntas y respuestas sobre documentos y funciona bien con colecciones personales de documentos.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '¿Existe ya un modelo pequeño de Qwen4 para equipos de 8 GB?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No a fecha de esta actualización. El [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4) enumera Qwen4-35B-A3B (añadido el 4 de diciembre de 2026) como único modelo Qwen4 abierto, y es demasiado grande para un equipo de 8 GB. Hasta que Qwen publique pesos de Qwen4 más pequeños, las opciones de esta página siguen siendo la elección práctica. PromptQuorum no ha probado Qwen4.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '¿Es Qwen4-35B-A3B un modelo pequeño porque solo activa 3B de parámetros?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4,9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de 24 GB y no a los de 8 GB. La fórmula está en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '¿Cómo estimo antes de descargar si un modelo pequeño cabe en mi RAM?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4,9 bits por peso (Q4_K_M) necesita unos 2,4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos incluyen también embeddings o partes de visión. Los detalles están en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -996,6 +1057,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: '¿Funcionan los modelos pequeños para RAG (generación aumentada por recuperación)?',
               a: 'Sí, para RAG sencillo. Qwen3.5 4B y Phi-4 Mini pueden responder preguntas sobre fragmentos de documentos recuperados de forma fiable. Para RAG sobre bases de conocimiento grandes que requieren razonamiento de varios saltos, los modelos de 7B o más rinden con más consistencia. La función LocalDocs de GPT4All ejecuta un modelo pequeño para preguntas y respuestas sobre documentos y funciona bien con colecciones personales de documentos.',
             },
+            {
+              q: '¿Existe ya un modelo pequeño de Qwen4 para equipos de 8 GB?',
+              a: 'No a fecha de esta actualización. El [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4) enumera Qwen4-35B-A3B (añadido el 4 de diciembre de 2026) como único modelo Qwen4 abierto, y es demasiado grande para un equipo de 8 GB. Hasta que Qwen publique pesos de Qwen4 más pequeños, las opciones de esta página siguen siendo la elección práctica. PromptQuorum no ha probado Qwen4.',
+            },
+            {
+              q: '¿Es Qwen4-35B-A3B un modelo pequeño porque solo activa 3B de parámetros?',
+              a: 'No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4,9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de 24 GB y no a los de 8 GB. La fórmula está en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
+            },
+            {
+              q: '¿Cómo estimo antes de descargar si un modelo pequeño cabe en mi RAM?',
+              a: 'Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4,9 bits por peso (Q4_K_M) necesita unos 2,4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos incluyen también embeddings o partes de visión. Los detalles están en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
+            },
           ],
         },
         sources: {
@@ -1008,6 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Biblioteca de Ollama: gemma4 -- ollama.com/library/gemma4 (etiquetas, tamaños de descarga, tabla de benchmarks)',
             'Ficha del modelo Microsoft Phi-4-mini-instruct -- huggingface.co/microsoft/Phi-4-mini-instruct (MMLU, MMLU-Pro, GPQA, licencia)',
             'Biblioteca de Ollama: phi4-mini -- ollama.com/library/phi4-mini (tamaño de descarga, contexto)',
+            'Repositorio oficial de Qwen4 -- github.com/QwenLM/Qwen4 (lista de modelos abiertos y novedades)',
           ],
         },
       },
@@ -1017,9 +1091,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: 'أفضل نماذج ⁨LLM⁩ المحلية الصغيرة ⁨2026⁩: أفضل نماذج ⁨4B⁩ وأصغر نموذج للتشغيل محليًا',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: 'أفضل ⁨LLM⁩ محلي صغير ⁨2026⁩: نماذج ⁨4B⁩ وأصغر نموذج',
       intro: 'أفضل نموذج LLM محلي صغير في 2026 هو Qwen3.5 4B للأجهزة التي تبلغ ذاكرتها RAM سعة 8 GB أو أكثر، يليه Gemma 4 E4B (متعدد الوسائط من Google) وMicrosoft Phi-4 Mini 3.8B (الأخف بحجم 2.5 GB). وللأجهزة ذات 4 GB فإن Qwen3.5 2B هو الأنسب، أما Qwen3.5 0.8B (نحو 1.2 GB) فهو أصغر نموذج يستحق التشغيل محليًا. الدرجات مُبلَّغ عنها من الجهات المطوّرة وتعتمد إعدادات تقييم مختلفة، فاعتبر المقارنات استرشادية؛ وتحلّ هذه الصفحة محل الترشيحات الأقدم لـ Qwen2.5 3B وLlama 3.2 التي تجاوزتها نماذج 2B-4B الأحدث.',
@@ -1055,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: 'أفضل نماذج LLM المحلية الصغيرة 2026: أفضل نماذج 4B وأصغر نموذج للتشغيل محليًا',
         description: 'أفضل نموذج LLM محلي صغير في 2026 هو Qwen3.5 4B للأجهزة ذات 8 GB؛ ويناسب Qwen3.5 2B أجهزة 4 GB، أما Qwen3.5 0.8B فهو أصغر نموذج يستحق التشغيل.',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         'url': 'https://www.promptquorum.com/ar/local-llms/small-local-llm-models',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
@@ -1199,6 +1273,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'acceptedAnswer': {
               '@type': 'Answer',
               'text': 'نعم لـ RAG البسيط. يستطيع Qwen3.5 4B وPhi-4 Mini الإجابة عن أسئلة حول مقاطع مستندات مُسترجعة بشكل موثوق. أما RAG على قواعد معرفة كبيرة تتطلب استدلالًا متعدد القفزات، فتؤدي نماذج 7B أو أكبر بثبات أعلى. تشغّل ميزة LocalDocs في GPT4All نموذجًا صغيرًا للأسئلة والأجوبة عن المستندات وتعمل جيدًا لمجموعات المستندات الشخصية.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'هل يوجد نموذج Qwen4 صغير لأجهزة 8 GB حتى الآن؟',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'ليس حتى وقت هذا التحديث. يسرد [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) النموذج Qwen4-35B-A3B (أُضيف في 4 ديسمبر 2026) بوصفه النموذج المفتوح الوحيد من Qwen4، وهو أكبر بكثير من أن يناسب جهازاً بسعة 8 GB. إلى أن تنشر Qwen أوزان Qwen4 أصغر، تبقى اختيارات هذه الصفحة هي الخيار العملي. لم تختبر PromptQuorum نموذج Qwen4.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'هل Qwen4-35B-A3B نموذج صغير لأنه ينشّط 3B معامل فقط؟',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'لا. يحسب نموذج مزيج الخبراء بنحو 3B معامل نشط لكل رمز، لكن جميع معاملاته البالغة 35B يجب أن تبقى في الذاكرة. حسابياً، 35 مليار وزن بنحو 4.9 بت لكل وزن تعادل نحو 21 GB قبل ذاكرة السياق، لذا فهو موجّه لأجهزة فئة 24 GB لا 8 GB. الصيغة في [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained).',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'كيف أقدّر قبل التنزيل ما إذا كان نموذج صغير سيتسع في ذاكرتي؟',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'اضرب عدد المعاملات في عدد البتات لكل وزن ثم اقسم على 8. نموذج 4B بنحو 4.9 بت لكل وزن (Q4_K_M) يحتاج إلى نحو 2.4 GB للأوزان وحدها. أضف ذاكرة السياق وكلفة التشغيل؛ ويكون التنزيل الفعلي في مكتبة Ollama أكبر لأن بعض الملفات تتضمن أيضاً التضمينات أو أجزاء الرؤية. التفاصيل في [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -1455,6 +1553,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: 'هل تصلح النماذج الصغيرة لـ RAG (التوليد المعزّز بالاسترجاع)؟',
               a: 'نعم لـ RAG البسيط. يستطيع Qwen3.5 4B وPhi-4 Mini الإجابة عن أسئلة حول مقاطع مستندات مُسترجعة بشكل موثوق. أما RAG على قواعد معرفة كبيرة تتطلب استدلالًا متعدد القفزات، فتؤدي نماذج 7B أو أكبر بثبات أعلى. تشغّل ميزة LocalDocs في GPT4All نموذجًا صغيرًا للأسئلة والأجوبة عن المستندات وتعمل جيدًا لمجموعات المستندات الشخصية.',
             },
+            {
+              q: 'هل يوجد نموذج Qwen4 صغير لأجهزة 8 GB حتى الآن؟',
+              a: 'ليس حتى وقت هذا التحديث. يسرد [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) النموذج Qwen4-35B-A3B (أُضيف في 4 ديسمبر 2026) بوصفه النموذج المفتوح الوحيد من Qwen4، وهو أكبر بكثير من أن يناسب جهازاً بسعة 8 GB. إلى أن تنشر Qwen أوزان Qwen4 أصغر، تبقى اختيارات هذه الصفحة هي الخيار العملي. لم تختبر PromptQuorum نموذج Qwen4.',
+            },
+            {
+              q: 'هل Qwen4-35B-A3B نموذج صغير لأنه ينشّط 3B معامل فقط؟',
+              a: 'لا. يحسب نموذج مزيج الخبراء بنحو 3B معامل نشط لكل رمز، لكن جميع معاملاته البالغة 35B يجب أن تبقى في الذاكرة. حسابياً، 35 مليار وزن بنحو 4.9 بت لكل وزن تعادل نحو 21 GB قبل ذاكرة السياق، لذا فهو موجّه لأجهزة فئة 24 GB لا 8 GB. الصيغة في [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained).',
+            },
+            {
+              q: 'كيف أقدّر قبل التنزيل ما إذا كان نموذج صغير سيتسع في ذاكرتي؟',
+              a: 'اضرب عدد المعاملات في عدد البتات لكل وزن ثم اقسم على 8. نموذج 4B بنحو 4.9 بت لكل وزن (Q4_K_M) يحتاج إلى نحو 2.4 GB للأوزان وحدها. أضف ذاكرة السياق وكلفة التشغيل؛ ويكون التنزيل الفعلي في مكتبة Ollama أكبر لأن بعض الملفات تتضمن أيضاً التضمينات أو أجزاء الرؤية. التفاصيل في [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained).',
+            },
           ],
         },
         sources: {
@@ -1467,6 +1577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكتبة Ollama: gemma4 -- ollama.com/library/gemma4 (الوسوم، أحجام التنزيل، جدول المعايير)',
             'بطاقة نموذج Microsoft Phi-4-mini-instruct -- huggingface.co/microsoft/Phi-4-mini-instruct (MMLU وMMLU-Pro وGPQA، الترخيص)',
             'مكتبة Ollama: phi4-mini -- ollama.com/library/phi4-mini (حجم التنزيل، السياق)',
+            'مستودع Qwen4 الرسمي -- github.com/QwenLM/Qwen4 (قائمة النماذج المفتوحة والأخبار)',
           ],
         },
       },
@@ -1476,9 +1587,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: 'Melhores LLMs locais pequenos 2026: top modelos 4B e o menor para rodar',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: 'Melhor LLM pequeno 2026: top modelos 4B e o menor local',
       intro: 'O melhor LLM local pequeno em 2026 é o Qwen3.5 4B para máquinas com 8 GB de RAM ou mais, seguido pelo Gemma 4 E4B (multimodal, do Google) e pelo Microsoft Phi-4 Mini 3.8B (o mais leve, com 2,5 GB). Para máquinas de 4 GB, o Qwen3.5 2B é a melhor opção, e o Qwen3.5 0.8B (cerca de 1,2 GB) é o menor modelo que vale a pena rodar localmente. As pontuações são informadas pelos próprios fabricantes e usam configurações de avaliação diferentes, então trate as comparações como indicativas; esta página substitui as indicações antigas do Qwen2.5 3B e do Llama 3.2, que os modelos mais novos de 2B-4B ultrapassaram.',
@@ -1514,7 +1625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: 'Melhores LLMs locais pequenos 2026: top modelos 4B e o menor para rodar',
         description: 'O melhor LLM local pequeno em 2026 é o Qwen3.5 4B para máquinas de 8 GB; o Qwen3.5 2B serve para máquinas de 4 GB, e o Qwen3.5 0.8B é o menor modelo que vale a pena rodar.',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         'url': 'https://www.promptquorum.com/pt/local-llms/small-local-llm-models',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
@@ -1656,6 +1767,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'acceptedAnswer': {
               '@type': 'Answer',
               'text': 'Sim, para RAG simples. O Qwen3.5 4B e o Phi-4 Mini conseguem responder de forma confiável a perguntas sobre fragmentos de documentos recuperados. Para RAG sobre grandes bases de conhecimento que exigem raciocínio de múltiplos saltos, os modelos de 7B ou mais rendem de forma mais consistente. O recurso LocalDocs do GPT4All roda um modelo pequeno para perguntas e respostas sobre documentos e funciona bem para coleções pessoais de arquivos.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Já existe um modelo pequeno do Qwen4 para máquinas de 8 GB?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Não na data desta atualização. O [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4) lista o Qwen4-35B-A3B (adicionado em 4 de dezembro de 2026) como único modelo Qwen4 aberto, e ele é grande demais para uma máquina de 8 GB. Até a Qwen publicar pesos menores do Qwen4, as escolhas desta página continuam sendo a opção prática. A PromptQuorum não testou o Qwen4.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'O Qwen4-35B-A3B é um modelo pequeno porque ativa só 3B de parâmetros?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4,9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 24 GB, não de 8 GB. A fórmula está em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Como estimar antes de baixar se um modelo pequeno cabe na minha RAM?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4,9 bits por peso (Q4_K_M) precisa de uns 2,4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também incluem embeddings ou partes de visão. Detalhes em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -1918,6 +2053,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Quanta RAM um modelo de 4B precisa?', a: 'Conte com cerca de 4-5 GB livres para um modelo de 4B com quantização de 4 bits -- o Ollama lista o Qwen3.5 4B com 3,3-4,0 GB e o Phi-4 Mini com 2,5 GB -- mais espaço para a janela de contexto e o sistema operacional. Uma máquina de 8 GB é confortável; uma de 4 GB não é. O Gemma 4 E4B é a exceção: o download listado é de 6,6-9,5 GB, então ele pede uma máquina de 12-16 GB para uso confortável.' },
             { q: 'Posso rodar dois modelos pequenos simultaneamente?', a: 'Sim, se a RAM total permitir. Dois modelos da classe 2B com Q4_K_M usam cerca de 6 GB combinados -- viável em uma máquina de 8 GB com um sistema operacional leve. O Ollama pode manter vários modelos carregados conforme suas configurações e a memória disponível, ou você pode rodar duas instâncias do Ollama em portas diferentes (OLLAMA_HOST=:11434 e OLLAMA_HOST=:11435). Isso é útil para testes A/B de saídas.' },
             { q: 'Os modelos pequenos funcionam para RAG (geração aumentada por recuperação)?', a: 'Sim, para RAG simples. O Qwen3.5 4B e o Phi-4 Mini conseguem responder de forma confiável a perguntas sobre fragmentos de documentos recuperados. Para RAG sobre grandes bases de conhecimento que exigem raciocínio de múltiplos saltos, os modelos de 7B ou mais rendem de forma mais consistente. O recurso LocalDocs do GPT4All roda um modelo pequeno para perguntas e respostas sobre documentos e funciona bem para coleções pessoais de arquivos.' },
+            {
+              q: 'Já existe um modelo pequeno do Qwen4 para máquinas de 8 GB?',
+              a: 'Não na data desta atualização. O [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4) lista o Qwen4-35B-A3B (adicionado em 4 de dezembro de 2026) como único modelo Qwen4 aberto, e ele é grande demais para uma máquina de 8 GB. Até a Qwen publicar pesos menores do Qwen4, as escolhas desta página continuam sendo a opção prática. A PromptQuorum não testou o Qwen4.',
+            },
+            {
+              q: 'O Qwen4-35B-A3B é um modelo pequeno porque ativa só 3B de parâmetros?',
+              a: 'Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4,9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 24 GB, não de 8 GB. A fórmula está em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
+            },
+            {
+              q: 'Como estimar antes de baixar se um modelo pequeno cabe na minha RAM?',
+              a: 'Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4,9 bits por peso (Q4_K_M) precisa de uns 2,4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também incluem embeddings ou partes de visão. Detalhes em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
+            },
           ],
         },
         sources: {
@@ -1930,6 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Biblioteca Ollama: gemma4 -- ollama.com/library/gemma4 (tags, tamanhos de download, tabela de benchmarks)',
             'Ficha do modelo Microsoft Phi-4-mini-instruct -- huggingface.co/microsoft/Phi-4-mini-instruct (MMLU, MMLU-Pro, GPQA, licença)',
             'Biblioteca Ollama: phi4-mini -- ollama.com/library/phi4-mini (tamanho do download, contexto)',
+            'Repositório oficial do Qwen4 -- github.com/QwenLM/Qwen4 (lista de modelos abertos e novidades)',
           ],
         },
       },
@@ -1939,9 +2087,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: 'Beste kleine lokale LLMs 2026: Top-4B-Modelle und das kleinste lokal lauffähige LLM',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: 'Beste kleine lokale LLMs 2026: Top 4B & kleinstes Modell',
       intro: 'Das beste kleine lokale LLM 2026 ist Qwen3.5 4B für Rechner mit 8 GB RAM oder mehr, gefolgt von Gemma 4 E4B (multimodal, Google) und Microsoft Phi-4 Mini 3.8B (mit 2,5 GB am leichtesten). Für Rechner mit 4 GB passt Qwen3.5 2B am besten, und Qwen3.5 0.8B (rund 1,2 GB) ist das kleinste Modell, das sich lokal zu betreiben lohnt. Die Werte stammen von den Herstellern und beruhen auf unterschiedlichen Testaufbauten; Vergleiche sind daher als Richtwerte zu verstehen. Diese Seite ersetzt die älteren Empfehlungen Qwen2.5 3B und Llama 3.2, die neuere 2B-4B-Modelle inzwischen überholt haben.',
@@ -1977,7 +2125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: 'Beste kleine lokale LLMs 2026: Top-4B-Modelle und das kleinste lokal lauffähige LLM',
         description: 'Das beste kleine lokale LLM 2026 ist Qwen3.5 4B für Rechner mit 8 GB; Qwen3.5 2B passt auf Rechner mit 4 GB, und Qwen3.5 0.8B ist das kleinste Modell, das sich zu betreiben lohnt.',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         url: 'https://www.promptquorum.com/de/local-llms/small-local-llm-models',
         author: {
           '@type': 'Person',
@@ -2156,6 +2304,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Für einfaches RAG ja. Qwen3.5 4B und Phi-4 Mini können Fragen zu abgerufenen Dokumentausschnitten zuverlässig beantworten. Bei RAG über große Wissensbasen, die mehrstufiges Schlussfolgern erfordern, arbeiten Modelle ab 7B konsistenter. Die LocalDocs-Funktion von GPT4All lässt ein kleines Modell Fragen zu Dokumenten beantworten und funktioniert gut für persönliche Dokumentensammlungen.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Gibt es schon ein kleines Qwen4-Modell für Rechner mit 8 GB?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Stand dieser Aktualisierung nicht. Das offizielle [Qwen4-Repository](https://github.com/QwenLM/Qwen4) führt Qwen4-35B-A3B (hinzugefügt am 4. Dezember 2026) als einziges offenes Qwen4-Modell auf, und es ist für einen 8-GB-Rechner viel zu groß. Bis Qwen kleinere Qwen4-Gewichte veröffentlicht, bleiben die Empfehlungen auf dieser Seite die praktische Wahl. PromptQuorum hat Qwen4 nicht getestet.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Ist Qwen4-35B-A3B ein kleines Modell, weil nur 3B Parameter aktiv sind?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Nein. Ein Mixture-of-Experts-Modell rechnet pro Token mit etwa 3B aktiven Parametern, aber alle 35B Parameter müssen trotzdem im Speicher liegen. Rechnerisch ergeben 35 Milliarden Gewichte mit rund 4,9 Bit je Gewicht etwa 21 GB, noch ohne Kontext-Cache; das Modell zielt daher auf Rechner der 24-GB-Klasse, nicht auf 8 GB. Die Formel finden Sie in [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained).',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Wie schätze ich vor dem Download, ob ein kleines Modell in meinen RAM passt?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Multiplizieren Sie die Parameterzahl mit den Bit je Gewicht und teilen Sie durch 8. Ein 4B-Modell mit etwa 4,9 Bit je Gewicht (Q4_K_M) braucht allein für die Gewichte rund 2,4 GB. Hinzu kommen Kontext-Cache und Laufzeit-Overhead; der tatsächliche Download in der Ollama-Bibliothek ist größer, weil manche Dateien auch Embeddings oder Vision-Teile enthalten. Details stehen in [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -2460,6 +2632,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: 'Funktionieren kleine Modelle für RAG (Retrieval-Augmented Generation)?',
               a: 'Für einfaches RAG ja. Qwen3.5 4B und Phi-4 Mini können Fragen zu abgerufenen Dokumentausschnitten zuverlässig beantworten. Bei RAG über große Wissensbasen, die mehrstufiges Schlussfolgern erfordern, arbeiten Modelle ab 7B konsistenter. Die LocalDocs-Funktion von GPT4All lässt ein kleines Modell Fragen zu Dokumenten beantworten und funktioniert gut für persönliche Dokumentensammlungen.',
             },
+            {
+              q: 'Gibt es schon ein kleines Qwen4-Modell für Rechner mit 8 GB?',
+              a: 'Stand dieser Aktualisierung nicht. Das offizielle [Qwen4-Repository](https://github.com/QwenLM/Qwen4) führt Qwen4-35B-A3B (hinzugefügt am 4. Dezember 2026) als einziges offenes Qwen4-Modell auf, und es ist für einen 8-GB-Rechner viel zu groß. Bis Qwen kleinere Qwen4-Gewichte veröffentlicht, bleiben die Empfehlungen auf dieser Seite die praktische Wahl. PromptQuorum hat Qwen4 nicht getestet.',
+            },
+            {
+              q: 'Ist Qwen4-35B-A3B ein kleines Modell, weil nur 3B Parameter aktiv sind?',
+              a: 'Nein. Ein Mixture-of-Experts-Modell rechnet pro Token mit etwa 3B aktiven Parametern, aber alle 35B Parameter müssen trotzdem im Speicher liegen. Rechnerisch ergeben 35 Milliarden Gewichte mit rund 4,9 Bit je Gewicht etwa 21 GB, noch ohne Kontext-Cache; das Modell zielt daher auf Rechner der 24-GB-Klasse, nicht auf 8 GB. Die Formel finden Sie in [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained).',
+            },
+            {
+              q: 'Wie schätze ich vor dem Download, ob ein kleines Modell in meinen RAM passt?',
+              a: 'Multiplizieren Sie die Parameterzahl mit den Bit je Gewicht und teilen Sie durch 8. Ein 4B-Modell mit etwa 4,9 Bit je Gewicht (Q4_K_M) braucht allein für die Gewichte rund 2,4 GB. Hinzu kommen Kontext-Cache und Laufzeit-Overhead; der tatsächliche Download in der Ollama-Bibliothek ist größer, weil manche Dateien auch Embeddings oder Vision-Teile enthalten. Details stehen in [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained).',
+            },
           ],
         },
         sources: {
@@ -2472,6 +2656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ollama Library: gemma4 -- ollama.com/library/gemma4 (Tags, Download-Größen, Benchmark-Tabelle)',
             'Microsoft Phi-4-mini-instruct Modellkarte -- huggingface.co/microsoft/Phi-4-mini-instruct (MMLU, MMLU-Pro, GPQA, Lizenz)',
             'Ollama Library: phi4-mini -- ollama.com/library/phi4-mini (Download-Größe, Kontext)',
+            'Offizielles Qwen4-Repository -- github.com/QwenLM/Qwen4 (Liste offener Modelle und Neuigkeiten)',
           ],
         },
       },
@@ -2481,9 +2666,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: 'Meilleurs petits LLM locaux 2026 : top des modèles 4B et le plus petit à exécuter en local',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: 'Meilleur petit LLM 2026 : top modèles 4B et plus petit local',
       intro: 'Le meilleur petit LLM local en 2026 est Qwen3.5 4B pour les machines avec 8 Go de RAM ou plus, suivi de Gemma 4 E4B (multimodal, Google) et de Microsoft Phi-4 Mini 3.8B (le plus léger, 2.5 Go). Pour les machines de 4 Go, Qwen3.5 2B est le mieux adapté, et Qwen3.5 0.8B (environ 1.2 Go) est le plus petit modèle qui vaille la peine d\'être exécuté en local. Les scores sont communiqués par les éditeurs et reposent sur des protocoles d\'évaluation différents : considérez les comparaisons comme indicatives. Cette page remplace les anciennes recommandations Qwen2.5 3B et Llama 3.2, dépassées par les modèles 2B-4B plus récents.',
@@ -2519,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: 'Meilleurs petits LLM locaux 2026 : top des modèles 4B et le plus petit à exécuter en local',
         description: 'Le meilleur petit LLM local en 2026 est Qwen3.5 4B pour les machines de 8 Go ; Qwen3.5 2B convient aux machines de 4 Go, et Qwen3.5 0.8B est le plus petit modèle qui vaille la peine d\'être exécuté.',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         url: 'https://www.promptquorum.com/fr/local-llms/small-local-llm-models',
         author: {
           '@type': 'Person',
@@ -2699,6 +2884,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Oui pour un RAG simple. Qwen3.5 4B et Phi-4 Mini répondent de façon fiable à des questions portant sur des extraits de documents récupérés. Pour un RAG sur de grandes bases de connaissances exigeant un raisonnement multi-étapes, les modèles de 7B et plus sont plus constants. La fonction LocalDocs de GPT4All exécute un petit modèle pour les questions-réponses sur documents et convient bien aux collections de documents personnelles.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Existe-t-il déjà un petit modèle Qwen4 pour les machines de 8 GB ?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Pas à la date de cette mise à jour. Le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4) ne liste que Qwen4-35B-A3B (ajouté le 4 décembre 2026) comme modèle Qwen4 ouvert, et il est bien trop gros pour une machine de 8 GB. Tant que Qwen n\'a pas publié de poids Qwen4 plus petits, les choix de cette page restent le choix pratique. PromptQuorum n\'a pas testé Qwen4.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Qwen4-35B-A3B est-il un petit modèle puisqu\'il n\'active que 3B de paramètres ?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4,9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de la classe 24 GB, pas celles de 8 GB. La formule est dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Comment estimer avant le téléchargement si un petit modèle tient dans ma RAM ?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4,9 bits par poids (Q4_K_M) demande environ 2,4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros, car certains fichiers incluent aussi des embeddings ou des parties vision. Détails dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -3003,6 +3212,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: 'Les petits modèles fonctionnent-ils pour le RAG (génération augmentée par la récupération) ?',
               a: 'Oui pour un RAG simple. Qwen3.5 4B et Phi-4 Mini répondent de façon fiable à des questions portant sur des extraits de documents récupérés. Pour un RAG sur de grandes bases de connaissances exigeant un raisonnement multi-étapes, les modèles de 7B et plus sont plus constants. La fonction LocalDocs de GPT4All exécute un petit modèle pour les questions-réponses sur documents et convient bien aux collections de documents personnelles.',
             },
+            {
+              q: 'Existe-t-il déjà un petit modèle Qwen4 pour les machines de 8 GB ?',
+              a: 'Pas à la date de cette mise à jour. Le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4) ne liste que Qwen4-35B-A3B (ajouté le 4 décembre 2026) comme modèle Qwen4 ouvert, et il est bien trop gros pour une machine de 8 GB. Tant que Qwen n\'a pas publié de poids Qwen4 plus petits, les choix de cette page restent le choix pratique. PromptQuorum n\'a pas testé Qwen4.',
+            },
+            {
+              q: 'Qwen4-35B-A3B est-il un petit modèle puisqu\'il n\'active que 3B de paramètres ?',
+              a: 'Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4,9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de la classe 24 GB, pas celles de 8 GB. La formule est dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
+            },
+            {
+              q: 'Comment estimer avant le téléchargement si un petit modèle tient dans ma RAM ?',
+              a: 'Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4,9 bits par poids (Q4_K_M) demande environ 2,4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros, car certains fichiers incluent aussi des embeddings ou des parties vision. Détails dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
+            },
           ],
         },
         sources: {
@@ -3015,6 +3236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bibliothèque Ollama : gemma4 -- ollama.com/library/gemma4 (tags, tailles de téléchargement, tableau de benchmarks)',
             'Fiche de modèle Microsoft Phi-4-mini-instruct -- huggingface.co/microsoft/Phi-4-mini-instruct (MMLU, MMLU-Pro, GPQA, licence)',
             'Bibliothèque Ollama : phi4-mini -- ollama.com/library/phi4-mini (taille de téléchargement, contexte)',
+            'Dépôt officiel Qwen4 -- github.com/QwenLM/Qwen4 (liste des modèles ouverts et actualités)',
           ],
         },
       },
@@ -3024,9 +3246,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: '2026年版 最高の小型ローカルLLM：4Bモデル比較と最小で動かせるモデル',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: '2026年 最高の小型LLM：4Bモデルと最小ローカルLLM',
       intro: '2026年に最もおすすめできる小型ローカルLLMは、RAM 8 GB以上のマシンならQwen3.5 4Bです。次点はGemma 4 E4B（Google製のマルチモーダル対応）と、Microsoft Phi-4 Mini 3.8B（2.5 GBで最も軽量）です。RAM 4 GBのマシンにはQwen3.5 2Bが最適で、ローカルで動かす価値がある最小のモデルはQwen3.5 0.8B（約1.2 GB）です。スコアはベンダー報告値で、評価条件もそれぞれ異なるため、比較はあくまで目安として参照してください。このページは、新しい2B〜4Bモデルに追い抜かれた旧版のQwen2.5 3BとLlama 3.2の推奨に代わるものです。',
@@ -3062,7 +3284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: '2026年版 最高の小型ローカルLLM：4Bモデル比較と最小で動かせるモデル',
         description: '2026年に最高の小型ローカルLLMは、8 GBのマシンならQwen3.5 4Bです。4 GBのマシンにはQwen3.5 2Bが適し、ローカルで動かす価値がある最小のモデルはQwen3.5 0.8Bです。',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         url: 'https://www.promptquorum.com/ja/local-llms/small-local-llm-models',
         inLanguage: 'ja',
         author: {
@@ -3245,6 +3467,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: '単純なRAGなら使えます。Qwen3.5 4BとPhi-4 Miniは、検索で取得した文書チャンクに対する質問に安定して答えられます。複数段階の推論を要する大規模なナレッジベースのRAGでは、7B以上のモデルのほうが安定した結果を出します。GPT4AllのLocalDocs機能は小型モデルで文書Q&Aを実行し、個人の文書コレクションに適しています。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '8GBのマシン向けの小型Qwen4モデルはもうありますか？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'この更新時点ではありません。公式の[Qwen4リポジトリ](https://github.com/QwenLM/Qwen4)で公開されているQwen4モデルはQwen4-35B-A3B（2026年12月4日追加）のみで、8GBのマシンには大きすぎます。Qwenがより小さなQwen4の重みを公開するまでは、このページの推奨が実用的な選択です。PromptQuorumはQwen4をテストしていません。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'アクティブなパラメータが3Bだけなら、Qwen4-35B-A3Bは小型モデルですか？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'いいえ。Mixture-of-Expertsモデルはトークンごとに約3Bのアクティブパラメータで計算しますが、35B分のパラメータはすべてメモリに載せる必要があります。計算上、1重みあたり約4.9ビットで350億個の重みは、コンテキストキャッシュを除いて約21GBになるため、8GBではなく24GBクラスのマシン向けです。計算式は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)にあります。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'ダウンロード前に、小型モデルが自分のRAMに収まるか見積もるには？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'パラメータ数に1重みあたりのビット数を掛け、8で割ります。1重みあたり約4.9ビット（Q4_K_M）の4Bモデルは、重みだけで約2.4GB必要です。これにコンテキストキャッシュと実行時のオーバーヘッドが加わり、Ollamaライブラリの実際のダウンロードサイズは、埋め込みやビジョン部分を含むファイルもあるため、これより大きくなります。詳細は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)をご覧ください。',
             },
           },
         ],
@@ -3507,6 +3753,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: '小型モデルはRAG（検索拡張生成）に使えますか？',
               a: '単純なRAGなら使えます。Qwen3.5 4BとPhi-4 Miniは、検索で取得した文書チャンクに対する質問に安定して答えられます。複数段階の推論を要する大規模なナレッジベースのRAGでは、7B以上のモデルのほうが安定した結果を出します。GPT4AllのLocalDocs機能は小型モデルで文書Q&Aを実行し、個人の文書コレクションに適しています。',
             },
+            {
+              q: '8GBのマシン向けの小型Qwen4モデルはもうありますか？',
+              a: 'この更新時点ではありません。公式の[Qwen4リポジトリ](https://github.com/QwenLM/Qwen4)で公開されているQwen4モデルはQwen4-35B-A3B（2026年12月4日追加）のみで、8GBのマシンには大きすぎます。Qwenがより小さなQwen4の重みを公開するまでは、このページの推奨が実用的な選択です。PromptQuorumはQwen4をテストしていません。',
+            },
+            {
+              q: 'アクティブなパラメータが3Bだけなら、Qwen4-35B-A3Bは小型モデルですか？',
+              a: 'いいえ。Mixture-of-Expertsモデルはトークンごとに約3Bのアクティブパラメータで計算しますが、35B分のパラメータはすべてメモリに載せる必要があります。計算上、1重みあたり約4.9ビットで350億個の重みは、コンテキストキャッシュを除いて約21GBになるため、8GBではなく24GBクラスのマシン向けです。計算式は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)にあります。',
+            },
+            {
+              q: 'ダウンロード前に、小型モデルが自分のRAMに収まるか見積もるには？',
+              a: 'パラメータ数に1重みあたりのビット数を掛け、8で割ります。1重みあたり約4.9ビット（Q4_K_M）の4Bモデルは、重みだけで約2.4GB必要です。これにコンテキストキャッシュと実行時のオーバーヘッドが加わり、Ollamaライブラリの実際のダウンロードサイズは、埋め込みやビジョン部分を含むファイルもあるため、これより大きくなります。詳細は[LLM量子化の解説](/ja/local-llms/llm-quantization-explained)をご覧ください。',
+            },
           ],
         },
         sources: {
@@ -3519,6 +3777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ollamaライブラリ：gemma4 -- ollama.com/library/gemma4（タグ、ダウンロードサイズ、ベンチマーク表）',
             'Microsoft Phi-4-mini-instruct モデルカード -- huggingface.co/microsoft/Phi-4-mini-instruct（MMLU、MMLU-Pro、GPQA、ライセンス）',
             'Ollamaライブラリ：phi4-mini -- ollama.com/library/phi4-mini（ダウンロードサイズ、コンテキスト）',
+            'Qwen4公式リポジトリ -- github.com/QwenLM/Qwen4（公開モデル一覧とニュース）',
           ],
         },
       },
@@ -3528,9 +3787,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: '2026年最佳小型本地LLM：最强4B模型与最小可运行模型',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: ['Qwen3.5 4B', 'Gemma 4 E4B', 'Phi-4 Mini 3.8B', 'Qwen3.5 2B', 'Gemma 4 E2B', 'Qwen3.5 0.8B'],
       seoTitle: '2026本地小模型推荐：最佳4B与最小可用LLM',
       intro: '2026年最佳小型本地LLM是Qwen3.5 4B，适合8 GB及以上内存的机器；其次是Gemma 4 E4B（Google出品，多模态）和Microsoft Phi-4 Mini 3.8B（最轻量，仅2.5 GB）。4 GB内存的机器最适合Qwen3.5 2B，而Qwen3.5 0.8B（约1.2 GB）是值得在本地运行的最小模型。各项分数均为厂商自报，且评测设置各不相同，因此对比结果仅供参考方向；本页取代了旧版的Qwen2.5 3B与Llama 3.2推荐，这两者已被更新的2B-4B模型超越。',
@@ -3566,7 +3825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: '2026年最佳小型本地LLM：最强4B模型与最小可运行模型',
         description: '2026年最佳小型本地LLM是适合8 GB机器的Qwen3.5 4B；Qwen3.5 2B适合4 GB机器，Qwen3.5 0.8B则是值得运行的最小模型。',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         url: 'https://www.promptquorum.com/zh/local-llms/small-local-llm-models',
         author: {
           '@type': 'Person',
@@ -3746,6 +4005,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: '简单的RAG可以。Qwen3.5 4B和Phi-4 Mini能够可靠地回答基于检索到的文档片段的问题。对于需要多跳推理的大型知识库RAG，7B以上的模型表现更稳定。GPT4All的LocalDocs功能会运行一个小型模型来做文档问答，对个人文档集合效果不错。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '现在有适合8GB机器的Qwen4小模型吗？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '截至本次更新还没有。官方[Qwen4仓库](https://github.com/QwenLM/Qwen4)列出的唯一开放Qwen4模型是Qwen4-35B-A3B（2026年12月4日添加），对8GB机器来说太大。在Qwen发布更小的Qwen4权重之前，本页的推荐仍是实用选择。PromptQuorum尚未测试Qwen4。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Qwen4-35B-A3B只激活3B参数，它算小模型吗？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '不算。混合专家模型每个token只用约3B激活参数计算，但全部35B参数仍须放在内存中。按算术，350亿个权重按每个约4.9位计算约为21 GB（不含上下文缓存），因此它面向24 GB级别的机器，而不是8 GB机器。公式见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '下载前如何估算小模型能否装进我的内存？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '把参数量乘以每权重位数再除以8。每权重约4.9位（Q4_K_M）的4B模型仅权重就需约2.4 GB。再加上上下文缓存和运行开销；Ollama库中的实际下载体积会更大，因为有些文件还包含嵌入或视觉部分。详情见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。',
             },
           },
         ],
@@ -4008,6 +4291,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: '小型模型适用于RAG（检索增强生成）吗？',
               a: '简单的RAG可以。Qwen3.5 4B和Phi-4 Mini能够可靠地回答基于检索到的文档片段的问题。对于需要多跳推理的大型知识库RAG，7B以上的模型表现更稳定。GPT4All的LocalDocs功能会运行一个小型模型来做文档问答，对个人文档集合效果不错。',
             },
+            {
+              q: '现在有适合8GB机器的Qwen4小模型吗？',
+              a: '截至本次更新还没有。官方[Qwen4仓库](https://github.com/QwenLM/Qwen4)列出的唯一开放Qwen4模型是Qwen4-35B-A3B（2026年12月4日添加），对8GB机器来说太大。在Qwen发布更小的Qwen4权重之前，本页的推荐仍是实用选择。PromptQuorum尚未测试Qwen4。',
+            },
+            {
+              q: 'Qwen4-35B-A3B只激活3B参数，它算小模型吗？',
+              a: '不算。混合专家模型每个token只用约3B激活参数计算，但全部35B参数仍须放在内存中。按算术，350亿个权重按每个约4.9位计算约为21 GB（不含上下文缓存），因此它面向24 GB级别的机器，而不是8 GB机器。公式见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。',
+            },
+            {
+              q: '下载前如何估算小模型能否装进我的内存？',
+              a: '把参数量乘以每权重位数再除以8。每权重约4.9位（Q4_K_M）的4B模型仅权重就需约2.4 GB。再加上上下文缓存和运行开销；Ollama库中的实际下载体积会更大，因为有些文件还包含嵌入或视觉部分。详情见[LLM量化详解](/zh/local-llms/llm-quantization-explained)。',
+            },
           ],
         },
         sources: {
@@ -4020,6 +4315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ollama库：gemma4 -- ollama.com/library/gemma4（标签、下载体积、基准表）',
             'Microsoft Phi-4-mini-instruct模型卡 -- huggingface.co/microsoft/Phi-4-mini-instruct（MMLU、MMLU-Pro、GPQA、许可证）',
             'Ollama库：phi4-mini -- ollama.com/library/phi4-mini（下载体积、上下文）',
+            'Qwen4官方仓库 -- github.com/QwenLM/Qwen4（开放模型列表与发布消息）',
           ],
         },
       },
@@ -4029,9 +4325,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       freshness_tier: 'semi_annual',
       theme: 'Best Models',
       title: '2026년 최고의 소형 로컬 LLM: 상위 4B 모델과 로컬에서 실행 가능한 최소 모델',
-      last_full_refresh: '2026-10-18',
-      dateModified: '2026-10-18',
-      next_refresh_due: '2027-04-18',
+      last_full_refresh: '2026-12-12',
+      dateModified: '2026-12-12',
+      next_refresh_due: '2027-06-12',
       current_models_mentioned: [
         'Qwen3.5 4B',
         'Gemma 4 E4B',
@@ -4122,7 +4418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         headline: '2026년 최고의 소형 로컬 LLM: 상위 4B 모델과 로컬에서 실행 가능한 최소 모델',
         description: '2026년 최고의 소형 로컬 LLM은 RAM 8 GB 기기에서는 Qwen3.5 4B이며, Qwen3.5 2B는 4 GB 기기에 맞고, Qwen3.5 0.8B는 실행할 가치가 있는 가장 작은 모델입니다.',
         datePublished: '2026-04-04',
-        dateModified: '2026-10-18',
+        dateModified: '2026-12-12',
         url: 'https://www.promptquorum.com/local-llms/small-local-llm-models',
         author: {
           '@type': 'Person',
@@ -4316,6 +4612,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: '간단한 RAG라면 가능합니다. Qwen3.5 4B와 Phi-4 Mini는 검색된 문서 조각을 바탕으로 한 질문에 안정적으로 답할 수 있습니다. 다단계 추론이 필요한 대규모 지식 베이스에 대한 RAG에는 7B 이상의 모델이 더 일관되게 동작합니다. GPT4All의 LocalDocs 기능은 소형 모델로 문서 Q&A를 수행하며 개인 문서 모음에 잘 맞습니다.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '8GB 기기용 Qwen4 소형 모델이 벌써 나왔습니까?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '이번 업데이트 시점에는 없습니다. 공식 [Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 나와 있는 공개 Qwen4 모델은 Qwen4-35B-A3B(2026년 12월 4일 추가) 하나뿐이며, 8GB 기기에는 너무 큽니다. Qwen이 더 작은 Qwen4 가중치를 공개하기 전까지는 이 페이지의 추천이 실용적인 선택입니다. PromptQuorum은 Qwen4를 테스트하지 않았습니다.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '활성 파라미터가 3B뿐이면 Qwen4-35B-A3B도 소형 모델입니까?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '아닙니다. 전문가 혼합 모델은 토큰마다 약 3B의 활성 파라미터로 계산하지만 35B 파라미터 전체를 메모리에 올려야 합니다. 계산상 가중치당 약 4.9비트로 350억 개는 컨텍스트 캐시를 빼고도 약 21GB이므로 8GB가 아니라 24GB급 기기를 대상으로 합니다. 계산식은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)에 있습니다.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '다운로드 전에 소형 모델이 내 RAM에 들어가는지 어떻게 추정합니까?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '파라미터 수에 가중치당 비트 수를 곱한 뒤 8로 나눕니다. 가중치당 약 4.9비트(Q4_K_M)인 4B 모델은 가중치만으로 약 2.4GB가 필요합니다. 여기에 컨텍스트 캐시와 실행 오버헤드가 더해지며, 일부 파일에는 임베딩이나 비전 부분도 포함되므로 Ollama 라이브러리의 실제 다운로드 크기는 더 큽니다. 자세한 내용은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)을 참고하십시오.',
             },
           },
         ],
@@ -4762,6 +5082,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: '소형 모델은 RAG(검색 증강 생성)에 사용할 수 있습니까?',
               a: '간단한 RAG라면 가능합니다. Qwen3.5 4B와 Phi-4 Mini는 검색된 문서 조각을 바탕으로 한 질문에 안정적으로 답할 수 있습니다. 다단계 추론이 필요한 대규모 지식 베이스에 대한 RAG에는 7B 이상의 모델이 더 일관되게 동작합니다. GPT4All의 LocalDocs 기능은 소형 모델로 문서 Q&A를 수행하며 개인 문서 모음에 잘 맞습니다.',
             },
+            {
+              q: '8GB 기기용 Qwen4 소형 모델이 벌써 나왔습니까?',
+              a: '이번 업데이트 시점에는 없습니다. 공식 [Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 나와 있는 공개 Qwen4 모델은 Qwen4-35B-A3B(2026년 12월 4일 추가) 하나뿐이며, 8GB 기기에는 너무 큽니다. Qwen이 더 작은 Qwen4 가중치를 공개하기 전까지는 이 페이지의 추천이 실용적인 선택입니다. PromptQuorum은 Qwen4를 테스트하지 않았습니다.',
+            },
+            {
+              q: '활성 파라미터가 3B뿐이면 Qwen4-35B-A3B도 소형 모델입니까?',
+              a: '아닙니다. 전문가 혼합 모델은 토큰마다 약 3B의 활성 파라미터로 계산하지만 35B 파라미터 전체를 메모리에 올려야 합니다. 계산상 가중치당 약 4.9비트로 350억 개는 컨텍스트 캐시를 빼고도 약 21GB이므로 8GB가 아니라 24GB급 기기를 대상으로 합니다. 계산식은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)에 있습니다.',
+            },
+            {
+              q: '다운로드 전에 소형 모델이 내 RAM에 들어가는지 어떻게 추정합니까?',
+              a: '파라미터 수에 가중치당 비트 수를 곱한 뒤 8로 나눕니다. 가중치당 약 4.9비트(Q4_K_M)인 4B 모델은 가중치만으로 약 2.4GB가 필요합니다. 여기에 컨텍스트 캐시와 실행 오버헤드가 더해지며, 일부 파일에는 임베딩이나 비전 부분도 포함되므로 Ollama 라이브러리의 실제 다운로드 크기는 더 큽니다. 자세한 내용은 [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained)을 참고하십시오.',
+            },
           ],
         },
         sources: {
@@ -4774,6 +5106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Ollama 라이브러리: gemma4 -- ollama.com/library/gemma4 (태그, 다운로드 크기, 벤치마크 표)',
             'Microsoft Phi-4-mini-instruct 모델 카드 -- huggingface.co/microsoft/Phi-4-mini-instruct (MMLU, MMLU-Pro, GPQA, 라이선스)',
             'Ollama 라이브러리: phi4-mini -- ollama.com/library/phi4-mini (다운로드 크기, 컨텍스트)',
+            'Qwen4 공식 저장소 -- github.com/QwenLM/Qwen4 (공개 모델 목록과 소식)',
           ],
         },
       },

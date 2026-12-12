@@ -8185,7 +8185,7 @@
     "title": "Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally",
     "excerpt": "Best small local LLMs 2026: Qwen3.5 4B, Gemma 4 E4B and Phi-4 Mini ranked, plus the smallest models (0.8B-2B) you can run on 4-8 GB of RAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8194,7 +8194,7 @@
     "title": "Beste kleine lokale LLMs 2026: Top-4B-Modelle und das kleinste lokal lauffähige LLM",
     "excerpt": "Beste kleine lokale LLMs 2026: Qwen3.5 4B, Gemma 4 E4B und Phi-4 Mini im Vergleich plus die kleinsten Modelle (0,8B-2B) für 4-8 GB RAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8203,7 +8203,7 @@
     "title": "Meilleurs petits LLM locaux 2026 : top des modèles 4B et le plus petit à exécuter en local",
     "excerpt": "Meilleurs petits LLM locaux 2026 : Qwen3.5 4B, Gemma 4 E4B et Phi-4 Mini classés, plus les plus petits modèles (0.8B-2B) pour 4-8 Go de RAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8212,7 +8212,7 @@
     "title": "2026年版 最高の小型ローカルLLM：4Bモデル比較と最小で動かせるモデル",
     "excerpt": "2026年の小型ローカルLLMを比較。Qwen3.5 4B、Gemma 4 E4B、Phi-4 Miniをランキングし、RAM 4〜8 GBで動く最小モデル（0.8B〜2B）も紹介します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8221,7 +8221,7 @@
     "title": "2026年最佳小型本地LLM：最强4B模型与最小可运行模型",
     "excerpt": "2026本地小模型推荐：Qwen3.5 4B、Gemma 4 E4B、Phi-4 Mini排名，以及4-8 GB内存可运行的最小模型（0.8B-2B）。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8230,7 +8230,7 @@
     "title": "Mejores LLM locales pequeños 2026: top modelos de 4B y el más pequeño para ejecutar en local",
     "excerpt": "Mejores LLM locales pequeños 2026: Qwen3.5 4B, Gemma 4 E4B y Phi-4 Mini, más los modelos más pequeños (0.8B-2B) para 4-8 GB de RAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8239,7 +8239,7 @@
     "title": "Melhores LLMs locais pequenos 2026: top modelos 4B e o menor para rodar",
     "excerpt": "Melhores LLMs locais pequenos 2026: Qwen3.5 4B, Gemma 4 E4B e Phi-4 Mini no ranking, mais os menores modelos (0.8B-2B) para 4-8 GB de RAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8248,7 +8248,7 @@
     "title": "أفضل نماذج ⁨LLM⁩ المحلية الصغيرة ⁨2026⁩: أفضل نماذج ⁨4B⁩ وأصغر نموذج للتشغيل محليًا",
     "excerpt": "أفضل نماذج ⁨LLM⁩ المحلية الصغيرة ⁨2026⁩: ترتيب ⁨Qwen3.5 4B⁩ و⁨Gemma 4 E4B⁩ و⁨Phi-4 Mini⁩، وأصغر النماذج (⁨0.8B-2B⁩) لذاكرة ⁨4-8 GB⁩.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
@@ -8257,7 +8257,7 @@
     "title": "2026년 최고의 소형 로컬 LLM: 상위 4B 모델과 로컬에서 실행 가능한 최소 모델",
     "excerpt": "2026 최고의 소형 로컬 LLM: Qwen3.5 4B, Gemma 4 E4B, Phi-4 Mini 순위와 RAM 4-8 GB용 최소 모델(0.8B-2B).",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-10-18",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/small-local-llm-models",
     "cluster": "local-llms"
   },
