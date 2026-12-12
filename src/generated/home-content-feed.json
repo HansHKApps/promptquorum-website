@@ -28840,7 +28840,7 @@
     "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
     "excerpt": "nanobot v0.4.0 is a free, MIT-licensed self-hosted AI agent with MCP, memory, and chat channels like WhatsApp and Slack. What its docs cover and skip.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28849,7 +28849,7 @@
     "title": "Nanobot Review: Ein selbst gehostetes KI-Agent-Framework",
     "excerpt": "nanobot v0.4.0: kostenloser, selbst gehosteter KI-Agent (MIT) mit MCP, Gedächtnis und Chat-Kanälen wie WhatsApp. Was die Doku abdeckt – und was nicht.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28858,7 +28858,7 @@
     "title": "Nanobot : un framework d'agent IA auto-hébergé",
     "excerpt": "nanobot v0.4.0 : agent IA auto-hébergé, gratuit (MIT), avec MCP, mémoire et canaux de chat dont WhatsApp. Ce que sa documentation couvre — et omet.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28867,7 +28867,7 @@
     "title": "nanobotレビュー：セルフホスト型AIエージェントフレームワーク",
     "excerpt": "nanobot v0.4.0はHKUDS製の無料・MITライセンスのセルフホスト型AIエージェント。MCP、記憶、WhatsAppなどのチャット連携を備える。ドキュメントの記載範囲を整理。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28876,7 +28876,7 @@
     "title": "nanobot评测：自托管AI智能体框架",
     "excerpt": "nanobot v0.4.0是HKUDS开发的免费、MIT许可的自托管AI智能体，支持MCP、记忆及WhatsApp等聊天渠道。梳理其文档已记载与未记载的功能。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28885,7 +28885,7 @@
     "title": "Nanobot: un framework de agente de IA autoalojado",
     "excerpt": "nanobot v0.4.0: agente de IA autoalojado, gratuito (MIT), con MCP, memoria y canales de chat como WhatsApp. Qué cubre su documentación y qué no.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28894,7 +28894,7 @@
     "title": "Nanobot: um framework de agente de IA auto-hospedado",
     "excerpt": "nanobot v0.4.0: agente de IA auto-hospedado, gratuito (MIT), com MCP, memória e canais de chat como WhatsApp. O que a documentação cobre e o que não.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28903,7 +28903,7 @@
     "title": "مراجعة nanobot: إطار وكلاء ذكاء اصطناعي ذاتي الاستضافة",
     "excerpt": "nanobot v0.4.0 وكيل ذكاء اصطناعي ذاتي الاستضافة ومجاني بترخيص MIT مع MCP وذاكرة وقنوات دردشة مثل WhatsApp. ما الذي يغطيه توثيقه وما الذي لا يغطيه.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -28912,7 +28912,7 @@
     "title": "nanobot 리뷰: 셀프호스팅 AI 에이전트 프레임워크",
     "excerpt": "nanobot v0.4.0은 HKUDS가 만든 무료 MIT 라이선스 셀프호스팅 AI 에이전트로, MCP·메모리·WhatsApp 등 채팅 채널을 지원합니다. 문서가 다루는 범위를 정리합니다.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -30865,7 +30865,7 @@
     "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
     "excerpt": "What is Goose? Block's free, open-source AI agent for any LLM, now under the Linux Foundation. Apache 2.0; install steps for Linux, macOS, Windows.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30874,7 +30874,7 @@
     "title": "Goose Review: Blocks Open-Source-KI-Agent jetzt unter der Linux Foundation",
     "excerpt": "Was ist Goose? Blocks kostenloser, quelloffener KI-Agent für jedes LLM, jetzt bei der Linux Foundation. Apache 2.0, Installation für Linux, macOS, Windows.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30883,7 +30883,7 @@
     "title": "Goose Review: L'agent IA open source de Block, désormais sous la Linux Foundation",
     "excerpt": "Goose, c'est quoi ? Agent IA gratuit et open source de Block pour tout LLM, sous la Linux Foundation. Apache 2.0, installation Linux, macOS, Windows.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30892,7 +30892,7 @@
     "title": "Goose レビュー: BlockのオープンソースAIエージェント、今はLinux Foundation傘下",
     "excerpt": "BlockのAIエージェントGooseとは？無料・オープンソースで任意のLLMに接続でき、現在はLinux Foundationが管理。Apache 2.0ライセンスとインストール手順を解説。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30901,7 +30901,7 @@
     "title": "Goose 评测：Block 的开源 AI 代理，现由 Linux Foundation 管理",
     "excerpt": "Goose 是什么？Block 推出的免费开源 AI 代理，可连接任意 LLM，现由 Linux Foundation 管理。含 Apache 2.0 许可证与安装步骤。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30910,7 +30910,7 @@
     "title": "Goose Review: El agente de IA de código abierto de Block, ahora bajo la Linux Foundation",
     "excerpt": "Goose es el agente de IA gratuito, de código abierto y local por defecto de Block, ahora gobernado por la Agentic AI Foundation de la Linux Foundation. Pasos de instalación, licencia y estrellas verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30919,7 +30919,7 @@
     "title": "Goose Review: O agente de IA de código aberto da Block, agora sob a Linux Foundation",
     "excerpt": "Goose é o agente de IA gratuito, de código aberto e local por padrão da Block, agora governado pela Agentic AI Foundation da Linux Foundation. Passos de instalação, licença e estrelas verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30928,7 +30928,7 @@
     "title": "مراجعة Goose: وكيل الذكاء الاصطناعي مفتوح المصدر من Block، الآن تحت إدارة Linux Foundation",
     "excerpt": "Goose هو وكيل الذكاء الاصطناعي المجاني ومفتوح المصدر والمحلي أولاً من Block، تُديره الآن مؤسسة Agentic AI Foundation التابعة لـLinux Foundation. خطوات تثبيت ورخصة وعدد نجوم موثّقة لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30937,7 +30937,7 @@
     "title": "Goose 리뷰: Block의 오픈소스 AI 에이전트, 이제 Linux Foundation 산하로",
     "excerpt": "Goose는 Block의 무료 오픈소스 로컬 우선 AI 에이전트로, 현재 Linux Foundation의 Agentic AI Foundation이 관리합니다. 2026년 기준 검증된 설치 단계, 라이선스, 스타 수.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-10-30",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -34348,7 +34348,7 @@
     "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
     "excerpt": "Cline is a free, open-source AI coding agent with 67,500+ GitHub stars, backed by $32M in funding. Here is what it actually does, what it costs, and who should use it.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34357,7 +34357,7 @@
     "title": "Cline Review: Der Open-Source-Agent, der aus Claude Dev hervorging",
     "excerpt": "Cline ist ein kostenloser, quelloffener KI-Coding-Agent mit über 67.500 GitHub-Stars, unterstützt durch 32 Mio. $ Finanzierung. Was Cline tatsächlich tut, was es kostet und für wen es sich eignet.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34366,7 +34366,7 @@
     "title": "Cline Review : l'agent open source né de Claude Dev",
     "excerpt": "Cline est un agent IA de codage gratuit et open source avec plus de 67 500 étoiles GitHub, soutenu par 32 M$ de financement. Ce qu'il fait réellement, ce qu'il coûte, et à qui il s'adresse.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34375,7 +34375,7 @@
     "title": "Clineレビュー：Claude Devから生まれたオープンソースエージェント",
     "excerpt": "Clineは67,500以上のGitHubスターを持ち、3,200万ドルの資金を調達した無料・オープンソースのAIコーディングエージェントです。実際に何をするか、費用、向いている人を解説します。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34384,7 +34384,7 @@
     "title": "Cline评测：从Claude Dev成长而来的开源代理",
     "excerpt": "Cline是一款免费、开源的AI编程代理，GitHub星标超过67,500，获得3200万美元融资支持。以下是它的实际功能、费用，以及适合哪些人使用。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34393,7 +34393,7 @@
     "title": "Cline Review: el agente open source que creció desde Claude Dev",
     "excerpt": "Cline es un agente de codificación con IA gratuito y de código abierto, con más de 67.500 estrellas en GitHub, respaldado por 32 millones de dólares de financiación. Esto es lo que hace, cuánto cuesta y a quién le conviene.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34402,7 +34402,7 @@
     "title": "Cline Review: o agente open source que nasceu do Claude Dev",
     "excerpt": "Cline é um agente de codificação com IA gratuito e de código aberto, com mais de 67.500 estrelas no GitHub, apoiado por US$ 32 milhões em financiamento. Veja o que ele realmente faz, quanto custa e para quem é indicado.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34411,7 +34411,7 @@
     "title": "مراجعة Cline: الوكيل مفتوح المصدر الذي نشأ من Claude Dev",
     "excerpt": "Cline وكيل برمجة ذكاء اصطناعي مجاني ومفتوح المصدر بأكثر من 67,500 نجمة على GitHub، مدعوم بتمويل قدره 32 مليون دولار. إليك ما يفعله فعلاً، وتكلفته، ومن يناسبه.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -34420,7 +34420,7 @@
     "title": "Cline 리뷰: Claude Dev에서 성장한 오픈소스 에이전트",
     "excerpt": "Cline은 GitHub 스타 67,500개 이상을 보유하고 3,200만 달러의 투자를 받은 무료 오픈소스 AI 코딩 에이전트입니다. 실제 기능, 비용, 적합한 사용자를 정리했습니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/cline-review",
     "cluster": "power-local-llm"
   },
@@ -46336,7 +46336,7 @@
     "title": "AI File Sorter Review: Local AI That Renames and Sorts Files",
     "excerpt": "AI File Sorter review: free AGPL desktop app that suggests folders and file names with local models or your own API key. Install, privacy, undo and limits.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46345,7 +46345,7 @@
     "title": "AI-File-Sorter-Rezension: lokale KI zum Umbenennen und Sortieren",
     "excerpt": "AI-File-Sorter-Rezension: kostenlose AGPL-Desktop-App, die Ordner und Dateinamen mit lokalen Modellen oder eigenem API-Schlüssel vorschlägt. Datenschutz.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46354,7 +46354,7 @@
     "title": "Test d’AI File Sorter : une IA locale qui renomme et trie les fichiers",
     "excerpt": "Test d’AI File Sorter : appli gratuite AGPL qui propose dossiers et noms de fichiers avec un modèle local ou votre clé API. Confidentialité, annulation.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46363,7 +46363,7 @@
     "title": "AI File Sorterレビュー：ローカルAIでファイルを整理・改名",
     "excerpt": "AI File Sorterのレビュー。ローカルモデルや自分のAPIキーでフォルダーとファイル名を提案する、無料のAGPLデスクトップアプリ。プライバシーと元に戻す機能。",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46372,7 +46372,7 @@
     "title": "AI File Sorter 评测：用本地 AI 重命名并整理文件",
     "excerpt": "AI File Sorter 评测：免费的 AGPL 桌面应用，用本地模型或自己的 API 密钥建议文件夹和文件名。隐私、撤销与已知局限一览。",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46381,7 +46381,7 @@
     "title": "Reseña de AI File Sorter: IA local para renombrar y ordenar archivos",
     "excerpt": "Reseña de AI File Sorter: app de escritorio gratuita AGPL que propone carpetas y nombres con modelos locales o tu clave API. Privacidad y deshacer.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46390,7 +46390,7 @@
     "title": "Análise do AI File Sorter: IA local para renomear e organizar arquivos",
     "excerpt": "Análise do AI File Sorter: app de desktop gratuito AGPL que sugere pastas e nomes com modelos locais ou sua chave de API. Privacidade, desfazer e limites.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46399,7 +46399,7 @@
     "title": "مراجعة AI File Sorter: ذكاء اصطناعي محلي لإعادة تسمية الملفات وفرزها",
     "excerpt": "مراجعة AI File Sorter: تطبيق مجاني بترخيص AGPL يقترح المجلدات وأسماء الملفات بنماذج محلية أو بمفتاح API الخاص بك. الخصوصية والتراجع والحدود.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -46408,7 +46408,7 @@
     "title": "AI File Sorter 리뷰: 로컬 AI로 파일 이름 변경·정리",
     "excerpt": "AI File Sorter 리뷰: 로컬 모델이나 본인의 API 키로 폴더와 파일 이름을 제안하는 무료 AGPL 데스크톱 앱. 개인정보, 실행 취소, 한계를 정리했습니다.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-10",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/ai-file-sorter-review",
     "cluster": "power-local-llm"
   },
@@ -54598,7 +54598,7 @@
     "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
     "excerpt": "AnythingLLM Mobile review: free, MIT-licensed Android app that runs models on-device AND can sync with a self-hosted AnythingLLM instance. iOS status, pricing, RAG.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54607,7 +54607,7 @@
     "title": "AnythingLLM-Mobile-Rezension: Chat + RAG auf dem Gerät",
     "excerpt": "AnythingLLM-Mobile-Rezension: kostenlose, MIT-lizenzierte Android-App, die Modelle auf dem Gerät ausführt UND mit einer selbst gehosteten AnythingLLM-Instanz synchronisiert. iOS-Status, Preise, RAG.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54616,7 +54616,7 @@
     "title": "AnythingLLM Mobile: test — chat + RAG sur l'appareil",
     "excerpt": "Test d'AnythingLLM Mobile : appli Android gratuite sous licence MIT qui exécute des modèles sur l'appareil ET se synchronise avec une instance AnythingLLM auto-hébergée. Statut iOS, prix, RAG.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54625,7 +54625,7 @@
     "title": "AnythingLLM Mobileレビュー：オンデバイスチャット+RAG",
     "excerpt": "AnythingLLM Mobileレビュー：モデルをオンデバイスで実行し、自前ホストのAnythingLLMインスタンスとも同期できる、無料・MITライセンスのAndroidアプリ。iOS対応状況、料金、RAGを解説。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54634,7 +54634,7 @@
     "title": "AnythingLLM Mobile评测：设备端聊天+RAG",
     "excerpt": "AnythingLLM Mobile评测：免费、MIT许可的Android应用，既能在设备端运行模型，又能与自托管的AnythingLLM实例同步。iOS状态、价格、RAG详解。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54643,7 +54643,7 @@
     "title": "AnythingLLM Mobile: Reseña — Chat + RAG en el dispositivo",
     "excerpt": "Reseña de AnythingLLM Mobile: app gratuita con licencia MIT que ejecuta modelos en el dispositivo Y se sincroniza con una instancia autoalojada de AnythingLLM. Estado de iOS, precios, RAG.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54652,7 +54652,7 @@
     "title": "AnythingLLM Mobile: Análise — Chat + RAG no aparelho",
     "excerpt": "Análise do AnythingLLM Mobile: app Android gratuito com licença MIT que roda modelos no aparelho E sincroniza com uma instância AnythingLLM auto-hospedada. Status do iOS, preços, RAG.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54661,7 +54661,7 @@
     "title": "مراجعة AnythingLLM Mobile: محادثة + RAG على الجهاز",
     "excerpt": "مراجعة AnythingLLM Mobile: تطبيق أندرويد مجاني برخصة MIT يشغّل النماذج على الجهاز ويتزامن أيضًا مع نسخة AnythingLLM مستضافة ذاتيًا. حالة iOS، الأسعار، RAG.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -54670,7 +54670,7 @@
     "title": "AnythingLLM Mobile 리뷰: 온디바이스 채팅 + RAG",
     "excerpt": "AnythingLLM Mobile 리뷰: 모델을 온디바이스로 실행하면서 자체 호스팅된 AnythingLLM 인스턴스와도 동기화할 수 있는 무료 MIT 라이선스 Android 앱. iOS 지원 현황, 가격, RAG를 정리했습니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/anythingllm-mobile-review",
     "cluster": "power-local-llm"
   },
@@ -56704,7 +56704,7 @@
     "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
     "excerpt": "GPUStack is an open-source GPU cluster manager for orchestrating LLM inference across multiple GPUs and machines. Verified install steps, backends, licensing, and how it compares to single-machine tools, for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56713,7 +56713,7 @@
     "title": "GPUStack Review: Open-Source-GPU-Clustermanager für lokale KI",
     "excerpt": "GPUStack ist ein Open-Source-GPU-Clustermanager zur Orchestrierung von LLM-Inferenz über mehrere GPUs und Maschinen hinweg. Geprüfte Installationsschritte, Backends, Lizenzierung und der Vergleich zu Einzelgeräte-Tools, für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56722,7 +56722,7 @@
     "title": "GPUStack Review: gestionnaire de cluster GPU open source pour l'IA locale",
     "excerpt": "GPUStack est un gestionnaire de cluster GPU open source pour orchestrer l'inférence LLM sur plusieurs GPU et machines. Étapes d'installation vérifiées, moteurs, licence et comparaison avec les outils monomachine, pour 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56731,7 +56731,7 @@
     "title": "GPUStackレビュー:ローカルAI向けオープンソースGPUクラスターマネージャー",
     "excerpt": "GPUStackは複数のGPUとマシンにわたるLLM推論をオーケストレーションするオープンソースGPUクラスターマネージャーです。2026年版の検証済みインストール手順、バックエンド、ライセンス、単一マシンツールとの比較。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56740,7 +56740,7 @@
     "title": "GPUStack评测：面向本地AI的开源GPU集群管理器",
     "excerpt": "GPUStack是一款开源GPU集群管理器，用于在多个GPU和机器上编排LLM推理。2026年版经核实的安装步骤、后端、许可，以及与单机工具的对比。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56749,7 +56749,7 @@
     "title": "Análisis de GPUStack: gestor de clústeres de GPU de código abierto para IA local",
     "excerpt": "GPUStack es un gestor de clústeres de GPU de código abierto para orquestar inferencia LLM en varias GPU y máquinas. Pasos de instalación verificados, backends, licencia y comparación con herramientas de una sola máquina, para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56758,7 +56758,7 @@
     "title": "Análise do GPUStack: gerenciador de cluster de GPU open source para IA local",
     "excerpt": "O GPUStack é um gerenciador de cluster de GPU open source para orquestrar inferência de LLM em várias GPUs e máquinas. Passos de instalação verificados, backends, licenciamento e comparação com ferramentas de máquina única, para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56767,7 +56767,7 @@
     "title": "مراجعة GPUStack: مدير عنقود وحدات معالجة رسومية مفتوح المصدر للذكاء الاصطناعي المحلي",
     "excerpt": "GPUStack هو مدير عنقود وحدات معالجة رسومية مفتوح المصدر لتنسيق استدلال النماذج اللغوية الكبيرة عبر عدة وحدات معالجة رسومية وأجهزة. خطوات تثبيت موثقة، والمحركات، والترخيص، ومقارنة مع أدوات الجهاز الواحد، لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -56776,7 +56776,7 @@
     "title": "GPUStack 리뷰: 로컬 AI를 위한 오픈소스 GPU 클러스터 매니저",
     "excerpt": "GPUStack은 여러 GPU와 머신에 걸쳐 LLM 추론을 오케스트레이션하는 오픈소스 GPU 클러스터 매니저입니다. 2026년 기준 검증된 설치 절차, 백엔드, 라이선스, 단일 머신 도구와의 비교를 다룹니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/gpustack-review",
     "cluster": "power-local-llm"
   },
@@ -57433,7 +57433,7 @@
     "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
     "excerpt": "SiYuan is a free, open-source, block-based note-taking app that stores your notes fully locally, with optional paid cloud sync. Verified features and pricing for 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57442,7 +57442,7 @@
     "title": "SiYuan-Rezension: Die datenschutzfreundliche, blockbasierte Wissensdatenbank",
     "excerpt": "SiYuan ist eine kostenlose, quelloffene, blockbasierte Notiz-App, die Notizen vollständig lokal speichert, mit optionaler kostenpflichtiger Cloud-Synchronisierung. Geprüfte Funktionen und Preise für 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57451,7 +57451,7 @@
     "title": "SiYuan Avis: la base de connaissances par blocs axée sur la confidentialité",
     "excerpt": "SiYuan est une application de prise de notes gratuite, open source et par blocs qui stocke vos notes entièrement en local, avec une synchronisation cloud payante en option. Fonctionnalités et tarifs vérifiés pour 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57460,7 +57460,7 @@
     "title": "SiYuanレビュー：プライバシー重視のブロック型ナレッジベース",
     "excerpt": "SiYuanは無料・オープンソースのブロック型ノートアプリで、ノートを完全にローカル保存でき、クラウド同期は有料オプションです。2026年時点で検証済みの機能と料金を紹介します。",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57469,7 +57469,7 @@
     "title": "SiYuan 评测：注重隐私的块级知识库",
     "excerpt": "SiYuan（思源笔记）是一款免费开源的块级笔记应用，笔记完全存储在本地，云同步为可选付费项目。2026 年功能与价格核实版。",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57478,7 +57478,7 @@
     "title": "Reseña de SiYuan: La Base de Conocimiento por Bloques y Centrada en la Privacidad",
     "excerpt": "SiYuan es una app de notas gratuita, de código abierto y basada en bloques que guarda tus notas por completo en local, con sincronización en la nube de pago opcional. Funciones y precios verificados para 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57487,7 +57487,7 @@
     "title": "Análise do SiYuan: A Base de Conhecimento Focada em Privacidade e Baseada em Blocos",
     "excerpt": "SiYuan é um app de anotações gratuito, de código aberto e baseado em blocos que guarda suas notas totalmente offline, com sincronização em nuvem paga opcional. Recursos e preços verificados para 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57496,7 +57496,7 @@
     "title": "مراجعة SiYuan: قاعدة معرفة قائمة على الكتل وتضع الخصوصية أولًا",
     "excerpt": "SiYuan تطبيق مجاني ومفتوح المصدر للتدوين القائم على الكتل، يخزّن ملاحظاتك محليًا بالكامل مع مزامنة سحابية مدفوعة اختيارية. ميزات وأسعار موثقة لعام 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -57505,7 +57505,7 @@
     "title": "SiYuan 리뷰: 프라이버시 우선 블록 기반 지식 베이스",
     "excerpt": "SiYuan은 노트를 완전히 로컬에 저장하는 무료 오픈소스 블록 기반 노트 앱이며, 클라우드 동기화는 선택적 유료입니다. 2026년 기준 검증된 기능과 가격.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-09-18",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/siyuan-review",
     "cluster": "power-local-llm"
   },
@@ -61564,7 +61564,7 @@
     "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
     "excerpt": "mlx-serve is a free, open-source Zig inference server for Apple Silicon with OpenAI/Anthropic/Ollama-compatible APIs. Verified install steps and license for 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61573,7 +61573,7 @@
     "title": "mlx-serve Review: Nativer Zig-Inferenzserver für Apple Silicon",
     "excerpt": "mlx-serve ist ein kostenloser, quelloffener Zig-Inferenzserver für Apple Silicon mit OpenAI-/Anthropic-/Ollama-kompatiblen APIs. Geprüfte Installationsschritte und Lizenz für 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61582,7 +61582,7 @@
     "title": "mlx-serve Review: serveur d'inférence natif en Zig pour Apple Silicon",
     "excerpt": "mlx-serve est un serveur d'inférence Zig gratuit et open source pour Apple Silicon avec des API compatibles OpenAI/Anthropic/Ollama. Étapes d'installation et licence vérifiées pour 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61591,7 +61591,7 @@
     "title": "mlx-serve レビュー: Apple Silicon向けネイティブZig推論サーバー",
     "excerpt": "mlx-serveは、OpenAI/Anthropic/Ollama互換APIを備えたApple Silicon向けの無料オープンソースZig推論サーバーです。2026年版の検証済みインストール手順とライセンス情報。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61600,7 +61600,7 @@
     "title": "mlx-serve 评测：面向 Apple Silicon 的原生 Zig 推理服务器",
     "excerpt": "mlx-serve 是一款面向 Apple Silicon 的免费开源 Zig 推理服务器，提供 OpenAI/Anthropic/Ollama 兼容 API。2026 年版经核实的安装步骤与许可证信息。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61609,7 +61609,7 @@
     "title": "mlx-serve Review: servidor de inferencia nativo en Zig para Apple Silicon",
     "excerpt": "mlx-serve es un servidor de inferencia Zig gratuito y de código abierto para Apple Silicon con APIs compatibles con OpenAI/Anthropic/Ollama. Pasos de instalación y licencia verificados para 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61618,7 +61618,7 @@
     "title": "mlx-serve Review: servidor de inferência nativo em Zig para Apple Silicon",
     "excerpt": "O mlx-serve é um servidor de inferência Zig gratuito e de código aberto para Apple Silicon com APIs compatíveis com OpenAI/Anthropic/Ollama. Passos de instalação e licença verificados para 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61627,7 +61627,7 @@
     "title": "مراجعة mlx-serve: خادم استدلال أصلي بلغة Zig لمعالجات Apple Silicon",
     "excerpt": "mlx-serve خادم استدلال مجاني ومفتوح المصدر بلغة Zig لمعالجات Apple Silicon مع واجهات برمجة متوافقة مع OpenAI/Anthropic/Ollama. خطوات تثبيت وترخيص موثّقة لعام 2026.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
@@ -61636,7 +61636,7 @@
     "title": "mlx-serve 리뷰: Apple Silicon용 네이티브 Zig 추론 서버",
     "excerpt": "mlx-serve는 OpenAI/Anthropic/Ollama 호환 API를 갖춘 Apple Silicon용 무료 오픈소스 Zig 추론 서버입니다. 2026년 기준 검증된 설치 절차와 라이선스 정보.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/mlx-serve-review",
     "cluster": "power-local-llm"
   },
