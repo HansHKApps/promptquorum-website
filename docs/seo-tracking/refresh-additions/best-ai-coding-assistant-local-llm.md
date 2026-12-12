@@ -719,3 +719,189 @@
 - 예. 대부분의 편집기는 여러 확장을 설치할 수 있으며, 예를 들어 VS Code에서 Cline과 Tabnine을 함께 쓸 수 있습니다. 제안이 충돌하지 않도록 인라인 완성 공급자는 한 번에 하나만 사용하십시오.
 - Cline과 로컬 Ollama 모델은 모델을 내려받은 뒤 오프라인으로 작동하며, 유지보수가 끝난 Continue.dev도 마찬가지입니다. 로컬 LLM을 쓰는 Cursor는 초기 설정이 필요합니다. 클라우드 우선 도구는 연결이 필요합니다.
 - Cline(무료) 또는 Cursor(월 $8부터)를 설치하십시오. 둘 다 로컬 LLM을 지원합니다. Cline은 비용이 없지만 에이전트로 작동하며, Cursor는 인라인 자동 완성이 더 좋지만 구독이 필요합니다.
+
+## 2026-12-12 (vs HEAD)
+- Cursor is a VS Code fork with AI coding built in. With plans from $8/month, it offers the most polished autocomplete experience. Cursor\'s cloud models are exceptional, and the IDE feels snappy and responsive. Setup is intuitive—less configuration friction than competitors.\n\nFor local LLM support,
+- **Sourcegraph ended Cody Free and Cody Pro on July 23, 2025; Cody is now sold as an enterprise product only, so individual-developer pricing quoted in this section no longer applies.**\n\nSourcegraph Cody is a VS Code and JetBrains extension ($59/user/month) focused on team collaboration. Cody uses 
+- Tabnine is an autocomplete-focused tool ($39/month Pro) trained only on permissively-licensed open-source code. This is important for regulated industries—Tabnine cannot generate code based on restrictive licenses (GPL, AGPL) or proprietary code. Tabnine is SOC 2 Type 2 certified.\n\nFor organizatio
+- Devin Desktop (formerly Windsurf): The Rising Challenger
+- **Windsurf is now sold as Devin Desktop; windsurf.com redirects to devin.ai/desktop.** It offers a free tier and a $20/month Pro plan according to the [Devin pricing announcement](https://devin.ai/blog/windsurf-pricing-plans). Its product page lists Ollama and LM Studio for running local models. The
+- Now branded Devin Desktop
+- Ollama and LM Studio listed for local models
+- Local integration not tested by PromptQuorum
+- Local LLM integration depth chart (setup ease vs feature completeness) from the original comparison. Continue.dev is now read-only; Cline is the maintained reference.
+- Not all "local LLM support" is equal. This comparison states what each vendor\'s documentation says and marks what PromptQuorum has not tested.\n\n**Cline: documented local-model setup**\nThe [Cline documentation](https://docs.cline.bot/provider-config/ollama) describes running Cline with local mode
+- Cline: local models documented for Ollama and LM Studio, actively maintained
+- Continue.dev: local-first design, frozen at the final release
+- Cursor: custom OpenAI-compatible endpoint, some features may prefer cloud
+- Cody: enterprise product, Ollama support not re-tested
+- Tabnine: self-hosted is enterprise-only, standard plan not tested
+- Devin Desktop: Ollama and LM Studio listed, not tested
+- Data flow comparison: local-model setups such as Cline or Continue.dev (inference stays on machine), Cursor hybrid (queries to Cursor), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). GDP
+- **Continue.dev (cloud models mode, while it was maintained).** Only what you explicitly send in chat/completion; telemetry was optional and disclosed. The project is now read-only, so it receives no privacy or security fixes.
+- **Continue.dev (local models mode).** Inference stays on your machine, but the read-only project receives no security updates. PromptQuorum has not audited the network behavior of Cline, the maintained alternative.
+- Local LLM coding assistants aren\'t always the right answer. Here\'s when to use cloud instead:\n\n**You don\'t have GPU hardware.** Local LLMs need minimum 8GB VRAM (or 16GB unified memory on Mac). If you\'re on a basic laptop with 8GB RAM and no dedicated GPU, cloud tools are your only option.\n\n
+- Yes, via custom OpenAI API endpoint configuration. Point Cursor to your Ollama URL, and completions route locally. Some Cursor features (like Composer) may prefer cloud models.
+- Continue.dev shipped a JetBrains plugin before it became read-only; it still installs but receives no fixes. Cline\'s README lists a VS Code extension, a CLI and a desktop app, so check the Cline documentation for JetBrains support.
+- Windsurf is now sold as Devin Desktop (free tier, Pro $20/month); Cursor starts at $8/month. Both list local model options in their vendor documentation. PromptQuorum has not compared them on local models.
+- Cursor es un fork de VS Code con IA de codificación integrada. Con desde $8/mes para el nivel Pro, ofrece la experiencia de autocompletado más refinada. Los modelos en la nube de Cursor son excepcionales, y el IDE se siente ágil y responsivo. La configuración es intuitiva—menos fricción que los comp
+- **Sourcegraph terminó Cody Free y Cody Pro el 23 de julio de 2025; Cody ahora solo se vende como producto empresarial, por lo que los precios para desarrolladores individuales citados en esta sección ya no se aplican.**\n\nSourcegraph Cody es una extensión para VS Code y JetBrains ($59/usuario/mes) 
+- Tabnine es una herramienta centrada en el autocompletado ($39/mes Pro) entrenada únicamente con código open source bajo licencias permisivas. Esto es importante para industrias reguladas—Tabnine no puede generar código basado en licencias restrictivas (GPL, AGPL) o código propietario. Tabnine cuenta
+- Devin Desktop (antes Windsurf): el aspirante en ascenso
+- **Windsurf ahora se vende como Devin Desktop; windsurf.com redirige a devin.ai/desktop.** Ofrece un nivel gratuito y un plan Pro de $20/mes según el [anuncio de precios de Devin](https://devin.ai/blog/windsurf-pricing-plans). Su página de producto menciona Ollama y LM Studio para ejecutar modelos lo
+- Ahora con la marca Devin Desktop
+- Ollama y LM Studio listados para modelos locales
+- Integración local no probada por PromptQuorum
+- Gráfico de profundidad de integración de LLM local (facilidad de configuración frente a completitud de funciones) de la comparación original. Continue.dev ahora es de solo lectura; Cline es la referencia que se mantiene.
+- No todo el "soporte de LLM local" es igual. Esta comparación indica lo que dice la documentación de cada proveedor y señala lo que PromptQuorum no ha probado.\n\n**Cline: configuración de modelos locales documentada**\nLa [documentación de Cline](https://docs.cline.bot/provider-config/ollama) descri
+- Cline: modelos locales documentados para Ollama y LM Studio, mantenido activamente
+- Continue.dev: diseño local-first, congelado en la versión final
+- Cursor: endpoint personalizado compatible con OpenAI, algunas funciones pueden preferir la nube
+- Cody: producto para empresas, soporte de Ollama sin volver a probar
+- Tabnine: self-hosted solo para empresas, plan estándar sin probar
+- Devin Desktop: Ollama y LM Studio listados, sin probar
+- Comparación del flujo de datos: configuraciones con modelos locales como Cline o Continue.dev (la inferencia permanece en la máquina), Cursor híbrido (consultas a Cursor), Sourcegraph Cody nube (contexto de código a Sourcegraph), Tabnine self-hosted (tu infraestructura), GitHub Copilot (código a Mic
+- **Continue.dev (modo modelos en la nube, mientras se mantuvo).** Solo lo que envías explícitamente en el chat/completado; la telemetría era opcional y estaba divulgada. El proyecto ahora es de solo lectura, así que no recibe correcciones de privacidad ni de seguridad.
+- **Continue.dev (modo modelos locales).** La inferencia permanece en tu máquina, pero el proyecto de solo lectura no recibe actualizaciones de seguridad. PromptQuorum no ha auditado el comportamiento de red de Cline, la alternativa que se mantiene.
+- Los asistentes de codificación con LLM local no siempre son la respuesta correcta. Estos son los casos en que deberías usar la nube:\n\n**No tienes hardware GPU.** Los LLMs locales necesitan un mínimo de 8 GB de VRAM (o 16 GB de memoria unificada en Mac). Si tienes un portátil básico con 8 GB de RAM
+- Sí, mediante configuración de endpoint de API OpenAI personalizado. Apunta Cursor a tu URL de Ollama y los completados se dirigen en local. Algunas funciones de Cursor (como Composer) pueden preferir modelos en la nube.
+- Continue.dev publicó un plugin para JetBrains antes de pasar a solo lectura; todavía se instala, pero no recibe correcciones. El README de Cline menciona una extensión de VS Code, una CLI y una aplicación de escritorio, así que consulta la documentación de Cline sobre el soporte de JetBrains.
+- Windsurf se vende ahora como Devin Desktop (nivel gratuito, Pro 20 $/mes); Cursor empieza en 8 $/mes. Ambos mencionan opciones de modelos locales en su documentación. PromptQuorum no los ha comparado con modelos locales.
+- Compara 5 asistentes de código IA con soporte LLM local nativo: Ollama, LM Studio, privacidad, precios. Cursor vs Cline vs Cody: comparativa.
+- Cursor فرع من VS Code بذكاء برمجة مدمج. بسعر من 8 دولارات/شهر للطبقة المحترفة، يقدّم أرقى تجربة إكمال تلقائي. النماذج السحابية في Cursor استثنائية، ويبدو IDE سريعًا ومتجاوبًا. الإعداد بديهي — احتكاك أقل من المنافسين.\n\nلدعم LLM المحلي، يستخدم Cursor تهيئة "واجهة OpenAI مخصصة". توجّه Cursor إلى واجه
+- **أنهت Sourcegraph خطتي Cody Free وCody Pro في 23 يوليو 2025؛ يُباع Cody الآن كمنتج للمؤسسات فقط، لذا لم تعد أسعار المطورين الأفراد المذكورة في هذا القسم سارية.**\n\nSourcegraph Cody إضافة لـ VS Code وJetBrains (59 دولارات/مستخدم/شهر) موجَّهة نحو تعاون الفرق. يستخدم Cody سياق المستودع الكامل لفهم مش
+- Tabnine أداة محورها الإكمال التلقائي (39 دولارًا/شهر Pro) مُدرَّبة فقط على كود مفتوح المصدر بتراخيص متساهلة. هذا مهم للصناعات المنظَّمة — لا يستطيع Tabnine توليد كود مبني على تراخيص مقيِّدة (GPL، AGPL) أو كود مملوك. ويملك Tabnine شهادة SOC 2 Type 2.\n\nللمؤسسات ذات متطلبات الملكية الفكرية والترخيص ا
+- Devin Desktop (سابقًا Windsurf): المنافس الصاعد
+- **يُباع Windsurf الآن باسم Devin Desktop؛ ويعيد windsurf.com التوجيه إلى devin.ai/desktop.** وفق [إعلان أسعار Devin](https://devin.ai/blog/windsurf-pricing-plans) توجد طبقة مجانية وخطة Pro بسعر 20 دولارًا/شهر. وتذكر صفحة المنتج كلًّا من Ollama وLM Studio لتشغيل النماذج المحلية. المنتج مغلق المصدر وق
+- يحمل الآن اسم Devin Desktop
+- Ollama وLM Studio مذكوران للنماذج المحلية
+- لم تختبر PromptQuorum التكامل المحلي
+- مخطط عمق تكامل LLM المحلي (سهولة الإعداد مقابل اكتمال الميزات) من المقارنة الأصلية. أصبح Continue.dev للقراءة فقط؛ أما Cline فهو المرجع الذي يُصان.
+- ليس كل "دعم LLM محلي" متساويًا. تذكر هذه المقارنة ما تقوله وثائق كل مورّد، وتحدد ما لم تختبره PromptQuorum.\n\n**Cline: إعداد موثَّق للنماذج المحلية**\nتصف [وثائق Cline](https://docs.cline.bot/provider-config/ollama) تشغيل Cline مع نماذج محلية عبر Ollama أو LM Studio، وتوصي بإبقاء المهام مركّزة لأن 
+- Cline: نماذج محلية موثَّقة لـ Ollama وLM Studio، ويُصان بنشاط
+- Continue.dev: تصميم يضع المحلي أولًا، متجمّد عند الإصدار الأخير
+- Cursor: نقطة مخصصة متوافقة مع OpenAI، وبعض الميزات تفضّل السحابة
+- Cody: منتج للمؤسسات، دعم Ollama لم يُعَد اختباره
+- Tabnine: الاستضافة الذاتية للمؤسسات فقط، والخطة القياسية لم تُختبر
+- Devin Desktop: Ollama وLM Studio مذكوران، دون اختبار
+- مقارنة تدفق البيانات: إعدادات النماذج المحلية مثل Cline أو Continue.dev (يبقى الاستدلال على الجهاز)، Cursor هجين (استعلامات إلى Cursor)، Sourcegraph Cody سحابي (سياق الكود إلى Sourcegraph)، Tabnine استضافة ذاتية (بنيتك التحتية)، GitHub Copilot (كود إلى Microsoft)، Windsurf هجين (اختياري). يتطلب امتث
+- **Continue.dev (وضع النماذج السحابية، حين كان يُصان).** فقط ما ترسله صراحةً في الدردشة/الإكمال؛ وكان القياس عن بُعد اختياريًا ومُفصَحًا عنه. المشروع الآن للقراءة فقط، فلا يتلقى إصلاحات للخصوصية أو الأمان.
+- **Continue.dev (وضع النماذج المحلية).** يبقى الاستدلال على جهازك، لكن المشروع للقراءة فقط ولا يتلقى تحديثات أمنية. لم تدقّق PromptQuorum سلوك الشبكة في Cline، البديل الذي يُصان.
+- مساعدو البرمجة بـ LLM المحلي ليسوا دائمًا الإجابة الصحيحة. إليك الحالات التي ينبغي أن تستخدم فيها السحابة:\n\n**لا تملك عتاد GPU.** تحتاج نماذج LLM المحلية حدًا أدنى 8 GB من VRAM (أو 16 GB من الذاكرة الموحدة على Mac). إن كان لديك لابتوب أساسي بـ 8 GB من RAM دون GPU مخصص، فإن الأدوات السحابية خيارك ا
+- نعم، عبر تهيئة واجهة OpenAI مخصصة. وجّه Cursor إلى عنوان Ollama لديك فتُوجَّه الإكمالات محليًا. بعض ميزات Cursor (مثل Composer) قد تفضّل النماذج السحابية.
+- أصدر Continue.dev إضافة لـ JetBrains قبل أن يصبح للقراءة فقط؛ ولا يزال يُثبَّت لكنه لا يتلقى إصلاحات. يذكر README الخاص بـ Cline إضافة VS Code وواجهة CLI وتطبيق سطح مكتب، فراجع وثائق Cline بشأن دعم JetBrains.
+- يُباع Windsurf الآن باسم Devin Desktop (طبقة مجانية وPro بـ 20 دولارًا/شهر)، ويبدأ Cursor من 8 دولارات/شهر. كلاهما يذكر خيارات النماذج المحلية في وثائقه. لم تقارن PromptQuorum بينهما على النماذج المحلية.
+- Cursor é um fork do VS Code com IA de codificação integrada. Com planos a partir de US$ 8/mês, oferece a experiência de autocompletar mais refinada. Os modelos em nuvem do Cursor são excepcionais, e o IDE é rápido e responsivo. A configuração é intuitiva -- menos atrito do que os concorrentes.\n\nPa
+- Tabnine é uma ferramenta focada em autocompletar (US$ 39/mês Pro) treinada apenas com código open source sob licenças permissivas. Isso é importante para setores regulados -- o Tabnine não pode gerar código baseado em licenças restritivas (GPL, AGPL) ou código proprietário. O Tabnine é certificado S
+- Devin Desktop (antigo Windsurf): o desafiante em ascensão
+- **O Windsurf agora é vendido como Devin Desktop; windsurf.com redireciona para devin.ai/desktop.** Segundo o [anúncio de preços da Devin](https://devin.ai/blog/windsurf-pricing-plans), há um tier gratuito e um plano Pro por US$ 20/mês. A página do produto cita Ollama e LM Studio para executar modelo
+- Agora com a marca Devin Desktop
+- Ollama e LM Studio citados para modelos locais
+- Integração local não testada pela PromptQuorum
+- Nem todo "suporte a LLM local" é igual. Esta comparação informa o que a documentação de cada fornecedor diz e indica o que a PromptQuorum não testou.\n\n**Cline: configuração de modelos locais documentada.** A [documentação do Cline](https://docs.cline.bot/provider-config/ollama) descreve o uso com 
+- Cline: modelos locais documentados para Ollama e LM Studio, mantido ativamente
+- Continue.dev: design local-first, congelado na versão final
+- Cursor: endpoint personalizado compatível com OpenAI, alguns recursos preferem a nuvem
+- Cody: produto empresarial, suporte ao Ollama não testado novamente
+- Tabnine: self-hosted somente enterprise, plano padrão não testado
+- Devin Desktop: Ollama e LM Studio listados, não testado
+- **Continue.dev (modelos locais).** A inferência fica na sua máquina, mas o projeto somente leitura não recebe atualizações de segurança. A PromptQuorum não auditou o comportamento de rede do Cline, a alternativa mantida.
+- **Continue.dev (modelos em nuvem, enquanto foi mantido).** Apenas o que você envia explicitamente em chat/completude; a telemetria era opcional e divulgada. O projeto agora está somente leitura e não recebe correções de privacidade nem de segurança.
+- Assistentes de codificação com LLM local nem sempre são a resposta certa. Use a nuvem em vez disso quando:\n\n**Você não tem hardware com GPU.** LLMs locais precisam de no mínimo 8 GB de VRAM (ou 16 GB de memória unificada no Mac). Em um laptop básico sem GPU dedicada, ferramentas em nuvem são sua ú
+- Cursor ist ein VS Code Fork mit integrierter KI-Codierung. Mit ab 8 $/Monat für Pro ist es das polierte Autocomplete-Erlebnis. Cursors Cloud-Modelle sind außergewöhnlich, und die IDE fühlt sich flüssig und reaktiv an. Setup ist intuitiv—weniger Config-Reibung als Konkurrenten.\n\nFür lokale LLM-Unte
+- **Sourcegraph hat Cody Free und Cody Pro am 23. Juli 2025 beendet; Cody wird jetzt nur noch als Enterprise-Produkt verkauft, daher gelten die hier genannten Preise für Einzelentwickler nicht mehr.**\n\nSourcegraph Cody ist eine VS Code und JetBrains Erweiterung (€59/Benutzer/Monat) fokussiert auf Te
+- Tabnine ist ein Autocomplete-fokussiertes Tool (€39/Monat Pro) trainiert nur auf permissiv lizenzierten Open-Source-Code. Das ist wichtig für regulierte Branchen—Tabnine kann keinen Code basierend auf restriktiven Lizenzen (GPL, AGPL) oder proprietärem Code generieren. Tabnine ist SOC 2 Type 2 zerti
+- Devin Desktop (früher Windsurf): Der aufstrebende Herausforderer
+- **Windsurf wird jetzt als Devin Desktop verkauft; windsurf.com leitet auf devin.ai/desktop weiter.** Laut der [Preisankündigung von Devin](https://devin.ai/blog/windsurf-pricing-plans) gibt es ein kostenloses Tier und einen Pro-Plan für 20 $/Monat. Die Produktseite nennt Ollama und LM Studio zum Aus
+- Kostenloses Tier + 20 $/Monat Pro
+- Jetzt unter dem Namen Devin Desktop
+- Ollama und LM Studio für lokale Modelle genannt
+- Lokale Integration von PromptQuorum nicht getestet
+- Diagramm zur Tiefe der lokalen LLM-Integration (Einrichtungsaufwand gegenüber Funktionsumfang) aus dem ursprünglichen Vergleich. Continue.dev ist jetzt schreibgeschützt; Cline ist die gepflegte Referenz.
+- Nicht jede „Unterstützung für lokale LLMs“ ist gleich. Dieser Vergleich nennt, was die Dokumentation des jeweiligen Anbieters sagt, und kennzeichnet, was PromptQuorum nicht getestet hat.\n\n**Cline: dokumentierte Einrichtung mit lokalen Modellen**\nDie [Cline-Dokumentation](https://docs.cline.bot/pr
+- Cline: lokale Modelle für Ollama und LM Studio dokumentiert, aktiv gepflegt
+- Continue.dev: Local-First-Design, eingefroren beim finalen Release
+- Cursor: eigener OpenAI-kompatibler Endpoint, manche Funktionen bevorzugen die Cloud
+- Cody: Enterprise-Produkt, Ollama-Unterstützung nicht erneut getestet
+- Tabnine: Self-Hosted nur für Enterprise, Standard-Plan nicht getestet
+- Devin Desktop: Ollama und LM Studio genannt, nicht getestet
+- Datenfluss-Vergleich: Setups mit lokalen Modellen wie Cline oder Continue.dev (Inferenz bleibt auf der Maschine), Cursor Hybrid (Anfragen zu Cursor), Sourcegraph Cody Cloud (Code-Kontext zu Sourcegraph), Tabnine Self-Hosted (Ihre Infrastruktur), GitHub Copilot (Code zu Microsoft), Windsurf Hybrid (o
+- **Continue.dev (Cloud-Modelle-Modus, solange es gepflegt wurde).** Nur das, was Sie explizit in Chat/Completion senden; Telemetrie war optional und offengelegt. Das Projekt ist jetzt schreibgeschützt und erhält daher keine Datenschutz- oder Sicherheitskorrekturen.
+- **Continue.dev (Lokale-Modelle-Modus).** Die Inferenz bleibt auf Ihrer Maschine, aber das schreibgeschützte Projekt erhält keine Sicherheitsupdates. PromptQuorum hat das Netzwerkverhalten von Cline, der gepflegten Alternative, nicht geprüft.
+- Lokale LLM-Coding-Assistants sind nicht immer die richtige Antwort. Hier\'s, wann Cloud verwenden:\n\n**Sie haben keine GPU-Hardware.** Lokale LLMs benötigen Minimum 8GB VRAM (oder 16GB unified memory auf Mac). Wenn Sie auf einem Basic-Laptop mit 8GB RAM und keine dedizierte GPU sind, Cloud-Tools si
+- Ja, über Custom OpenAI API Endpoint-Konfiguration. Verweisen Sie Cursor auf Ihre Ollama URL und Completions werden lokal geroutet. Einige Cursor-Funktionen (wie Composer) können Cloud-Modelle bevorzugen.
+- Continue.dev lieferte ein JetBrains-Plugin aus, bevor es schreibgeschützt wurde; es lässt sich weiterhin installieren, erhält aber keine Korrekturen. Die README von Cline nennt eine VS-Code-Erweiterung, eine CLI und eine Desktop-App; prüfen Sie daher die Cline-Dokumentation zur JetBrains-Unterstützu
+- Windsurf wird jetzt als Devin Desktop verkauft (kostenlose Stufe, Pro 20 $/Monat); Cursor beginnt bei 8 $/Monat. Beide nennen lokale Modelle in ihrer Dokumentation. PromptQuorum hat sie nicht mit lokalen Modellen verglichen.
+- Cursor est un fork VS Code avec IA de codage intégrée. À dès 8 $/mois pour le tier Pro, il offre l\'expérience d\'autocomplétion la plus polie. Les modèles cloud de Cursor sont exceptionnels, et l\'IDE se sent fluide et réactif. La configuration est intuitive—moins de friction de configuration que l
+- **Sourcegraph a mis fin à Cody Free et Cody Pro le 23 juillet 2025 ; Cody n’est plus vendu que comme produit entreprise, les tarifs développeur individuel cités dans cette section ne s’appliquent donc plus.**\n\nSourcegraph Cody est une extension VS Code et JetBrains (59 €/utilisateur/mois) axée sur
+- Tabnine est un outil axé sur l\'autocomplétion (39 €/mois Pro) entraîné uniquement sur du code open source avec licence permissive. C\'est important pour les industries réglementées—Tabnine ne peut pas générer de code basé sur des licences restrictives (GPL, AGPL) ou du code propriétaire. Tabnine es
+- Devin Desktop (ex-Windsurf) : le challenger montant
+- **Windsurf est désormais vendu sous le nom Devin Desktop ; windsurf.com redirige vers devin.ai/desktop.** D\'après [l\'annonce tarifaire de Devin](https://devin.ai/blog/windsurf-pricing-plans), il propose une offre gratuite et un plan Pro à 20 $/mois. Sa page produit cite Ollama et LM Studio pour ex
+- Offre gratuite + 20 $/mois Pro
+- Désormais sous la marque Devin Desktop
+- Ollama et LM Studio cités pour les modèles locaux
+- Intégration locale non testée par PromptQuorum
+- Graphique de profondeur d\'intégration des LLM locaux (facilité de configuration par rapport à la complétude des fonctions) issu du comparatif d\'origine. Continue.dev est désormais en lecture seule ; Cline est la référence maintenue.
+- Tous les « supports de LLM local » ne se valent pas. Ce comparatif indique ce que dit la documentation de chaque éditeur et signale ce que PromptQuorum n\'a pas testé.\n\n**Cline : configuration de modèles locaux documentée**\nLa [documentation de Cline](https://docs.cline.bot/provider-config/ollama
+- Cline : modèles locaux documentés pour Ollama et LM Studio, activement maintenu
+- Continue.dev : conception local-first, figée à la dernière version
+- Cursor : point de terminaison personnalisé compatible OpenAI, certaines fonctions préfèrent le cloud
+- Cody : produit entreprise, support Ollama non retesté
+- Tabnine : auto-hébergé réservé aux entreprises, plan standard non testé
+- Devin Desktop : Ollama et LM Studio mentionnés, non testé
+- Comparaison du flux de données: configurations à modèle local comme Cline ou Continue.dev (l\'inférence reste sur la machine), Cursor hybrid (demandes à Cursor), Sourcegraph Cody cloud (contexte de code à Sourcegraph), Tabnine Self-Hosted (votre infrastructure), GitHub Copilot (code à Microsoft), Wi
+- **Continue.dev (mode modèles cloud, tant qu\'il était maintenu).** Uniquement ce que vous envoyez explicitement dans le chat/complétion ; la télémétrie était optionnelle et divulguée. Le projet est désormais en lecture seule et ne reçoit donc aucun correctif de confidentialité ni de sécurité.
+- **Continue.dev (mode modèles locaux).** L\'inférence reste sur votre machine, mais le projet en lecture seule ne reçoit aucune mise à jour de sécurité. PromptQuorum n\'a pas audité le comportement réseau de Cline, l\'alternative maintenue.
+- Les assistants de codage LLM local ne sont pas toujours la bonne réponse. Voici quand utiliser cloud à la place:\n\n**Vous n\'avez pas de matériel GPU.** Les LLMs locaux ont besoin minimum 8GB VRAM (ou 16GB unified memory sur Mac). Si vous êtes sur un laptop de base avec 8GB RAM et pas de GPU dédié,
+- Oui, via la configuration d\'endpoint API OpenAI personnalisée. Pointez Cursor vers votre URL Ollama et les complétions s\'acheminent localement. Certaines fonctionnalités Cursor (comme Composer) peuvent préférer les modèles cloud.
+- Continue.dev a publié un plugin JetBrains avant de passer en lecture seule ; il s\'installe toujours, mais ne reçoit aucun correctif. Le README de Cline cite une extension VS Code, une CLI et une application de bureau : consultez la documentation de Cline pour le support de JetBrains.
+- CursorはAIコーディング内蔵VS Code フォーク。月額$8からで最高のオートコンプリート体験提供。Cursorのクラウドモデルは例外的。IDE は敏捷で反応的。セットアップは直感的—競合より設定摩擦少ない。\n\nローカルLLM対応はカスタムOpenAI API設定使用。OllamaエンドポイントをOpenAI互換APIとして指し示し、補完がローカルにルート。機能しますが、エンドポイントを手動で設定する必要があります。いくつかのCursor機能（Composer等）はクラウドモデル優先。
+- Tabnineはオートコンプリート焦点ツール（$39/ユーザー/月）で許容ライセンスのオープンソースコードのみで訓練。規制業界に重要—Tabnineは制限的ライセンス（GPL、AGPL）または独自コードに基づくコード生成できない。Tabnine SOC 2 Type 2認証。\n\n厳密なIP＆ライセンス要件を持つ組織向け、Tabnineはエンタープライズ回答。セルフホスティング展開は利用可能（エンタープライズのみ、大規模インフラ必須）。PromptQuorumは標準プランでのローカルLLM利用を検証していません。
+- Devin Desktop（旧Windsurf）：台頭する競合
+- **Windsurfは現在Devin Desktopとして販売され、windsurf.comはdevin.ai/desktopへリダイレクトされます。** [Devinの料金案内](https://devin.ai/blog/windsurf-pricing-plans)によれば、無料ティアと月額$20のProプランがあります。製品ページはローカルモデル用にOllamaとLM Studioを挙げています。クローズドソースで名称も変わったため、現在のローカルモデルの詳細は公式ドキュメントで確認してください。\n\n### 仕様\n- **価格：** 無料または$20/月 Pro\n- **無料テ
+- ローカルモデル用にOllamaとLM Studioの記載
+- すべての「ローカルLLM対応」が同じではありません。この比較は各ベンダーのドキュメントに書かれている内容のみを扱い、PromptQuorumが検証していない部分はそう明記します。\n\n**Cline：ローカルモデルの設定が文書化されている** [Clineのドキュメント](https://docs.cline.bot/provider-config/ollama)は、OllamaまたはLM StudioでローカルモデルとClineを使う方法を説明し、ローカルモデルではコンテキストが小さいほど速いため、タスクを絞るよう推奨しています。Clineはこの比較で保守されている基準ツールです。Prom
+- Cline：OllamaとLM Studio向けのローカルモデルが文書化され、活発に保守
+- Continue.dev：ローカルファースト設計、最終リリースで固定
+- Cursor：OpenAI互換カスタムエンドポイント、一部機能はクラウド優先
+- Cody：エンタープライズ製品、Ollama対応は再検証せず
+- Tabnine：セルフホストはエンタープライズ専用、標準プランは未検証
+- Devin Desktop：OllamaとLM Studioの記載あり、未検証
+- \'**Continue.dev（ローカルモード、保守されていた当時）。** 推論は端末上で完結。ただしプロジェクトは読み取り専用で、セキュリティ修正は提供されません。\'
+- \'**Continue.dev（クラウドモード、保守されていた当時）。** チャット/補完で明示的に送信したもののみ。テレメトリはオプション。現在は読み取り専用で、プライバシーやセキュリティの修正は提供されません。PromptQuorumは保守されている代替のClineのネットワーク動作を監査していません。\'
+- Continue.devは読み取り専用になる前にJetBrainsプラグインを提供しており、今もインストールできますが修正は提供されません。ClineのREADMEはVS Code拡張、CLI、デスクトップアプリを挙げているため、JetBrains対応はClineのドキュメントで確認してください。
+- Cursor是VS Code分支，每月 $8 起。提供最精致的自动完成。\n\n本地LLM通过自定义OpenAI API端点。可工作，但需要手动配置端点。某些功能更喜欢云。
+- Devin Desktop（原Windsurf）：新兴替代
+- **Windsurf现以Devin Desktop之名销售，windsurf.com重定向到devin.ai/desktop。** 根据[Devin定价说明](https://devin.ai/blog/windsurf-pricing-plans)，有免费层和每月$20的Pro计划。产品页面为本地模型列出了Ollama和LM Studio。该产品为闭源且已更名，请查阅官方文档了解当前本地模型细节。\n\n### 规格\n- **价格：** 免费或$20/月 Pro\n- **免费层：** 有\n- **本地LLM集成：** 产品页面提到Ollama和LM Studio\n- **开源：** 
+- 并非所有“本地LLM支持”都相同。本比较只陈述各厂商文档所写的内容，PromptQuorum未测试的部分会如实注明。\n\n**Cline：有文档说明的本地模型设置** [Cline文档](https://docs.cline.bot/provider-config/ollama)介绍了通过Ollama或LM Studio配合本地模型使用Cline，并建议保持任务聚焦，因为本地模型上较小的上下文更快。Cline是本比较中持续维护的参考工具。PromptQuorum未用本指南中的模型测试Cline。\n\n**Continue.dev：维护期间的本地优先设计** Continue.dev围绕本地
+- Cline：有Ollama和LM Studio本地模型文档，持续维护
+- Continue.dev：本地优先设计，停留在最终版本
+- Cursor：兼容OpenAI的自定义端点，部分功能偏向云端
+- Devin Desktop：提到Ollama和LM Studio，未测试
+- \'**Continue.dev本地（维护期间）** — 推理留在本机；但项目现为只读，不再提供安全修复\'
+- \'**Continue.dev云（维护期间）** — 仅显式发送的内容；项目现为只读，不再提供隐私或安全修复。PromptQuorum未审计持续维护的替代品Cline的网络行为\'
+- Continue.dev支持JetBrains吗？
+- Continue.dev在变为只读之前提供过JetBrains插件，目前仍可安装，但不再获得修复。Cline的README列出VS Code扩展、CLI和桌面应用，JetBrains支持请查阅Cline文档。
+- Cursor는 AI 코딩이 내장된 VS Code 포크입니다. 월 $8부터의 요금제로 가장 세련된 자동 완성 경험을 제공합니다. Cursor의 클라우드 모델은 탁월하며, IDE가 빠르고 반응적입니다. 설정이 직관적이며 경쟁사보다 구성 마찰이 적습니다.\n\n로컬 LLM 지원의 경우 Cursor는 "커스텀 OpenAI API" 구성을 사용합니다. Cursor를 OpenAI 호환 API로 구성된 Ollama 엔드포인트로 지정하면 완성이 로컬 모델로 라우팅됩니다. 이것은 작동하지만 엔드포인트를 수동으로 구성해야 합니다. 일부 Cursor 
+- **Sourcegraph는 2025년 7월 23일 Cody Free와 Cody Pro를 종료했습니다. Cody는 이제 엔터프라이즈 제품으로만 판매되므로 이 섹션에 인용된 개인 개발자용 가격은 더 이상 적용되지 않습니다.**\n\nSourcegraph Cody는 팀 협업에 초점을 맞춘 VS Code 및 JetBrains 확장 기능($59/사용자/월)입니다. Cody는 코드베이스 전체 컨텍스트를 활용하여 프로젝트를 이해하며, 대규모 리팩터링 및 다중 파일 변경에 강력합니다. 팀을 위해 Cody는 관리자 컨트롤, 감사 로그, 컴플라이언스
+- Tabnine은 허용 라이선스 오픈소스 코드만으로 학습된 자동 완성 중심 도구($39/월 Pro)입니다. 규제 산업에 중요합니다. Tabnine은 제한적 라이선스(GPL, AGPL) 또는 독점 코드를 기반으로 코드를 생성할 수 없습니다. Tabnine은 SOC 2 Type 2 인증을 보유합니다.\n\n엄격한 IP 및 라이선스 요구사항을 가진 조직에게 Tabnine은 엔터프라이즈 답입니다. 셀프 호스팅 배포가 이용 가능하지만 엔터프라이즈 전용이며 상당한 인프라가 필요합니다. PromptQuorum은 표준 플랜에서의 로컬 LLM 사용을
+- Devin Desktop(구 Windsurf): 떠오르는 경쟁자
+- **Windsurf는 현재 Devin Desktop이라는 이름으로 판매되며, windsurf.com은 devin.ai/desktop으로 리디렉션됩니다.** [Devin 요금 안내](https://devin.ai/blog/windsurf-pricing-plans)에 따르면 무료 티어와 월 $20 Pro 플랜이 있습니다. 제품 페이지는 로컬 모델용으로 Ollama와 LM Studio를 모두 언급합니다. 비공개 소스이며 이름이 바뀌었으므로 현재 로컬 모델 세부 사항은 공식 문서를 확인하세요.\n\n### 사양\n- **가격:** 무료 또
+- 로컬 모델용으로 Ollama와 LM Studio 언급
+- PromptQuorum은 로컬 통합을 테스트하지 않음
+- 로컬 LLM 통합 깊이 비교(설정 용이성 대 기능 완전성). Continue.dev는 읽기 전용이 되었고, Cline이 유지보수되는 기준 도구입니다.
+- 모든 "로컬 LLM 지원"이 동일하지는 않습니다. 이 비교는 각 벤더 문서에 적힌 내용만 다루며, PromptQuorum이 테스트하지 않은 부분은 그렇게 밝힙니다.\n\n**Cline: 로컬 모델 설정이 문서화되어 있음**\n[Cline 문서](https://docs.cline.bot/provider-config/ollama)는 Ollama 또는 LM Studio로 로컬 모델과 Cline을 실행하는 방법을 설명하며, 로컬 모델에서는 컨텍스트가 작을수록 빠르므로 작업을 집중적으로 유지하도록 권장합니다. Cline은 이 비교에서 유지보
+- Cline: Ollama와 LM Studio용 로컬 모델이 문서화되어 있고 활발히 유지보수됨
+- Continue.dev: 로컬 우선 설계, 마지막 릴리스에 고정됨
+- Cursor: OpenAI 호환 커스텀 엔드포인트, 일부 기능은 클라우드 선호
+- Cody: 엔터프라이즈 제품, Ollama 지원은 재테스트하지 않음
+- Tabnine: 셀프 호스팅은 엔터프라이즈 전용, 표준 플랜은 미테스트
+- Devin Desktop: Ollama와 LM Studio 언급, 미테스트
+- 데이터 흐름 비교: Cline이나 Continue.dev 같은 로컬 모델 설정 (추론이 장치에 유지됨), Cursor 하이브리드 (Cursor로 쿼리), Sourcegraph Cody 클라우드 (코드 컨텍스트를 Sourcegraph로), Tabnine 셀프 호스팅 (자체 인프라), GitHub Copilot (코드를 Microsoft로), Windsurf 하이브리드 (선택적). GDPR/HIPAA 컴플라이언스는 로컬 또는 셀프 호스팅만 필요합니다.
+- **Continue.dev(클라우드 모델 모드, 유지보수되던 시절).** 채팅/완성에서 명시적으로 보낸 내용만 전송되며 텔레메트리는 선택 사항으로 공개되었습니다. 프로젝트는 현재 읽기 전용이므로 개인정보 보호나 보안 수정을 받지 않습니다.
+- **Continue.dev(로컬 모델 모드).** 추론은 사용자 기기에 머물지만 프로젝트가 읽기 전용이라 보안 업데이트를 받지 않습니다. PromptQuorum은 유지보수되는 대안인 Cline의 네트워크 동작을 감사하지 않았습니다.
+- 로컬 LLM 코딩 어시스턴트가 항상 올바른 답은 아닙니다. 클라우드를 사용해야 할 때:\n\n**GPU 하드웨어가 없는 경우.** 로컬 LLM은 최소 8GB VRAM(또는 Mac에서 16GB 통합 메모리)이 필요합니다. 전용 GPU 없이 8GB RAM의 기본 노트북을 사용하는 경우 클라우드 도구가 유일한 옵션입니다.\n\n**코드가 공개 또는 오픈소스인 경우.** FOSS 프로젝트에서는 프라이버시가 중요하지 않습니다. 무료 또는 저렴한 클라우드 도구(교육 프로그램을 통한 GitHub Copilot, Codeium 무료 티어)가 하드
+- 예, 커스텀 OpenAI API 엔드포인트 구성을 통해 가능합니다. Cursor를 Ollama URL로 지정하면 완성이 로컬로 라우팅됩니다. Composer 등 일부 Cursor 기능은 클라우드 모델을 선호할 수 있습니다.
+- Continue.dev는 JetBrains IDE에서 작동하나요?
+- Continue.dev는 읽기 전용이 되기 전에 JetBrains 플러그인을 배포했으며 여전히 설치할 수 있지만 수정을 받지 않습니다. Cline의 README는 VS Code 확장, CLI, 데스크톱 앱을 나열하므로 JetBrains 지원은 Cline 문서를 확인하세요.
+- Windsurf는 현재 Devin Desktop으로 판매되며(무료 티어, Pro $20/월), Cursor는 월 $8부터 시작합니다. 둘 다 공식 문서에 로컬 모델 옵션을 언급합니다. PromptQuorum은 로컬 모델로 둘을 비교하지 않았습니다.
