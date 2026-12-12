@@ -15,3 +15,593 @@
 - ما أحدث إصدار من nanobot؟
 - أحدث إصدار من nanobot على GitHub هو 0.5.0، نُشر في 7 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 프로젝트의 [Releases 페이지](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0)에 따르면 GitHub의 nanobot 최신 릴리스는 2026년 12월 7일에 공개된 0.5.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- nanobot v0.5.0 is a free, MIT-licensed self-hosted AI agent with MCP, memory, and chat channels like WhatsApp and Slack. What its docs cover and skip.
+- ${starsFor('en')('nanobot')} GitHub stars on a repository created in February 2026 — an unusually fast pace, with the caveat explained below
+- Connect a Local Model, WhatsApp, or Docker
+- local-model-whatsapp-docker
+- Security and Access Controls
+- ${starsFor('en')('nanobot')} GitHub stars on a repository created February 1, 2026 — an unusually fast growth curve covered in "What nanobot Is Not Good For" below
+- Do not confuse this project with nanobot-ai/nanobot (now obot-platform/nanobot), an unrelated, smaller "Build MCP Agents" project from the Obot team, created May 16, 2025. This review covers HKUDS/nanobot — check the GitHub organization name (HKUDS) before installing.
+- Scale, per the GitHub API: ${starsFor('en')('nanobot')} stars, about 8,800 forks (a fork ratio of roughly 17%), about 630 open issues and pull requests, more than 300 contributors; latest release v0.5.0 (December 7, 2026), with commits as recent as December 12, 2026
+- A search for "nanobot" on GitHub returns many other repositories with that name, including forks and copies. HKUDS/nanobot itself shows signs of largely organic activity (fork ratio, hundreds of open items, hundreds of contributors, recent commits), but this review has not independently audited its 
+- **The README covers installation, models, chat apps including WhatsApp, and deployment; the repository docs carry the details. Neither documents prompt-caching controls or model benchmarks.** This section checks the [GitHub README](https://github.com/HKUDS/nanobot), the docs folder in the same repos
+- **Architecture:** the README describes "a single lightweight Python gateway and a WebUI." The architecture page maps the flow: chat channels, CLI and WebUI send messages to a message bus, an agent loop handles session, workspace and context, and a runner calls the model and the tools.
+- **MCP support:** under Apps, the WebUI offers built-in MCP presets and lets you add stdio, HTTP or SSE servers; mention a server with `@` to use it. The v0.5.0 release notes add on-demand tool discovery from connected servers. No MCP-specific reliability results are published.
+- **Prompt caching:** the docs describe no `cache_control` setting and publish no cache-hit benchmarks. The configuration guide says "Cache hits still depend on the provider," and the WebUI context indicator shows estimated cache hits.
+- **Streaming:** the chat-app reference says Discord and Feishu replies stream by default (`streaming` defaults to `true` and can be switched off), and the configuration guide sets a model-stream idle timeout of 90 seconds (`NANOBOT_STREAM_IDLE_TIMEOUT_S`).
+- **Multimodal and files:** the WebUI accepts images, PDFs, Office documents and MP4/WebM/MOV videos (one video per message, up to 20 MiB); the docs say the agent cannot analyze video contents yet. Image generation can be enabled in Settings.
+- **Chat channels:** the README names Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, Email, Mattermost and Linear; the chat-app reference adds others such as QQ, WhatsApp Agent Platform and Microsoft Teams (marked as an MVP, direct messages only).
+- **Reliability:** the docs describe an ordered fallback-model chain (`agents.defaults.fallbackModels`) and message-delivery retries (3 attempts including the first send, with jittered waits of up to 1 s, then 2 s). They also state limits: scheduled times missed while the gateway is down are not repla
+- **Benchmarks:** the project publishes no model or task-quality benchmarks that this review found. The README caption reports about 149 MiB for one gateway with 8 concurrent sessions (developer-reported); this review ran no measurements.
+- This reflects the README and docs on the main branch, which can run ahead of the latest release (v0.5.0), so check [nanobot.wiki](https://nanobot.wiki) for the released version before relying on a capability. A feature being undocumented does not prove it is absent.
+- git clone https://github.com/HKUDS/nanobot.git, create a virtual environment, then pip install -e .
+- Requires Python 3.11 or newer per the GitHub README. A source install also needs Git; the terminal UI uses Bun, which nanobot downloads if it is missing, and Node.js is not required. After installing, run `nanobot webui` for the browser interface or `nanobot` for the terminal mode.
+- local-model-whatsapp-docker
+- Connect a Local Model, WhatsApp, or Docker
+- **Three setup steps cover the common searches: point nanobot at a local Ollama model, link WhatsApp, or run it in Docker.** The steps come from the project docs; PromptQuorum has not tested them.
+- Start a model, for example `ollama run llama3.2`
+- Add a model preset under Settings → Models, or in `~/.nanobot/config.json` set `providers.ollama.apiBase` to `http://localhost:11434/v1` and use a preset with provider `ollama`
+- Check the model handles tool use well in your own tasks before relying on agent actions
+- In Docker, `localhost` means the container itself, so use an address the container can reach
+- Run `nanobot plugins enable whatsapp`, then `nanobot channels login whatsapp`
+- Scan the QR code under WhatsApp → Settings → Linked Devices
+- Set `channels.whatsapp.allowFrom` to your sender ID without a leading `+`, then run `nanobot gateway`
+- Older guides mention a Node.js bridge; the current docs say WhatsApp no longer uses one. Check WhatsApp\'s terms before automating a personal account
+- Run `git clone https://github.com/HKUDS/nanobot.git`, `cd nanobot`, then `docker compose up -d`
+- Read the generated WebUI password with `docker compose logs`, then open port 8765
+- Build from the repository\'s Dockerfile; third-party Docker Hub images are not maintained by HKUDS
+- Security and Access Controls
+- **Decide who can message the agent and what it can touch before you connect a chat app.** These points come from the configuration and deployment guides; PromptQuorum has not tested these controls.
+- On channels that use the common sender allowlist, leaving `allowFrom` out requires a pairing code; `["*"]` lets anyone in
+- Slack and Mattermost direct messages default to open, and WhatsApp and Matrix groups default to open replies — review these settings
+- Setup writes `tools.restrictToWorkspace` as `true`; for process isolation the docs recommend also setting `tools.exec.sandbox` (`bwrap` on Linux, `seatbelt` on macOS)
+- Neither setting confines separately launched stdio MCP servers, so run only servers you trust
+- The Compose file publishes port 8765 to the network; restrict it with a firewall or use an SSH tunnel
+- Want a desktop installer — the docs mention a Nanobot Desktop app, but the v0.5.0 release on GitHub ships Python packages and terminal-UI builds, not a desktop installer
+- Want a long, independently audited track record — nanobot\'s repository was created in February 2026
+- Not primarily a desktop app — it is a self-hosted service you configure, closer to CrewAI or agent-zero in setup effort than to a one-click chat app
+- Not free of the star-count caveat covered above — many repositories on GitHub carry the name "nanobot," so verify you are looking at github.com/HKUDS/nanobot before trusting a star count quoted for it
+- A separate, unrelated GitHub project — nanobot-ai/nanobot (now obot-platform/nanobot), described as "Build MCP Agents" by the Obot team, created May 16, 2025 — shares the same name. This review covers HKUDS/nanobot only; check the organization name in the GitHub URL before installing either one.
+- ${starsFor('en')('nanobot')} stars on a repository created in February 2026 is unusually fast. Forks (about 8,800), open issues and pull requests (about 630) and more than 300 contributors suggest largely organic activity, but this review has not independently audited the star history — check curren
+- The README names Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, Email, Mattermost and Linear; the chat-app reference adds others such as QQ and Microsoft Teams (MVP, direct messages only). The web UI and terminal work without any chat app.
+- No. nanobot-ai/nanobot (now obot-platform/nanobot) is a separate, smaller "Build MCP Agents" project from the Obot team, created May 16, 2025. This review covers HKUDS/nanobot — check the GitHub organization name before installing.
+- ${starsFor('en')('nanobot')} stars on a repository created February 1, 2026 is unusually fast. A fork ratio of roughly 17%, hundreds of open issues and pull requests and more than 300 contributors suggest largely organic activity, but this review has not independently audited the star history — chec
+- Not as a documented setting. The docs describe no `cache_control` option. The configuration guide says "Cache hits still depend on the provider," and the WebUI context indicator shows estimated cache hits. Check your model provider\'s documentation before assuming caching applies.
+- Yes, per the README and the chat-app reference: enable it with `nanobot plugins enable whatsapp`, link it by QR code with `nanobot channels login whatsapp`, then run `nanobot gateway`. A separate WhatsApp Agent Platform channel uses an agent API token.
+- Partly. The WebUI accepts images, documents and videos, though the docs say the agent cannot analyze video contents yet. Image generation can be enabled in Settings. Which image inputs work depends on the model you connect.
+- A single Python gateway serves the WebUI, terminal and chat apps. Messages go to a message bus, an agent loop builds the session context, and a runner calls the model and tools. nanobot does not run models itself: it calls a cloud provider or a local server such as Ollama, vLLM or LM Studio.
+- This review found no model or task-quality benchmarks from the project, and PromptQuorum has not run any. The memory and speed figures in the README and release notes are developer-reported.
+- The latest release is v0.5.0, published December 7, 2026, per the [project Releases page](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0), and the repository received commits as recently as December 12, 2026. PromptQuorum has not tested this version.
+- Can nanobot run in Docker?
+- Yes. The deployment guide uses the repository\'s Docker Compose file: clone the repository, run `docker compose up -d`, then open port 8765 with the password printed in the logs. HKUDS says third-party images on Docker Hub are not maintained by the project.
+- Is there a nanobot desktop app?
+- The project\'s docs mention a Nanobot Desktop app, but the v0.5.0 release on GitHub contains no desktop installer. The documented install routes are the install script, uv, pip, source and Docker.
+- The canonical source code repository, MIT licensed, with ${starsFor('en')('nanobot')} stars.
+- https://github.com/HKUDS/nanobot/releases
+- nanobot releases on GitHub
+- Release notes and assets, including v0.5.0.
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- Docker Compose and service setup.
+- nanobot v0.5.0: kostenloser, selbst gehosteter KI-Agent (MIT) mit MCP, Gedächtnis und Chat-Kanälen wie WhatsApp. Was die Doku abdeckt – und was nicht.
+- ${starsFor('de')('nanobot')} GitHub-Stars bei einem im Februar 2026 erstellten Repository — ein ungewöhnlich schnelles Tempo, mit dem unten erläuterten Vorbehalt
+- Lokales Modell, WhatsApp oder Docker anbinden
+- local-model-whatsapp-docker
+- Sicherheit und Zugriffskontrolle
+- ${starsFor('de')('nanobot')} GitHub-Stars bei einem am 1. Februar 2026 erstellten Repository — eine ungewöhnlich schnelle Wachstumskurve, die unten unter „Wofür nanobot nicht gut geeignet ist“ behandelt wird
+- Verwechseln Sie dieses Projekt nicht mit nanobot-ai/nanobot (jetzt obot-platform/nanobot), einem unabhängigen, kleineren „Build MCP Agents“-Projekt des Obot-Teams, erstellt am 16. Mai 2025. Diese Review behandelt HKUDS/nanobot — prüfen Sie vor der Installation den GitHub-Organisationsnamen (HKUDS).
+- Umfang laut GitHub-API: ${starsFor('de')('nanobot')} Stars, etwa 8.800 Forks (Fork-Verhältnis von rund 17 %), rund 630 offene Issues und Pull Requests, mehr als 300 Mitwirkende; jüngstes Release v0.5.0 (7. Dezember 2026), Commits noch am 12. Dezember 2026
+- Eine GitHub-Suche nach „nanobot“ liefert viele weitere Repositorys mit diesem Namen, darunter Forks und Kopien. HKUDS/nanobot selbst zeigt Anzeichen weitgehend organischer Aktivität (Fork-Verhältnis, Hunderte offene Einträge, Hunderte Mitwirkende, aktuelle Commits), diese Review hat die Stern-Histor
+- **Die README behandelt Installation, Modelle, Chat-Apps einschließlich WhatsApp und Deployment; die Details stehen in der Repository-Doku. Weder dort noch hier sind Prompt-Caching-Einstellungen oder Modell-Benchmarks dokumentiert.** Dieser Abschnitt prüft die [GitHub-README](https://github.com/HKUDS
+- **Architektur:** Die README beschreibt „a single lightweight Python gateway and a WebUI“. Die Architekturseite zeigt den Ablauf: Chat-Kanäle, CLI und WebUI senden Nachrichten an einen Message-Bus, eine Agentenschleife verwaltet Sitzung, Arbeitsbereich und Kontext, und ein Runner ruft Modell und Werk
+- **MCP-Unterstützung:** Unter „Apps“ bietet die WebUI MCP-Vorlagen und erlaubt das Hinzufügen von stdio-, HTTP- oder SSE-Servern; mit `@` erwähnen Sie einen Server, um ihn zu nutzen. Laut Release Notes zu v0.5.0 werden Werkzeuge verbundener Server bei Bedarf gefunden. MCP-spezifische Zuverlässigkeits
+- **Prompt Caching:** Die Doku beschreibt keine `cache_control`-Einstellung und veröffentlicht keine Cache-Trefferwerte. Der Konfigurationsleitfaden sagt „Cache hits still depend on the provider“, und die Kontextanzeige der WebUI zeigt geschätzte Cache-Treffer.
+- **Streaming:** Laut Chat-App-Referenz werden Antworten in Discord und Feishu standardmäßig gestreamt (`streaming` steht auf `true` und lässt sich abschalten); der Konfigurationsleitfaden setzt für Modell-Streams ein Leerlauf-Timeout von 90 Sekunden (`NANOBOT_STREAM_IDLE_TIMEOUT_S`).
+- **Multimodal und Dateien:** Die WebUI nimmt Bilder, PDFs, Office-Dokumente und MP4/WebM/MOV-Videos an (ein Video pro Nachricht, bis 20 MiB); laut Doku kann der Agent Videoinhalte noch nicht analysieren. Bildgenerierung lässt sich in den Einstellungen aktivieren.
+- **Chat-Kanäle:** Die README nennt Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, E-Mail, Mattermost und Linear; die Chat-App-Referenz ergänzt unter anderem QQ, WhatsApp Agent Platform und Microsoft Teams (als MVP gekennzeichnet, nur Direktnachrichten).
+- **Zuverlässigkeit:** Die Doku beschreibt eine geordnete Fallback-Modellkette (`agents.defaults.fallbackModels`) und Wiederholungen bei der Nachrichtenzustellung (3 Versuche inklusive des ersten, mit gestreuten Wartezeiten von bis zu 1 s, dann 2 s). Sie nennt auch Grenzen: Während eines Gateway-Ausfa
+- **Benchmarks:** Diese Review fand keine Modell- oder Qualitäts-Benchmarks des Projekts. Die README-Bildunterschrift nennt rund 149 MiB für ein Gateway mit 8 gleichzeitigen Sitzungen (Entwicklerangabe); diese Review hat nichts gemessen.
+- Dies entspricht README und Doku im Main-Branch, der dem jüngsten Release (v0.5.0) vorauslaufen kann. Prüfen Sie daher [nanobot.wiki](https://nanobot.wiki) zur veröffentlichten Version, bevor Sie sich auf eine Funktion verlassen. Fehlende Dokumentation beweist nicht, dass eine Funktion fehlt.
+- git clone https://github.com/HKUDS/nanobot.git, virtuelle Umgebung anlegen, dann pip install -e .
+- Erfordert laut GitHub-README Python 3.11 oder neuer. Eine Installation aus dem Quellcode braucht zusätzlich Git; die Terminaloberfläche nutzt Bun, das nanobot bei Bedarf herunterlädt, Node.js ist nicht nötig. Danach starten Sie mit `nanobot webui` die Browser-Oberfläche oder mit `nanobot` den Termin
+- local-model-whatsapp-docker
+- Lokales Modell, WhatsApp oder Docker anbinden
+- **Drei Einrichtungswege decken die häufigsten Fragen ab: ein lokales Ollama-Modell anbinden, WhatsApp verknüpfen oder nanobot in Docker betreiben.** Die Schritte stammen aus der Projektdoku; PromptQuorum hat sie nicht getestet.
+- Lokales Modell mit Ollama
+- Ein Modell starten, zum Beispiel `ollama run llama3.2`
+- Unter Settings → Models ein Modell-Preset anlegen oder in `~/.nanobot/config.json` `providers.ollama.apiBase` auf `http://localhost:11434/v1` setzen und ein Preset mit Provider `ollama` verwenden
+- Prüfen Sie in eigenen Aufgaben, ob das Modell Werkzeuge gut nutzt, bevor Sie sich auf Agenten-Aktionen verlassen
+- In Docker meint `localhost` den Container selbst; verwenden Sie eine vom Container erreichbare Adresse
+- `nanobot plugins enable whatsapp` ausführen, dann `nanobot channels login whatsapp`
+- Den QR-Code unter WhatsApp → Einstellungen → Verknüpfte Geräte scannen
+- `channels.whatsapp.allowFrom` auf Ihre Absender-ID ohne führendes `+` setzen, dann `nanobot gateway` starten
+- Ältere Anleitungen nennen eine Node.js-Bridge; laut aktueller Doku nutzt WhatsApp keine mehr. Prüfen Sie die WhatsApp-Nutzungsbedingungen, bevor Sie ein privates Konto automatisieren
+- `git clone https://github.com/HKUDS/nanobot.git`, `cd nanobot`, dann `docker compose up -d` ausführen
+- Das erzeugte WebUI-Passwort mit `docker compose logs` auslesen und Port 8765 öffnen
+- Aus dem Dockerfile des Repositorys bauen; Docker-Hub-Images Dritter werden nicht von HKUDS gepflegt
+- Sicherheit und Zugriffskontrolle
+- **Legen Sie fest, wer dem Agenten schreiben darf und worauf er zugreifen kann, bevor Sie eine Chat-App anbinden.** Die Punkte stammen aus Konfigurations- und Deployment-Leitfaden; PromptQuorum hat diese Kontrollen nicht getestet.
+- In Kanälen mit der gemeinsamen Absender-Freigabeliste verlangt ein fehlendes `allowFrom` einen Pairing-Code; `["*"]` lässt jeden zu
+- Direktnachrichten in Slack und Mattermost sind standardmäßig offen, Gruppen in WhatsApp und Matrix antworten standardmäßig offen — prüfen Sie diese Einstellungen
+- Das Setup setzt `tools.restrictToWorkspace` auf `true`; für Prozessisolation empfiehlt die Doku zusätzlich `tools.exec.sandbox` (`bwrap` unter Linux, `seatbelt` unter macOS)
+- Keine der beiden Einstellungen begrenzt separat gestartete stdio-MCP-Server; nutzen Sie nur vertrauenswürdige Server
+- Die Compose-Datei veröffentlicht Port 8765 im Netzwerk; beschränken Sie ihn per Firewall oder nutzen Sie einen SSH-Tunnel
+- einen Desktop-Installer möchten — die Doku erwähnt eine App „Nanobot Desktop“, das Release v0.5.0 auf GitHub enthält aber Python-Pakete und Terminal-UI-Builds, keinen Desktop-Installer
+- einen langen, unabhängig geprüften Track Record erwarten — das nanobot-Repository wurde im Februar 2026 erstellt
+- Nicht in erster Linie eine Desktop-App — es ist ein selbst gehosteter Dienst, den Sie konfigurieren, im Einrichtungsaufwand eher mit CrewAI oder agent-zero vergleichbar als mit einer Ein-Klick-Chat-App
+- Nicht frei vom oben genannten Sternezahl-Vorbehalt — viele Repositorys auf GitHub heißen „nanobot“; prüfen Sie, ob Sie github.com/HKUDS/nanobot vor sich haben, bevor Sie einer zitierten Sternezahl vertrauen
+- Ein separates, unabhängiges GitHub-Projekt — nanobot-ai/nanobot (jetzt obot-platform/nanobot), vom Obot-Team als „Build MCP Agents“ beschrieben, erstellt am 16. Mai 2025 — trägt denselben Namen. Diese Review behandelt ausschließlich HKUDS/nanobot; prüfen Sie den Organisationsnamen in der GitHub-URL,
+- ${starsFor('de')('nanobot')} Stars bei einem im Februar 2026 erstellten Repository sind ungewöhnlich schnell. Forks (etwa 8.800), offene Issues und Pull Requests (rund 630) und mehr als 300 Mitwirkende deuten auf weitgehend organische Aktivität hin, diese Review hat die Stern-Historie jedoch nicht u
+- Die README nennt Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, E-Mail, Mattermost und Linear; die Chat-App-Referenz ergänzt unter anderem QQ und Microsoft Teams (MVP, nur Direktnachrichten). Weboberfläche und Terminal funktionieren auch ohne Chat-App.
+- Nein. nanobot-ai/nanobot (jetzt obot-platform/nanobot) ist ein separates, kleineres „Build MCP Agents“-Projekt des Obot-Teams, erstellt am 16. Mai 2025. Diese Review behandelt HKUDS/nanobot — prüfen Sie vor der Installation den GitHub-Organisationsnamen.
+- ${starsFor('de')('nanobot')} Stars bei einem am 1. Februar 2026 erstellten Repository sind ungewöhnlich schnell. Ein Fork-Verhältnis von rund 17 %, Hunderte offene Issues und Pull Requests und mehr als 300 Mitwirkende deuten auf weitgehend organische Aktivität hin, diese Review hat die Stern-Histori
+- Nicht als dokumentierte Einstellung. Die Doku beschreibt keine `cache_control`-Option. Der Konfigurationsleitfaden sagt „Cache hits still depend on the provider“, und die Kontextanzeige der WebUI zeigt geschätzte Cache-Treffer. Prüfen Sie die Dokumentation Ihres Modellanbieters, bevor Sie Caching an
+- Ja, laut README und Chat-App-Referenz: mit `nanobot plugins enable whatsapp` aktivieren, mit `nanobot channels login whatsapp` per QR-Code verknüpfen, dann `nanobot gateway` starten. Ein separater Kanal für die WhatsApp Agent Platform nutzt ein Agent-API-Token.
+- Teilweise. Die WebUI nimmt Bilder, Dokumente und Videos an; laut Doku kann der Agent Videoinhalte jedoch noch nicht analysieren. Bildgenerierung lässt sich in den Einstellungen aktivieren. Welche Bildeingaben funktionieren, hängt vom angebundenen Modell ab.
+- Ein Python-Gateway bedient WebUI, Terminal und Chat-Apps. Nachrichten gehen an einen Message-Bus, eine Agentenschleife baut den Sitzungskontext auf, und ein Runner ruft Modell und Werkzeuge auf. nanobot führt Modelle nicht selbst aus, sondern ruft einen Cloud-Anbieter oder einen lokalen Server wie O
+- Diese Review fand keine Modell- oder Qualitäts-Benchmarks des Projekts, und PromptQuorum hat keine durchgeführt. Die Speicher- und Geschwindigkeitswerte in README und Release Notes sind Entwicklerangaben.
+- Das neueste Release ist v0.5.0, veröffentlicht am 7. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0); Commits gab es noch am 12. Dezember 2026. PromptQuorum hat diese Version nicht getestet.
+- Ja. Der Deployment-Leitfaden nutzt die Docker-Compose-Datei des Repositorys: Repository klonen, `docker compose up -d` ausführen, dann Port 8765 mit dem in den Logs ausgegebenen Passwort öffnen. Laut HKUDS werden Images Dritter auf Docker Hub nicht vom Projekt gepflegt.
+- Gibt es eine nanobot-Desktop-App?
+- Die Projektdoku erwähnt eine App „Nanobot Desktop“, das Release v0.5.0 auf GitHub enthält jedoch keinen Desktop-Installer. Dokumentiert sind Installationsskript, uv, pip, Quellcode und Docker.
+- Das kanonische Quellcode-Repository, unter MIT-Lizenz, mit ${starsFor('de')('nanobot')} Stars.
+- https://github.com/HKUDS/nanobot/releases
+- nanobot-Releases auf GitHub
+- Release Notes und Dateien, darunter v0.5.0.
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- nanobot-Deployment-Leitfaden
+- Docker Compose und Dienst-Einrichtung.
+- nanobot v0.5.0 : agent IA auto-hébergé, gratuit (MIT), avec MCP, mémoire et canaux de chat dont WhatsApp. Ce que sa documentation couvre — et omet.
+- ${starsFor('fr')('nanobot')} étoiles GitHub pour un dépôt créé en février 2026 — un rythme inhabituellement rapide, avec la réserve expliquée plus bas
+- Brancher un modèle local, WhatsApp ou Docker
+- local-model-whatsapp-docker
+- Sécurité et contrôle d\'accès
+- ${starsFor('fr')('nanobot')} étoiles GitHub pour un dépôt créé le 1er février 2026 — une croissance inhabituellement rapide, traitée dans « Pour quoi nanobot n'est pas adapté » ci-dessous
+- Ne confondez pas ce projet avec nanobot-ai/nanobot (désormais obot-platform/nanobot), un projet distinct et plus petit « Build MCP Agents » de l\'équipe Obot, créé le 16 mai 2025. Cette revue porte sur HKUDS/nanobot — vérifiez le nom de l\'organisation GitHub (HKUDS) avant d\'installer.
+- Ampleur, selon l'API GitHub : ${starsFor('fr')('nanobot')} étoiles, environ 8 800 forks (ratio d'environ 17 %), environ 630 issues et pull requests ouvertes, plus de 300 contributeurs ; dernière version v0.5.0 (7 décembre 2026), avec des commits jusqu'au 12 décembre 2026
+- Une recherche « nanobot » sur GitHub renvoie de nombreux autres dépôts portant ce nom, dont des forks et des copies. HKUDS/nanobot présente des signes d\'activité largement organique (ratio de forks, centaines d\'éléments ouverts, centaines de contributeurs, commits récents), mais cette revue n\'a p
+- Ce que la documentation de nanobot décrit (et ce qu\'elle omet)
+- **Le README couvre l\'installation, les modèles, les applications de chat dont WhatsApp et le déploiement ; les détails sont dans la documentation du dépôt. Aucun des deux ne documente de réglages de prompt caching ni de benchmarks de modèles.** Cette section examine le [README GitHub](https://githu
+- **Architecture :** le README décrit « a single lightweight Python gateway and a WebUI ». La page d\'architecture montre le flux : canaux de chat, CLI et WebUI envoient les messages à un bus, une boucle d\'agent gère session, espace de travail et contexte, et un exécuteur appelle le modèle et les out
+- **Prise en charge de MCP :** sous « Apps », la WebUI propose des préréglages MCP et permet d\'ajouter des serveurs stdio, HTTP ou SSE ; mentionnez un serveur avec `@` pour l\'utiliser. Les notes de la v0.5.0 ajoutent la découverte d\'outils à la demande. Aucun résultat de fiabilité propre à MCP n\'e
+- **Prompt caching :** la documentation ne décrit aucun réglage `cache_control` et ne publie aucun taux de succès du cache. Le guide de configuration indique « Cache hits still depend on the provider », et l\'indicateur de contexte de la WebUI affiche des succès de cache estimés.
+- **Streaming :** selon la référence des applications de chat, les réponses Discord et Feishu sont diffusées par défaut (`streaming` vaut `true` et peut être désactivé) ; le guide de configuration fixe un délai d\'inactivité de 90 secondes pour les flux du modèle (`NANOBOT_STREAM_IDLE_TIMEOUT_S`).
+- **Multimodal et fichiers :** la WebUI accepte images, PDF, documents Office et vidéos MP4/WebM/MOV (une vidéo par message, jusqu\'à 20 MiB) ; la documentation précise que l\'agent ne peut pas encore analyser le contenu des vidéos. La génération d\'images s\'active dans les réglages.
+- **Canaux de chat :** le README cite Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, e-mail, Mattermost et Linear ; la référence ajoute notamment QQ, WhatsApp Agent Platform et Microsoft Teams (qualifié de MVP, messages directs uniquement).
+- **Fiabilité :** la documentation décrit une chaîne ordonnée de modèles de repli (`agents.defaults.fallbackModels`) et des nouvelles tentatives d\'envoi (3 tentatives, premier envoi compris, avec des attentes aléatoires allant jusqu\'à 1 s puis 2 s). Elle indique aussi des limites : les exécutions ma
+- **Benchmarks :** cette revue n\'a trouvé aucun benchmark de modèles ou de qualité publié par le projet. La légende du README indique environ 149 MiB pour une passerelle avec 8 sessions simultanées (chiffre du développeur) ; cette revue n\'a rien mesuré.
+- Ceci reflète le README et la documentation de la branche principale, qui peut devancer la dernière version (v0.5.0). Vérifiez donc la version publiée sur [nanobot.wiki](https://nanobot.wiki) avant de vous fier à une fonction. L\'absence de documentation ne prouve pas l\'absence de la fonction.
+- git clone https://github.com/HKUDS/nanobot.git, créer un environnement virtuel, puis pip install -e .
+- Nécessite Python 3.11 ou plus récent selon le README GitHub. Une installation depuis les sources demande aussi Git ; l\'interface terminal utilise Bun, que nanobot télécharge s\'il manque, et Node.js n\'est pas requis. Ensuite, lancez `nanobot webui` pour l\'interface navigateur ou `nanobot` pour le
+- local-model-whatsapp-docker
+- Brancher un modèle local, WhatsApp ou Docker
+- **Trois mises en place répondent aux recherches courantes : connecter un modèle local Ollama, lier WhatsApp ou exécuter nanobot dans Docker.** Les étapes viennent de la documentation du projet ; PromptQuorum ne les a pas testées.
+- Démarrez un modèle, par exemple `ollama run llama3.2`
+- Ajoutez un préréglage sous Settings → Models, ou dans `~/.nanobot/config.json` réglez `providers.ollama.apiBase` sur `http://localhost:11434/v1` et utilisez un préréglage avec le fournisseur `ollama`
+- Vérifiez sur vos tâches que le modèle utilise bien les outils avant de vous fier aux actions de l\'agent
+- Dans Docker, `localhost` désigne le conteneur ; utilisez une adresse qu\'il peut atteindre
+- Lancez `nanobot plugins enable whatsapp`, puis `nanobot channels login whatsapp`
+- Scannez le QR code sous WhatsApp → Réglages → Appareils connectés
+- Réglez `channels.whatsapp.allowFrom` sur votre identifiant d\'expéditeur sans `+`, puis lancez `nanobot gateway`
+- D\'anciens guides mentionnent un pont Node.js ; la documentation actuelle indique que WhatsApp n\'en utilise plus. Vérifiez les conditions de WhatsApp avant d\'automatiser un compte personnel
+- Lancez `git clone https://github.com/HKUDS/nanobot.git`, `cd nanobot`, puis `docker compose up -d`
+- Lisez le mot de passe WebUI généré avec `docker compose logs`, puis ouvrez le port 8765
+- Construisez l\'image depuis le Dockerfile du dépôt ; les images tierces de Docker Hub ne sont pas maintenues par HKUDS
+- Sécurité et contrôle d\'accès
+- **Décidez qui peut écrire à l\'agent et ce qu\'il peut toucher avant de connecter une application de chat.** Ces points viennent des guides de configuration et de déploiement ; PromptQuorum n\'a pas testé ces contrôles.
+- Sur les canaux utilisant la liste d\'expéditeurs commune, l\'absence de `allowFrom` impose un code d\'appairage ; `["*"]` laisse entrer tout le monde
+- Les messages directs Slack et Mattermost sont ouverts par défaut, et les groupes WhatsApp et Matrix répondent ouvertement par défaut — vérifiez ces réglages
+- La configuration initiale met `tools.restrictToWorkspace` à `true` ; pour isoler les processus, la documentation recommande aussi `tools.exec.sandbox` (`bwrap` sous Linux, `seatbelt` sous macOS)
+- Aucun de ces réglages ne confine les serveurs MCP stdio lancés séparément : n\'exécutez que des serveurs de confiance
+- Le fichier Compose publie le port 8765 sur le réseau ; limitez-le avec un pare-feu ou passez par un tunnel SSH
+- voulez un installateur de bureau — la documentation mentionne une application Nanobot Desktop, mais la version v0.5.0 sur GitHub contient des paquets Python et des builds d\'interface terminal, pas d\'installateur de bureau
+- voulez un historique long et audité de façon indépendante — le dépôt de nanobot a été créé en février 2026
+- Pas avant tout une application de bureau — c\'est un service auto-hébergé à configurer, plus proche de CrewAI ou d\'agent-zero en effort de mise en place que d\'une application de chat en un clic
+- Pas exempt de la réserve sur les étoiles évoquée plus haut — de nombreux dépôts GitHub s\'appellent « nanobot » ; vérifiez que vous êtes bien sur github.com/HKUDS/nanobot avant de vous fier à un nombre d\'étoiles cité
+- Un projet GitHub distinct — nanobot-ai/nanobot (désormais obot-platform/nanobot), décrit comme « Build MCP Agents » par l\'équipe Obot, créé le 16 mai 2025 — porte le même nom. Cette revue couvre uniquement HKUDS/nanobot ; vérifiez le nom de l\'organisation dans l\'URL GitHub avant d\'installer l\'u
+- ${starsFor('fr')('nanobot')} étoiles pour un dépôt créé en février 2026, c'est inhabituellement rapide. Les forks (environ 8 800), les issues et pull requests ouvertes (environ 630) et plus de 300 contributeurs suggèrent une activité largement organique, mais cette revue n'a pas audité l'historique 
+- Le README cite Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, e-mail, Mattermost et Linear ; la référence des applications de chat ajoute notamment QQ et Microsoft Teams (MVP, messages directs uniquement). L\'interface web et le terminal fonctionnent sans application de chat.
+- Non. nanobot-ai/nanobot (désormais obot-platform/nanobot) est un projet distinct et plus petit « Build MCP Agents » de l\'équipe Obot, créé le 16 mai 2025. Cette revue porte sur HKUDS/nanobot — vérifiez le nom de l\'organisation GitHub avant d\'installer.
+- ${starsFor('fr')('nanobot')} étoiles pour un dépôt créé le 1er février 2026, c'est inhabituellement rapide. Un ratio de forks d'environ 17 %, des centaines d'issues et de pull requests ouvertes et plus de 300 contributeurs suggèrent une activité largement organique, mais cette revue n'a pas audité l
+- Pas sous forme de réglage documenté. La documentation ne décrit aucune option `cache_control`. Le guide de configuration indique « Cache hits still depend on the provider », et l\'indicateur de contexte affiche des succès de cache estimés. Consultez la documentation de votre fournisseur de modèle av
+- Oui, selon le README et la référence des applications de chat : activez-le avec `nanobot plugins enable whatsapp`, liez-le par QR code avec `nanobot channels login whatsapp`, puis lancez `nanobot gateway`. Un canal distinct WhatsApp Agent Platform utilise un jeton d\'API d\'agent.
+- En partie. La WebUI accepte images, documents et vidéos, mais la documentation précise que l\'agent ne peut pas encore analyser le contenu des vidéos. La génération d\'images s\'active dans les réglages. Les entrées image utilisables dépendent du modèle connecté.
+- Une passerelle Python sert la WebUI, le terminal et les applications de chat. Les messages passent par un bus, une boucle d\'agent construit le contexte de session, et un exécuteur appelle le modèle et les outils. nanobot n\'exécute pas lui-même de modèle : il appelle un fournisseur cloud ou un serv
+- Cette revue n\'a trouvé aucun benchmark de modèles ou de qualité publié par le projet, et PromptQuorum n\'en a réalisé aucun. Les chiffres de mémoire et de vitesse du README et des notes de version viennent des développeurs.
+- La dernière version est la v0.5.0, publiée le 7 décembre 2026 selon la [page des Releases du projet](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0), et le dépôt a reçu des commits jusqu\'au 12 décembre 2026. PromptQuorum n\'a pas testé cette version.
+- nanobot fonctionne-t-il avec Docker ?
+- Oui. Le guide de déploiement utilise le fichier Docker Compose du dépôt : clonez le dépôt, lancez `docker compose up -d`, puis ouvrez le port 8765 avec le mot de passe affiché dans les logs. Selon HKUDS, les images tierces sur Docker Hub ne sont pas maintenues par le projet.
+- Existe-t-il une application de bureau nanobot ?
+- La documentation du projet mentionne une application Nanobot Desktop, mais la version v0.5.0 sur GitHub ne contient pas d\'installateur de bureau. Les voies d\'installation documentées sont le script, uv, pip, les sources et Docker.
+- Le dépôt de code source canonique, sous licence MIT, avec ${starsFor('fr')('nanobot')} étoiles.
+- https://github.com/HKUDS/nanobot/releases
+- Releases de nanobot sur GitHub
+- Notes de version et fichiers, dont la v0.5.0.
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- Guide de déploiement de nanobot
+- Docker Compose et mise en service.
+- nanobot v0.5.0: agente de IA autoalojado, gratuito (MIT), con MCP, memoria y canales de chat como WhatsApp. Qué cubre su documentación y qué no.
+- ${starsFor('es')('nanobot')} estrellas en GitHub en un repositorio creado en febrero de 2026 — un ritmo inusualmente rápido, con la salvedad explicada más abajo
+- Conectar un modelo local, WhatsApp o Docker
+- local-model-whatsapp-docker
+- Seguridad y control de acceso
+- ${starsFor('es')('nanobot')} estrellas en GitHub en un repositorio creado el 1 de febrero de 2026 — una curva de crecimiento inusualmente rápida que se trata más abajo en "Para qué no sirve nanobot"
+- No confundas este proyecto con nanobot-ai/nanobot (ahora obot-platform/nanobot), un proyecto distinto y más pequeño "Build MCP Agents" del equipo Obot, creado el 16 de mayo de 2025. Esta reseña trata de HKUDS/nanobot: comprueba el nombre de la organización en GitHub (HKUDS) antes de instalar.
+- Escala, según la API de GitHub: ${starsFor('es')('nanobot')} estrellas, unos 8.800 forks (proporción de forks de cerca del 17 %), unas 630 issues y pull requests abiertas, más de 300 colaboradores; última versión v0.5.0 (7 de diciembre de 2026), con commits hasta el 12 de diciembre de 2026
+- Una búsqueda de "nanobot" en GitHub devuelve muchos otros repositorios con ese nombre, incluidos forks y copias. HKUDS/nanobot muestra señales de actividad en gran parte orgánica (proporción de forks, cientos de elementos abiertos, cientos de colaboradores, commits recientes), pero esta reseña no ha
+- Qué documenta nanobot (y qué no)
+- **El README cubre instalación, modelos, apps de chat incluido WhatsApp y despliegue; los detalles están en la documentación del repositorio. Ninguno documenta ajustes de prompt caching ni benchmarks de modelos.** Esta sección revisa el [README de GitHub](https://github.com/HKUDS/nanobot), la carpeta
+- **Arquitectura:** el README describe "a single lightweight Python gateway and a WebUI". La página de arquitectura muestra el flujo: canales de chat, CLI y WebUI envían mensajes a un bus, un bucle de agente gestiona sesión, espacio de trabajo y contexto, y un ejecutor llama al modelo y las herramient
+- **Compatibilidad con MCP:** en "Apps", la WebUI ofrece ajustes predefinidos de MCP y permite añadir servidores stdio, HTTP o SSE; menciona un servidor con `@` para usarlo. Las notas de la v0.5.0 añaden el descubrimiento de herramientas bajo demanda. No se publican resultados de fiabilidad específico
+- **Prompt caching:** la documentación no describe ningún ajuste `cache_control` ni publica cifras de aciertos de caché. La guía de configuración dice "Cache hits still depend on the provider", y el indicador de contexto de la WebUI muestra aciertos estimados.
+- **Streaming:** según la referencia de apps de chat, las respuestas en Discord y Feishu se transmiten en streaming por defecto (`streaming` vale `true` y puede desactivarse); la guía de configuración fija un tiempo de inactividad de 90 segundos para los flujos del modelo (`NANOBOT_STREAM_IDLE_TIMEOUT
+- **Multimodal y archivos:** la WebUI admite imágenes, PDF, documentos de Office y vídeos MP4/WebM/MOV (un vídeo por mensaje, hasta 20 MiB); la documentación indica que el agente aún no puede analizar el contenido de los vídeos. La generación de imágenes se activa en los ajustes.
+- **Canales de chat:** el README nombra Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, correo, Mattermost y Linear; la referencia añade, entre otros, QQ, WhatsApp Agent Platform y Microsoft Teams (marcado como MVP, solo mensajes directos).
+- **Fiabilidad:** la documentación describe una cadena ordenada de modelos de respaldo (`agents.defaults.fallbackModels`) y reintentos de entrega (3 intentos incluido el primero, con esperas aleatorias de hasta 1 s y luego 2 s). También indica límites: las ejecuciones programadas perdidas con la pasar
+- **Benchmarks:** esta reseña no encontró benchmarks de modelos ni de calidad publicados por el proyecto. El pie de imagen del README indica unos 149 MiB para una pasarela con 8 sesiones simultáneas (dato del desarrollador); esta reseña no midió nada.
+- Esto refleja el README y la documentación de la rama principal, que puede ir por delante de la última versión (v0.5.0). Comprueba la versión publicada en [nanobot.wiki](https://nanobot.wiki) antes de depender de una función. Que algo no esté documentado no demuestra que no exista.
+- git clone https://github.com/HKUDS/nanobot.git, crea un entorno virtual y luego pip install -e .
+- Requiere Python 3.11 o superior según el README de GitHub. Instalar desde el código fuente también requiere Git; la interfaz de terminal usa Bun, que nanobot descarga si falta, y no se necesita Node.js. Después, ejecuta `nanobot webui` para la interfaz del navegador o `nanobot` para el modo terminal
+- local-model-whatsapp-docker
+- Conectar un modelo local, WhatsApp o Docker
+- **Tres configuraciones cubren las búsquedas habituales: conectar un modelo local de Ollama, vincular WhatsApp o ejecutar nanobot en Docker.** Los pasos proceden de la documentación del proyecto; PromptQuorum no los ha probado.
+- Inicia un modelo, por ejemplo `ollama run llama3.2`
+- Añade un preajuste en Settings → Models, o en `~/.nanobot/config.json` pon `providers.ollama.apiBase` en `http://localhost:11434/v1` y usa un preajuste con proveedor `ollama`
+- Comprueba en tus tareas que el modelo usa bien las herramientas antes de confiar en las acciones del agente
+- En Docker, `localhost` es el propio contenedor; usa una dirección a la que este pueda llegar
+- Ejecuta `nanobot plugins enable whatsapp` y luego `nanobot channels login whatsapp`
+- Escanea el código QR en WhatsApp → Ajustes → Dispositivos vinculados
+- Pon en `channels.whatsapp.allowFrom` tu ID de remitente sin `+` inicial y ejecuta `nanobot gateway`
+- Las guías antiguas mencionan un puente Node.js; la documentación actual indica que WhatsApp ya no lo usa. Revisa las condiciones de WhatsApp antes de automatizar una cuenta personal
+- Ejecuta `git clone https://github.com/HKUDS/nanobot.git`, `cd nanobot` y `docker compose up -d`
+- Lee la contraseña de la WebUI generada con `docker compose logs` y abre el puerto 8765
+- Construye la imagen con el Dockerfile del repositorio; HKUDS no mantiene las imágenes de terceros en Docker Hub
+- Seguridad y control de acceso
+- **Decide quién puede escribir al agente y qué puede tocar antes de conectar una app de chat.** Estos puntos vienen de las guías de configuración y despliegue; PromptQuorum no ha probado estos controles.
+- En los canales con la lista común de remitentes, omitir `allowFrom` exige un código de emparejamiento; `["*"]` deja entrar a cualquiera
+- Los mensajes directos de Slack y Mattermost están abiertos por defecto, y los grupos de WhatsApp y Matrix responden abiertamente por defecto: revisa estos ajustes
+- La configuración inicial pone `tools.restrictToWorkspace` en `true`; para aislar procesos, la documentación recomienda además `tools.exec.sandbox` (`bwrap` en Linux, `seatbelt` en macOS)
+- Ninguno de los dos ajustes confina los servidores MCP stdio lanzados por separado: ejecuta solo servidores de confianza
+- El archivo Compose publica el puerto 8765 en la red; limítalo con un cortafuegos o usa un túnel SSH
+- quieres un instalador de escritorio — la documentación menciona una app Nanobot Desktop, pero la versión v0.5.0 en GitHub incluye paquetes de Python y compilaciones de la interfaz de terminal, no un instalador de escritorio
+- buscas un historial largo y auditado de forma independiente — el repositorio de nanobot se creó en febrero de 2026
+- No es ante todo una app de escritorio — es un servicio autoalojado que configuras, más cercano a CrewAI o agent-zero en esfuerzo de puesta en marcha que a una app de chat de un clic
+- No está libre de la salvedad sobre las estrellas — muchos repositorios de GitHub se llaman "nanobot"; comprueba que estás en github.com/HKUDS/nanobot antes de fiarte de una cifra de estrellas
+- Un proyecto de GitHub distinto — nanobot-ai/nanobot (ahora obot-platform/nanobot), descrito como "Build MCP Agents" por el equipo Obot, creado el 16 de mayo de 2025 — comparte el nombre. Esta reseña cubre solo HKUDS/nanobot; comprueba la organización en la URL de GitHub antes de instalar cualquiera 
+- ${starsFor('es')('nanobot')} estrellas en un repositorio creado en febrero de 2026 es inusualmente rápido. Los forks (unos 8.800), las issues y pull requests abiertas (unas 630) y más de 300 colaboradores sugieren una actividad en gran parte orgánica, pero esta reseña no ha auditado el historial de 
+- El README nombra Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, correo, Mattermost y Linear; la referencia de apps de chat añade, entre otros, QQ y Microsoft Teams (MVP, solo mensajes directos). La interfaz web y el terminal funcionan sin apps de chat.
+- No. nanobot-ai/nanobot (ahora obot-platform/nanobot) es un proyecto distinto y más pequeño "Build MCP Agents" del equipo Obot, creado el 16 de mayo de 2025. Esta reseña trata de HKUDS/nanobot: comprueba la organización en GitHub antes de instalar.
+- ${starsFor('es')('nanobot')} estrellas en un repositorio creado el 1 de febrero de 2026 es inusualmente rápido. Una proporción de forks de cerca del 17 %, cientos de issues y pull requests abiertas y más de 300 colaboradores sugieren una actividad en gran parte orgánica, pero esta reseña no ha audit
+- No como ajuste documentado. La documentación no describe ninguna opción `cache_control`. La guía de configuración dice "Cache hits still depend on the provider", y el indicador de contexto muestra aciertos estimados. Revisa la documentación de tu proveedor de modelo antes de dar por hecho el caché.
+- Sí, según el README y la referencia de apps de chat: actívalo con `nanobot plugins enable whatsapp`, vincúlalo por código QR con `nanobot channels login whatsapp` y ejecuta `nanobot gateway`. Un canal aparte, WhatsApp Agent Platform, usa un token de API de agente.
+- En parte. La WebUI admite imágenes, documentos y vídeos, aunque la documentación indica que el agente aún no puede analizar el contenido de los vídeos. La generación de imágenes se activa en los ajustes. Qué entradas de imagen funcionan depende del modelo conectado.
+- Una pasarela de Python atiende la WebUI, el terminal y las apps de chat. Los mensajes van a un bus, un bucle de agente construye el contexto de la sesión y un ejecutor llama al modelo y las herramientas. nanobot no ejecuta modelos: llama a un proveedor en la nube o a un servidor local como Ollama, v
+- Esta reseña no encontró benchmarks de modelos ni de calidad del proyecto, y PromptQuorum no ha ejecutado ninguno. Las cifras de memoria y velocidad del README y de las notas de versión son datos de los desarrolladores.
+- La última versión es la v0.5.0, publicada el 7 de diciembre de 2026 según la [página de Releases del proyecto](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0), y el repositorio recibió commits hasta el 12 de diciembre de 2026. PromptQuorum no ha probado esta versión.
+- ¿Se puede ejecutar nanobot en Docker?
+- Sí. La guía de despliegue usa el archivo Docker Compose del repositorio: clona el repositorio, ejecuta `docker compose up -d` y abre el puerto 8765 con la contraseña que aparece en los registros. Según HKUDS, las imágenes de terceros en Docker Hub no las mantiene el proyecto.
+- ¿Hay una app de escritorio de nanobot?
+- La documentación del proyecto menciona una app Nanobot Desktop, pero la versión v0.5.0 en GitHub no incluye instalador de escritorio. Las vías documentadas son el script, uv, pip, el código fuente y Docker.
+- El repositorio de código fuente canónico, con licencia MIT y ${starsFor('es')('nanobot')} estrellas.
+- https://github.com/HKUDS/nanobot/releases
+- Releases de nanobot en GitHub
+- Notas de versión y archivos, incluida la v0.5.0.
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- Guía de despliegue de nanobot
+- Docker Compose y configuración como servicio.
+- nanobot v0.5.0: agente de IA auto-hospedado, gratuito (MIT), com MCP, memória e canais de chat como WhatsApp. O que a documentação cobre e o que não.
+- ${starsFor('pt')('nanobot')} estrelas no GitHub em um repositório criado em fevereiro de 2026 — um ritmo incomumente rápido, com a ressalva explicada abaixo
+- Conectar um modelo local, WhatsApp ou Docker
+- local-model-whatsapp-docker
+- Segurança e controle de acesso
+- ${starsFor('pt')('nanobot')} estrelas no GitHub em um repositório criado em 1º de fevereiro de 2026 — uma curva de crescimento incomumente rápida, abordada em "Para que o nanobot não é indicado" abaixo
+- Não confunda este projeto com o nanobot-ai/nanobot (agora obot-platform/nanobot), um projeto distinto e menor "Build MCP Agents" da equipe Obot, criado em 16 de maio de 2025. Esta análise trata do HKUDS/nanobot — confira o nome da organização no GitHub (HKUDS) antes de instalar.
+- Escala, segundo a API do GitHub: ${starsFor('pt')('nanobot')} estrelas, cerca de 8.800 forks (proporção de forks em torno de 17%), cerca de 630 issues e pull requests abertas, mais de 300 colaboradores; versão mais recente v0.5.0 (7 de dezembro de 2026), com commits até 12 de dezembro de 2026
+- Uma busca por "nanobot" no GitHub retorna muitos outros repositórios com esse nome, incluindo forks e cópias. O HKUDS/nanobot apresenta sinais de atividade em grande parte orgânica (proporção de forks, centenas de itens abertos, centenas de colaboradores, commits recentes), mas esta análise não audi
+- O que a documentação do nanobot descreve (e o que não)
+- **O README cobre instalação, modelos, apps de chat incluindo WhatsApp e implantação; os detalhes estão na documentação do repositório. Nenhum deles documenta ajustes de prompt caching nem benchmarks de modelos.** Esta seção verifica o [README no GitHub](https://github.com/HKUDS/nanobot), a pasta doc
+- **Arquitetura:** o README descreve "a single lightweight Python gateway and a WebUI". A página de arquitetura mostra o fluxo: canais de chat, CLI e WebUI enviam mensagens a um barramento, um loop de agente cuida de sessão, workspace e contexto, e um executor chama o modelo e as ferramentas.
+- **Suporte a MCP:** em "Apps", a WebUI oferece predefinições de MCP e permite adicionar servidores stdio, HTTP ou SSE; mencione um servidor com `@` para usá-lo. As notas da v0.5.0 acrescentam a descoberta de ferramentas sob demanda. Não há resultados de confiabilidade específicos de MCP publicados.
+- **Prompt caching:** a documentação não descreve nenhum ajuste `cache_control` nem publica índices de acerto de cache. O guia de configuração diz "Cache hits still depend on the provider", e o indicador de contexto da WebUI mostra acertos estimados.
+- **Streaming:** segundo a referência de apps de chat, respostas no Discord e no Feishu são transmitidas em streaming por padrão (`streaming` vale `true` e pode ser desativado); o guia de configuração define um tempo ocioso de 90 segundos para streams do modelo (`NANOBOT_STREAM_IDLE_TIMEOUT_S`).
+- **Multimodal e arquivos:** a WebUI aceita imagens, PDFs, documentos do Office e vídeos MP4/WebM/MOV (um vídeo por mensagem, até 20 MiB); a documentação informa que o agente ainda não consegue analisar o conteúdo de vídeos. A geração de imagens é ativada nas configurações.
+- **Canais de chat:** o README cita Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, e-mail, Mattermost e Linear; a referência acrescenta, entre outros, QQ, WhatsApp Agent Platform e Microsoft Teams (marcado como MVP, só mensagens diretas).
+- **Confiabilidade:** a documentação descreve uma cadeia ordenada de modelos de fallback (`agents.defaults.fallbackModels`) e novas tentativas de entrega (3 tentativas contando a primeira, com esperas aleatórias de até 1 s e depois 2 s). Também informa limites: execuções agendadas perdidas com o gatew
+- **Benchmarks:** esta análise não encontrou benchmarks de modelos ou de qualidade publicados pelo projeto. A legenda do README informa cerca de 149 MiB para um gateway com 8 sessões simultâneas (dado do desenvolvedor); esta análise não mediu nada.
+- Isto reflete o README e a documentação da branch principal, que pode estar à frente da versão mais recente (v0.5.0). Confira a versão lançada em [nanobot.wiki](https://nanobot.wiki) antes de depender de um recurso. A falta de documentação não prova que o recurso não exista.
+- git clone https://github.com/HKUDS/nanobot.git, crie um ambiente virtual e depois pip install -e .
+- Requer Python 3.11 ou mais recente segundo o README do GitHub. Instalar pelo código-fonte também exige Git; a interface de terminal usa Bun, que o nanobot baixa se faltar, e o Node.js não é necessário. Depois, execute `nanobot webui` para a interface no navegador ou `nanobot` para o modo terminal.
+- local-model-whatsapp-docker
+- Conectar um modelo local, WhatsApp ou Docker
+- **Três configurações atendem às buscas mais comuns: conectar um modelo local do Ollama, vincular o WhatsApp ou rodar o nanobot em Docker.** Os passos vêm da documentação do projeto; a PromptQuorum não os testou.
+- Inicie um modelo, por exemplo `ollama run llama3.2`
+- Adicione uma predefinição em Settings → Models ou, em `~/.nanobot/config.json`, defina `providers.ollama.apiBase` como `http://localhost:11434/v1` e use uma predefinição com provedor `ollama`
+- Verifique nas suas tarefas se o modelo usa bem as ferramentas antes de confiar nas ações do agente
+- No Docker, `localhost` é o próprio contêiner; use um endereço que ele alcance
+- Execute `nanobot plugins enable whatsapp` e depois `nanobot channels login whatsapp`
+- Escaneie o QR code em WhatsApp → Configurações → Dispositivos conectados
+- Defina em `channels.whatsapp.allowFrom` seu ID de remetente sem o `+` inicial e execute `nanobot gateway`
+- Guias antigos mencionam uma ponte em Node.js; a documentação atual informa que o WhatsApp não a usa mais. Verifique os termos do WhatsApp antes de automatizar uma conta pessoal
+- Execute `git clone https://github.com/HKUDS/nanobot.git`, `cd nanobot` e `docker compose up -d`
+- Leia a senha gerada da WebUI com `docker compose logs` e abra a porta 8765
+- Construa a imagem com o Dockerfile do repositório; a HKUDS não mantém imagens de terceiros no Docker Hub
+- Segurança e controle de acesso
+- **Decida quem pode escrever ao agente e o que ele pode acessar antes de conectar um app de chat.** Estes pontos vêm dos guias de configuração e implantação; a PromptQuorum não testou esses controles.
+- Nos canais com a lista comum de remetentes, omitir `allowFrom` exige um código de pareamento; `["*"]` libera qualquer pessoa
+- Mensagens diretas no Slack e no Mattermost são abertas por padrão, e grupos no WhatsApp e no Matrix respondem abertamente por padrão — revise esses ajustes
+- A configuração inicial grava `tools.restrictToWorkspace` como `true`; para isolar processos, a documentação recomenda também `tools.exec.sandbox` (`bwrap` no Linux, `seatbelt` no macOS)
+- Nenhum dos dois ajustes confina servidores MCP stdio iniciados separadamente: rode apenas servidores confiáveis
+- O arquivo Compose publica a porta 8765 na rede; restrinja-a com um firewall ou use um túnel SSH
+- quer um instalador de desktop — a documentação menciona um app Nanobot Desktop, mas a versão v0.5.0 no GitHub traz pacotes Python e builds da interface de terminal, não um instalador de desktop
+- quer um histórico longo e auditado de forma independente — o repositório do nanobot foi criado em fevereiro de 2026
+- Não é principalmente um app de desktop — é um serviço auto-hospedado que você configura, mais próximo do CrewAI ou do agent-zero em esforço de configuração do que de um app de chat de um clique
+- Não está livre da ressalva sobre estrelas — muitos repositórios no GitHub se chamam "nanobot"; confirme que está em github.com/HKUDS/nanobot antes de confiar em um número de estrelas
+- Um projeto distinto no GitHub — nanobot-ai/nanobot (agora obot-platform/nanobot), descrito como "Build MCP Agents" pela equipe Obot, criado em 16 de maio de 2025 — tem o mesmo nome. Esta análise cobre apenas o HKUDS/nanobot; confira a organização na URL do GitHub antes de instalar qualquer um.
+- ${starsFor('pt')('nanobot')} estrelas em um repositório criado em fevereiro de 2026 é incomumente rápido. Forks (cerca de 8.800), issues e pull requests abertas (cerca de 630) e mais de 300 colaboradores sugerem atividade em grande parte orgânica, mas esta análise não auditou o histórico de estrelas
+- O README cita Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, e-mail, Mattermost e Linear; a referência de apps de chat acrescenta, entre outros, QQ e Microsoft Teams (MVP, só mensagens diretas). A interface web e o terminal funcionam sem apps de chat.
+- Não. O nanobot-ai/nanobot (agora obot-platform/nanobot) é um projeto distinto e menor "Build MCP Agents" da equipe Obot, criado em 16 de maio de 2025. Esta análise trata do HKUDS/nanobot — confira a organização no GitHub antes de instalar.
+- ${starsFor('pt')('nanobot')} estrelas em um repositório criado em 1º de fevereiro de 2026 é incomumente rápido. Uma proporção de forks em torno de 17%, centenas de issues e pull requests abertas e mais de 300 colaboradores sugerem atividade em grande parte orgânica, mas esta análise não auditou o hi
+- Não como ajuste documentado. A documentação não descreve nenhuma opção `cache_control`. O guia de configuração diz "Cache hits still depend on the provider", e o indicador de contexto mostra acertos estimados. Consulte a documentação do seu provedor de modelo antes de presumir o cache.
+- Sim, segundo o README e a referência de apps de chat: ative com `nanobot plugins enable whatsapp`, vincule por QR code com `nanobot channels login whatsapp` e execute `nanobot gateway`. Um canal separado, WhatsApp Agent Platform, usa um token de API de agente.
+- Em parte. A WebUI aceita imagens, documentos e vídeos, mas a documentação informa que o agente ainda não consegue analisar o conteúdo de vídeos. A geração de imagens é ativada nas configurações. Quais entradas de imagem funcionam depende do modelo conectado.
+- Um gateway em Python atende a WebUI, o terminal e os apps de chat. As mensagens vão para um barramento, um loop de agente monta o contexto da sessão e um executor chama o modelo e as ferramentas. O nanobot não executa modelos: chama um provedor na nuvem ou um servidor local como Ollama, vLLM ou LM S
+- Esta análise não encontrou benchmarks de modelos ou de qualidade do projeto, e a PromptQuorum não executou nenhum. Os números de memória e velocidade do README e das notas de versão são dados dos desenvolvedores.
+- A versão mais recente é a v0.5.0, publicada em 7 de dezembro de 2026 segundo a [página de Releases do projeto](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0), e o repositório recebeu commits até 12 de dezembro de 2026. A PromptQuorum não testou esta versão.
+- O nanobot roda em Docker?
+- Sim. O guia de implantação usa o arquivo Docker Compose do repositório: clone o repositório, execute `docker compose up -d` e abra a porta 8765 com a senha exibida nos logs. Segundo a HKUDS, imagens de terceiros no Docker Hub não são mantidas pelo projeto.
+- Existe um app de desktop do nanobot?
+- A documentação do projeto menciona um app Nanobot Desktop, mas a versão v0.5.0 no GitHub não traz instalador de desktop. As formas documentadas são o script, uv, pip, o código-fonte e Docker.
+- O repositório de código-fonte canônico, sob licença MIT, com ${starsFor('pt')('nanobot')} estrelas.
+- https://github.com/HKUDS/nanobot/releases
+- Releases do nanobot no GitHub
+- Notas de versão e arquivos, incluindo a v0.5.0.
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- Guia de implantação do nanobot
+- Docker Compose e configuração como serviço.
+- nanobot v0.5.0はHKUDS製の無料・MITライセンスのセルフホスト型AIエージェント。MCP、記憶、WhatsAppなどのチャット連携を備える。ドキュメントの記載範囲を整理。
+- GitHubスター${starsFor('ja')('nanobot')}。2026年2月作成のリポジトリとしては異例の速さで、注意点は後述
+- ローカルモデル・WhatsApp・Dockerの接続
+- local-model-whatsapp-docker
+- GitHubスター${starsFor('ja')('nanobot')}。リポジトリは2026年2月1日作成で、異例に速い成長については後述の「nanobotが向いていないケース」で扱います
+- このプロジェクトを、Obotチームによる別の小規模プロジェクト「nanobot-ai/nanobot」（現obot-platform/nanobot、「Build MCP Agents」、2025年5月16日作成）と混同しないでください。本レビューの対象はHKUDS/nanobotです。インストール前にGitHubの組織名（HKUDS）を確認してください。
+- GitHub APIによる規模：スター${starsFor('ja')('nanobot')}、フォーク約8,800（フォーク比率約17%）、オープンなイシューとプルリクエスト約630件、コントリビューター300人超。最新リリースはv0.5.0（2026年12月7日）で、2026年12月12日にもコミットがあります
+- GitHubで「nanobot」を検索すると、フォークやコピーを含め同名のリポジトリが数多く見つかります。HKUDS/nanobot自体はおおむね自然な活動の兆し（フォーク比率、数百件のオープン項目、数百人のコントリビューター、直近のコミット）を示していますが、本レビューはスター履歴を独自に監査していません。スター数は急増中の値であり、独自に検証した数値ではないと扱ってください。
+- nanobotのドキュメントに書かれていること（と書かれていないこと）
+- **READMEはインストール、モデル、WhatsAppを含むチャットアプリ、デプロイを扱い、詳細はリポジトリのドキュメントにあります。プロンプトキャッシュの設定やモデルのベンチマークはどちらにも記載がありません。** ここでは[GitHubのREADME](https://github.com/HKUDS/nanobot)、同じリポジトリのdocsフォルダー、[nanobot.wiki](https://nanobot.wiki)を確認しています。
+- **アーキテクチャ：** READMEは "a single lightweight Python gateway and a WebUI" と説明しています。アーキテクチャのページによると、チャットチャネル、CLI、WebUIがメッセージバスに送信し、エージェントループがセッション・ワークスペース・コンテキストを管理し、ランナーがモデルとツールを呼び出します。
+- **MCP対応：** WebUIの「Apps」にはMCPのプリセットがあり、stdio・HTTP・SSEのサーバーを追加できます。`@`でサーバーを指定して利用します。v0.5.0のリリースノートでは、接続済みサーバーのツールを必要に応じて検出する機能が追加されました。MCP固有の信頼性の結果は公開されていません。
+- **プロンプトキャッシュ：** ドキュメントに`cache_control`の設定はなく、キャッシュヒット率も公開されていません。設定ガイドには "Cache hits still depend on the provider" とあり、WebUIのコンテキスト表示には推定キャッシュヒットが出ます。
+- **ストリーミング：** チャットアプリのリファレンスによると、DiscordとFeishuの返信は既定でストリーミングされます（`streaming`の既定値は`true`で、無効化も可能）。設定ガイドではモデルのストリームのアイドルタイムアウトが90秒です（`NANOBOT_STREAM_IDLE_TIMEOUT_S`）。
+- **マルチモーダルとファイル：** WebUIは画像、PDF、Office文書、MP4/WebM/MOV動画（1メッセージに1本、20 MiBまで）を受け付けます。ドキュメントによると、エージェントはまだ動画の内容を解析できません。画像生成は設定で有効にできます。
+- **チャットチャネル：** READMEはTelegram、Discord、Slack、Feishu、WeChat、WhatsApp、メール、Mattermost、Linearを挙げ、リファレンスにはQQ、WhatsApp Agent Platform、Microsoft Teams（MVP扱いでDMのみ）などもあります。
+- **信頼性：** ドキュメントには順序付きのフォールバックモデルチェーン（`agents.defaults.fallbackModels`）と配信の再試行（初回を含め3回、待機はランダムに最大1秒、次に最大2秒）が記載されています。制約として、ゲートウェイ停止中に逃した予定は再実行されず、未完了のサブタスクは再起動後に中断扱いになります。
+- **ベンチマーク：** 本レビューでは、プロジェクトが公開するモデルや品質のベンチマークは見つかりませんでした。READMEの画像説明には、同時8セッションのゲートウェイ1つで約149 MiBとあります（開発者の公表値）。本レビューは計測していません。
+- これはメインブランチのREADMEとドキュメントに基づくもので、最新リリース（v0.5.0）より先行している場合があります。機能に依存する前に[nanobot.wiki](https://nanobot.wiki)で公開版を確認してください。記載がないことは、機能がない証明ではありません。
+- git clone https://github.com/HKUDS/nanobot.git の後、仮想環境を作成しpip install -e .を実行
+- GitHubのREADMEによるとPython 3.11以降が必要です。ソースからのインストールにはGitも必要です。ターミナルUIはBunを使用し、ない場合はnanobotがダウンロードします。Node.jsは不要です。インストール後はブラウザ画面なら`nanobot webui`、ターミナルモードなら`nanobot`を実行します。
+- local-model-whatsapp-docker
+- ローカルモデル・WhatsApp・Dockerの接続
+- **よく検索される3つの設定は、ローカルのOllamaモデルの接続、WhatsAppの連携、Dockerでの運用です。** 手順はプロジェクトのドキュメントに基づきます。PromptQuorumは検証していません。
+- モデルを起動します（例：`ollama run llama3.2`）
+- Settings → Modelsでプリセットを追加するか、`~/.nanobot/config.json`で`providers.ollama.apiBase`を`http://localhost:11434/v1`にし、プロバイダー`ollama`のプリセットを使います
+- エージェントの操作に頼る前に、自分のタスクでモデルがツールをうまく使えるか確認します
+- Docker内の`localhost`はコンテナ自身を指すため、コンテナから到達できるアドレスを使います
+- `nanobot plugins enable whatsapp`の後、`nanobot channels login whatsapp`を実行します
+- WhatsApp → 設定 → リンク済みデバイスでQRコードを読み取ります
+- `channels.whatsapp.allowFrom`に先頭の`+`を除いた送信者IDを設定し、`nanobot gateway`を実行します
+- 古いガイドにはNode.jsブリッジが登場しますが、現在のドキュメントではWhatsAppは使いません。個人アカウントを自動化する前にWhatsAppの利用規約を確認してください
+- `git clone https://github.com/HKUDS/nanobot.git`、`cd nanobot`、`docker compose up -d`を実行します
+- `docker compose logs`で生成されたWebUIのパスワードを確認し、ポート8765を開きます
+- リポジトリのDockerfileからビルドします。Docker Hubの第三者イメージはHKUDSの管理対象外です
+- **チャットアプリを接続する前に、誰がエージェントに話しかけられ、何に触れられるかを決めてください。** 以下は設定ガイドとデプロイガイドに基づきます。PromptQuorumはこれらの制御を検証していません。
+- 共通の送信者許可リストを使うチャネルでは、`allowFrom`を省くとペアリングコードが必要になり、`["*"]`は誰でも許可します
+- SlackとMattermostのDMは既定で開放、WhatsAppとMatrixのグループは既定で誰にでも応答します。設定を確認してください
+- セットアップは`tools.restrictToWorkspace`を`true`にします。プロセス分離には、ドキュメントは`tools.exec.sandbox`（Linuxは`bwrap`、macOSは`seatbelt`）の併用を推奨しています
+- どちらの設定も、別に起動したstdio MCPサーバーは制限しません。信頼できるサーバーだけを使ってください
+- Composeファイルはポート8765をネットワークに公開します。ファイアウォールで制限するかSSHトンネルを使ってください
+- デスクトップ用インストーラーが欲しい：ドキュメントにはNanobot Desktopアプリの記述がありますが、GitHubのv0.5.0に含まれるのはPythonパッケージとターミナルUIのビルドで、デスクトップ用インストーラーはありません
+- 独立監査を経た長い実績が欲しい：nanobotのリポジトリは2026年2月に作成されました
+- 本来はデスクトップアプリではありません。自分で設定するセルフホスト型サービスで、導入の手間はワンクリックのチャットアプリよりCrewAIやagent-zeroに近いものです
+- 上で述べたスター数の注意点があります。GitHubには「nanobot」という名前のリポジトリが多いため、引用されたスター数を信じる前にgithub.com/HKUDS/nanobotかどうか確認してください
+- 別の無関係なGitHubプロジェクト「nanobot-ai/nanobot」（現obot-platform/nanobot、Obotチームが「Build MCP Agents」と説明、2025年5月16日作成）が同じ名前です。本レビューはHKUDS/nanobotのみを扱います。どちらをインストールする場合も、GitHubのURLで組織名を確認してください。
+- 2026年2月作成のリポジトリでスター${starsFor('ja')('nanobot')}は異例の速さです。フォーク（約8,800）、オープンなイシューとプルリクエスト（約630件）、300人超のコントリビューターはおおむね自然な活動を示唆しますが、本レビューはスター履歴を独自に監査していません。最新の数値はGitHubで確認してください。
+- READMEはTelegram、Discord、Slack、Feishu、WeChat、WhatsApp、メール、Mattermost、Linearを挙げ、チャットアプリのリファレンスにはQQやMicrosoft Teams（MVP、DMのみ）などもあります。WebUIとターミナルはチャットアプリなしで使えます。
+- いいえ。nanobot-ai/nanobot（現obot-platform/nanobot）はObotチームによる別の小規模な「Build MCP Agents」プロジェクトで、2025年5月16日に作成されました。本レビューの対象はHKUDS/nanobotです。インストール前にGitHubの組織名を確認してください。
+- 2026年2月1日作成のリポジトリでスター${starsFor('ja')('nanobot')}は異例の速さです。約17%のフォーク比率、数百件のオープンなイシューとプルリクエスト、300人超のコントリビューターはおおむね自然な活動を示唆しますが、本レビューはスター履歴を独自に監査していません。最新の数値はGitHubで確認してください。
+- 設定としては記載されていません。ドキュメントに`cache_control`の項目はありません。設定ガイドには "Cache hits still depend on the provider" とあり、WebUIのコンテキスト表示には推定キャッシュヒットが出ます。キャッシュを前提にする前に、モデル提供元のドキュメントを確認してください。
+- はい。READMEとチャットアプリのリファレンスによると、`nanobot plugins enable whatsapp`で有効化し、`nanobot channels login whatsapp`でQRコードによりリンクしてから`nanobot gateway`を実行します。別チャネルのWhatsApp Agent PlatformはエージェントAPIトークンを使います。
+- 部分的に対応しています。WebUIは画像、文書、動画を受け付けますが、ドキュメントによるとエージェントはまだ動画の内容を解析できません。画像生成は設定で有効にできます。使える画像入力は接続するモデルによります。
+- 1つのPythonゲートウェイがWebUI、ターミナル、チャットアプリを扱います。メッセージはメッセージバスに入り、エージェントループがセッションのコンテキストを組み立て、ランナーがモデルとツールを呼び出します。nanobot自体はモデルを実行せず、クラウドプロバイダーか、Ollama・vLLM・LM Studioなどのローカルサーバーを呼び出します。
+- 本レビューではプロジェクトのモデルや品質のベンチマークは見つからず、PromptQuorumも実施していません。READMEやリリースノートのメモリと速度の数値は開発者の公表値です。
+- [プロジェクトのReleasesページ](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0)によると、最新リリースは2026年12月7日公開のv0.5.0で、リポジトリには2026年12月12日にもコミットがあります。PromptQuorumはこのバージョンをテストしていません。
+- はい。デプロイガイドはリポジトリのDocker Composeファイルを使います。リポジトリをクローンして`docker compose up -d`を実行し、ログに表示されるパスワードでポート8765を開きます。HKUDSによると、Docker Hub上の第三者のイメージはプロジェクトが管理していません。
+- プロジェクトのドキュメントにはNanobot Desktopアプリの記述がありますが、GitHubのv0.5.0にデスクトップ用インストーラーは含まれていません。記載されている導入方法はインストールスクリプト、uv、pip、ソース、Dockerです。
+- スター${starsFor('ja')('nanobot')}を持つ、MITライセンスの正規ソースコードリポジトリ。
+- https://github.com/HKUDS/nanobot/releases
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- nanobot v0.5.0是HKUDS开发的免费、MIT许可的自托管AI智能体，支持MCP、记忆及WhatsApp等聊天渠道。梳理其文档已记载与未记载的功能。
+- GitHub星标数${starsFor('zh')('nanobot')}，仓库创建于2026年2月，增速异常快，下文有相关说明
+- local-model-whatsapp-docker
+- GitHub星标数${starsFor('zh')('nanobot')}，仓库创建于2026年2月1日；这一异常快的增长曲线将在下文"nanobot不适合什么场景"中讨论
+- 请勿将本项目与nanobot-ai/nanobot（现为obot-platform/nanobot）混淆，那是Obot团队另一个更小的"Build MCP Agents"项目，创建于2025年5月16日。本评测针对HKUDS/nanobot——安装前请核对GitHub组织名（HKUDS）。
+- 根据GitHub API的规模数据：星标${starsFor('zh')('nanobot')}、约8,800次派生（fork比率约17%）、约630个未关闭的议题和拉取请求、300多名贡献者；最新版本为v0.5.0（2026年12月7日），2026年12月12日仍有提交
+- 在GitHub上搜索"nanobot"会出现许多同名仓库，包括派生和复制版本。HKUDS/nanobot本身呈现出以有机活动为主的迹象（派生比率、数百个未关闭条目、数百名贡献者、近期提交），但本评测未独立审计其星标历史。请把星标数视为快速增长中的数字，而非经独立核实的数据。
+- **README涵盖安装、模型、包括WhatsApp在内的聊天应用和部署；细节见仓库文档。两者都没有提示缓存设置或模型基准测试的说明。** 本节核对了[GitHub README](https://github.com/HKUDS/nanobot)、同一仓库的docs文件夹以及[nanobot.wiki](https://nanobot.wiki)。
+- **架构：** README的描述是 "a single lightweight Python gateway and a WebUI"。架构页面说明了流程：聊天渠道、CLI和WebUI把消息发到消息总线，智能体循环管理会话、工作区和上下文，运行器调用模型和工具。
+- **MCP支持：** WebUI的"Apps"中提供内置MCP预设，也可添加stdio、HTTP或SSE服务器；用`@`提及服务器即可使用。v0.5.0发布说明增加了按需发现已连接服务器工具的功能。没有公布针对MCP的可靠性结果。
+- **提示缓存：** 文档没有`cache_control`设置，也未公布缓存命中数据。配置指南写道 "Cache hits still depend on the provider"，WebUI的上下文指示器显示估算的缓存命中。
+- **流式输出：** 据聊天应用参考，Discord和飞书的回复默认流式发送（`streaming`默认为`true`，可关闭）；配置指南为模型流设置了90秒的空闲超时（`NANOBOT_STREAM_IDLE_TIMEOUT_S`）。
+- **多模态与文件：** WebUI接受图片、PDF、Office文档和MP4/WebM/MOV视频（每条消息一个视频，最大20 MiB）；文档说明智能体目前还无法分析视频内容。图像生成可在设置中启用。
+- **聊天渠道：** README列出Telegram、Discord、Slack、飞书、微信、WhatsApp、邮件、Mattermost和Linear；聊天应用参考还包括QQ、WhatsApp Agent Platform和Microsoft Teams（标注为MVP，仅支持私信）等。
+- **可靠性：** 文档描述了有序的备用模型链（`agents.defaults.fallbackModels`）和消息投递重试（含首次共3次，等待时间随机，最长分别为1秒和2秒）。文档也写明了限制：网关停机期间错过的定时任务不会补跑，未完成的子任务在重启后会标记为中断。
+- **基准测试：** 本评测未发现项目公布的模型或质量基准测试。README图注称单个网关运行8个并发会话约占149 MiB（开发者数据）；本评测未做任何测量。
+- 以上反映主分支的README和文档，主分支可能领先于最新版本（v0.5.0），依赖某项功能前请在[nanobot.wiki](https://nanobot.wiki)查看已发布版本。没有文档并不证明功能不存在。
+- git clone https://github.com/HKUDS/nanobot.git，创建虚拟环境后执行pip install -e .
+- 据GitHub README，需要Python 3.11或更高版本。从源码安装还需要Git；终端界面使用Bun，缺少时nanobot会自动下载，无需Node.js。安装后运行`nanobot webui`打开浏览器界面，或运行`nanobot`进入终端模式。
+- local-model-whatsapp-docker
+- **常见的三种设置是：接入本地Ollama模型、关联WhatsApp、在Docker中运行。** 步骤来自项目文档；PromptQuorum未做测试。
+- 启动一个模型，例如`ollama run llama3.2`
+- 在Settings → Models中添加预设，或在`~/.nanobot/config.json`中把`providers.ollama.apiBase`设为`http://localhost:11434/v1`，并使用提供商为`ollama`的预设
+- 在依赖智能体操作前，先用自己的任务确认该模型能否正确使用工具
+- 在Docker中，`localhost`指容器本身，请使用容器能访问到的地址
+- 运行`nanobot plugins enable whatsapp`，再运行`nanobot channels login whatsapp`
+- 在WhatsApp → 设置 → 已关联设备中扫描二维码
+- 在`channels.whatsapp.allowFrom`中填入不带开头`+`的发送者ID，然后运行`nanobot gateway`
+- 旧教程提到Node.js桥接程序；当前文档称WhatsApp已不再使用。自动化个人账号前请查看WhatsApp的条款
+- 运行`git clone https://github.com/HKUDS/nanobot.git`、`cd nanobot`、`docker compose up -d`
+- 用`docker compose logs`查看生成的WebUI密码，然后打开8765端口
+- 请用仓库中的Dockerfile构建；HKUDS不维护Docker Hub上的第三方镜像
+- **接入聊天应用之前，先确定谁可以给智能体发消息，以及它能访问什么。** 以下内容来自配置和部署指南；PromptQuorum未测试这些控制措施。
+- 在使用通用发送者白名单的渠道上，省略`allowFrom`需要配对码；`["*"]`则允许任何人
+- Slack和Mattermost的私信默认开放，WhatsApp和Matrix群组默认公开回复——请检查这些设置
+- 初始设置会把`tools.restrictToWorkspace`写为`true`；要做进程隔离，文档建议同时设置`tools.exec.sandbox`（Linux用`bwrap`，macOS用`seatbelt`）
+- 这两项设置都无法限制单独启动的stdio MCP服务器，请只运行可信的服务器
+- Compose文件会把8765端口开放到网络，请用防火墙限制或使用SSH隧道
+- 想要桌面安装程序——文档提到Nanobot Desktop应用，但GitHub上的v0.5.0只提供Python软件包和终端界面构建，没有桌面安装程序
+- 想要经过长期独立审计的记录——nanobot仓库创建于2026年2月
+- 它主要不是桌面应用，而是需要自行配置的自托管服务，部署工作量更接近CrewAI或agent-zero，而非一键式聊天应用
+- 上述星标数的注意事项同样适用——GitHub上有很多名为"nanobot"的仓库，引用星标数前请确认看的是github.com/HKUDS/nanobot
+- 另一个无关的GitHub项目nanobot-ai/nanobot（现为obot-platform/nanobot，Obot团队称之为"Build MCP Agents"，创建于2025年5月16日）使用同一名称。本评测仅涵盖HKUDS/nanobot；安装任一项目前请核对GitHub网址中的组织名。
+- 一个2026年2月创建的仓库拥有${starsFor('zh')('nanobot')}星标，增速异常快。派生（约8,800）、未关闭的议题和拉取请求（约630个）以及300多名贡献者说明活动以有机为主，但本评测未独立审计星标历史——请在GitHub上核对当前数字。
+- README列出Telegram、Discord、Slack、飞书、微信、WhatsApp、邮件、Mattermost和Linear；聊天应用参考还包括QQ和Microsoft Teams（MVP，仅私信）等。WebUI和终端无需任何聊天应用即可使用。
+- 不是。nanobot-ai/nanobot（现为obot-platform/nanobot）是Obot团队另一个更小的"Build MCP Agents"项目，创建于2025年5月16日。本评测针对HKUDS/nanobot——安装前请核对GitHub组织名。
+- 一个创建于2026年2月1日的仓库拥有${starsFor('zh')('nanobot')}星标，增速异常快。约17%的fork比率、数百个未关闭的议题和拉取请求以及300多名贡献者说明活动以有机为主，但本评测未独立审计星标历史——请在GitHub上核对当前数字。
+- 文档中没有相应设置。文档未描述`cache_control`选项。配置指南写道 "Cache hits still depend on the provider"，WebUI上下文指示器显示估算的缓存命中。在假定缓存生效前，请查阅模型提供商的文档。
+- 支持。据README和聊天应用参考：用`nanobot plugins enable whatsapp`启用，用`nanobot channels login whatsapp`扫码关联，然后运行`nanobot gateway`。另有WhatsApp Agent Platform渠道，使用智能体API令牌。
+- 部分支持。WebUI接受图片、文档和视频，但文档说明智能体尚无法分析视频内容。图像生成可在设置中启用。能用哪些图像输入取决于所连接的模型。
+- 一个Python网关同时服务WebUI、终端和聊天应用。消息进入消息总线，智能体循环构建会话上下文，运行器调用模型和工具。nanobot本身不运行模型，而是调用云端提供商或Ollama、vLLM、LM Studio等本地服务器。
+- 本评测未发现项目公布的模型或质量基准测试，PromptQuorum也没有做过测试。README和发布说明中的内存与速度数字为开发者数据。
+- 据[项目Releases页面](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0)，最新版本v0.5.0发布于2026年12月7日，仓库在2026年12月12日仍有提交。PromptQuorum未测试此版本。
+- 可以。部署指南使用仓库中的Docker Compose文件：克隆仓库，运行`docker compose up -d`，再用日志中显示的密码打开8765端口。HKUDS表示Docker Hub上的第三方镜像不由项目维护。
+- 项目文档提到Nanobot Desktop应用，但GitHub上的v0.5.0不含桌面安装程序。文档记载的安装方式有安装脚本、uv、pip、源码和Docker。
+- 权威源码仓库，采用MIT许可证，星标数${starsFor('zh')('nanobot')}。
+- https://github.com/HKUDS/nanobot/releases
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- nanobot v0.5.0 وكيل ذكاء اصطناعي ذاتي الاستضافة ومجاني بترخيص MIT مع MCP وذاكرة وقنوات دردشة مثل WhatsApp. ما الذي يغطيه توثيقه وما الذي لا يغطيه.
+- ${starsFor('ar')('nanobot')} نجمة على GitHub لمستودع أُنشئ في فبراير 2026 — وتيرة سريعة بشكل غير معتاد، مع التحفظ الموضح أدناه
+- ربط نموذج محلي أو WhatsApp أو Docker
+- local-model-whatsapp-docker
+- ${starsFor('ar')('nanobot')} نجمة على GitHub لمستودع أُنشئ في 1 فبراير 2026 — منحنى نمو سريع بشكل غير معتاد يتناوله قسم "ما لا يصلح له nanobot" أدناه
+- لا تخلط بين هذا المشروع وبين nanobot-ai/nanobot (أصبح الآن obot-platform/nanobot)، وهو مشروع منفصل أصغر بعنوان "Build MCP Agents" من فريق Obot، أُنشئ في 16 مايو 2025. تتناول هذه المراجعة HKUDS/nanobot — تحقق من اسم المنظمة على GitHub ‏(HKUDS) قبل التثبيت.
+- الحجم حسب GitHub API: ${starsFor('ar')('nanobot')} نجمة، ونحو 8,800 تفرّع (نسبة تفرّع تقارب 17٪)، ونحو 630 مشكلة وطلب دمج مفتوح، وأكثر من 300 مساهم؛ أحدث إصدار v0.5.0 (7 ديسمبر 2026)، مع تحديثات على المستودع حتى 12 ديسمبر 2026
+- يُظهر البحث عن "nanobot" في GitHub مستودعات كثيرة أخرى بالاسم نفسه، منها تفرّعات ونسخ. ويبدو نشاط HKUDS/nanobot عضويًا في معظمه (نسبة التفرّع، ومئات العناصر المفتوحة، ومئات المساهمين، وتحديثات حديثة)، لكن هذه المراجعة لم تدقق تاريخ النجوم بشكل مستقل. تعامل مع عدد النجوم كرقم ينمو بسرعة لا كرقم موثّق
+- ما الذي يوثّقه nanobot (وما الذي لا يوثّقه)
+- **يغطي ملف README التثبيت والنماذج وتطبيقات الدردشة بما فيها WhatsApp والنشر، وتوجد التفاصيل في توثيق المستودع. ولا يوثّق أيٌّ منهما إعدادات prompt caching أو اختبارات أداء للنماذج.** يفحص هذا القسم [README على GitHub](https://github.com/HKUDS/nanobot) ومجلد docs في المستودع نفسه و[nanobot.wiki](htt
+- **البنية:** يصف README المشروع بأنه "a single lightweight Python gateway and a WebUI". وتوضح صفحة البنية المسار: ترسل قنوات الدردشة وCLI وWebUI الرسائل إلى ناقل رسائل، وتدير حلقة الوكيل الجلسة ومساحة العمل والسياق، ثم يستدعي المنفّذ النموذج والأدوات.
+- **دعم MCP:** يوفر قسم "Apps" في WebUI إعدادات MCP جاهزة ويتيح إضافة خوادم stdio أو HTTP أو SSE؛ اذكر الخادم بالرمز `@` لاستخدامه. وتضيف ملاحظات الإصدار v0.5.0 اكتشاف أدوات الخوادم المتصلة عند الحاجة. لا توجد نتائج موثوقية منشورة خاصة بـMCP.
+- **Prompt caching:** لا يصف التوثيق إعداد `cache_control` ولا ينشر أرقام إصابات الذاكرة المؤقتة. يقول دليل الإعداد "Cache hits still depend on the provider"، ويعرض مؤشر السياق في WebUI إصابات تقديرية.
+- **البث:** وفق مرجع تطبيقات الدردشة، تُبث ردود Discord وFeishu افتراضيًا (قيمة `streaming` هي `true` ويمكن إيقافها)، ويحدد دليل الإعداد مهلة خمول 90 ثانية لبث النموذج (`NANOBOT_STREAM_IDLE_TIMEOUT_S`).
+- **تعدد الوسائط والملفات:** تقبل WebUI الصور وملفات PDF ومستندات Office ومقاطع MP4/WebM/MOV (مقطع واحد لكل رسالة حتى 20 MiB)، ويذكر التوثيق أن الوكيل لا يستطيع تحليل محتوى الفيديو بعد. ويمكن تفعيل توليد الصور من الإعدادات.
+- **قنوات الدردشة:** يذكر README قنوات Telegram وDiscord وSlack وFeishu وWeChat وWhatsApp والبريد وMattermost وLinear، ويضيف مرجع التطبيقات قنوات أخرى منها QQ وWhatsApp Agent Platform وMicrosoft Teams (موسومة كنسخة أولية MVP للرسائل المباشرة فقط).
+- **الموثوقية:** يصف التوثيق سلسلة مرتبة من النماذج الاحتياطية (`agents.defaults.fallbackModels`) ومحاولات إعادة التسليم (3 محاولات تشمل الأولى، بفواصل عشوائية تصل إلى 1 ثانية ثم 2 ثانية). ويذكر حدودًا: المواعيد المجدولة الفائتة أثناء توقف البوابة لا تُعاد، والمهام الفرعية غير المكتملة تُعلَّم كمنقطعة
+- **اختبارات الأداء:** لم تجد هذه المراجعة اختبارات منشورة من المشروع لجودة النماذج. ويذكر تعليق الصورة في README نحو 149 MiB لبوابة واحدة مع 8 جلسات متزامنة (رقم من المطوّر)؛ ولم تُجرِ هذه المراجعة أي قياس.
+- يعكس هذا README والتوثيق في الفرع الرئيسي الذي قد يسبق أحدث إصدار (v0.5.0)، لذا راجع النسخة المنشورة في [nanobot.wiki](https://nanobot.wiki) قبل الاعتماد على ميزة. وغياب التوثيق لا يثبت غياب الميزة.
+- git clone https://github.com/HKUDS/nanobot.git، ثم أنشئ بيئة افتراضية ونفّذ pip install -e .
+- يتطلب Python 3.11 أو أحدث حسب README على GitHub. ويتطلب التثبيت من المصدر Git أيضًا؛ وتستخدم واجهة الطرفية Bun الذي ينزّله nanobot عند غيابه، ولا حاجة إلى Node.js. بعد التثبيت شغّل `nanobot webui` لواجهة المتصفح أو `nanobot` لوضع الطرفية.
+- local-model-whatsapp-docker
+- ربط نموذج محلي أو WhatsApp أو Docker
+- **ثلاثة إعدادات تغطي أكثر عمليات البحث: ربط نموذج Ollama محلي، أو ربط WhatsApp، أو التشغيل في Docker.** الخطوات من توثيق المشروع؛ ولم تختبرها PromptQuorum.
+- شغّل نموذجًا، مثلًا `ollama run llama3.2`
+- أضف إعدادًا مسبقًا في Settings → Models، أو اضبط في `~/.nanobot/config.json` القيمة `providers.ollama.apiBase` على `http://localhost:11434/v1` واستخدم إعدادًا بمزوّد `ollama`
+- تأكد في مهامك من أن النموذج يستخدم الأدوات جيدًا قبل الاعتماد على أفعال الوكيل
+- داخل Docker يشير `localhost` إلى الحاوية نفسها، فاستخدم عنوانًا تصل إليه الحاوية
+- نفّذ `nanobot plugins enable whatsapp` ثم `nanobot channels login whatsapp`
+- امسح رمز QR من WhatsApp ← الإعدادات ← الأجهزة المرتبطة
+- اضبط `channels.whatsapp.allowFrom` على معرّف المرسل دون `+` في البداية ثم شغّل `nanobot gateway`
+- تذكر الأدلة القديمة جسر Node.js، ويقول التوثيق الحالي إن WhatsApp لم يعد يستخدمه. راجع شروط WhatsApp قبل أتمتة حساب شخصي
+- نفّذ `git clone https://github.com/HKUDS/nanobot.git` ثم `cd nanobot` ثم `docker compose up -d`
+- اقرأ كلمة مرور WebUI المولّدة عبر `docker compose logs` ثم افتح المنفذ 8765
+- ابنِ الصورة من Dockerfile في المستودع؛ فـHKUDS لا تصون صور الأطراف الثالثة على Docker Hub
+- **حدّد من يمكنه مراسلة الوكيل وما الذي يمكنه الوصول إليه قبل ربط تطبيق دردشة.** هذه النقاط من دليلي الإعداد والنشر؛ ولم تختبر PromptQuorum هذه الضوابط.
+- في القنوات التي تستخدم قائمة المرسلين المسموح بهم المشتركة، يتطلب حذف `allowFrom` رمز اقتران، بينما تسمح `["*"]` للجميع
+- الرسائل المباشرة في Slack وMattermost مفتوحة افتراضيًا، ومجموعات WhatsApp وMatrix ترد على الجميع افتراضيًا — راجع هذه الإعدادات
+- يضبط الإعداد الأولي `tools.restrictToWorkspace` على `true`، ولعزل العمليات يوصي التوثيق أيضًا بإعداد `tools.exec.sandbox` ‏(`bwrap` على Linux و`seatbelt` على macOS)
+- لا يقيّد أيٌّ من الإعدادين خوادم MCP من نوع stdio المشغّلة بشكل منفصل، فشغّل الخوادم الموثوقة فقط
+- ينشر ملف Compose المنفذ 8765 على الشبكة، فقيّده بجدار حماية أو استخدم نفق SSH
+- كنت تريد مثبّتًا لسطح المكتب — يذكر التوثيق تطبيق Nanobot Desktop، لكن الإصدار v0.5.0 على GitHub يقدّم حزم Python ونسخ واجهة الطرفية دون مثبّت لسطح المكتب
+- كنت تريد سجلًا طويلًا مدققًا بشكل مستقل — أُنشئ مستودع nanobot في فبراير 2026
+- ليس تطبيق سطح مكتب في المقام الأول — بل خدمة ذاتية الاستضافة تحتاج إلى إعداد، وجهد إعدادها أقرب إلى CrewAI أو agent-zero منه إلى تطبيق دردشة بنقرة واحدة
+- ينطبق عليه تحفظ عدد النجوم المذكور أعلاه — تحمل مستودعات كثيرة على GitHub اسم "nanobot"، فتأكد أنك تنظر إلى github.com/HKUDS/nanobot قبل الوثوق بأي رقم
+- يوجد مشروع منفصل لا علاقة له — nanobot-ai/nanobot (أصبح الآن obot-platform/nanobot)، يصفه فريق Obot بعبارة "Build MCP Agents"، أُنشئ في 16 مايو 2025 — بالاسم نفسه. تغطي هذه المراجعة HKUDS/nanobot فقط؛ تحقق من اسم المنظمة في رابط GitHub قبل تثبيت أيٍّ منهما.
+- ${starsFor('ar')('nanobot')} نجمة لمستودع أُنشئ في فبراير 2026 وتيرة سريعة بشكل غير معتاد. تشير التفرّعات (نحو 8,800) والمشكلات وطلبات الدمج المفتوحة (نحو 630) وأكثر من 300 مساهم إلى نشاط عضوي في معظمه، لكن هذه المراجعة لم تدقق تاريخ النجوم — تحقق من الأرقام الحالية على GitHub.
+- يذكر README قنوات Telegram وDiscord وSlack وFeishu وWeChat وWhatsApp والبريد وMattermost وLinear، ويضيف مرجع التطبيقات قنوات منها QQ وMicrosoft Teams (نسخة أولية للرسائل المباشرة فقط). وتعمل واجهة الويب والطرفية دون أي تطبيق دردشة.
+- لا. nanobot-ai/nanobot (أصبح الآن obot-platform/nanobot) مشروع منفصل أصغر بعنوان "Build MCP Agents" من فريق Obot، أُنشئ في 16 مايو 2025. تتناول هذه المراجعة HKUDS/nanobot — تحقق من اسم المنظمة على GitHub قبل التثبيت.
+- ${starsFor('ar')('nanobot')} نجمة لمستودع أُنشئ في 1 فبراير 2026 وتيرة سريعة بشكل غير معتاد. تشير نسبة تفرّع تقارب 17٪ ومئات المشكلات وطلبات الدمج المفتوحة وأكثر من 300 مساهم إلى نشاط عضوي في معظمه، لكن هذه المراجعة لم تدقق تاريخ النجوم — تحقق من الأرقام الحالية على GitHub.
+- لا يوجد إعداد موثّق لذلك. لا يصف التوثيق خيار `cache_control`. يقول دليل الإعداد "Cache hits still depend on the provider"، ويعرض مؤشر السياق إصابات تقديرية. راجع توثيق مزوّد النموذج قبل افتراض عمل التخزين المؤقت.
+- نعم، وفق README ومرجع تطبيقات الدردشة: فعّله بالأمر `nanobot plugins enable whatsapp`، واربطه برمز QR عبر `nanobot channels login whatsapp`، ثم شغّل `nanobot gateway`. وهناك قناة منفصلة هي WhatsApp Agent Platform تستخدم رمز API للوكيل.
+- جزئيًا. تقبل WebUI الصور والمستندات والفيديو، لكن التوثيق يذكر أن الوكيل لا يستطيع تحليل محتوى الفيديو بعد. ويمكن تفعيل توليد الصور من الإعدادات. وتتوقف مدخلات الصور العاملة على النموذج المتصل.
+- تخدم بوابة Python واحدة واجهة WebUI والطرفية وتطبيقات الدردشة. تذهب الرسائل إلى ناقل رسائل، وتبني حلقة الوكيل سياق الجلسة، ويستدعي المنفّذ النموذج والأدوات. ولا يشغّل nanobot النماذج بنفسه، بل يستدعي مزوّدًا سحابيًا أو خادمًا محليًا مثل Ollama أو vLLM أو LM Studio.
+- لم تجد هذه المراجعة اختبارات أداء للنماذج أو الجودة من المشروع، ولم تُجرِ PromptQuorum أيًّا منها. وأرقام الذاكرة والسرعة في README وملاحظات الإصدار مصدرها المطوّرون.
+- أحدث إصدار هو v0.5.0 المنشور في 7 ديسمبر 2026 وفق [صفحة إصدارات المشروع](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0)، وتلقّى المستودع تحديثات حتى 12 ديسمبر 2026. لم تختبر PromptQuorum هذا الإصدار.
+- هل يعمل nanobot في Docker؟
+- نعم. يستخدم دليل النشر ملف Docker Compose في المستودع: انسخ المستودع ونفّذ `docker compose up -d` ثم افتح المنفذ 8765 بكلمة المرور الظاهرة في السجلات. وتقول HKUDS إن صور الأطراف الثالثة على Docker Hub لا يصونها المشروع.
+- هل يوجد تطبيق سطح مكتب لـnanobot؟
+- يذكر توثيق المشروع تطبيق Nanobot Desktop، لكن الإصدار v0.5.0 على GitHub لا يتضمن مثبّتًا لسطح المكتب. وطرق التثبيت الموثقة هي سكربت التثبيت وuv وpip والمصدر وDocker.
+- مستودع الكود المصدري المرجعي، برخصة MIT، مع ${starsFor('ar')('nanobot')} نجمة.
+- https://github.com/HKUDS/nanobot/releases
+- إصدارات nanobot على GitHub
+- ملاحظات الإصدارات والملفات، ومنها v0.5.0.
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
+- Docker Compose وإعداد الخدمة.
+- nanobot v0.5.0은 HKUDS가 만든 무료 MIT 라이선스 셀프호스팅 AI 에이전트로, MCP·메모리·WhatsApp 등 채팅 채널을 지원합니다. 문서가 다루는 범위를 정리합니다.
+- GitHub 스타 ${starsFor('ko')('nanobot')}개. 2026년 2월에 생성된 저장소치고는 이례적으로 빠른 속도이며, 유의사항은 아래에서 설명합니다
+- local-model-whatsapp-docker
+- GitHub 스타 ${starsFor('ko')('nanobot')}개, 저장소는 2026년 2월 1일에 생성되었습니다. 이례적으로 빠른 성장은 아래 "nanobot이 적합하지 않은 경우"에서 다룹니다
+- 이 프로젝트를 Obot 팀의 별개 소규모 "Build MCP Agents" 프로젝트인 nanobot-ai/nanobot(현재 obot-platform/nanobot, 2025년 5월 16일 생성)과 혼동하지 마십시오. 본 리뷰는 HKUDS/nanobot을 다룹니다. 설치 전에 GitHub 조직 이름(HKUDS)을 확인하십시오.
+- GitHub API 기준 규모: 스타 ${starsFor('ko')('nanobot')}개, 포크 약 8,800개(포크 비율 약 17%), 미해결 이슈와 풀 리퀘스트 약 630건, 기여자 300명 이상. 최신 릴리스는 v0.5.0(2026년 12월 7일)이며 2026년 12월 12일에도 커밋이 있었습니다
+- GitHub에서 "nanobot"을 검색하면 포크와 복사본을 포함해 같은 이름의 저장소가 많이 나옵니다. HKUDS/nanobot 자체는 대체로 자연스러운 활동 징후(포크 비율, 수백 건의 미해결 항목, 수백 명의 기여자, 최근 커밋)를 보이지만, 본 리뷰는 스타 이력을 독립적으로 감사하지 않았습니다. 스타 수는 빠르게 늘고 있는 수치로 보고, 독립 검증된 값으로 간주하지 마십시오.
+- nanobot 문서가 다루는 것과 다루지 않는 것
+- **README는 설치, 모델, WhatsApp을 포함한 채팅 앱, 배포를 다루며 세부 내용은 저장소 문서에 있습니다. 두 곳 모두 프롬프트 캐싱 설정이나 모델 벤치마크는 문서화하지 않습니다.** 이 절은 [GitHub README](https://github.com/HKUDS/nanobot), 같은 저장소의 docs 폴더, [nanobot.wiki](https://nanobot.wiki)를 확인한 것입니다.
+- **아키텍처:** README는 "a single lightweight Python gateway and a WebUI"라고 설명합니다. 아키텍처 문서에 따르면 채팅 채널, CLI, WebUI가 메시지 버스로 메시지를 보내고, 에이전트 루프가 세션·작업 공간·컨텍스트를 관리하며, 러너가 모델과 도구를 호출합니다.
+- **MCP 지원:** WebUI의 "Apps"에는 MCP 프리셋이 있고 stdio, HTTP, SSE 서버를 추가할 수 있습니다. `@`로 서버를 지정해 사용합니다. v0.5.0 릴리스 노트에는 연결된 서버의 도구를 필요할 때 찾는 기능이 추가되었습니다. MCP 관련 안정성 결과는 공개되어 있지 않습니다.
+- **프롬프트 캐싱:** 문서에는 `cache_control` 설정이 없고 캐시 적중 수치도 공개되지 않았습니다. 설정 가이드에는 "Cache hits still depend on the provider"라고 되어 있으며 WebUI 컨텍스트 표시에는 추정 캐시 적중이 나옵니다.
+- **스트리밍:** 채팅 앱 레퍼런스에 따르면 Discord와 Feishu 답장은 기본적으로 스트리밍됩니다(`streaming` 기본값은 `true`이며 끌 수 있음). 설정 가이드는 모델 스트림의 유휴 제한 시간을 90초로 둡니다(`NANOBOT_STREAM_IDLE_TIMEOUT_S`).
+- **멀티모달 및 파일:** WebUI는 이미지, PDF, Office 문서, MP4/WebM/MOV 동영상(메시지당 1개, 최대 20 MiB)을 받습니다. 문서에 따르면 에이전트는 아직 동영상 내용을 분석할 수 없습니다. 이미지 생성은 설정에서 켤 수 있습니다.
+- **채팅 채널:** README는 Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, 이메일, Mattermost, Linear를 언급하며, 레퍼런스에는 QQ, WhatsApp Agent Platform, Microsoft Teams(MVP로 표시, DM 전용) 등도 있습니다.
+- **안정성:** 문서에는 순서가 있는 대체 모델 체인(`agents.defaults.fallbackModels`)과 메시지 전송 재시도(첫 전송 포함 3회, 대기 시간은 무작위로 최대 1초, 이후 2초)가 설명되어 있습니다. 한계도 명시되어 있습니다. 게이트웨이가 꺼져 있는 동안 놓친 예약은 다시 실행되지 않고, 끝나지 않은 하위 작업은 재시작 후 중단으로 표시됩니다.
+- **벤치마크:** 본 리뷰는 프로젝트가 공개한 모델·품질 벤치마크를 찾지 못했습니다. README 이미지 설명에는 동시 세션 8개의 게이트웨이 하나가 약 149 MiB라고 되어 있습니다(개발자 발표 수치). 본 리뷰는 측정하지 않았습니다.
+- 이는 메인 브랜치의 README와 문서를 반영하며, 메인 브랜치는 최신 릴리스(v0.5.0)보다 앞설 수 있습니다. 기능에 의존하기 전에 [nanobot.wiki](https://nanobot.wiki)에서 배포 버전을 확인하십시오. 문서에 없다고 기능이 없다는 뜻은 아닙니다.
+- git clone https://github.com/HKUDS/nanobot.git 후 가상 환경을 만들고 pip install -e . 실행
+- GitHub README에 따르면 Python 3.11 이상이 필요합니다. 소스 설치에는 Git도 필요합니다. 터미널 UI는 Bun을 사용하며 없으면 nanobot이 내려받고, Node.js는 필요하지 않습니다. 설치 후 브라우저 화면은 `nanobot webui`, 터미널 모드는 `nanobot`을 실행합니다.
+- local-model-whatsapp-docker
+- **자주 검색되는 설정 세 가지는 로컬 Ollama 모델 연결, WhatsApp 연동, Docker 실행입니다.** 절차는 프로젝트 문서에 따른 것이며 PromptQuorum은 테스트하지 않았습니다.
+- 모델을 실행합니다. 예: `ollama run llama3.2`
+- Settings → Models에서 프리셋을 추가하거나 `~/.nanobot/config.json`에서 `providers.ollama.apiBase`를 `http://localhost:11434/v1`로 설정하고 제공자가 `ollama`인 프리셋을 사용합니다
+- 에이전트 동작에 의존하기 전에 자신의 작업에서 모델이 도구를 잘 쓰는지 확인합니다
+- Docker 안의 `localhost`는 컨테이너 자신이므로 컨테이너에서 접근 가능한 주소를 사용합니다
+- `nanobot plugins enable whatsapp`를 실행한 뒤 `nanobot channels login whatsapp`를 실행합니다
+- WhatsApp → 설정 → 연결된 기기에서 QR 코드를 스캔합니다
+- `channels.whatsapp.allowFrom`에 앞의 `+`를 뺀 발신자 ID를 넣고 `nanobot gateway`를 실행합니다
+- 예전 가이드에는 Node.js 브리지가 나오지만 현재 문서에 따르면 WhatsApp은 더 이상 사용하지 않습니다. 개인 계정을 자동화하기 전에 WhatsApp 약관을 확인하십시오
+- `git clone https://github.com/HKUDS/nanobot.git`, `cd nanobot`, `docker compose up -d`를 실행합니다
+- `docker compose logs`로 생성된 WebUI 비밀번호를 확인하고 8765 포트를 엽니다
+- 저장소의 Dockerfile로 빌드하십시오. Docker Hub의 제3자 이미지는 HKUDS가 관리하지 않습니다
+- **채팅 앱을 연결하기 전에 누가 에이전트에 메시지를 보낼 수 있고 무엇에 접근할 수 있는지 정하십시오.** 아래 내용은 설정 및 배포 가이드에 따른 것이며 PromptQuorum은 이 제어 기능을 테스트하지 않았습니다.
+- 공통 발신자 허용 목록을 쓰는 채널에서는 `allowFrom`을 생략하면 페어링 코드가 필요하고, `["*"]`는 누구나 허용합니다
+- Slack과 Mattermost의 DM은 기본적으로 열려 있고 WhatsApp과 Matrix 그룹은 기본적으로 누구에게나 응답하므로 설정을 확인하십시오
+- 초기 설정은 `tools.restrictToWorkspace`를 `true`로 기록합니다. 프로세스 격리를 위해 문서는 `tools.exec.sandbox`(Linux는 `bwrap`, macOS는 `seatbelt`)도 권장합니다
+- 두 설정 모두 별도로 실행한 stdio MCP 서버는 제한하지 않으므로 신뢰할 수 있는 서버만 실행하십시오
+- Compose 파일은 8765 포트를 네트워크에 공개하므로 방화벽으로 제한하거나 SSH 터널을 사용하십시오
+- 데스크톱 설치 프로그램을 원하는 경우 — 문서에는 Nanobot Desktop 앱이 언급되지만 GitHub의 v0.5.0에는 Python 패키지와 터미널 UI 빌드만 있고 데스크톱 설치 프로그램은 없습니다
+- 독립적으로 감사된 오랜 이력을 원하는 경우 — nanobot 저장소는 2026년 2월에 생성되었습니다
+- 본래 데스크톱 앱이 아닙니다. 직접 설정하는 셀프호스팅 서비스로, 설정 부담은 원클릭 채팅 앱보다 CrewAI나 agent-zero에 가깝습니다
+- 위의 스타 수 유의사항이 적용됩니다. GitHub에는 "nanobot"이라는 저장소가 많으므로 인용된 스타 수를 믿기 전에 github.com/HKUDS/nanobot인지 확인하십시오
+- 별개의 GitHub 프로젝트인 nanobot-ai/nanobot(현재 obot-platform/nanobot, Obot 팀이 "Build MCP Agents"로 설명, 2025년 5월 16일 생성)이 같은 이름을 씁니다. 본 리뷰는 HKUDS/nanobot만 다룹니다. 어느 쪽이든 설치 전에 GitHub URL의 조직 이름을 확인하십시오.
+- 2026년 2월에 생성된 저장소가 ${starsFor('ko')('nanobot')} 스타를 보유한 것은 이례적으로 빠릅니다. 포크(약 8,800), 미해결 이슈와 풀 리퀘스트(약 630건), 300명 이상의 기여자는 대체로 자연스러운 활동을 시사하지만, 본 리뷰는 스타 이력을 감사하지 않았습니다. 현재 수치는 GitHub에서 확인하십시오.
+- README는 Telegram, Discord, Slack, Feishu, WeChat, WhatsApp, 이메일, Mattermost, Linear를 언급하며, 채팅 앱 레퍼런스에는 QQ와 Microsoft Teams(MVP, DM 전용) 등도 있습니다. 웹 UI와 터미널은 채팅 앱 없이도 동작합니다.
+- 아닙니다. nanobot-ai/nanobot(현재 obot-platform/nanobot)은 Obot 팀의 별개 소규모 "Build MCP Agents" 프로젝트로 2025년 5월 16일에 생성되었습니다. 본 리뷰는 HKUDS/nanobot을 다루므로 설치 전에 GitHub 조직 이름을 확인하십시오.
+- 2026년 2월 1일에 생성된 저장소가 ${starsFor('ko')('nanobot')} 스타를 보유한 것은 이례적으로 빠릅니다. 약 17%의 포크 비율, 수백 건의 미해결 이슈와 풀 리퀘스트, 300명 이상의 기여자는 대체로 자연스러운 활동을 시사하지만, 본 리뷰는 스타 이력을 감사하지 않았습니다. 현재 수치는 GitHub에서 확인하십시오.
+- 문서화된 설정은 없습니다. 문서에 `cache_control` 옵션이 설명되어 있지 않습니다. 설정 가이드에는 "Cache hits still depend on the provider"라고 되어 있으며 컨텍스트 표시에는 추정 캐시 적중이 나옵니다. 캐싱을 가정하기 전에 모델 제공업체 문서를 확인하십시오.
+- 네. README와 채팅 앱 레퍼런스에 따르면 `nanobot plugins enable whatsapp`으로 켜고, `nanobot channels login whatsapp`으로 QR 코드를 연결한 뒤 `nanobot gateway`를 실행합니다. 별도의 WhatsApp Agent Platform 채널은 에이전트 API 토큰을 사용합니다.
+- 부분적으로 지원합니다. WebUI는 이미지, 문서, 동영상을 받지만 문서에 따르면 에이전트는 아직 동영상 내용을 분석할 수 없습니다. 이미지 생성은 설정에서 켤 수 있습니다. 어떤 이미지 입력이 되는지는 연결한 모델에 따라 다릅니다.
+- 하나의 Python 게이트웨이가 WebUI, 터미널, 채팅 앱을 처리합니다. 메시지는 메시지 버스로 들어가고 에이전트 루프가 세션 컨텍스트를 만들며 러너가 모델과 도구를 호출합니다. nanobot은 모델을 직접 실행하지 않고 클라우드 제공업체나 Ollama, vLLM, LM Studio 같은 로컬 서버를 호출합니다.
+- 본 리뷰는 프로젝트의 모델·품질 벤치마크를 찾지 못했고 PromptQuorum도 실행하지 않았습니다. README와 릴리스 노트의 메모리·속도 수치는 개발자 발표치입니다.
+- [프로젝트 Releases 페이지](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0)에 따르면 최신 릴리스는 2026년 12월 7일에 공개된 v0.5.0이며, 저장소에는 2026년 12월 12일에도 커밋이 있었습니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- nanobot을 Docker에서 실행할 수 있나요?
+- 네. 배포 가이드는 저장소의 Docker Compose 파일을 사용합니다. 저장소를 복제하고 `docker compose up -d`를 실행한 뒤 로그에 출력된 비밀번호로 8765 포트를 엽니다. HKUDS에 따르면 Docker Hub의 제3자 이미지는 프로젝트가 관리하지 않습니다.
+- 프로젝트 문서에는 Nanobot Desktop 앱이 언급되지만 GitHub의 v0.5.0에는 데스크톱 설치 프로그램이 없습니다. 문서화된 설치 방법은 설치 스크립트, uv, pip, 소스, Docker입니다.
+- MIT 라이선스를 사용하는 공식 소스코드 저장소로, 스타 ${starsFor('ko')('nanobot')}개를 보유합니다.
+- https://github.com/HKUDS/nanobot/releases
+- https://github.com/HKUDS/nanobot/blob/main/docs/deployment.md
