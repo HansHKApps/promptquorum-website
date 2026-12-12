@@ -1,0 +1,692 @@
+
+## 2026-12-12 (vs origin/main)
+- Open Generative AI is an MIT-licensed studio for generating images, video, lip-sync clips and audio. It runs as a desktop app or a web app, sends most generation requests to the Muapi API, and can run a few models locally in the desktop app. This review is based on the GitHub repository, the README,
+- Version 2.1.0, published on 1 December 2026, is the latest GitHub release. Its notes list new studios and models, local Wan2GP video workflows, Chinese localization and fixes for Windows local inference. A code change was merged on 10 December 2026, so development is ongoing and no stale-project war
+- Per the README, the app has studios for images, video, audio, AI clipping, Vibe Motion, lip sync, body swap, cinema-style camera controls, marketing variations, node-based workflows and agents. The maker\'s model counts differ between README sections (from 200+ to 600+) and the GitHub description sa
+- Version 2.1.0 lists a .dmg for Apple Silicon, a .dmg for Intel, a Windows installer (Open.Generative.AI.Setup.2.1.0.exe), an AppImage and a .deb. On macOS the README tells you to remove the quarantine flag with a Terminal command, or to use Open Anyway in System Settings. On Windows, SmartScreen may
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Building from source needs Node.js and a terminal; most users should use the installer. Local engines are desktop only. The release lists no iOS or Android package. On Ubuntu 24.04 and later, the README recommends the .deb over the AppImage.
+- Body Swap (Recast), Vibe Motion and AI Influencer studios, plus an Explore Apps directory of app templates.
+- An MCP & CLI tab that points to Muapi\'s command-line tool and MCP server.
+- Chinese interface localization, added in version 2.1.0.
+- The document at muapi.ai/privacy is titled as the privacy policy of PhotoAI, a mobile app from the same operator (last updated June 9, 2026). It says uploaded photos are deleted after processing, output images are kept for 30 days, anonymised usage logs for up to 12 months, and providers such as Rep
+- The README and the repository description say the app has no content filters. Muapi\'s terms (last updated July 2, 2025) require users to be 18 or older and say the service must not be used to create deepfakes or disinformation, or to produce nudity, pornographic or sexually explicit content, malwar
+- Not a fit: users who need an iOS or Android app.
+- The software is free under the MIT license. Muapi\'s pricing page lists per-generation prices and calls itself "Pay Per Generation", so cloud generation costs money, while the local sd.cpp engine needs no API key per the README. The README also says the hosted version offers a free account signup; P
+- What is Open Generative AI?
+- Open Generative AI, sometimes shortened in searches to Open Gen AI, is an MIT-licensed studio app from the GitHub user Anil-matcha for generating images, video, lip-sync clips and audio. It sends cloud generation requests to the Muapi API and can run some models locally in the desktop app.
+- How do I install Open Generative AI?
+- Download the installer for your system from the v2.1.0 release on GitHub: a .dmg, the Windows .exe, or an AppImage or .deb. On macOS the README has you run xattr -cr "/Applications/Open Generative AI.app" in Terminal, or use Open Anyway under Privacy & Security. On Windows, choose More info, then Ru
+- What are the system requirements?
+- The README gives no single minimum. Cloud models run on Muapi\'s side. For local Z-Image it recommends 16 GB RAM and says an 8 GB M-series Mac hangs, so it advises SD 1.5 there. Wan2GP needs a CUDA or ROCm GPU; the lightest listed video model, Wan 2.1 1.3B at 480p, needs about 8 GB VRAM.
+- Is there an app for iPhone, iPad or Android?
+- The v2.1.0 release lists installers for macOS, Windows and Linux only, with no iOS package or Android APK. The hosted version runs in a browser and the README says the interface is responsive on mobile. PromptQuorum has not tested it on phones or tablets.
+- Is Open Generative AI safe, and is Muapi legitimate?
+- PromptQuorum has not audited the app or tested Muapi, so it gives no safety verdict. The source code is public under MIT, the installers are not notarized or code-signed, and Muapi\'s About page names Vadoo Internet Services Private Limited in Bangalore as operator. Muapi\'s refund policy (last upda
+- Does Open Generative AI support MCP?
+- Yes, in two places. The studio code has an MCP & CLI tab that points to muapi-mcp-server and muapi-cli, which call the paid cloud API with your key. Separately, the desktop app can use a Wan2GP machine elsewhere on your network through Wan2GP\'s MCP server.
+- It offers a normal installer for three desktop systems, an MIT license, a broad set of studios, a node-based workflow editor and optional local engines. Development is active, with version 2.1.0 released on 1 December 2026 and a code change merged on 10 December 2026.
+- [Open Generative AI GitHub repository](https://github.com/Anil-matcha/Open-Generative-AI) — description, MIT license, commits and project files.
+- [Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, local engines, studios, API flow, quick start and Docker path.
+- [Release v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — version, date, release notes and installer files.
+- [Open Generative AI on Muapi](https://muapi.ai/open-generative-ai) — official product page and hosted studio.
+- [Muapi About](https://muapi.ai/about) — operator name and Bangalore location.
+- [Muapi Privacy Policy](https://muapi.ai/privacy) — PhotoAI-titled policy: data collected, third parties and retention.
+- [Muapi Data Processing Addendum](https://muapi.ai/dpa) — controller and processor roles and data transfers.
+- [Muapi Sub-processors](https://muapi.ai/subprocessors) — companies that process data for Muapi.
+- [Muapi Terms of Service](https://muapi.ai/terms) — content rules, age limit, governing law and billing.
+- [Muapi Refund Policy](https://muapi.ai/refund-policy) — credit and subscription refunds.
+- [Muapi Pricing](https://muapi.ai/pricing) — per-generation pricing model.
+- Open Generative AI ist ein MIT-lizenziertes Studio zum Erzeugen von Bildern, Videos, Lip-Sync-Clips und Audio. Es läuft als Desktop-App oder Web-App, schickt die meisten Generierungsanfragen an die Muapi-API und kann in der Desktop-App einige Modelle lokal ausführen. Diese Rezension stützt sich auf 
+- Version 2.1.0, veröffentlicht am 1. Dezember 2026, ist das neueste GitHub-Release. Die Release-Notizen nennen neue Studios und Modelle, lokale Wan2GP-Video-Workflows, eine chinesische Oberfläche und Korrekturen für die lokale Inferenz unter Windows. Am 10. Dezember 2026 wurde eine Code-Änderung über
+- Laut README hat die App Studios für Bilder, Video, Audio, KI-Clipping, Vibe Motion, Lip-Sync, Body Swap, Kamerasteuerung im Kinostil, Marketing-Varianten, knotenbasierte Workflows und Agenten. Die Modellzahlen des Herstellers weichen zwischen den README-Abschnitten ab (von 200+ bis 600+), und die Gi
+- Version 2.1.0 enthält eine .dmg für Apple Silicon, eine .dmg für Intel, einen Windows-Installer (Open.Generative.AI.Setup.2.1.0.exe), ein AppImage und eine .deb-Datei. Unter macOS empfiehlt die README, die Quarantäne-Markierung per Terminal-Befehl zu entfernen oder in den Systemeinstellungen „Trotzd
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Der Build aus dem Quellcode erfordert Node.js und ein Terminal; die meisten Nutzer sollten den Installer verwenden. Lokale Engines gibt es nur in der Desktop-App. Das Release enthält kein Paket für iOS oder Android. Ab Ubuntu 24.04 empfiehlt die README die .deb-Datei statt des AppImage.
+- Studios für Body Swap (Recast), Vibe Motion und AI Influencer sowie das Verzeichnis Explore Apps mit App-Vorlagen.
+- Ein Tab „MCP & CLI“, der auf das Kommandozeilenwerkzeug und den MCP-Server von Muapi verweist.
+- Chinesische Oberfläche, neu in Version 2.1.0.
+- Das Dokument unter muapi.ai/privacy ist als Datenschutzerklärung von PhotoAI betitelt, einer mobilen App desselben Betreibers (zuletzt aktualisiert am 9. Juni 2026). Danach werden hochgeladene Fotos nach der Verarbeitung gelöscht, Ergebnisbilder 30 Tage und anonymisierte Nutzungsprotokolle bis zu 12
+- Laut README und Repository-Beschreibung hat die App keine Inhaltsfilter. Die Nutzungsbedingungen von Muapi (zuletzt aktualisiert am 2. Juli 2025) verlangen ein Mindestalter von 18 Jahren und verbieten, mit dem Dienst Deepfakes oder Desinformation zu erstellen oder Nacktheit, pornografische oder sexu
+- Nicht geeignet: Nutzer, die eine App für iOS oder Android brauchen.
+- Die Software ist unter der MIT-Lizenz kostenlos. Die Preisseite von Muapi nennt Preise pro Generierung und bezeichnet sich als „Pay Per Generation“; Cloud-Generierung kostet also Geld, während die lokale Engine sd.cpp laut README keinen API-Schlüssel braucht. Laut README bietet die gehostete Version
+- Was ist Open Generative AI?
+- Open Generative AI, in Suchanfragen manchmal zu Open Gen AI verkürzt, ist eine MIT-lizenzierte Studio-App des GitHub-Nutzers Anil-matcha zum Erzeugen von Bildern, Videos, Lip-Sync-Clips und Audio. Cloud-Anfragen gehen an die Muapi-API; einige Modelle laufen in der Desktop-App lokal.
+- Wie installiere ich Open Generative AI?
+- Laden Sie den Installer für Ihr System aus dem Release v2.1.0 auf GitHub: eine .dmg, die Windows-.exe oder AppImage bzw. .deb. Unter macOS führen Sie laut README xattr -cr "/Applications/Open Generative AI.app" im Terminal aus oder wählen unter „Datenschutz & Sicherheit“ die Option „Trotzdem öffnen“
+- Welche Systemanforderungen gelten?
+- Die README nennt kein einheitliches Minimum. Cloud-Modelle laufen bei Muapi. Für Z-Image lokal empfiehlt sie 16 GB RAM; ein M-Mac mit 8 GB bleibt demnach hängen, dort rät sie zu SD 1.5. Wan2GP braucht eine CUDA- oder ROCm-GPU; das leichteste gelistete Videomodell, Wan 2.1 1.3B in 480p, benötigt etwa
+- Gibt es eine App für iPhone, iPad oder Android?
+- Das Release v2.1.0 enthält nur Installer für macOS, Windows und Linux, weder ein iOS-Paket noch eine Android-APK. Die gehostete Version läuft im Browser, und laut README passt sich die Oberfläche an Mobilgeräte an. PromptQuorum hat sie nicht auf Smartphones oder Tablets getestet.
+- Ist Open Generative AI sicher und ist Muapi seriös?
+- PromptQuorum hat weder die App geprüft noch Muapi getestet und gibt daher kein Sicherheitsurteil ab. Der Quellcode ist unter MIT öffentlich, die Installer sind weder notarisiert noch code-signiert, und die Über-uns-Seite von Muapi nennt Vadoo Internet Services Private Limited in Bangalore als Betrei
+- Unterstützt Open Generative AI MCP?
+- Ja, an zwei Stellen. Der Studio-Code enthält einen Tab „MCP & CLI“, der auf muapi-mcp-server und muapi-cli verweist; beide nutzen mit Ihrem Schlüssel die kostenpflichtige Cloud-API. Unabhängig davon kann die Desktop-App über den MCP-Server von Wan2GP einen Wan2GP-Rechner im Netzwerk nutzen.
+- Es bietet normale Installer für drei Desktop-Systeme, eine MIT-Lizenz, viele Studios, einen knotenbasierten Workflow-Editor und optionale lokale Engines. Die Entwicklung ist aktiv: Version 2.1.0 erschien am 1. Dezember 2026, und am 10. Dezember 2026 wurde eine Code-Änderung übernommen.
+- [GitHub-Repository von Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Beschreibung, MIT-Lizenz, Commits und Projektdateien.
+- [README von Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — Downloads, lokale Engines, Studios, API-Ablauf, Schnellstart und Docker-Weg.
+- [Release v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — Version, Datum, Release-Notizen und Installationsdateien.
+- [Open Generative AI bei Muapi](https://muapi.ai/open-generative-ai) — offizielle Produktseite und gehostetes Studio.
+- [Über Muapi](https://muapi.ai/about) — Name des Betreibers und Standort Bangalore.
+- [Datenschutzerklärung von Muapi](https://muapi.ai/privacy) — mit PhotoAI betitelt: erhobene Daten, Dritte und Speicherdauer.
+- [Auftragsverarbeitungszusatz von Muapi](https://muapi.ai/dpa) — Rollen und Datenübermittlungen.
+- [Unterauftragsverarbeiter von Muapi](https://muapi.ai/subprocessors) — Unternehmen, die Daten für Muapi verarbeiten.
+- [Nutzungsbedingungen von Muapi](https://muapi.ai/terms) — Inhaltsregeln, Mindestalter, anwendbares Recht und Abrechnung.
+- [Erstattungsrichtlinie von Muapi](https://muapi.ai/refund-policy) — Erstattung von Guthaben und Abos.
+- [Preise von Muapi](https://muapi.ai/pricing) — Abrechnung pro Generierung.
+- Open Generative AI es un estudio con licencia MIT para generar imágenes, vídeo, clips de sincronización labial y audio. Funciona como app de escritorio o app web, envía la mayoría de las solicitudes de generación a la API de Muapi y puede ejecutar algunos modelos en local en la app de escritorio. Es
+- La versión 2.1.0, publicada el 1 de diciembre de 2026, es la última versión en GitHub. Sus notas mencionan nuevos estudios y modelos, flujos de vídeo locales con Wan2GP, interfaz en chino y correcciones para la inferencia local en Windows. El 10 de diciembre de 2026 se integró un cambio de código, a
+- Según el README, la app tiene estudios para imágenes, vídeo, audio, recorte con IA, Vibe Motion, sincronización labial, cambio de cuerpo, controles de cámara de estilo cinematográfico, variantes de marketing, flujos basados en nodos y agentes. Las cifras de modelos del desarrollador varían entre sec
+- La versión 2.1.0 incluye un .dmg para Apple Silicon, un .dmg para Intel, un instalador para Windows (Open.Generative.AI.Setup.2.1.0.exe), un AppImage y un .deb. En macOS, el README te indica quitar la marca de cuarentena con un comando de Terminal o usar «Abrir igualmente» en los Ajustes del Sistema
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Compilar desde el código requiere Node.js y un terminal; lo normal es usar el instalador. Los motores locales son solo de escritorio. La versión no incluye paquete para iOS ni Android. Desde Ubuntu 24.04, el README recomienda el .deb en lugar del AppImage.
+- Estudios Body Swap (Recast), Vibe Motion y AI Influencer, además de un directorio Explore Apps con plantillas.
+- Una pestaña MCP & CLI que remite a la herramienta de línea de comandos y al servidor MCP de Muapi.
+- Interfaz en chino, añadida en la versión 2.1.0.
+- El documento de muapi.ai/privacy se titula como política de privacidad de PhotoAI, una app móvil del mismo operador (última actualización: 9 de junio de 2026). Dice que las fotos subidas se borran tras procesarlas, las imágenes generadas se conservan 30 días, los registros de uso anonimizados hasta 
+- El README y la descripción del repositorio dicen que la app no tiene filtros de contenido. Los términos de Muapi (última actualización: 2 de julio de 2025) exigen tener 18 años o más y prohíben usar el servicio para crear deepfakes o desinformación, o para producir desnudos, contenido pornográfico o
+- No encaja: usuarios que necesiten una app para iOS o Android.
+- El software es gratuito con la licencia MIT. La página de precios de Muapi lista tarifas por generación y se presenta como «Pay Per Generation», así que la generación en la nube cuesta dinero, mientras que el motor local sd.cpp no necesita clave de API según el README. El README también dice que la 
+- ¿Qué es Open Generative AI?
+- Open Generative AI, que en las búsquedas a veces aparece como Open Gen AI, es un estudio con licencia MIT del usuario de GitHub Anil-matcha para generar imágenes, vídeo, clips de sincronización labial y audio. Envía las generaciones en la nube a la API de Muapi y puede ejecutar algunos modelos en lo
+- ¿Cómo se instala Open Generative AI?
+- Descarga el instalador de tu sistema desde la versión v2.1.0 en GitHub: .dmg, el .exe de Windows, AppImage o .deb. En macOS, el README te indica ejecutar xattr -cr "/Applications/Open Generative AI.app" en Terminal o usar «Abrir igualmente» en Privacidad y seguridad. En Windows, elige «Más informaci
+- ¿Qué requisitos de sistema tiene?
+- El README no da un mínimo único. Los modelos en la nube se ejecutan en Muapi. Para Z-Image en local recomienda 16 GB de RAM y advierte de que un Mac serie M de 8 GB se cuelga; ahí aconseja SD 1.5. Wan2GP necesita una GPU CUDA o ROCm; el modelo de vídeo más ligero de la lista, Wan 2.1 1.3B a 480p, re
+- ¿Hay app para iPhone, iPad o Android?
+- La versión v2.1.0 solo incluye instaladores para macOS, Windows y Linux, sin paquete para iOS ni APK para Android. La versión alojada funciona en el navegador y el README dice que la interfaz se adapta al móvil. PromptQuorum no la ha probado en teléfonos ni tabletas.
+- ¿Es seguro Open Generative AI y es fiable Muapi?
+- PromptQuorum no ha auditado la app ni probado Muapi, así que no da un veredicto de seguridad. El código es público con licencia MIT, los instaladores no están notarizados ni firmados, y la página «About» de Muapi nombra como operador a Vadoo Internet Services Private Limited, en Bangalore. Su políti
+- ¿Open Generative AI es compatible con MCP?
+- Sí, de dos maneras. El código del estudio tiene una pestaña MCP & CLI que remite a muapi-mcp-server y muapi-cli, que llaman a la API de pago en la nube con tu clave. Además, la app de escritorio puede usar una máquina con Wan2GP de tu red mediante el servidor MCP de Wan2GP.
+- Ofrece un instalador normal para tres sistemas de escritorio, licencia MIT, muchos estudios, un editor de flujos por nodos y motores locales opcionales. El desarrollo está activo: la versión 2.1.0 salió el 1 de diciembre de 2026 y el 10 de diciembre de 2026 se integró un cambio de código.
+- [Repositorio de Open Generative AI en GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — descripción, licencia MIT, commits y archivos del proyecto.
+- [README de Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — descargas, motores locales, estudios, flujo de la API, inicio rápido y Docker.
+- [Versión v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — número, fecha, notas y archivos de instalación.
+- [Open Generative AI en Muapi](https://muapi.ai/open-generative-ai) — página oficial del producto y estudio alojado.
+- [Acerca de Muapi](https://muapi.ai/about) — nombre del operador y sede en Bangalore.
+- [Política de privacidad de Muapi](https://muapi.ai/privacy) — titulada PhotoAI: datos recogidos, terceros y conservación.
+- [Anexo de tratamiento de datos de Muapi](https://muapi.ai/dpa) — funciones y transferencias de datos.
+- [Subencargados de Muapi](https://muapi.ai/subprocessors) — empresas que tratan datos para Muapi.
+- [Términos de servicio de Muapi](https://muapi.ai/terms) — reglas de contenido, edad mínima, ley aplicable y facturación.
+- [Política de reembolsos de Muapi](https://muapi.ai/refund-policy) — reembolso de créditos y suscripciones.
+- [Precios de Muapi](https://muapi.ai/pricing) — cobro por generación.
+- Open Generative AI est un studio sous licence MIT pour générer des images, des vidéos, des clips de synchronisation labiale et de l\'audio. Il fonctionne comme application de bureau ou application web, envoie la plupart des requêtes de génération à l\'API Muapi et peut exécuter quelques modèles en l
+- La version 2.1.0, publiée le 1er décembre 2026, est la dernière version sur GitHub. Ses notes annoncent de nouveaux studios et modèles, des flux vidéo Wan2GP en local, une interface en chinois et des correctifs pour l\'inférence locale sous Windows. Une modification du code a été fusionnée le 10 déc
+- Selon le README, l\'application propose des studios pour les images, la vidéo, l\'audio, le découpage par IA, Vibe Motion, la synchronisation labiale, le remplacement de corps, les réglages de caméra façon cinéma, les variantes marketing, les workflows à nœuds et les agents. Les nombres de modèles a
+- La version 2.1.0 comprend un .dmg pour Apple Silicon, un .dmg pour Intel, un installateur Windows (Open.Generative.AI.Setup.2.1.0.exe), une AppImage et un .deb. Sous macOS, le README vous demande de retirer l\'attribut de quarantaine avec une commande Terminal, ou d\'utiliser « Ouvrir quand même » d
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- La compilation depuis les sources exige Node.js et un terminal ; préférez l\'installateur. Les moteurs locaux sont réservés à l\'application de bureau. La version ne propose aucun paquet iOS ou Android. À partir d\'Ubuntu 24.04, le README recommande le .deb plutôt que l\'AppImage.
+- Des studios Body Swap (Recast), Vibe Motion et AI Influencer, plus un répertoire Explore Apps de modèles d\'applications.
+- Un onglet MCP & CLI qui renvoie vers l\'outil en ligne de commande et le serveur MCP de Muapi.
+- Une interface en chinois, ajoutée dans la version 2.1.0.
+- Le document publié à l\'adresse muapi.ai/privacy est intitulé politique de confidentialité de PhotoAI, une application mobile du même opérateur (dernière mise à jour le 9 juin 2026). Il indique que les photos envoyées sont supprimées après traitement, que les images produites sont conservées 30 jour
+- Le README et la description du dépôt affirment que l\'application n\'a aucun filtre de contenu. Les conditions de Muapi (dernière mise à jour le 2 juillet 2025) exigent d\'avoir 18 ans ou plus et interdisent d\'utiliser le service pour créer des deepfakes ou de la désinformation, ou pour produire de
+- Ne convient pas : les utilisateurs qui ont besoin d\'une application iOS ou Android.
+- Le logiciel est gratuit sous licence MIT. La page de tarifs de Muapi liste des prix à la génération et se présente comme « Pay Per Generation » : la génération cloud coûte donc de l\'argent, tandis que le moteur local sd.cpp n\'a pas besoin de clé d\'API selon le README. Le README indique aussi que 
+- Qu\'est-ce qu\'Open Generative AI ?
+- Open Generative AI, parfois abrégé en Open Gen AI dans les recherches, est un studio sous licence MIT de l\'utilisateur GitHub Anil-matcha pour générer des images, des vidéos, des clips de synchronisation labiale et de l\'audio. Les requêtes cloud partent vers l\'API Muapi et certains modèles tourne
+- Comment installer Open Generative AI ?
+- Téléchargez l\'installateur de votre système depuis la version v2.1.0 sur GitHub : .dmg, .exe Windows, AppImage ou .deb. Sous macOS, le README vous fait exécuter xattr -cr "/Applications/Open Generative AI.app" dans le Terminal, ou utiliser « Ouvrir quand même » dans Confidentialité et sécurité. Sou
+- Quelle est la configuration requise ?
+- Le README ne donne pas de minimum unique. Les modèles cloud tournent chez Muapi. Pour Z-Image en local, il recommande 16 GB de RAM et précise qu\'un Mac série M à 8 GB se bloque : il conseille alors SD 1.5. Wan2GP exige un GPU CUDA ou ROCm ; le modèle vidéo le plus léger cité, Wan 2.1 1.3B en 480p, 
+- Existe-t-il une application pour iPhone, iPad ou Android ?
+- La version v2.1.0 ne propose des installateurs que pour macOS, Windows et Linux, sans paquet iOS ni APK Android. La version hébergée fonctionne dans un navigateur et le README dit que l\'interface s\'adapte au mobile. PromptQuorum ne l\'a pas testée sur téléphone ou tablette.
+- Open Generative AI est-il sûr, et Muapi est-il fiable ?
+- PromptQuorum n\'a ni audité l\'application ni testé Muapi et ne rend donc aucun verdict de sécurité. Le code source est public sous licence MIT, les installateurs ne sont ni notarisés ni signés, et la page À propos de Muapi désigne Vadoo Internet Services Private Limited, à Bangalore, comme opérateu
+- Open Generative AI prend-il en charge MCP ?
+- Oui, de deux façons. Le code du studio comporte un onglet MCP & CLI qui renvoie vers muapi-mcp-server et muapi-cli, lesquels appellent l\'API cloud payante avec votre clé. Par ailleurs, l\'application de bureau peut utiliser une machine Wan2GP de votre réseau via le serveur MCP de Wan2GP.
+- Il propose un installateur classique pour trois systèmes de bureau, une licence MIT, un large ensemble de studios, un éditeur de workflows à nœuds et des moteurs locaux facultatifs. Le développement est actif : la version 2.1.0 est sortie le 1er décembre 2026 et une modification du code a été fusion
+- [Dépôt GitHub d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — description, licence MIT, commits et fichiers du projet.
+- [README d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — téléchargements, moteurs locaux, studios, flux API, démarrage rapide et Docker.
+- [Version v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — numéro, date, notes de version et fichiers d\'installation.
+- [Open Generative AI sur Muapi](https://muapi.ai/open-generative-ai) — page produit officielle et studio hébergé.
+- [À propos de Muapi](https://muapi.ai/about) — nom de l\'opérateur et siège à Bangalore.
+- [Politique de confidentialité de Muapi](https://muapi.ai/privacy) — document intitulé PhotoAI : données collectées, tiers et durées.
+- [Avenant de traitement des données de Muapi](https://muapi.ai/dpa) — rôles et transferts de données.
+- [Sous-traitants de Muapi](https://muapi.ai/subprocessors) — entreprises qui traitent des données pour Muapi.
+- [Conditions d\'utilisation de Muapi](https://muapi.ai/terms) — règles de contenu, âge minimal, droit applicable et facturation.
+- [Politique de remboursement de Muapi](https://muapi.ai/refund-policy) — remboursement des crédits et abonnements.
+- [Tarifs de Muapi](https://muapi.ai/pricing) — facturation à la génération.
+- Open Generative AIは、画像、動画、リップシンク、音声を生成するMITライセンスのスタジオです。デスクトップアプリまたはWebアプリとして動作し、生成リクエストの大半をMuapi APIに送ります。デスクトップアプリでは一部のモデルをローカルで実行できます。このレビューは、GitHubリポジトリ、README、リリースページ、およびMuapiのサイト、利用規約、プライバシーポリシー、データ処理関連ページに基づいています。PromptQuorumはこのアプリを実際には試していません。
+- バージョン2.1.0（2026年12月1日公開）がGitHubの最新リリースです。リリースノートには、新しいスタジオとモデル、ローカルのWan2GP動画ワークフロー、中国語対応、Windowsのローカル推論の修正が挙げられています。2026年12月10日にはコードの変更がマージされており、開発は継続中のため、放置プロジェクトの警告は該当しません。
+- READMEによると、このアプリには画像、動画、音声、AIクリッピング、Vibe Motion、リップシンク、ボディスワップ、シネマ風のカメラ操作、マーケティング用バリエーション、ノードベースのワークフロー、エージェントの各スタジオがあります。開発元が示すモデル数はREADMEの節ごとに異なり（200以上から600以上）、GitHubの説明は800以上としているため、PromptQuorumはモデル数を記載しません。
+- バージョン2.1.0には、Apple Silicon用の.dmg、Intel用の.dmg、Windows用インストーラー（Open.Generative.AI.Setup.2.1.0.exe）、AppImage、.debがあります。macOSでは、READMEがTerminalのコマンドで隔離フラグを外すか、システム設定で「このまま開く」を選ぶよう案内しています。Windowsでは、署名のないインストーラーに対してSmartScreenが警告を出すことがあります。
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- ソースからのビルドにはNode.jsとターミナルが必要です。ほとんどの方はインストーラーを使ってください。ローカルエンジンはデスクトップ版のみです。このリリースにiOSやAndroidのパッケージはありません。Ubuntu 24.04以降では、READMEはAppImageより.debを推奨しています。
+- Body Swap（Recast）、Vibe Motion、AI Influencerの各スタジオと、アプリのテンプレート一覧Explore Apps。
+- MuapiのコマンドラインツールとMCPサーバーを案内する「MCP & CLI」タブ。
+- バージョン2.1.0で追加された中国語インターフェース。
+- muapi.ai/privacyの文書は、同じ運営者のモバイルアプリPhotoAIのプライバシーポリシーという題名です（最終更新2026年6月9日）。アップロードした写真は処理後に削除し、出力画像は30日間、匿名化した利用ログは最長12か月保存し、Replicateやfal.aiなどの提供元がアップロードを受け取ると記載されています。Muapiのデータ処理補足契約とサブプロセッサーのページ（いずれも2026年11月25日更新）は、決済にStripe、ホスティングとファイル保存にAmazon Web Servicesを挙げています。モデル提供元はリクエストのプロンプト、設定、ファイルを氏名やメー
+- READMEとリポジトリの説明は、コンテンツフィルターがないと述べています。Muapiの利用規約（最終更新2025年7月2日）は18歳以上であることを求め、ディープフェイクや偽情報の作成、ヌード、ポルノや性的に露骨なコンテンツ、マルウェア、武器、誤情報の生成にサービスを使うことを禁じています。PromptQuorumは、個々のリクエストにどちらの規則が適用されるか、ローカルエンジンで扱いが異なるかを確認できませんでした。
+- 不向き：iOSやAndroidのアプリが必要な方。
+- ソフトウェアはMITライセンスで無料です。Muapiの料金ページは生成ごとの料金を載せ、「Pay Per Generation」と称しているため、クラウドでの生成には費用がかかります。READMEによると、ローカルのsd.cppエンジンにはAPIキーが不要です。READMEは、ホスト版では無料のアカウント登録ができるとも述べていますが、PromptQuorumは無料クレジットの額を確認できませんでした。
+- Open Generative AIとは何ですか？
+- 検索ではOpen Gen AIと略されることもあるOpen Generative AIは、GitHubユーザーAnil-matcha氏によるMITライセンスのスタジオアプリで、画像、動画、リップシンク、音声を生成します。クラウド生成はMuapi APIに送られ、デスクトップアプリでは一部のモデルをローカルで実行できます。
+- Open Generative AIのインストール方法は？
+- GitHubのv2.1.0リリースから、お使いのOS向けの.dmg、Windows用.exe、AppImageまたは.debをダウンロードします。macOSではREADMEの案内どおりTerminalで xattr -cr "/Applications/Open Generative AI.app" を実行するか、「プライバシーとセキュリティ」で「このまま開く」を選びます。Windowsでは「詳細情報」から「実行」を選びます。その後、Muapiキーを入力するか、Settings、Local Modelsでローカルモデルを設定します。
+- READMEに統一した最低要件はありません。クラウドモデルはMuapi側で動きます。ローカルのZ-ImageはRAM 16 GBが推奨で、8 GBのMシリーズMacは停止するためSD 1.5が案内されています。Wan2GPにはCUDAまたはROCmのGPUが必要で、掲載中で最も軽い動画モデルWan 2.1 1.3B（480p）は約8 GBのVRAMを使います。
+- iPhone、iPad、Android向けのアプリはありますか？
+- v2.1.0リリースにあるのはmacOS、Windows、Linux向けのインストーラーのみで、iOSのパッケージやAndroidのAPKはありません。ホスト版はブラウザで動き、READMEはモバイルにも対応した画面だと述べています。PromptQuorumはスマートフォンやタブレットでは試していません。
+- Open Generative AIは安全ですか？Muapiは信頼できますか？
+- PromptQuorumはアプリの監査もMuapiの試用もしていないため、安全性の判定はしません。ソースコードはMITで公開され、インストーラーはノータライズもコード署名もされておらず、Muapiの会社概要はバンガロールのVadoo Internet Services Private Limitedを運営者としています。返金ポリシー（2026年4月4日更新）では使用済みクレジットは返金されません。ダウンロードはプロジェクトのGitHubリリースからのみ行ってください。
+- Open Generative AIはMCPに対応していますか？
+- はい、2通りあります。スタジオのコードにはmuapi-mcp-serverとmuapi-cliを案内する「MCP & CLI」タブがあり、どちらもお使いのキーで有料のクラウドAPIを呼び出します。これとは別に、デスクトップアプリはWan2GPのMCPサーバー経由でネットワーク上のWan2GPマシンを利用できます。
+- 3種類のデスクトップOS向けの通常のインストーラー、MITライセンス、幅広いスタジオ、ノードベースのワークフローエディター、任意のローカルエンジンを備えています。開発は活発で、バージョン2.1.0は2026年12月1日に公開され、2026年12月10日にはコードの変更がマージされました。
+- [Open Generative AIのGitHubリポジトリ](https://github.com/Anil-matcha/Open-Generative-AI) — 説明、MITライセンス、コミット、プロジェクトファイル。
+- [Open Generative AIのREADME](https://github.com/Anil-matcha/Open-Generative-AI#readme) — ダウンロード、ローカルエンジン、スタジオ、APIの流れ、クイックスタート、Docker手順。
+- [リリースv2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — バージョン、日付、リリースノート、インストーラーファイル。
+- [MuapiのOpen Generative AIページ](https://muapi.ai/open-generative-ai) — 公式製品ページとホスト版スタジオ。
+- [Muapiについて](https://muapi.ai/about) — 運営会社名とバンガロールの所在地。
+- [Muapiのプライバシーポリシー](https://muapi.ai/privacy) — PhotoAIと題された文書：収集データ、第三者、保持期間。
+- [Muapiのデータ処理補足契約](https://muapi.ai/dpa) — 役割とデータ移転。
+- [Muapiのサブプロセッサー](https://muapi.ai/subprocessors) — Muapiのためにデータを処理する企業。
+- [Muapiの利用規約](https://muapi.ai/terms) — コンテンツ規則、年齢制限、準拠法、課金。
+- [Muapiの返金ポリシー](https://muapi.ai/refund-policy) — クレジットとサブスクリプションの返金。
+- [Muapiの料金](https://muapi.ai/pricing) — 生成ごとの料金モデル。
+- O Open Generative AI é um estúdio com licença MIT para gerar imagens, vídeo, clipes de sincronização labial e áudio. Ele roda como app de desktop ou app web, envia a maioria das solicitações de geração para a API da Muapi e pode executar alguns modelos localmente no app de desktop. Esta análise se b
+- A versão 2.1.0, publicada em 1º de dezembro de 2026, é a versão mais recente no GitHub. As notas citam novos estúdios e modelos, fluxos de vídeo locais com Wan2GP, interface em chinês e correções para a inferência local no Windows. Uma mudança de código foi incorporada em 10 de dezembro de 2026, por
+- Segundo o README, o app tem estúdios para imagens, vídeo, áudio, cortes com IA, Vibe Motion, sincronização labial, troca de corpo, controles de câmera no estilo de cinema, variações de marketing, fluxos baseados em nós e agentes. As contagens de modelos do desenvolvedor variam entre seções do README
+- A versão 2.1.0 traz um .dmg para Apple Silicon, um .dmg para Intel, um instalador para Windows (Open.Generative.AI.Setup.2.1.0.exe), um AppImage e um .deb. No macOS, o README manda remover a marca de quarentena com um comando no Terminal ou usar “Abrir Mesmo Assim” nos Ajustes do Sistema. No Windows
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Compilar do código-fonte exige Node.js e um terminal; o normal é usar o instalador. Os mecanismos locais são só do desktop. A versão não traz pacote para iOS nem Android. A partir do Ubuntu 24.04, o README recomenda o .deb em vez do AppImage.
+- Estúdios Body Swap (Recast), Vibe Motion e AI Influencer, além de um diretório Explore Apps com modelos de apps.
+- Uma aba MCP & CLI que aponta para a ferramenta de linha de comando e o servidor MCP da Muapi.
+- Interface em chinês, adicionada na versão 2.1.0.
+- O documento em muapi.ai/privacy tem o título de política de privacidade do PhotoAI, um app móvel do mesmo operador (última atualização em 9 de junho de 2026). Ele diz que as fotos enviadas são apagadas após o processamento, as imagens geradas são mantidas por 30 dias, os registros de uso anonimizado
+- O README e a descrição do repositório dizem que o app não tem filtros de conteúdo. Os termos da Muapi (última atualização em 2 de julho de 2025) exigem 18 anos ou mais e proíbem usar o serviço para criar deepfakes ou desinformação, ou para produzir nudez, conteúdo pornográfico ou sexualmente explíci
+- Não atende: usuários que precisam de um app para iOS ou Android.
+- O software é gratuito sob a licença MIT. A página de preços da Muapi lista tarifas por geração e se apresenta como "Pay Per Generation"; portanto, a geração na nuvem custa dinheiro, enquanto o mecanismo local sd.cpp não precisa de chave de API, segundo o README. O README também diz que a versão hosp
+- O que é o Open Generative AI?
+- O Open Generative AI, às vezes abreviado nas buscas como Open Gen AI, é um estúdio com licença MIT do usuário do GitHub Anil-matcha para gerar imagens, vídeo, clipes de sincronização labial e áudio. As gerações na nuvem vão para a API da Muapi, e alguns modelos rodam localmente no app de desktop.
+- Como instalar o Open Generative AI?
+- Baixe o instalador do seu sistema na versão v2.1.0 no GitHub: .dmg, o .exe do Windows, AppImage ou .deb. No macOS, o README manda executar xattr -cr "/Applications/Open Generative AI.app" no Terminal ou usar “Abrir Mesmo Assim” em Privacidade e Segurança. No Windows, escolha “Mais informações” e “Ex
+- Quais são os requisitos de sistema?
+- O README não dá um mínimo único. Os modelos na nuvem rodam na Muapi. Para o Z-Image local ele recomenda 16 GB de RAM e avisa que um Mac série M com 8 GB trava; nesse caso indica o SD 1.5. O Wan2GP precisa de GPU CUDA ou ROCm; o modelo de vídeo mais leve listado, Wan 2.1 1.3B em 480p, exige cerca de 
+- Existe app para iPhone, iPad ou Android?
+- A versão v2.1.0 traz instaladores só para macOS, Windows e Linux, sem pacote para iOS nem APK para Android. A versão hospedada funciona no navegador e o README diz que a interface se adapta ao celular. A PromptQuorum não a testou em celulares ou tablets.
+- O Open Generative AI é seguro e a Muapi é confiável?
+- A PromptQuorum não auditou o app nem testou a Muapi, portanto não dá um veredito de segurança. O código é público sob licença MIT, os instaladores não são notarizados nem assinados, e a página “About” da Muapi cita a Vadoo Internet Services Private Limited, em Bangalore, como operadora. A política d
+- O Open Generative AI tem suporte a MCP?
+- Sim, de duas formas. O código do estúdio tem uma aba MCP & CLI que aponta para muapi-mcp-server e muapi-cli, que chamam a API paga na nuvem com a sua chave. Além disso, o app de desktop pode usar uma máquina com Wan2GP na sua rede pelo servidor MCP do Wan2GP.
+- Ele oferece instalador comum para três sistemas de desktop, licença MIT, muitos estúdios, um editor de fluxos baseado em nós e mecanismos locais opcionais. O desenvolvimento está ativo: a versão 2.1.0 saiu em 1º de dezembro de 2026 e uma mudança de código foi incorporada em 10 de dezembro de 2026.
+- [Repositório do Open Generative AI no GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — descrição, licença MIT, commits e arquivos do projeto.
+- [README do Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, mecanismos locais, estúdios, fluxo da API, início rápido e Docker.
+- [Versão v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — número, data, notas e arquivos de instalação.
+- [Open Generative AI na Muapi](https://muapi.ai/open-generative-ai) — página oficial do produto e estúdio hospedado.
+- [Sobre a Muapi](https://muapi.ai/about) — nome da operadora e sede em Bangalore.
+- [Política de privacidade da Muapi](https://muapi.ai/privacy) — com o título PhotoAI: dados coletados, terceiros e retenção.
+- [Adendo de tratamento de dados da Muapi](https://muapi.ai/dpa) — papéis e transferências de dados.
+- [Suboperadores da Muapi](https://muapi.ai/subprocessors) — empresas que tratam dados para a Muapi.
+- [Termos de serviço da Muapi](https://muapi.ai/terms) — regras de conteúdo, idade mínima, lei aplicável e cobrança.
+- [Política de reembolso da Muapi](https://muapi.ai/refund-policy) — reembolso de créditos e assinaturas.
+- [Preços da Muapi](https://muapi.ai/pricing) — cobrança por geração.
+- Open Generative AI 是一款采用 MIT 许可证的工作室应用，可生成图像、视频、口型同步短片和音频。它可作为桌面应用或网页应用运行，把大多数生成请求发送到 Muapi API，桌面应用还能在本地运行少量模型。本评测依据 GitHub 仓库、README、发布页面以及 Muapi 的网站、服务条款、隐私政策和数据处理页面撰写。PromptQuorum 未实际测试过该应用。
+- 2026年12月1日发布的 2.1.0 版是 GitHub 上的最新版本。发布说明列出了新的工作室和模型、本地 Wan2GP 视频工作流、中文界面以及 Windows 本地推理修复。2026年12月10日又合并了一项代码改动，可见开发仍在继续，不适用项目停滞警告。
+- README 称该应用设有图像、视频、音频、AI 剪辑、Vibe Motion、口型同步、换身、电影风格镜头控制、营销变体、节点式工作流和智能体等工作室。开发者在 README 各处给出的模型数量不一致（从 200+ 到 600+），GitHub 简介写的是 800+，因此 PromptQuorum 不给出具体数量。
+- 2.1.0 版提供 Apple Silicon 版 .dmg、Intel 版 .dmg、Windows 安装程序（Open.Generative.AI.Setup.2.1.0.exe）、AppImage 和 .deb。在 macOS 上，README 要求用终端命令移除隔离标记，或在系统设置中选择“仍要打开”。在 Windows 上，SmartScreen 可能对未签名的安装程序发出警告。
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- 从源码构建需要 Node.js 和终端；大多数用户应使用安装程序。本地引擎仅限桌面版。该版本没有 iOS 或 Android 安装包。在 Ubuntu 24.04 及以上版本，README 建议使用 .deb 而不是 AppImage。
+- Body Swap（Recast）、Vibe Motion 和 AI Influencer 工作室，以及收录应用模板的 Explore Apps 目录。
+- “MCP & CLI”标签页，指向 Muapi 的命令行工具和 MCP 服务器。
+- muapi.ai/privacy 上的文件标题为 PhotoAI 的隐私政策，这是同一运营方的一款手机应用（最后更新：2026年6月9日）。文件称上传的照片处理后即删除，生成图像保存 30 天，匿名化使用日志最长保存 12 个月，Replicate、fal.ai 等供应商会收到上传内容。Muapi 的数据处理附录和子处理方页面（均于2026年11月25日更新）列出 Stripe 负责支付，Amazon Web Services 负责托管和文件存储。页面称模型供应商只收到请求中的提示词、设置和文件，不含姓名或邮箱，且未列出这些供应商的名称。这些页面均未说明数据存储在哪个国家。
+- README 和仓库简介称该应用没有内容过滤。Muapi 的服务条款（最后更新：2025年7月2日）要求用户年满 18 岁，并禁止利用服务制作深度伪造或虚假信息，或生成裸露、色情或露骨性内容、恶意软件、武器或误导性信息。PromptQuorum 无法确认某个请求适用哪一套规则，也无法确认本地引擎是否有所不同。
+- 不适合：需要 iOS 或 Android 应用的用户。
+- 软件采用 MIT 许可证，免费。Muapi 的价格页面列出按次价格，并自称“Pay Per Generation”，所以云端生成要花钱；而本地的 sd.cpp 引擎按 README 所述不需要 API 密钥。README 还称托管版提供免费账户注册；PromptQuorum 未能确认任何免费额度的数量。
+- Open Generative AI（搜索中有时简称 Open Gen AI）是 GitHub 用户 Anil-matcha 开发的 MIT 许可工作室应用，可生成图像、视频、口型同步短片和音频。云端生成请求发往 Muapi API，桌面应用可在本地运行部分模型。
+- 从 GitHub 的 v2.1.0 版本下载适合系统的 .dmg、Windows .exe、AppImage 或 .deb。在 macOS 上，按 README 在终端运行 xattr -cr "/Applications/Open Generative AI.app"，或在“隐私与安全性”中选择“仍要打开”。在 Windows 上点击“更多信息”，再选“仍要运行”。然后输入 Muapi 密钥，或在 Settings 的 Local Models 中设置本地模型。
+- README 没有给出统一的最低配置。云端模型在 Muapi 上运行。本地运行 Z-Image 建议 16 GB 内存，并称 8 GB 的 M 系列 Mac 会卡死，建议改用 SD 1.5。Wan2GP 需要 CUDA 或 ROCm 显卡；所列最轻的视频模型 Wan 2.1 1.3B（480p）约需 8 GB 显存。
+- 有 iPhone、iPad 或 Android 应用吗？
+- v2.1.0 版本只提供 macOS、Windows 和 Linux 安装程序，没有 iOS 安装包或 Android APK。托管版在浏览器中运行，README 称界面适配移动端。PromptQuorum 未在手机或平板上测试。
+- Open Generative AI 安全吗？Muapi 可靠吗？
+- PromptQuorum 没有审计过该应用，也没有测试过 Muapi，因此不作安全结论。源代码以 MIT 许可公开，安装程序未经公证和代码签名，Muapi 的“关于”页面称运营方是班加罗尔的 Vadoo Internet Services Private Limited。其退款政策（2026年4月4日更新）规定已使用的额度不予退款。请仅从项目的 GitHub 发布页下载。
+- Open Generative AI 支持 MCP 吗？
+- 支持，有两种方式。工作室代码中有“MCP & CLI”标签页，指向 muapi-mcp-server 和 muapi-cli，它们使用你的密钥调用付费云端 API。另外，桌面应用可以通过 Wan2GP 的 MCP 服务器使用局域网内的 Wan2GP 机器。
+- 它为三种桌面系统提供常规安装程序，采用 MIT 许可证，工作室类型丰富，带节点式工作流编辑器和可选本地引擎。开发活跃：2.1.0 版于2026年12月1日发布，2026年12月10日又合并了一项代码改动。
+- [Open Generative AI 的 GitHub 仓库](https://github.com/Anil-matcha/Open-Generative-AI) — 简介、MIT 许可证、提交记录和项目文件。
+- [Open Generative AI 的 README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 下载、本地引擎、工作室、API 流程、快速上手和 Docker 方式。
+- [v2.1.0 版本](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — 版本号、日期、发布说明和安装文件。
+- [Muapi 上的 Open Generative AI](https://muapi.ai/open-generative-ai) — 官方产品页面和托管工作室。
+- [关于 Muapi](https://muapi.ai/about) — 运营方名称和班加罗尔所在地。
+- [Muapi 隐私政策](https://muapi.ai/privacy) — 标题为 PhotoAI 的政策：收集的数据、第三方和保存期限。
+- [Muapi 数据处理附录](https://muapi.ai/dpa) — 各方角色和数据传输。
+- [Muapi 子处理方](https://muapi.ai/subprocessors) — 为 Muapi 处理数据的公司。
+- [Muapi 服务条款](https://muapi.ai/terms) — 内容规则、年龄限制、适用法律和计费。
+- [Muapi 退款政策](https://muapi.ai/refund-policy) — 额度和订阅退款。
+- [Muapi 定价](https://muapi.ai/pricing) — 按次生成的计费方式。
+- Open Generative AI استوديو برخصة MIT لتوليد الصور والفيديو ومقاطع مزامنة الشفاه والصوت. يعمل تطبيقاً لسطح المكتب أو تطبيق ويب، ويرسل معظم طلبات التوليد إلى واجهة Muapi API، ويمكنه تشغيل عدد قليل من النماذج محلياً في تطبيق سطح المكتب. تستند هذه المراجعة إلى مستودع GitHub وملف README وصفحة الإصدارات و
+- الإصدار 2.1.0 المنشور في 1 ديسمبر 2026 هو أحدث إصدار على GitHub. تذكر ملاحظاته استوديوهات ونماذج جديدة، ومسارات فيديو محلية عبر Wan2GP، وواجهة بالصينية، وإصلاحات للاستدلال المحلي على Windows. وقد دُمج تغيير في الشيفرة في 10 ديسمبر 2026، فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف.
+- وفق ملف README، يضم التطبيق استوديوهات للصور والفيديو والصوت والقص بالذكاء الاصطناعي وVibe Motion ومزامنة الشفاه وتبديل الجسم وعناصر تحكم بالكاميرا بأسلوب سينمائي ونسخ تسويقية ومسارات عمل قائمة على العقد ووكلاء. تختلف أعداد النماذج المعلنة بين أقسام README (من 200+ إلى 600+) ووصف GitHub يذكر 800+، ل
+- يتضمن الإصدار 2.1.0 ملف .dmg لمعالجات Apple Silicon وآخر لمعالجات Intel ومثبّت Windows ‏(Open.Generative.AI.Setup.2.1.0.exe) وملف AppImage وملف .deb. على macOS يطلب منك README إزالة وسم العزل بأمر في Terminal أو استخدام «الفتح على أي حال» في إعدادات النظام. وعلى Windows قد يحذّر SmartScreen من المثب
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- البناء من الشيفرة المصدرية يتطلب Node.js وطرفية؛ الأفضل لمعظم المستخدمين المثبّت. المحركات المحلية في تطبيق سطح المكتب فقط. لا يتضمن الإصدار حزمة لنظام iOS أو Android. في Ubuntu 24.04 وما بعده يوصي README بملف .deb بدلاً من AppImage.
+- استوديوهات Body Swap (Recast) وVibe Motion وAI Influencer، إضافة إلى دليل Explore Apps لقوالب التطبيقات.
+- تبويب MCP & CLI يشير إلى أداة سطر الأوامر وخادم MCP التابعين لـ Muapi.
+- واجهة باللغة الصينية أضيفت في الإصدار 2.1.0.
+- الوثيقة المنشورة على muapi.ai/privacy معنونة بأنها سياسة خصوصية PhotoAI، وهو تطبيق جوال للمشغّل نفسه (آخر تحديث 9 يونيو 2026). تذكر أن الصور المرفوعة تُحذف بعد المعالجة، وأن الصور الناتجة تُحفظ 30 يوماً وسجلات الاستخدام المجهّلة حتى 12 شهراً، وأن مزودين مثل Replicate وfal.ai يتلقون ما ترفعه. ويذكر م
+- يقول README ووصف المستودع إن التطبيق بلا مرشحات محتوى. وتشترط شروط Muapi (آخر تحديث 2 يوليو 2025) أن يكون عمر المستخدم 18 عاماً أو أكثر، وتحظر استخدام الخدمة لإنشاء التزييف العميق أو التضليل، أو لإنتاج العري أو المحتوى الإباحي أو الجنسي الصريح أو البرمجيات الخبيثة أو الأسلحة أو المعلومات المضللة. لم
+- غير مناسب: من يحتاج إلى تطبيق لنظام iOS أو Android.
+- البرنامج مجاني بترخيص MIT. تعرض صفحة أسعار Muapi تعرفة لكل عملية توليد وتصف نفسها بـ «Pay Per Generation»، فالتوليد السحابي يكلّف مالًا، بينما لا يحتاج محرك sd.cpp المحلي إلى مفتاح API بحسب README. ويذكر README أيضاً أن النسخة المستضافة تتيح تسجيل حساب مجاني؛ ولم تتمكن PromptQuorum من تأكيد أي مقدار
+- ما هو Open Generative AI؟
+- Open Generative AI، الذي يُختصر أحياناً في البحث إلى Open Gen AI، استوديو برخصة MIT من مستخدم GitHub المسمى Anil-matcha لتوليد الصور والفيديو ومقاطع مزامنة الشفاه والصوت. تُرسل طلبات التوليد السحابي إلى Muapi API، وتعمل بعض النماذج محلياً في تطبيق سطح المكتب.
+- كيف أثبّت Open Generative AI؟
+- نزّل المثبّت المناسب لنظامك من الإصدار v2.1.0 على GitHub: ‏.dmg أو ‎.exe لنظام Windows أو AppImage أو .deb. على macOS يطلب README تنفيذ xattr -cr "/Applications/Open Generative AI.app" في Terminal أو اختيار «الفتح على أي حال» ضمن «الخصوصية والأمن». على Windows اختر More info ثم Run anyway. بعدها أدخ
+- لا يحدد README حداً أدنى واحداً. النماذج السحابية تعمل لدى Muapi. لتشغيل Z-Image محلياً يوصي بذاكرة 16 GB ويقول إن جهاز Mac من فئة M بذاكرة 8 GB يتجمد، وينصح فيه بـ SD 1.5. يحتاج Wan2GP إلى GPU تدعم CUDA أو ROCm؛ وأخف نموذج فيديو مذكور، Wan 2.1 1.3B بدقة 480p، يحتاج نحو 8 GB من VRAM.
+- هل يوجد تطبيق لـ iPhone أو iPad أو Android؟
+- يتضمن الإصدار v2.1.0 مثبّتات لأنظمة macOS وWindows وLinux فقط، دون حزمة iOS أو ملف APK لنظام Android. تعمل النسخة المستضافة في المتصفح ويقول README إن الواجهة تتكيف مع الهاتف. لم تختبرها PromptQuorum على الهواتف أو الأجهزة اللوحية.
+- هل Open Generative AI آمن، وهل Muapi موثوقة؟
+- لم تدقق PromptQuorum التطبيق ولم تختبر Muapi، لذلك لا تصدر حكماً بشأن الأمان. الشيفرة منشورة برخصة MIT، والمثبّتات غير موثّقة من Apple ولا موقّعة رقمياً، وتذكر صفحة About لدى Muapi أن المشغّل هو Vadoo Internet Services Private Limited في بنغالور. وتنص سياسة الاسترداد (المحدّثة في 4 أبريل 2026) على ع
+- هل يدعم Open Generative AI بروتوكول MCP؟
+- نعم، بطريقتين. تتضمن شيفرة الاستوديو تبويب MCP & CLI يشير إلى muapi-mcp-server وmuapi-cli، وكلاهما يستدعي الواجهة السحابية المدفوعة بمفتاحك. وبشكل منفصل، يمكن لتطبيق سطح المكتب استخدام جهاز Wan2GP على شبكتك عبر خادم MCP الخاص بـ Wan2GP.
+- يوفر مثبّتاً عادياً لثلاثة أنظمة لسطح المكتب ورخصة MIT واستوديوهات متنوعة ومحرر مسارات عمل قائماً على العقد ومحركات محلية اختيارية. التطوير نشط: صدر الإصدار 2.1.0 في 1 ديسمبر 2026 ودُمج تغيير في الشيفرة في 10 ديسمبر 2026.
+- [مستودع Open Generative AI على GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — الوصف ورخصة MIT وسجل التغييرات وملفات المشروع.
+- [ملف README لـ Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — التنزيلات والمحركات المحلية والاستوديوهات ومسار API والبدء السريع وDocker.
+- [الإصدار v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — رقم الإصدار وتاريخه وملاحظاته وملفات التثبيت.
+- [Open Generative AI على Muapi](https://muapi.ai/open-generative-ai) — صفحة المنتج الرسمية والاستوديو المستضاف.
+- [حول Muapi](https://muapi.ai/about) — اسم المشغّل ومقره في بنغالور.
+- [سياسة خصوصية Muapi](https://muapi.ai/privacy) — وثيقة معنونة PhotoAI: البيانات المجمعة والأطراف الثالثة ومدة الاحتفاظ.
+- [ملحق معالجة البيانات لدى Muapi](https://muapi.ai/dpa) — أدوار الأطراف ونقل البيانات.
+- [المعالجون الفرعيون لدى Muapi](https://muapi.ai/subprocessors) — الشركات التي تعالج البيانات لصالح Muapi.
+- [شروط خدمة Muapi](https://muapi.ai/terms) — قواعد المحتوى والحد الأدنى للعمر والقانون المطبق والفوترة.
+- [سياسة الاسترداد لدى Muapi](https://muapi.ai/refund-policy) — استرداد الرصيد والاشتراكات.
+- [أسعار Muapi](https://muapi.ai/pricing) — الدفع لكل عملية توليد.
+- Open Generative AI는 이미지, 영상, 립싱크 클립, 오디오를 생성하는 MIT 라이선스 스튜디오입니다. 데스크톱 앱이나 웹 앱으로 실행되며 대부분의 생성 요청을 Muapi API로 보내고, 데스크톱 앱에서는 일부 모델을 로컬에서 실행할 수 있습니다. 이 리뷰는 GitHub 저장소, README, 릴리스 페이지와 Muapi의 사이트, 이용약관, 개인정보처리방침, 데이터 처리 관련 페이지를 바탕으로 작성했습니다. PromptQuorum은 앱을 직접 시험하지 않았습니다.
+- 2026년 12월 1일에 공개된 버전 2.1.0이 GitHub의 최신 릴리스입니다. 릴리스 노트에는 새 스튜디오와 모델, 로컬 Wan2GP 영상 워크플로, 중국어 인터페이스, Windows 로컬 추론 수정이 나와 있습니다. 2026년 12월 10일에는 코드 변경이 병합되었으므로 개발은 계속되고 있으며 방치 프로젝트 경고는 해당하지 않습니다.
+- README에 따르면 이 앱에는 이미지, 영상, 오디오, AI 클리핑, Vibe Motion, 립싱크, 바디 스왑, 시네마 스타일 카메라 조절, 마케팅 변형, 노드 기반 워크플로, 에이전트용 스튜디오가 있습니다. 개발자가 밝히는 모델 수는 README 절마다 다르고(200+에서 600+까지) GitHub 설명은 800+라고 적고 있어, PromptQuorum은 모델 수를 제시하지 않습니다.
+- 버전 2.1.0에는 Apple Silicon용 .dmg, Intel용 .dmg, Windows 설치 파일(Open.Generative.AI.Setup.2.1.0.exe), AppImage, .deb가 있습니다. macOS에서는 README가 Terminal 명령으로 격리 속성을 제거하거나 시스템 설정에서 "그래도 열기"를 선택하라고 안내합니다. Windows에서는 서명되지 않은 설치 파일에 SmartScreen 경고가 나타날 수 있습니다.
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- 소스에서 빌드하려면 Node.js와 터미널이 필요하므로 대부분의 사용자는 설치 파일을 쓰는 편이 좋습니다. 로컬 엔진은 데스크톱 앱에만 있습니다. 이 릴리스에는 iOS나 Android 패키지가 없습니다. Ubuntu 24.04 이상에서는 README가 AppImage보다 .deb를 권장합니다.
+- Body Swap(Recast), Vibe Motion, AI Influencer 스튜디오와 앱 템플릿 목록인 Explore Apps.
+- Muapi의 명령줄 도구와 MCP 서버를 안내하는 MCP & CLI 탭.
+- 버전 2.1.0에서 추가된 중국어 인터페이스.
+- muapi.ai/privacy의 문서는 같은 운영사의 모바일 앱인 PhotoAI의 개인정보처리방침이라는 제목입니다(최종 업데이트 2026년 6월 9일). 업로드한 사진은 처리 후 삭제하고, 결과 이미지는 30일, 익명화한 사용 로그는 최장 12개월 보관하며, Replicate와 fal.ai 같은 제공업체가 업로드를 받는다고 적혀 있습니다. Muapi의 데이터 처리 부속서와 하위 처리자 페이지(모두 2026년 11월 25일 업데이트)는 결제에 Stripe, 호스팅과 파일 저장에 Amazon Web Services를 명시합니다. 모델 
+- README와 저장소 설명은 콘텐츠 필터가 없다고 말합니다. Muapi 이용약관(최종 업데이트 2025년 7월 2일)은 18세 이상을 요구하며, 딥페이크나 허위 정보 제작, 노출, 음란물 또는 노골적인 성적 콘텐츠, 악성코드, 무기, 잘못된 정보 생성에 서비스를 쓰지 못하도록 금지합니다. PromptQuorum은 개별 요청에 어떤 규칙이 적용되는지, 로컬 엔진은 다른지 확인하지 못했습니다.
+- 적합하지 않은 경우: iOS나 Android 앱이 필요한 사용자.
+- 소프트웨어는 MIT 라이선스로 무료입니다. Muapi의 가격 페이지는 생성당 요금을 나열하고 스스로를 "Pay Per Generation"이라고 부르므로 클라우드 생성에는 비용이 듭니다. 반면 로컬 sd.cpp 엔진은 README에 따르면 API 키가 필요 없습니다. README는 호스팅 버전에서 무료 계정 가입이 가능하다고도 설명하지만, PromptQuorum은 무료 크레딧 금액을 확인하지 못했습니다.
+- Open Generative AI란 무엇인가요?
+- 검색에서 Open Gen AI로 줄여 쓰기도 하는 Open Generative AI는 GitHub 사용자 Anil-matcha가 만든 MIT 라이선스 스튜디오 앱으로, 이미지, 영상, 립싱크 클립, 오디오를 생성합니다. 클라우드 생성 요청은 Muapi API로 가며, 데스크톱 앱에서는 일부 모델을 로컬에서 실행할 수 있습니다.
+- Open Generative AI는 어떻게 설치하나요?
+- GitHub의 v2.1.0 릴리스에서 시스템에 맞는 .dmg, Windows .exe, AppImage 또는 .deb를 내려받습니다. macOS에서는 README 안내대로 Terminal에서 xattr -cr "/Applications/Open Generative AI.app"을 실행하거나 "개인정보 보호 및 보안"에서 "그래도 열기"를 선택합니다. Windows에서는 "추가 정보"를 누른 뒤 "실행"을 선택합니다. 그다음 Muapi 키를 입력하거나 Settings의 Local Models에서 로컬 모델을 설정합니다.
+- README에는 통일된 최소 사양이 없습니다. 클라우드 모델은 Muapi에서 실행됩니다. 로컬 Z-Image에는 RAM 16 GB를 권장하며 8 GB M 시리즈 Mac은 멈춘다고 해 SD 1.5를 권합니다. Wan2GP에는 CUDA 또는 ROCm GPU가 필요하고, 목록에서 가장 가벼운 영상 모델 Wan 2.1 1.3B(480p)는 VRAM 약 8 GB를 씁니다.
+- iPhone, iPad, Android용 앱이 있나요?
+- v2.1.0 릴리스에는 macOS, Windows, Linux 설치 파일만 있고 iOS 패키지나 Android APK는 없습니다. 호스팅 버전은 브라우저에서 실행되며 README는 화면이 모바일에 맞춰진다고 설명합니다. PromptQuorum은 휴대전화나 태블릿에서 시험하지 않았습니다.
+- Open Generative AI는 안전한가요? Muapi는 믿을 만한가요?
+- PromptQuorum은 앱을 감사하거나 Muapi를 시험하지 않았으므로 안전성 판정을 내리지 않습니다. 소스 코드는 MIT로 공개되어 있고 설치 파일은 공증이나 코드 서명이 없으며, Muapi 소개 페이지는 벵갈루루의 Vadoo Internet Services Private Limited를 운영사로 명시합니다. 환불 정책(2026년 4월 4일 업데이트)에 따르면 사용한 크레딧은 환불되지 않습니다. 프로젝트의 GitHub 릴리스에서만 내려받으십시오.
+- Open Generative AI는 MCP를 지원하나요?
+- 네, 두 가지 방식입니다. 스튜디오 코드에는 muapi-mcp-server와 muapi-cli를 안내하는 MCP & CLI 탭이 있으며, 둘 다 사용자의 키로 유료 클라우드 API를 호출합니다. 이와 별개로 데스크톱 앱은 Wan2GP의 MCP 서버를 통해 네트워크의 Wan2GP 컴퓨터를 사용할 수 있습니다.
+- 세 가지 데스크톱 운영체제용 일반 설치 파일, MIT 라이선스, 다양한 스튜디오, 노드 기반 워크플로 편집기, 선택형 로컬 엔진을 제공합니다. 개발은 활발합니다. 버전 2.1.0이 2026년 12월 1일에 공개되었고 2026년 12월 10일에는 코드 변경이 병합되었습니다.
+- [Open Generative AI GitHub 저장소](https://github.com/Anil-matcha/Open-Generative-AI) — 설명, MIT 라이선스, 커밋과 프로젝트 파일.
+- [Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 다운로드, 로컬 엔진, 스튜디오, API 흐름, 빠른 시작, Docker 방식.
+- [릴리스 v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — 버전, 날짜, 릴리스 노트, 설치 파일.
+- [Muapi의 Open Generative AI](https://muapi.ai/open-generative-ai) — 공식 제품 페이지와 호스팅 스튜디오.
+- [Muapi 소개](https://muapi.ai/about) — 운영사 이름과 벵갈루루 소재지.
+- [Muapi 개인정보처리방침](https://muapi.ai/privacy) — PhotoAI라는 제목의 방침: 수집 데이터, 제3자, 보관 기간.
+- [Muapi 데이터 처리 부속서](https://muapi.ai/dpa) — 당사자 역할과 데이터 이전.
+- [Muapi 하위 처리자](https://muapi.ai/subprocessors) — Muapi를 위해 데이터를 처리하는 회사.
+- [Muapi 이용약관](https://muapi.ai/terms) — 콘텐츠 규칙, 연령 제한, 준거법, 결제.
+- [Muapi 환불 정책](https://muapi.ai/refund-policy) — 크레딧과 구독 환불.
+- [Muapi 요금](https://muapi.ai/pricing) — 생성 건별 과금 방식.
+
+## 2026-12-12 (vs origin/main)
+- Open Generative AI is an MIT-licensed studio for generating images, video, lip-sync clips and audio. It runs as a desktop app or a web app, sends most generation requests to the Muapi API, and can run a few models locally in the desktop app. This review is based on the GitHub repository, the README,
+- Version 2.1.0, published on 1 December 2026, is the latest GitHub release. Its notes list new studios and models, local Wan2GP video workflows, Chinese localization and fixes for Windows local inference. A code change was merged on 10 December 2026, so development is ongoing and no stale-project war
+- Per the README, the app has studios for images, video, audio, AI clipping, Vibe Motion, lip sync, body swap, cinema-style camera controls, marketing variations, node-based workflows and agents. The maker\'s model counts differ between README sections (from 200+ to 600+) and the GitHub description sa
+- Version 2.1.0 lists a .dmg for Apple Silicon, a .dmg for Intel, a Windows installer (Open.Generative.AI.Setup.2.1.0.exe), an AppImage and a .deb. On macOS the README tells you to remove the quarantine flag with a Terminal command, or to use Open Anyway in System Settings. On Windows, SmartScreen may
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Building from source needs Node.js and a terminal; most users should use the installer. Local engines are desktop only. The release lists no iOS or Android package. On Ubuntu 24.04 and later, the README recommends the .deb over the AppImage.
+- Body Swap (Recast), Vibe Motion and AI Influencer studios, plus an Explore Apps directory of app templates.
+- An MCP & CLI tab that points to Muapi\'s command-line tool and MCP server.
+- Chinese interface localization, added in version 2.1.0.
+- The document at muapi.ai/privacy is titled as the privacy policy of PhotoAI, a mobile app from the same operator (last updated June 9, 2026). It says uploaded photos are deleted after processing, output images are kept for 30 days, anonymised usage logs for up to 12 months, and providers such as Rep
+- The README and the repository description say the app has no content filters. Muapi\'s terms (last updated July 2, 2025) require users to be 18 or older and say the service must not be used to create deepfakes or disinformation, or to produce nudity, pornographic or sexually explicit content, malwar
+- Not a fit: users who need an iOS or Android app.
+- The software is free under the MIT license. Muapi\'s pricing page lists per-generation prices and calls itself "Pay Per Generation", so cloud generation costs money, while the local sd.cpp engine needs no API key per the README. The README also says the hosted version offers a free account signup; P
+- What is Open Generative AI?
+- Open Generative AI, sometimes shortened in searches to Open Gen AI, is an MIT-licensed studio app from the GitHub user Anil-matcha for generating images, video, lip-sync clips and audio. It sends cloud generation requests to the Muapi API and can run some models locally in the desktop app.
+- How do I install Open Generative AI?
+- Download the installer for your system from the v2.1.0 release on GitHub: a .dmg, the Windows .exe, or an AppImage or .deb. On macOS the README has you run xattr -cr "/Applications/Open Generative AI.app" in Terminal, or use Open Anyway under Privacy & Security. On Windows, choose More info, then Ru
+- What are the system requirements?
+- The README gives no single minimum. Cloud models run on Muapi\'s side. For local Z-Image it recommends 16 GB RAM and says an 8 GB M-series Mac hangs, so it advises SD 1.5 there. Wan2GP needs a CUDA or ROCm GPU; the lightest listed video model, Wan 2.1 1.3B at 480p, needs about 8 GB VRAM.
+- Is there an app for iPhone, iPad or Android?
+- The v2.1.0 release lists installers for macOS, Windows and Linux only, with no iOS package or Android APK. The hosted version runs in a browser and the README says the interface is responsive on mobile. PromptQuorum has not tested it on phones or tablets.
+- Is Open Generative AI safe, and is Muapi legitimate?
+- PromptQuorum has not audited the app or tested Muapi, so it gives no safety verdict. The source code is public under MIT, the installers are not notarized or code-signed, and Muapi\'s About page names Vadoo Internet Services Private Limited in Bangalore as operator. Muapi\'s refund policy (last upda
+- Does Open Generative AI support MCP?
+- Yes, in two places. The studio code has an MCP & CLI tab that points to muapi-mcp-server and muapi-cli, which call the paid cloud API with your key. Separately, the desktop app can use a Wan2GP machine elsewhere on your network through Wan2GP\'s MCP server.
+- It offers a normal installer for three desktop systems, an MIT license, a broad set of studios, a node-based workflow editor and optional local engines. Development is active, with version 2.1.0 released on 1 December 2026 and a code change merged on 10 December 2026.
+- [Open Generative AI GitHub repository](https://github.com/Anil-matcha/Open-Generative-AI) — description, MIT license, commits and project files.
+- [Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, local engines, studios, API flow, quick start and Docker path.
+- [Release v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — version, date, release notes and installer files.
+- [Open Generative AI on Muapi](https://muapi.ai/open-generative-ai) — official product page and hosted studio.
+- [Muapi About](https://muapi.ai/about) — operator name and Bangalore location.
+- [Muapi Privacy Policy](https://muapi.ai/privacy) — PhotoAI-titled policy: data collected, third parties and retention.
+- [Muapi Data Processing Addendum](https://muapi.ai/dpa) — controller and processor roles and data transfers.
+- [Muapi Sub-processors](https://muapi.ai/subprocessors) — companies that process data for Muapi.
+- [Muapi Terms of Service](https://muapi.ai/terms) — content rules, age limit, governing law and billing.
+- [Muapi Refund Policy](https://muapi.ai/refund-policy) — credit and subscription refunds.
+- [Muapi Pricing](https://muapi.ai/pricing) — per-generation pricing model.
+- Open Generative AI ist ein MIT-lizenziertes Studio zum Erzeugen von Bildern, Videos, Lip-Sync-Clips und Audio. Es läuft als Desktop-App oder Web-App, schickt die meisten Generierungsanfragen an die Muapi-API und kann in der Desktop-App einige Modelle lokal ausführen. Diese Rezension stützt sich auf 
+- Version 2.1.0, veröffentlicht am 1. Dezember 2026, ist das neueste GitHub-Release. Die Release-Notizen nennen neue Studios und Modelle, lokale Wan2GP-Video-Workflows, eine chinesische Oberfläche und Korrekturen für die lokale Inferenz unter Windows. Am 10. Dezember 2026 wurde eine Code-Änderung über
+- Laut README hat die App Studios für Bilder, Video, Audio, KI-Clipping, Vibe Motion, Lip-Sync, Body Swap, Kamerasteuerung im Kinostil, Marketing-Varianten, knotenbasierte Workflows und Agenten. Die Modellzahlen des Herstellers weichen zwischen den README-Abschnitten ab (von 200+ bis 600+), und die Gi
+- Version 2.1.0 enthält eine .dmg für Apple Silicon, eine .dmg für Intel, einen Windows-Installer (Open.Generative.AI.Setup.2.1.0.exe), ein AppImage und eine .deb-Datei. Unter macOS empfiehlt die README, die Quarantäne-Markierung per Terminal-Befehl zu entfernen oder in den Systemeinstellungen „Trotzd
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Der Build aus dem Quellcode erfordert Node.js und ein Terminal; die meisten Nutzer sollten den Installer verwenden. Lokale Engines gibt es nur in der Desktop-App. Das Release enthält kein Paket für iOS oder Android. Ab Ubuntu 24.04 empfiehlt die README die .deb-Datei statt des AppImage.
+- Studios für Body Swap (Recast), Vibe Motion und AI Influencer sowie das Verzeichnis Explore Apps mit App-Vorlagen.
+- Ein Tab „MCP & CLI“, der auf das Kommandozeilenwerkzeug und den MCP-Server von Muapi verweist.
+- Chinesische Oberfläche, neu in Version 2.1.0.
+- Das Dokument unter muapi.ai/privacy ist als Datenschutzerklärung von PhotoAI betitelt, einer mobilen App desselben Betreibers (zuletzt aktualisiert am 9. Juni 2026). Danach werden hochgeladene Fotos nach der Verarbeitung gelöscht, Ergebnisbilder 30 Tage und anonymisierte Nutzungsprotokolle bis zu 12
+- Laut README und Repository-Beschreibung hat die App keine Inhaltsfilter. Die Nutzungsbedingungen von Muapi (zuletzt aktualisiert am 2. Juli 2025) verlangen ein Mindestalter von 18 Jahren und verbieten, mit dem Dienst Deepfakes oder Desinformation zu erstellen oder Nacktheit, pornografische oder sexu
+- Nicht geeignet: Nutzer, die eine App für iOS oder Android brauchen.
+- Die Software ist unter der MIT-Lizenz kostenlos. Die Preisseite von Muapi nennt Preise pro Generierung und bezeichnet sich als „Pay Per Generation“; Cloud-Generierung kostet also Geld, während die lokale Engine sd.cpp laut README keinen API-Schlüssel braucht. Laut README bietet die gehostete Version
+- Was ist Open Generative AI?
+- Open Generative AI, in Suchanfragen manchmal zu Open Gen AI verkürzt, ist eine MIT-lizenzierte Studio-App des GitHub-Nutzers Anil-matcha zum Erzeugen von Bildern, Videos, Lip-Sync-Clips und Audio. Cloud-Anfragen gehen an die Muapi-API; einige Modelle laufen in der Desktop-App lokal.
+- Wie installiere ich Open Generative AI?
+- Laden Sie den Installer für Ihr System aus dem Release v2.1.0 auf GitHub: eine .dmg, die Windows-.exe oder AppImage bzw. .deb. Unter macOS führen Sie laut README xattr -cr "/Applications/Open Generative AI.app" im Terminal aus oder wählen unter „Datenschutz & Sicherheit“ die Option „Trotzdem öffnen“
+- Welche Systemanforderungen gelten?
+- Die README nennt kein einheitliches Minimum. Cloud-Modelle laufen bei Muapi. Für Z-Image lokal empfiehlt sie 16 GB RAM; ein M-Mac mit 8 GB bleibt demnach hängen, dort rät sie zu SD 1.5. Wan2GP braucht eine CUDA- oder ROCm-GPU; das leichteste gelistete Videomodell, Wan 2.1 1.3B in 480p, benötigt etwa
+- Gibt es eine App für iPhone, iPad oder Android?
+- Das Release v2.1.0 enthält nur Installer für macOS, Windows und Linux, weder ein iOS-Paket noch eine Android-APK. Die gehostete Version läuft im Browser, und laut README passt sich die Oberfläche an Mobilgeräte an. PromptQuorum hat sie nicht auf Smartphones oder Tablets getestet.
+- Ist Open Generative AI sicher und ist Muapi seriös?
+- PromptQuorum hat weder die App geprüft noch Muapi getestet und gibt daher kein Sicherheitsurteil ab. Der Quellcode ist unter MIT öffentlich, die Installer sind weder notarisiert noch code-signiert, und die Über-uns-Seite von Muapi nennt Vadoo Internet Services Private Limited in Bangalore als Betrei
+- Unterstützt Open Generative AI MCP?
+- Ja, an zwei Stellen. Der Studio-Code enthält einen Tab „MCP & CLI“, der auf muapi-mcp-server und muapi-cli verweist; beide nutzen mit Ihrem Schlüssel die kostenpflichtige Cloud-API. Unabhängig davon kann die Desktop-App über den MCP-Server von Wan2GP einen Wan2GP-Rechner im Netzwerk nutzen.
+- Es bietet normale Installer für drei Desktop-Systeme, eine MIT-Lizenz, viele Studios, einen knotenbasierten Workflow-Editor und optionale lokale Engines. Die Entwicklung ist aktiv: Version 2.1.0 erschien am 1. Dezember 2026, und am 10. Dezember 2026 wurde eine Code-Änderung übernommen.
+- [GitHub-Repository von Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Beschreibung, MIT-Lizenz, Commits und Projektdateien.
+- [README von Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — Downloads, lokale Engines, Studios, API-Ablauf, Schnellstart und Docker-Weg.
+- [Release v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — Version, Datum, Release-Notizen und Installationsdateien.
+- [Open Generative AI bei Muapi](https://muapi.ai/open-generative-ai) — offizielle Produktseite und gehostetes Studio.
+- [Über Muapi](https://muapi.ai/about) — Name des Betreibers und Standort Bangalore.
+- [Datenschutzerklärung von Muapi](https://muapi.ai/privacy) — mit PhotoAI betitelt: erhobene Daten, Dritte und Speicherdauer.
+- [Auftragsverarbeitungszusatz von Muapi](https://muapi.ai/dpa) — Rollen und Datenübermittlungen.
+- [Unterauftragsverarbeiter von Muapi](https://muapi.ai/subprocessors) — Unternehmen, die Daten für Muapi verarbeiten.
+- [Nutzungsbedingungen von Muapi](https://muapi.ai/terms) — Inhaltsregeln, Mindestalter, anwendbares Recht und Abrechnung.
+- [Erstattungsrichtlinie von Muapi](https://muapi.ai/refund-policy) — Erstattung von Guthaben und Abos.
+- [Preise von Muapi](https://muapi.ai/pricing) — Abrechnung pro Generierung.
+- Open Generative AI es un estudio con licencia MIT para generar imágenes, vídeo, clips de sincronización labial y audio. Funciona como app de escritorio o app web, envía la mayoría de las solicitudes de generación a la API de Muapi y puede ejecutar algunos modelos en local en la app de escritorio. Es
+- La versión 2.1.0, publicada el 1 de diciembre de 2026, es la última versión en GitHub. Sus notas mencionan nuevos estudios y modelos, flujos de vídeo locales con Wan2GP, interfaz en chino y correcciones para la inferencia local en Windows. El 10 de diciembre de 2026 se integró un cambio de código, a
+- Según el README, la app tiene estudios para imágenes, vídeo, audio, recorte con IA, Vibe Motion, sincronización labial, cambio de cuerpo, controles de cámara de estilo cinematográfico, variantes de marketing, flujos basados en nodos y agentes. Las cifras de modelos del desarrollador varían entre sec
+- La versión 2.1.0 incluye un .dmg para Apple Silicon, un .dmg para Intel, un instalador para Windows (Open.Generative.AI.Setup.2.1.0.exe), un AppImage y un .deb. En macOS, el README te indica quitar la marca de cuarentena con un comando de Terminal o usar «Abrir igualmente» en los Ajustes del Sistema
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Compilar desde el código requiere Node.js y un terminal; lo normal es usar el instalador. Los motores locales son solo de escritorio. La versión no incluye paquete para iOS ni Android. Desde Ubuntu 24.04, el README recomienda el .deb en lugar del AppImage.
+- Estudios Body Swap (Recast), Vibe Motion y AI Influencer, además de un directorio Explore Apps con plantillas.
+- Una pestaña MCP & CLI que remite a la herramienta de línea de comandos y al servidor MCP de Muapi.
+- Interfaz en chino, añadida en la versión 2.1.0.
+- El documento de muapi.ai/privacy se titula como política de privacidad de PhotoAI, una app móvil del mismo operador (última actualización: 9 de junio de 2026). Dice que las fotos subidas se borran tras procesarlas, las imágenes generadas se conservan 30 días, los registros de uso anonimizados hasta 
+- El README y la descripción del repositorio dicen que la app no tiene filtros de contenido. Los términos de Muapi (última actualización: 2 de julio de 2025) exigen tener 18 años o más y prohíben usar el servicio para crear deepfakes o desinformación, o para producir desnudos, contenido pornográfico o
+- No encaja: usuarios que necesiten una app para iOS o Android.
+- El software es gratuito con la licencia MIT. La página de precios de Muapi lista tarifas por generación y se presenta como «Pay Per Generation», así que la generación en la nube cuesta dinero, mientras que el motor local sd.cpp no necesita clave de API según el README. El README también dice que la 
+- ¿Qué es Open Generative AI?
+- Open Generative AI, que en las búsquedas a veces aparece como Open Gen AI, es un estudio con licencia MIT del usuario de GitHub Anil-matcha para generar imágenes, vídeo, clips de sincronización labial y audio. Envía las generaciones en la nube a la API de Muapi y puede ejecutar algunos modelos en lo
+- ¿Cómo se instala Open Generative AI?
+- Descarga el instalador de tu sistema desde la versión v2.1.0 en GitHub: .dmg, el .exe de Windows, AppImage o .deb. En macOS, el README te indica ejecutar xattr -cr "/Applications/Open Generative AI.app" en Terminal o usar «Abrir igualmente» en Privacidad y seguridad. En Windows, elige «Más informaci
+- ¿Qué requisitos de sistema tiene?
+- El README no da un mínimo único. Los modelos en la nube se ejecutan en Muapi. Para Z-Image en local recomienda 16 GB de RAM y advierte de que un Mac serie M de 8 GB se cuelga; ahí aconseja SD 1.5. Wan2GP necesita una GPU CUDA o ROCm; el modelo de vídeo más ligero de la lista, Wan 2.1 1.3B a 480p, re
+- ¿Hay app para iPhone, iPad o Android?
+- La versión v2.1.0 solo incluye instaladores para macOS, Windows y Linux, sin paquete para iOS ni APK para Android. La versión alojada funciona en el navegador y el README dice que la interfaz se adapta al móvil. PromptQuorum no la ha probado en teléfonos ni tabletas.
+- ¿Es seguro Open Generative AI y es fiable Muapi?
+- PromptQuorum no ha auditado la app ni probado Muapi, así que no da un veredicto de seguridad. El código es público con licencia MIT, los instaladores no están notarizados ni firmados, y la página «About» de Muapi nombra como operador a Vadoo Internet Services Private Limited, en Bangalore. Su políti
+- ¿Open Generative AI es compatible con MCP?
+- Sí, de dos maneras. El código del estudio tiene una pestaña MCP & CLI que remite a muapi-mcp-server y muapi-cli, que llaman a la API de pago en la nube con tu clave. Además, la app de escritorio puede usar una máquina con Wan2GP de tu red mediante el servidor MCP de Wan2GP.
+- Ofrece un instalador normal para tres sistemas de escritorio, licencia MIT, muchos estudios, un editor de flujos por nodos y motores locales opcionales. El desarrollo está activo: la versión 2.1.0 salió el 1 de diciembre de 2026 y el 10 de diciembre de 2026 se integró un cambio de código.
+- [Repositorio de Open Generative AI en GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — descripción, licencia MIT, commits y archivos del proyecto.
+- [README de Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — descargas, motores locales, estudios, flujo de la API, inicio rápido y Docker.
+- [Versión v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — número, fecha, notas y archivos de instalación.
+- [Open Generative AI en Muapi](https://muapi.ai/open-generative-ai) — página oficial del producto y estudio alojado.
+- [Acerca de Muapi](https://muapi.ai/about) — nombre del operador y sede en Bangalore.
+- [Política de privacidad de Muapi](https://muapi.ai/privacy) — titulada PhotoAI: datos recogidos, terceros y conservación.
+- [Anexo de tratamiento de datos de Muapi](https://muapi.ai/dpa) — funciones y transferencias de datos.
+- [Subencargados de Muapi](https://muapi.ai/subprocessors) — empresas que tratan datos para Muapi.
+- [Términos de servicio de Muapi](https://muapi.ai/terms) — reglas de contenido, edad mínima, ley aplicable y facturación.
+- [Política de reembolsos de Muapi](https://muapi.ai/refund-policy) — reembolso de créditos y suscripciones.
+- [Precios de Muapi](https://muapi.ai/pricing) — cobro por generación.
+- Open Generative AI est un studio sous licence MIT pour générer des images, des vidéos, des clips de synchronisation labiale et de l\'audio. Il fonctionne comme application de bureau ou application web, envoie la plupart des requêtes de génération à l\'API Muapi et peut exécuter quelques modèles en l
+- La version 2.1.0, publiée le 1er décembre 2026, est la dernière version sur GitHub. Ses notes annoncent de nouveaux studios et modèles, des flux vidéo Wan2GP en local, une interface en chinois et des correctifs pour l\'inférence locale sous Windows. Une modification du code a été fusionnée le 10 déc
+- Selon le README, l\'application propose des studios pour les images, la vidéo, l\'audio, le découpage par IA, Vibe Motion, la synchronisation labiale, le remplacement de corps, les réglages de caméra façon cinéma, les variantes marketing, les workflows à nœuds et les agents. Les nombres de modèles a
+- La version 2.1.0 comprend un .dmg pour Apple Silicon, un .dmg pour Intel, un installateur Windows (Open.Generative.AI.Setup.2.1.0.exe), une AppImage et un .deb. Sous macOS, le README vous demande de retirer l\'attribut de quarantaine avec une commande Terminal, ou d\'utiliser « Ouvrir quand même » d
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- La compilation depuis les sources exige Node.js et un terminal ; préférez l\'installateur. Les moteurs locaux sont réservés à l\'application de bureau. La version ne propose aucun paquet iOS ou Android. À partir d\'Ubuntu 24.04, le README recommande le .deb plutôt que l\'AppImage.
+- Des studios Body Swap (Recast), Vibe Motion et AI Influencer, plus un répertoire Explore Apps de modèles d\'applications.
+- Un onglet MCP & CLI qui renvoie vers l\'outil en ligne de commande et le serveur MCP de Muapi.
+- Une interface en chinois, ajoutée dans la version 2.1.0.
+- Le document publié à l\'adresse muapi.ai/privacy est intitulé politique de confidentialité de PhotoAI, une application mobile du même opérateur (dernière mise à jour le 9 juin 2026). Il indique que les photos envoyées sont supprimées après traitement, que les images produites sont conservées 30 jour
+- Le README et la description du dépôt affirment que l\'application n\'a aucun filtre de contenu. Les conditions de Muapi (dernière mise à jour le 2 juillet 2025) exigent d\'avoir 18 ans ou plus et interdisent d\'utiliser le service pour créer des deepfakes ou de la désinformation, ou pour produire de
+- Ne convient pas : les utilisateurs qui ont besoin d\'une application iOS ou Android.
+- Le logiciel est gratuit sous licence MIT. La page de tarifs de Muapi liste des prix à la génération et se présente comme « Pay Per Generation » : la génération cloud coûte donc de l\'argent, tandis que le moteur local sd.cpp n\'a pas besoin de clé d\'API selon le README. Le README indique aussi que 
+- Qu\'est-ce qu\'Open Generative AI ?
+- Open Generative AI, parfois abrégé en Open Gen AI dans les recherches, est un studio sous licence MIT de l\'utilisateur GitHub Anil-matcha pour générer des images, des vidéos, des clips de synchronisation labiale et de l\'audio. Les requêtes cloud partent vers l\'API Muapi et certains modèles tourne
+- Comment installer Open Generative AI ?
+- Téléchargez l\'installateur de votre système depuis la version v2.1.0 sur GitHub : .dmg, .exe Windows, AppImage ou .deb. Sous macOS, le README vous fait exécuter xattr -cr "/Applications/Open Generative AI.app" dans le Terminal, ou utiliser « Ouvrir quand même » dans Confidentialité et sécurité. Sou
+- Quelle est la configuration requise ?
+- Le README ne donne pas de minimum unique. Les modèles cloud tournent chez Muapi. Pour Z-Image en local, il recommande 16 GB de RAM et précise qu\'un Mac série M à 8 GB se bloque : il conseille alors SD 1.5. Wan2GP exige un GPU CUDA ou ROCm ; le modèle vidéo le plus léger cité, Wan 2.1 1.3B en 480p, 
+- Existe-t-il une application pour iPhone, iPad ou Android ?
+- La version v2.1.0 ne propose des installateurs que pour macOS, Windows et Linux, sans paquet iOS ni APK Android. La version hébergée fonctionne dans un navigateur et le README dit que l\'interface s\'adapte au mobile. PromptQuorum ne l\'a pas testée sur téléphone ou tablette.
+- Open Generative AI est-il sûr, et Muapi est-il fiable ?
+- PromptQuorum n\'a ni audité l\'application ni testé Muapi et ne rend donc aucun verdict de sécurité. Le code source est public sous licence MIT, les installateurs ne sont ni notarisés ni signés, et la page À propos de Muapi désigne Vadoo Internet Services Private Limited, à Bangalore, comme opérateu
+- Open Generative AI prend-il en charge MCP ?
+- Oui, de deux façons. Le code du studio comporte un onglet MCP & CLI qui renvoie vers muapi-mcp-server et muapi-cli, lesquels appellent l\'API cloud payante avec votre clé. Par ailleurs, l\'application de bureau peut utiliser une machine Wan2GP de votre réseau via le serveur MCP de Wan2GP.
+- Il propose un installateur classique pour trois systèmes de bureau, une licence MIT, un large ensemble de studios, un éditeur de workflows à nœuds et des moteurs locaux facultatifs. Le développement est actif : la version 2.1.0 est sortie le 1er décembre 2026 et une modification du code a été fusion
+- [Dépôt GitHub d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — description, licence MIT, commits et fichiers du projet.
+- [README d\'Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — téléchargements, moteurs locaux, studios, flux API, démarrage rapide et Docker.
+- [Version v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — numéro, date, notes de version et fichiers d\'installation.
+- [Open Generative AI sur Muapi](https://muapi.ai/open-generative-ai) — page produit officielle et studio hébergé.
+- [À propos de Muapi](https://muapi.ai/about) — nom de l\'opérateur et siège à Bangalore.
+- [Politique de confidentialité de Muapi](https://muapi.ai/privacy) — document intitulé PhotoAI : données collectées, tiers et durées.
+- [Avenant de traitement des données de Muapi](https://muapi.ai/dpa) — rôles et transferts de données.
+- [Sous-traitants de Muapi](https://muapi.ai/subprocessors) — entreprises qui traitent des données pour Muapi.
+- [Conditions d\'utilisation de Muapi](https://muapi.ai/terms) — règles de contenu, âge minimal, droit applicable et facturation.
+- [Politique de remboursement de Muapi](https://muapi.ai/refund-policy) — remboursement des crédits et abonnements.
+- [Tarifs de Muapi](https://muapi.ai/pricing) — facturation à la génération.
+- Open Generative AIは、画像、動画、リップシンク、音声を生成するMITライセンスのスタジオです。デスクトップアプリまたはWebアプリとして動作し、生成リクエストの大半をMuapi APIに送ります。デスクトップアプリでは一部のモデルをローカルで実行できます。このレビューは、GitHubリポジトリ、README、リリースページ、およびMuapiのサイト、利用規約、プライバシーポリシー、データ処理関連ページに基づいています。PromptQuorumはこのアプリを実際には試していません。
+- バージョン2.1.0（2026年12月1日公開）がGitHubの最新リリースです。リリースノートには、新しいスタジオとモデル、ローカルのWan2GP動画ワークフロー、中国語対応、Windowsのローカル推論の修正が挙げられています。2026年12月10日にはコードの変更がマージされており、開発は継続中のため、放置プロジェクトの警告は該当しません。
+- READMEによると、このアプリには画像、動画、音声、AIクリッピング、Vibe Motion、リップシンク、ボディスワップ、シネマ風のカメラ操作、マーケティング用バリエーション、ノードベースのワークフロー、エージェントの各スタジオがあります。開発元が示すモデル数はREADMEの節ごとに異なり（200以上から600以上）、GitHubの説明は800以上としているため、PromptQuorumはモデル数を記載しません。
+- バージョン2.1.0には、Apple Silicon用の.dmg、Intel用の.dmg、Windows用インストーラー（Open.Generative.AI.Setup.2.1.0.exe）、AppImage、.debがあります。macOSでは、READMEがTerminalのコマンドで隔離フラグを外すか、システム設定で「このまま開く」を選ぶよう案内しています。Windowsでは、署名のないインストーラーに対してSmartScreenが警告を出すことがあります。
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- ソースからのビルドにはNode.jsとターミナルが必要です。ほとんどの方はインストーラーを使ってください。ローカルエンジンはデスクトップ版のみです。このリリースにiOSやAndroidのパッケージはありません。Ubuntu 24.04以降では、READMEはAppImageより.debを推奨しています。
+- Body Swap（Recast）、Vibe Motion、AI Influencerの各スタジオと、アプリのテンプレート一覧Explore Apps。
+- MuapiのコマンドラインツールとMCPサーバーを案内する「MCP & CLI」タブ。
+- バージョン2.1.0で追加された中国語インターフェース。
+- muapi.ai/privacyの文書は、同じ運営者のモバイルアプリPhotoAIのプライバシーポリシーという題名です（最終更新2026年6月9日）。アップロードした写真は処理後に削除し、出力画像は30日間、匿名化した利用ログは最長12か月保存し、Replicateやfal.aiなどの提供元がアップロードを受け取ると記載されています。Muapiのデータ処理補足契約とサブプロセッサーのページ（いずれも2026年11月25日更新）は、決済にStripe、ホスティングとファイル保存にAmazon Web Servicesを挙げています。モデル提供元はリクエストのプロンプト、設定、ファイルを氏名やメー
+- READMEとリポジトリの説明は、コンテンツフィルターがないと述べています。Muapiの利用規約（最終更新2025年7月2日）は18歳以上であることを求め、ディープフェイクや偽情報の作成、ヌード、ポルノや性的に露骨なコンテンツ、マルウェア、武器、誤情報の生成にサービスを使うことを禁じています。PromptQuorumは、個々のリクエストにどちらの規則が適用されるか、ローカルエンジンで扱いが異なるかを確認できませんでした。
+- 不向き：iOSやAndroidのアプリが必要な方。
+- ソフトウェアはMITライセンスで無料です。Muapiの料金ページは生成ごとの料金を載せ、「Pay Per Generation」と称しているため、クラウドでの生成には費用がかかります。READMEによると、ローカルのsd.cppエンジンにはAPIキーが不要です。READMEは、ホスト版では無料のアカウント登録ができるとも述べていますが、PromptQuorumは無料クレジットの額を確認できませんでした。
+- Open Generative AIとは何ですか？
+- 検索ではOpen Gen AIと略されることもあるOpen Generative AIは、GitHubユーザーAnil-matcha氏によるMITライセンスのスタジオアプリで、画像、動画、リップシンク、音声を生成します。クラウド生成はMuapi APIに送られ、デスクトップアプリでは一部のモデルをローカルで実行できます。
+- Open Generative AIのインストール方法は？
+- GitHubのv2.1.0リリースから、お使いのOS向けの.dmg、Windows用.exe、AppImageまたは.debをダウンロードします。macOSではREADMEの案内どおりTerminalで xattr -cr "/Applications/Open Generative AI.app" を実行するか、「プライバシーとセキュリティ」で「このまま開く」を選びます。Windowsでは「詳細情報」から「実行」を選びます。その後、Muapiキーを入力するか、Settings、Local Modelsでローカルモデルを設定します。 これはプロジェクトのGitHubリリースから入手したファイル
+- READMEに統一した最低要件はありません。クラウドモデルはMuapi側で動きます。ローカルのZ-ImageはRAM 16 GBが推奨で、8 GBのMシリーズMacは停止するためSD 1.5が案内されています。Wan2GPにはCUDAまたはROCmのGPUが必要で、掲載中で最も軽い動画モデルWan 2.1 1.3B（480p）は約8 GBのVRAMを使います。
+- iPhone、iPad、Android向けのアプリはありますか？
+- v2.1.0リリースにあるのはmacOS、Windows、Linux向けのインストーラーのみで、iOSのパッケージやAndroidのAPKはありません。ホスト版はブラウザで動き、READMEはモバイルにも対応した画面だと述べています。PromptQuorumはスマートフォンやタブレットでは試していません。
+- Open Generative AIは安全ですか？Muapiは信頼できますか？
+- PromptQuorumはアプリの監査もMuapiの試用もしていないため、安全性の判定はしません。ソースコードはMITで公開され、インストーラーはノータライズもコード署名もされておらず、Muapiの会社概要はバンガロールのVadoo Internet Services Private Limitedを運営者としています。返金ポリシー（2026年4月4日更新）では使用済みクレジットは返金されません。ダウンロードはプロジェクトのGitHubリリースからのみ行ってください。
+- Open Generative AIはMCPに対応していますか？
+- はい、2通りあります。スタジオのコードにはmuapi-mcp-serverとmuapi-cliを案内する「MCP & CLI」タブがあり、どちらもお使いのキーで有料のクラウドAPIを呼び出します。これとは別に、デスクトップアプリはWan2GPのMCPサーバー経由でネットワーク上のWan2GPマシンを利用できます。
+- 3種類のデスクトップOS向けの通常のインストーラー、MITライセンス、幅広いスタジオ、ノードベースのワークフローエディター、任意のローカルエンジンを備えています。開発は活発で、バージョン2.1.0は2026年12月1日に公開され、2026年12月10日にはコードの変更がマージされました。
+- [Open Generative AIのGitHubリポジトリ](https://github.com/Anil-matcha/Open-Generative-AI) — 説明、MITライセンス、コミット、プロジェクトファイル。
+- [Open Generative AIのREADME](https://github.com/Anil-matcha/Open-Generative-AI#readme) — ダウンロード、ローカルエンジン、スタジオ、APIの流れ、クイックスタート、Docker手順。
+- [リリースv2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — バージョン、日付、リリースノート、インストーラーファイル。
+- [MuapiのOpen Generative AIページ](https://muapi.ai/open-generative-ai) — 公式製品ページとホスト版スタジオ。
+- [Muapiについて](https://muapi.ai/about) — 運営会社名とバンガロールの所在地。
+- [Muapiのプライバシーポリシー](https://muapi.ai/privacy) — PhotoAIと題された文書：収集データ、第三者、保持期間。
+- [Muapiのデータ処理補足契約](https://muapi.ai/dpa) — 役割とデータ移転。
+- [Muapiのサブプロセッサー](https://muapi.ai/subprocessors) — Muapiのためにデータを処理する企業。
+- [Muapiの利用規約](https://muapi.ai/terms) — コンテンツ規則、年齢制限、準拠法、課金。
+- [Muapiの返金ポリシー](https://muapi.ai/refund-policy) — クレジットとサブスクリプションの返金。
+- [Muapiの料金](https://muapi.ai/pricing) — 生成ごとの料金モデル。
+- O Open Generative AI é um estúdio com licença MIT para gerar imagens, vídeo, clipes de sincronização labial e áudio. Ele roda como app de desktop ou app web, envia a maioria das solicitações de geração para a API da Muapi e pode executar alguns modelos localmente no app de desktop. Esta análise se b
+- A versão 2.1.0, publicada em 1º de dezembro de 2026, é a versão mais recente no GitHub. As notas citam novos estúdios e modelos, fluxos de vídeo locais com Wan2GP, interface em chinês e correções para a inferência local no Windows. Uma mudança de código foi incorporada em 10 de dezembro de 2026, por
+- Segundo o README, o app tem estúdios para imagens, vídeo, áudio, cortes com IA, Vibe Motion, sincronização labial, troca de corpo, controles de câmera no estilo de cinema, variações de marketing, fluxos baseados em nós e agentes. As contagens de modelos do desenvolvedor variam entre seções do README
+- A versão 2.1.0 traz um .dmg para Apple Silicon, um .dmg para Intel, um instalador para Windows (Open.Generative.AI.Setup.2.1.0.exe), um AppImage e um .deb. No macOS, o README manda remover a marca de quarentena com um comando no Terminal ou usar “Abrir Mesmo Assim” nos Ajustes do Sistema. No Windows
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- Compilar do código-fonte exige Node.js e um terminal; o normal é usar o instalador. Os mecanismos locais são só do desktop. A versão não traz pacote para iOS nem Android. A partir do Ubuntu 24.04, o README recomenda o .deb em vez do AppImage.
+- Estúdios Body Swap (Recast), Vibe Motion e AI Influencer, além de um diretório Explore Apps com modelos de apps.
+- Uma aba MCP & CLI que aponta para a ferramenta de linha de comando e o servidor MCP da Muapi.
+- Interface em chinês, adicionada na versão 2.1.0.
+- O documento em muapi.ai/privacy tem o título de política de privacidade do PhotoAI, um app móvel do mesmo operador (última atualização em 9 de junho de 2026). Ele diz que as fotos enviadas são apagadas após o processamento, as imagens geradas são mantidas por 30 dias, os registros de uso anonimizado
+- O README e a descrição do repositório dizem que o app não tem filtros de conteúdo. Os termos da Muapi (última atualização em 2 de julho de 2025) exigem 18 anos ou mais e proíbem usar o serviço para criar deepfakes ou desinformação, ou para produzir nudez, conteúdo pornográfico ou sexualmente explíci
+- Não atende: usuários que precisam de um app para iOS ou Android.
+- O software é gratuito sob a licença MIT. A página de preços da Muapi lista tarifas por geração e se apresenta como "Pay Per Generation"; portanto, a geração na nuvem custa dinheiro, enquanto o mecanismo local sd.cpp não precisa de chave de API, segundo o README. O README também diz que a versão hosp
+- O que é o Open Generative AI?
+- O Open Generative AI, às vezes abreviado nas buscas como Open Gen AI, é um estúdio com licença MIT do usuário do GitHub Anil-matcha para gerar imagens, vídeo, clipes de sincronização labial e áudio. As gerações na nuvem vão para a API da Muapi, e alguns modelos rodam localmente no app de desktop.
+- Como instalar o Open Generative AI?
+- Baixe o instalador do seu sistema na versão v2.1.0 no GitHub: .dmg, o .exe do Windows, AppImage ou .deb. No macOS, o README manda executar xattr -cr "/Applications/Open Generative AI.app" no Terminal ou usar “Abrir Mesmo Assim” em Privacidade e Segurança. No Windows, escolha “Mais informações” e “Ex
+- Quais são os requisitos de sistema?
+- O README não dá um mínimo único. Os modelos na nuvem rodam na Muapi. Para o Z-Image local ele recomenda 16 GB de RAM e avisa que um Mac série M com 8 GB trava; nesse caso indica o SD 1.5. O Wan2GP precisa de GPU CUDA ou ROCm; o modelo de vídeo mais leve listado, Wan 2.1 1.3B em 480p, exige cerca de 
+- Existe app para iPhone, iPad ou Android?
+- A versão v2.1.0 traz instaladores só para macOS, Windows e Linux, sem pacote para iOS nem APK para Android. A versão hospedada funciona no navegador e o README diz que a interface se adapta ao celular. A PromptQuorum não a testou em celulares ou tablets.
+- O Open Generative AI é seguro e a Muapi é confiável?
+- A PromptQuorum não auditou o app nem testou a Muapi, portanto não dá um veredito de segurança. O código é público sob licença MIT, os instaladores não são notarizados nem assinados, e a página “About” da Muapi cita a Vadoo Internet Services Private Limited, em Bangalore, como operadora. A política d
+- O Open Generative AI tem suporte a MCP?
+- Sim, de duas formas. O código do estúdio tem uma aba MCP & CLI que aponta para muapi-mcp-server e muapi-cli, que chamam a API paga na nuvem com a sua chave. Além disso, o app de desktop pode usar uma máquina com Wan2GP na sua rede pelo servidor MCP do Wan2GP.
+- Ele oferece instalador comum para três sistemas de desktop, licença MIT, muitos estúdios, um editor de fluxos baseado em nós e mecanismos locais opcionais. O desenvolvimento está ativo: a versão 2.1.0 saiu em 1º de dezembro de 2026 e uma mudança de código foi incorporada em 10 de dezembro de 2026.
+- [Repositório do Open Generative AI no GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — descrição, licença MIT, commits e arquivos do projeto.
+- [README do Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — downloads, mecanismos locais, estúdios, fluxo da API, início rápido e Docker.
+- [Versão v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — número, data, notas e arquivos de instalação.
+- [Open Generative AI na Muapi](https://muapi.ai/open-generative-ai) — página oficial do produto e estúdio hospedado.
+- [Sobre a Muapi](https://muapi.ai/about) — nome da operadora e sede em Bangalore.
+- [Política de privacidade da Muapi](https://muapi.ai/privacy) — com o título PhotoAI: dados coletados, terceiros e retenção.
+- [Adendo de tratamento de dados da Muapi](https://muapi.ai/dpa) — papéis e transferências de dados.
+- [Suboperadores da Muapi](https://muapi.ai/subprocessors) — empresas que tratam dados para a Muapi.
+- [Termos de serviço da Muapi](https://muapi.ai/terms) — regras de conteúdo, idade mínima, lei aplicável e cobrança.
+- [Política de reembolso da Muapi](https://muapi.ai/refund-policy) — reembolso de créditos e assinaturas.
+- [Preços da Muapi](https://muapi.ai/pricing) — cobrança por geração.
+- Open Generative AI 是一款采用 MIT 许可证的工作室应用，可生成图像、视频、口型同步短片和音频。它可作为桌面应用或网页应用运行，把大多数生成请求发送到 Muapi API，桌面应用还能在本地运行少量模型。本评测依据 GitHub 仓库、README、发布页面以及 Muapi 的网站、服务条款、隐私政策和数据处理页面撰写。PromptQuorum 未实际测试过该应用。
+- 2026年12月1日发布的 2.1.0 版是 GitHub 上的最新版本。发布说明列出了新的工作室和模型、本地 Wan2GP 视频工作流、中文界面以及 Windows 本地推理修复。2026年12月10日又合并了一项代码改动，可见开发仍在继续，不适用项目停滞警告。
+- README 称该应用设有图像、视频、音频、AI 剪辑、Vibe Motion、口型同步、换身、电影风格镜头控制、营销变体、节点式工作流和智能体等工作室。开发者在 README 各处给出的模型数量不一致（从 200+ 到 600+），GitHub 简介写的是 800+，因此 PromptQuorum 不给出具体数量。
+- 2.1.0 版提供 Apple Silicon 版 .dmg、Intel 版 .dmg、Windows 安装程序（Open.Generative.AI.Setup.2.1.0.exe）、AppImage 和 .deb。在 macOS 上，README 要求用终端命令移除隔离标记，或在系统设置中选择“仍要打开”。在 Windows 上，SmartScreen 可能对未签名的安装程序发出警告。
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- 从源码构建需要 Node.js 和终端；大多数用户应使用安装程序。本地引擎仅限桌面版。该版本没有 iOS 或 Android 安装包。在 Ubuntu 24.04 及以上版本，README 建议使用 .deb 而不是 AppImage。
+- Body Swap（Recast）、Vibe Motion 和 AI Influencer 工作室，以及收录应用模板的 Explore Apps 目录。
+- “MCP & CLI”标签页，指向 Muapi 的命令行工具和 MCP 服务器。
+- muapi.ai/privacy 上的文件标题为 PhotoAI 的隐私政策，这是同一运营方的一款手机应用（最后更新：2026年6月9日）。文件称上传的照片处理后即删除，生成图像保存 30 天，匿名化使用日志最长保存 12 个月，Replicate、fal.ai 等供应商会收到上传内容。Muapi 的数据处理附录和子处理方页面（均于2026年11月25日更新）列出 Stripe 负责支付，Amazon Web Services 负责托管和文件存储。页面称模型供应商只收到请求中的提示词、设置和文件，不含姓名或邮箱，且未列出这些供应商的名称。这些页面均未说明数据存储在哪个国家。
+- README 和仓库简介称该应用没有内容过滤。Muapi 的服务条款（最后更新：2025年7月2日）要求用户年满 18 岁，并禁止利用服务制作深度伪造或虚假信息，或生成裸露、色情或露骨性内容、恶意软件、武器或误导性信息。PromptQuorum 无法确认某个请求适用哪一套规则，也无法确认本地引擎是否有所不同。
+- 不适合：需要 iOS 或 Android 应用的用户。
+- 软件采用 MIT 许可证，免费。Muapi 的价格页面列出按次价格，并自称“Pay Per Generation”，所以云端生成要花钱；而本地的 sd.cpp 引擎按 README 所述不需要 API 密钥。README 还称托管版提供免费账户注册；PromptQuorum 未能确认任何免费额度的数量。
+- Open Generative AI（搜索中有时简称 Open Gen AI）是 GitHub 用户 Anil-matcha 开发的 MIT 许可工作室应用，可生成图像、视频、口型同步短片和音频。云端生成请求发往 Muapi API，桌面应用可在本地运行部分模型。
+- 从 GitHub 的 v2.1.0 版本下载适合系统的 .dmg、Windows .exe、AppImage 或 .deb。在 macOS 上，按 README 在终端运行 xattr -cr "/Applications/Open Generative AI.app"，或在“隐私与安全性”中选择“仍要打开”。在 Windows 上点击“更多信息”，再选“仍要运行”。然后输入 Muapi 密钥，或在 Settings 的 Local Models 中设置本地模型。仅对从项目 GitHub 发布页下载的文件执行此操作。
+- README 没有给出统一的最低配置。云端模型在 Muapi 上运行。本地运行 Z-Image 建议 16 GB 内存，并称 8 GB 的 M 系列 Mac 会卡死，建议改用 SD 1.5。Wan2GP 需要 CUDA 或 ROCm 显卡；所列最轻的视频模型 Wan 2.1 1.3B（480p）约需 8 GB 显存。
+- 有 iPhone、iPad 或 Android 应用吗？
+- v2.1.0 版本只提供 macOS、Windows 和 Linux 安装程序，没有 iOS 安装包或 Android APK。托管版在浏览器中运行，README 称界面适配移动端。PromptQuorum 未在手机或平板上测试。
+- Open Generative AI 安全吗？Muapi 可靠吗？
+- PromptQuorum 没有审计过该应用，也没有测试过 Muapi，因此不作安全结论。源代码以 MIT 许可公开，安装程序未经公证和代码签名，Muapi 的“关于”页面称运营方是班加罗尔的 Vadoo Internet Services Private Limited。其退款政策（2026年4月4日更新）规定已使用的额度不予退款。请仅从项目的 GitHub 发布页下载。
+- Open Generative AI 支持 MCP 吗？
+- 支持，有两种方式。工作室代码中有“MCP & CLI”标签页，指向 muapi-mcp-server 和 muapi-cli，它们使用你的密钥调用付费云端 API。另外，桌面应用可以通过 Wan2GP 的 MCP 服务器使用局域网内的 Wan2GP 机器。
+- 它为三种桌面系统提供常规安装程序，采用 MIT 许可证，工作室类型丰富，带节点式工作流编辑器和可选本地引擎。开发活跃：2.1.0 版于2026年12月1日发布，2026年12月10日又合并了一项代码改动。
+- [Open Generative AI 的 GitHub 仓库](https://github.com/Anil-matcha/Open-Generative-AI) — 简介、MIT 许可证、提交记录和项目文件。
+- [Open Generative AI 的 README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 下载、本地引擎、工作室、API 流程、快速上手和 Docker 方式。
+- [v2.1.0 版本](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — 版本号、日期、发布说明和安装文件。
+- [Muapi 上的 Open Generative AI](https://muapi.ai/open-generative-ai) — 官方产品页面和托管工作室。
+- [关于 Muapi](https://muapi.ai/about) — 运营方名称和班加罗尔所在地。
+- [Muapi 隐私政策](https://muapi.ai/privacy) — 标题为 PhotoAI 的政策：收集的数据、第三方和保存期限。
+- [Muapi 数据处理附录](https://muapi.ai/dpa) — 各方角色和数据传输。
+- [Muapi 子处理方](https://muapi.ai/subprocessors) — 为 Muapi 处理数据的公司。
+- [Muapi 服务条款](https://muapi.ai/terms) — 内容规则、年龄限制、适用法律和计费。
+- [Muapi 退款政策](https://muapi.ai/refund-policy) — 额度和订阅退款。
+- [Muapi 定价](https://muapi.ai/pricing) — 按次生成的计费方式。
+- Open Generative AI استوديو برخصة MIT لتوليد الصور والفيديو ومقاطع مزامنة الشفاه والصوت. يعمل تطبيقاً لسطح المكتب أو تطبيق ويب، ويرسل معظم طلبات التوليد إلى واجهة Muapi API، ويمكنه تشغيل عدد قليل من النماذج محلياً في تطبيق سطح المكتب. تستند هذه المراجعة إلى مستودع GitHub وملف README وصفحة الإصدارات و
+- الإصدار 2.1.0 المنشور في 1 ديسمبر 2026 هو أحدث إصدار على GitHub. تذكر ملاحظاته استوديوهات ونماذج جديدة، ومسارات فيديو محلية عبر Wan2GP، وواجهة بالصينية، وإصلاحات للاستدلال المحلي على Windows. وقد دُمج تغيير في الشيفرة في 10 ديسمبر 2026، فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف.
+- وفق ملف README، يضم التطبيق استوديوهات للصور والفيديو والصوت والقص بالذكاء الاصطناعي وVibe Motion ومزامنة الشفاه وتبديل الجسم وعناصر تحكم بالكاميرا بأسلوب سينمائي ونسخ تسويقية ومسارات عمل قائمة على العقد ووكلاء. تختلف أعداد النماذج المعلنة بين أقسام README (من 200+ إلى 600+) ووصف GitHub يذكر 800+، ل
+- يتضمن الإصدار 2.1.0 ملف .dmg لمعالجات Apple Silicon وآخر لمعالجات Intel ومثبّت Windows ‏(Open.Generative.AI.Setup.2.1.0.exe) وملف AppImage وملف .deb. على macOS يطلب منك README إزالة وسم العزل بأمر في Terminal أو استخدام «الفتح على أي حال» في إعدادات النظام. وعلى Windows قد يحذّر SmartScreen من المثب
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- البناء من الشيفرة المصدرية يتطلب Node.js وطرفية؛ الأفضل لمعظم المستخدمين المثبّت. المحركات المحلية في تطبيق سطح المكتب فقط. لا يتضمن الإصدار حزمة لنظام iOS أو Android. في Ubuntu 24.04 وما بعده يوصي README بملف .deb بدلاً من AppImage.
+- استوديوهات Body Swap (Recast) وVibe Motion وAI Influencer، إضافة إلى دليل Explore Apps لقوالب التطبيقات.
+- تبويب MCP & CLI يشير إلى أداة سطر الأوامر وخادم MCP التابعين لـ Muapi.
+- واجهة باللغة الصينية أضيفت في الإصدار 2.1.0.
+- الوثيقة المنشورة على muapi.ai/privacy معنونة بأنها سياسة خصوصية PhotoAI، وهو تطبيق جوال للمشغّل نفسه (آخر تحديث 9 يونيو 2026). تذكر أن الصور المرفوعة تُحذف بعد المعالجة، وأن الصور الناتجة تُحفظ 30 يوماً وسجلات الاستخدام المجهّلة حتى 12 شهراً، وأن مزودين مثل Replicate وfal.ai يتلقون ما ترفعه. ويذكر م
+- يقول README ووصف المستودع إن التطبيق بلا مرشحات محتوى. وتشترط شروط Muapi (آخر تحديث 2 يوليو 2025) أن يكون عمر المستخدم 18 عاماً أو أكثر، وتحظر استخدام الخدمة لإنشاء التزييف العميق أو التضليل، أو لإنتاج العري أو المحتوى الإباحي أو الجنسي الصريح أو البرمجيات الخبيثة أو الأسلحة أو المعلومات المضللة. لم
+- غير مناسب: من يحتاج إلى تطبيق لنظام iOS أو Android.
+- البرنامج مجاني بترخيص MIT. تعرض صفحة أسعار Muapi تعرفة لكل عملية توليد وتصف نفسها بـ «Pay Per Generation»، فالتوليد السحابي يكلّف مالًا، بينما لا يحتاج محرك sd.cpp المحلي إلى مفتاح API بحسب README. ويذكر README أيضاً أن النسخة المستضافة تتيح تسجيل حساب مجاني؛ ولم تتمكن PromptQuorum من تأكيد أي مقدار
+- ما هو Open Generative AI؟
+- Open Generative AI، الذي يُختصر أحياناً في البحث إلى Open Gen AI، استوديو برخصة MIT من مستخدم GitHub المسمى Anil-matcha لتوليد الصور والفيديو ومقاطع مزامنة الشفاه والصوت. تُرسل طلبات التوليد السحابي إلى Muapi API، وتعمل بعض النماذج محلياً في تطبيق سطح المكتب.
+- كيف أثبّت Open Generative AI؟
+- نزّل المثبّت المناسب لنظامك من الإصدار v2.1.0 على GitHub: ‏.dmg أو ‎.exe لنظام Windows أو AppImage أو .deb. على macOS يطلب README تنفيذ xattr -cr "/Applications/Open Generative AI.app" في Terminal أو اختيار «الفتح على أي حال» ضمن «الخصوصية والأمن». على Windows اختر More info ثم Run anyway. بعدها أدخ
+- لا يحدد README حداً أدنى واحداً. النماذج السحابية تعمل لدى Muapi. لتشغيل Z-Image محلياً يوصي بذاكرة 16 GB ويقول إن جهاز Mac من فئة M بذاكرة 8 GB يتجمد، وينصح فيه بـ SD 1.5. يحتاج Wan2GP إلى GPU تدعم CUDA أو ROCm؛ وأخف نموذج فيديو مذكور، Wan 2.1 1.3B بدقة 480p، يحتاج نحو 8 GB من VRAM.
+- هل يوجد تطبيق لـ iPhone أو iPad أو Android؟
+- يتضمن الإصدار v2.1.0 مثبّتات لأنظمة macOS وWindows وLinux فقط، دون حزمة iOS أو ملف APK لنظام Android. تعمل النسخة المستضافة في المتصفح ويقول README إن الواجهة تتكيف مع الهاتف. لم تختبرها PromptQuorum على الهواتف أو الأجهزة اللوحية.
+- هل Open Generative AI آمن، وهل Muapi موثوقة؟
+- لم تدقق PromptQuorum التطبيق ولم تختبر Muapi، لذلك لا تصدر حكماً بشأن الأمان. الشيفرة منشورة برخصة MIT، والمثبّتات غير موثّقة من Apple ولا موقّعة رقمياً، وتذكر صفحة About لدى Muapi أن المشغّل هو Vadoo Internet Services Private Limited في بنغالور. وتنص سياسة الاسترداد (المحدّثة في 4 أبريل 2026) على ع
+- هل يدعم Open Generative AI بروتوكول MCP؟
+- نعم، بطريقتين. تتضمن شيفرة الاستوديو تبويب MCP & CLI يشير إلى muapi-mcp-server وmuapi-cli، وكلاهما يستدعي الواجهة السحابية المدفوعة بمفتاحك. وبشكل منفصل، يمكن لتطبيق سطح المكتب استخدام جهاز Wan2GP على شبكتك عبر خادم MCP الخاص بـ Wan2GP.
+- يوفر مثبّتاً عادياً لثلاثة أنظمة لسطح المكتب ورخصة MIT واستوديوهات متنوعة ومحرر مسارات عمل قائماً على العقد ومحركات محلية اختيارية. التطوير نشط: صدر الإصدار 2.1.0 في 1 ديسمبر 2026 ودُمج تغيير في الشيفرة في 10 ديسمبر 2026.
+- [مستودع Open Generative AI على GitHub](https://github.com/Anil-matcha/Open-Generative-AI) — الوصف ورخصة MIT وسجل التغييرات وملفات المشروع.
+- [ملف README لـ Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI#readme) — التنزيلات والمحركات المحلية والاستوديوهات ومسار API والبدء السريع وDocker.
+- [الإصدار v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — رقم الإصدار وتاريخه وملاحظاته وملفات التثبيت.
+- [Open Generative AI على Muapi](https://muapi.ai/open-generative-ai) — صفحة المنتج الرسمية والاستوديو المستضاف.
+- [حول Muapi](https://muapi.ai/about) — اسم المشغّل ومقره في بنغالور.
+- [سياسة خصوصية Muapi](https://muapi.ai/privacy) — وثيقة معنونة PhotoAI: البيانات المجمعة والأطراف الثالثة ومدة الاحتفاظ.
+- [ملحق معالجة البيانات لدى Muapi](https://muapi.ai/dpa) — أدوار الأطراف ونقل البيانات.
+- [المعالجون الفرعيون لدى Muapi](https://muapi.ai/subprocessors) — الشركات التي تعالج البيانات لصالح Muapi.
+- [شروط خدمة Muapi](https://muapi.ai/terms) — قواعد المحتوى والحد الأدنى للعمر والقانون المطبق والفوترة.
+- [سياسة الاسترداد لدى Muapi](https://muapi.ai/refund-policy) — استرداد الرصيد والاشتراكات.
+- [أسعار Muapi](https://muapi.ai/pricing) — الدفع لكل عملية توليد.
+- Open Generative AI는 이미지, 영상, 립싱크 클립, 오디오를 생성하는 MIT 라이선스 스튜디오입니다. 데스크톱 앱이나 웹 앱으로 실행되며 대부분의 생성 요청을 Muapi API로 보내고, 데스크톱 앱에서는 일부 모델을 로컬에서 실행할 수 있습니다. 이 리뷰는 GitHub 저장소, README, 릴리스 페이지와 Muapi의 사이트, 이용약관, 개인정보처리방침, 데이터 처리 관련 페이지를 바탕으로 작성했습니다. PromptQuorum은 앱을 직접 시험하지 않았습니다.
+- 2026년 12월 1일에 공개된 버전 2.1.0이 GitHub의 최신 릴리스입니다. 릴리스 노트에는 새 스튜디오와 모델, 로컬 Wan2GP 영상 워크플로, 중국어 인터페이스, Windows 로컬 추론 수정이 나와 있습니다. 2026년 12월 10일에는 코드 변경이 병합되었으므로 개발은 계속되고 있으며 방치 프로젝트 경고는 해당하지 않습니다.
+- README에 따르면 이 앱에는 이미지, 영상, 오디오, AI 클리핑, Vibe Motion, 립싱크, 바디 스왑, 시네마 스타일 카메라 조절, 마케팅 변형, 노드 기반 워크플로, 에이전트용 스튜디오가 있습니다. 개발자가 밝히는 모델 수는 README 절마다 다르고(200+에서 600+까지) GitHub 설명은 800+라고 적고 있어, PromptQuorum은 모델 수를 제시하지 않습니다.
+- 버전 2.1.0에는 Apple Silicon용 .dmg, Intel용 .dmg, Windows 설치 파일(Open.Generative.AI.Setup.2.1.0.exe), AppImage, .deb가 있습니다. macOS에서는 README가 Terminal 명령으로 격리 속성을 제거하거나 시스템 설정에서 "그래도 열기"를 선택하라고 안내합니다. Windows에서는 서명되지 않은 설치 파일에 SmartScreen 경고가 나타날 수 있습니다.
+- [macOS](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Windows](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- [Linux](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0)
+- 소스에서 빌드하려면 Node.js와 터미널이 필요하므로 대부분의 사용자는 설치 파일을 쓰는 편이 좋습니다. 로컬 엔진은 데스크톱 앱에만 있습니다. 이 릴리스에는 iOS나 Android 패키지가 없습니다. Ubuntu 24.04 이상에서는 README가 AppImage보다 .deb를 권장합니다.
+- Body Swap(Recast), Vibe Motion, AI Influencer 스튜디오와 앱 템플릿 목록인 Explore Apps.
+- Muapi의 명령줄 도구와 MCP 서버를 안내하는 MCP & CLI 탭.
+- 버전 2.1.0에서 추가된 중국어 인터페이스.
+- muapi.ai/privacy의 문서는 같은 운영사의 모바일 앱인 PhotoAI의 개인정보처리방침이라는 제목입니다(최종 업데이트 2026년 6월 9일). 업로드한 사진은 처리 후 삭제하고, 결과 이미지는 30일, 익명화한 사용 로그는 최장 12개월 보관하며, Replicate와 fal.ai 같은 제공업체가 업로드를 받는다고 적혀 있습니다. Muapi의 데이터 처리 부속서와 하위 처리자 페이지(모두 2026년 11월 25일 업데이트)는 결제에 Stripe, 호스팅과 파일 저장에 Amazon Web Services를 명시합니다. 모델 
+- README와 저장소 설명은 콘텐츠 필터가 없다고 말합니다. Muapi 이용약관(최종 업데이트 2025년 7월 2일)은 18세 이상을 요구하며, 딥페이크나 허위 정보 제작, 노출, 음란물 또는 노골적인 성적 콘텐츠, 악성코드, 무기, 잘못된 정보 생성에 서비스를 쓰지 못하도록 금지합니다. PromptQuorum은 개별 요청에 어떤 규칙이 적용되는지, 로컬 엔진은 다른지 확인하지 못했습니다.
+- 적합하지 않은 경우: iOS나 Android 앱이 필요한 사용자.
+- 소프트웨어는 MIT 라이선스로 무료입니다. Muapi의 가격 페이지는 생성당 요금을 나열하고 스스로를 "Pay Per Generation"이라고 부르므로 클라우드 생성에는 비용이 듭니다. 반면 로컬 sd.cpp 엔진은 README에 따르면 API 키가 필요 없습니다. README는 호스팅 버전에서 무료 계정 가입이 가능하다고도 설명하지만, PromptQuorum은 무료 크레딧 금액을 확인하지 못했습니다.
+- Open Generative AI란 무엇인가요?
+- 검색에서 Open Gen AI로 줄여 쓰기도 하는 Open Generative AI는 GitHub 사용자 Anil-matcha가 만든 MIT 라이선스 스튜디오 앱으로, 이미지, 영상, 립싱크 클립, 오디오를 생성합니다. 클라우드 생성 요청은 Muapi API로 가며, 데스크톱 앱에서는 일부 모델을 로컬에서 실행할 수 있습니다.
+- Open Generative AI는 어떻게 설치하나요?
+- GitHub의 v2.1.0 릴리스에서 시스템에 맞는 .dmg, Windows .exe, AppImage 또는 .deb를 내려받습니다. macOS에서는 README 안내대로 Terminal에서 xattr -cr "/Applications/Open Generative AI.app"을 실행하거나 "개인정보 보호 및 보안"에서 "그래도 열기"를 선택합니다. Windows에서는 "추가 정보"를 누른 뒤 "실행"을 선택합니다. 그다음 Muapi 키를 입력하거나 Settings의 Local Models에서 로컬 모델을 설정합니다. 프로젝트의 G
+- README에는 통일된 최소 사양이 없습니다. 클라우드 모델은 Muapi에서 실행됩니다. 로컬 Z-Image에는 RAM 16 GB를 권장하며 8 GB M 시리즈 Mac은 멈춘다고 해 SD 1.5를 권합니다. Wan2GP에는 CUDA 또는 ROCm GPU가 필요하고, 목록에서 가장 가벼운 영상 모델 Wan 2.1 1.3B(480p)는 VRAM 약 8 GB를 씁니다.
+- iPhone, iPad, Android용 앱이 있나요?
+- v2.1.0 릴리스에는 macOS, Windows, Linux 설치 파일만 있고 iOS 패키지나 Android APK는 없습니다. 호스팅 버전은 브라우저에서 실행되며 README는 화면이 모바일에 맞춰진다고 설명합니다. PromptQuorum은 휴대전화나 태블릿에서 시험하지 않았습니다.
+- Open Generative AI는 안전한가요? Muapi는 믿을 만한가요?
+- PromptQuorum은 앱을 감사하거나 Muapi를 시험하지 않았으므로 안전성 판정을 내리지 않습니다. 소스 코드는 MIT로 공개되어 있고 설치 파일은 공증이나 코드 서명이 없으며, Muapi 소개 페이지는 벵갈루루의 Vadoo Internet Services Private Limited를 운영사로 명시합니다. 환불 정책(2026년 4월 4일 업데이트)에 따르면 사용한 크레딧은 환불되지 않습니다. 프로젝트의 GitHub 릴리스에서만 내려받으십시오.
+- Open Generative AI는 MCP를 지원하나요?
+- 네, 두 가지 방식입니다. 스튜디오 코드에는 muapi-mcp-server와 muapi-cli를 안내하는 MCP & CLI 탭이 있으며, 둘 다 사용자의 키로 유료 클라우드 API를 호출합니다. 이와 별개로 데스크톱 앱은 Wan2GP의 MCP 서버를 통해 네트워크의 Wan2GP 컴퓨터를 사용할 수 있습니다.
+- 세 가지 데스크톱 운영체제용 일반 설치 파일, MIT 라이선스, 다양한 스튜디오, 노드 기반 워크플로 편집기, 선택형 로컬 엔진을 제공합니다. 개발은 활발합니다. 버전 2.1.0이 2026년 12월 1일에 공개되었고 2026년 12월 10일에는 코드 변경이 병합되었습니다.
+- [Open Generative AI GitHub 저장소](https://github.com/Anil-matcha/Open-Generative-AI) — 설명, MIT 라이선스, 커밋과 프로젝트 파일.
+- [Open Generative AI README](https://github.com/Anil-matcha/Open-Generative-AI#readme) — 다운로드, 로컬 엔진, 스튜디오, API 흐름, 빠른 시작, Docker 방식.
+- [릴리스 v2.1.0](https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0) — 버전, 날짜, 릴리스 노트, 설치 파일.
+- [Muapi의 Open Generative AI](https://muapi.ai/open-generative-ai) — 공식 제품 페이지와 호스팅 스튜디오.
+- [Muapi 소개](https://muapi.ai/about) — 운영사 이름과 벵갈루루 소재지.
+- [Muapi 개인정보처리방침](https://muapi.ai/privacy) — PhotoAI라는 제목의 방침: 수집 데이터, 제3자, 보관 기간.
+- [Muapi 데이터 처리 부속서](https://muapi.ai/dpa) — 당사자 역할과 데이터 이전.
+- [Muapi 하위 처리자](https://muapi.ai/subprocessors) — Muapi를 위해 데이터를 처리하는 회사.
+- [Muapi 이용약관](https://muapi.ai/terms) — 콘텐츠 규칙, 연령 제한, 준거법, 결제.
+- [Muapi 환불 정책](https://muapi.ai/refund-policy) — 크레딧과 구독 환불.
+- [Muapi 요금](https://muapi.ai/pricing) — 생성 건별 과금 방식.
