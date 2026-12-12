@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'freemium', // core agent is free/open source; OpenCode Zen is a paid hosted model marketplace
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/sst/opencode README: a terminal-first coding agent supporting 75+ model providers (local and cloud); no hardware minimum is published for the CLI/desktop app itself — verified 2026-09-13
-  stars: 223987, // github.com/anomalyco/opencode, verified via GitHub API 2026-11-02
+  stars: 232618, // github.com/anomalyco/opencode, verified via GitHub API 2026-12-12
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['code', 'agent'],
