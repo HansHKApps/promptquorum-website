@@ -14,3 +14,394 @@
 - أحدث إصدار من Handy على GitHub هو 0.10.3، نُشر في 7 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/cjpais/Handy/releases/tag/v0.10.3) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 根据项目的[Releases页面](https://github.com/cjpais/Handy/releases/tag/v0.10.3)，Handy在GitHub上的最新版本为0.10.3，发布于2026年12月7日（2026年12月12日核对）。PromptQuorum未测试此版本。
 - 프로젝트의 [Releases 페이지](https://github.com/cjpais/Handy/releases/tag/v0.10.3)에 따르면 GitHub의 Handy 최신 릴리스는 2026년 12월 7일에 공개된 0.10.3입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- Handy is a free, open-source desktop app by [CJ Pais](https://github.com/cjpais) and contributors: you hold a shortcut while talking, let go, and Handy inserts the transcript into the text field you are using. The project says speech recognition runs on your own computer and works completely offline
+- **Handy (version 0.10.3) is a free, MIT-licensed desktop app that turns your speech into text on your own computer and pastes it into the text field you are typing in.** It runs on Windows, macOS and Linux, needs a one-time model download, and the statements about it come from the maker\'s website, 
+- Maintenance: the latest release, 0.10.3, was published on 7 December 2026 and the main branch last changed on 9 December 2026, so no stale-project warning applies.
+- Models: Whisper, Parakeet, Cohere Transcribe and others, downloaded once and run locally; version 0.10.0 also added transcription of audio files.
+- This review is based on [handy.computer](https://handy.computer), its documentation and privacy policy, and the GitHub repository. PromptQuorum has not installed or timed the app, so accuracy and speed are not assessed.
+- Version covered: 0.10.3, published on 7 December 2026 per the [GitHub Releases page](https://github.com/cjpais/Handy/releases), which also lists every installer. The website\'s main button offers the Apple silicon build for Mac. Homebrew (`brew install --cask handy`) and winget (`winget install cjpa
+- Website silent on minimums; the project\'s build configuration sets macOS 10.15 as the minimum; downloads exist for Windows x64 and ARM64 and Linux x86_64 and ARM64; the community Homebrew cask lists macOS 13 or later
+- Downloaded inside the app, for example Parakeet V3 (about 478 MB), Whisper Small to Turbo (about 487 MB to 1.6 GB) and Cohere Transcribe (about 1.8 GB), per the project\'s docs
+- Model sizes are approximate figures from the project\'s documentation; the in-app list may differ.
+- Open Settings, then Models, and download a model such as Parakeet, Whisper or Cohere Transcribe; this is the main step that needs the internet.
+- Click into any text field, hold the shortcut, speak and release; Handy pastes the transcript. The default is Option+Space on macOS, Ctrl+Space on Windows and Ctrl+Alt+Space on Linux, and you can change it.
+- **Every item below comes from the website, documentation, privacy policy, README or release notes; none has been independently tested.**
+- **Hold or tap.** The shortcut is configurable; holding it records until you release, tapping it toggles recording, and hold-only and toggle-only modes are also available.
+- **Local models.** Parakeet V3 (25 European languages, automatic detection), Whisper (99+ languages), Cohere Transcribe (14 languages) and others, per the [models page](https://handy.computer/docs/models); custom Whisper GGML files appear under Custom Models.
+- **Audio files.** Since version 0.10.0 you can transcribe a file from the History tab or by dragging it onto the window, per the release notes.
+- **Optional post-processing.** An experimental second pass can rewrite the transcript with an AI model you configure, local or cloud; it is off unless you set it up.
+- **The privacy policy, effective 18 September 2026, says Handy needs no account, contains no advertising, behavioral analytics or tracking telemetry, and does not send your microphone audio or transcripts to the maintainers during ordinary transcription.** Recordings, transcripts, history, settings, 
+- **Accuracy and speed.** PromptQuorum did not measure word error rates, latency or transcription quality in any language; the language counts above are the project\'s own.
+- **No live streaming text.** Per the project FAQ, Handy records a segment and then transcribes it, so the text appears after you stop speaking, not while you talk.
+- **Platform caveats the project lists itself.** A Bluetooth headset microphone on macOS can lower playback quality, fn and Globe shortcuts work only on Apple keyboards, Wayland support is limited, and Windows blocks pasting into apps run as administrator unless Handy is too.
+- **Installer signing.** The project FAQ says macOS builds are signed under CJ Pais\'s personal Apple developer account and Windows updates by YNYNG LLC; PromptQuorum did not check signatures or notarization.
+- **Pre-1.0 status.** The version is 0.10.3, and the README says the project is actively developed with known issues.
+- The project\'s [docs](https://handy.computer/docs/models) recommend Parakeet V3 for most users with English or another supported European language, Cohere Transcribe for the highest-quality English on a capable GPU, and Whisper for broad multilingual coverage; PromptQuorum has not benchmarked them. 
+- Per the project FAQ, macOS builds are signed under the developer\'s personal Apple account and Windows updates by YNYNG LLC. The README adds that release files use Tauri\'s updater signature format, with a .sig file next to installers on the Releases page.
+- The latest release is 0.10.3, published on 7 December 2026 on the [GitHub Releases page](https://github.com/cjpais/Handy/releases/tag/v0.10.3). PromptQuorum has not tested this version.
+- How do I install Handy on Windows, macOS or Linux?
+- Download the installer from [handy.computer](https://handy.computer) or the Releases page. Community packages also exist: `brew install --cask handy` on macOS and `winget install cjpais.Handy` on Windows; the developers do not maintain them.
+- Which languages can Handy transcribe?
+- It depends on the model: per the project\'s docs, Whisper covers 99+ languages, Parakeet V3 25 European languages and Cohere Transcribe 14, including Japanese, Chinese, Korean and Arabic. Cohere Transcribe needs the language set by hand. Choose a model that covers your language under Settings, Model
+- Is Handy a text-to-speech app?
+- No. Handy is speech-to-text: it turns what you say into written text. The sources describe no function that reads text aloud. Its FAQ also says it does not yet capture system audio or show live captions.
+- Where does Handy store its data (com.pais.handy)?
+- Per the README, the app data folder is ~/Library/Application Support/com.pais.handy/ on macOS, AppData\\Roaming\\com.pais.handy\\ on Windows and ~/.config/com.pais.handy/ on Linux; models go in its models subfolder.
+- How does Handy post-processing work?
+- Enable it under Advanced, experimental features, then choose a provider and write a prompt; it has its own shortcut. For local AI, point it at an OpenAI-compatible server such as LM Studio. Cloud providers receive your transcript.
+- What if Handy pastes old clipboard text instead of the transcript?
+- The [README](https://github.com/cjpais/Handy#readme) suggests Reliable Paste (Beta) on macOS and Windows, found in the Debug panel (Cmd or Ctrl+Shift+D), or a longer Paste Delay (After). Check the History tab first to confirm the transcript itself is correct.
+- [Handy website](https://handy.computer) — description and downloads.
+- [Handy About page](https://handy.computer/about) — project goals and how it works.
+- [Handy documentation](https://handy.computer/docs) — models, languages, settings and FAQ.
+- [Handy on GitHub](https://github.com/cjpais/Handy) — README, MIT license, installation notes and known issues.
+- [Handy releases](https://github.com/cjpais/Handy/releases) — version 0.10.3, release notes and installer files.
+- [FluidVoice Review](/power-local-llm/fluidvoice-review) — another free local dictation app to compare.
+- [OpenWhispr Review](/power-local-llm/openwhispr-review) — an open-source dictation app with local and cloud options.
+- Handy ist eine kostenlose, quelloffene Desktop-App von [CJ Pais](https://github.com/cjpais) und Mitwirkenden: Sie halten ein Tastenkürzel gedrückt, sprechen, lassen los, und der transkribierte Text wird in das Textfeld eingefügt, in dem Sie gerade arbeiten. Laut Projekt läuft die Spracherkennung auf
+- **Handy (Version 0.10.3) ist eine kostenlose Desktop-App unter MIT-Lizenz, die Ihre Sprache auf dem eigenen Rechner in Text umwandelt und in das Textfeld einfügt, in das Sie gerade tippen.** Sie läuft unter Windows, macOS und Linux, braucht einen einmaligen Modell-Download, und die Angaben dazu stam
+- Pflege: Die neueste Version 0.10.3 erschien am 7. Dezember 2026, der Hauptzweig wurde zuletzt am 9. Dezember 2026 geändert; eine Warnung vor einem veralteten Projekt entfällt.
+- Modelle: Whisper, Parakeet, Cohere Transcribe und weitere, einmal geladen und lokal ausgeführt; Version 0.10.0 brachte zudem die Transkription von Audiodateien.
+- Diese Rezension stützt sich auf [handy.computer](https://handy.computer), die Dokumentation, die Datenschutzerklärung und das GitHub-Repository. PromptQuorum hat die App weder installiert noch gemessen; Genauigkeit und Geschwindigkeit werden daher nicht bewertet.
+- Behandelte Version: 0.10.3, laut [GitHub-Releases-Seite](https://github.com/cjpais/Handy/releases) am 7. Dezember 2026 veröffentlicht; dort sind auch alle Installer aufgeführt. Der Hauptknopf der Website bietet für den Mac die Apple-Silicon-Version an. Pakete für Homebrew (`brew install --cask handy
+- Website nennt keine Mindestversionen; die Build-Konfiguration des Projekts setzt macOS 10.15 als Minimum; Downloads gibt es für Windows x64 und ARM64 sowie Linux x86_64 und ARM64; das Community-Homebrew-Cask nennt macOS 13 oder neuer
+- In der App geladen, zum Beispiel Parakeet V3 (etwa 478 MB), Whisper Small bis Turbo (etwa 487 MB bis 1,6 GB) und Cohere Transcribe (etwa 1,8 GB), laut Projektdokumentation
+- Die Modellgrößen sind ungefähre Werte aus der Projektdokumentation; die Liste in der App kann abweichen.
+- Öffnen Sie Einstellungen und dann Modelle und laden Sie ein Modell wie Parakeet, Whisper oder Cohere Transcribe; dies ist der Hauptschritt, der Internet braucht.
+- Klicken Sie in ein beliebiges Textfeld, halten Sie das Tastenkürzel, sprechen Sie und lassen Sie los; Handy fügt das Transkript ein. Voreingestellt sind Option+Leertaste unter macOS, Strg+Leertaste unter Windows und Strg+Alt+Leertaste unter Linux; das lässt sich ändern.
+- **Alle folgenden Punkte stammen aus Website, Dokumentation, Datenschutzerklärung, README oder Release Notes; keiner wurde unabhängig getestet.**
+- **Halten oder Tippen.** Das Tastenkürzel ist konfigurierbar; Halten nimmt bis zum Loslassen auf, Antippen schaltet die Aufnahme um, und es gibt reine Halte- und Umschaltmodi.
+- **Lokale Modelle.** Parakeet V3 (25 europäische Sprachen, automatische Erkennung), Whisper (über 99 Sprachen), Cohere Transcribe (14 Sprachen) und weitere, laut [Modellseite](https://handy.computer/docs/models); eigene Whisper-GGML-Dateien erscheinen unter „Custom Models“.
+- **Audiodateien.** Seit Version 0.10.0 lässt sich laut Release Notes eine Datei im Verlauf-Tab oder per Ziehen auf das Fenster transkribieren.
+- **Optionale Nachbearbeitung.** Ein experimenteller zweiter Durchgang kann das Transkript mit einem von Ihnen konfigurierten lokalen oder Cloud-KI-Modell überarbeiten; ohne Einrichtung bleibt er aus.
+- **Die Datenschutzerklärung, gültig ab 18. September 2026, besagt: Handy braucht kein Konto, enthält weder Werbung noch Verhaltensanalyse oder Tracking-Telemetrie und sendet bei normaler Transkription weder Mikrofon-Audio noch Transkripte an die Maintainer.** Aufnahmen, Transkripte, Verlauf, Einstell
+- **Genauigkeit und Geschwindigkeit.** PromptQuorum hat weder Wortfehlerraten noch Latenz oder Transkriptionsqualität in irgendeiner Sprache gemessen; die Sprachzahlen oben stammen vom Projekt.
+- **Kein Live-Text beim Sprechen.** Laut Projekt-FAQ nimmt Handy einen Abschnitt auf und transkribiert ihn danach; der Text erscheint also erst, nachdem Sie fertig sind.
+- **Einschränkungen, die das Projekt selbst nennt.** Ein Bluetooth-Headset-Mikrofon kann unter macOS die Wiedergabequalität senken, fn- und Globe-Kürzel funktionieren nur auf Apple-Tastaturen, Wayland wird begrenzt unterstützt, und Windows verhindert das Einfügen in als Administrator laufende Apps, so
+- **Signierung der Installer.** Laut Projekt-FAQ sind macOS-Builds mit dem persönlichen Apple-Entwicklerkonto von CJ Pais signiert und Windows-Updates von der YNYNG LLC; PromptQuorum hat Signaturen und Notarisierung nicht geprüft.
+- **Status vor 1.0.** Die Version ist 0.10.3, und laut README wird das Projekt aktiv entwickelt und hat bekannte Probleme.
+- Die [Projektdokumentation](https://handy.computer/docs/models) empfiehlt Parakeet V3 für die meisten Nutzer mit Englisch oder einer anderen unterstützten europäischen Sprache, Cohere Transcribe für die höchste Englisch-Qualität auf einer leistungsfähigen GPU und Whisper für breite Mehrsprachigkeit; 
+- Laut Projekt-FAQ sind macOS-Builds mit dem persönlichen Apple-Konto des Entwicklers signiert und Windows-Updates von der YNYNG LLC. Die README ergänzt, dass Release-Dateien das Updater-Signaturformat von Tauri nutzen; auf der Releases-Seite liegt neben Installern eine .sig-Datei.
+- Die neueste Version ist 0.10.3, veröffentlicht am 7. Dezember 2026 auf der [GitHub-Releases-Seite](https://github.com/cjpais/Handy/releases/tag/v0.10.3). PromptQuorum hat diese Version nicht getestet.
+- Wie installiere ich Handy unter Windows, macOS oder Linux?
+- Laden Sie den Installer von [handy.computer](https://handy.computer) oder der Releases-Seite. Es gibt auch Community-Pakete: `brew install --cask handy` unter macOS und `winget install cjpais.Handy` unter Windows; die Entwickler pflegen sie nicht.
+- Welche Sprachen kann Handy transkribieren?
+- Das hängt vom Modell ab: Laut Projektdokumentation deckt Whisper über 99 Sprachen ab, Parakeet V3 25 europäische Sprachen und Cohere Transcribe 14, darunter Japanisch, Chinesisch, Koreanisch und Arabisch. Bei Cohere Transcribe wird die Sprache von Hand gewählt. Wählen Sie unter Einstellungen, Modell
+- Ist Handy eine Text-to-Speech-App?
+- Nein. Handy ist Spracherkennung: Aus Gesprochenem wird Text. Eine Vorlesefunktion beschreiben die Quellen nicht. Laut FAQ erfasst die App auch noch kein Systemaudio und zeigt keine Live-Untertitel.
+- Wo speichert Handy seine Daten (com.pais.handy)?
+- Laut README liegt der App-Datenordner unter macOS in ~/Library/Application Support/com.pais.handy/, unter Windows in AppData\\Roaming\\com.pais.handy\\ und unter Linux in ~/.config/com.pais.handy/; Modelle kommen in den Unterordner models.
+- Wie funktioniert die Nachbearbeitung in Handy?
+- Aktivieren Sie sie unter Advanced bei den experimentellen Funktionen, wählen Sie einen Anbieter und schreiben Sie einen Prompt; sie hat ein eigenes Tastenkürzel. Für lokale KI verbinden Sie einen OpenAI-kompatiblen Server wie LM Studio. Cloud-Anbieter erhalten Ihr Transkript.
+- Was tun, wenn Handy alten Text aus der Zwischenablage einfügt?
+- Die [README](https://github.com/cjpais/Handy#readme) empfiehlt Reliable Paste (Beta) unter macOS und Windows im Debug-Bereich (Cmd bzw. Strg+Umschalt+D) oder einen längeren Paste Delay (After). Prüfen Sie zuerst im Verlauf, ob das Transkript selbst stimmt.
+- [Website von Handy](https://handy.computer) — Beschreibung und Downloads.
+- [About-Seite von Handy](https://handy.computer/about) — Projektziele und Funktionsweise.
+- [Handy-Dokumentation](https://handy.computer/docs) — Modelle, Sprachen, Einstellungen und FAQ.
+- [Handy auf GitHub](https://github.com/cjpais/Handy) — README, MIT-Lizenz, Installationshinweise und bekannte Probleme.
+- [Handy-Releases](https://github.com/cjpais/Handy/releases) — Version 0.10.3, Release Notes und Installer-Dateien.
+- [FluidVoice-Rezension](/de/power-local-llm/fluidvoice-review) — eine weitere kostenlose lokale Diktier-App zum Vergleich.
+- [OpenWhispr-Rezension](/de/power-local-llm/openwhispr-review) — eine quelloffene Diktier-App mit lokalen und Cloud-Optionen.
+- Handy es una app de escritorio gratuita y de código abierto de [CJ Pais](https://github.com/cjpais) y colaboradores: mantienes pulsado un atajo, hablas, lo sueltas y el texto transcrito se pega en el campo de texto que estés usando. El proyecto afirma que el reconocimiento de voz se ejecuta en tu pr
+- **Handy (versión 0.10.3) es una app de escritorio gratuita con licencia MIT que convierte tu voz en texto en tu propio equipo y lo pega en el campo de texto en el que escribes.** Funciona en Windows, macOS y Linux, requiere una descarga única de un modelo, y lo que se dice de ella procede del sitio 
+- Mantenimiento: la última versión, 0.10.3, se publicó el 7 de diciembre de 2026 y la rama principal cambió por última vez el 9 de diciembre de 2026, así que no se aplica el aviso de proyecto abandonado.
+- Modelos: Whisper, Parakeet, Cohere Transcribe y otros, descargados una vez y ejecutados en local; la versión 0.10.0 añadió además la transcripción de archivos de audio.
+- Esta reseña se basa en [handy.computer](https://handy.computer), su documentación, su política de privacidad y el repositorio de GitHub. PromptQuorum no ha instalado ni cronometrado la app, así que no se evalúan la precisión ni la velocidad.
+- Versión cubierta: 0.10.3, publicada el 7 de diciembre de 2026 según la [página de Releases de GitHub](https://github.com/cjpais/Handy/releases), donde también figuran todos los instaladores. El botón principal del sitio ofrece la versión para Apple silicon en Mac. Existen paquetes de Homebrew (`brew
+- El sitio no indica mínimos; la configuración de compilación del proyecto fija macOS 10.15 como mínimo; hay descargas para Windows x64 y ARM64 y Linux x86_64 y ARM64; el cask comunitario de Homebrew indica macOS 13 o posterior
+- Se descargan dentro de la app, por ejemplo Parakeet V3 (unos 478 MB), Whisper Small a Turbo (unos 487 MB a 1,6 GB) y Cohere Transcribe (unos 1,8 GB), según la documentación
+- Los tamaños son cifras aproximadas de la documentación del proyecto; la lista de la app puede variar.
+- Abre Ajustes, luego Modelos, y descarga un modelo como Parakeet, Whisper o Cohere Transcribe; es el paso principal que necesita internet.
+- Haz clic en cualquier campo de texto, mantén pulsado el atajo, habla y suéltalo; Handy pega la transcripción. Por defecto es Option+Espacio en macOS, Ctrl+Espacio en Windows y Ctrl+Alt+Espacio en Linux, y puedes cambiarlo.
+- **Todo lo siguiente procede del sitio web, la documentación, la política de privacidad, el README o las notas de versión; nada se ha probado de forma independiente.**
+- **Mantener o pulsar.** El atajo es configurable; si lo mantienes pulsado graba hasta que lo sueltes, un toque alterna la grabación, y hay modos solo de mantener y solo de alternar.
+- **Modelos locales.** Parakeet V3 (25 idiomas europeos, detección automática), Whisper (más de 99 idiomas), Cohere Transcribe (14 idiomas) y otros, según la [página de modelos](https://handy.computer/docs/models); tus archivos Whisper GGML aparecen en «Custom Models».
+- **Archivos de audio.** Desde la versión 0.10.0 puedes transcribir un archivo desde la pestaña de historial o arrastrándolo a la ventana, según las notas de versión.
+- **Posprocesado opcional.** Una segunda pasada experimental puede reescribir la transcripción con un modelo de IA que configures, local o en la nube; está desactivada hasta que la configuras.
+- **La política de privacidad, vigente desde el 18 de septiembre de 2026, afirma que Handy no necesita cuenta, no incluye publicidad, analítica de comportamiento ni telemetría de seguimiento, y no envía el audio del micrófono ni las transcripciones a los responsables durante la transcripción normal.**
+- **Precisión y velocidad.** PromptQuorum no midió tasas de error de palabras, latencia ni calidad de transcripción en ningún idioma; las cifras de idiomas son del propio proyecto.
+- **Sin texto en directo.** Según las preguntas frecuentes del proyecto, Handy graba un fragmento y luego lo transcribe, así que el texto aparece cuando terminas de hablar, no mientras hablas.
+- **Limitaciones que el propio proyecto indica.** En macOS, el micrófono de unos auriculares Bluetooth puede reducir la calidad de reproducción; los atajos con fn y Globe solo funcionan en teclados Apple; Wayland tiene soporte limitado, y Windows impide pegar en apps ejecutadas como administrador salv
+- **Firma de los instaladores.** Las preguntas frecuentes del proyecto dicen que las versiones de macOS se firman con la cuenta de desarrollador personal de Apple de CJ Pais y las actualizaciones de Windows con YNYNG LLC; PromptQuorum no comprobó firmas ni notarización.
+- **Estado previo a la 1.0.** La versión es la 0.10.3 y el README dice que el proyecto se desarrolla activamente y tiene problemas conocidos.
+- La [documentación](https://handy.computer/docs/models) recomienda Parakeet V3 para la mayoría de usuarios con inglés u otro idioma europeo admitido, Cohere Transcribe para la máxima calidad en inglés con una GPU capaz y Whisper para una amplia cobertura de idiomas; PromptQuorum no los ha comparado. 
+- Según las preguntas frecuentes del proyecto, las versiones de macOS se firman con la cuenta personal de Apple del desarrollador y las actualizaciones de Windows con YNYNG LLC. El README añade que los archivos usan el formato de firma de actualizaciones de Tauri, con un .sig junto a los instaladores.
+- La última versión es la 0.10.3, publicada el 7 de diciembre de 2026 en la [página de Releases de GitHub](https://github.com/cjpais/Handy/releases/tag/v0.10.3). PromptQuorum no ha probado esta versión.
+- ¿Cómo instalo Handy en Windows, macOS o Linux?
+- Descarga el instalador desde [handy.computer](https://handy.computer) o la página de Releases. También hay paquetes comunitarios: `brew install --cask handy` en macOS y `winget install cjpais.Handy` en Windows; los desarrolladores no los mantienen.
+- ¿Qué idiomas puede transcribir Handy?
+- Depende del modelo: según la documentación, Whisper cubre más de 99 idiomas, Parakeet V3 25 idiomas europeos y Cohere Transcribe 14, entre ellos japonés, chino, coreano y árabe. En Cohere Transcribe el idioma se elige a mano. Elige en Ajustes, Modelos un modelo que cubra tu idioma y luego selecciona
+- ¿Handy convierte texto en voz?
+- No. Handy es de voz a texto: convierte lo que dices en texto escrito. Las fuentes no describen ninguna función de lectura en voz alta. Sus preguntas frecuentes indican además que aún no captura el audio del sistema ni muestra subtítulos en directo.
+- ¿Dónde guarda Handy sus datos (com.pais.handy)?
+- Según el README, la carpeta de datos es ~/Library/Application Support/com.pais.handy/ en macOS, AppData\\Roaming\\com.pais.handy\\ en Windows y ~/.config/com.pais.handy/ en Linux; los modelos van en su subcarpeta models.
+- ¿Cómo funciona el posprocesado de Handy?
+- Actívalo en Advanced, funciones experimentales, elige un proveedor y escribe un prompt; tiene su propio atajo. Para IA local, conéctalo a un servidor compatible con OpenAI como LM Studio. Los proveedores en la nube reciben tu transcripción.
+- ¿Qué hago si Handy pega texto antiguo del portapapeles?
+- El [README](https://github.com/cjpais/Handy#readme) sugiere Reliable Paste (Beta) en macOS y Windows, en el panel Debug (Cmd o Ctrl+Mayús+D), o aumentar Paste Delay (After). Comprueba antes en el historial que la transcripción es correcta.
+- [Sitio web de Handy](https://handy.computer) — descripción y descargas.
+- [Página About de Handy](https://handy.computer/about) — objetivos del proyecto y funcionamiento.
+- [Documentación de Handy](https://handy.computer/docs) — modelos, idiomas, ajustes y preguntas frecuentes.
+- [Handy en GitHub](https://github.com/cjpais/Handy) — README, licencia MIT, notas de instalación y problemas conocidos.
+- [Versiones de Handy](https://github.com/cjpais/Handy/releases) — versión 0.10.3, notas de versión e instaladores.
+- [Reseña de FluidVoice](/es/power-local-llm/fluidvoice-review) — otra app gratuita de dictado local para comparar.
+- [Reseña de OpenWhispr](/es/power-local-llm/openwhispr-review) — una app de dictado de código abierto con opciones locales y en la nube.
+- Handy est une application de bureau gratuite et open source de [CJ Pais](https://github.com/cjpais) et de contributeurs : vous maintenez un raccourci, vous parlez, vous relâchez, et le texte transcrit est collé dans le champ de texte que vous utilisez. Le projet affirme que la reconnaissance vocale 
+- **Handy (version 0.10.3) est une application de bureau gratuite sous licence MIT qui transforme votre voix en texte sur votre propre ordinateur et le colle dans le champ de texte où vous écrivez.** Elle fonctionne sous Windows, macOS et Linux, exige un téléchargement unique de modèle, et les informa
+- Maintenance : la dernière version, 0.10.3, est parue le 7 décembre 2026 et la branche principale a changé pour la dernière fois le 9 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.
+- Modèles : Whisper, Parakeet, Cohere Transcribe et d’autres, téléchargés une fois et exécutés en local ; la version 0.10.0 a aussi ajouté la transcription de fichiers audio.
+- Ce test s’appuie sur [handy.computer](https://handy.computer), sa documentation, sa politique de confidentialité et le dépôt GitHub. PromptQuorum n’a ni installé ni chronométré l’application ; la précision et la vitesse ne sont donc pas évaluées.
+- Version couverte : 0.10.3, publiée le 7 décembre 2026 selon la [page Releases de GitHub](https://github.com/cjpais/Handy/releases), qui liste aussi tous les installeurs. Le bouton principal du site propose la version Apple silicon pour Mac. Des paquets Homebrew (`brew install --cask handy`) et winge
+- Le site ne fixe pas de minimum ; la configuration de compilation du projet fixe macOS 10.15 comme minimum ; des téléchargements existent pour Windows x64 et ARM64 et Linux x86_64 et ARM64; le cask Homebrew communautaire indique macOS 13 ou plus
+- Téléchargés dans l’application, par exemple Parakeet V3 (env. 478 Mo), Whisper Small à Turbo (env. 487 Mo à 1,6 Go) et Cohere Transcribe (env. 1,8 Go), selon la documentation
+- Les tailles sont des valeurs approximatives tirées de la documentation du projet ; la liste dans l’application peut différer.
+- Ouvrez Réglages, puis Modèles, et téléchargez un modèle tel que Parakeet, Whisper ou Cohere Transcribe ; c’est l’étape principale qui exige internet.
+- Cliquez dans n’importe quel champ de texte, maintenez le raccourci, parlez puis relâchez ; Handy colle la transcription. Par défaut : Option+Espace sous macOS, Ctrl+Espace sous Windows et Ctrl+Alt+Espace sous Linux, modifiable.
+- **Tout ce qui suit provient du site, de la documentation, de la politique de confidentialité, du README ou des notes de version ; rien n’a été testé de façon indépendante.**
+- **Maintenir ou appuyer.** Le raccourci est configurable ; le maintenir enregistre jusqu’au relâchement, un appui bascule l’enregistrement, et des modes exclusifs existent.
+- **Modèles locaux.** Parakeet V3 (25 langues européennes, détection automatique), Whisper (plus de 99 langues), Cohere Transcribe (14 langues) et d’autres, selon la [page des modèles](https://handy.computer/docs/models) ; vos fichiers Whisper GGML apparaissent sous « Custom Models ».
+- **Fichiers audio.** Depuis la version 0.10.0, les notes de version indiquent qu’on peut transcrire un fichier depuis l’onglet Historique ou en le glissant sur la fenêtre.
+- **Post-traitement facultatif.** Un second passage expérimental peut réécrire la transcription avec un modèle d’IA que vous configurez, local ou cloud ; il reste désactivé sans configuration.
+- **La politique de confidentialité, en vigueur depuis le 18 septembre 2026, indique que Handy ne requiert aucun compte, ne contient ni publicité, ni analyse comportementale, ni télémétrie de suivi, et n’envoie ni l’audio du micro ni les transcriptions aux mainteneurs lors d’une transcription ordinair
+- **Précision et vitesse.** PromptQuorum n’a mesuré ni taux d’erreur de mots, ni latence, ni qualité de transcription dans aucune langue ; les nombres de langues viennent du projet.
+- **Pas de texte en direct.** Selon la FAQ du projet, Handy enregistre un segment puis le transcrit : le texte apparaît après que vous avez fini de parler, pas pendant.
+- **Limites indiquées par le projet lui-même.** Sous macOS, un micro de casque Bluetooth peut dégrader la lecture ; les raccourcis fn et Globe ne fonctionnent que sur les claviers Apple ; la prise en charge de Wayland est limitée, et Windows bloque le collage dans les applications lancées en administr
+- **Signature des installeurs.** Selon la FAQ du projet, les versions macOS sont signées avec le compte développeur Apple personnel de CJ Pais et les mises à jour Windows par YNYNG LLC ; PromptQuorum n’a vérifié ni signatures ni notarisation.
+- **Statut antérieur à la 1.0.** La version est la 0.10.3, et le README indique que le projet est activement développé et comporte des problèmes connus.
+- La [documentation](https://handy.computer/docs/models) recommande Parakeet V3 à la plupart des utilisateurs en anglais ou dans une autre langue européenne prise en charge, Cohere Transcribe pour la meilleure qualité en anglais sur un GPU capable, et Whisper pour une large couverture linguistique ; P
+- Selon la FAQ du projet, les versions macOS sont signées avec le compte Apple personnel du développeur et les mises à jour Windows par YNYNG LLC. Le README ajoute que les fichiers utilisent le format de signature de mise à jour de Tauri, avec un .sig à côté des installeurs.
+- La dernière version est la 0.10.3, publiée le 7 décembre 2026 sur la [page Releases de GitHub](https://github.com/cjpais/Handy/releases/tag/v0.10.3). PromptQuorum n’a pas testé cette version.
+- Comment installer Handy sous Windows, macOS ou Linux ?
+- Téléchargez l’installeur sur [handy.computer](https://handy.computer) ou la page Releases. Des paquets communautaires existent aussi : `brew install --cask handy` sous macOS et `winget install cjpais.Handy` sous Windows ; les développeurs ne les maintiennent pas.
+- Quelles langues Handy peut-il transcrire ?
+- Cela dépend du modèle : selon la documentation, Whisper couvre plus de 99 langues, Parakeet V3 25 langues européennes et Cohere Transcribe 14, dont le japonais, le chinois, le coréen et l’arabe. Avec Cohere Transcribe, la langue se choisit à la main. Choisissez dans Réglages, Modèles un modèle qui c
+- Handy fait-il de la synthèse vocale ?
+- Non. Handy fait de la reconnaissance vocale : ce que vous dites devient du texte. Les sources ne décrivent aucune lecture à voix haute. La FAQ précise aussi qu’il ne capte pas encore le son du système et n’affiche pas de sous-titres en direct.
+- Où Handy stocke-t-il ses données (com.pais.handy) ?
+- Selon le README, le dossier de données est ~/Library/Application Support/com.pais.handy/ sous macOS, AppData\\Roaming\\com.pais.handy\\ sous Windows et ~/.config/com.pais.handy/ sous Linux ; les modèles vont dans son sous-dossier models.
+- Comment fonctionne le post-traitement de Handy ?
+- Activez-le dans Advanced, fonctions expérimentales, choisissez un fournisseur et rédigez un prompt ; il a son propre raccourci. Pour une IA locale, reliez un serveur compatible OpenAI comme LM Studio. Les fournisseurs cloud reçoivent votre transcription.
+- Que faire si Handy colle un ancien texte du presse-papiers ?
+- Le [README](https://github.com/cjpais/Handy#readme) propose Reliable Paste (Beta) sous macOS et Windows, dans le panneau Debug (Cmd ou Ctrl+Maj+D), ou un Paste Delay (After) plus long. Vérifiez d’abord dans l’historique que la transcription est correcte.
+- [Site web de Handy](https://handy.computer) — description et téléchargements.
+- [Page About de Handy](https://handy.computer/about) — objectifs du projet et fonctionnement.
+- [Documentation de Handy](https://handy.computer/docs) — modèles, langues, réglages et FAQ.
+- [Handy sur GitHub](https://github.com/cjpais/Handy) — README, licence MIT, notes d’installation et problèmes connus.
+- [Versions de Handy](https://github.com/cjpais/Handy/releases) — version 0.10.3, notes de version et installeurs.
+- [Test de FluidVoice](/fr/power-local-llm/fluidvoice-review) — une autre application gratuite de dictée locale à comparer.
+- [Test d’OpenWhispr](/fr/power-local-llm/openwhispr-review) — une application de dictée open source avec options locales et cloud.
+- Handyは、[CJ Pais](https://github.com/cjpais)氏とコントリビューターが開発する無料のオープンソースのデスクトップアプリです。ショートカットを押しながら話して離すと、文字起こしされたテキストが作業中の入力欄に貼り付けられます。プロジェクトによると、音声認識は自分のコンピューター上で動作し、モデルをダウンロードすれば完全にオフラインで使えます。このレビューは公式サイト、ドキュメント、プライバシーポリシー、GitHubリポジトリに基づいており、PromptQuorumは実機での検証を行っていません。
+- **Handy（バージョン0.10.3）は、音声を自分のコンピューター上でテキストに変換し、入力中のテキスト欄に貼り付ける、MITライセンスの無料デスクトップアプリです。** Windows、macOS、Linuxで動作し、モデルを一度ダウンロードする必要があります。アプリに関する記述は、別の情報源を示した場合を除き、開発元の公式サイト、ドキュメント、プライバシーポリシー、GitHubリポジトリに基づいています。
+- メンテナンス：最新リリース0.10.3は2026年12月7日公開、メインブランチの最終更新は2026年12月9日で、更新停滞の警告は該当しません。
+- モデル：Whisper、Parakeet、Cohere Transcribeなどを一度ダウンロードしてローカルで実行します。バージョン0.10.0で音声ファイルの文字起こしも追加されました。
+- このレビューは[handy.computer](https://handy.computer)、ドキュメント、プライバシーポリシー、GitHubリポジトリに基づいています。PromptQuorumはアプリのインストールや計測を行っていないため、精度と速度は評価していません。
+- 対象バージョン：0.10.3（[GitHubのReleasesページ](https://github.com/cjpais/Handy/releases)によれば2026年12月7日公開で、全インストーラーもここに掲載）。公式サイトのメインボタンはMac向けにApple silicon版を案内しています。Homebrew（`brew install --cask handy`）とwinget（`winget install cjpais.Handy`）のパッケージもありますが、開発者による保守ではありません。DebianやUbuntuでは`sudo apt install ./Handy_*.
+- サイトに最低要件の記載なし。プロジェクトのビルド設定ではmacOS 10.15が最低。Windowsはx64とARM64、Linuxはx86_64とARM64向けのダウンロードあり。コミュニティ版Homebrew caskはmacOS 13以降としています
+- アプリ内でダウンロード：例としてParakeet V3（約478 MB）、Whisper Small〜Turbo（約487 MB〜1.6 GB）、Cohere Transcribe（約1.8 GB）。ドキュメントによる
+- モデルサイズはプロジェクトのドキュメントにある概数です。アプリ内の表示とは異なる場合があります。
+- 設定の「モデル」を開き、Parakeet、Whisper、Cohere Transcribeなどのモデルをダウンロードします。インターネットが主に必要なのはこの手順です。
+- 任意の入力欄をクリックし、ショートカットを押しながら話して離すと、Handyが文字起こしを貼り付けます。初期設定はmacOSがOption+Space、WindowsがCtrl+Space、LinuxがCtrl+Alt+Spaceで、変更できます。
+- **以下はすべて公式サイト、ドキュメント、プライバシーポリシー、README、リリースノートに基づくもので、独自の検証は行っていません。**
+- **長押しまたはタップ。** ショートカットは変更可能です。押し続けると離すまで録音し、タップすると録音を切り替えます。長押し専用・切り替え専用のモードもあります。
+- **ローカルモデル。** [モデルのページ](https://handy.computer/docs/models)によれば、Parakeet V3（欧州25言語、自動検出）、Whisper（99以上の言語）、Cohere Transcribe（14言語）などがあります。独自のWhisper GGMLファイルは「Custom Models」に表示されます。
+- **音声ファイル。** リリースノートによると、バージョン0.10.0から、履歴タブまたはウィンドウへのドラッグ＆ドロップでファイルを文字起こしできます。
+- **任意の後処理。** 実験的な二次処理で、設定したローカルまたはクラウドのAIモデルが文字起こしを書き直せます。設定しない限りオフです。
+- **2026年9月18日施行のプライバシーポリシーによると、Handyはアカウント不要で、広告、行動分析、追跡用テレメトリーを含まず、通常の文字起こしでマイク音声や文字起こし結果をメンテナーに送りません。** 録音、文字起こし、履歴、設定、カスタム単語、ログは端末内に保存されます。初期設定では直近の一定数の項目を音声付きで保持し、保持期間の変更や履歴の上限をゼロにすることもできます。公式リリース版はログから文字起こしの本文を伏せます。 ポリシーによれば、Handyはローカルの履歴や設定ファイルを独自には暗号化せず、保護はOSのアカウントに依存します。
+- **精度と速度。** PromptQuorumはどの言語でも単語誤り率、遅延、文字起こし品質を測定していません。上記の言語数はプロジェクトの公表値です。
+- **話しながらの逐次表示はありません。** プロジェクトのFAQによれば、Handyは区切りごとに録音してから文字起こしするため、テキストは話し終えた後に表示されます。
+- **プロジェクト自身が挙げる制約。** macOSではBluetoothヘッドセットのマイクで再生品質が下がることがあります。fnやGlobeのショートカットはAppleのキーボードのみ、Waylandへの対応は限定的で、Windowsでは管理者として実行中のアプリへの貼り付けは、Handyも管理者で実行しない限りできません。
+- **インストーラーの署名。** プロジェクトのFAQによれば、macOS版はCJ Pais氏個人のApple開発者アカウント、Windowsの更新はYNYNG LLCで署名されています。PromptQuorumは署名や公証を確認していません。
+- **1.0未満であること。** バージョンは0.10.3で、READMEは積極的に開発中で既知の問題があるとしています。
+- プロジェクトの[ドキュメント](https://handy.computer/docs/models)は、英語や対応する欧州言語の多くの利用者にParakeet V3、十分なGPUで最高品質の英語を求める場合にCohere Transcribe、幅広い多言語にWhisperを勧めています。日本語にはWhisperやCohere Transcribeが対応します。PromptQuorumは比較していません。 ドキュメントによれば、Parakeetは数字を単語で、Whisperは数字（1、2など）で出力します。
+- プロジェクトのFAQによれば、macOS版は開発者個人のAppleアカウント、Windowsの更新はYNYNG LLCで署名されています。READMEは、リリースファイルがTauriのアップデーター署名形式を使い、インストーラーの横に.sigファイルがあるとしています。
+- 最新版は0.10.3で、2026年12月7日に[GitHubのReleasesページ](https://github.com/cjpais/Handy/releases/tag/v0.10.3)で公開されました。PromptQuorumはこのバージョンをテストしていません。
+- HandyをWindows、macOS、Linuxにインストールするには？
+- [handy.computer](https://handy.computer)またはReleasesページからインストーラーを入手します。コミュニティ版パッケージ（macOSは`brew install --cask handy`、Windowsは`winget install cjpais.Handy`）もありますが、開発者は保守していません。
+- Handyは日本語の文字起こしに対応していますか？
+- 対応はモデル次第です。ドキュメントによると、Whisperは99以上の言語、Cohere Transcribeは日本語を含む14言語に対応します。Parakeet V3の対応は欧州25言語です。Cohere Transcribeは言語を手動で選びます。 日本語で使うには、設定の「モデル」で日本語対応モデル（WhisperやCohere Transcribeなど）を選び、言語に日本語を指定します。
+- いいえ。Handyは音声認識で、話した内容を文字にします。情報源に読み上げ機能の記載はありません。FAQによれば、システム音声の取り込みやライブ字幕にもまだ対応していません。
+- Handyのデータはどこに保存されますか（com.pais.handy）？
+- READMEによれば、アプリのデータフォルダはmacOSが~/Library/Application Support/com.pais.handy/、WindowsがAppData\\Roaming\\com.pais.handy\\、Linuxが~/.config/com.pais.handy/で、モデルはその中のmodelsに置きます。
+- Advancedの実験的機能で有効にし、プロバイダーを選んでプロンプトを書きます。専用のショートカットがあります。ローカルAIではLM StudioなどOpenAI互換サーバーに接続します。クラウドのプロバイダーには文字起こしが送られます。
+- Handyが文字起こしではなく以前のクリップボードの内容を貼り付ける場合は？
+- [README](https://github.com/cjpais/Handy#readme)は、macOSとWindowsではDebugパネル（CmdまたはCtrl+Shift+D）のReliable Paste（Beta）を試すか、Paste Delay (After)を長くすることを勧めています。先に履歴で文字起こし自体が正しいか確認してください。
+- [Handy公式サイト](https://handy.computer) — 説明とダウンロード。
+- [HandyのAboutページ](https://handy.computer/about) — プロジェクトの目標と仕組み。
+- [Handyのドキュメント](https://handy.computer/docs) — モデル、言語、設定、FAQ。
+- [GitHubのHandy](https://github.com/cjpais/Handy) — README、MITライセンス、インストール手順、既知の問題。
+- [Handyのリリース](https://github.com/cjpais/Handy/releases) — バージョン0.10.3、リリースノート、インストーラー。
+- [FluidVoiceレビュー](/ja/power-local-llm/fluidvoice-review) — 比較できる別の無料ローカル音声入力アプリ。
+- [OpenWhisprレビュー](/ja/power-local-llm/openwhispr-review) — ローカルとクラウドを選べるオープンソースの音声入力アプリ。
+- O Handy é um app de desktop gratuito e de código aberto de [CJ Pais](https://github.com/cjpais) e colaboradores: você mantém um atalho pressionado, fala, solta, e o texto transcrito é colado no campo de texto que você está usando. O projeto afirma que o reconhecimento de voz roda no seu próprio comp
+- **O Handy (versão 0.10.3) é um app de desktop gratuito com licença MIT que converte sua fala em texto no seu próprio computador e cola no campo de texto em que você está digitando.** Ele roda no Windows, macOS e Linux, exige um download único de modelo, e as informações sobre ele vêm do site, da doc
+- Manutenção: a versão mais recente, 0.10.3, foi publicada em 7 de dezembro de 2026 e o ramo principal mudou pela última vez em 9 de dezembro de 2026, então não se aplica o aviso de projeto abandonado.
+- Modelos: Whisper, Parakeet, Cohere Transcribe e outros, baixados uma vez e executados localmente; a versão 0.10.0 também adicionou a transcrição de arquivos de áudio.
+- Esta análise se baseia em [handy.computer](https://handy.computer), na documentação, na política de privacidade e no repositório do GitHub. A PromptQuorum não instalou nem mediu o app, então precisão e velocidade não são avaliadas.
+- Versão abordada: 0.10.3, publicada em 7 de dezembro de 2026 segundo a [página de Releases do GitHub](https://github.com/cjpais/Handy/releases), que também lista todos os instaladores. O botão principal do site oferece a versão Apple silicon para Mac. Existem pacotes do Homebrew (`brew install --cask
+- O site não indica mínimos; a configuração de build do projeto define macOS 10.15 como mínimo; há downloads para Windows x64 e ARM64 e Linux x86_64 e ARM64; o cask comunitário do Homebrew indica macOS 13 ou mais recente
+- Baixados dentro do app, por exemplo Parakeet V3 (cerca de 478 MB), Whisper Small a Turbo (cerca de 487 MB a 1,6 GB) e Cohere Transcribe (cerca de 1,8 GB), segundo a documentação
+- Os tamanhos são valores aproximados da documentação do projeto; a lista no app pode variar.
+- Abra Configurações, depois Modelos, e baixe um modelo como Parakeet, Whisper ou Cohere Transcribe; é a etapa principal que precisa de internet.
+- Clique em qualquer campo de texto, mantenha o atalho pressionado, fale e solte; o Handy cola a transcrição. O padrão é Option+Espaço no macOS, Ctrl+Espaço no Windows e Ctrl+Alt+Espaço no Linux, e dá para mudar.
+- **Tudo abaixo vem do site, da documentação, da política de privacidade, do README ou das notas de versão; nada foi testado de forma independente.**
+- **Segurar ou tocar.** O atalho é configurável; segurar grava até soltar, um toque alterna a gravação, e há modos só de segurar e só de alternar.
+- **Modelos locais.** Parakeet V3 (25 idiomas europeus, detecção automática), Whisper (mais de 99 idiomas), Cohere Transcribe (14 idiomas) e outros, segundo a [página de modelos](https://handy.computer/docs/models); seus arquivos Whisper GGML aparecem em «Custom Models».
+- **Arquivos de áudio.** Desde a versão 0.10.0, é possível transcrever um arquivo pela aba de histórico ou arrastando-o para a janela, segundo as notas de versão.
+- **Pós-processamento opcional.** Uma segunda passada experimental pode reescrever a transcrição com um modelo de IA que você configura, local ou na nuvem; fica desligada até você configurá-la.
+- **A política de privacidade, em vigor desde 18 de setembro de 2026, diz que o Handy não exige conta, não contém publicidade, análise comportamental nem telemetria de rastreamento, e não envia o áudio do microfone nem as transcrições aos mantenedores durante a transcrição comum.** Gravações, transcri
+- **Precisão e velocidade.** A PromptQuorum não mediu taxas de erro de palavras, latência nem qualidade de transcrição em nenhum idioma; os números de idiomas são do próprio projeto.
+- **Sem texto em tempo real.** Segundo o FAQ do projeto, o Handy grava um trecho e depois transcreve; o texto aparece quando você termina de falar, não enquanto fala.
+- **Limitações que o próprio projeto lista.** No macOS, o microfone de um fone Bluetooth pode reduzir a qualidade de reprodução; atalhos com fn e Globe só funcionam em teclados Apple; o suporte a Wayland é limitado, e o Windows impede colar em apps executados como administrador, a menos que o Handy ta
+- **Assinatura dos instaladores.** O FAQ do projeto diz que as versões de macOS são assinadas com a conta pessoal de desenvolvedor Apple de CJ Pais e as atualizações do Windows pela YNYNG LLC; a PromptQuorum não verificou assinaturas nem notarização.
+- **Status anterior à 1.0.** A versão é a 0.10.3, e o README diz que o projeto está em desenvolvimento ativo e tem problemas conhecidos.
+- A [documentação](https://handy.computer/docs/models) recomenda o Parakeet V3 para a maioria dos usuários em inglês ou outro idioma europeu suportado, o Cohere Transcribe para a máxima qualidade em inglês com uma GPU capaz e o Whisper para ampla cobertura de idiomas; a PromptQuorum não os comparou. S
+- Segundo o FAQ do projeto, as versões de macOS são assinadas com a conta Apple pessoal do desenvolvedor e as atualizações do Windows pela YNYNG LLC. O README acrescenta que os arquivos usam o formato de assinatura de atualização do Tauri, com um .sig ao lado dos instaladores.
+- A versão mais recente é a 0.10.3, publicada em 7 de dezembro de 2026 na [página de Releases do GitHub](https://github.com/cjpais/Handy/releases/tag/v0.10.3). A PromptQuorum não testou esta versão.
+- Como instalar o Handy no Windows, macOS ou Linux?
+- Baixe o instalador em [handy.computer](https://handy.computer) ou na página de Releases. Há também pacotes da comunidade: `brew install --cask handy` no macOS e `winget install cjpais.Handy` no Windows; os desenvolvedores não os mantêm.
+- Quais idiomas o Handy transcreve?
+- Depende do modelo: segundo a documentação, o Whisper cobre mais de 99 idiomas, o Parakeet V3 25 idiomas europeus e o Cohere Transcribe 14, incluindo japonês, chinês, coreano e árabe. No Cohere Transcribe o idioma é escolhido manualmente. Escolha em Configurações, Modelos um modelo que cubra o seu id
+- O Handy converte texto em voz?
+- Não. O Handy é de voz para texto: transforma o que você fala em texto escrito. As fontes não descrevem leitura em voz alta. O FAQ também informa que ele ainda não captura o áudio do sistema nem mostra legendas ao vivo.
+- Onde o Handy guarda os dados (com.pais.handy)?
+- Segundo o README, a pasta de dados é ~/Library/Application Support/com.pais.handy/ no macOS, AppData\\Roaming\\com.pais.handy\\ no Windows e ~/.config/com.pais.handy/ no Linux; os modelos vão na subpasta models.
+- Como funciona o pós-processamento do Handy?
+- Ative em Advanced, recursos experimentais, escolha um provedor e escreva um prompt; ele tem atalho próprio. Para IA local, aponte para um servidor compatível com OpenAI, como o LM Studio. Provedores na nuvem recebem sua transcrição.
+- O que fazer se o Handy colar um texto antigo da área de transferência?
+- O [README](https://github.com/cjpais/Handy#readme) sugere o Reliable Paste (Beta) no macOS e no Windows, no painel Debug (Cmd ou Ctrl+Shift+D), ou um Paste Delay (After) maior. Confira antes no histórico se a transcrição está correta.
+- [Site do Handy](https://handy.computer) — descrição e downloads.
+- [Página About do Handy](https://handy.computer/about) — objetivos do projeto e funcionamento.
+- [Documentação do Handy](https://handy.computer/docs) — modelos, idiomas, configurações e FAQ.
+- [Handy no GitHub](https://github.com/cjpais/Handy) — README, licença MIT, notas de instalação e problemas conhecidos.
+- [Versões do Handy](https://github.com/cjpais/Handy/releases) — versão 0.10.3, notas de versão e instaladores.
+- [Análise do FluidVoice](/pt/power-local-llm/fluidvoice-review) — outro app gratuito de ditado local para comparar.
+- [Análise do OpenWhispr](/pt/power-local-llm/openwhispr-review) — um app de ditado de código aberto com opções locais e na nuvem.
+- Handy تطبيق مكتبي مجاني ومفتوح المصدر من [CJ Pais](https://github.com/cjpais) ومساهمين: تضغط على اختصار وتتحدث ثم تترك الضغط، فيُلصق النص المفرّغ في حقل النص الذي تستخدمه. يقول المشروع إن التعرف على الكلام يعمل على جهازك ويعمل دون اتصال تمامًا بعد تنزيل نموذج. تستند هذه المراجعة إلى الموقع والوثائق 
+- **Handy (الإصدار 0.10.3) تطبيق مكتبي مجاني بترخيص MIT يحوّل كلامك إلى نص على جهازك ويلصقه في حقل النص الذي تكتب فيه.** يعمل على Windows وmacOS وLinux، ويتطلب تنزيل نموذج مرة واحدة، وما يرد عنه مصدره موقع المطوّر ووثائقه وسياسة الخصوصية ومستودع GitHub ما لم يُذكر مصدر آخر.
+- الصيانة: نُشر أحدث إصدار 0.10.3 في 7 ديسمبر 2026 وتغيّر الفرع الرئيسي آخر مرة في 9 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- النماذج: Whisper وParakeet وCohere Transcribe وغيرها، تُنزَّل مرة واحدة وتعمل محليًا؛ وأضاف الإصدار 0.10.0 تفريغ الملفات الصوتية أيضًا.
+- تستند هذه المراجعة إلى [handy.computer](https://handy.computer) ووثائقه وسياسة الخصوصية ومستودع GitHub. لم تثبّت PromptQuorum التطبيق ولم تقس أداءه، لذا لا تُقيَّم الدقة والسرعة.
+- الإصدار المشمول: 0.10.3، نُشر في 7 ديسمبر 2026 بحسب [صفحة Releases على GitHub](https://github.com/cjpais/Handy/releases) التي تسرد أيضًا كل المثبّتات. يعرض الزر الرئيسي في الموقع نسخة Apple silicon لأجهزة Mac. تتوفر حزم Homebrew (`brew install --cask handy`) وwinget (`winget install cjpais.Handy`) ل
+- الموقع لا يذكر حدًّا أدنى؛ وتضبط إعدادات البناء في المشروع macOS 10.15 حدًّا أدنى؛ تتوفر تنزيلات لـ Windows بمعماريتي x64 وARM64 ولـ Linux بمعماريتي x86_64 وARM64؛ وتذكر حزمة Homebrew المجتمعية macOS 13 أو أحدث
+- تُنزَّل داخل التطبيق، مثل Parakeet V3 (نحو 478 MB) وWhisper من Small إلى Turbo (نحو 487 MB إلى 1.6 GB) وCohere Transcribe (نحو 1.8 GB)، بحسب الوثائق
+- أحجام النماذج قيم تقريبية من وثائق المشروع، وقد تختلف القائمة داخل التطبيق.
+- افتح الإعدادات ثم النماذج ونزّل نموذجًا مثل Parakeet أو Whisper أو Cohere Transcribe؛ وهذه هي الخطوة الرئيسية التي تحتاج إلى الإنترنت.
+- انقر في أي حقل نص، واضغط على الاختصار مع الاستمرار وتحدث ثم اتركه؛ يلصق Handy النص المفرّغ. الاختصار الافتراضي Option+Space على macOS وCtrl+Space على Windows وCtrl+Alt+Space على Linux، ويمكن تغييره.
+- **كل ما يلي مصدره الموقع أو الوثائق أو سياسة الخصوصية أو README أو ملاحظات الإصدار، ولم يُختبر أي منه بصورة مستقلة.**
+- **الضغط المطوّل أو النقر.** الاختصار قابل للضبط؛ الضغط المطوّل يسجّل حتى تتركه، والنقر يبدّل التسجيل، وتتوفر أوضاع للضغط المطوّل فقط أو للتبديل فقط.
+- **نماذج محلية.** Parakeet V3 (25 لغة أوروبية مع كشف تلقائي) وWhisper (أكثر من 99 لغة) وCohere Transcribe (14 لغة) وغيرها، بحسب [صفحة النماذج](https://handy.computer/docs/models)؛ وتظهر ملفات Whisper GGML الخاصة بك ضمن «Custom Models».
+- **الملفات الصوتية.** منذ الإصدار 0.10.0 يمكن تفريغ ملف من تبويب السجل أو بسحبه إلى النافذة، بحسب ملاحظات الإصدار.
+- **معالجة لاحقة اختيارية.** مرحلة ثانية تجريبية يمكنها إعادة صياغة النص بنموذج ذكاء اصطناعي تضبطه، محليًا أو سحابيًا؛ وتبقى متوقفة ما لم تضبطها.
+- **تقول سياسة الخصوصية السارية منذ 18 سبتمبر 2026 إن Handy لا يحتاج إلى حساب، ولا يتضمن إعلانات أو تحليلات سلوكية أو قياسًا عن بُعد للتتبع، ولا يرسل صوت الميكروفون ولا النصوص المفرّغة إلى القائمين على المشروع أثناء التفريغ العادي.** تبقى التسجيلات والنصوص والسجل والإعدادات والكلمات المخصصة والسجلات ا
+- **الدقة والسرعة.** لم تقِس PromptQuorum معدلات أخطاء الكلمات ولا زمن الاستجابة ولا جودة التفريغ بأي لغة؛ وأعداد اللغات أعلاه من المشروع نفسه.
+- **لا يظهر النص أثناء الكلام.** بحسب الأسئلة الشائعة للمشروع، يسجّل Handy مقطعًا ثم يفرّغه، فيظهر النص بعد أن تنتهي من الكلام لا أثناءه.
+- **قيود يذكرها المشروع نفسه.** على macOS قد يخفض ميكروفون سماعة Bluetooth جودة التشغيل؛ واختصارات fn وGlobe تعمل على لوحات مفاتيح Apple فقط؛ ودعم Wayland محدود؛ ويمنع Windows اللصق في التطبيقات المشغّلة بصلاحية المسؤول ما لم يعمل Handy بها أيضًا.
+- **توقيع ملفات التثبيت.** تقول الأسئلة الشائعة للمشروع إن نسخ macOS موقَّعة بحساب مطوّر Apple الشخصي لـ CJ Pais وتحديثات Windows من YNYNG LLC؛ ولم تتحقق PromptQuorum من التواقيع أو التوثيق.
+- **الحالة قبل 1.0.** الإصدار هو 0.10.3، ويقول README إن المشروع قيد التطوير النشط وفيه مشكلات معروفة.
+- توصي [وثائق المشروع](https://handy.computer/docs/models) بـ Parakeet V3 لمعظم مستخدمي الإنجليزية أو لغة أوروبية مدعومة، وبـ Cohere Transcribe لأعلى جودة في الإنجليزية مع GPU قوي، وبـ Whisper لتغطية لغوية واسعة؛ ولم تقارن PromptQuorum بينها. وبحسب الوثائق يكتب Parakeet الأعداد بالكلمات بينما يكتبها W
+- بحسب الأسئلة الشائعة للمشروع، نسخ macOS موقَّعة بحساب Apple الشخصي للمطوّر وتحديثات Windows من YNYNG LLC. ويضيف README أن ملفات الإصدار تستخدم صيغة توقيع المحدِّث في Tauri، مع ملف .sig بجوار المثبّتات.
+- أحدث إصدار هو 0.10.3، نُشر في 7 ديسمبر 2026 على [صفحة الإصدارات في GitHub](https://github.com/cjpais/Handy/releases/tag/v0.10.3). لم تختبر PromptQuorum هذا الإصدار.
+- كيف أثبّت Handy على Windows أو macOS أو Linux؟
+- نزّل المثبّت من [handy.computer](https://handy.computer) أو من صفحة Releases. توجد أيضًا حزم مجتمعية: `brew install --cask handy` على macOS و`winget install cjpais.Handy` على Windows، ولا يصونها المطوّرون.
+- ما اللغات التي يفرّغها Handy؟
+- يعتمد ذلك على النموذج: بحسب الوثائق يغطي Whisper أكثر من 99 لغة، وParakeet V3 عدد 25 لغة أوروبية، وCohere Transcribe عدد 14 لغة منها العربية واليابانية والصينية والكورية. وفي Cohere Transcribe تُختار اللغة يدويًا. اختر من الإعدادات ثم النماذج نموذجًا يدعم لغتك، ثم حدّد اللغة.
+- هل Handy تطبيق لتحويل النص إلى كلام؟
+- لا. Handy يحوّل الكلام إلى نص مكتوب. ولا تذكر المصادر أي وظيفة لقراءة النص بصوت. كما تقول الأسئلة الشائعة إنه لا يلتقط صوت النظام ولا يعرض ترجمة حية بعد.
+- أين يخزّن Handy بياناته (com.pais.handy)؟
+- بحسب README، مجلد بيانات التطبيق هو ~/Library/Application Support/com.pais.handy/ على macOS وAppData\\Roaming\\com.pais.handy\\ على Windows و~/.config/com.pais.handy/ على Linux، وتوضع النماذج في المجلد الفرعي models.
+- كيف تعمل المعالجة اللاحقة في Handy؟
+- فعّلها من Advanced ضمن الميزات التجريبية، ثم اختر مزوّدًا واكتب موجّهًا؛ ولها اختصار خاص. للذكاء الاصطناعي المحلي وجّهها إلى خادم متوافق مع OpenAI مثل LM Studio. أما المزوّدون السحابيون فيستلمون نصك المفرّغ.
+- ماذا أفعل إذا لصق Handy نصًا قديمًا من الحافظة؟
+- يقترح [README](https://github.com/cjpais/Handy#readme) تجربة Reliable Paste (Beta) على macOS وWindows من لوحة Debug (Cmd أو Ctrl+Shift+D)، أو زيادة Paste Delay (After). وتأكد أولًا من السجل أن التفريغ نفسه صحيح.
+- [موقع Handy](https://handy.computer) — الوصف والتنزيلات.
+- [صفحة About في Handy](https://handy.computer/about) — أهداف المشروع وطريقة عمله.
+- [وثائق Handy](https://handy.computer/docs) — النماذج واللغات والإعدادات والأسئلة الشائعة.
+- [Handy على GitHub](https://github.com/cjpais/Handy) — README وترخيص MIT وملاحظات التثبيت والمشكلات المعروفة.
+- [إصدارات Handy](https://github.com/cjpais/Handy/releases) — الإصدار 0.10.3 وملاحظاته وملفات التثبيت.
+- [مراجعة FluidVoice](/ar/power-local-llm/fluidvoice-review) — تطبيق إملاء محلي مجاني آخر للمقارنة.
+- [مراجعة OpenWhispr](/ar/power-local-llm/openwhispr-review) — تطبيق إملاء مفتوح المصدر بخيارات محلية وسحابية.
+- Handy 是由 [CJ Pais](https://github.com/cjpais) 及贡献者开发的免费开源桌面应用：按住快捷键说话，松开后，转写出的文字会粘贴到你正在使用的文本框中。项目称语音识别在你自己的电脑上运行，下载模型后可完全离线使用。本评测依据官方网站、文档、隐私政策和 GitHub 仓库；PromptQuorum 没有亲自试用过该应用。
+- **Handy（版本 0.10.3）是一款免费、采用 MIT 许可证的桌面应用，在你自己的电脑上把语音转成文字，并粘贴到你正在输入的文本框。** 它可在 Windows、macOS 和 Linux 上运行，需要一次性下载模型，除另注明来源外，有关该应用的说法均来自开发者的网站、文档、隐私政策和 GitHub 仓库。
+- 维护情况：最新版本 0.10.3 发布于 2026 年 12 月 7 日，主分支最近一次更改在 2026 年 12 月 9 日，不适用停更警告。
+- 模型：Whisper、Parakeet、Cohere Transcribe 等，下载一次后在本地运行；0.10.0 版本还加入了音频文件转写。
+- 本评测依据 [handy.computer](https://handy.computer)、其文档、隐私政策和 GitHub 仓库。PromptQuorum 未安装或计时该应用，因此不评估准确度和速度。
+- 本文版本：0.10.3，据 [GitHub Releases 页面](https://github.com/cjpais/Handy/releases)发布于 2026 年 12 月 7 日，该页面也列出了全部安装包。官网主按钮为 Mac 提供 Apple silicon 版本。另有 Homebrew（`brew install --cask handy`）和 winget（`winget install cjpais.Handy`）软件包，但并非开发者维护；在 Debian 或 Ubuntu 上用 `sudo apt install ./Handy_*.deb` 安装 .deb。应用免费。
+- 官网未写最低版本；项目构建配置将 macOS 10.15 设为最低；提供 Windows x64 与 ARM64、Linux x86_64 与 ARM64 的下载；社区版 Homebrew cask 标注需 macOS 13 或更高版本
+- 在应用内下载，例如 Parakeet V3（约 478 MB）、Whisper Small 至 Turbo（约 487 MB 至 1.6 GB）和 Cohere Transcribe（约 1.8 GB），据项目文档
+- 模型大小为项目文档给出的约值；应用内列表可能不同。
+- 打开“设置”，进入“模型”，下载 Parakeet、Whisper 或 Cohere Transcribe 等模型；这是主要需要联网的步骤。
+- 点击任意文本框，按住快捷键说话并松开，Handy 会粘贴转写文字。默认快捷键在 macOS 上是 Option+Space，Windows 上是 Ctrl+Space，Linux 上是 Ctrl+Alt+Space，可以修改。
+- **以下各项均来自官网、文档、隐私政策、README 或版本说明，未经独立测试。**
+- **按住或轻按。** 快捷键可配置；按住则录音到松开为止，轻按切换录音，也有仅按住和仅切换模式。
+- **本地模型。** 据[模型页面](https://handy.computer/docs/models)，有 Parakeet V3（25 种欧洲语言，自动检测）、Whisper（99 种以上语言）、Cohere Transcribe（14 种语言）等；自定义 Whisper GGML 文件会出现在“Custom Models”中。
+- **音频文件。** 据版本说明，从 0.10.0 起可在历史记录页转写文件，或把文件拖到窗口上。
+- **可选后处理。** 实验性的第二遍处理可用你配置的本地或云端 AI 模型改写转写文字；不设置则保持关闭。
+- **2026 年 9 月 18 日生效的隐私政策称，Handy 无需账号，不含广告、行为分析或追踪遥测，普通转写时不会把麦克风音频或转写文字发送给维护者。** 录音、转写文字、历史记录、设置、自定义词汇和日志都保存在你的设备上；默认情况下 Handy 保留有限数量的近期条目及其音频，你可以更改保留期限或把历史上限设为零。官方发行版会在日志中隐去转写内容。 政策还说明，Handy 不会对本地历史记录和设置文件另行加密，它们由你的操作系统账户保护。
+- **准确度和速度。** PromptQuorum 未测量任何语言的词错误率、延迟或转写质量；上述语言数量是项目自己的数据。
+- **没有边说边显示。** 据项目 FAQ，Handy 先录下一段再转写，所以文字在你说完后才出现。
+- **项目自己列出的限制。** 在 macOS 上使用蓝牙耳机麦克风可能降低播放质量；fn 和 Globe 快捷键只在 Apple 键盘上有效；Wayland 支持有限；Windows 上无法向以管理员身份运行的应用粘贴，除非 Handy 也以管理员身份运行。
+- **安装包签名。** 项目 FAQ 称 macOS 版本以 CJ Pais 的个人 Apple 开发者账号签名，Windows 更新由 YNYNG LLC 签名；PromptQuorum 未核查签名或公证。
+- **1.0 之前的状态。** 当前版本为 0.10.3，README 称项目正在积极开发且有已知问题。
+- 项目[文档](https://handy.computer/docs/models)建议使用英语或其他受支持欧洲语言的多数用户选 Parakeet V3，有较强 GPU 且追求最高英语质量时选 Cohere Transcribe，需要广泛多语言时选 Whisper；中文可用 Whisper 或 Cohere Transcribe。PromptQuorum 未做对比。 据文档，Parakeet 把数字写成单词，Whisper 则写成阿拉伯数字。
+- 据项目 FAQ，macOS 版本以开发者个人 Apple 账号签名，Windows 更新由 YNYNG LLC 签名。README 补充说，发行文件采用 Tauri 的更新器签名格式，安装包旁有 .sig 文件。
+- 最新版本是 0.10.3，2026 年 12 月 7 日发布于 [GitHub Releases 页面](https://github.com/cjpais/Handy/releases/tag/v0.10.3)。PromptQuorum 未测试此版本。
+- 如何在 Windows、macOS 或 Linux 上安装 Handy？
+- 从 [handy.computer](https://handy.computer) 或 Releases 页面下载安装包。另有社区软件包：macOS 用 `brew install --cask handy`，Windows 用 `winget install cjpais.Handy`，但并非开发者维护。
+- 取决于模型。据项目文档，Whisper 支持 99 种以上语言，Cohere Transcribe 支持包括中文在内的 14 种语言；Parakeet V3 只覆盖 25 种欧洲语言。Cohere Transcribe 需手动选择语言。 请在“设置”的“模型”中选择支持你所用语言的模型，再指定语言。
+- 不是。Handy 做语音识别，把你说的话变成文字。来源中没有朗读文本的功能。FAQ 还说明它目前不采集系统音频，也不显示实时字幕。
+- Handy 的数据存在哪里（com.pais.handy）？
+- 据 README，应用数据文件夹在 macOS 上是 ~/Library/Application Support/com.pais.handy/，Windows 上是 AppData\\Roaming\\com.pais.handy\\，Linux 上是 ~/.config/com.pais.handy/；模型放在其中的 models 子文件夹。
+- 在 Advanced 的实验功能中启用，选择提供商并编写提示词；它有单独的快捷键。使用本地 AI 时，可指向 LM Studio 等兼容 OpenAI 的服务器。云端提供商会收到你的转写文字。
+- 如果 Handy 粘贴的是剪贴板里的旧内容怎么办？
+- [README](https://github.com/cjpais/Handy#readme) 建议在 macOS 和 Windows 上试用 Debug 面板（Cmd 或 Ctrl+Shift+D）中的 Reliable Paste（Beta），或调大 Paste Delay (After)。请先在历史记录中确认转写本身正确。
+- [Handy 官方网站](https://handy.computer) — 简介和下载。
+- [Handy About 页面](https://handy.computer/about) — 项目目标和工作方式。
+- [Handy 文档](https://handy.computer/docs) — 模型、语言、设置和 FAQ。
+- [GitHub 上的 Handy](https://github.com/cjpais/Handy) — README、MIT 许可证、安装说明和已知问题。
+- [Handy 发行版](https://github.com/cjpais/Handy/releases) — 0.10.3 版本、版本说明和安装文件。
+- [FluidVoice 评测](/zh/power-local-llm/fluidvoice-review) — 另一款可对比的免费本地听写应用。
+- [OpenWhispr 评测](/zh/power-local-llm/openwhispr-review) — 提供本地和云端选项的开源听写应用。
+- Handy는 [CJ Pais](https://github.com/cjpais)와 기여자들이 만든 무료 오픈소스 데스크톱 앱입니다. 단축키를 누른 채 말하고 손을 떼면, 받아쓴 텍스트가 사용 중인 입력란에 붙여 넣어집니다. 프로젝트에 따르면 음성 인식은 사용자의 컴퓨터에서 실행되며 모델을 내려받은 뒤에는 완전히 오프라인으로 동작합니다. 이 리뷰는 공식 웹사이트, 문서, 개인정보 처리방침, GitHub 저장소를 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.
+- **Handy(버전 0.10.3)는 음성을 사용자의 컴퓨터에서 텍스트로 바꿔 입력 중인 텍스트 필드에 붙여 넣는 MIT 라이선스 무료 데스크톱 앱입니다.** Windows, macOS, Linux에서 실행되며 모델을 한 번 내려받아야 합니다. 앱에 관한 설명은 다른 출처를 밝히지 않는 한 개발자의 웹사이트, 문서, 개인정보 처리방침, GitHub 저장소를 근거로 합니다.
+- 유지 관리: 최신 릴리스 0.10.3은 2026년 12월 7일에 공개되었고 메인 브랜치는 2026년 12월 9일에 마지막으로 변경되어, 갱신 중단 경고는 해당되지 않습니다.
+- 모델: Whisper, Parakeet, Cohere Transcribe 등을 한 번 내려받아 로컬에서 실행합니다. 0.10.0 버전에서는 오디오 파일 받아쓰기도 추가되었습니다.
+- 이 리뷰는 [handy.computer](https://handy.computer), 문서, 개인정보 처리방침, GitHub 저장소를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 시간을 재지 않았으므로 정확도와 속도는 평가하지 않습니다.
+- 다루는 버전: 0.10.3([GitHub Releases 페이지](https://github.com/cjpais/Handy/releases) 기준 2026년 12월 7일 공개, 모든 설치 파일도 이곳에 나열됨). 웹사이트의 메인 버튼은 Mac용으로 Apple silicon 빌드를 안내합니다. Homebrew(`brew install --cask handy`)와 winget(`winget install cjpais.Handy`) 패키지도 있지만 개발자가 관리하지 않습니다. Debian 또는 Ubuntu에서는 `sudo apt inst
+- 웹사이트에 최소 사양 없음. 프로젝트의 빌드 설정은 macOS 10.15를 최소로 지정. Windows x64·ARM64, Linux x86_64·ARM64용 다운로드 제공; 커뮤니티 Homebrew cask는 macOS 13 이상으로 표시합니다
+- 앱 안에서 내려받음. 예: Parakeet V3(약 478 MB), Whisper Small~Turbo(약 487 MB~1.6 GB), Cohere Transcribe(약 1.8 GB). 프로젝트 문서 기준
+- 모델 크기는 프로젝트 문서의 대략적인 값이며 앱 안의 목록과 다를 수 있습니다.
+- 설정에서 모델 메뉴를 열고 Parakeet, Whisper, Cohere Transcribe 같은 모델을 내려받습니다. 인터넷이 주로 필요한 단계입니다.
+- 아무 텍스트 필드나 클릭하고 단축키를 누른 채 말한 뒤 손을 떼면 Handy가 받아쓴 내용을 붙여 넣습니다. 기본값은 macOS가 Option+Space, Windows가 Ctrl+Space, Linux가 Ctrl+Alt+Space이며 바꿀 수 있습니다.
+- **아래 항목은 모두 웹사이트, 문서, 개인정보 처리방침, README, 릴리스 노트에서 나온 것이며 독립적으로 테스트하지 않았습니다.**
+- **길게 누르기 또는 탭.** 단축키는 변경할 수 있습니다. 누르고 있으면 손을 뗄 때까지 녹음하고, 탭하면 녹음이 전환되며, 누르기 전용과 전환 전용 모드도 있습니다.
+- **로컬 모델.** [모델 페이지](https://handy.computer/docs/models) 기준으로 Parakeet V3(유럽 25개 언어, 자동 감지), Whisper(99개 이상 언어), Cohere Transcribe(14개 언어) 등이 있으며, 사용자 Whisper GGML 파일은 “Custom Models”에 표시됩니다.
+- **오디오 파일.** 릴리스 노트에 따르면 0.10.0 버전부터 기록 탭에서 파일을 받아쓰거나 창에 끌어다 놓을 수 있습니다.
+- **선택적 후처리.** 직접 설정한 로컬 또는 클라우드 AI 모델이 받아쓴 내용을 다시 쓰는 실험적 두 번째 단계이며, 설정하지 않으면 꺼져 있습니다.
+- **2026년 9월 18일부터 적용되는 개인정보 처리방침에 따르면 Handy는 계정이 필요 없고, 광고·행동 분석·추적 텔레메트리가 없으며, 일반 받아쓰기 중에는 마이크 오디오나 받아쓴 내용을 관리자에게 보내지 않습니다.** 녹음, 받아쓴 내용, 기록, 설정, 사용자 단어, 로그는 기기에 저장됩니다. 기본적으로 최근 항목 일부를 오디오와 함께 보관하며, 보관 기간을 바꾸거나 기록 한도를 0으로 설정할 수 있습니다. 공식 릴리스 빌드는 로그에서 받아쓴 본문을 가립니다. 처리방침에 따르면 Handy는 로컬 기록과 설정 파일을 별도로 암
+- **정확도와 속도.** PromptQuorum은 어떤 언어에서도 단어 오류율, 지연 시간, 받아쓰기 품질을 측정하지 않았습니다. 위의 언어 수는 프로젝트가 밝힌 값입니다.
+- **말하는 동안에는 표시되지 않습니다.** 프로젝트 FAQ에 따르면 Handy는 구간을 녹음한 뒤 받아쓰므로, 글자는 말을 마친 뒤에 나타납니다.
+- **프로젝트가 직접 밝힌 제약.** macOS에서 블루투스 헤드셋 마이크를 쓰면 재생 품질이 떨어질 수 있고, fn·Globe 단축키는 Apple 키보드에서만 동작하며, Wayland 지원은 제한적입니다. Windows에서는 Handy도 관리자로 실행하지 않으면 관리자 권한 앱에 붙여 넣을 수 없습니다.
+- **설치 파일 서명.** 프로젝트 FAQ에 따르면 macOS 빌드는 CJ Pais의 개인 Apple 개발자 계정으로, Windows 업데이트는 YNYNG LLC 명의로 서명됩니다. PromptQuorum은 서명이나 공증을 확인하지 않았습니다.
+- **1.0 이전 상태.** 버전은 0.10.3이며 README는 프로젝트가 활발히 개발 중이고 알려진 문제가 있다고 밝힙니다.
+- 프로젝트 [문서](https://handy.computer/docs/models)는 영어나 지원되는 유럽 언어를 쓰는 대부분의 사용자에게 Parakeet V3를, 성능 좋은 GPU에서 최고 품질의 영어에는 Cohere Transcribe를, 폭넓은 다국어에는 Whisper를 권장합니다. 한국어는 Whisper나 Cohere Transcribe를 사용합니다. PromptQuorum은 비교하지 않았습니다. 문서에 따르면 Parakeet은 숫자를 단어로, Whisper는 숫자로 출력합니다.
+- 프로젝트 FAQ에 따르면 macOS 빌드는 개발자의 개인 Apple 계정으로, Windows 업데이트는 YNYNG LLC 명의로 서명됩니다. README는 릴리스 파일이 Tauri의 업데이터 서명 형식을 사용하며 설치 파일 옆에 .sig 파일이 있다고 설명합니다.
+- 최신 버전은 0.10.3이며 2026년 12월 7일 [GitHub Releases 페이지](https://github.com/cjpais/Handy/releases/tag/v0.10.3)에 공개되었습니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Windows, macOS, Linux에 Handy를 어떻게 설치합니까?
+- [handy.computer](https://handy.computer) 또는 Releases 페이지에서 설치 파일을 내려받습니다. 커뮤니티 패키지(macOS `brew install --cask handy`, Windows `winget install cjpais.Handy`)도 있지만 개발자가 관리하지 않습니다.
+- 모델에 따라 다릅니다. 문서에 따르면 Whisper는 99개 이상의 언어를, Cohere Transcribe는 한국어를 포함한 14개 언어를 지원합니다. Parakeet V3는 유럽 25개 언어만 지원합니다. Cohere Transcribe는 언어를 직접 선택해야 합니다. 설정의 모델 메뉴에서 사용하는 언어를 지원하는 모델을 고른 뒤 언어를 선택합니다.
+- Handy는 텍스트를 읽어 주는(TTS) 앱입니까?
+- 아닙니다. Handy는 음성 인식 앱으로, 말한 내용을 글자로 바꿉니다. 출처에는 읽어 주는 기능이 없습니다. FAQ에 따르면 시스템 오디오 캡처와 실시간 자막도 아직 지원하지 않습니다.
+- Handy의 데이터는 어디에 저장됩니까(com.pais.handy)?
+- README에 따르면 앱 데이터 폴더는 macOS에서 ~/Library/Application Support/com.pais.handy/, Windows에서 AppData\\Roaming\\com.pais.handy\\, Linux에서 ~/.config/com.pais.handy/이며, 모델은 그 안의 models 폴더에 둡니다.
+- Advanced의 실험 기능에서 켠 뒤 제공업체를 고르고 프롬프트를 작성합니다. 전용 단축키가 있습니다. 로컬 AI를 쓰려면 LM Studio처럼 OpenAI 호환 서버를 연결합니다. 클라우드 제공업체에는 받아쓴 내용이 전송됩니다.
+- Handy가 받아쓴 내용 대신 이전 클립보드 내용을 붙여 넣으면 어떻게 합니까?
+- [README](https://github.com/cjpais/Handy#readme)는 macOS와 Windows에서 Debug 패널(Cmd 또는 Ctrl+Shift+D)의 Reliable Paste(Beta)를 써 보거나 Paste Delay (After)를 늘리라고 안내합니다. 먼저 기록에서 받아쓴 내용 자체가 맞는지 확인합니다.
+- [Handy 웹사이트](https://handy.computer) — 설명과 다운로드.
+- [Handy About 페이지](https://handy.computer/about) — 프로젝트 목표와 동작 방식.
+- [Handy 문서](https://handy.computer/docs) — 모델, 언어, 설정, FAQ.
+- [GitHub의 Handy](https://github.com/cjpais/Handy) — README, MIT 라이선스, 설치 안내, 알려진 문제.
+- [Handy 릴리스](https://github.com/cjpais/Handy/releases) — 버전 0.10.3, 릴리스 노트, 설치 파일.
+- [FluidVoice 리뷰](/ko/power-local-llm/fluidvoice-review) — 비교해 볼 만한 또 다른 무료 로컬 받아쓰기 앱.
+- [OpenWhispr 리뷰](/ko/power-local-llm/openwhispr-review) — 로컬과 클라우드 옵션을 갖춘 오픈소스 받아쓰기 앱.

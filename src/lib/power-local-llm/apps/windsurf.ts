@@ -21,22 +21,22 @@ export const app: ToolRecord = {
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['code'],
-  url: 'codeium.com/windsurf',
+  url: 'devin.ai/desktop',
   tagline: {
-    en: 'AI-first IDE with local model integration',
-    de: 'KI-first IDE mit Integration lokaler Modelle',
-    fr: 'IDE IA-first avec intégration de modèles locaux',
-    ja: 'ローカルモデル統合対応のAIファーストIDE',
-    zh: '支持本地模型集成的AI优先IDE',
-    es: 'IDE centrado en IA con integración de modelos locales',
-    pt: 'IDE com foco em IA e integração de modelos locais',
-    ar: 'IDE يركز على الذكاء الاصطناعي مع تكامل النماذج المحلية',
-    ko: '로컬 모델 통합을 갖춘 AI 우선 IDE',
+    en: 'Devin Desktop (formerly Windsurf): AI code editor with agents',
+    de: 'Devin Desktop (früher Windsurf): KI-Code-Editor mit Agenten',
+    fr: 'Devin Desktop (ex-Windsurf) : éditeur de code IA avec agents',
+    ja: 'Devin Desktop（旧Windsurf）：エージェント搭載のAIコードエディタ',
+    zh: 'Devin Desktop（原 Windsurf）：带智能体的 AI 代码编辑器',
+    es: 'Devin Desktop (antes Windsurf): editor de código IA con agentes',
+    pt: 'Devin Desktop (antigo Windsurf): editor de código IA com agentes',
+    ar: 'Devin Desktop (سابقاً Windsurf): محرر أكواد بوكلاء ذكاء اصطناعي',
+    ko: 'Devin Desktop(구 Windsurf): 에이전트 기반 AI 코드 에디터',
   },
   reviewSlug: 'windsurf-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { mcp: true, jetbrains: true, agentMode: true, autocomplete: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-12', // official changelog, read 2026-10-16
+  lastUpstreamUpdate: '2026-12-09', // official changelog (3.17.16), read 2026-12-12
   lastUpstreamUpdateSource: 'https://docs.devin.ai/desktop/changelog',
 }

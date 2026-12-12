@@ -5,7 +5,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: 'Run Your Smart Home on a Local LLM (2026 Guide)',
@@ -34,15 +34,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Can you run a smart home on a local LLM?',
         answer:
-          'Yes. Home Assistant integrates with Ollama so a locally hosted model acts as the conversation agent, turning plain-language requests into device actions. The model runs on your own hardware, so control and automations work with no cloud and no data leaving the house. A small model on a mini PC is enough for home control.',
+          'Yes. Home Assistant integrates with Ollama so a locally hosted model acts as the conversation agent, turning plain-language requests into device actions. The model runs on your own hardware, so with a locally downloaded model and local backends, control and automations work without a cloud AI service. A small model on a mini PC is enough for home control.',
         bullets: [
           'Home Assistant + Ollama = local model as conversation agent',
           'Natural-language control: "dim the kitchen and start the kettle"',
           'Context-aware automations beyond rigid if-this-then-that rules',
-          'Runs offline on your hardware — no cloud, no usage logging',
+          'Runs offline on your hardware — no cloud AI service needed',
           'A small function-calling model on a mini PC handles home control',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -67,10 +67,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant has a built-in Ollama integration; a local model becomes the conversation agent',
-          'Two routes exist: the built-in Ollama integration, or the community Home-LLM integration installed through HACS',
+          'Three routes exist: the built-in Ollama integration, the built-in llama.cpp integration (Home Assistant 2026.8+) for LM Studio, vLLM or llama.cpp servers, or the community Home-LLM integration installed through HACS',
           'You control devices in natural language instead of memorising exact command phrases',
           'The model can run context-aware automations that rigid rules cannot express',
-          'Everything runs on your hardware — no cloud, no usage data leaving the house',
+          'With local backends, the model runs on your hardware — your commands are not sent to a cloud AI service',
           'A small function-calling model on a mini PC is enough; a GPU or capable iGPU/NPU lowers latency',
           'Build order: Home Assistant first, then Ollama, then wire the conversation agent, then add local voice',
         ],
@@ -83,7 +83,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Conversation agent:** You say or type "make the living room cosy" and the model maps that intent to concrete device calls — dim lights, set a warm colour, lower the blinds.',
           '**Automation brain:** Instead of one trigger → one action, the model can weigh context: time of day, who is home, sensor states, and a natural-language goal.',
-          '**Local by design:** The model runs through Ollama on your own machine, so neither your commands nor your home state are sent to a third party.',
+          '**Local by design:** The model runs through Ollama on your own machine, so neither your commands nor your home state are sent to a third party. Ollama also offers [cloud models](https://docs.ollama.com/cloud), which run on Ollama\'s servers, so pick a model downloaded to your own machine.',
         ],
       },
       why2026: {
@@ -113,7 +113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM vs the Ollama Integration: Which Path to Pick',
         content:
-          '**Home Assistant offers two ways to run a local LLM: the built-in Ollama integration, or the community Home-LLM integration installed through HACS.** Pick Ollama for general-purpose models on a mini PC; pick Home-LLM for purpose-built small models on modest hardware or a built-in llama.cpp backend with no separate server.',
+          '**Home Assistant offers three ways to run a local LLM: the built-in Ollama integration, the built-in [llama.cpp integration](https://www.home-assistant.io/integrations/llama_cpp/) (added in 2026.8), or the community Home-LLM integration installed through HACS.** Pick Ollama for general-purpose models on a mini PC; pick llama.cpp if you already serve models with llama.cpp, LM Studio, vLLM or another OpenAI-compatible server; pick Home-LLM for purpose-built small models on modest hardware.',
         columns: ['Aspect', 'Ollama integration', 'Home-LLM'],
         rows: [
           { 'Aspect': 'Source', 'Ollama integration': 'Built into Home Assistant (2024.4+)', 'Home-LLM': 'Community HACS integration' },
@@ -124,8 +124,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Aspect': 'Best for', 'Ollama integration': 'General-purpose models on a mini PC', 'Home-LLM': 'Very small models on modest hardware' },
         ],
         items: [
-          '**Ollama integration limits:** Only models that support tools can control devices, Home Assistant recommends exposing fewer than 25 entities, and the default context window is 8k tokens, so larger homes need a bigger window and more RAM. Details: [Home Assistant Ollama docs](https://www.home-assistant.io/integrations/ollama/) and [connecting Ollama to Home Assistant](/smart-home/home-assistant-ollama-integration).',
+          '**Ollama integration limits:** Only models that support tools can control devices, Home Assistant advises exposing only the entities you want the assistant to use (smaller local models make more mistakes), the default model is qwen3:4b-instruct, and the default context window is 8k tokens, so larger homes need a bigger window and more RAM. Details: [Home Assistant Ollama docs](https://www.home-assistant.io/integrations/ollama/) and [connecting Ollama to Home Assistant](/smart-home/home-assistant-ollama-integration).',
           '**Keep Home-LLM local:** [Home-LLM](https://github.com/acon96/home-llm) can also point at cloud APIs (OpenAI- and Anthropic-style); its README warns that these send your data, including the state of exposed entities, over the internet. Choose the llama.cpp, Ollama, or self-hosted server backend to stay offline.',
+          '**Switch on device control:** In the Ollama integration, a new conversation agent starts with no [AI tool sets](https://www.home-assistant.io/integrations/llm/), so select "Device control" in its AI tools option. The separate "Home Assistant" set can change the whole system without asking and is meant for administrators, so leave it off for everyday voice control.',
+          '**Community alternative:** The HACS integration [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm) also connects to OpenAI-compatible servers such as llama.cpp, LM Studio and vLLM. PromptQuorum has not tested it.',
           '**Choosing a model:** For picks and sizes, see [best local LLM models for smart home control](/smart-home/best-local-llm-models-smart-home) and [small language models for the smart home](/smart-home/local-small-language-models-smart-home).',
         ],
       },
@@ -157,6 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**One box is enough:** A mini PC can host Home Assistant plus a small model via Ollama. For picks, see [best mini PCs for Home Assistant + local AI](/smart-home/best-mini-pc-home-assistant-local-ai).',
           '**Latency scales with hardware:** Larger models and CPU-only inference respond more slowly; a GPU or modern iGPU/NPU shortens the gap to a snappy assistant. For VRAM and model-sizing depth, see [best hardware for a local smart home](/smart-home/best-hardware-for-local-smart-home).',
+          '**Simple commands can skip the model:** Assist has a setting, ["Prefer handling commands locally"](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/), that is on by default. The built-in Home Assistant agent then handles each command it understands right away, and the LLM gets the rest.',
           '**Pick the model for the job:** Home control rewards small, fast, function-calling models over the largest available — see [best local LLM models for smart home control](/smart-home/best-local-llm-models-smart-home).',
         ],
       },
@@ -187,7 +190,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Can a local LLM smart home run on a Raspberry Pi?', a: 'A Raspberry Pi runs Home Assistant well, but LLM inference on a Pi is limited to very small models and is slow. For a responsive local-LLM assistant, a mini PC with a capable iGPU/NPU or a discrete GPU is the better choice.' },
           { q: 'What is Home-LLM for Home Assistant?', a: 'Home-LLM is a community-built custom integration (listed as "Local LLM Integration") installed through HACS that lets a local model understand commands and control devices, with voice, chat, and AI Task support. It supports a built-in llama.cpp backend, Ollama, and OpenAI-compatible servers such as LM Studio or vLLM, and ships its own small models like Home-Llama-3.2-3B and Home-FunctionGemma-270m. It requires Home Assistant 2026.5.0 or newer.' },
           { q: 'Which is the best LLM for Home Assistant?', a: 'There is no single best model; it depends on your hardware. With the Ollama integration, choose a small tool-capable model, typically 3B to 8B. On very modest hardware such as a Raspberry Pi, the Home-LLM project offers Home-Llama-3.2-3B and the lighter Home-FunctionGemma-270m. See the best local LLM models for smart home guide for current options.' },
-          { q: 'Can Home Assistant use a local LLM without Ollama?', a: 'Yes. The Home-LLM integration can run models directly through its built-in llama.cpp backend, or connect to any OpenAI-compatible server such as LM Studio or vLLM. The official Ollama integration is the simplest route if you already run an Ollama server.' },
+          { q: 'Can Home Assistant use a local LLM without Ollama?', a: 'Yes. Since Home Assistant 2026.8 the built-in llama.cpp integration connects to llama.cpp, LM Studio, vLLM and other servers with an OpenAI-compatible chat completions API. Home-LLM is another option and can run models directly through its built-in llama.cpp backend. The Ollama integration remains the simplest route if you already run an Ollama server.' },
+          { q: 'Can I use LM Studio with Home Assistant?', a: 'Yes. Add the built-in llama.cpp integration (Home Assistant 2026.8 or newer), start the server in LM Studio, and enter its URL, typically http://localhost:1234/v1. If Home Assistant runs on another device, turn on "Serve on Local Network" in LM Studio and use that computer\'s IP address. PromptQuorum has not tested this setup.' },
         ],
       },
       relatedReading: {
@@ -214,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: 'Local LLM' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: 'Home automation' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -231,7 +235,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Can a local LLM smart home run on a Raspberry Pi?', acceptedAnswer: { '@type': 'Answer', text: 'A Pi runs Home Assistant well, but LLM inference on a Pi is limited to very small, slow models. A mini PC with a capable iGPU/NPU or discrete GPU is better for a responsive assistant.' } },
         { '@type': 'Question', name: 'What is Home-LLM for Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLM is a community HACS integration that lets a local model control Home Assistant devices, with a built-in llama.cpp backend, Ollama and OpenAI-compatible server support, and its own small models.' } },
         { '@type': 'Question', name: 'Which is the best LLM for Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'No single best model exists: use a tool-capable 3B to 8B model with the Ollama integration, or Home-Llama-3.2-3B / Home-FunctionGemma-270m via Home-LLM on modest hardware.' } },
-        { '@type': 'Question', name: 'Can Home Assistant use a local LLM without Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Home-LLM runs models through built-in llama.cpp or connects to OpenAI-compatible servers such as LM Studio or vLLM, no Ollama required.' } },
+        { '@type': 'Question', name: 'Can Home Assistant use a local LLM without Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Since Home Assistant 2026.8 the built-in llama.cpp integration connects to llama.cpp, LM Studio, vLLM and other servers with an OpenAI-compatible chat completions API. Home-LLM is another option and can run models directly through its built-in llama.cpp backend. The Ollama integration remains the simplest route if you already run an Ollama server.' } },
+        { '@type': 'Question', name: 'Can I use LM Studio with Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Add the built-in llama.cpp integration (Home Assistant 2026.8 or newer), start the server in LM Studio, and enter its URL, typically http://localhost:1234/v1. If Home Assistant runs on another device, turn on "Serve on Local Network" in LM Studio and use that computer\'s IP address. PromptQuorum has not tested this setup.' } },
       ],
     },
   },
@@ -239,7 +244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: 'شغِّل منزلك الذكي بنموذج لغوي محلي (دليل ⁨2026⁩)',
@@ -268,15 +273,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يمكن تشغيل منزل ذكي بنموذج لغوي محلي؟',
         answer:
-          'نعم. يتكامل Home Assistant مع Ollama حتى يعمل النموذج المستضاف محليًا كعميل محادثة يحوِّل الطلبات باللغة الطبيعية إلى إجراءات على الأجهزة. يعمل النموذج على جهازك الخاص، لذا يعمل التحكم والأتمتة دون سحابة وبدون أي بيانات تغادر المنزل. يكفي نموذج صغير على جهاز كمبيوتر مصغر للتحكم في المنزل.',
+          'نعم. يتكامل Home Assistant مع Ollama حتى يعمل النموذج المستضاف محليًا كعميل محادثة يحوِّل الطلبات باللغة الطبيعية إلى إجراءات على الأجهزة. يعمل النموذج على جهازك الخاص، لذا، مع نموذج منزَّل محليًا وواجهات خلفية محلية، يعمل التحكم والأتمتة دون خدمة ذكاء اصطناعي سحابية. يكفي نموذج صغير على جهاز كمبيوتر مصغر للتحكم في المنزل.',
         bullets: [
           'Home Assistant + Ollama = نموذج محلي كعميل محادثة',
           'تحكم بلغة طبيعية: "اخفِّف إضاءة المطبخ وشغِّل غلاية الماء"',
           'أتمتة واعية بالسياق تتجاوز قواعد "إذا-ثم" الجامدة',
-          'يعمل دون اتصال بالإنترنت على جهازك — بدون سحابة، بدون تسجيل الاستخدام',
+          'يعمل دون اتصال بالإنترنت على جهازك — دون حاجة إلى خدمة ذكاء اصطناعي سحابية',
           'نموذج صغير يدعم استدعاء الوظائف على جهاز كمبيوتر مصغر يكفي للتحكم في المنزل',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -301,10 +306,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'يحتوي Home Assistant على تكامل مدمج مع Ollama؛ يصبح النموذج المحلي عميل المحادثة',
-          'هناك مساران: تكامل Ollama المدمج، أو تكامل Home-LLM المجتمعي المثبَّت عبر HACS',
+          'هناك ثلاثة مسارات: تكامل Ollama المدمج، أو تكامل llama.cpp المدمج (Home Assistant 2026.8 أو أحدث) لخوادم LM Studio أو vLLM أو llama.cpp، أو تكامل Home-LLM المجتمعي المثبَّت عبر HACS',
           'تتحكم في الأجهزة بلغة طبيعية بدلًا من حفظ عبارات أوامر دقيقة',
           'يمكن للنموذج تشغيل أتمتة واعية بالسياق لا تستطيع القواعد الجامدة التعبير عنها',
-          'كل شيء يعمل على جهازك — لا سحابة، ولا بيانات استخدام تغادر المنزل',
+          'مع الواجهات الخلفية المحلية يعمل النموذج على جهازك، ولا تُرسَل أوامرك إلى خدمة ذكاء اصطناعي سحابية',
           'يكفي نموذج صغير يدعم استدعاء الوظائف على جهاز كمبيوتر مصغر؛ GPU أو iGPU/NPU قادر يخفض الكمون',
           'ترتيب البناء: Home Assistant أولًا، ثم Ollama، ثم ربط عميل المحادثة، ثم إضافة الصوت المحلي',
         ],
@@ -317,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**عميل المحادثة:** تقول أو تكتب "اجعل غرفة المعيشة مريحة" فيربط النموذج تلك النية باستدعاءات أجهزة محددة — خفِّف الأضواء، واضبط لونًا دافئًا، واخفِض الستائر.',
           '**عقل الأتمتة:** بدلًا من مشغِّل واحد → إجراء واحد، يمكن للنموذج الموازنة بين السياق: وقت اليوم، ومن في المنزل، وحالات الاستشعار، وهدف باللغة الطبيعية.',
-          '**محلي بالتصميم:** يعمل النموذج عبر Ollama على جهازك الخاص، لذا لا تُرسَل أوامرك ولا حالة منزلك إلى جهة خارجية.',
+          '**محلي بالتصميم:** يعمل النموذج عبر Ollama على جهازك الخاص، لذا لا تُرسَل أوامرك ولا حالة منزلك إلى جهة خارجية. يوفّر Ollama أيضًا [نماذج سحابية](https://docs.ollama.com/cloud) تعمل على خوادمه، لذا اختر نموذجًا منزَّلًا على جهازك.',
         ],
       },
       why2026: {
@@ -347,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM مقابل تكامل Ollama: أي مسار تختار',
         content:
-          '**يقدّم Home Assistant طريقتين لتشغيل نموذج لغوي محلي: تكامل Ollama المدمج، أو تكامل Home-LLM المجتمعي المثبَّت عبر HACS.** اختر Ollama للنماذج العامة على كمبيوتر مصغر؛ واختر Home-LLM للنماذج الصغيرة المصمَّمة لهذا الغرض على أجهزة متواضعة، أو لواجهة llama.cpp مدمجة دون خادم منفصل.',
+          '**يقدّم Home Assistant ثلاث طرق لتشغيل نموذج لغوي محلي: تكامل Ollama المدمج، أو [تكامل llama.cpp](https://www.home-assistant.io/integrations/llama_cpp/) المدمج (أُضيف في 2026.8)، أو تكامل Home-LLM المجتمعي المثبَّت عبر HACS.** اختر Ollama للنماذج العامة على كمبيوتر مصغر؛ واختر llama.cpp إذا كنت تقدّم النماذج بالفعل عبر llama.cpp أو LM Studio أو vLLM أو خادم آخر متوافق مع OpenAI؛ واختر Home-LLM للنماذج الصغيرة المصمَّمة لهذا الغرض على أجهزة متواضعة.',
         columns: ['الجانب', 'تكامل Ollama', 'Home-LLM'],
         rows: [
           { 'الجانب': 'المصدر', 'تكامل Ollama': 'مدمج في Home Assistant (من 2024.4)', 'Home-LLM': 'تكامل مجتمعي عبر HACS' },
@@ -358,8 +363,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الجانب': 'الأنسب لـ', 'تكامل Ollama': 'نماذج عامة على كمبيوتر مصغر', 'Home-LLM': 'نماذج صغيرة جدًا على أجهزة متواضعة' },
         ],
         items: [
-          '**قيود تكامل Ollama:** لا يستطيع التحكم في الأجهزة إلا النماذج التي تدعم الأدوات، ويوصي Home Assistant بكشف أقل من 25 كيانًا، والنافذة السياقية الافتراضية 8k رمز، لذا تحتاج المنازل الأكبر إلى نافذة أكبر وذاكرة RAM أكثر. التفاصيل: [وثائق Ollama في Home Assistant](https://www.home-assistant.io/integrations/ollama/) و[ربط Ollama بـ Home Assistant](/ar/smart-home/home-assistant-ollama-integration).',
+          '**قيود تكامل Ollama:** لا يستطيع التحكم في الأجهزة إلا النماذج التي تدعم الأدوات، وينصح Home Assistant بكشف الكيانات التي تريد أن يستخدمها المساعد فقط (النماذج المحلية الصغيرة أكثر عرضة للخطأ)، والنموذج الافتراضي هو qwen3:4b-instruct، والنافذة السياقية الافتراضية 8k رمز، لذا تحتاج المنازل الأكبر إلى نافذة أكبر وذاكرة RAM أكثر. التفاصيل: [وثائق Ollama في Home Assistant](https://www.home-assistant.io/integrations/ollama/) و[ربط Ollama بـ Home Assistant](/ar/smart-home/home-assistant-ollama-integration).',
           '**أبقِ Home-LLM محليًا:** يمكن لـ [Home-LLM](https://github.com/acon96/home-llm) أيضًا الاتصال بواجهات سحابية (بنمط OpenAI وAnthropic)؛ ويحذّر ملف README من أنها ترسل بياناتك، بما فيها حالة الكيانات المكشوفة، عبر الإنترنت. اختر واجهة llama.cpp أو Ollama أو خادمًا مستضافًا ذاتيًا لتبقى دون اتصال.',
+          '**فعِّل التحكم في الأجهزة:** في تكامل Ollama يبدأ وكيل المحادثة الجديد دون أي [مجموعة أدوات ذكاء اصطناعي](https://www.home-assistant.io/integrations/llm/)، لذا اختر «Device control» في خيار أدوات الذكاء الاصطناعي. أما مجموعة «Home Assistant» المنفصلة فيمكنها تغيير النظام كله دون أن تسألك، وهي مخصصة للمسؤولين، فاتركها معطَّلة في التحكم الصوتي اليومي.',
+          '**بديل مجتمعي:** يتصل تكامل [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm) المثبَّت عبر HACS أيضًا بخوادم متوافقة مع OpenAI مثل llama.cpp وLM Studio وvLLM. لم تختبره PromptQuorum.',
           '**اختيار النموذج:** للترشيحات والأحجام راجع [أفضل نماذج LLM المحلية للتحكم في المنزل الذكي](/ar/smart-home/best-local-llm-models-smart-home) و[النماذج اللغوية الصغيرة للمنزل الذكي](/ar/smart-home/local-small-language-models-smart-home).',
         ],
       },
@@ -391,6 +398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**جهاز واحد يكفي:** يمكن لجهاز كمبيوتر مصغر استضافة Home Assistant مع نموذج صغير عبر Ollama. للتوصيات، راجع [أفضل أجهزة الكمبيوتر المصغرة لـ Home Assistant + الذكاء الاصطناعي المحلي](/ar/smart-home/best-mini-pc-home-assistant-local-ai).',
           '**الكمون يتناسب مع الأجهزة:** النماذج الأكبر والاستنتاج بالمعالج المركزي فقط يستجيبان بشكل أبطأ؛ GPU أو iGPU/NPU حديث يقلل الفجوة نحو مساعد أسرع استجابة. لتفاصيل VRAM وتحجيم النموذج، راجع [أفضل الأجهزة للمنزل الذكي المحلي](/ar/smart-home/best-hardware-for-local-smart-home).',
+          '**يمكن للأوامر البسيطة أن تتجاوز النموذج:** في Assist إعداد [«Prefer handling commands locally»](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (تفضيل معالجة الأوامر محليًا) وهو مفعَّل افتراضيًا. ينفّذ وكيل Home Assistant المدمج فورًا الأوامر التي يفهمها، ويتولى النموذج اللغوي الباقي.',
           '**اختر النموذج للمهمة:** يكافئ التحكم في المنزل النماذج الصغيرة السريعة التي تدعم استدعاء الوظائف على حساب الأكبر المتاح — راجع [أفضل النماذج اللغوية المحلية للتحكم في المنزل الذكي](/ar/smart-home/best-local-llm-models-smart-home).',
         ],
       },
@@ -421,7 +429,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يمكن للمنزل الذكي بنموذج لغوي محلي أن يعمل على Raspberry Pi؟', a: 'يعمل Raspberry Pi مع Home Assistant بشكل جيد، لكن استنتاج النموذج اللغوي على Pi مقيّد بنماذج صغيرة جدًا وبطيء. جهاز كمبيوتر مصغر مزود بـ iGPU/NPU قادرة أو GPU منفصلة هو الاختيار الأفضل لمساعد محلي استجابته سريعة.' },
           { q: 'ما هو Home-LLM لـ Home Assistant؟', a: 'Home-LLM تكامل مخصص من تطوير المجتمع (يظهر باسم "Local LLM Integration") يُثبَّت عبر HACS ويتيح لنموذج محلي فهم الأوامر والتحكم في الأجهزة، مع دعم الصوت والدردشة ومهام الذكاء الاصطناعي. يدعم واجهة llama.cpp مدمجة وOllama وخوادم متوافقة مع OpenAI مثل LM Studio وvLLM، ويقدّم نماذج صغيرة خاصة به مثل Home-Llama-3.2-3B وHome-FunctionGemma-270m. يتطلب Home Assistant 2026.5.0 أو أحدث.' },
           { q: 'ما أفضل نموذج لغوي لـ Home Assistant؟', a: 'لا يوجد نموذج واحد هو الأفضل؛ فالأمر يعتمد على جهازك. مع تكامل Ollama اختر نموذجًا صغيرًا يدعم الأدوات، عادةً بين 3B و8B. وعلى الأجهزة المتواضعة جدًا مثل Raspberry Pi يوفّر مشروع Home-LLM النموذجين Home-Llama-3.2-3B والأخف Home-FunctionGemma-270m. راجع دليل أفضل نماذج LLM المحلية للمنزل الذكي لمعرفة الخيارات الحالية.' },
-          { q: 'هل يستطيع Home Assistant استخدام نموذج لغوي محلي دون Ollama؟', a: 'نعم. يستطيع تكامل Home-LLM تشغيل النماذج مباشرةً عبر واجهة llama.cpp المدمجة، أو الاتصال بأي خادم متوافق مع OpenAI مثل LM Studio أو vLLM. وتكامل Ollama الرسمي هو أبسط مسار إن كنت تشغّل خادم Ollama بالفعل.' },
+          { q: 'هل يستطيع Home Assistant استخدام نموذج لغوي محلي دون Ollama؟', a: 'نعم. منذ Home Assistant 2026.8 يتصل تكامل llama.cpp المدمج بـ llama.cpp وLM Studio وvLLM وخوادم أخرى توفّر واجهة chat completions متوافقة مع OpenAI. وHome-LLM خيار آخر يمكنه تشغيل النماذج مباشرةً عبر واجهة llama.cpp المدمجة فيه. ويبقى تكامل Ollama أبسط مسار إن كنت تشغّل خادم Ollama بالفعل.' },
+          { q: 'هل يمكنني استخدام LM Studio مع Home Assistant؟', a: 'نعم. أضف تكامل llama.cpp المدمج (Home Assistant 2026.8 أو أحدث)، وشغّل الخادم في LM Studio، وأدخل عنوانه، وهو عادةً http://localhost:1234/v1 . إذا كان Home Assistant على جهاز آخر، ففعّل «Serve on Local Network» في LM Studio واستخدم عنوان IP لذلك الحاسوب. لم تختبر PromptQuorum هذا الإعداد.' },
         ],
       },
       relatedReading: {
@@ -448,7 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: 'نموذج لغوي محلي' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: 'أتمتة المنزل' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -465,7 +474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'هل يمكن للمنزل الذكي بنموذج لغوي محلي أن يعمل على Raspberry Pi؟', acceptedAnswer: { '@type': 'Answer', text: 'Pi يعمل مع Home Assistant بشكل جيد، لكن استنتاج النموذج اللغوي على Pi مقيّد بنماذج صغيرة جدًا وبطيء. جهاز كمبيوتر مصغر مزود بـ iGPU/NPU قادرة أو GPU منفصلة أفضل.' } },
         { '@type': 'Question', name: 'ما هو Home-LLM لـ Home Assistant؟', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLM تكامل مجتمعي عبر HACS يتيح لنموذج محلي التحكم في أجهزة Home Assistant، مع llama.cpp مدمج ودعم Ollama وخوادم OpenAI المتوافقة ونماذج صغيرة خاصة به.' } },
         { '@type': 'Question', name: 'ما أفضل نموذج لغوي لـ Home Assistant؟', acceptedAnswer: { '@type': 'Answer', text: 'لا يوجد نموذج واحد هو الأفضل: نموذج 3B–8B يدعم الأدوات مع Ollama، أو Home-Llama-3.2-3B / Home-FunctionGemma-270m عبر Home-LLM على الأجهزة المتواضعة.' } },
-        { '@type': 'Question', name: 'هل يستطيع Home Assistant استخدام نموذج لغوي محلي دون Ollama؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. يشغّل Home-LLM النماذج عبر llama.cpp المدمج أو يتصل بخوادم متوافقة مع OpenAI مثل LM Studio وvLLM، دون الحاجة إلى Ollama.' } },
+        { '@type': 'Question', name: 'هل يستطيع Home Assistant استخدام نموذج لغوي محلي دون Ollama؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. منذ Home Assistant 2026.8 يتصل تكامل llama.cpp المدمج بـ llama.cpp وLM Studio وvLLM وخوادم أخرى توفّر واجهة chat completions متوافقة مع OpenAI. وHome-LLM خيار آخر يمكنه تشغيل النماذج مباشرةً عبر واجهة llama.cpp المدمجة فيه. ويبقى تكامل Ollama أبسط مسار إن كنت تشغّل خادم Ollama بالفعل.' } },
+        { '@type': 'Question', name: 'هل يمكنني استخدام LM Studio مع Home Assistant؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. أضف تكامل llama.cpp المدمج (Home Assistant 2026.8 أو أحدث)، وشغّل الخادم في LM Studio، وأدخل عنوانه، وهو عادةً http://localhost:1234/v1 . إذا كان Home Assistant على جهاز آخر، ففعّل «Serve on Local Network» في LM Studio واستخدم عنوان IP لذلك الحاسوب. لم تختبر PromptQuorum هذا الإعداد.' } },
       ],
     },
   },
@@ -473,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: 'Ihr Smart Home mit einem lokalen LLM betreiben (Leitfaden 2026)',
@@ -502,15 +512,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Kann man ein Smart Home mit einem lokalen LLM betreiben?',
         answer:
-          'Ja. Home Assistant lässt sich mit Ollama verbinden, sodass ein lokal gehostetes Modell als Konversations-Agent dient und natürlichsprachliche Anfragen in Geräteaktionen übersetzt. Das Modell läuft auf eigener Hardware, sodass Steuerung und Automatisierungen ohne Cloud funktionieren und keine Daten das Haus verlassen. Ein kleines Modell auf einem Mini-PC reicht für die Heimsteuerung.',
+          'Ja. Home Assistant lässt sich mit Ollama verbinden, sodass ein lokal gehostetes Modell als Konversations-Agent dient und natürlichsprachliche Anfragen in Geräteaktionen übersetzt. Das Modell läuft auf eigener Hardware, sodass mit einem lokal heruntergeladenen Modell und lokalen Backends Steuerung und Automatisierungen ohne Cloud-KI-Dienst funktionieren. Ein kleines Modell auf einem Mini-PC reicht für die Heimsteuerung.',
         bullets: [
           'Home Assistant + Ollama = lokales Modell als Konversations-Agent',
           'Natürlichsprachliche Steuerung: „Dimme die Küche und starte den Wasserkocher"',
           'Kontextbewusste Automatisierungen jenseits starrer Wenn-Dann-Regeln',
-          'Läuft offline auf eigener Hardware – keine Cloud, keine Protokollierung',
+          'Läuft offline auf eigener Hardware – kein Cloud-KI-Dienst nötig',
           'Ein kleines Function-Calling-Modell auf einem Mini-PC bewältigt die Heimsteuerung',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -535,10 +545,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant hat eine integrierte Ollama-Anbindung; ein lokales Modell wird zum Konversations-Agent',
-          'Es gibt zwei Wege: die integrierte Ollama-Integration oder die Community-Integration Home-LLM über HACS',
+          'Es gibt drei Wege: die integrierte Ollama-Integration, die integrierte llama.cpp-Integration (ab Home Assistant 2026.8) für LM Studio, vLLM oder llama.cpp-Server, oder die Community-Integration Home-LLM über HACS',
           'Sie steuern Geräte in natürlicher Sprache, statt exakte Befehlsphrasen zu merken',
           'Das Modell kann kontextbewusste Automatisierungen ausführen, die starre Regeln nicht ausdrücken',
-          'Alles läuft auf eigener Hardware – keine Cloud, keine Nutzungsdaten, die das Haus verlassen',
+          'Mit lokalen Backends läuft das Modell auf eigener Hardware – Ihre Befehle werden an keinen Cloud-KI-Dienst gesendet',
           'Ein kleines Function-Calling-Modell auf einem Mini-PC genügt; eine GPU oder leistungsfähige iGPU/NPU senkt die Latenz',
           'Reihenfolge: erst Home Assistant, dann Ollama, dann den Konversations-Agent verbinden, dann lokale Sprache ergänzen',
         ],
@@ -551,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Konversations-Agent:** Sie sagen oder tippen „Mach das Wohnzimmer gemütlich", und das Modell ordnet diese Absicht konkreten Geräteaufrufen zu – Licht dimmen, warme Farbe einstellen, Rollos herunterfahren.',
           '**Automatisierungs-Gehirn:** Statt ein Auslöser → eine Aktion kann das Modell den Kontext abwägen: Tageszeit, wer zu Hause ist, Sensorzustände und ein natürlichsprachliches Ziel.',
-          '**Lokal von Grund auf:** Das Modell läuft über Ollama auf Ihrem eigenen Rechner, sodass weder Ihre Befehle noch Ihr Heimzustand an Dritte gesendet werden.',
+          '**Lokal von Grund auf:** Das Modell läuft über Ollama auf Ihrem eigenen Rechner, sodass weder Ihre Befehle noch Ihr Heimzustand an Dritte gesendet werden. Ollama bietet auch [Cloud-Modelle](https://docs.ollama.com/cloud), die auf den Servern von Ollama laufen; wählen Sie daher ein Modell, das auf Ihren eigenen Rechner heruntergeladen ist.',
         ],
       },
       why2026: {
@@ -581,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM oder Ollama-Integration: Welcher Weg passt',
         content:
-          '**Home Assistant bietet zwei Wege für ein lokales LLM: die integrierte Ollama-Integration oder die Community-Integration Home-LLM, die über HACS installiert wird.** Wähle Ollama für Allzweckmodelle auf einem Mini-PC; wähle Home-LLM für speziell trainierte kleine Modelle auf schwacher Hardware oder ein integriertes llama.cpp-Backend ohne separaten Server.',
+          '**Home Assistant bietet drei Wege für ein lokales LLM: die integrierte Ollama-Integration, die integrierte [llama.cpp-Integration](https://www.home-assistant.io/integrations/llama_cpp/) (neu in 2026.8) oder die Community-Integration Home-LLM, die über HACS installiert wird.** Wählen Sie Ollama für Allzweckmodelle auf einem Mini-PC, llama.cpp, wenn Sie Modelle bereits mit llama.cpp, LM Studio, vLLM oder einem anderen OpenAI-kompatiblen Server bereitstellen, und Home-LLM für speziell trainierte kleine Modelle auf schwacher Hardware.',
         columns: ['Aspekt', 'Ollama-Integration', 'Home-LLM'],
         rows: [
           { 'Aspekt': 'Quelle', 'Ollama-Integration': 'In Home Assistant integriert (ab 2024.4)', 'Home-LLM': 'Community-Integration über HACS' },
@@ -592,8 +602,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Aspekt': 'Am besten für', 'Ollama-Integration': 'Allzweckmodelle auf einem Mini-PC', 'Home-LLM': 'Sehr kleine Modelle auf schwacher Hardware' },
         ],
         items: [
-          '**Grenzen der Ollama-Integration:** Nur Modelle mit Tool-Support können Geräte steuern, Home Assistant empfiehlt weniger als 25 freigegebene Entitäten, und das Standard-Kontextfenster beträgt 8k Token – größere Haushalte brauchen ein größeres Fenster und mehr RAM. Details: [Home-Assistant-Dokumentation zu Ollama](https://www.home-assistant.io/integrations/ollama/) und [Ollama mit Home Assistant verbinden](/de/smart-home/home-assistant-ollama-integration).',
+          '**Grenzen der Ollama-Integration:** Nur Modelle mit Tool-Support können Geräte steuern, Home Assistant rät, nur die Entitäten freizugeben, die der Assistent nutzen soll (kleinere lokale Modelle machen mehr Fehler), das Standardmodell ist qwen3:4b-instruct, und das Standard-Kontextfenster beträgt 8k Token – größere Haushalte brauchen ein größeres Fenster und mehr RAM. Details: [Home-Assistant-Dokumentation zu Ollama](https://www.home-assistant.io/integrations/ollama/) und [Ollama mit Home Assistant verbinden](/de/smart-home/home-assistant-ollama-integration).',
           '**Home-LLM lokal halten:** [Home-LLM](https://github.com/acon96/home-llm) kann auch Cloud-APIs (im Stil von OpenAI und Anthropic) ansprechen; laut README senden diese deine Daten, einschließlich des Zustands freigegebener Entitäten, über das Internet. Wähle das llama.cpp-, Ollama- oder selbst gehostete Server-Backend, um offline zu bleiben.',
+          '**Gerätesteuerung einschalten:** In der Ollama-Integration startet ein neuer Konversationsagent ohne [KI-Werkzeugsätze](https://www.home-assistant.io/integrations/llm/); wählen Sie daher in der Option für KI-Werkzeuge „Device control“. Der separate Satz „Home Assistant“ kann ohne Rückfrage das gesamte System ändern und ist für Administratoren gedacht – lassen Sie ihn für die alltägliche Sprachsteuerung ausgeschaltet.',
+          '**Community-Alternative:** Die HACS-Integration [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm) verbindet sich ebenfalls mit OpenAI-kompatiblen Servern wie llama.cpp, LM Studio und vLLM. PromptQuorum hat sie nicht getestet.',
           '**Modellwahl:** Empfehlungen und Größen findest du unter [beste lokale LLM-Modelle für die Smart-Home-Steuerung](/de/smart-home/best-local-llm-models-smart-home) und [kleine Sprachmodelle fürs Smart Home](/de/smart-home/local-small-language-models-smart-home).',
         ],
       },
@@ -625,6 +637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Eine Box genügt:** Ein Mini-PC kann Home Assistant plus ein kleines Modell über Ollama hosten. Empfehlungen siehe [beste Mini-PCs für Home Assistant + lokale KI](/de/smart-home/best-mini-pc-home-assistant-local-ai).',
           '**Latenz skaliert mit der Hardware:** Größere Modelle und reine CPU-Inferenz antworten langsamer; eine GPU oder moderne iGPU/NPU verkürzt den Abstand zu einem flotten Assistenten. Zu VRAM und Modellgröße siehe [beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home).',
+          '**Einfache Befehle können am Modell vorbeigehen:** Assist hat die Einstellung [„Prefer handling commands locally“](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (Befehle bevorzugt lokal verarbeiten), die standardmäßig aktiv ist. Der integrierte Home-Assistant-Agent führt dann jeden verstandenen Befehl sofort aus, den Rest erhält das LLM.',
           '**Wählen Sie das Modell für die Aufgabe:** Heimsteuerung belohnt kleine, schnelle Function-Calling-Modelle gegenüber dem größten verfügbaren – siehe [beste lokale LLM-Modelle für die Smart-Home-Steuerung](/de/smart-home/best-local-llm-models-smart-home).',
         ],
       },
@@ -655,7 +668,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Kann ein lokales LLM-Smart-Home auf einem Raspberry Pi laufen?', a: 'Ein Raspberry Pi betreibt Home Assistant gut, aber LLM-Inferenz auf einem Pi ist auf sehr kleine Modelle beschränkt und langsam. Für einen reaktionsschnellen lokalen LLM-Assistenten ist ein Mini-PC mit leistungsfähiger iGPU/NPU oder einer dedizierten GPU die bessere Wahl.' },
           { q: 'Was ist Home-LLM für Home Assistant?', a: 'Home-LLM ist eine von der Community entwickelte Custom-Integration (gelistet als „Local LLM Integration“), die über HACS installiert wird und es einem lokalen Modell erlaubt, Befehle zu verstehen und Geräte zu steuern – mit Unterstützung für Sprache, Chat und AI-Tasks. Sie unterstützt ein integriertes llama.cpp-Backend, Ollama und OpenAI-kompatible Server wie LM Studio oder vLLM und bringt eigene kleine Modelle wie Home-Llama-3.2-3B und Home-FunctionGemma-270m mit. Voraussetzung ist Home Assistant 2026.5.0 oder neuer.' },
           { q: 'Welches ist das beste LLM für Home Assistant?', a: 'Es gibt kein einzelnes bestes Modell; es hängt von deiner Hardware ab. Mit der Ollama-Integration wählst du ein kleines Modell mit Tool-Support, typischerweise 3B bis 8B. Auf sehr schwacher Hardware wie einem Raspberry Pi bietet das Home-LLM-Projekt Home-Llama-3.2-3B und das leichtere Home-FunctionGemma-270m. Aktuelle Optionen findest du im Leitfaden zu den besten lokalen LLM-Modellen fürs Smart Home.' },
-          { q: 'Kann Home Assistant ein lokales LLM ohne Ollama nutzen?', a: 'Ja. Die Home-LLM-Integration kann Modelle direkt über ihr integriertes llama.cpp-Backend ausführen oder sich mit jedem OpenAI-kompatiblen Server wie LM Studio oder vLLM verbinden. Die offizielle Ollama-Integration ist der einfachste Weg, wenn du bereits einen Ollama-Server betreibst.' },
+          { q: 'Kann Home Assistant ein lokales LLM ohne Ollama nutzen?', a: 'Ja. Seit Home Assistant 2026.8 verbindet die integrierte llama.cpp-Integration Home Assistant mit llama.cpp, LM Studio, vLLM und anderen Servern mit OpenAI-kompatibler Chat-Completions-API. Home-LLM ist eine weitere Option und kann Modelle direkt über sein integriertes llama.cpp-Backend ausführen. Die Ollama-Integration bleibt der einfachste Weg, wenn Sie bereits einen Ollama-Server betreiben.' },
+          { q: 'Kann ich LM Studio mit Home Assistant nutzen?', a: 'Ja. Fügen Sie die integrierte llama.cpp-Integration hinzu (Home Assistant 2026.8 oder neuer), starten Sie den Server in LM Studio und geben Sie dessen URL ein, typischerweise http://localhost:1234/v1. Läuft Home Assistant auf einem anderen Gerät, aktivieren Sie in LM Studio „Serve on Local Network“ und verwenden die IP-Adresse dieses Rechners. PromptQuorum hat diese Konfiguration nicht getestet.' },
         ],
       },
       relatedReading: {
@@ -682,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: 'Lokales LLM' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: 'Heimautomatisierung' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -699,7 +713,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Kann ein lokales LLM-Smart-Home auf einem Raspberry Pi laufen?', acceptedAnswer: { '@type': 'Answer', text: 'Ein Pi betreibt Home Assistant gut, aber LLM-Inferenz auf einem Pi ist auf sehr kleine, langsame Modelle beschränkt. Ein Mini-PC mit leistungsfähiger iGPU/NPU oder dedizierter GPU ist besser.' } },
         { '@type': 'Question', name: 'Was ist Home-LLM für Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLM ist eine Community-Integration über HACS, mit der ein lokales Modell Home-Assistant-Geräte steuert – mit integriertem llama.cpp-Backend, Ollama- und OpenAI-kompatibler Server-Unterstützung und eigenen kleinen Modellen.' } },
         { '@type': 'Question', name: 'Welches ist das beste LLM für Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Es gibt kein einzelnes bestes Modell: Mit der Ollama-Integration ein 3B- bis 8B-Modell mit Tool-Support, auf schwacher Hardware Home-Llama-3.2-3B oder Home-FunctionGemma-270m über Home-LLM.' } },
-        { '@type': 'Question', name: 'Kann Home Assistant ein lokales LLM ohne Ollama nutzen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Home-LLM führt Modelle über integriertes llama.cpp aus oder verbindet sich mit OpenAI-kompatiblen Servern wie LM Studio oder vLLM – Ollama ist nicht nötig.' } },
+        { '@type': 'Question', name: 'Kann Home Assistant ein lokales LLM ohne Ollama nutzen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Seit Home Assistant 2026.8 verbindet die integrierte llama.cpp-Integration Home Assistant mit llama.cpp, LM Studio, vLLM und anderen Servern mit OpenAI-kompatibler Chat-Completions-API. Home-LLM ist eine weitere Option und kann Modelle direkt über sein integriertes llama.cpp-Backend ausführen. Die Ollama-Integration bleibt der einfachste Weg, wenn Sie bereits einen Ollama-Server betreiben.' } },
+        { '@type': 'Question', name: 'Kann ich LM Studio mit Home Assistant nutzen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Fügen Sie die integrierte llama.cpp-Integration hinzu (Home Assistant 2026.8 oder neuer), starten Sie den Server in LM Studio und geben Sie dessen URL ein, typischerweise http://localhost:1234/v1. Läuft Home Assistant auf einem anderen Gerät, aktivieren Sie in LM Studio „Serve on Local Network“ und verwenden die IP-Adresse dieses Rechners. PromptQuorum hat diese Konfiguration nicht getestet.' } },
       ],
     },
   },
@@ -707,7 +722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: 'Ejecuta Tu Smart Home con un LLM Local (Guía 2026)',
@@ -736,15 +751,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Se puede ejecutar un smart home con un LLM local?',
         answer:
-          'Sí. Home Assistant se integra con Ollama para que un modelo alojado localmente actúe como agente de conversación, convirtiendo peticiones en lenguaje natural en acciones de dispositivos. El modelo corre en tu propio hardware, así que el control y las automatizaciones funcionan sin nube y sin que los datos salgan de casa. Un modelo pequeño en un mini PC basta para el control del hogar.',
+          'Sí. Home Assistant se integra con Ollama para que un modelo alojado localmente actúe como agente de conversación, convirtiendo peticiones en lenguaje natural en acciones de dispositivos. El modelo corre en tu propio hardware, así que, con un modelo descargado y backends locales, el control y las automatizaciones funcionan sin un servicio de IA en la nube. Un modelo pequeño en un mini PC basta para el control del hogar.',
         bullets: [
           'Home Assistant + Ollama = modelo local como agente de conversación',
           'Control en lenguaje natural: "atenúa la cocina y enciende el hervidor"',
           'Automatizaciones contextuales más allá de reglas rígidas si-esto-entonces',
-          'Corre sin conexión en tu hardware: sin nube, sin registro de uso',
+          'Corre sin conexión en tu hardware: sin necesidad de un servicio de IA en la nube',
           'Un modelo pequeño con function-calling en un mini PC maneja el control del hogar',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -769,10 +784,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant tiene una integración con Ollama incorporada; un modelo local se convierte en el agente de conversación',
-          'Hay dos vías: la integración Ollama integrada o la integración comunitaria Home-LLM instalada con HACS',
+          'Hay tres vías: la integración Ollama incorporada, la integración llama.cpp incorporada (Home Assistant 2026.8 o posterior) para servidores LM Studio, vLLM o llama.cpp, o la integración comunitaria Home-LLM instalada con HACS',
           'Controlas dispositivos en lenguaje natural en lugar de memorizar frases exactas',
           'El modelo puede ejecutar automatizaciones contextuales que las reglas rígidas no expresan',
-          'Todo corre en tu hardware: sin nube, sin datos de uso saliendo de casa',
+          'Con backends locales, el modelo corre en tu hardware: tus órdenes no se envían a un servicio de IA en la nube',
           'Un modelo pequeño con function-calling en un mini PC basta; una GPU o iGPU/NPU capaz reduce la latencia',
           'Orden de montaje: primero Home Assistant, luego Ollama, luego conectar el agente de conversación, luego añadir voz local',
         ],
@@ -785,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Agente de conversación:** dices o escribes "pon el salón acogedor" y el modelo asigna esa intención a llamadas concretas de dispositivos: atenuar luces, fijar un color cálido, bajar las persianas.',
           '**Cerebro de automatización:** en lugar de un disparador → una acción, el modelo puede sopesar el contexto: hora del día, quién está en casa, estados de sensores y un objetivo en lenguaje natural.',
-          '**Local por diseño:** el modelo corre vía Ollama en tu propia máquina, así que ni tus comandos ni el estado de tu hogar se envían a terceros.',
+          '**Local por diseño:** el modelo corre vía Ollama en tu propia máquina, así que ni tus comandos ni el estado de tu hogar se envían a terceros. Ollama también ofrece [modelos en la nube](https://docs.ollama.com/cloud), que se ejecutan en los servidores de Ollama, así que elige un modelo descargado en tu propia máquina.',
         ],
       },
       why2026: {
@@ -815,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM frente a la integración Ollama: qué vía elegir',
         content:
-          '**Home Assistant ofrece dos formas de ejecutar un LLM local: la integración Ollama integrada o la integración comunitaria Home-LLM, instalada mediante HACS.** Elige Ollama para modelos generales en un mini PC; elige Home-LLM para modelos pequeños diseñados a propósito en hardware modesto, o para un backend llama.cpp integrado sin servidor aparte.',
+          '**Home Assistant ofrece tres formas de ejecutar un LLM local: la integración Ollama incorporada, la [integración llama.cpp](https://www.home-assistant.io/integrations/llama_cpp/) incorporada (añadida en 2026.8) o la integración comunitaria Home-LLM, instalada mediante HACS.** Elige Ollama para modelos generales en un mini PC; llama.cpp si ya sirves modelos con llama.cpp, LM Studio, vLLM u otro servidor compatible con OpenAI; y Home-LLM para modelos pequeños diseñados a propósito en hardware modesto.',
         columns: ['Aspecto', 'Integración Ollama', 'Home-LLM'],
         rows: [
           { 'Aspecto': 'Origen', 'Integración Ollama': 'Integrada en Home Assistant (2024.4+)', 'Home-LLM': 'Integración comunitaria vía HACS' },
@@ -826,8 +841,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Aspecto': 'Ideal para', 'Integración Ollama': 'Modelos generales en un mini PC', 'Home-LLM': 'Modelos muy pequeños en hardware modesto' },
         ],
         items: [
-          '**Límites de la integración Ollama:** solo los modelos compatibles con herramientas pueden controlar dispositivos, Home Assistant recomienda exponer menos de 25 entidades y la ventana de contexto predeterminada es de 8k tokens; los hogares grandes necesitan una ventana mayor y más RAM. Detalles: [documentación de Home Assistant sobre Ollama](https://www.home-assistant.io/integrations/ollama/) y [conectar Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration).',
+          '**Límites de la integración Ollama:** solo los modelos compatibles con herramientas pueden controlar dispositivos, Home Assistant aconseja exponer solo las entidades que quieras que use el asistente (los modelos locales pequeños cometen más errores), el modelo predeterminado es qwen3:4b-instruct y la ventana de contexto predeterminada es de 8k tokens; los hogares grandes necesitan una ventana mayor y más RAM. Detalles: [documentación de Home Assistant sobre Ollama](https://www.home-assistant.io/integrations/ollama/) y [conectar Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration).',
           '**Mantén Home-LLM en local:** [Home-LLM](https://github.com/acon96/home-llm) también puede apuntar a API en la nube (estilo OpenAI y Anthropic); su README advierte de que estas envían tus datos, incluido el estado de las entidades expuestas, por Internet. Elige el backend llama.cpp, Ollama o un servidor autoalojado para seguir sin conexión.',
+          '**Activa el control de dispositivos:** en la integración Ollama, un agente de conversación nuevo empieza sin [conjuntos de herramientas de IA](https://www.home-assistant.io/integrations/llm/), así que selecciona «Device control» en su opción de herramientas de IA. El conjunto aparte «Home Assistant» puede cambiar todo el sistema sin preguntar y está pensado para administradores; déjalo desactivado para el control por voz diario.',
+          '**Alternativa comunitaria:** la integración de HACS [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm) también se conecta a servidores compatibles con OpenAI como llama.cpp, LM Studio y vLLM. PromptQuorum no la ha probado.',
           '**Elegir modelo:** para recomendaciones y tamaños, consulta [mejores modelos LLM locales para controlar la casa](/es/smart-home/best-local-llm-models-smart-home) y [modelos de lenguaje pequeños para el hogar inteligente](/es/smart-home/local-small-language-models-smart-home).',
         ],
       },
@@ -859,6 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Una sola máquina basta:** un mini PC puede alojar Home Assistant más un modelo pequeño vía Ollama. Para recomendaciones, consulta [mejores mini PC para Home Assistant + IA local](/es/smart-home/best-mini-pc-home-assistant-local-ai).',
           '**La latencia escala con el hardware:** los modelos más grandes y la inferencia solo en CPU responden más despacio; una GPU o iGPU/NPU moderna acorta la distancia hasta un asistente ágil. Para VRAM y tamaño de modelo, consulta [mejor hardware para un smart home local](/es/smart-home/best-hardware-for-local-smart-home).',
+          '**Las órdenes simples pueden saltarse el modelo:** Assist tiene el ajuste [«Prefer handling commands locally»](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (preferir gestionar las órdenes localmente), activado de forma predeterminada. El agente integrado de Home Assistant ejecuta al momento las órdenes que entiende y el LLM recibe el resto.',
           '**Elige el modelo según la tarea:** el control del hogar premia modelos pequeños, rápidos y con function-calling frente al más grande disponible: consulta [mejores modelos LLM locales para el control del smart home](/es/smart-home/best-local-llm-models-smart-home).',
         ],
       },
@@ -889,7 +907,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Puede correr un smart home con LLM local en una Raspberry Pi?', a: 'Una Raspberry Pi ejecuta bien Home Assistant, pero la inferencia de LLM en una Pi se limita a modelos muy pequeños y es lenta. Para un asistente con LLM local ágil, un mini PC con iGPU/NPU capaz o una GPU dedicada es la mejor opción.' },
           { q: '¿Qué es Home-LLM para Home Assistant?', a: 'Home-LLM es una integración personalizada creada por la comunidad (listada como «Local LLM Integration») que se instala con HACS y permite que un modelo local entienda comandos y controle dispositivos, con soporte de voz, chat y AI Tasks. Admite un backend llama.cpp integrado, Ollama y servidores compatibles con OpenAI como LM Studio o vLLM, e incluye sus propios modelos pequeños como Home-Llama-3.2-3B y Home-FunctionGemma-270m. Requiere Home Assistant 2026.5.0 o posterior.' },
           { q: '¿Cuál es el mejor LLM para Home Assistant?', a: 'No hay un único mejor modelo; depende de tu hardware. Con la integración Ollama, elige un modelo pequeño compatible con herramientas, normalmente de 3B a 8B. En hardware muy modesto, como una Raspberry Pi, el proyecto Home-LLM ofrece Home-Llama-3.2-3B y el más ligero Home-FunctionGemma-270m. Consulta la guía de mejores modelos LLM locales para el hogar inteligente para ver opciones actuales.' },
-          { q: '¿Puede Home Assistant usar un LLM local sin Ollama?', a: 'Sí. La integración Home-LLM puede ejecutar modelos directamente con su backend llama.cpp integrado o conectarse a cualquier servidor compatible con OpenAI, como LM Studio o vLLM. La integración oficial de Ollama es la vía más sencilla si ya tienes un servidor Ollama.' },
+          { q: '¿Puede Home Assistant usar un LLM local sin Ollama?', a: 'Sí. Desde Home Assistant 2026.8, la integración llama.cpp incorporada se conecta con llama.cpp, LM Studio, vLLM y otros servidores con una API de chat completions compatible con OpenAI. Home-LLM es otra opción y puede ejecutar modelos directamente con su backend llama.cpp integrado. La integración de Ollama sigue siendo la vía más sencilla si ya tienes un servidor Ollama.' },
+          { q: '¿Puedo usar LM Studio con Home Assistant?', a: 'Sí. Añade la integración llama.cpp incorporada (Home Assistant 2026.8 o posterior), inicia el servidor en LM Studio e introduce su URL, normalmente http://localhost:1234/v1. Si Home Assistant está en otro dispositivo, activa «Serve on Local Network» en LM Studio y usa la dirección IP de ese equipo. PromptQuorum no ha probado esta configuración.' },
         ],
       },
       relatedReading: {
@@ -916,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: 'LLM local' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: 'Automatización del hogar' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -933,7 +952,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '¿Puede correr un smart home con LLM local en una Raspberry Pi?', acceptedAnswer: { '@type': 'Answer', text: 'Una Pi ejecuta bien Home Assistant, pero la inferencia de LLM en una Pi se limita a modelos muy pequeños y lentos. Un mini PC con iGPU/NPU capaz o GPU dedicada es mejor.' } },
         { '@type': 'Question', name: '¿Qué es Home-LLM para Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLM es una integración comunitaria de HACS que permite a un modelo local controlar dispositivos de Home Assistant, con backend llama.cpp integrado, soporte para Ollama y servidores compatibles con OpenAI, y modelos pequeños propios.' } },
         { '@type': 'Question', name: '¿Cuál es el mejor LLM para Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'No hay un único mejor modelo: uno de 3B a 8B con herramientas para la integración Ollama, o Home-Llama-3.2-3B / Home-FunctionGemma-270m con Home-LLM en hardware modesto.' } },
-        { '@type': 'Question', name: '¿Puede Home Assistant usar un LLM local sin Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Home-LLM ejecuta modelos con llama.cpp integrado o se conecta a servidores compatibles con OpenAI como LM Studio o vLLM, sin necesidad de Ollama.' } },
+        { '@type': 'Question', name: '¿Puede Home Assistant usar un LLM local sin Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Desde Home Assistant 2026.8, la integración llama.cpp incorporada se conecta con llama.cpp, LM Studio, vLLM y otros servidores con una API de chat completions compatible con OpenAI. Home-LLM es otra opción y puede ejecutar modelos directamente con su backend llama.cpp integrado. La integración de Ollama sigue siendo la vía más sencilla si ya tienes un servidor Ollama.' } },
+        { '@type': 'Question', name: '¿Puedo usar LM Studio con Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Añade la integración llama.cpp incorporada (Home Assistant 2026.8 o posterior), inicia el servidor en LM Studio e introduce su URL, normalmente http://localhost:1234/v1. Si Home Assistant está en otro dispositivo, activa «Serve on Local Network» en LM Studio y usa la dirección IP de ese equipo. PromptQuorum no ha probado esta configuración.' } },
       ],
     },
   },
@@ -941,7 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: '로컬 LLM으로 스마트 홈 운영하기 (2026 가이드)',
@@ -970,15 +990,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '로컬 LLM으로 스마트 홈을 운영할 수 있습니까?',
         answer:
-          '예. Home Assistant는 Ollama와 연동되므로 로컬에서 호스팅된 모델이 대화 에이전트 역할을 하며 자연어 요청을 기기 동작으로 변환합니다. 모델은 직접 소유한 하드웨어에서 실행되므로 제어와 자동화가 클라우드 없이 작동하며 데이터가 집 밖으로 나가지 않습니다. 미니 PC의 소형 모델로도 홈 컨트롤이 충분합니다.',
+          '예. Home Assistant는 Ollama와 연동되므로 로컬에서 호스팅된 모델이 대화 에이전트 역할을 하며 자연어 요청을 기기 동작으로 변환합니다. 모델은 직접 소유한 하드웨어에서 실행되므로, 로컬에 내려받은 모델과 로컬 백엔드를 쓰면 제어와 자동화가 클라우드 AI 서비스 없이 작동합니다. 미니 PC의 소형 모델로도 홈 컨트롤이 충분합니다.',
         bullets: [
           'Home Assistant + Ollama = 로컬 모델이 대화 에이전트로 동작',
           '자연어 제어: "부엌 조명 어둡게 하고 전기 주전자 켜줘"',
           '경직된 if-then 규칙을 넘어선 문맥 인식 자동화',
-          '직접 소유한 하드웨어에서 오프라인으로 동작 — 클라우드 없음, 사용 기록 없음',
+          '직접 소유한 하드웨어에서 오프라인으로 동작 — 클라우드 AI 서비스 불필요',
           '미니 PC의 소형 function-calling 모델로 홈 컨트롤 처리 가능',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1003,10 +1023,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant에는 Ollama 통합이 내장되어 있습니다. 로컬 모델이 대화 에이전트가 됩니다.',
-          '경로는 두 가지입니다: 내장 Ollama 통합 또는 HACS로 설치하는 커뮤니티 Home-LLM 통합',
+          '경로는 세 가지입니다: 내장 Ollama 통합, LM Studio·vLLM·llama.cpp 서버용 내장 llama.cpp 통합(Home Assistant 2026.8 이상), HACS로 설치하는 커뮤니티 Home-LLM 통합',
           '정확한 명령 문구를 외울 필요 없이 자연어로 기기를 제어합니다.',
           '모델은 경직된 규칙으로는 표현할 수 없는 문맥 인식 자동화를 실행할 수 있습니다.',
-          '모든 것이 직접 소유한 하드웨어에서 실행됩니다. 클라우드 없음, 사용 데이터가 집 밖으로 나가지 않습니다.',
+          '로컬 백엔드를 쓰면 모델이 직접 소유한 하드웨어에서 실행되며, 명령이 클라우드 AI 서비스로 전송되지 않습니다.',
           '미니 PC의 소형 function-calling 모델로 충분합니다. GPU 또는 고성능 iGPU/NPU는 지연 시간을 줄입니다.',
           '구축 순서: 먼저 Home Assistant, 다음 Ollama, 대화 에이전트 연결, 마지막으로 로컬 음성 추가',
         ],
@@ -1019,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**대화 에이전트:** "거실을 아늑하게 해줘"라고 말하거나 입력하면 모델이 그 의도를 구체적인 기기 호출로 매핑합니다. 조명을 어둡게 하고 따뜻한 색조로 설정하며 블라인드를 내립니다.',
           '**자동화 두뇌:** 하나의 트리거가 하나의 동작을 유발하는 대신, 모델은 문맥을 고려합니다. 시간대, 재실 여부, 센서 상태, 그리고 자연어로 표현된 목표를 반영합니다.',
-          '**설계부터 로컬:** 모델은 직접 소유한 기기에서 Ollama를 통해 실행되므로 명령도, 홈 상태도 제3자에게 전송되지 않습니다.',
+          '**설계부터 로컬:** 모델은 직접 소유한 기기에서 Ollama를 통해 실행되므로 명령도, 홈 상태도 제3자에게 전송되지 않습니다. Ollama에는 Ollama 서버에서 실행되는 [클라우드 모델](https://docs.ollama.com/cloud)도 있으므로, 직접 소유한 기기에 내려받은 모델을 선택해야 합니다.',
         ],
       },
       why2026: {
@@ -1049,7 +1069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM과 Ollama 통합: 어떤 경로를 고를까',
         content:
-          '**Home Assistant에서 로컬 LLM을 실행하는 방법은 두 가지입니다. 내장 Ollama 통합, 또는 HACS로 설치하는 커뮤니티 Home-LLM 통합입니다.** 미니 PC에서 범용 모델을 쓰려면 Ollama, 저사양 기기에서 전용으로 만든 소형 모델이나 별도 서버가 필요 없는 내장 llama.cpp 백엔드를 쓰려면 Home-LLM을 선택하세요.',
+          '**Home Assistant에서 로컬 LLM을 실행하는 방법은 세 가지입니다. 내장 Ollama 통합, 2026.8에 추가된 내장 [llama.cpp 통합](https://www.home-assistant.io/integrations/llama_cpp/), HACS로 설치하는 커뮤니티 Home-LLM 통합입니다.** 미니 PC에서 범용 모델을 쓰려면 Ollama, 이미 llama.cpp, LM Studio, vLLM 등 OpenAI 호환 서버로 모델을 제공하고 있다면 llama.cpp, 저사양 기기에서 전용 소형 모델을 쓰려면 Home-LLM을 선택하십시오.',
         columns: ['항목', 'Ollama 통합', 'Home-LLM'],
         rows: [
           { '항목': '출처', 'Ollama 통합': 'Home Assistant 내장(2024.4 이상)', 'Home-LLM': '커뮤니티 HACS 통합' },
@@ -1060,8 +1080,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '적합한 용도', 'Ollama 통합': '미니 PC의 범용 모델', 'Home-LLM': '저사양 기기의 초소형 모델' },
         ],
         items: [
-          '**Ollama 통합의 제한:** 도구 호출을 지원하는 모델만 기기를 제어할 수 있고, Home Assistant는 노출 엔티티를 25개 미만으로 권장하며, 기본 컨텍스트 윈도우는 8k 토큰입니다. 큰 집은 더 큰 윈도우와 더 많은 RAM이 필요합니다. 자세한 내용: [Home Assistant Ollama 문서](https://www.home-assistant.io/integrations/ollama/), [Ollama를 Home Assistant에 연결하기](/ko/smart-home/home-assistant-ollama-integration).',
+          '**Ollama 통합의 제한:** 도구 호출을 지원하는 모델만 기기를 제어할 수 있고, Home Assistant는 어시스턴트가 사용할 엔티티만 노출하도록 안내하고(작은 로컬 모델은 실수가 더 많습니다), 기본 모델은 qwen3:4b-instruct이며, 기본 컨텍스트 윈도우는 8k 토큰입니다. 큰 집은 더 큰 윈도우와 더 많은 RAM이 필요합니다. 자세한 내용: [Home Assistant Ollama 문서](https://www.home-assistant.io/integrations/ollama/), [Ollama를 Home Assistant에 연결하기](/ko/smart-home/home-assistant-ollama-integration).',
           '**Home-LLM을 로컬로 유지하기:** [Home-LLM](https://github.com/acon96/home-llm)은 클라우드 API(OpenAI·Anthropic 방식)에도 연결할 수 있으며, README는 이 경우 노출된 엔티티 상태를 포함한 데이터가 인터넷으로 전송된다고 경고합니다. 오프라인을 유지하려면 llama.cpp, Ollama 또는 자체 호스팅 서버 백엔드를 선택하세요.',
+          '**기기 제어를 켜십시오:** Ollama 통합에서 새 대화 에이전트는 [AI 도구 세트](https://www.home-assistant.io/integrations/llm/) 없이 시작하므로, AI 도구 옵션에서 “Device control”을 선택해야 합니다. 별도의 “Home Assistant” 세트는 묻지 않고 시스템 전체를 변경할 수 있으며 관리자용이므로, 일상적인 음성 제어에서는 꺼 두십시오.',
+          '**커뮤니티 대안:** HACS 통합인 [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm)도 llama.cpp, LM Studio, vLLM 같은 OpenAI 호환 서버에 연결합니다. PromptQuorum은 이를 테스트하지 않았습니다.',
           '**모델 선택:** 추천과 크기는 [스마트 홈 제어용 최고의 로컬 LLM 모델](/ko/smart-home/best-local-llm-models-smart-home)과 [스마트 홈용 소형 언어 모델](/ko/smart-home/local-small-language-models-smart-home)을 참고하세요.',
         ],
       },
@@ -1093,6 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**하나의 기기로 충분합니다:** 미니 PC는 Ollama를 통해 Home Assistant와 소형 모델을 함께 호스팅할 수 있습니다. 추천 제품은 [Home Assistant + 로컬 AI용 최고의 미니 PC](/ko/smart-home/best-mini-pc-home-assistant-local-ai)를 참조하십시오.',
           '**지연 시간은 하드웨어에 비례합니다:** 더 큰 모델과 CPU 전용 추론은 응답이 더 느립니다. GPU나 최신 iGPU/NPU는 빠른 어시스턴트와의 격차를 줄입니다. VRAM과 모델 크기에 대한 자세한 내용은 [로컬 스마트 홈을 위한 최고의 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home)를 참조하십시오.',
+          '**간단한 명령은 모델을 거치지 않을 수 있습니다:** Assist의 [“Prefer handling commands locally”](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)(명령을 우선 로컬에서 처리) 설정은 기본적으로 켜져 있습니다. Home Assistant 내장 에이전트가 이해하는 명령은 바로 실행하고, 나머지는 LLM이 처리합니다.',
           '**용도에 맞는 모델을 선택하십시오:** 홈 컨트롤은 가장 큰 모델보다 소형의 빠른 function-calling 모델이 적합합니다. [스마트 홈 제어를 위한 최고의 로컬 LLM 모델](/ko/smart-home/best-local-llm-models-smart-home)을 참조하십시오.',
         ],
       },
@@ -1123,7 +1146,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '로컬 LLM 스마트 홈을 Raspberry Pi에서 실행할 수 있습니까?', a: 'Raspberry Pi는 Home Assistant를 잘 실행하지만 Pi에서의 LLM 추론은 매우 소형 모델에 제한되며 느립니다. 반응 속도가 좋은 로컬 LLM 어시스턴트를 위해서는 고성능 iGPU/NPU 또는 전용 GPU가 있는 미니 PC가 더 나은 선택입니다.' },
           { q: 'Home Assistant용 Home-LLM이란 무엇인가요?', a: 'Home-LLM은 HACS로 설치하는 커뮤니티 제작 커스텀 통합("Local LLM Integration"으로 표시)으로, 로컬 모델이 명령을 이해하고 기기를 제어하게 하며 음성, 채팅, AI Task를 지원합니다. 내장 llama.cpp 백엔드, Ollama, LM Studio나 vLLM 같은 OpenAI 호환 서버를 지원하고 Home-Llama-3.2-3B, Home-FunctionGemma-270m 같은 자체 소형 모델도 제공합니다. Home Assistant 2026.5.0 이상이 필요합니다.' },
           { q: 'Home Assistant에 가장 좋은 LLM은 무엇인가요?', a: '단일한 최고 모델은 없으며 하드웨어에 따라 다릅니다. Ollama 통합에서는 도구 호출을 지원하는 소형 모델(보통 3B~8B)을 고르세요. 라즈베리 파이처럼 매우 낮은 사양에서는 Home-LLM 프로젝트의 Home-Llama-3.2-3B와 더 가벼운 Home-FunctionGemma-270m이 선택지입니다. 최신 옵션은 스마트 홈용 로컬 LLM 모델 가이드를 참고하세요.' },
-          { q: 'Ollama 없이 Home Assistant에서 로컬 LLM을 쓸 수 있나요?', a: '네. Home-LLM 통합은 내장 llama.cpp 백엔드로 모델을 직접 실행하거나 LM Studio, vLLM 같은 OpenAI 호환 서버에 연결할 수 있습니다. 이미 Ollama 서버를 운영 중이라면 공식 Ollama 통합이 가장 간단합니다.' },
+          { q: 'Ollama 없이 Home Assistant에서 로컬 LLM을 쓸 수 있나요?', a: '네. Home Assistant 2026.8부터는 내장 llama.cpp 통합으로 llama.cpp, LM Studio, vLLM 및 OpenAI 호환 chat completions API를 제공하는 다른 서버에 연결할 수 있습니다. Home-LLM도 선택지이며 내장 llama.cpp 백엔드로 모델을 직접 실행할 수 있습니다. 이미 Ollama 서버를 운영 중이라면 Ollama 통합이 가장 간단합니다.' },
+          { q: 'Home Assistant에서 LM Studio를 사용할 수 있나요?', a: '네. 내장 llama.cpp 통합(Home Assistant 2026.8 이상)을 추가하고 LM Studio에서 서버를 시작한 뒤 URL(일반적으로 http://localhost:1234/v1 )을 입력합니다. Home Assistant가 다른 기기에서 실행된다면 LM Studio에서 “Serve on Local Network”를 켜고 해당 컴퓨터의 IP 주소를 사용하십시오. PromptQuorum은 이 구성을 테스트하지 않았습니다.' },
         ],
       },
       relatedReading: {
@@ -1150,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: '로컬 LLM' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: '홈 자동화' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1167,7 +1191,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '로컬 LLM 스마트 홈을 Raspberry Pi에서 실행할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: 'Pi는 Home Assistant를 잘 실행하지만 Pi에서의 LLM 추론은 매우 소형 모델에 제한되며 느립니다. 고성능 iGPU/NPU 또는 전용 GPU가 있는 미니 PC가 더 낫습니다.' } },
         { '@type': 'Question', name: 'Home Assistant용 Home-LLM이란 무엇인가요?', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLM은 로컬 모델로 Home Assistant 기기를 제어하는 커뮤니티 HACS 통합으로, 내장 llama.cpp, Ollama, OpenAI 호환 서버를 지원하고 자체 소형 모델을 제공합니다.' } },
         { '@type': 'Question', name: 'Home Assistant에 가장 좋은 LLM은 무엇인가요?', acceptedAnswer: { '@type': 'Answer', text: '단일 최고 모델은 없습니다. Ollama 통합은 도구 호출 지원 3B~8B 모델, 저사양 기기는 Home-LLM의 Home-Llama-3.2-3B 또는 Home-FunctionGemma-270m을 고려하세요.' } },
-        { '@type': 'Question', name: 'Ollama 없이 Home Assistant에서 로컬 LLM을 쓸 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '네. Home-LLM은 내장 llama.cpp로 모델을 실행하거나 LM Studio, vLLM 같은 OpenAI 호환 서버에 연결하므로 Ollama가 필요 없습니다.' } },
+        { '@type': 'Question', name: 'Ollama 없이 Home Assistant에서 로컬 LLM을 쓸 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '네. Home Assistant 2026.8부터는 내장 llama.cpp 통합으로 llama.cpp, LM Studio, vLLM 및 OpenAI 호환 chat completions API를 제공하는 다른 서버에 연결할 수 있습니다. Home-LLM도 선택지이며 내장 llama.cpp 백엔드로 모델을 직접 실행할 수 있습니다. 이미 Ollama 서버를 운영 중이라면 Ollama 통합이 가장 간단합니다.' } },
+        { '@type': 'Question', name: 'Home Assistant에서 LM Studio를 사용할 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '네. 내장 llama.cpp 통합(Home Assistant 2026.8 이상)을 추가하고 LM Studio에서 서버를 시작한 뒤 URL(일반적으로 http://localhost:1234/v1 )을 입력합니다. Home Assistant가 다른 기기에서 실행된다면 LM Studio에서 “Serve on Local Network”를 켜고 해당 컴퓨터의 IP 주소를 사용하십시오. PromptQuorum은 이 구성을 테스트하지 않았습니다.' } },
       ],
     },
   },
@@ -1175,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: 'Faire Tourner Votre Maison Connectée sur un LLM Local (Guide 2026)',
@@ -1204,15 +1229,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Peut-on faire tourner une maison connectée sur un LLM local ?',
         answer:
-          'Oui. Home Assistant s\'intègre à Ollama pour qu\'un modèle hébergé localement serve d\'agent de conversation, transformant les demandes en langage naturel en actions sur les appareils. Le modèle tourne sur votre propre matériel, donc le contrôle et les automatisations fonctionnent sans cloud et sans que les données quittent la maison. Un petit modèle sur un mini-PC suffit pour le contrôle domestique.',
+          'Oui. Home Assistant s\'intègre à Ollama pour qu\'un modèle hébergé localement serve d\'agent de conversation, transformant les demandes en langage naturel en actions sur les appareils. Le modèle tourne sur votre propre matériel, donc, avec un modèle téléchargé et des backends locaux, le contrôle et les automatisations fonctionnent sans service d\'IA cloud. Un petit modèle sur un mini-PC suffit pour le contrôle domestique.',
         bullets: [
           'Home Assistant + Ollama = modèle local comme agent de conversation',
           'Commande en langage naturel : « tamise la cuisine et lance la bouilloire »',
           'Automatisations contextuelles au-delà des règles rigides si-alors',
-          'Tourne hors ligne sur votre matériel : sans cloud, sans journalisation',
+          'Tourne hors ligne sur votre matériel : aucun service d\'IA cloud nécessaire',
           'Un petit modèle à function-calling sur un mini-PC gère le contrôle domestique',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1237,10 +1262,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant dispose d\'une intégration Ollama native ; un modèle local devient l\'agent de conversation',
-          'Deux voies existent : l\'intégration Ollama native, ou l\'intégration communautaire Home-LLM installée via HACS',
+          'Trois voies existent : l\'intégration Ollama native, l\'intégration llama.cpp native (Home Assistant 2026.8 ou plus récent) pour les serveurs LM Studio, vLLM ou llama.cpp, ou l\'intégration communautaire Home-LLM installée via HACS',
           'Vous commandez les appareils en langage naturel au lieu de mémoriser des phrases exactes',
           'Le modèle peut exécuter des automatisations contextuelles que les règles rigides ne peuvent exprimer',
-          'Tout tourne sur votre matériel : sans cloud, aucune donnée d\'usage ne quitte la maison',
+          'Avec des backends locaux, le modèle tourne sur votre matériel : vos commandes ne sont pas envoyées à un service d\'IA cloud',
           'Un petit modèle à function-calling sur un mini-PC suffit ; une GPU ou iGPU/NPU performante réduit la latence',
           'Ordre de construction : Home Assistant d\'abord, puis Ollama, puis brancher l\'agent de conversation, puis ajouter la voix locale',
         ],
@@ -1253,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Agent de conversation :** vous dites ou tapez « rends le salon cosy » et le modèle associe cette intention à des appels d\'appareils concrets — tamiser les lumières, régler une couleur chaude, baisser les stores.',
           '**Cerveau d\'automatisation :** au lieu d\'un déclencheur → une action, le modèle peut peser le contexte : heure de la journée, qui est à la maison, états des capteurs et un objectif en langage naturel.',
-          '**Local par conception :** le modèle tourne via Ollama sur votre propre machine, donc ni vos commandes ni l\'état de votre maison ne sont envoyés à un tiers.',
+          '**Local par conception :** le modèle tourne via Ollama sur votre propre machine, donc ni vos commandes ni l\'état de votre maison ne sont envoyés à un tiers. Ollama propose aussi des [modèles cloud](https://docs.ollama.com/cloud) qui s\'exécutent sur les serveurs d\'Ollama : choisissez donc un modèle téléchargé sur votre propre machine.',
         ],
       },
       why2026: {
@@ -1283,7 +1308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM ou intégration Ollama : quelle voie choisir',
         content:
-          '**Home Assistant propose deux façons d\'exécuter un LLM local : l\'intégration Ollama native, ou l\'intégration communautaire Home-LLM installée via HACS.** Choisissez Ollama pour des modèles généralistes sur un mini-PC ; choisissez Home-LLM pour de petits modèles conçus pour cet usage sur du matériel modeste, ou pour un backend llama.cpp intégré sans serveur séparé.',
+          '**Home Assistant propose trois façons d\'exécuter un LLM local : l\'intégration Ollama native, l\'[intégration llama.cpp](https://www.home-assistant.io/integrations/llama_cpp/) native (ajoutée dans la version 2026.8) ou l\'intégration communautaire Home-LLM installée via HACS.** Choisissez Ollama pour des modèles généralistes sur un mini-PC ; llama.cpp si vous servez déjà des modèles avec llama.cpp, LM Studio, vLLM ou un autre serveur compatible OpenAI ; Home-LLM pour de petits modèles spécialisés sur du matériel modeste.',
         columns: ['Critère', 'Intégration Ollama', 'Home-LLM'],
         rows: [
           { 'Critère': 'Source', 'Intégration Ollama': 'Intégrée à Home Assistant (2024.4+)', 'Home-LLM': 'Intégration communautaire via HACS' },
@@ -1294,8 +1319,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Critère': 'Idéal pour', 'Intégration Ollama': 'Modèles généralistes sur mini-PC', 'Home-LLM': 'Très petits modèles, matériel modeste' },
         ],
         items: [
-          '**Limites de l\'intégration Ollama :** seuls les modèles qui prennent en charge les outils peuvent piloter des appareils, Home Assistant recommande d\'exposer moins de 25 entités, et la fenêtre de contexte par défaut est de 8k jetons ; les grandes maisons demandent une fenêtre plus large et plus de RAM. Détails : [documentation Home Assistant sur Ollama](https://www.home-assistant.io/integrations/ollama/) et [connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration).',
+          '**Limites de l\'intégration Ollama :** seuls les modèles qui prennent en charge les outils peuvent piloter des appareils, Home Assistant conseille de n\'exposer que les entités que l\'assistant doit utiliser (les petits modèles locaux font plus d\'erreurs), le modèle par défaut est qwen3:4b-instruct, et la fenêtre de contexte par défaut est de 8k jetons ; les grandes maisons demandent une fenêtre plus large et plus de RAM. Détails : [documentation Home Assistant sur Ollama](https://www.home-assistant.io/integrations/ollama/) et [connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration).',
           '**Garder Home-LLM en local :** [Home-LLM](https://github.com/acon96/home-llm) peut aussi cibler des API cloud (de type OpenAI et Anthropic) ; son README avertit que celles-ci envoient vos données, dont l\'état des entités exposées, sur Internet. Choisissez le backend llama.cpp, Ollama ou un serveur auto-hébergé pour rester hors ligne.',
+          '**Activez le contrôle des appareils :** dans l\'intégration Ollama, un nouvel agent de conversation démarre sans aucun [ensemble d\'outils d\'IA](https://www.home-assistant.io/integrations/llm/) ; sélectionnez donc « Device control » dans son option d\'outils d\'IA. L\'ensemble distinct « Home Assistant » peut modifier tout le système sans demander et s\'adresse aux administrateurs : laissez-le désactivé pour la commande vocale quotidienne.',
+          '**Alternative communautaire :** l\'intégration HACS [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm) se connecte aussi à des serveurs compatibles OpenAI comme llama.cpp, LM Studio et vLLM. PromptQuorum ne l\'a pas testée.',
           '**Choisir un modèle :** pour les choix et les tailles, voir [meilleurs modèles LLM locaux pour piloter la maison](/fr/smart-home/best-local-llm-models-smart-home) et [petits modèles de langage pour la maison connectée](/fr/smart-home/local-small-language-models-smart-home).',
         ],
       },
@@ -1327,6 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Une seule machine suffit :** un mini-PC peut héberger Home Assistant plus un petit modèle via Ollama. Pour des choix, voir [meilleurs mini-PC pour Home Assistant + IA locale](/fr/smart-home/best-mini-pc-home-assistant-local-ai).',
           '**La latence évolue avec le matériel :** les modèles plus grands et l\'inférence CPU seule répondent plus lentement ; une GPU ou iGPU/NPU moderne réduit l\'écart vers un assistant réactif. Pour la VRAM et le dimensionnement, voir [meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home).',
+          '**Les commandes simples peuvent éviter le modèle :** Assist propose le réglage [« Prefer handling commands locally »](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (traiter de préférence les commandes localement), activé par défaut. L\'agent intégré de Home Assistant exécute alors immédiatement les commandes qu\'il comprend, et le LLM reçoit les autres.',
           '**Choisissez le modèle selon la tâche :** le contrôle domestique récompense les petits modèles rapides à function-calling plutôt que le plus grand disponible — voir [meilleurs modèles LLM locaux pour le contrôle de la maison connectée](/fr/smart-home/best-local-llm-models-smart-home).',
         ],
       },
@@ -1357,7 +1385,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Une maison connectée à LLM local peut-elle tourner sur un Raspberry Pi ?', a: 'Un Raspberry Pi fait bien tourner Home Assistant, mais l\'inférence LLM sur un Pi se limite à de très petits modèles et reste lente. Pour un assistant à LLM local réactif, un mini-PC avec iGPU/NPU performante ou une GPU dédiée est le meilleur choix.' },
           { q: 'Qu\'est-ce que Home-LLM pour Home Assistant ?', a: 'Home-LLM est une intégration personnalisée communautaire (listée comme « Local LLM Integration ») installée via HACS, qui permet à un modèle local de comprendre des commandes et de piloter des appareils, avec prise en charge de la voix, du chat et des AI Tasks. Elle gère un backend llama.cpp intégré, Ollama et des serveurs compatibles OpenAI comme LM Studio ou vLLM, et fournit ses propres petits modèles comme Home-Llama-3.2-3B et Home-FunctionGemma-270m. Elle exige Home Assistant 2026.5.0 ou plus récent.' },
           { q: 'Quel est le meilleur LLM pour Home Assistant ?', a: 'Il n\'existe pas de meilleur modèle unique ; cela dépend de votre matériel. Avec l\'intégration Ollama, choisissez un petit modèle prenant en charge les outils, généralement de 3B à 8B. Sur du matériel très modeste comme un Raspberry Pi, le projet Home-LLM propose Home-Llama-3.2-3B et le plus léger Home-FunctionGemma-270m. Consultez le guide des meilleurs modèles LLM locaux pour la maison connectée pour les options actuelles.' },
-          { q: 'Home Assistant peut-il utiliser un LLM local sans Ollama ?', a: 'Oui. L\'intégration Home-LLM peut exécuter des modèles directement via son backend llama.cpp intégré, ou se connecter à tout serveur compatible OpenAI comme LM Studio ou vLLM. L\'intégration Ollama officielle reste la voie la plus simple si vous exploitez déjà un serveur Ollama.' },
+          { q: 'Home Assistant peut-il utiliser un LLM local sans Ollama ?', a: 'Oui. Depuis Home Assistant 2026.8, l\'intégration llama.cpp native se connecte à llama.cpp, LM Studio, vLLM et d\'autres serveurs dotés d\'une API chat completions compatible OpenAI. Home-LLM est une autre option et peut exécuter des modèles directement via son backend llama.cpp intégré. L\'intégration Ollama reste la voie la plus simple si vous exploitez déjà un serveur Ollama.' },
+          { q: 'Puis-je utiliser LM Studio avec Home Assistant ?', a: 'Oui. Ajoutez l\'intégration llama.cpp native (Home Assistant 2026.8 ou plus récent), démarrez le serveur dans LM Studio et saisissez son URL, généralement http://localhost:1234/v1. Si Home Assistant tourne sur un autre appareil, activez « Serve on Local Network » dans LM Studio et utilisez l\'adresse IP de cet ordinateur. PromptQuorum n\'a pas testé cette configuration.' },
         ],
       },
       relatedReading: {
@@ -1384,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: 'LLM local' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: 'Domotique' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1401,7 +1430,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Une maison connectée à LLM local peut-elle tourner sur un Raspberry Pi ?', acceptedAnswer: { '@type': 'Answer', text: 'Un Pi fait bien tourner Home Assistant, mais l\'inférence LLM sur un Pi se limite à de très petits modèles lents. Un mini-PC avec iGPU/NPU performante ou GPU dédiée est meilleur.' } },
         { '@type': 'Question', name: 'Qu\'est-ce que Home-LLM pour Home Assistant ?', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLM est une intégration communautaire HACS qui laisse un modèle local piloter les appareils Home Assistant, avec un backend llama.cpp intégré, la prise en charge d\'Ollama et des serveurs compatibles OpenAI, et ses propres petits modèles.' } },
         { '@type': 'Question', name: 'Quel est le meilleur LLM pour Home Assistant ?', acceptedAnswer: { '@type': 'Answer', text: 'Pas de meilleur modèle unique : un modèle 3B à 8B avec outils pour l\'intégration Ollama, ou Home-Llama-3.2-3B / Home-FunctionGemma-270m via Home-LLM sur matériel modeste.' } },
-        { '@type': 'Question', name: 'Home Assistant peut-il utiliser un LLM local sans Ollama ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Home-LLM exécute des modèles via llama.cpp intégré ou se connecte à des serveurs compatibles OpenAI comme LM Studio ou vLLM, sans Ollama.' } },
+        { '@type': 'Question', name: 'Home Assistant peut-il utiliser un LLM local sans Ollama ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Depuis Home Assistant 2026.8, l\'intégration llama.cpp native se connecte à llama.cpp, LM Studio, vLLM et d\'autres serveurs dotés d\'une API chat completions compatible OpenAI. Home-LLM est une autre option et peut exécuter des modèles directement via son backend llama.cpp intégré. L\'intégration Ollama reste la voie la plus simple si vous exploitez déjà un serveur Ollama.' } },
+        { '@type': 'Question', name: 'Puis-je utiliser LM Studio avec Home Assistant ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Ajoutez l\'intégration llama.cpp native (Home Assistant 2026.8 ou plus récent), démarrez le serveur dans LM Studio et saisissez son URL, généralement http://localhost:1234/v1. Si Home Assistant tourne sur un autre appareil, activez « Serve on Local Network » dans LM Studio et utilisez l\'adresse IP de cet ordinateur. PromptQuorum n\'a pas testé cette configuration.' } },
       ],
     },
   },
@@ -1409,7 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: 'ローカルLLMでスマートホームを動かす（2026年ガイド）',
@@ -1438,15 +1468,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'ローカルLLMでスマートホームを動かせますか？',
         answer:
-          'はい。Home Assistant は Ollama と連携でき、ローカルでホストしたモデルが会話エージェントとして動作し、自然言語のリクエストをデバイス操作へ変換します。モデルは自分のハードウェアで動くため、制御も自動化もクラウドなしで機能し、データが家から出ません。家庭の制御にはミニPCの小型モデルで十分です。',
+          'はい。Home Assistant は Ollama と連携でき、ローカルでホストしたモデルが会話エージェントとして動作し、自然言語のリクエストをデバイス操作へ変換します。モデルは自分のハードウェアで動くため、ダウンロードしたモデルとローカルバックエンドを使えば、制御も自動化もクラウドAIサービスなしで機能します。家庭の制御にはミニPCの小型モデルで十分です。',
         bullets: [
           'Home Assistant + Ollama = ローカルモデルが会話エージェントに',
           '自然言語制御：「キッチンを暗くしてケトルをつけて」',
           '硬直した if-then を超える文脈を踏まえた自動化',
-          'ハードウェア上でオフライン動作——クラウドなし、ログなし',
+          'ハードウェア上でオフライン動作——クラウドAIサービス不要',
           'ミニPCの小型 Function-Calling モデルで家庭の制御をこなす',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1471,10 +1501,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant は Ollama 連携を内蔵しており、ローカルモデルが会話エージェントになる',
-          '経路は2つ：標準のOllama連携か、HACS経由で導入するコミュニティ製のHome-LLM連携',
+          '経路は3つ：標準のOllama連携、LM Studio・vLLM・llama.cppサーバー向けの標準llama.cpp連携（Home Assistant 2026.8以降）、HACS経由で導入するコミュニティ製のHome-LLM連携',
           '正確な命令フレーズを覚える代わりに、自然言語でデバイスを制御する',
           'モデルは硬直したルールでは表現できない文脈を踏まえた自動化を実行できる',
-          'すべてハードウェア上で動作——クラウドなし、利用データが家から出ない',
+          'ローカルバックエンドならモデルは自分のハードウェアで動作——命令はクラウドAIサービスに送られない',
           'ミニPCの小型 Function-Calling モデルで十分；GPU や高性能 iGPU/NPU が遅延を下げる',
           '構築順：まず Home Assistant、次に Ollama、続いて会話エージェントを接続、最後にローカル音声を追加',
         ],
@@ -1487,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**会話エージェント：** 「リビングを居心地よくして」と言えば、モデルはその意図を具体的なデバイス呼び出しに割り当てます——照明を暗く、暖色に、ブラインドを下ろす。',
           '**自動化の頭脳：** 一つの引き金→一つの動作ではなく、モデルは文脈を比較できます：時間帯、誰が在宅か、センサー状態、そして自然言語の目標。',
-          '**設計からローカル：** モデルは自分のマシンで Ollama 経由で動くため、命令も家の状態も第三者に送られません。',
+          '**設計からローカル：** モデルは自分のマシンで Ollama 経由で動くため、命令も家の状態も第三者に送られません。Ollamaには自社サーバーで動く[クラウドモデル](https://docs.ollama.com/cloud)もあるため、自分のマシンにダウンロードしたモデルを選んでください。',
         ],
       },
       why2026: {
@@ -1517,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLMとOllama連携：どちらを選ぶか',
         content:
-          '**Home AssistantでローカルLLMを動かす方法は2つあります。標準搭載のOllama連携と、HACS経由で導入するコミュニティ製のHome-LLM連携です。** ミニPCで汎用モデルを使うならOllama、低スペック機で専用設計の小型モデルを使いたい場合や、別サーバー不要の内蔵llama.cppバックエンドを使いたい場合はHome-LLMを選びます。',
+          '**Home AssistantでローカルLLMを動かす方法は3つあります。標準搭載のOllama連携、2026.8で追加された標準の[llama.cpp連携](https://www.home-assistant.io/integrations/llama_cpp/)、HACS経由で導入するコミュニティ製のHome-LLM連携です。** ミニPCで汎用モデルを使うならOllama、すでにllama.cpp、LM Studio、vLLMなどのOpenAI互換サーバーでモデルを提供しているならllama.cpp、低スペック機で専用設計の小型モデルを使うならHome-LLMを選びます。',
         columns: ['項目', 'Ollama連携', 'Home-LLM'],
         rows: [
           { '項目': '提供元', 'Ollama連携': 'Home Assistant標準搭載（2024.4以降）', 'Home-LLM': 'コミュニティ製HACS連携' },
@@ -1528,8 +1558,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '向いている用途', 'Ollama連携': 'ミニPCでの汎用モデル', 'Home-LLM': '低スペック機での超小型モデル' },
         ],
         items: [
-          '**Ollama連携の制限：** ツール呼び出しに対応したモデルだけがデバイスを操作でき、Home Assistantは公開するエンティティを25未満にするよう推奨しており、既定のコンテキストウィンドウは8kトークンです。大きな家ではより大きなウィンドウとRAMが必要です。詳細：[Home AssistantのOllamaドキュメント](https://www.home-assistant.io/integrations/ollama/)と[OllamaをHome Assistantに接続する](/ja/smart-home/home-assistant-ollama-integration)。',
+          '**Ollama連携の制限：** ツール呼び出しに対応したモデルだけがデバイスを操作でき、Home Assistantはアシスタントに使わせたいエンティティだけを公開するよう案内しており（小型のローカルモデルは間違いが増えます）、既定のモデルはqwen3:4b-instruct、既定のコンテキストウィンドウは8kトークンです。大きな家ではより大きなウィンドウとRAMが必要です。詳細：[Home AssistantのOllamaドキュメント](https://www.home-assistant.io/integrations/ollama/)と[OllamaをHome Assistantに接続する](/ja/smart-home/home-assistant-ollama-integration)。',
           '**Home-LLMをローカルに保つ：** [Home-LLM](https://github.com/acon96/home-llm)はクラウドAPI（OpenAI系・Anthropic系）にも接続できますが、READMEによると、公開したエンティティの状態を含むデータがインターネット経由で送信されます。オフラインを保つには、llama.cpp、Ollama、または自前サーバーのバックエンドを選んでください。',
+          '**デバイス制御を有効にする：** Ollama連携で新しく作る会話エージェントは[AIツールセット](https://www.home-assistant.io/integrations/llm/)が未選択の状態で始まるため、AIツールの設定で「Device control」を選びます。別の「Home Assistant」セットは確認なしでシステム全体を変更でき、管理者向けなので、日常の音声操作ではオフにしておきます。',
+          '**コミュニティ製の代替手段：** HACSの[Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm)連携も、llama.cpp、LM Studio、vLLMなどのOpenAI互換サーバーに接続できます。PromptQuorumはこれをテストしていません。',
           '**モデルの選び方：** 候補とサイズは[スマートホーム操作向けローカルLLMモデルのおすすめ](/ja/smart-home/best-local-llm-models-smart-home)と[スマートホーム向け小型言語モデル](/ja/smart-home/local-small-language-models-smart-home)を参照してください。',
         ],
       },
@@ -1561,6 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**1台で十分：** ミニPCは Home Assistant と Ollama 経由の小型モデルを同居できます。選び方は[Home Assistant + ローカルAI に最適なミニPC](/ja/smart-home/best-mini-pc-home-assistant-local-ai)を参照。',
           '**遅延はハードウェアに比例：** 大きいモデルやCPUのみの推論は遅く、GPU や新しい iGPU/NPU が機敏なアシスタントまでの差を縮めます。VRAM とサイズの詳細は[ローカルスマートホームに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home)を参照。',
+          '**簡単な命令はモデルを経由しない設定があります：** Assistの[「Prefer handling commands locally」](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)（命令を優先的にローカル処理）は既定でオンです。Home Assistant内蔵エージェントが理解できる命令はすぐに実行し、残りをLLMが受け取ります。',
           '**用途に合わせてモデルを選ぶ：** 家庭制御は最大のモデルより、小型で速い Function-Calling モデルを優先——[スマートホーム制御に最適なローカルLLMモデル](/ja/smart-home/best-local-llm-models-smart-home)を参照。',
         ],
       },
@@ -1591,7 +1624,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ローカルLLMスマートホームは Raspberry Pi で動きますか？', a: 'Raspberry Pi は Home Assistant をよく動かしますが、Pi 上の LLM 推論は非常に小型のモデルに限られ遅いです。機敏なローカルLLMアシスタントには、高性能 iGPU/NPU または専用GPUを備えたミニPCが適します。' },
           { q: 'Home Assistant向けのHome-LLMとは何ですか？', a: 'Home-LLMは、HACS経由で導入するコミュニティ製のカスタム連携（「Local LLM Integration」として表示）で、ローカルモデルがコマンドを理解してデバイスを操作できるようにします。音声、チャット、AIタスクにも対応します。内蔵のllama.cppバックエンド、Ollama、LM StudioやvLLMなどのOpenAI互換サーバーに対応し、Home-Llama-3.2-3BやHome-FunctionGemma-270mといった独自の小型モデルも提供しています。Home Assistant 2026.5.0以降が必要です。' },
           { q: 'Home Assistantに最適なLLMはどれですか？', a: '唯一の最適モデルはなく、ハードウェア次第です。Ollama連携ではツール対応の小型モデル（通常3B〜8B）を選びます。Raspberry Piのような非常に低スペックな機器では、Home-LLMプロジェクトのHome-Llama-3.2-3Bや、より軽量なHome-FunctionGemma-270mが選択肢です。最新の候補はスマートホーム向けローカルLLMモデルのガイドをご覧ください。' },
-          { q: 'OllamaなしでHome AssistantからローカルLLMを使えますか？', a: 'はい。Home-LLM連携は内蔵のllama.cppバックエンドで直接モデルを実行するか、LM StudioやvLLMなどOpenAI互換サーバーに接続できます。すでにOllamaサーバーを運用している場合は、公式のOllama連携が最も簡単です。' },
+          { q: 'OllamaなしでHome AssistantからローカルLLMを使えますか？', a: 'はい。Home Assistant 2026.8以降は、標準のllama.cpp連携でllama.cpp、LM Studio、vLLMなど、OpenAI互換のchat completions APIを持つサーバーに接続できます。Home-LLMも選択肢で、内蔵のllama.cppバックエンドでモデルを直接実行できます。すでにOllamaサーバーを運用している場合は、Ollama連携が最も簡単です。' },
+          { q: 'Home AssistantでLM Studioは使えますか？', a: 'はい。標準のllama.cpp連携（Home Assistant 2026.8以降）を追加し、LM Studioでサーバーを起動してそのURL（通常は http://localhost:1234/v1 ）を入力します。Home Assistantが別の機器で動いている場合は、LM Studioで「Serve on Local Network」を有効にし、そのコンピューターのIPアドレスを使います。PromptQuorumはこの構成をテストしていません。' },
         ],
       },
       relatedReading: {
@@ -1618,7 +1652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: 'ローカルLLM' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: 'ホームオートメーション' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1635,7 +1669,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'ローカルLLMスマートホームは Raspberry Pi で動きますか？', acceptedAnswer: { '@type': 'Answer', text: 'Pi は Home Assistant をよく動かしますが、Pi 上の LLM 推論は非常に小型で遅いモデルに限られます。高性能 iGPU/NPU または専用GPUのミニPCが適します。' } },
         { '@type': 'Question', name: 'Home Assistant向けのHome-LLMとは何ですか？', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLMは、ローカルモデルでHome Assistantのデバイスを操作できるコミュニティ製HACS連携で、内蔵llama.cpp、Ollama、OpenAI互換サーバーに対応し、独自の小型モデルも提供します。' } },
         { '@type': 'Question', name: 'Home Assistantに最適なLLMはどれですか？', acceptedAnswer: { '@type': 'Answer', text: '唯一の最適モデルはなく、Ollama連携ならツール対応の3B〜8Bモデル、低スペック機ならHome-LLM経由のHome-Llama-3.2-3BまたはHome-FunctionGemma-270mが候補です。' } },
-        { '@type': 'Question', name: 'OllamaなしでHome AssistantからローカルLLMを使えますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。Home-LLMは内蔵llama.cppでモデルを実行するか、LM StudioやvLLMなどのOpenAI互換サーバーに接続でき、Ollamaは不要です。' } },
+        { '@type': 'Question', name: 'OllamaなしでHome AssistantからローカルLLMを使えますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。Home Assistant 2026.8以降は、標準のllama.cpp連携でllama.cpp、LM Studio、vLLMなど、OpenAI互換のchat completions APIを持つサーバーに接続できます。Home-LLMも選択肢で、内蔵のllama.cppバックエンドでモデルを直接実行できます。すでにOllamaサーバーを運用している場合は、Ollama連携が最も簡単です。' } },
+        { '@type': 'Question', name: 'Home AssistantでLM Studioは使えますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。標準のllama.cpp連携（Home Assistant 2026.8以降）を追加し、LM Studioでサーバーを起動してそのURL（通常は http://localhost:1234/v1 ）を入力します。Home Assistantが別の機器で動いている場合は、LM Studioで「Serve on Local Network」を有効にし、そのコンピューターのIPアドレスを使います。PromptQuorumはこの構成をテストしていません。' } },
       ],
     },
   },
@@ -1643,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: 'Rode Sua Casa Inteligente em um LLM Local (Guia 2026)',
@@ -1672,15 +1707,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Dá para rodar uma casa inteligente em um LLM local?',
         answer:
-          'Sim. O Home Assistant se integra ao Ollama para que um modelo hospedado localmente atue como agente de conversa, transformando pedidos em linguagem natural em ações nos dispositivos. O modelo roda no seu próprio hardware, então o controle e as automações funcionam sem nuvem e sem que os dados saiam de casa. Um modelo pequeno em um mini PC basta para o controle da casa.',
+          'Sim. O Home Assistant se integra ao Ollama para que um modelo hospedado localmente atue como agente de conversa, transformando pedidos em linguagem natural em ações nos dispositivos. O modelo roda no seu próprio hardware, então, com um modelo baixado e backends locais, o controle e as automações funcionam sem um serviço de IA na nuvem. Um modelo pequeno em um mini PC basta para o controle da casa.',
         bullets: [
           'Home Assistant + Ollama = modelo local como agente de conversa',
           'Controle em linguagem natural: "diminua a cozinha e ligue a chaleira"',
           'Automações contextuais além de regras rígidas se-isto-então',
-          'Roda offline no seu hardware: sem nuvem, sem registro de uso',
+          'Roda offline no seu hardware: não precisa de um serviço de IA na nuvem',
           'Um modelo pequeno com function-calling em um mini PC dá conta do controle da casa',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1705,10 +1740,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'O Home Assistant tem uma integração com o Ollama embutida; um modelo local vira o agente de conversa',
-          'Há dois caminhos: a integração Ollama nativa ou a integração da comunidade Home-LLM, instalada via HACS',
+          'Há três caminhos: a integração Ollama nativa, a integração llama.cpp nativa (Home Assistant 2026.8 ou mais recente) para servidores LM Studio, vLLM ou llama.cpp, ou a integração da comunidade Home-LLM, instalada via HACS',
           'Você controla dispositivos em linguagem natural em vez de decorar frases exatas',
           'O modelo pode executar automações contextuais que regras rígidas não expressam',
-          'Tudo roda no seu hardware: sem nuvem, sem dados de uso saindo de casa',
+          'Com backends locais, o modelo roda no seu hardware: seus comandos não são enviados a um serviço de IA na nuvem',
           'Um modelo pequeno com function-calling em um mini PC basta; uma GPU ou iGPU/NPU capaz reduz a latência',
           'Ordem de montagem: primeiro Home Assistant, depois Ollama, depois conectar o agente de conversa, depois adicionar voz local',
         ],
@@ -1721,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Agente de conversa:** você diz ou digita "deixe a sala aconchegante" e o modelo mapeia essa intenção para chamadas concretas de dispositivos — diminuir luzes, definir cor quente, baixar as persianas.',
           '**Cérebro de automação:** em vez de um gatilho → uma ação, o modelo pode pesar o contexto: hora do dia, quem está em casa, estados de sensores e um objetivo em linguagem natural.',
-          '**Local por design:** o modelo roda via Ollama na sua própria máquina, então nem seus comandos nem o estado da casa são enviados a terceiros.',
+          '**Local por design:** o modelo roda via Ollama na sua própria máquina, então nem seus comandos nem o estado da casa são enviados a terceiros. O Ollama também oferece [modelos na nuvem](https://docs.ollama.com/cloud), que rodam nos servidores do Ollama; por isso, escolha um modelo baixado na sua própria máquina.',
         ],
       },
       why2026: {
@@ -1751,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM x integração Ollama: qual caminho escolher',
         content:
-          '**O Home Assistant oferece duas formas de rodar um LLM local: a integração Ollama nativa ou a integração da comunidade Home-LLM, instalada via HACS.** Escolha o Ollama para modelos de uso geral em um mini PC; escolha o Home-LLM para modelos pequenos feitos sob medida em hardware modesto ou para um backend llama.cpp embutido, sem servidor separado.',
+          '**O Home Assistant oferece três formas de rodar um LLM local: a integração Ollama nativa, a [integração llama.cpp](https://www.home-assistant.io/integrations/llama_cpp/) nativa (adicionada na versão 2026.8) ou a integração da comunidade Home-LLM, instalada via HACS.** Escolha o Ollama para modelos de uso geral em um mini PC; o llama.cpp se você já serve modelos com llama.cpp, LM Studio, vLLM ou outro servidor compatível com OpenAI; e o Home-LLM para modelos pequenos feitos sob medida em hardware modesto.',
         columns: ['Aspecto', 'Integração Ollama', 'Home-LLM'],
         rows: [
           { 'Aspecto': 'Origem', 'Integração Ollama': 'Integrada ao Home Assistant (2024.4+)', 'Home-LLM': 'Integração da comunidade via HACS' },
@@ -1762,8 +1797,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Aspecto': 'Ideal para', 'Integração Ollama': 'Modelos gerais em um mini PC', 'Home-LLM': 'Modelos bem pequenos em hardware modesto' },
         ],
         items: [
-          '**Limites da integração Ollama:** só modelos com suporte a ferramentas podem controlar dispositivos, o Home Assistant recomenda expor menos de 25 entidades e a janela de contexto padrão é de 8k tokens; casas maiores precisam de uma janela maior e mais RAM. Detalhes: [documentação do Home Assistant sobre o Ollama](https://www.home-assistant.io/integrations/ollama/) e [conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration).',
+          '**Limites da integração Ollama:** só modelos com suporte a ferramentas podem controlar dispositivos, o Home Assistant orienta expor apenas as entidades que o assistente deve usar (modelos locais menores cometem mais erros), o modelo padrão é o qwen3:4b-instruct e a janela de contexto padrão é de 8k tokens; casas maiores precisam de uma janela maior e mais RAM. Detalhes: [documentação do Home Assistant sobre o Ollama](https://www.home-assistant.io/integrations/ollama/) e [conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration).',
           '**Mantenha o Home-LLM local:** o [Home-LLM](https://github.com/acon96/home-llm) também pode apontar para APIs na nuvem (estilo OpenAI e Anthropic); o README avisa que elas enviam seus dados, inclusive o estado das entidades expostas, pela internet. Escolha o backend llama.cpp, Ollama ou um servidor próprio para continuar offline.',
+          '**Ative o controle de dispositivos:** na integração Ollama, um novo agente de conversa começa sem nenhum [conjunto de ferramentas de IA](https://www.home-assistant.io/integrations/llm/); por isso, selecione “Device control” na opção de ferramentas de IA. O conjunto separado “Home Assistant” pode alterar o sistema inteiro sem perguntar e é voltado a administradores; deixe-o desligado no controle por voz do dia a dia.',
+          '**Alternativa da comunidade:** a integração HACS [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm) também se conecta a servidores compatíveis com OpenAI, como llama.cpp, LM Studio e vLLM. A PromptQuorum não a testou.',
           '**Escolhendo o modelo:** para sugestões e tamanhos, veja [melhores modelos LLM locais para controlar a casa](/pt/smart-home/best-local-llm-models-smart-home) e [modelos de linguagem pequenos para a casa inteligente](/pt/smart-home/local-small-language-models-smart-home).',
         ],
       },
@@ -1795,6 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Uma máquina basta:** um mini PC pode hospedar o Home Assistant mais um modelo pequeno via Ollama. Para escolhas, veja [melhores mini PCs para Home Assistant + IA local](/pt/smart-home/best-mini-pc-home-assistant-local-ai).',
           '**A latência escala com o hardware:** modelos maiores e inferência só em CPU respondem mais devagar; uma GPU ou iGPU/NPU moderna encurta a distância até um assistente ágil. Para VRAM e tamanho de modelo, veja [melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home).',
+          '**Comandos simples podem dispensar o modelo:** o Assist tem a configuração [“Prefer handling commands locally”](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/) (preferir tratar comandos localmente), ativada por padrão. O agente nativo do Home Assistant executa na hora os comandos que entende, e o LLM recebe o restante.',
           '**Escolha o modelo para a tarefa:** o controle da casa premia modelos pequenos, rápidos e com function-calling em vez do maior disponível — veja [melhores modelos LLM locais para o controle da casa inteligente](/pt/smart-home/best-local-llm-models-smart-home).',
         ],
       },
@@ -1825,7 +1863,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Uma casa inteligente com LLM local roda em uma Raspberry Pi?', a: 'Uma Raspberry Pi roda bem o Home Assistant, mas a inferência de LLM em uma Pi se limita a modelos muito pequenos e é lenta. Para um assistente com LLM local ágil, um mini PC com iGPU/NPU capaz ou uma GPU dedicada é a melhor opção.' },
           { q: 'O que é o Home-LLM para Home Assistant?', a: 'O Home-LLM é uma integração personalizada criada pela comunidade (listada como "Local LLM Integration"), instalada via HACS, que permite a um modelo local entender comandos e controlar dispositivos, com suporte a voz, chat e AI Tasks. Ele oferece um backend llama.cpp embutido, Ollama e servidores compatíveis com OpenAI, como LM Studio ou vLLM, e traz seus próprios modelos pequenos, como Home-Llama-3.2-3B e Home-FunctionGemma-270m. Exige Home Assistant 2026.5.0 ou mais recente.' },
           { q: 'Qual é o melhor LLM para o Home Assistant?', a: 'Não existe um único melhor modelo; depende do seu hardware. Com a integração Ollama, escolha um modelo pequeno com suporte a ferramentas, geralmente de 3B a 8B. Em hardware muito modesto, como um Raspberry Pi, o projeto Home-LLM oferece o Home-Llama-3.2-3B e o mais leve Home-FunctionGemma-270m. Veja o guia dos melhores modelos LLM locais para casa inteligente para as opções atuais.' },
-          { q: 'O Home Assistant pode usar um LLM local sem o Ollama?', a: 'Sim. A integração Home-LLM pode rodar modelos diretamente pelo backend llama.cpp embutido ou se conectar a qualquer servidor compatível com OpenAI, como LM Studio ou vLLM. A integração oficial do Ollama é o caminho mais simples se você já tem um servidor Ollama.' },
+          { q: 'O Home Assistant pode usar um LLM local sem o Ollama?', a: 'Sim. Desde o Home Assistant 2026.8, a integração llama.cpp nativa se conecta a llama.cpp, LM Studio, vLLM e outros servidores com API de chat completions compatível com OpenAI. O Home-LLM é outra opção e pode rodar modelos diretamente pelo backend llama.cpp embutido. A integração do Ollama continua sendo o caminho mais simples se você já tem um servidor Ollama.' },
+          { q: 'Posso usar o LM Studio com o Home Assistant?', a: 'Sim. Adicione a integração llama.cpp nativa (Home Assistant 2026.8 ou mais recente), inicie o servidor no LM Studio e informe a URL, normalmente http://localhost:1234/v1. Se o Home Assistant rodar em outro dispositivo, ative “Serve on Local Network” no LM Studio e use o endereço IP desse computador. A PromptQuorum não testou essa configuração.' },
         ],
       },
       relatedReading: {
@@ -1852,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: 'LLM local' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: 'Automação residencial' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1869,7 +1908,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Uma casa inteligente com LLM local roda em uma Raspberry Pi?', acceptedAnswer: { '@type': 'Answer', text: 'Uma Pi roda bem o Home Assistant, mas a inferência de LLM em uma Pi se limita a modelos muito pequenos e lentos. Um mini PC com iGPU/NPU capaz ou GPU dedicada é melhor.' } },
         { '@type': 'Question', name: 'O que é o Home-LLM para Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'O Home-LLM é uma integração da comunidade via HACS que permite a um modelo local controlar dispositivos do Home Assistant, com backend llama.cpp embutido, suporte a Ollama e servidores compatíveis com OpenAI, e modelos pequenos próprios.' } },
         { '@type': 'Question', name: 'Qual é o melhor LLM para o Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Não há um único melhor modelo: um de 3B a 8B com ferramentas na integração Ollama, ou Home-Llama-3.2-3B / Home-FunctionGemma-270m via Home-LLM em hardware modesto.' } },
-        { '@type': 'Question', name: 'O Home Assistant pode usar um LLM local sem o Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. O Home-LLM roda modelos com llama.cpp embutido ou se conecta a servidores compatíveis com OpenAI, como LM Studio ou vLLM, sem precisar do Ollama.' } },
+        { '@type': 'Question', name: 'O Home Assistant pode usar um LLM local sem o Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Desde o Home Assistant 2026.8, a integração llama.cpp nativa se conecta a llama.cpp, LM Studio, vLLM e outros servidores com API de chat completions compatível com OpenAI. O Home-LLM é outra opção e pode rodar modelos diretamente pelo backend llama.cpp embutido. A integração do Ollama continua sendo o caminho mais simples se você já tem um servidor Ollama.' } },
+        { '@type': 'Question', name: 'Posso usar o LM Studio com o Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Adicione a integração llama.cpp nativa (Home Assistant 2026.8 ou mais recente), inicie o servidor no LM Studio e informe a URL, normalmente http://localhost:1234/v1. Se o Home Assistant rodar em outro dispositivo, ative “Serve on Local Network” no LM Studio e use o endereço IP desse computador. A PromptQuorum não testou essa configuração.' } },
       ],
     },
   },
@@ -1877,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-19',
     theme: 'Local AI & LLMs in the Smart Home',
     title: '用本地LLM运行你的智能家居（2026指南）',
@@ -1906,15 +1946,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '可以用本地LLM运行智能家居吗？',
         answer:
-          '可以。Home Assistant 与 Ollama 集成，使本地托管的模型充当对话代理，把自然语言请求转化为设备操作。模型在你自己的硬件上运行，因此控制和自动化无需云端即可工作，数据也不出家门。迷你 PC 上的小型模型就足以应付家庭控制。',
+          '可以。Home Assistant 与 Ollama 集成，使本地托管的模型充当对话代理，把自然语言请求转化为设备操作。模型在你自己的硬件上运行，因此使用下载到本地的模型和本地后端时，控制和自动化无需云端 AI 服务即可工作。迷你 PC 上的小型模型就足以应付家庭控制。',
         bullets: [
           'Home Assistant + Ollama = 本地模型作为对话代理',
           '自然语言控制：“把厨房调暗并烧水”',
           '超越僵硬 if-then 的情境化自动化',
-          '在你的硬件上离线运行：无云端、无日志记录',
+          '在你的硬件上离线运行：无需云端 AI 服务',
           '迷你 PC 上的小型函数调用模型即可应付家庭控制',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1939,10 +1979,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Home Assistant 内置 Ollama 集成；本地模型成为对话代理',
-          '有两条路径：内置的 Ollama 集成，或通过 HACS 安装的社区 Home-LLM 集成',
+          '有三条路径：内置的 Ollama 集成、面向 LM Studio、vLLM 或 llama.cpp 服务器的内置 llama.cpp 集成（Home Assistant 2026.8 及以上），或通过 HACS 安装的社区 Home-LLM 集成',
           '你用自然语言控制设备，而不必记住精确的指令短语',
           '模型可执行僵硬规则无法表达的情境化自动化',
-          '一切都在你的硬件上运行：无云端，使用数据不出家门',
+          '使用本地后端时，模型在你的硬件上运行，指令不会发送给云端 AI 服务',
           '迷你 PC 上的小型函数调用模型即可；GPU 或强力 iGPU/NPU 可降低延迟',
           '搭建顺序：先 Home Assistant，再 Ollama，然后连接对话代理，最后添加本地语音',
         ],
@@ -1955,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**对话代理：** 你说或输入“把客厅弄得温馨些”，模型就把该意图映射为具体的设备调用——调暗灯光、设为暖色、放下百叶窗。',
           '**自动化大脑：** 不是一个触发→一个动作，模型能权衡情境：时间、谁在家、传感器状态，以及一个自然语言目标。',
-          '**从设计上本地化：** 模型通过 Ollama 在你自己的机器上运行，因此你的指令和家中状态都不会发给第三方。',
+          '**从设计上本地化：** 模型通过 Ollama 在你自己的机器上运行，因此你的指令和家中状态都不会发给第三方。Ollama 还提供在其服务器上运行的[云端模型](https://docs.ollama.com/cloud)，因此请选择下载到你自己机器上的模型。',
         ],
       },
       why2026: {
@@ -1985,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'home-llm-vs-ollama',
         title: 'Home-LLM 与 Ollama 集成：该选哪条路径',
         content:
-          '**Home Assistant 有两种运行本地大模型的方式：内置的 Ollama 集成，或通过 HACS 安装的社区 Home-LLM 集成。** 在迷你电脑上使用通用模型选 Ollama；想在配置较低的设备上使用专门训练的小模型，或使用无需单独服务器的内置 llama.cpp 后端，则选 Home-LLM。',
+          '**Home Assistant 有三种运行本地大模型的方式：内置的 Ollama 集成、2026.8 新增的内置 [llama.cpp 集成](https://www.home-assistant.io/integrations/llama_cpp/)，或通过 HACS 安装的社区 Home-LLM 集成。** 在迷你电脑上使用通用模型选 Ollama；已经用 llama.cpp、LM Studio、vLLM 或其他 OpenAI 兼容服务器提供模型，选 llama.cpp；在配置较低的设备上使用专门训练的小模型，选 Home-LLM。',
         columns: ['项目', 'Ollama 集成', 'Home-LLM'],
         rows: [
           { '项目': '来源', 'Ollama 集成': 'Home Assistant 内置（2024.4 起）', 'Home-LLM': '社区 HACS 集成' },
@@ -1996,8 +2036,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '适用场景', 'Ollama 集成': '迷你电脑上的通用模型', 'Home-LLM': '配置较低设备上的超小模型' },
         ],
         items: [
-          '**Ollama 集成的限制：** 只有支持工具调用的模型才能控制设备，Home Assistant 建议暴露的实体少于 25 个，默认上下文窗口为 8k 令牌，较大的家庭需要更大的窗口和更多内存。详情见 [Home Assistant 的 Ollama 文档](https://www.home-assistant.io/integrations/ollama/)和[将 Ollama 连接到 Home Assistant](/zh/smart-home/home-assistant-ollama-integration)。',
+          '**Ollama 集成的限制：** 只有支持工具调用的模型才能控制设备，Home Assistant 建议只暴露你希望助手使用的实体（较小的本地模型更容易出错），默认模型为 qwen3:4b-instruct，默认上下文窗口为 8k 令牌，较大的家庭需要更大的窗口和更多内存。详情见 [Home Assistant 的 Ollama 文档](https://www.home-assistant.io/integrations/ollama/)和[将 Ollama 连接到 Home Assistant](/zh/smart-home/home-assistant-ollama-integration)。',
           '**让 Home-LLM 保持本地：** [Home-LLM](https://github.com/acon96/home-llm) 也可以接入云端 API（OpenAI 和 Anthropic 风格）；其 README 提醒，这些接口会通过互联网发送你的数据，包括已暴露实体的状态。选择 llama.cpp、Ollama 或自托管服务器后端即可保持离线。',
+          '**开启设备控制：** 在 Ollama 集成中，新建的对话代理默认不带任何 [AI 工具集](https://www.home-assistant.io/integrations/llm/)，因此需要在其 AI 工具选项中选择“Device control”。另一个“Home Assistant”工具集可以不经确认就改动整个系统，仅供管理员使用，日常语音控制请保持关闭。',
+          '**社区替代方案：** HACS 集成 [Local OpenAI LLM](https://github.com/skye-harris/hass_local_openai_llm) 同样可连接 llama.cpp、LM Studio、vLLM 等 OpenAI 兼容服务器。PromptQuorum 未对其进行测试。',
           '**选择模型：** 推荐与大小请参阅[智能家居控制的最佳本地大模型](/zh/smart-home/best-local-llm-models-smart-home)和[智能家居小语言模型](/zh/smart-home/local-small-language-models-smart-home)。',
         ],
       },
@@ -2029,6 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**一台机器就够：** 一台迷你 PC 可同时托管 Home Assistant 和通过 Ollama 的小型模型。选购见[Home Assistant + 本地AI 的最佳迷你 PC](/zh/smart-home/best-mini-pc-home-assistant-local-ai)。',
           '**延迟随硬件而变：** 更大的模型和纯 CPU 推理响应更慢；GPU 或现代 iGPU/NPU 能把差距缩短到一个利落的助手。VRAM 与模型规模见[本地智能家居的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home)。',
+          '**简单指令可以不经过模型：** Assist 有一项默认开启的设置[“Prefer handling commands locally”](https://www.home-assistant.io/voice_control/assist_create_open_ai_personality/)（优先在本地处理指令）。Home Assistant 内置代理能听懂的指令会立即执行，其余交给大模型。',
           '**按任务选模型：** 家庭控制更看重小而快、支持函数调用的模型，而非最大的——参见[智能家居控制的最佳本地LLM模型](/zh/smart-home/best-local-llm-models-smart-home)。',
         ],
       },
@@ -2059,7 +2102,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '本地LLM智能家居能在 Raspberry Pi 上运行吗？', a: 'Raspberry Pi 能很好地运行 Home Assistant，但 Pi 上的 LLM 推理仅限于非常小且缓慢的模型。要获得利落的本地LLM助手，配备强力 iGPU/NPU 或独立 GPU 的迷你 PC 是更好的选择。' },
           { q: 'Home Assistant 的 Home-LLM 是什么？', a: 'Home-LLM 是社区开发、通过 HACS 安装的自定义集成（显示为“Local LLM Integration”），可让本地模型理解指令并控制设备，支持语音、聊天和 AI 任务。它支持内置 llama.cpp 后端、Ollama，以及 LM Studio、vLLM 等 OpenAI 兼容服务器，并自带 Home-Llama-3.2-3B 和 Home-FunctionGemma-270m 等小模型。需要 Home Assistant 2026.5.0 或更高版本。' },
           { q: 'Home Assistant 最适合用哪个大模型？', a: '没有唯一的最佳模型，取决于你的硬件。使用 Ollama 集成时，选择支持工具调用的小模型，通常为 3B 到 8B。在树莓派等配置很低的设备上，Home-LLM 项目提供 Home-Llama-3.2-3B 和更轻量的 Home-FunctionGemma-270m。最新选项请参阅智能家居本地大模型指南。' },
-          { q: 'Home Assistant 不用 Ollama 能使用本地大模型吗？', a: '可以。Home-LLM 集成可通过内置的 llama.cpp 后端直接运行模型，也可连接 LM Studio、vLLM 等任何 OpenAI 兼容服务器。如果你已经在运行 Ollama 服务器，官方 Ollama 集成是最简单的路径。' },
+          { q: 'Home Assistant 不用 Ollama 能使用本地大模型吗？', a: '可以。自 Home Assistant 2026.8 起，内置的 llama.cpp 集成可连接 llama.cpp、LM Studio、vLLM 以及其他提供 OpenAI 兼容 chat completions API 的服务器。Home-LLM 是另一种选择，可通过内置的 llama.cpp 后端直接运行模型。如果你已经在运行 Ollama 服务器，Ollama 集成仍是最简单的路径。' },
+          { q: 'Home Assistant 可以使用 LM Studio 吗？', a: '可以。添加内置的 llama.cpp 集成（Home Assistant 2026.8 或更高版本），在 LM Studio 中启动服务器并填入其地址，通常为 http://localhost:1234/v1 。如果 Home Assistant 运行在另一台设备上，请在 LM Studio 中开启“Serve on Local Network”，并使用那台电脑的 IP 地址。PromptQuorum 未测试过此配置。' },
         ],
       },
       relatedReading: {
@@ -2086,7 +2130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-12',
       about: [{ '@type': 'Thing', name: '本地LLM' }, { '@type': 'Thing', name: 'Home Assistant' }, { '@type': 'Thing', name: 'Ollama' }, { '@type': 'Thing', name: '家庭自动化' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2103,7 +2147,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '本地LLM智能家居能在 Raspberry Pi 上运行吗？', acceptedAnswer: { '@type': 'Answer', text: 'Pi 能很好地运行 Home Assistant，但 Pi 上的 LLM 推理仅限于非常小且缓慢的模型。配备强力 iGPU/NPU 或独立 GPU 的迷你 PC 更好。' } },
         { '@type': 'Question', name: 'Home Assistant 的 Home-LLM 是什么？', acceptedAnswer: { '@type': 'Answer', text: 'Home-LLM 是通过 HACS 安装的社区集成，让本地模型控制 Home Assistant 设备，支持内置 llama.cpp、Ollama 和 OpenAI 兼容服务器，并自带小模型。' } },
         { '@type': 'Question', name: 'Home Assistant 最适合用哪个大模型？', acceptedAnswer: { '@type': 'Answer', text: '没有唯一最佳模型：Ollama 集成选支持工具调用的 3B–8B 模型；低配设备可通过 Home-LLM 使用 Home-Llama-3.2-3B 或 Home-FunctionGemma-270m。' } },
-        { '@type': 'Question', name: 'Home Assistant 不用 Ollama 能使用本地大模型吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。Home-LLM 通过内置 llama.cpp 运行模型，或连接 LM Studio、vLLM 等 OpenAI 兼容服务器，无需 Ollama。' } },
+        { '@type': 'Question', name: 'Home Assistant 不用 Ollama 能使用本地大模型吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。自 Home Assistant 2026.8 起，内置的 llama.cpp 集成可连接 llama.cpp、LM Studio、vLLM 以及其他提供 OpenAI 兼容 chat completions API 的服务器。Home-LLM 是另一种选择，可通过内置的 llama.cpp 后端直接运行模型。如果你已经在运行 Ollama 服务器，Ollama 集成仍是最简单的路径。' } },
+        { '@type': 'Question', name: 'Home Assistant 可以使用 LM Studio 吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。添加内置的 llama.cpp 集成（Home Assistant 2026.8 或更高版本），在 LM Studio 中启动服务器并填入其地址，通常为 http://localhost:1234/v1 。如果 Home Assistant 运行在另一台设备上，请在 LM Studio 中开启“Serve on Local Network”，并使用那台电脑的 IP 地址。PromptQuorum 未测试过此配置。' } },
       ],
     },
   },
