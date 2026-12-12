@@ -7697,81 +7697,81 @@
   {
     "lang": "en",
     "title": "Local LLM vs Cloud API: When to Use Each (2026 Trade-offs)",
-    "excerpt": "100% private, $0/token, but 10x slower than GPT-5.6 and no real-time data. Trade-off table: which tasks go local, which go cloud. Speed, cost, VRAM covered.",
+    "excerpt": "Local LLM limits vs cloud APIs: quality, speed, memory, context length, live data and setup. Trade-off table on which tasks stay local and which go cloud.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Lokales LLM vs Cloud API: Wann welches verwenden (2026 Vergleich)",
-    "excerpt": "Grenzen lokaler LLMs 2026: Kontextfenster, Reasoning-Lücken und Hardware-Engpässe. Was lokale Modelle nicht können und wann Cloud-APIs besser sind.",
+    "excerpt": "Grenzen lokaler LLMs gegenüber Cloud-APIs: Qualität, Tempo, Speicher, Kontextlänge und Live-Daten. Tabelle: was lokal bleibt und was in die Cloud gehört.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "LLM Local vs API Cloud : Quand utiliser lequel (Comparatif 2026)",
-    "excerpt": "Local = données 100% privées, 0 € par token, 10x plus lent. Cloud = 50–150 tokens/s, 0,01–0,05 € par 1K tokens, accès web. Tableau comparatif complet + guide décisionnel.",
+    "excerpt": "Limites d'un LLM local face aux API cloud : qualité, vitesse, mémoire, contexte et actualité. Tableau : quoi garder en local ou dans le cloud.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルLLM vs クラウドAPI：いつどちらを使うべきか（2026年比較）",
-    "excerpt": "ローカル=100%プライバシー・無料・10倍遅い。クラウド=毎秒50–150トークン・1000トークン0.01–0.05ドル・ウェブ検索可。全比較表とAI使い分けガイド。",
+    "excerpt": "ローカルLLMとクラウドAPIを比較。品質、速度、メモリ、コンテキスト長、最新情報の限界と、どの作業をローカルに残しクラウドに任せるかを表で整理します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "本地LLM vs 云API：何时使用哪个（2026年权衡分析）",
-    "excerpt": "本地LLM=100%隐私、免费、速度慢10倍。云API=每秒50–150词元、1K词元0.01–0.05美元、支持网络搜索。完整对比表+选择指南。",
+    "excerpt": "本地LLM与云端API对比：质量、速度、内存、上下文长度和实时信息的限制一次讲清。附表格说明哪些任务适合留在本地，哪些更适合交给云端处理，并解答常见问题。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "LLM Local vs API en la Nube: Cuándo Usar Cada Uno (Comparativa 2026)",
-    "excerpt": "100% privado y $0/token, pero 10× más lento que GPT-5.6 y sin datos en tiempo real. Tabla: qué tareas van en local y cuáles en la nube. Velocidad, costo y VRAM.",
+    "excerpt": "Límites de un LLM local frente a las API en la nube: calidad, velocidad, memoria, contexto y datos en vivo. Tabla de qué tareas dejar en local y cuáles no.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "LLM Local vs API na Nuvem: Quando Usar Cada Um (Comparativo 2026)",
-    "excerpt": "Limitações de LLMs locais 2026: lacunas de raciocínio, hardware e velocidade. O que modelos locais não conseguem fazer e quando APIs na nuvem são melhores.",
+    "excerpt": "Limites de um LLM local frente às APIs na nuvem: qualidade, velocidade, memória, contexto e dados ao vivo. Tabela do que fica local ou vai à nuvem.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "⁨LLM⁩ المحلي مقابل واجهة ⁨API⁩ السحابية: متى تستخدم كلًا منهما (مقارنة ⁨2026⁩)",
-    "excerpt": "⁨LLM⁩ المحلي خاص ⁨100%⁩ وبلا تكلفة لكل رمز، لكنه أبطأ بـ ⁨10⁩× من ⁨GPT-5.6⁩ وبلا بيانات فورية. جدول يحدد أي المهام للمحلي وأيها يحتاج السحابة.",
+    "excerpt": "قيود نموذج LLM المحلي مقارنة بواجهات API السحابية: الجودة والسرعة والذاكرة وطول السياق والبيانات الآنية، مع جدول يوضح المهام المناسبة لكل منهما.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 LLM vs 클라우드 API: 각각의 적합한 사용 시기 (2026년 트레이드오프)",
-    "excerpt": "100% 비공개, 토큰당 $0이지만 GPT-5.6보다 10배 느리고 실시간 데이터가 없습니다. 트레이드오프 표: 어떤 작업은 로컬에, 어떤 작업은 클라우드에. 속도, 비용, VRAM 포함.",
+    "excerpt": "로컬 LLM과 클라우드 API를 비교합니다. 품질, 속도, 메모리, 컨텍스트 길이, 실시간 정보의 한계와 어떤 작업을 로컬에 두고 클라우드에 맡길지 표로 정리했습니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/local-llm-limitations",
     "cluster": "local-llms"
   },
@@ -36049,7 +36049,7 @@
     "title": "Piper vs Kokoro TTS (2026): Which Local Voice Engine Should You Use?",
     "excerpt": "Piper vs Kokoro TTS compared: Piper is faster and lighter (runs on a Raspberry Pi, no GPU); Kokoro (82M params) sounds more natural. License, install commands, and which to pick.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36058,7 +36058,7 @@
     "title": "Piper vs Kokoro TTS (2026): Welche lokale Sprach-Engine sollten Sie nutzen?",
     "excerpt": "Piper vs Kokoro TTS im Vergleich: Piper ist schneller und leichter (läuft auf einem Raspberry Pi, ohne GPU); Kokoro (82M Parameter) klingt natürlicher. Lizenz, Installationsbefehle und welche Sie wählen sollten.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36067,7 +36067,7 @@
     "title": "Piper vs Kokoro TTS (2026) : quel moteur vocal local choisir ?",
     "excerpt": "Piper vs Kokoro TTS comparés : Piper est plus rapide et plus léger (tourne sur Raspberry Pi, sans GPU) ; Kokoro (82M paramètres) sonne plus naturel. Licence, commandes d'installation, et lequel choisir.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36076,7 +36076,7 @@
     "title": "Piper vs Kokoro TTS(2026):どちらのローカル音声エンジンを使うべきか",
     "excerpt": "Piper vs Kokoro TTSを比較:Piperはより高速で軽量(Raspberry Piで動作、GPU不要)。Kokoro(8,200万パラメータ)はより自然に聞こえる。ライセンス、インストールコマンド、選び方。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36085,7 +36085,7 @@
     "title": "Piper vs Kokoro TTS(2026):该用哪个本地语音引擎?",
     "excerpt": "Piper 与 Kokoro TTS 对比:Piper 更快更轻量(可在树莓派上运行,无需 GPU);Kokoro(8200 万参数)听起来更自然。许可证、安装命令,以及如何选择。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36094,7 +36094,7 @@
     "title": "Piper vs Kokoro TTS (2026): ¿Qué motor de voz local deberías usar?",
     "excerpt": "Piper vs Kokoro TTS comparados: Piper es más rápido y ligero (funciona en Raspberry Pi, sin GPU); Kokoro (82M parámetros) suena más natural. Licencia, comandos de instalación y cuál elegir.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36103,7 +36103,7 @@
     "title": "Piper vs Kokoro TTS (2026): Qual Mecanismo de Voz Local Usar?",
     "excerpt": "Piper vs Kokoro TTS comparados: o Piper é mais rápido e leve (roda em Raspberry Pi, sem GPU); o Kokoro (82M parâmetros) soa mais natural. Licença, comandos de instalação e qual escolher.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36112,7 +36112,7 @@
     "title": "Piper مقابل Kokoro TTS (2026): أي محرك صوت محلي يجب أن تستخدم؟",
     "excerpt": "مقارنة Piper و Kokoro TTS: Piper أسرع وأخف (يعمل على Raspberry Pi دون GPU)؛ يبدو Kokoro (82 مليون معلمة) أكثر طبيعية. الترخيص وأوامر التثبيت وأيهما تختار.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -36121,7 +36121,7 @@
     "title": "Piper vs Kokoro TTS(2026): 어떤 로컬 음성 엔진을 사용해야 합니까?",
     "excerpt": "Piper와 Kokoro TTS 비교: Piper는 더 빠르고 가볍습니다(Raspberry Pi에서 GPU 없이 실행). Kokoro(8,200만 파라미터)는 더 자연스럽게 들립니다. 라이선스, 설치 명령어, 선택 방법.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/piper-vs-kokoro-tts",
     "cluster": "power-local-llm"
   },
@@ -56218,7 +56218,7 @@
     "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
     "excerpt": "Kilo Code is a free, open-source (MIT) AI coding agent for VS Code, JetBrains, and CLI that supports local models via Ollama and LM Studio. Now owned by Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56227,7 +56227,7 @@
     "title": "Kilo Code Review: Der Open-Source-Coding-Agent, jetzt bei Anaconda",
     "excerpt": "Kilo Code ist ein kostenloser, quelloffener (MIT) KI-Coding-Agent für VS Code, JetBrains und CLI mit lokaler Modellunterstützung über Ollama. Jetzt im Besitz von Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56236,7 +56236,7 @@
     "title": "Kilo Code : l'agent de codage open source désormais détenu par Anaconda",
     "excerpt": "Kilo Code est un agent de codage IA gratuit et open source (MIT) pour VS Code, JetBrains et CLI, avec support des modèles locaux via Ollama. Désormais détenu par Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56245,7 +56245,7 @@
     "title": "Kilo Codeレビュー：Anacondaが買収したオープンソースのコーディングエージェント",
     "excerpt": "Kilo Codeは、VS Code、JetBrains、CLI向けの無料オープンソース（MIT）AIコーディングエージェントで、Ollama経由のローカルモデルをサポートします。現在はAnacondaの傘下です。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56254,7 +56254,7 @@
     "title": "Kilo Code评测：现已被Anaconda收购的开源编码代理",
     "excerpt": "Kilo Code是一款面向VS Code、JetBrains和CLI的免费开源（MIT）AI编码代理，通过Ollama支持本地模型，现已被Anaconda收购。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56263,7 +56263,7 @@
     "title": "Kilo Code: el agente de codificación open source ahora propiedad de Anaconda",
     "excerpt": "Kilo Code es un agente de codificación con IA gratuito y open source (MIT) para VS Code, JetBrains y CLI, con soporte de modelos locales vía Ollama. Ahora propiedad de Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56272,7 +56272,7 @@
     "title": "Kilo Code: o agente de codificação open source agora da Anaconda",
     "excerpt": "O Kilo Code é um agente de codificação com IA gratuito e open source (MIT) para VS Code, JetBrains e CLI, com suporte a modelos locais via Ollama. Agora pertence à Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56281,7 +56281,7 @@
     "title": "مراجعة Kilo Code: وكيل البرمجة مفتوح المصدر الذي استحوذت عليه Anaconda",
     "excerpt": "Kilo Code وكيل برمجة بالذكاء الاصطناعي مجاني ومفتوح المصدر (MIT) لـ VS Code وJetBrains وCLI، ويدعم النماذج المحلية عبر Ollama. أصبح الآن مملوكًا لشركة Anaconda.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -56290,7 +56290,7 @@
     "title": "Kilo Code 리뷰: 이제 Anaconda가 인수한 오픈소스 코딩 에이전트",
     "excerpt": "Kilo Code는 VS Code, JetBrains, CLI용 무료 오픈소스(MIT) AI 코딩 에이전트로, Ollama를 통한 로컬 모델을 지원합니다. 현재는 Anaconda가 소유하고 있습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/kilo-code-review",
     "cluster": "power-local-llm"
   },
@@ -63427,7 +63427,7 @@
     "title": "Orca Review: Open-Source Agent IDE for Parallel Coding Agents",
     "excerpt": "Orca review: free, open-source (MIT) agent IDE for macOS, Windows and Linux. Runs Claude Code, Codex and more in parallel git worktrees with diff review.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63436,7 +63436,7 @@
     "title": "Orca Review: Open-Source-Agenten-IDE für parallele Coding-Agenten",
     "excerpt": "Orca Review: kostenlose, quelloffene (MIT) Agenten-IDE für macOS, Windows und Linux. Führt Claude Code und Codex parallel in Git-Worktrees aus.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63445,7 +63445,7 @@
     "title": "Orca Review : IDE d'agents open source pour agents de code parallèles",
     "excerpt": "Orca Review : IDE d'agents gratuit et open source (MIT) pour macOS, Windows et Linux. Exécute Claude Code et Codex en parallèle dans des git worktrees.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63454,7 +63454,7 @@
     "title": "Orcaレビュー：並列コーディングエージェント向けオープンソースIDE",
     "excerpt": "Orcaレビュー：macOS・Windows・Linux向けの無料オープンソース（MIT）エージェントIDE。Claude CodeやCodexをgit worktreeで並列実行します。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63463,7 +63463,7 @@
     "title": "Orca 评测：面向并行编程 Agent 的开源 Agent IDE",
     "excerpt": "Orca 评测：面向 macOS、Windows 和 Linux 的免费开源（MIT）Agent IDE，可在 git worktree 中并行运行 Claude Code、Codex 等。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63472,7 +63472,7 @@
     "title": "Orca Review: IDE de agentes de código abierto para agentes de programación en paralelo",
     "excerpt": "Orca review: IDE de agentes gratuito y de código abierto (MIT) para macOS, Windows y Linux. Ejecuta Claude Code y Codex en paralelo en git worktrees.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63481,7 +63481,7 @@
     "title": "Orca Review: IDE de agentes de código aberto para agentes de programação em paralelo",
     "excerpt": "Orca review: IDE de agentes gratuita e de código aberto (MIT) para macOS, Windows e Linux. Executa Claude Code e Codex em paralelo em git worktrees.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63490,7 +63490,7 @@
     "title": "مراجعة Orca: بيئة IDE مفتوحة المصدر للوكلاء تشغّل وكلاء البرمجة بالتوازي",
     "excerpt": "مراجعة Orca: بيئة IDE مجانية ومفتوحة المصدر (MIT) للوكلاء على macOS وWindows وLinux، تشغّل Claude Code وCodex بالتوازي في git worktrees مع مراجعة الفروق.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
@@ -63499,7 +63499,7 @@
     "title": "Orca 리뷰: 병렬 코딩 에이전트를 위한 오픈소스 에이전트 IDE",
     "excerpt": "Orca 리뷰: macOS, Windows, Linux용 무료 오픈소스(MIT) 에이전트 IDE. Claude Code, Codex 등을 git worktree에서 병렬 실행합니다.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/orca-review",
     "cluster": "power-local-llm"
   },
