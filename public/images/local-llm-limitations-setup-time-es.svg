@@ -3,7 +3,7 @@
 
   <!-- Title -->
   <text x="400" y="28" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle">Tiempo de configuraci&#xf3;n: local vs nube</text>
-  <text x="400" y="47" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#49454F" text-anchor="middle">La configuraci&#xf3;n local lleva de 20 a 40 minutos; las API en la nube est&#xe1;n listas en 5 minutos</text>
+  <text x="400" y="47" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#49454F" text-anchor="middle">Local: unos 10–40 minutos; API en la nube: unos 5 (estimaciones)</text>
 
   <!-- Left panel: Local (purple) -->
   <rect x="18" y="58" width="370" height="272" rx="6" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
@@ -24,7 +24,7 @@
 
   <!-- Total time -->
   <rect x="32" y="250" width="336" height="50" rx="3" fill="#F5F5F5" stroke="#E8DEF8" stroke-width="1"/>
-  <text x="203" y="270" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#6750A4" text-anchor="middle">&#x23f1; Total: 20&#x2013;40 minutos</text>
+  <text x="203" y="270" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#6750A4" text-anchor="middle">⏱ Total: unos 10–40 minutos</text>
   <text x="203" y="290" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">+  mantenimiento continuo (actualizaciones, arreglos de controladores)</text>
 
   <!-- Right panel: Cloud (green) -->
@@ -46,8 +46,8 @@
 
   <!-- Total time -->
   <rect x="426" y="250" width="336" height="50" rx="3" fill="#F5F5F5" stroke="#E8DEF8" stroke-width="1"/>
-  <text x="597" y="270" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#34A853" text-anchor="middle">&#x23f1; Total: 5 minutos</text>
-  <text x="597" y="290" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">Cero mantenimiento, actualizaciones autom&#xe1;ticas</text>
+  <text x="597" y="270" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#34A853" text-anchor="middle">⏱ Total: unos 5 minutos</text>
+  <text x="597" y="290" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">Sin mantenimiento local; lo hace el proveedor</text>
 
   <!-- "vs" divider -->
   <text x="400" y="175" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" fill="#79747E" text-anchor="middle">vs</text>
