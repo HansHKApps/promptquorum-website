@@ -233,6 +233,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '@type': 'Question',
+            name: 'What is the best small LLM for coding?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'For 4-6 GB RAM, the pick on this page for English reasoning and coding help is Phi-4 Mini 3.8B (`ollama run phi4-mini`). Models around 4B handle basic coding and code explanations; large-scale or nuanced code generation is noticeably weaker than with 7-9B models. For bigger tasks see [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding).',
+            },
+          },
+          {
+            '@type': 'Question',
             name: 'Is there a Qwen4 small model for 8 GB machines yet?',
             acceptedAnswer: {
               '@type': 'Answer',
@@ -558,6 +566,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: 'Yes for simple RAG. Qwen3.5 4B and Phi-4 Mini can answer questions over retrieved document chunks reliably. For RAG over large knowledge bases requiring multi-hop reasoning, 7B+ models perform more consistently. GPT4All\'s LocalDocs feature runs a small model for document Q&A and works well for personal document collections.',
             },
             {
+              q: 'What is the best small LLM for coding?',
+              a: 'For 4-6 GB RAM, the pick on this page for English reasoning and coding help is Phi-4 Mini 3.8B (`ollama run phi4-mini`). Models around 4B handle basic coding and code explanations; large-scale or nuanced code generation is noticeably weaker than with 7-9B models. For bigger tasks see [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding).',
+            },
+            {
               q: 'Is there a Qwen4 small model for 8 GB machines yet?',
               a: 'Not as of this update. The official [Qwen4 repository](https://github.com/QwenLM/Qwen4) lists Qwen4-35B-A3B (added 4 December 2026) as the only open Qwen4 model, and it is far too large for an 8 GB machine. Until Qwen publishes smaller Qwen4 weights, the picks on this page stay the practical choice. PromptQuorum has not tested Qwen4.',
             },
@@ -775,6 +787,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '@type': 'Question',
+            name: '¿Cuál es el mejor LLM pequeño para programar?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Para 4-6 GB de RAM, la elección de esta página para razonamiento en inglés y ayuda con código es Phi-4 Mini 3.8B (`ollama run phi4-mini`). Los modelos de unos 4B sirven para código básico y para explicar fragmentos; la generación de código extensa o matizada es claramente más débil que con modelos de 7-9B. Para tareas mayores, consulta [los mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding).',
+            },
+          },
+          {
+            '@type': 'Question',
             name: '¿Existe ya un modelo pequeño de Qwen4 para equipos de 8 GB?',
             acceptedAnswer: {
               '@type': 'Answer',
@@ -786,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '¿Es Qwen4-35B-A3B un modelo pequeño porque solo activa 3B de parámetros?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4,9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de 24 GB y no a los de 8 GB. La fórmula está en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
+              text: 'No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4.9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de 24 GB y no a los de 8 GB. La fórmula está en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
             },
           },
           {
@@ -794,7 +814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: '¿Cómo estimo antes de descargar si un modelo pequeño cabe en mi RAM?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4,9 bits por peso (Q4_K_M) necesita unos 2,4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos incluyen también embeddings o partes de visión. Los detalles están en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
+              text: 'Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4.9 bits por peso (Q4_K_M) necesita unos 2.4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos incluyen también embeddings o partes de visión. Los detalles están en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -1058,16 +1078,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: 'Sí, para RAG sencillo. Qwen3.5 4B y Phi-4 Mini pueden responder preguntas sobre fragmentos de documentos recuperados de forma fiable. Para RAG sobre bases de conocimiento grandes que requieren razonamiento de varios saltos, los modelos de 7B o más rinden con más consistencia. La función LocalDocs de GPT4All ejecuta un modelo pequeño para preguntas y respuestas sobre documentos y funciona bien con colecciones personales de documentos.',
             },
             {
+              q: '¿Cuál es el mejor LLM pequeño para programar?',
+              a: 'Para 4-6 GB de RAM, la elección de esta página para razonamiento en inglés y ayuda con código es Phi-4 Mini 3.8B (`ollama run phi4-mini`). Los modelos de unos 4B sirven para código básico y para explicar fragmentos; la generación de código extensa o matizada es claramente más débil que con modelos de 7-9B. Para tareas mayores, consulta [los mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding).',
+            },
+            {
               q: '¿Existe ya un modelo pequeño de Qwen4 para equipos de 8 GB?',
               a: 'No a fecha de esta actualización. El [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4) enumera Qwen4-35B-A3B (añadido el 4 de diciembre de 2026) como único modelo Qwen4 abierto, y es demasiado grande para un equipo de 8 GB. Hasta que Qwen publique pesos de Qwen4 más pequeños, las opciones de esta página siguen siendo la elección práctica. PromptQuorum no ha probado Qwen4.',
             },
             {
               q: '¿Es Qwen4-35B-A3B un modelo pequeño porque solo activa 3B de parámetros?',
-              a: 'No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4,9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de 24 GB y no a los de 8 GB. La fórmula está en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
+              a: 'No. Un modelo de mezcla de expertos calcula con unos 3B de parámetros activos por token, pero los 35B de parámetros deben seguir cargados en memoria. Por cálculo, 35 mil millones de pesos a unos 4.9 bits cada uno suman unos 21 GB antes de la caché de contexto, así que apunta a equipos de la clase de 24 GB y no a los de 8 GB. La fórmula está en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
             },
             {
               q: '¿Cómo estimo antes de descargar si un modelo pequeño cabe en mi RAM?',
-              a: 'Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4,9 bits por peso (Q4_K_M) necesita unos 2,4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos incluyen también embeddings o partes de visión. Los detalles están en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
+              a: 'Multiplica el número de parámetros por los bits por peso y divide entre 8. Un modelo de 4B a unos 4.9 bits por peso (Q4_K_M) necesita unos 2.4 GB solo para los pesos. Suma la caché de contexto y la sobrecarga de ejecución; la descarga real en la biblioteca de Ollama es mayor porque algunos archivos incluyen también embeddings o partes de visión. Los detalles están en [cuantización de LLM explicada](/es/local-llms/llm-quantization-explained).',
             },
           ],
         },
@@ -1273,6 +1297,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'acceptedAnswer': {
               '@type': 'Answer',
               'text': 'نعم لـ RAG البسيط. يستطيع Qwen3.5 4B وPhi-4 Mini الإجابة عن أسئلة حول مقاطع مستندات مُسترجعة بشكل موثوق. أما RAG على قواعد معرفة كبيرة تتطلب استدلالًا متعدد القفزات، فتؤدي نماذج 7B أو أكبر بثبات أعلى. تشغّل ميزة LocalDocs في GPT4All نموذجًا صغيرًا للأسئلة والأجوبة عن المستندات وتعمل جيدًا لمجموعات المستندات الشخصية.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'ما أفضل نموذج لغوي صغير للبرمجة؟',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'لذاكرة 4-6 GB، اختيار هذه الصفحة للاستدلال بالإنجليزية والمساعدة في البرمجة هو Phi-4 Mini 3.8B (`ollama run phi4-mini`). تتولى النماذج بحجم 4B تقريباً البرمجة الأساسية وشرح المقاطع البرمجية، أما توليد الشيفرة الواسع أو الدقيق فأضعف بوضوح من نماذج 7-9B. للمهام الأكبر راجع [أفضل النماذج المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -1554,6 +1586,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: 'نعم لـ RAG البسيط. يستطيع Qwen3.5 4B وPhi-4 Mini الإجابة عن أسئلة حول مقاطع مستندات مُسترجعة بشكل موثوق. أما RAG على قواعد معرفة كبيرة تتطلب استدلالًا متعدد القفزات، فتؤدي نماذج 7B أو أكبر بثبات أعلى. تشغّل ميزة LocalDocs في GPT4All نموذجًا صغيرًا للأسئلة والأجوبة عن المستندات وتعمل جيدًا لمجموعات المستندات الشخصية.',
             },
             {
+              q: 'ما أفضل نموذج لغوي صغير للبرمجة؟',
+              a: 'لذاكرة 4-6 GB، اختيار هذه الصفحة للاستدلال بالإنجليزية والمساعدة في البرمجة هو Phi-4 Mini 3.8B (`ollama run phi4-mini`). تتولى النماذج بحجم 4B تقريباً البرمجة الأساسية وشرح المقاطع البرمجية، أما توليد الشيفرة الواسع أو الدقيق فأضعف بوضوح من نماذج 7-9B. للمهام الأكبر راجع [أفضل النماذج المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding).',
+            },
+            {
               q: 'هل يوجد نموذج Qwen4 صغير لأجهزة 8 GB حتى الآن؟',
               a: 'ليس حتى وقت هذا التحديث. يسرد [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) النموذج Qwen4-35B-A3B (أُضيف في 4 ديسمبر 2026) بوصفه النموذج المفتوح الوحيد من Qwen4، وهو أكبر بكثير من أن يناسب جهازاً بسعة 8 GB. إلى أن تنشر Qwen أوزان Qwen4 أصغر، تبقى اختيارات هذه الصفحة هي الخيار العملي. لم تختبر PromptQuorum نموذج Qwen4.',
             },
@@ -1771,6 +1807,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '@type': 'Question',
+            name: 'Qual é o melhor LLM pequeno para programação?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Para 4-6 GB de RAM, a escolha desta página para raciocínio em inglês e ajuda com código é o Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelos de cerca de 4B dão conta de código básico e de explicar trechos; a geração de código extensa ou sutil é visivelmente mais fraca do que com modelos de 7-9B. Para tarefas maiores, veja [os melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding).',
+            },
+          },
+          {
+            '@type': 'Question',
             name: 'Já existe um modelo pequeno do Qwen4 para máquinas de 8 GB?',
             acceptedAnswer: {
               '@type': 'Answer',
@@ -1782,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'O Qwen4-35B-A3B é um modelo pequeno porque ativa só 3B de parâmetros?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4,9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 24 GB, não de 8 GB. A fórmula está em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
+              text: 'Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4.9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 24 GB, não de 8 GB. A fórmula está em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
             },
           },
           {
@@ -1790,7 +1834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Como estimar antes de baixar se um modelo pequeno cabe na minha RAM?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4,9 bits por peso (Q4_K_M) precisa de uns 2,4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também incluem embeddings ou partes de visão. Detalhes em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
+              text: 'Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4.9 bits por peso (Q4_K_M) precisa de uns 2.4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também incluem embeddings ou partes de visão. Detalhes em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -2054,16 +2098,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Posso rodar dois modelos pequenos simultaneamente?', a: 'Sim, se a RAM total permitir. Dois modelos da classe 2B com Q4_K_M usam cerca de 6 GB combinados -- viável em uma máquina de 8 GB com um sistema operacional leve. O Ollama pode manter vários modelos carregados conforme suas configurações e a memória disponível, ou você pode rodar duas instâncias do Ollama em portas diferentes (OLLAMA_HOST=:11434 e OLLAMA_HOST=:11435). Isso é útil para testes A/B de saídas.' },
             { q: 'Os modelos pequenos funcionam para RAG (geração aumentada por recuperação)?', a: 'Sim, para RAG simples. O Qwen3.5 4B e o Phi-4 Mini conseguem responder de forma confiável a perguntas sobre fragmentos de documentos recuperados. Para RAG sobre grandes bases de conhecimento que exigem raciocínio de múltiplos saltos, os modelos de 7B ou mais rendem de forma mais consistente. O recurso LocalDocs do GPT4All roda um modelo pequeno para perguntas e respostas sobre documentos e funciona bem para coleções pessoais de arquivos.' },
             {
+              q: 'Qual é o melhor LLM pequeno para programação?',
+              a: 'Para 4-6 GB de RAM, a escolha desta página para raciocínio em inglês e ajuda com código é o Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelos de cerca de 4B dão conta de código básico e de explicar trechos; a geração de código extensa ou sutil é visivelmente mais fraca do que com modelos de 7-9B. Para tarefas maiores, veja [os melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding).',
+            },
+            {
               q: 'Já existe um modelo pequeno do Qwen4 para máquinas de 8 GB?',
               a: 'Não na data desta atualização. O [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4) lista o Qwen4-35B-A3B (adicionado em 4 de dezembro de 2026) como único modelo Qwen4 aberto, e ele é grande demais para uma máquina de 8 GB. Até a Qwen publicar pesos menores do Qwen4, as escolhas desta página continuam sendo a opção prática. A PromptQuorum não testou o Qwen4.',
             },
             {
               q: 'O Qwen4-35B-A3B é um modelo pequeno porque ativa só 3B de parâmetros?',
-              a: 'Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4,9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 24 GB, não de 8 GB. A fórmula está em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
+              a: 'Não. Um modelo de mistura de especialistas calcula com cerca de 3B de parâmetros ativos por token, mas todos os 35B de parâmetros precisam continuar na memória. Pela conta, 35 bilhões de pesos a cerca de 4.9 bits cada somam uns 21 GB antes do cache de contexto, então ele mira máquinas da classe de 24 GB, não de 8 GB. A fórmula está em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
             },
             {
               q: 'Como estimar antes de baixar se um modelo pequeno cabe na minha RAM?',
-              a: 'Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4,9 bits por peso (Q4_K_M) precisa de uns 2,4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também incluem embeddings ou partes de visão. Detalhes em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
+              a: 'Multiplique o número de parâmetros pelos bits por peso e divida por 8. Um modelo de 4B a cerca de 4.9 bits por peso (Q4_K_M) precisa de uns 2.4 GB só para os pesos. Some o cache de contexto e a sobrecarga de execução; o download real na biblioteca do Ollama é maior, pois alguns arquivos também incluem embeddings ou partes de visão. Detalhes em [quantização de LLM explicada](/pt/local-llms/llm-quantization-explained).',
             },
           ],
         },
@@ -2304,6 +2352,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Für einfaches RAG ja. Qwen3.5 4B und Phi-4 Mini können Fragen zu abgerufenen Dokumentausschnitten zuverlässig beantworten. Bei RAG über große Wissensbasen, die mehrstufiges Schlussfolgern erfordern, arbeiten Modelle ab 7B konsistenter. Die LocalDocs-Funktion von GPT4All lässt ein kleines Modell Fragen zu Dokumenten beantworten und funktioniert gut für persönliche Dokumentensammlungen.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Welches kleine LLM ist am besten zum Programmieren?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Für 4-6 GB RAM ist die Wahl dieser Seite für englisches Reasoning und Programmierhilfe Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelle um 4B bewältigen einfachen Code und Code-Erklärungen; umfangreiche oder anspruchsvolle Codegenerierung ist deutlich schwächer als mit 7-9B-Modellen. Für größere Aufgaben siehe [die besten lokalen LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding).',
             },
           },
           {
@@ -2633,6 +2689,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: 'Für einfaches RAG ja. Qwen3.5 4B und Phi-4 Mini können Fragen zu abgerufenen Dokumentausschnitten zuverlässig beantworten. Bei RAG über große Wissensbasen, die mehrstufiges Schlussfolgern erfordern, arbeiten Modelle ab 7B konsistenter. Die LocalDocs-Funktion von GPT4All lässt ein kleines Modell Fragen zu Dokumenten beantworten und funktioniert gut für persönliche Dokumentensammlungen.',
             },
             {
+              q: 'Welches kleine LLM ist am besten zum Programmieren?',
+              a: 'Für 4-6 GB RAM ist die Wahl dieser Seite für englisches Reasoning und Programmierhilfe Phi-4 Mini 3.8B (`ollama run phi4-mini`). Modelle um 4B bewältigen einfachen Code und Code-Erklärungen; umfangreiche oder anspruchsvolle Codegenerierung ist deutlich schwächer als mit 7-9B-Modellen. Für größere Aufgaben siehe [die besten lokalen LLMs zum Programmieren](/de/local-llms/best-local-llms-for-coding).',
+            },
+            {
               q: 'Gibt es schon ein kleines Qwen4-Modell für Rechner mit 8 GB?',
               a: 'Stand dieser Aktualisierung nicht. Das offizielle [Qwen4-Repository](https://github.com/QwenLM/Qwen4) führt Qwen4-35B-A3B (hinzugefügt am 4. Dezember 2026) als einziges offenes Qwen4-Modell auf, und es ist für einen 8-GB-Rechner viel zu groß. Bis Qwen kleinere Qwen4-Gewichte veröffentlicht, bleiben die Empfehlungen auf dieser Seite die praktische Wahl. PromptQuorum hat Qwen4 nicht getestet.',
             },
@@ -2888,6 +2948,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '@type': 'Question',
+            name: 'Quel est le meilleur petit LLM pour coder ?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Pour 4-6 GB de RAM, le choix de cette page pour le raisonnement en anglais et l\'aide au code est Phi-4 Mini 3.8B (`ollama run phi4-mini`). Les modèles d\'environ 4B gèrent le code de base et l\'explication d\'extraits ; la génération de code volumineuse ou subtile est nettement plus faible qu\'avec des modèles de 7-9B. Pour des tâches plus lourdes, voyez [les meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding).',
+            },
+          },
+          {
+            '@type': 'Question',
             name: 'Existe-t-il déjà un petit modèle Qwen4 pour les machines de 8 GB ?',
             acceptedAnswer: {
               '@type': 'Answer',
@@ -2899,7 +2967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Qwen4-35B-A3B est-il un petit modèle puisqu\'il n\'active que 3B de paramètres ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4,9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de la classe 24 GB, pas celles de 8 GB. La formule est dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
+              text: 'Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4.9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de la classe 24 GB, pas celles de 8 GB. La formule est dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
             },
           },
           {
@@ -2907,7 +2975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Comment estimer avant le téléchargement si un petit modèle tient dans ma RAM ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4,9 bits par poids (Q4_K_M) demande environ 2,4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros, car certains fichiers incluent aussi des embeddings ou des parties vision. Détails dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
+              text: 'Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4.9 bits par poids (Q4_K_M) demande environ 2.4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros, car certains fichiers incluent aussi des embeddings ou des parties vision. Détails dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
             },
           },
         ],
@@ -3213,16 +3281,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: 'Oui pour un RAG simple. Qwen3.5 4B et Phi-4 Mini répondent de façon fiable à des questions portant sur des extraits de documents récupérés. Pour un RAG sur de grandes bases de connaissances exigeant un raisonnement multi-étapes, les modèles de 7B et plus sont plus constants. La fonction LocalDocs de GPT4All exécute un petit modèle pour les questions-réponses sur documents et convient bien aux collections de documents personnelles.',
             },
             {
+              q: 'Quel est le meilleur petit LLM pour coder ?',
+              a: 'Pour 4-6 GB de RAM, le choix de cette page pour le raisonnement en anglais et l\'aide au code est Phi-4 Mini 3.8B (`ollama run phi4-mini`). Les modèles d\'environ 4B gèrent le code de base et l\'explication d\'extraits ; la génération de code volumineuse ou subtile est nettement plus faible qu\'avec des modèles de 7-9B. Pour des tâches plus lourdes, voyez [les meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding).',
+            },
+            {
               q: 'Existe-t-il déjà un petit modèle Qwen4 pour les machines de 8 GB ?',
               a: 'Pas à la date de cette mise à jour. Le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4) ne liste que Qwen4-35B-A3B (ajouté le 4 décembre 2026) comme modèle Qwen4 ouvert, et il est bien trop gros pour une machine de 8 GB. Tant que Qwen n\'a pas publié de poids Qwen4 plus petits, les choix de cette page restent le choix pratique. PromptQuorum n\'a pas testé Qwen4.',
             },
             {
               q: 'Qwen4-35B-A3B est-il un petit modèle puisqu\'il n\'active que 3B de paramètres ?',
-              a: 'Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4,9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de la classe 24 GB, pas celles de 8 GB. La formule est dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
+              a: 'Non. Un modèle à mélange d\'experts calcule avec environ 3B de paramètres actifs par token, mais les 35B de paramètres doivent tous rester en mémoire. Par le calcul, 35 milliards de poids à environ 4.9 bits chacun représentent environ 21 GB avant le cache de contexte ; il vise donc les machines de la classe 24 GB, pas celles de 8 GB. La formule est dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
             },
             {
               q: 'Comment estimer avant le téléchargement si un petit modèle tient dans ma RAM ?',
-              a: 'Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4,9 bits par poids (Q4_K_M) demande environ 2,4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros, car certains fichiers incluent aussi des embeddings ou des parties vision. Détails dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
+              a: 'Multipliez le nombre de paramètres par les bits par poids, puis divisez par 8. Un modèle 4B à environ 4.9 bits par poids (Q4_K_M) demande environ 2.4 GB pour les poids seuls. Ajoutez le cache de contexte et la surcharge d\'exécution ; le téléchargement réel dans la bibliothèque Ollama est plus gros, car certains fichiers incluent aussi des embeddings ou des parties vision. Détails dans [la quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained).',
             },
           ],
         },
@@ -3467,6 +3539,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: '単純なRAGなら使えます。Qwen3.5 4BとPhi-4 Miniは、検索で取得した文書チャンクに対する質問に安定して答えられます。複数段階の推論を要する大規模なナレッジベースのRAGでは、7B以上のモデルのほうが安定した結果を出します。GPT4AllのLocalDocs機能は小型モデルで文書Q&Aを実行し、個人の文書コレクションに適しています。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'コーディングに最適な小型LLMは何ですか？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'RAMが4〜6 GBの場合、英語での推論とコーディング支援には、このページではPhi-4 Mini 3.8B（`ollama run phi4-mini`）を選んでいます。4B前後のモデルは基本的なコーディングやコード断片の説明には対応できますが、大規模または繊細なコード生成は7〜9Bモデルより明らかに弱くなります。より大きな作業は[コーディング向けのおすすめローカルLLM](/ja/local-llms/best-local-llms-for-coding)をご覧ください。',
             },
           },
           {
@@ -3754,6 +3834,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               a: '単純なRAGなら使えます。Qwen3.5 4BとPhi-4 Miniは、検索で取得した文書チャンクに対する質問に安定して答えられます。複数段階の推論を要する大規模なナレッジベースのRAGでは、7B以上のモデルのほうが安定した結果を出します。GPT4AllのLocalDocs機能は小型モデルで文書Q&Aを実行し、個人の文書コレクションに適しています。',
             },
             {
+              q: 'コーディングに最適な小型LLMは何ですか？',
+              a: 'RAMが4〜6 GBの場合、英語での推論とコーディング支援には、このページではPhi-4 Mini 3.8B（`ollama run phi4-mini`）を選んでいます。4B前後のモデルは基本的なコーディングやコード断片の説明には対応できますが、大規模または繊細なコード生成は7〜9Bモデルより明らかに弱くなります。より大きな作業は[コーディング向けのおすすめローカルLLM](/ja/local-llms/best-local-llms-for-coding)をご覧ください。',
+            },
+            {
               q: '8GBのマシン向けの小型Qwen4モデルはもうありますか？',
               a: 'この更新時点ではありません。公式の[Qwen4リポジトリ](https://github.com/QwenLM/Qwen4)で公開されているQwen4モデルはQwen4-35B-A3B（2026年12月4日追加）のみで、8GBのマシンには大きすぎます。Qwenがより小さなQwen4の重みを公開するまでは、このページの推奨が実用的な選択です。PromptQuorumはQwen4をテストしていません。',
             },
@@ -4005,6 +4089,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: '简单的RAG可以。Qwen3.5 4B和Phi-4 Mini能够可靠地回答基于检索到的文档片段的问题。对于需要多跳推理的大型知识库RAG，7B以上的模型表现更稳定。GPT4All的LocalDocs功能会运行一个小型模型来做文档问答，对个人文档集合效果不错。',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '哪个小型LLM最适合编程？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '对于4-6 GB内存，本页在英语推理和编程辅助方面的选择是Phi-4 Mini 3.8B（`ollama run phi4-mini`）。4B左右的模型能胜任基础编程和代码片段讲解；大规模或细致的代码生成明显弱于7-9B模型。更大的任务请看[最适合编程的本地LLM](/zh/local-llms/best-local-llms-for-coding)。',
             },
           },
           {
@@ -4290,6 +4382,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: '小型模型适用于RAG（检索增强生成）吗？',
               a: '简单的RAG可以。Qwen3.5 4B和Phi-4 Mini能够可靠地回答基于检索到的文档片段的问题。对于需要多跳推理的大型知识库RAG，7B以上的模型表现更稳定。GPT4All的LocalDocs功能会运行一个小型模型来做文档问答，对个人文档集合效果不错。',
+            },
+            {
+              q: '哪个小型LLM最适合编程？',
+              a: '对于4-6 GB内存，本页在英语推理和编程辅助方面的选择是Phi-4 Mini 3.8B（`ollama run phi4-mini`）。4B左右的模型能胜任基础编程和代码片段讲解；大规模或细致的代码生成明显弱于7-9B模型。更大的任务请看[最适合编程的本地LLM](/zh/local-llms/best-local-llms-for-coding)。',
             },
             {
               q: '现在有适合8GB机器的Qwen4小模型吗？',
@@ -4612,6 +4708,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             acceptedAnswer: {
               '@type': 'Answer',
               text: '간단한 RAG라면 가능합니다. Qwen3.5 4B와 Phi-4 Mini는 검색된 문서 조각을 바탕으로 한 질문에 안정적으로 답할 수 있습니다. 다단계 추론이 필요한 대규모 지식 베이스에 대한 RAG에는 7B 이상의 모델이 더 일관되게 동작합니다. GPT4All의 LocalDocs 기능은 소형 모델로 문서 Q&A를 수행하며 개인 문서 모음에 잘 맞습니다.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: '코딩에 가장 좋은 소형 LLM은 무엇입니까?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'RAM이 4-6 GB라면 영어 추론과 코딩 지원용으로 이 페이지가 고른 모델은 Phi-4 Mini 3.8B(`ollama run phi4-mini`)입니다. 4B 안팎의 모델은 기본 코딩과 코드 설명은 처리하지만, 대규모이거나 세밀한 코드 생성은 7-9B 모델보다 눈에 띄게 약합니다. 더 큰 작업은 [코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding)을 참고하십시오.',
             },
           },
           {
@@ -5081,6 +5185,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               q: '소형 모델은 RAG(검색 증강 생성)에 사용할 수 있습니까?',
               a: '간단한 RAG라면 가능합니다. Qwen3.5 4B와 Phi-4 Mini는 검색된 문서 조각을 바탕으로 한 질문에 안정적으로 답할 수 있습니다. 다단계 추론이 필요한 대규모 지식 베이스에 대한 RAG에는 7B 이상의 모델이 더 일관되게 동작합니다. GPT4All의 LocalDocs 기능은 소형 모델로 문서 Q&A를 수행하며 개인 문서 모음에 잘 맞습니다.',
+            },
+            {
+              q: '코딩에 가장 좋은 소형 LLM은 무엇입니까?',
+              a: 'RAM이 4-6 GB라면 영어 추론과 코딩 지원용으로 이 페이지가 고른 모델은 Phi-4 Mini 3.8B(`ollama run phi4-mini`)입니다. 4B 안팎의 모델은 기본 코딩과 코드 설명은 처리하지만, 대규모이거나 세밀한 코드 생성은 7-9B 모델보다 눈에 띄게 약합니다. 더 큰 작업은 [코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding)을 참고하십시오.',
             },
             {
               q: '8GB 기기용 Qwen4 소형 모델이 벌써 나왔습니까?',

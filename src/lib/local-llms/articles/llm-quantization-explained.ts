@@ -421,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'regional-context',
           title: 'How Does LLM Quantization Apply Across Different Regions?',
           items: [
-            '**EU (GDPR, Article 44)** -- Cross-border AI data transfers require adequacy decisions or Standard Contractual Clauses. Q4_K_M quantization enables 7B models to run on 8 GB edge devices, eliminating third-party cloud API calls entirely. The German BfDI and French CNIL both recommend local inference for high-risk AI processing under GDPR Article 22. Quantized Mistral and Llama models are the dominant choices in EU enterprise deployments for this reason.',
+            '**EU (GDPR, Article 44)** -- Cross-border AI data transfers require adequacy decisions or Standard Contractual Clauses. Q4_K_M quantization enables 7B models to run on 8 GB edge devices, eliminating third-party cloud API calls entirely.',
             '**Japan (METI AI Governance Guidelines 2024)** -- Japan\'s Ministry of Economy, Trade and Industry requires AI governance documentation for enterprise deployments. Quantized models on domestic infrastructure satisfy METI\'s "controllability" requirements -- the model weights stay on-premises. Q4_K_M quantization makes 13B-32B models feasible on 16-32 GB corporate servers without GPU clusters. Qwen3 and Llama 3 are the most-deployed families in Japanese enterprise settings.',
             '**China (CAC Generative AI Regulations 2023)** -- China\'s Cyberspace Administration requires security assessments for publicly deployed AI and data localization for user data. Quantized Chinese-native models (Qwen3, Baichuan2, Yi) run entirely on domestic hardware, satisfying CAC localization requirements. Q4_K_M and Q5_K_M quantization reduce hardware costs by 60-70% versus FP16, making on-premises CAC compliance economically viable for mid-sized enterprises.',
           ],
@@ -569,6 +569,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               q: 'Should I use q8_0 or q4_0 for the KV cache?',
               a: 'Start with q8_0. According to the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 uses about half the memory of f16 with a very small loss in precision that usually has no noticeable impact on quality. q4_0 uses about a quarter of the memory with a small-to-medium loss that may be more noticeable at higher context sizes. Quantized KV cache needs Flash Attention enabled, and the OLLAMA_KV_CACHE_TYPE setting applies to all models.',
             },
+            { q: 'IQ4_NL or Q4_K_M: which should I use?', a: 'Q4_K_M for most setups. In llama.cpp\'s Llama 3.1 8B table, IQ4_NL takes 4.38 GiB at 4.68 bits per weight against 4.58 GiB at 4.89 bits for Q4_K_M, with 76.63 versus 71.93 tokens/s text generation on the hardware used for that table. The table gives no quality figure, so test both on your own prompts. Source: [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            { q: 'Which quantization formats does vLLM support?', a: 'The [vLLM quantization documentation](https://docs.vllm.ai/en/latest/features/quantization/) lists AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (FP8, INT4 and INT8 schemes), NVIDIA Model Optimizer and AMD Quark. GGUF is not in that list. GGUF is the format of llama.cpp-based tools such as Ollama and LM Studio, so do not assume a quantized file moves between the two families.' },
+            { q: 'Does LM Studio support K cache quantization?', a: 'Yes, for llama.cpp models. LM Studio added KV cache quantization in version 0.3.7, which requires llama.cpp runtime 1.9.0 or newer ([LM Studio 0.3.7 release notes](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Those notes do not describe the individual values; per the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 loses very little precision, so it is the cautious starting point.' },
           ],
         },
         sources: {
@@ -581,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- quantization benchmarks',
             '[Ollama FAQ: K/V cache quantization](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Ollama library: gpt-oss (MXFP4)](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom: Mac Studio with M5 Max and M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom: Mac Studio with M5 Max and M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[llama.cpp quant type documentation](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -812,6 +815,9 @@ schema: {
             'name': 'Should I use q8_0 or q4_0 for the KV cache?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Start with q8_0. According to the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 uses about half the memory of f16 with a very small loss in precision that usually has no noticeable impact on quality. q4_0 uses about a quarter of the memory with a small-to-medium loss that may be more noticeable at higher context sizes. Quantized KV cache needs Flash Attention enabled, and the OLLAMA_KV_CACHE_TYPE setting applies to all models.' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL or Q4_K_M: which should I use?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M for most setups. In llama.cpp\'s Llama 3.1 8B table, IQ4_NL takes 4.38 GiB at 4.68 bits per weight against 4.58 GiB at 4.89 bits for Q4_K_M, with 76.63 versus 71.93 tokens/s text generation on the hardware used for that table. The table gives no quality figure, so test both on your own prompts. Source: [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' } },
+          { '@type': 'Question', 'name': 'Which quantization formats does vLLM support?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'The [vLLM quantization documentation](https://docs.vllm.ai/en/latest/features/quantization/) lists AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (FP8, INT4 and INT8 schemes), NVIDIA Model Optimizer and AMD Quark. GGUF is not in that list. GGUF is the format of llama.cpp-based tools such as Ollama and LM Studio, so do not assume a quantized file moves between the two families.' } },
+          { '@type': 'Question', 'name': 'Does LM Studio support K cache quantization?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes, for llama.cpp models. LM Studio added KV cache quantization in version 0.3.7, which requires llama.cpp runtime 1.9.0 or newer ([LM Studio 0.3.7 release notes](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Those notes do not describe the individual values; per the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 loses very little precision, so it is the cautious starting point.' } },
         ],
       },
       supplementalSchema: {
@@ -982,7 +988,7 @@ schema: {
         compareIQ4XSQ4KM: {
           id: 'iq4-xs-vs-q4-k-m',
           title: 'IQ4_XS vs Q4_K_M: qué cuantización de 4 bits es más pequeña',
-          content: '**IQ4_XS es una i-quant de 4 bits más pequeña: en la tabla de Llama 3.1 8B del propio llama.cpp ocupa 4,17 GiB con 4,46 bits por peso, frente a 4,58 GiB con 4,89 bits de Q4_K_M — alrededor de un 9% menos de memoria.** La misma tabla indica 77,51 tokens/s de generación de texto para IQ4_XS y 71,93 para Q4_K_M en el hardware usado para esa tabla, así que la diferencia de velocidad es propia de esa configuración. La tabla muestra tamaño y velocidad, no calidad: llama.cpp mide la pérdida de cuantización con perplejidad y divergencia KL. Comprueba esos valores para tu modelo antes de sustituir Q4_K_M por IQ4_XS. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
+          content: '**IQ4_XS es una i-quant de 4 bits más pequeña: en la tabla de Llama 3.1 8B del propio llama.cpp ocupa 4.17 GiB con 4.46 bits por peso, frente a 4.58 GiB con 4.89 bits de Q4_K_M — alrededor de un 9% menos de memoria.** La misma tabla indica 77.51 tokens/s de generación de texto para IQ4_XS y 71.93 para Q4_K_M en el hardware usado para esa tabla, así que la diferencia de velocidad es propia de esa configuración. La tabla muestra tamaño y velocidad, no calidad: llama.cpp mide la pérdida de cuantización con perplejidad y divergencia KL. Comprueba esos valores para tu modelo antes de sustituir Q4_K_M por IQ4_XS. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
           rows: [
             { 'Formato': 'IQ4_XS', 'Bits/peso': '4.46', 'Tamaño (GiB)': '4.17', 'Gen. texto (t/s)': '77.51', 'Elige cuando': 'Necesitas el archivo de 4 bits más pequeño' },
             { 'Formato': 'Q4_K_S', 'Bits/peso': '4.67', 'Tamaño (GiB)': '4.36', 'Gen. texto (t/s)': '76.71', 'Elige cuando': 'Punto intermedio' },
@@ -1171,7 +1177,7 @@ schema: {
           id: 'regional-context',
           title: 'Cuantización de LLM: contexto regional',
           items: [
-            '**UE (RGPD, Artículo 44)** — Las transferencias transfronterizas de datos de IA requieren decisiones de adecuación o Cláusulas Contractuales Estándar. La cuantización Q4_K_M permite que modelos 7B se ejecuten en dispositivos edge de 8 GB, eliminando por completo las llamadas a APIs de nube de terceros. La AEPD española y la CNIL francesa recomiendan la inferencia local para el procesamiento de IA de alto riesgo bajo el Artículo 22 del RGPD. Los modelos Mistral y Llama cuantizados son las opciones dominantes en despliegues empresariales de la UE por esta razón.',
+            '**UE (RGPD, Artículo 44)** — Las transferencias transfronterizas de datos de IA requieren decisiones de adecuación o Cláusulas Contractuales Estándar. La cuantización Q4_K_M permite que modelos 7B se ejecuten en dispositivos edge de 8 GB, eliminando por completo las llamadas a APIs de nube de terceros.',
             '**Japón (Directrices de Gobernanza de IA de METI 2024)** — El Ministerio de Economía, Comercio e Industria de Japón requiere documentación de gobernanza de IA para despliegues empresariales. Los modelos cuantizados en infraestructura doméstica satisfacen los requisitos de "controlabilidad" de METI — los pesos del modelo permanecen en las instalaciones. La cuantización Q4_K_M hace viables modelos de 13B-32B en servidores corporativos de 16-32 GB sin clústeres de GPU. Qwen3 y Llama 3 son las familias más desplegadas en entornos empresariales japoneses.',
             '**China (Regulaciones de IA Generativa del CAC 2023)** — La Administración del Ciberespacio de China requiere evaluaciones de seguridad para la IA desplegada públicamente y localización de datos para datos de usuarios. Los modelos chinos nativos cuantizados (Qwen3, Baichuan2, Yi) se ejecutan completamente en hardware doméstico, satisfaciendo los requisitos de localización del CAC. La cuantización Q4_K_M y Q5_K_M reduce los costos de hardware en un 60-70% frente a FP16, haciendo económicamente viable el cumplimiento del CAC en instalaciones propias para empresas medianas.',
           ],
@@ -1231,6 +1237,9 @@ schema: {
               q: '¿Siguen siendo relevantes Q4_0 y Q4_1?',
               a: 'No: ambos son formatos antiguos sin las mejoras de los K-quants. Q4_0 cuantiza todos los pesos de forma uniforme a 4 bits; Q4_1 añade un desplazamiento, pero está igualmente superado. Q4_K_M alcanza una calidad claramente mejor con prácticamente la misma huella de memoria. Si ve ambos en un repositorio, elija Q4_K_M: Q4_0 y Q4_1 solo aparecen ya en subidas de modelos antiguos.',
             },
+            { q: '¿Cuál es la diferencia entre Q4_K_M y Q5_K_M?', a: 'Q5_K_M usa K-quants de 5 bits y Q4_K_M de 4 bits. Para un modelo de 7B, Q5_K_M ocupa unos 5.7 GB frente a unos 4.5 GB, con una pérdida de calidad inferior al 1% frente al 1–3%. Elige Q5_K_M si tienes 16 GB o más de VRAM; quédate con Q4_K_M si la VRAM es escasa (6–8 GB).' },
+            { q: '¿Vale la pena Q6_K frente a Q4_K_M?', a: 'Q6_K es una cuantización de 6 bits de unos 6.6 GB para un modelo de 7B, con calidad casi sin pérdida, frente a unos 4.5 GB y un 1–3% de pérdida con Q4_K_M. Merece la VRAM extra en tareas de programación y matemáticas si tienes 12–24 GB; para conversación general suele bastar Q4_K_M o Q5_K_M.' },
+            { q: '¿Cuál es la diferencia entre BF16 y Q8_0?', a: 'BF16 es un formato de coma flotante de 16 bits que necesita unos 14 GB para un modelo de 7B, igual que FP16. Q8_0 guarda los pesos como enteros de 8 bits, unos 7.7 GB para un modelo de 7B, con menos de un 0.5% de pérdida de calidad frente a FP16. Para inferencia local, Q8_0 es la opción práctica; BF16 se usa sobre todo para entrenar y como origen para cuantizar.' },
             {
               q: '¿Ollama usa automáticamente la mejor cuantización?',
               a: 'Sí — cuando ejecutas `ollama pull llama3.1:8b`, Ollama descarga la variante Q4_K_M por defecto. Para obtener una cuantización específica, añade el tag: `ollama pull llama3.1:8b-instruct-q5_K_M`. Los tags de cuantización disponibles para cada modelo están listados en la página del modelo en ollama.com/library.',
@@ -1281,7 +1290,7 @@ schema: {
             },
             {
               q: '¿Puedo ejecutar Llama 3.3 70B en una sola RTX 4090?',
-              a: 'Sí, pero lento. Cuantiza a Q4 (35 GB), hace offload de 11 GB a la RAM del sistema. Espera 5-10 tok/seg — demasiado lento para chat en tiempo real, bien para procesamiento por lotes. Para inferencia práctica de 70B: 2× RTX 4090 con layer splitting (~100 tok/seg) o Mac Studio con M5 Ultra, que aloja el modelo de forma nativa en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).',
+              a: 'Sí, pero lento. Cuantiza a Q4 (35 GB), haz offload de 11 GB a la RAM del sistema. Espera 5-10 tok/seg — demasiado lento para chat en tiempo real, bien para procesamiento por lotes. Para inferencia práctica de 70B: 2× RTX 4090 con layer splitting (~100 tok/seg) o Mac Studio con M5 Ultra, que aloja el modelo de forma nativa en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).',
             },
             {
               q: '¿Cuál es la diferencia entre cuantización y offloading?',
@@ -1297,7 +1306,7 @@ schema: {
             },
             {
               q: '¿IQ4_XS es mejor que Q4_K_M?',
-              a: 'IQ4_XS es más pequeño, no necesariamente mejor: en la tabla de Llama 3.1 8B de llama.cpp ocupa 4,17 GiB frente a 4,58 GiB de Q4_K_M. Esa tabla da tamaño y velocidad pero ninguna cifra de calidad, así que mide la perplejidad o la divergencia KL con tu propio modelo antes de cambiar. Si Q4_K_M cabe en tu VRAM, quédate con él. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
+              a: 'IQ4_XS es más pequeño, no necesariamente mejor: en la tabla de Llama 3.1 8B de llama.cpp ocupa 4.17 GiB frente a 4.58 GiB de Q4_K_M. Esa tabla da tamaño y velocidad pero ninguna cifra de calidad, así que mide la perplejidad o la divergencia KL con tu propio modelo antes de cambiar. Si Q4_K_M cabe en tu VRAM, quédate con él. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
             },
             {
               q: '¿Qué es MXFP4 y debería usarlo?',
@@ -1307,6 +1316,9 @@ schema: {
               q: '¿Debería usar q8_0 o q4_0 para el KV cache?',
               a: 'Empieza con q8_0. Según las [preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 usa aproximadamente la mitad de memoria que f16 con una pérdida de precisión muy pequeña que normalmente no afecta de forma apreciable a la calidad. q4_0 usa aproximadamente un cuarto de la memoria con una pérdida pequeña a media que puede notarse más con contextos grandes. El KV cache cuantizado requiere tener Flash Attention activado, y el ajuste OLLAMA_KV_CACHE_TYPE se aplica a todos los modelos.',
             },
+            { q: 'IQ4_NL o Q4_K_M: ¿cuál debería usar?', a: 'Q4_K_M en la mayoría de los casos. En la tabla de Llama 3.1 8B de llama.cpp, IQ4_NL ocupa 4.38 GiB con 4.68 bits por peso frente a 4.58 GiB con 4.89 bits de Q4_K_M, con 76.63 frente a 71.93 tokens/s de generación de texto en el hardware usado para esa tabla. La tabla no da ninguna cifra de calidad, así que prueba ambos con tus propios prompts. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            { q: '¿Qué formatos de cuantización admite vLLM?', a: 'La [documentación de cuantización de vLLM](https://docs.vllm.ai/en/latest/features/quantization/) enumera AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (esquemas FP8, INT4 e INT8), NVIDIA Model Optimizer y AMD Quark. GGUF no figura en esa lista. GGUF es el formato de las herramientas basadas en llama.cpp, como Ollama y LM Studio, así que no des por hecho que un archivo cuantizado sirva en ambas familias.' },
+            { q: '¿LM Studio admite la cuantización del K cache?', a: 'Sí, para los modelos de llama.cpp. LM Studio añadió la cuantización del KV cache en la versión 0.3.7, que requiere el runtime llama.cpp 1.9.0 o posterior ([notas de la versión 0.3.7 de LM Studio](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Esas notas no describen cada valor; según las [preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 pierde muy poca precisión, por lo que es el punto de partida prudente.' },
           ],
         },
         sources: {
@@ -1319,7 +1331,7 @@ schema: {
             '[Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — benchmarks de cuantización',
             '[Preguntas frecuentes de Ollama: cuantización del KV cache](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Biblioteca de Ollama: gpt-oss (MXFP4)](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom: Mac Studio con M5 Max y M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom: Mac Studio con M5 Max y M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[Documentación de los tipos de cuantización de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -1404,6 +1416,9 @@ schema: {
             'name': '¿Siguen siendo relevantes Q4_0 y Q4_1?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'No: ambos son formatos antiguos sin las mejoras de los K-quants. Q4_0 cuantiza todos los pesos de forma uniforme a 4 bits; Q4_1 añade un desplazamiento, pero está igualmente superado. Q4_K_M alcanza una calidad claramente mejor con prácticamente la misma huella de memoria. Si ve ambos en un repositorio, elija Q4_K_M: Q4_0 y Q4_1 solo aparecen ya en subidas de modelos antiguos.' },
           },
+          { '@type': 'Question', 'name': '¿Cuál es la diferencia entre Q4_K_M y Q5_K_M?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q5_K_M usa K-quants de 5 bits y Q4_K_M de 4 bits. Para un modelo de 7B, Q5_K_M ocupa unos 5.7 GB frente a unos 4.5 GB, con una pérdida de calidad inferior al 1% frente al 1–3%. Elige Q5_K_M si tienes 16 GB o más de VRAM; quédate con Q4_K_M si la VRAM es escasa (6–8 GB).' } },
+          { '@type': 'Question', 'name': '¿Vale la pena Q6_K frente a Q4_K_M?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_K es una cuantización de 6 bits de unos 6.6 GB para un modelo de 7B, con calidad casi sin pérdida, frente a unos 4.5 GB y un 1–3% de pérdida con Q4_K_M. Merece la VRAM extra en tareas de programación y matemáticas si tienes 12–24 GB; para conversación general suele bastar Q4_K_M o Q5_K_M.' } },
+          { '@type': 'Question', 'name': '¿Cuál es la diferencia entre BF16 y Q8_0?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16 es un formato de coma flotante de 16 bits que necesita unos 14 GB para un modelo de 7B, igual que FP16. Q8_0 guarda los pesos como enteros de 8 bits, unos 7.7 GB para un modelo de 7B, con menos de un 0.5% de pérdida de calidad frente a FP16. Para inferencia local, Q8_0 es la opción práctica; BF16 se usa sobre todo para entrenar y como origen para cuantizar.' } },
           {
             '@type': 'Question',
             'name': '¿Ollama usa automáticamente la mejor cuantización?',
@@ -1467,7 +1482,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '¿Puedo ejecutar Llama 3.3 70B en una sola RTX 4090?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, pero lento. Cuantiza a Q4 (35 GB), hace offload de 11 GB a la RAM del sistema. Espera 5-10 tok/seg — demasiado lento para chat en tiempo real, bien para procesamiento por lotes. Para inferencia práctica de 70B: 2× RTX 4090 con layer splitting (~100 tok/seg) o Mac Studio con M5 Ultra, que aloja el modelo de forma nativa en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, pero lento. Cuantiza a Q4 (35 GB), haz offload de 11 GB a la RAM del sistema. Espera 5-10 tok/seg — demasiado lento para chat en tiempo real, bien para procesamiento por lotes. Para inferencia práctica de 70B: 2× RTX 4090 con layer splitting (~100 tok/seg) o Mac Studio con M5 Ultra, que aloja el modelo de forma nativa en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).' },
           },
           {
             '@type': 'Question',
@@ -1487,7 +1502,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '¿IQ4_XS es mejor que Q4_K_M?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'IQ4_XS es más pequeño, no necesariamente mejor: en la tabla de Llama 3.1 8B de llama.cpp ocupa 4,17 GiB frente a 4,58 GiB de Q4_K_M. Esa tabla da tamaño y velocidad pero ninguna cifra de calidad, así que mide la perplejidad o la divergencia KL con tu propio modelo antes de cambiar. Si Q4_K_M cabe en tu VRAM, quédate con él. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'IQ4_XS es más pequeño, no necesariamente mejor: en la tabla de Llama 3.1 8B de llama.cpp ocupa 4.17 GiB frente a 4.58 GiB de Q4_K_M. Esa tabla da tamaño y velocidad pero ninguna cifra de calidad, así que mide la perplejidad o la divergencia KL con tu propio modelo antes de cambiar. Si Q4_K_M cabe en tu VRAM, quédate con él. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
           },
           {
             '@type': 'Question',
@@ -1499,6 +1514,9 @@ schema: {
             'name': '¿Debería usar q8_0 o q4_0 para el KV cache?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Empieza con q8_0. Según las [preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 usa aproximadamente la mitad de memoria que f16 con una pérdida de precisión muy pequeña que normalmente no afecta de forma apreciable a la calidad. q4_0 usa aproximadamente un cuarto de la memoria con una pérdida pequeña a media que puede notarse más con contextos grandes. El KV cache cuantizado requiere tener Flash Attention activado, y el ajuste OLLAMA_KV_CACHE_TYPE se aplica a todos los modelos.' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL o Q4_K_M: ¿cuál debería usar?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M en la mayoría de los casos. En la tabla de Llama 3.1 8B de llama.cpp, IQ4_NL ocupa 4.38 GiB con 4.68 bits por peso frente a 4.58 GiB con 4.89 bits de Q4_K_M, con 76.63 frente a 71.93 tokens/s de generación de texto en el hardware usado para esa tabla. La tabla no da ninguna cifra de calidad, así que prueba ambos con tus propios prompts. Fuente: [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' } },
+          { '@type': 'Question', 'name': '¿Qué formatos de cuantización admite vLLM?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'La [documentación de cuantización de vLLM](https://docs.vllm.ai/en/latest/features/quantization/) enumera AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (esquemas FP8, INT4 e INT8), NVIDIA Model Optimizer y AMD Quark. GGUF no figura en esa lista. GGUF es el formato de las herramientas basadas en llama.cpp, como Ollama y LM Studio, así que no des por hecho que un archivo cuantizado sirva en ambas familias.' } },
+          { '@type': 'Question', 'name': '¿LM Studio admite la cuantización del K cache?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, para los modelos de llama.cpp. LM Studio añadió la cuantización del KV cache en la versión 0.3.7, que requiere el runtime llama.cpp 1.9.0 o posterior ([notas de la versión 0.3.7 de LM Studio](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Esas notas no describen cada valor; según las [preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 pierde muy poca precisión, por lo que es el punto de partida prudente.' } },
         ],
       },
       supplementalSchema: {
@@ -1706,7 +1724,7 @@ schema: {
           content: [
             '**GGUF (GPT-Generated Unified Format) هي معيار الملف الواحد لأوزان LLM المكمَّمة، يحتوي على أوزان النموذج والبيانات الوصفية والمُرمِّز — تستخدمها Ollama وLM Studio وllama.cpp.** أنشأها مشروع llama.cpp وتحل محل صيغة GGML الأقدم.',
             'يحتوي ملف GGUF على: أوزان النموذج المكمَّمة، وجميع البيانات الوصفية للنموذج (البنية، المُرمِّز، طول السياق)، ورقم إصدار الصيغة. يعني هذا التصميم المكتفي ذاتياً أن ملف `.gguf` واحد هو كل ما يلزم لتشغيل النموذج — دون ملفات مُرمِّز منفصلة، دون JSON إعداد.',
-            'اعتباراً من أغسطس 2026، GGUF هي الصيغة القياسية لـ Ollama وLM Studio وJan AI وGPT4All. عند تشغيل [`ollama pull llama3.1:8b`](/ar/local-llms/how-to-install-ollama)، ينزّل Ollama داخلياً ملف GGUF. عندما يعرض LM Studio أحجام ملفات النماذج، فتلك أحجام ملفات GGUF.',
+            'GGUF هي الصيغة القياسية لـ Ollama وLM Studio وJan AI وGPT4All. عند تشغيل [`ollama pull llama3.1:8b`](/ar/local-llms/how-to-install-ollama)، ينزّل Ollama داخلياً ملف GGUF. عندما يعرض LM Studio أحجام ملفات النماذج، فتلك أحجام ملفات GGUF.',
             'مستوى التكميم جزء من اسم الملف: `Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf` هو GGUF مكمَّم بصيغة Q4_K_M من Llama 3.1 8B.',
           ],
           image: '/images/gguf-format-structure-es.svg',
@@ -1730,7 +1748,7 @@ schema: {
           id: 'quality-loss',
           title: 'كم من الجودة يُفقَد فعلاً مع التكميم؟',
           content: [
-            '**تفقد Q4_K_M 1–3% في اختبارات MMLU مقابل FP16 — غير محسوس في معظم المهام العملية. تفقد Q3_K_S 5–10% وهو ملحوظ في الرياضيات والاستدلال.** يُقاس فقدان الجودة بالتكميم بمقارنة نتائج المعايير بين نسخ الدقة الكاملة والمكمَّمة. اعتباراً من أغسطس 2026، النتائج الراسخة هي:',
+            '**تفقد Q4_K_M 1–3% في اختبارات MMLU مقابل FP16 — غير محسوس في معظم المهام العملية. تفقد Q3_K_S 5–10% وهو ملحوظ في الرياضيات والاستدلال.** يُقاس فقدان الجودة بالتكميم بمقارنة نتائج المعايير بين نسخ الدقة الكاملة والمكمَّمة. النتائج الراسخة هي:',
             'يقلّص التكميم استخدام الذاكرة لكنه قد يدهور جودة الردود. تعوّض الموجّهات المصممة جيداً ذلك: تقنيات مثل الأمثلة قليلة اللقطات وقيود المخرجات الصريحة تساعد النماذج المكمَّمة على الحفاظ على الدقة. راجع [تقنيات هندسة الموجّهات](https://www.promptquorum.com/ar/prompt-engineering) للطرق التي تعمل عند أي مستوى تكميم.',
           ],
           items: [
@@ -1808,7 +1826,7 @@ schema: {
             '- **Ollama**: فعّل Flash Attention ثم اضبط متغير البيئة `OLLAMA_KV_CACHE_TYPE` على `q8_0` (نحو نصف ذاكرة `f16` الافتراضي) أو `q4_0` (نحو الربع، مع فقدان أوضح في السياقات الطويلة). الإعداد عام ويسري على كل النماذج، بحسب [الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx).',
             '- **LM Studio**: فعّل مفتاح "KV cache quantization" في الإعدادات (إن توفر في نسختك).',
             '- **llama.cpp**: شغّل الخادم باستخدام `--cache-type-k q8_0 --cache-type-v q8_0` (الصيغة المختصرة: `-ctk q8_0 -ctv q8_0`). واستخدم `q4_0` بدل `q8_0` لتقليص ذاكرة KV إلى النصف مجددًا.',
-            '**المقايضات:** بحسب الأسئلة الشائعة لـ Ollama، يسبب `q8_0` فقداناً ضئيلاً جداً في الدقة لا يؤثر عادةً على الجودة بشكل ملحوظ، بينما يسبب `q4_0` فقداناً صغيراً إلى متوسطاً قد يكون أوضح مع أحجام السياق الكبيرة؛ وقد تتأثر النماذج ذات العدد الكبير من مجموعات grouped-query attention (مثل Qwen2) بدرجة أكبر. على العتاد المحدود مع سياقات 16K+ جرّب `q8_0` أولاً.',
+            '**المقايضات:** بحسب الأسئلة الشائعة لـ Ollama، يسبب `q8_0` فقداناً ضئيلاً جداً في الدقة لا يؤثر عادةً على الجودة بشكل ملحوظ، بينما يسبب `q4_0` فقداناً صغيراً إلى متوسط قد يكون أوضح مع أحجام السياق الكبيرة؛ وقد تتأثر النماذج ذات العدد الكبير من مجموعات grouped-query attention (مثل Qwen2) بدرجة أكبر. على العتاد المحدود مع سياقات 16K+ جرّب `q8_0` أولاً.',
           ],
         },
         hybrid: {
@@ -1858,7 +1876,7 @@ schema: {
           id: 'regional-context',
           title: 'تكميم LLM: السياق الإقليمي',
           items: [
-            '**الاتحاد الأوروبي (GDPR، المادة 44)** — تتطلب عمليات نقل بيانات الذكاء الاصطناعي عبر الحدود قرارات كفاية أو بنوداً تعاقدية قياسية. يتيح تكميم Q4_K_M تشغيل نماذج 7B على أجهزة طرفية بسعة 8 GB، ملغياً تماماً استدعاءات واجهات السحابة من أطراف ثالثة. توصي AEPD الإسبانية وCNIL الفرنسية بالاستدلال المحلي لمعالجة الذكاء الاصطناعي عالية الخطورة بموجب المادة 22 من GDPR. نماذج Mistral وLlama المكمَّمة هي الخيارات المهيمنة في عمليات النشر المؤسسية في الاتحاد الأوروبي لهذا السبب.',
+            '**الاتحاد الأوروبي (GDPR، المادة 44)** — تتطلب عمليات نقل بيانات الذكاء الاصطناعي عبر الحدود قرارات كفاية أو بنوداً تعاقدية قياسية. يتيح تكميم Q4_K_M تشغيل نماذج 7B على أجهزة طرفية بسعة 8 GB، ملغياً تماماً استدعاءات واجهات السحابة من أطراف ثالثة.',
             '**اليابان (إرشادات حوكمة الذكاء الاصطناعي من METI 2024)** — تتطلب وزارة الاقتصاد والتجارة والصناعة اليابانية توثيق حوكمة الذكاء الاصطناعي لعمليات النشر المؤسسية. النماذج المكمَّمة على بنية تحتية محلية تلبّي متطلبات "القابلية للتحكم" من METI — تبقى أوزان النموذج في الموقع. يجعل تكميم Q4_K_M نماذج 13B-32B قابلة للتطبيق على خوادم الشركات بسعة 16-32 GB دون عناقيد GPU. Qwen3 وLlama 3 هما العائلتان الأكثر نشراً في البيئات المؤسسية اليابانية.',
             '**الصين (لوائح الذكاء الاصطناعي التوليدي من CAC 2023)** — تتطلب إدارة الفضاء السيبراني الصينية تقييمات أمان للذكاء الاصطناعي المنشور علناً وتوطين البيانات لبيانات المستخدمين. النماذج الصينية الأصلية المكمَّمة (Qwen3، Baichuan2، Yi) تعمل بالكامل على عتاد محلي، ملبيةً متطلبات التوطين من CAC. يقلّص تكميم Q4_K_M وQ5_K_M تكاليف العتاد بنسبة 60-70% مقابل FP16، مما يجعل الامتثال لـ CAC في الموقع قابلاً للتطبيق اقتصادياً للشركات المتوسطة.',
           ],
@@ -1918,6 +1936,9 @@ schema: {
               q: 'هل ما زال Q4_0 وQ4_1 مفيدين؟',
               a: 'لا، فكلاهما صيغتان قديمتان بلا تحسينات الكمّ من نوع K. يكمّم Q4_0 كل الأوزان بأربع بتات بالتساوي، ويضيف Q4_1 إزاحة لكنه متجاوَز كذلك. ويحقق Q4_K_M جودة أفضل بوضوح مع بصمة ذاكرة متطابقة عمليًا. إذا رأيت الصيغتين في مستودع فاختر Q4_K_M — إذ لم يعد Q4_0 وQ4_1 يظهران إلا في رفعات النماذج القديمة.',
             },
+            { q: 'ما الفرق بين Q4_K_M وQ5_K_M؟', a: 'يستخدم Q5_K_M تكميم K-quant بدقة 5 بت، وQ4_K_M بدقة 4 بت. لنموذج 7B يبلغ Q5_K_M نحو 5.7 GB مقابل نحو 4.5 GB، مع فقدان جودة أقل من 1% مقابل 1–3%. اختر Q5_K_M إذا كان لديك 16 GB أو أكثر من VRAM، والتزم بـ Q4_K_M حين تكون VRAM محدودة (6–8 GB).' },
+            { q: 'هل يستحق Q6_K العناء مقارنةً بـ Q4_K_M؟', a: 'Q6_K تكميم بدقة 6 بت يبلغ نحو 6.6 GB لنموذج 7B بجودة شبه خالية من الفقدان، مقابل نحو 4.5 GB وفقدان 1–3% مع Q4_K_M. تستحق VRAM الإضافية في مهام البرمجة والرياضيات إذا كان لديك 12–24 GB؛ أما للمحادثة العامة فيكفي عادةً Q4_K_M أو Q5_K_M.' },
+            { q: 'ما الفرق بين BF16 وQ8_0؟', a: 'BF16 صيغة فاصلة عائمة بدقة 16 بت تحتاج إلى نحو 14 GB لنموذج 7B، مثل FP16. أما Q8_0 فيخزّن الأوزان أعداداً صحيحة بدقة 8 بت، نحو 7.7 GB لنموذج 7B، مع فقدان جودة أقل من 0.5% مقارنةً بـ FP16. للاستدلال المحلي يُعد Q8_0 الخيار العملي، ويُستخدم BF16 أساساً في التدريب وكمصدر للتكميم.' },
             {
               q: 'هل يستخدم Ollama أفضل تكميم تلقائياً؟',
               a: 'نعم — عند تشغيل `ollama pull llama3.1:8b`، ينزّل Ollama نسخة Q4_K_M افتراضياً. للحصول على تكميم محدد، أضف الوسم: `ollama pull llama3.1:8b-instruct-q5_K_M`. وسوم التكميم المتاحة لكل نموذج مدرجة في صفحة النموذج على ollama.com/library.',
@@ -1994,6 +2015,9 @@ schema: {
               q: 'هل أستخدم q8_0 أم q4_0 لـ KV cache؟',
               a: 'ابدأ بـ q8_0. بحسب [الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) يستهلك q8_0 نحو نصف ذاكرة f16 مع فقدان ضئيل جداً في الدقة لا يؤثر عادةً على الجودة بشكل ملحوظ. أما q4_0 فيستهلك نحو الربع مع فقدان صغير إلى متوسط قد يكون أوضح مع أحجام السياق الكبيرة. يتطلب تكميم KV cache تفعيل Flash Attention، ويسري إعداد OLLAMA_KV_CACHE_TYPE على جميع النماذج.',
             },
+            { q: 'IQ4_NL أم Q4_K_M: أيهما أستخدم؟', a: 'Q4_K_M في معظم الحالات. في جدول Llama 3.1 8B الخاص بـ llama.cpp يشغل IQ4_NL ‏4.38 GiB عند 4.68 بت لكل وزن، مقابل 4.58 GiB عند 4.89 بت لـ Q4_K_M، وبسرعة توليد نص 76.63 مقابل 71.93 رمزاً/ث على العتاد المستخدم في ذلك الجدول. لا يقدم الجدول أي رقم للجودة، لذا جرّب الاثنين على مطالباتك. المصدر: [README الخاص بـ llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            { q: 'ما صيغ التكميم التي يدعمها vLLM؟', a: 'تذكر [وثائق التكميم في vLLM](https://docs.vllm.ai/en/latest/features/quantization/) كلاً من AutoAWQ وBitsAndBytes وGPTQModel وIntel Neural Compressor وLLM Compressor (مخططات FP8 وINT4 وINT8) وNVIDIA Model Optimizer وAMD Quark. ولا ترد GGUF في هذه القائمة. GGUF هي صيغة الأدوات المبنية على llama.cpp مثل Ollama وLM Studio، فلا تفترض أن الملف المكمَّم يعمل في العائلتين.' },
+            { q: 'هل يدعم LM Studio تكميم K cache؟', a: 'نعم، لنماذج llama.cpp. أضاف LM Studio تكميم KV cache في الإصدار 0.3.7 الذي يتطلب بيئة تشغيل llama.cpp 1.9.0 أو أحدث ([ملاحظات إصدار LM Studio 0.3.7](https://lmstudio.ai/blog/lmstudio-v0.3.7)). لا تصف تلك الملاحظات كل قيمة؛ وبحسب [الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) يفقد q8_0 قدراً ضئيلاً جداً من الدقة، فهو نقطة بداية حذرة.' },
           ],
         },
         sources: {
@@ -2006,7 +2030,7 @@ schema: {
             '[Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — اختبارات التكميم',
             '[الأسئلة الشائعة لـ Ollama: تكميم KV cache](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[مكتبة Ollama: gpt-oss (MXFP4)](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom: Mac Studio مع M5 Max وM5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom: Mac Studio مع M5 Max وM5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[وثائق أنواع التكميم في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -2091,6 +2115,9 @@ schema: {
             'name': 'هل ما زال Q4_0 وQ4_1 مفيدين؟',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'لا، فكلاهما صيغتان قديمتان بلا تحسينات الكمّ من نوع K. يكمّم Q4_0 كل الأوزان بأربع بتات بالتساوي، ويضيف Q4_1 إزاحة لكنه متجاوَز كذلك. ويحقق Q4_K_M جودة أفضل بوضوح مع بصمة ذاكرة متطابقة عمليًا. إذا رأيت الصيغتين في مستودع فاختر Q4_K_M — إذ لم يعد Q4_0 وQ4_1 يظهران إلا في رفعات النماذج القديمة.' },
           },
+          { '@type': 'Question', 'name': 'ما الفرق بين Q4_K_M وQ5_K_M؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'يستخدم Q5_K_M تكميم K-quant بدقة 5 بت، وQ4_K_M بدقة 4 بت. لنموذج 7B يبلغ Q5_K_M نحو 5.7 GB مقابل نحو 4.5 GB، مع فقدان جودة أقل من 1% مقابل 1–3%. اختر Q5_K_M إذا كان لديك 16 GB أو أكثر من VRAM، والتزم بـ Q4_K_M حين تكون VRAM محدودة (6–8 GB).' } },
+          { '@type': 'Question', 'name': 'هل يستحق Q6_K العناء مقارنةً بـ Q4_K_M؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_K تكميم بدقة 6 بت يبلغ نحو 6.6 GB لنموذج 7B بجودة شبه خالية من الفقدان، مقابل نحو 4.5 GB وفقدان 1–3% مع Q4_K_M. تستحق VRAM الإضافية في مهام البرمجة والرياضيات إذا كان لديك 12–24 GB؛ أما للمحادثة العامة فيكفي عادةً Q4_K_M أو Q5_K_M.' } },
+          { '@type': 'Question', 'name': 'ما الفرق بين BF16 وQ8_0؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16 صيغة فاصلة عائمة بدقة 16 بت تحتاج إلى نحو 14 GB لنموذج 7B، مثل FP16. أما Q8_0 فيخزّن الأوزان أعداداً صحيحة بدقة 8 بت، نحو 7.7 GB لنموذج 7B، مع فقدان جودة أقل من 0.5% مقارنةً بـ FP16. للاستدلال المحلي يُعد Q8_0 الخيار العملي، ويُستخدم BF16 أساساً في التدريب وكمصدر للتكميم.' } },
           {
             '@type': 'Question',
             'name': 'هل يستخدم Ollama أفضل تكميم تلقائياً؟',
@@ -2186,6 +2213,9 @@ schema: {
             'name': 'هل أستخدم q8_0 أم q4_0 لـ KV cache؟',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'ابدأ بـ q8_0. بحسب [الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) يستهلك q8_0 نحو نصف ذاكرة f16 مع فقدان ضئيل جداً في الدقة لا يؤثر عادةً على الجودة بشكل ملحوظ. أما q4_0 فيستهلك نحو الربع مع فقدان صغير إلى متوسط قد يكون أوضح مع أحجام السياق الكبيرة. يتطلب تكميم KV cache تفعيل Flash Attention، ويسري إعداد OLLAMA_KV_CACHE_TYPE على جميع النماذج.' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL أم Q4_K_M: أيهما أستخدم؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M في معظم الحالات. في جدول Llama 3.1 8B الخاص بـ llama.cpp يشغل IQ4_NL ‏4.38 GiB عند 4.68 بت لكل وزن، مقابل 4.58 GiB عند 4.89 بت لـ Q4_K_M، وبسرعة توليد نص 76.63 مقابل 71.93 رمزاً/ث على العتاد المستخدم في ذلك الجدول. لا يقدم الجدول أي رقم للجودة، لذا جرّب الاثنين على مطالباتك. المصدر: [README الخاص بـ llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' } },
+          { '@type': 'Question', 'name': 'ما صيغ التكميم التي يدعمها vLLM؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'تذكر [وثائق التكميم في vLLM](https://docs.vllm.ai/en/latest/features/quantization/) كلاً من AutoAWQ وBitsAndBytes وGPTQModel وIntel Neural Compressor وLLM Compressor (مخططات FP8 وINT4 وINT8) وNVIDIA Model Optimizer وAMD Quark. ولا ترد GGUF في هذه القائمة. GGUF هي صيغة الأدوات المبنية على llama.cpp مثل Ollama وLM Studio، فلا تفترض أن الملف المكمَّم يعمل في العائلتين.' } },
+          { '@type': 'Question', 'name': 'هل يدعم LM Studio تكميم K cache؟', 'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم، لنماذج llama.cpp. أضاف LM Studio تكميم KV cache في الإصدار 0.3.7 الذي يتطلب بيئة تشغيل llama.cpp 1.9.0 أو أحدث ([ملاحظات إصدار LM Studio 0.3.7](https://lmstudio.ai/blog/lmstudio-v0.3.7)). لا تصف تلك الملاحظات كل قيمة؛ وبحسب [الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) يفقد q8_0 قدراً ضئيلاً جداً من الدقة، فهو نقطة بداية حذرة.' } },
         ],
       },
       supplementalSchema: {
@@ -2323,6 +2353,9 @@ schema: {
             'name': 'Q4_0 e Q4_1 ainda são relevantes?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Não: ambos são formatos antigos, sem as melhorias dos K-quants. Q4_0 quantiza todos os pesos uniformemente em 4 bits; Q4_1 acrescenta um deslocamento, mas está igualmente superado. Q4_K_M alcança qualidade nitidamente melhor com praticamente o mesmo consumo de memória. Se vir os dois em um repositório, escolha Q4_K_M — Q4_0 e Q4_1 aparecem hoje apenas em uploads de modelos antigos.' },
           },
+          { '@type': 'Question', 'name': 'Qual é a diferença entre Q4_K_M e Q5_K_M?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q5_K_M usa K-quants de 5 bits e Q4_K_M de 4 bits. Para um modelo de 7B, o Q5_K_M tem cerca de 5.7 GB contra cerca de 4.5 GB, com perda de qualidade abaixo de 1% contra 1–3%. Use Q5_K_M se tiver 16 GB ou mais de VRAM; fique no Q4_K_M quando a VRAM for apertada (6–8 GB).' } },
+          { '@type': 'Question', 'name': 'Vale a pena o Q6_K em relação ao Q4_K_M?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_K é uma quantização de 6 bits com cerca de 6.6 GB para um modelo de 7B e qualidade quase sem perdas, contra cerca de 4.5 GB e 1–3% de perda no Q4_K_M. Compensa a VRAM extra em tarefas de código e matemática se você tiver 12–24 GB; para conversa geral, Q4_K_M ou Q5_K_M costuma bastar.' } },
+          { '@type': 'Question', 'name': 'Qual é a diferença entre BF16 e Q8_0?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16 é um formato de ponto flutuante de 16 bits que exige cerca de 14 GB para um modelo de 7B, o mesmo que o FP16. O Q8_0 armazena os pesos como inteiros de 8 bits, cerca de 7.7 GB para um modelo de 7B, com menos de 0.5% de perda de qualidade em relação ao FP16. Para inferência local, o Q8_0 é a escolha prática; o BF16 é usado principalmente no treinamento e como origem para quantizar.' } },
           {
             '@type': 'Question',
             'name': 'O Ollama usa automaticamente a melhor quantização?',
@@ -2401,12 +2434,12 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Qual combinação de técnicas é melhor para meu hardware?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 única (24 GB): Q4 + offloading para 70B. 2× RTX 4090 (48 GB): Q5 + layer splitting para 70B (100 tok/s). Mac Studio com M5 Ultra (96–512 GB): Q4 nativo para 70B, sem necessidade de offloading -- a PromptQuorum não testou esse chip, por isso não há número de tok/s.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 única (24 GB): Q4 + offloading para 70B (lento). Q5 nativo para 32B (rápido). 2× RTX 4090 (48 GB): Q5 + layer splitting para 70B (100 tok/s). RTX 5090 (32 GB): Q4 nativo para 70B (10-12 tok/s). Mac Studio com M5 Ultra (96–512 GB): Q4 nativo para 70B, sem necessidade de offloading -- a PromptQuorum não testou esse chip, por isso não há número de tok/s.' },
           },
           {
             '@type': 'Question',
             'name': 'O IQ4_XS é melhor que o Q4_K_M?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'O IQ4_XS é menor, não necessariamente melhor: na tabela do Llama 3.1 8B do llama.cpp ele ocupa 4,17 GiB contra 4,58 GiB do Q4_K_M. Essa tabela traz tamanho e velocidade, mas nenhum número de qualidade; por isso meça perplexidade ou divergência KL no seu próprio modelo antes de trocar. Se o Q4_K_M cabe na sua VRAM, fique com ele. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'O IQ4_XS é menor, não necessariamente melhor: na tabela do Llama 3.1 8B do llama.cpp ele ocupa 4.17 GiB contra 4.58 GiB do Q4_K_M. Essa tabela traz tamanho e velocidade, mas nenhum número de qualidade; por isso meça perplexidade ou divergência KL no seu próprio modelo antes de trocar. Se o Q4_K_M cabe na sua VRAM, fique com ele. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
           },
           {
             '@type': 'Question',
@@ -2418,6 +2451,9 @@ schema: {
             'name': 'Devo usar q8_0 ou q4_0 para o KV cache?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Comece com q8_0. Segundo o [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 usa cerca de metade da memória do f16 com uma perda de precisão muito pequena que normalmente não afeta a qualidade de forma perceptível. q4_0 usa cerca de um quarto da memória com uma perda pequena a média, que pode ser mais perceptível em contextos maiores. O KV cache quantizado exige o Flash Attention ativado, e a configuração OLLAMA_KV_CACHE_TYPE vale para todos os modelos.' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL ou Q4_K_M: qual devo usar?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M na maioria dos casos. Na tabela do Llama 3.1 8B do llama.cpp, o IQ4_NL ocupa 4.38 GiB com 4.68 bits por peso contra 4.58 GiB com 4.89 bits do Q4_K_M, com 76.63 contra 71.93 tokens/s de geração de texto no hardware usado nessa tabela. A tabela não traz nenhum número de qualidade, então teste os dois com seus próprios prompts. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' } },
+          { '@type': 'Question', 'name': 'Quais formatos de quantização o vLLM suporta?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'A [documentação de quantização do vLLM](https://docs.vllm.ai/en/latest/features/quantization/) lista AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (esquemas FP8, INT4 e INT8), NVIDIA Model Optimizer e AMD Quark. O GGUF não está nessa lista. O GGUF é o formato de ferramentas baseadas no llama.cpp, como Ollama e LM Studio, então não presuma que um arquivo quantizado funcione nas duas famílias.' } },
+          { '@type': 'Question', 'name': 'O LM Studio suporta quantização do K cache?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Sim, para modelos do llama.cpp. O LM Studio adicionou a quantização do KV cache na versão 0.3.7, que exige o runtime llama.cpp 1.9.0 ou mais recente ([notas da versão 0.3.7 do LM Studio](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Essas notas não descrevem cada valor; segundo o [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), o q8_0 perde muito pouca precisão, por isso é o ponto de partida cauteloso.' } },
         ],
       },
       supplementalSchema: {
@@ -2535,7 +2571,7 @@ schema: {
         compareIQ4XSQ4KM: {
           id: 'iq4-xs-vs-q4-k-m',
           title: 'IQ4_XS vs Q4_K_M: qual quantização de 4 bits é menor?',
-          content: '**IQ4_XS é uma i-quant de 4 bits menor: na tabela do Llama 3.1 8B do próprio llama.cpp ela ocupa 4,17 GiB com 4,46 bits por peso, contra 4,58 GiB com 4,89 bits do Q4_K_M — cerca de 9% menos memória.** A mesma tabela mostra 77,51 tokens/s de geração de texto para IQ4_XS e 71,93 para Q4_K_M no hardware usado nessa tabela, então a diferença de velocidade vale só para essa configuração. A tabela mostra tamanho e velocidade, não qualidade: o llama.cpp mede a perda de quantização com perplexidade e divergência KL. Confira esses valores para o seu modelo antes de trocar Q4_K_M por IQ4_XS. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
+          content: '**IQ4_XS é uma i-quant de 4 bits menor: na tabela do Llama 3.1 8B do próprio llama.cpp ela ocupa 4.17 GiB com 4.46 bits por peso, contra 4.58 GiB com 4.89 bits do Q4_K_M — cerca de 9% menos memória.** A mesma tabela mostra 77.51 tokens/s de geração de texto para IQ4_XS e 71.93 para Q4_K_M no hardware usado nessa tabela, então a diferença de velocidade vale só para essa configuração. A tabela mostra tamanho e velocidade, não qualidade: o llama.cpp mede a perda de quantização com perplexidade e divergência KL. Confira esses valores para o seu modelo antes de trocar Q4_K_M por IQ4_XS. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
           rows: [
             { 'Formato': 'IQ4_XS', 'Bits/peso': '4.46', 'Tamanho (GiB)': '4.17', 'Geração (t/s)': '77.51', 'Quando usar': 'Precisa do arquivo de 4 bits menor' },
             { 'Formato': 'Q4_K_S', 'Bits/peso': '4.67', 'Tamanho (GiB)': '4.36', 'Geração (t/s)': '76.71', 'Quando usar': 'Meio-termo' },
@@ -2721,8 +2757,8 @@ schema: {
           id: 'regional-context',
           title: 'Quantização de LLM: Contexto regional',
           items: [
-            '**Brasil (LGPD / ANPD)** — A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e as diretrizes da ANPD exigem tratamento de dados pessoais sensíveis com controles adequados. A quantização Q4_K_M permite que modelos 7B sejam executados em dispositivos de borda de 8 GB, eliminando chamadas à API de nuvem de terceiros. A inferência local on-premises atende aos requisitos da LGPD para processamento de dados de alto risco sem transferências a processadores externos.',
-            '**UE (GDPR, Artigo 44)** — Transferências internacionais de dados de IA exigem decisões de adequação ou Cláusulas Contratuais Padrão. A quantização Q4_K_M permite que modelos 7B sejam executados em dispositivos de borda de 8 GB, eliminando chamadas à API de nuvem. Os modelos Mistral e Llama quantizados são as escolhas dominantes em deploys empresariais europeus.',
+            '**Brasil (LGPD / ANPD)** — A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e as diretrizes da ANPD exigem tratamento de dados pessoais sensíveis com controles adequados. A quantização Q4_K_M permite que modelos 7B sejam executados em dispositivos de borda de 8 GB, eliminando chamadas à API de nuvem de terceiros. A inferência local on-premises evita o envio de dados a processadores externos, mas a conformidade com a LGPD depende da configuração como um todo.',
+            '**UE (GDPR, Artigo 44)** — Transferências internacionais de dados de IA exigem decisões de adequação ou Cláusulas Contratuais Padrão. A quantização Q4_K_M permite que modelos 7B sejam executados em dispositivos de borda de 8 GB, eliminando chamadas à API de nuvem.',
             '**Japão (Diretrizes de Governança de IA do METI 2024)** — O Ministério da Economia, Comércio e Indústria do Japão exige documentação de governança de IA para deploys empresariais. Modelos quantizados em infraestrutura doméstica atendem aos requisitos de "controlabilidade" do METI — os pesos do modelo permanecem on-premises. A quantização Q4_K_M viabiliza modelos de 13B-32B em servidores corporativos de 16-32 GB sem clusters de GPU. Qwen3 e Llama 3 são as famílias mais utilizadas em ambientes corporativos japoneses.',
             '**China (Regulamentos de IA Generativa CAC 2023)** — A quantização Q4_K_M e Q5_K_M reduz os custos de hardware em 60–70% versus FP16, tornando a conformidade on-premises com a CAC economicamente viável para médias empresas.',
           ],
@@ -2782,6 +2818,9 @@ schema: {
               q: 'Q4_0 e Q4_1 ainda são relevantes?',
               a: 'Não: ambos são formatos antigos, sem as melhorias dos K-quants. Q4_0 quantiza todos os pesos uniformemente em 4 bits; Q4_1 acrescenta um deslocamento, mas está igualmente superado. Q4_K_M alcança qualidade nitidamente melhor com praticamente o mesmo consumo de memória. Se vir os dois em um repositório, escolha Q4_K_M — Q4_0 e Q4_1 aparecem hoje apenas em uploads de modelos antigos.',
             },
+            { q: 'Qual é a diferença entre Q4_K_M e Q5_K_M?', a: 'Q5_K_M usa K-quants de 5 bits e Q4_K_M de 4 bits. Para um modelo de 7B, o Q5_K_M tem cerca de 5.7 GB contra cerca de 4.5 GB, com perda de qualidade abaixo de 1% contra 1–3%. Use Q5_K_M se tiver 16 GB ou mais de VRAM; fique no Q4_K_M quando a VRAM for apertada (6–8 GB).' },
+            { q: 'Vale a pena o Q6_K em relação ao Q4_K_M?', a: 'Q6_K é uma quantização de 6 bits com cerca de 6.6 GB para um modelo de 7B e qualidade quase sem perdas, contra cerca de 4.5 GB e 1–3% de perda no Q4_K_M. Compensa a VRAM extra em tarefas de código e matemática se você tiver 12–24 GB; para conversa geral, Q4_K_M ou Q5_K_M costuma bastar.' },
+            { q: 'Qual é a diferença entre BF16 e Q8_0?', a: 'BF16 é um formato de ponto flutuante de 16 bits que exige cerca de 14 GB para um modelo de 7B, o mesmo que o FP16. O Q8_0 armazena os pesos como inteiros de 8 bits, cerca de 7.7 GB para um modelo de 7B, com menos de 0.5% de perda de qualidade em relação ao FP16. Para inferência local, o Q8_0 é a escolha prática; o BF16 é usado principalmente no treinamento e como origem para quantizar.' },
             { q: 'O Ollama usa automaticamente a melhor quantização?', a: 'Sim — quando você executa `ollama pull llama3.1:8b`, o Ollama baixa a variante Q4_K_M por padrão. Para baixar uma quantização específica, adicione a tag: `ollama pull llama3.1:8b-instruct-q5_K_M`. As tags de quantização disponíveis para cada modelo estão listadas na página do modelo em ollama.com/library.' },
             { q: 'Posso quantizar um modelo eu mesmo em vez de baixar uma versão pré-quantizada?', a: 'Sim — llama.cpp inclui um binário `quantize` que converte arquivos GGUF para qualquer nível de quantização suportado. O processo leva 5–30 minutos dependendo do tamanho do modelo. A maioria dos usuários deve baixar arquivos GGUF pré-quantizados do Hugging Face em vez de quantizar eles mesmos, já que os resultados são equivalentes.' },
             { q: 'A quantização afeta a janela de contexto do modelo?', a: 'Não — a quantização afeta apenas a precisão dos pesos do modelo, não o comprimento do contexto. Um modelo Llama 3.1 8B suporta 128K tokens seja em Q4_K_M ou FP16. No entanto, processar contextos mais longos exige mais RAM independentemente da quantização — processar um contexto de 64K tokens com um modelo 7B Q4_K_M pode exigir 10+ GB de RAM.' },
@@ -2800,7 +2839,7 @@ schema: {
             { q: 'Qual combinação de técnicas é melhor para meu hardware?', a: 'RTX 4090 única (24 GB): Q4 + offloading para 70B (lento). Q5 nativo para 32B (rápido). 2× RTX 4090 (48 GB): Q5 + layer splitting para 70B (100 tok/s). RTX 5090 (32 GB): Q4 nativo para 70B (10-12 tok/s). Mac Studio com M5 Ultra (96–512 GB): Q4 nativo para 70B, sem necessidade de offloading -- a PromptQuorum não testou esse chip, por isso não há número de tok/s.' },
             {
               q: 'O IQ4_XS é melhor que o Q4_K_M?',
-              a: 'O IQ4_XS é menor, não necessariamente melhor: na tabela do Llama 3.1 8B do llama.cpp ele ocupa 4,17 GiB contra 4,58 GiB do Q4_K_M. Essa tabela traz tamanho e velocidade, mas nenhum número de qualidade; por isso meça perplexidade ou divergência KL no seu próprio modelo antes de trocar. Se o Q4_K_M cabe na sua VRAM, fique com ele. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
+              a: 'O IQ4_XS é menor, não necessariamente melhor: na tabela do Llama 3.1 8B do llama.cpp ele ocupa 4.17 GiB contra 4.58 GiB do Q4_K_M. Essa tabela traz tamanho e velocidade, mas nenhum número de qualidade; por isso meça perplexidade ou divergência KL no seu próprio modelo antes de trocar. Se o Q4_K_M cabe na sua VRAM, fique com ele. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
             },
             {
               q: 'O que é MXFP4 e devo usá-lo?',
@@ -2810,6 +2849,9 @@ schema: {
               q: 'Devo usar q8_0 ou q4_0 para o KV cache?',
               a: 'Comece com q8_0. Segundo o [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 usa cerca de metade da memória do f16 com uma perda de precisão muito pequena que normalmente não afeta a qualidade de forma perceptível. q4_0 usa cerca de um quarto da memória com uma perda pequena a média, que pode ser mais perceptível em contextos maiores. O KV cache quantizado exige o Flash Attention ativado, e a configuração OLLAMA_KV_CACHE_TYPE vale para todos os modelos.',
             },
+            { q: 'IQ4_NL ou Q4_K_M: qual devo usar?', a: 'Q4_K_M na maioria dos casos. Na tabela do Llama 3.1 8B do llama.cpp, o IQ4_NL ocupa 4.38 GiB com 4.68 bits por peso contra 4.58 GiB com 4.89 bits do Q4_K_M, com 76.63 contra 71.93 tokens/s de geração de texto no hardware usado nessa tabela. A tabela não traz nenhum número de qualidade, então teste os dois com seus próprios prompts. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            { q: 'Quais formatos de quantização o vLLM suporta?', a: 'A [documentação de quantização do vLLM](https://docs.vllm.ai/en/latest/features/quantization/) lista AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (esquemas FP8, INT4 e INT8), NVIDIA Model Optimizer e AMD Quark. O GGUF não está nessa lista. O GGUF é o formato de ferramentas baseadas no llama.cpp, como Ollama e LM Studio, então não presuma que um arquivo quantizado funcione nas duas famílias.' },
+            { q: 'O LM Studio suporta quantização do K cache?', a: 'Sim, para modelos do llama.cpp. O LM Studio adicionou a quantização do KV cache na versão 0.3.7, que exige o runtime llama.cpp 1.9.0 ou mais recente ([notas da versão 0.3.7 do LM Studio](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Essas notas não descrevem cada valor; segundo o [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), o q8_0 perde muito pouca precisão, por isso é o ponto de partida cauteloso.' },
           ],
         },
         sources: {
@@ -2822,7 +2864,7 @@ schema: {
             '[Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — benchmarks de quantização',
             '[FAQ do Ollama: quantização do KV cache](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Biblioteca do Ollama: gpt-oss (MXFP4)](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom: Mac Studio com M5 Max e M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom: Mac Studio com M5 Max e M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[Documentação dos tipos de quantização do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -2995,9 +3037,9 @@ schema: {
           title: 'IQ4_XS vs Q4_K_M: Welche 4-Bit-Quantisierung ist kleiner?',
           content: '**IQ4_XS ist eine kleinere 4-Bit-i-Quant: In der Llama-3.1-8B-Tabelle von llama.cpp selbst belegt sie 4,17 GiB bei 4,46 Bit pro Gewicht, gegenüber 4,58 GiB bei 4,89 Bit für Q4_K_M — rund 9% weniger Speicher.** Dieselbe Tabelle nennt 77,51 Tokens/s Textgenerierung für IQ4_XS und 71,93 für Q4_K_M auf der Hardware dieser Tabelle; der Geschwindigkeitsunterschied gilt also nur für diesen Aufbau. Die Tabelle zeigt Größe und Geschwindigkeit, nicht die Qualität: llama.cpp misst den Quantisierungsverlust mit Perplexity und KL-Divergenz. Prüfen Sie diese Werte für Ihr Modell, bevor Sie Q4_K_M durch IQ4_XS ersetzen. Quelle: [llama.cpp-quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
           rows: [
-            { 'Format': 'IQ4_XS', 'Bit/Gewicht': '4.46', 'Größe (GiB)': '4.17', 'Textgen. (t/s)': '77.51', 'Wählen wenn': 'Kleinere 4-Bit-Datei nötig' },
-            { 'Format': 'Q4_K_S', 'Bit/Gewicht': '4.67', 'Größe (GiB)': '4.36', 'Textgen. (t/s)': '76.71', 'Wählen wenn': 'Dazwischen' },
-            { 'Format': 'Q4_K_M', 'Bit/Gewicht': '4.89', 'Größe (GiB)': '4.58', 'Textgen. (t/s)': '71.93', 'Wählen wenn': 'Standard für fast alle' },
+            { 'Format': 'IQ4_XS', 'Bit/Gewicht': '4,46', 'Größe (GiB)': '4,17', 'Textgen. (t/s)': '77,51', 'Wählen wenn': 'Kleinere 4-Bit-Datei nötig' },
+            { 'Format': 'Q4_K_S', 'Bit/Gewicht': '4,67', 'Größe (GiB)': '4,36', 'Textgen. (t/s)': '76,71', 'Wählen wenn': 'Dazwischen' },
+            { 'Format': 'Q4_K_M', 'Bit/Gewicht': '4,89', 'Größe (GiB)': '4,58', 'Textgen. (t/s)': '71,93', 'Wählen wenn': 'Standard für fast alle' },
           ],
           columns: ['Format', 'Bit/Gewicht', 'Größe (GiB)', 'Textgen. (t/s)', 'Wählen wenn'],
         },
@@ -3174,7 +3216,7 @@ schema: {
           title: 'Regionaler Kontext für lokale LLM-Quantisierung',
           content: 'Quantisierungsüberlegungen variieren nach Jurisdiktion aufgrund von regulatorischen, Souveränitäts- und Compliance-Anforderungen:',
           items: [
-            '**EU/DSGVO** -- Organisationen, die in der EU tätig sind, bevorzugen das lokale Ausführen quantisierter Modelle, um Grenzüberschreitung von Daten unter DSGVO Artikel 5 und 44 zu vermeiden. Quantisierung ermöglicht es 7B-Modellen, auf Edge-Geräten mit 6 GB RAM zu laufen und unterstützt DSGVO-Prinzipien zur "Datensparsamkeit". Keine Cloud-APIs für Inference nötig. Die deutsche Datenschutzbehörde BfDI empfiehlt lokale Inference für risikoreiche KI-Anwendungen. **BSI-Grundschutz-Kataloge**: Q4_K_M und höhere Quantisierungen ermöglichen Einhaltung des BSI-Grundschutz für Regierungseinrichtungen und Finanzinstitute. DACH-Region (Deutschland/Österreich/Schweiz) Unternehmen profitieren von Quantisierung für lokale Compliance ohne zentrale Cloud-Infrastruktur.',
+            '**EU/DSGVO** -- Organisationen, die in der EU tätig sind, bevorzugen das lokale Ausführen quantisierter Modelle, um Grenzüberschreitung von Daten unter DSGVO Artikel 5 und 44 zu vermeiden. Quantisierung ermöglicht es 7B-Modellen, auf Edge-Geräten mit 6 GB RAM zu laufen und unterstützt DSGVO-Prinzipien zur "Datensparsamkeit". Keine Cloud-APIs für Inference nötig. Ob ein Einsatz DSGVO-konform ist oder die Anforderungen des BSI-Grundschutz erfüllt, hängt vom gesamten Aufbau ab, nicht von der Quantisierungsstufe.',
             '**Japan/METI** -- Japans Ministerium für Wirtschaft, Handel und Industrie (METI) fördert einheimische KI-Souveränität. Quantisierte Qwen3- und Llama-Modelle laufen auf japanischer Unternehmensinfrastruktur ohne Drittanbieter-Verarbeitung. Q4_K_M-Quantisierung macht 13B+ Modelle auf 16-GB-Unternehmensservern machbar. Japanische Behörden bevorzugen lokale Inference für sensible Anwendungen.',
             '**China** -- Lokale Betriebsfähigkeit ist für die meisten KI-Anwendungen rechtlich erforderlich unter CAC-Regulierungen. Quantisierung unterstützt das Ausführen großer China-nativer Modelle (Qwen3, Baichuan) auf inländischer Hardware mit niedrigeren Infrastrukturkosten. Q4_K_M- und Q5_K_M-Quantisierung ermöglichen lokale On-Premises-Compliance.',
           ],
@@ -3233,6 +3275,9 @@ schema: {
               q: 'Sind Q4_0 und Q4_1 noch relevant?',
               a: 'Nein, beide sind ältere Formate ohne die K-Quant-Verbesserungen. Q4_0 quantisiert alle Gewichte gleichmäßig mit 4 Bit; Q4_1 ergänzt einen Offset, ist aber ebenfalls überholt. Q4_K_M erreicht bei praktisch gleichem Speicherbedarf eine spürbar bessere Qualität. Wenn Sie in einem Repository beide Varianten sehen, nehmen Sie Q4_K_M — Q4_0 und Q4_1 begegnen Ihnen nur noch bei älteren Modell-Uploads.',
             },
+            { q: 'Was ist der Unterschied zwischen Q4_K_M und Q5_K_M?', a: 'Q5_K_M nutzt 5-Bit-K-Quants, Q4_K_M 4-Bit. Bei einem 7B-Modell ist Q5_K_M etwa 5,7 GB groß gegenüber etwa 4,5 GB, mit unter 1 % statt 1–3 % Qualitätsverlust. Nehmen Sie Q5_K_M ab 16 GB VRAM; bei knappem VRAM (6–8 GB) bleiben Sie bei Q4_K_M.' },
+            { q: 'Lohnt sich Q6_K gegenüber Q4_K_M?', a: 'Q6_K ist eine 6-Bit-Quantisierung mit etwa 6,6 GB für ein 7B-Modell und nahezu verlustfreier Qualität, gegenüber etwa 4,5 GB und 1–3 % Verlust bei Q4_K_M. Der zusätzliche VRAM lohnt sich für Code- und Mathematikaufgaben, wenn Sie 12–24 GB haben; für allgemeinen Chat reicht meist Q4_K_M oder Q5_K_M.' },
+            { q: 'Was ist der Unterschied zwischen BF16 und Q8_0?', a: 'BF16 ist ein 16-Bit-Gleitkommaformat, das für ein 7B-Modell etwa 14 GB benötigt, genauso viel wie FP16. Q8_0 speichert die Gewichte als 8-Bit-Ganzzahlen, etwa 7,7 GB für ein 7B-Modell, mit unter 0,5 % Qualitätsverlust gegenüber FP16. Für lokale Inferenz ist Q8_0 die praktische Wahl; BF16 dient vor allem dem Training und als Ausgangsformat für die Quantisierung.' },
             {
               q: 'Verwendet Ollama automatisch die beste Quantisierung?',
               a: 'Ja -- wenn Sie `ollama pull llama3.1:8b` ausführen, lädt Ollama standardmäßig die Q4_K_M-Variante herunter. Um eine bestimmte Quantisierung zu pullen, fügen Sie das Tag an: `ollama pull llama3.1:8b-instruct-q5_K_M`. Verfügbare Quantisierungs-Tags für jedes Modell werden auf der Modellseite unter ollama.com/library aufgelistet.',
@@ -3253,6 +3298,7 @@ schema: {
               q: 'Gibt es einen Qualitätsunterschied zwischen Q4_K_M-Modellen von verschiedenen Anbietern auf Hugging Face?',
               a: 'Der Quantisierungsalgorithmus ist in llama.cpp standardisiert, daher sollten Q4_K_M-Quantisierungen des gleichen Basismodells unabhängig vom Ersteller der GGUF-Datei nahezu identisch sein. Einige Anbieter wenden jedoch zusätzliche Anpassungen an (imatrix-Quantisierung), die die Qualität verbessern. Dateien, die als "imat" oder "importance matrix" quantisiert beschrieben sind, sind im Allgemeinen höhere Qualität bei gleicher Bitanzahl.',
             },
+            { q: 'Was ist der Unterschied zwischen Q4_K_M und Q4_0?', a: 'Q4_K_M und Q4_0 sind beides 4-Bit-Quantisierungen, verwenden aber unterschiedliche Verfahren. Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus frühen llama.cpp-Versionen. Q4_K_M ist ein 2023 eingeführter K-Quant: Er fasst Gewichte zu Blöcken zusammen und nutzt innerhalb jedes Blocks gemischte Präzision, was bei gleichem RAM-Bedarf 5–8 % Qualität zurückgewinnt. Wenn Sie beide auf Hugging Face sehen, wählen Sie immer Q4_K_M. Q4_0 gibt es nur noch aus Kompatibilitätsgründen.' },
             {
               q: 'Was ist imatrix-Quantisierung?',
               a: 'Imatrix-Quantisierung (Importance Matrix) verwendet Kalibrierungsdaten, um verschiedenen Gewichten unterschiedliche Präzisionsstufen basierend auf ihrer Wichtigkeit für die Modellausgabe zuzuweisen. Gewichte, die Vorhersagen am meisten beeinflussen, werden mit mehr Bits quantisiert; weniger wichtige Gewichte verwenden weniger Bits. Ergebnis: bessere Qualität bei gleicher Bitanzahl im Vergleich zu einheitlicher Quantisierung. Die llama.cpp-Dokumentation zur Quantisierung weist darauf hin, dass eine geeignete imatrix-Datei den Genauigkeitsverlust der Quantisierung minimieren kann.',
@@ -3275,11 +3321,11 @@ schema: {
             },
             {
               q: 'Welche Quantisierungsstufe verwendet Ollama standardmäßig?',
-              a: 'Die meisten Modelle in der Ollama-Bibliothek verwenden standardmäßig Q4_K_M, aber nicht alle: Der Standard von `gpt-oss:20b` etwa nutzt MXFP4 und ist rund 14 GB groß. Wenn Sie `ollama pull llama3.1:8b` ausführen, laden Sie die Q4_K_M-Variante herunter. Dieses Standard wägt Qualität und RAM-Anforderungen gut ab für die meisten Benutzer. Um eine andere Quantisierung zu pullen, fügen Sie das Tag an: `ollama pull llama3.1:8b-instruct-q5_K_M` oder `ollama pull llama3.1:8b-instruct-q8_0`.',
+              a: 'Die meisten Modelle in der Ollama-Bibliothek verwenden standardmäßig Q4_K_M, aber nicht alle: Der Standard von `gpt-oss:20b` etwa nutzt MXFP4 und ist rund 14 GB groß. Wenn Sie `ollama pull llama3.1:8b` ausführen, laden Sie die Q4_K_M-Variante herunter. Dieser Standard wägt Qualität und RAM-Anforderungen für die meisten Benutzer gut ab. Um eine andere Quantisierung zu pullen, fügen Sie das Tag an: `ollama pull llama3.1:8b-instruct-q5_K_M` oder `ollama pull llama3.1:8b-instruct-q8_0`.',
             },
             {
               q: 'Muss ich bei der Verwendung von lokalen LLMs die DSGVO beachten?',
-              a: 'Ja. Bei lokaler Ausführung quantisierter Modelle verwenden Sie keine Drittanbieter-APIs, daher gibt es keine Datenübertragung außerhalb der EU. Dies erfüllt DSGVO Artikel 28 (Auftragsverarbeitung ist nicht erforderlich) und Artikel 5 (Speicherungsbegrenzung). Nach BSI-Grundschutz-Katalogen sind lokal ausgeführte Q4_K_M-Modelle für die Verarbeitung personenbezogener Daten in Behörden und Finanzinstituten konform. Befolgen Sie weiterhin Ihre internen Datenschutzrichtlinien, aber lokale Quantisierung beseitigt das Datenübertragungs-Risiko.',
+              a: 'Ja, die DSGVO gilt auch bei lokaler Ausführung. Wenn Sie keine Drittanbieter-APIs nutzen, werden für die Inferenz keine Daten an externe Anbieter übertragen. Rechtsgrundlage, Speicherfristen, Zugriffsschutz und interne Richtlinien müssen Sie trotzdem selbst sicherstellen. Die Quantisierungsstufe entscheidet nicht über die Konformität. Dies ist keine Rechtsberatung.',
             },
             {
               q: 'Ist Quantisierung für den deutschen Mittelstand geeignet?',
@@ -3287,7 +3333,7 @@ schema: {
             },
             {
               q: 'Kann ich Llama 3.3 70B auf einer einzelnen RTX 4090 ausführen?',
-              a: 'Ja, mit Offloading. Llama 3.3 70B Q4_K_M benötigt ~40 GB -- mehr als die 24 GB VRAM der RTX 4090. Mit CPU-Offloading werden ~24 GB in VRAM geladen und der Rest in System-RAM. Die Geschwindigkeit beträgt 5-10 Tokens/Sek. gegenüber 40-50 Tokens/Sek. bei vollständiger GPU-Auslastung. Für bessere Leistung empfehlen sich 2× RTX 4090 mit Layer Splitting (~100 Tokens/Sek.) oder Mac Studio mit M5 Ultra, der das Modell nativ im Unified Memory unterbringt (PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben).',
+              a: 'Ja, aber langsam. Quantisieren Sie auf Q4 (35 GB) und lagern Sie 11 GB in den System-RAM aus. Rechnen Sie mit 5-10 Tokens/Sek. – zu langsam für Echtzeit-Chat, ausreichend für Stapelverarbeitung. Für praktikable 70B-Inferenz: 2× RTX 4090 mit Layer Splitting (~100 Tokens/Sek.) oder Mac Studio mit M5 Ultra, der das Modell nativ im Unified Memory unterbringt (PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben).',
             },
             {
               q: 'Was ist der Unterschied zwischen Quantisierung und Offloading?',
@@ -3313,6 +3359,9 @@ schema: {
               q: 'Soll ich q8_0 oder q4_0 für den KV-Cache verwenden?',
               a: 'Beginnen Sie mit q8_0. Laut [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) benötigt q8_0 etwa die Hälfte des Speichers von f16 bei einem sehr kleinen Genauigkeitsverlust, der in der Regel keine spürbare Auswirkung auf die Qualität hat. q4_0 benötigt etwa ein Viertel des Speichers bei einem kleinen bis mittleren Verlust, der bei größeren Kontexten stärker auffallen kann. Ein quantisierter KV-Cache setzt aktiviertes Flash Attention voraus, und die Einstellung OLLAMA_KV_CACHE_TYPE gilt für alle Modelle.',
             },
+            { q: 'IQ4_NL oder Q4_K_M: Was sollte ich nehmen?', a: 'In den meisten Fällen Q4_K_M. In der Llama-3.1-8B-Tabelle von llama.cpp belegt IQ4_NL 4,38 GiB bei 4,68 Bit je Gewicht gegenüber 4,58 GiB bei 4,89 Bit für Q4_K_M, mit 76,63 gegenüber 71,93 Tokens/s Textgenerierung auf der Hardware dieser Tabelle. Die Tabelle nennt keinen Qualitätswert, testen Sie daher beide mit Ihren eigenen Prompts. Quelle: [llama.cpp-quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            { q: 'Welche Quantisierungsformate unterstützt vLLM?', a: 'Die [Quantisierungsdokumentation von vLLM](https://docs.vllm.ai/en/latest/features/quantization/) nennt AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (FP8-, INT4- und INT8-Schemata), NVIDIA Model Optimizer und AMD Quark. GGUF steht nicht in dieser Liste. GGUF ist das Format von llama.cpp-basierten Werkzeugen wie Ollama und LM Studio; gehen Sie also nicht davon aus, dass eine quantisierte Datei in beiden Welten funktioniert.' },
+            { q: 'Unterstützt LM Studio die K-Cache-Quantisierung?', a: 'Ja, für llama.cpp-Modelle. LM Studio hat die KV-Cache-Quantisierung in Version 0.3.7 ergänzt; sie setzt die llama.cpp-Runtime 1.9.0 oder neuer voraus ([Versionshinweise zu LM Studio 0.3.7](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Die einzelnen Werte beschreiben diese Hinweise nicht; laut [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) verliert q8_0 sehr wenig Genauigkeit und ist damit der vorsichtige Einstieg.' },
           ],
         },
         sources: {
@@ -3325,7 +3374,7 @@ schema: {
             'Open LLM Leaderboard Quantisierungs-Benchmarks -- huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard',
             '[Ollama-FAQ: K/V-Cache-Quantisierung](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Ollama-Bibliothek: gpt-oss (MXFP4)](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom: Mac Studio mit M5 Max und M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom: Mac Studio mit M5 Max und M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[Dokumentation der llama.cpp-Quantisierungstypen](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -3441,6 +3490,9 @@ schema: {
             'name': 'Sind Q4_0 und Q4_1 noch relevant?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Nein, beide sind ältere Formate ohne die K-Quant-Verbesserungen. Q4_0 quantisiert alle Gewichte gleichmäßig mit 4 Bit; Q4_1 ergänzt einen Offset, ist aber ebenfalls überholt. Q4_K_M erreicht bei praktisch gleichem Speicherbedarf eine spürbar bessere Qualität. Wenn Sie in einem Repository beide Varianten sehen, nehmen Sie Q4_K_M — Q4_0 und Q4_1 begegnen Ihnen nur noch bei älteren Modell-Uploads.' },
           },
+          { '@type': 'Question', 'name': 'Was ist der Unterschied zwischen Q4_K_M und Q5_K_M?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q5_K_M nutzt 5-Bit-K-Quants, Q4_K_M 4-Bit. Bei einem 7B-Modell ist Q5_K_M etwa 5,7 GB groß gegenüber etwa 4,5 GB, mit unter 1 % statt 1–3 % Qualitätsverlust. Nehmen Sie Q5_K_M ab 16 GB VRAM; bei knappem VRAM (6–8 GB) bleiben Sie bei Q4_K_M.' } },
+          { '@type': 'Question', 'name': 'Lohnt sich Q6_K gegenüber Q4_K_M?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_K ist eine 6-Bit-Quantisierung mit etwa 6,6 GB für ein 7B-Modell und nahezu verlustfreier Qualität, gegenüber etwa 4,5 GB und 1–3 % Verlust bei Q4_K_M. Der zusätzliche VRAM lohnt sich für Code- und Mathematikaufgaben, wenn Sie 12–24 GB haben; für allgemeinen Chat reicht meist Q4_K_M oder Q5_K_M.' } },
+          { '@type': 'Question', 'name': 'Was ist der Unterschied zwischen BF16 und Q8_0?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16 ist ein 16-Bit-Gleitkommaformat, das für ein 7B-Modell etwa 14 GB benötigt, genauso viel wie FP16. Q8_0 speichert die Gewichte als 8-Bit-Ganzzahlen, etwa 7,7 GB für ein 7B-Modell, mit unter 0,5 % Qualitätsverlust gegenüber FP16. Für lokale Inferenz ist Q8_0 die praktische Wahl; BF16 dient vor allem dem Training und als Ausgangsformat für die Quantisierung.' } },
           {
             '@type': 'Question',
             'name': 'Verwendet Ollama automatisch die beste Quantisierung?',
@@ -3466,6 +3518,7 @@ schema: {
             'name': 'Gibt es einen Qualitätsunterschied zwischen Q4_K_M-Modellen von verschiedenen Anbietern auf Hugging Face?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Der Quantisierungsalgorithmus ist in llama.cpp standardisiert, daher sollten Q4_K_M-Quantisierungen nahezu identisch sein.' },
           },
+          { '@type': 'Question', 'name': 'Was ist der Unterschied zwischen Q4_K_M und Q4_0?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M und Q4_0 sind beides 4-Bit-Quantisierungen, verwenden aber unterschiedliche Verfahren. Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus frühen llama.cpp-Versionen. Q4_K_M ist ein 2023 eingeführter K-Quant: Er fasst Gewichte zu Blöcken zusammen und nutzt innerhalb jedes Blocks gemischte Präzision, was bei gleichem RAM-Bedarf 5–8 % Qualität zurückgewinnt. Wenn Sie beide auf Hugging Face sehen, wählen Sie immer Q4_K_M. Q4_0 gibt es nur noch aus Kompatibilitätsgründen.' } },
           {
             '@type': 'Question',
             'name': 'Was ist imatrix-Quantisierung?',
@@ -3499,7 +3552,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Muss ich bei der Verwendung von lokalen LLMs die DSGVO beachten?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja. Bei lokaler Ausführung quantisierter Modelle gibt es keine Datenübertragung außerhalb der EU, was DSGVO Artikel 28 und 5 erfüllt.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, die DSGVO gilt auch bei lokaler Ausführung. Lokale Inferenz vermeidet die Übertragung an externe Anbieter, macht einen Einsatz aber nicht automatisch DSGVO-konform. Dies ist keine Rechtsberatung.' },
           },
           {
             '@type': 'Question',
@@ -3509,7 +3562,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Kann ich Llama 3.3 70B auf einer einzelnen RTX 4090 ausführen?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, mit Offloading. Llama 3.3 70B Q4_K_M benötigt ~40 GB -- mehr als die 24 GB VRAM der RTX 4090. Mit CPU-Offloading: 5-10 Tokens/Sek.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, aber langsam. Quantisieren Sie auf Q4 (35 GB) und lagern Sie 11 GB in den System-RAM aus. Rechnen Sie mit 5-10 Tokens/Sek. – zu langsam für Echtzeit-Chat, ausreichend für Stapelverarbeitung. Für praktikable 70B-Inferenz: 2× RTX 4090 mit Layer Splitting (~100 Tokens/Sek.) oder Mac Studio mit M5 Ultra, der das Modell nativ im Unified Memory unterbringt (PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben).' },
           },
           {
             '@type': 'Question',
@@ -3541,6 +3594,9 @@ schema: {
             'name': 'Soll ich q8_0 oder q4_0 für den KV-Cache verwenden?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Beginnen Sie mit q8_0. Laut [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) benötigt q8_0 etwa die Hälfte des Speichers von f16 bei einem sehr kleinen Genauigkeitsverlust, der in der Regel keine spürbare Auswirkung auf die Qualität hat. q4_0 benötigt etwa ein Viertel des Speichers bei einem kleinen bis mittleren Verlust, der bei größeren Kontexten stärker auffallen kann. Ein quantisierter KV-Cache setzt aktiviertes Flash Attention voraus, und die Einstellung OLLAMA_KV_CACHE_TYPE gilt für alle Modelle.' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL oder Q4_K_M: Was sollte ich nehmen?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'In den meisten Fällen Q4_K_M. In der Llama-3.1-8B-Tabelle von llama.cpp belegt IQ4_NL 4,38 GiB bei 4,68 Bit je Gewicht gegenüber 4,58 GiB bei 4,89 Bit für Q4_K_M, mit 76,63 gegenüber 71,93 Tokens/s Textgenerierung auf der Hardware dieser Tabelle. Die Tabelle nennt keinen Qualitätswert, testen Sie daher beide mit Ihren eigenen Prompts. Quelle: [llama.cpp-quantize-README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' } },
+          { '@type': 'Question', 'name': 'Welche Quantisierungsformate unterstützt vLLM?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Die [Quantisierungsdokumentation von vLLM](https://docs.vllm.ai/en/latest/features/quantization/) nennt AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (FP8-, INT4- und INT8-Schemata), NVIDIA Model Optimizer und AMD Quark. GGUF steht nicht in dieser Liste. GGUF ist das Format von llama.cpp-basierten Werkzeugen wie Ollama und LM Studio; gehen Sie also nicht davon aus, dass eine quantisierte Datei in beiden Welten funktioniert.' } },
+          { '@type': 'Question', 'name': 'Unterstützt LM Studio die K-Cache-Quantisierung?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, für llama.cpp-Modelle. LM Studio hat die KV-Cache-Quantisierung in Version 0.3.7 ergänzt; sie setzt die llama.cpp-Runtime 1.9.0 oder neuer voraus ([Versionshinweise zu LM Studio 0.3.7](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Die einzelnen Werte beschreiben diese Hinweise nicht; laut [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) verliert q8_0 sehr wenig Genauigkeit und ist damit der vorsichtige Einstieg.' } },
         ],
       },
       supplementalSchema: {
@@ -3888,7 +3944,7 @@ schema: {
           title: 'Contexte régional pour la quantification LLM locale',
           content: 'Les considérations de quantification varient selon la juridiction en raison des cadres réglementaires, de souveraineté et de conformité :',
           items: [
-            '**UE/RGPD** -- Les organisations opérant dans l\'UE préfèrent exécuter localement les modèles quantifiés pour éviter le transfert de données transfrontalier en vertu des articles 5 et 44 du RGPD. La quantification permet aux modèles 7B de s\'exécuter sur des appareils edge avec 6 GB de RAM, soutenant les principes RGPD de "minimisation des données". Pas besoin d\'API cloud pour l\'inférence. La CNIL (Commission Nationale de l\'Informatique et des Libertés) recommande l\'inférence locale lors du traitement de données professionnelles sensibles (données financières, médicales, juridiques).',
+            '**UE/RGPD** -- Les organisations opérant dans l\'UE préfèrent exécuter localement les modèles quantifiés pour éviter le transfert de données transfrontalier en vertu des articles 5 et 44 du RGPD. La quantification permet aux modèles 7B de s\'exécuter sur des appareils edge avec 6 GB de RAM, soutenant les principes RGPD de "minimisation des données". Pas besoin d\'API cloud pour l\'inférence.',
             '**Japon/METI** -- Le Ministère japonais de l\'économie, du commerce et de l\'industrie (METI) promeut la souveraineté de l\'IA intérieure. Les modèles quantifiés Qwen3 et Llama s\'exécutent sur l\'infrastructure d\'entreprise japonaise sans traitement tiers. La quantification Q4_K_M rend les modèles 13B+ viables sur les serveurs d\'entreprise 16 GB.',
             '**Chine** -- L\'exploitation locale est légalement requise pour la plupart des applications d\'IA en vertu de la réglementation CAC. La quantification soutient l\'exécution de grands modèles natifs chinois (Qwen3, Baichuan) sur du matériel national avec des coûts d\'infrastructure réduits. La quantification Q4_K_M et Q5_K_M permet la conformité on-premises locale.',
           ],
@@ -3935,22 +3991,25 @@ schema: {
             { q: 'Q5_K_M ou Q5_K_XL : quelle différence ?', a: 'Le même principe qu\'en Q4 et Q8 : Q5_K_M est le K-quant standard de llama.cpp, Q5_K_XL la variante Dynamic d\'Unsloth, avec des couches sensibles en meilleure résolution et un fichier un peu plus gros. Comme Q5_K_M reste déjà sous 1% de perte de qualité, le gain pratique est faible. Vérifiez la taille réelle du fichier dans votre outil avant d\'opter pour la variante XL.' },
             { q: 'FP8 ou Q8_0 : que choisir ?', a: 'Pour l\'exécution locale via llama.cpp, Ollama ou LM Studio, le format pertinent est Q8_0. FP8 est un type de données qui compte surtout pour l\'inférence serveur sur matériel NVIDIA récent et n\'est pas une option de téléchargement courante dans l\'écosystème GGUF. Q8_0 reste déjà sous 0,5% de perte face à FP16 : le vrai choix se joue donc entre Q8_0 et les K-quants plus petits.' },
             { q: 'Q4_0 et Q4_1 sont-ils encore pertinents ?', a: 'Non : ce sont des formats anciens, sans les améliorations des K-quants. Q4_0 quantifie tous les poids uniformément sur 4 bits ; Q4_1 ajoute un décalage mais est tout aussi dépassé. Q4_K_M atteint une qualité nettement meilleure pour une empreinte mémoire quasi identique. Si vous voyez les deux dans un dépôt, prenez Q4_K_M — Q4_0 et Q4_1 ne se rencontrent plus que sur d\'anciens dépôts de modèles.' },
+            { q: 'Quelle est la différence entre Q4_K_M et Q5_K_M ?', a: 'Q5_K_M utilise des K-quants 5 bits et Q4_K_M des K-quants 4 bits. Pour un modèle 7B, Q5_K_M pèse environ 5.7 GB contre environ 4.5 GB, avec une perte de qualité inférieure à 1% contre 1–3%. Prenez Q5_K_M avec 16 GB de VRAM ou plus ; restez sur Q4_K_M si la VRAM est limitée (6–8 GB).' },
+            { q: 'Q6_K vaut-il le coup face à Q4_K_M ?', a: 'Q6_K est une quantification 6 bits d\'environ 6.6 GB pour un modèle 7B, avec une qualité quasi sans perte, contre environ 4.5 GB et 1–3% de perte pour Q4_K_M. La VRAM supplémentaire se justifie pour le code et les mathématiques si vous avez 12–24 GB ; pour la conversation générale, Q4_K_M ou Q5_K_M suffit en général.' },
+            { q: 'Quelle est la différence entre BF16 et Q8_0 ?', a: 'BF16 est un format à virgule flottante 16 bits qui demande environ 14 GB pour un modèle 7B, comme FP16. Q8_0 stocke les poids en entiers 8 bits, environ 7.7 GB pour un modèle 7B, avec moins de 0.5% de perte de qualité par rapport à FP16. Pour l\'inférence locale, Q8_0 est le choix pratique ; BF16 sert surtout à l\'entraînement et de source pour la quantification.' },
             { q: 'Ollama utilise-t-il automatiquement la meilleure quantification ?', a: 'Oui -- lorsque vous exécutez `ollama pull llama3.1:8b`, Ollama télécharge la variante Q4_K_M par défaut. Pour tirer une quantification spécifique, ajoutez le tag : `ollama pull llama3.1:8b-instruct-q5_K_M`. Les tags de quantification disponibles pour chaque modèle sont listés sur la page du modèle sur ollama.com/library.' },
             { q: 'Puis-je quantifier un modèle moi-même au lieu de télécharger une version pré-quantifiée ?', a: 'Oui -- llama.cpp inclut un binaire `quantize` qui convertit les fichiers GGUF à n\'importe quel niveau de quantification pris en charge. Le processus prend 5-30 minutes selon la taille du modèle. La plupart des utilisateurs devraient télécharger les fichiers GGUF pré-quantifiés de Hugging Face plutôt que de quantifier eux-mêmes, car les résultats sont équivalents.' },
             { q: 'La quantification affecte-t-elle la fenêtre de contexte du modèle ?', a: 'Non -- la quantification n\'affecte que la précision des poids du modèle, pas la longueur du contexte. Un modèle Llama 3.1 8B prend en charge 128K tokens, qu\'il soit quantifié en Q4_K_M ou exécuté en FP16. Cependant, traiter des contextes plus longs nécessite plus de RAM indépendamment de la quantification.' },
             { q: 'Quelle est la différence entre la quantification GGUF et GPTQ ?', a: 'GGUF (format llama.cpp) et GPTQ sont deux approches différentes. GGUF utilise K-Quants et s\'exécute sur CPU et GPU. GPTQ est uniquement GPU et nécessite PyTorch. Pour l\'inférence locale avec Ollama, LM Studio ou Jan AI, GGUF est le format correct. GPTQ est utilisé avec des frameworks d\'inférence GPU comme AutoGPTQ et vLLM.' },
             { q: 'Y a-t-il une différence de qualité entre les modèles Q4_K_M de différents fournisseurs sur Hugging Face ?', a: 'L\'algorithme de quantification est standardisé dans llama.cpp, donc les quantifications Q4_K_M du même modèle de base devraient être pratiquement identiques indépendamment du créateur du fichier GGUF. Cependant, certains fournisseurs appliquent des ajustements supplémentaires (quantification imatrix) qui améliorent la qualité.' },
+            { q: 'Quelle est la différence entre Q4_K_M et Q4_0 ?', a: 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui récupère 5-8% de qualité à empreinte RAM égale. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' },
             { q: 'Qu\'est-ce que la quantification imatrix ?', a: 'La quantification imatrix (matrice d\'importance) utilise les données d\'étalonnage pour assigner différents niveaux de précision aux poids selon leur importance pour la sortie du modèle. Les poids qui affectent le plus les prédictions sont quantifiés avec plus de bits ; les poids moins importants utilisent moins de bits. Résultat : meilleure qualité au même nombre de bits par rapport à la quantification uniforme.' },
             { q: 'Quelle est la différence entre Q4_K_M et Q4_K_S ?', a: 'Les deux sont une quantification 4 bits, mais K_M (Medium) et K_S (Small) diffèrent dans l\'allocation de mémoire par bloc de quantification. Q4_K_M utilise plus de métadonnées pour une meilleure reconstruction de qualité. Q4_K_S est plus agressif -- économise 300-400 MB comparé à K_M mais avec perte de qualité 3-5%.' },
             { q: 'Quelle est la différence entre Q8_0 et Q8_K_XL ?', a: 'Q8_0 est la quantification 8 bits standard de llama.cpp -- chaque poids en 8 bits, environ 7.7 GB pour un modèle 7B, moins de 0.5% de perte de qualité par rapport à FP16. Q8_K_XL n\'est pas un type natif de llama.cpp ; c\'est une variante GGUF "Dynamic" d\'Unsloth qui conserve une base 8 bits mais upcaste les couches les plus sensibles (embeddings, attention, sortie) en 16 bits, rapprochant la qualité du FP16 complet pour une taille de fichier légèrement supérieure. Q8_0 étant déjà pratiquement sans perte pour la plupart des utilisateurs, Q8_K_XL n\'aide que si vous avez besoin de la dernière fraction de pourcent de précision et disposez de VRAM en réserve. Les tailles de fichier varient selon le modèle -- vérifiez la taille dans LM Studio ou sur Hugging Face avant le téléchargement.' },
             { q: 'Puis-je basculer entre les niveaux de quantification sans retélécharger le modèle ?', a: 'Non -- basculer entre les niveaux de quantification nécessite de télécharger un fichier GGUF différent ou de re-quantifier le modèle de base vous-même. Une fois qu\'un modèle est quantifié en Q4_K_M, vous ne pouvez pas le reconvertir en Q5_K_M sans le modèle FP16 original.' },
             { q: 'Comment la quantification affecte-t-elle la vitesse d\'inférence ?', a: 'La quantification augmente généralement la vitesse d\'inférence de 10-40% car charger et traiter les poids 4 bits est plus rapide que les flottants 16 bits. Un modèle 7B Q4_K_M s\'exécute à ~8-12 tok/s sur une CPU grand public ; le même modèle en FP16 s\'exécute à ~1-2 tok/s.' },
-            { q: 'Quel niveau de quantification Ollama utilise-t-il par défaut ?', a: 'La plupart des modèles de la bibliothèque d\'Ollama utilisent Q4_K_M par défaut, mais pas tous : la valeur par défaut de `gpt-oss:20b`, par exemple, utilise MXFP4 et pèse environ 14 GB. Lorsque vous exécutez `ollama pull llama3.1:8b`, vous téléchargez la variante Q4_K_M. Ce défaut équilibre bien la qualité et les exigences de RAM pour la plupart des utilisateurs. Pour tirer une quantification différente, ajoutez le tag : `ollama pull llama3.1:8b-instruct-q5_K_M` ou `ollama pull llama3.1:8b-instruct-q8_0`.' },
-            { q: 'Puis-je exécuter Llama 3.3 70B sur une seule RTX 4090 ?', a: 'Oui, avec l\'offloading. Llama 3.3 70B Q4_K_M nécessite ~40 GB -- plus que les 24 GB VRAM de la RTX 4090. Avec l\'offloading CPU : ~24 GB en VRAM, ~16 GB en RAM système. La vitesse est de 5-10 tokens/sec contre 40-50 tokens/sec en charge GPU totale. Pour de meilleures performances : 2× RTX 4090 avec layer splitting (~100 tokens/sec) ou Mac Studio avec M5 Ultra, qui héberge le modèle nativement en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).' },
+            { q: 'Quel niveau de quantification Ollama utilise-t-il par défaut ?', a: 'La plupart des modèles de la bibliothèque d\'Ollama utilisent Q4_K_M par défaut, mais pas tous : la valeur par défaut de `gpt-oss:20b`, par exemple, utilise MXFP4 et pèse environ 14 GB. Lorsque vous exécutez `ollama pull llama3.1:8b`, vous téléchargez la variante Q4_K_M. Ce défaut équilibre bien la qualité et les exigences de RAM pour la plupart des utilisateurs. Pour télécharger une quantification différente, ajoutez le tag : `ollama pull llama3.1:8b-instruct-q5_K_M` ou `ollama pull llama3.1:8b-instruct-q8_0`.' },
+            { q: 'Puis-je exécuter Llama 3.3 70B sur une seule RTX 4090 ?', a: 'Oui, mais lentement. Quantifiez en Q4 (35 GB) et déchargez 11 GB dans la RAM système. Comptez 5-10 tokens/sec : trop lent pour le chat en temps réel, correct pour le traitement par lots. Pour une inférence 70B praticable : 2× RTX 4090 avec layer splitting (~100 tokens/sec) ou Mac Studio avec M5 Ultra, qui héberge le modèle nativement en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).' },
             { q: 'Quelle est la différence entre quantification et offloading ?', a: 'La quantification réduit la précision numérique des poids du modèle (FP16 → 4 bits), réduisant les besoins en mémoire de 50-75%. L\'offloading déplace des parties d\'un modèle vers la RAM système ou le CPU quand il ne tient pas en VRAM. La quantification réduit la taille totale ; l\'offloading permet d\'exécuter des modèles plus grands que le VRAM avec une perte de vitesse.' },
             { q: 'Le Mac Studio M5 Ultra nécessite-t-il une quantification pour les modèles 70B ?', a: 'Non -- Mac Studio avec M5 Ultra, doté d\'au moins 96 GB de mémoire unifiée (jusqu\'à 512 GB), exécute Llama 3.3 70B en FP16 (140 GB) ou Q4_K_M nativement. Pas d\'offloading requis. Q4_K_M reste recommandé car la bande passante mémoire demeure le facteur limitant ; aucune mesure indépendante en tokens/sec n\'est encore disponible pour cette nouvelle puce.' },
             { q: 'Quelle combinaison de techniques est la meilleure pour mon matériel ?', a: 'Pour 8 GB VRAM (RTX 4060 Ti) : Q4_K_M pour les modèles jusqu\'à 7B. Pour 24 GB VRAM (RTX 4090) : Q4_K_M nativement pour 7-13B ; pour 70B avec offloading et 64 GB RAM. Pour 2× 24 GB VRAM : layer splitting pour 70B en Q5_K_M avec ~100 tokens/sec. Pour Apple Silicon : utilisez la mémoire unifiée directement -- Q4_K_M pour l\'optimisation de la vitesse.' },
-            { q: 'Puis-je quantifier un modèle moi-même ?', a: 'Oui -- llama.cpp inclut un binaire `quantize` qui convertit les fichiers GGUF.' },
             {
               q: 'IQ4_XS est-il meilleur que Q4_K_M ?',
               a: 'IQ4_XS est plus petit, pas forcément meilleur : dans le tableau Llama 3.1 8B de llama.cpp, il occupe 4.17 GiB contre 4.58 GiB pour Q4_K_M. Ce tableau donne la taille et la vitesse mais aucune mesure de qualité ; mesurez donc la perplexité ou la divergence KL sur votre propre modèle avant de changer. Si Q4_K_M tient dans votre VRAM, gardez-le. Source : [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
@@ -3963,6 +4022,9 @@ schema: {
               q: 'Faut-il utiliser q8_0 ou q4_0 pour le cache KV ?',
               a: 'Commencez par q8_0. Selon la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 utilise environ la moitié de la mémoire de f16 avec une perte de précision très faible qui n\'a généralement pas d\'impact perceptible sur la qualité. q4_0 utilise environ un quart de la mémoire avec une perte faible à moyenne, plus perceptible avec de grands contextes. Un cache KV quantifié nécessite Flash Attention activé, et le réglage OLLAMA_KV_CACHE_TYPE s\'applique à tous les modèles.',
             },
+            { q: 'IQ4_NL ou Q4_K_M : lequel choisir ?', a: 'Q4_K_M dans la plupart des cas. Dans le tableau Llama 3.1 8B de llama.cpp, IQ4_NL occupe 4.38 GiB à 4.68 bits par poids contre 4.58 GiB à 4.89 bits pour Q4_K_M, avec 76.63 contre 71.93 tokens/s en génération de texte sur le matériel utilisé pour ce tableau. Le tableau ne donne aucune mesure de qualité : testez les deux avec vos propres prompts. Source : [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            { q: 'Quels formats de quantification vLLM prend-il en charge ?', a: 'La [documentation de quantification de vLLM](https://docs.vllm.ai/en/latest/features/quantization/) cite AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (schémas FP8, INT4 et INT8), NVIDIA Model Optimizer et AMD Quark. GGUF ne figure pas dans cette liste. GGUF est le format des outils basés sur llama.cpp, comme Ollama et LM Studio : ne supposez donc pas qu\'un fichier quantifié passe d\'une famille à l\'autre.' },
+            { q: 'LM Studio prend-il en charge la quantification du cache K ?', a: 'Oui, pour les modèles llama.cpp. LM Studio a ajouté la quantification du cache KV dans la version 0.3.7, qui nécessite le runtime llama.cpp 1.9.0 ou plus récent ([notes de version de LM Studio 0.3.7](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Ces notes ne décrivent pas chaque valeur ; selon la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 perd très peu de précision, c\'est donc le point de départ prudent.' },
           ],
         },
         sources: {
@@ -3975,7 +4037,7 @@ schema: {
             'Benchmarks de quantification Open LLM Leaderboard -- huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard',
             '[FAQ d\'Ollama : quantification du cache K/V](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Bibliothèque Ollama : gpt-oss (MXFP4)](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom : Mac Studio avec M5 Max et M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom : Mac Studio avec M5 Max et M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[Documentation des types de quantification de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -4103,6 +4165,9 @@ schema: {
               'text': 'Non : ce sont des formats anciens, sans les améliorations des K-quants. Q4_0 quantifie tous les poids uniformément sur 4 bits ; Q4_1 ajoute un décalage mais est tout aussi dépassé. Q4_K_M atteint une qualité nettement meilleure pour une empreinte mémoire quasi identique. Si vous voyez les deux dans un dépôt, prenez Q4_K_M — Q4_0 et Q4_1 ne se rencontrent plus que sur d\'anciens dépôts de modèles.',
             },
           },
+          { '@type': 'Question', 'name': 'Quelle est la différence entre Q4_K_M et Q5_K_M ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q5_K_M utilise des K-quants 5 bits et Q4_K_M des K-quants 4 bits. Pour un modèle 7B, Q5_K_M pèse environ 5.7 GB contre environ 4.5 GB, avec une perte de qualité inférieure à 1% contre 1–3%. Prenez Q5_K_M avec 16 GB de VRAM ou plus ; restez sur Q4_K_M si la VRAM est limitée (6–8 GB).' } },
+          { '@type': 'Question', 'name': 'Q6_K vaut-il le coup face à Q4_K_M ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_K est une quantification 6 bits d\'environ 6.6 GB pour un modèle 7B, avec une qualité quasi sans perte, contre environ 4.5 GB et 1–3% de perte pour Q4_K_M. La VRAM supplémentaire se justifie pour le code et les mathématiques si vous avez 12–24 GB ; pour la conversation générale, Q4_K_M ou Q5_K_M suffit en général.' } },
+          { '@type': 'Question', 'name': 'Quelle est la différence entre BF16 et Q8_0 ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16 est un format à virgule flottante 16 bits qui demande environ 14 GB pour un modèle 7B, comme FP16. Q8_0 stocke les poids en entiers 8 bits, environ 7.7 GB pour un modèle 7B, avec moins de 0.5% de perte de qualité par rapport à FP16. Pour l\'inférence locale, Q8_0 est le choix pratique ; BF16 sert surtout à l\'entraînement et de source pour la quantification.' } },
           {
             '@type': 'Question',
             'name': 'Ollama utilise-t-il automatiquement la meilleure quantification ?',
@@ -4143,6 +4208,7 @@ schema: {
               'text': 'L\'algorithme de quantification est standardisé dans llama.cpp, donc les quantifications Q4_K_M du même modèle de base devraient être pratiquement identiques indépendamment du créateur du fichier GGUF. Cependant, certains fournisseurs appliquent des ajustements supplémentaires (quantification imatrix) qui améliorent la qualité.',
             },
           },
+          { '@type': 'Question', 'name': 'Quelle est la différence entre Q4_K_M et Q4_0 ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui récupère 5-8% de qualité à empreinte RAM égale. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' } },
           {
             '@type': 'Question',
             'name': 'Qu\'est-ce que la quantification imatrix ?',
@@ -4188,7 +4254,7 @@ schema: {
             'name': 'Quel niveau de quantification Ollama utilise-t-il par défaut ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La plupart des modèles de la bibliothèque d\'Ollama utilisent Q4_K_M par défaut, mais pas tous : la valeur par défaut de `gpt-oss:20b`, par exemple, utilise MXFP4 et pèse environ 14 GB. Lorsque vous exécutez `ollama pull llama3.1:8b`, vous téléchargez la variante Q4_K_M. Ce défaut équilibre bien la qualité et les exigences de RAM pour la plupart des utilisateurs. Pour tirer une quantification différente, ajoutez le tag : `ollama pull llama3.1:8b-instruct-q5_K_M` ou `ollama pull llama3.1:8b-instruct-q8_0`.',
+              'text': 'La plupart des modèles de la bibliothèque d\'Ollama utilisent Q4_K_M par défaut, mais pas tous : la valeur par défaut de `gpt-oss:20b`, par exemple, utilise MXFP4 et pèse environ 14 GB. Lorsque vous exécutez `ollama pull llama3.1:8b`, vous téléchargez la variante Q4_K_M. Ce défaut équilibre bien la qualité et les exigences de RAM pour la plupart des utilisateurs. Pour télécharger une quantification différente, ajoutez le tag : `ollama pull llama3.1:8b-instruct-q5_K_M` ou `ollama pull llama3.1:8b-instruct-q8_0`.',
             },
           },
           {
@@ -4196,7 +4262,7 @@ schema: {
             'name': 'Puis-je exécuter Llama 3.3 70B sur une seule RTX 4090 ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Oui, avec l\'offloading. Llama 3.3 70B Q4_K_M nécessite ~40 GB -- plus que les 24 GB VRAM de la RTX 4090. Avec l\'offloading CPU : ~24 GB en VRAM, ~16 GB en RAM système. La vitesse est de 5-10 tokens/sec contre 40-50 tokens/sec en charge GPU totale. Pour de meilleures performances : 2× RTX 4090 avec layer splitting (~100 tokens/sec) ou Mac Studio avec M5 Ultra, qui héberge le modèle nativement en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).',
+              'text': 'Oui, mais lentement. Quantifiez en Q4 (35 GB) et déchargez 11 GB dans la RAM système. Comptez 5-10 tokens/sec : trop lent pour le chat en temps réel, correct pour le traitement par lots. Pour une inférence 70B praticable : 2× RTX 4090 avec layer splitting (~100 tokens/sec) ou Mac Studio avec M5 Ultra, qui héberge le modèle nativement en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).',
             },
           },
           {
@@ -4225,14 +4291,6 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'Puis-je quantifier un modèle moi-même ?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Oui -- llama.cpp inclut un binaire `quantize` qui convertit les fichiers GGUF.',
-            },
-          },
-          {
-            '@type': 'Question',
             'name': 'IQ4_XS est-il meilleur que Q4_K_M ?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'IQ4_XS est plus petit, pas forcément meilleur : dans le tableau Llama 3.1 8B de llama.cpp, il occupe 4.17 GiB contre 4.58 GiB pour Q4_K_M. Ce tableau donne la taille et la vitesse mais aucune mesure de qualité ; mesurez donc la perplexité ou la divergence KL sur votre propre modèle avant de changer. Si Q4_K_M tient dans votre VRAM, gardez-le. Source : [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
           },
@@ -4246,6 +4304,9 @@ schema: {
             'name': 'Faut-il utiliser q8_0 ou q4_0 pour le cache KV ?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Commencez par q8_0. Selon la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 utilise environ la moitié de la mémoire de f16 avec une perte de précision très faible qui n\'a généralement pas d\'impact perceptible sur la qualité. q4_0 utilise environ un quart de la mémoire avec une perte faible à moyenne, plus perceptible avec de grands contextes. Un cache KV quantifié nécessite Flash Attention activé, et le réglage OLLAMA_KV_CACHE_TYPE s\'applique à tous les modèles.' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL ou Q4_K_M : lequel choisir ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M dans la plupart des cas. Dans le tableau Llama 3.1 8B de llama.cpp, IQ4_NL occupe 4.38 GiB à 4.68 bits par poids contre 4.58 GiB à 4.89 bits pour Q4_K_M, avec 76.63 contre 71.93 tokens/s en génération de texte sur le matériel utilisé pour ce tableau. Le tableau ne donne aucune mesure de qualité : testez les deux avec vos propres prompts. Source : [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' } },
+          { '@type': 'Question', 'name': 'Quels formats de quantification vLLM prend-il en charge ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'La [documentation de quantification de vLLM](https://docs.vllm.ai/en/latest/features/quantization/) cite AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor (schémas FP8, INT4 et INT8), NVIDIA Model Optimizer et AMD Quark. GGUF ne figure pas dans cette liste. GGUF est le format des outils basés sur llama.cpp, comme Ollama et LM Studio : ne supposez donc pas qu\'un fichier quantifié passe d\'une famille à l\'autre.' } },
+          { '@type': 'Question', 'name': 'LM Studio prend-il en charge la quantification du cache K ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Oui, pour les modèles llama.cpp. LM Studio a ajouté la quantification du cache KV dans la version 0.3.7, qui nécessite le runtime llama.cpp 1.9.0 ou plus récent ([notes de version de LM Studio 0.3.7](https://lmstudio.ai/blog/lmstudio-v0.3.7)). Ces notes ne décrivent pas chaque valeur ; selon la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), q8_0 perd très peu de précision, c\'est donc le point de départ prudent.' } },
         ],
       },
       supplementalSchema: {
@@ -4640,24 +4701,25 @@ schema: {
             { q: 'Q5_K_MとQ5_K_XLの違いは何ですか？', a: 'Q4やQ8と同じ仕組みです。Q5_K_Mはllama.cppの標準K-quant、Q5_K_XLはUnslothのDynamicバリアントで、重要な層をより高い解像度で保持する分ファイルがやや大きくなります。Q5_K_Mは既に品質劣化が1%未満のため、実用上の差は小さめです。XLバリアントを選ぶ前に、ツール上で実際のファイルサイズを確認してください。' },
             { q: 'FP8とQ8_0のどちらを使うべきですか？', a: 'llama.cpp、Ollama、LM Studioでローカル実行する場合に関係するのはQ8_0です。FP8は主に現行のNVIDIAハードウェアでのサーバー推論で意味を持つデータ型で、GGUFの配布形式として一般的な選択肢ではありません。Q8_0はすでにFP16比0.5%未満の劣化に収まっているため、実際の判断はQ8_0とより小さいK-quantのどちらを取るかになります。' },
             { q: 'Q4_0やQ4_1は今も使う意味がありますか？', a: 'ありません。どちらもK-quantの改良が入る前の古いフォーマットです。Q4_0はすべての重みを一律4ビットで量子化し、Q4_1はオフセットを加えたものですが、いずれも役割を終えています。Q4_K_Mはほぼ同じメモリ使用量で明確に高い品質を得られます。リポジトリで両方を見かけた場合はQ4_K_Mを選んでください。Q4_0とQ4_1は古いモデルのアップロードでのみ見かけます。' },
+            { q: 'Q4_K_MとQ5_K_Mの違いは何ですか？', a: 'Q5_K_Mは5ビット、Q4_K_Mは4ビットのK-quantsです。7Bモデルの場合、Q5_K_Mは約5.7 GB、Q4_K_Mは約4.5 GBで、品質低下は1%未満に対して1〜3%です。VRAMが16 GB以上ならQ5_K_M、VRAMが少ない場合（6〜8 GB）はQ4_K_Mのままにしてください。' },
+            { q: 'Q4_K_Mと比べてQ6_Kを使う価値はありますか？', a: 'Q6_Kは6ビット量子化で、7Bモデルでは約6.6 GB、品質はほぼ無劣化です。Q4_K_Mは約4.5 GBで1〜3%の低下があります。12〜24 GBのVRAMがあれば、コーディングや数学のタスクでは追加のVRAMに見合います。一般的なチャットなら、通常はQ4_K_MかQ5_K_Mで十分です。' },
+            { q: 'BF16とQ8_0の違いは何ですか？', a: 'BF16は16ビット浮動小数点形式で、7BモデルではFP16と同じく約14 GB必要です。Q8_0は重みを8ビット整数で保持し、7Bモデルで約7.7 GB、FP16に対する品質低下は0.5%未満です。ローカル推論ではQ8_0が実用的な選択で、BF16は主に学習や量子化の元データに使われます。' },
             { q: 'Ollamaは自動的に最適な量子化を使用しますか？', a: 'はい -- `ollama pull llama3.1:8b`を実行すると、Ollamaはデフォルトでq4_k_mバリアントをダウンロードします。特定の量子化を取得するには、タグを追加してください：`ollama pull llama3.1:8b-instruct-q5_K_M`。各モデルの利用可能な量子化タグはollama.com/libraryのモデルページに表示されます。' },
             { q: '事前量子化バージョンをダウンロードするのではなく、モデルを自分で量子化できますか？', a: 'はい -- llama.cppには、GGUFファイルをサポートされている任意の量子化レベルに変換する`quantize`バイナリが含まれています。プロセスはモデルサイズに応じて5～30分かかります。ほとんどのユーザーはHugging Faceから事前量子化GGUFファイルをダウンロードすべきです。結果は同等だからです。' },
             { q: '量子化はモデルのコンテキストウィンドウに影響しますか？', a: 'いいえ -- 量子化はモデル重み精度にのみ影響し、コンテキスト長には影響しません。Llama 3.1 8Bモデルは、Q4_K_Mに量子化されてもFP16で実行されても128Kトークンをサポートします。ただし、より長いコンテキストを処理するには、量子化に関わらずより多くのRAMが必要です -- Q4_K_M 7Bモデルで64Kトークンコンテキストを処理すると、10GB以上のRAMが必要になることもあります。' },
             { q: 'GGUF量子化とGPTQ量子化の違いは何ですか？', a: 'GGUF（llama.cpp形式）とGPTQは2つの異なる量子化アプローチです。GGUFはK-QuantsとCPU/GPUの両方で実行されます。GPTQはGPUのみで、PyTorchが必要です。Ollama、LM Studio、またはJan AIでのローカル推論にはGGUFが正しい形式です。GPTQはAutoGPTQやvLLMなどのGPU指向推論フレームワークで使用されます。' },
             { q: 'Hugging Faceの異なるプロバイダーからのQ4_K_Mモデルには品質の違いがありますか？', a: '量子化アルゴリズムはllama.cppで標準化されているため、同じベースモデルのQ4_K_M量子化は、GGUFファイルを作成した人に関わらず、ほぼ同一である必要があります。ただし、一部のプロバイダーは追加の調整（imatrix量子化）を適用し、品質を向上させます。「imat」または「importance matrix」として説明されているファイルは、通常、同じビット数でより高い品質を持っています。' },
+            { q: 'Q4_K_MとQ4_0の違いは何ですか？', a: 'どちらも4ビット量子化ですが、アルゴリズムが異なります。Q4_0は初期のllama.cppから使われている均一な4ビット形式です。Q4_K_Mは2023年に導入されたK-Quantで、重みをブロックにまとめて各ブロック内で混合精度を適用し、同じRAM使用量で5〜8%の品質を取り戻します。Hugging Faceで両方ある場合は常にQ4_K_Mを選んでください。Q4_0は旧環境との互換性のためだけに残っています。' },
             { q: 'imatrix量子化とは何ですか？', a: 'Imatrix（重要度行列）量子化は、キャリブレーションデータを使用して、異なる精度レベルを異なる重みに割り当てます。予測に最も影響する重みはより多くのビットで量子化され、あまり重要でない重みはより少ないビットを使用します。結果：均一量子化と比較して、同じビット数でより良い品質。llama.cppの量子化ドキュメントによると、適切なimatrixファイルを使うと量子化による精度低下を抑えられます。' },
             { q: 'Q4_K_MとQ4_K_Sの違いは何ですか？', a: '両方とも4ビット量子化ですが、K_M（中）とK_S（小）は量子化ブロックごとのメモリ割り当てが異なります。Q4_K_Mはより良い品質再構築のためにより多くのメタデータを使用します -- 通常、7Bモデルで4.5～5GB。Q4_K_Sはより積極的です -- K_Mと比較して300～400MB節約しますが、3～5%の品質低下があります。極度に制限されたハードウェア（<4GB RAM）でない限り、Q4_K_Mを使用してください。' },
             { q: 'Q8_0とQ8_K_XLの違いは何ですか？', a: 'Q8_0は標準的なllama.cppの8ビット量子化です -- すべての重みを8ビットで保持し、7Bモデルで約7.7GB、FP16比の品質低下は0.5%未満です。Q8_K_XLは標準のllama.cppタイプではなく、Unslothの「Dynamic」GGUFバリアントです。8ビットのベースを保ちつつ最も感度の高いレイヤー（埋め込み、アテンション、出力）を16ビットにアップキャストし、ファイルサイズをやや大きくする代わりに品質をフルFP16に近づけます。Q8_0はすでにほとんどのユーザーにとって実質的にロスレスなので、Q8_K_XLは最後の数分の1パーセントの精度が必要で、VRAMに余裕がある場合にのみ役立ちます。ファイルサイズはモデルによって異なります -- ダウンロード前にLM StudioまたはHugging Faceでサイズを確認してください。' },
             { q: 'モデルを再ダウンロードせずに量子化レベルを切り替えることはできますか？', a: 'いいえ -- 量子化レベル間の切り替えには、異なるGGUFファイルをダウンロードするか、ベースモデル自体を再量子化する必要があります。モデルがQ4_K_Mに量子化されると、元のFP16モデルなしでQ5_K_Mに変換することはできません。ほとんどのユーザーは、希望する量子化レベルのHugging Faceから事前量子化GGUFファイルをダウンロードします。' },
             { q: '量子化は推論速度にどのように影響しますか？', a: '量子化は通常、4ビット重みの読み込みと処理が16ビット浮動小数点数より高速であるため、推論速度を10～40%向上させます。Q4_K_M 7Bモデルはコンシューマーの CPU上で約8～12 tok/sで実行されます。同じモデルをFP16で実行すると約1～2 tok/sです。量子化によるGPU性能向上はより小さい（5～15%高速化）です。GPUはすでにフロート演算に最適化されているためです。' },
             { q: 'Ollamaはデフォルトでどの量子化レベルを使用しますか？', a: 'OllamaライブラリのほとんどのモデルはデフォルトでQ4_K_Mを使いますが、すべてではありません。たとえば `gpt-oss:20b` のデフォルトはMXFP4で、サイズは約14GBです。`ollama pull llama3.1:8b`を実行すると、Q4_K_Mバリアントをダウンロードしています。このデフォルトは、ほとんどのユーザーの品質とRAM要件のバランスをよく取ります。別の量子化を取得するには、タグを追加してください：`ollama pull llama3.1:8b-instruct-q5_K_M`または`ollama pull llama3.1:8b-instruct-q8_0`。' },
-            { q: 'シングルRTX 4090でLlama 3.3 70Bを実行できますか？', a: 'はい、オフロードを使用すれば可能です。Llama 3.3 70B Q4_K_Mは~40GBが必要で、RTX 4090の24GB VRAMより大きいです。CPUオフロードで：~24GBがVRAMに、~16GBがシステムRAMに。速度は5-10 tok/sec（フルGPU負荷の40-50 tok/secと比較）。より良いパフォーマンスには：2× RTX 4090でレイヤースプリッティング（~100 tok/sec）またはMac Studio（M5 Ultra搭載、ユニファイドメモリにモデルをネイティブに収容）を推奨。ただしPromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません。' },
+            { q: 'シングルRTX 4090でLlama 3.3 70Bを実行できますか？', a: 'はい、ただし低速です。Q4（35 GB）に量子化し、11 GBをシステムRAMにオフロードします。速度は5-10 tok/secの見込みで、リアルタイムのチャットには遅すぎますが、バッチ処理には使えます。実用的な70B推論には、2× RTX 4090のレイヤースプリッティング（~100 tok/sec）か、モデルをユニファイドメモリにそのまま収容できるMac Studio（M5 Ultra搭載）を使います（PromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません）。' },
             { q: '量子化とオフロードの違いは何ですか？', a: '量子化はモデル重みの数値精度を削減します（FP16 → 4ビット）。メモリ要件を50-75%削減しますが、モデルアーキテクチャは変更しません。オフロードは、モデルがVRAMに収まらない場合にその一部をシステムRAMまたはCPUに移動します。量子化は総サイズを削減し、オフロードは速度低下を伴いながらVRAMより大きなモデルを実行可能にします。' },
             { q: 'Mac Studio M5 Ultraは70Bモデルに量子化が必要ですか？', a: 'いいえ -- 最低96GB（最大512GB）のユニファイドメモリを搭載したMac Studio（M5 Ultra搭載）はLlama 3.3 70Bをネイティブに実行できます。オフロード不要。Q4_K_Mは依然として推奨されます。メモリ帯域幅が制限要因であることに変わりはなく、この新チップの独立した速度測定値はまだ存在しません。' },
             { q: 'どの技術の組み合わせが自分のハードウェアに最適ですか？', a: '8GB VRAM（RTX 4060 Ti）：最大7BモデルにQ4_K_M。24GB VRAM（RTX 4090）：7-13BはQ4_K_Mでネイティブ；70Bは64GBシステムRAMでオフロード。2× 24GB VRAM：70BにQ5_K_Mでレイヤースプリッティング（~100 tok/sec）。Apple Silicon：ユニファイドメモリを直接使用 -- 速度最適化にQ4_K_M。' },
-            { q: 'モデルを自分で量子化できますか？', a: 'はい -- llama.cppには`quantize`バイナリが含まれており、GGUFファイルを任意のサポート対象量子化レベルに変換できます。' },
-            { q: '量子化レベルを切り替えるために再ダウンロードできますか？', a: 'いいえ -- 異なるGGUFファイルをダウンロードするか、ベースモデルを再量子化する必要があります。' },
-            { q: '自分のハードウェアに最適な技術の組み合わせは何ですか？', a: '8GB VRAM：7BにQ4_K_M。24GB VRAM：7-13BはネイティブQ4_K_M、70Bはオフロード。2× 24GB：70BにQ5_K_Mレイヤースプリッティング。Apple Silicon：Q4_K_Mとユニファイドメモリ。' },
             {
               q: 'IQ4_XSはQ4_K_Mより優れていますか？',
               a: 'IQ4_XSはより小さいだけで、必ずしも優れているわけではありません。llama.cppのLlama 3.1 8Bの表では、Q4_K_Mの4.58 GiBに対してIQ4_XSは4.17 GiBです。この表にはサイズと速度は載っていますが品質の数値はないため、切り替える前にお使いのモデルでperplexityまたはKLダイバージェンスを測定してください。Q4_K_MがVRAMに収まるなら、そのまま使い続けてください。出典：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。',
@@ -4670,6 +4732,9 @@ schema: {
               q: 'KVキャッシュにはq8_0とq4_0のどちらを使うべきですか？',
               a: 'まずq8_0を試してください。[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)によると、q8_0はf16の約半分のメモリで、精度低下が非常に小さく通常は品質に目立った影響がありません。q4_0は約4分の1のメモリで、小～中程度の精度低下があり、コンテキストが大きいほど目立つ場合があります。量子化KVキャッシュにはFlash Attentionの有効化が必要で、OLLAMA_KV_CACHE_TYPEの設定はすべてのモデルに適用されます。',
             },
+            { q: 'IQ4_NLとQ4_K_Mはどちらを使うべきですか？', a: 'ほとんどの環境ではQ4_K_Mです。llama.cppのLlama 3.1 8Bの表では、Q4_K_Mが4.89ビット/重みで4.58 GiBなのに対し、IQ4_NLは4.68ビット/重みで4.38 GiB、テキスト生成はその表の測定環境で76.63対71.93 tokens/sです。品質の数値は載っていないため、ご自身のプロンプトで両方を試してください。出典：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。' },
+            { q: 'vLLMはどの量子化形式に対応していますか？', a: '[vLLMの量子化ドキュメント](https://docs.vllm.ai/en/latest/features/quantization/)には、AutoAWQ、BitsAndBytes、GPTQModel、Intel Neural Compressor、LLM Compressor（FP8、INT4、INT8方式）、NVIDIA Model Optimizer、AMD Quarkが挙げられています。GGUFはこの一覧にありません。GGUFはOllamaやLM Studioなどllama.cppベースのツールの形式なので、量子化ファイルが両方でそのまま使えるとは考えないでください。' },
+            { q: 'LM StudioはKキャッシュの量子化に対応していますか？', a: 'はい、llama.cppのモデルで対応しています。LM Studioはバージョン0.3.7でKVキャッシュの量子化を追加しました。llama.cppランタイム1.9.0以降が必要です（[LM Studio 0.3.7のリリースノート](https://lmstudio.ai/blog/lmstudio-v0.3.7)）。このノートには各値の説明はありません。[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)によるとq8_0の精度低下はごくわずかなので、慎重な出発点になります。' },
           ],
         },
         sources: {
@@ -4682,7 +4747,7 @@ schema: {
             'Open LLM Leaderboard量子化ベンチマーク -- huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard',
             '[OllamaのFAQ：KVキャッシュの量子化](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Ollamaライブラリ：gpt-oss（MXFP4）](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom：M5 MaxとM5 Ultra搭載のMac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom：M5 MaxとM5 Ultra搭載のMac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[llama.cppの量子化タイプのドキュメント](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -4810,6 +4875,9 @@ schema: {
               'text': 'ありません。どちらもK-quantの改良が入る前の古いフォーマットです。Q4_0はすべての重みを一律4ビットで量子化し、Q4_1はオフセットを加えたものですが、いずれも役割を終えています。Q4_K_Mはほぼ同じメモリ使用量で明確に高い品質を得られます。リポジトリで両方を見かけた場合はQ4_K_Mを選んでください。Q4_0とQ4_1は古いモデルのアップロードでのみ見かけます。',
             },
           },
+          { '@type': 'Question', 'name': 'Q4_K_MとQ5_K_Mの違いは何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q5_K_Mは5ビット、Q4_K_Mは4ビットのK-quantsです。7Bモデルの場合、Q5_K_Mは約5.7 GB、Q4_K_Mは約4.5 GBで、品質低下は1%未満に対して1〜3%です。VRAMが16 GB以上ならQ5_K_M、VRAMが少ない場合（6〜8 GB）はQ4_K_Mのままにしてください。' } },
+          { '@type': 'Question', 'name': 'Q4_K_Mと比べてQ6_Kを使う価値はありますか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_Kは6ビット量子化で、7Bモデルでは約6.6 GB、品質はほぼ無劣化です。Q4_K_Mは約4.5 GBで1〜3%の低下があります。12〜24 GBのVRAMがあれば、コーディングや数学のタスクでは追加のVRAMに見合います。一般的なチャットなら、通常はQ4_K_MかQ5_K_Mで十分です。' } },
+          { '@type': 'Question', 'name': 'BF16とQ8_0の違いは何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16は16ビット浮動小数点形式で、7BモデルではFP16と同じく約14 GB必要です。Q8_0は重みを8ビット整数で保持し、7Bモデルで約7.7 GB、FP16に対する品質低下は0.5%未満です。ローカル推論ではQ8_0が実用的な選択で、BF16は主に学習や量子化の元データに使われます。' } },
           {
             '@type': 'Question',
             'name': 'Ollamaは自動的に最適な量子化を使用しますか？',
@@ -4850,6 +4918,7 @@ schema: {
               'text': '量子化アルゴリズムはllama.cppで標準化されているため、同じベースモデルのQ4_K_M量子化は、GGUFファイルを作成した人に関わらず、ほぼ同一である必要があります。ただし、一部のプロバイダーは追加の調整（imatrix量子化）を適用し、品質を向上させます。「imat」または「importance matrix」として説明されているファイルは、通常、同じビット数でより高い品質を持っています。',
             },
           },
+          { '@type': 'Question', 'name': 'Q4_K_MとQ4_0の違いは何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'どちらも4ビット量子化ですが、アルゴリズムが異なります。Q4_0は初期のllama.cppから使われている均一な4ビット形式です。Q4_K_Mは2023年に導入されたK-Quantで、重みをブロックにまとめて各ブロック内で混合精度を適用し、同じRAM使用量で5〜8%の品質を取り戻します。Hugging Faceで両方ある場合は常にQ4_K_Mを選んでください。Q4_0は旧環境との互換性のためだけに残っています。' } },
           {
             '@type': 'Question',
             'name': 'imatrix量子化とは何ですか？',
@@ -4903,7 +4972,7 @@ schema: {
             'name': 'シングルRTX 4090でLlama 3.3 70Bを実行できますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい、オフロードを使用すれば可能です。Llama 3.3 70B Q4_K_Mは~40GBが必要で、RTX 4090の24GB VRAMより大きいです。CPUオフロードで：~24GBがVRAMに、~16GBがシステムRAMに。速度は5-10 tok/sec（フルGPU負荷の40-50 tok/secと比較）。より良いパフォーマンスには：2× RTX 4090でレイヤースプリッティング（~100 tok/sec）またはMac Studio（M5 Ultra搭載、ユニファイドメモリにモデルをネイティブに収容）を推奨。ただしPromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません。',
+              'text': 'はい、ただし低速です。Q4（35 GB）に量子化し、11 GBをシステムRAMにオフロードします。速度は5-10 tok/secの見込みで、リアルタイムのチャットには遅すぎますが、バッチ処理には使えます。実用的な70B推論には、2× RTX 4090のレイヤースプリッティング（~100 tok/sec）か、モデルをユニファイドメモリにそのまま収容できるMac Studio（M5 Ultra搭載）を使います（PromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません）。',
             },
           },
           {
@@ -4932,30 +5001,6 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'モデルを自分で量子化できますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい -- llama.cppには`quantize`バイナリが含まれており、GGUFファイルを任意のサポート対象量子化レベルに変換できます。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '量子化レベルを切り替えるために再ダウンロードできますか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'いいえ -- 異なるGGUFファイルをダウンロードするか、ベースモデルを再量子化する必要があります。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '自分のハードウェアに最適な技術の組み合わせは何ですか？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '8GB VRAM：7BにQ4_K_M。24GB VRAM：7-13BはネイティブQ4_K_M、70Bはオフロード。2× 24GB：70BにQ5_K_Mレイヤースプリッティング。Apple Silicon：Q4_K_Mとユニファイドメモリ。',
-            },
-          },
-          {
-            '@type': 'Question',
             'name': 'IQ4_XSはQ4_K_Mより優れていますか？',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'IQ4_XSはより小さいだけで、必ずしも優れているわけではありません。llama.cppのLlama 3.1 8Bの表では、Q4_K_Mの4.58 GiBに対してIQ4_XSは4.17 GiBです。この表にはサイズと速度は載っていますが品質の数値はないため、切り替える前にお使いのモデルでperplexityまたはKLダイバージェンスを測定してください。Q4_K_MがVRAMに収まるなら、そのまま使い続けてください。出典：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。' },
           },
@@ -4969,6 +5014,9 @@ schema: {
             'name': 'KVキャッシュにはq8_0とq4_0のどちらを使うべきですか？',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'まずq8_0を試してください。[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)によると、q8_0はf16の約半分のメモリで、精度低下が非常に小さく通常は品質に目立った影響がありません。q4_0は約4分の1のメモリで、小～中程度の精度低下があり、コンテキストが大きいほど目立つ場合があります。量子化KVキャッシュにはFlash Attentionの有効化が必要で、OLLAMA_KV_CACHE_TYPEの設定はすべてのモデルに適用されます。' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NLとQ4_K_Mはどちらを使うべきですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'ほとんどの環境ではQ4_K_Mです。llama.cppのLlama 3.1 8Bの表では、Q4_K_Mが4.89ビット/重みで4.58 GiBなのに対し、IQ4_NLは4.68ビット/重みで4.38 GiB、テキスト生成はその表の測定環境で76.63対71.93 tokens/sです。品質の数値は載っていないため、ご自身のプロンプトで両方を試してください。出典：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。' } },
+          { '@type': 'Question', 'name': 'vLLMはどの量子化形式に対応していますか？', 'acceptedAnswer': { '@type': 'Answer', 'text': '[vLLMの量子化ドキュメント](https://docs.vllm.ai/en/latest/features/quantization/)には、AutoAWQ、BitsAndBytes、GPTQModel、Intel Neural Compressor、LLM Compressor（FP8、INT4、INT8方式）、NVIDIA Model Optimizer、AMD Quarkが挙げられています。GGUFはこの一覧にありません。GGUFはOllamaやLM Studioなどllama.cppベースのツールの形式なので、量子化ファイルが両方でそのまま使えるとは考えないでください。' } },
+          { '@type': 'Question', 'name': 'LM StudioはKキャッシュの量子化に対応していますか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'はい、llama.cppのモデルで対応しています。LM Studioはバージョン0.3.7でKVキャッシュの量子化を追加しました。llama.cppランタイム1.9.0以降が必要です（[LM Studio 0.3.7のリリースノート](https://lmstudio.ai/blog/lmstudio-v0.3.7)）。このノートには各値の説明はありません。[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)によるとq8_0の精度低下はごくわずかなので、慎重な出発点になります。' } },
         ],
       },
       supplementalSchema: {
@@ -5318,7 +5366,7 @@ schema: {
           items: [
             '**中国（数据安全法）**：中国2021年《数据安全法》要求大多数AI应用实现本地运行。量化支持在国内硬件上运行大型中文原生模型（Qwen3、百川），降低基础设施成本。Q4_K_M和Q5_K_M量化在8GB～16GB GPU上实现了符合《数据安全法》的合规部署。金融机构、医疗组织和政府部门使用量化模型来满足数据驻留要求。',
             '**亚太地区（跨境数据）**：东南亚和亚太地区各国实施严格的数据驻留框架。量化降低了部署成本，使组织能够在国内服务器上合规地运行多语言模型。新加坡、印度尼西亚和泰国的金融和医疗组织优先采用本地量化模型以避免跨境数据传输。',
-            '**企业部署（金融/医疗/法律）**：银行、医院和律师事务所使用量化模型处理敏感数据。Q4_K_M和Q5_K_M量化使这些组织能够在符合GDPR、HIPAA和本地数据保护法的本地服务器上部署LLM。成本和合规性是驱动力，量化通过减少硬件投资和消除云提供商数据处理依赖来解决两者。',
+            '**企业部署（金融/医疗/法律）**：银行、医院和律师事务所使用量化模型处理敏感数据。Q4_K_M和Q5_K_M量化使这些组织能够在本地服务器上部署LLM；是否符合GDPR、HIPAA和本地数据保护法取决于整体部署方式。成本和合规性是驱动力，量化通过减少硬件投资和消除云提供商数据处理依赖来解决两者。',
           ],
         },
         commonMistakes: {
@@ -5363,22 +5411,25 @@ schema: {
             { q: 'Q5_K_M 和 Q5_K_XL 有什么区别？', a: '原理与 Q4、Q8 相同：Q5_K_M 是 llama.cpp 的标准 K-quant，Q5_K_XL 是 Unsloth 的 Dynamic 变体，敏感层分辨率更高，文件也相应更大。由于 Q5_K_M 的质量损失已低于 1%，实际收益很小。选择 XL 变体前，请先在工具中查看实际文件大小。' },
             { q: 'FP8 和 Q8_0 应该选哪个？', a: '通过 llama.cpp、Ollama 或 LM Studio 在本地运行时，相关的格式是 Q8_0。FP8 主要用于当前 NVIDIA 硬件上的服务器推理，在 GGUF 生态中并不是常见的下载选项。Q8_0 相对 FP16 的质量损失已低于 0.5%，因此真正的取舍是在 Q8_0 与更小的 K-quant 之间。' },
             { q: 'Q4_0 和 Q4_1 现在还有用吗？', a: '没有了。两者都是没有 K-quant 改进的旧格式。Q4_0 将所有权重统一量化为 4 位；Q4_1 增加了一个偏移量，但同样已被取代。在内存占用几乎相同的情况下，Q4_K_M 的质量明显更好。如果在仓库中同时看到它们，请选 Q4_K_M——Q4_0 和 Q4_1 现在只出现在较早的模型上传中。' },
+            { q: 'Q4_K_M和Q5_K_M有什么区别？', a: 'Q5_K_M是5位K-quant，Q4_K_M是4位。对于7B模型，Q5_K_M约5.7 GB，Q4_K_M约4.5 GB，质量损失分别低于1%和为1–3%。显存16 GB及以上可选Q5_K_M；显存紧张（6–8 GB）时继续用Q4_K_M。' },
+            { q: '相比Q4_K_M，Q6_K值得用吗？', a: 'Q6_K是6位量化，7B模型约6.6 GB，质量接近无损；Q4_K_M约4.5 GB，损失1–3%。如果有12–24 GB显存，编程和数学任务值得多用这部分显存；日常聊天通常用Q4_K_M或Q5_K_M就够了。' },
+            { q: 'BF16和Q8_0有什么区别？', a: 'BF16是16位浮点格式，7B模型约需14 GB，与FP16相同。Q8_0把权重存为8位整数，7B模型约7.7 GB，相对FP16的质量损失低于0.5%。本地推理中Q8_0是实用选择；BF16主要用于训练以及作为量化的源格式。' },
             { q: 'Ollama会自动使用最佳量化吗？', a: '是的----运行`ollama pull llama3.1:8b`时，Ollama默认下载Q4_K_M变体。要获取特定量化，请附加标签：`ollama pull llama3.1:8b-instruct-q5_K_M`。每个模型的可用量化标签列在ollama.com/library上的模型页面上。' },
             { q: '我可以自己量化模型而不是下载预先量化的版本吗？', a: '可以----llama.cpp包含一个`quantize`二进制文件，将GGUF文件转换为任何支持的量化级别。该过程根据模型大小需要5～30分钟。大多数用户应该从Hugging Face下载预先量化的GGUF文件，因为结果是等效的。' },
             { q: '量化会影响模型的上下文窗口吗？', a: '不会----量化仅影响模型权重精度，不影响上下文长度。Llama 3.1 8B模型支持128K代币，无论是量化到Q4_K_M还是在FP16下运行。但是，处理更长的上下文需要更多RAM，不管量化如何----用Q4_K_M 7B模型处理64K代币上下文可能需要10GB+RAM。' },
             { q: 'GGUF和GPTQ量化有什么区别？', a: 'GGUF（llama.cpp格式）和GPTQ是两种不同的量化方法。GGUF使用K-Quants并在CPU和GPU上运行。GPTQ仅在GPU上运行且需要PyTorch。对于Ollama、LM Studio或Jan AI的本地推理，GGUF是正确的格式。GPTQ用于AutoGPTQ和vLLM等GPU专注推理框架。' },
             { q: 'Hugging Face上不同提供者的Q4_K_M模型质量有区别吗？', a: '量化算法在llama.cpp中是标准化的，所以同一基础模型的Q4_K_M量化无论谁创建GGUF文件都应该几乎相同。但是，一些提供者应用了额外的调整（imatrix量化）来改进质量。标记为"imat"或"importance matrix"量化的文件通常在相同比特数下质量更高。' },
+            { q: 'Q4_K_M和Q4_0有什么区别？', a: '两者都是4位量化，但算法不同。Q4_0是早期llama.cpp的原始均匀4位格式。Q4_K_M是2023年引入的K-Quant：它把权重分块，并在每个块内使用混合精度，在相同内存占用下找回5-8%的质量。在Hugging Face上同时看到两者时，请始终选Q4_K_M。Q4_0只为兼容旧版本而保留。' },
             { q: '什么是imatrix量化？', a: 'Imatrix（重要性矩阵）量化使用校准数据为不同权重分配不同的精度级别，基于其对模型输出的重要性。最影响预测的权重用更多位量化；不太重要的权重使用更少的位。结果：与均匀量化相比，相同比特数的质量更好。llama.cpp的量化文档指出，合适的imatrix文件可以降低量化带来的精度损失。' },
             { q: 'Q4_K_M和Q4_K_S有什么区别？', a: '两者都是4位量化，但K_M（中等）和K_S（小）在每个量化块的内存分配上有所不同。Q4_K_M使用更多元数据以获得更好的质量重构----通常对7B模型为4.5～5GB。Q4_K_S更激进----与K_M相比节省300～400MB，但有3～5%的质量损失。除非在极度受限硬件（<4GB RAM）上，否则使用Q4_K_M。' },
             { q: 'Q8_0和Q8_K_XL有什么区别？', a: 'Q8_0是标准的llama.cpp 8位量化----每个权重8位，7B模型约7.7 GB，相比FP16质量损失不足0.5%。Q8_K_XL不是llama.cpp的原生类型；它是Unsloth的"Dynamic"GGUF变体，保留8位基础，但将最敏感的层（嵌入层、注意力层、输出层）上采样到16位，以略大的文件大小将质量推向接近完整FP16。Q8_0对大多数用户而言已几乎无损，因此只有当您需要最后零点几个百分点的精度且有富余VRAM时，Q8_K_XL才有帮助。文件大小因模型而异----下载前请在LM Studio或Hugging Face上查看大小。' },
             { q: '我可以在不重新下载模型的情况下切换量化级别吗？', a: '不可以----切换量化级别需要下载不同的GGUF文件或自己重新量化基础模型。一旦模型被量化为Q4_K_M，如果没有原始FP16模型，您就无法将其转换回Q5_K_M。大多数用户从Hugging Face为其所需的量化级别下载预先量化的GGUF文件。' },
             { q: '量化如何影响推理速度？', a: '量化通常增加推理速度10～40%，因为加载和处理4位权重比16位浮点数更快。Q4_K_M 7B模型在消费级CPU上以约8～12 tok/s运行；相同模型在FP16下以约1～2 tok/s运行。量化对GPU性能的提升较小（快5～15%），因为GPU已经为浮点运算优化。' },
             { q: 'Ollama默认使用哪种量化级别？', a: 'Ollama库中的大多数模型默认使用Q4_K_M，但并非全部：例如 `gpt-oss:20b` 的默认版本使用MXFP4，大小约14 GB。运行`ollama pull llama3.1:8b`时，您正在下载Q4_K_M变体。此默认为大多数用户很好地平衡了质量和RAM要求。要拉取不同的量化，请附加标签：`ollama pull llama3.1:8b-instruct-q5_K_M`或`ollama pull llama3.1:8b-instruct-q8_0`。' },
-            { q: '能在单块RTX 4090上运行Llama 3.3 70B吗？', a: '可以，使用卸载。Llama 3.3 70B Q4_K_M需要~40GB----超过RTX 4090的24GB VRAM。通过CPU卸载：~24GB在VRAM中，~16GB在系统RAM中，速度5-10 token/秒。更好的选择：2× RTX 4090层分割（~100 token/秒）或搭载M5 Ultra的Mac Studio，它能在统一内存中原生容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。' },
+            { q: '能在单块RTX 4090上运行Llama 3.3 70B吗？', a: '可以，但很慢。量化到Q4（35 GB），将11 GB卸载到系统内存。预计速度5-10 token/秒：实时聊天太慢，批量处理可以。若要实用的70B推理：2× RTX 4090层分割（~100 token/秒），或搭载M5 Ultra的Mac Studio，它能在统一内存中原生容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。' },
             { q: '量化与卸载有什么区别？', a: '量化降低模型权重的数值精度（FP16 → 4位），减少50-75%的内存需求，不改变模型架构。卸载在模型无法放入VRAM时将其部分移至系统RAM或CPU。量化减小总体大小；卸载使运行大于VRAM的模型成为可能，但会降低速度。' },
             { q: 'Mac Studio M5 Ultra运行70B模型需要量化吗？', a: '不需要----搭载M5 Ultra的Mac Studio最低配备96GB统一内存（最高512GB），可原生运行Llama 3.3 70B。无需卸载。仍推荐使用Q4_K_M，因为内存带宽而非内存容量是限制因素；这款新芯片目前尚无独立的速度测试数据。' },
             { q: '哪种技术组合最适合我的硬件？', a: '8GB VRAM（RTX 4060 Ti）：Q4_K_M用于最多7B模型。24GB VRAM（RTX 4090）：7-13B原生Q4_K_M；70B需要64GB系统RAM卸载。2× 24GB VRAM：70B的Q5_K_M层分割（~100 token/秒）。Apple Silicon：直接使用统一内存，Q4_K_M优化速度。' },
-            { q: '我可以自己量化模型吗？', a: '可以----llama.cpp包含一个`quantize`二进制文件，可将GGUF文件转换为任何支持的量化级别。' },
             {
               q: 'IQ4_XS比Q4_K_M更好吗？',
               a: 'IQ4_XS更小，但不一定更好：在llama.cpp的Llama 3.1 8B表中，它为4.17 GiB，而Q4_K_M为4.58 GiB。该表给出了大小和速度，但没有质量数据，因此切换前请在您自己的模型上测量困惑度或KL散度。如果Q4_K_M能装入您的显存，就继续使用它。来源：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。',
@@ -5391,6 +5442,9 @@ schema: {
               q: 'KV缓存应该用q8_0还是q4_0？',
               a: '先用q8_0。根据[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)，q8_0使用约一半于f16的内存，精度损失非常小，通常对质量没有明显影响；q4_0使用约四分之一的内存，损失为小到中等，上下文越大可能越明显。量化KV缓存需要启用Flash Attention，且OLLAMA_KV_CACHE_TYPE设置对所有模型生效。',
             },
+            { q: 'IQ4_NL和Q4_K_M应该用哪个？', a: '多数情况下用Q4_K_M。在llama.cpp的Llama 3.1 8B表中，IQ4_NL在每权重4.68位时为4.38 GiB，Q4_K_M在4.89位时为4.58 GiB；在该表所用硬件上，文本生成速度分别为76.63和71.93 tokens/s。该表没有质量数据，请用您自己的提示词测试两者。来源：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。' },
+            { q: 'vLLM支持哪些量化格式？', a: '[vLLM量化文档](https://docs.vllm.ai/en/latest/features/quantization/)列出了AutoAWQ、BitsAndBytes、GPTQModel、Intel Neural Compressor、LLM Compressor（FP8、INT4和INT8方案）、NVIDIA Model Optimizer和AMD Quark。GGUF不在该列表中。GGUF是Ollama、LM Studio等基于llama.cpp的工具所用的格式，因此不要默认一个量化文件能在两类工具间通用。' },
+            { q: 'LM Studio支持K缓存量化吗？', a: '支持，适用于llama.cpp模型。LM Studio在0.3.7版本中加入了KV缓存量化，需要llama.cpp运行时1.9.0或更高版本（[LM Studio 0.3.7发布说明](https://lmstudio.ai/blog/lmstudio-v0.3.7)）。该说明没有逐一介绍各个取值；据[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)，q8_0的精度损失很小，可作为稳妥的起点。' },
           ],
         },
         sources: {
@@ -5403,7 +5457,7 @@ schema: {
             'Open LLM Leaderboard量化基准 -- huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard',
             '[Ollama FAQ：KV缓存量化](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Ollama库：gpt-oss（MXFP4）](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom：搭载M5 Max和M5 Ultra的Mac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom：搭载M5 Max和M5 Ultra的Mac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[llama.cpp量化类型文档](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
@@ -5522,6 +5576,9 @@ schema: {
               'text': '没有了。两者都是没有 K-quant 改进的旧格式。Q4_0 将所有权重统一量化为 4 位；Q4_1 增加了一个偏移量，但同样已被取代。在内存占用几乎相同的情况下，Q4_K_M 的质量明显更好。如果在仓库中同时看到它们，请选 Q4_K_M——Q4_0 和 Q4_1 现在只出现在较早的模型上传中。',
             },
           },
+          { '@type': 'Question', 'name': 'Q4_K_M和Q5_K_M有什么区别？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q5_K_M是5位K-quant，Q4_K_M是4位。对于7B模型，Q5_K_M约5.7 GB，Q4_K_M约4.5 GB，质量损失分别低于1%和为1–3%。显存16 GB及以上可选Q5_K_M；显存紧张（6–8 GB）时继续用Q4_K_M。' } },
+          { '@type': 'Question', 'name': '相比Q4_K_M，Q6_K值得用吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_K是6位量化，7B模型约6.6 GB，质量接近无损；Q4_K_M约4.5 GB，损失1–3%。如果有12–24 GB显存，编程和数学任务值得多用这部分显存；日常聊天通常用Q4_K_M或Q5_K_M就够了。' } },
+          { '@type': 'Question', 'name': 'BF16和Q8_0有什么区别？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16是16位浮点格式，7B模型约需14 GB，与FP16相同。Q8_0把权重存为8位整数，7B模型约7.7 GB，相对FP16的质量损失低于0.5%。本地推理中Q8_0是实用选择；BF16主要用于训练以及作为量化的源格式。' } },
           {
             '@type': 'Question',
             'name': 'Ollama会自动使用最佳量化吗？',
@@ -5562,6 +5619,7 @@ schema: {
               'text': '量化算法在llama.cpp中是标准化的，所以同一基础模型的Q4_K_M量化无论谁创建GGUF文件都应该几乎相同。但是，一些提供者应用了额外的调整（imatrix量化）来改进质量。标记为"imat"或"importance matrix"量化的文件通常在相同比特数下质量更高。',
             },
           },
+          { '@type': 'Question', 'name': 'Q4_K_M和Q4_0有什么区别？', 'acceptedAnswer': { '@type': 'Answer', 'text': '两者都是4位量化，但算法不同。Q4_0是早期llama.cpp的原始均匀4位格式。Q4_K_M是2023年引入的K-Quant：它把权重分块，并在每个块内使用混合精度，在相同内存占用下找回5-8%的质量。在Hugging Face上同时看到两者时，请始终选Q4_K_M。Q4_0只为兼容旧版本而保留。' } },
           {
             '@type': 'Question',
             'name': '什么是imatrix量化？',
@@ -5615,7 +5673,7 @@ schema: {
             'name': '能在单块RTX 4090上运行Llama 3.3 70B吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '可以，使用卸载。Llama 3.3 70B Q4_K_M需要~40GB----超过RTX 4090的24GB VRAM。通过CPU卸载：~24GB在VRAM中，~16GB在系统RAM中，速度5-10 token/秒。更好的选择：2× RTX 4090层分割（~100 token/秒）或搭载M5 Ultra的Mac Studio，它能在统一内存中原生容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。',
+              'text': '可以，但很慢。量化到Q4（35 GB），将11 GB卸载到系统内存。预计速度5-10 token/秒：实时聊天太慢，批量处理可以。若要实用的70B推理：2× RTX 4090层分割（~100 token/秒），或搭载M5 Ultra的Mac Studio，它能在统一内存中原生容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。',
             },
           },
           {
@@ -5644,14 +5702,6 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': '我可以自己量化模型吗？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '可以----llama.cpp包含一个`quantize`二进制文件，可将GGUF文件转换为任何支持的量化级别。',
-            },
-          },
-          {
-            '@type': 'Question',
             'name': 'IQ4_XS比Q4_K_M更好吗？',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'IQ4_XS更小，但不一定更好：在llama.cpp的Llama 3.1 8B表中，它为4.17 GiB，而Q4_K_M为4.58 GiB。该表给出了大小和速度，但没有质量数据，因此切换前请在您自己的模型上测量困惑度或KL散度。如果Q4_K_M能装入您的显存，就继续使用它。来源：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。' },
           },
@@ -5665,6 +5715,9 @@ schema: {
             'name': 'KV缓存应该用q8_0还是q4_0？',
             'acceptedAnswer': { '@type': 'Answer', 'text': '先用q8_0。根据[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)，q8_0使用约一半于f16的内存，精度损失非常小，通常对质量没有明显影响；q4_0使用约四分之一的内存，损失为小到中等，上下文越大可能越明显。量化KV缓存需要启用Flash Attention，且OLLAMA_KV_CACHE_TYPE设置对所有模型生效。' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL和Q4_K_M应该用哪个？', 'acceptedAnswer': { '@type': 'Answer', 'text': '多数情况下用Q4_K_M。在llama.cpp的Llama 3.1 8B表中，IQ4_NL在每权重4.68位时为4.38 GiB，Q4_K_M在4.89位时为4.58 GiB；在该表所用硬件上，文本生成速度分别为76.63和71.93 tokens/s。该表没有质量数据，请用您自己的提示词测试两者。来源：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。' } },
+          { '@type': 'Question', 'name': 'vLLM支持哪些量化格式？', 'acceptedAnswer': { '@type': 'Answer', 'text': '[vLLM量化文档](https://docs.vllm.ai/en/latest/features/quantization/)列出了AutoAWQ、BitsAndBytes、GPTQModel、Intel Neural Compressor、LLM Compressor（FP8、INT4和INT8方案）、NVIDIA Model Optimizer和AMD Quark。GGUF不在该列表中。GGUF是Ollama、LM Studio等基于llama.cpp的工具所用的格式，因此不要默认一个量化文件能在两类工具间通用。' } },
+          { '@type': 'Question', 'name': 'LM Studio支持K缓存量化吗？', 'acceptedAnswer': { '@type': 'Answer', 'text': '支持，适用于llama.cpp模型。LM Studio在0.3.7版本中加入了KV缓存量化，需要llama.cpp运行时1.9.0或更高版本（[LM Studio 0.3.7发布说明](https://lmstudio.ai/blog/lmstudio-v0.3.7)）。该说明没有逐一介绍各个取值；据[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)，q8_0的精度损失很小，可作为稳妥的起点。' } },
         ],
       },
       supplementalSchema: {
@@ -5772,6 +5825,9 @@ schema: {
               'text': '없습니다. 둘 다 K-quant 개선이 들어가기 전의 오래된 형식입니다. Q4_0은 모든 가중치를 4비트로 균일하게 양자화하고, Q4_1은 오프셋을 더했지만 마찬가지로 대체되었습니다. Q4_K_M은 사실상 같은 메모리 사용량으로 눈에 띄게 나은 품질을 냅니다. 저장소에서 둘 다 보인다면 Q4_K_M을 고르십시오. Q4_0과 Q4_1은 이제 오래된 모델 업로드에서만 보입니다.',
             },
           },
+          { '@type': 'Question', 'name': 'Q4_K_M과 Q5_K_M의 차이점은 무엇입니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q5_K_M은 5비트, Q4_K_M은 4비트 K-quant입니다. 7B 모델 기준으로 Q5_K_M은 약 5.7 GB, Q4_K_M은 약 4.5 GB이며 품질 손실은 1% 미만 대 1–3%입니다. VRAM이 16 GB 이상이면 Q5_K_M을, VRAM이 빠듯하면(6–8 GB) Q4_K_M을 사용하십시오.' } },
+          { '@type': 'Question', 'name': 'Q4_K_M 대신 Q6_K를 쓸 가치가 있습니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q6_K는 6비트 양자화로 7B 모델에서 약 6.6 GB이며 품질은 거의 무손실입니다. Q4_K_M은 약 4.5 GB에 1–3% 손실이 있습니다. VRAM이 12–24 GB라면 코딩과 수학 작업에는 추가 VRAM을 쓸 만합니다. 일반 대화에는 보통 Q4_K_M이나 Q5_K_M으로 충분합니다.' } },
+          { '@type': 'Question', 'name': 'BF16과 Q8_0의 차이점은 무엇입니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'BF16은 16비트 부동소수점 형식으로 7B 모델에 FP16과 같은 약 14 GB가 필요합니다. Q8_0은 가중치를 8비트 정수로 저장하여 7B 모델에서 약 7.7 GB이며 FP16 대비 품질 손실은 0.5% 미만입니다. 로컬 추론에는 Q8_0이 실용적인 선택이고, BF16은 주로 학습과 양자화의 원본으로 쓰입니다.' } },
           {
             '@type': 'Question',
             'name': 'Ollama는 자동으로 최적의 양자화를 사용합니까?',
@@ -5902,14 +5958,6 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': '모델을 다시 다운로드하지 않고 양자화 수준을 전환할 수 있습니까?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '아닙니다 — 양자화 수준 전환에는 다른 GGUF 파일을 다운로드하거나 직접 기본 모델을 재양자화해야 합니다. Q4_K_M으로 양자화된 모델은 원본 FP16 모델 없이는 Q5_K_M으로 다시 변환할 수 없습니다.',
-            },
-          },
-          {
-            '@type': 'Question',
             'name': 'IQ4_XS가 Q4_K_M보다 더 좋습니까?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'IQ4_XS는 더 작을 뿐 반드시 더 좋은 것은 아닙니다. llama.cpp의 Llama 3.1 8B 표에서 IQ4_XS는 4.17 GiB, Q4_K_M은 4.58 GiB입니다. 이 표에는 크기와 속도만 있고 품질 수치는 없으므로, 바꾸기 전에 사용하는 모델에서 퍼플렉시티나 KL 발산을 측정하십시오. Q4_K_M이 VRAM에 들어간다면 그대로 사용하십시오. 출처: [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
           },
@@ -5923,6 +5971,9 @@ schema: {
             'name': 'KV 캐시에는 q8_0과 q4_0 중 무엇을 써야 합니까?',
             'acceptedAnswer': { '@type': 'Answer', 'text': '먼저 q8_0을 사용하십시오. [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)에 따르면 q8_0은 f16의 약 절반 메모리를 사용하며 정밀도 손실이 매우 작아 보통 품질에 눈에 띄는 영향이 없습니다. q4_0은 약 4분의 1의 메모리를 사용하며 작거나 중간 정도의 손실이 있고 컨텍스트가 클수록 더 두드러질 수 있습니다. 양자화된 KV 캐시에는 Flash Attention을 활성화해야 하며, OLLAMA_KV_CACHE_TYPE 설정은 모든 모델에 적용됩니다.' },
           },
+          { '@type': 'Question', 'name': 'IQ4_NL과 Q4_K_M 중 무엇을 써야 합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '대부분의 환경에서는 Q4_K_M입니다. llama.cpp의 Llama 3.1 8B 표에서 IQ4_NL은 가중치당 4.68비트에 4.38 GiB, Q4_K_M은 4.89비트에 4.58 GiB이며, 그 표에 쓰인 하드웨어에서 텍스트 생성 속도는 76.63 대 71.93 tokens/s입니다. 표에는 품질 수치가 없으므로 사용하는 프롬프트로 둘 다 시험하십시오. 출처: [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' } },
+          { '@type': 'Question', 'name': 'vLLM은 어떤 양자화 형식을 지원합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '[vLLM 양자화 문서](https://docs.vllm.ai/en/latest/features/quantization/)에는 AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor(FP8, INT4, INT8 방식), NVIDIA Model Optimizer, AMD Quark가 나와 있습니다. GGUF는 이 목록에 없습니다. GGUF는 Ollama와 LM Studio 같은 llama.cpp 기반 도구의 형식이므로, 양자화 파일이 두 계열에서 그대로 호환된다고 가정하지 마십시오.' } },
+          { '@type': 'Question', 'name': 'LM Studio는 K 캐시 양자화를 지원합니까?', 'acceptedAnswer': { '@type': 'Answer', 'text': '예, llama.cpp 모델에서 지원합니다. LM Studio는 버전 0.3.7에서 KV 캐시 양자화를 추가했으며 llama.cpp 런타임 1.9.0 이상이 필요합니다([LM Studio 0.3.7 릴리스 노트](https://lmstudio.ai/blog/lmstudio-v0.3.7)). 이 노트에는 각 값에 대한 설명이 없습니다. [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)에 따르면 q8_0은 정밀도 손실이 매우 작으므로 신중한 출발점입니다.' } },
         ],
       },
       supplementalSchema: {
@@ -6287,7 +6338,7 @@ schema: {
           id: 'regional-context',
           title: 'LLM 양자화: 지역별 맥락',
           items: [
-            '**EU (GDPR, 제44조)** — 국경 간 AI 데이터 전송에는 적정성 결정 또는 표준 계약 조항이 필요합니다. Q4_K_M 양자화를 통해 7B 모델을 8 GB 엣지 디바이스에서 실행하면 제3자 클라우드 API 호출을 완전히 없앨 수 있습니다. 독일 BfDI와 프랑스 CNIL 모두 GDPR 제22조의 고위험 AI 처리에 로컬 추론을 권장합니다. 이러한 이유로 양자화된 Mistral 및 Llama 모델은 EU 기업 배포에서 지배적인 선택입니다.',
+            '**EU (GDPR, 제44조)** — 국경 간 AI 데이터 전송에는 적정성 결정 또는 표준 계약 조항이 필요합니다. Q4_K_M 양자화를 통해 7B 모델을 8 GB 엣지 디바이스에서 실행하면 제3자 클라우드 API 호출을 완전히 없앨 수 있습니다.',
             '**일본 (METI AI 거버넌스 가이드라인 2024)** — 일본 경제산업성은 기업 배포에 AI 거버넌스 문서를 요구합니다. 국내 인프라의 양자화된 모델은 METI의 "제어 가능성" 요건을 충족합니다 — 모델 가중치가 온프레미스에 유지됩니다. Q4_K_M 양자화를 통해 GPU 클러스터 없이 16–32 GB 기업 서버에서 13B–32B 모델이 실용적으로 작동합니다. Qwen3와 Llama 3는 일본 기업 환경에서 가장 많이 배포되는 모델 계열입니다.',
             '**중국 (CAC 생성형 AI 규정 2023)** — 중국 사이버공간 관리국은 공개 배포 AI에 대한 보안 평가와 사용자 데이터 현지화를 요구합니다. 양자화된 중국어 네이티브 모델(Qwen3, Baichuan2, Yi)은 국내 하드웨어에서 완전히 실행되어 CAC 현지화 요건을 충족합니다. Q4_K_M 및 Q5_K_M 양자화는 FP16 대비 하드웨어 비용을 60–70% 절감하여 중견 기업의 온프레미스 CAC 준수를 경제적으로 실현 가능하게 합니다.',
           ],
@@ -6335,6 +6386,9 @@ schema: {
             { q: 'Q5_K_M과 Q5_K_XL은 무엇이 다른가요?', a: 'Q4, Q8과 같은 원리입니다. Q5_K_M은 llama.cpp의 표준 K-quant이고, Q5_K_XL은 민감한 레이어를 더 높은 해상도로 담아 파일이 조금 커지는 Unsloth의 Dynamic 변형입니다. Q5_K_M은 이미 품질 손실이 1% 미만이므로 실질적인 이득은 크지 않습니다. XL 변형을 고르기 전에 도구에서 실제 파일 크기를 확인하세요.' },
             { q: 'FP8과 Q8_0 중 무엇을 써야 하나요?', a: 'llama.cpp, Ollama, LM Studio로 로컬 실행할 때 관련 있는 형식은 Q8_0입니다. FP8은 주로 최신 NVIDIA 하드웨어의 서버 추론에서 의미가 있는 자료형이며 GGUF 생태계에서 흔한 다운로드 선택지는 아닙니다. Q8_0은 이미 FP16 대비 품질 손실이 0.5% 미만이므로, 실제 선택은 Q8_0과 더 작은 K-quant 사이에서 이루어집니다.' },
             { q: 'Q4_0과 Q4_1은 아직 의미가 있나요?', a: '없습니다. 둘 다 K-quant 개선이 들어가기 전의 오래된 형식입니다. Q4_0은 모든 가중치를 4비트로 균일하게 양자화하고, Q4_1은 오프셋을 더했지만 마찬가지로 대체되었습니다. Q4_K_M은 사실상 같은 메모리 사용량으로 눈에 띄게 나은 품질을 냅니다. 저장소에서 둘 다 보인다면 Q4_K_M을 고르십시오. Q4_0과 Q4_1은 이제 오래된 모델 업로드에서만 보입니다.' },
+            { q: 'Q4_K_M과 Q5_K_M의 차이점은 무엇입니까?', a: 'Q5_K_M은 5비트, Q4_K_M은 4비트 K-quant입니다. 7B 모델 기준으로 Q5_K_M은 약 5.7 GB, Q4_K_M은 약 4.5 GB이며 품질 손실은 1% 미만 대 1–3%입니다. VRAM이 16 GB 이상이면 Q5_K_M을, VRAM이 빠듯하면(6–8 GB) Q4_K_M을 사용하십시오.' },
+            { q: 'Q4_K_M 대신 Q6_K를 쓸 가치가 있습니까?', a: 'Q6_K는 6비트 양자화로 7B 모델에서 약 6.6 GB이며 품질은 거의 무손실입니다. Q4_K_M은 약 4.5 GB에 1–3% 손실이 있습니다. VRAM이 12–24 GB라면 코딩과 수학 작업에는 추가 VRAM을 쓸 만합니다. 일반 대화에는 보통 Q4_K_M이나 Q5_K_M으로 충분합니다.' },
+            { q: 'BF16과 Q8_0의 차이점은 무엇입니까?', a: 'BF16은 16비트 부동소수점 형식으로 7B 모델에 FP16과 같은 약 14 GB가 필요합니다. Q8_0은 가중치를 8비트 정수로 저장하여 7B 모델에서 약 7.7 GB이며 FP16 대비 품질 손실은 0.5% 미만입니다. 로컬 추론에는 Q8_0이 실용적인 선택이고, BF16은 주로 학습과 양자화의 원본으로 쓰입니다.' },
             { q: 'Ollama는 자동으로 최적의 양자화를 사용합니까?', a: '그렇습니다 — `ollama pull llama3.1:8b`를 실행하면 Ollama는 기본적으로 Q4_K_M 변형을 다운로드합니다. 특정 양자화를 가져오려면 태그를 추가하십시오: `ollama pull llama3.1:8b-instruct-q5_K_M`. 각 모델의 사용 가능한 양자화 태그는 ollama.com/library의 모델 페이지에 나열되어 있습니다.' },
             { q: '미리 양자화된 버전을 다운로드하는 대신 직접 모델을 양자화할 수 있습니까?', a: '그렇습니다 — llama.cpp에는 GGUF 파일을 지원하는 모든 양자화 수준으로 변환하는 `quantize` 바이너리가 포함되어 있습니다. 프로세스는 모델 크기에 따라 5–30분이 소요됩니다. 결과는 동등하므로 대부분의 사용자는 직접 양자화하는 것보다 Hugging Face에서 미리 양자화된 GGUF 파일을 다운로드하는 것을 권장합니다.' },
             { q: '양자화가 모델의 컨텍스트 창에 영향을 줍니까?', a: '아닙니다 — 양자화는 모델 가중치 정밀도에만 영향을 미치며 컨텍스트 길이에는 영향을 주지 않습니다. Llama 3.1 8B 모델은 Q4_K_M으로 양자화되든 FP16으로 실행되든 128K 토큰을 지원합니다. 그러나 양자화에 관계없이 긴 컨텍스트를 처리하려면 더 많은 RAM이 필요합니다 — Q4_K_M 7B 모델로 64K 토큰 컨텍스트를 처리하면 10+ GB RAM이 필요할 수 있습니다.' },
@@ -6351,7 +6405,6 @@ schema: {
             { q: '양자화와 오프로딩의 차이점은 무엇입니까?', a: '양자화는 모델 가중치 정밀도를 영구적으로 줄입니다(FP16 → Q4). 모델 파일이 작아집니다. 오프로딩은 런타임에 모델 레이어를 VRAM에서 시스템 RAM으로 이동합니다. 양자화는 품질에 미치는 영향이 최소화되고(±5%), 오프로딩은 5–10배 속도 저하를 초래합니다. 양자화를 먼저 사용하고, 오프로딩은 최후의 수단으로 사용하십시오.' },
             { q: 'Mac Studio M5 Ultra는 70B 모델에 양자화가 필요합니까?', a: '경미한 양자화만 필요합니다. M5 Ultra 탑재 Mac Studio는 최소 96 GB 통합 메모리(최대 512 GB)를 제공하며, Llama 3.3 70B를 Q4(35 GB)로 네이티브 실행할 수 있습니다 — 오프로딩이나 레이어 분할 없이도 가능합니다. Q5에서도 70B가 맞습니다(44 GB). FP16 70B(140 GB)도 맞지만 더 느리게 실행됩니다. Q4는 Mac Studio 70B 워크플로의 최적 선택입니다.' },
             { q: '내 하드웨어에 가장 적합한 기법 조합은 무엇입니까?', a: '단일 RTX 4090 (24 GB): Q4 + 오프로딩으로 70B (느림). Q5 네이티브로 32B (빠름). 2× RTX 4090 (48 GB): Q5 + 레이어 분할로 70B (100 토큰/초). RTX 5090 (32 GB): Q4 네이티브로 70B (10–12 토큰/초). Mac Studio M5 Ultra (96–512 GB): 오프로딩 없이 Q4 네이티브로 70B 실행 — PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다.' },
-            { q: '모델을 다시 다운로드하지 않고 양자화 수준을 전환할 수 있습니까?', a: '아닙니다 — 양자화 수준 전환에는 다른 GGUF 파일을 다운로드하거나 직접 기본 모델을 재양자화해야 합니다. Q4_K_M으로 양자화된 모델은 원본 FP16 모델 없이는 Q5_K_M으로 다시 변환할 수 없습니다.' },
             {
               q: 'IQ4_XS가 Q4_K_M보다 더 좋습니까?',
               a: 'IQ4_XS는 더 작을 뿐 반드시 더 좋은 것은 아닙니다. llama.cpp의 Llama 3.1 8B 표에서 IQ4_XS는 4.17 GiB, Q4_K_M은 4.58 GiB입니다. 이 표에는 크기와 속도만 있고 품질 수치는 없으므로, 바꾸기 전에 사용하는 모델에서 퍼플렉시티나 KL 발산을 측정하십시오. Q4_K_M이 VRAM에 들어간다면 그대로 사용하십시오. 출처: [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
@@ -6364,6 +6417,9 @@ schema: {
               q: 'KV 캐시에는 q8_0과 q4_0 중 무엇을 써야 합니까?',
               a: '먼저 q8_0을 사용하십시오. [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)에 따르면 q8_0은 f16의 약 절반 메모리를 사용하며 정밀도 손실이 매우 작아 보통 품질에 눈에 띄는 영향이 없습니다. q4_0은 약 4분의 1의 메모리를 사용하며 작거나 중간 정도의 손실이 있고 컨텍스트가 클수록 더 두드러질 수 있습니다. 양자화된 KV 캐시에는 Flash Attention을 활성화해야 하며, OLLAMA_KV_CACHE_TYPE 설정은 모든 모델에 적용됩니다.',
             },
+            { q: 'IQ4_NL과 Q4_K_M 중 무엇을 써야 합니까?', a: '대부분의 환경에서는 Q4_K_M입니다. llama.cpp의 Llama 3.1 8B 표에서 IQ4_NL은 가중치당 4.68비트에 4.38 GiB, Q4_K_M은 4.89비트에 4.58 GiB이며, 그 표에 쓰인 하드웨어에서 텍스트 생성 속도는 76.63 대 71.93 tokens/s입니다. 표에는 품질 수치가 없으므로 사용하는 프롬프트로 둘 다 시험하십시오. 출처: [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).' },
+            { q: 'vLLM은 어떤 양자화 형식을 지원합니까?', a: '[vLLM 양자화 문서](https://docs.vllm.ai/en/latest/features/quantization/)에는 AutoAWQ, BitsAndBytes, GPTQModel, Intel Neural Compressor, LLM Compressor(FP8, INT4, INT8 방식), NVIDIA Model Optimizer, AMD Quark가 나와 있습니다. GGUF는 이 목록에 없습니다. GGUF는 Ollama와 LM Studio 같은 llama.cpp 기반 도구의 형식이므로, 양자화 파일이 두 계열에서 그대로 호환된다고 가정하지 마십시오.' },
+            { q: 'LM Studio는 K 캐시 양자화를 지원합니까?', a: '예, llama.cpp 모델에서 지원합니다. LM Studio는 버전 0.3.7에서 KV 캐시 양자화를 추가했으며 llama.cpp 런타임 1.9.0 이상이 필요합니다([LM Studio 0.3.7 릴리스 노트](https://lmstudio.ai/blog/lmstudio-v0.3.7)). 이 노트에는 각 값에 대한 설명이 없습니다. [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)에 따르면 q8_0은 정밀도 손실이 매우 작으므로 신중한 출발점입니다.' },
           ],
         },
         sources: {
@@ -6376,7 +6432,7 @@ schema: {
             '[Open LLM 리더보드](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — 양자화 벤치마크',
             '[Ollama FAQ: KV 캐시 양자화](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)',
             '[Ollama 라이브러리: gpt-oss (MXFP4)](https://ollama.com/library/gpt-oss)',
-            '[Apple Newsroom: M5 Max와 M5 Ultra를 탑재한 Mac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra/)',
+            '[Apple Newsroom: M5 Max와 M5 Ultra를 탑재한 Mac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)',
             '[llama.cpp 양자화 유형 문서](https://github.com/ggml-org/llama.cpp/discussions/17393)',
           ],
         },
