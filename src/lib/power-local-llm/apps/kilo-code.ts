@@ -12,7 +12,7 @@ export const app: ToolRecord = {
   slug: 'kilo-code',
   name: 'Kilo Code',
   categories: ['code-assistants-ide-plugins'],
-  interfaces: ['plugin', 'cli'],
+  interfaces: ['desktop', 'plugin', 'cli'], // Kilo Desktop per kilo.ai/docs/desktop, read 2026-12-12
   locality: 'hybrid',
   platforms: ['mac', 'win', 'linux'],
   worksWith: ['Ollama', 'OpenAI API', 'Anthropic API', 'OpenRouter'],
@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'freemium', // free for individuals (BYOK, zero markup); Kilo Pass, Teams, Enterprise are paid
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // VS Code/CLI extension calling user-configured API backends (OpenRouter, Ollama, etc.), no local inference of its own; checked kilo.ai/docs and github.com/Kilo-Org/kilocode — no published minimum RAM/VRAM, only unofficial reports of high VS Code extension-host memory use, verified 2026-09-13
-  stars: 27181, // github.com/Kilo-Org/kilocode, verified via GitHub API 2026-09-05
+  stars: 28293, // github.com/Kilo-Org/kilocode, verified via GitHub API 2026-09-05
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -39,7 +39,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, mcp: true, vscode: true, jetbrains: true, agentMode: true, autocomplete: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-11-27', // GitHub release v7.8.40, read 2026-12-12
+  lastUpstreamUpdate: '2026-12-12', // last repository push (latest stable release v7.8.40: 2026-11-27), GitHub API, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/Kilo-Org/kilocode',
   reviewSlug: 'kilo-code-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }
