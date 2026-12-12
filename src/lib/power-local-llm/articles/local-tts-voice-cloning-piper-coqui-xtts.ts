@@ -120,7 +120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Piper is the pick for CPU and embedded use.** It runs without a GPU and offers voices in more than 50 languages. The engine is GPL-3.0-or-later (changed from MIT), and each voice has its own license.',
           '**XTTS v2 clones a voice from a short clip in 17 languages, but it is non-commercial (CPML).** Plan for about 4–6 GB of GPU memory. Accept the CPML in Docker/CI with `COQUI_TOS_AGREED=1`.',
           '**F5-TTS is a flow-matching alternative for zero-shot cloning.** The code is MIT; the released weights are CC-BY-NC, so they are non-commercial.',
-          '**Coqui TTS is a toolkit with many model types (MPL 2.0).** The company shut down in January 2024; the Idiap fork continues it. Each model keeps its own license.',
+          '**Coqui TTS is a toolkit with many model types (MPL 2.0).** The company shut down in January 2024; the Idiap fork continues it. Each model keeps its own license. It supports multiple backends (Tacotron2, VITS, XTTS), voice cloning, and 20+ languages under an MPL 2.0 license.',
           '**Bark generates non-speech audio** such as laughter, sighs and simple sound effects. Output varies from run to run. License: MIT.',
           '**StyleTTS 2 aims at natural English speech.** Its authors report human-level quality in their listening tests. The code is MIT; the pre-trained models ask you to disclose synthetic speech unless the speaker consented.',
           '**Commercial use:** Bark, Kokoro and Tortoise are permissive. Piper, StyleTTS 2 and the Coqui toolkit come with conditions. XTTS v2 and the F5-TTS weights are non-commercial. Factual reference, not legal advice.',
@@ -229,18 +229,18 @@ snippetBlocks: [
           '**Hardware:** CPU is enough, including Apple Silicon and Raspberry Pi. For repeated requests use the built-in web server so the model is not reloaded each time.',
           '**Listen to samples:** [Piper voice samples](https://rhasspy.github.io/piper-samples/)',
           '**Best for:** home assistants, kiosks, embedded voice output and private read-aloud.',
-          '**Limitation:** no voice cloning from a short clip; new voices need training.',
+          '**Limitation:** no voice cloning from a short clip; new voices need training. Quality is "good" — natural sounding but clearly synthetic compared to XTTS v2 or StyleTTS 2.',
           '**Engine license:** GPL-3.0-or-later (the archived [rhasspy/piper](https://github.com/rhasspy/piper) repository was MIT). If you distribute Piper or software built with it, GPL duties apply; check them for your product. Development: [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl).',
-          '**Kokoro as an alternative:** [Kokoro](https://github.com/hexgrad/kokoro) is an 82-million-parameter open-weight model under Apache 2.0, small enough to run without a large GPU. Compare both voices with your own text.',
+          '**Kokoro as an alternative:** [Kokoro](https://github.com/hexgrad/kokoro) is an 82-million-parameter open-weight model under Apache 2.0, small enough to run without a large GPU. Compare both voices with your own text. If Piper\'s quality doesn\'t meet your needs but you can\'t afford GPU VRAM, [Kokoro](https://github.com/hexgrad/kokoro) is worth testing.',
         ],
       },
       coquiDeep: {
         id: 'coqui',
         title: 'Coqui TTS — Open-Source Toolkit',
         content:
-          '**Coqui TTS is a Python toolkit for text-to-speech with several model architectures, voice cloning and voice conversion.** The Coqui company shut down in January 2024. The Idiap Research Institute fork, published as `coqui-tts`, continues development.',
+          '**Coqui TTS is a Python toolkit for text-to-speech with several model architectures, voice cloning and voice conversion.** The Coqui company shut down in January 2024. The Idiap Research Institute fork, published as `coqui-tts`, continues development. The toolkit supports Tacotron2, VITS, and XTTS backends.',
         items: [
-          '**Installation:** install PyTorch for your hardware, then `pip install coqui-tts` (Python 3.10–3.14). The old `TTS` package is no longer updated.',
+          '**Installation:** install PyTorch for your hardware, then `pip install coqui-tts` (Python 3.10–3.14). The old `TTS` package is no longer updated. The original `TTS` PyPI package is no longer updated; `coqui-tts` is the actively maintained fork\'s package (same `tts` CLI and `from TTS.api import TTS` import). Models download automatically on first use.',
           '**Voice cloning:** `tts --text "Hello" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx en --out_path output.wav` (XTTS v2, non-commercial).',
           '**Models:** XTTS v2 (CPML), YourTTS (CC BY-NC-ND 4.0), single-speaker or multi-speaker VITS models such as VCTK (preset voices, no cloning from your own clip), and voice conversion models such as OpenVoice v2 (listed as MIT).',
           '**Languages:** run `tts --list_models`; the project also supports Fairseq models in about 1,100 languages.',
@@ -265,7 +265,7 @@ snippetBlocks: [
           '**Hardware:** about 4–6 GB of GPU memory is a practical guide. It runs on CPU, much slower.',
           '**Streaming:** the Coqui TTS documentation states under 200 ms latency for streaming inference; your hardware decides what you get.',
           '**Download and demo:** model files are on [Hugging Face](https://huggingface.co/coqui/XTTS-v2); there is a [demo space](https://huggingface.co/spaces/coqui/xtts).',
-          '**License:** CPML, non-commercial for the model and its outputs. See [accepting the CPML non-interactively](#cpml-noninteractive).',
+          '**License:** CPML, non-commercial for the model and its outputs. See [accepting the CPML non-interactively](#cpml-noninteractive). The CPML permits personal, research, and hobby use of the model **and its audio outputs**, but prohibits commercial use (any paid product, SaaS, ad-supported content, or client work) without a separate commercial agreement.',
         ],
         codeBlock: `from TTS.api import TTS
 
@@ -294,14 +294,14 @@ tts.tts_to_file(
           '**Bark (by Suno AI) is a generative text-to-audio model that produces speech, music, laughter, coughing, sighs, and ambient sounds from text prompts.** It is not a traditional TTS engine — it is a generative model that interprets text prompts as audio generation instructions.',
         items: [
           '**Non-speech audio:** tags such as `[laughs]`, `[sighs]`, `[clears throat]` or `[music]` steer Bark towards those sounds.',
-          '**Less controllable than classic TTS:** output varies between runs and can drift from the text.',
+          '**Less controllable than classic TTS:** output varies between runs and can drift from the text. Quality is inconsistent — some outputs are excellent, others have artifacts or unintelligible segments.',
           '**Speed:** the project says it can reach roughly real time on enterprise GPUs; older GPUs and CPUs are much slower.',
           '**Apple Silicon:** do not expect real-time speed; test it on your Mac.',
           '**Best for:** creative audio, sound effects in podcasts, interactive fiction.',
           '**GPU memory:** about 12 GB for the full models, about 8 GB with `SUNO_USE_SMALL_MODELS=True`, less with offloading settings.',
           '**Installation:** `pip install git+https://github.com/suno-ai/bark.git` (the project warns that `pip install bark` is a different package).',
           '**License:** MIT, commercial use allowed.',
-          '**Limitation:** speaker presets only; custom voice cloning is not supported.',
+          '**Limitation:** speaker presets only; custom voice cloning is not supported. The "voice presets" bundled with Bark are approximate — not a true voice cloning system.',
         ],
       },
       styleTtsDeep: {
@@ -310,11 +310,11 @@ tts.tts_to_file(
         content:
           '**StyleTTS 2 is a style-diffusion text-to-speech model.** Its authors report that it reaches or passes human recordings in listening tests on the LJSpeech dataset.',
         items: [
-          '**Architecture:** style diffusion with adversarial training against large speech language models.',
+          '**Architecture:** style diffusion with adversarial training against large speech language models. Samples from a learned distribution of speaking styles rather than deterministically mapping text to audio.',
           '**Quality:** the human-level result is the authors\' own study; test it with your text.',
           '**Best for:** English narration and voiceover.',
           '**Installation:** clone the GitHub repository, install the requirements and download checkpoints. Inference relies on a GPL-licensed phonemizer; see the README.',
-          '**Languages:** primarily English; other languages need your own training.',
+          '**Languages:** primarily English; other languages need your own training. Limited multilingual capability — not recommended for non-English use.',
           '**Voice cloning:** the LibriTTS model supports zero-shot speaker adaptation from a reference clip.',
           '**GPU memory:** about 2–4 GB as a rough guide.',
           '**Listen to samples:** [StyleTTS 2 on GitHub](https://github.com/yl4579/StyleTTS2)',
@@ -342,7 +342,7 @@ tts.tts_to_file(
         id: 'licenses',
         title: 'Licenses & Commercial Use — Can I Use This TTS Engine Commercially?',
         content:
-          'The license decides what you may ship. Permissive licenses (MIT, Apache 2.0) allow commercial use. GPL, MPL and models with disclosure rules allow it with conditions. The CPML and CC-BY-NC weights are non-commercial. The table lists the license and the commercial answer per engine.',
+          'The license decides what you may ship. Permissive licenses (MIT, Apache 2.0) allow commercial use. GPL, MPL and models with disclosure rules allow it with conditions. The CPML and CC-BY-NC weights are non-commercial. The table lists the license and the commercial answer per engine. Restricted engines (CPML, CC-BY-NC-4.0) are non-commercial — using them in a paid product, SaaS, ad-supported content, or client work requires a separate agreement.',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-en.webp',
           imageCaption: 'License matrix: Bark, Kokoro and Tortoise are permissive; Piper is GPL; XTTS v2 and the F5-TTS weights are non-commercial.',
 snippetBlocks: [
@@ -456,7 +456,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Quality:** commercial services can sound more consistent and expressive. Compare with your own text.',
           '**Latency:** local synthesis avoids the network round trip; the actual time depends on your hardware.',
-          '**Cost:** cloud services charge by subscription or usage; local TTS costs hardware and power.',
+          '**Cost:** cloud services charge by subscription or usage; local TTS costs hardware and power. ElevenLabs charges $5–99/month by tier. Local TTS costs $0 after one-time hardware. At scale (millions of characters/month), local is significantly cheaper.',
           '**Voice cloning:** cloud services and local models both clone voices; consent rules apply to both.',
           '**Privacy:** fully local synthesis keeps your text and audio on your machine; a cloud API processes them on the provider\'s servers.',
           '**Offline:** local engines work without internet after download; a cloud API needs a connection.',
@@ -487,7 +487,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**Many languages?** → Piper (50+ language voices), XTTS v2 (17, cross-language cloning).',
           '**Commercial product?** → Bark, Kokoro, Tortoise; Piper after checking GPL duties and the voice license.',
           '**Cloned voice in a commercial product?** → Tortoise, or StyleTTS 2 with its disclosure or consent condition.',
-          '**Describe the voice in text?** → [Parler-TTS](https://github.com/huggingface/parler-tts) (Apache 2.0) generates a voice from a description.',
+          '**Describe the voice in text?** → [Parler-TTS](https://github.com/huggingface/parler-tts) (Apache 2.0) generates a voice from a description. Describe the voice you want ("a calm elderly man speaking slowly") and it generates matching speech. Novel approach — no reference audio needed, no voice cloning.',
           '**Building a voice assistant?** → Piper for output; see [build a local voice assistant](/power-local-llm/build-local-voice-assistant-2026).',
         ],
       },
@@ -497,11 +497,11 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         faqs: [
           {
             q: 'What is the Coqui Public Model License (CPML) and what does it allow?',
-            a: 'The CPML is the license of the XTTS v2 weights. It allows only non-commercial use of the model and its output, such as personal projects, research, and testing or evaluation by companies. Revenue-generating use is excluded. Factual reference, not legal advice.',
+            a: 'The CPML is the license of the XTTS v2 weights. It allows only non-commercial use of the model and its output, such as personal projects, research, and testing or evaluation by companies. Revenue-generating use is excluded. Factual reference, not legal advice. It permits personal use, research, academic work, and hobby projects — including using the generated audio outputs non-commercially. The CPML is not an open-source license (the Open Source Initiative has not approved it).',
           },
           {
             q: 'Is F5-TTS commercially usable?',
-            a: 'The code is MIT, but the released pre-trained weights are CC-BY-NC because of the Emilia training data, so they are for non-commercial use. A model you train yourself on suitably licensed data is a different case; get legal advice.',
+            a: 'The code is MIT, but the released pre-trained weights are CC-BY-NC because of the Emilia training data, so they are for non-commercial use. A model you train yourself on suitably licensed data is a different case; get legal advice. For non-commercial voice cloning — personal projects, academic research, open-source demos — F5-TTS is freely usable with attribution.',
           },
           {
             q: 'How much reference audio do I need for voice cloning with XTTS v2?',
@@ -513,7 +513,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Is Coqui TTS still maintained after the company shut down?',
-            a: 'Yes, through the Idiap fork [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS), published as `coqui-tts`. The original repository is inactive.',
+            a: 'Yes, through the Idiap fork [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS), published as `coqui-tts`. The original repository is inactive. Development continues at the [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS) fork (Idiap Research Institute), released on PyPI as the `coqui-tts` package (install with `pip install coqui-tts`; the old `TTS` package is stale).',
           },
           {
             q: 'Which local TTS engine has the best multilingual support?',
@@ -521,7 +521,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Can Bark produce music?',
-            a: 'Bark can produce short musical or singing snippets when prompted with tags such as `[music]`. It is not a dedicated music generator and results vary.',
+            a: 'Bark can produce short musical or singing snippets when prompted with tags such as `[music]`. It is not a dedicated music generator and results vary. It is not a dedicated music generator — outputs are short, inconsistent, and often artifact-laden. It is best used for adding emotional non-speech sounds (laughter, coughing, sighs) to speech output rather than for full music tracks.',
           },
           {
             q: 'What is the best free local TTS for voice cloning?',
@@ -537,7 +537,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Can I use XTTS v2 commercially?',
-            a: 'No. The CPML allows only non-commercial use of the model and its output. Coqui Inc shut down in January 2024 and we found no one selling commercial licenses. Factual reference, not legal advice.',
+            a: 'No. The CPML allows only non-commercial use of the model and its output. Coqui Inc shut down in January 2024 and we found no one selling commercial licenses. Factual reference, not legal advice. XTTS v2 is released under the Coqui Public Model License (CPML), which permits personal, research, and hobby use of the model and its audio outputs but prohibits commercial use — any paid product, SaaS, ad-supported content, or client work.',
           },
           {
             q: 'How do I accept the Coqui CPML license non-interactively (Docker / CI)?',
@@ -549,7 +549,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro vs Piper: which lightweight CPU TTS should I use?',
-            a: 'Kokoro has Apache 2.0 weights and a small 82M model. Piper has voices in more than 50 languages but a GPL-3.0 engine and per-voice licenses. Compare the voices in your language.',
+            a: 'Kokoro has Apache 2.0 weights and a small 82M model. Piper has voices in more than 50 languages but a GPL-3.0 engine and per-voice licenses. Compare the voices in your language. For a Raspberry Pi or always-on assistant, Piper; for a desktop/server read-aloud where quality matters more than milliseconds, Kokoro.',
           },
           {
             q: 'Does XTTS v2 support Lithuanian?',
@@ -648,7 +648,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**Piper ist die Wahl für CPU und Embedded-Geräte.** Es läuft ohne GPU und bietet Stimmen in mehr als 50 Sprachen. Die Engine steht unter GPL-3.0-or-later (früher MIT), jede Stimme hat ihre eigene Lizenz.',
           '**XTTS v2 klont eine Stimme aus einem kurzen Clip in 17 Sprachen, ist aber nicht kommerziell (CPML).** Rechnen Sie mit etwa 4–6 GB GPU-Speicher. In Docker/CI akzeptieren Sie die CPML mit `COQUI_TOS_AGREED=1`.',
           '**F5-TTS ist eine Flow-Matching-Alternative für Zero-Shot-Cloning.** Der Code ist MIT, die veröffentlichten Gewichte sind CC-BY-NC und damit nicht kommerziell.',
-          '**Coqui TTS ist ein Toolkit mit vielen Modelltypen (MPL 2.0).** Das Unternehmen schloss im Januar 2024; der Idiap-Fork führt es weiter. Jedes Modell behält seine eigene Lizenz.',
+          '**Coqui TTS ist ein Toolkit mit vielen Modelltypen (MPL 2.0).** Das Unternehmen schloss im Januar 2024; der Idiap-Fork führt es weiter. Jedes Modell behält seine eigene Lizenz. Es unterstützt mehrere Backends (Tacotron2, VITS, XTTS), Voice-Cloning und 20+ Sprachen unter MPL 2.0-Lizenz.',
           '**Bark erzeugt auch nicht-sprachliche Klänge** wie Lachen, Seufzer und einfache Effekte. Die Ausgabe variiert von Lauf zu Lauf. Lizenz: MIT.',
           '**StyleTTS 2 zielt auf natürliches Englisch.** Die Autoren berichten in eigenen Hörtests von menschenähnlicher Qualität. Code unter MIT; die vortrainierten Modelle verlangen den Hinweis auf synthetische Sprache, sofern der Sprecher nicht zugestimmt hat.',
           '**Kommerzielle Nutzung:** Bark, Kokoro und Tortoise sind freizügig. Piper, StyleTTS 2 und das Coqui-Toolkit haben Bedingungen. XTTS v2 und die F5-TTS-Gewichte sind nicht kommerziell. Sachliche Referenz, keine Rechtsberatung.',
@@ -747,17 +747,17 @@ snippetBlocks: [
           '**Hardware:** Eine CPU reicht, auch Apple Silicon und Raspberry Pi. Für wiederholte Anfragen nutzen Sie den eingebauten Webserver.',
           '**Hörproben:** [Piper-Stimmbeispiele](https://rhasspy.github.io/piper-samples/)',
           '**Geeignet für:** Heimassistenten, Kioske, eingebettete Sprachausgabe und privates Vorlesen.',
-          '**Einschränkung:** kein Cloning aus einem kurzen Clip; neue Stimmen müssen trainiert werden.',
+          '**Einschränkung:** kein Cloning aus einem kurzen Clip; neue Stimmen müssen trainiert werden. Qualität ist „gut" — natürlich klingend, aber klar synthetisch im Vergleich zu XTTS v2 oder StyleTTS 2.',
           '**Engine-Lizenz:** GPL-3.0-or-later (das archivierte Repository [rhasspy/piper](https://github.com/rhasspy/piper) war MIT). Wenn Sie Piper oder darauf aufbauende Software weitergeben, gelten GPL-Pflichten; prüfen Sie diese für Ihr Produkt. Entwicklung: [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl).',
-          '**Kokoro als Alternative:** [Kokoro](https://github.com/hexgrad/kokoro) ist ein offenes 82-Millionen-Parameter-Modell unter Apache 2.0 und braucht keine große GPU. Vergleichen Sie beide mit eigenem Text.',
+          '**Kokoro als Alternative:** [Kokoro](https://github.com/hexgrad/kokoro) ist ein offenes 82-Millionen-Parameter-Modell unter Apache 2.0 und braucht keine große GPU. Vergleichen Sie beide mit eigenem Text. Wenn Pipers Qualität Ihre Anforderungen nicht erfüllt, Sie sich aber keine GPU-VRAM leisten können, ist [Kokoro](https://github.com/hexgrad/kokoro) einen Test wert.',
         ],
       },
       coquiDeep: {
         id: 'coqui',
         title: 'Coqui TTS — Open-Source-Toolkit',
-        content: '**Coqui TTS ist ein Python-Toolkit für Sprachsynthese mit mehreren Modellarchitekturen, Voice-Cloning und Stimmkonvertierung.** Das Unternehmen Coqui schloss im Januar 2024. Der Fork des Idiap Research Institute, veröffentlicht als `coqui-tts`, führt die Entwicklung fort.',
+        content: '**Coqui TTS ist ein Python-Toolkit für Sprachsynthese mit mehreren Modellarchitekturen, Voice-Cloning und Stimmkonvertierung.** Das Unternehmen Coqui schloss im Januar 2024. Der Fork des Idiap Research Institute, veröffentlicht als `coqui-tts`, führt die Entwicklung fort. Das Toolkit unterstützt Tacotron2-, VITS- und XTTS-Backends.',
         items: [
-          '**Installation:** zuerst PyTorch für Ihre Hardware, dann `pip install coqui-tts` (Python 3.10–3.14). Das alte Paket `TTS` wird nicht mehr aktualisiert.',
+          '**Installation:** zuerst PyTorch für Ihre Hardware, dann `pip install coqui-tts` (Python 3.10–3.14). Das alte Paket `TTS` wird nicht mehr aktualisiert. Das ursprüngliche `TTS`-Paket auf PyPI wird nicht mehr aktualisiert; `coqui-tts` ist das Paket des aktiv gepflegten Forks (gleiche `tts`-CLI und `from TTS.api import TTS`-Import). Modelle werden beim ersten Gebrauch automatisch heruntergeladen.',
           '**Voice-Cloning:** `tts --text "Hallo" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx de --out_path output.wav` (XTTS v2, nicht kommerziell).',
           '**Modelle:** XTTS v2 (CPML), YourTTS (CC BY-NC-ND 4.0), VITS-Modelle wie VCTK (feste Stimmen, kein Cloning aus eigenem Clip) und Stimmkonvertierungsmodelle wie OpenVoice v2 (als MIT geführt).',
           '**Sprachen:** siehe `tts --list_models`; zusätzlich Fairseq-Modelle in rund 1.100 Sprachen.',
@@ -781,7 +781,7 @@ snippetBlocks: [
           '**Hardware:** etwa 4–6 GB GPU-Speicher als Richtwert. Auf der CPU läuft es deutlich langsamer.',
           '**Streaming:** Die Coqui-TTS-Dokumentation nennt unter 200 ms Latenz beim Streaming; was Sie erreichen, hängt von der Hardware ab.',
           '**Download und Demo:** Modelldateien auf [Hugging Face](https://huggingface.co/coqui/XTTS-v2), außerdem eine [Demo](https://huggingface.co/spaces/coqui/xtts).',
-          '**Lizenz:** CPML, nicht kommerziell für Modell und Ausgaben. Siehe [CPML nicht-interaktiv akzeptieren](#cpml-noninteractive).',
+          '**Lizenz:** CPML, nicht kommerziell für Modell und Ausgaben. Siehe [CPML nicht-interaktiv akzeptieren](#cpml-noninteractive). Die CPML erlaubt persönliche, Forschungs- und Hobby-Nutzung des Modells **und seiner Audio-Ausgaben**, untersagt aber die kommerzielle Nutzung (jedes kostenpflichtige Produkt, SaaS, werbefinanzierte Inhalte oder Auftragsarbeit) ohne separate kommerzielle Vereinbarung.',
         ],
         codeBlock: `from TTS.api import TTS\n\n# Load XTTS v2 model\ntts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")\n\n# Clone voice from 6-second reference audio and synthesize in any of 17 languages\ntts.tts_to_file(\n    text="Bonjour, je suis votre assistant vocal.",\n    speaker_wav="reference_voice.wav",   # 6+ seconds of the target speaker\n    language="fr",                        # Output in French using the cloned voice\n    file_path="output.wav"\n)`,
         codeLanguage: 'python',
@@ -795,14 +795,14 @@ snippetBlocks: [
         content: '**Bark (von Suno AI) ist ein generatives Text-to-Audio-Modell, das Sprache, Musik, Lachen, Husten, Seufzer und Umgebungsgeräusche aus Textprompts erzeugt.** Es ist kein traditionelles TTS-System — es ist ein generatives Modell, das Textprompts als Audiogenerierungs-Anweisungen interpretiert.',
         items: [
           '**Nicht-sprachliche Klänge:** Tags wie `[laughs]`, `[sighs]`, `[clears throat]` oder `[music]` lenken Bark in diese Richtung.',
-          '**Weniger steuerbar als klassische TTS:** Die Ausgabe variiert und kann vom Text abweichen.',
+          '**Weniger steuerbar als klassische TTS:** Die Ausgabe variiert und kann vom Text abweichen. Die Qualität ist inkonsistent — manche Ausgaben sind ausgezeichnet, andere haben Artefakte oder unverständliche Segmente.',
           '**Geschwindigkeit:** Laut Projekt etwa Echtzeit auf Enterprise-GPUs; ältere GPUs und CPUs sind deutlich langsamer.',
           '**Apple Silicon:** Erwarten Sie keine Echtzeit; testen Sie auf Ihrem Mac.',
           '**Geeignet für:** kreative Audioinhalte, Effekte in Podcasts, interaktive Fiktion.',
           '**GPU-Speicher:** etwa 12 GB für die vollen Modelle, etwa 8 GB mit `SUNO_USE_SMALL_MODELS=True`, weniger mit Offloading.',
           '**Installation:** `pip install git+https://github.com/suno-ai/bark.git` (laut Projekt ist `pip install bark` ein anderes Paket).',
           '**Lizenz:** MIT, kommerzielle Nutzung erlaubt.',
-          '**Einschränkung:** nur Sprecher-Presets; eigenes Voice-Cloning wird nicht unterstützt.',
+          '**Einschränkung:** nur Sprecher-Presets; eigenes Voice-Cloning wird nicht unterstützt. Die mit Bark gebündelten „Voice-Presets" sind näherungsweise — kein echtes Voice-Cloning-System.',
         ],
       },
       styleTtsDeep: {
@@ -810,11 +810,11 @@ snippetBlocks: [
         title: 'StyleTTS 2 — Englische Sprachsynthese',
         content: '**StyleTTS 2 ist ein Sprachsynthesemodell mit Style-Diffusion.** Die Autoren berichten, dass es in Hörtests auf dem LJSpeech-Datensatz menschliche Aufnahmen erreicht oder übertrifft.',
         items: [
-          '**Architektur:** Style-Diffusion mit adversarialem Training gegen große Sprachmodelle für gesprochene Sprache.',
+          '**Architektur:** Style-Diffusion mit adversarialem Training gegen große Sprachmodelle für gesprochene Sprache. Sampling aus einer gelernten Verteilung von Sprechstilen statt deterministischer Zuordnung von Text zu Audio.',
           '**Qualität:** Das Ergebnis stammt aus der Studie der Autoren; testen Sie mit eigenem Text.',
           '**Geeignet für:** englische Erzählstimme und Voiceover.',
           '**Installation:** GitHub-Repository klonen, Abhängigkeiten installieren, Checkpoints laden. Die Inferenz nutzt einen GPL-lizenzierten Phonemizer; siehe README.',
-          '**Sprachen:** vor allem Englisch; andere Sprachen erfordern eigenes Training.',
+          '**Sprachen:** vor allem Englisch; andere Sprachen erfordern eigenes Training. Nicht empfohlen für Nicht-Englisch-Verwendung.',
           '**Voice-Cloning:** Das LibriTTS-Modell unterstützt Zero-Shot-Sprecheranpassung mit einem Referenzclip.',
           '**GPU-Speicher:** etwa 2–4 GB als grober Richtwert.',
           '**Hörproben:** [StyleTTS 2 auf GitHub](https://github.com/yl4579/StyleTTS2)',
@@ -840,7 +840,7 @@ snippetBlocks: [
       licenseBreakdown: {
         id: 'licenses',
         title: 'Lizenzen & kommerzielle Nutzung — Darf ich diese TTS-Engine kommerziell nutzen?',
-        content: 'Die Lizenz entscheidet, was Sie ausliefern dürfen. Freizügige Lizenzen (MIT, Apache 2.0) erlauben die kommerzielle Nutzung. GPL, MPL und Modelle mit Offenlegungsregeln erlauben sie unter Bedingungen. CPML- und CC-BY-NC-Gewichte sind nicht kommerziell. Die Tabelle nennt Lizenz und Antwort je Engine.',
+        content: 'Die Lizenz entscheidet, was Sie ausliefern dürfen. Freizügige Lizenzen (MIT, Apache 2.0) erlauben die kommerzielle Nutzung. GPL, MPL und Modelle mit Offenlegungsregeln erlauben sie unter Bedingungen. CPML- und CC-BY-NC-Gewichte sind nicht kommerziell. Die Tabelle nennt Lizenz und Antwort je Engine. Eingeschränkte Engines (CPML, CC-BY-NC-4.0) sind nicht-kommerziell — ihre Nutzung in einem kostenpflichtigen Produkt, SaaS, werbefinanzierten Inhalten oder Auftragsarbeit erfordert eine separate Vereinbarung.',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-de.webp',
           imageCaption: 'Lizenzübersicht: Bark, Kokoro, Tortoise freizügig; Piper GPL; XTTS v2 und F5-TTS-Gewichte nicht kommerziell.',
 snippetBlocks: [
@@ -931,7 +931,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Qualität:** Kommerzielle Dienste können gleichmäßiger und ausdrucksstärker klingen. Vergleichen Sie mit eigenem Text.',
           '**Latenz:** Lokale Synthese spart den Netzwerk-Umweg; die Zeit hängt von der Hardware ab.',
-          '**Kosten:** Cloud-Dienste rechnen per Abo oder Nutzung ab; lokal zahlen Sie Hardware und Strom.',
+          '**Kosten:** Cloud-Dienste rechnen per Abo oder Nutzung ab; lokal zahlen Sie Hardware und Strom. ElevenLabs berechnet 5–99 €/Monat nach Tarif. Lokales TTS kostet 0 € nach einmaliger Hardware.',
           '**Voice-Cloning:** Cloud und lokale Modelle klonen Stimmen; die Einwilligung ist in beiden Fällen nötig.',
           '**Datenschutz:** Vollständig lokale Synthese hält Text und Audio auf Ihrem Rechner; eine Cloud-API verarbeitet sie auf Anbieterservern.',
           '**Offline:** Lokale Engines laufen nach dem Download ohne Internet; eine Cloud-API braucht eine Verbindung.',
@@ -981,7 +981,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Darf ich XTTS v2 kommerziell nutzen?',
-            a: 'Nein. Die CPML erlaubt nur die nicht-kommerzielle Nutzung von Modell und Ausgaben. Coqui Inc schloss im Januar 2024, und wir haben niemanden gefunden, der kommerzielle Lizenzen verkauft. Keine Rechtsberatung.',
+            a: 'Nein. Die CPML erlaubt nur die nicht-kommerzielle Nutzung von Modell und Ausgaben. Coqui Inc schloss im Januar 2024, und wir haben niemanden gefunden, der kommerzielle Lizenzen verkauft. Keine Rechtsberatung. XTTS v2 wird unter der Coqui Public Model License (CPML) veröffentlicht, die persönliche, Forschungs- und Hobby-Nutzung des Modells und seiner Audio-Ausgaben erlaubt, aber die kommerzielle Nutzung untersagt — jedes kostenpflichtige Produkt, SaaS, werbefinanzierte Inhalte oder Auftragsarbeit.',
           },
           {
             q: 'Wie akzeptiere ich die Coqui-CPML-Lizenz nicht-interaktiv (Docker / CI)?',
@@ -993,7 +993,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro oder Piper: Welche leichte CPU-TTS passt?',
-            a: 'Kokoro hat Apache-2.0-Gewichte und ein kleines 82M-Modell. Piper bietet Stimmen in mehr als 50 Sprachen, hat aber eine GPL-3.0-Engine und Lizenzen je Stimme. Vergleichen Sie die Stimmen Ihrer Sprache.',
+            a: 'Kokoro hat Apache-2.0-Gewichte und ein kleines 82M-Modell. Piper bietet Stimmen in mehr als 50 Sprachen, hat aber eine GPL-3.0-Engine und Lizenzen je Stimme. Vergleichen Sie die Stimmen Ihrer Sprache. Für einen Raspberry Pi oder einen immer-aktiven Assistenten: Piper; für ein Desktop-/Server-Vorlesen, bei dem Qualität wichtiger ist als Millisekunden: Kokoro.',
           },
           {
             q: 'Unterstützt XTTS v2 Litauisch?',
@@ -1086,7 +1086,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         ],
         items: [
           '**Piper-Stimmen für Deutsch:** unter anderem `de_DE-thorsten-medium` (Datensatz CC0, laut Projekt in der Liste zur kommerziellen Nutzung). Prüfen Sie die `MODEL_CARD` Ihrer Kopie.',
-          '**XTTS v2 für Deutsch:** Deutsch wird mit Zero-Shot-Cloning unterstützt, aber nur nicht kommerziell (CPML). Rechnen Sie mit etwa 4–6 GB GPU-Speicher.',
+          '**XTTS v2 für Deutsch:** Deutsch wird mit Zero-Shot-Cloning unterstützt, aber nur nicht kommerziell (CPML). Rechnen Sie mit etwa 4–6 GB GPU-Speicher. Nützlich ist das für private Hörbuch-Projekte und barrierefreie Dokumente.',
           '**Datenschutz bei Stimmen:** Stimmaufnahmen sind personenbezogene Daten; dienen sie der eindeutigen Identifizierung, greift zusätzlich Art. 9 DSGVO. Holen Sie eine Einwilligung ein und lassen Sie den Fall prüfen.',
           '**Offene deutsche Stimmdaten:** Das [Thorsten-Voice-Projekt](https://github.com/thorstenMueller/Thorsten-Voice) stellt Aufnahmen bereit; die Piper-Stimme nennt CC0.',
           '**Österreich und Schweiz:** Die Stimmen sprechen Standarddeutsch; für Dialekte prüfen Sie die Stimmenliste und testen selbst.',
@@ -1137,7 +1137,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**Piper convient au CPU et à l\'embarqué.** Il fonctionne sans GPU et propose des voix dans plus de 50 langues. Le moteur est sous GPL-3.0-or-later (auparavant MIT) et chaque voix a sa licence.',
           '**XTTS v2 clone une voix à partir d\'un court extrait en 17 langues, mais reste non commercial (CPML).** Prévoyez environ 4 à 6 Go de mémoire GPU. En Docker/CI, acceptez la CPML avec `COQUI_TOS_AGREED=1`.',
           '**F5-TTS est une alternative à flow matching pour le clonage zero-shot.** Le code est MIT ; les poids publiés sont CC-BY-NC, donc non commerciaux.',
-          '**Coqui TTS est une boîte à outils avec de nombreux types de modèles (MPL 2.0).** L\'entreprise a fermé en janvier 2024 ; le fork d\'Idiap la poursuit. Chaque modèle garde sa licence.',
+          '**Coqui TTS est une boîte à outils avec de nombreux types de modèles (MPL 2.0).** L\'entreprise a fermé en janvier 2024 ; le fork d\'Idiap la poursuit. Chaque modèle garde sa licence. Il supporte plusieurs backends (Tacotron2, VITS, XTTS), le clonage vocal et 20+ langues sous licence MPL 2.0.',
           '**Bark génère aussi des sons non verbaux** comme des rires, des soupirs et des effets simples. Le résultat varie d\'une exécution à l\'autre. Licence : MIT.',
           '**StyleTTS 2 vise un anglais naturel.** Ses auteurs rapportent une qualité de niveau humain dans leurs tests d\'écoute. Code MIT ; les modèles pré-entraînés demandent de signaler la voix synthétique sauf accord de la personne.',
           '**Usage commercial :** Bark, Kokoro et Tortoise sont permissifs. Piper, StyleTTS 2 et la boîte à outils Coqui posent des conditions. XTTS v2 et les poids F5-TTS sont non commerciaux. Référence factuelle, pas un avis juridique.',
@@ -1236,17 +1236,17 @@ snippetBlocks: [
           '**Matériel :** un CPU suffit, y compris Apple Silicon et Raspberry Pi. Pour des requêtes répétées, utilisez le serveur web intégré.',
           '**Écouter des exemples :** [échantillons Piper](https://rhasspy.github.io/piper-samples/)',
           '**Idéal pour :** assistants domestiques, bornes, voix embarquée et lecture privée.',
-          '**Limite :** pas de clonage à partir d\'un court extrait ; une nouvelle voix s\'entraîne.',
+          '**Limite :** pas de clonage à partir d\'un court extrait ; une nouvelle voix s\'entraîne. La qualité est « bonne » — naturelle mais clairement synthétique par rapport à XTTS v2 ou StyleTTS 2.',
           '**Licence du moteur :** GPL-3.0-or-later (le dépôt archivé [rhasspy/piper](https://github.com/rhasspy/piper) était sous MIT). Si vous distribuez Piper ou un logiciel qui l\'intègre, les obligations GPL s\'appliquent ; vérifiez-les pour votre produit. Développement : [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl).',
-          '**Kokoro comme alternative :** [Kokoro](https://github.com/hexgrad/kokoro) est un modèle ouvert de 82 millions de paramètres sous Apache 2.0, sans grosse carte graphique. Comparez les deux avec vos textes.',
+          '**Kokoro comme alternative :** [Kokoro](https://github.com/hexgrad/kokoro) est un modèle ouvert de 82 millions de paramètres sous Apache 2.0, sans grosse carte graphique. Comparez les deux avec vos textes. Si la qualité de Piper ne répond pas à vos besoins mais que vous ne pouvez pas vous permettre la VRAM GPU, [Kokoro](https://github.com/hexgrad/kokoro) vaut la peine d\'être testé.',
         ],
       },
       coquiDeep: {
         id: 'coqui',
         title: 'Coqui TTS — Boîte à outils open source',
-        content: '**Coqui TTS est une boîte à outils Python de synthèse vocale avec plusieurs architectures, clonage et conversion de voix.** L\'entreprise Coqui a fermé en janvier 2024. Le fork de l\'institut Idiap, publié sous `coqui-tts`, poursuit le développement.',
+        content: '**Coqui TTS est une boîte à outils Python de synthèse vocale avec plusieurs architectures, clonage et conversion de voix.** L\'entreprise Coqui a fermé en janvier 2024. Le fork de l\'institut Idiap, publié sous `coqui-tts`, poursuit le développement. Le toolkit supporte les backends Tacotron2, VITS et XTTS.',
         items: [
-          '**Installation :** installez PyTorch pour votre matériel, puis `pip install coqui-tts` (Python 3.10–3.14). L\'ancien paquet `TTS` n\'est plus mis à jour.',
+          '**Installation :** installez PyTorch pour votre matériel, puis `pip install coqui-tts` (Python 3.10–3.14). L\'ancien paquet `TTS` n\'est plus mis à jour. L\'ancien paquet `TTS` sur PyPI n\'est plus mis à jour ; `coqui-tts` est le paquet du fork activement maintenu (même CLI `tts` et même import `from TTS.api import TTS`). Les modèles se téléchargent automatiquement à la première utilisation.',
           '**Clonage vocal :** `tts --text "Bonjour" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx fr --out_path output.wav` (XTTS v2, non commercial).',
           '**Modèles :** XTTS v2 (CPML), YourTTS (CC BY-NC-ND 4.0), modèles VITS comme VCTK (voix prédéfinies, pas de clonage de votre extrait) et conversion de voix comme OpenVoice v2 (indiqué MIT).',
           '**Langues :** voir `tts --list_models` ; s\'ajoutent des modèles Fairseq dans environ 1 100 langues.',
@@ -1270,7 +1270,7 @@ snippetBlocks: [
           '**Matériel :** environ 4 à 6 Go de mémoire GPU comme repère. Sur CPU, c\'est nettement plus lent.',
           '**Streaming :** la documentation de Coqui TTS annonce moins de 200 ms de latence en streaming ; le résultat dépend de votre matériel.',
           '**Téléchargement et démo :** fichiers sur [Hugging Face](https://huggingface.co/coqui/XTTS-v2) et [démo en ligne](https://huggingface.co/spaces/coqui/xtts).',
-          '**Licence :** CPML, non commerciale pour le modèle et ses sorties. Voir [accepter la CPML sans interaction](#cpml-noninteractive).',
+          '**Licence :** CPML, non commerciale pour le modèle et ses sorties. Voir [accepter la CPML sans interaction](#cpml-noninteractive). La CPML autorise l\'usage personnel, de recherche et de loisir du modèle **et de ses sorties audio**, mais interdit l\'usage commercial (tout produit payant, SaaS, contenu financé par la publicité ou travail client) sans accord commercial séparé.',
         ],
         codeBlock: `from TTS.api import TTS\n\n# Load XTTS v2 model\ntts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")\n\n# Clone voice from 6-second reference audio and synthesize in any of 17 languages\ntts.tts_to_file(\n    text="Bonjour, je suis votre assistant vocal.",\n    speaker_wav="reference_voice.wav",   # 6+ seconds of the target speaker\n    language="fr",                        # Output in French using the cloned voice\n    file_path="output.wav"\n)`,
         codeLanguage: 'python',
@@ -1284,14 +1284,14 @@ snippetBlocks: [
         content: '**Bark (par Suno AI) est un modèle génératif texte-vers-audio qui produit de la parole, de la musique, des rires, des toussotements, des soupirs et des sons ambiants à partir de prompts textuels.** Ce n\'est pas un moteur TTS traditionnel — c\'est un modèle génératif qui interprète les prompts textuels comme des instructions de génération audio.',
         items: [
           '**Sons non verbaux :** des balises comme `[laughs]`, `[sighs]`, `[clears throat]` ou `[music]` orientent Bark vers ces sons.',
-          '**Moins contrôlable qu\'un TTS classique :** le résultat varie et peut s\'écarter du texte.',
+          '**Moins contrôlable qu\'un TTS classique :** le résultat varie et peut s\'écarter du texte. La qualité est inconsistante — certaines sorties sont excellentes, d\'autres ont des artefacts ou des segments incompréhensibles.',
           '**Vitesse :** selon le projet, environ temps réel sur des GPU professionnels ; les GPU anciens et les CPU sont bien plus lents.',
           '**Apple Silicon :** n\'attendez pas le temps réel ; testez sur votre Mac.',
           '**Idéal pour :** audio créatif, effets de podcast, fiction interactive.',
           '**Mémoire GPU :** environ 12 Go pour les modèles complets, environ 8 Go avec `SUNO_USE_SMALL_MODELS=True`, moins avec le déchargement.',
           '**Installation :** `pip install git+https://github.com/suno-ai/bark.git` (le projet signale que `pip install bark` installe un autre paquet).',
           '**Licence :** MIT, usage commercial autorisé.',
-          '**Limite :** uniquement des voix prédéfinies ; pas de clonage personnalisé.',
+          '**Limite :** uniquement des voix prédéfinies ; pas de clonage personnalisé. Les « préréglages de voix » fournis avec Bark sont approximatifs — pas un vrai système de clonage vocal.',
         ],
       },
       styleTtsDeep: {
@@ -1299,11 +1299,11 @@ snippetBlocks: [
         title: 'StyleTTS 2 — Synthèse vocale anglaise',
         content: '**StyleTTS 2 est un modèle de synthèse à diffusion de style.** Ses auteurs rapportent qu\'il atteint ou dépasse des enregistrements humains dans leurs tests d\'écoute sur le jeu LJSpeech.',
         items: [
-          '**Architecture :** diffusion de style et entraînement adversarial avec de grands modèles de parole.',
+          '**Architecture :** diffusion de style et entraînement adversarial avec de grands modèles de parole. Échantillonnage à partir d\'une distribution apprise de styles d\'élocution plutôt que d\'un mappage déterministe du texte vers l\'audio.',
           '**Qualité :** le résultat vient de l\'étude des auteurs ; testez avec vos textes.',
           '**Idéal pour :** narration et voix off en anglais.',
           '**Installation :** clonez le dépôt GitHub, installez les dépendances et téléchargez les checkpoints. L\'inférence utilise un phonémiseur sous GPL ; voir le README.',
-          '**Langues :** surtout l\'anglais ; d\'autres langues demandent un entraînement.',
+          '**Langues :** surtout l\'anglais ; d\'autres langues demandent un entraînement. Non recommandé pour une utilisation non-anglophone.',
           '**Clonage vocal :** le modèle LibriTTS permet une adaptation zero-shot à partir d\'un extrait.',
           '**Mémoire GPU :** environ 2 à 4 Go à titre indicatif.',
           '**Écouter des exemples :** [StyleTTS 2 sur GitHub](https://github.com/yl4579/StyleTTS2)',
@@ -1329,7 +1329,7 @@ snippetBlocks: [
       licenseBreakdown: {
         id: 'licenses',
         title: 'Licences et usage commercial — puis-je utiliser ce moteur TTS commercialement ?',
-        content: 'La licence détermine ce que vous pouvez distribuer. Les licences permissives (MIT, Apache 2.0) autorisent l\'usage commercial. La GPL, la MPL et les modèles à obligation de divulgation l\'autorisent sous conditions. Les poids CPML et CC-BY-NC sont non commerciaux. Le tableau donne la licence et la réponse par moteur.',
+        content: 'La licence détermine ce que vous pouvez distribuer. Les licences permissives (MIT, Apache 2.0) autorisent l\'usage commercial. La GPL, la MPL et les modèles à obligation de divulgation l\'autorisent sous conditions. Les poids CPML et CC-BY-NC sont non commerciaux. Le tableau donne la licence et la réponse par moteur. Les moteurs restreints (CPML, CC-BY-NC-4.0) sont non commerciaux — les utiliser dans un produit payant, un SaaS, du contenu financé par la publicité ou du travail client nécessite un accord séparé.',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-fr.webp',
           imageCaption: 'Licences : Bark, Kokoro, Tortoise permissifs ; Piper GPL ; XTTS v2 et poids F5-TTS non commerciaux.',
 snippetBlocks: [
@@ -1420,7 +1420,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Qualité :** les services commerciaux peuvent sembler plus réguliers et expressifs. Comparez avec vos textes.',
           '**Latence :** la synthèse locale évite l\'aller-retour réseau ; le délai dépend du matériel.',
-          '**Coût :** le cloud facture par abonnement ou à l\'usage ; en local, matériel et électricité.',
+          '**Coût :** le cloud facture par abonnement ou à l\'usage ; en local, matériel et électricité. ElevenLabs facture 5–99 €/mois par palier. Le TTS local coûte 0 € après l\'achat matériel unique.',
           '**Clonage vocal :** cloud et modèles locaux clonent des voix ; le consentement s\'impose dans les deux cas.',
           '**Confidentialité :** une synthèse entièrement locale garde texte et audio sur votre machine ; une API cloud les traite sur les serveurs du fournisseur.',
           '**Hors ligne :** les moteurs locaux fonctionnent sans Internet après téléchargement ; une API cloud exige une connexion.',
@@ -1470,7 +1470,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Puis-je utiliser XTTS v2 commercialement ?',
-            a: 'Non. La CPML n\'autorise que l\'usage non commercial du modèle et de ses sorties. Coqui Inc a fermé en janvier 2024 et nous n\'avons trouvé aucun vendeur de licences commerciales. Pas un avis juridique.',
+            a: 'Non. La CPML n\'autorise que l\'usage non commercial du modèle et de ses sorties. Coqui Inc a fermé en janvier 2024 et nous n\'avons trouvé aucun vendeur de licences commerciales. Pas un avis juridique. XTTS v2 est publié sous la Coqui Public Model License (CPML), qui autorise l\'usage personnel, de recherche et de loisir du modèle et de ses sorties audio mais interdit l\'usage commercial — tout produit payant, SaaS, contenu financé par la publicité ou travail client.',
           },
           {
             q: 'Comment accepter la licence Coqui CPML de manière non interactive (Docker / CI)?',
@@ -1482,7 +1482,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro ou Piper : quel TTS léger sur CPU ?',
-            a: 'Kokoro a des poids Apache 2.0 et un petit modèle de 82M. Piper propose des voix dans plus de 50 langues mais un moteur GPL-3.0 et des licences par voix. Comparez les voix de votre langue.',
+            a: 'Kokoro a des poids Apache 2.0 et un petit modèle de 82M. Piper propose des voix dans plus de 50 langues mais un moteur GPL-3.0 et des licences par voix. Comparez les voix de votre langue. Pour un Raspberry Pi ou un assistant toujours actif, Piper ; pour une lecture à voix haute sur poste de travail/serveur où la qualité importe plus que les millisecondes, Kokoro.',
           },
           {
             q: 'XTTS v2 prend-il en charge le lituanien ?',
@@ -1603,7 +1603,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**CPUや組み込みならPiperです。** GPUなしで動き、50を超える言語の音声があります。エンジンはGPL-3.0-or-later（以前はMIT）で、音声ごとにライセンスが異なります。',
           '**XTTS v2は短い音声から17言語で声をクローンできますが、非商用（CPML）です。** GPUメモリは4〜6 GB程度が目安です。Docker/CIでは`COQUI_TOS_AGREED=1`でCPMLに同意します。',
           '**F5-TTSはフローマッチング方式のゼロショット・クローン用の選択肢です。** コードはMITですが、公開重みはCC-BY-NCのため非商用です。',
-          '**Coqui TTSは多様なモデルを扱うツールキット（MPL 2.0）です。** 会社は2024年1月に閉鎖し、Idiapのフォークが開発を続けています。モデルごとのライセンスは別です。',
+          '**Coqui TTSは多様なモデルを扱うツールキット（MPL 2.0）です。** 会社は2024年1月に閉鎖し、Idiapのフォークが開発を続けています。モデルごとのライセンスは別です。複数のバックエンド（Tacotron2、VITS、XTTS）、ボイスクローニング、20+言語をMPL 2.0ライセンスでサポートしています。',
           '**Barkは笑い声やため息、簡単な効果音など言葉以外の音も生成します。** 出力は実行ごとに変わります。ライセンスはMITです。',
           '**StyleTTS 2は自然な英語音声を狙ったモデルです。** 著者は自らの聴取テストで人間並みの品質を報告しています。コードはMIT。事前学習モデルは、話者の同意がない限り合成音声であることを伝える必要があります。',
           '**商用利用：** Bark、Kokoro、Tortoiseは寛容なライセンス。Piper、StyleTTS 2、Coquiは条件付き。XTTS v2とF5-TTSの重みは非商用です。法的助言ではありません。',
@@ -1702,17 +1702,17 @@ snippetBlocks: [
           '**ハードウェア：** CPUで足ります（Apple Silicon、Raspberry Piを含む）。繰り返し使う場合は内蔵Webサーバーを利用してください。',
           '**サンプル：** [Piperの音声サンプル](https://rhasspy.github.io/piper-samples/)',
           '**向いている用途：** ホームアシスタント、キオスク、組み込み音声、手元での読み上げ。',
-          '**制約：** 短い音声からのクローンはできません。新しい声は学習が必要です。',
+          '**制約：** 短い音声からのクローンはできません。新しい声は学習が必要です。品質は「良い」水準 — 自然に聞こえますが、XTTS v2やStyleTTS 2と比べると明確に合成音声。',
           '**エンジンのライセンス：** GPL-3.0-or-later（アーカイブ済みの[rhasspy/piper](https://github.com/rhasspy/piper)はMITでした）。Piperやそれを組み込んだソフトを配布する場合はGPLの義務が生じるため、製品ごとに確認してください。開発：[OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl)',
-          '**代替のKokoro：** [Kokoro](https://github.com/hexgrad/kokoro)は8200万パラメータの公開重みモデル（Apache 2.0）で、大きなGPUは不要です。自分の文章で聴き比べてください。',
+          '**代替のKokoro：** [Kokoro](https://github.com/hexgrad/kokoro)は8200万パラメータの公開重みモデル（Apache 2.0）で、大きなGPUは不要です。自分の文章で聴き比べてください。Piperのクオリティがニーズを満たしていないが、GPU VRAMを用意できない場合は、[Kokoro](https://github.com/hexgrad/kokoro)を試す価値があります。',
         ],
       },
       coquiDeep: {
         id: 'coqui',
         title: 'Coqui TTS — オープンソースのツールキット',
-        content: '**Coqui TTSは複数のモデル構造、声のクローン、声質変換を備えたPythonツールキットです。** Coqui社は2024年1月に閉鎖しました。Idiap研究所のフォーク（`coqui-tts`）が開発を続けています。',
+        content: '**Coqui TTSは複数のモデル構造、声のクローン、声質変換を備えたPythonツールキットです。** Coqui社は2024年1月に閉鎖しました。Idiap研究所のフォーク（`coqui-tts`）が開発を続けています。このツールキットはTacotron2、VITS、XTTSバックエンドをサポートしています。',
         items: [
-          '**インストール：** 環境に合うPyTorchを入れてから`pip install coqui-tts`（Python 3.10〜3.14）。旧`TTS`パッケージは更新されていません。',
+          '**インストール：** 環境に合うPyTorchを入れてから`pip install coqui-tts`（Python 3.10〜3.14）。旧`TTS`パッケージは更新されていません。PyPIの旧`TTS`パッケージはもう更新されていません。`coqui-tts`が現在アクティブにメンテナンスされているフォークのパッケージです（CLIは同じ`tts`、インポートも同じ`from TTS.api import TTS`）。',
           '**クローン：** `tts --text "こんにちは" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx ja --out_path output.wav`（XTTS v2、非商用。日本語は追加の依存関係`coqui-tts[ja]`が必要）',
           '**モデル：** XTTS v2（CPML）、YourTTS（CC BY-NC-ND 4.0）、VCTKなどのVITS（固定の声で、手持ち音声のクローンは不可）、OpenVoice v2などの声質変換（MITと記載）。',
           '**言語：** `tts --list_models`で確認。約1100言語のFairseqモデルも使えます。',
@@ -1736,7 +1736,7 @@ snippetBlocks: [
           '**ハードウェア：** GPUメモリ4〜6 GB程度が目安。CPUではかなり遅くなります。',
           '**ストリーミング：** Coqui TTSの文書は200ms未満の遅延を挙げています。実際はハードウェア次第です。',
           '**ダウンロードとデモ：** [Hugging Face](https://huggingface.co/coqui/XTTS-v2)にモデル、[デモ](https://huggingface.co/spaces/coqui/xtts)もあります。',
-          '**ライセンス：** CPML。モデルと出力は非商用です。[非対話でのCPML同意](#cpml-noninteractive)を参照。',
+          '**ライセンス：** CPML。モデルと出力は非商用です。[非対話でのCPML同意](#cpml-noninteractive)を参照。CPMLはモデル**およびその音声出力**の個人・研究・趣味利用を許可しますが、別途の商用契約なしでの商用利用（有料製品、SaaS、広告付きコンテンツ、クライアント業務など）を禁止しています。',
         ],
         codeBlock: `from TTS.api import TTS\n\n# Load XTTS v2 model\ntts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")\n\n# Clone voice from 6-second reference audio and synthesize in any of 17 languages\ntts.tts_to_file(\n    text="Bonjour, je suis votre assistant vocal.",\n    speaker_wav="reference_voice.wav",   # 6+ seconds of the target speaker\n    language="fr",                        # Output in French using the cloned voice\n    file_path="output.wav"\n)`,
         codeLanguage: 'python',
@@ -1750,14 +1750,14 @@ snippetBlocks: [
         content: '**Bark（Suno AI製）は、テキストプロンプトから音声、音楽、笑い声、咳、ため息、環境音を生成する生成型テキスト-オーディオモデルです。** 従来のTTSエンジンではなく、テキストプロンプトをオーディオ生成の指示として解釈する生成モデルです。',
         items: [
           '**言葉以外の音：** `[laughs]`、`[sighs]`、`[clears throat]`、`[music]`などのタグで誘導します。',
-          '**制御は難しめ：** 出力は毎回変わり、本文から外れることがあります。',
+          '**制御は難しめ：** 出力は毎回変わり、本文から外れることがあります。品質は一貫していません — 優れた出力もあれば、アーティファクトや不明瞭なセグメントがある出力もあります。',
           '**速度：** プロジェクトによれば業務用GPUでほぼ実時間。古いGPUやCPUはかなり遅いです。',
           '**Apple Silicon：** 実時間は期待せず、手元で試してください。',
           '**向いている用途：** 創作音声、ポッドキャストの効果音、インタラクティブ作品。',
           '**GPUメモリ：** フルモデル約12 GB、`SUNO_USE_SMALL_MODELS=True`で約8 GB、オフロードでさらに削減。',
           '**インストール：** `pip install git+https://github.com/suno-ai/bark.git`（`pip install bark`は別のパッケージだと注意書きがあります）。',
           '**ライセンス：** MIT。商用利用できます。',
-          '**制約：** 話者プリセットのみで、独自の声のクローンには対応しません。',
+          '**制約：** 話者プリセットのみで、独自の声のクローンには対応しません。Barkに付属する「音声プリセット」は概算的なもの — 真のボイスクローニングシステムではありません。',
         ],
       },
       styleTtsDeep: {
@@ -1765,11 +1765,11 @@ snippetBlocks: [
         title: 'StyleTTS 2 — 英語音声合成',
         content: '**StyleTTS 2はスタイル拡散を使う音声合成モデルです。** 著者はLJSpeechでの聴取テストで人間の録音と同等以上だったと報告しています。',
         items: [
-          '**構造：** スタイル拡散と、大規模音声言語モデルを使う敵対的学習。',
+          '**構造：** スタイル拡散と、大規模音声言語モデルを使う敵対的学習。テキストを音声に決定論的にマッピングするのではなく、スピーキングスタイルの学習した分布からサンプリング。',
           '**品質：** 上記は著者自身の研究結果です。自分の文章で確認してください。',
           '**向いている用途：** 英語のナレーション。',
           '**インストール：** GitHubを複製し、依存関係を入れてチェックポイントを取得します。推論はGPLの音素化ライブラリに依存します（README参照）。',
-          '**言語：** 主に英語。他言語は独自の学習が必要です。',
+          '**言語：** 主に英語。他言語は独自の学習が必要です。非英語での使用は推奨しません。',
           '**クローン：** LibriTTSモデルは参照音声によるゼロショット話者適応に対応します。',
           '**GPUメモリ：** 2〜4 GBが大まかな目安。',
           '**サンプル：** [GitHubのStyleTTS 2](https://github.com/yl4579/StyleTTS2)',
@@ -1795,7 +1795,7 @@ snippetBlocks: [
       licenseBreakdown: {
         id: 'licenses',
         title: 'ライセンスと商用利用 — このTTSエンジンを商用利用できるか？',
-        content: '何を配布できるかはライセンスで決まります。寛容なライセンス（MIT、Apache 2.0）は商用利用できます。GPL、MPL、開示条件のあるモデルは条件付きです。CPMLとCC-BY-NCの重みは非商用です。表にエンジンごとのライセンスと可否を示します。',
+        content: '何を配布できるかはライセンスで決まります。寛容なライセンス（MIT、Apache 2.0）は商用利用できます。GPL、MPL、開示条件のあるモデルは条件付きです。CPMLとCC-BY-NCの重みは非商用です。表にエンジンごとのライセンスと可否を示します。制限付きのエンジン（CPML、CC-BY-NC-4.0）は非商用であり、有料製品、SaaS、広告付きコンテンツ、クライアント業務で使うには別途の契約が必要です。',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-ja.webp',
           imageCaption: 'ライセンス一覧：Bark・Kokoro・Tortoiseは寛容、PiperはGPL、XTTS v2とF5-TTS重みは非商用。',
 snippetBlocks: [
@@ -1886,7 +1886,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**品質：** 商用サービスのほうが安定して表情豊かなことがあります。自分の文章で比較してください。',
           '**遅延：** ローカル合成はネットワーク往復がありません。時間はハードウェア次第です。',
-          '**費用：** クラウドは定額や従量課金、ローカルは機器と電気代です。',
+          '**費用：** クラウドは定額や従量課金、ローカルは機器と電気代です。ElevenLabsは月5〜99ドルのティア制。ローカルTTSは一度のハードウェア購入後0ドル。',
           '**クローン：** どちらも声を複製でき、本人の同意はどちらでも必要です。',
           '**プライバシー：** 完全ローカルの合成では文章と音声が手元に残ります。クラウドAPIは事業者のサーバーで処理します。',
           '**オフライン：** ローカルはダウンロード後はネット不要、クラウドAPIは接続が必要です。',
@@ -1936,7 +1936,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'XTTS v2を商用利用できますか？',
-            a: 'できません。CPMLはモデルと出力の非商用利用のみを認めます。Coqui社は2024年1月に閉鎖し、商用ライセンスの販売元は見つかりませんでした。法的助言ではありません。',
+            a: 'できません。CPMLはモデルと出力の非商用利用のみを認めます。Coqui社は2024年1月に閉鎖し、商用ライセンスの販売元は見つかりませんでした。法的助言ではありません。XTTS v2はCoqui Public Model License（CPML）の下で公開されており、CPMLはモデルとその音声出力の個人・研究・趣味利用を許可しますが、商用利用 — 有料製品、SaaS、広告付きコンテンツ、クライアント業務 — を禁止しています。',
           },
           {
             q: 'Coqui CPMLライセンスを非対話的に承諾するには（Docker / CI）？',
@@ -1948,7 +1948,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'KokoroとPiper、軽量なCPU向けはどちら？',
-            a: 'Kokoroは重みがApache 2.0の82Mの小型モデルです。Piperは50を超える言語の音声がありますが、エンジンはGPL-3.0で音声ごとにライセンスがあります。使う言語の音声を比べてください。',
+            a: 'Kokoroは重みがApache 2.0の82Mの小型モデルです。Piperは50を超える言語の音声がありますが、エンジンはGPL-3.0で音声ごとにライセンスがあります。使う言語の音声を比べてください。Raspberry Piや常時稼働のアシスタントにはPiper、ミリ秒よりも品質が重要なデスクトップ/サーバーの読み上げにはKokoroです。',
           },
           {
             q: 'XTTS v2はリトアニア語に対応していますか？',
@@ -2084,7 +2084,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**CPU 和嵌入式场景选 Piper。** 无需 GPU，提供 50 多种语言的语音。引擎为 GPL-3.0-or-later（原为 MIT），每个语音另有许可证。',
           '**XTTS v2 可凭一小段音频以 17 种语言克隆声音，但仅限非商用（CPML）。** 显存大约按 4–6 GB 准备。在 Docker/CI 中用 `COQUI_TOS_AGREED=1` 接受 CPML。',
           '**F5-TTS 是基于流匹配的零样本克隆方案。** 代码为 MIT，公开权重为 CC-BY-NC，即非商用。',
-          '**Coqui TTS 是支持多种模型的工具包（MPL 2.0）。** 公司于 2024 年 1 月关闭，由 Idiap 分支继续开发。各模型许可证单独计算。',
+          '**Coqui TTS 是支持多种模型的工具包（MPL 2.0）。** 公司于 2024 年 1 月关闭，由 Idiap 分支继续开发。各模型许可证单独计算。它支持多个后端（Tacotron2、VITS、XTTS）、声音克隆和20+种语言，采用MPL 2.0许可证。',
           '**Bark 还能生成笑声、叹息和简单音效等非语言声音。** 每次输出会有差异。许可证为 MIT。',
           '**StyleTTS 2 侧重自然的英语语音。** 作者称其在自家听测中达到真人水平。代码为 MIT；预训练模型要求在未获说话人同意时告知听众为合成语音。',
           '**商业使用：** Bark、Kokoro、Tortoise 许可宽松；Piper、StyleTTS 2 和 Coqui 有条件；XTTS v2 与 F5-TTS 权重仅限非商用。不构成法律建议。',
@@ -2183,17 +2183,17 @@ snippetBlocks: [
           '**硬件：** CPU 即可，包括 Apple Silicon 和树莓派。重复请求时建议使用内置 Web 服务器。',
           '**试听：** [Piper 语音样本](https://rhasspy.github.io/piper-samples/)',
           '**适用：** 家庭助手、自助终端、嵌入式语音和私密朗读。',
-          '**限制：** 不能用短音频克隆声音，新声音需要训练。',
+          '**限制：** 不能用短音频克隆声音，新声音需要训练。质量"良好" — 听起来自然，但与XTTS v2或StyleTTS 2相比明显是合成音。',
           '**引擎许可证：** GPL-3.0-or-later（已归档的 [rhasspy/piper](https://github.com/rhasspy/piper) 曾为 MIT）。分发 Piper 或内嵌它的软件时需履行 GPL 义务，请按产品核对。开发仓库：[OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl)。',
-          '**替代方案 Kokoro：** [Kokoro](https://github.com/hexgrad/kokoro) 是 8200 万参数的开放权重模型（Apache 2.0），无需大显卡。请用自己的文本对比。',
+          '**替代方案 Kokoro：** [Kokoro](https://github.com/hexgrad/kokoro) 是 8200 万参数的开放权重模型（Apache 2.0），无需大显卡。请用自己的文本对比。如果Piper的质量不能满足您的需求，但您无法负担GPU VRAM，[Kokoro](https://github.com/hexgrad/kokoro)值得测试。',
         ],
       },
       coquiDeep: {
         id: 'coqui',
         title: 'Coqui TTS — 开源工具包',
-        content: '**Coqui TTS 是支持多种模型架构、声音克隆和声音转换的 Python 语音合成工具包。** Coqui 公司于 2024 年 1 月关闭，Idiap 研究所的分支（`coqui-tts`）继续开发。',
+        content: '**Coqui TTS 是支持多种模型架构、声音克隆和声音转换的 Python 语音合成工具包。** Coqui 公司于 2024 年 1 月关闭，Idiap 研究所的分支（`coqui-tts`）继续开发。该工具包支持Tacotron2、VITS和XTTS后端。',
         items: [
-          '**安装：** 先安装适合硬件的 PyTorch，再执行 `pip install coqui-tts`（Python 3.10–3.14）。旧的 `TTS` 包已停止更新。',
+          '**安装：** 先安装适合硬件的 PyTorch，再执行 `pip install coqui-tts`（Python 3.10–3.14）。旧的 `TTS` 包已停止更新。PyPI上原来的`TTS`包已不再更新；`coqui-tts`是目前活跃维护的分支所发布的包（CLI仍是`tts`，导入方式仍是`from TTS.api import TTS`）。模型在首次使用时自动下载。',
           '**克隆：** `tts --text "你好" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx zh-cn --out_path output.wav`（XTTS v2，非商用；中文需额外依赖 `coqui-tts[zh]`）',
           '**模型：** XTTS v2（CPML）、YourTTS（CC BY-NC-ND 4.0）、VCTK 等 VITS 模型（固定音色，不能克隆你的音频），以及 OpenVoice v2 等声音转换模型（标注为 MIT）。',
           '**语言：** 用 `tts --list_models` 查看；另支持约 1100 种语言的 Fairseq 模型。',
@@ -2217,7 +2217,7 @@ snippetBlocks: [
           '**硬件：** 显存约 4–6 GB 可作参考；用 CPU 明显更慢。',
           '**流式输出：** Coqui TTS 文档称流式推理延迟低于 200 毫秒，实际取决于硬件。',
           '**下载与演示：** 模型文件在 [Hugging Face](https://huggingface.co/coqui/XTTS-v2)，另有[在线演示](https://huggingface.co/spaces/coqui/xtts)。',
-          '**许可证：** CPML，模型及其输出仅限非商用。见[非交互式接受 CPML](#cpml-noninteractive)。',
+          '**许可证：** CPML，模型及其输出仅限非商用。见[非交互式接受 CPML](#cpml-noninteractive)。CPML允许对模型**及其音频输出**进行个人、研究和爱好用途，但未经单独的商业协议禁止商业使用（任何付费产品、SaaS、广告支持内容或客户工作）。',
         ],
         codeBlock: `from TTS.api import TTS\n\n# Load XTTS v2 model\ntts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")\n\n# Clone voice from 6-second reference audio and synthesize in any of 17 languages\ntts.tts_to_file(\n    text="Bonjour, je suis votre assistant vocal.",\n    speaker_wav="reference_voice.wav",   # 6+ seconds of the target speaker\n    language="fr",                        # Output in French using the cloned voice\n    file_path="output.wav"\n)`,
         codeLanguage: 'python',
@@ -2231,14 +2231,14 @@ snippetBlocks: [
         content: '**Bark（由Suno AI开发）是一个生成式文字转音频模型，可从文本提示生成语音、音乐、笑声、咳嗽、叹息和环境声音。** 它不是传统的TTS引擎 — 而是将文本提示解释为音频生成指令的生成模型。',
         items: [
           '**非语言声音：** `[laughs]`、`[sighs]`、`[clears throat]`、`[music]` 等标签可引导 Bark 生成这些声音。',
-          '**可控性较弱：** 每次输出不同，可能偏离文本。',
+          '**可控性较弱：** 每次输出不同，可能偏离文本。质量不一致 — 有些输出出色，有些有噪音或难以理解的片段。',
           '**速度：** 项目称在企业级 GPU 上大致实时；旧显卡和 CPU 慢很多。',
           '**Apple Silicon：** 不要指望实时，请在自己的 Mac 上测试。',
           '**适用：** 创意音频、播客音效、互动小说。',
           '**显存：** 完整模型约 12 GB，设置 `SUNO_USE_SMALL_MODELS=True` 约 8 GB，启用卸载可更低。',
           '**安装：** `pip install git+https://github.com/suno-ai/bark.git`（项目提醒 `pip install bark` 是另一个包）。',
           '**许可证：** MIT，可商用。',
-          '**限制：** 只有预设说话人，不支持自定义声音克隆。',
+          '**限制：** 只有预设说话人，不支持自定义声音克隆。Bark附带的"语音预设"是近似的 — 不是真正的声音克隆系统。',
         ],
       },
       styleTtsDeep: {
@@ -2246,11 +2246,11 @@ snippetBlocks: [
         title: 'StyleTTS 2 — 英语语音合成',
         content: '**StyleTTS 2 是采用风格扩散的语音合成模型。** 作者称其在 LJSpeech 数据集的听测中达到或超过真人录音。',
         items: [
-          '**架构：** 风格扩散，配合大型语音语言模型进行对抗训练。',
+          '**架构：** 风格扩散，配合大型语音语言模型进行对抗训练。从学习到的说话风格分布中采样，而不是将文本确定性地映射到音频。',
           '**质量：** 上述结果来自作者自己的研究，请用自己的文本测试。',
           '**适用：** 英语朗读与配音。',
           '**安装：** 克隆 GitHub 仓库、安装依赖并下载权重。推理依赖 GPL 许可的音素化库，详见 README。',
-          '**语言：** 以英语为主，其他语言需自行训练。',
+          '**语言：** 以英语为主，其他语言需自行训练。不建议用于非英语场景。',
           '**声音克隆：** LibriTTS 模型支持用参考音频做零样本说话人适配。',
           '**显存：** 粗略参考约 2–4 GB。',
           '**试听：** [GitHub 上的 StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
@@ -2276,7 +2276,7 @@ snippetBlocks: [
       licenseBreakdown: {
         id: 'licenses',
         title: '许可证与商业使用 — 我能商用这款TTS引擎吗？',
-        content: '许可证决定你能发布什么。宽松许可证（MIT、Apache 2.0）允许商用；GPL、MPL 以及带告知要求的模型为有条件允许；CPML 和 CC-BY-NC 权重仅限非商用。下表列出各引擎的许可证和结论。',
+        content: '许可证决定你能发布什么。宽松许可证（MIT、Apache 2.0）允许商用；GPL、MPL 以及带告知要求的模型为有条件允许；CPML 和 CC-BY-NC 权重仅限非商用。下表列出各引擎的许可证和结论。受限引擎（CPML、CC-BY-NC-4.0）为非商用 — 将其用于付费产品、SaaS、广告支持内容或客户工作需要单独的协议。',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-zh.webp',
           imageCaption: '许可证一览：Bark、Kokoro、Tortoise 宽松；Piper 为 GPL；XTTS v2 和 F5-TTS 权重非商用。',
 snippetBlocks: [
@@ -2367,7 +2367,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**质量：** 商业服务可能更稳定、更有表现力，请用自己的文本比较。',
           '**延迟：** 本地合成省去网络往返，耗时取决于硬件。',
-          '**成本：** 云服务按订阅或用量收费，本地则是硬件和电费。',
+          '**成本：** 云服务按订阅或用量收费，本地则是硬件和电费。ElevenLabs按套餐收费5〜99美元/月。本地TTS在一次性硬件后成本为0美元。',
           '**声音克隆：** 两者都能克隆声音，都需要本人同意。',
           '**隐私：** 完全本地合成时文本和音频留在本机；云 API 会在服务商服务器上处理。',
           '**离线：** 本地引擎下载后无需联网；云 API 需要连接。',
@@ -2417,7 +2417,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'XTTS v2 可以商用吗？',
-            a: '不可以。CPML 只允许对模型及其输出进行非商业使用。Coqui 公司于 2024 年 1 月关闭，我们未找到出售商业许可证的主体。不构成法律建议。',
+            a: '不可以。CPML 只允许对模型及其输出进行非商业使用。Coqui 公司于 2024 年 1 月关闭，我们未找到出售商业许可证的主体。不构成法律建议。XTTS v2在Coqui Public Model License（CPML）下发布，CPML允许对模型及其音频输出进行个人、研究和爱好用途，但禁止商业使用 — 任何付费产品、SaaS、广告支持内容或客户工作。',
           },
           {
             q: '如何非交互式地接受Coqui CPML许可证（Docker / CI）？',
@@ -2429,7 +2429,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro 和 Piper，轻量 CPU TTS 怎么选？',
-            a: 'Kokoro 权重为 Apache 2.0，是 82M 小模型。Piper 有 50 多种语言语音，但引擎为 GPL-3.0 且语音各有许可。请比较你所用语言的声音。',
+            a: 'Kokoro 权重为 Apache 2.0，是 82M 小模型。Piper 有 50 多种语言语音，但引擎为 GPL-3.0 且语音各有许可。请比较你所用语言的声音。Raspberry Pi或常驻助手用Piper；质量比毫秒更重要的桌面/服务器朗读用Kokoro。',
           },
           {
             q: 'XTTS v2支持立陶宛语吗？',
@@ -2642,7 +2642,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**Piper es la opción para CPU y dispositivos embebidos.** No necesita GPU y tiene voces en más de 50 idiomas. El motor es GPL-3.0-or-later (antes MIT) y cada voz tiene su licencia.',
           '**XTTS v2 clona una voz con un clip corto en 17 idiomas, pero no es comercial (CPML).** Calcula unos 4–6 GB de memoria de GPU. En Docker/CI acepta la CPML con `COQUI_TOS_AGREED=1`.',
           '**F5-TTS es una alternativa de flow matching para clonación zero-shot.** El código es MIT; los pesos publicados son CC-BY-NC, es decir, no comerciales.',
-          '**Coqui TTS es un kit con muchos tipos de modelo (MPL 2.0).** La empresa cerró en enero de 2024; el fork de Idiap lo continúa. Cada modelo conserva su licencia.',
+          '**Coqui TTS es un kit con muchos tipos de modelo (MPL 2.0).** La empresa cerró en enero de 2024; el fork de Idiap lo continúa. Cada modelo conserva su licencia. Admite múltiples backends (Tacotron2, VITS, XTTS), clonación de voz y más de 20 idiomas bajo licencia MPL 2.0.',
           '**Bark también genera sonidos no verbales** como risas, suspiros y efectos sencillos. El resultado varía en cada ejecución. Licencia: MIT.',
           '**StyleTTS 2 busca un inglés natural.** Sus autores informan de calidad a nivel humano en sus pruebas de escucha. Código MIT; los modelos preentrenados piden avisar de la voz sintética salvo consentimiento.',
           '**Uso comercial:** Bark, Kokoro y Tortoise son permisivos. Piper, StyleTTS 2 y Coqui tienen condiciones. XTTS v2 y los pesos de F5-TTS no son comerciales. No es asesoría legal.',
@@ -2751,18 +2751,18 @@ snippetBlocks: [
           '**Hardware:** basta una CPU, también Apple Silicon y Raspberry Pi. Para muchas peticiones usa el servidor web incluido.',
           '**Escuchar muestras:** [muestras de Piper](https://rhasspy.github.io/piper-samples/)',
           '**Ideal para:** asistentes domésticos, quioscos, voz embebida y lectura privada.',
-          '**Limitación:** no clona desde un clip corto; una voz nueva requiere entrenamiento.',
+          '**Limitación:** no clona desde un clip corto; una voz nueva requiere entrenamiento. La calidad es "buena" — suena natural pero claramente sintética en comparación con XTTS v2 o StyleTTS 2.',
           '**Licencia del motor:** GPL-3.0-or-later (el repositorio archivado [rhasspy/piper](https://github.com/rhasspy/piper) era MIT). Si distribuyes Piper o software que lo incluye, se aplican las obligaciones GPL; compruébalas para tu producto. Desarrollo: [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl).',
-          '**Kokoro como alternativa:** [Kokoro](https://github.com/hexgrad/kokoro) es un modelo abierto de 82 millones de parámetros bajo Apache 2.0 que no necesita una GPU grande. Compara ambos con tus textos.',
+          '**Kokoro como alternativa:** [Kokoro](https://github.com/hexgrad/kokoro) es un modelo abierto de 82 millones de parámetros bajo Apache 2.0 que no necesita una GPU grande. Compara ambos con tus textos. Si la calidad de Piper no cubre tus necesidades pero no puedes costear VRAM de GPU, [Kokoro](https://github.com/hexgrad/kokoro) vale la pena probar.',
         ],
       },
       coquiDeep: {
         id: 'coqui',
         title: 'Coqui TTS — Kit de código abierto',
         content:
-          '**Coqui TTS es un kit de Python para síntesis de voz con varias arquitecturas, clonación y conversión de voz.** La empresa Coqui cerró en enero de 2024. El fork del instituto Idiap, publicado como `coqui-tts`, continúa el desarrollo.',
+          '**Coqui TTS es un kit de Python para síntesis de voz con varias arquitecturas, clonación y conversión de voz.** La empresa Coqui cerró en enero de 2024. El fork del instituto Idiap, publicado como `coqui-tts`, continúa el desarrollo. El kit admite backends Tacotron2, VITS y XTTS.',
         items: [
-          '**Instalación:** instala PyTorch para tu hardware y después `pip install coqui-tts` (Python 3.10–3.14). El paquete antiguo `TTS` ya no se actualiza.',
+          '**Instalación:** instala PyTorch para tu hardware y después `pip install coqui-tts` (Python 3.10–3.14). El paquete antiguo `TTS` ya no se actualiza. El paquete original `TTS` en PyPI ya no se actualiza; `coqui-tts` es el paquete del fork con mantenimiento activo (misma CLI `tts` y mismo import `from TTS.api import TTS`). Los modelos se descargan automáticamente en el primer uso.',
           '**Clonación:** `tts --text "Hola" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx es --out_path salida.wav` (XTTS v2, no comercial).',
           '**Modelos:** XTTS v2 (CPML), YourTTS (CC BY-NC-ND 4.0), modelos VITS como VCTK (voces fijas, sin clonar tu clip) y conversión de voz como OpenVoice v2 (listado como MIT).',
           '**Idiomas:** consulta `tts --list_models`; además hay modelos Fairseq en unos 1100 idiomas.',
@@ -2787,7 +2787,7 @@ snippetBlocks: [
           '**Hardware:** unos 4–6 GB de memoria de GPU como referencia. En CPU es bastante más lento.',
           '**Streaming:** la documentación de Coqui TTS indica menos de 200 ms de latencia en streaming; tu resultado depende del hardware.',
           '**Descarga y demo:** archivos en [Hugging Face](https://huggingface.co/coqui/XTTS-v2) y [demo en línea](https://huggingface.co/spaces/coqui/xtts).',
-          '**Licencia:** CPML, no comercial para el modelo y sus salidas. Ver [aceptar la CPML sin interacción](#cpml-noninteractive).',
+          '**Licencia:** CPML, no comercial para el modelo y sus salidas. Ver [aceptar la CPML sin interacción](#cpml-noninteractive). La CPML permite el uso personal, de investigación y de aficionado del modelo **y de sus salidas de audio**, pero prohíbe el uso comercial (cualquier producto de pago, SaaS, contenido con publicidad o trabajo para clientes) sin un acuerdo comercial separado.',
         ],
         codeBlock: `from TTS.api import TTS
 
@@ -2816,14 +2816,14 @@ tts.tts_to_file(
           '**Bark (de Suno AI) es un modelo generativo de texto a audio que produce habla, música, risas, tos, suspiros y sonidos ambientales a partir de prompts de texto.** No es un motor TTS tradicional — es un modelo generativo que interpreta los prompts de texto como instrucciones de generación de audio.',
         items: [
           '**Sonidos no verbales:** etiquetas como `[laughs]`, `[sighs]`, `[clears throat]` o `[music]` orientan a Bark hacia esos sonidos.',
-          '**Menos controlable que un TTS clásico:** el resultado varía y puede desviarse del texto.',
+          '**Menos controlable que un TTS clásico:** el resultado varía y puede desviarse del texto. La calidad es inconsistente — algunas salidas son excelentes, otras tienen artefactos o segmentos incomprensibles.',
           '**Velocidad:** según el proyecto, cerca del tiempo real en GPU empresariales; las GPU antiguas y las CPU son mucho más lentas.',
           '**Apple Silicon:** no esperes tiempo real; pruébalo en tu Mac.',
           '**Ideal para:** audio creativo, efectos en pódcast, ficción interactiva.',
           '**Memoria de GPU:** unos 12 GB para los modelos completos, unos 8 GB con `SUNO_USE_SMALL_MODELS=True`, menos con descarga a CPU.',
           '**Instalación:** `pip install git+https://github.com/suno-ai/bark.git` (el proyecto avisa de que `pip install bark` es otro paquete).',
           '**Licencia:** MIT, se permite el uso comercial.',
-          '**Limitación:** solo voces predefinidas; no admite clonación propia.',
+          '**Limitación:** solo voces predefinidas; no admite clonación propia. Los "preajustes de voz" incluidos con Bark son aproximados — no es un sistema de clonación de voz real.',
         ],
       },
       styleTtsDeep: {
@@ -2832,11 +2832,11 @@ tts.tts_to_file(
         content:
           '**StyleTTS 2 es un modelo de voz con difusión de estilo.** Sus autores informan de que iguala o supera grabaciones humanas en sus pruebas de escucha con el conjunto LJSpeech.',
         items: [
-          '**Arquitectura:** difusión de estilo y entrenamiento adversarial con grandes modelos de habla.',
+          '**Arquitectura:** difusión de estilo y entrenamiento adversarial con grandes modelos de habla. Muestrea desde una distribución aprendida de estilos de habla en lugar de mapear el texto al audio de forma determinista.',
           '**Calidad:** el resultado procede del estudio de los autores; pruébalo con tus textos.',
           '**Ideal para:** narración y locución en inglés.',
           '**Instalación:** clona el repositorio de GitHub, instala los requisitos y descarga los checkpoints. La inferencia usa un fonemizador con licencia GPL; mira el README.',
-          '**Idiomas:** sobre todo inglés; otros requieren entrenamiento propio.',
+          '**Idiomas:** sobre todo inglés; otros requieren entrenamiento propio. Capacidad multilingüe limitada — no recomendado para uso en idiomas distintos al inglés.',
           '**Clonación:** el modelo LibriTTS admite adaptación zero-shot con un clip de referencia.',
           '**Memoria de GPU:** unos 2–4 GB como orientación.',
           '**Escuchar muestras:** [StyleTTS 2 en GitHub](https://github.com/yl4579/StyleTTS2)',
@@ -2864,7 +2864,7 @@ tts.tts_to_file(
         id: 'licenses',
         title: 'Licencias y uso comercial — ¿Puedo usar este motor TTS comercialmente?',
         content:
-          'La licencia decide qué puedes distribuir. Las licencias permisivas (MIT, Apache 2.0) permiten el uso comercial. La GPL, la MPL y los modelos con obligación de aviso lo permiten con condiciones. Los pesos CPML y CC-BY-NC no son comerciales. La tabla indica licencia y respuesta por motor.',
+          'La licencia decide qué puedes distribuir. Las licencias permisivas (MIT, Apache 2.0) permiten el uso comercial. La GPL, la MPL y los modelos con obligación de aviso lo permiten con condiciones. Los pesos CPML y CC-BY-NC no son comerciales. La tabla indica licencia y respuesta por motor. Los motores restringidos (CPML, CC-BY-NC-4.0) son no comerciales — usarlos en un producto de pago, SaaS, contenido con publicidad o trabajo para clientes requiere un acuerdo separado.',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-es.webp',
           imageCaption: 'Licencias: Bark, Kokoro y Tortoise permisivos; Piper GPL; XTTS v2 y los pesos de F5-TTS no comerciales.',
 snippetBlocks: [
@@ -2978,7 +2978,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Calidad:** los servicios comerciales pueden sonar más constantes y expresivos. Compara con tus textos.',
           '**Latencia:** la síntesis local evita el viaje de red; el tiempo depende del hardware.',
-          '**Coste:** la nube cobra por suscripción o uso; en local, hardware y electricidad.',
+          '**Coste:** la nube cobra por suscripción o uso; en local, hardware y electricidad. ElevenLabs cobra $5–99/mes por nivel. El TTS local cuesta $0 después del hardware inicial. A escala (millones de caracteres/mes), lo local es significativamente más barato.',
           '**Clonación:** nube y modelos locales clonan voces; el consentimiento es necesario en ambos casos.',
           '**Privacidad:** la síntesis totalmente local mantiene texto y audio en tu equipo; una API en la nube los procesa en servidores del proveedor.',
           '**Sin conexión:** los motores locales funcionan sin internet tras la descarga; una API en la nube necesita conexión.',
@@ -3009,7 +3009,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**¿Muchos idiomas?** → Piper (voces en 50+ idiomas), XTTS v2 (17, clonación entre idiomas).',
           '**¿Producto comercial?** → Bark, Kokoro, Tortoise; Piper tras revisar la GPL y la voz.',
           '**¿Voz clonada en un producto?** → Tortoise, o StyleTTS 2 con su condición de aviso o consentimiento.',
-          '**¿Describir la voz con texto?** → [Parler-TTS](https://github.com/huggingface/parler-tts) (Apache 2.0).',
+          '**¿Describir la voz con texto?** → [Parler-TTS](https://github.com/huggingface/parler-tts) (Apache 2.0). Describe la voz que quieres ("un hombre mayor tranquilo hablando despacio") y genera habla con esas características. Sin audio de referencia necesario.',
           '**¿Asistente de voz?** → Piper para la salida; ver [crear un asistente de voz local](/es/power-local-llm/build-local-voice-assistant-2026).',
         ],
       },
@@ -3027,7 +3027,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: '¿Sigue mantenido Coqui TTS tras el cierre de la empresa?',
-            a: 'Sí, en el fork de Idiap [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS), publicado como `coqui-tts`. El repositorio original está inactivo.',
+            a: 'Sí, en el fork de Idiap [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS), publicado como `coqui-tts`. El repositorio original está inactivo. El desarrollo continúa en el fork [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS) (Idiap Research Institute), publicado en PyPI como el paquete `coqui-tts` (instálalo con `pip install coqui-tts`; el paquete `TTS` original ya no se actualiza).',
           },
           {
             q: '¿Qué motor TTS local cubre más idiomas?',
@@ -3035,7 +3035,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: '¿Puede Bark producir música?',
-            a: 'Con etiquetas como `[music]`, Bark genera fragmentos cortos de música o canto. No es un generador de música y los resultados varían.',
+            a: 'Con etiquetas como `[music]`, Bark genera fragmentos cortos de música o canto. No es un generador de música y los resultados varían. No es un generador de música dedicado — las salidas son cortas, inconsistentes y a menudo con artefactos. Es mejor usarlo para añadir sonidos emocionales no hablados (risas, tos, suspiros) a la salida de voz.',
           },
           {
             q: '¿Cuál es el mejor TTS local gratuito para clonar voces?',
@@ -3051,7 +3051,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: '¿Puedo usar XTTS v2 comercialmente?',
-            a: 'No. La CPML solo permite el uso no comercial del modelo y sus salidas. Coqui Inc cerró en enero de 2024 y no encontramos quien venda licencias comerciales. No es asesoría legal.',
+            a: 'No. La CPML solo permite el uso no comercial del modelo y sus salidas. Coqui Inc cerró en enero de 2024 y no encontramos quien venda licencias comerciales. No es asesoría legal. XTTS v2 se publica bajo la Coqui Public Model License (CPML), que permite el uso personal, de investigación y de aficionado del modelo y de sus salidas de audio pero prohíbe el uso comercial — cualquier producto de pago, SaaS, contenido con publicidad o trabajo para clientes.',
           },
           {
             q: '¿Cómo acepto la licencia CPML de Coqui de forma no interactiva (Docker / CI)?',
@@ -3063,7 +3063,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro o Piper: ¿qué TTS ligero en CPU elijo?',
-            a: 'Kokoro tiene pesos Apache 2.0 y un modelo pequeño de 82M. Piper tiene voces en más de 50 idiomas, pero motor GPL-3.0 y licencia por voz. Compara las voces de tu idioma.',
+            a: 'Kokoro tiene pesos Apache 2.0 y un modelo pequeño de 82M. Piper tiene voces en más de 50 idiomas, pero motor GPL-3.0 y licencia por voz. Compara las voces de tu idioma. Para una Raspberry Pi o un asistente siempre activo, Piper; para una lectura en voz alta en escritorio/servidor donde la calidad importa más que los milisegundos, Kokoro.',
           },
           {
             q: '¿XTTS v2 admite el lituano?',
@@ -3222,7 +3222,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**CPU와 임베디드에는 Piper입니다.** GPU 없이 동작하며 50개가 넘는 언어의 음성이 있습니다. 엔진은 GPL-3.0-or-later(이전 MIT)이고 음성마다 라이선스가 다릅니다.',
           '**XTTS v2는 짧은 클립으로 17개 언어에서 음성을 복제하지만 비상업용(CPML)입니다.** GPU 메모리는 약 4~6 GB를 예상하십시오. Docker/CI에서는 `COQUI_TOS_AGREED=1`로 CPML에 동의합니다.',
           '**F5-TTS는 flow matching 방식의 제로샷 복제 대안입니다.** 코드는 MIT, 공개 가중치는 CC-BY-NC로 비상업용입니다.',
-          '**Coqui TTS는 다양한 모델을 다루는 툴킷(MPL 2.0)입니다.** 회사는 2024년 1월에 문을 닫았고 Idiap 포크가 이어갑니다. 모델별 라이선스는 따로입니다.',
+          '**Coqui TTS는 다양한 모델을 다루는 툴킷(MPL 2.0)입니다.** 회사는 2024년 1월에 문을 닫았고 Idiap 포크가 이어갑니다. 모델별 라이선스는 따로입니다. MPL 2.0 라이선스 하에 다양한 백엔드(Tacotron2, VITS, XTTS), 음성 복제, 20개 이상의 언어를 지원합니다.',
           '**Bark는 웃음, 한숨, 간단한 효과음 같은 비언어 소리도 만듭니다.** 실행마다 결과가 달라집니다. 라이선스는 MIT입니다.',
           '**StyleTTS 2는 자연스러운 영어를 목표로 합니다.** 저자들은 자체 청취 시험에서 사람 수준의 품질을 보고했습니다. 코드는 MIT이며, 사전 학습 모델은 화자 동의가 없으면 합성 음성임을 알려야 합니다.',
           '**상업적 사용:** Bark, Kokoro, Tortoise는 허용적입니다. Piper, StyleTTS 2, Coqui는 조건부, XTTS v2와 F5-TTS 가중치는 비상업용입니다. 법률 자문이 아닙니다.',
@@ -3335,9 +3335,9 @@ snippetBlocks: [
       coquiDeep: {
         id: 'coqui',
         title: 'Coqui TTS — 오픈소스 툴킷',
-        content: '**Coqui TTS는 여러 모델 구조, 음성 복제, 음성 변환을 지원하는 Python 음성 합성 툴킷입니다.** Coqui 회사는 2024년 1월에 문을 닫았고 Idiap 연구소의 포크(`coqui-tts`)가 개발을 이어갑니다.',
+        content: '**Coqui TTS는 여러 모델 구조, 음성 복제, 음성 변환을 지원하는 Python 음성 합성 툴킷입니다.** Coqui 회사는 2024년 1월에 문을 닫았고 Idiap 연구소의 포크(`coqui-tts`)가 개발을 이어갑니다. 툴킷은 Tacotron2, VITS, XTTS 백엔드를 지원합니다.',
         items: [
-          '**설치:** 하드웨어에 맞는 PyTorch를 설치한 뒤 `pip install coqui-tts`(Python 3.10~3.14). 기존 `TTS` 패키지는 더 이상 갱신되지 않습니다.',
+          '**설치:** 하드웨어에 맞는 PyTorch를 설치한 뒤 `pip install coqui-tts`(Python 3.10~3.14). 기존 `TTS` 패키지는 더 이상 갱신되지 않습니다. PyPI의 기존 `TTS` 패키지는 더 이상 업데이트되지 않습니다. `coqui-tts`가 현재 활발히 관리되는 포크의 패키지입니다(동일한 `tts` CLI, 동일한 `from TTS.api import TTS` 임포트).',
           '**복제:** `tts --text "안녕하세요" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx ko --out_path output.wav`(XTTS v2, 비상업용. 한국어는 추가 의존성 `coqui-tts[ko]` 필요)',
           '**모델:** XTTS v2(CPML), YourTTS(CC BY-NC-ND 4.0), VCTK 같은 VITS 모델(고정 음성, 내 클립 복제 불가), OpenVoice v2 같은 음성 변환(MIT 표기).',
           '**언어:** `tts --list_models`로 확인하며 약 1,100개 언어의 Fairseq 모델도 지원합니다.',
@@ -3361,7 +3361,7 @@ snippetBlocks: [
           '**하드웨어:** GPU 메모리 약 4~6 GB가 기준입니다. CPU에서는 훨씬 느립니다.',
           '**스트리밍:** Coqui TTS 문서는 200ms 미만의 지연을 제시하며 실제 결과는 하드웨어에 따릅니다.',
           '**다운로드와 데모:** [Hugging Face](https://huggingface.co/coqui/XTTS-v2)의 모델 파일과 [데모](https://huggingface.co/spaces/coqui/xtts)가 있습니다.',
-          '**라이선스:** CPML로 모델과 출력물은 비상업용입니다. [CPML 비대화형 동의](#cpml-noninteractive)를 참고하십시오.',
+          '**라이선스:** CPML로 모델과 출력물은 비상업용입니다. [CPML 비대화형 동의](#cpml-noninteractive)를 참고하십시오. CPML은 모델 **및 그 오디오 출력**의 개인, 연구, 취미 용도를 허용하지만, 별도의 상업용 계약 없이는 상업적 사용(유료 제품, SaaS, 광고 지원 콘텐츠, 클라이언트 작업)을 금지합니다.',
         ],
         codeBlock: 'from TTS.api import TTS\n\ntts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")\ntts.tts_to_file(\n    text="안녕하세요, 저는 당신의 음성 어시스턴트입니다.",\n    speaker_wav="reference_voice.wav",\n    language="ko",\n    file_path="output.wav"\n)',
         codeLanguage: 'python',
@@ -3420,7 +3420,7 @@ snippetBlocks: [
       licenseBreakdown: {
         id: 'licenses',
         title: '라이선스 및 상업적 사용 — 이 TTS 엔진을 상업적으로 사용할 수 있습니까?',
-        content: '무엇을 배포할 수 있는지는 라이선스가 정합니다. 허용적 라이선스(MIT, Apache 2.0)는 상업적 사용이 가능합니다. GPL, MPL, 고지 의무가 있는 모델은 조건부입니다. CPML과 CC-BY-NC 가중치는 비상업용입니다. 표에 엔진별 라이선스와 가능 여부가 있습니다.',
+        content: '무엇을 배포할 수 있는지는 라이선스가 정합니다. 허용적 라이선스(MIT, Apache 2.0)는 상업적 사용이 가능합니다. GPL, MPL, 고지 의무가 있는 모델은 조건부입니다. CPML과 CC-BY-NC 가중치는 비상업용입니다. 표에 엔진별 라이선스와 가능 여부가 있습니다. 제한된 엔진(CPML, CC-BY-NC-4.0)은 비상업용입니다 — 유료 제품, SaaS, 광고 지원 콘텐츠 또는 클라이언트 작업에 사용하려면 별도 계약이 필요합니다.',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-ko.webp',
           imageCaption: '라이선스 요약: Bark·Kokoro·Tortoise는 허용적, Piper는 GPL, XTTS v2와 F5-TTS 가중치는 비상업용.',
 snippetBlocks: [
@@ -3523,7 +3523,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**품질:** 상용 서비스가 더 안정적이고 표현력이 좋을 수 있습니다. 직접 문장으로 비교하십시오.',
           '**지연 시간:** 로컬 합성은 네트워크 왕복이 없으며 시간은 하드웨어에 따릅니다.',
-          '**비용:** 클라우드는 구독이나 사용량 과금, 로컬은 장비와 전기 비용입니다.',
+          '**비용:** 클라우드는 구독이나 사용량 과금, 로컬은 장비와 전기 비용입니다. ElevenLabs는 월 $5~99 요금을 청구합니다. 로컬 TTS는 초기 하드웨어 이후 $0입니다.',
           '**음성 복제:** 양쪽 모두 가능하며 어느 쪽이든 본인 동의가 필요합니다.',
           '**개인정보:** 완전한 로컬 합성은 텍스트와 오디오를 기기에 남깁니다. 클라우드 API는 제공업체 서버에서 처리합니다.',
           '**오프라인:** 로컬 엔진은 다운로드 후 인터넷이 필요 없고 클라우드 API는 연결이 필요합니다.',
@@ -3595,7 +3595,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'XTTS v2를 상업적으로 사용할 수 있습니까?',
-            a: '불가능합니다. CPML은 모델과 출력물의 비상업적 사용만 허용합니다. Coqui Inc는 2024년 1월에 문을 닫았고 상업용 라이선스 판매처는 찾지 못했습니다. 법률 자문이 아닙니다.',
+            a: '불가능합니다. CPML은 모델과 출력물의 비상업적 사용만 허용합니다. Coqui Inc는 2024년 1월에 문을 닫았고 상업용 라이선스 판매처는 찾지 못했습니다. 법률 자문이 아닙니다. XTTS v2는 Coqui Public Model License(CPML)로 배포되며, 이는 모델과 그 오디오 출력의 개인, 연구, 취미 용도는 허용하지만 상업적 사용 — 유료 제품, SaaS, 광고 지원 콘텐츠 또는 클라이언트 작업 — 은 금지합니다.',
           },
           {
             q: 'Docker / CI에서 Coqui CPML 라이선스를 비대화형으로 수락하는 방법은?',
@@ -3607,7 +3607,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro와 Piper 중 가벼운 CPU TTS는 무엇이 좋습니까?',
-            a: 'Kokoro는 Apache 2.0 가중치의 82M 소형 모델입니다. Piper는 50개가 넘는 언어 음성이 있지만 GPL-3.0 엔진과 음성별 라이선스를 가집니다. 사용할 언어의 음성을 비교하십시오.',
+            a: 'Kokoro는 Apache 2.0 가중치의 82M 소형 모델입니다. Piper는 50개가 넘는 언어 음성이 있지만 GPL-3.0 엔진과 음성별 라이선스를 가집니다. 사용할 언어의 음성을 비교하십시오. Raspberry Pi 또는 항상 켜진 어시스턴트에는 Piper, 밀리초보다 품질이 더 중요한 데스크톱/서버 낭독에는 Kokoro를 사용하십시오.',
           },
           {
             q: 'XTTS v2는 리투아니아어를 지원합니까?',
@@ -3811,7 +3811,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**O Piper é a escolha para CPU e dispositivos embarcados.** Não precisa de GPU e tem vozes em mais de 50 idiomas. O motor é GPL-3.0-or-later (antes MIT) e cada voz tem sua licença.',
           '**O XTTS v2 clona uma voz com um clipe curto em 17 idiomas, mas não é comercial (CPML).** Considere cerca de 4–6 GB de memória de GPU. No Docker/CI, aceite a CPML com `COQUI_TOS_AGREED=1`.',
           '**O F5-TTS é uma alternativa com flow matching para clonagem zero-shot.** O código é MIT; os pesos publicados são CC-BY-NC, ou seja, não comerciais.',
-          '**O Coqui TTS é um kit com muitos tipos de modelo (MPL 2.0).** A empresa fechou em janeiro de 2024; o fork da Idiap dá continuidade. Cada modelo mantém sua licença.',
+          '**O Coqui TTS é um kit com muitos tipos de modelo (MPL 2.0).** A empresa fechou em janeiro de 2024; o fork da Idiap dá continuidade. Cada modelo mantém sua licença. Suporta múltiplos backends (Tacotron2, VITS, XTTS), clonagem de voz e mais de 20 idiomas sob licença MPL 2.0.',
           '**O Bark também gera sons não verbais** como risadas, suspiros e efeitos simples. O resultado varia a cada execução. Licença: MIT.',
           '**O StyleTTS 2 busca um inglês natural.** Os autores relatam qualidade de nível humano nos próprios testes de audição. Código MIT; os modelos pré-treinados pedem aviso de voz sintética, salvo consentimento.',
           '**Uso comercial:** Bark, Kokoro e Tortoise são permissivos. Piper, StyleTTS 2 e Coqui têm condições. XTTS v2 e os pesos do F5-TTS não são comerciais. Não é aconselhamento jurídico.',
@@ -3920,7 +3920,7 @@ snippetBlocks: [
           '**Hardware:** uma CPU basta, inclusive Apple Silicon e Raspberry Pi. Para muitas requisições, use o servidor web incluído.',
           '**Ouvir amostras:** [amostras do Piper](https://rhasspy.github.io/piper-samples/)',
           '**Ideal para:** assistentes residenciais, totens, voz embarcada e leitura privada.',
-          '**Limitação:** não clona a partir de um clipe curto; uma voz nova exige treinamento.',
+          '**Limitação:** não clona a partir de um clipe curto; uma voz nova exige treinamento. A qualidade é "boa" — soa natural mas claramente sintética em comparação com XTTS v2 ou StyleTTS 2.',
           '**Licença do motor:** GPL-3.0-or-later (o repositório arquivado [rhasspy/piper](https://github.com/rhasspy/piper) era MIT). Se você distribuir o Piper ou software que o inclua, valem as obrigações da GPL; verifique-as para o seu produto. Desenvolvimento: [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl).',
           '**Kokoro como alternativa:** o [Kokoro](https://github.com/hexgrad/kokoro) é um modelo aberto de 82 milhões de parâmetros sob Apache 2.0 que dispensa GPU grande. Compare os dois com seus textos.',
         ],
@@ -3931,7 +3931,7 @@ snippetBlocks: [
         content:
           '**O Coqui TTS é um kit Python de síntese de voz com várias arquiteturas, clonagem e conversão de voz.** A empresa Coqui fechou em janeiro de 2024. O fork do instituto Idiap, publicado como `coqui-tts`, continua o desenvolvimento.',
         items: [
-          '**Instalação:** instale o PyTorch para o seu hardware e depois `pip install coqui-tts` (Python 3.10–3.14). O pacote antigo `TTS` não é mais atualizado.',
+          '**Instalação:** instale o PyTorch para o seu hardware e depois `pip install coqui-tts` (Python 3.10–3.14). O pacote antigo `TTS` não é mais atualizado. O pacote original `TTS` no PyPI não recebe mais atualizações; `coqui-tts` é o pacote do fork com manutenção ativa (mesma CLI `tts` e mesmo import `from TTS.api import TTS`). Os modelos são baixados automaticamente no primeiro uso.',
           '**Clonagem:** `tts --text "Olá" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx pt --out_path saida.wav` (XTTS v2, não comercial).',
           '**Modelos:** XTTS v2 (CPML), YourTTS (CC BY-NC-ND 4.0), modelos VITS como VCTK (vozes fixas, sem clonar seu clipe) e conversão de voz como OpenVoice v2 (listado como MIT).',
           '**Idiomas:** veja `tts --list_models`; há ainda modelos Fairseq em cerca de 1.100 idiomas.',
@@ -3956,7 +3956,7 @@ snippetBlocks: [
           '**Hardware:** cerca de 4–6 GB de memória de GPU como referência. Na CPU é bem mais lento.',
           '**Streaming:** a documentação do Coqui TTS informa latência abaixo de 200 ms em streaming; o seu resultado depende do hardware.',
           '**Download e demo:** arquivos no [Hugging Face](https://huggingface.co/coqui/XTTS-v2) e [demo online](https://huggingface.co/spaces/coqui/xtts).',
-          '**Licença:** CPML, não comercial para o modelo e suas saídas. Veja [aceitar a CPML sem interação](#cpml-noninteractive).',
+          '**Licença:** CPML, não comercial para o modelo e suas saídas. Veja [aceitar a CPML sem interação](#cpml-noninteractive). A CPML permite uso pessoal, de pesquisa e de hobby do modelo **e de suas saídas de áudio**, mas proíbe uso comercial (qualquer produto pago, SaaS, conteúdo monetizado por anúncios ou trabalho para clientes) sem um acordo comercial separado.',
         ],
         codeBlock: `from TTS.api import TTS
 
@@ -3985,7 +3985,7 @@ tts.tts_to_file(
           '**Bark (da Suno AI) é um modelo generativo de texto para áudio que produz fala, música, risadas, tosse, suspiros e sons ambientes a partir de prompts de texto.** Não é um motor TTS tradicional — é um modelo generativo que interpreta os prompts de texto como instruções de geração de áudio.',
         items: [
           '**Sons não verbais:** marcações como `[laughs]`, `[sighs]`, `[clears throat]` ou `[music]` direcionam o Bark para esses sons.',
-          '**Menos controlável que um TTS clássico:** o resultado varia e pode se afastar do texto.',
+          '**Menos controlável que um TTS clássico:** o resultado varia e pode se afastar do texto. A qualidade é inconsistente.',
           '**Velocidade:** segundo o projeto, perto do tempo real em GPUs corporativas; GPUs antigas e CPUs são bem mais lentas.',
           '**Apple Silicon:** não espere tempo real; teste no seu Mac.',
           '**Ideal para:** áudio criativo, efeitos em podcast, ficção interativa.',
@@ -4005,7 +4005,7 @@ tts.tts_to_file(
           '**Qualidade:** o resultado vem do estudo dos autores; teste com seus textos.',
           '**Ideal para:** narração e locução em inglês.',
           '**Instalação:** clone o repositório do GitHub, instale os requisitos e baixe os checkpoints. A inferência usa um fonemizador sob GPL; veja o README.',
-          '**Idiomas:** principalmente inglês; outros exigem treinamento próprio.',
+          '**Idiomas:** principalmente inglês; outros exigem treinamento próprio. Não recomendado para uso em outros idiomas.',
           '**Clonagem:** o modelo LibriTTS permite adaptação zero-shot com um clipe de referência.',
           '**Memória de GPU:** cerca de 2–4 GB como estimativa.',
           '**Ouvir amostras:** [StyleTTS 2 no GitHub](https://github.com/yl4579/StyleTTS2)',
@@ -4033,7 +4033,7 @@ tts.tts_to_file(
         id: 'licenses',
         title: 'Licenças e uso comercial — Posso usar este motor TTS comercialmente?',
         content:
-          'A licença define o que você pode distribuir. Licenças permissivas (MIT, Apache 2.0) permitem uso comercial. GPL, MPL e modelos com obrigação de aviso permitem com condições. Pesos CPML e CC-BY-NC não são comerciais. A tabela traz licença e resposta por motor.',
+          'A licença define o que você pode distribuir. Licenças permissivas (MIT, Apache 2.0) permitem uso comercial. GPL, MPL e modelos com obrigação de aviso permitem com condições. Pesos CPML e CC-BY-NC não são comerciais. A tabela traz licença e resposta por motor. Motores restritos (CPML, CC-BY-NC-4.0) são não comerciais — usá-los em um produto pago, SaaS, conteúdo monetizado por anúncios ou trabalho para clientes requer um acordo separado.',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-pt.webp',
           imageCaption: 'Licenças: Bark, Kokoro e Tortoise permissivos; Piper GPL; XTTS v2 e pesos do F5-TTS não comerciais.',
 snippetBlocks: [
@@ -4147,7 +4147,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**Qualidade:** serviços comerciais podem soar mais consistentes e expressivos. Compare com seus textos.',
           '**Latência:** a síntese local evita a ida à rede; o tempo depende do hardware.',
-          '**Custo:** a nuvem cobra por assinatura ou uso; no local, hardware e energia.',
+          '**Custo:** a nuvem cobra por assinatura ou uso; no local, hardware e energia. ElevenLabs cobra US$ 5–99/mês por nível. O TTS local custa US$ 0 após o hardware inicial.',
           '**Clonagem:** nuvem e modelos locais clonam vozes; o consentimento é necessário nos dois casos.',
           '**Privacidade:** a síntese totalmente local mantém texto e áudio no seu computador; uma API em nuvem os processa nos servidores do provedor.',
           '**Offline:** motores locais funcionam sem internet após o download; uma API em nuvem precisa de conexão.',
@@ -4196,7 +4196,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'O Coqui TTS ainda é mantido após o fim da empresa?',
-            a: 'Sim, no fork da Idiap [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS), publicado como `coqui-tts`. O repositório original está inativo.',
+            a: 'Sim, no fork da Idiap [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS), publicado como `coqui-tts`. O repositório original está inativo. O desenvolvimento continua no fork [`idiap/coqui-ai-TTS`](https://github.com/idiap/coqui-ai-TTS) (Idiap Research Institute), publicado no PyPI como o pacote `coqui-tts` (instale com `pip install coqui-tts`; o pacote `TTS` original já não é atualizado).',
           },
           {
             q: 'Qual motor TTS local cobre mais idiomas?',
@@ -4220,7 +4220,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Posso usar o XTTS v2 comercialmente?',
-            a: 'Não. A CPML permite apenas uso não comercial do modelo e das saídas. A Coqui Inc fechou em janeiro de 2024 e não encontramos quem venda licenças comerciais. Não é aconselhamento jurídico.',
+            a: 'Não. A CPML permite apenas uso não comercial do modelo e das saídas. A Coqui Inc fechou em janeiro de 2024 e não encontramos quem venda licenças comerciais. Não é aconselhamento jurídico. O XTTS v2 é lançado sob a Coqui Public Model License (CPML), que permite uso pessoal, de pesquisa e de hobby do modelo e de suas saídas de áudio, mas proíbe uso comercial — qualquer produto pago, SaaS, conteúdo monetizado por anúncios ou trabalho para clientes.',
           },
           {
             q: 'Como aceito a licença CPML da Coqui de forma não interativa (Docker / CI)?',
@@ -4232,7 +4232,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro ou Piper: qual TTS leve em CPU escolher?',
-            a: 'O Kokoro tem pesos Apache 2.0 e um modelo pequeno de 82M. O Piper tem vozes em mais de 50 idiomas, mas motor GPL-3.0 e licença por voz. Compare as vozes do seu idioma.',
+            a: 'O Kokoro tem pesos Apache 2.0 e um modelo pequeno de 82M. O Piper tem vozes em mais de 50 idiomas, mas motor GPL-3.0 e licença por voz. Compare as vozes do seu idioma. Para uma Raspberry Pi ou assistente sempre ativo, Piper; para leitura em voz alta em desktop/servidor onde a qualidade importa mais que milissegundos, Kokoro.',
           },
           {
             q: 'O XTTS v2 suporta lituano?',
@@ -4427,7 +4427,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           '**‏Piper هو الخيار للمعالج المركزي والأجهزة المدمجة.** يعمل دون GPU ويوفر أصواتًا بأكثر من 50 لغة. المحرك بترخيص GPL-3.0-or-later (كان MIT) ولكل صوت ترخيصه.',
           '**‏XTTS v2 يستنسخ صوتًا من مقطع قصير بـ 17 لغة، لكنه غير تجاري (CPML).** خطط لنحو 4–6 GB من ذاكرة GPU. وافق على CPML في Docker/CI عبر `COQUI_TOS_AGREED=1`.',
           '**‏F5-TTS بديل يعتمد flow matching للاستنساخ دون تدريب.** الكود MIT، والأوزان المنشورة CC-BY-NC أي غير تجارية.',
-          '**‏Coqui TTS مجموعة أدوات بأنواع نماذج كثيرة (MPL 2.0).** أغلقت الشركة في يناير 2024 ويواصلها تفرع Idiap. ولكل نموذج ترخيصه.',
+          '**‏Coqui TTS مجموعة أدوات بأنواع نماذج كثيرة (MPL 2.0).** أغلقت الشركة في يناير 2024 ويواصلها تفرع Idiap. ولكل نموذج ترخيصه. يدعم backends متعددة (Tacotron2، VITS، XTTS) واستنساخ الصوت وأكثر من 20 لغة تحت ترخيص MPL 2.0.',
           '**‏Bark يولّد أيضًا أصواتًا غير لفظية** مثل الضحك والتنهد ومؤثرات بسيطة. تختلف النتيجة من تشغيل لآخر. الترخيص: MIT.',
           '**‏StyleTTS 2 يستهدف إنجليزية طبيعية.** يذكر مؤلفوه جودة بمستوى بشري في اختبارات استماعهم. الكود MIT، وتشترط النماذج المدربة مسبقًا الإفصاح عن اصطناعية الصوت ما لم يوافق المتحدث.',
           '**الاستخدام التجاري:** ‏Bark وKokoro وTortoise متساهلة. ‏Piper وStyleTTS 2 وCoqui بشروط. ‏XTTS v2 وأوزان F5-TTS غير تجارية. ليست استشارة قانونية.',
@@ -4536,7 +4536,7 @@ snippetBlocks: [
           '**العتاد:** يكفي CPU، بما في ذلك Apple Silicon وRaspberry Pi. للطلبات المتكررة استخدم خادم الويب المدمج.',
           '**استمع إلى عينات:** [عينات Piper](https://rhasspy.github.io/piper-samples/)',
           '**مناسب لـ:** المساعدات المنزلية والأكشاك والصوت المدمج والقراءة الخاصة.',
-          '**القيد:** لا يستنسخ من مقطع قصير؛ الصوت الجديد يحتاج تدريبًا.',
+          '**القيد:** لا يستنسخ من مقطع قصير؛ الصوت الجديد يحتاج تدريبًا. الجودة "جيدة" — تبدو طبيعية لكن اصطناعية وضوحًا مقارنة بـXTTS v2 أو StyleTTS 2.',
           '**ترخيص المحرك:** ‏GPL-3.0-or-later (كان المستودع المؤرشف [rhasspy/piper](https://github.com/rhasspy/piper) بترخيص MIT). إذا وزعت Piper أو برنامجًا يتضمنه تنطبق التزامات GPL؛ تحقق منها لمنتجك. التطوير: [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl).',
           '**‏Kokoro بديلًا:** ‏[Kokoro](https://github.com/hexgrad/kokoro) نموذج مفتوح الأوزان بـ 82 مليون معامل بترخيص Apache 2.0 ولا يحتاج GPU كبيرًا. قارن بين الاثنين بنصوصك.',
         ],
@@ -4547,7 +4547,7 @@ snippetBlocks: [
         content:
           '**‏Coqui TTS مجموعة أدوات Python لتوليد الكلام بعدة بنى مع استنساخ الصوت وتحويله.** أغلقت شركة Coqui في يناير 2024، ويواصل التطوير تفرع معهد Idiap المنشور باسم `coqui-tts`.',
         items: [
-          '**التثبيت:** ثبّت PyTorch المناسب لعتادك ثم `pip install coqui-tts` ‏(Python 3.10–3.14). الحزمة القديمة `TTS` لم تعد تُحدَّث.',
+          '**التثبيت:** ثبّت PyTorch المناسب لعتادك ثم `pip install coqui-tts` ‏(Python 3.10–3.14). الحزمة القديمة `TTS` لم تعد تُحدَّث. حزمة `TTS` الأصلية على PyPI لم تعد تُحدَّث؛ `coqui-tts` هي حزمة النسخة المتفرعة (fork) التي تتم صيانتها بنشاط حاليًا (نفس أمر CLI ‎`tts`‎ ونفس الاستيراد ‎`from TTS.api import TTS`‎). تُحمَّل النماذج تلقائيًا عند الاستخدام الأول.',
           '**الاستنساخ:** ‏`tts --text "مرحبا" --model_name tts_models/multilingual/multi-dataset/xtts_v2 --speaker_wav sample.wav --language_idx ar --out_path output.wav` ‏(XTTS v2، غير تجاري).',
           '**النماذج:** ‏XTTS v2 ‏(CPML)، وYourTTS ‏(CC BY-NC-ND 4.0)، ونماذج VITS مثل VCTK (أصوات ثابتة دون استنساخ مقطعك)، ونماذج تحويل الصوت مثل OpenVoice v2 (مدرج بترخيص MIT).',
           '**اللغات:** انظر `tts --list_models`؛ وتتوفر نماذج Fairseq بنحو 1100 لغة.',
@@ -4572,7 +4572,7 @@ snippetBlocks: [
           '**العتاد:** نحو 4–6 GB من ذاكرة GPU كمرجع. وعلى CPU أبطأ بكثير.',
           '**البث:** تذكر وثائق Coqui TTS زمنًا أقل من 200ms في وضع البث؛ ونتيجتك تتوقف على عتادك.',
           '**التنزيل والعرض التجريبي:** الملفات على [Hugging Face](https://huggingface.co/coqui/XTTS-v2) وهناك [عرض تجريبي](https://huggingface.co/spaces/coqui/xtts).',
-          '**الترخيص:** ‏CPML، غير تجاري للنموذج ومخرجاته. انظر [قبول CPML دون تفاعل](#cpml-noninteractive).',
+          '**الترخيص:** ‏CPML، غير تجاري للنموذج ومخرجاته. انظر [قبول CPML دون تفاعل](#cpml-noninteractive). يسمح CPML بالاستخدام الشخصي والبحثي والهواية للنموذج **ومخرجاته الصوتية**، لكنه يحظر الاستخدام التجاري (أي منتج مدفوع أو SaaS أو محتوى مدعوم بالإعلانات أو عمل للعملاء) دون اتفاقية تجارية منفصلة.',
         ],
         codeBlock: `from TTS.api import TTS
 
@@ -4621,7 +4621,7 @@ tts.tts_to_file(
           '**الجودة:** النتيجة من دراسة المؤلفين؛ اختبرها بنصوصك.',
           '**مناسب لـ:** السرد والتعليق الصوتي بالإنجليزية.',
           '**التثبيت:** استنسخ مستودع GitHub وثبّت المتطلبات ونزّل الأوزان. يعتمد الاستدلال على محول صوتي بترخيص GPL؛ راجع README.',
-          '**اللغات:** الإنجليزية أساسًا؛ وغيرها يحتاج تدريبًا خاصًا.',
+          '**اللغات:** الإنجليزية أساسًا؛ وغيرها يحتاج تدريبًا خاصًا. غير موصى به لغير الإنجليزية.',
           '**الاستنساخ:** نموذج LibriTTS يدعم التكيف مع المتحدث من مقطع مرجعي دون تدريب.',
           '**ذاكرة GPU:** نحو 2–4 GB تقريبًا.',
           '**استمع إلى عينات:** ‏[StyleTTS 2 على GitHub](https://github.com/yl4579/StyleTTS2)',
@@ -4649,7 +4649,7 @@ tts.tts_to_file(
         id: 'licenses',
         title: 'التراخيص والاستخدام التجاري — هل يمكنني استخدام محرك TTS هذا تجاريًا؟',
         content:
-          'يحدد الترخيص ما يمكنك توزيعه. التراخيص المتساهلة (MIT وApache 2.0) تسمح بالاستخدام التجاري. وتسمح GPL وMPL والنماذج ذات شرط الإفصاح به بشروط. أوزان CPML وCC-BY-NC غير تجارية. يعرض الجدول الترخيص والإجابة لكل محرك.',
+          'يحدد الترخيص ما يمكنك توزيعه. التراخيص المتساهلة (MIT وApache 2.0) تسمح بالاستخدام التجاري. وتسمح GPL وMPL والنماذج ذات شرط الإفصاح به بشروط. أوزان CPML وCC-BY-NC غير تجارية. يعرض الجدول الترخيص والإجابة لكل محرك. أما المحركات المقيّدة (CPML، CC-BY-NC-4.0) فهي غير تجارية — استخدامها في منتج مدفوع أو SaaS أو محتوى مدعوم بالإعلانات أو عمل للعملاء يتطلب اتفاقية منفصلة.',
                   image: '/images/local-tts-voice-cloning-piper-coqui-xtts-license-matrix-hero-ar.webp',
           imageCaption: 'التراخيص: Bark وKokoro وTortoise متساهلة؛ Piper ‏GPL؛ XTTS v2 وأوزان F5-TTS غير تجارية.',
 snippetBlocks: [
@@ -4763,7 +4763,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
         items: [
           '**الجودة:** قد تبدو الخدمات التجارية أكثر ثباتًا وتعبيرًا. قارن بنصوصك.',
           '**الاستجابة:** التوليد المحلي يتجنب رحلة الشبكة؛ والزمن يتوقف على العتاد.',
-          '**التكلفة:** السحابة باشتراك أو حسب الاستخدام؛ ومحليًا العتاد والكهرباء.',
+          '**التكلفة:** السحابة باشتراك أو حسب الاستخدام؛ ومحليًا العتاد والكهرباء. ElevenLabs يُقيّد 5–99 دولار/شهر. TTS المحلي بدون تكلفة بعد الأجهزة الأولية.',
           '**الاستنساخ:** كلاهما يستنسخ الأصوات، والموافقة لازمة في الحالتين.',
           '**الخصوصية:** التوليد المحلي الكامل يبقي النص والصوت على جهازك؛ وواجهة السحابة تعالجها على خوادم المزود.',
           '**دون اتصال:** المحركات المحلية تعمل دون إنترنت بعد التنزيل؛ والسحابة تحتاج اتصالًا.',
@@ -4836,7 +4836,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'هل يمكنني استخدام XTTS v2 تجاريًا؟',
-            a: 'لا. يسمح CPML فقط بالاستخدام غير التجاري للنموذج ومخرجاته. أغلقت Coqui Inc في يناير 2024 ولم نجد من يبيع تراخيص تجارية. ليست استشارة قانونية.',
+            a: 'لا. يسمح CPML فقط بالاستخدام غير التجاري للنموذج ومخرجاته. أغلقت Coqui Inc في يناير 2024 ولم نجد من يبيع تراخيص تجارية. ليست استشارة قانونية. يصدر XTTS v2 تحت Coqui Public Model License (CPML)، الذي يسمح بالاستخدام الشخصي والبحثي والهواية للنموذج ومخرجاته الصوتية لكنه يحظر الاستخدام التجاري — أي منتج مدفوع أو SaaS أو محتوى مدعوم بالإعلانات أو عمل للعملاء.',
           },
           {
             q: 'كيف أقبل ترخيص Coqui CPML بشكل غير تفاعلي (Docker / CI)؟',
@@ -4848,7 +4848,7 @@ tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
           },
           {
             q: 'Kokoro أم Piper: أي TTS خفيف على CPU؟',
-            a: 'أوزان Kokoro بترخيص Apache 2.0 وهو نموذج صغير 82M. لدى Piper أصوات بأكثر من 50 لغة لكن محركه GPL-3.0 ولكل صوت ترخيصه. قارن أصوات لغتك.',
+            a: 'أوزان Kokoro بترخيص Apache 2.0 وهو نموذج صغير 82M. لدى Piper أصوات بأكثر من 50 لغة لكن محركه GPL-3.0 ولكل صوت ترخيصه. قارن أصوات لغتك. لـRaspberry Pi أو مساعد دائم التشغيل، Piper؛ ولقراءة صوتية على سطح مكتب/خادم حيث تهم الجودة أكثر من الميلي ثوانٍ، Kokoro.',
           },
           {
             q: 'هل يدعم XTTS v2 اللغة الليتوانية؟',
