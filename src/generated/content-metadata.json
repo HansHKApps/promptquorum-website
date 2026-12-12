@@ -127,7 +127,7 @@
       ]
     },
     "how-to-install-lm-studio": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -145,11 +145,11 @@
       "images": [
         {
           "url": "/images/how-to-install-lm-studio-quick-start-flow-en.svg",
-          "title": "LM Studio installation flow: download from lmstudio.ai, install on macOS, Windows, or Linux, search Hugging Face for a GGUF model, pick Q4_K_M quantization (~4.5 GB), and start chatting in 5-30 seconds."
+          "title": "LM Studio installation flow: download from lmstudio.ai, install on macOS, Windows or Linux, search Hugging Face for a GGUF model, pick a quantization such as Q4_K_M, and start chatting."
         },
         {
           "url": "/images/how-to-install-lm-studio-ram-quantization-guide-en.svg",
-          "title": "RAM-based quantization guide for LM Studio: 8 GB RAM fits Q4_K_M (~4.5 GB, small quality loss that varies by model); 16 GB RAM fits Q5_K_M or Q6_K (~5.7-6.5 GB, near-lossless) with headroom for 8K+ token context."
+          "title": "Quantization guide: with 8 GB of RAM use Q4_K_M (about 4.5 GB for a 7B model); with 16 GB, Q5_K_M or Q6_K (about 5.7-6.5 GB) lose less quality. Sizes are approximate."
         }
       ]
     },
@@ -8330,7 +8330,7 @@
       "images": []
     },
     "librechat-review-2026": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -11467,7 +11467,7 @@
       "images": []
     },
     "hiwaifu-review": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -12979,7 +12979,7 @@
       "images": []
     },
     "handy-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -18434,7 +18434,7 @@
       "images": []
     },
     "local-llm-smart-home-complete-guide": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18461,7 +18461,7 @@
       ]
     },
     "home-assistant-ollama-integration": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,

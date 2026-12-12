@@ -1,8 +1,8 @@
 // Local AI App Directory — Handy: offline speech-to-text dictation (layer: desktop dictation app, speech-to-text)
 // Added 2026-10-24. Facts verified 2026-10-24 against handy.computer (home, /about, /privacy effective 2026-09-18), the GitHub repo
 // cjpais/Handy (README, MIT licence, GitHub API: default-branch commits, Releases) and the Releases page.
-// Latest release v0.9.8 published 2026-10-03; newest default-branch commit 2026-10-21 ("fix: stop blocking the main thread during paste (#2302)").
-// Release assets seen on v0.9.8: .dmg (aarch64, x64), .exe + .msi (x64, arm64), .AppImage, .deb, .rpm (x86_64, aarch64).
+// Latest release v0.10.3 published 2026-12-07; newest default-branch commit 2026-12-09 (read 2026-12-12).
+// Release assets seen on v0.10.3: .dmg (aarch64, x64), .exe + .msi (x64, arm64), .AppImage, .deb, .rpm (x86_64, aarch64).
 // Homebrew cask (`brew install --cask handy`) and winget (`winget install cjpais.Handy`) exist but, per the README, are NOT maintained by the Handy developers.
 // Models named by the README/docs: Whisper (Small, Medium, Turbo, Large) and Parakeet; optional cloud post-processing providers per the privacy policy.
 // minimumSystemVersion macOS 10.15 comes from src-tauri/tauri.conf.json, not from the website. No hands-on testing by PromptQuorum.
@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM requirement stated; Whisper models use GPU acceleration when available, Parakeet is described as CPU-optimized
-  stars: 34512, // GitHub API read 2026-10-24
+  stars: 42333, // GitHub API read 2026-12-12
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['audio'],
@@ -31,7 +31,7 @@ export const app: ToolRecord = {
     web: 'https://handy.computer',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v0.9.8 (2026-10-03) checked 2026-10-24: Handy_0.9.8_aarch64.dmg, Handy_0.9.8_x64.dmg, Handy_0.9.8_x64-setup.exe, Handy_0.9.8_arm64-setup.exe, .msi, .AppImage, .deb and .rpm assets; the website offers a per-OS download button; README also lists a Homebrew cask and a winget package that are not maintained by the developers',
+  installEvidence: 'GitHub Releases v0.10.3 (2026-12-07) checked 2026-12-12: Handy_0.10.3_aarch64.dmg, Handy_0.10.3_x64.dmg, Handy_0.10.3_x64-setup.exe, Handy_0.10.3_arm64-setup.exe, .msi, .AppImage, .deb and .rpm assets; the website offers a per-OS download button; README also lists a Homebrew cask and a winget package that are not maintained by the developers',
   tagline: {
     en: 'Free, MIT-licensed desktop app that transcribes your speech with local Whisper or Parakeet models and pastes the text into any app via a shortcut',
     de: 'Kostenlose Desktop-App unter MIT-Lizenz, die Ihre Sprache mit lokalen Whisper- oder Parakeet-Modellen transkribiert und den Text per Tastenkürzel in jede App einfügt',
@@ -46,8 +46,8 @@ export const app: ToolRecord = {
   compare: { cpuUsable: true }, // README describes Parakeet V3 as CPU-optimized; other comparison attributes not stated, read 2026-10-24
   reviewSlug: 'handy-review',
   pqReview: {
-    date: '2026-10-24',
-    version: '0.9.8',
+    date: '2026-12-12',
+    version: '0.10.3',
     versionSourceUrl: 'https://github.com/cjpais/Handy/releases/latest',
   },
   verdict: 'Best for people who want a free, open-source push-to-talk dictation tool that runs speech recognition on their own computer; limited by a version number below 1.0, an Apple-silicon-first download button, Linux Wayland and macOS Bluetooth caveats listed by the project itself, and speed and accuracy claims PromptQuorum could not check.',
