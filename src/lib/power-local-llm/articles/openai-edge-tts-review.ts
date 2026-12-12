@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'edge-tts self-hosted server',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-tts is a free, open-source, self-hosted API server that exposes an `/v1/audio/speech` endpoint matching OpenAI\'s text-to-speech API format, but it does not synthesize speech locally.** Every request is forwarded through the `edge-tts` library to Microsoft Edge\'s free online "Read Aloud" voices over the internet, so text you send to it leaves your machine and reaches Microsoft\'s service, even though the server process itself runs on hardware you control.',
+    leadAnswerBlock: '⚠️ **No update since 1 July 2025: openai-edge-tts has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **openai-edge-tts is a free, open-source, self-hosted API server that exposes an `/v1/audio/speech` endpoint matching OpenAI\'s text-to-speech API format, but it does not synthesize speech locally.** Every request is forwarded through the `edge-tts` library to Microsoft Edge\'s free online "Read Aloud" voices over the internet, so text you send to it leaves your machine and reaches Microsoft\'s service, even though the server process itself runs on hardware you control.',
     quickAnswerTop: {
       en: {
         question: 'What is openai-edge-tts and is it actually local?',
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'edge-tts selbst gehosteter server',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-tts ist ein kostenloser, quelloffener, selbst gehosteter API-Server, der einen `/v1/audio/speech`-Endpunkt bereitstellt, der dem Text-to-Speech-API-Format von OpenAI entspricht – synthetisiert Sprache aber nicht lokal.** Jede Anfrage wird über die `edge-tts`-Bibliothek an die kostenlosen Online-Stimmen von Microsoft Edges „Vorlesen“-Funktion weitergeleitet, sodass der gesendete Text Ihr Gerät verlässt und bei Microsofts Dienst landet – auch wenn der Server-Prozess selbst auf Hardware läuft, die Sie kontrollieren.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 1. Juli 2025: Bei openai-edge-tts hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **openai-edge-tts ist ein kostenloser, quelloffener, selbst gehosteter API-Server, der einen `/v1/audio/speech`-Endpunkt bereitstellt, der dem Text-to-Speech-API-Format von OpenAI entspricht – synthetisiert Sprache aber nicht lokal.** Jede Anfrage wird über die `edge-tts`-Bibliothek an die kostenlosen Online-Stimmen von Microsoft Edges „Vorlesen“-Funktion weitergeleitet, sodass der gesendete Text Ihr Gerät verlässt und bei Microsofts Dienst landet – auch wenn der Server-Prozess selbst auf Hardware läuft, die Sie kontrollieren.',
     quickAnswerTop: {
       de: {
         question: 'Was ist openai-edge-tts und läuft es wirklich lokal?',
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'edge-tts serveur auto-hébergé',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-tts est un serveur API gratuit, open source et auto-hébergé qui expose un point de terminaison `/v1/audio/speech` correspondant au format de l\'API text-to-speech d\'OpenAI, mais il ne synthétise pas la parole localement.** Chaque requête est transmise via la bibliothèque `edge-tts` aux voix en ligne gratuites « Lire à voix haute » de Microsoft Edge sur Internet, donc le texte que vous lui envoyez quitte votre machine et atteint le service de Microsoft, même si le processus serveur lui-même tourne sur du matériel que vous contrôlez.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 1 juillet 2025 : openai-edge-tts est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **openai-edge-tts est un serveur API gratuit, open source et auto-hébergé qui expose un point de terminaison `/v1/audio/speech` correspondant au format de l\'API text-to-speech d\'OpenAI, mais il ne synthétise pas la parole localement.** Chaque requête est transmise via la bibliothèque `edge-tts` aux voix en ligne gratuites « Lire à voix haute » de Microsoft Edge sur Internet, donc le texte que vous lui envoyez quitte votre machine et atteint le service de Microsoft, même si le processus serveur lui-même tourne sur du matériel que vous contrôlez.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'openai-edge-tts et est-il vraiment local ?',
@@ -858,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'edge-tts セルフホスト サーバー',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-ttsは、OpenAIのテキスト音声変換API形式に一致する`/v1/audio/speech`エンドポイントを公開する、無料・オープンソースのセルフホスト型APIサーバーですが、音声合成自体はローカルで行いません。** すべてのリクエストは`edge-tts`ライブラリを経由してMicrosoft Edgeの無料オンライン「読み上げ」音声にインターネット越しで転送されるため、送信したテキストは自分の管理下にあるハードウェアを離れ、サーバープロセス自体は自分の管理するハードウェアで動いているにもかかわらず、Microsoftのサービスに到達します。',
+    leadAnswerBlock: '⚠️ **2025年7月1日以降更新がありません。openai-edge-ttsは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **openai-edge-ttsは、OpenAIのテキスト音声変換API形式に一致する`/v1/audio/speech`エンドポイントを公開する、無料・オープンソースのセルフホスト型APIサーバーですが、音声合成自体はローカルで行いません。** すべてのリクエストは`edge-tts`ライブラリを経由してMicrosoft Edgeの無料オンライン「読み上げ」音声にインターネット越しで転送されるため、送信したテキストは自分の管理下にあるハードウェアを離れ、サーバープロセス自体は自分の管理するハードウェアで動いているにもかかわらず、Microsoftのサービスに到達します。',
     quickAnswerTop: {
       ja: {
         question: 'openai-edge-ttsとは何か、実際にローカルなのか?',
@@ -1136,7 +1136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'edge-tts 自托管服务器',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-tts 是一个免费开源的自托管 API 服务器,暴露一个与 OpenAI 文本转语音 API 格式一致的 `/v1/audio/speech` 端点,但它并不在本地合成语音。** 每个请求都会通过 `edge-tts` 库转发到 Microsoft Edge 免费的在线"朗读"语音,经由互联网完成——因此即便服务器进程本身运行在你自己掌控的硬件上,你发送给它的文本也会离开你的机器,到达 Microsoft 的服务。',
+    leadAnswerBlock: '⚠️ **自 2025年7月1日 以来没有更新：openai-edge-tts 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **openai-edge-tts 是一个免费开源的自托管 API 服务器,暴露一个与 OpenAI 文本转语音 API 格式一致的 `/v1/audio/speech` 端点,但它并不在本地合成语音。** 每个请求都会通过 `edge-tts` 库转发到 Microsoft Edge 免费的在线"朗读"语音,经由互联网完成——因此即便服务器进程本身运行在你自己掌控的硬件上,你发送给它的文本也会离开你的机器,到达 Microsoft 的服务。',
     quickAnswerTop: {
       zh: {
         question: 'openai-edge-tts 是什么?它真的是本地运行的吗?',
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'servidor edge-tts autoalojado',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-tts es un servidor API gratuito, de código abierto y autoalojado que expone un endpoint `/v1/audio/speech` con el mismo formato que la API de texto a voz de OpenAI, pero no sintetiza voz de forma local.** Cada solicitud se reenvía a través de la librería `edge-tts` hacia las voces gratuitas en línea "Leer en voz alta" de Microsoft Edge por internet, así que el texto que le envías sale de tu equipo y llega al servicio de Microsoft, aunque el propio proceso del servidor se ejecute en hardware que tú controlas.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 1 de julio de 2025: openai-edge-tts lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **openai-edge-tts es un servidor API gratuito, de código abierto y autoalojado que expone un endpoint `/v1/audio/speech` con el mismo formato que la API de texto a voz de OpenAI, pero no sintetiza voz de forma local.** Cada solicitud se reenvía a través de la librería `edge-tts` hacia las voces gratuitas en línea "Leer en voz alta" de Microsoft Edge por internet, así que el texto que le envías sale de tu equipo y llega al servicio de Microsoft, aunque el propio proceso del servidor se ejecute en hardware que tú controlas.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es openai-edge-tts y es realmente local?',
@@ -1692,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'servidor edge-tts autogerenciado',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**O openai-edge-tts é um servidor de API gratuito, de código aberto e autogerenciado que expõe um endpoint `/v1/audio/speech` no mesmo formato da API de texto para voz da OpenAI, mas não sintetiza a voz localmente.** Cada solicitação é encaminhada pela biblioteca `edge-tts` até as vozes on-line gratuitas "Ler em voz alta" do Microsoft Edge pela internet, então o texto que você envia sai da sua máquina e chega ao serviço da Microsoft, mesmo que o processo do servidor em si rode em um hardware que você controla.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 1 de julho de 2025: o openai-edge-tts está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O openai-edge-tts é um servidor de API gratuito, de código aberto e autogerenciado que expõe um endpoint `/v1/audio/speech` no mesmo formato da API de texto para voz da OpenAI, mas não sintetiza a voz localmente.** Cada solicitação é encaminhada pela biblioteca `edge-tts` até as vozes on-line gratuitas "Ler em voz alta" do Microsoft Edge pela internet, então o texto que você envia sai da sua máquina e chega ao serviço da Microsoft, mesmo que o processo do servidor em si rode em um hardware que você controla.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o openai-edge-tts e ele é realmente local?',
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'خادم edge-tts مستضاف ذاتيًا',
       'openai-edge-tts مقابل ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-tts خادم API مجاني ومفتوح المصدر ومُستضاف ذاتيًا يوفّر نقطة نهاية `/v1/audio/speech` مطابقة لصيغة واجهة تحويل النص إلى كلام في OpenAI، لكنه لا يُركّب الكلام محليًا.** يُمرَّر كل طلب عبر مكتبة `edge-tts` إلى أصوات "القراءة بصوت عالٍ" المجانية عبر الإنترنت الخاصة بـ Microsoft Edge، أي أن النص الذي ترسله إليه يغادر جهازك ويصل إلى خدمة Microsoft، حتى وإن كانت عملية الخادم نفسها تعمل على جهاز تتحكم فيه.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 1 يوليو 2025: لم يشهد openai-edge-tts أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **openai-edge-tts خادم API مجاني ومفتوح المصدر ومُستضاف ذاتيًا يوفّر نقطة نهاية `/v1/audio/speech` مطابقة لصيغة واجهة تحويل النص إلى كلام في OpenAI، لكنه لا يُركّب الكلام محليًا.** يُمرَّر كل طلب عبر مكتبة `edge-tts` إلى أصوات "القراءة بصوت عالٍ" المجانية عبر الإنترنت الخاصة بـ Microsoft Edge، أي أن النص الذي ترسله إليه يغادر جهازك ويصل إلى خدمة Microsoft، حتى وإن كانت عملية الخادم نفسها تعمل على جهاز تتحكم فيه.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو openai-edge-tts وهل هو محلي فعلاً؟',
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'edge-tts 자체 호스팅 서버',
       'openai-edge-tts vs ElevenLabs',
     ],
-    leadAnswerBlock: '**openai-edge-tts는 OpenAI의 텍스트 음성 변환 API 형식과 일치하는 `/v1/audio/speech` 엔드포인트를 제공하는 무료 오픈소스 자체 호스팅 API 서버이지만, 음성을 로컬에서 합성하지는 않습니다.** 모든 요청은 `edge-tts` 라이브러리를 통해 Microsoft Edge의 무료 온라인 "소리 내어 읽기" 음성으로 인터넷을 거쳐 전달되므로, 서버 프로세스 자체는 사용자가 제어하는 하드웨어에서 실행되더라도 보내는 텍스트는 사용자의 기기를 떠나 Microsoft의 서비스에 도달합니다.',
+    leadAnswerBlock: '⚠️ **2025년 7월 1일 이후 업데이트가 없습니다. openai-edge-tts은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **openai-edge-tts는 OpenAI의 텍스트 음성 변환 API 형식과 일치하는 `/v1/audio/speech` 엔드포인트를 제공하는 무료 오픈소스 자체 호스팅 API 서버이지만, 음성을 로컬에서 합성하지는 않습니다.** 모든 요청은 `edge-tts` 라이브러리를 통해 Microsoft Edge의 무료 온라인 "소리 내어 읽기" 음성으로 인터넷을 거쳐 전달되므로, 서버 프로세스 자체는 사용자가 제어하는 하드웨어에서 실행되더라도 보내는 텍스트는 사용자의 기기를 떠나 Microsoft의 서비스에 도달합니다.',
     quickAnswerTop: {
       ko: {
         question: 'openai-edge-tts란 무엇이며 실제로 로컬 동작인가요?',
