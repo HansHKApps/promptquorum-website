@@ -307,1063 +307,723 @@
 
   <script>
     const CONTENT = {
-      "en": {
-        "title": "Local LLM Limitations: 6 Key Gaps vs Cloud Models in 2026",
-        "slides": [
+      en: {
+        title: 'Local LLM Limitations: 6 Key Gaps vs Cloud Models in 2026',
+        slides: [
           {
-            "type": "title",
-            "h1": "Local LLM Limitations",
-            "subtitle": "6 Key Gaps vs Cloud Models in 2026",
-            "link": "https://www.promptquorum.com/local-llms/local-llm-limitations"
+            type: 'title',
+            h1: 'Local LLM Limitations',
+            subtitle: '6 Key Gaps vs Cloud Models in 2026',
+            link: 'https://www.promptquorum.com/local-llms/local-llm-limitations'
           },
           {
-            "type": "list",
-            "h2": "In One Sentence",
-            "items": [
-              "Local LLMs trade performance and real-time capability for <strong>privacy and cost control</strong>."
+            type: 'list',
+            h2: 'In One Sentence',
+            items: [
+              'Local LLMs trade performance and real-time capability for <strong>privacy and cost control</strong>.'
             ]
           },
           {
-            "type": "list",
-            "h2": "In Plain Terms",
-            "items": [
-              "Running a local LLM is like having a <strong>private assistant on your own computer</strong> that does not know current events. Your prompts stay on your machine and there is no per-token bill, but the models you can run are smaller than the large cloud models."
+            type: 'list',
+            h2: 'In Plain Terms',
+            items: [
+              'Running a local LLM is like having a <strong>private assistant on your own computer</strong> that does not know current events. Your prompts stay on your machine and there is no per-token bill, but the models you can run are smaller than the large cloud models.'
             ]
           },
           {
-            "type": "list",
-            "h2": "Key Takeaways",
-            "items": [
-              "<strong>Quality gap:</strong> smaller local models trail larger ones, most on hard reasoning and math.",
-              "<strong>Speed:</strong> 10–25 tok/sec (CPU) vs 80–150 tok/sec (cloud).",
-              "<strong>Memory:</strong> about 8 GB for 7–8B models and 40–48 GB for 70B at Q4 (estimates).",
-              "<strong>No internet:</strong> Local models have a training cutoff, no real-time data.",
-              "<strong>Setup:</strong> about 10–40 minutes locally vs about 5 minutes for a cloud API (estimates)."
+            type: 'list',
+            h2: 'Key Takeaways',
+            items: [
+              '<strong>Quality gap:</strong> smaller local models trail larger ones, most on hard reasoning and math.',
+              '<strong>Speed:</strong> 10–25 tok/sec (CPU) vs 80–150 tok/sec (cloud).',
+              '<strong>Memory:</strong> about 8 GB for 7–8B models and 40–48 GB for 70B at Q4 (estimates).',
+              '<strong>No internet:</strong> Local models have a training cutoff, no real-time data.',
+              '<strong>Setup:</strong> about 10–40 minutes locally vs about 5 minutes for a cloud API (estimates).'
             ]
           },
           {
-            "type": "table",
-            "h2": "Quality: 8B vs 70B (Meta figures)",
-            "columns": [
-              "Benchmark",
-              "Llama 3.1 8B",
-              "Llama 3.1 70B"
-            ],
-            "rows": [
+            type: 'table',
+            h2: 'Quality: 8B vs 70B (Meta figures)',
+            columns: ['Benchmark', 'Llama 3.1 8B', 'Llama 3.1 70B'],
+            rows: [
+              { 'Benchmark': 'MMLU', 'Llama 3.1 8B': '69.4', 'Llama 3.1 70B': '83.6' },
+              { 'Benchmark': 'HumanEval', 'Llama 3.1 8B': '72.6', 'Llama 3.1 70B': '80.5' },
+              { 'Benchmark': 'MATH', 'Llama 3.1 8B': '51.9', 'Llama 3.1 70B': '68.0' },
+              { 'Benchmark': 'GSM-8K', 'Llama 3.1 8B': '84.5', 'Llama 3.1 70B': '95.1' },
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'Speed: Local vs Cloud',
+            line1: 'Cloud APIs: <strong>80–150 tokens/sec</strong>',
+            line2: 'Local CPU: <strong>10–25 tokens/sec</strong> (4–10× slower)',
+            tip: 'Local GPU (RTX 4090): about 130–160 tokens/sec with small models (estimate)'
+          },
+          {
+            type: 'table',
+            h2: 'Hardware Requirements (estimates)',
+            columns: ['Memory', 'Model at Q4', 'Good for'],
+            rows: [
+              { 'Memory': '8 GB', 'Model at Q4': 'up to 7–8B', 'Good for': 'Short, simple tasks' },
+              { 'Memory': '16 GB', 'Model at Q4': 'up to 13B', 'Good for': 'Drafting, summaries' },
+              { 'Memory': '24 GB VRAM', 'Model at Q4': 'about 30B', 'Good for': 'Harder tasks, coding' },
+              { 'Memory': '48 GB or more', 'Model at Q4': '70B', 'Good for': 'Strongest option here' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Real-Time Data Access',
+            items: [
+              '<strong>Local:</strong> training cutoff (Llama 3.1: December 2023). No live news, prices or URLs without extra tools.',
+              '<strong>Cloud:</strong> Can use web search to retrieve current information.',
+              '<strong>Workaround:</strong> RAG (Retrieval-Augmented Generation) adds complexity locally.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Setup & Maintenance',
+            items: [
+              '<strong>Cloud:</strong> 5 minutes (API key + HTTP call).',
+              '<strong>Local:</strong> 10–40 minutes (download, configure, troubleshoot).',
+              '<strong>Maintenance:</strong> Updates, driver fixes, new model releases.',
+              '<strong>Winner for non-technical users:</strong> Cloud APIs.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'When NOT to Use Local LLMs',
+            items: [
+              '<strong>Hard reasoning</strong>: a large cloud model is usually stronger.',
+              '<strong>Real-time data</strong> — News, prices, URLs require cloud APIs.',
+              '<strong>Legal or medical work</strong>: errors are costly; have a qualified person check any output.',
+              '<strong>Production at scale</strong>: you carry uptime and support yourself.',
+              '<strong>Large batches</strong>: a single local GPU can be slow.'
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'Quick Facts: Local vs Cloud',
+            columns: ['Metric', 'Local (CPU)', 'Cloud'],
+            rows: [
+              { 'Metric': 'Speed', 'Local (CPU)': '10–25 tok/sec', 'Cloud': '80–150 tok/sec' },
+              { 'Metric': 'Quality', 'Local (CPU)': 'Smaller models, weaker on hard tasks', 'Cloud': 'Large flagship models' },
+              { 'Metric': 'Memory needed', 'Local (CPU)': 'About 8 GB (7–8B)', 'Cloud': 'None on your side' },
+              { 'Metric': 'Setup Time', 'Local (CPU)': 'About 10–40 min', 'Cloud': 'About 5 min' },
+              { 'Metric': 'Cost', 'Local (CPU)': 'Hardware plus electricity', 'Cloud': 'Per token or subscription' },
+              { 'Metric': 'Real-Time Data', 'Local (CPU)': '❌ No', 'Cloud': '✅ Yes' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Best Choice by Use Case',
+            items: [
+              '<strong>Data control</strong> → Local (for example Ollama with an open-weight model)',
+              '<strong>Hard reasoning and coding</strong> → Cloud (current Claude or GPT-6 series models)',
+              '<strong>High steady volume</strong> → Local, if you have the hardware',
+              '<strong>No suitable hardware</strong> → Cloud',
+              '<strong>Testing both</strong> → PromptQuorum (send one prompt to both)'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'Common Questions',
+            faqs: [
               {
-                "Benchmark": "MMLU",
-                "Llama 3.1 8B": "69.4",
-                "Llama 3.1 70B": "83.6"
+                q: 'Do local models match cloud models?',
+                a: 'It depends on the task. Simple tasks are often fine locally; large cloud models are usually stronger on hard reasoning. Test on your own tasks.'
               },
               {
-                "Benchmark": "HumanEval",
-                "Llama 3.1 8B": "72.6",
-                "Llama 3.1 70B": "80.5"
+                q: 'How much memory for a 7B model?',
+                a: 'About 8 GB at Q4 as an estimate; 16 GB is more comfortable.'
               },
               {
-                "Benchmark": "MATH",
-                "Llama 3.1 8B": "51.9",
-                "Llama 3.1 70B": "68.0"
-              },
-              {
-                "Benchmark": "GSM-8K",
-                "Llama 3.1 8B": "84.5",
-                "Llama 3.1 70B": "95.1"
+                q: 'Can I add internet access?',
+                a: 'Yes, via RAG or tools like Perplexica. More setup than cloud APIs with native web access.'
               }
             ]
           },
           {
-            "type": "comparison",
-            "h2": "Speed: Local vs Cloud",
-            "line1": "Cloud APIs: <strong>80–150 tokens/sec</strong>",
-            "line2": "Local CPU: <strong>10–25 tokens/sec</strong> (4–10× slower)",
-            "tip": "Local GPU (RTX 4090): about 130–160 tokens/sec with small models (estimate)"
-          },
-          {
-            "type": "table",
-            "h2": "Hardware Requirements (estimates)",
-            "columns": [
-              "Memory",
-              "Model at Q4",
-              "Good for"
-            ],
-            "rows": [
-              {
-                "Memory": "8 GB",
-                "Model at Q4": "up to 7–8B",
-                "Good for": "Short, simple tasks"
-              },
-              {
-                "Memory": "16 GB",
-                "Model at Q4": "up to 13B",
-                "Good for": "Drafting, summaries"
-              },
-              {
-                "Memory": "24 GB VRAM",
-                "Model at Q4": "about 30B",
-                "Good for": "Harder tasks, coding"
-              },
-              {
-                "Memory": "48 GB or more",
-                "Model at Q4": "70B",
-                "Good for": "Strongest option here"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Real-Time Data Access",
-            "items": [
-              "<strong>Local:</strong> training cutoff (Llama 3.1: December 2023). No live news, prices or URLs without extra tools.",
-              "<strong>Cloud:</strong> Can use web search to retrieve current information.",
-              "<strong>Workaround:</strong> RAG (Retrieval-Augmented Generation) adds complexity locally."
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Setup & Maintenance",
-            "items": [
-              "<strong>Cloud:</strong> 5 minutes (API key + HTTP call).",
-              "<strong>Local:</strong> 10–40 minutes (download, configure, troubleshoot).",
-              "<strong>Maintenance:</strong> Updates, driver fixes, new model releases.",
-              "<strong>Winner for non-technical users:</strong> Cloud APIs."
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "When NOT to Use Local LLMs",
-            "items": [
-              "<strong>Hard reasoning</strong>: a large cloud model is usually stronger.",
-              "<strong>Real-time data</strong> — News, prices, URLs require cloud APIs.",
-              "<strong>Legal or medical work</strong>: errors are costly; have a qualified person check any output.",
-              "<strong>Production at scale</strong>: you carry uptime and support yourself.",
-              "<strong>Large batches</strong>: a single local GPU can be slow."
-            ]
-          },
-          {
-            "type": "table",
-            "h2": "Quick Facts: Local vs Cloud",
-            "columns": [
-              "Metric",
-              "Local (CPU)",
-              "Cloud"
-            ],
-            "rows": [
-              {
-                "Metric": "Speed",
-                "Local (CPU)": "10–25 tok/sec",
-                "Cloud": "80–150 tok/sec"
-              },
-              {
-                "Metric": "Quality",
-                "Local (CPU)": "Smaller models, weaker on hard tasks",
-                "Cloud": "Large flagship models"
-              },
-              {
-                "Metric": "Memory needed",
-                "Local (CPU)": "About 8 GB (7–8B)",
-                "Cloud": "None on your side"
-              },
-              {
-                "Metric": "Setup Time",
-                "Local (CPU)": "About 10–40 min",
-                "Cloud": "About 5 min"
-              },
-              {
-                "Metric": "Cost",
-                "Local (CPU)": "Hardware plus electricity",
-                "Cloud": "Per token or subscription"
-              },
-              {
-                "Metric": "Real-Time Data",
-                "Local (CPU)": "❌ No",
-                "Cloud": "✅ Yes"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Best Choice by Use Case",
-            "items": [
-              "<strong>Data control</strong> → Local (for example Ollama with an open-weight model)",
-              "<strong>Hard reasoning and coding</strong> → Cloud (current Claude or GPT-6 series models)",
-              "<strong>High steady volume</strong> → Local, if you have the hardware",
-              "<strong>No suitable hardware</strong> → Cloud",
-              "<strong>Testing both</strong> → PromptQuorum (send one prompt to both)"
-            ]
-          },
-          {
-            "type": "faq",
-            "h2": "Common Questions",
-            "faqs": [
-              {
-                "q": "Do local models match cloud models?",
-                "a": "It depends on the task. Simple tasks are often fine locally; large cloud models are usually stronger on hard reasoning. Test on your own tasks."
-              },
-              {
-                "q": "How much memory for a 7B model?",
-                "a": "About 8 GB at Q4 as an estimate; 16 GB is more comfortable."
-              },
-              {
-                "q": "Can I add internet access?",
-                "a": "Yes, via RAG or tools like Perplexica. More setup than cloud APIs with native web access."
-              }
-            ]
-          },
-          {
-            "type": "cta",
-            "h2": "Ready to Compare?",
-            "body": "Test local LLMs vs cloud APIs side-by-side on your own tasks.",
-            "cta": "Try PromptQuorum Free",
-            "href": "https://www.promptquorum.com"
+            type: 'cta',
+            h2: 'Ready to Compare?',
+            body: 'Test local LLMs vs cloud APIs side-by-side on your own tasks.',
+            cta: 'Try PromptQuorum Free',
+            href: 'https://www.promptquorum.com'
           }
         ]
       },
-      "de": {
-        "title": "Lokale LLM Einschränkungen: 6 Schlüssellücken vs Cloud-Modelle 2026",
-        "slides": [
+      de: {
+        title: 'Lokale LLM Einschränkungen: 6 Schlüssellücken vs Cloud-Modelle 2026',
+        slides: [
           {
-            "type": "title",
-            "h1": "Lokale LLM Einschränkungen",
-            "subtitle": "6 Schlüssellücken vs Cloud-Modelle 2026",
-            "link": "https://www.promptquorum.com/de/local-llms/local-llm-limitations"
+            type: 'title',
+            h1: 'Lokale LLM Einschränkungen',
+            subtitle: '6 Schlüssellücken vs Cloud-Modelle 2026',
+            link: 'https://www.promptquorum.com/de/local-llms/local-llm-limitations'
           },
           {
-            "type": "list",
-            "h2": "In einem Satz",
-            "items": [
-              "Lokale LLMs tauschen Leistung und Echtzeit-Funktionalität gegen <strong>Datenschutz und Kostenkontrolle</strong> ein."
+            type: 'list',
+            h2: 'In einem Satz',
+            items: [
+              'Lokale LLMs tauschen Leistung und Echtzeit-Funktionalität gegen <strong>Datenschutz und Kostenkontrolle</strong> ein.'
             ]
           },
           {
-            "type": "list",
-            "h2": "In einfachen Worten",
-            "items": [
-              "Ein lokales LLM ist wie ein <strong>privater Assistent auf dem eigenen Rechner</strong>, der keine aktuellen Ereignisse kennt. Ihre Prompts bleiben auf Ihrem Gerät und es fallen keine Kosten pro Token an, aber die lauffähigen Modelle sind kleiner als die großen Cloud-Modelle."
+            type: 'list',
+            h2: 'In einfachen Worten',
+            items: [
+              'Ein lokales LLM ist wie ein <strong>privater Assistent auf dem eigenen Rechner</strong>, der keine aktuellen Ereignisse kennt. Ihre Prompts bleiben auf Ihrem Gerät und es fallen keine Kosten pro Token an, aber die lauffähigen Modelle sind kleiner als die großen Cloud-Modelle.'
             ]
           },
           {
-            "type": "list",
-            "h2": "Wichtigste Erkenntnisse",
-            "items": [
-              "<strong>Qualitätslücke:</strong> Kleinere lokale Modelle liegen hinter größeren, vor allem bei schwierigem Schlussfolgern und Mathematik.",
-              "<strong>Geschwindigkeit:</strong> 10–25 Token/Sekunde (CPU) vs 80–150 Token/Sekunde (Cloud).",
-              "<strong>Speicher:</strong> etwa 8 GB für 7–8B-Modelle und 40–48 GB für 70B bei Q4 (Schätzwerte).",
-              "<strong>Kein Internet:</strong> Lokale Modelle haben ein Trainingsdatum, keine Echtzeit-Daten.",
-              "<strong>Einrichtung:</strong> lokal etwa 10–40 Minuten, Cloud-API etwa 5 Minuten (Schätzwerte)."
+            type: 'list',
+            h2: 'Wichtigste Erkenntnisse',
+            items: [
+              '<strong>Qualitätslücke:</strong> Kleinere lokale Modelle liegen hinter größeren, vor allem bei schwierigem Schlussfolgern und Mathematik.',
+              '<strong>Geschwindigkeit:</strong> 10–25 Token/Sekunde (CPU) vs 80–150 Token/Sekunde (Cloud).',
+              '<strong>Speicher:</strong> etwa 8 GB für 7–8B-Modelle und 40–48 GB für 70B bei Q4 (Schätzwerte).',
+              '<strong>Kein Internet:</strong> Lokale Modelle haben ein Trainingsdatum, keine Echtzeit-Daten.',
+              '<strong>Einrichtung:</strong> lokal etwa 10–40 Minuten, Cloud-API etwa 5 Minuten (Schätzwerte).'
             ]
           },
           {
-            "type": "table",
-            "h2": "Qualität: 8B vs. 70B (Angaben von Meta)",
-            "columns": [
-              "Benchmark",
-              "Llama 3.1 8B",
-              "Llama 3.1 70B"
-            ],
-            "rows": [
+            type: 'table',
+            h2: 'Qualität: 8B vs. 70B (Angaben von Meta)',
+            columns: ['Benchmark', 'Llama 3.1 8B', 'Llama 3.1 70B'],
+            rows: [
+              { 'Benchmark': 'MMLU', 'Llama 3.1 8B': '69,4', 'Llama 3.1 70B': '83,6' },
+              { 'Benchmark': 'HumanEval', 'Llama 3.1 8B': '72,6', 'Llama 3.1 70B': '80,5' },
+              { 'Benchmark': 'MATH', 'Llama 3.1 8B': '51,9', 'Llama 3.1 70B': '68,0' },
+              { 'Benchmark': 'GSM-8K', 'Llama 3.1 8B': '84,5', 'Llama 3.1 70B': '95,1' },
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'Geschwindigkeit: Lokal vs Cloud',
+            line1: 'Cloud APIs: <strong>80–150 Token/Sekunde</strong>',
+            line2: 'Lokal CPU: <strong>10–25 Token/Sekunde</strong> (4–10× langsamer)',
+            tip: 'Lokale GPU (RTX 4090): etwa 130–160 Token/s bei kleinen Modellen (Schätzwert)'
+          },
+          {
+            type: 'table',
+            h2: 'Hardwareanforderungen (Schätzwerte)',
+            columns: ['Speicher', 'Modell bei Q4', 'Geeignet für'],
+            rows: [
+              { 'Speicher': '8 GB', 'Modell bei Q4': 'bis 7–8B', 'Geeignet für': 'Kurze, einfache Aufgaben' },
+              { 'Speicher': '16 GB', 'Modell bei Q4': 'bis 13B', 'Geeignet für': 'Entwürfe, Zusammenfassungen' },
+              { 'Speicher': '24 GB VRAM', 'Modell bei Q4': 'etwa 30B', 'Geeignet für': 'Schwierigere Aufgaben, Code' },
+              { 'Speicher': 'ab 48 GB', 'Modell bei Q4': '70B', 'Geeignet für': 'Stärkste Option hier' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Echtzeit-Datenzugriff',
+            items: [
+              '<strong>Lokal:</strong> fester Wissensstand (Llama 3.1: Dezember 2023). Ohne Zusatzwerkzeuge keine aktuellen Nachrichten, Preise oder URLs.',
+              '<strong>Cloud:</strong> Kann Web Search verwenden, um aktuelle Informationen abzurufen.',
+              '<strong>Workaround:</strong> RAG (Retrieval-Augmented Generation) erhöht die Komplexität lokal.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Setup & Wartung',
+            items: [
+              '<strong>Cloud:</strong> 5 Minuten (API-Schlüssel + HTTP-Aufruf).',
+              '<strong>Lokal:</strong> 10–40 Minuten (Download, Konfiguration, Fehlerbehebung).',
+              '<strong>Wartung:</strong> Updates, Treiber-Fixes, neue Modellversionen.',
+              '<strong>Gewinner für nicht-technische Benutzer:</strong> Cloud APIs.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Wann Sie KEINE lokalen LLMs verwenden sollten',
+            items: [
+              '<strong>Schwieriges Schlussfolgern</strong>: Ein großes Cloud-Modell ist meist stärker.',
+              '<strong>Echtzeit-Daten</strong> — News, Preise, URLs erfordern Cloud APIs.',
+              '<strong>Rechtliche oder medizinische Arbeit</strong>: Fehler sind teuer; lassen Sie Ergebnisse fachkundig prüfen.',
+              '<strong>Produktivbetrieb in großem Umfang</strong>: Verfügbarkeit und Support liegen bei Ihnen.',
+              '<strong>Große Stapel</strong>: Eine einzelne lokale GPU kann langsam sein.'
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'Schnelle Fakten: Lokal vs Cloud',
+            columns: ['Metrik', 'Lokal (CPU)', 'Cloud'],
+            rows: [
+              { 'Metrik': 'Geschwindigkeit', 'Lokal (CPU)': '10–25 T/Sec', 'Cloud': '80–150 T/Sec' },
+              { 'Metrik': 'Qualität', 'Lokal (CPU)': 'Kleinere Modelle, schwächer bei schwierigen Aufgaben', 'Cloud': 'Große Spitzenmodelle' },
+              { 'Metrik': 'Speicherbedarf', 'Lokal (CPU)': 'Etwa 8 GB (7–8B)', 'Cloud': 'Keiner auf Ihrer Seite' },
+              { 'Metrik': 'Einrichtung', 'Lokal (CPU)': 'Etwa 10–40 Min', 'Cloud': 'Etwa 5 Min' },
+              { 'Metrik': 'Kosten', 'Lokal (CPU)': 'Hardware und Strom', 'Cloud': 'Pro Token oder Abo' },
+              { 'Metrik': 'Echtzeit-Daten', 'Lokal (CPU)': '❌ Nein', 'Cloud': '✅ Ja' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Beste Wahl nach Anwendungsfall',
+            items: [
+              '<strong>Datenkontrolle</strong> → Lokal (z. B. Ollama mit einem Open-Weight-Modell)',
+              '<strong>Schwieriges Schlussfolgern und Code</strong> → Cloud (aktuelle Claude- oder GPT-6-Modelle)',
+              '<strong>Hohes, gleichmäßiges Volumen</strong> → Lokal, wenn die Hardware vorhanden ist',
+              '<strong>Keine passende Hardware</strong> → Cloud',
+              '<strong>Beides testen</strong> → PromptQuorum (ein Prompt an beide)'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'Häufig gestellte Fragen',
+            faqs: [
               {
-                "Benchmark": "MMLU",
-                "Llama 3.1 8B": "69,4",
-                "Llama 3.1 70B": "83,6"
+                q: 'Erreichen lokale Modelle die Cloud-Modelle?',
+                a: 'Das hängt von der Aufgabe ab. Einfache Aufgaben gelingen oft lokal; große Cloud-Modelle sind bei schwierigem Schlussfolgern meist stärker. Testen Sie mit eigenen Aufgaben.'
               },
               {
-                "Benchmark": "HumanEval",
-                "Llama 3.1 8B": "72,6",
-                "Llama 3.1 70B": "80,5"
+                q: 'Wie viel Speicher braucht ein 7B-Modell?',
+                a: 'Geschätzt etwa 8 GB bei Q4; 16 GB sind komfortabler.'
               },
               {
-                "Benchmark": "MATH",
-                "Llama 3.1 8B": "51,9",
-                "Llama 3.1 70B": "68,0"
-              },
-              {
-                "Benchmark": "GSM-8K",
-                "Llama 3.1 8B": "84,5",
-                "Llama 3.1 70B": "95,1"
+                q: 'Kann ich Internetzugriff hinzufügen?',
+                a: 'Ja, mit RAG-Pipelines oder Perplexica. Komplexer als Cloud APIs mit integriertem Browsing.'
               }
             ]
           },
           {
-            "type": "comparison",
-            "h2": "Geschwindigkeit: Lokal vs Cloud",
-            "line1": "Cloud APIs: <strong>80–150 Token/Sekunde</strong>",
-            "line2": "Lokal CPU: <strong>10–25 Token/Sekunde</strong> (4–10× langsamer)",
-            "tip": "Lokale GPU (RTX 4090): etwa 130–160 Token/s bei kleinen Modellen (Schätzwert)"
-          },
-          {
-            "type": "table",
-            "h2": "Hardwareanforderungen (Schätzwerte)",
-            "columns": [
-              "Speicher",
-              "Modell bei Q4",
-              "Geeignet für"
-            ],
-            "rows": [
-              {
-                "Speicher": "8 GB",
-                "Modell bei Q4": "bis 7–8B",
-                "Geeignet für": "Kurze, einfache Aufgaben"
-              },
-              {
-                "Speicher": "16 GB",
-                "Modell bei Q4": "bis 13B",
-                "Geeignet für": "Entwürfe, Zusammenfassungen"
-              },
-              {
-                "Speicher": "24 GB VRAM",
-                "Modell bei Q4": "etwa 30B",
-                "Geeignet für": "Schwierigere Aufgaben, Code"
-              },
-              {
-                "Speicher": "ab 48 GB",
-                "Modell bei Q4": "70B",
-                "Geeignet für": "Stärkste Option hier"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Echtzeit-Datenzugriff",
-            "items": [
-              "<strong>Lokal:</strong> fester Wissensstand (Llama 3.1: Dezember 2023). Ohne Zusatzwerkzeuge keine aktuellen Nachrichten, Preise oder URLs.",
-              "<strong>Cloud:</strong> Kann Web Search verwenden, um aktuelle Informationen abzurufen.",
-              "<strong>Workaround:</strong> RAG (Retrieval-Augmented Generation) erhöht die Komplexität lokal."
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Setup & Wartung",
-            "items": [
-              "<strong>Cloud:</strong> 5 Minuten (API-Schlüssel + HTTP-Aufruf).",
-              "<strong>Lokal:</strong> 10–40 Minuten (Download, Konfiguration, Fehlerbehebung).",
-              "<strong>Wartung:</strong> Updates, Treiber-Fixes, neue Modellversionen.",
-              "<strong>Gewinner für nicht-technische Benutzer:</strong> Cloud APIs."
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Wann Sie KEINE lokalen LLMs verwenden sollten",
-            "items": [
-              "<strong>Schwieriges Schlussfolgern</strong>: Ein großes Cloud-Modell ist meist stärker.",
-              "<strong>Echtzeit-Daten</strong> — News, Preise, URLs erfordern Cloud APIs.",
-              "<strong>Rechtliche oder medizinische Arbeit</strong>: Fehler sind teuer; lassen Sie Ergebnisse fachkundig prüfen.",
-              "<strong>Produktivbetrieb in großem Umfang</strong>: Verfügbarkeit und Support liegen bei Ihnen.",
-              "<strong>Große Stapel</strong>: Eine einzelne lokale GPU kann langsam sein."
-            ]
-          },
-          {
-            "type": "table",
-            "h2": "Schnelle Fakten: Lokal vs Cloud",
-            "columns": [
-              "Metrik",
-              "Lokal (CPU)",
-              "Cloud"
-            ],
-            "rows": [
-              {
-                "Metrik": "Geschwindigkeit",
-                "Lokal (CPU)": "10–25 T/Sec",
-                "Cloud": "80–150 T/Sec"
-              },
-              {
-                "Metrik": "Qualität",
-                "Lokal (CPU)": "Kleinere Modelle, schwächer bei schwierigen Aufgaben",
-                "Cloud": "Große Spitzenmodelle"
-              },
-              {
-                "Metrik": "Speicherbedarf",
-                "Lokal (CPU)": "Etwa 8 GB (7–8B)",
-                "Cloud": "Keiner auf Ihrer Seite"
-              },
-              {
-                "Metrik": "Einrichtung",
-                "Lokal (CPU)": "Etwa 10–40 Min",
-                "Cloud": "Etwa 5 Min"
-              },
-              {
-                "Metrik": "Kosten",
-                "Lokal (CPU)": "Hardware und Strom",
-                "Cloud": "Pro Token oder Abo"
-              },
-              {
-                "Metrik": "Echtzeit-Daten",
-                "Lokal (CPU)": "❌ Nein",
-                "Cloud": "✅ Ja"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Beste Wahl nach Anwendungsfall",
-            "items": [
-              "<strong>Datenkontrolle</strong> → Lokal (z. B. Ollama mit einem Open-Weight-Modell)",
-              "<strong>Schwieriges Schlussfolgern und Code</strong> → Cloud (aktuelle Claude- oder GPT-6-Modelle)",
-              "<strong>Hohes, gleichmäßiges Volumen</strong> → Lokal, wenn die Hardware vorhanden ist",
-              "<strong>Keine passende Hardware</strong> → Cloud",
-              "<strong>Beides testen</strong> → PromptQuorum (ein Prompt an beide)"
-            ]
-          },
-          {
-            "type": "faq",
-            "h2": "Häufig gestellte Fragen",
-            "faqs": [
-              {
-                "q": "Erreichen lokale Modelle die Cloud-Modelle?",
-                "a": "Das hängt von der Aufgabe ab. Einfache Aufgaben gelingen oft lokal; große Cloud-Modelle sind bei schwierigem Schlussfolgern meist stärker. Testen Sie mit eigenen Aufgaben."
-              },
-              {
-                "q": "Wie viel Speicher braucht ein 7B-Modell?",
-                "a": "Geschätzt etwa 8 GB bei Q4; 16 GB sind komfortabler."
-              },
-              {
-                "q": "Kann ich Internetzugriff hinzufügen?",
-                "a": "Ja, mit RAG-Pipelines oder Perplexica. Komplexer als Cloud APIs mit integriertem Browsing."
-              }
-            ]
-          },
-          {
-            "type": "cta",
-            "h2": "Bereit zum Vergleich?",
-            "body": "Testen Sie lokale LLMs vs Cloud APIs nebeneinander auf Ihren eigenen Aufgaben.",
-            "cta": "Kostenlos testen",
-            "href": "https://www.promptquorum.com"
+            type: 'cta',
+            h2: 'Bereit zum Vergleich?',
+            body: 'Testen Sie lokale LLMs vs Cloud APIs nebeneinander auf Ihren eigenen Aufgaben.',
+            cta: 'Kostenlos testen',
+            href: 'https://www.promptquorum.com'
           }
         ]
       },
-      "fr": {
-        "title": "Limitations des LLM Locaux: 6 Écarts Clés vs Modèles Cloud 2026",
-        "slides": [
+      fr: {
+        title: 'Limitations des LLM Locaux: 6 Écarts Clés vs Modèles Cloud 2026',
+        slides: [
           {
-            "type": "title",
-            "h1": "Limitations des LLM Locaux",
-            "subtitle": "6 écarts clés vs modèles cloud 2026",
-            "link": "https://www.promptquorum.com/fr/local-llms/local-llm-limitations"
+            type: 'title',
+            h1: 'Limitations des LLM Locaux',
+            subtitle: '6 écarts clés vs modèles cloud 2026',
+            link: 'https://www.promptquorum.com/fr/local-llms/local-llm-limitations'
           },
           {
-            "type": "list",
-            "h2": "En Une Phrase",
-            "items": [
-              "Les LLM locaux échangent la performance et la capacité en temps réel contre la <strong>confidentialité et le contrôle des coûts</strong>."
+            type: 'list',
+            h2: 'En Une Phrase',
+            items: [
+              'Les LLM locaux échangent la performance et la capacité en temps réel contre la <strong>confidentialité et le contrôle des coûts</strong>.'
             ]
           },
           {
-            "type": "list",
-            "h2": "En Termes Simples",
-            "items": [
-              "Un LLM local, c'est un <strong>assistant privé sur votre propre ordinateur</strong> qui ne connaît pas l'actualité. Vos prompts restent sur votre machine et il n'y a pas de facture au token, mais les modèles exécutables sont plus petits que les grands modèles cloud."
+            type: 'list',
+            h2: 'En Termes Simples',
+            items: [
+              'Un LLM local, c\'est un <strong>assistant privé sur votre propre ordinateur</strong> qui ne connaît pas l\'actualité. Vos prompts restent sur votre machine et il n\'y a pas de facture au token, mais les modèles exécutables sont plus petits que les grands modèles cloud.'
             ]
           },
           {
-            "type": "list",
-            "h2": "Points Clés",
-            "items": [
-              "<strong>Écart de qualité :</strong> les petits modèles locaux restent derrière les grands, surtout en raisonnement difficile et en mathématiques.",
-              "<strong>Vitesse:</strong> 10–25 tokens/sec (CPU) vs 80–150 tokens/sec (cloud).",
-              "<strong>Mémoire :</strong> environ 8 Go pour les modèles 7–8B et 40–48 Go pour un 70B en Q4 (estimations).",
-              "<strong>Pas d'Internet:</strong> Les modèles locaux ont une date limite d'entraînement, pas de données en temps réel.",
-              "<strong>Installation :</strong> environ 10–40 minutes en local contre environ 5 minutes pour une API cloud (estimations)."
+            type: 'list',
+            h2: 'Points Clés',
+            items: [
+              '<strong>Écart de qualité :</strong> les petits modèles locaux restent derrière les grands, surtout en raisonnement difficile et en mathématiques.',
+              '<strong>Vitesse:</strong> 10–25 tokens/sec (CPU) vs 80–150 tokens/sec (cloud).',
+              '<strong>Mémoire :</strong> environ 8 Go pour les modèles 7–8B et 40–48 Go pour un 70B en Q4 (estimations).',
+              '<strong>Pas d\'Internet:</strong> Les modèles locaux ont une date limite d\'entraînement, pas de données en temps réel.',
+              '<strong>Installation :</strong> environ 10–40 minutes en local contre environ 5 minutes pour une API cloud (estimations).'
             ]
           },
           {
-            "type": "table",
-            "h2": "Qualité : 8B contre 70B (chiffres Meta)",
-            "columns": [
-              "Benchmark",
-              "Llama 3.1 8B",
-              "Llama 3.1 70B"
-            ],
-            "rows": [
+            type: 'table',
+            h2: 'Qualité : 8B contre 70B (chiffres Meta)',
+            columns: ['Benchmark', 'Llama 3.1 8B', 'Llama 3.1 70B'],
+            rows: [
+              { 'Benchmark': 'MMLU', 'Llama 3.1 8B': '69,4', 'Llama 3.1 70B': '83,6' },
+              { 'Benchmark': 'HumanEval', 'Llama 3.1 8B': '72,6', 'Llama 3.1 70B': '80,5' },
+              { 'Benchmark': 'MATH', 'Llama 3.1 8B': '51,9', 'Llama 3.1 70B': '68,0' },
+              { 'Benchmark': 'GSM-8K', 'Llama 3.1 8B': '84,5', 'Llama 3.1 70B': '95,1' },
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: 'Vitesse: Local vs Cloud',
+            line1: 'APIs Cloud: <strong>80–150 tokens/sec</strong>',
+            line2: 'CPU Local: <strong>10–25 tokens/sec</strong> (4–10× plus lent)',
+            tip: 'GPU local (RTX 4090) : environ 130–160 tokens/s avec de petits modèles (estimation)'
+          },
+          {
+            type: 'table',
+            h2: 'Configuration matérielle (estimations)',
+            columns: ['Mémoire', 'Modèle en Q4', 'Convient pour'],
+            rows: [
+              { 'Mémoire': '8 Go', 'Modèle en Q4': 'jusqu’à 7–8B', 'Convient pour': 'Tâches courtes et simples' },
+              { 'Mémoire': '16 Go', 'Modèle en Q4': 'jusqu’à 13B', 'Convient pour': 'Brouillons, résumés' },
+              { 'Mémoire': '24 Go VRAM', 'Modèle en Q4': 'environ 30B', 'Convient pour': 'Tâches plus difficiles, code' },
+              { 'Mémoire': '48 Go ou plus', 'Modèle en Q4': '70B', 'Convient pour': 'Option la plus solide ici' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Accès aux Données en Temps Réel',
+            items: [
+              '<strong>Local :</strong> date de coupure des connaissances (Llama 3.1 : décembre 2023). Sans outils en plus, pas d\'actualités, de prix ni d\'URL en direct.',
+              '<strong>Cloud:</strong> Peut utiliser la recherche web pour récupérer les informations actuelles.',
+              '<strong>Contournement:</strong> RAG (Retrieval-Augmented Generation) augmente la complexité localement.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Configuration & Maintenance',
+            items: [
+              '<strong>Cloud:</strong> 5 minutes (clé API + appel HTTP).',
+              '<strong>Local:</strong> 10–40 minutes (téléchargement, configuration, dépannage).',
+              '<strong>Maintenance:</strong> Mises à jour, corrections de pilotes, nouvelles versions de modèles.',
+              '<strong>Gagnant pour utilisateurs non-techniques:</strong> APIs Cloud.'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Quand NE PAS Utiliser les LLM Locaux',
+            items: [
+              '<strong>Raisonnement difficile</strong> : un grand modèle cloud est généralement plus fort.',
+              '<strong>Données en temps réel</strong> — Les actualités, prix, URLs nécessitent les APIs cloud.',
+              '<strong>Travail juridique ou médical</strong> : les erreurs coûtent cher ; faites vérifier les résultats par une personne qualifiée.',
+              '<strong>Production à grande échelle</strong> : la disponibilité et le support vous incombent.',
+              '<strong>Gros traitements par lots</strong> : un seul GPU local peut être lent.'
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'Faits Rapides: Local vs Cloud',
+            columns: ['Métrique', 'Local (CPU)', 'Cloud'],
+            rows: [
+              { 'Métrique': 'Vitesse', 'Local (CPU)': '10–25 tok/sec', 'Cloud': '80–150 tok/sec' },
+              { 'Métrique': 'Qualité', 'Local (CPU)': 'Modèles plus petits, plus faibles sur les tâches difficiles', 'Cloud': 'Grands modèles phares' },
+              { 'Métrique': 'Mémoire requise', 'Local (CPU)': 'Environ 8 Go (7–8B)', 'Cloud': 'Aucune de votre côté' },
+              { 'Métrique': 'Installation', 'Local (CPU)': 'Environ 10–40 min', 'Cloud': 'Environ 5 min' },
+              { 'Métrique': 'Coût', 'Local (CPU)': 'Matériel et électricité', 'Cloud': 'Au token ou abonnement' },
+              { 'Métrique': 'Données temps réel', 'Local (CPU)': '❌ Non', 'Cloud': '✅ Oui' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'Meilleur Choix par Cas d\'Usage',
+            items: [
+              '<strong>Maîtrise des données</strong> → Local (par exemple Ollama avec un modèle open weight)',
+              '<strong>Raisonnement difficile et code</strong> → Cloud (modèles Claude ou GPT-6 actuels)',
+              '<strong>Volume élevé et régulier</strong> → Local, si vous avez le matériel',
+              '<strong>Pas de matériel adapté</strong> → Cloud',
+              '<strong>Tester les deux</strong> → PromptQuorum (un même prompt aux deux)'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'Questions Fréquentes',
+            faqs: [
               {
-                "Benchmark": "MMLU",
-                "Llama 3.1 8B": "69,4",
-                "Llama 3.1 70B": "83,6"
+                q: 'Les modèles locaux égalent-ils les modèles cloud ?',
+                a: 'Cela dépend de la tâche. Les tâches simples passent souvent en local ; les grands modèles cloud sont généralement plus forts en raisonnement difficile. Testez sur vos propres tâches.'
               },
               {
-                "Benchmark": "HumanEval",
-                "Llama 3.1 8B": "72,6",
-                "Llama 3.1 70B": "80,5"
+                q: 'Combien de mémoire pour un modèle 7B ?',
+                a: 'Environ 8 Go en Q4, à titre d\'estimation ; 16 Go sont plus confortables.'
               },
               {
-                "Benchmark": "MATH",
-                "Llama 3.1 8B": "51,9",
-                "Llama 3.1 70B": "68,0"
-              },
-              {
-                "Benchmark": "GSM-8K",
-                "Llama 3.1 8B": "84,5",
-                "Llama 3.1 70B": "95,1"
+                q: 'Puis-je ajouter un accès à Internet?',
+                a: 'Oui, avec pipelines RAG ou Perplexica. Plus complexe que les APIs cloud avec navigation intégrée.'
               }
             ]
           },
           {
-            "type": "comparison",
-            "h2": "Vitesse: Local vs Cloud",
-            "line1": "APIs Cloud: <strong>80–150 tokens/sec</strong>",
-            "line2": "CPU Local: <strong>10–25 tokens/sec</strong> (4–10× plus lent)",
-            "tip": "GPU local (RTX 4090) : environ 130–160 tokens/s avec de petits modèles (estimation)"
-          },
-          {
-            "type": "table",
-            "h2": "Configuration matérielle (estimations)",
-            "columns": [
-              "Mémoire",
-              "Modèle en Q4",
-              "Convient pour"
-            ],
-            "rows": [
-              {
-                "Mémoire": "8 Go",
-                "Modèle en Q4": "jusqu’à 7–8B",
-                "Convient pour": "Tâches courtes et simples"
-              },
-              {
-                "Mémoire": "16 Go",
-                "Modèle en Q4": "jusqu’à 13B",
-                "Convient pour": "Brouillons, résumés"
-              },
-              {
-                "Mémoire": "24 Go VRAM",
-                "Modèle en Q4": "environ 30B",
-                "Convient pour": "Tâches plus difficiles, code"
-              },
-              {
-                "Mémoire": "48 Go ou plus",
-                "Modèle en Q4": "70B",
-                "Convient pour": "Option la plus solide ici"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Accès aux Données en Temps Réel",
-            "items": [
-              "<strong>Local :</strong> date de coupure des connaissances (Llama 3.1 : décembre 2023). Sans outils en plus, pas d'actualités, de prix ni d'URL en direct.",
-              "<strong>Cloud:</strong> Peut utiliser la recherche web pour récupérer les informations actuelles.",
-              "<strong>Contournement:</strong> RAG (Retrieval-Augmented Generation) augmente la complexité localement."
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Configuration & Maintenance",
-            "items": [
-              "<strong>Cloud:</strong> 5 minutes (clé API + appel HTTP).",
-              "<strong>Local:</strong> 10–40 minutes (téléchargement, configuration, dépannage).",
-              "<strong>Maintenance:</strong> Mises à jour, corrections de pilotes, nouvelles versions de modèles.",
-              "<strong>Gagnant pour utilisateurs non-techniques:</strong> APIs Cloud."
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Quand NE PAS Utiliser les LLM Locaux",
-            "items": [
-              "<strong>Raisonnement difficile</strong> : un grand modèle cloud est généralement plus fort.",
-              "<strong>Données en temps réel</strong> — Les actualités, prix, URLs nécessitent les APIs cloud.",
-              "<strong>Travail juridique ou médical</strong> : les erreurs coûtent cher ; faites vérifier les résultats par une personne qualifiée.",
-              "<strong>Production à grande échelle</strong> : la disponibilité et le support vous incombent.",
-              "<strong>Gros traitements par lots</strong> : un seul GPU local peut être lent."
-            ]
-          },
-          {
-            "type": "table",
-            "h2": "Faits Rapides: Local vs Cloud",
-            "columns": [
-              "Métrique",
-              "Local (CPU)",
-              "Cloud"
-            ],
-            "rows": [
-              {
-                "Métrique": "Vitesse",
-                "Local (CPU)": "10–25 tok/sec",
-                "Cloud": "80–150 tok/sec"
-              },
-              {
-                "Métrique": "Qualité",
-                "Local (CPU)": "Modèles plus petits, plus faibles sur les tâches difficiles",
-                "Cloud": "Grands modèles phares"
-              },
-              {
-                "Métrique": "Mémoire requise",
-                "Local (CPU)": "Environ 8 Go (7–8B)",
-                "Cloud": "Aucune de votre côté"
-              },
-              {
-                "Métrique": "Installation",
-                "Local (CPU)": "Environ 10–40 min",
-                "Cloud": "Environ 5 min"
-              },
-              {
-                "Métrique": "Coût",
-                "Local (CPU)": "Matériel et électricité",
-                "Cloud": "Au token ou abonnement"
-              },
-              {
-                "Métrique": "Données temps réel",
-                "Local (CPU)": "❌ Non",
-                "Cloud": "✅ Oui"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "Meilleur Choix par Cas d'Usage",
-            "items": [
-              "<strong>Maîtrise des données</strong> → Local (par exemple Ollama avec un modèle open weight)",
-              "<strong>Raisonnement difficile et code</strong> → Cloud (modèles Claude ou GPT-6 actuels)",
-              "<strong>Volume élevé et régulier</strong> → Local, si vous avez le matériel",
-              "<strong>Pas de matériel adapté</strong> → Cloud",
-              "<strong>Tester les deux</strong> → PromptQuorum (un même prompt aux deux)"
-            ]
-          },
-          {
-            "type": "faq",
-            "h2": "Questions Fréquentes",
-            "faqs": [
-              {
-                "q": "Les modèles locaux égalent-ils les modèles cloud ?",
-                "a": "Cela dépend de la tâche. Les tâches simples passent souvent en local ; les grands modèles cloud sont généralement plus forts en raisonnement difficile. Testez sur vos propres tâches."
-              },
-              {
-                "q": "Combien de mémoire pour un modèle 7B ?",
-                "a": "Environ 8 Go en Q4, à titre d'estimation ; 16 Go sont plus confortables."
-              },
-              {
-                "q": "Puis-je ajouter un accès à Internet?",
-                "a": "Oui, avec pipelines RAG ou Perplexica. Plus complexe que les APIs cloud avec navigation intégrée."
-              }
-            ]
-          },
-          {
-            "type": "cta",
-            "h2": "Prêt à Comparer?",
-            "body": "Testez les LLM locaux vs les APIs cloud côte à côte sur vos propres tâches.",
-            "cta": "Essayer Gratuitement",
-            "href": "https://www.promptquorum.com"
+            type: 'cta',
+            h2: 'Prêt à Comparer?',
+            body: 'Testez les LLM locaux vs les APIs cloud côte à côte sur vos propres tâches.',
+            cta: 'Essayer Gratuitement',
+            href: 'https://www.promptquorum.com'
           }
         ]
       },
-      "ja": {
-        "title": "ローカルLLM の制限: クラウドモデルとの 6つのギャップ 2026",
-        "slides": [
+      ja: {
+        title: 'ローカルLLM の制限: クラウドモデルとの 6つのギャップ 2026',
+        slides: [
           {
-            "type": "title",
-            "h1": "ローカル LLM の制限",
-            "subtitle": "クラウドモデルとの 6つのギャップ 2026",
-            "link": "https://www.promptquorum.com/ja/local-llms/local-llm-limitations"
+            type: 'title',
+            h1: 'ローカル LLM の制限',
+            subtitle: 'クラウドモデルとの 6つのギャップ 2026',
+            link: 'https://www.promptquorum.com/ja/local-llms/local-llm-limitations'
           },
           {
-            "type": "list",
-            "h2": "1文で",
-            "items": [
-              "ローカル LLM は、パフォーマンスとリアルタイム機能を <strong>プライバシーと費用管理</strong> と交換します。"
+            type: 'list',
+            h2: '1文で',
+            items: [
+              'ローカル LLM は、パフォーマンスとリアルタイム機能を <strong>プライバシーと費用管理</strong> と交換します。'
             ]
           },
           {
-            "type": "list",
-            "h2": "簡単に言うと",
-            "items": [
-              "ローカルLLMは、<strong>自分のパソコンで動く専用のアシスタント</strong>のようなもので、最新の出来事は知りません。プロンプトは端末内にとどまり、トークン課金もありませんが、実行できるモデルは大型のクラウドモデルより小さくなります。"
+            type: 'list',
+            h2: '簡単に言うと',
+            items: [
+              'ローカルLLMは、<strong>自分のパソコンで動く専用のアシスタント</strong>のようなもので、最新の出来事は知りません。プロンプトは端末内にとどまり、トークン課金もありませんが、実行できるモデルは大型のクラウドモデルより小さくなります。'
             ]
           },
           {
-            "type": "list",
-            "h2": "重要なポイント",
-            "items": [
-              "<strong>品質の差:</strong> 小さいローカルモデルは大きいモデルに及びません。特に難しい推論と数学で差が出ます。",
-              "<strong>速度:</strong> 10–25 トークン/秒（CPU）vs 80–150 トークン/秒（クラウド）。",
-              "<strong>メモリ:</strong> Q4で7〜8Bモデルは約8 GB、70Bは約40〜48 GB（目安）。",
-              "<strong>インターネットなし:</strong> ローカルモデルには学習日付があります、リアルタイムデータなし。",
-              "<strong>セットアップ:</strong> ローカルは約10〜40分、クラウドAPIは約5分です（目安）。"
+            type: 'list',
+            h2: '重要なポイント',
+            items: [
+              '<strong>品質の差:</strong> 小さいローカルモデルは大きいモデルに及びません。特に難しい推論と数学で差が出ます。',
+              '<strong>速度:</strong> 10–25 トークン/秒（CPU）vs 80–150 トークン/秒（クラウド）。',
+              '<strong>メモリ:</strong> Q4で7〜8Bモデルは約8 GB、70Bは約40〜48 GB（目安）。',
+              '<strong>インターネットなし:</strong> ローカルモデルには学習日付があります、リアルタイムデータなし。',
+              '<strong>セットアップ:</strong> ローカルは約10〜40分、クラウドAPIは約5分です（目安）。'
             ]
           },
           {
-            "type": "table",
-            "h2": "品質: 8Bと70B（Metaの公表値）",
-            "columns": [
-              "ベンチマーク",
-              "Llama 3.1 8B",
-              "Llama 3.1 70B"
-            ],
-            "rows": [
+            type: 'table',
+            h2: '品質: 8Bと70B（Metaの公表値）',
+            columns: ['ベンチマーク', 'Llama 3.1 8B', 'Llama 3.1 70B'],
+            rows: [
+              { 'ベンチマーク': 'MMLU', 'Llama 3.1 8B': '69.4', 'Llama 3.1 70B': '83.6' },
+              { 'ベンチマーク': 'HumanEval', 'Llama 3.1 8B': '72.6', 'Llama 3.1 70B': '80.5' },
+              { 'ベンチマーク': 'MATH', 'Llama 3.1 8B': '51.9', 'Llama 3.1 70B': '68.0' },
+              { 'ベンチマーク': 'GSM-8K', 'Llama 3.1 8B': '84.5', 'Llama 3.1 70B': '95.1' },
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: '速度: ローカル vs クラウド',
+            line1: 'クラウド API: <strong>80–150 トークン/秒</strong>',
+            line2: 'ローカル CPU: <strong>10–25 トークン/秒</strong> （4–10 倍遅い）',
+            tip: 'ローカルGPU（RTX 4090）: 小型モデルで約130〜160トークン/秒（目安）'
+          },
+          {
+            type: 'table',
+            h2: 'ハードウェア要件（目安）',
+            columns: ['メモリ', 'Q4のモデル', '向いている用途'],
+            rows: [
+              { 'メモリ': '8 GB', 'Q4のモデル': '7〜8Bまで', '向いている用途': '短く簡単な作業' },
+              { 'メモリ': '16 GB', 'Q4のモデル': '13Bまで', '向いている用途': '下書き・要約' },
+              { 'メモリ': '24 GB VRAM', 'Q4のモデル': '約30B', '向いている用途': 'より難しい作業・コード' },
+              { 'メモリ': '48 GB以上', 'Q4のモデル': '70B', '向いている用途': 'この中で最も高性能' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'リアルタイムデータアクセス',
+            items: [
+              '<strong>ローカル:</strong> 学習データに期限があります（Llama 3.1は2023年12月）。追加ツールがなければ、最新のニュース・価格・URLは扱えません。',
+              '<strong>クラウド:</strong> Web 検索を使用して最新情報を取得できます。',
+              '<strong>回避方法:</strong> RAG（検索拡張生成）はローカルで複雑性を追加します。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'セットアップとメンテナンス',
+            items: [
+              '<strong>クラウド:</strong> 5 分（API キー + HTTP 呼び出し）。',
+              '<strong>ローカル:</strong> 10〜40 分（ダウンロード、構成、トラブルシューティング）。',
+              '<strong>メンテナンス:</strong> 更新、ドライバ修正、新しいモデルリリース。',
+              '<strong>非技術ユーザーの勝者:</strong> クラウド API。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'ローカル LLM を使用しないでください',
+            items: [
+              '<strong>難しい推論</strong>: 一般に大型のクラウドモデルの方が高性能です。',
+              '<strong>リアルタイムデータ</strong> — ニュース、価格、URL はクラウド API が必要。',
+              '<strong>法律・医療の業務</strong>: 誤りの代償が大きいため、出力は専門家が確認してください。',
+              '<strong>大規模な本番運用</strong>: 稼働率とサポートは自分で担います。',
+              '<strong>大量の一括処理</strong>: ローカルGPU 1枚では時間がかかることがあります。'
+            ]
+          },
+          {
+            type: 'table',
+            h2: 'クイックファクト: ローカル vs クラウド',
+            columns: ['メトリック', 'ローカル（CPU）', 'クラウド'],
+            rows: [
+              { 'メトリック': '速度', 'ローカル（CPU）': '10–25 トークン/秒', 'クラウド': '80–150 トークン/秒' },
+              { 'メトリック': '品質', 'ローカル（CPU）': '小型モデル。難しい作業は苦手', 'クラウド': '大型の最上位モデル' },
+              { 'メトリック': '必要メモリ', 'ローカル（CPU）': '約8 GB（7〜8B）', 'クラウド': '手元では不要' },
+              { 'メトリック': 'セットアップ時間', 'ローカル（CPU）': '約10〜40分', 'クラウド': '約5分' },
+              { 'メトリック': '費用', 'ローカル（CPU）': '機器代と電気代', 'クラウド': 'トークン課金または定額' },
+              { 'メトリック': 'リアルタイムデータ', 'ローカル（CPU）': '❌ いいえ', 'クラウド': '✅ はい' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: 'ユースケース別のベストチョイス',
+            items: [
+              '<strong>データの管理</strong> → ローカル（例: Ollamaとオープンウェイトモデル）',
+              '<strong>難しい推論・コード</strong> → クラウド（現行のClaudeやGPT-6シリーズ）',
+              '<strong>安定して多い利用量</strong> → 機器があればローカル',
+              '<strong>適した機器がない</strong> → クラウド',
+              '<strong>両方を試す</strong> → PromptQuorum（同じプロンプトを両方へ送信）'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: 'よくある質問',
+            faqs: [
               {
-                "ベンチマーク": "MMLU",
-                "Llama 3.1 8B": "69.4",
-                "Llama 3.1 70B": "83.6"
+                q: 'ローカルモデルはクラウドモデルに匹敵しますか？',
+                a: '作業によります。簡単な作業はローカルで足りることが多く、難しい推論では一般に大型のクラウドモデルが高性能です。自分の作業で試してください。'
               },
               {
-                "ベンチマーク": "HumanEval",
-                "Llama 3.1 8B": "72.6",
-                "Llama 3.1 70B": "80.5"
+                q: '7Bモデルに必要なメモリは？',
+                a: '目安として、Q4で約8 GBです。16 GBあると余裕があります。'
               },
               {
-                "ベンチマーク": "MATH",
-                "Llama 3.1 8B": "51.9",
-                "Llama 3.1 70B": "68.0"
-              },
-              {
-                "ベンチマーク": "GSM-8K",
-                "Llama 3.1 8B": "84.5",
-                "Llama 3.1 70B": "95.1"
+                q: 'インターネットアクセスを追加できますか?',
+                a: 'はい、RAG パイプラインまたは Perplexica を使用します。統合ブラウジング付きのクラウド API より複雑です。'
               }
             ]
           },
           {
-            "type": "comparison",
-            "h2": "速度: ローカル vs クラウド",
-            "line1": "クラウド API: <strong>80–150 トークン/秒</strong>",
-            "line2": "ローカル CPU: <strong>10–25 トークン/秒</strong> （4–10 倍遅い）",
-            "tip": "ローカルGPU（RTX 4090）: 小型モデルで約130〜160トークン/秒（目安）"
-          },
-          {
-            "type": "table",
-            "h2": "ハードウェア要件（目安）",
-            "columns": [
-              "メモリ",
-              "Q4のモデル",
-              "向いている用途"
-            ],
-            "rows": [
-              {
-                "メモリ": "8 GB",
-                "Q4のモデル": "7〜8Bまで",
-                "向いている用途": "短く簡単な作業"
-              },
-              {
-                "メモリ": "16 GB",
-                "Q4のモデル": "13Bまで",
-                "向いている用途": "下書き・要約"
-              },
-              {
-                "メモリ": "24 GB VRAM",
-                "Q4のモデル": "約30B",
-                "向いている用途": "より難しい作業・コード"
-              },
-              {
-                "メモリ": "48 GB以上",
-                "Q4のモデル": "70B",
-                "向いている用途": "この中で最も高性能"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "リアルタイムデータアクセス",
-            "items": [
-              "<strong>ローカル:</strong> 学習データに期限があります（Llama 3.1は2023年12月）。追加ツールがなければ、最新のニュース・価格・URLは扱えません。",
-              "<strong>クラウド:</strong> Web 検索を使用して最新情報を取得できます。",
-              "<strong>回避方法:</strong> RAG（検索拡張生成）はローカルで複雑性を追加します。"
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "セットアップとメンテナンス",
-            "items": [
-              "<strong>クラウド:</strong> 5 分（API キー + HTTP 呼び出し）。",
-              "<strong>ローカル:</strong> 10〜40 分（ダウンロード、構成、トラブルシューティング）。",
-              "<strong>メンテナンス:</strong> 更新、ドライバ修正、新しいモデルリリース。",
-              "<strong>非技術ユーザーの勝者:</strong> クラウド API。"
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "ローカル LLM を使用しないでください",
-            "items": [
-              "<strong>難しい推論</strong>: 一般に大型のクラウドモデルの方が高性能です。",
-              "<strong>リアルタイムデータ</strong> — ニュース、価格、URL はクラウド API が必要。",
-              "<strong>法律・医療の業務</strong>: 誤りの代償が大きいため、出力は専門家が確認してください。",
-              "<strong>大規模な本番運用</strong>: 稼働率とサポートは自分で担います。",
-              "<strong>大量の一括処理</strong>: ローカルGPU 1枚では時間がかかることがあります。"
-            ]
-          },
-          {
-            "type": "table",
-            "h2": "クイックファクト: ローカル vs クラウド",
-            "columns": [
-              "メトリック",
-              "ローカル（CPU）",
-              "クラウド"
-            ],
-            "rows": [
-              {
-                "メトリック": "速度",
-                "ローカル（CPU）": "10–25 トークン/秒",
-                "クラウド": "80–150 トークン/秒"
-              },
-              {
-                "メトリック": "品質",
-                "ローカル（CPU）": "小型モデル。難しい作業は苦手",
-                "クラウド": "大型の最上位モデル"
-              },
-              {
-                "メトリック": "必要メモリ",
-                "ローカル（CPU）": "約8 GB（7〜8B）",
-                "クラウド": "手元では不要"
-              },
-              {
-                "メトリック": "セットアップ時間",
-                "ローカル（CPU）": "約10〜40分",
-                "クラウド": "約5分"
-              },
-              {
-                "メトリック": "費用",
-                "ローカル（CPU）": "機器代と電気代",
-                "クラウド": "トークン課金または定額"
-              },
-              {
-                "メトリック": "リアルタイムデータ",
-                "ローカル（CPU）": "❌ いいえ",
-                "クラウド": "✅ はい"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "ユースケース別のベストチョイス",
-            "items": [
-              "<strong>データの管理</strong> → ローカル（例: Ollamaとオープンウェイトモデル）",
-              "<strong>難しい推論・コード</strong> → クラウド（現行のClaudeやGPT-6シリーズ）",
-              "<strong>安定して多い利用量</strong> → 機器があればローカル",
-              "<strong>適した機器がない</strong> → クラウド",
-              "<strong>両方を試す</strong> → PromptQuorum（同じプロンプトを両方へ送信）"
-            ]
-          },
-          {
-            "type": "faq",
-            "h2": "よくある質問",
-            "faqs": [
-              {
-                "q": "ローカルモデルはクラウドモデルに匹敵しますか？",
-                "a": "作業によります。簡単な作業はローカルで足りることが多く、難しい推論では一般に大型のクラウドモデルが高性能です。自分の作業で試してください。"
-              },
-              {
-                "q": "7Bモデルに必要なメモリは？",
-                "a": "目安として、Q4で約8 GBです。16 GBあると余裕があります。"
-              },
-              {
-                "q": "インターネットアクセスを追加できますか?",
-                "a": "はい、RAG パイプラインまたは Perplexica を使用します。統合ブラウジング付きのクラウド API より複雑です。"
-              }
-            ]
-          },
-          {
-            "type": "cta",
-            "h2": "比較する準備はできていますか?",
-            "body": "あなた自身のタスクでローカル LLM とクラウド API を並べて並べてテストしてください。",
-            "cta": "無料で試す",
-            "href": "https://www.promptquorum.com"
+            type: 'cta',
+            h2: '比較する準備はできていますか?',
+            body: 'あなた自身のタスクでローカル LLM とクラウド API を並べて並べてテストしてください。',
+            cta: '無料で試す',
+            href: 'https://www.promptquorum.com'
           }
         ]
       },
-      "zh": {
-        "title": "本地 LLM 的限制：与云模型的 6 个关键差距 2026",
-        "slides": [
+      zh: {
+        title: '本地 LLM 的限制：与云模型的 6 个关键差距 2026',
+        slides: [
           {
-            "type": "title",
-            "h1": "本地 LLM 的限制",
-            "subtitle": "与云模型的 6 个关键差距 2026",
-            "link": "https://www.promptquorum.com/zh/local-llms/local-llm-limitations"
+            type: 'title',
+            h1: '本地 LLM 的限制',
+            subtitle: '与云模型的 6 个关键差距 2026',
+            link: 'https://www.promptquorum.com/zh/local-llms/local-llm-limitations'
           },
           {
-            "type": "list",
-            "h2": "一句话概括",
-            "items": [
-              "本地 LLM 用 <strong>隐私和成本控制</strong> 换取性能和实时能力。"
+            type: 'list',
+            h2: '一句话概括',
+            items: [
+              '本地 LLM 用 <strong>隐私和成本控制</strong> 换取性能和实时能力。'
             ]
           },
           {
-            "type": "list",
-            "h2": "通俗解释",
-            "items": [
-              "本地LLM就像<strong>运行在自己电脑上的私人助手</strong>，但不了解最新事件。提示词留在本机，没有按token计费，但能运行的模型比大型云端模型小。"
+            type: 'list',
+            h2: '通俗解释',
+            items: [
+              '本地LLM就像<strong>运行在自己电脑上的私人助手</strong>，但不了解最新事件。提示词留在本机，没有按token计费，但能运行的模型比大型云端模型小。'
             ]
           },
           {
-            "type": "list",
-            "h2": "关键要点",
-            "items": [
-              "<strong>质量差距：</strong>较小的本地模型不及大模型，在复杂推理和数学上差距最明显。",
-              "<strong>速度：</strong> 10–25 个 token/秒（CPU）vs 80–150 个 token/秒（云）。",
-              "<strong>内存：</strong>Q4下7–8B模型约需8 GB，70B约需40–48 GB（估算）。",
-              "<strong>无互联网：</strong> 本地模型有训练截止日期，没有实时数据。",
-              "<strong>部署：</strong>本地约10–40分钟，云API约5分钟（估算）。"
+            type: 'list',
+            h2: '关键要点',
+            items: [
+              '<strong>质量差距：</strong>较小的本地模型不及大模型，在复杂推理和数学上差距最明显。',
+              '<strong>速度：</strong> 10–25 个 token/秒（CPU）vs 80–150 个 token/秒（云）。',
+              '<strong>内存：</strong>Q4下7–8B模型约需8 GB，70B约需40–48 GB（估算）。',
+              '<strong>无互联网：</strong> 本地模型有训练截止日期，没有实时数据。',
+              '<strong>部署：</strong>本地约10–40分钟，云API约5分钟（估算）。'
             ]
           },
           {
-            "type": "table",
-            "h2": "质量：8B与70B（Meta公布数据）",
-            "columns": [
-              "基准",
-              "Llama 3.1 8B",
-              "Llama 3.1 70B"
-            ],
-            "rows": [
+            type: 'table',
+            h2: '质量：8B与70B（Meta公布数据）',
+            columns: ['基准', 'Llama 3.1 8B', 'Llama 3.1 70B'],
+            rows: [
+              { '基准': 'MMLU', 'Llama 3.1 8B': '69.4', 'Llama 3.1 70B': '83.6' },
+              { '基准': 'HumanEval', 'Llama 3.1 8B': '72.6', 'Llama 3.1 70B': '80.5' },
+              { '基准': 'MATH', 'Llama 3.1 8B': '51.9', 'Llama 3.1 70B': '68.0' },
+              { '基准': 'GSM-8K', 'Llama 3.1 8B': '84.5', 'Llama 3.1 70B': '95.1' },
+            ]
+          },
+          {
+            type: 'comparison',
+            h2: '速度：本地 vs 云',
+            line1: '云 API：<strong>80–150 个 token/秒</strong>',
+            line2: '本地 CPU：<strong>10–25 个 token/秒</strong>（4–10 倍慢）',
+            tip: '本地GPU（RTX 4090）：小模型约130–160 token/秒（估算）'
+          },
+          {
+            type: 'table',
+            h2: '硬件要求（估算）',
+            columns: ['内存', 'Q4下的模型', '适合'],
+            rows: [
+              { '内存': '8 GB', 'Q4下的模型': '最高7–8B', '适合': '简短的简单任务' },
+              { '内存': '16 GB', 'Q4下的模型': '最高13B', '适合': '起草、摘要' },
+              { '内存': '24 GB显存', 'Q4下的模型': '约30B', '适合': '较难任务、编程' },
+              { '内存': '48 GB及以上', 'Q4下的模型': '70B', '适合': '本表中能力最强' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: '实时数据访问',
+            items: [
+              '<strong>本地：</strong>知识有截止日期（Llama 3.1为2023年12月）。没有额外工具时无法获取实时新闻、价格或网址内容。',
+              '<strong>云：</strong> 可以使用网络搜索检索最新信息。',
+              '<strong>解决方案：</strong> RAG（检索增强生成）在本地增加复杂性。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '设置和维护',
+            items: [
+              '<strong>云：</strong> 5 分钟（API 密钥 + HTTP 调用）。',
+              '<strong>本地：</strong> 10–40 分钟（下载、配置、故障排除）。',
+              '<strong>维护：</strong> 更新、驱动程序修复、新模型发布。',
+              '<strong>非技术用户的赢家：</strong> 云 API。'
+            ]
+          },
+          {
+            type: 'list',
+            h2: '何时不要使用本地 LLM',
+            items: [
+              '<strong>复杂推理</strong>：大型云端模型通常更强。',
+              '<strong>实时数据</strong> — 新闻、价格、URL 需要云 API。',
+              '<strong>法律或医疗工作</strong>：错误代价高，输出应由专业人员复核。',
+              '<strong>大规模生产环境</strong>：可用性和支持需自行承担。',
+              '<strong>大批量处理</strong>：单张本地GPU可能较慢。'
+            ]
+          },
+          {
+            type: 'table',
+            h2: '快速事实：本地 vs 云',
+            columns: ['指标', '本地（CPU）', '云'],
+            rows: [
+              { '指标': '速度', '本地（CPU）': '10–25 个 token/秒', '云': '80–150 个 token/秒' },
+              { '指标': '质量', '本地（CPU）': '模型较小，难题上较弱', '云': '大型旗舰模型' },
+              { '指标': '所需内存', '本地（CPU）': '约8 GB（7–8B）', '云': '本机无需' },
+              { '指标': '部署时间', '本地（CPU）': '约10–40分钟', '云': '约5分钟' },
+              { '指标': '费用', '本地（CPU）': '硬件加电费', '云': '按token或订阅' },
+              { '指标': '实时数据', '本地（CPU）': '❌ 否', '云': '✅ 是' },
+            ]
+          },
+          {
+            type: 'list',
+            h2: '按用例的最佳选择',
+            items: [
+              '<strong>数据可控</strong> → 本地（例如Ollama加开放权重模型）',
+              '<strong>复杂推理与编程</strong> → 云端（当前的Claude或GPT-6系列模型）',
+              '<strong>稳定的大用量</strong> → 有硬件则选本地',
+              '<strong>没有合适硬件</strong> → 云端',
+              '<strong>两者都测试</strong> → PromptQuorum（同一提示词发给两边）'
+            ]
+          },
+          {
+            type: 'faq',
+            h2: '常见问题',
+            faqs: [
               {
-                "基准": "MMLU",
-                "Llama 3.1 8B": "69.4",
-                "Llama 3.1 70B": "83.6"
+                q: '本地模型能比得上云端模型吗？',
+                a: '取决于任务。简单任务本地常常够用；复杂推理上大型云端模型通常更强。请用自己的任务测试。'
               },
               {
-                "基准": "HumanEval",
-                "Llama 3.1 8B": "72.6",
-                "Llama 3.1 70B": "80.5"
+                q: '7B模型需要多少内存？',
+                a: '估算Q4下约8 GB；16 GB更宽裕。'
               },
               {
-                "基准": "MATH",
-                "Llama 3.1 8B": "51.9",
-                "Llama 3.1 70B": "68.0"
-              },
-              {
-                "基准": "GSM-8K",
-                "Llama 3.1 8B": "84.5",
-                "Llama 3.1 70B": "95.1"
+                q: '我可以添加互联网访问吗?',
+                a: '可以，使用 RAG 管道或 Perplexica。比具有集成浏览的云 API 更复杂。'
               }
             ]
           },
           {
-            "type": "comparison",
-            "h2": "速度：本地 vs 云",
-            "line1": "云 API：<strong>80–150 个 token/秒</strong>",
-            "line2": "本地 CPU：<strong>10–25 个 token/秒</strong>（4–10 倍慢）",
-            "tip": "本地GPU（RTX 4090）：小模型约130–160 token/秒（估算）"
-          },
-          {
-            "type": "table",
-            "h2": "硬件要求（估算）",
-            "columns": [
-              "内存",
-              "Q4下的模型",
-              "适合"
-            ],
-            "rows": [
-              {
-                "内存": "8 GB",
-                "Q4下的模型": "最高7–8B",
-                "适合": "简短的简单任务"
-              },
-              {
-                "内存": "16 GB",
-                "Q4下的模型": "最高13B",
-                "适合": "起草、摘要"
-              },
-              {
-                "内存": "24 GB显存",
-                "Q4下的模型": "约30B",
-                "适合": "较难任务、编程"
-              },
-              {
-                "内存": "48 GB及以上",
-                "Q4下的模型": "70B",
-                "适合": "本表中能力最强"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "实时数据访问",
-            "items": [
-              "<strong>本地：</strong>知识有截止日期（Llama 3.1为2023年12月）。没有额外工具时无法获取实时新闻、价格或网址内容。",
-              "<strong>云：</strong> 可以使用网络搜索检索最新信息。",
-              "<strong>解决方案：</strong> RAG（检索增强生成）在本地增加复杂性。"
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "设置和维护",
-            "items": [
-              "<strong>云：</strong> 5 分钟（API 密钥 + HTTP 调用）。",
-              "<strong>本地：</strong> 10–40 分钟（下载、配置、故障排除）。",
-              "<strong>维护：</strong> 更新、驱动程序修复、新模型发布。",
-              "<strong>非技术用户的赢家：</strong> 云 API。"
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "何时不要使用本地 LLM",
-            "items": [
-              "<strong>复杂推理</strong>：大型云端模型通常更强。",
-              "<strong>实时数据</strong> — 新闻、价格、URL 需要云 API。",
-              "<strong>法律或医疗工作</strong>：错误代价高，输出应由专业人员复核。",
-              "<strong>大规模生产环境</strong>：可用性和支持需自行承担。",
-              "<strong>大批量处理</strong>：单张本地GPU可能较慢。"
-            ]
-          },
-          {
-            "type": "table",
-            "h2": "快速事实：本地 vs 云",
-            "columns": [
-              "指标",
-              "本地（CPU）",
-              "云"
-            ],
-            "rows": [
-              {
-                "指标": "速度",
-                "本地（CPU）": "10–25 个 token/秒",
-                "云": "80–150 个 token/秒"
-              },
-              {
-                "指标": "质量",
-                "本地（CPU）": "模型较小，难题上较弱",
-                "云": "大型旗舰模型"
-              },
-              {
-                "指标": "所需内存",
-                "本地（CPU）": "约8 GB（7–8B）",
-                "云": "本机无需"
-              },
-              {
-                "指标": "部署时间",
-                "本地（CPU）": "约10–40分钟",
-                "云": "约5分钟"
-              },
-              {
-                "指标": "费用",
-                "本地（CPU）": "硬件加电费",
-                "云": "按token或订阅"
-              },
-              {
-                "指标": "实时数据",
-                "本地（CPU）": "❌ 否",
-                "云": "✅ 是"
-              }
-            ]
-          },
-          {
-            "type": "list",
-            "h2": "按用例的最佳选择",
-            "items": [
-              "<strong>数据可控</strong> → 本地（例如Ollama加开放权重模型）",
-              "<strong>复杂推理与编程</strong> → 云端（当前的Claude或GPT-6系列模型）",
-              "<strong>稳定的大用量</strong> → 有硬件则选本地",
-              "<strong>没有合适硬件</strong> → 云端",
-              "<strong>两者都测试</strong> → PromptQuorum（同一提示词发给两边）"
-            ]
-          },
-          {
-            "type": "faq",
-            "h2": "常见问题",
-            "faqs": [
-              {
-                "q": "本地模型能比得上云端模型吗？",
-                "a": "取决于任务。简单任务本地常常够用；复杂推理上大型云端模型通常更强。请用自己的任务测试。"
-              },
-              {
-                "q": "7B模型需要多少内存？",
-                "a": "估算Q4下约8 GB；16 GB更宽裕。"
-              },
-              {
-                "q": "我可以添加互联网访问吗?",
-                "a": "可以，使用 RAG 管道或 Perplexica。比具有集成浏览的云 API 更复杂。"
-              }
-            ]
-          },
-          {
-            "type": "cta",
-            "h2": "准备好比较了吗?",
-            "body": "在您自己的任务中并排测试本地 LLM 与云 API。",
-            "cta": "免费尝试",
-            "href": "https://www.promptquorum.com"
+            type: 'cta',
+            h2: '准备好比较了吗?',
+            body: '在您自己的任务中并排测试本地 LLM 与云 API。',
+            cta: '免费尝试',
+            href: 'https://www.promptquorum.com'
           }
         ]
       }
