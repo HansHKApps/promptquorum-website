@@ -770,7 +770,7 @@
       ]
     },
     "best-local-llm-frontends": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -2041,7 +2041,7 @@
       ]
     },
     "open-webui-vs-sillytavern": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -5232,7 +5232,7 @@
       "images": []
     },
     "anythingllm-vs-privategpt-vs-openwebui-rag": {
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -9468,7 +9468,7 @@
       "images": []
     },
     "piper-vs-kokoro-tts": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -9558,7 +9558,7 @@
       "images": []
     },
     "best-local-tts-raspberry-pi": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
