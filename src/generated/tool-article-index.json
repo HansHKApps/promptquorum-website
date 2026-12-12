@@ -11,6 +11,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-local-llms-2026",
+        "title": "Best Local LLMs in 2026: Qwen3.8-27B, Gemma 4, and Phi-4-mini Ranked",
+        "url": "/local-llms/best-local-llms-2026",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-llms-for-coding",
         "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
         "url": "/local-llms/best-local-llms-for-coding",
@@ -70,14 +78,6 @@
         "slug": "pagegrok-review",
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vanta-client-review",
-        "title": "Vanta Review: Local AI and Self-Hosted Chat for iPhone and iPad",
-        "url": "/power-local-llm/vanta-client-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -1447,6 +1447,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "swerve-ai-review",
+        "title": "Swerve Review: AI Story and Character Chat for iPhone",
+        "url": "/power-local-llm/swerve-ai-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agnai-review",
         "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
         "url": "/power-local-llm/agnai-review",
@@ -1459,14 +1467,6 @@
         "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
         "url": "/local-llms/sillytavern-review",
         "dateModified": "2026-11-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swerve-ai-review",
-        "title": "Swerve Review: AI Story and Character Chat for iPhone",
-        "url": "/power-local-llm/swerve-ai-review",
-        "dateModified": "2026-11-06",
         "tier": "about"
       },
       {
@@ -8297,6 +8297,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "swerve-ai-review",
+        "title": "Swerve Review: AI Story and Character Chat for iPhone",
+        "url": "/power-local-llm/swerve-ai-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-creative-writing",
         "title": "Best Local LLMs for Creative Writing (2026): Fiction, Dialogue & Worldbuilding",
         "url": "/power-local-llm/best-local-llm-creative-writing",
@@ -8309,14 +8317,6 @@
         "title": "RisuAI Review: Open-Source Roleplay Chat Client",
         "url": "/power-local-llm/risuai-review",
         "dateModified": "2026-11-21",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-prompts-for-fiction-writers",
-        "title": "Local LLM Prompts for Fiction Writers: 15 Templates & Techniques (2026)",
-        "url": "/power-local-llm/local-llm-prompts-for-fiction-writers",
-        "dateModified": "2026-11-06",
         "tier": "mentioned"
       }
     ],
@@ -8331,6 +8331,14 @@
         "title": "RisuAI Review: Open-Source Roleplay Chat Client",
         "url": "/power-local-llm/risuai-review",
         "dateModified": "2026-11-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "swerve-ai-review",
+        "title": "Swerve Review: AI Story and Character Chat for iPhone",
+        "url": "/power-local-llm/swerve-ai-review",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -8371,14 +8379,6 @@
         "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
         "url": "/local-llms/sillytavern-review",
         "dateModified": "2026-11-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swerve-ai-review",
-        "title": "Swerve Review: AI Story and Character Chat for iPhone",
-        "url": "/power-local-llm/swerve-ai-review",
-        "dateModified": "2026-11-06",
         "tier": "about"
       },
       {
@@ -10729,6 +10729,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "swerve-ai-review",
+        "title": "Swerve Review: AI Story and Character Chat for iPhone",
+        "url": "/power-local-llm/swerve-ai-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "anythingllm-mobile-review",
         "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
         "url": "/power-local-llm/anythingllm-mobile-review",
@@ -10764,14 +10772,6 @@
         "slug": "pocketpal-ai-review",
         "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
         "url": "/power-local-llm/pocketpal-ai-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "whispy-review",
-        "title": "Whispy Review: Private Audio Transcription for Mac and Windows",
-        "url": "/power-local-llm/whispy-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }

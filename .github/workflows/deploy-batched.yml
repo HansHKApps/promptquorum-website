@@ -65,8 +65,12 @@ jobs:
             | grep -vE '^(docs/|\.github/)|\.md$|^src/data/seo-changelog\.json$|^src/generated/home-content-feed\.json$' || true)
           n=$(printf '%s\n' "$changed" | sed '/^$/d' | wc -l | tr -d ' ')
           echo "Last deploy: $last ($age_days days ago); $n deployable file(s) changed since."
+          # Minimum 3 hours between production builds (same rule as scripts/deploy.sh).
+          recent=$(git log -1 --fixed-strings --grep='[force-deploy]' --since='3 hours ago' --format=%h)
           if [ "${{ github.event.inputs.force || 'false' }}" = "true" ]; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"; echo "reason=manual force" >> "$GITHUB_OUTPUT"
+          elif [ -n "$recent" ]; then
+            echo "deploy=false" >> "$GITHUB_OUTPUT"; echo "reason=deploy $recent is under 3 hours old" >> "$GITHUB_OUTPUT"
           elif [ "$n" -gt 0 ]; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"; echo "reason=$n changed file(s) since last deploy" >> "$GITHUB_OUTPUT"
           elif [ "$age_days" -ge "$HEARTBEAT_DAYS" ]; then

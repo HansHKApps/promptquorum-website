@@ -373,6 +373,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Pushing/merging to `main` NEVER deploys by itself — `scripts/vercel-ignore-build-step.sh` skips every production build that lacks `[force-deploy]`. Sessions merge to main freely (`scripts/session.sh finish`) and must **never** put `[force-deploy]` in a commit message. When the owner says "ship"/"deploy"/"go live", run `scripts/deploy.sh` once — it pushes one empty `[force-deploy]` commit, which builds everything accumulated on main as a single production deployment. Right after it, in the same step, run `npm run seo:log -- --mark-deployed --all-pending --date <today YYYY-MM-DD>` so the logged SEO changes start their T+14/T+28 clocks (no separate ask; if the deploy was skipped or failed, do not run it). Commit the updated `src/data/seo-changelog.json` like any other change.
 
+**3-hour gap (owner rule 2026-12-12, cost):** `scripts/deploy.sh` refuses to deploy if the last production build was triggered less than 3 hours ago. When it refuses, report the remaining minutes and stop. Use `scripts/deploy.sh --force` only when the owner explicitly asks to force the deploy; a plain "deploy" or "ship" is not a force. Never get around the gap by writing a deploy commit by hand.
+
 ## GSC data before page edits (standing rule, owner 2026-11-02)
 
 The `gsc` MCP tool is connected. I never paste GSC data by hand; Claude pulls it. Whenever I ask to update, rewrite or optimise a specific page (including `/updater` and `/geo-meta-optimizer` runs):
