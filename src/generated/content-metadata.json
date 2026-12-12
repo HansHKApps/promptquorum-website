@@ -7897,7 +7897,7 @@
       "images": []
     },
     "dspy-review": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -8617,7 +8617,7 @@
       "images": []
     },
     "docker-model-runner-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -9828,7 +9828,7 @@
       "images": []
     },
     "foundry-local-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -10098,7 +10098,7 @@
       "images": []
     },
     "litellm-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-14",
       "hasSections": true,
@@ -10440,7 +10440,7 @@
       "images": []
     },
     "llm-hub-review": {
-      "dateModified": "2026-10-03",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-03",
       "hasSections": true,
@@ -11682,7 +11682,7 @@
       "images": []
     },
     "facet-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-28",
       "hasSections": true,
@@ -14256,7 +14256,7 @@
       "images": []
     },
     "milvus-review": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-18",
       "hasSections": true,
@@ -14544,7 +14544,7 @@
       "images": []
     },
     "dynamo-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,

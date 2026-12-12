@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-10-24', version: 'v1.106.3', versionSourceUrl: 'https://github.com/BerriAI/litellm/releases/tag/v1.106.3' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, localModels: true, fallback: true },
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // GitHub API (latest release v1.106.3 and last push, both 2026-10-24), read 2026-10-24
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub release v1.113.3, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/BerriAI/litellm',
 }

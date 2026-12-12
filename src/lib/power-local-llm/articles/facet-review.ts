@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-en.webp',
@@ -434,6 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'Set viewer.password and put the viewer behind a reverse proxy with HTTPS; the deployment docs include nginx and Caddy examples.',
           },
+          { q: "What is the latest version of Facet?", a: "The latest release of Facet on GitHub is 1.33.0, published on 9 December 2026, according to the [project Releases page](https://github.com/ncoevoet/facet/releases/tag/v1.33.0) (checked 12 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       verdict: {
@@ -473,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/facet-review',
       inLanguage: 'en',
       datePublished: '2026-10-28',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -542,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-de.webp',
@@ -964,6 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'Setzen Sie viewer.password und stellen Sie den Viewer hinter einen Reverse-Proxy mit HTTPS; die Deployment-Dokumentation enthält Beispiele für nginx und Caddy.',
           },
+          { q: "Was ist die neueste Version von Facet?", a: "Die neueste Version von Facet auf GitHub ist 1.33.0, veröffentlicht am 9. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/ncoevoet/facet/releases/tag/v1.33.0) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       verdict: {
@@ -999,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-es.webp',
@@ -1420,6 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'Establece viewer.password y coloca el visor tras un proxy inverso con HTTPS; la documentación de despliegue incluye ejemplos con nginx y Caddy.',
           },
+          { q: "¿Cuál es la última versión de Facet?", a: "La última versión de Facet en GitHub es la 1.33.0, publicada el 9 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/ncoevoet/facet/releases/tag/v1.33.0) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       verdict: {
@@ -1455,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-fr.webp',
@@ -1878,6 +1881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'Définissez viewer.password et placez le visualiseur derrière un proxy inverse en HTTPS ; la documentation de déploiement donne des exemples avec nginx et Caddy.',
           },
+          { q: "Quelle est la dernière version de Facet ?", a: "La dernière version de Facet sur GitHub est la 1.33.0, publiée le 9 décembre 2026, selon la [page des Releases du projet](https://github.com/ncoevoet/facet/releases/tag/v1.33.0) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       verdict: {
@@ -1913,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-ja.webp',
@@ -2314,6 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ギャラリーを非公開に保つには。',
             a: 'viewer.passwordを設定し、ビューアをHTTPS対応のリバースプロキシの背後に置きます。デプロイのドキュメントにnginxとCaddyの例があります。',
           },
+          { q: "Facetの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/ncoevoet/facet/releases/tag/v1.33.0)によれば、GitHub上のFacetの最新リリースは1.33.0で、2026年12月9日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       verdict: {
@@ -2349,7 +2354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-pt.webp',
@@ -2769,6 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a:
               'Defina viewer.password e coloque o visualizador atrás de um proxy reverso com HTTPS; a documentação de implantação traz exemplos com nginx e Caddy.',
           },
+          { q: "Qual é a versão mais recente do Facet?", a: "A versão mais recente do Facet no GitHub é a 1.33.0, publicada em 9 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/ncoevoet/facet/releases/tag/v1.33.0) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       verdict: {
@@ -2804,7 +2810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-ar.webp',
@@ -3219,6 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف أُبقي المعرض خاصًا؟',
             a: 'ضع viewer.password وضع العارض خلف وكيل عكسي مع HTTPS؛ وتتضمن وثائق النشر أمثلة لـ nginx وCaddy.',
           },
+          { q: "ما أحدث إصدار من Facet؟", a: "أحدث إصدار من Facet على GitHub هو 1.33.0، نُشر في 9 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/ncoevoet/facet/releases/tag/v1.33.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       verdict: {
@@ -3254,7 +3261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-zh.webp',
@@ -3651,6 +3658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '如何让图库保持私密？',
             a: '设置 viewer.password，并把查看器放在启用 HTTPS 的反向代理之后；部署文档提供了 nginx 和 Caddy 的示例。',
           },
+          { q: "Facet的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/ncoevoet/facet/releases/tag/v1.33.0)，Facet在GitHub上的最新版本为1.33.0，发布于2026年12月9日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
         ],
       },
       verdict: {
@@ -3686,7 +3694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-28',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     theme: 'Image & Video Generation',
     heroImage: '/images/facet-review-hero-ko.webp',
@@ -4089,6 +4097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '갤러리를 비공개로 유지하려면 어떻게 하나요?',
             a: 'viewer.password를 설정하고 뷰어를 HTTPS가 적용된 리버스 프록시 뒤에 두십시오. 배포 문서에 nginx와 Caddy 예시가 있습니다.',
           },
+          { q: "Facet의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/ncoevoet/facet/releases/tag/v1.33.0)에 따르면 GitHub의 Facet 최신 릴리스는 2026년 12월 9일에 공개된 1.33.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       verdict: {

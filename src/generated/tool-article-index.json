@@ -277,6 +277,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "litellm-review",
+        "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
+        "url": "/power-local-llm/litellm-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "locally-uncensored-review",
         "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
         "url": "/power-local-llm/locally-uncensored-review",
@@ -313,14 +321,6 @@
         "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
         "url": "/power-local-llm/llm-vision-review",
         "dateModified": "2026-11-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "litellm-review",
-        "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
-        "url": "/power-local-llm/litellm-review",
-        "dateModified": "2026-10-24",
         "tier": "about"
       },
       {
@@ -363,6 +363,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dynamo-review",
+        "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
+        "url": "/power-local-llm/dynamo-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "gpustack-review",
         "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
         "url": "/power-local-llm/gpustack-review",
@@ -375,14 +383,6 @@
         "title": "vLLM Explained: High-Throughput LLM Serving with PagedAttention (2026)",
         "url": "/power-local-llm/vllm-explained",
         "dateModified": "2026-11-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dynamo-review",
-        "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
-        "url": "/power-local-llm/dynamo-review",
-        "dateModified": "2026-09-19",
         "tier": "about"
       },
       {
@@ -535,6 +535,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dynamo-review",
+        "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
+        "url": "/power-local-llm/dynamo-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "gpustack-review",
         "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
         "url": "/power-local-llm/gpustack-review",
@@ -571,14 +579,6 @@
         "title": "Best Local LLM Solutions for Enterprise Customer Support & Call Centers (2026)",
         "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
         "dateModified": "2026-11-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dynamo-review",
-        "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
-        "url": "/power-local-llm/dynamo-review",
-        "dateModified": "2026-09-19",
         "tier": "about"
       },
       {
@@ -1041,6 +1041,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "docker-model-runner-review",
+        "title": "Docker Model Runner Review: Local LLMs via the Docker CLI",
+        "url": "/power-local-llm/docker-model-runner-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lm-studio-review",
         "title": "LM Studio Review: The GUI-First Local AI Desktop App",
         "url": "/power-local-llm/lm-studio-review",
@@ -1085,14 +1093,6 @@
         "title": "SoloMD Review: Free Markdown Notes App with AI Chat for Local Models and MCP",
         "url": "/power-local-llm/solomd-review",
         "dateModified": "2026-11-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-security-privacy-checklist",
-        "title": "Local LLM Security and Privacy Checklist: 12 Steps to a Safe Setup",
-        "url": "/local-llms/local-llm-security-privacy-checklist",
-        "dateModified": "2026-11-15",
         "tier": "about"
       }
     ],
@@ -2201,18 +2201,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "run-ai-on-tablet-ipad-android",
-        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
-        "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
+        "slug": "docker-model-runner-review",
+        "title": "Docker Model Runner Review: Local LLMs via the Docker CLI",
+        "url": "/power-local-llm/docker-model-runner-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "qwen-local-deployment-complete-guide-2026",
-        "title": "Qwen3 Local Deployment: Complete Production Guide (2026)",
-        "url": "/power-local-llm/qwen-local-deployment-complete-guide-2026",
-        "dateModified": "2026-11-27",
+        "slug": "run-ai-on-tablet-ipad-android",
+        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+        "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -4021,6 +4021,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "milvus-review",
+        "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
+        "url": "/power-local-llm/milvus-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "qdrant-review",
         "title": "Qdrant Review: The Self-Hosted Vector Database for RAG",
         "url": "/power-local-llm/qdrant-review",
@@ -4057,14 +4065,6 @@
         "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
         "url": "/power-local-llm/best-rag-tools-for-business-documents-2026",
         "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "milvus-review",
-        "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
-        "url": "/power-local-llm/milvus-review",
-        "dateModified": "2026-11-03",
         "tier": "about"
       },
       {
@@ -4255,18 +4255,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "qdrant-review",
-        "title": "Qdrant Review: The Self-Hosted Vector Database for RAG",
-        "url": "/power-local-llm/qdrant-review",
+        "slug": "milvus-review",
+        "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
+        "url": "/power-local-llm/milvus-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "milvus-review",
-        "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
-        "url": "/power-local-llm/milvus-review",
-        "dateModified": "2026-11-03",
+        "slug": "qdrant-review",
+        "title": "Qdrant Review: The Self-Hosted Vector Database for RAG",
+        "url": "/power-local-llm/qdrant-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -4333,6 +4333,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "docker-model-runner-review",
+        "title": "Docker Model Runner Review: Local LLMs via the Docker CLI",
+        "url": "/power-local-llm/docker-model-runner-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "milvus-review",
+        "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
+        "url": "/power-local-llm/milvus-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "qdrant-review",
         "title": "Qdrant Review: The Self-Hosted Vector Database for RAG",
         "url": "/power-local-llm/qdrant-review",
@@ -4346,22 +4362,6 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pydantic-ai-review",
-        "title": "Pydantic AI Review: Features, Structured Outputs, Alternatives",
-        "url": "/power-local-llm/pydantic-ai-review",
-        "dateModified": "2026-11-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "self-hosted-ai-starter-kit-review",
-        "title": "Self-Hosted AI Starter Kit Review: n8n + Ollama + Qdrant in One Compose File",
-        "url": "/power-local-llm/self-hosted-ai-starter-kit-review",
-        "dateModified": "2026-11-06",
-        "tier": "about"
       }
     ],
     "totalCount": 44,
@@ -4374,6 +4374,14 @@
         "slug": "crewai-review",
         "title": "CrewAI Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/crewai-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dspy-review",
+        "title": "DSPy Review: Features, Optimizers, Alternatives",
+        "url": "/power-local-llm/dspy-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -4427,14 +4435,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "dspy-review",
-        "title": "DSPy Review: Features, Optimizers, Alternatives",
-        "url": "/power-local-llm/dspy-review",
-        "dateModified": "2026-09-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "superagi-review",
         "title": "SuperAGI Review: Features, Pricing, Is It Maintained?",
         "url": "/power-local-llm/superagi-review",
@@ -4465,6 +4465,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dspy-review",
+        "title": "DSPy Review: Features, Optimizers, Alternatives",
+        "url": "/power-local-llm/dspy-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -4485,14 +4493,6 @@
         "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
         "url": "/power-local-llm/autonomous-local-agents-actually-work",
         "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dspy-review",
-        "title": "DSPy Review: Features, Optimizers, Alternatives",
-        "url": "/power-local-llm/dspy-review",
-        "dateModified": "2026-09-11",
         "tier": "about"
       },
       {
@@ -5036,7 +5036,7 @@
         "slug": "dspy-review",
         "title": "DSPy Review: Features, Optimizers, Alternatives",
         "url": "/power-local-llm/dspy-review",
-        "dateModified": "2026-09-11",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -8640,7 +8640,7 @@
         "slug": "foundry-local-review",
         "title": "Foundry Local Review: Microsoft's On-Device AI Runtime",
         "url": "/power-local-llm/foundry-local-review",
-        "dateModified": "2026-09-12",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -8943,18 +8943,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-run-serve-compared",
-        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
-        "url": "/power-local-llm/local-llm-run-serve-compared",
-        "dateModified": "2026-11-20",
+        "slug": "llm-hub-review",
+        "title": "LLM Hub Review: On-Device AI Suite for Android and iPhone",
+        "url": "/power-local-llm/llm-hub-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "llm-hub-review",
-        "title": "LLM Hub Review: On-Device AI Suite for Android and iPhone",
-        "url": "/power-local-llm/llm-hub-review",
-        "dateModified": "2026-10-03",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -9193,6 +9193,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dynamo-review",
+        "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
+        "url": "/power-local-llm/dynamo-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -9204,14 +9212,6 @@
         "slug": "dreamserver-review",
         "title": "DreamServer Review: One-Command Local AI Server Stack",
         "url": "/power-local-llm/dreamserver-review",
-        "dateModified": "2026-09-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dynamo-review",
-        "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
-        "url": "/power-local-llm/dynamo-review",
         "dateModified": "2026-09-19",
         "tier": "about"
       },
@@ -9442,7 +9442,7 @@
         "slug": "docker-model-runner-review",
         "title": "Docker Model Runner Review: Local LLMs via the Docker CLI",
         "url": "/power-local-llm/docker-model-runner-review",
-        "dateModified": "2026-09-12",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -9479,6 +9479,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "foundry-local-review",
+        "title": "Foundry Local Review: Microsoft's On-Device AI Runtime",
+        "url": "/power-local-llm/foundry-local-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "gpustack-review",
         "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
         "url": "/power-local-llm/gpustack-review",
@@ -9490,14 +9498,6 @@
         "slug": "amd-gaia-review",
         "title": "AMD GAIA Review: NPU-Accelerated Local AI Agents",
         "url": "/power-local-llm/amd-gaia-review",
-        "dateModified": "2026-09-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "foundry-local-review",
-        "title": "Foundry Local Review: Microsoft's On-Device AI Runtime",
-        "url": "/power-local-llm/foundry-local-review",
         "dateModified": "2026-09-12",
         "tier": "mentioned"
       },
@@ -10030,7 +10030,7 @@
         "slug": "litellm-review",
         "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
         "url": "/power-local-llm/litellm-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10260,7 +10260,7 @@
         "slug": "litellm-review",
         "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
         "url": "/power-local-llm/litellm-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -10721,6 +10721,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "facet-review",
+        "title": "Facet Review: Local Photo Scoring, Culling and Gallery",
+        "url": "/power-local-llm/facet-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "khoj-ai-second-brain-review",
         "title": "Khoj Review: Self-Hosted AI Second Brain, No Cloud Left",
         "url": "/power-local-llm/khoj-ai-second-brain-review",
@@ -10756,14 +10764,6 @@
         "slug": "chocky-review",
         "title": "Chocky Review: Offline Local AI Assistant for iPhone and Mac",
         "url": "/power-local-llm/chocky-review",
-        "dateModified": "2026-12-07",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "diffusionbear-review",
-        "title": "DiffusionBear Review: Free Local Image Studio for Apple Silicon Macs",
-        "url": "/power-local-llm/diffusionbear-review",
         "dateModified": "2026-12-07",
         "tier": "mentioned"
       }
@@ -13157,6 +13157,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "litellm-review",
+        "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
+        "url": "/power-local-llm/litellm-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -13169,14 +13177,6 @@
         "title": "CC Switch Review: Provider Manager for AI Coding Tools",
         "url": "/power-local-llm/cc-switch-review",
         "dateModified": "2026-11-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "litellm-review",
-        "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
-        "url": "/power-local-llm/litellm-review",
-        "dateModified": "2026-10-24",
         "tier": "mentioned"
       }
     ],
@@ -13264,7 +13264,7 @@
         "slug": "dynamo-review",
         "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
         "url": "/power-local-llm/dynamo-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -14222,7 +14222,7 @@
         "slug": "dynamo-review",
         "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
         "url": "/power-local-llm/dynamo-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -14432,7 +14432,7 @@
         "slug": "milvus-review",
         "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
         "url": "/power-local-llm/milvus-review",
-        "dateModified": "2026-11-03",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -14921,6 +14921,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "milvus-review",
+        "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
+        "url": "/power-local-llm/milvus-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -14956,14 +14964,6 @@
         "slug": "best-vector-database-2026",
         "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
         "url": "/local-llms/best-vector-database",
-        "dateModified": "2026-11-03",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "milvus-review",
-        "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
-        "url": "/power-local-llm/milvus-review",
         "dateModified": "2026-11-03",
         "tier": "about"
       }
@@ -15705,9 +15705,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "secret-ai-review",
-        "title": "Secret AI Review: Private Offline AI Chat for iPhone, Android and Mac",
-        "url": "/power-local-llm/secret-ai-review",
+        "slug": "llm-hub-review",
+        "title": "LLM Hub Review: On-Device AI Suite for Android and iPhone",
+        "url": "/power-local-llm/llm-hub-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -15722,7 +15722,7 @@
         "slug": "llm-hub-review",
         "title": "LLM Hub Review: On-Device AI Suite for Android and iPhone",
         "url": "/power-local-llm/llm-hub-review",
-        "dateModified": "2026-10-03",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -16281,6 +16281,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "facet-review",
+        "title": "Facet Review: Local Photo Scoring, Culling and Gallery",
+        "url": "/power-local-llm/facet-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -16293,14 +16301,6 @@
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
         "dateModified": "2026-11-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "facet-review",
-        "title": "Facet Review: Local Photo Scoring, Culling and Gallery",
-        "url": "/power-local-llm/facet-review",
-        "dateModified": "2026-11-06",
         "tier": "mentioned"
       }
     ],
@@ -16328,7 +16328,7 @@
         "slug": "facet-review",
         "title": "Facet Review: Local Photo Scoring, Culling and Gallery",
         "url": "/power-local-llm/facet-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
