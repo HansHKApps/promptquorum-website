@@ -421,8 +421,8 @@
                         items: [
                             '<strong>Coding:</strong> Qwen3.8 27B leads SWE-bench Pro at 61.7 — the best dense coding model, fits 24 GB at Q4',
                             '<strong>General reasoning:</strong> Llama 3.3 70B remains strong for English reasoning; Qwen3 leads in multilingual',
-                            '<strong>Efficiency:</strong> Mistral Small 3.1 24B delivers near-70B quality at just 14 GB RAM',
-                            '<strong>Multilingual:</strong> Qwen3 supports 29 languages natively; Llama and Mistral are English-primary',
+                            '<strong>Efficiency:</strong> Mistral Small 3.1 24B delivers near-70B quality at just 15 GB RAM',
+                            '<strong>Multilingual:</strong> Qwen3 supports 119 languages natively; Llama and Mistral are English-primary',
                             '<strong>Beginners (8 GB RAM):</strong> Llama 3.2 3B — most documentation and community support'
                         ]
                     },
@@ -442,17 +442,17 @@
                         columns: ['Model', 'MMLU', 'SWE-bench', 'MATH', 'RAM'],
                         rows: [
                             { 'Model': 'Qwen3.8 27B', 'MMLU': '—', 'SWE-bench': '61.7 (Pro)', 'MATH': '—', 'RAM': '18 GB' },
-                            { 'Model': 'Llama 3.3 70B', 'MMLU': '82%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '40 GB' },
-                            { 'Model': 'Mistral Small 3.1 24B', 'MMLU': '79%', 'SWE-bench': '—', 'MATH': '65%', 'RAM': '14 GB' },
-                            { 'Model': 'Qwen3 8B', 'MMLU': '~75%', 'SWE-bench': '—', 'MATH': '~55%', 'RAM': '5 GB' },
-                            { 'Model': 'Mistral Small v0.3', 'MMLU': '64%', 'SWE-bench': '—', 'MATH': '28%', 'RAM': '4.5 GB' }
+                            { 'Model': 'Llama 3.3 70B', 'MMLU': '86%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '43 GB' },
+                            { 'Model': 'Mistral Small 3.1 24B', 'MMLU': '80.6%', 'SWE-bench': '—', 'MATH': '69.3%', 'RAM': '15 GB' },
+                            { 'Model': 'Qwen3 8B', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '5 GB' },
+                            { 'Model': 'Mistral 7B v0.3', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '4.5 GB' }
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: 'Head-to-Head: 27B vs 70B',
                         line1: '<strong>Qwen3.8 27B:</strong> 61.7 SWE-bench Pro · 18 GB RAM',
-                        line2: '<strong>Llama 3.3 70B:</strong> 82% MMLU · 77% MATH · 40 GB RAM',
+                        line2: '<strong>Llama 3.3 70B:</strong> 86% MMLU · 77% MATH · 43 GB RAM',
                         tip: 'For coding, Qwen3.8 27B leads with 61.7 SWE-bench Pro — the new primary 2026 coding benchmark — while fitting in just 18 GB'
                     },
                     {
@@ -461,11 +461,11 @@
                         columns: ['Task', 'Winner', 'Why'],
                         rows: [
                             { 'Task': 'Python / JS coding', 'Winner': 'Qwen3.8', 'Why': '61.7 SWE-bench Pro — best dense coding model' },
-                            { 'Task': 'General Q&A (English)', 'Winner': 'Llama 3.x', 'Why': 'Llama 3.3 70B reports ~82% MMLU (indicative; check the model card)' },
+                            { 'Task': 'General Q&A (English)', 'Winner': 'Llama 3.x', 'Why': 'Llama 3.3 70B reports ~86% MMLU (indicative; check the model card)' },
                             { 'Task': 'Math & reasoning', 'Winner': 'Qwen3', 'Why': 'Generally strong on math per Qwen reports; check the model cards' },
-                            { 'Task': 'Non-English languages', 'Winner': 'Qwen3', 'Why': '29 native languages' },
+                            { 'Task': 'Non-English languages', 'Winner': 'Qwen3', 'Why': '119 native languages' },
                             { 'Task': 'Creative writing', 'Winner': 'Llama 3.x/4', 'Why': 'More natural English style' },
-                            { 'Task': 'Quality on 16 GB RAM', 'Winner': 'Mistral Small 3.1', 'Why': 'Near-70B quality at 14 GB' },
+                            { 'Task': 'Quality on 16 GB RAM', 'Winner': 'Mistral Small 3.1', 'Why': 'Near-70B quality at 15 GB' },
                             { 'Task': 'Beginner / first model', 'Winner': 'Llama 3.2 3B', 'Why': 'Best documented, most support' }
                         ]
                     },
@@ -475,7 +475,7 @@
                         items: [
                             '<strong>3B–4B:</strong> Qwen3 4B and Phi-4 Mini lead coding/math; Llama 3.2 3B most reliable for English use',
                             '<strong>7B–8B:</strong> Qwen3 8B leads coding; Llama 3.1 8B leads English instruction-following',
-                            '<strong>14B–24B:</strong> Mistral Small 3.1 (24B) strongest overall — fits on 14 GB RAM',
+                            '<strong>14B–24B:</strong> Mistral Small 3.1 (24B) strongest overall — fits on 15 GB RAM',
                             '<strong>70B:</strong> Llama 3.3 70B for English-first tasks'
                         ]
                     },
@@ -507,7 +507,7 @@
                         h2: 'Frequently Asked Questions',
                         faqs: [
                             { q: 'Which is best for coding?', a: 'Qwen3.8 27B leads with 61.7 SWE-bench Pro — the best dense coding model. For agentic multi-file coding, Mistral Devstral Small 24B is purpose-built.' },
-                            { q: 'Can all three run on 8 GB VRAM?', a: 'Yes. At Q4 quantization: Qwen3 8B uses ~5 GB, Llama 3.1 8B uses ~5.5 GB, Mistral Small v0.3 uses ~4.5 GB.' },
+                            { q: 'Can all three run on 8 GB VRAM?', a: 'Yes. At Q4 quantization: Qwen3 8B uses ~5 GB, Llama 3.1 8B uses ~5.5 GB, Mistral 7B v0.3 uses ~4.5 GB.' },
                             { q: 'Qwen vs Llama 3.3 70B — which is better?', a: 'It depends on the task. Qwen is generally strong on coding, math, and multilingual per Qwen reports; Llama remains the most widely fine-tuned base model with the broadest ecosystem support. Check the model cards.' }
                         ]
                     },
@@ -517,9 +517,9 @@
                         items: [
                             '<strong>Coding tasks</strong> → Qwen3.8 27B',
                             '<strong>English writing / general chat</strong> → Llama 3.x/4',
-                            '<strong>Non-English languages</strong> → Qwen3 (29 native languages)',
+                            '<strong>Non-English languages</strong> → Qwen3 (119 native languages)',
                             '<strong>Best quality under 16 GB RAM</strong> → Mistral Small 3.1',
-                            '<strong>First model / 8 GB machine</strong> → Llama 3.2 3B or Mistral Small v0.3',
+                            '<strong>First model / 8 GB machine</strong> → Llama 3.2 3B or Mistral 7B v0.3',
                             '<strong>Maximum quality (40+ GB)</strong> → Llama 3.3 70B'
                         ]
                     },
@@ -547,8 +547,8 @@
                         items: [
                             '<strong>Coding:</strong> Qwen3.8 27B führt bei SWE-bench Pro mit 61,7 — bestes dichtes Coding-Modell, passt bei Q4 in 24 GB',
                             '<strong>Allgemeines Reasoning:</strong> Llama 3.3 70B bleibt stark beim englischen Reasoning; Qwen3 führt bei Mehrsprachigkeit',
-                            '<strong>Effizienz:</strong> Mistral Small 3.1 24B liefert nahezu 70B-Qualität bei nur 14 GB RAM',
-                            '<strong>Mehrsprachig:</strong> Qwen3 unterstützt nativ 29 Sprachen; Llama und Mistral primär englisch',
+                            '<strong>Effizienz:</strong> Mistral Small 3.1 24B liefert nahezu 70B-Qualität bei nur 15 GB RAM',
+                            '<strong>Mehrsprachig:</strong> Qwen3 unterstützt nativ 119 Sprachen; Llama und Mistral primär englisch',
                             '<strong>Anfänger (8 GB RAM):</strong> Llama 3.2 3B — beste Dokumentation und Community-Unterstützung'
                         ]
                     },
@@ -568,17 +568,17 @@
                         columns: ['Modell', 'MMLU', 'SWE-bench', 'MATH', 'RAM'],
                         rows: [
                             { 'Modell': 'Qwen3.8 27B', 'MMLU': '—', 'SWE-bench': '61,7 (Pro)', 'MATH': '—', 'RAM': '18 GB' },
-                            { 'Modell': 'Llama 3.3 70B', 'MMLU': '82%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '40 GB' },
-                            { 'Modell': 'Mistral Small 3.1 24B', 'MMLU': '79%', 'SWE-bench': '—', 'MATH': '65%', 'RAM': '14 GB' },
-                            { 'Modell': 'Qwen3 8B', 'MMLU': '~75%', 'SWE-bench': '—', 'MATH': '~55%', 'RAM': '5 GB' },
-                            { 'Modell': 'Mistral Small v0.3', 'MMLU': '64%', 'SWE-bench': '—', 'MATH': '28%', 'RAM': '4,5 GB' }
+                            { 'Modell': 'Llama 3.3 70B', 'MMLU': '86%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '43 GB' },
+                            { 'Modell': 'Mistral Small 3.1 24B', 'MMLU': '80,6%', 'SWE-bench': '—', 'MATH': '69,3%', 'RAM': '15 GB' },
+                            { 'Modell': 'Qwen3 8B', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '5 GB' },
+                            { 'Modell': 'Mistral 7B v0.3', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '4,5 GB' }
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: 'Direktvergleich: 27B vs. 70B',
                         line1: '<strong>Qwen3.8 27B:</strong> 61.7 SWE-bench Pro · 18 GB RAM',
-                        line2: '<strong>Llama 3.3 70B:</strong> 82% MMLU · 77% MATH · 40 GB RAM',
+                        line2: '<strong>Llama 3.3 70B:</strong> 86% MMLU · 77% MATH · 43 GB RAM',
                         tip: 'Beim Coding führt Qwen3.8 27B mit 61,7 SWE-bench Pro — der neue primäre Coding-Benchmark 2026 — bei nur 18 GB'
                     },
                     {
@@ -587,11 +587,11 @@
                         columns: ['Task', 'Gewinner', 'Warum'],
                         rows: [
                             { 'Task': 'Python / JS Coding', 'Gewinner': 'Qwen3.8', 'Warum': '61,7 SWE-bench Pro — bestes dichtes Coding-Modell' },
-                            { 'Task': 'Allgemeine Fragen (Englisch)', 'Gewinner': 'Llama 3.x', 'Warum': 'Llama 3.3 70B meldet ~82% MMLU (Richtwert; Modellkarte prüfen)' },
+                            { 'Task': 'Allgemeine Fragen (Englisch)', 'Gewinner': 'Llama 3.x', 'Warum': 'Llama 3.3 70B meldet ~86% MMLU (Richtwert; Modellkarte prüfen)' },
                             { 'Task': 'Mathematik & Reasoning', 'Gewinner': 'Qwen3', 'Warum': 'Laut Qwen-Berichten generell stark in Mathe; Modellkarten prüfen' },
-                            { 'Task': 'Nicht-englische Sprachen', 'Gewinner': 'Qwen3', 'Warum': '29 Sprachen nativ' },
+                            { 'Task': 'Nicht-englische Sprachen', 'Gewinner': 'Qwen3', 'Warum': '119 Sprachen nativ' },
                             { 'Task': 'Kreatives Schreiben', 'Gewinner': 'Llama 3.x/4', 'Warum': 'Natürlicherer englischer Stil' },
-                            { 'Task': 'Qualität bei 16 GB RAM', 'Gewinner': 'Mistral Small 3.1', 'Warum': 'Nahezu 70B-Qualität bei 14 GB' },
+                            { 'Task': 'Qualität bei 16 GB RAM', 'Gewinner': 'Mistral Small 3.1', 'Warum': 'Nahezu 70B-Qualität bei 15 GB' },
                             { 'Task': 'Einsteiger / erstes Modell', 'Gewinner': 'Llama 3.2 3B', 'Warum': 'Beste Dokumentation' }
                         ]
                     },
@@ -601,7 +601,7 @@
                         items: [
                             '<strong>3B–4B:</strong> Qwen3 4B und Phi-4 Mini führen bei Coding/Mathe; Llama 3.2 3B am zuverlässigsten für englischen Alltag',
                             '<strong>7B–8B:</strong> Qwen3 8B führt beim Coding; Llama 3.1 8B führt bei englischen Anweisungen',
-                            '<strong>14B–24B:</strong> Mistral Small 3.1 (24B) insgesamt stärker — passt in 14 GB RAM',
+                            '<strong>14B–24B:</strong> Mistral Small 3.1 (24B) insgesamt stärker — passt in 15 GB RAM',
                             '<strong>70B:</strong> Llama 3.3 70B für englische Aufgaben'
                         ]
                     },
@@ -633,7 +633,7 @@
                         h2: 'Häufig gestellte Fragen',
                         faqs: [
                             { q: 'Welches ist am besten für Coding?', a: 'Qwen3.8 27B führt mit 61,7 SWE-bench Pro — bestes dichtes Coding-Modell. Für agentisches Multi-Datei-Coding: Mistral Devstral Small 24B.' },
-                            { q: 'Alle drei auf 8 GB VRAM?', a: 'Ja. Bei Q4-Quantisierung: Qwen3 8B ~5 GB, Llama 3.1 8B ~5,5 GB, Mistral Small v0.3 ~4,5 GB.' },
+                            { q: 'Alle drei auf 8 GB VRAM?', a: 'Ja. Bei Q4-Quantisierung: Qwen3 8B ~5 GB, Llama 3.1 8B ~5,5 GB, Mistral 7B v0.3 ~4,5 GB.' },
                             { q: 'Qwen vs. Llama 3.3 70B — welches ist besser?', a: 'Das hängt von der Aufgabe ab. Laut Qwen-Berichten ist Qwen generell stark bei Coding, Mathematik und Mehrsprachigkeit; Llama bleibt das am weitesten verbreitete Basismodell mit dem breitesten Ökosystem. Modellkarten prüfen.' }
                         ]
                     },
@@ -643,9 +643,9 @@
                         items: [
                             '<strong>Coding-Aufgaben</strong> → Qwen3.8 27B',
                             '<strong>Englisches Schreiben / allgemeiner Chat</strong> → Llama 3.x/4',
-                            '<strong>Nicht-englische Sprachen</strong> → Qwen3 (29 Sprachen nativ)',
+                            '<strong>Nicht-englische Sprachen</strong> → Qwen3 (119 Sprachen nativ)',
                             '<strong>Beste Qualität unter 16 GB RAM</strong> → Mistral Small 3.1',
-                            '<strong>Erstes Modell / 8 GB Maschine</strong> → Llama 3.2 3B oder Mistral Small v0.3',
+                            '<strong>Erstes Modell / 8 GB Maschine</strong> → Llama 3.2 3B oder Mistral 7B v0.3',
                             '<strong>Maximale Qualität (40+ GB)</strong> → Llama 3.3 70B'
                         ]
                     },
@@ -673,8 +673,8 @@
                         items: [
                             '<strong>Codage :</strong> Qwen3.8 27B mène SWE-bench Pro à 61,7 — meilleur modèle de codage dense, tient en 24 GB en Q4',
                             '<strong>Raisonnement général :</strong> Llama 3.3 70B reste solide en raisonnement anglais ; Qwen3 est en tête en multilingue',
-                            '<strong>Efficacité :</strong> Mistral Small 3.1 24B offre une qualité proche de 70B avec seulement 14 GB de RAM',
-                            '<strong>Multilingue :</strong> Qwen3 supporte 29 langues nativement ; Llama et Mistral sont principalement en anglais',
+                            '<strong>Efficacité :</strong> Mistral Small 3.1 24B offre une qualité proche de 70B avec seulement 15 GB de RAM',
+                            '<strong>Multilingue :</strong> Qwen3 supporte 119 langues nativement ; Llama et Mistral sont principalement en anglais',
                             '<strong>Débutants (8 GB RAM) :</strong> Llama 3.2 3B — meilleure documentation et support communautaire'
                         ]
                     },
@@ -694,17 +694,17 @@
                         columns: ['Modèle', 'MMLU', 'SWE-bench', 'MATH', 'RAM'],
                         rows: [
                             { 'Modèle': 'Qwen3.8 27B', 'MMLU': '—', 'SWE-bench': '61,7 (Pro)', 'MATH': '—', 'RAM': '18 GB' },
-                            { 'Modèle': 'Llama 3.3 70B', 'MMLU': '82%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '40 GB' },
-                            { 'Modèle': 'Mistral Small 3.1 24B', 'MMLU': '79%', 'SWE-bench': '—', 'MATH': '65%', 'RAM': '14 GB' },
-                            { 'Modèle': 'Qwen3 8B', 'MMLU': '~75%', 'SWE-bench': '—', 'MATH': '~55%', 'RAM': '5 GB' },
-                            { 'Modèle': 'Mistral Small v0.3', 'MMLU': '64%', 'SWE-bench': '—', 'MATH': '28%', 'RAM': '4,5 GB' }
+                            { 'Modèle': 'Llama 3.3 70B', 'MMLU': '86%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '43 GB' },
+                            { 'Modèle': 'Mistral Small 3.1 24B', 'MMLU': '80,6%', 'SWE-bench': '—', 'MATH': '69,3%', 'RAM': '15 GB' },
+                            { 'Modèle': 'Qwen3 8B', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '5 GB' },
+                            { 'Modèle': 'Mistral 7B v0.3', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '4,5 GB' }
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: 'Face-à-face : 27B vs 70B',
                         line1: '<strong>Qwen3.8 27B :</strong> 61,7 SWE-bench Pro · 18 GB RAM',
-                        line2: '<strong>Llama 3.3 70B :</strong> 82% MMLU · 77% MATH · 40 GB RAM',
+                        line2: '<strong>Llama 3.3 70B :</strong> 86% MMLU · 77% MATH · 43 GB RAM',
                         tip: 'Pour le codage, Qwen3.8 27B mène avec 61,7 SWE-bench Pro — le nouveau benchmark principal de codage 2026 — en tenant seulement 18 GB'
                     },
                     {
@@ -713,11 +713,11 @@
                         columns: ['Tâche', 'Gagnant', 'Pourquoi'],
                         rows: [
                             { 'Tâche': 'Codage Python / JS', 'Gagnant': 'Qwen3.8', 'Pourquoi': '61,7 SWE-bench Pro — meilleur modèle de codage dense' },
-                            { 'Tâche': 'Q&A général (anglais)', 'Gagnant': 'Llama 3.x', 'Pourquoi': 'Llama 3.3 70B annonce ~82% MMLU (indicatif ; voir la fiche du modèle)' },
+                            { 'Tâche': 'Q&A général (anglais)', 'Gagnant': 'Llama 3.x', 'Pourquoi': 'Llama 3.3 70B annonce ~86% MMLU (indicatif ; voir la fiche du modèle)' },
                             { 'Tâche': 'Mathématiques', 'Gagnant': 'Qwen3', 'Pourquoi': 'Généralement solide en maths selon Qwen ; voir les fiches des modèles' },
-                            { 'Tâche': 'Langues non-anglaises', 'Gagnant': 'Qwen3', 'Pourquoi': '29 langues nativement' },
+                            { 'Tâche': 'Langues non-anglaises', 'Gagnant': 'Qwen3', 'Pourquoi': '119 langues nativement' },
                             { 'Tâche': 'Écriture créative', 'Gagnant': 'Llama 3.x/4', 'Pourquoi': 'Style anglais plus naturel' },
-                            { 'Tâche': 'Qualité sur 16 GB RAM', 'Gagnant': 'Mistral Small 3.1', 'Pourquoi': 'Qualité proche 70B à 14 GB' },
+                            { 'Tâche': 'Qualité sur 16 GB RAM', 'Gagnant': 'Mistral Small 3.1', 'Pourquoi': 'Qualité proche 70B à 15 GB' },
                             { 'Tâche': 'Débutant / 1er modèle', 'Gagnant': 'Llama 3.2 3B', 'Pourquoi': 'Meilleure documentation' }
                         ]
                     },
@@ -727,7 +727,7 @@
                         items: [
                             '<strong>3B–4B :</strong> Qwen3 4B et Phi-4 Mini mènent codage/maths ; Llama 3.2 3B le plus fiable pour l\'anglais courant',
                             '<strong>7B–8B :</strong> Qwen3 8B mène le codage ; Llama 3.1 8B mène les instructions en anglais',
-                            '<strong>14B–24B :</strong> Mistral Small 3.1 (24B) le plus fort globalement — 14 GB RAM',
+                            '<strong>14B–24B :</strong> Mistral Small 3.1 (24B) le plus fort globalement — 15 GB RAM',
                             '<strong>70B :</strong> Llama 3.3 70B pour l\'anglais'
                         ]
                     },
@@ -759,7 +759,7 @@
                         h2: 'Questions fréquentes',
                         faqs: [
                             { q: 'Quel est le meilleur pour le codage ?', a: 'Qwen3.8 27B mène avec 61,7 SWE-bench Pro — meilleur modèle de codage dense. Pour le codage agentique multi-fichiers : Mistral Devstral Small 24B.' },
-                            { q: 'Les trois sur 8 GB VRAM ?', a: 'Oui. En Q4 : Qwen3 8B ~5 GB, Llama 3.1 8B ~5,5 GB, Mistral Small v0.3 ~4,5 GB.' },
+                            { q: 'Les trois sur 8 GB VRAM ?', a: 'Oui. En Q4 : Qwen3 8B ~5 GB, Llama 3.1 8B ~5,5 GB, Mistral 7B v0.3 ~4,5 GB.' },
                             { q: 'Qwen vs Llama 3.3 70B — lequel est meilleur ?', a: 'Cela dépend de la tâche. Selon Qwen, il est généralement solide en codage, math et multilingue ; Llama reste le modèle de base le plus fine-tuné avec le plus large écosystème. Voir les fiches des modèles.' }
                         ]
                     },
@@ -769,9 +769,9 @@
                         items: [
                             '<strong>Tâches de codage</strong> → Qwen3.8 27B',
                             '<strong>Écriture anglaise / chat général</strong> → Llama 3.x/4',
-                            '<strong>Langues non-anglaises</strong> → Qwen3 (29 langues)',
+                            '<strong>Langues non-anglaises</strong> → Qwen3 (119 langues)',
                             '<strong>Meilleure qualité sous 16 GB RAM</strong> → Mistral Small 3.1',
-                            '<strong>Premier modèle / machine 8 GB</strong> → Llama 3.2 3B ou Mistral Small v0.3',
+                            '<strong>Premier modèle / machine 8 GB</strong> → Llama 3.2 3B ou Mistral 7B v0.3',
                             '<strong>Qualité maximale (40+ GB)</strong> → Llama 3.3 70B'
                         ]
                     },
@@ -799,8 +799,8 @@
                         items: [
                             '<strong>コーディング：</strong> Qwen3.8 27BがSWE-bench Proで61.7 — 最高の密なコーディングモデル、Q4で24 GBに収まる',
                             '<strong>一般的推論：</strong> Llama 3.3 70Bは英語推論に強く、Qwen3は多言語で優位',
-                            '<strong>効率性：</strong> Mistral Small 3.1 24Bはわずか14 GB RAMで70B近くの品質を提供',
-                            '<strong>多言語：</strong> Qwen3は29言語をネイティブサポート；LlamaとMistralは主に英語最適化',
+                            '<strong>効率性：</strong> Mistral Small 3.1 24Bはわずか15 GB RAMで70B近くの品質を提供',
+                            '<strong>多言語：</strong> Qwen3は119言語をネイティブサポート；LlamaとMistralは主に英語最適化',
                             '<strong>初心者 (8 GB RAM)：</strong> Llama 3.2 3B — 最も文書化されたサポート'
                         ]
                     },
@@ -820,17 +820,17 @@
                         columns: ['モデル', 'MMLU', 'SWE-bench', 'MATH', 'RAM'],
                         rows: [
                             { 'モデル': 'Qwen3.8 27B', 'MMLU': '—', 'SWE-bench': '61.7 (Pro)', 'MATH': '—', 'RAM': '18 GB' },
-                            { 'モデル': 'Llama 3.3 70B', 'MMLU': '82%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '40 GB' },
-                            { 'モデル': 'Mistral Small 3.1 24B', 'MMLU': '79%', 'SWE-bench': '—', 'MATH': '65%', 'RAM': '14 GB' },
-                            { 'モデル': 'Qwen3 8B', 'MMLU': '~75%', 'SWE-bench': '—', 'MATH': '~55%', 'RAM': '5 GB' },
-                            { 'モデル': 'Mistral Small v0.3', 'MMLU': '64%', 'SWE-bench': '—', 'MATH': '28%', 'RAM': '4.5 GB' }
+                            { 'モデル': 'Llama 3.3 70B', 'MMLU': '86%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '43 GB' },
+                            { 'モデル': 'Mistral Small 3.1 24B', 'MMLU': '80.6%', 'SWE-bench': '—', 'MATH': '69.3%', 'RAM': '15 GB' },
+                            { 'モデル': 'Qwen3 8B', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '5 GB' },
+                            { 'モデル': 'Mistral 7B v0.3', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '4.5 GB' }
                         ]
                     },
                     {
                         type: 'comparison',
                         h2: '直接比較：27B対70B',
                         line1: '<strong>Qwen3.8 27B：</strong> 61.7 SWE-bench Pro · 18 GB RAM',
-                        line2: '<strong>Llama 3.3 70B：</strong> 82% MMLU · 77% MATH · 40 GB RAM',
+                        line2: '<strong>Llama 3.3 70B：</strong> 86% MMLU · 77% MATH · 43 GB RAM',
                         tip: 'コーディングではQwen3.8 27Bが61.7 SWE-bench Pro — 2026年の新しい主要コーディングベンチマーク — でリード、わずか16 GBで収まる'
                     },
                     {
@@ -839,11 +839,11 @@
                         columns: ['タスク', '勝者', '理由'],
                         rows: [
                             { 'タスク': 'Python / JSコーディング', '勝者': 'Qwen3.8', '理由': '61.7 SWE-bench Pro — 最高の密なコーディングモデル' },
-                            { 'タスク': '一般Q&A（英語）', '勝者': 'Llama 3.x', '理由': 'Llama 3.3 70Bは約82% MMLUと報告（目安。モデルカードを確認）' },
+                            { 'タスク': '一般Q&A（英語）', '勝者': 'Llama 3.x', '理由': 'Llama 3.3 70Bは約86% MMLUと報告（目安。モデルカードを確認）' },
                             { 'タスク': '数学・推論', '勝者': 'Qwen3', '理由': '数学は一般にQwenの報告で強い。モデルカードを確認' },
-                            { 'タスク': '英語以外の言語', '勝者': 'Qwen3', '理由': '29言語をネイティブサポート' },
+                            { 'タスク': '英語以外の言語', '勝者': 'Qwen3', '理由': '119言語をネイティブサポート' },
                             { 'タスク': '英語クリエイティブ', '勝者': 'Llama 3.x/4', '理由': 'より自然な英語生成スタイル' },
-                            { 'タスク': '16 GB RAM内の品質', '勝者': 'Mistral Small 3.1', '理由': '14 GBで70B近くの品質' },
+                            { 'タスク': '16 GB RAM内の品質', '勝者': 'Mistral Small 3.1', '理由': '15 GBで70B近くの品質' },
                             { 'タスク': '初心者・最初のモデル', '勝者': 'Llama 3.2 3B', '理由': '最も文書化・サポート充実' }
                         ]
                     },
@@ -853,7 +853,7 @@
                         items: [
                             '<strong>3B–4B：</strong> Qwen3 4BとPhi-4 Miniがコーディング・数学をリード；Llama 3.2 3Bが英語用途に最も信頼できる',
                             '<strong>7B–8B：</strong> Qwen3 8Bがコーディングをリード；Llama 3.1 8Bが英語命令フォローをリード',
-                            '<strong>14B–24B：</strong> Mistral Small 3.1（24B）が総合最強 — 14 GB RAMに収まる',
+                            '<strong>14B–24B：</strong> Mistral Small 3.1（24B）が総合最強 — 15 GB RAMに収まる',
                             '<strong>70B：</strong> Llama 3.3 70Bは英語タスクに最適'
                         ]
                     },
@@ -885,7 +885,7 @@
                         h2: 'よくある質問',
                         faqs: [
                             { q: 'コーディングに最適なのは？', a: 'Qwen3.8 27Bが61.7 SWE-bench Proでリード — 最高の密なコーディングモデル。マルチファイルのエージェント型コーディングにはMistral Devstral Small 24B。' },
-                            { q: '3つとも8 GB VRAMで動く？', a: 'はい。Q4量子化でQwen3 8B：約5 GB、Llama 3.1 8B：約5.5 GB、Mistral Small v0.3：約4.5 GB。' },
+                            { q: '3つとも8 GB VRAMで動く？', a: 'はい。Q4量子化でQwen3 8B：約5 GB、Llama 3.1 8B：約5.5 GB、Mistral 7B v0.3：約4.5 GB。' },
                             { q: '70BスケールでQwen3とLlama 3.3はどちらが優れている？', a: 'ほぼ同等。Qwenはコーディング・数学・多言語で勝る。Llamaは最も広くファインチューニングされ、最大のエコシステムサポートを持つ。' }
                         ]
                     },
@@ -895,9 +895,9 @@
                         items: [
                             '<strong>コーディングタスク</strong> → Qwen3.8 27B',
                             '<strong>英語ライティング / 一般チャット</strong> → Llama 3.x/4',
-                            '<strong>英語以外の言語</strong> → Qwen3（29言語）',
+                            '<strong>英語以外の言語</strong> → Qwen3（119言語）',
                             '<strong>16 GB RAM内での最高品質</strong> → Mistral Small 3.1',
-                            '<strong>最初のモデル / 8 GB環境</strong> → Llama 3.2 3BまたはMistral Small v0.3',
+                            '<strong>最初のモデル / 8 GB環境</strong> → Llama 3.2 3BまたはMistral 7B v0.3',
                             '<strong>最高品質（40 GB+）</strong> → Llama 3.3 70B'
                         ]
                     },
@@ -923,11 +923,11 @@
                         type: 'list',
                         h2: '核心要点',
                         items: [
-                            '<strong>编码：</strong> Qwen2.5在每个大小处获胜 — 72B处87%、32B处79%、7B处72% HumanEval',
-                            '<strong>一般推理：</strong> Llama 3.3 70B与Qwen2.5 72B几乎相等 — Llama英语更强，Qwen多语言更强',
-                            '<strong>效率：</strong> Mistral Small 3.1 24B在仅14 GB RAM下提供接近70B的质量',
-                            '<strong>多语言：</strong> Qwen2.5原生支持29种语言；Llama和Mistral主要为英语优化',
-                            '<strong>初学者（8 GB RAM）：</strong> Llama 3.2 3B或Mistral 7B — 文档最充分，社区支持最佳'
+                            '<strong>编码：</strong> Qwen3.8 27B 的 SWE-bench Pro 为 61.7（Qwen 公布），Q4 下适配 24 GB',
+                            '<strong>一般推理：</strong> Llama 3.3 70B 英文推理较强；Qwen3 多语言更强',
+                            '<strong>效率：</strong> Mistral Small 3.1 24B 仅需约 15 GB',
+                            '<strong>多语言：</strong> Qwen3 支持 119 种语言和方言',
+                            '<strong>初学者（8 GB RAM）：</strong> Llama 3.2 3B，文档与社区支持充分'
                         ]
                     },
                     {
@@ -935,53 +935,52 @@
                         h2: '模型族概述',
                         columns: ['模型族', '开发者', '可用大小', '许可证'],
                         rows: [
-                            { '模型族': 'Qwen2.5', '开发者': 'Alibaba', '可用大小': '7B, 14B, 32B, 72B', '许可证': 'Apache 2.0' },
-                            { '模型族': 'Llama 3.x', '开发者': 'Meta', '可用大小': '3B, 8B, 70B', '许可证': 'Llama Community' },
-                            { '模型族': 'Mistral', '开发者': 'Mistral AI', '可用大小': '7B, Small 3.1 (24B)', '许可证': 'Apache 2.0' }
+                            { '模型族': 'Qwen3', '开发者': 'Alibaba', '可用大小': 'Qwen3.8 27B', '许可证': 'Apache 2.0' },
+                            { '模型族': 'Llama 4', '开发者': 'Meta', '可用大小': 'Scout 17B/109B MoE, 3.3 70B', '许可证': 'Llama Community' },
+                            { '模型族': 'Mistral', '开发者': 'Mistral AI', '可用大小': 'Small 3.1 24B, Devstral Small 2', '许可证': 'Apache 2.0' }
                         ]
                     },
                     {
                         type: 'table',
                         h2: '基准测试对比 2026',
-                        columns: ['模型', 'MMLU', 'HumanEval', 'MATH', 'RAM'],
+                        columns: ['模型', 'MMLU', 'SWE-bench', 'MATH', 'RAM'],
                         rows: [
-                            { '模型': 'Qwen2.5 72B', 'MMLU': '84%', 'HumanEval': '87%', 'MATH': '83%', 'RAM': '43 GB' },
-                            { '模型': 'Llama 3.3 70B', 'MMLU': '82%', 'HumanEval': '88%', 'MATH': '77%', 'RAM': '40 GB' },
-                            { '模型': 'Qwen2.5 32B', 'MMLU': '83%', 'HumanEval': '79%', 'MATH': '79%', 'RAM': '20 GB' },
-                            { '模型': 'Mistral Small 3.1', 'MMLU': '79%', 'HumanEval': '74%', 'MATH': '65%', 'RAM': '14 GB' },
-                            { '模型': 'Llama 3.1 8B', 'MMLU': '69%', 'HumanEval': '72%', 'MATH': '51%', 'RAM': '5.5 GB' },
-                            { '模型': 'Qwen2.5 7B', 'MMLU': '74%', 'HumanEval': '72%', 'MATH': '55%', 'RAM': '4.7 GB' }
+                            { '模型': 'Qwen3.8 27B', 'MMLU': '—', 'SWE-bench': '61.7 (Pro)', 'MATH': '—', 'RAM': '18 GB' },
+                            { '模型': 'Llama 3.3 70B', 'MMLU': '86%', 'SWE-bench': '—', 'MATH': '77%', 'RAM': '43 GB' },
+                            { '模型': 'Mistral Small 3.1 24B', 'MMLU': '80.6%', 'SWE-bench': '—', 'MATH': '69.3%', 'RAM': '15 GB' },
+                            { '模型': 'Qwen3 8B', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '5 GB' },
+                            { '模型': 'Mistral 7B v0.3', 'MMLU': '—', 'SWE-bench': '—', 'MATH': '—', 'RAM': '4.5 GB' }
                         ]
                     },
                     {
                         type: 'comparison',
-                        h2: '正面对决：70B规模',
-                        line1: '<strong>Qwen2.5 72B：</strong> 84% MMLU · 87% HumanEval · 83% MATH · 43 GB RAM',
-                        line2: '<strong>Llama 3.3 70B：</strong> 82% MMLU · 88% HumanEval · 77% MATH · 40 GB RAM',
-                        tip: 'Mistral Small 3.1：仅14 GB即可达到79% MMLU — 2026年最佳性价比'
+                        h2: '正面对决：27B 与 70B',
+                        line1: '<strong>Qwen3.8 27B：</strong> 61.7 SWE-bench Pro · 18 GB RAM',
+                        line2: '<strong>Llama 3.3 70B：</strong> 86% MMLU · 77% MATH · 43 GB RAM',
+                        tip: '数值由厂商公布，请查阅模型卡'
                     },
                     {
                         type: 'table',
                         h2: '按任务划分，哪个模型族获胜？',
                         columns: ['任务', '获胜者', '原因'],
                         rows: [
-                            { '任务': 'Python / JS编程', '获胜者': 'Qwen2.5', '原因': '每个大小层级HumanEval最高' },
-                            { '任务': '一般问答（英文）', '获胜者': 'Llama / Qwen（并列）', '原因': '70B时82–84% MMLU' },
-                            { '任务': '数学与推理', '获胜者': 'Qwen2.5', '原因': '83% MATH vs Llama 77%' },
-                            { '任务': '非英语语言', '获胜者': 'Qwen2.5', '原因': '原生支持29种语言' },
-                            { '任务': '英语创意写作', '获胜者': 'Llama 3.x', '原因': '更自然的英语生成风格' },
-                            { '任务': '16 GB RAM内的质量', '获胜者': 'Mistral Small 3.1', '原因': '14 GB下接近70B品质' },
-                            { '任务': '初学者/首个模型', '获胜者': 'Llama 3.2 3B', '原因': '文档最充分，支持最广' }
+                            { '任务': 'Python / JS编程', '获胜者': 'Qwen3.8', '原因': '61.7 SWE-bench Pro（Qwen 公布）' },
+                            { '任务': '一般问答（英文）', '获胜者': 'Llama 3.x', '原因': '英文指令跟随能力强' },
+                            { '任务': '数学与推理', '获胜者': 'Qwen3', '原因': 'Qwen 称表现强，请查模型卡' },
+                            { '任务': '非英语语言', '获胜者': 'Qwen3', '原因': '119 种语言和方言' },
+                            { '任务': '英语创意写作', '获胜者': '无明确赢家', '原因': '请用自己的场景测试' },
+                            { '任务': '16 GB RAM内的质量', '获胜者': 'Mistral Small 3.1', '原因': '约 15 GB' },
+                            { '任务': '初学者/首个模型', '获胜者': 'Llama 3.2 3B', '原因': '文档充分' }
                         ]
                     },
                     {
                         type: 'list',
                         h2: '大小类别对比',
                         items: [
-                            '<strong>3B–4B：</strong> Qwen2.5 3B领先编码；Llama 3.2 3B最适合日常英语使用',
-                            '<strong>7B–8B：</strong> Qwen2.5 7B领先编码；Llama 3.1 8B领先英语指令跟随',
-                            '<strong>14B–24B：</strong> Mistral Small 3.1（24B）综合最强 — 适合14 GB RAM',
-                            '<strong>70B–72B：</strong> Qwen2.5 72B用于编程/多语言；Llama 3.3 70B用于英文任务'
+                            '<strong>3B–4B：</strong> Qwen3 4B 适合编码；Llama 3.2 3B 适合日常英语',
+                            '<strong>7B–8B：</strong> Qwen3 8B 适合编码；Llama 3.1 8B 适合英语指令',
+                            '<strong>14B–24B：</strong> Mistral Small 3.1（24B），约 15 GB',
+                            '<strong>70B：</strong> Llama 3.3 70B 用于英文任务'
                         ]
                     },
                     {
@@ -989,43 +988,43 @@
                         h2: '使用Ollama快速开始',
                         items: [
                             '安装Ollama：macOS、Windows或Linux上一条命令',
-                            '测试Qwen2.5：<code>ollama run qwen2.5:7b</code>',
-                            '测试Llama：<code>ollama run llama3.1:8b</code>',
-                            '测试Mistral：<code>ollama run mistral</code>',
+                            '测试Qwen：<code>ollama run qwen3:8b</code>',
+                            '测试Llama：<code>ollama run llama3.2:3b</code>',
+                            '测试Mistral：<code>ollama run mistral-small3.1</code>',
                             '大模型拉取前检查大小：<code>ollama show &lt;model&gt;</code>',
-                            '用相同提示测试三个模型 — 选择最适合您任务的'
+                            '用相同提示测试三个模型，选择最适合任务的'
                         ]
                     },
                     {
                         type: 'list',
                         h2: '常见误区',
                         items: [
-                            '<strong>比较不同参数数量</strong> — Qwen 32B vs Llama 70B不是公平的测试',
-                            '<strong>忽略多语言基准</strong> — 非英语任务中Qwen占据主导',
-                            '<strong>认为最新版本最好</strong> — 旧版量化有时拥有更好的社区支持',
-                            '<strong>忽略Mistral Small 3.1</strong> — Q5量化下适合22 GB，许多任务超越Llama 8B',
-                            '<strong>只凭单一基准决策</strong> — MMLU、HumanEval和MATH衡量不同能力'
+                            '<strong>比较不同参数数量</strong>：Qwen 32B 与 Llama 70B 不是公平对比',
+                            '<strong>忽略多语言基准</strong>：非英语任务应单独测试',
+                            '<strong>认为最新版本最好</strong>：旧版量化有时社区支持更好',
+                            '<strong>忽略硬件限制</strong>：Llama 4 Scout 在 Q4 下约需 67 GB',
+                            '<strong>只凭单一基准决策</strong>：MMLU、SWE-bench、MATH 衡量不同能力'
                         ]
                     },
                     {
                         type: 'faq',
                         h2: '常见问题',
                         faqs: [
-                            { q: '编码最佳选择？', a: 'Qwen2.5在每个大小层级均为最佳。Qwen2.5 72B：87% HumanEval。Llama 3.3 70B：88% — 仅在70B层级略高。' },
-                            { q: '三个模型都能在8 GB VRAM上运行？', a: '是的。Q4量化下：Qwen2.5 7B约4.7 GB，Llama 3.1 8B约5.5 GB，Mistral 7B约4.5 GB。' },
-                            { q: '70B规模下Qwen2.5和Llama 3.3哪个更好？', a: '总体上几乎相等。Qwen在编码、数学和多语言方面胜出。Llama赢得HumanEval（88% vs 87%）和英语写作风格。' }
+                            { q: '编码最佳选择？', a: 'Qwen3.8 27B 的 SWE-bench Pro 为 61.7（Qwen 公布）。多文件代理编码可考虑 Mistral Devstral Small 2。' },
+                            { q: '三个模型都能在8 GB VRAM上运行？', a: '可以运行 7B–8B 级别：Qwen3 8B 约 5 GB，Llama 3.1 8B 约 5.5 GB，Mistral 7B 约 4.5 GB。' },
+                            { q: 'Qwen 与 Llama 3.3 70B 哪个更好？', a: '取决于任务。Qwen 通常在编码和多语言方面较强，Llama 生态支持广。请查阅模型卡。' }
                         ]
                     },
                     {
                         type: 'list',
                         h2: '快速决策指南',
                         items: [
-                            '<strong>编码任务</strong> → Qwen2.5（任意大小）',
-                            '<strong>英语写作 / 通用聊天</strong> → Llama 3.x',
-                            '<strong>非英语语言</strong> → Qwen2.5（29种语言）',
-                            '<strong>16 GB RAM内最佳质量</strong> → Mistral Small 3.1',
-                            '<strong>首个模型 / 8 GB设备</strong> → Llama 3.2 3B或Mistral 7B',
-                            '<strong>最高质量（40 GB+）</strong> → Qwen2.5 72B或Llama 3.3 70B'
+                            '<strong>编码任务</strong> → Qwen3.8 27B',
+                            '<strong>英语写作 / 通用聊天</strong> → Llama 3.x/4',
+                            '<strong>非英语语言</strong> → Qwen3（119 种语言）',
+                            '<strong>16 GB RAM内</strong> → Mistral Small 3.1',
+                            '<strong>首个模型 / 8 GB设备</strong> → Llama 3.2 3B 或 Mistral 7B',
+                            '<strong>最高质量（40 GB+）</strong> → Llama 3.3 70B'
                         ]
                     },
                     {

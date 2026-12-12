@@ -16,46 +16,46 @@
   <!-- Divider after header -->
   <line x1="20" y1="62" x2="780" y2="62" stroke="#E8DEF8" stroke-width="1.5"/>
 
-  <!-- Row 1: Python/JS编程 | Qwen2.5 (violet) -->
+  <!-- Row 1: Python/JS编程 | Qwen3 (violet) -->
   <text x="30" y="86" font-size="13" font-weight="600" fill="#1C1B1F">Python/JS编程</text>
   <rect x="365" y="70" width="130" height="22" rx="11" fill="#E8DEF8" stroke="#6750A4" stroke-width="1.5"/>
-  <text x="430" y="85" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen2.5</text>
-  <text x="520" y="86" font-size="12" fill="#49454F">72B时87% HumanEval—各规模最强</text>
+  <text x="430" y="85" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen3</text>
+  <text x="520" y="86" font-size="12" fill="#49454F">Qwen3.8-27B：61.7 SWE-bench Pro（Qwen公布）</text>
   <line x1="20" y1="99" x2="780" y2="99" stroke="#E8DEF8" stroke-width="0.5"/>
 
-  <!-- Row 2: 通用问答（英文） | Tied: Llama / Qwen (rose) -->
+  <!-- Row 2: 通用问答（英文） | Llama 3.x (rose) -->
   <text x="30" y="122" font-size="13" font-weight="600" fill="#1C1B1F">通用问答（英文）</text>
   <rect x="365" y="106" width="130" height="22" rx="11" fill="#F7EDEF" stroke="#7D5260" stroke-width="1.5"/>
-  <text x="430" y="121" font-size="12" font-weight="700" fill="#7D5260" text-anchor="middle">Tied: Llama / Qwen</text>
-  <text x="520" y="122" font-size="12" fill="#49454F">两者：70B时82–84% MMLU</text>
+  <text x="430" y="121" font-size="12" font-weight="700" fill="#7D5260" text-anchor="middle">Llama 3.x</text>
+  <text x="520" y="122" font-size="12" fill="#49454F">英文指令跟随能力强</text>
   <line x1="20" y1="135" x2="780" y2="135" stroke="#E8DEF8" stroke-width="0.5"/>
 
-  <!-- Row 3: 数学推理 | Qwen2.5 (violet) -->
+  <!-- Row 3: 数学推理 | Qwen3 (violet) -->
   <text x="30" y="158" font-size="13" font-weight="600" fill="#1C1B1F">数学推理</text>
   <rect x="365" y="142" width="130" height="22" rx="11" fill="#E8DEF8" stroke="#6750A4" stroke-width="1.5"/>
-  <text x="430" y="157" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen2.5</text>
-  <text x="520" y="158" font-size="12" fill="#49454F">83% MATH vs Llama 3.3的77%</text>
+  <text x="430" y="157" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen3</text>
+  <text x="520" y="158" font-size="12" fill="#49454F">Qwen称表现强；请查模型卡</text>
   <line x1="20" y1="171" x2="780" y2="171" stroke="#E8DEF8" stroke-width="0.5"/>
 
-  <!-- Row 4: 非英语语言 | Qwen2.5 (violet) -->
+  <!-- Row 4: 非英语语言 | Qwen3 (violet) -->
   <text x="30" y="194" font-size="13" font-weight="600" fill="#1C1B1F">非英语语言</text>
   <rect x="365" y="178" width="130" height="22" rx="11" fill="#E8DEF8" stroke="#6750A4" stroke-width="1.5"/>
-  <text x="430" y="193" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen2.5</text>
-  <text x="520" y="194" font-size="12" fill="#49454F">29种原生语言；其他以英语为主</text>
+  <text x="430" y="193" font-size="12" font-weight="700" fill="#6750A4" text-anchor="middle">Qwen3</text>
+  <text x="520" y="194" font-size="12" fill="#49454F">119种语言和方言（Qwen3）</text>
   <line x1="20" y1="207" x2="780" y2="207" stroke="#E8DEF8" stroke-width="0.5"/>
 
   <!-- Row 5: 创意写作（英文） | Llama 3.x (rose) -->
   <text x="30" y="230" font-size="13" font-weight="600" fill="#1C1B1F">创意写作（英文）</text>
   <rect x="365" y="214" width="130" height="22" rx="11" fill="#F7EDEF" stroke="#7D5260" stroke-width="1.5"/>
-  <text x="430" y="229" font-size="12" font-weight="700" fill="#7D5260" text-anchor="middle">Llama 3.x</text>
-  <text x="520" y="230" font-size="12" fill="#49454F">更自然的英语生成风格</text>
+  <text x="430" y="229" font-size="12" font-weight="700" fill="#7D5260" text-anchor="middle">无明确赢家</text>
+  <text x="520" y="230" font-size="12" fill="#49454F">请用自己的场景测试</text>
   <line x1="20" y1="243" x2="780" y2="243" stroke="#E8DEF8" stroke-width="0.5"/>
 
   <!-- Row 6: 16GB内存高质量 | Mistral Small 3.1 (muted) -->
   <text x="30" y="266" font-size="13" font-weight="600" fill="#1C1B1F">16GB内存高质量</text>
   <rect x="365" y="250" width="130" height="22" rx="11" fill="#F4F4F4" stroke="#79747E" stroke-width="1.5"/>
   <text x="430" y="265" font-size="12" font-weight="700" fill="#79747E" text-anchor="middle">Mistral Small 3.1</text>
-  <text x="520" y="266" font-size="12" fill="#49454F">仅14GB RAM获79% MMLU</text>
+  <text x="520" y="266" font-size="12" fill="#49454F">MMLU 80.6%（Mistral公布），15 GB</text>
   <line x1="20" y1="279" x2="780" y2="279" stroke="#E8DEF8" stroke-width="0.5"/>
 
   <!-- Row 7: 初学者首选模型 | Llama 3.2 3B (rose) -->
@@ -66,5 +66,5 @@
   <line x1="20" y1="315" x2="780" y2="315" stroke="#E8DEF8" stroke-width="0.5"/>
 
   <!-- Footer -->
-  <text x="400" y="330" font-size="11" fill="#79747E" text-anchor="middle">基准数据：2026年4月 | 通过Ollama本地运行</text>
+  <text x="400" y="330" font-size="11" fill="#79747E" text-anchor="middle">数值由厂商公布 | 通过Ollama本地运行</text>
 <text x="792" y="335" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
