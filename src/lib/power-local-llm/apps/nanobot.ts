@@ -43,7 +43,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-10-30', version: 'v0.4.0', versionSourceUrl: 'https://github.com/HKUDS/nanobot/releases/tag/v0.4.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, memory: true, toolUse: true },
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-30', // GitHub API pushed_at 2026-10-30 (latest release v0.4.0 on 2026-10-28), read 2026-10-30
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-07', // GitHub release v0.5.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/HKUDS/nanobot',
 }
