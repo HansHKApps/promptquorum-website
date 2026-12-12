@@ -5819,17 +5819,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlc-chat-review",
-        "title": "MLC Chat Review: The Mobile App Built on MLC LLM, Assessed Honestly",
-        "url": "/power-local-llm/mlc-chat-review",
-        "dateModified": "2026-12-11",
+        "slug": "open-llm-vtuber-review",
+        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
+        "url": "/power-local-llm/open-llm-vtuber-review",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "open-llm-vtuber-review",
-        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
-        "url": "/power-local-llm/open-llm-vtuber-review",
+        "slug": "mlc-chat-review",
+        "title": "MLC Chat Review: The Mobile App Built on MLC LLM, Assessed Honestly",
+        "url": "/power-local-llm/mlc-chat-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
@@ -12346,7 +12346,7 @@
         "slug": "open-llm-vtuber-review",
         "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
         "url": "/power-local-llm/open-llm-vtuber-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       }
     ],
@@ -14880,6 +14880,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "open-llm-vtuber-review",
+        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
+        "url": "/power-local-llm/open-llm-vtuber-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -14900,14 +14908,6 @@
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
         "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lobechat-review",
-        "title": "LobeHub Review (Formerly LobeChat): Agent Workspace With Desktop Apps and Self-Hosting",
-        "url": "/local-llms/lobechat-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
