@@ -16689,6 +16689,11 @@
     "width": 1200,
     "height": 675
   },
+  "/images/context-window-prompt-strategies-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/context-window-prompt-strategies-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -16699,12 +16704,27 @@
     "width": 800,
     "height": 400
   },
+  "/images/context-window-prompt-strategies-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/context-window-prompt-strategies-fr.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
   },
   "/images/context-window-prompt-strategies-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/context-window-prompt-strategies-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/context-window-prompt-strategies-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -38896,28 +38916,28 @@
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-ar.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-de.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 900,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-en.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-es.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-fr.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -38966,23 +38986,23 @@
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-ja.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-ko.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-pt.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-benchmarks-zh.svg": {
     "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 390
+    "width": 1200,
+    "height": 675
   },
   "/images/mlx-vs-ollama-vs-llama-cpp-mac-decision-matrix-ar.svg": {
     "encodingFormat": "image/svg+xml",

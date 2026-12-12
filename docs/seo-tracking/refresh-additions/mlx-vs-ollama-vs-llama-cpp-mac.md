@@ -1,0 +1,1081 @@
+
+## 2026-12-12 (vs origin/main)
+- MLX vs Ollama vs llama.cpp on Mac: Ollama runs supported models on MLX by default, mlx-lm adds Python and LoRA, llama.cpp runs GGUF on any platform.
+- **Ollama is the easiest start: since version 0.40 it runs supported model architectures on MLX by default on Apple Silicon and uses llama.cpp for GGUF models. Use mlx-lm directly for Python code and LoRA fine-tuning. Use llama.cpp for GGUF files, detailed settings and the same tool on Mac, Linux and
+- Picked your framework? Compare your local output with cloud models such as GPT, Claude and Gemini in one dispatch with PromptQuorum and see how your setup does on your own tasks.
+- Ollama for the simplest start (it uses MLX for supported models on Apple Silicon). mlx-lm for Python and LoRA fine-tuning. llama.cpp for GGUF files and cross-platform projects.
+- Ollama: app, CLI and REST API; MLX by default for supported models
+- mlx-lm: Python library, OpenAI-style server, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI-compatible server, Mac, Linux, Windows
+- Ollama and llama.cpp use GGUF; MLX uses its own model format
+- Speed depends on model, quantization and version
+- Install: brew or app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- Ollama is the easiest choice and now runs supported models on MLX by default on Apple Silicon; mlx-lm is the choice for Python and LoRA fine-tuning; llama.cpp is the choice for GGUF files and cross-platform projects.
+- Ollama: easiest setup; MLX by default for supported models since 0.40
+- mlx-lm: Python control, LoRA and QLoRA fine-tuning on the Mac
+- llama.cpp: any GGUF file, fine-grained settings, cross-platform
+- Most users: start with Ollama, add mlx-lm or llama.cpp when you need them
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- One-command install: `brew install ollama`, or the Mac app from [ollama.com](https://ollama.com/download)
+- Needs macOS 14 Sonoma or newer; Apple Silicon uses the GPU, Intel Macs run on CPU only
+- Since [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0), model architectures that the MLX runtime supports run on MLX automatically
+- Other models, including GGUF files, run on the bundled llama.cpp engine
+- On M5, M5 Pro and M5 Max, Ollama says its MLX engine uses the new GPU Neural Accelerators ([blog](https://ollama.com/blog/mlx))
+- Some library models have explicit MLX tags, for example `ollama run gemma4:12b-mlx`
+- REST API and model commands: `ollama pull`, `ollama list`, `ollama rm`
+- Limitation: no model training or fine-tuning
+- Ollama Supported Models (examples)
+- Llama 3.1, Llama 3.2, Llama 3.3
+- Ministral 3, Mistral and Mixtral models
+- Qwen3, Qwen3.5 and newer Qwen releases
+- Vision: Gemma 4, Llama 3.2 Vision, LLaVA
+- Embedding: embeddinggemma-2, nomic-embed-text, mxbai-embed-large
+- Built by Apple for machine learning on Apple Silicon
+- Lazy evaluation and unified memory
+- [MLX LM](https://github.com/ml-explore/mlx-lm): the package for running and fine-tuning LLMs
+- `mlx_lm.server` offers an OpenAI-style HTTP API on port 8080; its docs say it is not for production
+- Fine-tuning: LoRA and QLoRA directly on the Mac
+- Requirements: macOS 14 or newer and Python 3.10 or newer; MLX also has Linux CPU and CUDA builds
+- Limitation: needs models in MLX format
+- Best for: ML developers, Python projects, fine-tuning
+- Llama, Mistral, Qwen, Gemma, Phi and more in [mlx-community](https://huggingface.co/mlx-community)
+- Quantized versions such as 4-bit, 6-bit and 8-bit
+- Vision models run through the separate [mlx-vlm](https://github.com/Blaizzy/mlx-vlm) package
+- Note: models need MLX format; convert with `mlx_lm.convert` if none is published
+- Cross-platform C/C++: Mac, Linux and Windows
+- Metal is enabled by default on macOS; no build flag needed
+- Install with `brew install llama.cpp`, or build with CMake
+- GGUF format, loaded from disk or from Hugging Face with `-hf`
+- Server mode: `llama-server -m model.gguf`, OpenAI-compatible API with a built-in web chat
+- [Whisper.cpp from the same project family](/power-local-llm/local-whisper-stt-comparison): speech-to-text with Metal
+- Limitation: more settings to manage yourself than in Ollama
+- Best for: cross-platform projects and control over inference settings
+- GGUF files from [Hugging Face](https://huggingface.co/models?library=gguf)
+- A large ecosystem of fine-tuned and custom models
+- Image, audio and video input for supported models through `llama-cli` and `llama-server`
+- For mainstream models (Llama, Mistral, Qwen), all three tools have you covered. For niche or experimental models, check which format is published.
+- **Ollama (install, start, run):**
+- brew services start ollama
+- **MLX (install, then 4 lines of Python):**
+- **llama.cpp (install, then run):**
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- Benchmarks: Ollama with llama.cpp vs Ollama with MLX
+- Prompt processing (tok/s)
+- Vendor figures [published by Ollama](https://ollama.com/blog/mlx), test date March 29, 2026; PromptQuorum has not tested this. The quantizations differ (Q4_K_M vs NVFP4), so it is not a pure engine comparison. In June 2026 Ollama reported its MLX engine [up to 20% faster again](https://ollama.com/bl
+- Ollama\'s own figures: its MLX engine against its earlier llama.cpp-based engine.
+- Model Size on Disk: Same Model, Three Setups
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- Download sizes of the model files in GB from the [Ollama library](https://ollama.com/library), [mlx-community](https://huggingface.co/mlx-community) and GGUF Q4_K_M repositories; not RAM in use. Memory in use is higher and grows with context length. The Ollama Ministral file includes the vision part
+- Ollama: app or one command, works immediately.
+- mlx-lm: native Python on MLX.
+- Ollama: built-in API server. llama-server also works.
+- mlx-lm: the one of these three with LoRA training.
+- llama.cpp: same code on Mac, Linux and Windows.
+- An MLX-format model, in Ollama or mlx-lm. Measure on your own Mac.
+- llama.cpp: any GGUF file.
+- • You want to control every inference setting
+- • You want to work inside your own Python code with model internals
+- **Don\'t use mlx-lm if:**
+- • You need the same tool on Windows
+- • You are not comfortable with Python or the command line
+- • You need a production-grade API server (mlx_lm.server is not meant for that)
+- • You only have GGUF files
+- • You want the simplest one-click experience
+- • You need LoRA fine-tuning
+- • You do not want to manage model files and settings
+- Yes, they don\'t conflict. Install all three. A common pattern: Ollama for daily use, mlx-lm for Python work and fine-tuning, llama.cpp for GGUF files and detailed settings. Each downloads its own copy of a model, so watch disk space.
+- MLX is Apple\'s machine learning framework, built for Apple Silicon. It has a NumPy-like Python API, lazy evaluation and unified memory. The MLX LM package adds LLM inference and LoRA/QLoRA fine-tuning. Ollama uses MLX as one of its engines on Apple Silicon; llama.cpp is separate.
+- There is no single answer: speed depends on model, quantization, chip and version. MLX-based inference is often the fastest route on Apple Silicon, and Ollama now uses it for supported models. In Ollama\'s own March 2026 test, generation rose from 58 to 112 tokens per second when it moved from llama
+- No. The main API is Python, MLX also has C, C++ and Swift APIs, and `mlx_lm.server` offers an OpenAI-style HTTP API that any language can call.
+- Yes, Ollama has a desktop app for macOS with a chat window, plus the CLI and API. You can also use [Open WebUI](https://github.com/open-webui/open-webui).
+- No, MLX LM targets Apple Silicon (M1 and newer). On Intel Macs use Ollama, which runs on the CPU only there, or llama.cpp.
+- Ollama is the simplest: run a vision model such as Gemma 4 and add an image. llama.cpp supports image input through `llama-cli` and `llama-server`. With MLX, use the separate mlx-vlm package.
+- Yes. A preview arrived with Ollama 0.19 in March 2026, and since Ollama 0.40 (September 2026) model architectures that the MLX runtime supports run on MLX automatically. Other models, including GGUF files, run on llama.cpp.
+- Does MLX run on a MacBook Air?
+- Yes, on any Apple Silicon MacBook Air (M1 and newer) with macOS 14 or newer. Choose a model size that fits your unified memory: on 16 GB, models around 8B in 4-bit are a sensible start.
+- How do I run an MLX model in Ollama?
+- Update Ollama. On Apple Silicon, supported architectures such as Gemma 4 or Qwen3.5 run on MLX automatically, and some models also have explicit tags such as `gemma4:12b-mlx`.
+- What is the difference between Ollama and llama.cpp?
+- llama.cpp is the inference engine and toolset. Ollama is a product around engines: it downloads and manages models and offers an app and API, using MLX or llama.cpp underneath.
+- Is llama.cpp faster than Ollama?
+- It depends. For GGUF models Ollama uses llama.cpp underneath, so differences come mostly from version and settings. On a Mac, models that Ollama runs on MLX follow a different path. Measure with your own model and prompt.
+- What is the difference between GGUF and MLX?
+- GGUF is the model file format of llama.cpp, which Ollama can also run. MLX models are a separate format for Apple\'s framework. The same model is often published in both; one cannot be loaded as the other.
+- • Ollama 0.40.22 (December 5, 2026), MLX 0.32.5 (November 25, 2026), MLX LM 0.32.2 (October 16, 2026), llama.cpp 1.1.1 (December 4, 2026), from the projects\' GitHub release pages
+- • All three change often; check the release pages before relying on a detail
+- • Benchmark figures are third-party or vendor figures; PromptQuorum has not tested them
+- MLX vs. Ollama vs. llama.cpp am Mac: Ollama nutzt für unterstützte Modelle MLX, mlx-lm bietet Python und LoRA, llama.cpp führt GGUF überall aus.
+- **Ollama ist der einfachste Einstieg: Seit Version 0.40 laufen unterstützte Modellarchitekturen auf Apple Silicon standardmäßig mit MLX, GGUF-Modelle mit llama.cpp. mlx-lm direkt nutzen Sie für Python-Code und LoRA-Fine-Tuning, llama.cpp für GGUF-Dateien, detaillierte Einstellungen und dasselbe Werk
+- Framework gewählt? Vergleichen Sie Ihre lokalen Ergebnisse mit PromptQuorum in einem Durchgang mit Cloud-Modellen wie GPT, Claude und Gemini und sehen Sie, wie Ihr Setup bei Ihren Aufgaben abschneidet.
+- Ollama for the simplest start (it uses MLX for supported models on Apple Silicon). mlx-lm for Python and LoRA fine-tuning. llama.cpp for GGUF files and cross-platform projects.
+- Ollama: app, CLI and REST API; MLX by default for supported models
+- mlx-lm: Python library, OpenAI-style server, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI-compatible server, Mac, Linux, Windows
+- Ollama and llama.cpp use GGUF; MLX uses its own model format
+- Speed depends on model, quantization and version
+- Install: brew or app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- Ollama für den einfachsten Einstieg (nutzt auf Apple Silicon MLX für unterstützte Modelle). mlx-lm für Python und LoRA-Fine-Tuning. llama.cpp für GGUF-Dateien und plattformübergreifende Projekte.
+- Ollama: App, CLI und REST-API; MLX als Standard für unterstützte Modelle
+- mlx-lm: Python-Bibliothek, Server im OpenAI-Stil, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI-kompatibler Server, Mac, Linux, Windows
+- Ollama und llama.cpp nutzen GGUF; MLX hat ein eigenes Modellformat
+- Die Geschwindigkeit hängt von Modell, Quantisierung und Version ab
+- Installation: brew oder App (Ollama), pip (mlx-lm), brew (llama.cpp)
+- Ollama ist die einfachste Wahl und führt unterstützte Modelle auf Apple Silicon jetzt standardmäßig mit MLX aus; mlx-lm ist die Wahl für Python und LoRA-Fine-Tuning; llama.cpp für GGUF-Dateien und plattformübergreifende Projekte.
+- Ollama: einfachste Einrichtung; seit 0.40 MLX als Standard für unterstützte Modelle
+- mlx-lm: Kontrolle aus Python, LoRA- und QLoRA-Fine-Tuning auf dem Mac
+- llama.cpp: jede GGUF-Datei, feine Einstellungen, plattformübergreifend
+- Für die meisten: mit Ollama starten, mlx-lm oder llama.cpp bei Bedarf ergänzen
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Installation mit einem Befehl: `brew install ollama`, oder die Mac-App von [ollama.com](https://ollama.com/download)
+- Benötigt macOS 14 Sonoma oder neuer; Apple Silicon nutzt die GPU, Intel-Macs rechnen nur auf der CPU
+- Seit [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0) laufen von der MLX-Runtime unterstützte Modellarchitekturen automatisch mit MLX
+- Andere Modelle, auch GGUF-Dateien, laufen mit der mitgelieferten llama.cpp-Engine
+- Auf M5, M5 Pro und M5 Max nutzt die MLX-Engine laut Ollama die neuen GPU Neural Accelerators ([Blog](https://ollama.com/blog/mlx))
+- Einige Modelle der Bibliothek haben eigene MLX-Tags, zum Beispiel `ollama run gemma4:12b-mlx`
+- REST-API und Modellbefehle: `ollama pull`, `ollama list`, `ollama rm`
+- Einschränkung: kein Modelltraining und kein Fine-Tuning
+- Von Ollama unterstützte Modelle (Beispiele)
+- Llama 3.1, Llama 3.2, Llama 3.3
+- Ministral 3, Mistral- und Mixtral-Modelle
+- Qwen3, Qwen3.5 und neuere Qwen-Versionen
+- gpt-oss, DeepSeek-Modelle
+- Vision: Gemma 4, Llama 3.2 Vision, LLaVA
+- Einbettung: embeddinggemma-2, nomic-embed-text, mxbai-embed-large
+- Von Apple für maschinelles Lernen auf Apple Silicon entwickelt
+- Lazy Evaluation und Unified Memory
+- [MLX LM](https://github.com/ml-explore/mlx-lm): das Paket zum Ausführen und Fine-Tunen von LLMs
+- `mlx_lm.server` bietet eine HTTP-API im OpenAI-Stil auf Port 8080; laut Dokumentation nicht für den Produktivbetrieb
+- Fine-Tuning: LoRA und QLoRA direkt auf dem Mac
+- Voraussetzungen: macOS 14 oder neuer und Python 3.10 oder neuer; MLX gibt es auch für Linux (CPU und CUDA)
+- Einschränkung: benötigt Modelle im MLX-Format
+- Ideal für: ML-Entwickler, Python-Projekte, Fine-Tuning
+- Llama, Mistral, Qwen, Gemma, Phi und mehr bei [mlx-community](https://huggingface.co/mlx-community)
+- Quantisierte Versionen wie 4-Bit, 6-Bit und 8-Bit
+- Vision-Modelle laufen über das separate Paket [mlx-vlm](https://github.com/Blaizzy/mlx-vlm)
+- Hinweis: Modelle brauchen das MLX-Format; fehlt es, mit `mlx_lm.convert` konvertieren
+- Plattformübergreifendes C/C++: Mac, Linux und Windows
+- Metal ist unter macOS standardmäßig aktiv; kein Build-Flag nötig
+- Installation mit `brew install llama.cpp` oder Build mit CMake
+- GGUF-Format, von der Festplatte oder mit `-hf` von Hugging Face
+- Server-Modus: `llama-server -m model.gguf`, OpenAI-kompatible API mit eingebautem Web-Chat
+- [Whisper.cpp aus derselben Projektfamilie](/de/power-local-llm/local-whisper-stt-comparison): Spracherkennung mit Metal
+- Einschränkung: mehr Einstellungen selbst zu verwalten als bei Ollama
+- Ideal für: plattformübergreifende Projekte und Kontrolle über die Inferenz
+- GGUF-Dateien von [Hugging Face](https://huggingface.co/models?library=gguf)
+- Großes Ökosystem an feinabgestimmten und eigenen Modellen
+- Bild-, Audio- und Videoeingabe für unterstützte Modelle über `llama-cli` und `llama-server`
+- Gängige Modelle (Llama, Mistral, Qwen) decken alle drei Werkzeuge ab. Bei seltenen oder experimentellen Modellen prüfen Sie, welches Format veröffentlicht ist.
+- **Ollama (installieren, starten, ausführen):**
+- brew services start ollama
+- **MLX (installieren, dann 4 Zeilen Python):**
+- **llama.cpp (installieren, dann ausführen):**
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- Benchmarks: Ollama mit llama.cpp vs. Ollama mit MLX
+- Prompt-Verarbeitung (tok/s)
+- Herstellerangaben, [von Ollama veröffentlicht](https://ollama.com/blog/mlx), Testdatum 29. März 2026; PromptQuorum hat dies nicht getestet. Die Quantisierungen unterscheiden sich (Q4_K_M vs. NVFP4), es ist also kein reiner Engine-Vergleich. Im Juni 2026 meldete Ollama, die MLX-Engine sei [nochmals b
+- Ollamas eigene Werte: die MLX-Engine im Vergleich zur früheren llama.cpp-basierten Engine.
+- Modellgröße auf der Festplatte: gleiches Modell, drei Setups
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- Downloadgrößen der Modelldateien in GB aus der [Ollama-Bibliothek](https://ollama.com/library), [mlx-community](https://huggingface.co/mlx-community) und GGUF-Repositorys (Q4_K_M); nicht der belegte Arbeitsspeicher. Dieser liegt höher und wächst mit der Kontextlänge. Die Ministral-Datei von Ollama e
+- Ollama: App oder ein Befehl, funktioniert sofort.
+- mlx-lm: natives Python auf MLX.
+- Ollama: eingebauter API-Server. llama-server geht auch.
+- mlx-lm: unter diesen dreien die Option mit LoRA-Training.
+- llama.cpp: derselbe Code auf Mac, Linux und Windows.
+- Ein Modell im MLX-Format, in Ollama oder mlx-lm. Messen Sie auf Ihrem Mac.
+- llama.cpp: jede GGUF-Datei.
+- • Sie jede Inferenz-Einstellung selbst steuern möchten
+- • Sie in eigenem Python-Code mit Modellinterna arbeiten möchten
+- **mlx-lm nicht verwenden, wenn:**
+- • Dasselbe Werkzeug auch unter Windows laufen soll
+- • Python oder die Kommandozeile nicht vertraut sind
+- • Ein produktionstauglicher API-Server nötig ist (mlx_lm.server ist dafür nicht gedacht)
+- • Nur GGUF-Dateien vorliegen
+- • Ein möglichst einfaches Ein-Klick-Erlebnis gewünscht ist
+- • LoRA-Fine-Tuning benötigt wird
+- • Modelldateien und Einstellungen nicht selbst verwaltet werden sollen
+- Ja, sie stören sich nicht. Installieren Sie alle drei. Ein gängiges Muster: Ollama für den Alltag, mlx-lm für Python und Fine-Tuning, llama.cpp für GGUF-Dateien und Detaileinstellungen. Jedes lädt eine eigene Kopie eines Modells, achten Sie auf den Speicherplatz.
+- MLX ist Apples Framework für maschinelles Lernen, entwickelt für Apple Silicon. Es bietet eine NumPy-ähnliche Python-API, Lazy Evaluation und Unified Memory. Das Paket MLX LM ergänzt LLM-Inferenz und LoRA/QLoRA-Fine-Tuning. Ollama nutzt MLX auf Apple Silicon als eine seiner Engines; llama.cpp ist ei
+- Eine pauschale Antwort gibt es nicht: Das Tempo hängt von Modell, Quantisierung, Chip und Version ab. MLX ist auf Apple Silicon oft der schnellste Weg, und Ollama nutzt es inzwischen für unterstützte Modelle. In Ollamas eigenem Test vom März 2026 stieg die Generierung beim Wechsel von llama.cpp zu M
+- Nein. Die Haupt-API ist Python, MLX hat auch APIs für C, C++ und Swift, und `mlx_lm.server` bietet eine HTTP-API im OpenAI-Stil, die jede Sprache aufrufen kann.
+- Ja, Ollama hat eine Desktop-App für macOS mit Chatfenster, zusätzlich zu CLI und API. Sie können auch [Open WebUI](https://github.com/open-webui/open-webui) nutzen.
+- Nein, MLX LM ist für Apple Silicon (M1 und neuer) gedacht. Auf Intel-Macs nutzen Sie Ollama, das dort nur auf der CPU rechnet, oder llama.cpp.
+- Ollama ist am einfachsten: ein Vision-Modell wie Gemma 4 starten und ein Bild anhängen. llama.cpp unterstützt Bildeingaben über `llama-cli` und `llama-server`. Für MLX nutzen Sie das separate Paket mlx-vlm.
+- Nutzt Ollama MLX auf Apple Silicon?
+- Ja. Eine Vorschau kam mit Ollama 0.19 im März 2026, und seit Ollama 0.40 (September 2026) laufen von der MLX-Runtime unterstützte Modellarchitekturen automatisch mit MLX. Andere Modelle, auch GGUF-Dateien, laufen mit llama.cpp.
+- Unterstützt llama.cpp MLX?
+- Nein. llama.cpp und MLX sind getrennte Engines, die beide die Apple-GPU über Metal nutzen. llama.cpp lädt GGUF-Dateien, MLX lädt Modelle im MLX-Format. Ein MLX-Modell lässt sich nicht in llama.cpp laden.
+- Was ist der Unterschied zwischen MLX und Metal?
+- Metal ist Apples hardwarenahe GPU-Schnittstelle, vergleichbar mit CUDA oder Vulkan. MLX ist ein darauf aufbauendes Framework für maschinelles Lernen mit Python-API, Lazy Evaluation und automatischer Differenzierung.
+- Läuft MLX auf einem MacBook Air?
+- Ja, auf jedem MacBook Air mit Apple Silicon (M1 und neuer) ab macOS 14. Wählen Sie eine Modellgröße, die in den Unified Memory passt: Bei 16 GB sind Modelle um 8B in 4-Bit ein sinnvoller Start.
+- Wie führe ich ein MLX-Modell in Ollama aus?
+- Aktualisieren Sie Ollama. Auf Apple Silicon laufen unterstützte Architekturen wie Gemma 4 oder Qwen3.5 automatisch mit MLX, einige Modelle haben zudem eigene Tags wie `gemma4:12b-mlx`.
+- Was ist der Unterschied zwischen Ollama und llama.cpp?
+- llama.cpp ist die Inferenz-Engine samt Werkzeugen. Ollama ist ein Produkt rund um Engines: Es lädt und verwaltet Modelle und bietet App und API, darunter arbeiten MLX oder llama.cpp.
+- Ist llama.cpp schneller als Ollama?
+- Das kommt darauf an. Für GGUF-Modelle nutzt Ollama darunter llama.cpp, Unterschiede kommen daher meist von Version und Einstellungen. Auf dem Mac gehen Modelle, die Ollama mit MLX ausführt, einen anderen Weg. Messen Sie mit Ihrem Modell und Prompt.
+- Was ist der Unterschied zwischen GGUF und MLX?
+- GGUF ist das Modelldateiformat von llama.cpp, das auch Ollama ausführen kann. MLX-Modelle haben ein eigenes Format für Apples Framework. Dasselbe Modell gibt es oft in beiden; das eine lässt sich nicht als das andere laden.
+- • Ollama 0.40.22 (5. Dezember 2026), MLX 0.32.5 (25. November 2026), MLX LM 0.32.2 (16. Oktober 2026), llama.cpp 1.1.1 (4. Dezember 2026), laut den GitHub-Release-Seiten der Projekte
+- • Alle drei ändern sich häufig; prüfen Sie die Release-Seiten, bevor Sie sich auf ein Detail verlassen
+- • Die Benchmark-Werte stammen von Dritten oder Herstellern; PromptQuorum hat sie nicht getestet
+- MLX vs Ollama vs llama.cpp sur Mac : Ollama utilise MLX pour les modèles pris en charge, mlx-lm ajoute Python et LoRA, llama.cpp lit le GGUF partout.
+- **Ollama est le départ le plus simple : depuis la version 0.40, les architectures prises en charge s\'exécutent avec MLX par défaut sur Apple Silicon, les modèles GGUF avec llama.cpp. Utilisez mlx-lm directement pour du code Python et le fine-tuning LoRA, llama.cpp pour les fichiers GGUF, les réglag
+- Framework choisi ? Comparez vos résultats locaux avec des modèles cloud comme GPT, Claude et Gemini en un seul envoi avec PromptQuorum et voyez ce que donne votre configuration sur vos tâches.
+- Ollama for the simplest start (it uses MLX for supported models on Apple Silicon). mlx-lm for Python and LoRA fine-tuning. llama.cpp for GGUF files and cross-platform projects.
+- Ollama: app, CLI and REST API; MLX by default for supported models
+- mlx-lm: Python library, OpenAI-style server, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI-compatible server, Mac, Linux, Windows
+- Ollama and llama.cpp use GGUF; MLX uses its own model format
+- Speed depends on model, quantization and version
+- Install: brew or app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- Ollama pour le plus simple (il utilise MLX pour les modèles pris en charge sur Apple Silicon). mlx-lm pour Python et le fine-tuning LoRA. llama.cpp pour les fichiers GGUF et les projets multiplateformes.
+- Ollama : application, CLI et API REST ; MLX par défaut pour les modèles pris en charge
+- mlx-lm : bibliothèque Python, serveur de style OpenAI, LoRA/QLoRA
+- llama.cpp : GGUF, serveur compatible OpenAI, Mac, Linux, Windows
+- Ollama et llama.cpp lisent le GGUF ; MLX a son propre format
+- La vitesse dépend du modèle, de la quantification et de la version
+- Installation : brew ou app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- Ollama est le choix le plus simple et exécute désormais par défaut les modèles pris en charge avec MLX sur Apple Silicon ; mlx-lm est le choix pour Python et le fine-tuning LoRA ; llama.cpp pour les fichiers GGUF et les projets multiplateformes.
+- Ollama : installation la plus simple ; MLX par défaut depuis la 0.40 pour les modèles pris en charge
+- mlx-lm : contrôle en Python, fine-tuning LoRA et QLoRA sur le Mac
+- llama.cpp : tout fichier GGUF, réglages fins, multiplateforme
+- Pour la plupart : commencer avec Ollama, ajouter mlx-lm ou llama.cpp au besoin
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Installation en une commande : `brew install ollama`, ou l\'application Mac sur [ollama.com](https://ollama.com/download)
+- Nécessite macOS 14 Sonoma ou plus récent ; Apple Silicon utilise le GPU, les Mac Intel calculent sur CPU seulement
+- Depuis [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0), les architectures prises en charge par le runtime MLX s\'exécutent automatiquement avec MLX
+- Les autres modèles, dont les fichiers GGUF, utilisent le moteur llama.cpp intégré
+- Sur M5, M5 Pro et M5 Max, Ollama indique que son moteur MLX exploite les nouveaux GPU Neural Accelerators ([blog](https://ollama.com/blog/mlx))
+- Certains modèles de la bibliothèque ont des tags MLX explicites, par exemple `ollama run gemma4:12b-mlx`
+- API REST et commandes de modèles : `ollama pull`, `ollama list`, `ollama rm`
+- Limitation : ni entraînement ni fine-tuning
+- Modèles pris en charge par Ollama (exemples)
+- Llama 3.1, Llama 3.2, Llama 3.3
+- Ministral 3, modèles Mistral et Mixtral
+- Qwen3, Qwen3.5 et versions Qwen plus récentes
+- gpt-oss, modèles DeepSeek
+- Vision : Gemma 4, Llama 3.2 Vision, LLaVA
+- Embedding : embeddinggemma-2, nomic-embed-text, mxbai-embed-large
+- Créé par Apple pour l\'apprentissage automatique sur Apple Silicon
+- API Python de type NumPy : `import mlx.core as mx`
+- Évaluation paresseuse et mémoire unifiée
+- [MLX LM](https://github.com/ml-explore/mlx-lm) : le paquet pour exécuter et affiner des LLM
+- `mlx_lm.server` fournit une API HTTP de style OpenAI sur le port 8080 ; sa documentation la déconseille en production
+- Prérequis : macOS 14 ou plus récent et Python 3.10 ou plus récent ; MLX existe aussi sous Linux (CPU et CUDA)
+- Limitation : nécessite des modèles au format MLX
+- Idéal pour : développeurs ML, projets Python, fine-tuning
+- Llama, Mistral, Qwen, Gemma, Phi et d\'autres sur [mlx-community](https://huggingface.co/mlx-community)
+- Versions quantifiées : 4, 6 et 8 bits
+- Les modèles vision passent par le paquet séparé [mlx-vlm](https://github.com/Blaizzy/mlx-vlm)
+- Note : il faut le format MLX ; à défaut, convertir avec `mlx_lm.convert`
+- C/C++ multiplateforme : Mac, Linux et Windows
+- Metal est activé par défaut sur macOS ; aucun flag de compilation requis
+- Installation avec `brew install llama.cpp`, ou compilation avec CMake
+- Format GGUF, depuis le disque ou Hugging Face avec `-hf`
+- Mode serveur : `llama-server -m model.gguf`, API compatible OpenAI avec chat web intégré
+- [Whisper.cpp, de la même famille de projets](/fr/power-local-llm/local-whisper-stt-comparison) : reconnaissance vocale avec Metal
+- Limitation : plus de réglages à gérer soi-même qu\'avec Ollama
+- Idéal pour : projets multiplateformes et contrôle de l\'inférence
+- Fichiers GGUF sur [Hugging Face](https://huggingface.co/models?library=gguf)
+- Vaste écosystème de modèles affinés et personnalisés
+- Entrée image, audio et vidéo pour les modèles compatibles via `llama-cli` et `llama-server`
+- Pour les modèles courants (Llama, Mistral, Qwen), les trois outils conviennent. Pour les modèles rares ou expérimentaux, vérifiez le format publié.
+- **Ollama (installer, démarrer, lancer) :**
+- brew services start ollama
+- **MLX (installer, puis 4 lignes de Python) :**
+- **llama.cpp (installer, puis lancer) :**
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- Benchmarks : Ollama avec llama.cpp vs Ollama avec MLX
+- Traitement du prompt (tok/s)
+- Chiffres de l\'éditeur, [publiés par Ollama](https://ollama.com/blog/mlx), test du 29 mars 2026 ; PromptQuorum ne l\'a pas testé. Les quantifications diffèrent (Q4_K_M contre NVFP4), ce n\'est donc pas une pure comparaison de moteurs. En juin 2026, Ollama a annoncé un moteur MLX [encore jusqu\'à 20 
+- Chiffres publiés par Ollama : son moteur MLX face à son ancien moteur fondé sur llama.cpp.
+- Taille des modèles sur disque : même modèle, trois configurations
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- Tailles de téléchargement des fichiers en Go issues de la [bibliothèque Ollama](https://ollama.com/library), de [mlx-community](https://huggingface.co/mlx-community) et de dépôts GGUF Q4_K_M ; ce n\'est pas la RAM utilisée. Celle-ci est plus élevée et croît avec la longueur du contexte. Le fichier M
+- Ollama : une application ou une commande, opérationnel tout de suite.
+- mlx-lm : Python natif sur MLX.
+- Ollama : serveur API intégré. llama-server convient aussi.
+- mlx-lm : parmi ces trois, l\'option avec entraînement LoRA.
+- llama.cpp : même code sur Mac, Linux et Windows.
+- Un modèle au format MLX, dans Ollama ou mlx-lm. Mesurez sur votre Mac.
+- llama.cpp : tout fichier GGUF.
+- • Vous avez besoin de fine-tuning (non pris en charge)
+- • Vous voulez contrôler chaque réglage d\'inférence
+- • Vous voulez travailler sur les composants du modèle dans votre code Python
+- **Ne pas utiliser mlx-lm si :**
+- • Le même outil doit aussi tourner sous Windows
+- • Vous n\'êtes pas à l\'aise avec Python ou la ligne de commande
+- • Il vous faut un serveur API de production (mlx_lm.server n\'est pas prévu pour cela)
+- • Vous n\'avez que des fichiers GGUF
+- • Vous voulez l\'expérience la plus simple en un clic
+- • Vous avez besoin de fine-tuning LoRA
+- • Vous ne voulez pas gérer fichiers de modèles et réglages
+- Oui, ils ne sont pas en conflit. Installez les trois. Schéma courant : Ollama au quotidien, mlx-lm pour Python et le fine-tuning, llama.cpp pour les fichiers GGUF et les réglages détaillés. Chacun télécharge sa propre copie d\'un modèle : surveillez l\'espace disque.
+- MLX est le framework d\'apprentissage automatique d\'Apple, conçu pour Apple Silicon. Il offre une API Python de type NumPy, l\'évaluation paresseuse et la mémoire unifiée. Le paquet MLX LM ajoute l\'inférence LLM et le fine-tuning LoRA/QLoRA. Ollama utilise MLX comme l\'un de ses moteurs sur Apple 
+- Il n\'y a pas de réponse unique : la vitesse dépend du modèle, de la quantification, de la puce et de la version. MLX est souvent la voie la plus rapide sur Apple Silicon, et Ollama l\'utilise désormais pour les modèles pris en charge. Dans le test d\'Ollama de mars 2026, la génération est passée de
+- Non. L\'API principale est en Python, MLX a aussi des API C, C++ et Swift, et `mlx_lm.server` fournit une API HTTP de style OpenAI appelable depuis tout langage.
+- Oui, Ollama propose une application de bureau macOS avec fenêtre de chat, en plus de la CLI et de l\'API. Vous pouvez aussi utiliser [Open WebUI](https://github.com/open-webui/open-webui).
+- Non, MLX LM vise Apple Silicon (M1 et suivants). Sur Mac Intel, utilisez Ollama, qui n\'y calcule que sur le CPU, ou llama.cpp.
+- Quel framework gère le mieux les modèles vision ?
+- Ollama est le plus simple : lancez un modèle vision comme Gemma 4 et joignez une image. llama.cpp accepte les images via `llama-cli` et `llama-server`. Avec MLX, utilisez le paquet séparé mlx-vlm.
+- Ollama utilise-t-il MLX sur Apple Silicon ?
+- Oui. Une préversion est arrivée avec Ollama 0.19 en mars 2026, et depuis Ollama 0.40 (septembre 2026) les architectures prises en charge par le runtime MLX s\'exécutent automatiquement avec MLX. Les autres modèles, dont les fichiers GGUF, utilisent llama.cpp.
+- llama.cpp prend-il en charge MLX ?
+- Non. llama.cpp et MLX sont des moteurs distincts qui utilisent tous deux le GPU Apple via Metal. llama.cpp charge des fichiers GGUF, MLX des modèles au format MLX. On ne peut pas charger un modèle MLX dans llama.cpp.
+- Quelle différence entre MLX et Metal ?
+- Metal est l\'API GPU bas niveau d\'Apple, comparable à CUDA ou Vulkan. MLX est un framework d\'apprentissage automatique construit dessus, avec API Python, évaluation paresseuse et différentiation automatique.
+- MLX fonctionne-t-il sur un MacBook Air ?
+- Oui, sur tout MacBook Air Apple Silicon (M1 et suivants) sous macOS 14 ou plus récent. Choisissez une taille de modèle adaptée à la mémoire unifiée : avec 16 Go, des modèles d\'environ 8B en 4 bits sont un bon début.
+- Comment lancer un modèle MLX dans Ollama ?
+- Mettez Ollama à jour. Sur Apple Silicon, les architectures prises en charge comme Gemma 4 ou Qwen3.5 s\'exécutent automatiquement avec MLX, et certains modèles ont aussi des tags explicites comme `gemma4:12b-mlx`.
+- Quelle différence entre Ollama et llama.cpp ?
+- llama.cpp est le moteur d\'inférence et ses outils. Ollama est un produit autour de moteurs : il télécharge et gère les modèles et propose application et API, avec MLX ou llama.cpp en dessous.
+- llama.cpp est-il plus rapide qu\'Ollama ?
+- Cela dépend. Pour les modèles GGUF, Ollama utilise llama.cpp en interne : les écarts viennent surtout de la version et des réglages. Sur Mac, les modèles qu\'Ollama exécute avec MLX suivent une autre voie. Mesurez avec votre modèle et votre prompt.
+- Quelle différence entre GGUF et MLX ?
+- GGUF est le format de fichier de modèle de llama.cpp, qu\'Ollama sait aussi exécuter. Les modèles MLX ont un format propre au framework d\'Apple. Un même modèle est souvent publié dans les deux ; l\'un ne se charge pas comme l\'autre.
+- • Ollama 0.40.22 (5 décembre 2026), MLX 0.32.5 (25 novembre 2026), MLX LM 0.32.2 (16 octobre 2026), llama.cpp 1.1.1 (4 décembre 2026), d\'après les pages de versions GitHub des projets
+- • Les trois évoluent souvent ; consultez les pages de versions avant de vous fier à un détail
+- • Les chiffres de benchmark viennent de tiers ou de l\'éditeur ; PromptQuorum ne les a pas testés
+- Mistral AI est une entreprise française : ses modèles sont un choix naturel pour tester MLX et Ollama sur un Mac Apple Silicon.
+- Pour les équipes utilisant des Mac M-series, MLX utilise Metal nativement, directement via mlx-lm ou via Ollama pour les modèles pris en charge. Les benchmarks partagés varient selon le matériel et les versions.
+- **Homebrew vs nix pour les développeurs FR :** Homebrew installe Ollama avec `brew install ollama`. Avec Nix, MLX LM peut s'installer via pip dans un environnement Nix-shell. Homebrew reste un chemin direct.
+- Mac向けMLX・Ollama・llama.cpp比較。Ollamaは対応モデルを標準でMLX実行、mlx-lmはPythonとLoRA、llama.cppはGGUFをどのOSでも実行します。
+- **最も簡単に始められるのはOllamaです。バージョン0.40以降、Apple Siliconでは対応アーキテクチャのモデルが標準でMLXで動き、GGUFモデルはllama.cppで動きます。PythonコードやLoRAファインチューニングにはmlx-lmを直接、GGUFファイル・細かい設定・Mac/Linux/Windows共通の環境にはllama.cppを使います。**
+- フレームワークは決まりましたか。PromptQuorumなら、ローカルの出力をGPT・Claude・Geminiなどのクラウドモデルと一度に比較し、ご自身のタスクでの結果を確認できます。
+- Ollama for the simplest start (it uses MLX for supported models on Apple Silicon). mlx-lm for Python and LoRA fine-tuning. llama.cpp for GGUF files and cross-platform projects.
+- Ollama: app, CLI and REST API; MLX by default for supported models
+- mlx-lm: Python library, OpenAI-style server, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI-compatible server, Mac, Linux, Windows
+- Ollama and llama.cpp use GGUF; MLX uses its own model format
+- Speed depends on model, quantization and version
+- Install: brew or app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- MacではどのLLMフレームワークを使うべきですか？
+- 手軽に始めるならOllama（Apple Siliconの対応モデルはMLXで実行）。PythonとLoRAファインチューニングならmlx-lm。GGUFファイルとクロスプラットフォームならllama.cppです。
+- Ollama：アプリ、CLI、REST API。対応モデルは標準でMLX
+- mlx-lm：Pythonライブラリ、OpenAI形式のサーバー、LoRA/QLoRA
+- llama.cpp：GGUF、OpenAI互換サーバー、Mac・Linux・Windows
+- Ollamaとllama.cppはGGUF、MLXは独自のモデル形式
+- 速度はモデル、量子化、バージョンによって変わります
+- 導入：brewかアプリ（Ollama）、pip（mlx-lm）、brew（llama.cpp）
+- Ollamaは最も簡単な選択肢で、Apple Siliconでは対応モデルを標準でMLX実行します。PythonとLoRAファインチューニングならmlx-lm、GGUFファイルとクロスプラットフォームならllama.cppです。
+- Ollama：最も簡単な導入。0.40以降は対応モデルが標準でMLX
+- mlx-lm：Pythonから制御、Mac上でLoRA・QLoRAファインチューニング
+- llama.cpp：あらゆるGGUF、細かい設定、クロスプラットフォーム
+- 多くの方はOllamaから始め、必要に応じてmlx-lmやllama.cppを追加します
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- ワンコマンド導入：`brew install ollama`、または[ollama.com](https://ollama.com/download)のMacアプリ
+- macOS 14 Sonoma以降が必要。Apple SiliconはGPUを使い、Intel MacはCPUのみで動作
+- [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0)以降、MLXランタイム対応アーキテクチャは自動的にMLXで実行
+- GGUFファイルを含むその他のモデルは、同梱のllama.cppエンジンで実行
+- M5・M5 Pro・M5 MaxではMLXエンジンが新しいGPU Neural Acceleratorsを使うとOllamaは説明（[ブログ](https://ollama.com/blog/mlx)）
+- 一部のモデルにはMLX専用タグがあります（例：`ollama run gemma4:12b-mlx`）
+- REST APIとモデル管理：`ollama pull`、`ollama list`、`ollama rm`
+- Llama 3.1、Llama 3.2、Llama 3.3
+- Ministral 3、Mistral・Mixtral系モデル
+- ビジョン：Gemma 4、Llama 3.2 Vision、LLaVA
+- 埋め込み：embeddinggemma-2、nomic-embed-text、mxbai-embed-large
+- AppleがApple Siliconでの機械学習向けに開発
+- [MLX LM](https://github.com/ml-explore/mlx-lm)：LLMの実行とファインチューニング用パッケージ
+- `mlx_lm.server`はポート8080でOpenAI形式のHTTP APIを提供（本番利用は非推奨と明記）
+- ファインチューニング：Mac上でLoRAとQLoRA
+- 要件：macOS 14以降とPython 3.10以降。MLXはLinux（CPU・CUDA）版もあります
+- 最適な用途：ML開発者、Pythonプロジェクト、ファインチューニング
+- Llama、Mistral、Qwen、Gemma、Phiなどは[mlx-community](https://huggingface.co/mlx-community)で公開
+- ビジョンモデルは別パッケージの[mlx-vlm](https://github.com/Blaizzy/mlx-vlm)で実行
+- 注意：MLX形式が必要。公開版がなければ`mlx_lm.convert`で変換
+- クロスプラットフォームのC/C++：Mac、Linux、Windows
+- macOSではMetalが標準で有効。ビルドフラグは不要
+- `brew install llama.cpp`で導入、またはCMakeでビルド
+- GGUF形式。ディスクから、または`-hf`でHugging Faceから読み込み
+- サーバーモード：`llama-server -m model.gguf`。OpenAI互換APIとWebチャットを内蔵
+- [同系列プロジェクトのWhisper.cpp](/ja/power-local-llm/local-whisper-stt-comparison)：Metal対応の音声認識
+- 最適な用途：クロスプラットフォーム開発と推論の細かな制御
+- [Hugging Face](https://huggingface.co/models?library=gguf)のGGUFファイル
+- ファインチューニング済み・カスタムモデルの大きなエコシステム
+- 対応モデルは`llama-cli`と`llama-server`で画像・音声・動画を入力可能
+- Llama・Mistral・Qwenなどの主流モデルは3つすべてで利用可能。珍しいモデルや実験的モデルは公開形式を確認してください。
+- brew services start ollama
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- ベンチマーク：llama.cpp版Ollama対MLX版Ollama
+- [Ollamaが公表した](https://ollama.com/blog/mlx)ベンダー値（2026年3月29日測定）です。PromptQuorumは検証していません。量子化が異なる（Q4_K_MとNVFP4）ため、エンジンだけの比較ではありません。2026年6月、OllamaはMLXエンジンが[さらに最大20%高速化した](https://ollama.com/blog/mlx-performance)と発表しました。OllamaがMLXへ移行する前に行われた[M2 Ultraの独立研究](https://arxiv.org/abs/2511.05502)では、持続スループットが最も高か
+- Ollama公表値：MLXエンジンと、以前のllama.cppベースのエンジンの比較。
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [Ollamaライブラリ](https://ollama.com/library)、[mlx-community](https://huggingface.co/mlx-community)、GGUF Q4_K_Mリポジトリのダウンロードサイズ（GB）です。使用メモリではありません。使用メモリはこれより大きく、コンテキスト長に応じて増えます。OllamaのMinistralにはビジョン部分が含まれます。
+- Ollama：アプリかコマンド1つですぐ動きます。
+- Ollama：内蔵APIサーバー。llama-serverも使えます。
+- mlx-lm：この3つの中でLoRA学習ができる選択肢。
+- Ollama：Whisper/Piperとの統合が簡単。
+- Ollamaかmlx-lmでMLX形式のモデルを使い、ご自身のMacで測定してください。
+- • 自分のPythonコードでモデル内部を扱いたい
+- • 本番向けAPIサーバーが必要（mlx_lm.serverは想定外）
+- はい、競合しません。3つとも導入できます。よくある使い分けは、日常はOllama、Pythonとファインチューニングはmlx-lm、GGUFと詳細設定はllama.cppです。それぞれがモデルを別々に保存するため、ディスク容量にご注意ください。
+- MLXはApple Silicon向けにAppleが開発した機械学習フレームワークです。NumPyライクなPython API、遅延評価、ユニファイドメモリを備えます。MLX LMパッケージでLLM推論とLoRA/QLoRAファインチューニングができます。OllamaはApple Siliconでのエンジンの1つとしてMLXを使います。llama.cppは別のエンジンです。
+- 一概には言えません。速度はモデル、量子化、チップ、バージョンで変わります。Apple SiliconではMLXが最速の経路になることが多く、Ollamaも対応モデルで利用しています。Ollama自身の2026年3月のテストでは、llama.cppからMLXへの切り替えで生成が毎秒58から112トークンに向上しました。PromptQuorumは検証していません。
+- いいえ。主なAPIはPythonですが、C・C++・SwiftのAPIもあり、`mlx_lm.server`はどの言語からも呼べるOpenAI形式のHTTP APIを提供します。
+- はい。CLIとAPIに加え、チャット画面付きのmacOSアプリがあります。[Open WebUI](https://github.com/open-webui/open-webui)も使えます。
+- いいえ。MLX LMはApple Silicon（M1以降）向けです。Intel MacではCPUのみで動くOllamaか、llama.cppを使ってください。
+- Ollamaが最も簡単で、Gemma 4などのビジョンモデルを起動して画像を渡すだけです。llama.cppは`llama-cli`と`llama-server`で画像入力に対応します。MLXでは別パッケージのmlx-vlmを使います。
+- OllamaはApple SiliconでMLXを使いますか？
+- はい。2026年3月のOllama 0.19でプレビューが始まり、0.40（2026年9月）以降はMLXランタイム対応アーキテクチャが自動的にMLXで動きます。GGUFを含むその他のモデルはllama.cppで動きます。
+- いいえ。llama.cppとMLXは別々のエンジンで、どちらもMetal経由でApple GPUを使います。llama.cppはGGUF、MLXはMLX形式を読み込みます。MLXモデルをllama.cppで読み込むことはできません。
+- MetalはAppleの低レベルGPU APIで、CUDAやVulkanに相当します。MLXはその上に作られた機械学習フレームワークで、Python API、遅延評価、自動微分を備えます。
+- はい。macOS 14以降のApple Silicon搭載MacBook Air（M1以降）で動きます。ユニファイドメモリに収まるモデルを選んでください。16GBなら4ビットの8B前後から始めるのが現実的です。
+- Ollamaを更新してください。Apple SiliconではGemma 4やQwen3.5などの対応アーキテクチャが自動でMLX実行され、`gemma4:12b-mlx`のような専用タグがあるモデルもあります。
+- Ollamaとllama.cppの違いは何ですか？
+- llama.cppは推論エンジンとツール群です。Ollamaはエンジンを包む製品で、モデルの取得と管理、アプリとAPIを提供し、内部でMLXかllama.cppを使います。
+- 場合によります。GGUFモデルではOllamaも内部でllama.cppを使うため、差は主にバージョンと設定によります。MacでOllamaがMLXで実行するモデルは経路が異なります。ご自身のモデルとプロンプトで測定してください。
+- GGUFはllama.cppのモデルファイル形式で、Ollamaも実行できます。MLXモデルはAppleのフレームワーク向けの別形式です。同じモデルが両方で公開されることも多いですが、相互には読み込めません。
+- • Ollama 0.40.22（2026年12月5日）、MLX 0.32.5（2026年11月25日）、MLX LM 0.32.2（2026年10月16日）、llama.cpp 1.1.1（2026年12月4日）。各プロジェクトのGitHubリリースページより
+- • 3つとも更新が頻繁です。細部を頼る前にリリースページを確認してください
+- • ベンチマーク値は第三者またはベンダーの数値で、PromptQuorumは検証していません
+- Apple Silicon搭載のMacをお使いの方は、MLXをmlx-lmから直接、または対応モデルならOllama経由で利用できます。
+- ZennやQiitaでは、MLXのセットアップや測定に関する日本語の記事を参照できます。
+- **Homebrewでのインストール（日本語環境）：** `brew install ollama` で即インストール可能。日本語環境のmacOSでも追加設定不要。MLXは`pip install mlx-lm`（Python 3.11+推奨）。Zennなどに日本語のインストール記事があります。
+- **VOICEVOX + Ollama連携：** 日本固有のユースケースとして、VOICEVOX（日本語TTS）とOllamaを組み合わせてローカル音声アシスタントを構成できます。この用途ではOllamaのREST APIが扱いやすい選択肢です。
+- **コミュニティ：** Zennの#ローカルLLMタグやQiitaの「ローカルLLM」タグで最新情報を確認できます。
+- Mac 上的 MLX、Ollama 与 llama.cpp 对比：Ollama 默认用 MLX 运行受支持的模型，mlx-lm 提供 Python 与 LoRA，llama.cpp 在各系统运行 GGUF。
+- **最容易上手的是 Ollama：从 0.40 版起，在 Apple Silicon 上受支持的模型架构默认用 MLX 运行，GGUF 模型用 llama.cpp 运行。需要 Python 代码和 LoRA 微调时直接用 mlx-lm；需要 GGUF 文件、细致设置以及在 Mac、Linux、Windows 上使用同一工具时用 llama.cpp。**
+- 选好框架了吗？用 PromptQuorum 一次性把本地输出与 GPT、Claude、Gemini 等云端模型对比，看看你的配置在自己任务上的表现。
+- Ollama for the simplest start (it uses MLX for supported models on Apple Silicon). mlx-lm for Python and LoRA fine-tuning. llama.cpp for GGUF files and cross-platform projects.
+- Ollama: app, CLI and REST API; MLX by default for supported models
+- mlx-lm: Python library, OpenAI-style server, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI-compatible server, Mac, Linux, Windows
+- Ollama and llama.cpp use GGUF; MLX uses its own model format
+- Speed depends on model, quantization and version
+- Install: brew or app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- 想最简单上手选 Ollama（在 Apple Silicon 上对受支持的模型使用 MLX）。Python 和 LoRA 微调选 mlx-lm。GGUF 文件和跨平台项目选 llama.cpp。
+- Ollama：应用、命令行和 REST API；受支持的模型默认用 MLX
+- mlx-lm：Python 库、OpenAI 风格服务器、LoRA/QLoRA
+- llama.cpp：GGUF、兼容 OpenAI 的服务器，支持 Mac、Linux、Windows
+- Ollama 和 llama.cpp 使用 GGUF；MLX 有自己的模型格式
+- 安装：brew 或应用（Ollama）、pip（mlx-lm）、brew（llama.cpp）
+- Ollama 是最简单的选择，在 Apple Silicon 上默认用 MLX 运行受支持的模型；Python 和 LoRA 微调选 mlx-lm；GGUF 文件和跨平台项目选 llama.cpp。
+- Ollama：安装最简单；0.40 起受支持的模型默认用 MLX
+- mlx-lm：用 Python 控制，可在 Mac 上做 LoRA、QLoRA 微调
+- llama.cpp：任意 GGUF 文件、细致设置、跨平台
+- 大多数用户：从 Ollama 开始，需要时再加装 mlx-lm 或 llama.cpp
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- 单命令安装：`brew install ollama`，或从 [ollama.com](https://ollama.com/download) 下载 Mac 应用
+- 需要 macOS 14 Sonoma 或更新版本；Apple Silicon 使用 GPU，Intel Mac 只用 CPU
+- 从 [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0) 起，MLX 运行时支持的模型架构会自动用 MLX 运行
+- 其他模型（包括 GGUF 文件）由内置的 llama.cpp 引擎运行
+- Ollama 称其 MLX 引擎在 M5、M5 Pro、M5 Max 上会使用新的 GPU Neural Accelerators（[博客](https://ollama.com/blog/mlx)）
+- 部分模型提供专门的 MLX 标签，例如 `ollama run gemma4:12b-mlx`
+- REST API 和模型命令：`ollama pull`、`ollama list`、`ollama rm`
+- Llama 3.1、Llama 3.2、Llama 3.3
+- Ministral 3、Mistral 和 Mixtral 系列
+- Qwen3、Qwen3.5 及更新的 Qwen 版本
+- 视觉：Gemma 4、Llama 3.2 Vision、LLaVA
+- 嵌入：embeddinggemma-2、nomic-embed-text、mxbai-embed-large
+- Apple 为 Apple Silicon 上的机器学习开发
+- [MLX LM](https://github.com/ml-explore/mlx-lm)：用于运行和微调 LLM 的软件包
+- `mlx_lm.server` 在 8080 端口提供 OpenAI 风格的 HTTP API；其文档说明不适合生产环境
+- 微调：直接在 Mac 上做 LoRA 和 QLoRA
+- 要求：macOS 14 或更新版本、Python 3.10 或更新版本；MLX 也有 Linux（CPU 和 CUDA）版本
+- [mlx-community](https://huggingface.co/mlx-community) 提供 Llama、Mistral、Qwen、Gemma、Phi 等模型
+- 视觉模型通过独立软件包 [mlx-vlm](https://github.com/Blaizzy/mlx-vlm) 运行
+- 注意：需要 MLX 格式；如无现成版本，用 `mlx_lm.convert` 转换
+- 跨平台 C/C++：Mac、Linux、Windows
+- 用 `brew install llama.cpp` 安装，或用 CMake 编译
+- GGUF 格式，从本地磁盘或用 `-hf` 从 Hugging Face 加载
+- 服务器模式：`llama-server -m model.gguf`，兼容 OpenAI 的 API 并内置网页聊天
+- [同系列项目 Whisper.cpp](/zh/power-local-llm/local-whisper-stt-comparison)：支持 Metal 的语音识别
+- 来自 [Hugging Face](https://huggingface.co/models?library=gguf) 的 GGUF 文件
+- 支持的模型可通过 `llama-cli` 和 `llama-server` 输入图像、音频和视频
+- 主流模型（Llama、Mistral、Qwen）三种工具都能胜任。冷门或实验性模型请先查看发布的是哪种格式。
+- brew services start ollama
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- 基准测试：llama.cpp 版与 MLX 版 Ollama
+- 数据为 [Ollama 公布](https://ollama.com/blog/mlx)的厂商数值（测试日期 2026 年 3 月 29 日），PromptQuorum 未做测试。两者量化方式不同（Q4_K_M 与 NVFP4），因此并非单纯的引擎对比。2026 年 6 月 Ollama 表示其 MLX 引擎[又提速最多 20%](https://ollama.com/blog/mlx-performance)。一项在 M2 Ultra 上进行的[独立研究](https://arxiv.org/abs/2511.05502)（早于 Ollama 改用 MLX）测得 MLX 的持续吞吐量最高。
+- Ollama 公布的数据：MLX 引擎与此前基于 llama.cpp 的引擎对比。
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- 数值为 [Ollama 模型库](https://ollama.com/library)、[mlx-community](https://huggingface.co/mlx-community) 和 GGUF Q4_K_M 仓库中模型文件的下载大小（GB），并非内存占用。实际内存占用更高，并随上下文长度增加。Ollama 的 Ministral 文件包含视觉部分。
+- mlx-lm：基于 MLX 的原生 Python。
+- Ollama：内置API服务器。llama-server 也可以。
+- mlx-lm：这三者中支持 LoRA 训练的选择。
+- llama.cpp：Mac、Linux、Windows 使用相同代码。
+- Ollama：轻松集成 Whisper/Piper。
+- 在 Ollama 或 mlx-lm 中使用 MLX 格式模型，并在自己的 Mac 上实测。
+- • 需要生产级 API 服务器（mlx_lm.server 并非为此设计）
+- 可以，它们互不冲突，可以全部安装。常见分工：日常用 Ollama，Python 和微调用 mlx-lm，GGUF 文件和细致设置用 llama.cpp。三者各自保存模型副本，请留意磁盘空间。
+- MLX 是 Apple 面向 Apple Silicon 的机器学习框架，提供类 NumPy 的 Python API、惰性求值和统一内存。MLX LM 软件包提供 LLM 推理和 LoRA/QLoRA 微调。Ollama 在 Apple Silicon 上把 MLX 作为引擎之一；llama.cpp 是独立的引擎。
+- 没有统一答案：速度取决于模型、量化、芯片和版本。在 Apple Silicon 上 MLX 往往是最快的路径，Ollama 现在也用它运行受支持的模型。在 Ollama 自己 2026 年 3 月的测试中，从 llama.cpp 换到 MLX 后生成速度从每秒 58 个 token 提高到 112 个。PromptQuorum 未做测试。
+- 不是。主要接口是 Python，MLX 也有 C、C++ 和 Swift 接口，`mlx_lm.server` 还提供任何语言都能调用的 OpenAI 风格 HTTP API。
+- 有。除命令行和 API 外，Ollama 还有带聊天窗口的 macOS 桌面应用。也可以使用 [Open WebUI](https://github.com/open-webui/open-webui)。
+- 不能，MLX LM 面向 Apple Silicon（M1 及更新）。Intel Mac 可使用 Ollama（仅用 CPU）或 llama.cpp。
+- Ollama 最简单：运行 Gemma 4 等视觉模型并附上图片即可。llama.cpp 通过 `llama-cli` 和 `llama-server` 支持图像输入。MLX 需使用独立软件包 mlx-vlm。
+- Ollama 在 Apple Silicon 上使用 MLX 吗？
+- 是的。2026 年 3 月的 Ollama 0.19 带来了预览版，从 0.40（2026 年 9 月）起，MLX 运行时支持的模型架构自动用 MLX 运行。其他模型（包括 GGUF 文件）用 llama.cpp 运行。
+- 不支持。llama.cpp 和 MLX 是两个独立引擎，都通过 Metal 使用 Apple GPU。llama.cpp 加载 GGUF 文件，MLX 加载 MLX 格式模型。MLX 模型无法在 llama.cpp 中加载。
+- Metal 是 Apple 的底层 GPU 接口，类似 CUDA 或 Vulkan。MLX 是构建在其上的机器学习框架，提供 Python API、惰性求值和自动微分。
+- 可以，搭载 Apple Silicon（M1 及更新）且系统为 macOS 14 或更新版本的 MacBook Air 都行。请选择能放进统一内存的模型：16GB 内存可从 4 位量化的 8B 左右模型开始。
+- 先更新 Ollama。在 Apple Silicon 上，Gemma 4、Qwen3.5 等受支持的架构会自动用 MLX 运行，部分模型还有 `gemma4:12b-mlx` 这样的专门标签。
+- Ollama 和 llama.cpp 有什么区别？
+- llama.cpp 是推理引擎和一套工具。Ollama 是围绕引擎的产品：下载和管理模型，提供应用和 API，底层使用 MLX 或 llama.cpp。
+- 视情况而定。对 GGUF 模型，Ollama 底层使用 llama.cpp，差异主要来自版本和设置。在 Mac 上，Ollama 用 MLX 运行的模型走的是另一条路径。请用自己的模型和提示词实测。
+- GGUF 是 llama.cpp 的模型文件格式，Ollama 也能运行。MLX 模型是 Apple 框架的另一种格式。同一模型常以两种格式发布，但不能互相加载。
+- • Ollama 0.40.22（2026年12月5日）、MLX 0.32.5（2026年11月25日）、MLX LM 0.32.2（2026年10月16日）、llama.cpp 1.1.1（2026年12月4日），来自各项目的 GitHub 发布页
+- • 基准数据来自第三方或厂商，PromptQuorum 未做测试
+- 台灣與香港的 Mac 使用者可以透過 mlx-lm 直接使用 MLX，或讓 Ollama 以 MLX 執行支援的模型。
+- MLX 框架由 Apple 開發，專為 Apple Silicon 晶片設計。
+- **TSMC與Apple Silicon的台灣視角：** M 系列晶片由台積電（TSMC）代工；MLX 是 Apple 的開源框架。
+- **Homebrew vs MacPorts（台灣用戶）：** 可用 Homebrew 安裝（`brew install ollama`），也可直接下載 Ollama 的 Mac 應用；llama.cpp 另提供 MacPorts 套件。MLX需Python環境，推薦`pyenv`管理Python版本。
+- **香港用戶注意事項：** 粵語輸出品質因模型而異；如需書面語，可在提示詞中指定「使用書面繁體中文」，並用自己的內容實測。
+- **社群資源：** PTT的AI_TECH板、Dcard科技版有MLX和Ollama的中文使用心得。Hugging Face 上的 `mlx-community` 組織提供社群轉換的 MLX 量化模型。
+- MLX vs Ollama vs llama.cpp en Mac: Ollama usa MLX con los modelos compatibles, mlx-lm añade Python y LoRA, y llama.cpp ejecuta GGUF en cualquier sistema.
+- **Ollama es el inicio más fácil: desde la versión 0.40 ejecuta con MLX por defecto las arquitecturas compatibles en Apple Silicon y usa llama.cpp para modelos GGUF. Usa mlx-lm directamente para código Python y fine-tuning LoRA. Usa llama.cpp para archivos GGUF, ajustes detallados y la misma herramie
+- ¿Ya elegiste framework? Compara tus resultados locales con modelos en la nube como GPT, Claude y Gemini en un solo envío con PromptQuorum y comprueba cómo rinde tu configuración en tus tareas.
+- ¿Qué framework de LLM debo usar en Mac?
+- Ollama para empezar de la forma más sencilla (usa MLX con los modelos compatibles en Apple Silicon). mlx-lm para Python y fine-tuning LoRA. llama.cpp para archivos GGUF y proyectos multiplataforma.
+- Ollama: app, CLI y API REST; MLX por defecto para modelos compatibles
+- mlx-lm: biblioteca Python, servidor estilo OpenAI, LoRA/QLoRA
+- llama.cpp: GGUF, servidor compatible con OpenAI, Mac, Linux, Windows
+- Ollama y llama.cpp usan GGUF; MLX tiene su propio formato
+- La velocidad depende del modelo, la cuantización y la versión
+- Instalación: brew o app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- Ollama es la opción más fácil y ahora ejecuta por defecto con MLX los modelos compatibles en Apple Silicon; mlx-lm es la opción para Python y fine-tuning LoRA; llama.cpp, para archivos GGUF y proyectos multiplataforma.
+- Ollama: instalación más sencilla; desde la 0.40, MLX por defecto con modelos compatibles
+- mlx-lm: control desde Python, fine-tuning LoRA y QLoRA en el Mac
+- llama.cpp: cualquier archivo GGUF, ajustes finos, multiplataforma
+- Para la mayoría: empieza con Ollama y añade mlx-lm o llama.cpp cuando los necesites
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Metal activado por defecto
+- Instalación en un comando: `brew install ollama`, o la app de Mac desde [ollama.com](https://ollama.com/download)
+- Necesita macOS 14 Sonoma o posterior; Apple Silicon usa la GPU y los Mac Intel funcionan solo con CPU
+- Desde [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0), las arquitecturas compatibles con el runtime MLX se ejecutan automáticamente con MLX
+- El resto de modelos, incluidos los archivos GGUF, usan el motor llama.cpp integrado
+- En M5, M5 Pro y M5 Max, Ollama indica que su motor MLX aprovecha los nuevos GPU Neural Accelerators ([blog](https://ollama.com/blog/mlx))
+- Algunos modelos de la biblioteca tienen etiquetas MLX explícitas, por ejemplo `ollama run gemma4:12b-mlx`
+- API REST y comandos de modelos: `ollama pull`, `ollama list`, `ollama rm`
+- Limitación: sin entrenamiento ni fine-tuning
+- Modelos compatibles con Ollama (ejemplos)
+- Llama 3.1, Llama 3.2, Llama 3.3
+- Ministral 3, modelos Mistral y Mixtral
+- Qwen3, Qwen3.5 y versiones Qwen más recientes
+- gpt-oss, modelos DeepSeek
+- Visión: Gemma 4, Llama 3.2 Vision, LLaVA
+- Embeddings: embeddinggemma-2, nomic-embed-text, mxbai-embed-large
+- Creado por Apple para machine learning en Apple Silicon
+- Evaluación diferida y memoria unificada
+- [MLX LM](https://github.com/ml-explore/mlx-lm): el paquete para ejecutar y ajustar LLMs
+- `mlx_lm.server` ofrece una API HTTP estilo OpenAI en el puerto 8080; su documentación no la recomienda para producción
+- Fine-tuning: LoRA y QLoRA directamente en el Mac
+- Requisitos: macOS 14 o posterior y Python 3.10 o posterior; MLX también funciona en Linux (CPU y CUDA)
+- Limitación: necesita modelos en formato MLX
+- Ideal para: desarrolladores ML, proyectos Python, fine-tuning
+- Llama, Mistral, Qwen, Gemma, Phi y más en [mlx-community](https://huggingface.co/mlx-community)
+- Versiones cuantizadas de 4, 6 y 8 bits
+- Los modelos de visión usan el paquete aparte [mlx-vlm](https://github.com/Blaizzy/mlx-vlm)
+- Nota: hace falta el formato MLX; si no existe, convierte con `mlx_lm.convert`
+- C/C++ multiplataforma: Mac, Linux y Windows
+- Metal viene activado por defecto en macOS; no hace falta ningún flag de compilación
+- Instalación con `brew install llama.cpp`, o compilación con CMake
+- Formato GGUF, desde disco o desde Hugging Face con `-hf`
+- Modo servidor: `llama-server -m model.gguf`, API compatible con OpenAI con chat web integrado
+- [Whisper.cpp, de la misma familia de proyectos](/es/power-local-llm/local-whisper-stt-comparison): voz a texto con Metal
+- Limitación: más ajustes por gestionar que en Ollama
+- Ideal para: proyectos multiplataforma y control de la inferencia
+- Archivos GGUF de [Hugging Face](https://huggingface.co/models?library=gguf)
+- Amplio ecosistema de modelos ajustados y personalizados
+- Entrada de imagen, audio y vídeo en modelos compatibles con `llama-cli` y `llama-server`
+- Para modelos habituales (Llama, Mistral, Qwen), las tres herramientas sirven. Para modelos raros o experimentales, comprueba qué formato se publica.
+- **Ollama (instalar, iniciar, ejecutar):**
+- brew services start ollama
+- **MLX (instalar y 4 líneas de Python):**
+- **llama.cpp (instalar y ejecutar):**
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- Benchmarks: Ollama con llama.cpp vs Ollama con MLX
+- Procesado del prompt (tok/s)
+- Cifras del fabricante, [publicadas por Ollama](https://ollama.com/blog/mlx), prueba del 29 de marzo de 2026; PromptQuorum no lo ha probado. Las cuantizaciones difieren (Q4_K_M frente a NVFP4), así que no es una comparación pura de motores. En junio de 2026, Ollama informó de que su motor MLX era [ha
+- Cifras publicadas por Ollama: su motor MLX frente a su anterior motor basado en llama.cpp.
+- Tamaño en disco: mismo modelo, tres configuraciones
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- Tamaños de descarga de los archivos en GB según la [biblioteca de Ollama](https://ollama.com/library), [mlx-community](https://huggingface.co/mlx-community) y repositorios GGUF Q4_K_M; no es la RAM en uso, que es mayor y crece con la longitud del contexto. El archivo Ministral de Ollama incluye la p
+- Ollama: app o un comando, funciona al momento.
+- mlx-lm: Python nativo sobre MLX.
+- Ollama: servidor API integrado. llama-server también sirve.
+- mlx-lm: de las tres, la opción con entrenamiento LoRA.
+- llama.cpp: el mismo código en Mac, Linux y Windows.
+- Ollama: integración sencilla de Whisper/Piper.
+- Un modelo en formato MLX, en Ollama o mlx-lm. Mide en tu propio Mac.
+- llama.cpp: cualquier archivo GGUF.
+- Las tres conviven sin conflictos — instala Ollama, MLX y llama.cpp a la vez.
+- • Necesitas fine-tuning (no disponible)
+- • Quieres controlar cada ajuste de inferencia
+- • Quieres trabajar con las tripas del modelo en tu código Python
+- • Necesitas la misma herramienta en Windows
+- • No te manejas con Python o la línea de comandos
+- • Necesitas un servidor API de producción (mlx_lm.server no está pensado para eso)
+- • Solo tienes archivos GGUF
+- • Quieres la experiencia más simple con un clic
+- • Necesitas fine-tuning LoRA
+- • No quieres gestionar archivos de modelos y ajustes
+- Sí, no entran en conflicto. Instala las tres. Un patrón habitual: Ollama para el día a día, mlx-lm para Python y fine-tuning, llama.cpp para archivos GGUF y ajustes detallados. Cada una descarga su propia copia de un modelo, así que vigila el disco.
+- MLX es el framework de machine learning de Apple, creado para Apple Silicon. Ofrece una API Python similar a NumPy, evaluación diferida y memoria unificada. El paquete MLX LM añade inferencia de LLMs y fine-tuning LoRA/QLoRA. Ollama usa MLX como uno de sus motores en Apple Silicon; llama.cpp es inde
+- No hay una respuesta única: depende del modelo, la cuantización, el chip y la versión. MLX suele ser la vía más rápida en Apple Silicon, y Ollama ya lo usa con los modelos compatibles. En la prueba de Ollama de marzo de 2026, la generación pasó de 58 a 112 tokens por segundo al cambiar de llama.cpp 
+- No. La API principal es de Python, MLX también tiene APIs de C, C++ y Swift, y `mlx_lm.server` ofrece una API HTTP estilo OpenAI que cualquier lenguaje puede usar.
+- ¿Tiene Ollama interfaz gráfica?
+- Sí, Ollama tiene una app de escritorio para macOS con ventana de chat, además de la CLI y la API. También puedes usar [Open WebUI](https://github.com/open-webui/open-webui).
+- ¿MLX funciona en Mac con Intel?
+- No, MLX LM está pensado para Apple Silicon (M1 y posteriores). En Mac Intel usa Ollama, que allí solo usa la CPU, o llama.cpp.
+- ¿Qué framework admite mejor los modelos de visión?
+- Ollama es lo más sencillo: ejecuta un modelo de visión como Gemma 4 y añade una imagen. llama.cpp admite imágenes con `llama-cli` y `llama-server`. Con MLX, usa el paquete aparte mlx-vlm.
+- ¿Usa Ollama MLX en Apple Silicon?
+- Sí. Hubo una versión previa en Ollama 0.19 en marzo de 2026, y desde Ollama 0.40 (septiembre de 2026) las arquitecturas compatibles con el runtime MLX se ejecutan automáticamente con MLX. El resto, incluidos los archivos GGUF, usan llama.cpp.
+- No. llama.cpp y MLX son motores distintos que usan la GPU de Apple mediante Metal. llama.cpp carga archivos GGUF y MLX carga modelos en formato MLX. No puedes cargar un modelo MLX en llama.cpp.
+- ¿Qué diferencia hay entre MLX y Metal?
+- Metal es la API de GPU de bajo nivel de Apple, comparable a CUDA o Vulkan. MLX es un framework de machine learning construido sobre ella, con API Python, evaluación diferida y diferenciación automática.
+- ¿Funciona MLX en un MacBook Air?
+- Sí, en cualquier MacBook Air con Apple Silicon (M1 y posteriores) con macOS 14 o posterior. Elige un tamaño de modelo que quepa en la memoria unificada: con 16 GB, modelos de unos 8B en 4 bits son un buen comienzo.
+- ¿Cómo ejecuto un modelo MLX en Ollama?
+- Actualiza Ollama. En Apple Silicon, las arquitecturas compatibles como Gemma 4 o Qwen3.5 se ejecutan con MLX automáticamente, y algunos modelos tienen además etiquetas explícitas como `gemma4:12b-mlx`.
+- ¿Qué diferencia hay entre Ollama y llama.cpp?
+- llama.cpp es el motor de inferencia y sus herramientas. Ollama es un producto alrededor de motores: descarga y gestiona modelos y ofrece app y API, con MLX o llama.cpp por debajo.
+- ¿Es llama.cpp más rápido que Ollama?
+- Depende. Con modelos GGUF, Ollama usa llama.cpp por debajo, así que las diferencias vienen sobre todo de la versión y los ajustes. En Mac, los modelos que Ollama ejecuta con MLX siguen otro camino. Mide con tu modelo y tu prompt.
+- ¿Qué diferencia hay entre GGUF y MLX?
+- GGUF es el formato de archivo de modelos de llama.cpp, que Ollama también ejecuta. Los modelos MLX tienen un formato propio para el framework de Apple. A menudo un modelo se publica en ambos; uno no se carga como el otro.
+- • Ollama 0.40.22 (5 de diciembre de 2026), MLX 0.32.5 (25 de noviembre de 2026), MLX LM 0.32.2 (16 de octubre de 2026), llama.cpp 1.1.1 (4 de diciembre de 2026), según las páginas de versiones en GitHub
+- • Las tres cambian a menudo; revisa las páginas de versiones antes de fiarte de un detalle
+- • Las cifras de benchmark son de terceros o del fabricante; PromptQuorum no las ha probado
+- مقارنة MLX وOllama وllama.cpp على Mac: يشغّل Ollama النماذج المدعومة عبر MLX، ويوفر mlx-lm لغة Python وLoRA، ويشغّل llama.cpp ملفات GGUF.
+- **Ollama هو أسهل بداية: منذ الإصدار 0.40 تعمل معماريات النماذج المدعومة على Apple Silicon عبر MLX افتراضيًا، وتعمل نماذج GGUF عبر llama.cpp. استخدم mlx-lm مباشرة لكتابة شيفرة Python والضبط الدقيق LoRA، وllama.cpp لملفات GGUF والإعدادات التفصيلية والأداة نفسها على Mac وLinux وWindows.**
+- هل اخترت إطار عملك؟ قارن مخرجاتك المحلية بنماذج سحابية مثل GPT وClaude وGemini في إرسال واحد عبر PromptQuorum وشاهد أداء إعدادك في مهامك.
+- Ollama لأبسط بداية (يستخدم MLX للنماذج المدعومة على Apple Silicon). وmlx-lm للغة Python والضبط الدقيق LoRA. وllama.cpp لملفات GGUF والمشاريع متعددة المنصات.
+- Ollama: تطبيق وسطر أوامر وREST API؛ وMLX افتراضيًا للنماذج المدعومة
+- mlx-lm: مكتبة Python وخادم بنمط OpenAI وLoRA/QLoRA
+- llama.cpp: ‏GGUF وخادم متوافق مع OpenAI على Mac وLinux وWindows
+- يستخدم Ollama وllama.cpp صيغة GGUF؛ ولـ MLX صيغته الخاصة
+- تتوقف السرعة على النموذج والتكميم والإصدار
+- التثبيت: brew أو التطبيق (Ollama)، وpip (mlx-lm)، وbrew (llama.cpp)
+- Ollama هو الخيار الأسهل ويشغّل الآن النماذج المدعومة عبر MLX افتراضيًا على Apple Silicon؛ وmlx-lm هو خيار Python والضبط الدقيق LoRA؛ وllama.cpp لملفات GGUF والمشاريع متعددة المنصات.
+- Ollama: أسهل إعداد؛ ومنذ 0.40 يُستخدم MLX افتراضيًا للنماذج المدعومة
+- mlx-lm: تحكم من Python وضبط دقيق LoRA وQLoRA على Mac
+- llama.cpp: أي ملف GGUF وإعدادات دقيقة وعمل متعدد المنصات
+- لمعظم المستخدمين: ابدأ بـ Ollama وأضف mlx-lm أو llama.cpp عند الحاجة
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- التثبيت بأمر واحد: `brew install ollama`، أو تطبيق Mac من [ollama.com](https://ollama.com/download)
+- يتطلب macOS 14 Sonoma أو أحدث؛ يستخدم Apple Silicon وحدة GPU وتعمل أجهزة Intel على المعالج فقط
+- منذ [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0) تعمل المعماريات التي يدعمها محرك MLX عبر MLX تلقائيًا
+- تعمل النماذج الأخرى، ومنها ملفات GGUF، على محرك llama.cpp المرفق
+- يذكر Ollama أن محرك MLX لديه يستخدم على M5 وM5 Pro وM5 Max وحدات GPU Neural Accelerators الجديدة ([المدونة](https://ollama.com/blog/mlx))
+- لبعض نماذج المكتبة وسوم MLX صريحة، مثل `ollama run gemma4:12b-mlx`
+- REST API وأوامر النماذج: `ollama pull`، `ollama list`، `ollama rm`
+- قيد: لا تدريب ولا ضبط دقيق للنماذج
+- مثالي لـ: المبتدئين ومستخدمي API و[التكامل مع Whisper](/ar/power-local-llm/build-local-voice-assistant-2026)
+- النماذج المتوافقة مع Ollama (أمثلة)
+- Llama 3.1 وLlama 3.2 وLlama 3.3
+- Ministral 3 ونماذج Mistral وMixtral
+- Qwen3 وQwen3.5 والإصدارات الأحدث من Qwen
+- الرؤية: Gemma 4 وLlama 3.2 Vision وLLaVA
+- Embeddings: ‏embeddinggemma-2 وnomic-embed-text وmxbai-embed-large
+- طوّرته Apple للتعلم الآلي على Apple Silicon
+- [MLX LM](https://github.com/ml-explore/mlx-lm): حزمة تشغيل نماذج LLM وضبطها الدقيق
+- يوفر `mlx_lm.server` واجهة HTTP بنمط OpenAI على المنفذ 8080؛ وتنص وثائقه على أنه غير مخصص للإنتاج
+- الضبط الدقيق: LoRA وQLoRA مباشرة على Mac
+- المتطلبات: macOS 14 أو أحدث وPython 3.10 أو أحدث؛ ولـ MLX إصدارات Linux أيضًا (CPU وCUDA)
+- قيد: يحتاج إلى نماذج بصيغة MLX
+- مثالي لـ: مطوري ML ومشاريع Python والضبط الدقيق
+- Llama وMistral وQwen وGemma وPhi وغيرها في [mlx-community](https://huggingface.co/mlx-community)
+- إصدارات مكمّمة مثل 4 و6 و8 بت
+- تعمل نماذج الرؤية عبر الحزمة المنفصلة [mlx-vlm](https://github.com/Blaizzy/mlx-vlm)
+- ملاحظة: يلزم تنسيق MLX؛ وإن لم يُنشر فحوّل بالأمر `mlx_lm.convert`
+- C/C++ متعدد المنصات: Mac وLinux وWindows
+- Metal مفعّل افتراضيًا على macOS دون أي راية تجميع
+- ثبّته بالأمر `brew install llama.cpp` أو اجمعه باستخدام CMake
+- صيغة GGUF من القرص أو من Hugging Face بالخيار `-hf`
+- وضع الخادم: `llama-server -m model.gguf`، واجهة متوافقة مع OpenAI مع محادثة ويب مدمجة
+- [Whisper.cpp من عائلة المشاريع نفسها](/ar/power-local-llm/local-whisper-stt-comparison): تحويل الكلام إلى نص باستخدام Metal
+- قيد: إعدادات أكثر عليك إدارتها مقارنة بـ Ollama
+- مثالي لـ: المشاريع متعددة المنصات والتحكم في الاستدلال
+- ملفات GGUF من [Hugging Face](https://huggingface.co/models?library=gguf)
+- منظومة كبيرة من النماذج المضبوطة والمخصصة
+- إدخال الصور والصوت والفيديو للنماذج المدعومة عبر `llama-cli` و`llama-server`
+- النماذج الشائعة (Llama وMistral وQwen) تغطيها الأدوات الثلاث. أما النماذج النادرة أو التجريبية فتحقق من الصيغة المنشورة لها.
+- **Ollama (تثبيت ثم تشغيل الخدمة ثم النموذج):**
+- brew services start ollama
+- **MLX (تثبيت ثم 4 أسطر Python):**
+- **llama.cpp (تثبيت ثم تشغيل):**
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- اختبارات الأداء: Ollama مع llama.cpp مقابل Ollama مع MLX
+- أرقام من الشركة [نشرها Ollama](https://ollama.com/blog/mlx)، تاريخ الاختبار 29 مارس 2026؛ ولم تختبرها PromptQuorum. تختلف صيغتا التكميم (Q4_K_M مقابل NVFP4)، فهي ليست مقارنة خالصة بين المحركين. وفي يونيو 2026 أعلن Ollama أن محرك MLX صار [أسرع بما يصل إلى 20% إضافية](https://ollama.com/blog/mlx-perfo
+- أرقام نشرها Ollama: محرك MLX مقارنة بمحركه السابق المبني على llama.cpp.
+- حجم النموذج على القرص: النموذج نفسه بثلاثة إعدادات
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- أحجام تنزيل ملفات النماذج بالغيغابايت من [مكتبة Ollama](https://ollama.com/library) و[mlx-community](https://huggingface.co/mlx-community) ومستودعات GGUF Q4_K_M؛ وليست الذاكرة المستخدمة، فهي أعلى وتزداد مع طول السياق. يتضمن ملف Ministral في Ollama جزء الرؤية.
+- Ollama: تطبيق أو أمر واحد ويعمل فورًا.
+- mlx-lm: ‏Python أصلي فوق MLX.
+- Ollama: خادم API مدمج. ويصلح llama-server أيضًا.
+- mlx-lm: الخيار الذي يدعم تدريب LoRA بين الثلاثة.
+- llama.cpp: الشيفرة نفسها على Mac وLinux وWindows.
+- استخدم نموذجًا بصيغة MLX في Ollama أو mlx-lm وقِس على جهازك.
+- • أردت التحكم في كل إعداد للاستدلال
+- • أردت التعامل مع أجزاء النموذج داخل شيفرة Python الخاصة بك
+- **لا تستخدم mlx-lm إذا:**
+- • كنت تحتاج الأداة نفسها على Windows
+- • لم تكن مرتاحًا مع Python أو سطر الأوامر
+- • كنت تحتاج خادم API للإنتاج (mlx_lm.server غير مخصص لذلك)
+- • أردت أبسط تجربة بنقرة واحدة
+- • كنت تحتاج الضبط الدقيق LoRA
+- • لم ترغب في إدارة ملفات النماذج والإعدادات
+- نعم، لا تتعارض. ثبّت الثلاثة. النمط المعتاد: Ollama للاستخدام اليومي، وmlx-lm للغة Python والضبط الدقيق، وllama.cpp لملفات GGUF والإعدادات التفصيلية. تنزّل كل أداة نسختها من النموذج، فراقب مساحة القرص.
+- MLX هو إطار Apple للتعلم الآلي المصمم لـ Apple Silicon. يوفر واجهة Python شبيهة بـ NumPy وتقييمًا مؤجلًا وذاكرة موحدة. وتضيف حزمة MLX LM استدلال نماذج LLM والضبط الدقيق LoRA/QLoRA. ويستخدم Ollama إطار MLX كأحد محركاته على Apple Silicon؛ أما llama.cpp فمستقل.
+- لا توجد إجابة واحدة: تتوقف السرعة على النموذج والتكميم والشريحة والإصدار. غالبًا ما يكون MLX أسرع مسار على Apple Silicon، وصار Ollama يستخدمه للنماذج المدعومة. في اختبار Ollama نفسه في مارس 2026 ارتفع التوليد من 58 إلى 112 رمزًا في الثانية عند الانتقال من llama.cpp إلى MLX. ولم تختبر PromptQuorum ذل
+- لا. الواجهة الأساسية بلغة Python، ولـ MLX واجهات C وC++ وSwift أيضًا، ويوفر `mlx_lm.server` واجهة HTTP بنمط OpenAI يمكن لأي لغة استدعاؤها.
+- هل لدى Ollama واجهة رسومية؟
+- نعم، لدى Ollama تطبيق سطح مكتب لنظام macOS بنافذة محادثة، إضافةً إلى سطر الأوامر وAPI. ويمكنك أيضًا استخدام [Open WebUI](https://github.com/open-webui/open-webui).
+- لا، تستهدف MLX LM أجهزة Apple Silicon (‏M1 وما بعدها). على أجهزة Intel استخدم Ollama الذي يعمل هناك على المعالج فقط، أو llama.cpp.
+- أي إطار يدعم نماذج الرؤية بشكل أفضل؟
+- Ollama هو الأبسط: شغّل نموذج رؤية مثل Gemma 4 وأرفق صورة. ويدعم llama.cpp إدخال الصور عبر `llama-cli` و`llama-server`. ومع MLX استخدم الحزمة المنفصلة mlx-vlm.
+- هل يستخدم Ollama إطار MLX على Apple Silicon؟
+- نعم. ظهرت نسخة تجريبية مع Ollama 0.19 في مارس 2026، ومنذ Ollama 0.40 (سبتمبر 2026) تعمل المعماريات التي يدعمها محرك MLX عبر MLX تلقائيًا. وتعمل النماذج الأخرى، ومنها ملفات GGUF، عبر llama.cpp.
+- هل يدعم llama.cpp إطار MLX؟
+- لا. llama.cpp وMLX محركان منفصلان يستخدم كلاهما وحدة Apple GPU عبر Metal. يحمّل llama.cpp ملفات GGUF ويحمّل MLX نماذج بصيغة MLX. لا يمكن تحميل نموذج MLX في llama.cpp.
+- Metal هي واجهة GPU منخفضة المستوى من Apple، على غرار CUDA أو Vulkan. أما MLX فإطار للتعلم الآلي مبني فوقها يوفر واجهة Python وتقييمًا مؤجلًا واشتقاقًا آليًا.
+- هل يعمل MLX على MacBook Air؟
+- نعم، على أي MacBook Air بشريحة Apple Silicon (‏M1 وما بعدها) ونظام macOS 14 أو أحدث. اختر حجم نموذج يتسع في الذاكرة الموحدة: مع 16 غيغابايت تُعد النماذج بحدود 8B بتكميم 4 بت بداية معقولة.
+- كيف أشغّل نموذج MLX في Ollama؟
+- حدّث Ollama. على Apple Silicon تعمل المعماريات المدعومة مثل Gemma 4 أو Qwen3.5 عبر MLX تلقائيًا، ولبعض النماذج وسوم صريحة مثل `gemma4:12b-mlx`.
+- ما الفرق بين Ollama وllama.cpp؟
+- llama.cpp هو محرك الاستدلال وأدواته. أما Ollama فمنتج يغلّف المحركات: ينزّل النماذج ويديرها ويوفر تطبيقًا وAPI، ويعمل تحته MLX أو llama.cpp.
+- هل llama.cpp أسرع من Ollama؟
+- يعتمد ذلك. مع نماذج GGUF يستخدم Ollama محرك llama.cpp داخليًا، فتأتي الفروق غالبًا من الإصدار والإعدادات. على Mac تسلك النماذج التي يشغّلها Ollama عبر MLX مسارًا مختلفًا. قِس بنموذجك وموجّهك.
+- GGUF هي صيغة ملفات النماذج في llama.cpp، ويستطيع Ollama تشغيلها أيضًا. ولنماذج MLX صيغة منفصلة خاصة بإطار Apple. كثيرًا ما يُنشر النموذج نفسه بالصيغتين، ولا تُحمَّل إحداهما مكان الأخرى.
+- • Ollama 0.40.22 (5 ديسمبر 2026)، وMLX 0.32.5 (25 نوفمبر 2026)، وMLX LM 0.32.2 (16 أكتوبر 2026)، وllama.cpp 1.1.1 (4 ديسمبر 2026)، وفق صفحات الإصدارات على GitHub
+- • تتغير الأدوات الثلاث كثيرًا؛ راجع صفحات الإصدارات قبل الاعتماد على أي تفصيل
+- • أرقام الأداء من أطراف أخرى أو من الشركة المطوِّرة؛ ولم تختبرها PromptQuorum
+- MLX vs Ollama vs llama.cpp no Mac: o Ollama usa MLX nos modelos compatíveis, o mlx-lm traz Python e LoRA e o llama.cpp roda GGUF em qualquer sistema.
+- **O Ollama é o começo mais fácil: desde a versão 0.40 ele roda com MLX por padrão as arquiteturas compatíveis no Apple Silicon e usa llama.cpp para modelos GGUF. Use o mlx-lm direto para código Python e fine-tuning LoRA. Use o llama.cpp para arquivos GGUF, ajustes detalhados e a mesma ferramenta no 
+- Já escolheu seu framework? Compare seus resultados locais com modelos em nuvem como GPT, Claude e Gemini em um único envio com o PromptQuorum e veja como sua configuração se sai nas suas tarefas.
+- Ollama para o começo mais simples (usa MLX nos modelos compatíveis no Apple Silicon). mlx-lm para Python e fine-tuning LoRA. llama.cpp para arquivos GGUF e projetos multiplataforma.
+- Ollama: app, CLI e API REST; MLX por padrão nos modelos compatíveis
+- mlx-lm: biblioteca Python, servidor no estilo OpenAI, LoRA/QLoRA
+- llama.cpp: GGUF, servidor compatível com OpenAI, Mac, Linux, Windows
+- Ollama e llama.cpp usam GGUF; o MLX tem formato próprio
+- A velocidade depende do modelo, da quantização e da versão
+- Instalação: brew ou app (Ollama), pip (mlx-lm), brew (llama.cpp)
+- O Ollama é a opção mais fácil e agora roda por padrão com MLX os modelos compatíveis no Apple Silicon; o mlx-lm é a opção para Python e fine-tuning LoRA; o llama.cpp, para arquivos GGUF e projetos multiplataforma.
+- **Ollama:** instalação mais simples; desde a 0.40, MLX por padrão nos modelos compatíveis
+- **mlx-lm:** controle em Python, fine-tuning LoRA e QLoRA no Mac
+- **llama.cpp:** qualquer arquivo GGUF, ajustes finos, multiplataforma
+- Para a maioria: comece com o Ollama e adicione mlx-lm ou llama.cpp quando precisar
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- **O Ollama é o ponto de entrada mais fácil para LLMs locais no Mac.** Uma instalação simples, GPU Metal automática e uma API REST embutida tornam o Ollama um bom padrão para iniciantes e para integrar apps.
+- O Ollama gerencia downloads de modelos, versões e quantizações automaticamente. Execute `ollama pull llama3.1:8b` e o modelo fica pronto após o download.
+- Instalação com um comando: `brew install ollama`, ou o app para Mac em [ollama.com](https://ollama.com/download)
+- Exige macOS 14 Sonoma ou mais recente; o Apple Silicon usa a GPU e Macs Intel rodam só na CPU
+- Desde o [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0), arquiteturas suportadas pelo runtime MLX rodam automaticamente com MLX
+- Os demais modelos, inclusive arquivos GGUF, usam o motor llama.cpp incluído
+- Em M5, M5 Pro e M5 Max, o Ollama informa que o motor MLX usa os novos GPU Neural Accelerators ([blog](https://ollama.com/blog/mlx))
+- Alguns modelos da biblioteca têm tags MLX explícitas, por exemplo `ollama run gemma4:12b-mlx`
+- API REST e comandos de modelos: `ollama pull`, `ollama list`, `ollama rm`
+- Limitação: sem treinamento nem fine-tuning
+- Ideal para: iniciantes, usuários de API, [integração com Whisper](/pt/power-local-llm/build-local-voice-assistant-2026)
+- # Instalar o Ollama no Mac\ncurl -fsSL https://ollama.com/install.sh | sh\n\n# Baixar e executar um modelo\nollama run llama3.1:8b\n\n# Usar a API REST\ncurl http://localhost:11434/api/generate -d \'{"model": "llama3.1:8b", "prompt": "Olá, como vai?"}\'
+- Modelos compatíveis com o Ollama (exemplos)
+- Llama 3.1, Llama 3.2, Llama 3.3
+- Ministral 3, modelos Mistral e Mixtral
+- Qwen3, Qwen3.5 e versões Qwen mais novas
+- gpt-oss, modelos DeepSeek
+- Visão: Gemma 4, Llama 3.2 Vision, LLaVA
+- Embeddings: embeddinggemma-2, nomic-embed-text, mxbai-embed-large
+- **MLX é o framework de machine learning da Apple para Apple Silicon.** Ele usa a GPU via Metal e é a base do pacote MLX LM, indicado para quem trabalha com Python ou quer fazer fine-tuning.
+- O MLX usa modelos no formato MLX. A comunidade mlx-community no Hugging Face fornece versões já convertidas de muitos modelos populares.
+- Criado pela Apple para machine learning no Apple Silicon
+- API Python parecida com NumPy: `import mlx.core as mx`
+- Avaliação preguiçosa e memória unificada
+- [MLX LM](https://github.com/ml-explore/mlx-lm): o pacote para rodar e ajustar LLMs
+- O `mlx_lm.server` oferece uma API HTTP no estilo OpenAI na porta 8080; a documentação não o recomenda para produção
+- Fine-tuning: LoRA e QLoRA direto no Mac
+- Requisitos: macOS 14 ou mais recente e Python 3.10 ou mais recente; o MLX também roda em Linux (CPU e CUDA)
+- Limitação: exige modelos no formato MLX
+- Ideal para: desenvolvedores de ML, projetos Python, fine-tuning
+- # Instalar MLX\npip install mlx-lm\n\n# Executar um modelo\nmlx_lm.generate --model mlx-community/Llama-3.1-8B-Instruct-4bit \\\n    --prompt "Olá, como vai?"\n\n# Medir o tempo em Python\nfrom mlx_lm import load, generate\nimport time\nmodel, tokenizer = load("mlx-community/Llama-3.1-8B-Instruct-4b
+- Modelos compatíveis com o MLX (mlx-community no Hugging Face)
+- Llama, Mistral, Qwen, Gemma, Phi e outros no [mlx-community](https://huggingface.co/mlx-community)
+- Versões quantizadas de 4, 6 e 8 bits
+- Modelos de visão rodam pelo pacote separado [mlx-vlm](https://github.com/Blaizzy/mlx-vlm)
+- Nota: é preciso o formato MLX; se não houver, converta com `mlx_lm.convert`
+- **llama.cpp é o motor de inferência em C/C++ por trás de muitas ferramentas locais.** Ele lê arquivos GGUF, roda em Mac, Windows e Linux e ativa a GPU via Metal por padrão no macOS.
+- No Mac, basta instalar pelo Homebrew; compilar do código-fonte é opcional.
+- C/C++ multiplataforma: Mac, Linux e Windows
+- O Metal vem ativado por padrão no macOS; nenhum flag de compilação é necessário
+- Instale com `brew install llama.cpp` ou compile com CMake
+- Formato GGUF, do disco ou do Hugging Face com `-hf`
+- Modo servidor: `llama-server -m model.gguf`, API compatível com OpenAI e chat web embutido
+- [Whisper.cpp, da mesma família de projetos](/pt/power-local-llm/local-whisper-stt-comparison): voz para texto com Metal
+- Limitação: mais ajustes para cuidar do que no Ollama
+- Ideal para: projetos multiplataforma e controle da inferência
+- # Instalar o llama.cpp\nbrew install llama.cpp\n\n# Baixar do Hugging Face e executar\nllama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Olá, como vai?"
+- Modelos compatíveis com o llama.cpp (GGUF)
+- Arquivos GGUF do [Hugging Face](https://huggingface.co/models?library=gguf)
+- Grande ecossistema de modelos ajustados e personalizados
+- Entrada de imagem, áudio e vídeo em modelos compatíveis via `llama-cli` e `llama-server`
+- Para modelos comuns (Llama, Mistral, Qwen), as três ferramentas atendem. Para modelos raros ou experimentais, veja qual formato foi publicado.
+- Comparação de instalação: como rodar o Llama 3.1 8B
+- **Ollama (instalar, iniciar, executar):**
+- brew services start ollama
+- ollama run llama3.1:8b "Hello, world"
+- **MLX (instalar e 4 linhas de Python):**
+- from mlx_lm import load, generate
+- model, tokenizer = load("mlx-community/Llama-3.1-8B-Instruct-4bit")
+- response = generate(model, tokenizer, prompt="Hello, world", max_tokens=100)
+- **llama.cpp (instalar e executar):**
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- Benchmarks: Ollama com llama.cpp vs Ollama com MLX
+- Processamento do prompt (tok/s)
+- Números do fabricante, [publicados pelo Ollama](https://ollama.com/blog/mlx), teste de 29 de março de 2026; o PromptQuorum não testou. As quantizações diferem (Q4_K_M e NVFP4), então não é uma comparação pura de motores. Em junho de 2026, o Ollama informou que o motor MLX ficou [até 20% mais rápido 
+- Números publicados pelo Ollama: o motor MLX frente ao motor anterior baseado em llama.cpp.
+- Tamanho em disco: mesmo modelo, três configurações
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- Tamanhos de download dos arquivos em GB na [biblioteca do Ollama](https://ollama.com/library), no [mlx-community](https://huggingface.co/mlx-community) e em repositórios GGUF Q4_K_M; não é a RAM em uso, que é maior e cresce com o tamanho do contexto. O arquivo Ministral do Ollama inclui a parte de v
+- **Use o Ollama quando:** você quer configuração rápida, precisa de uma API REST ou gerencia vários modelos.
+- **Use o mlx-lm quando:** você trabalha com Python ou quer fazer fine-tuning com LoRA.
+- **Use o llama.cpp quando:** você precisa de um arquivo GGUF específico, de controle sobre a inferência ou de compatibilidade multiplataforma.
+- Ollama: app ou um comando, funciona na hora.
+- mlx-lm: Python nativo sobre MLX.
+- Ollama: servidor de API embutido. O llama-server também serve.
+- mlx-lm: entre as três, a opção com treino LoRA.
+- llama.cpp: o mesmo código no Mac, Linux e Windows.
+- [Assistente de voz](/pt/power-local-llm/build-local-voice-assistant-2026)
+- Um modelo em formato MLX, no Ollama ou no mlx-lm. Meça no seu Mac.
+- llama.cpp: qualquer arquivo GGUF.
+- Quando NÃO usar cada framework
+- • Você precisa de fine-tuning (não há suporte)
+- • Quer controlar cada ajuste de inferência
+- • Quer mexer nos componentes do modelo no seu código Python
+- • Precisa da mesma ferramenta no Windows
+- • Não se sente à vontade com Python ou linha de comando
+- • Precisa de um servidor de API de produção (o mlx_lm.server não é para isso)
+- **Não use o llama.cpp se:**
+- • Quer a experiência mais simples, com um clique
+- • Precisa de fine-tuning LoRA
+- • Não quer cuidar de arquivos de modelo e ajustes
+- Dá para usar vários frameworks ao mesmo tempo?
+- Sim, eles não conflitam. Instale os três. Um padrão comum: Ollama no dia a dia, mlx-lm para Python e fine-tuning, llama.cpp para arquivos GGUF e ajustes detalhados. Cada um baixa sua própria cópia do modelo, então acompanhe o espaço em disco.
+- MLX é o framework de machine learning da Apple, criado para o Apple Silicon. Tem uma API Python no estilo NumPy, avaliação preguiçosa e memória unificada. O pacote MLX LM adiciona inferência de LLMs e fine-tuning LoRA/QLoRA. O Ollama usa o MLX como um dos seus motores no Apple Silicon; o llama.cpp é
+- Qual framework é o mais rápido?
+- Não há resposta única: depende do modelo, da quantização, do chip e da versão. O MLX costuma ser o caminho mais rápido no Apple Silicon, e o Ollama já o usa nos modelos compatíveis. No teste do Ollama de março de 2026, a geração foi de 58 para 112 tokens por segundo na troca de llama.cpp para MLX. O
+- Posso trocar de framework depois?
+- Sim. Você pode instalar o Ollama hoje e usar o mlx-lm ou o llama.cpp amanhã. Os modelos existem em formatos diferentes, então talvez seja preciso baixar outra versão.
+- Não. A API principal é em Python, o MLX também tem APIs em C, C++ e Swift, e o `mlx_lm.server` oferece uma API HTTP no estilo OpenAI que qualquer linguagem pode chamar.
+- O Ollama tem interface gráfica?
+- Sim, o Ollama tem um app para macOS com janela de chat, além da CLI e da API. Você também pode usar o [Open WebUI](https://github.com/open-webui/open-webui).
+- O MLX funciona em Macs Intel?
+- Não, o MLX LM é voltado ao Apple Silicon (M1 em diante). Em Macs Intel use o Ollama, que ali roda só na CPU, ou o llama.cpp.
+- Qual framework lida melhor com modelos de visão?
+- O Ollama é o mais simples: rode um modelo de visão como o Gemma 4 e anexe uma imagem. O llama.cpp aceita imagens via `llama-cli` e `llama-server`. No MLX, use o pacote separado mlx-vlm.
+- O Ollama usa MLX no Apple Silicon?
+- Sim. Uma prévia veio no Ollama 0.19, em março de 2026, e desde o Ollama 0.40 (setembro de 2026) as arquiteturas suportadas pelo runtime MLX rodam automaticamente com MLX. Os demais modelos, inclusive GGUF, usam o llama.cpp.
+- Não. llama.cpp e MLX são motores separados que usam a GPU da Apple via Metal. O llama.cpp carrega arquivos GGUF e o MLX carrega modelos no formato MLX. Não dá para carregar um modelo MLX no llama.cpp.
+- Qual a diferença entre MLX e Metal?
+- Metal é a API de GPU de baixo nível da Apple, comparável a CUDA ou Vulkan. O MLX é um framework de machine learning construído sobre ela, com API Python, avaliação preguiçosa e diferenciação automática.
+- O MLX funciona no MacBook Air?
+- Sim, em qualquer MacBook Air com Apple Silicon (M1 em diante) com macOS 14 ou mais recente. Escolha um tamanho de modelo que caiba na memória unificada: com 16 GB, modelos de cerca de 8B em 4 bits são um bom começo.
+- Como rodar um modelo MLX no Ollama?
+- Atualize o Ollama. No Apple Silicon, arquiteturas compatíveis como Gemma 4 ou Qwen3.5 rodam com MLX automaticamente, e alguns modelos têm tags explícitas como `gemma4:12b-mlx`.
+- Qual a diferença entre Ollama e llama.cpp?
+- O llama.cpp é o motor de inferência com suas ferramentas. O Ollama é um produto em torno de motores: baixa e gerencia modelos e oferece app e API, usando MLX ou llama.cpp por baixo.
+- O llama.cpp é mais rápido que o Ollama?
+- Depende. Em modelos GGUF, o Ollama usa o llama.cpp por baixo, então as diferenças vêm principalmente da versão e dos ajustes. No Mac, os modelos que o Ollama roda com MLX seguem outro caminho. Meça com seu modelo e seu prompt.
+- Qual a diferença entre GGUF e MLX?
+- GGUF é o formato de arquivo de modelo do llama.cpp, que o Ollama também executa. Modelos MLX têm formato próprio para o framework da Apple. Muitas vezes o mesmo modelo existe nos dois; um não carrega como o outro.
+- • Ollama 0.40.22 (5 de dezembro de 2026), MLX 0.32.5 (25 de novembro de 2026), MLX LM 0.32.2 (16 de outubro de 2026), llama.cpp 1.1.1 (4 de dezembro de 2026), conforme as páginas de releases no GitHub
+- • Os três mudam com frequência; confira as páginas de releases antes de confiar em um detalhe
+- • Os números de benchmark são de terceiros ou do fabricante; o PromptQuorum não os testou
+- Mac용 MLX·Ollama·llama.cpp 비교: Ollama는 지원 모델을 MLX로 실행하고, mlx-lm은 Python과 LoRA, llama.cpp는 여러 OS에서 GGUF를 실행합니다.
+- **가장 쉬운 시작은 Ollama입니다. 0.40 버전부터 Apple Silicon에서는 지원되는 모델 아키텍처가 기본으로 MLX에서 실행되고, GGUF 모델은 llama.cpp에서 실행됩니다. Python 코드와 LoRA 파인튜닝에는 mlx-lm을 직접 사용하고, GGUF 파일과 세부 설정, Mac·Linux·Windows 공용 환경에는 llama.cpp를 사용하십시오.**
+- 프레임워크를 선택하셨습니까? PromptQuorum으로 로컬 출력을 GPT, Claude, Gemini 같은 클라우드 모델과 한 번에 비교하고 실제 작업에서 어떤 결과가 나오는지 확인하십시오.
+- Mac에서는 어떤 LLM 프레임워크를 사용해야 합니까?
+- 가장 간단하게 시작하려면 Ollama입니다(Apple Silicon에서 지원 모델에 MLX 사용). Python과 LoRA 파인튜닝에는 mlx-lm, GGUF 파일과 크로스 플랫폼 프로젝트에는 llama.cpp가 적합합니다.
+- Ollama: 앱, CLI, REST API. 지원 모델은 기본으로 MLX
+- mlx-lm: Python 라이브러리, OpenAI 형식 서버, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI 호환 서버, Mac·Linux·Windows
+- Ollama와 llama.cpp는 GGUF, MLX는 자체 모델 포맷 사용
+- 속도는 모델, 양자화, 버전에 따라 달라집니다
+- 설치: brew 또는 앱(Ollama), pip(mlx-lm), brew(llama.cpp)
+- Mac에서는 어떤 LLM 프레임워크를 사용해야 합니까?
+- 가장 간단하게 시작하려면 Ollama입니다(Apple Silicon에서 지원 모델에 MLX 사용). Python과 LoRA 파인튜닝에는 mlx-lm, GGUF 파일과 크로스 플랫폼 프로젝트에는 llama.cpp가 적합합니다.
+- Ollama: 앱, CLI, REST API. 지원 모델은 기본으로 MLX
+- mlx-lm: Python 라이브러리, OpenAI 형식 서버, LoRA/QLoRA
+- llama.cpp: GGUF, OpenAI 호환 서버, Mac·Linux·Windows
+- Ollama와 llama.cpp는 GGUF, MLX는 자체 모델 포맷 사용
+- 속도는 모델, 양자화, 버전에 따라 달라집니다
+- 설치: brew 또는 앱(Ollama), pip(mlx-lm), brew(llama.cpp)
+- Ollama는 가장 쉬운 선택이며 Apple Silicon에서 지원 모델을 기본으로 MLX에서 실행합니다. Python과 LoRA 파인튜닝에는 mlx-lm, GGUF 파일과 크로스 플랫폼 프로젝트에는 llama.cpp가 적합합니다.
+- Ollama: 가장 쉬운 설치. 0.40부터 지원 모델은 기본으로 MLX
+- mlx-lm: Python에서 제어, Mac에서 LoRA·QLoRA 파인튜닝
+- llama.cpp: 모든 GGUF 파일, 세밀한 설정, 크로스 플랫폼
+- 대부분의 사용자: Ollama로 시작하고 필요할 때 mlx-lm이나 llama.cpp를 추가하십시오
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- 명령 한 줄 설치: `brew install ollama`, 또는 [ollama.com](https://ollama.com/download)의 Mac 앱
+- macOS 14 Sonoma 이상 필요. Apple Silicon은 GPU를 사용하고 Intel Mac은 CPU만 사용합니다
+- [Ollama 0.40](https://github.com/ollama/ollama/releases/tag/v0.40.0)부터 MLX 런타임이 지원하는 아키텍처는 자동으로 MLX에서 실행됩니다
+- GGUF 파일을 포함한 다른 모델은 내장된 llama.cpp 엔진에서 실행됩니다
+- Ollama에 따르면 M5, M5 Pro, M5 Max에서 MLX 엔진이 새 GPU Neural Accelerators를 사용합니다([블로그](https://ollama.com/blog/mlx))
+- 일부 라이브러리 모델에는 MLX 전용 태그가 있습니다. 예: `ollama run gemma4:12b-mlx`
+- REST API와 모델 명령: `ollama pull`, `ollama list`, `ollama rm`
+- 최적 용도: 초보자, API 사용자, [Whisper 통합](/ko/power-local-llm/build-local-voice-assistant-2026)
+- Llama 3.1, Llama 3.2, Llama 3.3
+- Ministral 3, Mistral 및 Mixtral 계열
+- Qwen3, Qwen3.5 및 이후 Qwen 버전
+- 비전: Gemma 4, Llama 3.2 Vision, LLaVA
+- 임베딩: embeddinggemma-2, nomic-embed-text, mxbai-embed-large
+- Apple Silicon 머신러닝을 위해 Apple이 개발
+- NumPy와 유사한 Python API: `import mlx.core as mx`
+- [MLX LM](https://github.com/ml-explore/mlx-lm): LLM 실행과 파인튜닝용 패키지
+- `mlx_lm.server`는 8080 포트에서 OpenAI 형식 HTTP API를 제공합니다. 문서상 프로덕션용은 아닙니다
+- 파인튜닝: Mac에서 직접 LoRA와 QLoRA
+- 요구사항: macOS 14 이상, Python 3.10 이상. MLX는 Linux(CPU, CUDA)용도 있습니다
+- 최적 용도: ML 개발자, Python 프로젝트, 파인튜닝
+- [mlx-community](https://huggingface.co/mlx-community)에서 Llama, Mistral, Qwen, Gemma, Phi 등 제공
+- 비전 모델은 별도 패키지 [mlx-vlm](https://github.com/Blaizzy/mlx-vlm)으로 실행
+- 참고: MLX 포맷이 필요합니다. 없으면 `mlx_lm.convert`로 변환하십시오
+- 크로스 플랫폼 C/C++: Mac, Linux, Windows
+- macOS에서는 Metal이 기본 활성화되어 빌드 플래그가 필요 없습니다
+- `brew install llama.cpp`로 설치하거나 CMake로 빌드
+- GGUF 포맷. 디스크에서 또는 `-hf`로 Hugging Face에서 불러오기
+- 서버 모드: `llama-server -m model.gguf`, OpenAI 호환 API와 내장 웹 채팅
+- [같은 계열 프로젝트인 Whisper.cpp](/ko/power-local-llm/local-whisper-stt-comparison): Metal 기반 음성 인식
+- 제한사항: Ollama보다 직접 관리할 설정이 많습니다
+- 최적 용도: 크로스 플랫폼 프로젝트와 추론 제어
+- [Hugging Face](https://huggingface.co/models?library=gguf)의 GGUF 파일
+- 지원 모델은 `llama-cli`와 `llama-server`로 이미지, 오디오, 비디오 입력 가능
+- 주류 모델(Llama, Mistral, Qwen)은 세 도구 모두 지원합니다. 희귀하거나 실험적인 모델은 어떤 포맷으로 배포되는지 확인하십시오.
+- brew services start ollama
+- **MLX (설치 후 Python 4줄):**
+- llama-cli -hf ggml-org/Meta-Llama-3.1-8B-Instruct-Q4_0-GGUF -p "Hello, world"
+- 벤치마크: llama.cpp 기반 Ollama와 MLX 기반 Ollama
+- [Ollama가 공개한](https://ollama.com/blog/mlx) 공급사 수치이며 테스트 날짜는 2026년 3월 29일입니다. PromptQuorum은 테스트하지 않았습니다. 양자화 방식이 다르므로(Q4_K_M 대 NVFP4) 순수한 엔진 비교는 아닙니다. 2026년 6월 Ollama는 MLX 엔진이 [다시 최대 20% 빨라졌다](https://ollama.com/blog/mlx-performance)고 밝혔습니다. Ollama가 MLX로 전환하기 전에 M2 Ultra에서 수행한 [독립 연구](https://arxiv.o
+- Ollama 공개 수치: MLX 엔진과 기존 llama.cpp 기반 엔진 비교.
+- 디스크상 모델 크기: 동일 모델, 세 가지 구성
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [MLX](https://github.com/ml-explore/mlx) 4-bit
+- [GGUF Q4_K_M](https://github.com/ggml-org/llama.cpp)
+- [Ollama 라이브러리](https://ollama.com/library), [mlx-community](https://huggingface.co/mlx-community), GGUF Q4_K_M 저장소의 모델 파일 다운로드 크기(GB)이며 사용 중인 RAM이 아닙니다. 실제 메모리 사용량은 더 크고 컨텍스트 길이에 따라 늘어납니다. Ollama의 Ministral 파일에는 비전 부분이 포함됩니다.
+- Ollama: 앱 또는 명령 한 줄로 바로 작동합니다.
+- mlx-lm: MLX 기반 네이티브 Python.
+- Ollama: 내장 API 서버. llama-server도 가능합니다.
+- mlx-lm: 세 가지 중 LoRA 학습이 가능한 선택지.
+- llama.cpp: Mac, Linux, Windows에서 동일한 코드.
+- [음성 어시스턴트](/ko/power-local-llm/build-local-voice-assistant-2026)
+- Ollama 또는 mlx-lm에서 MLX 포맷 모델을 쓰고 본인의 Mac에서 측정하십시오.
+- • 자신의 Python 코드에서 모델 내부를 다루려는 경우
+- **mlx-lm을 사용하지 말아야 할 경우:**
+- • 같은 도구를 Windows에서도 써야 하는 경우
+- • Python이나 명령줄에 익숙하지 않은 경우
+- • 프로덕션급 API 서버가 필요한 경우 (mlx_lm.server는 그 용도가 아닙니다)
+- • 모델 파일과 설정을 직접 관리하고 싶지 않은 경우
+- 예, 충돌하지 않습니다. 세 가지 모두 설치할 수 있습니다. 일반적인 패턴은 일상 사용에 Ollama, Python과 파인튜닝에 mlx-lm, GGUF 파일과 세부 설정에 llama.cpp입니다. 각각 모델 사본을 따로 저장하므로 디스크 공간을 확인하십시오.
+- MLX는 Apple이 Apple Silicon용으로 만든 머신러닝 프레임워크입니다. NumPy와 유사한 Python API, 지연 평가, 통합 메모리를 제공합니다. MLX LM 패키지가 LLM 추론과 LoRA/QLoRA 파인튜닝을 더합니다. Ollama는 Apple Silicon에서 엔진 중 하나로 MLX를 사용하며, llama.cpp는 별개입니다.
+- 하나의 답은 없습니다. 속도는 모델, 양자화, 칩, 버전에 따라 달라집니다. Apple Silicon에서는 MLX가 가장 빠른 경로인 경우가 많고, Ollama도 지원 모델에 이를 사용합니다. Ollama의 2026년 3월 자체 테스트에서는 llama.cpp에서 MLX로 바꾸자 생성 속도가 초당 58토큰에서 112토큰으로 올랐습니다. PromptQuorum은 테스트하지 않았습니다.
+- 아닙니다. 주 API는 Python이지만 C, C++, Swift API도 있고, `mlx_lm.server`는 어떤 언어에서도 호출할 수 있는 OpenAI 형식 HTTP API를 제공합니다.
+- 예. CLI와 API 외에 채팅 창이 있는 macOS 데스크톱 앱이 있습니다. [Open WebUI](https://github.com/open-webui/open-webui)도 사용할 수 있습니다.
+- 아닙니다. MLX LM은 Apple Silicon(M1 이상)용입니다. Intel Mac에서는 CPU만 사용하는 Ollama나 llama.cpp를 쓰십시오.
+- 비전 모델에는 어떤 프레임워크가 가장 좋습니까?
+- Ollama가 가장 간단합니다. Gemma 4 같은 비전 모델을 실행하고 이미지를 첨부하면 됩니다. llama.cpp는 `llama-cli`와 `llama-server`로 이미지 입력을 지원합니다. MLX에서는 별도 패키지 mlx-vlm을 사용합니다.
+- Ollama는 Apple Silicon에서 MLX를 사용합니까?
+- 예. 2026년 3월 Ollama 0.19에서 프리뷰가 나왔고, 0.40(2026년 9월)부터 MLX 런타임이 지원하는 아키텍처는 자동으로 MLX에서 실행됩니다. GGUF를 포함한 다른 모델은 llama.cpp에서 실행됩니다.
+- 아닙니다. llama.cpp와 MLX는 별개의 엔진이며 둘 다 Metal로 Apple GPU를 사용합니다. llama.cpp는 GGUF 파일을, MLX는 MLX 포맷 모델을 불러옵니다. MLX 모델을 llama.cpp에서 불러올 수 없습니다.
+- Metal은 CUDA나 Vulkan에 해당하는 Apple의 저수준 GPU API입니다. MLX는 그 위에 만든 머신러닝 프레임워크로 Python API, 지연 평가, 자동 미분을 제공합니다.
+- MLX는 MacBook Air에서 실행됩니까?
+- 예. macOS 14 이상의 Apple Silicon MacBook Air(M1 이상)에서 실행됩니다. 통합 메모리에 맞는 모델 크기를 선택하십시오. 16GB라면 4비트 8B 안팎의 모델로 시작하는 것이 적절합니다.
+- Ollama에서 MLX 모델을 실행하려면 어떻게 합니까?
+- Ollama를 업데이트하십시오. Apple Silicon에서는 Gemma 4나 Qwen3.5 같은 지원 아키텍처가 자동으로 MLX에서 실행되며, `gemma4:12b-mlx` 같은 전용 태그가 있는 모델도 있습니다.
+- Ollama와 llama.cpp의 차이는 무엇입니까?
+- llama.cpp는 추론 엔진과 도구 모음입니다. Ollama는 엔진을 감싼 제품으로, 모델을 내려받아 관리하고 앱과 API를 제공하며 내부에서 MLX 또는 llama.cpp를 사용합니다.
+- llama.cpp가 Ollama보다 빠릅니까?
+- 상황에 따라 다릅니다. GGUF 모델에서는 Ollama도 내부적으로 llama.cpp를 쓰므로 차이는 주로 버전과 설정에서 나옵니다. Mac에서 Ollama가 MLX로 실행하는 모델은 경로가 다릅니다. 본인의 모델과 프롬프트로 측정하십시오.
+- GGUF는 llama.cpp의 모델 파일 포맷이며 Ollama도 실행할 수 있습니다. MLX 모델은 Apple 프레임워크용의 별도 포맷입니다. 같은 모델이 두 포맷으로 모두 배포되는 경우가 많지만 서로 불러올 수는 없습니다.
+- • Ollama 0.40.22(2026년 12월 5일), MLX 0.32.5(2026년 11월 25일), MLX LM 0.32.2(2026년 10월 16일), llama.cpp 1.1.1(2026년 12월 4일). 각 프로젝트의 GitHub 릴리스 페이지 기준
+- • 세 가지 모두 자주 바뀌므로 세부 사항에 의존하기 전에 릴리스 페이지를 확인하십시오
+- • 벤치마크 수치는 제3자 또는 공급사 수치이며 PromptQuorum은 테스트하지 않았습니다
+- [로컬 LLM을 위한 Apple Silicon: 완전 가이드](/ko/local-llms/apple-silicon-local-llm-guide-2026)
+- [M5 Pro vs M5 Max 벤치마크 2026](/ko/local-llms/m5-pro-max-llm-benchmarks-2026)
+- [Mac에서 Ollama: 완전 설치 가이드](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026)
+- [로컬 LLM에 통합 메모리는 얼마나 필요합니까?](/ko/local-llms/how-much-unified-memory-for-local-llm)
+- [Apple Silicon을 위한 최고의 LLM 모델](/ko/local-llms/best-models-apple-silicon-2026)
+- [Apple Silicon M5 Max에서 70B 모델 실행하기](/ko/local-llms/running-70b-models-apple-silicon-m5-max)

@@ -650,16 +650,16 @@
   {
     "lang": "en",
     "title": "Context Windows Explained: Why AI Forgets (and What to Do)",
-    "excerpt": "Context windows cap LLM input — exceed the limit and older messages drop silently. GPT-5.6 (Sol/Terra/Luna) and Claude Opus 5 both now support 1M tokens.",
+    "excerpt": "Context windows cap LLM input — exceed the limit and older messages drop silently. GPT-6 (Astra/Sol/Terra/Luna) and Claude Opus 5.5 both now support 1M tokens.",
     "publishDate": "2026-03-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/prompt-engineering/context-windows-explained-why-ai-forgets",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Kontextfenster erklärt: Warum KI vergisst (und was Sie tun können)",
-    "excerpt": "Kontextfenster begrenzen LLM-Verarbeitung. Erfahren Sie, warum KI vergisst, wie Sie Kontext maximieren und Tokens für Claude, GPT-5.6 und Ollama zählen.",
+    "excerpt": "Kontextfenster begrenzen LLM-Verarbeitung. Erfahren Sie, warum KI vergisst, wie Sie Kontext maximieren und Tokens für Claude, GPT-6 und Ollama zählen.",
     "publishDate": "2026-03-22",
     "dateModified": "2026-03-22",
     "url": "/de/prompt-engineering/context-windows-explained-why-ai-forgets",
@@ -668,7 +668,7 @@
   {
     "lang": "fr",
     "title": "Fenêtres de contexte expliquées : Pourquoi l'IA oublie (et comment y remédier)",
-    "excerpt": "Fenêtres contexte limitent traitement texte LLM. Découvrez pourquoi l'IA oublie, maximisez le contexte, comptez les tokens pour Claude, GPT-5.6, Ollama.",
+    "excerpt": "Fenêtres contexte limitent traitement texte LLM. Découvrez pourquoi l'IA oublie, maximisez le contexte, comptez les tokens pour Claude, GPT-6, Ollama.",
     "publishDate": "2026-03-22",
     "dateModified": "2026-03-22",
     "url": "/fr/prompt-engineering/context-windows-explained-why-ai-forgets",
@@ -677,7 +677,7 @@
   {
     "lang": "ja",
     "title": "コンテキストウィンドウの説明：AIが忘れる理由（と対処法）",
-    "excerpt": "コンテキストウィンドウがLLM処理を制限。GPT-5.6（Sol/Terra/Luna）とClaude Opus 5はいずれも1.05M/1Mトークンに対応。AIが忘れる理由、最大化方法、トークン管理を解説します。",
+    "excerpt": "コンテキストウィンドウがLLM処理を制限。GPT-6（Astra/Sol/Terra/Luna）とClaude Opus 5.5はいずれも1.05M/1Mトークンに対応。AIが忘れる理由、最大化方法、トークン管理を解説します。",
     "publishDate": "2026-03-22",
     "dateModified": "2026-03-22",
     "url": "/ja/prompt-engineering/context-windows-explained-why-ai-forgets",
@@ -686,7 +686,7 @@
   {
     "lang": "zh",
     "title": "上下文窗口解释：为什么AI会忘记（以及如何处理）",
-    "excerpt": "上下文窗口限制LLM输入量：GPT-5.6（Sol/Terra/Luna）支持1.05M令牌，Claude Opus 5支持1M令牌。了解AI遗忘原因，掌握GPT-5.6和Ollama的令牌管理技巧。",
+    "excerpt": "上下文窗口限制LLM输入量：GPT-6（Astra/Sol/Terra/Luna）支持1.05M令牌，Claude Opus 5.5支持1M令牌。了解AI遗忘原因，掌握GPT-6和Ollama的令牌管理技巧。",
     "publishDate": "2026-03-22",
     "dateModified": "2026-03-22",
     "url": "/zh/prompt-engineering/context-windows-explained-why-ai-forgets",
@@ -695,7 +695,7 @@
   {
     "lang": "es",
     "title": "Context windows explicadas: Por qué la IA olvida (y qué hacer al respecto)",
-    "excerpt": "Las context windows limitan la entrada a los LLM: supera el límite y los mensajes antiguos desaparecen. Aprende a controlarlo en GPT-5.6, Claude y Ollama.",
+    "excerpt": "Las context windows limitan la entrada a los LLM: supera el límite y los mensajes antiguos desaparecen. Aprende a controlarlo en GPT-6, Claude y Ollama.",
     "publishDate": "2026-03-22",
     "dateModified": "2026-03-22",
     "url": "/es/prompt-engineering/context-windows-explained-why-ai-forgets",
@@ -704,7 +704,7 @@
   {
     "lang": "pt",
     "title": "Janelas de contexto explicadas: Por que a IA esquece (e o que fazer)",
-    "excerpt": "As janelas de contexto limitam a entrada dos LLMs: ultrapasse o limite e as mensagens antigas desaparecem. Aprenda a controlar isso no GPT-5.6, Claude e Ollama.",
+    "excerpt": "As janelas de contexto limitam a entrada dos LLMs: ultrapasse o limite e as mensagens antigas desaparecem. Aprenda a controlar isso no GPT-6, Claude e Ollama.",
     "publishDate": "2026-03-22",
     "dateModified": "2026-03-22",
     "url": "/pt/prompt-engineering/context-windows-explained-why-ai-forgets",
@@ -713,18 +713,18 @@
   {
     "lang": "ar",
     "title": "نوافذ السياق مشروحة: لماذا تنسى الذكاء الاصطناعي (وماذا تفعل؟)",
-    "excerpt": "نوافذ السياق تحدّ مدخلات ⁨LLMs⁩ — ⁨GPT-5.6⁩ (Sol/Terra/Luna) و⁨Claude Opus 5⁩ كلاهما يدعم الآن ⁨1M⁩ رمز. تجاوز الحد يُسقط الرسائل القديمة صامتاً. تحكّم في ⁨Ollama⁩ والنماذج السحابية.",
+    "excerpt": "نوافذ السياق تحدّ مدخلات ⁨LLMs⁩ — ⁨GPT-6⁩ (Astra/Sol/Terra/Luna) و⁨Claude Opus 5.5⁩ كلاهما يدعم الآن ⁨1M⁩ رمز. تجاوز الحد يُسقط الرسائل القديمة صامتاً. تحكّم في ⁨Ollama⁩ والنماذج السحابية.",
     "publishDate": "2026-03-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-engineering/context-windows-explained-why-ai-forgets",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "컨텍스트 윈도우 설명: AI가 잊어버리는 이유(와 대처 방법)",
-    "excerpt": "컨텍스트 윈도우는 LLM 입력을 제한합니다 — 한도를 초과하면 오래된 메시지가 자동으로 삭제됩니다. GPT-5.6(Sol/Terra/Luna)과 Claude Opus 5 모두 이제 1M 토큰을 지원합니다.",
+    "excerpt": "컨텍스트 윈도우는 LLM 입력을 제한합니다 — 한도를 초과하면 오래된 메시지가 자동으로 삭제됩니다. GPT-6(Astra/Sol/Terra/Luna)과 Claude Opus 5.5 모두 이제 1M 토큰을 지원합니다.",
     "publishDate": "2026-03-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-engineering/context-windows-explained-why-ai-forgets",
     "cluster": "prompt-engineering"
   },
@@ -15716,81 +15716,81 @@
   {
     "lang": "en",
     "title": "MLX vs Ollama vs llama.cpp on Mac 2026: Which Framework for Apple Silicon LLMs?",
-    "excerpt": "MLX: roughly 20–40% faster on Apple Silicon (indicative). Ollama: easiest. llama.cpp: most compatible. Speed benchmarks, setup time, and when to use each framework.",
+    "excerpt": "MLX vs Ollama vs llama.cpp on Mac: Ollama runs supported models on MLX by default, mlx-lm adds Python and LoRA, llama.cpp runs GGUF on any platform.",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "MLX vs. Ollama vs. llama.cpp auf dem Mac 2026: Welches Framework für Apple Silicon LLMs?",
-    "excerpt": "MLX ist laut Richtwerten etwa 20–40% schneller auf Apple Silicon. Ollama am einfachsten. llama.cpp am kompatibel. Benchmarks, Setup-Zeit und Anwendungsszenarien.",
+    "excerpt": "MLX vs. Ollama vs. llama.cpp am Mac: Ollama nutzt für unterstützte Modelle MLX, mlx-lm bietet Python und LoRA, llama.cpp führt GGUF überall aus.",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "MLX vs Ollama vs llama.cpp sur Mac 2026 : quel framework pour Apple Silicon ?",
-    "excerpt": "MLX : environ 20–40 % plus rapide sur Apple Silicon (indicatif). Ollama : le plus simple. llama.cpp : le plus compatible. Benchmarks, temps de configuration, quand utiliser chaque framework.",
+    "excerpt": "MLX vs Ollama vs llama.cpp sur Mac : Ollama utilise MLX pour les modèles pris en charge, mlx-lm ajoute Python et LoRA, llama.cpp lit le GGUF partout.",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "MLX vs Ollama vs llama.cpp（Mac 2026年）：Apple Silicon LLMに最適なフレームワークは？",
-    "excerpt": "MLXはApple Siliconで約20～40%高速（参考値）。Ollamaは初心者向けで最も簡単。llama.cppは最も互換性が高い。各フレームワークの速度ベンチマーク、セットアップ時間比較、モデル対応表、フレームワーク選択ガイド。",
+    "excerpt": "Mac向けMLX・Ollama・llama.cpp比較。Ollamaは対応モデルを標準でMLX実行、mlx-lmはPythonとLoRA、llama.cppはGGUFをどのOSでも実行します。",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "Mac 2026年：MLX vs Ollama vs llama.cpp — 哪个Apple Silicon LLM框架最适合你？",
-    "excerpt": "MLX在Apple Silicon上约快20–40%（参考值）。Ollama最易用、最适合初学者。llama.cpp兼容性最强。包含速度基准测试、安装时间对比、模型兼容表、使用场景指南。本地LLM框架完全对比。",
+    "excerpt": "Mac 上的 MLX、Ollama 与 llama.cpp 对比：Ollama 默认用 MLX 运行受支持的模型，mlx-lm 提供 Python 与 LoRA，llama.cpp 在各系统运行 GGUF。",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "MLX vs Ollama vs llama.cpp en Mac 2026: ¿Qué motor de inferencia usar en Mac?",
-    "excerpt": "MLX: aproximadamente 20–40% más rápido en Apple Silicon (orientativo). Ollama: el más fácil. llama.cpp: el más compatible. Benchmarks de velocidad, setup y cuándo usar cada framework.",
+    "excerpt": "MLX vs Ollama vs llama.cpp en Mac: Ollama usa MLX con los modelos compatibles, mlx-lm añade Python y LoRA, y llama.cpp ejecuta GGUF en cualquier sistema.",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "MLX vs Ollama vs llama.cpp no Mac 2026: Qual Motor de Inferência Usar no Mac?",
-    "excerpt": "MLX: cerca de 20–40% mais rápido no Apple Silicon (valores indicativos). Ollama: o mais fácil. llama.cpp: o mais compatível. Benchmarks de velocidade, setup e quando usar cada framework.",
+    "excerpt": "MLX vs Ollama vs llama.cpp no Mac: o Ollama usa MLX nos modelos compatíveis, o mlx-lm traz Python e LoRA e o llama.cpp roda GGUF em qualquer sistema.",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "⁨MLX⁩ مقابل ⁨Ollama⁩ مقابل ⁨llama.cpp⁩ على ⁨Mac 2026⁩: أي محرك استدلال تستخدم على ⁨Mac⁩؟",
-    "excerpt": "⁨MLX⁩ أسرع بنحو ⁨20⁩–⁨40%⁩ (قيم استرشادية) على ⁨Apple Silicon. Ollama⁩ الأسهل. ⁨llama.cpp⁩ الأكثر توافقًا. اختبارات السرعة وأوقات الإعداد ومتى تستخدم كل إطار عمل على ⁨Mac⁩.",
+    "excerpt": "مقارنة MLX وOllama وllama.cpp على Mac: يشغّل Ollama النماذج المدعومة عبر MLX، ويوفر mlx-lm لغة Python وLoRA، ويشغّل llama.cpp ملفات GGUF.",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "Mac에서 MLX vs Ollama vs llama.cpp 2026: Apple Silicon LLM을 위한 최적의 프레임워크는?",
-    "excerpt": "MLX: Apple Silicon에서 약 20~40% 빠름(참고 수치). Ollama: 가장 간편. llama.cpp: 가장 넓은 호환성. 속도 벤치마크, 설치 시간, 프레임워크별 사용 시점 안내.",
+    "excerpt": "Mac용 MLX·Ollama·llama.cpp 비교: Ollama는 지원 모델을 MLX로 실행하고, mlx-lm은 Python과 LoRA, llama.cpp는 여러 OS에서 GGUF를 실행합니다.",
     "publishDate": "2026-05-15",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
     "cluster": "local-llms"
   },
@@ -16690,7 +16690,7 @@
     "title": "How to Run Qwen2.5-VL and Qwen3-VL Locally in 2026: Document OCR & Vision Guide",
     "excerpt": "Run Qwen2.5-VL and Qwen3-VL locally via Ollama: verified tags, download sizes, licences, setup steps and document OCR. Qwen2-VL is superseded.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16699,7 +16699,7 @@
     "title": "Qwen2.5-VL und Qwen3-VL lokal betreiben 2026: Leitfaden für Dokumenten-OCR und Bildverständnis",
     "excerpt": "Qwen2.5-VL und Qwen3-VL lokal mit Ollama betreiben: geprüfte Tags, Download-Größen, Lizenzen, Einrichtung und Dokumenten-OCR. Qwen2-VL ist überholt.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16708,7 +16708,7 @@
     "title": "Exécuter Qwen2.5-VL et Qwen3-VL en local en 2026 : guide de l'OCR de documents et de la vision",
     "excerpt": "Exécutez Qwen2.5-VL et Qwen3-VL en local avec Ollama : tags, tailles et licences vérifiés, installation et OCR de documents. Qwen2-VL est dépassé.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16717,7 +16717,7 @@
     "title": "Qwen2.5-VLとQwen3-VLをローカルで動かす方法【2026年版】：ドキュメントOCRとビジョンガイド",
     "excerpt": "Qwen2.5-VLとQwen3-VLをOllamaでローカル実行：確認済みのタグ・サイズ・ライセンス、手順、ドキュメントOCR。Qwen2-VLは旧世代です。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16726,7 +16726,7 @@
     "title": "2026年如何在本地运行Qwen2.5-VL和Qwen3-VL：文档OCR与视觉指南",
     "excerpt": "通过Ollama在本地运行Qwen2.5-VL和Qwen3-VL：核实过的标签、下载大小、许可证、配置步骤与文档OCR。Qwen2-VL已被取代。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16735,7 +16735,7 @@
     "title": "Cómo ejecutar Qwen2.5-VL y Qwen3-VL en local en 2026: guía de OCR de documentos y visión",
     "excerpt": "Ejecuta Qwen2.5-VL y Qwen3-VL en local con Ollama: etiquetas, tamaños y licencias verificados, instalación y OCR de documentos. Qwen2-VL está superado.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16744,7 +16744,7 @@
     "title": "Como executar o Qwen2.5-VL e o Qwen3-VL localmente em 2026: guia de OCR de documentos e visão",
     "excerpt": "Execute o Qwen2.5-VL e o Qwen3-VL localmente com Ollama: tags, tamanhos e licenças verificados, instalação e OCR de documentos. O Qwen2-VL foi superado.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16753,7 +16753,7 @@
     "title": "كيفية تشغيل ⁨Qwen2.5-VL⁩ و⁨Qwen3-VL⁩ محليًا في ⁨2026⁩: دليل ⁨OCR⁩ للمستندات والرؤية",
     "excerpt": "شغّل ⁨Qwen2.5-VL⁩ و⁨Qwen3-VL⁩ محليًا عبر ⁨Ollama⁩: وسوم وأحجام وتراخيص تم التحقق منها، وخطوات الإعداد، و⁨OCR⁩ للمستندات. ⁨Qwen2-VL⁩ تجاوزه الزمن.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -16762,7 +16762,7 @@
     "title": "2026년 Qwen2.5-VL과 Qwen3-VL 로컬 실행 방법: 문서 OCR 및 비전 가이드",
     "excerpt": "Ollama로 Qwen2.5-VL과 Qwen3-VL을 로컬 실행: 확인된 태그·다운로드 크기·라이선스, 설정 단계, 문서 OCR. Qwen2-VL은 구세대입니다.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/run-qwen-vl-locally-2026",
     "cluster": "local-llms"
   },
@@ -17498,9 +17498,9 @@
   {
     "lang": "en",
     "title": "Best Arabic Local LLMs: Jais, Falcon & Running Arabic AI On-Premise (2026)",
-    "excerpt": "Compare Jais, Falcon-H1-Arabic, ALLaM and Fanar-2 with real Open Arabic LLM Leaderboard (OALL) scores, VRAM requirements, and on-premise setup for 2026.",
+    "excerpt": "Compare Jais, Falcon-H1-Arabic, ALLaM and Fanar-2: Arabic leaderboard scores where published, VRAM requirements, and on-premise setup for 2026.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17509,7 +17509,7 @@
     "title": "Beste arabische lokale LLMs: Jais, Falcon und arabische KI On-Premise betreiben (2026)",
     "excerpt": "Jais 3, Falcon-H1-Arabic 7B und Qwen3-8B im Vergleich: die besten arabischen lokalen LLMs 2026. Mit VRAM-Tabelle, On-Premise-Setup und Bewertungstipps.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17518,7 +17518,7 @@
     "title": "Meilleurs LLM locaux arabophones : Jais, Falcon et exécution de l'IA arabe sur site (2026)",
     "excerpt": "Jais 3, Falcon-H1-Arabic 7B et Qwen3-8B : les meilleurs LLM locaux arabophones en 2026. Tableau VRAM, installation sur site et conseils d'évaluation.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17527,7 +17527,7 @@
     "title": "ベストなアラビア語対応ローカルLLM：Jais、Falcon、オンプレミスでのアラビア語AI実行（2026）",
     "excerpt": "Jais 3・Falcon-H1-Arabic 7B・Qwen3-8Bが2026年のベストなアラビア語ローカルLLM。VRAM表、オンプレミス設定、品質評価のコツを解説。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17536,7 +17536,7 @@
     "title": "最佳阿拉伯语本地LLM：Jais、Falcon 及在本地运行阿拉伯语 AI（2026）",
     "excerpt": "Jais 3、Falcon-H1-Arabic 7B、Qwen3-8B 是 2026 年最佳阿拉伯语本地 LLM。含 VRAM 表、本地部署指南与质量评估建议。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17545,7 +17545,7 @@
     "title": "Mejores LLM locales en árabe: Jais, Falcon y ejecutar IA árabe on-premise (2026)",
     "excerpt": "Jais 3, Falcon-H1-Arabic 7B y Qwen3-8B son los mejores LLM locales en árabe en 2026. Tabla de VRAM, guía de instalación on-premise y evaluación.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17554,7 +17554,7 @@
     "title": "Melhores LLMs locais em árabe: Jais, Falcon e IA em árabe on-premise (2026)",
     "excerpt": "Jais 3, Falcon-H1-Arabic 7B e Qwen3-8B são os melhores LLMs locais em árabe em 2026. Tabela de VRAM, guia de instalação on-premise e avaliação.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17563,7 +17563,7 @@
     "title": "أفضل نماذج ⁨LLM⁩ العربية المحلية: ⁨Jais⁩ و⁨Falcon⁩ وتشغيل الذكاء الاصطناعي العربي داخل المؤسسة (⁨2026⁩)",
     "excerpt": "نماذج الذكاء الاصطناعي العربية المحلية: ⁨Jais 3⁩ و⁨Falcon-H1-Arabic 7B⁩ و⁨Qwen3-8B⁩ الأفضل في ⁨2026⁩. جدول ⁨VRAM⁩ ودليل الإعداد داخل المؤسسة والتقييم.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -17572,7 +17572,7 @@
     "title": "최고의 아랍어 로컬 LLM: Jais, Falcon 및 아랍어 AI 온프레미스 실행 (2026)",
     "excerpt": "Jais 3, Falcon-H1-Arabic 7B, Qwen3-8B은 2026년 최고의 아랍어 로컬 LLM. VRAM 표, 온프레미스 설정, 품질 평가 팁을 제공합니다.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/best-arabic-local-llms-2026",
     "cluster": "local-llms"
   },
@@ -36454,7 +36454,7 @@
     "title": "Best Local TTS Engine for Raspberry Pi (2026)",
     "excerpt": "Best local TTS for Raspberry Pi in 2026: Piper runs in real time on CPU-only ARM hardware by design. Compare it against Kokoro, Coqui TTS/XTTS v2, and espeak-ng on RAM, install steps, and voice quality.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36463,7 +36463,7 @@
     "title": "Bester lokaler TTS-Engine für Raspberry Pi (2026)",
     "excerpt": "Bester lokaler TTS für Raspberry Pi 2026: Piper läuft dank Design in Echtzeit auf reiner CPU-ARM-Hardware. Vergleich mit Kokoro, Coqui TTS/XTTS v2 und espeak-ng nach RAM, Installation und Sprachqualität.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36472,7 +36472,7 @@
     "title": "Meilleur moteur TTS local pour Raspberry Pi (2026)",
     "excerpt": "Meilleur TTS local pour Raspberry Pi en 2026 : Piper tourne en temps réel sur du matériel ARM sans GPU, par conception. Comparaison avec Kokoro, Coqui TTS/XTTS v2 et espeak-ng sur la RAM, l'installation et la qualité vocale.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36481,7 +36481,7 @@
     "title": "Raspberry Pi向けベストなローカルTTSエンジン(2026)",
     "excerpt": "Raspberry Pi向けベストなローカルTTS(2026年): PiperはCPUのみのARMハードウェア上で設計上リアルタイムに動作します。RAM、インストール手順、音声品質の観点からKokoro、Coqui TTS/XTTS v2、espeak-ngと比較します。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36490,7 +36490,7 @@
     "title": "Raspberry Pi最佳本地TTS引擎(2026)",
     "excerpt": "2026年Raspberry Pi最佳本地TTS:Piper按设计即可在纯CPU的ARM硬件上实时运行。从RAM占用、安装步骤和语音质量三方面,对比Kokoro、Coqui TTS/XTTS v2与espeak-ng。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36499,7 +36499,7 @@
     "title": "Mejor motor TTS local para Raspberry Pi (2026)",
     "excerpt": "Mejor TTS local para Raspberry Pi en 2026: Piper funciona en tiempo real en hardware ARM solo con CPU por diseño. Comparado con Kokoro, Coqui TTS/XTTS v2 y espeak-ng en RAM, instalación y calidad de voz.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36508,7 +36508,7 @@
     "title": "Melhor motor de TTS local para Raspberry Pi (2026)",
     "excerpt": "Melhor TTS local para Raspberry Pi em 2026: o Piper roda em tempo real em hardware ARM apenas com CPU, por design. Compare com Kokoro, Coqui TTS/XTTS v2 e espeak-ng em RAM, instalação e qualidade de voz.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36517,7 +36517,7 @@
     "title": "أفضل محرك TTS محلي لـ Raspberry Pi (2026)",
     "excerpt": "أفضل TTS محلي لـ Raspberry Pi في 2026: يعمل Piper في الوقت الفعلي على أجهزة ARM التي تعتمد على CPU فقط بحكم تصميمه. قارنه مع Kokoro وCoqui TTS/XTTS v2 وespeak-ng من حيث RAM وخطوات التثبيت وجودة الصوت.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -36526,7 +36526,7 @@
     "title": "Raspberry Pi를 위한 최고의 로컬 TTS 엔진(2026)",
     "excerpt": "2026년 Raspberry Pi를 위한 최고의 로컬 TTS: Piper는 설계상 CPU만 사용하는 ARM 하드웨어에서 실시간으로 동작합니다. RAM, 설치 단계, 음성 품질 측면에서 Kokoro, Coqui TTS/XTTS v2, espeak-ng와 비교합니다.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/best-local-tts-raspberry-pi",
     "cluster": "power-local-llm"
   },
@@ -64561,7 +64561,7 @@
     "title": "What Is Q4_K_M Quantization?",
     "excerpt": "Q4_K_M means 4-bit k-quant at medium quality. Lower perplexity than Q4_0, smaller than Q8_0. Use Q4_K_M as your default for Ollama. Quick guide from PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64570,7 +64570,7 @@
     "title": "Was ist Q4_K_M-Quantisierung?",
     "excerpt": "Q4_K_M = 4-Bit-K-Quant auf mittlerem Qualitätsniveau. Niedrigere Perplexität als Q4_0, kleiner als Q8_0. Verwenden Sie es als Standard. Schnelle Antwort von PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64579,7 +64579,7 @@
     "title": "Qu'est-ce que la quantisation Q4_K_M ?",
     "excerpt": "Q4_K_M = k-quant 4 bits à qualité moyenne. Perplexité plus basse que Q4_0, plus petite que Q8_0. À utiliser comme standard. Réponse rapide par PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64588,7 +64588,7 @@
     "title": "Q4_K_M量子化とは何ですか？",
     "excerpt": "Q4_K_Mは中品質のK-Quant 4ビット量子化です。Q4_0よりパープレキシティが低く、Q8_0より小さいです。デフォルトとして使用してください。PromptQuorumの解説。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64597,7 +64597,7 @@
     "title": "Q4_K_M量化是什么？",
     "excerpt": "Q4_K_M是中等质量的K-Quant 4位量化格式。困惑度低于Q4_0，体积小于Q8_0。将其作为默认格式使用。PromptQuorum快速解答。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64606,7 +64606,7 @@
     "title": "¿Qué es la cuantización Q4_K_M?",
     "excerpt": "Q4_K_M es cuantización de 4 bits k-quant de calidad media: menor perplejidad que Q4_0, más pequeña que Q8_0. Úsala por defecto en Ollama. Guía rápida de PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64615,7 +64615,7 @@
     "title": "O que é a quantização Q4_K_M?",
     "excerpt": "Q4_K_M é quantização de 4 bits k-quant de qualidade média: perplexidade menor que Q4_0, menor que Q8_0. Use-a como padrão no Ollama. Guia rápido do PromptQuorum.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64624,7 +64624,7 @@
     "title": "ما هو تكميم ⁨Q4⁩_⁨K⁩_⁨M⁩؟",
     "excerpt": "Q4_K_M تكميم 4-bit من عائلة k-quant بجودة متوسطة: حيرة أقل من Q4_0 وحجم أصغر من Q8_0. ملف Llama 3.1 8B بصيغته 4.58 GiB. استخدمه افتراضيًا في Ollama.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },
@@ -64633,7 +64633,7 @@
     "title": "Q4_K_M 양자화란 무엇입니까?",
     "excerpt": "Q4_K_M은 중간 품질의 4비트 k-quant 양자화입니다. Q4_0보다 퍼플렉시티가 낮고 Q8_0보다 파일 크기가 작습니다. Ollama의 기본 설정으로 사용하십시오.",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/what-is-q4-k-m-quantization",
     "cluster": "prompt-bites"
   },

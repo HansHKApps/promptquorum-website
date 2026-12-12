@@ -1,0 +1,86 @@
+
+## 2026-12-12 (vs origin/main)
+- Q4_K_M is a 4-bit k-quant format in llama.cpp: on Llama 3 8B it has lower perplexity than Q4_0 (6.41 vs 6.70) for a file 0.24 GiB larger.
+- Quantization stores a model\'s weights with fewer bits, so the file needs less memory and loses some accuracy. Q means quantized, 4 means 4-bit, K means k-quant and M means the medium mix.
+- The "M" is the size variant within the family. Q4_K_S (small) promotes fewer tensors: 4.36 GiB versus 4.58 GiB for Q4_K_M on Llama 3.1 8B, with higher perplexity (6.50 vs 6.41 on Llama 3 8B without an importance matrix). Q5_K_M is the next step up at 5.33 GiB.
+- Several. For Llama 3.1 8B, Qwen3 8B, Mistral 7B and Phi-4 mini, the default tag in the Ollama library shares its digest with a tag that has q4_K_M in its name (for Mistral 7B: the v0.3 tag); the library pages do not label the default quantization, and other models can differ, so check the tag list o
+- Q4_K_M vs Q4_K_S: what is the difference?
+- Both start from Q4_K and raise selected tensors. Q4_K_M uses Q6_K for attention.wv and feed_forward.w2 in about half of the layers. Q4_K_S uses Q5_K only for the first four attention.wv tensors and the first eighth of the feed_forward.w2 layers (<a href="https://github.com/ggml-org/llama.cpp/blob/ma
+- What do Q4_K_L and Q4_K_P mean?
+- Neither is a type in llama.cpp\'s quantize tool; they are uploader labels. The <a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a> card uses Q4_K_L for Q8_0 embedding and output weights
+- How large is a Q4_K_M file for bigger models?
+- The <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a> lists these Llama 3.1 sizes: 8B 4.9 GB, 70B 43.1 GB, 405B 249.1 GB. As a rough estimate, multiply the parameter count 
+- Q4_K_M ist ein 4-Bit-k-Quant-Format von llama.cpp: Bei Llama 3 8B liegt die Perplexität unter der von Q4_0 (6,41 vs. 6,70), die Datei ist 0,24 GiB größer.
+- Quantisierung speichert die Gewichte eines Modells mit weniger Bit: Die Datei braucht weniger Speicher und verliert etwas Genauigkeit. Q steht für quantisiert, 4 für 4 Bit, K für k-Quant und M für die mittlere Mischung.
+- Das "M" ist die Größenvariante innerhalb der Familie. Q4_K_S (small) stuft weniger Tensoren hoch: 4,36 GiB gegenüber 4,58 GiB bei Q4_K_M (Llama 3.1 8B), mit höherer Perplexität (6,50 vs. 6,41 bei Llama 3 8B ohne Importance-Matrix). Q5_K_M ist die nächste Stufe mit 5,33 GiB.
+- Mehrere. Bei Llama 3.1 8B, Qwen3 8B, Mistral 7B und Phi-4 mini hat der Standard-Tag in der Ollama-Bibliothek denselben Digest wie ein Tag mit q4_K_M im Namen (bei Mistral 7B: der v0.3-Tag); die Bibliotheksseiten nennen die Standard-Quantisierung nicht ausdrücklich, und andere Modelle können abweiche
+- Q4_K_M vs. Q4_K_S: Was ist der Unterschied?
+- Beide gehen von Q4_K aus und stufen ausgewählte Tensoren hoch. Q4_K_M nutzt in etwa der Hälfte der Schichten Q6_K für attention.wv und feed_forward.w2. Q4_K_S nutzt Q5_K nur für die ersten vier attention.wv-Tensoren und das erste Achtel der feed_forward.w2-Schichten (<a href="https://github.com/ggml
+- Was bedeuten Q4_K_L und Q4_K_P?
+- Beides sind keine Typen im Quantize-Tool von llama.cpp, sondern Bezeichnungen der Uploader. Die Modellkarte <a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a> nutzt Q4_K_L für Embeddin
+- Wie groß ist eine Q4_K_M-Datei bei größeren Modellen?
+- Die <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a> nennt für Llama 3.1: 8B 4,9 GB, 70B 43,1 GB, 405B 249,1 GB. Als grobe Schätzung: Parameterzahl mal etwa 4,9 Bit, getei
+- Q4_K_M est un format k-quant 4 bits de llama.cpp : sur Llama 3 8B, sa perplexité est plus basse que celle de Q4_0 (6,41 contre 6,70) pour un fichier plus grand de 0,24 GiB.
+- La quantisation stocke les poids d\'un modèle sur moins de bits : le fichier demande moins de mémoire et perd un peu de précision. Q signifie quantisé, 4 pour 4 bits, K pour k-quant et M pour le mélange moyen.
+- Le « M » est la variante de taille dans la famille. Q4_K_S (small) promeut moins de tenseurs : 4,36 GiB contre 4,58 GiB pour Q4_K_M sur Llama 3.1 8B, avec une perplexité plus élevée (6,50 contre 6,41 sur Llama 3 8B sans matrice d\'importance). Q5_K_M est l\'étape suivante à 5,33 GiB.
+- Plusieurs. Pour Llama 3.1 8B, Qwen3 8B, Mistral 7B et Phi-4 mini, le tag par défaut de la bibliothèque Ollama partage son empreinte (digest) avec un tag dont le nom contient q4_K_M (pour Mistral 7B : le tag v0.3) ; les pages de la bibliothèque n\'indiquent pas la quantisation par défaut et d\'autres
+- Q4_K_M ou Q4_K_S : quelle différence ?
+- Les deux partent de Q4_K et rehaussent certains tenseurs. Q4_K_M utilise Q6_K pour attention.wv et feed_forward.w2 dans environ la moitié des couches. Q4_K_S utilise Q5_K uniquement pour les quatre premiers tenseurs attention.wv et le premier huitième des couches feed_forward.w2 (<a href="https://gi
+- Que signifient Q4_K_L et Q4_K_P ?
+- Aucun n\'est un type de l\'outil quantize de llama.cpp : ce sont des étiquettes d\'éditeurs de fichiers. La fiche <a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a> utilise Q4_K_L pour
+- Quelle taille pour un fichier Q4_K_M de grands modèles ?
+- Le <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a> indique pour Llama 3.1 : 8B 4,9 GB, 70B 43,1 GB, 405B 249,1 GB. Pour une estimation grossière, multipliez le nombre de 
+- Q4_K_Mはllama.cppの4ビットK-Quant形式です。Llama 3 8BではQ4_0よりパープレキシティが低く（6.41対6.70）、ファイルは0.24 GiB大きくなります。
+- 量子化とは、モデルの重みをより少ないビット数で保存することです。必要なメモリが減る代わりに、精度が少し下がります。Qは量子化、4は4ビット、KはK-Quant、Mは中サイズの構成を表します。
+- 「M」はファミリー内のサイズ違いです。Q4_K_S（small）は高精度にするテンソルがより少なく、Llama 3.1 8Bで4.36 GiB対Q4_K_Mの4.58 GiB、パープレキシティは高くなります（Llama 3 8B、重要度行列なしで6.50対6.41）。次の段階はQ5_K_Mで5.33 GiBです。
+- 複数あります。Llama 3.1 8B、Qwen3 8B、Mistral 7B、Phi-4 miniでは、Ollamaライブラリのデフォルトタグが、名前にq4_K_Mを含むタグとダイジェストを共有しています（Mistral 7Bの場合はv0.3のタグ）。ライブラリのページにはデフォルトの量子化が明記されておらず、他のモデルは異なる場合があるため、モデルのタグ一覧で確認してください。他の量子化は別タグで、名前はモデルごとに異なります。例：<code>llama3.1:8b-instruct-q5_K_M</code>、<code>llama3.1:8b-instruct-q8_0</code>。
+- どちらもQ4_Kを基本に一部のテンソルの精度を上げます。Q4_K_Mは約半分の層のattention.wvとfeed_forward.w2にQ6_Kを使います。Q4_K_SがQ5_Kを使うのは、最初の4つのattention.wvテンソルと、feed_forward.w2の最初の8分の1の層だけです（<a href="https://github.com/ggml-org/llama.cpp/blob/master/src/llama-quant.cpp" class="text-primary hover:underline" rel="noopener noreferrer">llama-
+- どちらもllama.cppのquantizeツールの型ではなく、配布者が付けるラベルです。<a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a>のモデルカードでは、埋め込みと出力の重みをQ8_0にしたものをQ4_K_Lと呼んでいます（5.31 GB、Q4_K_Mは4.92 GB）。意味はリポジトリによって異なる場合があり
+- 大きいモデルのQ4_K_Mファイルはどのくらいの大きさですか？
+- <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a>では、Llama 3.1のサイズを8Bが4.9 GB、70Bが43.1 GB、405Bが249.1 GBとしています。大まかな目安は、パラメータ数に約4.9ビットを掛けて8で割る値です（計算値）。コンテキストキャッシュと実行環境のメモリも必要で、
+- Q4_K_M是llama.cpp的4位K-Quant格式：在Llama 3 8B上，困惑度低于Q4_0（6.41对6.70），文件大0.24 GiB。
+- 量化是用更少的位数存储模型权重：占用内存更少，但会损失一些精度。Q表示量化，4表示4位，K表示K-Quant，M表示中等配置。
+- “M”是该系列内的大小变体。Q4_K_S（small）提升精度的张量更少：在Llama 3.1 8B上为4.36 GiB，Q4_K_M为4.58 GiB，困惑度更高（Llama 3 8B、无重要性矩阵时为6.50对6.41）。再往上一级是Q5_K_M，为5.33 GiB。
+- 有几个。Llama 3.1 8B、Qwen3 8B、Mistral 7B和Phi-4 mini在Ollama库中的默认标签，与名称含q4_K_M的某个标签共享同一摘要（digest）（Mistral 7B对应v0.3标签）；库页面并未明确标注默认量化，其他模型可能不同，请查看该模型的标签列表。其他量化是单独的标签，名称因模型而异，例如<code>llama3.1:8b-instruct-q5_K_M</code>或<code>llama3.1:8b-instruct-q8_0</code>。
+- 两者都以Q4_K为基础，再提升部分张量的精度。Q4_K_M在约一半的层中对attention.wv和feed_forward.w2使用Q6_K。Q4_K_S只对前四个attention.wv张量和前八分之一层的feed_forward.w2使用Q5_K（<a href="https://github.com/ggml-org/llama.cpp/blob/master/src/llama-quant.cpp" class="text-primary hover:underline" rel="noopener noreferrer">llama-quant.cpp</a>）。在Llama 3.
+- 两者都不是llama.cpp quantize工具中的类型，而是上传者使用的标签。<a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a>的模型卡用Q4_K_L表示嵌入和输出权重采用Q8_0（5.31 GB，Q4_K_M为4.92 GB）。不同仓库的含义可能不同，同名文件也可能有差异，请阅读模型卡，并在<a href="h
+- <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a>列出的Llama 3.1大小为：8B 4.9 GB，70B 43.1 GB，405B 249.1 GB。粗略估算方法是参数量乘以约4.9位再除以8（计算值）。还需要加上上下文缓存和运行环境占用的内存；其他模型架构可能不同。
+- Q4_K_M é um formato k-quant de 4 bits do llama.cpp: no Llama 3 8B, tem perplexidade menor que Q4_0 (6,41 contra 6,70), com arquivo 0,24 GiB maior.
+- Quantização é guardar os pesos de um modelo com menos bits: o arquivo exige menos memória e perde um pouco de precisão. Q significa quantizado, 4 é 4 bits, K é k-quant e M é a mistura média.
+- O "M" é a variante de tamanho dentro da família. Q4_K_S (small) promove menos tensores: 4,36 GiB contra 4,58 GiB do Q4_K_M no Llama 3.1 8B, com perplexidade maior (6,50 contra 6,41 no Llama 3 8B sem matriz de importância). Q5_K_M é o próximo degrau, com 5,33 GiB.
+- Vários. No Llama 3.1 8B, Qwen3 8B, Mistral 7B e Phi-4 mini, a tag padrão na biblioteca Ollama tem o mesmo digest de uma tag com q4_K_M no nome (no Mistral 7B: a tag v0.3); as páginas da biblioteca não indicam a quantização padrão e outros modelos podem diferir, então consulte a lista de tags do mode
+- Q4_K_M vs Q4_K_S: qual é a diferença?
+- Os dois partem de Q4_K e elevam alguns tensores. Q4_K_M usa Q6_K em attention.wv e feed_forward.w2 em cerca de metade das camadas. Q4_K_S usa Q5_K só nos quatro primeiros tensores attention.wv e no primeiro oitavo das camadas feed_forward.w2 (<a href="https://github.com/ggml-org/llama.cpp/blob/maste
+- O que significam Q4_K_L e Q4_K_P?
+- Nenhum deles é um tipo da ferramenta quantize do llama.cpp; são rótulos de quem publica os arquivos. O card <a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a> usa Q4_K_L para pesos de 
+- Qual o tamanho de um arquivo Q4_K_M em modelos maiores?
+- O <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a> lista para o Llama 3.1: 8B 4,9 GB, 70B 43,1 GB, 405B 249,1 GB. Como estimativa aproximada, multiplique o número de parâm
+- Q4_K_M es un formato k-quant de 4 bits de llama.cpp: en Llama 3 8B tiene menor perplejidad que Q4_0 (6,41 frente a 6,70), con un archivo 0,24 GiB mayor.
+- Cuantizar es guardar los pesos de un modelo con menos bits: el archivo necesita menos memoria y pierde algo de precisión. Q significa cuantizado, 4 son 4 bits, K es k-quant y M es la mezcla media.
+- La "M" es la variante de tamaño dentro de la familia. Q4_K_S (small) promociona menos tensores: 4,36 GiB frente a 4,58 GiB de Q4_K_M en Llama 3.1 8B, con mayor perplejidad (6,50 frente a 6,41 en Llama 3 8B sin matriz de importancia). Q5_K_M es el siguiente escalón, con 5,33 GiB.
+- Varios. En Llama 3.1 8B, Qwen3 8B, Mistral 7B y Phi-4 mini, la etiqueta por defecto de la biblioteca de Ollama comparte su digest con una etiqueta que lleva q4_K_M en el nombre (en Mistral 7B: la etiqueta v0.3); las páginas de la biblioteca no indican la cuantización por defecto y otros modelos pued
+- Q4_K_M vs Q4_K_S: ¿en qué se diferencian?
+- Ambos parten de Q4_K y suben algunos tensores. Q4_K_M usa Q6_K en attention.wv y feed_forward.w2 en cerca de la mitad de las capas. Q4_K_S usa Q5_K solo en los cuatro primeros tensores attention.wv y en el primer octavo de las capas feed_forward.w2 (<a href="https://github.com/ggml-org/llama.cpp/blo
+- ¿Qué significan Q4_K_L y Q4_K_P?
+- Ninguno es un tipo de la herramienta quantize de llama.cpp; son etiquetas de quienes publican los archivos. La ficha <a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a> usa Q4_K_L para 
+- ¿Cuánto ocupa un archivo Q4_K_M en modelos más grandes?
+- El <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a> indica para Llama 3.1: 8B 4,9 GB, 70B 43,1 GB, 405B 249,1 GB. Como estimación aproximada, multiplica el número de parám
+- Q4_K_M صيغة k-quant بـ 4 بتات في llama.cpp: في Llama 3 8B حيرتها أقل من Q4_0 (6.41 مقابل 6.70) بملف أكبر بمقدار 0.24 GiB.
+- التكميم هو تخزين أوزان النموذج بعدد أقل من البتات: يحتاج الملف إلى ذاكرة أقل ويفقد بعض الدقة. يشير Q إلى التكميم، و4 إلى 4 بتات، وK إلى k-quant، وM إلى المزيج المتوسط.
+- الحرف M هو متغير الحجم داخل العائلة. يرفع Q4_K_S (صغير) دقة عدد أقل من التنسورات: ‏4.36 GiB مقابل 4.58 GiB لـ Q4_K_M في Llama 3.1 8B، بحيرة أعلى (6.50 مقابل 6.41 في Llama 3 8B دون مصفوفة أهمية). والدرجة الأعلى التالية هي Q5_K_M بحجم 5.33 GiB.
+- عدة نماذج. في Llama 3.1 8B وQwen3 8B وMistral 7B وPhi-4 mini يشترك الوسم الافتراضي في مكتبة Ollama في الـ digest نفسه مع وسم يحمل q4_K_M في اسمه (في Mistral 7B: وسم v0.3)؛ ولا تذكر صفحات المكتبة التكميم الافتراضي صراحةً، وقد تختلف النماذج الأخرى، لذا راجع قائمة وسوم النموذج. التكميمات الأخرى وسوم من
+- ما الفرق بين Q4_K_M وQ4_K_S؟
+- كلاهما ينطلق من Q4_K ويرفع دقة تنسورات مختارة. يستخدم Q4_K_M الصيغة Q6_K لـ attention.wv وfeed_forward.w2 في نحو نصف الطبقات. أما Q4_K_S فيستخدم Q5_K فقط لأول أربعة تنسورات attention.wv ولأول ثُمن من طبقات feed_forward.w2 (<a href="https://github.com/ggml-org/llama.cpp/blob/master/src/llama-quant.cp
+- ماذا يعني Q4_K_L وQ4_K_P؟
+- لا يُعد أي منهما نوعًا في أداة quantize في llama.cpp، بل تسميات يضعها ناشرو الملفات. تستخدم بطاقة <a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a> الاسم Q4_K_L لأوزان التضمين والإخرا
+- ما حجم ملف Q4_K_M للنماذج الأكبر؟
+- يذكر <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a> أحجام Llama 3.1 التالية: ‏8B بحجم 4.9 GB، و70B بحجم 43.1 GB، و405B بحجم 249.1 GB. للتقدير التقريبي اضرب عدد المعاملات
+- 양자화는 모델 가중치를 더 적은 비트로 저장해 메모리를 줄이는 대신 정확도가 조금 낮아지는 방식입니다. Q4_K_M에서 Q는 양자화, 4는 4비트, K는 k-quant 계열, M은 중간 크기 변형을 의미하며, 일부 텐서에는 6비트(Q6_K)를, 나머지에는 4비트(Q4_K)를 사용합니다.
+- "M"은 계열 내의 크기 변형입니다. Q4_K_S(small)는 정밀도를 높이는 텐서가 더 적습니다. Llama 3.1 8B에서 4.36 GiB 대 Q4_K_M의 4.58 GiB이며 퍼플렉시티는 더 높습니다(Llama 3 8B, 중요도 행렬 없음에서 6.50 대 6.41). 다음 단계는 5.33 GiB의 Q5_K_M입니다.
+- 여러 모델이 그렇습니다. Llama 3.1 8B, Qwen3 8B, Mistral 7B, Phi-4 mini에서 Ollama 라이브러리의 기본 태그는 이름에 q4_K_M이 들어간 태그와 같은 digest를 공유합니다(Mistral 7B는 v0.3 태그). 라이브러리 페이지가 기본 양자화를 명시하지는 않으며 다른 모델은 다를 수 있으니 모델의 태그 목록을 확인하십시오. 다른 양자화는 별도 태그이며 이름은 모델마다 다릅니다. 예: <code>llama3.1:8b-instruct-q5_K_M</code>, <code>llama3.1:8b
+- Q4_K_M과 Q4_K_S의 차이는 무엇입니까?
+- 둘 다 Q4_K를 기본으로 일부 텐서의 정밀도를 높입니다. Q4_K_M은 약 절반의 레이어에서 attention.wv와 feed_forward.w2에 Q6_K를 사용합니다. Q4_K_S는 처음 4개의 attention.wv 텐서와 feed_forward.w2의 처음 8분의 1 레이어에만 Q5_K를 사용합니다(<a href="https://github.com/ggml-org/llama.cpp/blob/master/src/llama-quant.cpp" class="text-primary hover:underline" rel="noope
+- Q4_K_L과 Q4_K_P는 무엇을 의미합니까?
+- 둘 다 llama.cpp quantize 도구의 유형이 아니라 파일 배포자가 붙이는 라벨입니다. <a href="https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF" class="text-primary hover:underline" rel="noopener noreferrer">Llama 3.1 8B (bartowski)</a> 모델 카드는 임베딩과 출력 가중치를 Q8_0으로 둔 파일을 Q4_K_L이라고 부릅니다(5.31 GB, Q4_K_M은 4.92 GB). 저장소마
+- 더 큰 모델의 Q4_K_M 파일 크기는 얼마입니까?
+- <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" class="text-primary hover:underline" rel="noopener noreferrer">llama.cpp quantize README</a>는 Llama 3.1 크기를 8B 4.9 GB, 70B 43.1 GB, 405B 249.1 GB로 안내합니다. 대략적으로는 파라미터 수에 약 4.9비트를 곱하고 8로 나눕니다(계산값). 컨텍스트 캐시와 런타임 메모리가 추
