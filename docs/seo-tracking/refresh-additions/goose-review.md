@@ -14,3 +14,537 @@
 - 根据项目的[Releases页面](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)，goose在GitHub上的最新版本为1.63.0，发布于2026年12月10日（2026年12月12日核对）。PromptQuorum未测试此版本。
 - أحدث إصدار من goose على GitHub هو 1.63.0، نُشر في 10 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 프로젝트의 [Releases 페이지](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)에 따르면 GitHub의 goose 최신 릴리스는 2026년 12월 10일에 공개된 1.63.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- **Goose is a free, open-source, local-first AI agent — desktop app, CLI, and API — built by [Block](https://block.xyz) and publicly launched January 28, 2025, then donated in December 2025 to the [Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/linux-foundation-announces-the-form
+- Goose is a free, open-source, local-first AI agent from Block — available as a desktop app for macOS, Linux, and Windows, a command-line tool, and an API — for coding, automation, and workflow tasks. The software itself has no license fee. Cost depends on the model you connect: cloud providers bill 
+- Free, open-source, Apache 2.0-licensed
+- Connects to more than 85 LLM providers with your own API key or login, or runs a local model (built-in or via Ollama) with no usage fee
+- Goose is a program that can read and edit files, run shell commands, and call outside tools on your behalf to finish a coding or automation task, instead of just answering questions in a chat window. You point it at an LLM (a local model, or a cloud API like Anthropic or OpenAI), and it carries out 
+- Goose is free and open-source; Apache 2.0-licensed per the [GitHub API](https://api.github.com/repos/aaif-goose/goose)
+- Connects to [more than 85 providers](https://github.com/aaif-goose/goose#readme) (Anthropic, OpenAI, Google, OpenRouter, Amazon Bedrock, and more), or runs local models itself or through Ollama
+- Local-first design: goose runs on your own machine; the model can be local ([built-in inference](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) or [Ollama](/directory)) or a cloud API of your choice
+- Goose is local-first, not local-only: the goose software runs on your machine, but it needs an LLM to reason with. That LLM can be a local model (no usage fee, prompts are processed on your machine) or a cloud provider you connect with your own API key, which receives your prompts and the files goos
+- Goose went from a Block project to a Linux Foundation project within about 14 months of its public launch. The timeline below is built from Block\'s, the goose project\'s and the Linux Foundation\'s own announcements.
+- **Permission modes** — goose applies Autonomous mode by default, which edits and deletes files without asking. Manual Approval and Smart Approval ask for confirmation instead ([permission docs](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions))
+- **Bring-your-own-LLM** — connect goose to a provider of your choice (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Amazon Bedrock, and others in the [provider docs](https://goose-docs.ai/docs/getting-started/providers)), or download a local model inside the desktop app and run it without a s
+- Install the CLI, run `goose session` from inside a project directory, and describe a task in plain language (for example, "add input validation to the signup form and write a test for it"). Goose reads the relevant files, makes the edits, runs the tests, and reports back. It does not ask first in th
+- Run goose with a local model
+- In the desktop app, choose the local model option during setup: goose downloads a model and runs it itself, with no separate server ([built-in local inference](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)). Alternatively, install [Ollama](/directory), pull a model,
+- [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip) or [Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip) build, or `brew install --cask block-goose`
+- Installer [Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe) (recommended) or portable [Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip)
+- The [official installation docs](https://goose-docs.ai/docs/getting-started/installation) state no hardware minimum for goose itself; the practical requirement is the model you use. A local model needs enough RAM/VRAM to run it; a cloud provider needs only network access and an account or API key. T
+- Local model (built-in or Ollama)
+- **Goose and [OpenHands](https://www.openhands.dev) are both free, open-source agent platforms that you can host yourself** and that go beyond chat-only code suggestions. The clearest differences are governance and the interface each one is built around.
+- The OpenHands project, originally by All Hands AI
+- Web UI (Agent Canvas), command line, REST agent server
+- On your machine; Autonomous mode by default
+- On the host by default; Docker sandboxing is opt-in
+- goose agent; 85+ providers or local models
+- OpenHands agent, or Claude Code, Codex, Gemini and other ACP agents
+- MCP extensions and reusable "recipes"
+- Scheduled or webhook automations (Slack, GitHub, Linear)
+- If you want a desktop app and CLI governed by a vendor-neutral foundation, goose fits. If you want a web control center for several coding agents, look at [OpenHands](https://github.com/OpenHands/OpenHands) — see the [OpenHands review](/power-local-llm/openhands-review). Neither isolates agents in a
+- You are comfortable choosing a permission mode and reviewing what an agent does on your machine
+- You want every agent run isolated in a container with no setup — goose does not do this by default, and [OpenHands](/power-local-llm/openhands-review) also makes Docker sandboxing [opt-in](https://github.com/OpenHands/OpenHands)
+- You want to start without any setup choice — you have to pick a provider or download a local model before goose can do anything
+- You need vendor support with an SLA — goose is a foundation-hosted open-source project with support through GitHub and community channels
+- You want a coding assistant built into your editor — an extension like [Cline](/power-local-llm/cline-review) may fit better, although [Zed can run goose](https://goose-docs.ai/docs/guides/zed) as an agent
+- Self-hosted web control center for coding agents, with optional Docker sandboxing
+- Mistake 1: Assuming goose comes with a model or API key
+- The goose download contains no model and no API key. Before it can do anything, you connect a provider (Anthropic, OpenAI, Google, Ollama, and others) or let goose download a local model.
+- Mistake 4: Assuming goose asks before it acts
+- Goose applies Autonomous mode by default: it can modify and delete files and use extensions without requiring approval. Switch to Manual Approval or Smart Approval in the [permission settings](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions) before pointing it at files you cannot 
+- Star counts change daily. This page shows ${st.en('goose')} GitHub stars and an Apache 2.0 license; the [GitHub API](https://api.github.com/repos/aaif-goose/goose) gives the current values.
+- No. This page covers goose, the open-source AI agent built by Block and now governed by the Agentic AI Foundation at the Linux Foundation ([github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)). The name is shared with unrelated projects, such as pressly/goose, a Go database-migration t
+- Yes. Goose\'s [GitHub repository](https://github.com/aaif-goose/goose) is licensed under Apache 2.0, as reported by the [GitHub API](https://api.github.com/repos/aaif-goose/goose) (`license.spdx_id: "Apache-2.0"`).
+- No. Connect goose to Anthropic, OpenAI, Google, OpenRouter, Azure, Amazon Bedrock, Ollama or another of the [more than 85 providers](https://github.com/aaif-goose/goose#readme), or download a local model inside goose ([provider docs](https://goose-docs.ai/docs/getting-started/providers)).
+- Both are free, open-source agent platforms you can host yourself. Goose is a desktop app, CLI and API governed by the Linux Foundation\'s Agentic AI Foundation; OpenHands is a web control center and command-line tool that can run several coding agents. By default both run on your own machine, and Op
+- goose 1.63.0 was released on GitHub on 10 December 2026; the [release notes](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) list the changes, and newer versions may exist. PromptQuorum has not tested this version.
+- Yes. The desktop app is offered as DEB, RPM and Flatpak packages on the [latest release page](https://github.com/aaif-goose/goose/releases/latest), and the CLI installs with the `download_cli.sh` script from the [installation docs](https://goose-docs.ai/docs/getting-started/installation).
+- Do I need Ollama to run goose with a local model?
+- No. Goose has [built-in local inference](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) based on llama.cpp: the desktop app downloads a model and runs it itself. Ollama also works if you already use it or want its model management. Local models usually need more pati
+- Does goose ask before it runs commands or changes files?
+- Not by default. Autonomous mode is applied unless you change it. Manual Approval and Smart Approval ask for confirmation, and you can set them in the desktop settings or with `/mode` in a CLI session ([permission docs](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)).
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- The project announcement of April 7, 2026 about the repository and documentation move.
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- Official description of the permission modes and the default.
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- Built-in local inference in goose
+- Project blog post on running local models inside goose.
+- https://github.com/OpenHands/OpenHands
+- Primary source for the OpenHands interfaces and sandboxing defaults used in the comparison.
+- [OpenHands Review](/power-local-llm/openhands-review) — an alternative agent platform with a web interface.
+- **Goose ist ein kostenloser, quelloffener, lokal-first KI-Agent — Desktop-App, CLI und API — entwickelt von [Block](https://block.xyz) und am 28. Januar 2025 öffentlich veröffentlicht, dann im Dezember 2025 an die [Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/linux-foundation-
+- Goose ist ein kostenloser, quelloffener, lokal-first KI-Agent von Block — verfügbar als Desktop-App für macOS, Linux und Windows, als Kommandozeilen-Tool und als API — für Coding-, Automatisierungs- und Workflow-Aufgaben. Die Software selbst kostet nichts. Die Kosten hängen vom angebundenen Modell a
+- Kostenlos, quelloffen, Apache-2.0-lizenziert
+- Verbindet sich mit mehr als 85 LLM-Anbietern über eigenen API-Schlüssel oder Login, oder führt ein lokales Modell (integriert oder über Ollama) ohne Nutzungsgebühr aus
+- Goose ist ein Programm, das Dateien lesen und bearbeiten, Shell-Befehle ausführen und externe Tools in Ihrem Auftrag aufrufen kann, um eine Coding- oder Automatisierungsaufgabe zu erledigen, statt nur Fragen in einem Chat-Fenster zu beantworten. Sie verbinden es mit einem LLM (einem lokalen Modell o
+- Goose ist kostenlos und quelloffen; laut [GitHub API](https://api.github.com/repos/aaif-goose/goose) Apache-2.0-lizenziert
+- Verbindet sich mit [mehr als 85 Anbietern](https://github.com/aaif-goose/goose#readme) (Anthropic, OpenAI, Google, OpenRouter, Amazon Bedrock und mehr) oder führt lokale Modelle selbst oder über Ollama aus
+- Lokal-first-Design: Goose läuft auf dem eigenen Rechner; das Modell kann lokal sein ([integrierte Inferenz](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) oder [Ollama](/de/directory)) oder eine Cloud-API Ihrer Wahl
+- Goose ist local-first, nicht ausschließlich lokal: Die Software läuft auf Ihrem Rechner, benötigt aber ein LLM zum Denken. Das kann ein lokales Modell sein (keine Nutzungsgebühr, Prompts werden auf Ihrem Rechner verarbeitet) oder ein Cloud-Anbieter, den Sie über Ihren eigenen API-Schlüssel anbinden 
+- Goose wurde innerhalb von etwa 14 Monaten nach der Veröffentlichung von einem Block-Projekt zu einem Projekt unter der Linux Foundation. Die folgende Zeitleiste basiert auf den Ankündigungen von Block, dem Goose-Projekt und der Linux Foundation.
+- **Berechtigungsmodi** — Goose arbeitet standardmäßig im Modus Autonomous und ändert und löscht Dateien ohne Rückfrage. Manual Approval und Smart Approval fragen stattdessen nach ([Berechtigungs-Docs](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions))
+- **Eigenes LLM mitbringen** — verbinden Sie Goose mit einem Anbieter Ihrer Wahl (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Amazon Bedrock und weitere laut [Anbieter-Docs](https://goose-docs.ai/docs/getting-started/providers)), oder laden Sie in der Desktop-App ein lokales Modell herunter 
+- Installieren Sie die CLI, führen Sie `goose session` aus einem Projektverzeichnis heraus aus und beschreiben Sie eine Aufgabe in normaler Sprache (zum Beispiel: "Füge dem Anmeldeformular eine Eingabevalidierung hinzu und schreibe einen Test dafür"). Goose liest die relevanten Dateien, nimmt die Ände
+- Goose mit einem lokalen Modell betreiben
+- Wählen Sie in der Desktop-App bei der Einrichtung die Option für ein lokales Modell: Goose lädt ein Modell herunter und führt es selbst aus, ohne separaten Server ([integrierte lokale Inferenz](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)). Alternativ installieren 
+- [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip)- oder [Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip)-Build, oder `brew install --cask block-goose`
+- Installer [Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe) (empfohlen) oder portable [Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip)
+- Die [offiziellen Installations-Docs](https://goose-docs.ai/docs/getting-started/installation) nennen keine Hardware-Mindestanforderung für Goose selbst; entscheidend ist das verwendete Modell. Ein lokales Modell braucht genug RAM/VRAM; ein Cloud-Anbieter nur Netzwerkzugriff und ein Konto oder einen 
+- Lokales Modell (integriert oder Ollama)
+- Kein API-Schlüssel nötig; Kosten nur für eigene Hardware und Strom
+- **Goose und [OpenHands](https://www.openhands.dev) sind beide kostenlose, quelloffene Agenten-Plattformen, die Sie selbst hosten können** und die über reine Chat-Code-Vorschläge hinausgehen. Die deutlichsten Unterschiede liegen in der Governance und in der zentralen Oberfläche.
+- Das OpenHands-Projekt, ursprünglich von All Hands AI
+- Web-Oberfläche (Agent Canvas), Kommandozeile, REST-Agent-Server
+- Auf Ihrem Rechner; Standardmodus Autonomous
+- Standardmäßig auf dem Host; Docker-Sandbox ist optional
+- Goose-Agent; 85+ Anbieter oder lokale Modelle
+- OpenHands-Agent oder Claude Code, Codex, Gemini u. a. ACP-Agenten
+- MCP-Erweiterungen und wiederverwendbare "Recipes"
+- Automationen per Zeitplan oder Webhook (Slack, GitHub, Linear)
+- Wenn Sie Desktop-App und CLI unter einer herstellerneutralen Foundation wollen, passt Goose. Wenn Sie eine Web-Zentrale für mehrere Coding-Agenten wollen, sehen Sie sich [OpenHands](https://github.com/OpenHands/OpenHands) an — siehe die [OpenHands Review](/de/power-local-llm/openhands-review). Keine
+- Sie damit vertraut sind, einen Berechtigungsmodus zu wählen und zu prüfen, was ein Agent auf Ihrem Rechner tut
+- Sie jeden Agenten-Lauf ohne Einrichtung in einem Container isoliert haben wollen — Goose tut das standardmäßig nicht, und auch bei [OpenHands](/de/power-local-llm/openhands-review) ist die Docker-Sandbox [optional](https://github.com/OpenHands/OpenHands)
+- Sie ohne jede Einrichtungsentscheidung starten wollen — Sie müssen erst einen Anbieter wählen oder ein lokales Modell herunterladen
+- Sie Anbieter-Support mit SLA benötigen — Goose ist ein Open-Source-Projekt unter einer Foundation, Support läuft über GitHub und Community-Kanäle
+- Sie einen im Editor integrierten Coding-Assistenten wollen — eine Erweiterung wie [Cline](/de/power-local-llm/cline-review) passt eventuell besser, wobei [Zed Goose als Agent ausführen kann](https://goose-docs.ai/docs/guides/zed)
+- Selbst gehostete Web-Zentrale für Coding-Agenten mit optionaler Docker-Sandbox
+- Fehler 1: Annehmen, Goose bringe ein Modell oder einen API-Schlüssel mit
+- Der Goose-Download enthält weder Modell noch API-Schlüssel. Bevor es etwas tun kann, binden Sie einen Anbieter an (Anthropic, OpenAI, Google, Ollama und weitere) oder lassen Goose ein lokales Modell herunterladen.
+- Fehler 4: Annehmen, Goose frage vor dem Handeln nach
+- Goose arbeitet standardmäßig im Modus Autonomous: Es kann Dateien ändern und löschen und Erweiterungen nutzen, ohne eine Freigabe zu verlangen. Wechseln Sie in den [Berechtigungseinstellungen](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions) zu Manual Approval oder Smart Approval,
+- Sternzahlen ändern sich täglich. Diese Seite zeigt ${st.de('goose')} GitHub-Sterne und eine Apache-2.0-Lizenz; die aktuellen Werte liefert die [GitHub API](https://api.github.com/repos/aaif-goose/goose).
+- Nein. Diese Seite behandelt Goose, den quelloffenen KI-Agenten von Block, der jetzt von der Agentic AI Foundation bei der Linux Foundation geführt wird ([github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)). Den Namen tragen auch nicht verwandte Projekte, etwa pressly/goose, ein Go-Too
+- Ja. Gooses [GitHub-Repository](https://github.com/aaif-goose/goose) steht laut [GitHub API](https://api.github.com/repos/aaif-goose/goose) unter Apache 2.0 (`license.spdx_id: "Apache-2.0"`).
+- Nein. Verbinden Sie Goose mit Anthropic, OpenAI, Google, OpenRouter, Azure, Amazon Bedrock, Ollama oder einem anderen der [mehr als 85 Anbieter](https://github.com/aaif-goose/goose#readme), oder laden Sie in Goose ein lokales Modell herunter ([Anbieter-Docs](https://goose-docs.ai/docs/getting-starte
+- Beide sind kostenlose, quelloffene Agenten-Plattformen zum Selbsthosten. Goose ist Desktop-App, CLI und API unter der Agentic AI Foundation der Linux Foundation; OpenHands ist eine Web-Zentrale und ein Kommandozeilen-Tool, das mehrere Coding-Agenten ausführen kann. Standardmäßig laufen beide auf Ihr
+- goose 1.63.0 wurde am 10. Dezember 2026 auf GitHub veröffentlicht; die [Release Notes](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) nennen die Änderungen, neuere Versionen sind möglich. PromptQuorum hat diese Version nicht getestet.
+- Ja. Die Desktop-App gibt es als DEB-, RPM- und Flatpak-Paket auf der [aktuellen Release-Seite](https://github.com/aaif-goose/goose/releases/latest), die CLI wird mit dem Skript `download_cli.sh` aus den [Installations-Docs](https://goose-docs.ai/docs/getting-started/installation) installiert.
+- Brauche ich Ollama, um Goose mit einem lokalen Modell zu nutzen?
+- Nein. Goose hat eine [integrierte lokale Inferenz](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) auf Basis von llama.cpp: Die Desktop-App lädt ein Modell herunter und führt es selbst aus. Ollama funktioniert ebenfalls, wenn Sie es bereits nutzen oder dessen Modellve
+- Fragt Goose, bevor es Befehle ausführt oder Dateien ändert?
+- Standardmäßig nicht. Der Modus Autonomous gilt, solange Sie ihn nicht ändern. Manual Approval und Smart Approval fragen nach; einstellbar in den Desktop-Einstellungen oder per `/mode` in einer CLI-Sitzung ([Berechtigungs-Docs](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)).
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- Projektankündigung vom 7. April 2026 zum Umzug von Repository und Dokumentation.
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- Offizielle Beschreibung der Berechtigungsmodi und der Voreinstellung.
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- Integrierte lokale Inferenz in Goose
+- Blogbeitrag des Projekts zum Betrieb lokaler Modelle in Goose.
+- https://github.com/OpenHands/OpenHands
+- Primärquelle für Oberflächen und Sandbox-Voreinstellungen von OpenHands im Vergleich.
+- [OpenHands Review](/de/power-local-llm/openhands-review) — eine alternative Agenten-Plattform mit Web-Oberfläche.
+- **Goose est un agent IA gratuit, open source et local par défaut — application de bureau, CLI et API — développé par [Block](https://block.xyz) et lancé publiquement le 28 janvier 2025, puis cédé en décembre 2025 à l'[Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/linux-foundati
+- Goose est un agent IA gratuit, open source et local par défaut de Block — disponible sous forme d\'application de bureau pour macOS, Linux et Windows, d\'outil en ligne de commande et d\'API — pour le code, l\'automatisation et les workflows. Le logiciel lui-même n\'a aucun coût de licence. Le coût 
+- Gratuit, open source, sous licence Apache 2.0
+- Se connecte à plus de 85 fournisseurs de LLM avec votre clé API ou votre compte, ou exécute un modèle local (intégré ou via Ollama) sans frais d\'usage
+- Goose est un programme capable de lire et modifier des fichiers, d\'exécuter des commandes shell et d\'appeler des outils externes pour votre compte afin de terminer une tâche de code ou d\'automatisation, au lieu de simplement répondre dans une fenêtre de chat. Vous le pointez vers un LLM (un modèl
+- Goose est gratuit et open source ; sous licence Apache 2.0 selon l\'[API GitHub](https://api.github.com/repos/aaif-goose/goose)
+- Se connecte à [plus de 85 fournisseurs](https://github.com/aaif-goose/goose#readme) (Anthropic, OpenAI, Google, OpenRouter, Amazon Bedrock, et d\'autres), ou exécute des modèles locaux lui-même ou via Ollama
+- Conception local par défaut : goose s\'exécute sur votre machine ; le modèle peut être local ([inférence intégrée](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) ou [Ollama](/fr/directory)) ou une API cloud de votre choix
+- Goose est local par défaut, pas exclusivement local : le logiciel fonctionne sur votre machine, mais il a besoin d\'un LLM pour raisonner. Ce peut être un modèle local (aucun frais d\'usage, les prompts sont traités sur votre machine) ou un fournisseur cloud connecté avec votre clé API, qui reçoit v
+- En environ 14 mois après son lancement public, goose est passé d\'un projet de Block à un projet de la Linux Foundation. La chronologie ci-dessous s\'appuie sur les annonces de Block, du projet goose et de la Linux Foundation.
+- **Modes d\'autorisation** — goose applique par défaut le mode Autonomous, qui modifie et supprime des fichiers sans demander. Manual Approval et Smart Approval demandent une confirmation ([documentation des autorisations](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions))
+- **Apportez votre propre LLM** — connectez goose au fournisseur de votre choix (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Amazon Bedrock, et d\'autres listés dans la [documentation des fournisseurs](https://goose-docs.ai/docs/getting-started/providers)), ou téléchargez un modèle local dan
+- Installez la CLI, exécutez `goose session` depuis un répertoire de projet, et décrivez une tâche en langage naturel (par exemple, « ajoute une validation de saisie au formulaire d\'inscription et écris un test pour cela »). Goose lit les fichiers pertinents, effectue les modifications, lance les tes
+- Faire tourner goose avec un modèle local
+- Dans l\'application de bureau, choisissez l\'option modèle local lors de la configuration : goose télécharge un modèle et l\'exécute lui-même, sans serveur séparé ([inférence locale intégrée](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)). Sinon, installez [Ollama](
+- Version [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip) ou [Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip), ou `brew install --cask block-goose`
+- Installateur [Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe) (recommandé) ou [Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip) portable
+- La [documentation officielle d\'installation](https://goose-docs.ai/docs/getting-started/installation) n\'indique aucun minimum matériel pour goose lui-même ; tout dépend du modèle utilisé. Un modèle local demande assez de RAM/VRAM ; un fournisseur cloud seulement un accès réseau et un compte ou une
+- Modèle local (intégré ou Ollama)
+- Aucune clé API nécessaire ; coût limité à votre matériel et à l\'électricité
+- **Goose et [OpenHands](https://www.openhands.dev) sont tous deux des plateformes d\'agents gratuites et open source que vous pouvez héberger vous-même** et qui vont au-delà des suggestions de code en chat. Les différences les plus nettes portent sur la gouvernance et l\'interface principale.
+- Le projet OpenHands, créé à l\'origine par All Hands AI
+- Interface web (Agent Canvas), ligne de commande, serveur d\'agents REST
+- Sur votre machine ; mode Autonomous par défaut
+- Sur l\'hôte par défaut ; isolation Docker en option
+- Agent goose ; 85+ fournisseurs ou modèles locaux
+- Agent OpenHands, ou Claude Code, Codex, Gemini et autres agents ACP
+- Extensions MCP et « recipes » réutilisables
+- Automatisations planifiées ou par webhook (Slack, GitHub, Linear)
+- Si vous voulez une application de bureau et une CLI gérées par une fondation indépendante des fournisseurs, goose convient. Si vous cherchez un centre de contrôle web pour plusieurs agents de code, regardez [OpenHands](https://github.com/OpenHands/OpenHands) — voir la [revue d\'OpenHands](/fr/power-
+- Vous êtes à l\'aise pour choisir un mode d\'autorisation et vérifier ce qu\'un agent fait sur votre machine
+- Vous voulez que chaque exécution soit isolée dans un conteneur sans configuration — goose ne le fait pas par défaut, et chez [OpenHands](/fr/power-local-llm/openhands-review) l\'isolation Docker est aussi [une option](https://github.com/OpenHands/OpenHands)
+- Vous voulez démarrer sans aucun choix de configuration — il faut d\'abord choisir un fournisseur ou télécharger un modèle local
+- Vous avez besoin d\'un support avec SLA — goose est un projet open source hébergé par une fondation, avec un support via GitHub et la communauté
+- Vous voulez un assistant de code intégré à l\'éditeur — une extension comme [Cline](/fr/power-local-llm/cline-review) peut mieux convenir, même si [Zed peut exécuter goose](https://goose-docs.ai/docs/guides/zed) comme agent
+- Centre de contrôle web auto-hébergé pour agents de code, avec isolation Docker en option
+- Erreur 1 : supposer que goose est livré avec un modèle ou une clé API
+- Le téléchargement de goose ne contient ni modèle ni clé API. Avant qu\'il puisse agir, connectez un fournisseur (Anthropic, OpenAI, Google, Ollama et d\'autres) ou laissez goose télécharger un modèle local.
+- Erreur 4 : supposer que goose demande avant d\'agir
+- Goose applique par défaut le mode Autonomous : il peut modifier et supprimer des fichiers et utiliser des extensions sans approbation. Passez en Manual Approval ou Smart Approval dans les [paramètres d\'autorisation](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions) avant de le lan
+- Le nombre d'étoiles change chaque jour. Cette page affiche ${st.fr('goose')} étoiles GitHub et une licence Apache 2.0 ; l'[API GitHub](https://api.github.com/repos/aaif-goose/goose) donne les valeurs actuelles.
+- Non. Cette page traite de goose, l\'agent IA open source créé par Block et désormais géré par l\'Agentic AI Foundation de la Linux Foundation ([github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)). Ce nom est aussi porté par des projets sans rapport, comme pressly/goose, un outil Go de
+- Oui. Le [dépôt GitHub](https://github.com/aaif-goose/goose) de goose est sous licence Apache 2.0 selon l\'[API GitHub](https://api.github.com/repos/aaif-goose/goose) (`license.spdx_id: "Apache-2.0"`).
+- Non. Connectez goose à Anthropic, OpenAI, Google, OpenRouter, Azure, Amazon Bedrock, Ollama ou un autre des [plus de 85 fournisseurs](https://github.com/aaif-goose/goose#readme), ou téléchargez un modèle local dans goose ([documentation des fournisseurs](https://goose-docs.ai/docs/getting-started/pr
+- Les deux sont des plateformes d\'agents gratuites et open source à héberger soi-même. Goose est une application de bureau, une CLI et une API gérées par l\'Agentic AI Foundation de la Linux Foundation ; OpenHands est un centre de contrôle web et un outil en ligne de commande capable d\'exécuter plus
+- goose 1.63.0 a été publié sur GitHub le 10 décembre 2026 ; les [notes de version](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) détaillent les changements, et des versions plus récentes peuvent exister. PromptQuorum n\'a pas testé cette version.
+- Goose fonctionne-t-il sous Linux ?
+- Oui. L\'application de bureau est proposée en paquets DEB, RPM et Flatpak sur la [page de la dernière version](https://github.com/aaif-goose/goose/releases/latest), et la CLI s\'installe avec le script `download_cli.sh` de la [documentation d\'installation](https://goose-docs.ai/docs/getting-started
+- Faut-il Ollama pour utiliser goose avec un modèle local ?
+- Non. Goose dispose d\'une [inférence locale intégrée](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) basée sur llama.cpp : l\'application de bureau télécharge un modèle et l\'exécute elle-même. Ollama fonctionne aussi si vous l\'utilisez déjà ou voulez sa gestion des
+- Goose demande-t-il avant d\'exécuter des commandes ou de modifier des fichiers ?
+- Pas par défaut. Le mode Autonomous s\'applique tant que vous ne le changez pas. Manual Approval et Smart Approval demandent confirmation ; réglage dans les paramètres de l\'application ou avec `/mode` dans une session CLI ([documentation des autorisations](https://goose-docs.ai/docs/guides/managing-
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- Annonce du projet du 7 avril 2026 sur le déplacement du dépôt et de la documentation.
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- Description officielle des modes d\'autorisation et du réglage par défaut.
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- Inférence locale intégrée dans goose
+- Article du blog du projet sur les modèles locaux dans goose.
+- https://github.com/OpenHands/OpenHands
+- Source primaire des interfaces et du sandboxing par défaut d\'OpenHands cités dans la comparaison.
+- [Revue OpenHands](/fr/power-local-llm/openhands-review) — une plateforme d\'agent alternative avec interface web.
+- **Goose es un agente de IA gratuito, de código abierto y local por defecto — app de escritorio, CLI y API — desarrollado por [Block](https://block.xyz) y lanzado públicamente el 28 de enero de 2025, y donado en diciembre de 2025 a la [Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/pre
+- Goose es un agente de IA gratuito, de código abierto y local por defecto de Block — disponible como app de escritorio para macOS, Linux y Windows, herramienta de línea de comandos y API — para tareas de programación, automatización y flujos de trabajo. El software no tiene coste de licencia. El cost
+- Gratuito, de código abierto, con licencia Apache 2.0
+- Se conecta a más de 85 proveedores de LLM con tu clave de API o tu cuenta, o ejecuta un modelo local (integrado o vía Ollama) sin cuota de uso
+- Goose es un programa que puede leer y editar archivos, ejecutar comandos de shell y llamar a herramientas externas en tu nombre para completar una tarea de programación o automatización, en lugar de solo responder en una ventana de chat. Lo apuntas a un LLM (un modelo local, o una API en la nube com
+- Goose es gratuito y de código abierto; con licencia Apache 2.0 según la [API de GitHub](https://api.github.com/repos/aaif-goose/goose)
+- Se conecta a [más de 85 proveedores](https://github.com/aaif-goose/goose#readme) (Anthropic, OpenAI, Google, OpenRouter, Amazon Bedrock y más), o ejecuta modelos locales por sí mismo o mediante Ollama
+- Diseño local por defecto: goose se ejecuta en tu máquina; el modelo puede ser local ([inferencia integrada](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) u [Ollama](/es/directory)) o una API en la nube de tu elección
+- Goose es local por defecto, no exclusivamente local: el software se ejecuta en tu máquina, pero necesita un LLM para razonar. Puede ser un modelo local (sin cuota de uso, los prompts se procesan en tu máquina) o un proveedor en la nube conectado con tu clave de API, que recibe tus prompts y los arch
+- En unos 14 meses desde su lanzamiento público, goose pasó de ser un proyecto de Block a un proyecto de la Linux Foundation. La cronología siguiente se basa en los anuncios de Block, del proyecto goose y de la Linux Foundation.
+- **Modos de permiso** — goose aplica por defecto el modo Autonomous, que modifica y borra archivos sin preguntar. Manual Approval y Smart Approval piden confirmación ([documentación de permisos](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions))
+- **Trae tu propio LLM** — conecta goose al proveedor que elijas (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Amazon Bedrock y otros de la [documentación de proveedores](https://goose-docs.ai/docs/getting-started/providers)), o descarga un modelo local en la app de escritorio y ejecútalo sin
+- Instala la CLI, ejecuta `goose session` dentro de un directorio de proyecto y describe una tarea en lenguaje natural (por ejemplo, "añade validación de entrada al formulario de registro y escribe una prueba para ello"). Goose lee los archivos relevantes, hace las modificaciones, ejecuta las pruebas 
+- Ejecutar goose con un modelo local
+- En la app de escritorio, elige la opción de modelo local durante la configuración: goose descarga un modelo y lo ejecuta él mismo, sin servidor aparte ([inferencia local integrada](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)). Como alternativa, instala [Ollama](/e
+- Compilación [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip) o [Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip), o `brew install --cask block-goose`
+- Instalador [Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe) (recomendado) o [Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip) portátil
+- La [documentación oficial de instalación](https://goose-docs.ai/docs/getting-started/installation) no indica un mínimo de hardware para goose; el requisito real es el modelo que uses. Un modelo local necesita suficiente RAM/VRAM; un proveedor en la nube solo acceso a la red y una cuenta o clave de A
+- Modelo local (integrado u Ollama)
+- No se necesita clave de API; el coste es solo tu hardware y electricidad
+- **Goose y [OpenHands](https://www.openhands.dev) son plataformas de agentes gratuitas y de código abierto que puedes alojar tú mismo** y que van más allá de las sugerencias de código en chat. Las diferencias más claras están en la gobernanza y en la interfaz principal.
+- El proyecto OpenHands, creado originalmente por All Hands AI
+- Interfaz web (Agent Canvas), línea de comandos, servidor de agentes REST
+- En tu máquina; modo Autonomous por defecto
+- En el host por defecto; aislamiento con Docker opcional
+- Agente goose; más de 85 proveedores o modelos locales
+- Agente OpenHands, o Claude Code, Codex, Gemini y otros agentes ACP
+- Extensiones MCP y "recipes" reutilizables
+- Automatizaciones programadas o por webhook (Slack, GitHub, Linear)
+- Si quieres app de escritorio y CLI gobernadas por una fundación neutral respecto a proveedores, goose encaja. Si buscas un centro de control web para varios agentes de programación, mira [OpenHands](https://github.com/OpenHands/OpenHands) — consulta la [reseña de OpenHands](/es/power-local-llm/openh
+- Te sientes cómodo eligiendo un modo de permiso y revisando lo que hace un agente en tu máquina
+- Quieres que cada ejecución quede aislada en un contenedor sin configurar nada — goose no lo hace por defecto, y en [OpenHands](/es/power-local-llm/openhands-review) el aislamiento con Docker también es [opcional](https://github.com/OpenHands/OpenHands)
+- Quieres empezar sin decidir nada — antes debes elegir un proveedor o descargar un modelo local
+- Necesitas soporte con SLA — goose es un proyecto de código abierto alojado por una fundación, con soporte en GitHub y canales comunitarios
+- Quieres un asistente de programación integrado en el editor — una extensión como [Cline](/es/power-local-llm/cline-review) puede encajar mejor, aunque [Zed puede ejecutar goose](https://goose-docs.ai/docs/guides/zed) como agente
+- Centro de control web autoalojado para agentes de programación, con aislamiento Docker opcional
+- Error 1: suponer que goose viene con un modelo o una clave de API
+- La descarga de goose no incluye ni modelo ni clave de API. Antes de que pueda hacer algo, conecta un proveedor (Anthropic, OpenAI, Google, Ollama y otros) o deja que goose descargue un modelo local.
+- Error 4: suponer que goose pregunta antes de actuar
+- Goose aplica por defecto el modo Autonomous: puede modificar y borrar archivos y usar extensiones sin pedir aprobación. Cambia a Manual Approval o Smart Approval en los [ajustes de permisos](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions) antes de usarlo sobre archivos que no pue
+- El número de estrellas cambia a diario. Esta página muestra ${st.es('goose')} estrellas de GitHub y licencia Apache 2.0; la [API de GitHub](https://api.github.com/repos/aaif-goose/goose) da los valores actuales.
+- No. Esta página trata de goose, el agente de IA de código abierto creado por Block y ahora gobernado por la Agentic AI Foundation de la Linux Foundation ([github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)). El nombre lo comparten proyectos no relacionados, como pressly/goose, una her
+- Sí. El [repositorio de GitHub](https://github.com/aaif-goose/goose) de goose está bajo Apache 2.0 según la [API de GitHub](https://api.github.com/repos/aaif-goose/goose) (`license.spdx_id: "Apache-2.0"`).
+- No. Conecta goose a Anthropic, OpenAI, Google, OpenRouter, Azure, Amazon Bedrock, Ollama u otro de los [más de 85 proveedores](https://github.com/aaif-goose/goose#readme), o descarga un modelo local dentro de goose ([documentación de proveedores](https://goose-docs.ai/docs/getting-started/providers)
+- Ambas son plataformas de agentes gratuitas y de código abierto que puedes alojar tú. Goose es una app de escritorio, CLI y API gobernada por la Agentic AI Foundation de la Linux Foundation; OpenHands es un centro de control web y una herramienta de línea de comandos que puede ejecutar varios agentes
+- goose 1.63.0 se publicó en GitHub el 10 de diciembre de 2026; las [notas de la versión](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) detallan los cambios y puede haber versiones más recientes. PromptQuorum no ha probado esta versión.
+- ¿Funciona goose en Linux?
+- Sí. La app de escritorio se ofrece en paquetes DEB, RPM y Flatpak en la [página de la última versión](https://github.com/aaif-goose/goose/releases/latest), y la CLI se instala con el script `download_cli.sh` de la [documentación de instalación](https://goose-docs.ai/docs/getting-started/installation
+- ¿Necesito Ollama para usar goose con un modelo local?
+- No. Goose tiene [inferencia local integrada](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) basada en llama.cpp: la app de escritorio descarga un modelo y lo ejecuta ella misma. Ollama también funciona si ya lo usas o quieres su gestión de modelos. Los modelos locale
+- ¿Goose pregunta antes de ejecutar comandos o cambiar archivos?
+- Por defecto no. El modo Autonomous se aplica mientras no lo cambies. Manual Approval y Smart Approval piden confirmación; se configuran en los ajustes de la app o con `/mode` en una sesión CLI ([documentación de permisos](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)).
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- Anuncio del proyecto del 7 de abril de 2026 sobre el traslado del repositorio y la documentación.
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- Descripción oficial de los modos de permiso y del valor predeterminado.
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- Inferencia local integrada en goose
+- Entrada del blog del proyecto sobre modelos locales en goose.
+- https://github.com/OpenHands/OpenHands
+- Fuente primaria de las interfaces y el aislamiento por defecto de OpenHands usados en la comparación.
+- [Reseña de OpenHands](/es/power-local-llm/openhands-review) — una plataforma de agentes alternativa con interfaz web.
+- **Goose é um agente de IA gratuito, de código aberto e local por padrão — app de desktop, CLI e API — desenvolvido pela [Block](https://block.xyz) e lançado publicamente em 28 de janeiro de 2025, e doado em dezembro de 2025 para a [Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/
+- Goose é um agente de IA gratuito, de código aberto e local por padrão da Block — disponível como app de desktop para macOS, Linux e Windows, ferramenta de linha de comando e API — para tarefas de programação, automação e fluxo de trabalho. O software não tem custo de licença. O custo depende do mode
+- Gratuito, de código aberto, com licença Apache 2.0
+- Conecta-se a mais de 85 provedores de LLM com sua chave de API ou sua conta, ou roda um modelo local (embutido ou via Ollama) sem taxa de uso
+- Goose é um programa que pode ler e editar arquivos, executar comandos de shell e chamar ferramentas externas em seu nome para concluir uma tarefa de programação ou automação, em vez de apenas responder em uma janela de chat. Você o aponta para um LLM (um modelo local, ou uma API na nuvem como Anthro
+- Goose é gratuito e de código aberto; com licença Apache 2.0 segundo a [API do GitHub](https://api.github.com/repos/aaif-goose/goose)
+- Conecta-se a [mais de 85 provedores](https://github.com/aaif-goose/goose#readme) (Anthropic, OpenAI, Google, OpenRouter, Amazon Bedrock e mais), ou roda modelos locais por conta própria ou via Ollama
+- Design local por padrão: o goose roda na sua máquina; o modelo pode ser local ([inferência embutida](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) ou [Ollama](/pt/directory)) ou uma API na nuvem de sua escolha
+- Goose é local por padrão, não exclusivamente local: o software roda na sua máquina, mas precisa de um LLM para raciocinar. Pode ser um modelo local (sem taxa de uso, os prompts são processados na sua máquina) ou um provedor de nuvem conectado com sua chave de API, que recebe seus prompts e os arquiv
+- Cerca de 14 meses depois do lançamento público, o goose passou de um projeto da Block para um projeto da Linux Foundation. A linha do tempo abaixo se baseia nos anúncios da Block, do projeto goose e da Linux Foundation.
+- **Modos de permissão** — o goose usa por padrão o modo Autonomous, que altera e apaga arquivos sem perguntar. Manual Approval e Smart Approval pedem confirmação ([documentação de permissões](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions))
+- **Traga seu próprio LLM** — conecte o goose ao provedor que quiser (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Amazon Bedrock e outros da [documentação de provedores](https://goose-docs.ai/docs/getting-started/providers)), ou baixe um modelo local no app de desktop e rode-o sem um servido
+- Instale a CLI, execute `goose session` dentro de um diretório de projeto e descreva uma tarefa em linguagem natural (por exemplo, "adicione validação de entrada ao formulário de cadastro e escreva um teste para isso"). O goose lê os arquivos relevantes, faz as edições, roda os testes e reporta o res
+- Rodar o goose com um modelo local
+- No app de desktop, escolha a opção de modelo local durante a configuração: o goose baixa um modelo e o roda por conta própria, sem servidor separado ([inferência local embutida](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)). Outra opção é instalar o [Ollama](/pt/di
+- Build [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip) ou [Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip), ou `brew install --cask block-goose`
+- Instalador [Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe) (recomendado) ou [Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip) portátil
+- A [documentação oficial de instalação](https://goose-docs.ai/docs/getting-started/installation) não informa um mínimo de hardware para o goose em si; o requisito real é o modelo usado. Um modelo local precisa de RAM/VRAM suficiente; um provedor de nuvem só precisa de acesso à rede e uma conta ou cha
+- Modelo local (embutido ou Ollama)
+- Sem chave de API; o custo é apenas seu hardware e eletricidade
+- **Goose e [OpenHands](https://www.openhands.dev) são plataformas de agentes gratuitas e de código aberto que você pode hospedar** e que vão além de sugestões de código em chat. As diferenças mais claras estão na governança e na interface principal.
+- O projeto OpenHands, criado originalmente pela All Hands AI
+- Interface web (Agent Canvas), linha de comando, servidor de agentes REST
+- Na sua máquina; modo Autonomous por padrão
+- No host por padrão; isolamento com Docker é opcional
+- Agente goose; mais de 85 provedores ou modelos locais
+- Agente OpenHands, ou Claude Code, Codex, Gemini e outros agentes ACP
+- Extensões MCP e "recipes" reutilizáveis
+- Automações agendadas ou por webhook (Slack, GitHub, Linear)
+- Se você quer app de desktop e CLI sob uma fundação neutra em relação a fornecedores, o goose se encaixa. Se procura um centro de controle web para vários agentes de programação, veja o [OpenHands](https://github.com/OpenHands/OpenHands) — leia a [análise do OpenHands](/pt/power-local-llm/openhands-r
+- Você se sente confortável escolhendo um modo de permissão e revisando o que um agente faz na sua máquina
+- Você quer cada execução isolada em um container sem configurar nada — o goose não faz isso por padrão, e no [OpenHands](/pt/power-local-llm/openhands-review) o isolamento com Docker também é [opcional](https://github.com/OpenHands/OpenHands)
+- Você quer começar sem tomar nenhuma decisão de configuração — antes é preciso escolher um provedor ou baixar um modelo local
+- Você precisa de suporte com SLA — o goose é um projeto de código aberto hospedado por uma fundação, com suporte via GitHub e canais da comunidade
+- Você quer um assistente de programação embutido no editor — uma extensão como o [Cline](/pt/power-local-llm/cline-review) pode servir melhor, embora o [Zed consiga rodar o goose](https://goose-docs.ai/docs/guides/zed) como agente
+- Centro de controle web auto-hospedado para agentes de programação, com isolamento Docker opcional
+- Erro 1: supor que o goose vem com um modelo ou uma chave de API
+- O download do goose não inclui modelo nem chave de API. Antes de ele fazer qualquer coisa, conecte um provedor (Anthropic, OpenAI, Google, Ollama e outros) ou deixe o goose baixar um modelo local.
+- Erro 4: supor que o goose pergunta antes de agir
+- O goose usa por padrão o modo Autonomous: pode alterar e apagar arquivos e usar extensões sem exigir aprovação. Mude para Manual Approval ou Smart Approval nas [configurações de permissão](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions) antes de apontá-lo para arquivos que você n
+- O número de estrelas muda todo dia. Esta página mostra ${st.pt('goose')} estrelas do GitHub e licença Apache 2.0; a [API do GitHub](https://api.github.com/repos/aaif-goose/goose) traz os valores atuais.
+- Não. Esta página trata do goose, o agente de IA de código aberto criado pela Block e agora governado pela Agentic AI Foundation da Linux Foundation ([github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)). O nome é compartilhado por projetos sem relação, como o pressly/goose, uma ferrame
+- Sim. O [repositório no GitHub](https://github.com/aaif-goose/goose) do goose tem licença Apache 2.0 segundo a [API do GitHub](https://api.github.com/repos/aaif-goose/goose) (`license.spdx_id: "Apache-2.0"`).
+- Não. Conecte o goose à Anthropic, OpenAI, Google, OpenRouter, Azure, Amazon Bedrock, Ollama ou outro dos [mais de 85 provedores](https://github.com/aaif-goose/goose#readme), ou baixe um modelo local dentro do goose ([documentação de provedores](https://goose-docs.ai/docs/getting-started/providers)).
+- Ambas são plataformas de agentes gratuitas e de código aberto que você pode hospedar. O goose é app de desktop, CLI e API sob a Agentic AI Foundation da Linux Foundation; o OpenHands é um centro de controle web e uma ferramenta de linha de comando capaz de rodar vários agentes de programação. Por pa
+- O goose 1.63.0 foi publicado no GitHub em 10 de dezembro de 2026; as [notas da versão](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) listam as mudanças, e pode haver versões mais novas. A PromptQuorum não testou esta versão.
+- Sim. O app de desktop é oferecido em pacotes DEB, RPM e Flatpak na [página da versão mais recente](https://github.com/aaif-goose/goose/releases/latest), e a CLI é instalada com o script `download_cli.sh` da [documentação de instalação](https://goose-docs.ai/docs/getting-started/installation).
+- Preciso do Ollama para usar o goose com um modelo local?
+- Não. O goose tem [inferência local embutida](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) baseada em llama.cpp: o app de desktop baixa um modelo e o roda por conta própria. O Ollama também funciona se você já o usa ou quer o gerenciamento de modelos dele. Modelos l
+- O goose pergunta antes de executar comandos ou alterar arquivos?
+- Por padrão, não. O modo Autonomous vale enquanto você não mudar. Manual Approval e Smart Approval pedem confirmação; ajuste nas configurações do app ou com `/mode` em uma sessão da CLI ([documentação de permissões](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)).
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- Anúncio do projeto de 7 de abril de 2026 sobre a mudança do repositório e da documentação.
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- Descrição oficial dos modos de permissão e do padrão.
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- Inferência local embutida no goose
+- Post do blog do projeto sobre modelos locais no goose.
+- https://github.com/OpenHands/OpenHands
+- Fonte primária das interfaces e do isolamento padrão do OpenHands usados na comparação.
+- [Análise do OpenHands](/pt/power-local-llm/openhands-review) — uma plataforma de agentes alternativa com interface web.
+- **Gooseは無料・オープンソース・ローカルファーストAIエージェントで、デスクトップアプリ、CLI、APIとして提供されます。[Block](https://block.xyz)が開発して2025年1月28日に一般公開し、2025年12月にLinux Foundationの[Agentic AI Foundation（AAIF）](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)へ寄贈しました。** ライセンスは[GitHu
+- GooseはBlockが開発した無料・オープンソース・ローカルファーストAIエージェントで、macOS、Linux、Windows向けのデスクトップアプリ、コマンドラインツール、APIとして、コーディング、自動化、ワークフローのタスクに使えます。ソフトウェア自体にライセンス費用はありません。費用は接続するモデル次第で、クラウドプロバイダーは利用者に直接請求し、ローカルモデル（goose内蔵またはOllama）には利用料がかかりません。ガバナンスは2026年4月7日にBlockからLinux FoundationのAgentic AI Foundationへ移行しました。
+- 無料・オープンソースで、Apache 2.0ライセンス
+- 85以上のLLMプロバイダーにAPIキーやログインで接続、またはローカルモデル（内蔵またはOllama）を利用料なしで実行
+- Gooseはファイルの読み書き、シェルコマンドの実行、外部ツールの呼び出しを代行し、チャットで答えるだけでなく、コーディングや自動化のタスクを完了させるプログラムです。LLM（ローカルモデル、またはAnthropicやOpenAIなどのクラウドAPI）を指定すると、テストの実行、コードの編集、API呼び出しといった複数ステップの作業を、完了するまで実行します。
+- Gooseは無料でオープンソース。[GitHub API](https://api.github.com/repos/aaif-goose/goose)によればApache 2.0ライセンス
+- [85以上のプロバイダー](https://github.com/aaif-goose/goose#readme)（Anthropic、OpenAI、Google、OpenRouter、Amazon Bedrockなど）に接続、またはローカルモデルを単体かOllama経由で実行
+- ローカルファースト設計：gooseは自分のマシン上で動作し、モデルはローカル（[内蔵推論](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)または[Ollama](/ja/directory)）か任意のクラウドAPIを選べる
+- Gooseはローカルファーストであり、ローカル専用ではありません。ソフトウェアは自分のマシンで動きますが、推論にはLLMが必要です。ローカルモデル（利用料なし、プロンプトは自分のマシンで処理）か、APIキーで接続するクラウドプロバイダーを選べます。後者にはプロンプトとgooseが読んだファイルが送られます。goose自体はどちらにも課金しません。
+- gooseは一般公開から約14か月で、BlockのプロジェクトからLinux Foundation傘下のプロジェクトになりました。以下のタイムラインは、Block、gooseプロジェクト、Linux Foundationの発表に基づいています。
+- **権限モード** — gooseの既定はAutonomousモードで、確認なしにファイルを変更・削除します。Manual ApprovalとSmart Approvalでは確認を求めます（[権限ドキュメント](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)）
+- **LLMは自分で用意（BYOK）** — 好みのプロバイダー（Anthropic、OpenAI、Google、Ollama、OpenRouter、Azure、Amazon Bedrockなど、[プロバイダードキュメント](https://goose-docs.ai/docs/getting-started/providers)を参照）に接続するか、デスクトップアプリでローカルモデルをダウンロードし、別サーバーなしで実行できます
+- CLIをインストールし、プロジェクトディレクトリで`goose session`を実行して、平易な言葉でタスクを伝えます（例：「サインアップフォームに入力検証を追加し、テストを書いて」）。gooseは関連ファイルを読み、編集し、テストを実行して結果を報告します。既定のAutonomousモードでは事前確認がありません。`/mode approve`または`/mode smart_approve`で[確認プロンプト](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)を有効にできます。
+- デスクトップアプリの初期設定でローカルモデルを選ぶと、gooseがモデルをダウンロードして自ら実行します。別のサーバーは不要です（[内蔵ローカル推論](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)）。または[Ollama](/ja/directory)を入れてモデルを取得し、プロバイダーにOllamaを選びます。どちらもAPIキーは不要で、プロンプトは自分のマシンで処理されます。性能は最先端のクラウドモデルに及びません。
+- [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip)版または[Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip)版、または`brew install --cask block-goose`
+- インストーラー[Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe)（推奨）またはポータブル版[Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip)
+- [公式インストールドキュメント](https://goose-docs.ai/docs/getting-started/installation)は、goose自体のハードウェア最小要件を示していません。実際の要件は使うモデル次第です。ローカルモデルには十分なRAM/VRAMが、クラウドにはネットワーク接続とアカウントまたはAPIキーが必要です。同ページではWindowsでのWSL利用も説明しています。
+- **Gooseと[OpenHands](https://www.openhands.dev)は、どちらも無料・オープンソースで自分でホストできるエージェントプラットフォームで**、チャットでのコード提案にとどまりません。主な違いはガバナンスと中心となるインターフェースです。
+- OpenHandsプロジェクト（もとはAll Hands AIが開発）
+- Web UI（Agent Canvas）、コマンドライン、RESTエージェントサーバー
+- 自分のマシンで実行。既定はAutonomousモード
+- gooseエージェント。85以上のプロバイダーかローカルモデル
+- OpenHands、またはClaude Code、Codex、GeminiなどのACPエージェント
+- スケジュールやWebhookによる自動化（Slack、GitHub、Linear）
+- ベンダー中立の財団が管理するデスクトップアプリとCLIが欲しいならgooseが合います。複数のコーディングエージェントをまとめるWeb管理画面が欲しいなら[OpenHands](https://github.com/OpenHands/OpenHands)を確認してください（[OpenHandsレビュー](/ja/power-local-llm/openhands-review)）。どちらも標準インストールではコンテナ隔離をしないため、機密ファイルへのアクセスを与える前にサンドボックス設定を確認してください。
+- 権限モードを選び、自分のマシン上でエージェントが何をするか確認することに抵抗がない
+- 設定なしですべての実行をコンテナに隔離したい — gooseは既定では隔離せず、[OpenHands](/ja/power-local-llm/openhands-review)でもDocker隔離は[任意](https://github.com/OpenHands/OpenHands)
+- 何も選ばずに始めたい — まずプロバイダーを選ぶか、ローカルモデルをダウンロードする必要がある
+- SLA付きのサポートが必要 — gooseは財団が受け入れたオープンソースプロジェクトで、サポートはGitHubとコミュニティが中心
+- エディタ組み込みのコーディング支援が欲しい — [Cline](/ja/power-local-llm/cline-review)のような拡張機能が合う場合も。なお[Zedはgooseをエージェントとして実行可能](https://goose-docs.ai/docs/guides/zed)
+- コーディングエージェント向けのセルフホストWeb管理画面。Docker隔離は任意
+- 間違い1：gooseにモデルやAPIキーが付属していると思い込む
+- gooseのダウンロードにはモデルもAPIキーも含まれません。使う前に、プロバイダー（Anthropic、OpenAI、Google、Ollamaなど）を接続するか、gooseにローカルモデルをダウンロードさせてください。
+- gooseの既定はAutonomousモードで、承認を求めずにファイルの変更・削除や拡張機能の利用ができます。失えないファイルを扱う前に、[権限設定](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)でManual ApprovalかSmart Approvalに切り替えてください。
+- スター数は日々変わります。このページの表示はGitHubスター${st.ja('goose')}、ライセンスはApache 2.0です。最新値は[GitHub API](https://api.github.com/repos/aaif-goose/goose)で確認できます。
+- いいえ。このページで扱うのは、Blockが開発し、現在はLinux FoundationのAgentic AI Foundationが管理しているオープンソースのAIエージェントgooseです（[github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)）。同じ名前の無関係なプロジェクト（Go製のデータベースマイグレーションツールpressly/gooseなど）もあるため、インストール前にリポジトリの所有者を確認してください。また、別のAIインフラサービスであるGooseAI（[goose.ai](https://goos
+- はい。[GitHub API](https://api.github.com/repos/aaif-goose/goose)によると、gooseの[GitHubリポジトリ](https://github.com/aaif-goose/goose)はApache 2.0ライセンス（`license.spdx_id: "Apache-2.0"`）です。
+- いいえ。Anthropic、OpenAI、Google、OpenRouter、Azure、Amazon Bedrock、Ollamaなど[85以上のプロバイダー](https://github.com/aaif-goose/goose#readme)に接続するか、goose内でローカルモデルをダウンロードできます（[プロバイダードキュメント](https://goose-docs.ai/docs/getting-started/providers)）。
+- どちらも無料・オープンソースで自分でホストできるエージェントプラットフォームです。gooseはLinux FoundationのAgentic AI Foundation傘下のデスクトップアプリ、CLI、APIです。OpenHandsは複数のコーディングエージェントを動かせるWeb管理画面とコマンドラインツールです。既定ではどちらも自分のマシンで動き、OpenHandsはDocker隔離を選択できます。詳しくは上の[完全な比較](#goose-vs-openhands)をご覧ください。
+- goose 1.63.0は2026年12月10日にGitHubで公開されました。変更点は[リリースノート](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)を参照してください。より新しい版がある場合があります。PromptQuorumはこのバージョンをテストしていません。
+- はい。デスクトップアプリは[最新リリースページ](https://github.com/aaif-goose/goose/releases/latest)でDEB、RPM、Flatpakが配布され、CLIは[インストールドキュメント](https://goose-docs.ai/docs/getting-started/installation)の`download_cli.sh`スクリプトで導入します。
+- ローカルモデルでgooseを使うのにOllamaは必要ですか？
+- いいえ。gooseにはllama.cppベースの[内蔵ローカル推論](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)があり、デスクトップアプリがモデルをダウンロードして実行します。すでにOllamaを使っている場合や、そのモデル管理を使いたい場合はOllamaも利用できます。ローカルモデルは一般に遅く、ツール呼び出しの安定性も大型クラウドモデルに劣ります。
+- gooseはコマンド実行やファイル変更の前に確認しますか？
+- 既定では確認しません。変更しない限りAutonomousモードが適用されます。Manual ApprovalとSmart Approvalは確認を求めます。デスクトップの設定か、CLIセッションの`/mode`で切り替えます（[権限ドキュメント](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)）。
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- リポジトリとドキュメントの移転に関する2026年4月7日のプロジェクト発表。
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- goose内でローカルモデルを動かすことに関するプロジェクトブログ記事。
+- https://github.com/OpenHands/OpenHands
+- 比較で使ったOpenHandsのインターフェースとサンドボックス既定値の一次情報。
+- [OpenHandsレビュー](/ja/power-local-llm/openhands-review) — Webインターフェースを持つ代替エージェントプラットフォーム。
+- **Goose 是一款免费、开源、本地优先的 AI 代理——桌面应用、CLI 和 API——由[Block](https://block.xyz)开发，于2025年1月28日公开发布，2025年12月捐赠给 Linux Foundation 的[Agentic AI Foundation（AAIF）](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)。** 根据[GitHub API](https://api.github.co
+- Goose 是 Block 推出的免费、开源、本地优先 AI 代理——提供适用于 macOS、Linux 和 Windows 的桌面应用、命令行工具和 API——用于编码、自动化和工作流任务。软件本身不收取许可费。费用取决于所连接的模型：云端提供商直接向你收费，本地模型（goose 内置或由 Ollama 提供）没有使用费。治理权已于2026年4月7日从 Block 移交至 Linux Foundation 的 Agentic AI Foundation。
+- 可用 API 密钥或账号连接 85 个以上 LLM 提供商，或运行本地模型（内置或经 Ollama），无使用费
+- Goose 是一个可以读写文件、执行 shell 命令、代你调用外部工具以完成编码或自动化任务的程序，而不只是在聊天窗口中回答问题。你将它指向一个LLM（本地模型，或 Anthropic、OpenAI 等云端API），它会执行多步骤工作——运行测试、编辑代码、调用API——直到任务完成。
+- Goose 免费且开源；根据[GitHub API](https://api.github.com/repos/aaif-goose/goose)，采用 Apache 2.0 许可证
+- 可连接[85 个以上提供商](https://github.com/aaif-goose/goose#readme)（Anthropic、OpenAI、Google、OpenRouter、Amazon Bedrock 等），或自行或经 Ollama 运行本地模型
+- 本地优先设计：goose 运行在你自己的机器上；模型可以是本地的（[内置推理](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)或[Ollama](/zh/directory)），也可以是你选择的云端API
+- Goose 是本地优先，而非仅限本地：软件运行在你的机器上，但需要一个LLM进行推理。它可以是本地模型（无使用费，提示词在你的机器上处理），也可以是用你的API密钥连接的云端提供商，后者会收到你的提示词以及 goose 读取的文件。goose 本身对两种方式都不收费。
+- 公开发布后约14个月内，goose 从 Block 的项目变为 Linux Foundation 旗下项目。以下时间线基于 Block、goose 项目和 Linux Foundation 的公告。
+- **权限模式** —— goose 默认使用 Autonomous 模式，会在不询问的情况下修改和删除文件。Manual Approval 和 Smart Approval 会请求确认（[权限文档](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)）
+- **自带LLM** —— 将 goose 连接到你选择的提供商（Anthropic、OpenAI、Google、Ollama、OpenRouter、Azure、Amazon Bedrock 及[提供商文档](https://goose-docs.ai/docs/getting-started/providers)中的其他选项），或在桌面应用中下载本地模型，无需单独的服务器即可运行
+- 安装 CLI，在项目目录内运行`goose session`，用简单的语言描述任务（例如，“为注册表单添加输入验证并编写测试”）。goose 会读取相关文件、进行修改、运行测试并报告结果。在默认的 Autonomous 模式下它不会事先询问；输入`/mode approve`或`/mode smart_approve`可启用[确认提示](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)。
+- 在桌面应用的初始设置中选择本地模型：goose 会下载模型并自行运行，无需单独的服务器（[内置本地推理](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)）。也可以安装[Ollama](/zh/directory)、拉取模型并选择 Ollama 作为提供商。两种方式都不需要API密钥，提示词在你的机器上处理；能力不及前沿云端模型。
+- [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip)版或[Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip)版，或`brew install --cask block-goose`
+- 安装程序[Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe)（推荐）或便携版[Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip)
+- [官方安装文档](https://goose-docs.ai/docs/getting-started/installation)未给出 goose 本身的最低硬件要求；实际要求取决于所用模型。本地模型需要足够的RAM/VRAM；云端提供商只需要网络访问以及账号或API密钥。同一页面还介绍了在 Windows 上使用 WSL。
+- **Goose 与[OpenHands](https://www.openhands.dev)都是免费、开源、可自行托管的代理平台**，都超越了仅限聊天的代码建议。最明显的区别在于治理方式和主要界面。
+- OpenHands 项目，最初由 All Hands AI 开发
+- Web 界面（Agent Canvas）、命令行、REST 代理服务器
+- 在你的机器上运行；默认 Autonomous 模式
+- OpenHands 代理，或 Claude Code、Codex、Gemini 等 ACP 代理
+- 定时或 Webhook 触发的自动化（Slack、GitHub、Linear）
+- 如果你想要由厂商中立基金会管理的桌面应用和 CLI，goose 适合你。如果你想要一个管理多个编码代理的 Web 控制台，请看[OpenHands](https://github.com/OpenHands/OpenHands)——见[OpenHands 评测](/zh/power-local-llm/openhands-review)。两者在默认安装下都不会把代理隔离在容器中，授予敏感文件访问权限前请先检查沙箱选项。
+- 你希望无需任何设置就把每次运行隔离在容器中——goose 默认不这样做，[OpenHands](/zh/power-local-llm/openhands-review)的 Docker 隔离同样是[可选项](https://github.com/OpenHands/OpenHands)
+- 你希望不做任何配置选择就开始——必须先选择提供商或下载本地模型
+- 你需要带SLA的支持——goose 是基金会托管的开源项目，支持渠道是 GitHub 和社区
+- 你想要内置于编辑器的编码助手——像[Cline](/zh/power-local-llm/cline-review)这样的扩展可能更合适，不过[Zed 可以将 goose 作为代理运行](https://goose-docs.ai/docs/guides/zed)
+- 面向编码代理的自托管 Web 控制台，可选 Docker 隔离
+- goose 的下载包既不含模型也不含API密钥。使用前需要连接一个提供商（Anthropic、OpenAI、Google、Ollama 等），或让 goose 下载本地模型。
+- goose 默认使用 Autonomous 模式：无需批准即可修改和删除文件并使用扩展。在让它处理不能丢失的文件之前，请在[权限设置](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)中切换到 Manual Approval 或 Smart Approval。
+- 星标数每天都在变化。本页显示 ${st.zh('goose')} 个 GitHub 星标和 Apache 2.0 许可证；最新数值请查看[GitHub API](https://api.github.com/repos/aaif-goose/goose)。
+- 不是。本页介绍的是由 Block 开发、现由 Linux Foundation 旗下 Agentic AI Foundation 管理的开源 AI 代理 goose（[github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)）。同名的无关项目还有不少，例如 Go 语言的数据库迁移工具 pressly/goose，安装前请先确认仓库所有者。它也不是独立的AI基础设施服务 GooseAI（[goose.ai](https://goose.ai)），更不是一种编程语言。
+- 是的。根据[GitHub API](https://api.github.com/repos/aaif-goose/goose)，goose 的[GitHub 仓库](https://github.com/aaif-goose/goose)采用 Apache 2.0 许可证（`license.spdx_id: "Apache-2.0"`）。
+- 不需要。你可以将 goose 连接到 Anthropic、OpenAI、Google、OpenRouter、Azure、Amazon Bedrock、Ollama 等[85 个以上提供商](https://github.com/aaif-goose/goose#readme)，也可以在 goose 内下载本地模型（[提供商文档](https://goose-docs.ai/docs/getting-started/providers)）。
+- 两者都是免费、开源、可自行托管的代理平台。goose 是 Linux Foundation 的 Agentic AI Foundation 旗下的桌面应用、CLI 和 API；OpenHands 是可运行多种编码代理的 Web 控制台和命令行工具。默认情况下两者都在你的机器上运行，OpenHands 提供可选的 Docker 隔离。详见上文的[完整对比](#goose-vs-openhands)。
+- goose 1.63.0 于2026年12月10日在 GitHub 发布；变更内容见[发布说明](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)，可能已有更新版本。PromptQuorum 未测试此版本。
+- 支持。桌面应用在[最新发布页面](https://github.com/aaif-goose/goose/releases/latest)提供 DEB、RPM 和 Flatpak 包，CLI 通过[安装文档](https://goose-docs.ai/docs/getting-started/installation)中的`download_cli.sh`脚本安装。
+- 用本地模型运行 goose 需要 Ollama 吗？
+- 不需要。goose 提供基于 llama.cpp 的[内置本地推理](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)：桌面应用会下载模型并自行运行。如果你已在使用 Ollama 或想用它的模型管理，也可以使用。与大型云端模型相比，本地模型通常更慢，工具调用也不那么可靠。
+- 默认不会。除非你更改，否则使用 Autonomous 模式。Manual Approval 和 Smart Approval 会请求确认，可在桌面设置中或在 CLI 会话里用`/mode`切换（[权限文档](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)）。
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- 项目于2026年4月7日发布的关于仓库和文档迁移的公告。
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- 项目博客关于在 goose 中运行本地模型的文章。
+- https://github.com/OpenHands/OpenHands
+- 对比中 OpenHands 界面与默认沙箱行为的一手来源。
+- [OpenHands 评测](/zh/power-local-llm/openhands-review) — 一个带 Web 界面的替代代理平台。
+- **Goose هو وكيل ذكاء اصطناعي مجاني ومفتوح المصدر ومحلي أولاً — تطبيق سطح مكتب وCLI وAPI — طوّرته [Block](https://block.xyz) وأطلقته للعامة في 28 يناير 2025، ثم تبرعت به في ديسمبر 2025 لـ[مؤسسة Agentic AI Foundation (AAIF)](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formatio
+- Goose وكيل ذكاء اصطناعي مجاني ومفتوح المصدر ومحلي أولاً من Block — متاح كتطبيق سطح مكتب لأنظمة macOS وLinux وWindows، وأداة سطر أوامر، وواجهة برمجة تطبيقات — لمهام البرمجة والأتمتة وسير العمل. البرنامج نفسه بلا رسوم ترخيص. تعتمد التكلفة على النموذج الذي تربطه: المزوّدون السحابيون يحاسبونك مباشرة، أم
+- مجاني ومفتوح المصدر، ومرخّص بموجب Apache 2.0
+- يتصل بأكثر من 85 مزوّدًا للنماذج اللغوية بمفتاح API أو بحسابك، أو يشغّل نموذجًا محليًا (مدمجًا أو عبر Ollama) بلا رسوم استخدام
+- Goose برنامج يمكنه قراءة الملفات وتعديلها، وتنفيذ أوامر الطرفية، واستدعاء أدوات خارجية نيابةً عنك لإنجاز مهمة برمجية أو مهمة أتمتة، بدلاً من الاكتفاء بالإجابة في نافذة محادثة. توجّهه إلى نموذج لغوي (محلي، أو واجهة سحابية مثل Anthropic أو OpenAI)، فينفّذ عملاً متعدد الخطوات — تشغيل الاختبارات وتعديل 
+- Goose مجاني ومفتوح المصدر؛ ومرخّص بموجب Apache 2.0 وفق [واجهة GitHub البرمجية](https://api.github.com/repos/aaif-goose/goose)
+- يتصل بـ[أكثر من 85 مزوّدًا](https://github.com/aaif-goose/goose#readme) (Anthropic وOpenAI وGoogle وOpenRouter وAmazon Bedrock وغيرها)، أو يشغّل النماذج المحلية بنفسه أو عبر Ollama
+- تصميم محلي أولاً: يعمل goose على جهازك؛ ويمكن أن يكون النموذج محليًا ([استدلال مدمج](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) أو [Ollama](/ar/directory)) أو واجهة سحابية من اختيارك
+- goose محلي أولاً، وليس محليًا حصريًا: يعمل البرنامج على جهازك لكنه يحتاج إلى نموذج لغوي للتفكير. يمكن أن يكون نموذجًا محليًا (بلا رسوم استخدام، وتُعالَج المطالبات على جهازك) أو مزوّدًا سحابيًا تربطه بمفتاح API، فيستقبل مطالباتك والملفات التي يقرؤها goose. لا تفرض goose رسومًا على أي من الخيارين.
+- خلال نحو 14 شهرًا من إطلاقه للعامة، انتقل goose من مشروع لدى Block إلى مشروع ضمن Linux Foundation. يستند الجدول الزمني أدناه إلى إعلانات Block ومشروع goose وLinux Foundation.
+- **أوضاع الصلاحيات** — يعمل goose افتراضيًا بوضع Autonomous الذي يعدّل الملفات ويحذفها دون سؤال. أما Manual Approval وSmart Approval فيطلبان التأكيد ([وثائق الصلاحيات](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions))
+- **أحضر نموذجك اللغوي الخاص** — اربط goose بالمزوّد الذي تختاره (Anthropic وOpenAI وGoogle وOllama وOpenRouter وAzure وAmazon Bedrock وغيرها في [وثائق المزوّدين](https://goose-docs.ai/docs/getting-started/providers))، أو نزّل نموذجًا محليًا داخل تطبيق سطح المكتب وشغّله دون خادم منفصل
+- ثبّت CLI، وشغّل `goose session` من داخل مجلد مشروع، وصف مهمة بلغة عادية (مثلاً، "أضف التحقق من صحة الإدخال إلى نموذج التسجيل واكتب اختبارًا له"). يقرأ goose الملفات ذات الصلة ويجري التعديلات ويشغّل الاختبارات ثم يعرض النتيجة. في وضع Autonomous الافتراضي لا يسأل قبل التنفيذ؛ اكتب `/mode approve` أو `
+- في تطبيق سطح المكتب، اختر خيار النموذج المحلي أثناء الإعداد: ينزّل goose نموذجًا ويشغّله بنفسه دون خادم منفصل ([الاستدلال المحلي المدمج](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)). أو ثبّت [Ollama](/ar/directory) واسحب نموذجًا واختر Ollama مزوّدًا. في الحالتين ل
+- إصدار [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip) أو [Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip)، أو `brew install --cask block-goose`
+- المثبّت [Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe) (موصى به) أو النسخة المحمولة [Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip)
+- لا تذكر [وثائق التثبيت الرسمية](https://goose-docs.ai/docs/getting-started/installation) حدًا أدنى للأجهزة لـgoose نفسه؛ المتطلب الفعلي هو النموذج المستخدم. يحتاج النموذج المحلي إلى ذاكرة RAM/VRAM كافية، ويحتاج المزوّد السحابي فقط إلى شبكة وحساب أو مفتاح API. وتشرح الصفحة نفسها استخدام WSL على Windo
+- نموذج محلي (مدمج أو Ollama)
+- لا حاجة لمفتاح API؛ التكلفة تقتصر على جهازك والكهرباء
+- **كل من Goose و[OpenHands](https://www.openhands.dev) منصة وكلاء مجانية ومفتوحة المصدر يمكنك استضافتها بنفسك** وتتجاوز اقتراحات الشيفرة داخل المحادثة. أوضح الاختلافات في الإدارة وفي الواجهة الرئيسية.
+- مشروع OpenHands، وطوّرته في الأصل All Hands AI
+- واجهة ويب (Agent Canvas)، سطر أوامر، خادم وكلاء REST
+- على جهازك؛ وضع Autonomous افتراضيًا
+- على المضيف افتراضيًا؛ عزل Docker اختياري
+- وكيل goose؛ أكثر من 85 مزوّدًا أو نماذج محلية
+- وكيل OpenHands أو Claude Code وCodex وGemini ووكلاء ACP
+- إضافات MCP و"Recipes" قابلة لإعادة الاستخدام
+- أتمتة مجدولة أو عبر Webhook (Slack وGitHub وLinear)
+- إذا أردت تطبيق سطح مكتب وCLI تديرهما مؤسسة محايدة تجاه المزوّدين فإن goose يناسبك. وإذا أردت مركز تحكم عبر الويب لعدة وكلاء برمجة فاطّلع على [OpenHands](https://github.com/OpenHands/OpenHands) — راجع [مراجعة OpenHands](/ar/power-local-llm/openhands-review). لا يعزل أي منهما الوكلاء داخل حاوية في الت
+- كنت مرتاحًا لاختيار وضع صلاحيات ومراجعة ما يفعله الوكيل على جهازك
+- كنت تريد عزل كل تشغيل داخل حاوية دون أي إعداد — لا يفعل goose ذلك افتراضيًا، وعزل Docker في [OpenHands](/ar/power-local-llm/openhands-review) [اختياري أيضًا](https://github.com/OpenHands/OpenHands)
+- كنت تريد البدء دون أي اختيار في الإعداد — يجب أولاً اختيار مزوّد أو تنزيل نموذج محلي
+- كنت بحاجة إلى دعم مع اتفاقية مستوى خدمة (SLA) — goose مشروع مفتوح المصدر تستضيفه مؤسسة، ودعمه عبر GitHub وقنوات المجتمع
+- كنت تريد مساعد برمجة مدمجًا في المحرر — قد يناسبك امتداد مثل [Cline](/ar/power-local-llm/cline-review)، مع أن [Zed يستطيع تشغيل goose](https://goose-docs.ai/docs/guides/zed) بوصفه وكيلًا
+- مركز تحكم ويب ذاتي الاستضافة لوكلاء البرمجة، مع عزل Docker اختياري
+- الخطأ 1: افتراض أن goose يأتي بنموذج أو مفتاح API
+- لا يتضمن تنزيل goose نموذجًا ولا مفتاح API. قبل أن يفعل أي شيء، اربط مزوّدًا (Anthropic أو OpenAI أو Google أو Ollama وغيرها) أو دع goose ينزّل نموذجًا محليًا.
+- الخطأ 4: افتراض أن goose يسأل قبل التنفيذ
+- يعمل goose افتراضيًا بوضع Autonomous: يمكنه تعديل الملفات وحذفها واستخدام الإضافات دون طلب موافقة. انتقل إلى Manual Approval أو Smart Approval في [إعدادات الصلاحيات](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions) قبل توجيهه إلى ملفات لا يمكنك خسارتها.
+- يتغير عدد النجوم يوميًا. تعرض هذه الصفحة ${st.ar('goose')} نجمة على GitHub ورخصة Apache 2.0؛ وتعطي [واجهة GitHub البرمجية](https://api.github.com/repos/aaif-goose/goose) القيم الحالية.
+- لا. تتناول هذه الصفحة goose، وكيل الذكاء الاصطناعي مفتوح المصدر الذي طورته Block وتديره الآن مؤسسة Agentic AI Foundation التابعة لـLinux Foundation ([github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)). يشترك في الاسم نفسه مشاريع غير مرتبطة به، مثل pressly/goose وهي أداة بلغة Go لترحي
+- نعم. [مستودع GitHub](https://github.com/aaif-goose/goose) الخاص بـgoose مرخّص بموجب Apache 2.0 وفق [واجهة GitHub البرمجية](https://api.github.com/repos/aaif-goose/goose) (`license.spdx_id: "Apache-2.0"`).
+- لا. اربط goose بـAnthropic أو OpenAI أو Google أو OpenRouter أو Azure أو Amazon Bedrock أو Ollama أو غيرها من [أكثر من 85 مزوّدًا](https://github.com/aaif-goose/goose#readme)، أو نزّل نموذجًا محليًا داخل goose ([وثائق المزوّدين](https://goose-docs.ai/docs/getting-started/providers)).
+- كلاهما منصة وكلاء مجانية ومفتوحة المصدر يمكنك استضافتها. goose تطبيق سطح مكتب وCLI وAPI ضمن Agentic AI Foundation التابعة لـLinux Foundation؛ وOpenHands مركز تحكم عبر الويب وأداة سطر أوامر يمكنها تشغيل عدة وكلاء برمجة. يعمل كلاهما افتراضيًا على جهازك، ويتيح OpenHands عزل Docker خيارًا. راجع [المقارن
+- نُشر goose 1.63.0 على GitHub في 10 ديسمبر 2026؛ وتذكر [ملاحظات الإصدار](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) التغييرات، وقد توجد إصدارات أحدث. لم تختبر PromptQuorum هذا الإصدار.
+- نعم. يتوفر تطبيق سطح المكتب بحزم DEB وRPM وFlatpak في [صفحة أحدث إصدار](https://github.com/aaif-goose/goose/releases/latest)، وتُثبَّت CLI بالسكربت `download_cli.sh` من [وثائق التثبيت](https://goose-docs.ai/docs/getting-started/installation).
+- هل أحتاج إلى Ollama لاستخدام goose بنموذج محلي؟
+- لا. يتضمن goose [استدلالًا محليًا مدمجًا](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) يعتمد على llama.cpp: ينزّل تطبيق سطح المكتب نموذجًا ويشغّله بنفسه. ويعمل Ollama أيضًا إن كنت تستخدمه أو تريد إدارته للنماذج. النماذج المحلية عادةً أبطأ وأقل موثوقية في استدعاء ال
+- هل يسأل goose قبل تنفيذ الأوامر أو تغيير الملفات؟
+- ليس افتراضيًا. يُطبَّق وضع Autonomous ما لم تغيّره. يطلب Manual Approval وSmart Approval التأكيد، ويمكن ضبطهما من إعدادات التطبيق أو بالأمر `/mode` في جلسة CLI ([وثائق الصلاحيات](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)).
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- إعلان المشروع في 7 أبريل 2026 عن نقل المستودع والوثائق.
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- الوصف الرسمي لأوضاع الصلاحيات والإعداد الافتراضي.
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- الاستدلال المحلي المدمج في goose
+- مقال في مدونة المشروع عن تشغيل النماذج المحلية داخل goose.
+- https://github.com/OpenHands/OpenHands
+- المصدر الأولي لواجهات OpenHands وإعدادات العزل الافتراضية المستخدمة في المقارنة.
+- [مراجعة OpenHands](/ar/power-local-llm/openhands-review) — منصة وكلاء بديلة بواجهة ويب.
+- **Goose는 무료 오픈소스 로컬 우선 AI 에이전트로, 데스크톱 앱·CLI·API 형태로 제공됩니다. [Block](https://block.xyz)이 개발해 2025년 1월 28일 공개 출시한 뒤 2025년 12월 Linux Foundation의 [Agentic AI Foundation(AAIF)](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)에 기증했습니다.** [GitHub A
+- Goose는 Block이 만든 무료 오픈소스 로컬 우선 AI 에이전트로, macOS·Linux·Windows용 데스크톱 앱, 명령줄 도구, API 형태로 코딩·자동화·워크플로 작업을 수행합니다. 소프트웨어 자체에는 라이선스 비용이 없습니다. 비용은 연결하는 모델에 따라 다릅니다. 클라우드 제공업체는 사용자에게 직접 청구하고, 로컬 모델(goose 내장 또는 Ollama)에는 사용료가 없습니다. 거버넌스는 2026년 4월 7일 Block에서 Linux Foundation의 Agentic AI Foundation으로 이전되었습니다.
+- 85곳 이상의 LLM 제공업체에 API 키나 로그인으로 연결하거나, 로컬 모델(내장 또는 Ollama)을 사용료 없이 실행
+- Goose는 채팅창에서 답하는 데 그치지 않고, 파일을 읽고 수정하고 셸 명령을 실행하며 외부 도구를 대신 호출해 코딩이나 자동화 작업을 완료하는 프로그램입니다. LLM(로컬 모델 또는 Anthropic·OpenAI 같은 클라우드 API)을 지정하면 테스트 실행, 코드 편집, API 호출 같은 여러 단계 작업을 끝날 때까지 수행합니다.
+- Goose는 무료 오픈소스이며, [GitHub API](https://api.github.com/repos/aaif-goose/goose) 기준 Apache 2.0 라이선스
+- [85곳 이상의 제공업체](https://github.com/aaif-goose/goose#readme)(Anthropic, OpenAI, Google, OpenRouter, Amazon Bedrock 등)에 연결하거나, 로컬 모델을 직접 또는 Ollama로 실행
+- 로컬 우선 설계: goose는 사용자 컴퓨터에서 실행되며, 모델은 로컬([내장 추론](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/) 또는 [Ollama](/ko/directory))이나 원하는 클라우드 API를 선택 가능
+- goose는 로컬 우선이지 로컬 전용은 아닙니다. 소프트웨어는 사용자 컴퓨터에서 실행되지만 추론에는 LLM이 필요합니다. 로컬 모델(사용료 없음, 프롬프트는 사용자 컴퓨터에서 처리)을 쓰거나 API 키로 클라우드 제공업체에 연결할 수 있으며, 클라우드의 경우 프롬프트와 goose가 읽은 파일이 전송됩니다. goose 자체는 어느 쪽에도 비용을 청구하지 않습니다.
+- goose는 공개 출시 후 약 14개월 만에 Block의 프로젝트에서 Linux Foundation 산하 프로젝트가 되었습니다. 아래 타임라인은 Block, goose 프로젝트, Linux Foundation의 발표를 바탕으로 합니다.
+- **권한 모드** — goose의 기본값은 Autonomous 모드로, 묻지 않고 파일을 수정하고 삭제합니다. Manual Approval과 Smart Approval은 확인을 요청합니다([권한 문서](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions))
+- **직접 LLM 준비(BYOK)** — 원하는 제공업체(Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Amazon Bedrock 및 [제공업체 문서](https://goose-docs.ai/docs/getting-started/providers)의 기타 업체)에 연결하거나, 데스크톱 앱에서 로컬 모델을 내려받아 별도 서버 없이 실행할 수 있습니다
+- CLI를 설치하고 프로젝트 디렉터리에서 `goose session`을 실행한 뒤 평이한 말로 작업을 설명합니다(예: "가입 폼에 입력 검증을 추가하고 테스트를 작성해줘"). goose는 관련 파일을 읽고 수정한 뒤 테스트를 실행하고 결과를 보고합니다. 기본 Autonomous 모드에서는 먼저 묻지 않습니다. `/mode approve` 또는 `/mode smart_approve`를 입력하면 [확인 요청](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)이 표시됩
+- 데스크톱 앱의 초기 설정에서 로컬 모델을 선택하면 goose가 모델을 내려받아 직접 실행하며 별도 서버가 필요 없습니다([내장 로컬 추론](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)). 또는 [Ollama](/ko/directory)를 설치해 모델을 받은 뒤 제공업체로 Ollama를 선택합니다. 두 방식 모두 API 키가 필요 없고 프롬프트는 사용자 컴퓨터에서 처리됩니다. 성능은 최상위 클라우드 모델에 미치지 못합니다.
+- [Apple Silicon](https://github.com/aaif-goose/goose/releases/download/stable/Goose.zip)용 또는 [Intel](https://github.com/aaif-goose/goose/releases/download/stable/Goose_intel_mac.zip)용 빌드, 또는 `brew install --cask block-goose`
+- 설치 프로그램 [Goose-win32-x64-setup.exe](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64-setup.exe)(권장) 또는 포터블 [Goose-win32-x64.zip](https://github.com/aaif-goose/goose/releases/download/stable/Goose-win32-x64.zip)
+- [공식 설치 문서](https://goose-docs.ai/docs/getting-started/installation)에는 goose 자체의 최소 하드웨어 요구사항이 나와 있지 않습니다. 실제 요구사항은 사용하는 모델에 달려 있습니다. 로컬 모델에는 충분한 RAM/VRAM이, 클라우드 제공업체에는 네트워크와 계정 또는 API 키가 필요합니다. 같은 페이지에서 Windows의 WSL 사용도 설명합니다.
+- API 키 불필요; 비용은 하드웨어와 전기료뿐
+- **Goose와 [OpenHands](https://www.openhands.dev)는 모두 직접 호스팅할 수 있는 무료 오픈소스 에이전트 플랫폼이며**, 채팅 속 코드 제안을 넘어섭니다. 가장 뚜렷한 차이는 거버넌스와 중심 인터페이스입니다.
+- OpenHands 프로젝트(원래 All Hands AI가 개발)
+- 웹 UI(Agent Canvas), 명령줄, REST 에이전트 서버
+- 사용자 컴퓨터에서 실행; 기본 Autonomous 모드
+- 기본은 호스트에서 실행; Docker 격리는 선택 사항
+- goose 에이전트; 85곳 이상 제공업체 또는 로컬 모델
+- OpenHands 또는 Claude Code, Codex, Gemini 등 ACP 에이전트
+- MCP 확장과 재사용 가능한 "Recipes"
+- 예약 또는 Webhook 자동화(Slack, GitHub, Linear)
+- 특정 공급업체에 치우치지 않는 재단이 관리하는 데스크톱 앱과 CLI를 원한다면 goose가 맞습니다. 여러 코딩 에이전트를 관리하는 웹 콘솔을 원한다면 [OpenHands](https://github.com/OpenHands/OpenHands)를 살펴보세요([OpenHands 리뷰](/ko/power-local-llm/openhands-review)). 둘 다 기본 설치에서는 에이전트를 컨테이너에 격리하지 않으므로, 민감한 파일 접근을 허용하기 전에 샌드박스 옵션을 확인하세요.
+- 권한 모드를 고르고 에이전트가 컴퓨터에서 하는 일을 검토하는 데 익숙한 경우
+- 설정 없이 모든 실행을 컨테이너에 격리하고 싶은 경우 — goose는 기본적으로 격리하지 않으며, [OpenHands](/ko/power-local-llm/openhands-review)의 Docker 격리도 [선택 사항](https://github.com/OpenHands/OpenHands)입니다
+- 아무 설정 선택 없이 시작하고 싶은 경우 — 먼저 제공업체를 고르거나 로컬 모델을 내려받아야 합니다
+- SLA가 있는 지원이 필요한 경우 — goose는 재단이 호스팅하는 오픈소스 프로젝트이며 지원은 GitHub와 커뮤니티를 통해 이루어집니다
+- 에디터에 내장된 코딩 어시스턴트를 원하는 경우 — [Cline](/ko/power-local-llm/cline-review) 같은 확장이 더 맞을 수 있습니다. 다만 [Zed는 goose를 에이전트로 실행](https://goose-docs.ai/docs/guides/zed)할 수 있습니다
+- 코딩 에이전트용 셀프 호스팅 웹 콘솔, Docker 격리는 선택 사항
+- 오해 1: goose에 모델이나 API 키가 함께 제공된다고 생각하는 것
+- goose 다운로드에는 모델도 API 키도 포함되어 있지 않습니다. 사용하려면 먼저 제공업체(Anthropic, OpenAI, Google, Ollama 등)를 연결하거나 goose가 로컬 모델을 내려받게 하세요.
+- 오해 4: goose가 실행 전에 묻는다고 생각하는 것
+- goose의 기본값은 Autonomous 모드로, 승인 없이 파일을 수정·삭제하고 확장을 사용할 수 있습니다. 잃으면 안 되는 파일을 맡기기 전에 [권한 설정](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)에서 Manual Approval 또는 Smart Approval로 바꾸세요.
+- 스타 수는 매일 바뀝니다. 이 페이지는 GitHub 스타 ${st.ko('goose')}개와 Apache 2.0 라이선스를 표시합니다. 최신 값은 [GitHub API](https://api.github.com/repos/aaif-goose/goose)에서 확인하세요.
+- 아닙니다. 이 페이지에서 다루는 것은 Block이 만들고 현재 Linux Foundation의 Agentic AI Foundation이 관리하는 오픈소스 AI 에이전트 goose입니다([github.com/aaif-goose/goose](https://github.com/aaif-goose/goose)). 같은 이름을 쓰는 무관한 프로젝트(예: Go로 작성된 데이터베이스 마이그레이션 도구 pressly/goose)도 있으므로 설치 전에 저장소 소유자를 확인하세요. 별도의 AI 인프라 서비스인 GooseAI([goose.ai](htt
+- 네. [GitHub API](https://api.github.com/repos/aaif-goose/goose) 기준 goose의 [GitHub 저장소](https://github.com/aaif-goose/goose)는 Apache 2.0 라이선스입니다(`license.spdx_id: "Apache-2.0"`).
+- 아니요. Anthropic, OpenAI, Google, OpenRouter, Azure, Amazon Bedrock, Ollama 등 [85곳 이상의 제공업체](https://github.com/aaif-goose/goose#readme)에 연결하거나 goose에서 로컬 모델을 내려받을 수 있습니다([제공업체 문서](https://goose-docs.ai/docs/getting-started/providers)).
+- 둘 다 직접 호스팅할 수 있는 무료 오픈소스 에이전트 플랫폼입니다. goose는 Linux Foundation의 Agentic AI Foundation 산하 데스크톱 앱·CLI·API이고, OpenHands는 여러 코딩 에이전트를 실행할 수 있는 웹 콘솔이자 명령줄 도구입니다. 기본적으로 둘 다 사용자 컴퓨터에서 실행되며, OpenHands는 Docker 격리를 선택할 수 있습니다. 위의 [전체 비교](#goose-vs-openhands)를 참고하세요.
+- goose 1.63.0은 2026년 12월 10일 GitHub에 공개되었습니다. 변경 사항은 [릴리스 노트](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)를 참고하세요. 더 새로운 버전이 있을 수 있습니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- 네. 데스크톱 앱은 [최신 릴리스 페이지](https://github.com/aaif-goose/goose/releases/latest)에서 DEB, RPM, Flatpak 패키지로 제공되며, CLI는 [설치 문서](https://goose-docs.ai/docs/getting-started/installation)의 `download_cli.sh` 스크립트로 설치합니다.
+- 로컬 모델로 goose를 쓰려면 Ollama가 필요한가요?
+- 아니요. goose에는 llama.cpp 기반의 [내장 로컬 추론](https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/)이 있어 데스크톱 앱이 모델을 내려받아 직접 실행합니다. 이미 Ollama를 쓰거나 그 모델 관리 기능을 원하면 Ollama도 사용할 수 있습니다. 로컬 모델은 대체로 대형 클라우드 모델보다 느리고 도구 호출의 안정성이 낮습니다.
+- goose는 명령 실행이나 파일 변경 전에 물어보나요?
+- 기본적으로는 묻지 않습니다. 바꾸지 않으면 Autonomous 모드가 적용됩니다. Manual Approval과 Smart Approval은 확인을 요청하며, 데스크톱 설정 또는 CLI 세션의 `/mode`로 설정합니다([권한 문서](https://goose-docs.ai/docs/guides/managing-tools/goose-permissions)).
+- https://goose-docs.ai/blog/2026/04/07/goose-moves-to-aaif/
+- goose has a new home: the Agentic AI Foundation
+- 저장소와 문서 이전에 관한 2026년 4월 7일 프로젝트 공지.
+- https://goose-docs.ai/docs/guides/managing-tools/goose-permissions
+- https://goose-docs.ai/blog/2026/04/24/use-goose-with-built-in-local-inference/
+- goose에서 로컬 모델을 실행하는 방법에 관한 프로젝트 블로그 글.
+- https://github.com/OpenHands/OpenHands
+- 비교에 사용한 OpenHands 인터페이스와 기본 샌드박스 동작의 1차 자료.
+- [OpenHands 리뷰](/ko/power-local-llm/openhands-review) — 웹 인터페이스를 갖춘 대안 에이전트 플랫폼.

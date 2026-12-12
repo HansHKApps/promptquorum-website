@@ -32,7 +32,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'freemium', // app is free; cloud generation is billed per generation by Muapi; the local sd.cpp engine needs no API key
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // depends on cloud vs local engine and model; README gives per-engine notes only
-  stars: 35241,
+  stars: 38699,
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['image', 'audio'],
@@ -43,7 +43,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux'],
-  installEvidence: 'On 2026-11-18 the GitHub Releases page (v2.0.0, 2026-05-23) listed Open.Generative.AI-2.0.0-arm64.dmg, Open.Generative.AI-2.0.0.dmg, Open.Generative.AI.Setup.2.0.0.exe, Open.Generative.AI-2.0.0.AppImage and open-generative-ai_2.0.0_amd64.deb. The README says the macOS build is not notarized and the Windows installer is not code-signed, so a first-launch warning appears. A hosted web version and a Docker Compose path also exist.',
+  installEvidence: 'On 2026-12-12 the GitHub Releases page (v2.1.0, 2026-12-01) listed Open.Generative.AI-2.1.0-arm64.dmg, Open.Generative.AI-2.1.0.dmg, Open.Generative.AI.Setup.2.1.0.exe, Open.Generative.AI-2.1.0.AppImage and open-generative-ai_2.1.0_amd64.deb. The README says the macOS build is not notarized and the Windows installer is not code-signed, so a first-launch warning appears. A hosted web version and a Docker Compose path also exist.',
   tagline: {
     en: 'Desktop and web studio for generating images, video, lip-sync and audio, with cloud models through the Muapi API and optional local engines in the desktop app.',
     de: 'Desktop- und Web-Studio zum Erzeugen von Bildern, Videos, Lippensynchronisation und Audio, mit Cloud-Modellen über die Muapi-API und optionalen lokalen Engines in der Desktop-App.',
@@ -59,12 +59,12 @@ export const app: ToolRecord = {
   compare: { videoGeneration: true, nodeWorkflow: true },
   reviewSlug: 'open-generative-ai-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '2.0.0',
-    versionSourceUrl: 'https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.0.0',
+    date: '2026-12-12',
+    version: '2.1.0',
+    versionSourceUrl: 'https://github.com/Anil-matcha/Open-Generative-AI/releases/tag/v2.1.0',
   },
   verdict: 'Best for creators who want one open-source studio over many hosted image and video models, with a one-click desktop installer and optional local engines; limited by dependence on the paid Muapi API for most models, an unsigned installer, a hardware floor that depends on the local engine, and no PromptQuorum testing of output quality, speed or content-filter claims.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-16', // last code commit (GitHub API, 2026-11-18); README-only commit 2026-11-18; latest release v2.0.0 published 2026-05-23
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-10', // merged code change (PR #443, GitHub API, 2026-12-12); latest release v2.1.0 published 2026-12-01
   lastUpstreamUpdateSource: 'https://github.com/Anil-matcha/Open-Generative-AI/commits/main',
 }

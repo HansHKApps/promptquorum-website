@@ -14,3 +14,469 @@
 - A versão mais recente do Piper no GitHub é a 1.9.1, publicada em 11 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão.
 - أحدث إصدار من Piper على GitHub هو 1.9.1، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 프로젝트의 [Releases 페이지](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)에 따르면 GitHub의 Piper 최신 릴리스는 2026년 12월 11일에 공개된 1.9.1입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- **Use Piper if you need the faster, lower-resource local text-to-speech engine of the two — it runs in real time on a Raspberry Pi with no GPU. Use Kokoro if voice quality matters more than raw speed — its 82-million-parameter model produces noticeably more natural-sounding audio while still running
+- Pick Piper if your priority is speed and minimal resource use: it is a lightweight, fully local neural TTS engine, originally built inside the Rhasspy voice-assistant project and now maintained by the Open Home Foundation, that runs in real time on CPU-only hardware including a Raspberry Pi. Pick Ko
+- License: Piper is GPL-3.0-or-later (current repo); Kokoro is Apache-2.0 (permissive, no copyleft). Each Piper voice also has its own licence, and some voices exclude commercial use.
+- Piper license: GPL-3.0-or-later (current repo); original archived repo was MIT. Kokoro license: Apache-2.0. Each Piper voice also has its own licence, and some voices exclude commercial use.
+- Kokoro maintenance: the last commit to the [hexgrad/kokoro repository](https://github.com/hexgrad/kokoro) is dated 6 August 2025 and the latest [PyPI package](https://pypi.org/project/kokoro/) is 0.9.4 from 5 April 2025. With no update for more than 3 months, the code may be unmaintained, so check t
+- Neither Piper nor Kokoro clones a voice from a short reference clip. For that capability, see PromptQuorum\'s [XTTS v2 review](/power-local-llm/xtts-v2-review) and note that the XTTS v2 model licence is non-commercial.
+- GPL-3.0-or-later; voice licences vary
+- Piper\'s CLI and Python API are documented in the project\'s docs/CLI.md and docs/API_PYTHON.md on GitHub. Kokoro\'s pipeline API, voice names, and language codes are documented on its [Hugging Face model card](https://huggingface.co/hexgrad/Kokoro-82M) — check the current version before deploying, 
+- **The GPL-3.0 licence covers the Piper software, not every voice.** Each voice in the [piper-voices repository](https://huggingface.co/rhasspy/piper-voices/tree/main) has a MODEL_CARD that names its dataset licence. Examples: `de_DE-thorsten` lists CC0 and `fr_FR-siwis` CC BY 4.0, while `en_US-ryan`
+- The software can be used commercially under GPL-3.0-or-later, which mainly sets conditions when you distribute Piper itself or a modified version of it. The voice is a separate question: some voices, for example `en_US-ryan` or `ko_KR-kss`, list a non-commercial licence in their MODEL_CARD. Read the
+- **Zero-shot style transfer from a reference clip.** Piper and Kokoro do not offer it. PromptQuorum\'s [StyleTTS 2 review](/power-local-llm/styletts-2-review) covers a model with a related architecture to Kokoro that does, with its LibriTTS checkpoint.
+- English narration; zero-shot style transfer from a reference clip
+- The latest release on GitHub is [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), published on 11 December 2026. The 1.9 series renamed the Python package to piper_tts. PromptQuorum has not tested this version.
+- How do I use Kokoro for text-to-speech in Python?
+- Install it with pip install kokoro soundfile on Python 3.10 to 3.12, and install espeak-ng, which Kokoro uses as a fallback for English and for some other languages. Create a KPipeline with a language code, pass it your text and a voice name, and save each returned chunk as 24 kHz audio. The [Kokoro
+- Do Piper and Kokoro support German, French or Korean?
+- Kokoro's [voice list](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) covers American and British English, Japanese, Mandarin Chinese, Spanish, French (one voice), Hindi, Italian and Brazilian Portuguese. It has no German or Korean voice. Piper's [voice catalogue](https://huggingface.
+- What are alternatives to Piper and Kokoro?
+- For voice cloning from a short sample, XTTS v2 (non-commercial model licence). For laughter and other non-speech sounds, Bark. For style transfer from a reference clip in English, StyleTTS 2. For a paid cloud API instead of local AI, ElevenLabs. The alternatives table above links to each.
+- No. Kokoro is a text-to-speech model: it turns text into audio and does not generate answers. To build a voice assistant, you pair it with a local LLM that writes the reply and a speech-to-text model that reads the microphone.
+- Piper and Kokoro are not competing for the exact same job. Piper is the right choice when the constraint is hardware — a Raspberry Pi, an embedded device, a voice assistant that must respond instantly on CPU alone — and its GPL-3.0-or-later license is free to use commercially as long as you are not 
+- [piper-voices on Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): the voice files and the MODEL_CARD licence of each voice.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): voices per language.
+- [kokoro on PyPI](https://pypi.org/project/kokoro/): package version and supported Python versions.
+- **Nutzen Sie Piper, wenn Sie von beiden die schnellere, ressourcenschonendere lokale Text-zu-Sprache-Engine benötigen — sie läuft in Echtzeit auf einem Raspberry Pi ohne GPU. Nutzen Sie Kokoro, wenn Sprachqualität wichtiger ist als reine Geschwindigkeit — ihr Modell mit 82 Millionen Parametern erzeu
+- Wählen Sie Piper, wenn Geschwindigkeit und minimaler Ressourcenverbrauch Priorität haben: Es ist eine leichtgewichtige, vollständig lokale neuronale TTS-Engine, ursprünglich innerhalb des Rhasspy-Sprachassistenten-Projekts entwickelt und heute von der Open Home Foundation gepflegt, die in Echtzeit a
+- Lizenz: Piper ist GPL-3.0-or-later (aktuelles Repository); Kokoro ist Apache-2.0 (freizügig, ohne Copyleft). Jede Piper-Stimme hat zudem eine eigene Lizenz, und einige Stimmen schließen die kommerzielle Nutzung aus.
+- Piper-Lizenz: GPL-3.0-or-later (aktuelles Repository); das ursprüngliche, archivierte Repository war MIT-lizenziert. Kokoro-Lizenz: Apache-2.0. Jede Piper-Stimme hat zudem eine eigene Lizenz, und einige Stimmen schließen die kommerzielle Nutzung aus.
+- Pflegestand von Kokoro: Der letzte Commit im [Repository hexgrad/kokoro](https://github.com/hexgrad/kokoro) ist vom 6. August 2025, das neueste [PyPI-Paket](https://pypi.org/project/kokoro/) ist 0.9.4 vom 5. April 2025. Seit mehr als 3 Monaten gab es kein Update, der Code wird also möglicherweise ni
+- Weder Piper noch Kokoro klont eine Stimme aus einem kurzen Referenzclip. Dafür siehe PromptQuorums [XTTS-v2-Test](/de/power-local-llm/xtts-v2-review) und beachten Sie, dass die Modelllizenz von XTTS v2 nicht-kommerziell ist.
+- GPL-3.0-or-later; Stimmenlizenzen variieren
+- Pipers CLI und Python-API sind in den Projektdokumenten docs/CLI.md und docs/API_PYTHON.md auf GitHub dokumentiert. Kokoros Pipeline-API, Stimmennamen und Sprachcodes sind auf seiner [Hugging-Face-Model-Card](https://huggingface.co/hexgrad/Kokoro-82M) dokumentiert — prüfen Sie vor dem Einsatz die ak
+- **Die GPL-3.0 gilt für die Piper-Software, nicht für jede Stimme.** Jede Stimme im [Repository piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) hat eine MODEL_CARD, die die Lizenz des Datensatzes nennt. Beispiele: `de_DE-thorsten` nennt CC0 und `fr_FR-siwis` CC BY 4.0, während `e
+- Die Software darf unter GPL-3.0-or-later kommerziell genutzt werden; die Lizenz stellt vor allem Bedingungen, wenn Sie Piper selbst oder eine veränderte Version weitergeben. Die Stimme ist eine eigene Frage: Einige Stimmen, zum Beispiel `en_US-ryan` oder `ko_KR-kss`, nennen in ihrer MODEL_CARD eine 
+- **Zero-Shot-Stilübertragung aus einem Referenzclip.** Piper und Kokoro bieten sie nicht. PromptQuorums [StyleTTS-2-Test](/de/power-local-llm/styletts-2-review) behandelt ein Modell mit zu Kokoro verwandter Architektur, das sie mit seinem LibriTTS-Checkpoint bietet.
+- Englische Narration; Zero-Shot-Stilübertragung aus einem Referenzclip
+- Die neueste Version auf GitHub ist [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), veröffentlicht am 11. Dezember 2026. Mit der Reihe 1.9 wurde das Python-Paket in piper_tts umbenannt. PromptQuorum hat diese Version nicht getestet.
+- Wie nutze ich Kokoro für Text-zu-Sprache in Python?
+- Installieren Sie es mit pip install kokoro soundfile unter Python 3.10 bis 3.12 und installieren Sie espeak-ng, das Kokoro als Rückfalloption für Englisch und für einige andere Sprachen nutzt. Erstellen Sie eine KPipeline mit einem Sprachcode, übergeben Sie Text und Stimmennamen und speichern Sie je
+- Unterstützen Piper und Kokoro Deutsch, Französisch oder Koreanisch?
+- Kokoros [Stimmenliste](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) umfasst amerikanisches und britisches Englisch, Japanisch, Mandarin, Spanisch, Französisch (eine Stimme), Hindi, Italienisch und brasilianisches Portugiesisch. Eine deutsche oder koreanische Stimme gibt es nicht. P
+- Welche Alternativen zu Piper und Kokoro gibt es?
+- Für Voice-Cloning aus einem kurzen Sample XTTS v2 (nicht-kommerzielle Modelllizenz). Für Lachen und andere nicht-sprachliche Laute Bark. Für die Stilübertragung aus einem Referenzclip auf Englisch StyleTTS 2. Für eine kostenpflichtige Cloud-API statt lokaler KI ElevenLabs. Die Alternativentabelle ob
+- Nein. Kokoro ist ein Text-zu-Sprache-Modell: Es wandelt Text in Audio um und erzeugt keine Antworten. Für einen Sprachassistenten kombinieren Sie es mit einem lokalen LLM, das die Antwort schreibt, und einem Spracherkennungsmodell für das Mikrofon.
+- Piper und Kokoro konkurrieren nicht um genau dieselbe Aufgabe. Piper ist die richtige Wahl, wenn die Einschränkung die Hardware ist — ein Raspberry Pi, ein eingebettetes Gerät, ein Sprachassistent, der auf reiner CPU sofort reagieren muss —, und seine GPL-3.0-or-later-Lizenz ist kostenlos für die ko
+- [piper-voices auf Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): die Stimmdateien und die Lizenz jeder Stimme in der MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): Stimmen je Sprache.
+- [kokoro auf PyPI](https://pypi.org/project/kokoro/): Paketversion und unterstützte Python-Versionen.
+- **Utilisez Piper si vous avez besoin, des deux, du moteur de synthèse vocale local le plus rapide et le plus léger — il tourne en temps réel sur un Raspberry Pi sans GPU. Utilisez Kokoro si la qualité vocale compte plus que la vitesse brute — son modèle de 82 millions de paramètres produit un audio 
+- Choisissez Piper si votre priorité est la vitesse et une consommation de ressources minimale : c\'est un moteur TTS neuronal léger et entièrement local, développé à l\'origine au sein du projet d\'assistant vocal Rhasspy et désormais maintenu par l\'Open Home Foundation, qui tourne en temps réel sur
+- Licence : Piper est GPL-3.0-or-later (dépôt actuel) ; Kokoro est Apache-2.0 (permissive, sans copyleft). Chaque voix Piper a aussi sa propre licence, et certaines excluent l\'usage commercial.
+- Licence Piper : GPL-3.0-or-later (dépôt actuel) ; le dépôt d\'origine, archivé, était sous licence MIT. Licence Kokoro : Apache-2.0. Chaque voix Piper a aussi sa propre licence, et certaines excluent l\'usage commercial.
+- Maintenance de Kokoro : le dernier commit du [dépôt hexgrad/kokoro](https://github.com/hexgrad/kokoro) date du 6 août 2025 et le dernier [paquet PyPI](https://pypi.org/project/kokoro/) est la version 0.9.4 du 5 avril 2025. Sans mise à jour depuis plus de 3 mois, le code n\'est peut-être plus mainten
+- Ni Piper ni Kokoro ne clone une voix à partir d\'un court extrait. Pour cela, consultez le [test XTTS v2](/fr/power-local-llm/xtts-v2-review) de PromptQuorum et notez que la licence du modèle XTTS v2 est non commerciale.
+- GPL-3.0-or-later; licences des voix variables
+- La CLI et l\'API Python de Piper sont documentées dans docs/CLI.md et docs/API_PYTHON.md du dépôt GitHub du projet. L\'API pipeline de Kokoro, les noms de voix et les codes de langue sont documentés sur sa [fiche modèle Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — vérifiez la version a
+- **La licence GPL-3.0 couvre le logiciel Piper, pas toutes les voix.** Chaque voix du [dépôt piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) a une MODEL_CARD qui indique la licence de son jeu de données. Exemples : `de_DE-thorsten` indique CC0 et `fr_FR-siwis` CC BY 4.0, tandis q
+- Le logiciel peut être utilisé commercialement sous GPL-3.0-or-later, qui pose surtout des conditions quand vous distribuez Piper lui-même ou une version modifiée. La voix est une question distincte : certaines, par exemple `en_US-ryan` ou `ko_KR-kss`, indiquent une licence non commerciale dans leur 
+- **Le transfert de style zero-shot à partir d\'un extrait de référence.** Piper et Kokoro ne le proposent pas. Le [test StyleTTS 2](/fr/power-local-llm/styletts-2-review) de PromptQuorum présente un modèle d\'architecture proche de Kokoro qui le permet avec son checkpoint LibriTTS.
+- Narration en anglais ; transfert de style zero-shot depuis un extrait
+- La dernière version sur GitHub est [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publiée le 11 décembre 2026. La série 1.9 a renommé le paquet Python en piper_tts. PromptQuorum n'a pas testé cette version.
+- Comment utiliser Kokoro pour la synthèse vocale en Python ?
+- Installez-le avec pip install kokoro soundfile sous Python 3.10 à 3.12, ainsi qu'espeak-ng, que Kokoro utilise en solution de repli pour l'anglais et pour d'autres langues. Créez un KPipeline avec un code de langue, donnez-lui votre texte et un nom de voix, puis enregistrez chaque segment renvoyé en
+- Piper et Kokoro prennent-ils en charge le français, l'allemand ou le coréen ?
+- La [liste des voix de Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) couvre l'anglais américain et britannique, le japonais, le mandarin, l'espagnol, le français (une seule voix), l'hindi, l'italien et le portugais du Brésil. Elle ne contient ni allemand ni coréen. Le [catalo
+- Quelles sont les alternatives à Piper et Kokoro ?
+- Pour cloner une voix à partir d'un court extrait, XTTS v2 (licence de modèle non commerciale). Pour les rires et autres sons non verbaux, Bark. Pour le transfert de style depuis un extrait en anglais, StyleTTS 2. Pour une API cloud payante au lieu de l'IA locale, ElevenLabs. Le tableau des alternati
+- Non. Kokoro est un modèle de synthèse vocale : il transforme un texte en audio et ne rédige pas de réponses. Pour un assistant vocal, associez-le à un LLM local qui écrit la réponse et à un modèle de reconnaissance vocale pour le micro.
+- Piper et Kokoro ne se disputent pas exactement la même tâche. Piper est le bon choix quand la contrainte est matérielle — un Raspberry Pi, un appareil embarqué, un assistant vocal qui doit répondre instantanément sur CPU seul — et sa licence GPL-3.0-or-later est gratuite pour un usage commercial tan
+- [piper-voices sur Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main) : les fichiers de voix et la licence MODEL_CARD de chacune.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) : les voix par langue.
+- [kokoro sur PyPI](https://pypi.org/project/kokoro/) : version du paquet et versions de Python prises en charge.
+- **Usa Piper si necesitas, de los dos, el motor de texto a voz local más rápido y con menor uso de recursos — funciona en tiempo real en una Raspberry Pi sin GPU. Usa Kokoro si la calidad de voz importa más que la velocidad pura — su modelo de 82 millones de parámetros produce audio notablemente más 
+- Elige Piper si tu prioridad es la velocidad y un uso mínimo de recursos: es un motor TTS neuronal ligero y totalmente local, creado originalmente dentro del proyecto de asistente de voz Rhasspy y mantenido hoy por la Open Home Foundation, que funciona en tiempo real en hardware de solo CPU, incluida
+- Licencia: Piper es GPL-3.0-or-later (repositorio actual); Kokoro es Apache-2.0 (permisiva, sin copyleft). Cada voz de Piper tiene además su propia licencia, y algunas excluyen el uso comercial.
+- Licencia de Piper: GPL-3.0-or-later (repositorio actual); el repositorio original archivado era MIT. Licencia de Kokoro: Apache-2.0. Cada voz de Piper tiene además su propia licencia, y algunas excluyen el uso comercial.
+- Mantenimiento de Kokoro: el último commit del [repositorio hexgrad/kokoro](https://github.com/hexgrad/kokoro) es del 6 de agosto de 2025 y el último [paquete en PyPI](https://pypi.org/project/kokoro/) es la versión 0.9.4, del 5 de abril de 2025. Sin actualizaciones desde hace más de 3 meses, puede q
+- Ni Piper ni Kokoro clonan una voz a partir de un fragmento corto. Para eso, consulta la [reseña de XTTS v2](/es/power-local-llm/xtts-v2-review) de PromptQuorum y ten en cuenta que la licencia del modelo XTTS v2 es no comercial.
+- GPL-3.0-or-later; licencias de voz variables
+- La CLI y la API de Python de Piper están documentadas en docs/CLI.md y docs/API_PYTHON.md del proyecto en GitHub. La API del pipeline de Kokoro, los nombres de voces y los códigos de idioma están documentados en su [ficha de modelo en Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — compru
+- **La licencia GPL-3.0 cubre el software Piper, no todas las voces.** Cada voz del [repositorio piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) tiene una MODEL_CARD que indica la licencia de sus datos. Ejemplos: `de_DE-thorsten` indica CC0 y `fr_FR-siwis` CC BY 4.0, mientras que 
+- El software puede usarse comercialmente bajo GPL-3.0-or-later, que impone condiciones sobre todo cuando distribuyes el propio Piper o una versión modificada. La voz es otra cuestión: algunas, por ejemplo `en_US-ryan` o `ko_KR-kss`, indican una licencia no comercial en su MODEL_CARD. Lee la ficha de 
+- **Transferencia de estilo zero-shot desde un fragmento de referencia.** Piper y Kokoro no la ofrecen. La [reseña de StyleTTS 2](/es/power-local-llm/styletts-2-review) de PromptQuorum trata un modelo de arquitectura afín a Kokoro que sí la ofrece con su checkpoint LibriTTS.
+- Narración en inglés; transferencia de estilo zero-shot desde un fragmento
+- La última versión en GitHub es [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publicada el 11 de diciembre de 2026. La serie 1.9 renombró el paquete de Python a piper_tts. PromptQuorum no ha probado esta versión.
+- ¿Cómo se usa Kokoro para texto a voz en Python?
+- Instálalo con pip install kokoro soundfile en Python 3.10 a 3.12 e instala espeak-ng, que Kokoro usa como respaldo para el inglés y para otros idiomas. Crea un KPipeline con un código de idioma, pásale el texto y el nombre de una voz y guarda cada fragmento devuelto como audio a 24 kHz. El [README d
+- ¿Piper y Kokoro admiten español, alemán o coreano?
+- La [lista de voces de Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) incluye inglés estadounidense y británico, japonés, chino mandarín, español, francés (una voz), hindi, italiano y portugués de Brasil. No tiene voces en alemán ni coreano. El [catálogo de Piper](https://hugg
+- ¿Qué alternativas hay a Piper y Kokoro?
+- Para clonar una voz desde una muestra corta, XTTS v2 (licencia de modelo no comercial). Para risas y otros sonidos no hablados, Bark. Para transferir el estilo de un fragmento en inglés, StyleTTS 2. Para una API en la nube de pago en lugar de IA local, ElevenLabs. La tabla de alternativas de arriba 
+- No. Kokoro es un modelo de texto a voz: convierte texto en audio y no genera respuestas. Para un asistente de voz, combínalo con un LLM local que redacte la respuesta y un modelo de voz a texto para el micrófono.
+- Piper y Kokoro no compiten exactamente por la misma tarea. Piper es la elección correcta cuando la restricción es el hardware — una Raspberry Pi, un dispositivo embebido, un asistente de voz que debe responder al instante solo con CPU — y su licencia GPL-3.0-or-later es gratuita para uso comercial s
+- [piper-voices en Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): los archivos de voz y la licencia de cada una en su MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): voces por idioma.
+- [kokoro en PyPI](https://pypi.org/project/kokoro/): versión del paquete y versiones de Python admitidas.
+- **両者のうち最速かつ最も省リソースなローカルテキスト読み上げエンジンが必要ならPiperを使ってください——GPUなしのRaspberry Piでリアルタイムに動作します。速度よりも音声品質が重要ならKokoroを使ってください——8,200万パラメータのモデルがCPUでも動作しながら目立って自然な音声を生成します。** Piperは GPL-3.0-or-laterライセンス(元のアーカイブ済みリポジトリはMIT)。Kokoroは Apache-2.0ライセンスです。どちらのエンジンもサンプルクリップからのボイスクローニングは行いません——両者とも固定の事前学習済み音声セットを提供します。
+- 速度と最小限のリソース使用を優先するならPiperを選んでください。これは軽量で完全にローカルなニューラルTTSエンジンで、もともとRhasspy音声アシスタントプロジェクト内で開発され、現在はOpen Home Foundationが保守しており、Raspberry Piを含むCPUのみのハードウェアでリアルタイムに動作します。音声品質を優先するならKokoroを選んでください。これは開発者hexgradによる8,200万パラメータのオープンウェイトモデルで、コミュニティの聴取比較では Piperよりも自然に聞こえるとの評価が広く報告されている一方、控えめなCPUやGPUでも動作するほど小型
+- ライセンス:Piperは GPL-3.0-or-later(現行リポジトリ)。Kokoroは Apache-2.0(寛容、コピーレフトなし)。なお、Piperの音声にはそれぞれ独自のライセンスがあり、商用利用を認めないものもあります。
+- Piperライセンス:GPL-3.0-or-later(現行リポジトリ)。元のアーカイブ済みリポジトリはMIT。Kokoroライセンス:Apache-2.0。なお、Piperの音声にはそれぞれ独自のライセンスがあり、商用利用を認めないものもあります。
+- Kokoroのメンテナンス状況：[hexgrad/kokoroリポジトリ](https://github.com/hexgrad/kokoro)の最終コミットは2025年8月6日、[PyPIの最新パッケージ](https://pypi.org/project/kokoro/)は2025年4月5日公開の0.9.4です。3か月以上更新がないため、コードは保守されていない可能性があります。利用前に、お使いの環境でインストールと実行ができるかを確認してください。Piperの最新版1.9.1は2026年12月11日公開です。
+- PiperもKokoroも、短い参照音声から声をクローンすることはできません。その機能が必要な場合はPromptQuorumの[XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review)をご覧ください。XTTS v2のモデルライセンスは非商用です。
+- GPL-3.0-or-later; 音声ごとに別ライセンス
+- PiperのCLIとPython APIは、GitHub上のプロジェクトのdocs/CLI.mdおよびdocs/API_PYTHON.mdに文書化されています。Kokoroのパイプライン API、音声名、言語コードは[Hugging Faceのモデルカード](https://huggingface.co/hexgrad/Kokoro-82M)に文書化されています——APIはKokoroのリリース間で変更されているため、デプロイ前に最新バージョンを確認してください。Piper 1.9.0以降、Pythonパッケージ名は`piper_tts`です。`import piper`と`python3 -
+- **GPL-3.0はPiperのソフトウェアに適用されるもので、すべての音声に適用されるわけではありません。** [piper-voicesリポジトリ](https://huggingface.co/rhasspy/piper-voices/tree/main)の各音声には、データセットのライセンスを記したMODEL_CARDがあります。例として、`de_DE-thorsten`はCC0、`fr_FR-siwis`はCC BY 4.0ですが、`en_US-ryan`、`ko_KR-kss`、`ja_JP-hi_fi_captain`はCC BY-NC-SA 4.0（非商用）で、`en_GB-a
+- ソフトウェアはGPL-3.0-or-laterの下で商用利用できます。このライセンスが条件を課すのは、主にPiper本体や改変版を配布する場合です。音声は別の問題で、`en_US-ryan`や`ko_KR-kss`のようにMODEL_CARDで非商用ライセンスを示すものがあります。使う予定の音声のカードを確認してください。これは法的助言ではありません。
+- **参照音声からのゼロショットのスタイル転写。** PiperとKokoroにはこの機能がありません。PromptQuorumの[StyleTTS 2レビュー](/ja/power-local-llm/styletts-2-review)では、Kokoroと関連するアーキテクチャを持ち、LibriTTSチェックポイントでこれに対応するモデルを紹介しています。
+- 英語ナレーション、参照音声からのゼロショットスタイル転写
+- GitHub上の最新リリースは2026年12月11日公開の[Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)です。1.9系でPythonパッケージ名がpiper_ttsに変わりました。PromptQuorumはこのバージョンをテストしていません。
+- PythonでKokoroを使って音声合成するには？
+- Python 3.10〜3.12でpip install kokoro soundfileを実行し、英語の予備処理や一部の言語で使われるespeak-ngもインストールします。言語コードを指定してKPipelineを作成し、テキストと音声名を渡して、返される各区間を24 kHzの音声として保存します。[KokoroのREADME](https://github.com/hexgrad/kokoro)には、速度の設定、長文の分割パターン、追加パッケージのmisaki[ja]とmisaki[zh]、Apple SiliconのGPU向けのフォールバック変数も載っています。
+- PiperとKokoroは日本語に対応していますか？
+- Kokoroの[音声一覧](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)には日本語の音声が5つあります（利用には misaki[ja] が必要です）。Piperの[音声カタログ](https://huggingface.co/rhasspy/piper-voices/tree/main)の日本語音声ja_JP-hi_fi_captainはPiper 1.7.0以降が必要で、MODEL_CARDのライセンスはCC BY-NC-SA 4.0（非商用）です。ドイツ語と韓国語はPiperにはありますが、Kokoroにはあり
+- PiperやKokoroの代わりになるものはありますか？
+- 短いサンプルからの声のクローンならXTTS v2（モデルライセンスは非商用）、笑い声などの非言語音ならBark、英語の参照音声からのスタイル転写ならStyleTTS 2、ローカルAIではなく有料のクラウドAPIならElevenLabsです。上の代替ツール表から各ページに移動できます。
+- いいえ。Kokoroはテキストを音声に変える音声合成モデルで、回答は生成しません。音声アシスタントを作るには、返答を書くローカルLLMと、マイク入力を文字にする音声認識モデルを組み合わせます。
+- PiperとKokoroは、まったく同じ用途を争っているわけではありません。Piperは、制約がハードウェアである場合——Raspberry Pi、組み込みデバイス、CPUのみで即座に応答する必要がある音声アシスタント——に正しい選択であり、そのGPL-3.0-or-laterライセンスは、改変したPiperのソースコードを再配布しない限り、商用利用も無料です。Kokoroは、制約が音声品質である場合に正しい選択です。8,200万パラメータでも依然として小型でCPUに優しいですが、コミュニティの聴取比較では一貫してPiperより自然に聞こえると評されており、そのApache-2.0ライセンスに
+- [Hugging Faceのpiper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main)：音声ファイルと各音声のMODEL_CARDのライセンス。
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)：言語ごとの音声。
+- [PyPIのkokoro](https://pypi.org/project/kokoro/)：パッケージのバージョンと対応Pythonバージョン。
+- **如果需要两者中速度更快、资源占用更低的本地文本转语音引擎,用 Piper——它可以在没有 GPU 的树莓派上实时运行。如果音质比纯速度更重要,用 Kokoro——其 8200 万参数模型在 CPU 上运行的同时能生成明显更自然的音频。** Piper 采用 GPL-3.0-or-later 许可证(其原始的已归档仓库为 MIT 许可);Kokoro 采用 Apache-2.0 许可证。两款引擎都不能从样本片段克隆声音——都提供固定的预训练声音集合。如需声音克隆,请改为参考 PromptQuorum 的 [XTTS v2 评测](/zh/power-local-llm/xtts-v2-rev
+- 如果你的优先级是速度和最小资源占用,选 Piper:它是一款轻量、完全本地的神经网络 TTS 引擎,最初在 Rhasspy 语音助手项目中开发,现由 Open Home Foundation 维护,可在纯 CPU 硬件(包括树莓派)上实时运行。如果你的优先级是音质,选 Kokoro:这是开发者 hexgrad 发布的一款 8200 万参数开放权重模型,在社区听感对比中被广泛认为比 Piper 更自然,同时体量仍小到可以在一般的 CPU 或 GPU 上运行。两者都提供固定的预训练声音集合——都不支持从简短音频样本进行实时零样本声音克隆。Piper 采用 GPL-3.0-or-later 许可证(
+- 许可证:Piper 为 GPL-3.0-or-later(现行仓库);Kokoro 为 Apache-2.0(宽松,无 copyleft)。另外,每个 Piper 语音都有自己的许可证,部分语音不允许商业使用。
+- Piper 许可证:GPL-3.0-or-later(现行仓库);原始的已归档仓库为 MIT 许可。Kokoro 许可证:Apache-2.0。另外,每个 Piper 语音都有自己的许可证,部分语音不允许商业使用。
+- Kokoro 的维护情况:[hexgrad/kokoro 仓库](https://github.com/hexgrad/kokoro)最后一次提交是 2025 年 8 月 6 日,最新的 [PyPI 软件包](https://pypi.org/project/kokoro/)是 2025 年 4 月 5 日发布的 0.9.4。超过 3 个月没有更新,代码可能已无人维护,依赖它之前请先确认它能在您的系统上安装和运行。Piper 的最新版本 1.9.1 发布于 2026 年 12 月 11 日。
+- Piper 和 Kokoro 都不能根据一小段参考音频克隆声音。如需该功能,请参阅 PromptQuorum 的 [XTTS v2 评测](/zh/power-local-llm/xtts-v2-review),并注意 XTTS v2 的模型许可证为非商业用途。
+- GPL-3.0-or-later; 各语音许可证不同
+- Piper 的 CLI 和 Python API 记录在其 GitHub 项目的 docs/CLI.md 和 docs/API_PYTHON.md 中。Kokoro 的管线 API、声音名称和语言代码记录在其 [Hugging Face 模型卡](https://huggingface.co/hexgrad/Kokoro-82M) 中——由于该 API 在 Kokoro 各版本间发生过变化,部署前请核实当前版本。从 Piper 1.9.0 起,Python 包名为 `piper_tts`;`import piper` 和 `python3 -m piper` 仍可使用,但已弃用,将在 2.0 
+- **GPL-3.0 许可证针对的是 Piper 软件,并不涵盖所有语音。** [piper-voices 仓库](https://huggingface.co/rhasspy/piper-voices/tree/main)中的每个语音都有一份 MODEL_CARD,写明其数据集许可证。例如,`de_DE-thorsten` 标注 CC0,`fr_FR-siwis` 标注 CC BY 4.0,而 `en_US-ryan`、`ko_KR-kss` 和 `ja_JP-hi_fi_captain` 标注 CC BY-NC-SA 4.0(非商业),`en_GB-alan` 则注明未获商业使用许可。上述命
+- 该软件可在 GPL-3.0-or-later 下用于商业用途,该许可证主要在您分发 Piper 本身或其修改版时设定条件。语音是另一个问题:有些语音(如 `en_US-ryan` 或 `ko_KR-kss`)在 MODEL_CARD 中标注为非商业许可证。请阅读您打算使用的语音的说明卡。本文不构成法律意见。
+- **根据参考音频进行零样本风格迁移。** Piper 和 Kokoro 不提供该功能。PromptQuorum 的 [StyleTTS 2 评测](/zh/power-local-llm/styletts-2-review)介绍了一款架构与 Kokoro 相关、可通过 LibriTTS 检查点实现该功能的模型。
+- GitHub 上的最新版本是 2026 年 12 月 11 日发布的 [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)。1.9 系列将 Python 包更名为 piper_tts。PromptQuorum 未测试此版本。
+- 如何在 Python 中用 Kokoro 做文本转语音？
+- 在 Python 3.10 至 3.12 中执行 pip install kokoro soundfile,并安装 espeak-ng(Kokoro 在英语的兜底处理和部分其他语言中会用到)。用语言代码创建 KPipeline,传入文本和语音名称,再把返回的每一段保存为 24 kHz 音频。[Kokoro README](https://github.com/hexgrad/kokoro)还介绍了语速设置、长文本的分割模式、附加包 misaki[ja] 和 misaki[zh],以及用于 Apple Silicon GPU 的回退变量。
+- Piper 和 Kokoro 支持中文、德语或韩语吗？
+- Kokoro 的[语音列表](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)包含美式和英式英语、日语、普通话(需安装 misaki[zh])、西班牙语、法语(1 个语音)、印地语、意大利语和巴西葡萄牙语,没有德语和韩语。Piper 的[语音目录](https://huggingface.co/rhasspy/piper-voices/tree/main)包含普通话、德语和韩语。各语音许可证不同,商用前请查看 MODEL_CARD。
+- 需要用短样本克隆声音可选 XTTS v2(模型许可证为非商业);需要笑声等非语言声音可选 Bark;需要用英语参考音频做风格迁移可选 StyleTTS 2;如果想用付费云端 API 而不是本地 AI,可选 ElevenLabs。上方的替代方案表附有链接。
+- 不是。Kokoro 是文本转语音模型,只把文字变成音频,不生成回答。要搭建语音助手,需要搭配负责撰写回复的本地 LLM 和负责识别麦克风输入的语音转文字模型。
+- Piper 和 Kokoro 争夺的并不是完全相同的用途。当约束条件是硬件时——树莓派、嵌入式设备,或必须仅凭 CPU 就能即时响应的语音助手——Piper 是正确选择,而且只要你不再分发修改过的 Piper 源代码,其 GPL-3.0-or-later 许可证在商业使用上也是免费的。当约束条件是音质时,Kokoro 是正确选择:以 8200 万参数而言它依然体量小、对 CPU 友好,但社区听感对比一致认为它比 Piper 更自然,而且其 Apache-2.0 许可证完全没有 copyleft 限制。两款工具都不能从样本片段克隆声音——如果这才是你的真实需求,那么这篇对比文章给不了答案;请改为
+- [Hugging Face 上的 piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main):语音文件及每个语音 MODEL_CARD 中的许可证。
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md):按语言列出的语音。
+- [PyPI 上的 kokoro](https://pypi.org/project/kokoro/):软件包版本和支持的 Python 版本。
+- **Use o Piper se precisar, das duas opções, do mecanismo de texto para voz local mais rápido e mais leve em recursos — ele roda em tempo real em um Raspberry Pi sem GPU. Use o Kokoro se a qualidade de voz importar mais do que a velocidade pura — seu modelo de 82 milhões de parâmetros produz áudio pe
+- Escolha o Piper se sua prioridade é velocidade e uso mínimo de recursos: é um mecanismo TTS neural leve e totalmente local, criado originalmente dentro do projeto de assistente de voz Rhasspy e hoje mantido pela Open Home Foundation, que roda em tempo real em hardware somente CPU, incluindo um Raspb
+- Licença: o Piper é GPL-3.0-or-later (repositório atual); o Kokoro é Apache-2.0 (permissiva, sem copyleft). Cada voz do Piper também tem sua própria licença, e algumas excluem o uso comercial.
+- Licença do Piper: GPL-3.0-or-later (repositório atual); o repositório original arquivado era MIT. Licença do Kokoro: Apache-2.0. Cada voz do Piper também tem sua própria licença, e algumas excluem o uso comercial.
+- Manutenção do Kokoro: o último commit do [repositório hexgrad/kokoro](https://github.com/hexgrad/kokoro) é de 6 de agosto de 2025 e o último [pacote no PyPI](https://pypi.org/project/kokoro/) é a versão 0.9.4, de 5 de abril de 2025. Sem atualização há mais de 3 meses, o código pode não estar mais se
+- Nem o Piper nem o Kokoro clonam uma voz a partir de um trecho curto. Para isso, veja a [análise do XTTS v2](/pt/power-local-llm/xtts-v2-review) da PromptQuorum e observe que a licença do modelo XTTS v2 é não comercial.
+- GPL-3.0-or-later; licenças de voz variam
+- A CLI e a API Python do Piper estão documentadas em docs/CLI.md e docs/API_PYTHON.md no repositório do projeto no GitHub. A API do pipeline do Kokoro, os nomes das vozes e os códigos de idioma estão documentados em seu [model card no Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — verifiq
+- **A licença GPL-3.0 cobre o software Piper, não todas as vozes.** Cada voz do [repositório piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) tem um MODEL_CARD que informa a licença do conjunto de dados. Exemplos: `de_DE-thorsten` indica CC0 e `fr_FR-siwis` CC BY 4.0, enquanto `en_
+- O software pode ser usado comercialmente sob a GPL-3.0-or-later, que impõe condições principalmente quando você distribui o próprio Piper ou uma versão modificada. A voz é outra questão: algumas, por exemplo `en_US-ryan` ou `ko_KR-kss`, indicam licença não comercial no MODEL_CARD. Leia a ficha da vo
+- **Transferência de estilo zero-shot a partir de um trecho de referência.** O Piper e o Kokoro não oferecem isso. A [análise do StyleTTS 2](/pt/power-local-llm/styletts-2-review) da PromptQuorum trata de um modelo de arquitetura relacionada ao Kokoro que oferece esse recurso com o checkpoint LibriTTS
+- Narração em inglês; transferência de estilo zero-shot de um trecho
+- A versão mais recente no GitHub é o [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publicado em 11 de dezembro de 2026. A série 1.9 renomeou o pacote Python para piper_tts. A PromptQuorum não testou esta versão.
+- Como usar o Kokoro para texto para voz em Python?
+- Instale com pip install kokoro soundfile em Python 3.10 a 3.12 e instale o espeak-ng, que o Kokoro usa como alternativa para o inglês e para outros idiomas. Crie um KPipeline com um código de idioma, passe o texto e o nome de uma voz e salve cada trecho retornado como áudio de 24 kHz. O [README do K
+- O Piper e o Kokoro têm vozes em português, alemão ou coreano?
+- A [lista de vozes do Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) inclui inglês americano e britânico, japonês, mandarim, espanhol, francês (uma voz), hindi, italiano e português do Brasil. Não há voz em alemão nem em coreano. O [catálogo do Piper](https://huggingface.co/rh
+- Quais são as alternativas ao Piper e ao Kokoro?
+- Para clonar uma voz a partir de uma amostra curta, XTTS v2 (licença de modelo não comercial). Para risadas e outros sons não falados, Bark. Para transferir o estilo de um trecho em inglês, StyleTTS 2. Para uma API paga na nuvem em vez de IA local, ElevenLabs. A tabela de alternativas acima tem os li
+- Não. O Kokoro é um modelo de texto para voz: transforma texto em áudio e não gera respostas. Para um assistente de voz, combine-o com um LLM local que escreve a resposta e um modelo de voz para texto para o microfone.
+- Piper e Kokoro não competem exatamente pela mesma tarefa. O Piper é a escolha certa quando a restrição é o hardware — um Raspberry Pi, um dispositivo embarcado, um assistente de voz que precisa responder instantaneamente apenas com CPU — e sua licença GPL-3.0-or-later é gratuita para uso comercial d
+- [piper-voices no Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): os arquivos de voz e a licença de cada uma no MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): vozes por idioma.
+- [kokoro no PyPI](https://pypi.org/project/kokoro/): versão do pacote e versões de Python compatíveis.
+- **استخدم Piper إذا كنت بحاجة إلى المحرك الأسرع والأقل استهلاكًا للموارد من بين الاثنين لتحويل النص إلى كلام محليًا — فهو يعمل في الوقت الفعلي على جهاز Raspberry Pi دون GPU. استخدم Kokoro إذا كانت جودة الصوت أهم من السرعة الخام — إذ ينتج نموذجه البالغ 82 مليون معلمة صوتًا أكثر طبيعية بشكل ملحوظ، مع ا
+- اختر Piper إذا كانت أولويتك السرعة والحد الأدنى من استهلاك الموارد: إنه محرك TTS عصبي خفيف الوزن ويعمل محليًا بالكامل، طُوِّر في الأصل ضمن مشروع المساعد الصوتي Rhasspy وتتولى صيانته حاليًا مؤسسة Open Home Foundation، ويعمل في الوقت الفعلي على أجهزة تعتمد على المعالج (CPU) فقط، بما في ذلك Raspberry P
+- الترخيص: Piper مرخّص بموجب GPL-3.0-or-later (المستودع الحالي)؛ وKokoro مرخّص بموجب Apache-2.0 (متساهل، دون copyleft). ولكل صوت في Piper ترخيصه الخاص أيضًا، وبعض الأصوات تستبعد الاستخدام التجاري.
+- ترخيص Piper: GPL-3.0-or-later (المستودع الحالي)؛ كان المستودع الأصلي المؤرشَف مرخّصًا بموجب MIT. ترخيص Kokoro: Apache-2.0. ولكل صوت في Piper ترخيصه الخاص أيضًا، وبعض الأصوات تستبعد الاستخدام التجاري.
+- حالة صيانة Kokoro: آخر commit في [مستودع hexgrad/kokoro](https://github.com/hexgrad/kokoro) بتاريخ 6 أغسطس 2025، وأحدث [حزمة على PyPI](https://pypi.org/project/kokoro/) هي 0.9.4 بتاريخ 5 أبريل 2025. لم يصدر أي تحديث منذ أكثر من 3 أشهر، لذا قد تكون الشيفرة بلا صيانة؛ تأكد من أنها تُثبَّت وتعمل على نظ
+- لا يستطيع Piper ولا Kokoro استنساخ صوت من مقطع مرجعي قصير. لهذه القدرة راجع [مراجعة XTTS v2](/ar/power-local-llm/xtts-v2-review) من PromptQuorum، مع ملاحظة أن ترخيص نموذج XTTS v2 غير تجاري.
+- GPL-3.0-or-later; تراخيص الأصوات تختلف
+- واجهة سطر الأوامر وواجهة برمجة Python الخاصتان بـ Piper موثَّقتان في docs/CLI.md وdocs/API_PYTHON.md ضمن مستودع المشروع على GitHub. واجهة برمجة مسار Kokoro وأسماء الأصوات ورموز اللغات موثَّقة على [بطاقة النموذج الخاصة به على Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — تحقق من الإصدار 
+- **ترخيص GPL-3.0 يخص برنامج Piper، لا كل صوت.** لكل صوت في [مستودع piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) ملف MODEL_CARD يذكر ترخيص مجموعة بياناته. أمثلة: `de_DE-thorsten` يذكر CC0 و`fr_FR-siwis` يذكر CC BY 4.0، بينما تذكر `en_US-ryan` و`ko_KR-kss` و`ja_JP-hi_fi_captain`
+- يمكن استخدام البرنامج تجاريًا بموجب GPL-3.0-or-later، الذي يضع شروطًا أساسًا عند توزيعك Piper نفسه أو نسخة معدّلة منه. أما الصوت فمسألة مستقلة: بعض الأصوات، مثل `en_US-ryan` أو `ko_KR-kss`، تذكر ترخيصًا غير تجاري في MODEL_CARD. اقرأ بطاقة الصوت الذي تنوي استخدامه. هذا ليس استشارة قانونية.
+- **نقل الأسلوب من مقطع مرجعي دون تدريب (zero-shot).** لا يوفّره Piper ولا Kokoro. تتناول [مراجعة StyleTTS 2](/ar/power-local-llm/styletts-2-review) من PromptQuorum نموذجًا ذا بنية قريبة من Kokoro يوفّر ذلك عبر نقطة التحقق LibriTTS.
+- سرد بالإنجليزية؛ نقل الأسلوب من مقطع مرجعي دون تدريب
+- أحدث إصدار على GitHub هو [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)، المنشور في 11 ديسمبر 2026. وقد غيّرت سلسلة 1.9 اسم حزمة Python إلى piper_tts. لم تختبر PromptQuorum هذا الإصدار.
+- كيف أستخدم Kokoro لتحويل النص إلى كلام في Python؟
+- ثبّته بالأمر pip install kokoro soundfile على Python من 3.10 إلى 3.12، وثبّت espeak-ng الذي يستخدمه Kokoro كبديل احتياطي للإنجليزية ولبعض اللغات الأخرى. أنشئ KPipeline برمز لغة، ومرّر إليه النص واسم الصوت، ثم احفظ كل جزء مُعاد بصوت 24 kHz. يعرض [ملف README الخاص بـ Kokoro](https://github.com/hexgrad
+- هل يدعم Piper وKokoro العربية أو الألمانية أو الكورية؟
+- تشمل [قائمة أصوات Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) الإنجليزية الأمريكية والبريطانية واليابانية والماندرين والإسبانية والفرنسية (صوت واحد) والهندية والإيطالية والبرتغالية البرازيلية، ولا تضم العربية أو الألمانية أو الكورية. أما [كتالوج أصوات Piper](https://huggin
+- لاستنساخ صوت من عينة قصيرة: XTTS v2 (ترخيص النموذج غير تجاري). للضحك والأصوات غير الكلامية: Bark. لنقل الأسلوب من مقطع مرجعي بالإنجليزية: StyleTTS 2. لواجهة سحابية مدفوعة بدل الذكاء الاصطناعي المحلي: ElevenLabs. جدول البدائل أعلاه يربط بكل منها.
+- لا. Kokoro نموذج لتحويل النص إلى كلام: يحوّل النص إلى صوت ولا يولّد إجابات. لبناء مساعد صوتي، اقرنه بنموذج LLM محلي يكتب الرد وبنموذج تحويل الكلام إلى نص للميكروفون.
+- لا يتنافس Piper وKokoro تمامًا على نفس المهمة. Piper هو الخيار الصحيح عندما يكون القيد هو الأجهزة — Raspberry Pi، أو جهاز مدمج، أو مساعد صوتي يجب أن يستجيب فورًا على المعالج وحده — وترخيصه GPL-3.0-or-later مجاني للاستخدام التجاري طالما أنك لا تعيد توزيع شيفرة Piper المصدرية المعدَّلة. Kokoro هو الخي
+- [piper-voices على Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): ملفات الأصوات وترخيص كل صوت في MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): الأصوات حسب اللغة.
+- [kokoro على PyPI](https://pypi.org/project/kokoro/): إصدار الحزمة وإصدارات Python المدعومة.
+- **둘 중 더 빠르고 리소스 소모가 더 적은 로컬 텍스트 음성 변환 엔진이 필요하다면 Piper를 사용하십시오——GPU 없는 Raspberry Pi에서 실시간으로 실행됩니다. 순수한 속도보다 음성 품질이 더 중요하다면 Kokoro를 사용하십시오——8,200만 파라미터 모델이 CPU에서 계속 실행되면서도 눈에 띄게 더 자연스러운 오디오를 생성합니다.** Piper는 GPL-3.0-or-later 라이선스입니다(원래 아카이브된 저장소는 MIT였습니다). Kokoro는 Apache-2.0 라이선스입니다. 두 엔진 모두 샘플 클립에서 음성
+- 속도와 최소한의 리소스 사용이 우선순위라면 Piper를 선택하십시오. 이는 원래 Rhasspy 음성 비서 프로젝트 내에서 개발되었으며 현재는 Open Home Foundation이 관리하는 경량의 완전 로컬 신경망 TTS 엔진으로, Raspberry Pi를 포함한 CPU 전용 하드웨어에서 실시간으로 실행됩니다. 음성 품질이 우선순위라면 Kokoro를 선택하십시오. 이는 개발자 hexgrad가 공개한 8,200만 파라미터 오픈 웨이트 모델로, 커뮤니티 청취 비교에서 Piper보다 더 자연스럽게 들린다는 평가가 널리 보고되고 있으며, 
+- 라이선스: Piper는 GPL-3.0-or-later(현재 저장소); Kokoro는 Apache-2.0(관대함, 카피레프트 없음). 또한 Piper의 각 음성에는 별도의 라이선스가 있으며, 일부 음성은 상업적 이용을 허용하지 않습니다.
+- Piper 라이선스: GPL-3.0-or-later(현재 저장소); 원래 아카이브된 저장소는 MIT였음. Kokoro 라이선스: Apache-2.0. 또한 Piper의 각 음성에는 별도의 라이선스가 있으며, 일부 음성은 상업적 이용을 허용하지 않습니다.
+- Kokoro 유지보수 현황: [hexgrad/kokoro 저장소](https://github.com/hexgrad/kokoro)의 마지막 커밋은 2025년 8월 6일이며, 최신 [PyPI 패키지](https://pypi.org/project/kokoro/)는 2025년 4월 5일의 0.9.4입니다. 3개월 넘게 업데이트가 없어 코드가 더 이상 관리되지 않을 수 있으므로, 의존하기 전에 사용 중인 시스템에서 설치와 실행이 되는지 확인하십시오. Piper의 최신 버전 1.9.1은 2026년 12월 11일에 공개되었습니다.
+- Piper와 Kokoro 모두 짧은 참조 음성으로 목소리를 복제하지 못합니다. 이 기능이 필요하면 PromptQuorum의 [XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review)를 참고하십시오. XTTS v2의 모델 라이선스는 비상업용입니다.
+- GPL-3.0-or-later; 음성별 라이선스 상이
+- Piper의 CLI와 Python API는 GitHub 프로젝트의 docs/CLI.md와 docs/API_PYTHON.md에 문서화되어 있습니다. Kokoro의 파이프라인 API, 음성 이름, 언어 코드는 [Hugging Face 모델 카드](https://huggingface.co/hexgrad/Kokoro-82M)에 문서화되어 있습니다——Kokoro 릴리스마다 API가 변경되었으므로 배포 전에 현재 버전을 확인하십시오. Piper 1.9.0부터 Python 패키지 이름은 `piper_tts`입니다. `import piper`와 
+- **GPL-3.0 라이선스는 Piper 소프트웨어에 적용되며, 모든 음성에 적용되는 것은 아닙니다.** [piper-voices 저장소](https://huggingface.co/rhasspy/piper-voices/tree/main)의 각 음성에는 데이터세트 라이선스를 명시한 MODEL_CARD가 있습니다. 예를 들어 `de_DE-thorsten`은 CC0, `fr_FR-siwis`는 CC BY 4.0이지만, `en_US-ryan`, `ko_KR-kss`, `ja_JP-hi_fi_captain`은 CC BY-NC-SA 4.0(비상
+- 소프트웨어는 GPL-3.0-or-later에 따라 상업적으로 사용할 수 있으며, 이 라이선스는 주로 Piper 자체나 수정 버전을 배포할 때 조건을 부과합니다. 음성은 별개의 문제입니다. `en_US-ryan`이나 `ko_KR-kss`처럼 MODEL_CARD에 비상업용 라이선스를 명시한 음성이 있습니다. 사용하려는 음성의 카드를 확인하십시오. 이는 법률 자문이 아닙니다.
+- **참조 음성을 이용한 제로샷 스타일 전이.** Piper와 Kokoro는 이 기능을 제공하지 않습니다. PromptQuorum의 [StyleTTS 2 리뷰](/ko/power-local-llm/styletts-2-review)는 Kokoro와 관련된 아키텍처를 가지며 LibriTTS 체크포인트로 이를 지원하는 모델을 다룹니다.
+- 영어 내레이션, 참조 음성 기반 제로샷 스타일 전이
+- GitHub의 최신 릴리스는 2026년 12월 11일에 공개된 [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)입니다. 1.9 시리즈에서 Python 패키지 이름이 piper_tts로 바뀌었습니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Python에서 Kokoro로 음성 합성을 하려면 어떻게 합니까?
+- Python 3.10~3.12에서 pip install kokoro soundfile로 설치하고, 영어의 예비 처리와 일부 언어에 쓰이는 espeak-ng도 설치합니다. 언어 코드로 KPipeline을 만들고 텍스트와 음성 이름을 전달한 뒤, 반환되는 각 구간을 24 kHz 오디오로 저장합니다. [Kokoro README](https://github.com/hexgrad/kokoro)에는 속도 설정, 긴 텍스트 분할 패턴, 추가 패키지 misaki[ja]와 misaki[zh], Apple Silicon GPU용 대체 변수도 나와 있
+- Piper와 Kokoro는 한국어를 지원합니까?
+- Kokoro의 [음성 목록](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)에는 한국어가 없습니다(독일어도 없음). Piper의 [음성 카탈로그](https://huggingface.co/rhasspy/piper-voices/tree/main)에는 한국어 음성 ko_KR-kss가 있으며 Piper 1.5 이상이 필요합니다. 이 음성의 MODEL_CARD 라이선스는 CC BY-NC-SA 4.0(비상업용)이므로 상업적 이용에는 적합하지 않습니다.
+- Piper와 Kokoro의 대안은 무엇입니까?
+- 짧은 샘플로 목소리를 복제하려면 XTTS v2(모델 라이선스 비상업용), 웃음 같은 비언어 소리는 Bark, 영어 참조 음성의 스타일 전이는 StyleTTS 2, 로컬 AI 대신 유료 클라우드 API를 원하면 ElevenLabs입니다. 위의 대안 표에 링크가 있습니다.
+- 아닙니다. Kokoro는 텍스트를 음성으로 바꾸는 음성 합성 모델이며 답변을 생성하지 않습니다. 음성 비서를 만들려면 답변을 작성하는 로컬 LLM과 마이크 입력을 받아쓰는 음성 인식 모델을 함께 사용합니다.
+- Piper와 Kokoro는 정확히 같은 용도를 두고 경쟁하지 않습니다. 제약이 하드웨어일 때——Raspberry Pi, 임베디드 기기, CPU만으로 즉각 응답해야 하는 음성 비서——Piper가 올바른 선택이며, 수정된 Piper 소스 코드를 재배포하지 않는 한 그 GPL-3.0-or-later 라이선스는 상업적 이용에도 무료입니다. 제약이 오디오 품질일 때는 Kokoro가 올바른 선택입니다. 8,200만 파라미터임에도 여전히 작고 CPU 친화적이지만, 커뮤니티 청취 비교에서는 일관되게 Piper보다 더 자연스럽다고 평가되며, Apa
+- [Hugging Face의 piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main): 음성 파일과 각 음성의 MODEL_CARD 라이선스.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): 언어별 음성.
+- [PyPI의 kokoro](https://pypi.org/project/kokoro/): 패키지 버전과 지원 Python 버전.
+
+## 2026-12-12 (vs origin/main)
+- **Use Piper if you need the faster, lower-resource local text-to-speech engine of the two — it runs in real time on a Raspberry Pi with no GPU. Use Kokoro if voice quality matters more than raw speed — its 82-million-parameter model produces noticeably more natural-sounding audio while still running
+- Pick Piper if your priority is speed and minimal resource use: it is a lightweight, fully local neural TTS engine, originally built inside the Rhasspy voice-assistant project and now maintained by the Open Home Foundation, that runs in real time on CPU-only hardware including a Raspberry Pi. Pick Ko
+- License: Piper is GPL-3.0-or-later (current repo); Kokoro is Apache-2.0 (permissive, no copyleft). Each Piper voice also has its own licence, and some voices exclude commercial use.
+- Piper license: GPL-3.0-or-later (current repo); original archived repo was MIT. Kokoro license: Apache-2.0. Each Piper voice also has its own licence, and some voices exclude commercial use.
+- Kokoro maintenance: the last commit to the [hexgrad/kokoro repository](https://github.com/hexgrad/kokoro) is dated 6 August 2025 and the latest [PyPI package](https://pypi.org/project/kokoro/) is 0.9.4 from 5 April 2025. With no update for more than 3 months, the code may be unmaintained, so check t
+- Neither Piper nor Kokoro clones a voice from a short reference clip. For that capability, see PromptQuorum\'s [XTTS v2 review](/power-local-llm/xtts-v2-review) and note that the XTTS v2 model licence is non-commercial.
+- Piper and Kokoro solve the same basic problem — turning text into spoken audio on local hardware, without sending your text to a cloud API — but they come from different lineages and make different size-versus-quality trade-offs.
+- **Both synthesize speech on your own hardware.** Neither engine needs a cloud API to turn text into audio. The package and the model or voice files are downloaded from the internet at setup, and whatever else your application does with text is separate.
+- GPL-3.0-or-later; voice licences vary
+- Piper\'s CLI and Python API are documented in the project\'s docs/CLI.md and docs/API_PYTHON.md on GitHub. Kokoro\'s pipeline API, voice names, and language codes are documented on its [Hugging Face model card](https://huggingface.co/hexgrad/Kokoro-82M) — check the current version before deploying, 
+- **The GPL-3.0 licence covers the Piper software, not every voice.** Each voice in the [piper-voices repository](https://huggingface.co/rhasspy/piper-voices/tree/main) has a MODEL_CARD that names its dataset licence. Examples: `de_DE-thorsten` lists CC0 and `fr_FR-siwis` CC BY 4.0, while `en_US-ryan`
+- The software can be used commercially under GPL-3.0-or-later, which mainly sets conditions when you distribute Piper itself or a modified version of it. The voice is a separate question: some voices, for example `en_US-ryan` or `ko_KR-kss`, list a non-commercial licence in their MODEL_CARD. Read the
+- **Zero-shot style transfer from a reference clip.** Piper and Kokoro do not offer it. PromptQuorum\'s [StyleTTS 2 review](/power-local-llm/styletts-2-review) covers a model with a related architecture to Kokoro that does, with its LibriTTS checkpoint.
+- English narration; zero-shot style transfer from a reference clip
+- Piper\'s actively maintained repository (OHF-Voice/piper1-gpl) is licensed under GPL-3.0-or-later. The original, now-archived rhasspy/piper repository was MIT-licensed. GPL-3.0 sets conditions when you distribute Piper itself, modified or not, for example making the source code available; running it
+- The latest release on GitHub is [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), published on 11 December 2026. The 1.9 series renamed the Python package to piper_tts. PromptQuorum has not tested this version.
+- How do I use Kokoro for text-to-speech in Python?
+- Install it with pip install kokoro soundfile on Python 3.10 to 3.12, and install espeak-ng, which Kokoro uses as a fallback for English and for some other languages. Create a KPipeline with a language code, pass it your text and a voice name, and save each returned chunk as 24 kHz audio. The [Kokoro
+- Do Piper and Kokoro support German, French or Korean?
+- Kokoro's [voice list](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) covers American and British English, Japanese, Mandarin Chinese, Spanish, French (one voice), Hindi, Italian and Brazilian Portuguese. It has no German or Korean voice. Piper's [voice catalogue](https://huggingface.
+- What are alternatives to Piper and Kokoro?
+- For voice cloning from a short sample, XTTS v2 (non-commercial model licence). For laughter and other non-speech sounds, Bark. For style transfer from a reference clip in English, StyleTTS 2. For a paid cloud API instead of local AI, ElevenLabs. The alternatives table above links to each.
+- No. Kokoro is a text-to-speech model: it turns text into audio and does not generate answers. To build a voice assistant, you pair it with a local LLM that writes the reply and a speech-to-text model that reads the microphone.
+- Piper and Kokoro are not competing for the exact same job. Piper is the right choice when the constraint is hardware — a Raspberry Pi, an embedded device, a voice assistant that must respond instantly on CPU alone — and its GPL-3.0-or-later license permits commercial use, with conditions when you di
+- [piper-voices on Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): the voice files and the MODEL_CARD licence of each voice.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): voices per language.
+- [kokoro on PyPI](https://pypi.org/project/kokoro/): package version and supported Python versions.
+- [StyleTTS 2 Review](/power-local-llm/styletts-2-review) — a related high-quality, TTS model with a comparable underlying architecture to Kokoro.
+- **Nutzen Sie Piper, wenn Sie von beiden die schnellere, ressourcenschonendere lokale Text-zu-Sprache-Engine benötigen — sie läuft in Echtzeit auf einem Raspberry Pi ohne GPU. Nutzen Sie Kokoro, wenn Sprachqualität wichtiger ist als reine Geschwindigkeit — ihr Modell mit 82 Millionen Parametern erzeu
+- Wählen Sie Piper, wenn Geschwindigkeit und minimaler Ressourcenverbrauch Priorität haben: Es ist eine leichtgewichtige, vollständig lokale neuronale TTS-Engine, ursprünglich innerhalb des Rhasspy-Sprachassistenten-Projekts entwickelt und heute von der Open Home Foundation gepflegt, die in Echtzeit a
+- Lizenz: Piper ist GPL-3.0-or-later (aktuelles Repository); Kokoro ist Apache-2.0 (freizügig, ohne Copyleft). Jede Piper-Stimme hat zudem eine eigene Lizenz, und einige Stimmen schließen die kommerzielle Nutzung aus.
+- Piper-Lizenz: GPL-3.0-or-later (aktuelles Repository); das ursprüngliche, archivierte Repository war MIT-lizenziert. Kokoro-Lizenz: Apache-2.0. Jede Piper-Stimme hat zudem eine eigene Lizenz, und einige Stimmen schließen die kommerzielle Nutzung aus.
+- Pflegestand von Kokoro: Der letzte Commit im [Repository hexgrad/kokoro](https://github.com/hexgrad/kokoro) ist vom 6. August 2025, das neueste [PyPI-Paket](https://pypi.org/project/kokoro/) ist 0.9.4 vom 5. April 2025. Seit mehr als 3 Monaten gab es kein Update, der Code wird also möglicherweise ni
+- Weder Piper noch Kokoro klont eine Stimme aus einem kurzen Referenzclip. Dafür siehe PromptQuorums [XTTS-v2-Test](/de/power-local-llm/xtts-v2-review) und beachten Sie, dass die Modelllizenz von XTTS v2 nicht-kommerziell ist.
+- Piper und Kokoro lösen dasselbe grundlegende Problem — Text auf lokaler Hardware in gesprochenes Audio umzuwandeln, ohne Ihren Text an eine Cloud-API zu senden —, stammen aber aus unterschiedlichen Traditionen und treffen unterschiedliche Größe-gegen-Qualität-Kompromisse.
+- **Beide erzeugen die Sprache auf Ihrer eigenen Hardware.** Keine der Engines braucht eine Cloud-API, um Text in Audio umzuwandeln. Paket sowie Modell- oder Stimmdateien werden bei der Einrichtung aus dem Internet geladen, und was Ihre Anwendung sonst mit Text tut, ist davon unabhängig.
+- GPL-3.0-or-later; Stimmenlizenzen variieren
+- Pipers CLI und Python-API sind in den Projektdokumenten docs/CLI.md und docs/API_PYTHON.md auf GitHub dokumentiert. Kokoros Pipeline-API, Stimmennamen und Sprachcodes sind auf seiner [Hugging-Face-Model-Card](https://huggingface.co/hexgrad/Kokoro-82M) dokumentiert — prüfen Sie vor dem Einsatz die ak
+- **Die GPL-3.0 gilt für die Piper-Software, nicht für jede Stimme.** Jede Stimme im [Repository piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) hat eine MODEL_CARD, die die Lizenz des Datensatzes nennt. Beispiele: `de_DE-thorsten` nennt CC0 und `fr_FR-siwis` CC BY 4.0, während `e
+- Die Software darf unter GPL-3.0-or-later kommerziell genutzt werden; die Lizenz stellt vor allem Bedingungen, wenn Sie Piper selbst oder eine veränderte Version weitergeben. Die Stimme ist eine eigene Frage: Einige Stimmen, zum Beispiel `en_US-ryan` oder `ko_KR-kss`, nennen in ihrer MODEL_CARD eine 
+- **Zero-Shot-Stilübertragung aus einem Referenzclip.** Piper und Kokoro bieten sie nicht. PromptQuorums [StyleTTS-2-Test](/de/power-local-llm/styletts-2-review) behandelt ein Modell mit zu Kokoro verwandter Architektur, das sie mit seinem LibriTTS-Checkpoint bietet.
+- Englische Narration; Zero-Shot-Stilübertragung aus einem Referenzclip
+- Pipers aktiv gepflegtes Repository (OHF-Voice/piper1-gpl) ist unter GPL-3.0-or-later lizenziert. Das ursprüngliche, inzwischen archivierte Repository rhasspy/piper war MIT-lizenziert. Die GPL-3.0 stellt Bedingungen, wenn Sie Piper selbst weitergeben, ob verändert oder nicht, etwa die Bereitstellung 
+- Die neueste Version auf GitHub ist [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), veröffentlicht am 11. Dezember 2026. Mit der Reihe 1.9 wurde das Python-Paket in piper_tts umbenannt. PromptQuorum hat diese Version nicht getestet.
+- Wie nutze ich Kokoro für Text-zu-Sprache in Python?
+- Installieren Sie es mit pip install kokoro soundfile unter Python 3.10 bis 3.12 und installieren Sie espeak-ng, das Kokoro als Rückfalloption für Englisch und für einige andere Sprachen nutzt. Erstellen Sie eine KPipeline mit einem Sprachcode, übergeben Sie Text und Stimmennamen und speichern Sie je
+- Unterstützen Piper und Kokoro Deutsch, Französisch oder Koreanisch?
+- Kokoros [Stimmenliste](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) umfasst amerikanisches und britisches Englisch, Japanisch, Mandarin, Spanisch, Französisch (eine Stimme), Hindi, Italienisch und brasilianisches Portugiesisch. Eine deutsche oder koreanische Stimme gibt es nicht. P
+- Welche Alternativen zu Piper und Kokoro gibt es?
+- Für Voice-Cloning aus einem kurzen Sample XTTS v2 (nicht-kommerzielle Modelllizenz). Für Lachen und andere nicht-sprachliche Laute Bark. Für die Stilübertragung aus einem Referenzclip auf Englisch StyleTTS 2. Für eine kostenpflichtige Cloud-API statt lokaler KI ElevenLabs. Die Alternativentabelle ob
+- Nein. Kokoro ist ein Text-zu-Sprache-Modell: Es wandelt Text in Audio um und erzeugt keine Antworten. Für einen Sprachassistenten kombinieren Sie es mit einem lokalen LLM, das die Antwort schreibt, und einem Spracherkennungsmodell für das Mikrofon.
+- Piper und Kokoro konkurrieren nicht um genau dieselbe Aufgabe. Piper ist die richtige Wahl, wenn die Einschränkung die Hardware ist — ein Raspberry Pi, ein eingebettetes Gerät, ein Sprachassistent, der auf reiner CPU sofort reagieren muss —, und seine GPL-3.0-or-later-Lizenz erlaubt die kommerzielle
+- [piper-voices auf Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): die Stimmdateien und die Lizenz jeder Stimme in der MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): Stimmen je Sprache.
+- [kokoro auf PyPI](https://pypi.org/project/kokoro/): Paketversion und unterstützte Python-Versionen.
+- [StyleTTS-2-Test](/de/power-local-llm/styletts-2-review) — ein verwandtes, hochwertiges, TTS-Modell mit einer zu Kokoro vergleichbaren zugrunde liegenden Architektur.
+- **Utilisez Piper si vous avez besoin, des deux, du moteur de synthèse vocale local le plus rapide et le plus léger — il tourne en temps réel sur un Raspberry Pi sans GPU. Utilisez Kokoro si la qualité vocale compte plus que la vitesse brute — son modèle de 82 millions de paramètres produit un audio 
+- Choisissez Piper si votre priorité est la vitesse et une consommation de ressources minimale : c\'est un moteur TTS neuronal léger et entièrement local, développé à l\'origine au sein du projet d\'assistant vocal Rhasspy et désormais maintenu par l\'Open Home Foundation, qui tourne en temps réel sur
+- Licence : Piper est GPL-3.0-or-later (dépôt actuel) ; Kokoro est Apache-2.0 (permissive, sans copyleft). Chaque voix Piper a aussi sa propre licence, et certaines excluent l\'usage commercial.
+- Licence Piper : GPL-3.0-or-later (dépôt actuel) ; le dépôt d\'origine, archivé, était sous licence MIT. Licence Kokoro : Apache-2.0. Chaque voix Piper a aussi sa propre licence, et certaines excluent l\'usage commercial.
+- Maintenance de Kokoro : le dernier commit du [dépôt hexgrad/kokoro](https://github.com/hexgrad/kokoro) date du 6 août 2025 et le dernier [paquet PyPI](https://pypi.org/project/kokoro/) est la version 0.9.4 du 5 avril 2025. Sans mise à jour depuis plus de 3 mois, le code n\'est peut-être plus mainten
+- Ni Piper ni Kokoro ne clone une voix à partir d\'un court extrait. Pour cela, consultez le [test XTTS v2](/fr/power-local-llm/xtts-v2-review) de PromptQuorum et notez que la licence du modèle XTTS v2 est non commerciale.
+- Piper et Kokoro résolvent le même problème de base — transformer du texte en audio parlé sur du matériel local, sans envoyer votre texte à une API cloud — mais ils viennent de lignées différentes et font des compromis taille/qualité différents.
+- **Les deux synthétisent la voix sur votre propre matériel.** Aucun moteur n\'a besoin d\'une API cloud pour transformer le texte en audio. Le paquet et les fichiers de modèle ou de voix sont téléchargés depuis Internet à l\'installation, et ce que votre application fait d\'autre avec le texte est un
+- GPL-3.0-or-later; licences des voix variables
+- La CLI et l\'API Python de Piper sont documentées dans docs/CLI.md et docs/API_PYTHON.md du dépôt GitHub du projet. L\'API pipeline de Kokoro, les noms de voix et les codes de langue sont documentés sur sa [fiche modèle Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — vérifiez la version a
+- **La licence GPL-3.0 couvre le logiciel Piper, pas toutes les voix.** Chaque voix du [dépôt piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) a une MODEL_CARD qui indique la licence de son jeu de données. Exemples : `de_DE-thorsten` indique CC0 et `fr_FR-siwis` CC BY 4.0, tandis q
+- Le logiciel peut être utilisé commercialement sous GPL-3.0-or-later, qui pose surtout des conditions quand vous distribuez Piper lui-même ou une version modifiée. La voix est une question distincte : certaines, par exemple `en_US-ryan` ou `ko_KR-kss`, indiquent une licence non commerciale dans leur 
+- **Le transfert de style zero-shot à partir d\'un extrait de référence.** Piper et Kokoro ne le proposent pas. Le [test StyleTTS 2](/fr/power-local-llm/styletts-2-review) de PromptQuorum présente un modèle d\'architecture proche de Kokoro qui le permet avec son checkpoint LibriTTS.
+- Narration en anglais ; transfert de style zero-shot depuis un extrait
+- Le dépôt activement maintenu de Piper (OHF-Voice/piper1-gpl) est sous licence GPL-3.0-or-later. Le dépôt d\'origine, rhasspy/piper, aujourd\'hui archivé, était sous licence MIT. La GPL-3.0 pose des conditions quand vous distribuez Piper lui-même, modifié ou non, par exemple mettre le code source à d
+- La dernière version sur GitHub est [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publiée le 11 décembre 2026. La série 1.9 a renommé le paquet Python en piper_tts. PromptQuorum n'a pas testé cette version.
+- Comment utiliser Kokoro pour la synthèse vocale en Python ?
+- Installez-le avec pip install kokoro soundfile sous Python 3.10 à 3.12, ainsi qu'espeak-ng, que Kokoro utilise en solution de repli pour l'anglais et pour d'autres langues. Créez un KPipeline avec un code de langue, donnez-lui votre texte et un nom de voix, puis enregistrez chaque segment renvoyé en
+- Piper et Kokoro prennent-ils en charge le français, l'allemand ou le coréen ?
+- La [liste des voix de Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) couvre l'anglais américain et britannique, le japonais, le mandarin, l'espagnol, le français (une seule voix), l'hindi, l'italien et le portugais du Brésil. Elle ne contient ni allemand ni coréen. Le [catalo
+- Quelles sont les alternatives à Piper et Kokoro ?
+- Pour cloner une voix à partir d'un court extrait, XTTS v2 (licence de modèle non commerciale). Pour les rires et autres sons non verbaux, Bark. Pour le transfert de style depuis un extrait en anglais, StyleTTS 2. Pour une API cloud payante au lieu de l'IA locale, ElevenLabs. Le tableau des alternati
+- Non. Kokoro est un modèle de synthèse vocale : il transforme un texte en audio et ne rédige pas de réponses. Pour un assistant vocal, associez-le à un LLM local qui écrit la réponse et à un modèle de reconnaissance vocale pour le micro.
+- Piper et Kokoro ne se disputent pas exactement la même tâche. Piper est le bon choix quand la contrainte est matérielle — un Raspberry Pi, un appareil embarqué, un assistant vocal qui doit répondre instantanément sur CPU seul — et sa licence GPL-3.0-or-later autorise l\'usage commercial, avec des co
+- [piper-voices sur Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main) : les fichiers de voix et la licence MODEL_CARD de chacune.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) : les voix par langue.
+- [kokoro sur PyPI](https://pypi.org/project/kokoro/) : version du paquet et versions de Python prises en charge.
+- [Test StyleTTS 2](/fr/power-local-llm/styletts-2-review) — un modèle TTS haute qualité, à l\'architecture sous-jacente comparable à Kokoro.
+- **Usa Piper si necesitas, de los dos, el motor de texto a voz local más rápido y con menor uso de recursos — funciona en tiempo real en una Raspberry Pi sin GPU. Usa Kokoro si la calidad de voz importa más que la velocidad pura — su modelo de 82 millones de parámetros produce audio notablemente más 
+- Elige Piper si tu prioridad es la velocidad y un uso mínimo de recursos: es un motor TTS neuronal ligero y totalmente local, creado originalmente dentro del proyecto de asistente de voz Rhasspy y mantenido hoy por la Open Home Foundation, que funciona en tiempo real en hardware de solo CPU, incluida
+- Licencia: Piper es GPL-3.0-or-later (repositorio actual); Kokoro es Apache-2.0 (permisiva, sin copyleft). Cada voz de Piper tiene además su propia licencia, y algunas excluyen el uso comercial.
+- Licencia de Piper: GPL-3.0-or-later (repositorio actual); el repositorio original archivado era MIT. Licencia de Kokoro: Apache-2.0. Cada voz de Piper tiene además su propia licencia, y algunas excluyen el uso comercial.
+- Mantenimiento de Kokoro: el último commit del [repositorio hexgrad/kokoro](https://github.com/hexgrad/kokoro) es del 6 de agosto de 2025 y el último [paquete en PyPI](https://pypi.org/project/kokoro/) es la versión 0.9.4, del 5 de abril de 2025. Sin actualizaciones desde hace más de 3 meses, puede q
+- Ni Piper ni Kokoro clonan una voz a partir de un fragmento corto. Para eso, consulta la [reseña de XTTS v2](/es/power-local-llm/xtts-v2-review) de PromptQuorum y ten en cuenta que la licencia del modelo XTTS v2 es no comercial.
+- Piper y Kokoro resuelven el mismo problema básico — convertir texto en audio hablado en hardware local, sin enviar tu texto a una API en la nube — pero provienen de linajes distintos y hacen compromisos diferentes entre tamaño y calidad.
+- **Ambos sintetizan la voz en tu propio hardware.** Ninguno necesita una API en la nube para convertir texto en audio. El paquete y los archivos de modelo o de voz se descargan de internet durante la instalación, y lo que tu aplicación haga además con el texto es una cuestión aparte.
+- GPL-3.0-or-later; licencias de voz variables
+- La CLI y la API de Python de Piper están documentadas en docs/CLI.md y docs/API_PYTHON.md del proyecto en GitHub. La API del pipeline de Kokoro, los nombres de voces y los códigos de idioma están documentados en su [ficha de modelo en Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — compru
+- **La licencia GPL-3.0 cubre el software Piper, no todas las voces.** Cada voz del [repositorio piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) tiene una MODEL_CARD que indica la licencia de sus datos. Ejemplos: `de_DE-thorsten` indica CC0 y `fr_FR-siwis` CC BY 4.0, mientras que 
+- El software puede usarse comercialmente bajo GPL-3.0-or-later, que impone condiciones sobre todo cuando distribuyes el propio Piper o una versión modificada. La voz es otra cuestión: algunas, por ejemplo `en_US-ryan` o `ko_KR-kss`, indican una licencia no comercial en su MODEL_CARD. Lee la ficha de 
+- **Transferencia de estilo zero-shot desde un fragmento de referencia.** Piper y Kokoro no la ofrecen. La [reseña de StyleTTS 2](/es/power-local-llm/styletts-2-review) de PromptQuorum trata un modelo de arquitectura afín a Kokoro que sí la ofrece con su checkpoint LibriTTS.
+- Narración en inglés; transferencia de estilo zero-shot desde un fragmento
+- El repositorio activamente mantenido de Piper (OHF-Voice/piper1-gpl) está bajo licencia GPL-3.0-or-later. El repositorio original rhasspy/piper, hoy archivado, era MIT. La GPL-3.0 impone condiciones cuando distribuyes el propio Piper, modificado o no, por ejemplo ofrecer el código fuente; el uso pro
+- La última versión en GitHub es [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publicada el 11 de diciembre de 2026. La serie 1.9 renombró el paquete de Python a piper_tts. PromptQuorum no ha probado esta versión.
+- ¿Cómo se usa Kokoro para texto a voz en Python?
+- Instálalo con pip install kokoro soundfile en Python 3.10 a 3.12 e instala espeak-ng, que Kokoro usa como respaldo para el inglés y para otros idiomas. Crea un KPipeline con un código de idioma, pásale el texto y el nombre de una voz y guarda cada fragmento devuelto como audio a 24 kHz. El [README d
+- ¿Piper y Kokoro admiten español, alemán o coreano?
+- La [lista de voces de Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) incluye inglés estadounidense y británico, japonés, chino mandarín, español, francés (una voz), hindi, italiano y portugués de Brasil. No tiene voces en alemán ni coreano. El [catálogo de Piper](https://hugg
+- ¿Qué alternativas hay a Piper y Kokoro?
+- Para clonar una voz desde una muestra corta, XTTS v2 (licencia de modelo no comercial). Para risas y otros sonidos no hablados, Bark. Para transferir el estilo de un fragmento en inglés, StyleTTS 2. Para una API en la nube de pago en lugar de IA local, ElevenLabs. La tabla de alternativas de arriba 
+- No. Kokoro es un modelo de texto a voz: convierte texto en audio y no genera respuestas. Para un asistente de voz, combínalo con un LLM local que redacte la respuesta y un modelo de voz a texto para el micrófono.
+- Piper y Kokoro no compiten exactamente por la misma tarea. Piper es la elección correcta cuando la restricción es el hardware — una Raspberry Pi, un dispositivo embebido, un asistente de voz que debe responder al instante solo con CPU — y su licencia GPL-3.0-or-later permite el uso comercial, con co
+- [piper-voices en Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): los archivos de voz y la licencia de cada una en su MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): voces por idioma.
+- [kokoro en PyPI](https://pypi.org/project/kokoro/): versión del paquete y versiones de Python admitidas.
+- [Reseña de StyleTTS 2](/es/power-local-llm/styletts-2-review) — un modelo TTS relacionado, de alta calidad, con una arquitectura subyacente comparable a Kokoro.
+- **両者のうち最速かつ最も省リソースなローカルテキスト読み上げエンジンが必要ならPiperを使ってください——GPUなしのRaspberry Piでリアルタイムに動作します。速度よりも音声品質が重要ならKokoroを使ってください——8,200万パラメータのモデルがCPUでも動作しながら目立って自然な音声を生成します。** Piperは GPL-3.0-or-laterライセンス(元のアーカイブ済みリポジトリはMIT)。Kokoroは Apache-2.0ライセンスです。どちらのエンジンもサンプルクリップからのボイスクローニングは行いません——両者とも固定の事前学習済み音声セットを提供します。
+- 速度と最小限のリソース使用を優先するならPiperを選んでください。これは軽量で完全にローカルなニューラルTTSエンジンで、もともとRhasspy音声アシスタントプロジェクト内で開発され、現在はOpen Home Foundationが保守しており、Raspberry Piを含むCPUのみのハードウェアでリアルタイムに動作します。音声品質を優先するならKokoroを選んでください。これは開発者hexgradによる8,200万パラメータのオープンウェイトモデルで、コミュニティの聴取比較では Piperよりも自然に聞こえるとの評価が広く報告されている一方、控えめなCPUやGPUでも動作するほど小型
+- ライセンス:Piperは GPL-3.0-or-later(現行リポジトリ)。Kokoroは Apache-2.0(寛容、コピーレフトなし)。なお、Piperの音声にはそれぞれ独自のライセンスがあり、商用利用を認めないものもあります。
+- Piperライセンス:GPL-3.0-or-later(現行リポジトリ)。元のアーカイブ済みリポジトリはMIT。Kokoroライセンス:Apache-2.0。なお、Piperの音声にはそれぞれ独自のライセンスがあり、商用利用を認めないものもあります。
+- Kokoroのメンテナンス状況：[hexgrad/kokoroリポジトリ](https://github.com/hexgrad/kokoro)の最終コミットは2025年8月6日、[PyPIの最新パッケージ](https://pypi.org/project/kokoro/)は2025年4月5日公開の0.9.4です。3か月以上更新がないため、コードは保守されていない可能性があります。利用前に、お使いの環境でインストールと実行ができるかを確認してください。Piperの最新版1.9.1は2026年12月11日公開です。
+- PiperもKokoroも、短い参照音声から声をクローンすることはできません。その機能が必要な場合はPromptQuorumの[XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review)をご覧ください。XTTS v2のモデルライセンスは非商用です。
+- PiperとKokoroは、テキストをクラウドAPIに送ることなくローカルハードウェア上でテキストを話し言葉の音声に変換するという同じ基本課題を解決しますが、それぞれ異なる系譜を持ち、サイズと品質のトレードオフの取り方も異なります。
+- **どちらも自分のハードウェア上で音声を合成します。** テキストを音声にするのにクラウドAPIは必要ありません。パッケージとモデルや音声のファイルはセットアップ時にインターネットから取得します。また、アプリケーションがテキストをほかにどう扱うかは別の問題です。
+- GPL-3.0-or-later; 音声ごとに別ライセンス
+- PiperのCLIとPython APIは、GitHub上のプロジェクトのdocs/CLI.mdおよびdocs/API_PYTHON.mdに文書化されています。Kokoroのパイプライン API、音声名、言語コードは[Hugging Faceのモデルカード](https://huggingface.co/hexgrad/Kokoro-82M)に文書化されています——APIはKokoroのリリース間で変更されているため、デプロイ前に最新バージョンを確認してください。Piper 1.9.0以降、Pythonパッケージ名は`piper_tts`です。`import piper`と`python3 -
+- **GPL-3.0はPiperのソフトウェアに適用されるもので、すべての音声に適用されるわけではありません。** [piper-voicesリポジトリ](https://huggingface.co/rhasspy/piper-voices/tree/main)の各音声には、データセットのライセンスを記したMODEL_CARDがあります。例として、`de_DE-thorsten`はCC0、`fr_FR-siwis`はCC BY 4.0ですが、`en_US-ryan`、`ko_KR-kss`、`ja_JP-hi_fi_captain`はCC BY-NC-SA 4.0（非商用）で、`en_GB-a
+- ソフトウェアはGPL-3.0-or-laterの下で商用利用できます。このライセンスが条件を課すのは、主にPiper本体や改変版を配布する場合です。音声は別の問題で、`en_US-ryan`や`ko_KR-kss`のようにMODEL_CARDで非商用ライセンスを示すものがあります。使う予定の音声のカードを確認してください。これは法的助言ではありません。
+- **参照音声からのゼロショットのスタイル転写。** PiperとKokoroにはこの機能がありません。PromptQuorumの[StyleTTS 2レビュー](/ja/power-local-llm/styletts-2-review)では、Kokoroと関連するアーキテクチャを持ち、LibriTTSチェックポイントでこれに対応するモデルを紹介しています。
+- 英語ナレーション、参照音声からのゼロショットスタイル転写
+- Piperの現在活発に保守されているリポジトリ(OHF-Voice/piper1-gpl)は GPL-3.0-or-laterライセンスです。元の、現在はアーカイブされているrhasspy/piperリポジトリはMITライセンスでした。GPL-3.0は、改変の有無にかかわらずPiper本体を配布する場合に、ソースコードの提供などの条件を課します。自分で使うだけならこれらの条件は生じません。自身のアプリケーションにどこまで及ぶかはリンクの仕方によるため、配布前に専門家に相談してください。
+- GitHub上の最新リリースは2026年12月11日公開の[Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)です。1.9系でPythonパッケージ名がpiper_ttsに変わりました。PromptQuorumはこのバージョンをテストしていません。
+- PythonでKokoroを使って音声合成するには？
+- Python 3.10〜3.12でpip install kokoro soundfileを実行し、英語の予備処理や一部の言語で使われるespeak-ngもインストールします。言語コードを指定してKPipelineを作成し、テキストと音声名を渡して、返される各区間を24 kHzの音声として保存します。[KokoroのREADME](https://github.com/hexgrad/kokoro)には、速度の設定、長文の分割パターン、追加パッケージのmisaki[ja]とmisaki[zh]、Apple SiliconのGPU向けのフォールバック変数も載っています。
+- PiperとKokoroは日本語に対応していますか？
+- Kokoroの[音声一覧](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)には日本語の音声が5つあります（利用には misaki[ja] が必要です）。Piperの[音声カタログ](https://huggingface.co/rhasspy/piper-voices/tree/main)の日本語音声ja_JP-hi_fi_captainはPiper 1.7.0以降が必要で、MODEL_CARDのライセンスはCC BY-NC-SA 4.0（非商用）です。ドイツ語と韓国語はPiperにはありますが、Kokoroにはあり
+- PiperやKokoroの代わりになるものはありますか？
+- 短いサンプルからの声のクローンならXTTS v2（モデルライセンスは非商用）、笑い声などの非言語音ならBark、英語の参照音声からのスタイル転写ならStyleTTS 2、ローカルAIではなく有料のクラウドAPIならElevenLabsです。上の代替ツール表から各ページに移動できます。
+- いいえ。Kokoroはテキストを音声に変える音声合成モデルで、回答は生成しません。音声アシスタントを作るには、返答を書くローカルLLMと、マイク入力を文字にする音声認識モデルを組み合わせます。
+- PiperとKokoroは、まったく同じ用途を争っているわけではありません。Piperは、制約がハードウェアである場合——Raspberry Pi、組み込みデバイス、CPUのみで即座に応答する必要がある音声アシスタント——に正しい選択であり、そのGPL-3.0-or-laterライセンスは商用利用を認めていますが、Piper本体を配布する場合は条件があります。Kokoroは、制約が音声品質である場合に正しい選択です。8,200万パラメータでも依然として小型でCPUに優しいですが、コミュニティの聴取比較では一貫してPiperより自然に聞こえると評されており、そのApache-2.0ライセンスには
+- [Hugging Faceのpiper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main)：音声ファイルと各音声のMODEL_CARDのライセンス。
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)：言語ごとの音声。
+- [PyPIのkokoro](https://pypi.org/project/kokoro/)：パッケージのバージョンと対応Pythonバージョン。
+- [StyleTTS 2レビュー](/ja/power-local-llm/styletts-2-review) — Kokoroと同等の基盤アーキテクチャを持つ、関連する高品質のTTSモデル。
+- **如果需要两者中速度更快、资源占用更低的本地文本转语音引擎,用 Piper——它可以在没有 GPU 的树莓派上实时运行。如果音质比纯速度更重要,用 Kokoro——其 8200 万参数模型在 CPU 上运行的同时能生成明显更自然的音频。** Piper 采用 GPL-3.0-or-later 许可证(其原始的已归档仓库为 MIT 许可);Kokoro 采用 Apache-2.0 许可证。两款引擎都不能从样本片段克隆声音——都提供固定的预训练声音集合。如需声音克隆,请改为参考 PromptQuorum 的 [XTTS v2 评测](/zh/power-local-llm/xtts-v2-rev
+- 如果你的优先级是速度和最小资源占用,选 Piper:它是一款轻量、完全本地的神经网络 TTS 引擎,最初在 Rhasspy 语音助手项目中开发,现由 Open Home Foundation 维护,可在纯 CPU 硬件(包括树莓派)上实时运行。如果你的优先级是音质,选 Kokoro:这是开发者 hexgrad 发布的一款 8200 万参数开放权重模型,在社区听感对比中被广泛认为比 Piper 更自然,同时体量仍小到可以在一般的 CPU 或 GPU 上运行。两者都提供固定的预训练声音集合——都不支持从简短音频样本进行实时零样本声音克隆。Piper 采用 GPL-3.0-or-later 许可证(
+- 许可证:Piper 为 GPL-3.0-or-later(现行仓库);Kokoro 为 Apache-2.0(宽松,无 copyleft)。另外,每个 Piper 语音都有自己的许可证,部分语音不允许商业使用。
+- Piper 许可证:GPL-3.0-or-later(现行仓库);原始的已归档仓库为 MIT 许可。Kokoro 许可证:Apache-2.0。另外,每个 Piper 语音都有自己的许可证,部分语音不允许商业使用。
+- Kokoro 的维护情况:[hexgrad/kokoro 仓库](https://github.com/hexgrad/kokoro)最后一次提交是 2025 年 8 月 6 日,最新的 [PyPI 软件包](https://pypi.org/project/kokoro/)是 2025 年 4 月 5 日发布的 0.9.4。超过 3 个月没有更新,代码可能已无人维护,依赖它之前请先确认它能在您的系统上安装和运行。Piper 的最新版本 1.9.1 发布于 2026 年 12 月 11 日。
+- Piper 和 Kokoro 都不能根据一小段参考音频克隆声音。如需该功能,请参阅 PromptQuorum 的 [XTTS v2 评测](/zh/power-local-llm/xtts-v2-review),并注意 XTTS v2 的模型许可证为非商业用途。
+- Piper 和 Kokoro 解决的是同一个基本问题——在本地硬件上把文本转换为语音,且无需把文本发送到云端 API——但两者的技术脉络不同,在体量与音质之间的取舍也不同。
+- **两者都在你自己的硬件上合成语音。** 把文本变成音频不需要云端 API。软件包以及模型或语音文件需要在安装时从互联网下载;你的应用对文本的其他处理则是另一回事。
+- GPL-3.0-or-later; 各语音许可证不同
+- Piper 的 CLI 和 Python API 记录在其 GitHub 项目的 docs/CLI.md 和 docs/API_PYTHON.md 中。Kokoro 的管线 API、声音名称和语言代码记录在其 [Hugging Face 模型卡](https://huggingface.co/hexgrad/Kokoro-82M) 中——由于该 API 在 Kokoro 各版本间发生过变化,部署前请核实当前版本。从 Piper 1.9.0 起,Python 包名为 `piper_tts`;`import piper` 和 `python3 -m piper` 仍可使用,但已弃用,将在 2.0 
+- **GPL-3.0 许可证针对的是 Piper 软件,并不涵盖所有语音。** [piper-voices 仓库](https://huggingface.co/rhasspy/piper-voices/tree/main)中的每个语音都有一份 MODEL_CARD,写明其数据集许可证。例如,`de_DE-thorsten` 标注 CC0,`fr_FR-siwis` 标注 CC BY 4.0,而 `en_US-ryan`、`ko_KR-kss` 和 `ja_JP-hi_fi_captain` 标注 CC BY-NC-SA 4.0(非商业),`en_GB-alan` 则注明未获商业使用许可。上述命
+- 该软件可在 GPL-3.0-or-later 下用于商业用途,该许可证主要在您分发 Piper 本身或其修改版时设定条件。语音是另一个问题:有些语音(如 `en_US-ryan` 或 `ko_KR-kss`)在 MODEL_CARD 中标注为非商业许可证。请阅读您打算使用的语音的说明卡。本文不构成法律意见。
+- **根据参考音频进行零样本风格迁移。** Piper 和 Kokoro 不提供该功能。PromptQuorum 的 [StyleTTS 2 评测](/zh/power-local-llm/styletts-2-review)介绍了一款架构与 Kokoro 相关、可通过 LibriTTS 检查点实现该功能的模型。
+- Piper 目前积极维护的仓库(OHF-Voice/piper1-gpl)采用 GPL-3.0-or-later 许可证。原始的、现已归档的 rhasspy/piper 仓库采用 MIT 许可证。当你分发 Piper 本身(无论是否修改)时,GPL-3.0 会附加条件,例如提供源代码;仅供自己使用不会触发这些条件。它对你自己应用的影响范围取决于链接方式,发布前请咨询法律意见。
+- GitHub 上的最新版本是 2026 年 12 月 11 日发布的 [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)。1.9 系列将 Python 包更名为 piper_tts。PromptQuorum 未测试此版本。
+- 如何在 Python 中用 Kokoro 做文本转语音？
+- 在 Python 3.10 至 3.12 中执行 pip install kokoro soundfile,并安装 espeak-ng(Kokoro 在英语的兜底处理和部分其他语言中会用到)。用语言代码创建 KPipeline,传入文本和语音名称,再把返回的每一段保存为 24 kHz 音频。[Kokoro README](https://github.com/hexgrad/kokoro)还介绍了语速设置、长文本的分割模式、附加包 misaki[ja] 和 misaki[zh],以及用于 Apple Silicon GPU 的回退变量。
+- Piper 和 Kokoro 支持中文、德语或韩语吗？
+- Kokoro 的[语音列表](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)包含美式和英式英语、日语、普通话(需安装 misaki[zh])、西班牙语、法语(1 个语音)、印地语、意大利语和巴西葡萄牙语,没有德语和韩语。Piper 的[语音目录](https://huggingface.co/rhasspy/piper-voices/tree/main)包含普通话、德语和韩语。各语音许可证不同,商用前请查看 MODEL_CARD。
+- 需要用短样本克隆声音可选 XTTS v2(模型许可证为非商业);需要笑声等非语言声音可选 Bark;需要用英语参考音频做风格迁移可选 StyleTTS 2;如果想用付费云端 API 而不是本地 AI,可选 ElevenLabs。上方的替代方案表附有链接。
+- 不是。Kokoro 是文本转语音模型,只把文字变成音频,不生成回答。要搭建语音助手,需要搭配负责撰写回复的本地 LLM 和负责识别麦克风输入的语音转文字模型。
+- Piper 和 Kokoro 争夺的并不是完全相同的用途。当约束条件是硬件时——树莓派、嵌入式设备,或必须仅凭 CPU 就能即时响应的语音助手——Piper 是正确选择,而且只要你不再分发修改过的 Piper 源代码,其 GPL-3.0-or-later 许可证允许商业使用,但分发 Piper 本身时有相应条件。当约束条件是音质时,Kokoro 是正确选择:以 8200 万参数而言它依然体量小、对 CPU 友好,但社区听感对比一致认为它比 Piper 更自然,而且其 Apache-2.0 许可证完全没有 copyleft 限制。两款工具都不能从样本片段克隆声音——如果这才是你的真实需求,那么这
+- [Hugging Face 上的 piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main):语音文件及每个语音 MODEL_CARD 中的许可证。
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md):按语言列出的语音。
+- [PyPI 上的 kokoro](https://pypi.org/project/kokoro/):软件包版本和支持的 Python 版本。
+- [StyleTTS 2 评测](/zh/power-local-llm/styletts-2-review) —— 一款相关的高质量的 TTS 模型,底层架构与 Kokoro 相当。
+- **Use o Piper se precisar, das duas opções, do mecanismo de texto para voz local mais rápido e mais leve em recursos — ele roda em tempo real em um Raspberry Pi sem GPU. Use o Kokoro se a qualidade de voz importar mais do que a velocidade pura — seu modelo de 82 milhões de parâmetros produz áudio pe
+- Escolha o Piper se sua prioridade é velocidade e uso mínimo de recursos: é um mecanismo TTS neural leve e totalmente local, criado originalmente dentro do projeto de assistente de voz Rhasspy e hoje mantido pela Open Home Foundation, que roda em tempo real em hardware somente CPU, incluindo um Raspb
+- Licença: o Piper é GPL-3.0-or-later (repositório atual); o Kokoro é Apache-2.0 (permissiva, sem copyleft). Cada voz do Piper também tem sua própria licença, e algumas excluem o uso comercial.
+- Licença do Piper: GPL-3.0-or-later (repositório atual); o repositório original arquivado era MIT. Licença do Kokoro: Apache-2.0. Cada voz do Piper também tem sua própria licença, e algumas excluem o uso comercial.
+- Manutenção do Kokoro: o último commit do [repositório hexgrad/kokoro](https://github.com/hexgrad/kokoro) é de 6 de agosto de 2025 e o último [pacote no PyPI](https://pypi.org/project/kokoro/) é a versão 0.9.4, de 5 de abril de 2025. Sem atualização há mais de 3 meses, o código pode não estar mais se
+- Nem o Piper nem o Kokoro clonam uma voz a partir de um trecho curto. Para isso, veja a [análise do XTTS v2](/pt/power-local-llm/xtts-v2-review) da PromptQuorum e observe que a licença do modelo XTTS v2 é não comercial.
+- Piper e Kokoro resolvem o mesmo problema básico — transformar texto em áudio falado em hardware local, sem enviar seu texto a uma API na nuvem —, mas vêm de linhagens diferentes e fazem trocas diferentes entre tamanho e qualidade.
+- **Os dois sintetizam a fala no seu próprio hardware.** Nenhum precisa de uma API na nuvem para transformar texto em áudio. O pacote e os arquivos de modelo ou de voz são baixados da internet na instalação, e o que mais sua aplicação fizer com o texto é outra questão.
+- GPL-3.0-or-later; licenças de voz variam
+- A CLI e a API Python do Piper estão documentadas em docs/CLI.md e docs/API_PYTHON.md no repositório do projeto no GitHub. A API do pipeline do Kokoro, os nomes das vozes e os códigos de idioma estão documentados em seu [model card no Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — verifiq
+- **A licença GPL-3.0 cobre o software Piper, não todas as vozes.** Cada voz do [repositório piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) tem um MODEL_CARD que informa a licença do conjunto de dados. Exemplos: `de_DE-thorsten` indica CC0 e `fr_FR-siwis` CC BY 4.0, enquanto `en_
+- O software pode ser usado comercialmente sob a GPL-3.0-or-later, que impõe condições principalmente quando você distribui o próprio Piper ou uma versão modificada. A voz é outra questão: algumas, por exemplo `en_US-ryan` ou `ko_KR-kss`, indicam licença não comercial no MODEL_CARD. Leia a ficha da vo
+- **Transferência de estilo zero-shot a partir de um trecho de referência.** O Piper e o Kokoro não oferecem isso. A [análise do StyleTTS 2](/pt/power-local-llm/styletts-2-review) da PromptQuorum trata de um modelo de arquitetura relacionada ao Kokoro que oferece esse recurso com o checkpoint LibriTTS
+- Narração em inglês; transferência de estilo zero-shot de um trecho
+- O repositório ativamente mantido do Piper (OHF-Voice/piper1-gpl) tem licença GPL-3.0-or-later. O repositório original, rhasspy/piper, hoje arquivado, era licenciado sob MIT. A GPL-3.0 impõe condições quando você distribui o próprio Piper, modificado ou não, por exemplo disponibilizar o código-fonte;
+- A versão mais recente no GitHub é o [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1), publicado em 11 de dezembro de 2026. A série 1.9 renomeou o pacote Python para piper_tts. A PromptQuorum não testou esta versão.
+- Como usar o Kokoro para texto para voz em Python?
+- Instale com pip install kokoro soundfile em Python 3.10 a 3.12 e instale o espeak-ng, que o Kokoro usa como alternativa para o inglês e para outros idiomas. Crie um KPipeline com um código de idioma, passe o texto e o nome de uma voz e salve cada trecho retornado como áudio de 24 kHz. O [README do K
+- O Piper e o Kokoro têm vozes em português, alemão ou coreano?
+- A [lista de vozes do Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) inclui inglês americano e britânico, japonês, mandarim, espanhol, francês (uma voz), hindi, italiano e português do Brasil. Não há voz em alemão nem em coreano. O [catálogo do Piper](https://huggingface.co/rh
+- Quais são as alternativas ao Piper e ao Kokoro?
+- Para clonar uma voz a partir de uma amostra curta, XTTS v2 (licença de modelo não comercial). Para risadas e outros sons não falados, Bark. Para transferir o estilo de um trecho em inglês, StyleTTS 2. Para uma API paga na nuvem em vez de IA local, ElevenLabs. A tabela de alternativas acima tem os li
+- Não. O Kokoro é um modelo de texto para voz: transforma texto em áudio e não gera respostas. Para um assistente de voz, combine-o com um LLM local que escreve a resposta e um modelo de voz para texto para o microfone.
+- Piper e Kokoro não competem exatamente pela mesma tarefa. O Piper é a escolha certa quando a restrição é o hardware — um Raspberry Pi, um dispositivo embarcado, um assistente de voz que precisa responder instantaneamente apenas com CPU — e sua licença GPL-3.0-or-later permite uso comercial, com cond
+- [piper-voices no Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): os arquivos de voz e a licença de cada uma no MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): vozes por idioma.
+- [kokoro no PyPI](https://pypi.org/project/kokoro/): versão do pacote e versões de Python compatíveis.
+- [Análise do StyleTTS 2](/pt/power-local-llm/styletts-2-review) — um modelo TTS relacionado, de alta qualidade, com arquitetura subjacente comparável ao Kokoro.
+- **استخدم Piper إذا كنت بحاجة إلى المحرك الأسرع والأقل استهلاكًا للموارد من بين الاثنين لتحويل النص إلى كلام محليًا — فهو يعمل في الوقت الفعلي على جهاز Raspberry Pi دون GPU. استخدم Kokoro إذا كانت جودة الصوت أهم من السرعة الخام — إذ ينتج نموذجه البالغ 82 مليون معلمة صوتًا أكثر طبيعية بشكل ملحوظ، مع ا
+- اختر Piper إذا كانت أولويتك السرعة والحد الأدنى من استهلاك الموارد: إنه محرك TTS عصبي خفيف الوزن ويعمل محليًا بالكامل، طُوِّر في الأصل ضمن مشروع المساعد الصوتي Rhasspy وتتولى صيانته حاليًا مؤسسة Open Home Foundation، ويعمل في الوقت الفعلي على أجهزة تعتمد على المعالج (CPU) فقط، بما في ذلك Raspberry P
+- الترخيص: Piper مرخّص بموجب GPL-3.0-or-later (المستودع الحالي)؛ وKokoro مرخّص بموجب Apache-2.0 (متساهل، دون copyleft). ولكل صوت في Piper ترخيصه الخاص أيضًا، وبعض الأصوات تستبعد الاستخدام التجاري.
+- ترخيص Piper: GPL-3.0-or-later (المستودع الحالي)؛ كان المستودع الأصلي المؤرشَف مرخّصًا بموجب MIT. ترخيص Kokoro: Apache-2.0. ولكل صوت في Piper ترخيصه الخاص أيضًا، وبعض الأصوات تستبعد الاستخدام التجاري.
+- حالة صيانة Kokoro: آخر commit في [مستودع hexgrad/kokoro](https://github.com/hexgrad/kokoro) بتاريخ 6 أغسطس 2025، وأحدث [حزمة على PyPI](https://pypi.org/project/kokoro/) هي 0.9.4 بتاريخ 5 أبريل 2025. لم يصدر أي تحديث منذ أكثر من 3 أشهر، لذا قد تكون الشيفرة بلا صيانة؛ تأكد من أنها تُثبَّت وتعمل على نظ
+- لا يستطيع Piper ولا Kokoro استنساخ صوت من مقطع مرجعي قصير. لهذه القدرة راجع [مراجعة XTTS v2](/ar/power-local-llm/xtts-v2-review) من PromptQuorum، مع ملاحظة أن ترخيص نموذج XTTS v2 غير تجاري.
+- يحلّ Piper وKokoro نفس المشكلة الأساسية — تحويل النص إلى صوت منطوق على الأجهزة المحلية، دون إرسال نصك إلى واجهة برمجية سحابية — لكنهما ينحدران من سلالتين مختلفتين ويقدّمان مفاضلات مختلفة بين الحجم والجودة.
+- **يولّد كلاهما الكلام على جهازك الخاص.** لا يحتاج أي منهما إلى واجهة برمجية سحابية لتحويل النص إلى صوت. تُنزَّل الحزمة وملفات النموذج أو الأصوات من الإنترنت عند الإعداد، وما يفعله تطبيقك بالنص خلاف ذلك مسألة منفصلة.
+- GPL-3.0-or-later; تراخيص الأصوات تختلف
+- واجهة سطر الأوامر وواجهة برمجة Python الخاصتان بـ Piper موثَّقتان في docs/CLI.md وdocs/API_PYTHON.md ضمن مستودع المشروع على GitHub. واجهة برمجة مسار Kokoro وأسماء الأصوات ورموز اللغات موثَّقة على [بطاقة النموذج الخاصة به على Hugging Face](https://huggingface.co/hexgrad/Kokoro-82M) — تحقق من الإصدار 
+- **ترخيص GPL-3.0 يخص برنامج Piper، لا كل صوت.** لكل صوت في [مستودع piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main) ملف MODEL_CARD يذكر ترخيص مجموعة بياناته. أمثلة: `de_DE-thorsten` يذكر CC0 و`fr_FR-siwis` يذكر CC BY 4.0، بينما تذكر `en_US-ryan` و`ko_KR-kss` و`ja_JP-hi_fi_captain`
+- يمكن استخدام البرنامج تجاريًا بموجب GPL-3.0-or-later، الذي يضع شروطًا أساسًا عند توزيعك Piper نفسه أو نسخة معدّلة منه. أما الصوت فمسألة مستقلة: بعض الأصوات، مثل `en_US-ryan` أو `ko_KR-kss`، تذكر ترخيصًا غير تجاري في MODEL_CARD. اقرأ بطاقة الصوت الذي تنوي استخدامه. هذا ليس استشارة قانونية.
+- **نقل الأسلوب من مقطع مرجعي دون تدريب (zero-shot).** لا يوفّره Piper ولا Kokoro. تتناول [مراجعة StyleTTS 2](/ar/power-local-llm/styletts-2-review) من PromptQuorum نموذجًا ذا بنية قريبة من Kokoro يوفّر ذلك عبر نقطة التحقق LibriTTS.
+- سرد بالإنجليزية؛ نقل الأسلوب من مقطع مرجعي دون تدريب
+- مستودع Piper الذي تتم صيانته بنشاط (OHF-Voice/piper1-gpl) مرخّص بموجب GPL-3.0-or-later. كان المستودع الأصلي rhasspy/piper، المؤرشَف حاليًا، مرخّصًا بموجب MIT. تفرض GPL-3.0 شروطًا عند توزيعك Piper نفسه، معدَّلًا أو غير معدَّل، مثل إتاحة الشيفرة المصدرية؛ أما استخدامك الخاص فلا يستدعيها. ومدى امتدادها
+- أحدث إصدار على GitHub هو [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)، المنشور في 11 ديسمبر 2026. وقد غيّرت سلسلة 1.9 اسم حزمة Python إلى piper_tts. لم تختبر PromptQuorum هذا الإصدار.
+- كيف أستخدم Kokoro لتحويل النص إلى كلام في Python؟
+- ثبّته بالأمر pip install kokoro soundfile على Python من 3.10 إلى 3.12، وثبّت espeak-ng الذي يستخدمه Kokoro كبديل احتياطي للإنجليزية ولبعض اللغات الأخرى. أنشئ KPipeline برمز لغة، ومرّر إليه النص واسم الصوت، ثم احفظ كل جزء مُعاد بصوت 24 kHz. يعرض [ملف README الخاص بـ Kokoro](https://github.com/hexgrad
+- هل يدعم Piper وKokoro العربية أو الألمانية أو الكورية؟
+- تشمل [قائمة أصوات Kokoro](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) الإنجليزية الأمريكية والبريطانية واليابانية والماندرين والإسبانية والفرنسية (صوت واحد) والهندية والإيطالية والبرتغالية البرازيلية، ولا تضم العربية أو الألمانية أو الكورية. أما [كتالوج أصوات Piper](https://huggin
+- لاستنساخ صوت من عينة قصيرة: XTTS v2 (ترخيص النموذج غير تجاري). للضحك والأصوات غير الكلامية: Bark. لنقل الأسلوب من مقطع مرجعي بالإنجليزية: StyleTTS 2. لواجهة سحابية مدفوعة بدل الذكاء الاصطناعي المحلي: ElevenLabs. جدول البدائل أعلاه يربط بكل منها.
+- لا. Kokoro نموذج لتحويل النص إلى كلام: يحوّل النص إلى صوت ولا يولّد إجابات. لبناء مساعد صوتي، اقرنه بنموذج LLM محلي يكتب الرد وبنموذج تحويل الكلام إلى نص للميكروفون.
+- لا يتنافس Piper وKokoro تمامًا على نفس المهمة. Piper هو الخيار الصحيح عندما يكون القيد هو الأجهزة — Raspberry Pi، أو جهاز مدمج، أو مساعد صوتي يجب أن يستجيب فورًا على المعالج وحده — وترخيصه GPL-3.0-or-later يسمح بالاستخدام التجاري، مع شروط عند توزيع Piper نفسه. Kokoro هو الخيار الصحيح عندما يكون القي
+- [piper-voices على Hugging Face](https://huggingface.co/rhasspy/piper-voices/tree/main): ملفات الأصوات وترخيص كل صوت في MODEL_CARD.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): الأصوات حسب اللغة.
+- [kokoro على PyPI](https://pypi.org/project/kokoro/): إصدار الحزمة وإصدارات Python المدعومة.
+- [مراجعة StyleTTS 2](/ar/power-local-llm/styletts-2-review) — نموذج TTS ذو صلة، عالي الجودة، بمعمارية أساسية مماثلة لـ Kokoro.
+- **둘 중 더 빠르고 리소스 소모가 더 적은 로컬 텍스트 음성 변환 엔진이 필요하다면 Piper를 사용하십시오——GPU 없는 Raspberry Pi에서 실시간으로 실행됩니다. 순수한 속도보다 음성 품질이 더 중요하다면 Kokoro를 사용하십시오——8,200만 파라미터 모델이 CPU에서 계속 실행되면서도 눈에 띄게 더 자연스러운 오디오를 생성합니다.** Piper는 GPL-3.0-or-later 라이선스입니다(원래 아카이브된 저장소는 MIT였습니다). Kokoro는 Apache-2.0 라이선스입니다. 두 엔진 모두 샘플 클립에서 음성
+- 속도와 최소한의 리소스 사용이 우선순위라면 Piper를 선택하십시오. 이는 원래 Rhasspy 음성 비서 프로젝트 내에서 개발되었으며 현재는 Open Home Foundation이 관리하는 경량의 완전 로컬 신경망 TTS 엔진으로, Raspberry Pi를 포함한 CPU 전용 하드웨어에서 실시간으로 실행됩니다. 음성 품질이 우선순위라면 Kokoro를 선택하십시오. 이는 개발자 hexgrad가 공개한 8,200만 파라미터 오픈 웨이트 모델로, 커뮤니티 청취 비교에서 Piper보다 더 자연스럽게 들린다는 평가가 널리 보고되고 있으며, 
+- 라이선스: Piper는 GPL-3.0-or-later(현재 저장소); Kokoro는 Apache-2.0(관대함, 카피레프트 없음). 또한 Piper의 각 음성에는 별도의 라이선스가 있으며, 일부 음성은 상업적 이용을 허용하지 않습니다.
+- Piper 라이선스: GPL-3.0-or-later(현재 저장소); 원래 아카이브된 저장소는 MIT였음. Kokoro 라이선스: Apache-2.0. 또한 Piper의 각 음성에는 별도의 라이선스가 있으며, 일부 음성은 상업적 이용을 허용하지 않습니다.
+- Kokoro 유지보수 현황: [hexgrad/kokoro 저장소](https://github.com/hexgrad/kokoro)의 마지막 커밋은 2025년 8월 6일이며, 최신 [PyPI 패키지](https://pypi.org/project/kokoro/)는 2025년 4월 5일의 0.9.4입니다. 3개월 넘게 업데이트가 없어 코드가 더 이상 관리되지 않을 수 있으므로, 의존하기 전에 사용 중인 시스템에서 설치와 실행이 되는지 확인하십시오. Piper의 최신 버전 1.9.1은 2026년 12월 11일에 공개되었습니다.
+- Piper와 Kokoro 모두 짧은 참조 음성으로 목소리를 복제하지 못합니다. 이 기능이 필요하면 PromptQuorum의 [XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review)를 참고하십시오. XTTS v2의 모델 라이선스는 비상업용입니다.
+- Piper와 Kokoro는 텍스트를 클라우드 API로 보내지 않고 로컬 하드웨어에서 텍스트를 음성 오디오로 변환한다는 동일한 기본 문제를 해결하지만, 서로 다른 계보에서 나왔으며 크기와 품질 사이의 트레이드오프도 다릅니다.
+- **둘 다 사용자의 하드웨어에서 음성을 합성합니다.** 텍스트를 오디오로 바꾸는 데 클라우드 API가 필요하지 않습니다. 패키지와 모델 또는 음성 파일은 설치 시 인터넷에서 내려받으며, 애플리케이션이 텍스트로 그 밖에 무엇을 하는지는 별개의 문제입니다.
+- GPL-3.0-or-later; 음성별 라이선스 상이
+- Piper의 CLI와 Python API는 GitHub 프로젝트의 docs/CLI.md와 docs/API_PYTHON.md에 문서화되어 있습니다. Kokoro의 파이프라인 API, 음성 이름, 언어 코드는 [Hugging Face 모델 카드](https://huggingface.co/hexgrad/Kokoro-82M)에 문서화되어 있습니다——Kokoro 릴리스마다 API가 변경되었으므로 배포 전에 현재 버전을 확인하십시오. Piper 1.9.0부터 Python 패키지 이름은 `piper_tts`입니다. `import piper`와 
+- **GPL-3.0 라이선스는 Piper 소프트웨어에 적용되며, 모든 음성에 적용되는 것은 아닙니다.** [piper-voices 저장소](https://huggingface.co/rhasspy/piper-voices/tree/main)의 각 음성에는 데이터세트 라이선스를 명시한 MODEL_CARD가 있습니다. 예를 들어 `de_DE-thorsten`은 CC0, `fr_FR-siwis`는 CC BY 4.0이지만, `en_US-ryan`, `ko_KR-kss`, `ja_JP-hi_fi_captain`은 CC BY-NC-SA 4.0(비상
+- 소프트웨어는 GPL-3.0-or-later에 따라 상업적으로 사용할 수 있으며, 이 라이선스는 주로 Piper 자체나 수정 버전을 배포할 때 조건을 부과합니다. 음성은 별개의 문제입니다. `en_US-ryan`이나 `ko_KR-kss`처럼 MODEL_CARD에 비상업용 라이선스를 명시한 음성이 있습니다. 사용하려는 음성의 카드를 확인하십시오. 이는 법률 자문이 아닙니다.
+- **참조 음성을 이용한 제로샷 스타일 전이.** Piper와 Kokoro는 이 기능을 제공하지 않습니다. PromptQuorum의 [StyleTTS 2 리뷰](/ko/power-local-llm/styletts-2-review)는 Kokoro와 관련된 아키텍처를 가지며 LibriTTS 체크포인트로 이를 지원하는 모델을 다룹니다.
+- 영어 내레이션, 참조 음성 기반 제로샷 스타일 전이
+- Piper의 현재 활발히 관리되는 저장소(OHF-Voice/piper1-gpl)는 GPL-3.0-or-later 라이선스입니다. 원래의, 현재는 아카이브된 rhasspy/piper 저장소는 MIT 라이선스였습니다. GPL-3.0은 수정 여부와 관계없이 Piper 자체를 배포할 때 소스 코드 제공 같은 조건을 부과합니다. 본인이 사용하는 것만으로는 조건이 발생하지 않습니다. 자신의 애플리케이션에 어디까지 미치는지는 연결 방식에 따라 다르므로, 배포 전에 법률 자문을 받으십시오.
+- GitHub의 최신 릴리스는 2026년 12월 11일에 공개된 [Piper 1.9.1](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1)입니다. 1.9 시리즈에서 Python 패키지 이름이 piper_tts로 바뀌었습니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Python에서 Kokoro로 음성 합성을 하려면 어떻게 합니까?
+- Python 3.10~3.12에서 pip install kokoro soundfile로 설치하고, 영어의 예비 처리와 일부 언어에 쓰이는 espeak-ng도 설치합니다. 언어 코드로 KPipeline을 만들고 텍스트와 음성 이름을 전달한 뒤, 반환되는 각 구간을 24 kHz 오디오로 저장합니다. [Kokoro README](https://github.com/hexgrad/kokoro)에는 속도 설정, 긴 텍스트 분할 패턴, 추가 패키지 misaki[ja]와 misaki[zh], Apple Silicon GPU용 대체 변수도 나와 있
+- Piper와 Kokoro는 한국어를 지원합니까?
+- Kokoro의 [음성 목록](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)에는 한국어가 없습니다(독일어도 없음). Piper의 [음성 카탈로그](https://huggingface.co/rhasspy/piper-voices/tree/main)에는 한국어 음성 ko_KR-kss가 있으며 Piper 1.5 이상이 필요합니다. 이 음성의 MODEL_CARD 라이선스는 CC BY-NC-SA 4.0(비상업용)이므로 상업적 이용에는 적합하지 않습니다.
+- Piper와 Kokoro의 대안은 무엇입니까?
+- 짧은 샘플로 목소리를 복제하려면 XTTS v2(모델 라이선스 비상업용), 웃음 같은 비언어 소리는 Bark, 영어 참조 음성의 스타일 전이는 StyleTTS 2, 로컬 AI 대신 유료 클라우드 API를 원하면 ElevenLabs입니다. 위의 대안 표에 링크가 있습니다.
+- 아닙니다. Kokoro는 텍스트를 음성으로 바꾸는 음성 합성 모델이며 답변을 생성하지 않습니다. 음성 비서를 만들려면 답변을 작성하는 로컬 LLM과 마이크 입력을 받아쓰는 음성 인식 모델을 함께 사용합니다.
+- Piper와 Kokoro는 정확히 같은 용도를 두고 경쟁하지 않습니다. 제약이 하드웨어일 때——Raspberry Pi, 임베디드 기기, CPU만으로 즉각 응답해야 하는 음성 비서——Piper가 올바른 선택이며, 수정된 Piper 소스 코드를 재배포하지 않는 한 그 GPL-3.0-or-later 라이선스는 상업적 이용을 허용하며, Piper 자체를 배포할 때는 조건이 있습니다. 제약이 오디오 품질일 때는 Kokoro가 올바른 선택입니다. 8,200만 파라미터임에도 여전히 작고 CPU 친화적이지만, 커뮤니티 청취 비교에서는 일관되게 P
+- [Hugging Face의 piper-voices](https://huggingface.co/rhasspy/piper-voices/tree/main): 음성 파일과 각 음성의 MODEL_CARD 라이선스.
+- [Kokoro VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md): 언어별 음성.
+- [PyPI의 kokoro](https://pypi.org/project/kokoro/): 패키지 버전과 지원 Python 버전.
+- [StyleTTS 2 리뷰](/ko/power-local-llm/styletts-2-review) — Kokoro와 유사한 기본 아키텍처를 가진, 관련된 고품질의 TTS 모델.
