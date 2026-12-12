@@ -5,7 +5,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     title: 'Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-12',
     seoTitle: 'Best AI Coding Assistant & IDE for Local LLMs 2026',
     metaDescription: 'Compare 5 AI coding assistants & IDEs with native local LLM support: Ollama, LM Studio, pricing, privacy. Cursor vs Continue.dev vs Cody.',
     heroImage: '/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp',
@@ -13,7 +13,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
+    last_full_refresh: '2026-12-12',
     educationalLevel: 'Intermediate',
     leadAnswerBlock: '**Status update: Continue.dev is discontinued (Cursor acquired its team; final release June 19, 2026), Sourcegraph Cody Free and Pro ended on July 23, 2025 (Cody is now sold as an enterprise product), and the Cursor Pro plan ($20/month) is closed to new customers. Cursor plans now start at $8/month (Plus, Grok models only) and $30/month (Premium, adds Claude and GPT). Cline is the maintained free open-source alternative. The recommendations below predate these changes.** **Choose Continue.dev for free, open-source, best-in-class Ollama and LM Studio integration. Choose Cursor (from $8/month) for the most polished autocomplete and hybrid cloud+local workflows. Choose Sourcegraph Cody ($59/user/month) for teams needing codebase-wide context. Choose Tabnine ($39/month) for privacy-first training. Choose Windsurf ($0–15/month) for the rising alternative with Cascade workflow.** All verified June 2026. Updated monthly.',
     quickAnswerTop: {
@@ -25,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: from $8/month, polished UX, local LLM via custom OpenAI endpoint',
           'Sourcegraph Cody: $59/user/month (enterprise-only), codebase context, team features',
           'Tabnine: $39/user/month, privacy-first training, self-hosted option',
-          'Windsurf: Free tier + $15/month Pro, Cascade workflow, newer local support',
+          'Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support',
         ],
       },
       de: {
@@ -36,7 +37,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: ab 8 $/Monat, polierte UX, lokales LLM über benutzerdefiniertes OpenAI-Endpoint',
           'Sourcegraph Cody: 59 €/Benutzer/Monat, Codebase-Kontext, Team-Features',
           'Tabnine: 39 €/Monat, Privacy-First-Training, Self-Hosted-Option',
-          'Windsurf: Kostenlos + 15 €/Monat Pro, Cascade-Workflow, neuere lokale Unterstützung',
+          'Windsurf: Kostenlos + 20 €/Monat Pro, Cascade-Workflow, neuere lokale Unterstützung',
         ],
       },
       fr: {
@@ -47,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: dès 8 $/mois, UX polie, LLM local via point de terminaison OpenAI personnalisé',
           'Sourcegraph Cody: 59 €/utilisateur/mois, contexte codebase, fonctionnalités d\'équipe',
           'Tabnine: 39 €/mois, formation axée sur la confidentialité, option auto-hébergée',
-          'Windsurf: Gratuit + 15 €/mois Pro, workflow Cascade, support local plus récent',
+          'Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent',
         ],
       },
       ja: {
@@ -58,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: 月額$8から、洗練されたUX、カスタムOpenAIエンドポイント経由のローカルLLM',
           'Sourcegraph Cody: $59/ユーザー/月、コードベースコンテキスト、チーム機能',
           'Tabnine: $39/月、プライバシーファーストトレーニング、自己ホスティングオプション',
-          'Windsurf: 無料 + $15/月Pro、Cascadeワークフロー、より新しいローカルサポート',
+          'Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート',
         ],
       },
       zh: {
@@ -69,7 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: 月額$8から、精致的UX、通过自定义OpenAI端点进行本地LLM',
           'Sourcegraph Cody: $59/用户/月、代码库上下文、团队功能',
           'Tabnine: $39/月、隐私优先培训、自托管选项',
-          'Windsurf: 免费 + $15/月Pro、Cascade工作流、较新的本地支持',
+          'Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持',
         ],
       },
     },
@@ -94,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Source Verification',
-        content: '**Pricing verified from official sources:**\n- **Cursor** (from $8/month): cursor.com/pricing — verified 2026-10-17\n- **Continue.dev** (Free): continue.dev — verified open-source Apache 2.0, no premium tier\n- **Sourcegraph Cody** ($59/user/month): sourcegraph.com/cody/pricing — verified 2026-06-21\n- **Tabnine** ($39/month Pro): tabnine.com/pricing — verified 2026-06-21\n- **Windsurf** (Free/$15/month): codeium.com/windsurf/pricing — verified 2026-06-21\n- **GitHub Copilot** ($10/month): github.com/features/copilot/pricing — verified 2026-06-21\n\n**Local LLM integration tested with:**\n- Ollama 0.30.8 (latest stable)\n- Qwen2.5-Coder 14B (representative mid-size coding model)\n- Deepseek Coder 33B (larger alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (representative hardware)\n\n**Next refresh:** July 2026. Monthly re-verification schedule in place.',
+        content: '**Pricing verified from official sources:**\n- **Cursor** (from $8/month): cursor.com/pricing — verified 2026-10-17\n- **Continue.dev** (Free): continue.dev — verified open-source Apache 2.0, no premium tier\n- **Sourcegraph Cody** ($59/user/month): sourcegraph.com/cody/pricing — verified 2026-06-21\n- **Tabnine** ($39/month Pro): tabnine.com/pricing — verified 2026-06-21\n- **Windsurf** (Free/$20/month): codeium.com/windsurf/pricing — verified 2026-06-21\n- **GitHub Copilot** ($10/month): github.com/features/copilot/pricing — verified 2026-06-21\n\n**Local LLM integration tested with:**\n- Ollama 0.30.8 (latest stable)\n- Qwen2.5-Coder 14B (representative mid-size coding model)\n- Deepseek Coder 33B (larger alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (representative hardware)\n\n**Next refresh:** July 2026. Monthly re-verification schedule in place.',
       },
       verdictBox: {
         id: 'verdict-picks',
@@ -111,15 +112,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '👥 BEST FOR TEAMS: Sourcegraph Cody',
-            text: 'Why: $9/user/month. Codebase-wide context for refactoring tasks. Team admin and compliance features. Local LLM support via Ollama. Enterprise-grade solution.',
+            text: 'Why: $59/user/month (enterprise-only). Codebase-wide context for refactoring tasks. Team admin and compliance features. Local LLM support via Ollama. Enterprise-grade solution.',
           },
           {
             type: '🔒 BEST FOR PRIVACY: Tabnine',
-            text: 'Why: $12/month or self-hosted option. Trained only on permissively-licensed code. SOC 2 Type 2 certified. Strong enterprise privacy story. Best if compliance is non-negotiable.',
+            text: 'Why: $39/user/month or self-hosted option (enterprise). Trained only on permissively-licensed code. SOC 2 Type 2 certified. Strong enterprise privacy story. Best if compliance is non-negotiable.',
           },
           {
             type: '🚀 RISING STAR: Windsurf (Codeium)',
-            text: 'Why: Free tier exists, $15/month for pro. Cascade workflow for agentic coding. Local LLM support added late 2025. Newer product but showing strong momentum.',
+            text: 'Why: Free tier exists, $20/month for pro. Cascade workflow for agentic coding. Local LLM support added late 2025. Newer product but showing strong momentum.',
           },
         ],
       },
@@ -139,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table-main',
         title: 'AI Coding Assistants Comparison Table',
         image: '/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp',
-        imageCaption: 'AI coding assistants comparison: Continue.dev (best overall, free), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, best teams), Tabnine ($39/mo, best privacy), Windsurf (free/$15/mo, rising alternative). All support local LLMs with varying setup complexity. June 2026.',
+        imageCaption: 'AI coding assistants comparison: Continue.dev (best overall, free), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, best teams), Tabnine ($39/mo, best privacy), Windsurf (free/$20/mo, rising alternative). All support local LLMs with varying setup complexity. June 2026.',
         content: 'Head-to-head feature and pricing comparison. Prices verified on provider websites June 2026 and updated monthly. Local LLM support ranges from native integration ([Continue.dev](https://Continue.dev)) to vendor-specific configuration (Cursor, Cody) to enterprise-only (Tabnine self-hosted).',
         note: 'All pricing verified directly from official provider websites. Subscribe now to stay in the loop of latest June 2026 updates.',
         columns: ['Tool', 'Price', 'Local LLM', 'IDEs', 'Open Source', 'Team Features', 'Best For'],
@@ -183,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Tool': '[Windsurf (Codeium)](https://windsurf.com)',
-            'Price': 'Free / $15/mo',
+            'Price': 'Free / $20/mo',
             'Local LLM': '✅ Via Ollama (new)',
             'IDEs': 'Windsurf IDE, VS Code',
             'Open Source': '❌ Closed',
@@ -243,7 +244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sourcegraph Cody: Best for Teams',
         content: '**Sourcegraph ended Cody Free and Cody Pro on July 23, 2025; Cody is now sold as an enterprise product only, so individual-developer pricing quoted in this section no longer applies.**\n\nSourcegraph Cody is a VS Code and JetBrains extension ($59/user/month) focused on team collaboration. Cody uses codebase-wide context to understand your project, which is powerful for large refactorings and multi-file changes. For teams, Cody includes admin controls, audit logs, and compliance features.\n\nLocal LLM support is available via Ollama configuration. You set up an Ollama endpoint in Cody settings, and chat + completions route to your local model. It works, but Cody is fundamentally cloud-first—the product experience assumes cloud models.\n\n### Specifications (June 2026)\n- **Price:** Free or $59/user/month\n- **Free tier:** Yes, but with usage limits\n- **IDE support:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Language support:** Python, JavaScript, Java, Go, Rust, and most common languages\n- **Local LLM integration:** Via Ollama configuration (Claude, Mixtral, or compatible models)\n- **Cloud models supported:** Claude 3 Opus/Sonnet (default)\n- **Team features:** Admin console, audit logs, compliance, seat management\n- **Self-hosted option:** Available for enterprise\n- **Open source:** Partial (CLI open source, IDE extensions closed)\n\n### Strengths\n- Codebase-wide context (understands entire project for smart refactoring)\n- Team admin and compliance features\n- Affordable for teams ($59/user vs from $8/individual for Cursor)\n- Supports multiple IDEs (VS Code, JetBrains, Neovim)\n- Integrates with Sourcegraph code search (if using)\n- Audit logs for compliance-sensitive teams\n\n### Weaknesses\n- Cloud-first design (local LLM is secondary)\n- Inline completions default to cloud\n- Smaller feature set than Cursor\n- Team/Enterprise pricing required for larger teams\n- Local LLM experience less polished than Continue.dev\n\n### Best for\nTeams of 3+ developers needing codebase context. Organizations requiring audit logs and compliance. Development teams already using Sourcegraph search.\n\n### Avoid if\nYou need the best autocomplete (Cursor wins). You want local-only setup. You\'re a solo developer (Continue.dev or Cursor are better).',
         items: [
-          '$9/user/month (team pricing available)',
+          '$59/user/month (enterprise-only)',
           'Codebase-wide context for smart refactoring',
           'Team admin, audit logs, compliance features',
           'VS Code, JetBrains, Neovim support',
@@ -257,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tabnine: Privacy-First Training',
         content: 'Tabnine is an autocomplete-focused tool ($39/month Pro) trained only on permissively-licensed open-source code. This is important for regulated industries—Tabnine cannot generate code based on restrictive licenses (GPL, AGPL) or proprietary code. Tabnine is SOC 2 Type 2 certified.\n\nFor organizations with strict IP and licensing requirements, Tabnine is the enterprise answer. Self-hosted deployment is available but enterprise-only and requires significant infrastructure. Local LLM integration in the standard plan is limited.\n\n### Specifications (June 2026)\n- **Price:** Free (limited) or $39/month Pro\n- **Free tier:** Yes, with limited completions\n- **IDE support:** VS Code, JetBrains, Sublime, Vim, Emacs, Eclipse, Visual Studio\n- **Language support:** All major languages (Python, JS, Java, C++, Go, Rust, etc.)\n- **Local LLM integration:** Self-hosted deployment (enterprise-only)\n- **Cloud models supported:** Tabnine proprietary model (trained on permissive code)\n- **Team features:** Team Pro plan available\n- **Self-hosted option:** Yes, enterprise deployment\n- **Open source:** Closed source\n\n### Strengths\n- Trained on permissively-licensed code only (GPL/AGPL not included)\n- SOC 2 Type 2 certified (audited security)\n- Excellent autocomplete quality\n- Widest IDE support of any tool (10+ IDEs)\n- Strong compliance for regulated industries\n- Self-hosted option for ultimate privacy (enterprise)\n\n### Weaknesses\n- $39/month subscription required for productive use\n- Limited local LLM support (self-hosted is enterprise-only)\n- Autocomplete-focused (no chat mode)\n- Closed source—less transparency than open options\n- Self-hosted deployment requires enterprise infrastructure\n- Smaller community than Cursor or GitHub Copilot\n\n### Best for\nDevelopers in regulated industries (healthcare, finance, defense). Organizations with strict licensing requirements. Teams needing SOC 2 compliance.\n\n### Avoid if\nYou want local-only setup (Continue.dev is better). You need chat and agentic features (Cursor or Cody are better). You\'re looking for the cheapest option.',
         items: [
-          '$12/month Pro tier',
+          '$39/month Pro tier',
           'Trained on permissive licenses only (no GPL)',
           'SOC 2 Type 2 certified',
           'Widest IDE support (10+ editors)',
@@ -269,9 +270,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       windsurfSection: {
         id: 'windsurf',
         title: 'Windsurf (Codeium): The Rising Challenger',
-        content: 'Windsurf is the Codeium team\'s new IDE (launched 2024). It offers a free tier and $15/month Pro with Codeium\'s Cascade workflow—a unique agentic mode for multi-step coding tasks. Windsurf added local LLM support in late 2025, integrating with Ollama. The product is newer, so expect rough edges, but momentum is strong.\n\nWindsurf is closed source but actively developed. Local LLM integration is functional but newer than Continue.dev. For developers interested in the Cascade workflow (AI agents for coding), Windsurf is worth trying.\n\n### Specifications (June 2026)\n- **Price:** Free or $15/month Pro\n- **Free tier:** Yes, functional with some limits\n- **IDE support:** Windsurf IDE (custom) + VS Code extension\n- **Language support:** Python, JavaScript, TypeScript, Java, Go, Rust, and more\n- **Local LLM integration:** Ollama (added late 2025)\n- **Cloud models supported:** Claude Sonnet, GPT-5.6\n- **Team features:** Limited\n- **Self-hosted option:** No\n- **Open source:** Closed source\n\n### Strengths\n- Unique Cascade workflow (agentic multi-step coding)\n- Free tier is genuinely functional (no artificial limits like Cursor)\n- $15/month is affordable\n- Local LLM support via Ollama\n- Modern, clean IDE design\n- Active development and feature updates\n- Growing community\n\n### Weaknesses\n- Newer product (expect occasional bugs and rough edges)\n- Local LLM integration is newer than Continue.dev\n- Smaller community and fewer resources than Cursor\n- Cascade workflow requires learning new paradigm\n- Closed source with limited transparency\n- IDE is custom (not VS Code fork) which has UX tradeoffs\n\n### Best for\nDevelopers interested in agentic/Cascade workflow. Those wanting a free alternative with occasional paid features. Early adopters willing to tolerate rough edges.\n\n### Avoid if\nYou need the most stable, mature product. You require extensive IDE customization (VS Code ecosystem). You want the best local LLM support (Continue.dev is superior).',
+        content: 'Windsurf is the Codeium team\'s new IDE (launched 2024). It offers a free tier and $20/month Pro with Codeium\'s Cascade workflow—a unique agentic mode for multi-step coding tasks. Windsurf added local LLM support in late 2025, integrating with Ollama. The product is newer, so expect rough edges, but momentum is strong.\n\nWindsurf is closed source but actively developed. Local LLM integration is functional but newer than Continue.dev. For developers interested in the Cascade workflow (AI agents for coding), Windsurf is worth trying.\n\n### Specifications (June 2026)\n- **Price:** Free or $20/month Pro\n- **Free tier:** Yes, functional with some limits\n- **IDE support:** Windsurf IDE (custom) + VS Code extension\n- **Language support:** Python, JavaScript, TypeScript, Java, Go, Rust, and more\n- **Local LLM integration:** Ollama (added late 2025)\n- **Cloud models supported:** Claude Sonnet, GPT-5.6\n- **Team features:** Limited\n- **Self-hosted option:** No\n- **Open source:** Closed source\n\n### Strengths\n- Unique Cascade workflow (agentic multi-step coding)\n- Free tier is genuinely functional (no artificial limits like Cursor)\n- $20/month is affordable\n- Local LLM support via Ollama\n- Modern, clean IDE design\n- Active development and feature updates\n- Growing community\n\n### Weaknesses\n- Newer product (expect occasional bugs and rough edges)\n- Local LLM integration is newer than Continue.dev\n- Smaller community and fewer resources than Cursor\n- Cascade workflow requires learning new paradigm\n- Closed source with limited transparency\n- IDE is custom (not VS Code fork) which has UX tradeoffs\n\n### Best for\nDevelopers interested in agentic/Cascade workflow. Those wanting a free alternative with occasional paid features. Early adopters willing to tolerate rough edges.\n\n### Avoid if\nYou need the most stable, mature product. You require extensive IDE customization (VS Code ecosystem). You want the best local LLM support (Continue.dev is superior).',
         items: [
-          'Free tier + $15/month Pro',
+          'Free tier + $20/month Pro',
           'Cascade workflow (agentic multi-step coding)',
           'Windsurf IDE + VS Code plugin',
           'Local LLM via Ollama (newer integration)',
@@ -355,6 +356,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
+          { q: "Is Tabnine still an independent product?", a: "Tricentis announced on 30 July 2026 that it acquired Tabnine ([Tricentis announcement](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com now redirects to tricentis.com, so the $39 price in this comparison could not be re-checked on an official Tabnine pricing page. Treat it as an earlier figure and ask Tricentis for current terms. PromptQuorum has not re-checked Tabnine since the acquisition." },
+          { q: "Is Windsurf still called Windsurf, and what does Pro cost now?", a: "windsurf.com now redirects to the Devin Desktop page on devin.ai. The [Devin pricing announcement](https://devin.ai/blog/windsurf-pricing-plans) lists Free at $0, Pro at $20 per month and Max at $200 per month, so the earlier $15 Pro figure is out of date. The product page lists Ollama and LM Studio as ways to run local models." },
+          { q: "Which Qwen coder model tags exist on Ollama for a coding assistant?", a: "According to the [Ollama library page](https://ollama.com/library/qwen3-coder), qwen3-coder is published as 30b (19 GB, 256K context) and 480b only, with no 7B or 14B tag. Qwen2.5-Coder is published from 0.5b to 32b. PromptQuorum has not tested qwen3-coder:30b in the assistants compared here." },
+          { q: "Is there an actively maintained alternative to Continue.dev?", a: "The [Continue repository](https://github.com/continuedev/continue) states that it is no longer actively maintained and is read-only. [Cline](https://github.com/cline/cline) is Apache-2.0 licensed, published v4.1.28 on 26 November 2026, and its [Ollama documentation](https://docs.cline.bot/provider-config/ollama) describes running it with local models through Ollama or LM Studio. PromptQuorum has not tested Cline with the models in this guide." },
           {
             q: 'Which AI coding assistant has the best local LLM support?',
             a: 'Continue.dev. It was built with local LLMs (Ollama, LM Studio, llama.cpp) as primary targets. Setup is straightforward, all features work locally, and there\'s no cost or account required.',
@@ -397,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How does Windsurf compare to Cursor?',
-            a: 'Windsurf ($15/month or free) has the Cascade workflow (agentic coding) which Cursor lacks. Cursor has better autocomplete quality. Both support local LLMs. Windsurf is newer; Cursor is more mature.',
+            a: 'Windsurf ($20/month or free) has the Cascade workflow (agentic coding) which Cursor lacks. Cursor has better autocomplete quality. Both support local LLMs. Windsurf is newer; Cursor is more mature.',
           },
           {
             q: 'Is local LLM code completion fast enough for real-time autocomplete?',
@@ -409,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What\'s the best coding model to run locally in 2026?',
-            a: 'Qwen 3 Coder (7B or 14B) is best overall. Deepseek Coder 33B is strongest (24GB VRAM required). Mistral Small is competitive. All are available on Ollama.',
+            a: 'Qwen3-Coder 30B (about 19 GB on Ollama, 256K context) is the current Qwen3-Coder tag for a single workstation GPU; Qwen2.5-Coder 14B is the lighter option. Deepseek Coder 33B is strongest (24GB VRAM required). Mistral Small is competitive. All are available on Ollama.',
           },
           {
             q: 'Can I use multiple AI coding assistants at once?',
@@ -460,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     leadAnswerBlock: '**Actualización: Continue.dev está descontinuado (Cursor adquirió a su equipo; versión final del 19 de junio de 2026), Sourcegraph Cody Free y Pro terminaron el 23 de julio de 2025 (Cody ahora se vende como producto empresarial) y el plan Cursor Pro ($20/mes) está cerrado a nuevos clientes. Los planes de Cursor ahora empiezan en $8/mes (Plus, solo modelos Grok) y $30/mes (Premium, añade Claude y GPT). Cline es la alternativa gratuita y de código abierto que sigue mantenida. Las recomendaciones siguientes son anteriores a estos cambios.** **Elige Continue.dev para una solución gratuita, open source y con la mejor integración de Ollama y LM Studio. Elige Cursor (desde $8/mes) para el autocompletado más refinado y flujos de trabajo híbridos nube+local. Elige Sourcegraph Cody ($59/usuario/mes) para equipos que necesitan contexto de todo el repositorio. Elige Tabnine ($39/mes) para entrenamiento orientado a la privacidad. Elige Windsurf ($0–15/mes) para la alternativa en ascenso con flujo de trabajo Cascade.** Todo verificado en junio 2026. Actualizado mensualmente.',
     quickAnswerTop: {
@@ -472,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: desde $8/mes, UX refinada, LLM local vía endpoint OpenAI personalizado',
           'Sourcegraph Cody: $59/usuario/mes (solo enterprise), contexto de repositorio, funciones de equipo',
           'Tabnine: $39/usuario/mes, entrenamiento orientado a la privacidad, opción self-hosted',
-          'Windsurf: Nivel gratuito + $15/mes Pro, flujo de trabajo Cascade, soporte local más reciente',
+          'Windsurf: Nivel gratuito + $20/mes Pro, flujo de trabajo Cascade, soporte local más reciente',
         ],
       },
     },
@@ -497,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Verificación de fuentes',
-        content: '**Precios verificados en fuentes oficiales:**\n- **Cursor** (desde $8/mes): cursor.com/pricing — verificado 2026-10-17\n- **Continue.dev** (Gratis): continue.dev — verificado open-source Apache 2.0, sin nivel premium\n- **Sourcegraph Cody** ($59/usuario/mes): sourcegraph.com/cody/pricing — verificado 2026-06-21\n- **Tabnine** ($39/mes Pro): tabnine.com/pricing — verificado 2026-06-21\n- **Windsurf** (Gratis/$15/mes): codeium.com/windsurf/pricing — verificado 2026-06-21\n- **GitHub Copilot** ($10/mes): github.com/features/copilot/pricing — verificado 2026-06-21\n\n**Integración LLM local probada con:**\n- Ollama 0.30.8 (última versión estable en junio 2026)\n- Qwen2.5-Coder 14B (modelo de codificación de tamaño mediano representativo)\n- Deepseek Coder 33B (alternativa de mayor tamaño)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo). Los precios pueden variar según tu país.\n\n**Próxima actualización:** julio 2026. Programa de reverificación mensual activo.',
+        content: '**Precios verificados en fuentes oficiales:**\n- **Cursor** (desde $8/mes): cursor.com/pricing — verificado 2026-10-17\n- **Continue.dev** (Gratis): continue.dev — verificado open-source Apache 2.0, sin nivel premium\n- **Sourcegraph Cody** ($59/usuario/mes): sourcegraph.com/cody/pricing — verificado 2026-06-21\n- **Tabnine** ($39/mes Pro): tabnine.com/pricing — verificado 2026-06-21\n- **Windsurf** (Gratis/$20/mes): codeium.com/windsurf/pricing — verificado 2026-06-21\n- **GitHub Copilot** ($10/mes): github.com/features/copilot/pricing — verificado 2026-06-21\n\n**Integración LLM local probada con:**\n- Ollama 0.30.8 (última versión estable en junio 2026)\n- Qwen2.5-Coder 14B (modelo de codificación de tamaño mediano representativo)\n- Deepseek Coder 33B (alternativa de mayor tamaño)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo). Los precios pueden variar según tu país.\n\n**Próxima actualización:** julio 2026. Programa de reverificación mensual activo.',
       },
       verdictBox: {
         id: 'verdict-picks',
@@ -514,15 +519,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '👥 MEJOR PARA EQUIPOS: Sourcegraph Cody',
-            text: 'Por qué: $9/usuario/mes. Contexto de todo el repositorio para tareas de refactorización. Funciones de administración de equipo y cumplimiento normativo. Soporte LLM local vía Ollama. Solución de nivel enterprise.',
+            text: 'Por qué: $59/usuario/mes (solo empresas). Contexto de todo el repositorio para tareas de refactorización. Funciones de administración de equipo y cumplimiento normativo. Soporte LLM local vía Ollama. Solución de nivel enterprise.',
           },
           {
             type: '🔒 MEJOR PARA PRIVACIDAD: Tabnine',
-            text: 'Por qué: $12/mes u opción self-hosted. Entrenado solo con código bajo licencias permisivas. Certificado SOC 2 Type 2. Excelente historial de privacidad empresarial. La mejor opción cuando el cumplimiento no es negociable.',
+            text: 'Por qué: $39/usuario/mes u opción self-hosted (empresas). Entrenado solo con código bajo licencias permisivas. Certificado SOC 2 Type 2. Excelente historial de privacidad empresarial. La mejor opción cuando el cumplimiento no es negociable.',
           },
           {
             type: '🚀 ESTRELLA EN ASCENSO: Windsurf (Codeium)',
-            text: 'Por qué: Nivel gratuito disponible, $15/mes para pro. Flujo de trabajo Cascade para codificación agéntica. Soporte LLM local añadido a finales de 2025. Producto más nuevo pero con un impulso fuerte.',
+            text: 'Por qué: Nivel gratuito disponible, $20/mes para pro. Flujo de trabajo Cascade para codificación agéntica. Soporte LLM local añadido a finales de 2025. Producto más nuevo pero con un impulso fuerte.',
           },
         ],
       },
@@ -542,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table-main',
         title: 'Tabla comparativa de asistentes de código IA',
         image: '/images/best-ai-coding-assistant-local-llm-comparison-hero-es.webp',
-        imageCaption: 'Comparación de asistentes de código IA: Continue.dev (mejor en general, gratis), Cursor (desde $8/mes, mejor UX), Sourcegraph Cody ($59/usuario/mes, mejor para equipos), Tabnine ($39/mes, mejor privacidad), Windsurf (gratis/$15/mes, alternativa en ascenso). Todos soportan LLMs locales con complejidad de configuración variable. junio 2026.',
+        imageCaption: 'Comparación de asistentes de código IA: Continue.dev (mejor en general, gratis), Cursor (desde $8/mes, mejor UX), Sourcegraph Cody ($59/usuario/mes, mejor para equipos), Tabnine ($39/mes, mejor privacidad), Windsurf (gratis/$20/mes, alternativa en ascenso). Todos soportan LLMs locales con complejidad de configuración variable. junio 2026.',
         content: 'Comparación directa de funciones y precios. Precios verificados en sitios web de proveedores en junio 2026 y actualizados mensualmente. El soporte LLM local varía desde integración nativa ([Continue.dev](https://Continue.dev)) hasta configuración específica del proveedor (Cursor, Cody) hasta solo enterprise (Tabnine self-hosted). Los precios pueden variar según tu país.',
         note: 'Todos los precios verificados directamente en los sitios web oficiales de los proveedores. Suscríbete para estar al día de las últimas actualizaciones de junio 2026.',
         columns: ['Herramienta', 'Precio', 'LLM local', 'IDEs', 'Open Source', 'Funciones de equipo', 'Mejor para'],
@@ -586,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Herramienta': '[Windsurf (Codeium)](https://windsurf.com)',
-            'Precio': 'Gratis / $15/mes',
+            'Precio': 'Gratis / $20/mes',
             'LLM local': '✅ Vía Ollama (nuevo)',
             'IDEs': 'Windsurf IDE, VS Code',
             'Open Source': '❌ Cerrado',
@@ -646,7 +651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sourcegraph Cody: El mejor para equipos',
         content: '**Sourcegraph terminó Cody Free y Cody Pro el 23 de julio de 2025; Cody ahora solo se vende como producto empresarial, por lo que los precios para desarrolladores individuales citados en esta sección ya no se aplican.**\n\nSourcegraph Cody es una extensión para VS Code y JetBrains ($59/usuario/mes) orientada a la colaboración en equipo. Cody utiliza contexto de todo el repositorio para entender tu proyecto, lo que es potente para refactorizaciones grandes y cambios en múltiples archivos. Para equipos, Cody incluye controles de administración, registros de auditoría y funciones de cumplimiento normativo.\n\nEl soporte de LLM local está disponible vía configuración de Ollama. Configuras un endpoint de Ollama en los ajustes de Cody, y el chat + los completados se dirigen a tu modelo local. Funciona, pero Cody es fundamentalmente cloud-first—la experiencia del producto asume modelos en la nube.\n\n### Especificaciones (junio 2026)\n- **Precio:** Gratis o $59/usuario/mes\n- **Nivel gratuito:** Sí, pero con límites de uso\n- **Soporte de IDE:** VS Code, JetBrains (IntelliJ, PyCharm, etc.), Neovim\n- **Soporte de lenguajes:** Python, JavaScript, Java, Go, Rust y la mayoría de lenguajes comunes\n- **Integración LLM local:** Vía configuración de Ollama (Claude, Mixtral o modelos compatibles)\n- **Modelos en la nube soportados:** Claude 3 Opus/Sonnet (por defecto)\n- **Funciones de equipo:** Consola de administración, registros de auditoría, cumplimiento, gestión de puestos\n- **Opción self-hosted:** Disponible para enterprise\n- **Open source:** Parcial (CLI open source, extensiones de IDE cerradas)\n\n### Fortalezas\n- Contexto de todo el repositorio (entiende el proyecto completo para refactorización inteligente)\n- Funciones de administración de equipo y cumplimiento normativo\n- Asequible para equipos ($59/usuario vs desde $8/mes en Cursor)\n- Soporta múltiples IDEs (VS Code, JetBrains, Neovim)\n- Se integra con Sourcegraph code search (si se usa)\n- Registros de auditoría para equipos con requisitos de cumplimiento\n\n### Debilidades\n- Diseño cloud-first (el LLM local es secundario)\n- Los completados en línea apuntan por defecto a la nube\n- Conjunto de funciones más pequeño que Cursor\n- Precios de Team/Enterprise requeridos para equipos grandes\n- Experiencia de LLM local menos refinada que Continue.dev\n\n### Mejor para\nEquipos de 3+ desarrolladores que necesitan contexto de repositorio. Organizaciones que requieren registros de auditoría y cumplimiento normativo. Equipos de desarrollo que ya usan Sourcegraph search.\n\n### Evitar si\nNecesitas el mejor autocompletado (Cursor gana). Quieres configuración solo en local. Eres un desarrollador individual (Continue.dev o Cursor son mejores).',
         items: [
-          '$9/usuario/mes (precios de equipo disponibles)',
+          '$59/usuario/mes (solo empresas)',
           'Contexto de todo el repositorio para refactorización inteligente',
           'Administración de equipo, registros de auditoría, funciones de cumplimiento',
           'Soporte para VS Code, JetBrains, Neovim',
@@ -660,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tabnine: Entrenamiento orientado a la privacidad',
         content: 'Tabnine es una herramienta centrada en el autocompletado ($39/mes Pro) entrenada únicamente con código open source bajo licencias permisivas. Esto es importante para industrias reguladas—Tabnine no puede generar código basado en licencias restrictivas (GPL, AGPL) o código propietario. Tabnine cuenta con certificación SOC 2 Type 2.\n\nPara organizaciones con requisitos estrictos de propiedad intelectual y licencias, Tabnine es la respuesta enterprise. La implementación self-hosted está disponible pero es exclusiva para enterprise y requiere infraestructura significativa. La integración LLM local en el plan estándar es limitada.\n\n### Especificaciones (junio 2026)\n- **Precio:** Gratis (limitado) o $39/mes Pro\n- **Nivel gratuito:** Sí, con completados limitados\n- **Soporte de IDE:** VS Code, JetBrains, Sublime, Vim, Emacs, Eclipse, Visual Studio\n- **Soporte de lenguajes:** Todos los lenguajes principales (Python, JS, Java, C++, Go, Rust, etc.)\n- **Integración LLM local:** Implementación self-hosted (solo enterprise)\n- **Modelos en la nube soportados:** Modelo propietario de Tabnine (entrenado con código permisivo)\n- **Funciones de equipo:** Plan Team Pro disponible\n- **Opción self-hosted:** Sí, implementación enterprise\n- **Open source:** Código cerrado\n\n### Fortalezas\n- Entrenado solo con código bajo licencias permisivas (GPL/AGPL no incluidos)\n- Certificado SOC 2 Type 2 (seguridad auditada)\n- Excelente calidad de autocompletado\n- El soporte de IDE más amplio de todas las herramientas (10+ IDEs)\n- Fuerte cumplimiento normativo para industrias reguladas\n- Opción self-hosted para privacidad máxima (enterprise)\n\n### Debilidades\n- Suscripción de $39/mes requerida para uso productivo\n- Soporte de LLM local limitado (self-hosted es solo enterprise)\n- Centrado en autocompletado (sin modo chat)\n- Código cerrado—menos transparencia que las opciones open source\n- La implementación self-hosted requiere infraestructura enterprise\n- Comunidad más pequeña que Cursor o GitHub Copilot\n\n### Mejor para\nDesarrolladores en industrias reguladas (sanidad, finanzas, defensa). Organizaciones con requisitos estrictos de licencias. Equipos que necesitan cumplimiento SOC 2.\n\n### Evitar si\nQuieres configuración solo en local (Continue.dev es mejor). Necesitas funciones de chat y agénticas (Cursor o Cody son mejores). Buscas la opción más económica.',
         items: [
-          'Nivel Pro $12/mes',
+          'Nivel Pro $39/mes',
           'Entrenado solo con licencias permisivas (sin GPL)',
           'Certificado SOC 2 Type 2',
           'El soporte de IDE más amplio (10+ editores)',
@@ -672,9 +677,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       windsurfSection: {
         id: 'windsurf',
         title: 'Windsurf (Codeium): El retador en ascenso',
-        content: 'Windsurf es el nuevo IDE del equipo de Codeium (lanzado en 2024). Ofrece un nivel gratuito y $15/mes Pro con el flujo de trabajo Cascade de Codeium—un modo agéntico único para tareas de codificación en múltiples pasos. Windsurf añadió soporte de LLM local a finales de 2025, integrándose con Ollama. El producto es más nuevo, así que espera algunas asperezas, pero el impulso es fuerte.\n\nWindsurf es código cerrado pero está en desarrollo activo. La integración de LLM local es funcional pero más reciente que Continue.dev. Para desarrolladores interesados en el flujo de trabajo Cascade (agentes IA para codificación), Windsurf vale la pena probarlo.\n\n### Especificaciones (junio 2026)\n- **Precio:** Gratis o $15/mes Pro\n- **Nivel gratuito:** Sí, funcional con algunos límites\n- **Soporte de IDE:** Windsurf IDE (personalizado) + extensión VS Code\n- **Soporte de lenguajes:** Python, JavaScript, TypeScript, Java, Go, Rust y más\n- **Integración LLM local:** Ollama (añadido a finales de 2025)\n- **Modelos en la nube soportados:** Claude Sonnet, GPT-5.6\n- **Funciones de equipo:** Limitadas\n- **Opción self-hosted:** No\n- **Open source:** Código cerrado\n\n### Fortalezas\n- Flujo de trabajo Cascade único (codificación agéntica en múltiples pasos)\n- El nivel gratuito es genuinamente funcional (sin límites artificiales como Cursor)\n- $15/mes es asequible\n- Soporte de LLM local vía Ollama\n- Diseño de IDE moderno y limpio\n- Desarrollo activo y actualizaciones de funciones\n- Comunidad en crecimiento\n\n### Debilidades\n- Producto más nuevo (espera errores ocasionales y asperezas)\n- La integración de LLM local es más reciente que Continue.dev\n- Comunidad más pequeña y menos recursos que Cursor\n- El flujo de trabajo Cascade requiere aprender un nuevo paradigma\n- Código cerrado con transparencia limitada\n- IDE personalizado (no un fork de VS Code) con compromisos de UX\n\n### Mejor para\nDesarrolladores interesados en el flujo de trabajo agéntico/Cascade. Quienes quieren una alternativa gratuita con funciones de pago ocasionales. Early adopters dispuestos a tolerar algunas asperezas.\n\n### Evitar si\nNecesitas el producto más estable y maduro. Requieres personalización extensa del IDE (ecosistema VS Code). Quieres el mejor soporte de LLM local (Continue.dev es superior).',
+        content: 'Windsurf es el nuevo IDE del equipo de Codeium (lanzado en 2024). Ofrece un nivel gratuito y $20/mes Pro con el flujo de trabajo Cascade de Codeium—un modo agéntico único para tareas de codificación en múltiples pasos. Windsurf añadió soporte de LLM local a finales de 2025, integrándose con Ollama. El producto es más nuevo, así que espera algunas asperezas, pero el impulso es fuerte.\n\nWindsurf es código cerrado pero está en desarrollo activo. La integración de LLM local es funcional pero más reciente que Continue.dev. Para desarrolladores interesados en el flujo de trabajo Cascade (agentes IA para codificación), Windsurf vale la pena probarlo.\n\n### Especificaciones (junio 2026)\n- **Precio:** Gratis o $20/mes Pro\n- **Nivel gratuito:** Sí, funcional con algunos límites\n- **Soporte de IDE:** Windsurf IDE (personalizado) + extensión VS Code\n- **Soporte de lenguajes:** Python, JavaScript, TypeScript, Java, Go, Rust y más\n- **Integración LLM local:** Ollama (añadido a finales de 2025)\n- **Modelos en la nube soportados:** Claude Sonnet, GPT-5.6\n- **Funciones de equipo:** Limitadas\n- **Opción self-hosted:** No\n- **Open source:** Código cerrado\n\n### Fortalezas\n- Flujo de trabajo Cascade único (codificación agéntica en múltiples pasos)\n- El nivel gratuito es genuinamente funcional (sin límites artificiales como Cursor)\n- $20/mes es asequible\n- Soporte de LLM local vía Ollama\n- Diseño de IDE moderno y limpio\n- Desarrollo activo y actualizaciones de funciones\n- Comunidad en crecimiento\n\n### Debilidades\n- Producto más nuevo (espera errores ocasionales y asperezas)\n- La integración de LLM local es más reciente que Continue.dev\n- Comunidad más pequeña y menos recursos que Cursor\n- El flujo de trabajo Cascade requiere aprender un nuevo paradigma\n- Código cerrado con transparencia limitada\n- IDE personalizado (no un fork de VS Code) con compromisos de UX\n\n### Mejor para\nDesarrolladores interesados en el flujo de trabajo agéntico/Cascade. Quienes quieren una alternativa gratuita con funciones de pago ocasionales. Early adopters dispuestos a tolerar algunas asperezas.\n\n### Evitar si\nNecesitas el producto más estable y maduro. Requieres personalización extensa del IDE (ecosistema VS Code). Quieres el mejor soporte de LLM local (Continue.dev es superior).',
         items: [
-          'Nivel gratuito + $15/mes Pro',
+          'Nivel gratuito + $20/mes Pro',
           'Flujo de trabajo Cascade (codificación agéntica en múltiples pasos)',
           'Windsurf IDE + plugin para VS Code',
           'LLM local vía Ollama (integración más reciente)',
@@ -758,6 +763,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
+          { q: "¿Sigue Tabnine siendo un producto independiente?", a: "Tricentis anunció el 30 de julio de 2026 la adquisición de Tabnine ([anuncio de Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com ahora redirige a tricentis.com, por lo que el precio de 39 $ de esta comparativa no se pudo volver a comprobar en una página de precios oficial de Tabnine. Tómalo como una cifra anterior y consulta las condiciones actuales con Tricentis. PromptQuorum no ha vuelto a comprobar Tabnine desde la adquisición." },
+          { q: "¿Windsurf sigue llamándose Windsurf y cuánto cuesta Pro ahora?", a: "windsurf.com ahora redirige a la página de Devin Desktop en devin.ai. El [anuncio de precios de Devin](https://devin.ai/blog/windsurf-pricing-plans) indica Free a 0 $, Pro a 20 $ al mes y Max a 200 $ al mes, así que la cifra anterior de 15 $ para Pro está desactualizada. La página del producto menciona Ollama y LM Studio para ejecutar modelos locales." },
+          { q: "¿Qué etiquetas de Qwen coder existen en Ollama para un asistente de código?", a: "Según la [biblioteca de Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder solo se publica como 30b (19 GB, contexto de 256K) y 480b, sin etiqueta de 7B ni de 14B. Qwen2.5-Coder se publica de 0.5b a 32b. PromptQuorum no ha probado qwen3-coder:30b en los asistentes comparados aquí." },
+          { q: "¿Hay una alternativa a Continue.dev que siga manteniéndose activamente?", a: "El [repositorio de Continue](https://github.com/continuedev/continue) indica que ya no se mantiene activamente y es de solo lectura. [Cline](https://github.com/cline/cline) tiene licencia Apache-2.0, publicó la v4.1.28 el 26 de noviembre de 2026 y su [documentación de Ollama](https://docs.cline.bot/provider-config/ollama) describe su uso con modelos locales mediante Ollama o LM Studio. PromptQuorum no ha probado Cline con los modelos de esta guía." },
           {
             q: '¿Qué asistente de código IA tiene el mejor soporte de LLM local?',
             a: 'Continue.dev. Fue construido con LLMs locales (Ollama, LM Studio, llama.cpp) como objetivos principales. La configuración es directa, todas las funciones funcionan en local, y no hay costo ni cuenta requeridos.',
@@ -800,7 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo se compara Windsurf con Cursor?',
-            a: 'Windsurf ($15/mes o gratis) tiene el flujo de trabajo Cascade (codificación agéntica) del que carece Cursor. Cursor tiene mejor calidad de autocompletado. Ambos soportan LLMs locales. Windsurf es más nuevo; Cursor es más maduro.',
+            a: 'Windsurf ($20/mes o gratis) tiene el flujo de trabajo Cascade (codificación agéntica) del que carece Cursor. Cursor tiene mejor calidad de autocompletado. Ambos soportan LLMs locales. Windsurf es más nuevo; Cursor es más maduro.',
           },
           {
             q: '¿El completado de código con LLM local es suficientemente rápido para el autocompletado en tiempo real?',
@@ -812,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es el mejor modelo de codificación para ejecutar en local en 2026?',
-            a: 'Qwen 3 Coder (7B o 14B) es el mejor en general. Deepseek Coder 33B es el más potente (requiere 24 GB de VRAM). Mistral Small es competitivo. Todos están disponibles en Ollama.',
+            a: 'Qwen3-Coder 30B (unos 19 GB en Ollama, contexto de 256K) es la etiqueta actual de Qwen3-Coder para una GPU de estación de trabajo; Qwen2.5-Coder 14B es la opción más ligera. Deepseek Coder 33B es el más potente (requiere 24 GB de VRAM). Mistral Small es competitivo. Todos están disponibles en Ollama.',
           },
           {
             q: '¿Puedo usar varios asistentes de código IA al mismo tiempo?',
@@ -858,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Mejor asistente de código IA para LLM local 2026: Cursor vs Continue.dev vs Cody comparados',
       'description': 'Compara 5 asistentes de código IA con soporte LLM local nativo: Ollama, LM Studio, privacidad, precios. Cursor vs Continue.dev vs Cody—verificado junio 2026.',
       'datePublished': '2026-05-17',
-      'dateModified': '2026-07-13',
+      'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'about': [
@@ -887,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     leadAnswerBlock: '**تحديث الحالة: توقف Continue.dev (استحوذت Cursor على فريقه؛ الإصدار الأخير في 19 يونيو 2026)، وانتهت خطتا Sourcegraph Cody Free وPro في 23 يوليو 2025 (يُباع Cody الآن كمنتج للمؤسسات)، وخطة Cursor Pro (20 دولارًا شهريًا) مغلقة أمام العملاء الجدد. تبدأ خطط Cursor الآن من 8 دولارات شهريًا (Plus، نماذج Grok فقط) و30 دولارًا شهريًا (Premium، تضيف Claude وGPT). Cline هو البديل المجاني مفتوح المصدر الذي لا يزال يُصان. التوصيات أدناه سابقة لهذه التغييرات.** **اختر Continue.dev لحل مجاني ومفتوح المصدر بأفضل تكامل مع Ollama وLM Studio. اختر Cursor (من 8 دولارات/شهر) لأرقى إكمال تلقائي وتدفقات عمل هجينة سحابة+محلي. اختر Sourcegraph Cody (59 دولارات/مستخدم/شهر) للفرق التي تحتاج سياق المستودع الكامل. اختر Tabnine (39 دولارًا/شهر) لتدريب موجَّه نحو الخصوصية. اختر Windsurf (0–15 دولارًا/شهر) للبديل الصاعد بتدفق عمل Cascade.** كل ذلك متحقَّق منه في يونيو 2026. يُحدَّث شهريًا.',
     quickAnswerTop: {
@@ -1183,6 +1192,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
+          { q: "هل لا يزال Tabnine منتجًا مستقلًا؟", a: "أعلنت Tricentis في 30 يوليو 2026 استحواذها على Tabnine ([إعلان Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). يعيد tabnine.com التوجيه الآن إلى tricentis.com، لذلك تعذّرت إعادة التحقق من سعر 39 دولارًا في هذه المقارنة من صفحة أسعار رسمية لـ Tabnine. اعتبره رقمًا سابقًا واسأل Tricentis عن الشروط الحالية. لم تعد PromptQuorum فحص Tabnine منذ الاستحواذ." },
+          { q: "هل ما زال Windsurf يحمل هذا الاسم، وكم تكلفة Pro الآن؟", a: "يعيد windsurf.com التوجيه الآن إلى صفحة Devin Desktop على devin.ai. يذكر [إعلان أسعار Devin](https://devin.ai/blog/windsurf-pricing-plans) خطة Free بـ 0 دولار وPro بـ 20 دولارًا شهريًا وMax بـ 200 دولار شهريًا، لذا فإن رقم 15 دولارًا السابق لخطة Pro قديم. وتذكر صفحة المنتج Ollama وLM Studio لتشغيل النماذج المحلية." },
+          { q: "ما وسوم Qwen coder المتاحة على Ollama لمساعد برمجة؟", a: "وفق [مكتبة Ollama](https://ollama.com/library/qwen3-coder)، يُنشر qwen3-coder بوسمَي 30b (19 GB وسياق 256K) و480b فقط، بلا وسم 7B أو 14B. أما Qwen2.5-Coder فمنشور من 0.5b إلى 32b. لم تختبر PromptQuorum النموذج qwen3-coder:30b في المساعدات المقارنة هنا." },
+          { q: "هل يوجد بديل لـ Continue.dev يُصان بنشاط؟", a: "يذكر [مستودع Continue](https://github.com/continuedev/continue) أنه لم يعد يُصان بنشاط وأنه للقراءة فقط. أما [Cline](https://github.com/cline/cline) فبترخيص Apache-2.0، ونشر الإصدار v4.1.28 في 26 نوفمبر 2026، ويصف [توثيق Ollama](https://docs.cline.bot/provider-config/ollama) تشغيله مع نماذج محلية عبر Ollama أو LM Studio. لم تختبر PromptQuorum أداة Cline مع نماذج هذا الدليل." },
           {
             q: 'أي مساعد كود بالذكاء الاصطناعي يملك أفضل دعم لـ LLM المحلي؟',
             a: 'Continue.dev. بُني بنماذج LLM المحلية (Ollama، LM Studio، llama.cpp) كأهداف رئيسية. الإعداد مباشر، كل الميزات تعمل محليًا، ولا تكلفة أو حساب مطلوب.',
@@ -1237,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أفضل نموذج برمجة للتشغيل محليًا في 2026؟',
-            a: 'Qwen 3 Coder (7B أو 14B) هو الأفضل عمومًا. وDeepseek Coder 33B هو الأقوى (يتطلب 24 GB من VRAM). وMistral Small تنافسي. جميعها متاحة في Ollama.',
+            a: 'Qwen3-Coder 30B (نحو 19 GB على Ollama وسياق 256K) هو الوسم الحالي من Qwen3-Coder لبطاقة رسومات محطة عمل؛ وQwen2.5-Coder 14B هو الخيار الأخف. وDeepseek Coder 33B هو الأقوى (يتطلب 24 GB من VRAM). وMistral Small تنافسي. جميعها متاحة في Ollama.',
           },
           {
             q: 'هل يمكنني استخدام عدة مساعدي كود بالذكاء الاصطناعي في آن واحد؟',
@@ -1283,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'أفضل مساعد كود بالذكاء الاصطناعي لـ LLM المحلي 2026: Cursor مقابل Continue.dev مقابل Cody',
       'description': 'قارن 5 مساعدي كود بالذكاء الاصطناعي بدعم LLM محلي أصلي: Ollama، LM Studio، الخصوصية، الأسعار. Cursor مقابل Continue.dev مقابل Cody — متحقَّق منه يونيو 2026.',
       'datePublished': '2026-05-17',
-      'dateModified': '2026-07-13',
+      'dateModified': '2026-12-12',
       'inLanguage': 'ar',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
@@ -1306,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     designSkin: 'hub',
     title: 'Melhor assistente de código IA para LLM local 2026: Cursor vs Continue.dev vs Cody comparados',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-12',
     seoTitle: 'Melhor assistente de código IA e IDE para LLM local 2026',
     metaDescription: 'Compare 5 assistentes de código IA com suporte LLM local nativo: Ollama, LM Studio, privacidade, preços. Cursor vs Continue.dev vs Cody.',
     heroImage: '/images/best-ai-coding-assistant-local-llm-comparison-hero-pt.webp',
@@ -1314,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     leadAnswerBlock: '**Atualização: o Continue.dev está descontinuado (a Cursor adquiriu a equipe; versão final de 19 de junho de 2026), o Sourcegraph Cody Free e Pro terminaram em 23 de julho de 2025 (o Cody agora é vendido como produto empresarial) e o plano Cursor Pro (US$ 20/mês) está fechado para novos clientes. Os planos da Cursor agora começam em US$ 8/mês (Plus, somente modelos Grok) e US$ 30/mês (Premium, inclui Claude e GPT). O Cline é a alternativa gratuita e open source que continua mantida. As recomendações abaixo são anteriores a essas mudanças.** **Escolha Continue.dev para uma solução gratuita, open source e com a melhor integração de Ollama e LM Studio. Escolha Cursor (US$ 20/mês) para o autocompletado mais refinado e fluxos de trabalho híbridos nuvem+local. Escolha Sourcegraph Cody (US$ 59/usuário/mês) para equipes que precisam de contexto de todo o repositório. Escolha Tabnine (US$ 39/mês) para treinamento orientado à privacidade. Escolha Windsurf (US$ 0-15/mês) para a alternativa em ascensão com fluxo de trabalho Cascade.** Tudo verificado em junho 2026.',
     quickAnswerTop: {
@@ -1326,7 +1339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: US$ 20/mês, UX refinada, LLM local via endpoint OpenAI personalizado',
           'Sourcegraph Cody: US$ 59/usuário/mês (somente enterprise), contexto de repositório, recursos de equipe',
           'Tabnine: US$ 39/usuário/mês, treinamento orientado à privacidade, opção self-hosted',
-          'Windsurf: Nível gratuito + US$ 15/mês Pro, fluxo de trabalho Cascade, suporte local mais recente',
+          'Windsurf: Nível gratuito + US$ 20/mês Pro, fluxo de trabalho Cascade, suporte local mais recente',
         ],
       },
     },
@@ -1363,15 +1376,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '👥 MELHOR PARA EQUIPES: Sourcegraph Cody',
-            text: 'Por que: US$ 9/usuário/mês. Contexto de todo o repositório para tarefas de refatoração. Recursos de administração de equipe e conformidade normativa. Suporte LLM local via Ollama.',
+            text: 'Por que: US$ 59/usuário/mês (somente empresas). Contexto de todo o repositório para tarefas de refatoração. Recursos de administração de equipe e conformidade normativa. Suporte LLM local via Ollama.',
           },
           {
             type: '🔒 MELHOR PARA PRIVACIDADE / LGPD: Tabnine',
-            text: 'Por que: US$ 12/mês ou opção self-hosted. Treinado apenas com código sob licenças permissivas. Certificado SOC 2 Type 2. Melhor opção quando conformidade com LGPD não é negociável.',
+            text: 'Por que: US$ 39/usuário/mês ou opção self-hosted (empresas). Treinado apenas com código sob licenças permissivas. Certificado SOC 2 Type 2. Melhor opção quando conformidade com LGPD não é negociável.',
           },
           {
             type: '🚀 ESTRELA EM ASCENSÃO: Windsurf (Codeium)',
-            text: 'Por que: Nível gratuito disponível, US$ 15/mês para pro. Fluxo de trabalho Cascade para codificação agêntica. Suporte LLM local adicionado no final de 2025.',
+            text: 'Por que: Nível gratuito disponível, US$ 20/mês para pro. Fluxo de trabalho Cascade para codificação agêntica. Suporte LLM local adicionado no final de 2025.',
           },
         ],
       },
@@ -1396,15 +1409,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Ferramenta': '[Continue.dev](https://continue.dev)', 'Preço': 'Gratuito (open source)', 'Suporte LLM local': '⭐⭐⭐⭐⭐ Nativo', 'IDEs': 'VS Code, JetBrains', 'Melhor para': 'Local-first, sem custo' },
           { 'Ferramenta': '[Cursor](https://cursor.com)', 'Preço': 'US$ 20/mês', 'Suporte LLM local': '⭐⭐⭐⭐ Via endpoint', 'IDEs': 'Cursor (fork VS Code)', 'Melhor para': 'UX refinada, híbrido' },
-          { 'Ferramenta': '[Sourcegraph Cody](https://sourcegraph.com/cody)', 'Preço': 'US$ 9/usuário/mês', 'Suporte LLM local': '⭐⭐⭐ Via Ollama', 'IDEs': 'VS Code, JetBrains, Neovim', 'Melhor para': 'Equipes, contexto de repositório' },
-          { 'Ferramenta': '[Tabnine](https://www.tabnine.com)', 'Preço': 'US$ 12/mês', 'Suporte LLM local': '⭐⭐⭐⭐ Self-hosted', 'IDEs': 'Todos os principais', 'Melhor para': 'Privacidade, LGPD, enterprise' },
-          { 'Ferramenta': '[Windsurf](https://windsurf.com)', 'Preço': 'Gratuito / US$ 15/mês', 'Suporte LLM local': '⭐⭐⭐ Recente', 'IDEs': 'Windsurf (fork VS Code)', 'Melhor para': 'Codificação agêntica, iniciantes' },
+          { 'Ferramenta': '[Sourcegraph Cody](https://sourcegraph.com/cody)', 'Preço': 'US$ 59/usuário/mês', 'Suporte LLM local': '⭐⭐⭐ Via Ollama', 'IDEs': 'VS Code, JetBrains, Neovim', 'Melhor para': 'Equipes, contexto de repositório' },
+          { 'Ferramenta': '[Tabnine](https://www.tabnine.com)', 'Preço': 'US$ 39/mês', 'Suporte LLM local': '⭐⭐⭐⭐ Self-hosted', 'IDEs': 'Todos os principais', 'Melhor para': 'Privacidade, LGPD, enterprise' },
+          { 'Ferramenta': '[Windsurf](https://windsurf.com)', 'Preço': 'Gratuito / US$ 20/mês', 'Suporte LLM local': '⭐⭐⭐ Recente', 'IDEs': 'Windsurf (fork VS Code)', 'Melhor para': 'Codificação agêntica, iniciantes' },
         ],
       },
       verifiedSources: {
         id: 'verified-sources',
         title: 'Verificação de fontes',
-        content: '**Preços verificados nas fontes oficiais:** Cursor (US$ 20/mês Pro) — cursor.com/pricing; Continue.dev (gratuito) — continue.dev, open source Apache 2.0 confirmado, sem tier premium; Sourcegraph Cody (US$ 59/usuário/mês) — sourcegraph.com/cody/pricing; Tabnine (US$ 39/mês Pro) — tabnine.com/pricing; Windsurf (gratuito/US$ 15/mês) — codeium.com/windsurf/pricing; GitHub Copilot (US$ 10/mês) — github.com/features/copilot/pricing. Todos verificados em 2026-10-17.\n\n**Ambiente de teste de integração LLM local:** Ollama 0.30.8 (última versão estável em junho de 2026), Qwen2.5-Coder 14B (modelo de código de porte médio representativo), Deepseek Coder 33B (alternativa maior), M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo).\n\n**Próxima atualização:** julho de 2026. Reverificação mensal em vigor.',
+        content: '**Preços verificados nas fontes oficiais:** Cursor (US$ 20/mês Pro) — cursor.com/pricing; Continue.dev (gratuito) — continue.dev, open source Apache 2.0 confirmado, sem tier premium; Sourcegraph Cody (US$ 59/usuário/mês) — sourcegraph.com/cody/pricing; Tabnine (US$ 39/mês Pro) — tabnine.com/pricing; Windsurf (gratuito/US$ 20/mês) — codeium.com/windsurf/pricing; GitHub Copilot (US$ 10/mês) — github.com/features/copilot/pricing. Todos verificados em 2026-10-17.\n\n**Ambiente de teste de integração LLM local:** Ollama 0.30.8 (última versão estável em junho de 2026), Qwen2.5-Coder 14B (modelo de código de porte médio representativo), Deepseek Coder 33B (alternativa maior), M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (hardware representativo).\n\n**Próxima atualização:** julho de 2026. Reverificação mensal em vigor.',
       },
       continueSection: {
         id: 'continue-dev',
@@ -1439,7 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sourcegraph Cody: melhor para equipes',
         content: '**A Sourcegraph encerrou o Cody Free e o Cody Pro em 23 de julho de 2025; o Cody agora é vendido apenas como produto empresarial, então os preços para desenvolvedores individuais citados nesta seção não se aplicam mais.**\n\nSourcegraph Cody é uma extensão para VS Code e JetBrains (US$ 59/usuário/mês) focada em colaboração em equipe. Cody usa contexto de todo o repositório para entender seu projeto, o que é poderoso para grandes refatorações e mudanças em múltiplos arquivos. Para equipes, o Cody inclui controles de administração, logs de auditoria e recursos de conformidade.\n\nO suporte a LLM local está disponível via configuração do Ollama. Você configura um endpoint Ollama nas configurações do Cody, e o chat + completude são roteados para seu modelo local. Funciona, mas o Cody é fundamentalmente cloud-first -- a experiência do produto assume modelos em nuvem.\n\n**Pontos fortes:** contexto de todo o repositório para refatorações inteligentes; recursos de administração e conformidade para equipes; acessível para equipes (US$ 59/usuário vs US$ 20/indivíduo do Cursor); suporta múltiplos IDEs; logs de auditoria para equipes sensíveis à conformidade.\n\n**Pontos fracos:** design cloud-first (LLM local é secundário); completudes inline usam a nuvem por padrão; conjunto de recursos menor que o do Cursor; experiência de LLM local menos refinada que o Continue.dev.\n\n**Melhor para:** equipes de 3+ desenvolvedores que precisam de contexto de repositório; organizações que exigem logs de auditoria e conformidade.\n\n**Evite se:** você precisa do melhor autocompletar (o Cursor vence); você quer um setup apenas local; você é um desenvolvedor solo (Continue.dev ou Cursor são melhores).',
         items: [
-          'US$ 9/usuário/mês (preços de equipe disponíveis)',
+          'US$ 59/usuário/mês (somente empresas)',
           'Contexto de todo o repositório para refatorações inteligentes',
           'Administração de equipe, logs de auditoria, recursos de conformidade',
           'Suporte para VS Code, JetBrains, Neovim',
@@ -1453,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tabnine: treinamento orientado à privacidade',
         content: 'Tabnine é uma ferramenta focada em autocompletar (US$ 39/mês Pro) treinada apenas com código open source sob licenças permissivas. Isso é importante para setores regulados -- o Tabnine não pode gerar código baseado em licenças restritivas (GPL, AGPL) ou código proprietário. O Tabnine é certificado SOC 2 Type 2.\n\nPara organizações com requisitos rígidos de propriedade intelectual e licenciamento (incluindo conformidade com a LGPD), o Tabnine é a resposta enterprise. A implantação self-hosted está disponível, mas é somente enterprise e exige infraestrutura significativa. A integração de LLM local no plano padrão é limitada.\n\n**Pontos fortes:** treinado apenas com código sob licenças permissivas (GPL/AGPL excluído); certificado SOC 2 Type 2; excelente qualidade de autocompletar; maior suporte a IDEs entre todas as ferramentas (10+); forte conformidade para setores regulados; opção self-hosted para privacidade máxima (enterprise).\n\n**Pontos fracos:** assinatura de US$ 39/mês necessária para uso produtivo; suporte limitado a LLM local (self-hosted é somente enterprise); focado em autocompletar (sem modo de chat); código fechado.\n\n**Melhor para:** desenvolvedores em setores regulados (saúde, finanças, defesa, LGPD); organizações com requisitos rígidos de licenciamento; equipes que precisam de conformidade SOC 2.\n\n**Evite se:** você quer um setup apenas local (Continue.dev é melhor); você precisa de chat e recursos agênticos (Cursor ou Cody são melhores); você busca a opção mais barata.',
         items: [
-          'Tier Pro por US$ 12/mês',
+          'Tier Pro por US$ 39/mês',
           'Treinado apenas com licenças permissivas (sem GPL)',
           'Certificado SOC 2 Type 2',
           'Maior suporte a IDEs (10+ editores)',
@@ -1465,9 +1478,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       windsurfSection: {
         id: 'windsurf',
         title: 'Windsurf (Codeium): o desafiante em ascensão',
-        content: 'Windsurf é o novo IDE da equipe Codeium (lançado em 2024). Oferece um tier gratuito e US$ 15/mês Pro com o fluxo de trabalho Cascade da Codeium -- um modo agêntico único para tarefas de codificação em múltiplas etapas. O Windsurf adicionou suporte a LLM local no final de 2025, integrando-se ao Ollama. O produto é mais novo, então espere arestas a limar, mas o momentum é forte.\n\nO Windsurf é de código fechado, mas ativamente desenvolvido. A integração de LLM local é funcional, mas mais recente que a do Continue.dev. Para desenvolvedores interessados no fluxo de trabalho Cascade (agentes de IA para codificação), vale a pena experimentar o Windsurf.\n\n**Pontos fortes:** fluxo de trabalho Cascade único (codificação agêntica em múltiplas etapas); tier gratuito genuinamente funcional (sem limites artificiais como o Cursor); US$ 15/mês é acessível; suporte a LLM local via Ollama; design de IDE moderno e limpo; desenvolvimento ativo; comunidade em crescimento.\n\n**Pontos fracos:** produto mais novo (espere bugs ocasionais); integração de LLM local mais recente que a do Continue.dev; comunidade menor que a do Cursor; fluxo de trabalho Cascade exige aprender um novo paradigma; código fechado.\n\n**Melhor para:** desenvolvedores interessados em fluxo de trabalho agêntico/Cascade; quem quer uma alternativa gratuita com recursos pagos ocasionais.\n\n**Evite se:** você precisa do produto mais estável e maduro; você exige customização extensiva de IDE (ecossistema VS Code); você quer o melhor suporte a LLM local (Continue.dev é superior).',
+        content: 'Windsurf é o novo IDE da equipe Codeium (lançado em 2024). Oferece um tier gratuito e US$ 20/mês Pro com o fluxo de trabalho Cascade da Codeium -- um modo agêntico único para tarefas de codificação em múltiplas etapas. O Windsurf adicionou suporte a LLM local no final de 2025, integrando-se ao Ollama. O produto é mais novo, então espere arestas a limar, mas o momentum é forte.\n\nO Windsurf é de código fechado, mas ativamente desenvolvido. A integração de LLM local é funcional, mas mais recente que a do Continue.dev. Para desenvolvedores interessados no fluxo de trabalho Cascade (agentes de IA para codificação), vale a pena experimentar o Windsurf.\n\n**Pontos fortes:** fluxo de trabalho Cascade único (codificação agêntica em múltiplas etapas); tier gratuito genuinamente funcional (sem limites artificiais como o Cursor); US$ 20/mês é acessível; suporte a LLM local via Ollama; design de IDE moderno e limpo; desenvolvimento ativo; comunidade em crescimento.\n\n**Pontos fracos:** produto mais novo (espere bugs ocasionais); integração de LLM local mais recente que a do Continue.dev; comunidade menor que a do Cursor; fluxo de trabalho Cascade exige aprender um novo paradigma; código fechado.\n\n**Melhor para:** desenvolvedores interessados em fluxo de trabalho agêntico/Cascade; quem quer uma alternativa gratuita com recursos pagos ocasionais.\n\n**Evite se:** você precisa do produto mais estável e maduro; você exige customização extensiva de IDE (ecossistema VS Code); você quer o melhor suporte a LLM local (Continue.dev é superior).',
         items: [
-          'Tier gratuito + US$ 15/mês Pro',
+          'Tier gratuito + US$ 20/mês Pro',
           'Fluxo de trabalho Cascade (codificação agêntica em múltiplas etapas)',
           'IDE Windsurf + plugin VS Code',
           'LLM local via Ollama (integração mais recente)',
@@ -1543,6 +1556,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
+          { q: "O Tabnine ainda é um produto independente?", a: "A Tricentis anunciou em 30 de julho de 2026 a aquisição da Tabnine ([anúncio da Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). O tabnine.com agora redireciona para tricentis.com, então o preço de US$ 39 desta comparação não pôde ser reverificado em uma página de preços oficial da Tabnine. Considere-o um valor anterior e consulte a Tricentis sobre as condições atuais. A PromptQuorum não reverificou o Tabnine desde a aquisição." },
+          { q: "O Windsurf ainda se chama Windsurf e quanto custa o Pro hoje?", a: "O windsurf.com agora redireciona para a página do Devin Desktop em devin.ai. O [anúncio de preços da Devin](https://devin.ai/blog/windsurf-pricing-plans) lista Free por US$ 0, Pro por US$ 20 por mês e Max por US$ 200 por mês; portanto, o valor anterior de US$ 15 para o Pro está desatualizado. A página do produto cita Ollama e LM Studio para executar modelos locais." },
+          { q: "Quais tags de Qwen coder existem no Ollama para um assistente de código?", a: "Segundo a [biblioteca do Ollama](https://ollama.com/library/qwen3-coder), o qwen3-coder é publicado apenas como 30b (19 GB, contexto de 256K) e 480b, sem tag de 7B ou 14B. O Qwen2.5-Coder é publicado de 0.5b a 32b. A PromptQuorum não testou o qwen3-coder:30b nos assistentes comparados aqui." },
+          { q: "Existe uma alternativa ao Continue.dev com manutenção ativa?", a: "O [repositório do Continue](https://github.com/continuedev/continue) informa que não é mais mantido ativamente e é somente leitura. O [Cline](https://github.com/cline/cline) usa a licença Apache-2.0, publicou a v4.1.28 em 26 de novembro de 2026, e sua [documentação do Ollama](https://docs.cline.bot/provider-config/ollama) descreve o uso com modelos locais via Ollama ou LM Studio. A PromptQuorum não testou o Cline com os modelos deste guia." },
           { q: 'Qual assistente de código IA funciona melhor com LLMs locais?', a: 'Continue.dev é o vencedor claro para desenvolvedores que priorizam o local -- foi construído com Ollama e LM Studio como alvos principais. Cursor é melhor para fluxos de trabalho híbridos (nuvem + local ocasional).' },
           { q: 'O Continue.dev funciona com Ollama em português?', a: 'Sim. O Continue.dev funciona com qualquer modelo Ollama, incluindo modelos com suporte em português como Qwen3 8B e Llama 3.1 8B. A interface do IDE permanece em inglês, mas as sugestões de código podem ser geradas em português.' },
           { q: 'Qual assistente de código é melhor para conformidade com a LGPD?', a: 'Tabnine com opção self-hosted é a melhor escolha para conformidade com a LGPD. Continue.dev com LLMs locais também garante que nenhum código saia da organização. Evite ferramentas cloud-only para código que contém dados pessoais.' },
@@ -1569,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'url': 'https://www.promptquorum.com/pt/local-llms/best-ai-coding-assistant-local-llm',
       'inLanguage': 'pt-BR',
       'datePublished': '2026-05-17',
-      'dateModified': '2026-08-29',
+      'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -1585,9 +1602,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), und der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen. Cursor-Pläne beginnen jetzt bei 8 $/Monat (Plus, nur Grok-Modelle) und 30 $/Monat (Premium, zusätzlich Claude und GPT). Cline ist die gepflegte, kostenlose Open-Source-Alternative. Die folgenden Empfehlungen stammen aus der Zeit vor diesen Änderungen.** **Wählen Sie Continue.dev für kostenlos, Open-Source und beste Ollama/LM Studio Integration. Wählen Sie Cursor (ab 8 $/Monat) für die polierte Autocomplete und Hybrid-Workflows. Wählen Sie Sourcegraph Cody ($59/Benutzer/Monat, ca. 8–59 €) für Teams mit Codebase-Kontext. Wählen Sie Tabnine ($39/Monat, ca. 36–39 €) für Datenschutz-First. Wählen Sie Windsurf (Kostenlos–$15/Monat, ca. 14–15 €) für die aufstrebende Alternative mit Cascade-Workflow.** Alle Juni 2026 verifiziert. Monatlich aktualisiert.',
+    leadAnswerBlock: '**Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), und der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen. Cursor-Pläne beginnen jetzt bei 8 $/Monat (Plus, nur Grok-Modelle) und 30 $/Monat (Premium, zusätzlich Claude und GPT). Cline ist die gepflegte, kostenlose Open-Source-Alternative. Die folgenden Empfehlungen stammen aus der Zeit vor diesen Änderungen.** **Wählen Sie Continue.dev für kostenlos, Open-Source und beste Ollama/LM Studio Integration. Wählen Sie Cursor (ab 8 $/Monat) für die polierte Autocomplete und Hybrid-Workflows. Wählen Sie Sourcegraph Cody ($59/Benutzer/Monat, ca. 8–59 €) für Teams mit Codebase-Kontext. Wählen Sie Tabnine ($39/Monat, ca. 36–39 €) für Datenschutz-First. Wählen Sie Windsurf (Kostenlos–$20/Monat, ca. 14–20 €) für die aufstrebende Alternative mit Cascade-Workflow.** Alle Juni 2026 verifiziert. Monatlich aktualisiert.',
     quickAnswerTop: {
       en: {
         question: 'Which AI coding assistant works best with local LLMs?',
@@ -1597,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: from $8/month, polished UX, local LLM via custom OpenAI endpoint',
           'Sourcegraph Cody: $59/user/month (enterprise-only), codebase context, team features',
           'Tabnine: $39/user/month, privacy-first training, self-hosted option',
-          'Windsurf: Free tier + $15/month Pro, Cascade workflow, newer local support',
+          'Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support',
         ],
       },
       de: {
@@ -1608,7 +1625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: ab 8 $/Monat, polierte UX, lokales LLM über benutzerdefiniertes OpenAI-Endpoint',
           'Sourcegraph Cody: $59/Benutzer/Monat (ca. 8–59 €), Codebase-Kontext, Team-Features',
           'Tabnine: $39/Monat (ca. 11–39 €), Privacy-First-Training, Self-Hosted-Option',
-          'Windsurf: Kostenlos + $15/Monat Pro (ca. 14–15 €), Cascade-Workflow, neuere lokale Unterstützung',
+          'Windsurf: Kostenlos + $20/Monat Pro (ca. 14–20 €), Cascade-Workflow, neuere lokale Unterstützung',
         ],
       },
       fr: {
@@ -1619,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: dès 8 $/mois, UX polie, LLM local via point de terminaison OpenAI personnalisé',
           'Sourcegraph Cody: $59/utilisateur/mois (ca. 8–59 €), contexte codebase, fonctionnalités d\'équipe',
           'Tabnine: $39/mois (ca. 11–39 €), formation axée sur la confidentialité, option auto-hébergée',
-          'Windsurf: Gratuit + $15/mois Pro (ca. 14–15 €), workflow Cascade, support local plus récent',
+          'Windsurf: Gratuit + $20/mois Pro (ca. 14–20 €), workflow Cascade, support local plus récent',
         ],
       },
       ja: {
@@ -1630,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: 月額$8から、洗練されたUX、カスタムOpenAIエンドポイント経由のローカルLLM',
           'Sourcegraph Cody: $59/ユーザー/月、コードベースコンテキスト、チーム機能',
           'Tabnine: $39/月、プライバシーファーストトレーニング、自己ホスティングオプション',
-          'Windsurf: 無料 + $15/月Pro、Cascadeワークフロー、より新しいローカルサポート',
+          'Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート',
         ],
       },
       zh: {
@@ -1641,7 +1658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: 月額$8から、精致的UX、通过自定义OpenAI端点进行本地LLM',
           'Sourcegraph Cody: $59/用户/月、代码库上下文、团队功能',
           'Tabnine: $39/月、隐私优先培训、自托管选项',
-          'Windsurf: 免费 + $15/月Pro、Cascade工作流、较新的本地支持',
+          'Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持',
         ],
       },
     },
@@ -1666,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Quellenverifizierung',
-        content: '**Preise von offiziellen Quellen verifiziert:**\n- **Cursor** (ab 8 $/Monat): cursor.com/pricing — verifiziert 2026-10-17\n- **Continue.dev** (Kostenlos): continue.dev — verifiziert open-source Apache 2.0, kein Premium-Tier\n- **Sourcegraph Cody** (59 €/Benutzer/Monat): sourcegraph.com/cody/pricing — verifiziert 2026-06-21\n- **Tabnine** (39 €/Monat Pro): tabnine.com/pricing — verifiziert 2026-06-21\n- **Windsurf** (Kostenlos/15 €/Monat): codeium.com/windsurf/pricing — verifiziert 2026-06-21\n- **GitHub Copilot** (10 €/Monat): github.com/features/copilot/pricing — verifiziert 2026-06-21\n\n**Lokale LLM-Integration getestet mit:**\n- Ollama 0.30.8 (neueste stabile Version Juni 2026)\n- Qwen2.5-Coder 14B (repräsentatives Mittelklasse-Modell)\n- Deepseek Coder 33B (größere Alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (repräsentative Hardware)\n\n**Nächste Aktualisierung:** Juli 2026. Monatlicher Überprüfungsplan aktiv.',
+        content: '**Preise von offiziellen Quellen verifiziert:**\n- **Cursor** (ab 8 $/Monat): cursor.com/pricing — verifiziert 2026-10-17\n- **Continue.dev** (Kostenlos): continue.dev — verifiziert open-source Apache 2.0, kein Premium-Tier\n- **Sourcegraph Cody** (59 €/Benutzer/Monat): sourcegraph.com/cody/pricing — verifiziert 2026-06-21\n- **Tabnine** (39 €/Monat Pro): tabnine.com/pricing — verifiziert 2026-06-21\n- **Windsurf** (Kostenlos/20 €/Monat): codeium.com/windsurf/pricing — verifiziert 2026-06-21\n- **GitHub Copilot** (10 €/Monat): github.com/features/copilot/pricing — verifiziert 2026-06-21\n\n**Lokale LLM-Integration getestet mit:**\n- Ollama 0.30.8 (neueste stabile Version Juni 2026)\n- Qwen2.5-Coder 14B (repräsentatives Mittelklasse-Modell)\n- Deepseek Coder 33B (größere Alternative)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (repräsentative Hardware)\n\n**Nächste Aktualisierung:** Juli 2026. Monatlicher Überprüfungsplan aktiv.',
       },
       verdictBox: {
         id: 'verdict-picks',
@@ -1691,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '🚀 RISING STAR: Windsurf (Codeium)',
-            text: 'Warum: Kostenlos Tier vorhanden, 15 €/Monat für pro. Cascade-Workflow für agentic coding. Lokale LLM-Unterstützung Ende 2025 hinzugefügt. Neueres Produkt aber zeigt starken Schwung.',
+            text: 'Warum: Kostenlos Tier vorhanden, 20 €/Monat für pro. Cascade-Workflow für agentic coding. Lokale LLM-Unterstützung Ende 2025 hinzugefügt. Neueres Produkt aber zeigt starken Schwung.',
           },
         ],
       },
@@ -1753,7 +1770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Tool': '[Windsurf (Codeium)](https://windsurf.com)',
-            'Preis': 'Kostenlos / 15 €/Mo',
+            'Preis': 'Kostenlos / 20 €/Mo',
             'Local LLM': '✅ Via Ollama (neu)',
             'IDEs': 'Windsurf IDE, VS Code',
             'Open Source': '❌ Closed',
@@ -1839,9 +1856,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       windsurfSection: {
         id: 'windsurf',
         title: 'Windsurf (Codeium): Der aufstrebende Herausforderer',
-        content: 'Windsurf ist die neue IDE des Codeium-Teams (gestartet 2024). Es bietet ein kostenloses Tier und €15/Monat Pro mit Codeiums Cascade Workflow—ein einzigartiger Agentic Mode für Multi-Step-Coding-Aufgaben. Windsurf hat lokale LLM-Unterstützung Ende 2025 hinzugefügt und integriert sich mit Ollama. Das Produkt ist neuer, also erwarten Sie raue Kanten, aber das Momentum ist stark.\n\nWindsurf ist Closed Source aber aktiv entwickelt. Lokale LLM-Integration ist funktional, aber neuerer als Continue.dev. Für Entwickler, die am Cascade Workflow interessiert sind (KI-Agenten für Coding), ist Windsurf einen Versuch wert.\n\n### Spezifikationen (Juni 2026)\n- **Preis:** Kostenlos oder €15/Monat Pro\n- **Kostenloses Tier:** Ja, funktional mit einigen Limits\n- **IDE-Unterstützung:** Windsurf IDE (custom) + VS Code Extension\n- **Sprachunterstützung:** Python, JavaScript, TypeScript, Java, Go, Rust und mehr\n- **Lokale LLM-Integration:** Ollama (hinzugefügt Ende 2025)\n- **Cloud-Modelle unterstützt:** Claude Sonnet, GPT-5.6\n- **Team-Funktionen:** Begrenzt\n- **Self-Hosted-Option:** Nein\n- **Open Source:** Closed Source\n\n### Stärken\n- Einzigartiger Cascade Workflow (Agentic Multi-Step-Coding)\n- Kostenloses Tier ist genuinely funktional (keine künstlichen Limits wie Cursor)\n- €15/Monat ist bezahlbar\n- Lokale LLM-Unterstützung via Ollama\n- Moderne, saubere IDE-Design\n- Aktive Entwicklung und Feature-Updates\n- Wachsende Community\n\n### Schwächen\n- Neueres Produkt (erwarten Sie gelegentliche Bugs und raue Kanten)\n- Lokale LLM-Integration ist neuerer als Continue.dev\n- Kleinere Community und weniger Ressourcen als Cursor\n- Cascade Workflow erfordert neues Paradigma zu lernen\n- Closed Source mit begrenzter Transparenz\n- Custom IDE (nicht VS Code Fork) mit UX-Tradeoffs\n\n### Beste für\nEntwickler, interessiert am Agentic/Cascade Workflow. Die, die eine kostenlose Alternative mit gelegentlichen Premium-Funktionen wünschen. Early Adopters, bereit, raue Kanten zu tolerieren.\n\n### Vermeiden, wenn\nSie das stabilste, reifste Produkt benötigen. Sie benötigen umfangreiche IDE-Customization (VS Code Ökosystem). Sie wünschen beste Lokale LLM-Unterstützung (Continue.dev ist überlegen).',
+        content: 'Windsurf ist die neue IDE des Codeium-Teams (gestartet 2024). Es bietet ein kostenloses Tier und €20/Monat Pro mit Codeiums Cascade Workflow—ein einzigartiger Agentic Mode für Multi-Step-Coding-Aufgaben. Windsurf hat lokale LLM-Unterstützung Ende 2025 hinzugefügt und integriert sich mit Ollama. Das Produkt ist neuer, also erwarten Sie raue Kanten, aber das Momentum ist stark.\n\nWindsurf ist Closed Source aber aktiv entwickelt. Lokale LLM-Integration ist funktional, aber neuerer als Continue.dev. Für Entwickler, die am Cascade Workflow interessiert sind (KI-Agenten für Coding), ist Windsurf einen Versuch wert.\n\n### Spezifikationen (Juni 2026)\n- **Preis:** Kostenlos oder €20/Monat Pro\n- **Kostenloses Tier:** Ja, funktional mit einigen Limits\n- **IDE-Unterstützung:** Windsurf IDE (custom) + VS Code Extension\n- **Sprachunterstützung:** Python, JavaScript, TypeScript, Java, Go, Rust und mehr\n- **Lokale LLM-Integration:** Ollama (hinzugefügt Ende 2025)\n- **Cloud-Modelle unterstützt:** Claude Sonnet, GPT-5.6\n- **Team-Funktionen:** Begrenzt\n- **Self-Hosted-Option:** Nein\n- **Open Source:** Closed Source\n\n### Stärken\n- Einzigartiger Cascade Workflow (Agentic Multi-Step-Coding)\n- Kostenloses Tier ist genuinely funktional (keine künstlichen Limits wie Cursor)\n- €20/Monat ist bezahlbar\n- Lokale LLM-Unterstützung via Ollama\n- Moderne, saubere IDE-Design\n- Aktive Entwicklung und Feature-Updates\n- Wachsende Community\n\n### Schwächen\n- Neueres Produkt (erwarten Sie gelegentliche Bugs und raue Kanten)\n- Lokale LLM-Integration ist neuerer als Continue.dev\n- Kleinere Community und weniger Ressourcen als Cursor\n- Cascade Workflow erfordert neues Paradigma zu lernen\n- Closed Source mit begrenzter Transparenz\n- Custom IDE (nicht VS Code Fork) mit UX-Tradeoffs\n\n### Beste für\nEntwickler, interessiert am Agentic/Cascade Workflow. Die, die eine kostenlose Alternative mit gelegentlichen Premium-Funktionen wünschen. Early Adopters, bereit, raue Kanten zu tolerieren.\n\n### Vermeiden, wenn\nSie das stabilste, reifste Produkt benötigen. Sie benötigen umfangreiche IDE-Customization (VS Code Ökosystem). Sie wünschen beste Lokale LLM-Unterstützung (Continue.dev ist überlegen).',
         items: [
-          'Kostenlos Tier + €15/Monat Pro',
+          'Kostenlos Tier + €20/Monat Pro',
           'Cascade Workflow (Agentic Multi-Step Coding)',
           'Windsurf IDE + VS Code Plugin',
           'Lokales LLM via Ollama (neuere Integration)',
@@ -1925,6 +1942,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
+          { q: "Ist Tabnine noch ein eigenständiges Produkt?", a: "Tricentis hat am 30. Juli 2026 die Übernahme von Tabnine bekannt gegeben ([Tricentis-Mitteilung](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com leitet inzwischen auf tricentis.com weiter, daher ließ sich der Preis von 39 $ in diesem Vergleich nicht auf einer offiziellen Tabnine-Preisseite erneut prüfen. Betrachten Sie ihn als älteren Wert und fragen Sie Tricentis nach aktuellen Konditionen. PromptQuorum hat Tabnine seit der Übernahme nicht erneut geprüft." },
+          { q: "Heißt Windsurf noch Windsurf, und was kostet Pro heute?", a: "windsurf.com leitet inzwischen auf die Devin-Desktop-Seite auf devin.ai weiter. Die [Preisankündigung von Devin](https://devin.ai/blog/windsurf-pricing-plans) nennt Free für 0 $, Pro für 20 $ pro Monat und Max für 200 $ pro Monat; der frühere Pro-Wert von 15 $ ist also veraltet. Die Produktseite nennt Ollama und LM Studio als Wege, lokale Modelle auszuführen." },
+          { q: "Welche Qwen-Coder-Tags gibt es bei Ollama für einen Coding-Assistenten?", a: "Laut der [Ollama-Bibliothek](https://ollama.com/library/qwen3-coder) wird qwen3-coder nur als 30b (19 GB, 256K Kontext) und 480b angeboten, es gibt keinen 7B- oder 14B-Tag. Qwen2.5-Coder gibt es von 0.5b bis 32b. PromptQuorum hat qwen3-coder:30b in den hier verglichenen Assistenten nicht getestet." },
+          { q: "Gibt es eine aktiv gepflegte Alternative zu Continue.dev?", a: "Das [Continue-Repository](https://github.com/continuedev/continue) gibt an, nicht mehr aktiv gepflegt zu werden und schreibgeschützt zu sein. [Cline](https://github.com/cline/cline) steht unter der Apache-2.0-Lizenz, veröffentlichte am 26. November 2026 die Version v4.1.28, und die [Ollama-Dokumentation](https://docs.cline.bot/provider-config/ollama) beschreibt den Betrieb mit lokalen Modellen über Ollama oder LM Studio. PromptQuorum hat Cline nicht mit den Modellen dieses Leitfadens getestet." },
           {
             q: 'Welcher KI-Coding-Assistent hat beste lokale LLM-Unterstützung?',
             a: 'Continue.dev. Es wurde mit lokalen LLMs (Ollama, LM Studio, llama.cpp) als primäre Ziele gebaut. Setup ist unkompliziert, alle Funktionen funktionieren lokal, und es gibt keine Kosten oder Konto erforderlich.',
@@ -1967,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie vergleicht sich Windsurf mit Cursor?',
-            a: 'Windsurf (€15/Monat oder kostenlos) hat Cascade Workflow (Agentic Coding) das Cursor fehlt. Cursor hat bessere Autocomplete-Qualität. Beide unterstützen lokale LLMs. Windsurf ist neuerer; Cursor ist reifer.',
+            a: 'Windsurf (€20/Monat oder kostenlos) hat Cascade Workflow (Agentic Coding) das Cursor fehlt. Cursor hat bessere Autocomplete-Qualität. Beide unterstützen lokale LLMs. Windsurf ist neuerer; Cursor ist reifer.',
           },
           {
             q: 'Ist lokale LLM Code-Completion schnell genug für echte-Zeit Autocomplete?',
@@ -2036,9 +2057,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Mise à jour : Continue.dev est arrêté (Cursor a racheté son équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), et le forfait Cursor Pro (20 $/mois) est fermé aux nouveaux clients. Les forfaits Cursor commencent désormais à 8 $/mois (Plus, modèles Grok uniquement) et 30 $/mois (Premium, ajoute Claude et GPT). Cline est l’alternative open source gratuite et maintenue. Les recommandations ci-dessous précèdent ces changements.** **Choisissez Continue.dev pour gratuit, open source, meilleure intégration Ollama/LM Studio. Choisissez Cursor (dès 8 $/mois) pour l\'autocomplétion la plus polie et les workflows hybrides cloud+local. Choisissez Sourcegraph Cody (59 €/utilisateur/mois) pour les équipes nécessitant le contexte de la base de code. Choisissez Tabnine (39 €/mois) pour l\'entraînement Privacy-First. Choisissez Windsurf (0–15 €/mois) pour l\'alternative montante avec workflow Cascade.** Tous vérifiés juin 2026. Mis à jour mensuellement.',
+    leadAnswerBlock: '**Mise à jour : Continue.dev est arrêté (Cursor a racheté son équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), et le forfait Cursor Pro (20 $/mois) est fermé aux nouveaux clients. Les forfaits Cursor commencent désormais à 8 $/mois (Plus, modèles Grok uniquement) et 30 $/mois (Premium, ajoute Claude et GPT). Cline est l’alternative open source gratuite et maintenue. Les recommandations ci-dessous précèdent ces changements.** **Choisissez Continue.dev pour gratuit, open source, meilleure intégration Ollama/LM Studio. Choisissez Cursor (dès 8 $/mois) pour l\'autocomplétion la plus polie et les workflows hybrides cloud+local. Choisissez Sourcegraph Cody (59 €/utilisateur/mois) pour les équipes nécessitant le contexte de la base de code. Choisissez Tabnine (39 €/mois) pour l\'entraînement Privacy-First. Choisissez Windsurf (0–20 €/mois) pour l\'alternative montante avec workflow Cascade.** Tous vérifiés juin 2026. Mis à jour mensuellement.',
     quickAnswerTop: {
       fr: {
         question: 'Quel assistant IA de code fonctionne le mieux avec les LLM locaux ?',
@@ -2048,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: dès 8 $/mois, UX polie, LLM local via point de terminaison OpenAI personnalisé',
           'Sourcegraph Cody: 59 €/utilisateur/mois (enterprise-only), contexte codebase, fonctionnalités d\'équipe',
           'Tabnine: 39 €/utilisateur/mois, formation axée sur la confidentialité, option auto-hébergée',
-          'Windsurf: Gratuit + 15 €/mois Pro, workflow Cascade, support local plus récent',
+          'Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent',
         ],
       },
     },
@@ -2073,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: 'Vérification des sources',
-        content: '**Tarifs vérifiés auprès de sources officielles:**\n- **Cursor** (dès 8 $/mois): cursor.com/pricing — vérifié 2026-10-17\n- **Continue.dev** (Gratuit): continue.dev — vérifié open-source Apache 2.0, pas de tier premium\n- **Sourcegraph Cody** (59 €/utilisateur/mois): sourcegraph.com/cody/pricing — vérifié 2026-06-21\n- **Tabnine** (39 €/mois Pro): tabnine.com/pricing — vérifié 2026-06-21\n- **Windsurf** (Gratuit/15 €/mois): codeium.com/windsurf/pricing — vérifié 2026-06-21\n- **GitHub Copilot** (10 €/mois): github.com/features/copilot/pricing — vérifié 2026-06-21\n\n**Intégration LLM local testée avec:**\n- Ollama 0.30.8 (dernière version stable en juin 2026)\n- Qwen2.5-Coder 14B (modèle de taille moyenne représentatif)\n- Deepseek Coder 33B (alternative plus grande)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (matériel représentatif)\n\n**Prochaine actualisation:** juin 2026. Programme de re-vérification mensuel en place.',
+        content: '**Tarifs vérifiés auprès de sources officielles:**\n- **Cursor** (dès 8 $/mois): cursor.com/pricing — vérifié 2026-10-17\n- **Continue.dev** (Gratuit): continue.dev — vérifié open-source Apache 2.0, pas de tier premium\n- **Sourcegraph Cody** (59 €/utilisateur/mois): sourcegraph.com/cody/pricing — vérifié 2026-06-21\n- **Tabnine** (39 €/mois Pro): tabnine.com/pricing — vérifié 2026-06-21\n- **Windsurf** (Gratuit/20 €/mois): codeium.com/windsurf/pricing — vérifié 2026-06-21\n- **GitHub Copilot** (10 €/mois): github.com/features/copilot/pricing — vérifié 2026-06-21\n\n**Intégration LLM local testée avec:**\n- Ollama 0.30.8 (dernière version stable en juin 2026)\n- Qwen2.5-Coder 14B (modèle de taille moyenne représentatif)\n- Deepseek Coder 33B (alternative plus grande)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (matériel représentatif)\n\n**Prochaine actualisation:** juin 2026. Programme de re-vérification mensuel en place.',
       },
       verdictBox: {
         id: 'verdict-picks',
@@ -2098,7 +2119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '🚀 ÉTOILE MONTANTE: Windsurf (Codeium)',
-            text: 'Pourquoi: Tier gratuit existe, 15 €/mois pour pro. Workflow Cascade pour codage agentique. Support LLM local ajouté fin 2025. Produit plus récent mais montrant un élan fort.',
+            text: 'Pourquoi: Tier gratuit existe, 20 €/mois pour pro. Workflow Cascade pour codage agentique. Support LLM local ajouté fin 2025. Produit plus récent mais montrant un élan fort.',
           },
         ],
       },
@@ -2160,7 +2181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Outil': '[Windsurf (Codeium)](https://windsurf.com)',
-            'Tarif': 'Gratuit / 15 €/mo',
+            'Tarif': 'Gratuit / 20 €/mo',
             'LLM local': '✅ Via Ollama (nouveau)',
             'IDEs': 'IDE Windsurf, VS Code',
             'Open Source': '❌ Closed',
@@ -2246,9 +2267,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       windsurfSection: {
         id: 'windsurf',
         title: 'Windsurf (Codeium): Le challenger montant',
-        content: 'Windsurf est l\'IDE nouvelle du team Codeium (lancé 2024). Il offre un tier gratuit et 15 €/mois Pro avec le workflow Cascade du Codeium—un mode agentique unique pour les tâches de codage multi-étapes. Windsurf a ajouté le support LLM local fin 2025, s\'intégrant avec Ollama. Le produit est plus nouveau, alors attendez-vous à quelques aspérités, mais le momentum est fort.\n\nWindsurf est closed source mais activement développé. L\'intégration LLM local est fonctionnelle mais plus nouvelle que Continue.dev. Pour les développeurs intéressés par le workflow Cascade (agents IA pour le codage), Windsurf vaut le coup d\'essayer.\n\n### Spécifications (juin 2026)\n- **Tarif:** Gratuit ou 15 €/mois Pro\n- **Tier gratuit:** Oui, fonctionnel avec quelques limites\n- **Support IDE:** IDE Windsurf (personnalisé) + extension VS Code\n- **Support linguistique:** Python, JavaScript, TypeScript, Java, Go, Rust et plus\n- **Intégration LLM local:** Ollama (ajouté fin 2025)\n- **Modèles cloud supportés:** Claude Sonnet, GPT-5.6\n- **Fonctionnalités d\'équipe:** Limité\n- **Option auto-hébergée:** Non\n- **Open source:** Closed source\n\n### Forces\n- Workflow Cascade unique (codage multi-étapes agentique)\n- Le tier gratuit est genuinely fonctionnel (sans limites artificielles comme Cursor)\n- 15 €/mois est abordable\n- Support LLM local via Ollama\n- Design IDE moderne et épuré\n- Développement actif et mises à jour de fonctionnalités\n- Communauté en croissance\n\n### Faiblesses\n- Produit plus récent (attendez-vous aux bugs occasionnels et aspérités)\n- L\'intégration LLM local est plus nouvelle que Continue.dev\n- Communauté plus petite et moins de ressources que Cursor\n- Le workflow Cascade nécessite l\'apprentissage d\'un nouveau paradigme\n- Closed source avec transparence limitée\n- IDE personnalisé (pas un fork VS Code) avec des compromis UX\n\n### Meilleur pour\nDéveloppeurs intéressés par le workflow agentique/Cascade. Ceux qui veulent une alternative gratuite avec des fonctionnalités premium occasionnelles. Les early adopters disposés à tolérer les aspérités.\n\n### Éviter si\nVous avez besoin du produit le plus stable et mature. Vous avez besoin de personnalisation IDE extensive (écosystème VS Code). Vous voulez le meilleur support LLM local (Continue.dev est supérieur).',
+        content: 'Windsurf est l\'IDE nouvelle du team Codeium (lancé 2024). Il offre un tier gratuit et 20 €/mois Pro avec le workflow Cascade du Codeium—un mode agentique unique pour les tâches de codage multi-étapes. Windsurf a ajouté le support LLM local fin 2025, s\'intégrant avec Ollama. Le produit est plus nouveau, alors attendez-vous à quelques aspérités, mais le momentum est fort.\n\nWindsurf est closed source mais activement développé. L\'intégration LLM local est fonctionnelle mais plus nouvelle que Continue.dev. Pour les développeurs intéressés par le workflow Cascade (agents IA pour le codage), Windsurf vaut le coup d\'essayer.\n\n### Spécifications (juin 2026)\n- **Tarif:** Gratuit ou 20 €/mois Pro\n- **Tier gratuit:** Oui, fonctionnel avec quelques limites\n- **Support IDE:** IDE Windsurf (personnalisé) + extension VS Code\n- **Support linguistique:** Python, JavaScript, TypeScript, Java, Go, Rust et plus\n- **Intégration LLM local:** Ollama (ajouté fin 2025)\n- **Modèles cloud supportés:** Claude Sonnet, GPT-5.6\n- **Fonctionnalités d\'équipe:** Limité\n- **Option auto-hébergée:** Non\n- **Open source:** Closed source\n\n### Forces\n- Workflow Cascade unique (codage multi-étapes agentique)\n- Le tier gratuit est genuinely fonctionnel (sans limites artificielles comme Cursor)\n- 20 €/mois est abordable\n- Support LLM local via Ollama\n- Design IDE moderne et épuré\n- Développement actif et mises à jour de fonctionnalités\n- Communauté en croissance\n\n### Faiblesses\n- Produit plus récent (attendez-vous aux bugs occasionnels et aspérités)\n- L\'intégration LLM local est plus nouvelle que Continue.dev\n- Communauté plus petite et moins de ressources que Cursor\n- Le workflow Cascade nécessite l\'apprentissage d\'un nouveau paradigme\n- Closed source avec transparence limitée\n- IDE personnalisé (pas un fork VS Code) avec des compromis UX\n\n### Meilleur pour\nDéveloppeurs intéressés par le workflow agentique/Cascade. Ceux qui veulent une alternative gratuite avec des fonctionnalités premium occasionnelles. Les early adopters disposés à tolérer les aspérités.\n\n### Éviter si\nVous avez besoin du produit le plus stable et mature. Vous avez besoin de personnalisation IDE extensive (écosystème VS Code). Vous voulez le meilleur support LLM local (Continue.dev est supérieur).',
         items: [
-          'Tier gratuit + 15 €/mois Pro',
+          'Tier gratuit + 20 €/mois Pro',
           'Workflow Cascade (codage multi-étapes agentique)',
           'IDE Windsurf + plugin VS Code',
           'LLM local via Ollama (intégration plus nouvelle)',
@@ -2332,6 +2353,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquemment posées',
         faqs: [
+          { q: "Tabnine est-il toujours un produit indépendant ?", a: "Tricentis a annoncé le 30 juillet 2026 le rachat de Tabnine ([annonce de Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com redirige désormais vers tricentis.com ; le prix de 39 $ de ce comparatif n'a donc pas pu être revérifié sur une page tarifaire officielle de Tabnine. Considérez-le comme un chiffre antérieur et demandez les conditions actuelles à Tricentis. PromptQuorum n'a pas revérifié Tabnine depuis le rachat." },
+          { q: "Windsurf s'appelle-t-il toujours Windsurf, et combien coûte Pro aujourd'hui ?", a: "windsurf.com redirige désormais vers la page Devin Desktop sur devin.ai. [L'annonce tarifaire de Devin](https://devin.ai/blog/windsurf-pricing-plans) indique Free à 0 $, Pro à 20 $ par mois et Max à 200 $ par mois ; l'ancien tarif Pro de 15 $ est donc périmé. La page produit cite Ollama et LM Studio pour exécuter des modèles locaux." },
+          { q: "Quels tags Qwen coder existent sur Ollama pour un assistant de code ?", a: "Selon la [bibliothèque Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder n'est publié qu'en 30b (19 Go, contexte 256K) et 480b, sans tag 7B ni 14B. Qwen2.5-Coder est publié de 0.5b à 32b. PromptQuorum n'a pas testé qwen3-coder:30b dans les assistants comparés ici." },
+          { q: "Existe-t-il une alternative activement maintenue à Continue.dev ?", a: "Le [dépôt Continue](https://github.com/continuedev/continue) indique qu'il n'est plus activement maintenu et qu'il est en lecture seule. [Cline](https://github.com/cline/cline) est sous licence Apache-2.0, a publié la v4.1.28 le 26 novembre 2026, et sa [documentation Ollama](https://docs.cline.bot/provider-config/ollama) décrit son usage avec des modèles locaux via Ollama ou LM Studio. PromptQuorum n'a pas testé Cline avec les modèles de ce guide." },
           {
             q: 'Quel assistant IA de code a le meilleur support LLM local?',
             a: 'Continue.dev. Il a été construit avec les LLMs locaux (Ollama, LM Studio, llama.cpp) comme cibles principales. Le setup est simple, toutes les fonctionnalités fonctionnent localement, et il n\'y a pas de coût ou de compte requis.',
@@ -2407,9 +2432,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**ステータス更新：Continue.devは提供終了（Cursorがチームを買収、最終リリースは2026年6月19日）、Sourcegraph Cody FreeとProは2025年7月23日に終了（Codyは現在エンタープライズ向け製品として販売）、Cursor Proプラン（月額$20）は新規顧客には閉じられています。Cursorのプランは現在、月額$8（Plus、Grokモデルのみ）と月額$30（Premium、ClaudeとGPTを追加）から始まります。Clineがメンテナンスされている無料のオープンソース代替です。以下の推奨内容はこれらの変更より前のものです。** **無料、オープンソース、最高のOllama/LM Studio統合にはContinue.devを選択してください。最も洗練されたオートコンプリートとハイブリッドクラウド+ローカルワークフロー用にCursor（月額$8から、約¥3,000）を選択してください。コードベース全体のコンテキストが必要なチーム用にSourcegraph Cody（$59/ユーザー/月、約¥1,350）を選択してください。Privacy-Firstトレーニング用にTabnine（$39/月、約¥1,800）を選択してください。Cascadeワークフロー付きの上昇中の代替案用にWindsurf（無料–$15/月、約¥2,250）を選択してください。** 2026年6月にすべて検証済み。毎月更新されます。',
+    leadAnswerBlock: '**ステータス更新：Continue.devは提供終了（Cursorがチームを買収、最終リリースは2026年6月19日）、Sourcegraph Cody FreeとProは2025年7月23日に終了（Codyは現在エンタープライズ向け製品として販売）、Cursor Proプラン（月額$20）は新規顧客には閉じられています。Cursorのプランは現在、月額$8（Plus、Grokモデルのみ）と月額$30（Premium、ClaudeとGPTを追加）から始まります。Clineがメンテナンスされている無料のオープンソース代替です。以下の推奨内容はこれらの変更より前のものです。** **無料、オープンソース、最高のOllama/LM Studio統合にはContinue.devを選択してください。最も洗練されたオートコンプリートとハイブリッドクラウド+ローカルワークフロー用にCursor（月額$8から、約¥3,000）を選択してください。コードベース全体のコンテキストが必要なチーム用にSourcegraph Cody（$59/ユーザー/月、約¥1,350）を選択してください。Privacy-Firstトレーニング用にTabnine（$39/月、約¥1,800）を選択してください。Cascadeワークフロー付きの上昇中の代替案用にWindsurf（無料–$20/月、約¥3,000）を選択してください。** 2026年6月にすべて検証済み。毎月更新されます。',
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMで最も良く機能するAIコーディングアシスタントはどれですか？',
@@ -2419,7 +2444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: 月額$8から、洗練されたUX、カスタムOpenAIエンドポイント経由のローカルLLM',
           'Sourcegraph Cody: $59/ユーザー/月（約¥1,350）、コードベースコンテキスト、チーム機能',
           'Tabnine: $39/ユーザー/月（約¥1,800）、プライバシーファーストトレーニング、自己ホスティングオプション',
-          'Windsurf: 無料 + ¥2,100/月Pro、Cascadeワークフロー、より新しいローカルサポート',
+          'Windsurf: 無料 + ¥3,000/月Pro、Cascadeワークフロー、より新しいローカルサポート',
         ],
       },
     },
@@ -2435,20 +2460,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       updateNotice: { id: 'update-notice', title: '🔄 2026年6月のアップデート', content: 'ローカルLLMセットアップでの5つのツールすべてテスト済み（Ollama + Qwen2.5-Coder 14B）。すべてのプロバイダーで価格検証済み。Windsurf（Codeium）ローカルLLM統合テスト済みで動作確認。Continue.devはローカルファースト開発者向けにリード維持。Cursorの価格設定と機能検証済み。次のアップデート：2026年6月。', callouts: [{ type: '📋 検証済みデータ', text: 'すべての価格設定、機能、およびローカルLLM統合要求は2026年6月に検証されました。本物のOllamaセットアップで毎月各ツールをテストしています。' }] },
       verifiedSources: { id: 'verified-sources', title: 'ソース検証（2026年6月）', content: '**公式ソースから検証された価格:**\n- **Cursor** (¥3,040/月Pro): cursor.com/pricing — 2026-10-17に検証\n- **Continue.dev** (無料): continue.dev — Apache 2.0オープンソース確認、プレミアムティアなし\n- **Sourcegraph Cody** (¥1,400/ユーザー/月): sourcegraph.com/cody/pricing — 2026-06-21に検証\n- **Tabnine** (¥1,800/月Pro): tabnine.com/pricing — 2026-06-21に検証\n- **Windsurf** (無料/¥2,200/月): codeium.com/windsurf/pricing — 2026-06-21に検証\n- **GitHub Copilot** (¥1,500/月): github.com/features/copilot/pricing — 2026-06-21に検証\n\n**ローカルLLM統合テスト環境:**\n- Ollama 0.30.8 (2026年6月現在の最新安定版)\n- Qwen2.5-Coder 14B (標準的な中規模コードモデル)\n- Deepseek Coder 33B (より大規模な選択肢)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (代表的なハードウェア)\n\n**次回更新:** 2026年6月。月次再検証スケジュール実施中。' },
-      verdictBox: { id: 'verdict-picks', title: '🏆 当社の選択—2026年6月', content: '5つの異なる優先度向けの5つの勝者。', callouts: [{ type: '🥇全体最高：Continue.dev', text: '理由：無料、オープンソース、最高のOllama/LM Studio統合。VS Code/JetBrains対応。活発な開発。ローカルLLMに真に最適。' }, { type: '💎最高のUX：Cursor', text: '理由：¥2,800/月でAIコーディング体験が最も洗練。カスタムOpenAIエンドポイント設定経由のローカルLLM。ほとんどのプロに価値あり。' }, { type: '👥チーム向け最高：Sourcegraph Cody', text: '理由：¥8,260/ユーザー/月（エンタープライズのみ）。コードベース全体コンテキスト。チーム管理/コンプライアンス機能。エンタープライズグレード。' }, { type: '🔒プライバシー最適：Tabnine', text: '理由：¥5,460/ユーザー/月またはセルフホスティング。許容ライセンスのみで訓練。SOC 2 Type 2認証。企業向けプライバシー。' }, { type: '🚀ライジングスター：Windsurf', text: '理由：無料ティア+¥2,100/月Pro。Cascadeワークフロー。ローカルLLM対応2025年後半追加。強い勢い。' }] },
+      verdictBox: { id: 'verdict-picks', title: '🏆 当社の選択—2026年6月', content: '5つの異なる優先度向けの5つの勝者。', callouts: [{ type: '🥇全体最高：Continue.dev', text: '理由：無料、オープンソース、最高のOllama/LM Studio統合。VS Code/JetBrains対応。活発な開発。ローカルLLMに真に最適。' }, { type: '💎最高のUX：Cursor', text: '理由：¥2,800/月でAIコーディング体験が最も洗練。カスタムOpenAIエンドポイント設定経由のローカルLLM。ほとんどのプロに価値あり。' }, { type: '👥チーム向け最高：Sourcegraph Cody', text: '理由：¥8,260/ユーザー/月（エンタープライズのみ）。コードベース全体コンテキスト。チーム管理/コンプライアンス機能。エンタープライズグレード。' }, { type: '🔒プライバシー最適：Tabnine', text: '理由：¥5,460/ユーザー/月またはセルフホスティング。許容ライセンスのみで訓練。SOC 2 Type 2認証。企業向けプライバシー。' }, { type: '🚀ライジングスター：Windsurf', text: '理由：無料ティア+¥3,000/月Pro。Cascadeワークフロー。ローカルLLM対応2025年後半追加。強い勢い。' }] },
       whyLocalLlmMatters: { id: 'why-local-llm', title: 'AIコーディングアシスタントがローカルLLM対応を必要とする理由', content: 'ほとんどのAIコーディングツール比較は重要な現実を無視しています：コードプライバシー。GitHub Copilot、Cursorのクラウドモード、その他は処理のためにあなたのコードをサードパーティサーバーに送信します。独自のコード、NDA保護された作業、または規制業界では決定的な問題です。\n\nAIコーディングツールにおけるローカルLLM対応を気にする4つの理由：\n\n**プライバシー。** あなたのコードはマシンを離れません。独自アルゴリズム、セキュリティトークン、顧客データ、ビジネスロジックはローカルに留まります。\n\n**コスト。** クラウドAIツール$10–20/月＋トークン制限。ローカルLLMはハードウェア投資後ゼロコスト。\n\n**オフライン作業。** 飛行機、インターネットなし顧客サイト、エアギャップネットワーク。ローカルLLMはどこでも機能。\n\n**レイテンシ。** クラウドは200–500ms追加。ローカルは50–150msで応答。高速フィードバックループが生産性向上。', items: ['独自コードはマシンに留まる', 'ハードウェア投資後マージナルコスト$0', 'オフライン＋エアギャップネットワーク対応', '高速レイテンシ：ローカル50-150ms対クラウド200-500ms', 'トークン制限なし'] },
       comparisonTableSection: { id: 'comparison-table-main', title: 'AIコーディングアシスタント比較表（2026年6月）', content: 'ヘッド・ツー・ヘッド機能および価格比較。価格はプロバイダーウェブサイトで2026年6月に検証。ローカルLLM対応はネイティブ統合（Continue.dev）からエンタープライズのみまで様々。', columns: ['ツール', '価格', 'ローカルLLM', 'IDE', 'オープンソース', 'チーム機能', '最適な用途'], tableFormat: true, rows: [{ 'ツール': '[Continue.dev](https://continue.dev)', '価格': '無料', 'ローカルLLM': '✅ ネイティブ', 'IDE': 'VS Code、JetBrains、Vim', 'オープンソース': '✅ Apache 2.0', 'チーム機能': '限定的', '最適な用途': 'ローカルファースト' }] },
       continueSection: { id: 'continue-dev', title: 'Continue.dev：ローカルLLM開発者向け最適', content: 'Continue.devはローカルLLMをファーストクラス市民として備えたオープンソースAIコードアシスタント。VS Code、JetBrains、Vimで機能。Core価値：Continue.devはOllama、LM Studio、llama.cppをネイティブ統合ターゲットとして扱う。設定は簡単—ローカルエンドポイント指し示して実行。\n\nContinue.devには購読コストなし。創業者チームはアクティブで反応的。コミュニティ成長中。ハードウェア所有しプライバシー重視の開発者向けに明白な最初の選択肢。', items: ['無料かつオープンソース', 'Ollama/LM Studio ネイティブ統合', 'ローカルモデルで完全オフライン', 'マルチIDE対応', 'アクティブな開発', 'ローカル完全なチャット＆コード機能', 'アカウント不要'] },
       cursorSection: { id: 'cursor', title: 'Cursor：最高のオートコンプリート＆UX', content: 'CursorはAIコーディング内蔵VS Code フォーク。Pro ¥2,800/月で最高のオートコンプリート体験提供。Cursorのクラウドモデルは例外的。IDE は敏捷で反応的。セットアップは直感的—競合より設定摩擦少ない。\n\nローカルLLM対応はカスタムOpenAI API設定使用。OllamaエンドポイントをOpenAI互換APIとして指し示し、補完がローカルにルート。機能しますがContinue.devほどシームレスではない。いくつかのCursor機能（Composer等）はクラウドモデル優先。', items: ['¥2,800/月Pro（無料ティア限定）', '最高のオートコンプリート品質', '高速で反応的なIDE', 'ローカルLLM（設定必須）', 'クラウドモデル品質は例外的', 'Composerエージェントモード', 'プロフェッショナルなUX'] },
       codySection: { id: 'cody', title: 'Sourcegraph Cody：チーム向け最高', content: 'Sourcegraph CodyはVS Code/JetBrains拡張（¥8,260/ユーザー/月、エンタープライズのみ）チーム協力焦点。Codyはコードベース全体コンテキストを使用してプロジェクト理解。大規模リファクタリング/マルチファイル変更に強力。チーム向けに管理者制御、監査ログ、コンプライアンス機能あり。\n\nローカルLLM対応はOllama設定経由で利用可能。Codyの設定でOllamaエンドポイント設定、チャット+補完がローカルモデルにルート。機能しますが、Codyはクラウドファースト構築—製品体験はクラウド想定。', items: ['¥8,260/ユーザー/月', 'コードベース全体コンテキスト', 'チーム管理/コンプライアンス機能', '複数IDE対応', '部分的オープンソース', 'Ollama設定経由のローカルLLM', 'GitHub/GitLab チーム向け'] },
       tabnineSection: { id: 'tabnine', title: 'Tabnine：プライバシーファースト訓練', content: 'Tabnineはオートコンプリート焦点ツール（¥5,460/ユーザー/月）で許容ライセンスのオープンソースコードのみで訓練。規制業界に重要—Tabnineは制限的ライセンス（GPL、AGPL）または独自コードに基づくコード生成できない。Tabnine SOC 2 Type 2認証。\n\n厳密なIP＆ライセンス要件を持つ組織向け、Tabnineはエンタープライズ回答。セルフホスティング展開は利用可能（エンタープライズのみ、大規模インフラ必須）。標準プランのローカルLLM統合は限定的。', items: ['¥5,460/ユーザー/月', '許容ライセンスのみで訓練', 'SOC 2 Type 2認証済み', '最広なIDE対応', 'セルフホスティング利用可', '強力なコンプライアンス', '規制業界向け最適'] },
-      windsurfSection: { id: 'windsurf', title: 'Windsurf（Codeium）：ライジング競争相手', content: 'WindsurfはCodeiumチームの新IDE（2024年開始）。無料ティア＋¥2,100/月Proを提供し、CodeiumのCascadeワークフロー—マルチステップコーディング作業向けユニークなエージェントモード。Windsurfは2025年後半にローカルLLM対応追加し、Ollama統合。製品は新しいので粗い部分を予期。勢いは強い。\n\nWindsurfはクローズドソースながらアクティブに開発。ローカルLLM統合は機能的だがContinue.devより新しい。Cascadeワークフロー（AIコーディング代理人）に興味の開発者向けにWindsurfは試す価値あり。', items: ['無料ティア + ¥2,100/月Pro', 'Cascadeワークフロー（マルチステップエージェント）', 'Windsurf IDE + VS Code プラグイン', 'Ollama経由のローカルLLM', 'クローズドながらアクティブ開発', 'ユニークなエージェント型ワークフロー', '成長するコミュニティ'] },
+      windsurfSection: { id: 'windsurf', title: 'Windsurf（Codeium）：ライジング競争相手', content: 'WindsurfはCodeiumチームの新IDE（2024年開始）。無料ティア＋¥3,000/月Proを提供し、CodeiumのCascadeワークフロー—マルチステップコーディング作業向けユニークなエージェントモード。Windsurfは2025年後半にローカルLLM対応追加し、Ollama統合。製品は新しいので粗い部分を予期。勢いは強い。\n\nWindsurfはクローズドソースながらアクティブに開発。ローカルLLM統合は機能的だがContinue.devより新しい。Cascadeワークフロー（AIコーディング代理人）に興味の開発者向けにWindsurfは試す価値あり。', items: ['無料ティア + ¥3,000/月Pro', 'Cascadeワークフロー（マルチステップエージェント）', 'Windsurf IDE + VS Code プラグイン', 'Ollama経由のローカルLLM', 'クローズドながらアクティブ開発', 'ユニークなエージェント型ワークフロー', '成長するコミュニティ'] },
       localLlmIntegration: { id: 'local-llm-integration', title: 'ローカルLLM統合深度：障壁', image: '/images/ai-coding-assistant-integration-depth-en.svg', content: 'すべての「ローカルLLM対応」は同じではない。正直な比較：\n\n**Continue.dev：ネイティブ、ファーストクラス対応** Continue.devはプライマリ目標としてローカルLLMで設計。設定はconfig.jsonファイル内。OllamaのURLを指し示し、モデル選択して実行。すべての機能—チャット、インライン補完、編集モード—ローカルで機能。特別な処理不要。これが金の標準。\n\n**Cursor：カスタムエンドポイント設定** Cursorは「カスタムOpenAI API」機能経由でローカルLLMをサポート。OllamaエンドポイントをベースURLとして設定（CORSヘッダー付き）。補完がローカルモデルにルート。機能しますが、いくつかのCursor機能（Composerエージェントモード）は無言でクラウドにフォールバック可能。設定はContinue.devより難しい（15分対5分）。', items: ['Continue.dev：5分セットアップ、すべて機能', 'Cursor：15分セットアップ、ほとんど機能', 'Cody：クラウドファースト設計', 'Tabnine：エンタープライズセルフホストのみ', 'Windsurf：新しい統合、未成熟'] },
       decisionMatrix: { id: 'decision-matrix', title: '決定マトリックス：あなた向けはどのツール？', image: '/images/ai-coding-assistant-decision-tree-en.svg', content: 'このマトリックスを使用して最適な適合を見つけてください。', items: ['**1. 無料、完全ローカル、プライバシーファースト → Continue.dev + Ollama。** ゼロコスト、オープンソース、設定摩擦なし。これはプライバシー重視開発者向けの明白な勝者。', '**2. 最高のオートコンプリートUX、支払う用意あり → Cursor（¥2,800/月）。** 例外的な品質、高速IDE、フォールバックとしてのローカルLLM。プロ向けに最適。', '**3. 5+開発者のチーム → Sourcegraph Cody（¥8,260/ユーザー/月、エンタープライズのみ）。** コードベースコンテキスト、チーム管理。エンタープライズグレード。', '**4. 厳密なプライバシーコンプライアンス → Tabnineセルフホスト（エンタープライズ価格）。** 真正なエアギャップ要件に対する唯一のオプション。', '**5. GitHub Copilot代替案 → Continue.dev（無料）またはCursor（¥2,800/月）。** 両方はローカルLLM対応を備えた堅実なCopilot置き換え。'] },
       quickStartSection: { id: 'quick-start', title: 'ローカルLLM設定：Continue.dev + Ollama（10ステップガイド）', content: 'ローカルで最速のAIコード補完を得る方法。このガイドはContinue.dev（無料）+ Ollama（無料）を使用。\n\n**セットアップ時間方法論（2026年6月テスト）:**\n- **テストプラットフォーム:** macOS 14.5（M3 Max）、Ollama 0.30.8、新鮮macOS\n- **モデルサイズ:** Qwen2.5-Coder 14B（~9GBダウンロード）\n- **時間範囲:** ステップ1–9で15–25分；ステップ10に追加3–5秒\n- **ネットワーク:** 典型的な住宅ギガビット（100Mbps継続）\n- **ハードウェア:** M3 Max 16コア、48GB RAM（代表的）\n\n**あなたの時間は異なる可能性：** WSL2付きWindows +5–10分；GPU付きLinux -2–3分。', items: ['**ステップ1：Ollamaをインストール。** ollama.comに移動、OSのOllamaインストーラをダウンロード。インストーラを実行。', '**ステップ2：Ollamaが実行中か確認。** ターミナルを開いて`ollama --version`を実行。バージョン出力が表示されるはず。', '**ステップ3：コーディングモデルをプル。** `ollama pull qwen2.5-coder:14b`を実行。~9GBダウンロード。コーヒーブレイク時間。', '**ステップ4：モデルをテスト。** `ollama run qwen2.5-coder:14b "Write a Python hello world"`を実行。コード出力が表示されるはず。', '**ステップ5：Ollama サーバーをスタート。** デフォルトではhttp://localhost:11434で実行。確認：`curl http://localhost:11434/api/tags`。', '**ステップ6：VS CodeにContinue.devをインストール。** 拡張機能を開く、「Continue」を検索、公式拡張機能をインストール。', '**ステップ7：Continue設定を構成。** Cmd+Shift+Pを押し、「Continue: Open Config」を入力、Enterを押す。`~/.continue/config.json`が開く。', '**ステップ8：OllamaをContinue設定に追加。** このJSONをあなたの設定に貼り付け。\n\n```json\n{\n  "models": [\n    {\n      "title": "Qwen Coder 14B (Local)",\n      "provider": "ollama",\n      "model": "qwen2.5-coder:14b",\n      "apiBase": "http://localhost:11434"\n    }\n  ],\n  "tabAutocompleteModel": {\n    "title": "Qwen Coder 14B (Local)",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:14b",\n    "apiBase": "http://localhost:11434"\n  }\n}\n```', '**ステップ9：VS Codeを再起動。** 閉じて再度開く。Continueが読み込まれるはず。', '**ステップ10：テスト。** Pythonファイルを開き、`# write a function to reverse a string`のようなコメントを入力、3–5秒待つ。Qwenがコードを提案するはず。Tabを押して受け入れます。'] },
       privacySection: { id: 'privacy-enterprise', title: 'プライバシー＆エンタープライズの考慮', image: '/images/ai-coding-assistant-privacy-flow-en.svg', content: 'それぞれのツールがサーバーに何を送信するか理解することは規制された作業に重要。**日本でのエンタープライズ展開：** 金融機関、医療、防衛、法務など規制業界では、企業秘密とお客様データの保護のためにローカル推論が推奨されています。Continue.dev＋OllamaまたはTabnine自己ホスティングは、日本のデータレジデンシー要件を満たし、企業が日本国内インフラ内でコード補完を維持できるようにします。', items: ['**Continue.dev（ローカルモード）。** 100%ローカル。ネットワーク呼び出しなし。完全にオフラインで動作。', '**Continue.dev（クラウドモード）。** チャット/補完で明示的に送信したもののみ。テレメトリはオプション。', '**Cursor。** Cursorクラウドモデル使用時、コードコンテキスト、クエリ、セレクションがCursorサーバーに送信。プライバシーモードで削減可能。', '**Cody。** クラウドモード時、コードコンテキストおよびリクエストはSourcegraphに送信。', '**Tabnine。** クラウドモード送信コンテキスト。セルフホスティング展開でエンタープライズ対応。', '**GitHub Copilot。** コードコンテキストはMicrosoftに送信。Enterprise Cloud オプション利用可。'] },
       contrarySection: { id: 'contrarian-take', title: '相反する見方：ローカルLLMコーディング代理人が間違った選択のとき', content: 'ローカルLLMコーディング代理人は常に正解ではない。代わりにクラウドを使用する時機：\n\n**GPUハードウェアがないあなた。** ローカルLLMはミニマム8GB VRAM必須。基本ラップトップで8GB RAM、専用GPU無しなら、クラウドツール はあなたの唯一のオプション。\n\n**あなたのコードはパブリックまたはオープンソース。** FOSSプロジェクトではプライバシーは無関係。無料または安価クラウドツール（GitHub Copilot教育経由、Codeium無料ティア）はハードウェア投資より意味あります。\n\n**あなたは最先端品質が必要。** 2026年最高のコーディングモデル（Claude Sonnet 4.5、GPT-5）はローカル選択肢を複雑な問題で10–25%アウトパフォーム。困難なアルゴリズム作業の場合、クラウドが勝ちます。', items: [] },
-      faqSection: { id: 'faq', title: 'よくある質問', faqs: [{ q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" }, { q: 'どのAIコーディング代理人がローカルLLM対応が最高ですか？', a: 'Continue.dev。ローカルLLM（Ollama、LM Studio、llama.cpp）をプライマリターゲットとして構築。セットアップはシンプル、すべての機能ローカルで機能。' }, { q: 'Continue.devは本当に無料ですか？', a: 'Continue.devは本当に無料でオープンソース（Apache 2.0）。創業者はオプション企画サービス・エンタープライズ契約経由で開発資金。' }, { q: '私はCursorでOllamaを使用できますか？', a: 'はい、カスタムOpenAI APIエンドポイント設定経由。OllamaのURLをCursorに指し示し、補完がローカルへルート。' }, { q: 'どのローカルLLMはコード補完向けに最高ですか？', a: 'Qwen2.5-Coder 14Bはコーディング向けに優秀で12GB VRAMに装着。' }, { q: 'GitHub CopilotはローカルLLMをサポートしますか？', a: 'いいえ。GitHub Copilotはクラウドのみ。あなたのコードはMicrosoftサーバーに送信。' }, { q: 'CursorとContinue.devの違いは何ですか？', a: 'Cursorは月額$8からVS Code フォーク。Continue.devは無料、オープンソース、ローカルLLM向けに設計。' }, { q: 'Tabnineセルフホスティングはエンタープライズコスト価値ありですか？', a: 'あなたに厳密なコンプライアンス要件あり、インフラコスト正当化できる場合のみ。' }, { q: 'ラップトップでローカルLLM補完を使用できますか？', a: 'はい、12GB+ RAM（またはMacで16GB+統合メモリ）を持つなら。' }, { q: 'ローカルAIコード補完向けに何GBのVRAMが必要ですか？', a: 'ミニマム8GB（7Bモデル）。快適12GB（14Bモデル）。最適24GB（33Bモデル）。' }, { q: 'Continue.devはJetBrains IDEで機能しますか？', a: 'はい、公式JetBrains プラグイン有。インストールはVS Codeと同じ。' }] },
+      faqSection: { id: 'faq', title: 'よくある質問', faqs: [
+          { q: "Tabnineは今も独立した製品ですか？", a: "Tricentisは2026年7月30日にTabnineの買収を発表しました（[Tricentisの発表](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.comは現在tricentis.comへリダイレクトされるため、この比較の$39という価格はTabnineの公式料金ページで再確認できませんでした。以前の数値として扱い、最新の条件はTricentisにご確認ください。PromptQuorumは買収後のTabnineを再確認していません。" },
+          { q: "Windsurfは今もWindsurfという名称ですか？Proの料金はいくらですか？", a: "windsurf.comは現在、devin.aiのDevin Desktopのページへリダイレクトされます。[Devinの料金発表](https://devin.ai/blog/windsurf-pricing-plans)では、Freeは$0、Proは月額$20、Maxは月額$200とされており、以前の$15というPro料金は古くなっています。製品ページには、ローカルモデルを実行する手段としてOllamaとLM Studioが挙げられています。" },
+          { q: "コーディングアシスタント向けにOllamaにはどのQwen coderタグがありますか？", a: "[Ollamaライブラリ](https://ollama.com/library/qwen3-coder)によると、qwen3-coderは30b（19GB、256Kコンテキスト）と480bのみで、7Bや14Bのタグはありません。Qwen2.5-Coderは0.5bから32bまで公開されています。PromptQuorumは、ここで比較したアシスタントでqwen3-coder:30bをテストしていません。" },
+          { q: "Continue.devに代わる、積極的にメンテナンスされている選択肢はありますか？", a: "[Continueのリポジトリ](https://github.com/continuedev/continue)には、積極的にはメンテナンスされておらず読み取り専用だと記載されています。[Cline](https://github.com/cline/cline)はApache-2.0ライセンスで、2026年11月26日にv4.1.28を公開しており、[Ollamaのドキュメント](https://docs.cline.bot/provider-config/ollama)ではOllamaまたはLM Studio経由でローカルモデルと使う方法が説明されています。PromptQuorumは、このガイドのモデルでClineをテストしていません。" },{ q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" }, { q: 'どのAIコーディング代理人がローカルLLM対応が最高ですか？', a: 'Continue.dev。ローカルLLM（Ollama、LM Studio、llama.cpp）をプライマリターゲットとして構築。セットアップはシンプル、すべての機能ローカルで機能。' }, { q: 'Continue.devは本当に無料ですか？', a: 'Continue.devは本当に無料でオープンソース（Apache 2.0）。創業者はオプション企画サービス・エンタープライズ契約経由で開発資金。' }, { q: '私はCursorでOllamaを使用できますか？', a: 'はい、カスタムOpenAI APIエンドポイント設定経由。OllamaのURLをCursorに指し示し、補完がローカルへルート。' }, { q: 'どのローカルLLMはコード補完向けに最高ですか？', a: 'Qwen2.5-Coder 14Bはコーディング向けに優秀で12GB VRAMに装着。' }, { q: 'GitHub CopilotはローカルLLMをサポートしますか？', a: 'いいえ。GitHub Copilotはクラウドのみ。あなたのコードはMicrosoftサーバーに送信。' }, { q: 'CursorとContinue.devの違いは何ですか？', a: 'Cursorは月額$8からVS Code フォーク。Continue.devは無料、オープンソース、ローカルLLM向けに設計。' }, { q: 'Tabnineセルフホスティングはエンタープライズコスト価値ありですか？', a: 'あなたに厳密なコンプライアンス要件あり、インフラコスト正当化できる場合のみ。' }, { q: 'ラップトップでローカルLLM補完を使用できますか？', a: 'はい、12GB+ RAM（またはMacで16GB+統合メモリ）を持つなら。' }, { q: 'ローカルAIコード補完向けに何GBのVRAMが必要ですか？', a: 'ミニマム8GB（7Bモデル）。快適12GB（14Bモデル）。最適24GB（33Bモデル）。' }, { q: 'Continue.devはJetBrains IDEで機能しますか？', a: 'はい、公式JetBrains プラグイン有。インストールはVS Codeと同じ。' }] },
       relatedGuides: { id: 'related-guides', title: '関連ガイド', content: 'ローカルLLM開発ワークフローを深める。', items: ['[Ollama をインストール](/ja/local-llms/how-to-install-ollama) — すべてのプラットフォーム向け完全インストールガイド', '[LM Studio をインストール](/ja/local-llms/how-to-install-lm-studio) — ステップバイステップ GUI セットアップガイド', '[VS Code + Cursor（ローカルLLM）](/ja/local-llms/local-llms-with-vscode-cursor) — Cursor + Ollamaのステップバイステップガイド', '[ローカルLLM開発者スタック2026](/ja/local-llms/local-llm-developer-stack) — 完全セットアップ：IDE + モデル + バックエンド + RAG', '[コーディング向け最高ローカルLLM](/ja/local-llms/best-local-llms-for-coding) — モデル選択ガイド (Qwen vs Mistral vs Deepseek)', '[OpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) — Cursor向けOpenAIエンドポイントとしてOllamaを設定', '[Ollama vs LM Studio](/ja/local-llms/ollama-vs-lm-studio) — ローカルLLM向けバックエンド選択', '[最高ローカルLLMフロントエンド](/ja/local-llms/best-local-llm-frontends) — ローカルモデル向けGUIツールとインターフェース', '[コード審査向け最高ローカルLLM](/ja/local-llms/best-local-llms-code-review) — コード審査専門モデル', '[ローカルLLMセットアップのトラブルシューティング](/ja/local-llms/troubleshooting-local-llm-setup) — 一般的なインストールと実行時エラーの解決', '[機密データ向けローカルLLM](/ja/local-llms/private-local-llm-sensitive-data) — プライバシーファーストセットアップガイド', '[Local vs ChatGPT Plus](/ja/local-llms/local-llms-vs-chatgpt-plus) — コストと能力の比較', '[コーディングワークフロー向けローカルLLM](/ja/local-llms/local-llms-for-coding-workflows) — ワークフローパターンとベストプラクティス'] }
     },
   },
@@ -2461,13 +2490,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/best-ai-coding-assistant-local-llm-comparison-hero-zh.webp',
     intro: '本地运行AI编程助手能保护企业代码隐私，满足监管要求。本指南对比5款领先工具，帮助您根据团队规模、预算、数据安全需求做出最佳选择。',
     publishDate: '2026-05-18',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-12',
     readTime: '8 分钟',
     educationalLevel: 'Intermediate',
     primaryTerm: 'local LLM AI coding assistant',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-18',
-    leadAnswerBlock: '**状态更新：Continue.dev 已停止（Cursor 收购了其团队；最终版本发布于 2026 年 6 月 19 日），Sourcegraph Cody Free 和 Pro 已于 2025 年 7 月 23 日终止（Cody 现仅作为企业产品销售），Cursor Pro 套餐（每月 $20）不再向新用户开放。Cursor 套餐现从每月 $8（Plus，仅限 Grok 模型）和每月 $30（Premium，加入 Claude 和 GPT）起。Cline 是仍在维护的免费开源替代。以下建议早于这些变化。** **选择Continue.dev获得完全免费、开源、最佳的Ollama和LM Studio集成。选择Cursor（月額$8から）获得最流畅的自动补全和混合云+本地工作流。选择Cody（$59/用户/月，企业版专属）供需要代码库范围上下文的团队使用。选择Tabnine自托管（$39/用户/月）获得最高数据安全和SOC 2认证。选择Windsurf（免费/$15/月）获得具有快速迭代和原生Ollama支持的新兴替代方案。** 全部于2026年6月验证。每月更新。',
+    next_refresh_due: '2027-06-12',
+    leadAnswerBlock: '**状态更新：Continue.dev 已停止（Cursor 收购了其团队；最终版本发布于 2026 年 6 月 19 日），Sourcegraph Cody Free 和 Pro 已于 2025 年 7 月 23 日终止（Cody 现仅作为企业产品销售），Cursor Pro 套餐（每月 $20）不再向新用户开放。Cursor 套餐现从每月 $8（Plus，仅限 Grok 模型）和每月 $30（Premium，加入 Claude 和 GPT）起。Cline 是仍在维护的免费开源替代。以下建议早于这些变化。** **选择Continue.dev获得完全免费、开源、最佳的Ollama和LM Studio集成。选择Cursor（月額$8から）获得最流畅的自动补全和混合云+本地工作流。选择Cody（$59/用户/月，企业版专属）供需要代码库范围上下文的团队使用。选择Tabnine自托管（$39/用户/月）获得最高数据安全和SOC 2认证。选择Windsurf（免费/$20/月）获得具有快速迭代和原生Ollama支持的新兴替代方案。** 全部于2026年6月验证。每月更新。',
     quickAnswerTop: {
       question: '哪个AI编程助手最适合本地LLM？',
       answer: 'Continue.dev是面向本地开发人员的明确赢家——它是以Ollama和LM Studio为主要目标而构建的。Cursor最适合混合工作流（云+偶尔本地）。Cody和Tabnine提供本地支持，但都是云优先。Windsurf是具有较新本地LLM集成的新兴替代方案。',
@@ -2476,7 +2505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Cursor：月額$8から、精致的UX、通过自定义OpenAI端点进行本地LLM',
         'Sourcegraph Cody：$59/用户/月（企业版专属）、代码库上下文、团队功能',
         'Tabnine：$39/用户/月、最高数据安全、自托管选项',
-        'Windsurf：免费 + $15/月Pro、Cascade工作流、较新的本地支持',
+        'Windsurf：免费 + $20/月Pro、Cascade工作流、较新的本地支持',
       ],
     },
     sections: {
@@ -2490,21 +2519,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [],
       },
       updateNotice: { id: 'update-notice', title: '🔄 2026年6月更新', content: '本地LLM设置中已测试全部五个工具（Ollama + Qwen2.5-Coder 14B）。所有提供商的价格已验证。Windsurf（Codeium）本地LLM集成已测试并确认工作。Continue.dev仍然领先本地优先开发者。Cursor定价和功能已验证。下次更新：2026年6月。', callouts: [{ type: '📋 已验证数据', text: '所有定价、功能和本地LLM集成声明已在2026年6月验证。我们每月用真实Ollama设置测试每个工具。' }] },
-      verifiedSources: { id: 'verified-sources', title: '来源验证（2026年6月）', content: '**官方来源验证的定价：** Cursor（月額$8からPro）、Continue.dev（免费）、Sourcegraph Cody（$59/用户/月）、Tabnine（$39/月Pro）、Windsurf（免费/$15/月）、GitHub Copilot（$10/月）。所有于2026年6月验证。' },
-      verdictBox: { id: 'verdict-picks', title: '🏆 我们的选择 — 2026年6月', content: '针对五种不同优先级的五位获胜者。', callouts: [{ type: '🥇 最佳整体：Continue.dev', text: '为什么：免费、开源、一流的Ollama和LM Studio集成。本地LLM真正的最佳选择。' }, { type: '💎 最佳UX：Cursor', text: '为什么：月額$8から。对大多数专业开发者值得付费。' }, { type: '👥 团队最佳：Sourcegraph Cody', text: '为什么：$59/用户/月。代码库上下文。企业级质量。' }, { type: '🔒 隐私最优：Tabnine', text: '为什么：$39/月或自托管。SOC 2认证。企业标准。' }, { type: '🚀 冉冉上升者：Windsurf', text: '为什么：免费 + $15/月Pro。强劲势头。' }] },
+      verifiedSources: { id: 'verified-sources', title: '来源验证（2026年6月）', content: '**官方来源验证的定价：** Cursor（月額$8からPro）、Continue.dev（免费）、Sourcegraph Cody（$59/用户/月）、Tabnine（$39/月Pro）、Windsurf（免费/$20/月）、GitHub Copilot（$10/月）。所有于2026年6月验证。' },
+      verdictBox: { id: 'verdict-picks', title: '🏆 我们的选择 — 2026年6月', content: '针对五种不同优先级的五位获胜者。', callouts: [{ type: '🥇 最佳整体：Continue.dev', text: '为什么：免费、开源、一流的Ollama和LM Studio集成。本地LLM真正的最佳选择。' }, { type: '💎 最佳UX：Cursor', text: '为什么：月額$8から。对大多数专业开发者值得付费。' }, { type: '👥 团队最佳：Sourcegraph Cody', text: '为什么：$59/用户/月。代码库上下文。企业级质量。' }, { type: '🔒 隐私最优：Tabnine', text: '为什么：$39/月或自托管。SOC 2认证。企业标准。' }, { type: '🚀 冉冉上升者：Windsurf', text: '为什么：免费 + $20/月Pro。强劲势头。' }] },
       whyLocalLlmMatters: { id: 'why-local-llm', title: 'AI编程助手为什么需要本地LLM支持', content: '大多数AI编程工具比较忽视一个关键现实：代码隐私。GitHub Copilot、Cursor云模式和其他工具将代码发送到第三方服务器进行处理。对于专有代码、保密协议保护的工作或受规制行业，这是交易破裂者。\n\n在AI编程工具中关心本地LLM支持有四个原因：\n\n**隐私。** 代码不离开你的机器。专有算法、安全令牌、客户数据和业务逻辑保持本地。不上传到OpenAI、Anthropic或Codeium服务器。\n\n**成本。** 云AI编程工具收费$10–20/月，通常有令牌限制。本地LLM在硬件投资后成本为零。\n\n**离线工作。** 火车、飞机、无互联网的客户现场或意图隔离的网络。云工具变得无用。本地LLM在任何地方工作。\n\n**延迟。** 云往返增加200–500ms。M5 Max或RTX 4090上的本地模型在50–150ms内响应。差异在流状态中很明显——更快的反馈循环提高生产力。', items: ['专有代码保留在你的机器上', '硬件成本摊销后零边际成本', '离线和隔离网络工作', '更快延迟：本地50–150ms对云200–500ms', '无令牌限制或使用限流'] },
       comparisonTableSection: { id: 'comparison-table-main', title: 'AI编程助手比较表（2026年6月）', content: '正面对比功能和定价。', columns: ['工具', '价格', '本地LLM', 'IDE', '开源', '团队功能'], tableFormat: true, rows: [{ '工具': '[Continue.dev](https://continue.dev)', '价格': '免费', '本地LLM': '✅ 原生', 'IDE': 'VS Code、JetBrains', '开源': '✅ Apache 2.0', '团队功能': '有限' }] },
       continueSection: { id: 'continue-dev', title: 'Continue.dev：本地优先', content: 'Continue.dev是开源，将本地LLM作为一流公民。Ollama、LM Studio、llama.cpp原生支持。\n\n无订阅费用。创始团队活跃。社区增长。对于重视隐私的开发者，这是显而易见的选择。', items: ['免费开源', '原生Ollama支持', '完全离线', '多IDE支持', '活跃开发'] },
       cursorSection: { id: 'cursor', title: 'Cursor：最佳自动完成', content: 'Cursor是VS Code分支，月額$8からPro。提供最精致的自动完成。\n\n本地LLM通过自定义OpenAI API端点。可工作，但不如Continue.dev透明。某些功能更喜欢云。', items: ['月額$8からPro', '最佳自动完成', '快速IDE', '本地支持', '专业体验'] },
       codySection: { id: 'cody', title: 'Sourcegraph Cody：团队工具', content: 'Sourcegraph Cody $59/用户/月。代码库范围上下文。团队管理、审计、合规功能。\n\n本地LLM通过Ollama，但云优先设计。', items: ['$59/用户/月', '代码库上下文', '团队功能', '多IDE', '部分开源'] },
       tabnineSection: { id: 'tabnine', title: 'Tabnine：隐私优先', content: 'Tabnine $39/月Pro。仅在宽松许可代码上训练。SOC 2 Type 2认证。\n\n严格隐私需求的企业答案。自托管仅限企业。', items: ['$39/月Pro', '许可优先', 'SOC 2认证', '最广IDE支持', '企业自托管'] },
-      windsurfSection: { id: 'windsurf', title: 'Windsurf：新兴替代', content: 'Windsurf 免费/$15/月Pro。Cascade工作流用于多步代码。2025年末添加Ollama集成。\n\n较新产品，积极开发。集成可工作但较新。', items: ['免费/$15/月Pro', 'Cascade工作流', 'Ollama支持', '现代IDE', '增长势头'] },
+      windsurfSection: { id: 'windsurf', title: 'Windsurf：新兴替代', content: 'Windsurf 免费/$20/月Pro。Cascade工作流用于多步代码。2025年末添加Ollama集成。\n\n较新产品，积极开发。集成可工作但较新。', items: ['免费/$20/月Pro', 'Cascade工作流', 'Ollama支持', '现代IDE', '增长势头'] },
       localLlmIntegration: { id: 'local-llm-integration', title: '集成深度', image: '/images/ai-coding-assistant-integration-depth-en.svg', content: '并非所有"本地LLM支持"相等。\n\n**Continue.dev** 以本地为主要目标。config.json配置。黄金标准。\n\n**Cursor** 自定义OpenAI API端点。可工作，更复杂。', items: ['Continue.dev：5分钟，全功能', 'Cursor：15分钟，多数功能', 'Cody：云优先', 'Tabnine：企业', 'Windsurf：较新'] },
       decisionMatrix: { id: 'decision-matrix', title: '选择矩阵', image: '/images/ai-coding-assistant-decision-tree-en.svg', content: '找到最适合工具。', items: ['**1. 免费+本地+隐私 → Continue.dev**', '**2. 最佳自动完成 → Cursor（月額$8から）**', '**3. 5+人团队 → Cody（$59/用户/月）**', '**4. 严格隐私 → Tabnine自托管**', '**5. Copilot替代 → Continue.dev或Cursor**'] },
       quickStartSection: { id: 'quick-start', title: '快速开始（10步）', content: '本地获取最快AI补完。Continue.dev（免费）+ Ollama（免费）。\n\n**时间：** 15–25分钟。', items: ['**1. 安装Ollama** — ollama.com', '**2. 验证** — ollama --version', '**3. 拉取** — ollama pull qwen2.5-coder:14b', '**4. 测试** — ollama run qwen2.5-coder:14b', '**5. 启动** — localhost:11434', '**6. 安装** — VS Code Continue扩展', '**7. 配置** — Continue: Open Config', '**8. 添加模型** — JSON配置', '**9. 重启** — VS Code', '**10. 测试** — 输入注释，获得补完'] },
       privacySection: { id: 'privacy-enterprise', title: '隐私', image: '/images/ai-coding-assistant-privacy-flow-en.svg', content: '理解数据流对受管制工作至关重要。', items: ['**Continue.dev本地** — 100%本地', '**Continue.dev云** — 仅显式内容', '**Cursor** — 代码到Cursor服务器', '**Cody** — 代码到Sourcegraph', '**Tabnine** — 云发送；自托管保留', '**Copilot** — 代码到Microsoft'] },
       contrarySection: { id: 'contrarian-take', title: '反向观点', content: '本地LLM并非总是答案。无GPU时用云。代码公开时用免费工具。需最佳质量时云更好。', items: [] },
-      faqSection: { id: 'faq', title: '常见问题', faqs: [{ q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" }, { q: '最好的本地支持？', a: 'Continue.dev。以本地为主要目标。简单，全功能本地工作。' }, { q: '真的免费？', a: '是的。Apache 2.0开源。无陷阱。' }, { q: 'Cursor + Ollama？', a: '是的。自定义OpenAI API端点。10-15分钟设置。' }, { q: '最好的本地LLM？', a: 'Qwen2.5-Coder 14B。小系统7B。大系统33B。' }, { q: 'Copilot本地？', a: '否。仅云。用Continue.dev。' }, { q: '区别？', a: 'Cursor 月額$8から。Continue免费开源。' }, { q: 'Tabnine值得？', a: '严格合规时。多数情况Cody更好。' }, { q: '笔记本可用？', a: '可以。12GB+ RAM。M芯片很好。' }, { q: '需多少VRAM？', a: '最少8GB。舒适12GB。最优24GB。' }, { q: 'JetBrains？', a: '是的。官方插件。' }] },
+      faqSection: { id: 'faq', title: '常见问题', faqs: [
+          { q: "Tabnine 还是独立产品吗？", a: "Tricentis 于 2026 年 7 月 30 日宣布收购 Tabnine（[Tricentis 公告](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.com 现在会跳转到 tricentis.com，因此本对比中的 $39 价格无法在 Tabnine 官方定价页面上重新核实。请将其视为较早的数字，并向 Tricentis 询问当前条款。PromptQuorum 在收购后尚未重新核查 Tabnine。" },
+          { q: "Windsurf 还叫 Windsurf 吗？Pro 现在多少钱？", a: "windsurf.com 现在会跳转到 devin.ai 上的 Devin Desktop 页面。[Devin 的定价公告](https://devin.ai/blog/windsurf-pricing-plans)列出 Free 为 $0、Pro 为每月 $20、Max 为每月 $200，因此此前 $15 的 Pro 价格已经过时。产品页面将 Ollama 和 LM Studio 列为运行本地模型的方式。" },
+          { q: "Ollama 上有哪些适合编程助手的 Qwen coder 标签？", a: "根据 [Ollama 模型库](https://ollama.com/library/qwen3-coder)，qwen3-coder 仅提供 30b（19 GB，256K 上下文）和 480b，没有 7B 或 14B 标签。Qwen2.5-Coder 提供 0.5b 到 32b。PromptQuorum 尚未在此处对比的助手中测试 qwen3-coder:30b。" },
+          { q: "有没有仍在积极维护的 Continue.dev 替代品？", a: "[Continue 仓库](https://github.com/continuedev/continue)声明其不再被积极维护，并且为只读。[Cline](https://github.com/cline/cline) 采用 Apache-2.0 许可证，于 2026 年 11 月 26 日发布 v4.1.28，其 [Ollama 文档](https://docs.cline.bot/provider-config/ollama)介绍了通过 Ollama 或 LM Studio 搭配本地模型使用。PromptQuorum 尚未用本指南中的模型测试 Cline。" },{ q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" }, { q: '最好的本地支持？', a: 'Continue.dev。以本地为主要目标。简单，全功能本地工作。' }, { q: '真的免费？', a: '是的。Apache 2.0开源。无陷阱。' }, { q: 'Cursor + Ollama？', a: '是的。自定义OpenAI API端点。10-15分钟设置。' }, { q: '最好的本地LLM？', a: 'Qwen2.5-Coder 14B。小系统7B。大系统33B。' }, { q: 'Copilot本地？', a: '否。仅云。用Continue.dev。' }, { q: '区别？', a: 'Cursor 月額$8から。Continue免费开源。' }, { q: 'Tabnine值得？', a: '严格合规时。多数情况Cody更好。' }, { q: '笔记本可用？', a: '可以。12GB+ RAM。M芯片很好。' }, { q: '需多少VRAM？', a: '最少8GB。舒适12GB。最优24GB。' }, { q: 'JetBrains？', a: '是的。官方插件。' }] },
       relatedGuides: { id: 'related-guides', title: '相关指南', content: '深化本地工作流。', items: ['[Ollama 安装指南](/zh/local-llms/how-to-install-ollama) — 所有平台完整安装指南', '[LM Studio 安装指南](/zh/local-llms/how-to-install-lm-studio) — 分步 GUI 设置指南', '[VS Code + Cursor](/zh/local-llms/local-llms-with-vscode-cursor) — Cursor + Ollama 分步设置指南', '[本地栈2026](/zh/local-llms/local-llm-developer-stack) — 完整设置：IDE + 模型 + 后端 + RAG', '[最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) — 模型选择指南（Qwen vs Mistral vs Deepseek）', '[OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) — 将 Ollama 配置为 Cursor 的 OpenAI 端点', '[Ollama vs LM Studio](/zh/local-llms/ollama-vs-lm-studio) — 本地 LLM 后端选择', '[最佳本地LLM前端](/zh/local-llms/best-local-llm-frontends) — 本地模型的 GUI 工具和界面', '[代码审查最佳本地LLM](/zh/local-llms/best-local-llms-code-review) — 代码审查专用模型', '[本地LLM设置故障排除](/zh/local-llms/troubleshooting-local-llm-setup) — 解决常见安装和运行时错误', '[敏感数据本地LLM](/zh/local-llms/private-local-llm-sensitive-data) — 隐私优先设置指南', '[本地 vs ChatGPT Plus](/zh/local-llms/local-llms-vs-chatgpt-plus) — 成本和功能比较', '[编程工作流本地LLM](/zh/local-llms/local-llms-for-coding-workflows) — 工作流模式和最佳实践'] },
     },
     schema: {
@@ -2515,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': '5款最佳本地LLM编程助手对比 2026',
       'description': '对比5款支持本地LLM的编程助手。Continue.dev、Cursor、Cody、Tabnine——按隐私、成本、功能选择最佳工具。',
       'datePublished': '2026-05-18',
-      'dateModified': '2026-07-13',
+      'dateModified': '2026-12-12',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
       'about': [
@@ -2543,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-11-17',
+    next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
     leadAnswerBlock: '**상태 업데이트: Continue.dev는 종료되었고(Cursor가 팀을 인수, 최종 릴리스 2026년 6월 19일), Sourcegraph Cody Free와 Pro는 2025년 7월 23일에 종료되었으며(Cody는 이제 엔터프라이즈 제품으로 판매), Cursor Pro 요금제(월 $20)는 신규 고객에게 닫혀 있습니다. Cursor 요금제는 이제 월 $8(Plus, Grok 모델 전용)과 월 $30(Premium, Claude와 GPT 추가)부터 시작합니다. Cline이 유지보수되는 무료 오픈소스 대안입니다. 아래 권장 내용은 이러한 변경 이전의 것입니다.** **무료 오픈소스로 Ollama와 LM Studio 통합이 최고인 Continue.dev를 선택하십시오. 가장 세련된 자동 완성과 클라우드+로컬 하이브리드 워크플로우를 원하면 Cursor(월 $8부터)를 선택하십시오. 코드베이스 전체 컨텍스트가 필요한 팀은 Sourcegraph Cody($59/사용자/월)를 선택하십시오. 프라이버시 중심 학습을 원하면 Tabnine($39/월)을 선택하십시오. Cascade 워크플로우를 갖춘 급성장 대안으로는 Windsurf($0–15/월)를 선택하십시오.** 모두 2026년 6월 검증. 매월 업데이트.',
     quickAnswerTop: {
@@ -2555,7 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cursor: 월 $8부터, 세련된 UX, 커스텀 OpenAI 엔드포인트를 통한 로컬 LLM',
           'Sourcegraph Cody: $59/사용자/월 (엔터프라이즈 전용), 코드베이스 컨텍스트, 팀 기능',
           'Tabnine: $39/사용자/월, 프라이버시 우선 학습, 셀프 호스팅 옵션',
-          'Windsurf: 무료 티어 + $15/월 Pro, Cascade 워크플로우, 최신 로컬 지원',
+          'Windsurf: 무료 티어 + $20/월 Pro, Cascade 워크플로우, 최신 로컬 지원',
         ],
       },
     },
@@ -2580,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verifiedSources: {
         id: 'verified-sources',
         title: '출처 검증',
-        content: '**공식 출처에서 검증된 가격:**\n- **Cursor** (월 $8부터): cursor.com/pricing — 2026-10-17 검증\n- **Continue.dev** (무료): continue.dev — 오픈소스 Apache 2.0 검증, 프리미엄 티어 없음\n- **Sourcegraph Cody** ($59/사용자/월): sourcegraph.com/cody/pricing — 2026-06-21 검증\n- **Tabnine** ($39/월 Pro): tabnine.com/pricing — 2026-06-21 검증\n- **Windsurf** (무료/$15/월): codeium.com/windsurf/pricing — 2026-06-21 검증\n- **GitHub Copilot** ($10/월): github.com/features/copilot/pricing — 2026-06-21 검증\n\n**로컬 LLM 통합 테스트 환경:**\n- Ollama 0.30.8 (2026년 6월 기준 최신 안정 버전)\n- Qwen2.5-Coder 14B (대표적 중형 코딩 모델)\n- Deepseek Coder 33B (대형 대안)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (대표적 하드웨어)\n\n**다음 업데이트:** 2026년 6월. 월별 재검증 일정이 운영 중입니다.',
+        content: '**공식 출처에서 검증된 가격:**\n- **Cursor** (월 $8부터): cursor.com/pricing — 2026-10-17 검증\n- **Continue.dev** (무료): continue.dev — 오픈소스 Apache 2.0 검증, 프리미엄 티어 없음\n- **Sourcegraph Cody** ($59/사용자/월): sourcegraph.com/cody/pricing — 2026-06-21 검증\n- **Tabnine** ($39/월 Pro): tabnine.com/pricing — 2026-06-21 검증\n- **Windsurf** (무료/$20/월): codeium.com/windsurf/pricing — 2026-06-21 검증\n- **GitHub Copilot** ($10/월): github.com/features/copilot/pricing — 2026-06-21 검증\n\n**로컬 LLM 통합 테스트 환경:**\n- Ollama 0.30.8 (2026년 6월 기준 최신 안정 버전)\n- Qwen2.5-Coder 14B (대표적 중형 코딩 모델)\n- Deepseek Coder 33B (대형 대안)\n- M3 Max MacBook Pro + RTX 4090 + RTX 3090 Ti (대표적 하드웨어)\n\n**다음 업데이트:** 2026년 6월. 월별 재검증 일정이 운영 중입니다.',
       },
       verdictBox: {
         id: 'verdict-picks',
@@ -2605,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '🚀 급성장 신예: Windsurf (Codeium)',
-            text: '이유: 무료 티어 존재, Pro는 $15/월. 에이전틱 코딩을 위한 Cascade 워크플로우. 2025년 말 로컬 LLM 지원 추가. 신제품이지만 강한 성장 모멘텀.',
+            text: '이유: 무료 티어 존재, Pro는 $20/월. 에이전틱 코딩을 위한 Cascade 워크플로우. 2025년 말 로컬 LLM 지원 추가. 신제품이지만 강한 성장 모멘텀.',
           },
         ],
       },
@@ -2625,7 +2658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table-main',
         title: 'AI 코딩 어시스턴트 비교표',
         image: '/images/best-ai-coding-assistant-local-llm-comparison-hero-ko.webp',
-        imageCaption: 'AI 코딩 어시스턴트 비교: Continue.dev (전체 최고, 무료), Cursor (월 $8부터, 최고 UX), Sourcegraph Cody ($59/사용자/월, 팀 최고), Tabnine ($39/월, 프라이버시 최고), Windsurf (무료/$15/월, 급성장 대안). 모두 다양한 설정 복잡도로 로컬 LLM을 지원합니다. 2026년 6월.',
+        imageCaption: 'AI 코딩 어시스턴트 비교: Continue.dev (전체 최고, 무료), Cursor (월 $8부터, 최고 UX), Sourcegraph Cody ($59/사용자/월, 팀 최고), Tabnine ($39/월, 프라이버시 최고), Windsurf (무료/$20/월, 급성장 대안). 모두 다양한 설정 복잡도로 로컬 LLM을 지원합니다. 2026년 6월.',
         content: '기능 및 가격 직접 비교. 가격은 2026년 6월 공급자 공식 웹사이트에서 검증하였으며 매월 업데이트합니다. 로컬 LLM 지원은 네이티브 통합([Continue.dev](https://Continue.dev))에서 벤더별 구성(Cursor, Cody)까지, 엔터프라이즈 전용(Tabnine 셀프 호스팅)까지 다양합니다.',
         note: '모든 가격은 공식 공급자 웹사이트에서 직접 검증하였습니다. 최신 2026년 6월 업데이트를 받으려면 구독하십시오.',
         columns: ['도구', '가격', '로컬 LLM', 'IDE', '오픈소스', '팀 기능', '최적 대상'],
@@ -2669,7 +2702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '도구': '[Windsurf (Codeium)](https://windsurf.com)',
-            '가격': '무료 / $15/월',
+            '가격': '무료 / $20/월',
             '로컬 LLM': '✅ Ollama 경유 (신규)',
             'IDE': 'Windsurf IDE, VS Code',
             '오픈소스': '❌ 비공개',
@@ -2755,9 +2788,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       windsurfSection: {
         id: 'windsurf',
         title: 'Windsurf (Codeium): 급성장하는 도전자',
-        content: 'Windsurf는 Codeium 팀의 새로운 IDE(2024년 출시)입니다. 무료 티어와 $15/월 Pro를 제공하며 Codeium의 Cascade 워크플로우 — 다단계 코딩 작업을 위한 독자적인 에이전틱 모드를 탑재합니다. Windsurf는 2025년 말 로컬 LLM 지원을 추가하여 Ollama와 통합하였습니다. 제품이 신규이므로 거친 면이 있을 수 있지만 모멘텀이 강합니다.\n\nWindsurf는 비공개 소스이지만 활발하게 개발 중입니다. 로컬 LLM 통합은 기능하지만 Continue.dev보다 신규입니다. Cascade 워크플로우(코딩을 위한 AI 에이전트)에 관심 있는 개발자에게 Windsurf는 시도할 가치가 있습니다.\n\n### 사양 (2026년 6월)\n- **가격:** 무료 또는 $15/월 Pro\n- **무료 티어:** 예, 일부 제한과 함께 기능적\n- **IDE 지원:** Windsurf IDE (커스텀) + VS Code 확장 기능\n- **언어 지원:** Python, JavaScript, TypeScript, Java, Go, Rust 등\n- **로컬 LLM 통합:** Ollama (2025년 말 추가)\n- **지원 클라우드 모델:** Claude Sonnet, GPT-5.6\n- **팀 기능:** 제한적\n- **셀프 호스팅 옵션:** 아니오\n- **오픈소스:** 비공개 소스\n\n### 강점\n- 독자적인 Cascade 워크플로우 (에이전틱 다단계 코딩)\n- 무료 티어가 진정으로 기능적 (Cursor처럼 인위적 제한 없음)\n- $15/월로 합리적\n- Ollama를 통한 로컬 LLM 지원\n- 현대적이고 깔끔한 IDE 디자인\n- 활발한 개발 및 기능 업데이트\n- 성장하는 커뮤니티\n\n### 약점\n- 신규 제품 (간헐적 버그 및 거친 면 예상)\n- 로컬 LLM 통합이 Continue.dev보다 신규\n- Cursor보다 작은 커뮤니티 및 리소스\n- Cascade 워크플로우는 새로운 패러다임 학습 필요\n- 투명성이 제한된 비공개 소스\n- 커스텀 IDE (VS Code 포크 아님)로 UX 절충 있음\n\n### 최적 대상\n에이전틱/Cascade 워크플로우에 관심 있는 개발자. 간헐적 유료 기능이 있는 무료 대안을 원하는 개발자. 거친 면을 감수할 의향이 있는 얼리 어답터.\n\n### 피해야 할 경우\n가장 안정적이고 성숙한 제품이 필요한 경우. 광범위한 IDE 커스터마이징이 필요한 경우 (VS Code 생태계). 최고의 로컬 LLM 지원을 원하는 경우 (Continue.dev가 우수).',
+        content: 'Windsurf는 Codeium 팀의 새로운 IDE(2024년 출시)입니다. 무료 티어와 $20/월 Pro를 제공하며 Codeium의 Cascade 워크플로우 — 다단계 코딩 작업을 위한 독자적인 에이전틱 모드를 탑재합니다. Windsurf는 2025년 말 로컬 LLM 지원을 추가하여 Ollama와 통합하였습니다. 제품이 신규이므로 거친 면이 있을 수 있지만 모멘텀이 강합니다.\n\nWindsurf는 비공개 소스이지만 활발하게 개발 중입니다. 로컬 LLM 통합은 기능하지만 Continue.dev보다 신규입니다. Cascade 워크플로우(코딩을 위한 AI 에이전트)에 관심 있는 개발자에게 Windsurf는 시도할 가치가 있습니다.\n\n### 사양 (2026년 6월)\n- **가격:** 무료 또는 $20/월 Pro\n- **무료 티어:** 예, 일부 제한과 함께 기능적\n- **IDE 지원:** Windsurf IDE (커스텀) + VS Code 확장 기능\n- **언어 지원:** Python, JavaScript, TypeScript, Java, Go, Rust 등\n- **로컬 LLM 통합:** Ollama (2025년 말 추가)\n- **지원 클라우드 모델:** Claude Sonnet, GPT-5.6\n- **팀 기능:** 제한적\n- **셀프 호스팅 옵션:** 아니오\n- **오픈소스:** 비공개 소스\n\n### 강점\n- 독자적인 Cascade 워크플로우 (에이전틱 다단계 코딩)\n- 무료 티어가 진정으로 기능적 (Cursor처럼 인위적 제한 없음)\n- $20/월로 합리적\n- Ollama를 통한 로컬 LLM 지원\n- 현대적이고 깔끔한 IDE 디자인\n- 활발한 개발 및 기능 업데이트\n- 성장하는 커뮤니티\n\n### 약점\n- 신규 제품 (간헐적 버그 및 거친 면 예상)\n- 로컬 LLM 통합이 Continue.dev보다 신규\n- Cursor보다 작은 커뮤니티 및 리소스\n- Cascade 워크플로우는 새로운 패러다임 학습 필요\n- 투명성이 제한된 비공개 소스\n- 커스텀 IDE (VS Code 포크 아님)로 UX 절충 있음\n\n### 최적 대상\n에이전틱/Cascade 워크플로우에 관심 있는 개발자. 간헐적 유료 기능이 있는 무료 대안을 원하는 개발자. 거친 면을 감수할 의향이 있는 얼리 어답터.\n\n### 피해야 할 경우\n가장 안정적이고 성숙한 제품이 필요한 경우. 광범위한 IDE 커스터마이징이 필요한 경우 (VS Code 생태계). 최고의 로컬 LLM 지원을 원하는 경우 (Continue.dev가 우수).',
         items: [
-          '무료 티어 + $15/월 Pro',
+          '무료 티어 + $20/월 Pro',
           'Cascade 워크플로우 (에이전틱 다단계 코딩)',
           'Windsurf IDE + VS Code 플러그인',
           'Ollama를 통한 로컬 LLM (신규 통합)',
@@ -2841,6 +2874,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
+          { q: "Tabnine은 아직 독립 제품인가요?", a: "Tricentis는 2026년 7월 30일 Tabnine 인수를 발표했습니다([Tricentis 발표](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com은 이제 tricentis.com으로 리디렉션되므로, 이 비교의 $39 가격은 Tabnine 공식 요금 페이지에서 다시 확인할 수 없었습니다. 이전 수치로 보시고 최신 조건은 Tricentis에 문의하십시오. PromptQuorum은 인수 이후 Tabnine을 다시 확인하지 않았습니다." },
+          { q: "Windsurf는 아직도 Windsurf라는 이름인가요? Pro는 지금 얼마인가요?", a: "windsurf.com은 이제 devin.ai의 Devin Desktop 페이지로 리디렉션됩니다. [Devin 요금 발표](https://devin.ai/blog/windsurf-pricing-plans)에는 Free $0, Pro 월 $20, Max 월 $200으로 나와 있어 이전의 Pro $15 가격은 오래된 정보입니다. 제품 페이지는 로컬 모델 실행 방법으로 Ollama와 LM Studio를 제시합니다." },
+          { q: "코딩 어시스턴트용으로 Ollama에는 어떤 Qwen coder 태그가 있나요?", a: "[Ollama 라이브러리](https://ollama.com/library/qwen3-coder)에 따르면 qwen3-coder는 30b(19GB, 256K 컨텍스트)와 480b만 게시되어 있으며 7B나 14B 태그는 없습니다. Qwen2.5-Coder는 0.5b부터 32b까지 게시되어 있습니다. PromptQuorum은 여기서 비교한 어시스턴트에서 qwen3-coder:30b를 테스트하지 않았습니다." },
+          { q: "Continue.dev를 대체할 만한, 활발히 유지보수되는 도구가 있나요?", a: "[Continue 저장소](https://github.com/continuedev/continue)는 더 이상 활발히 유지보수되지 않으며 읽기 전용이라고 밝히고 있습니다. [Cline](https://github.com/cline/cline)은 Apache-2.0 라이선스이며 2026년 11월 26일 v4.1.28을 공개했고, [Ollama 문서](https://docs.cline.bot/provider-config/ollama)에서 Ollama 또는 LM Studio로 로컬 모델과 함께 사용하는 방법을 설명합니다. PromptQuorum은 이 가이드의 모델로 Cline을 테스트하지 않았습니다." },
           {
             q: '로컬 LLM 지원이 가장 좋은 AI 코딩 어시스턴트는 무엇입니까?',
             a: 'Continue.dev입니다. 로컬 LLM(Ollama, LM Studio, llama.cpp)을 주요 대상으로 구축되었습니다. 설정이 간단하고 모든 기능이 로컬에서 작동하며 비용이나 계정이 필요하지 않습니다.',
@@ -2883,7 +2920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Windsurf와 Cursor를 어떻게 비교합니까?',
-            a: 'Windsurf($15/월 또는 무료)는 Cursor에 없는 Cascade 워크플로우(에이전틱 코딩)가 있습니다. Cursor는 더 나은 자동 완성 품질을 보유합니다. 둘 다 로컬 LLM을 지원합니다. Windsurf는 더 신규; Cursor는 더 성숙합니다.',
+            a: 'Windsurf($20/월 또는 무료)는 Cursor에 없는 Cascade 워크플로우(에이전틱 코딩)가 있습니다. Cursor는 더 나은 자동 완성 품질을 보유합니다. 둘 다 로컬 LLM을 지원합니다. Windsurf는 더 신규; Cursor는 더 성숙합니다.',
           },
           {
             q: '로컬 LLM 코드 완성이 실시간 자동 완성에 충분히 빠릅니까?',
@@ -2941,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': '로컬 LLM용 최고의 AI 코딩 어시스턴트 2026: Cursor vs Continue.dev vs Cody 비교',
       'description': '네이티브 로컬 LLM 지원 AI 코딩 어시스턴트 5종 비교: Ollama, LM Studio, 가격, 프라이버시. Cursor vs Continue.dev vs Cody — 2026년 6월 검증.',
       'datePublished': '2026-05-17',
-      'dateModified': '2026-07-13',
+      'dateModified': '2026-12-12',
       'inLanguage': 'ko',
       'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
       'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },

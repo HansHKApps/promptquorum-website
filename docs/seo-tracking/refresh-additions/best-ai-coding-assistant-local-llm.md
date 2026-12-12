@@ -17,3 +17,277 @@
 - 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。
 - 여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?
 - 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support
+- Windsurf: Kostenlos + 20 €/Monat Pro, Cascade-Workflow, neuere lokale Unterstützung
+- Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent
+- Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート
+- Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持
+- **Pricing verified from official sources:**\n- **Cursor** (from $8/month): cursor.com/pricing — verified 2026-10-17\n- **Continue.dev** (Free): continue.dev — verified open-source Apache 2.0, no premium tier\n- **Sourcegraph Cody** ($59/user/month): sourcegraph.com/cody/pricing — verified 2026-06-21
+- Why: $59/user/month (enterprise-only). Codebase-wide context for refactoring tasks. Team admin and compliance features. Local LLM support via Ollama. Enterprise-grade solution.
+- Why: $39/user/month or self-hosted option (enterprise). Trained only on permissively-licensed code. SOC 2 Type 2 certified. Strong enterprise privacy story. Best if compliance is non-negotiable.
+- Why: Free tier exists, $20/month for pro. Cascade workflow for agentic coding. Local LLM support added late 2025. Newer product but showing strong momentum.
+- AI coding assistants comparison: Continue.dev (best overall, free), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, best teams), Tabnine ($39/mo, best privacy), Windsurf (free/$20/mo, rising alternative). All support local LLMs with varying setup complexity. June 2026.
+- $59/user/month (enterprise-only)
+- Windsurf is the Codeium team\'s new IDE (launched 2024). It offers a free tier and $20/month Pro with Codeium\'s Cascade workflow—a unique agentic mode for multi-step coding tasks. Windsurf added local LLM support in late 2025, integrating with Ollama. The product is newer, so expect rough edges, bu
+- Free tier + $20/month Pro
+- Is Tabnine still an independent product?
+- Tricentis announced on 30 July 2026 that it acquired Tabnine ([Tricentis announcement](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com now redirects to tricentis.com, so the $39 price in this comparison could not be re-checked on an official Tabnine pricing page. Treat it as
+- Is Windsurf still called Windsurf, and what does Pro cost now?
+- windsurf.com now redirects to the Devin Desktop page on devin.ai. The [Devin pricing announcement](https://devin.ai/blog/windsurf-pricing-plans) lists Free at $0, Pro at $20 per month and Max at $200 per month, so the earlier $15 Pro figure is out of date. The product page lists Ollama and LM Studio
+- Which Qwen coder model tags exist on Ollama for a coding assistant?
+- According to the [Ollama library page](https://ollama.com/library/qwen3-coder), qwen3-coder is published as 30b (19 GB, 256K context) and 480b only, with no 7B or 14B tag. Qwen2.5-Coder is published from 0.5b to 32b. PromptQuorum has not tested qwen3-coder:30b in the assistants compared here.
+- Is there an actively maintained alternative to Continue.dev?
+- The [Continue repository](https://github.com/continuedev/continue) states that it is no longer actively maintained and is read-only. [Cline](https://github.com/cline/cline) is Apache-2.0 licensed, published v4.1.28 on 26 November 2026, and its [Ollama documentation](https://docs.cline.bot/provider-c
+- Windsurf ($20/month or free) has the Cascade workflow (agentic coding) which Cursor lacks. Cursor has better autocomplete quality. Both support local LLMs. Windsurf is newer; Cursor is more mature.
+- Qwen3-Coder 30B (about 19 GB on Ollama, 256K context) is the current Qwen3-Coder tag for a single workstation GPU; Qwen2.5-Coder 14B is the lighter option. Deepseek Coder 33B is strongest (24GB VRAM required). Mistral Small is competitive. All are available on Ollama.
+- Windsurf: Nivel gratuito + $20/mes Pro, flujo de trabajo Cascade, soporte local más reciente
+- **Precios verificados en fuentes oficiales:**\n- **Cursor** (desde $8/mes): cursor.com/pricing — verificado 2026-10-17\n- **Continue.dev** (Gratis): continue.dev — verificado open-source Apache 2.0, sin nivel premium\n- **Sourcegraph Cody** ($59/usuario/mes): sourcegraph.com/cody/pricing — verificad
+- Por qué: $59/usuario/mes (solo empresas). Contexto de todo el repositorio para tareas de refactorización. Funciones de administración de equipo y cumplimiento normativo. Soporte LLM local vía Ollama. Solución de nivel enterprise.
+- Por qué: $39/usuario/mes u opción self-hosted (empresas). Entrenado solo con código bajo licencias permisivas. Certificado SOC 2 Type 2. Excelente historial de privacidad empresarial. La mejor opción cuando el cumplimiento no es negociable.
+- Por qué: Nivel gratuito disponible, $20/mes para pro. Flujo de trabajo Cascade para codificación agéntica. Soporte LLM local añadido a finales de 2025. Producto más nuevo pero con un impulso fuerte.
+- Comparación de asistentes de código IA: Continue.dev (mejor en general, gratis), Cursor (desde $8/mes, mejor UX), Sourcegraph Cody ($59/usuario/mes, mejor para equipos), Tabnine ($39/mes, mejor privacidad), Windsurf (gratis/$20/mes, alternativa en ascenso). Todos soportan LLMs locales con complejida
+- $59/usuario/mes (solo empresas)
+- Windsurf es el nuevo IDE del equipo de Codeium (lanzado en 2024). Ofrece un nivel gratuito y $20/mes Pro con el flujo de trabajo Cascade de Codeium—un modo agéntico único para tareas de codificación en múltiples pasos. Windsurf añadió soporte de LLM local a finales de 2025, integrándose con Ollama. 
+- Nivel gratuito + $20/mes Pro
+- ¿Sigue Tabnine siendo un producto independiente?
+- Tricentis anunció el 30 de julio de 2026 la adquisición de Tabnine ([anuncio de Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com ahora redirige a tricentis.com, por lo que el precio de 39 $ de esta comparativa no se pudo volver a comprobar en una página de precios 
+- ¿Windsurf sigue llamándose Windsurf y cuánto cuesta Pro ahora?
+- windsurf.com ahora redirige a la página de Devin Desktop en devin.ai. El [anuncio de precios de Devin](https://devin.ai/blog/windsurf-pricing-plans) indica Free a 0 $, Pro a 20 $ al mes y Max a 200 $ al mes, así que la cifra anterior de 15 $ para Pro está desactualizada. La página del producto menci
+- ¿Qué etiquetas de Qwen coder existen en Ollama para un asistente de código?
+- Según la [biblioteca de Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder solo se publica como 30b (19 GB, contexto de 256K) y 480b, sin etiqueta de 7B ni de 14B. Qwen2.5-Coder se publica de 0.5b a 32b. PromptQuorum no ha probado qwen3-coder:30b en los asistentes comparados aquí.
+- ¿Hay una alternativa a Continue.dev que siga manteniéndose activamente?
+- El [repositorio de Continue](https://github.com/continuedev/continue) indica que ya no se mantiene activamente y es de solo lectura. [Cline](https://github.com/cline/cline) tiene licencia Apache-2.0, publicó la v4.1.28 el 26 de noviembre de 2026 y su [documentación de Ollama](https://docs.cline.bot/
+- Windsurf ($20/mes o gratis) tiene el flujo de trabajo Cascade (codificación agéntica) del que carece Cursor. Cursor tiene mejor calidad de autocompletado. Ambos soportan LLMs locales. Windsurf es más nuevo; Cursor es más maduro.
+- Qwen3-Coder 30B (unos 19 GB en Ollama, contexto de 256K) es la etiqueta actual de Qwen3-Coder para una GPU de estación de trabajo; Qwen2.5-Coder 14B es la opción más ligera. Deepseek Coder 33B es el más potente (requiere 24 GB de VRAM). Mistral Small es competitivo. Todos están disponibles en Ollama
+- هل لا يزال Tabnine منتجًا مستقلًا؟
+- أعلنت Tricentis في 30 يوليو 2026 استحواذها على Tabnine ([إعلان Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). يعيد tabnine.com التوجيه الآن إلى tricentis.com، لذلك تعذّرت إعادة التحقق من سعر 39 دولارًا في هذه المقارنة من صفحة أسعار رسمية لـ Tabnine. اعتبره رقمًا سابقًا واسأل
+- هل ما زال Windsurf يحمل هذا الاسم، وكم تكلفة Pro الآن؟
+- يعيد windsurf.com التوجيه الآن إلى صفحة Devin Desktop على devin.ai. يذكر [إعلان أسعار Devin](https://devin.ai/blog/windsurf-pricing-plans) خطة Free بـ 0 دولار وPro بـ 20 دولارًا شهريًا وMax بـ 200 دولار شهريًا، لذا فإن رقم 15 دولارًا السابق لخطة Pro قديم. وتذكر صفحة المنتج Ollama وLM Studio لتشغيل ا
+- ما وسوم Qwen coder المتاحة على Ollama لمساعد برمجة؟
+- وفق [مكتبة Ollama](https://ollama.com/library/qwen3-coder)، يُنشر qwen3-coder بوسمَي 30b (19 GB وسياق 256K) و480b فقط، بلا وسم 7B أو 14B. أما Qwen2.5-Coder فمنشور من 0.5b إلى 32b. لم تختبر PromptQuorum النموذج qwen3-coder:30b في المساعدات المقارنة هنا.
+- هل يوجد بديل لـ Continue.dev يُصان بنشاط؟
+- يذكر [مستودع Continue](https://github.com/continuedev/continue) أنه لم يعد يُصان بنشاط وأنه للقراءة فقط. أما [Cline](https://github.com/cline/cline) فبترخيص Apache-2.0، ونشر الإصدار v4.1.28 في 26 نوفمبر 2026، ويصف [توثيق Ollama](https://docs.cline.bot/provider-config/ollama) تشغيله مع نماذج محلية عب
+- Qwen3-Coder 30B (نحو 19 GB على Ollama وسياق 256K) هو الوسم الحالي من Qwen3-Coder لبطاقة رسومات محطة عمل؛ وQwen2.5-Coder 14B هو الخيار الأخف. وDeepseek Coder 33B هو الأقوى (يتطلب 24 GB من VRAM). وMistral Small تنافسي. جميعها متاحة في Ollama.
+- Windsurf: Nível gratuito + US$ 20/mês Pro, fluxo de trabalho Cascade, suporte local mais recente
+- Por que: US$ 59/usuário/mês (somente empresas). Contexto de todo o repositório para tarefas de refatoração. Recursos de administração de equipe e conformidade normativa. Suporte LLM local via Ollama.
+- Por que: US$ 39/usuário/mês ou opção self-hosted (empresas). Treinado apenas com código sob licenças permissivas. Certificado SOC 2 Type 2. Melhor opção quando conformidade com LGPD não é negociável.
+- Por que: Nível gratuito disponível, US$ 20/mês para pro. Fluxo de trabalho Cascade para codificação agêntica. Suporte LLM local adicionado no final de 2025.
+- **Preços verificados nas fontes oficiais:** Cursor (US$ 20/mês Pro) — cursor.com/pricing; Continue.dev (gratuito) — continue.dev, open source Apache 2.0 confirmado, sem tier premium; Sourcegraph Cody (US$ 59/usuário/mês) — sourcegraph.com/cody/pricing; Tabnine (US$ 39/mês Pro) — tabnine.com/pricing;
+- US$ 59/usuário/mês (somente empresas)
+- Windsurf é o novo IDE da equipe Codeium (lançado em 2024). Oferece um tier gratuito e US$ 20/mês Pro com o fluxo de trabalho Cascade da Codeium -- um modo agêntico único para tarefas de codificação em múltiplas etapas. O Windsurf adicionou suporte a LLM local no final de 2025, integrando-se ao Ollam
+- Tier gratuito + US$ 20/mês Pro
+- O Tabnine ainda é um produto independente?
+- A Tricentis anunciou em 30 de julho de 2026 a aquisição da Tabnine ([anúncio da Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). O tabnine.com agora redireciona para tricentis.com, então o preço de US$ 39 desta comparação não pôde ser reverificado em uma página de preços ofici
+- O Windsurf ainda se chama Windsurf e quanto custa o Pro hoje?
+- O windsurf.com agora redireciona para a página do Devin Desktop em devin.ai. O [anúncio de preços da Devin](https://devin.ai/blog/windsurf-pricing-plans) lista Free por US$ 0, Pro por US$ 20 por mês e Max por US$ 200 por mês; portanto, o valor anterior de US$ 15 para o Pro está desatualizado. A pági
+- Quais tags de Qwen coder existem no Ollama para um assistente de código?
+- Segundo a [biblioteca do Ollama](https://ollama.com/library/qwen3-coder), o qwen3-coder é publicado apenas como 30b (19 GB, contexto de 256K) e 480b, sem tag de 7B ou 14B. O Qwen2.5-Coder é publicado de 0.5b a 32b. A PromptQuorum não testou o qwen3-coder:30b nos assistentes comparados aqui.
+- Existe uma alternativa ao Continue.dev com manutenção ativa?
+- O [repositório do Continue](https://github.com/continuedev/continue) informa que não é mais mantido ativamente e é somente leitura. O [Cline](https://github.com/cline/cline) usa a licença Apache-2.0, publicou a v4.1.28 em 26 de novembro de 2026, e sua [documentação do Ollama](https://docs.cline.bot/
+- **Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), und der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen. Cursor-Pläne be
+- Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support
+- Windsurf: Kostenlos + $20/Monat Pro (ca. 14–20 €), Cascade-Workflow, neuere lokale Unterstützung
+- Windsurf: Gratuit + $20/mois Pro (ca. 14–20 €), workflow Cascade, support local plus récent
+- Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート
+- Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持
+- **Preise von offiziellen Quellen verifiziert:**\n- **Cursor** (ab 8 $/Monat): cursor.com/pricing — verifiziert 2026-10-17\n- **Continue.dev** (Kostenlos): continue.dev — verifiziert open-source Apache 2.0, kein Premium-Tier\n- **Sourcegraph Cody** (59 €/Benutzer/Monat): sourcegraph.com/cody/pricing 
+- Warum: Kostenlos Tier vorhanden, 20 €/Monat für pro. Cascade-Workflow für agentic coding. Lokale LLM-Unterstützung Ende 2025 hinzugefügt. Neueres Produkt aber zeigt starken Schwung.
+- Windsurf ist die neue IDE des Codeium-Teams (gestartet 2024). Es bietet ein kostenloses Tier und €20/Monat Pro mit Codeiums Cascade Workflow—ein einzigartiger Agentic Mode für Multi-Step-Coding-Aufgaben. Windsurf hat lokale LLM-Unterstützung Ende 2025 hinzugefügt und integriert sich mit Ollama. Das 
+- Kostenlos Tier + €20/Monat Pro
+- Ist Tabnine noch ein eigenständiges Produkt?
+- Tricentis hat am 30. Juli 2026 die Übernahme von Tabnine bekannt gegeben ([Tricentis-Mitteilung](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com leitet inzwischen auf tricentis.com weiter, daher ließ sich der Preis von 39 $ in diesem Vergleich nicht auf einer offiziellen Tab
+- Heißt Windsurf noch Windsurf, und was kostet Pro heute?
+- windsurf.com leitet inzwischen auf die Devin-Desktop-Seite auf devin.ai weiter. Die [Preisankündigung von Devin](https://devin.ai/blog/windsurf-pricing-plans) nennt Free für 0 $, Pro für 20 $ pro Monat und Max für 200 $ pro Monat; der frühere Pro-Wert von 15 $ ist also veraltet. Die Produktseite nen
+- Welche Qwen-Coder-Tags gibt es bei Ollama für einen Coding-Assistenten?
+- Laut der [Ollama-Bibliothek](https://ollama.com/library/qwen3-coder) wird qwen3-coder nur als 30b (19 GB, 256K Kontext) und 480b angeboten, es gibt keinen 7B- oder 14B-Tag. Qwen2.5-Coder gibt es von 0.5b bis 32b. PromptQuorum hat qwen3-coder:30b in den hier verglichenen Assistenten nicht getestet.
+- Gibt es eine aktiv gepflegte Alternative zu Continue.dev?
+- Das [Continue-Repository](https://github.com/continuedev/continue) gibt an, nicht mehr aktiv gepflegt zu werden und schreibgeschützt zu sein. [Cline](https://github.com/cline/cline) steht unter der Apache-2.0-Lizenz, veröffentlichte am 26. November 2026 die Version v4.1.28, und die [Ollama-Dokumenta
+- Windsurf (€20/Monat oder kostenlos) hat Cascade Workflow (Agentic Coding) das Cursor fehlt. Cursor hat bessere Autocomplete-Qualität. Beide unterstützen lokale LLMs. Windsurf ist neuerer; Cursor ist reifer.
+- **Mise à jour : Continue.dev est arrêté (Cursor a racheté son équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), et le forfait Cursor Pro (20 $/mois) est fermé aux nouveaux clients. Les forfait
+- Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent
+- **Tarifs vérifiés auprès de sources officielles:**\n- **Cursor** (dès 8 $/mois): cursor.com/pricing — vérifié 2026-10-17\n- **Continue.dev** (Gratuit): continue.dev — vérifié open-source Apache 2.0, pas de tier premium\n- **Sourcegraph Cody** (59 €/utilisateur/mois): sourcegraph.com/cody/pricing — v
+- Pourquoi: Tier gratuit existe, 20 €/mois pour pro. Workflow Cascade pour codage agentique. Support LLM local ajouté fin 2025. Produit plus récent mais montrant un élan fort.
+- Windsurf est l\'IDE nouvelle du team Codeium (lancé 2024). Il offre un tier gratuit et 20 €/mois Pro avec le workflow Cascade du Codeium—un mode agentique unique pour les tâches de codage multi-étapes. Windsurf a ajouté le support LLM local fin 2025, s\'intégrant avec Ollama. Le produit est plus nou
+- Tier gratuit + 20 €/mois Pro
+- Tabnine est-il toujours un produit indépendant ?
+- Tricentis a annoncé le 30 juillet 2026 le rachat de Tabnine ([annonce de Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com redirige désormais vers tricentis.com ; le prix de 39 $ de ce comparatif n'a donc pas pu être revérifié sur une page tarifaire officielle de Ta
+- Windsurf s'appelle-t-il toujours Windsurf, et combien coûte Pro aujourd'hui ?
+- windsurf.com redirige désormais vers la page Devin Desktop sur devin.ai. [L'annonce tarifaire de Devin](https://devin.ai/blog/windsurf-pricing-plans) indique Free à 0 $, Pro à 20 $ par mois et Max à 200 $ par mois ; l'ancien tarif Pro de 15 $ est donc périmé. La page produit cite Ollama et LM Studio
+- Quels tags Qwen coder existent sur Ollama pour un assistant de code ?
+- Selon la [bibliothèque Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder n'est publié qu'en 30b (19 Go, contexte 256K) et 480b, sans tag 7B ni 14B. Qwen2.5-Coder est publié de 0.5b à 32b. PromptQuorum n'a pas testé qwen3-coder:30b dans les assistants comparés ici.
+- Existe-t-il une alternative activement maintenue à Continue.dev ?
+- Le [dépôt Continue](https://github.com/continuedev/continue) indique qu'il n'est plus activement maintenu et qu'il est en lecture seule. [Cline](https://github.com/cline/cline) est sous licence Apache-2.0, a publié la v4.1.28 le 26 novembre 2026, et sa [documentation Ollama](https://docs.cline.bot/p
+- **ステータス更新：Continue.devは提供終了（Cursorがチームを買収、最終リリースは2026年6月19日）、Sourcegraph Cody FreeとProは2025年7月23日に終了（Codyは現在エンタープライズ向け製品として販売）、Cursor Proプラン（月額$20）は新規顧客には閉じられています。Cursorのプランは現在、月額$8（Plus、Grokモデルのみ）と月額$30（Premium、ClaudeとGPTを追加）から始まります。Clineがメンテナンスされている無料のオープンソース代替です。以下の推奨内容はこれらの変更より前のものです。** **無料、オープ
+- Windsurf: 無料 + ¥3,000/月Pro、Cascadeワークフロー、より新しいローカルサポート
+- 理由：無料ティア+¥3,000/月Pro。Cascadeワークフロー。ローカルLLM対応2025年後半追加。強い勢い。
+- WindsurfはCodeiumチームの新IDE（2024年開始）。無料ティア＋¥3,000/月Proを提供し、CodeiumのCascadeワークフロー—マルチステップコーディング作業向けユニークなエージェントモード。Windsurfは2025年後半にローカルLLM対応追加し、Ollama統合。製品は新しいので粗い部分を予期。勢いは強い。\n\nWindsurfはクローズドソースながらアクティブに開発。ローカルLLM統合は機能的だがContinue.devより新しい。Cascadeワークフロー（AIコーディング代理人）に興味の開発者向けにWindsurfは試す価値あり。
+- Tricentisは2026年7月30日にTabnineの買収を発表しました（[Tricentisの発表](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.comは現在tricentis.comへリダイレクトされるため、この比較の$39という価格はTabnineの公式料金ページで再確認できませんでした。以前の数値として扱い、最新の条件はTricentisにご確認ください。PromptQuorumは買収後のTabnineを再確認していません。
+- Windsurfは今もWindsurfという名称ですか？Proの料金はいくらですか？
+- windsurf.comは現在、devin.aiのDevin Desktopのページへリダイレクトされます。[Devinの料金発表](https://devin.ai/blog/windsurf-pricing-plans)では、Freeは$0、Proは月額$20、Maxは月額$200とされており、以前の$15というPro料金は古くなっています。製品ページには、ローカルモデルを実行する手段としてOllamaとLM Studioが挙げられています。
+- コーディングアシスタント向けにOllamaにはどのQwen coderタグがありますか？
+- [Ollamaライブラリ](https://ollama.com/library/qwen3-coder)によると、qwen3-coderは30b（19GB、256Kコンテキスト）と480bのみで、7Bや14Bのタグはありません。Qwen2.5-Coderは0.5bから32bまで公開されています。PromptQuorumは、ここで比較したアシスタントでqwen3-coder:30bをテストしていません。
+- Continue.devに代わる、積極的にメンテナンスされている選択肢はありますか？
+- [Continueのリポジトリ](https://github.com/continuedev/continue)には、積極的にはメンテナンスされておらず読み取り専用だと記載されています。[Cline](https://github.com/cline/cline)はApache-2.0ライセンスで、2026年11月26日にv4.1.28を公開しており、[Ollamaのドキュメント](https://docs.cline.bot/provider-config/ollama)ではOllamaまたはLM Studio経由でローカルモデルと使う方法が説明されています。PromptQuorumは、こ
+- **状态更新：Continue.dev 已停止（Cursor 收购了其团队；最终版本发布于 2026 年 6 月 19 日），Sourcegraph Cody Free 和 Pro 已于 2025 年 7 月 23 日终止（Cody 现仅作为企业产品销售），Cursor Pro 套餐（每月 $20）不再向新用户开放。Cursor 套餐现从每月 $8（Plus，仅限 Grok 模型）和每月 $30（Premium，加入 Claude 和 GPT）起。Cline 是仍在维护的免费开源替代。以下建议早于这些变化。** **选择Continue.dev获得完全免费、开源、最佳的Ollama和LM St
+- Windsurf：免费 + $20/月Pro、Cascade工作流、较新的本地支持
+- **官方来源验证的定价：** Cursor（月額$8からPro）、Continue.dev（免费）、Sourcegraph Cody（$59/用户/月）、Tabnine（$39/月Pro）、Windsurf（免费/$20/月）、GitHub Copilot（$10/月）。所有于2026年6月验证。
+- Windsurf 免费/$20/月Pro。Cascade工作流用于多步代码。2025年末添加Ollama集成。\n\n较新产品，积极开发。集成可工作但较新。
+- Tricentis 于 2026 年 7 月 30 日宣布收购 Tabnine（[Tricentis 公告](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.com 现在会跳转到 tricentis.com，因此本对比中的 $39 价格无法在 Tabnine 官方定价页面上重新核实。请将其视为较早的数字，并向 Tricentis 询问当前条款。PromptQuorum 在收购后尚未重新核查 Tabnine。
+- Windsurf 还叫 Windsurf 吗？Pro 现在多少钱？
+- windsurf.com 现在会跳转到 devin.ai 上的 Devin Desktop 页面。[Devin 的定价公告](https://devin.ai/blog/windsurf-pricing-plans)列出 Free 为 $0、Pro 为每月 $20、Max 为每月 $200，因此此前 $15 的 Pro 价格已经过时。产品页面将 Ollama 和 LM Studio 列为运行本地模型的方式。
+- Ollama 上有哪些适合编程助手的 Qwen coder 标签？
+- 根据 [Ollama 模型库](https://ollama.com/library/qwen3-coder)，qwen3-coder 仅提供 30b（19 GB，256K 上下文）和 480b，没有 7B 或 14B 标签。Qwen2.5-Coder 提供 0.5b 到 32b。PromptQuorum 尚未在此处对比的助手中测试 qwen3-coder:30b。
+- 有没有仍在积极维护的 Continue.dev 替代品？
+- [Continue 仓库](https://github.com/continuedev/continue)声明其不再被积极维护，并且为只读。[Cline](https://github.com/cline/cline) 采用 Apache-2.0 许可证，于 2026 年 11 月 26 日发布 v4.1.28，其 [Ollama 文档](https://docs.cline.bot/provider-config/ollama)介绍了通过 Ollama 或 LM Studio 搭配本地模型使用。PromptQuorum 尚未用本指南中的模型测试 Cline。
+- Windsurf: 무료 티어 + $20/월 Pro, Cascade 워크플로우, 최신 로컬 지원
+- **공식 출처에서 검증된 가격:**\n- **Cursor** (월 $8부터): cursor.com/pricing — 2026-10-17 검증\n- **Continue.dev** (무료): continue.dev — 오픈소스 Apache 2.0 검증, 프리미엄 티어 없음\n- **Sourcegraph Cody** ($59/사용자/월): sourcegraph.com/cody/pricing — 2026-06-21 검증\n- **Tabnine** ($39/월 Pro): tabnine.com/pricing — 2026-06-21 검증\n- 
+- 이유: 무료 티어 존재, Pro는 $20/월. 에이전틱 코딩을 위한 Cascade 워크플로우. 2025년 말 로컬 LLM 지원 추가. 신제품이지만 강한 성장 모멘텀.
+- AI 코딩 어시스턴트 비교: Continue.dev (전체 최고, 무료), Cursor (월 $8부터, 최고 UX), Sourcegraph Cody ($59/사용자/월, 팀 최고), Tabnine ($39/월, 프라이버시 최고), Windsurf (무료/$20/월, 급성장 대안). 모두 다양한 설정 복잡도로 로컬 LLM을 지원합니다. 2026년 6월.
+- Windsurf는 Codeium 팀의 새로운 IDE(2024년 출시)입니다. 무료 티어와 $20/월 Pro를 제공하며 Codeium의 Cascade 워크플로우 — 다단계 코딩 작업을 위한 독자적인 에이전틱 모드를 탑재합니다. Windsurf는 2025년 말 로컬 LLM 지원을 추가하여 Ollama와 통합하였습니다. 제품이 신규이므로 거친 면이 있을 수 있지만 모멘텀이 강합니다.\n\nWindsurf는 비공개 소스이지만 활발하게 개발 중입니다. 로컬 LLM 통합은 기능하지만 Continue.dev보다 신규입니다. Cascade 워크플
+- Tricentis는 2026년 7월 30일 Tabnine 인수를 발표했습니다([Tricentis 발표](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com은 이제 tricentis.com으로 리디렉션되므로, 이 비교의 $39 가격은 Tabnine 공식 요금 페이지에서 다시 확인할 수 없었습니다. 이전 수치로 보시고 최신 조건은 Tricentis에 문의하십시오. PromptQuorum은 인수 이후 Tabnine을 다시 확인하지 않았습니다.
+- Windsurf는 아직도 Windsurf라는 이름인가요? Pro는 지금 얼마인가요?
+- windsurf.com은 이제 devin.ai의 Devin Desktop 페이지로 리디렉션됩니다. [Devin 요금 발표](https://devin.ai/blog/windsurf-pricing-plans)에는 Free $0, Pro 월 $20, Max 월 $200으로 나와 있어 이전의 Pro $15 가격은 오래된 정보입니다. 제품 페이지는 로컬 모델 실행 방법으로 Ollama와 LM Studio를 제시합니다.
+- 코딩 어시스턴트용으로 Ollama에는 어떤 Qwen coder 태그가 있나요?
+- [Ollama 라이브러리](https://ollama.com/library/qwen3-coder)에 따르면 qwen3-coder는 30b(19GB, 256K 컨텍스트)와 480b만 게시되어 있으며 7B나 14B 태그는 없습니다. Qwen2.5-Coder는 0.5b부터 32b까지 게시되어 있습니다. PromptQuorum은 여기서 비교한 어시스턴트에서 qwen3-coder:30b를 테스트하지 않았습니다.
+- Continue.dev를 대체할 만한, 활발히 유지보수되는 도구가 있나요?
+- [Continue 저장소](https://github.com/continuedev/continue)는 더 이상 활발히 유지보수되지 않으며 읽기 전용이라고 밝히고 있습니다. [Cline](https://github.com/cline/cline)은 Apache-2.0 라이선스이며 2026년 11월 26일 v4.1.28을 공개했고, [Ollama 문서](https://docs.cline.bot/provider-config/ollama)에서 Ollama 또는 LM Studio로 로컬 모델과 함께 사용하는 방법을 설명합니다. PromptQu
+- Windsurf($20/월 또는 무료)는 Cursor에 없는 Cascade 워크플로우(에이전틱 코딩)가 있습니다. Cursor는 더 나은 자동 완성 품질을 보유합니다. 둘 다 로컬 LLM을 지원합니다. Windsurf는 더 신규; Cursor는 더 성숙합니다.
+
+## 2026-12-12 (vs HEAD)
+- Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support
+- Windsurf: Kostenlos + 20 €/Monat Pro, Cascade-Workflow, neuere lokale Unterstützung
+- Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent
+- Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート
+- Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持
+- **Pricing verified from official sources:**\n- **Cursor** (from $8/month): cursor.com/pricing — verified 2026-10-17\n- **Continue.dev** (Free): continue.dev — verified open-source Apache 2.0, no premium tier\n- **Sourcegraph Cody** ($59/user/month): sourcegraph.com/cody/pricing — verified 2026-06-21
+- Why: $59/user/month (enterprise-only). Codebase-wide context for refactoring tasks. Team admin and compliance features. Local LLM support via Ollama. Enterprise-grade solution.
+- Why: $39/user/month or self-hosted option (enterprise). Trained only on permissively-licensed code. SOC 2 Type 2 certified. Strong enterprise privacy story. Best if compliance is non-negotiable.
+- Why: Free tier exists, $20/month for pro. Cascade workflow for agentic coding. Local LLM support added late 2025. Newer product but showing strong momentum.
+- AI coding assistants comparison: Continue.dev (best overall, free), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, best teams), Tabnine ($39/mo, best privacy), Windsurf (free/$20/mo, rising alternative). All support local LLMs with varying setup complexity. June 2026.
+- $59/user/month (enterprise-only)
+- Windsurf is the Codeium team\'s new IDE (launched 2024). It offers a free tier and $20/month Pro with Codeium\'s Cascade workflow—a unique agentic mode for multi-step coding tasks. Windsurf added local LLM support in late 2025, integrating with Ollama. The product is newer, so expect rough edges, bu
+- Free tier + $20/month Pro
+- Is Tabnine still an independent product?
+- Tricentis announced on 30 July 2026 that it acquired Tabnine ([Tricentis announcement](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com now redirects to tricentis.com, so the $39 price in this comparison could not be re-checked on an official Tabnine pricing page. Treat it as
+- Is Windsurf still called Windsurf, and what does Pro cost now?
+- windsurf.com now redirects to the Devin Desktop page on devin.ai. The [Devin pricing announcement](https://devin.ai/blog/windsurf-pricing-plans) lists Free at $0, Pro at $20 per month and Max at $200 per month, so the earlier $15 Pro figure is out of date. The product page lists Ollama and LM Studio
+- Which Qwen coder model tags exist on Ollama for a coding assistant?
+- According to the [Ollama library page](https://ollama.com/library/qwen3-coder), qwen3-coder is published as 30b (19 GB, 256K context) and 480b only, with no 7B or 14B tag. Qwen2.5-Coder is published from 0.5b to 32b. PromptQuorum has not tested qwen3-coder:30b in the assistants compared here.
+- Is there an actively maintained alternative to Continue.dev?
+- The [Continue repository](https://github.com/continuedev/continue) states that it is no longer actively maintained and is read-only. [Cline](https://github.com/cline/cline) is Apache-2.0 licensed, published v4.1.28 on 26 November 2026, and its [Ollama documentation](https://docs.cline.bot/provider-c
+- Windsurf ($20/month or free) has the Cascade workflow (agentic coding) which Cursor lacks. Cursor has better autocomplete quality. Both support local LLMs. Windsurf is newer; Cursor is more mature.
+- Qwen3-Coder 30B (about 19 GB on Ollama, 256K context) is the current Qwen3-Coder tag for a single workstation GPU; Qwen2.5-Coder 14B is the lighter option. Deepseek Coder 33B is strongest (24GB VRAM required). Mistral Small is competitive. All are available on Ollama.
+- Windsurf: Nivel gratuito + $20/mes Pro, flujo de trabajo Cascade, soporte local más reciente
+- **Precios verificados en fuentes oficiales:**\n- **Cursor** (desde $8/mes): cursor.com/pricing — verificado 2026-10-17\n- **Continue.dev** (Gratis): continue.dev — verificado open-source Apache 2.0, sin nivel premium\n- **Sourcegraph Cody** ($59/usuario/mes): sourcegraph.com/cody/pricing — verificad
+- Por qué: $59/usuario/mes (solo empresas). Contexto de todo el repositorio para tareas de refactorización. Funciones de administración de equipo y cumplimiento normativo. Soporte LLM local vía Ollama. Solución de nivel enterprise.
+- Por qué: $39/usuario/mes u opción self-hosted (empresas). Entrenado solo con código bajo licencias permisivas. Certificado SOC 2 Type 2. Excelente historial de privacidad empresarial. La mejor opción cuando el cumplimiento no es negociable.
+- Por qué: Nivel gratuito disponible, $20/mes para pro. Flujo de trabajo Cascade para codificación agéntica. Soporte LLM local añadido a finales de 2025. Producto más nuevo pero con un impulso fuerte.
+- Comparación de asistentes de código IA: Continue.dev (mejor en general, gratis), Cursor (desde $8/mes, mejor UX), Sourcegraph Cody ($59/usuario/mes, mejor para equipos), Tabnine ($39/mes, mejor privacidad), Windsurf (gratis/$20/mes, alternativa en ascenso). Todos soportan LLMs locales con complejida
+- $59/usuario/mes (solo empresas)
+- Windsurf es el nuevo IDE del equipo de Codeium (lanzado en 2024). Ofrece un nivel gratuito y $20/mes Pro con el flujo de trabajo Cascade de Codeium—un modo agéntico único para tareas de codificación en múltiples pasos. Windsurf añadió soporte de LLM local a finales de 2025, integrándose con Ollama. 
+- Nivel gratuito + $20/mes Pro
+- ¿Sigue Tabnine siendo un producto independiente?
+- Tricentis anunció el 30 de julio de 2026 la adquisición de Tabnine ([anuncio de Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com ahora redirige a tricentis.com, por lo que el precio de 39 $ de esta comparativa no se pudo volver a comprobar en una página de precios 
+- ¿Windsurf sigue llamándose Windsurf y cuánto cuesta Pro ahora?
+- windsurf.com ahora redirige a la página de Devin Desktop en devin.ai. El [anuncio de precios de Devin](https://devin.ai/blog/windsurf-pricing-plans) indica Free a 0 $, Pro a 20 $ al mes y Max a 200 $ al mes, así que la cifra anterior de 15 $ para Pro está desactualizada. La página del producto menci
+- ¿Qué etiquetas de Qwen coder existen en Ollama para un asistente de código?
+- Según la [biblioteca de Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder solo se publica como 30b (19 GB, contexto de 256K) y 480b, sin etiqueta de 7B ni de 14B. Qwen2.5-Coder se publica de 0.5b a 32b. PromptQuorum no ha probado qwen3-coder:30b en los asistentes comparados aquí.
+- ¿Hay una alternativa a Continue.dev que siga manteniéndose activamente?
+- El [repositorio de Continue](https://github.com/continuedev/continue) indica que ya no se mantiene activamente y es de solo lectura. [Cline](https://github.com/cline/cline) tiene licencia Apache-2.0, publicó la v4.1.28 el 26 de noviembre de 2026 y su [documentación de Ollama](https://docs.cline.bot/
+- Windsurf ($20/mes o gratis) tiene el flujo de trabajo Cascade (codificación agéntica) del que carece Cursor. Cursor tiene mejor calidad de autocompletado. Ambos soportan LLMs locales. Windsurf es más nuevo; Cursor es más maduro.
+- Qwen3-Coder 30B (unos 19 GB en Ollama, contexto de 256K) es la etiqueta actual de Qwen3-Coder para una GPU de estación de trabajo; Qwen2.5-Coder 14B es la opción más ligera. Deepseek Coder 33B es el más potente (requiere 24 GB de VRAM). Mistral Small es competitivo. Todos están disponibles en Ollama
+- هل لا يزال Tabnine منتجًا مستقلًا؟
+- أعلنت Tricentis في 30 يوليو 2026 استحواذها على Tabnine ([إعلان Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). يعيد tabnine.com التوجيه الآن إلى tricentis.com، لذلك تعذّرت إعادة التحقق من سعر 39 دولارًا في هذه المقارنة من صفحة أسعار رسمية لـ Tabnine. اعتبره رقمًا سابقًا واسأل
+- هل ما زال Windsurf يحمل هذا الاسم، وكم تكلفة Pro الآن؟
+- يعيد windsurf.com التوجيه الآن إلى صفحة Devin Desktop على devin.ai. يذكر [إعلان أسعار Devin](https://devin.ai/blog/windsurf-pricing-plans) خطة Free بـ 0 دولار وPro بـ 20 دولارًا شهريًا وMax بـ 200 دولار شهريًا، لذا فإن رقم 15 دولارًا السابق لخطة Pro قديم. وتذكر صفحة المنتج Ollama وLM Studio لتشغيل ا
+- ما وسوم Qwen coder المتاحة على Ollama لمساعد برمجة؟
+- وفق [مكتبة Ollama](https://ollama.com/library/qwen3-coder)، يُنشر qwen3-coder بوسمَي 30b (19 GB وسياق 256K) و480b فقط، بلا وسم 7B أو 14B. أما Qwen2.5-Coder فمنشور من 0.5b إلى 32b. لم تختبر PromptQuorum النموذج qwen3-coder:30b في المساعدات المقارنة هنا.
+- هل يوجد بديل لـ Continue.dev يُصان بنشاط؟
+- يذكر [مستودع Continue](https://github.com/continuedev/continue) أنه لم يعد يُصان بنشاط وأنه للقراءة فقط. أما [Cline](https://github.com/cline/cline) فبترخيص Apache-2.0، ونشر الإصدار v4.1.28 في 26 نوفمبر 2026، ويصف [توثيق Ollama](https://docs.cline.bot/provider-config/ollama) تشغيله مع نماذج محلية عب
+- Qwen3-Coder 30B (نحو 19 GB على Ollama وسياق 256K) هو الوسم الحالي من Qwen3-Coder لبطاقة رسومات محطة عمل؛ وQwen2.5-Coder 14B هو الخيار الأخف. وDeepseek Coder 33B هو الأقوى (يتطلب 24 GB من VRAM). وMistral Small تنافسي. جميعها متاحة في Ollama.
+- Windsurf: Nível gratuito + US$ 20/mês Pro, fluxo de trabalho Cascade, suporte local mais recente
+- Por que: US$ 59/usuário/mês (somente empresas). Contexto de todo o repositório para tarefas de refatoração. Recursos de administração de equipe e conformidade normativa. Suporte LLM local via Ollama.
+- Por que: US$ 39/usuário/mês ou opção self-hosted (empresas). Treinado apenas com código sob licenças permissivas. Certificado SOC 2 Type 2. Melhor opção quando conformidade com LGPD não é negociável.
+- Por que: Nível gratuito disponível, US$ 20/mês para pro. Fluxo de trabalho Cascade para codificação agêntica. Suporte LLM local adicionado no final de 2025.
+- **Preços verificados nas fontes oficiais:** Cursor (US$ 20/mês Pro) — cursor.com/pricing; Continue.dev (gratuito) — continue.dev, open source Apache 2.0 confirmado, sem tier premium; Sourcegraph Cody (US$ 59/usuário/mês) — sourcegraph.com/cody/pricing; Tabnine (US$ 39/mês Pro) — tabnine.com/pricing;
+- US$ 59/usuário/mês (somente empresas)
+- Windsurf é o novo IDE da equipe Codeium (lançado em 2024). Oferece um tier gratuito e US$ 20/mês Pro com o fluxo de trabalho Cascade da Codeium -- um modo agêntico único para tarefas de codificação em múltiplas etapas. O Windsurf adicionou suporte a LLM local no final de 2025, integrando-se ao Ollam
+- Tier gratuito + US$ 20/mês Pro
+- O Tabnine ainda é um produto independente?
+- A Tricentis anunciou em 30 de julho de 2026 a aquisição da Tabnine ([anúncio da Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). O tabnine.com agora redireciona para tricentis.com, então o preço de US$ 39 desta comparação não pôde ser reverificado em uma página de preços ofici
+- O Windsurf ainda se chama Windsurf e quanto custa o Pro hoje?
+- O windsurf.com agora redireciona para a página do Devin Desktop em devin.ai. O [anúncio de preços da Devin](https://devin.ai/blog/windsurf-pricing-plans) lista Free por US$ 0, Pro por US$ 20 por mês e Max por US$ 200 por mês; portanto, o valor anterior de US$ 15 para o Pro está desatualizado. A pági
+- Quais tags de Qwen coder existem no Ollama para um assistente de código?
+- Segundo a [biblioteca do Ollama](https://ollama.com/library/qwen3-coder), o qwen3-coder é publicado apenas como 30b (19 GB, contexto de 256K) e 480b, sem tag de 7B ou 14B. O Qwen2.5-Coder é publicado de 0.5b a 32b. A PromptQuorum não testou o qwen3-coder:30b nos assistentes comparados aqui.
+- Existe uma alternativa ao Continue.dev com manutenção ativa?
+- O [repositório do Continue](https://github.com/continuedev/continue) informa que não é mais mantido ativamente e é somente leitura. O [Cline](https://github.com/cline/cline) usa a licença Apache-2.0, publicou a v4.1.28 em 26 de novembro de 2026, e sua [documentação do Ollama](https://docs.cline.bot/
+- **Status-Update: Continue.dev ist eingestellt (Cursor hat das Team übernommen; finales Release 19. Juni 2026), Sourcegraph Cody Free und Pro endeten am 23. Juli 2025 (Cody wird jetzt als Enterprise-Produkt verkauft), und der Cursor-Pro-Plan (20 $/Monat) ist für Neukunden geschlossen. Cursor-Pläne be
+- Windsurf: Free tier + $20/month Pro, Cascade workflow, newer local support
+- Windsurf: Kostenlos + $20/Monat Pro (ca. 14–20 €), Cascade-Workflow, neuere lokale Unterstützung
+- Windsurf: Gratuit + $20/mois Pro (ca. 14–20 €), workflow Cascade, support local plus récent
+- Windsurf: 無料 + $20/月Pro、Cascadeワークフロー、より新しいローカルサポート
+- Windsurf: 免费 + $20/月Pro、Cascade工作流、较新的本地支持
+- **Preise von offiziellen Quellen verifiziert:**\n- **Cursor** (ab 8 $/Monat): cursor.com/pricing — verifiziert 2026-10-17\n- **Continue.dev** (Kostenlos): continue.dev — verifiziert open-source Apache 2.0, kein Premium-Tier\n- **Sourcegraph Cody** (59 €/Benutzer/Monat): sourcegraph.com/cody/pricing 
+- Warum: Kostenlos Tier vorhanden, 20 €/Monat für pro. Cascade-Workflow für agentic coding. Lokale LLM-Unterstützung Ende 2025 hinzugefügt. Neueres Produkt aber zeigt starken Schwung.
+- Windsurf ist die neue IDE des Codeium-Teams (gestartet 2024). Es bietet ein kostenloses Tier und €20/Monat Pro mit Codeiums Cascade Workflow—ein einzigartiger Agentic Mode für Multi-Step-Coding-Aufgaben. Windsurf hat lokale LLM-Unterstützung Ende 2025 hinzugefügt und integriert sich mit Ollama. Das 
+- Kostenlos Tier + €20/Monat Pro
+- Ist Tabnine noch ein eigenständiges Produkt?
+- Tricentis hat am 30. Juli 2026 die Übernahme von Tabnine bekannt gegeben ([Tricentis-Mitteilung](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com leitet inzwischen auf tricentis.com weiter, daher ließ sich der Preis von 39 $ in diesem Vergleich nicht auf einer offiziellen Tab
+- Heißt Windsurf noch Windsurf, und was kostet Pro heute?
+- windsurf.com leitet inzwischen auf die Devin-Desktop-Seite auf devin.ai weiter. Die [Preisankündigung von Devin](https://devin.ai/blog/windsurf-pricing-plans) nennt Free für 0 $, Pro für 20 $ pro Monat und Max für 200 $ pro Monat; der frühere Pro-Wert von 15 $ ist also veraltet. Die Produktseite nen
+- Welche Qwen-Coder-Tags gibt es bei Ollama für einen Coding-Assistenten?
+- Laut der [Ollama-Bibliothek](https://ollama.com/library/qwen3-coder) wird qwen3-coder nur als 30b (19 GB, 256K Kontext) und 480b angeboten, es gibt keinen 7B- oder 14B-Tag. Qwen2.5-Coder gibt es von 0.5b bis 32b. PromptQuorum hat qwen3-coder:30b in den hier verglichenen Assistenten nicht getestet.
+- Gibt es eine aktiv gepflegte Alternative zu Continue.dev?
+- Das [Continue-Repository](https://github.com/continuedev/continue) gibt an, nicht mehr aktiv gepflegt zu werden und schreibgeschützt zu sein. [Cline](https://github.com/cline/cline) steht unter der Apache-2.0-Lizenz, veröffentlichte am 26. November 2026 die Version v4.1.28, und die [Ollama-Dokumenta
+- Windsurf (€20/Monat oder kostenlos) hat Cascade Workflow (Agentic Coding) das Cursor fehlt. Cursor hat bessere Autocomplete-Qualität. Beide unterstützen lokale LLMs. Windsurf ist neuerer; Cursor ist reifer.
+- **Mise à jour : Continue.dev est arrêté (Cursor a racheté son équipe ; dernière version le 19 juin 2026), Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025 (Cody est désormais vendu comme produit entreprise), et le forfait Cursor Pro (20 $/mois) est fermé aux nouveaux clients. Les forfait
+- Windsurf: Gratuit + 20 €/mois Pro, workflow Cascade, support local plus récent
+- **Tarifs vérifiés auprès de sources officielles:**\n- **Cursor** (dès 8 $/mois): cursor.com/pricing — vérifié 2026-10-17\n- **Continue.dev** (Gratuit): continue.dev — vérifié open-source Apache 2.0, pas de tier premium\n- **Sourcegraph Cody** (59 €/utilisateur/mois): sourcegraph.com/cody/pricing — v
+- Pourquoi: Tier gratuit existe, 20 €/mois pour pro. Workflow Cascade pour codage agentique. Support LLM local ajouté fin 2025. Produit plus récent mais montrant un élan fort.
+- Windsurf est l\'IDE nouvelle du team Codeium (lancé 2024). Il offre un tier gratuit et 20 €/mois Pro avec le workflow Cascade du Codeium—un mode agentique unique pour les tâches de codage multi-étapes. Windsurf a ajouté le support LLM local fin 2025, s\'intégrant avec Ollama. Le produit est plus nou
+- Tier gratuit + 20 €/mois Pro
+- Tabnine est-il toujours un produit indépendant ?
+- Tricentis a annoncé le 30 juillet 2026 le rachat de Tabnine ([annonce de Tricentis](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com redirige désormais vers tricentis.com ; le prix de 39 $ de ce comparatif n'a donc pas pu être revérifié sur une page tarifaire officielle de Ta
+- Windsurf s'appelle-t-il toujours Windsurf, et combien coûte Pro aujourd'hui ?
+- windsurf.com redirige désormais vers la page Devin Desktop sur devin.ai. [L'annonce tarifaire de Devin](https://devin.ai/blog/windsurf-pricing-plans) indique Free à 0 $, Pro à 20 $ par mois et Max à 200 $ par mois ; l'ancien tarif Pro de 15 $ est donc périmé. La page produit cite Ollama et LM Studio
+- Quels tags Qwen coder existent sur Ollama pour un assistant de code ?
+- Selon la [bibliothèque Ollama](https://ollama.com/library/qwen3-coder), qwen3-coder n'est publié qu'en 30b (19 Go, contexte 256K) et 480b, sans tag 7B ni 14B. Qwen2.5-Coder est publié de 0.5b à 32b. PromptQuorum n'a pas testé qwen3-coder:30b dans les assistants comparés ici.
+- Existe-t-il une alternative activement maintenue à Continue.dev ?
+- Le [dépôt Continue](https://github.com/continuedev/continue) indique qu'il n'est plus activement maintenu et qu'il est en lecture seule. [Cline](https://github.com/cline/cline) est sous licence Apache-2.0, a publié la v4.1.28 le 26 novembre 2026, et sa [documentation Ollama](https://docs.cline.bot/p
+- **ステータス更新：Continue.devは提供終了（Cursorがチームを買収、最終リリースは2026年6月19日）、Sourcegraph Cody FreeとProは2025年7月23日に終了（Codyは現在エンタープライズ向け製品として販売）、Cursor Proプラン（月額$20）は新規顧客には閉じられています。Cursorのプランは現在、月額$8（Plus、Grokモデルのみ）と月額$30（Premium、ClaudeとGPTを追加）から始まります。Clineがメンテナンスされている無料のオープンソース代替です。以下の推奨内容はこれらの変更より前のものです。** **無料、オープ
+- Windsurf: 無料 + ¥3,000/月Pro、Cascadeワークフロー、より新しいローカルサポート
+- 理由：無料ティア+¥3,000/月Pro。Cascadeワークフロー。ローカルLLM対応2025年後半追加。強い勢い。
+- WindsurfはCodeiumチームの新IDE（2024年開始）。無料ティア＋¥3,000/月Proを提供し、CodeiumのCascadeワークフロー—マルチステップコーディング作業向けユニークなエージェントモード。Windsurfは2025年後半にローカルLLM対応追加し、Ollama統合。製品は新しいので粗い部分を予期。勢いは強い。\n\nWindsurfはクローズドソースながらアクティブに開発。ローカルLLM統合は機能的だがContinue.devより新しい。Cascadeワークフロー（AIコーディング代理人）に興味の開発者向けにWindsurfは試す価値あり。
+- Tricentisは2026年7月30日にTabnineの買収を発表しました（[Tricentisの発表](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.comは現在tricentis.comへリダイレクトされるため、この比較の$39という価格はTabnineの公式料金ページで再確認できませんでした。以前の数値として扱い、最新の条件はTricentisにご確認ください。PromptQuorumは買収後のTabnineを再確認していません。
+- Windsurfは今もWindsurfという名称ですか？Proの料金はいくらですか？
+- windsurf.comは現在、devin.aiのDevin Desktopのページへリダイレクトされます。[Devinの料金発表](https://devin.ai/blog/windsurf-pricing-plans)では、Freeは$0、Proは月額$20、Maxは月額$200とされており、以前の$15というPro料金は古くなっています。製品ページには、ローカルモデルを実行する手段としてOllamaとLM Studioが挙げられています。
+- コーディングアシスタント向けにOllamaにはどのQwen coderタグがありますか？
+- [Ollamaライブラリ](https://ollama.com/library/qwen3-coder)によると、qwen3-coderは30b（19GB、256Kコンテキスト）と480bのみで、7Bや14Bのタグはありません。Qwen2.5-Coderは0.5bから32bまで公開されています。PromptQuorumは、ここで比較したアシスタントでqwen3-coder:30bをテストしていません。
+- Continue.devに代わる、積極的にメンテナンスされている選択肢はありますか？
+- [Continueのリポジトリ](https://github.com/continuedev/continue)には、積極的にはメンテナンスされておらず読み取り専用だと記載されています。[Cline](https://github.com/cline/cline)はApache-2.0ライセンスで、2026年11月26日にv4.1.28を公開しており、[Ollamaのドキュメント](https://docs.cline.bot/provider-config/ollama)ではOllamaまたはLM Studio経由でローカルモデルと使う方法が説明されています。PromptQuorumは、こ
+- **状态更新：Continue.dev 已停止（Cursor 收购了其团队；最终版本发布于 2026 年 6 月 19 日），Sourcegraph Cody Free 和 Pro 已于 2025 年 7 月 23 日终止（Cody 现仅作为企业产品销售），Cursor Pro 套餐（每月 $20）不再向新用户开放。Cursor 套餐现从每月 $8（Plus，仅限 Grok 模型）和每月 $30（Premium，加入 Claude 和 GPT）起。Cline 是仍在维护的免费开源替代。以下建议早于这些变化。** **选择Continue.dev获得完全免费、开源、最佳的Ollama和LM St
+- Windsurf：免费 + $20/月Pro、Cascade工作流、较新的本地支持
+- **官方来源验证的定价：** Cursor（月額$8からPro）、Continue.dev（免费）、Sourcegraph Cody（$59/用户/月）、Tabnine（$39/月Pro）、Windsurf（免费/$20/月）、GitHub Copilot（$10/月）。所有于2026年6月验证。
+- Windsurf 免费/$20/月Pro。Cascade工作流用于多步代码。2025年末添加Ollama集成。\n\n较新产品，积极开发。集成可工作但较新。
+- Tricentis 于 2026 年 7 月 30 日宣布收购 Tabnine（[Tricentis 公告](https://www.tricentis.com/news/tricentis-acquires-tabnine)）。tabnine.com 现在会跳转到 tricentis.com，因此本对比中的 $39 价格无法在 Tabnine 官方定价页面上重新核实。请将其视为较早的数字，并向 Tricentis 询问当前条款。PromptQuorum 在收购后尚未重新核查 Tabnine。
+- Windsurf 还叫 Windsurf 吗？Pro 现在多少钱？
+- windsurf.com 现在会跳转到 devin.ai 上的 Devin Desktop 页面。[Devin 的定价公告](https://devin.ai/blog/windsurf-pricing-plans)列出 Free 为 $0、Pro 为每月 $20、Max 为每月 $200，因此此前 $15 的 Pro 价格已经过时。产品页面将 Ollama 和 LM Studio 列为运行本地模型的方式。
+- Ollama 上有哪些适合编程助手的 Qwen coder 标签？
+- 根据 [Ollama 模型库](https://ollama.com/library/qwen3-coder)，qwen3-coder 仅提供 30b（19 GB，256K 上下文）和 480b，没有 7B 或 14B 标签。Qwen2.5-Coder 提供 0.5b 到 32b。PromptQuorum 尚未在此处对比的助手中测试 qwen3-coder:30b。
+- 有没有仍在积极维护的 Continue.dev 替代品？
+- [Continue 仓库](https://github.com/continuedev/continue)声明其不再被积极维护，并且为只读。[Cline](https://github.com/cline/cline) 采用 Apache-2.0 许可证，于 2026 年 11 月 26 日发布 v4.1.28，其 [Ollama 文档](https://docs.cline.bot/provider-config/ollama)介绍了通过 Ollama 或 LM Studio 搭配本地模型使用。PromptQuorum 尚未用本指南中的模型测试 Cline。
+- Windsurf: 무료 티어 + $20/월 Pro, Cascade 워크플로우, 최신 로컬 지원
+- **공식 출처에서 검증된 가격:**\n- **Cursor** (월 $8부터): cursor.com/pricing — 2026-10-17 검증\n- **Continue.dev** (무료): continue.dev — 오픈소스 Apache 2.0 검증, 프리미엄 티어 없음\n- **Sourcegraph Cody** ($59/사용자/월): sourcegraph.com/cody/pricing — 2026-06-21 검증\n- **Tabnine** ($39/월 Pro): tabnine.com/pricing — 2026-06-21 검증\n- 
+- 이유: 무료 티어 존재, Pro는 $20/월. 에이전틱 코딩을 위한 Cascade 워크플로우. 2025년 말 로컬 LLM 지원 추가. 신제품이지만 강한 성장 모멘텀.
+- AI 코딩 어시스턴트 비교: Continue.dev (전체 최고, 무료), Cursor (월 $8부터, 최고 UX), Sourcegraph Cody ($59/사용자/월, 팀 최고), Tabnine ($39/월, 프라이버시 최고), Windsurf (무료/$20/월, 급성장 대안). 모두 다양한 설정 복잡도로 로컬 LLM을 지원합니다. 2026년 6월.
+- Windsurf는 Codeium 팀의 새로운 IDE(2024년 출시)입니다. 무료 티어와 $20/월 Pro를 제공하며 Codeium의 Cascade 워크플로우 — 다단계 코딩 작업을 위한 독자적인 에이전틱 모드를 탑재합니다. Windsurf는 2025년 말 로컬 LLM 지원을 추가하여 Ollama와 통합하였습니다. 제품이 신규이므로 거친 면이 있을 수 있지만 모멘텀이 강합니다.\n\nWindsurf는 비공개 소스이지만 활발하게 개발 중입니다. 로컬 LLM 통합은 기능하지만 Continue.dev보다 신규입니다. Cascade 워크플
+- Tricentis는 2026년 7월 30일 Tabnine 인수를 발표했습니다([Tricentis 발표](https://www.tricentis.com/news/tricentis-acquires-tabnine)). tabnine.com은 이제 tricentis.com으로 리디렉션되므로, 이 비교의 $39 가격은 Tabnine 공식 요금 페이지에서 다시 확인할 수 없었습니다. 이전 수치로 보시고 최신 조건은 Tricentis에 문의하십시오. PromptQuorum은 인수 이후 Tabnine을 다시 확인하지 않았습니다.
+- Windsurf는 아직도 Windsurf라는 이름인가요? Pro는 지금 얼마인가요?
+- windsurf.com은 이제 devin.ai의 Devin Desktop 페이지로 리디렉션됩니다. [Devin 요금 발표](https://devin.ai/blog/windsurf-pricing-plans)에는 Free $0, Pro 월 $20, Max 월 $200으로 나와 있어 이전의 Pro $15 가격은 오래된 정보입니다. 제품 페이지는 로컬 모델 실행 방법으로 Ollama와 LM Studio를 제시합니다.
+- 코딩 어시스턴트용으로 Ollama에는 어떤 Qwen coder 태그가 있나요?
+- [Ollama 라이브러리](https://ollama.com/library/qwen3-coder)에 따르면 qwen3-coder는 30b(19GB, 256K 컨텍스트)와 480b만 게시되어 있으며 7B나 14B 태그는 없습니다. Qwen2.5-Coder는 0.5b부터 32b까지 게시되어 있습니다. PromptQuorum은 여기서 비교한 어시스턴트에서 qwen3-coder:30b를 테스트하지 않았습니다.
+- Continue.dev를 대체할 만한, 활발히 유지보수되는 도구가 있나요?
+- [Continue 저장소](https://github.com/continuedev/continue)는 더 이상 활발히 유지보수되지 않으며 읽기 전용이라고 밝히고 있습니다. [Cline](https://github.com/cline/cline)은 Apache-2.0 라이선스이며 2026년 11월 26일 v4.1.28을 공개했고, [Ollama 문서](https://docs.cline.bot/provider-config/ollama)에서 Ollama 또는 LM Studio로 로컬 모델과 함께 사용하는 방법을 설명합니다. PromptQu
+- Windsurf($20/월 또는 무료)는 Cursor에 없는 Cascade 워크플로우(에이전틱 코딩)가 있습니다. Cursor는 더 나은 자동 완성 품질을 보유합니다. 둘 다 로컬 LLM을 지원합니다. Windsurf는 더 신규; Cursor는 더 성숙합니다.
