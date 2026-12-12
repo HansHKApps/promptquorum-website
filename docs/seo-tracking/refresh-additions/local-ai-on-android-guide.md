@@ -165,3 +165,170 @@
 - 현재는 불가능합니다. QwenLM 공식 저장소에 2026년 12월 4일 공개된 Qwen4-35B-A3B는 전체 350억 파라미터에 활성 30억이며 Ollama 다운로드는 약 37 GB입니다. 모든 가중치가 여전히 메모리에 올라가야 하므로 컴퓨터나 서버가 필요합니다. 소형 Qwen4 모델은 찾지 못했으며, 확인한 출처에서 스마트폰 크기의 Qwen 모델은 Qwen3.5 0.8B~4B입니다.
 - Gemma 4 12B는 스마트폰용 모델입니까?
 - 가장 큰 스마트폰에서만 가능합니다. Ollama는 Gemma 4 12B를 7.7~8.0 GB로 표시하며, 이는 Android를 불러온 뒤 대부분의 8 GB 스마트폰이 비울 수 있는 양보다 큽니다. Google이 AICore Developer Preview에서 언급한 크기는 Gemma 4 E2B와 E4B입니다.
+
+## 2026-12-12 (vs HEAD~1)
+- Newer Small Models That Fit on a Phone
+- Newer Small Models That Fit on a Phone
+- **Several small open models released since 2025 sit in the 1 to 4 billion parameter range that phones can hold, and all of those below are listed under Apache-2.0.** Qwen3.5 0.8B, 2B and 4B appeared on Hugging Face on 27 and 28 February 2026, Gemma 4 E2B and E4B on 2 March 2026, IBM Granite 4.2 3B o
+- **Bigger new releases do not fit.** Qwen4-35B-A3B, released on 4 December 2026, has 35 billion parameters in total (3 billion active) and is about 37 GB on Ollama, so it belongs on a computer or server. Gemma 4 12B is listed at 7.7 to 8.0 GB, a 16 GB phone at best. We found no small Qwen4 model in t
+- Qwen3.5 0.8B, 2B and 4B, Gemma 4 E2B and E4B, Granite 4.2 3B and Ministral 3 3B are recent open models in the 1 to 4 billion parameter range that phones can hold.
+- New small models do not change your RAM tier; they give you better choices inside the tier you already have.
+- Apache-2.0; text and image input
+- Apache-2.0; text and image input
+- Apache-2.0; text and image input
+- Apache-2.0; text and image input
+- Apache-2.0; text and image input
+- Apache-2.0; text and image input
+- Context lengths are the model maximums; on a phone, free memory limits the usable context far below them. PromptQuorum has not tested these models on a phone; sizes, contexts and licenses come from the Ollama library and Hugging Face model cards.
+- [Ollama model library](https://ollama.com/library), Hugging Face model cards and the [Qwen4 repository](https://github.com/QwenLM/Qwen4) — download sizes, context lengths, licenses and release dates for Qwen3.5, Gemma 4, Granite 4.2, Ministral 3 and Qwen4, read on 12 December 2026.
+- Which small models are new enough to try on an Android phone?
+- Qwen3.5 0.8B, 2B and 4B, Gemma 4 E2B and E4B, Granite 4.2 3B and Ministral 3 3B are recent open models in the 1 to 4 billion parameter range, all listed under Apache-2.0. Pick one by your phone's RAM tier, load the GGUF or LiteRT version your app offers, and start one size smaller than you think you
+- Can I run Qwen4 on an Android phone?
+- Not today. Qwen4-35B-A3B, released on 4 December 2026 in the official QwenLM repository, has 35 billion parameters in total and 3 billion active, and the Ollama download is about 37 GB. All the weights must still sit in memory, so it needs a computer or server. We found no small Qwen4 model; Qwen3.5
+- Is Gemma 4 12B a phone model?
+- Only on the largest phones. Ollama lists Gemma 4 12B at 7.7 to 8.0 GB, more than most 8 GB phones can spare once Android is loaded. Gemma 4 E2B and E4B are the sizes Google names for its AICore Developer Preview.
+- Neuere kleine Modelle, die auf ein Telefon passen
+- Neuere kleine Modelle, die auf ein Telefon passen
+- **Mehrere seit 2025 veröffentlichte kleine offene Modelle liegen im Bereich von 1 bis 4 Milliarden Parametern, den Telefone aufnehmen können, und alle unten genannten sind unter Apache-2.0 gelistet.** Qwen3.5 0.8B, 2B und 4B erschienen am 27. und 28. Februar 2026 auf Hugging Face, Gemma 4 E2B und E4
+- **Größere neue Veröffentlichungen passen nicht.** Qwen4-35B-A3B, veröffentlicht am 4. Dezember 2026, hat insgesamt 35 Milliarden Parameter (3 Milliarden aktiv) und ist auf Ollama etwa 37 GB groß, gehört also auf einen Computer oder Server. Gemma 4 12B wird mit 7,7 bis 8,0 GB gelistet, allenfalls etw
+- Qwen3.5 0.8B, 2B und 4B, Gemma 4 E2B und E4B, Granite 4.2 3B und Ministral 3 3B sind neuere offene Modelle im Bereich von 1 bis 4 Milliarden Parametern, den Telefone aufnehmen können.
+- Neue kleine Modelle ändern Ihre RAM-Stufe nicht; sie geben Ihnen bessere Auswahl innerhalb der Stufe, die Sie ohnehin haben.
+- Apache-2.0; Text- und Bildeingabe
+- Apache-2.0; Text- und Bildeingabe
+- Apache-2.0; Text- und Bildeingabe
+- Apache-2.0; Text- und Bildeingabe
+- Apache-2.0; Text- und Bildeingabe
+- Apache-2.0 (Ollama-Seite)
+- Apache-2.0; Text- und Bildeingabe
+- Die Kontextlängen sind die Maximalwerte der Modelle; auf einem Telefon begrenzt der freie Speicher den nutzbaren Kontext weit darunter. PromptQuorum hat diese Modelle nicht auf einem Telefon getestet; Größen, Kontextlängen und Lizenzen stammen aus der Ollama-Bibliothek und den Hugging-Face-Modellkar
+- [Ollama-Modellbibliothek](https://ollama.com/library), Hugging-Face-Modellkarten und das [Qwen4-Repository](https://github.com/QwenLM/Qwen4) — Downloadgrößen, Kontextlängen, Lizenzen und Veröffentlichungsdaten für Qwen3.5, Gemma 4, Granite 4.2, Ministral 3 und Qwen4, gelesen am 12. Dezember 2026.
+- Welche kleinen Modelle sind neu genug, um sie auf einem Android-Telefon auszuprobieren?
+- Qwen3.5 0.8B, 2B und 4B, Gemma 4 E2B und E4B, Granite 4.2 3B und Ministral 3 3B sind neuere offene Modelle im Bereich von 1 bis 4 Milliarden Parametern, alle unter Apache-2.0 gelistet. Wählen Sie eines nach der RAM-Stufe Ihres Telefons, laden Sie die GGUF- oder LiteRT-Version, die Ihre App anbietet,
+- Kann ich Qwen4 auf einem Android-Telefon ausführen?
+- Derzeit nicht. Qwen4-35B-A3B, am 4. Dezember 2026 im offiziellen QwenLM-Repository veröffentlicht, hat insgesamt 35 Milliarden Parameter, davon 3 Milliarden aktiv, und der Ollama-Download ist etwa 37 GB groß. Alle Gewichte müssen weiterhin im Speicher liegen, daher braucht es einen Computer oder Ser
+- Ist Gemma 4 12B ein Telefonmodell?
+- Nur auf den größten Telefonen. Ollama listet Gemma 4 12B mit 7,7 bis 8,0 GB, mehr als die meisten Telefone mit 8 GB frei haben, sobald Android geladen ist. Gemma 4 E2B und E4B sind die Größen, die Google für seine AICore Developer Preview nennt.
+- Nouveaux petits modèles qui tiennent sur un téléphone
+- Nouveaux petits modèles qui tiennent sur un téléphone
+- **Plusieurs petits modèles ouverts publiés depuis 2025 se situent dans la plage de 1 à 4 milliards de paramètres que les téléphones peuvent contenir, et tous ceux ci-dessous sont listés sous Apache-2.0.** Qwen3.5 0.8B, 2B et 4B sont apparus sur Hugging Face les 27 et 28 février 2026, Gemma 4 E2B et 
+- **Les nouvelles sorties plus grandes ne tiennent pas.** Qwen4-35B-A3B, publié le 4 décembre 2026, compte 35 milliards de paramètres au total (3 milliards actifs) et pèse environ 37 GB sur Ollama : il relève d\'un ordinateur ou d\'un serveur. Gemma 4 12B est indiqué à 7.7 à 8.0 GB, au mieux pour un t
+- Qwen3.5 0.8B, 2B et 4B, Gemma 4 E2B et E4B, Granite 4.2 3B et Ministral 3 3B sont des modèles ouverts récents dans la plage de 1 à 4 milliards de paramètres que les téléphones peuvent contenir.
+- Les nouveaux petits modèles ne changent pas votre palier de RAM ; ils vous donnent de meilleurs choix dans le palier que vous avez déjà.
+- Téléchargement Ollama (GB)
+- Téléchargement Ollama (GB)
+- Apache-2.0 ; entrée texte et image
+- Téléchargement Ollama (GB)
+- Apache-2.0 ; entrée texte et image
+- Téléchargement Ollama (GB)
+- Apache-2.0 ; entrée texte et image
+- Téléchargement Ollama (GB)
+- Apache-2.0 ; entrée texte et image
+- Téléchargement Ollama (GB)
+- Apache-2.0 ; entrée texte et image
+- Téléchargement Ollama (GB)
+- Téléchargement Ollama (GB)
+- Apache-2.0 ; entrée texte et image
+- Les longueurs de contexte sont les maximums des modèles ; sur un téléphone, la mémoire libre limite le contexte utilisable bien en dessous. PromptQuorum n\'a pas testé ces modèles sur un téléphone ; tailles, contextes et licences proviennent de la bibliothèque Ollama et des fiches de modèles Hugging
+- [Bibliothèque de modèles Ollama](https://ollama.com/library), fiches de modèles Hugging Face et [dépôt Qwen4](https://github.com/QwenLM/Qwen4) — tailles de téléchargement, longueurs de contexte, licences et dates de sortie de Qwen3.5, Gemma 4, Granite 4.2, Ministral 3 et Qwen4, consultés le 12 décem
+- Quels petits modèles sont assez récents pour être essayés sur un téléphone Android ?
+- Qwen3.5 0.8B, 2B et 4B, Gemma 4 E2B et E4B, Granite 4.2 3B et Ministral 3 3B sont des modèles ouverts récents dans la plage de 1 à 4 milliards de paramètres, tous listés sous Apache-2.0. Choisissez-en un selon le palier de RAM de votre téléphone, chargez la version GGUF ou LiteRT proposée par votre 
+- Puis-je exécuter Qwen4 sur un téléphone Android ?
+- Pas aujourd\'hui. Qwen4-35B-A3B, publié le 4 décembre 2026 dans le dépôt officiel QwenLM, compte 35 milliards de paramètres au total dont 3 milliards actifs, et le téléchargement Ollama pèse environ 37 GB. Tous les poids doivent rester en mémoire : il faut un ordinateur ou un serveur. Nous n\'avons 
+- Gemma 4 12B est-il un modèle pour téléphone ?
+- Seulement sur les plus grands téléphones. Ollama indique Gemma 4 12B à 7.7 à 8.0 GB, plus que ce que la plupart des téléphones de 8 GB peuvent libérer une fois Android chargé. Gemma 4 E2B et E4B sont les tailles que Google cite pour son AICore Developer Preview.
+- **2025年以降に公開された小型のオープンモデルのうち、スマホが保持できる10億〜40億パラメータ帯のものがいくつかあり、以下はすべてApache-2.0と記載されています。** Qwen3.5 0.8B、2B、4Bは2026年2月27日と28日にHugging Faceに登場し、Gemma 4 E2BとE4Bは2026年3月2日、IBM Granite 4.2 3Bは2026年8月7日、Ministral 3 3Bは2025年10月31日に登場しました。サイズは各タグについてOllamaが記載するダウンロードサイズです（2026年12月12日確認）。Androidアプリが同じモデルに対して
+- **さらに大きい新作は収まりません。** 2026年12月4日に公開されたQwen4-35B-A3Bは総パラメータ350億（アクティブ30億）で、Ollamaでは約37 GBあり、パソコンやサーバー向けです。Gemma 4 12Bは7.7〜8.0 GBと記載されており、せいぜい16 GBのスマホ向けです。確認した情報源では、小型のQwen4モデルは見つかりませんでした。
+- Qwen3.5 0.8B・2B・4B、Gemma 4 E2B・E4B、Granite 4.2 3B、Ministral 3 3Bは、スマホが保持できる10億〜40億パラメータ帯の新しいオープンモデルです。
+- 新しい小型モデルでRAMの区分は変わりません。今の区分の中で、より良い選択肢が増えるということです。
+- コンテキスト長はモデルの上限値で、スマホでは空きメモリのため実際に使える長さはそれをはるかに下回ります。PromptQuorumはこれらのモデルをスマホでテストしていません。サイズ、コンテキスト、ライセンスはOllamaライブラリとHugging Faceのモデルカードに基づいています。
+- [Ollamaモデルライブラリ](https://ollama.com/library)、Hugging Faceのモデルカード、[Qwen4リポジトリ](https://github.com/QwenLM/Qwen4) — Qwen3.5、Gemma 4、Granite 4.2、Ministral 3、Qwen4のダウンロードサイズ、コンテキスト長、ライセンス、公開日（2026年12月12日確認）。
+- Androidスマホで試せる新しい小型モデルはどれですか？
+- Qwen3.5 0.8B・2B・4B、Gemma 4 E2B・E4B、Granite 4.2 3B、Ministral 3 3Bは、10億〜40億パラメータ帯の新しいオープンモデルで、いずれもApache-2.0と記載されています。スマホのRAM区分に合わせて選び、アプリが提供するGGUFまたはLiteRT版を読み込み、必要と思うサイズより一段小さいものから始めてください。PromptQuorumはスマホでのテストを行っていません。
+- 現時点では無理です。QwenLM公式リポジトリで2026年12月4日に公開されたQwen4-35B-A3Bは総パラメータ350億、アクティブ30億で、Ollamaのダウンロードは約37 GBです。すべての重みをメモリに載せる必要があるため、パソコンまたはサーバーが必要です。小型のQwen4モデルは見つからず、確認した情報源ではQwen3.5 0.8B〜4Bがスマホ向けサイズのQwenモデルです。
+- Gemma 4 12Bはスマホ向けのモデルですか？
+- 最大級のスマホに限られます。OllamaはGemma 4 12Bを7.7〜8.0 GBと記載しており、Androidを読み込んだ後に8 GBのスマホの多くが空けられる量を超えます。GoogleがAICore Developer Previewで挙げているサイズはGemma 4 E2BとE4Bです。
+- **2025年以来发布的若干小型开放模型落在手机能容纳的10亿至40亿参数区间，下列模型均标注为 Apache-2.0。** Qwen3.5 0.8B、2B 和 4B 于2026年2月27日至28日出现在 Hugging Face，Gemma 4 E2B 和 E4B 于2026年3月2日，IBM Granite 4.2 3B 于2026年8月7日，Ministral 3 3B 于2025年10月31日。大小为 Ollama 为各标签列出的下载大小（2026年12月12日查阅）；您的 Android 应用为同一模型提供的 GGUF 或 LiteRT 文件可能不同，请在应用内核对大小。
+- **更大的新发布装不下。** 2026年12月4日发布的 Qwen4-35B-A3B 总参数为350亿（激活30亿），在 Ollama 上约37 GB，应放在电脑或服务器上。Gemma 4 12B 标注为7.7至8.0 GB，最多适合16 GB 的手机。在我们查阅的来源中没有找到小型 Qwen4 模型。
+- Qwen3.5 0.8B、2B、4B，Gemma 4 E2B、E4B，Granite 4.2 3B 和 Ministral 3 3B 是处于手机能容纳的10亿至40亿参数区间的新开放模型。
+- 新的小型模型不会改变您的内存档位，只是在您已有的档位内提供更好的选择。
+- 上下文长度是模型的最大值；在手机上，可用内存会把实际可用的上下文限制在远低于此的水平。PromptQuorum 没有在手机上测试这些模型；大小、上下文和许可证来自 Ollama 库和 Hugging Face 模型卡。
+- [Ollama 模型库](https://ollama.com/library)、Hugging Face 模型卡和 [Qwen4 仓库](https://github.com/QwenLM/Qwen4) — Qwen3.5、Gemma 4、Granite 4.2、Ministral 3 和 Qwen4 的下载大小、上下文长度、许可证和发布日期，2026年12月12日查阅。
+- 有哪些足够新的小型模型可以在 Android 手机上试用？
+- Qwen3.5 0.8B、2B、4B，Gemma 4 E2B、E4B，Granite 4.2 3B 和 Ministral 3 3B 是10亿至40亿参数区间的新开放模型，均标注为 Apache-2.0。请按手机的内存档位选择，加载应用提供的 GGUF 或 LiteRT 版本，并从比您认为需要的小一档的模型开始。PromptQuorum 没有在手机上测试过它们。
+- 可以在 Android 手机上运行 Qwen4 吗？
+- 目前不行。2026年12月4日在 QwenLM 官方仓库发布的 Qwen4-35B-A3B 总参数为350亿、激活30亿，Ollama 下载约37 GB。所有权重仍需放入内存，因此需要电脑或服务器。我们没有找到小型 Qwen4 模型；在我们查阅的来源中，Qwen3.5 0.8B 至 4B 是手机尺寸的 Qwen 模型。
+- 只适合最大内存的手机。Ollama 将 Gemma 4 12B 标注为7.7至8.0 GB，超过大多数8 GB 手机在加载 Android 后能腾出的空间。Google 为 AICore Developer Preview 点名的尺寸是 Gemma 4 E2B 和 E4B。
+- Modelos pequeños nuevos que caben en un teléfono
+- Modelos pequeños nuevos que caben en un teléfono
+- **Varios modelos abiertos pequeños publicados desde 2025 están en el rango de 1 a 4 mil millones de parámetros que los teléfonos pueden contener, y todos los de abajo figuran bajo Apache-2.0.** Qwen3.5 0.8B, 2B y 4B aparecieron en Hugging Face el 27 y 28 de febrero de 2026, Gemma 4 E2B y E4B el 2 de
+- **Los lanzamientos nuevos más grandes no caben.** Qwen4-35B-A3B, publicado el 4 de diciembre de 2026, tiene 35 mil millones de parámetros en total (3 mil millones activos) y ocupa unos 37 GB en Ollama, así que es para un ordenador o servidor. Gemma 4 12B figura con 7.7 a 8.0 GB, como mucho para un t
+- Qwen3.5 0.8B, 2B y 4B, Gemma 4 E2B y E4B, Granite 4.2 3B y Ministral 3 3B son modelos abiertos recientes en el rango de 1 a 4 mil millones de parámetros que los teléfonos pueden contener.
+- Los modelos pequeños nuevos no cambian tu nivel de RAM; te dan mejores opciones dentro del nivel que ya tienes.
+- Apache-2.0; entrada de texto e imagen
+- Apache-2.0; entrada de texto e imagen
+- Apache-2.0; entrada de texto e imagen
+- Apache-2.0; entrada de texto e imagen
+- Apache-2.0; entrada de texto e imagen
+- Apache-2.0 (página de Ollama)
+- Apache-2.0; entrada de texto e imagen
+- Las longitudes de contexto son los máximos de los modelos; en un teléfono, la memoria libre limita el contexto utilizable muy por debajo. PromptQuorum no ha probado estos modelos en un teléfono; tamaños, contextos y licencias proceden de la biblioteca de Ollama y de las fichas de modelo de Hugging F
+- [Biblioteca de modelos de Ollama](https://ollama.com/library), fichas de modelo de Hugging Face y el [repositorio de Qwen4](https://github.com/QwenLM/Qwen4) — tamaños de descarga, longitudes de contexto, licencias y fechas de lanzamiento de Qwen3.5, Gemma 4, Granite 4.2, Ministral 3 y Qwen4, consult
+- ¿Qué modelos pequeños son lo bastante nuevos para probar en un teléfono Android?
+- Qwen3.5 0.8B, 2B y 4B, Gemma 4 E2B y E4B, Granite 4.2 3B y Ministral 3 3B son modelos abiertos recientes en el rango de 1 a 4 mil millones de parámetros, todos con licencia Apache-2.0. Elige uno según el nivel de RAM de tu teléfono, carga la versión GGUF o LiteRT que ofrezca tu app y empieza un tama
+- ¿Puedo ejecutar Qwen4 en un teléfono Android?
+- Hoy no. Qwen4-35B-A3B, publicado el 4 de diciembre de 2026 en el repositorio oficial de QwenLM, tiene 35 mil millones de parámetros en total y 3 mil millones activos, y la descarga en Ollama ocupa unos 37 GB. Todos los pesos deben seguir en memoria, así que hace falta un ordenador o servidor. No enc
+- ¿Es Gemma 4 12B un modelo para teléfono?
+- Solo en los teléfonos más grandes. Ollama indica Gemma 4 12B con 7.7 a 8.0 GB, más de lo que pueden liberar la mayoría de los teléfonos de 8 GB una vez cargado Android. Gemma 4 E2B y E4B son los tamaños que Google nombra para su AICore Developer Preview.
+- Modelos pequenos novos que cabem em um celular
+- Modelos pequenos novos que cabem em um celular
+- **Vários modelos abertos pequenos lançados desde 2025 ficam na faixa de 1 a 4 bilhões de parâmetros que os celulares conseguem comportar, e todos os abaixo constam sob Apache-2.0.** Qwen3.5 0.8B, 2B e 4B apareceram no Hugging Face em 27 e 28 de fevereiro de 2026, Gemma 4 E2B e E4B em 2 de março de 2
+- **Lançamentos novos maiores não cabem.** O Qwen4-35B-A3B, lançado em 4 de dezembro de 2026, tem 35 bilhões de parâmetros no total (3 bilhões ativos) e ocupa cerca de 37 GB no Ollama, então é coisa para computador ou servidor. O Gemma 4 12B consta com 7.7 a 8.0 GB, no máximo para um celular de 16 GB.
+- Qwen3.5 0.8B, 2B e 4B, Gemma 4 E2B e E4B, Granite 4.2 3B e Ministral 3 3B são modelos abertos recentes na faixa de 1 a 4 bilhões de parâmetros que os celulares conseguem comportar.
+- Modelos pequenos novos não mudam a sua faixa de RAM; eles dão escolhas melhores dentro da faixa que você já tem.
+- Apache-2.0; entrada de texto e imagem
+- Apache-2.0; entrada de texto e imagem
+- Apache-2.0; entrada de texto e imagem
+- Apache-2.0; entrada de texto e imagem
+- Apache-2.0; entrada de texto e imagem
+- Apache-2.0 (página do Ollama)
+- Apache-2.0; entrada de texto e imagem
+- Os comprimentos de contexto são os máximos dos modelos; em um celular, a memória livre limita o contexto utilizável bem abaixo disso. A PromptQuorum não testou esses modelos em um celular; tamanhos, contextos e licenças vêm da biblioteca do Ollama e dos cartões de modelo do Hugging Face.
+- [Biblioteca de modelos do Ollama](https://ollama.com/library), cartões de modelo do Hugging Face e o [repositório do Qwen4](https://github.com/QwenLM/Qwen4) — tamanhos de download, comprimentos de contexto, licenças e datas de lançamento de Qwen3.5, Gemma 4, Granite 4.2, Ministral 3 e Qwen4, consult
+- Quais modelos pequenos são novos o bastante para testar em um celular Android?
+- Qwen3.5 0.8B, 2B e 4B, Gemma 4 E2B e E4B, Granite 4.2 3B e Ministral 3 3B são modelos abertos recentes na faixa de 1 a 4 bilhões de parâmetros, todos sob Apache-2.0. Escolha um pela faixa de RAM do seu celular, carregue a versão GGUF ou LiteRT que o seu app oferece e comece um tamanho abaixo do que 
+- Posso executar o Qwen4 em um celular Android?
+- Hoje não. O Qwen4-35B-A3B, lançado em 4 de dezembro de 2026 no repositório oficial da QwenLM, tem 35 bilhões de parâmetros no total e 3 bilhões ativos, e o download no Ollama ocupa cerca de 37 GB. Todos os pesos ainda precisam ficar na memória, então é preciso um computador ou servidor. Não encontra
+- O Gemma 4 12B é um modelo para celular?
+- Só nos maiores celulares. O Ollama indica o Gemma 4 12B com 7.7 a 8.0 GB, mais do que a maioria dos celulares de 8 GB consegue liberar depois de carregar o Android. Gemma 4 E2B e E4B são os tamanhos que o Google cita para o seu AICore Developer Preview.
+- نماذج صغيرة جديدة تتسع لها الهواتف
+- نماذج صغيرة جديدة تتسع لها الهواتف
+- **عدة نماذج مفتوحة صغيرة صدرت منذ 2025 تقع في نطاق 1 إلى 4 مليارات معامل الذي تستوعبه الهواتف، وكلها أدناه مدرجة بترخيص Apache-2.0.** ظهرت Qwen3.5 0.8B و2B و4B على Hugging Face في 27 و28 فبراير 2026، وGemma 4 E2B وE4B في 2 مارس 2026، وIBM Granite 4.2 3B في 7 أغسطس 2026، وMinistral 3 3B في 31 أكتوبر 
+- **الإصدارات الجديدة الأكبر لا تتسع.** يضم Qwen4-35B-A3B، الذي صدر في 4 ديسمبر 2026، 35 مليار معامل إجمالاً (3 مليارات نشطة) ويبلغ نحو 37 غيغابايت على Ollama، فمكانه الحاسوب أو الخادم. أما Gemma 4 12B فمدرج بحجم 7.7 إلى 8.0 غيغابايت، أي لهاتف بذاكرة 16 غيغابايت في أفضل الأحوال. لم نجد نموذج Qwen4 صغي
+- Qwen3.5 0.8B و2B و4B وGemma 4 E2B وE4B وGranite 4.2 3B وMinistral 3 3B نماذج مفتوحة حديثة في نطاق 1 إلى 4 مليارات معامل الذي تستوعبه الهواتف.
+- النماذج الصغيرة الجديدة لا تغيّر فئة ذاكرتك؛ هي تمنحك خيارات أفضل داخل الفئة التي تملكها أصلاً.
+- Apache-2.0؛ إدخال نص وصورة
+- Apache-2.0؛ إدخال نص وصورة
+- Apache-2.0؛ إدخال نص وصورة
+- Apache-2.0؛ إدخال نص وصورة
+- Apache-2.0؛ إدخال نص وصورة
+- Apache-2.0؛ إدخال نص وصورة
+- أطوال السياق هي القيم القصوى للنماذج؛ وعلى الهاتف تحدّ الذاكرة الحرة من السياق القابل للاستخدام إلى ما دون ذلك بكثير. لم تختبر PromptQuorum هذه النماذج على هاتف؛ والأحجام والسياقات والتراخيص مأخوذة من مكتبة Ollama وبطاقات النماذج على Hugging Face.
+- [مكتبة نماذج Ollama](https://ollama.com/library) وبطاقات نماذج Hugging Face و[مستودع Qwen4](https://github.com/QwenLM/Qwen4) — أحجام التنزيل وأطوال السياق والتراخيص وتواريخ الإصدار لنماذج Qwen3.5 وGemma 4 وGranite 4.2 وMinistral 3 وQwen4، قُرئت في 12 ديسمبر 2026.
+- ما النماذج الصغيرة الجديدة التي يمكن تجربتها على هاتف أندرويد؟
+- Qwen3.5 0.8B و2B و4B وGemma 4 E2B وE4B وGranite 4.2 3B وMinistral 3 3B نماذج مفتوحة حديثة في نطاق 1 إلى 4 مليارات معامل، وكلها مدرجة بترخيص Apache-2.0. اختر واحداً حسب فئة ذاكرة هاتفك، وحمّل نسخة GGUF أو LiteRT التي يقدمها تطبيقك، وابدأ بحجم أصغر مما تظن أنك تحتاجه. لم تختبرها PromptQuorum على هاتف.
+- هل يمكنني تشغيل Qwen4 على هاتف أندرويد؟
+- ليس اليوم. يضم Qwen4-35B-A3B، الذي صدر في 4 ديسمبر 2026 في مستودع QwenLM الرسمي، 35 مليار معامل إجمالاً و3 مليارات نشطة، ويبلغ تنزيله على Ollama نحو 37 غيغابايت. ما زالت كل الأوزان تحتاج إلى الذاكرة، لذلك يلزم حاسوب أو خادم. لم نجد نموذج Qwen4 صغيراً؛ وفي المصادر التي قرأناها تعدّ Qwen3.5 من 0.8B إل
+- هل Gemma 4 12B نموذج للهواتف؟
+- على أكبر الهواتف فقط. تدرج Ollama حجم Gemma 4 12B بين 7.7 و8.0 غيغابايت، وهو أكثر مما تستطيع معظم هواتف 8 غيغابايت تفريغه بعد تحميل أندرويد. أما Gemma 4 E2B وE4B فهما الحجمان اللذان تذكرهما Google في AICore Developer Preview.
+- **2025년 이후 공개된 소형 오픈 모델 가운데 스마트폰이 담을 수 있는 10억~40억 파라미터 구간의 모델이 여럿 있으며, 아래 모델은 모두 Apache-2.0으로 표기되어 있습니다.** Qwen3.5 0.8B, 2B, 4B는 2026년 2월 27일과 28일에 Hugging Face에 올라왔고, Gemma 4 E2B와 E4B는 2026년 3월 2일, IBM Granite 4.2 3B는 2026년 8월 7일, Ministral 3 3B는 2025년 10월 31일에 올라왔습니다. 크기는 Ollama가 각 태그에 표시한 다운로드 크기
+- **더 큰 신규 모델은 들어가지 않습니다.** 2026년 12월 4일 공개된 Qwen4-35B-A3B는 전체 350억 파라미터(활성 30억)이고 Ollama에서 약 37 GB이므로 컴퓨터나 서버에 맞습니다. Gemma 4 12B는 7.7~8.0 GB로 표시되어 있어 기껏해야 16 GB 스마트폰용입니다. 확인한 출처에서는 소형 Qwen4 모델을 찾지 못했습니다.
+- Qwen3.5 0.8B·2B·4B, Gemma 4 E2B·E4B, Granite 4.2 3B, Ministral 3 3B는 스마트폰이 담을 수 있는 10억~40억 파라미터 구간의 최근 오픈 모델입니다.
+- 새로운 소형 모델이 RAM 구간을 바꾸지는 않습니다. 이미 가진 구간 안에서 더 나은 선택지를 줄 뿐입니다.
+- 컨텍스트 길이는 모델의 최대값이며, 스마트폰에서는 여유 메모리 때문에 실제로 쓸 수 있는 길이가 그보다 훨씬 짧습니다. PromptQuorum은 이 모델들을 스마트폰에서 테스트하지 않았으며, 크기·컨텍스트·라이선스는 Ollama 라이브러리와 Hugging Face 모델 카드에서 가져왔습니다.
+- [Ollama 모델 라이브러리](https://ollama.com/library), Hugging Face 모델 카드, [Qwen4 저장소](https://github.com/QwenLM/Qwen4) — Qwen3.5, Gemma 4, Granite 4.2, Ministral 3, Qwen4의 다운로드 크기, 컨텍스트 길이, 라이선스, 공개일(2026년 12월 12일 확인).
+- Android 스마트폰에서 시험해 볼 만한 새로운 소형 모델은 무엇입니까?
+- Qwen3.5 0.8B·2B·4B, Gemma 4 E2B·E4B, Granite 4.2 3B, Ministral 3 3B는 10억~40억 파라미터 구간의 최근 오픈 모델이며 모두 Apache-2.0으로 표기되어 있습니다. 스마트폰의 RAM 구간에 맞춰 하나를 고르고, 앱이 제공하는 GGUF 또는 LiteRT 버전을 불러오며, 필요하다고 생각하는 크기보다 한 단계 작은 것으로 시작하십시오. PromptQuorum은 스마트폰에서 테스트하지 않았습니다.
+- Android 스마트폰에서 Qwen4를 실행할 수 있습니까?
+- 현재는 불가능합니다. QwenLM 공식 저장소에 2026년 12월 4일 공개된 Qwen4-35B-A3B는 전체 350억 파라미터에 활성 30억이며 Ollama 다운로드는 약 37 GB입니다. 모든 가중치가 여전히 메모리에 올라가야 하므로 컴퓨터나 서버가 필요합니다. 소형 Qwen4 모델은 찾지 못했으며, 확인한 출처에서 스마트폰 크기의 Qwen 모델은 Qwen3.5 0.8B~4B입니다.
+- Gemma 4 12B는 스마트폰용 모델입니까?
+- 가장 큰 스마트폰에서만 가능합니다. Ollama는 Gemma 4 12B를 7.7~8.0 GB로 표시하며, 이는 Android를 불러온 뒤 대부분의 8 GB 스마트폰이 비울 수 있는 양보다 큽니다. Google이 AICore Developer Preview에서 언급한 크기는 Gemma 4 E2B와 E4B입니다.
