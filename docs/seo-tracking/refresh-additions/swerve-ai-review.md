@@ -36,3 +36,209 @@
 - **오프라인 또는 온디바이스 채팅이 필요한 사람.** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 캐릭터를 내 컴퓨터에서 실행했지만 서비스를 종료했습니다. 오픈소스 선택지는 [RisuAI](/ko/power-local-llm/risuai-review)를 참고하세요.
 - 내 하드웨어에서 캐릭터를 쓰고 싶다면 [RisuAI](/ko/power-local-llm/risuai-review)와 [Agnai](/ko/power-local-llm/agnai-review)(둘 다 오픈소스)를 써 보세요. [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 서비스를 종료했습니다.
 - [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.
+
+## 2026-12-12 (vs HEAD)
+- **Swerve: AI Chat & Stories is an iPhone app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.35.0, updated December 11, 2026, from public sources only, without hand
+- Version reviewed: 1.35.0, as shown on the [App Store listing](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).
+- **Swerve is distributed through the Apple App Store as an iPhone-only app.** The download is 126.6 MB and free, with in-app purchases.
+- 1.35.0 / December 11, 2026
+- **The privacy notice, last updated November 23, 2026, says Swerve collects names, email addresses and usernames, plus IP address, device and app IDs, app activity and crash reports.** Payments run through Apple and RevenueCat, and signing in with Facebook or X can share profile details such as name,
+- **The November 23, 2026 version of the notice also lists geolocation data and audio, electronic, visual or similar information among the categories of personal information the company says it disclosed to third parties for business purposes in the preceding twelve months.** The notice does not say w
+- What is the latest version of Swerve and when was it updated?
+- The iTunes lookup data for the App Store listing showed version 1.35.0, released on December 11, 2026, with the release note "Bug fixes and performance improvements." That was read on December 12, 2026, and it is the version this review covers. The last upstream update is under a month old, so the a
+- Has the Swerve privacy notice changed recently?
+- Yes. The privacy notice on getswerve.com now shows November 23, 2026 as its last-updated date, newer than the June 19, 2026 version this review first covered. It still lists ad networks and AI platforms among the third parties that receive personal information and still names no AI provider. The Saf
+- Who makes Swerve and where is the company based?
+- Swerve is published by MSPW Labs, Inc. The privacy notice and terms give an address in Palo Alto, California, and the website\'s about page names Y Combinator. Those are the company\'s own statements; this review did not verify funding or ownership.
+- **Swerve: AI Chat & Stories ist eine iPhone-App für KI-Charakter-Chats und verzweigte Geschichten, kostenlos ladbar mit In-App-Käufen und ohne gefundenes öffentliches Repository; sie läuft als Online-Dienst statt als lokale KI.** Geprüfte Version: 1.35.0, aktualisiert am 11. Dezember 2026, nur aus ö
+- Geprüfte Version: 1.35.0, wie im [App-Store-Eintrag](https://apps.apple.com/de/app/swerve-ai-chat-stories/id6754301136) angezeigt.
+- **Swerve wird über den Apple App Store als reine iPhone-App vertrieben.** Der Download ist 126,6 MB groß und kostenlos, mit In-App-Käufen.
+- 1.35.0 / 11. Dezember 2026
+- **Laut Datenschutzhinweis (zuletzt aktualisiert am 23. November 2026) erhebt Swerve Namen, E-Mail-Adressen und Benutzernamen sowie IP-Adresse, Geräte- und App-Kennungen, App-Aktivität und Absturzberichte.** Zahlungen laufen über Apple und RevenueCat; bei der Anmeldung mit Facebook oder X können Prof
+- **Die Fassung des Datenschutzhinweises vom 23. November 2026 nennt außerdem Standortdaten sowie Audio-, elektronische, visuelle oder ähnliche Informationen unter den Kategorien personenbezogener Daten, die das Unternehmen nach eigener Angabe in den vorangegangenen zwölf Monaten für geschäftliche Zwe
+- Was ist die neueste Version von Swerve und wann wurde sie aktualisiert?
+- Die iTunes-Lookup-Daten zum App-Store-Eintrag zeigten Version 1.35.0, veröffentlicht am 11. Dezember 2026, mit der Versionsnotiz „Bug fixes and performance improvements“. Das wurde am 12. Dezember 2026 abgerufen; diese Rezension bezieht sich auf diese Version. Das letzte Update des Herstellers ist w
+- Hat sich der Datenschutzhinweis von Swerve kürzlich geändert?
+- Ja. Der Datenschutzhinweis auf getswerve.com nennt jetzt den 23. November 2026 als Datum der letzten Aktualisierung, neuer als die Fassung vom 19. Juni 2026, auf der diese Rezension zuerst beruhte. Er nennt weiterhin Werbenetzwerke und KI-Plattformen unter den Dritten, die personenbezogene Daten erh
+- Wer steckt hinter Swerve und wo sitzt das Unternehmen?
+- Swerve wird von MSPW Labs, Inc. herausgegeben. Datenschutzhinweis und Nutzungsbedingungen nennen eine Adresse in Palo Alto, Kalifornien, und die Über-uns-Seite der Website nennt Y Combinator. Das sind eigene Angaben des Unternehmens; Finanzierung und Eigentumsverhältnisse hat diese Rezension nicht g
+- **Swerve: AI Chat & Stories est une appli iPhone de chat avec personnages IA et d’histoires à embranchements, gratuite à télécharger avec achats intégrés, sans dépôt public trouvé, en service en ligne et non en IA locale.** Version 1.35.0 (11 décembre 2026), sources publiques, sans essais pratiques.
+- Version testée : 1.35.0, telle qu’affichée sur la [fiche App Store](https://apps.apple.com/fr/app/swerve-ai-chat-stories/id6754301136).
+- **Swerve est distribuée via l’Apple App Store, uniquement pour iPhone.** Le téléchargement pèse 126,6 Mo et il est gratuit, avec des achats intégrés.
+- 1.35.0 / 11 décembre 2026
+- **Selon l’avis de confidentialité, mis à jour pour la dernière fois le 23 novembre 2026, Swerve collecte noms, adresses e-mail et noms d’utilisateur, ainsi que l’adresse IP, les identifiants d’appareil et d’application, l’activité dans l’application et les rapports de plantage.** Les paiements passe
+- **La version de l’avis du 23 novembre 2026 cite aussi les données de géolocalisation et les informations audio, électroniques, visuelles ou similaires parmi les catégories de données personnelles que la société dit avoir communiquées à des tiers à des fins commerciales au cours des douze derniers mo
+- Quelle est la dernière version de Swerve et quand a-t-elle été mise à jour ?
+- Les données de recherche iTunes de la fiche App Store indiquaient la version 1.35.0, publiée le 11 décembre 2026, avec la note de version « Bug fixes and performance improvements ». Elles ont été lues le 12 décembre 2026, et c’est la version couverte par ce test. La dernière mise à jour de l’éditeur
+- L’avis de confidentialité de Swerve a-t-il changé récemment ?
+- Oui. L’avis de confidentialité de getswerve.com affiche désormais le 23 novembre 2026 comme date de dernière mise à jour, plus récente que la version du 19 juin 2026 sur laquelle ce test s’appuyait d’abord. Il cite toujours les régies publicitaires et les plateformes d’IA parmi les tiers qui reçoive
+- Qui édite Swerve et où la société est-elle basée ?
+- Swerve est éditée par MSPW Labs, Inc. L’avis de confidentialité et les conditions donnent une adresse à Palo Alto, en Californie, et la page « À propos » du site cite Y Combinator. Ce sont des déclarations de la société ; ce test n’a vérifié ni le financement ni l’actionnariat.
+- **Swerve: AI Chat & Stories は、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhoneアプリで、ダウンロードは無料でアプリ内課金があり、公開リポジトリは見つかっていません。ローカルAIアプリではなく、オンラインサービスです。** App Storeの掲載情報によると、iOS 18.0以降が必要です。このレビューはバージョン1.35.0（最終更新日：2026年12月11日）が対象で、公開されている掲載情報、公式サイト、プライバシー通知、利用規約に基づいており、実機での検証は行っていません。
+- レビュー対象バージョン：1.35.0（[App Storeの掲載情報](https://apps.apple.com/jp/app/swerve-ai-chat-stories/id6754301136)に表示）。
+- **SwerveはApple App Store経由で配布されるiPhone専用アプリです。** ダウンロードサイズは126.6 MBで、無料（アプリ内課金あり）です。
+- **プライバシー通知（最終更新日：2026年11月23日）によると、Swerveは氏名、メールアドレス、ユーザー名のほか、IPアドレス、デバイスID・アプリID、アプリの利用状況、クラッシュレポートを収集します。** 決済はAppleとRevenueCat経由で処理され、FacebookやXでログインすると、氏名、メール、友達リスト、写真などのプロフィール情報が共有される場合があります。
+- **2026年11月23日付のプライバシー通知は、過去12か月間に事業目的で第三者に開示したと同社が述べる個人情報のカテゴリーに、位置情報と、音声・電子・視覚などに関する情報も挙げています。** 通知には、アプリが正確な位置情報や録音を収集するかどうかは書かれていません。気になる場合は[support@getswerve.com](mailto:support@getswerve.com)に問い合わせてください。このレビューではネットワーク通信は調べていません。
+- Swerveの最新バージョンはいつ更新されましたか？
+- App Store掲載情報のiTunes検索データでは、バージョン1.35.0が2026年12月11日にリリースされており、リリースノートは「Bug fixes and performance improvements」でした。2026年12月12日に確認したもので、このレビューが対象とするバージョンです。開発元の最終更新から1か月たっていないため、アプリは活発に保守されています。
+- Swerveのプライバシー通知は最近変わりましたか？
+- はい。getswerve.comのプライバシー通知の最終更新日は2026年11月23日となっており、このレビューが最初に対象とした2026年6月19日版より新しくなっています。個人情報を受け取る第三者として広告ネットワークとAIプラットフォームが引き続き挙げられており、AIプロバイダー名は引き続き示されていません。セーフティセンターのページは引き続き2026年5月25日付です。
+- Swerveを提供しているのは誰で、会社はどこにありますか？
+- SwerveはMSPW Labs, Inc.が提供しています。プライバシー通知と利用規約にはカリフォルニア州パロアルトの住所が記載され、公式サイトの会社紹介ページにはY Combinatorの名前があります。これらは会社自身の記載であり、このレビューでは資金調達や所有関係は確認していません。
+- **Swerve: AI Chat & Stories 是一款用于与AI角色聊天并游玩分支故事的iPhone应用，可免费下载并含应用内购买，未找到公开代码仓库；它是在线服务，而非本地AI应用。** 根据App Store页面，它需要iOS 18.0或更高版本。本评测针对1.35.0版本（最后更新于2026年12月11日），依据公开的页面、官网、隐私声明和条款，并非实际上手测试。
+- 评测版本：1.35.0，见[App Store页面](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)。
+- **Swerve通过Apple App Store分发，仅支持iPhone。** 下载大小为126.6 MB，免费下载，含应用内购买。
+- **隐私声明（最后更新于2026年11月23日）称，Swerve会收集姓名、电子邮件地址和用户名，以及IP地址、设备与应用标识符、应用活动和崩溃报告。** 付款通过Apple和RevenueCat处理；使用Facebook或X登录时，可能会共享姓名、邮箱、好友列表和头像等资料。
+- **2026年11月23日版隐私声明还把地理位置数据，以及音频、电子、视觉或类似信息，列入公司称在过去十二个月内出于业务目的向第三方披露的个人信息类别。** 声明没有说明应用是否收集精确位置或录音；如果你在意，请联系[support@getswerve.com](mailto:support@getswerve.com)。本评测未检查网络流量。
+- App Store页面的iTunes查询数据显示版本为1.35.0，发布于2026年12月11日，更新说明为“Bug fixes and performance improvements”。该数据读取于2026年12月12日，也是本评测对应的版本。开发者最近一次更新距今不到一个月，说明应用仍在积极维护。
+- 有。getswerve.com上的隐私声明现在显示最后更新于2026年11月23日，比本评测最初依据的2026年6月19日版本更新。它仍把广告网络和AI平台列为接收个人信息的第三方，仍未说明AI提供方。安全中心页面仍显示2026年5月25日。
+- Swerve由MSPW Labs, Inc.发布。隐私声明和条款给出了加利福尼亚州帕洛阿尔托的地址，官网“关于”页面提到了Y Combinator。这些是公司自己的说法；本评测未核实其融资或所有权。
+- **Swerve: AI Chat & Stories es una app para iPhone de chat con personajes de IA e historias ramificadas, de descarga gratuita con compras en la app, sin repositorio público encontrado, servicio en línea, no IA local.** Versión 1.35.0 (11 de diciembre de 2026), fuentes públicas, sin pruebas prácticas
+- Versión analizada: 1.35.0, tal como aparece en la [ficha de la App Store](https://apps.apple.com/es/app/swerve-ai-chat-stories/id6754301136).
+- **Swerve se distribuye a través de la App Store de Apple como app solo para iPhone.** La descarga pesa 126,6 MB y es gratuita, con compras dentro de la app.
+- 1.35.0 / 11 de diciembre de 2026
+- **Según el aviso de privacidad, actualizado por última vez el 23 de noviembre de 2026, Swerve recopila nombres, direcciones de correo y nombres de usuario, además de dirección IP, identificadores de dispositivo y de app, actividad en la app e informes de fallos.** Los pagos pasan por Apple y Revenue
+- **La versión del aviso del 23 de noviembre de 2026 también incluye los datos de geolocalización y la información de audio, electrónica, visual o similar entre las categorías de datos personales que la empresa dice haber comunicado a terceros con fines comerciales en los doce meses anteriores.** El a
+- ¿Cuál es la última versión de Swerve y cuándo se actualizó?
+- Los datos de consulta de iTunes de la ficha de la App Store mostraban la versión 1.35.0, publicada el 11 de diciembre de 2026, con la nota de versión «Bug fixes and performance improvements». Se leyeron el 12 de diciembre de 2026 y es la versión que cubre esta reseña. La última actualización del des
+- ¿Ha cambiado el aviso de privacidad de Swerve recientemente?
+- Sí. El aviso de privacidad de getswerve.com muestra ahora el 23 de noviembre de 2026 como fecha de última actualización, más reciente que la versión del 19 de junio de 2026 en la que se basó esta reseña al principio. Sigue citando a las redes publicitarias y a las plataformas de IA entre los tercero
+- ¿Quién hace Swerve y dónde está la empresa?
+- Swerve la publica MSPW Labs, Inc. El aviso de privacidad y los términos dan una dirección en Palo Alto, California, y la página «Acerca de» del sitio nombra a Y Combinator. Son declaraciones de la propia empresa; esta reseña no verificó su financiación ni su propiedad.
+- **Swerve: AI Chat & Stories é um app para iPhone de chat com personagens de IA e histórias ramificadas, de download gratuito com compras no app, sem repositório público encontrado, como serviço online e não IA local.** Versão 1.35.0 (11 de dezembro de 2026), fontes públicas, sem testes práticos.
+- Versão analisada: 1.35.0, como exibida na [página da App Store](https://apps.apple.com/br/app/swerve-ai-chat-stories/id6754301136).
+- **O Swerve é distribuído pela App Store da Apple como um app só para iPhone.** O download tem 126,6 MB e é gratuito, com compras no app.
+- 1.35.0 / 11 de dezembro de 2026
+- **Segundo o aviso de privacidade, atualizado pela última vez em 23 de novembro de 2026, o Swerve coleta nomes, endereços de e-mail e nomes de usuário, além de endereço IP, identificadores de dispositivo e de app, atividade no app e relatórios de falhas.** Os pagamentos passam pela Apple e pela Reven
+- **A versão do aviso de 23 de novembro de 2026 também inclui dados de geolocalização e informações de áudio, eletrônicas, visuais ou semelhantes entre as categorias de dados pessoais que a empresa diz ter divulgado a terceiros para fins comerciais nos doze meses anteriores.** O aviso não esclarece se
+- Qual é a versão mais recente do Swerve e quando foi atualizada?
+- Os dados de consulta do iTunes da página da App Store mostravam a versão 1.35.0, lançada em 11 de dezembro de 2026, com a nota de versão "Bug fixes and performance improvements". Foram lidos em 12 de dezembro de 2026 e é a versão coberta por esta análise. A última atualização do desenvolvedor tem me
+- O aviso de privacidade do Swerve mudou recentemente?
+- Sim. O aviso de privacidade em getswerve.com mostra agora 23 de novembro de 2026 como data da última atualização, mais recente que a versão de 19 de junho de 2026 em que esta análise se baseou no início. Ele continua citando redes de anúncios e plataformas de IA entre os terceiros que recebem dados 
+- Quem faz o Swerve e onde fica a empresa?
+- O Swerve é publicado pela MSPW Labs, Inc. O aviso de privacidade e os termos dão um endereço em Palo Alto, Califórnia, e a página "Sobre" do site cita a Y Combinator. São declarações da própria empresa; esta análise não verificou financiamento nem propriedade.
+- **Swerve: AI Chat & Stories تطبيق iPhone للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة، مجاني التنزيل مع عمليات شراء داخل التطبيق، دون مستودع عام معروف، وهو خدمة إنترنت لا ذكاء اصطناعيًا محليًا.** الإصدار 1.35.0 (11 ديسمبر 2026)، من مصادر عامة ودون اختبار عملي.
+- الإصدار الذي تغطيه المراجعة: 1.35.0 كما يظهر في [صفحة App Store](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).
+- **يُوزَّع Swerve عبر متجر Apple App Store كتطبيق لجهاز iPhone فقط.** حجم التنزيل 126.6 MB وهو مجاني مع مشتريات داخل التطبيق.
+- **وفق إشعار الخصوصية الذي حُدّث آخر مرة في 23 نوفمبر 2026، يجمع Swerve الأسماء وعناوين البريد الإلكتروني وأسماء المستخدمين، إضافة إلى عنوان IP ومعرّفات الجهاز والتطبيق ونشاط التطبيق وتقارير الأعطال.** تمر المدفوعات عبر Apple وRevenueCat، وقد يؤدي تسجيل الدخول عبر Facebook أو X إلى مشاركة بيانات المل
+- **تُدرج نسخة الإشعار المؤرخة 23 نوفمبر 2026 أيضًا بيانات الموقع الجغرافي والمعلومات الصوتية والإلكترونية والمرئية أو المشابهة ضمن فئات البيانات الشخصية التي تقول الشركة إنها كشفت عنها لأطراف ثالثة لأغراض تجارية خلال الاثني عشر شهرًا السابقة.** لا يوضح الإشعار ما إذا كان التطبيق يجمع الموقع الدقيق أو
+- ما أحدث إصدار من Swerve ومتى جرى تحديثه؟
+- أظهرت بيانات بحث iTunes الخاصة بصفحة App Store الإصدار 1.35.0 الذي صدر في 11 ديسمبر 2026، مع ملاحظة الإصدار "Bug fixes and performance improvements". قُرئت هذه البيانات في 12 ديسمبر 2026، وهذا هو الإصدار الذي تغطيه المراجعة. آخر تحديث من المطوّر عمره أقل من شهر، أي أن التطبيق يُصان بنشاط.
+- هل تغيّر إشعار الخصوصية في Swerve مؤخرًا؟
+- نعم. يعرض إشعار الخصوصية في getswerve.com الآن تاريخ آخر تحديث هو 23 نوفمبر 2026، وهو أحدث من نسخة 19 يونيو 2026 التي استندت إليها هذه المراجعة في البداية. ما زال يذكر شبكات الإعلانات ومنصات الذكاء الاصطناعي ضمن الأطراف الثالثة التي تتلقى البيانات الشخصية، وما زال لا يسمّي أي مزوّد للذكاء الاصطناعي.
+- من يصنع Swerve وأين مقر الشركة؟
+- يصدر Swerve عن MSPW Labs, Inc. يذكر إشعار الخصوصية والشروط عنوانًا في بالو ألتو بولاية كاليفورنيا، وتذكر صفحة "من نحن" في الموقع Y Combinator. هذه تصريحات الشركة نفسها؛ ولم تتحقق هذه المراجعة من التمويل أو الملكية.
+- **Swerve: AI Chat & Stories는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는 iPhone 앱으로, 무료로 내려받을 수 있고 앱 내 구매가 있으며 공개 저장소는 찾지 못했습니다. 로컬 AI 앱이 아니라 온라인 서비스입니다.** iOS 18.0 이상이 필요하며, 이 리뷰는 버전 1.35.0(2026년 12월 11일 업데이트)을 공개 자료만으로 다루고 직접 사용해 본 결과는 아닙니다.
+- 리뷰 대상 버전: 1.35.0이며 [App Store 페이지](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)에 표시된 버전입니다.
+- **Swerve는 Apple App Store를 통해 배포되는 iPhone 전용 앱입니다.** 다운로드 크기는 126.6 MB이며 무료이고 인앱 결제가 있습니다.
+- **개인정보 고지(2026년 11월 23일 마지막 업데이트)에 따르면 Swerve는 이름, 이메일 주소, 사용자 이름과 함께 IP 주소, 기기 및 앱 식별자, 앱 활동, 충돌 보고서를 수집합니다.** 결제는 Apple과 RevenueCat을 통해 처리되며, Facebook 또는 X로 로그인하면 이름, 이메일, 친구 목록, 사진 같은 프로필 정보가 공유될 수 있습니다.
+- **2026년 11월 23일자 고지는 위치 데이터와 오디오·전자·시각 등 유사한 정보도, 회사가 지난 12개월 동안 사업 목적으로 제3자에게 공개했다고 밝힌 개인정보 범주에 올려 두었습니다.** 고지에는 앱이 정확한 위치나 녹음을 수집하는지 나와 있지 않으므로, 중요하다면 [support@getswerve.com](mailto:support@getswerve.com)에 문의하십시오. 이 리뷰는 네트워크 트래픽을 점검하지 않았습니다.
+- Swerve의 최신 버전은 무엇이며 언제 업데이트되었습니까?
+- App Store 페이지의 iTunes 조회 데이터에는 2026년 12월 11일에 출시된 버전 1.35.0이 표시되었고, 릴리스 노트는 "Bug fixes and performance improvements"였습니다. 2026년 12월 12일에 확인한 값이며 이 리뷰가 다루는 버전입니다. 개발사의 마지막 업데이트가 한 달이 지나지 않았으므로 앱은 활발히 관리되고 있습니다.
+- Swerve의 개인정보 고지가 최근 바뀌었습니까?
+- 예. getswerve.com의 개인정보 고지는 이제 마지막 업데이트 날짜를 2026년 11월 23일로 표시하며, 이 리뷰가 처음 다룬 2026년 6월 19일 버전보다 새롭습니다. 개인정보를 받는 제3자로 광고 네트워크와 AI 플랫폼을 계속 나열하고 있으며, AI 제공업체 이름은 여전히 밝히지 않습니다. 안전 센터 페이지는 여전히 2026년 5월 25일로 표시됩니다.
+- Swerve는 누가 만들며 회사는 어디에 있습니까?
+- Swerve는 MSPW Labs, Inc.가 게시합니다. 개인정보 고지와 약관에는 캘리포니아주 팰로앨토 주소가 있고, 웹사이트 소개 페이지에는 Y Combinator가 언급됩니다. 이는 회사 자신의 진술이며, 이 리뷰는 투자나 소유 관계를 확인하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- **Swerve: AI Chat & Stories is an iPhone app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.35.0, updated December 11, 2026, from public sources only, without hand
+- Version reviewed: 1.35.0, as shown on the [App Store listing](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).
+- **Swerve is distributed through the Apple App Store as an iPhone-only app.** The download is 126.6 MB and free, with in-app purchases.
+- 1.35.0 / December 11, 2026
+- **The privacy notice, last updated November 23, 2026, says Swerve collects names, email addresses and usernames, plus IP address, device and app IDs, app activity and crash reports.** Payments run through Apple and RevenueCat, and signing in with Facebook or X can share profile details such as name,
+- **The November 23, 2026 version of the notice also lists geolocation data and audio, electronic, visual or similar information among the categories of personal information the company says it disclosed to third parties for business purposes in the preceding twelve months.** The notice does not say w
+- What is the latest version of Swerve and when was it updated?
+- The iTunes lookup data for the App Store listing showed version 1.35.0, released on December 11, 2026, with the release note "Bug fixes and performance improvements." That was read on December 12, 2026, and it is the version this review covers. The last upstream update is under a month old, so the a
+- Has the Swerve privacy notice changed recently?
+- Yes. The privacy notice on getswerve.com now shows November 23, 2026 as its last-updated date, newer than the June 19, 2026 version this review first covered. It still lists ad networks and AI platforms among the third parties that receive personal information and still names no AI provider. The Saf
+- Who makes Swerve and where is the company based?
+- Swerve is published by MSPW Labs, Inc. The privacy notice and terms give an address in Palo Alto, California, and the website\'s about page names Y Combinator. Those are the company\'s own statements; this review did not verify funding or ownership.
+- **Swerve: AI Chat & Stories ist eine iPhone-App für KI-Charakter-Chats und verzweigte Geschichten, kostenlos ladbar mit In-App-Käufen und ohne gefundenes öffentliches Repository; sie läuft als Online-Dienst statt als lokale KI.** Geprüfte Version: 1.35.0, aktualisiert am 11. Dezember 2026, nur aus ö
+- Geprüfte Version: 1.35.0, wie im [App-Store-Eintrag](https://apps.apple.com/de/app/swerve-ai-chat-stories/id6754301136) angezeigt.
+- **Swerve wird über den Apple App Store als reine iPhone-App vertrieben.** Der Download ist 126,6 MB groß und kostenlos, mit In-App-Käufen.
+- 1.35.0 / 11. Dezember 2026
+- **Laut Datenschutzhinweis (zuletzt aktualisiert am 23. November 2026) erhebt Swerve Namen, E-Mail-Adressen und Benutzernamen sowie IP-Adresse, Geräte- und App-Kennungen, App-Aktivität und Absturzberichte.** Zahlungen laufen über Apple und RevenueCat; bei der Anmeldung mit Facebook oder X können Prof
+- **Die Fassung des Datenschutzhinweises vom 23. November 2026 nennt außerdem Standortdaten sowie Audio-, elektronische, visuelle oder ähnliche Informationen unter den Kategorien personenbezogener Daten, die das Unternehmen nach eigener Angabe in den vorangegangenen zwölf Monaten für geschäftliche Zwe
+- Was ist die neueste Version von Swerve und wann wurde sie aktualisiert?
+- Die iTunes-Lookup-Daten zum App-Store-Eintrag zeigten Version 1.35.0, veröffentlicht am 11. Dezember 2026, mit der Versionsnotiz „Bug fixes and performance improvements“. Das wurde am 12. Dezember 2026 abgerufen; diese Rezension bezieht sich auf diese Version. Das letzte Update des Herstellers ist w
+- Hat sich der Datenschutzhinweis von Swerve kürzlich geändert?
+- Ja. Der Datenschutzhinweis auf getswerve.com nennt jetzt den 23. November 2026 als Datum der letzten Aktualisierung, neuer als die Fassung vom 19. Juni 2026, auf der diese Rezension zuerst beruhte. Er nennt weiterhin Werbenetzwerke und KI-Plattformen unter den Dritten, die personenbezogene Daten erh
+- Wer steckt hinter Swerve und wo sitzt das Unternehmen?
+- Swerve wird von MSPW Labs, Inc. herausgegeben. Datenschutzhinweis und Nutzungsbedingungen nennen eine Adresse in Palo Alto, Kalifornien, und die Über-uns-Seite der Website nennt Y Combinator. Das sind eigene Angaben des Unternehmens; Finanzierung und Eigentumsverhältnisse hat diese Rezension nicht g
+- **Swerve: AI Chat & Stories est une appli iPhone de chat avec personnages IA et d’histoires à embranchements, gratuite à télécharger avec achats intégrés, sans dépôt public trouvé, en service en ligne et non en IA locale.** Version 1.35.0 (11 décembre 2026), sources publiques, sans essais pratiques.
+- Version testée : 1.35.0, telle qu’affichée sur la [fiche App Store](https://apps.apple.com/fr/app/swerve-ai-chat-stories/id6754301136).
+- **Swerve est distribuée via l’Apple App Store, uniquement pour iPhone.** Le téléchargement pèse 126,6 Mo et il est gratuit, avec des achats intégrés.
+- 1.35.0 / 11 décembre 2026
+- **Selon l’avis de confidentialité, mis à jour pour la dernière fois le 23 novembre 2026, Swerve collecte noms, adresses e-mail et noms d’utilisateur, ainsi que l’adresse IP, les identifiants d’appareil et d’application, l’activité dans l’application et les rapports de plantage.** Les paiements passe
+- **La version de l’avis du 23 novembre 2026 cite aussi les données de géolocalisation et les informations audio, électroniques, visuelles ou similaires parmi les catégories de données personnelles que la société dit avoir communiquées à des tiers à des fins commerciales au cours des douze derniers mo
+- Quelle est la dernière version de Swerve et quand a-t-elle été mise à jour ?
+- Les données de recherche iTunes de la fiche App Store indiquaient la version 1.35.0, publiée le 11 décembre 2026, avec la note de version « Bug fixes and performance improvements ». Elles ont été lues le 12 décembre 2026, et c’est la version couverte par ce test. La dernière mise à jour de l’éditeur
+- L’avis de confidentialité de Swerve a-t-il changé récemment ?
+- Oui. L’avis de confidentialité de getswerve.com affiche désormais le 23 novembre 2026 comme date de dernière mise à jour, plus récente que la version du 19 juin 2026 sur laquelle ce test s’appuyait d’abord. Il cite toujours les régies publicitaires et les plateformes d’IA parmi les tiers qui reçoive
+- Qui édite Swerve et où la société est-elle basée ?
+- Swerve est éditée par MSPW Labs, Inc. L’avis de confidentialité et les conditions donnent une adresse à Palo Alto, en Californie, et la page « À propos » du site cite Y Combinator. Ce sont des déclarations de la société ; ce test n’a vérifié ni le financement ni l’actionnariat.
+- **Swerve: AI Chat & Stories は、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhoneアプリで、ダウンロードは無料でアプリ内課金があり、公開リポジトリは見つかっていません。ローカルAIアプリではなく、オンラインサービスです。** App Storeの掲載情報によると、iOS 18.0以降が必要です。このレビューはバージョン1.35.0（最終更新日：2026年12月11日）が対象で、公開されている掲載情報、公式サイト、プライバシー通知、利用規約に基づいており、実機での検証は行っていません。
+- レビュー対象バージョン：1.35.0（[App Storeの掲載情報](https://apps.apple.com/jp/app/swerve-ai-chat-stories/id6754301136)に表示）。
+- **SwerveはApple App Store経由で配布されるiPhone専用アプリです。** ダウンロードサイズは126.6 MBで、無料（アプリ内課金あり）です。
+- **プライバシー通知（最終更新日：2026年11月23日）によると、Swerveは氏名、メールアドレス、ユーザー名のほか、IPアドレス、デバイスID・アプリID、アプリの利用状況、クラッシュレポートを収集します。** 決済はAppleとRevenueCat経由で処理され、FacebookやXでログインすると、氏名、メール、友達リスト、写真などのプロフィール情報が共有される場合があります。
+- **2026年11月23日付のプライバシー通知は、過去12か月間に事業目的で第三者に開示したと同社が述べる個人情報のカテゴリーに、位置情報と、音声・電子・視覚などに関する情報も挙げています。** 通知には、アプリが正確な位置情報や録音を収集するかどうかは書かれていません。気になる場合は[support@getswerve.com](mailto:support@getswerve.com)に問い合わせてください。このレビューではネットワーク通信は調べていません。
+- Swerveの最新バージョンはいつ更新されましたか？
+- App Store掲載情報のiTunes検索データでは、バージョン1.35.0が2026年12月11日にリリースされており、リリースノートは「Bug fixes and performance improvements」でした。2026年12月12日に確認したもので、このレビューが対象とするバージョンです。開発元の最終更新から1か月たっていないため、アプリは活発に保守されています。
+- Swerveのプライバシー通知は最近変わりましたか？
+- はい。getswerve.comのプライバシー通知の最終更新日は2026年11月23日となっており、このレビューが最初に対象とした2026年6月19日版より新しくなっています。個人情報を受け取る第三者として広告ネットワークとAIプラットフォームが引き続き挙げられており、AIプロバイダー名は引き続き示されていません。セーフティセンターのページは引き続き2026年5月25日付です。
+- Swerveを提供しているのは誰で、会社はどこにありますか？
+- SwerveはMSPW Labs, Inc.が提供しています。プライバシー通知と利用規約にはカリフォルニア州パロアルトの住所が記載され、公式サイトの会社紹介ページにはY Combinatorの名前があります。これらは会社自身の記載であり、このレビューでは資金調達や所有関係は確認していません。
+- **Swerve: AI Chat & Stories 是一款用于与AI角色聊天并游玩分支故事的iPhone应用，可免费下载并含应用内购买，未找到公开代码仓库；它是在线服务，而非本地AI应用。** 根据App Store页面，它需要iOS 18.0或更高版本。本评测针对1.35.0版本（最后更新于2026年12月11日），依据公开的页面、官网、隐私声明和条款，并非实际上手测试。
+- 评测版本：1.35.0，见[App Store页面](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)。
+- **Swerve通过Apple App Store分发，仅支持iPhone。** 下载大小为126.6 MB，免费下载，含应用内购买。
+- **隐私声明（最后更新于2026年11月23日）称，Swerve会收集姓名、电子邮件地址和用户名，以及IP地址、设备与应用标识符、应用活动和崩溃报告。** 付款通过Apple和RevenueCat处理；使用Facebook或X登录时，可能会共享姓名、邮箱、好友列表和头像等资料。
+- **2026年11月23日版隐私声明还把地理位置数据，以及音频、电子、视觉或类似信息，列入公司称在过去十二个月内出于业务目的向第三方披露的个人信息类别。** 声明没有说明应用是否收集精确位置或录音；如果你在意，请联系[support@getswerve.com](mailto:support@getswerve.com)。本评测未检查网络流量。
+- App Store页面的iTunes查询数据显示版本为1.35.0，发布于2026年12月11日，更新说明为“Bug fixes and performance improvements”。该数据读取于2026年12月12日，也是本评测对应的版本。开发者最近一次更新距今不到一个月，说明应用仍在积极维护。
+- 有。getswerve.com上的隐私声明现在显示最后更新于2026年11月23日，比本评测最初依据的2026年6月19日版本更新。它仍把广告网络和AI平台列为接收个人信息的第三方，仍未说明AI提供方。安全中心页面仍显示2026年5月25日。
+- Swerve由MSPW Labs, Inc.发布。隐私声明和条款给出了加利福尼亚州帕洛阿尔托的地址，官网“关于”页面提到了Y Combinator。这些是公司自己的说法；本评测未核实其融资或所有权。
+- **Swerve: AI Chat & Stories es una app para iPhone de chat con personajes de IA e historias ramificadas, de descarga gratuita con compras en la app, sin repositorio público encontrado, servicio en línea, no IA local.** Versión 1.35.0 (11 de diciembre de 2026), fuentes públicas, sin pruebas prácticas
+- Versión analizada: 1.35.0, tal como aparece en la [ficha de la App Store](https://apps.apple.com/es/app/swerve-ai-chat-stories/id6754301136).
+- **Swerve se distribuye a través de la App Store de Apple como app solo para iPhone.** La descarga pesa 126,6 MB y es gratuita, con compras dentro de la app.
+- 1.35.0 / 11 de diciembre de 2026
+- **Según el aviso de privacidad, actualizado por última vez el 23 de noviembre de 2026, Swerve recopila nombres, direcciones de correo y nombres de usuario, además de dirección IP, identificadores de dispositivo y de app, actividad en la app e informes de fallos.** Los pagos pasan por Apple y Revenue
+- **La versión del aviso del 23 de noviembre de 2026 también incluye los datos de geolocalización y la información de audio, electrónica, visual o similar entre las categorías de datos personales que la empresa dice haber comunicado a terceros con fines comerciales en los doce meses anteriores.** El a
+- ¿Cuál es la última versión de Swerve y cuándo se actualizó?
+- Los datos de consulta de iTunes de la ficha de la App Store mostraban la versión 1.35.0, publicada el 11 de diciembre de 2026, con la nota de versión «Bug fixes and performance improvements». Se leyeron el 12 de diciembre de 2026 y es la versión que cubre esta reseña. La última actualización del des
+- ¿Ha cambiado el aviso de privacidad de Swerve recientemente?
+- Sí. El aviso de privacidad de getswerve.com muestra ahora el 23 de noviembre de 2026 como fecha de última actualización, más reciente que la versión del 19 de junio de 2026 en la que se basó esta reseña al principio. Sigue citando a las redes publicitarias y a las plataformas de IA entre los tercero
+- ¿Quién hace Swerve y dónde está la empresa?
+- Swerve la publica MSPW Labs, Inc. El aviso de privacidad y los términos dan una dirección en Palo Alto, California, y la página «Acerca de» del sitio nombra a Y Combinator. Son declaraciones de la propia empresa; esta reseña no verificó su financiación ni su propiedad.
+- **Swerve: AI Chat & Stories é um app para iPhone de chat com personagens de IA e histórias ramificadas, de download gratuito com compras no app, sem repositório público encontrado, como serviço online e não IA local.** Versão 1.35.0 (11 de dezembro de 2026), fontes públicas, sem testes práticos.
+- Versão analisada: 1.35.0, como exibida na [página da App Store](https://apps.apple.com/br/app/swerve-ai-chat-stories/id6754301136).
+- **O Swerve é distribuído pela App Store da Apple como um app só para iPhone.** O download tem 126,6 MB e é gratuito, com compras no app.
+- 1.35.0 / 11 de dezembro de 2026
+- **Segundo o aviso de privacidade, atualizado pela última vez em 23 de novembro de 2026, o Swerve coleta nomes, endereços de e-mail e nomes de usuário, além de endereço IP, identificadores de dispositivo e de app, atividade no app e relatórios de falhas.** Os pagamentos passam pela Apple e pela Reven
+- **A versão do aviso de 23 de novembro de 2026 também inclui dados de geolocalização e informações de áudio, eletrônicas, visuais ou semelhantes entre as categorias de dados pessoais que a empresa diz ter divulgado a terceiros para fins comerciais nos doze meses anteriores.** O aviso não esclarece se
+- Qual é a versão mais recente do Swerve e quando foi atualizada?
+- Os dados de consulta do iTunes da página da App Store mostravam a versão 1.35.0, lançada em 11 de dezembro de 2026, com a nota de versão "Bug fixes and performance improvements". Foram lidos em 12 de dezembro de 2026 e é a versão coberta por esta análise. A última atualização do desenvolvedor tem me
+- O aviso de privacidade do Swerve mudou recentemente?
+- Sim. O aviso de privacidade em getswerve.com mostra agora 23 de novembro de 2026 como data da última atualização, mais recente que a versão de 19 de junho de 2026 em que esta análise se baseou no início. Ele continua citando redes de anúncios e plataformas de IA entre os terceiros que recebem dados 
+- Quem faz o Swerve e onde fica a empresa?
+- O Swerve é publicado pela MSPW Labs, Inc. O aviso de privacidade e os termos dão um endereço em Palo Alto, Califórnia, e a página "Sobre" do site cita a Y Combinator. São declarações da própria empresa; esta análise não verificou financiamento nem propriedade.
+- **Swerve: AI Chat & Stories تطبيق iPhone للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة، مجاني التنزيل مع عمليات شراء داخل التطبيق، دون مستودع عام معروف، وهو خدمة إنترنت لا ذكاء اصطناعيًا محليًا.** الإصدار 1.35.0 (11 ديسمبر 2026)، من مصادر عامة ودون اختبار عملي.
+- الإصدار الذي تغطيه المراجعة: 1.35.0 كما يظهر في [صفحة App Store](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).
+- **يُوزَّع Swerve عبر متجر Apple App Store كتطبيق لجهاز iPhone فقط.** حجم التنزيل 126.6 MB وهو مجاني مع مشتريات داخل التطبيق.
+- **وفق إشعار الخصوصية الذي حُدّث آخر مرة في 23 نوفمبر 2026، يجمع Swerve الأسماء وعناوين البريد الإلكتروني وأسماء المستخدمين، إضافة إلى عنوان IP ومعرّفات الجهاز والتطبيق ونشاط التطبيق وتقارير الأعطال.** تمر المدفوعات عبر Apple وRevenueCat، وقد يؤدي تسجيل الدخول عبر Facebook أو X إلى مشاركة بيانات المل
+- **تُدرج نسخة الإشعار المؤرخة 23 نوفمبر 2026 أيضًا بيانات الموقع الجغرافي والمعلومات الصوتية والإلكترونية والمرئية أو المشابهة ضمن فئات البيانات الشخصية التي تقول الشركة إنها كشفت عنها لأطراف ثالثة لأغراض تجارية خلال الاثني عشر شهرًا السابقة.** لا يوضح الإشعار ما إذا كان التطبيق يجمع الموقع الدقيق أو
+- ما أحدث إصدار من Swerve ومتى جرى تحديثه؟
+- أظهرت بيانات بحث iTunes الخاصة بصفحة App Store الإصدار 1.35.0 الذي صدر في 11 ديسمبر 2026، مع ملاحظة الإصدار "Bug fixes and performance improvements". قُرئت هذه البيانات في 12 ديسمبر 2026، وهذا هو الإصدار الذي تغطيه المراجعة. آخر تحديث من المطوّر عمره أقل من شهر، أي أن التطبيق يُصان بنشاط.
+- هل تغيّر إشعار الخصوصية في Swerve مؤخرًا؟
+- نعم. يعرض إشعار الخصوصية في getswerve.com الآن تاريخ آخر تحديث هو 23 نوفمبر 2026، وهو أحدث من نسخة 19 يونيو 2026 التي استندت إليها هذه المراجعة في البداية. ما زال يذكر شبكات الإعلانات ومنصات الذكاء الاصطناعي ضمن الأطراف الثالثة التي تتلقى البيانات الشخصية، وما زال لا يسمّي أي مزوّد للذكاء الاصطناعي.
+- من يصنع Swerve وأين مقر الشركة؟
+- يصدر Swerve عن MSPW Labs, Inc. يذكر إشعار الخصوصية والشروط عنوانًا في بالو ألتو بولاية كاليفورنيا، وتذكر صفحة "من نحن" في الموقع Y Combinator. هذه تصريحات الشركة نفسها؛ ولم تتحقق هذه المراجعة من التمويل أو الملكية.
+- **Swerve: AI Chat & Stories는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는 iPhone 앱으로, 무료로 내려받을 수 있고 앱 내 구매가 있으며 공개 저장소는 찾지 못했습니다. 로컬 AI 앱이 아니라 온라인 서비스입니다.** iOS 18.0 이상이 필요하며, 이 리뷰는 버전 1.35.0(2026년 12월 11일 업데이트)을 공개 자료만으로 다루고 직접 사용해 본 결과는 아닙니다.
+- 리뷰 대상 버전: 1.35.0이며 [App Store 페이지](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)에 표시된 버전입니다.
+- **Swerve는 Apple App Store를 통해 배포되는 iPhone 전용 앱입니다.** 다운로드 크기는 126.6 MB이며 무료이고 인앱 결제가 있습니다.
+- **개인정보 고지(2026년 11월 23일 마지막 업데이트)에 따르면 Swerve는 이름, 이메일 주소, 사용자 이름과 함께 IP 주소, 기기 및 앱 식별자, 앱 활동, 충돌 보고서를 수집합니다.** 결제는 Apple과 RevenueCat을 통해 처리되며, Facebook 또는 X로 로그인하면 이름, 이메일, 친구 목록, 사진 같은 프로필 정보가 공유될 수 있습니다.
+- **2026년 11월 23일자 고지는 위치 데이터와 오디오·전자·시각 등 유사한 정보도, 회사가 지난 12개월 동안 사업 목적으로 제3자에게 공개했다고 밝힌 개인정보 범주에 올려 두었습니다.** 고지에는 앱이 정확한 위치나 녹음을 수집하는지 나와 있지 않으므로, 중요하다면 [support@getswerve.com](mailto:support@getswerve.com)에 문의하십시오. 이 리뷰는 네트워크 트래픽을 점검하지 않았습니다.
+- Swerve의 최신 버전은 무엇이며 언제 업데이트되었습니까?
+- App Store 페이지의 iTunes 조회 데이터에는 2026년 12월 11일에 출시된 버전 1.35.0이 표시되었고, 릴리스 노트는 "Bug fixes and performance improvements"였습니다. 2026년 12월 12일에 확인한 값이며 이 리뷰가 다루는 버전입니다. 개발사의 마지막 업데이트가 한 달이 지나지 않았으므로 앱은 활발히 관리되고 있습니다.
+- Swerve의 개인정보 고지가 최근 바뀌었습니까?
+- 예. getswerve.com의 개인정보 고지는 이제 마지막 업데이트 날짜를 2026년 11월 23일로 표시하며, 이 리뷰가 처음 다룬 2026년 6월 19일 버전보다 새롭습니다. 개인정보를 받는 제3자로 광고 네트워크와 AI 플랫폼을 계속 나열하고 있으며, AI 제공업체 이름은 여전히 밝히지 않습니다. 안전 센터 페이지는 여전히 2026년 5월 25일로 표시됩니다.
+- Swerve는 누가 만들며 회사는 어디에 있습니까?
+- Swerve는 MSPW Labs, Inc.가 게시합니다. 개인정보 고지와 약관에는 캘리포니아주 팰로앨토 주소가 있고, 웹사이트 소개 페이지에는 Y Combinator가 언급됩니다. 이는 회사 자신의 진술이며, 이 리뷰는 투자나 소유 관계를 확인하지 않았습니다.
