@@ -1,0 +1,467 @@
+
+## 2026-12-12 (vs origin/main)
+- **Orca is a free, open-source (MIT) desktop "agent IDE" from Stably AI at [orca.dev](https://orca.dev) that runs many CLI coding agents in parallel, each in its own git worktree, on macOS, Windows, and Linux.** It works with the agents you already pay for (Claude Code, Codex, OpenCode, Grok, and any
+- The GitHub repository has roughly ${ST.en('orca')} stars and was created in March 2026, so the project is under a year old
+- Per its documentation, Orca itself runs no LLM: it launches the CLI agents you install and sign in to
+- Orca Bots, labeled Beta in release notes, take requests from chat, Slack, GitHub, Linear, or a schedule and work on your own computer
+- Company: Stably AI, the trade name of Lovecast Inc. with a San Francisco, California business address per the privacy policy; the website says "Backed by Y Combinator"
+- Agents: the README lists 34 named agents, including Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose, and Qwen Code, and says any CLI agent works
+- What it is not: Orca ships no LLM and hosts no agents of its own, so agent subscriptions and API keys are a separate cost
+- Per the [README](https://github.com/stablyai/orca), the [documentation](https://orca.dev/docs), and the [website](https://orca.dev), Orca\'s main features fall into seven groups.
+- **Orca Bots** — a bot keeps its own memory and takes requests from chat, Slack, GitHub, Linear, or a schedule, runs on your Claude Code or Codex sign-in, and works only while its computer is awake ([docs](https://orca.dev/docs/bots))
+- **Orca installs from a downloaded installer or package on every desktop OS and from the app stores on iOS and Android**, per the [GitHub release](https://github.com/stablyai/orca/releases/latest) assets and the [install guide](https://orca.dev/docs/install).
+- x64 or ARM64 EXE installer from [GitHub Releases](https://github.com/stablyai/orca/releases/latest)
+- Beta: [Orca on the App Store](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- Beta: [Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) or APK
+- The current version is **1.4.308**, and the last update is December 12, 2026, per [GitHub Releases](https://github.com/stablyai/orca/releases). No stale-project warning applies. The install guide says macOS 13.4 or later is required.
+- Mobile and remote connections can pass through relay infrastructure run for Orca on Cloudflare Workers and Durable Objects, which the policy says uses US and Hong Kong regions; phone pairing can also be set to local network or Tailscale only ([mobile docs](https://orca.dev/docs/mobile)); push notifi
+- Agents are launched with their permission-bypass flags by default, so they can act without confirming each shell command; the [documentation](https://orca.dev/docs/agents/supported) says to choose Manual under Settings → Agents → Agent Permissions unless you want that
+- Bots reached from Slack, GitHub, or Linear need an Orca sign-in, and Orca Cloud holds a request for up to a day until your computer picks it up, with some text such as webhook bodies kept up to 7 days, per the [bot security page](https://orca.dev/docs/bots/security)
+- Besides the Settings switch, telemetry can be disabled with `DO_NOT_TRACK=1` or `ORCA_TELEMETRY_DISABLED=1`, per the [telemetry documentation](https://orca.dev/docs/telemetry)
+- Cloud VMs: you bring the provider and pay that provider; the [documentation](https://orca.dev/docs/ways-to-run) says Orca does not sell managed VPS hosting
+- You want models to run on your own hardware by default: Orca runs no LLM, and local-model support depends on the agent you connect; see [OpenCode](/power-local-llm/opencode-review) or [Goose](/power-local-llm/goose-review) for agents with documented local-model paths
+- You need all traffic to stay off third-party infrastructure: agent providers receive your context, and relay pairing or bot connectors use Orca services
+- **[MyAgents](https://myagents.io)** — a free Apache-2.0 desktop workbench for macOS and Windows that schedules recurring agent tasks, connects agents to Feishu, DingTalk, and Telegram, and links your own computers; Orca instead centers on git worktrees, line-level diff review, and iOS and Android ap
+- **[OpenCode](https://opencode.ai)** — a terminal-first open-source coding agent supporting many model providers, including local models; it is also on Orca\'s agent list, so the two are complementary rather than rivals. See the [OpenCode review](/power-local-llm/opencode-review).
+- Not by itself. Orca includes no LLM and the documentation checked describes no local-inference mode; where the model runs depends on the agent you launch. [OpenCode](/power-local-llm/opencode-review) and [Goose](/power-local-llm/goose-review) document local-model setups. PromptQuorum has not tested 
+- The README lists 34 named agents, including Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline, and Qwen Code, and says any agent that runs in a terminal works. You supply each agent\'s subscription or key.
+- Is Orca free and open source?
+- Yes. Orca is MIT-licensed and the website calls it free and open source. No paid Orca tier was found. You pay your agent providers, and your own cloud provider if you use a cloud VM.
+- The source is public, macOS builds are signed and notarized, and Windows builds are signed through SignPath. Note that agents start with permission-bypass flags by default, so switch to Manual if you want approval prompts. PromptQuorum has not audited the code or tested what the app transmits.
+- Bots are agents with their own memory that you ask through chat, Slack, GitHub, Linear, or a schedule. They run on a computer you choose, using your Claude Code, Codex, or other agent sign-in, so their work counts against that plan. Release notes labeled them Beta.
+- Yes. The [plugin catalog](https://orca.dev/plugins) offers themes, editors, language packs, and panels, from both Stably AI and community publishers. These are third-party code in part, so check the publisher before installing; PromptQuorum has not tested any.
+- Does Orca work with Feishu or Lark?
+- Only as a beta with limits. The repository has a [Feishu / Lark connector guide](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md) that requires an allowlist flag for your account, and the v1.4.305 release notes describe the Lark connector as behind a disabled build swi
+- Can Orca run on a remote server?
+- Yes. You can work over SSH, pair a self-hosted Remote Orca Server, or use a cloud VM from your own provider. The machine is yours; Orca does not sell hosting. Agents keep running when your laptop sleeps.
+- Use `brew install --cask stablyai/orca/orca`. The README warns that the bare name `orca` is an unrelated Plotly cask and that the release-candidate cask `orca@rc` conflicts with the stable one.
+- Does Orca run on Linux and Windows?
+- Yes. Releases include AppImage, DEB, and RPM packages for x64 and arm64 on Linux, and EXE installers for x64 and ARM64 on Windows. On Linux the Orca CLI is installed as `orca-ide`, because GNOME\'s screen reader already uses the name `orca`.
+- What are alternatives to Orca?
+- For a desktop workbench that schedules agent tasks, see [MyAgents](/power-local-llm/myagents-review) (macOS and Windows). If you want a single agent rather than a workspace for many, see [OpenCode](/power-local-llm/opencode-review) or [Goose](/power-local-llm/goose-review), which Orca can also run.
+- Often. The [releases page](https://github.com/stablyai/orca/releases) shows stable releases up to v1.4.308 on December 12, 2026, sometimes several per day, and the repository was created on March 17, 2026.
+- Confirms the current version (1.4.308), its publication date, and the release assets per platform.
+- https://orca.dev/docs/bots/security
+- Where bots run, their triggers, and what passes through Orca Cloud.
+- https://orca.dev/docs/agents/supported
+- Default permission flags for supported agents.
+- https://orca.dev/docs/ways-to-run
+- SSH, Remote Orca Server, and cloud VM, and who pays for the machine.
+- Community and official plugins.
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- Feishu / Lark connector beta guide
+- Requirements for the Feishu and Lark connector.
+- [OpenCode Review](/power-local-llm/opencode-review) — a terminal-first open-source coding agent supporting many model providers.
+- **Orca ist eine kostenlose, quelloffene (MIT) Desktop-„Agenten-IDE“ von Stably AI unter [orca.dev](https://orca.dev), die viele CLI-Coding-Agenten parallel ausführt, jeweils in einem eigenen Git-Worktree, auf macOS, Windows und Linux.** Sie arbeitet mit den Agenten, für die Sie ohnehin zahlen (Claud
+- Das GitHub-Repository hat rund ${ST.de('orca')} Stars und wurde im März 2026 angelegt, das Projekt ist also noch keine zwölf Monate alt
+- Laut Dokumentation führt Orca selbst kein LLM aus: Es startet die CLI-Agenten, die Sie installieren und bei denen Sie sich anmelden
+- Orca Bots, in den Release Notes als Beta gekennzeichnet, nehmen Aufträge aus Chat, Slack, GitHub, Linear oder nach Zeitplan an und arbeiten auf Ihrem eigenen Rechner
+- Unternehmen: Stably AI, laut Datenschutzerklärung der Handelsname der Lovecast Inc. mit Geschäftsadresse in San Francisco, Kalifornien; die Website nennt „Backed by Y Combinator“
+- Agenten: Das README führt 34 benannte Agenten auf, darunter Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose und Qwen Code, und erklärt, dass jede CLI-Agentenanwendung funktioniert
+- Was es nicht ist: Orca liefert kein LLM und hostet keine eigenen Agenten, Agenten-Abonnements und API-Schlüssel sind also ein separater Kostenpunkt
+- Laut [README](https://github.com/stablyai/orca), [Dokumentation](https://orca.dev/docs) und [Website](https://orca.dev) lassen sich die Hauptfunktionen von Orca in sieben Gruppen einteilen.
+- **Orca Bots** — ein Bot hat ein eigenes Gedächtnis, nimmt Aufträge aus Chat, Slack, GitHub, Linear oder nach Zeitplan an, läuft mit Ihrer Claude-Code- oder Codex-Anmeldung und arbeitet nur, solange sein Rechner wach ist ([Doku](https://orca.dev/docs/bots))
+- **Orca wird auf jedem Desktop-Betriebssystem über einen heruntergeladenen Installer oder ein Paket installiert, unter iOS und Android über die App Stores**, laut den Assets des [GitHub-Releases](https://github.com/stablyai/orca/releases/latest) und der [Installationsanleitung](https://orca.dev/docs/
+- x64- oder ARM64-EXE von [GitHub Releases](https://github.com/stablyai/orca/releases/latest)
+- Beta: [Orca im App Store](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- Beta: [Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) oder APK
+- Die aktuelle Version ist **1.4.308**, das letzte Update stammt vom 12. Dezember 2026, laut [GitHub Releases](https://github.com/stablyai/orca/releases). Eine Warnung vor einem inaktiven Projekt gilt nicht. Laut Installationsanleitung ist macOS 13.4 oder neuer erforderlich.
+- Mobile und Remote-Verbindungen können über eine für Orca betriebene Relay-Infrastruktur auf Cloudflare Workers und Durable Objects laufen, die laut Erklärung Regionen in den USA und Hongkong nutzt; die Smartphone-Kopplung lässt sich auch auf lokales Netzwerk oder Tailscale beschränken ([Mobile-Doku]
+- Agenten werden standardmäßig mit ihren Flags zum Umgehen von Berechtigungsabfragen gestartet und können daher ohne Bestätigung jedes Shell-Befehls handeln; die [Dokumentation](https://orca.dev/docs/agents/supported) rät, unter Settings → Agents → Agent Permissions „Manual“ zu wählen, wenn Sie das ni
+- Für Bots, die aus Slack, GitHub oder Linear angesprochen werden, ist eine Orca-Anmeldung nötig, und die Orca Cloud hält eine Anfrage bis zu einem Tag vor, bis Ihr Rechner sie abholt; manche Texte wie Webhook-Inhalte werden bis zu 7 Tage gespeichert, laut [Bot-Sicherheitsseite](https://orca.dev/docs/
+- Neben dem Schalter in den Einstellungen lässt sich die Telemetrie mit `DO_NOT_TRACK=1` oder `ORCA_TELEMETRY_DISABLED=1` deaktivieren, laut [Telemetrie-Dokumentation](https://orca.dev/docs/telemetry)
+- Cloud-VMs: Sie bringen den Anbieter selbst mit und bezahlen ihn; laut [Dokumentation](https://orca.dev/docs/ways-to-run) verkauft Orca kein verwaltetes VPS-Hosting
+- Modelle standardmäßig auf eigener Hardware laufen sollen: Orca führt kein LLM aus, und die Unterstützung lokaler Modelle hängt vom angebundenen Agenten ab; siehe [OpenCode](/de/power-local-llm/opencode-review) oder [Goose](/de/power-local-llm/goose-review) für Agenten mit dokumentiertem Weg zu lokal
+- aller Datenverkehr nicht über fremde Infrastruktur laufen darf: Agenten-Anbieter erhalten Ihren Kontext, und Relay-Kopplung oder Bot-Connectoren nutzen Orca-Dienste
+- **[MyAgents](https://myagents.io)** — ein kostenloser Apache-2.0-Desktop-Arbeitsbereich für macOS und Windows, der wiederkehrende Agenten-Aufgaben plant, Agenten mit Feishu, DingTalk und Telegram verbindet und eigene Computer koppelt; Orca setzt stattdessen auf Git-Worktrees, zeilenweises Diff-Revie
+- **[OpenCode](https://opencode.ai)** — ein terminalorientierter, quelloffener Coding-Agent mit Unterstützung für viele Modellanbieter, einschließlich lokaler Modelle; er steht ebenfalls auf der Agentenliste von Orca, die beiden ergänzen sich also eher, als dass sie konkurrieren. Siehe die [OpenCode-R
+- Kann Orca lokale LLMs nutzen?
+- Nicht von sich aus. Orca enthält kein LLM, und die geprüfte Dokumentation beschreibt keinen lokalen Inferenzmodus; wo das Modell läuft, hängt vom gestarteten Agenten ab. [OpenCode](/de/power-local-llm/opencode-review) und [Goose](/de/power-local-llm/goose-review) dokumentieren Setups mit lokalen Mod
+- Das README führt 34 benannte Agenten auf, darunter Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline und Qwen Code, und erklärt, dass jeder Agent funktioniert, der in einem Terminal läuft. Abonnement oder Schlüssel jedes Agenten stellen Sie selbst.
+- Ist Orca kostenlos und quelloffen?
+- Ja. Orca steht unter der MIT-Lizenz, und die Website nennt es kostenlos und Open Source. Eine kostenpflichtige Orca-Stufe wurde nicht gefunden. Bezahlt werden Ihre Agenten-Anbieter und bei Nutzung einer Cloud-VM Ihr eigener Cloud-Anbieter.
+- Ist die Nutzung von Orca sicher?
+- Der Quellcode ist öffentlich, die macOS-Builds sind signiert und notarisiert, die Windows-Builds über SignPath signiert. Beachten Sie, dass Agenten standardmäßig mit Flags zum Umgehen von Berechtigungsabfragen starten; wählen Sie „Manual“, wenn Sie Bestätigungen wollen. PromptQuorum hat weder den Co
+- Bots sind Agenten mit eigenem Gedächtnis, die Sie per Chat, Slack, GitHub, Linear oder nach Zeitplan beauftragen. Sie laufen auf einem Rechner Ihrer Wahl mit Ihrer Anmeldung bei Claude Code, Codex oder einem anderen Agenten, ihre Arbeit zählt also auf diesen Tarif. Die Release Notes kennzeichneten s
+- Ja. Der [Plugin-Katalog](https://orca.dev/plugins) bietet Themes, Editoren, Sprachpakete und Panels von Stably AI und aus der Community. Teils handelt es sich um Code Dritter, prüfen Sie daher vor der Installation den Anbieter; PromptQuorum hat keines getestet.
+- Funktioniert Orca mit Feishu oder Lark?
+- Nur als Beta mit Einschränkungen. Im Repository liegt eine [Anleitung zum Feishu-/Lark-Connector](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md), die eine Freischaltung für Ihr Konto voraussetzt, und die Release Notes zu v1.4.305 beschreiben den Lark-Connector als hi
+- Kann Orca auf einem entfernten Server laufen?
+- Ja. Sie können per SSH arbeiten, einen selbst gehosteten Remote Orca Server koppeln oder eine Cloud-VM Ihres eigenen Anbieters nutzen. Die Maschine gehört Ihnen; Orca verkauft kein Hosting. Agenten arbeiten weiter, wenn Ihr Laptop im Ruhezustand ist.
+- Verwenden Sie `brew install --cask stablyai/orca/orca`. Das README warnt, dass der bloße Name `orca` ein nicht zugehöriges Plotly-Cask ist und dass das Release-Candidate-Cask `orca@rc` mit dem stabilen kollidiert.
+- Läuft Orca unter Linux und Windows?
+- Ja. Die Releases enthalten für Linux AppImage-, DEB- und RPM-Pakete für x64 und arm64 sowie für Windows EXE-Installer für x64 und ARM64. Unter Linux wird die Orca-CLI als `orca-ide` installiert, weil der GNOME-Screenreader den Namen `orca` bereits belegt.
+- Welche Alternativen zu Orca gibt es?
+- Für einen Desktop-Arbeitsbereich, der Agenten-Aufgaben plant, siehe [MyAgents](/de/power-local-llm/myagents-review) (macOS und Windows). Wenn Sie einen einzelnen Agenten statt eines Arbeitsbereichs für viele suchen, siehe [OpenCode](/de/power-local-llm/opencode-review) oder [Goose](/de/power-local-l
+- Häufig. Die [Releases-Seite](https://github.com/stablyai/orca/releases) zeigt stabile Releases bis v1.4.308 vom 12. Dezember 2026, teils mehrere pro Tag, und das Repository wurde am 17. März 2026 angelegt.
+- Bestätigt die aktuelle Version (1.4.308), ihr Veröffentlichungsdatum und die Release-Assets pro Plattform.
+- https://orca.dev/docs/bots/security
+- Wo Bots laufen, ihre Auslöser und was über die Orca Cloud läuft.
+- https://orca.dev/docs/agents/supported
+- Orca-Agentenberechtigungen
+- Standard-Berechtigungsflags der unterstützten Agenten.
+- https://orca.dev/docs/ways-to-run
+- SSH, Remote Orca Server und Cloud-VM sowie wer die Maschine bezahlt.
+- Offizielle und Community-Plugins.
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- Beta-Anleitung zum Feishu-/Lark-Connector
+- Voraussetzungen für den Feishu- und Lark-Connector.
+- [OpenCode-Review](/de/power-local-llm/opencode-review) — ein terminalorientierter, quelloffener Coding-Agent mit Unterstützung für viele Modellanbieter.
+- **Orca est un « IDE d'agents » de bureau gratuit et open source (MIT) de Stably AI, disponible sur [orca.dev](https://orca.dev), qui exécute de nombreux agents de code en CLI en parallèle, chacun dans son propre git worktree, sur macOS, Windows et Linux.** Il fonctionne avec les agents que vous paye
+- Le dépôt GitHub compte environ ${ST.fr('orca')} étoiles et a été créé en mars 2026 : le projet a moins d'un an
+- Selon sa documentation, Orca n\'exécute aucun LLM lui-même : il lance les agents CLI que vous installez et auxquels vous vous connectez
+- Les Orca Bots, signalés Beta dans les notes de version, prennent des demandes par chat, Slack, GitHub, Linear ou selon un planning et travaillent sur votre propre ordinateur
+- Entreprise : Stably AI, nom commercial de Lovecast Inc., avec une adresse professionnelle à San Francisco (Californie) selon la politique de confidentialité ; le site indique « Backed by Y Combinator »
+- Agents : le README en nomme 34, dont Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose et Qwen Code, et précise que tout agent CLI fonctionne
+- Ce qu\'il n\'est pas : Orca ne fournit aucun LLM et n\'héberge aucun agent propre ; les abonnements d\'agents et les clés d\'API sont donc un coût distinct
+- Selon le [README](https://github.com/stablyai/orca), la [documentation](https://orca.dev/docs) et le [site web](https://orca.dev), les principales fonctions d\'Orca se répartissent en sept groupes.
+- **Orca Bots** — un bot garde sa propre mémoire, prend des demandes par chat, Slack, GitHub, Linear ou selon un planning, fonctionne avec votre compte Claude Code ou Codex et ne travaille que si son ordinateur est allumé ([doc](https://orca.dev/docs/bots))
+- **Orca s\'installe via un installeur ou un paquet téléchargé sur chaque système de bureau, et via les magasins d\'applications sur iOS et Android**, d\'après les fichiers de la [version GitHub](https://github.com/stablyai/orca/releases/latest) et le [guide d\'installation](https://orca.dev/docs/inst
+- EXE x64 ou ARM64 depuis [GitHub Releases](https://github.com/stablyai/orca/releases/latest)
+- Beta: [Orca sur l\'App Store](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- Beta : [Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) ou APK
+- La version actuelle est la **1.4.308** et la dernière mise à jour date du 12 décembre 2026, d\'après [GitHub Releases](https://github.com/stablyai/orca/releases). Aucun avertissement de projet inactif ne s\'applique. Le guide d\'installation exige macOS 13.4 ou plus récent.
+- Les connexions mobiles et distantes peuvent passer par une infrastructure de relais exploitée pour Orca sur Cloudflare Workers et Durable Objects, qui selon la politique utilise des régions aux États-Unis et à Hong Kong ; l\'appairage du téléphone peut aussi être limité au réseau local ou à Tailscal
+- Les agents sont lancés par défaut avec leurs options de contournement des autorisations et peuvent donc agir sans confirmer chaque commande shell ; la [documentation](https://orca.dev/docs/agents/supported) indique de choisir Manual dans Settings → Agents → Agent Permissions si vous ne le souhaitez 
+- Les bots sollicités depuis Slack, GitHub ou Linear nécessitent un compte Orca connecté, et Orca Cloud conserve une demande jusqu\'à un jour en attendant votre ordinateur ; certains textes, comme le contenu des webhooks, jusqu\'à 7 jours, selon la [page sécurité des bots](https://orca.dev/docs/bots/s
+- Outre le réglage dans Settings, la télémétrie peut être désactivée avec `DO_NOT_TRACK=1` ou `ORCA_TELEMETRY_DISABLED=1`, selon la [documentation sur la télémétrie](https://orca.dev/docs/telemetry)
+- VM cloud : vous apportez votre fournisseur et le payez ; la [documentation](https://orca.dev/docs/ways-to-run) précise qu\'Orca ne vend pas d\'hébergement VPS géré
+- Vous voulez que les modèles s\'exécutent par défaut sur votre propre matériel : Orca n\'exécute aucun LLM et la prise en charge des modèles locaux dépend de l\'agent connecté ; voir [OpenCode](/fr/power-local-llm/opencode-review) ou [Goose](/fr/power-local-llm/goose-review) pour des agents avec une 
+- Tout le trafic doit rester hors d\'une infrastructure tierce : les fournisseurs d\'agents reçoivent votre contexte, et l\'appairage par relais ou les connecteurs de bots utilisent des services Orca
+- **[MyAgents](https://myagents.io)** — un espace de travail de bureau gratuit sous Apache-2.0 pour macOS et Windows qui planifie des tâches d\'agent récurrentes, relie des agents à Feishu, DingTalk et Telegram et connecte vos propres ordinateurs ; Orca se concentre plutôt sur les git worktrees, la re
+- **[OpenCode](https://opencode.ai)** — un agent de code open source orienté terminal prenant en charge de nombreux fournisseurs de modèles, y compris locaux ; il figure aussi dans la liste d\'agents d\'Orca, les deux sont donc complémentaires plutôt que concurrents. Voir l\'[avis sur OpenCode](/fr/po
+- Orca peut-il utiliser des LLM locaux ?
+- Pas par lui-même. Orca n\'inclut aucun LLM et la documentation consultée ne décrit aucun mode d\'inférence locale ; l\'endroit où tourne le modèle dépend de l\'agent lancé. [OpenCode](/fr/power-local-llm/opencode-review) et [Goose](/fr/power-local-llm/goose-review) documentent des configurations ave
+- Le README nomme 34 agents, dont Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline et Qwen Code, et précise que tout agent qui s\'exécute dans un terminal fonctionne. Vous fournissez l\'abonnement ou la clé de chaque agent.
+- Orca est-il gratuit et open source ?
+- Oui. Orca est sous licence MIT et le site le présente comme gratuit et open source. Aucune offre Orca payante n\'a été trouvée. Vous payez vos fournisseurs d\'agents et, pour une VM cloud, votre propre fournisseur cloud.
+- Orca est-il sûr à utiliser ?
+- Le code source est public, les builds macOS sont signés et notarisés, et les builds Windows signés via SignPath. Notez que les agents démarrent par défaut avec des options de contournement des autorisations ; passez en Manual si vous voulez des confirmations. PromptQuorum n\'a ni audité le code ni t
+- Ce sont des agents dotés de leur propre mémoire que vous sollicitez par chat, Slack, GitHub, Linear ou selon un planning. Ils tournent sur l\'ordinateur de votre choix avec votre compte Claude Code, Codex ou autre agent, et leur travail compte donc dans cet abonnement. Les notes de version les signa
+- Orca propose-t-il des plugins ?
+- Oui. Le [catalogue de plugins](https://orca.dev/plugins) propose thèmes, éditeurs, packs de langues et panneaux, de Stably AI et de la communauté. Il s\'agit en partie de code tiers : vérifiez l\'éditeur avant d\'installer ; PromptQuorum n\'en a testé aucun.
+- Orca fonctionne-t-il avec Feishu ou Lark ?
+- Seulement en bêta avec des limites. Le dépôt contient un [guide du connecteur Feishu / Lark](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md) qui exige une activation pour votre compte, et les notes de la v1.4.305 décrivent le connecteur Lark comme désactivé par un com
+- Orca peut-il tourner sur un serveur distant ?
+- Oui. Vous pouvez travailler en SSH, associer un Remote Orca Server auto-hébergé ou utiliser une VM de votre propre fournisseur cloud. La machine est la vôtre ; Orca ne vend pas d\'hébergement. Les agents continuent quand votre ordinateur portable est en veille.
+- Utilisez `brew install --cask stablyai/orca/orca`. Le README avertit que le nom seul `orca` désigne un cask Plotly sans rapport et que le cask release candidate `orca@rc` entre en conflit avec la version stable.
+- Orca fonctionne-t-il sous Linux et Windows ?
+- Oui. Les versions incluent des paquets AppImage, DEB et RPM pour Linux en x64 et arm64, et des installeurs EXE pour Windows en x64 et ARM64. Sous Linux, la CLI Orca s\'installe sous le nom `orca-ide`, car le lecteur d\'écran GNOME utilise déjà `orca`.
+- Quelles sont les alternatives à Orca ?
+- Pour un atelier de bureau qui planifie des tâches d\'agents, voir [MyAgents](/fr/power-local-llm/myagents-review) (macOS et Windows). Si vous cherchez un seul agent plutôt qu\'un espace pour plusieurs, voir [OpenCode](/fr/power-local-llm/opencode-review) ou [Goose](/fr/power-local-llm/goose-review),
+- Souvent. La [page des releases](https://github.com/stablyai/orca/releases) montre des versions stables jusqu\'à la v1.4.308 du 12 décembre 2026, parfois plusieurs par jour ; le dépôt a été créé le 17 mars 2026.
+- Confirme la version actuelle (1.4.308), sa date de publication et les fichiers par plateforme.
+- https://orca.dev/docs/bots/security
+- Documentation des Orca Bots
+- Où tournent les bots, leurs déclencheurs et ce qui passe par Orca Cloud.
+- https://orca.dev/docs/agents/supported
+- Autorisations des agents Orca
+- Options d\'autorisation par défaut des agents pris en charge.
+- https://orca.dev/docs/ways-to-run
+- Modes d\'exécution d\'Orca
+- SSH, Remote Orca Server et VM cloud, et qui paie la machine.
+- Catalogue de plugins Orca
+- Plugins officiels et communautaires.
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- Guide bêta du connecteur Feishu / Lark
+- Conditions requises pour le connecteur Feishu et Lark.
+- [Avis sur OpenCode](/fr/power-local-llm/opencode-review) — un agent de code open source orienté terminal prenant en charge de nombreux fournisseurs de modèles.
+- **Orca es un «IDE de agentes» de escritorio gratuito y de código abierto (MIT) de Stably AI, en [orca.dev](https://orca.dev), que ejecuta muchos agentes de programación CLI en paralelo, cada uno en su propio git worktree, en macOS, Windows y Linux.** Funciona con los agentes por los que ya pagas (Cl
+- El repositorio de GitHub tiene unas ${ST.es('orca')} estrellas y se creó en marzo de 2026, así que el proyecto tiene menos de un año
+- Según su documentación, Orca no ejecuta ningún LLM por sí mismo: lanza los agentes CLI que instalas y en los que inicias sesión
+- Los Orca Bots, marcados como Beta en las notas de versión, aceptan encargos por chat, Slack, GitHub, Linear o según un horario y trabajan en tu propio equipo
+- Empresa: Stably AI, nombre comercial de Lovecast Inc., con dirección comercial en San Francisco (California) según la política de privacidad; la web indica «Backed by Y Combinator»
+- Agentes: el README nombra 34, entre ellos Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose y Qwen Code, y afirma que cualquier agente CLI funciona
+- Lo que no es: Orca no incluye ningún LLM ni aloja agentes propios, así que las suscripciones de agentes y las claves de API son un coste aparte
+- Según el [README](https://github.com/stablyai/orca), la [documentación](https://orca.dev/docs) y el [sitio web](https://orca.dev), las funciones principales de Orca se reparten en siete grupos.
+- **Orca Bots** — un bot guarda su propia memoria, acepta encargos por chat, Slack, GitHub, Linear o según un horario, usa tu cuenta de Claude Code o Codex y solo trabaja mientras su equipo está encendido ([docs](https://orca.dev/docs/bots))
+- **Orca se instala con un instalador o paquete descargado en cada sistema de escritorio, y desde las tiendas de apps en iOS y Android**, según los archivos de la [versión de GitHub](https://github.com/stablyai/orca/releases/latest) y la [guía de instalación](https://orca.dev/docs/install).
+- EXE x64 o ARM64 desde [GitHub Releases](https://github.com/stablyai/orca/releases/latest)
+- Beta: [Orca en la App Store](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- Beta: [Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) o APK
+- La versión actual es la **1.4.308** y la última actualización es del 12 de diciembre de 2026, según [GitHub Releases](https://github.com/stablyai/orca/releases). No corresponde aviso de proyecto inactivo. La guía de instalación exige macOS 13.4 o posterior.
+- Las conexiones móviles y remotas pueden pasar por una infraestructura de retransmisión operada para Orca en Cloudflare Workers y Durable Objects, que según la política usa regiones de EE. UU. y Hong Kong; el emparejamiento del teléfono también puede limitarse a la red local o a Tailscale ([docs móvi
+- Los agentes se lanzan por defecto con sus opciones para saltarse permisos, así que pueden actuar sin confirmar cada comando; la [documentación](https://orca.dev/docs/agents/supported) indica elegir Manual en Settings → Agents → Agent Permissions si no quieres eso
+- Los bots consultados desde Slack, GitHub o Linear requieren iniciar sesión en Orca, y Orca Cloud retiene una petición hasta un día hasta que tu equipo la recoge; algunos textos, como el contenido de webhooks, hasta 7 días, según la [página de seguridad de bots](https://orca.dev/docs/bots/security)
+- Además del interruptor en Settings, la telemetría se puede desactivar con `DO_NOT_TRACK=1` u `ORCA_TELEMETRY_DISABLED=1`, según la [documentación de telemetría](https://orca.dev/docs/telemetry)
+- VM en la nube: tú aportas el proveedor y le pagas; la [documentación](https://orca.dev/docs/ways-to-run) indica que Orca no vende alojamiento VPS gestionado
+- Quieres que los modelos se ejecuten por defecto en tu propio hardware: Orca no ejecuta ningún LLM y el soporte de modelos locales depende del agente que conectes; consulta [OpenCode](/es/power-local-llm/opencode-review) o [Goose](/es/power-local-llm/goose-review) para agentes con una vía documentada
+- Necesitas que ningún tráfico pase por infraestructura de terceros: los proveedores de agentes reciben tu contexto, y el emparejamiento por relay o los conectores de bots usan servicios de Orca
+- **[MyAgents](https://myagents.io)** — un espacio de trabajo de escritorio gratuito con licencia Apache-2.0 para macOS y Windows que programa tareas de agente recurrentes, conecta agentes con Feishu, DingTalk y Telegram y enlaza tus propios equipos; Orca se centra en cambio en los git worktrees, la r
+- **[OpenCode](https://opencode.ai)** — un agente de programación de código abierto centrado en la terminal, compatible con numerosos proveedores de modelos, incluidos los locales; también está en la lista de agentes de Orca, así que se complementan en lugar de competir. Consulta la [review de OpenCod
+- ¿Puede Orca usar LLM locales?
+- No por sí mismo. Orca no incluye ningún LLM y la documentación consultada no describe un modo de inferencia local; dónde se ejecuta el modelo depende del agente que lances. [OpenCode](/es/power-local-llm/opencode-review) y [Goose](/es/power-local-llm/goose-review) documentan configuraciones con mode
+- El README nombra 34 agentes, entre ellos Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline y Qwen Code, y afirma que cualquier agente que se ejecute en una terminal funciona. Tú aportas la suscripción o clave de cada agente.
+- ¿Es Orca gratuito y de código abierto?
+- Sí. Orca tiene licencia MIT y la web lo presenta como gratuito y de código abierto. No se encontró ningún plan de pago de Orca. Pagas a tus proveedores de agentes y, si usas una VM, a tu proveedor de nube.
+- El código es público, las versiones de macOS están firmadas y notarizadas, y las de Windows se firman mediante SignPath. Ten en cuenta que los agentes arrancan por defecto saltándose los permisos; cambia a Manual si quieres confirmaciones. PromptQuorum no ha auditado el código ni probado qué transmi
+- Son agentes con memoria propia a los que pides trabajo por chat, Slack, GitHub, Linear o según un horario. Se ejecutan en el equipo que elijas con tu cuenta de Claude Code, Codex u otro agente, así que su trabajo cuenta en ese plan. Las notas de versión los marcaban como Beta.
+- Sí. El [catálogo de plugins](https://orca.dev/plugins) ofrece temas, editores, paquetes de idioma y paneles de Stably AI y de la comunidad. Parte es código de terceros: revisa al autor antes de instalar; PromptQuorum no ha probado ninguno.
+- ¿Funciona Orca con Feishu o Lark?
+- Solo en beta y con límites. El repositorio incluye una [guía del conector Feishu / Lark](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md) que requiere habilitar tu cuenta, y las notas de la v1.4.305 describen el conector Lark como desactivado por un interruptor de comp
+- ¿Puede Orca ejecutarse en un servidor remoto?
+- Sí. Puedes trabajar por SSH, emparejar un Remote Orca Server autoalojado o usar una VM de tu propio proveedor. La máquina es tuya; Orca no vende alojamiento. Los agentes siguen trabajando cuando tu portátil está suspendido.
+- Usa `brew install --cask stablyai/orca/orca`. El README advierte que el nombre `orca` a secas es un cask de Plotly sin relación y que el cask release candidate `orca@rc` entra en conflicto con el estable.
+- ¿Funciona Orca en Linux y Windows?
+- Sí. Las versiones incluyen paquetes AppImage, DEB y RPM para Linux x64 y arm64, e instaladores EXE para Windows x64 y ARM64. En Linux, la CLI de Orca se instala como `orca-ide`, porque el lector de pantalla de GNOME ya usa el nombre `orca`.
+- ¿Qué alternativas hay a Orca?
+- Para un entorno de escritorio que programa tareas de agentes, mira [MyAgents](/es/power-local-llm/myagents-review) (macOS y Windows). Si prefieres un solo agente en vez de un espacio para muchos, mira [OpenCode](/es/power-local-llm/opencode-review) o [Goose](/es/power-local-llm/goose-review), que Or
+- A menudo. La [página de releases](https://github.com/stablyai/orca/releases) muestra versiones estables hasta la v1.4.308 del 12 de diciembre de 2026, a veces varias al día; el repositorio se creó el 17 de marzo de 2026.
+- Confirma la versión actual (1.4.308), su fecha de publicación y los archivos por plataforma.
+- https://orca.dev/docs/bots/security
+- Documentación de Orca Bots
+- Dónde se ejecutan los bots, sus disparadores y qué pasa por Orca Cloud.
+- https://orca.dev/docs/agents/supported
+- Permisos de agentes en Orca
+- Opciones de permisos por defecto de los agentes compatibles.
+- https://orca.dev/docs/ways-to-run
+- SSH, Remote Orca Server y VM en la nube, y quién paga la máquina.
+- Catálogo de plugins de Orca
+- Plugins oficiales y de la comunidad.
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- Guía beta del conector Feishu / Lark
+- Requisitos del conector de Feishu y Lark.
+- [Review de OpenCode](/es/power-local-llm/opencode-review) — un agente de programación de código abierto centrado en la terminal, compatible con numerosos proveedores de modelos.
+- **Orcaは、Stably AIが[orca.dev](https://orca.dev)で提供する無料のオープンソース（MIT）デスクトップ「エージェントIDE」で、多数のCLI型コーディングエージェントをそれぞれ専用のgit worktreeで並列実行します。macOS・Windows・Linuxに対応しています。** すでに契約しているエージェント（Claude Code、Codex、OpenCode、Grok、およびターミナルで動く他のエージェント）と連携し、差分レビュー、内蔵ブラウザー、GitHubとLinearのタスク、任意のリモートサーバーを加え、iOS・Android向けコン
+- GitHubリポジトリのスター数は約${ST.ja('orca')}で、2026年3月に作成されたため、プロジェクトはまだ1年未満です
+- ドキュメントによると、Orca自体はLLMを実行せず、インストールしてサインインしたCLIエージェントを起動します
+- Orca Botsはリリースノートでベータと表記された機能で、チャット、Slack、GitHub、Linear、スケジュールから依頼を受け、自分のコンピューター上で作業します
+- 運営会社：Stably AI（プライバシーポリシーによるとLovecast Inc.の事業名で、事業所はカリフォルニア州サンフランシスコ）。公式サイトには「Backed by Y Combinator」と記載されています
+- エージェント：READMEはClaude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Goose、Qwen Codeなど34種を挙げ、どのCLIエージェントでも動作するとしています
+- [README](https://github.com/stablyai/orca)、[ドキュメント](https://orca.dev/docs)、[公式サイト](https://orca.dev)によると、Orcaの主な機能は7つに分けられます。
+- **Orca Bots** — ボットは独自の記憶を持ち、チャット、Slack、GitHub、Linear、スケジュールから依頼を受けます。Claude CodeやCodexのサインインで動き、ボットのあるコンピューターが起動中のみ稼働します（[ドキュメント](https://orca.dev/docs/bots)）
+- **Orcaは、各デスクトップOSではダウンロードしたインストーラーやパッケージから、iOSとAndroidではアプリストアから導入します**（[GitHubリリース](https://github.com/stablyai/orca/releases/latest)のファイルと[インストールガイド](https://orca.dev/docs/install)による）。
+- [GitHub Releases](https://github.com/stablyai/orca/releases/latest)のx64／ARM64版EXE
+- Beta: [App StoreのOrca](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- ベータ版：[Google Play](https://play.google.com/store/apps/details?id=dev.orca.app)またはAPK
+- 現行バージョンは**1.4.308**、最終更新は2026年12月12日です（[GitHub Releases](https://github.com/stablyai/orca/releases)）。開発停止の警告は該当しません。インストールガイドではmacOS 13.4以降が必要とされています。
+- モバイル接続とリモート接続は、Cloudflare WorkersとDurable Objects上でOrca向けに運用される中継基盤を経由する場合があります。ポリシーによると米国と香港のリージョンが使われます。スマートフォンのペアリングはローカルネットワークやTailscaleのみにも設定できます（[モバイルの説明](https://orca.dev/docs/mobile)）。プッシュ通知はAppleまたはFirebaseのサービスを使います
+- エージェントは既定で権限確認を省略するフラグ付きで起動するため、シェルコマンドごとの確認なしで動作できます。望まない場合は、[ドキュメント](https://orca.dev/docs/agents/supported)のとおりSettings → Agents → Agent PermissionsでManualを選びます
+- Slack、GitHub、Linearから呼び出すボットにはOrcaへのサインインが必要で、Orca Cloudはコンピューターが受け取るまで依頼を最長1日保持します。Webhook本文などは最長7日保持されます（[ボットのセキュリティ](https://orca.dev/docs/bots/security)）
+- テレメトリは設定のほか、`DO_NOT_TRACK=1`または`ORCA_TELEMETRY_DISABLED=1`でも無効にできます（[テレメトリの説明](https://orca.dev/docs/telemetry)）
+- クラウドVM：プロバイダーは自分で用意し、料金もそのプロバイダーに支払います。[ドキュメント](https://orca.dev/docs/ways-to-run)によると、Orcaはマネージドなホスティングを販売していません
+- モデルを標準で自分のハードウェア上で動かしたい：OrcaはLLMを実行せず、ローカルモデルへの対応は接続するエージェント次第です。ローカルモデルの手順が文書化されたエージェントについては[OpenCode](/ja/power-local-llm/opencode-review)や[Goose](/ja/power-local-llm/goose-review)をご覧ください
+- すべての通信を第三者の基盤に通したくない場合：エージェントの提供元にはコンテキストが送られ、中継ペアリングやボットのコネクターはOrcaのサービスを利用します
+- **[MyAgents](https://myagents.io)** — macOSとWindows向けの無料Apache-2.0デスクトップワークベンチで、定期的なエージェントタスクのスケジュール、Feishu・DingTalk・Telegramとの連携、自分のコンピューター同士の接続ができます。Orcaはこれに対し、git worktree、行単位の差分レビュー、iOS・Androidアプリを中心とし、Linuxでも動作します。[MyAgentsレビュー](/ja/power-local-llm/myagents-review)をご覧ください。
+- **[OpenCode](https://opencode.ai)** — ローカルモデルを含む多数のモデルプロバイダーに対応する、ターミナル中心のオープンソースのコーディングエージェントです。Orcaのエージェント一覧にも載っているため、両者は競合ではなく補完関係です。[OpenCodeレビュー](/ja/power-local-llm/opencode-review)をご覧ください。
+- Orca単体では使えません。OrcaはLLMを内蔵せず、確認したドキュメントにローカル推論モードの記載はありません。モデルの実行場所は起動するエージェント次第です。[OpenCode](/ja/power-local-llm/opencode-review)と[Goose](/ja/power-local-llm/goose-review)はローカルモデルの設定方法を公開しています。PromptQuorumはOrca内での動作をテストしていません。音声入力は別機能で、端末内の音声認識モデルを利用できます。
+- READMEはClaude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Amp、Goose、Cline、Qwen Codeなど34種を挙げ、ターミナルで動くエージェントなら利用できるとしています。各エージェントの契約やAPIキーは自分で用意します。
+- はい。OrcaはMITライセンスで、公式サイトも無料かつオープンソースと説明しています。有料プランは見つかりませんでした。支払いはエージェント提供元と、クラウドVMを使う場合は自分のクラウド事業者に対して発生します。
+- ソースコードは公開されており、macOS版は署名と公証済み、Windows版はSignPathで署名されています。ただし、エージェントは既定で権限確認を省略して起動するため、確認が必要な場合はManualに切り替えてください。PromptQuorumはコード監査や通信内容のテストを行っていません。
+- 独自の記憶を持ち、チャット、Slack、GitHub、Linear、スケジュールから依頼できるエージェントです。選んだコンピューター上でClaude CodeやCodexなどのサインインを使って動くため、利用量はそのプランに計上されます。リリースノートではベータと表記されていました。
+- はい。[プラグインカタログ](https://orca.dev/plugins)に、Stably AIとコミュニティによるテーマ、エディター、言語パック、パネルがあります。一部は第三者のコードのため、導入前に公開者を確認してください。PromptQuorumはいずれもテストしていません。
+- OrcaはFeishuやLarkに対応していますか？
+- 制限付きのベータのみです。リポジトリの[Feishu／Larkコネクターガイド](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md)ではアカウントへの許可フラグが必要とされ、v1.4.305のリリースノートではLarkコネクターは無効化されたビルドスイッチの裏にあると説明されています。
+- はい。SSHで作業する、自分で運用するRemote Orca Serverとペアリングする、自分のクラウド事業者のVMを使う、のいずれも可能です。マシンは利用者のもので、Orcaはホスティングを販売していません。ノートPCがスリープしてもエージェントは動き続けます。
+- `brew install --cask stablyai/orca/orca`を使います。READMEは、`orca`だけの名前は無関係なPlotlyのcaskであること、RC版の`orca@rc`が安定版と競合することを注意しています。
+- OrcaはLinuxやWindowsで動きますか？
+- はい。Linux向けにはx64とarm64のAppImage、DEB、RPMが、Windows向けにはx64とARM64のEXEインストーラーがリリースに含まれます。 LinuxではOrcaのCLIは`orca-ide`としてインストールされます。`orca`という名前はGNOMEのスクリーンリーダーが使用しているためです。
+- エージェントのタスクを定期実行するデスクトップ環境なら[MyAgents](/ja/power-local-llm/myagents-review)（macOSとWindows）があります。複数をまとめる環境ではなく単体のエージェントがよい場合は、Orcaでも実行できる[OpenCode](/ja/power-local-llm/opencode-review)や[Goose](/ja/power-local-llm/goose-review)を参照してください。
+- 頻繁に更新されます。[リリースページ](https://github.com/stablyai/orca/releases)では2026年12月12日のv1.4.308まで安定版が公開されており、1日に複数回の場合もあります。リポジトリは2026年3月17日に作成されました。
+- 現行バージョン（1.4.308）、公開日、各プラットフォームのリリースファイルを確認できます。
+- https://orca.dev/docs/bots/security
+- ボットの実行場所、起動条件、Orca Cloudを経由するデータ。
+- https://orca.dev/docs/agents/supported
+- https://orca.dev/docs/ways-to-run
+- SSH、Remote Orca Server、クラウドVMと、費用の負担者。
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- [OpenCodeレビュー](/ja/power-local-llm/opencode-review) — 多数のモデルプロバイダーに対応する、ターミナル中心のオープンソースのコーディングエージェント。
+- **Orca 是 Stably AI 在 [orca.dev](https://orca.dev) 提供的免费开源（MIT）桌面“Agent IDE”，可在 macOS、Windows 和 Linux 上并行运行多个 CLI 编程 Agent，每个 Agent 使用独立的 git worktree。** 它与你已经订阅的 Agent（Claude Code、Codex、OpenCode、Grok，以及任何能在终端中运行的 Agent）配合使用，并增加了差异审查、内置浏览器、GitHub 和 Linear 任务以及可选的远程服务器，还提供 iOS 和 Android 配套应用。当前版本为 v1.
+- GitHub 仓库约有 ${ST.zh('orca')} 个星标，创建于 2026 年 3 月，因此项目成立不满一年
+- Orca Bots 在发布说明中标注为 Beta，可从聊天、Slack、GitHub、Linear 或定时任务接收请求，并在你自己的电脑上工作
+- 公司：Stably AI。隐私政策称其为 Lovecast Inc. 的经营名称，营业地址位于美国加利福尼亚州旧金山；官网写有“Backed by Y Combinator”
+- Agent：README 列出 34 个具名 Agent，包括 Claude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Goose 和 Qwen Code，并称任何 CLI Agent 都可使用
+- 根据 [README](https://github.com/stablyai/orca)、[文档](https://orca.dev/docs)和[官网](https://orca.dev)，Orca 的主要功能可分为七组。
+- **Orca Bots** — 每个 Bot 有自己的记忆，可从聊天、Slack、GitHub、Linear 或定时任务接收请求，使用你的 Claude Code 或 Codex 登录运行，且仅在其所在电脑开机唤醒时工作（[文档](https://orca.dev/docs/bots)）
+- **Orca 在各桌面系统上通过下载的安装包或软件包安装，在 iOS 和 Android 上通过应用商店安装**，依据是 [GitHub 发布版本](https://github.com/stablyai/orca/releases/latest)的资源文件和[安装指南](https://orca.dev/docs/install)。
+- 从 [GitHub Releases](https://github.com/stablyai/orca/releases/latest) 下载 x64 或 ARM64 版 EXE
+- Beta: [App Store 上的 Orca](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- Beta：[Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) 或 APK
+- 当前版本为 **1.4.308**，最近一次更新为 2026 年 12 月 12 日，依据 [GitHub Releases](https://github.com/stablyai/orca/releases)。不适用停止维护警告。安装指南要求 macOS 13.4 或更高版本。
+- 移动端和远程连接可能经过为 Orca 运营的中继基础设施（基于 Cloudflare Workers 和 Durable Objects）；政策称其使用美国和香港区域。手机配对也可以限定为仅本地网络或 Tailscale（[移动端文档](https://orca.dev/docs/mobile)）；推送通知使用 Apple 或 Firebase 的服务
+- Agent 默认带着跳过权限确认的参数启动，因此可以在不逐条确认 shell 命令的情况下执行操作；如不希望如此，[文档](https://orca.dev/docs/agents/supported)建议在 Settings → Agents → Agent Permissions 中选择 Manual
+- 从 Slack、GitHub 或 Linear 调用 Bot 需要登录 Orca，Orca Cloud 会暂存请求最长一天直到你的电脑取走，Webhook 正文等部分内容最长保存 7 天（见 [Bot 安全说明](https://orca.dev/docs/bots/security)）
+- 除设置中的开关外，还可以用 `DO_NOT_TRACK=1` 或 `ORCA_TELEMETRY_DISABLED=1` 关闭遥测（见[遥测文档](https://orca.dev/docs/telemetry)）
+- 云端虚拟机：云服务商由你自己提供并向其付费；[文档](https://orca.dev/docs/ways-to-run)称 Orca 不销售托管 VPS
+- 你希望模型默认在自己的硬件上运行：Orca 不运行任何 LLM，本地模型支持取决于你连接的 Agent；若需要有文档说明本地模型路径的 Agent，请参阅 [OpenCode](/zh/power-local-llm/opencode-review) 或 [Goose](/zh/power-local-llm/goose-review)
+- 你要求所有流量都不经过第三方基础设施：Agent 提供方会收到你的上下文，中继配对和 Bot 连接器会使用 Orca 的服务
+- **[MyAgents](https://myagents.io)** — 面向 macOS 和 Windows 的免费 Apache-2.0 桌面工作台，可调度周期性 Agent 任务、将 Agent 接入飞书、钉钉和 Telegram，并连接你自己的多台电脑；Orca 则以 git worktree、按行差异审查以及 iOS 和 Android 应用为核心，并且支持 Linux。请参阅 [MyAgents 评测](/zh/power-local-llm/myagents-review)。
+- **[OpenCode](https://opencode.ai)** — 以终端为核心的开源编程 Agent，支持 众多模型提供方（包括本地模型）；它同样在 Orca 的 Agent 列表中，因此两者是互补而非竞争关系。请参阅 [OpenCode 评测](/zh/power-local-llm/opencode-review)。
+- Orca 本身不行。它不内置 LLM，所查阅的文档也没有本地推理模式；模型在哪里运行取决于你启动的 Agent。[OpenCode](/zh/power-local-llm/opencode-review) 和 [Goose](/zh/power-local-llm/goose-review) 提供了本地模型配置说明。PromptQuorum 未在 Orca 中测试过它们。语音听写是独立功能，可以使用设备端语音模型。
+- README 列出 34 个具名 Agent，包括 Claude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Amp、Goose、Cline 和 Qwen Code，并称能在终端运行的 Agent 都可使用。各 Agent 的订阅或密钥由你自己提供。
+- 是的。Orca 采用 MIT 许可证，官网称其免费开源，未发现付费档位。费用来自你的 Agent 提供商；如使用云端虚拟机，还需向自己的云服务商付费。
+- 源代码公开，macOS 版本已签名并公证，Windows 版本通过 SignPath 签名。需要注意的是，Agent 默认跳过权限确认启动；如需逐项确认，请切换为 Manual。PromptQuorum 没有审计代码，也没有测试应用实际传输的内容。
+- Bots 是带有独立记忆的 Agent，可通过聊天、Slack、GitHub、Linear 或定时任务向它布置工作。它们在你指定的电脑上使用你的 Claude Code、Codex 等账户运行，用量计入相应套餐。发布说明中曾标注为 Beta。
+- 有。[插件目录](https://orca.dev/plugins)提供主题、编辑器、语言包和面板，来自 Stably AI 和社区作者。其中部分是第三方代码，安装前请核对发布者；PromptQuorum 未测试过任何插件。
+- 仅为有条件的测试版。仓库中有[飞书 / Lark 连接器指南](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md)（含中文部分），要求你的账户开启白名单标志；v1.4.305 发布说明称 Lark 连接器仍处于关闭的构建开关之后。
+- 可以。你可以通过 SSH 工作、配对自行托管的 Remote Orca Server，或使用自己云服务商的虚拟机。机器归你所有，Orca 不销售托管服务。笔记本休眠时 Agent 仍会继续运行。
+- 使用 `brew install --cask stablyai/orca/orca`。README 提醒，单独的 `orca` 是一个无关的 Plotly cask，候选版本 cask `orca@rc` 与稳定版冲突。
+- Orca 支持 Linux 和 Windows 吗？
+- 支持。发布版本包含 Linux x64 与 arm64 的 AppImage、DEB 和 RPM，以及 Windows x64 与 ARM64 的 EXE 安装程序。 在 Linux 上，Orca CLI 以 `orca-ide` 安装，因为 GNOME 屏幕阅读器已占用 `orca` 这个名称。
+- 如果需要可定时执行 Agent 任务的桌面工作台，可看 [MyAgents](/zh/power-local-llm/myagents-review)（macOS 和 Windows，内置飞书接入）。如果只想要单个 Agent，可看 [OpenCode](/zh/power-local-llm/opencode-review) 或 [Goose](/zh/power-local-llm/goose-review)，它们也能在 Orca 中运行。
+- 更新频繁。[发布页](https://github.com/stablyai/orca/releases)显示稳定版已更新到 2026 年 12 月 12 日的 v1.4.308，有时一天多个版本；仓库创建于 2026 年 3 月 17 日。
+- 确认当前版本（1.4.308）、发布日期以及各平台的发布资源。
+- https://orca.dev/docs/bots/security
+- Bot 的运行位置、触发方式，以及经过 Orca Cloud 的数据。
+- https://orca.dev/docs/agents/supported
+- https://orca.dev/docs/ways-to-run
+- SSH、Remote Orca Server 与云端虚拟机，以及由谁付费。
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- [OpenCode 评测](/zh/power-local-llm/opencode-review) — 以终端为核心、支持 众多模型提供方的开源编程 Agent。
+- **O Orca é uma «IDE de agentes» de desktop gratuita e de código aberto (MIT) da Stably AI, em [orca.dev](https://orca.dev), que executa muitos agentes de programação CLI em paralelo, cada um em seu próprio git worktree, no macOS, Windows e Linux.** Ele funciona com os agentes pelos quais você já pag
+- O repositório no GitHub tem cerca de ${ST.pt('orca')} estrelas e foi criado em março de 2026, ou seja, o projeto tem menos de um ano
+- Segundo a documentação, o Orca em si não executa nenhum LLM: ele inicia os agentes CLI que você instala e nos quais faz login
+- Os Orca Bots, marcados como Beta nas notas de versão, recebem pedidos por chat, Slack, GitHub, Linear ou agendamento e trabalham no seu próprio computador
+- Empresa: Stably AI, nome comercial da Lovecast Inc., com endereço comercial em San Francisco (Califórnia) segundo a política de privacidade; o site informa "Backed by Y Combinator"
+- Agentes: o README cita 34, entre eles Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose e Qwen Code, e diz que qualquer agente de CLI funciona
+- O que ele não é: o Orca não traz nenhum LLM nem hospeda agentes próprios, então assinaturas de agentes e chaves de API são um custo à parte
+- Segundo o [README](https://github.com/stablyai/orca), a [documentação](https://orca.dev/docs) e o [site](https://orca.dev), os principais recursos do Orca se dividem em sete grupos.
+- **Orca Bots** — um bot mantém sua própria memória, recebe pedidos por chat, Slack, GitHub, Linear ou agendamento, usa sua conta do Claude Code ou Codex e só trabalha com o computador dele ligado ([docs](https://orca.dev/docs/bots))
+- **O Orca é instalado por um instalador ou pacote baixado em cada sistema de desktop, e pelas lojas de apps no iOS e Android**, conforme os arquivos da [versão no GitHub](https://github.com/stablyai/orca/releases/latest) e o [guia de instalação](https://orca.dev/docs/install).
+- EXE x64 ou ARM64 em [GitHub Releases](https://github.com/stablyai/orca/releases/latest)
+- Beta: [Orca na App Store](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- Beta: [Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) ou APK
+- A versão atual é a **1.4.308** e a última atualização é de 12 de dezembro de 2026, segundo o [GitHub Releases](https://github.com/stablyai/orca/releases). Não há aviso de projeto inativo. O guia de instalação exige macOS 13.4 ou mais recente.
+- Conexões móveis e remotas podem passar por uma infraestrutura de retransmissão operada para o Orca em Cloudflare Workers e Durable Objects, que segundo a política usa regiões nos EUA e em Hong Kong; o pareamento do celular também pode ficar restrito à rede local ou ao Tailscale ([docs mobile](https:
+- Os agentes são iniciados por padrão com as opções que ignoram permissões, então podem agir sem confirmar cada comando; a [documentação](https://orca.dev/docs/agents/supported) orienta escolher Manual em Settings → Agents → Agent Permissions se você não quiser isso
+- Bots acionados pelo Slack, GitHub ou Linear exigem login no Orca, e o Orca Cloud guarda um pedido por até um dia até o seu computador buscá-lo; alguns textos, como o conteúdo de webhooks, por até 7 dias, segundo a [página de segurança dos bots](https://orca.dev/docs/bots/security)
+- Além da opção em Settings, a telemetria pode ser desativada com `DO_NOT_TRACK=1` ou `ORCA_TELEMETRY_DISABLED=1`, segundo a [documentação de telemetria](https://orca.dev/docs/telemetry)
+- VMs na nuvem: você traz o provedor e paga a ele; a [documentação](https://orca.dev/docs/ways-to-run) informa que o Orca não vende hospedagem VPS gerenciada
+- Você quer que os modelos rodem por padrão no seu próprio hardware: o Orca não executa nenhum LLM e o suporte a modelos locais depende do agente conectado; veja [OpenCode](/pt/power-local-llm/opencode-review) ou [Goose](/pt/power-local-llm/goose-review) para agentes com caminho documentado para model
+- Você precisa que nenhum tráfego passe por infraestrutura de terceiros: os provedores de agentes recebem seu contexto, e o pareamento por relay ou os conectores de bots usam serviços do Orca
+- **[MyAgents](https://myagents.io)** — um espaço de trabalho de desktop gratuito sob Apache-2.0 para macOS e Windows que agenda tarefas de agente recorrentes, conecta agentes ao Feishu, DingTalk e Telegram e liga seus próprios computadores; o Orca, em vez disso, gira em torno de git worktrees, revisã
+- **[OpenCode](https://opencode.ai)** — um agente de programação de código aberto voltado ao terminal, com suporte a muitos provedores de modelos, incluindo locais; ele também está na lista de agentes do Orca, então os dois se complementam em vez de competir. Veja a [review do OpenCode](/pt/power-loca
+- O Orca pode usar LLMs locais?
+- Não sozinho. O Orca não inclui nenhum LLM e a documentação consultada não descreve um modo de inferência local; onde o modelo roda depende do agente iniciado. [OpenCode](/pt/power-local-llm/opencode-review) e [Goose](/pt/power-local-llm/goose-review) documentam configurações com modelos locais. A Pr
+- O README cita 34 agentes, entre eles Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline e Qwen Code, e diz que qualquer agente que rode em um terminal funciona. Você fornece a assinatura ou chave de cada agente.
+- O Orca é gratuito e de código aberto?
+- Sim. O Orca usa licença MIT e o site o apresenta como gratuito e de código aberto. Nenhum plano pago do Orca foi encontrado. Você paga seus provedores de agentes e, se usar uma VM, o seu provedor de nuvem.
+- O código é público, as versões para macOS são assinadas e notarizadas e as de Windows são assinadas via SignPath. Observe que os agentes iniciam por padrão ignorando permissões; mude para Manual se quiser confirmações. A PromptQuorum não auditou o código nem testou o que o app transmite.
+- São agentes com memória própria que você aciona por chat, Slack, GitHub, Linear ou agendamento. Eles rodam no computador que você escolher com sua conta do Claude Code, Codex ou outro agente, então o trabalho conta nesse plano. As notas de versão os marcavam como Beta.
+- Sim. O [catálogo de plugins](https://orca.dev/plugins) oferece temas, editores, pacotes de idioma e painéis da Stably AI e da comunidade. Parte é código de terceiros: verifique o autor antes de instalar; a PromptQuorum não testou nenhum.
+- O Orca funciona com Feishu ou Lark?
+- Somente em beta e com limites. O repositório traz um [guia do conector Feishu / Lark](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md) que exige habilitação da sua conta, e as notas da v1.4.305 descrevem o conector Lark como desativado por uma chave de compilação.
+- O Orca pode rodar em um servidor remoto?
+- Sim. Você pode trabalhar por SSH, parear um Remote Orca Server próprio ou usar uma VM do seu provedor de nuvem. A máquina é sua; o Orca não vende hospedagem. Os agentes continuam quando o notebook está suspenso.
+- Como instalo o Orca com Homebrew?
+- Use `brew install --cask stablyai/orca/orca`. O README avisa que o nome `orca` sozinho é um cask da Plotly sem relação e que o cask release candidate `orca@rc` conflita com o estável.
+- O Orca roda no Linux e no Windows?
+- Sim. As versões incluem pacotes AppImage, DEB e RPM para Linux x64 e arm64 e instaladores EXE para Windows x64 e ARM64. No Linux, a CLI do Orca é instalada como `orca-ide`, porque o leitor de tela do GNOME já usa o nome `orca`.
+- Quais são as alternativas ao Orca?
+- Para um ambiente de desktop que agenda tarefas de agentes, veja o [MyAgents](/pt/power-local-llm/myagents-review) (macOS e Windows). Se você quer um único agente em vez de um espaço para vários, veja o [OpenCode](/pt/power-local-llm/opencode-review) ou o [Goose](/pt/power-local-llm/goose-review), qu
+- Com frequência. A [página de releases](https://github.com/stablyai/orca/releases) mostra versões estáveis até a v1.4.308 de 12 de dezembro de 2026, às vezes várias por dia; o repositório foi criado em 17 de março de 2026.
+- Confirma a versão atual (1.4.308), a data de publicação e os arquivos por plataforma.
+- https://orca.dev/docs/bots/security
+- Documentação dos Orca Bots
+- Onde os bots rodam, seus gatilhos e o que passa pelo Orca Cloud.
+- https://orca.dev/docs/agents/supported
+- Permissões de agentes no Orca
+- Opções de permissão padrão dos agentes compatíveis.
+- https://orca.dev/docs/ways-to-run
+- Formas de executar o Orca
+- SSH, Remote Orca Server e VM na nuvem, e quem paga a máquina.
+- Catálogo de plugins do Orca
+- Plugins oficiais e da comunidade.
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- Guia beta do conector Feishu / Lark
+- Requisitos do conector do Feishu e Lark.
+- [Review do OpenCode](/pt/power-local-llm/opencode-review) — um agente de programação de código aberto voltado ao terminal, com suporte a muitos provedores de modelos.
+- **Orca هو «IDE للوكلاء» لسطح المكتب، مجاني ومفتوح المصدر (MIT)، من Stably AI على [orca.dev](https://orca.dev)، ويشغّل عدة وكلاء برمجة CLI بالتوازي، كلٌّ في git worktree خاص به، على macOS وWindows وLinux.** يعمل مع الوكلاء الذين تدفع مقابلهم بالفعل (Claude Code وCodex وOpenCode وGrok وأي وكيل آخر يعم
+- يضم مستودع GitHub نحو ${ST.ar('orca')} نجمة وأُنشئ في مارس 2026، أي أن المشروع لم يتجاوز عاماً واحداً
+- بحسب وثائقه، لا يشغّل Orca نفسه أي LLM: إنه يطلق وكلاء CLI الذين تثبّتهم وتسجّل الدخول إليهم
+- تستقبل Orca Bots، الموسومة Beta في ملاحظات الإصدار، الطلبات من الدردشة أو Slack أو GitHub أو Linear أو وفق جدول، وتعمل على حاسوبك
+- الشركة: Stably AI، وهي الاسم التجاري لشركة Lovecast Inc. بعنوان عمل في سان فرانسيسكو بكاليفورنيا وفق سياسة الخصوصية؛ ويذكر الموقع «Backed by Y Combinator»
+- الوكلاء: يذكر ملف README ‏34 وكيلاً بالاسم، منهم Claude Code وCodex وGrok وCursor وGitHub Copilot وOpenCode وGoose وQwen Code، ويقول إن أي وكيل CLI يعمل
+- ما ليس عليه: لا يأتي Orca بأي LLM ولا يستضيف وكلاء خاصين به، لذا فاشتراكات الوكلاء ومفاتيح API تكلفة منفصلة
+- وفق [README](https://github.com/stablyai/orca) و[التوثيق](https://orca.dev/docs) و[الموقع](https://orca.dev)، تنقسم ميزات Orca الرئيسية إلى سبع مجموعات.
+- **Orca Bots** — لكل بوت ذاكرته الخاصة، ويستقبل الطلبات من الدردشة أو Slack أو GitHub أو Linear أو وفق جدول، ويعمل بحساب Claude Code أو Codex لديك، ولا يعمل إلا وحاسوبه مستيقظ ([التوثيق](https://orca.dev/docs/bots))
+- **يُثبَّت Orca على أنظمة سطح المكتب من مثبّت أو حزمة قابلة للتنزيل، وعلى iOS وAndroid من متاجر التطبيقات**، وفق ملفات [إصدار GitHub](https://github.com/stablyai/orca/releases/latest) و[دليل التثبيت](https://orca.dev/docs/install).
+- ملف EXE لمعالجات x64 أو ARM64 من [GitHub Releases](https://github.com/stablyai/orca/releases/latest)
+- Beta: [Orca على App Store](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- Beta: ‏[Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) أو APK
+- الإصدار الحالي هو **1.4.308** وآخر تحديث بتاريخ 12 ديسمبر 2026 وفق [GitHub Releases](https://github.com/stablyai/orca/releases). لا ينطبق تحذير المشروع المتوقف. ويشترط دليل التثبيت macOS 13.4 أو أحدث.
+- قد تمر الاتصالات المحمولة والبعيدة عبر بنية ترحيل تُشغَّل لصالح Orca على Cloudflare Workers وDurable Objects، وتقول السياسة إنها تستخدم مناطق في الولايات المتحدة وهونغ كونغ؛ ويمكن أيضاً قصر إقران الهاتف على الشبكة المحلية أو Tailscale ([توثيق الجوال](https://orca.dev/docs/mobile))؛ وتستخدم الإشعارات
+- يُشغَّل الوكلاء افتراضياً بخيارات تتجاوز طلبات الإذن، فيمكنهم العمل دون تأكيد كل أمر shell؛ ويوجّه [التوثيق](https://orca.dev/docs/agents/supported) إلى اختيار Manual من Settings → Agents → Agent Permissions إن لم ترغب في ذلك
+- تتطلب البوتات المستدعاة من Slack أو GitHub أو Linear تسجيل الدخول إلى Orca، وتحتفظ Orca Cloud بالطلب مدة تصل إلى يوم حتى يستلمه حاسوبك، وبعض النصوص مثل محتوى webhook حتى 7 أيام، وفق [صفحة أمان البوتات](https://orca.dev/docs/bots/security)
+- إضافةً إلى خيار الإعدادات، يمكن إيقاف القياس عن بُعد عبر `DO_NOT_TRACK=1` أو `ORCA_TELEMETRY_DISABLED=1` وفق [توثيق القياس عن بُعد](https://orca.dev/docs/telemetry)
+- الأجهزة الافتراضية السحابية: أنت تختار المزود وتدفع له؛ ويذكر [التوثيق](https://orca.dev/docs/ways-to-run) أن Orca لا يبيع استضافة VPS مُدارة
+- أردت تشغيل النماذج على عتادك الخاص افتراضيًا: لا يشغّل Orca أي LLM، ويعتمد دعم النماذج المحلية على الوكيل الذي تربطه؛ راجع [OpenCode](/ar/power-local-llm/opencode-review) أو [Goose](/ar/power-local-llm/goose-review) للاطلاع على وكلاء لهم مسار موثَّق للنماذج المحلية
+- تحتاج إلى ألا تمر أي بيانات عبر بنية طرف ثالث: فمزودو الوكلاء يتلقون سياقك، وإقران الترحيل أو موصلات البوتات تستخدم خدمات Orca
+- **[MyAgents](https://myagents.io)** — مساحة عمل لسطح المكتب على macOS وWindows، مجانية بترخيص Apache-2.0، تجدول مهام وكلاء متكررة وتربط الوكلاء بـ Feishu وDingTalk وTelegram وتصل حواسيبك ببعضها؛ أما Orca فيتمحور حول git worktrees ومراجعة الفروق على مستوى السطر وتطبيقي iOS وAndroid، ويعمل أيضًا على L
+- **[OpenCode](https://opencode.ai)** — وكيل برمجة مفتوح المصدر يركّز على الطرفية ويدعم العديد من مزوّدي النماذج، بينها النماذج المحلية؛ وهو أيضًا في قائمة وكلاء Orca، فهما متكاملان لا متنافسان. راجع [مراجعة OpenCode](/ar/power-local-llm/opencode-review).
+- هل يمكن لـ Orca استخدام نماذج LLM محلية؟
+- ليس بمفرده. لا يتضمن Orca أي LLM، ولا يصف التوثيق الذي راجعناه وضعاً للاستدلال المحلي؛ ومكان تشغيل النموذج يعتمد على الوكيل الذي تشغّله. يوثّق [OpenCode](/ar/power-local-llm/opencode-review) و[Goose](/ar/power-local-llm/goose-review) إعدادات للنماذج المحلية. لم تختبرها PromptQuorum داخل Orca. أما ال
+- ما الوكلاء الذين يعمل معهم Orca؟
+- يذكر README ‏34 وكيلاً بالاسم، منهم Claude Code وCodex وGrok وCursor وGitHub Copilot وOpenCode وAmp وGoose وCline وQwen Code، ويقول إن أي وكيل يعمل في الطرفية يصلح. وعليك توفير اشتراك كل وكيل أو مفتاحه.
+- هل Orca مجاني ومفتوح المصدر؟
+- نعم. Orca مرخّص برخصة MIT ويصفه الموقع بأنه مجاني ومفتوح المصدر، ولم يُعثر على خطة مدفوعة. تدفع لمزودي الوكلاء، ولمزود السحابة لديك إن استخدمت جهازاً افتراضياً.
+- الشفرة المصدرية علنية، وإصدارات macOS موقّعة وموثّقة، وإصدارات Windows موقّعة عبر SignPath. لكن الوكلاء يبدأون افتراضياً بتجاوز طلبات الإذن، فاختر Manual إن أردت التأكيد. لم تدقق PromptQuorum الشفرة ولم تختبر ما يرسله التطبيق.
+- وكلاء لهم ذاكرتهم الخاصة تكلّفهم عبر الدردشة أو Slack أو GitHub أو Linear أو وفق جدول. تعمل على الحاسوب الذي تختاره بحساب Claude Code أو Codex أو غيره، فيُحتسب عملها من تلك الخطة. ووسمتها ملاحظات الإصدار بأنها Beta.
+- نعم. يوفر [دليل الإضافات](https://orca.dev/plugins) سمات ومحررات وحزم لغات ولوحات من Stably AI ومن المجتمع. وبعضها شفرة لأطراف ثالثة، فتحقق من الناشر قبل التثبيت؛ ولم تختبر PromptQuorum أياً منها.
+- هل يعمل Orca مع Feishu أو Lark؟
+- بصيغة تجريبية محدودة فقط. يحتوي المستودع على [دليل موصل Feishu / Lark](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md) الذي يشترط تفعيل حسابك، وتصف ملاحظات v1.4.305 موصل Lark بأنه خلف مفتاح بناء معطّل.
+- هل يمكن تشغيل Orca على خادم بعيد؟
+- نعم. يمكنك العمل عبر SSH، أو إقران Remote Orca Server تستضيفه بنفسك، أو استخدام جهاز افتراضي من مزودك. الجهاز ملكك وOrca لا يبيع الاستضافة، ويستمر الوكلاء في العمل عند سكون حاسوبك.
+- استخدم `brew install --cask stablyai/orca/orca`. يحذّر README من أن الاسم المجرد `orca` يخص cask من Plotly لا علاقة له، وأن cask الإصدار المرشّح `orca@rc` يتعارض مع المستقر.
+- هل يعمل Orca على Linux وWindows؟
+- نعم. تتضمن الإصدارات حزم AppImage وDEB وRPM لنظام Linux بمعماريتي x64 وarm64، ومثبّتات EXE لنظام Windows بمعماريتي x64 وARM64. وعلى Linux تُثبَّت واجهة أوامر Orca باسم `orca-ide`، لأن قارئ الشاشة في GNOME يستخدم الاسم `orca`.
+- لبيئة سطح مكتب تجدول مهام الوكلاء انظر [MyAgents](/ar/power-local-llm/myagents-review) (لنظامي macOS وWindows). وإن أردت وكيلاً واحداً بدلاً من مساحة لعدة وكلاء، فانظر [OpenCode](/ar/power-local-llm/opencode-review) أو [Goose](/ar/power-local-llm/goose-review)، ويمكن لـ Orca تشغيلهما أيضاً.
+- كثيراً. تُظهر [صفحة الإصدارات](https://github.com/stablyai/orca/releases) إصدارات مستقرة حتى v1.4.308 بتاريخ 12 ديسمبر 2026، أحياناً عدة إصدارات في اليوم، وأُنشئ المستودع في 17 مارس 2026.
+- يؤكد الإصدار الحالي (1.4.308) وتاريخ نشره وملفات كل منصة.
+- https://orca.dev/docs/bots/security
+- أين تعمل البوتات ومحفزاتها وما يمر عبر Orca Cloud.
+- https://orca.dev/docs/agents/supported
+- خيارات الأذونات الافتراضية للوكلاء المدعومين.
+- https://orca.dev/docs/ways-to-run
+- SSH وRemote Orca Server والأجهزة السحابية، ومن يدفع ثمن الجهاز.
+- إضافات رسمية وأخرى من المجتمع.
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- دليل الإصدار التجريبي لموصل Feishu / Lark
+- متطلبات موصل Feishu وLark.
+- [مراجعة OpenCode](/ar/power-local-llm/opencode-review) — وكيل برمجة مفتوح المصدر يركّز على الطرفية ويدعم العديد من مزوّدي النماذج.
+- **Orca는 Stably AI가 [orca.dev](https://orca.dev)에서 제공하는 무료 오픈소스(MIT) 데스크톱 "에이전트 IDE"로, macOS, Windows, Linux에서 여러 CLI 코딩 에이전트를 각각 전용 git worktree에서 병렬로 실행합니다.** 이미 구독 중인 에이전트(Claude Code, Codex, OpenCode, Grok, 그리고 터미널에서 실행되는 모든 에이전트)와 함께 사용하며, diff 리뷰, 내장 브라우저, GitHub 및 Linear 작업, 선택형 원격 서버를 더하고 iOS
+- GitHub 저장소의 스타는 약 ${ST.ko('orca')}개이며 2026년 3월에 생성되어 프로젝트는 아직 1년이 되지 않았습니다
+- 릴리스 노트에서 베타로 표시된 Orca Bots는 채팅, Slack, GitHub, Linear 또는 일정에서 요청을 받아 사용자의 컴퓨터에서 작업합니다
+- 회사: Stably AI. 개인정보 처리방침에 따르면 Lovecast Inc.의 상호이며 사업장 주소는 캘리포니아주 샌프란시스코입니다. 웹사이트에는 "Backed by Y Combinator"라고 되어 있습니다
+- 에이전트: README는 Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose, Qwen Code 등 34개를 명시하며 모든 CLI 에이전트가 작동한다고 설명합니다
+- [README](https://github.com/stablyai/orca), [문서](https://orca.dev/docs), [웹사이트](https://orca.dev)에 따르면 Orca의 주요 기능은 일곱 가지로 나뉩니다.
+- **Orca Bots** — 봇은 자체 메모리를 가지며 채팅, Slack, GitHub, Linear 또는 일정에서 요청을 받습니다. Claude Code나 Codex 로그인으로 실행되며 봇이 있는 컴퓨터가 깨어 있을 때만 작동합니다([문서](https://orca.dev/docs/bots))
+- **Orca는 모든 데스크톱 OS에서는 내려받은 설치 파일이나 패키지로, iOS와 Android에서는 앱 스토어에서 설치합니다.** [GitHub 릴리스](https://github.com/stablyai/orca/releases/latest) 파일과 [설치 가이드](https://orca.dev/docs/install) 기준입니다.
+- [GitHub Releases](https://github.com/stablyai/orca/releases/latest)의 x64 또는 ARM64 EXE
+- Beta: [App Store의 Orca](https://apps.apple.com/us/app/orca-ide/id6766130217)
+- 베타: [Google Play](https://play.google.com/store/apps/details?id=dev.orca.app) 또는 APK
+- 현재 버전은 **1.4.308**이며 마지막 업데이트는 2026년 12월 12일입니다([GitHub Releases](https://github.com/stablyai/orca/releases)). 유지보수 중단 경고는 해당되지 않습니다. 설치 가이드는 macOS 13.4 이상을 요구합니다.
+- 모바일 및 원격 연결은 Cloudflare Workers와 Durable Objects에서 Orca용으로 운영되는 릴레이 인프라를 거칠 수 있으며, 정책에 따르면 미국과 홍콩 리전을 사용합니다. 휴대전화 페어링은 로컬 네트워크나 Tailscale 전용으로 설정할 수도 있습니다([모바일 문서](https://orca.dev/docs/mobile)). 푸시 알림은 Apple 또는 Firebase 서비스를 사용합니다
+- 에이전트는 기본적으로 권한 확인을 건너뛰는 옵션으로 실행되므로 셸 명령마다 확인하지 않고 동작할 수 있습니다. 원하지 않으면 [문서](https://orca.dev/docs/agents/supported)의 안내대로 Settings → Agents → Agent Permissions에서 Manual을 선택해야 합니다
+- Slack, GitHub, Linear에서 호출하는 봇은 Orca 로그인이 필요하며, Orca Cloud는 컴퓨터가 가져갈 때까지 요청을 최대 하루 보관하고 웹훅 본문 등 일부 텍스트는 최대 7일 보관합니다([봇 보안 문서](https://orca.dev/docs/bots/security))
+- 설정 외에도 `DO_NOT_TRACK=1` 또는 `ORCA_TELEMETRY_DISABLED=1`로 텔레메트리를 끌 수 있습니다([텔레메트리 문서](https://orca.dev/docs/telemetry))
+- 클라우드 VM: 제공업체는 사용자가 직접 준비하고 비용도 그 업체에 지불합니다. [문서](https://orca.dev/docs/ways-to-run)는 Orca가 관리형 VPS 호스팅을 판매하지 않는다고 설명합니다
+- 모델을 기본적으로 자신의 하드웨어에서 실행하려는 경우: Orca는 LLM을 실행하지 않으며 로컬 모델 지원은 연결하는 에이전트에 달려 있습니다. 로컬 모델 경로가 문서화된 에이전트는 [OpenCode](/ko/power-local-llm/opencode-review) 또는 [Goose](/ko/power-local-llm/goose-review)를 참고하십시오
+- 모든 트래픽이 제3자 인프라를 거치지 않아야 하는 경우: 에이전트 제공업체가 컨텍스트를 받으며, 릴레이 페어링과 봇 커넥터는 Orca 서비스를 사용합니다
+- **[MyAgents](https://myagents.io)** — macOS와 Windows용 무료 Apache-2.0 데스크톱 워크벤치로, 반복되는 에이전트 작업을 예약하고, 에이전트를 Feishu, DingTalk, Telegram에 연결하며, 자신의 컴퓨터들을 연결합니다. Orca는 대신 git worktree, 줄 단위 diff 리뷰, iOS 및 Android 앱을 중심으로 하며 Linux에서도 실행됩니다. [MyAgents 리뷰](/ko/power-local-llm/myagents-review)를 참고하십시오.
+- **[OpenCode](https://opencode.ai)** — 로컬 모델을 포함해 다양한 모델 제공업체를 지원하는 터미널 중심의 오픈소스 코딩 에이전트입니다. Orca의 에이전트 목록에도 있으므로 둘은 경쟁보다 보완 관계입니다. [OpenCode 리뷰](/ko/power-local-llm/opencode-review)를 참고하십시오.
+- Orca에서 로컬 LLM을 사용할 수 있습니까?
+- Orca 자체로는 불가능합니다. LLM이 내장되어 있지 않고, 확인한 문서에 로컬 추론 모드 설명이 없습니다. 모델이 실행되는 위치는 실행하는 에이전트에 따라 다릅니다. [OpenCode](/ko/power-local-llm/opencode-review)와 [Goose](/ko/power-local-llm/goose-review)는 로컬 모델 설정 방법을 문서화하고 있습니다. PromptQuorum은 Orca 안에서 이를 테스트하지 않았습니다. 음성 받아쓰기는 별도 기능이며 기기 내 음성 모델을 사용할 수 있습니다.
+- README는 Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline, Qwen Code 등 34개를 명시하며, 터미널에서 실행되는 에이전트라면 작동한다고 설명합니다. 각 에이전트의 구독이나 키는 직접 준비해야 합니다.
+- 그렇습니다. Orca는 MIT 라이선스이며 웹사이트는 무료 오픈소스라고 설명합니다. 유료 요금제는 확인되지 않았습니다. 비용은 에이전트 제공업체에, 클라우드 VM을 쓰면 본인의 클라우드 업체에도 지불합니다.
+- 소스 코드가 공개되어 있고 macOS 빌드는 서명 및 공증되었으며 Windows 빌드는 SignPath로 서명됩니다. 다만 에이전트가 기본적으로 권한 확인을 건너뛰고 시작하므로, 확인이 필요하면 Manual로 바꾸십시오. PromptQuorum은 코드를 감사하거나 앱의 전송 내용을 테스트하지 않았습니다.
+- 자체 메모리를 가진 에이전트로, 채팅, Slack, GitHub, Linear 또는 일정으로 작업을 맡깁니다. 선택한 컴퓨터에서 Claude Code, Codex 등의 로그인으로 실행되므로 사용량은 해당 요금제에 포함됩니다. 릴리스 노트에는 베타로 표시되었습니다.
+- [플러그인 카탈로그](https://orca.dev/plugins)에서 Stably AI와 커뮤니티가 만든 테마, 편집기, 언어 팩, 패널을 설치할 수 있습니다. 일부는 제3자 코드이므로 설치 전에 게시자를 확인하십시오. PromptQuorum은 플러그인을 테스트하지 않았기 때문에 특정 항목을 추천하지 않습니다.
+- Orca는 Feishu나 Lark를 지원합니까?
+- 제한된 베타만 있습니다. 저장소의 [Feishu / Lark 커넥터 가이드](https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md)는 계정 허용 플래그를 요구하며, v1.4.305 릴리스 노트는 Lark 커넥터가 비활성화된 빌드 스위치 뒤에 있다고 설명합니다.
+- Orca를 원격 서버에서 실행할 수 있습니까?
+- 가능합니다. SSH로 작업하거나, 직접 운영하는 Remote Orca Server를 페어링하거나, 본인 클라우드 업체의 VM을 사용할 수 있습니다. 장비는 사용자 소유이며 Orca는 호스팅을 판매하지 않습니다. 노트북이 절전 상태여도 에이전트는 계속 작동합니다.
+- Homebrew로 Orca를 어떻게 설치합니까?
+- `brew install --cask stablyai/orca/orca`를 사용합니다. README는 `orca`라는 이름만 쓰면 무관한 Plotly cask이며, 릴리스 후보 cask `orca@rc`는 안정판과 충돌한다고 경고합니다.
+- Orca는 Linux와 Windows에서 실행됩니까?
+- 그렇습니다. 릴리스에는 Linux x64 및 arm64용 AppImage, DEB, RPM과 Windows x64 및 ARM64용 EXE 설치 파일이 포함됩니다. Linux에서는 GNOME 화면 읽기 프로그램이 이미 `orca`라는 이름을 사용하므로 Orca CLI가 `orca-ide`로 설치됩니다.
+- 에이전트 작업을 예약하는 데스크톱 환경이 필요하면 [MyAgents](/ko/power-local-llm/myagents-review)(macOS, Windows)를 참고하십시오. 여러 개를 묶는 환경이 아니라 단일 에이전트를 원하면 Orca에서도 실행할 수 있는 [OpenCode](/ko/power-local-llm/opencode-review)나 [Goose](/ko/power-local-llm/goose-review)를 살펴보십시오.
+- 자주 업데이트됩니다. [릴리스 페이지](https://github.com/stablyai/orca/releases)에는 2026년 12월 12일의 v1.4.308까지 안정판이 올라와 있고 하루에 여러 번인 경우도 있습니다. 저장소는 2026년 3월 17일에 생성되었습니다.
+- 현재 버전(1.4.308), 게시일, 플랫폼별 릴리스 파일을 확인합니다.
+- https://orca.dev/docs/bots/security
+- 봇 실행 위치, 트리거, Orca Cloud를 거치는 데이터.
+- https://orca.dev/docs/agents/supported
+- https://orca.dev/docs/ways-to-run
+- SSH, Remote Orca Server, 클라우드 VM과 비용 부담 주체.
+- https://github.com/stablyai/orca/blob/main/docs/connectors/feishu-lark-beta.md
+- [OpenCode 리뷰](/ko/power-local-llm/opencode-review) — 다양한 모델 제공업체를 지원하는 터미널 중심의 오픈소스 코딩 에이전트.
