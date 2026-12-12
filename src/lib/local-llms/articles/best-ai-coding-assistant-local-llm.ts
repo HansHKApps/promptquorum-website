@@ -5,7 +5,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     title: 'Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     seoTitle: 'Best AI Coding Assistant & IDE for Local LLMs 2026',
     metaDescription: 'Compare 5 AI coding assistants & IDEs with native local LLM support: Ollama, LM Studio, pricing, privacy. Cursor vs Continue.dev vs Cody.',
     heroImage: '/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp',
@@ -425,6 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
             { q: 'What is the best local AI for coding?', a: 'For most developers, a local AI coding assistant means Continue or Cline driving a local model through Ollama or LM Studio. That combination gives you completion and chat inside the editor with nothing leaving the machine. "Local AI" and "local LLM" mean the same thing here — the model runs on your hardware rather than a vendor API — and the choice that actually matters is which model you point it at, not which of the two names you searched for. The comparison above ranks the setups on exactly that.' },
             { q: 'Does this work in RustRover, RubyMine, GoLand, Rider or CLion?', a: 'Yes. The JetBrains plugins covered here install the same way across the whole family — RustRover, RubyMine, GoLand, Rider, CLion, PyCharm and IntelliJ IDEA — because they share one plugin platform. You point the plugin at a local endpoint and the IDE never opens a connection to a vendor. That is what makes this workable behind a corporate firewall or under an on-prem policy that forbids sending source code to a cloud service: the inference happens on the developer machine, so there is no code egress to review.' },
+            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
         ],
       },
       relatedGuides: {
@@ -825,6 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Cómo migro de GitHub Copilot a una alternativa local?',
             a: 'Instala Continue.dev (gratis) o Cursor (desde $8/mes). Ambos tienen soporte de LLM local. Continue.dev es la migración más rápida (sin costo). Cursor tiene mejor UX pero requiere suscripción.',
           },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
         ],
       },
       relatedGuides: {
@@ -1249,6 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كيف أنتقل من GitHub Copilot إلى بديل محلي؟',
             a: 'ثبّت Continue.dev (مجاني) أو Cursor (من 8 دولارات/شهر). كلاهما بدعم LLM محلي. Continue.dev هو الانتقال الأسرع (دون تكلفة). وCursor بتجربة مستخدم أفضل لكنه يتطلب اشتراكًا.',
           },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
         ],
       },
       relatedGuides: {
@@ -1303,7 +1306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     designSkin: 'hub',
     title: 'Melhor assistente de código IA para LLM local 2026: Cursor vs Continue.dev vs Cody comparados',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     seoTitle: 'Melhor assistente de código IA e IDE para LLM local 2026',
     metaDescription: 'Compare 5 assistentes de código IA com suporte LLM local nativo: Ollama, LM Studio, privacidade, preços. Cursor vs Continue.dev vs Cody.',
     heroImage: '/images/best-ai-coding-assistant-local-llm-comparison-hero-pt.webp',
@@ -1545,6 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qual assistente de código é melhor para conformidade com a LGPD?', a: 'Tabnine com opção self-hosted é a melhor escolha para conformidade com a LGPD. Continue.dev com LLMs locais também garante que nenhum código saia da organização. Evite ferramentas cloud-only para código que contém dados pessoais.' },
           { q: 'O Cursor suporta LLMs locais?', a: 'Sim, via configuração de endpoint OpenAI personalizado. Configure o Ollama como backend e aponte o Cursor para localhost:11434. Não é tão simples quanto o Continue.dev, mas funciona bem.' },
           { q: 'Continue.dev vs Cursor: qual é melhor para uma startup brasileira?', a: 'Continue.dev para equipes conscientes de privacidade e LGPD -- gratuito, local-first, sem dados enviados a terceiros. Cursor para equipes que priorizam velocidade de desenvolvimento e UX refinada e aceitam dados na nuvem.' },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
         ],
       },
       relatedArticles: {
@@ -1997,6 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ist Continue.dev für deutsche Mittelstands-Entwicklung geeignet?',
             a: 'Ja, ausgezeichnet. Für Mittelstands-Teams mit Datenschutz-Anforderungen ist Continue.dev ideal: Kostenlos, Open Source, keine Cloud-Abhängigkeit, funktioniert mit BSI-Grundschutz-Compliance. Setup erfordert technisches Know-how, aber kein Enterprise-Budget. Pairing mit lokaler Infrastruktur (Ollama auf firmeninternem Server) erfüllt strenge Deutsche Compliance-Standards.',
           },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
         ],
       },
       relatedGuides: {
@@ -2367,6 +2372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Continue.dev fonctionne-t-il dans les IDEs JetBrains?',
             a: 'Oui, Continue.dev a des plugins JetBrains officiels (IntelliJ, PyCharm, CLion, etc.). L\'installation est la même que VS Code.',
           },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
         ],
       },
       relatedGuides: {
@@ -2442,7 +2448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickStartSection: { id: 'quick-start', title: 'ローカルLLM設定：Continue.dev + Ollama（10ステップガイド）', content: 'ローカルで最速のAIコード補完を得る方法。このガイドはContinue.dev（無料）+ Ollama（無料）を使用。\n\n**セットアップ時間方法論（2026年6月テスト）:**\n- **テストプラットフォーム:** macOS 14.5（M3 Max）、Ollama 0.30.8、新鮮macOS\n- **モデルサイズ:** Qwen2.5-Coder 14B（~9GBダウンロード）\n- **時間範囲:** ステップ1–9で15–25分；ステップ10に追加3–5秒\n- **ネットワーク:** 典型的な住宅ギガビット（100Mbps継続）\n- **ハードウェア:** M3 Max 16コア、48GB RAM（代表的）\n\n**あなたの時間は異なる可能性：** WSL2付きWindows +5–10分；GPU付きLinux -2–3分。', items: ['**ステップ1：Ollamaをインストール。** ollama.comに移動、OSのOllamaインストーラをダウンロード。インストーラを実行。', '**ステップ2：Ollamaが実行中か確認。** ターミナルを開いて`ollama --version`を実行。バージョン出力が表示されるはず。', '**ステップ3：コーディングモデルをプル。** `ollama pull qwen2.5-coder:14b`を実行。~9GBダウンロード。コーヒーブレイク時間。', '**ステップ4：モデルをテスト。** `ollama run qwen2.5-coder:14b "Write a Python hello world"`を実行。コード出力が表示されるはず。', '**ステップ5：Ollama サーバーをスタート。** デフォルトではhttp://localhost:11434で実行。確認：`curl http://localhost:11434/api/tags`。', '**ステップ6：VS CodeにContinue.devをインストール。** 拡張機能を開く、「Continue」を検索、公式拡張機能をインストール。', '**ステップ7：Continue設定を構成。** Cmd+Shift+Pを押し、「Continue: Open Config」を入力、Enterを押す。`~/.continue/config.json`が開く。', '**ステップ8：OllamaをContinue設定に追加。** このJSONをあなたの設定に貼り付け。\n\n```json\n{\n  "models": [\n    {\n      "title": "Qwen Coder 14B (Local)",\n      "provider": "ollama",\n      "model": "qwen2.5-coder:14b",\n      "apiBase": "http://localhost:11434"\n    }\n  ],\n  "tabAutocompleteModel": {\n    "title": "Qwen Coder 14B (Local)",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:14b",\n    "apiBase": "http://localhost:11434"\n  }\n}\n```', '**ステップ9：VS Codeを再起動。** 閉じて再度開く。Continueが読み込まれるはず。', '**ステップ10：テスト。** Pythonファイルを開き、`# write a function to reverse a string`のようなコメントを入力、3–5秒待つ。Qwenがコードを提案するはず。Tabを押して受け入れます。'] },
       privacySection: { id: 'privacy-enterprise', title: 'プライバシー＆エンタープライズの考慮', image: '/images/ai-coding-assistant-privacy-flow-en.svg', content: 'それぞれのツールがサーバーに何を送信するか理解することは規制された作業に重要。**日本でのエンタープライズ展開：** 金融機関、医療、防衛、法務など規制業界では、企業秘密とお客様データの保護のためにローカル推論が推奨されています。Continue.dev＋OllamaまたはTabnine自己ホスティングは、日本のデータレジデンシー要件を満たし、企業が日本国内インフラ内でコード補完を維持できるようにします。', items: ['**Continue.dev（ローカルモード）。** 100%ローカル。ネットワーク呼び出しなし。完全にオフラインで動作。', '**Continue.dev（クラウドモード）。** チャット/補完で明示的に送信したもののみ。テレメトリはオプション。', '**Cursor。** Cursorクラウドモデル使用時、コードコンテキスト、クエリ、セレクションがCursorサーバーに送信。プライバシーモードで削減可能。', '**Cody。** クラウドモード時、コードコンテキストおよびリクエストはSourcegraphに送信。', '**Tabnine。** クラウドモード送信コンテキスト。セルフホスティング展開でエンタープライズ対応。', '**GitHub Copilot。** コードコンテキストはMicrosoftに送信。Enterprise Cloud オプション利用可。'] },
       contrarySection: { id: 'contrarian-take', title: '相反する見方：ローカルLLMコーディング代理人が間違った選択のとき', content: 'ローカルLLMコーディング代理人は常に正解ではない。代わりにクラウドを使用する時機：\n\n**GPUハードウェアがないあなた。** ローカルLLMはミニマム8GB VRAM必須。基本ラップトップで8GB RAM、専用GPU無しなら、クラウドツール はあなたの唯一のオプション。\n\n**あなたのコードはパブリックまたはオープンソース。** FOSSプロジェクトではプライバシーは無関係。無料または安価クラウドツール（GitHub Copilot教育経由、Codeium無料ティア）はハードウェア投資より意味あります。\n\n**あなたは最先端品質が必要。** 2026年最高のコーディングモデル（Claude Sonnet 4.5、GPT-5）はローカル選択肢を複雑な問題で10–25%アウトパフォーム。困難なアルゴリズム作業の場合、クラウドが勝ちます。', items: [] },
-      faqSection: { id: 'faq', title: 'よくある質問', faqs: [{ q: 'どのAIコーディング代理人がローカルLLM対応が最高ですか？', a: 'Continue.dev。ローカルLLM（Ollama、LM Studio、llama.cpp）をプライマリターゲットとして構築。セットアップはシンプル、すべての機能ローカルで機能。' }, { q: 'Continue.devは本当に無料ですか？', a: 'Continue.devは本当に無料でオープンソース（Apache 2.0）。創業者はオプション企画サービス・エンタープライズ契約経由で開発資金。' }, { q: '私はCursorでOllamaを使用できますか？', a: 'はい、カスタムOpenAI APIエンドポイント設定経由。OllamaのURLをCursorに指し示し、補完がローカルへルート。' }, { q: 'どのローカルLLMはコード補完向けに最高ですか？', a: 'Qwen2.5-Coder 14Bはコーディング向けに優秀で12GB VRAMに装着。' }, { q: 'GitHub CopilotはローカルLLMをサポートしますか？', a: 'いいえ。GitHub Copilotはクラウドのみ。あなたのコードはMicrosoftサーバーに送信。' }, { q: 'CursorとContinue.devの違いは何ですか？', a: 'Cursorは月額$8からVS Code フォーク。Continue.devは無料、オープンソース、ローカルLLM向けに設計。' }, { q: 'Tabnineセルフホスティングはエンタープライズコスト価値ありですか？', a: 'あなたに厳密なコンプライアンス要件あり、インフラコスト正当化できる場合のみ。' }, { q: 'ラップトップでローカルLLM補完を使用できますか？', a: 'はい、12GB+ RAM（またはMacで16GB+統合メモリ）を持つなら。' }, { q: 'ローカルAIコード補完向けに何GBのVRAMが必要ですか？', a: 'ミニマム8GB（7Bモデル）。快適12GB（14Bモデル）。最適24GB（33Bモデル）。' }, { q: 'Continue.devはJetBrains IDEで機能しますか？', a: 'はい、公式JetBrains プラグイン有。インストールはVS Codeと同じ。' }] },
+      faqSection: { id: 'faq', title: 'よくある質問', faqs: [{ q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" }, { q: 'どのAIコーディング代理人がローカルLLM対応が最高ですか？', a: 'Continue.dev。ローカルLLM（Ollama、LM Studio、llama.cpp）をプライマリターゲットとして構築。セットアップはシンプル、すべての機能ローカルで機能。' }, { q: 'Continue.devは本当に無料ですか？', a: 'Continue.devは本当に無料でオープンソース（Apache 2.0）。創業者はオプション企画サービス・エンタープライズ契約経由で開発資金。' }, { q: '私はCursorでOllamaを使用できますか？', a: 'はい、カスタムOpenAI APIエンドポイント設定経由。OllamaのURLをCursorに指し示し、補完がローカルへルート。' }, { q: 'どのローカルLLMはコード補完向けに最高ですか？', a: 'Qwen2.5-Coder 14Bはコーディング向けに優秀で12GB VRAMに装着。' }, { q: 'GitHub CopilotはローカルLLMをサポートしますか？', a: 'いいえ。GitHub Copilotはクラウドのみ。あなたのコードはMicrosoftサーバーに送信。' }, { q: 'CursorとContinue.devの違いは何ですか？', a: 'Cursorは月額$8からVS Code フォーク。Continue.devは無料、オープンソース、ローカルLLM向けに設計。' }, { q: 'Tabnineセルフホスティングはエンタープライズコスト価値ありですか？', a: 'あなたに厳密なコンプライアンス要件あり、インフラコスト正当化できる場合のみ。' }, { q: 'ラップトップでローカルLLM補完を使用できますか？', a: 'はい、12GB+ RAM（またはMacで16GB+統合メモリ）を持つなら。' }, { q: 'ローカルAIコード補完向けに何GBのVRAMが必要ですか？', a: 'ミニマム8GB（7Bモデル）。快適12GB（14Bモデル）。最適24GB（33Bモデル）。' }, { q: 'Continue.devはJetBrains IDEで機能しますか？', a: 'はい、公式JetBrains プラグイン有。インストールはVS Codeと同じ。' }] },
       relatedGuides: { id: 'related-guides', title: '関連ガイド', content: 'ローカルLLM開発ワークフローを深める。', items: ['[Ollama をインストール](/ja/local-llms/how-to-install-ollama) — すべてのプラットフォーム向け完全インストールガイド', '[LM Studio をインストール](/ja/local-llms/how-to-install-lm-studio) — ステップバイステップ GUI セットアップガイド', '[VS Code + Cursor（ローカルLLM）](/ja/local-llms/local-llms-with-vscode-cursor) — Cursor + Ollamaのステップバイステップガイド', '[ローカルLLM開発者スタック2026](/ja/local-llms/local-llm-developer-stack) — 完全セットアップ：IDE + モデル + バックエンド + RAG', '[コーディング向け最高ローカルLLM](/ja/local-llms/best-local-llms-for-coding) — モデル選択ガイド (Qwen vs Mistral vs Deepseek)', '[OpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) — Cursor向けOpenAIエンドポイントとしてOllamaを設定', '[Ollama vs LM Studio](/ja/local-llms/ollama-vs-lm-studio) — ローカルLLM向けバックエンド選択', '[最高ローカルLLMフロントエンド](/ja/local-llms/best-local-llm-frontends) — ローカルモデル向けGUIツールとインターフェース', '[コード審査向け最高ローカルLLM](/ja/local-llms/best-local-llms-code-review) — コード審査専門モデル', '[ローカルLLMセットアップのトラブルシューティング](/ja/local-llms/troubleshooting-local-llm-setup) — 一般的なインストールと実行時エラーの解決', '[機密データ向けローカルLLM](/ja/local-llms/private-local-llm-sensitive-data) — プライバシーファーストセットアップガイド', '[Local vs ChatGPT Plus](/ja/local-llms/local-llms-vs-chatgpt-plus) — コストと能力の比較', '[コーディングワークフロー向けローカルLLM](/ja/local-llms/local-llms-for-coding-workflows) — ワークフローパターンとベストプラクティス'] }
     },
   },
@@ -2455,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/best-ai-coding-assistant-local-llm-comparison-hero-zh.webp',
     intro: '本地运行AI编程助手能保护企业代码隐私，满足监管要求。本指南对比5款领先工具，帮助您根据团队规模、预算、数据安全需求做出最佳选择。',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-11',
     readTime: '8 分钟',
     educationalLevel: 'Intermediate',
     primaryTerm: 'local LLM AI coding assistant',
@@ -2498,7 +2504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickStartSection: { id: 'quick-start', title: '快速开始（10步）', content: '本地获取最快AI补完。Continue.dev（免费）+ Ollama（免费）。\n\n**时间：** 15–25分钟。', items: ['**1. 安装Ollama** — ollama.com', '**2. 验证** — ollama --version', '**3. 拉取** — ollama pull qwen2.5-coder:14b', '**4. 测试** — ollama run qwen2.5-coder:14b', '**5. 启动** — localhost:11434', '**6. 安装** — VS Code Continue扩展', '**7. 配置** — Continue: Open Config', '**8. 添加模型** — JSON配置', '**9. 重启** — VS Code', '**10. 测试** — 输入注释，获得补完'] },
       privacySection: { id: 'privacy-enterprise', title: '隐私', image: '/images/ai-coding-assistant-privacy-flow-en.svg', content: '理解数据流对受管制工作至关重要。', items: ['**Continue.dev本地** — 100%本地', '**Continue.dev云** — 仅显式内容', '**Cursor** — 代码到Cursor服务器', '**Cody** — 代码到Sourcegraph', '**Tabnine** — 云发送；自托管保留', '**Copilot** — 代码到Microsoft'] },
       contrarySection: { id: 'contrarian-take', title: '反向观点', content: '本地LLM并非总是答案。无GPU时用云。代码公开时用免费工具。需最佳质量时云更好。', items: [] },
-      faqSection: { id: 'faq', title: '常见问题', faqs: [{ q: '最好的本地支持？', a: 'Continue.dev。以本地为主要目标。简单，全功能本地工作。' }, { q: '真的免费？', a: '是的。Apache 2.0开源。无陷阱。' }, { q: 'Cursor + Ollama？', a: '是的。自定义OpenAI API端点。10-15分钟设置。' }, { q: '最好的本地LLM？', a: 'Qwen2.5-Coder 14B。小系统7B。大系统33B。' }, { q: 'Copilot本地？', a: '否。仅云。用Continue.dev。' }, { q: '区别？', a: 'Cursor 月額$8から。Continue免费开源。' }, { q: 'Tabnine值得？', a: '严格合规时。多数情况Cody更好。' }, { q: '笔记本可用？', a: '可以。12GB+ RAM。M芯片很好。' }, { q: '需多少VRAM？', a: '最少8GB。舒适12GB。最优24GB。' }, { q: 'JetBrains？', a: '是的。官方插件。' }] },
+      faqSection: { id: 'faq', title: '常见问题', faqs: [{ q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" }, { q: '最好的本地支持？', a: 'Continue.dev。以本地为主要目标。简单，全功能本地工作。' }, { q: '真的免费？', a: '是的。Apache 2.0开源。无陷阱。' }, { q: 'Cursor + Ollama？', a: '是的。自定义OpenAI API端点。10-15分钟设置。' }, { q: '最好的本地LLM？', a: 'Qwen2.5-Coder 14B。小系统7B。大系统33B。' }, { q: 'Copilot本地？', a: '否。仅云。用Continue.dev。' }, { q: '区别？', a: 'Cursor 月額$8から。Continue免费开源。' }, { q: 'Tabnine值得？', a: '严格合规时。多数情况Cody更好。' }, { q: '笔记本可用？', a: '可以。12GB+ RAM。M芯片很好。' }, { q: '需多少VRAM？', a: '最少8GB。舒适12GB。最优24GB。' }, { q: 'JetBrains？', a: '是的。官方插件。' }] },
       relatedGuides: { id: 'related-guides', title: '相关指南', content: '深化本地工作流。', items: ['[Ollama 安装指南](/zh/local-llms/how-to-install-ollama) — 所有平台完整安装指南', '[LM Studio 安装指南](/zh/local-llms/how-to-install-lm-studio) — 分步 GUI 设置指南', '[VS Code + Cursor](/zh/local-llms/local-llms-with-vscode-cursor) — Cursor + Ollama 分步设置指南', '[本地栈2026](/zh/local-llms/local-llm-developer-stack) — 完整设置：IDE + 模型 + 后端 + RAG', '[最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) — 模型选择指南（Qwen vs Mistral vs Deepseek）', '[OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) — 将 Ollama 配置为 Cursor 的 OpenAI 端点', '[Ollama vs LM Studio](/zh/local-llms/ollama-vs-lm-studio) — 本地 LLM 后端选择', '[最佳本地LLM前端](/zh/local-llms/best-local-llm-frontends) — 本地模型的 GUI 工具和界面', '[代码审查最佳本地LLM](/zh/local-llms/best-local-llms-code-review) — 代码审查专用模型', '[本地LLM设置故障排除](/zh/local-llms/troubleshooting-local-llm-setup) — 解决常见安装和运行时错误', '[敏感数据本地LLM](/zh/local-llms/private-local-llm-sensitive-data) — 隐私优先设置指南', '[本地 vs ChatGPT Plus](/zh/local-llms/local-llms-vs-chatgpt-plus) — 成本和功能比较', '[编程工作流本地LLM](/zh/local-llms/local-llms-for-coding-workflows) — 工作流模式和最佳实践'] },
     },
     schema: {
@@ -2903,6 +2909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'GitHub Copilot에서 로컬 대안으로 어떻게 전환합니까?',
             a: 'Continue.dev(무료) 또는 Cursor(월 $8부터)를 설치하십시오. 둘 다 로컬 LLM 지원이 있습니다. Continue.dev가 더 빠른 마이그레이션(비용 없음)입니다. Cursor는 더 나은 UX이지만 구독이 필요합니다.',
           },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
         ],
       },
       relatedGuides: {
