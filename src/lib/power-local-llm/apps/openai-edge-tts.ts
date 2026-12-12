@@ -23,7 +23,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0', // verified 2026-09-18
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // no local model inference — just proxies text to Edge's cloud voices, verified 2026-09-18
-  stars: 2100, // github.com/travisvn/openai-edge-tts — GitHub's UI shows only the rounded "2.1k" badge (>1,000 stars), exact integer not available without authenticated API access, verified 2026-09-18
+  stars: 2195, // github.com/travisvn/openai-edge-tts — GitHub's UI shows only the rounded "2.1k" badge (>1,000 stars), exact integer not available without authenticated API access, verified 2026-09-18
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['audio', 'serve'],

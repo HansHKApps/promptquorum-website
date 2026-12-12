@@ -11,13 +11,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: 'Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration',
     seoTitle: 'whisper.cpp vs faster-whisper vs Whisper 2026: CPU/GPU',
     intro:
-      'whisper.cpp and faster-whisper are the two dominant implementations of OpenAI\'s Whisper speech-to-text model for local, offline transcription in 2026. whisper.cpp is a pure C/C++ port that runs on Apple Metal, CUDA, Vulkan, and CPU — making it ideal for Apple Silicon, embedded systems, and real-time voice applications. faster-whisper is a Python library using CTranslate2 that, according to its README, is up to 4× faster than the original Whisper at the same accuracy. This guide covers installation, performance benchmarks, real-time transcription setup, and a head-to-head comparison across platforms so you can pick the right tool for your pipeline.',
+      'whisper.cpp and faster-whisper are two widely used implementations of OpenAI\'s Whisper speech-to-text model for local, offline transcription in 2026. whisper.cpp is a pure C/C++ port that runs on Apple Metal, CUDA, Vulkan, and CPU — making it ideal for Apple Silicon, embedded systems, and real-time voice applications. faster-whisper is a Python library using CTranslate2 that, according to its README, is up to 4× faster than the original Whisper at the same accuracy. This guide covers installation, performance benchmarks, real-time transcription setup, and a head-to-head comparison across platforms so you can pick the right tool for your pipeline.',
     metaDescription:
       'faster-whisper is up to 4x faster than OpenAI Whisper; whisper.cpp adds Apple Metal. CPU vs GPU timings, VRAM and WER from published benchmarks.',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-en.webp',
@@ -72,7 +72,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Batch transcription → faster-whisper. Best throughput on GPU; easy async batching.',
           'WER accuracy: expected to be very close — both use the same Whisper model weights (quantization and decoding settings can cause small differences).',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -107,8 +107,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**whisper.cpp is the natural local STT choice for Apple Silicon.** The C/C++ port uses Core ML and Apple Metal for hardware acceleration — its README reports the Core ML encoder at more than 3× faster than CPU-only execution (developer-reported) — and needs no Python.',
           '**faster-whisper was faster on NVIDIA GPUs in the published tests we found, and it fits Python pipelines.** In the faster-whisper README test, int8 cut VRAM from 4708 MB (OpenAI Whisper fp16) to 2926 MB (large-v2, RTX 3070 Ti, developer-reported); a third-party RTX 4070 Ti test measured 23× real-time vs 15× for whisper.cpp CUDA (large-v3).',
           '**Both tools use identical Whisper model weights from OpenAI.** Accuracy should therefore be very close — the main differences are runtime performance and integration pathway; small WER differences can still arise from quantization and decoding settings, which we did not measure.',
-          '**Whisper large-v3 gives the best accuracy at 2.5% WER on English.** For most production use cases, Whisper small (3.4% WER, 2 GB RAM) or medium (2.9% WER, 5 GB RAM) offers a better speed-accuracy trade-off.',
-          '**Real-time transcription is achievable with both tools** — whisper.cpp via its `--stream` flag, faster-whisper via its built-in VAD (voice activity detection) pipeline. How far the text lags behind live speech varies by hardware and model size; we did not measure it.',
+          '**Whisper large-v3 gives the best accuracy at 2.5% WER on English.** The large-v3 figure is approximate: the Whisper paper does not cover large-v3. For most production use cases, Whisper small (3.4% WER, 2 GB RAM) or medium (2.9% WER, 5 GB RAM) offers a better speed-accuracy trade-off.',
+          '**Real-time transcription is achievable with both tools** — whisper.cpp via its `whisper-stream` tool, faster-whisper via its built-in VAD (voice activity detection) pipeline. How far the text lags behind live speech varies by hardware and model size; we did not measure it.',
           '**whisper.cpp runs on CPU, Metal, CUDA, and Vulkan** — making it the practical choice for cross-platform embedded use (Raspberry Pi, Windows GPU setups, ARM servers). faster-whisper documents CPU and CUDA only (no documented Metal support on Mac).',
           '**For Raspberry Pi 5 and embedded Linux, whisper.cpp tiny and base on CPU** are the real-time-capable models — tiny runs comfortably faster than real-time, base around real-time with `-t 4`. The small model (3.4% WER) runs below real-time on the Pi 5 and is best for batch jobs. All inference is CPU (ARM NEON) — the Pi has no usable GPU path for Whisper. These Pi 5 figures are community-reported, not our own measurements.',
         ],
@@ -203,7 +203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Parameters:** ~756M — roughly half of large-v3\'s 1.55B, fitting in ~4 GB VRAM instead of ~10 GB.',
           '**Speed:** 6.3× faster than large-v3 according to the model card (relative latency, not a real-time factor), with WER within about 1% of large-v3 on long-form audio.',
-          '**WER:** ~2.6% on English — only ~0.1% higher than large-v3\'s 2.5%. The difference may be hard to notice on typical speech, but we did not test it.',
+          '**WER:** the model card reports accuracy within about 1% WER of large-v3 on long-form audio. We did not test the difference.',
           '**Compatibility:** Works with faster-whisper natively (`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`). For whisper.cpp, convert to GGML format using the distil-whisper GGML conversion script.',
           '**Best for:** Batch transcription jobs, server deployments with limited VRAM, and any use case where you want large-v3 quality at medium-model speed.',
           '**Not for:** Multilingual transcription — distil-large-v3 is English-only. For other languages, use large-v3 or medium.',
@@ -219,33 +219,35 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple Silicon advantage:** whisper.cpp exports models to Core ML format, enabling inference on the Apple Neural Engine. Its README reports the Core ML encoder at more than 3× faster than CPU-only execution (developer-reported).',
           '**Installation:** Clone the repo, run `make` (or `cmake`). Pre-built binaries available for common platforms. No Python dependency.',
           '**Model download:** `bash ./models/download-ggml-model.sh base.en` — downloads the GGML-format model file (~142 MB for base).',
-          '**CLI example:** `./main -m models/ggml-base.bin -f audio.wav` — transcribes a WAV file to stdout. Add `-l de` for German.',
-          '**Real-time stream mode:** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — transcribes from microphone in 3-second chunks.',
+          '**CLI example:** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — transcribes a WAV file to stdout. Add `-l de` for German.',
+          '**Real-time stream mode:** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — transcribes from microphone in 3-second chunks.',
           '**Python wrapper:** pywhispercpp provides a Python binding for whisper.cpp, enabling use in Python pipelines without sacrificing Metal acceleration.',
           '**VAD:** whisper.cpp supports optional Silero voice activity detection via `--vad` in `whisper-cli` (it needs a separate VAD model download). Stream mode still requires tuning `--step` and `--length` for your use case.',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp Latest Version & Updates',
         content:
-          '**The latest whisper.cpp release is v1.9.5, published October 6, 2026.** It syncs the bundled ggml library to v0.26.0 with backend work across CUDA, Vulkan, Metal, SYCL, OpenCL and CPU kernels, and adds Whisper fixes such as an abort callback during language detection and an integer-overflow fix in parallel chunk offsets. whisper.cpp is also packaged officially for Debian (sid) as `whisper.cpp` / `libwhisper-dev` / `libwhisper1`, alongside the long-standing unofficial Snap. faster-whisper\'s latest tagged release is still v1.2.1 (October 31, 2025), but the repository is actively maintained: its latest commit was on November 2, 2026 (checked November 3, 2026). Both runtimes still load the same OpenAI Whisper weights; we are not aware of a new model class that changed transcription accuracy in 2026.',
+          '**The latest whisper.cpp release is v1.9.6, published November 23, 2026.** It follows v1.9.5 (October 6, 2026) with a ggml library sync and backend updates, and fixes word-timestamp video (`wts`) output in the command-line tool. whisper.cpp is also packaged for Debian (testing and unstable) as `whisper.cpp` / `libwhisper-dev` / `libwhisper1`, alongside an unofficial Snap. faster-whisper\'s latest tagged release is still v1.2.1 (October 31, 2025), but its main branch received commits through November 12, 2026. Both runtimes load the same OpenAI Whisper weights; we are not aware of a new model class that changed transcription accuracy in 2026.',
         items: [
+          '**whisper.cpp v1.9.6 (November 23, 2026):** Syncs ggml with backend updates, among them ROCm/HIP, CUDA, Vulkan and CPU kernels, and fixes the `wts` output of the command-line tool.',
           '**whisper.cpp v1.9.5 (October 6, 2026):** Syncs ggml to v0.26.0 with CUDA, Vulkan, Metal, SYCL, OpenCL, WebGPU and CPU kernel updates, adds an abort callback during language detection, fixes an integer overflow in parallel chunk offsets, and makes the CLI return the correct error code when a file fails.',
           '**whisper.cpp v1.9.4 (September 11, 2026):** The server now returns the detected language, the encoder callback runs before language auto-detection, and Windows on ARM was added to the release job.',
           '**whisper.cpp v1.9.3 (August 20, 2026):** Syncs ggml to v0.20.2 with backend-wide performance improvements, Metal TQ2_0 quantization support, fused CUDA/SYCL kernels, and ARM/WASI fixes.',
@@ -254,8 +256,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5 (May 2026):** Streaming VAD (voice activity detection) improvements, server parameter-leak and token-timestamp fixes, and memory-leak fixes in the Ruby and VAD bindings.',
           '**whisper.cpp v1.8.4 (March 19, 2026):** Latest `ggml` sync with broad performance gains, a new `-g` / `--gpu-device` flag (and `GGML_CUDA` device selection) to pick a GPU, and UTF-8 segment-wrapping fixes.',
           '**Native VAD is now built into whisper.cpp.** Recent releases added a native voice-activity-detection path, narrowing a long-standing faster-whisper advantage — though faster-whisper\'s Silero VAD integration remains more turnkey.',
-          '**faster-whisper v1.2.1 (October 31, 2025):** Latest tagged release; `pip install faster-whisper` pulls it. There is no tagged release in 2026, but the main branch is active: its latest commit (November 2, 2026, checked November 3, 2026) fixes CI, and commits from October 16, 2026 add input validation, such as an error for languages a model does not support. v1.2.0 (August 2025) added distil-large-v3.5 support.',
-          '**CTranslate2 v4.8.4 (October 25, 2026):** The inference engine under faster-whisper shipped another release. It adds guards against integer overflow in tensor size computation, fixes for CPU Conv1D and for INT8 quantization-scale overflow on tiny weight rows, and an experimental offline text-to-speech implementation (Drama 3). The v4.8.3 release before it (October 13, 2026) added Windows ROCm fixes, load-time hardening, and a fix for a division by zero in Whisper `align()` when a window has no frames. v4.8.5 followed on November 2, 2026 (checked November 3, 2026) with CUDA attention-precision fixes and a Windows ROCm/HIP build guide.',
+          '**faster-whisper v1.2.1 (October 31, 2025):** Latest tagged release; `pip install faster-whisper` pulls it. There is no tagged release in 2026, but the main branch is active: commits from November 2026 fix a float32 dtype check and let batched transcription without VAD accept one full window. v1.2.0 (August 2025) added distil-large-v3.5 support.',
+          '**CTranslate2 v4.9.3 (December 12, 2026):** The inference engine under faster-whisper adds an opt-in CPU caching allocator and checks the frame count passed to Whisper `align()`. v4.9.0 (November 10, 2026) added an experimental Apple Metal (MPS) backend, and v4.9.1 (November 22, 2026) made `flash_attention` work for the Whisper encoder.',
           '**No new accuracy-class Whisper model in 2026.** OpenAI\'s newest multilingual weights remain large-v3-turbo (October 2024; 809M parameters, decoder cut from 32 to 4 layers, MIT license), which trades a small quality loss for much higher speed and runs in both tools. distil-large-v3 stays the English-only speed option. As far as we know, updates to either runtime are runtime and tooling changes, not accuracy changes.',
         ],
       },
@@ -395,7 +397,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             'Metric': 'Real-time streaming',
-            'whisper.cpp (large-v3)': 'Yes (--stream flag) ✓',
+            'whisper.cpp (large-v3)': 'Yes (whisper-stream) ✓',
             'faster-whisper (large-v3)': 'Yes (VAD pipeline)',
           },
           {
@@ -497,12 +499,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**Real-time transcription processes audio in chunks as it arrives from a microphone, producing text with a short lag behind speech.** Both tools support this, but with different trade-offs.',
         items: [
-          '**whisper.cpp stream mode:** Run `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Processes 3-second audio chunks; lag varies by hardware and model, not measured by us. No Python needed.',
+          '**whisper.cpp stream mode:** Run `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Processes 3-second audio chunks; lag varies by hardware and model, not measured by us. No Python needed.',
           '**faster-whisper VAD pipeline:** Use `vad_filter=True` in `model.transcribe()`. Silero VAD automatically segments audio at silence boundaries — more natural chunks than fixed-length windows.',
           '**Latency:** varies by hardware and model size and is not measured by us. Smaller models such as tiny typically respond faster but with a higher WER.',
           '**Model selection for real-time:** small or base is the practical sweet spot — fast enough to keep up with speech, accurate enough for clean audio. Avoid large-v3 for real-time unless you have a dedicated GPU.',
-          '**Microphone input:** whisper.cpp reads raw audio via SDL2 or portaudio. faster-whisper reads audio arrays from any Python audio library (sounddevice, pyaudio, soundfile).',
-          '**Stability:** whisper.cpp stream mode can produce repeated tokens ("hallucinate" short fillers) on silence. Suppress with `--suppress-blank` and `--no-speech-threshold`.',
+          '**Microphone input:** `whisper-stream` captures audio through SDL2 (build with `-DWHISPER_SDL2=ON`). faster-whisper reads audio arrays from any Python audio library (sounddevice, pyaudio, soundfile).',
+          '**Silence handling:** stream mode can produce repeated filler text on silence. Try the VAD mode of `whisper-stream` (`--step 0 --length 30000 -vth 0.6`), which transcribes when speech is detected.',
         ],
       },
       appleSiliconSection: {
@@ -554,7 +556,7 @@ curl -L -o ggml-base.bin \\
           '**Memory consequence:** float32 stores 4 bytes per parameter against 1 byte for int8, so by parameter count large-v3 (1.55B) needs roughly 6 GB for weights alone — more than the GTX 970\'s 4 GB. Small (244M, about 1 GB in float32) fits comfortably; medium (769M, about 3 GB) is borderline.',
           '**Speed:** We have not benchmarked a GTX 970, so there is no measured figure here. Expect float32 throughput well below the RTX 4070 Ti numbers in this guide, and test tiny, base and small on your own audio.',
           '**Check what your GPU supports:** `ctranslate2.get_supported_compute_types("cuda")` lists the compute types CTranslate2 accepts on your card.',
-          '**Fallbacks:** CPU int8 (`device="cpu", compute_type="int8"`) works on any modern x86 CPU, and whisper.cpp\'s quantized GGML models (for example `ggml-large-v3-q5_0.bin`, about 3–4 GB) are the usual way to fit larger models into 4 GB — verify the CUDA or Vulkan build on your card.',
+          '**Fallbacks:** CPU int8 (`device="cpu", compute_type="int8"`) works on any modern x86 CPU, and whisper.cpp\'s quantized GGML models (for example `ggml-large-v3-q5_0.bin`, about 1.1 GB on disk) are the usual way to fit larger models into 4 GB. Verify the CUDA or Vulkan build on your card.',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -570,7 +572,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Whisper on Raspberry Pi 5: tiny, base & small',
         content:
-          '**On a Raspberry Pi 5, whisper.cpp runs the tiny and base models in real time for live transcription, while the small model runs below real time and is best kept to batch jobs.** The Pi 5\'s quad-core Cortex-A76 has no usable GPU path for Whisper, so all inference is CPU (ARM NEON). Use the quantized GGML models (`ggml-*-q5_0.bin`) to cut memory use and speed inference.',
+          '**On a Raspberry Pi 5, whisper.cpp runs the tiny and base models in real time for live transcription, while the small model runs below real time and is best kept to batch jobs.** The Pi 5\'s quad-core Cortex-A76 has no usable GPU path for Whisper, so all inference is CPU (ARM NEON). Quantized GGML models (`ggml-*-q5_1.bin` for tiny, base and small) cut file size and memory use.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -585,7 +587,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Whisper small on Pi 5:** Reported to run slower than real time on CPU (we did not benchmark it, so treat any timing as indicative). Accurate at 3.4% WER (Whisper paper, LibriSpeech test-clean) but too slow for live captioning — use it for overnight/batch transcription.',
           '**Whisper base on Pi 5:** Reported to run at around real time with multithreading (`-t 4`); results vary with build, cooling and audio. The practical sweet spot for live transcription on the Pi, with acceptable 5.0% WER.',
           '**Whisper tiny on Pi 5:** Fastest option, generally reported to keep up with live use, at the cost of higher 7.6% WER. Best for wake-word and short-command recognition.',
-          '**Use quantized models:** `bash ./models/download-ggml-model.sh small-q5_0` trims RAM and speeds inference with minimal accuracy loss — important on the Pi 5\'s shared memory.',
+          '**Quantized models:** `bash ./models/download-ggml-model.sh small-q5_1` cuts the small model to about 190 MB on disk. Quantization does not always speed up CPU inference, so time it on your Pi.',
           '**faster-whisper on Pi 5:** Installable (`pip install faster-whisper`, CPU int8) and competitive for batch jobs, but whisper.cpp\'s lighter C binary is the more common embedded choice.',
           '**Thermals:** Sustained transcription pushes the Pi 5 CPU hard — use active cooling to avoid thermal throttling that erodes these numbers.',
         ],
@@ -665,10 +667,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**CUDA version mismatch:** Current faster-whisper releases need cuBLAS for CUDA 12 and cuDNN 9. If you are stuck on older libraries, pin ctranslate2: `pip install --force-reinstall ctranslate2==4.4.0` (CUDA 12 with cuDNN 8) or `3.24.0` (CUDA 11 with cuDNN 8). Check your CUDA version with `nvcc --version`.',
           '**Metal model export fails:** Ensure Xcode Command Line Tools are installed — run `xcode-select --install`. The Core ML export script requires the `coremltools` Python package: `pip install coremltools`.',
-          '**Hallucination on silence:** Both tools can produce repeated filler tokens on silent audio segments. Use `--no-speech-threshold 0.6` in whisper.cpp stream mode, or `vad_filter=True` in faster-whisper\'s `model.transcribe()` to skip silent segments automatically.',
-          '**Out of memory on large-v3:** Switch to int8 quantization in faster-whisper (`compute_type="int8"`) — in the README test (large-v2) it reduced VRAM from about 4.5 GB (float16) to about 2.9 GB. In whisper.cpp, use the quantized GGML variant (e.g., `ggml-large-v3-q5_0.bin`) which cuts memory to ~3–4 GB.',
+          '**Hallucination on silence:** Both tools can produce repeated filler tokens on silent audio. Use `--vad` (with a Silero VAD model) or `-nth` (no-speech threshold) in `whisper-cli`, or `vad_filter=True` in faster-whisper\'s `model.transcribe()`.',
+          '**Out of memory on large-v3:** Switch to int8 quantization in faster-whisper (`compute_type="int8"`); in the README test (large-v2) it reduced VRAM from about 4.5 GB to about 2.9 GB. In whisper.cpp, use a quantized GGML file such as `ggml-large-v3-q5_0.bin` (about 1.1 GB on disk; a third-party RTX 4090 test measured about 2.5 GB peak VRAM).',
           '**Garbled output on non-English audio:** Do not use `.en` model variants (tiny.en, base.en) for non-English speech — they are English-only. Use the multilingual models (base, small, medium, large-v3) and set the language explicitly: `-l de` in whisper.cpp or `language="de"` in faster-whisper.',
-          '**Slow CPU inference:** Ensure your CPU supports AVX2 instructions (required for optimized CPU inference). Check with `grep avx2 /proc/cpuinfo` on Linux or `sysctl machdep.cpu.features` on Mac. CPUs without AVX2 fall back to generic SIMD and will be 2–3× slower.',
+          '**Slow CPU inference:** Ensure your CPU supports AVX2 instructions (required for optimized CPU inference). Check with `grep avx2 /proc/cpuinfo` on Linux or `sysctl machdep.cpu.features` on Mac. CPUs without AVX2 fall back to generic SIMD and will be slower.',
         ],
       },
       faq: {
@@ -677,11 +679,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'Is there a Debian or apt package for whisper.cpp?',
-            a: 'Yes — whisper.cpp is now packaged officially for Debian (currently in sid), providing the `whisper.cpp` binary plus `libwhisper-dev` and `libwhisper1` for linking against it as a shared library. It hasn\'t reached stable Debian releases or Ubuntu\'s default repos yet, so on most systems you\'ll still need to add sid or build from source. An unofficial Snap (`sudo snap install whisper-cpp`) is also available for Debian 9+ and Ubuntu if you don\'t want to build from source or pull from sid.',
+            a: 'Yes. whisper.cpp is packaged for Debian testing and unstable (version 1.9.6 when this page was updated), providing the `whisper.cpp` binary plus `libwhisper-dev` and `libwhisper1` for linking against it as a shared library. Debian stable users need to pull it from testing or build from source. An unofficial Snap (`sudo snap install whisper-cpp`) is also available.',
           },
           {
             q: 'How do I check which version of whisper.cpp I have installed?',
-            a: 'Run the compiled binary with no arguments or `--help` — the version is printed in the banner line. You can also check the exact commit with `git describe --tags` inside the cloned repository, or compare your build date against the release notes at github.com/ggml-org/whisper.cpp/releases to see if you\'re behind the current v1.9.5.',
+            a: 'Run `./build/bin/whisper-cli --version`. You can also check the exact commit with `git describe --tags` inside the cloned repository, and compare it with the [whisper.cpp release notes](https://github.com/ggml-org/whisper.cpp/releases); the current release is v1.9.6.',
           },
           {
             q: 'Is the transcription accuracy the same between whisper.cpp and faster-whisper?',
@@ -733,7 +735,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Is mlx-whisper faster than whisper.cpp on a Mac?',
-            a: 'One independent test says yes for large-v3-turbo: Bill Mill\'s January 2026 rerun measured mlx_whisper at about 13.1 seconds against 26.7 seconds for whisper.cpp on the same long recording, roughly 2× faster. A community speed test on a short clip put the two close, with whisper.cpp using Core ML and q5_0 quantization. The M5 Pro figures in this guide were not compared against MLX, so benchmark your own audio before choosing.',
+            a: 'One independent test says yes for large-v3-turbo: Bill Mill\'s January 2026 rerun measured mlx_whisper at about 13.1 seconds against 26.7 seconds for whisper.cpp on the same long recording, roughly 2× faster. A community speed test on a short clip put the two close, with whisper.cpp using Core ML and q5_0 quantization. We have not tested MLX, so benchmark your own audio before choosing.',
           },
           {
             q: 'Is faster-whisper faster than OpenAI Whisper?',
@@ -741,7 +743,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Is Whisper faster on a GPU than on a CPU?',
-            a: 'For large models, yes; for small ones a CPU is often enough. In the faster-whisper README, large-v2 on an RTX 3070 Ti took 59 s at int8 for a 13-minute file, while the small model on an Intel Core i7-12700K CPU took 1m42s at int8 — a different model on different hardware, so compare orders of magnitude only. A third-party test of large-v3 on an Intel Core i5-13400F CPU measured whisper.cpp at 15× and faster-whisper at 2× real-time. Community reports suggest tiny and base can keep up with live speech on a Raspberry Pi 5; we did not benchmark this.',
+            a: 'For large models, yes; for small ones a CPU is often enough. In the faster-whisper README, large-v2 on an RTX 3070 Ti took 59 s at int8 for a 13-minute file, while the small model on an Intel Core i7-12700K CPU took 1m42s at int8 — a different model on different hardware, so compare orders of magnitude only. A third-party test of large-v3 on an Intel Core i5-13400F CPU measured whisper.cpp at 15× and faster-whisper at 2× real-time. Community reports suggest tiny and base can keep up with live speech on a Raspberry Pi 5; we did not benchmark this. In another third-party test with whisper.cpp 1.9.6 on a 10-minute English file, large-v3 took 475 s on an 8-vCPU Intel Xeon server and 23 s on an RTX 4090; `small` took 102 s and 11 s ([computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)).',
+          },
+          {
+            q: 'What is faster-whisper?',
+            a: 'faster-whisper is a Python library from SYSTRAN that runs OpenAI\'s Whisper speech-to-text models on the CTranslate2 inference engine, on CPU or NVIDIA GPU. Its README reports up to 4 times faster transcription than openai/whisper at the same accuracy with less memory. whisper.cpp is the separate C/C++ port of the same models.',
+          },
+          {
+            q: 'Can WhisperX align captions word by word?',
+            a: 'Yes. [WhisperX](https://github.com/m-bain/whisperX) transcribes with faster-whisper and then runs forced alignment with a wav2vec2 model to get word-level timestamps, which you can use for captions; `--highlight_words True` shows the word timings in the .srt file. PromptQuorum has not tested how accurate the timings are, including on text-to-speech audio.',
+          },
+          {
+            q: 'Which is smaller, ggml-large-v2-q5_0.bin or large-v3-turbo?',
+            a: 'The quantized large-v2 file is smaller than unquantized turbo: [the whisper.cpp model files](https://huggingface.co/ggerganov/whisper.cpp/tree/main) list about 1.08 GB for `ggml-large-v2-q5_0.bin`, 1.62 GB for `ggml-large-v3-turbo.bin` and 574 MB for `ggml-large-v3-turbo-q5_0.bin`. Turbo has a smaller decoder and is much faster than the large models. In one third-party test, q5_0 files ran slower than unquantized ones on CPU, so time your own hardware.',
           },
         ],
       },
@@ -763,8 +777,9 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[faster-whisper README benchmarks](https://github.com/SYSTRAN/faster-whisper#benchmark) — 13-minute GPU and CPU timings used in the reference benchmark, plus current CUDA 12 / cuDNN 9 requirements.',
           '[openai/whisper-large-v3-turbo on Hugging Face](https://huggingface.co/openai/whisper-large-v3-turbo) — Model card: 809M parameters, 4 decoder layers, MIT license.',
           '[Bill Mill: updated mlx_whisper vs. whisper.cpp benchmark](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Independent large-v3-turbo timing comparison on Apple Silicon.',
-          '[whisper.cpp releases](https://github.com/ggml-org/whisper.cpp/releases) — Release notes for v1.9.4 and v1.9.5.',
-          '[CTranslate2 releases](https://github.com/OpenNMT/CTranslate2/releases) — Release notes for v4.8.3, v4.8.4 and v4.8.5.',
+          '[whisper.cpp releases](https://github.com/ggml-org/whisper.cpp/releases) — Release notes for v1.9.4 to v1.9.6.',
+          '[CTranslate2 releases](https://github.com/OpenNMT/CTranslate2/releases) — Release notes for v4.9.0 to v4.9.3.',
+          '[computingforgeeks: whisper.cpp on Linux with CUDA](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — Third-party CPU vs RTX 4090 timings with whisper.cpp 1.9.6.',
         ],
       },
       relatedReading: {
@@ -772,7 +787,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         title: 'Related Reading',
         items: [
           '[Whisper.cpp Review (2026)](/power-local-llm/whisper-cpp-review) — a deep dive on whisper.cpp alone: history, install walkthrough, real CLI commands, license, and when to pick faster-whisper instead.',
-          'faster-whisper Review — the CTranslate2-based counterpart, reviewed in the same depth.',
+          '[faster-whisper Review](/power-local-llm/faster-whisper-review) — the CTranslate2-based counterpart, reviewed in the same depth.',
           '[Local TTS and Voice Cloning 2026: Piper vs Coqui vs XTTS v2](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — The TTS companion: turn transcribed text back into speech, offline.',
           '[Build a Fully Offline Voice Assistant in 2026](/power-local-llm/build-local-voice-assistant-2026) — Connect Whisper STT to a local LLM and Piper TTS into a complete voice pipeline.',
           '[Local Multimodal AI Pipeline 2026](/power-local-llm/local-multimodal-pipeline-voice-vision-text) — Add vision models alongside STT and TTS for a full multimodal local stack.',
@@ -788,13 +803,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: 'Whisper.cpp vs faster-whisper 2026: Lokale STT-Benchmarks, Setup & GPU-Beschleunigung',
     seoTitle: 'whisper.cpp vs. faster-whisper vs. Whisper 2026: CPU/GPU',
     intro:
-      'whisper.cpp und faster-whisper sind die zwei dominanten Implementierungen von OpenAIs Whisper-Spracherkennungsmodell für lokale, offline Transkription im Jahr 2026. Dieser whisper.cpp vs faster-whisper Vergleich zeigt, welches Tool auf welcher Hardware besser passt. whisper.cpp ist ein reiner C/C++-Port, der auf Apple Metal, CUDA, Vulkan und CPU läuft – ideal für Apple Silicon, Embedded-Systeme und Echtzeit-Sprachanwendungen. faster-whisper ist eine Python-Bibliothek auf Basis von CTranslate2, die laut ihrer README bei gleicher Genauigkeit bis zu 4× schneller ist als das ursprüngliche Whisper. Dieser Leitfaden behandelt Installation, Performance-Benchmarks, Echtzeit-Transkriptions-Setup und einen direkten Plattformvergleich.',
+      'whisper.cpp und faster-whisper sind zwei weit verbreitete Implementierungen von OpenAIs Whisper-Spracherkennungsmodell für lokale, offline Transkription im Jahr 2026. Dieser whisper.cpp vs faster-whisper Vergleich zeigt, welches Tool auf welcher Hardware besser passt. whisper.cpp ist ein reiner C/C++-Port, der auf Apple Metal, CUDA, Vulkan und CPU läuft – ideal für Apple Silicon, Embedded-Systeme und Echtzeit-Sprachanwendungen. faster-whisper ist eine Python-Bibliothek auf Basis von CTranslate2, die laut ihrer README bei gleicher Genauigkeit bis zu 4× schneller ist als das ursprüngliche Whisper. Dieser Leitfaden behandelt Installation, Performance-Benchmarks, Echtzeit-Transkriptions-Setup und einen direkten Plattformvergleich.',
     metaDescription:
       'faster-whisper ist bis zu 4x schneller als OpenAI Whisper, whisper.cpp bringt Apple Metal mit. CPU- vs. GPU-Zeiten, VRAM und WER aus Benchmarks.',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-de.webp',
@@ -849,7 +864,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           'Batch-Transkription → faster-whisper. Bester Durchsatz auf GPU; einfaches Async-Batching.',
           'WER-Genauigkeit: voraussichtlich sehr nah beieinander – beide nutzen dieselben Whisper-Modellgewichte (Quantisierung und Dekodiereinstellungen können kleine Abweichungen verursachen).',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -884,8 +899,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cpp ist die natürliche lokale STT-Wahl für Apple Silicon.** Der C/C++-Port nutzt Core ML und Apple Metal zur Hardware-Beschleunigung – laut README ist der Core-ML-Encoder mehr als 3× schneller als die reine CPU-Ausführung (Herstellerangabe) – und braucht kein Python.',
           '**faster-whisper war in den veröffentlichten Tests, die wir gefunden haben, auf NVIDIA-GPUs schneller und passt gut zu Python-Pipelines.** Im README-Test senkte int8 den VRAM-Bedarf von 4708 MB (OpenAI Whisper, fp16) auf 2926 MB (large-v2, RTX 3070 Ti, Herstellerangabe); ein Test eines Dritten auf einer RTX 4070 Ti maß 23-fache Echtzeit gegenüber 15-facher bei whisper.cpp CUDA (large-v3).',
           '**Beide Tools verwenden identische Whisper-Modellgewichte von OpenAI.** Die Genauigkeit sollte daher sehr nah beieinander liegen – die Hauptunterschiede liegen in der Laufzeit-Performance und im Integrationspfad; kleine WER-Abweichungen durch Quantisierung und Dekodiereinstellungen sind dennoch möglich, wir haben sie nicht gemessen.',
-          '**Whisper large-v3 bietet die beste Genauigkeit mit 2,5 % WER auf Englisch.** Für die meisten Produktivszenarien bietet Whisper small (3,4 % WER, 2 GB RAM) oder medium (2,9 % WER, 5 GB RAM) ein besseres Geschwindigkeit-Genauigkeits-Verhältnis.',
-          '**Echtzeit-Transkription ist mit beiden Tools erreichbar** – whisper.cpp über den `--stream`-Flag, faster-whisper über seine integrierte VAD-Pipeline (Sprachaktivitätserkennung). Wie weit der Text der Livesprache hinterherhinkt, hängt von Hardware und Modellgröße ab; wir haben das nicht gemessen.',
+          '**Whisper large-v3 bietet die beste Genauigkeit mit 2,5 % WER auf Englisch.** Der large-v3-Wert ist ein Näherungswert: Das Whisper-Paper deckt large-v3 nicht ab. Für die meisten Produktivszenarien bietet Whisper small (3,4 % WER, 2 GB RAM) oder medium (2,9 % WER, 5 GB RAM) ein besseres Geschwindigkeit-Genauigkeits-Verhältnis.',
+          '**Echtzeit-Transkription ist mit beiden Tools erreichbar** – whisper.cpp über das Tool `whisper-stream`, faster-whisper über seine integrierte VAD-Pipeline (Sprachaktivitätserkennung). Wie weit der Text der Livesprache hinterherhinkt, hängt von Hardware und Modellgröße ab; wir haben das nicht gemessen.',
           '**whisper.cpp läuft auf CPU, Metal, CUDA und Vulkan** – und ist damit die naheliegende Wahl für plattformübergreifende Embedded-Nutzung (Raspberry Pi, Windows GPU-Setups, ARM-Server). faster-whisper dokumentiert nur CPU und CUDA (keine dokumentierte Metal-Unterstützung auf dem Mac).',
           '**Für Raspberry Pi 5 und Embedded Linux sind whisper.cpp tiny und base auf der CPU** die echtzeitfähigen Modelle – tiny läuft komfortabel schneller als Echtzeit, base etwa in Echtzeit mit `-t 4`. Das small-Modell (3,4 % WER) läuft auf dem Pi 5 unterhalb der Echtzeit und eignet sich am besten für Batch-Jobs. Die gesamte Inferenz erfolgt auf der CPU (ARM NEON) – der Pi hat keinen nutzbaren GPU-Pfad für Whisper. Diese Pi-5-Angaben stammen aus Community-Berichten, nicht aus eigenen Messungen.',
         ],
@@ -896,7 +911,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Beide Tools:** Basieren auf OpenAIs quelloffenem Whisper-Modell (MIT-Lizenz). Dieselben Modellgewichte, daher ähnliche Genauigkeit – unterschiedliche Laufzeiten.',
           '**whisper.cpp:** In C/C++ von Georgi Gerganov entwickelt. Unterstützt CPU (AVX2/NEON), CUDA, Metal (Apple), Vulkan. Kein Python erforderlich.',
-          '**faster-whisper:** Python-Bibliothek auf Basis von CTranslate2. Unterstützt CPU (int8) und CUDA. Kein Apple Metal-Support.',
+          '**faster-whisper:** Python-Bibliothek auf Basis von CTranslate2. Unterstützt CPU (int8) und CUDA. Kein dokumentierter Apple-Metal-Support.',
           '**Whisper-Modellgrößen:** tiny (39M), base (74M), small (244M), medium (769M), large-v3 (1,55B). Alle im GGML- / CTranslate2-Format.',
           '**Bestes Modell für die meisten Anwendungsfälle:** Whisper small – 3,4 % WER und etwa 2 GB Speicher; wechseln Sie zu medium oder large-v3, wenn Genauigkeit wichtiger ist als Geschwindigkeit.',
           '**NVIDIA GPU (large-v3, Test eines Dritten, RTX 4070 Ti):** faster-whisper 23-fache Echtzeit; whisper.cpp CUDA 15-fache Echtzeit.',
@@ -980,7 +995,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Parameter:** ~756M – etwa halb so viele wie large-v3s 1,55B; passt in ~4 GB VRAM statt ~10 GB.',
           '**Geschwindigkeit:** laut Modellkarte 6,3× schneller als large-v3 (relative Latenz, kein Echtzeitfaktor), bei einem WER innerhalb von etwa 1 % von large-v3 auf langen Aufnahmen.',
-          '**WER:** ~2,6 % auf Englisch – nur ~0,1 % höher als large-v3s 2,5 %. In der Praxis dürfte der Unterschied bei typischer Sprache kaum auffallen; wir haben das nicht getestet.',
+          '**WER:** Laut Model Card liegt die Genauigkeit bei langen Aufnahmen innerhalb von etwa 1 % WER von large-v3. Wir haben den Unterschied nicht getestet.',
           '**Kompatibilität:** Funktioniert mit faster-whisper nativ (`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`). Für whisper.cpp: Konvertierung ins GGML-Format mit dem distil-whisper GGML-Konvertierungsskript.',
           '**Am besten geeignet für:** Batch-Transkriptionsjobs, Server-Deployments mit begrenztem VRAM und alle Anwendungsfälle, bei denen large-v3-Qualität bei medium-Modell-Geschwindigkeit benötigt wird.',
           '**Nicht geeignet für:** Mehrsprachige Transkription – distil-large-v3 ist ausschließlich für Englisch optimiert. Für andere Sprachen: large-v3 oder medium verwenden.',
@@ -996,33 +1011,35 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Apple-Silicon-Vorteil:** whisper.cpp exportiert Modelle ins Core ML-Format und ermöglicht damit Inferenz auf der Apple Neural Engine. Laut README ist der Core-ML-Encoder mehr als 3× schneller als die reine CPU-Ausführung (Herstellerangabe).',
           '**Installation:** Repository klonen, `make` (oder `cmake`) ausführen. Vorgefertigte Binaries für gängige Plattformen verfügbar. Keine Python-Abhängigkeit.',
           '**Modell-Download:** `bash ./models/download-ggml-model.sh base.en` – lädt die GGML-Modelldatei herunter (~142 MB für base).',
-          '**CLI-Beispiel:** `./main -m models/ggml-base.bin -f audio.wav` – transkribiert eine WAV-Datei nach stdout. `-l de` für Deutsch hinzufügen.',
-          '**Echtzeit-Stream-Modus:** `./stream -m models/ggml-base.bin --step 3000 --length 10000` – transkribiert in 3-Sekunden-Chunks vom Mikrofon.',
+          '**CLI-Beispiel:** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` – transkribiert eine WAV-Datei nach stdout. `-l de` für Deutsch hinzufügen.',
+          '**Echtzeit-Stream-Modus:** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` – transkribiert in 3-Sekunden-Chunks vom Mikrofon.',
           '**Python-Wrapper:** pywhispercpp bietet eine Python-Anbindung für whisper.cpp und ermöglicht die Nutzung in Python-Pipelines ohne Verlust der Metal-Beschleunigung.',
           '**VAD:** whisper.cpp unterstützt optional die Silero-Sprachaktivitätserkennung über `--vad` in `whisper-cli` (dafür ist ein separater VAD-Modell-Download nötig). Der Stream-Modus erfordert weiterhin die Feinabstimmung der Parameter `--step` und `--length` für den jeweiligen Anwendungsfall.',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp – Aktuelle Version & Updates',
         content:
-          '**Die neueste whisper.cpp-Version ist v1.9.5, veröffentlicht am 6. Oktober 2026.** Sie synchronisiert die gebündelte ggml-Bibliothek auf v0.26.0 mit Backend-Arbeiten für CUDA, Vulkan, Metal, SYCL, OpenCL und CPU-Kernels und bringt Whisper-Korrekturen wie einen Abbruch-Callback bei der Spracherkennung und eine Integer-Overflow-Korrektur bei parallelen Chunk-Offsets. whisper.cpp ist außerdem offiziell als Debian-Paket (sid) verfügbar (`whisper.cpp`, `libwhisper-dev`, `libwhisper1`), zusätzlich zum langjährigen inoffiziellen Snap. Die neueste getaggte faster-whisper-Version ist weiterhin v1.2.1 (31. Oktober 2025), das Repository wird aber aktiv gepflegt: der letzte Commit stammt vom 2. November 2026 (Stand: 3. November 2026). Beide Runtimes laden weiterhin dieselben OpenAI-Whisper-Gewichte; uns ist 2026 keine neue Modellklasse bekannt, die die Transkriptionsgenauigkeit verändert hätte.',
+          '**Die neueste whisper.cpp-Version ist v1.9.6, veröffentlicht am 23. November 2026.** Sie folgt auf v1.9.5 (6. Oktober 2026) mit einem Sync der ggml-Bibliothek und Backend-Updates und korrigiert im Kommandozeilen-Tool die Video-Ausgabe mit Wort-Zeitstempeln (`wts`). whisper.cpp ist außerdem für Debian (testing und unstable) paketiert (`whisper.cpp`, `libwhisper-dev`, `libwhisper1`), zusätzlich gibt es einen inoffiziellen Snap. Die neueste getaggte faster-whisper-Version ist weiterhin v1.2.1 (31. Oktober 2025), im Main-Branch gab es aber Commits bis zum 12. November 2026. Beide Runtimes laden dieselben OpenAI-Whisper-Gewichte; uns ist 2026 keine neue Modellklasse bekannt, die die Transkriptionsgenauigkeit verändert hätte.',
         items: [
+          '**whisper.cpp v1.9.6 (23. November 2026):** ggml-Sync mit Backend-Updates, unter anderem für ROCm/HIP-, CUDA-, Vulkan- und CPU-Kernels, sowie eine Korrektur der `wts`-Ausgabe des Kommandozeilen-Tools.',
           '**whisper.cpp v1.9.5 (6. Oktober 2026):** ggml-Sync auf v0.26.0 mit Updates für CUDA-, Vulkan-, Metal-, SYCL-, OpenCL-, WebGPU- und CPU-Kernels, ein Abbruch-Callback bei der Spracherkennung, Korrektur eines Integer-Overflows bei parallelen Chunk-Offsets und korrekter Fehlercode der CLI, wenn eine Datei fehlschlägt.',
           '**whisper.cpp v1.9.4 (11. September 2026):** Der Server liefert jetzt die erkannte Sprache zurück, der Encoder-Callback läuft vor der automatischen Spracherkennung, und Windows on ARM wurde zum Release-Job hinzugefügt.',
           '**whisper.cpp v1.9.3 (20. August 2026):** ggml-Sync auf v0.20.2 mit durchgängigen Performance-Verbesserungen, Metal-TQ2_0-Quantisierung, fusionierten CUDA/SYCL-Kernels und ARM/WASI-Korrekturen.',
@@ -1031,8 +1048,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5 (Mai 2026):** Verbesserungen beim Streaming-VAD (Sprachaktivitätserkennung), Korrekturen für Server-Parameter-Leaks und Token-Zeitstempel sowie Behebung von Speicherlecks in den Ruby- und VAD-Bindings.',
           '**whisper.cpp v1.8.4 (19. März 2026):** Neueste `ggml`-Synchronisierung mit breiten Performance-Gewinnen, ein neuer `-g` / `--gpu-device`-Flag (und `GGML_CUDA`-Geräteauswahl) zur GPU-Wahl sowie Korrekturen beim UTF-8-Segmentumbruch.',
           '**Nativer VAD ist jetzt in whisper.cpp integriert.** Aktuelle Versionen haben einen nativen Pfad zur Sprachaktivitätserkennung ergänzt und verringern damit einen langjährigen Vorteil von faster-whisper – auch wenn die Silero-VAD-Integration von faster-whisper weiterhin gebrauchsfertiger ist.',
-          '**faster-whisper v1.2.1 (31. Oktober 2025):** Neueste getaggte Version; `pip install faster-whisper` installiert sie. 2026 gab es keine getaggte Version, der Main-Branch ist aber aktiv: der letzte Commit (2. November 2026, Stand 3. November 2026) betrifft CI, und Commits vom 16. Oktober 2026 ergänzen Eingabeprüfungen, etwa einen Fehler für Sprachen, die ein Modell nicht unterstützt. v1.2.0 (August 2025) brachte Unterstützung für distil-large-v3.5.',
-          '**CTranslate2 v4.8.4 (25. Oktober 2026):** Die Inferenz-Engine unter faster-whisper hat eine weitere Version veröffentlicht. Sie ergänzt Schutz vor Ganzzahlüberläufen bei der Berechnung von Tensorgrößen, Korrekturen für CPU-Conv1D und für einen Überlauf der INT8-Quantisierungsskala bei sehr kleinen Gewichtszeilen sowie eine experimentelle Offline-Text-to-Speech-Implementierung (Drama 3). Die Version davor, v4.8.3 (13. Oktober 2026), brachte Windows-ROCm-Korrekturen, Härtung beim Laden und die Korrektur einer Division durch null in Whisper `align()`, wenn ein Fenster keine Frames hat. Danach folgte am 2. November 2026 v4.8.5 (Stand: 3. November 2026) mit Korrekturen zur CUDA-Attention-Präzision und einer Build-Anleitung für Windows ROCm/HIP.',
+          '**faster-whisper v1.2.1 (31. Oktober 2025):** Neueste getaggte Version; `pip install faster-whisper` installiert sie. 2026 gab es keine getaggte Version, der Main-Branch ist aber aktiv: Commits vom November 2026 korrigieren eine float32-Typprüfung und lassen die Batch-Transkription ohne VAD ein volles Fenster annehmen. v1.2.0 (August 2025) brachte Unterstützung für distil-large-v3.5.',
+          '**CTranslate2 v4.9.3 (12. Dezember 2026):** Die Inferenz-Engine unter faster-whisper ergänzt einen optionalen CPU-Caching-Allocator und prüft die an Whisper `align()` übergebene Frame-Anzahl. v4.9.0 (10. November 2026) brachte ein experimentelles Apple-Metal-Backend (MPS), v4.9.1 (22. November 2026) machte `flash_attention` für den Whisper-Encoder wirksam.',
           '**Kein neues Whisper-Modell mit höherer Genauigkeit 2026.** OpenAIs neueste mehrsprachige Gewichte bleiben large-v3-turbo (Oktober 2024; 809M Parameter, Decoder von 32 auf 4 Schichten reduziert, MIT-Lizenz), das einen kleinen Qualitätsverlust gegen deutlich mehr Geschwindigkeit eintauscht und in beiden Tools läuft. distil-large-v3 bleibt die rein englische Speed-Option. Soweit uns bekannt, betreffen Updates an beiden Runtimes Laufzeit und Tooling, nicht die Genauigkeit.',
         ],
       },
@@ -1042,7 +1059,7 @@ make -j4 WHISPER_COREML=1
         content:
           '**faster-whisper (von SYSTRAN) ist eine Python-Bibliothek, die Whisper-Inferenz mit CTranslate2 – einer hochoptimierten C++-Inferenz-Engine mit int8-Quantisierungsunterstützung – neu implementiert und dadurch VRAM-Bedarf reduziert und Durchsatz erhöht.** Auf NVIDIA-GPUs gehört faster-whisper in veröffentlichten Tests zu den schnellsten lokalen Whisper-Implementierungen.',
         items: [
-          '**Plattformunterstützung:** CPU (int8-Quantisierung) und NVIDIA CUDA GPU. Kein Apple Metal-Support – läuft auf Mac nur über CPU.',
+          '**Plattformunterstützung:** CPU (int8-Quantisierung) und NVIDIA CUDA GPU. Kein dokumentierter Apple-Metal-Support – läuft auf dem Mac standardmäßig über die CPU.',
           '**int8-Vorteil:** Die CTranslate2 int8-Quantisierung senkte den VRAM-Bedarf im README-Test um etwa ein Drittel (4525 MB bei fp16 vs. 2926 MB bei int8, large-v2) bei leichtem Geschwindigkeitsgewinn (1m03s vs. 59s); die Auswirkung auf den WER ist in der Regel vernachlässigbar.',
           '**Installation:** `pip install faster-whisper` – keine Kompilierung erforderlich (Python 3.9+). GPU-Nutzung erfordert NVIDIA cuBLAS für CUDA 12 und cuDNN 9; ältere CUDA-11-/cuDNN-8-Setups müssen ein älteres `ctranslate2` (3.24.0) pinnen.',
           '**Integrierter VAD:** faster-whisper enthält Silero VAD-Integration, die stille Audiosegmente automatisch überspringt – entscheidend für Echtzeit-Transkriptions-Pipelines.',
@@ -1172,7 +1189,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             'Metrik': 'Echtzeit-Streaming',
-            'whisper.cpp (large-v3)': 'Ja (--stream-Flag) ✓',
+            'whisper.cpp (large-v3)': 'Ja (whisper-stream) ✓',
             'faster-whisper (large-v3)': 'Ja (VAD-Pipeline)',
           },
           {
@@ -1274,12 +1291,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**Echtzeit-Transkription verarbeitet Audio in Chunks, wie es vom Mikrofon ankommt, und erzeugt Text mit einer kurzen Verzögerung gegenüber der Sprache.** Beide Tools unterstützen dies, jedoch mit unterschiedlichen Trade-offs.',
         items: [
-          '**whisper.cpp Stream-Modus:** `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4` ausführen. Verarbeitet 3-Sekunden-Audio-Chunks; die Verzögerung hängt von Hardware und Modell ab und wurde von uns nicht gemessen. Kein Python erforderlich.',
+          '**whisper.cpp Stream-Modus:** `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4` ausführen. Verarbeitet 3-Sekunden-Audio-Chunks; die Verzögerung hängt von Hardware und Modell ab und wurde von uns nicht gemessen. Kein Python erforderlich.',
           '**faster-whisper VAD-Pipeline:** `vad_filter=True` in `model.transcribe()` verwenden. Silero VAD segmentiert Audio automatisch an Stille-Grenzen – natürlichere Chunks als bei festen Zeitfenstern.',
           '**Latenz:** hängt von Hardware und Modellgröße ab und wurde von uns nicht gemessen. Kleinere Modelle wie tiny reagieren in der Regel schneller, haben aber einen höheren WER.',
           '**Modellwahl für Echtzeit:** small oder base ist der praktische Sweet Spot – schnell genug, um mit der Sprache mitzuhalten, genau genug für sauberes Audio. large-v3 nur für Echtzeit verwenden, wenn eine dedizierte GPU verfügbar ist.',
-          '**Mikrofon-Eingabe:** whisper.cpp liest Rohaudiosignale über SDL2 oder portaudio. faster-whisper liest Audio-Arrays aus beliebigen Python-Audiobibliotheken (sounddevice, pyaudio, soundfile).',
-          '**Stabilität:** Der Stream-Modus von whisper.cpp kann bei Stille wiederholte Tokens erzeugen. Mit `--suppress-blank` und `--no-speech-threshold` unterdrücken.',
+          '**Mikrofon-Eingabe:** `whisper-stream` nimmt Audio über SDL2 auf (Build mit `-DWHISPER_SDL2=ON`). faster-whisper liest Audio-Arrays aus beliebigen Python-Audiobibliotheken (sounddevice, pyaudio, soundfile).',
+          '**Umgang mit Stille:** Der Stream-Modus kann bei Stille wiederholten Fülltext erzeugen. Probieren Sie den VAD-Modus von `whisper-stream` (`--step 0 --length 30000 -vth 0.6`), der bei erkannter Sprache transkribiert.',
         ],
       },
       appleSiliconSection: {
@@ -1331,7 +1348,7 @@ curl -L -o ggml-base.bin \\
           '**Folge für den Speicher:** float32 belegt 4 Byte pro Parameter gegenüber 1 Byte bei int8; nach Parameterzahl braucht large-v3 (1,55B) allein für die Gewichte etwa 6 GB — mehr als die 4 GB der GTX 970. Small (244M, etwa 1 GB in float32) passt problemlos; medium (769M, etwa 3 GB) ist grenzwertig.',
           '**Geschwindigkeit:** Wir haben keine GTX 970 gemessen, daher gibt es hier keinen Messwert. Erwarten Sie float32-Durchsatz deutlich unter den RTX-4070-Ti-Werten dieses Leitfadens und testen Sie tiny, base und small mit Ihrem eigenen Audio.',
           '**Unterstützte Typen prüfen:** `ctranslate2.get_supported_compute_types("cuda")` listet die Compute-Typen auf, die CTranslate2 auf Ihrer Karte akzeptiert.',
-          '**Alternativen:** CPU-int8 (`device="cpu", compute_type="int8"`) funktioniert auf jeder modernen x86-CPU, und die quantisierten GGML-Modelle von whisper.cpp (etwa `ggml-large-v3-q5_0.bin`, rund 3–4 GB) sind der übliche Weg, größere Modelle in 4 GB unterzubringen — prüfen Sie den CUDA- oder Vulkan-Build auf Ihrer Karte.',
+          '**Alternativen:** CPU-int8 (`device="cpu", compute_type="int8"`) funktioniert auf jeder modernen x86-CPU, und die quantisierten GGML-Modelle von whisper.cpp (etwa `ggml-large-v3-q5_0.bin`, etwa 1,1 GB auf der Festplatte) sind der übliche Weg, größere Modelle in 4 GB unterzubringen. Prüfen Sie den CUDA- oder Vulkan-Build auf Ihrer Karte.',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -1347,7 +1364,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Whisper auf dem Raspberry Pi 5: tiny, base & small',
         content:
-          '**Auf einem Raspberry Pi 5 führt whisper.cpp die Modelle tiny und base in Echtzeit für die Live-Transkription aus, während das small-Modell unterhalb der Echtzeit läuft und am besten Batch-Jobs vorbehalten bleibt.** Der Quad-Core-Cortex-A76 des Pi 5 hat keinen nutzbaren GPU-Pfad für Whisper, sodass die gesamte Inferenz auf der CPU (ARM NEON) erfolgt. Verwenden Sie die quantisierten GGML-Modelle (`ggml-*-q5_0.bin`), um den Speicherbedarf zu senken und die Inferenz zu beschleunigen.',
+          '**Auf einem Raspberry Pi 5 führt whisper.cpp die Modelle tiny und base in Echtzeit für die Live-Transkription aus, während small unterhalb der Echtzeit läuft und am besten Batch-Jobs vorbehalten bleibt.** Der Quad-Core-Cortex-A76 des Pi 5 hat keinen nutzbaren GPU-Pfad für Whisper, daher läuft die gesamte Inferenz auf der CPU (ARM NEON). Quantisierte GGML-Modelle (`ggml-*-q5_1.bin` für tiny, base und small) senken Dateigröße und Speicherbedarf.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1362,7 +1379,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Whisper small auf dem Pi 5:** Laut Berichten langsamer als Echtzeit auf der CPU (von uns nicht gemessen, Zeitangaben sind daher nur Richtwerte). Genau mit 3,4 % WER (Whisper-Paper, LibriSpeech test-clean), aber zu langsam für Live-Untertitelung – für nächtliche/Batch-Transkription verwenden.',
           '**Whisper base auf dem Pi 5:** Laut Berichten etwa in Echtzeit mit Multithreading (`-t 4`); das Ergebnis hängt von Build, Kühlung und Audio ab. Der praktische Sweet Spot für Live-Transkription auf dem Pi, mit akzeptablen 5,0 % WER.',
           '**Whisper tiny auf dem Pi 5:** Schnellste Option, laut Berichten in der Regel live-tauglich, zum Preis höherer 7,6 % WER. Am besten für Wake-Word- und Kurzbefehl-Erkennung.',
-          '**Quantisierte Modelle verwenden:** `bash ./models/download-ggml-model.sh small-q5_0` senkt den RAM-Bedarf und beschleunigt die Inferenz bei minimalem Genauigkeitsverlust – wichtig beim geteilten Speicher des Pi 5.',
+          '**Quantisierte Modelle:** `bash ./models/download-ggml-model.sh small-q5_1` verkleinert das small-Modell auf etwa 190 MB auf der Festplatte. Quantisierung beschleunigt die CPU-Inferenz nicht immer; messen Sie auf Ihrem Pi.',
           '**faster-whisper auf dem Pi 5:** Installierbar (`pip install faster-whisper`, CPU int8) und wettbewerbsfähig für Batch-Jobs, aber das leichtere C-Binary von whisper.cpp ist die verbreitetere Embedded-Wahl.',
           '**Thermik:** Anhaltende Transkription belastet die CPU des Pi 5 stark – verwenden Sie aktive Kühlung, um thermisches Throttling zu vermeiden, das diese Werte verschlechtert.',
         ],
@@ -1442,10 +1459,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**CUDA-Versionskonflikt:** Aktuelle faster-whisper-Versionen benötigen cuBLAS für CUDA 12 und cuDNN 9. Wer an älteren Bibliotheken hängt, pinnt ctranslate2: `pip install --force-reinstall ctranslate2==4.4.0` (CUDA 12 mit cuDNN 8) oder `3.24.0` (CUDA 11 mit cuDNN 8). CUDA-Version prüfen mit `nvcc --version`.',
           '**Metal-Modell-Export schlägt fehl:** Xcode Command Line Tools müssen installiert sein – `xcode-select --install` ausführen. Das Core ML-Exportskript erfordert das Python-Paket `coremltools`: `pip install coremltools`.',
-          '**Halluzination bei Stille:** Beide Tools können bei stillen Audiosegmenten wiederholte Füll-Tokens erzeugen. `--no-speech-threshold 0.6` im whisper.cpp Stream-Modus verwenden oder `vad_filter=True` in faster-whispers `model.transcribe()`, um stille Segmente automatisch zu überspringen.',
-          '**Speichermangel bei large-v3:** Auf int8-Quantisierung in faster-whisper wechseln (`compute_type="int8"`) – im README-Test (large-v2) sank der VRAM-Bedarf von etwa 4,5 GB (float16) auf etwa 2,9 GB. Bei whisper.cpp: quantisierte GGML-Variante verwenden (z. B. `ggml-large-v3-q5_0.bin`), was den Speicherbedarf auf ~3–4 GB senkt.',
+          '**Halluzination bei Stille:** Beide Tools können bei stillem Audio wiederholte Füll-Tokens erzeugen. Verwenden Sie in `whisper-cli` `--vad` (mit Silero-VAD-Modell) oder `-nth` (No-Speech-Schwelle) oder in faster-whisper `vad_filter=True` bei `model.transcribe()`.',
+          '**Speichermangel bei large-v3:** Wechseln Sie in faster-whisper auf int8 (`compute_type="int8"`); im README-Test (large-v2) sank der VRAM-Bedarf von etwa 4,5 GB auf etwa 2,9 GB. In whisper.cpp nutzen Sie eine quantisierte GGML-Datei wie `ggml-large-v3-q5_0.bin` (etwa 1,1 GB auf der Festplatte; ein Test eines Dritten mit einer RTX 4090 maß rund 2,5 GB VRAM-Spitze).',
           '**Unleserliche Ausgabe bei nicht-englischen Aufnahmen:** Keine `.en`-Modellvarianten (tiny.en, base.en) für nicht-englische Sprache verwenden – diese sind English-only. Mehrsprachige Modelle (base, small, medium, large-v3) verwenden und die Sprache explizit angeben: `-l de` in whisper.cpp oder `language="de"` in faster-whisper.',
-          '**Langsame CPU-Inferenz:** Sicherstellen, dass die CPU AVX2-Instruktionen unterstützt (für optimierte CPU-Inferenz erforderlich). Prüfen mit `grep avx2 /proc/cpuinfo` unter Linux oder `sysctl machdep.cpu.features` auf Mac. CPUs ohne AVX2 greifen auf generisches SIMD zurück und sind 2–3× langsamer.',
+          '**Langsame CPU-Inferenz:** Sicherstellen, dass die CPU AVX2-Instruktionen unterstützt (für optimierte CPU-Inferenz erforderlich). Prüfen mit `grep avx2 /proc/cpuinfo` unter Linux oder `sysctl machdep.cpu.features` auf Mac. CPUs ohne AVX2 greifen auf generisches SIMD zurück und sind langsamer.',
         ],
       },
       faq: {
@@ -1454,11 +1471,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'Gibt es ein Debian- oder apt-Paket für whisper.cpp?',
-            a: 'Ja – whisper.cpp ist jetzt offiziell für Debian paketiert (derzeit in sid) und liefert die `whisper.cpp`-Binary sowie `libwhisper-dev` und `libwhisper1` zum Linken als Shared Library. Es hat die stabilen Debian-Releases oder die Standard-Repos von Ubuntu noch nicht erreicht, daher braucht man auf den meisten Systemen weiterhin sid oder muss aus dem Quellcode bauen. Alternativ gibt es einen inoffiziellen Snap (`sudo snap install whisper-cpp`) für Debian 9+ und Ubuntu.',
+            a: 'Ja. whisper.cpp ist für Debian testing und unstable paketiert (Version 1.9.6 beim Aktualisieren dieser Seite) und liefert die Binary `whisper.cpp` sowie `libwhisper-dev` und `libwhisper1` zum Linken als Shared Library. Unter Debian stable holen Sie das Paket aus testing oder bauen aus dem Quellcode. Außerdem gibt es einen inoffiziellen Snap (`sudo snap install whisper-cpp`).',
           },
           {
             q: 'Wie prüfe ich, welche whisper.cpp-Version installiert ist?',
-            a: 'Starten Sie die kompilierte Binary ohne Argumente oder mit `--help` – die Version steht in der Banner-Zeile. Alternativ prüfen Sie den genauen Commit mit `git describe --tags` im geklonten Repository, oder vergleichen Sie Ihr Build-Datum mit den Release Notes unter github.com/ggml-org/whisper.cpp/releases, um zu sehen, ob Sie hinter der aktuellen v1.9.5 liegen.',
+            a: 'Führen Sie `./build/bin/whisper-cli --version` aus. Den genauen Commit zeigt `git describe --tags` im geklonten Repository; vergleichen Sie ihn mit den [whisper.cpp-Release-Notes](https://github.com/ggml-org/whisper.cpp/releases). Die aktuelle Version ist v1.9.6.',
           },
           {
             q: 'Ist die Transkriptionsgenauigkeit bei whisper.cpp und faster-whisper gleich?',
@@ -1518,7 +1535,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Ist mlx-whisper auf einem Mac schneller als whisper.cpp?',
-            a: 'Ein unabhängiger Test sagt ja für large-v3-turbo: Bill Mills Wiederholung vom Januar 2026 maß für mlx_whisper etwa 13,1 Sekunden gegenüber 26,7 Sekunden für whisper.cpp bei derselben langen Aufnahme, also rund 2× schneller. Ein Community-Speedtest mit einem kurzen Clip sah beide nah beieinander, wobei whisper.cpp Core ML und q5_0-Quantisierung nutzte. Die M5-Pro-Werte in diesem Leitfaden wurden nicht mit MLX verglichen; testen Sie daher Ihr eigenes Audio, bevor Sie sich entscheiden.',
+            a: 'Ein unabhängiger Test sagt ja für large-v3-turbo: Bill Mills Wiederholung vom Januar 2026 maß für mlx_whisper etwa 13,1 Sekunden gegenüber 26,7 Sekunden für whisper.cpp bei derselben langen Aufnahme, also rund 2× schneller. Ein Community-Speedtest mit einem kurzen Clip sah beide nah beieinander, wobei whisper.cpp Core ML und q5_0-Quantisierung nutzte. Wir haben MLX nicht getestet; messen Sie daher mit Ihrem eigenen Audio, bevor Sie sich entscheiden.',
           },
           {
             q: 'Ist faster-whisper schneller als OpenAI Whisper?',
@@ -1526,7 +1543,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Ist Whisper auf einer GPU schneller als auf einer CPU?',
-            a: 'Bei großen Modellen ja; bei kleinen reicht oft eine CPU. In der faster-whisper-README benötigte large-v2 auf einer RTX 3070 Ti bei int8 59 s für eine 13-Minuten-Datei, das Modell small auf einer Intel Core i7-12700K-CPU bei int8 1m42s – anderes Modell, andere Hardware, vergleichen Sie also nur Größenordnungen. Ein Test eines Dritten mit large-v3 auf einer Intel Core i5-13400F-CPU maß whisper.cpp mit 15-facher und faster-whisper mit 2-facher Echtzeit. Auf einem Raspberry Pi 5 sollen laut Community-Berichten tiny und base mit Live-Sprache Schritt halten; von uns nicht gemessen.',
+            a: 'Bei großen Modellen ja; bei kleinen reicht oft eine CPU. In der faster-whisper-README benötigte large-v2 auf einer RTX 3070 Ti bei int8 59 s für eine 13-Minuten-Datei, das Modell small auf einer Intel Core i7-12700K-CPU bei int8 1m42s – anderes Modell, andere Hardware, vergleichen Sie also nur Größenordnungen. Ein Test eines Dritten mit large-v3 auf einer Intel Core i5-13400F-CPU maß whisper.cpp mit 15-facher und faster-whisper mit 2-facher Echtzeit. Auf einem Raspberry Pi 5 sollen laut Community-Berichten tiny und base mit Live-Sprache Schritt halten; von uns nicht gemessen. In einem weiteren Test eines Dritten mit whisper.cpp 1.9.6 und einer 10-minütigen englischen Datei brauchte large-v3 auf einem Intel-Xeon-Server mit 8 vCPUs 475 s und auf einer RTX 4090 23 s; `small` brauchte 102 s bzw. 11 s ([computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)).',
+          },
+          {
+            q: 'Was ist faster-whisper?',
+            a: 'faster-whisper ist eine Python-Bibliothek von SYSTRAN, die die Whisper-Spracherkennungsmodelle von OpenAI mit der Inferenz-Engine CTranslate2 auf CPU oder NVIDIA-GPU ausführt. Laut README transkribiert sie bei gleicher Genauigkeit bis zu 4-mal schneller als openai/whisper und braucht weniger Speicher. whisper.cpp ist die separate C/C++-Portierung derselben Modelle.',
+          },
+          {
+            q: 'Kann WhisperX Untertitel wortgenau ausrichten?',
+            a: 'Ja. [WhisperX](https://github.com/m-bain/whisperX) transkribiert mit faster-whisper und führt danach ein Forced Alignment mit einem wav2vec2-Modell aus. So entstehen Zeitstempel je Wort für Untertitel; `--highlight_words True` zeigt sie in der .srt-Datei. PromptQuorum hat die Genauigkeit der Zeitstempel nicht getestet, auch nicht bei Text-to-Speech-Audio.',
+          },
+          {
+            q: 'Was ist kleiner, ggml-large-v2-q5_0.bin oder large-v3-turbo?',
+            a: 'Die quantisierte large-v2-Datei ist kleiner als das unquantisierte Turbo: Die [Modelldateien von whisper.cpp](https://huggingface.co/ggerganov/whisper.cpp/tree/main) nennen etwa 1,08 GB für `ggml-large-v2-q5_0.bin`, 1,62 GB für `ggml-large-v3-turbo.bin` und 574 MB für `ggml-large-v3-turbo-q5_0.bin`. Turbo hat einen kleineren Decoder und ist deutlich schneller als die large-Modelle. In einem Test eines Dritten liefen q5_0-Dateien auf der CPU langsamer als unquantisierte; messen Sie auf Ihrer Hardware.',
           },
         ],
       },
@@ -1548,14 +1577,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[faster-whisper-README-Benchmarks](https://github.com/SYSTRAN/faster-whisper#benchmark) — 13-Minuten-Laufzeiten für GPU und CPU im Referenz-Benchmark sowie die aktuellen CUDA-12-/cuDNN-9-Anforderungen.',
           '[openai/whisper-large-v3-turbo auf Hugging Face](https://huggingface.co/openai/whisper-large-v3-turbo) — Model Card: 809M Parameter, 4 Decoder-Schichten, MIT-Lizenz.',
           '[Bill Mill: aktualisierter Benchmark mlx_whisper vs. whisper.cpp](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Unabhängiger large-v3-turbo-Zeitvergleich auf Apple Silicon.',
-          '[whisper.cpp-Releases](https://github.com/ggml-org/whisper.cpp/releases) — Release Notes zu v1.9.4 und v1.9.5.',
-          '[CTranslate2-Releases](https://github.com/OpenNMT/CTranslate2/releases) — Release Notes zu v4.8.3, v4.8.4 und v4.8.5.',
+          '[whisper.cpp-Releases](https://github.com/ggml-org/whisper.cpp/releases) — Release Notes zu v1.9.4 bis v1.9.6.',
+          '[CTranslate2-Releases](https://github.com/OpenNMT/CTranslate2/releases) — Release Notes zu v4.9.0 bis v4.9.3.',
+          '[computingforgeeks: whisper.cpp unter Linux mit CUDA](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — Messwerte eines Dritten (CPU vs. RTX 4090) mit whisper.cpp 1.9.6.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
+          '[Whisper.cpp im Test](/de/power-local-llm/whisper-cpp-review) — whisper.cpp im Detail: Installation, CLI-Befehle und Lizenz.',
+          '[faster-whisper im Test](/de/power-local-llm/faster-whisper-review) — das Gegenstück auf CTranslate2-Basis.',
           '[Lokale TTS und Voice Cloning 2026: Piper vs Coqui vs XTTS v2](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — Der TTS-Begleiter: transkribierte Texte wieder in Sprache umwandeln, offline.',
           '[Vollständig offline Sprachassistenten erstellen 2026](/de/power-local-llm/build-local-voice-assistant-2026) — Whisper STT mit einem lokalen LLM und Piper TTS zu einer vollständigen Sprach-Pipeline verbinden.',
           '[Lokale multimodale KI-Pipeline 2026](/de/power-local-llm/local-multimodal-pipeline-voice-vision-text) — Vision-Modelle neben STT und TTS für einen vollständigen lokalen multimodalen Stack hinzufügen.',
@@ -1571,13 +1603,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: 'Whisper.cpp vs faster-whisper 2026 : Benchmarks STT local, configuration & accélération GPU',
     seoTitle: 'whisper.cpp vs faster-whisper vs Whisper 2026 : CPU/GPU',
     intro:
-      'whisper.cpp et faster-whisper sont les deux implémentations dominantes du modèle Whisper d\'OpenAI pour la transcription locale hors ligne en 2026. Ce guide whisper.cpp vs faster-whisper détermine quel outil s\'impose sur chaque plateforme. whisper.cpp est un portage pur C/C++ fonctionnant sur Apple Metal, CUDA, Vulkan et CPU — idéal pour Apple Silicon, les systèmes embarqués et les applications vocales temps réel. faster-whisper est une bibliothèque Python utilisant CTranslate2 qui, selon son README, est jusqu\'à 4× plus rapide que l\'implémentation originale de Whisper à précision égale.',
+      'whisper.cpp et faster-whisper sont deux implémentations très utilisées du modèle Whisper d\'OpenAI pour la transcription locale hors ligne en 2026. Ce guide whisper.cpp vs faster-whisper détermine quel outil s\'impose sur chaque plateforme. whisper.cpp est un portage pur C/C++ fonctionnant sur Apple Metal, CUDA, Vulkan et CPU — idéal pour Apple Silicon, les systèmes embarqués et les applications vocales temps réel. faster-whisper est une bibliothèque Python utilisant CTranslate2 qui, selon son README, est jusqu\'à 4× plus rapide que l\'implémentation originale de Whisper à précision égale.',
     metaDescription:
       'faster-whisper est jusqu\'à 4x plus rapide qu\'OpenAI Whisper ; whisper.cpp ajoute Apple Metal. Temps CPU vs GPU, VRAM et WER de benchmarks publiés.',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-fr.webp',
@@ -1632,7 +1664,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           'Transcription par lots → faster-whisper. Meilleur débit sur GPU ; batching asynchrone facile.',
           'Précision WER : attendue très proche — les deux utilisent les mêmes poids de modèle Whisper (la quantification et les réglages de décodage peuvent causer de petits écarts).',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1667,8 +1699,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cpp est le choix STT local naturel pour Apple Silicon.** Le port C/C++ s\'appuie sur Core ML et Apple Metal pour l\'accélération matérielle — son README indique un encodeur Core ML plus de 3× plus rapide qu\'une exécution CPU seule (annoncé par les développeurs) — et ne nécessite pas Python.',
           '**faster-whisper était plus rapide sur GPU NVIDIA dans les tests publiés que nous avons trouvés, et convient aux pipelines Python.** Dans le test du README, int8 a fait passer la VRAM de 4708 MB (OpenAI Whisper fp16) à 2926 MB (large-v2, RTX 3070 Ti, annoncé par les développeurs) ; un test tiers sur RTX 4070 Ti a mesuré 23× le temps réel contre 15× pour whisper.cpp CUDA (large-v3).',
           '**Les deux outils utilisent des poids de modèle Whisper identiques d\'OpenAI.** La précision devrait donc être très proche — les différences portent surtout sur la performance d\'exécution et le chemin d\'intégration ; de petits écarts de WER dus à la quantification et aux réglages de décodage restent possibles, nous ne les avons pas mesurés.',
-          '**Whisper large-v3 offre la meilleure précision avec 2.5 % de WER sur l\'anglais.** Pour la plupart des cas d\'usage, Whisper small (3.4 % WER, 2 GB RAM) ou medium (2.9 % WER, 5 GB RAM) offre un meilleur compromis vitesse-précision.',
-          '**La transcription en temps réel est accessible avec les deux outils** — whisper.cpp via son flag `--stream`, faster-whisper via son pipeline VAD intégré. Le décalage du texte par rapport à la parole en direct varie selon le matériel et la taille du modèle ; nous ne l\'avons pas mesuré.',
+          '**Whisper large-v3 offre la meilleure précision avec 2.5 % de WER sur l\'anglais.** La valeur de large-v3 est approximative : l’article Whisper ne couvre pas large-v3. Pour la plupart des cas d\'usage, Whisper small (3.4 % WER, 2 GB RAM) ou medium (2.9 % WER, 5 GB RAM) offre un meilleur compromis vitesse-précision.',
+          '**La transcription en temps réel est accessible avec les deux outils** — whisper.cpp via l\'outil `whisper-stream`, faster-whisper via son pipeline VAD intégré. Le décalage du texte par rapport à la parole en direct varie selon le matériel et la taille du modèle ; nous ne l\'avons pas mesuré.',
           '**whisper.cpp fonctionne sur CPU, Metal, CUDA et Vulkan** — choix le plus pratique pour les déploiements embarqués multi-plateformes (Raspberry Pi, GPU Windows, serveurs ARM). faster-whisper ne documente que CPU et CUDA (pas de Metal documenté sur Mac).',
           '**Pour Raspberry Pi 5 et Linux embarqué, whisper.cpp tiny et base sur CPU** sont les modèles capables de temps réel — tiny tourne confortablement plus vite que le temps réel, base autour du temps réel avec `-t 4`. Le modèle small (3.4 % WER) tourne en deçà du temps réel sur le Pi 5 et convient mieux aux jobs par lots. Toute l\'inférence se fait sur CPU (ARM NEON) — le Pi n\'a pas de chemin GPU utilisable pour Whisper. Ces indications pour le Pi 5 proviennent de retours de la communauté, pas de nos propres mesures.',
         ],
@@ -1763,7 +1795,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Paramètres :** ~756M — environ la moitié des 1.55B de large-v3, tenant dans ~4 GB de VRAM au lieu de ~10 GB.',
           '**Vitesse :** 6.3× plus rapide que large-v3 selon la fiche modèle (latence relative, pas un facteur temps réel), avec un WER à environ 1 % de large-v3 sur l\'audio long.',
-          '**WER :** ~2.6 % sur l\'anglais — seulement ~0.1 % au-dessus des 2.5 % de large-v3. En pratique, la différence est probablement difficile à remarquer sur de la parole typique ; nous ne l\'avons pas testé.',
+          '**WER :** la model card indique une précision à environ 1 % de WER de large-v3 sur l\'audio long. Nous n\'avons pas testé l\'écart.',
           '**Compatibilité :** fonctionne nativement avec faster-whisper (`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`). Pour whisper.cpp : conversion au format GGML via le script de conversion distil-whisper.',
           '**Idéal pour :** transcription par lots, déploiements serveur avec VRAM limitée, et tout cas d\'usage nécessitant la qualité de large-v3 à la vitesse du modèle medium.',
           '**Déconseillé pour :** la transcription multilingue — distil-large-v3 est optimisé uniquement pour l\'anglais. Pour d\'autres langues, utiliser large-v3 ou medium.',
@@ -1779,33 +1811,35 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Avantage Apple Silicon :** whisper.cpp exporte les modèles au format Core ML, permettant l\'inférence sur l\'Apple Neural Engine. Son README indique un encodeur Core ML plus de 3× plus rapide qu\'une exécution CPU seule (annoncé par les développeurs).',
           '**Installation :** cloner le dépôt, exécuter `make` (ou `cmake`). Binaires pré-compilés disponibles pour les plateformes courantes. Aucune dépendance Python.',
           '**Téléchargement du modèle :** `bash ./models/download-ggml-model.sh base.en` — télécharge le fichier modèle GGML (~142 MB pour base).',
-          '**Exemple CLI :** `./main -m models/ggml-base.bin -f audio.wav` — transcrit un fichier WAV vers stdout. Ajouter `-l fr` pour le français.',
-          '**Mode stream temps réel :** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — transcrit depuis le microphone par chunks de 3 secondes.',
+          '**Exemple CLI :** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — transcrit un fichier WAV vers stdout. Ajouter `-l fr` pour le français.',
+          '**Mode stream temps réel :** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — transcrit depuis le microphone par chunks de 3 secondes.',
           '**Wrapper Python :** pywhispercpp fournit une liaison Python pour whisper.cpp, permettant son utilisation dans des pipelines Python sans sacrifier l\'accélération Metal.',
           '**VAD :** whisper.cpp prend en charge, en option, la détection d\'activité vocale Silero via `--vad` dans `whisper-cli` (un modèle VAD distinct est à télécharger). Le mode stream nécessite toujours l\'ajustement des paramètres `--step` et `--length` selon le cas d\'usage.',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp : dernière version & mises à jour',
         content:
-          '**La dernière version de whisper.cpp est la v1.9.5, publiée le 6 octobre 2026.** Elle synchronise la bibliothèque ggml embarquée avec v0.26.0 (travaux sur les backends CUDA, Vulkan, Metal, SYCL, OpenCL et les kernels CPU) et ajoute des correctifs Whisper, comme un callback d\'abandon pendant la détection de langue et une correction de dépassement d\'entier dans les décalages de chunks parallèles. whisper.cpp dispose aussi d\'un paquet Debian officiel (sid) (`whisper.cpp`, `libwhisper-dev`, `libwhisper1`), en plus du Snap non officiel. La dernière version taguée de faster-whisper reste la v1.2.1 (31 octobre 2025), mais le dépôt est activement maintenu : le dernier commit date du 2 novembre 2026 (vérifié le 3 novembre 2026). Les deux runtimes chargent toujours les mêmes poids OpenAI Whisper ; nous n\'avons connaissance d\'aucune nouvelle classe de modèle ayant modifié la précision de transcription en 2026.',
+          '**La dernière version de whisper.cpp est la v1.9.6, publiée le 23 novembre 2026.** Elle suit la v1.9.5 (6 octobre 2026) avec une synchronisation de la bibliothèque ggml et des mises à jour des backends, et corrige la sortie vidéo à horodatage par mot (`wts`) de l\'outil en ligne de commande. whisper.cpp est aussi empaqueté pour Debian (testing et unstable) sous les noms `whisper.cpp`, `libwhisper-dev` et `libwhisper1`, en plus d\'un Snap non officiel. La dernière version étiquetée de faster-whisper reste la v1.2.1 (31 octobre 2025), mais sa branche principale a reçu des commits jusqu\'au 12 novembre 2026. Les deux moteurs chargent les mêmes poids Whisper d\'OpenAI ; à notre connaissance, aucune nouvelle classe de modèles n\'a changé la précision de transcription en 2026.',
         items: [
+          '**whisper.cpp v1.9.6 (23 novembre 2026) :** synchronisation de ggml avec des mises à jour des backends, notamment ROCm/HIP, CUDA, Vulkan et CPU, et correction de la sortie `wts` de l\'outil en ligne de commande.',
           '**whisper.cpp v1.9.5 (6 octobre 2026) :** synchronisation ggml avec v0.26.0 (mises à jour des kernels CUDA, Vulkan, Metal, SYCL, OpenCL, WebGPU et CPU), callback d\'abandon pendant la détection de langue, correction d\'un dépassement d\'entier dans les décalages de chunks parallèles, et code d\'erreur correct de la CLI quand un fichier échoue.',
           '**whisper.cpp v1.9.4 (11 septembre 2026) :** le serveur renvoie désormais la langue détectée, le callback de l\'encodeur s\'exécute avant la détection automatique de langue, et Windows sur ARM a été ajouté au job de release.',
           '**whisper.cpp v1.9.3 (20 août 2026) :** synchronisation ggml avec v0.20.2, améliorations de performance sur tous les backends, quantification Metal TQ2_0, kernels CUDA/SYCL fusionnés, correctifs ARM/WASI.',
@@ -1814,8 +1848,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5 (mai 2026) :** améliorations du VAD en streaming (détection d\'activité vocale), corrections de fuites de paramètres serveur et d\'horodatages de tokens, ainsi que des corrections de fuites mémoire dans les bindings Ruby et VAD.',
           '**whisper.cpp v1.8.4 (19 mars 2026) :** dernière synchronisation `ggml` avec de larges gains de performance, un nouveau flag `-g` / `--gpu-device` (et sélection de périphérique `GGML_CUDA`) pour choisir un GPU, et des corrections de retour à la ligne des segments UTF-8.',
           '**Le VAD natif est désormais intégré à whisper.cpp.** Les versions récentes ont ajouté un chemin natif de détection d\'activité vocale, réduisant un avantage de longue date de faster-whisper — même si l\'intégration Silero VAD de faster-whisper reste plus clé en main.',
-          '**faster-whisper v1.2.1 (31 octobre 2025) :** dernière version taguée ; `pip install faster-whisper` l\'installe. Aucune version taguée en 2026, mais la branche principale est active : le dernier commit (2 novembre 2026, vérifié le 3 novembre 2026) corrige la CI, et les commits du 16 octobre 2026 ajoutent des validations d\'entrée, comme une erreur pour les langues non prises en charge par un modèle. La v1.2.0 (août 2025) a ajouté la prise en charge de distil-large-v3.5.',
-          '**CTranslate2 v4.8.4 (25 octobre 2026) :** le moteur d\'inférence sous faster-whisper a publié une nouvelle version. Elle ajoute des garde-fous contre les dépassements d\'entiers dans le calcul de la taille des tenseurs, des correctifs pour Conv1D sur CPU et pour un dépassement de l\'échelle de quantification INT8 sur de très petites lignes de poids, ainsi qu\'une implémentation expérimentale de synthèse vocale hors ligne (Drama 3). La version précédente, v4.8.3 (13 octobre 2026), avait apporté des correctifs ROCm sous Windows, un durcissement au chargement et la correction d\'une division par zéro dans Whisper `align()` lorsqu\'une fenêtre ne contient aucune trame. La v4.8.5 a suivi le 2 novembre 2026 (vérifié le 3 novembre 2026), avec des correctifs de précision d\'attention CUDA et un guide de compilation Windows ROCm/HIP.',
+          '**faster-whisper v1.2.1 (31 octobre 2025) :** dernière version étiquetée ; `pip install faster-whisper` l\'installe. Aucune version étiquetée en 2026, mais la branche principale est active : des commits de novembre 2026 corrigent une vérification de type float32 et permettent à la transcription par lots sans VAD d\'accepter une fenêtre complète. La v1.2.0 (août 2025) a ajouté distil-large-v3.5.',
+          '**CTranslate2 v4.9.3 (12 décembre 2026) :** le moteur d\'inférence de faster-whisper ajoute un allocateur avec cache CPU optionnel et vérifie le nombre de trames passé à `align()` de Whisper. La v4.9.0 (10 novembre 2026) a ajouté un backend Apple Metal (MPS) expérimental, et la v4.9.1 (22 novembre 2026) a rendu `flash_attention` effectif pour l\'encodeur Whisper.',
           '**Aucun nouveau modèle Whisper de classe supérieure en 2026.** Les derniers poids multilingues d\'OpenAI restent large-v3-turbo (octobre 2024 ; 809M de paramètres, décodeur réduit de 32 à 4 couches, licence MIT), qui échange une légère perte de qualité contre une vitesse bien supérieure et fonctionne dans les deux outils. distil-large-v3 reste l\'option rapide réservée à l\'anglais. À notre connaissance, les mises à jour des deux runtimes sont des changements de runtime et d\'outillage, pas de précision.',
         ],
       },
@@ -1955,7 +1989,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             'Métrique': 'Streaming temps réel',
-            'whisper.cpp (large-v3)': 'Oui (flag --stream) ✓',
+            'whisper.cpp (large-v3)': 'Oui (whisper-stream) ✓',
             'faster-whisper (large-v3)': 'Oui (pipeline VAD)',
           },
           {
@@ -2057,12 +2091,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**La transcription temps réel traite l\'audio en chunks au fur et à mesure de l\'entrée microphone, produisant du texte avec un léger décalage par rapport à la parole.** Les deux outils supportent ce mode avec des compromis différents.',
         items: [
-          '**Mode stream whisper.cpp :** exécuter `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Traite des chunks de 3 secondes ; le décalage varie selon le matériel et le modèle et n\'a pas été mesuré par nos soins. Aucun Python requis.',
+          '**Mode stream whisper.cpp :** exécuter `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Traite des chunks de 3 secondes ; le décalage varie selon le matériel et le modèle et n\'a pas été mesuré par nos soins. Aucun Python requis.',
           '**Pipeline VAD faster-whisper :** utiliser `vad_filter=True` dans `model.transcribe()`. Silero VAD segmente automatiquement l\'audio aux silences — chunks plus naturels que les fenêtres à durée fixe.',
           '**Latence :** varie selon le matériel et la taille du modèle, et n\'a pas été mesurée par nos soins. Les petits modèles comme tiny répondent généralement plus vite, mais avec un WER plus élevé.',
           '**Choix du modèle temps réel :** small ou base est le meilleur compromis — assez rapide pour suivre la parole, assez précis sur audio propre. Éviter large-v3 en temps réel sans GPU dédié.',
-          '**Entrée microphone :** whisper.cpp lit l\'audio brut via SDL2 ou portaudio. faster-whisper lit des tableaux audio depuis n\'importe quelle bibliothèque Python (sounddevice, pyaudio, soundfile).',
-          '**Stabilité :** le mode stream de whisper.cpp peut produire des tokens répétés sur les silences. Supprimer avec `--suppress-blank` et `--no-speech-threshold`.',
+          '**Entrée microphone :** `whisper-stream` capte l\'audio via SDL2 (compilation avec `-DWHISPER_SDL2=ON`). faster-whisper lit des tableaux audio issus de n\'importe quelle bibliothèque Python (sounddevice, pyaudio, soundfile).',
+          '**Gestion du silence :** le mode stream peut produire du texte de remplissage répété pendant les silences. Essayez le mode VAD de `whisper-stream` (`--step 0 --length 30000 -vth 0.6`), qui transcrit lorsque de la parole est détectée.',
         ],
       },
       appleSiliconSection: {
@@ -2114,7 +2148,7 @@ curl -L -o ggml-base.bin \\
           '**Conséquence mémoire :** le float32 occupe 4 octets par paramètre contre 1 pour l\'int8 ; d\'après le nombre de paramètres, large-v3 (1,55B) demande environ 6 Go pour les seuls poids — plus que les 4 Go de la GTX 970. Small (244M, environ 1 Go en float32) passe sans problème ; medium (769M, environ 3 Go) est limite.',
           '**Vitesse :** nous n\'avons pas testé de GTX 970, donc aucune mesure ici. Attendez-vous à un débit float32 bien inférieur aux chiffres RTX 4070 Ti de ce guide, et testez tiny, base et small sur votre propre audio.',
           '**Vérifier ce que supporte votre GPU :** `ctranslate2.get_supported_compute_types("cuda")` liste les types de calcul acceptés par CTranslate2 sur votre carte.',
-          '**Solutions de repli :** l\'int8 sur CPU (`device="cpu", compute_type="int8"`) fonctionne sur tout CPU x86 récent, et les modèles GGML quantifiés de whisper.cpp (par exemple `ggml-large-v3-q5_0.bin`, environ 3–4 Go) sont le moyen habituel de faire tenir de plus gros modèles dans 4 Go — vérifiez le build CUDA ou Vulkan sur votre carte.',
+          '**Solutions de repli :** l\'int8 sur CPU (`device="cpu", compute_type="int8"`) fonctionne sur tout CPU x86 récent, et les modèles GGML quantifiés de whisper.cpp (par exemple `ggml-large-v3-q5_0.bin`, environ 1.1 GB sur disque) permettent généralement de faire tenir de plus grands modèles dans 4 GB. Vérifiez la version CUDA ou Vulkan sur votre carte.',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -2130,7 +2164,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Whisper sur Raspberry Pi 5 : tiny, base & small',
         content:
-          '**Sur un Raspberry Pi 5, whisper.cpp exécute les modèles tiny et base en temps réel pour la transcription en direct, tandis que le modèle small tourne en deçà du temps réel et vaut mieux le réserver aux jobs par lots.** Le quad-core Cortex-A76 du Pi 5 n\'a pas de chemin GPU utilisable pour Whisper, donc toute l\'inférence se fait sur CPU (ARM NEON). Utilisez les modèles GGML quantifiés (`ggml-*-q5_0.bin`) pour réduire l\'usage mémoire et accélérer l\'inférence.',
+          '**Sur un Raspberry Pi 5, whisper.cpp exécute les modèles tiny et base en temps réel pour la transcription en direct, tandis que small tourne sous le temps réel et convient mieux aux traitements par lots.** Le Cortex-A76 quadricœur du Pi 5 n\'offre pas de voie GPU utilisable pour Whisper : toute l\'inférence se fait sur le CPU (ARM NEON). Les modèles GGML quantifiés (`ggml-*-q5_1.bin` pour tiny, base et small) réduisent la taille des fichiers et la mémoire utilisée.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2145,7 +2179,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Whisper small sur Pi 5 :** d\'après les retours, plus lent que le temps réel sur CPU (nous ne l\'avons pas mesuré ; toute durée est indicative). Précis à 3.4 % WER (article Whisper, LibriSpeech test-clean) mais trop lent pour le sous-titrage en direct — à utiliser pour la transcription de nuit/par lots.',
           '**Whisper base sur Pi 5 :** d\'après les retours, autour du temps réel avec le multithreading (`-t 4`) ; le résultat varie selon la compilation, le refroidissement et l\'audio. Le compromis pratique idéal pour la transcription en direct sur le Pi, avec un WER acceptable de 5.0 %.',
           '**Whisper tiny sur Pi 5 :** l\'option la plus rapide, généralement signalée comme compatible avec l\'usage en direct, au prix d\'un WER plus élevé de 7.6 %. Idéal pour la reconnaissance de mots de réveil et de commandes courtes.',
-          '**Utilisez des modèles quantifiés :** `bash ./models/download-ggml-model.sh small-q5_0` réduit la RAM et accélère l\'inférence avec une perte de précision minimale — important sur la mémoire partagée du Pi 5.',
+          '**Modèles quantifiés :** `bash ./models/download-ggml-model.sh small-q5_1` ramène le modèle small à environ 190 MB sur disque. La quantification n\'accélère pas toujours l\'inférence CPU : mesurez sur votre Pi.',
           '**faster-whisper sur Pi 5 :** installable (`pip install faster-whisper`, CPU int8) et compétitif pour les jobs par lots, mais le binaire C plus léger de whisper.cpp reste le choix embarqué le plus courant.',
           '**Thermique :** une transcription soutenue sollicite fortement le CPU du Pi 5 — utilisez un refroidissement actif pour éviter le throttling thermique qui dégrade ces chiffres.',
         ],
@@ -2225,10 +2259,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Incompatibilité de version CUDA :** les versions actuelles de faster-whisper exigent cuBLAS pour CUDA 12 et cuDNN 9. Si vous êtes bloqué sur des bibliothèques plus anciennes, épinglez ctranslate2 : `pip install --force-reinstall ctranslate2==4.4.0` (CUDA 12 avec cuDNN 8) ou `3.24.0` (CUDA 11 avec cuDNN 8). Vérifier la version CUDA avec `nvcc --version`.',
           '**L\'export du modèle Metal échoue :** les Xcode Command Line Tools doivent être installés — exécuter `xcode-select --install`. Le script d\'export Core ML nécessite le paquet Python `coremltools` : `pip install coremltools`.',
-          '**Hallucinations sur les silences :** les deux outils peuvent générer des tokens répétés sur les segments silencieux. Utiliser `--no-speech-threshold 0.6` en mode stream whisper.cpp, ou `vad_filter=True` dans `model.transcribe()` de faster-whisper pour ignorer automatiquement les silences.',
-          '**Mémoire insuffisante avec large-v3 :** passez à la quantification int8 dans faster-whisper (`compute_type="int8"`) — dans le test du README (large-v2), la VRAM est passée d\'environ 4.5 GB (float16) à environ 2.9 GB. Dans whisper.cpp, utilisez la variante GGML quantifiée (par ex. `ggml-large-v3-q5_0.bin`) qui ramène la mémoire à ~3–4 GB.',
+          '**Hallucinations sur le silence :** les deux outils peuvent répéter des mots de remplissage sur de l\'audio silencieux. Utilisez `--vad` (avec un modèle Silero VAD) ou `-nth` (seuil d\'absence de parole) dans `whisper-cli`, ou `vad_filter=True` dans `model.transcribe()` de faster-whisper.',
+          '**Mémoire insuffisante avec large-v3 :** passez en int8 dans faster-whisper (`compute_type="int8"`) ; dans le test du README (large-v2), la VRAM est passée d\'environ 4.5 GB à environ 2.9 GB. Dans whisper.cpp, utilisez un fichier GGML quantifié comme `ggml-large-v3-q5_0.bin` (environ 1.1 GB sur disque ; un test tiers sur RTX 4090 a mesuré un pic d\'environ 2.5 GB de VRAM).',
           '**Sortie illisible sur audio non anglais :** ne pas utiliser les variantes `.en` (tiny.en, base.en) pour de l\'audio non anglais — elles sont English-only. Utiliser les modèles multilingues (base, small, medium, large-v3) et spécifier la langue explicitement : `-l fr` dans whisper.cpp ou `language="fr"` dans faster-whisper.',
-          '**Inférence CPU lente :** vérifier que le CPU supporte les instructions AVX2 (requises pour l\'inférence CPU optimisée). Vérifier avec `grep avx2 /proc/cpuinfo` sous Linux ou `sysctl machdep.cpu.features` sur Mac. Les CPU sans AVX2 utilisent SIMD générique et seront 2–3× plus lents.',
+          '**Inférence CPU lente :** vérifier que le CPU supporte les instructions AVX2 (requises pour l\'inférence CPU optimisée). Vérifier avec `grep avx2 /proc/cpuinfo` sous Linux ou `sysctl machdep.cpu.features` sur Mac. Les CPU sans AVX2 utilisent SIMD générique et seront plus lents.',
         ],
       },
       faq: {
@@ -2237,11 +2271,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'Existe-t-il un paquet Debian ou apt pour whisper.cpp ?',
-            a: 'Oui — whisper.cpp dispose désormais d\'un paquet Debian officiel (actuellement dans sid), fournissant le binaire `whisper.cpp` ainsi que `libwhisper-dev` et `libwhisper1` pour l\'utiliser comme bibliothèque partagée. Il n\'a pas encore atteint les versions stables de Debian ni les dépôts par défaut d\'Ubuntu, donc sur la plupart des systèmes il faut encore utiliser sid ou compiler depuis les sources. Un Snap non officiel (`sudo snap install whisper-cpp`) est aussi disponible pour Debian 9+ et Ubuntu.',
+            a: 'Oui. whisper.cpp est empaqueté pour Debian testing et unstable (version 1.9.6 lors de la mise à jour de cette page), avec le binaire `whisper.cpp` ainsi que `libwhisper-dev` et `libwhisper1` pour l\'utiliser comme bibliothèque partagée. Sur Debian stable, prenez le paquet dans testing ou compilez depuis les sources. Un Snap non officiel (`sudo snap install whisper-cpp`) existe aussi.',
           },
           {
             q: 'Comment vérifier quelle version de whisper.cpp est installée ?',
-            a: 'Lancez le binaire compilé sans argument ou avec `--help` — la version s\'affiche sur la ligne d\'en-tête. Vous pouvez aussi vérifier le commit exact avec `git describe --tags` dans le dépôt cloné, ou comparer votre date de build aux notes de version sur github.com/ggml-org/whisper.cpp/releases pour voir si vous êtes en retard sur la v1.9.5 actuelle.',
+            a: 'Exécutez `./build/bin/whisper-cli --version`. `git describe --tags` dans le dépôt cloné indique le commit exact ; comparez-le aux [notes de version de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases). La version actuelle est la v1.9.6.',
           },
           {
             q: 'La précision de transcription est-elle identique entre whisper.cpp et faster-whisper ?',
@@ -2293,7 +2327,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'mlx-whisper est-il plus rapide que whisper.cpp sur un Mac ?',
-            a: 'Un test indépendant répond oui pour large-v3-turbo : la réexécution de Bill Mill en janvier 2026 a mesuré environ 13,1 secondes pour mlx_whisper contre 26,7 secondes pour whisper.cpp sur le même long enregistrement, soit environ 2× plus rapide. Un test de vitesse communautaire sur un clip court donnait les deux proches, whisper.cpp utilisant Core ML et la quantification q5_0. Les chiffres M5 Pro de ce guide n\'ont pas été comparés à MLX : testez votre propre audio avant de choisir.',
+            a: 'Un test indépendant répond oui pour large-v3-turbo : la réexécution de Bill Mill en janvier 2026 a mesuré environ 13,1 secondes pour mlx_whisper contre 26,7 secondes pour whisper.cpp sur le même long enregistrement, soit environ 2× plus rapide. Un test de vitesse communautaire sur un clip court donnait les deux proches, whisper.cpp utilisant Core ML et la quantification q5_0. Nous n’avons pas testé MLX : mesurez avec votre propre audio avant de choisir.',
           },
           {
             q: 'faster-whisper est-il plus rapide qu\'OpenAI Whisper ?',
@@ -2301,7 +2335,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Whisper est-il plus rapide sur GPU que sur CPU ?',
-            a: 'Pour les grands modèles, oui ; pour les petits, un CPU suffit souvent. Dans le README de faster-whisper, large-v2 sur une RTX 3070 Ti a pris 59 s en int8 pour un fichier de 13 minutes, tandis que le modèle small sur un CPU Intel Core i7-12700K a pris 1m42s en int8 — autre modèle, autre matériel : ne comparez que les ordres de grandeur. Un test tiers de large-v3 sur un CPU Intel Core i5-13400F a mesuré whisper.cpp à 15× et faster-whisper à 2× le temps réel. Sur un Raspberry Pi 5, d\'après des retours de la communauté, tiny et base suivent la parole en direct ; nous ne l\'avons pas mesuré.',
+            a: 'Pour les grands modèles, oui ; pour les petits, un CPU suffit souvent. Dans le README de faster-whisper, large-v2 sur une RTX 3070 Ti a pris 59 s en int8 pour un fichier de 13 minutes, tandis que le modèle small sur un CPU Intel Core i7-12700K a pris 1m42s en int8 — autre modèle, autre matériel : ne comparez que les ordres de grandeur. Un test tiers de large-v3 sur un CPU Intel Core i5-13400F a mesuré whisper.cpp à 15× et faster-whisper à 2× le temps réel. Sur un Raspberry Pi 5, d\'après des retours de la communauté, tiny et base suivent la parole en direct ; nous ne l\'avons pas mesuré. Dans un autre test tiers avec whisper.cpp 1.9.6 sur un fichier anglais de 10 minutes, large-v3 a pris 475 s sur un serveur Intel Xeon à 8 vCPU et 23 s sur une RTX 4090 ; `small` a pris 102 s et 11 s ([computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)).',
+          },
+          {
+            q: 'Qu\'est-ce que faster-whisper ?',
+            a: 'faster-whisper est une bibliothèque Python de SYSTRAN qui exécute les modèles de reconnaissance vocale Whisper d\'OpenAI avec le moteur d\'inférence CTranslate2, sur CPU ou GPU NVIDIA. Selon son README, elle transcrit jusqu\'à 4 fois plus vite qu\'openai/whisper à précision égale, avec moins de mémoire. whisper.cpp est le portage C/C++ distinct des mêmes modèles.',
+          },
+          {
+            q: 'WhisperX peut-il caler des sous-titres mot à mot ?',
+            a: 'Oui. [WhisperX](https://github.com/m-bain/whisperX) transcrit avec faster-whisper puis applique un alignement forcé avec un modèle wav2vec2 pour obtenir des horodatages par mot, utilisables pour des sous-titres ; `--highlight_words True` les affiche dans le fichier .srt. PromptQuorum n\'a pas testé la précision de ces horodatages, y compris sur de l\'audio de synthèse vocale.',
+          },
+          {
+            q: 'Lequel est le plus petit, ggml-large-v2-q5_0.bin ou large-v3-turbo ?',
+            a: 'Le fichier large-v2 quantifié est plus petit que turbo non quantifié : les [fichiers de modèles whisper.cpp](https://huggingface.co/ggerganov/whisper.cpp/tree/main) indiquent environ 1.08 GB pour `ggml-large-v2-q5_0.bin`, 1.62 GB pour `ggml-large-v3-turbo.bin` et 574 MB pour `ggml-large-v3-turbo-q5_0.bin`. Turbo a un décodeur plus petit et est bien plus rapide que les modèles large. Dans un test tiers, les fichiers q5_0 étaient plus lents sur CPU que les fichiers non quantifiés : mesurez sur votre matériel.',
           },
         ],
       },
@@ -2323,14 +2369,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[Benchmarks du README faster-whisper](https://github.com/SYSTRAN/faster-whisper#benchmark) — Durées GPU et CPU sur 13 minutes utilisées dans le benchmark de référence, et exigences actuelles CUDA 12 / cuDNN 9.',
           '[openai/whisper-large-v3-turbo sur Hugging Face](https://huggingface.co/openai/whisper-large-v3-turbo) — Fiche du modèle : 809M de paramètres, 4 couches de décodeur, licence MIT.',
           '[Bill Mill : benchmark mlx_whisper vs. whisper.cpp mis à jour](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Comparaison indépendante des durées large-v3-turbo sur Apple Silicon.',
-          '[Versions de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — Notes de version des v1.9.4 et v1.9.5.',
-          '[Versions de CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — Notes de version des v4.8.3, v4.8.4 et v4.8.5.',
+          '[Versions de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — notes de version de la v1.9.4 à la v1.9.6.',
+          '[Versions de CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — notes de version de la v4.9.0 à la v4.9.3.',
+          '[computingforgeeks : whisper.cpp sous Linux avec CUDA](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — mesures tierces CPU contre RTX 4090 avec whisper.cpp 1.9.6.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
+          '[Test de whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — whisper.cpp en détail : installation, commandes CLI et licence.',
+          '[Test de faster-whisper](/fr/power-local-llm/faster-whisper-review) — l\'équivalent basé sur CTranslate2.',
           '[TTS local et clonage vocal 2026 : Piper vs Coqui vs XTTS v2](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — Le complément TTS : retransformer le texte transcrit en parole, hors ligne.',
           '[Créer un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant-2026) — Connecter Whisper STT à un LLM local et Piper TTS pour un pipeline vocal complet.',
           '[Pipeline IA multimodale locale 2026](/fr/power-local-llm/local-multimodal-pipeline-voice-vision-text) — Ajouter des modèles de vision aux côtés de STT et TTS pour une stack locale complète.',
@@ -2346,13 +2395,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: 'ローカル音声認識2026：Whisper・faster-whisper・whisper.cppの違いと比較 — ベンチマーク・GPU高速化',
     seoTitle: 'Whisper・faster-whisperの違い比較2026',
     intro:
-      'whisper.cppとfaster-whisperは、2026年にローカル・オフラインの文字起こしに使用されるOpenAIのWhisper音声認識モデルの2大実装です。whisper.cppはApple Metal、CUDA、Vulkan、CPUで動作する純粋なC/C++ポートで、Apple Silicon、組み込みシステム、リアルタイム音声アプリケーションに最適です。faster-whisperはCTranslate2を使用したPythonライブラリで、READMEによれば同じ精度でオリジナルのWhisperより最大4倍高速です。このガイドでは、インストール、パフォーマンスベンチマーク、リアルタイム文字起こしのセットアップ、そして各プラットフォームでの比較を詳しく解説します。',
+      'whisper.cppとfaster-whisperは、2026年にローカル・オフラインの文字起こしに使用されるOpenAIのWhisper音声認識モデルの広く使われている2つの実装です。whisper.cppはApple Metal、CUDA、Vulkan、CPUで動作する純粋なC/C++ポートで、Apple Silicon、組み込みシステム、リアルタイム音声アプリケーションに最適です。faster-whisperはCTranslate2を使用したPythonライブラリで、READMEによれば同じ精度でオリジナルのWhisperより最大4倍高速です。このガイドでは、インストール、パフォーマンスベンチマーク、リアルタイム文字起こしのセットアップ、そして各プラットフォームでの比較を詳しく解説します。',
     metaDescription:
       'faster-whisperとは、CTranslate2でOpenAI Whisperを再実装したライブラリで最大4倍高速。whisper.cppとの違いをCPU/GPU速度・VRAM・WERで比較します。',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-ja.webp',
@@ -2407,7 +2456,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           'バッチ文字起こし → faster-whisper。GPUでの最高スループット、簡単な非同期バッチ処理。',
           'WER精度：非常に近いと見込まれます — 同じWhisperモデルウェイトを使用（量子化やデコード設定により小さな差が出ることがあります）。',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2442,8 +2491,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cppはApple Silicon向けローカルSTTの自然な選択です。** C/C++ポートはCore MLとApple Metalでハードウェア加速を行い、READMEではCore MLエンコーダがCPUのみの実行より3倍以上高速と記載されています（開発元による公表値）。Pythonは不要です。',
           '**確認できた公開テストでは、faster-whisperがNVIDIA GPUで高速で、Pythonパイプラインにも適しています。** READMEのテストでは、int8によりVRAMが4708 MB（OpenAI Whisper fp16）から2926 MB（large-v2、RTX 3070 Ti、開発元による公表値）に減りました。第三者のRTX 4070 Tiテストでは、large-v3でリアルタイムの23倍、whisper.cpp CUDAは15倍でした。',
           '**両ツールともOpenAIの同一のWhisperモデルウェイトを使用しています。** そのため精度は非常に近いはずで、主な違いはランタイムパフォーマンスと統合方法です。量子化やデコード設定によるWERの小さな差は生じうるため、当サイトでは測定していません。',
-          '**Whisper large-v3は英語で2.5% WERの最高精度を提供します。** ほとんどの本番ユースケースでは、Whisper small（3.4% WER、2 GB RAM）またはmedium（2.9% WER、5 GB RAM）の方が速度と精度のバランスが良いです。',
-          '**リアルタイム文字起こしは両ツールとも実現可能です** — whisper.cppは`--stream`フラグ経由、faster-whisperは内蔵VAD（音声アクティビティ検出）パイプライン経由。テキストが音声からどれだけ遅れるかはハードウェアとモデルサイズによって異なり、当サイトでは測定していません。',
+          '**Whisper large-v3は英語で2.5% WERの最高精度を提供します。**large-v3の値は概算です。Whisperの論文はlarge-v3を対象にしていません。 ほとんどの本番ユースケースでは、Whisper small（3.4% WER、2 GB RAM）またはmedium（2.9% WER、5 GB RAM）の方が速度と精度のバランスが良いです。',
+          '**リアルタイム文字起こしは両ツールとも実現可能です** — whisper.cppは`whisper-stream`ツール経由、faster-whisperは内蔵VAD（音声アクティビティ検出）パイプライン経由。テキストが音声からどれだけ遅れるかはハードウェアとモデルサイズによって異なり、当サイトでは測定していません。',
           '**whisper.cppはCPU、Metal、CUDA、Vulkanで動作します** — クロスプラットフォーム組み込み用途（Raspberry Pi、Windows GPUセットアップ、ARMサーバー）では現実的な選択肢。faster-whisperは文書化されている対応はCPUとCUDAのみ（MacでのMetal対応の記載なし）。',
           '**Raspberry Pi 5と組み込みLinuxでは、whisper.cpp tinyとbaseをCPUで実行するのがリアルタイム対応モデルです** — tinyはリアルタイムより余裕を持って高速に動作し、baseは`-t 4`でほぼリアルタイムです。smallモデル（3.4% WER）はPi 5でリアルタイム未満となり、バッチ処理に最適です。すべての推論はCPU（ARM NEON）で行われ、PiにはWhisper向けの利用可能なGPUパスがありません。これらのPi 5の目安はコミュニティの報告に基づくもので、当サイト独自の測定ではありません。',
         ],
@@ -2538,7 +2587,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**パラメータ数：** ~756M — large-v3の1.55Bの約半分で、約4 GB VRAMで動作（large-v3は約10 GB）。',
           '**速度：** モデルカードによるとlarge-v3の6.3倍高速（相対レイテンシであり、リアルタイム係数ではありません）。長尺音声でのWERはlarge-v3の約1%以内です。',
-          '**WER：** 英語で約2.6% — large-v3の2.5%よりわずかに高いだけ。実際の音声では差に気づきにくいと考えられますが、当サイトでは検証していません。',
+          '**WER：** モデルカードによると、長尺音声の精度はlarge-v3とのWER差が約1%以内です。当サイトではこの差を検証していません。',
           '**互換性：** faster-whisperとネイティブで動作（`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`）。whisper.cppの場合は、distil-whisper GGMLコンバージョンスクリプトを使用してGGML形式に変換。',
           '**最適な用途：** バッチ文字起こしジョブ、VRAM制限のあるサーバーデプロイ、大型モデルレベルの品質をmediumモデルの速度で求めるユースケース。',
           '**不適な用途：** 多言語文字起こし — distil-large-v3は英語のみ。他言語にはlarge-v3またはmediumを使用。',
@@ -2554,33 +2603,35 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Apple Siliconの利点：** whisper.cppはモデルをCore ML形式にエクスポートでき、Apple Neural Engineで推論できます。READMEではCore MLエンコーダがCPUのみの実行より3倍以上高速と記載されています（開発元による公表値）。',
           '**インストール：** リポジトリをクローンし、`make`（または`cmake`）を実行。一般的なプラットフォーム向けのビルド済みバイナリも利用可能。Python依存なし。',
           '**モデルダウンロード：** `bash ./models/download-ggml-model.sh base.en` — GGMLフォーマットのモデルファイルをダウンロード（baseで約142 MB）。',
-          '**CLIの例：** `./main -m models/ggml-base.bin -f audio.wav` — WAVファイルを標準出力に文字起こし。`-l ja`で日本語。',
-          '**リアルタイムストリームモード：** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — マイクから3秒チャンクで文字起こし。',
+          '**CLIの例：** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — WAVファイルを標準出力に文字起こし。`-l ja`で日本語。',
+          '**リアルタイムストリームモード：** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — マイクから3秒チャンクで文字起こし。',
           '**Pythonラッパー：** pywhispercppがwhisper.cpp用のPythonバインディングを提供し、Metal高速化を維持したままPythonパイプラインで使用可能。',
           '**VAD：** whisper.cppは`whisper-cli`の`--vad`でSilero音声アクティビティ検出をオプションで利用できます（別途VADモデルのダウンロードが必要）。ストリームモードでは引き続き、ユースケースに応じた`--step`と`--length`パラメータのチューニングが必要です。',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp 最新バージョンとアップデート',
         content:
-          '**whisper.cppの最新リリースは2026年10月6日公開のv1.9.5です。** 同梱のggmlをv0.26.0に同期し、CUDA、Vulkan、Metal、SYCL、OpenCL、CPUカーネルのバックエンド更新に加え、言語検出中の中断コールバックや並列チャンクオフセットの整数オーバーフロー修正などWhisperの修正が入っています。whisper.cppは非公式Snapに加え、Debian公式パッケージ（sid、`whisper.cpp`／`libwhisper-dev`／`libwhisper1`）でも利用できます。faster-whisperの最新タグ付きリリースは引き続きv1.2.1（2025年10月31日）ですが、リポジトリは活発に保守されており、最新のコミットは2026年11月2日です（2026年11月3日確認）。両ランタイムとも同じOpenAI Whisperのウェイトを読み込み、2026年に文字起こし精度を変えるような新しいモデルクラスは把握していません。',
+          '**whisper.cppの最新版は、2026年11月23日公開のv1.9.6です。** v1.9.5（2026年10月6日）の後継で、ggmlライブラリの同期とバックエンドの更新を含み、コマンドラインツールの単語タイムスタンプ動画出力（`wts`）も修正しています。whisper.cppはDebian（testingとunstable）で`whisper.cpp`、`libwhisper-dev`、`libwhisper1`としてパッケージ化されており、非公式のSnapもあります。faster-whisperの最新タグ版は引き続きv1.2.1（2025年10月31日）ですが、mainブランチには2026年11月12日までコミットがあります。どちらも同じOpenAI Whisperの重みを読み込みます。2026年に文字起こし精度を変える新しいモデル区分は、当サイトの知る限り出ていません。',
         items: [
+          '**whisper.cpp v1.9.6（2026年11月23日）：** ggmlを同期し、ROCm/HIP、CUDA、Vulkan、CPUカーネルなどのバックエンドを更新。コマンドラインツールの`wts`出力も修正しました。',
           '**whisper.cpp v1.9.5（2026年10月6日）：** ggmlをv0.26.0に同期（CUDA、Vulkan、Metal、SYCL、OpenCL、WebGPU、CPUカーネルの更新）、言語検出中の中断コールバックの追加、並列チャンクオフセットの整数オーバーフロー修正、ファイル処理失敗時にCLIが正しいエラーコードを返すよう修正。',
           '**whisper.cpp v1.9.4（2026年9月11日）：** サーバーが検出言語を返すようになり、エンコーダーコールバックが言語自動検出の前に呼ばれるようになり、リリースジョブにWindows on ARMが追加されました。',
           '**whisper.cpp v1.9.3（2026年8月20日）：** ggmlをv0.20.2に同期し、全バックエンドで性能向上、Metal TQ2_0量子化対応、CUDA/SYCLカーネル統合、ARM/WASI修正。',
@@ -2589,8 +2640,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5（2026年5月）：** ストリーミングVAD（音声アクティビティ検出）の改善、サーバーのパラメータリークおよびトークンタイムスタンプの修正、RubyとVADのバインディングにおけるメモリリークの修正。',
           '**whisper.cpp v1.8.4（2026年3月19日）：** 幅広いパフォーマンス向上を伴う最新の`ggml`同期、GPUを選択するための新しい`-g` / `--gpu-device`フラグ（および`GGML_CUDA`デバイス選択）、UTF-8セグメント折り返しの修正。',
           '**ネイティブVADがwhisper.cppに組み込まれました。** 最近のリリースでネイティブな音声アクティビティ検出パスが追加され、長年のfaster-whisperの優位性が縮小しました — ただしfaster-whisperのSilero VAD統合の方が依然としてすぐ使える状態です。',
-          '**faster-whisper v1.2.1（2025年10月31日）：** 最新のタグ付きリリース。`pip install faster-whisper`で取得できます。2026年のタグ付きリリースはありませんが、メインブランチは活発です。最新のコミット（2026年11月2日、11月3日確認）はCIの修正で、2026年10月16日のコミットでは、モデルが対応しない言語へのエラーなど入力検証が追加されました。v1.2.0（2025年8月）でdistil-large-v3.5に対応しました。',
-          '**CTranslate2 v4.8.4（2026年10月25日）：** faster-whisperの基盤となる推論エンジンに新しいリリースが出ました。テンソルサイズ計算での整数オーバーフロー対策、重みの行が非常に小さい場合のCPU Conv1DとINT8量子化スケールのオーバーフロー修正、実験的なオフライン音声合成（Drama 3）の実装が加わっています。直前のv4.8.3（2026年10月13日）では、WindowsでのROCm修正、モデル読み込み時の堅牢化、ウィンドウにフレームがない場合のWhisper `align()`のゼロ除算修正が入りました。その後、2026年11月2日（2026年11月3日確認）にv4.8.5が公開され、CUDAアテンション精度の修正とWindows ROCm/HIPのビルドガイドが加わりました。',
+          '**faster-whisper v1.2.1（2025年10月31日）：** 最新のタグ版で、`pip install faster-whisper`でインストールされます。2026年のタグ版はありませんが、mainブランチは活発です。2026年11月のコミットではfloat32の型チェックを修正し、VADなしのバッチ文字起こしが1ウィンドウ分を受け付けるようになりました。v1.2.0（2025年8月）でdistil-large-v3.5に対応しました。',
+          '**CTranslate2 v4.9.3（2026年12月12日）：** faster-whisperの推論エンジンに、任意で有効にするCPUキャッシュアロケータが追加され、Whisperの`align()`に渡すフレーム数の検証も入りました。v4.9.0（2026年11月10日）では実験的なApple Metal（MPS）バックエンドが追加され、v4.9.1（2026年11月22日）ではWhisperエンコーダーで`flash_attention`が有効になりました。',
           '**2026年に精度クラスの新しいWhisperモデルはありません。** OpenAIの最新の多言語ウェイトはlarge-v3-turbo（2024年10月、809Mパラメータ、デコーダーを32層から4層に削減、MITライセンス）のままで、わずかな品質低下と引き換えに大幅な高速化を実現し、両ツールで動作します。distil-large-v3は英語専用の高速オプションです。把握している限り、どちらのランタイムの更新も、ランタイムとツールの変更であり、精度の変更ではありません。',
         ],
       },
@@ -2730,7 +2781,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             '指標': 'リアルタイムストリーミング',
-            'whisper.cpp (large-v3)': 'あり（--streamフラグ）✓',
+            'whisper.cpp (large-v3)': 'あり（whisper-stream）✓',
             'faster-whisper (large-v3)': 'あり（VADパイプライン）',
           },
           {
@@ -2832,12 +2883,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**リアルタイム文字起こしは、マイクから届いた音声をチャンクで処理し、音声から短い遅延でテキストを生成します。** 両ツールとも対応していますが、トレードオフが異なります。',
         items: [
-          '**whisper.cppのstreamモード：** `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`を実行。3秒の音声チャンクを処理します。遅延はハードウェアとモデルによって異なり、当サイトでは測定していません。Python不要。',
+          '**whisper.cppのstreamモード：** `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`を実行。3秒の音声チャンクを処理します。遅延はハードウェアとモデルによって異なり、当サイトでは測定していません。Python不要。',
           '**faster-whisperのVADパイプライン：** `model.transcribe()`で`vad_filter=True`を使用。Silero VADが無音境界で自動的に音声をセグメント化 — 固定長ウィンドウよりも自然なチャンク。',
           '**レイテンシ：** ハードウェアとモデルサイズによって異なり、当サイトでは測定していません。tinyのような小さいモデルは一般に応答が速い一方、WERは高くなります。',
           '**リアルタイム向けモデル選択：** smallまたはbaseが実用的なスイートスポット — 音声に追いつくのに十分な速度で、クリアな音声に対して十分な精度。専用GPUがない限り、リアルタイムでlarge-v3は避けること。',
-          '**マイク入力：** whisper.cppはSDL2またはportaudio経由で生音声を読み込む。faster-whisperは任意のPython音声ライブラリ（sounddevice、pyaudio、soundfile）からの音声配列を読み込む。',
-          '**安定性：** whisper.cppのstreamモードは無音時に繰り返しトークンを生成（短いフィラーを「幻聴」）することがある。`--suppress-blank`と`--no-speech-threshold`で抑制。',
+          '**マイク入力：** `whisper-stream`はSDL2で音声を取り込みます（`-DWHISPER_SDL2=ON`を付けてビルド）。faster-whisperは任意のPython音声ライブラリ（sounddevice、pyaudio、soundfile）の配列を読み込めます。',
+          '**無音への対処：** streamモードは無音時に繰り返しの不要な文字列を出すことがあります。`whisper-stream`のVADモード（`--step 0 --length 30000 -vth 0.6`）を試してください。音声を検出したときに文字起こしします。',
         ],
       },
       appleSiliconSection: {
@@ -2889,7 +2940,7 @@ curl -L -o ggml-base.bin \\
           '**メモリへの影響：** float32は1パラメータあたり4バイトで、int8の1バイトの4倍です。パラメータ数から計算すると、large-v3（1.55B）は重みだけで約6 GB必要となり、GTX 970の4 GBを超えます。small（244M、float32で約1 GB）は余裕で収まり、medium（769M、約3 GB）はぎりぎりです。',
           '**速度：** GTX 970のベンチマークは行っていないため、実測値はありません。このガイドのRTX 4070 Tiの数値を大きく下回るfloat32のスループットを想定し、tiny、base、smallをご自身の音声で試してください。',
           '**GPUの対応型を確認：** `ctranslate2.get_supported_compute_types("cuda")`で、お使いのカードでCTranslate2が受け付ける計算型を一覧できます。',
-          '**代替手段：** CPUのint8（`device="cpu", compute_type="int8"`）は最近のx86 CPUなら動作し、whisper.cppの量子化GGMLモデル（例：`ggml-large-v3-q5_0.bin`、約3〜4 GB）は大きなモデルを4 GBに収める一般的な方法です。お使いのカードでCUDAまたはVulkanビルドを確認してください。',
+          '**代替手段：** CPUのint8（`device="cpu", compute_type="int8"`）は最近のx86 CPUならどれでも動きます。大きいモデルを4 GBに収めるには、whisper.cppの量子化GGMLモデル（例：`ggml-large-v3-q5_0.bin`、ディスク上で約1.1 GB）を使うのが一般的です。お使いのカードでCUDAまたはVulkanビルドを確認してください。',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -2905,7 +2956,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Raspberry Pi 5でのWhisper：tiny、base、small',
         content:
-          '**Raspberry Pi 5では、whisper.cppはtinyとbaseモデルをライブ文字起こし向けにリアルタイムで実行しますが、smallモデルはリアルタイム未満で動作するためバッチジョブに留めるのが最適です。** Pi 5のクアッドコアCortex-A76にはWhisper向けの利用可能なGPUパスがないため、すべての推論はCPU（ARM NEON）で行われます。量子化済みGGMLモデル（`ggml-*-q5_0.bin`）を使ってメモリ使用量を抑え、推論を高速化しましょう。',
+          '**Raspberry Pi 5では、whisper.cppのtinyとbaseはリアルタイムでライブ文字起こしができます。smallはリアルタイムに届かないため、バッチ処理向きです。** Pi 5のクアッドコアCortex-A76にはWhisperで使えるGPU経路がなく、推論はすべてCPU（ARM NEON）です。量子化GGMLモデル（tiny、base、smallは`ggml-*-q5_1.bin`）でファイルサイズとメモリ使用量を減らせます。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2920,7 +2971,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Pi 5でのWhisper small：** CPUではリアルタイムより遅いと報告されています（当サイトでは測定しておらず、時間はあくまで目安です）。3.4% WER（Whisper論文、LibriSpeech test-clean）で正確ですが、ライブ字幕には遅すぎます — 夜間/バッチの文字起こしに使用します。',
           '**Pi 5でのWhisper base：** マルチスレッド（`-t 4`）でほぼリアルタイムと報告されています。結果はビルド、冷却、音声によって異なります。Piでのライブ文字起こしの実用的なスイートスポットで、許容範囲の5.0% WERです。',
           '**Pi 5でのWhisper tiny：** 最速のオプションで、一般にライブ用途に対応できると報告されていますが、WERは7.6%とやや高めです。ウェイクワードや短いコマンドの認識に最適です。',
-          '**量子化モデルを使用：** `bash ./models/download-ggml-model.sh small-q5_0`はRAMを削減し、精度の低下を最小限に抑えつつ推論を高速化します — Pi 5の共有メモリでは重要です。',
+          '**量子化モデル：** `bash ./models/download-ggml-model.sh small-q5_1`で、smallモデルはディスク上で約190 MBになります。量子化でCPU推論が必ず速くなるわけではないため、お使いのPiで計測してください。',
           '**Pi 5でのfaster-whisper：** インストール可能（`pip install faster-whisper`、CPU int8）でバッチジョブには競争力がありますが、より軽量なwhisper.cppのCバイナリの方が組み込みでは一般的な選択肢です。',
           '**サーマル：** 継続的な文字起こしはPi 5のCPUに大きな負荷をかけます — これらの数値を悪化させるサーマルスロットリングを避けるため、アクティブ冷却を使用しましょう。',
         ],
@@ -3000,10 +3051,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**CUDAバージョンの不一致：** 現行のfaster-whisperにはCUDA 12向けcuBLASとcuDNN 9が必要です。古いライブラリのままの場合はctranslate2を固定してください：`pip install --force-reinstall ctranslate2==4.4.0`（CUDA 12とcuDNN 8）または`3.24.0`（CUDA 11とcuDNN 8）。CUDAバージョンは`nvcc --version`で確認。',
           '**Metalモデルエクスポートの失敗：** Xcode Command Line Toolsのインストールを確認 — `xcode-select --install`を実行。Core MLエクスポートスクリプトには`coremltools` Pythonパッケージが必要：`pip install coremltools`。',
-          '**無音時の幻聴：** 両ツールとも無音の音声セグメントで繰り返しフィラートークンを生成することがある。whisper.cppのstreamモードでは`--no-speech-threshold 0.6`を使用するか、faster-whisperの`model.transcribe()`で`vad_filter=True`を使用して無音セグメントを自動的にスキップ。',
-          '**large-v3でメモリ不足：** faster-whisperでint8量子化に切り替えます（`compute_type="int8"`）。READMEのテスト（large-v2）ではVRAMが約4.5 GB（float16）から約2.9 GBに減りました。whisper.cppでは量子化GGMLバリアント（例：`ggml-large-v3-q5_0.bin`）を使うとメモリが約3〜4 GBに減ります。',
+          '**無音時の幻聴：** どちらのツールも無音部分で繰り返しトークンを出すことがあります。`whisper-cli`では`--vad`（Silero VADモデルが必要）または`-nth`（無音判定のしきい値）、faster-whisperでは`model.transcribe()`の`vad_filter=True`を使います。',
+          '**large-v3でメモリ不足：** faster-whisperではint8量子化（`compute_type="int8"`）に切り替えます。READMEのテスト（large-v2）ではVRAMが約4.5 GBから約2.9 GBに減りました。whisper.cppでは`ggml-large-v3-q5_0.bin`などの量子化GGMLファイルを使います（ディスク上で約1.1 GB。第三者のRTX 4090テストではVRAMのピークが約2.5 GB）。',
           '**非英語音声での文字化け：** 非英語音声に`.en`モデルバリアント（tiny.en、base.en）を使用しないこと — これらは英語専用。多言語モデル（base、small、medium、large-v3）を使用し、言語を明示的に指定：whisper.cppでは`-l ja`、faster-whisperでは`language="ja"`。',
-          '**CPUの推論が遅い：** CPUがAVX2命令をサポートしているか確認（最適化されたCPU推論に必要）。Linuxでは`grep avx2 /proc/cpuinfo`、Macでは`sysctl machdep.cpu.features`で確認。AVX2なしのCPUは汎用SIMDにフォールバックし、2〜3倍遅くなります。',
+          '**CPUの推論が遅い：** CPUがAVX2命令をサポートしているか確認（最適化されたCPU推論に必要）。Linuxでは`grep avx2 /proc/cpuinfo`、Macでは`sysctl machdep.cpu.features`で確認。AVX2なしのCPUは汎用SIMDにフォールバックし、遅くなります。',
         ],
       },
       faq: {
@@ -3012,11 +3063,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'whisper.cppにDebian（apt）パッケージはありますか？',
-            a: 'はい — whisper.cppは現在Debian（現時点ではsid）向けに公式パッケージ化されており、`whisper.cpp`バイナリに加え、共有ライブラリとしてリンクするための`libwhisper-dev`と`libwhisper1`が提供されています。まだDebianの安定版やUbuntuの標準リポジトリには到達していないため、多くの環境ではsidの利用またはソースからのビルドが必要です。ソースビルドを避けたい場合は、Debian 9以降とUbuntu向けの非公式Snap（`sudo snap install whisper-cpp`）も利用できます。',
+            a: 'はい。whisper.cppはDebianのtestingとunstableでパッケージ化されています（このページ更新時点でバージョン1.9.6）。`whisper.cpp`バイナリと、共有ライブラリとしてリンクするための`libwhisper-dev`、`libwhisper1`が含まれます。Debian stableではtestingから取得するか、ソースからビルドします。非公式のSnap（`sudo snap install whisper-cpp`）もあります。',
           },
           {
             q: 'インストール済みのwhisper.cppのバージョンを確認するには？',
-            a: 'コンパイルしたバイナリを引数なしまたは`--help`付きで実行すると、バナー行にバージョンが表示されます。クローンしたリポジトリ内で`git describe --tags`を実行して正確なコミットを確認することもできます。またビルド日をgithub.com/ggml-org/whisper.cpp/releasesのリリースノートと比較し、現行のv1.9.5より古いかどうかを確認できます。',
+            a: '`./build/bin/whisper-cli --version`を実行します。クローンしたリポジトリで`git describe --tags`を実行すると正確なコミットが分かります。[whisper.cppのリリースノート](https://github.com/ggml-org/whisper.cpp/releases)と比較してください。現行版はv1.9.6です。',
           },
           {
             q: 'whisper.cppとfaster-whisperで文字起こし精度は同じですか？',
@@ -3068,7 +3119,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Macではmlx-whisperはwhisper.cppより速いですか？',
-            a: 'large-v3-turboについては、独立した検証が「はい」と示しています。Bill Millの2026年1月の再計測では、同じ長尺録音でmlx_whisperが約13.1秒、whisper.cppが26.7秒で、およそ2倍高速でした。短いクリップでのコミュニティの速度テストでは両者は近く、whisper.cppはCore MLとq5_0量子化を使用していました。このガイドのM5 Proの数値はMLXとは比較していないため、選ぶ前にご自身の音声でベンチマークしてください。',
+            a: 'large-v3-turboについては、独立した検証が「はい」と示しています。Bill Millの2026年1月の再計測では、同じ長尺録音でmlx_whisperが約13.1秒、whisper.cppが26.7秒で、およそ2倍高速でした。短いクリップでのコミュニティの速度テストでは両者は近く、whisper.cppはCore MLとq5_0量子化を使用していました。当サイトはMLXをテストしていないため、選ぶ前にご自身の音声で計測してください。',
           },
           {
             q: 'faster-whisperとOpenAI Whisperの違いは何ですか？速度はどれくらい違いますか？',
@@ -3076,7 +3127,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'WhisperはCPUよりGPUのほうが速いですか？',
-            a: '大きなモデルならはい、小さなモデルならCPUで十分なことも多いです。faster-whisper READMEでは、large-v2がRTX 3070 Tiのint8で13分のファイルを59秒で処理し、smallモデルがIntel Core i7-12700K CPUのint8で1m42sでした。モデルもハードウェアも異なるため、桁の目安としてのみ比較してください。第三者のIntel Core i5-13400F CPUでのlarge-v3テストでは、whisper.cppがリアルタイムの15倍、faster-whisperが2倍でした。Raspberry Pi 5では、tinyとbaseがライブ音声に追従できるとコミュニティで報告されていますが、当サイトでは測定していません。',
+            a: '大きなモデルならはい、小さなモデルならCPUで十分なことも多いです。faster-whisper READMEでは、large-v2がRTX 3070 Tiのint8で13分のファイルを59秒で処理し、smallモデルがIntel Core i7-12700K CPUのint8で1m42sでした。モデルもハードウェアも異なるため、桁の目安としてのみ比較してください。第三者のIntel Core i5-13400F CPUでのlarge-v3テストでは、whisper.cppがリアルタイムの15倍、faster-whisperが2倍でした。Raspberry Pi 5では、tinyとbaseがライブ音声に追従できるとコミュニティで報告されていますが、当サイトでは測定していません。別の第三者テスト（whisper.cpp 1.9.6、10分の英語ファイル）では、large-v3は8 vCPUのIntel Xeonサーバーで475秒、RTX 4090で23秒、`small`はそれぞれ102秒と11秒でした（[computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)）。',
+          },
+          {
+            q: 'faster-whisperとは何ですか？',
+            a: 'faster-whisperは、OpenAIの音声認識モデルWhisperを推論エンジンCTranslate2で実行するSYSTRANのPythonライブラリで、CPUまたはNVIDIA GPUで動きます。READMEによると、同じ精度でopenai/whisperより最大4倍速く、メモリも少なく済みます。whisper.cppは同じモデルを移植した別のC/C++実装です。',
+          },
+          {
+            q: 'WhisperXで字幕を単語単位で合わせられますか？',
+            a: 'はい。[WhisperX](https://github.com/m-bain/whisperX)はfaster-whisperで文字起こしした後、wav2vec2モデルによる強制アライメントで単語ごとのタイムスタンプを作ります。字幕に利用でき、`--highlight_words True`で.srtファイルに単語のタイミングが表示されます。PromptQuorumは、音声合成（TTS）の音声を含め、タイムスタンプの精度をテストしていません。',
+          },
+          {
+            q: 'ggml-large-v2-q5_0.binとlarge-v3-turboはどちらが小さいですか？',
+            a: '量子化したlarge-v2は、量子化していないturboより小さいファイルです。[whisper.cppのモデルファイル一覧](https://huggingface.co/ggerganov/whisper.cpp/tree/main)では、`ggml-large-v2-q5_0.bin`が約1.08 GB、`ggml-large-v3-turbo.bin`が約1.62 GB、`ggml-large-v3-turbo-q5_0.bin`が約574 MBです。turboはデコーダーが小さく、largeモデルよりかなり高速です。第三者テストではCPU上でq5_0が非量子化版より遅かったため、お使いの環境で計測してください。',
           },
         ],
       },
@@ -3098,14 +3161,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[faster-whisper READMEのベンチマーク](https://github.com/SYSTRAN/faster-whisper#benchmark) — 参考ベンチマークで使用した13分間のGPU・CPU処理時間と、現行のCUDA 12 / cuDNN 9要件。',
           '[Hugging Faceのopenai/whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) — モデルカード：809Mパラメータ、デコーダー4層、MITライセンス。',
           '[Bill Mill：mlx_whisperとwhisper.cppのベンチマーク更新版](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Apple Silicon上のlarge-v3-turbo処理時間の独立比較。',
-          '[whisper.cppのリリース](https://github.com/ggml-org/whisper.cpp/releases) — v1.9.4とv1.9.5のリリースノート。',
-          '[CTranslate2のリリース](https://github.com/OpenNMT/CTranslate2/releases) — v4.8.3、v4.8.4、v4.8.5のリリースノート。',
+          '[whisper.cpp リリース](https://github.com/ggml-org/whisper.cpp/releases) — v1.9.4〜v1.9.6のリリースノート。',
+          '[CTranslate2 リリース](https://github.com/OpenNMT/CTranslate2/releases) — v4.9.0〜v4.9.3のリリースノート。',
+          '[computingforgeeks：LinuxとCUDAでのwhisper.cpp](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — whisper.cpp 1.9.6によるCPUとRTX 4090の第三者計測。',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '関連記事',
         items: [
+          '[whisper.cppレビュー](/ja/power-local-llm/whisper-cpp-review) — インストール、CLIコマンド、ライセンスを詳しく解説。',
+          '[faster-whisperレビュー](/ja/power-local-llm/faster-whisper-review) — CTranslate2ベースの対抗ツール。',
           '[ローカルTTSと音声クローニング2026：Piper vs Coqui vs XTTS v2](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTSの補完：文字起こしテキストをオフラインで再び音声に変換。',
           '[2026年に完全オフライン音声アシスタントを構築する](/ja/power-local-llm/build-local-voice-assistant-2026) — Whisper STTをローカルLLMとPiper TTSに接続して完全な音声パイプラインを構築。',
           '[ローカルマルチモーダルAIパイプライン2026](/ja/power-local-llm/local-multimodal-pipeline-voice-vision-text) — STTとTTSと並行してビジョンモデルを追加して完全なローカルマルチモーダルスタックを構築。',
@@ -3121,13 +3187,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: '本地语音识别2026：Whisper.cpp vs faster-whisper — 基准测试、安装配置、GPU加速',
     seoTitle: 'Whisper.cpp与faster-whisper对比2026',
     intro:
-      'whisper.cpp和faster-whisper是2026年本地离线语音转文字的两大主流实现。whisper.cpp是纯C/C++移植版本，支持Apple Metal、CUDA、Vulkan和CPU，适用于Apple Silicon、嵌入式系统和实时语音应用。faster-whisper是基于CTranslate2的Python库，据其README称，在精度相同的前提下最高比原始Whisper快4倍。本指南涵盖安装方法、性能基准测试、实时转录配置以及各平台的横向对比。',
+      'whisper.cpp和faster-whisper是2026年本地离线语音转文字的两种广泛使用的实现。whisper.cpp是纯C/C++移植版本，支持Apple Metal、CUDA、Vulkan和CPU，适用于Apple Silicon、嵌入式系统和实时语音应用。faster-whisper是基于CTranslate2的Python库，据其README称，在精度相同的前提下最高比原始Whisper快4倍。本指南涵盖安装方法、性能基准测试、实时转录配置以及各平台的横向对比。',
     metaDescription:
       'faster-whisper比OpenAI Whisper最高快4倍，whisper.cpp支持Apple Metal。基于公开基准对比CPU与GPU耗时、显存和WER。',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-zh.webp',
@@ -3182,7 +3248,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '批量转录 → faster-whisper。GPU上最佳吞吐量，轻松实现异步批处理。',
           'WER精度：预计非常接近 — 使用相同的Whisper模型权重（量化和解码设置可能带来细微差异）。',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -3217,8 +3283,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cpp是Apple Silicon上本地STT的自然之选。** C/C++移植版借助Core ML和Apple Metal实现硬件加速，其README称Core ML编码器比纯CPU执行快3倍以上（开发者自报），且无需Python。',
           '**在我们找到的公开测试中，faster-whisper在NVIDIA GPU上更快，也适合Python流水线。** 在README测试中，int8将显存从4708 MB（OpenAI Whisper fp16）降到2926 MB（large-v2，RTX 3070 Ti，开发者自报）；第三方RTX 4070 Ti测试中，large-v3达到23倍实时速度，whisper.cpp CUDA为15倍。',
           '**两款工具均使用OpenAI相同的Whisper模型权重。** 因此精度应当非常接近 — 区别主要在于运行时性能和集成方式；量化和解码设置仍可能带来细微的WER差异，我们未做测量。',
-          '**Whisper large-v3在英语上提供最佳精度，WER为2.5%。** 对于大多数生产用例，Whisper small（3.4% WER，2 GB RAM）或medium（2.9% WER，5 GB RAM）提供更好的速度精度平衡。',
-          '**两款工具均可实现实时转录** — whisper.cpp通过`--stream`参数，faster-whisper通过内置VAD（语音活动检测）管道。文本相对实时语音的延迟取决于硬件和模型大小，我们未做测量。',
+          '**Whisper large-v3在英语上提供最佳精度，WER为2.5%。**large-v3的数值为近似值：Whisper论文未涵盖large-v3。 对于大多数生产用例，Whisper small（3.4% WER，2 GB RAM）或medium（2.9% WER，5 GB RAM）提供更好的速度精度平衡。',
+          '**两款工具均可实现实时转录** — whisper.cpp通过`whisper-stream`工具，faster-whisper通过内置VAD（语音活动检测）管道。文本相对实时语音的延迟取决于硬件和模型大小，我们未做测量。',
           '**whisper.cpp支持CPU、Metal、CUDA和Vulkan** — 是跨平台嵌入式部署（Raspberry Pi、Windows GPU、ARM服务器）的务实之选。faster-whisper的文档仅列出CPU和CUDA（未记载Mac上的Metal支持）。',
           '**对于Raspberry Pi 5和嵌入式Linux，whisper.cpp tiny和base在CPU上**是具备实时能力的模型 — tiny运行速度从容超过实时，base在`-t 4`下约为实时。small模型（3.4% WER）在Pi 5上低于实时，最适合批处理任务。所有推理均在CPU（ARM NEON）上进行 — Pi没有可用于Whisper的GPU路径。这些Pi 5数据来自社区反馈，并非本站自行测得。',
         ],
@@ -3313,7 +3379,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**参数量：** ~756M — 约为large-v3 1.55B参数的一半，VRAM需求约4 GB而非约10 GB。',
           '**速度：** 根据模型卡，比large-v3快6.3倍（相对延迟，不是实时倍速），在长音频上的WER与large-v3相差约1%以内。',
-          '**WER：** 英语约2.6% — 仅比large-v3的2.5%高约0.1%。在实际语音中差异可能很难察觉，但我们未做验证。',
+          '**WER：** 模型卡称长音频上与large-v3的WER相差约1%以内。我们未测试这一差距。',
           '**兼容性：** 与faster-whisper原生兼容（`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`）。对于whisper.cpp，使用distil-whisper GGML转换脚本转换为GGML格式。',
           '**最适合：** 批量转录任务、VRAM有限的服务器部署，以及希望以medium模型速度获得large-v3质量的任何用例。',
           '**不适合：** 多语言转录 — distil-large-v3仅支持英语。其他语言请使用large-v3或medium。',
@@ -3329,41 +3395,43 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Apple Silicon优势：** whisper.cpp可将模型导出为Core ML格式，在Apple Neural Engine上推理。其README称Core ML编码器比纯CPU执行快3倍以上（开发者自报）。',
           '**安装：** 克隆代码库，运行`make`（或`cmake`）。常见平台有预构建的二进制文件。无Python依赖。',
           '**下载模型：** `bash ./models/download-ggml-model.sh base.en` — 下载GGML格式模型文件（base约142 MB）。',
-          '**CLI示例：** `./main -m models/ggml-base.bin -f audio.wav` — 将WAV文件转录到标准输出。`-l zh`用于中文。',
-          '**实时流模式：** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — 以3秒块从麦克风转录。',
+          '**CLI示例：** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — 将WAV文件转录到标准输出。`-l zh`用于中文。',
+          '**实时流模式：** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — 以3秒块从麦克风转录。',
           '**Python封装：** pywhispercpp为whisper.cpp提供Python绑定，可在Python管道中使用，同时保留Metal加速。',
           '**VAD：** whisper.cpp可通过`whisper-cli`的`--vad`参数选用Silero语音活动检测（需另行下载VAD模型）。流模式仍需针对具体用例调整`--step`和`--length`参数。',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp 最新版本与更新',
         content:
-          '**whisper.cpp的最新版本是v1.9.5，于2026年10月6日发布。** 该版本将内置的ggml同步至v0.26.0（涉及CUDA、Vulkan、Metal、SYCL、OpenCL和CPU内核的后端更新），并带来Whisper修复，例如语言检测期间的中止回调，以及并行分块偏移中的整数溢出修复。whisper.cpp现已提供官方Debian软件包（sid，`whisper.cpp`／`libwhisper-dev`／`libwhisper1`），在非官方Snap之外多了一个选择。faster-whisper最新的带标签版本仍是v1.2.1（2025年10月31日），但仓库仍在积极维护：最新一次提交在2026年11月2日（2026年11月3日核查）。两个运行时仍加载相同的OpenAI Whisper权重；就我们所知，2026年没有改变转录精度的新模型类别。',
+          '**whisper.cpp最新版本是2026年11月23日发布的v1.9.6。** 它接续v1.9.5（2026年10月6日），同步了ggml库并更新了各后端，还修复了命令行工具的逐词时间戳视频输出（`wts`）。whisper.cpp在Debian（testing和unstable）中以`whisper.cpp`、`libwhisper-dev`、`libwhisper1`打包，另有非官方Snap。faster-whisper最新的标签版本仍是v1.2.1（2025年10月31日），但其main分支的提交持续到2026年11月12日。两者加载相同的OpenAI Whisper权重；据我们所知，2026年没有改变转录精度的新模型类别。',
         items: [
+          '**whisper.cpp v1.9.6（2026年11月23日）：** 同步ggml并更新后端（包括ROCm/HIP、CUDA、Vulkan和CPU内核），修复命令行工具的`wts`输出。',
           '**whisper.cpp v1.9.5（2026年10月6日）：** 将ggml同步至v0.26.0（CUDA、Vulkan、Metal、SYCL、OpenCL、WebGPU和CPU内核更新），新增语言检测期间的中止回调，修复并行分块偏移的整数溢出，并让CLI在文件处理失败时返回正确的错误码。',
           '**whisper.cpp v1.9.4（2026年9月11日）：** 服务器现在会返回检测到的语言，编码器回调在语言自动检测之前运行，并在发布任务中加入了Windows on ARM。',
           '**whisper.cpp v1.8.6（2026年6月2日）：** 重新实现了`ffmpeg-transcode`，以便更清晰地对压缩音频（MP3、M4A）进行可选的FFmpeg解码，并修复了CI示例路径问题。',
           '**whisper.cpp v1.8.5（2026年5月）：** 改进了流式VAD（语音活动检测），修复了服务器参数泄漏和token时间戳问题，并修复了Ruby和VAD绑定中的内存泄漏。',
           '**whisper.cpp v1.8.4（2026年3月19日）：** 最新的`ggml`同步带来广泛的性能提升，新增用于选择GPU的`-g` / `--gpu-device`标志（以及`GGML_CUDA`设备选择），并修复了UTF-8分段换行问题。',
           '**原生VAD现已内置于whisper.cpp。** 近期版本新增了原生语音活动检测路径，缩小了faster-whisper长期以来的优势 — 不过faster-whisper的Silero VAD集成仍然更开箱即用。',
-          '**faster-whisper v1.2.1（2025年10月31日）：** 最新的带标签版本；`pip install faster-whisper`会安装它。2026年没有带标签的版本，但主分支很活跃：最新提交（2026年11月2日，11月3日核查）为CI修复，2026年10月16日的提交新增了输入校验，例如对模型不支持的语言报错。v1.2.0（2025年8月）新增了对distil-large-v3.5的支持。',
-          '**CTranslate2 v4.8.4（2026年10月25日）：** faster-whisper底层的推理引擎发布了新版本。新增了张量大小计算中的整数溢出保护，修复了权重行极小时CPU Conv1D和INT8量化比例的溢出，并加入了实验性的离线语音合成（Drama 3）实现。此前的v4.8.3（2026年10月13日）加入了Windows ROCm修复、模型加载时的加固，以及修复了窗口没有帧时Whisper `align()`中的除零错误。随后v4.8.5于2026年11月2日发布（11月3日核查），包含CUDA注意力精度修复和Windows ROCm/HIP构建指南。',
+          '**faster-whisper v1.2.1（2025年10月31日）：** 最新标签版本，`pip install faster-whisper`安装的即是它。2026年没有新的标签版本，但main分支仍在活跃：2026年11月的提交修复了float32类型检查，并让不使用VAD的批量转录可接受一个完整窗口。v1.2.0（2025年8月）加入了distil-large-v3.5支持。',
+          '**CTranslate2 v4.9.3（2026年12月12日）：** faster-whisper底层的推理引擎新增了可选的CPU缓存分配器，并校验传给Whisper `align()`的帧数。v4.9.0（2026年11月10日）新增实验性Apple Metal（MPS）后端，v4.9.1（2026年11月22日）让`flash_attention`在Whisper编码器上生效。',
           '**2026年没有新的精度级Whisper模型。** OpenAI最新的多语言权重仍是large-v3-turbo（2024年10月；8.09亿参数，解码器从32层削减到4层，MIT许可），以小幅质量损失换取大幅提速，两个工具都能运行。distil-large-v3仍是仅限英语的提速选项。据我们所知，两个运行时的更新都是运行时与工具层面的变化，而非精度变化。',
         ],
       },
@@ -3503,7 +3571,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             '指标': '实时流传输',
-            'whisper.cpp (large-v3)': '支持（--stream参数）✓',
+            'whisper.cpp (large-v3)': '支持（whisper-stream）✓',
             'faster-whisper (large-v3)': '支持（VAD管道）',
           },
           {
@@ -3605,12 +3673,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**实时转录在音频从麦克风到达时分块处理，产生比语音稍有延迟的文本。** 两款工具均支持此功能，但各有权衡。',
         items: [
-          '**whisper.cpp流模式：** 运行`./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`。处理3秒音频块；延迟因硬件和模型而异，我们未测量。无需Python。',
+          '**whisper.cpp流模式：** 运行`./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`。处理3秒音频块；延迟因硬件和模型而异，我们未测量。无需Python。',
           '**faster-whisper VAD管道：** 在`model.transcribe()`中使用`vad_filter=True`。Silero VAD自动在静音边界处分割音频 — 比固定长度窗口更自然的块。',
           '**延迟：** 因硬件和模型大小而异，我们未测量。tiny等较小模型通常响应更快，但WER更高。',
           '**实时模型选择：** small或base是实际最优选择 — 足够快以跟上语音，对清晰音频足够准确。除非有专用GPU，否则避免实时使用large-v3。',
-          '**麦克风输入：** whisper.cpp通过SDL2或portaudio读取原始音频。faster-whisper读取任意Python音频库（sounddevice、pyaudio、soundfile）的音频数组。',
-          '**稳定性：** whisper.cpp流模式在静音时可能产生重复标记（"幻听"短填充词）。使用`--suppress-blank`和`--no-speech-threshold`来抑制。',
+          '**麦克风输入：** `whisper-stream`通过SDL2采集音频（编译时加`-DWHISPER_SDL2=ON`）。faster-whisper可读取任意Python音频库（sounddevice、pyaudio、soundfile）提供的音频数组。',
+          '**静音处理：** stream模式在静音时可能输出重复的填充文字。可尝试`whisper-stream`的VAD模式（`--step 0 --length 30000 -vth 0.6`），仅在检测到语音时转录。',
         ],
       },
       appleSiliconSection: {
@@ -3662,7 +3730,7 @@ curl -L -o ggml-base.bin \\
           '**对显存的影响：** float32每个参数占4字节，int8只占1字节；按参数量计算，large-v3（15.5亿）仅权重就需要约6 GB，超过GTX 970的4 GB。small（2.44亿，float32约1 GB）可以轻松放下；medium（7.69亿，约3 GB）则比较勉强。',
           '**速度：** 我们没有在GTX 970上做过基准测试，因此这里没有实测数据。预计float32吞吐量远低于本指南中的RTX 4070 Ti数值，请用自己的音频测试tiny、base和small。',
           '**查看GPU支持的类型：** `ctranslate2.get_supported_compute_types("cuda")`会列出CTranslate2在你的显卡上接受的计算类型。',
-          '**备选方案：** CPU int8（`device="cpu", compute_type="int8"`）可在任何较新的x86 CPU上运行；whisper.cpp的量化GGML模型（例如`ggml-large-v3-q5_0.bin`，约3–4 GB）是把更大模型装进4 GB的常见方式——请在你的显卡上验证CUDA或Vulkan构建。',
+          '**备选方案：** CPU int8（`device="cpu", compute_type="int8"`）可在任何较新的x86 CPU上运行；要把更大的模型装进4 GB，常见做法是使用whisper.cpp的量化GGML模型（例如`ggml-large-v3-q5_0.bin`，磁盘约1.1 GB）。请在你的显卡上验证CUDA或Vulkan构建。',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -3678,7 +3746,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: '在Raspberry Pi 5上运行Whisper：tiny、base与small',
         content:
-          '**在Raspberry Pi 5上，whisper.cpp可以实时运行tiny和base模型用于实时转录，而small模型运行速度低于实时，最适合用于批处理任务。** Pi 5的四核Cortex-A76没有可用于Whisper的GPU路径，因此所有推理都在CPU（ARM NEON）上进行。使用量化的GGML模型（`ggml-*-q5_0.bin`）可降低内存占用并加快推理速度。',
+          '**在Raspberry Pi 5上，whisper.cpp的tiny和base模型可实时转录，small模型低于实时速度，更适合批处理。** Pi 5的四核Cortex-A76没有可用于Whisper的GPU路径，推理全部在CPU（ARM NEON）上进行。量化GGML模型（tiny、base、small用`ggml-*-q5_1.bin`）可减小文件和内存占用。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3693,7 +3761,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Pi 5上的Whisper small：** 据报告在CPU上慢于实时（我们未自行测试，时间仅供参考）。3.4% WER（Whisper论文，LibriSpeech test-clean）下精度高，但对于实时字幕太慢 — 用于过夜/批量转录。',
           '**Pi 5上的Whisper base：** 据报告借助多线程（`-t 4`）约为实时；结果因构建、散热和音频而异。是Pi上实时转录的实用最佳平衡点，WER为5.0%，可接受。',
           '**Pi 5上的Whisper tiny：** 最快的选项，据报告一般可满足实时使用，代价是WER较高（7.6%）。最适合唤醒词和短命令识别。',
-          '**使用量化模型：** `bash ./models/download-ggml-model.sh small-q5_0`可减少RAM占用并加快推理，精度损失极小 — 在Pi 5的共享内存上很重要。',
+          '**量化模型：** `bash ./models/download-ggml-model.sh small-q5_1`可将small模型缩小到磁盘约190 MB。量化并不总能加快CPU推理，请在你的Pi上实测。',
           '**Pi 5上的faster-whisper：** 可安装（`pip install faster-whisper`，CPU int8），在批处理任务中具有竞争力，但whisper.cpp更轻量的C二进制文件是更常见的嵌入式选择。',
           '**散热：** 持续转录会让Pi 5的CPU高负荷运行 — 使用主动散热以避免热降频侵蚀这些数据。',
         ],
@@ -3773,10 +3841,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**CUDA版本不匹配：** 当前的faster-whisper版本需要CUDA 12版cuBLAS和cuDNN 9。如果被旧库限制，请固定ctranslate2：`pip install --force-reinstall ctranslate2==4.4.0`（CUDA 12搭配cuDNN 8）或`3.24.0`（CUDA 11搭配cuDNN 8）。使用`nvcc --version`检查CUDA版本。',
           '**Metal模型导出失败：** 确保已安装Xcode Command Line Tools — 运行`xcode-select --install`。Core ML导出脚本需要`coremltools` Python包：`pip install coremltools`。',
-          '**静音时出现幻听：** 两款工具在静音音频段上都可能产生重复填充标记。在whisper.cpp流模式中使用`--no-speech-threshold 0.6`，或在faster-whisper的`model.transcribe()`中使用`vad_filter=True`自动跳过静音段。',
-          '**large-v3内存不足：** 在faster-whisper中切换到int8量化（`compute_type="int8"`）——在README测试（large-v2）中，显存从约4.5 GB（float16）降到约2.9 GB。在whisper.cpp中，使用量化的GGML变体（如`ggml-large-v3-q5_0.bin`），可将内存降到约3–4 GB。',
+          '**静音时的幻觉：** 两款工具都可能在静音音频上输出重复的填充词。在`whisper-cli`中使用`--vad`（需Silero VAD模型）或`-nth`（无语音阈值），在faster-whisper中对`model.transcribe()`设置`vad_filter=True`。',
+          '**large-v3显存不足：** 在faster-whisper中改用int8量化（`compute_type="int8"`）；README测试（large-v2）中显存从约4.5 GB降至约2.9 GB。在whisper.cpp中使用`ggml-large-v3-q5_0.bin`等量化GGML文件（磁盘约1.1 GB；一项第三方RTX 4090测试测得显存峰值约2.5 GB）。',
           '**非英语音频出现乱码：** 不要对非英语语音使用`.en`模型变体（tiny.en、base.en）— 它们仅支持英语。使用多语言模型（base、small、medium、large-v3）并明确设置语言：whisper.cpp中使用`-l zh`，faster-whisper中使用`language="zh"`。',
-          '**CPU推理慢：** 确认CPU支持AVX2指令集（优化CPU推理所必需）。Linux上使用`grep avx2 /proc/cpuinfo`检查，Mac上使用`sysctl machdep.cpu.features`检查。不支持AVX2的CPU将回退到通用SIMD，速度慢2至3倍。',
+          '**CPU推理慢：** 确认CPU支持AVX2指令集（优化CPU推理所必需）。Linux上使用`grep avx2 /proc/cpuinfo`检查，Mac上使用`sysctl machdep.cpu.features`检查。不支持AVX2的CPU将回退到通用SIMD，速度会更慢。',
         ],
       },
       faq: {
@@ -3785,11 +3853,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'whisper.cpp有Debian或apt软件包吗？',
-            a: '有——whisper.cpp现已正式打包进入Debian（目前在sid中），提供`whisper.cpp`可执行文件，以及用于作为共享库链接的`libwhisper-dev`和`libwhisper1`。它尚未进入Debian稳定版或Ubuntu默认软件源，因此大多数系统仍需使用sid或从源码构建。另外，Debian 9+和Ubuntu也有一个非官方Snap包（`sudo snap install whisper-cpp`）可用。',
+            a: '有。whisper.cpp在Debian testing和unstable中提供软件包（本页更新时为1.9.6版），包含`whisper.cpp`可执行文件以及用作共享库链接的`libwhisper-dev`和`libwhisper1`。Debian stable用户需从testing获取或从源码编译。另有非官方Snap（`sudo snap install whisper-cpp`）。',
           },
           {
             q: '如何检查已安装的whisper.cpp版本？',
-            a: '不带参数或加上`--help`运行编译好的可执行文件，版本号会显示在横幅行中。也可以在克隆的仓库中运行`git describe --tags`查看确切的提交，或将构建日期与github.com/ggml-org/whisper.cpp/releases上的发布说明对比，确认是否落后于当前的v1.9.5。',
+            a: '运行`./build/bin/whisper-cli --version`。在克隆的仓库中运行`git describe --tags`可查看确切提交，并对照[whisper.cpp发布说明](https://github.com/ggml-org/whisper.cpp/releases)；当前版本为v1.9.6。',
           },
           {
             q: 'whisper.cpp和faster-whisper的转录精度相同吗？',
@@ -3841,7 +3909,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: '在Mac上，mlx-whisper比whisper.cpp更快吗？',
-            a: '一项独立测试对large-v3-turbo的结论是更快：Bill Mill在2026年1月的复测中，同一段长录音上mlx_whisper约13.1秒，whisper.cpp为26.7秒，大约快2倍。社区在短音频上的速度测试则显示两者接近，其中whisper.cpp使用了Core ML和q5_0量化。本指南中的M5 Pro数据没有与MLX对比，因此请在选择之前用自己的音频做基准测试。',
+            a: '一项独立测试对large-v3-turbo的结论是更快：Bill Mill在2026年1月的复测中，同一段长录音上mlx_whisper约13.1秒，whisper.cpp为26.7秒，大约快2倍。社区在短音频上的速度测试则显示两者接近，其中whisper.cpp使用了Core ML和q5_0量化。我们未测试MLX，选择前请用自己的音频实测。',
           },
           {
             q: 'faster-whisper比OpenAI Whisper更快吗？',
@@ -3849,7 +3917,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Whisper在GPU上比在CPU上更快吗？',
-            a: '大模型是的；小模型通常CPU就够用。在faster-whisper README中，large-v2在RTX 3070 Ti上用int8处理13分钟文件耗时59秒，而small模型在Intel Core i7-12700K CPU上用int8耗时1m42s——模型和硬件都不同，只能比较数量级。第三方在Intel Core i5-13400F CPU上对large-v3的测试中，whisper.cpp为15倍实时速度，faster-whisper为2倍。据社区反馈，在Raspberry Pi 5上tiny和base能跟上实时语音，我们未自行测试。',
+            a: '大模型是的；小模型通常CPU就够用。在faster-whisper README中，large-v2在RTX 3070 Ti上用int8处理13分钟文件耗时59秒，而small模型在Intel Core i7-12700K CPU上用int8耗时1m42s——模型和硬件都不同，只能比较数量级。第三方在Intel Core i5-13400F CPU上对large-v3的测试中，whisper.cpp为15倍实时速度，faster-whisper为2倍。据社区反馈，在Raspberry Pi 5上tiny和base能跟上实时语音，我们未自行测试。另一项第三方测试（whisper.cpp 1.9.6，10分钟英语音频）中，large-v3在8 vCPU的Intel Xeon服务器上用时475秒，在RTX 4090上用时23秒；`small`分别为102秒和11秒（[computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)）。',
+          },
+          {
+            q: 'faster-whisper是什么？',
+            a: 'faster-whisper是SYSTRAN开发的Python库，使用推理引擎CTranslate2在CPU或NVIDIA GPU上运行OpenAI的Whisper语音识别模型。其README称，在精度相同的情况下，它比openai/whisper最多快4倍且占用内存更少。whisper.cpp是同一批模型的另一种C/C++移植。',
+          },
+          {
+            q: 'WhisperX能按单词对齐字幕吗？',
+            a: '可以。[WhisperX](https://github.com/m-bain/whisperX)先用faster-whisper转录，再用wav2vec2模型做强制对齐，得到逐词时间戳，可用于字幕；`--highlight_words True`会在.srt文件中显示单词时间。PromptQuorum未测试这些时间戳的准确度，包括在语音合成（TTS）音频上的表现。',
+          },
+          {
+            q: 'ggml-large-v2-q5_0.bin和large-v3-turbo哪个更小？',
+            a: '量化的large-v2文件比未量化的turbo小：[whisper.cpp模型文件列表](https://huggingface.co/ggerganov/whisper.cpp/tree/main)显示`ggml-large-v2-q5_0.bin`约1.08 GB，`ggml-large-v3-turbo.bin`约1.62 GB，`ggml-large-v3-turbo-q5_0.bin`约574 MB。turbo的解码器更小，速度明显快于large模型。一项第三方测试中q5_0文件在CPU上比未量化版本慢，请在你的硬件上实测。',
           },
         ],
       },
@@ -3871,14 +3951,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[faster-whisper README基准测试](https://github.com/SYSTRAN/faster-whisper#benchmark) — 参考基准测试所用的13分钟GPU与CPU耗时，以及当前CUDA 12 / cuDNN 9要求。',
           '[Hugging Face上的openai/whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) — 模型卡：8.09亿参数、4层解码器、MIT许可。',
           '[Bill Mill：更新后的mlx_whisper与whisper.cpp基准测试](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Apple Silicon上large-v3-turbo耗时的独立对比。',
-          '[whisper.cpp发布页](https://github.com/ggml-org/whisper.cpp/releases) — v1.9.4和v1.9.5的发布说明。',
-          '[CTranslate2发布页](https://github.com/OpenNMT/CTranslate2/releases) — v4.8.3、v4.8.4和v4.8.5的发布说明。',
+          '[whisper.cpp发布页](https://github.com/ggml-org/whisper.cpp/releases) — v1.9.4至v1.9.6的发布说明。',
+          '[CTranslate2发布页](https://github.com/OpenNMT/CTranslate2/releases) — v4.9.0至v4.9.3的发布说明。',
+          '[computingforgeeks：Linux与CUDA上的whisper.cpp](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — whisper.cpp 1.9.6的第三方CPU与RTX 4090实测。',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '相关阅读',
         items: [
+          '[whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review) — 安装、CLI命令与许可证详解。',
+          '[faster-whisper评测](/zh/power-local-llm/faster-whisper-review) — 基于CTranslate2的对应工具。',
           '[本地TTS与语音克隆2026：Piper vs Coqui vs XTTS v2](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTS补充：将转录文本转换回语音，完全离线。',
           '[2026年构建完全离线语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) — 将Whisper STT连接到本地LLM和Piper TTS，构建完整语音管道。',
           '[本地多模态AI管道2026](/zh/power-local-llm/local-multimodal-pipeline-voice-vision-text) — 在STT和TTS基础上添加视觉模型，构建完整的本地多模态技术栈。',
@@ -3894,13 +3977,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: 'Whisper.cpp vs faster-whisper 2026: Benchmarks STT local, configuración y aceleración GPU',
     seoTitle: 'whisper.cpp vs faster-whisper vs Whisper 2026: CPU/GPU',
     intro:
-      'whisper.cpp y faster-whisper son las dos implementaciones dominantes del modelo Whisper de OpenAI para transcripción local y offline en 2026. whisper.cpp es un port puro en C/C++ que funciona en Apple Metal, CUDA, Vulkan y CPU — ideal para Apple Silicon, sistemas embebidos y aplicaciones de voz en tiempo real. faster-whisper es una librería Python que usa CTranslate2 y, según su README, es hasta 4× más rápida que el Whisper original con la misma precisión. Esta guía cubre instalación, benchmarks de rendimiento, configuración de transcripción en tiempo real y una comparación directa entre plataformas para que elijas la herramienta adecuada.',
+      'whisper.cpp y faster-whisper son dos implementaciones muy usadas del modelo Whisper de OpenAI para transcripción local y offline en 2026. whisper.cpp es un port puro en C/C++ que funciona en Apple Metal, CUDA, Vulkan y CPU — ideal para Apple Silicon, sistemas embebidos y aplicaciones de voz en tiempo real. faster-whisper es una librería Python que usa CTranslate2 y, según su README, es hasta 4× más rápida que el Whisper original con la misma precisión. Esta guía cubre instalación, benchmarks de rendimiento, configuración de transcripción en tiempo real y una comparación directa entre plataformas para que elijas la herramienta adecuada.',
     metaDescription:
       'faster-whisper es hasta 4x más rápido que OpenAI Whisper; whisper.cpp añade Apple Metal. Tiempos CPU vs GPU, VRAM y WER de benchmarks publicados.',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-es.webp',
@@ -3955,7 +4038,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           'Transcripción por lotes → faster-whisper. Mejor rendimiento en GPU; batching asíncrono sencillo.',
           'Precisión WER: se espera muy parecida — usan los mismos pesos del modelo Whisper (la cuantización y los ajustes de decodificación pueden causar pequeñas diferencias).',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -3990,8 +4073,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cpp es la opción natural de STT local para Apple Silicon.** El port en C/C++ usa Core ML y Apple Metal para la aceleración por hardware; su README indica que el encoder Core ML es más de 3× más rápido que la ejecución solo en CPU (dato de los desarrolladores), y no necesita Python.',
           '**faster-whisper fue más rápido en GPUs NVIDIA en las pruebas publicadas que encontramos, y encaja bien en pipelines de Python.** En la prueba del README, int8 redujo la VRAM de 4708 MB (OpenAI Whisper fp16) a 2926 MB (large-v2, RTX 3070 Ti, dato de los desarrolladores); una prueba de terceros en una RTX 4070 Ti midió 23× tiempo real frente a 15× de whisper.cpp CUDA (large-v3).',
           '**Ambas herramientas usan los mismos pesos del modelo Whisper de OpenAI.** Por eso la precisión debería ser muy parecida: las diferencias están sobre todo en el rendimiento del runtime y el camino de integración; aun así, la cuantización y los ajustes de decodificación pueden causar pequeñas diferencias de WER, que no hemos medido.',
-          '**Whisper large-v3 ofrece la mejor precisión con 2,5% WER en inglés.** Para la mayoría de casos de producción, Whisper small (3,4% WER, 2 GB RAM) o medium (2,9% WER, 5 GB RAM) ofrece mejor equilibrio entre velocidad y precisión.',
-          '**La transcripción en tiempo real es alcanzable con ambas herramientas** — whisper.cpp mediante su flag `--stream`, faster-whisper mediante su pipeline VAD (detección de actividad de voz) integrado. El retraso del texto respecto al habla en vivo varía según el hardware y el tamaño del modelo; no lo hemos medido.',
+          '**Whisper large-v3 ofrece la mejor precisión con 2,5% WER en inglés.** El valor de large-v3 es aproximado: el paper de Whisper no cubre large-v3. Para la mayoría de casos de producción, Whisper small (3,4% WER, 2 GB RAM) o medium (2,9% WER, 5 GB RAM) ofrece mejor equilibrio entre velocidad y precisión.',
+          '**La transcripción en tiempo real es alcanzable con ambas herramientas** — whisper.cpp mediante su herramienta `whisper-stream`, faster-whisper mediante su pipeline VAD (detección de actividad de voz) integrado. El retraso del texto respecto al habla en vivo varía según el hardware y el tamaño del modelo; no lo hemos medido.',
           '**whisper.cpp funciona en CPU, Metal, CUDA y Vulkan** — siendo la opción más práctica para uso embebido multiplataforma (Raspberry Pi, configuraciones GPU en Windows, servidores ARM). faster-whisper solo documenta CPU y CUDA (sin Metal documentado en Mac).',
           '**Para Raspberry Pi 5 y Linux embebido, whisper.cpp tiny y base en CPU** son los modelos capaces de tiempo real — tiny funciona cómodamente más rápido que el tiempo real, base en torno al tiempo real con `-t 4`. El modelo small (3,4% WER) funciona por debajo del tiempo real en el Pi 5 y conviene reservarlo para trabajos por lotes. Toda la inferencia es en CPU (ARM NEON) — el Pi no tiene una ruta GPU utilizable para Whisper. Estas indicaciones para el Pi 5 proceden de informes de la comunidad, no de mediciones propias.',
         ],
@@ -4086,7 +4169,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Parámetros:** ~756M — aproximadamente la mitad de los 1,55B de large-v3, cabe en ~4 GB de VRAM en lugar de ~10 GB.',
           '**Velocidad:** 6,3× más rápido que large-v3 según la ficha del modelo (latencia relativa, no un factor de tiempo real), con un WER dentro de ~1% del de large-v3 en audio largo.',
-          '**WER:** ~2,6% en inglés — solo ~0,1% superior al 2,5% de large-v3. En la práctica, la diferencia probablemente sea difícil de notar en habla típica, pero no lo hemos comprobado.',
+          '**WER:** según la model card, en audio largo la precisión queda a alrededor de un 1% de WER de large-v3. No hemos probado la diferencia.',
           '**Compatibilidad:** funciona con faster-whisper de forma nativa (`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`). Para whisper.cpp, convierte al formato GGML usando el script de conversión GGML de distil-whisper.',
           '**Mejor para:** trabajos de transcripción por lotes, despliegues en servidor con VRAM limitada y cualquier caso de uso donde quieras calidad de large-v3 a velocidad del modelo medium.',
           '**No recomendado para:** transcripción multilingüe — distil-large-v3 es solo inglés. Para otros idiomas, usa large-v3 o medium.',
@@ -4102,33 +4185,35 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Ventaja en Apple Silicon:** whisper.cpp exporta modelos al formato Core ML, lo que permite la inferencia en el Apple Neural Engine. Su README indica que el encoder Core ML es más de 3× más rápido que la ejecución solo en CPU (dato de los desarrolladores).',
           '**Instalación:** clona el repositorio, ejecuta `make` (o `cmake`). Binarios precompilados disponibles para plataformas comunes. Sin dependencia de Python.',
           '**Descarga de modelo:** `bash ./models/download-ggml-model.sh base.en` — descarga el archivo de modelo en formato GGML (~142 MB para base).',
-          '**Ejemplo de CLI:** `./main -m models/ggml-base.bin -f audio.wav` — transcribe un archivo WAV a la salida estándar. Añade `-l es` para español.',
-          '**Modo stream en tiempo real:** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — transcribe desde el micrófono en chunks de 3 segundos.',
+          '**Ejemplo de CLI:** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — transcribe un archivo WAV a la salida estándar. Añade `-l es` para español.',
+          '**Modo stream en tiempo real:** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — transcribe desde el micrófono en chunks de 3 segundos.',
           '**Wrapper Python:** pywhispercpp proporciona un binding Python para whisper.cpp, permitiendo su uso en pipelines Python sin sacrificar la aceleración Metal.',
           '**VAD:** whisper.cpp admite de forma opcional la detección de actividad de voz Silero mediante `--vad` en `whisper-cli` (requiere descargar un modelo VAD aparte). El modo stream sigue requiriendo ajustar los parámetros `--step` y `--length` según el caso de uso.',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp: última versión y novedades',
         content:
-          '**La última versión de whisper.cpp es la v1.9.5, publicada el 6 de octubre de 2026.** Sincroniza la biblioteca ggml incluida con la v0.26.0 (trabajo en los backends CUDA, Vulkan, Metal, SYCL, OpenCL y los kernels de CPU) y añade correcciones de Whisper, como un callback de aborto durante la detección de idioma y una corrección de desbordamiento de enteros en los desplazamientos de chunks paralelos. whisper.cpp también cuenta con paquete oficial de Debian (sid) (`whisper.cpp`, `libwhisper-dev`, `libwhisper1`), además del Snap no oficial. La última versión etiquetada de faster-whisper sigue siendo la v1.2.1 (31 de octubre de 2025), pero el repositorio se mantiene activamente: el último commit es del 2 de noviembre de 2026 (comprobado el 3 de noviembre de 2026). Ambos runtimes siguen cargando los mismos pesos de OpenAI Whisper; no tenemos constancia de ninguna nueva clase de modelo que cambiara la precisión de la transcripción en 2026.',
+          '**La versión más reciente de whisper.cpp es la v1.9.6, publicada el 23 de noviembre de 2026.** Sigue a la v1.9.5 (6 de octubre de 2026) con una sincronización de la librería ggml y actualizaciones de los backends, y corrige la salida de video con marcas de tiempo por palabra (`wts`) de la herramienta de línea de comandos. whisper.cpp también está empaquetado para Debian (testing y unstable) como `whisper.cpp`, `libwhisper-dev` y `libwhisper1`, además de un Snap no oficial. La última versión etiquetada de faster-whisper sigue siendo la v1.2.1 (31 de octubre de 2025), pero su rama principal recibió commits hasta el 12 de noviembre de 2026. Ambos cargan los mismos pesos de Whisper de OpenAI; no tenemos constancia de una nueva clase de modelos que haya cambiado la precisión de transcripción en 2026.',
         items: [
+          '**whisper.cpp v1.9.6 (23 de noviembre de 2026):** sincroniza ggml con actualizaciones de backends, entre ellos ROCm/HIP, CUDA, Vulkan y CPU, y corrige la salida `wts` de la herramienta de línea de comandos.',
           '**whisper.cpp v1.9.5 (6 de octubre de 2026):** sincroniza ggml con la v0.26.0 (actualizaciones de kernels CUDA, Vulkan, Metal, SYCL, OpenCL, WebGPU y CPU), añade un callback de aborto durante la detección de idioma, corrige un desbordamiento de enteros en los desplazamientos de chunks paralelos y hace que la CLI devuelva el código de error correcto cuando falla un archivo.',
           '**whisper.cpp v1.9.4 (11 de septiembre de 2026):** el servidor ahora devuelve el idioma detectado, el callback del encoder se ejecuta antes de la detección automática de idioma y se añadió Windows on ARM al job de publicación.',
           '**whisper.cpp v1.9.3 (20 de agosto de 2026):** sincronización de ggml con v0.20.2, mejoras de rendimiento en todos los backends, cuantización Metal TQ2_0, kernels CUDA/SYCL fusionados y correcciones ARM/WASI.',
@@ -4137,8 +4222,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5 (mayo de 2026):** mejoras en el VAD por streaming (detección de actividad de voz), correcciones de fugas de parámetros del servidor y de marcas de tiempo de tokens, y correcciones de fugas de memoria en los bindings de Ruby y VAD.',
           '**whisper.cpp v1.8.4 (19 de marzo de 2026):** última sincronización de `ggml` con amplias mejoras de rendimiento, un nuevo flag `-g` / `--gpu-device` (y selección de dispositivo `GGML_CUDA`) para elegir una GPU, y correcciones del ajuste de segmentos UTF-8.',
           '**El VAD nativo ya está integrado en whisper.cpp.** Las versiones recientes añadieron una ruta nativa de detección de actividad de voz, reduciendo una ventaja de larga data de faster-whisper — aunque la integración de Silero VAD de faster-whisper sigue siendo más lista para usar.',
-          '**faster-whisper v1.2.1 (31 de octubre de 2025):** última versión etiquetada; `pip install faster-whisper` la instala. No hay versión etiquetada en 2026, pero la rama principal está activa: el último commit (2 de noviembre de 2026, comprobado el 3 de noviembre) corrige la CI, y los commits del 16 de octubre de 2026 añaden validaciones de entrada, como un error para idiomas que un modelo no admite. La v1.2.0 (agosto de 2025) añadió compatibilidad con distil-large-v3.5.',
-          '**CTranslate2 v4.8.4 (25 de octubre de 2026):** el motor de inferencia bajo faster-whisper publicó otra versión. Añade protecciones contra el desbordamiento de enteros en el cálculo del tamaño de los tensores, correcciones para Conv1D en CPU y para el desbordamiento de la escala de cuantización INT8 en filas de pesos muy pequeñas, y una implementación experimental de texto a voz sin conexión (Drama 3). La versión anterior, v4.8.3 (13 de octubre de 2026), incorporó correcciones de ROCm en Windows, refuerzos en la carga del modelo y la corrección de una división por cero en Whisper `align()` cuando una ventana no tiene fotogramas. Después llegó la v4.8.5 el 2 de noviembre de 2026 (comprobado el 3 de noviembre de 2026), con correcciones de precisión de atención en CUDA y una guía de compilación para Windows ROCm/HIP.',
+          '**faster-whisper v1.2.1 (31 de octubre de 2025):** última versión etiquetada; `pip install faster-whisper` la instala. No hay versiones etiquetadas en 2026, pero la rama principal está activa: commits de noviembre de 2026 corrigen una comprobación de tipo float32 y permiten que la transcripción por lotes sin VAD acepte una ventana completa. La v1.2.0 (agosto de 2025) añadió distil-large-v3.5.',
+          '**CTranslate2 v4.9.3 (12 de diciembre de 2026):** el motor de inferencia de faster-whisper añade un asignador con caché de CPU opcional y valida el número de tramas que recibe `align()` de Whisper. La v4.9.0 (10 de noviembre de 2026) añadió un backend experimental Apple Metal (MPS), y la v4.9.1 (22 de noviembre de 2026) hizo efectivo `flash_attention` en el codificador de Whisper.',
           '**Ningún modelo Whisper nuevo de clase superior en 2026.** Los pesos multilingües más recientes de OpenAI siguen siendo large-v3-turbo (octubre de 2024; 809M de parámetros, decoder reducido de 32 a 4 capas, licencia MIT), que cambia una pequeña pérdida de calidad por mucha más velocidad y funciona en ambas herramientas. distil-large-v3 sigue siendo la opción rápida solo para inglés. Hasta donde sabemos, las actualizaciones de ambos runtimes son cambios de runtime y herramientas, no de precisión.',
         ],
       },
@@ -4278,7 +4363,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             'Métrica': 'Streaming en tiempo real',
-            'whisper.cpp (large-v3)': 'Sí (flag --stream) ✓',
+            'whisper.cpp (large-v3)': 'Sí (whisper-stream) ✓',
             'faster-whisper (large-v3)': 'Sí (pipeline VAD)',
           },
           {
@@ -4380,12 +4465,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**La transcripción en tiempo real procesa el audio en chunks a medida que llega desde el micrófono, produciendo texto con un breve retraso respecto al habla.** Ambas herramientas lo admiten, pero con diferentes compromisos.',
         items: [
-          '**Modo stream de whisper.cpp:** ejecuta `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Procesa chunks de 3 segundos; el retraso varía según el hardware y el modelo, y no lo hemos medido. Sin Python necesario.',
+          '**Modo stream de whisper.cpp:** ejecuta `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Procesa chunks de 3 segundos; el retraso varía según el hardware y el modelo, y no lo hemos medido. Sin Python necesario.',
           '**Pipeline VAD de faster-whisper:** usa `vad_filter=True` en `model.transcribe()`. Silero VAD segmenta el audio automáticamente en los límites de silencio — chunks más naturales que ventanas de longitud fija.',
           '**Latencia:** varía según el hardware y el tamaño del modelo, y no la hemos medido. Los modelos pequeños como tiny suelen responder más rápido, pero con un WER mayor.',
           '**Selección de modelo para tiempo real:** small o base es el punto óptimo práctico — suficientemente rápido para seguir el habla, suficientemente preciso para audio limpio. Evita large-v3 en tiempo real salvo que tengas una GPU dedicada.',
-          '**Entrada de micrófono:** whisper.cpp lee audio raw mediante SDL2 o portaudio. faster-whisper lee arrays de audio desde cualquier librería Python de audio (sounddevice, pyaudio, soundfile).',
-          '**Estabilidad:** el modo stream de whisper.cpp puede producir tokens repetidos ("alucinaciones" de rellenos cortos) en silencio. Suprime con `--suppress-blank` y `--no-speech-threshold`.',
+          '**Entrada de micrófono:** `whisper-stream` captura audio mediante SDL2 (compila con `-DWHISPER_SDL2=ON`). faster-whisper lee arrays de audio de cualquier librería de Python (sounddevice, pyaudio, soundfile).',
+          '**Manejo del silencio:** el modo stream puede generar texto de relleno repetido durante los silencios. Prueba el modo VAD de `whisper-stream` (`--step 0 --length 30000 -vth 0.6`), que transcribe cuando detecta voz.',
         ],
       },
       appleSiliconSection: {
@@ -4437,7 +4522,7 @@ curl -L -o ggml-base.bin \\
           '**Consecuencia en memoria:** float32 usa 4 bytes por parámetro frente a 1 byte de int8; por número de parámetros, large-v3 (1,55B) necesita unos 6 GB solo para los pesos, más que los 4 GB de la GTX 970. Small (244M, ~1 GB en float32) cabe sin problemas; medium (769M, ~3 GB) está al límite.',
           '**Velocidad:** no hemos medido una GTX 970, así que aquí no hay cifra medida. Espera un rendimiento float32 muy inferior a las cifras RTX 4070 Ti de esta guía y prueba tiny, base y small con tu propio audio.',
           '**Comprueba qué admite tu GPU:** `ctranslate2.get_supported_compute_types("cuda")` lista los tipos de cómputo que CTranslate2 acepta en tu tarjeta.',
-          '**Alternativas:** int8 en CPU (`device="cpu", compute_type="int8"`) funciona en cualquier CPU x86 moderna, y los modelos GGML cuantizados de whisper.cpp (por ejemplo `ggml-large-v3-q5_0.bin`, unos 3–4 GB) son la forma habitual de encajar modelos mayores en 4 GB; verifica la compilación CUDA o Vulkan en tu tarjeta.',
+          '**Alternativas:** int8 en CPU (`device="cpu", compute_type="int8"`) funciona en cualquier CPU x86 moderna, y los modelos GGML cuantizados de whisper.cpp (por ejemplo `ggml-large-v3-q5_0.bin`, unos 1.1 GB en disco) son la forma habitual de meter modelos más grandes en 4 GB. Verifica la compilación CUDA o Vulkan en tu tarjeta.',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -4453,7 +4538,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Whisper en Raspberry Pi 5: tiny, base y small',
         content:
-          '**En una Raspberry Pi 5, whisper.cpp ejecuta los modelos tiny y base en tiempo real para transcripción en vivo, mientras que el modelo small funciona por debajo del tiempo real y conviene reservarlo para trabajos por lotes.** El Cortex-A76 de cuatro núcleos del Pi 5 no tiene una ruta GPU utilizable para Whisper, así que toda la inferencia es en CPU (ARM NEON). Usa los modelos GGML cuantizados (`ggml-*-q5_0.bin`) para reducir el uso de memoria y acelerar la inferencia.',
+          '**En una Raspberry Pi 5, whisper.cpp ejecuta los modelos tiny y base en tiempo real para transcripción en vivo, mientras que small va por debajo del tiempo real y conviene para trabajos por lotes.** El Cortex-A76 de cuatro núcleos de la Pi 5 no tiene una vía de GPU utilizable para Whisper, así que toda la inferencia es en CPU (ARM NEON). Los modelos GGML cuantizados (`ggml-*-q5_1.bin` para tiny, base y small) reducen el tamaño del archivo y la memoria.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4468,7 +4553,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Whisper small en Pi 5:** según informes, más lento que el tiempo real en CPU (no lo hemos medido; cualquier tiempo es orientativo). Preciso con 3,4% WER (paper de Whisper, LibriSpeech test-clean) pero demasiado lento para subtitulado en vivo — úsalo para transcripción nocturna/por lotes.',
           '**Whisper base en Pi 5:** según informes, en torno al tiempo real con multihilo (`-t 4`); el resultado varía según la compilación, la refrigeración y el audio. El punto óptimo práctico para transcripción en vivo en el Pi, con un WER aceptable de 5,0%.',
           '**Whisper tiny en Pi 5:** la opción más rápida, que según informes suele servir para uso en vivo, a costa de un WER más alto de 7,6%. Ideal para reconocimiento de palabra de activación y comandos cortos.',
-          '**Usa modelos cuantizados:** `bash ./models/download-ggml-model.sh small-q5_0` recorta la RAM y acelera la inferencia con una pérdida de precisión mínima — importante en la memoria compartida del Pi 5.',
+          '**Modelos cuantizados:** `bash ./models/download-ggml-model.sh small-q5_1` reduce el modelo small a unos 190 MB en disco. La cuantización no siempre acelera la inferencia en CPU; mídelo en tu Pi.',
           '**faster-whisper en Pi 5:** instalable (`pip install faster-whisper`, CPU int8) y competitivo para trabajos por lotes, pero el binario C más ligero de whisper.cpp es la opción embebida más común.',
           '**Térmica:** la transcripción sostenida exige mucho a la CPU del Pi 5 — usa refrigeración activa para evitar el throttling térmico que degrada estas cifras.',
         ],
@@ -4548,10 +4633,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Incompatibilidad de versión CUDA:** las versiones actuales de faster-whisper requieren cuBLAS para CUDA 12 y cuDNN 9. Si estás atascado con bibliotecas antiguas, fija ctranslate2: `pip install --force-reinstall ctranslate2==4.4.0` (CUDA 12 con cuDNN 8) o `3.24.0` (CUDA 11 con cuDNN 8). Verifica la versión de CUDA con `nvcc --version`.',
           '**Falla la exportación del modelo Metal:** asegúrate de tener instaladas las Xcode Command Line Tools — ejecuta `xcode-select --install`. El script de exportación Core ML requiere el paquete Python `coremltools`: `pip install coremltools`.',
-          '**Alucinaciones en el silencio:** ambas herramientas pueden producir tokens de relleno repetidos en segmentos de audio silencioso. Usa `--no-speech-threshold 0.6` en el modo stream de whisper.cpp, o `vad_filter=True` en `model.transcribe()` de faster-whisper para omitir automáticamente los segmentos silenciosos.',
-          '**Memoria insuficiente con large-v3:** cambia a cuantización int8 en faster-whisper (`compute_type="int8"`): en la prueba del README (large-v2) redujo la VRAM de unos 4,5 GB (float16) a unos 2,9 GB. En whisper.cpp, usa la variante GGML cuantizada (p. ej., `ggml-large-v3-q5_0.bin`), que reduce la memoria a ~3–4 GB.',
+          '**Alucinaciones en silencio:** ambas herramientas pueden repetir palabras de relleno en audio silencioso. Usa `--vad` (con un modelo Silero VAD) o `-nth` (umbral de ausencia de voz) en `whisper-cli`, o `vad_filter=True` en `model.transcribe()` de faster-whisper.',
+          '**Falta de memoria con large-v3:** cambia a int8 en faster-whisper (`compute_type="int8"`); en la prueba del README (large-v2) la VRAM bajó de unos 4.5 GB a unos 2.9 GB. En whisper.cpp usa un archivo GGML cuantizado como `ggml-large-v3-q5_0.bin` (unos 1.1 GB en disco; una prueba de terceros con una RTX 4090 midió un pico de unos 2.5 GB de VRAM).',
           '**Salida ilegible en audio no inglés:** no uses variantes `.en` del modelo (tiny.en, base.en) para habla no inglesa — son solo inglés. Usa los modelos multilingües (base, small, medium, large-v3) y especifica el idioma explícitamente: `-l es` en whisper.cpp o `language="es"` en faster-whisper.',
-          '**Inferencia CPU lenta:** verifica que tu CPU admita instrucciones AVX2 (necesarias para inferencia CPU optimizada). Comprueba con `grep avx2 /proc/cpuinfo` en Linux o `sysctl machdep.cpu.features` en Mac. Las CPUs sin AVX2 recurren a SIMD genérico y serán 2–3× más lentas.',
+          '**Inferencia CPU lenta:** verifica que tu CPU admita instrucciones AVX2 (necesarias para inferencia CPU optimizada). Comprueba con `grep avx2 /proc/cpuinfo` en Linux o `sysctl machdep.cpu.features` en Mac. Las CPUs sin AVX2 recurren a SIMD genérico y serán más lentas.',
         ],
       },
       faq: {
@@ -4560,11 +4645,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: '¿Existe un paquete Debian o apt para whisper.cpp?',
-            a: 'Sí — whisper.cpp ahora tiene un paquete oficial de Debian (actualmente en sid), que proporciona el binario `whisper.cpp` además de `libwhisper-dev` y `libwhisper1` para enlazarlo como biblioteca compartida. Todavía no ha llegado a las versiones estables de Debian ni a los repositorios predeterminados de Ubuntu, así que en la mayoría de sistemas hay que usar sid o compilar desde el código fuente. También existe un Snap no oficial (`sudo snap install whisper-cpp`) para Debian 9+ y Ubuntu.',
+            a: 'Sí. whisper.cpp está empaquetado para Debian testing y unstable (versión 1.9.6 al actualizar esta página), con el binario `whisper.cpp` más `libwhisper-dev` y `libwhisper1` para enlazarlo como librería compartida. En Debian stable tendrás que tomarlo de testing o compilar desde el código fuente. También hay un Snap no oficial (`sudo snap install whisper-cpp`).',
           },
           {
             q: '¿Cómo compruebo qué versión de whisper.cpp tengo instalada?',
-            a: 'Ejecuta el binario compilado sin argumentos o con `--help` — la versión aparece en la línea de cabecera. También puedes comprobar el commit exacto con `git describe --tags` dentro del repositorio clonado, o comparar tu fecha de compilación con las notas de versión en github.com/ggml-org/whisper.cpp/releases para ver si estás por detrás de la v1.9.5 actual.',
+            a: 'Ejecuta `./build/bin/whisper-cli --version`. Con `git describe --tags` en el repositorio clonado ves el commit exacto; compáralo con las [notas de versión de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases). La versión actual es la v1.9.6.',
           },
           {
             q: '¿La precisión de transcripción es la misma entre whisper.cpp y faster-whisper?',
@@ -4616,7 +4701,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: '¿Es mlx-whisper más rápido que whisper.cpp en un Mac?',
-            a: 'Una prueba independiente dice que sí para large-v3-turbo: la repetición de Bill Mill en enero de 2026 midió unos 13,1 segundos para mlx_whisper frente a 26,7 segundos para whisper.cpp en la misma grabación larga, aproximadamente 2× más rápido. Una prueba de velocidad de la comunidad con un clip corto dejó a ambos cerca, con whisper.cpp usando Core ML y cuantización q5_0. Las cifras del M5 Pro de esta guía no se compararon con MLX, así que prueba tu propio audio antes de elegir.',
+            a: 'Una prueba independiente dice que sí para large-v3-turbo: la repetición de Bill Mill en enero de 2026 midió unos 13,1 segundos para mlx_whisper frente a 26,7 segundos para whisper.cpp en la misma grabación larga, aproximadamente 2× más rápido. Una prueba de velocidad de la comunidad con un clip corto dejó a ambos cerca, con whisper.cpp usando Core ML y cuantización q5_0. No hemos probado MLX, así que mide con tu propio audio antes de elegir.',
           },
           {
             q: '¿Es faster-whisper más rápido que OpenAI Whisper?',
@@ -4624,7 +4709,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: '¿Whisper es más rápido en GPU que en CPU?',
-            a: 'Para modelos grandes, sí; para los pequeños, una CPU suele bastar. En el README de faster-whisper, large-v2 en una RTX 3070 Ti tardó 59 s en int8 con un archivo de 13 minutos, mientras que el modelo small en una CPU Intel Core i7-12700K tardó 1m42s en int8: otro modelo y otro hardware, así que compara solo órdenes de magnitud. Una prueba de terceros de large-v3 en una CPU Intel Core i5-13400F midió whisper.cpp a 15× y faster-whisper a 2× tiempo real. Según informes de la comunidad, en una Raspberry Pi 5 tiny y base siguen el ritmo del habla en directo; no lo hemos medido.',
+            a: 'Para modelos grandes, sí; para los pequeños, una CPU suele bastar. En el README de faster-whisper, large-v2 en una RTX 3070 Ti tardó 59 s en int8 con un archivo de 13 minutos, mientras que el modelo small en una CPU Intel Core i7-12700K tardó 1m42s en int8: otro modelo y otro hardware, así que compara solo órdenes de magnitud. Una prueba de terceros de large-v3 en una CPU Intel Core i5-13400F midió whisper.cpp a 15× y faster-whisper a 2× tiempo real. Según informes de la comunidad, en una Raspberry Pi 5 tiny y base siguen el ritmo del habla en directo; no lo hemos medido. En otra prueba de terceros con whisper.cpp 1.9.6 y un archivo en inglés de 10 minutos, large-v3 tardó 475 s en un servidor Intel Xeon de 8 vCPU y 23 s en una RTX 4090; `small` tardó 102 s y 11 s ([computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)).',
+          },
+          {
+            q: '¿Qué es faster-whisper?',
+            a: 'faster-whisper es una librería de Python de SYSTRAN que ejecuta los modelos de reconocimiento de voz Whisper de OpenAI con el motor de inferencia CTranslate2, en CPU o GPU NVIDIA. Según su README, transcribe hasta 4 veces más rápido que openai/whisper con la misma precisión y menos memoria. whisper.cpp es el port independiente en C/C++ de los mismos modelos.',
+          },
+          {
+            q: '¿Puede WhisperX alinear subtítulos palabra por palabra?',
+            a: 'Sí. [WhisperX](https://github.com/m-bain/whisperX) transcribe con faster-whisper y después aplica alineación forzada con un modelo wav2vec2 para obtener marcas de tiempo por palabra, útiles para subtítulos; `--highlight_words True` las muestra en el archivo .srt. PromptQuorum no ha probado la precisión de esas marcas, tampoco con audio de texto a voz.',
+          },
+          {
+            q: '¿Cuál ocupa menos, ggml-large-v2-q5_0.bin o large-v3-turbo?',
+            a: 'El archivo large-v2 cuantizado es más pequeño que turbo sin cuantizar: los [archivos de modelos de whisper.cpp](https://huggingface.co/ggerganov/whisper.cpp/tree/main) indican unos 1.08 GB para `ggml-large-v2-q5_0.bin`, 1.62 GB para `ggml-large-v3-turbo.bin` y 574 MB para `ggml-large-v3-turbo-q5_0.bin`. Turbo tiene un decodificador más pequeño y es mucho más rápido que los modelos large. En una prueba de terceros, los archivos q5_0 fueron más lentos en CPU que los no cuantizados; mídelo en tu hardware.',
           },
         ],
       },
@@ -4646,14 +4743,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[Benchmarks del README de faster-whisper](https://github.com/SYSTRAN/faster-whisper#benchmark) — Tiempos de GPU y CPU sobre 13 minutos usados en el benchmark de referencia, y los requisitos actuales de CUDA 12 / cuDNN 9.',
           '[openai/whisper-large-v3-turbo en Hugging Face](https://huggingface.co/openai/whisper-large-v3-turbo) — Ficha del modelo: 809M de parámetros, 4 capas de decoder, licencia MIT.',
           '[Bill Mill: benchmark actualizado de mlx_whisper vs. whisper.cpp](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Comparación independiente de tiempos de large-v3-turbo en Apple Silicon.',
-          '[Versiones de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — Notas de versión de v1.9.4 y v1.9.5.',
-          '[Versiones de CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — Notas de versión de v4.8.3, v4.8.4 y v4.8.5.',
+          '[Versiones de whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — notas de versión de la v1.9.4 a la v1.9.6.',
+          '[Versiones de CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — notas de versión de la v4.9.0 a la v4.9.3.',
+          '[computingforgeeks: whisper.cpp en Linux con CUDA](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — mediciones de terceros en CPU y RTX 4090 con whisper.cpp 1.9.6.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lectura relacionada',
         items: [
+          '[Análisis de whisper.cpp](/es/power-local-llm/whisper-cpp-review) — instalación, comandos CLI y licencia en detalle.',
+          '[Análisis de faster-whisper](/es/power-local-llm/faster-whisper-review) — la alternativa basada en CTranslate2.',
           '[TTS local y clonación de voz 2026: Piper vs Coqui vs XTTS v2](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — El complemento TTS: convierte el texto transcrito de nuevo en voz, offline.',
           '[Construye un asistente de voz completamente offline en 2026](/es/power-local-llm/build-local-voice-assistant-2026) — Conecta Whisper STT a un LLM local y Piper TTS en un pipeline de voz completo.',
           '[Pipeline de IA multimodal local 2026](/es/power-local-llm/local-multimodal-pipeline-voice-vision-text) — Añade modelos de visión junto a STT y TTS para un stack local multimodal completo.',
@@ -4682,13 +4782,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: 'Whisper.cpp vs faster-whisper 2026: Benchmarks de STT local, configuração e aceleração de GPU',
     seoTitle: 'whisper.cpp vs faster-whisper vs Whisper 2026: CPU/GPU',
     intro:
-      'whisper.cpp e faster-whisper são as duas implementações dominantes do modelo Whisper de fala em texto da OpenAI para transcrição local e offline em 2026. whisper.cpp é um port puro em C/C++ que roda em Apple Metal, CUDA, Vulkan e CPU — o que o torna ideal para Apple Silicon, sistemas embarcados e aplicações de voz em tempo real. faster-whisper é uma biblioteca Python que usa CTranslate2 e, segundo o README dela, é até 4× mais rápida que o Whisper original com a mesma precisão. Este guia cobre instalação, benchmarks de desempenho, configuração de transcrição em tempo real e uma comparação direta entre plataformas para que você escolha a ferramenta certa para seu pipeline.',
+      'whisper.cpp e faster-whisper são duas implementações muito usadas do modelo Whisper de fala em texto da OpenAI para transcrição local e offline em 2026. whisper.cpp é um port puro em C/C++ que roda em Apple Metal, CUDA, Vulkan e CPU — o que o torna ideal para Apple Silicon, sistemas embarcados e aplicações de voz em tempo real. faster-whisper é uma biblioteca Python que usa CTranslate2 e, segundo o README dela, é até 4× mais rápida que o Whisper original com a mesma precisão. Este guia cobre instalação, benchmarks de desempenho, configuração de transcrição em tempo real e uma comparação direta entre plataformas para que você escolha a ferramenta certa para seu pipeline.',
     metaDescription:
       'faster-whisper é até 4x mais rápido que o OpenAI Whisper; whisper.cpp traz o Apple Metal. Tempos de CPU vs GPU, VRAM e WER de benchmarks publicados.',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-pt.webp',
@@ -4743,7 +4843,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           'Transcrição em lote → faster-whisper. Melhor throughput em GPU; batching assíncrono simples.',
           'Precisão WER: esperada muito próxima — usam os mesmos pesos do modelo Whisper (a quantização e as configurações de decodificação podem causar pequenas diferenças).',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -4778,8 +4878,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cpp é a escolha natural de STT local para Apple Silicon.** O port em C/C++ usa Core ML e Apple Metal para aceleração por hardware; o README informa que o encoder Core ML é mais de 3× mais rápido que a execução só em CPU (informado pelos desenvolvedores), e não precisa de Python.',
           '**faster-whisper foi mais rápido em GPUs NVIDIA nos testes publicados que encontramos e combina com pipelines Python.** No teste do README, o int8 reduziu a VRAM de 4708 MB (OpenAI Whisper fp16) para 2926 MB (large-v2, RTX 3070 Ti, informado pelos desenvolvedores); um teste de terceiros em uma RTX 4070 Ti mediu 23× o tempo real contra 15× do whisper.cpp CUDA (large-v3).',
           '**Ambas as ferramentas usam os mesmos pesos do modelo Whisper da OpenAI.** Por isso a precisão deve ser muito próxima: as diferenças estão principalmente no desempenho do runtime e no caminho de integração; ainda assim, a quantização e as configurações de decodificação podem causar pequenas diferenças de WER, que não medimos.',
-          '**Whisper large-v3 oferece a melhor precisão, com 2,5% de WER em inglês.** Para a maioria dos casos de produção, Whisper small (3,4% WER, 2 GB RAM) ou medium (2,9% WER, 5 GB RAM) oferece um melhor equilíbrio entre velocidade e precisão.',
-          '**A transcrição em tempo real é alcançável com ambas as ferramentas** — whisper.cpp por meio da flag `--stream`, faster-whisper por meio de seu pipeline VAD (detecção de atividade de voz) integrado. O atraso do texto em relação à fala ao vivo varia conforme o hardware e o tamanho do modelo; nós não o medimos.',
+          '**Whisper large-v3 oferece a melhor precisão, com 2,5% de WER em inglês.** O valor do large-v3 é aproximado: o paper do Whisper não cobre o large-v3. Para a maioria dos casos de produção, Whisper small (3,4% WER, 2 GB RAM) ou medium (2,9% WER, 5 GB RAM) oferece um melhor equilíbrio entre velocidade e precisão.',
+          '**A transcrição em tempo real é alcançável com ambas as ferramentas** — whisper.cpp por meio da ferramenta `whisper-stream`, faster-whisper por meio de seu pipeline VAD (detecção de atividade de voz) integrado. O atraso do texto em relação à fala ao vivo varia conforme o hardware e o tamanho do modelo; nós não o medimos.',
           '**whisper.cpp roda em CPU, Metal, CUDA e Vulkan** — sendo a opção mais prática para uso embarcado multiplataforma (Raspberry Pi, configurações de GPU no Windows, servidores ARM). faster-whisper só documenta CPU e CUDA (sem Metal documentado no Mac).',
           '**Para Raspberry Pi 5 e Linux embarcado, whisper.cpp tiny e base em CPU** são os modelos capazes de tempo real — tiny roda confortavelmente mais rápido que o tempo real, base em torno do tempo real com `-t 4`. O modelo small (3,4% WER) roda abaixo do tempo real no Pi 5 e é melhor reservá-lo para trabalhos em lote. Toda a inferência é em CPU (ARM NEON) — o Pi não tem um caminho de GPU utilizável para o Whisper. Essas indicações para o Pi 5 vêm de relatos da comunidade, não de medições próprias.',
         ],
@@ -4874,7 +4974,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Parâmetros:** ~756M — cerca de metade dos 1,55B do large-v3, cabendo em ~4 GB de VRAM em vez de ~10 GB.',
           '**Velocidade:** 6,3× mais rápido que o large-v3 segundo o model card (latência relativa, não um fator de tempo real), com WER dentro de ~1% do large-v3 em áudio longo.',
-          '**WER:** ~2,6% em inglês — apenas ~0,1% acima dos 2,5% do large-v3. Na prática, a diferença provavelmente é difícil de notar em fala típica, mas não a verificamos.',
+          '**WER:** segundo o model card, em áudio longo a precisão fica a cerca de 1% de WER do large-v3. Não testamos a diferença.',
           '**Compatibilidade:** funciona com faster-whisper de forma nativa (`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`). Para whisper.cpp, converta para o formato GGML usando o script de conversão GGML do distil-whisper.',
           '**Melhor para:** trabalhos de transcrição em lote, implantações em servidor com VRAM limitada e qualquer caso de uso em que você queira qualidade de large-v3 na velocidade do modelo medium.',
           '**Não recomendado para:** transcrição multilíngue — distil-large-v3 é somente inglês. Para outros idiomas, use large-v3 ou medium.',
@@ -4890,33 +4990,35 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Vantagem no Apple Silicon:** o whisper.cpp exporta modelos para o formato Core ML, permitindo inferência no Apple Neural Engine. O README informa que o encoder Core ML é mais de 3× mais rápido que a execução só em CPU (informado pelos desenvolvedores).',
           '**Instalação:** clone o repositório, execute `make` (ou `cmake`). Binários pré-compilados disponíveis para plataformas comuns. Sem dependência de Python.',
           '**Download do modelo:** `bash ./models/download-ggml-model.sh base.en` — baixa o arquivo de modelo no formato GGML (~142 MB para base).',
-          '**Exemplo de CLI:** `./main -m models/ggml-base.bin -f audio.wav` — transcreve um arquivo WAV para a saída padrão. Adicione `-l pt` para português.',
-          '**Modo stream em tempo real:** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — transcreve do microfone em chunks de 3 segundos.',
+          '**Exemplo de CLI:** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — transcreve um arquivo WAV para a saída padrão. Adicione `-l pt` para português.',
+          '**Modo stream em tempo real:** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — transcreve do microfone em chunks de 3 segundos.',
           '**Wrapper Python:** pywhispercpp fornece um binding Python para whisper.cpp, permitindo seu uso em pipelines Python sem sacrificar a aceleração Metal.',
           '**VAD:** o whisper.cpp oferece, como opção, a detecção de atividade de voz Silero via `--vad` no `whisper-cli` (é preciso baixar um modelo VAD à parte). O modo stream continua exigindo ajustar os parâmetros `--step` e `--length` conforme o caso de uso.',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp: versão mais recente e novidades',
         content:
-          '**A versão mais recente do whisper.cpp é a v1.9.5, publicada em 6 de outubro de 2026.** Ela sincroniza a biblioteca ggml embutida com a v0.26.0 (trabalho nos backends CUDA, Vulkan, Metal, SYCL, OpenCL e nos kernels de CPU) e traz correções do Whisper, como um callback de aborto durante a detecção de idioma e uma correção de estouro de inteiros nos deslocamentos de chunks paralelos. O whisper.cpp também conta com pacote oficial para Debian (sid) (`whisper.cpp`, `libwhisper-dev`, `libwhisper1`), além do Snap não oficial. A versão marcada mais recente do faster-whisper continua sendo a v1.2.1 (31 de outubro de 2025), mas o repositório é mantido ativamente: o commit mais recente é de 2 de novembro de 2026 (verificado em 3 de novembro de 2026). Ambos os runtimes continuam carregando os mesmos pesos do OpenAI Whisper; não temos conhecimento de nenhuma nova classe de modelo que tenha mudado a precisão da transcrição em 2026.',
+          '**A versão mais recente do whisper.cpp é a v1.9.6, publicada em 23 de novembro de 2026.** Ela sucede a v1.9.5 (6 de outubro de 2026) com uma sincronização da biblioteca ggml e atualizações dos backends, e corrige a saída de vídeo com marcação de tempo por palavra (`wts`) da ferramenta de linha de comando. O whisper.cpp também está empacotado para Debian (testing e unstable) como `whisper.cpp`, `libwhisper-dev` e `libwhisper1`, além de um Snap não oficial. A versão com tag mais recente do faster-whisper continua sendo a v1.2.1 (31 de outubro de 2025), mas a branch principal recebeu commits até 12 de novembro de 2026. Os dois carregam os mesmos pesos Whisper da OpenAI; não temos conhecimento de uma nova classe de modelos que tenha mudado a precisão de transcrição em 2026.',
         items: [
+          '**whisper.cpp v1.9.6 (23 de novembro de 2026):** sincroniza o ggml com atualizações de backends, entre eles ROCm/HIP, CUDA, Vulkan e CPU, e corrige a saída `wts` da ferramenta de linha de comando.',
           '**whisper.cpp v1.9.5 (6 de outubro de 2026):** sincroniza o ggml com a v0.26.0 (atualizações dos kernels CUDA, Vulkan, Metal, SYCL, OpenCL, WebGPU e CPU), adiciona um callback de aborto durante a detecção de idioma, corrige um estouro de inteiros nos deslocamentos de chunks paralelos e faz a CLI retornar o código de erro correto quando um arquivo falha.',
           '**whisper.cpp v1.9.4 (11 de setembro de 2026):** o servidor agora retorna o idioma detectado, o callback do encoder roda antes da detecção automática de idioma e o Windows on ARM foi adicionado ao job de release.',
           '**whisper.cpp v1.9.3 (20 de agosto de 2026):** sincronização do ggml com a v0.20.2, melhorias de desempenho em todos os backends, quantização Metal TQ2_0, kernels CUDA/SYCL combinados e correções para ARM/WASI.',
@@ -4925,8 +5027,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5 (maio de 2026):** melhorias no VAD por streaming (detecção de atividade de voz), correções de vazamento de parâmetros do servidor e de carimbos de tempo de tokens, e correções de vazamentos de memória nos bindings de Ruby e VAD.',
           '**whisper.cpp v1.8.4 (19 de março de 2026):** sincronização mais recente do `ggml` com amplos ganhos de desempenho, uma nova flag `-g` / `--gpu-device` (e seleção de dispositivo `GGML_CUDA`) para escolher uma GPU, e correções de quebra de segmentos UTF-8.',
           '**O VAD nativo agora vem integrado ao whisper.cpp.** Versões recentes adicionaram um caminho nativo de detecção de atividade de voz, reduzindo uma vantagem de longa data do faster-whisper — embora a integração do Silero VAD do faster-whisper continue mais pronta para uso.',
-          '**faster-whisper v1.2.1 (31 de outubro de 2025):** última versão marcada; `pip install faster-whisper` a instala. Não há versão marcada em 2026, mas a branch principal está ativa: o commit mais recente (2 de novembro de 2026, verificado em 3 de novembro) corrige a CI, e commits de 16 de outubro de 2026 adicionam validações de entrada, como um erro para idiomas que um modelo não suporta. A v1.2.0 (agosto de 2025) adicionou suporte ao distil-large-v3.5.',
-          '**CTranslate2 v4.8.4 (25 de outubro de 2026):** o motor de inferência por baixo do faster-whisper lançou mais uma versão. Ela adiciona proteções contra estouro de inteiros no cálculo do tamanho de tensores, correções para o Conv1D na CPU e para o estouro da escala de quantização INT8 em linhas de pesos muito pequenas, além de uma implementação experimental de conversão de texto em fala offline (Drama 3). A versão anterior, v4.8.3 (13 de outubro de 2026), trouxe correções de ROCm no Windows, reforço no carregamento do modelo e a correção de uma divisão por zero no `align()` do Whisper quando uma janela não tem quadros. Em seguida veio a v4.8.5, em 2 de novembro de 2026 (verificado em 3 de novembro de 2026), com correções de precisão de atenção em CUDA e um guia de build para Windows ROCm/HIP.',
+          '**faster-whisper v1.2.1 (31 de outubro de 2025):** versão com tag mais recente; `pip install faster-whisper` a instala. Não houve versão com tag em 2026, mas a branch principal está ativa: commits de novembro de 2026 corrigem uma verificação de tipo float32 e permitem que a transcrição em lote sem VAD aceite uma janela completa. A v1.2.0 (agosto de 2025) adicionou o distil-large-v3.5.',
+          '**CTranslate2 v4.9.3 (12 de dezembro de 2026):** o motor de inferência do faster-whisper ganha um alocador com cache de CPU opcional e valida o número de frames passado ao `align()` do Whisper. A v4.9.0 (10 de novembro de 2026) adicionou um backend experimental Apple Metal (MPS), e a v4.9.1 (22 de novembro de 2026) tornou o `flash_attention` efetivo no encoder do Whisper.',
           '**Nenhum modelo Whisper novo de classe superior em 2026.** Os pesos multilíngues mais recentes da OpenAI continuam sendo o large-v3-turbo (outubro de 2024; 809M de parâmetros, decoder reduzido de 32 para 4 camadas, licença MIT), que troca uma pequena perda de qualidade por muito mais velocidade e roda nas duas ferramentas. O distil-large-v3 segue como a opção rápida só para inglês. Até onde sabemos, as atualizações de ambos os runtimes são mudanças de runtime e de ferramentas, não de precisão.',
         ],
       },
@@ -5066,7 +5168,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             'Métrica': 'Streaming em tempo real',
-            'whisper.cpp (large-v3)': 'Sim (flag --stream) ✓',
+            'whisper.cpp (large-v3)': 'Sim (whisper-stream) ✓',
             'faster-whisper (large-v3)': 'Sim (pipeline VAD)',
           },
           {
@@ -5168,12 +5270,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**A transcrição em tempo real processa o áudio em chunks à medida que ele chega do microfone, produzindo texto com um pequeno atraso em relação à fala.** Ambas as ferramentas suportam isso, mas com diferentes compensações.',
         items: [
-          '**Modo stream do whisper.cpp:** execute `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Processa chunks de 3 segundos; o atraso varia conforme o hardware e o modelo e não foi medido por nós. Sem Python necessário.',
+          '**Modo stream do whisper.cpp:** execute `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. Processa chunks de 3 segundos; o atraso varia conforme o hardware e o modelo e não foi medido por nós. Sem Python necessário.',
           '**Pipeline VAD do faster-whisper:** use `vad_filter=True` em `model.transcribe()`. Silero VAD segmenta o áudio automaticamente nos limites de silêncio — chunks mais naturais do que janelas de comprimento fixo.',
           '**Latência:** varia conforme o hardware e o tamanho do modelo e não foi medida por nós. Modelos pequenos como tiny costumam responder mais rápido, mas com WER maior.',
           '**Seleção de modelo para tempo real:** small ou base é o ponto ideal prático — rápido o suficiente para acompanhar a fala, preciso o suficiente para áudio limpo. Evite large-v3 em tempo real a menos que você tenha uma GPU dedicada.',
-          '**Entrada de microfone:** whisper.cpp lê áudio raw via SDL2 ou portaudio. faster-whisper lê arrays de áudio de qualquer biblioteca Python de áudio (sounddevice, pyaudio, soundfile).',
-          '**Estabilidade:** o modo stream do whisper.cpp pode produzir tokens repetidos ("alucinações" de preenchimentos curtos) no silêncio. Suprima com `--suppress-blank` e `--no-speech-threshold`.',
+          '**Entrada de microfone:** o `whisper-stream` captura áudio via SDL2 (compile com `-DWHISPER_SDL2=ON`). O faster-whisper lê arrays de áudio de qualquer biblioteca Python (sounddevice, pyaudio, soundfile).',
+          '**Tratamento do silêncio:** o modo stream pode gerar texto de preenchimento repetido no silêncio. Experimente o modo VAD do `whisper-stream` (`--step 0 --length 30000 -vth 0.6`), que transcreve quando detecta fala.',
         ],
       },
       appleSiliconSection: {
@@ -5225,7 +5327,7 @@ curl -L -o ggml-base.bin \\
           '**Consequência na memória:** o float32 usa 4 bytes por parâmetro contra 1 byte do int8; pela contagem de parâmetros, o large-v3 (1,55B) precisa de cerca de 6 GB só para os pesos, mais que os 4 GB da GTX 970. O small (244M, ~1 GB em float32) cabe com folga; o medium (769M, ~3 GB) fica no limite.',
           '**Velocidade:** não medimos uma GTX 970, então não há número medido aqui. Espere um desempenho em float32 bem abaixo dos números de RTX 4070 Ti deste guia e teste tiny, base e small com o seu próprio áudio.',
           '**Veja o que a sua GPU suporta:** `ctranslate2.get_supported_compute_types("cuda")` lista os tipos de computação que o CTranslate2 aceita na sua placa.',
-          '**Alternativas:** int8 em CPU (`device="cpu", compute_type="int8"`) funciona em qualquer CPU x86 moderna, e os modelos GGML quantizados do whisper.cpp (por exemplo `ggml-large-v3-q5_0.bin`, cerca de 3–4 GB) são o caminho usual para encaixar modelos maiores em 4 GB; verifique o build CUDA ou Vulkan na sua placa.',
+          '**Alternativas:** int8 na CPU (`device="cpu", compute_type="int8"`) funciona em qualquer CPU x86 moderna, e os modelos GGML quantizados do whisper.cpp (por exemplo `ggml-large-v3-q5_0.bin`, cerca de 1.1 GB em disco) são o caminho comum para encaixar modelos maiores em 4 GB. Verifique a compilação CUDA ou Vulkan na sua placa de vídeo.',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -5241,7 +5343,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Whisper no Raspberry Pi 5: tiny, base e small',
         content:
-          '**Em um Raspberry Pi 5, o whisper.cpp roda os modelos tiny e base em tempo real para transcrição ao vivo, enquanto o modelo small roda abaixo do tempo real e é melhor reservá-lo para trabalhos em lote.** O Cortex-A76 quad-core do Pi 5 não tem um caminho de GPU utilizável para o Whisper, então toda a inferência é em CPU (ARM NEON). Use os modelos GGML quantizados (`ggml-*-q5_0.bin`) para reduzir o uso de memória e acelerar a inferência.',
+          '**Em um Raspberry Pi 5, o whisper.cpp roda os modelos tiny e base em tempo real para transcrição ao vivo, enquanto o small fica abaixo do tempo real e serve melhor para trabalhos em lote.** O Cortex-A76 quad-core do Pi 5 não tem um caminho de GPU utilizável para o Whisper, então toda a inferência é na CPU (ARM NEON). Modelos GGML quantizados (`ggml-*-q5_1.bin` para tiny, base e small) reduzem o tamanho do arquivo e a memória.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5256,7 +5358,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Whisper small no Pi 5:** segundo relatos, mais lento que o tempo real em CPU (não medimos; qualquer tempo é apenas indicativo). Preciso com 3,4% WER (paper do Whisper, LibriSpeech test-clean), mas lento demais para legendagem ao vivo — use-o para transcrição noturna/em lote.',
           '**Whisper base no Pi 5:** segundo relatos, em torno do tempo real com multithreading (`-t 4`); o resultado varia conforme o build, a refrigeração e o áudio. O ponto ideal prático para transcrição ao vivo no Pi, com WER aceitável de 5,0%.',
           '**Whisper tiny no Pi 5:** a opção mais rápida, que segundo relatos costuma servir para uso ao vivo, ao custo de um WER mais alto de 7,6%. Ideal para reconhecimento de palavra de ativação e comandos curtos.',
-          '**Use modelos quantizados:** `bash ./models/download-ggml-model.sh small-q5_0` reduz a RAM e acelera a inferência com perda mínima de precisão — importante na memória compartilhada do Pi 5.',
+          '**Modelos quantizados:** `bash ./models/download-ggml-model.sh small-q5_1` reduz o modelo small para cerca de 190 MB em disco. A quantização nem sempre acelera a inferência na CPU; meça no seu Pi.',
           '**faster-whisper no Pi 5:** instalável (`pip install faster-whisper`, CPU int8) e competitivo para trabalhos em lote, mas o binário C mais leve do whisper.cpp é a escolha embarcada mais comum.',
           '**Térmica:** a transcrição sustentada exige muito da CPU do Pi 5 — use refrigeração ativa para evitar o throttling térmico que degrada esses números.',
         ],
@@ -5336,10 +5438,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**Incompatibilidade de versão do CUDA:** as versões atuais do faster-whisper exigem cuBLAS para CUDA 12 e cuDNN 9. Se você está preso a bibliotecas antigas, fixe o ctranslate2: `pip install --force-reinstall ctranslate2==4.4.0` (CUDA 12 com cuDNN 8) ou `3.24.0` (CUDA 11 com cuDNN 8). Verifique a versão do CUDA com `nvcc --version`.',
           '**Falha na exportação do modelo Metal:** garanta que as Xcode Command Line Tools estejam instaladas — execute `xcode-select --install`. O script de exportação Core ML requer o pacote Python `coremltools`: `pip install coremltools`.',
-          '**Alucinações no silêncio:** ambas as ferramentas podem produzir tokens de preenchimento repetidos em segmentos de áudio silencioso. Use `--no-speech-threshold 0.6` no modo stream do whisper.cpp, ou `vad_filter=True` em `model.transcribe()` do faster-whisper para pular automaticamente os segmentos silenciosos.',
-          '**Memória insuficiente com large-v3:** mude para a quantização int8 no faster-whisper (`compute_type="int8"`): no teste do README (large-v2), a VRAM caiu de cerca de 4,5 GB (float16) para cerca de 2,9 GB. No whisper.cpp, use a variante GGML quantizada (por exemplo, `ggml-large-v3-q5_0.bin`), que reduz a memória para ~3–4 GB.',
+          '**Alucinações no silêncio:** as duas ferramentas podem repetir palavras de preenchimento em áudio silencioso. Use `--vad` (com um modelo Silero VAD) ou `-nth` (limiar de ausência de fala) no `whisper-cli`, ou `vad_filter=True` no `model.transcribe()` do faster-whisper.',
+          '**Falta de memória com large-v3:** mude para int8 no faster-whisper (`compute_type="int8"`); no teste do README (large-v2), a VRAM caiu de cerca de 4.5 GB para cerca de 2.9 GB. No whisper.cpp, use um arquivo GGML quantizado como `ggml-large-v3-q5_0.bin` (cerca de 1.1 GB em disco; um teste de terceiros com uma RTX 4090 mediu pico de cerca de 2.5 GB de VRAM).',
           '**Saída ilegível em áudio não inglês:** não use variantes `.en` do modelo (tiny.en, base.en) para fala não inglesa — são somente inglês. Use os modelos multilíngues (base, small, medium, large-v3) e especifique o idioma explicitamente: `-l pt` no whisper.cpp ou `language="pt"` no faster-whisper.',
-          '**Inferência lenta em CPU:** verifique se a sua CPU suporta instruções AVX2 (necessárias para inferência otimizada em CPU). Confira com `grep avx2 /proc/cpuinfo` no Linux ou `sysctl machdep.cpu.features` no Mac. CPUs sem AVX2 recorrem a SIMD genérico e serão 2–3× mais lentas.',
+          '**Inferência lenta em CPU:** verifique se a sua CPU suporta instruções AVX2 (necessárias para inferência otimizada em CPU). Confira com `grep avx2 /proc/cpuinfo` no Linux ou `sysctl machdep.cpu.features` no Mac. CPUs sem AVX2 recorrem a SIMD genérico e serão mais lentas.',
         ],
       },
       faq: {
@@ -5348,11 +5450,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'Existe um pacote Debian ou apt para o whisper.cpp?',
-            a: 'Sim — o whisper.cpp agora tem um pacote oficial para Debian (atualmente em sid), disponibilizando o binário `whisper.cpp` além de `libwhisper-dev` e `libwhisper1` para vinculação como biblioteca compartilhada. Ainda não chegou às versões estáveis do Debian nem aos repositórios padrão do Ubuntu, então na maioria dos sistemas ainda é preciso usar sid ou compilar a partir do código-fonte. Também existe um Snap não oficial (`sudo snap install whisper-cpp`) para Debian 9+ e Ubuntu.',
+            a: 'Sim. O whisper.cpp está empacotado para Debian testing e unstable (versão 1.9.6 na atualização desta página), com o binário `whisper.cpp` e os pacotes `libwhisper-dev` e `libwhisper1` para usar como biblioteca compartilhada. No Debian stable, pegue o pacote do testing ou compile a partir do código-fonte. Também há um Snap não oficial (`sudo snap install whisper-cpp`).',
           },
           {
             q: 'Como verifico qual versão do whisper.cpp está instalada?',
-            a: 'Execute o binário compilado sem argumentos ou com `--help` — a versão aparece na linha de banner. Você também pode conferir o commit exato com `git describe --tags` dentro do repositório clonado, ou comparar a data do build com as notas de versão em github.com/ggml-org/whisper.cpp/releases para ver se está atrás da v1.9.5 atual.',
+            a: 'Execute `./build/bin/whisper-cli --version`. Com `git describe --tags` no repositório clonado você vê o commit exato; compare com as [notas de versão do whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases). A versão atual é a v1.9.6.',
           },
           {
             q: 'A precisão de transcrição é a mesma entre whisper.cpp e faster-whisper?',
@@ -5404,7 +5506,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'O mlx-whisper é mais rápido que o whisper.cpp em um Mac?',
-            a: 'Um teste independente diz que sim para o large-v3-turbo: a nova medição de Bill Mill em janeiro de 2026 registrou cerca de 13,1 segundos para o mlx_whisper contra 26,7 segundos para o whisper.cpp na mesma gravação longa, ou seja, cerca de 2× mais rápido. Um teste de velocidade da comunidade com um clipe curto deixou os dois próximos, com o whisper.cpp usando Core ML e quantização q5_0. Os números do M5 Pro deste guia não foram comparados com o MLX, então faça o benchmark com o seu próprio áudio antes de escolher.',
+            a: 'Um teste independente diz que sim para o large-v3-turbo: a nova medição de Bill Mill em janeiro de 2026 registrou cerca de 13,1 segundos para o mlx_whisper contra 26,7 segundos para o whisper.cpp na mesma gravação longa, ou seja, cerca de 2× mais rápido. Um teste de velocidade da comunidade com um clipe curto deixou os dois próximos, com o whisper.cpp usando Core ML e quantização q5_0. Não testamos o MLX, então meça com o seu próprio áudio antes de escolher.',
           },
           {
             q: 'O faster-whisper é mais rápido que o OpenAI Whisper?',
@@ -5412,7 +5514,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'O Whisper é mais rápido na GPU do que na CPU?',
-            a: 'Para modelos grandes, sim; para os pequenos, uma CPU costuma bastar. No README do faster-whisper, o large-v2 em uma RTX 3070 Ti levou 59 s em int8 para um arquivo de 13 minutos, enquanto o modelo small em uma CPU Intel Core i7-12700K levou 1m42s em int8: outro modelo e outro hardware, então compare só ordens de grandeza. Um teste de terceiros do large-v3 em uma CPU Intel Core i5-13400F mediu o whisper.cpp a 15× e o faster-whisper a 2× o tempo real. Segundo relatos da comunidade, em um Raspberry Pi 5 tiny e base acompanham a fala ao vivo; não medimos isso.',
+            a: 'Para modelos grandes, sim; para os pequenos, uma CPU costuma bastar. No README do faster-whisper, o large-v2 em uma RTX 3070 Ti levou 59 s em int8 para um arquivo de 13 minutos, enquanto o modelo small em uma CPU Intel Core i7-12700K levou 1m42s em int8: outro modelo e outro hardware, então compare só ordens de grandeza. Um teste de terceiros do large-v3 em uma CPU Intel Core i5-13400F mediu o whisper.cpp a 15× e o faster-whisper a 2× o tempo real. Segundo relatos da comunidade, em um Raspberry Pi 5 tiny e base acompanham a fala ao vivo; não medimos isso. Em outro teste de terceiros com whisper.cpp 1.9.6 e um arquivo em inglês de 10 minutos, o large-v3 levou 475 s em um servidor Intel Xeon de 8 vCPUs e 23 s em uma RTX 4090; o `small` levou 102 s e 11 s ([computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)).',
+          },
+          {
+            q: 'O que é o faster-whisper?',
+            a: 'O faster-whisper é uma biblioteca Python da SYSTRAN que roda os modelos de reconhecimento de fala Whisper da OpenAI no motor de inferência CTranslate2, em CPU ou GPU NVIDIA. Segundo o README, transcreve até 4 vezes mais rápido que o openai/whisper com a mesma precisão e menos memória. O whisper.cpp é o port separado em C/C++ dos mesmos modelos.',
+          },
+          {
+            q: 'O WhisperX alinha legendas palavra por palavra?',
+            a: 'Sim. O [WhisperX](https://github.com/m-bain/whisperX) transcreve com o faster-whisper e depois faz alinhamento forçado com um modelo wav2vec2 para obter marcações de tempo por palavra, úteis em legendas; `--highlight_words True` as mostra no arquivo .srt. O PromptQuorum não testou a precisão dessas marcações, inclusive em áudio de texto para fala.',
+          },
+          {
+            q: 'Qual é menor, ggml-large-v2-q5_0.bin ou large-v3-turbo?',
+            a: 'O arquivo large-v2 quantizado é menor que o turbo sem quantização: os [arquivos de modelo do whisper.cpp](https://huggingface.co/ggerganov/whisper.cpp/tree/main) indicam cerca de 1.08 GB para `ggml-large-v2-q5_0.bin`, 1.62 GB para `ggml-large-v3-turbo.bin` e 574 MB para `ggml-large-v3-turbo-q5_0.bin`. O turbo tem um decoder menor e é bem mais rápido que os modelos large. Em um teste de terceiros, arquivos q5_0 foram mais lentos na CPU que os não quantizados; meça no seu hardware.',
           },
         ],
       },
@@ -5434,14 +5548,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[Benchmarks do README do faster-whisper](https://github.com/SYSTRAN/faster-whisper#benchmark) — Tempos de GPU e CPU em 13 minutos usados no benchmark de referência, e os requisitos atuais de CUDA 12 / cuDNN 9.',
           '[openai/whisper-large-v3-turbo no Hugging Face](https://huggingface.co/openai/whisper-large-v3-turbo) — Model card: 809M de parâmetros, 4 camadas de decoder, licença MIT.',
           '[Bill Mill: benchmark atualizado de mlx_whisper vs. whisper.cpp](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Comparação independente de tempos do large-v3-turbo no Apple Silicon.',
-          '[Releases do whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — Notas de versão da v1.9.4 e da v1.9.5.',
-          '[Releases do CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — Notas de versão da v4.8.3, da v4.8.4 e da v4.8.5.',
+          '[Versões do whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — notas de versão da v1.9.4 à v1.9.6.',
+          '[Versões do CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — notas de versão da v4.9.0 à v4.9.3.',
+          '[computingforgeeks: whisper.cpp no Linux com CUDA](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — medições de terceiros em CPU e RTX 4090 com whisper.cpp 1.9.6.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
+          '[Review do whisper.cpp](/pt/power-local-llm/whisper-cpp-review) — instalação, comandos CLI e licença em detalhes.',
+          '[Review do faster-whisper](/pt/power-local-llm/faster-whisper-review) — a alternativa baseada em CTranslate2.',
           '[TTS local e clonagem de voz 2026: Piper vs Coqui vs XTTS v2](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — O complemento de TTS: converta o texto transcrito de volta em voz, offline.',
           '[Construa um assistente de voz totalmente offline em 2026](/pt/power-local-llm/build-local-voice-assistant-2026) — Conecte Whisper STT a um LLM local e Piper TTS em um pipeline de voz completo.',
           '[Pipeline de IA multimodal local 2026](/pt/power-local-llm/local-multimodal-pipeline-voice-vision-text) — Adicione modelos de visão junto a STT e TTS para um stack local multimodal completo.',
@@ -5470,13 +5587,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: '⁨Whisper.cpp⁩ مقابل ⁨faster-whisper 2026⁩: معايير ⁨STT⁩ المحلية والإعداد وتسريع ⁨GPU⁩',
     seoTitle: '⁨Whisper.cpp⁩ مقابل ⁨faster-whisper 2026⁩: ⁨CPU⁩ و⁨GPU⁩',
     intro:
-      'يُعدّ كلٌّ من whisper.cpp وfaster-whisper التطبيقَين المهيمنَين لنموذج Whisper من OpenAI لتحويل الكلام إلى نص محليًا وبدون اتصال في عام 2026. فـwhisper.cpp هو منفذ نقي بلغة C/C++ يعمل على Apple Metal وCUDA وVulkan والمعالج — مما يجعله مثاليًا لأجهزة Apple Silicon والأنظمة المدمجة وتطبيقات الصوت في الوقت الفعلي. أما faster-whisper فهو مكتبة Python تستخدم CTranslate2 وهي، وفق ملف README الخاص بها، أسرع حتى 4 أضعاف من Whisper الأصلي بالدقة نفسها. يتناول هذا الدليل التثبيت ومعايير الأداء وإعداد النسخ في الوقت الفعلي والمقارنة المباشرة بين المنصات لمساعدتك في اختيار الأداة المناسبة لخط أنابيبك.',
+      'يُعدّ كلٌّ من whisper.cpp وfaster-whisper تطبيقين واسعَي الاستخدام لنموذج Whisper من OpenAI لتحويل الكلام إلى نص محليًا وبدون اتصال في عام 2026. فـwhisper.cpp هو منفذ نقي بلغة C/C++ يعمل على Apple Metal وCUDA وVulkan والمعالج — مما يجعله مثاليًا لأجهزة Apple Silicon والأنظمة المدمجة وتطبيقات الصوت في الوقت الفعلي. أما faster-whisper فهو مكتبة Python تستخدم CTranslate2 وهي، وفق ملف README الخاص بها، أسرع حتى 4 أضعاف من Whisper الأصلي بالدقة نفسها. يتناول هذا الدليل التثبيت ومعايير الأداء وإعداد النسخ في الوقت الفعلي والمقارنة المباشرة بين المنصات لمساعدتك في اختيار الأداة المناسبة لخط أنابيبك.',
     metaDescription:
       'faster-whisper أسرع حتى 4× من OpenAI Whisper، وwhisper.cpp يضيف دعم Apple Metal. أزمنة CPU مقابل GPU وVRAM وWER من معايير منشورة.',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-ar.webp',
@@ -5531,7 +5648,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           'نسخ دفعي ← faster-whisper. أفضل إنتاجية على GPU؛ معالجة دفعية غير متزامنة سهلة.',
           'دقة WER: يُتوقع أن تكون متقاربة جدًا — يستخدمان أوزان نموذج Whisper ذاتها (وقد يسبب التكميم وإعدادات فك الترميز فروقًا صغيرة).',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -5566,8 +5683,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cpp هو الخيار الطبيعي لتحويل الكلام إلى نص محليًا على Apple Silicon.** يستخدم المنفذ المكتوب بـC/C++ تقنيتي Core ML وApple Metal للتسريع، ويذكر ملف README أن مُرمِّز Core ML أسرع بأكثر من 3 أضعاف من التنفيذ على المعالج وحده (بحسب المطوّرين)، ولا يحتاج إلى Python.',
           '**كان faster-whisper أسرع على بطاقات NVIDIA في الاختبارات المنشورة التي وجدناها، ويناسب مسارات Python.** في اختبار README خفّض int8 استهلاك VRAM من 4708 MB (OpenAI Whisper بدقة fp16) إلى 2926 MB (large-v2 وRTX 3070 Ti، بحسب المطوّرين)؛ وقاس اختبار طرف ثالث على RTX 4070 Ti ما يعادل 23 ضعف الزمن الفعلي مقابل 15 ضعفًا لـwhisper.cpp CUDA (large-v3).',
           '**تستخدم كلتا الأداتين أوزان نموذج Whisper ذاتها من OpenAI.** لذلك يُفترض أن تكون الدقة متقاربة جدًا — يكمن الفرق أساسًا في أداء وقت التشغيل ومسار التكامل؛ ومع ذلك قد تنشأ فروق صغيرة في WER بسبب التكميم وإعدادات فك الترميز، ولم نقِسها.',
-          '**يوفر Whisper large-v3 أفضل دقة بمعدل 2.5% WER بالإنجليزية.** بالنسبة لمعظم حالات الاستخدام الإنتاجية، يوفر Whisper small (3.4% WER، 2 جيجابايت RAM) أو medium (2.9% WER، 5 جيجابايت RAM) توازنًا أفضل بين السرعة والدقة.',
-          '**النسخ في الوقت الفعلي ممكن مع كلتا الأداتين** — whisper.cpp عبر علامة `--stream`، وfaster-whisper عبر خط أنابيب VAD (الكشف عن نشاط الصوت) المدمج. يختلف مقدار تأخر النص عن الكلام الحي بحسب العتاد وحجم النموذج، ولم نقِسه.',
+          '**يوفر Whisper large-v3 أفضل دقة بمعدل 2.5% WER بالإنجليزية.** قيمة large-v3 تقريبية: ورقة Whisper البحثية لا تشمل large-v3. بالنسبة لمعظم حالات الاستخدام الإنتاجية، يوفر Whisper small (3.4% WER، 2 جيجابايت RAM) أو medium (2.9% WER، 5 جيجابايت RAM) توازنًا أفضل بين السرعة والدقة.',
+          '**النسخ في الوقت الفعلي ممكن مع كلتا الأداتين** — whisper.cpp عبر أداة `whisper-stream`، وfaster-whisper عبر خط أنابيب VAD (الكشف عن نشاط الصوت) المدمج. يختلف مقدار تأخر النص عن الكلام الحي بحسب العتاد وحجم النموذج، ولم نقِسه.',
           '**يعمل whisper.cpp على CPU وMetal وCUDA وVulkan** — مما يجعله الخيار الأكثر عملية للاستخدام المدمج متعدد المنصات (Raspberry Pi، إعدادات GPU على Windows، خوادم ARM). يوثّق faster-whisper دعم CPU وCUDA فقط (دون دعم Metal موثّق على Mac).',
           '**لـRaspberry Pi وLinux المدمج، whisper.cpp tiny/base على CPU** هو السقف العملي — وتفيد تقارير المجتمع بأن tiny وbase يعملان بسرعة الزمن الفعلي أو قريبًا منه على Pi 5 (لم نقِس ذلك بأنفسنا). كلاهما يتناسب مع نحو 1 جيجابايت RAM.',
         ],
@@ -5662,7 +5779,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**المعاملات:** ~756M — تقريبًا نصف 1.55B لـlarge-v3، يتناسب مع ~4 جيجابايت VRAM بدلًا من ~10 جيجابايت.',
           '**السرعة:** أسرع بـ6.3 أضعاف من large-v3 وفق بطاقة النموذج (زمن استجابة نسبي لا معامل زمن فعلي)، مع WER ضمن نحو 1% من large-v3 على الصوت الطويل.',
-          '**WER:** ~2.6% بالإنجليزية — أعلى بـ~0.1% فقط من 2.5% لـlarge-v3. في الممارسة العملية قد يصعب ملاحظة الفرق في الكلام الطبيعي، لكننا لم نختبر ذلك.',
+          '**WER:** تذكر بطاقة النموذج أن الدقة في الصوت الطويل تبقى ضمن نحو 1% من WER لنموذج large-v3. لم نختبر هذا الفارق.',
           '**التوافق:** يعمل مع faster-whisper بشكل أصيل (`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`). لـwhisper.cpp، حوّل إلى تنسيق GGML باستخدام سكريبت تحويل GGML لـdistil-whisper.',
           '**الأفضل لـ:** مهام النسخ الدفعي، ونشر الخوادم ذات VRAM المحدودة، وأي حالة استخدام تريد فيها جودة large-v3 بسرعة نموذج medium.',
           '**غير موصى به لـ:** النسخ متعدد اللغات — distil-large-v3 للإنجليزية فقط. للغات أخرى، استخدم large-v3 أو medium.',
@@ -5678,33 +5795,35 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**ميزة Apple Silicon:** يصدّر whisper.cpp النماذج بصيغة Core ML فيتيح الاستدلال على Apple Neural Engine. ويذكر README أن مُرمِّز Core ML أسرع بأكثر من 3 أضعاف من التنفيذ على المعالج وحده (بحسب المطوّرين).',
           '**التثبيت:** استنسخ المستودع، شغّل `make` (أو `cmake`). تتوفر ثنائيات مُجمَّعة مسبقًا للمنصات الشائعة. لا اعتماد على Python.',
           '**تنزيل النموذج:** `bash ./models/download-ggml-model.sh base.en` — ينزّل ملف النموذج بتنسيق GGML (~142 ميغابايت لـbase).',
-          '**مثال CLI:** `./main -m models/ggml-base.bin -f audio.wav` — ينسخ ملف WAV إلى الإخراج القياسي. أضف `-l ar` للعربية.',
-          '**وضع stream في الوقت الفعلي:** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — ينسخ من الميكروفون بأجزاء من 3 ثوانٍ.',
+          '**مثال CLI:** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — ينسخ ملف WAV إلى الإخراج القياسي. أضف `-l ar` للعربية.',
+          '**وضع stream في الوقت الفعلي:** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — ينسخ من الميكروفون بأجزاء من 3 ثوانٍ.',
           '**غلاف Python:** يوفر pywhispercpp ارتباط Python لـwhisper.cpp، مما يتيح الاستخدام في خطوط أنابيب Python دون التضحية بتسريع Metal.',
           '**VAD:** يدعم whisper.cpp اختياريًا الكشف عن نشاط الصوت Silero عبر `--vad` في `whisper-cli` (ويتطلب تنزيل نموذج VAD منفصل). ولا يزال وضع stream يتطلب ضبط معاملات `--step` و`--length` لحالة الاستخدام.',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp — أحدث إصدار وتحديثات',
         content:
-          '**أحدث إصدار من whisper.cpp هو v1.9.5، الصادر في 6 أكتوبر 2026.** يُزامن مكتبة ggml المضمَّنة مع v0.26.0 (أعمال على الواجهات الخلفية CUDA وVulkan وMetal وSYCL وOpenCL ونوى CPU)، ويضيف إصلاحات لـWhisper مثل استدعاء إلغاء أثناء اكتشاف اللغة وإصلاح تجاوز عدد صحيح في إزاحات المقاطع المتوازية. كما أصبح لدى whisper.cpp حزمة Debian رسمية (sid) (`whisper.cpp`، `libwhisper-dev`، `libwhisper1`)، إلى جانب حزمة Snap غير الرسمية. لا يزال أحدث إصدار موسوم من faster-whisper هو v1.2.1 (31 أكتوبر 2025)، لكن المستودع يُصان بنشاط: آخر التزام (commit) في 2 نوفمبر 2026 (تم التحقق في 3 نوفمبر 2026). لا يزال كلا وقتَي التشغيل يحمّلان أوزان OpenAI Whisper نفسها؛ ولا علم لنا بفئة نماذج جديدة غيّرت دقة النسخ في 2026.',
+          '**أحدث إصدار من whisper.cpp هو v1.9.6، المنشور في 23 نوفمبر 2026.** يأتي بعد v1.9.5 (6 أكتوبر 2026) بمزامنة مكتبة ggml وتحديثات للواجهات الخلفية، ويصلح إخراج الفيديو ذي التوقيت على مستوى الكلمة (`wts`) في أداة سطر الأوامر. كما أن whisper.cpp متاح كحزمة في Debian (testing وunstable) بأسماء `whisper.cpp` و`libwhisper-dev` و`libwhisper1`، إضافة إلى حزمة Snap غير رسمية. لا يزال أحدث إصدار موسوم من faster-whisper هو v1.2.1 (31 أكتوبر 2025)، لكن الفرع الرئيسي تلقى تحديثات حتى 12 نوفمبر 2026. يحمّل كلاهما أوزان Whisper نفسها من OpenAI، ولا نعلم بفئة نماذج جديدة غيّرت دقة النسخ في 2026.',
         items: [
+          '**whisper.cpp v1.9.6 (23 نوفمبر 2026):** مزامنة ggml مع تحديثات للواجهات الخلفية، منها ROCm/HIP وCUDA وVulkan وCPU، وإصلاح إخراج `wts` في أداة سطر الأوامر.',
           '**whisper.cpp v1.9.5 (6 أكتوبر 2026):** مزامنة ggml مع v0.26.0 (تحديثات نوى CUDA وVulkan وMetal وSYCL وOpenCL وWebGPU وCPU)، وإضافة استدعاء إلغاء أثناء اكتشاف اللغة، وإصلاح تجاوز عدد صحيح في إزاحات المقاطع المتوازية، وجعل واجهة CLI تُرجع رمز الخطأ الصحيح عند فشل ملف.',
           '**whisper.cpp v1.9.4 (11 سبتمبر 2026):** يُرجع الخادم الآن اللغة المكتشفة، ويُستدعى استدعاء المُرمِّز قبل الاكتشاف التلقائي للغة، وأُضيف Windows on ARM إلى مهمة الإصدار.',
           '**whisper.cpp v1.9.3 (20 أغسطس 2026):** مزامنة ggml مع v0.20.2، وتحسينات أداء عبر جميع الواجهات الخلفية، ودعم تكميم Metal TQ2_0، ونوى CUDA/SYCL مدمجة، وإصلاحات لـARM/WASI.',
@@ -5713,8 +5832,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5 (مايو 2026):** تحسينات على VAD المتدفق (الكشف عن نشاط الصوت)، وإصلاحات لتسريب معاملات الخادم وطوابع توقيت الرموز، وإصلاحات لتسرب الذاكرة في ارتباطات Ruby وVAD.',
           '**whisper.cpp v1.8.4 (19 مارس 2026):** أحدث مزامنة لـ`ggml` مع مكاسب أداء واسعة، وراية جديدة `-g` / `--gpu-device` (واختيار جهاز `GGML_CUDA`) لاختيار GPU، وإصلاحات لالتفاف مقاطع UTF-8.',
           '**VAD الأصيل مدمج الآن في whisper.cpp.** أضافت الإصدارات الأخيرة مسارًا أصيلًا للكشف عن نشاط الصوت، مما يقلّص ميزةً طالما تمتّع بها faster-whisper — وإن ظل تكامل Silero VAD في faster-whisper أجهز للاستخدام.',
-          '**faster-whisper v1.2.1 (31 أكتوبر 2025):** أحدث إصدار موسوم؛ يثبّته `pip install faster-whisper`. لا يوجد إصدار موسوم في 2026، لكن الفرع الرئيسي نشط: آخر التزام (2 نوفمبر 2026، تم التحقق في 3 نوفمبر) يصلح CI، والتزامات 16 أكتوبر 2026 تضيف تحققًا من المدخلات، مثل خطأ للغات التي لا يدعمها النموذج. أضاف v1.2.0 (أغسطس 2025) دعم distil-large-v3.5.',
-          '**CTranslate2 v4.8.4 (25 أكتوبر 2026):** أصدر محرك الاستدلال الذي يقوم عليه faster-whisper نسخة جديدة. تضيف حمايةً من تجاوز الأعداد الصحيحة عند حساب أحجام التنسورات، وإصلاحات لـConv1D على CPU ولتجاوز مقياس تكميم INT8 في صفوف الأوزان الصغيرة جدًا، وتنفيذًا تجريبيًا لتحويل النص إلى كلام دون اتصال (Drama 3). وكانت النسخة السابقة v4.8.3 (13 أكتوبر 2026) قد أضافت إصلاحات ROCm على Windows، وتحصينًا عند تحميل النموذج، وإصلاح قسمة على صفر في `align()` الخاصة بـWhisper عندما لا تحتوي النافذة على إطارات. ثم صدر v4.8.5 في 2 نوفمبر 2026 (تم التحقق في 3 نوفمبر 2026) بإصلاحات لدقة الانتباه في CUDA ودليل بناء لـWindows ROCm/HIP.',
+          '**faster-whisper v1.2.1 (31 أكتوبر 2025):** أحدث إصدار موسوم، ويثبّته `pip install faster-whisper`. لا يوجد إصدار موسوم في 2026، لكن الفرع الرئيسي نشط: تحديثات نوفمبر 2026 تصلح فحص نوع float32 وتتيح للنسخ على دفعات دون VAD قبول نافذة كاملة. أضاف v1.2.0 (أغسطس 2025) دعم distil-large-v3.5.',
+          '**CTranslate2 v4.9.3 (12 ديسمبر 2026):** يضيف محرك الاستدلال الذي يعتمد عليه faster-whisper مخصِّص ذاكرة اختياريًا بتخزين مؤقت للمعالج، ويتحقق من عدد الإطارات الممررة إلى `align()` في Whisper. أضاف v4.9.0 (10 نوفمبر 2026) واجهة Apple Metal (MPS) تجريبية، وجعل v4.9.1 (22 نوفمبر 2026) خيار `flash_attention` فعّالًا في مشفّر Whisper.',
           '**لا يوجد نموذج Whisper جديد بفئة دقة أعلى في 2026.** أحدث أوزان OpenAI متعددة اللغات تبقى large-v3-turbo (أكتوبر 2024؛ 809 مليون معامل، مُفكِّك مخفَّض من 32 إلى 4 طبقات، ترخيص MIT)، وهو يقايض خسارة صغيرة في الجودة بسرعة أعلى بكثير ويعمل في الأداتين. يبقى distil-large-v3 خيار السرعة للإنجليزية فقط. على حد علمنا، تحديثات وقتَي التشغيل تغييرات في بيئة التشغيل والأدوات، لا في الدقة.',
         ],
       },
@@ -5854,7 +5973,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             'المقياس': 'بث في الوقت الفعلي',
-            'whisper.cpp (large-v3)': 'نعم (علامة --stream) ✓',
+            'whisper.cpp (large-v3)': 'نعم (whisper-stream) ✓',
             'faster-whisper (large-v3)': 'نعم (خط أنابيب VAD)',
           },
           {
@@ -5956,12 +6075,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**ينسخ النسخ في الوقت الفعلي الصوتَ بأجزاء فور وصوله من الميكروفون، منتجًا نصًا مع تأخير قصير خلف الكلام.** كلتا الأداتين تدعم هذا، لكن مع موازنات مختلفة.',
         items: [
-          '**وضع stream في whisper.cpp:** شغّل `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. يعالج أجزاء من 3 ثوانٍ؛ يختلف التأخير بحسب العتاد والنموذج ولم نقِسه. لا Python مطلوب.',
+          '**وضع stream في whisper.cpp:** شغّل `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`. يعالج أجزاء من 3 ثوانٍ؛ يختلف التأخير بحسب العتاد والنموذج ولم نقِسه. لا Python مطلوب.',
           '**خط أنابيب VAD في faster-whisper:** استخدم `vad_filter=True` في `model.transcribe()`. يقسّم Silero VAD الصوت تلقائيًا عند حدود الصمت — أجزاء أكثر طبيعية من النوافذ ذات الطول الثابت.',
           '**زمن الاستجابة:** يختلف بحسب العتاد وحجم النموذج ولم نقِسه. عادةً تستجيب النماذج الأصغر مثل tiny أسرع، لكن بمعدل WER أعلى.',
           '**اختيار النموذج للوقت الفعلي:** small أو base هو النقطة المثلى العملية — سريع بما يكفي لمواكبة الكلام، ودقيق بما يكفي للصوت النظيف. تجنب large-v3 للوقت الفعلي ما لم يكن لديك GPU مخصص.',
-          '**إدخال الميكروفون:** يقرأ whisper.cpp الصوت الخام عبر SDL2 أو portaudio. يقرأ faster-whisper مصفوفات الصوت من أي مكتبة صوت Python (sounddevice، وpyaudio، وsoundfile).',
-          '**الاستقرار:** قد ينتج وضع stream في whisper.cpp رموزًا متكررة ("هلوسة" لحشوات قصيرة) عند الصمت. اقمعها بـ`--suppress-blank` و`--no-speech-threshold`.',
+          '**إدخال الميكروفون:** يلتقط `whisper-stream` الصوت عبر SDL2 (ابنِه مع `-DWHISPER_SDL2=ON`). أما faster-whisper فيقرأ مصفوفات صوتية من أي مكتبة Python (sounddevice، pyaudio، soundfile).',
+          '**التعامل مع الصمت:** قد ينتج وضع stream نصًا حشويًا متكررًا عند الصمت. جرّب وضع VAD في `whisper-stream` (`--step 0 --length 30000 -vth 0.6`) الذي ينسخ عند اكتشاف الكلام.',
         ],
       },
       appleSiliconSection: {
@@ -6013,7 +6132,7 @@ curl -L -o ggml-base.bin \\
           '**أثر ذلك على الذاكرة:** يخزّن float32 أربعة بايتات لكل معامل مقابل بايت واحد لـint8؛ وبحسب عدد المعاملات يحتاج large-v3 (1.55 مليار) إلى نحو 6 GB للأوزان وحدها — أكثر من 4 GB في GTX 970. يتسع small (244 مليون، نحو 1 GB بصيغة float32) بسهولة؛ أما medium (769 مليون، نحو 3 GB) فعلى الحد.',
           '**السرعة:** لم نختبر GTX 970، فلا توجد هنا قيمة مقيسة. توقّع إنتاجية float32 أقل بكثير من أرقام RTX 4070 Ti في هذا الدليل، وجرّب tiny وbase وsmall على صوتك أنت.',
           '**تحقق مما تدعمه بطاقتك:** تعرض `ctranslate2.get_supported_compute_types("cuda")` أنواع الحساب التي يقبلها CTranslate2 على بطاقتك.',
-          '**البدائل:** يعمل int8 على CPU (`device="cpu", compute_type="int8"`) على أي معالج x86 حديث، وتُعدّ نماذج GGML المكمّمة في whisper.cpp (مثل `ggml-large-v3-q5_0.bin`، نحو 3–4 GB) الطريقة المعتادة لإدخال نماذج أكبر في 4 GB — تحقق من بناء CUDA أو Vulkan على بطاقتك.',
+          '**البدائل:** يعمل int8 على المعالج (`device="cpu", compute_type="int8"`) على أي معالج x86 حديث، ونماذج GGML المكمّمة في whisper.cpp (مثل `ggml-large-v3-q5_0.bin`، نحو 1.1 GB على القرص) هي الطريقة المعتادة لملاءمة نماذج أكبر ضمن 4 GB. تحقق من بناء CUDA أو Vulkan على بطاقتك.',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -6029,7 +6148,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Whisper على Raspberry Pi 5: tiny وbase وsmall',
         content:
-          '**على Raspberry Pi 5، يشغّل whisper.cpp النموذجين tiny وbase في الزمن الفعلي للنسخ الحي، بينما يعمل نموذج small دون الزمن الفعلي ويُفضّل قصره على مهام الدُّفعات.** لا يملك معالج Pi 5 رباعي النوى Cortex-A76 مسار GPU قابلًا للاستخدام مع Whisper، لذا تجري كل عمليات الاستدلال على المعالج (ARM NEON). استخدم نماذج GGML المكمَّمة (`ggml-*-q5_0.bin`) لتقليل استخدام الذاكرة وتسريع الاستدلال.',
+          '**على Raspberry Pi 5 يشغّل whisper.cpp نموذجي tiny وbase في الوقت الفعلي للنسخ المباشر، بينما يعمل small أبطأ من الوقت الفعلي ويناسب المعالجة على دفعات.** لا يملك معالج Cortex-A76 رباعي الأنوية في Pi 5 مسار GPU صالحًا لـWhisper، لذا يجري الاستدلال كله على المعالج (ARM NEON). تقلل نماذج GGML المكمّمة (`ggml-*-q5_1.bin` لـtiny وbase وsmall) حجم الملف واستهلاك الذاكرة.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6044,7 +6163,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Whisper small على Pi 5:** بحسب التقارير أبطأ من الزمن الفعلي على المعالج (لم نقِسه، فأي توقيت تقريبي فقط). دقيق عند 3.4% WER (ورقة Whisper، LibriSpeech test-clean) لكنه بطيء جدًا للترجمة الحية — استخدمه للنسخ الليلي/الدُّفعي.',
           '**Whisper base على Pi 5:** بحسب التقارير نحو الزمن الفعلي مع تعدد الخيوط (`-t 4`)؛ وتختلف النتيجة بحسب البناء والتبريد والصوت. نقطة التوازن العملية للنسخ الحي على Pi، مع WER مقبول قدره 5.0%.',
           '**Whisper tiny على Pi 5:** الخيار الأسرع، وتفيد التقارير عمومًا بأنه يلائم الاستخدام الحي، على حساب WER أعلى قدره 7.6%. الأفضل للتعرّف على كلمة التنبيه والأوامر القصيرة.',
-          '**استخدم النماذج المكمَّمة:** `bash ./models/download-ggml-model.sh small-q5_0` يقلّص الذاكرة ويسرّع الاستدلال بخسارة دقة ضئيلة — أمر مهم على الذاكرة المشتركة في Pi 5.',
+          '**النماذج المكمّمة:** يقلص `bash ./models/download-ggml-model.sh small-q5_1` نموذج small إلى نحو 190 MB على القرص. لا يسرّع التكميم الاستدلال على المعالج دائمًا، فقِس على جهاز Pi لديك.',
           '**faster-whisper على Pi 5:** قابل للتثبيت (`pip install faster-whisper`، CPU int8) ومنافس لمهام الدُّفعات، لكن ثنائي C الأخف في whisper.cpp هو الخيار المضمَّن الأكثر شيوعًا.',
           '**الحرارة:** يجهد النسخ المستمر معالج Pi 5 بشدة — استخدم تبريدًا نشطًا لتجنّب خفض التردد الحراري الذي يقوّض هذه الأرقام.',
         ],
@@ -6124,10 +6243,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**عدم توافق إصدار CUDA:** تتطلب إصدارات faster-whisper الحالية cuBLAS لـCUDA 12 وcuDNN 9. إذا كنت عالقًا مع مكتبات أقدم فثبّت ctranslate2: `pip install --force-reinstall ctranslate2==4.4.0` (CUDA 12 مع cuDNN 8) أو `3.24.0` (CUDA 11 مع cuDNN 8). تحقق من إصدار CUDA بـ`nvcc --version`.',
           '**فشل تصدير نموذج Metal:** تأكد من تثبيت Xcode Command Line Tools — شغّل `xcode-select --install`. يتطلب سكريبت تصدير Core ML حزمة Python `coremltools`: `pip install coremltools`.',
-          '**هلوسة عند الصمت:** قد تنتج كلتا الأداتين رموزًا متكررة لحشوات قصيرة على أجزاء الصوت الصامتة. استخدم `--no-speech-threshold 0.6` في وضع stream في whisper.cpp، أو `vad_filter=True` في `model.transcribe()` من faster-whisper لتخطي الأجزاء الصامتة تلقائيًا.',
-          '**نفاد الذاكرة مع large-v3:** انتقل إلى تكميم int8 في faster-whisper (`compute_type="int8"`) — في اختبار README (large-v2) انخفض VRAM من نحو 4.5 جيجابايت (float16) إلى نحو 2.9 جيجابايت. وفي whisper.cpp استخدم النسخة المكمّمة من GGML (مثل `ggml-large-v3-q5_0.bin`) التي تخفض الذاكرة إلى ~3–4 جيجابايت.',
+          '**الهلوسة عند الصمت:** قد تكرر كلتا الأداتين كلمات حشو على الصوت الصامت. استخدم `--vad` (مع نموذج Silero VAD) أو `-nth` (عتبة انعدام الكلام) في `whisper-cli`، أو `vad_filter=True` في `model.transcribe()` في faster-whisper.',
+          '**نفاد الذاكرة مع large-v3:** انتقل إلى int8 في faster-whisper (`compute_type="int8"`)؛ ففي اختبار README (على large-v2) انخفضت VRAM من نحو 4.5 GB إلى نحو 2.9 GB. وفي whisper.cpp استخدم ملف GGML مكمّمًا مثل `ggml-large-v3-q5_0.bin` (نحو 1.1 GB على القرص؛ وقاس اختبار طرف ثالث على RTX 4090 ذروة VRAM بنحو 2.5 GB).',
           '**إخراج مشوَّه لصوت غير إنجليزي:** لا تستخدم نسخ `.en` من النموذج (tiny.en، base.en) للكلام غير الإنجليزي — فهي إنجليزية فقط. استخدم النماذج متعددة اللغات (base، وsmall، وmedium، وlarge-v3) وحدد اللغة صراحةً: `-l ar` في whisper.cpp أو `language="ar"` في faster-whisper.',
-          '**استدلال CPU بطيء:** تأكد من أن معالجك يدعم تعليمات AVX2 (المطلوبة للاستدلال المُحسَّن على CPU). تحقق بـ`grep avx2 /proc/cpuinfo` على Linux أو `sysctl machdep.cpu.features` على Mac. المعالجات دون AVX2 تعود إلى SIMD العام وستكون أبطأ بنسبة 2–3 أضعاف.',
+          '**استدلال CPU بطيء:** تأكد من أن معالجك يدعم تعليمات AVX2 (المطلوبة للاستدلال المُحسَّن على CPU). تحقق بـ`grep avx2 /proc/cpuinfo` على Linux أو `sysctl machdep.cpu.features` على Mac. المعالجات دون AVX2 تعود إلى SIMD العام وستكون أبطأ.',
         ],
       },
       faq: {
@@ -6136,11 +6255,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'هل توجد حزمة Debian أو apt لـ whisper.cpp؟',
-            a: 'نعم — أصبح لدى whisper.cpp حزمة Debian رسمية الآن (حاليًا في sid)، توفّر الملف التنفيذي `whisper.cpp` بالإضافة إلى `libwhisper-dev` و`libwhisper1` للربط كمكتبة مشتركة. لم تصل بعد إلى إصدارات Debian المستقرة أو مستودعات Ubuntu الافتراضية، لذا على معظم الأنظمة ستحتاج إلى استخدام sid أو البناء من المصدر. تتوفر أيضًا حزمة Snap غير رسمية (`sudo snap install whisper-cpp`) لـ Debian 9 فما فوق وUbuntu.',
+            a: 'نعم. whisper.cpp متاح كحزمة في Debian testing وunstable (الإصدار 1.9.6 عند تحديث هذه الصفحة)، ويوفر الملف التنفيذي `whisper.cpp` مع `libwhisper-dev` و`libwhisper1` للربط به كمكتبة مشتركة. على Debian stable خذ الحزمة من testing أو ابنِ من المصدر. وتتوفر أيضًا حزمة Snap غير رسمية (`sudo snap install whisper-cpp`).',
           },
           {
             q: 'كيف أتحقق من إصدار whisper.cpp المثبّت لديّ؟',
-            a: 'شغّل الملف التنفيذي المُجمَّع بدون أي وسائط أو مع `--help` — سيُطبع الإصدار في سطر العنوان. يمكنك أيضًا التحقق من الالتزام (commit) الدقيق عبر `git describe --tags` داخل المستودع المستنسخ، أو مقارنة تاريخ البناء لديك بملاحظات الإصدارات على github.com/ggml-org/whisper.cpp/releases لمعرفة ما إذا كنت متأخرًا عن الإصدار الحالي v1.9.5.',
+            a: 'شغّل `./build/bin/whisper-cli --version`. ويعرض `git describe --tags` داخل المستودع المستنسخ رقم الالتزام الدقيق؛ قارنه بـ[ملاحظات إصدارات whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases). الإصدار الحالي هو v1.9.6.',
           },
           {
             q: 'هل دقة النسخ متطابقة بين whisper.cpp وfaster-whisper؟',
@@ -6192,7 +6311,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'هل mlx-whisper أسرع من whisper.cpp على جهاز Mac؟',
-            a: 'يقول اختبار مستقل نعم بالنسبة إلى large-v3-turbo: قاس إعادة تشغيل Bill Mill في يناير 2026 نحو 13.1 ثانية لـmlx_whisper مقابل 26.7 ثانية لـwhisper.cpp على التسجيل الطويل نفسه، أي أسرع بنحو مرتين. وأظهر اختبار سرعة مجتمعي على مقطع قصير أن الاثنين متقاربان، مع استخدام whisper.cpp لـCore ML وتكميم q5_0. لم تُقارن أرقام M5 Pro في هذا الدليل بـMLX، فاختبر صوتك أنت قبل أن تختار.',
+            a: 'يقول اختبار مستقل نعم بالنسبة إلى large-v3-turbo: قاس إعادة تشغيل Bill Mill في يناير 2026 نحو 13.1 ثانية لـmlx_whisper مقابل 26.7 ثانية لـwhisper.cpp على التسجيل الطويل نفسه، أي أسرع بنحو مرتين. وأظهر اختبار سرعة مجتمعي على مقطع قصير أن الاثنين متقاربان، مع استخدام whisper.cpp لـCore ML وتكميم q5_0. لم نختبر MLX، لذا قِس على ملفاتك الصوتية قبل أن تختار.',
           },
           {
             q: 'هل faster-whisper أسرع من OpenAI Whisper؟',
@@ -6200,7 +6319,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'هل Whisper أسرع على GPU منه على CPU؟',
-            a: 'للنماذج الكبيرة نعم؛ أما الصغيرة فيكفيها المعالج غالبًا. في README الخاص بـfaster-whisper استغرق large-v2 على RTX 3070 Ti مدة 59 ثانية بدقة int8 لملف مدته 13 دقيقة، بينما استغرق النموذج small على معالج Intel Core i7-12700K مدة 1m42s بدقة int8 — نموذج مختلف وعتاد مختلف، فقارن الرتب العددية فقط. وفي اختبار طرف ثالث لـlarge-v3 على معالج Intel Core i5-13400F قيس whisper.cpp بـ15 ضعف الزمن الفعلي وfaster-whisper بـ2 ضعف. وبحسب تقارير المجتمع، يواكب tiny وbase الكلام المباشر على Raspberry Pi 5؛ ولم نقِس ذلك بأنفسنا.',
+            a: 'للنماذج الكبيرة نعم؛ أما الصغيرة فيكفيها المعالج غالبًا. في README الخاص بـfaster-whisper استغرق large-v2 على RTX 3070 Ti مدة 59 ثانية بدقة int8 لملف مدته 13 دقيقة، بينما استغرق النموذج small على معالج Intel Core i7-12700K مدة 1m42s بدقة int8 — نموذج مختلف وعتاد مختلف، فقارن الرتب العددية فقط. وفي اختبار طرف ثالث لـlarge-v3 على معالج Intel Core i5-13400F قيس whisper.cpp بـ15 ضعف الزمن الفعلي وfaster-whisper بـ2 ضعف. وبحسب تقارير المجتمع، يواكب tiny وbase الكلام المباشر على Raspberry Pi 5؛ ولم نقِس ذلك بأنفسنا. وفي اختبار آخر لطرف ثالث باستخدام whisper.cpp 1.9.6 على ملف إنجليزي مدته 10 دقائق، استغرق large-v3 ‏475 ثانية على خادم Intel Xeon بثماني أنوية افتراضية و23 ثانية على RTX 4090؛ واستغرق `small` ‏102 ثانية و11 ثانية ([computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)).',
+          },
+          {
+            q: 'ما هو faster-whisper؟',
+            a: 'faster-whisper مكتبة Python من SYSTRAN تشغّل نماذج Whisper للتعرف على الكلام من OpenAI على محرك الاستدلال CTranslate2، على المعالج أو على GPU من NVIDIA. يذكر ملف README أنها تنسخ أسرع من openai/whisper حتى 4 مرات بالدقة نفسها وبذاكرة أقل. أما whisper.cpp فهو نقل منفصل بلغة C/C++ للنماذج نفسها.',
+          },
+          {
+            q: 'هل يستطيع WhisperX محاذاة الترجمة كلمة بكلمة؟',
+            a: 'نعم. ينسخ [WhisperX](https://github.com/m-bain/whisperX) باستخدام faster-whisper ثم يجري محاذاة قسرية بنموذج wav2vec2 للحصول على توقيت لكل كلمة يمكن استخدامه في الترجمة؛ ويعرض `--highlight_words True` توقيت الكلمات في ملف .srt. لم يختبر PromptQuorum دقة هذا التوقيت، بما في ذلك على صوت تحويل النص إلى كلام.',
+          },
+          {
+            q: 'أيهما أصغر: ggml-large-v2-q5_0.bin أم large-v3-turbo؟',
+            a: 'ملف large-v2 المكمّم أصغر من turbo غير المكمّم: تذكر [ملفات نماذج whisper.cpp](https://huggingface.co/ggerganov/whisper.cpp/tree/main) نحو 1.08 GB لملف `ggml-large-v2-q5_0.bin`، و1.62 GB لملف `ggml-large-v3-turbo.bin`، و574 MB لملف `ggml-large-v3-turbo-q5_0.bin`. يملك turbo مفكك ترميز أصغر وهو أسرع بكثير من نماذج large. وفي اختبار لطرف ثالث كانت ملفات q5_0 أبطأ على المعالج من غير المكمّمة، فقِس على عتادك.',
           },
         ],
       },
@@ -6222,14 +6353,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[معايير README الخاصة بـfaster-whisper](https://github.com/SYSTRAN/faster-whisper#benchmark) — أزمنة GPU وCPU لملف مدته 13 دقيقة المستخدمة في المعيار المرجعي، ومتطلبات CUDA 12 / cuDNN 9 الحالية.',
           '[openai/whisper-large-v3-turbo على Hugging Face](https://huggingface.co/openai/whisper-large-v3-turbo) — بطاقة النموذج: 809 مليون معامل، 4 طبقات مُفكِّك، ترخيص MIT.',
           '[Bill Mill: معيار محدَّث لـmlx_whisper مقابل whisper.cpp](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — مقارنة مستقلة لأزمنة large-v3-turbo على Apple Silicon.',
-          '[إصدارات whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — ملاحظات الإصدارين v1.9.4 وv1.9.5.',
-          '[إصدارات CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — ملاحظات الإصدارات v4.8.3 وv4.8.4 وv4.8.5.',
+          '[إصدارات whisper.cpp](https://github.com/ggml-org/whisper.cpp/releases) — ملاحظات الإصدارات من v1.9.4 إلى v1.9.6.',
+          '[إصدارات CTranslate2](https://github.com/OpenNMT/CTranslate2/releases) — ملاحظات الإصدارات من v4.9.0 إلى v4.9.3.',
+          '[computingforgeeks: تشغيل whisper.cpp على Linux مع CUDA](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — قياسات طرف ثالث بين المعالج وRTX 4090 باستخدام whisper.cpp 1.9.6.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'قراءة ذات صلة',
         items: [
+          '[مراجعة whisper.cpp](/ar/power-local-llm/whisper-cpp-review) — التثبيت وأوامر CLI والترخيص بالتفصيل.',
+          '[مراجعة faster-whisper](/ar/power-local-llm/faster-whisper-review) — البديل المبني على CTranslate2.',
           '[TTS المحلي واستنساخ الصوت 2026: Piper مقابل Coqui مقابل XTTS v2](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — مكمّل TTS: حوّل النص المنسوخ مجددًا إلى صوت، بدون اتصال.',
           '[بناء مساعد صوتي كاملًا بدون اتصال في 2026](/ar/power-local-llm/build-local-voice-assistant-2026) — اربط Whisper STT بنموذج LLM محلي وPiper TTS في خط أنابيب صوتي كامل.',
           '[خط أنابيب AI متعدد الوسائط المحلي 2026](/ar/power-local-llm/local-multimodal-pipeline-voice-vision-text) — أضف نماذج رؤية جنبًا إلى جنب مع STT وTTS لحزمة محلية متعددة الوسائط كاملة.',
@@ -6257,13 +6391,13 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-14',
     dateModified: '2026-12-12',
-    lastFactChecked: '2026-11-02',
+    lastFactChecked: '2026-12-12',
     next_refresh_due: '2027-03-15',
     theme: 'Voice, Speech & Multimodal',
     title: 'Whisper.cpp vs faster-whisper 2026: 로컬 STT 벤치마크, 설정 및 GPU 가속',
     seoTitle: '로컬 STT 비교: whisper.cpp·faster-whisper',
     intro:
-      'whisper.cpp와 faster-whisper는 2026년 현재 OpenAI Whisper 모델을 기반으로 한 가장 주요한 두 가지 로컬 오프라인 음성 인식(STT) 구현체입니다. whisper.cpp는 Apple Metal, CUDA, Vulkan, CPU에서 동작하는 순수 C/C++ 포트로 — Apple Silicon, 임베디드 시스템, 실시간 음성 애플리케이션에 이상적입니다. faster-whisper는 CTranslate2를 활용하는 Python 라이브러리로, README에 따르면 같은 정확도에서 원본 Whisper보다 최대 4배 빠릅니다. 이 가이드에서는 설치 방법, 성능 벤치마크, 실시간 전사 설정, 그리고 플랫폼별 직접 비교를 통해 적합한 도구를 선택할 수 있도록 안내해 드립니다.',
+      'whisper.cpp와 faster-whisper는 2026년 현재 OpenAI Whisper 모델을 기반으로 한 널리 쓰이는 두 가지 로컬 오프라인 음성 인식(STT) 구현체입니다. whisper.cpp는 Apple Metal, CUDA, Vulkan, CPU에서 동작하는 순수 C/C++ 포트로 — Apple Silicon, 임베디드 시스템, 실시간 음성 애플리케이션에 이상적입니다. faster-whisper는 CTranslate2를 활용하는 Python 라이브러리로, README에 따르면 같은 정확도에서 원본 Whisper보다 최대 4배 빠릅니다. 이 가이드에서는 설치 방법, 성능 벤치마크, 실시간 전사 설정, 그리고 플랫폼별 직접 비교를 통해 적합한 도구를 선택할 수 있도록 안내해 드립니다.',
     metaDescription:
       '로컬 STT 모델 whisper.cpp·faster-whisper 비교: OpenAI Whisper 대비 최대 4배, CPU·GPU(Vulkan·Metal) 시간, WER, 실시간 전사.',
     heroImage: '/images/local-whisper-stt-comparison-2026-model-sizes-hero-ko.webp',
@@ -6318,7 +6452,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '배치 전사 → faster-whisper. GPU 처리량 우수; 간편한 비동기 배칭.',
           'WER 정확도: 매우 비슷할 것으로 예상 — 동일한 Whisper 모델 가중치 사용(양자화와 디코딩 설정에 따라 작은 차이가 생길 수 있음).',
         ],
-        updatedDate: '2026-11-02',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -6353,8 +6487,8 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**whisper.cpp는 Apple Silicon에서 로컬 STT를 쓸 때 자연스러운 선택입니다.** C/C++ 포트는 Core ML과 Apple Metal로 하드웨어 가속을 하며, README는 Core ML 인코더가 CPU 전용 실행보다 3배 넘게 빠르다고 밝힙니다(개발자 공개 수치). Python도 필요하지 않습니다.',
           '**확인한 공개 테스트에서 faster-whisper는 NVIDIA GPU에서 더 빨랐고 Python 파이프라인에도 잘 맞습니다.** README 테스트에서 int8은 VRAM을 4708 MB(OpenAI Whisper fp16)에서 2926 MB(large-v2, RTX 3070 Ti, 개발자 공개 수치)로 줄였고, 제3자 RTX 4070 Ti 테스트는 large-v3에서 실시간 대비 23배, whisper.cpp CUDA는 15배로 측정했습니다.',
           '**두 도구 모두 동일한 OpenAI Whisper 모델 가중치를 사용합니다.** 따라서 정확도는 매우 비슷할 것이며, 차이는 주로 런타임 성능과 통합 방식에 있습니다. 양자화와 디코딩 설정으로 인한 작은 WER 차이는 여전히 생길 수 있으며, 이는 자체 측정하지 않았습니다.',
-          '**Whisper large-v3는 영어에서 2.5% WER로 최고의 정확도를 제공합니다.** 대부분의 프로덕션 사용 사례에서는 Whisper small(3.4% WER, 2GB RAM) 또는 medium(2.9% WER, 5GB RAM)이 속도와 정확도 사이에서 더 나은 균형을 제공합니다.',
-          '**실시간 전사는 두 도구 모두로 달성 가능합니다** — whisper.cpp는 `--stream` 플래그를 통해, faster-whisper는 내장 VAD(음성 활동 감지) 파이프라인을 통해 지원합니다. 텍스트가 라이브 음성보다 얼마나 지연되는지는 하드웨어와 모델 크기에 따라 다르며, 자체 측정은 하지 않았습니다.',
+          '**Whisper large-v3는 영어에서 2.5% WER로 최고의 정확도를 제공합니다.** large-v3 수치는 근사값입니다. Whisper 논문은 large-v3를 다루지 않습니다. 대부분의 프로덕션 사용 사례에서는 Whisper small(3.4% WER, 2GB RAM) 또는 medium(2.9% WER, 5GB RAM)이 속도와 정확도 사이에서 더 나은 균형을 제공합니다.',
+          '**실시간 전사는 두 도구 모두로 달성 가능합니다** — whisper.cpp는 `whisper-stream` 도구를 통해, faster-whisper는 내장 VAD(음성 활동 감지) 파이프라인을 통해 지원합니다. 텍스트가 라이브 음성보다 얼마나 지연되는지는 하드웨어와 모델 크기에 따라 다르며, 자체 측정은 하지 않았습니다.',
           '**whisper.cpp는 CPU, Metal, CUDA, Vulkan에서 동작합니다** — 크로스 플랫폼 임베디드 사용(Raspberry Pi, Windows GPU 구성, ARM 서버)을 위한 가장 현실적인 옵션입니다. faster-whisper는 CPU와 CUDA만 문서화합니다(Mac의 Metal 지원은 문서에 없음).',
           '**Raspberry Pi 5 및 임베디드 Linux에서는 CPU의 whisper.cpp tiny와 base**가 실시간을 처리할 수 있는 모델입니다. tiny는 실시간보다 여유 있게 빠르고, base는 `-t 4`에서 실시간 수준입니다. small 모델(WER 3.4%)은 Pi 5에서 실시간보다 느려 배치 작업에 가장 적합합니다. 모든 추론은 CPU(ARM NEON)에서 이루어지며, Pi에는 Whisper용으로 쓸 만한 GPU 경로가 없습니다. 이 Pi 5 수치는 커뮤니티 보고에 따른 것이며 자체 측정이 아닙니다.',
         ],
@@ -6449,7 +6583,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**파라미터:** ~756M — large-v3의 1.55B의 약 절반, ~10GB 대신 ~4GB VRAM에 수용됩니다.',
           '**속도:** 모델 카드 기준 large-v3보다 6.3배 빠릅니다(상대 지연 시간이며 실시간 배율이 아닙니다). 긴 오디오에서 WER은 large-v3의 약 1% 이내입니다.',
-          '**WER:** 영어에서 ~2.6% — large-v3의 2.5%보다 단 ~0.1% 높습니다. 일반적인 음성에서는 차이를 알아차리기 어려울 수 있지만, 직접 시험하지는 않았습니다.',
+          '**WER:** 모델 카드에 따르면 긴 오디오에서 large-v3와의 WER 차이는 약 1% 이내입니다. 당사는 이 차이를 테스트하지 않았습니다.',
           '**호환성:** faster-whisper에서 네이티브로 동작합니다(`WhisperModel("distil-large-v3", device="cuda", compute_type="int8")`). whisper.cpp의 경우, distil-whisper의 GGML 변환 스크립트를 사용하여 GGML 형식으로 변환하십시오.',
           '**최적 사용 사례:** 배치 전사 작업, VRAM이 제한된 서버 배포, large-v3 품질을 medium 모델 속도로 원하는 모든 사용 사례.',
           '**비권장 사용 사례:** 다국어 전사 — distil-large-v3는 영어 전용입니다. 다른 언어의 경우 large-v3 또는 medium을 사용하십시오.',
@@ -6465,33 +6599,35 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Apple Silicon의 장점:** whisper.cpp는 모델을 Core ML 형식으로 내보내 Apple Neural Engine에서 추론할 수 있습니다. README는 Core ML 인코더가 CPU 전용 실행보다 3배 넘게 빠르다고 밝힙니다(개발자 공개 수치).',
           '**설치:** 저장소를 클론하고 `make`(또는 `cmake`)를 실행합니다. 일반 플랫폼용 사전 빌드된 바이너리가 제공됩니다. Python 의존성 없음.',
           '**모델 다운로드:** `bash ./models/download-ggml-model.sh base.en` — GGML 형식의 모델 파일을 다운로드합니다(base의 경우 ~142MB).',
-          '**CLI 예시:** `./main -m models/ggml-base.bin -f audio.wav` — WAV 파일을 표준 출력으로 전사합니다. 한국어는 `-l ko`를 추가하십시오.',
-          '**실시간 스트림 모드:** `./stream -m models/ggml-base.bin --step 3000 --length 10000` — 마이크에서 3초 청크 단위로 전사합니다.',
+          '**CLI 예시:** `./build/bin/whisper-cli -m models/ggml-base.bin -f audio.wav` — WAV 파일을 표준 출력으로 전사합니다. 한국어는 `-l ko`를 추가하십시오.',
+          '**실시간 스트림 모드:** `./build/bin/whisper-stream -m models/ggml-base.bin --step 3000 --length 10000` — 마이크에서 3초 청크 단위로 전사합니다.',
           '**Python 래퍼:** pywhispercpp은 whisper.cpp를 위한 Python 바인딩을 제공하여, Metal 가속을 희생하지 않고 Python 파이프라인에서 사용할 수 있게 합니다.',
           '**VAD:** whisper.cpp는 `whisper-cli`의 `--vad` 옵션으로 Silero 음성 활동 감지를 선택적으로 사용할 수 있습니다(별도의 VAD 모델 다운로드 필요). 스트림 모드는 사용 사례에 따라 여전히 `--step` 및 `--length` 파라미터를 조정해야 합니다.',
         ],
         codeBlock: `# Build from source (macOS / Linux)
 git clone https://github.com/ggerganov/whisper.cpp
 cd whisper.cpp
-make -j4
+cmake -B build && cmake --build build -j --config Release
 
 # Download a model
 bash ./models/download-ggml-model.sh large-v3
 
 # Transcribe a file
-./main -m models/ggml-large-v3.bin -f recording.wav
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav
 
 # Enable Metal on Apple Silicon (Core ML)
-make -j4 WHISPER_COREML=1
-./main -m models/ggml-large-v3-encoder.mlmodelc -f recording.wav`,
+./models/generate-coreml-model.sh large-v3
+cmake -B build -DWHISPER_COREML=1 && cmake --build build -j --config Release
+./build/bin/whisper-cli -m models/ggml-large-v3.bin -f recording.wav`,
         codeLanguage: 'bash',
       },
       whatsNew: {
         id: 'whats-new',
         title: 'whisper.cpp 최신 버전 및 업데이트',
         content:
-          '**whisper.cpp의 최신 릴리스는 2026년 10월 6일에 공개된 v1.9.5입니다.** 번들된 ggml 라이브러리를 v0.26.0으로 동기화하며(CUDA, Vulkan, Metal, SYCL, OpenCL, CPU 커널 백엔드 작업), 언어 감지 중 중단 콜백과 병렬 청크 오프셋의 정수 오버플로 수정 같은 Whisper 수정이 포함됩니다. whisper.cpp는 비공식 Snap과 별개로 Debian 공식 패키지(sid, `whisper.cpp` / `libwhisper-dev` / `libwhisper1`)로도 제공됩니다. faster-whisper의 최신 태그 릴리스는 여전히 v1.2.1(2025년 10월 31일)이지만 저장소는 활발히 관리되고 있으며, 가장 최근 커밋은 2026년 11월 2일입니다(2026년 11월 3일 확인). 두 런타임 모두 동일한 OpenAI Whisper 가중치를 불러오며, 2026년에 전사 정확도를 바꾼 새로운 모델 계열은 파악하지 못했습니다.',
+          '**whisper.cpp의 최신 버전은 2026년 11월 23일에 공개된 v1.9.6입니다.** v1.9.5(2026년 10월 6일)의 후속으로 ggml 라이브러리 동기화와 백엔드 업데이트를 포함하며, 명령줄 도구의 단어 타임스탬프 영상 출력(`wts`)도 수정했습니다. whisper.cpp는 Debian(testing, unstable)에 `whisper.cpp`, `libwhisper-dev`, `libwhisper1`로 패키징되어 있고 비공식 Snap도 있습니다. faster-whisper의 최신 태그 릴리스는 여전히 v1.2.1(2025년 10월 31일)이지만 main 브랜치에는 2026년 11월 12일까지 커밋이 있었습니다. 두 도구는 동일한 OpenAI Whisper 가중치를 사용하며, 2026년에 전사 정확도를 바꾼 새로운 모델 계열은 당사가 아는 한 없습니다.',
         items: [
+          '**whisper.cpp v1.9.6(2026년 11월 23일):** ggml을 동기화하고 ROCm/HIP, CUDA, Vulkan, CPU 커널 등 백엔드를 업데이트했으며 명령줄 도구의 `wts` 출력을 수정했습니다.',
           '**whisper.cpp v1.9.5(2026년 10월 6일):** ggml을 v0.26.0으로 동기화(CUDA, Vulkan, Metal, SYCL, OpenCL, WebGPU, CPU 커널 업데이트), 언어 감지 중 중단 콜백 추가, 병렬 청크 오프셋의 정수 오버플로 수정, 파일 처리 실패 시 CLI가 올바른 오류 코드를 반환하도록 수정.',
           '**whisper.cpp v1.9.4(2026년 9월 11일):** 서버가 감지된 언어를 반환하고, 인코더 콜백이 언어 자동 감지 전에 호출되며, 릴리스 작업에 Windows on ARM이 추가되었습니다.',
           '**whisper.cpp v1.9.3(2026년 8월 20일):** ggml을 v0.20.2로 동기화하여 전 백엔드 성능 개선, Metal TQ2_0 양자화 지원, 융합 CUDA/SYCL 커널, ARM/WASI 수정.',
@@ -6500,8 +6636,8 @@ make -j4 WHISPER_COREML=1
           '**whisper.cpp v1.8.5(2026년 5월):** 스트리밍 VAD(음성 활동 감지) 개선, 서버 파라미터 누수 및 토큰 타임스탬프 수정, Ruby 및 VAD 바인딩의 메모리 누수 수정.',
           '**whisper.cpp v1.8.4(2026년 3월 19일):** 폭넓은 성능 향상을 담은 최신 `ggml` 동기화, GPU를 선택하는 새 `-g` / `--gpu-device` 플래그(및 `GGML_CUDA` 장치 선택), UTF-8 세그먼트 줄바꿈 수정.',
           '**네이티브 VAD가 whisper.cpp에 내장되었습니다.** 최근 릴리스에 네이티브 음성 활동 감지 경로가 추가되어 오랜 faster-whisper의 강점이 줄었습니다. 다만 faster-whisper의 Silero VAD 통합이 여전히 더 바로 쓰기 쉽습니다.',
-          '**faster-whisper v1.2.1(2025년 10월 31일):** 최신 태그 릴리스이며 `pip install faster-whisper`로 설치됩니다. 2026년에 태그 릴리스는 없지만 메인 브랜치는 활발합니다. 최신 커밋(2026년 11월 2일, 11월 3일 확인)은 CI 수정이며, 2026년 10월 16일 커밋에서 모델이 지원하지 않는 언어에 대한 오류 같은 입력 검증이 추가되었습니다. v1.2.0(2025년 8월)에서 distil-large-v3.5 지원이 추가되었습니다.',
-          '**CTranslate2 v4.8.4(2026년 10월 25일):** faster-whisper 아래의 추론 엔진이 새 버전을 릴리스했습니다. 텐서 크기 계산에서의 정수 오버플로 방지, 가중치 행이 매우 작을 때의 CPU Conv1D 및 INT8 양자화 스케일 오버플로 수정, 실험적인 오프라인 음성 합성(Drama 3) 구현이 추가되었습니다. 직전 버전인 v4.8.3(2026년 10월 13일)에서는 Windows ROCm 수정, 모델 로드 시 방어 강화, 윈도에 프레임이 없을 때 Whisper `align()`의 0으로 나누기 오류 수정이 포함되었습니다. 이후 v4.8.5가 2026년 11월 2일에 공개되었으며(11월 3일 확인), CUDA 어텐션 정밀도 수정과 Windows ROCm/HIP 빌드 가이드가 포함됩니다.',
+          '**faster-whisper v1.2.1(2025년 10월 31일):** 최신 태그 릴리스이며 `pip install faster-whisper`로 설치됩니다. 2026년에는 태그 릴리스가 없지만 main 브랜치는 활발합니다. 2026년 11월 커밋은 float32 타입 검사를 고치고, VAD 없는 배치 전사가 전체 창 하나를 받을 수 있게 했습니다. v1.2.0(2025년 8월)은 distil-large-v3.5 지원을 추가했습니다.',
+          '**CTranslate2 v4.9.3(2026년 12월 12일):** faster-whisper의 추론 엔진에 선택형 CPU 캐싱 할당자가 추가되고 Whisper `align()`에 전달하는 프레임 수를 검증합니다. v4.9.0(2026년 11월 10일)은 실험적 Apple Metal(MPS) 백엔드를 추가했고, v4.9.1(2026년 11월 22일)은 Whisper 인코더에서 `flash_attention`이 실제로 작동하게 했습니다.',
           '**2026년에는 정확도 등급의 새 Whisper 모델이 없습니다.** OpenAI의 최신 다국어 가중치는 여전히 large-v3-turbo(2024년 10월, 809M 파라미터, 디코더를 32층에서 4층으로 축소, MIT 라이선스)이며, 약간의 품질 저하를 감수하고 훨씬 높은 속도를 얻고 두 도구 모두에서 동작합니다. distil-large-v3는 영어 전용 속도 옵션으로 남아 있습니다. 우리가 아는 한 두 런타임의 업데이트는 런타임과 도구의 변경이지 정확도 변경이 아닙니다.',
         ],
       },
@@ -6641,7 +6777,7 @@ curl -L -o ggml-base.bin \\
           },
           {
             '지표': '실시간 스트리밍',
-            'whisper.cpp (large-v3)': '예 (--stream 플래그) ✓',
+            'whisper.cpp (large-v3)': '예 (whisper-stream) ✓',
             'faster-whisper (large-v3)': '예 (VAD 파이프라인)',
           },
           {
@@ -6743,12 +6879,12 @@ curl -L -o ggml-base.bin \\
         content:
           '**실시간 전사는 마이크에서 들어오는 오디오를 청크 단위로 처리하여 음성보다 약간 지연된 텍스트를 생성합니다.** 두 도구 모두 이를 지원하지만, 서로 다른 트레이드오프가 있습니다.',
         items: [
-          '**whisper.cpp 스트림 모드:** `./stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`를 실행합니다. 3초 청크를 처리하며, 지연 시간은 하드웨어와 모델에 따라 다르고 자체 측정은 하지 않았습니다. Python 불필요.',
+          '**whisper.cpp 스트림 모드:** `./build/bin/whisper-stream -m models/ggml-small.bin --step 3000 --length 10000 -t 4`를 실행합니다. 3초 청크를 처리하며, 지연 시간은 하드웨어와 모델에 따라 다르고 자체 측정은 하지 않았습니다. Python 불필요.',
           '**faster-whisper VAD 파이프라인:** `model.transcribe()`에서 `vad_filter=True`를 사용합니다. Silero VAD가 침묵 경계에서 자동으로 오디오를 세그먼트화합니다 — 고정 길이 창보다 더 자연스러운 청크.',
           '**지연 시간:** 하드웨어와 모델 크기에 따라 다르며 자체 측정은 하지 않았습니다. tiny와 같은 작은 모델은 대체로 응답이 빠르지만 WER은 더 높습니다.',
           '**실시간용 모델 선택:** small 또는 base가 실질적인 최적 지점입니다 — 음성을 따라가기에 충분히 빠르고, 깨끗한 오디오에 대해 충분히 정확합니다. 전용 GPU가 없는 한 실시간에서 large-v3는 피하십시오.',
-          '**마이크 입력:** whisper.cpp는 SDL2 또는 portaudio를 통해 원시 오디오를 읽습니다. faster-whisper는 모든 Python 오디오 라이브러리(sounddevice, pyaudio, soundfile)에서 오디오 배열을 읽습니다.',
-          '**안정성:** whisper.cpp의 스트림 모드는 침묵 중에 반복 채움 토큰("환각")을 생성할 수 있습니다. `--suppress-blank`와 `--no-speech-threshold`로 억제하십시오.',
+          '**마이크 입력:** `whisper-stream`은 SDL2로 오디오를 캡처합니다(`-DWHISPER_SDL2=ON`으로 빌드). faster-whisper는 Python 오디오 라이브러리(sounddevice, pyaudio, soundfile)의 배열을 읽습니다.',
+          '**침묵 처리:** 스트림 모드는 침묵 구간에서 반복되는 채움 문구를 출력할 수 있습니다. 음성이 감지될 때 전사하는 `whisper-stream`의 VAD 모드(`--step 0 --length 30000 -vth 0.6`)를 사용해 보십시오.',
         ],
       },
       appleSiliconSection: {
@@ -6800,7 +6936,7 @@ curl -L -o ggml-base.bin \\
           '**메모리에 미치는 영향:** float32는 파라미터당 4바이트로 int8의 1바이트보다 큽니다. 파라미터 수로 계산하면 large-v3(1.55B)는 가중치만으로 약 6 GB가 필요하여 GTX 970의 4 GB를 넘습니다. small(244M, float32로 약 1 GB)은 여유 있게 들어가고 medium(769M, 약 3 GB)은 빠듯합니다.',
           '**속도:** GTX 970을 벤치마크하지 않았으므로 여기에는 실측값이 없습니다. 이 가이드의 RTX 4070 Ti 수치보다 훨씬 낮은 float32 처리량을 예상하시고, tiny, base, small을 직접 가진 오디오로 테스트하십시오.',
           '**GPU가 지원하는 타입 확인:** `ctranslate2.get_supported_compute_types("cuda")`는 CTranslate2가 해당 카드에서 허용하는 연산 타입을 나열합니다.',
-          '**대안:** CPU int8(`device="cpu", compute_type="int8"`)은 최신 x86 CPU 어디에서나 동작하며, whisper.cpp의 양자화 GGML 모델(예: `ggml-large-v3-q5_0.bin`, 약 3~4 GB)은 더 큰 모델을 4 GB에 맞추는 일반적인 방법입니다. 사용 중인 카드에서 CUDA 또는 Vulkan 빌드를 확인하십시오.',
+          '**대안:** CPU int8(`device="cpu", compute_type="int8"`)은 최신 x86 CPU라면 작동하며, 더 큰 모델을 4 GB에 넣을 때는 보통 whisper.cpp의 양자화 GGML 모델(예: `ggml-large-v3-q5_0.bin`, 디스크 약 1.1 GB)을 사용합니다. 사용하시는 카드에서 CUDA 또는 Vulkan 빌드를 확인하십시오.',
         ],
         codeBlock: `import ctranslate2
 from faster_whisper import WhisperModel
@@ -6816,7 +6952,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'raspberry-pi-5',
         title: 'Raspberry Pi 5의 Whisper: tiny, base, small',
         content:
-          '**Raspberry Pi 5에서 whisper.cpp는 tiny와 base 모델을 실시간 전사에 사용할 수 있지만, small 모델은 실시간보다 느리므로 배치 작업에 쓰는 것이 좋습니다.** Pi 5의 쿼드코어 Cortex-A76에는 Whisper용으로 쓸 만한 GPU 경로가 없어 모든 추론이 CPU(ARM NEON)에서 이루어집니다. 양자화 GGML 모델(`ggml-*-q5_0.bin`)을 사용하면 메모리 사용량이 줄고 추론이 빨라집니다.',
+          '**Raspberry Pi 5에서 whisper.cpp의 tiny와 base 모델은 실시간 라이브 전사가 가능하고, small 모델은 실시간보다 느려 배치 작업에 적합합니다.** Pi 5의 쿼드코어 Cortex-A76에는 Whisper용으로 쓸 수 있는 GPU 경로가 없어 모든 추론이 CPU(ARM NEON)에서 이루어집니다. 양자화 GGML 모델(tiny, base, small은 `ggml-*-q5_1.bin`)은 파일 크기와 메모리 사용량을 줄입니다.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6831,7 +6967,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '**Pi 5의 Whisper small:** CPU에서 실시간보다 느리다고 보고됩니다(자체 측정은 하지 않았으므로 시간은 참고용입니다). WER 3.4%(Whisper 논문, LibriSpeech test-clean)로 정확하지만 라이브 자막에는 너무 느리므로 야간/배치 전사에 사용하십시오.',
           '**Pi 5의 Whisper base:** 멀티스레딩(`-t 4`)으로 대략 실시간 수준이라고 보고되며, 빌드·냉각·오디오에 따라 결과가 달라집니다. WER 5.0%를 허용할 수 있다면 Pi에서 실시간 전사에 가장 현실적인 선택입니다.',
           '**Pi 5의 Whisper tiny:** 가장 빠른 옵션으로, 일반적으로 실시간 사용이 가능하다고 보고되지만 WER이 7.6%로 높습니다. 웨이크 워드와 짧은 명령 인식에 적합합니다.',
-          '**양자화 모델 사용:** `bash ./models/download-ggml-model.sh small-q5_0`은 정확도 손실을 최소화하면서 RAM을 줄이고 추론을 빠르게 합니다. Pi 5의 공유 메모리에서는 중요합니다.',
+          '**양자화 모델:** `bash ./models/download-ggml-model.sh small-q5_1`을 쓰면 small 모델이 디스크에서 약 190 MB가 됩니다. 양자화가 CPU 추론을 항상 빠르게 하지는 않으므로 Pi에서 직접 측정하십시오.',
           '**Pi 5의 faster-whisper:** 설치할 수 있고(`pip install faster-whisper`, CPU int8) 배치 작업에서는 경쟁력이 있지만, 임베디드에서는 더 가벼운 C 바이너리인 whisper.cpp가 더 흔한 선택입니다.',
           '**발열:** 지속적인 전사는 Pi 5 CPU에 큰 부하를 주므로, 이 수치가 떨어지는 열 스로틀링을 피하려면 능동 냉각을 사용하십시오.',
         ],
@@ -6911,10 +7047,10 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         items: [
           '**CUDA 버전 불일치:** 현재의 faster-whisper 릴리스에는 CUDA 12용 cuBLAS와 cuDNN 9가 필요합니다. 오래된 라이브러리에 묶여 있다면 ctranslate2를 고정하십시오: `pip install --force-reinstall ctranslate2==4.4.0`(CUDA 12와 cuDNN 8) 또는 `3.24.0`(CUDA 11과 cuDNN 8). CUDA 버전은 `nvcc --version`으로 확인하십시오.',
           '**Metal 모델 내보내기 실패:** Xcode Command Line Tools가 설치되어 있는지 확인하십시오 — `xcode-select --install`을 실행합니다. Core ML 내보내기 스크립트는 `coremltools` Python 패키지가 필요합니다: `pip install coremltools`.',
-          '**침묵 중 환각:** 두 도구 모두 음성이 없는 오디오 세그먼트에서 반복 채움 토큰을 생성할 수 있습니다. whisper.cpp 스트림 모드에서는 `--no-speech-threshold 0.6`을, faster-whisper의 `model.transcribe()`에서는 `vad_filter=True`를 사용하여 자동으로 음성이 없는 세그먼트를 건너뛰십시오.',
-          '**large-v3에서 메모리 부족:** faster-whisper에서 int8 양자화로 전환하십시오(`compute_type="int8"`). README 테스트(large-v2)에서 VRAM이 약 4.5GB(float16)에서 약 2.9GB로 줄었습니다. whisper.cpp에서는 양자화된 GGML 변형(예: `ggml-large-v3-q5_0.bin`)을 쓰면 메모리가 약 3~4GB로 줄어듭니다.',
+          '**침묵 구간의 환각:** 두 도구 모두 무음 오디오에서 채움 토큰을 반복할 수 있습니다. `whisper-cli`에서는 `--vad`(Silero VAD 모델 필요) 또는 `-nth`(무음 판정 임계값)를, faster-whisper에서는 `model.transcribe()`의 `vad_filter=True`를 사용하십시오.',
+          '**large-v3 메모리 부족:** faster-whisper에서는 int8 양자화(`compute_type="int8"`)로 전환하십시오. README 테스트(large-v2)에서 VRAM이 약 4.5 GB에서 약 2.9 GB로 줄었습니다. whisper.cpp에서는 `ggml-large-v3-q5_0.bin` 같은 양자화 GGML 파일을 사용하십시오(디스크 약 1.1 GB, 제3자 RTX 4090 테스트의 최대 VRAM은 약 2.5 GB).',
           '**영어가 아닌 오디오에서 알아볼 수 없는 출력:** 영어가 아닌 음성에 `.en` 모델 변형(tiny.en, base.en)을 사용하지 마십시오 — 이것들은 영어 전용입니다. 다국어 모델(base, small, medium, large-v3)을 사용하고 언어를 명시적으로 지정하십시오: whisper.cpp에서 `-l ko` 또는 faster-whisper에서 `language="ko"`.',
-          '**느린 CPU 추론:** CPU가 AVX2 명령어를 지원하는지 확인하십시오(최적화된 CPU 추론에 필요). Linux에서 `grep avx2 /proc/cpuinfo` 또는 Mac에서 `sysctl machdep.cpu.features`로 확인하십시오. AVX2 없는 CPU는 일반 SIMD로 폴백되어 2–3배 느립니다.',
+          '**느린 CPU 추론:** CPU가 AVX2 명령어를 지원하는지 확인하십시오(최적화된 CPU 추론에 필요). Linux에서 `grep avx2 /proc/cpuinfo` 또는 Mac에서 `sysctl machdep.cpu.features`로 확인하십시오. AVX2 없는 CPU는 일반 SIMD로 폴백되어 더 느립니다.',
         ],
       },
       faq: {
@@ -6923,11 +7059,11 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         faqs: [
           {
             q: 'whisper.cpp용 Debian 또는 apt 패키지가 있습니까?',
-            a: '예 — whisper.cpp는 이제 Debian(현재 sid)에 공식 패키지로 제공되며, `whisper.cpp` 바이너리와 함께 공유 라이브러리로 링크할 수 있는 `libwhisper-dev`, `libwhisper1`도 제공합니다. 아직 Debian 안정 버전이나 Ubuntu 기본 저장소에는 도달하지 않았으므로, 대부분의 시스템에서는 여전히 sid를 사용하거나 소스에서 빌드해야 합니다. 소스 빌드를 원하지 않는다면 Debian 9 이상과 Ubuntu용 비공식 Snap(`sudo snap install whisper-cpp`)도 사용할 수 있습니다.',
+            a: '있습니다. whisper.cpp는 Debian testing과 unstable에 패키징되어 있으며(이 페이지 업데이트 시점 1.9.6 버전), `whisper.cpp` 실행 파일과 공유 라이브러리로 링크할 수 있는 `libwhisper-dev`, `libwhisper1`을 제공합니다. Debian stable에서는 testing에서 가져오거나 소스에서 빌드해야 합니다. 비공식 Snap(`sudo snap install whisper-cpp`)도 있습니다.',
           },
           {
             q: '설치된 whisper.cpp 버전은 어떻게 확인합니까?',
-            a: '컴파일된 바이너리를 인자 없이 또는 `--help`와 함께 실행하면 배너 줄에 버전이 출력됩니다. 클론한 저장소 안에서 `git describe --tags`로 정확한 커밋을 확인하거나, 빌드 날짜를 github.com/ggml-org/whisper.cpp/releases의 릴리스 노트와 비교해 현재 버전인 v1.9.5보다 뒤처졌는지 확인할 수도 있습니다.',
+            a: '`./build/bin/whisper-cli --version`을 실행하십시오. 복제한 저장소에서 `git describe --tags`로 정확한 커밋을 확인하고 [whisper.cpp 릴리스 노트](https://github.com/ggml-org/whisper.cpp/releases)와 비교하십시오. 현재 버전은 v1.9.6입니다.',
           },
           {
             q: 'whisper.cpp와 faster-whisper의 전사 정확도는 동일합니까?',
@@ -6979,7 +7115,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Mac에서 mlx-whisper가 whisper.cpp보다 빠릅니까?',
-            a: 'large-v3-turbo에 대해서는 독립적인 테스트가 그렇다고 말합니다. Bill Mill의 2026년 1월 재측정에서는 같은 긴 녹음에서 mlx_whisper가 약 13.1초, whisper.cpp가 26.7초로 약 2배 빨랐습니다. 짧은 클립에 대한 커뮤니티 속도 테스트에서는 두 도구가 비슷했으며, whisper.cpp는 Core ML과 q5_0 양자화를 사용했습니다. 이 가이드의 M5 Pro 수치는 MLX와 비교하지 않았으므로 선택하기 전에 직접 가진 오디오로 벤치마크하십시오.',
+            a: 'large-v3-turbo에 대해서는 독립적인 테스트가 그렇다고 말합니다. Bill Mill의 2026년 1월 재측정에서는 같은 긴 녹음에서 mlx_whisper가 약 13.1초, whisper.cpp가 26.7초로 약 2배 빨랐습니다. 짧은 클립에 대한 커뮤니티 속도 테스트에서는 두 도구가 비슷했으며, whisper.cpp는 Core ML과 q5_0 양자화를 사용했습니다. 당사는 MLX를 테스트하지 않았으므로 선택하기 전에 직접 가진 오디오로 측정하십시오.',
           },
           {
             q: 'faster-whisper가 OpenAI Whisper보다 빠릅니까?',
@@ -6987,7 +7123,19 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           },
           {
             q: 'Whisper는 CPU보다 GPU에서 더 빠릅니까?',
-            a: '큰 모델은 그렇고, 작은 모델은 CPU로 충분한 경우가 많습니다. faster-whisper README에서 large-v2는 RTX 3070 Ti의 int8로 13분 파일을 59초에 처리했고, small 모델은 Intel Core i7-12700K CPU의 int8로 1m42s가 걸렸습니다. 모델과 하드웨어가 다르므로 크기 순서만 비교하십시오. 제3자가 Intel Core i5-13400F CPU에서 large-v3로 한 테스트는 whisper.cpp를 실시간 대비 15배, faster-whisper를 2배로 측정했습니다. 커뮤니티 보고에 따르면 Raspberry Pi 5에서 tiny와 base가 실시간 음성을 따라가지만, 자체 측정은 하지 않았습니다.',
+            a: '큰 모델은 그렇고, 작은 모델은 CPU로 충분한 경우가 많습니다. faster-whisper README에서 large-v2는 RTX 3070 Ti의 int8로 13분 파일을 59초에 처리했고, small 모델은 Intel Core i7-12700K CPU의 int8로 1m42s가 걸렸습니다. 모델과 하드웨어가 다르므로 크기 순서만 비교하십시오. 제3자가 Intel Core i5-13400F CPU에서 large-v3로 한 테스트는 whisper.cpp를 실시간 대비 15배, faster-whisper를 2배로 측정했습니다. 커뮤니티 보고에 따르면 Raspberry Pi 5에서 tiny와 base가 실시간 음성을 따라가지만, 자체 측정은 하지 않았습니다. whisper.cpp 1.9.6과 10분짜리 영어 파일을 사용한 또 다른 제3자 테스트에서 large-v3는 8 vCPU Intel Xeon 서버에서 475초, RTX 4090에서 23초가 걸렸고, `small`은 각각 102초와 11초였습니다([computingforgeeks](https://computingforgeeks.com/whisper-cpp-linux-cuda/)).',
+          },
+          {
+            q: 'faster-whisper란 무엇입니까?',
+            a: 'faster-whisper는 OpenAI의 Whisper 음성 인식 모델을 추론 엔진 CTranslate2로 CPU 또는 NVIDIA GPU에서 실행하는 SYSTRAN의 Python 라이브러리입니다. README에 따르면 같은 정확도에서 openai/whisper보다 최대 4배 빠르고 메모리를 덜 사용합니다. whisper.cpp는 같은 모델을 C/C++로 옮긴 별도의 구현입니다.',
+          },
+          {
+            q: 'WhisperX로 자막을 단어 단위로 맞출 수 있습니까?',
+            a: '가능합니다. [WhisperX](https://github.com/m-bain/whisperX)는 faster-whisper로 전사한 뒤 wav2vec2 모델로 강제 정렬을 수행해 단어별 타임스탬프를 만들며 자막에 활용할 수 있습니다. `--highlight_words True`를 쓰면 .srt 파일에서 단어 타이밍이 표시됩니다. PromptQuorum은 TTS 음성을 포함해 이 타임스탬프의 정확도를 테스트하지 않았습니다.',
+          },
+          {
+            q: 'ggml-large-v2-q5_0.bin과 large-v3-turbo 중 어느 쪽이 더 작습니까?',
+            a: '양자화한 large-v2 파일은 양자화하지 않은 turbo보다 작습니다. [whisper.cpp 모델 파일 목록](https://huggingface.co/ggerganov/whisper.cpp/tree/main)에 따르면 `ggml-large-v2-q5_0.bin`은 약 1.08 GB, `ggml-large-v3-turbo.bin`은 약 1.62 GB, `ggml-large-v3-turbo-q5_0.bin`은 약 574 MB입니다. turbo는 디코더가 작아 large 모델보다 훨씬 빠릅니다. 한 제3자 테스트에서는 CPU에서 q5_0 파일이 비양자화 파일보다 느렸으므로 사용 환경에서 측정하십시오.',
           },
         ],
       },
@@ -7009,14 +7157,17 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
           '[faster-whisper README 벤치마크](https://github.com/SYSTRAN/faster-whisper#benchmark) — 참고 벤치마크에 사용한 13분 GPU·CPU 소요 시간과 현재 CUDA 12 / cuDNN 9 요구 사항.',
           '[Hugging Face의 openai/whisper-large-v3-turbo](https://huggingface.co/openai/whisper-large-v3-turbo) — 모델 카드: 809M 파라미터, 디코더 4층, MIT 라이선스.',
           '[Bill Mill: mlx_whisper와 whisper.cpp 벤치마크 업데이트](https://notes.billmill.org/dev_blog/2026/01/updated_my_mlx_whisper_vs._whisper.cpp_benchmark.html) — Apple Silicon에서 large-v3-turbo 소요 시간의 독립 비교.',
-          '[whisper.cpp 릴리스](https://github.com/ggml-org/whisper.cpp/releases) — v1.9.4와 v1.9.5 릴리스 노트.',
-          '[CTranslate2 릴리스](https://github.com/OpenNMT/CTranslate2/releases) — v4.8.3, v4.8.4, v4.8.5 릴리스 노트.',
+          '[whisper.cpp 릴리스](https://github.com/ggml-org/whisper.cpp/releases) — v1.9.4~v1.9.6 릴리스 노트.',
+          '[CTranslate2 릴리스](https://github.com/OpenNMT/CTranslate2/releases) — v4.9.0~v4.9.3 릴리스 노트.',
+          '[computingforgeeks: Linux와 CUDA에서의 whisper.cpp](https://computingforgeeks.com/whisper-cpp-linux-cuda/) — whisper.cpp 1.9.6의 CPU 대 RTX 4090 제3자 측정.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
+          '[whisper.cpp 리뷰](/ko/power-local-llm/whisper-cpp-review) — 설치, CLI 명령어, 라이선스를 자세히 다룹니다.',
+          '[faster-whisper 리뷰](/ko/power-local-llm/faster-whisper-review) — CTranslate2 기반의 대응 도구.',
           '[2026년 로컬 TTS 및 음성 복제: Piper vs Coqui vs XTTS v2](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — TTS 보완 가이드: 전사된 텍스트를 오프라인으로 다시 음성으로 변환합니다.',
           '[2026년 완전 오프라인 음성 어시스턴트 구축](/ko/power-local-llm/build-local-voice-assistant-2026) — Whisper STT를 로컬 LLM과 Piper TTS에 연결하여 완전한 음성 파이프라인을 만듭니다.',
           '[2026년 로컬 멀티모달 AI 파이프라인](/ko/power-local-llm/local-multimodal-pipeline-voice-vision-text) — STT 및 TTS와 함께 비전 모델을 추가하여 완전한 로컬 멀티모달 스택을 구성합니다.',

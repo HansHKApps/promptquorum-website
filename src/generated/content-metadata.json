@@ -6841,7 +6841,7 @@
     },
     "local-whisper-stt-comparison": {
       "dateModified": "2026-12-12",
-      "lastFactChecked": "2026-11-02",
+      "lastFactChecked": "2026-12-12",
       "publishDate": "2026-05-14",
       "hasSections": true,
       "langs": [
@@ -8294,7 +8294,7 @@
       "images": []
     },
     "goose-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -9613,7 +9613,7 @@
       "images": []
     },
     "ollama-vision-models-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -9775,7 +9775,7 @@
       "images": []
     },
     "stable-diffusion-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -15031,7 +15031,7 @@
       "images": []
     },
     "openai-edge-tts-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,

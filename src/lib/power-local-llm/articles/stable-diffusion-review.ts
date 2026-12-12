@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable Diffusion review 2026: real license terms by version (RAIL-M vs. Community License), VRAM needs for SD 1.5/SDXL/SD 3.5, download links, and honest comparison with FLUX and Midjourney.',
     twitterDescription:
-      'Stable Diffusion review 2026: the open-weights model family explained — license terms by version, VRAM needs, where to get the weights, and how it stacks up against FLUX, Midjourney, and DALL-E 3.',
+      'Stable Diffusion review 2026: the open-weights model family explained. License terms by version, VRAM needs, where to get the weights, and how it compares with FLUX, Midjourney, and OpenAI image generation.',
     audience:
       'Readers deciding whether to self-host Stable Diffusion for local image generation — covers which UI you still need, license terms by version, hardware requirements, and how it compares with FLUX and cloud tools.',
     readTime: '11 min read',
@@ -41,10 +41,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'download stable diffusion weights',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion is the open-weights model family behind local AI image generation — free to self-host, but you need a separate interface (AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus) to actually run it.** Older versions (SD 1.5, SD 2.1, SDXL) ship under the CreativeML Open RAIL-M license with no revenue cap; newer versions (SD 3, SD 3.5) use the Stability AI Community License, which is free for organizations under $1M in annual revenue but requires registration and an Enterprise license above that threshold. Hardware needs range from 4 GB VRAM (SD 1.5) to 16 GB+ VRAM (SD 3.5 Large) — verify current terms and file sizes on [Stability AI](https://stability.ai) and [Hugging Face](https://huggingface.co/stabilityai) before committing hardware or a commercial project to a specific version.',
+      '**Stable Diffusion is the open-weights model family behind local AI image generation. It is free to self-host, but you need a separate interface (AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus) to run it.** SD 1.5 and SDXL use CreativeML Open RAIL licenses with no revenue cap. SD 3 and SD 3.5 use the Stability AI Community License, which is free under $1M in annual revenue, requires registration for commercial use, and requires an Enterprise license above that threshold. VRAM needs run from about 4 GB (SD 1.5) to about 11 GB (SD 3.5 Large with FP8 optimization) or more than 18 GB at FP16. Check current terms on [Stability AI](https://stability.ai/license) and [Hugging Face](https://huggingface.co/stabilityai) before committing hardware or a commercial project.',
     quickAnswerTop: {
       en: {
         question: 'Is Stable Diffusion free, and what do I need to run it locally?',
@@ -54,10 +54,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Weights and code are free to download from Hugging Face and GitHub; running them requires a UI like AUTOMATIC1111 or ComfyUI.',
           'SD 1.5, SD 2.1, and SDXL use the CreativeML Open RAIL-M / RAIL++-M license — commercial use allowed, no revenue threshold.',
           'SD 3 and SD 3.5 use the Stability AI Community License — free with registration under $1M annual revenue, Enterprise license required above it.',
-          'Hardware: SD 1.5 runs on 4 GB VRAM; SDXL wants 8–12 GB; SD 3.5 Large wants 12–16 GB+ depending on precision.',
-          'Stability AI also sells hosted API access and a paid membership for readers who do not want to self-host at all.',
+          'Hardware: SD 1.5 runs on about 4 GB VRAM; SDXL wants 8–12 GB; SD 3.5 Medium needs about 10 GB; SD 3.5 Large needs about 11 GB (FP8) to over 18 GB (FP16).',
+          'Stability AI also sells hosted API credits for readers who do not want to self-host, and Enterprise licenses for larger companies.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -85,9 +85,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion is an open-weights text-to-image model family, not a standalone app — you need a separate UI (AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus) to run it locally.',
           'It was first released on August 22, 2022, jointly by [Stability AI](https://stability.ai), the CompVis research group at LMU Munich, and Runway ML, trained partly on the LAION-5B image dataset.',
           'License terms differ by version: SD 1.5/2.1/SDXL use the CreativeML Open RAIL-M / RAIL++-M license (commercial use allowed, no revenue cap); SD 3/3.5 use the Stability AI Community License (free under $1M annual revenue with registration, Enterprise license required above it).',
-          'Hardware needs scale with version: 4 GB VRAM covers SD 1.5, SDXL wants 8–12 GB, and SD 3.5 Large wants roughly 12–16 GB depending on precision.',
-          'Self-hosting is free under the applicable license; Stability AI separately sells hosted API credits and a paid membership for readers who do not want to run their own GPU.',
-          'FLUX (Black Forest Labs) generally leads on photorealism and prompt adherence in 2026; Stable Diffusion still leads on ecosystem depth — the largest number of community checkpoints, LoRAs, and ControlNet tools built around it.',
+          'Hardware needs scale with version: about 4 GB VRAM for SD 1.5, 8–12 GB for SDXL, about 10 GB for SD 3.5 Medium (excluding text encoders), and about 11 GB (FP8) to over 18 GB (FP16) for SD 3.5 Large.',
+          'Self-hosting is free under the applicable license; Stability AI separately sells hosted API credits for readers who do not want to run their own GPU.',
+          'FLUX (Black Forest Labs) is the main open-weights alternative and is often preferred for photorealism; Stable Diffusion has one of the largest ecosystems of community checkpoints, LoRAs, and ControlNet tools. PromptQuorum has not benchmarked the two against each other.',
         ],
       },
       whatIsStableDiffusion: {
@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion is a latent diffusion model (LDM): it generates images by gradually removing noise from a compressed representation of an image, guided by a text prompt, rather than working directly on full-resolution pixels. This is why it can run on consumer GPUs instead of requiring datacenter hardware.',
           'The model was developed by the CompVis (Computer Vision & Learning) research group at LMU Munich, led by Prof. Björn Ommer, with Robin Rombach (later at Stability AI) and Patrick Esser (Runway ML) as key researchers on the underlying latent-diffusion architecture. Stability AI funded the compute and co-released the first public version on August 22, 2022, together with CompVis and Runway ML.',
           'Training data for the original releases drew on subsets of [LAION-5B](https://laion.ai), a large public image-text dataset assembled by the German nonprofit LAION — a point relevant to the ongoing legal and ethical debate over training-data consent that affects most large-scale image models, not just Stable Diffusion.',
-          '**Crucially, "Stable Diffusion" refers to the model weights and inference code, not a finished application.** To actually type a prompt and see an image, you need a front-end interface. The most widely used options are [AUTOMATIC1111\'s Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/comfy-org/ComfyUI) (node-based, more control), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (polished professional UI), and [Fooocus](https://github.com/lllyasviel/Fooocus) (simplified, fewest clicks to a first image). PromptQuorum will cover each of these UIs in dedicated reviews; this article focuses on the underlying model itself.',
+          '**Crucially, "Stable Diffusion" refers to the model weights and inference code, not a finished application.** To type a prompt and see an image, you need a front-end interface. Common options are [AUTOMATIC1111\'s Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (latest tagged release 1.10.1, February 2025), [ComfyUI](https://github.com/comfy-org/ComfyUI) (node-based, more control, releases in December 2026), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (professional-style UI, releases in December 2026), and [Fooocus](https://github.com/lllyasviel/Fooocus) (simplified; its maintainer says it is in limited long-term support with bug fixes only). See our reviews of [AUTOMATIC1111](/power-local-llm/automatic1111-review), [ComfyUI](/power-local-llm/comfyui-review), [InvokeAI](/power-local-llm/invokeai-review), and [Fooocus](/power-local-llm/fooocus-review); this article focuses on the model itself.',
         ],
       },
       versionHistory: {
@@ -114,9 +114,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Version': 'SD 2.0 / SD 2.1', 'Released': 'November–December 2022', 'License family': 'CreativeML Open RAIL++-M', 'Notable change': 'New text encoder (OpenCLIP); mixed community reception versus 1.5\'s checkpoint ecosystem' },
           { 'Version': 'SDXL 1.0', 'Released': 'July 2023', 'License family': 'CreativeML Open RAIL++-M', 'Notable change': 'Larger base model (~3.5B parameters), sharper detail and composition at 1024×1024' },
           { 'Version': 'SD 3 Medium', 'Released': 'June 2024 (weights)', 'License family': 'Stability AI Community License', 'Notable change': 'New multimodal diffusion transformer (MMDiT) architecture, improved text rendering and prompt adherence' },
-          { 'Version': 'SD 3.5 (Large, Large Turbo, Medium)', 'Released': 'October 2024', 'License family': 'Stability AI Community License', 'Notable change': 'Large (8B params) improves image quality and diversity; Large Turbo trades some quality for 4-step generation speed; Medium (2.5B) targets lower-VRAM hardware' },
+          { 'Version': 'SD 3.5 (Large, Large Turbo, Medium)', 'Released': 'October 2024', 'License family': 'Stability AI Community License', 'Notable change': 'Large (8B): better quality and diversity; Large Turbo: 4-step speed; Medium (2.5B): lower VRAM' },
         ],
-        note: 'Version dates and parameter counts are widely reported by Stability AI and third-party sources; verify exact figures and any newer releases on [Stability AI](https://stability.ai/news) before citing them in a technical spec. Last verified 2026-09-05.',
+        note: 'Version dates and parameter counts are widely reported by Stability AI and third-party sources; verify exact figures and any newer releases on [Stability AI](https://stability.ai/news) before citing them in a technical spec.',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Check your GPU\'s VRAM', whyItMatters: 'Confirm your GPU has enough VRAM for the version you want (see the hardware table below) — this determines which Stable Diffusion version and precision you can realistically run.' },
           { title: 'Install a front-end UI', whyItMatters: 'Download AUTOMATIC1111\'s Stable Diffusion WebUI, ComfyUI, InvokeAI, or Fooocus — Stable Diffusion has no standalone installer of its own, so this step is mandatory, not optional.' },
-          { title: 'Download the model weights', whyItMatters: 'Get the checkpoint file (e.g. from [Hugging Face](https://huggingface.co/stabilityai) or the Stability AI site) for the specific version you want — SD 1.5, SDXL, or SD 3.5 — and confirm the license terms for your intended use before downloading.' },
+          { title: 'Download the model weights', whyItMatters: 'Get the checkpoint for the version you want: SD 1.5 from the community-maintained [stable-diffusion-v1-5 repository](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5), SDXL and SD 3.5 from [stabilityai on Hugging Face](https://huggingface.co/stabilityai) (SD 3.5 requires an account and accepting the license). Confirm the license terms for your intended use first.' },
           { title: 'Place the checkpoint in your UI\'s models folder', whyItMatters: 'Each UI expects model files in a specific directory (documented in that UI\'s own setup guide) so it can detect and load the checkpoint at startup.' },
           { title: 'Write a prompt and generate', whyItMatters: 'Enter a text prompt, set resolution and sampling steps, and generate — first-run inference is typically slower while the model loads into VRAM.' },
           { title: 'Add optional extensions once comfortable', whyItMatters: 'LoRAs (small style/subject fine-tunes), ControlNet (pose and composition guidance), and custom checkpoints are all community add-ons layered on top of the base model, not part of Stable Diffusion itself.' },
@@ -144,15 +144,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Version', 'License', 'Commercial use', 'Key condition'],
         rows: [
-          { 'Version': 'SD 1.5, SD 2.1, SDXL 1.0', 'License': 'CreativeML Open RAIL-M / RAIL++-M', 'Commercial use': 'Allowed, no revenue threshold', 'Key condition': 'Use-based restrictions ban generating harmful, illegal, or clearly misrepresentative content; downstream derivatives must carry the same restrictions' },
-          { 'Version': 'SD 3, SD 3.5 (all variants)', 'License': 'Stability AI Community License', 'Commercial use': 'Free under $1,000,000 annual revenue (aggregate, you and affiliates)', 'Key condition': 'Must [register with Stability AI](https://stability.ai/community-license) for commercial use; licenses terminate once the $1M threshold is exceeded, requiring a separate [Enterprise license](https://stability.ai/enterprise)' },
+          { 'Version': 'SD 1.5, SD 2.1, SDXL 1.0', 'License': 'CreativeML Open RAIL-M / RAIL++-M', 'Commercial use': 'Allowed, no revenue threshold', 'Key condition': 'Use-based bans on harmful, illegal, or deceptive content; derivatives carry the same terms' },
+          { 'Version': 'SD 3, SD 3.5 (all variants)', 'License': 'Stability AI Community License', 'Commercial use': 'Free under $1,000,000 annual revenue (aggregate, you and affiliates)', 'Key condition': '[Register](https://stability.ai/community-license) for commercial use; above $1M revenue an [Enterprise license](https://stability.ai/enterprise)' },
         ],
         content: [
           'This distinction matters for anyone planning to use generated images in a commercial product. The older CreativeML Open RAIL-M / RAIL++-M license, used for SD 1.5, SD 2.1, and SDXL, permits commercial use with no revenue cap — its restrictions are use-based (no generating harmful, illegal, or dehumanizing content) rather than revenue-based, and any fine-tuned derivative must carry the same restrictions forward.',
           'SD 3 and SD 3.5, by contrast, ship under the newer Stability AI Community License. Per the license text published on Hugging Face, commercial or organizational use requires registering with Stability AI, and if you or your affiliates generate more than $1,000,000 in aggregate annual revenue, the license granted under the agreement terminates and you must request an Enterprise license from Stability AI, which is granted at Stability AI\'s discretion with separately negotiated terms.',
-          'Non-commercial and research use of SD 3/3.5 does not require registration under the Community License. Separately, Stability AI also runs a membership program (Non-Commercial, Professional, Enterprise) for its hosted API and tools — that membership is a distinct commercial offering from the self-hosting license terms above, and terms for both can change, so confirm current wording directly on [stability.ai](https://stability.ai) before basing a business decision on it.',
+          'Non-commercial and research use of SD 3/3.5 does not require registration under the Community License. Stability AI\'s [license page](https://stability.ai/license) lists two tiers: Community (free) and Enterprise (custom pricing, for organizations above $1M in annual revenue). Terms can change, so confirm the current wording before basing a business decision on it.',
         ],
-        note: 'License terms are legal text, not marketing copy — this section summarizes publicly published terms as of 2026-09-05 but is not legal advice. Read the actual license file for the exact version you plan to use (e.g. the `LICENSE.md` on each model\'s Hugging Face page) before commercial deployment.',
+        note: 'License terms are legal text, not marketing copy. This section summarizes publicly published terms and is not legal advice. Read the actual license file for the exact version you plan to use before commercial deployment.',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -160,10 +160,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Version', 'Minimum VRAM', 'Comfortable VRAM', 'Notes'],
         rows: [
-          { 'Version': 'SD 1.5', 'Minimum VRAM': '4 GB VRAM', 'Comfortable VRAM': '8 GB VRAM', 'Notes': 'Runs on most GPUs from the last decade; the largest checkpoint/LoRA ecosystem of any version' },
+          { 'Version': 'SD 1.5', 'Minimum VRAM': '4 GB VRAM', 'Comfortable VRAM': '8 GB VRAM', 'Notes': 'Runs on many consumer GPUs (AUTOMATIC1111 reports 4 GB support); very large checkpoint and LoRA ecosystem' },
           { 'Version': 'SDXL 1.0', 'Minimum VRAM': '8 GB VRAM (with memory optimizations)', 'Comfortable VRAM': '12–16 GB VRAM', 'Notes': 'Designed for native 1024×1024 output; slower and heavier than SD 1.5 per image' },
-          { 'Version': 'SD 3.5 Medium', 'Minimum VRAM': '~6 GB VRAM (FP16)', 'Comfortable VRAM': '8–10 GB VRAM', 'Notes': 'Smallest SD 3.5 variant (2.5B parameters), aimed at lower-VRAM hardware' },
-          { 'Version': 'SD 3.5 Large / Large Turbo', 'Minimum VRAM': '~11 GB VRAM (FP8)', 'Comfortable VRAM': '16 GB+ VRAM (FP16)', 'Notes': '8B parameters; Large Turbo trades some quality for 4-step generation speed' },
+          { 'Version': 'SD 3.5 Medium', 'Minimum VRAM': 'About 10 GB VRAM', 'Comfortable VRAM': '12 GB VRAM or more', 'Notes': '2.5B parameters; Stability AI states 9.9 GB VRAM excluding text encoders' },
+          { 'Version': 'SD 3.5 Large / Large Turbo', 'Minimum VRAM': 'About 11 GB VRAM (FP8)', 'Comfortable VRAM': 'More than 18 GB VRAM (FP16)', 'Notes': '8B parameters; Large Turbo trades some quality for 4-step generation speed' },
         ],
         note: 'Exact VRAM usage depends on resolution, batch size, precision (FP16 vs. FP8/quantized), and which UI and optimizations (e.g. attention slicing, model offloading) are enabled — treat these as planning ranges, not guarantees, and check the specific UI\'s documentation for current numbers.',
       },
@@ -172,9 +172,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pricing: Free Self-Hosting vs. Stability AI Hosted Plans',
         content: [
           '**Self-hosting Stable Diffusion is free — you pay only for your own hardware and electricity, under whichever license applies to your chosen version (see the license section above).** There is no PromptQuorum-tracked fee for downloading and running the weights yourself, and no subscription is required for local, offline generation.',
-          'Stability AI separately sells hosted access for readers who do not want to run their own GPU: a Non-Commercial membership tier (free, for personal/research use), a Professional tier (a paid monthly membership enabling self-hosted commercial use and hosted-API access), and a custom-priced Enterprise tier for large organizations above the Community License\'s revenue threshold. Stability AI also offers pay-as-you-go API credits for on-demand generation without a subscription.',
+          'Stability AI separately sells hosted access: pay-as-you-go API credits on its [developer platform](https://platform.stability.ai) for on-demand generation, and Enterprise licensing for organizations above the Community License revenue threshold.',
         ],
-        note: 'Stability AI\'s membership tier names and exact prices are SaaS pricing and change over time — confirm current tier names and pricing directly on [stability.ai](https://stability.ai) before budgeting for a hosted plan. This article does not guess or round current dollar figures.',
+        note: 'API credit prices change over time. Confirm current pricing on [platform.stability.ai](https://platform.stability.ai) before budgeting.',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -184,16 +184,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Option': 'Stable Diffusion (via AUTOMATIC1111/ComfyUI)',
-            'Best for': 'Largest checkpoint/LoRA/ControlNet ecosystem, full local control',
+            'Best for': 'Very large checkpoint/LoRA/ControlNet ecosystem, full local control',
             'Self-hostable': 'Yes — free, own GPU',
             'License / cost': 'RAIL-M (SD 1.5/2.1/SDXL, no cap) or Community License (SD 3/3.5, free under $1M revenue)',
             'Key trade-off': 'Requires a separate UI; newer versions add license registration for commercial use',
           },
           {
             'Option': 'FLUX (Black Forest Labs)',
-            'Best for': 'Photorealism and prompt adherence out of the box',
+            'Best for': 'Photorealism and prompt adherence; FLUX.2 [klein] 4B for smaller GPUs',
             'Self-hostable': 'Yes — free, own GPU',
-            'License / cost': 'FLUX.1 schnell is Apache 2.0 (unrestricted); FLUX dev/Kontext require a paid license for commercial use',
+            'License / cost': 'FLUX.1 schnell and FLUX.2 [klein] 4B are Apache 2.0; [dev] and [klein] 9B are non-commercial',
             'Key trade-off': 'Smaller community ecosystem than Stable Diffusion; license varies sharply by variant',
           },
           {
@@ -211,15 +211,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Key trade-off': 'No local privacy or offline use; cannot self-host or fine-tune the base model',
           },
           {
-            'Option': 'DALL-E 3 (via ChatGPT/API)',
-            'Best for': 'Strong instruction-following for straightforward prompts, integrated with ChatGPT',
+            'Option': 'OpenAI image generation (ChatGPT/GPT Image API)',
+            'Best for': 'Instruction-following for straightforward prompts, built into ChatGPT',
             'Self-hostable': 'No — cloud-only',
-            'License / cost': 'Included in ChatGPT Plus/Pro or pay-as-you-go API',
-            'Key trade-off': 'No offline use, no fine-tuning, no checkpoint ecosystem',
+            'License / cost': 'ChatGPT plan or pay-as-you-go API',
+            'Key trade-off': 'Cloud only, no fine-tuning; DALL-E 3 left the API on May 12, 2026',
           },
           {
             'Option': 'Adobe Firefly',
-            'Best for': 'Commercially-safe training-data guarantees for enterprise/creative teams',
+            'Best for': 'Teams that want licensed training data as stated by Adobe',
             'Self-hostable': 'No — cloud-only',
             'License / cost': 'Subscription, bundled with Creative Cloud or standalone',
             'Key trade-off': 'No local control or self-hosting; trades flexibility for indemnification and Adobe app integration',
@@ -231,22 +231,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Who Should Use Stable Diffusion',
         items: [
-          '**Reader who wants the largest local image-model ecosystem.** No other open image model family has as many community checkpoints, LoRAs, and ControlNet integrations built around it.',
-          '**Reader comfortable installing a UI.** If you are already willing to set up AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus, Stable Diffusion gives you the widest range of pretrained styles and fine-tunes to load into it.',
-          '**Reader who wants full local control and privacy.** Once downloaded, generation happens entirely on your own GPU — no images or prompts leave your machine.',
+          '**Reader who wants a very large local image-model ecosystem.** Stable Diffusion has many community checkpoints, LoRAs, and ControlNet integrations built around it.',
+          '**Reader comfortable installing a UI.** If you are already willing to set up AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus, Stable Diffusion gives you a very wide range of pretrained styles and fine-tunes to load into it.',
+          '**Reader who wants local control and privacy.** Once downloaded, generation runs on your own GPU, so prompts and images are not sent to a cloud provider by the model. Check what your chosen UI and extensions send.',
           '**Small business or individual under the $1M revenue threshold.** Both the older RAIL-M-licensed versions and SD 3/3.5\'s Community License (with free registration) support commercial use without a subscription at this scale.',
-          '**Hobbyist or artist who wants to fine-tune a custom style.** The size and maturity of the Stable Diffusion checkpoint and LoRA-training ecosystem makes it the most documented option for training a personal style model.',
+          '**Hobbyist or artist who wants to fine-tune a custom style.** The mature checkpoint and LoRA-training ecosystem makes it a well-documented option for training a personal style model.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Who Should Not Use Stable Diffusion',
         items: [
-          '**Reader who wants a one-click app with no setup.** Stable Diffusion is weights and code, not an app — you must still install and configure a separate UI first. Readers who want zero setup should consider a cloud tool like Midjourney or DALL-E 3 instead.',
-          '**Reader on a low-VRAM machine without patience for optimization.** SDXL and SD 3.5 Large want 8 GB+ and 12–16 GB+ VRAM respectively; readers on older or integrated GPUs may need quantized/optimized builds or should stick to SD 1.5, or use a cloud alternative.',
+          '**Reader who wants a one-click app with no setup.** Stable Diffusion is weights and code, not an app: you must still install and configure a separate UI first. Readers who want zero setup should consider a cloud tool such as Midjourney or ChatGPT.',
+          '**Reader on a low-VRAM machine without patience for optimization.** SDXL wants 8 GB or more and SD 3.5 Large about 11 GB even with FP8; readers on older or integrated GPUs may need optimized builds, SD 1.5, or a cloud alternative.',
           '**Organization above the $1M annual revenue threshold planning to use SD 3 or SD 3.5.** The Community License requires an Enterprise license from Stability AI above that line — budget for that negotiation, or use an older RAIL-M-licensed version if it fits your use case.',
-          '**Reader who wants the single best out-of-the-box photorealism with the least prompt effort.** Community reporting and side-by-side comparisons in 2026 generally rate FLUX ahead of base Stable Diffusion on photorealism and prompt adherence by default, though fine-tuned Stable Diffusion checkpoints can close much of that gap for specific styles.',
-          '**Enterprise team that needs indemnification against training-data claims.** Stable Diffusion\'s training data draws on the public LAION-5B dataset; teams needing contractual indemnification for that risk should evaluate Adobe Firefly instead.',
+          '**Reader who wants photorealism with the least prompt effort.** Many users prefer FLUX over base Stable Diffusion for this, although fine-tuned Stable Diffusion checkpoints can narrow the gap for specific styles. PromptQuorum has not benchmarked this.',
+          '**Enterprise team that needs indemnification against training-data claims.** Stable Diffusion\'s original releases drew on the public LAION-5B dataset; teams that need contractual indemnification should evaluate Adobe Firefly, which Adobe offers with indemnification on eligible enterprise plans.',
         ],
       },
       faq: {
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Stable Diffusion free?',
-            a: 'Yes, for self-hosting. The model weights and code are free to download from Hugging Face and GitHub, and running them on your own GPU costs nothing beyond your own hardware and electricity. Stability AI separately sells a hosted membership and pay-as-you-go API credits for readers who do not want to run their own GPU — check current tier names and pricing on stability.ai.',
+            a: 'Yes, for self-hosting. The model weights are free to download from Hugging Face, and running them on your own GPU costs nothing beyond hardware and electricity (license conditions apply, especially for commercial use of SD 3/3.5). Stability AI separately sells hosted API credits for readers who do not want to run their own GPU.',
           },
           {
             q: 'Do I need a special app to run Stable Diffusion?',
@@ -271,23 +271,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How much VRAM does Stable Diffusion need?',
-            a: 'It depends on the version: SD 1.5 runs on as little as 4 GB VRAM, SDXL wants roughly 8–12 GB for comfortable use, SD 3.5 Medium needs around 6–10 GB, and SD 3.5 Large wants roughly 11 GB (FP8) to 16 GB+ (FP16). Exact usage varies by resolution, batch size, and which optimizations your chosen UI enables.',
+            a: 'It depends on the version: SD 1.5 runs on about 4 GB VRAM, SDXL wants roughly 8–12 GB, SD 3.5 Medium needs about 10 GB (9.9 GB excluding text encoders, per Stability AI), and SD 3.5 Large needs about 11 GB with FP8 optimization or more than 18 GB at FP16. Exact usage varies by resolution, batch size, and UI optimizations.',
           },
           {
             q: 'Where do I download Stable Diffusion?',
-            a: 'Official model weights are published on [Hugging Face](https://huggingface.co/stabilityai) under the stabilityai organization, and the original research code is on GitHub at [stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) and [stability-ai/generative-models](https://github.com/Stability-AI/generative-models). You will separately need a UI like AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus to load and run the downloaded weights.',
+            a: 'SD 3.5 and SDXL weights are on [Hugging Face](https://huggingface.co/stabilityai) under the stabilityai organization. SD 1.5 is available from the community-maintained [stable-diffusion-v1-5 repository](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Stability AI no longer lists public SD 2.x repositories on Hugging Face. Inference code is on GitHub at [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). You also need a UI such as AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus.',
           },
           {
             q: 'Is Stable Diffusion better than FLUX or Midjourney?',
-            a: 'It depends on what you value. FLUX generally leads on out-of-the-box photorealism and prompt adherence as of 2026, and Midjourney is known for a distinctive default aesthetic with minimal prompt effort, but neither can be self-hosted on your own hardware. Stable Diffusion\'s advantage is the size of its open ecosystem — the largest number of community checkpoints, LoRA fine-tunes, and ControlNet tools of any local image model family — plus full local control and, for older versions, no commercial revenue cap.',
+            a: 'It depends on what you value. FLUX is often preferred for photorealism and prompt adherence, and Midjourney is known for a distinctive default aesthetic, although Midjourney cannot be self-hosted. FLUX also runs locally. Stable Diffusion\'s advantage is a very large open ecosystem of community checkpoints, LoRAs, and ControlNet tools, plus, for older versions, no commercial revenue cap. PromptQuorum has not benchmarked these against each other.',
           },
           {
             q: 'What is the difference between SD 1.5, SDXL, and SD 3.5?',
-            a: 'SD 1.5 (2022) is the smallest and lightest, with by far the largest community checkpoint ecosystem. SDXL (2023) is a larger base model built for sharper detail and native 1024×1024 output. SD 3.5 (2024) uses a newer multimodal diffusion transformer architecture with improved text rendering and prompt adherence, but switches to the Stability AI Community License instead of the older RAIL-M license used by 1.5, 2.1, and SDXL.',
+            a: 'SD 1.5 (2022) is the smallest and lightest, with a very large community checkpoint ecosystem. SDXL (2023) is a larger base model built for sharper detail and native 1024×1024 output. SD 3.5 (2024) uses a newer multimodal diffusion transformer architecture with improved text rendering and prompt adherence, but switches to the Stability AI Community License instead of the older RAIL-M license used by 1.5, 2.1, and SDXL.',
           },
           {
             q: 'Can I fine-tune my own Stable Diffusion model?',
             a: 'Yes. Training LoRAs (lightweight style/subject fine-tunes) and full custom checkpoints on top of Stable Diffusion is one of the most documented workflows in the open-source image-generation community, supported by tools built specifically for this purpose. The resulting fine-tune inherits the license restrictions of the base model it was trained from.',
+          },
+          {
+            q: 'Is Stable Diffusion an LLM, and can a local LLM work with it?',
+            a: 'No. Stable Diffusion is a latent diffusion image model, not a large language model, so tools built only for text LLMs cannot run its checkpoints. The two can work together: a local LLM can rewrite a short idea into a detailed image prompt, and [Open WebUI](https://docs.openwebui.com) can connect a chat model to an AUTOMATIC1111 or ComfyUI backend for image generation. Both models need memory, so on one GPU you may have to run them one at a time.',
+          },
+          {
+            q: 'What are the system requirements for running Stable Diffusion locally?',
+            a: 'Plan around the GPU first: about 4 GB VRAM for SD 1.5, 8–12 GB for SDXL, about 10 GB for SD 3.5 Medium, and about 11 GB (FP8) or more for SD 3.5 Large. Checkpoint files take roughly 4.3 GB (SD 1.5), 6.9 GB (SDXL base), 5.1 GB (SD 3.5 Medium), and 16.5 GB (SD 3.5 Large), plus text encoders, LoRAs, and outputs. AUTOMATIC1111 documents installs for Windows, Linux, and Apple Silicon Macs.',
+          },
+          {
+            q: 'What restrictions apply to content generated with Stable Diffusion?',
+            a: 'The RAIL licenses for SD 1.5 and SDXL list prohibited uses, such as illegal or harmful content. For Stability AI technology, its [Acceptable Use Policy](https://stability.ai/use-policy), which also covers self-hosted weights, prohibits child sexual abuse material, non-consensual intimate imagery, illegal pornographic content, and content relating to sexual acts or sexual violence, among other things. Local laws also apply. This is not legal advice.',
+          },
+          {
+            q: 'Is Stable Diffusion still worth using?',
+            a: 'It is still useful when you want local generation and a large library of fine-tunes: SD 1.5 runs on modest GPUs, SDXL has many community checkpoints, and SD 3.5 is the newest image generation family Stability AI offers for download. For a first choice on photorealism, compare it with FLUX. PromptQuorum has not run a hands-on comparison for this page.',
           },
         ],
       },
@@ -295,19 +311,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Stable Diffusion earns its place as the foundation of local, open-weights image generation — not because any single version is the best performer today, but because of the depth of the ecosystem built around it since 2022. Readers willing to install a UI like AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus get access to the largest library of community checkpoints, LoRA fine-tunes, and ControlNet tools of any local image model, plus full control over their own hardware and data. The trade-off is real: it is not a one-click app, hardware needs scale meaningfully by version, and the license shifted from the fully open CreativeML Open RAIL-M (SD 1.5/2.1/SDXL) to the revenue-gated Stability AI Community License (SD 3/3.5) — a distinction worth checking before any commercial deployment. Readers who want the single best out-of-the-box photorealism should also evaluate FLUX; readers who want zero setup should consider a cloud tool like Midjourney or Adobe Firefly instead. For anyone who wants to self-host image generation and benefit from the largest surrounding toolset, Stable Diffusion remains the reasonable starting point.',
+          'Stable Diffusion remains a common foundation for local, open-weights image generation, mainly because of the ecosystem built around it since 2022. Readers willing to install a UI like AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus get access to a very large library of community checkpoints, LoRA fine-tunes, and ControlNet tools, plus control over their own hardware and data. The trade-off is real: it is not a one-click app, hardware needs grow with each version, and the license changed from CreativeML Open RAIL (SD 1.5/2.1/SDXL) to the revenue-gated Stability AI Community License (SD 3/3.5), which is worth checking before any commercial deployment. Readers who care most about photorealism should also evaluate FLUX; readers who want zero setup should consider a cloud tool such as Midjourney or Adobe Firefly. For self-hosted image generation with a large surrounding toolset, Stable Diffusion is a reasonable starting point.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — official announcement and terms of the Stability AI Community License covering SD 3 and SD 3.5.',
-          '[Stability AI — official site](https://stability.ai) — product pages, membership tiers, and current API pricing.',
+          '[Stability AI: License](https://stability.ai/license): current Community and Enterprise license tiers.',
           '[Stable Diffusion 3.5 Large — LICENSE.md on Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — full legal text of the Community License, including the $1M revenue threshold.',
-          '[CreativeML Open RAIL-M License — CompVis/stable-diffusion GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — full legal text of the license covering SD 1.x and SD 2.x.',
-          '[Stability AI models on Hugging Face](https://huggingface.co/stabilityai) — official weights for all Stable Diffusion versions.',
-          '[stability-ai/stablediffusion on GitHub](https://github.com/Stability-AI/stablediffusion) — original research code repository.',
+          '[CreativeML Open RAIL-M License, CompVis/stable-diffusion on GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): full license text for SD 1.x.',
+          '[Stability AI models on Hugging Face](https://huggingface.co/stabilityai): official SDXL and SD 3.x weights.',
+          '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): prohibited uses of Stability AI technology.',
           '[stability-ai/generative-models on GitHub](https://github.com/Stability-AI/generative-models) — Stability AI\'s current generative model codebase, including SD 3.x.',
+          '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): parameter counts, release dates, and Medium VRAM figure.',
+          '[NVIDIA: TensorRT and Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): SD 3.5 Large VRAM at FP16 and FP8.',
+          '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): DALL-E API retirement.',
+          '[FLUX.2 [klein] 4B on Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B): Apache 2.0 license.',
         ],
       },
       relatedReading: {
@@ -317,6 +337,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local AI Image Generation vs. Cloud: FLUX, SD 3.5, Qwen-Image vs. Adobe Firefly & getimg.ai](/power-local-llm/local-ai-image-generation-vs-cloud) — deeper comparison of local image model families on license terms, VRAM, and real use cases.',
           '[Real-ESRGAN Review: AI Image Upscaler](/power-local-llm/real-esrgan-ai-image-upscaler-review) — a complementary local tool for upscaling images generated by Stable Diffusion or any other model.',
           '[Local LLM Software Directory 2026](/directory) — comprehensive app and tool directory for all platforms.',
+          '[ComfyUI Review](/power-local-llm/comfyui-review): node-based interface for running Stable Diffusion and other image models.',
+          '[Local AI Image and Video Tools Compared](/power-local-llm/local-llm-images-video-compared): side-by-side overview of local generation apps.',
         ],
       },
     },
@@ -324,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -336,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable-Diffusion-Rezension 2026: reale Lizenzbedingungen je Version (RAIL-M vs. Community License), VRAM-Bedarf für SD 1.5/SDXL/SD 3.5, Downloads und ehrlicher Vergleich mit FLUX und Midjourney.',
     twitterDescription:
-      'Stable-Diffusion-Rezension 2026: die offene Modellfamilie erklärt — Lizenzbedingungen je Version, VRAM-Bedarf, Download-Quellen und der Vergleich mit FLUX, Midjourney und DALL-E 3.',
+      'Stable-Diffusion-Rezension 2026: die offene Modellfamilie erklärt. Lizenzen je Version, VRAM-Bedarf, Download-Quellen und Vergleich mit FLUX, Midjourney und der Bildgenerierung von OpenAI.',
     audience:
       'Leser, die entscheiden möchten, ob sie Stable Diffusion für lokale Bildgenerierung selbst hosten — inkl. benötigter UI, Lizenzbedingungen je Version, Hardware-Anforderungen und Vergleich mit FLUX und Cloud-Tools.',
     readTime: '11 Min. Lesezeit',
@@ -352,10 +374,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'stable diffusion weights herunterladen',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion ist die offene Modellfamilie hinter lokaler KI-Bildgenerierung — kostenlos zu hosten, aber Sie brauchen eine separate Oberfläche (AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus), um es tatsächlich auszuführen.** Ältere Versionen (SD 1.5, SD 2.1, SDXL) stehen unter der CreativeML Open RAIL-M-Lizenz ohne Umsatzgrenze; neuere Versionen (SD 3, SD 3.5) nutzen die Stability AI Community License, die für Organisationen unter 1 Mio. USD Jahresumsatz kostenlos ist, aber eine Registrierung erfordert und oberhalb dieser Schwelle eine Enterprise-Lizenz voraussetzt. Der Hardware-Bedarf reicht von 4 GB VRAM (SD 1.5) bis 16 GB+ VRAM (SD 3.5 Large) — prüfen Sie aktuelle Bedingungen und Dateigrößen auf [Stability AI](https://stability.ai) und [Hugging Face](https://huggingface.co/stabilityai), bevor Sie Hardware anschaffen oder ein kommerzielles Projekt auf eine bestimmte Version festlegen.',
+      '**Stable Diffusion ist die offene Modellfamilie hinter vieler lokaler KI-Bildgenerierung. Das Self-Hosting ist kostenlos, aber Sie brauchen eine separate Oberfläche (AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus), um die Modelle auszuführen.** SD 1.5 und SDXL nutzen CreativeML-Open-RAIL-Lizenzen ohne Umsatzgrenze. SD 3 und SD 3.5 nutzen die Stability AI Community License: kostenlos unter 1 Mio. USD Jahresumsatz, mit Registrierung für kommerzielle Nutzung, darüber ist eine Enterprise-Lizenz nötig. Der VRAM-Bedarf reicht von etwa 4 GB (SD 1.5) bis etwa 11 GB (SD 3.5 Large mit FP8-Optimierung) oder mehr als 18 GB bei FP16. Prüfen Sie die aktuellen Bedingungen bei [Stability AI](https://stability.ai/license) und [Hugging Face](https://huggingface.co/stabilityai), bevor Sie Hardware anschaffen oder ein kommerzielles Projekt planen.',
     quickAnswerTop: {
       de: {
         question: 'Ist Stable Diffusion kostenlos, und was brauche ich zum lokalen Betrieb?',
@@ -365,10 +387,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gewichte und Code sind kostenlos von Hugging Face und GitHub herunterladbar; zum Ausführen ist eine Oberfläche wie AUTOMATIC1111 oder ComfyUI nötig.',
           'SD 1.5, SD 2.1 und SDXL nutzen die CreativeML Open RAIL-M / RAIL++-M-Lizenz — kommerzielle Nutzung erlaubt, keine Umsatzschwelle.',
           'SD 3 und SD 3.5 nutzen die Stability AI Community License — kostenlos mit Registrierung unter 1 Mio. USD Jahresumsatz, darüber ist eine Enterprise-Lizenz nötig.',
-          'Hardware: SD 1.5 läuft mit 4 GB VRAM; SDXL benötigt 8–12 GB; SD 3.5 Large je nach Präzision 12–16 GB+.',
-          'Stability AI verkauft zusätzlich gehosteten API-Zugang und eine kostenpflichtige Mitgliedschaft für Leser, die nicht selbst hosten möchten.',
+          'Hardware: SD 1.5 läuft mit etwa 4 GB VRAM; SDXL braucht 8–12 GB; SD 3.5 Medium etwa 10 GB; SD 3.5 Large etwa 11 GB (FP8) bis über 18 GB (FP16).',
+          'Stability AI verkauft außerdem API-Credits für alle, die nicht selbst hosten möchten, sowie Enterprise-Lizenzen für größere Unternehmen.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -396,9 +418,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion ist eine offene Text-zu-Bild-Modellfamilie, keine eigenständige App — Sie brauchen eine separate Oberfläche (AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus), um es lokal auszuführen.',
           'Es wurde erstmals am 22. August 2022 gemeinsam von [Stability AI](https://stability.ai), der CompVis-Forschungsgruppe der LMU München und Runway ML veröffentlicht, teilweise trainiert mit dem LAION-5B-Bilddatensatz.',
           'Die Lizenzbedingungen unterscheiden sich je nach Version: SD 1.5/2.1/SDXL nutzen die CreativeML Open RAIL-M / RAIL++-M-Lizenz (kommerzielle Nutzung erlaubt, keine Umsatzgrenze); SD 3/3.5 nutzen die Stability AI Community License (kostenlos unter 1 Mio. USD Jahresumsatz mit Registrierung, darüber Enterprise-Lizenz nötig).',
-          'Der Hardware-Bedarf skaliert mit der Version: 4 GB VRAM reichen für SD 1.5, SDXL benötigt 8–12 GB, und SD 3.5 Large will je nach Präzision etwa 12–16 GB.',
-          'Self-Hosting ist unter der jeweils geltenden Lizenz kostenlos; Stability AI verkauft separat gehostete API-Credits und eine kostenpflichtige Mitgliedschaft für Leser ohne eigene GPU.',
-          'FLUX (Black Forest Labs) führt 2026 allgemein bei Fotorealismus und Prompt-Treue; Stable Diffusion führt weiterhin bei der Ökosystemtiefe — der größten Zahl an Community-Checkpoints, LoRAs und ControlNet-Tools rund um das Modell.',
+          'Der Hardware-Bedarf steigt mit der Version: etwa 4 GB VRAM für SD 1.5, 8–12 GB für SDXL, etwa 10 GB für SD 3.5 Medium (ohne Text-Encoder) und etwa 11 GB (FP8) bis über 18 GB (FP16) für SD 3.5 Large.',
+          'Self-Hosting ist unter der jeweiligen Lizenz kostenlos; Stability AI verkauft separat API-Credits für Leser ohne eigene GPU.',
+          'FLUX (Black Forest Labs) ist die wichtigste offene Alternative und wird für Fotorealismus oft bevorzugt; Stable Diffusion hat eines der größten Ökosysteme aus Community-Checkpoints, LoRAs und ControlNet-Tools. PromptQuorum hat beide nicht gegeneinander gebenchmarkt.',
         ],
       },
       whatIsStableDiffusion: {
@@ -412,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion ist ein Latent-Diffusion-Modell (LDM): Es erzeugt Bilder, indem es schrittweise Rauschen aus einer komprimierten Repräsentation eines Bildes entfernt, gesteuert von einem Text-Prompt, statt direkt mit vollauflösenden Pixeln zu arbeiten. Deshalb läuft es auf Consumer-GPUs statt auf Rechenzentrums-Hardware.',
           'Das Modell wurde von der CompVis-Forschungsgruppe (Computer Vision & Learning) der LMU München unter Leitung von Prof. Björn Ommer entwickelt, mit Robin Rombach (später bei Stability AI) und Patrick Esser (Runway ML) als Schlüsselforschern für die zugrundeliegende Latent-Diffusion-Architektur. Stability AI finanzierte die Rechenleistung und veröffentlichte am 22. August 2022 gemeinsam mit CompVis und Runway ML die erste öffentliche Version.',
           'Die Trainingsdaten der ursprünglichen Versionen stammen teilweise aus Teilmengen von [LAION-5B](https://laion.ai), einem großen öffentlichen Bild-Text-Datensatz der deutschen Non-Profit-Organisation LAION — ein Punkt, der für die anhaltende rechtliche und ethische Debatte über die Einwilligung zu Trainingsdaten relevant ist, die die meisten großen Bildmodelle betrifft, nicht nur Stable Diffusion.',
-          '**Entscheidend: "Stable Diffusion" bezeichnet die Modellgewichte und den Inferenz-Code, nicht eine fertige Anwendung.** Um tatsächlich einen Prompt einzugeben und ein Bild zu sehen, brauchen Sie eine Oberfläche. Die am weitesten verbreiteten Optionen sind [AUTOMATIC1111s Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/comfy-org/ComfyUI) (node-basiert, mehr Kontrolle), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (ausgereifte professionelle UI) und [Fooocus](https://github.com/lllyasviel/Fooocus) (vereinfacht, wenigste Klicks zum ersten Bild). PromptQuorum wird jede dieser Oberflächen in eigenen Tests behandeln; dieser Artikel konzentriert sich auf das zugrundeliegende Modell.',
+          '**Entscheidend: „Stable Diffusion“ bezeichnet die Modellgewichte und den Inferenz-Code, keine fertige Anwendung.** Um einen Prompt einzugeben und ein Bild zu sehen, brauchen Sie eine Oberfläche. Verbreitet sind [AUTOMATIC1111s Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (letztes getaggtes Release 1.10.1, Februar 2025), [ComfyUI](https://github.com/comfy-org/ComfyUI) (node-basiert, mehr Kontrolle, Releases im Dezember 2026), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (professionell ausgerichtete UI, Releases im Dezember 2026) und [Fooocus](https://github.com/lllyasviel/Fooocus) (vereinfacht; laut Maintainer nur noch eingeschränkter Langzeit-Support mit Fehlerbehebungen). Siehe unsere Tests zu [AUTOMATIC1111](/de/power-local-llm/automatic1111-review), [ComfyUI](/de/power-local-llm/comfyui-review), [InvokeAI](/de/power-local-llm/invokeai-review) und [Fooocus](/de/power-local-llm/fooocus-review); dieser Artikel behandelt das Modell selbst.',
         ],
       },
       versionHistory: {
@@ -425,9 +447,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Version': 'SD 2.0 / SD 2.1', 'Veröffentlicht': 'November–Dezember 2022', 'Lizenzfamilie': 'CreativeML Open RAIL++-M', 'Wichtige Änderung': 'Neuer Text-Encoder (OpenCLIP); gemischte Community-Resonanz gegenüber dem 1.5-Ökosystem' },
           { 'Version': 'SDXL 1.0', 'Veröffentlicht': 'Juli 2023', 'Lizenzfamilie': 'CreativeML Open RAIL++-M', 'Wichtige Änderung': 'Größeres Basismodell (~3,5 Mrd. Parameter), schärfere Details und Komposition bei 1024×1024' },
           { 'Version': 'SD 3 Medium', 'Veröffentlicht': 'Juni 2024 (Gewichte)', 'Lizenzfamilie': 'Stability AI Community License', 'Wichtige Änderung': 'Neue Multimodal-Diffusion-Transformer-Architektur (MMDiT), verbesserte Textdarstellung und Prompt-Treue' },
-          { 'Version': 'SD 3.5 (Large, Large Turbo, Medium)', 'Veröffentlicht': 'Oktober 2024', 'Lizenzfamilie': 'Stability AI Community License', 'Wichtige Änderung': 'Large (8 Mrd. Parameter) verbessert Bildqualität und Vielfalt; Large Turbo tauscht etwas Qualität gegen 4-Schritt-Generierungsgeschwindigkeit; Medium (2,5 Mrd.) zielt auf Hardware mit weniger VRAM' },
+          { 'Version': 'SD 3.5 (Large, Large Turbo, Medium)', 'Veröffentlicht': 'Oktober 2024', 'Lizenzfamilie': 'Stability AI Community License', 'Wichtige Änderung': 'Large (8 Mrd.): bessere Qualität und Vielfalt; Large Turbo: 4 Schritte; Medium (2,5 Mrd.): weniger VRAM' },
         ],
-        note: 'Versionsdaten und Parameterzahlen werden von Stability AI und Drittquellen breit berichtet; prüfen Sie genaue Zahlen und neuere Releases auf [Stability AI](https://stability.ai/news), bevor Sie sie in einer technischen Spezifikation zitieren. Zuletzt geprüft am 2026-09-05.',
+        note: 'Versionsdaten und Parameterzahlen werden von Stability AI und Drittquellen breit berichtet; prüfen Sie genaue Zahlen und neuere Releases auf [Stability AI](https://stability.ai/news), bevor Sie sie in einer technischen Spezifikation zitieren.',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -438,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'VRAM Ihrer GPU prüfen', whyItMatters: 'Bestätigen Sie, dass Ihre GPU genug VRAM für die gewünschte Version hat (siehe Hardware-Tabelle unten) — das bestimmt, welche Stable-Diffusion-Version und Präzision realistisch läuft.' },
           { title: 'Eine Oberflächen-UI installieren', whyItMatters: 'Laden Sie AUTOMATIC1111s Stable Diffusion WebUI, ComfyUI, InvokeAI oder Fooocus herunter — Stable Diffusion hat keinen eigenen Installer, dieser Schritt ist zwingend.' },
-          { title: 'Die Modellgewichte herunterladen', whyItMatters: 'Laden Sie die Checkpoint-Datei (z. B. von [Hugging Face](https://huggingface.co/stabilityai) oder der Stability-AI-Seite) für die gewünschte Version herunter — SD 1.5, SDXL oder SD 3.5 — und prüfen Sie die Lizenzbedingungen für Ihre geplante Nutzung, bevor Sie herunterladen.' },
+          { title: 'Die Modellgewichte herunterladen', whyItMatters: 'Laden Sie den Checkpoint der gewünschten Version herunter: SD 1.5 aus dem von der Community gepflegten [Repository stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5), SDXL und SD 3.5 von [stabilityai auf Hugging Face](https://huggingface.co/stabilityai) (SD 3.5 verlangt ein Konto und die Zustimmung zur Lizenz). Prüfen Sie vorher die Lizenz für Ihre geplante Nutzung.' },
           { title: 'Den Checkpoint im Modelle-Ordner der UI ablegen', whyItMatters: 'Jede Oberfläche erwartet Modelldateien in einem bestimmten Verzeichnis (dokumentiert im jeweiligen Setup-Guide), damit sie den Checkpoint beim Start erkennt und lädt.' },
           { title: 'Prompt schreiben und generieren', whyItMatters: 'Geben Sie einen Text-Prompt ein, stellen Sie Auflösung und Sampling-Schritte ein und generieren Sie — der erste Durchlauf ist typischerweise langsamer, während das Modell in den VRAM lädt.' },
           { title: 'Optionale Erweiterungen bei Bedarf hinzufügen', whyItMatters: 'LoRAs (kleine Stil-/Motiv-Fine-Tunes), ControlNet (Pose- und Kompositionssteuerung) und eigene Checkpoints sind Community-Erweiterungen auf dem Basismodell, nicht Teil von Stable Diffusion selbst.' },
@@ -455,15 +477,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Version', 'Lizenz', 'Kommerzielle Nutzung', 'Wichtige Bedingung'],
         rows: [
-          { 'Version': 'SD 1.5, SD 2.1, SDXL 1.0', 'Lizenz': 'CreativeML Open RAIL-M / RAIL++-M', 'Kommerzielle Nutzung': 'Erlaubt, keine Umsatzschwelle', 'Wichtige Bedingung': 'Nutzungsbasierte Einschränkungen verbieten schädliche, illegale oder eindeutig irreführende Inhalte; abgeleitete Werke müssen dieselben Einschränkungen übernehmen' },
-          { 'Version': 'SD 3, SD 3.5 (alle Varianten)', 'Lizenz': 'Stability AI Community License', 'Kommerzielle Nutzung': 'Kostenlos unter 1.000.000 USD Jahresumsatz (aggregiert, Sie und verbundene Unternehmen)', 'Wichtige Bedingung': 'Registrierung bei [Stability AI](https://stability.ai/community-license) für kommerzielle Nutzung erforderlich; Lizenz erlischt beim Überschreiten der 1-Mio.-USD-Schwelle, dann [Enterprise-Lizenz](https://stability.ai/enterprise) nötig' },
+          { 'Version': 'SD 1.5, SD 2.1, SDXL 1.0', 'Lizenz': 'CreativeML Open RAIL-M / RAIL++-M', 'Kommerzielle Nutzung': 'Erlaubt, keine Umsatzschwelle', 'Wichtige Bedingung': 'Verbot schädlicher, illegaler oder irreführender Inhalte; Derivate übernehmen die Bedingungen' },
+          { 'Version': 'SD 3, SD 3.5 (alle Varianten)', 'Lizenz': 'Stability AI Community License', 'Kommerzielle Nutzung': 'Kostenlos unter 1.000.000 USD Jahresumsatz (aggregiert, Sie und verbundene Unternehmen)', 'Wichtige Bedingung': '[Registrierung](https://stability.ai/community-license) bei kommerzieller Nutzung; ab 1 Mio. USD Umsatz [Enterprise](https://stability.ai/enterprise)' },
         ],
         content: [
           'Diese Unterscheidung ist wichtig für alle, die generierte Bilder in einem kommerziellen Produkt einsetzen möchten. Die ältere CreativeML Open RAIL-M / RAIL++-M-Lizenz, die für SD 1.5, SD 2.1 und SDXL gilt, erlaubt kommerzielle Nutzung ohne Umsatzgrenze — ihre Einschränkungen sind nutzungsbasiert (kein Erzeugen schädlicher, illegaler oder entmenschlichender Inhalte), nicht umsatzbasiert, und jede abgeleitete Feinabstimmung muss dieselben Einschränkungen übernehmen.',
           'SD 3 und SD 3.5 laufen dagegen unter der neueren Stability AI Community License. Laut dem auf Hugging Face veröffentlichten Lizenztext erfordert kommerzielle oder organisatorische Nutzung eine Registrierung bei Stability AI, und wenn Sie oder verbundene Unternehmen zusammen mehr als 1.000.000 USD Jahresumsatz erzielen, erlischt die im Vertrag gewährte Lizenz und Sie müssen eine Enterprise-Lizenz bei Stability AI beantragen, die nach Ermessen von Stability AI mit separat verhandelten Bedingungen gewährt wird.',
-          'Nicht-kommerzielle Nutzung und Forschung mit SD 3/3.5 erfordern unter der Community License keine Registrierung. Separat betreibt Stability AI zudem ein Mitgliedschaftsprogramm (Non-Commercial, Professional, Enterprise) für gehostete API und Tools — diese Mitgliedschaft ist ein eigenständiges kommerzielles Angebot, getrennt von den oben genannten Self-Hosting-Lizenzbedingungen, und beide Bedingungen können sich ändern. Bestätigen Sie den aktuellen Wortlaut direkt auf [stability.ai](https://stability.ai), bevor Sie eine Geschäftsentscheidung darauf stützen.',
+          'Nicht-kommerzielle und Forschungsnutzung von SD 3/3.5 erfordert unter der Community License keine Registrierung. Die [Lizenzseite](https://stability.ai/license) von Stability AI nennt zwei Stufen: Community (kostenlos) und Enterprise (individueller Preis, für Organisationen über 1 Mio. USD Jahresumsatz). Bedingungen können sich ändern; prüfen Sie den aktuellen Wortlaut vor einer Geschäftsentscheidung.',
         ],
-        note: 'Lizenzbedingungen sind Rechtstext, keine Marketingaussage — dieser Abschnitt fasst öffentlich veröffentlichte Bedingungen mit Stand 2026-09-05 zusammen, ist aber keine Rechtsberatung. Lesen Sie vor einem kommerziellen Einsatz die tatsächliche Lizenzdatei der geplanten Version (z. B. die `LICENSE.md` auf der jeweiligen Hugging-Face-Seite).',
+        note: 'Lizenzbedingungen sind Rechtstext, kein Werbetext. Dieser Abschnitt fasst öffentlich veröffentlichte Bedingungen zusammen und ist keine Rechtsberatung. Lesen Sie vor kommerziellem Einsatz die Lizenzdatei der konkreten Version.',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -471,10 +493,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Version', 'Minimum VRAM', 'Komfortables VRAM', 'Hinweise'],
         rows: [
-          { 'Version': 'SD 1.5', 'Minimum VRAM': '4 GB VRAM', 'Komfortables VRAM': '8 GB VRAM', 'Hinweise': 'Läuft auf den meisten GPUs des letzten Jahrzehnts; größtes Checkpoint-/LoRA-Ökosystem aller Versionen' },
+          { 'Version': 'SD 1.5', 'Minimum VRAM': '4 GB VRAM', 'Komfortables VRAM': '8 GB VRAM', 'Hinweise': 'Läuft auf vielen Consumer-GPUs (AUTOMATIC1111: 4 GB); sehr großes Checkpoint-/LoRA-Ökosystem' },
           { 'Version': 'SDXL 1.0', 'Minimum VRAM': '8 GB VRAM (mit Speicheroptimierungen)', 'Komfortables VRAM': '12–16 GB VRAM', 'Hinweise': 'Ausgelegt für native 1024×1024-Ausgabe; langsamer und schwerer pro Bild als SD 1.5' },
-          { 'Version': 'SD 3.5 Medium', 'Minimum VRAM': '~6 GB VRAM (FP16)', 'Komfortables VRAM': '8–10 GB VRAM', 'Hinweise': 'Kleinste SD-3.5-Variante (2,5 Mrd. Parameter), für Hardware mit weniger VRAM' },
-          { 'Version': 'SD 3.5 Large / Large Turbo', 'Minimum VRAM': '~11 GB VRAM (FP8)', 'Komfortables VRAM': '16 GB+ VRAM (FP16)', 'Hinweise': '8 Mrd. Parameter; Large Turbo tauscht etwas Qualität gegen 4-Schritt-Generierungsgeschwindigkeit' },
+          { 'Version': 'SD 3.5 Medium', 'Minimum VRAM': 'Etwa 10 GB VRAM', 'Komfortables VRAM': '12 GB VRAM oder mehr', 'Hinweise': '2,5 Mrd. Parameter; laut Stability AI 9,9 GB VRAM ohne Text-Encoder' },
+          { 'Version': 'SD 3.5 Large / Large Turbo', 'Minimum VRAM': 'Etwa 11 GB VRAM (FP8)', 'Komfortables VRAM': 'Über 18 GB VRAM (FP16)', 'Hinweise': '8 Mrd. Parameter; Large Turbo tauscht etwas Qualität gegen 4-Schritt-Generierungsgeschwindigkeit' },
         ],
         note: 'Der genaue VRAM-Bedarf hängt von Auflösung, Batch-Größe, Präzision (FP16 vs. FP8/quantisiert) und den in der jeweiligen UI aktivierten Optimierungen (z. B. Attention Slicing, Model Offloading) ab — verstehen Sie diese Werte als Planungsrahmen, nicht als Garantie, und prüfen Sie die aktuelle Dokumentation der jeweiligen UI.',
       },
@@ -483,9 +505,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preise: Kostenloses Self-Hosting vs. Stability-AI-Pläne',
         content: [
           '**Self-Hosting von Stable Diffusion ist kostenlos — Sie zahlen nur für Ihre eigene Hardware und den Stromverbrauch, gemäß der für Ihre gewählte Version geltenden Lizenz (siehe Lizenzabschnitt oben).** Es gibt keine von PromptQuorum erfasste Gebühr für das Herunterladen und Ausführen der Gewichte in Eigenregie, und für lokale, Offline-Generierung ist kein Abonnement erforderlich.',
-          'Stability AI verkauft separat gehosteten Zugang für Leser, die keine eigene GPU betreiben möchten: eine kostenlose Non-Commercial-Mitgliedschaft (für private/Forschungsnutzung), eine kostenpflichtige monatliche Professional-Stufe (ermöglicht selbstgehostete kommerzielle Nutzung und gehosteten API-Zugang) sowie eine individuell bepreiste Enterprise-Stufe für große Organisationen oberhalb der Umsatzschwelle der Community License. Stability AI bietet zudem Pay-as-you-go-API-Credits für bedarfsgerechte Generierung ohne Abonnement.',
+          'Stability AI verkauft separat gehosteten Zugang: API-Credits nach Verbrauch auf der [Entwicklerplattform](https://platform.stability.ai) sowie Enterprise-Lizenzen für Organisationen über der Umsatzschwelle der Community License.',
         ],
-        note: 'Die Namen und genauen Preise der Stability-AI-Mitgliedschaftsstufen sind SaaS-Preise und ändern sich mit der Zeit — bestätigen Sie aktuelle Stufennamen und Preise direkt auf [stability.ai](https://stability.ai), bevor Sie einen gehosteten Plan einplanen. Dieser Artikel schätzt oder rundet keine aktuellen Dollarbeträge.',
+        note: 'Preise für API-Credits ändern sich. Prüfen Sie den aktuellen Stand auf [platform.stability.ai](https://platform.stability.ai), bevor Sie budgetieren.',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -495,17 +517,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Option': 'Stable Diffusion (via AUTOMATIC1111/ComfyUI)',
-            'Am besten für': 'Größtes Checkpoint-/LoRA-/ControlNet-Ökosystem, volle lokale Kontrolle',
+            'Am besten für': 'Sehr großes Checkpoint-/LoRA-/ControlNet-Ökosystem, volle lokale Kontrolle',
             'Selbst hostbar': 'Ja — kostenlos, eigene GPU',
             'Lizenz / Kosten': 'RAIL-M (SD 1.5/2.1/SDXL, keine Grenze) oder Community License (SD 3/3.5, kostenlos unter 1 Mio. USD Umsatz)',
             'Wichtiger Kompromiss': 'Erfordert separate UI; neuere Versionen verlangen Lizenzregistrierung für kommerzielle Nutzung',
           },
           {
             'Option': 'FLUX (Black Forest Labs)',
-            'Am besten für': 'Fotorealismus und Prompt-Treue direkt ab Werk',
+            'Am besten für': 'Fotorealismus und Prompt-Treue; FLUX.2 [klein] 4B für kleinere GPUs',
             'Selbst hostbar': 'Ja — kostenlos, eigene GPU',
-            'Lizenz / Kosten': 'FLUX.1 schnell ist Apache 2.0 (uneingeschränkt); FLUX dev/Kontext benötigen für kommerzielle Nutzung eine kostenpflichtige Lizenz',
-            'Wichtiger Kompromiss': 'Kleineres Community-Ökosystem als Stable Diffusion; Lizenz variiert stark je Variante',
+            'Lizenz / Kosten': 'FLUX.1 schnell und FLUX.2 [klein] 4B: Apache 2.0; [dev] und [klein] 9B nur nicht-kommerziell',
+            'Wichtiger Kompromiss': 'Kleineres Community-Ökosystem als Stable Diffusion; Lizenz stark variantenabhängig',
           },
           {
             'Option': 'Community-SDXL-Checkpoints (Civitai-Forks wie Pony Diffusion, Juggernaut XL)',
@@ -522,15 +544,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wichtiger Kompromiss': 'Keine lokale Privatsphäre oder Offline-Nutzung; kein Self-Hosting oder Fine-Tuning des Basismodells möglich',
           },
           {
-            'Option': 'DALL-E 3 (über ChatGPT/API)',
-            'Am besten für': 'Starke Befolgung einfacher Anweisungen, integriert in ChatGPT',
+            'Option': 'OpenAI-Bildgenerierung (ChatGPT/GPT-Image-API)',
+            'Am besten für': 'Befolgt einfache Anweisungen gut, in ChatGPT integriert',
             'Selbst hostbar': 'Nein — nur Cloud',
-            'Lizenz / Kosten': 'In ChatGPT Plus/Pro enthalten oder Pay-as-you-go-API',
-            'Wichtiger Kompromiss': 'Keine Offline-Nutzung, kein Fine-Tuning, kein Checkpoint-Ökosystem',
+            'Lizenz / Kosten': 'ChatGPT-Abo oder API nach Verbrauch',
+            'Wichtiger Kompromiss': 'Nur Cloud, kein Fine-Tuning; DALL-E 3 ist seit 12. Mai 2026 nicht mehr in der API',
           },
           {
             'Option': 'Adobe Firefly',
-            'Am besten für': 'Kommerziell abgesicherte Trainingsdaten-Garantien für Unternehmens-/Kreativteams',
+            'Am besten für': 'Teams, die laut Adobe lizenzierte Trainingsdaten wünschen',
             'Selbst hostbar': 'Nein — nur Cloud',
             'Lizenz / Kosten': 'Abonnement, gebündelt mit Creative Cloud oder eigenständig',
             'Wichtiger Kompromiss': 'Keine lokale Kontrolle oder Self-Hosting; tauscht Flexibilität gegen Freistellung und Adobe-App-Integration',
@@ -542,22 +564,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Für wen sich Stable Diffusion eignet',
         items: [
-          '**Leser, die das größte lokale Bildmodell-Ökosystem wollen.** Kein anderes offenes Bildmodell hat so viele Community-Checkpoints, LoRAs und ControlNet-Integrationen um sich herum aufgebaut.',
-          '**Leser, die bereit sind, eine UI zu installieren.** Wer ohnehin bereit ist, AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus einzurichten, erhält mit Stable Diffusion die größte Bandbreite an vortrainierten Stilen und Fine-Tunes zum Laden.',
-          '**Leser, die volle lokale Kontrolle und Privatsphäre wollen.** Nach dem Download läuft die Generierung vollständig auf der eigenen GPU — es verlassen keine Bilder oder Prompts den eigenen Rechner.',
+          '**Leser, die ein sehr großes lokales Bildmodell-Ökosystem wollen.** Rund um Stable Diffusion gibt es viele Community-Checkpoints, LoRAs und ControlNet-Integrationen.',
+          '**Leser, die bereit sind, eine UI zu installieren.** Wer ohnehin bereit ist, AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus einzurichten, erhält mit Stable Diffusion eine sehr große Bandbreite an vortrainierten Stilen und Fine-Tunes zum Laden.',
+          '**Leser, die lokale Kontrolle und Datenschutz wollen.** Nach dem Download läuft die Generierung auf Ihrer GPU, das Modell sendet Prompts und Bilder nicht an einen Cloud-Anbieter. Prüfen Sie, was Ihre UI und Erweiterungen übertragen.',
           '**Kleinunternehmen oder Einzelperson unter der 1-Mio.-USD-Umsatzschwelle.** Sowohl die älteren RAIL-M-lizenzierten Versionen als auch SD 3/3.5s Community License (mit kostenloser Registrierung) erlauben kommerzielle Nutzung ohne Abonnement in dieser Größenordnung.',
-          '**Hobbyist oder Künstler, der einen eigenen Stil trainieren möchte.** Die Größe und Reife des Stable-Diffusion-Checkpoint- und LoRA-Training-Ökosystems macht es zur am besten dokumentierten Option, um ein persönliches Stilmodell zu trainieren.',
+          '**Hobbyisten oder Künstler, die einen eigenen Stil trainieren wollen.** Das ausgereifte Checkpoint- und LoRA-Ökosystem macht Stable Diffusion zu einer gut dokumentierten Option für persönliche Stilmodelle.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Für wen sich Stable Diffusion nicht eignet',
         items: [
-          '**Leser, die eine Ein-Klick-App ohne Einrichtung wollen.** Stable Diffusion sind Gewichte und Code, keine App — Sie müssen zunächst eine separate UI installieren und konfigurieren. Leser, die keinerlei Einrichtung wollen, sollten stattdessen ein Cloud-Tool wie Midjourney oder DALL-E 3 in Betracht ziehen.',
-          '**Leser mit wenig VRAM und ohne Geduld für Optimierungen.** SDXL und SD 3.5 Large benötigen 8 GB+ bzw. 12–16 GB+ VRAM; Leser mit älteren oder integrierten GPUs brauchen eventuell quantisierte/optimierte Builds oder sollten bei SD 1.5 bleiben, oder eine Cloud-Alternative nutzen.',
+          '**Leser, die eine Ein-Klick-App ohne Einrichtung wollen.** Stable Diffusion besteht aus Gewichten und Code, nicht aus einer App: Sie müssen zuerst eine UI installieren und konfigurieren. Wer gar nichts einrichten will, sollte Cloud-Tools wie Midjourney oder ChatGPT prüfen.',
+          '**Leser mit wenig VRAM und ohne Geduld für Optimierungen.** SDXL braucht 8 GB oder mehr, SD 3.5 Large selbst mit FP8 etwa 11 GB; bei älteren oder integrierten GPUs helfen optimierte Builds, SD 1.5 oder eine Cloud-Alternative.',
           '**Organisation oberhalb der 1-Mio.-USD-Jahresumsatzschwelle, die SD 3 oder SD 3.5 einsetzen will.** Die Community License erfordert oberhalb dieser Grenze eine Enterprise-Lizenz von Stability AI — planen Sie diese Verhandlung ein oder nutzen Sie eine ältere RAIL-M-lizenzierte Version, falls sie zum Einsatzzweck passt.',
-          '**Leser, die den besten Fotorealismus ab Werk mit dem geringsten Prompt-Aufwand wollen.** Community-Berichte und Vergleiche 2026 bewerten FLUX generell vor dem Stable-Diffusion-Basismodell bei Fotorealismus und Prompt-Treue, wobei fein abgestimmte Stable-Diffusion-Checkpoints diesen Abstand für bestimmte Stile deutlich verringern können.',
-          '**Unternehmensteam, das eine Freistellung gegen Trainingsdaten-Ansprüche benötigt.** Die Trainingsdaten von Stable Diffusion stammen unter anderem aus dem öffentlichen LAION-5B-Datensatz; Teams, die eine vertragliche Freistellung für dieses Risiko brauchen, sollten stattdessen Adobe Firefly prüfen.',
+          '**Leser, die Fotorealismus mit möglichst wenig Prompt-Aufwand wollen.** Viele Nutzer ziehen dafür FLUX dem Basismodell von Stable Diffusion vor, auch wenn feinabgestimmte Checkpoints den Abstand bei einzelnen Stilen verringern können. PromptQuorum hat das nicht gebenchmarkt.',
+          '**Unternehmensteams, die eine Freistellung gegen Trainingsdaten-Ansprüche brauchen.** Die ursprünglichen Versionen nutzten den öffentlichen Datensatz LAION-5B; wer vertragliche Freistellung braucht, sollte Adobe Firefly prüfen, für das Adobe sie bei berechtigten Enterprise-Tarifen anbietet.',
         ],
       },
       faq: {
@@ -566,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Stable Diffusion kostenlos?',
-            a: 'Ja, für Self-Hosting. Die Modellgewichte und der Code sind kostenlos von Hugging Face und GitHub herunterladbar, und der Betrieb auf der eigenen GPU kostet nichts außer der eigenen Hardware und dem Strom. Stability AI verkauft separat eine gehostete Mitgliedschaft und Pay-as-you-go-API-Credits für Leser ohne eigene GPU — aktuelle Stufennamen und Preise auf stability.ai prüfen.',
+            a: 'Ja, beim Self-Hosting. Die Gewichte sind kostenlos von Hugging Face herunterladbar, und der Betrieb auf der eigenen GPU kostet nur Hardware und Strom (Lizenzbedingungen gelten, besonders für die kommerzielle Nutzung von SD 3/3.5). Stability AI verkauft separat API-Credits für alle ohne eigene GPU.',
           },
           {
             q: 'Brauche ich eine spezielle App, um Stable Diffusion auszuführen?',
@@ -582,23 +604,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie viel VRAM braucht Stable Diffusion?',
-            a: 'Das hängt von der Version ab: SD 1.5 läuft mit nur 4 GB VRAM, SDXL benötigt für komfortable Nutzung etwa 8–12 GB, SD 3.5 Medium braucht etwa 6–10 GB, und SD 3.5 Large will etwa 11 GB (FP8) bis 16 GB+ (FP16). Der genaue Bedarf variiert je nach Auflösung, Batch-Größe und den von der gewählten UI aktivierten Optimierungen.',
+            a: 'Das hängt von der Version ab: SD 1.5 läuft mit etwa 4 GB VRAM, SDXL braucht rund 8–12 GB, SD 3.5 Medium etwa 10 GB (laut Stability AI 9,9 GB ohne Text-Encoder) und SD 3.5 Large etwa 11 GB mit FP8-Optimierung oder über 18 GB bei FP16. Der genaue Bedarf hängt von Auflösung, Batch-Größe und UI-Optimierungen ab.',
           },
           {
             q: 'Wo lade ich Stable Diffusion herunter?',
-            a: 'Offizielle Modellgewichte werden auf [Hugging Face](https://huggingface.co/stabilityai) unter der Organisation stabilityai veröffentlicht, der ursprüngliche Forschungscode liegt auf GitHub unter [stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) und [stability-ai/generative-models](https://github.com/Stability-AI/generative-models). Zum Laden und Ausführen der heruntergeladenen Gewichte brauchen Sie separat eine UI wie AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus.',
+            a: 'Die Gewichte für SD 3.5 und SDXL liegen auf [Hugging Face](https://huggingface.co/stabilityai) unter stabilityai. SD 1.5 gibt es im von der Community gepflegten [Repository stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Öffentliche SD-2.x-Repositories führt Stability AI auf Hugging Face nicht mehr. Der Inferenz-Code liegt auf GitHub unter [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Zusätzlich brauchen Sie eine UI wie AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus.',
           },
           {
             q: 'Ist Stable Diffusion besser als FLUX oder Midjourney?',
-            a: 'Das hängt davon ab, was Ihnen wichtig ist. FLUX führt Stand 2026 allgemein bei Fotorealismus und Prompt-Treue ab Werk, und Midjourney ist für eine markante Standard-Ästhetik mit minimalem Prompt-Aufwand bekannt, aber beide lassen sich nicht auf eigener Hardware selbst hosten. Der Vorteil von Stable Diffusion ist die Größe seines offenen Ökosystems — die größte Zahl an Community-Checkpoints, LoRA-Fine-Tunes und ControlNet-Tools jeder lokalen Bildmodellfamilie — plus volle lokale Kontrolle und, bei älteren Versionen, keine kommerzielle Umsatzgrenze.',
+            a: 'Das hängt davon ab, was Ihnen wichtig ist. FLUX wird für Fotorealismus und Prompt-Treue oft bevorzugt, Midjourney ist für seinen eigenen Standardstil bekannt, lässt sich aber nicht selbst hosten. FLUX läuft ebenfalls lokal. Der Vorteil von Stable Diffusion ist ein sehr großes offenes Ökosystem aus Checkpoints, LoRAs und ControlNet-Tools sowie bei älteren Versionen keine kommerzielle Umsatzgrenze. PromptQuorum hat diese nicht gegeneinander gebenchmarkt.',
           },
           {
             q: 'Was ist der Unterschied zwischen SD 1.5, SDXL und SD 3.5?',
-            a: 'SD 1.5 (2022) ist das kleinste und leichteste Modell, mit bei weitem dem größten Community-Checkpoint-Ökosystem. SDXL (2023) ist ein größeres Basismodell für schärfere Details und native 1024×1024-Ausgabe. SD 3.5 (2024) nutzt eine neuere Multimodal-Diffusion-Transformer-Architektur mit verbesserter Textdarstellung und Prompt-Treue, wechselt aber zur Stability AI Community License statt der älteren RAIL-M-Lizenz von 1.5, 2.1 und SDXL.',
+            a: 'SD 1.5 (2022) ist das kleinste und leichteste Modell, mit einem sehr großen Community-Checkpoint-Ökosystem. SDXL (2023) ist ein größeres Basismodell für schärfere Details und native 1024×1024-Ausgabe. SD 3.5 (2024) nutzt eine neuere Multimodal-Diffusion-Transformer-Architektur mit verbesserter Textdarstellung und Prompt-Treue, wechselt aber zur Stability AI Community License statt der älteren RAIL-M-Lizenz von 1.5, 2.1 und SDXL.',
           },
           {
             q: 'Kann ich mein eigenes Stable-Diffusion-Modell fein abstimmen?',
             a: 'Ja. Das Training von LoRAs (leichtgewichtige Stil-/Motiv-Fine-Tunes) und vollständigen eigenen Checkpoints auf Basis von Stable Diffusion ist einer der am besten dokumentierten Workflows in der Open-Source-Bildgenerierungs-Community, unterstützt durch speziell dafür gebaute Tools. Der resultierende Fine-Tune übernimmt die Lizenzeinschränkungen des Basismodells, aus dem er trainiert wurde.',
+          },
+          {
+            q: 'Ist Stable Diffusion ein LLM, und kann ein lokales LLM damit arbeiten?',
+            a: 'Nein. Stable Diffusion ist ein Latent-Diffusion-Bildmodell, kein Sprachmodell; Werkzeuge nur für Text-LLMs können seine Checkpoints nicht ausführen. Beide können aber zusammenarbeiten: Ein lokales LLM kann eine kurze Idee zu einem detaillierten Bild-Prompt ausformulieren, und [Open WebUI](https://docs.openwebui.com) kann ein Chat-Modell mit AUTOMATIC1111 oder ComfyUI zur Bildgenerierung verbinden. Beide Modelle brauchen Speicher, auf einer GPU müssen sie eventuell nacheinander laufen.',
+          },
+          {
+            q: 'Welche Systemanforderungen hat Stable Diffusion lokal?',
+            a: 'Entscheidend ist die GPU: etwa 4 GB VRAM für SD 1.5, 8–12 GB für SDXL, etwa 10 GB für SD 3.5 Medium und etwa 11 GB (FP8) oder mehr für SD 3.5 Large. Die Checkpoint-Dateien belegen rund 4,3 GB (SD 1.5), 6,9 GB (SDXL Base), 5,1 GB (SD 3.5 Medium) und 16,5 GB (SD 3.5 Large), dazu Text-Encoder, LoRAs und Ausgaben. AUTOMATIC1111 dokumentiert die Installation für Windows, Linux und Macs mit Apple Silicon.',
+          },
+          {
+            q: 'Welche Einschränkungen gelten für Inhalte, die mit Stable Diffusion erzeugt werden?',
+            a: 'Die RAIL-Lizenzen für SD 1.5 und SDXL listen verbotene Nutzungen wie illegale oder schädliche Inhalte. Für Technologie von Stability AI verbietet die [Acceptable Use Policy](https://stability.ai/use-policy), die auch für selbst gehostete Gewichte gilt, unter anderem Darstellungen sexuellen Kindesmissbrauchs, nicht einvernehmliche Intimaufnahmen, illegale Pornografie und Inhalte zu sexuellen Handlungen oder sexueller Gewalt. Zusätzlich gilt lokales Recht. Dies ist keine Rechtsberatung.',
+          },
+          {
+            q: 'Lohnt sich Stable Diffusion noch?',
+            a: 'Ja, wenn Sie lokal generieren und viele Fine-Tunes nutzen wollen: SD 1.5 läuft auf bescheidenen GPUs, für SDXL gibt es viele Community-Checkpoints, und SD 3.5 ist die neueste Bildmodell-Familie, die Stability AI zum Download anbietet. Für Fotorealismus sollten Sie mit FLUX vergleichen. PromptQuorum hat für diese Seite keinen eigenen Praxisvergleich durchgeführt.',
           },
         ],
       },
@@ -606,19 +644,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Stable Diffusion verdient seinen Platz als Fundament lokaler, offener Bildgenerierung — nicht weil eine einzelne Version heute die beste Leistung liefert, sondern wegen der Tiefe des Ökosystems, das seit 2022 darum entstanden ist. Leser, die bereit sind, eine UI wie AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus zu installieren, erhalten Zugang zur größten Bibliothek an Community-Checkpoints, LoRA-Fine-Tunes und ControlNet-Tools jedes lokalen Bildmodells, plus volle Kontrolle über eigene Hardware und Daten. Der Kompromiss ist real: Es ist keine Ein-Klick-App, der Hardware-Bedarf skaliert deutlich je Version, und die Lizenz wechselte von der vollständig offenen CreativeML Open RAIL-M (SD 1.5/2.1/SDXL) zur umsatzgestaffelten Stability AI Community License (SD 3/3.5) — ein Unterschied, den man vor jedem kommerziellen Einsatz prüfen sollte. Leser, die den besten Fotorealismus ab Werk wollen, sollten zusätzlich FLUX prüfen; Leser, die keinerlei Einrichtung wollen, sollten ein Cloud-Tool wie Midjourney oder Adobe Firefly in Betracht ziehen. Für alle, die Bildgenerierung selbst hosten und vom größten umgebenden Toolset profitieren möchten, bleibt Stable Diffusion der vernünftige Ausgangspunkt.',
+          'Stable Diffusion bleibt eine verbreitete Grundlage für lokale Bildgenerierung mit offenen Gewichten, vor allem wegen des seit 2022 gewachsenen Ökosystems. Wer eine UI wie AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus installiert, erhält Zugang zu einer sehr großen Bibliothek an Community-Checkpoints, LoRA-Fine-Tunes und ControlNet-Tools sowie Kontrolle über Hardware und Daten. Der Kompromiss ist real: Es ist keine Ein-Klick-App, der Hardware-Bedarf wächst mit jeder Version, und die Lizenz wechselte von CreativeML Open RAIL (SD 1.5/2.1/SDXL) zur umsatzabhängigen Stability AI Community License (SD 3/3.5), was Sie vor kommerziellem Einsatz prüfen sollten. Wer vor allem Fotorealismus will, sollte auch FLUX testen; wer nichts einrichten will, Cloud-Tools wie Midjourney oder Adobe Firefly. Für selbst gehostete Bildgenerierung mit großem Werkzeugumfeld ist Stable Diffusion ein vernünftiger Startpunkt.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — offizielle Ankündigung und Bedingungen der Stability AI Community License für SD 3 und SD 3.5.',
-          '[Stability AI — offizielle Website](https://stability.ai) — Produktseiten, Mitgliedschaftsstufen und aktuelle API-Preise.',
+          '[Stability AI: Lizenz](https://stability.ai/license): aktuelle Community- und Enterprise-Lizenzstufen.',
           '[Stable Diffusion 3.5 Large — LICENSE.md auf Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — vollständiger Rechtstext der Community License inklusive der 1-Mio.-USD-Umsatzschwelle.',
-          '[CreativeML Open RAIL-M License — CompVis/stable-diffusion GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — vollständiger Rechtstext der Lizenz für SD 1.x und SD 2.x.',
-          '[Stability-AI-Modelle auf Hugging Face](https://huggingface.co/stabilityai) — offizielle Gewichte für alle Stable-Diffusion-Versionen.',
-          '[stability-ai/stablediffusion auf GitHub](https://github.com/Stability-AI/stablediffusion) — ursprüngliches Forschungscode-Repository.',
+          '[CreativeML Open RAIL-M License, CompVis/stable-diffusion auf GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): vollständiger Lizenztext für SD 1.x.',
+          '[Modelle von Stability AI auf Hugging Face](https://huggingface.co/stabilityai): offizielle SDXL- und SD-3.x-Gewichte.',
+          '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): verbotene Nutzungen der Stability-AI-Technologie.',
           '[stability-ai/generative-models auf GitHub](https://github.com/Stability-AI/generative-models) — aktuelle generative Modell-Codebasis von Stability AI, einschließlich SD 3.x.',
+          '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): Parameterzahlen, Release-Daten und VRAM-Angabe zu Medium.',
+          '[NVIDIA: TensorRT und Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM von SD 3.5 Large bei FP16 und FP8.',
+          '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): Abschaltung der DALL-E-API.',
+          '[FLUX.2 [klein] 4B auf Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B): Apache-2.0-Lizenz.',
         ],
       },
       relatedReading: {
@@ -628,6 +670,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Lokale KI-Bildgenerierung vs. Cloud: FLUX, SD 3.5, Qwen-Image vs. Adobe Firefly & getimg.ai](/de/power-local-llm/local-ai-image-generation-vs-cloud) — tieferer Vergleich lokaler Bildmodellfamilien bei Lizenz, VRAM und realen Anwendungsfällen.',
           '[Real-ESRGAN-Rezension: KI-Bild-Upscaler](/de/power-local-llm/real-esrgan-ai-image-upscaler-review) — ein ergänzendes lokales Tool zum Hochskalieren von mit Stable Diffusion oder einem anderen Modell erzeugten Bildern.',
           '[Local LLM Software-Verzeichnis 2026](/de/directory) — umfassendes App- und Tool-Verzeichnis für alle Plattformen.',
+          '[ComfyUI im Test](/de/power-local-llm/comfyui-review): node-basierte Oberfläche für Stable Diffusion und weitere Bildmodelle.',
+          '[Lokale KI-Tools für Bild und Video im Vergleich](/de/power-local-llm/local-llm-images-video-compared): Überblick über lokale Generierungs-Apps.',
         ],
       },
     },
@@ -635,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -647,7 +691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable Diffusion 2026: términos de licencia reales por versión (RAIL-M vs. Community License), VRAM para SD 1.5/SDXL/SD 3.5, enlaces de descarga y comparación honesta con FLUX y Midjourney.',
     twitterDescription:
-      'Stable Diffusion 2026: la familia de modelos abiertos explicada — licencia por versión, VRAM necesaria, dónde descargar los pesos y cómo se compara con FLUX, Midjourney y DALL-E 3.',
+      'Reseña de Stable Diffusion 2026: la familia de modelos de pesos abiertos explicada. Licencias por versión, VRAM, dónde descargar y comparación con FLUX, Midjourney y la generación de imágenes de OpenAI.',
     audience:
       'Lectores que deciden si autoalojar Stable Diffusion para generación local de imágenes — cubre qué interfaz necesitas, licencia por versión, requisitos de hardware y comparación con FLUX y herramientas en la nube.',
     readTime: '11 min de lectura',
@@ -663,10 +707,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'descargar pesos stable diffusion',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion es la familia de modelos abiertos detrás de la generación local de imágenes con IA — gratis para autoalojar, pero necesitas una interfaz aparte (AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus) para ejecutarlo.** Las versiones antiguas (SD 1.5, SD 2.1, SDXL) usan la licencia CreativeML Open RAIL-M sin límite de ingresos; las versiones nuevas (SD 3, SD 3.5) usan la Stability AI Community License, gratuita para organizaciones con menos de $1M de ingresos anuales, pero requiere registro y una licencia Enterprise por encima de ese umbral. El hardware necesario va de 4 GB de VRAM (SD 1.5) a 16 GB+ (SD 3.5 Large) — verifica los términos actuales y el tamaño de los archivos en [Stability AI](https://stability.ai) y [Hugging Face](https://huggingface.co/stabilityai) antes de invertir en hardware o comprometer un proyecto comercial a una versión concreta.',
+      '**Stable Diffusion es la familia de modelos de pesos abiertos detrás de gran parte de la generación local de imágenes con IA. Autoalojarla es gratis, pero necesitas una interfaz aparte (AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus) para ejecutarla.** SD 1.5 y SDXL usan licencias CreativeML Open RAIL sin límite de ingresos. SD 3 y SD 3.5 usan la Stability AI Community License: gratis por debajo de $1M de ingresos anuales, con registro para uso comercial, y con licencia Enterprise por encima. La VRAM necesaria va de unos 4 GB (SD 1.5) a unos 11 GB (SD 3.5 Large con optimización FP8) o más de 18 GB en FP16. Comprueba las condiciones en [Stability AI](https://stability.ai/license) y [Hugging Face](https://huggingface.co/stabilityai) antes de invertir en hardware o en un proyecto comercial.',
     quickAnswerTop: {
       es: {
         question: '¿Stable Diffusion es gratis y qué necesito para ejecutarlo localmente?',
@@ -676,10 +720,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los pesos y el código son gratis en Hugging Face y GitHub; ejecutarlos requiere una interfaz como AUTOMATIC1111 o ComfyUI.',
           'SD 1.5, SD 2.1 y SDXL usan la licencia CreativeML Open RAIL-M / RAIL++-M — uso comercial permitido, sin umbral de ingresos.',
           'SD 3 y SD 3.5 usan la Stability AI Community License — gratis con registro por debajo de $1M de ingresos anuales, licencia Enterprise por encima.',
-          'Hardware: SD 1.5 funciona con 4 GB de VRAM; SDXL quiere 8–12 GB; SD 3.5 Large quiere 12–16 GB+ según la precisión.',
-          'Stability AI también vende acceso API alojado y una membresía de pago para quienes no quieren autoalojar nada.',
+          'Hardware: SD 1.5 funciona con unos 4 GB de VRAM; SDXL pide 8–12 GB; SD 3.5 Medium unos 10 GB; SD 3.5 Large de unos 11 GB (FP8) a más de 18 GB (FP16).',
+          'Stability AI también vende créditos de API para quien no quiera autoalojar y licencias Enterprise para empresas grandes.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -707,9 +751,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion es una familia abierta de modelos de texto a imagen, no una app independiente — necesitas una interfaz aparte (AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus) para ejecutarla localmente.',
           'Se lanzó por primera vez el 22 de agosto de 2022, en conjunto por [Stability AI](https://stability.ai), el grupo de investigación CompVis de la LMU de Múnich y Runway ML, entrenado en parte con el conjunto de imágenes LAION-5B.',
           'Los términos de licencia difieren según la versión: SD 1.5/2.1/SDXL usan la licencia CreativeML Open RAIL-M / RAIL++-M (uso comercial permitido, sin límite de ingresos); SD 3/3.5 usan la Stability AI Community License (gratis por debajo de $1M de ingresos anuales con registro, licencia Enterprise requerida por encima).',
-          'Las necesidades de hardware escalan según la versión: 4 GB de VRAM cubren SD 1.5, SDXL quiere 8–12 GB, y SD 3.5 Large quiere aproximadamente 12–16 GB según la precisión.',
-          'Autoalojar es gratis bajo la licencia correspondiente; Stability AI vende por separado créditos de API alojada y una membresía de pago para quienes no quieren usar su propia GPU.',
-          'FLUX (Black Forest Labs) generalmente lidera en fotorrealismo y fidelidad al prompt en 2026; Stable Diffusion sigue liderando en profundidad de ecosistema — la mayor cantidad de checkpoints, LoRAs y herramientas ControlNet de la comunidad.',
+          'Los requisitos de hardware crecen con la versión: unos 4 GB de VRAM para SD 1.5, 8–12 GB para SDXL, unos 10 GB para SD 3.5 Medium (sin codificadores de texto) y de unos 11 GB (FP8) a más de 18 GB (FP16) para SD 3.5 Large.',
+          'Autoalojar es gratis bajo la licencia aplicable; Stability AI vende aparte créditos de API para lectores sin GPU propia.',
+          'FLUX (Black Forest Labs) es la principal alternativa de pesos abiertos y suele preferirse por su fotorrealismo; Stable Diffusion tiene uno de los ecosistemas más grandes de checkpoints, LoRAs y herramientas ControlNet. PromptQuorum no ha comparado ambos en benchmarks.',
         ],
       },
       whatIsStableDiffusion: {
@@ -723,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion es un modelo de difusión latente (LDM, latent diffusion model): genera imágenes eliminando gradualmente ruido de una representación comprimida de una imagen, guiado por un prompt de texto, en lugar de trabajar directamente sobre píxeles de resolución completa. Por eso puede ejecutarse en GPUs de consumo en lugar de requerir hardware de centro de datos.',
           'El modelo fue desarrollado por el grupo de investigación CompVis (Computer Vision & Learning) de la LMU de Múnich, dirigido por el profesor Björn Ommer, con Robin Rombach (más tarde en Stability AI) y Patrick Esser (Runway ML) como investigadores clave de la arquitectura de difusión latente subyacente. Stability AI financió el cómputo y colanzó la primera versión pública el 22 de agosto de 2022, junto con CompVis y Runway ML.',
           'Los datos de entrenamiento de las versiones originales usaron subconjuntos de [LAION-5B](https://laion.ai), un gran conjunto público de imágenes y texto creado por la organización sin fines de lucro alemana LAION — un punto relevante para el debate legal y ético en curso sobre el consentimiento de los datos de entrenamiento, que afecta a la mayoría de los modelos de imagen a gran escala, no solo a Stable Diffusion.',
-          '**Es fundamental entender que "Stable Diffusion" se refiere a los pesos del modelo y el código de inferencia, no a una aplicación terminada.** Para realmente escribir un prompt y ver una imagen, necesitas una interfaz. Las opciones más usadas son [Stable Diffusion WebUI de AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/comfy-org/ComfyUI) (basado en nodos, más control), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (interfaz profesional pulida) y [Fooocus](https://github.com/lllyasviel/Fooocus) (simplificado, el mínimo de clics para tu primera imagen). PromptQuorum cubrirá cada una de estas interfaces en reseñas dedicadas; este artículo se enfoca en el modelo subyacente.',
+          '**Importante: "Stable Diffusion" designa los pesos del modelo y el código de inferencia, no una aplicación terminada.** Para escribir un prompt y ver una imagen necesitas una interfaz. Las habituales son [Stable Diffusion WebUI de AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (última versión etiquetada 1.10.1, febrero de 2025), [ComfyUI](https://github.com/comfy-org/ComfyUI) (por nodos, más control, con versiones en diciembre de 2026), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (interfaz de estilo profesional, con versiones en diciembre de 2026) y [Fooocus](https://github.com/lllyasviel/Fooocus) (simplificada; su mantenedor indica soporte a largo plazo limitado, solo corrección de errores). Consulta nuestras reseñas de [AUTOMATIC1111](/es/power-local-llm/automatic1111-review), [ComfyUI](/es/power-local-llm/comfyui-review), [InvokeAI](/es/power-local-llm/invokeai-review) y [Fooocus](/es/power-local-llm/fooocus-review); este artículo trata sobre el modelo.',
         ],
       },
       versionHistory: {
@@ -733,12 +777,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Versión', 'Lanzamiento', 'Familia de licencia', 'Cambio destacado'],
         rows: [
           { 'Versión': 'SD 1.4 / SD 1.5', 'Lanzamiento': 'Agosto–octubre de 2022', 'Familia de licencia': 'CreativeML Open RAIL-M', 'Cambio destacado': 'Primera versión pública ampliamente adoptada; sigue siendo la base de miles de checkpoints de la comunidad' },
-          { 'Versión': 'SD 2.0 / SD 2.1', 'Lanzamiento': 'Noviembre–diciembre de 2022', 'Familia de licencia': 'CreativeML Open RAIL++-M', 'Cambio destacado': 'Nuevo codificador de texto (OpenCLIP); recepción mixta de la comunidad frente al ecosistema de checkpoints de 1.5' },
+          { 'Versión': 'SD 2.0 / SD 2.1', 'Lanzamiento': 'Noviembre–diciembre de 2022', 'Familia de licencia': 'CreativeML Open RAIL++-M', 'Cambio destacado': 'Nuevo codificador de texto (OpenCLIP); acogida mixta frente al ecosistema de checkpoints de 1.5' },
           { 'Versión': 'SDXL 1.0', 'Lanzamiento': 'Julio de 2023', 'Familia de licencia': 'CreativeML Open RAIL++-M', 'Cambio destacado': 'Modelo base más grande (~3.5B parámetros), mayor detalle y composición a 1024×1024' },
-          { 'Versión': 'SD 3 Medium', 'Lanzamiento': 'Junio de 2024 (pesos)', 'Familia de licencia': 'Stability AI Community License', 'Cambio destacado': 'Nueva arquitectura de transformador de difusión multimodal (MMDiT), mejor renderizado de texto y fidelidad al prompt' },
-          { 'Versión': 'SD 3.5 (Large, Large Turbo, Medium)', 'Lanzamiento': 'Octubre de 2024', 'Familia de licencia': 'Stability AI Community License', 'Cambio destacado': 'Large (8B parámetros) mejora calidad y diversidad; Large Turbo cambia algo de calidad por velocidad de generación en 4 pasos; Medium (2.5B) apunta a hardware con menos VRAM' },
+          { 'Versión': 'SD 3 Medium', 'Lanzamiento': 'Junio de 2024 (pesos)', 'Familia de licencia': 'Stability AI Community License', 'Cambio destacado': 'Nueva arquitectura MMDiT (transformador de difusión multimodal), mejor texto y fidelidad al prompt' },
+          { 'Versión': 'SD 3.5 (Large, Large Turbo, Medium)', 'Lanzamiento': 'Octubre de 2024', 'Familia de licencia': 'Stability AI Community License', 'Cambio destacado': 'Large (8B): más calidad y diversidad; Large Turbo: 4 pasos; Medium (2.5B): menos VRAM' },
         ],
-        note: 'Las fechas de versión y conteos de parámetros están ampliamente reportados por Stability AI y fuentes de terceros; verifica cifras exactas y nuevos lanzamientos en [Stability AI](https://stability.ai/news) antes de citarlos en una especificación técnica. Última verificación: 2026-09-05.',
+        note: 'Las fechas de versión y conteos de parámetros están ampliamente reportados por Stability AI y fuentes de terceros; verifica cifras exactas y nuevos lanzamientos en [Stability AI](https://stability.ai/news) antes de citarlos en una especificación técnica.',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -749,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Revisa la VRAM de tu GPU', whyItMatters: 'Confirma que tu GPU tiene suficiente VRAM para la versión que quieres (ver la tabla de hardware abajo) — esto determina qué versión y precisión de Stable Diffusion puedes ejecutar realmente.' },
           { title: 'Instala una interfaz', whyItMatters: 'Descarga Stable Diffusion WebUI de AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus — Stable Diffusion no tiene instalador propio, así que este paso es obligatorio, no opcional.' },
-          { title: 'Descarga los pesos del modelo', whyItMatters: 'Obtén el archivo de checkpoint (por ejemplo desde [Hugging Face](https://huggingface.co/stabilityai) o el sitio de Stability AI) para la versión específica que quieres — SD 1.5, SDXL o SD 3.5 — y confirma los términos de licencia para tu uso previsto antes de descargar.' },
+          { title: 'Descarga los pesos del modelo', whyItMatters: 'Descarga el checkpoint de la versión que quieras: SD 1.5 desde el [repositorio stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantenido por la comunidad, SDXL y SD 3.5 desde [stabilityai en Hugging Face](https://huggingface.co/stabilityai) (SD 3.5 exige una cuenta y aceptar la licencia). Revisa antes la licencia para tu uso.' },
           { title: 'Coloca el checkpoint en la carpeta de modelos de tu interfaz', whyItMatters: 'Cada interfaz espera los archivos de modelo en un directorio específico (documentado en la guía de configuración de esa interfaz) para poder detectarlos y cargarlos al iniciar.' },
           { title: 'Escribe un prompt y genera', whyItMatters: 'Ingresa un prompt de texto, ajusta la resolución y los pasos de muestreo, y genera — la primera ejecución suele ser más lenta mientras el modelo se carga en la VRAM.' },
           { title: 'Añade extensiones opcionales cuando te sientas cómodo', whyItMatters: 'Los LoRAs (ajustes finos ligeros de estilo/sujeto), ControlNet (guía de pose y composición) y checkpoints personalizados son complementos de la comunidad sobre el modelo base, no parte de Stable Diffusion en sí.' },
@@ -766,15 +810,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Versión', 'Licencia', 'Uso comercial', 'Condición clave'],
         rows: [
-          { 'Versión': 'SD 1.5, SD 2.1, SDXL 1.0', 'Licencia': 'CreativeML Open RAIL-M / RAIL++-M', 'Uso comercial': 'Permitido, sin umbral de ingresos', 'Condición clave': 'Restricciones basadas en el uso prohíben generar contenido dañino, ilegal o claramente engañoso; las obras derivadas deben mantener las mismas restricciones' },
-          { 'Versión': 'SD 3, SD 3.5 (todas las variantes)', 'Licencia': 'Stability AI Community License', 'Uso comercial': 'Gratis por debajo de $1,000,000 de ingresos anuales (agregado, tú y filiales)', 'Condición clave': 'Debes [registrarte con Stability AI](https://stability.ai/community-license) para uso comercial; la licencia termina al superar el umbral de $1M, requiriendo una [licencia Enterprise](https://stability.ai/enterprise) aparte' },
+          { 'Versión': 'SD 1.5, SD 2.1, SDXL 1.0', 'Licencia': 'CreativeML Open RAIL-M / RAIL++-M', 'Uso comercial': 'Permitido, sin umbral de ingresos', 'Condición clave': 'Prohíbe contenido dañino, ilegal o engañoso; las obras derivadas mantienen las condiciones' },
+          { 'Versión': 'SD 3, SD 3.5 (todas las variantes)', 'Licencia': 'Stability AI Community License', 'Uso comercial': 'Gratis por debajo de $1,000,000 de ingresos anuales (agregado, tú y filiales)', 'Condición clave': '[Registro](https://stability.ai/community-license) para uso comercial; sobre $1M de ingresos, [licencia Enterprise](https://stability.ai/enterprise)' },
         ],
         content: [
           'Esta distinción importa para cualquiera que planee usar imágenes generadas en un producto comercial. La licencia más antigua CreativeML Open RAIL-M / RAIL++-M, usada para SD 1.5, SD 2.1 y SDXL, permite el uso comercial sin límite de ingresos — sus restricciones se basan en el uso (no generar contenido dañino, ilegal o deshumanizante) en lugar de en los ingresos, y cualquier ajuste fino derivado debe mantener las mismas restricciones.',
           'SD 3 y SD 3.5, en cambio, operan bajo la más reciente Stability AI Community License. Según el texto de licencia publicado en Hugging Face, el uso comercial u organizacional requiere registrarse con Stability AI, y si tú o tus filiales generan más de $1,000,000 de ingresos anuales agregados, la licencia otorgada bajo el acuerdo termina y debes solicitar una licencia Enterprise a Stability AI, que se otorga a discreción de Stability AI con términos negociados por separado.',
-          'El uso no comercial y de investigación de SD 3/3.5 no requiere registro bajo la Community License. Por separado, Stability AI también opera un programa de membresía (Non-Commercial, Professional, Enterprise) para su API alojada y herramientas — esa membresía es una oferta comercial distinta de los términos de licencia de autoalojamiento anteriores, y ambos términos pueden cambiar, así que confirma la redacción actual directamente en [stability.ai](https://stability.ai) antes de basar una decisión de negocio en ella.',
+          'El uso no comercial y de investigación de SD 3/3.5 no requiere registro bajo la Community License. La [página de licencias](https://stability.ai/license) de Stability AI muestra dos niveles: Community (gratis) y Enterprise (precio a medida, para organizaciones con más de $1M de ingresos anuales). Las condiciones pueden cambiar; confirma el texto actual antes de decidir.',
         ],
-        note: 'Los términos de licencia son texto legal, no material de marketing — esta sección resume términos publicados públicamente con fecha 2026-09-05, pero no es asesoría legal. Lee el archivo de licencia real de la versión que planeas usar (por ejemplo, el `LICENSE.md` en la página de Hugging Face de cada modelo) antes de un despliegue comercial.',
+        note: 'Las condiciones de licencia son texto legal. Esta sección resume condiciones publicadas y no es asesoramiento jurídico. Lee el archivo de licencia de la versión concreta antes de un uso comercial.',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -782,10 +826,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Versión', 'VRAM mínima', 'VRAM cómoda', 'Notas'],
         rows: [
-          { 'Versión': 'SD 1.5', 'VRAM mínima': '4 GB VRAM', 'VRAM cómoda': '8 GB VRAM', 'Notas': 'Funciona en la mayoría de las GPUs de la última década; el ecosistema de checkpoints/LoRA más grande de todas las versiones' },
+          { 'Versión': 'SD 1.5', 'VRAM mínima': '4 GB VRAM', 'VRAM cómoda': '8 GB VRAM', 'Notas': 'Funciona en muchas GPU (AUTOMATIC1111: 4 GB); ecosistema muy amplio de checkpoints y LoRA' },
           { 'Versión': 'SDXL 1.0', 'VRAM mínima': '8 GB VRAM (con optimizaciones de memoria)', 'VRAM cómoda': '12–16 GB VRAM', 'Notas': 'Diseñado para salida nativa de 1024×1024; más lento y pesado por imagen que SD 1.5' },
-          { 'Versión': 'SD 3.5 Medium', 'VRAM mínima': '~6 GB VRAM (FP16)', 'VRAM cómoda': '8–10 GB VRAM', 'Notas': 'La variante más pequeña de SD 3.5 (2.5B parámetros), pensada para hardware con menos VRAM' },
-          { 'Versión': 'SD 3.5 Large / Large Turbo', 'VRAM mínima': '~11 GB VRAM (FP8)', 'VRAM cómoda': '16 GB+ VRAM (FP16)', 'Notas': '8B parámetros; Large Turbo cambia algo de calidad por velocidad de generación en 4 pasos' },
+          { 'Versión': 'SD 3.5 Medium', 'VRAM mínima': 'Unos 10 GB de VRAM', 'VRAM cómoda': '12 GB de VRAM o más', 'Notas': '2.500 millones de parámetros; Stability AI indica 9.9 GB sin codificadores de texto' },
+          { 'Versión': 'SD 3.5 Large / Large Turbo', 'VRAM mínima': 'Unos 11 GB de VRAM (FP8)', 'VRAM cómoda': 'Más de 18 GB de VRAM (FP16)', 'Notas': '8B parámetros; Large Turbo cambia algo de calidad por velocidad de generación en 4 pasos' },
         ],
         note: 'El uso exacto de VRAM depende de la resolución, el tamaño del lote, la precisión (FP16 vs. FP8/cuantizado) y las optimizaciones habilitadas en la interfaz (por ejemplo, attention slicing, model offloading) — trata esto como un rango de planificación, no como una garantía, y consulta la documentación actual de la interfaz específica.',
       },
@@ -794,9 +838,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Precio: autoalojamiento gratis vs. planes de Stability AI',
         content: [
           '**Autoalojar Stable Diffusion es gratis — solo pagas por tu propio hardware y electricidad, bajo la licencia que aplique a la versión elegida (ver la sección de licencia arriba).** No hay ninguna tarifa rastreada por PromptQuorum por descargar y ejecutar los pesos por tu cuenta, y no se requiere ninguna suscripción para la generación local sin conexión.',
-          'Stability AI vende por separado acceso alojado para quienes no quieren usar su propia GPU: una membresía Non-Commercial (gratis, para uso personal/de investigación), una membresía Professional de pago mensual (habilita uso comercial autoalojado y acceso a la API alojada), y una membresía Enterprise con precio personalizado para grandes organizaciones por encima del umbral de ingresos de la Community License. Stability AI también ofrece créditos de API de pago por uso para generación bajo demanda sin suscripción.',
+          'Stability AI vende aparte acceso alojado: créditos de API por uso en su [plataforma para desarrolladores](https://platform.stability.ai) y licencias Enterprise para organizaciones por encima del umbral de la Community License.',
         ],
-        note: 'Los nombres y precios exactos de las membresías de Stability AI son precios de SaaS y cambian con el tiempo — confirma los nombres de nivel y precios actuales directamente en [stability.ai](https://stability.ai) antes de presupuestar un plan alojado. Este artículo no adivina ni redondea cifras en dólares actuales.',
+        note: 'El precio de los créditos de API cambia. Confirma las tarifas en [platform.stability.ai](https://platform.stability.ai) antes de presupuestar.',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -806,24 +850,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Opción': 'Stable Diffusion (vía AUTOMATIC1111/ComfyUI)',
-            'Mejor para': 'El ecosistema más grande de checkpoints/LoRA/ControlNet, control local total',
+            'Mejor para': 'Ecosistema muy amplio de checkpoints/LoRA/ControlNet, control local total',
             'Autoalojable': 'Sí — gratis, tu propia GPU',
             'Licencia / costo': 'RAIL-M (SD 1.5/2.1/SDXL, sin límite) o Community License (SD 3/3.5, gratis bajo $1M de ingresos)',
             'Compromiso clave': 'Requiere una interfaz aparte; las versiones nuevas exigen registro de licencia para uso comercial',
           },
           {
             'Opción': 'FLUX (Black Forest Labs)',
-            'Mejor para': 'Fotorrealismo y fidelidad al prompt desde el primer momento',
+            'Mejor para': 'Fotorrealismo y fidelidad al prompt; FLUX.2 [klein] 4B para GPU pequeñas',
             'Autoalojable': 'Sí — gratis, tu propia GPU',
-            'Licencia / costo': 'FLUX.1 schnell es Apache 2.0 (sin restricciones); FLUX dev/Kontext requieren una licencia de pago para uso comercial',
-            'Compromiso clave': 'Ecosistema de comunidad más pequeño que Stable Diffusion; la licencia varía mucho según la variante',
+            'Licencia / costo': 'FLUX.1 schnell y FLUX.2 [klein] 4B: Apache 2.0; [dev] y [klein] 9B: no comercial',
+            'Compromiso clave': 'Ecosistema comunitario menor que Stable Diffusion; la licencia varía mucho según la variante',
           },
           {
             'Opción': 'Checkpoints SDXL de la comunidad (forks en Civitai como Pony Diffusion, Juggernaut XL)',
             'Mejor para': 'Resultados específicos de estilo (anime, ilustración, ciertos looks fotorrealistas) sin trabajar el prompt',
             'Autoalojable': 'Sí — las mismas interfaces que el Stable Diffusion base',
             'Licencia / costo': 'Varía según checkpoint — muchos heredan los términos RAIL++-M, algunos añaden restricciones propias',
-            'Compromiso clave': 'La calidad y claridad de licencia varían según el autor de la comunidad; verifica la página de licencia de cada checkpoint',
+            'Compromiso clave': 'Calidad y licencia varían según el autor; revisa la página de licencia de cada checkpoint',
           },
           {
             'Opción': 'Midjourney',
@@ -833,15 +877,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Compromiso clave': 'Sin privacidad local ni uso sin conexión; no se puede autoalojar ni ajustar el modelo base',
           },
           {
-            'Opción': 'DALL-E 3 (vía ChatGPT/API)',
-            'Mejor para': 'Fuerte seguimiento de instrucciones para prompts directos, integrado con ChatGPT',
+            'Opción': 'Imágenes de OpenAI (ChatGPT/API GPT Image)',
+            'Mejor para': 'Sigue bien instrucciones sencillas, integrado en ChatGPT',
             'Autoalojable': 'No — solo en la nube',
-            'Licencia / costo': 'Incluido en ChatGPT Plus/Pro o API de pago por uso',
-            'Compromiso clave': 'Sin uso sin conexión, sin ajuste fino, sin ecosistema de checkpoints',
+            'Licencia / costo': 'Plan de ChatGPT o API por uso',
+            'Compromiso clave': 'Solo nube, sin fine-tuning; DALL-E 3 salió de la API el 12 de mayo de 2026',
           },
           {
             'Opción': 'Adobe Firefly',
-            'Mejor para': 'Garantías de datos de entrenamiento comercialmente seguras para equipos empresariales/creativos',
+            'Mejor para': 'Equipos que quieren datos de entrenamiento licenciados, según Adobe',
             'Autoalojable': 'No — solo en la nube',
             'Licencia / costo': 'Suscripción, incluida en Creative Cloud o independiente',
             'Compromiso clave': 'Sin control local ni autoalojamiento; cambia flexibilidad por indemnización e integración con apps de Adobe',
@@ -853,22 +897,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Para quién es Stable Diffusion',
         items: [
-          '**Lectores que quieren el ecosistema de modelos de imagen locales más grande.** Ningún otro modelo de imagen abierto tiene tantos checkpoints, LoRAs e integraciones de ControlNet de la comunidad construidos a su alrededor.',
-          '**Lectores dispuestos a instalar una interfaz.** Si ya estás dispuesto a configurar AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus, Stable Diffusion te da la gama más amplia de estilos preentrenados y ajustes finos para cargar en ella.',
-          '**Lectores que quieren control local total y privacidad.** Una vez descargado, la generación ocurre completamente en tu propia GPU — ninguna imagen ni prompt sale de tu equipo.',
+          '**Lector que quiere un ecosistema local de modelos de imagen muy amplio.** Stable Diffusion cuenta con muchos checkpoints, LoRAs e integraciones ControlNet de la comunidad.',
+          '**Lectores dispuestos a instalar una interfaz.** Si ya estás dispuesto a configurar AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus, Stable Diffusion te da una gama muy amplia de estilos preentrenados y ajustes finos para cargar en ella.',
+          '**Lector que quiere control local y privacidad.** Tras la descarga, la generación se ejecuta en tu GPU y el modelo no envía prompts ni imágenes a un proveedor en la nube. Revisa lo que envían tu interfaz y extensiones.',
           '**Pequeñas empresas o individuos bajo el umbral de $1M de ingresos.** Tanto las versiones antiguas con licencia RAIL-M como la Community License de SD 3/3.5 (con registro gratuito) permiten uso comercial sin suscripción en esta escala.',
-          '**Aficionados o artistas que quieren ajustar un estilo personalizado.** El tamaño y la madurez del ecosistema de checkpoints y entrenamiento de LoRA de Stable Diffusion lo convierte en la opción mejor documentada para entrenar un modelo de estilo personal.',
+          '**Aficionado o artista que quiere entrenar un estilo propio.** El ecosistema maduro de checkpoints y LoRA lo convierte en una opción bien documentada.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Para quién NO es Stable Diffusion',
         items: [
-          '**Lectores que quieren una app de un solo clic sin configuración.** Stable Diffusion son pesos y código, no una app — todavía debes instalar y configurar una interfaz aparte. Quienes quieran cero configuración deberían considerar una herramienta en la nube como Midjourney o DALL-E 3.',
-          '**Lectores con poca VRAM y sin paciencia para optimizar.** SDXL y SD 3.5 Large quieren 8 GB+ y 12–16 GB+ de VRAM respectivamente; quienes tengan GPUs antiguas o integradas pueden necesitar builds cuantizados/optimizados o deberían quedarse con SD 1.5, o usar una alternativa en la nube.',
+          '**Lector que quiere una app de un clic sin configuración.** Stable Diffusion son pesos y código, no una app: primero hay que instalar y configurar una interfaz. Quien no quiera configurar nada puede usar herramientas en la nube como Midjourney o ChatGPT.',
+          '**Lector con poca VRAM y sin paciencia para optimizar.** SDXL pide 8 GB o más y SD 3.5 Large unos 11 GB incluso con FP8; en GPU antiguas o integradas quizá necesites versiones optimizadas, SD 1.5 o una alternativa en la nube.',
           '**Organizaciones por encima del umbral de $1M de ingresos anuales que planeen usar SD 3 o SD 3.5.** La Community License exige una licencia Enterprise de Stability AI por encima de esa línea — presupuesta esa negociación, o usa una versión antigua con licencia RAIL-M si se ajusta a tu caso de uso.',
-          '**Lectores que quieren el mejor fotorrealismo desde el primer momento con el mínimo esfuerzo de prompt.** Los informes de la comunidad y comparaciones en 2026 generalmente califican a FLUX por delante del Stable Diffusion base en fotorrealismo y fidelidad al prompt por defecto, aunque los checkpoints ajustados de Stable Diffusion pueden cerrar buena parte de esa brecha para estilos específicos.',
-          '**Equipos empresariales que necesiten indemnización contra reclamos por datos de entrenamiento.** Los datos de entrenamiento de Stable Diffusion se basan en el conjunto público LAION-5B; los equipos que necesiten indemnización contractual para ese riesgo deberían evaluar Adobe Firefly en su lugar.',
+          '**Lector que quiere fotorrealismo con el mínimo esfuerzo.** Muchos usuarios prefieren FLUX al Stable Diffusion base, aunque los checkpoints afinados pueden reducir la diferencia en ciertos estilos. PromptQuorum no lo ha comparado en benchmarks.',
+          '**Equipo empresarial que necesita indemnización frente a reclamaciones por datos de entrenamiento.** Las primeras versiones usaron el conjunto público LAION-5B; quien necesite indemnización contractual debe evaluar Adobe Firefly, que Adobe ofrece con indemnización en planes empresariales que cumplan los requisitos.',
         ],
       },
       faq: {
@@ -877,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Stable Diffusion es gratis?',
-            a: 'Sí, para autoalojamiento. Los pesos del modelo y el código son gratis de descargar desde Hugging Face y GitHub, y ejecutarlos en tu propia GPU no cuesta nada más allá de tu propio hardware y electricidad. Stability AI vende por separado una membresía alojada y créditos de API de pago por uso para quienes no quieren usar su propia GPU — revisa los nombres de nivel y precios actuales en stability.ai.',
+            a: 'Sí, al autoalojar. Los pesos se descargan gratis de Hugging Face y ejecutarlos en tu GPU solo cuesta hardware y electricidad (se aplican las condiciones de licencia, sobre todo para uso comercial de SD 3/3.5). Stability AI vende aparte créditos de API para quien no tenga GPU.',
           },
           {
             q: '¿Necesito una app especial para ejecutar Stable Diffusion?',
@@ -893,23 +937,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánta VRAM necesita Stable Diffusion?',
-            a: 'Depende de la versión: SD 1.5 funciona con tan solo 4 GB de VRAM, SDXL quiere aproximadamente 8–12 GB para un uso cómodo, SD 3.5 Medium necesita alrededor de 6–10 GB, y SD 3.5 Large quiere aproximadamente 11 GB (FP8) a 16 GB+ (FP16). El uso exacto varía según la resolución, el tamaño del lote y las optimizaciones que habilite tu interfaz elegida.',
+            a: 'Depende de la versión: SD 1.5 funciona con unos 4 GB de VRAM, SDXL pide unos 8–12 GB, SD 3.5 Medium unos 10 GB (9.9 GB sin codificadores de texto, según Stability AI) y SD 3.5 Large unos 11 GB con optimización FP8 o más de 18 GB en FP16. El consumo exacto varía con la resolución, el tamaño de lote y las optimizaciones de la interfaz.',
           },
           {
             q: '¿Dónde descargo Stable Diffusion?',
-            a: 'Los pesos oficiales del modelo se publican en [Hugging Face](https://huggingface.co/stabilityai) bajo la organización stabilityai, y el código de investigación original está en GitHub en [stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) y [stability-ai/generative-models](https://github.com/Stability-AI/generative-models). Necesitarás por separado una interfaz como AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus para cargar y ejecutar los pesos descargados.',
+            a: 'Los pesos de SD 3.5 y SDXL están en [Hugging Face](https://huggingface.co/stabilityai) bajo stabilityai. SD 1.5 está en el [repositorio stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantenido por la comunidad. Stability AI ya no lista repositorios públicos de SD 2.x en Hugging Face. El código de inferencia está en GitHub en [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Además necesitas una interfaz como AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus.',
           },
           {
             q: '¿Stable Diffusion es mejor que FLUX o Midjourney?',
-            a: 'Depende de lo que valores. FLUX generalmente lidera en fotorrealismo y fidelidad al prompt desde el primer momento a partir de 2026, y Midjourney es conocido por una estética por defecto distintiva con mínimo esfuerzo de prompt, pero ninguno de los dos se puede autoalojar en tu propio hardware. La ventaja de Stable Diffusion es el tamaño de su ecosistema abierto — la mayor cantidad de checkpoints de la comunidad, ajustes finos LoRA y herramientas ControlNet de cualquier familia de modelos de imagen locales — además de control local total y, en versiones antiguas, sin límite de ingresos comerciales.',
+            a: 'Depende de lo que valores. FLUX suele preferirse por fotorrealismo y fidelidad al prompt, y Midjourney es conocido por su estética propia, aunque no se puede autoalojar. FLUX también funciona en local. La ventaja de Stable Diffusion es un ecosistema abierto muy amplio de checkpoints, LoRAs y ControlNet y, en versiones antiguas, sin límite de ingresos comerciales. PromptQuorum no los ha comparado en benchmarks.',
           },
           {
             q: '¿Cuál es la diferencia entre SD 1.5, SDXL y SD 3.5?',
-            a: 'SD 1.5 (2022) es el más pequeño y ligero, con por mucho el ecosistema de checkpoints de la comunidad más grande. SDXL (2023) es un modelo base más grande construido para mayor detalle y salida nativa de 1024×1024. SD 3.5 (2024) usa una arquitectura de transformador de difusión multimodal más nueva con mejor renderizado de texto y fidelidad al prompt, pero cambia a la Stability AI Community License en lugar de la licencia RAIL-M más antigua usada por 1.5, 2.1 y SDXL.',
+            a: 'SD 1.5 (2022) es el más pequeño y ligero, con un ecosistema muy grande de checkpoints de la comunidad. SDXL (2023) es un modelo base más grande construido para mayor detalle y salida nativa de 1024×1024. SD 3.5 (2024) usa una arquitectura de transformador de difusión multimodal más nueva con mejor renderizado de texto y fidelidad al prompt, pero cambia a la Stability AI Community License en lugar de la licencia RAIL-M más antigua usada por 1.5, 2.1 y SDXL.',
           },
           {
             q: '¿Puedo ajustar mi propio modelo de Stable Diffusion?',
             a: 'Sí. Entrenar LoRAs (ajustes finos ligeros de estilo/sujeto) y checkpoints personalizados completos sobre Stable Diffusion es uno de los flujos de trabajo mejor documentados en la comunidad de generación de imágenes de código abierto, con herramientas construidas específicamente para este propósito. El ajuste fino resultante hereda las restricciones de licencia del modelo base del que fue entrenado.',
+          },
+          {
+            q: '¿Es Stable Diffusion un LLM y puede trabajar con un LLM local?',
+            a: 'No. Stable Diffusion es un modelo de imagen de difusión latente, no un modelo de lenguaje, así que las herramientas solo para LLM de texto no ejecutan sus checkpoints. Sí pueden trabajar juntos: un LLM local puede convertir una idea breve en un prompt detallado, y [Open WebUI](https://docs.openwebui.com) puede conectar un modelo de chat con AUTOMATIC1111 o ComfyUI para generar imágenes. Ambos consumen memoria; en una sola GPU quizá deban ejecutarse por turnos.',
+          },
+          {
+            q: '¿Cuáles son los requisitos de Stable Diffusion en local?',
+            a: 'Lo primero es la GPU: unos 4 GB de VRAM para SD 1.5, 8–12 GB para SDXL, unos 10 GB para SD 3.5 Medium y unos 11 GB (FP8) o más para SD 3.5 Large. Los archivos ocupan cerca de 4.3 GB (SD 1.5), 6.9 GB (SDXL base), 5.1 GB (SD 3.5 Medium) y 16.5 GB (SD 3.5 Large), más codificadores de texto, LoRAs y resultados. AUTOMATIC1111 documenta la instalación en Windows, Linux y Mac con Apple Silicon.',
+          },
+          {
+            q: '¿Qué restricciones tiene el contenido generado con Stable Diffusion?',
+            a: 'Las licencias RAIL de SD 1.5 y SDXL enumeran usos prohibidos, como contenido ilegal o dañino. Para la tecnología de Stability AI, su [Acceptable Use Policy](https://stability.ai/use-policy), que también cubre pesos autoalojados, prohíbe entre otras cosas el material de abuso sexual infantil, las imágenes íntimas no consentidas, la pornografía ilegal y el contenido sobre actos o violencia sexual. También se aplica la ley local. Esto no es asesoramiento jurídico.',
+          },
+          {
+            q: '¿Sigue mereciendo la pena Stable Diffusion?',
+            a: 'Sí, si quieres generar en local y usar muchos ajustes finos: SD 1.5 funciona en GPU modestas, SDXL tiene muchos checkpoints de la comunidad y SD 3.5 es la familia de imagen más reciente que Stability AI ofrece para descarga. Para fotorrealismo, compárala con FLUX. PromptQuorum no ha hecho una comparación práctica para esta página.',
           },
         ],
       },
@@ -917,19 +977,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Stable Diffusion se gana su lugar como el fundamento de la generación de imágenes local y abierta — no porque una sola versión sea hoy la de mejor rendimiento, sino por la profundidad del ecosistema construido a su alrededor desde 2022. Los lectores dispuestos a instalar una interfaz como AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus obtienen acceso a la mayor biblioteca de checkpoints de la comunidad, ajustes finos LoRA y herramientas ControlNet de cualquier modelo de imagen local, además de control total sobre su propio hardware y datos. El compromiso es real: no es una app de un clic, las necesidades de hardware escalan de forma significativa según la versión, y la licencia pasó de la totalmente abierta CreativeML Open RAIL-M (SD 1.5/2.1/SDXL) a la Stability AI Community License limitada por ingresos (SD 3/3.5) — una distinción que vale la pena verificar antes de cualquier despliegue comercial. Los lectores que quieran el mejor fotorrealismo desde el primer momento también deberían evaluar FLUX; quienes quieran cero configuración deberían considerar una herramienta en la nube como Midjourney o Adobe Firefly. Para quien quiera autoalojar la generación de imágenes y beneficiarse del conjunto de herramientas más grande a su alrededor, Stable Diffusion sigue siendo el punto de partida razonable.',
+          'Stable Diffusion sigue siendo una base habitual de la generación local de imágenes con pesos abiertos, sobre todo por el ecosistema creado desde 2022. Quien instale una interfaz como AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus accede a una biblioteca muy grande de checkpoints, LoRAs y herramientas ControlNet, además del control de su hardware y datos. La contrapartida es real: no es una app de un clic, el hardware necesario crece con cada versión y la licencia pasó de CreativeML Open RAIL (SD 1.5/2.1/SDXL) a la Stability AI Community License condicionada por ingresos (SD 3/3.5), algo que conviene revisar antes de un uso comercial. Quien priorice el fotorrealismo debería evaluar también FLUX; quien no quiera configurar nada, herramientas en la nube como Midjourney o Adobe Firefly. Para autoalojar la generación de imágenes con un gran conjunto de herramientas, Stable Diffusion es un punto de partida razonable.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — anuncio oficial y términos de la Stability AI Community License para SD 3 y SD 3.5.',
-          '[Stability AI — sitio oficial](https://stability.ai) — páginas de producto, niveles de membresía y precios actuales de la API.',
+          '[Stability AI: Licencia](https://stability.ai/license): niveles actuales Community y Enterprise.',
           '[Stable Diffusion 3.5 Large — LICENSE.md en Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — texto legal completo de la Community License, incluido el umbral de $1M de ingresos.',
-          '[CreativeML Open RAIL-M License — GitHub de CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — texto legal completo de la licencia que cubre SD 1.x y SD 2.x.',
-          '[Modelos de Stability AI en Hugging Face](https://huggingface.co/stabilityai) — pesos oficiales de todas las versiones de Stable Diffusion.',
-          '[stability-ai/stablediffusion en GitHub](https://github.com/Stability-AI/stablediffusion) — repositorio de código de investigación original.',
+          '[CreativeML Open RAIL-M License, CompVis/stable-diffusion en GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): texto completo de la licencia de SD 1.x.',
+          '[Modelos de Stability AI en Hugging Face](https://huggingface.co/stabilityai): pesos oficiales de SDXL y SD 3.x.',
+          '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): usos prohibidos de la tecnología de Stability AI.',
           '[stability-ai/generative-models en GitHub](https://github.com/Stability-AI/generative-models) — base de código de modelos generativos actual de Stability AI, incluido SD 3.x.',
+          '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): parámetros, fechas y VRAM de Medium.',
+          '[NVIDIA: TensorRT y Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM de SD 3.5 Large en FP16 y FP8.',
+          '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): retirada de la API de DALL-E.',
+          '[FLUX.2 [klein] 4B en Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B): licencia Apache 2.0.',
         ],
       },
       relatedReading: {
@@ -939,6 +1003,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Generación local de imágenes con IA vs. la nube: FLUX, SD 3.5, Qwen-Image vs. Adobe Firefly y getimg.ai](/es/power-local-llm/local-ai-image-generation-vs-cloud) — comparación más profunda de familias de modelos de imagen locales en licencia, VRAM y casos de uso reales.',
           '[Reseña de Real-ESRGAN: escalador de imágenes con IA](/es/power-local-llm/real-esrgan-ai-image-upscaler-review) — una herramienta local complementaria para escalar imágenes generadas con Stable Diffusion o cualquier otro modelo.',
           '[Directorio de software de LLM local 2026](/es/directory) — directorio completo de apps y herramientas para todas las plataformas.',
+          '[Reseña de ComfyUI](/es/power-local-llm/comfyui-review): interfaz por nodos para Stable Diffusion y otros modelos de imagen.',
+          '[Herramientas de IA local para imagen y vídeo comparadas](/es/power-local-llm/local-llm-images-video-compared): visión general de apps de generación local.',
         ],
       },
     },
@@ -946,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -958,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable Diffusion 2026 : conditions de licence réelles par version (RAIL-M vs. Community License), VRAM pour SD 1.5/SDXL/SD 3.5, liens de téléchargement et comparaison honnête avec FLUX et Midjourney.',
     twitterDescription:
-      'Stable Diffusion 2026 : la famille de modèles ouverts expliquée — licence par version, VRAM nécessaire, où télécharger les poids et comparaison avec FLUX, Midjourney et DALL-E 3.',
+      'Stable Diffusion 2026 : la famille de modèles à poids ouverts expliquée. Licences par version, VRAM, téléchargement et comparaison avec FLUX, Midjourney et la génération d\'images d\'OpenAI.',
     audience:
       'Lecteurs qui hésitent à héberger eux-mêmes Stable Diffusion pour la génération locale d\'images — couvre l\'interface nécessaire, la licence par version, la configuration matérielle et la comparaison avec FLUX et les outils cloud.',
     readTime: '11 min de lecture',
@@ -974,10 +1040,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'télécharger poids stable diffusion',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion est la famille de modèles ouverts derrière la génération locale d\'images par IA — gratuite à héberger soi-même, mais une interface distincte (AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus) est nécessaire pour l\'exécuter.** Les anciennes versions (SD 1.5, SD 2.1, SDXL) sont sous licence CreativeML Open RAIL-M sans plafond de revenus ; les versions récentes (SD 3, SD 3.5) utilisent la Stability AI Community License, gratuite pour les organisations sous 1 M$ de revenus annuels, mais exigeant un enregistrement et une licence Enterprise au-delà de ce seuil. La configuration matérielle va de 4 Go de VRAM (SD 1.5) à 16 Go+ (SD 3.5 Large) — vérifiez les conditions actuelles et la taille des fichiers sur [Stability AI](https://stability.ai) et [Hugging Face](https://huggingface.co/stabilityai) avant d\'investir dans du matériel ou d\'engager un projet commercial sur une version précise.',
+      '**Stable Diffusion est la famille de modèles à poids ouverts derrière une grande partie de la génération locale d\'images par IA. L\'auto-hébergement est gratuit, mais il faut une interface distincte (AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus) pour l\'exécuter.** SD 1.5 et SDXL utilisent des licences CreativeML Open RAIL sans plafond de revenus. SD 3 et SD 3.5 relèvent de la Stability AI Community License : gratuite sous 1 M$ de revenus annuels, avec enregistrement pour un usage commercial, puis licence Enterprise au-delà. La VRAM nécessaire va d\'environ 4 Go (SD 1.5) à environ 11 Go (SD 3.5 Large avec optimisation FP8) ou plus de 18 Go en FP16. Vérifiez les conditions sur [Stability AI](https://stability.ai/license) et [Hugging Face](https://huggingface.co/stabilityai) avant d\'investir dans du matériel ou un projet commercial.',
     quickAnswerTop: {
       fr: {
         question: 'Stable Diffusion est-il gratuit, et de quoi ai-je besoin pour l\'exécuter en local ?',
@@ -987,10 +1053,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les poids et le code sont gratuits sur Hugging Face et GitHub ; les exécuter nécessite une interface comme AUTOMATIC1111 ou ComfyUI.',
           'SD 1.5, SD 2.1 et SDXL utilisent la licence CreativeML Open RAIL-M / RAIL++-M — usage commercial autorisé, aucun seuil de revenus.',
           'SD 3 et SD 3.5 utilisent la Stability AI Community License — gratuite avec enregistrement sous 1 M$ de revenus annuels, licence Enterprise au-delà.',
-          'Matériel : SD 1.5 fonctionne avec 4 Go de VRAM ; SDXL veut 8–12 Go ; SD 3.5 Large veut 12–16 Go+ selon la précision.',
-          'Stability AI vend aussi un accès API hébergé et un abonnement payant pour les lecteurs qui ne veulent pas héberger eux-mêmes.',
+          'Matériel : SD 1.5 tourne avec environ 4 Go de VRAM ; SDXL veut 8–12 Go ; SD 3.5 Medium environ 10 Go ; SD 3.5 Large d\'environ 11 Go (FP8) à plus de 18 Go (FP16).',
+          'Stability AI vend aussi des crédits API à ceux qui ne veulent pas héberger eux-mêmes, et des licences Enterprise aux grandes entreprises.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1018,9 +1084,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion est une famille de modèles ouverts de texte à image, pas une application autonome — une interface distincte (AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus) est nécessaire pour l\'exécuter en local.',
           'Publié pour la première fois le 22 août 2022, conjointement par [Stability AI](https://stability.ai), le groupe de recherche CompVis de la LMU de Munich et Runway ML, entraîné en partie sur le jeu de données d\'images LAION-5B.',
           'Les conditions de licence diffèrent selon la version : SD 1.5/2.1/SDXL utilisent la licence CreativeML Open RAIL-M / RAIL++-M (usage commercial autorisé, aucun plafond de revenus) ; SD 3/3.5 utilisent la Stability AI Community License (gratuite sous 1 M$ de revenus annuels avec enregistrement, licence Enterprise requise au-delà).',
-          'Les besoins matériels évoluent selon la version : 4 Go de VRAM suffisent pour SD 1.5, SDXL veut 8–12 Go, et SD 3.5 Large veut environ 12–16 Go selon la précision.',
-          'L\'auto-hébergement est gratuit sous la licence applicable ; Stability AI vend séparément des crédits API hébergés et un abonnement payant pour les lecteurs sans GPU personnel.',
-          'FLUX (Black Forest Labs) domine généralement le photoréalisme et la fidélité au prompt en 2026 ; Stable Diffusion reste en tête sur la profondeur de son écosystème — le plus grand nombre de checkpoints, LoRA et outils ControlNet communautaires.',
+          'Les besoins matériels augmentent avec la version : environ 4 Go de VRAM pour SD 1.5, 8–12 Go pour SDXL, environ 10 Go pour SD 3.5 Medium (hors encodeurs de texte) et d\'environ 11 Go (FP8) à plus de 18 Go (FP16) pour SD 3.5 Large.',
+          'L\'auto-hébergement est gratuit sous la licence applicable ; Stability AI vend séparément des crédits API aux lecteurs sans GPU.',
+          'FLUX (Black Forest Labs) est la principale alternative à poids ouverts, souvent préférée pour le photoréalisme ; Stable Diffusion dispose de l\'un des plus grands écosystèmes de checkpoints, LoRA et outils ControlNet. PromptQuorum ne les a pas comparés par benchmark.',
         ],
       },
       whatIsStableDiffusion: {
@@ -1034,7 +1100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion est un modèle de diffusion latente (LDM) : il génère des images en supprimant progressivement du bruit d\'une représentation compressée d\'une image, guidé par un prompt textuel, plutôt qu\'en travaillant directement sur des pixels en pleine résolution. C\'est ce qui lui permet de tourner sur des GPU grand public plutôt que de nécessiter du matériel de datacenter.',
           'Le modèle a été développé par le groupe de recherche CompVis (Computer Vision & Learning) de la LMU de Munich, dirigé par le professeur Björn Ommer, avec Robin Rombach (plus tard chez Stability AI) et Patrick Esser (Runway ML) comme chercheurs clés sur l\'architecture de diffusion latente sous-jacente. Stability AI a financé le calcul et co-publié la première version publique le 22 août 2022, aux côtés de CompVis et Runway ML.',
           'Les données d\'entraînement des versions initiales s\'appuyaient sur des sous-ensembles de [LAION-5B](https://laion.ai), un vaste jeu de données public d\'images et de texte constitué par l\'organisation à but non lucratif allemande LAION — un point pertinent dans le débat juridique et éthique en cours sur le consentement des données d\'entraînement, qui concerne la plupart des modèles d\'image à grande échelle, pas uniquement Stable Diffusion.',
-          '**Point essentiel : « Stable Diffusion » désigne les poids du modèle et le code d\'inférence, pas une application finie.** Pour réellement saisir un prompt et voir une image, il faut une interface. Les options les plus utilisées sont [Stable Diffusion WebUI d\'AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/comfy-org/ComfyUI) (basé sur des nœuds, plus de contrôle), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (interface professionnelle soignée) et [Fooocus](https://github.com/lllyasviel/Fooocus) (simplifié, le minimum de clics jusqu\'à la première image). PromptQuorum couvrira chacune de ces interfaces dans des avis dédiés ; cet article se concentre sur le modèle sous-jacent.',
+          '**Point essentiel : « Stable Diffusion » désigne les poids du modèle et le code d\'inférence, pas une application finie.** Pour saisir un prompt et voir une image, il faut une interface. Les plus courantes sont [Stable Diffusion WebUI d\'AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (dernière version étiquetée 1.10.1, février 2025), [ComfyUI](https://github.com/comfy-org/ComfyUI) (à nœuds, plus de contrôle, versions publiées en décembre 2026), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (interface d\'esprit professionnel, versions publiées en décembre 2026) et [Fooocus](https://github.com/lllyasviel/Fooocus) (simplifiée ; son mainteneur indique un support long terme limité aux corrections de bugs). Voir nos avis sur [AUTOMATIC1111](/fr/power-local-llm/automatic1111-review), [ComfyUI](/fr/power-local-llm/comfyui-review), [InvokeAI](/fr/power-local-llm/invokeai-review) et [Fooocus](/fr/power-local-llm/fooocus-review) ; cet article porte sur le modèle.',
         ],
       },
       versionHistory: {
@@ -1043,13 +1109,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Version', 'Sortie', 'Famille de licence', 'Changement notable'],
         rows: [
-          { 'Version': 'SD 1.4 / SD 1.5', 'Sortie': 'Août–octobre 2022', 'Famille de licence': 'CreativeML Open RAIL-M', 'Changement notable': 'Première version publique largement adoptée ; base encore utilisée par des milliers de checkpoints communautaires' },
-          { 'Version': 'SD 2.0 / SD 2.1', 'Sortie': 'Novembre–décembre 2022', 'Famille de licence': 'CreativeML Open RAIL++-M', 'Changement notable': 'Nouvel encodeur de texte (OpenCLIP) ; accueil mitigé de la communauté face à l\'écosystème de checkpoints de la 1.5' },
+          { 'Version': 'SD 1.4 / SD 1.5', 'Sortie': 'Août–octobre 2022', 'Famille de licence': 'CreativeML Open RAIL-M', 'Changement notable': 'Première version publique très adoptée ; base de milliers de checkpoints communautaires' },
+          { 'Version': 'SD 2.0 / SD 2.1', 'Sortie': 'Novembre–décembre 2022', 'Famille de licence': 'CreativeML Open RAIL++-M', 'Changement notable': 'Nouvel encodeur de texte (OpenCLIP) ; accueil mitigé face à l\'écosystème de la 1.5' },
           { 'Version': 'SDXL 1.0', 'Sortie': 'Juillet 2023', 'Famille de licence': 'CreativeML Open RAIL++-M', 'Changement notable': 'Modèle de base plus grand (~3,5 Md de paramètres), détails et composition plus nets en 1024×1024' },
-          { 'Version': 'SD 3 Medium', 'Sortie': 'Juin 2024 (poids)', 'Famille de licence': 'Stability AI Community License', 'Changement notable': 'Nouvelle architecture de transformeur de diffusion multimodal (MMDiT), meilleur rendu du texte et fidélité au prompt' },
-          { 'Version': 'SD 3.5 (Large, Large Turbo, Medium)', 'Sortie': 'Octobre 2024', 'Famille de licence': 'Stability AI Community License', 'Changement notable': 'Large (8 Md de paramètres) améliore qualité et diversité ; Large Turbo échange un peu de qualité contre une génération en 4 étapes ; Medium (2,5 Md) vise le matériel à VRAM limitée' },
+          { 'Version': 'SD 3 Medium', 'Sortie': 'Juin 2024 (poids)', 'Famille de licence': 'Stability AI Community License', 'Changement notable': 'Nouvelle architecture MMDiT (transformeur de diffusion multimodal), meilleur texte et fidélité' },
+          { 'Version': 'SD 3.5 (Large, Large Turbo, Medium)', 'Sortie': 'Octobre 2024', 'Famille de licence': 'Stability AI Community License', 'Changement notable': 'Large (8 Md) : qualité et diversité accrues ; Large Turbo : 4 étapes ; Medium (2,5 Md) : moins de VRAM' },
         ],
-        note: 'Les dates de version et les nombres de paramètres sont largement rapportés par Stability AI et des sources tierces ; vérifiez les chiffres exacts et les nouvelles sorties sur [Stability AI](https://stability.ai/news) avant de les citer dans une fiche technique. Dernière vérification le 2026-09-05.',
+        note: 'Les dates de version et les nombres de paramètres sont largement rapportés par Stability AI et des sources tierces ; vérifiez les chiffres exacts et les nouvelles sorties sur [Stability AI](https://stability.ai/news) avant de les citer dans une fiche technique.',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -1060,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Vérifiez la VRAM de votre GPU', whyItMatters: 'Confirmez que votre GPU a assez de VRAM pour la version souhaitée (voir le tableau matériel ci-dessous) — cela détermine quelle version et quelle précision de Stable Diffusion vous pouvez réellement exécuter.' },
           { title: 'Installez une interface', whyItMatters: 'Téléchargez Stable Diffusion WebUI d\'AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus — Stable Diffusion n\'a pas d\'installeur propre, cette étape est donc obligatoire.' },
-          { title: 'Téléchargez les poids du modèle', whyItMatters: 'Récupérez le fichier checkpoint (par exemple depuis [Hugging Face](https://huggingface.co/stabilityai) ou le site de Stability AI) pour la version voulue — SD 1.5, SDXL ou SD 3.5 — et vérifiez les conditions de licence pour votre usage prévu avant de télécharger.' },
+          { title: 'Téléchargez les poids du modèle', whyItMatters: 'Récupérez le checkpoint de la version voulue : SD 1.5 depuis le [dépôt stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) maintenu par la communauté, SDXL et SD 3.5 depuis [stabilityai sur Hugging Face](https://huggingface.co/stabilityai) (SD 3.5 exige un compte et l\'acceptation de la licence). Vérifiez d\'abord la licence pour votre usage.' },
           { title: 'Placez le checkpoint dans le dossier de modèles de votre interface', whyItMatters: 'Chaque interface attend les fichiers de modèle dans un répertoire précis (documenté dans le guide d\'installation de cette interface) pour pouvoir les détecter et les charger au démarrage.' },
           { title: 'Écrivez un prompt et générez', whyItMatters: 'Saisissez un prompt textuel, réglez la résolution et les étapes d\'échantillonnage, puis générez — la première exécution est généralement plus lente le temps que le modèle se charge en VRAM.' },
           { title: 'Ajoutez des extensions optionnelles une fois à l\'aise', whyItMatters: 'Les LoRA (petits ajustements de style/sujet), ControlNet (guidage de pose et de composition) et les checkpoints personnalisés sont des ajouts communautaires posés sur le modèle de base, et ne font pas partie de Stable Diffusion lui-même.' },
@@ -1077,15 +1143,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Version', 'Licence', 'Usage commercial', 'Condition clé'],
         rows: [
-          { 'Version': 'SD 1.5, SD 2.1, SDXL 1.0', 'Licence': 'CreativeML Open RAIL-M / RAIL++-M', 'Usage commercial': 'Autorisé, aucun seuil de revenus', 'Condition clé': 'Des restrictions basées sur l\'usage interdisent de générer du contenu nuisible, illégal ou clairement trompeur ; les dérivés doivent conserver les mêmes restrictions' },
-          { 'Version': 'SD 3, SD 3.5 (toutes variantes)', 'Licence': 'Stability AI Community License', 'Usage commercial': 'Gratuit sous 1 000 000 $ de revenus annuels (agrégés, vous et vos filiales)', 'Condition clé': 'Enregistrement obligatoire auprès de [Stability AI](https://stability.ai/community-license) pour un usage commercial ; la licence expire au-delà du seuil de 1 M$, nécessitant alors une [licence Enterprise](https://stability.ai/enterprise) distincte' },
+          { 'Version': 'SD 1.5, SD 2.1, SDXL 1.0', 'Licence': 'CreativeML Open RAIL-M / RAIL++-M', 'Usage commercial': 'Autorisé, aucun seuil de revenus', 'Condition clé': 'Contenus nuisibles, illégaux ou trompeurs interdits ; les dérivés gardent ces conditions' },
+          { 'Version': 'SD 3, SD 3.5 (toutes variantes)', 'Licence': 'Stability AI Community License', 'Usage commercial': 'Gratuit sous 1 000 000 $ de revenus annuels (agrégés, vous et vos filiales)', 'Condition clé': '[Enregistrement](https://stability.ai/community-license) pour usage commercial ; au-delà de 1 M$, [licence Enterprise](https://stability.ai/enterprise)' },
         ],
         content: [
           'Cette distinction compte pour quiconque prévoit d\'utiliser des images générées dans un produit commercial. L\'ancienne licence CreativeML Open RAIL-M / RAIL++-M, utilisée pour SD 1.5, SD 2.1 et SDXL, autorise l\'usage commercial sans plafond de revenus — ses restrictions sont basées sur l\'usage (pas de génération de contenu nuisible, illégal ou déshumanisant) plutôt que sur les revenus, et tout dérivé fine-tuné doit conserver les mêmes restrictions.',
           'SD 3 et SD 3.5, en revanche, fonctionnent sous la plus récente Stability AI Community License. Selon le texte de licence publié sur Hugging Face, un usage commercial ou organisationnel nécessite un enregistrement auprès de Stability AI, et si vous ou vos filiales générez ensemble plus de 1 000 000 $ de revenus annuels, la licence accordée dans le cadre de l\'accord prend fin et vous devez demander une licence Enterprise à Stability AI, accordée à sa discrétion selon des conditions négociées séparément.',
-          'L\'usage non commercial et de recherche de SD 3/3.5 ne nécessite pas d\'enregistrement sous la Community License. Par ailleurs, Stability AI exploite aussi un programme d\'abonnement (Non-Commercial, Professional, Enterprise) pour son API hébergée et ses outils — cet abonnement est une offre commerciale distincte des conditions d\'auto-hébergement ci-dessus, et les deux peuvent évoluer. Confirmez le libellé actuel directement sur [stability.ai](https://stability.ai) avant de fonder une décision commerciale dessus.',
+          'L\'usage non commercial et de recherche de SD 3/3.5 ne nécessite pas d\'enregistrement sous la Community License. La [page des licences](https://stability.ai/license) de Stability AI présente deux niveaux : Community (gratuit) et Enterprise (tarif sur mesure, pour les organisations au-delà de 1 M$ de revenus annuels). Les conditions peuvent changer : vérifiez le texte actuel avant toute décision.',
         ],
-        note: 'Les conditions de licence sont un texte juridique, pas un argument marketing — cette section résume des conditions publiées publiquement à la date du 2026-09-05, mais ne constitue pas un avis juridique. Lisez le fichier de licence réel de la version que vous prévoyez d\'utiliser (par exemple le `LICENSE.md` sur la page Hugging Face de chaque modèle) avant tout déploiement commercial.',
+        note: 'Les conditions de licence sont un texte juridique. Cette section résume des conditions publiées et ne constitue pas un avis juridique. Lisez le fichier de licence de la version exacte avant tout usage commercial.',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -1093,10 +1159,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Version', 'VRAM minimale', 'VRAM confortable', 'Remarques'],
         rows: [
-          { 'Version': 'SD 1.5', 'VRAM minimale': '4 Go VRAM', 'VRAM confortable': '8 Go VRAM', 'Remarques': 'Fonctionne sur la plupart des GPU de la dernière décennie ; le plus grand écosystème de checkpoints/LoRA de toutes les versions' },
+          { 'Version': 'SD 1.5', 'VRAM minimale': '4 Go VRAM', 'VRAM confortable': '8 Go VRAM', 'Remarques': 'Tourne sur de nombreux GPU (AUTOMATIC1111 : 4 Go) ; très vaste écosystème de checkpoints et LoRA' },
           { 'Version': 'SDXL 1.0', 'VRAM minimale': '8 Go VRAM (avec optimisations mémoire)', 'VRAM confortable': '12–16 Go VRAM', 'Remarques': 'Conçu pour une sortie native en 1024×1024 ; plus lent et plus lourd par image que SD 1.5' },
-          { 'Version': 'SD 3.5 Medium', 'VRAM minimale': '~6 Go VRAM (FP16)', 'VRAM confortable': '8–10 Go VRAM', 'Remarques': 'Plus petite variante de SD 3.5 (2,5 Md de paramètres), pensée pour le matériel à VRAM limitée' },
-          { 'Version': 'SD 3.5 Large / Large Turbo', 'VRAM minimale': '~11 Go VRAM (FP8)', 'VRAM confortable': '16 Go+ VRAM (FP16)', 'Remarques': '8 Md de paramètres ; Large Turbo échange un peu de qualité contre une génération en 4 étapes' },
+          { 'Version': 'SD 3.5 Medium', 'VRAM minimale': 'Environ 10 Go de VRAM', 'VRAM confortable': '12 Go de VRAM ou plus', 'Remarques': '2,5 Md de paramètres ; Stability AI indique 9,9 Go de VRAM hors encodeurs de texte' },
+          { 'Version': 'SD 3.5 Large / Large Turbo', 'VRAM minimale': 'Environ 11 Go de VRAM (FP8)', 'VRAM confortable': 'Plus de 18 Go de VRAM (FP16)', 'Remarques': '8 Md de paramètres ; Large Turbo échange un peu de qualité contre une génération en 4 étapes' },
         ],
         note: 'L\'usage exact de la VRAM dépend de la résolution, de la taille de lot, de la précision (FP16 vs. FP8/quantifié) et des optimisations activées dans l\'interface (attention slicing, model offloading, etc.) — considérez ces chiffres comme des fourchettes de planification, pas des garanties, et consultez la documentation actuelle de l\'interface concernée.',
       },
@@ -1105,9 +1171,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Prix : hébergement gratuit vs. offres Stability AI',
         content: [
           '**Héberger soi-même Stable Diffusion est gratuit — vous ne payez que votre propre matériel et l\'électricité, selon la licence applicable à la version choisie (voir la section licence ci-dessus).** Il n\'y a aucun frais suivi par PromptQuorum pour télécharger et exécuter les poids par vous-même, et aucun abonnement n\'est requis pour une génération locale hors ligne.',
-          'Stability AI vend séparément un accès hébergé pour les lecteurs qui ne veulent pas utiliser leur propre GPU : un abonnement Non-Commercial (gratuit, pour un usage personnel/de recherche), un abonnement Professional payant mensuel (permettant un usage commercial auto-hébergé et un accès à l\'API hébergée), et un abonnement Enterprise à prix personnalisé pour les grandes organisations au-delà du seuil de revenus de la Community License. Stability AI propose aussi des crédits API à l\'usage pour une génération à la demande sans abonnement.',
+          'Stability AI vend séparément un accès hébergé : des crédits API à l\'usage sur sa [plateforme développeurs](https://platform.stability.ai) et des licences Enterprise pour les organisations au-dessus du seuil de la Community License.',
         ],
-        note: 'Les noms et prix exacts des abonnements Stability AI sont des tarifs SaaS qui évoluent dans le temps — confirmez les noms de niveaux et les prix actuels directement sur [stability.ai](https://stability.ai) avant de budgéter une offre hébergée. Cet article ne devine ni n\'arrondit aucun montant en dollars actuel.',
+        note: 'Le prix des crédits API évolue. Vérifiez les tarifs sur [platform.stability.ai](https://platform.stability.ai) avant de budgéter.',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -1117,24 +1183,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Option': 'Stable Diffusion (via AUTOMATIC1111/ComfyUI)',
-            'Idéal pour': 'Le plus grand écosystème de checkpoints/LoRA/ControlNet, contrôle local total',
+            'Idéal pour': 'Très vaste écosystème de checkpoints/LoRA/ControlNet, contrôle local total',
             'Auto-hébergeable': 'Oui — gratuit, votre propre GPU',
             'Licence / coût': 'RAIL-M (SD 1.5/2.1/SDXL, aucun plafond) ou Community License (SD 3/3.5, gratuit sous 1 M$ de revenus)',
-            'Compromis clé': 'Nécessite une interface distincte ; les versions récentes exigent un enregistrement de licence pour un usage commercial',
+            'Compromis clé': 'Interface distincte requise ; versions récentes : enregistrement pour un usage commercial',
           },
           {
             'Option': 'FLUX (Black Forest Labs)',
-            'Idéal pour': 'Photoréalisme et fidélité au prompt dès la sortie',
+            'Idéal pour': 'Photoréalisme et fidélité au prompt ; FLUX.2 [klein] 4B pour les petits GPU',
             'Auto-hébergeable': 'Oui — gratuit, votre propre GPU',
-            'Licence / coût': 'FLUX.1 schnell est Apache 2.0 (sans restriction) ; FLUX dev/Kontext nécessitent une licence payante pour un usage commercial',
-            'Compromis clé': 'Écosystème communautaire plus petit que Stable Diffusion ; la licence varie fortement selon la variante',
+            'Licence / coût': 'FLUX.1 schnell et FLUX.2 [klein] 4B : Apache 2.0 ; [dev] et [klein] 9B : non commercial',
+            'Compromis clé': 'Écosystème communautaire plus petit que Stable Diffusion ; licence très variable selon la variante',
           },
           {
             'Option': 'Checkpoints SDXL communautaires (forks Civitai comme Pony Diffusion, Juggernaut XL)',
             'Idéal pour': 'Résultats spécifiques à un style (anime, illustration, certains rendus photoréalistes) sans travail de prompt',
             'Auto-hébergeable': 'Oui — les mêmes interfaces que le Stable Diffusion de base',
-            'Licence / coût': 'Varie selon le checkpoint — beaucoup héritent des conditions RAIL++-M, certains ajoutent leurs propres restrictions',
-            'Compromis clé': 'La qualité et la clarté de licence varient selon l\'auteur communautaire ; vérifiez la page de licence de chaque checkpoint',
+            'Licence / coût': 'Selon le checkpoint : souvent RAIL++-M, parfois avec des restrictions propres',
+            'Compromis clé': 'Qualité et licence varient selon l\'auteur ; vérifiez la page de licence de chaque checkpoint',
           },
           {
             'Option': 'Midjourney',
@@ -1144,18 +1210,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Compromis clé': 'Aucune confidentialité locale ni usage hors ligne ; impossible d\'auto-héberger ou d\'affiner le modèle de base',
           },
           {
-            'Option': 'DALL-E 3 (via ChatGPT/API)',
-            'Idéal pour': 'Bon suivi des instructions pour des prompts simples, intégré à ChatGPT',
+            'Option': 'Images d\'OpenAI (ChatGPT/API GPT Image)',
+            'Idéal pour': 'Suit bien des instructions simples, intégré à ChatGPT',
             'Auto-hébergeable': 'Non — cloud uniquement',
-            'Licence / coût': 'Inclus dans ChatGPT Plus/Pro ou API à l\'usage',
-            'Compromis clé': 'Aucun usage hors ligne, aucun fine-tuning, aucun écosystème de checkpoints',
+            'Licence / coût': 'Abonnement ChatGPT ou API à l\'usage',
+            'Compromis clé': 'Cloud uniquement, sans fine-tuning ; DALL-E 3 a quitté l\'API le 12 mai 2026',
           },
           {
             'Option': 'Adobe Firefly',
-            'Idéal pour': 'Garanties de données d\'entraînement commercialement sûres pour les équipes entreprise/création',
+            'Idéal pour': 'Équipes voulant des données d\'entraînement sous licence, selon Adobe',
             'Auto-hébergeable': 'Non — cloud uniquement',
             'Licence / coût': 'Abonnement, inclus dans Creative Cloud ou autonome',
-            'Compromis clé': 'Aucun contrôle local ni auto-hébergement ; échange la flexibilité contre une indemnisation et l\'intégration aux apps Adobe',
+            'Compromis clé': 'Pas de contrôle local ; flexibilité échangée contre indemnisation et intégration Adobe',
           },
         ],
         note: 'Ceci est un positionnement, pas un classement de benchmarks — voir [Génération locale d\'images IA vs. cloud](/fr/power-local-llm/local-ai-image-generation-vs-cloud) pour une comparaison plus poussée de FLUX, SD 3.5 et Qwen-Image sur la licence et la VRAM.',
@@ -1164,22 +1230,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Pour qui est Stable Diffusion',
         items: [
-          '**Lecteurs qui veulent le plus grand écosystème de modèles d\'image locaux.** Aucun autre modèle d\'image ouvert n\'a autant de checkpoints, de LoRA et d\'intégrations ControlNet communautaires construits autour de lui.',
-          '**Lecteurs prêts à installer une interface.** Si vous êtes déjà disposé à configurer AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus, Stable Diffusion offre la plus large gamme de styles préentraînés et de fine-tunes à charger dedans.',
-          '**Lecteurs qui veulent un contrôle local total et de la confidentialité.** Une fois téléchargé, la génération se déroule entièrement sur votre propre GPU — aucune image ni prompt ne quitte votre machine.',
+          '**Lecteurs qui veulent un très vaste écosystème local de modèles d\'image.** Stable Diffusion dispose de nombreux checkpoints, LoRA et intégrations ControlNet communautaires.',
+          '**Lecteurs prêts à installer une interface.** Si vous êtes déjà disposé à configurer AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus, Stable Diffusion offre une très large gamme de styles préentraînés et de fine-tunes à charger dedans.',
+          '**Lecteurs qui veulent contrôle local et confidentialité.** Après téléchargement, la génération tourne sur votre GPU et le modèle n\'envoie ni prompts ni images à un fournisseur cloud. Vérifiez ce que transmettent votre interface et vos extensions.',
           '**Petites entreprises ou particuliers sous le seuil de 1 M$ de revenus.** Les anciennes versions sous licence RAIL-M comme la Community License de SD 3/3.5 (avec enregistrement gratuit) autorisent un usage commercial sans abonnement à cette échelle.',
-          '**Amateurs ou artistes qui veulent affiner un style personnalisé.** La taille et la maturité de l\'écosystème de checkpoints et d\'entraînement LoRA de Stable Diffusion en font l\'option la mieux documentée pour entraîner un modèle de style personnel.',
+          '**Amateurs ou artistes qui veulent entraîner un style personnel.** L\'écosystème mûr de checkpoints et de LoRA en fait une option bien documentée.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Pour qui Stable Diffusion n\'est PAS adapté',
         items: [
-          '**Lecteurs qui veulent une application en un clic sans configuration.** Stable Diffusion, ce sont des poids et du code, pas une application — il faut d\'abord installer et configurer une interface distincte. Ceux qui veulent une configuration nulle devraient plutôt considérer un outil cloud comme Midjourney ou DALL-E 3.',
-          '**Lecteurs avec peu de VRAM et sans patience pour optimiser.** SDXL et SD 3.5 Large veulent respectivement 8 Go+ et 12–16 Go+ de VRAM ; les possesseurs de GPU anciens ou intégrés devront peut-être utiliser des versions quantifiées/optimisées, se limiter à SD 1.5, ou opter pour une alternative cloud.',
+          '**Lecteurs qui veulent une application en un clic sans configuration.** Stable Diffusion, ce sont des poids et du code, pas une application : il faut d\'abord installer et configurer une interface. Pour ne rien configurer, voyez des outils cloud comme Midjourney ou ChatGPT.',
+          '**Lecteurs avec peu de VRAM et sans patience pour optimiser.** SDXL veut 8 Go ou plus et SD 3.5 Large environ 11 Go même en FP8 ; sur GPU anciens ou intégrés, préférez des versions optimisées, SD 1.5 ou le cloud.',
           '**Organisations au-delà du seuil de 1 M$ de revenus annuels prévoyant d\'utiliser SD 3 ou SD 3.5.** La Community License exige une licence Enterprise de Stability AI au-delà de ce seuil — budgétez cette négociation, ou utilisez une ancienne version sous licence RAIL-M si elle convient à votre cas d\'usage.',
-          '**Lecteurs qui veulent le meilleur photoréalisme dès la sortie avec le minimum d\'effort de prompt.** Les retours communautaires et comparaisons de 2026 placent généralement FLUX devant le Stable Diffusion de base sur le photoréalisme et la fidélité au prompt par défaut, même si des checkpoints Stable Diffusion affinés peuvent combler une bonne partie de cet écart pour des styles spécifiques.',
-          '**Équipes entreprise qui ont besoin d\'une indemnisation contre des réclamations liées aux données d\'entraînement.** Les données d\'entraînement de Stable Diffusion s\'appuient notamment sur le jeu de données public LAION-5B ; les équipes ayant besoin d\'une indemnisation contractuelle pour ce risque devraient plutôt évaluer Adobe Firefly.',
+          '**Lecteurs qui veulent du photoréalisme avec un minimum d\'effort.** Beaucoup préfèrent FLUX au Stable Diffusion de base, même si des checkpoints affinés peuvent réduire l\'écart sur certains styles. PromptQuorum ne l\'a pas mesuré.',
+          '**Équipes d\'entreprise qui ont besoin d\'une indemnisation liée aux données d\'entraînement.** Les premières versions s\'appuyaient sur le jeu public LAION-5B ; pour une indemnisation contractuelle, évaluez Adobe Firefly, qu\'Adobe propose avec indemnisation sur les offres entreprise éligibles.',
         ],
       },
       faq: {
@@ -1188,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Stable Diffusion est-il gratuit ?',
-            a: 'Oui, pour l\'auto-hébergement. Les poids du modèle et le code sont gratuits à télécharger depuis Hugging Face et GitHub, et les exécuter sur votre propre GPU ne coûte rien au-delà de votre matériel et de l\'électricité. Stability AI vend séparément un abonnement hébergé et des crédits API à l\'usage pour les lecteurs sans GPU personnel — vérifiez les noms de niveaux et prix actuels sur stability.ai.',
+            a: 'Oui, en auto-hébergement. Les poids se téléchargent gratuitement sur Hugging Face et les exécuter sur votre GPU ne coûte que le matériel et l\'électricité (les conditions de licence s\'appliquent, surtout pour l\'usage commercial de SD 3/3.5). Stability AI vend séparément des crédits API.',
           },
           {
             q: 'Ai-je besoin d\'une application spéciale pour exécuter Stable Diffusion ?',
@@ -1204,23 +1270,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle quantité de VRAM Stable Diffusion nécessite-t-il ?',
-            a: 'Cela dépend de la version : SD 1.5 fonctionne avec seulement 4 Go de VRAM, SDXL veut environ 8–12 Go pour un usage confortable, SD 3.5 Medium a besoin d\'environ 6–10 Go, et SD 3.5 Large veut environ 11 Go (FP8) à 16 Go+ (FP16). L\'usage exact varie selon la résolution, la taille de lot et les optimisations activées par l\'interface choisie.',
+            a: 'Cela dépend de la version : SD 1.5 tourne avec environ 4 Go de VRAM, SDXL veut environ 8–12 Go, SD 3.5 Medium environ 10 Go (9,9 Go hors encodeurs de texte selon Stability AI) et SD 3.5 Large environ 11 Go avec optimisation FP8 ou plus de 18 Go en FP16. L\'usage exact dépend de la résolution, de la taille de lot et des optimisations de l\'interface.',
           },
           {
             q: 'Où télécharger Stable Diffusion ?',
-            a: 'Les poids officiels du modèle sont publiés sur [Hugging Face](https://huggingface.co/stabilityai) sous l\'organisation stabilityai, et le code de recherche original est sur GitHub à [stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) et [stability-ai/generative-models](https://github.com/Stability-AI/generative-models). Il faudra en plus une interface comme AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus pour charger et exécuter les poids téléchargés.',
+            a: 'Les poids de SD 3.5 et SDXL sont sur [Hugging Face](https://huggingface.co/stabilityai) sous stabilityai. SD 1.5 est disponible dans le [dépôt stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) maintenu par la communauté. Stability AI ne liste plus de dépôts SD 2.x publics sur Hugging Face. Le code d\'inférence est sur GitHub : [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Il faut aussi une interface comme AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus.',
           },
           {
             q: 'Stable Diffusion est-il meilleur que FLUX ou Midjourney ?',
-            a: 'Cela dépend de ce que vous privilégiez. FLUX domine généralement le photoréalisme et la fidélité au prompt dès la sortie en 2026, et Midjourney est connu pour une esthétique par défaut distinctive avec un minimum d\'effort de prompt, mais aucun des deux ne peut être auto-hébergé sur votre propre matériel. L\'avantage de Stable Diffusion réside dans la taille de son écosystème ouvert — le plus grand nombre de checkpoints communautaires, de fine-tunes LoRA et d\'outils ControlNet de toute famille de modèles d\'image locaux — plus un contrôle local total et, pour les anciennes versions, aucun plafond de revenus commerciaux.',
+            a: 'Cela dépend de vos priorités. FLUX est souvent préféré pour le photoréalisme et la fidélité au prompt, et Midjourney est connu pour son esthétique propre, mais ne s\'auto-héberge pas. FLUX tourne aussi en local. L\'atout de Stable Diffusion est un très vaste écosystème ouvert de checkpoints, LoRA et outils ControlNet et, pour les anciennes versions, aucun plafond de revenus. PromptQuorum ne les a pas comparés par benchmark.',
           },
           {
             q: 'Quelle est la différence entre SD 1.5, SDXL et SD 3.5 ?',
-            a: 'SD 1.5 (2022) est le plus petit et le plus léger, avec de loin le plus grand écosystème de checkpoints communautaires. SDXL (2023) est un modèle de base plus grand conçu pour plus de détails et une sortie native en 1024×1024. SD 3.5 (2024) utilise une architecture de transformeur de diffusion multimodal plus récente avec un meilleur rendu du texte et une meilleure fidélité au prompt, mais passe à la Stability AI Community License au lieu de l\'ancienne licence RAIL-M utilisée par 1.5, 2.1 et SDXL.',
+            a: 'SD 1.5 (2022) est le plus petit et le plus léger, avec un très grand écosystème de checkpoints communautaires. SDXL (2023) est un modèle de base plus grand conçu pour plus de détails et une sortie native en 1024×1024. SD 3.5 (2024) utilise une architecture de transformeur de diffusion multimodal plus récente avec un meilleur rendu du texte et une meilleure fidélité au prompt, mais passe à la Stability AI Community License au lieu de l\'ancienne licence RAIL-M utilisée par 1.5, 2.1 et SDXL.',
           },
           {
             q: 'Puis-je affiner mon propre modèle Stable Diffusion ?',
             a: 'Oui. Entraîner des LoRA (ajustements légers de style/sujet) et des checkpoints personnalisés complets sur Stable Diffusion est l\'un des flux de travail les mieux documentés dans la communauté open source de génération d\'images, avec des outils conçus spécifiquement à cet effet. Le fine-tune obtenu hérite des restrictions de licence du modèle de base dont il a été entraîné.',
+          },
+          {
+            q: 'Stable Diffusion est-il un LLM, et peut-il fonctionner avec un LLM local ?',
+            a: 'Non. Stable Diffusion est un modèle d\'image à diffusion latente, pas un modèle de langage : les outils réservés aux LLM texte n\'exécutent pas ses checkpoints. Les deux peuvent collaborer : un LLM local peut transformer une idée courte en prompt détaillé, et [Open WebUI](https://docs.openwebui.com) peut relier un modèle de chat à AUTOMATIC1111 ou ComfyUI pour générer des images. Les deux consomment de la mémoire ; sur un seul GPU, il faudra peut-être les exécuter à tour de rôle.',
+          },
+          {
+            q: 'Quelle configuration faut-il pour exécuter Stable Diffusion en local ?',
+            a: 'Le GPU d\'abord : environ 4 Go de VRAM pour SD 1.5, 8–12 Go pour SDXL, environ 10 Go pour SD 3.5 Medium et environ 11 Go (FP8) ou plus pour SD 3.5 Large. Les fichiers pèsent environ 4,3 Go (SD 1.5), 6,9 Go (SDXL base), 5,1 Go (SD 3.5 Medium) et 16,5 Go (SD 3.5 Large), plus encodeurs de texte, LoRA et images. AUTOMATIC1111 documente l\'installation sous Windows, Linux et Mac Apple Silicon.',
+          },
+          {
+            q: 'Quelles restrictions s\'appliquent aux contenus générés avec Stable Diffusion ?',
+            a: 'Les licences RAIL de SD 1.5 et SDXL listent des usages interdits, comme les contenus illégaux ou nuisibles. Pour la technologie de Stability AI, son [Acceptable Use Policy](https://stability.ai/use-policy), qui couvre aussi les poids auto-hébergés, interdit notamment les contenus d\'abus sexuels sur enfants, les images intimes non consenties, la pornographie illégale et les contenus liés à des actes ou violences sexuels. Le droit local s\'applique aussi. Ceci n\'est pas un avis juridique.',
+          },
+          {
+            q: 'Stable Diffusion vaut-il encore la peine ?',
+            a: 'Oui si vous voulez générer en local avec de nombreux fine-tunes : SD 1.5 tourne sur des GPU modestes, SDXL dispose de nombreux checkpoints communautaires et SD 3.5 est la plus récente famille d\'images que Stability AI propose au téléchargement. Pour le photoréalisme, comparez avec FLUX. PromptQuorum n\'a pas réalisé de comparaison pratique pour cette page.',
           },
         ],
       },
@@ -1228,19 +1310,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Stable Diffusion mérite sa place comme fondation de la génération d\'images locale et ouverte — non pas parce qu\'une seule version serait aujourd\'hui la plus performante, mais grâce à la profondeur de l\'écosystème construit autour depuis 2022. Les lecteurs prêts à installer une interface comme AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus accèdent à la plus grande bibliothèque de checkpoints communautaires, de fine-tunes LoRA et d\'outils ControlNet de tout modèle d\'image local, avec un contrôle total sur leur propre matériel et leurs données. Le compromis est réel : ce n\'est pas une application en un clic, les besoins matériels évoluent sensiblement selon la version, et la licence est passée de la CreativeML Open RAIL-M totalement ouverte (SD 1.5/2.1/SDXL) à la Stability AI Community License limitée par les revenus (SD 3/3.5) — une distinction à vérifier avant tout déploiement commercial. Les lecteurs qui veulent le meilleur photoréalisme dès la sortie devraient aussi évaluer FLUX ; ceux qui veulent une configuration nulle devraient considérer un outil cloud comme Midjourney ou Adobe Firefly. Pour qui veut auto-héberger la génération d\'images et profiter du plus grand ensemble d\'outils environnant, Stable Diffusion reste le point de départ raisonnable.',
+          'Stable Diffusion reste une base courante de la génération locale d\'images à poids ouverts, surtout grâce à l\'écosystème construit depuis 2022. En installant une interface comme AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus, vous accédez à une très grande bibliothèque de checkpoints, LoRA et outils ControlNet, et gardez la main sur votre matériel et vos données. La contrepartie est réelle : ce n\'est pas une application en un clic, les besoins matériels augmentent à chaque version et la licence est passée de CreativeML Open RAIL (SD 1.5/2.1/SDXL) à la Stability AI Community License conditionnée aux revenus (SD 3/3.5), à vérifier avant tout usage commercial. Si le photoréalisme prime, évaluez aussi FLUX ; si vous ne voulez rien configurer, des outils cloud comme Midjourney ou Adobe Firefly. Pour auto-héberger la génération d\'images avec un vaste outillage, Stable Diffusion est un point de départ raisonnable.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — annonce officielle et conditions de la Stability AI Community License pour SD 3 et SD 3.5.',
-          '[Stability AI — site officiel](https://stability.ai) — pages produit, niveaux d\'abonnement et prix API actuels.',
+          '[Stability AI : licence](https://stability.ai/license) : niveaux Community et Enterprise actuels.',
           '[Stable Diffusion 3.5 Large — LICENSE.md sur Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — texte juridique complet de la Community License, incluant le seuil de 1 M$ de revenus.',
-          '[Licence CreativeML Open RAIL-M — GitHub CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — texte juridique complet de la licence couvrant SD 1.x et SD 2.x.',
-          '[Modèles Stability AI sur Hugging Face](https://huggingface.co/stabilityai) — poids officiels de toutes les versions de Stable Diffusion.',
-          '[stability-ai/stablediffusion sur GitHub](https://github.com/Stability-AI/stablediffusion) — dépôt de code de recherche original.',
+          '[CreativeML Open RAIL-M License, CompVis/stable-diffusion sur GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) : texte complet de la licence de SD 1.x.',
+          '[Modèles Stability AI sur Hugging Face](https://huggingface.co/stabilityai) : poids officiels SDXL et SD 3.x.',
+          '[Stability AI : Acceptable Use Policy](https://stability.ai/use-policy) : usages interdits de la technologie Stability AI.',
           '[stability-ai/generative-models sur GitHub](https://github.com/Stability-AI/generative-models) — base de code des modèles génératifs actuels de Stability AI, incluant SD 3.x.',
+          '[Stability AI : Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5) : paramètres, dates et VRAM de Medium.',
+          '[NVIDIA : TensorRT et Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices) : VRAM de SD 3.5 Large en FP16 et FP8.',
+          '[OpenAI : Deprecations](https://developers.openai.com/api/docs/deprecations) : retrait de l\'API DALL-E.',
+          '[FLUX.2 [klein] 4B sur Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) : licence Apache 2.0.',
         ],
       },
       relatedReading: {
@@ -1250,6 +1336,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Génération locale d\'images IA vs. cloud : FLUX, SD 3.5, Qwen-Image vs. Adobe Firefly et getimg.ai](/fr/power-local-llm/local-ai-image-generation-vs-cloud) — comparaison approfondie des familles de modèles d\'image locaux sur la licence, la VRAM et les cas d\'usage réels.',
           '[Avis Real-ESRGAN : upscaler d\'images IA](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review) — un outil local complémentaire pour agrandir des images générées avec Stable Diffusion ou tout autre modèle.',
           '[Annuaire de logiciels LLM locaux 2026](/fr/directory) — annuaire complet d\'applications et d\'outils pour toutes les plateformes.',
+          '[Avis ComfyUI](/fr/power-local-llm/comfyui-review) : interface à nœuds pour Stable Diffusion et d\'autres modèles d\'image.',
+          '[Outils d\'IA locale pour image et vidéo comparés](/fr/power-local-llm/local-llm-images-video-compared) : vue d\'ensemble des applications de génération locale.',
         ],
       },
     },
@@ -1257,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1269,7 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable Diffusion 2026レビュー:バージョン別の実際のライセンス条件(RAIL-M vs. Community License)、SD 1.5/SDXL/SD 3.5のVRAM要件、ダウンロード先、FLUXとMidjourneyとの比較。',
     twitterDescription:
-      'Stable Diffusion 2026:オープンウェイトモデルファミリーを解説——バージョン別ライセンス、必要VRAM、重みの入手先、FLUX・Midjourney・DALL-E 3との比較。',
+      'Stable Diffusion 2026:オープンウェイトモデルを解説。バージョン別ライセンス、必要VRAM、入手先、FLUX・Midjourney・OpenAIの画像生成との比較。',
     audience:
       'ローカル画像生成のためにStable Diffusionを自前でホストすべきか検討している読者——必要なUI、バージョン別ライセンス、ハードウェア要件、FLUXやクラウドツールとの比較を扱う。',
     readTime: '11分で読める',
@@ -1285,10 +1373,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'stable diffusion 重み ダウンロード',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusionはローカル画像生成AIの基盤となるオープンウェイトモデルファミリーです——自前ホストは無料ですが、実行には別のUI(AUTOMATIC1111、ComfyUI、InvokeAI、Fooocus)が必要です。** 旧バージョン(SD 1.5、SD 2.1、SDXL)はCreativeML Open RAIL-Mライセンスで収益上限なし、新バージョン(SD 3、SD 3.5)はStability AI Community Licenseで年間収益100万ドル未満の組織なら無料ですが登録が必要で、それを超えるとEnterpriseライセンスが必要です。ハードウェア要件は4GB VRAM(SD 1.5)から16GB以上(SD 3.5 Large)まで幅があります——ハードウェア購入や商用プロジェクトの前に[Stability AI](https://stability.ai)と[Hugging Face](https://huggingface.co/stabilityai)で最新の条件とファイルサイズを確認してください。',
+      '**Stable Diffusionは、ローカルAI画像生成の多くを支えるオープンウェイトのモデルファミリーです。自前ホストは無料ですが、実行には別のUI(AUTOMATIC1111、ComfyUI、InvokeAI、Fooocus)が必要です。** SD 1.5とSDXLは収益上限のないCreativeML Open RAILライセンスです。SD 3とSD 3.5はStability AI Community Licenseで、年間収益100万ドル未満なら無料(商用利用は登録が必要)、超える場合はEnterpriseライセンスが必要です。必要VRAMは約4GB(SD 1.5)から、FP8最適化時で約11GB、FP16では18GB超(SD 3.5 Large)まで幅があります。ハードウェア購入や商用利用の前に[Stability AI](https://stability.ai/license)と[Hugging Face](https://huggingface.co/stabilityai)で最新の条件を確認してください。',
     quickAnswerTop: {
       ja: {
         question: 'Stable Diffusionは無料ですか?ローカル実行には何が必要ですか?',
@@ -1298,10 +1386,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '重みとコードはHugging FaceとGitHubで無料入手可能。実行にはAUTOMATIC1111やComfyUIなどのUIが必要。',
           'SD 1.5、SD 2.1、SDXLはCreativeML Open RAIL-M / RAIL++-Mライセンスを採用——商用利用可、収益上限なし。',
           'SD 3、SD 3.5はStability AI Community Licenseを採用——年間収益100万ドル未満なら登録の上で無料、それ以上はEnterpriseライセンスが必要。',
-          'ハードウェア:SD 1.5は4GB VRAMで動作。SDXLは8〜12GB、SD 3.5 Largeは精度により12〜16GB以上が必要。',
-          'Stability AIは自前ホストを望まない読者向けに、ホスト型APIアクセスと有料メンバーシップも別途提供している。',
+          'ハードウェア:SD 1.5は約4GB VRAMで動作。SDXLは8〜12GB、SD 3.5 Mediumは約10GB、SD 3.5 Largeは約11GB(FP8)から18GB超(FP16)が目安。',
+          '自前ホストを望まない読者向けに、Stability AIはAPIクレジットも販売しています(大企業向けはEnterpriseライセンス)。',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1329,9 +1417,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusionはオープンウェイトのテキストto画像モデルファミリーであり、単体アプリではない——ローカル実行には別のUI(AUTOMATIC1111、ComfyUI、InvokeAI、Fooocus)が必要。',
           '2022年8月22日、[Stability AI](https://stability.ai)、ミュンヘン大学のCompVis研究グループ、Runway MLが共同で初めて公開した。学習データの一部にはLAION-5B画像データセットが使われた。',
           'ライセンス条件はバージョンによって異なる:SD 1.5/2.1/SDXLはCreativeML Open RAIL-M / RAIL++-Mライセンス(商用利用可、収益上限なし)。SD 3/3.5はStability AI Community License(年間収益100万ドル未満なら登録制で無料、それ以上はEnterpriseライセンスが必要)。',
-          'ハードウェア要件はバージョンごとに変わる:SD 1.5は4GB VRAMで動作、SDXLは8〜12GB、SD 3.5 Largeは精度により約12〜16GBが必要。',
-          '該当ライセンスの下で自前ホストは無料。Stability AIは自前GPUを持たない読者向けに、ホスト型APIクレジットと有料メンバーシップを別途販売している。',
-          '2026年時点でFLUX(Black Forest Labs)がフォトリアリズムとプロンプト忠実度で一般的にリードするが、Stable Diffusionはエコシステムの深さ——コミュニティのチェックポイント、LoRA、ControlNetツールの数——で依然としてリードしている。',
+          '必要なハードウェアはバージョンで変わります:SD 1.5は約4GB、SDXLは8〜12GB、SD 3.5 Mediumは約10GB(テキストエンコーダーを除く)、SD 3.5 Largeは約11GB(FP8)から18GB超(FP16)です。',
+          '該当ライセンスの下で自前ホストは無料です。GPUがない読者向けに、Stability AIはAPIクレジットを別途販売しています。',
+          'FLUX(Black Forest Labs)は主要なオープンウェイトの代替で、フォトリアルさを理由に選ばれることが多いです。Stable Diffusionはチェックポイント、LoRA、ControlNetのエコシステムが非常に大きい部類です。PromptQuorumは両者のベンチマーク比較をしていません。',
         ],
       },
       whatIsStableDiffusion: {
@@ -1345,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusionは潜在拡散モデル(LDM)です。フル解像度のピクセルを直接扱う代わりに、テキストプロンプトに導かれて、画像の圧縮表現からノイズを段階的に除去することで画像を生成します。これにより、データセンター向けハードウェアではなく、コンシューマー向けGPUで動作できます。',
           'このモデルは、Björn Ommer教授が率いるミュンヘン大学のCompVis(Computer Vision & Learning)研究グループによって開発され、後にStability AIに参加するRobin Rombachと、Runway MLのPatrick Esserが基盤となる潜在拡散アーキテクチャの主要な研究者でした。Stability AIが計算資源に資金を提供し、2022年8月22日にCompVisとRunway MLとともに最初の公開バージョンを共同リリースしました。',
           '初期バージョンの学習データは、ドイツの非営利団体LAIONが構築した大規模な公開画像テキストデータセットである[LAION-5B](https://laion.ai)の一部を使用しています。これは、Stable Diffusionに限らず、大規模画像モデルの多くに関わる学習データの同意をめぐる進行中の法的・倫理的議論に関連する重要な点です。',
-          '**重要な点として、「Stable Diffusion」はモデルの重みと推論コードを指し、完成したアプリケーションではありません。** 実際にプロンプトを入力して画像を見るには、UIが必要です。最も広く使われている選択肢は、[AUTOMATIC1111のStable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)、[ComfyUI](https://github.com/comfy-org/ComfyUI)(ノードベース、より高い制御性)、[InvokeAI](https://github.com/invoke-ai/InvokeAI)(洗練されたプロフェッショナル向けUI)、[Fooocus](https://github.com/lllyasviel/Fooocus)(簡素化、最初の画像までのクリック数が最少)です。PromptQuorumはこれらのUIをそれぞれ別記事でレビューする予定です。本記事では基盤となるモデル自体に焦点を当てます。',
+          '**重要な点として、「Stable Diffusion」はモデルの重みと推論コードを指し、完成したアプリではありません。** プロンプトを入力して画像を見るにはUIが必要です。代表的な選択肢は、[AUTOMATIC1111のStable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)(最新のタグ付きリリースは2025年2月の1.10.1)、[ComfyUI](https://github.com/comfy-org/ComfyUI)(ノードベースで細かく制御でき、2026年12月にもリリース)、[InvokeAI](https://github.com/invoke-ai/InvokeAI)(プロ向け志向のUIで、2026年12月にもリリース)、[Fooocus](https://github.com/lllyasviel/Fooocus)(簡易型。開発者はバグ修正のみの限定的な長期サポートと説明)です。[AUTOMATIC1111](/ja/power-local-llm/automatic1111-review)、[ComfyUI](/ja/power-local-llm/comfyui-review)、[InvokeAI](/ja/power-local-llm/invokeai-review)、[Fooocus](/ja/power-local-llm/fooocus-review)のレビューもご覧ください。本記事はモデル自体を扱います。',
         ],
       },
       versionHistory: {
@@ -1360,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'バージョン': 'SD 3 Medium', 'リリース時期': '2024年6月(重み公開)', 'ライセンスファミリー': 'Stability AI Community License', '主な変更点': '新しいマルチモーダル拡散トランスフォーマー(MMDiT)アーキテクチャ。テキスト描画とプロンプト忠実度が向上' },
           { 'バージョン': 'SD 3.5(Large、Large Turbo、Medium)', 'リリース時期': '2024年10月', 'ライセンスファミリー': 'Stability AI Community License', '主な変更点': 'Large(80億パラメータ)は画質と多様性を向上。Large Turboは4ステップ生成の速度と引き換えに画質を一部犠牲に。Medium(25億)はVRAMの少ないハードウェア向け' },
         ],
-        note: 'バージョンのリリース日とパラメータ数はStability AIおよび第三者ソースにより広く報告されている。技術仕様として引用する前に、[Stability AI](https://stability.ai/news)で正確な数値と新しいリリースを確認すること。最終確認日:2026-09-05。',
+        note: 'バージョンのリリース日とパラメータ数はStability AIおよび第三者ソースにより広く報告されている。技術仕様として引用する前に、[Stability AI](https://stability.ai/news)で正確な数値と新しいリリースを確認すること。',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -1371,7 +1459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'GPUのVRAMを確認する', whyItMatters: '希望するバージョンに十分なVRAMがGPUにあるか確認する(下記のハードウェア表を参照)。これにより実際に実行可能なStable Diffusionのバージョンと精度が決まる。' },
           { title: 'フロントエンドUIをインストールする', whyItMatters: 'AUTOMATIC1111のStable Diffusion WebUI、ComfyUI、InvokeAI、Fooocusのいずれかをダウンロードする。Stable Diffusion自体には専用インストーラーがないため、このステップは必須である。' },
-          { title: 'モデルの重みをダウンロードする', whyItMatters: '希望するバージョン(SD 1.5、SDXL、SD 3.5など)のチェックポイントファイルを[Hugging Face](https://huggingface.co/stabilityai)やStability AIのサイトなどから取得し、ダウンロード前に用途に応じたライセンス条件を確認する。' },
+          { title: 'モデルの重みをダウンロードする', whyItMatters: '使いたいバージョンのチェックポイントを入手します。SD 1.5はコミュニティが管理する[stable-diffusion-v1-5リポジトリ](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)、SDXLとSD 3.5は[Hugging Faceのstabilityai](https://huggingface.co/stabilityai)から取得します(SD 3.5はアカウントとライセンス同意が必要)。事前に用途に応じたライセンス条件を確認してください。' },
           { title: 'チェックポイントをUIのモデルフォルダに配置する', whyItMatters: '各UIは起動時にチェックポイントを検出・読み込みできるよう、特定のディレクトリにモデルファイルを配置することを想定している(そのUI自体のセットアップガイドに記載)。' },
           { title: 'プロンプトを書いて生成する', whyItMatters: 'テキストプロンプトを入力し、解像度とサンプリングステップを設定して生成する。初回実行はモデルがVRAMに読み込まれるため通常より遅くなる。' },
           { title: '慣れたらオプションの拡張機能を追加する', whyItMatters: 'LoRA(軽量なスタイル/被写体の微調整)、ControlNet(ポーズと構図の誘導)、カスタムチェックポイントは、ベースモデルの上に重ねるコミュニティ製の追加要素であり、Stable Diffusion自体の一部ではない。' },
@@ -1394,9 +1482,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           'この違いは、生成した画像を商用製品で利用する予定のあるすべての人にとって重要です。SD 1.5、SD 2.1、SDXLに適用される旧来のCreativeML Open RAIL-M / RAIL++-Mライセンスは、収益上限なしで商用利用を許可しています——その制限は収益ベースではなく用途ベース(有害・違法・非人間化コンテンツの生成禁止)であり、派生した微調整モデルも同じ制限を引き継ぐ必要があります。',
           '一方、SD 3とSD 3.5は、より新しいStability AI Community Licenseの下で提供されています。Hugging Faceに公開されているライセンス文書によると、商用または組織的な利用にはStability AIへの登録が必要であり、自社および関連会社の年間収益が合計100万ドルを超えた場合、契約に基づき付与されたライセンスは終了し、Stability AIにEnterpriseライセンスを申請する必要があります。これはStability AIの裁量により、別途交渉された条件で付与されます。',
-          'SD 3/3.5の非商用利用および研究利用には、Community Licenseの下での登録は不要です。別途、Stability AIはホスト型APIとツール向けにメンバーシッププログラム(Non-Commercial、Professional、Enterprise)も運営していますが、これは上記の自前ホストのライセンス条件とは別の商用サービスであり、両方の条件は変更される可能性があります。ビジネス上の判断を下す前に、[stability.ai](https://stability.ai)で最新の文言を直接確認してください。',
+          'SD 3/3.5の非商用・研究利用は、Community Licenseでは登録不要です。Stability AIの[ライセンスページ](https://stability.ai/license)にはCommunity(無料)とEnterprise(個別見積もり、年間収益100万ドル超の組織向け)の2区分が掲載されています。条件は変わることがあるため、事業判断の前に最新の文言を確認してください。',
         ],
-        note: 'ライセンス条件はマーケティング文言ではなく法的な文書です——このセクションは2026-09-05時点で公開されている条件の要約であり、法的助言ではありません。商用展開の前に、利用予定のバージョンの実際のライセンスファイル(各モデルのHugging Faceページにある`LICENSE.md`など)を読んでください。',
+        note: 'ライセンス条件は法的な文書です。本セクションは公開されている条件の要約であり、法的助言ではありません。商用利用の前に、使用するバージョンのライセンスファイルを確認してください。',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -1404,10 +1492,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['バージョン', '最小VRAM', '快適なVRAM', '備考'],
         rows: [
-          { 'バージョン': 'SD 1.5', '最小VRAM': '4 GB VRAM', '快適なVRAM': '8 GB VRAM', '備考': 'この10年のほとんどのGPUで動作。全バージョン中最大のチェックポイント/LoRAエコシステム' },
+          { 'バージョン': 'SD 1.5', '最小VRAM': '4 GB VRAM', '快適なVRAM': '8 GB VRAM', '備考': '多くの一般向けGPUで動作(AUTOMATIC1111は4GB対応を案内)。チェックポイントとLoRAのエコシステムが非常に大きい' },
           { 'バージョン': 'SDXL 1.0', '最小VRAM': '8 GB VRAM(メモリ最適化あり)', '快適なVRAM': '12〜16 GB VRAM', '備考': 'ネイティブ1024×1024出力向けに設計。SD 1.5より1枚あたり遅く重い' },
-          { 'バージョン': 'SD 3.5 Medium', '最小VRAM': '約6 GB VRAM(FP16)', '快適なVRAM': '8〜10 GB VRAM', '備考': 'SD 3.5の最小バリアント(25億パラメータ)、VRAMの少ないハードウェア向け' },
-          { 'バージョン': 'SD 3.5 Large / Large Turbo', '最小VRAM': '約11 GB VRAM(FP8)', '快適なVRAM': '16 GB以上VRAM(FP16)', '備考': '80億パラメータ。Large Turboは4ステップ生成の速度と引き換えに画質を一部犠牲にする' },
+          { 'バージョン': 'SD 3.5 Medium', '最小VRAM': '約10GB VRAM', '快適なVRAM': '12GB以上のVRAM', '備考': '25億パラメータ。Stability AIはテキストエンコーダーを除き9.9GBと説明' },
+          { 'バージョン': 'SD 3.5 Large / Large Turbo', '最小VRAM': '約11GB VRAM(FP8)', '快適なVRAM': '18GB超のVRAM(FP16)', '備考': '80億パラメータ。Large Turboは4ステップ生成の速度と引き換えに画質を一部犠牲にする' },
         ],
         note: '正確なVRAM使用量は解像度、バッチサイズ、精度(FP16 vs. FP8/量子化)、および使用するUIで有効化される最適化(アテンションスライシング、モデルオフロードなど)に依存する。これらは計画の目安であり保証ではないため、使用するUIの最新ドキュメントを確認すること。',
       },
@@ -1416,9 +1504,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '料金:無料の自前ホスト vs. Stability AIのホスト型プラン',
         content: [
           '**Stable Diffusionの自前ホストは無料です——支払うのは自分のハードウェアと電気代のみで、選んだバージョンに適用されるライセンス(上記のライセンスセクション参照)に従います。** PromptQuorumが把握している限り、重みを自分でダウンロードして実行することに費用はかかりません。ローカルでのオフライン生成にサブスクリプションは不要です。',
-          'Stability AIは、自前のGPUを持ちたくない読者向けに、ホスト型アクセスを別途販売しています:無料のNon-Commercialメンバーシップ(個人・研究用途向け)、月額課金のProfessional(自前ホストの商用利用とホスト型APIアクセスを可能にする)、そしてCommunity Licenseの収益しきい値を超える大規模組織向けの個別見積もりのEnterpriseです。Stability AIは、サブスクリプションなしで従量課金のAPIクレジットも提供しています。',
+          'Stability AIはホスト型の利用手段も別途販売しています。[開発者プラットフォーム](https://platform.stability.ai)の従量制APIクレジットと、Community Licenseの収益基準を超える組織向けのEnterpriseライセンスです。',
         ],
-        note: 'Stability AIのメンバーシップの名称と正確な価格はSaaS料金であり、時間とともに変化する——ホスト型プランを予算計画に組み込む前に、[stability.ai](https://stability.ai)で最新のプラン名と価格を直接確認すること。本記事は現時点のドル金額を推測・概算していない。',
+        note: 'APIクレジットの価格は変動します。予算を立てる前に[platform.stability.ai](https://platform.stability.ai)で確認してください。',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -1428,17 +1516,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '選択肢': 'Stable Diffusion(AUTOMATIC1111/ComfyUI経由)',
-            '最適な用途': '最大のチェックポイント/LoRA/ControlNetエコシステム、完全なローカル制御',
+            '最適な用途': '非常に大きいチェックポイント/LoRA/ControlNetのエコシステム、完全なローカル制御',
             '自前ホスト可否': '可能——無料、自分のGPU',
             'ライセンス/コスト': 'RAIL-M(SD 1.5/2.1/SDXL、上限なし)またはCommunity License(SD 3/3.5、年収100万ドル未満で無料)',
             '重要なトレードオフ': '別のUIが必要。新バージョンは商用利用にライセンス登録が必要',
           },
           {
             '選択肢': 'FLUX(Black Forest Labs)',
-            '最適な用途': '標準設定でのフォトリアリズムとプロンプト忠実度',
+            '最適な用途': 'フォトリアルさとプロンプト忠実度。小型GPUにはFLUX.2 [klein] 4B',
             '自前ホスト可否': '可能——無料、自分のGPU',
-            'ライセンス/コスト': 'FLUX.1 schnellはApache 2.0(制限なし)。FLUX dev/Kontextは商用利用に有料ライセンスが必要',
-            '重要なトレードオフ': 'Stable Diffusionよりコミュニティエコシステムが小さい。ライセンスはバリアントごとに大きく異なる',
+            'ライセンス/コスト': 'FLUX.1 schnellとFLUX.2 [klein] 4BはApache 2.0。[dev]と[klein] 9Bは非商用',
+            '重要なトレードオフ': 'Stable Diffusionよりコミュニティが小さく、ライセンスは派生版ごとに大きく異なる',
           },
           {
             '選択肢': 'コミュニティSDXLチェックポイント(Civitaiでホストされるフォーク、Pony Diffusion、Juggernaut XLなど)',
@@ -1455,15 +1543,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '重要なトレードオフ': 'ローカルのプライバシーやオフライン利用なし。ベースモデルの自前ホストや微調整は不可',
           },
           {
-            '選択肢': 'DALL-E 3(ChatGPT/API経由)',
-            '最適な用途': 'シンプルなプロンプトへの高い指示追従性、ChatGPTとの統合',
+            '選択肢': 'OpenAIの画像生成(ChatGPT/GPT Image API)',
+            '最適な用途': '単純な指示への追従、ChatGPTに統合',
             '自前ホスト可否': '不可——クラウドのみ',
-            'ライセンス/コスト': 'ChatGPT Plus/Proに含まれる、または従量課金API',
-            '重要なトレードオフ': 'オフライン利用不可、微調整不可、チェックポイントエコシステムなし',
+            'ライセンス/コスト': 'ChatGPTプランまたはAPIの従量課金',
+            '重要なトレードオフ': 'クラウド専用でファインチューニング不可。DALL-E 3は2026年5月12日にAPI提供終了',
           },
           {
             '選択肢': 'Adobe Firefly',
-            '最適な用途': '企業・クリエイティブチーム向けの商用に安全な学習データ保証',
+            '最適な用途': 'Adobeが説明するライセンス済み学習データを重視するチーム',
             '自前ホスト可否': '不可——クラウドのみ',
             'ライセンス/コスト': 'サブスクリプション、Creative Cloudにバンドルまたは単体',
             '重要なトレードオフ': 'ローカル制御や自前ホストなし。柔軟性を犠牲にして補償とAdobeアプリ統合を得る',
@@ -1475,22 +1563,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Stable Diffusionが向いている人',
         items: [
-          '**最大のローカル画像モデルエコシステムを求める読者。** 他のどのオープン画像モデルも、これほど多くのコミュニティチェックポイント、LoRA、ControlNet統合を持っていない。',
-          '**UIのインストールに抵抗がない読者。** すでにAUTOMATIC1111、ComfyUI、InvokeAI、Fooocusのいずれかをセットアップする意志があれば、Stable Diffusionは読み込める事前学習済みスタイルと微調整モデルの最も幅広い選択肢を提供する。',
-          '**完全なローカル制御とプライバシーを求める読者。** ダウンロード後、生成はすべて自分のGPU上で行われる——画像もプロンプトも自分のマシンの外に出ない。',
+          '**非常に大きいローカル画像モデルのエコシステムを求める読者。** Stable Diffusionにはコミュニティのチェックポイント、LoRA、ControlNet連携が多数あります。',
+          '**UIのインストールに抵抗がない読者。** すでにAUTOMATIC1111、ComfyUI、InvokeAI、Fooocusのいずれかをセットアップする意志があれば、Stable Diffusionは読み込める事前学習済みスタイルと微調整モデルの非常に幅広い選択肢を提供する。',
+          '**ローカルでの制御とプライバシーを求める読者。** ダウンロード後の生成は自分のGPU上で実行され、モデルがプロンプトや画像をクラウド事業者に送ることはありません。UIや拡張機能の通信内容は確認してください。',
           '**年間収益100万ドル未満の小規模事業者や個人。** 旧バージョンのRAIL-Mライセンスも、SD 3/3.5のCommunity License(無料登録あり)も、この規模であればサブスクリプションなしで商用利用を認めている。',
-          '**独自のスタイルを微調整したい趣味の人やアーティスト。** Stable Diffusionのチェックポイント・LoRAトレーニングエコシステムの規模と成熟度は、個人向けスタイルモデルを訓練する上で最もドキュメントが充実した選択肢となっている。',
+          '**独自の画風を学習させたい趣味ユーザーやアーティスト。** 成熟したチェックポイントとLoRA学習のエコシステムがあり、資料も豊富です。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Stable Diffusionが向いていない人',
         items: [
-          '**セットアップ不要のワンクリックアプリを求める読者。** Stable Diffusionは重みとコードであり、アプリではない——まず別のUIをインストールして設定する必要がある。まったくセットアップを望まない読者は、MidjourneyやDALL-E 3のようなクラウドツールを検討すべき。',
-          '**VRAMが少なく、最適化に手間をかける余裕がない読者。** SDXLとSD 3.5 Largeはそれぞれ8GB以上、12〜16GB以上のVRAMを必要とする。古いGPUや統合GPUを使う読者は、量子化/最適化ビルドが必要になるか、SD 1.5にとどまるか、クラウド代替を利用すべき。',
+          '**設定不要のワンクリックアプリがほしい読者。** Stable Diffusionは重みとコードであり、アプリではありません。まずUIの導入と設定が必要です。設定をしたくない場合はMidjourneyやChatGPTなどのクラウドツールを検討してください。',
+          '**VRAMが少なく、最適化に手間をかけたくない読者。** SDXLは8GB以上、SD 3.5 LargeはFP8でも約11GBが必要です。古いGPUや内蔵GPUでは、最適化版、SD 1.5、またはクラウドを検討してください。',
           '**SD 3またはSD 3.5の利用を計画している、年間収益100万ドルを超える組織。** Community Licenseはそのラインを超えるとStability AIからのEnterpriseライセンスを要求する——その交渉を予算に組み込むか、用途に合えば旧来のRAIL-Mライセンスのバージョンを使うこと。',
-          '**最小限のプロンプト労力で最高のフォトリアリズムを求める読者。** 2026年のコミュニティ報告や比較では、デフォルト設定でのフォトリアリズムとプロンプト忠実度において一般的にFLUXがベースのStable Diffusionより高く評価されているが、微調整されたStable Diffusionチェックポイントは特定のスタイルにおいてその差を大きく縮められる。',
-          '**学習データに関する主張に対する補償を必要とする企業チーム。** Stable Diffusionの学習データは公開のLAION-5Bデータセットなどに基づいている。このリスクに対する契約上の補償が必要なチームは、代わりにAdobe Fireflyを検討すべき。',
+          '**少ないプロンプト作業でフォトリアルな画像がほしい読者。** この用途では素のStable DiffusionよりFLUXを選ぶ利用者が多いですが、調整済みチェックポイントで特定の画風の差は縮められます。PromptQuorumは比較測定をしていません。',
+          '**学習データに関する請求への補償が必要な企業チーム。** 初期版は公開データセットLAION-5Bを利用しています。契約上の補償が必要なら、対象のエンタープライズプランでAdobeが補償を提供するAdobe Fireflyを検討してください。',
         ],
       },
       faq: {
@@ -1499,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Stable Diffusionは無料ですか?',
-            a: 'はい、自前ホストであれば無料です。モデルの重みとコードはHugging FaceとGitHubから無料でダウンロードでき、自分のGPUで実行するのに自分のハードウェアと電気代以外の費用はかかりません。Stability AIは、自前のGPUを持たない読者向けに、ホスト型メンバーシップと従量課金のAPIクレジットを別途販売しています——最新のプラン名と価格はstability.aiで確認してください。',
+            a: '自前ホストなら無料です。重みはHugging Faceから無料で入手でき、自分のGPUで動かす費用はハードウェアと電気代だけです(特にSD 3/3.5の商用利用にはライセンス条件があります)。GPUがない場合は、Stability AIのAPIクレジットを別途購入できます。',
           },
           {
             q: 'Stable Diffusionを実行するには特別なアプリが必要ですか?',
@@ -1515,23 +1603,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Stable Diffusionにはどれくらいのvramが必要ですか?',
-            a: 'バージョンによります。SD 1.5はわずか4GBのVRAMで動作し、SDXLは快適な利用に約8〜12GB、SD 3.5 Mediumは約6〜10GB、SD 3.5 Largeは約11GB(FP8)から16GB以上(FP16)を必要とします。正確な使用量は解像度、バッチサイズ、使用するUIが有効化する最適化によって異なります。',
+            a: 'バージョンによります。SD 1.5は約4GB、SDXLは約8〜12GB、SD 3.5 Mediumは約10GB(Stability AIによればテキストエンコーダーを除き9.9GB)、SD 3.5 LargeはFP8最適化で約11GB、FP16では18GB超が必要です。実際の使用量は解像度、バッチサイズ、UIの最適化で変わります。',
           },
           {
             q: 'Stable Diffusionはどこでダウンロードできますか?',
-            a: '公式のモデル重みは、stabilityai組織の下で[Hugging Face](https://huggingface.co/stabilityai)に公開されており、元の研究用コードはGitHubの[stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion)と[stability-ai/generative-models](https://github.com/Stability-AI/generative-models)にあります。ダウンロードした重みを読み込んで実行するには、AUTOMATIC1111、ComfyUI、InvokeAI、Fooocusなどの別のUIが別途必要です。',
+            a: 'SD 3.5とSDXLの重みは[Hugging Face](https://huggingface.co/stabilityai)のstabilityaiにあります。SD 1.5はコミュニティ管理の[stable-diffusion-v1-5リポジトリ](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)から入手できます。Stability AIのSD 2.x公開リポジトリは現在Hugging Faceにありません。推論コードはGitHubの[Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)にあります。別途AUTOMATIC1111、ComfyUI、InvokeAI、FooocusなどのUIが必要です。',
           },
           {
             q: 'Stable DiffusionはFLUXやMidjourneyより優れていますか?',
-            a: '何を重視するかによります。2026年時点で、標準設定でのフォトリアリズムとプロンプト忠実度では一般的にFLUXがリードしており、Midjourneyは最小限のプロンプト労力で独特なデフォルト美観を出すことで知られていますが、どちらも自分のハードウェアで自前ホストすることはできません。Stable Diffusionの強みはオープンエコシステムの規模にあります——どのローカル画像モデルファミリーよりも多いコミュニティチェックポイント、LoRA微調整、ControlNetツール——に加え、完全なローカル制御と、旧バージョンでは商用収益の上限がないことです。',
+            a: '重視する点によります。FLUXはフォトリアルさとプロンプト忠実度で選ばれることが多く、Midjourneyは独特の画風で知られますが自前ホストできません。FLUXはローカルでも動きます。Stable Diffusionの強みは、非常に大きいオープンなエコシステムと、旧バージョンに商用の収益上限がないことです。PromptQuorumはこれらのベンチマーク比較をしていません。',
           },
           {
             q: 'SD 1.5、SDXL、SD 3.5の違いは何ですか?',
-            a: 'SD 1.5(2022年)は最小・最軽量で、コミュニティチェックポイントのエコシステムが群を抜いて最大です。SDXL(2023年)はより大きなベースモデルで、より鮮明なディテールとネイティブ1024×1024出力向けに作られています。SD 3.5(2024年)は新しいマルチモーダル拡散トランスフォーマーアーキテクチャを採用し、テキスト描画とプロンプト忠実度が向上していますが、1.5、2.1、SDXLで使われていた旧来のRAIL-Mライセンスではなく、Stability AI Community Licenseに切り替わっています。',
+            a: 'SD 1.5(2022年)は最小・最軽量で、コミュニティチェックポイントのエコシステムが非常に大きいです。SDXL(2023年)はより大きなベースモデルで、より鮮明なディテールとネイティブ1024×1024出力向けに作られています。SD 3.5(2024年)は新しいマルチモーダル拡散トランスフォーマーアーキテクチャを採用し、テキスト描画とプロンプト忠実度が向上していますが、1.5、2.1、SDXLで使われていた旧来のRAIL-Mライセンスではなく、Stability AI Community Licenseに切り替わっています。',
           },
           {
             q: '自分のStable Diffusionモデルを微調整できますか?',
             a: 'はい。Stable Diffusionを基にLoRA(軽量なスタイル/被写体の微調整)や完全なカスタムチェックポイントを訓練することは、オープンソース画像生成コミュニティで最もよくドキュメント化されたワークフローの一つであり、この目的専用に作られたツールによって支えられています。得られた微調整モデルは、訓練元のベースモデルのライセンス制限を引き継ぎます。',
+          },
+          {
+            q: 'Stable DiffusionはLLMですか。ローカルLLMと組み合わせられますか?',
+            a: 'いいえ。Stable Diffusionは潜在拡散の画像モデルで、大規模言語モデル(LLM)ではないため、テキストLLM専用のツールではチェックポイントを実行できません。ただし併用はできます。ローカルLLMに短いアイデアを詳しい画像プロンプトへ書き換えさせたり、[Open WebUI](https://docs.openwebui.com)でチャットモデルとAUTOMATIC1111やComfyUIを接続して画像を生成したりできます。どちらもメモリを使うため、GPU1枚では交互に動かす必要がある場合があります。',
+          },
+          {
+            q: 'Stable Diffusionをローカルで動かす必要スペックは?',
+            a: 'まずGPUです。目安はSD 1.5で約4GB VRAM、SDXLで8〜12GB、SD 3.5 Mediumで約10GB、SD 3.5 Largeで約11GB(FP8)以上です。チェックポイントの容量はおよそSD 1.5が4.3GB、SDXL baseが6.9GB、SD 3.5 Mediumが5.1GB、SD 3.5 Largeが16.5GBで、テキストエンコーダー、LoRA、生成画像の容量も必要です。AUTOMATIC1111はWindows、Linux、Apple Silicon Macの導入手順を公開しています。',
+          },
+          {
+            q: 'Stable Diffusionで生成する内容にはどんな制限がありますか?',
+            a: 'SD 1.5とSDXLのRAILライセンスは、違法または有害なコンテンツなどの禁止用途を定めています。Stability AIの技術には[Acceptable Use Policy](https://stability.ai/use-policy)が適用され、自前ホストの重みも対象です。児童性的虐待コンテンツ、同意のない性的画像、違法なポルノ、性行為や性的暴力に関するコンテンツなどが禁止されています。各国の法律も適用されます。これは法的助言ではありません。',
+          },
+          {
+            q: 'Stable Diffusionは今でも使う価値がありますか?',
+            a: 'ローカルで生成し、多くの派生モデルを使いたい場合には今も有用です。SD 1.5は控えめなGPUで動き、SDXLにはコミュニティのチェックポイントが多く、SD 3.5はStability AIがダウンロード提供する最新の画像モデルファミリーです。フォトリアルさを重視するならFLUXと比較してください。PromptQuorumはこのページのための実機比較をしていません。',
           },
         ],
       },
@@ -1539,19 +1643,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Stable Diffusionは、ローカルでオープンな画像生成の基盤としての地位を確立しています。それは、単一のバージョンが今日最高の性能を持つからではなく、2022年以降に周囲に築かれたエコシステムの深さゆえです。AUTOMATIC1111、ComfyUI、InvokeAI、Fooocusのようなuiをインストールする意志のある読者は、どのローカル画像モデルよりも大きなコミュニティチェックポイント、LoRA微調整、ControlNetツールのライブラリにアクセスでき、自分のハードウェアとデータに対する完全な制御を得られます。トレードオフは現実的です。ワンクリックアプリではなく、ハードウェア要件はバージョンによって大きく変わり、ライセンスは完全にオープンなCreativeML Open RAIL-M(SD 1.5/2.1/SDXL)から収益に応じて段階が変わるStability AI Community License(SD 3/3.5)へと移行しました——これは商用展開の前に確認する価値のある違いです。最高のフォトリアリズムを標準設定で求める読者はFLUXも評価すべきであり、まったくセットアップを望まない読者はMidjourneyやAdobe Fireflyのようなクラウドツールを検討すべきです。画像生成を自前でホストし、周辺の最大級のツールセットの恩恵を受けたいすべての人にとって、Stable Diffusionは依然として妥当な出発点です。',
+          'Stable Diffusionは、2022年以降に築かれたエコシステムを理由に、ローカルのオープンウェイト画像生成の土台として今も広く使われています。AUTOMATIC1111、ComfyUI、InvokeAI、FooocusなどのUIを導入すれば、非常に多くのチェックポイント、LoRA、ControlNetツールを使え、ハードウェアとデータも自分で管理できます。ただし、ワンクリックアプリではなく、必要なハードウェアはバージョンごとに増え、ライセンスはCreativeML Open RAIL(SD 1.5/2.1/SDXL)から収益条件付きのStability AI Community License(SD 3/3.5)に変わったため、商用利用前の確認が必要です。フォトリアルさを最優先するならFLUXも評価し、設定をしたくないならMidjourneyやAdobe Fireflyなどのクラウドツールを検討してください。豊富なツールで画像生成を自前ホストする出発点として、Stable Diffusionは妥当な選択です。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — SD 3およびSD 3.5に適用されるStability AI Community Licenseの公式発表と条件。',
-          '[Stability AI — 公式サイト](https://stability.ai) — 製品ページ、メンバーシップ階層、最新のAPI料金。',
+          '[Stability AI:ライセンス](https://stability.ai/license):現行のCommunityとEnterpriseの区分。',
           '[Stable Diffusion 3.5 Large — Hugging FaceのLICENSE.md](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — 100万ドルの収益しきい値を含むCommunity Licenseの完全な法的文書。',
-          '[CreativeML Open RAIL-Mライセンス — CompVis/stable-diffusion GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — SD 1.xおよびSD 2.xを対象とするライセンスの完全な法的文書。',
-          '[Hugging Face上のStability AIモデル](https://huggingface.co/stabilityai) — 全Stable Diffusionバージョンの公式重み。',
-          '[GitHub上のstability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) — 元の研究用コードリポジトリ。',
+          '[CreativeML Open RAIL-M License(GitHubのCompVis/stable-diffusion)](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE):SD 1.xのライセンス全文。',
+          '[Hugging FaceのStability AIモデル](https://huggingface.co/stabilityai):SDXLとSD 3.xの公式の重み。',
+          '[Stability AI:Acceptable Use Policy](https://stability.ai/use-policy):Stability AI技術の禁止用途。',
           '[GitHub上のstability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SD 3.xを含むStability AIの現行の生成モデルコードベース。',
+          '[Stability AI:Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5):パラメータ数、公開日、MediumのVRAM。',
+          '[NVIDIA:TensorRTとStable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices):SD 3.5 LargeのFP16とFP8のVRAM。',
+          '[OpenAI:Deprecations](https://developers.openai.com/api/docs/deprecations):DALL-E APIの提供終了。',
+          '[Hugging FaceのFLUX.2 [klein] 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B):Apache 2.0ライセンス。',
         ],
       },
       relatedReading: {
@@ -1561,6 +1669,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ローカルAI画像生成 vs. クラウド:FLUX、SD 3.5、Qwen-Image vs. Adobe FireflyとGetimg.ai](/ja/power-local-llm/local-ai-image-generation-vs-cloud) — ライセンス、VRAM、実際のユースケースに関するローカル画像モデルファミリーのより深い比較。',
           '[Real-ESRGANレビュー:AI画像アップスケーラー](/ja/power-local-llm/real-esrgan-ai-image-upscaler-review) — Stable Diffusionや他のモデルで生成した画像をアップスケールする補完的なローカルツール。',
           '[ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — 全プラットフォーム向けの包括的なアプリ・ツールディレクトリ。',
+          '[ComfyUIレビュー](/ja/power-local-llm/comfyui-review):Stable Diffusionなどを動かすノードベースのUI。',
+          '[ローカルAI画像・動画ツール比較](/ja/power-local-llm/local-llm-images-video-compared):ローカル生成アプリの一覧比較。',
         ],
       },
     },
@@ -1568,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1580,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable Diffusion 2026: termos de licença reais por versão (RAIL-M vs. Community License), VRAM para SD 1.5/SDXL/SD 3.5, links de download e comparação honesta com FLUX e Midjourney.',
     twitterDescription:
-      'Stable Diffusion 2026: a família de modelos abertos explicada — licença por versão, VRAM necessária, onde baixar os pesos e comparação com FLUX, Midjourney e DALL-E 3.',
+      'Análise do Stable Diffusion 2026: a família de modelos de pesos abertos explicada. Licenças por versão, VRAM, onde baixar e comparação com FLUX, Midjourney e a geração de imagens da OpenAI.',
     audience:
       'Leitores decidindo se devem hospedar o Stable Diffusion para geração local de imagens — aborda a interface necessária, licença por versão, requisitos de hardware e comparação com FLUX e ferramentas em nuvem.',
     readTime: '11 min de leitura',
@@ -1596,10 +1706,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'baixar pesos stable diffusion',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion é a família de modelos abertos por trás da geração local de imagens com IA — gratuita para hospedar você mesmo, mas você precisa de uma interface separada (AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus) para realmente executá-la.** Versões mais antigas (SD 1.5, SD 2.1, SDXL) usam a licença CreativeML Open RAIL-M sem limite de receita; versões mais novas (SD 3, SD 3.5) usam a Stability AI Community License, gratuita para organizações com menos de US$ 1 milhão em receita anual, mas exige registro e uma licença Enterprise acima desse limite. As necessidades de hardware vão de 4 GB de VRAM (SD 1.5) a 16 GB+ de VRAM (SD 3.5 Large) — verifique os termos atuais e o tamanho dos arquivos em [Stability AI](https://stability.ai) e [Hugging Face](https://huggingface.co/stabilityai) antes de investir em hardware ou comprometer um projeto comercial com uma versão específica.',
+      '**O Stable Diffusion é a família de modelos de pesos abertos por trás de boa parte da geração local de imagens com IA. Hospedar você mesmo é grátis, mas é preciso uma interface separada (AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus) para executá-lo.** O SD 1.5 e o SDXL usam licenças CreativeML Open RAIL sem teto de receita. O SD 3 e o SD 3.5 usam a Stability AI Community License: grátis abaixo de US$ 1 milhão de receita anual, com registro para uso comercial, e licença Enterprise acima disso. A VRAM necessária vai de cerca de 4 GB (SD 1.5) a cerca de 11 GB (SD 3.5 Large com otimização FP8) ou mais de 18 GB em FP16. Confira os termos na [Stability AI](https://stability.ai/license) e no [Hugging Face](https://huggingface.co/stabilityai) antes de investir em hardware ou em um projeto comercial.',
     quickAnswerTop: {
       pt: {
         question: 'O Stable Diffusion é gratuito e o que preciso para rodá-lo localmente?',
@@ -1609,10 +1719,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pesos e código são gratuitos no Hugging Face e no GitHub; rodá-los exige uma interface como AUTOMATIC1111 ou ComfyUI.',
           'SD 1.5, SD 2.1 e SDXL usam a licença CreativeML Open RAIL-M / RAIL++-M — uso comercial permitido, sem limite de receita.',
           'SD 3 e SD 3.5 usam a Stability AI Community License — gratuita com registro abaixo de US$ 1 milhão de receita anual, licença Enterprise necessária acima disso.',
-          'Hardware: SD 1.5 roda com 4 GB de VRAM; SDXL quer 8–12 GB; SD 3.5 Large quer 12–16 GB+ dependendo da precisão.',
-          'A Stability AI também vende acesso via API hospedada e uma assinatura paga para quem não quer hospedar nada por conta própria.',
+          'Hardware: o SD 1.5 roda com cerca de 4 GB de VRAM; o SDXL pede 8–12 GB; o SD 3.5 Medium cerca de 10 GB; o SD 3.5 Large de cerca de 11 GB (FP8) a mais de 18 GB (FP16).',
+          'A Stability AI também vende créditos de API para quem não quer hospedar e licenças Enterprise para empresas grandes.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1640,9 +1750,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion é uma família aberta de modelos de texto para imagem, não um aplicativo independente — você precisa de uma interface separada (AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus) para rodá-lo localmente.',
           'Foi lançado pela primeira vez em 22 de agosto de 2022, em conjunto pela [Stability AI](https://stability.ai), pelo grupo de pesquisa CompVis da LMU de Munique e pela Runway ML, treinado em parte com o conjunto de imagens LAION-5B.',
           'Os termos de licença diferem por versão: SD 1.5/2.1/SDXL usam a licença CreativeML Open RAIL-M / RAIL++-M (uso comercial permitido, sem limite de receita); SD 3/3.5 usam a Stability AI Community License (gratuita abaixo de US$ 1 milhão de receita anual com registro, licença Enterprise exigida acima disso).',
-          'As necessidades de hardware escalam conforme a versão: 4 GB de VRAM cobrem o SD 1.5, o SDXL quer 8–12 GB, e o SD 3.5 Large quer aproximadamente 12–16 GB dependendo da precisão.',
-          'Hospedar por conta própria é gratuito sob a licença aplicável; a Stability AI vende separadamente créditos de API hospedada e uma assinatura paga para leitores sem GPU própria.',
-          'O FLUX (Black Forest Labs) geralmente lidera em fotorrealismo e fidelidade ao prompt em 2026; o Stable Diffusion continua líder em profundidade de ecossistema — o maior número de checkpoints, LoRAs e ferramentas ControlNet da comunidade.',
+          'O hardware necessário cresce com a versão: cerca de 4 GB de VRAM para o SD 1.5, 8–12 GB para o SDXL, cerca de 10 GB para o SD 3.5 Medium (sem os codificadores de texto) e de cerca de 11 GB (FP8) a mais de 18 GB (FP16) para o SD 3.5 Large.',
+          'Hospedar você mesmo é grátis sob a licença aplicável; a Stability AI vende à parte créditos de API para quem não tem GPU.',
+          'O FLUX (Black Forest Labs) é a principal alternativa de pesos abertos e costuma ser preferido pelo fotorrealismo; o Stable Diffusion tem um dos maiores ecossistemas de checkpoints, LoRAs e ferramentas ControlNet. O PromptQuorum não fez benchmark entre os dois.',
         ],
       },
       whatIsStableDiffusion: {
@@ -1656,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion é um modelo de difusão latente (LDM): ele gera imagens removendo gradualmente ruído de uma representação comprimida de uma imagem, guiado por um prompt de texto, em vez de trabalhar diretamente com pixels em resolução completa. É por isso que ele consegue rodar em GPUs de consumidor em vez de exigir hardware de data center.',
           'O modelo foi desenvolvido pelo grupo de pesquisa CompVis (Computer Vision & Learning) da LMU de Munique, liderado pelo professor Björn Ommer, com Robin Rombach (depois na Stability AI) e Patrick Esser (Runway ML) como pesquisadores-chave da arquitetura de difusão latente subjacente. A Stability AI financiou o poder computacional e colançou a primeira versão pública em 22 de agosto de 2022, junto com o CompVis e a Runway ML.',
           'Os dados de treinamento das versões originais usaram subconjuntos do [LAION-5B](https://laion.ai), um grande conjunto público de imagens e textos reunido pela organização sem fins lucrativos alemã LAION — um ponto relevante para o debate jurídico e ético em curso sobre o consentimento dos dados de treinamento, que afeta a maioria dos modelos de imagem em larga escala, não apenas o Stable Diffusion.',
-          '**É fundamental entender que "Stable Diffusion" se refere aos pesos do modelo e ao código de inferência, não a um aplicativo pronto.** Para realmente digitar um prompt e ver uma imagem, você precisa de uma interface. As opções mais usadas são o [Stable Diffusion WebUI da AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui), o [ComfyUI](https://github.com/comfy-org/ComfyUI) (baseado em nós, mais controle), o [InvokeAI](https://github.com/invoke-ai/InvokeAI) (interface profissional bem-acabada) e o [Fooocus](https://github.com/lllyasviel/Fooocus) (simplificado, o menor número de cliques até a primeira imagem). O PromptQuorum vai cobrir cada uma dessas interfaces em análises dedicadas; este artigo foca no modelo em si.',
+          '**Importante: "Stable Diffusion" designa os pesos do modelo e o código de inferência, não um aplicativo pronto.** Para digitar um prompt e ver uma imagem, você precisa de uma interface. As mais comuns são o [Stable Diffusion WebUI do AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (última versão com tag 1.10.1, fevereiro de 2025), o [ComfyUI](https://github.com/comfy-org/ComfyUI) (por nós, mais controle, com versões em dezembro de 2026), o [InvokeAI](https://github.com/invoke-ai/InvokeAI) (interface de estilo profissional, com versões em dezembro de 2026) e o [Fooocus](https://github.com/lllyasviel/Fooocus) (simplificado; o mantenedor informa suporte de longo prazo limitado, só correção de bugs). Veja nossas análises do [AUTOMATIC1111](/pt/power-local-llm/automatic1111-review), [ComfyUI](/pt/power-local-llm/comfyui-review), [InvokeAI](/pt/power-local-llm/invokeai-review) e [Fooocus](/pt/power-local-llm/fooocus-review); este artigo trata do modelo.',
         ],
       },
       versionHistory: {
@@ -1666,12 +1776,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Versão', 'Lançamento', 'Família de licença', 'Mudança notável'],
         rows: [
           { 'Versão': 'SD 1.4 / SD 1.5', 'Lançamento': 'Agosto–outubro de 2022', 'Família de licença': 'CreativeML Open RAIL-M', 'Mudança notável': 'Primeira versão pública amplamente adotada; ainda é a base de milhares de checkpoints da comunidade' },
-          { 'Versão': 'SD 2.0 / SD 2.1', 'Lançamento': 'Novembro–dezembro de 2022', 'Família de licença': 'CreativeML Open RAIL++-M', 'Mudança notável': 'Novo codificador de texto (OpenCLIP); recepção mista da comunidade em comparação ao ecossistema de checkpoints do 1.5' },
+          { 'Versão': 'SD 2.0 / SD 2.1', 'Lançamento': 'Novembro–dezembro de 2022', 'Família de licença': 'CreativeML Open RAIL++-M', 'Mudança notável': 'Novo codificador de texto (OpenCLIP); recepção mista frente ao ecossistema de checkpoints do 1.5' },
           { 'Versão': 'SDXL 1.0', 'Lançamento': 'Julho de 2023', 'Família de licença': 'CreativeML Open RAIL++-M', 'Mudança notável': 'Modelo base maior (~3,5 bi de parâmetros), mais nitidez de detalhes e composição em 1024×1024' },
-          { 'Versão': 'SD 3 Medium', 'Lançamento': 'Junho de 2024 (pesos)', 'Família de licença': 'Stability AI Community License', 'Mudança notável': 'Nova arquitetura de transformador de difusão multimodal (MMDiT), melhor renderização de texto e fidelidade ao prompt' },
-          { 'Versão': 'SD 3.5 (Large, Large Turbo, Medium)', 'Lançamento': 'Outubro de 2024', 'Família de licença': 'Stability AI Community License', 'Mudança notável': 'Large (8 bi de parâmetros) melhora qualidade e diversidade; Large Turbo troca um pouco de qualidade por velocidade de geração em 4 passos; Medium (2,5 bi) foca em hardware com menos VRAM' },
+          { 'Versão': 'SD 3 Medium', 'Lançamento': 'Junho de 2024 (pesos)', 'Família de licença': 'Stability AI Community License', 'Mudança notável': 'Nova arquitetura MMDiT (transformador de difusão multimodal), melhor texto e fidelidade ao prompt' },
+          { 'Versão': 'SD 3.5 (Large, Large Turbo, Medium)', 'Lançamento': 'Outubro de 2024', 'Família de licença': 'Stability AI Community License', 'Mudança notável': 'Large (8 bi): mais qualidade e diversidade; Large Turbo: 4 passos; Medium (2,5 bi): menos VRAM' },
         ],
-        note: 'Datas de versão e contagens de parâmetros são amplamente reportadas pela Stability AI e por fontes terceiras; verifique números exatos e novos lançamentos em [Stability AI](https://stability.ai/news) antes de citá-los em uma especificação técnica. Última verificação em 2026-09-05.',
+        note: 'Datas de versão e contagens de parâmetros são amplamente reportadas pela Stability AI e por fontes terceiras; verifique números exatos e novos lançamentos em [Stability AI](https://stability.ai/news) antes de citá-los em uma especificação técnica.',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -1682,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'Verifique a VRAM da sua GPU', whyItMatters: 'Confirme se sua GPU tem VRAM suficiente para a versão desejada (veja a tabela de hardware abaixo) — isso determina qual versão e precisão do Stable Diffusion você consegue rodar de fato.' },
           { title: 'Instale uma interface', whyItMatters: 'Baixe o Stable Diffusion WebUI da AUTOMATIC1111, o ComfyUI, o InvokeAI ou o Fooocus — o Stable Diffusion não tem instalador próprio, então esta etapa é obrigatória, não opcional.' },
-          { title: 'Baixe os pesos do modelo', whyItMatters: 'Obtenha o arquivo de checkpoint (por exemplo, do [Hugging Face](https://huggingface.co/stabilityai) ou do site da Stability AI) para a versão específica desejada — SD 1.5, SDXL ou SD 3.5 — e confirme os termos de licença para o uso pretendido antes de baixar.' },
+          { title: 'Baixe os pesos do modelo', whyItMatters: 'Baixe o checkpoint da versão desejada: o SD 1.5 no [repositório stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantido pela comunidade, o SDXL e o SD 3.5 em [stabilityai no Hugging Face](https://huggingface.co/stabilityai) (o SD 3.5 exige conta e aceite da licença). Antes, confira a licença para o seu uso.' },
           { title: 'Coloque o checkpoint na pasta de modelos da sua interface', whyItMatters: 'Cada interface espera os arquivos de modelo em um diretório específico (documentado no guia de configuração dessa interface) para poder detectá-los e carregá-los na inicialização.' },
           { title: 'Escreva um prompt e gere', whyItMatters: 'Digite um prompt de texto, ajuste resolução e passos de amostragem, e gere — a primeira execução costuma ser mais lenta enquanto o modelo é carregado na VRAM.' },
           { title: 'Adicione extensões opcionais quando estiver confortável', whyItMatters: 'LoRAs (ajustes finos leves de estilo/assunto), ControlNet (orientação de pose e composição) e checkpoints personalizados são complementos da comunidade sobre o modelo base, não fazem parte do Stable Diffusion em si.' },
@@ -1699,15 +1809,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Versão', 'Licença', 'Uso comercial', 'Condição principal'],
         rows: [
-          { 'Versão': 'SD 1.5, SD 2.1, SDXL 1.0', 'Licença': 'CreativeML Open RAIL-M / RAIL++-M', 'Uso comercial': 'Permitido, sem limite de receita', 'Condição principal': 'Restrições baseadas em uso proíbem gerar conteúdo prejudicial, ilegal ou claramente enganoso; obras derivadas devem manter as mesmas restrições' },
-          { 'Versão': 'SD 3, SD 3.5 (todas as variantes)', 'Licença': 'Stability AI Community License', 'Uso comercial': 'Gratuito abaixo de US$ 1.000.000 de receita anual (agregada, você e afiliadas)', 'Condição principal': 'É preciso [se registrar na Stability AI](https://stability.ai/community-license) para uso comercial; a licença expira ao ultrapassar o limite de US$ 1 milhão, exigindo então uma [licença Enterprise](https://stability.ai/enterprise) separada' },
+          { 'Versão': 'SD 1.5, SD 2.1, SDXL 1.0', 'Licença': 'CreativeML Open RAIL-M / RAIL++-M', 'Uso comercial': 'Permitido, sem limite de receita', 'Condição principal': 'Proíbe conteúdo prejudicial, ilegal ou enganoso; obras derivadas mantêm as mesmas condições' },
+          { 'Versão': 'SD 3, SD 3.5 (todas as variantes)', 'Licença': 'Stability AI Community License', 'Uso comercial': 'Gratuito abaixo de US$ 1.000.000 de receita anual (agregada, você e afiliadas)', 'Condição principal': '[Registro](https://stability.ai/community-license) no uso comercial; acima de US$ 1 milhão, [licença Enterprise](https://stability.ai/enterprise)' },
         ],
         content: [
           'Essa distinção importa para quem planeja usar imagens geradas em um produto comercial. A licença mais antiga CreativeML Open RAIL-M / RAIL++-M, usada para SD 1.5, SD 2.1 e SDXL, permite uso comercial sem limite de receita — suas restrições são baseadas em uso (nada de gerar conteúdo prejudicial, ilegal ou desumanizante) em vez de baseadas em receita, e qualquer ajuste fino derivado deve manter as mesmas restrições.',
           'SD 3 e SD 3.5, por outro lado, operam sob a mais recente Stability AI Community License. Segundo o texto da licença publicado no Hugging Face, o uso comercial ou organizacional exige registro na Stability AI, e se você ou suas afiliadas gerarem juntas mais de US$ 1.000.000 em receita anual, a licença concedida pelo acordo é encerrada e você precisa solicitar uma licença Enterprise à Stability AI, concedida a critério da Stability AI com termos negociados separadamente.',
-          'O uso não comercial e de pesquisa do SD 3/3.5 não exige registro sob a Community License. Separadamente, a Stability AI também opera um programa de assinatura (Non-Commercial, Professional, Enterprise) para sua API hospedada e ferramentas — essa assinatura é uma oferta comercial distinta dos termos de licença de hospedagem própria acima, e ambos os termos podem mudar. Confirme a redação atual diretamente em [stability.ai](https://stability.ai) antes de basear uma decisão de negócio nela.',
+          'O uso não comercial e de pesquisa do SD 3/3.5 não exige registro na Community License. A [página de licenças](https://stability.ai/license) da Stability AI mostra dois níveis: Community (grátis) e Enterprise (preço sob consulta, para organizações com mais de US$ 1 milhão de receita anual). Os termos podem mudar; confirme o texto atual antes de decidir.',
         ],
-        note: 'Termos de licença são texto jurídico, não material de marketing — esta seção resume termos publicados publicamente com data de 2026-09-05, mas não é aconselhamento jurídico. Leia o arquivo de licença real da versão que pretende usar (por exemplo, o `LICENSE.md` na página do Hugging Face de cada modelo) antes de qualquer uso comercial.',
+        note: 'Termos de licença são texto jurídico. Esta seção resume termos publicados e não é aconselhamento jurídico. Leia o arquivo de licença da versão específica antes do uso comercial.',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -1715,10 +1825,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Versão', 'VRAM mínima', 'VRAM confortável', 'Notas'],
         rows: [
-          { 'Versão': 'SD 1.5', 'VRAM mínima': '4 GB VRAM', 'VRAM confortável': '8 GB VRAM', 'Notas': 'Roda na maioria das GPUs da última década; o maior ecossistema de checkpoints/LoRA de todas as versões' },
+          { 'Versão': 'SD 1.5', 'VRAM mínima': '4 GB VRAM', 'VRAM confortável': '8 GB VRAM', 'Notas': 'Roda em muitas GPUs (AUTOMATIC1111: 4 GB); ecossistema muito grande de checkpoints e LoRA' },
           { 'Versão': 'SDXL 1.0', 'VRAM mínima': '8 GB VRAM (com otimizações de memória)', 'VRAM confortável': '12–16 GB VRAM', 'Notas': 'Projetado para saída nativa em 1024×1024; mais lento e pesado por imagem do que o SD 1.5' },
-          { 'Versão': 'SD 3.5 Medium', 'VRAM mínima': '~6 GB VRAM (FP16)', 'VRAM confortável': '8–10 GB VRAM', 'Notas': 'Menor variante do SD 3.5 (2,5 bi de parâmetros), voltada a hardware com menos VRAM' },
-          { 'Versão': 'SD 3.5 Large / Large Turbo', 'VRAM mínima': '~11 GB VRAM (FP8)', 'VRAM confortável': '16 GB+ VRAM (FP16)', 'Notas': '8 bi de parâmetros; Large Turbo troca um pouco de qualidade por velocidade de geração em 4 passos' },
+          { 'Versão': 'SD 3.5 Medium', 'VRAM mínima': 'Cerca de 10 GB de VRAM', 'VRAM confortável': '12 GB de VRAM ou mais', 'Notas': '2,5 bilhões de parâmetros; a Stability AI informa 9.9 GB sem os codificadores de texto' },
+          { 'Versão': 'SD 3.5 Large / Large Turbo', 'VRAM mínima': 'Cerca de 11 GB de VRAM (FP8)', 'VRAM confortável': 'Mais de 18 GB de VRAM (FP16)', 'Notas': '8 bi de parâmetros; Large Turbo troca um pouco de qualidade por velocidade de geração em 4 passos' },
         ],
         note: 'O uso exato de VRAM depende da resolução, do tamanho do lote, da precisão (FP16 vs. FP8/quantizado) e das otimizações habilitadas na interface (por exemplo, attention slicing, model offloading) — trate isso como uma faixa de planejamento, não como garantia, e consulte a documentação atual da interface específica.',
       },
@@ -1727,9 +1837,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preço: hospedagem própria gratuita vs. planos da Stability AI',
         content: [
           '**Hospedar o Stable Diffusion por conta própria é gratuito — você paga apenas pelo seu hardware e pela eletricidade, sob a licença aplicável à versão escolhida (veja a seção de licença acima).** Não há nenhuma taxa rastreada pelo PromptQuorum para baixar e executar os pesos por conta própria, e nenhuma assinatura é necessária para geração local offline.',
-          'A Stability AI vende separadamente acesso hospedado para leitores que não querem usar a própria GPU: uma assinatura Non-Commercial gratuita (para uso pessoal/pesquisa), uma assinatura Professional paga mensalmente (habilita uso comercial autoalojado e acesso à API hospedada), e uma assinatura Enterprise com preço personalizado para grandes organizações acima do limite de receita da Community License. A Stability AI também oferece créditos de API pré-pagos para geração sob demanda sem assinatura.',
+          'A Stability AI vende à parte acesso hospedado: créditos de API por uso na sua [plataforma para desenvolvedores](https://platform.stability.ai) e licenças Enterprise para organizações acima do limite da Community License.',
         ],
-        note: 'Os nomes e preços exatos das assinaturas da Stability AI são preços de SaaS e mudam com o tempo — confirme os nomes de nível e preços atuais diretamente em [stability.ai](https://stability.ai) antes de orçar um plano hospedado. Este artigo não estima nem arredonda valores em dólar atuais.',
+        note: 'O preço dos créditos de API muda. Confirme os valores em [platform.stability.ai](https://platform.stability.ai) antes de orçar.',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -1739,24 +1849,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Opção': 'Stable Diffusion (via AUTOMATIC1111/ComfyUI)',
-            'Melhor para': 'Maior ecossistema de checkpoints/LoRA/ControlNet, controle local total',
+            'Melhor para': 'Ecossistema muito grande de checkpoints/LoRA/ControlNet, controle local total',
             'Pode ser autoalojado': 'Sim — gratuito, sua própria GPU',
-            'Licença / custo': 'RAIL-M (SD 1.5/2.1/SDXL, sem limite) ou Community License (SD 3/3.5, gratuito abaixo de US$ 1 milhão de receita)',
+            'Licença / custo': 'RAIL-M (SD 1.5/2.1/SDXL, sem limite) ou Community License (SD 3/3.5, grátis abaixo de US$ 1 milhão)',
             'Principal contrapartida': 'Exige uma interface separada; versões novas exigem registro de licença para uso comercial',
           },
           {
             'Opção': 'FLUX (Black Forest Labs)',
-            'Melhor para': 'Fotorrealismo e fidelidade ao prompt logo de cara',
+            'Melhor para': 'Fotorrealismo e fidelidade ao prompt; FLUX.2 [klein] 4B para GPUs menores',
             'Pode ser autoalojado': 'Sim — gratuito, sua própria GPU',
-            'Licença / custo': 'FLUX.1 schnell é Apache 2.0 (irrestrito); FLUX dev/Kontext exigem licença paga para uso comercial',
-            'Principal contrapartida': 'Ecossistema de comunidade menor que o Stable Diffusion; a licença varia bastante por variante',
+            'Licença / custo': 'FLUX.1 schnell e FLUX.2 [klein] 4B: Apache 2.0; [dev] e [klein] 9B: não comercial',
+            'Principal contrapartida': 'Ecossistema comunitário menor que o do Stable Diffusion; a licença varia muito por variante',
           },
           {
             'Opção': 'Checkpoints SDXL da comunidade (forks hospedados no Civitai como Pony Diffusion, Juggernaut XL)',
             'Melhor para': 'Resultados específicos de estilo (anime, ilustração, certos visuais fotorrealistas) sem trabalhar o prompt',
             'Pode ser autoalojado': 'Sim — as mesmas interfaces do Stable Diffusion base',
             'Licença / custo': 'Varia por checkpoint — muitos herdam os termos RAIL++-M, alguns adicionam restrições próprias',
-            'Principal contrapartida': 'Qualidade e clareza de licença variam por autor da comunidade; verifique a página de licença de cada checkpoint',
+            'Principal contrapartida': 'Qualidade e licença variam por autor; verifique a página de licença de cada checkpoint',
           },
           {
             'Opção': 'Midjourney',
@@ -1766,15 +1876,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Principal contrapartida': 'Sem privacidade local nem uso offline; não é possível autoalojar ou ajustar o modelo base',
           },
           {
-            'Opção': 'DALL-E 3 (via ChatGPT/API)',
-            'Melhor para': 'Bom seguimento de instruções para prompts diretos, integrado ao ChatGPT',
+            'Opção': 'Imagens da OpenAI (ChatGPT/API GPT Image)',
+            'Melhor para': 'Segue bem instruções simples, integrado ao ChatGPT',
             'Pode ser autoalojado': 'Não — apenas nuvem',
-            'Licença / custo': 'Incluído no ChatGPT Plus/Pro ou API pré-paga',
-            'Principal contrapartida': 'Sem uso offline, sem ajuste fino, sem ecossistema de checkpoints',
+            'Licença / custo': 'Plano do ChatGPT ou API por uso',
+            'Principal contrapartida': 'Só na nuvem, sem fine-tuning; o DALL-E 3 saiu da API em 12 de maio de 2026',
           },
           {
             'Opção': 'Adobe Firefly',
-            'Melhor para': 'Garantias de dados de treinamento comercialmente seguras para equipes empresariais/criativas',
+            'Melhor para': 'Equipes que querem dados de treino licenciados, segundo a Adobe',
             'Pode ser autoalojado': 'Não — apenas nuvem',
             'Licença / custo': 'Assinatura, empacotada com o Creative Cloud ou avulsa',
             'Principal contrapartida': 'Sem controle local nem autoalojamento; troca flexibilidade por indenização e integração com apps da Adobe',
@@ -1786,22 +1896,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Para quem o Stable Diffusion é indicado',
         items: [
-          '**Leitor que quer o maior ecossistema de modelos de imagem locais.** Nenhum outro modelo de imagem aberto tem tantos checkpoints, LoRAs e integrações ControlNet da comunidade construídos ao seu redor.',
-          '**Leitor disposto a instalar uma interface.** Se você já está disposto a configurar AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus, o Stable Diffusion oferece a maior variedade de estilos pré-treinados e ajustes finos para carregar nele.',
-          '**Leitor que quer controle local total e privacidade.** Após o download, a geração acontece inteiramente na sua própria GPU — nenhuma imagem ou prompt sai da sua máquina.',
+          '**Quem quer um ecossistema local de modelos de imagem muito grande.** O Stable Diffusion tem muitos checkpoints, LoRAs e integrações ControlNet da comunidade.',
+          '**Leitor disposto a instalar uma interface.** Se você já está disposto a configurar AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus, o Stable Diffusion oferece uma variedade muito grande de estilos pré-treinados e ajustes finos para carregar nele.',
+          '**Quem quer controle local e privacidade.** Depois do download, a geração roda na sua GPU e o modelo não envia prompts nem imagens a um provedor de nuvem. Verifique o que sua interface e extensões enviam.',
           '**Pequena empresa ou pessoa física abaixo do limite de US$ 1 milhão de receita.** Tanto as versões antigas licenciadas via RAIL-M quanto a Community License do SD 3/3.5 (com registro gratuito) permitem uso comercial sem assinatura nessa escala.',
-          '**Hobbista ou artista que quer ajustar um estilo personalizado.** O tamanho e a maturidade do ecossistema de checkpoints e treinamento de LoRA do Stable Diffusion o tornam a opção mais bem documentada para treinar um modelo de estilo pessoal.',
+          '**Hobbyista ou artista que quer treinar um estilo próprio.** O ecossistema maduro de checkpoints e LoRA o torna uma opção bem documentada.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Para quem o Stable Diffusion NÃO é indicado',
         items: [
-          '**Leitor que quer um aplicativo de um clique sem configuração.** Stable Diffusion são pesos e código, não um aplicativo — você ainda precisa instalar e configurar uma interface separada. Quem quiser zero configuração deveria considerar uma ferramenta em nuvem como Midjourney ou DALL-E 3.',
-          '**Leitor com pouca VRAM e sem paciência para otimizar.** SDXL e SD 3.5 Large querem 8 GB+ e 12–16 GB+ de VRAM respectivamente; quem tem GPUs mais antigas ou integradas pode precisar de builds quantizados/otimizados ou deveria ficar no SD 1.5, ou usar uma alternativa em nuvem.',
+          '**Quem quer um app de um clique sem configuração.** O Stable Diffusion são pesos e código, não um app: primeiro é preciso instalar e configurar uma interface. Quem não quer configurar nada pode usar ferramentas na nuvem como Midjourney ou ChatGPT.',
+          '**Quem tem pouca VRAM e não quer otimizar.** O SDXL pede 8 GB ou mais e o SD 3.5 Large cerca de 11 GB mesmo com FP8; em GPUs antigas ou integradas, use versões otimizadas, o SD 1.5 ou a nuvem.',
           '**Organização acima do limite de US$ 1 milhão de receita anual planejando usar SD 3 ou SD 3.5.** A Community License exige uma licença Enterprise da Stability AI acima dessa linha — inclua essa negociação no orçamento, ou use uma versão antiga com licença RAIL-M se ela atender ao seu caso de uso.',
-          '**Leitor que quer o melhor fotorrealismo logo de cara com o mínimo de esforço de prompt.** Relatos da comunidade e comparações em 2026 geralmente classificam o FLUX à frente do Stable Diffusion base em fotorrealismo e fidelidade ao prompt por padrão, embora checkpoints ajustados do Stable Diffusion possam reduzir bastante essa diferença para estilos específicos.',
-          '**Equipe empresarial que precisa de indenização contra reivindicações sobre dados de treinamento.** Os dados de treinamento do Stable Diffusion se baseiam, entre outras fontes, no conjunto público LAION-5B; equipes que precisam de indenização contratual para esse risco devem avaliar o Adobe Firefly.',
+          '**Quem quer fotorrealismo com o mínimo de esforço.** Muitos usuários preferem o FLUX ao Stable Diffusion base, embora checkpoints ajustados reduzam a diferença em certos estilos. O PromptQuorum não mediu isso.',
+          '**Equipe corporativa que precisa de indenização contra alegações sobre dados de treino.** As primeiras versões usaram o conjunto público LAION-5B; quem precisa de indenização contratual deve avaliar o Adobe Firefly, que a Adobe oferece com indenização em planos empresariais elegíveis.',
         ],
       },
       faq: {
@@ -1810,7 +1920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Stable Diffusion é gratuito?',
-            a: 'Sim, para hospedagem própria. Os pesos do modelo e o código são gratuitos para baixar do Hugging Face e do GitHub, e executá-los na sua própria GPU não custa nada além do seu próprio hardware e eletricidade. A Stability AI vende separadamente uma assinatura hospedada e créditos de API pré-pagos para leitores sem GPU própria — confira os nomes de nível e preços atuais em stability.ai.',
+            a: 'Sim, ao hospedar você mesmo. Os pesos são baixados de graça no Hugging Face e rodá-los na sua GPU custa apenas hardware e energia (valem as condições de licença, sobretudo no uso comercial do SD 3/3.5). A Stability AI vende à parte créditos de API para quem não tem GPU.',
           },
           {
             q: 'Preciso de um aplicativo especial para rodar o Stable Diffusion?',
@@ -1826,23 +1936,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quanta VRAM o Stable Diffusion precisa?',
-            a: 'Depende da versão: o SD 1.5 roda com apenas 4 GB de VRAM, o SDXL quer cerca de 8–12 GB para uso confortável, o SD 3.5 Medium precisa de cerca de 6–10 GB, e o SD 3.5 Large quer cerca de 11 GB (FP8) a 16 GB+ (FP16). O uso exato varia conforme a resolução, o tamanho do lote e as otimizações que sua interface escolhida habilita.',
+            a: 'Depende da versão: o SD 1.5 roda com cerca de 4 GB de VRAM, o SDXL pede cerca de 8–12 GB, o SD 3.5 Medium cerca de 10 GB (9.9 GB sem os codificadores de texto, segundo a Stability AI) e o SD 3.5 Large cerca de 11 GB com otimização FP8 ou mais de 18 GB em FP16. O uso exato varia com resolução, tamanho de lote e otimizações da interface.',
           },
           {
             q: 'Onde baixo o Stable Diffusion?',
-            a: 'Os pesos oficiais do modelo são publicados no [Hugging Face](https://huggingface.co/stabilityai) sob a organização stabilityai, e o código de pesquisa original está no GitHub em [stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) e [stability-ai/generative-models](https://github.com/Stability-AI/generative-models). Você vai precisar separadamente de uma interface como AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus para carregar e executar os pesos baixados.',
+            a: 'Os pesos do SD 3.5 e do SDXL estão no [Hugging Face](https://huggingface.co/stabilityai) em stabilityai. O SD 1.5 está no [repositório stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantido pela comunidade. A Stability AI não lista mais repositórios públicos do SD 2.x no Hugging Face. O código de inferência está no GitHub em [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Você também precisa de uma interface como AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus.',
           },
           {
             q: 'O Stable Diffusion é melhor que o FLUX ou o Midjourney?',
-            a: 'Depende do que você valoriza. O FLUX geralmente lidera em fotorrealismo e fidelidade ao prompt logo de cara a partir de 2026, e o Midjourney é conhecido por uma estética padrão marcante com o mínimo de esforço de prompt, mas nenhum dos dois pode ser autoalojado no seu próprio hardware. A vantagem do Stable Diffusion é o tamanho do seu ecossistema aberto — o maior número de checkpoints da comunidade, ajustes finos LoRA e ferramentas ControlNet de qualquer família de modelos de imagem locais — além de controle local total e, nas versões antigas, sem limite de receita comercial.',
+            a: 'Depende do que você valoriza. O FLUX costuma ser preferido em fotorrealismo e fidelidade ao prompt, e o Midjourney é conhecido por uma estética própria, mas não pode ser hospedado por você. O FLUX também roda localmente. A vantagem do Stable Diffusion é um ecossistema aberto muito grande de checkpoints, LoRAs e ControlNet e, nas versões antigas, nenhum teto de receita. O PromptQuorum não fez benchmark entre eles.',
           },
           {
             q: 'Qual é a diferença entre SD 1.5, SDXL e SD 3.5?',
-            a: 'O SD 1.5 (2022) é o menor e mais leve, com de longe o maior ecossistema de checkpoints da comunidade. O SDXL (2023) é um modelo base maior, construído para mais detalhes e saída nativa em 1024×1024. O SD 3.5 (2024) usa uma arquitetura de transformador de difusão multimodal mais nova, com melhor renderização de texto e fidelidade ao prompt, mas passa a usar a Stability AI Community License em vez da licença RAIL-M mais antiga usada por 1.5, 2.1 e SDXL.',
+            a: 'O SD 1.5 (2022) é o menor e mais leve, com um ecossistema muito grande de checkpoints da comunidade. O SDXL (2023) é um modelo base maior, construído para mais detalhes e saída nativa em 1024×1024. O SD 3.5 (2024) usa uma arquitetura de transformador de difusão multimodal mais nova, com melhor renderização de texto e fidelidade ao prompt, mas passa a usar a Stability AI Community License em vez da licença RAIL-M mais antiga usada por 1.5, 2.1 e SDXL.',
           },
           {
             q: 'Posso ajustar meu próprio modelo de Stable Diffusion?',
             a: 'Sim. Treinar LoRAs (ajustes finos leves de estilo/assunto) e checkpoints personalizados completos sobre o Stable Diffusion é um dos fluxos de trabalho mais bem documentados na comunidade de geração de imagens de código aberto, apoiado por ferramentas criadas especificamente para esse propósito. O ajuste fino resultante herda as restrições de licença do modelo base a partir do qual foi treinado.',
+          },
+          {
+            q: 'O Stable Diffusion é um LLM e pode trabalhar com um LLM local?',
+            a: 'Não. O Stable Diffusion é um modelo de imagem de difusão latente, não um modelo de linguagem, então ferramentas só para LLMs de texto não executam seus checkpoints. Os dois podem trabalhar juntos: um LLM local pode transformar uma ideia curta em um prompt detalhado, e o [Open WebUI](https://docs.openwebui.com) pode conectar um modelo de chat ao AUTOMATIC1111 ou ao ComfyUI para gerar imagens. Ambos usam memória; em uma única GPU, talvez precisem rodar um de cada vez.',
+          },
+          {
+            q: 'Quais são os requisitos para rodar o Stable Diffusion localmente?',
+            a: 'Comece pela GPU: cerca de 4 GB de VRAM para o SD 1.5, 8–12 GB para o SDXL, cerca de 10 GB para o SD 3.5 Medium e cerca de 11 GB (FP8) ou mais para o SD 3.5 Large. Os arquivos ocupam cerca de 4.3 GB (SD 1.5), 6.9 GB (SDXL base), 5.1 GB (SD 3.5 Medium) e 16.5 GB (SD 3.5 Large), além de codificadores de texto, LoRAs e resultados. O AUTOMATIC1111 documenta a instalação no Windows, Linux e em Macs com Apple Silicon.',
+          },
+          {
+            q: 'Quais restrições valem para o conteúdo gerado com o Stable Diffusion?',
+            a: 'As licenças RAIL do SD 1.5 e do SDXL listam usos proibidos, como conteúdo ilegal ou nocivo. Para a tecnologia da Stability AI, a [Acceptable Use Policy](https://stability.ai/use-policy), que também cobre pesos hospedados por você, proíbe entre outras coisas material de abuso sexual infantil, imagens íntimas não consensuais, pornografia ilegal e conteúdo sobre atos ou violência sexual. A lei local também se aplica. Isto não é aconselhamento jurídico.',
+          },
+          {
+            q: 'Ainda vale a pena usar o Stable Diffusion?',
+            a: 'Sim, se você quer gerar localmente e usar muitos ajustes finos: o SD 1.5 roda em GPUs modestas, o SDXL tem muitos checkpoints da comunidade e o SD 3.5 é a família de imagem mais nova que a Stability AI oferece para download. Para fotorrealismo, compare com o FLUX. O PromptQuorum não fez uma comparação prática para esta página.',
           },
         ],
       },
@@ -1850,19 +1976,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Stable Diffusion conquista seu lugar como a base da geração de imagens local e aberta — não porque uma única versão seja hoje a de melhor desempenho, mas pela profundidade do ecossistema construído ao seu redor desde 2022. Leitores dispostos a instalar uma interface como AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus têm acesso à maior biblioteca de checkpoints da comunidade, ajustes finos LoRA e ferramentas ControlNet de qualquer modelo de imagem local, além de controle total sobre seu próprio hardware e dados. A contrapartida é real: não é um aplicativo de um clique, as necessidades de hardware escalam de forma significativa por versão, e a licença mudou da totalmente aberta CreativeML Open RAIL-M (SD 1.5/2.1/SDXL) para a Stability AI Community License limitada por receita (SD 3/3.5) — uma distinção que vale a pena verificar antes de qualquer uso comercial. Leitores que querem o melhor fotorrealismo logo de cara também deveriam avaliar o FLUX; quem quiser zero configuração deveria considerar uma ferramenta em nuvem como Midjourney ou Adobe Firefly. Para quem quer hospedar a geração de imagens por conta própria e se beneficiar do maior conjunto de ferramentas ao redor, o Stable Diffusion continua sendo o ponto de partida razoável.',
+          'O Stable Diffusion continua sendo uma base comum da geração local de imagens com pesos abertos, principalmente pelo ecossistema construído desde 2022. Quem instala uma interface como AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus acessa uma biblioteca muito grande de checkpoints, LoRAs e ferramentas ControlNet e mantém o controle do hardware e dos dados. A contrapartida é real: não é um app de um clique, o hardware necessário cresce a cada versão e a licença passou de CreativeML Open RAIL (SD 1.5/2.1/SDXL) para a Stability AI Community License condicionada à receita (SD 3/3.5), o que vale conferir antes do uso comercial. Quem prioriza fotorrealismo deve avaliar também o FLUX; quem não quer configurar nada, ferramentas na nuvem como Midjourney ou Adobe Firefly. Para hospedar a geração de imagens com um grande conjunto de ferramentas, o Stable Diffusion é um ponto de partida razoável.',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — anúncio oficial e termos da Stability AI Community License para SD 3 e SD 3.5.',
-          '[Stability AI — site oficial](https://stability.ai) — páginas de produto, níveis de assinatura e preços atuais da API.',
+          '[Stability AI: licença](https://stability.ai/license): níveis atuais Community e Enterprise.',
           '[Stable Diffusion 3.5 Large — LICENSE.md no Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — texto legal completo da Community License, incluindo o limite de US$ 1 milhão de receita.',
-          '[Licença CreativeML Open RAIL-M — GitHub do CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — texto legal completo da licença que cobre SD 1.x e SD 2.x.',
-          '[Modelos da Stability AI no Hugging Face](https://huggingface.co/stabilityai) — pesos oficiais de todas as versões do Stable Diffusion.',
-          '[stability-ai/stablediffusion no GitHub](https://github.com/Stability-AI/stablediffusion) — repositório de código de pesquisa original.',
+          '[CreativeML Open RAIL-M License, CompVis/stable-diffusion no GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): texto completo da licença do SD 1.x.',
+          '[Modelos da Stability AI no Hugging Face](https://huggingface.co/stabilityai): pesos oficiais de SDXL e SD 3.x.',
+          '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): usos proibidos da tecnologia da Stability AI.',
           '[stability-ai/generative-models no GitHub](https://github.com/Stability-AI/generative-models) — base de código atual de modelos generativos da Stability AI, incluindo SD 3.x.',
+          '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): parâmetros, datas e VRAM do Medium.',
+          '[NVIDIA: TensorRT e Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM do SD 3.5 Large em FP16 e FP8.',
+          '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): desativação da API do DALL-E.',
+          '[FLUX.2 [klein] 4B no Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B): licença Apache 2.0.',
         ],
       },
       relatedReading: {
@@ -1872,6 +2002,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Geração local de imagens com IA vs. nuvem: FLUX, SD 3.5, Qwen-Image vs. Adobe Firefly e getimg.ai](/pt/power-local-llm/local-ai-image-generation-vs-cloud) — comparação mais profunda de famílias de modelos de imagem locais em licença, VRAM e casos de uso reais.',
           '[Análise do Real-ESRGAN: upscaler de imagens com IA](/pt/power-local-llm/real-esrgan-ai-image-upscaler-review) — uma ferramenta local complementar para ampliar imagens geradas pelo Stable Diffusion ou por qualquer outro modelo.',
           '[Diretório de software de LLM local 2026](/pt/directory) — diretório abrangente de aplicativos e ferramentas para todas as plataformas.',
+          '[Análise do ComfyUI](/pt/power-local-llm/comfyui-review): interface por nós para Stable Diffusion e outros modelos de imagem.',
+          '[Ferramentas de IA local para imagem e vídeo comparadas](/pt/power-local-llm/local-llm-images-video-compared): visão geral dos apps de geração local.',
         ],
       },
     },
@@ -1879,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1891,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'مراجعة Stable Diffusion 2026: شروط الترخيص الفعلية لكل إصدار (RAIL-M مقابل Community License)، متطلبات VRAM لـ SD 1.5/SDXL/SD 3.5، روابط التحميل، ومقارنة صادقة مع FLUX وMidjourney.',
     twitterDescription:
-      'مراجعة Stable Diffusion 2026: عائلة النماذج مفتوحة الأوزان مشروحة — الترخيص لكل إصدار، VRAM المطلوبة، أين تُحمَّل الأوزان، ومقارنة مع FLUX وMidjourney وDALL-E 3.',
+      'مراجعة Stable Diffusion 2026: شرح عائلة النماذج ذات الأوزان المفتوحة، والتراخيص حسب الإصدار، ومتطلبات VRAM، ومصادر التنزيل، والمقارنة مع FLUX وMidjourney وتوليد الصور من OpenAI.',
     audience:
       'قراء يقررون ما إذا كانوا سيستضيفون Stable Diffusion بأنفسهم لتوليد الصور محليًا — يغطي الواجهة المطلوبة، والترخيص لكل إصدار، ومتطلبات العتاد، والمقارنة مع FLUX وأدوات السحابة.',
     readTime: '11 دقائق للقراءة',
@@ -1907,10 +2039,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تحميل أوزان stable diffusion',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion هو عائلة النماذج مفتوحة الأوزان وراء توليد الصور المحلي بالذكاء الاصطناعي — استضافته الذاتية مجانية، لكنك تحتاج إلى واجهة منفصلة (AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus) لتشغيله فعليًا.** الإصدارات الأقدم (SD 1.5، SD 2.1، SDXL) مرخّصة بموجب CreativeML Open RAIL-M بلا سقف إيرادات؛ أما الإصدارات الأحدث (SD 3، SD 3.5) فتستخدم Stability AI Community License، وهي مجانية للمؤسسات التي تقل إيراداتها السنوية عن مليون دولار أمريكي، لكنها تتطلب التسجيل وترخيص Enterprise فوق هذا الحد. تتراوح متطلبات العتاد من 4 GB من VRAM (SD 1.5) إلى أكثر من 16 GB (SD 3.5 Large) — تحقق من الشروط الحالية وأحجام الملفات على [Stability AI](https://stability.ai) و[Hugging Face](https://huggingface.co/stabilityai) قبل شراء عتاد أو الالتزام بمشروع تجاري لإصدار معيّن.',
+      '**Stable Diffusion هي عائلة النماذج ذات الأوزان المفتوحة التي يقوم عليها جزء كبير من توليد الصور بالذكاء الاصطناعي المحلي. استضافتها ذاتياً مجانية، لكنك تحتاج إلى واجهة منفصلة (AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus) لتشغيلها.** يستخدم SD 1.5 وSDXL تراخيص CreativeML Open RAIL بلا حد للإيرادات. أما SD 3 وSD 3.5 فيخضعان لترخيص Stability AI Community License: مجاني تحت مليون دولار من الإيرادات السنوية مع التسجيل للاستخدام التجاري، ويلزم ترخيص Enterprise فوق ذلك. تتراوح ذاكرة VRAM المطلوبة من نحو 4 GB (SD 1.5) إلى نحو 11 GB (SD 3.5 Large مع تحسين FP8) أو أكثر من 18 GB بدقة FP16. راجع الشروط لدى [Stability AI](https://stability.ai/license) و[Hugging Face](https://huggingface.co/stabilityai) قبل شراء العتاد أو بدء مشروع تجاري.',
     quickAnswerTop: {
       ar: {
         question: 'هل Stable Diffusion مجاني، وماذا أحتاج لتشغيله محليًا؟',
@@ -1920,10 +2052,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الأوزان والكود مجانيان على Hugging Face وGitHub؛ تشغيلهما يتطلب واجهة مثل AUTOMATIC1111 أو ComfyUI.',
           'SD 1.5 وSD 2.1 وSDXL تستخدم ترخيص CreativeML Open RAIL-M / RAIL++-M — الاستخدام التجاري مسموح، بلا حد للإيرادات.',
           'SD 3 وSD 3.5 تستخدم Stability AI Community License — مجاني مع التسجيل تحت مليون دولار من الإيرادات السنوية، وتلزم رخصة Enterprise فوق ذلك.',
-          'العتاد: SD 1.5 يعمل بـ 4 GB من VRAM؛ SDXL يحتاج 8–12 GB؛ SD 3.5 Large يحتاج 12–16 GB أو أكثر حسب الدقة.',
-          'تبيع Stability AI أيضًا وصولًا عبر API مستضاف واشتراكًا مدفوعًا للقراء الذين لا يريدون الاستضافة الذاتية.',
+          'العتاد: يعمل SD 1.5 بنحو 4 GB من VRAM؛ ويحتاج SDXL إلى 8–12 GB؛ وSD 3.5 Medium إلى نحو 10 GB؛ وSD 3.5 Large من نحو 11 GB (FP8) إلى أكثر من 18 GB (FP16).',
+          'تبيع Stability AI أيضاً أرصدة API لمن لا يريد الاستضافة الذاتية، وتراخيص Enterprise للشركات الكبيرة.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -1951,9 +2083,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion هو عائلة نماذج مفتوحة الأوزان لتحويل النص إلى صورة، وليس تطبيقًا مستقلًا — تحتاج إلى واجهة منفصلة (AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus) لتشغيله محليًا.',
           'صدر لأول مرة في 22 أغسطس 2022، بشكل مشترك بين [Stability AI](https://stability.ai) ومجموعة أبحاث CompVis في جامعة ميونخ وRunway ML، ودُرِّب جزئيًا على مجموعة بيانات الصور LAION-5B.',
           'تختلف شروط الترخيص حسب الإصدار: SD 1.5/2.1/SDXL تستخدم ترخيص CreativeML Open RAIL-M / RAIL++-M (الاستخدام التجاري مسموح، بلا سقف إيرادات)؛ SD 3/3.5 تستخدم Stability AI Community License (مجاني تحت مليون دولار من الإيرادات السنوية مع التسجيل، وترخيص Enterprise مطلوب فوق ذلك).',
-          'تتصاعد متطلبات العتاد مع الإصدار: 4 GB من VRAM تكفي لـ SD 1.5، وSDXL يحتاج 8–12 GB، وSD 3.5 Large يحتاج تقريبًا 12–16 GB حسب الدقة.',
-          'الاستضافة الذاتية مجانية بموجب الترخيص المعمول به؛ وتبيع Stability AI بشكل منفصل رصيد API مستضاف واشتراكًا مدفوعًا للقراء الذين لا يمتلكون وحدة معالجة رسومات (GPU) خاصة.',
-          'يتصدّر FLUX (من Black Forest Labs) عمومًا في الواقعية الفوتوغرافية والالتزام بالتوجيه (prompt) في 2026؛ ويظل Stable Diffusion متصدرًا من حيث عمق النظام البيئي — أكبر عدد من نقاط التفتيش (checkpoints) وLoRA وأدوات ControlNet المجتمعية.',
+          'تزداد متطلبات العتاد مع الإصدار: نحو 4 GB من VRAM لـ SD 1.5، و8–12 GB لـ SDXL، ونحو 10 GB لـ SD 3.5 Medium (دون مشفرات النص)، ومن نحو 11 GB (FP8) إلى أكثر من 18 GB (FP16) لـ SD 3.5 Large.',
+          'الاستضافة الذاتية مجانية وفق الترخيص المطبق؛ وتبيع Stability AI أرصدة API بشكل منفصل لمن لا يملك GPU.',
+          'يعد FLUX (من Black Forest Labs) البديل الرئيسي ذا الأوزان المفتوحة، وكثيراً ما يُفضَّل للواقعية الفوتوغرافية؛ ولدى Stable Diffusion واحد من أكبر أنظمة checkpoints وLoRA وأدوات ControlNet. لم تُجرِ PromptQuorum مقارنة معيارية بينهما.',
         ],
       },
       whatIsStableDiffusion: {
@@ -1967,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion هو نموذج انتشار كامن (LDM): يولّد الصور بإزالة الضوضاء تدريجيًا من تمثيل مضغوط لصورة، موجَّهًا بتوجيه نصي، بدلًا من العمل مباشرة على البكسلات بدقة كاملة. لهذا يمكنه العمل على وحدات معالجة رسومات (GPU) استهلاكية بدلًا من الحاجة إلى عتاد مراكز بيانات.',
           'طوّرت النموذجَ مجموعةُ أبحاث CompVis (Computer Vision & Learning) في جامعة ميونخ (LMU)، بقيادة البروفيسور Björn Ommer، مع Robin Rombach (التحق لاحقًا بـ Stability AI) وPatrick Esser (Runway ML) كباحثين رئيسيين في بنية الانتشار الكامن الأساسية. مولت Stability AI الحوسبة، وأصدرت النسخة العامة الأولى في 22 أغسطس 2022 بالاشتراك مع CompVis وRunway ML.',
           'استخدمت بيانات تدريب الإصدارات الأصلية مجموعات فرعية من [LAION-5B](https://laion.ai)، وهي مجموعة بيانات نصوص وصور عامة كبيرة جمّعتها منظمة LAION الألمانية غير الربحية — وهذه نقطة ذات صلة بالنقاش القانوني والأخلاقي المستمر حول موافقة أصحاب بيانات التدريب، الذي يؤثر على معظم نماذج الصور واسعة النطاق، وليس Stable Diffusion وحده.',
-          '**من المهم فهم أن "Stable Diffusion" يشير إلى أوزان النموذج وكود الاستدلال، لا إلى تطبيق جاهز.** لكتابة توجيه فعليًا ورؤية صورة، تحتاج إلى واجهة. أكثر الخيارات استخدامًا هي [Stable Diffusion WebUI من AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)، و[ComfyUI](https://github.com/comfy-org/ComfyUI) (قائم على العقد، تحكم أكبر)، و[InvokeAI](https://github.com/invoke-ai/InvokeAI) (واجهة احترافية متقنة)، وFooocus (مبسّط، أقل عدد من النقرات للوصول إلى أول صورة). ستغطي PromptQuorum كل واجهة من هذه الواجهات في مراجعات مخصصة؛ يركّز هذا المقال على النموذج الأساسي نفسه.',
+          '**من المهم أن "Stable Diffusion" تعني أوزان النموذج وشيفرة الاستدلال، لا تطبيقاً جاهزاً.** لكتابة prompt ورؤية صورة تحتاج إلى واجهة. الخيارات الشائعة هي [Stable Diffusion WebUI من AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (آخر إصدار موسوم 1.10.1 في فبراير 2025)، و[ComfyUI](https://github.com/comfy-org/ComfyUI) (قائمة على العقد، تحكم أكبر، مع إصدارات في ديسمبر 2026)، و[InvokeAI](https://github.com/invoke-ai/InvokeAI) (واجهة بطابع احترافي، مع إصدارات في ديسمبر 2026)، و[Fooocus](https://github.com/lllyasviel/Fooocus) (مبسطة؛ ويذكر مطورها أنها في دعم طويل الأمد محدود لإصلاح الأخطاء فقط). راجع مراجعاتنا لكل من [AUTOMATIC1111](/ar/power-local-llm/automatic1111-review) و[ComfyUI](/ar/power-local-llm/comfyui-review) و[InvokeAI](/ar/power-local-llm/invokeai-review) و[Fooocus](/ar/power-local-llm/fooocus-review)؛ ويركز هذا المقال على النموذج نفسه.',
         ],
       },
       versionHistory: {
@@ -1980,9 +2112,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الإصدار': 'SD 2.0 / SD 2.1', 'تاريخ الإصدار': 'نوفمبر–ديسمبر 2022', 'عائلة الترخيص': 'CreativeML Open RAIL++-M', 'التغيير البارز': 'مُرمِّز نص جديد (OpenCLIP)؛ استقبال مجتمعي متباين مقارنة بنظام نقاط تفتيش 1.5' },
           { 'الإصدار': 'SDXL 1.0', 'تاريخ الإصدار': 'يوليو 2023', 'عائلة الترخيص': 'CreativeML Open RAIL++-M', 'التغيير البارز': 'نموذج أساسي أكبر (~3.5 مليار معلمة)، تفاصيل وتكوين أوضح بدقة 1024×1024' },
           { 'الإصدار': 'SD 3 Medium', 'تاريخ الإصدار': 'يونيو 2024 (الأوزان)', 'عائلة الترخيص': 'Stability AI Community License', 'التغيير البارز': 'بنية جديدة من محوّلات الانتشار متعددة الوسائط (MMDiT)، تحسين عرض النصوص والالتزام بالتوجيه' },
-          { 'الإصدار': 'SD 3.5 (Large وLarge Turbo وMedium)', 'تاريخ الإصدار': 'أكتوبر 2024', 'عائلة الترخيص': 'Stability AI Community License', 'التغيير البارز': 'Large (8 مليارات معلمة) يحسّن الجودة والتنوع؛ Large Turbo يضحّي ببعض الجودة مقابل سرعة توليد بـ 4 خطوات؛ Medium (2.5 مليار) يستهدف عتادًا بذاكرة VRAM أقل' },
+          { 'الإصدار': 'SD 3.5 (Large وLarge Turbo وMedium)', 'تاريخ الإصدار': 'أكتوبر 2024', 'عائلة الترخيص': 'Stability AI Community License', 'التغيير البارز': 'Large (8 مليارات): جودة وتنوع أعلى؛ Large Turbo: 4 خطوات؛ Medium (2.5 مليار): VRAM أقل' },
         ],
-        note: 'تواريخ الإصدارات وأعداد المعلمات مُبلَّغ عنها على نطاق واسع من Stability AI ومصادر أخرى؛ تحقق من الأرقام الدقيقة والإصدارات الأحدث على [Stability AI](https://stability.ai/news) قبل الاستشهاد بها في مواصفات تقنية. آخر تحقّق: 2026-09-05.',
+        note: 'تواريخ الإصدارات وأعداد المعلمات مُبلَّغ عنها على نطاق واسع من Stability AI ومصادر أخرى؛ تحقق من الأرقام الدقيقة والإصدارات الأحدث على [Stability AI](https://stability.ai/news) قبل الاستشهاد بها في مواصفات تقنية.',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -1993,7 +2125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'تحقّق من VRAM في وحدة معالجة الرسومات الخاصة بك', whyItMatters: 'تأكّد من أن وحدة معالجة الرسومات لديك تحتوي على VRAM كافية للإصدار الذي تريده (انظر جدول العتاد أدناه) — هذا يحدد أي إصدار ودقّة من Stable Diffusion يمكنك تشغيلها فعليًا.' },
           { title: 'ثبِّت واجهة أمامية', whyItMatters: 'حمِّل Stable Diffusion WebUI من AUTOMATIC1111، أو ComfyUI، أو InvokeAI، أو Fooocus — Stable Diffusion لا يملك مثبِّتًا خاصًا به، لذا هذه الخطوة إلزامية وليست اختيارية.' },
-          { title: 'حمِّل أوزان النموذج', whyItMatters: 'احصل على ملف نقطة التفتيش (checkpoint) (مثلًا من [Hugging Face](https://huggingface.co/stabilityai) أو موقع Stability AI) للإصدار المحدد الذي تريده — SD 1.5 أو SDXL أو SD 3.5 — وتأكد من شروط الترخيص لاستخدامك المقصود قبل التحميل.' },
+          { title: 'حمِّل أوزان النموذج', whyItMatters: 'نزّل checkpoint الإصدار الذي تريده: SD 1.5 من [مستودع stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) الذي يديره المجتمع، وSDXL وSD 3.5 من [stabilityai على Hugging Face](https://huggingface.co/stabilityai) (يتطلب SD 3.5 حساباً وقبول الترخيص). تحقق أولاً من شروط الترخيص لاستخدامك.' },
           { title: 'ضع نقطة التفتيش في مجلد النماذج الخاص بواجهتك', whyItMatters: 'تتوقّع كل واجهة وجود ملفات النموذج في دليل محدد (موثّق في دليل إعداد تلك الواجهة) حتى تتمكن من اكتشاف نقطة التفتيش وتحميلها عند بدء التشغيل.' },
           { title: 'اكتب توجيهًا وولّد الصورة', whyItMatters: 'أدخل توجيهًا نصيًا، واضبط الدقة وخطوات أخذ العينات، ثم ولّد — عادة ما يكون التشغيل الأول أبطأ أثناء تحميل النموذج في VRAM.' },
           { title: 'أضف إضافات اختيارية عندما تشعر بالراحة', whyItMatters: 'LoRA (تعديلات دقيقة خفيفة للأسلوب/الموضوع)، وControlNet (توجيه الوضعية والتكوين)، ونقاط التفتيش المخصصة كلها إضافات مجتمعية تُبنى فوق النموذج الأساسي، وليست جزءًا من Stable Diffusion نفسه.' },
@@ -2010,15 +2142,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['الإصدار', 'الترخيص', 'الاستخدام التجاري', 'الشرط الرئيسي'],
         rows: [
-          { 'الإصدار': 'SD 1.5، SD 2.1، SDXL 1.0', 'الترخيص': 'CreativeML Open RAIL-M / RAIL++-M', 'الاستخدام التجاري': 'مسموح، بلا حد أدنى للإيرادات', 'الشرط الرئيسي': 'قيود قائمة على الاستخدام تمنع توليد محتوى ضار أو غير قانوني أو مضلل بوضوح؛ يجب أن تحمل الأعمال المشتقة القيود نفسها' },
-          { 'الإصدار': 'SD 3، SD 3.5 (كل الإصدارات الفرعية)', 'الترخيص': 'Stability AI Community License', 'الاستخدام التجاري': 'مجاني تحت 1,000,000 دولار أمريكي من الإيرادات السنوية (إجمالًا، أنت والشركات التابعة)', 'الشرط الرئيسي': 'يجب [التسجيل لدى Stability AI](https://stability.ai/community-license) للاستخدام التجاري؛ ينتهي الترخيص عند تجاوز حد المليون دولار، مما يتطلب [ترخيص Enterprise](https://stability.ai/enterprise) منفصلًا' },
+          { 'الإصدار': 'SD 1.5، SD 2.1، SDXL 1.0', 'الترخيص': 'CreativeML Open RAIL-M / RAIL++-M', 'الاستخدام التجاري': 'مسموح، بلا حد أدنى للإيرادات', 'الشرط الرئيسي': 'تمنع المحتوى الضار أو غير القانوني أو المضلل؛ وتحمل الأعمال المشتقة القيود نفسها' },
+          { 'الإصدار': 'SD 3، SD 3.5 (كل الإصدارات الفرعية)', 'الترخيص': 'Stability AI Community License', 'الاستخدام التجاري': 'مجاني تحت 1,000,000 دولار أمريكي من الإيرادات السنوية (إجمالًا، أنت والشركات التابعة)', 'الشرط الرئيسي': '[التسجيل](https://stability.ai/community-license) للاستخدام التجاري؛ فوق مليون دولار يلزم [ترخيص Enterprise](https://stability.ai/enterprise)' },
         ],
         content: [
           'يهم هذا التمييز أي شخص يخطط لاستخدام الصور المولَّدة في منتج تجاري. ترخيص CreativeML Open RAIL-M / RAIL++-M الأقدم، المستخدَم لـ SD 1.5 وSD 2.1 وSDXL، يسمح بالاستخدام التجاري بلا سقف إيرادات — قيوده قائمة على الاستخدام (عدم توليد محتوى ضار أو غير قانوني أو مُجرِّد من الإنسانية) وليست قائمة على الإيرادات، ويجب أن يحمل أي تعديل دقيق مشتق القيود نفسها.',
           'أما SD 3 وSD 3.5 فتعملان بموجب Stability AI Community License الأحدث. وفقًا لنص الترخيص المنشور على Hugging Face، يتطلب الاستخدام التجاري أو المؤسسي التسجيل لدى Stability AI، وإذا حقّقتَ أنت أو الشركات التابعة لك أكثر من 1,000,000 دولار من الإيرادات السنوية الإجمالية، ينتهي الترخيص الممنوح بموجب الاتفاقية ويجب عليك طلب ترخيص Enterprise من Stability AI، الذي يُمنح وفق تقدير Stability AI بشروط تُتفاوَض بشكل منفصل.',
-          'لا يتطلب الاستخدام غير التجاري والبحثي لـ SD 3/3.5 تسجيلًا بموجب Community License. بشكل منفصل، تدير Stability AI أيضًا برنامج عضوية (Non-Commercial وProfessional وEnterprise) لواجهة API المستضافة وأدواتها — وهذه العضوية عرض تجاري مستقل عن شروط الاستضافة الذاتية المذكورة أعلاه، وقد يتغير كلا الشرطين، لذا تحقق من الصياغة الحالية مباشرة على [stability.ai](https://stability.ai) قبل بناء قرار عمل عليها.',
+          'لا يتطلب الاستخدام غير التجاري والبحثي لـ SD 3/3.5 تسجيلاً بموجب Community License. تعرض [صفحة التراخيص](https://stability.ai/license) لدى Stability AI مستويين: Community (مجاني) وEnterprise (سعر مخصص، للمؤسسات التي تتجاوز إيراداتها السنوية مليون دولار). قد تتغير الشروط، فتأكد من النص الحالي قبل اتخاذ قرار تجاري.',
         ],
-        note: 'شروط الترخيص نص قانوني، وليست مادة تسويقية — يلخّص هذا القسم الشروط المنشورة علنًا حتى تاريخ 2026-09-05، لكنه ليس استشارة قانونية. اقرأ ملف الترخيص الفعلي للإصدار الذي تخطط لاستخدامه (مثل ملف `LICENSE.md` على صفحة Hugging Face لكل نموذج) قبل أي استخدام تجاري.',
+        note: 'شروط الترخيص نص قانوني. يلخص هذا القسم شروطاً منشورة وليس استشارة قانونية. اقرأ ملف الترخيص للإصدار المحدد قبل أي استخدام تجاري.',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -2026,10 +2158,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['الإصدار', 'الحد الأدنى من VRAM', 'VRAM مريحة', 'ملاحظات'],
         rows: [
-          { 'الإصدار': 'SD 1.5', 'الحد الأدنى من VRAM': '4 GB VRAM', 'VRAM مريحة': '8 GB VRAM', 'ملاحظات': 'يعمل على معظم وحدات معالجة الرسومات من العقد الماضي؛ أكبر نظام بيئي لنقاط التفتيش/LoRA بين كل الإصدارات' },
+          { 'الإصدار': 'SD 1.5', 'الحد الأدنى من VRAM': '4 GB VRAM', 'VRAM مريحة': '8 GB VRAM', 'ملاحظات': 'يعمل على كثير من بطاقات GPU الاستهلاكية (يذكر AUTOMATIC1111 دعم 4 GB)؛ منظومة كبيرة جداً من checkpoints وLoRA' },
           { 'الإصدار': 'SDXL 1.0', 'الحد الأدنى من VRAM': '8 GB VRAM (مع تحسينات ذاكرة)', 'VRAM مريحة': '12–16 GB VRAM', 'ملاحظات': 'مصمم لإخراج أصلي بدقة 1024×1024؛ أبطأ وأثقل لكل صورة من SD 1.5' },
-          { 'الإصدار': 'SD 3.5 Medium', 'الحد الأدنى من VRAM': '~6 GB VRAM (FP16)', 'VRAM مريحة': '8–10 GB VRAM', 'ملاحظات': 'أصغر إصدار فرعي من SD 3.5 (2.5 مليار معلمة)، موجَّه لعتاد بذاكرة VRAM أقل' },
-          { 'الإصدار': 'SD 3.5 Large / Large Turbo', 'الحد الأدنى من VRAM': '~11 GB VRAM (FP8)', 'VRAM مريحة': '16 GB أو أكثر VRAM (FP16)', 'ملاحظات': '8 مليارات معلمة؛ Large Turbo يضحّي ببعض الجودة مقابل سرعة توليد بـ 4 خطوات' },
+          { 'الإصدار': 'SD 3.5 Medium', 'الحد الأدنى من VRAM': 'نحو 10 GB من VRAM', 'VRAM مريحة': '12 GB من VRAM أو أكثر', 'ملاحظات': '2.5 مليار معامل؛ تذكر Stability AI أنه يحتاج 9.9 GB دون مشفرات النص' },
+          { 'الإصدار': 'SD 3.5 Large / Large Turbo', 'الحد الأدنى من VRAM': 'نحو 11 GB من VRAM (FP8)', 'VRAM مريحة': 'أكثر من 18 GB من VRAM (FP16)', 'ملاحظات': '8 مليارات معلمة؛ Large Turbo يضحّي ببعض الجودة مقابل سرعة توليد بـ 4 خطوات' },
         ],
         note: 'يعتمد الاستخدام الدقيق لـ VRAM على الدقة وحجم الدفعة والدقة العددية (FP16 مقابل FP8/المُكمَّم) والتحسينات المفعَّلة في الواجهة (مثل تقسيم الانتباه attention slicing وتفريغ النموذج model offloading) — تعامل مع هذه الأرقام كنطاق تخطيط لا كضمان، وراجع الوثائق الحالية للواجهة المحددة.',
       },
@@ -2038,9 +2170,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'السعر: الاستضافة الذاتية المجانية مقابل خطط Stability AI',
         content: [
           '**الاستضافة الذاتية لـ Stable Diffusion مجانية — تدفع فقط ثمن عتادك وكهرباءك، بموجب الترخيص المطبَّق على الإصدار الذي تختاره (انظر قسم الترخيص أعلاه).** لا توجد أي رسوم تتبعها PromptQuorum لتحميل الأوزان وتشغيلها بنفسك، ولا يلزم أي اشتراك للتوليد المحلي دون اتصال بالإنترنت.',
-          'تبيع Stability AI بشكل منفصل وصولًا مستضافًا للقراء الذين لا يريدون تشغيل وحدة معالجة رسومات خاصة بهم: مستوى عضوية Non-Commercial مجاني (للاستخدام الشخصي/البحثي)، ومستوى Professional مدفوع شهريًا (يتيح الاستخدام التجاري المستضاف ذاتيًا والوصول إلى API المستضافة)، ومستوى Enterprise بسعر مخصص للمؤسسات الكبيرة فوق حد إيرادات Community License. كما تقدّم Stability AI رصيد API بنظام الدفع حسب الاستخدام للتوليد عند الطلب دون اشتراك.',
+          'تبيع Stability AI وصولاً مستضافاً بشكل منفصل: أرصدة API حسب الاستخدام على [منصة المطورين](https://platform.stability.ai)، وتراخيص Enterprise للمؤسسات التي تتجاوز حد إيرادات Community License.',
         ],
-        note: 'أسماء مستويات عضوية Stability AI وأسعارها الدقيقة هي أسعار خدمة سحابية (SaaS) تتغير بمرور الوقت — تحقق من أسماء المستويات والأسعار الحالية مباشرة على [stability.ai](https://stability.ai) قبل وضع ميزانية لخطة مستضافة. لا يخمّن هذا المقال أو يقرّب أي مبالغ بالدولار حاليًا.',
+        note: 'تتغير أسعار أرصدة API. تحقق من الأسعار على [platform.stability.ai](https://platform.stability.ai) قبل وضع الميزانية.',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -2050,17 +2182,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'الخيار': 'Stable Diffusion (عبر AUTOMATIC1111/ComfyUI)',
-            'الأفضل لـ': 'أكبر نظام بيئي لنقاط التفتيش/LoRA/ControlNet، تحكم محلي كامل',
+            'الأفضل لـ': 'منظومة كبيرة جداً من checkpoints/LoRA/ControlNet وتحكم محلي كامل',
             'قابل للاستضافة الذاتية': 'نعم — مجاني، وحدة معالجة رسومات خاصة بك',
             'الترخيص / التكلفة': 'RAIL-M (SD 1.5/2.1/SDXL، بلا سقف) أو Community License (SD 3/3.5، مجاني تحت مليون دولار من الإيرادات)',
             'المقايضة الرئيسية': 'يتطلب واجهة منفصلة؛ الإصدارات الأحدث تتطلب تسجيل ترخيص للاستخدام التجاري',
           },
           {
             'الخيار': 'FLUX (من Black Forest Labs)',
-            'الأفضل لـ': 'واقعية فوتوغرافية والتزام بالتوجيه فور الإصدار',
+            'الأفضل لـ': 'الواقعية والالتزام بالـ prompt؛ FLUX.2 [klein] 4B لبطاقات GPU الأصغر',
             'قابل للاستضافة الذاتية': 'نعم — مجاني، وحدة معالجة رسومات خاصة بك',
-            'الترخيص / التكلفة': 'FLUX.1 schnell مرخّص بموجب Apache 2.0 (بلا قيود)؛ FLUX dev/Kontext يتطلبان ترخيصًا مدفوعًا للاستخدام التجاري',
-            'المقايضة الرئيسية': 'نظام بيئي مجتمعي أصغر من Stable Diffusion؛ يختلف الترخيص بشدة حسب الإصدار الفرعي',
+            'الترخيص / التكلفة': 'FLUX.1 schnell وFLUX.2 [klein] 4B بترخيص Apache 2.0؛ و[dev] و[klein] 9B لغير التجاري',
+            'المقايضة الرئيسية': 'منظومة مجتمعية أصغر من Stable Diffusion، والترخيص يختلف كثيراً حسب النسخة',
           },
           {
             'الخيار': 'نقاط تفتيش SDXL المجتمعية (نسخ متفرعة مستضافة على Civitai مثل Pony Diffusion وJuggernaut XL)',
@@ -2077,15 +2209,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المقايضة الرئيسية': 'لا خصوصية محلية أو استخدام دون اتصال؛ لا يمكن الاستضافة الذاتية أو تعديل النموذج الأساسي',
           },
           {
-            'الخيار': 'DALL-E 3 (عبر ChatGPT/API)',
-            'الأفضل لـ': 'اتباع قوي للتعليمات البسيطة، متكامل مع ChatGPT',
+            'الخيار': 'توليد الصور من OpenAI (ChatGPT/GPT Image API)',
+            'الأفضل لـ': 'اتباع جيد للتعليمات البسيطة، مدمج في ChatGPT',
             'قابل للاستضافة الذاتية': 'لا — سحابي فقط',
-            'الترخيص / التكلفة': 'مضمّن في ChatGPT Plus/Pro أو API بالدفع حسب الاستخدام',
-            'المقايضة الرئيسية': 'لا استخدام دون اتصال، لا تعديل دقيق، لا نظام بيئي لنقاط التفتيش',
+            'الترخيص / التكلفة': 'اشتراك ChatGPT أو API حسب الاستخدام',
+            'المقايضة الرئيسية': 'سحابي فقط دون fine-tuning؛ أُزيل DALL-E 3 من API في 12 مايو 2026',
           },
           {
             'الخيار': 'Adobe Firefly',
-            'الأفضل لـ': 'ضمانات بيانات تدريب آمنة تجاريًا للفرق المؤسسية والإبداعية',
+            'الأفضل لـ': 'الفرق التي تريد بيانات تدريب مرخصة بحسب Adobe',
             'قابل للاستضافة الذاتية': 'لا — سحابي فقط',
             'الترخيص / التكلفة': 'اشتراك، ضمن Creative Cloud أو مستقل',
             'المقايضة الرئيسية': 'لا تحكم محلي أو استضافة ذاتية؛ يستبدل المرونة بالتعويض القانوني والتكامل مع تطبيقات Adobe',
@@ -2097,22 +2229,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'لمن يناسب Stable Diffusion',
         items: [
-          '**القارئ الذي يريد أكبر نظام بيئي لنماذج الصور المحلية.** لا يملك أي نموذج صور مفتوح آخر هذا العدد من نقاط التفتيش وLoRA وتكاملات ControlNet المجتمعية المبنية حوله.',
-          '**القارئ المستعد لتثبيت واجهة.** إذا كنت مستعدًا بالفعل لإعداد AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus، فإن Stable Diffusion يمنحك أوسع نطاق من الأساليب المُدرَّبة مسبقًا والتعديلات الدقيقة لتحميلها فيه.',
-          '**القارئ الذي يريد تحكمًا محليًا كاملًا وخصوصية.** بعد التحميل، يحدث التوليد بالكامل على وحدة معالجة الرسومات الخاصة بك — لا تغادر أي صورة أو توجيه جهازك.',
+          '**من يريد منظومة محلية كبيرة جداً لنماذج الصور.** لدى Stable Diffusion عدد كبير من checkpoints وLoRA وتكاملات ControlNet من المجتمع.',
+          '**القارئ المستعد لتثبيت واجهة.** إذا كنت مستعدًا بالفعل لإعداد AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus، فإن Stable Diffusion يمنحك نطاقاً واسعاً جداً من الأساليب المُدرَّبة مسبقًا والتعديلات الدقيقة لتحميلها فيه.',
+          '**من يريد تحكماً محلياً وخصوصية.** بعد التنزيل يعمل التوليد على GPU لديك، ولا يرسل النموذج الأوامر أو الصور إلى مزود سحابي. تحقق مما ترسله الواجهة والإضافات التي تستخدمها.',
           '**الشركات الصغيرة أو الأفراد تحت حد المليون دولار من الإيرادات.** تسمح كل من الإصدارات الأقدم المرخّصة بموجب RAIL-M وCommunity License الخاص بـ SD 3/3.5 (مع تسجيل مجاني) بالاستخدام التجاري دون اشتراك بهذا الحجم.',
-          '**الهواة أو الفنانون الذين يريدون تعديل أسلوب مخصص.** يجعل حجم ونضج نظام Stable Diffusion البيئي لنقاط التفتيش وتدريب LoRA منه الخيار الأفضل توثيقًا لتدريب نموذج أسلوب شخصي.',
+          '**الهواة والفنانون الراغبون في تدريب أسلوب خاص.** منظومة checkpoints وتدريب LoRA الناضجة تجعله خياراً موثقاً جيداً.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'لمن لا يناسب Stable Diffusion',
         items: [
-          '**القارئ الذي يريد تطبيقًا بنقرة واحدة دون إعداد.** Stable Diffusion هو أوزان وكود، وليس تطبيقًا — ما زال عليك تثبيت وضبط واجهة منفصلة أولًا. من يريد صفر إعداد يجب أن يفكر في أداة سحابية مثل Midjourney أو DALL-E 3 بدلًا من ذلك.',
-          '**القارئ ذو VRAM منخفضة ودون صبر للتحسين.** يحتاج SDXL وSD 3.5 Large إلى 8 GB أو أكثر و12–16 GB أو أكثر من VRAM على التوالي؛ قد يحتاج أصحاب وحدات معالجة الرسومات القديمة أو المدمجة إلى نسخ مُكمَّمة/محسَّنة، أو الاكتفاء بـ SD 1.5، أو استخدام بديل سحابي.',
+          '**من يريد تطبيقاً بنقرة واحدة دون إعداد.** Stable Diffusion أوزان وشيفرة لا تطبيق: يجب أولاً تثبيت واجهة وإعدادها. من لا يريد أي إعداد يمكنه استخدام أدوات سحابية مثل Midjourney أو ChatGPT.',
+          '**من لديه VRAM قليلة ولا يريد قضاء وقت في التحسين.** يحتاج SDXL إلى 8 GB أو أكثر، وSD 3.5 Large إلى نحو 11 GB حتى مع FP8؛ على البطاقات القديمة أو المدمجة استخدم نسخاً محسنة أو SD 1.5 أو بديلاً سحابياً.',
           '**المؤسسات فوق حد المليون دولار من الإيرادات السنوية التي تخطط لاستخدام SD 3 أو SD 3.5.** يتطلب Community License ترخيص Enterprise من Stability AI فوق هذا الحد — ضع هذه المفاوضة في الميزانية، أو استخدم إصدارًا أقدم مرخّصًا بموجب RAIL-M إذا كان يناسب حالة استخدامك.',
-          '**القارئ الذي يريد أفضل واقعية فوتوغرافية فور الإصدار بأقل جهد في التوجيه.** عمومًا، تُصنِّف تقارير المجتمع والمقارنات في 2026 FLUX متقدمًا على Stable Diffusion الأساسي في الواقعية الفوتوغرافية والالتزام بالتوجيه افتراضيًا، رغم أن نقاط تفتيش Stable Diffusion المعدَّلة دقيقًا يمكن أن تقلّص هذه الفجوة كثيرًا لأساليب معينة.',
-          '**فريق مؤسسي يحتاج إلى تعويض ضد مطالبات متعلقة ببيانات التدريب.** تعتمد بيانات تدريب Stable Diffusion، من بين مصادر أخرى، على مجموعة بيانات LAION-5B العامة؛ الفرق التي تحتاج إلى تعويض تعاقدي لهذه المخاطرة ينبغي أن تقيّم Adobe Firefly بدلًا من ذلك.',
+          '**من يريد واقعية فوتوغرافية بأقل جهد في كتابة الأوامر.** يفضل كثير من المستخدمين FLUX على Stable Diffusion الأساسي، وإن كانت checkpoints المضبوطة تقلص الفارق في أساليب معينة. لم تقس PromptQuorum ذلك.',
+          '**فرق المؤسسات التي تحتاج تعويضاً ضد مطالبات بيانات التدريب.** اعتمدت الإصدارات الأولى على مجموعة LAION-5B العامة؛ من يحتاج تعويضاً تعاقدياً فليقيّم Adobe Firefly الذي تقدمه Adobe مع تعويض في الخطط المؤسسية المؤهلة.',
         ],
       },
       faq: {
@@ -2121,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Stable Diffusion مجاني؟',
-            a: 'نعم، للاستضافة الذاتية. أوزان النموذج والكود مجانية للتحميل من Hugging Face وGitHub، ولا يكلّف تشغيلها على وحدة معالجة الرسومات الخاصة بك شيئًا سوى عتادك وكهربائك. تبيع Stability AI بشكل منفصل عضوية مستضافة ورصيد API بالدفع حسب الاستخدام للقراء الذين لا يمتلكون وحدة معالجة رسومات خاصة — راجع أسماء المستويات والأسعار الحالية على stability.ai.',
+            a: 'نعم عند الاستضافة الذاتية. الأوزان مجانية على Hugging Face، وتشغيلها على GPU لديك يكلف العتاد والكهرباء فقط (مع سريان شروط الترخيص، خصوصاً للاستخدام التجاري لـ SD 3/3.5). وتبيع Stability AI أرصدة API لمن لا يملك GPU.',
           },
           {
             q: 'هل أحتاج إلى تطبيق خاص لتشغيل Stable Diffusion؟',
@@ -2137,23 +2269,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم من VRAM يحتاج Stable Diffusion؟',
-            a: 'يعتمد ذلك على الإصدار: يعمل SD 1.5 بـ 4 GB فقط من VRAM، ويحتاج SDXL تقريبًا 8–12 GB لاستخدام مريح، ويحتاج SD 3.5 Medium حوالي 6–10 GB، ويحتاج SD 3.5 Large تقريبًا 11 GB (FP8) إلى 16 GB أو أكثر (FP16). يختلف الاستخدام الدقيق حسب الدقة وحجم الدفعة والتحسينات التي تفعّلها الواجهة التي تختارها.',
+            a: 'يعتمد على الإصدار: يعمل SD 1.5 بنحو 4 GB من VRAM، ويحتاج SDXL إلى نحو 8–12 GB، وSD 3.5 Medium إلى نحو 10 GB (9.9 GB دون مشفرات النص بحسب Stability AI)، وSD 3.5 Large إلى نحو 11 GB مع تحسين FP8 أو أكثر من 18 GB بدقة FP16. يختلف الاستهلاك الفعلي بحسب الدقة وحجم الدفعة وتحسينات الواجهة.',
           },
           {
             q: 'من أين أحمّل Stable Diffusion؟',
-            a: 'تُنشَر أوزان النموذج الرسمية على [Hugging Face](https://huggingface.co/stabilityai) ضمن منظمة stabilityai، ويوجد كود البحث الأصلي على GitHub في [stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) و[stability-ai/generative-models](https://github.com/Stability-AI/generative-models). ستحتاج بشكل منفصل إلى واجهة مثل AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus لتحميل الأوزان المُنزَّلة وتشغيلها.',
+            a: 'أوزان SD 3.5 وSDXL متاحة على [Hugging Face](https://huggingface.co/stabilityai) تحت stabilityai. ويتوفر SD 1.5 في [مستودع stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) الذي يديره المجتمع. لم تعد Stability AI تعرض مستودعات عامة لـ SD 2.x على Hugging Face. شيفرة الاستدلال على GitHub في [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). وتحتاج أيضاً إلى واجهة مثل AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus.',
           },
           {
             q: 'هل Stable Diffusion أفضل من FLUX أو Midjourney؟',
-            a: 'يعتمد ذلك على ما تقدّره. يتصدّر FLUX عمومًا الواقعية الفوتوغرافية والالتزام بالتوجيه فور الإصدار اعتبارًا من 2026، ويُعرَف Midjourney بجمالية افتراضية مميزة بأقل جهد في التوجيه، لكن لا يمكن استضافة أي منهما ذاتيًا على عتادك الخاص. تكمن ميزة Stable Diffusion في حجم نظامه البيئي المفتوح — أكبر عدد من نقاط التفتيش المجتمعية وتعديلات LoRA الدقيقة وأدوات ControlNet بين كل عائلات نماذج الصور المحلية — إضافة إلى تحكم محلي كامل، وفي الإصدارات الأقدم، بلا سقف للإيرادات التجارية.',
+            a: 'يعتمد على ما يهمك. كثيراً ما يُفضَّل FLUX للواقعية والالتزام بالـ prompt، ويُعرف Midjourney بأسلوبه المميز لكنه لا يُستضاف ذاتياً. ويعمل FLUX محلياً أيضاً. ميزة Stable Diffusion هي منظومة مفتوحة كبيرة جداً من checkpoints وLoRA وControlNet، وغياب حد الإيرادات في الإصدارات الأقدم. لم تُجرِ PromptQuorum مقارنة معيارية بينها.',
           },
           {
             q: 'ما الفرق بين SD 1.5 وSDXL وSD 3.5؟',
-            a: 'SD 1.5 (2022) هو الأصغر والأخف، وله أكبر نظام بيئي لنقاط التفتيش المجتمعية بفارق كبير. SDXL (2023) نموذج أساسي أكبر مصمَّم لتفاصيل أوضح وإخراج أصلي بدقة 1024×1024. يستخدم SD 3.5 (2024) بنية محوّلات انتشار متعددة الوسائط أحدث مع تحسين عرض النصوص والالتزام بالتوجيه، لكنه ينتقل إلى Stability AI Community License بدلًا من ترخيص RAIL-M الأقدم المستخدَم في 1.5 وSDXL و2.1.',
+            a: 'SD 1.5 (2022) هو الأصغر والأخف، وله نظام بيئي كبير جداً من نقاط التفتيش المجتمعية. SDXL (2023) نموذج أساسي أكبر مصمَّم لتفاصيل أوضح وإخراج أصلي بدقة 1024×1024. يستخدم SD 3.5 (2024) بنية محوّلات انتشار متعددة الوسائط أحدث مع تحسين عرض النصوص والالتزام بالتوجيه، لكنه ينتقل إلى Stability AI Community License بدلًا من ترخيص RAIL-M الأقدم المستخدَم في 1.5 وSDXL و2.1.',
           },
           {
             q: 'هل يمكنني تعديل نموذج Stable Diffusion الخاص بي؟',
             a: 'نعم. يُعدّ تدريب LoRA (تعديلات دقيقة خفيفة للأسلوب/الموضوع) ونقاط تفتيش مخصصة كاملة فوق Stable Diffusion من أكثر سير العمل توثيقًا في مجتمع توليد الصور مفتوح المصدر، وتدعمه أدوات مصمَّمة خصيصًا لهذا الغرض. يرث التعديل الدقيق الناتج قيود ترخيص النموذج الأساسي الذي دُرِّب منه.',
+          },
+          {
+            q: 'هل Stable Diffusion نموذج LLM، وهل يعمل مع LLM محلي؟',
+            a: 'لا. Stable Diffusion نموذج صور يعمل بالانتشار الكامن وليس نموذجاً لغوياً، لذا لا تشغّل أدوات النصوص المخصصة لـ LLM ملفاته. لكن يمكنهما العمل معاً: يمكن لـ LLM محلي تحويل فكرة قصيرة إلى prompt مفصل، ويمكن لـ [Open WebUI](https://docs.openwebui.com) ربط نموذج دردشة بـ AUTOMATIC1111 أو ComfyUI لتوليد الصور. كلاهما يستهلك الذاكرة، وعلى GPU واحدة قد يلزم تشغيلهما بالتناوب.',
+          },
+          {
+            q: 'ما متطلبات تشغيل Stable Diffusion محلياً؟',
+            a: 'ابدأ بالـ GPU: نحو 4 GB من VRAM لـ SD 1.5، و8–12 GB لـ SDXL، ونحو 10 GB لـ SD 3.5 Medium، ونحو 11 GB (FP8) أو أكثر لـ SD 3.5 Large. تشغل ملفات النموذج نحو 4.3 GB (SD 1.5) و6.9 GB (SDXL base) و5.1 GB (SD 3.5 Medium) و16.5 GB (SD 3.5 Large)، إضافة إلى مشفرات النص وLoRA والصور الناتجة. يوثق AUTOMATIC1111 التثبيت على Windows وLinux وأجهزة Mac بمعالجات Apple Silicon.',
+          },
+          {
+            q: 'ما القيود على المحتوى المولَّد باستخدام Stable Diffusion؟',
+            a: 'تحدد تراخيص RAIL لـ SD 1.5 وSDXL استخدامات محظورة مثل المحتوى غير القانوني أو الضار. وبالنسبة لتقنية Stability AI، تحظر [سياسة الاستخدام المقبول](https://stability.ai/use-policy)، التي تشمل الأوزان المستضافة ذاتياً، أموراً منها مواد الاعتداء الجنسي على الأطفال، والصور الحميمة دون موافقة، والمواد الإباحية غير القانونية، والمحتوى المتعلق بالأفعال أو العنف الجنسي. كما تسري القوانين المحلية. هذه ليست استشارة قانونية.',
+          },
+          {
+            q: 'هل ما زال Stable Diffusion يستحق الاستخدام؟',
+            a: 'نعم إذا أردت التوليد محلياً مع كثير من النسخ المضبوطة: يعمل SD 1.5 على بطاقات متواضعة، ولـ SDXL كثير من checkpoints المجتمعية، وSD 3.5 هو أحدث عائلة صور تتيحها Stability AI للتنزيل. للواقعية الفوتوغرافية قارنه مع FLUX. لم تُجرِ PromptQuorum مقارنة عملية لهذه الصفحة.',
           },
         ],
       },
@@ -2161,19 +2309,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'يكتسب Stable Diffusion مكانته كأساس لتوليد الصور المحلي والمفتوح — ليس لأن إصدارًا واحدًا هو الأفضل أداءً اليوم، بل بسبب عمق النظام البيئي الذي بُني حوله منذ 2022. يحصل القراء المستعدون لتثبيت واجهة مثل AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus على وصول إلى أكبر مكتبة من نقاط التفتيش المجتمعية وتعديلات LoRA الدقيقة وأدوات ControlNet بين أي نموذج صور محلي، إضافة إلى تحكم كامل في عتادهم وبياناتهم الخاصة. المقايضة حقيقية: إنه ليس تطبيقًا بنقرة واحدة، وتتصاعد متطلبات العتاد بشكل ملموس حسب الإصدار، وتحوّل الترخيص من CreativeML Open RAIL-M المفتوح تمامًا (SD 1.5/2.1/SDXL) إلى Stability AI Community License المقيَّد بالإيرادات (SD 3/3.5) — وهو تمييز يستحق التحقق منه قبل أي نشر تجاري. ينبغي على من يريد أفضل واقعية فوتوغرافية فور الإصدار أيضًا تقييم FLUX؛ ومن يريد صفر إعداد ينبغي أن يفكر في أداة سحابية مثل Midjourney أو Adobe Firefly. لكل من يريد استضافة توليد الصور بنفسه والاستفادة من أكبر مجموعة أدوات محيطة، يظل Stable Diffusion نقطة الانطلاق المعقولة.',
+          'يبقى Stable Diffusion أساساً شائعاً لتوليد الصور محلياً بأوزان مفتوحة، ويرجع ذلك خصوصاً إلى المنظومة المبنية حوله منذ 2022. من يثبت واجهة مثل AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus يحصل على مكتبة كبيرة جداً من checkpoints وLoRA وأدوات ControlNet، ويتحكم في عتاده وبياناته. المقابل حقيقي: ليس تطبيقاً بنقرة واحدة، ومتطلبات العتاد تزداد مع كل إصدار، وتغيّر الترخيص من CreativeML Open RAIL (SD 1.5/2.1/SDXL) إلى Stability AI Community License المرتبط بالإيرادات (SD 3/3.5)، وهذا يستحق المراجعة قبل الاستخدام التجاري. من يقدم الواقعية على غيرها فليقيّم FLUX أيضاً، ومن لا يريد أي إعداد فليجرب أدوات سحابية مثل Midjourney أو Adobe Firefly. ولمن يريد استضافة توليد الصور ذاتياً مع مجموعة أدوات واسعة، يعد Stable Diffusion نقطة بداية معقولة.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — الإعلان الرسمي وشروط Stability AI Community License الخاصة بـ SD 3 وSD 3.5.',
-          '[Stability AI — الموقع الرسمي](https://stability.ai) — صفحات المنتج ومستويات العضوية وأسعار API الحالية.',
+          '[Stability AI: الترخيص](https://stability.ai/license): مستويا Community وEnterprise الحاليان.',
           '[Stable Diffusion 3.5 Large — LICENSE.md على Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — النص القانوني الكامل لـ Community License، بما في ذلك حد المليون دولار من الإيرادات.',
-          '[ترخيص CreativeML Open RAIL-M — GitHub الخاص بـ CompVis/stable-diffusion](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — النص القانوني الكامل للترخيص الذي يغطي SD 1.x وSD 2.x.',
-          '[نماذج Stability AI على Hugging Face](https://huggingface.co/stabilityai) — الأوزان الرسمية لكل إصدارات Stable Diffusion.',
-          '[stability-ai/stablediffusion على GitHub](https://github.com/Stability-AI/stablediffusion) — مستودع كود البحث الأصلي.',
+          '[ترخيص CreativeML Open RAIL-M، مستودع CompVis/stable-diffusion على GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): النص الكامل لترخيص SD 1.x.',
+          '[نماذج Stability AI على Hugging Face](https://huggingface.co/stabilityai): الأوزان الرسمية لـ SDXL وSD 3.x.',
+          '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): الاستخدامات المحظورة لتقنية Stability AI.',
           '[stability-ai/generative-models على GitHub](https://github.com/Stability-AI/generative-models) — قاعدة كود النماذج التوليدية الحالية لدى Stability AI، بما في ذلك SD 3.x.',
+          '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): عدد المعاملات والتواريخ وVRAM لـ Medium.',
+          '[NVIDIA: TensorRT وStable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM لـ SD 3.5 Large بدقة FP16 وFP8.',
+          '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): إيقاف DALL-E API.',
+          '[FLUX.2 [klein] 4B على Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B): ترخيص Apache 2.0.',
         ],
       },
       relatedReading: {
@@ -2183,6 +2335,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[توليد الصور المحلي بالذكاء الاصطناعي مقابل السحابة: FLUX وSD 3.5 وQwen-Image مقابل Adobe Firefly وgetimg.ai](/ar/power-local-llm/local-ai-image-generation-vs-cloud) — مقارنة أعمق لعائلات نماذج الصور المحلية من حيث الترخيص وVRAM وحالات الاستخدام الفعلية.',
           '[مراجعة Real-ESRGAN: مُكبِّر صور بالذكاء الاصطناعي](/ar/power-local-llm/real-esrgan-ai-image-upscaler-review) — أداة محلية مكمّلة لتكبير الصور المولَّدة بواسطة Stable Diffusion أو أي نموذج آخر.',
           '[دليل برمجيات نماذج اللغة المحلية 2026](/ar/directory) — دليل شامل للتطبيقات والأدوات على كل المنصات.',
+          '[مراجعة ComfyUI](/ar/power-local-llm/comfyui-review): واجهة قائمة على العقد لتشغيل Stable Diffusion ونماذج صور أخرى.',
+          '[مقارنة أدوات الذكاء الاصطناعي المحلي للصور والفيديو](/ar/power-local-llm/local-llm-images-video-compared): نظرة عامة على تطبيقات التوليد المحلي.',
         ],
       },
     },
@@ -2190,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2202,7 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable Diffusion 2026评测:各版本真实许可条款(RAIL-M对比Community License)、SD 1.5/SDXL/SD 3.5的VRAM需求、下载链接,以及与FLUX、Midjourney的客观对比。',
     twitterDescription:
-      'Stable Diffusion 2026:开放权重模型家族解析——各版本许可证、所需VRAM、权重下载地址,以及与FLUX、Midjourney、DALL-E 3的对比。',
+      'Stable Diffusion 2026 评测：解读开放权重模型系列，各版本许可、显存需求、下载来源，以及与 FLUX、Midjourney 和 OpenAI 图像生成的比较。',
     audience:
       '正在考虑是否自行部署Stable Diffusion进行本地图像生成的读者——涵盖所需的界面、各版本许可证、硬件要求,以及与FLUX和云端工具的对比。',
     readTime: '阅读约11分钟',
@@ -2218,10 +2372,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '下载 stable diffusion 权重',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion是本地AI图像生成背后的开放权重模型家族——自行部署免费,但你需要一个单独的界面(AUTOMATIC1111、ComfyUI、InvokeAI或Fooocus)才能真正运行它。** 旧版本(SD 1.5、SD 2.1、SDXL)采用CreativeML Open RAIL-M许可证,没有收入上限;新版本(SD 3、SD 3.5)采用Stability AI Community License,年收入低于100万美元的组织可免费使用,但需要注册,超过该门槛则需要企业级(Enterprise)许可证。硬件需求从4GB VRAM(SD 1.5)到16GB以上VRAM(SD 3.5 Large)不等——在投入硬件或将商业项目押注在某个特定版本之前,请在[Stability AI](https://stability.ai)和[Hugging Face](https://huggingface.co/stabilityai)上核实当前条款和文件大小。',
+      '**Stable Diffusion 是支撑大量本地 AI 图像生成的开放权重模型系列。自行部署免费，但需要单独的界面（AUTOMATIC1111、ComfyUI、InvokeAI 或 Fooocus）才能运行。** SD 1.5 和 SDXL 采用 CreativeML Open RAIL 许可，没有收入上限。SD 3 和 SD 3.5 采用 Stability AI Community License：年收入低于 100 万美元免费（商用需注册），超过则需要 Enterprise 许可。显存需求从约 4GB（SD 1.5）到约 11GB（SD 3.5 Large 经 FP8 优化），FP16 下超过 18GB。购买硬件或启动商业项目前，请在 [Stability AI](https://stability.ai/license) 和 [Hugging Face](https://huggingface.co/stabilityai) 核对最新条款。',
     quickAnswerTop: {
       zh: {
         question: 'Stable Diffusion是免费的吗?本地运行需要什么?',
@@ -2231,10 +2385,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '权重和代码可在Hugging Face和GitHub上免费获取;运行它们需要AUTOMATIC1111或ComfyUI等界面。',
           'SD 1.5、SD 2.1和SDXL采用CreativeML Open RAIL-M / RAIL++-M许可证——允许商业用途,没有收入门槛。',
           'SD 3和SD 3.5采用Stability AI Community License——年收入低于100万美元并注册后可免费使用,超过则需要企业级许可证。',
-          '硬件:SD 1.5可在4GB VRAM上运行;SDXL需要8-12GB;SD 3.5 Large根据精度需要12-16GB以上。',
-          'Stability AI还单独出售托管API访问和付费会员方案,供不想自行部署的读者使用。',
+          '硬件：SD 1.5 约需 4GB 显存；SDXL 需 8–12GB；SD 3.5 Medium 约 10GB；SD 3.5 Large 约 11GB（FP8）至超过 18GB（FP16）。',
+          'Stability AI 还向不想自行部署的用户出售 API 点数，并向大型企业提供 Enterprise 许可。',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2262,9 +2416,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion是一系列开放权重的文生图模型,不是独立应用程序——本地运行需要单独的界面(AUTOMATIC1111、ComfyUI、InvokeAI或Fooocus)。',
           '它于2022年8月22日首次公开发布,由[Stability AI](https://stability.ai)、慕尼黑大学CompVis研究组和Runway ML联合完成,部分训练数据来自LAION-5B图像数据集。',
           '各版本许可条款不同:SD 1.5/2.1/SDXL采用CreativeML Open RAIL-M / RAIL++-M许可证(允许商业用途,无收入上限);SD 3/3.5采用Stability AI Community License(年收入低于100万美元并注册可免费,超出则需企业级许可证)。',
-          '硬件需求随版本变化:4GB VRAM即可运行SD 1.5,SDXL需要8-12GB,SD 3.5 Large根据精度大约需要12-16GB。',
-          '在适用许可证下自行部署是免费的;Stability AI单独出售托管API积分和付费会员方案,供没有自有GPU的读者使用。',
-          '截至2026年,FLUX(Black Forest Labs出品)在写实感和提示词遵循度上通常领先;而Stable Diffusion在生态系统深度上仍然领先——拥有数量最多的社区检查点(checkpoint)、LoRA和ControlNet工具。',
+          '硬件需求随版本提高：SD 1.5 约 4GB 显存，SDXL 8–12GB，SD 3.5 Medium 约 10GB（不含文本编码器），SD 3.5 Large 约 11GB（FP8）至超过 18GB（FP16）。',
+          '在适用许可下自行部署免费；没有 GPU 的用户可另行购买 Stability AI 的 API 点数。',
+          'FLUX（Black Forest Labs）是主要的开放权重替代方案，常因照片级真实感被选用；Stable Diffusion 拥有规模很大的社区 checkpoint、LoRA 和 ControlNet 生态。PromptQuorum 未对两者做基准对比。',
         ],
       },
       whatIsStableDiffusion: {
@@ -2278,7 +2432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion是一种潜在扩散模型(LDM):它通过在文本提示的引导下,逐步从图像的压缩表示中去除噪声来生成图像,而不是直接处理全分辨率像素。这正是它能在消费级GPU上运行,而无需数据中心级硬件的原因。',
           '该模型由慕尼黑大学CompVis(计算机视觉与学习)研究组开发,负责人为Björn Ommer教授,Robin Rombach(后加入Stability AI)和Patrick Esser(Runway ML)是底层潜在扩散架构的核心研究者。Stability AI资助了算力,并于2022年8月22日与CompVis和Runway ML共同发布了首个公开版本。',
           '早期版本的训练数据部分使用了[LAION-5B](https://laion.ai)数据集的子集,这是由德国非营利组织LAION构建的大型公开图文数据集——这一点与训练数据同意权的持续法律和伦理争议相关,该争议影响的是大多数大规模图像模型,而不仅仅是Stable Diffusion。',
-          '**关键在于,"Stable Diffusion"指的是模型权重和推理代码,而不是一个成品应用程序。** 要真正输入提示词并看到图像,你需要一个界面。最广泛使用的选项包括[AUTOMATIC1111的Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)、[ComfyUI](https://github.com/comfy-org/ComfyUI)(基于节点,控制力更强)、[InvokeAI](https://github.com/invoke-ai/InvokeAI)(打磨精良的专业级界面),以及[Fooocus](https://github.com/lllyasviel/Fooocus)(简化设计,生成第一张图所需的点击次数最少)。PromptQuorum将在专门的评测中分别介绍这些界面;本文聚焦于底层模型本身。',
+          '**需要注意：“Stable Diffusion”指模型权重和推理代码，而不是成品应用。** 要输入提示词并看到图像，需要一个界面。常见选择有 [AUTOMATIC1111 的 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)（最新带标签版本为 2025 年 2 月的 1.10.1）、[ComfyUI](https://github.com/comfy-org/ComfyUI)（节点式，控制更细，2026 年 12 月仍有发布）、[InvokeAI](https://github.com/invoke-ai/InvokeAI)（偏专业的界面，2026 年 12 月仍有发布）和 [Fooocus](https://github.com/lllyasviel/Fooocus)（简化版；维护者称目前仅做有限的长期支持和错误修复）。另见我们对 [AUTOMATIC1111](/zh/power-local-llm/automatic1111-review)、[ComfyUI](/zh/power-local-llm/comfyui-review)、[InvokeAI](/zh/power-local-llm/invokeai-review) 和 [Fooocus](/zh/power-local-llm/fooocus-review) 的评测；本文聚焦模型本身。',
         ],
       },
       versionHistory: {
@@ -2293,7 +2447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '版本': 'SD 3 Medium', '发布时间': '2024年6月(权重发布)', '许可证系列': 'Stability AI Community License', '主要变化': '采用新的多模态扩散Transformer(MMDiT)架构,文本渲染和提示词遵循度提升' },
           { '版本': 'SD 3.5(Large、Large Turbo、Medium)', '发布时间': '2024年10月', '许可证系列': 'Stability AI Community License', '主要变化': 'Large(80亿参数)提升了画质和多样性;Large Turbo以牺牲部分画质换取4步生成的速度;Medium(25亿参数)面向VRAM较少的硬件' },
         ],
-        note: '版本发布日期和参数量已被Stability AI及第三方来源广泛报道;在技术规格中引用前,请在[Stability AI](https://stability.ai/news)上核实确切数字及是否有更新版本发布。最后核实日期:2026-09-05。',
+        note: '版本发布日期和参数量已被Stability AI及第三方来源广泛报道;在技术规格中引用前,请在[Stability AI](https://stability.ai/news)上核实确切数字及是否有更新版本发布。',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -2304,7 +2458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: '检查GPU的VRAM', whyItMatters: '确认你的GPU有足够的VRAM来运行你想要的版本(见下方硬件表)——这决定了你实际能运行哪个版本和精度的Stable Diffusion。' },
           { title: '安装一个前端界面', whyItMatters: '下载AUTOMATIC1111的Stable Diffusion WebUI、ComfyUI、InvokeAI或Fooocus——Stable Diffusion本身没有自己的安装程序,所以这一步是必须的,而非可选。' },
-          { title: '下载模型权重', whyItMatters: '从[Hugging Face](https://huggingface.co/stabilityai)或Stability AI官网等渠道获取你想要的具体版本(SD 1.5、SDXL或SD 3.5)的检查点文件,并在下载前确认其许可条款是否适用于你的用途。' },
+          { title: '下载模型权重', whyItMatters: '下载所需版本的 checkpoint：SD 1.5 来自社区维护的 [stable-diffusion-v1-5 仓库](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)，SDXL 和 SD 3.5 来自 [Hugging Face 上的 stabilityai](https://huggingface.co/stabilityai)（SD 3.5 需要账户并接受许可）。下载前请确认许可是否符合你的用途。' },
           { title: '将检查点放入界面的模型文件夹', whyItMatters: '每个界面都要求模型文件位于特定目录(在该界面自己的设置指南中有说明),以便在启动时检测并加载检查点。' },
           { title: '编写提示词并生成', whyItMatters: '输入文本提示词,设置分辨率和采样步数,然后生成——首次运行通常较慢,因为模型需要加载到VRAM中。' },
           { title: '熟悉后添加可选扩展', whyItMatters: 'LoRA(轻量级风格/主体微调)、ControlNet(姿态和构图引导)以及自定义检查点都是叠加在基础模型之上的社区插件,并非Stable Diffusion本身的一部分。' },
@@ -2327,9 +2481,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '这一区别对任何计划在商业产品中使用生成图像的人都很重要。适用于SD 1.5、SD 2.1和SDXL的较旧的CreativeML Open RAIL-M / RAIL++-M许可证允许商业用途且无收入上限——其限制是基于用途的(不得生成有害、非法或非人化内容),而非基于收入的,任何衍生的微调模型都必须保留相同的限制。',
           '相比之下,SD 3和SD 3.5采用更新的Stability AI Community License。根据Hugging Face上发布的许可证文本,商业或组织用途需要向Stability AI注册,如果你或你的关联公司合计年收入超过100万美元,协议下授予的许可证即终止,你必须向Stability AI申请企业级许可证,该许可证由Stability AI自行决定是否授予,并需另行商定条款。',
-          'SD 3/3.5的非商业和研究用途在Community License下无需注册。此外,Stability AI还为其托管API和工具单独运营会员计划(Non-Commercial、Professional、Enterprise)——该会员计划是与上述自托管许可条款截然不同的商业服务,两者的条款都可能发生变化,因此在做出商业决策前,请直接在[stability.ai](https://stability.ai)上确认最新措辞。',
+          'SD 3/3.5 的非商业和研究使用在 Community License 下无需注册。Stability AI 的[许可页面](https://stability.ai/license)列出两个层级：Community（免费）和 Enterprise（定制价格，适用于年收入超过 100 万美元的组织）。条款可能变化，做商业决定前请核对当前文本。',
         ],
-        note: '许可条款是法律文本,不是营销内容——本节总结的是截至2026-09-05公开发布的条款,但不构成法律建议。在进行任何商业部署之前,请阅读你计划使用版本的实际许可证文件(例如各模型Hugging Face页面上的`LICENSE.md`)。',
+        note: '许可条款是法律文本。本节仅概述公开发布的条款，不构成法律意见。商用前请阅读所用具体版本的许可文件。',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -2337,10 +2491,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['版本', '最低VRAM', '舒适VRAM', '备注'],
         rows: [
-          { '版本': 'SD 1.5', '最低VRAM': '4 GB VRAM', '舒适VRAM': '8 GB VRAM', '备注': '可在过去十年的大多数GPU上运行;所有版本中最大的检查点/LoRA生态系统' },
+          { '版本': 'SD 1.5', '最低VRAM': '4 GB VRAM', '舒适VRAM': '8 GB VRAM', '备注': '可在许多消费级 GPU 上运行（AUTOMATIC1111 称支持 4GB）；checkpoint 和 LoRA 生态非常庞大' },
           { '版本': 'SDXL 1.0', '最低VRAM': '8 GB VRAM(需内存优化)', '舒适VRAM': '12-16 GB VRAM', '备注': '专为原生1024×1024输出设计;单张图像的速度和资源消耗均高于SD 1.5' },
-          { '版本': 'SD 3.5 Medium', '最低VRAM': '约6 GB VRAM(FP16)', '舒适VRAM': '8-10 GB VRAM', '备注': 'SD 3.5中最小的变体(25亿参数),面向VRAM较少的硬件' },
-          { '版本': 'SD 3.5 Large / Large Turbo', '最低VRAM': '约11 GB VRAM(FP8)', '舒适VRAM': '16 GB以上VRAM(FP16)', '备注': '80亿参数;Large Turbo以牺牲部分画质换取4步生成的速度' },
+          { '版本': 'SD 3.5 Medium', '最低VRAM': '约 10GB 显存', '舒适VRAM': '12GB 或更多显存', '备注': '25 亿参数；Stability AI 称不含文本编码器需 9.9GB 显存' },
+          { '版本': 'SD 3.5 Large / Large Turbo', '最低VRAM': '约 11GB 显存（FP8）', '舒适VRAM': '超过 18GB 显存（FP16）', '备注': '80亿参数;Large Turbo以牺牲部分画质换取4步生成的速度' },
         ],
         note: '确切的VRAM占用取决于分辨率、批处理大小、精度(FP16对比FP8/量化)以及所用界面启用的优化(如注意力切片attention slicing、模型卸载model offloading)——请将这些数字视为规划范围,而非保证,并查阅具体界面的最新文档。',
       },
@@ -2349,9 +2503,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '价格:免费自托管 vs. Stability AI托管方案',
         content: [
           '**自行部署Stable Diffusion是免费的——你只需支付自己的硬件和电费,遵循适用于所选版本的许可证(见上方许可证部分)。** PromptQuorum未发现自行下载和运行权重需要支付任何费用,本地离线生成也无需订阅。',
-          'Stability AI单独为不想使用自有GPU的读者提供托管访问:免费的Non-Commercial会员级别(供个人/研究用途)、按月付费的Professional级别(支持自托管商业用途和托管API访问),以及针对超过Community License收入门槛的大型组织的定制价格Enterprise级别。Stability AI还提供按需付费的API积分,供无需订阅的按需生成使用。',
+          'Stability AI 另行出售托管访问：在其[开发者平台](https://platform.stability.ai)上按量购买 API 点数，以及为超过 Community License 收入门槛的组织提供 Enterprise 许可。',
         ],
-        note: 'Stability AI会员级别的名称和确切价格属于SaaS定价,会随时间变化——在为托管方案做预算前,请直接在[stability.ai](https://stability.ai)上确认当前的级别名称和价格。本文不会猜测或四舍五入当前的美元金额。',
+        note: 'API 点数价格会变动。做预算前请在 [platform.stability.ai](https://platform.stability.ai) 核对。',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -2361,17 +2515,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '选项': 'Stable Diffusion(通过AUTOMATIC1111/ComfyUI)',
-            '最适合': '最大的检查点/LoRA/ControlNet生态系统,完全的本地控制',
+            '最适合': '非常庞大的 checkpoint/LoRA/ControlNet 生态，完全本地控制',
             '可否自托管': '可以——免费,用你自己的GPU',
             '许可证/成本': 'RAIL-M(SD 1.5/2.1/SDXL,无上限)或Community License(SD 3/3.5,年收入低于100万美元免费)',
             '关键取舍': '需要单独的界面;新版本要求为商业用途注册许可证',
           },
           {
             '选项': 'FLUX(Black Forest Labs出品)',
-            '最适合': '开箱即用的写实感和提示词遵循度',
+            '最适合': '照片级真实感与提示词遵循度；小显存可用 FLUX.2 [klein] 4B',
             '可否自托管': '可以——免费,用你自己的GPU',
-            '许可证/成本': 'FLUX.1 schnell采用Apache 2.0(无限制);FLUX dev/Kontext商业用途需要付费许可证',
-            '关键取舍': '社区生态系统比Stable Diffusion小;许可证因版本不同而差异很大',
+            '许可证/成本': 'FLUX.1 schnell 和 FLUX.2 [klein] 4B 为 Apache 2.0；[dev] 与 [klein] 9B 仅限非商用',
+            '关键取舍': '社区生态小于 Stable Diffusion，不同变体的许可差别很大',
           },
           {
             '选项': '社区SDXL检查点(如Civitai托管的Pony Diffusion、Juggernaut XL等分支)',
@@ -2388,15 +2542,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '关键取舍': '没有本地隐私或离线使用;无法自托管或微调基础模型',
           },
           {
-            '选项': 'DALL-E 3(通过ChatGPT/API)',
-            '最适合': '对简单提示词有较强的指令遵循能力,与ChatGPT集成',
+            '选项': 'OpenAI 图像生成（ChatGPT/GPT Image API）',
+            '最适合': '能较好遵循简单指令，集成于 ChatGPT',
             '可否自托管': '不可以——仅限云端',
-            '许可证/成本': '包含在ChatGPT Plus/Pro中,或按需付费API',
-            '关键取舍': '没有离线使用,没有微调,没有检查点生态系统',
+            '许可证/成本': 'ChatGPT 订阅或按量计费 API',
+            '关键取舍': '仅云端、无法微调；DALL-E 3 已于 2026 年 5 月 12 日从 API 下线',
           },
           {
             '选项': 'Adobe Firefly',
-            '最适合': '为企业/创意团队提供商业安全的训练数据保证',
+            '最适合': '看重 Adobe 所称授权训练数据的团队',
             '可否自托管': '不可以——仅限云端',
             '许可证/成本': '订阅制,可捆绑在Creative Cloud中或单独购买',
             '关键取舍': '没有本地控制或自托管;以灵活性换取赔偿保障和与Adobe应用的集成',
@@ -2408,22 +2562,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Stable Diffusion适合谁',
         items: [
-          '**想要最大本地图像模型生态系统的读者。** 没有其他开放图像模型拥有如此多围绕它构建的社区检查点、LoRA和ControlNet集成。',
-          '**愿意安装界面的读者。** 如果你已经愿意配置AUTOMATIC1111、ComfyUI、InvokeAI或Fooocus,Stable Diffusion能为你提供最广泛的预训练风格和微调模型可供加载。',
-          '**想要完全本地控制和隐私的读者。** 下载后,生成完全在你自己的GPU上进行——没有任何图像或提示词离开你的设备。',
+          '**想要非常庞大的本地图像模型生态的读者。** Stable Diffusion 拥有大量社区 checkpoint、LoRA 和 ControlNet 集成。',
+          '**愿意安装界面的读者。** 如果你已经愿意配置AUTOMATIC1111、ComfyUI、InvokeAI或Fooocus,Stable Diffusion能为你提供非常广泛的预训练风格和微调模型可供加载。',
+          '**想要本地控制和隐私的读者。** 下载后生成过程在你自己的 GPU 上运行，模型不会把提示词和图像发送给云服务商。请确认所用界面和扩展发送了什么。',
           '**年收入低于100万美元门槛的小企业或个人。** 无论是采用RAIL-M许可证的旧版本,还是SD 3/3.5的Community License(可免费注册),在这一规模下均允许无需订阅的商业用途。',
-          '**想要微调自定义风格的爱好者或艺术家。** Stable Diffusion的检查点和LoRA训练生态系统的规模与成熟度,使其成为训练个人风格模型文档最完善的选择。',
+          '**想训练个人画风的爱好者或艺术家。** 成熟的 checkpoint 与 LoRA 训练生态让它成为文档丰富的选择。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Stable Diffusion不适合谁',
         items: [
-          '**想要免设置一键应用的读者。** Stable Diffusion是权重和代码,而非应用程序——你仍需先安装并配置单独的界面。想要零配置的读者应该考虑使用Midjourney或DALL-E 3等云端工具。',
-          '**VRAM较低且没有耐心进行优化的读者。** SDXL和SD 3.5 Large分别需要8GB以上和12-16GB以上的VRAM;拥有较旧或集成GPU的用户可能需要量化/优化版本,或者只能使用SD 1.5,或改用云端替代方案。',
+          '**想要免配置一键应用的读者。** Stable Diffusion 是权重和代码而非应用，必须先安装并配置界面。不想做任何配置的用户可考虑 Midjourney 或 ChatGPT 等云端工具。',
+          '**显存低又不想花时间优化的读者。** SDXL 需 8GB 以上，SD 3.5 Large 即使用 FP8 也需约 11GB；旧显卡或集成显卡可改用优化版本、SD 1.5 或云端方案。',
           '**年收入超过100万美元门槛、计划使用SD 3或SD 3.5的组织。** Community License要求超过该门槛后需要向Stability AI申请企业级许可证——请将这项谈判纳入预算,或者在合适的情况下改用采用RAIL-M许可证的旧版本。',
-          '**想要以最少提示词工作量获得最佳开箱即用写实感的读者。** 2026年的社区反馈和对比普遍认为,在默认设置下,FLUX在写实感和提示词遵循度上领先于基础Stable Diffusion,不过经过微调的Stable Diffusion检查点可以在特定风格上大幅缩小这一差距。',
-          '**需要针对训练数据相关索赔获得赔偿保障的企业团队。** Stable Diffusion的训练数据部分基于公开的LAION-5B数据集;需要针对这一风险获得合同赔偿保障的团队应改为评估Adobe Firefly。',
+          '**想以最少提示词工作获得照片级效果的读者。** 许多用户在这方面更偏好 FLUX 而非基础版 Stable Diffusion，不过调优过的 checkpoint 可在特定画风上缩小差距。PromptQuorum 未做实测。',
+          '**需要训练数据相关索赔赔偿保障的企业团队。** 早期版本使用了公开数据集 LAION-5B；需要合同赔偿保障的团队应评估 Adobe Firefly，Adobe 在符合条件的企业套餐中提供赔偿保障。',
         ],
       },
       faq: {
@@ -2432,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Stable Diffusion是免费的吗?',
-            a: '是的,自托管是免费的。模型权重和代码可在Hugging Face和GitHub上免费下载,在自己的GPU上运行除了硬件和电费外不需要任何费用。Stability AI单独为没有自有GPU的读者出售托管会员和按需付费的API积分——具体的级别名称和当前价格请查看stability.ai。',
+            a: '自行部署是免费的。权重可从 Hugging Face 免费下载，在自己的 GPU 上运行只需硬件和电费（仍适用许可条件，尤其是 SD 3/3.5 的商用）。没有 GPU 的用户可另行购买 Stability AI 的 API 点数。',
           },
           {
             q: '运行Stable Diffusion需要特殊的应用程序吗?',
@@ -2448,23 +2602,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Stable Diffusion需要多少VRAM?',
-            a: '这取决于版本:SD 1.5仅需4GB VRAM即可运行,SDXL在舒适使用下大约需要8-12GB,SD 3.5 Medium大约需要6-10GB,SD 3.5 Large大约需要11GB(FP8)到16GB以上(FP16)。确切用量因分辨率、批处理大小以及所选界面启用的优化而异。',
+            a: '取决于版本：SD 1.5 约需 4GB 显存，SDXL 约需 8–12GB，SD 3.5 Medium 约 10GB（Stability AI 称不含文本编码器为 9.9GB），SD 3.5 Large 经 FP8 优化约需 11GB，FP16 下超过 18GB。实际占用随分辨率、批量大小和界面优化而变化。',
           },
           {
             q: '在哪里可以下载Stable Diffusion?',
-            a: '官方模型权重发布在[Hugging Face](https://huggingface.co/stabilityai)的stabilityai组织下,原始研究代码则在GitHub上的[stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion)和[stability-ai/generative-models](https://github.com/Stability-AI/generative-models)。你还需要单独安装AUTOMATIC1111、ComfyUI、InvokeAI或Fooocus等界面来加载和运行下载的权重。',
+            a: 'SD 3.5 和 SDXL 权重在 [Hugging Face](https://huggingface.co/stabilityai) 的 stabilityai 下。SD 1.5 可从社区维护的 [stable-diffusion-v1-5 仓库](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)获取。Stability AI 在 Hugging Face 上已不再列出公开的 SD 2.x 仓库。推理代码在 GitHub 的 [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)。另外还需要 AUTOMATIC1111、ComfyUI、InvokeAI 或 Fooocus 等界面。',
           },
           {
             q: 'Stable Diffusion比FLUX或Midjourney更好吗?',
-            a: '这取决于你看重什么。截至2026年,FLUX在开箱即用的写实感和提示词遵循度上通常领先,而Midjourney以最少的提示词工作量呈现独特的默认美感著称,但两者都无法在你自己的硬件上自托管。Stable Diffusion的优势在于其开放生态系统的规模——在所有本地图像模型家族中拥有最多的社区检查点、LoRA微调和ControlNet工具——再加上完全的本地控制,以及旧版本没有商业收入上限。',
+            a: '取决于你看重什么。FLUX 常因真实感和提示词遵循度被选用，Midjourney 以独特的默认风格著称但无法自行部署。FLUX 同样可本地运行。Stable Diffusion 的优势在于非常庞大的开放生态，以及旧版本没有商业收入上限。PromptQuorum 未对它们做基准对比。',
           },
           {
             q: 'SD 1.5、SDXL和SD 3.5有什么区别?',
-            a: 'SD 1.5(2022年)是最小、最轻量的版本,拥有迄今为止最大的社区检查点生态系统。SDXL(2023年)是一个更大的基础模型,专为更清晰的细节和原生1024×1024输出而构建。SD 3.5(2024年)采用更新的多模态扩散Transformer架构,文本渲染和提示词遵循度有所提升,但改用Stability AI Community License,而非1.5、2.1和SDXL使用的旧版RAIL-M许可证。',
+            a: 'SD 1.5(2022年)是最小、最轻量的版本,拥有非常庞大的社区检查点生态系统。SDXL(2023年)是一个更大的基础模型,专为更清晰的细节和原生1024×1024输出而构建。SD 3.5(2024年)采用更新的多模态扩散Transformer架构,文本渲染和提示词遵循度有所提升,但改用Stability AI Community License,而非1.5、2.1和SDXL使用的旧版RAIL-M许可证。',
           },
           {
             q: '我可以微调自己的Stable Diffusion模型吗?',
             a: '可以。基于Stable Diffusion训练LoRA(轻量级风格/主体微调)和完整的自定义检查点,是开源图像生成社区中文档最完善的工作流程之一,并有专门为此目的构建的工具支持。由此产生的微调模型会继承其训练所基于的基础模型的许可证限制。',
+          },
+          {
+            q: 'Stable Diffusion 是 LLM 吗？能和本地 LLM 配合使用吗？',
+            a: '不是。Stable Diffusion 是潜在扩散图像模型，并非大语言模型，只支持文本 LLM 的工具无法运行它的 checkpoint。但两者可以配合：本地 LLM 可以把简短想法扩写成详细的图像提示词，[Open WebUI](https://docs.openwebui.com) 可以把聊天模型连接到 AUTOMATIC1111 或 ComfyUI 来生成图像。两者都占用内存，单张 GPU 上可能需要轮流运行。',
+          },
+          {
+            q: '在本地运行 Stable Diffusion 需要什么配置？',
+            a: '首先看显卡：SD 1.5 约需 4GB 显存，SDXL 8–12GB，SD 3.5 Medium 约 10GB，SD 3.5 Large 约 11GB（FP8）或更多。checkpoint 文件约为 4.3GB（SD 1.5）、6.9GB（SDXL base）、5.1GB（SD 3.5 Medium）和 16.5GB（SD 3.5 Large），还需容纳文本编码器、LoRA 和输出图像。AUTOMATIC1111 提供 Windows、Linux 和 Apple Silicon Mac 的安装说明。',
+          },
+          {
+            q: '用 Stable Diffusion 生成内容有哪些限制？',
+            a: 'SD 1.5 和 SDXL 的 RAIL 许可列有禁止用途，例如违法或有害内容。对于 Stability AI 的技术，其[可接受使用政策](https://stability.ai/use-policy)同样适用于自行部署的权重，禁止儿童性虐待内容、未经同意的私密影像、非法色情内容以及涉及性行为或性暴力的内容等。同时须遵守当地法律。本文不构成法律意见。',
+          },
+          {
+            q: '现在还值得用 Stable Diffusion 吗？',
+            a: '如果你想本地生成并使用大量微调模型，它仍然有用：SD 1.5 可在普通显卡上运行，SDXL 有许多社区 checkpoint，SD 3.5 是 Stability AI 提供下载的最新图像模型系列。追求照片级效果时请与 FLUX 对比。PromptQuorum 未为本页做实机对比。',
           },
         ],
       },
@@ -2472,19 +2642,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Stable Diffusion赢得了本地、开放图像生成基石的地位——并不是因为某个单一版本如今是性能最强的,而是因为自2022年以来围绕它建立起来的生态系统之深厚。愿意安装AUTOMATIC1111、ComfyUI、InvokeAI或Fooocus等界面的读者,可以获得所有本地图像模型中最大的社区检查点、LoRA微调和ControlNet工具库,并完全掌控自己的硬件和数据。这种取舍是真实存在的:它不是一键应用,硬件需求随版本大幅变化,许可证也从完全开放的CreativeML Open RAIL-M(SD 1.5/2.1/SDXL)转变为按收入分级的Stability AI Community License(SD 3/3.5)——这是在任何商业部署前都值得核实的区别。想要开箱即用最佳写实感的读者也应评估FLUX;想要零配置的读者应考虑Midjourney或Adobe Firefly等云端工具。对于任何想要自行部署图像生成并受益于周边最大工具集的人来说,Stable Diffusion仍然是一个合理的起点。',
+          '凭借 2022 年以来形成的生态，Stable Diffusion 仍是本地开放权重图像生成的常见基础。安装 AUTOMATIC1111、ComfyUI、InvokeAI 或 Fooocus 等界面后，可以使用非常丰富的 checkpoint、LoRA 和 ControlNet 工具，并掌控自己的硬件和数据。代价也很实在：它不是一键应用，硬件需求随版本上升，许可从 CreativeML Open RAIL（SD 1.5/2.1/SDXL）变为与收入挂钩的 Stability AI Community License（SD 3/3.5），商用前值得核对。最看重真实感的读者也应评估 FLUX；不想做任何配置的读者可考虑 Midjourney 或 Adobe Firefly 等云端工具。对想自行部署图像生成并利用丰富工具的人来说，Stable Diffusion 是合理的起点。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — 关于SD 3和SD 3.5的Stability AI Community License的官方公告和条款。',
-          '[Stability AI — 官方网站](https://stability.ai) — 产品页面、会员等级和当前API价格。',
+          '[Stability AI：许可](https://stability.ai/license)：当前的 Community 与 Enterprise 层级。',
           '[Stable Diffusion 3.5 Large — Hugging Face上的LICENSE.md](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — Community License的完整法律文本,包括100万美元的收入门槛。',
-          '[CreativeML Open RAIL-M许可证 — CompVis/stable-diffusion GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — 涵盖SD 1.x和SD 2.x的许可证完整法律文本。',
-          '[Hugging Face上的Stability AI模型](https://huggingface.co/stabilityai) — 所有Stable Diffusion版本的官方权重。',
-          '[GitHub上的stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) — 原始研究代码仓库。',
+          '[CreativeML Open RAIL-M 许可（GitHub 上的 CompVis/stable-diffusion）](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE)：SD 1.x 许可全文。',
+          '[Hugging Face 上的 Stability AI 模型](https://huggingface.co/stabilityai)：SDXL 和 SD 3.x 官方权重。',
+          '[Stability AI：Acceptable Use Policy](https://stability.ai/use-policy)：Stability AI 技术的禁止用途。',
           '[GitHub上的stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — Stability AI当前的生成模型代码库,包括SD 3.x。',
+          '[Stability AI：Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5)：参数量、发布日期和 Medium 显存。',
+          '[NVIDIA：TensorRT 与 Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices)：SD 3.5 Large 在 FP16 与 FP8 下的显存。',
+          '[OpenAI：Deprecations](https://developers.openai.com/api/docs/deprecations)：DALL-E API 停用。',
+          '[Hugging Face 上的 FLUX.2 [klein] 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B)：Apache 2.0 许可。',
         ],
       },
       relatedReading: {
@@ -2494,6 +2668,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[本地AI图像生成对比云端:FLUX、SD 3.5、Qwen-Image对比Adobe Firefly和getimg.ai](/zh/power-local-llm/local-ai-image-generation-vs-cloud) — 关于许可证、VRAM和实际用例的本地图像模型家族更深入比较。',
           '[Real-ESRGAN评测:AI图像放大工具](/zh/power-local-llm/real-esrgan-ai-image-upscaler-review) — 一款互补的本地工具,用于放大由Stable Diffusion或其他任何模型生成的图像。',
           '[本地LLM软件目录2026](/zh/directory) — 涵盖所有平台的综合应用和工具目录。',
+          '[ComfyUI 评测](/zh/power-local-llm/comfyui-review)：运行 Stable Diffusion 等图像模型的节点式界面。',
+          '[本地 AI 图像与视频工具对比](/zh/power-local-llm/local-llm-images-video-compared)：本地生成应用概览。',
         ],
       },
     },
@@ -2501,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-03-05',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2513,7 +2689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Stable Diffusion 2026 리뷰: 버전별 실제 라이선스 조건(RAIL-M 대 Community License), SD 1.5/SDXL/SD 3.5의 VRAM 요구 사항, 다운로드 링크, FLUX·Midjourney와의 객관적 비교.',
     twitterDescription:
-      'Stable Diffusion 2026: 오픈 웨이트 모델 패밀리 해설—버전별 라이선스, 필요 VRAM, 가중치 다운로드 위치, FLUX·Midjourney·DALL-E 3와의 비교.',
+      'Stable Diffusion 2026 리뷰: 오픈 가중치 모델 제품군 해설. 버전별 라이선스, 필요 VRAM, 다운로드 경로, FLUX·Midjourney·OpenAI 이미지 생성과의 비교.',
     audience:
       '로컬 이미지 생성을 위해 Stable Diffusion을 직접 호스팅할지 고민하는 독자—필요한 UI, 버전별 라이선스, 하드웨어 요구 사항, FLUX 및 클라우드 도구와의 비교를 다룹니다.',
     readTime: '11분 읽기',
@@ -2529,10 +2705,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'stable diffusion 가중치 다운로드',
       'stable diffusion community license',
     ],
-    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev'],
+    current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion 2.1', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3 Medium', 'Stable Diffusion 3.5 Large', 'Stable Diffusion 3.5 Large Turbo', 'Stable Diffusion 3.5 Medium', 'FLUX.1 schnell', 'FLUX.1 dev', 'FLUX.2 klein 4B'],
     current_hardware_mentioned: ['4 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**Stable Diffusion은 로컬 AI 이미지 생성의 기반이 되는 오픈 웨이트 모델 패밀리입니다. 직접 호스팅은 무료이지만, 실제로 실행하려면 AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 별도의 UI가 필요합니다.** 구버전(SD 1.5, SD 2.1, SDXL)은 수익 상한이 없는 CreativeML Open RAIL-M 라이선스를 사용하며, 신버전(SD 3, SD 3.5)은 Stability AI Community License를 사용합니다. 이는 연간 매출 100만 달러 미만 조직에는 무료지만 등록이 필요하며, 그 이상은 Enterprise 라이선스가 필요합니다. 하드웨어 요구 사항은 4GB VRAM(SD 1.5)부터 16GB 이상 VRAM(SD 3.5 Large)까지 다양합니다—하드웨어 구매나 상업 프로젝트를 특정 버전에 확정하기 전에 [Stability AI](https://stability.ai)와 [Hugging Face](https://huggingface.co/stabilityai)에서 최신 조건과 파일 크기를 확인하십시오.',
+      '**Stable Diffusion은 로컬 AI 이미지 생성의 상당 부분을 뒷받침하는 오픈 가중치 모델 제품군입니다. 직접 호스팅은 무료이지만 실행하려면 별도의 UI(AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus)가 필요합니다.** SD 1.5와 SDXL은 매출 상한이 없는 CreativeML Open RAIL 라이선스를 사용합니다. SD 3와 SD 3.5는 Stability AI Community License를 사용하며, 연 매출 100만 달러 미만이면 무료(상업적 사용은 등록 필요)이고 그 이상이면 Enterprise 라이선스가 필요합니다. 필요한 VRAM은 약 4GB(SD 1.5)부터 FP8 최적화 시 약 11GB, FP16에서는 18GB 초과(SD 3.5 Large)까지입니다. 하드웨어 구매나 상업 프로젝트 전에 [Stability AI](https://stability.ai/license)와 [Hugging Face](https://huggingface.co/stabilityai)에서 최신 조건을 확인하십시오.',
     quickAnswerTop: {
       ko: {
         question: 'Stable Diffusion은 무료인가요? 로컬 실행에는 무엇이 필요한가요?',
@@ -2542,10 +2718,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '가중치와 코드는 Hugging Face와 GitHub에서 무료로 제공되며, 실행하려면 AUTOMATIC1111이나 ComfyUI 같은 UI가 필요합니다.',
           'SD 1.5, SD 2.1, SDXL은 CreativeML Open RAIL-M / RAIL++-M 라이선스를 사용합니다—상업적 이용 가능, 수익 기준 없음.',
           'SD 3, SD 3.5는 Stability AI Community License를 사용합니다—연간 매출 100만 달러 미만이면 등록 후 무료, 그 이상은 Enterprise 라이선스가 필요합니다.',
-          '하드웨어: SD 1.5는 4GB VRAM으로 실행됩니다. SDXL은 8~12GB, SD 3.5 Large는 정밀도에 따라 12~16GB 이상이 필요합니다.',
-          'Stability AI는 직접 호스팅을 원하지 않는 독자를 위해 호스팅형 API 액세스와 유료 멤버십도 별도로 판매합니다.',
+          '하드웨어: SD 1.5는 약 4GB VRAM에서 동작합니다. SDXL은 8–12GB, SD 3.5 Medium은 약 10GB, SD 3.5 Large는 약 11GB(FP8)에서 18GB 초과(FP16)가 필요합니다.',
+          'Stability AI는 직접 호스팅을 원하지 않는 사용자를 위해 API 크레딧을, 대기업에는 Enterprise 라이선스를 판매합니다.',
         ],
-        updatedDate: '2026-09-05',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -2573,9 +2749,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion은 독립 실행형 앱이 아닌 오픈 웨이트 텍스트-이미지 모델 패밀리입니다—로컬에서 실행하려면 AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 별도의 UI가 필요합니다.',
           '2022년 8월 22일, [Stability AI](https://stability.ai)와 뮌헨대학교 CompVis 연구 그룹, Runway ML이 공동으로 최초 공개했으며, 학습 데이터의 일부로 LAION-5B 이미지 데이터셋을 사용했습니다.',
           '라이선스 조건은 버전마다 다릅니다: SD 1.5/2.1/SDXL은 CreativeML Open RAIL-M / RAIL++-M 라이선스(상업적 이용 가능, 수익 상한 없음)를 사용하며, SD 3/3.5는 Stability AI Community License(연간 매출 100만 달러 미만이면 등록 후 무료, 그 이상은 Enterprise 라이선스 필요)를 사용합니다.',
-          '하드웨어 요구 사항은 버전에 따라 달라집니다: SD 1.5는 4GB VRAM으로 충분하고, SDXL은 8~12GB, SD 3.5 Large는 정밀도에 따라 약 12~16GB가 필요합니다.',
-          '해당 라이선스 하에서 직접 호스팅은 무료입니다. Stability AI는 자체 GPU가 없는 독자를 위해 호스팅형 API 크레딧과 유료 멤버십을 별도로 판매합니다.',
-          '2026년 기준 FLUX(Black Forest Labs)가 사실적 표현과 프롬프트 충실도에서 일반적으로 앞서지만, Stable Diffusion은 생태계 깊이—커뮤니티 체크포인트, LoRA, ControlNet 도구의 수—에서 여전히 앞서 있습니다.',
+          '필요한 하드웨어는 버전에 따라 늘어납니다. SD 1.5는 약 4GB VRAM, SDXL은 8–12GB, SD 3.5 Medium은 약 10GB(텍스트 인코더 제외), SD 3.5 Large는 약 11GB(FP8)에서 18GB 초과(FP16)입니다.',
+          '해당 라이선스 아래 직접 호스팅은 무료이며, GPU가 없는 사용자를 위해 Stability AI는 API 크레딧을 별도로 판매합니다.',
+          'FLUX(Black Forest Labs)는 주요 오픈 가중치 대안이며 사실적 표현 때문에 선호되는 경우가 많습니다. Stable Diffusion은 커뮤니티 checkpoint, LoRA, ControlNet 생태계가 매우 큰 편입니다. PromptQuorum은 둘을 벤치마크로 비교하지 않았습니다.',
         ],
       },
       whatIsStableDiffusion: {
@@ -2589,7 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stable Diffusion은 잠재 확산 모델(LDM)입니다. 전체 해상도의 픽셀을 직접 다루는 대신, 텍스트 프롬프트에 따라 이미지의 압축된 표현에서 노이즈를 점진적으로 제거하여 이미지를 생성합니다. 이 방식 덕분에 데이터센터급 하드웨어가 아닌 소비자용 GPU에서도 실행할 수 있습니다.',
           '이 모델은 Björn Ommer 교수가 이끄는 뮌헨대학교 CompVis(Computer Vision & Learning) 연구 그룹에서 개발했으며, Robin Rombach(이후 Stability AI 합류)와 Patrick Esser(Runway ML)가 기반이 되는 잠재 확산 아키텍처의 핵심 연구자였습니다. Stability AI는 연산 자원을 지원했고, 2022년 8월 22일 CompVis, Runway ML과 함께 첫 공개 버전을 공동으로 출시했습니다.',
           '초기 버전의 학습 데이터는 독일 비영리 단체 LAION이 구축한 대규모 공개 이미지-텍스트 데이터셋인 [LAION-5B](https://laion.ai)의 일부를 사용했습니다. 이는 Stable Diffusion뿐 아니라 대부분의 대규모 이미지 모델에 영향을 미치는, 학습 데이터 동의에 관한 진행 중인 법적·윤리적 논쟁과 관련된 중요한 지점입니다.',
-          '**중요한 점은, "Stable Diffusion"이 완성된 애플리케이션이 아니라 모델 가중치와 추론 코드를 가리킨다는 것입니다.** 실제로 프롬프트를 입력하고 이미지를 보려면 UI가 필요합니다. 가장 널리 사용되는 옵션은 [AUTOMATIC1111의 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui), [ComfyUI](https://github.com/comfy-org/ComfyUI)(노드 기반, 더 높은 제어력), [InvokeAI](https://github.com/invoke-ai/InvokeAI)(정교한 전문가용 UI), [Fooocus](https://github.com/lllyasviel/Fooocus)(단순화되어 첫 이미지까지 클릭 수가 가장 적음)입니다. PromptQuorum은 이 각 UI를 별도의 리뷰에서 다룰 예정이며, 이 글은 기반이 되는 모델 자체에 초점을 맞춥니다.',
+          '**중요한 점은 "Stable Diffusion"이 완성된 애플리케이션이 아니라 모델 가중치와 추론 코드를 가리킨다는 것입니다.** 프롬프트를 입력해 이미지를 보려면 UI가 필요합니다. 대표적인 선택지는 [AUTOMATIC1111의 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)(최신 태그 릴리스는 2025년 2월의 1.10.1), [ComfyUI](https://github.com/comfy-org/ComfyUI)(노드 기반, 세밀한 제어, 2026년 12월에도 릴리스), [InvokeAI](https://github.com/invoke-ai/InvokeAI)(전문가 지향 UI, 2026년 12월에도 릴리스), [Fooocus](https://github.com/lllyasviel/Fooocus)(간소화 버전. 관리자는 버그 수정만 하는 제한적 장기 지원 상태라고 밝힘)입니다. [AUTOMATIC1111](/ko/power-local-llm/automatic1111-review), [ComfyUI](/ko/power-local-llm/comfyui-review), [InvokeAI](/ko/power-local-llm/invokeai-review), [Fooocus](/ko/power-local-llm/fooocus-review) 리뷰도 참고하십시오. 이 글은 모델 자체를 다룹니다.',
         ],
       },
       versionHistory: {
@@ -2604,7 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '버전': 'SD 3 Medium', '출시 시기': '2024년 6월(가중치 공개)', '라이선스 계열': 'Stability AI Community License', '주요 변경 사항': '새로운 멀티모달 확산 트랜스포머(MMDiT) 아키텍처 도입, 텍스트 렌더링과 프롬프트 충실도 개선' },
           { '버전': 'SD 3.5(Large, Large Turbo, Medium)', '출시 시기': '2024년 10월', '라이선스 계열': 'Stability AI Community License', '주요 변경 사항': 'Large(80억 파라미터)는 화질과 다양성을 개선. Large Turbo는 화질 일부를 희생하고 4단계 생성 속도를 확보. Medium(25억 파라미터)은 VRAM이 적은 하드웨어를 대상으로 함' },
         ],
-        note: '버전 출시일과 파라미터 수는 Stability AI와 여러 외부 출처에서 널리 보고되고 있습니다. 기술 사양으로 인용하기 전에 [Stability AI](https://stability.ai/news)에서 정확한 수치와 신규 출시 여부를 확인하십시오. 최종 확인일: 2026-09-05.',
+        note: '버전 출시일과 파라미터 수는 Stability AI와 여러 외부 출처에서 널리 보고되고 있습니다. 기술 사양으로 인용하기 전에 [Stability AI](https://stability.ai/news)에서 정확한 수치와 신규 출시 여부를 확인하십시오.',
       },
       howToRunLocally: {
         id: 'how-to-run-locally',
@@ -2615,7 +2791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           { title: 'GPU의 VRAM을 확인합니다', whyItMatters: '원하는 버전에 충분한 VRAM이 GPU에 있는지 확인합니다(아래 하드웨어 표 참조). 이는 실제로 실행 가능한 Stable Diffusion 버전과 정밀도를 결정합니다.' },
           { title: '프런트엔드 UI를 설치합니다', whyItMatters: 'AUTOMATIC1111의 Stable Diffusion WebUI, ComfyUI, InvokeAI, Fooocus 중 하나를 다운로드합니다. Stable Diffusion 자체에는 전용 설치 프로그램이 없으므로 이 단계는 선택이 아닌 필수입니다.' },
-          { title: '모델 가중치를 다운로드합니다', whyItMatters: '원하는 특정 버전(SD 1.5, SDXL, SD 3.5 등)의 체크포인트 파일을 [Hugging Face](https://huggingface.co/stabilityai)나 Stability AI 사이트 등에서 받고, 다운로드 전에 의도한 용도에 맞는 라이선스 조건을 확인합니다.' },
+          { title: '모델 가중치를 다운로드합니다', whyItMatters: '원하는 버전의 checkpoint를 받으십시오. SD 1.5는 커뮤니티가 관리하는 [stable-diffusion-v1-5 저장소](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)에서, SDXL과 SD 3.5는 [Hugging Face의 stabilityai](https://huggingface.co/stabilityai)에서 받습니다(SD 3.5는 계정과 라이선스 동의 필요). 먼저 용도에 맞는 라이선스 조건을 확인하십시오.' },
           { title: '체크포인트를 UI의 모델 폴더에 넣습니다', whyItMatters: '각 UI는 시작 시 체크포인트를 감지하고 불러올 수 있도록 특정 디렉터리에 모델 파일이 있을 것으로 예상합니다(해당 UI 자체의 설정 가이드에 문서화되어 있습니다).' },
           { title: '프롬프트를 작성하고 생성합니다', whyItMatters: '텍스트 프롬프트를 입력하고 해상도와 샘플링 스텝을 설정한 뒤 생성합니다. 모델이 VRAM에 로드되는 동안 첫 실행은 일반적으로 더 느립니다.' },
           { title: '익숙해지면 선택적 확장 기능을 추가합니다', whyItMatters: 'LoRA(경량 스타일/피사체 미세 조정), ControlNet(포즈 및 구도 가이드), 커스텀 체크포인트는 모두 기반 모델 위에 얹는 커뮤니티 애드온이며, Stable Diffusion 자체의 일부가 아닙니다.' },
@@ -2638,9 +2814,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '이 차이는 생성된 이미지를 상업적 제품에 사용하려는 모든 사람에게 중요합니다. SD 1.5, SD 2.1, SDXL에 적용되는 이전의 CreativeML Open RAIL-M / RAIL++-M 라이선스는 수익 상한 없이 상업적 이용을 허용합니다—그 제한은 수익 기준이 아니라 용도 기준(유해하거나 불법적이거나 비인간화하는 콘텐츠 생성 금지)이며, 파생된 미세 조정 모델도 동일한 제한을 유지해야 합니다.',
           '반면 SD 3와 SD 3.5는 더 최신의 Stability AI Community License 하에서 운영됩니다. Hugging Face에 게시된 라이선스 문서에 따르면, 상업적 또는 조직적 이용에는 Stability AI 등록이 필요하며, 본인 또는 계열사가 합산하여 연간 매출 100만 달러를 초과하면 계약에 따라 부여된 라이선스가 종료되고 Stability AI에 Enterprise 라이선스를 신청해야 합니다. 이는 Stability AI의 재량에 따라 별도로 협상된 조건으로 부여됩니다.',
-          'SD 3/3.5의 비상업적·연구 목적 이용은 Community License 하에서 등록이 필요하지 않습니다. 별도로 Stability AI는 호스팅형 API와 도구를 위한 멤버십 프로그램(Non-Commercial, Professional, Enterprise)도 운영하고 있는데, 이 멤버십은 위의 직접 호스팅 라이선스 조건과는 별개의 상업적 서비스이며, 두 조건 모두 변경될 수 있습니다. 비즈니스 결정을 내리기 전에 [stability.ai](https://stability.ai)에서 최신 문구를 직접 확인하십시오.',
+          'SD 3/3.5의 비상업 및 연구 목적 사용은 Community License에서 등록이 필요 없습니다. Stability AI의 [라이선스 페이지](https://stability.ai/license)에는 Community(무료)와 Enterprise(맞춤 가격, 연 매출 100만 달러 초과 조직용) 두 단계가 있습니다. 조건은 바뀔 수 있으므로 사업 결정 전에 최신 문구를 확인하십시오.',
         ],
-        note: '라이선스 조건은 마케팅 문구가 아니라 법률 문서입니다—이 섹션은 2026-09-05 기준으로 공개된 조건을 요약한 것이며 법률 자문이 아닙니다. 상업적 배포 전에 사용하려는 버전의 실제 라이선스 파일(예: 각 모델의 Hugging Face 페이지에 있는 `LICENSE.md`)을 읽으십시오.',
+        note: '라이선스 조건은 법률 문서입니다. 이 섹션은 공개된 조건을 요약한 것이며 법률 자문이 아닙니다. 상업적 배포 전에 사용할 버전의 라이선스 파일을 읽으십시오.',
       },
       hardwareRequirements: {
         id: 'hardware-requirements',
@@ -2648,10 +2824,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['버전', '최소 VRAM', '쾌적한 VRAM', '참고 사항'],
         rows: [
-          { '버전': 'SD 1.5', '최소 VRAM': '4 GB VRAM', '쾌적한 VRAM': '8 GB VRAM', '참고 사항': '지난 10년간 출시된 대부분의 GPU에서 실행됨. 모든 버전 중 가장 큰 체크포인트/LoRA 생태계' },
+          { '버전': 'SD 1.5', '최소 VRAM': '4 GB VRAM', '쾌적한 VRAM': '8 GB VRAM', '참고 사항': '많은 일반용 GPU에서 동작(AUTOMATIC1111은 4GB 지원 안내). checkpoint와 LoRA 생태계가 매우 큼' },
           { '버전': 'SDXL 1.0', '최소 VRAM': '8 GB VRAM(메모리 최적화 적용 시)', '쾌적한 VRAM': '12~16 GB VRAM', '참고 사항': '네이티브 1024×1024 출력을 위해 설계됨. 이미지 한 장당 SD 1.5보다 느리고 무거움' },
-          { '버전': 'SD 3.5 Medium', '최소 VRAM': '약 6 GB VRAM(FP16)', '쾌적한 VRAM': '8~10 GB VRAM', '참고 사항': 'SD 3.5 중 가장 작은 변형(25억 파라미터), VRAM이 적은 하드웨어를 대상으로 함' },
-          { '버전': 'SD 3.5 Large / Large Turbo', '최소 VRAM': '약 11 GB VRAM(FP8)', '쾌적한 VRAM': '16 GB 이상 VRAM(FP16)', '참고 사항': '80억 파라미터. Large Turbo는 화질 일부를 희생하고 4단계 생성 속도를 확보함' },
+          { '버전': 'SD 3.5 Medium', '최소 VRAM': '약 10GB VRAM', '쾌적한 VRAM': '12GB 이상 VRAM', '참고 사항': '25억 파라미터. Stability AI는 텍스트 인코더 제외 9.9GB로 안내' },
+          { '버전': 'SD 3.5 Large / Large Turbo', '최소 VRAM': '약 11GB VRAM(FP8)', '쾌적한 VRAM': '18GB 초과 VRAM(FP16)', '참고 사항': '80억 파라미터. Large Turbo는 화질 일부를 희생하고 4단계 생성 속도를 확보함' },
         ],
         note: '정확한 VRAM 사용량은 해상도, 배치 크기, 정밀도(FP16 대 FP8/양자화), 그리고 사용 중인 UI에서 활성화한 최적화(예: 어텐션 슬라이싱, 모델 오프로딩)에 따라 달라집니다—이 수치는 보장이 아니라 계획을 위한 범위로 받아들이고, 해당 UI의 최신 문서를 확인하십시오.',
       },
@@ -2660,9 +2836,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '가격: 무료 직접 호스팅 vs. Stability AI 호스팅형 요금제',
         content: [
           '**Stable Diffusion을 직접 호스팅하는 것은 무료입니다—선택한 버전에 적용되는 라이선스(위 라이선스 섹션 참조)에 따라 본인의 하드웨어와 전기 요금만 부담하면 됩니다.** PromptQuorum이 확인한 바로는 가중치를 직접 다운로드하고 실행하는 데 별도의 비용이 발생하지 않으며, 로컬 오프라인 생성에는 구독이 필요하지 않습니다.',
-          'Stability AI는 자체 GPU를 운영하고 싶지 않은 독자를 위해 호스팅형 액세스를 별도로 판매합니다: 개인/연구용의 무료 Non-Commercial 등급, 자체 호스팅 상업적 이용과 호스팅형 API 액세스를 지원하는 월별 유료 Professional 등급, Community License의 수익 기준을 초과하는 대규모 조직을 위한 맞춤형 가격의 Enterprise 등급입니다. Stability AI는 또한 구독 없이 필요할 때마다 사용할 수 있는 종량제 API 크레딧도 제공합니다.',
+          'Stability AI는 호스팅 이용 수단을 별도로 판매합니다. [개발자 플랫폼](https://platform.stability.ai)의 종량제 API 크레딧과, Community License 매출 기준을 넘는 조직을 위한 Enterprise 라이선스입니다.',
         ],
-        note: 'Stability AI 멤버십 등급의 명칭과 정확한 가격은 SaaS 요금제로, 시간이 지나면서 변경됩니다—호스팅형 요금제를 예산에 반영하기 전에 [stability.ai](https://stability.ai)에서 현재 등급명과 가격을 직접 확인하십시오. 이 글은 현재 달러 금액을 추측하거나 반올림하지 않습니다.',
+        note: 'API 크레딧 가격은 바뀝니다. 예산을 잡기 전에 [platform.stability.ai](https://platform.stability.ai)에서 확인하십시오.',
       },
       vsAlternatives: {
         id: 'vs-alternatives',
@@ -2672,17 +2848,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '옵션': 'Stable Diffusion(AUTOMATIC1111/ComfyUI 경유)',
-            '가장 적합한 용도': '가장 큰 체크포인트/LoRA/ControlNet 생태계, 완전한 로컬 제어',
+            '가장 적합한 용도': '매우 큰 checkpoint/LoRA/ControlNet 생태계, 완전한 로컬 제어',
             '자체 호스팅 가능 여부': '가능—무료, 자신의 GPU 사용',
             '라이선스/비용': 'RAIL-M(SD 1.5/2.1/SDXL, 상한 없음) 또는 Community License(SD 3/3.5, 매출 100만 달러 미만 무료)',
             '핵심 트레이드오프': '별도의 UI가 필요함. 신버전은 상업적 이용 시 라이선스 등록을 요구함',
           },
           {
             '옵션': 'FLUX(Black Forest Labs)',
-            '가장 적합한 용도': '기본 설정만으로도 뛰어난 사실적 표현과 프롬프트 충실도',
+            '가장 적합한 용도': '사실적 표현과 프롬프트 준수. 작은 GPU에는 FLUX.2 [klein] 4B',
             '자체 호스팅 가능 여부': '가능—무료, 자신의 GPU 사용',
-            '라이선스/비용': 'FLUX.1 schnell은 Apache 2.0(제한 없음). FLUX dev/Kontext는 상업적 이용에 유료 라이선스가 필요함',
-            '핵심 트레이드오프': 'Stable Diffusion보다 커뮤니티 생태계가 작음. 라이선스가 변형마다 크게 다름',
+            '라이선스/비용': 'FLUX.1 schnell과 FLUX.2 [klein] 4B는 Apache 2.0, [dev]와 [klein] 9B는 비상업용',
+            '핵심 트레이드오프': 'Stable Diffusion보다 커뮤니티가 작고 변형마다 라이선스가 크게 다름',
           },
           {
             '옵션': '커뮤니티 SDXL 체크포인트(Civitai에 호스팅된 Pony Diffusion, Juggernaut XL 등의 포크)',
@@ -2699,15 +2875,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '핵심 트레이드오프': '로컬 프라이버시나 오프라인 이용 불가. 자체 호스팅이나 기반 모델 미세 조정 불가',
           },
           {
-            '옵션': 'DALL-E 3(ChatGPT/API 경유)',
-            '가장 적합한 용도': '단순한 프롬프트에 대한 뛰어난 지시 이행 능력, ChatGPT와의 통합',
+            '옵션': 'OpenAI 이미지 생성(ChatGPT/GPT Image API)',
+            '가장 적합한 용도': '간단한 지시를 잘 따름, ChatGPT에 통합',
             '자체 호스팅 가능 여부': '불가능—클라우드 전용',
-            '라이선스/비용': 'ChatGPT Plus/Pro에 포함되거나 종량제 API',
-            '핵심 트레이드오프': '오프라인 이용 불가, 미세 조정 불가, 체크포인트 생태계 없음',
+            '라이선스/비용': 'ChatGPT 요금제 또는 API 종량제',
+            '핵심 트레이드오프': '클라우드 전용, fine-tuning 불가. DALL-E 3는 2026년 5월 12일 API에서 종료',
           },
           {
             '옵션': 'Adobe Firefly',
-            '가장 적합한 용도': '기업/크리에이티브 팀을 위한 상업적으로 안전한 학습 데이터 보증',
+            '가장 적합한 용도': 'Adobe가 설명하는 라이선스 학습 데이터를 원하는 팀',
             '자체 호스팅 가능 여부': '불가능—클라우드 전용',
             '라이선스/비용': '구독제, Creative Cloud에 번들되거나 단독 제공',
             '핵심 트레이드오프': '로컬 제어나 자체 호스팅 불가. 유연성을 포기하는 대신 배상 보장과 Adobe 앱 통합을 제공',
@@ -2719,22 +2895,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Stable Diffusion이 적합한 사용자',
         items: [
-          '**가장 큰 로컬 이미지 모델 생태계를 원하는 독자.** 다른 어떤 오픈 이미지 모델도 이만큼 많은 커뮤니티 체크포인트, LoRA, ControlNet 통합을 갖추고 있지 않습니다.',
-          '**UI 설치에 거부감이 없는 독자.** AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 중 하나를 설정할 의향이 이미 있다면, Stable Diffusion은 불러올 수 있는 사전 학습된 스타일과 미세 조정 모델의 폭이 가장 넓습니다.',
-          '**완전한 로컬 제어와 프라이버시를 원하는 독자.** 다운로드 후에는 생성이 전적으로 자신의 GPU에서 이루어집니다—이미지나 프롬프트가 기기 밖으로 나가지 않습니다.',
+          '**매우 큰 로컬 이미지 모델 생태계를 원하는 사용자.** Stable Diffusion에는 커뮤니티 checkpoint, LoRA, ControlNet 연동이 많습니다.',
+          '**UI 설치에 거부감이 없는 독자.** AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 중 하나를 설정할 의향이 이미 있다면, Stable Diffusion은 불러올 수 있는 사전 학습된 스타일과 미세 조정 모델의 폭이 매우 넓습니다.',
+          '**로컬 제어와 개인정보 보호를 원하는 사용자.** 다운로드 후 생성은 본인 GPU에서 실행되며 모델이 프롬프트와 이미지를 클라우드 업체에 보내지 않습니다. 사용하는 UI와 확장 기능이 무엇을 전송하는지 확인하십시오.',
           '**연간 매출 100만 달러 미만의 소규모 사업체나 개인.** RAIL-M 라이선스를 사용하는 구버전과 등록을 통해 무료로 이용할 수 있는 SD 3/3.5의 Community License 모두, 이 규모에서는 구독 없이 상업적 이용을 허용합니다.',
-          '**자신만의 스타일을 미세 조정하고 싶은 취미 사용자나 아티스트.** Stable Diffusion의 체크포인트·LoRA 학습 생태계의 규모와 성숙도는 개인 스타일 모델을 학습시키기 위한 가장 잘 문서화된 선택지입니다.',
+          '**자신만의 스타일을 학습시키려는 취미 사용자나 아티스트.** 성숙한 checkpoint와 LoRA 학습 생태계 덕분에 자료가 풍부합니다.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Stable Diffusion이 적합하지 않은 사용자',
         items: [
-          '**설정 없는 원클릭 앱을 원하는 독자.** Stable Diffusion은 가중치와 코드일 뿐 앱이 아닙니다—먼저 별도의 UI를 설치하고 설정해야 합니다. 설정을 전혀 원하지 않는 독자는 Midjourney나 DALL-E 3 같은 클라우드 도구를 고려해야 합니다.',
-          '**VRAM이 적고 최적화에 시간을 들일 여유가 없는 독자.** SDXL과 SD 3.5 Large는 각각 8GB 이상, 12~16GB 이상의 VRAM을 요구합니다. GPU가 오래되었거나 내장형인 독자는 양자화/최적화된 빌드가 필요하거나 SD 1.5에 머물러야 하며, 그렇지 않으면 클라우드 대안을 이용해야 합니다.',
+          '**설정 없는 원클릭 앱을 원하는 사용자.** Stable Diffusion은 앱이 아니라 가중치와 코드이므로 먼저 UI를 설치하고 설정해야 합니다. 아무 설정도 원하지 않으면 Midjourney나 ChatGPT 같은 클라우드 도구를 고려하십시오.',
+          '**VRAM이 적고 최적화에 시간을 쓰기 어려운 사용자.** SDXL은 8GB 이상, SD 3.5 Large는 FP8에서도 약 11GB가 필요합니다. 구형 또는 내장 GPU라면 최적화 버전, SD 1.5, 클라우드를 검토하십시오.',
           '**연간 매출 100만 달러 기준을 초과하며 SD 3 또는 SD 3.5 이용을 계획하는 조직.** Community License는 이 기준을 초과하면 Stability AI의 Enterprise 라이선스를 요구합니다—이 협상을 예산에 반영하거나, 용도에 맞다면 RAIL-M 라이선스를 사용하는 구버전을 이용하십시오.',
-          '**최소한의 프롬프트 노력으로 최고의 사실적 표현을 원하는 독자.** 2026년 기준 커뮤니티 보고와 비교에 따르면, 기본 설정에서의 사실적 표현과 프롬프트 충실도 면에서는 일반적으로 FLUX가 기본 Stable Diffusion보다 앞서지만, 미세 조정된 Stable Diffusion 체크포인트는 특정 스타일에서 그 격차를 상당 부분 줄일 수 있습니다.',
-          '**학습 데이터 관련 소송에 대한 배상 보장이 필요한 기업 팀.** Stable Diffusion의 학습 데이터는 공개된 LAION-5B 데이터셋 등을 기반으로 합니다. 이 리스크에 대한 계약상 배상 보장이 필요한 팀은 대신 Adobe Firefly를 검토해야 합니다.',
+          '**최소한의 프롬프트 작업으로 사실적인 이미지를 원하는 사용자.** 이 용도에서는 기본 Stable Diffusion보다 FLUX를 선호하는 사용자가 많지만, 조정된 checkpoint는 특정 스타일에서 격차를 줄일 수 있습니다. PromptQuorum은 이를 측정하지 않았습니다.',
+          '**학습 데이터 관련 청구에 대한 면책이 필요한 기업 팀.** 초기 버전은 공개 데이터셋 LAION-5B를 사용했습니다. 계약상 면책이 필요하면, 대상 기업 요금제에서 Adobe가 면책을 제공하는 Adobe Firefly를 검토하십시오.',
         ],
       },
       faq: {
@@ -2743,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Stable Diffusion은 무료인가요?',
-            a: '네, 직접 호스팅은 무료입니다. 모델 가중치와 코드는 Hugging Face와 GitHub에서 무료로 다운로드할 수 있으며, 자신의 GPU에서 실행하는 데는 하드웨어와 전기 요금 외의 비용이 들지 않습니다. Stability AI는 자체 GPU가 없는 독자를 위해 호스팅형 멤버십과 종량제 API 크레딧을 별도로 판매합니다—현재 등급명과 가격은 stability.ai에서 확인하십시오.',
+            a: '직접 호스팅하면 무료입니다. 가중치는 Hugging Face에서 무료로 받을 수 있고, 본인 GPU에서 실행하는 비용은 하드웨어와 전기료뿐입니다(특히 SD 3/3.5의 상업적 사용에는 라이선스 조건이 적용됩니다). GPU가 없으면 Stability AI의 API 크레딧을 별도로 구매할 수 있습니다.',
           },
           {
             q: 'Stable Diffusion을 실행하려면 특별한 앱이 필요한가요?',
@@ -2759,23 +2935,39 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Stable Diffusion에는 VRAM이 얼마나 필요한가요?',
-            a: '버전에 따라 다릅니다. SD 1.5는 단 4GB의 VRAM으로 실행되며, SDXL은 쾌적한 이용을 위해 약 8~12GB, SD 3.5 Medium은 약 6~10GB, SD 3.5 Large는 약 11GB(FP8)에서 16GB 이상(FP16)이 필요합니다. 정확한 사용량은 해상도, 배치 크기, 선택한 UI가 활성화하는 최적화에 따라 달라집니다.',
+            a: '버전에 따라 다릅니다. SD 1.5는 약 4GB, SDXL은 약 8–12GB, SD 3.5 Medium은 약 10GB(Stability AI 기준 텍스트 인코더 제외 9.9GB), SD 3.5 Large는 FP8 최적화 시 약 11GB, FP16에서는 18GB 초과가 필요합니다. 실제 사용량은 해상도, 배치 크기, UI 최적화에 따라 달라집니다.',
           },
           {
             q: 'Stable Diffusion은 어디에서 다운로드하나요?',
-            a: '공식 모델 가중치는 stabilityai 조직 아래 [Hugging Face](https://huggingface.co/stabilityai)에 공개되어 있으며, 원본 연구 코드는 GitHub의 [stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion)과 [stability-ai/generative-models](https://github.com/Stability-AI/generative-models)에 있습니다. 다운로드한 가중치를 불러와 실행하려면 AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 별도의 UI가 추가로 필요합니다.',
+            a: 'SD 3.5와 SDXL 가중치는 [Hugging Face](https://huggingface.co/stabilityai)의 stabilityai에 있습니다. SD 1.5는 커뮤니티가 관리하는 [stable-diffusion-v1-5 저장소](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)에서 받을 수 있습니다. Stability AI는 Hugging Face에 SD 2.x 공개 저장소를 더 이상 두고 있지 않습니다. 추론 코드는 GitHub의 [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)에 있습니다. AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 UI도 필요합니다.',
           },
           {
             q: 'Stable Diffusion은 FLUX나 Midjourney보다 나은가요?',
-            a: '무엇을 중시하느냐에 따라 다릅니다. 2026년 기준 FLUX는 기본 설정에서의 사실적 표현과 프롬프트 충실도에서 일반적으로 앞서 있고, Midjourney는 최소한의 프롬프트 노력으로 독특한 기본 미학을 내는 것으로 알려져 있지만, 둘 다 자신의 하드웨어에서 자체 호스팅할 수는 없습니다. Stable Diffusion의 강점은 오픈 생태계의 규모입니다—어떤 로컬 이미지 모델 패밀리보다 많은 커뮤니티 체크포인트, LoRA 미세 조정, ControlNet 도구—그리고 완전한 로컬 제어, 구버전의 경우 상업적 수익 상한이 없다는 점입니다.',
+            a: '무엇을 중시하는지에 따라 다릅니다. FLUX는 사실성과 프롬프트 준수 때문에 선호되는 경우가 많고, Midjourney는 독특한 기본 스타일로 알려져 있지만 직접 호스팅할 수 없습니다. FLUX도 로컬에서 실행됩니다. Stable Diffusion의 장점은 매우 큰 개방형 생태계와, 이전 버전에 상업 매출 상한이 없다는 점입니다. PromptQuorum은 이들을 벤치마크로 비교하지 않았습니다.',
           },
           {
             q: 'SD 1.5, SDXL, SD 3.5의 차이는 무엇인가요?',
-            a: 'SD 1.5(2022년)는 가장 작고 가벼우며, 커뮤니티 체크포인트 생태계가 압도적으로 가장 큽니다. SDXL(2023년)은 더 선명한 디테일과 네이티브 1024×1024 출력을 위해 만들어진 더 큰 기반 모델입니다. SD 3.5(2024년)는 텍스트 렌더링과 프롬프트 충실도가 개선된 더 최신의 멀티모달 확산 트랜스포머 아키텍처를 사용하지만, 1.5, 2.1, SDXL이 사용하던 이전의 RAIL-M 라이선스 대신 Stability AI Community License로 전환되었습니다.',
+            a: 'SD 1.5(2022년)는 가장 작고 가벼우며, 커뮤니티 체크포인트 생태계가 매우 큽니다. SDXL(2023년)은 더 선명한 디테일과 네이티브 1024×1024 출력을 위해 만들어진 더 큰 기반 모델입니다. SD 3.5(2024년)는 텍스트 렌더링과 프롬프트 충실도가 개선된 더 최신의 멀티모달 확산 트랜스포머 아키텍처를 사용하지만, 1.5, 2.1, SDXL이 사용하던 이전의 RAIL-M 라이선스 대신 Stability AI Community License로 전환되었습니다.',
           },
           {
             q: '제 자신의 Stable Diffusion 모델을 미세 조정할 수 있나요?',
             a: '가능합니다. Stable Diffusion을 기반으로 LoRA(경량 스타일/피사체 미세 조정)와 완전한 커스텀 체크포인트를 학습시키는 것은 오픈소스 이미지 생성 커뮤니티에서 가장 잘 문서화된 워크플로 중 하나이며, 이를 위해 특별히 제작된 도구들이 지원합니다. 결과로 나온 미세 조정 모델은 학습에 사용된 기반 모델의 라이선스 제한을 그대로 이어받습니다.',
+          },
+          {
+            q: 'Stable Diffusion은 LLM입니까? 로컬 LLM과 함께 쓸 수 있습니까?',
+            a: '아닙니다. Stable Diffusion은 잠재 확산 이미지 모델이며 대규모 언어 모델이 아니어서, 텍스트 LLM 전용 도구로는 checkpoint를 실행할 수 없습니다. 다만 함께 사용할 수는 있습니다. 로컬 LLM이 짧은 아이디어를 상세한 이미지 프롬프트로 바꿔 주고, [Open WebUI](https://docs.openwebui.com)는 채팅 모델을 AUTOMATIC1111이나 ComfyUI에 연결해 이미지를 생성할 수 있습니다. 둘 다 메모리를 쓰므로 GPU 한 장에서는 번갈아 실행해야 할 수 있습니다.',
+          },
+          {
+            q: 'Stable Diffusion을 로컬에서 실행하려면 어떤 사양이 필요합니까?',
+            a: 'GPU가 먼저입니다. SD 1.5는 약 4GB VRAM, SDXL은 8–12GB, SD 3.5 Medium은 약 10GB, SD 3.5 Large는 약 11GB(FP8) 이상이 필요합니다. checkpoint 파일은 대략 SD 1.5 4.3GB, SDXL base 6.9GB, SD 3.5 Medium 5.1GB, SD 3.5 Large 16.5GB이며 텍스트 인코더, LoRA, 결과 이미지 공간도 필요합니다. AUTOMATIC1111은 Windows, Linux, Apple Silicon Mac 설치 방법을 안내합니다.',
+          },
+          {
+            q: 'Stable Diffusion으로 생성하는 콘텐츠에는 어떤 제한이 있습니까?',
+            a: 'SD 1.5와 SDXL의 RAIL 라이선스는 불법적이거나 유해한 콘텐츠 등 금지 용도를 정합니다. Stability AI 기술에는 직접 호스팅한 가중치에도 적용되는 [Acceptable Use Policy](https://stability.ai/use-policy)가 있으며, 아동 성착취물, 동의 없는 성적 이미지, 불법 음란물, 성행위나 성폭력 관련 콘텐츠 등을 금지합니다. 현지 법률도 적용됩니다. 이는 법률 자문이 아닙니다.',
+          },
+          {
+            q: '지금도 Stable Diffusion을 쓸 만합니까?',
+            a: '로컬에서 생성하고 많은 파인튜닝 모델을 쓰려면 여전히 유용합니다. SD 1.5는 보급형 GPU에서도 동작하고, SDXL은 커뮤니티 checkpoint가 많으며, SD 3.5는 Stability AI가 다운로드로 제공하는 최신 이미지 모델 제품군입니다. 사실적 표현이 중요하면 FLUX와 비교하십시오. PromptQuorum은 이 페이지를 위한 실기 비교를 하지 않았습니다.',
           },
         ],
       },
@@ -2783,19 +2975,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '총평',
         content:
-          'Stable Diffusion은 로컬 오픈 이미지 생성의 기반이라는 위치를 인정받을 만합니다. 이는 오늘날 어느 한 버전이 최고의 성능을 내기 때문이 아니라, 2022년 이후 그 주변에 구축된 생태계의 깊이 때문입니다. AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 UI를 설치할 의향이 있는 독자는 어떤 로컬 이미지 모델보다도 큰 커뮤니티 체크포인트, LoRA 미세 조정, ControlNet 도구 라이브러리에 접근할 수 있으며, 자신의 하드웨어와 데이터를 완전히 통제할 수 있습니다. 트레이드오프는 실재합니다. 원클릭 앱이 아니며, 하드웨어 요구 사항은 버전마다 크게 달라지고, 라이선스는 완전히 개방된 CreativeML Open RAIL-M(SD 1.5/2.1/SDXL)에서 수익에 따라 등급이 나뉘는 Stability AI Community License(SD 3/3.5)로 전환되었습니다—이는 상업적 배포 전에 확인할 가치가 있는 차이입니다. 기본 설정만으로 최고의 사실적 표현을 원하는 독자는 FLUX도 함께 평가해야 하며, 설정을 전혀 원하지 않는 독자는 Midjourney나 Adobe Firefly 같은 클라우드 도구를 고려해야 합니다. 이미지 생성을 직접 호스팅하고 주변의 가장 큰 도구 세트로부터 혜택을 얻고 싶은 모든 사람에게, Stable Diffusion은 여전히 합리적인 출발점입니다.',
+          'Stable Diffusion은 2022년 이후 형성된 생태계 덕분에 지금도 로컬 오픈 가중치 이미지 생성의 흔한 기반입니다. AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 UI를 설치하면 매우 많은 checkpoint, LoRA, ControlNet 도구를 쓰면서 하드웨어와 데이터를 직접 관리할 수 있습니다. 대가도 분명합니다. 원클릭 앱이 아니며, 필요한 하드웨어는 버전마다 늘고, 라이선스는 CreativeML Open RAIL(SD 1.5/2.1/SDXL)에서 매출 조건이 있는 Stability AI Community License(SD 3/3.5)로 바뀌었으므로 상업적 배포 전에 확인해야 합니다. 사실적 표현이 가장 중요하다면 FLUX도 평가하고, 설정을 원하지 않으면 Midjourney나 Adobe Firefly 같은 클라우드 도구를 고려하십시오. 풍부한 도구와 함께 이미지 생성을 직접 호스팅하려는 사람에게 Stable Diffusion은 합리적인 출발점입니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
           '[Stability AI — Community License](https://stability.ai/news/license-update) — SD 3와 SD 3.5에 적용되는 Stability AI Community License의 공식 발표와 조건.',
-          '[Stability AI — 공식 사이트](https://stability.ai) — 제품 페이지, 멤버십 등급, 현재 API 가격.',
+          '[Stability AI: 라이선스](https://stability.ai/license): 현재 Community 및 Enterprise 단계.',
           '[Stable Diffusion 3.5 Large — Hugging Face의 LICENSE.md](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/LICENSE.md) — 100만 달러 수익 기준을 포함한 Community License의 전체 법률 문서.',
-          '[CreativeML Open RAIL-M 라이선스 — CompVis/stable-diffusion GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) — SD 1.x와 SD 2.x를 다루는 라이선스의 전체 법률 문서.',
-          '[Hugging Face의 Stability AI 모델](https://huggingface.co/stabilityai) — 모든 Stable Diffusion 버전의 공식 가중치.',
-          '[GitHub의 stability-ai/stablediffusion](https://github.com/Stability-AI/stablediffusion) — 원본 연구 코드 저장소.',
+          '[CreativeML Open RAIL-M License(GitHub의 CompVis/stable-diffusion)](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): SD 1.x 라이선스 전문.',
+          '[Hugging Face의 Stability AI 모델](https://huggingface.co/stabilityai): SDXL 및 SD 3.x 공식 가중치.',
+          '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): Stability AI 기술의 금지 용도.',
           '[GitHub의 stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SD 3.x를 포함한 Stability AI의 현재 생성 모델 코드베이스.',
+          '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): 파라미터 수, 출시일, Medium VRAM.',
+          '[NVIDIA: TensorRT와 Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): SD 3.5 Large의 FP16 및 FP8 VRAM.',
+          '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): DALL-E API 종료.',
+          '[Hugging Face의 FLUX.2 [klein] 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B): Apache 2.0 라이선스.',
         ],
       },
       relatedReading: {
@@ -2805,6 +3001,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[로컬 AI 이미지 생성 대 클라우드: FLUX, SD 3.5, Qwen-Image 대 Adobe Firefly 및 getimg.ai](/ko/power-local-llm/local-ai-image-generation-vs-cloud) — 라이선스, VRAM, 실제 사용 사례 측면에서 로컬 이미지 모델 패밀리를 더 깊이 비교합니다.',
           '[Real-ESRGAN 리뷰: AI 이미지 업스케일러](/ko/power-local-llm/real-esrgan-ai-image-upscaler-review) — Stable Diffusion이나 다른 모델로 생성한 이미지를 업스케일링하는 보완적인 로컬 도구입니다.',
           '[로컬 LLM 소프트웨어 디렉터리 2026](/ko/directory) — 모든 플랫폼을 아우르는 종합 앱·도구 디렉터리입니다.',
+          '[ComfyUI 리뷰](/ko/power-local-llm/comfyui-review): Stable Diffusion 등 이미지 모델용 노드 기반 UI.',
+          '[로컬 AI 이미지·영상 도구 비교](/ko/power-local-llm/local-llm-images-video-compared): 로컬 생성 앱 개요.',
         ],
       },
     },
