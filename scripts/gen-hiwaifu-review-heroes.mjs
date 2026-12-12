@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Generate the 9 localized hero images for hiwaifu-review (FeatureAppPost).
 // Title comes straight from each locale block of the article; the three poster lines are hand-written per locale
-// from that block's own content (cloud app, ~10 million characters, 18+ rating). No numeric hardware chip: HiWaifu is a cloud app.
+// from that block's own content (cloud app, large character library, adult rating). No numeric hardware chip: HiWaifu is a cloud app.
 // Needs the dev server: npx next dev --webpack --port 3441
 import fs from 'fs'
 import path from 'path'
@@ -21,15 +21,15 @@ const FOOTER = {
   zh: 'PromptQuorum 指南', ar: 'دليل PromptQuorum', ko: 'PromptQuorum 가이드',
 }
 const HIGHLIGHTS = {
-  en: ['Cloud app, not local', '10 million community characters', 'Rated 18+'],
-  de: ['Cloud-App, nicht lokal', '10 Mio. Community-Charaktere', 'Ab 18 Jahren'],
-  fr: ['Appli cloud, pas locale', '10 millions de personnages', 'Classée 18+'],
-  ja: ['クラウド型、ローカル不可', '約1,000万体のキャラ', '18歳以上'],
-  zh: ['云端应用，非本地', '约1000万个社区角色', '18+分级'],
-  es: ['App en la nube, no local', '10 millones de personajes', 'Clasificada 18+'],
-  pt: ['App na nuvem, não local', '10 milhões de personagens', 'Classificado 18+'],
-  ar: ['تطبيق سحابي لا محلي', '10 ملايين شخصية مجتمعية', 'تصنيف +18'],
-  ko: ['클라우드 앱, 로컬 아님', '약 1,000만 커뮤니티 캐릭터', '18세 이상'],
+  en: ['Cloud app, not local', 'Thousands of characters', 'Rated 18+'],
+  de: ['Cloud-App, nicht lokal', 'Tausende Charaktere', 'Ab 18 Jahren'],
+  fr: ['Appli cloud, pas locale', 'Des milliers de personnages', 'Classée 18+'],
+  ja: ['クラウド型、ローカル不可', '数千体のキャラ', '18歳以上'],
+  zh: ['云端应用，非本地', '数千个社区角色', '18+分级'],
+  es: ['App en la nube, no local', 'Miles de personajes', 'Clasificada 18+'],
+  pt: ['App na nuvem, não local', 'Milhares de personagens', 'Classificado 18+'],
+  ar: ['تطبيق سحابي لا محلي', 'آلاف الشخصيات', 'تصنيف +18'],
+  ko: ['클라우드 앱, 로컬 아님', '수천 개의 캐릭터', '18세 이상'],
 }
 
 function loadArticle() {
