@@ -15,3 +15,124 @@
 - ما أحدث إصدار من OpenCode؟
 - أحدث إصدار من OpenCode على GitHub هو 2.5.1، نُشر في 9 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/sst/opencode/releases/tag/v2.5.1) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 프로젝트의 [Releases 페이지](https://github.com/sst/opencode/releases/tag/v2.5.1)에 따르면 GitHub의 OpenCode 최신 릴리스는 2026년 12월 9일에 공개된 2.5.1입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- Latest GitHub release: v2.5.1, published 2026-12-09; opencode.ai calls v2 its current version, and the v1 line (`opencode-ai` on npm, latest 1.19.6) is still published in parallel
+- In the v2 docs, OpenCode discovers Ollama, LM Studio and vLLM models automatically at their default local addresses, and a custom address is set through `settings.baseURL`; the manual `provider` block shown below follows the v1 docs
+- **OpenCode is published as two parallel lines: v1 (npm package `opencode-ai`, latest 1.19.6) and v2 (npm package `@opencode/cli`, latest 2.5.1), per the npm registry.** GitHub marks v2.5.1, released 2026-12-09, as the latest release, and opencode.ai describes v2 as the current version.
+- Documentation is split as well: [opencode.ai/docs](https://opencode.ai/docs) now serves the v2 docs and the v1 docs live at [opencode.ai/v1/docs](https://opencode.ai/v1/docs); the provider examples in this review come from the v1 docs
+- Migration: opencode.ai\'s [Migrate from V1](https://opencode.ai/docs/migrate-v1/) guide lists three breaking changes (plugin API, server API and clients, terminal client configuration) and says the two lines are no longer installed side by side by default
+- opencode.ai/desktop also lists Windows and Linux ARM64 builds, and opencode.ai describes a mobile app and an SDK alongside the desktop and terminal apps
+- They are two published lines. v1 installs from `opencode.ai/install` or the `opencode-ai` npm package (latest 1.19.6); v2 installs from `opencode.ai/v2/install` or the `@opencode/cli` package (latest 2.5.1). The README does not describe functional differences, so check the docs for the line you inst
+- The latest release of OpenCode on GitHub is 2.5.1, published on 9 December 2026, according to the [project Releases page](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) (checked 12 December 2026). PromptQuorum has not tested this version.
+- What is OpenCode Go and what does it cost?
+- OpenCode Go is a subscription to open-weight models in OpenCode Console: $10/month for Go and $40/month for Go Plus, per [opencode.ai/llms.txt](https://opencode.ai/llms.txt). It is optional, because the agent itself is free. PromptQuorum has not tested it.
+- https://opencode.ai/v1/docs/providers
+- Neuestes GitHub-Release: v2.5.1, veröffentlicht am 2026-12-09; opencode.ai bezeichnet v2 als aktuelle Version, und die v1-Linie (`opencode-ai` auf npm, aktuell 1.19.6) wird parallel weiter veröffentlicht
+- In der v2-Dokumentation erkennt OpenCode Modelle von Ollama, LM Studio und vLLM automatisch an deren lokalen Standardadressen, und eine abweichende Adresse wird über `settings.baseURL` gesetzt; der unten gezeigte manuelle `provider`-Block folgt der v1-Dokumentation
+- **OpenCode wird in zwei parallelen Linien veröffentlicht: v1 (npm-Paket `opencode-ai`, aktuell 1.19.6) und v2 (npm-Paket `@opencode/cli`, aktuell 2.5.1), laut npm-Registry.** GitHub markiert v2.5.1 vom 2026-12-09 als neuestes Release, und opencode.ai beschreibt v2 als die aktuelle Version.
+- Auch die Dokumentation ist getrennt: [opencode.ai/docs](https://opencode.ai/docs) zeigt jetzt die v2-Dokumentation, die v1-Dokumentation liegt unter [opencode.ai/v1/docs](https://opencode.ai/v1/docs); die Anbieter-Beispiele in dieser Review stammen aus der v1-Dokumentation
+- Migration: Die Anleitung [Migrate from V1](https://opencode.ai/docs/migrate-v1/) von opencode.ai nennt drei Breaking Changes (Plugin-API, Server-API und Clients, Konfiguration des Terminal-Clients) und weist darauf hin, dass beide Linien standardmäßig nicht mehr parallel installiert werden
+- opencode.ai/desktop nennt zusätzlich ARM64-Builds für Windows und Linux, und opencode.ai beschreibt neben den Desktop- und Terminal-Apps eine Mobile-App und ein SDK
+- Es sind zwei veröffentlichte Linien. v1 wird über `opencode.ai/install` oder das npm-Paket `opencode-ai` installiert (aktuell 1.19.6); v2 über `opencode.ai/v2/install` oder das Paket `@opencode/cli` (aktuell 2.5.1). Das README beschreibt keine funktionalen Unterschiede; prüfen Sie daher die Dokument
+- Die neueste Version von OpenCode auf GitHub ist 2.5.1, veröffentlicht am 9. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet.
+- Was ist OpenCode Go und was kostet es?
+- OpenCode Go ist ein Abonnement für Open-Weight-Modelle in der OpenCode Console: 10 $/Monat für Go und 40 $/Monat für Go Plus, laut [opencode.ai/llms.txt](https://opencode.ai/llms.txt). Es ist optional, denn der Agent selbst ist kostenlos. PromptQuorum hat es nicht getestet.
+- https://opencode.ai/v1/docs/providers
+- Dernière release GitHub : v2.5.1, publiée le 2026-12-09 ; opencode.ai présente v2 comme sa version actuelle, et la ligne v1 (`opencode-ai` sur npm, dernière version 1.19.6) continue d\'être publiée en parallèle
+- Dans la documentation v2, OpenCode détecte automatiquement les modèles d\'Ollama, de LM Studio et de vLLM à leurs adresses locales par défaut, et une adresse personnalisée se définit via `settings.baseURL` ; le bloc `provider` manuel présenté plus bas suit la documentation v1
+- **OpenCode est publié en deux lignes parallèles : v1 (paquet npm `opencode-ai`, dernière version 1.19.6) et v2 (paquet npm `@opencode/cli`, dernière version 2.5.1), d\'après le registre npm.** GitHub désigne v2.5.1, publiée le 2026-12-09, comme la dernière release, et opencode.ai décrit v2 comme la 
+- La documentation est elle aussi séparée : [opencode.ai/docs](https://opencode.ai/docs) sert désormais la documentation v2, et celle de v1 se trouve sur [opencode.ai/v1/docs](https://opencode.ai/v1/docs) ; les exemples de fournisseurs de cette revue proviennent de la documentation v1
+- Migration : le guide [Migrate from V1](https://opencode.ai/docs/migrate-v1/) d\'opencode.ai liste trois changements incompatibles (API des plugins, API serveur et clients, configuration du client terminal) et indique que les deux lignes ne s\'installent plus côte à côte par défaut
+- opencode.ai/desktop indique aussi des versions ARM64 pour Windows et Linux, et opencode.ai présente une application mobile et un SDK en plus des applications de bureau et de terminal
+- Ce sont deux lignes publiées. v1 s\'installe via `opencode.ai/install` ou le paquet npm `opencode-ai` (dernière version 1.19.6) ; v2 via `opencode.ai/v2/install` ou le paquet `@opencode/cli` (dernière version 2.5.1). Le README ne décrit pas de différences fonctionnelles : consultez la documentation 
+- La dernière version de OpenCode sur GitHub est la 2.5.1, publiée le 9 décembre 2026, selon la [page des Releases du projet](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version.
+- Qu\'est-ce qu\'OpenCode Go et combien coûte-t-il ?
+- OpenCode Go est un abonnement à des modèles open-weight dans la console OpenCode : 10 $/mois pour Go et 40 $/mois pour Go Plus, d\'après [opencode.ai/llms.txt](https://opencode.ai/llms.txt). Il est facultatif, car l\'agent lui-même est gratuit. PromptQuorum ne l\'a pas testé.
+- https://opencode.ai/v1/docs/providers
+- Última release de GitHub: v2.5.1, publicada el 2026-12-09; opencode.ai presenta v2 como su versión actual, y la línea v1 (`opencode-ai` en npm, última 1.19.6) se sigue publicando en paralelo
+- En la documentación de v2, OpenCode detecta automáticamente los modelos de Ollama, LM Studio y vLLM en sus direcciones locales por defecto, y una dirección personalizada se define con `settings.baseURL`; el bloque `provider` manual que se muestra abajo sigue la documentación de v1
+- **OpenCode se publica en dos líneas paralelas: v1 (paquete npm `opencode-ai`, última 1.19.6) y v2 (paquete npm `@opencode/cli`, última 2.5.1), según el registro de npm.** GitHub marca v2.5.1, publicada el 2026-12-09, como la última release, y opencode.ai describe v2 como la versión actual.
+- La documentación también está separada: [opencode.ai/docs](https://opencode.ai/docs) ahora sirve la documentación de v2 y la de v1 está en [opencode.ai/v1/docs](https://opencode.ai/v1/docs); los ejemplos de proveedores de esta reseña proceden de la documentación de v1
+- Migración: la guía [Migrate from V1](https://opencode.ai/docs/migrate-v1/) de opencode.ai enumera tres cambios incompatibles (API de plugins, API del servidor y clientes, configuración del cliente de terminal) e indica que las dos líneas ya no se instalan en paralelo por defecto
+- opencode.ai/desktop también indica versiones ARM64 para Windows y Linux, y opencode.ai describe una app móvil y un SDK junto a las apps de escritorio y de terminal
+- Son dos líneas publicadas. v1 se instala desde `opencode.ai/install` o el paquete npm `opencode-ai` (última 1.19.6); v2 desde `opencode.ai/v2/install` o el paquete `@opencode/cli` (última 2.5.1). El README no describe diferencias funcionales, así que consulta la documentación de la línea que instale
+- La última versión de OpenCode en GitHub es la 2.5.1, publicada el 9 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión.
+- ¿Qué es OpenCode Go y cuánto cuesta?
+- OpenCode Go es una suscripción a modelos de pesos abiertos en la consola de OpenCode: 10 $/mes por Go y 40 $/mes por Go Plus, según [opencode.ai/llms.txt](https://opencode.ai/llms.txt). Es opcional, porque el agente en sí es gratuito. PromptQuorum no lo ha probado.
+- https://opencode.ai/v1/docs/providers
+- Release mais recente no GitHub: v2.5.1, publicada em 2026-12-09; o opencode.ai apresenta a v2 como sua versão atual, e a linha v1 (`opencode-ai` no npm, mais recente 1.19.6) continua sendo publicada em paralelo
+- Na documentação da v2, o OpenCode descobre automaticamente os modelos do Ollama, do LM Studio e do vLLM em seus endereços locais padrão, e um endereço personalizado é definido por `settings.baseURL`; o bloco `provider` manual mostrado abaixo segue a documentação da v1
+- **O OpenCode é publicado em duas linhas paralelas: v1 (pacote npm `opencode-ai`, mais recente 1.19.6) e v2 (pacote npm `@opencode/cli`, mais recente 2.5.1), segundo o registro do npm.** O GitHub marca a v2.5.1, publicada em 2026-12-09, como a release mais recente, e o opencode.ai descreve a v2 como 
+- A documentação também é separada: [opencode.ai/docs](https://opencode.ai/docs) agora serve a documentação da v2, e a da v1 fica em [opencode.ai/v1/docs](https://opencode.ai/v1/docs); os exemplos de provedores desta análise vêm da documentação da v1
+- Migração: o guia [Migrate from V1](https://opencode.ai/docs/migrate-v1/) do opencode.ai lista três mudanças incompatíveis (API de plugins, API do servidor e clientes, configuração do cliente de terminal) e informa que as duas linhas não são mais instaladas lado a lado por padrão
+- opencode.ai/desktop também lista builds ARM64 para Windows e Linux, e o opencode.ai descreve um app mobile e um SDK ao lado dos apps de desktop e de terminal
+- São duas linhas publicadas. A v1 é instalada por `opencode.ai/install` ou pelo pacote npm `opencode-ai` (mais recente 1.19.6); a v2 por `opencode.ai/v2/install` ou pelo pacote `@opencode/cli` (mais recente 2.5.1). O README não descreve diferenças funcionais; consulte a documentação da linha que você
+- A versão mais recente do OpenCode no GitHub é a 2.5.1, publicada em 9 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão.
+- O que é o OpenCode Go e quanto custa?
+- O OpenCode Go é uma assinatura de modelos de pesos abertos no console do OpenCode: US$ 10/mês para o Go e US$ 40/mês para o Go Plus, segundo [opencode.ai/llms.txt](https://opencode.ai/llms.txt). Ele é opcional, porque o agente em si é gratuito. A PromptQuorum não o testou.
+- https://opencode.ai/v1/docs/providers
+- 最新のGitHubリリース:v2.5.1(2026-12-09公開)。opencode.aiはv2を現行バージョンとしており、v1系統(npmの`opencode-ai`、最新は1.19.6)も並行して公開されています
+- v2のドキュメントでは、OpenCodeはOllama、LM Studio、vLLMのモデルをデフォルトのローカルアドレスで自動的に検出し、独自のアドレスは`settings.baseURL`で指定します。以下に示す手動の`provider`ブロックはv1のドキュメントに沿ったものです
+- **OpenCodeは2つの系統が並行して公開されています。v1(npmパッケージ`opencode-ai`、最新は1.19.6)とv2(npmパッケージ`@opencode/cli`、最新は2.5.1)です(npmレジストリによる)。** GitHubは2026-12-09公開のv2.5.1を最新リリースとしており、opencode.aiはv2を現行バージョンとしています。
+- ドキュメントも分かれています。[opencode.ai/docs](https://opencode.ai/docs)は現在v2のドキュメントで、v1のドキュメントは[opencode.ai/v1/docs](https://opencode.ai/v1/docs)にあります。本レビューのプロバイダー例はv1のドキュメントのものです
+- 移行:opencode.aiの[Migrate from V1](https://opencode.ai/docs/migrate-v1/)ガイドは、3つの破壊的変更(プラグインAPI、サーバーAPIとクライアント、ターミナルクライアントの設定)を挙げ、2つの系統はデフォルトでは並べてインストールされなくなったと説明しています
+- opencode.ai/desktopにはWindowsとLinuxのARM64ビルドも掲載されており、opencode.aiはデスクトップアプリとターミナルアプリに加えて、モバイルアプリとSDKも紹介しています
+- 公開されている2つの系統です。v1は`opencode.ai/install`またはnpmパッケージ`opencode-ai`(最新は1.19.6)から、v2は`opencode.ai/v2/install`またはパッケージ`@opencode/cli`(最新は2.5.1)からインストールします。READMEには機能面の違いが記載されていないため、インストールする系統のドキュメントを確認してください。
+- プロジェクトの[Releasesページ](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)によれば、GitHub上のOpenCodeの最新リリースは2.5.1で、2026年12月9日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。
+- OpenCode Goは、OpenCode Console上のオープンウェイトモデルのサブスクリプションで、Goは月額$10、Go Plusは月額$40です([opencode.ai/llms.txt](https://opencode.ai/llms.txt)による)。エージェント自体は無料のため、利用は任意です。PromptQuorumはテストしていません。
+- https://opencode.ai/v1/docs/providers
+- 最新 GitHub release：v2.5.1，发布于 2026-12-09；opencode.ai 将 v2 称为当前版本，v1 版本线（npm 上的 `opencode-ai`，最新为 1.19.6）仍在并行发布
+- 在 v2 文档中，OpenCode 会在默认的本地地址自动发现 Ollama、LM Studio 和 vLLM 的模型，自定义地址通过 `settings.baseURL` 设置；下方展示的手动 `provider` 配置块遵循 v1 文档
+- **OpenCode 以两条并行的版本线发布：v1（npm 包 `opencode-ai`，最新为 1.19.6）和 v2（npm 包 `@opencode/cli`，最新为 2.5.1），数据来自 npm 注册表。** GitHub 将 2026-12-09 发布的 v2.5.1 标为最新 release，opencode.ai 则将 v2 称为当前版本。
+- 文档也是分开的：[opencode.ai/docs](https://opencode.ai/docs) 现在提供 v2 文档，v1 文档位于 [opencode.ai/v1/docs](https://opencode.ai/v1/docs)；本评测中的提供方示例来自 v1 文档
+- 迁移：opencode.ai 的 [Migrate from V1](https://opencode.ai/docs/migrate-v1/) 指南列出了三项破坏性变更（插件 API、服务器 API 与客户端、终端客户端配置），并说明两条版本线默认不再并排安装
+- opencode.ai/desktop 还列出了 Windows 和 Linux 的 ARM64 版本，opencode.ai 除桌面应用和终端应用外，还介绍了移动应用和 SDK
+- 它们是两条已发布的版本线。v1 通过 `opencode.ai/install` 或 npm 包 `opencode-ai` 安装（最新为 1.19.6）；v2 通过 `opencode.ai/v2/install` 或包 `@opencode/cli` 安装（最新为 2.5.1）。README 没有说明功能上的差异，请查看你所安装版本线的文档。
+- 根据项目的[Releases页面](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)，OpenCode在GitHub上的最新版本为2.5.1，发布于2026年12月9日（2026年12月12日核对）。PromptQuorum未测试此版本。
+- OpenCode Go 是 OpenCode Console 中开放权重模型的订阅服务：Go 为每月 $10，Go Plus 为每月 $40（来自 [opencode.ai/llms.txt](https://opencode.ai/llms.txt)）。由于智能体本身免费，该订阅是可选的。PromptQuorum 未测试过它。
+- https://opencode.ai/v1/docs/providers
+- أحدث إصدار على GitHub: v2.5.1، نُشر في 2026-12-09؛ ويصف opencode.ai الخط v2 بأنه الإصدار الحالي، ولا يزال الخط v1 (حزمة `opencode-ai` على npm، أحدث إصدار 1.19.6) يُنشر بالتوازي
+- في وثائق v2، يكتشف OpenCode تلقائيًا نماذج Ollama وLM Studio وvLLM على عناوينها المحلية الافتراضية، ويُحدَّد أي عنوان مخصص عبر `settings.baseURL`؛ أما كتلة `provider` اليدوية المعروضة أدناه فتتبع وثائق v1
+- **يُنشر OpenCode في خطّين متوازيين: v1 (حزمة npm باسم `opencode-ai`، أحدث إصدار 1.19.6) وv2 (حزمة npm باسم `@opencode/cli`، أحدث إصدار 2.5.1)، بحسب سجل npm.** ويعدّ GitHub الإصدار v2.5.1 المنشور في 2026-12-09 أحدث إصدار، ويصف opencode.ai الخط v2 بأنه الإصدار الحالي.
+- الوثائق منفصلة أيضًا: يقدّم [opencode.ai/docs](https://opencode.ai/docs) الآن وثائق v2، بينما توجد وثائق v1 على [opencode.ai/v1/docs](https://opencode.ai/v1/docs)؛ وأمثلة المزوّدين في هذه المراجعة مأخوذة من وثائق v1
+- الانتقال: يذكر دليل [Migrate from V1](https://opencode.ai/docs/migrate-v1/) على opencode.ai ثلاثة تغييرات غير متوافقة (واجهة الإضافات البرمجية، وواجهة الخادم وعملاؤه، وإعداد عميل الطرفية)، ويوضح أن الخطّين لم يعودا يُثبَّتان جنبًا إلى جنب افتراضيًا
+- يعرض opencode.ai/desktop أيضًا إصدارات ARM64 لنظامي Windows وLinux، ويصف opencode.ai تطبيقًا للجوال وحزمة SDK إلى جانب تطبيقي سطح المكتب والطرفية
+- هما خطّان منشوران. يُثبَّت v1 من `opencode.ai/install` أو حزمة npm باسم `opencode-ai` (أحدث إصدار 1.19.6)؛ ويُثبَّت v2 من `opencode.ai/v2/install` أو حزمة `@opencode/cli` (أحدث إصدار 2.5.1). لا يصف README فروقًا وظيفية، لذا راجع وثائق الخط الذي تثبّته.
+- أحدث إصدار من OpenCode على GitHub هو 2.5.1، نُشر في 9 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
+- ما هو OpenCode Go وكم يكلّف؟
+- OpenCode Go اشتراك في نماذج مفتوحة الأوزان ضمن OpenCode Console: 10 دولارات شهريًا لخطة Go و40 دولارًا شهريًا لخطة Go Plus، بحسب [opencode.ai/llms.txt](https://opencode.ai/llms.txt). وهو اختياري لأن الوكيل نفسه مجاني. لم تختبره PromptQuorum.
+- https://opencode.ai/v1/docs/providers
+- 최신 GitHub 릴리스: v2.5.1(2026-12-09 배포). opencode.ai는 v2를 현재 버전으로 소개하며, v1 계열(npm의 `opencode-ai`, 최신 1.19.6)도 나란히 배포됩니다
+- v2 문서에서 OpenCode는 Ollama, LM Studio, vLLM의 모델을 기본 로컬 주소에서 자동으로 찾아내며, 다른 주소는 `settings.baseURL`로 지정합니다. 아래에 나오는 수동 `provider` 블록은 v1 문서를 따른 것입니다
+- **OpenCode는 두 개의 계열로 나란히 배포됩니다. v1(npm 패키지 `opencode-ai`, 최신 1.19.6)과 v2(npm 패키지 `@opencode/cli`, 최신 2.5.1)입니다(npm 레지스트리 기준).** GitHub는 2026-12-09에 배포된 v2.5.1을 최신 릴리스로 표시하며, opencode.ai는 v2를 현재 버전으로 설명합니다.
+- 문서도 나뉘어 있습니다. [opencode.ai/docs](https://opencode.ai/docs)는 이제 v2 문서를 제공하고, v1 문서는 [opencode.ai/v1/docs](https://opencode.ai/v1/docs)에 있습니다. 이 리뷰의 제공업체 예시는 v1 문서에서 가져왔습니다
+- 마이그레이션: opencode.ai의 [Migrate from V1](https://opencode.ai/docs/migrate-v1/) 가이드는 세 가지 호환되지 않는 변경 사항(플러그인 API, 서버 API와 클라이언트, 터미널 클라이언트 설정)을 나열하며, 두 계열은 기본적으로 더 이상 나란히 설치되지 않는다고 안내합니다
+- opencode.ai/desktop에는 Windows와 Linux용 ARM64 빌드도 나와 있으며, opencode.ai는 데스크톱 앱과 터미널 앱 외에 모바일 앱과 SDK도 소개합니다
+- 배포되는 두 계열입니다. v1은 `opencode.ai/install` 또는 npm 패키지 `opencode-ai`(최신 1.19.6)로, v2는 `opencode.ai/v2/install` 또는 패키지 `@opencode/cli`(최신 2.5.1)로 설치합니다. README에는 기능상의 차이가 설명되어 있지 않으므로, 설치하려는 계열의 문서를 확인하시기 바랍니다.
+- 프로젝트의 [Releases 페이지](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)에 따르면 GitHub의 OpenCode 최신 릴리스는 2026년 12월 9일에 공개된 2.5.1입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- OpenCode Go는 무엇이며 가격은 얼마인가요?
+- OpenCode Go는 OpenCode Console의 오픈 웨이트 모델 구독으로, Go는 월 $10, Go Plus는 월 $40입니다([opencode.ai/llms.txt](https://opencode.ai/llms.txt) 기준). 에이전트 자체는 무료이므로 선택 사항입니다. PromptQuorum은 테스트하지 않았습니다.
+- https://opencode.ai/v1/docs/providers
+
+## 2026-12-12 (vs HEAD~1)
+- Which local models work with OpenCode?
+- OpenCode\'s docs do not name a best local model. They show discovered examples such as `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, and `ollama pull qwen3:8b` for Ollama ([models docs](https://opencode.ai/docs/models), [providers docs](https://open
+- Welche lokalen Modelle funktionieren mit OpenCode?
+- Die OpenCode-Dokumentation nennt kein bestes lokales Modell. Sie zeigt erkannte Beispiele wie `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct` sowie `ollama pull qwen3:8b` für Ollama ([Modell-Doku](https://opencode.ai/docs/models), [Provider-Doku](https
+- Quelle est la dernière version d\'OpenCode ?
+- La dernière version d\'OpenCode sur GitHub est la 2.5.1, publiée le 9 décembre 2026, selon la [page des Releases du projet](https://github.com/anomalyco/opencode/releases/tag/v2.5.1). PromptQuorum n'a pas testé cette version.
+- Quels modèles locaux fonctionnent avec OpenCode ?
+- La documentation d\'OpenCode ne désigne aucun meilleur modèle local. Elle montre des exemples détectés comme `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, ainsi que `ollama pull qwen3:8b` pour Ollama ([doc des modèles](https://opencode.ai/docs/model
+- ¿Qué modelos locales funcionan con OpenCode?
+- La documentación de OpenCode no nombra un mejor modelo local. Muestra ejemplos detectados como `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, y `ollama pull qwen3:8b` para Ollama ([doc de modelos](https://opencode.ai/docs/models), [doc de proveedores
+- Quais modelos locais funcionam com o OpenCode?
+- A documentação do OpenCode não indica um melhor modelo local. Ela mostra exemplos descobertos como `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`, e `ollama pull qwen3:8b` para o Ollama ([doc de modelos](https://opencode.ai/docs/models), [doc de prove
+- OpenCodeで使えるローカルモデルは何ですか？
+- OpenCodeのドキュメントは、最適なローカルモデルを示していません。自動検出される例として `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`、およびOllama向けの `ollama pull qwen3:8b` が示されています([モデルのドキュメント](https://opencode.ai/docs/models)、[プロバイダーのドキュメント](https://opencode.ai/docs/providers))。OpenCodeはOll
+- 根据项目的 [Releases 页面](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)，OpenCode 在 GitHub 上的最新版本为 2.5.1，发布于 2026 年 12 月 9 日。PromptQuorum 未测试过此版本。
+- OpenCode 文档没有指明最佳本地模型。文档给出的自动发现示例包括 `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`，以及 Ollama 的 `ollama pull qwen3:8b`（[模型文档](https://opencode.ai/docs/models)、[提供商文档](https://opencode.ai/docs/providers)）。OpenCode 会从 Ollama 和 LM Studio 读取上下文、视觉和工具调用能力，因
+- ما النماذج المحلية التي تعمل مع OpenCode؟
+- لا تذكر وثائق OpenCode أفضل نموذج محلي. فهي تعرض أمثلة تُكتشف تلقائيًا مثل `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`، و`ollama pull qwen3:8b` لـ Ollama ([وثائق النماذج](https://opencode.ai/docs/models)، [وثائق المزوّدين](https://opencode.ai/docs/
+- OpenCode에서 사용할 수 있는 로컬 모델은 무엇인가요?
+- OpenCode 문서는 최고의 로컬 모델을 지정하지 않습니다. 자동 검색되는 예시로 `ollama/gemma3:4b`, `lmstudio/google/gemma-4-26b-a4b`, `vllm/Qwen/Qwen3-Coder-30B-A3B-Instruct`가 나오고, Ollama용으로 `ollama pull qwen3:8b`가 안내됩니다([모델 문서](https://opencode.ai/docs/models), [프로바이더 문서](https://opencode.ai/docs/providers)). OpenCode는 Ollama와 LM

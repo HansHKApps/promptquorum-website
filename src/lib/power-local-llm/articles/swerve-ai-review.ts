@@ -325,6 +325,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Yes. The privacy notice on getswerve.com now shows November 23, 2026 as its last-updated date, newer than the June 19, 2026 version this review first covered. It still lists ad networks and AI platforms among the third parties that receive personal information and still names no AI provider. The Safety Center page still shows May 25, 2026.',
           },
           {
+            q: 'Does Swerve AI allow NSFW content or have a filter?',
+            a: 'The App Store rates Swerve 18+ and lists frequent sexual content or nudity in its age-rating details, while the terms say the app does not permit overtly sexual or pornographic material and allows romantic themes between adult characters only if they stay non-explicit. This review did not test how strictly the app enforces this, so it does not rate its filter.',
+          },
+          {
             q: 'Who makes Swerve and where is the company based?',
             a: 'Swerve is published by MSPW Labs, Inc. The privacy notice and terms give an address in Palo Alto, California, and the website\'s about page names Y Combinator. Those are the company\'s own statements; this review did not verify funding or ownership.',
           },
@@ -674,6 +678,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Ja. Der Datenschutzhinweis auf getswerve.com nennt jetzt den 23. November 2026 als Datum der letzten Aktualisierung, neuer als die Fassung vom 19. Juni 2026, auf der diese Rezension zuerst beruhte. Er nennt weiterhin Werbenetzwerke und KI-Plattformen unter den Dritten, die personenbezogene Daten erhalten, und nennt weiterhin keinen KI-Anbieter. Die Seite des Safety Centers zeigt weiterhin den 25. Mai 2026.',
           },
           {
+            q: 'Erlaubt Swerve AI NSFW-Inhalte oder hat es einen Filter?',
+            a: 'Der App Store stuft Swerve ab 18 Jahren ein und nennt in den Altersangaben häufige sexuelle Inhalte oder Nacktheit; die Nutzungsbedingungen besagen dagegen, dass die App offen sexuelles oder pornografisches Material nicht zulässt und romantische Themen zwischen erwachsenen Figuren nur erlaubt, wenn sie nicht explizit bleiben. Diese Rezension hat nicht getestet, wie streng das durchgesetzt wird, und bewertet den Filter deshalb nicht.',
+          },
+          {
             q: 'Wer steckt hinter Swerve und wo sitzt das Unternehmen?',
             a: 'Swerve wird von MSPW Labs, Inc. herausgegeben. Datenschutzhinweis und Nutzungsbedingungen nennen eine Adresse in Palo Alto, Kalifornien, und die Über-uns-Seite der Website nennt Y Combinator. Das sind eigene Angaben des Unternehmens; Finanzierung und Eigentumsverhältnisse hat diese Rezension nicht geprüft.',
           },
@@ -799,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Version testée : 1.35.0, telle qu’affichée sur la [fiche App Store](https://apps.apple.com/fr/app/swerve-ai-chat-stories/id6754301136).',
+          'Version examinée : 1.35.0, telle qu’affichée sur la [fiche App Store](https://apps.apple.com/fr/app/swerve-ai-chat-stories/id6754301136).',
           'Où elle tourne : la fiche, le site et l’avis ne citent ni modèle d’IA ni hébergeur, et aucun mode sur l’appareil n’est documenté.',
           'Âge : classée 18+ sur l’App Store, avec des contenus sexuels ou de nudité fréquents indiqués dans les détails de classement.',
           'Langue : la fiche est uniquement en anglais.',
@@ -1024,6 +1032,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'L’avis de confidentialité de Swerve a-t-il changé récemment ?',
             a: 'Oui. L’avis de confidentialité de getswerve.com affiche désormais le 23 novembre 2026 comme date de dernière mise à jour, plus récente que la version du 19 juin 2026 sur laquelle ce test s’appuyait d’abord. Il cite toujours les régies publicitaires et les plateformes d’IA parmi les tiers qui reçoivent des données personnelles, et ne nomme toujours aucun fournisseur d’IA. La page du Centre de sécurité affiche toujours le 25 mai 2026.',
+          },
+          {
+            q: 'Swerve AI autorise-t-elle les contenus NSFW ou dispose-t-elle d’un filtre ?',
+            a: 'L’App Store classe Swerve 18+ et cite des contenus sexuels ou de la nudité fréquents dans le détail de la classification par âge, tandis que les conditions précisent que l’appli n’autorise pas le matériel ouvertement sexuel ou pornographique et n’admet les thèmes romantiques entre personnages adultes que s’ils restent non explicites. Ce test n’a pas vérifié la rigueur de cette application des règles et ne note donc pas le filtre.',
           },
           {
             q: 'Qui édite Swerve et où la société est-elle basée ?',
@@ -1375,6 +1387,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'はい。getswerve.comのプライバシー通知の最終更新日は2026年11月23日となっており、このレビューが最初に対象とした2026年6月19日版より新しくなっています。個人情報を受け取る第三者として広告ネットワークとAIプラットフォームが引き続き挙げられており、AIプロバイダー名は引き続き示されていません。セーフティセンターのページは引き続き2026年5月25日付です。',
           },
           {
+            q: 'Swerve AIはNSFWコンテンツを許可していますか？フィルターはありますか？',
+            a: 'App Storeでは18+の年齢区分で、年齢区分の詳細に頻繁な性的コンテンツまたはヌードが挙げられています。一方、利用規約では露骨に性的なコンテンツやポルノは認められず、成人キャラクター同士の恋愛的な内容も露骨でない場合に限って認められるとされています。このレビューでは実際の運用の厳しさは検証していないため、フィルターの評価は行っていません。',
+          },
+          {
             q: 'Swerveを提供しているのは誰で、会社はどこにありますか？',
             a: 'SwerveはMSPW Labs, Inc.が提供しています。プライバシー通知と利用規約にはカリフォルニア州パロアルトの住所が記載され、公式サイトの会社紹介ページにはY Combinatorの名前があります。これらは会社自身の記載であり、このレビューでは資金調達や所有関係は確認していません。',
           },
@@ -1722,6 +1738,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Swerve的隐私声明最近有变化吗？',
             a: '有。getswerve.com上的隐私声明现在显示最后更新于2026年11月23日，比本评测最初依据的2026年6月19日版本更新。它仍把广告网络和AI平台列为接收个人信息的第三方，仍未说明AI提供方。安全中心页面仍显示2026年5月25日。',
+          },
+          {
+            q: 'Swerve AI允许NSFW内容吗？有过滤器吗？',
+            a: 'App Store将Swerve评为18+，并在年龄分级详情中列出频繁的性内容或裸露；而条款称应用不允许露骨的色情内容，成人角色之间的浪漫内容仅在不露骨时才被允许。本评测没有测试这些规则的执行力度，因此不对其过滤器作出评价。',
           },
           {
             q: 'Swerve由谁开发，公司在哪里？',
@@ -2076,6 +2096,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Sí. El aviso de privacidad de getswerve.com muestra ahora el 23 de noviembre de 2026 como fecha de última actualización, más reciente que la versión del 19 de junio de 2026 en la que se basó esta reseña al principio. Sigue citando a las redes publicitarias y a las plataformas de IA entre los terceros que reciben datos personales y sigue sin nombrar a ningún proveedor de IA. La página del Centro de seguridad sigue mostrando el 25 de mayo de 2026.',
           },
           {
+            q: '¿Swerve AI permite contenido NSFW o tiene filtro?',
+            a: 'La App Store clasifica Swerve como 18+ y menciona contenido sexual o desnudez frecuentes en el detalle de la clasificación por edad, mientras que los términos dicen que la app no permite material abiertamente sexual o pornográfico y solo admite temas románticos entre personajes adultos si siguen siendo no explícitos. Esta reseña no probó con qué rigor se aplica y, por eso, no valora su filtro.',
+          },
+          {
             q: '¿Quién hace Swerve y dónde está la empresa?',
             a: 'Swerve la publica MSPW Labs, Inc. El aviso de privacidad y los términos dan una dirección en Palo Alto, California, y la página «Acerca de» del sitio nombra a Y Combinator. Son declaraciones de la propia empresa; esta reseña no verificó su financiación ni su propiedad.',
           },
@@ -2423,6 +2447,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'O aviso de privacidade do Swerve mudou recentemente?',
             a: 'Sim. O aviso de privacidade em getswerve.com mostra agora 23 de novembro de 2026 como data da última atualização, mais recente que a versão de 19 de junho de 2026 em que esta análise se baseou no início. Ele continua citando redes de anúncios e plataformas de IA entre os terceiros que recebem dados pessoais e continua sem nomear um provedor de IA. A página da Central de Segurança continua mostrando 25 de maio de 2026.',
+          },
+          {
+            q: 'O Swerve AI permite conteúdo NSFW ou tem filtro?',
+            a: 'A App Store classifica o Swerve como 18+ e lista conteúdo sexual ou nudez frequentes nos detalhes da classificação etária, enquanto os termos dizem que o app não permite material abertamente sexual ou pornográfico e só admite temas românticos entre personagens adultos se continuarem não explícitos. Esta análise não testou com que rigor isso é aplicado e, por isso, não avalia o filtro.',
           },
           {
             q: 'Quem faz o Swerve e onde fica a empresa?',
@@ -2774,6 +2802,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'نعم. يعرض إشعار الخصوصية في getswerve.com الآن تاريخ آخر تحديث هو 23 نوفمبر 2026، وهو أحدث من نسخة 19 يونيو 2026 التي استندت إليها هذه المراجعة في البداية. ما زال يذكر شبكات الإعلانات ومنصات الذكاء الاصطناعي ضمن الأطراف الثالثة التي تتلقى البيانات الشخصية، وما زال لا يسمّي أي مزوّد للذكاء الاصطناعي. وما زالت صفحة مركز الأمان تعرض 25 مايو 2026.',
           },
           {
+            q: 'هل يسمح Swerve AI بمحتوى NSFW أو لديه مرشّح؟',
+            a: 'يصنّف App Store تطبيق Swerve بأنه 18+ ويذكر في تفاصيل التصنيف العمري محتوى جنسيًا أو عريًا متكررًا، بينما تقول الشروط إن التطبيق لا يسمح بالمواد الجنسية الصريحة أو الإباحية، ولا يقبل المواضيع الرومانسية بين الشخصيات البالغة إلا إذا بقيت غير صريحة. لم تختبر هذه المراجعة مدى صرامة تطبيق ذلك، ولذلك لا تقيّم المرشّح.',
+          },
+          {
             q: 'من يصنع Swerve وأين مقر الشركة؟',
             a: 'يصدر Swerve عن MSPW Labs, Inc. يذكر إشعار الخصوصية والشروط عنوانًا في بالو ألتو بولاية كاليفورنيا، وتذكر صفحة "من نحن" في الموقع Y Combinator. هذه تصريحات الشركة نفسها؛ ولم تتحقق هذه المراجعة من التمويل أو الملكية.',
           },
@@ -3121,6 +3153,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Swerve의 개인정보 고지가 최근 바뀌었습니까?',
             a: '예. getswerve.com의 개인정보 고지는 이제 마지막 업데이트 날짜를 2026년 11월 23일로 표시하며, 이 리뷰가 처음 다룬 2026년 6월 19일 버전보다 새롭습니다. 개인정보를 받는 제3자로 광고 네트워크와 AI 플랫폼을 계속 나열하고 있으며, AI 제공업체 이름은 여전히 밝히지 않습니다. 안전 센터 페이지는 여전히 2026년 5월 25일로 표시됩니다.',
+          },
+          {
+            q: 'Swerve AI는 NSFW 콘텐츠를 허용하며 필터가 있습니까?',
+            a: 'App Store는 Swerve를 18+로 분류하고 연령 등급 세부 정보에 빈번한 성적 콘텐츠 또는 노출을 나열합니다. 반면 약관은 노골적인 성적·음란 자료를 허용하지 않으며, 성인 캐릭터 간의 로맨스 주제도 노골적이지 않은 경우에만 허용한다고 밝힙니다. 이 리뷰는 이를 얼마나 엄격하게 적용하는지 테스트하지 않았으므로 필터를 평가하지 않습니다.',
           },
           {
             q: 'Swerve는 누가 만들며 회사는 어디에 있습니까?',
