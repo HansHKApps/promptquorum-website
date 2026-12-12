@@ -72,7 +72,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     proTips: '💡 Pro Tips:',
     tips: [
       'Always use the "with safety margin" figure when buying a GPU',
-      'Q4 gives 90-95% quality with 25% size reduction. Q5 is better if you have room',
+      'Q4 is the usual default. Q5 or Q8 keep more quality if you have the VRAM',
       'Context overhead grows with conversation length. Budget 1-3 GB for typical usage',
       'Batch size matters for multi-user APIs. Single-user chat can ignore batch overhead',
     ],
@@ -80,7 +80,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     loading: 'Loading...',
     tooltips: {
       modelSize: { title: 'Model Size', description: 'The number of parameters in billions (B). Larger models (70B) are more capable but require more VRAM. Examples: 7B is good for general tasks, 13B for coding/analysis, 70B for advanced reasoning.' },
-      quantization: { title: 'Quantization', description: 'Reduces precision of model weights to save VRAM. FP16 is full precision (100% quality), Q8 = 8-bit (99% quality), Q4 = 4-bit (95% quality). Q4 is standard; saves ~75% VRAM with minimal quality loss.' },
+      quantization: { title: 'Quantization', description: 'Reduces precision of model weights to save VRAM. FP16 is the unquantized baseline, Q8 = 8-bit (typically near-lossless), Q4 = 4-bit. Q4 is standard; it saves ~75% of weight memory, usually with a modest quality loss that varies by model and task.' },
       context: { title: 'Context Length', description: 'Maximum conversation history the model can remember. 4K = ~3,000 words, 8K = ~6,000 words, 16K = ~12,000 words. Longer context uses more VRAM during inference.' },
       batchSize: { title: 'Batch Size', description: 'Number of requests processed simultaneously. Size 1 = one user at a time (single-user chat). Size 4+ = multiple users (APIs/servers). Larger batches use more VRAM but improve throughput.' },
       useCase: { title: 'Use Case', description: 'Single-user chat = one person talking to the model. Multi-user API = server handling many concurrent requests. Batch processing = running many requests sequentially (no real-time requirement).' },
@@ -111,7 +111,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     proTips: '💡 Praxis-Tipps:',
     tips: [
       'Kaufen Sie immer anhand des Werts „mit Sicherheitspuffer"',
-      'Q4 liefert 90–95 % Qualität bei 25 % weniger Größe. Q5 ist besser, wenn VRAM vorhanden',
+      'Q4 ist der übliche Standard. Q5 oder Q8 erhalten mehr Qualität, wenn genug VRAM vorhanden ist',
       'Kontext-Overhead wächst mit der Konversationslänge. Planen Sie 1–3 GB für typische Nutzung ein',
       'Batch-Größe ist wichtig für Multi-User-APIs. Einzelnutzer-Chat kann Batch-Overhead ignorieren',
     ],
@@ -119,7 +119,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     loading: 'Wird geladen …',
     tooltips: {
       modelSize: { title: 'Modellgröße', description: 'Anzahl der Parameter in Milliarden (B). Größere Modelle (70B) sind leistungsfähiger, benötigen aber mehr VRAM. Beispiele: 7B für allgemeine Aufgaben, 13B für Code/Analyse, 70B für komplexes Reasoning.' },
-      quantization: { title: 'Quantisierung', description: 'Reduziert die Präzision der Modellgewichte, um VRAM zu sparen. FP16 = volle Präzision (100 % Qualität), Q8 = 8-Bit (99 % Qualität), Q4 = 4-Bit (95 % Qualität). Q4 ist Standard: spart ~75 % VRAM bei minimalem Qualitätsverlust.' },
+      quantization: { title: 'Quantisierung', description: 'Reduziert die Präzision der Modellgewichte, um VRAM zu sparen. FP16 = unquantisierte Basis, Q8 = 8-Bit (meist nahezu verlustfrei), Q4 = 4-Bit. Q4 ist Standard: spart ~75 % Speicher für die Gewichte, meist bei moderatem Qualitätsverlust, je nach Modell und Aufgabe.' },
       context: { title: 'Kontextlänge', description: 'Maximale Konversationshistorie, die das Modell behalten kann. 4K = ~3.000 Wörter, 8K = ~6.000 Wörter, 16K = ~12.000 Wörter. Längerer Kontext verbraucht mehr VRAM.' },
       batchSize: { title: 'Batch-Größe', description: 'Anzahl gleichzeitig verarbeiteter Anfragen. Größe 1 = ein Nutzer gleichzeitig. Größe 4+ = mehrere Nutzer (APIs/Server). Größere Batches brauchen mehr VRAM, verbessern aber den Durchsatz.' },
       useCase: { title: 'Anwendungsfall', description: 'Einzelnutzer-Chat = eine Person spricht mit dem Modell. Multi-User-API = Server verarbeitet viele gleichzeitige Anfragen. Batch-Verarbeitung = viele Anfragen sequenziell ohne Echtzeit-Anforderung.' },
@@ -150,7 +150,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     proTips: '💡 Conseils pratiques :',
     tips: [
       'Achetez toujours en vous basant sur la valeur "avec marge de sécurité"',
-      'Q4 offre 90-95 % de qualité avec 25 % de réduction de taille. Q5 est préférable si vous avez de la marge',
+      'Q4 est le choix habituel. Q5 ou Q8 conservent plus de qualité si la VRAM suffit',
       'La surcharge de contexte augmente avec la longueur des conversations. Prévoyez 1-3 Go pour un usage typique',
       'La taille du lot compte pour les API multi-utilisateurs. Le chat mono-utilisateur peut ignorer la surcharge de lot',
     ],
@@ -158,7 +158,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     loading: 'Chargement…',
     tooltips: {
       modelSize: { title: 'Taille du modèle', description: 'Nombre de paramètres en milliards (B). Les modèles plus grands (70B) sont plus performants mais nécessitent plus de VRAM. Exemples : 7B pour les tâches générales, 13B pour le code/analyse, 70B pour le raisonnement avancé.' },
-      quantization: { title: 'Quantisation', description: 'Réduit la précision des poids du modèle pour économiser la VRAM. FP16 = précision totale (100 % qualité), Q8 = 8 bits (99 % qualité), Q4 = 4 bits (95 % qualité). Q4 est standard : économise ~75 % de VRAM avec une perte de qualité minimale.' },
+      quantization: { title: 'Quantisation', description: 'Réduit la précision des poids du modèle pour économiser la VRAM. FP16 = référence non quantifiée, Q8 = 8 bits (généralement quasi sans perte), Q4 = 4 bits. Q4 est standard : économise ~75 % de mémoire pour les poids, avec une perte généralement modérée qui varie selon le modèle et la tâche.' },
       context: { title: 'Longueur de contexte', description: 'Historique de conversation maximal que le modèle peut mémoriser. 4K = ~3 000 mots, 8K = ~6 000 mots, 16K = ~12 000 mots. Un contexte plus long utilise plus de VRAM pendant l\'inférence.' },
       batchSize: { title: 'Taille du lot', description: 'Nombre de requêtes traitées simultanément. Taille 1 = un utilisateur à la fois. Taille 4+ = plusieurs utilisateurs (APIs/serveurs). Les lots plus grands utilisent plus de VRAM mais améliorent le débit.' },
       useCase: { title: 'Cas d\'usage', description: 'Chat mono-utilisateur = une personne parle au modèle. API multi-utilisateurs = serveur gérant de nombreuses requêtes simultanées. Traitement par lots = nombreuses requêtes séquentielles sans exigence temps réel.' },
@@ -189,7 +189,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     proTips: '💡 実践的なヒント：',
     tips: [
       'GPU購入時は常に「安全マージン込み」の値を使用してください',
-      'Q4は25%サイズ削減で90〜95%の品質を提供します。余裕があればQ5がより良い',
+      'Q4が一般的な標準です。VRAMに余裕があればQ5やQ8で品質をより保てます',
       'コンテキストオーバーヘッドは会話の長さと共に増加します。通常の使用には1〜3 GBを見込んでください',
       'バッチサイズはマルチユーザーAPIで重要です。シングルユーザーチャットはバッチオーバーヘッドを無視できます',
     ],
@@ -197,7 +197,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     loading: '読み込み中…',
     tooltips: {
       modelSize: { title: 'モデルサイズ', description: 'パラメータ数（十億単位）。大きいモデル（70B）はより高性能ですが、より多くのVRAMが必要です。例：7Bは一般タスク向け、13Bはコード/分析向け、70Bは高度な推論向け。' },
-      quantization: { title: '量子化', description: 'VRAMを節約するためにモデルウェイトの精度を下げます。FP16は完全精度（品質100%）、Q8=8ビット（99%）、Q4=4ビット（95%）。Q4は標準的で、最小限の品質低下でVRAMを約75%節約します。' },
+      quantization: { title: '量子化', description: 'VRAMを節約するためにモデルウェイトの精度を下げます。FP16は量子化なしの基準、Q8=8ビット（通常ほぼ無損失）、Q4=4ビット。Q4が標準で、重みのメモリを約75%節約します。品質低下は通常わずかで、モデルやタスクによります。' },
       context: { title: 'コンテキスト長', description: 'モデルが記憶できる会話履歴の最大量。4K=約3,000語、8K=約6,000語、16K=約12,000語。長いコンテキストは推論中により多くのVRAMを使用します。' },
       batchSize: { title: 'バッチサイズ', description: '同時に処理するリクエスト数。サイズ1=一度に1ユーザー。サイズ4以上=複数ユーザー（API/サーバー）。バッチが大きいほどVRAMが多く必要ですが、スループットが向上します。' },
       useCase: { title: 'ユースケース', description: 'シングルユーザーチャット=1人がモデルと会話。マルチユーザーAPI=多数の同時リクエストを処理するサーバー。バッチ処理=リアルタイム要件なしで多数のリクエストを順次実行。' },
@@ -228,7 +228,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     proTips: '💡 实用技巧：',
     tips: [
       '购买GPU时始终参考"含安全余量"的数值',
-      'Q4以减少25%大小获得90-95%质量，有余量时Q5更佳',
+      'Q4是常用的默认选择。显存有余时，Q5或Q8能保留更多质量',
       '上下文开销随对话长度增加，典型使用请预留1-3 GB',
       '批量大小对多用户API很重要，单用户聊天可忽略批量开销',
     ],
@@ -236,7 +236,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     loading: '加载中…',
     tooltips: {
       modelSize: { title: '模型大小', description: '参数数量（以十亿为单位）。更大的模型（70B）能力更强但需要更多VRAM。示例：7B适合一般任务，13B适合代码/分析，70B适合高级推理。' },
-      quantization: { title: '量化', description: '降低模型权重精度以节省VRAM。FP16为全精度（100%质量），Q8=8位（99%质量），Q4=4位（95%质量）。Q4是标准选择，以最小质量损失节省约75%的VRAM。' },
+      quantization: { title: '量化', description: '降低模型权重精度以节省VRAM。FP16为未量化基准，Q8=8位（通常几乎无损），Q4=4位。Q4是标准选择，可节省约75%的权重显存，质量损失通常较小，视模型和任务而定。' },
       context: { title: '上下文长度', description: '模型可记忆的最大对话历史。4K≈3,000词，8K≈6,000词，16K≈12,000词。更长的上下文在推理过程中需要更多VRAM。' },
       batchSize: { title: '批量大小', description: '同时处理的请求数量。大小1=每次一个用户（单用户聊天）。大小4以上=多个用户（API/服务器）。更大的批量使用更多VRAM，但可提高吞吐量。' },
       useCase: { title: '使用场景', description: '单用户聊天=一个人与模型对话。多用户API=服务器处理多个并发请求。批量处理=顺序运行多个请求（无实时要求）。' },
@@ -267,7 +267,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     proTips: '💡 실용 팁:',
     tips: [
       'GPU 구매 시 항상 "안전 마진 포함" 수치를 기준으로 하세요',
-      'Q4는 크기를 25% 줄이면서 90~95% 품질을 유지합니다. 여유가 있다면 Q5가 더 좋습니다',
+      'Q4가 일반적인 기본값입니다. VRAM 여유가 있으면 Q5나 Q8이 품질을 더 보존합니다',
       '컨텍스트 오버헤드는 대화 길이에 따라 증가합니다. 일반적인 사용에는 1~3 GB를 예비로 확보하세요',
       '배치 크기는 다중 사용자 API에서 중요합니다. 단일 사용자 채팅은 배치 오버헤드를 무시해도 됩니다',
     ],
@@ -275,7 +275,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     loading: '로딩 중…',
     tooltips: {
       modelSize: { title: '모델 크기', description: '매개변수 수(단위: 십억, B). 큰 모델(70B)은 더 강력하지만 더 많은 VRAM이 필요합니다. 예: 7B는 일반 작업에 적합, 13B는 코딩/분석, 70B는 고급 추론에 적합합니다.' },
-      quantization: { title: '양자화', description: 'VRAM 절약을 위해 모델 가중치의 정밀도를 낮춥니다. FP16은 완전 정밀도(품질 100%), Q8=8비트(99%), Q4=4비트(95%). Q4가 표준이며, 최소한의 품질 손실로 VRAM을 약 75% 절약합니다.' },
+      quantization: { title: '양자화', description: 'VRAM 절약을 위해 모델 가중치의 정밀도를 낮춥니다. FP16은 비양자화 기준, Q8=8비트(대개 거의 무손실), Q4=4비트입니다. Q4가 표준이며 가중치 메모리를 약 75% 절약합니다. 품질 손실은 대개 크지 않으며 모델과 작업에 따라 다릅니다.' },
       context: { title: '컨텍스트 길이', description: '모델이 기억할 수 있는 최대 대화 이력입니다. 4K=약 3,000단어, 8K=약 6,000단어, 16K=약 12,000단어. 컨텍스트가 길수록 추론 시 더 많은 VRAM을 사용합니다.' },
       batchSize: { title: '배치 크기', description: '동시에 처리하는 요청 수입니다. 크기 1=한 번에 한 명의 사용자(단일 사용자 채팅). 크기 4 이상=다중 사용자(API/서버). 배치가 클수록 더 많은 VRAM이 필요하지만 처리량이 향상됩니다.' },
       useCase: { title: '사용 사례', description: '단일 사용자 채팅=한 명이 모델과 대화하는 방식입니다. 다중 사용자 API=여러 동시 요청을 처리하는 서버. 일괄 처리=실시간 요구 사항 없이 여러 요청을 순차적으로 실행하는 방식입니다.' },
@@ -306,7 +306,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     proTips: '💡 Dicas práticas:',
     tips: [
       'Sempre use o valor "com margem de segurança" ao comprar uma GPU',
-      'Q4 oferece 90–95% de qualidade com 25% de redução de tamanho. Q5 é melhor se você tiver margem',
+      'Q4 é o padrão usual. Q5 ou Q8 preservam mais qualidade se houver VRAM',
       'O overhead de contexto cresce com o tamanho da conversa. Preveja 1–3 GB para uso típico',
       'O tamanho do lote importa para APIs multiusuário. Chat de usuário único pode ignorar o overhead de lote',
     ],
@@ -314,7 +314,7 @@ const VRAM_TRANSLATIONS: Partial<Record<Language, {
     loading: 'Carregando…',
     tooltips: {
       modelSize: { title: 'Tamanho do modelo', description: 'O número de parâmetros em bilhões (B). Modelos maiores (70B) são mais capazes, mas exigem mais VRAM. Exemplos: 7B é bom para tarefas gerais, 13B para código/análise, 70B para raciocínio avançado.' },
-      quantization: { title: 'Quantização', description: 'Reduz a precisão dos pesos do modelo para economizar VRAM. FP16 é precisão total (100% de qualidade), Q8 = 8 bits (99%), Q4 = 4 bits (95%). Q4 é padrão; economiza ~75% de VRAM com perda mínima de qualidade.' },
+      quantization: { title: 'Quantização', description: 'Reduz a precisão dos pesos do modelo para economizar VRAM. FP16 é a base sem quantização, Q8 = 8 bits (geralmente quase sem perda), Q4 = 4 bits. Q4 é padrão; economiza ~75% da memória dos pesos, geralmente com perda modesta que varia conforme o modelo e a tarefa.' },
       context: { title: 'Comprimento do contexto', description: 'Histórico máximo de conversa que o modelo consegue lembrar. 4K = ~3.000 palavras, 8K = ~6.000 palavras, 16K = ~12.000 palavras. Contextos mais longos usam mais VRAM durante a inferência.' },
       batchSize: { title: 'Tamanho do lote', description: 'Número de requisições processadas simultaneamente. Tamanho 1 = um usuário por vez (chat único). Tamanho 4+ = múltiplos usuários (APIs/servidores). Lotes maiores usam mais VRAM, mas melhoram o throughput.' },
       useCase: { title: 'Caso de uso', description: 'Chat de usuário único = uma pessoa conversando com o modelo. API multiusuário = servidor atendendo muitas requisições simultâneas. Processamento em lote = executar muitas requisições sequencialmente (sem requisito de tempo real).' },
