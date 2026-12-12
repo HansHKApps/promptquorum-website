@@ -45,6 +45,6 @@ export const app: ToolRecord = {
   // README: 'no longer actively maintained and is read-only for all users'; GitHub archived flag is false, checked 2026-09-21
   upstreamStatus: { state: 'unmaintained' },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-06-19', // GitHub release v2.0.0-vscode, read 2026-12-12
+  lastUpstreamUpdate: '2026-12-09', // GitHub last push, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode',
 }

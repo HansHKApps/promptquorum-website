@@ -49,6 +49,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for painters who already work in Krita and want selection-based generative fill and live painting with open models on their own GPU; limited by a plugin install that needs Krita 5.2 or newer plus a multi-gigabyte model download, a 6 GB VRAM recommendation, and no PromptQuorum testing of output quality, speed or privacy claims.',
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-08-22', // GitHub release v1.53.0, read 2026-12-12
+  lastUpstreamUpdate: '2026-10-03', // newest default-branch commit; latest release v1.53.0 published 2026-08-22
   lastUpstreamUpdateSource: 'https://github.com/Acly/krita-ai-diffusion/commits/main',
 }

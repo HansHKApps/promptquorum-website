@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { cpuUsable: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2025-10-31', // GitHub release v1.2.1, read 2026-12-12
+  lastUpstreamUpdate: '2026-11-25', // GitHub last push, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/SYSTRAN/faster-whisper',
 }

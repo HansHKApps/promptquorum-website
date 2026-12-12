@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { videoGeneration: true, nodeWorkflow: true, extensions: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-02-06', // GitHub release 0.9.8-Beta, read 2026-12-12
+  lastUpstreamUpdate: '2026-10-15', // GitHub last push, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/Stability-AI/StableSwarmUI',
 }

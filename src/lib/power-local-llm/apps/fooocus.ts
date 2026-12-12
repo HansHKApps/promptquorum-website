@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { inpainting: true, lowVram: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2024-08-12', // GitHub release v2.5.5, read 2026-12-12
+  lastUpstreamUpdate: '2025-12-01', // GitHub last push, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/lllyasviel/Fooocus',
 }
