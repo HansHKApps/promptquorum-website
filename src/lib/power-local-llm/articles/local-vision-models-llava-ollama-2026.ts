@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup',
     seoTitle: 'Best Local Vision Models 2026: Gemma 4, Qwen3-VL & Ollama',
     intro:
-      'Vision-language models (VLMs) accept image input alongside text and return text output — enabling document OCR, image Q&A, screenshot analysis, and chart reading locally. In 2026, the easiest path to running VLMs is through Ollama: pull a model, send an image, get a description or answer. This guide compares the leading local vision models (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), covers Ollama setup step-by-step, and maps each model to its best use case by VRAM requirement. Download sizes come from the Ollama model library and quality figures from the vendors\' model cards, checked 23 October 2026.',
+      'Vision-language models (VLMs) accept image input alongside text and return text output — enabling document OCR, image Q&A, screenshot analysis, and chart reading locally. In 2026, the easiest path to running VLMs is through Ollama: pull a model, send an image, get a description or answer. This guide compares the leading local vision models (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), covers Ollama setup step-by-step, and maps each model to its best use case by VRAM requirement. Download sizes come from the Ollama model library and quality figures from the vendors\' model cards.',
     metaDescription:
       'Best local vision models (VLMs) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM per model, Mac and 16–24 GB picks, OCR picks and Ollama setup.',
     twitterDescription:
@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'model-comparison',
         title: 'Available Local Vision Models — Comparison Table',
         content:
-          'Comparison of the most capable local vision models available via Ollama or direct inference, checked on 23 October 2026. The VRAM column is the Ollama download size (4-bit quantized unless noted) — add 1–2 GB for context. *Llama 3.2 Vision is reported failing to load on recent Ollama versions (see the Llama 3.2 Vision note below).',
+          'Comparison of the most capable local vision models available via Ollama or direct inference. The VRAM column is the Ollama download size (4-bit quantized unless noted) — add 1–2 GB for context. *Llama 3.2 Vision is reported failing to load on recent Ollama versions (see the Llama 3.2 Vision note below).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -733,7 +733,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Which local vision models work with llama.cpp or vLLM, not only Ollama?',
-            a: 'Several do. The llama.cpp multimodal documentation lists Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 and 3, Moondream 2 and SmolVLM among its ready-made GGUF builds, and llama-server exposes them through an OpenAI-compatible API. vLLM\'s supported-models page lists Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL and LLaVA-NeXT. Support differs by model and version, so check both pages for your exact model before building on it (checked 23 October 2026). Ollama stays the simplest choice because it handles download, quantization and the API in one tool.',
+            a: 'Several do. The llama.cpp multimodal documentation lists Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 and 3, Moondream 2 and SmolVLM among its ready-made GGUF builds, and llama-server exposes them through an OpenAI-compatible API. vLLM\'s supported-models page lists Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL and LLaVA-NeXT. Support differs by model and version, so check both pages for your exact model before building on it. Ollama stays the simplest choice because it handles download, quantization and the API in one tool.',
           },
           {
             q: 'How much does quantization change VRAM use and quality for vision models?',
@@ -803,7 +803,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: 'Beste lokale Vision-Modelle 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal-Setup',
     seoTitle: 'Beste lokale Vision-Modelle 2026: Gemma 4 & Qwen3-VL',
     intro:
-      'Vision-Language-Modelle (VLMs) verarbeiten Bild- und Texteingaben gemeinsam und erzeugen Textausgaben – für Dokument-OCR, Bild-Q&A, Screenshot-Analyse und Diagramminterpretation, vollständig lokal. Im Jahr 2026 ist Ollama der einfachste Weg, VLMs auszuführen: Modell herunterladen, Bild senden, Beschreibung oder Antwort erhalten. Dieser Leitfaden vergleicht die führenden lokalen Vision-Modelle (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), erläutert das Ollama-Setup Schritt für Schritt und ordnet jedes Modell nach VRAM-Bedarf seinem besten Anwendungsfall zu. Die Download-Größen stammen aus der Ollama-Modellbibliothek, die Qualitätswerte aus den Modell-Cards der Hersteller (geprüft am 23. Oktober 2026).',
+      'Vision-Language-Modelle (VLMs) verarbeiten Bild- und Texteingaben gemeinsam und erzeugen Textausgaben – für Dokument-OCR, Bild-Q&A, Screenshot-Analyse und Diagramminterpretation, vollständig lokal. Im Jahr 2026 ist Ollama der einfachste Weg, VLMs auszuführen: Modell herunterladen, Bild senden, Beschreibung oder Antwort erhalten. Dieser Leitfaden vergleicht die führenden lokalen Vision-Modelle (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), erläutert das Ollama-Setup Schritt für Schritt und ordnet jedes Modell nach VRAM-Bedarf seinem besten Anwendungsfall zu. Die Download-Größen stammen aus der Ollama-Modellbibliothek, die Qualitätswerte aus den Modell-Cards der Hersteller.',
     metaDescription:
       'Beste lokale Vision-Modelle (VLMs) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM je Modell, Mac- und 16–24-GB-Tipps, OCR und Ollama-Setup.',
     twitterDescription:
@@ -907,7 +907,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: 'Verfügbare lokale Vision-Modelle — Vergleichstabelle',
         content:
-          'Vergleich der leistungsfähigsten lokalen Vision-Modelle, verfügbar über Ollama oder direkte Inferenz, geprüft am 23. Oktober 2026. Die VRAM-Spalte nennt die Ollama-Download-Größe (4-Bit-quantisiert, sofern nicht anders angegeben) – für den Kontext 1–2 GB hinzurechnen. *Llama 3.2 Vision lädt laut Nutzerberichten unter aktuellen Ollama-Versionen nicht (siehe Hinweis zu Llama 3.2 Vision unten).',
+          'Vergleich der leistungsfähigsten lokalen Vision-Modelle, verfügbar über Ollama oder direkte Inferenz. Die VRAM-Spalte nennt die Ollama-Download-Größe (4-Bit-quantisiert, sofern nicht anders angegeben) – für den Kontext 1–2 GB hinzurechnen. *Llama 3.2 Vision lädt laut Nutzerberichten unter aktuellen Ollama-Versionen nicht (siehe Hinweis zu Llama 3.2 Vision unten).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1277,7 +1277,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Welche lokalen Vision-Modelle laufen mit llama.cpp oder vLLM, nicht nur mit Ollama?',
-            a: 'Mehrere. Die Multimodal-Dokumentation von llama.cpp nennt unter den fertigen GGUF-Builds unter anderem Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 und 3, Moondream 2 und SmolVLM; llama-server stellt sie über eine OpenAI-kompatible API bereit. Die vLLM-Seite zu unterstützten Modellen führt Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL und LLaVA-NeXT auf. Die Unterstützung unterscheidet sich je nach Modell und Version – prüfen Sie daher beide Seiten für Ihr konkretes Modell, bevor Sie darauf aufbauen (Stand der Prüfung: 23. Oktober 2026). Ollama bleibt die einfachste Wahl, weil es Download, Quantisierung und API in einem Werkzeug erledigt.',
+            a: 'Mehrere. Die Multimodal-Dokumentation von llama.cpp nennt unter den fertigen GGUF-Builds unter anderem Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 und 3, Moondream 2 und SmolVLM; llama-server stellt sie über eine OpenAI-kompatible API bereit. Die vLLM-Seite zu unterstützten Modellen führt Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL und LLaVA-NeXT auf. Die Unterstützung unterscheidet sich je nach Modell und Version – prüfen Sie daher beide Seiten für Ihr konkretes Modell, bevor Sie darauf aufbauen. Ollama bleibt die einfachste Wahl, weil es Download, Quantisierung und API in einem Werkzeug erledigt.',
           },
           {
             q: 'Wie stark verändert die Quantisierung VRAM-Bedarf und Qualität bei Vision-Modellen?',
@@ -1355,7 +1355,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: 'Meilleurs modèles de vision locaux 2026 : Gemma 4, Qwen3-VL, LLaVA & configuration Ollama',
     seoTitle: 'Meilleurs modèles vision locaux 2026 : Gemma 4, Qwen3-VL',
     intro:
-      'Les modèles vision-langage (VLM) acceptent des entrées image et texte simultanément et produisent du texte — pour l\'OCR de documents, les questions-réponses sur images, l\'analyse de captures d\'écran et la lecture de graphiques, entièrement en local. En 2026, Ollama est la voie la plus simple : téléchargez un modèle, envoyez une image, obtenez une réponse. Ce guide compare les principaux modèles de vision locaux (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), explique la configuration d\'Ollama étape par étape et associe chaque modèle à son meilleur cas d\'usage selon la VRAM requise. Les tailles de téléchargement proviennent de la bibliothèque de modèles Ollama et les chiffres de qualité des fiches modèles des éditeurs, vérifiés le 23 octobre 2026.',
+      'Les modèles vision-langage (VLM) acceptent des entrées image et texte simultanément et produisent du texte — pour l\'OCR de documents, les questions-réponses sur images, l\'analyse de captures d\'écran et la lecture de graphiques, entièrement en local. En 2026, Ollama est la voie la plus simple : téléchargez un modèle, envoyez une image, obtenez une réponse. Ce guide compare les principaux modèles de vision locaux (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), explique la configuration d\'Ollama étape par étape et associe chaque modèle à son meilleur cas d\'usage selon la VRAM requise. Les tailles de téléchargement proviennent de la bibliothèque de modèles Ollama et les chiffres de qualité des fiches modèles des éditeurs.',
     metaDescription:
       'Meilleurs modèles de vision locaux (VLM) 2026 : Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM par modèle, choix Mac et 16–24 Go, OCR, config Ollama.',
     twitterDescription:
@@ -1502,7 +1502,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: 'Modèles de vision locaux disponibles — Tableau comparatif',
         content:
-          'Comparaison des modèles de vision locaux les plus performants disponibles via Ollama ou en inférence directe, vérifiée le 23 octobre 2026. La colonne VRAM correspond à la taille de téléchargement Ollama (quantifiée en 4 bits sauf indication contraire) — ajoutez 1–2 Go pour le contexte. *Llama 3.2 Vision est signalé comme ne se chargeant plus sur les versions récentes d\'Ollama (voir la note sur Llama 3.2 Vision plus bas).',
+          'Comparaison des modèles de vision locaux les plus performants disponibles via Ollama ou en inférence directe. La colonne VRAM correspond à la taille de téléchargement Ollama (quantifiée en 4 bits sauf indication contraire) — ajoutez 1–2 Go pour le contexte. *Llama 3.2 Vision est signalé comme ne se chargeant plus sur les versions récentes d\'Ollama (voir la note sur Llama 3.2 Vision plus bas).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1872,7 +1872,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Quels modèles de vision locaux fonctionnent avec llama.cpp ou vLLM, et pas seulement Ollama ?',
-            a: 'Plusieurs. La documentation multimodale de llama.cpp cite parmi ses builds GGUF prêts à l\'emploi Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 et 3, Moondream 2 et SmolVLM, et llama-server les expose via une API compatible OpenAI. La page des modèles pris en charge de vLLM liste Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL et LLaVA-NeXT. La prise en charge varie selon le modèle et la version : vérifiez ces deux pages pour votre modèle précis avant de vous appuyer dessus (vérifié le 23 octobre 2026). Ollama reste le choix le plus simple, car il gère téléchargement, quantification et API dans un seul outil.',
+            a: 'Plusieurs. La documentation multimodale de llama.cpp cite parmi ses builds GGUF prêts à l\'emploi Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 et 3, Moondream 2 et SmolVLM, et llama-server les expose via une API compatible OpenAI. La page des modèles pris en charge de vLLM liste Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL et LLaVA-NeXT. La prise en charge varie selon le modèle et la version : vérifiez ces deux pages pour votre modèle précis avant de vous appuyer dessus. Ollama reste le choix le plus simple, car il gère téléchargement, quantification et API dans un seul outil.',
           },
           {
             q: 'Dans quelle mesure la quantification change-t-elle la VRAM et la qualité des modèles de vision ?',
@@ -1888,7 +1888,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Existe-t-il un Gemma 5 ou un modèle de vision plus récent que Gemma 4 et Qwen3.8 ?',
-            a: 'Oui, côté Qwen : la bibliothèque Ollama liste désormais qwen4:35b-a3b (téléchargement de 36–37 Go, contexte de 1M, entrée texte et image ; voir la question suivante). Ollama n\'a pas de page gemma5, et sa page gemma4 liste toujours les builds E2B, E4B, 12B, 26B et 31B. Deux nouveautés plus petites côté vision sont Molmo 3 (4B à 4.5 GB et 8B à 7.4 GB ; sa page Ollama indique un fonctionnement sur Mac uniquement pour l\'instant) et LFM3-Omni-2B (2.0–2.4 GB, accepte aussi l\'audio). PromptQuorum n\'a pas testé Qwen4, Molmo 3 ni LFM3-Omni. De nouvelles sorties arrivent souvent : consultez la liste des modèles de vision de la bibliothèque Ollama avant de vous engager, et considérez toute affirmation sur un modèle non publié comme non vérifiée.',
+            a: 'Oui, côté Qwen : la bibliothèque Ollama liste désormais qwen4:35b-a3b (téléchargement de 36–37 Go, contexte de 1M, entrée texte et image ; voir la question suivante). Ollama n\'a pas de page gemma5, et sa page gemma4 liste toujours les builds E2B, E4B, 12B, 26B et 31B. Deux nouveautés plus petites côté vision sont Molmo 3 (4B à 4,5 Go et 8B à 7,4 Go ; sa page Ollama indique un fonctionnement sur Mac uniquement pour l\'instant) et LFM3-Omni-2B (2,0–2,4 Go, accepte aussi l\'audio). PromptQuorum n\'a pas testé Qwen4, Molmo 3 ni LFM3-Omni. De nouvelles sorties arrivent souvent : consultez la liste des modèles de vision de la bibliothèque Ollama avant de vous engager, et considérez toute affirmation sur un modèle non publié comme non vérifiée.',
           },
           { q: "Existe-t-il un modèle de vision plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel de Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026, et le dépôt indique que llama.cpp prend en charge Qwen4 pour le texte et la vision. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
         ],
@@ -1942,7 +1942,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: 'ベストローカルビジョンモデル2026：Gemma 4・Qwen3-VL・LLaVA & Ollamaマルチモーダルセットアップ',
     seoTitle: 'ローカルVLMおすすめ2026：Gemma 4・Qwen3-VL',
     intro:
-      'ビジョン言語モデル（VLM）は画像とテキストを同時に処理し、テキスト出力を生成します。ドキュメントOCR、画像Q&A、スクリーンショット分析、グラフ解読をすべてローカルで実現できます。2026年、OllamaはVLMを最も簡単に実行する方法です：モデルをプル、画像を送信、説明または回答を取得。このガイドでは主要なローカルビジョンモデル（Gemma 4、Qwen3.8、Qwen3.5、Qwen3-VL、MiniCPM-V、LLaVA 1.6、Llama 3.2 Vision、Moondream 2、InternVL 2.5）を比較し、Ollamaのセットアップ手順を解説し、VRAM要件ごとに最適なユースケースを整理します。ダウンロードサイズはOllamaモデルライブラリ、品質の数値は各ベンダーのモデルカードに基づき、2026年10月23日に確認しました。',
+      'ビジョン言語モデル（VLM）は画像とテキストを同時に処理し、テキスト出力を生成します。ドキュメントOCR、画像Q&A、スクリーンショット分析、グラフ解読をすべてローカルで実現できます。2026年、OllamaはVLMを最も簡単に実行する方法です：モデルをプル、画像を送信、説明または回答を取得。このガイドでは主要なローカルビジョンモデル（Gemma 4、Qwen3.8、Qwen3.5、Qwen3-VL、MiniCPM-V、LLaVA 1.6、Llama 3.2 Vision、Moondream 2、InternVL 2.5）を比較し、Ollamaのセットアップ手順を解説し、VRAM要件ごとに最適なユースケースを整理します。ダウンロードサイズはOllamaモデルライブラリ、品質の数値は各ベンダーのモデルカードに基づきます。',
     metaDescription:
       '2026年のローカルVLM比較：Gemma 4、Qwen3-VL、Qwen3.8、MiniCPM-V。モデル別VRAM、Mac向けの選び方、OCRおすすめ、Ollamaセットアップ手順。',
     twitterDescription:
@@ -2089,7 +2089,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: '利用可能なローカルビジョンモデル — 比較表',
         content:
-          'Ollamaまたは直接推論で利用可能な主要ローカルビジョンモデルの比較（2026年10月23日確認）。VRAM列はOllamaのダウンロードサイズ（特に記載がなければ4ビット量子化）で、コンテキスト用に1〜2GBを追加してください。*Llama 3.2 Visionは最近のOllamaバージョンでロードに失敗するとの報告があります（下記のLlama 3.2 Visionに関する注記を参照）。',
+          'Ollamaまたは直接推論で利用可能な主要ローカルビジョンモデルの比較。VRAM列はOllamaのダウンロードサイズ（特に記載がなければ4ビット量子化）で、コンテキスト用に1〜2GBを追加してください。*Llama 3.2 Visionは最近のOllamaバージョンでロードに失敗するとの報告があります（下記のLlama 3.2 Visionに関する注記を参照）。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2459,7 +2459,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Ollama以外に、llama.cppやvLLMで動くローカルビジョンモデルは？',
-            a: 'いくつかあります。llama.cppのマルチモーダル文書には、すぐ使えるGGUFビルドとしてGemma 3、Gemma 4（E2B、E4B、26B A4B、31B）、InternVL 2.5と3、Moondream 2、SmolVLMなどが載っており、llama-serverはOpenAI互換APIで提供できます。vLLMの対応モデル一覧には、Gemma 4、Qwen3-VL、Qwen3.5、MiniCPM-V、InternVL、LLaVA-NeXTが載っています。対応状況はモデルとバージョンごとに異なるため、採用前に両ページで実際に使うモデルを確認してください（確認日：2026年10月23日）。ダウンロード、量子化、APIを1つのツールで扱えるため、最も手軽なのは引き続きOllamaです。',
+            a: 'いくつかあります。llama.cppのマルチモーダル文書には、すぐ使えるGGUFビルドとしてGemma 3、Gemma 4（E2B、E4B、26B A4B、31B）、InternVL 2.5と3、Moondream 2、SmolVLMなどが載っており、llama-serverはOpenAI互換APIで提供できます。vLLMの対応モデル一覧には、Gemma 4、Qwen3-VL、Qwen3.5、MiniCPM-V、InternVL、LLaVA-NeXTが載っています。対応状況はモデルとバージョンごとに異なるため、採用前に両ページで実際に使うモデルを確認してください。ダウンロード、量子化、APIを1つのツールで扱えるため、最も手軽なのは引き続きOllamaです。',
           },
           {
             q: 'ビジョンモデルでは、量子化によってVRAM使用量と品質はどれくらい変わりますか？',
@@ -2529,7 +2529,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: '2026年最佳本地视觉模型：Gemma 4、Qwen3-VL、LLaVA与Ollama多模态配置',
     seoTitle: '2026年最佳本地视觉模型：Gemma 4与Qwen3-VL',
     intro:
-      '视觉语言模型（VLM）同时接受图像和文本输入，输出文本内容——支持文档OCR、图像问答、截图分析和图表解读，全部在本地完成。2026年，通过Ollama运行VLM是最简便的方式：拉取模型、发送图像、获取描述或答案。本指南对比主要本地视觉模型（Gemma 4、Qwen3.8、Qwen3.5、Qwen3-VL、MiniCPM-V、LLaVA 1.6、Llama 3.2 Vision、Moondream 2、InternVL 2.5），提供Ollama逐步配置说明，并按VRAM要求为每个模型匹配最佳用例。下载大小来自Ollama模型库，质量数据来自各厂商的模型卡，核查日期为2026年10月23日。',
+      '视觉语言模型（VLM）同时接受图像和文本输入，输出文本内容——支持文档OCR、图像问答、截图分析和图表解读，全部在本地完成。2026年，通过Ollama运行VLM是最简便的方式：拉取模型、发送图像、获取描述或答案。本指南对比主要本地视觉模型（Gemma 4、Qwen3.8、Qwen3.5、Qwen3-VL、MiniCPM-V、LLaVA 1.6、Llama 3.2 Vision、Moondream 2、InternVL 2.5），提供Ollama逐步配置说明，并按VRAM要求为每个模型匹配最佳用例。下载大小来自Ollama模型库，质量数据来自各厂商的模型卡。',
     metaDescription:
       '2026年本地视觉模型（VLM）对比：Gemma 4、Qwen3-VL、Qwen3.8、MiniCPM-V。各模型VRAM需求、Mac选型、OCR推荐与Ollama配置步骤。',
     twitterDescription:
@@ -2668,7 +2668,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: '可用本地视觉模型——对比表',
         content:
-          '主要本地视觉模型（可通过Ollama或直接推理使用）的比较，核查日期为2026年10月23日。VRAM列为Ollama下载大小（除非另有说明为4位量化）——请为上下文额外预留1–2 GB。*据报告，Llama 3.2 Vision在较新版本的Ollama上无法加载（见上文Llama 3.2 Vision说明）。',
+          '主要本地视觉模型（可通过Ollama或直接推理使用）的比较。VRAM列为Ollama下载大小（除非另有说明为4位量化）——请为上下文额外预留1–2 GB。*据报告，Llama 3.2 Vision在较新版本的Ollama上无法加载（见上文Llama 3.2 Vision说明）。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3038,7 +3038,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: '除Ollama外，哪些本地视觉模型可以用llama.cpp或vLLM运行？',
-            a: '有多个。llama.cpp的多模态文档在现成的GGUF构建中列出了Gemma 3、Gemma 4（E2B、E4B、26B A4B、31B）、InternVL 2.5和3、Moondream 2以及SmolVLM等，llama-server可通过兼容OpenAI的API提供服务。vLLM的支持模型页面列出了Gemma 4、Qwen3-VL、Qwen3.5、MiniCPM-V、InternVL和LLaVA-NeXT。支持情况因模型和版本而异，因此在基于某个模型开发之前，请在这两个页面上核对你要用的具体模型（核对日期：2026年10月23日）。Ollama仍是最简单的选择，因为它在一个工具中完成下载、量化和API服务。',
+            a: '有多个。llama.cpp的多模态文档在现成的GGUF构建中列出了Gemma 3、Gemma 4（E2B、E4B、26B A4B、31B）、InternVL 2.5和3、Moondream 2以及SmolVLM等，llama-server可通过兼容OpenAI的API提供服务。vLLM的支持模型页面列出了Gemma 4、Qwen3-VL、Qwen3.5、MiniCPM-V、InternVL和LLaVA-NeXT。支持情况因模型和版本而异，因此在基于某个模型开发之前，请在这两个页面上核对你要用的具体模型。Ollama仍是最简单的选择，因为它在一个工具中完成下载、量化和API服务。',
           },
           {
             q: '量化对视觉模型的VRAM占用和质量影响有多大？',
@@ -3108,7 +3108,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: 'Mejores modelos de visión locales 2026: Gemma 4, Qwen3-VL, LLaVA y Ollama multimodal',
     seoTitle: 'Mejores modelos de visión locales 2026: Gemma 4 y Qwen3-VL',
     intro:
-      'Los modelos visión-lenguaje (VLM) aceptan imágenes y texto como entrada y devuelven texto — para OCR de documentos, preguntas y respuestas sobre imágenes, análisis de capturas de pantalla y lectura de gráficos, todo en local. En 2026, la forma más sencilla de ejecutar VLMs es a través de Ollama: descarga un modelo, envía una imagen y obtén una descripción o respuesta. Esta guía compara los principales modelos de visión locales (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), explica la configuración de Ollama paso a paso y asocia cada modelo con su mejor caso de uso según los requisitos de VRAM. Los tamaños de descarga proceden de la biblioteca de modelos de Ollama y las cifras de calidad de las tarjetas de modelo de los fabricantes, consultadas el 23 de octubre de 2026.',
+      'Los modelos visión-lenguaje (VLM) aceptan imágenes y texto como entrada y devuelven texto — para OCR de documentos, preguntas y respuestas sobre imágenes, análisis de capturas de pantalla y lectura de gráficos, todo en local. En 2026, la forma más sencilla de ejecutar VLMs es a través de Ollama: descarga un modelo, envía una imagen y obtén una descripción o respuesta. Esta guía compara los principales modelos de visión locales (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), explica la configuración de Ollama paso a paso y asocia cada modelo con su mejor caso de uso según los requisitos de VRAM. Los tamaños de descarga proceden de la biblioteca de modelos de Ollama y las cifras de calidad de las tarjetas de modelo de los fabricantes.',
     metaDescription:
       'Mejores modelos de visión locales (VLM) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM por modelo, opciones para Mac y 16–24 GB, OCR y Ollama.',
     twitterDescription:
@@ -3255,7 +3255,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: 'Modelos de visión locales disponibles — Tabla comparativa',
         content:
-          'Comparación de los modelos de visión locales más capaces disponibles vía Ollama o inferencia directa, consultada el 23 de octubre de 2026. La columna de VRAM es el tamaño de descarga de Ollama (cuantizado a 4 bits salvo indicación contraria) — añade 1–2 GB para el contexto. *Llama 3.2 Vision ha sido reportado como incapaz de cargar en versiones recientes de Ollama (ver la nota sobre Llama 3.2 Vision más abajo).',
+          'Comparación de los modelos de visión locales más capaces disponibles vía Ollama o inferencia directa. La columna de VRAM es el tamaño de descarga de Ollama (cuantizado a 4 bits salvo indicación contraria) — añade 1–2 GB para el contexto. *Llama 3.2 Vision ha sido reportado como incapaz de cargar en versiones recientes de Ollama (ver la nota sobre Llama 3.2 Vision más abajo).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3824,7 +3824,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: '¿Qué modelos de visión locales funcionan con llama.cpp o vLLM, y no solo con Ollama?',
-            a: 'Varios. La documentación multimodal de llama.cpp incluye entre sus builds GGUF listos para usar Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 y 3, Moondream 2 y SmolVLM, y llama-server los expone mediante una API compatible con OpenAI. La página de modelos compatibles de vLLM lista Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL y LLaVA-NeXT. La compatibilidad varía según el modelo y la versión, así que revisa ambas páginas para tu modelo concreto antes de construir sobre él (comprobado el 23 de octubre de 2026). Ollama sigue siendo la opción más sencilla porque gestiona la descarga, la cuantización y la API en una sola herramienta.',
+            a: 'Varios. La documentación multimodal de llama.cpp incluye entre sus builds GGUF listos para usar Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 y 3, Moondream 2 y SmolVLM, y llama-server los expone mediante una API compatible con OpenAI. La página de modelos compatibles de vLLM lista Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL y LLaVA-NeXT. La compatibilidad varía según el modelo y la versión, así que revisa ambas páginas para tu modelo concreto antes de construir sobre él. Ollama sigue siendo la opción más sencilla porque gestiona la descarga, la cuantización y la API en una sola herramienta.',
           },
           {
             q: '¿Cuánto cambia la cuantización el uso de VRAM y la calidad de los modelos de visión?',
@@ -3906,7 +3906,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: 'Melhores modelos de visão locais 2026: Gemma 4, Qwen3-VL, LLaVA e Ollama multimodal',
     seoTitle: 'Melhores modelos de visão locais 2026: Gemma 4 e Qwen3-VL',
     intro:
-      'Os modelos visão-linguagem (VLM) aceitam imagens e texto como entrada e retornam texto — para OCR de documentos, perguntas e respostas sobre imagens, análise de capturas de tela e leitura de gráficos, tudo localmente. Em 2026, a forma mais simples de executar VLMs é via Ollama: baixe um modelo, envie uma imagem e obtenha uma descrição ou resposta. Este guia compara os principais modelos de visão locais (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), explica a configuração do Ollama passo a passo e associa cada modelo ao seu melhor caso de uso conforme o requisito de VRAM. Os tamanhos de download vêm da biblioteca de modelos do Ollama e os números de qualidade vêm das fichas de modelo dos fabricantes, verificados em 23 de outubro de 2026.',
+      'Os modelos visão-linguagem (VLM) aceitam imagens e texto como entrada e retornam texto — para OCR de documentos, perguntas e respostas sobre imagens, análise de capturas de tela e leitura de gráficos, tudo localmente. Em 2026, a forma mais simples de executar VLMs é via Ollama: baixe um modelo, envie uma imagem e obtenha uma descrição ou resposta. Este guia compara os principais modelos de visão locais (Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5), explica a configuração do Ollama passo a passo e associa cada modelo ao seu melhor caso de uso conforme o requisito de VRAM. Os tamanhos de download vêm da biblioteca de modelos do Ollama e os números de qualidade vêm das fichas de modelo dos fabricantes.',
     metaDescription:
       'Melhores modelos de visão locais (VLM) 2026: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. VRAM por modelo, opções para Mac e 16–24 GB, OCR e Ollama.',
     twitterDescription:
@@ -4053,7 +4053,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: 'Modelos de visão locais disponíveis — Tabela comparativa',
         content:
-          'Comparação dos modelos de visão locais mais capazes disponíveis via Ollama ou inferência direta, verificada em 23 de outubro de 2026. A coluna de VRAM é o tamanho de download do Ollama (quantizado em 4 bits, salvo indicação contrária) — some 1–2 GB para o contexto. *O Llama 3.2 Vision tem relatos de falha ao carregar em versões recentes do Ollama (veja a nota sobre o Llama 3.2 Vision abaixo).',
+          'Comparação dos modelos de visão locais mais capazes disponíveis via Ollama ou inferência direta. A coluna de VRAM é o tamanho de download do Ollama (quantizado em 4 bits, salvo indicação contrária) — some 1–2 GB para o contexto. *O Llama 3.2 Vision tem relatos de falha ao carregar em versões recentes do Ollama (veja a nota sobre o Llama 3.2 Vision abaixo).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4622,7 +4622,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Quais modelos de visão locais funcionam com llama.cpp ou vLLM, e não só com Ollama?',
-            a: 'Vários. A documentação multimodal do llama.cpp inclui, entre os builds GGUF prontos, Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 e 3, Moondream 2 e SmolVLM, e o llama-server os expõe por meio de uma API compatível com a OpenAI. A página de modelos compatíveis do vLLM lista Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL e LLaVA-NeXT. O suporte varia conforme o modelo e a versão; por isso, confira as duas páginas para o seu modelo específico antes de construir em cima dele (verificado em 23 de outubro de 2026). O Ollama continua sendo a opção mais simples, porque cuida do download, da quantização e da API em uma única ferramenta.',
+            a: 'Vários. A documentação multimodal do llama.cpp inclui, entre os builds GGUF prontos, Gemma 3, Gemma 4 (E2B, E4B, 26B A4B, 31B), InternVL 2.5 e 3, Moondream 2 e SmolVLM, e o llama-server os expõe por meio de uma API compatível com a OpenAI. A página de modelos compatíveis do vLLM lista Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL e LLaVA-NeXT. O suporte varia conforme o modelo e a versão; por isso, confira as duas páginas para o seu modelo específico antes de construir em cima dele. O Ollama continua sendo a opção mais simples, porque cuida do download, da quantização e da API em uma única ferramenta.',
           },
           {
             q: 'Quanto a quantização muda o uso de VRAM e a qualidade dos modelos de visão?',
@@ -4705,7 +4705,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: 'أفضل نماذج الرؤية المحلية 2026: Gemma 4 وQwen3-VL وLLaVA وإعداد Ollama متعدد الوسائط',
     seoTitle: 'أفضل نماذج الرؤية المحلية 2026: Gemma 4 وQwen3-VL',
     intro:
-      'تقبل نماذج الرؤية واللغة (VLMs) مدخلات الصور والنصوص معاً وتُنتج نصاً — لاستخراج النصوص من المستندات (OCR)، والإجابة على أسئلة حول الصور، وتحليل لقطات الشاشة، وقراءة الرسوم البيانية، وكل ذلك بصورة محلية تامة. في عام 2026، يُعدّ برنامج Ollama أيسر طريق لتشغيل نماذج VLM: سحب النموذج، وإرسال الصورة، والحصول على وصف أو إجابة. يقارن هذا الدليل أبرز نماذج الرؤية المحلية (Gemma 4 وQwen3.8 وQwen3.5 وQwen3-VL وMiniCPM-V وLLaVA 1.6 وLlama 3.2 Vision وMoondream 2 وInternVL 2.5)، ويشرح خطوات إعداد Ollama تفصيلياً، ويربط كل نموذج بأفضل حالات استخدامه حسب متطلبات VRAM. أحجام التنزيل مأخوذة من مكتبة نماذج Ollama، وأرقام الجودة من بطاقات النماذج لدى الجهات المطوِّرة، وقد روجعت بتاريخ 23 أكتوبر 2026.',
+      'تقبل نماذج الرؤية واللغة (VLMs) مدخلات الصور والنصوص معاً وتُنتج نصاً — لاستخراج النصوص من المستندات (OCR)، والإجابة على أسئلة حول الصور، وتحليل لقطات الشاشة، وقراءة الرسوم البيانية، وكل ذلك بصورة محلية تامة. في عام 2026، يُعدّ برنامج Ollama أيسر طريق لتشغيل نماذج VLM: سحب النموذج، وإرسال الصورة، والحصول على وصف أو إجابة. يقارن هذا الدليل أبرز نماذج الرؤية المحلية (Gemma 4 وQwen3.8 وQwen3.5 وQwen3-VL وMiniCPM-V وLLaVA 1.6 وLlama 3.2 Vision وMoondream 2 وInternVL 2.5)، ويشرح خطوات إعداد Ollama تفصيلياً، ويربط كل نموذج بأفضل حالات استخدامه حسب متطلبات VRAM. أحجام التنزيل مأخوذة من مكتبة نماذج Ollama، وأرقام الجودة من بطاقات النماذج لدى الجهات المطوِّرة.',
     metaDescription:
       'أفضل نماذج الرؤية المحلية (VLM) 2026: Gemma 4 وQwen3-VL وQwen3.8 وMiniCPM-V. VRAM لكل نموذج وخيارات Mac وOCR وإعداد Ollama.',
     twitterDescription:
@@ -4852,7 +4852,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: 'نماذج الرؤية المحلية المتاحة — جدول مقارنة',
         content:
-          'مقارنة لأبرز نماذج الرؤية المحلية المتاحة عبر Ollama أو الاستدلال المباشر، روجعت بتاريخ 23 أكتوبر 2026. عمود VRAM هو حجم تنزيل Ollama (مضغوط بـ 4 بت ما لم يُشر إلى غير ذلك) — أضف 1–2 غيغابايت للسياق. *أُبلغ عن فشل تحميل Llama 3.2 Vision في إصدارات Ollama الحديثة (انظر ملاحظة Llama 3.2 Vision أعلاه).',
+          'مقارنة لأبرز نماذج الرؤية المحلية المتاحة عبر Ollama أو الاستدلال المباشر. عمود VRAM هو حجم تنزيل Ollama (مضغوط بـ 4 بت ما لم يُشر إلى غير ذلك) — أضف 1–2 غيغابايت للسياق. *أُبلغ عن فشل تحميل Llama 3.2 Vision في إصدارات Ollama الحديثة (انظر ملاحظة Llama 3.2 Vision أعلاه).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5421,7 +5421,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'ما نماذج الرؤية المحلية التي تعمل مع llama.cpp أو vLLM وليس مع Ollama فقط؟',
-            a: 'عدة نماذج. تدرج وثائق llama.cpp للوسائط المتعددة ضمن إصدارات GGUF الجاهزة كلاً من Gemma 3 وGemma 4 (E2B وE4B و26B A4B و31B) وInternVL 2.5 و3 وMoondream 2 وSmolVLM، ويتيحها llama-server عبر واجهة برمجية متوافقة مع OpenAI. وتسرد صفحة النماذج المدعومة في vLLM كلاً من Gemma 4 وQwen3-VL وQwen3.5 وMiniCPM-V وInternVL وLLaVA-NeXT. يختلف الدعم باختلاف النموذج والإصدار، لذا راجع الصفحتين لنموذجك تحديداً قبل البناء عليه (تاريخ التحقق: 23 أكتوبر 2026). ويبقى Ollama الخيار الأبسط لأنه يتولى التنزيل والتكميم والواجهة البرمجية في أداة واحدة.',
+            a: 'عدة نماذج. تدرج وثائق llama.cpp للوسائط المتعددة ضمن إصدارات GGUF الجاهزة كلاً من Gemma 3 وGemma 4 (E2B وE4B و26B A4B و31B) وInternVL 2.5 و3 وMoondream 2 وSmolVLM، ويتيحها llama-server عبر واجهة برمجية متوافقة مع OpenAI. وتسرد صفحة النماذج المدعومة في vLLM كلاً من Gemma 4 وQwen3-VL وQwen3.5 وMiniCPM-V وInternVL وLLaVA-NeXT. يختلف الدعم باختلاف النموذج والإصدار، لذا راجع الصفحتين لنموذجك تحديداً قبل البناء عليه. ويبقى Ollama الخيار الأبسط لأنه يتولى التنزيل والتكميم والواجهة البرمجية في أداة واحدة.',
           },
           {
             q: 'إلى أي مدى يغيّر التكميم استهلاك VRAM وجودة نماذج الرؤية؟',
@@ -5490,7 +5490,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
     title: '최고의 로컬 비전 모델 2026: Gemma 4, Qwen3-VL, LLaVA 및 Ollama 멀티모달 설정 가이드',
     seoTitle: '로컬 VLM 순위 2026: Gemma 4, Qwen3-VL',
     intro:
-      '비전-언어 모델(VLM)은 이미지와 텍스트를 입력으로 받아 텍스트를 출력합니다. 문서 OCR, 이미지 질의응답, 스크린샷 분석, 차트 읽기 등 모든 작업을 로컬에서 처리할 수 있습니다. 2026년 현재 VLM을 실행하는 가장 간편한 방법은 Ollama를 사용하는 것입니다. 모델을 다운로드하고 이미지를 전송하면 설명이나 답변을 받을 수 있습니다. 이 가이드는 주요 로컬 비전 모델(Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5)을 비교하고, Ollama 설정 단계를 설명하며, VRAM 요구 사항에 따라 각 모델의 최적 활용 사례를 안내합니다. 다운로드 크기는 Ollama 모델 라이브러리에서, 품질 수치는 각 제공사의 모델 카드에서 가져왔으며 2026년 10월 23일에 확인했습니다.',
+      '비전-언어 모델(VLM)은 이미지와 텍스트를 입력으로 받아 텍스트를 출력합니다. 문서 OCR, 이미지 질의응답, 스크린샷 분석, 차트 읽기 등 모든 작업을 로컬에서 처리할 수 있습니다. 2026년 현재 VLM을 실행하는 가장 간편한 방법은 Ollama를 사용하는 것입니다. 모델을 다운로드하고 이미지를 전송하면 설명이나 답변을 받을 수 있습니다. 이 가이드는 주요 로컬 비전 모델(Gemma 4, Qwen3.8, Qwen3.5, Qwen3-VL, MiniCPM-V, LLaVA 1.6, Llama 3.2 Vision, Moondream 2, InternVL 2.5)을 비교하고, Ollama 설정 단계를 설명하며, VRAM 요구 사항에 따라 각 모델의 최적 활용 사례를 안내합니다. 다운로드 크기는 Ollama 모델 라이브러리에서, 품질 수치는 각 제공사의 모델 카드에서 가져왔습니다.',
     metaDescription:
       '2026년 로컬 VLM 순위: Gemma 4, Qwen3-VL, Qwen3.8, MiniCPM-V. 모델별 VRAM, Mac 추천, OCR, Ollama 설정 방법을 정리했습니다.',
     twitterDescription:
@@ -5637,7 +5637,7 @@ print("\\n".join(f"[{i+1}s] {d}" for i, d in enumerate(descriptions)))`,
         id: 'model-comparison',
         title: '로컬 비전 모델 비교표',
         content:
-          'Ollama 또는 직접 추론을 통해 사용 가능한 가장 뛰어난 로컬 비전 모델 비교(2026년 10월 23일 확인). VRAM 열은 Ollama 다운로드 크기(별도 표시가 없는 한 4비트 양자화)이며, 컨텍스트용으로 1–2 GB를 더하십시오. *Llama 3.2 Vision은 최근 Ollama 버전에서 로드에 실패한다고 보고되었습니다(아래 Llama 3.2 Vision 참고 사항 참조).',
+          'Ollama 또는 직접 추론을 통해 사용 가능한 가장 뛰어난 로컬 비전 모델 비교. VRAM 열은 Ollama 다운로드 크기(별도 표시가 없는 한 4비트 양자화)이며, 컨텍스트용으로 1–2 GB를 더하십시오. *Llama 3.2 Vision은 최근 Ollama 버전에서 로드에 실패한다고 보고되었습니다(아래 Llama 3.2 Vision 참고 사항 참조).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6206,7 +6206,7 @@ print("\n".join(f"[{i+1}초] {d}" for i, d in enumerate(descriptions)))`,
           },
           {
             q: 'Ollama 외에 llama.cpp나 vLLM에서 실행되는 로컬 비전 모델은 무엇입니까?',
-            a: '여러 모델이 있습니다. llama.cpp의 멀티모달 문서는 바로 사용할 수 있는 GGUF 빌드로 Gemma 3, Gemma 4(E2B, E4B, 26B A4B, 31B), InternVL 2.5와 3, Moondream 2, SmolVLM 등을 나열하며, llama-server는 이를 OpenAI 호환 API로 제공합니다. vLLM의 지원 모델 페이지에는 Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL, LLaVA-NeXT가 나와 있습니다. 지원 여부는 모델과 버전에 따라 다르므로, 도입 전에 두 페이지에서 실제로 사용할 모델을 확인하십시오(확인일: 2026년 10월 23일). 다운로드, 양자화, API를 하나의 도구로 처리하므로 Ollama가 여전히 가장 간단한 선택입니다.',
+            a: '여러 모델이 있습니다. llama.cpp의 멀티모달 문서는 바로 사용할 수 있는 GGUF 빌드로 Gemma 3, Gemma 4(E2B, E4B, 26B A4B, 31B), InternVL 2.5와 3, Moondream 2, SmolVLM 등을 나열하며, llama-server는 이를 OpenAI 호환 API로 제공합니다. vLLM의 지원 모델 페이지에는 Gemma 4, Qwen3-VL, Qwen3.5, MiniCPM-V, InternVL, LLaVA-NeXT가 나와 있습니다. 지원 여부는 모델과 버전에 따라 다르므로, 도입 전에 두 페이지에서 실제로 사용할 모델을 확인하십시오. 다운로드, 양자화, API를 하나의 도구로 처리하므로 Ollama가 여전히 가장 간단한 선택입니다.',
           },
           {
             q: '양자화는 비전 모델의 VRAM 사용량과 품질을 얼마나 바꿉니까?',
@@ -6224,7 +6224,7 @@ print("\n".join(f"[{i+1}초] {d}" for i, d in enumerate(descriptions)))`,
             q: 'Gemma 5나 Gemma 4, Qwen3.8보다 최신인 비전 모델이 있습니까?',
             a: '네, Qwen에는 더 새로운 모델이 있습니다. Ollama 라이브러리에는 이제 qwen4:35b-a3b(다운로드 36–37 GB, 1M 컨텍스트, 텍스트·이미지 입력, 다음 질문 참조)가 올라와 있습니다. Ollama에는 gemma5 페이지가 없고, gemma4 페이지에는 여전히 E2B, E4B, 12B, 26B, 31B 빌드가 나열되어 있습니다. 라이브러리에 추가된 더 작은 비전 모델로는 Molmo 3(4B는 4.5 GB, 8B는 7.4 GB, Ollama 페이지에 따르면 현재는 Mac만 지원)와 LFM3-Omni-2B(2.0–2.4 GB, 오디오 입력도 지원)가 있습니다. PromptQuorum은 Qwen4, Molmo 3, LFM3-Omni를 테스트하지 않았습니다. 새 모델은 자주 출시되므로 결정하기 전에 Ollama 라이브러리의 비전 모델 목록을 확인하고, 아직 출시되지 않은 모델에 관한 주장은 확인되지 않은 것으로 간주하십시오.',
           },
-          { q: "여기서 비교한 모델보다 더 새로운 비전 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했으며, 저장소는 llama.cpp가 Qwen4의 텍스트와 비전을 지원한다고 밝히고 있습니다. 이 페이지의 비교는 해당 출시 이전에 작성되었으며, PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 비전 모델이 있습니까?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했으며, 저장소는 llama.cpp가 Qwen4의 텍스트와 비전을 지원한다고 밝히고 있습니다. 이 페이지의 비교는 해당 출시 이전에 작성되었으며, PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
         ],
       },
       sources: {
