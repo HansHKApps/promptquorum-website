@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       metaDescription: 'Qwen3.8 27B is the best local coding LLM for a 24 GB GPU (18 GB, 61.7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 and Qwen3 8B by VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-en.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**The best local LLM for coding in 2026 is Qwen3.8 27B (Alibaba, Apache 2.0, dense 27B): Qwen reports 61.7 on SWE-bench Pro, and it runs in 18 GB with a 256K context window via `ollama run qwen3.8`. Devstral Small 2 (24B, 15 GB) is the best agentic-coding model for 16 GB machines, Laguna XS 2.1 (Poolside, 20 GB) targets long-horizon agentic sessions, Codestral 22B remains the FIM pick for IDE autocomplete, and Qwen3 8B is the pick for 8 GB RAM.** Kimi K2.6 and Kimi K2.7 Code are the largest open coders, but at 1T parameters they are cloud-only on Ollama and need roughly 300 GB or more of memory to run locally. SWE-bench Pro and SWE-bench Verified are the primary benchmarks; scores are vendor-reported on different harnesses, so read them as directional.',
       quickAnswerTop: {
         en: {
@@ -508,6 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Can I use local coding models for SQL generation?', a: 'Yes -- Qwen3.8 27B and Devstral Small 2 both handle SQL generation. Provide the table schema in the prompt context. For complex multi-join queries, use 32K context to include the full schema. Set a system prompt: "You are an expert SQL developer. Generate only valid SQL."' },
             { q: 'What is SWE-bench and why is it replacing HumanEval?', a: 'SWE-bench tests a model\'s ability to resolve real GitHub issues — reading codebases, making multi-file changes, and writing tests. Unlike HumanEval (which tests single Python functions), SWE-bench predicts how a model performs in actual development workflows. SWE-bench Verified and SWE-bench Pro are different variants, so their scores are not interchangeable. In 2026, SWE-bench is the primary benchmark for evaluating coding models for real-world use.' },
             { q: 'How do I connect a local coding model to VS Code?', a: 'Install the Continue.dev extension from the VS Code marketplace. In Continue settings, select Ollama as the provider and specify your model (e.g., `qwen3:8b`, `qwen3.8`, `codestral:22b`). The extension connects to Ollama at localhost:11434 automatically. Use Cmd+I (macOS) or Ctrl+I (Windows) to trigger inline code generation.' },
+            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -721,7 +722,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B es el mejor LLM local para programar en una GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compara Devstral Small 2, Laguna XS 2.1 y Qwen3 8B por VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-es.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**El mejor LLM local para programar en 2026 es Qwen3.8 27B (Alibaba, Apache 2.0, modelo denso de 27B): Qwen informa 61,7 en SWE-bench Pro y funciona con 18 GB y una ventana de contexto de 256K mediante `ollama run qwen3.8`. Devstral Small 2 (24B, 15 GB) es el mejor modelo de programación agéntica para equipos de 16 GB, Laguna XS 2.1 (Poolside, 20 GB) apunta a sesiones agénticas largas, Codestral 22B sigue siendo la opción FIM para autocompletado en el IDE y Qwen3 8B es la opción para 8 GB de RAM.** Kimi K2.6 y Kimi K2.7 Code son los mayores modelos de código abiertos, pero con 1T de parámetros solo están en la nube en Ollama y requieren unos 300 GB de memoria o más en local. SWE-bench Pro y SWE-bench Verified son los benchmarks principales; las puntuaciones las informan los fabricantes con arneses distintos, así que son orientativas.',
       quickAnswerTop: {
         es: {
@@ -1149,6 +1150,7 @@ schema: {
             { q: '¿Puedo usar modelos de código locales para generar SQL?', a: 'Sí -- Qwen3.8 27B y Devstral Small 2 manejan la generación de SQL. Proporciona el esquema de las tablas en el contexto del prompt. Para consultas complejas con varios JOIN, usa 32K de contexto para incluir el esquema completo. Define un prompt de sistema: «Eres un experto en SQL. Genera solo SQL válido.»' },
             { q: '¿Qué es SWE-bench y por qué sustituye a HumanEval?', a: 'SWE-bench evalúa si un modelo resuelve incidencias reales de GitHub — leer bases de código, hacer cambios en varios archivos y escribir pruebas. A diferencia de HumanEval (funciones Python aisladas), SWE-bench predice el rendimiento en flujos de desarrollo reales. SWE-bench Verified y SWE-bench Pro son variantes distintas y sus puntuaciones no son intercambiables. En 2026, SWE-bench es el benchmark principal para evaluar modelos de código en uso real.' },
             { q: '¿Cómo conecto un modelo de código local con VS Code?', a: 'Instala la extensión Continue.dev desde el marketplace de VS Code. En los ajustes de Continue, elige Ollama como proveedor e indica tu modelo (p. ej., `qwen3:8b`, `qwen3.8`, `codestral:22b`). La extensión se conecta a Ollama en localhost:11434 automáticamente. Usa Cmd+I (macOS) o Ctrl+I (Windows) para activar la generación de código en línea.' },
+            { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -1360,7 +1362,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B هو أفضل LLM محلي للبرمجة على GPU بسعة 24 GB (18 GB، و61.7 في SWE-bench Pro). قارن Devstral Small 2 وLaguna XS 2.1 وQwen3 8B حسب VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-ar.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**أفضل LLM محلي للبرمجة في 2026 هو Qwen3.8 27B (من Alibaba، بترخيص Apache 2.0، نموذج كثيف بحجم 27B): تعلن Qwen نتيجة 61.7 في SWE-bench Pro، ويعمل بذاكرة 18 GB ونافذة سياق 256K عبر `ollama run qwen3.8`. ويُعدّ Devstral Small 2 (بحجم 24B و15 GB) أفضل نموذج للبرمجة الوكيلية على أجهزة 16 GB، ويستهدف Laguna XS 2.1 (من Poolside، 20 GB) الجلسات الوكيلية الطويلة، ويبقى Codestral 22B خيار FIM للإكمال التلقائي في IDE، ويناسب Qwen3 8B ذاكرة 8 GB من RAM.** أما Kimi K2.6 وKimi K2.7 Code فهما أكبر نماذج البرمجة المفتوحة، لكنهما بحجم 1T معامل سحابيان فقط في Ollama ويحتاجان نحو 300 GB من الذاكرة أو أكثر للتشغيل المحلي. المعياران الرئيسيان هما SWE-bench Pro وSWE-bench Verified؛ والنتائج معلنة من الشركات المطوّرة بأطر اختبار مختلفة، لذا تُقرأ كمؤشرات تقريبية لا كمقارنة مباشرة.',
       quickAnswerTop: {
         ar: {
@@ -1788,6 +1790,7 @@ schema: {
             { q: 'هل يمكنني استخدام نماذج البرمجة المحلية لتوليد SQL؟', a: 'نعم -- يتعامل Qwen3.8 27B وDevstral Small 2 مع توليد SQL. قدّم مخطط الجداول في سياق الأمر. وللاستعلامات المعقدة متعددة JOIN استخدم سياق 32K لتضمين المخطط كاملاً. اضبط أمر النظام: «أنت خبير SQL. ولّد SQL صالحاً فقط.»' },
             { q: 'ما هو SWE-bench ولماذا يحل محل HumanEval؟', a: 'يختبر SWE-bench قدرة النموذج على حل مشكلات GitHub الحقيقية — قراءة قواعد الكود وإجراء تعديلات على ملفات متعددة وكتابة الاختبارات. وعلى عكس HumanEval (دوال Python منفردة) يتنبأ SWE-bench بأداء النموذج في سير عمل التطوير الفعلي. SWE-bench Verified وSWE-bench Pro نسختان مختلفتان ونتائجهما غير قابلة للتبادل. في 2026 أصبح SWE-bench المعيار الرئيسي لتقييم نماذج البرمجة في الاستخدام الفعلي.' },
             { q: 'كيف أربط نموذج برمجة محلياً بـ VS Code؟', a: 'ثبّت إضافة Continue.dev من سوق VS Code. في إعدادات Continue اختر Ollama كمزوّد وحدّد نموذجك (مثل `qwen3:8b` أو `qwen3.8` أو `codestral:22b`). تتصل الإضافة بـ Ollama تلقائياً على localhost:11434. استخدم Cmd+I (macOS) أو Ctrl+I (Windows) لتشغيل توليد الكود المضمّن.' },
+            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -1999,7 +2002,7 @@ schema: {
       metaDescription: 'O Qwen3.8 27B é o melhor LLM local para programar em uma GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 e Qwen3 8B por VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-pt.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**O melhor LLM local para programar em 2026 é o Qwen3.8 27B (Alibaba, Apache 2.0, modelo denso de 27B): a Qwen informa 61,7 no SWE-bench Pro, e ele roda com 18 GB e janela de contexto de 256K via `ollama run qwen3.8`. O Devstral Small 2 (24B, 15 GB) é o melhor modelo de programação agêntica para máquinas de 16 GB, o Laguna XS 2.1 (Poolside, 20 GB) mira sessões agênticas longas, o Codestral 22B continua sendo a opção FIM para autocompletar no IDE e o Qwen3 8B é a escolha para 8 GB de RAM.** Kimi K2.6 e Kimi K2.7 Code são os maiores modelos de código abertos, mas com 1T de parâmetros estão disponíveis apenas na nuvem no Ollama e exigem cerca de 300 GB de memória ou mais para rodar localmente. SWE-bench Pro e SWE-bench Verified são os benchmarks principais; as pontuações são informadas pelos fabricantes com protocolos diferentes e servem como referência, não como comparação direta.',
       quickAnswerTop: {
         pt: {
@@ -2412,6 +2415,7 @@ schema: {
             { q: 'Posso usar modelos de código locais para gerar SQL?', a: 'Sim -- o Qwen3.8 27B e o Devstral Small 2 lidam com geração de SQL. Forneça o esquema das tabelas no contexto do prompt. Para consultas complexas com vários JOINs, use 32K de contexto para incluir o esquema completo. Defina um prompt de sistema: "Você é um especialista em SQL. Gere apenas SQL válido."' },
             { q: 'O que é o SWE-bench e por que ele substitui o HumanEval?', a: 'O SWE-bench testa se um modelo resolve issues reais do GitHub — ler bases de código, fazer mudanças em vários arquivos e escrever testes. Ao contrário do HumanEval (funções Python isoladas), o SWE-bench prevê o desempenho em fluxos de desenvolvimento reais. SWE-bench Verified e SWE-bench Pro são variantes diferentes e suas pontuações não são intercambiáveis. Em 2026, o SWE-bench é o benchmark principal para avaliar modelos de código em uso real.' },
             { q: 'Como conecto um modelo de código local ao VS Code?', a: 'Instale a extensão Continue.dev pelo marketplace do VS Code. Nas configurações do Continue, escolha o Ollama como provedor e informe seu modelo (por exemplo, `qwen3:8b`, `qwen3.8`, `codestral:22b`). A extensão se conecta ao Ollama em localhost:11434 automaticamente. Use Cmd+I (macOS) ou Ctrl+I (Windows) para acionar a geração de código em linha.' },
+            { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -2472,7 +2476,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B ist das beste lokale Coding-LLM für eine 24-GB-GPU (18 GB, 61,7 SWE-bench Pro). Vergleich mit Devstral Small 2, Laguna XS 2.1 und Qwen3 8B nach VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-de.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**Das beste lokale LLM für Programmierung 2026 ist Qwen3.8 27B (Alibaba, Apache 2.0, dichtes 27B-Modell): Qwen gibt 61,7 auf SWE-bench Pro an, es läuft mit 18 GB und 256K Kontextfenster über `ollama run qwen3.8`. Devstral Small 2 (24B, 15 GB) ist das beste agentische Coding-Modell für 16-GB-Rechner, Laguna XS 2.1 (Poolside, 20 GB) zielt auf lange agentische Sitzungen, Codestral 22B bleibt die FIM-Wahl für IDE-Autovervollständigung, und Qwen3 8B ist die Wahl für 8 GB RAM.** Kimi K2.6 und Kimi K2.7 Code sind die größten offenen Coding-Modelle, bei Ollama aber mit 1T Parametern nur als Cloud-Tag verfügbar und lokal erst ab etwa 300 GB Speicher nutzbar. SWE-bench Pro und SWE-bench Verified sind die Hauptbenchmarks; die Werte stammen von den Herstellern und nutzen unterschiedliche Testumgebungen, sie sind daher nur als Richtwerte zu lesen.',
       audience: 'Anfänger, die ihr erstes lokales LLM auf Consumer-Hardware ausführen',
       readTime: '9 Min. Lesezeit',
@@ -2880,6 +2884,7 @@ schema: {
             { q: 'Kann ich lokale Coding-Modelle für SQL-Generierung nutzen?', a: 'Ja -- Qwen3.8 27B und Devstral Small 2 beherrschen SQL-Generierung. Gib das Tabellenschema im Prompt-Kontext an. Für komplexe Multi-Join-Abfragen nutze 32K Kontext, um das vollständige Schema einzubinden. Setze einen System-Prompt: „Du bist ein SQL-Experte. Erzeuge ausschließlich gültiges SQL."' },
             { q: 'Was ist SWE-bench und warum ersetzt es HumanEval?', a: 'SWE-bench testet, ob ein Modell echte GitHub-Issues lösen kann — Codebasen lesen, Änderungen über mehrere Dateien vornehmen und Tests schreiben. Anders als HumanEval (einzelne Python-Funktionen) sagt SWE-bench voraus, wie sich ein Modell in echten Entwicklungs-Workflows schlägt. SWE-bench Verified und SWE-bench Pro sind verschiedene Varianten, ihre Werte sind nicht austauschbar. 2026 ist SWE-bench der wichtigste Benchmark zur Bewertung von Coding-Modellen für den praktischen Einsatz.' },
             { q: 'Wie verbinde ich ein lokales Coding-Modell mit VS Code?', a: 'Installiere die Continue.dev-Erweiterung aus dem VS-Code-Marketplace. Wähle in den Continue-Einstellungen Ollama als Anbieter und gib dein Modell an (z. B. `qwen3:8b`, `qwen3.8`, `codestral:22b`). Die Erweiterung verbindet sich automatisch mit Ollama unter localhost:11434. Mit Cmd+I (macOS) oder Strg+I (Windows) löst du die Inline-Codegenerierung aus.' },
+            { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
           ],
         },
         sources: {
@@ -3091,7 +3096,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B est le meilleur LLM local pour coder sur un GPU de 24 Go (18 Go, 61,7 SWE-bench Pro). Comparez Devstral Small 2, Laguna XS 2.1 et Qwen3 8B par VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-fr.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**Le meilleur LLM local pour coder en 2026 est Qwen3.8 27B (Alibaba, Apache 2.0, modèle dense de 27B) : Qwen annonce 61,7 sur SWE-bench Pro, et il tourne avec 18 Go et une fenêtre de contexte de 256K via `ollama run qwen3.8`. Devstral Small 2 (24B, 15 Go) est le meilleur modèle de codage agentique pour les machines de 16 Go, Laguna XS 2.1 (Poolside, 20 Go) vise les longues sessions agentiques, Codestral 22B reste le choix FIM pour l\'autocomplétion en IDE, et Qwen3 8B convient aux machines de 8 Go de RAM.** Kimi K2.6 et Kimi K2.7 Code sont les plus grands modèles de code ouverts, mais avec 1T de paramètres ils ne sont disponibles qu\'en cloud sur Ollama et demandent environ 300 Go de mémoire ou plus en local. SWE-bench Pro et SWE-bench Verified sont les benchmarks principaux ; les scores sont annoncés par les éditeurs avec des protocoles différents et sont à lire comme des ordres de grandeur.',
       audience: 'Débutants exécutant leur premier LLM local sur du matériel grand public',
       readTime: '9 min de lecture',
@@ -3495,6 +3500,7 @@ schema: {
             { q: 'Puis-je utiliser des modèles de code locaux pour générer du SQL ?', a: 'Oui -- Qwen3.8 27B et Devstral Small 2 gèrent la génération de SQL. Fournissez le schéma des tables dans le contexte du prompt. Pour les requêtes complexes avec plusieurs jointures, utilisez 32K de contexte pour inclure le schéma complet. Définissez un prompt système : « Vous êtes un expert SQL. Générez uniquement du SQL valide. »' },
             { q: 'Qu\'est-ce que SWE-bench et pourquoi remplace-t-il HumanEval ?', a: 'SWE-bench teste la capacité d\'un modèle à résoudre de vrais tickets GitHub — lire des bases de code, faire des modifications multi-fichiers et écrire des tests. Contrairement à HumanEval (fonctions Python isolées), SWE-bench prédit les performances d\'un modèle dans de vrais workflows de développement. SWE-bench Verified et SWE-bench Pro sont des variantes différentes dont les scores ne sont pas interchangeables. En 2026, SWE-bench est le benchmark principal pour évaluer les modèles de code en usage réel.' },
             { q: 'Comment connecter un modèle de code local à VS Code ?', a: 'Installez l\'extension Continue.dev depuis le marketplace de VS Code. Dans les paramètres de Continue, choisissez Ollama comme fournisseur et indiquez votre modèle (par ex. `qwen3:8b`, `qwen3.8`, `codestral:22b`). L\'extension se connecte automatiquement à Ollama sur localhost:11434. Utilisez Cmd+I (macOS) ou Ctrl+I (Windows) pour lancer la génération de code en ligne.' },
+            { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
           ],
         },
         sources: {
@@ -3706,7 +3712,7 @@ schema: {
       metaDescription: 'Qwen3.8 27Bは24GB GPU向けの最高のローカルコーディングLLM（18GB、SWE-bench Pro 61.7）。Devstral Small 2、Laguna XS 2.1、Qwen3 8BをVRAM別に比較。',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-ja.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**2026年コーディング向け最高のローカルLLMはQwen3.8 27B（Alibaba、Apache 2.0、27B密集モデル）です。Qwenの公表値でSWE-bench Pro 61.7、`ollama run qwen3.8`で18GB・256Kコンテキストで動作します。Devstral Small 2（24B、15GB）は16GBマシン向けの最高のエージェントコーディングモデル、Laguna XS 2.1（Poolside、20GB）は長時間のエージェントセッション向け、Codestral 22BはIDEオートコンプリート向けFIMの定番、Qwen3 8Bは8GB RAM向けです。** Kimi K2.6とKimi K2.7 Codeは最大級のオープンなコーディングモデルですが、1TパラメータでOllamaではクラウド専用、ローカル実行には約300GB以上のメモリが必要です。主要ベンチマークはSWE-bench ProとSWE-bench Verifiedです。スコアは各社の公表値で評価環境が異なるため、目安として読んでください。',
       audience: 'コンシューマハードウェア上で初めてのローカルLLMを実行している初心者',
       readTime: '9分で読める',
@@ -4119,6 +4125,7 @@ schema: {
             { q: 'ローカルのコーディングモデルでSQL生成はできますか？', a: 'はい。Qwen3.8 27BとDevstral Small 2はSQL生成に対応します。プロンプトのコンテキストにテーブルスキーマを含めてください。複数JOINを含む複雑なクエリでは、32Kコンテキストで完全なスキーマを含めます。システムプロンプトは「あなたはSQLの専門家です。有効なSQLのみを生成してください。」のように設定します。' },
             { q: 'SWE-benchとは何で、なぜHumanEvalに代わるのですか？', a: 'SWE-benchは、実際のGitHub issueを解決できるか — コードベースを読み、複数ファイルを変更し、テストを書く — を測定します。単一のPython関数を測るHumanEvalと違い、SWE-benchは実際の開発ワークフローでの性能を予測します。SWE-bench VerifiedとSWE-bench Proは別バリアントで、スコアは互換性がありません。2026年には、実用面でコーディングモデルを評価する主要ベンチマークになっています。' },
             { q: 'ローカルのコーディングモデルをVS Codeに接続するには？', a: 'VS CodeマーケットプレイスからContinue.dev拡張機能をインストールします。Continueの設定でプロバイダーにOllamaを選び、モデル（例：`qwen3:8b`、`qwen3.8`、`codestral:22b`）を指定します。拡張機能はlocalhost:11434のOllamaに自動接続します。Cmd+I（macOS）またはCtrl+I（Windows）でインラインのコード生成を起動します。' },
+            { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
           ],
         },
         sources: {
@@ -4145,7 +4152,7 @@ schema: {
         headline: '2026年コーディング向け最高のローカルLLM：Qwen3.8 27B・Devstral・Laguna',
         description: 'Qwen3.8 27B（18GB、Qwen公表のSWE-bench Pro 61.7）は24GB GPU向けの最高のローカルコーディングLLM。Devstral Small 2、Laguna XS 2.1、Codestral 22B、Qwen3 8BをVRAM別に比較。',
         datePublished: '2026-04-04',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-11',
         url: 'https://www.promptquorum.com/ja/local-llms/best-local-llms-for-coding',
         inLanguage: 'ja',
         author: { '@type': 'Organization', 'name': 'PromptQuorum' },
@@ -4333,7 +4340,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B是24GB显卡上最佳的本地编程LLM（18GB，SWE-bench Pro 61.7）。按显存对比Devstral Small 2、Laguna XS 2.1与Qwen3 8B。',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-zh.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**2026年最佳本地编程LLM是Qwen3.8 27B（Alibaba，Apache 2.0，27B密集模型）：Qwen公布SWE-bench Pro为61.7，通过`ollama run qwen3.8`以18GB内存和256K上下文窗口运行。Devstral Small 2（24B，15GB）是16GB设备上最佳的代理编码模型，Laguna XS 2.1（Poolside，20GB）面向长时间代理会话，Codestral 22B仍是IDE自动补全的FIM首选，Qwen3 8B适合8GB内存。** Kimi K2.6和Kimi K2.7 Code是最大的开源编程模型，但拥有1T参数，在Ollama上仅提供云端版本，本地运行需要约300GB或更多内存。主要基准是SWE-bench Pro和SWE-bench Verified；分数均由厂商公布且评测框架不同，仅供参考，不能直接比较。',
       audience: '在消费级硬件上运行首个本地LLM的初学者',
       readTime: '阅读约9分钟',
@@ -4746,6 +4753,7 @@ schema: {
             { q: '可以用本地编程模型生成SQL吗？', a: '可以 -- Qwen3.8 27B和Devstral Small 2都能处理SQL生成。请在提示上下文中提供表结构。对于复杂的多表连接查询，使用32K上下文以包含完整结构。设置系统提示：“你是SQL专家。只生成有效的SQL。”' },
             { q: '什么是SWE-bench，为什么它取代HumanEval？', a: 'SWE-bench测试模型解决真实GitHub问题的能力——阅读代码库、跨文件修改并编写测试。与HumanEval（单个Python函数）不同，SWE-bench能预测模型在真实开发工作流中的表现。SWE-bench Verified和SWE-bench Pro是不同变体，分数不可互换。2026年，SWE-bench是评估实际编程模型的主要基准。' },
             { q: '如何把本地编程模型连接到VS Code？', a: '从VS Code市场安装Continue.dev扩展。在Continue设置中选择Ollama作为提供方并指定模型（例如`qwen3:8b`、`qwen3.8`、`codestral:22b`）。扩展会自动连接到localhost:11434上的Ollama。使用Cmd+I（macOS）或Ctrl+I（Windows）触发行内代码生成。' },
+            { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
           ],
         },
         sources: {
@@ -4772,7 +4780,7 @@ schema: {
         headline: '2026年最佳本地编程LLM：Qwen3.8 27B、Devstral、Laguna',
         description: 'Qwen3.8 27B（18GB，Qwen公布的SWE-bench Pro为61.7）是24GB显卡上最佳的本地编程LLM。按显存对比Devstral Small 2、Laguna XS 2.1、Codestral 22B和Qwen3 8B。',
         datePublished: '2026-04-04',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-11',
         url: 'https://www.promptquorum.com/zh/local-llms/best-local-llms-for-coding',
         inLanguage: 'zh',
         author: { '@type': 'Organization', 'name': 'PromptQuorum' },
@@ -4964,7 +4972,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B는 24GB GPU용 최고의 로컬 코딩 LLM입니다(18GB, SWE-bench Pro 61.7). Devstral Small 2, Laguna XS 2.1, Qwen3 8B를 VRAM별로 비교하세요.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-ko.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-11',
       leadAnswerBlock: '**2026년 코딩용 최고의 로컬 LLM은 Qwen3.8 27B(Alibaba, Apache 2.0, 27B 밀집 모델)입니다. Qwen은 SWE-bench Pro 61.7을 발표했으며, `ollama run qwen3.8`로 18GB 메모리와 256K 컨텍스트 창에서 실행됩니다. Devstral Small 2(24B, 15GB)는 16GB 기기에서 가장 좋은 에이전트 코딩 모델이고, Laguna XS 2.1(Poolside, 20GB)은 장시간 에이전트 세션을 겨냥하며, Codestral 22B는 IDE 자동 완성용 FIM의 표준으로 남아 있고, Qwen3 8B는 8GB RAM에 적합합니다.** Kimi K2.6과 Kimi K2.7 Code는 가장 큰 오픈 코딩 모델이지만 1T 파라미터이므로 Ollama에서는 클라우드 전용이며 로컬 실행에는 약 300GB 이상의 메모리가 필요합니다. 주요 벤치마크는 SWE-bench Pro와 SWE-bench Verified이며, 점수는 각 개발사가 서로 다른 평가 환경에서 발표한 값이므로 직접 비교가 아닌 참고용으로 읽어야 합니다.',
       quickAnswerTop: {
         ko: {
@@ -5393,6 +5401,7 @@ schema: {
             { q: '로컬 코딩 모델로 SQL을 생성할 수 있나요?', a: '네 -- Qwen3.8 27B와 Devstral Small 2는 SQL 생성을 처리합니다. 프롬프트 컨텍스트에 테이블 스키마를 제공하세요. 조인이 많은 복잡한 쿼리는 32K 컨텍스트로 전체 스키마를 포함합니다. 시스템 프롬프트는 "당신은 SQL 전문가입니다. 유효한 SQL만 생성하세요."처럼 설정하세요.' },
             { q: 'SWE-bench란 무엇이고 왜 HumanEval을 대체하나요?', a: 'SWE-bench는 모델이 실제 GitHub 이슈를 해결하는 능력 — 코드베이스 읽기, 여러 파일 수정, 테스트 작성 — 을 평가합니다. 단일 Python 함수를 평가하는 HumanEval과 달리, SWE-bench는 실제 개발 워크플로에서의 성능을 예측합니다. SWE-bench Verified와 SWE-bench Pro는 서로 다른 변형이라 점수가 호환되지 않습니다. 2026년에는 실제 사용을 위한 코딩 모델 평가의 주요 벤치마크입니다.' },
             { q: '로컬 코딩 모델을 VS Code에 연결하려면 어떻게 하나요?', a: 'VS Code 마켓플레이스에서 Continue.dev 확장을 설치하세요. Continue 설정에서 제공자로 Ollama를 선택하고 모델(예: `qwen3:8b`, `qwen3.8`, `codestral:22b`)을 지정합니다. 확장은 localhost:11434의 Ollama에 자동으로 연결됩니다. Cmd+I(macOS) 또는 Ctrl+I(Windows)로 인라인 코드 생성을 실행하세요.' },
+            { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
           ],
         },
         sources: {
