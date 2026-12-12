@@ -7951,7 +7951,7 @@
       "images": []
     },
     "pydantic-ai-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -10458,7 +10458,7 @@
       "images": []
     },
     "lm-playground-review": {
-      "dateModified": "2026-10-16",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-16",
       "hasSections": true,
@@ -11466,7 +11466,7 @@
       "images": []
     },
     "parrot-review": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-18",
       "hasSections": true,
@@ -12060,7 +12060,7 @@
       "images": []
     },
     "openrag-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -15102,7 +15102,7 @@
       "images": []
     },
     "vllm-mlx-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,

@@ -50,7 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/langflow-ai/openrag/releases',
   },
   verdict: 'Best for developers who want a ready-wired, Apache-2.0 RAG stack (Langflow, OpenSearch, Docling) with a chat UI and are happy to run containers through a terminal setup; limited by the Docker/Podman and 50 GB disk needs, WSL-only Windows support and a default OpenAI path.',
-  lastVerifiedDate: '2026-11-06',
-  lastUpstreamUpdate: '2026-11-06', // GitHub API: last push 2026-11-06, latest release v0.8.1 published 2026-10-29, read 2026-11-06
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-11-23', // GitHub release v0.8.2, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/langflow-ai/openrag',
 }

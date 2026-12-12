@@ -53,8 +53,8 @@ export const app: ToolRecord = {
   // catalog with in-app downloads; visionInput = "Vision/image input" (Gemma 4, Gemma 3, Qwen 3.5, Ministral 3);
   // voice = on-device voice DICTATION (Nemotron ASR, website + release 1.10.0; not in the Play description) — no spoken replies stated.
   compare: { offline: true, importModels: true, modelDownloads: true, visionInput: true, voice: true },
-  lastVerifiedDate: '2026-10-16',
-  lastUpstreamUpdate: '2026-10-12', // GitHub release 1.10.1, read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-10-24', // GitHub release 1.10.2, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/andriydruk/LMPlayground/releases',
   reviewSlug: 'lm-playground-review',
   pqReview: {
