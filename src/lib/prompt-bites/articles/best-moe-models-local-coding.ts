@@ -55,7 +55,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>A Mixture of Experts (MoE) model routes each token through a few expert sub-networks, so speed follows the active parameters while memory follows the total parameters.</strong> Qwen3.6-35B-A3B has 256 experts and activates 8 routed plus 1 shared expert per token (3B of 35B parameters), according to its Hugging Face model card.',
           'A 3B-active MoE therefore generates tokens at roughly the cost of a small dense model, but its 14–37 GB download must still sit in VRAM or fast unified memory. The sizes in the table are Ollama downloads; add headroom for the context cache.',
           'Model-card benchmark scores are vendor-reported on different agent setups: SWE-bench Verified is 73.4 for Qwen3.6-35B-A3B, 70.6 for Qwen3-Coder-Next and 59.2 for GLM-4.7-Flash. Treat them as directional rather than a head-to-head; PromptQuorum did not re-run them.',
-          'Qwen4-35B-A3B is not part of the SWE-bench comparison: its model card reports benchmark results as a chart image, and PromptQuorum has not tested it.',
+          'Qwen4-35B-A3B is not part of the SWE-bench comparison: its model card reports results from Qwen's own evaluation setup, and PromptQuorum has not tested it.',
         ],
         columns: ['Model', 'Total / active', 'Ollama size', 'Memory tier'],
         rows: [
@@ -190,7 +190,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Ein Mixture-of-Experts-Modell (MoE) leitet jeden Token durch einige Experten-Subnetze: Die Geschwindigkeit folgt den aktiven Parametern, der Speicherbedarf den Gesamtparametern.</strong> Qwen3.6-35B-A3B hat laut Hugging-Face-Model-Card 256 Experten und aktiviert pro Token 8 geroutete plus 1 geteilten Experten (3B von 35B Parametern).',
           'Ein MoE mit 3B aktiven Parametern generiert Tokens daher ungefähr zum Aufwand eines kleinen Dense-Modells, doch der Download von 14–37 GB muss trotzdem in VRAM oder schnellen Unified Memory passen. Die Größen in der Tabelle sind Ollama-Downloads; rechnen Sie Spielraum für den Kontext-Cache ein.',
           'Benchmark-Werte auf Model Cards stammen von den Herstellern und aus unterschiedlichen Agent-Setups: SWE-bench Verified liegt bei 73,4 für Qwen3.6-35B-A3B, 70,6 für Qwen3-Coder-Next und 59,2 für GLM-4.7-Flash. Verstehen Sie sie als Orientierung, nicht als direkten Vergleich; PromptQuorum hat sie nicht erneut gemessen.',
-          'Qwen4-35B-A3B ist nicht Teil des SWE-bench-Vergleichs: Seine Model Card zeigt die Benchmark-Ergebnisse als Diagramm-Bild, und PromptQuorum hat es nicht getestet.',
+          'Qwen4-35B-A3B ist nicht Teil des SWE-bench-Vergleichs: Seine Model Card nennt Ergebnisse aus Qwens eigenem Testaufbau, und PromptQuorum hat es nicht getestet.',
         ],
         columns: ['Modell', 'Gesamt / aktiv', 'Ollama-Größe', 'Speicherstufe'],
         rows: [
@@ -325,7 +325,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Un modèle Mixture of Experts (MoE) fait passer chaque token par quelques sous-réseaux experts : la vitesse suit les paramètres actifs, la mémoire suit les paramètres totaux.</strong> Selon sa fiche Hugging Face, Qwen3.6-35B-A3B compte 256 experts et en active 8 routés plus 1 partagé par token (3B de ses 35B paramètres).',
           'Un MoE à 3B actifs génère donc des tokens pour un coût proche d\'un petit modèle dense, mais son téléchargement de 14 à 37 Go doit tout de même tenir en VRAM ou en mémoire unifiée rapide. Les tailles du tableau sont celles des téléchargements Ollama ; prévoyez une marge pour le cache de contexte.',
           'Les scores des fiches modèles sont publiés par les éditeurs, avec des configurations d\'agent différentes : SWE-bench Verified vaut 73,4 pour Qwen3.6-35B-A3B, 70,6 pour Qwen3-Coder-Next et 59,2 pour GLM-4.7-Flash. Lisez-les comme des ordres de grandeur, pas comme un duel direct ; PromptQuorum ne les a pas relancés.',
-          'Qwen4-35B-A3B ne figure pas dans la comparaison SWE-bench : sa fiche modèle présente les résultats de benchmark sous forme d\'image de graphique, et PromptQuorum ne l\'a pas testé.',
+          'Qwen4-35B-A3B ne figure pas dans la comparaison SWE-bench : sa fiche modèle présente des résultats issus du protocole d\'évaluation de Qwen, et PromptQuorum ne l\'a pas testé.',
         ],
         columns: ['Modèle', 'Total / actifs', 'Taille Ollama', 'Palier mémoire'],
         rows: [
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Mixture of Experts（MoE）モデルは各トークンを少数のエキスパートに通すため、速度はアクティブパラメータに、メモリは総パラメータに比例します。</strong>Hugging Faceのモデルカードによると、Qwen3.6-35B-A3Bは256のエキスパートを持ち、トークンごとにルーティングされる8つと共有1つを使います（35Bのうち3B）。',
           'そのためアクティブ3BのMoEは小型Denseモデル並みのコストでトークンを生成しますが、14〜37GBのダウンロード分はVRAMか高速なユニファイドメモリに載せる必要があります。表のサイズはOllamaのダウンロードサイズなので、コンテキストキャッシュ分の余裕を見込んでください。',
           'モデルカードのベンチマークは各開発元の報告値で、エージェント設定も異なります。SWE-bench VerifiedはQwen3.6-35B-A3Bが73.4、Qwen3-Coder-Nextが70.6、GLM-4.7-Flashが59.2です。直接比較ではなく目安として扱ってください。PromptQuorumは再測定していません。',
-          'Qwen4-35B-A3BはSWE-benchの比較に含めていません。モデルカードではベンチマーク結果がグラフ画像で示されており、PromptQuorumでは検証していません。',
+          'Qwen4-35B-A3BはSWE-benchの比較に含めていません。モデルカードの結果はQwen独自の評価環境によるもので、PromptQuorumでは検証していません。',
         ],
         columns: ['モデル', '総計 / アクティブ', 'Ollamaサイズ', '必要メモリ'],
         rows: [
@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>混合专家（MoE）模型让每个 token 只经过少数专家子网络，因此速度取决于激活参数，内存取决于总参数。</strong>根据 Hugging Face 模型卡，Qwen3.6-35B-A3B 有 256 个专家，每个 token 激活 8 个路由专家加 1 个共享专家（35B 中的 3B 参数）。',
           '因此激活参数 3B 的 MoE 生成 token 的成本接近小型稠密模型，但 14–37GB 的下载体积仍必须放进显存或高速统一内存。表中的体积是 Ollama 下载大小，请为上下文缓存预留余量。',
           '模型卡上的基准分数由各厂商自行报告，且使用不同的智能体配置：SWE-bench Verified 上 Qwen3.6-35B-A3B 为 73.4，Qwen3-Coder-Next 为 70.6，GLM-4.7-Flash 为 59.2。请将其视为参考而非直接对比；PromptQuorum 未重新测试。',
-          'Qwen4-35B-A3B 未纳入 SWE-bench 对比：其模型卡以图表图片形式给出基准测试结果，且 PromptQuorum 未对其进行测试。',
+          'Qwen4-35B-A3B 未纳入 SWE-bench 对比：其模型卡给出的是 Qwen 自有评测环境下的结果，且 PromptQuorum 未对其进行测试。',
         ],
         columns: ['模型', '总计 / 激活', 'Ollama 体积', '内存档位'],
         rows: [
@@ -730,7 +730,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Un modelo Mixture of Experts (MoE) enruta cada token por unas pocas subredes expertas: la velocidad depende de los parámetros activos y la memoria de los parámetros totales.</strong> Según su ficha en Hugging Face, Qwen3.6-35B-A3B tiene 256 expertos y activa 8 enrutados más 1 compartido por token (3B de sus 35B parámetros).',
           'Por eso un MoE con 3B activos genera tokens a un coste similar al de un modelo denso pequeño, pero su descarga de 14–37 GB debe caber igualmente en VRAM o en memoria unificada rápida. Los tamaños de la tabla son descargas de Ollama; deja margen para la caché de contexto.',
           'Las puntuaciones de las fichas de modelo las publica cada fabricante con configuraciones de agente distintas: SWE-bench Verified es 73,4 para Qwen3.6-35B-A3B, 70,6 para Qwen3-Coder-Next y 59,2 para GLM-4.7-Flash. Tómalas como orientación y no como comparación directa; PromptQuorum no las ha vuelto a medir.',
-          'Qwen4-35B-A3B no forma parte de la comparación de SWE-bench: su ficha de modelo presenta los resultados de benchmarks como imagen de gráfico, y PromptQuorum no lo ha probado.',
+          'Qwen4-35B-A3B no forma parte de la comparación de SWE-bench: su ficha de modelo presenta resultados del entorno de evaluación propio de Qwen, y PromptQuorum no lo ha probado.',
         ],
         columns: ['Modelo', 'Total / activos', 'Tamaño Ollama', 'Nivel de memoria'],
         rows: [
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Um modelo Mixture of Experts (MoE) encaminha cada token por poucas sub-redes especialistas: a velocidade acompanha os parâmetros ativos e a memória acompanha os parâmetros totais.</strong> Segundo a ficha no Hugging Face, o Qwen3.6-35B-A3B tem 256 especialistas e ativa 8 roteados mais 1 compartilhado por token (3B dos seus 35B parâmetros).',
           'Um MoE com 3B ativos gera tokens, portanto, a um custo próximo ao de um modelo denso pequeno, mas seu download de 14–37 GB ainda precisa caber em VRAM ou em memória unificada rápida. Os tamanhos da tabela são downloads do Ollama; reserve folga para o cache de contexto.',
           'As pontuações das fichas de modelo são divulgadas pelos próprios fabricantes, com configurações de agente diferentes: o SWE-bench Verified é 73,4 para o Qwen3.6-35B-A3B, 70,6 para o Qwen3-Coder-Next e 59,2 para o GLM-4.7-Flash. Use-as como referência, não como comparação direta; a PromptQuorum não as refez.',
-          'O Qwen4-35B-A3B não entra na comparação de SWE-bench: o model card apresenta os resultados de benchmark como imagem de gráfico, e a PromptQuorum não o testou.',
+          'O Qwen4-35B-A3B não entra na comparação de SWE-bench: o model card apresenta resultados do ambiente de avaliação da própria Qwen, e a PromptQuorum não o testou.',
         ],
         columns: ['Modelo', 'Total / ativos', 'Tamanho Ollama', 'Faixa de memória'],
         rows: [
@@ -1000,7 +1000,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>يمرّر نموذج ⁨Mixture of Experts⁩ (⁨MoE⁩) كل رمز عبر عدد قليل من الشبكات الفرعية الخبيرة، فتتبع السرعة المعاملات النشطة وتتبع الذاكرة المعاملات الإجمالية.</strong> وفق بطاقة النموذج على ⁨Hugging Face⁩، يضم ⁨Qwen3.6-35B-A3B⁩ ‏⁨256⁩ خبيرًا ويفعّل لكل رمز ⁨8⁩ خبراء موجَّهين وخبيرًا مشتركًا واحدًا (⁨3B⁩ من أصل ⁨35B⁩).',
           'لذلك يولّد ⁨MoE⁩ بمعامل نشط ⁨3B⁩ الرموز بتكلفة قريبة من نموذج كثيف صغير، لكن تنزيله البالغ ⁨14⁩–⁨37 GB⁩ يجب أن يتسع مع ذلك في ⁨VRAM⁩ أو في ذاكرة موحدة سريعة. الأحجام في الجدول هي أحجام تنزيل ⁨Ollama⁩، فاترك هامشًا لذاكرة السياق المؤقتة.',
           'نتائج الاختبارات في بطاقات النماذج مُعلنة من الشركات المطورة وبإعدادات وكلاء مختلفة: نتيجة ⁨SWE-bench Verified⁩ هي ⁨73.4⁩ لـ ⁨Qwen3.6-35B-A3B⁩ و⁨70.6⁩ لـ ⁨Qwen3-Coder-Next⁩ و⁨59.2⁩ لـ ⁨GLM-4.7-Flash.⁩ اعتبرها مؤشرًا لا مقارنة مباشرة؛ ولم تعد ⁨PromptQuorum⁩ قياسها.',
-          'لا يدخل ⁨Qwen4-35B-A3B⁩ في مقارنة ⁨SWE-bench⁩: إذ تعرض بطاقة نموذجه نتائج الاختبارات في صورة رسم بياني، ولم تختبره ⁨PromptQuorum.⁩',
+          'لا يدخل ⁨Qwen4-35B-A3B⁩ في مقارنة ⁨SWE-bench⁩: إذ تعرض بطاقة نموذجه نتائج من إعداد التقييم الخاص بـ ⁨Qwen⁩، ولم تختبره ⁨PromptQuorum.⁩',
         ],
         columns: ['النموذج', 'الإجمالي / النشط', 'حجم ⁨Ollama⁩', 'فئة الذاكرة'],
         rows: [
@@ -1135,7 +1135,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Mixture of Experts(MoE) 모델은 각 토큰을 소수의 전문가 서브네트워크로만 보내므로, 속도는 활성 파라미터를 따르고 메모리는 전체 파라미터를 따릅니다.</strong> Hugging Face 모델 카드에 따르면 Qwen3.6-35B-A3B는 256개의 전문가를 갖고 토큰당 라우팅된 8개와 공유 1개를 활성화합니다(35B 중 3B).',
           '따라서 활성 3B의 MoE는 작은 밀집 모델 수준의 비용으로 토큰을 생성하지만, 14~37GB의 다운로드 분량은 여전히 VRAM이나 빠른 통합 메모리에 올라가야 합니다. 표의 크기는 Ollama 다운로드 크기이므로 컨텍스트 캐시 여유분을 더해 계산하십시오.',
           '모델 카드의 벤치마크 점수는 각 개발사가 서로 다른 에이전트 설정으로 보고한 값입니다. SWE-bench Verified는 Qwen3.6-35B-A3B가 73.4, Qwen3-Coder-Next가 70.6, GLM-4.7-Flash가 59.2입니다. 직접 비교가 아닌 참고용으로 보십시오. PromptQuorum은 재측정하지 않았습니다.',
-          'Qwen4-35B-A3B는 SWE-bench 비교에 포함하지 않았습니다. 모델 카드가 벤치마크 결과를 차트 이미지로 제공하며, PromptQuorum은 이 모델을 테스트하지 않았습니다.',
+          'Qwen4-35B-A3B는 SWE-bench 비교에 포함하지 않았습니다. 모델 카드의 결과는 Qwen 자체 평가 환경에서 나온 것이며, PromptQuorum은 이 모델을 테스트하지 않았습니다.',
         ],
         columns: ['모델', '전체 / 활성', 'Ollama 크기', '메모리 구간'],
         rows: [
