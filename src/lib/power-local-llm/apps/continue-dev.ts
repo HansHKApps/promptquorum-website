@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // docs.continue.dev has no stated fixed hardware minimum for the extension itself; it's a VS Code/JetBrains client, floor depends entirely on the local or cloud model backend configured, verified 2026-09-13
-  stars: 35757,
+  stars: 36662,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['code'],
@@ -45,6 +45,6 @@ export const app: ToolRecord = {
   // README: 'no longer actively maintained and is read-only for all users'; GitHub archived flag is false, checked 2026-09-21
   upstreamStatus: { state: 'unmaintained' },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-09', // GitHub last push, read 2026-12-12
-  lastUpstreamUpdateSource: 'https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode',
+  lastUpstreamUpdate: '2026-07-21', // last commit on main (later pushes are CLA-bot signatures only), read 2026-12-12
+  lastUpstreamUpdateSource: 'https://github.com/continuedev/continue/commits/main',
 }
