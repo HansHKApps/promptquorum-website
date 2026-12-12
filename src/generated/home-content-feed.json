@@ -29002,7 +29002,7 @@
     "title": "DSPy Review: Features, Optimizers, Alternatives",
     "excerpt": "DSPy is Stanford NLP's free, MIT-licensed framework for programming (not prompting) LLMs — Signatures, Modules, and optimizers like MIPROv2. Verified GitHub data and install steps.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29011,7 +29011,7 @@
     "title": "DSPy Review: Funktionen, Optimizer, Alternativen",
     "excerpt": "DSPy ist Stanford NLPs kostenloses, MIT-lizenziertes Framework zum Programmieren (nicht Prompten) von LLMs — Signatures, Modules und Optimizer wie MIPROv2. Verifizierte GitHub-Daten und Installationsschritte.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29020,7 +29020,7 @@
     "title": "DSPy: avis, fonctionnalités et alternatives",
     "excerpt": "DSPy est le framework gratuit de Stanford NLP, sous licence MIT, pour programmer (pas prompter) les LLM — Signatures, Modules et optimiseurs comme MIPROv2. Données GitHub vérifiées et étapes d'installation.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29029,7 +29029,7 @@
     "title": "DSPyレビュー：機能・オプティマイザー・代替ツール",
     "excerpt": "DSPyはStanford NLPの無料・MITライセンスのLLMプログラミング（プロンプトではなく）フレームワーク——Signature、Module、MIPROv2などのオプティマイザー。検証済みGitHubデータとインストール手順。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29038,7 +29038,7 @@
     "title": "DSPy评测：功能、优化器与替代方案",
     "excerpt": "DSPy是斯坦福NLP出品的免费、MIT许可的LLM编程（而非提示）框架——Signature、Module与MIPROv2等优化器。已核实的GitHub数据与安装步骤。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29047,7 +29047,7 @@
     "title": "Reseña de DSPy: funciones, optimizadores, alternativas",
     "excerpt": "DSPy es el framework gratuito de Stanford NLP, con licencia MIT, para programar (no dar prompts a) LLM — Signatures, Modules y optimizadores como MIPROv2. Datos de GitHub verificados y pasos de instalación.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29056,7 +29056,7 @@
     "title": "DSPy: análise, recursos e alternativas",
     "excerpt": "DSPy é o framework gratuito da Stanford NLP, licença MIT, para programar (não dar prompts a) LLMs — Signatures, Modules e otimizadores como MIPROv2. Dados verificados do GitHub e passos de instalação.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29065,7 +29065,7 @@
     "title": "مراجعة DSPy: الميزات والمُحسِّنات والبدائل",
     "excerpt": "DSPy إطار عمل مجاني من Stanford NLP، مرخّص بموجب MIT، لبرمجة (لا مُوجَّهة) نماذج اللغة — Signatures وModules ومُحسِّنات مثل MIPROv2. بيانات GitHub موثّقة وخطوات تثبيت.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -29074,7 +29074,7 @@
     "title": "DSPy 리뷰: 기능, 옵티마이저, 대안",
     "excerpt": "DSPy는 Stanford NLP의 무료 MIT 라이선스 LLM 프로그래밍(프롬프팅이 아닌) 프레임워크입니다 — Signature, Module, MIPROv2 같은 옵티마이저. 검증된 GitHub 데이터와 설치 방법.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/dspy-review",
     "cluster": "power-local-llm"
   },
@@ -32242,7 +32242,7 @@
     "title": "Docker Model Runner Review: Local LLMs via the Docker CLI",
     "excerpt": "Docker Model Runner runs LLMs locally via the Docker CLI, using llama.cpp or vLLM as a native host process. Install steps, API endpoint, and pricing for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32251,7 +32251,7 @@
     "title": "Docker Model Runner Review: Lokale LLMs über die Docker-CLI",
     "excerpt": "Docker Model Runner führt LLMs lokal über die Docker-CLI aus, mit llama.cpp oder vLLM als nativem Host-Prozess. Installation, API-Endpunkt und Preise für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32260,7 +32260,7 @@
     "title": "Docker Model Runner: avis sur les LLM locaux via la CLI Docker",
     "excerpt": "Docker Model Runner exécute des LLM en local via la CLI Docker, avec llama.cpp ou vLLM comme processus natif de l'hôte. Installation, API et tarifs pour 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32269,7 +32269,7 @@
     "title": "Docker Model Runnerレビュー：Docker CLIで動かすローカルLLM",
     "excerpt": "Docker Model RunnerはDocker CLIでLLMをローカル実行、llama.cppまたはvLLMをネイティブホストプロセスとして使用。2026年版のインストール手順・APIエンドポイント・料金を解説。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32278,7 +32278,7 @@
     "title": "Docker Model Runner评测：通过Docker CLI运行本地LLM",
     "excerpt": "Docker Model Runner通过Docker CLI在本地运行LLM，llama.cpp或vLLM作为原生宿主进程运行。2026年安装步骤、API端点与定价详解。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32287,7 +32287,7 @@
     "title": "Docker Model Runner Reseña: LLMs locales con la CLI de Docker",
     "excerpt": "Docker Model Runner ejecuta LLMs en local vía la CLI de Docker, con llama.cpp o vLLM como proceso nativo del host. Instalación, API y precios para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32296,7 +32296,7 @@
     "title": "Docker Model Runner: Análise de LLMs Locais via CLI do Docker",
     "excerpt": "O Docker Model Runner executa LLMs localmente pela CLI do Docker, com llama.cpp ou vLLM como processo nativo do host. Instalação, endpoint de API e preços para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32305,7 +32305,7 @@
     "title": "مراجعة Docker Model Runner: تشغيل نماذج اللغة الكبيرة محليًا عبر واجهة أوامر Docker",
     "excerpt": "تُشغّل Docker Model Runner نماذج اللغة الكبيرة محليًا عبر واجهة أوامر Docker، مع llama.cpp أو vLLM كعملية مضيف أصلية. خطوات التثبيت ونقطة نهاية API والأسعار لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -32314,7 +32314,7 @@
     "title": "Docker Model Runner 리뷰: Docker CLI로 실행하는 로컬 LLM",
     "excerpt": "Docker Model Runner는 Docker CLI로 LLM을 로컬에서 실행하며, llama.cpp 또는 vLLM을 네이티브 호스트 프로세스로 사용합니다. 2026년 기준 설치 방법, API 엔드포인트, 요금제를 정리했습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/docker-model-runner-review",
     "cluster": "power-local-llm"
   },
@@ -37669,7 +37669,7 @@
     "title": "Foundry Local Review: Microsoft's On-Device AI Runtime",
     "excerpt": "Foundry Local is Microsoft's on-device AI inference tool with native SDKs and automatic hardware acceleration. Verified install steps, licensing, and how it differs from Azure AI Foundry, for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37678,7 +37678,7 @@
     "title": "Foundry Local Review: Microsofts On-Device-KI-Laufzeitumgebung",
     "excerpt": "Foundry Local ist Microsofts On-Device-KI-Inferenz-Tool mit nativen SDKs und automatischer Hardware-Beschleunigung. Geprüfte Installationsschritte, Lizenzierung und der Unterschied zu Azure AI Foundry, für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37687,7 +37687,7 @@
     "title": "Foundry Local Review: l'environnement d'exécution IA sur l'appareil de Microsoft",
     "excerpt": "Foundry Local est l'outil d'inférence IA sur l'appareil de Microsoft, avec SDK natifs et accélération matérielle automatique. Étapes d'installation vérifiées, licence et différence avec Azure AI Foundry, pour 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37696,7 +37696,7 @@
     "title": "Foundry Localレビュー：MicrosoftのオンデバイスAIランタイム",
     "excerpt": "Foundry LocalはMicrosoftのオンデバイスAI推論ツールで、ネイティブSDKと自動ハードウェアアクセラレーションを備えています。2026年版の検証済みインストール手順、ライセンス、Azure AI Foundryとの違い。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37705,7 +37705,7 @@
     "title": "Foundry Local评测：微软的设备端AI运行时",
     "excerpt": "Foundry Local是微软的设备端AI推理工具，具有原生SDK和自动硬件加速功能。2026年经核实的安装步骤、许可方式，以及与Azure AI Foundry的区别。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37714,7 +37714,7 @@
     "title": "Foundry Local Review: el runtime de IA en el dispositivo de Microsoft",
     "excerpt": "Foundry Local es la herramienta de inferencia de IA en el dispositivo de Microsoft, con SDK nativos y aceleración por hardware automática. Pasos de instalación verificados, licencia y diferencia con Azure AI Foundry, para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37723,7 +37723,7 @@
     "title": "Foundry Local Review: o runtime de IA no dispositivo da Microsoft",
     "excerpt": "Foundry Local é a ferramenta de inferência de IA no dispositivo da Microsoft, com SDKs nativos e aceleração por hardware automática. Passos de instalação verificados, licenciamento e diferença em relação ao Azure AI Foundry, para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37732,7 +37732,7 @@
     "title": "مراجعة Foundry Local: بيئة تشغيل الذكاء الاصطناعي على الجهاز من Microsoft",
     "excerpt": "Foundry Local هي أداة الاستدلال بالذكاء الاصطناعي على الجهاز من Microsoft، وتتميز بحزم SDK أصلية وتسريع تلقائي للأجهزة. خطوات تثبيت موثّقة وترخيص والفرق مع Azure AI Foundry لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -37741,7 +37741,7 @@
     "title": "Foundry Local 리뷰: Microsoft의 온디바이스 AI 런타임",
     "excerpt": "Foundry Local은 네이티브 SDK와 자동 하드웨어 가속 기능을 갖춘 Microsoft의 온디바이스 AI 추론 도구입니다. 2026년 기준 검증된 설치 단계, 라이선스, Azure AI Foundry와의 차이점을 확인하세요.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/foundry-local-review",
     "cluster": "power-local-llm"
   },
@@ -38884,7 +38884,7 @@
     "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
     "excerpt": "LiteLLM is an open-source LLM gateway (MIT core, separate enterprise license) that unifies 100+ provider APIs behind one OpenAI-compatible interface.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38893,7 +38893,7 @@
     "title": "LiteLLM Review: Ein Gateway für über 100 LLM-Anbieter-APIs",
     "excerpt": "LiteLLM (BerriAI/litellm) ist ein Open-Source-LLM-Gateway für 100+ Anbieter-APIs: Kosten, MIT-Lizenz, Enterprise für Unternehmen, SDK- und Proxy-Setup.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38902,7 +38902,7 @@
     "title": "LiteLLM: une passerelle unique pour plus de 100 API LLM",
     "excerpt": "LiteLLM : passerelle LLM open source (cœur MIT, licence enterprise séparée) unifiant plus de 100 API de fournisseurs via une interface compatible OpenAI.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38911,7 +38911,7 @@
     "title": "LiteLLMレビュー：100以上のLLM APIを束ねる単一ゲートウェイ",
     "excerpt": "LiteLLMはオープンソースのLLMゲートウェイ（MIT、別途enterprise例外あり）で、100以上のプロバイダーAPIをOpenAI互換インターフェースの背後に統合。2026年版SDK・プロキシ設定ガイド。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38920,7 +38920,7 @@
     "title": "LiteLLM 评测：统一网关接入100多个LLM提供商API",
     "excerpt": "LiteLLM是一个开源LLM网关（MIT许可，另有单独的enterprise例外），将100多个提供商API统一在一个OpenAI兼容接口之后。2026年SDK与代理部署指南。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38929,7 +38929,7 @@
     "title": "LiteLLM: una sola puerta de enlace para más de 100 API de LLM",
     "excerpt": "LiteLLM: puerta de enlace de LLM de código abierto (núcleo MIT, licencia enterprise aparte) que unifica más de 100 API de proveedores con interfaz OpenAI.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38938,7 +38938,7 @@
     "title": "LiteLLM: um único gateway para mais de 100 APIs de LLM",
     "excerpt": "LiteLLM: gateway de LLM de código aberto (núcleo MIT, licença enterprise separada) que unifica 100+ APIs de provedores com interface compatível OpenAI.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38947,7 +38947,7 @@
     "title": "مراجعة LiteLLM: بوابة واحدة لأكثر من 100 واجهة برمجة لمزوّدي نماذج اللغة",
     "excerpt": "LiteLLM بوابة مفتوحة المصدر لنماذج اللغة (نواة MIT وترخيص enterprise منفصل) توحّد أكثر من 100 واجهة برمجة خلف واجهة متوافقة مع OpenAI.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -38956,7 +38956,7 @@
     "title": "LiteLLM 리뷰: 100개 이상 LLM 제공업체 API를 위한 단일 게이트웨이",
     "excerpt": "LiteLLM은 100개 이상의 제공업체 API를 OpenAI 호환 인터페이스로 통합하는 오픈소스 LLM 게이트웨이입니다. MIT 코어, 별도 enterprise 라이선스.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-10-24",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/litellm-review",
     "cluster": "power-local-llm"
   },
@@ -40423,7 +40423,7 @@
     "title": "LLM Hub Review: On-Device AI Suite for Android and iPhone",
     "excerpt": "LLM Hub review: an on-device AI app for Android and iPhone with chat, an MCP agent, image and music generation. Pricing, the PolyForm license, privacy, and limits.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40432,7 +40432,7 @@
     "title": "LLM-Hub-Rezension: On-Device-KI-Suite für Android und iPhone",
     "excerpt": "LLM-Hub-Rezension: On-Device-KI-App für Android und iPhone mit Chat, MCP-Agent sowie Bild- und Musikgenerierung. Preis, PolyForm-Lizenz, Datenschutz, Grenzen.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40441,7 +40441,7 @@
     "title": "Avis LLM Hub : suite d'IA sur l'appareil pour Android et iPhone",
     "excerpt": "Avis LLM Hub : appli d'IA sur l'appareil pour Android et iPhone avec chat, agent MCP, images et musique. Tarifs, licence PolyForm, confidentialité et limites.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40450,7 +40450,7 @@
     "title": "LLM Hubレビュー:Android・iPhone向けのオンデバイスAIスイート",
     "excerpt": "LLM Hubレビュー:チャット、MCPエージェント、画像・音楽生成を備えたAndroid・iPhone向けのオンデバイスAIアプリ。料金、PolyFormライセンス、プライバシー、制約を解説します。",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40459,7 +40459,7 @@
     "title": "LLM Hub 评测:适用于 Android 和 iPhone 的设备端 AI 套件",
     "excerpt": "LLM Hub 评测:适用于 Android 和 iPhone 的设备端 AI 应用,含聊天、MCP 智能体、图像和音乐生成。涵盖价格、PolyForm 许可证、隐私与局限。",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40468,7 +40468,7 @@
     "title": "Análisis de LLM Hub: suite de IA en el dispositivo para Android y iPhone",
     "excerpt": "Análisis de LLM Hub: app de IA en el dispositivo para Android y iPhone con chat, agente MCP e imágenes y música. Precio, licencia PolyForm y límites.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40477,7 +40477,7 @@
     "title": "LLM Hub: Análise da Suíte de IA no Dispositivo para Android e iPhone",
     "excerpt": "Análise do LLM Hub: app de IA no dispositivo para Android e iPhone com chat, agente MCP, imagens e música. Preço, licença PolyForm, privacidade e limites.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40486,7 +40486,7 @@
     "title": "مراجعة LLM Hub: مجموعة ذكاء اصطناعي على الجهاز لأندرويد و iPhone",
     "excerpt": "مراجعة LLM Hub: تطبيق ذكاء اصطناعي على الجهاز لأندرويد و iPhone بدردشة ووكيل MCP وتوليد صور وموسيقى. السعر وترخيص PolyForm والخصوصية والقيود.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -40495,7 +40495,7 @@
     "title": "LLM Hub 리뷰: Android·iPhone용 온디바이스 AI 종합 앱",
     "excerpt": "LLM Hub 리뷰: 채팅, MCP 에이전트, 이미지·음악 생성, 번역, 받아쓰기를 갖춘 Android·iPhone용 온디바이스 AI 앱입니다. 가격, 비상업용 PolyForm 라이선스, 개인정보 처리, 그리고 출처로 확인되지 않은 한계까지 정리했습니다.",
     "publishDate": "2026-10-03",
-    "dateModified": "2026-10-03",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/llm-hub-review",
     "cluster": "power-local-llm"
   },
@@ -46012,7 +46012,7 @@
     "title": "Facet Review: Local Photo Scoring, Culling and Gallery",
     "excerpt": "Facet review: free MIT-licensed tool that scores, culls and browses photos locally, with face grouping and search. Setup, model licences, privacy.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46021,7 +46021,7 @@
     "title": "Facet-Rezension: lokale Foto-Bewertung, Aussortieren und Galerie",
     "excerpt": "Facet-Rezension: kostenloses MIT-Werkzeug zum lokalen Bewerten und Aussortieren von Fotos, mit Gesichtsgruppen und Suche. Lizenzen, Datenschutz.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46030,7 +46030,7 @@
     "title": "Avis sur Facet : notation, tri et galerie de photos en local",
     "excerpt": "Avis sur Facet : outil gratuit MIT qui note, trie et parcourt vos photos en local, avec visages regroupés et recherche. Licences et confidentialité.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46039,7 +46039,7 @@
     "title": "Facetレビュー：ローカルで写真を採点・選別・閲覧",
     "excerpt": "Facetのレビュー。写真をローカルで採点・選別・閲覧できる無料のMITツールで、顔のグループ化と自然言語検索に対応。導入方法、モデルのライセンス、プライバシーを解説します。",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46048,7 +46048,7 @@
     "title": "Facet 评测：本地照片评分、筛选与图库",
     "excerpt": "Facet 评测：免费的 MIT 许可证工具，可在本地为照片评分、筛选和浏览，支持人脸分组与自然语言搜索。涵盖安装方式、模型许可证、隐私以及我们未能核实的内容。",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46057,7 +46057,7 @@
     "title": "Análisis de Facet: puntuación, selección y galería de fotos en local",
     "excerpt": "Análisis de Facet: herramienta gratuita MIT que puntúa, selecciona y explora fotos en local, con caras agrupadas y búsqueda. Licencias y privacidad.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46066,7 +46066,7 @@
     "title": "Análise do Facet: pontuação, seleção e galeria de fotos locais",
     "excerpt": "Análise do Facet: ferramenta gratuita MIT que pontua, seleciona e navega fotos localmente, com rostos agrupados e busca. Instalação, licenças, privacidade.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46075,7 +46075,7 @@
     "title": "مراجعة Facet: تقييم الصور وفرزها ومعرضها محليًا",
     "excerpt": "مراجعة Facet: أداة مجانية بترخيص MIT تقيّم الصور وتفرزها وتتصفحها محليًا، مع تجميع الوجوه والبحث بلغة طبيعية. الإعداد وتراخيص النماذج والخصوصية.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -46084,7 +46084,7 @@
     "title": "Facet 리뷰: 로컬 사진 점수화·선별·갤러리",
     "excerpt": "Facet 리뷰: 사진을 로컬에서 점수화·선별·탐색하는 무료 MIT 도구로, 얼굴 묶기와 자연어 검색을 지원합니다. 설치 방법, 모델 라이선스, 개인정보를 다룹니다.",
     "publishDate": "2026-10-28",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/facet-review",
     "cluster": "power-local-llm"
   },
@@ -57595,7 +57595,7 @@
     "title": "Milvus Review: The Open-Source Vector Database for Local RAG",
     "excerpt": "Milvus review: free Apache-2.0 vector database for RAG, from pip-installed Milvus Lite to Kubernetes. Milvus 3.0 adds lake-native search. Facts for 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57604,7 +57604,7 @@
     "title": "Milvus-Rezension: Die quelloffene Vektordatenbank für lokales RAG",
     "excerpt": "Milvus im Test: kostenlose Apache-2.0-Vektordatenbank für RAG, von Milvus Lite per pip bis Kubernetes. Milvus 3.0 bringt Lake-native-Suche (2026).",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57613,7 +57613,7 @@
     "title": "Milvus Avis: la base de données vectorielle open source pour le RAG local",
     "excerpt": "Avis Milvus : base vectorielle Apache-2.0 gratuite pour le RAG, de Milvus Lite (pip) à Kubernetes. Milvus 3.0 ajoute la recherche lake-native.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57622,7 +57622,7 @@
     "title": "Milvusレビュー：ローカルRAG向けオープンソースベクトルデータベース",
     "excerpt": "Milvusレビュー：RAG向けの無料Apache-2.0ベクトルDB。pipで入るMilvus LiteからKubernetesまで対応。Milvus 3.0でレイクネイティブ検索を追加。2026年版。",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57631,7 +57631,7 @@
     "title": "Milvus 评测：面向本地 RAG 的开源向量数据库",
     "excerpt": "Milvus评测:免费的Apache-2.0向量数据库,适用于RAG,从pip安装的Milvus Lite到Kubernetes。Milvus 3.0新增湖原生检索。2026年事实。",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57640,7 +57640,7 @@
     "title": "Reseña de Milvus: La Base de Datos Vectorial de Código Abierto para RAG Local",
     "excerpt": "Análisis de Milvus: base vectorial Apache-2.0 gratuita para RAG, de Milvus Lite con pip a Kubernetes. Milvus 3.0 añade búsqueda lake-native. Datos de 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57649,7 +57649,7 @@
     "title": "Análise do Milvus: O Banco de Dados Vetorial de Código Aberto para RAG Local",
     "excerpt": "Análise do Milvus: banco vetorial Apache-2.0 gratuito para RAG, do Milvus Lite via pip ao Kubernetes. O Milvus 3.0 traz busca lake-native. Fatos de 2026.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57658,7 +57658,7 @@
     "title": "مراجعة Milvus: قاعدة البيانات المتجهية مفتوحة المصدر لـ RAG المحلي",
     "excerpt": "مراجعة Milvus: قاعدة بيانات متجهية مجانية بترخيص Apache-2.0 لـ RAG، من Milvus Lite إلى Kubernetes. يضيف Milvus 3.0 البحث الأصلي للبحيرات.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -57667,7 +57667,7 @@
     "title": "Milvus 리뷰: 로컬 RAG를 위한 오픈소스 벡터 데이터베이스",
     "excerpt": "Milvus 리뷰: RAG용 무료 Apache-2.0 벡터 DB, pip로 설치하는 Milvus Lite부터 Kubernetes까지. Milvus 3.0에서 레이크 네이티브 검색 추가.",
     "publishDate": "2026-09-18",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/milvus-review",
     "cluster": "power-local-llm"
   },
@@ -58891,7 +58891,7 @@
     "title": "NVIDIA Dynamo Review: Datacenter-Scale Inference Serving",
     "excerpt": "NVIDIA Dynamo is a free, open-source distributed inference framework with 8,100+ GitHub stars, built for multi-GPU, multi-node LLM serving, not laptops.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58900,7 +58900,7 @@
     "title": "NVIDIA-Dynamo-Rezension: Inferenz-Serving im Rechenzentrumsmaßstab",
     "excerpt": "NVIDIA Dynamo ist ein kostenloses, quelloffenes Framework für verteiltes Inferencing mit über 8.100 GitHub-Stars, gebaut für Multi-GPU-, Multi-Node-LLM-Serving — nicht für Laptops.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58909,7 +58909,7 @@
     "title": "Avis sur NVIDIA Dynamo : le service d'inférence à l'échelle du datacenter",
     "excerpt": "NVIDIA Dynamo est un framework d'inférence distribué gratuit et open source, fort de 8 100+ étoiles GitHub, conçu pour le service LLM multi-GPU et multi-nœud, pas les ordinateurs portables.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58918,7 +58918,7 @@
     "title": "NVIDIA Dynamoレビュー:データセンター規模の推論サービング",
     "excerpt": "NVIDIA DynamoはGitHubスター8,100件超の無料オープンソース分散推論フレームワークです。ノートPCではなく、マルチGPU・マルチノードのLLMサービング向けに作られています。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58927,7 +58927,7 @@
     "title": "NVIDIA Dynamo评测：数据中心级推理服务",
     "excerpt": "NVIDIA Dynamo是一款免费开源的分布式推理框架，GitHub星标数超过8,100，专为多GPU、多节点LLM服务而生，而非面向笔记本电脑。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58936,7 +58936,7 @@
     "title": "NVIDIA Dynamo: reseña de un servicio de inferencia a escala de centro de datos",
     "excerpt": "NVIDIA Dynamo es un framework gratuito y de código abierto de inferencia distribuida con más de 8.100 estrellas en GitHub, hecho para servir LLM en múltiples GPU y nodos, no en laptops.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58945,7 +58945,7 @@
     "title": "NVIDIA Dynamo: Análise do Serving de Inferência em Escala de Data Center",
     "excerpt": "O NVIDIA Dynamo é um framework gratuito e de código aberto de inferência distribuída com mais de 8.100 estrelas no GitHub, feito para servir LLMs em múltiplas GPUs e nós, não para laptops.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58954,7 +58954,7 @@
     "title": "مراجعة NVIDIA Dynamo: خدمة الاستدلال بحجم مراكز البيانات",
     "excerpt": "NVIDIA Dynamo إطار عمل مجاني ومفتوح المصدر للاستدلال الموزّع، بأكثر من 8,100 نجمة على GitHub، مصمم لخدمة نماذج اللغة الكبيرة عبر عدة وحدات معالجة رسومية وعقد، وليس لأجهزة الكمبيوتر المحمولة.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
@@ -58963,7 +58963,7 @@
     "title": "NVIDIA Dynamo 리뷰: 데이터센터급 추론 서빙",
     "excerpt": "NVIDIA Dynamo는 GitHub 스타 8,100개 이상을 보유한 무료 오픈소스 분산 추론 프레임워크로, 노트북이 아닌 멀티 GPU, 멀티 노드 LLM 서빙을 위해 만들어졌습니다.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/dynamo-review",
     "cluster": "power-local-llm"
   },
