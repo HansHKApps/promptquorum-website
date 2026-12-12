@@ -174,6 +174,7 @@ import { app as app_readanydoc } from './apps/readanydoc'
 import { app as app_chattermate } from './apps/chattermate'
 import { app as app_pocketbot } from './apps/pocketbot'
 import { app as app_chocky } from './apps/chocky'
+import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_amical } from './apps/amical'
@@ -858,6 +859,7 @@ export const localAiApps: ToolRecord[] = [
   app_chattermate,
   app_pocketbot,
   app_chocky,
+  app_vanta_client,
   app_diffusionbear,
   app_phosphene,
   app_amical,
