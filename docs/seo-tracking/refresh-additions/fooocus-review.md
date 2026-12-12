@@ -26,3 +26,976 @@
 - أحدث إصدار من Fooocus على GitHub هو 2.5.5، نُشر في 12 أغسطس 2024، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 根据项目的[Releases页面](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)，Fooocus在GitHub上的最新版本为2.5.5，发布于2024年8月12日（2026年12月12日核对）。PromptQuorum未测试此版本。
 - 프로젝트의 [Releases 페이지](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)에 따르면 GitHub의 Fooocus 최신 릴리스는 2024년 8월 12일에 공개된 2.5.5입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- ⚠️ **No update since 1 December 2025: Fooocus has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **Fooocus is a free, open-source local interface for Stable Diffusion XL that hides almost all technical settings behind presets, which makes it 
+- Fooocus is not abandoned, but its own README states the project entered "Limited Long-Term Support (LTS) with bug fixes only" mode — the last tagged release was v2.5.5 on August 12, 2024, and there are no plans to support newer architectures like FLUX. The GitHub repository is not archived and has s
+- The GitHub repository is not archived, but the latest commit on its main branch is from September 2025; the most recent push (1 December 2025) was an automated dependency-update branch. For newer models, the community forks FooocusPlus and RuinedFooocus still receive commits.
+- Safety: an [open GitHub issue](https://github.com/lllyasviel/Fooocus/issues/4115) reports that applying metadata from a crafted image can run code. Only apply metadata from images you created yourself or fully trust.
+- Fooocus was built, in the project's own words, from a mixture of the [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) and [ComfyUI](https://github.com/comfy-org/ComfyUI) codebases — reusing their inference techniques while presenting a radically simplif
+- This is not the same as an abandoned project, but activity is low. The GitHub repository is **not archived** and stays open to issues and pull requests (250 open issues and 67 open pull requests when this review was updated). The latest commit on the main branch is dated 2 September 2025 and the lat
+- The practical takeaway: Fooocus still does what it was built for, but do not expect fixes to arrive quickly. Readers who specifically want FLUX, SD 3.5 or other newer model architectures in a simplified UI will not find that in the original Fooocus and should look at ComfyUI, SwarmUI, WebUI Forge or
+- Maintenance-status facts verified directly against the lllyasviel/Fooocus GitHub repository and README, and the mashb1t/Fooocus fork, — repository push dates, release dates, and open-issue counts change over time; re-check [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) before
+- Is Fooocus Safe and Private to Run?
+- Fooocus generates images on your own computer, but an open GitHub report says that applying metadata from a crafted image can run code, so treat images from strangers with care.
+- **Get Fooocus only from the [official GitHub repository](https://github.com/lllyasviel/Fooocus).** The README says the lookalike websites using the Fooocus name are fake.
+- **Known open security report:** [issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115), filed in October 2025, shows that text stored in an image\'s metadata is passed to Python\'s `eval()` when you load the image and click "Apply Metadata", so a crafted file can run commands. The calls ar
+- **Network and privacy:** prompts are processed by models on your machine. Fooocus does need the internet to download models and dependencies, its update launcher contacts GitHub, and the `--disable-analytics` flag turns off the analytics of the Gradio web framework.
+- **Do not expose the web interface without a password.** The README states that access through `--listen` or `--share` is unauthenticated by default; you can add an `auth.json` file with user names and passwords.
+- This is a summary of public reports and of the project\'s README, not a security audit.
+- Windows users download a `.7z` package through the link in the [Download section of the README](https://github.com/lllyasviel/Fooocus#download); it includes an embedded Python environment, so no separate Python install is needed. Linux and Mac users clone the repository and set up a Conda or venv en
+- Common Fooocus Problems and Fixes
+- **Most start-up crashes in the README\'s troubleshooting guide come down to memory: keep system swap switched on and free disk space available.** PromptQuorum has not tested these fixes.
+- **"RuntimeError: CPUAllocator" or the console closes:** enable system swap (virtual memory). The README asks for at least 40 GB of free space on each drive if the error stays.
+- **"MetadataIncompleteBuffer" or "PytorchStreamReader":** a model file is corrupted. Delete it and download it again.
+- **GeForce RTX 50-series shows "no kernel image is available":** Fooocus installs PyTorch 2.1.0 with CUDA 12.1, which does not support these cards. Users in [issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862) report that installing a newer PyTorch build for CUDA 12.8 into the embedded Py
+- **Very slow generation on an Nvidia card:** the README notes that some drivers above version 532 can be much slower and points to driver 531 as a fallback for older cards.
+- This section summarizes publicly published license metadata; it is not legal advice. Read the [Fooocus LICENSE file](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) and the specific checkpoint\'s license page before any commercial deployment.
+- **The minimum requirement to run Fooocus at all is 4 GB of Nvidia VRAM plus 8 GB of system RAM with virtual swap enabled**, per the specification table in the project\'s own README. This makes Fooocus one of the lower-barrier local Stable Diffusion UIs.
+- Figures are drawn directly from the "Minimal Requirement" table in the lllyasviel/Fooocus README — AMD and Mac support are both explicitly marked as beta/unofficial by the project itself, and exact VRAM usage varies with resolution, batch size, and installed drivers.
+- Confirmed directly from the project\'s own README — re-verify on [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) if evaluating this for a commercial deployment years from now.
+- Tab-based technical UI with a large extension ecosystem
+- Full pipeline control via a visual node graph; tends to support new model releases early
+- Apache 2.0, free (the hosted Invoke service ended after its team joined Adobe in 2025)
+- This is a positioning summary, not a benchmark ranking. Licenses, star counts, and maintenance status were verified directly against each project\'s GitHub repository and can change — see [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) for the underlying model family this article
+- Fooocus Forks: FooocusPlus, RuinedFooocus and mashb1t
+- **If you like the Fooocus workflow but want newer development, FooocusPlus and RuinedFooocus are the two projects with recent commits that we checked.** PromptQuorum has not tested any of them.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** latest commit 28 November 2026. Its README lists FLUX, Stable Diffusion 3.5 and Z-Image among the supported models, asks for at least 6 GB VRAM, 16 GB RAM and 50 GB of disk space, and says it supports RTX 50-series cards.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** latest commit 31 October 2026, installed with a setup script for Windows or Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** latest release 2.6.5 (12 August 2024), latest main-branch commit 24 January 2025.
+- Forks are separate projects with their own maintainers. Check a fork\'s repository and license before installing it.
+- **Owner of a lower-VRAM GPU.** The README lists a 4 GB VRAM minimum on Nvidia RTX 2000-series cards and newer, which makes Fooocus a reasonable entry point for SDXL on older or budget GPUs.
+- **Reader relying on the original project for fast bug fixes or new features.** The original repository is in bug-fix-only mode with no committed roadmap. Readers who need active development should look at a community fork such as [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) or at a 
+- **Team needing production-grade batch processing or an API-first workflow.** Fooocus is built around a Gradio web interface and its README documents no REST API — readers building an automated pipeline should look at ComfyUI\'s API mode or InvokeAI instead.
+- Only barely. The README says it is in "Limited Long-Term Support (LTS) with bug fixes only" mode: the last tagged release was v2.5.5 on August 12, 2024, and no support for newer model architectures like FLUX is planned. The repository is not archived; its latest main-branch commit is from September 
+- It depends on your goal. Fooocus is easier to start with because it hides technical parameters behind presets, at the cost of fine-grained control. AUTOMATIC1111\'s WebUI (or its WebUI Forge fork) exposes every parameter directly and has a large extension ecosystem. ComfyUI offers full pipeline cont
+- The latest release of Fooocus on GitHub is 2.5.5, published on 12 August 2024, according to the [project Releases page](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum has not tested this version.
+- Fooocus is a free, open-source image generator that runs Stable Diffusion XL on your own computer through a simple web interface. You type a prompt, and presets plus an offline GPT-2-based prompt expansion handle most of the settings.
+- Is Fooocus safe and private?
+- Images are generated on your own machine, and the only official source is the GitHub repository. However, an open GitHub report says that applying metadata from a crafted image can run code, and the fix has not been merged. Only apply metadata from images you trust, and do not expose the interface w
+- What can Fooocus do besides text-to-image?
+- According to its README it can upscale images, make subtle or strong variations, inpaint and outpaint, use an image as a prompt, swap faces, describe an uploaded image, and use wildcards and LoRA tags inside prompts.
+- Does Fooocus work on GeForce RTX 50-series cards?
+- Not reliably out of the box. Fooocus installs PyTorch 2.1.0, and users report a "no kernel image is available" error on RTX 50-series cards. The reported workaround is a newer PyTorch build for CUDA 12.8; FooocusPlus says it supports these cards. PromptQuorum has not tested either.
+- Fooocus is one of the simplest ways to run Stable Diffusion locally — the preset-and-prompt-expansion design genuinely removes the steepest part of the learning curve that makes AUTOMATIC1111 and ComfyUI intimidating to a first-time user, and it does so while running entirely offline on hardware as 
+- [mashb1t/Fooocus — GitHub repository](https://github.com/mashb1t/Fooocus) — fork by a Fooocus contributor; latest main-branch commit January 2025.
+- [Fooocus issue #4115: code execution through image metadata](https://github.com/lllyasviel/Fooocus/issues/4115) and [open pull request #4207 with a proposed fix](https://github.com/lllyasviel/Fooocus/pull/4207) — the security report discussed above.
+- [Fooocus issue #3862: GeForce RTX 50-series error](https://github.com/lllyasviel/Fooocus/issues/3862) — user reports and workarounds.
+- [FooocusPlus — GitHub repository](https://github.com/DavidDragonsage/FooocusPlus) and [RuinedFooocus — GitHub repository](https://github.com/runew0lf/RuinedFooocus) — community projects based on Fooocus.
+- [Lvmin Zhang — personal academic page](https://lvminzhang.com/) — biographical and research background for the creator.
+- ⚠️ **Kein Update seit dem 1. Dezember 2025: Bei Fooocus hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **Fooocus ist eine kostenlose, quelloffene lokale Oberfläche für Stable Diffusion XL, die fast alle technischen
+- Fooocus ist nicht aufgegeben, aber die eigene README erklärt, dass sich das Projekt im Zustand „Limited Long-Term Support (LTS) mit ausschließlich Bugfixes" befindet — das letzte getaggte Release war v2.5.5 am 12. August 2024, und es gibt keine Pläne, neuere Architekturen wie FLUX zu unterstützen. D
+- Das GitHub-Repository ist nicht archiviert, der letzte Commit auf dem Hauptzweig stammt aber vom September 2025; der jüngste Push (1. Dezember 2025) war ein automatischer Zweig für Abhängigkeits-Updates. Für neuere Modelle erhalten die Community-Forks FooocusPlus und RuinedFooocus weiterhin Commits.
+- Sicherheit: Ein [offenes GitHub-Issue](https://github.com/lllyasviel/Fooocus/issues/4115) meldet, dass das Übernehmen von Metadaten aus einem präparierten Bild Code ausführen kann. Übernehmen Sie Metadaten nur aus eigenen oder vertrauenswürdigen Bildern.
+- Fooocus entstand, so das Projekt selbst, aus einer Mischung der Codebasen von [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) und [ComfyUI](https://github.com/comfy-org/ComfyUI) — deren Inferenztechniken wurden übernommen, die Oberfläche jedoch radikal
+- Das ist nicht dasselbe wie ein aufgegebenes Projekt, die Aktivität ist jedoch gering. Das GitHub-Repository ist **nicht archiviert** und nimmt weiterhin Issues und Pull Requests an (250 offene Issues und 67 offene Pull Requests beim Stand dieser Überarbeitung). Der letzte Commit auf dem Hauptzweig i
+- Die praktische Konsequenz: Fooocus erledigt weiterhin das, wofür es gebaut wurde, schnelle Fehlerbehebungen sollten Sie aber nicht erwarten. Wer FLUX, SD 3.5 oder andere neuere Modellarchitekturen in einer vereinfachten Oberfläche sucht, findet das im originalen Fooocus nicht und sollte ComfyUI, Swa
+- Die Fakten zum Wartungsstatus wurden direkt anhand des GitHub-Repositorys und der README von lllyasviel/Fooocus sowie des Forks mashb1t/Fooocus verifiziert — Push-Daten, Release-Daten und die Zahl offener Issues ändern sich mit der Zeit; vor jeder erneuten Bewertung [github.com/lllyasviel/Fooocus](h
+- Ist Fooocus sicher und privat?
+- Fooocus erzeugt Bilder auf Ihrem eigenen Rechner, doch laut einer offenen GitHub-Meldung kann das Übernehmen von Metadaten aus einem präparierten Bild Code ausführen, weshalb bei fremden Bildern Vorsicht geboten ist.
+- **Laden Sie Fooocus nur aus dem [offiziellen GitHub-Repository](https://github.com/lllyasviel/Fooocus).** Laut README sind die nachgeahmten Websites mit dem Namen Fooocus gefälscht.
+- **Bekannte offene Sicherheitsmeldung:** [Issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115) vom Oktober 2025 zeigt, dass Text aus den Metadaten eines Bildes an Pythons `eval()` übergeben wird, wenn man das Bild lädt und auf „Apply Metadata" klickt; eine präparierte Datei kann so Befehle
+- **Netzwerk und Datenschutz:** Prompts werden von Modellen auf Ihrem Rechner verarbeitet. Fooocus braucht allerdings Internet zum Herunterladen von Modellen und Abhängigkeiten, der Update-Launcher kontaktiert GitHub, und mit `--disable-analytics` schalten Sie die Analyse des Web-Frameworks Gradio ab.
+- **Geben Sie die Weboberfläche nicht ohne Passwort frei.** Laut README ist der Zugriff über `--listen` oder `--share` standardmäßig ohne Anmeldung; mit einer Datei `auth.json` legen Sie Benutzernamen und Passwörter fest.
+- Dies ist eine Zusammenfassung öffentlicher Meldungen und der README des Projekts, kein Sicherheitsaudit.
+- Windows-Nutzer laden über den Link im [Download-Abschnitt der README](https://github.com/lllyasviel/Fooocus#download) ein `.7z`-Paket mit eingebetteter Python-Umgebung; eine separate Python-Installation ist nicht nötig. Linux- und Mac-Nutzer klonen das Repository und richten eine Conda- oder venv-Um
+- Häufige Fooocus-Probleme und Lösungen
+- **Die meisten Startabstürze in der Fehlerbehebungsanleitung des Projekts hängen mit dem Speicher zusammen: Lassen Sie die Auslagerungsdatei aktiv und halten Sie Speicherplatz frei.** PromptQuorum hat diese Lösungen nicht getestet.
+- **„RuntimeError: CPUAllocator" oder die Konsole schließt sich:** virtuellen Arbeitsspeicher (Auslagerung) aktivieren. Bleibt der Fehler, verlangt die README mindestens 40 GB freien Platz auf jedem Laufwerk.
+- **„MetadataIncompleteBuffer" oder „PytorchStreamReader":** Eine Modelldatei ist beschädigt. Löschen und neu herunterladen.
+- **GeForce RTX 50 meldet „no kernel image is available":** Fooocus installiert PyTorch 2.1.0 mit CUDA 12.1, das diese Karten nicht unterstützt. Nutzer in [Issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862) berichten, dass ein neuerer PyTorch-Build für CUDA 12.8 in der eingebetteten Pytho
+- **Sehr langsame Generierung auf Nvidia-Karten:** Laut README können manche Treiber oberhalb von Version 532 deutlich langsamer sein; als Ausweichlösung für ältere Karten nennt sie Treiber 531.
+- Dieser Abschnitt fasst öffentlich zugängliche Lizenzangaben zusammen; er stellt keine Rechtsberatung dar. Vor jeder kommerziellen Nutzung die [Fooocus-LICENSE-Datei](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) und die Lizenzseite des konkreten Checkpoints lesen.
+- **Um Fooocus überhaupt zu betreiben, sind mindestens 4 GB Nvidia-VRAM plus 8 GB Arbeitsspeicher mit aktivierter virtueller Auslagerung nötig**, laut der Spezifikationstabelle in der eigenen README des Projekts. Damit gehört Fooocus zu den lokalen Stable-Diffusion-Oberflächen mit den niedrigsten Eins
+- Die Werte stammen direkt aus der Tabelle „Minimal Requirement" in der README von lllyasviel/Fooocus — AMD- und Mac-Unterstützung sind vom Projekt selbst ausdrücklich als Beta/inoffiziell gekennzeichnet, und der tatsächliche VRAM-Bedarf variiert mit Auflösung, Batch-Größe und installierten Treibern.
+- Direkt aus der eigenen README des Projekts bestätigt — bei einer Bewertung für eine kommerzielle Nutzung Jahre später erneut auf [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) prüfen.
+- Tab-basierte technische Oberfläche mit großem Erweiterungs-Ökosystem
+- Volle Pipeline-Kontrolle über einen visuellen Node-Graph; neue Modell-Releases meist früh
+- Apache 2.0, kostenlos (gehosteter Invoke-Dienst endete, nachdem das Team 2025 zu Adobe wechselte)
+- Dies ist eine Einordnung, keine Benchmark-Rangliste. Lizenzen, Sterne-Zahlen und Wartungsstatus wurden direkt anhand des jeweiligen GitHub-Repositorys verifiziert und können sich ändern — siehe [Stable-Diffusion-Rezension](/de/power-local-llm/stable-diffusion-review) für die zugrunde liegende Modell
+- Fooocus-Forks: FooocusPlus, RuinedFooocus und mashb1t
+- **Wer den Fooocus-Workflow mag, aber neuere Entwicklung will: FooocusPlus und RuinedFooocus sind die beiden geprüften Projekte mit aktuellen Commits.** PromptQuorum hat keines davon getestet.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** letzter Commit am 28. November 2026. Laut README unter anderem FLUX, Stable Diffusion 3.5 und Z-Image, mindestens 6 GB VRAM, 16 GB RAM und 50 GB Speicherplatz sowie Unterstützung für RTX-50-Karten.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** letzter Commit am 31. Oktober 2026, Installation per Setup-Skript für Windows oder Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** letztes Release 2.6.5 (12. August 2024), letzter Commit auf dem Hauptzweig am 24. Januar 2025.
+- Forks sind eigenständige Projekte mit eigenen Maintainern. Prüfen Sie Repository und Lizenz eines Forks vor der Installation.
+- **Besitzer:innen einer GPU mit wenig VRAM.** Die README nennt ein Minimum von 4 GB VRAM ab der Nvidia-RTX-2000er-Serie, womit Fooocus ein vertretbarer SDXL-Einstieg auf älteren oder günstigen GPUs ist.
+- **Leser:innen, die sich auf schnelle Bugfixes oder neue Funktionen des Original-Projekts verlassen.** Das Original-Repository befindet sich im reinen Bugfix-Modus ohne festen Fahrplan. Wer aktive Weiterentwicklung braucht, sollte einen Community-Fork wie [FooocusPlus](https://github.com/DavidDragons
+- **Teams, die produktionsreife Stapelverarbeitung oder einen API-first-Workflow brauchen.** Fooocus ist um eine Gradio-Weboberfläche herum gebaut und die README dokumentiert keine REST-API — wer eine automatisierte Pipeline aufbaut, sollte ComfyUIs API-Modus oder InvokeAI in Betracht ziehen.
+- Kaum noch. Laut README befindet es sich im Zustand „Limited Long-Term Support (LTS) mit ausschließlich Bugfixes": Das letzte getaggte Release war v2.5.5 am 12. August 2024, Unterstützung für neuere Architekturen wie FLUX ist nicht geplant. Das Repository ist nicht archiviert; der letzte Commit auf d
+- Das hängt vom Ziel ab. Fooocus ist einfacher im Einstieg, da es technische Parameter hinter Voreinstellungen verbirgt — auf Kosten feingranularer Kontrolle. AUTOMATIC1111s WebUI (oder dessen Fork WebUI Forge) zeigt jeden Parameter direkt an und hat ein großes Erweiterungs-Ökosystem. ComfyUI bietet v
+- Die neueste Version von Fooocus auf GitHub ist 2.5.5, veröffentlicht am 12. August 2024, laut der [Releases-Seite des Projekts](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum hat diese Version nicht getestet.
+- Fooocus ist ein kostenloser, quelloffener Bildgenerator, der Stable Diffusion XL über eine einfache Weboberfläche auf Ihrem eigenen Rechner ausführt. Sie geben einen Prompt ein; Voreinstellungen und eine offline laufende GPT-2-Prompt-Erweiterung übernehmen die meisten Einstellungen.
+- Ist Fooocus sicher und privat?
+- Die Bilder entstehen auf Ihrem Rechner, und die einzige offizielle Quelle ist das GitHub-Repository. Laut einer offenen GitHub-Meldung kann jedoch das Übernehmen von Metadaten aus einem präparierten Bild Code ausführen, und der Fix ist nicht übernommen. Übernehmen Sie Metadaten nur aus vertrauenswür
+- Was kann Fooocus außer Text-zu-Bild?
+- Laut README kann es Bilder hochskalieren, leichte oder starke Varianten erzeugen, Inpainting und Outpainting, ein Bild als Prompt nutzen, Gesichter tauschen, ein hochgeladenes Bild beschreiben sowie Wildcards und LoRA-Tags im Prompt verwenden.
+- Läuft Fooocus auf GeForce-RTX-50-Karten?
+- Nicht zuverlässig ohne Anpassung. Fooocus installiert PyTorch 2.1.0, und Nutzer melden auf RTX-50-Karten den Fehler „no kernel image is available". Als Umgehung wird ein neuerer PyTorch-Build für CUDA 12.8 genannt; FooocusPlus gibt an, diese Karten zu unterstützen. PromptQuorum hat beides nicht gete
+- Fooocus gehört zu den einfachsten Wegen, Stable Diffusion lokal zu betreiben — das Design aus Voreinstellungen und Prompt-Erweiterung nimmt tatsächlich genau den steilsten Teil der Lernkurve, der AUTOMATIC1111 und ComfyUI für Erstnutzer:innen einschüchternd macht, und tut dies, während es vollständi
+- [mashb1t/Fooocus — GitHub-Repository](https://github.com/mashb1t/Fooocus) — Fork eines Fooocus-Mitwirkenden; letzter Commit auf dem Hauptzweig im Januar 2025.
+- [Fooocus-Issue #4115: Codeausführung über Bild-Metadaten](https://github.com/lllyasviel/Fooocus/issues/4115) und [offener Pull Request #4207 mit vorgeschlagenem Fix](https://github.com/lllyasviel/Fooocus/pull/4207) — die oben besprochene Sicherheitsmeldung.
+- [Fooocus-Issue #3862: Fehler mit GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — Nutzerberichte und Umgehungen.
+- [FooocusPlus — GitHub-Repository](https://github.com/DavidDragonsage/FooocusPlus) und [RuinedFooocus — GitHub-Repository](https://github.com/runew0lf/RuinedFooocus) — Community-Projekte auf Basis von Fooocus.
+- [Lvmin Zhang — persönliche akademische Seite](https://lvminzhang.com/) — biografischer und wissenschaftlicher Hintergrund des Entwicklers.
+- ⚠️ **Sin actualizaciones desde el 1 de diciembre de 2025: Fooocus lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **Fooocus es una interfaz local gratuita y de código abierto para Stable Diffusion XL que oculta casi todos los ajustes t
+- El repositorio de GitHub no está archivado, pero el último commit de su rama principal es de septiembre de 2025; el push más reciente (1 de diciembre de 2025) fue una rama automática de actualización de dependencias. Para modelos más nuevos, los forks comunitarios FooocusPlus y RuinedFooocus siguen 
+- Seguridad: una [incidencia abierta en GitHub](https://github.com/lllyasviel/Fooocus/issues/4115) indica que aplicar los metadatos de una imagen manipulada puede ejecutar código. Aplica metadatos solo de imágenes propias o de plena confianza.
+- Fooocus se construyó, según el propio proyecto, a partir de una mezcla de las bases de código de [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) y [ComfyUI](https://github.com/comfy-org/ComfyUI), reutilizando sus técnicas de inferencia con una interfaz
+- No es lo mismo que un proyecto abandonado, pero la actividad es baja. El repositorio de GitHub **no está archivado** y sigue abierto a issues y pull requests (250 issues y 67 pull requests abiertos al actualizar este análisis). El último commit de la rama principal es del 2 de septiembre de 2025 y e
+- La conclusión práctica: Fooocus sigue haciendo aquello para lo que se creó, pero no esperes correcciones rápidas. Quien busque FLUX, SD 3.5 u otras arquitecturas más nuevas en una interfaz simplificada no las encontrará en el Fooocus original y debería mirar ComfyUI, SwarmUI, WebUI Forge o un fork c
+- Los datos sobre el estado de mantenimiento se verificaron directamente en el repositorio de GitHub y el README de lllyasviel/Fooocus, y en el fork mashb1t/Fooocus — las fechas de push, las fechas de lanzamiento y el número de issues abiertos cambian con el tiempo; conviene comprobar de nuevo [github
+- ¿Es Fooocus seguro y privado?
+- Fooocus genera las imágenes en tu propio equipo, pero un aviso abierto en GitHub indica que aplicar los metadatos de una imagen manipulada puede ejecutar código, así que ten cuidado con imágenes ajenas.
+- **Descarga Fooocus solo desde el [repositorio oficial de GitHub](https://github.com/lllyasviel/Fooocus).** El README advierte de que las webs que imitan el nombre Fooocus son falsas.
+- **Aviso de seguridad abierto:** la [incidencia n.º 4115](https://github.com/lllyasviel/Fooocus/issues/4115), de octubre de 2025, muestra que el texto de los metadatos de una imagen se pasa a la función `eval()` de Python al cargar la imagen y pulsar "Apply Metadata", de modo que un archivo manipulad
+- **Red y privacidad:** los prompts los procesan modelos en tu equipo. Fooocus sí necesita internet para descargar modelos y dependencias, su lanzador de actualizaciones contacta con GitHub y la opción `--disable-analytics` desactiva la analítica del framework web Gradio.
+- **No expongas la interfaz web sin contraseña.** El README indica que el acceso con `--listen` o `--share` no tiene autenticación por defecto; puedes añadir un archivo `auth.json` con usuarios y contraseñas.
+- Es un resumen de avisos públicos y del README del proyecto, no una auditoría de seguridad.
+- Los usuarios de Windows descargan un paquete `.7z` desde el enlace de la [sección de descarga del README](https://github.com/lllyasviel/Fooocus#download); incluye un entorno de Python, así que no hace falta instalarlo aparte. En Linux y Mac se clona el repositorio y se crea un entorno Conda o venv. 
+- Problemas habituales de Fooocus y soluciones
+- **La mayoría de los fallos al arrancar que recoge la guía del proyecto se deben a la memoria: mantén activada la memoria de intercambio y deja espacio libre en disco.** PromptQuorum no ha probado estas soluciones.
+- **"RuntimeError: CPUAllocator" o la consola se cierra:** activa la memoria de intercambio (virtual). Si el error persiste, el README pide al menos 40 GB libres en cada unidad.
+- **"MetadataIncompleteBuffer" o "PytorchStreamReader":** un archivo de modelo está dañado. Bórralo y descárgalo de nuevo.
+- **Una GeForce RTX 50 muestra "no kernel image is available":** Fooocus instala PyTorch 2.1.0 con CUDA 12.1, que no admite estas tarjetas. Usuarios de la [incidencia n.º 3862](https://github.com/lllyasviel/Fooocus/issues/3862) indican que ayuda instalar en el Python incluido una versión más nueva de 
+- **Generación muy lenta en tarjetas Nvidia:** según el README, algunos controladores posteriores al 532 pueden ser mucho más lentos; propone el 531 como alternativa para tarjetas antiguas.
+- Esta sección resume metadatos de licencia publicados públicamente; no constituye asesoramiento legal. Lee el [archivo LICENSE de Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) y la página de licencia del checkpoint concreto antes de cualquier despliegue comercial.
+- **El requisito mínimo para ejecutar Fooocus es 4 GB de VRAM Nvidia más 8 GB de RAM del sistema con memoria de intercambio virtual activada**, según la tabla de especificaciones del propio README del proyecto. Esto convierte a Fooocus en una de las interfaces locales de Stable Diffusion con menor bar
+- Las cifras proceden directamente de la tabla "Minimal Requirement" del README de lllyasviel/Fooocus — el propio proyecto marca explícitamente el soporte de AMD y Mac como beta/no oficial, y el uso real de VRAM varía según resolución, tamaño de lote y controladores instalados.
+- Confirmado directamente en el propio README del proyecto — vuelve a verificarlo en [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) si evalúas esto para un despliegue comercial años después.
+- Interfaz técnica basada en pestañas con un amplio ecosistema de extensiones
+- Control total del pipeline mediante un grafo de nodos visual; suele admitir pronto los modelos nuevos
+- Apache 2.0, gratis (el servicio alojado de Invoke terminó cuando su equipo se incorporó a Adobe en 2025)
+- Esto es un resumen de posicionamiento, no un ranking de rendimiento. Las licencias, el número de estrellas y el estado de mantenimiento se verificaron directamente en el repositorio de GitHub de cada proyecto y pueden cambiar — consulta [Stable Diffusion: Análisis](/es/power-local-llm/stable-diffusi
+- Forks de Fooocus: FooocusPlus, RuinedFooocus y mashb1t
+- **Si te gusta el flujo de Fooocus pero quieres un desarrollo más reciente, FooocusPlus y RuinedFooocus son los dos proyectos revisados con commits recientes.** PromptQuorum no ha probado ninguno.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** último commit el 28 de noviembre de 2026. Su README incluye FLUX, Stable Diffusion 3.5 y Z-Image entre los modelos, pide al menos 6 GB de VRAM, 16 GB de RAM y 50 GB de disco, y dice admitir las tarjetas RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** último commit el 31 de octubre de 2026; se instala con un script para Windows o Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** última versión 2.6.5 (12 de agosto de 2024), último commit en la rama principal el 24 de enero de 2025.
+- Los forks son proyectos independientes con sus propios responsables. Revisa el repositorio y la licencia antes de instalar uno.
+- **Propietario de una GPU con poca VRAM.** El README indica un mínimo de 4 GB de VRAM a partir de la serie Nvidia RTX 2000, lo que convierte a Fooocus en un punto de entrada razonable a SDXL en GPUs antiguas o económicas.
+- **Lector que dependa del proyecto original para correcciones rápidas o funciones nuevas.** El repositorio original está en modo de solo corrección de errores y sin hoja de ruta. Quien necesite desarrollo activo debería mirar un fork comunitario como [FooocusPlus](https://github.com/DavidDragonsage/F
+- **Equipos que necesiten procesamiento por lotes de nivel productivo o un flujo orientado a API.** Fooocus se basa en una interfaz web Gradio y su README no documenta ninguna API REST — quien construya una pipeline automatizada debería mirar el modo API de ComfyUI o InvokeAI.
+- Apenas. El README indica que está en modo "Limited Long-Term Support (LTS) solo con corrección de errores": el último lanzamiento etiquetado fue v2.5.5 el 12 de agosto de 2024 y no se planea admitir arquitecturas más nuevas como FLUX. El repositorio no está archivado; el último commit de la rama pri
+- Depende de tu objetivo. Fooocus es más fácil para empezar porque oculta los parámetros técnicos tras presets, a costa de un control detallado. La WebUI de AUTOMATIC1111 (o su fork WebUI Forge) muestra directamente cada parámetro y tiene un amplio ecosistema de extensiones. ComfyUI ofrece control tot
+- La última versión de Fooocus en GitHub es la 2.5.5, publicada el 12 de agosto de 2024, según la [página de Releases del proyecto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum no ha probado esta versión.
+- Fooocus es un generador de imágenes gratuito y de código abierto que ejecuta Stable Diffusion XL en tu propio equipo mediante una interfaz web sencilla. Escribes un prompt, y los presets y una expansión de prompts local basada en GPT-2 se ocupan de la mayoría de los ajustes.
+- ¿Es Fooocus seguro y privado?
+- Las imágenes se generan en tu equipo y la única fuente oficial es el repositorio de GitHub. Sin embargo, un aviso abierto indica que aplicar los metadatos de una imagen manipulada puede ejecutar código, y la corrección no se ha incorporado. Aplica metadatos solo de imágenes de confianza y no exponga
+- ¿Qué hace Fooocus además de texto a imagen?
+- Según su README, puede escalar imágenes, crear variaciones suaves o fuertes, hacer inpainting y outpainting, usar una imagen como prompt, intercambiar caras, describir una imagen subida y usar comodines y etiquetas LoRA en los prompts.
+- ¿Funciona Fooocus con las GeForce RTX 50?
+- No de forma fiable sin cambios. Fooocus instala PyTorch 2.1.0 y los usuarios informan del error "no kernel image is available" en las RTX 50. La solución citada es una versión más nueva de PyTorch para CUDA 12.8; FooocusPlus dice admitir estas tarjetas. PromptQuorum no ha probado ninguna de las dos.
+- Fooocus es una de las formas más sencillas de ejecutar Stable Diffusion en local — el diseño de presets y expansión de prompts elimina realmente la parte más empinada de la curva de aprendizaje que hace que AUTOMATIC1111 y ComfyUI resulten intimidantes para quien empieza, y lo hace funcionando total
+- [mashb1t/Fooocus — repositorio de GitHub](https://github.com/mashb1t/Fooocus) — fork de un colaborador de Fooocus; último commit en la rama principal en enero de 2025.
+- [Incidencia n.º 4115 de Fooocus: ejecución de código mediante metadatos](https://github.com/lllyasviel/Fooocus/issues/4115) y [pull request abierto n.º 4207 con una corrección propuesta](https://github.com/lllyasviel/Fooocus/pull/4207) — el aviso de seguridad comentado arriba.
+- [Incidencia n.º 3862 de Fooocus: error con GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — informes de usuarios y soluciones alternativas.
+- [FooocusPlus — repositorio de GitHub](https://github.com/DavidDragonsage/FooocusPlus) y [RuinedFooocus — repositorio de GitHub](https://github.com/runew0lf/RuinedFooocus) — proyectos comunitarios basados en Fooocus.
+- [Lvmin Zhang — página académica personal](https://lvminzhang.com/) — trayectoria biográfica y de investigación del creador.
+- ⚠️ **Aucune mise à jour depuis le 1 décembre 2025 : Fooocus est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **Fooocus est une interface locale gratuite et open source pour Stable Diffusion XL qui masque presque tous les réglages tec
+- Le dépôt GitHub n\'est pas archivé, mais le dernier commit de sa branche principale date de septembre 2025 ; le push le plus récent (1er décembre 2025) était une branche automatique de mise à jour des dépendances. Pour des modèles plus récents, les forks communautaires FooocusPlus et RuinedFooocus r
+- Sécurité : une [issue GitHub ouverte](https://github.com/lllyasviel/Fooocus/issues/4115) signale qu\'appliquer les métadonnées d\'une image piégée peut exécuter du code. N\'appliquez que les métadonnées d\'images que vous avez créées ou auxquelles vous faites confiance.
+- Fooocus a été construit, selon le projet lui-même, à partir d'un mélange des bases de code d'[AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) et de [ComfyUI](https://github.com/comfy-org/ComfyUI), en réutilisant leurs techniques d'inférence avec une int
+- Ce n\'est pas un projet abandonné, mais l\'activité est faible. Le dépôt GitHub **n\'est pas archivé** et reste ouvert aux issues et pull requests (250 issues et 67 pull requests ouvertes lors de cette mise à jour). Le dernier commit de la branche principale date du 2 septembre 2025 et le push le pl
+- En pratique : Fooocus fait toujours ce pour quoi il a été conçu, mais n\'attendez pas de correctifs rapides. Qui veut FLUX, SD 3.5 ou d\'autres architectures plus récentes dans une interface simplifiée ne les trouvera pas dans le Fooocus d\'origine et devrait regarder ComfyUI, SwarmUI, WebUI Forge o
+- Les faits relatifs à l\'état de maintenance ont été vérifiés directement sur le dépôt GitHub et le README de lllyasviel/Fooocus, ainsi que sur le fork mashb1t/Fooocus — les dates de push, les dates de version et le nombre d\'issues ouvertes évoluent avec le temps ; revérifier [github.com/lllyasviel/
+- Fooocus est-il sûr et privé ?
+- Fooocus génère les images sur votre propre machine, mais un signalement ouvert sur GitHub indique qu\'appliquer les métadonnées d\'une image piégée peut exécuter du code : prudence avec les images d\'inconnus.
+- **Téléchargez Fooocus uniquement depuis le [dépôt GitHub officiel](https://github.com/lllyasviel/Fooocus).** Le README précise que les sites imitant le nom Fooocus sont faux.
+- **Signalement de sécurité ouvert :** l\'[issue n° 4115](https://github.com/lllyasviel/Fooocus/issues/4115), d\'octobre 2025, montre que le texte des métadonnées d\'une image est transmis à la fonction Python `eval()` lorsqu\'on charge l\'image et clique sur « Apply Metadata » ; un fichier piégé peut
+- **Réseau et vie privée :** les prompts sont traités par des modèles sur votre machine. Fooocus a toutefois besoin d\'internet pour télécharger modèles et dépendances, son lanceur de mise à jour contacte GitHub, et l\'option `--disable-analytics` désactive la télémétrie du framework web Gradio.
+- **N\'exposez pas l\'interface web sans mot de passe.** Le README indique que l\'accès via `--listen` ou `--share` est sans authentification par défaut ; un fichier `auth.json` permet d\'ajouter identifiants et mots de passe.
+- Il s\'agit d\'un résumé de signalements publics et du README du projet, pas d\'un audit de sécurité.
+- Les utilisateurs Windows téléchargent un package `.7z` via le lien de la [section Download du README](https://github.com/lllyasviel/Fooocus#download) ; il contient un environnement Python, aucune installation séparée n\'est donc nécessaire. Sous Linux et Mac, on clone le dépôt et on crée un environn
+- Problèmes fréquents de Fooocus et solutions
+- **La plupart des plantages au démarrage recensés par le projet tiennent à la mémoire : laissez le fichier d\'échange activé et gardez de l\'espace disque libre.** PromptQuorum n\'a pas testé ces solutions.
+- **« RuntimeError: CPUAllocator » ou la console se ferme :** activez la mémoire virtuelle (swap). Si l\'erreur persiste, le README demande au moins 40 Go libres sur chaque disque.
+- **« MetadataIncompleteBuffer » ou « PytorchStreamReader » :** un fichier de modèle est corrompu. Supprimez-le et téléchargez-le de nouveau.
+- **Une GeForce RTX 50 affiche « no kernel image is available » :** Fooocus installe PyTorch 2.1.0 avec CUDA 12.1, qui ne gère pas ces cartes. Des utilisateurs de l\'[issue n° 3862](https://github.com/lllyasviel/Fooocus/issues/3862) indiquent qu\'installer une version plus récente de PyTorch pour CUDA
+- **Génération très lente sur carte Nvidia :** selon le README, certains pilotes au-delà de la version 532 peuvent être bien plus lents ; il propose le pilote 531 comme repli pour les cartes anciennes.
+- Cette section résume des métadonnées de licence publiées publiquement ; elle ne constitue pas un conseil juridique. Lire le [fichier LICENSE de Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) et la page de licence du checkpoint concerné avant tout déploiement commercial.
+- **Le minimum requis pour exécuter Fooocus est de 4 Go de VRAM Nvidia plus 8 Go de RAM système avec la mémoire d\'échange virtuelle activée**, selon le tableau de spécifications du README du projet lui-même. Cela fait de Fooocus l\'une des interfaces locales Stable Diffusion les plus accessibles.
+- Les chiffres proviennent directement du tableau « Minimal Requirement » du README de lllyasviel/Fooocus — le projet lui-même signale explicitement le support AMD et Mac comme bêta/non officiel, et l\'utilisation réelle de VRAM varie selon la résolution, la taille de lot et les pilotes installés.
+- Confirmé directement à partir du README du projet lui-même — revérifier sur [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) en cas d\'évaluation pour un déploiement commercial des années plus tard.
+- Interface technique par onglets avec un vaste écosystème d\'extensions
+- Contrôle total du pipeline via un graphe de nœuds visuel ; prise en charge souvent rapide des nouveaux modèles
+- Apache 2.0, gratuit (le service hébergé Invoke s\'est arrêté quand son équipe a rejoint Adobe en 2025)
+- Ceci est un résumé de positionnement, pas un classement de performance. Licences, nombres d\'étoiles et état de maintenance ont été vérifiés directement sur le dépôt GitHub de chaque projet et peuvent évoluer — voir [Stable Diffusion : test](/fr/power-local-llm/stable-diffusion-review) pour la famil
+- Forks de Fooocus : FooocusPlus, RuinedFooocus et mashb1t
+- **Si vous aimez le flux de Fooocus mais voulez un développement plus récent, FooocusPlus et RuinedFooocus sont les deux projets vérifiés avec des commits récents.** PromptQuorum n\'en a testé aucun.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) :** dernier commit le 28 novembre 2026. Son README cite notamment FLUX, Stable Diffusion 3.5 et Z-Image, demande au moins 6 Go de VRAM, 16 Go de RAM et 50 Go de disque, et annonce la prise en charge des RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus) :** dernier commit le 31 octobre 2026 ; installation par script pour Windows ou Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus) :** dernière version 2.6.5 (12 août 2024), dernier commit sur la branche principale le 24 janvier 2025.
+- Les forks sont des projets distincts avec leurs propres mainteneurs. Vérifiez le dépôt et la licence avant d\'en installer un.
+- **Propriétaire d\'un GPU à faible VRAM.** Le README indique un minimum de 4 Go de VRAM à partir de la série Nvidia RTX 2000, ce qui fait de Fooocus un point d\'entrée raisonnable vers SDXL sur des GPU anciens ou économiques.
+- **Lecteur dépendant du projet d\'origine pour des correctifs rapides ou de nouvelles fonctions.** Le dépôt d\'origine est en mode correctifs uniquement, sans feuille de route. Qui a besoin d\'un développement actif devrait regarder un fork communautaire comme [FooocusPlus](https://github.com/DavidDr
+- **Équipe ayant besoin d\'un traitement par lots de niveau production ou d\'un flux orienté API.** Fooocus repose sur une interface web Gradio et son README ne documente aucune API REST — qui construit un pipeline automatisé devrait regarder le mode API de ComfyUI ou InvokeAI.
+- À peine. Le README indique qu\'il est en mode « Limited Long-Term Support (LTS) avec correctifs uniquement » : la dernière version taguée est la v2.5.5 du 12 août 2024 et aucun support d\'architectures plus récentes comme FLUX n\'est prévu. Le dépôt n\'est pas archivé ; le dernier commit de la branc
+- Cela dépend de l\'objectif. Fooocus est plus simple pour débuter car il masque les paramètres techniques derrière des préréglages, au prix d\'un contrôle fin. La WebUI d\'AUTOMATIC1111 (ou son fork WebUI Forge) expose directement chaque paramètre et dispose d\'un vaste écosystème d\'extensions. Comf
+- La dernière version de Fooocus sur GitHub est la 2.5.5, publiée le 12 août 2024, selon la [page des Releases du projet](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum n'a pas testé cette version.
+- Fooocus est un générateur d\'images gratuit et open source qui exécute Stable Diffusion XL sur votre propre machine via une interface web simple. Vous saisissez un prompt ; les préréglages et une expansion de prompt locale basée sur GPT-2 gèrent la plupart des réglages.
+- Fooocus est-il sûr et privé ?
+- Les images sont générées sur votre machine et la seule source officielle est le dépôt GitHub. Un signalement ouvert indique toutefois qu\'appliquer les métadonnées d\'une image piégée peut exécuter du code, et le correctif n\'est pas intégré. N\'appliquez que les métadonnées d\'images fiables et n\'
+- Que fait Fooocus en plus du texte-vers-image ?
+- Selon son README, il peut agrandir des images, créer des variations légères ou fortes, faire de l\'inpainting et de l\'outpainting, utiliser une image comme prompt, échanger des visages, décrire une image importée et employer jokers et balises LoRA dans les prompts.
+- Fooocus fonctionne-t-il avec les GeForce RTX 50 ?
+- Pas de façon fiable sans modification. Fooocus installe PyTorch 2.1.0 et des utilisateurs signalent l\'erreur « no kernel image is available » sur RTX 50. Le contournement cité est une version plus récente de PyTorch pour CUDA 12.8 ; FooocusPlus annonce prendre ces cartes en charge. PromptQuorum n\'
+- Fooocus est l\'un des moyens les plus simples d\'exécuter Stable Diffusion en local — la conception autour des préréglages et de l\'expansion de prompt supprime réellement la partie la plus raide de la courbe d\'apprentissage qui rend AUTOMATIC1111 et ComfyUI intimidants pour un premier utilisateur,
+- [mashb1t/Fooocus — dépôt GitHub](https://github.com/mashb1t/Fooocus) — fork d\'un contributeur de Fooocus ; dernier commit sur la branche principale en janvier 2025.
+- [Issue Fooocus n° 4115 : exécution de code via les métadonnées](https://github.com/lllyasviel/Fooocus/issues/4115) et [pull request ouverte n° 4207 proposant un correctif](https://github.com/lllyasviel/Fooocus/pull/4207) — le signalement de sécurité évoqué plus haut.
+- [Issue Fooocus n° 3862 : erreur avec les GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — retours d\'utilisateurs et contournements.
+- [FooocusPlus — dépôt GitHub](https://github.com/DavidDragonsage/FooocusPlus) et [RuinedFooocus — dépôt GitHub](https://github.com/runew0lf/RuinedFooocus) — projets communautaires basés sur Fooocus.
+- [Lvmin Zhang — page académique personnelle](https://lvminzhang.com/) — parcours biographique et de recherche du créateur.
+- ⚠️ **2025年12月1日以降更新がありません。Fooocusは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **Fooocusは、ほぼすべての技術設定をプリセットの背後に隠す、無料・オープンソースのStable Diffusion XL用ローカルインターフェースで、導入しやすいローカル画像生成UIの一つです — ただし、オリジナルプロジェクトは現在「Limited Long-Term Support(LTS)with Bug Fixes Only」の状態にあり、2024年8月以降タグ付きリリースはありません。** 最小4
+- GitHubリポジトリはアーカイブされていませんが、メインブランチの最新コミットは2025年9月です。直近のプッシュ(2025年12月1日)は依存関係を自動更新するブランチでした。新しいモデル向けには、コミュニティフォークのFooocusPlusとRuinedFooocusにコミットが続いています。
+- 安全性:細工された画像のメタデータを適用するとコードが実行される可能性があると、[未解決のGitHub issue](https://github.com/lllyasviel/Fooocus/issues/4115)が報告しています。自分で作成した画像や完全に信頼できる画像のメタデータだけを適用してください。
+- Fooocusは、プロジェクト自身の説明によれば、[AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)と[ComfyUI](https://github.com/comfy-org/ComfyUI)のコードベースを組み合わせて構築され、推論技術を再利用しながら大幅に簡素化したフロントエンドを提供しています。リポジトリのGitHubスターは${st.ja('fooocus')}、フォークは8,500以上です。
+- 放棄されたプロジェクトではありませんが、活動は少なめです。GitHubリポジトリは**アーカイブされておらず**、issueとプルリクエストを受け付けています(本レビュー更新時点でオープンなissueは250件、プルリクエストは67件)。メインブランチの最新コミットは2025年9月2日で、2025年12月1日の直近のプッシュは依存関係を自動更新するブランチでした。READMEはコントリビューター**mashb1t**氏の不具合対応への「多大な努力」に触れています。同氏の[フォーク](https://github.com/mashb1t/Fooocus)は2024年8月12日にバージョン2.6.
+- 実用上の結論:Fooocusは本来の用途には今も使えますが、迅速な修正は期待できません。FLUXやSD 3.5などの新しいモデルアーキテクチャをシンプルなUIで使いたい場合、本家Fooocusでは対応していないため、ComfyUI、SwarmUI、WebUI Forge、または活発に保守されているフォークを検討してください。
+- メンテナンス状況に関する事実は、lllyasviel/FooocusのGitHubリポジトリとREADME、およびmashb1t/Fooocusフォークを直接確認して検証しています — プッシュ日時、リリース日、オープンなissue数は時間とともに変化します。この状況が現在も当てはまるかどうかは、判断前に[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)で再確認してください。
+- Fooocusは画像を自分のPC上で生成しますが、細工された画像のメタデータを適用するとコードが実行され得るという未解決の報告があるため、他人の画像には注意が必要です。
+- **Fooocusは[公式GitHubリポジトリ](https://github.com/lllyasviel/Fooocus)からのみ入手してください。** READMEは、Fooocusの名をかたる類似サイトは偽物だと明記しています。
+- **未解決のセキュリティ報告:** 2025年10月の[issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115)は、画像を読み込んで「Apply Metadata」を押すと、メタデータ内の文字列がPythonの`eval()`に渡されることを示しています。そのため細工されたファイルはコマンドを実行できます。該当の呼び出しは公開中のソース(`modules/meta_parser.py`)に残っており、[修正のプルリクエスト](https://github.com/lllyasviel/Fooocus/pull/4207)はマ
+- **ネットワークとプライバシー:** プロンプトは自分のPC上のモデルで処理されます。ただしモデルや依存関係のダウンロードにはインターネットが必要で、更新用ランチャーはGitHubに接続します。`--disable-analytics`でWebフレームワークGradioの分析機能を無効にできます。
+- **Web画面をパスワードなしで公開しないでください。** READMEによると、`--listen`や`--share`でのアクセスは初期状態では認証がありません。`auth.json`ファイルでユーザー名とパスワードを設定できます。
+- 公開されている報告とプロジェクトのREADMEの要約であり、セキュリティ監査ではありません。
+- Windowsユーザーは[READMEのDownload欄](https://github.com/lllyasviel/Fooocus#download)のリンクから`.7z`パッケージを取得します。Python環境が同梱されているため、別途インストールは不要です。LinuxとMacではリポジトリをクローンし、Condaまたはvenv環境を作ります。公式の[Colabノートブック](https://github.com/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)もあり、READMEによれば最後の動作確認は2024年8月12日です。
+- **プロジェクトのトラブルシューティングにある起動時の不具合の多くはメモリが原因です。システムのスワップを有効にし、空き容量を確保してください。** PromptQuorumはこれらの対処法をテストしていません。
+- **「RuntimeError: CPUAllocator」やコンソールが閉じる:** スワップ(仮想メモリ)を有効にします。解消しない場合、READMEは各ドライブに40 GB以上の空きを求めています。
+- **「MetadataIncompleteBuffer」「PytorchStreamReader」:** モデルファイルが破損しています。削除して再ダウンロードします。
+- **GeForce RTX 50で「no kernel image is available」:** FooocusはCUDA 12.1版のPyTorch 2.1.0を導入しますが、これらのGPUに対応していません。[issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862)では、同梱PythonにCUDA 12.8向けの新しいPyTorchを入れると改善するという報告があります。
+- **Nvidia GPUで生成が非常に遅い:** READMEは、バージョン532より新しいドライバーの一部は大幅に遅くなることがあるとし、古いGPU向けの代替として531を挙げています。
+- このセクションは、公開されているライセンスのメタデータをまとめたものであり、法的助言ではありません。商用展開の前には、[FooocusのLICENSEファイル](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE)と、該当する特定のチェックポイントのライセンスページを必ず確認してください。
+- **Fooocusを動作させるための最小要件は、Nvidia VRAM 4 GBに加えて、仮想スワップを有効にした8 GBのシステムRAMです**。これはプロジェクト自身のREADMEにある仕様表に基づいています。これにより、Fooocusはローカル動作するStable Diffusionインターフェースの中でも導入のハードルが低い部類に入ります。
+- これらの数値は、lllyasviel/FooocusのREADMEにある「Minimal Requirement」表から直接引用したものです — AMDおよびMacのサポートは、プロジェクト自身によって明示的にベータ/非公式と分類されており、実際のVRAM使用量は解像度、バッチサイズ、インストールされているドライバーによって変動します。
+- プロジェクト自身のREADMEから直接確認済みです — 数年後に商用展開のために評価する場合は、[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)で再確認してください。
+- 大きな拡張機能エコシステムを持つタブ式の技術的UI
+- ビジュアルなノードグラフによるパイプラインの完全な制御。新しいモデルへの対応が早いことが多い
+- Apache 2.0、無料(ホスティング版Invokeは、チームが2025年にAdobeへ移った後に終了)
+- これは位置づけの要約であり、ベンチマークによる順位付けではありません。ライセンス、スター数、メンテナンス状況は各プロジェクトのGitHubリポジトリを直接確認して検証したもので、変更される可能性があります — この記事と上記の各UIが依存する基盤モデルファミリーについては、[Stable Diffusionレビュー](/ja/power-local-llm/stable-diffusion-review)を参照してください。
+- Fooocusのフォーク:FooocusPlus、RuinedFooocus、mashb1t
+- **Fooocusの操作感が好きで、より新しい開発を求めるなら、確認した中で最近もコミットがあるのはFooocusPlusとRuinedFooocusの2つです。** PromptQuorumはいずれもテストしていません。
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** 最新コミットは2026年11月28日。READMEはFLUX、Stable Diffusion 3.5、Z-Imageなどを対応モデルに挙げ、最低6 GB VRAM、16 GB RAM、50 GBの空き容量を求め、RTX 50シリーズに対応するとしています。
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** 最新コミットは2026年10月31日。WindowsまたはLinux用のセットアップスクリプトで導入します。
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** 最新リリースは2.6.5(2024年8月12日)、メインブランチの最新コミットは2025年1月24日です。
+- フォークはそれぞれ別の保守者による独立したプロジェクトです。導入前にリポジトリとライセンスを確認してください。
+- **VRAMが少ないGPUの所有者。** READMEはNvidia RTX 2000シリーズ以上で最小4 GB VRAMとしており、古いまたは安価なGPUでSDXLを始める手段として妥当です。
+- **迅速な不具合修正や新機能を本家プロジェクトに期待する読者。** 本家リポジトリは不具合修正のみのモードで、確定したロードマップもありません。活発な開発が必要なら、[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus)のようなコミュニティフォークか、別のUIを検討してください。
+- **本番レベルのバッチ処理やAPI中心のワークフローが必要なチーム。** FooocusはGradioのWebインターフェースを中心に作られており、READMEにREST APIの記載はありません。自動化パイプラインを作る場合は、ComfyUIのAPIモードやInvokeAIを検討してください。
+- ほとんど更新されていません。READMEは「Limited Long-Term Support(LTS)with Bug Fixes Only」モードだと述べています。最後のタグ付きリリースは2024年8月12日のv2.5.5で、FLUXなどの新しいアーキテクチャへの対応予定はありません。リポジトリはアーカイブされておらず、メインブランチの最新コミットは2025年9月、2025年12月の直近のプッシュは依存関係の自動更新ブランチでした。コミュニティフォークのFooocusPlusとRuinedFooocusには、より新しいコミットがあります。
+- 目的によります。Fooocusは技術パラメータをプリセットの背後に隠すため、始めやすい反面、細かい制御は犠牲になります。AUTOMATIC1111のWebUI(またはそのフォークであるWebUI Forge)はすべてのパラメータを直接公開しており、大きな拡張機能エコシステムを持っています。ComfyUIはノードグラフによってパイプラインの完全な制御を提供し、新しいモデルのリリースへの対応が早いことが多いです。Fooocusのプリセットでは物足りなくなった読者は、通常これら2つのいずれかに移行します。
+- プロジェクトの[Releasesページ](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)によれば、GitHub上のFooocusの最新リリースは2.5.5で、2024年8月12日に公開されています。PromptQuorumはこのバージョンをテストしていません。
+- Fooocusは、Stable Diffusion XLを自分のPCで動かす無料・オープンソースの画像生成ツールで、シンプルなWeb画面を使います。プロンプトを入力すれば、プリセットとオフラインで動くGPT-2ベースのプロンプト拡張がほとんどの設定を担います。
+- Fooocusは安全でプライバシーは守られますか？
+- 画像は自分のPCで生成され、公式の入手先はGitHubリポジトリだけです。ただし、細工された画像のメタデータを適用するとコードが実行され得るという未解決の報告があり、修正は取り込まれていません。信頼できる画像のメタデータだけを適用し、パスワードなしで--listenや--shareを使って公開しないでください。
+- Fooocusは文章からの画像生成以外に何ができますか？
+- READMEによれば、アップスケール、弱いまたは強いバリエーション生成、インペイントとアウトペイント、画像をプロンプトとして使う機能、顔の入れ替え、アップロード画像の説明、プロンプト内のワイルドカードとLoRAタグに対応します。
+- FooocusはGeForce RTX 50シリーズで動きますか？
+- そのままでは安定しません。FooocusはPyTorch 2.1.0を導入し、RTX 50で「no kernel image is available」エラーが報告されています。回避策としてCUDA 12.8向けの新しいPyTorchが挙げられ、FooocusPlusは対応をうたっています。PromptQuorumはどちらもテストしていません。
+- Fooocusは、Stable Diffusionをローカルで動かす手軽な方法の一つです — プリセットとプロンプト拡張による設計は、AUTOMATIC1111やComfyUIを初めてのユーザーにとって威圧的なものにしている、学習曲線の最も急な部分を実際に取り除いています。しかも、4 GB VRAMのGPUという控えめなハードウェアで完全にオフライン動作しながらそれを実現しています。正直に言うべき懸念点はメンテナンスです。オリジナルプロジェクト自身のREADMEは、これをバグ修正のみのモードに位置づけており、2024年8月以降タグ付きリリースがなく、FLUXや2024年以降の他のアーキテクチャ
+- [mashb1t/Fooocus — GitHubリポジトリ](https://github.com/mashb1t/Fooocus) — Fooocusコントリビューターによるフォーク。メインブランチの最新コミットは2025年1月。
+- [Fooocus issue #4115:画像メタデータによるコード実行](https://github.com/lllyasviel/Fooocus/issues/4115)と[修正案の未マージのプルリクエスト #4207](https://github.com/lllyasviel/Fooocus/pull/4207) — 上で扱ったセキュリティ報告。
+- [Fooocus issue #3862:GeForce RTX 50シリーズのエラー](https://github.com/lllyasviel/Fooocus/issues/3862) — ユーザー報告と回避策。
+- [FooocusPlus — GitHubリポジトリ](https://github.com/DavidDragonsage/FooocusPlus)と[RuinedFooocus — GitHubリポジトリ](https://github.com/runew0lf/RuinedFooocus) — Fooocusを基にしたコミュニティプロジェクト。
+- [Lvmin Zhang — 個人の学術ページ](https://lvminzhang.com/) — 開発者の経歴と研究に関する背景情報。
+- ⚠️ **Sem atualizações desde 1 de dezembro de 2025: o Fooocus está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **Fooocus é uma interface local gratuita e de código aberto para Stable Diffusion XL que esconde quase todos os ajustes técnicos 
+- O repositório no GitHub não está arquivado, mas o último commit da branch principal é de setembro de 2025; o push mais recente (1º de dezembro de 2025) foi uma branch automática de atualização de dependências. Para modelos mais novos, os forks comunitários FooocusPlus e RuinedFooocus continuam receb
+- Segurança: uma [issue aberta no GitHub](https://github.com/lllyasviel/Fooocus/issues/4115) relata que aplicar os metadados de uma imagem adulterada pode executar código. Aplique metadados apenas de imagens suas ou de total confiança.
+- O Fooocus foi construído, segundo o próprio projeto, a partir de uma mistura das bases de código do [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) e do [ComfyUI](https://github.com/comfy-org/ComfyUI), reaproveitando as técnicas de inferência com uma i
+- Não é o mesmo que um projeto abandonado, mas a atividade é baixa. O repositório no GitHub **não está arquivado** e continua aberto a issues e pull requests (250 issues e 67 pull requests abertos quando esta análise foi atualizada). O último commit da branch principal é de 2 de setembro de 2025 e o p
+- A conclusão prática: o Fooocus continua fazendo aquilo para que foi criado, mas não espere correções rápidas. Quem quer FLUX, SD 3.5 ou outras arquiteturas mais novas numa interface simplificada não vai encontrá-las no Fooocus original e deve olhar o ComfyUI, o SwarmUI, o WebUI Forge ou um fork mant
+- Os fatos sobre o status de manutenção foram verificados diretamente no repositório e no README do GitHub de lllyasviel/Fooocus, e no fork mashb1t/Fooocus — datas de push, datas de lançamento e a contagem de issues abertas mudam com o tempo; verifique novamente [github.com/lllyasviel/Fooocus](https:/
+- O Fooocus é seguro e privado?
+- O Fooocus gera imagens no seu próprio computador, mas um relato aberto no GitHub diz que aplicar os metadados de uma imagem adulterada pode executar código, então cuidado com imagens de terceiros.
+- **Baixe o Fooocus apenas do [repositório oficial no GitHub](https://github.com/lllyasviel/Fooocus).** O README avisa que os sites que imitam o nome Fooocus são falsos.
+- **Relato de segurança em aberto:** a [issue nº 4115](https://github.com/lllyasviel/Fooocus/issues/4115), de outubro de 2025, mostra que o texto dos metadados de uma imagem é passado para a função `eval()` do Python quando se carrega a imagem e se clica em "Apply Metadata", e assim um arquivo adulter
+- **Rede e privacidade:** os prompts são processados por modelos no seu computador. O Fooocus precisa de internet para baixar modelos e dependências, o iniciador de atualização contata o GitHub e a opção `--disable-analytics` desliga a análise do framework web Gradio.
+- **Não exponha a interface web sem senha.** Segundo o README, o acesso por `--listen` ou `--share` não tem autenticação por padrão; um arquivo `auth.json` permite definir usuários e senhas.
+- Este é um resumo de relatos públicos e do README do projeto, não uma auditoria de segurança.
+- Usuários de Windows baixam um pacote `.7z` pelo link na [seção Download do README](https://github.com/lllyasviel/Fooocus#download); ele já traz um ambiente Python, sem instalação separada. No Linux e no Mac, clona-se o repositório e cria-se um ambiente Conda ou venv. Há também um [notebook oficial n
+- Problemas comuns do Fooocus e soluções
+- **A maioria das falhas de inicialização listadas pelo projeto se deve à memória: mantenha o arquivo de troca (swap) ligado e deixe espaço livre em disco.** A PromptQuorum não testou essas soluções.
+- **"RuntimeError: CPUAllocator" ou o console fecha:** ative a memória virtual (swap). Se o erro continuar, o README pede pelo menos 40 GB livres em cada unidade.
+- **"MetadataIncompleteBuffer" ou "PytorchStreamReader":** um arquivo de modelo está corrompido. Apague e baixe de novo.
+- **GeForce RTX 50 mostra "no kernel image is available":** o Fooocus instala o PyTorch 2.1.0 com CUDA 12.1, que não atende essas placas. Usuários na [issue nº 3862](https://github.com/lllyasviel/Fooocus/issues/3862) relatam que instalar um PyTorch mais novo para CUDA 12.8 no Python embutido ajuda.
+- **Geração muito lenta em placa Nvidia:** segundo o README, alguns drivers acima da versão 532 podem ser bem mais lentos; ele indica o 531 como alternativa para placas antigas.
+- Esta seção resume metadados de licença publicados publicamente; não constitui aconselhamento jurídico. Leia o [arquivo LICENSE do Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) e a página de licença do checkpoint específico antes de qualquer implantação comercial.
+- **O requisito mínimo para rodar o Fooocus é 4 GB de VRAM Nvidia mais 8 GB de RAM do sistema com memória de troca virtual ativada**, de acordo com a tabela de especificações do próprio README do projeto. Isso torna o Fooocus uma das interfaces locais de Stable Diffusion com menor barreira de entrada.
+- Os números vêm diretamente da tabela "Minimal Requirement" do README de lllyasviel/Fooocus — o suporte a AMD e Mac é explicitamente marcado como beta/não oficial pelo próprio projeto, e o uso real de VRAM varia com resolução, tamanho de lote e drivers instalados.
+- Confirmado diretamente no próprio README do projeto — reverifique em [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) se estiver avaliando isso para uma implantação comercial anos depois.
+- Interface técnica baseada em abas com um amplo ecossistema de extensões
+- Controle total do pipeline via grafo de nós visual; geralmente com suporte rápido a novos modelos
+- Apache 2.0, gratuito (o serviço hospedado do Invoke terminou quando a equipe foi para a Adobe em 2025)
+- Este é um resumo de posicionamento, não um ranking de desempenho. Licenças, número de estrelas e status de manutenção foram verificados diretamente no repositório no GitHub de cada projeto e podem mudar — veja [Stable Diffusion: Análise](/pt/power-local-llm/stable-diffusion-review) para a família de
+- Forks do Fooocus: FooocusPlus, RuinedFooocus e mashb1t
+- **Se você gosta do fluxo do Fooocus mas quer desenvolvimento mais recente, FooocusPlus e RuinedFooocus são os dois projetos verificados com commits recentes.** A PromptQuorum não testou nenhum deles.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** último commit em 28 de novembro de 2026. O README lista FLUX, Stable Diffusion 3.5 e Z-Image entre os modelos, pede no mínimo 6 GB de VRAM, 16 GB de RAM e 50 GB de disco, e diz atender as placas RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** último commit em 31 de outubro de 2026; instalação por script para Windows ou Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** última versão 2.6.5 (12 de agosto de 2024), último commit na branch principal em 24 de janeiro de 2025.
+- Forks são projetos separados com mantenedores próprios. Confira o repositório e a licença antes de instalar.
+- **Dono de uma GPU com pouca VRAM.** O README informa um mínimo de 4 GB de VRAM a partir da série Nvidia RTX 2000, o que torna o Fooocus uma porta de entrada razoável para o SDXL em GPUs antigas ou baratas.
+- **Quem depende do projeto original para correções rápidas ou novos recursos.** O repositório original está em modo apenas de correções e sem roteiro. Quem precisa de desenvolvimento ativo deve olhar um fork comunitário como o [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) ou outra int
+- **Equipe que precisa de processamento em lote de nível de produção ou de um fluxo API-first.** O Fooocus gira em torno de uma interface web Gradio e o README não documenta nenhuma API REST — quem montar um pipeline automatizado deve olhar o modo API do ComfyUI ou o InvokeAI.
+- Muito pouco. O README informa que está em modo "Limited Long-Term Support (LTS) com apenas correções de bugs": o último lançamento com tag foi a v2.5.5 em 12 de agosto de 2024 e não há plano de suporte a arquiteturas mais novas como o FLUX. O repositório não está arquivado; o último commit da branch
+- Depende do seu objetivo. O Fooocus é mais fácil para começar porque esconde parâmetros técnicos atrás de predefinições, ao custo de controle granular. O WebUI do AUTOMATIC1111 (ou seu fork WebUI Forge) expõe cada parâmetro diretamente e tem um amplo ecossistema de extensões. O ComfyUI oferece contro
+- A versão mais recente do Fooocus no GitHub é a 2.5.5, publicada em 12 de agosto de 2024, segundo a [página de Releases do projeto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). A PromptQuorum não testou esta versão.
+- O Fooocus é um gerador de imagens gratuito e de código aberto que roda o Stable Diffusion XL no seu computador por uma interface web simples. Você digita um prompt, e as predefinições mais uma expansão de prompt local baseada em GPT-2 cuidam da maioria dos ajustes.
+- O Fooocus é seguro e privado?
+- As imagens são geradas no seu computador e a única fonte oficial é o repositório no GitHub. Porém, um relato aberto diz que aplicar os metadados de uma imagem adulterada pode executar código, e a correção não foi incorporada. Aplique metadados só de imagens confiáveis e não exponha a interface com -
+- O que o Fooocus faz além de texto para imagem?
+- Segundo o README, ele amplia imagens, cria variações sutis ou fortes, faz inpainting e outpainting, usa uma imagem como prompt, troca rostos, descreve uma imagem enviada e aceita curingas e tags LoRA nos prompts.
+- O Fooocus funciona nas GeForce RTX 50?
+- Não de forma confiável sem ajustes. O Fooocus instala o PyTorch 2.1.0 e usuários relatam o erro "no kernel image is available" nas RTX 50. O contorno citado é um PyTorch mais novo para CUDA 12.8; o FooocusPlus diz atender essas placas. A PromptQuorum não testou nenhum dos dois.
+- O Fooocus é uma das formas mais simples de rodar Stable Diffusion localmente — o design de predefinições e expansão de prompt realmente remove a parte mais íngreme da curva de aprendizado que torna o AUTOMATIC1111 e o ComfyUI intimidadores para quem está começando, e faz isso rodando inteiramente of
+- [mashb1t/Fooocus — repositório no GitHub](https://github.com/mashb1t/Fooocus) — fork de um colaborador do Fooocus; último commit na branch principal em janeiro de 2025.
+- [Issue nº 4115 do Fooocus: execução de código por metadados](https://github.com/lllyasviel/Fooocus/issues/4115) e [pull request aberto nº 4207 com correção proposta](https://github.com/lllyasviel/Fooocus/pull/4207) — o relato de segurança discutido acima.
+- [Issue nº 3862 do Fooocus: erro com GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — relatos de usuários e contornos.
+- [FooocusPlus — repositório no GitHub](https://github.com/DavidDragonsage/FooocusPlus) e [RuinedFooocus — repositório no GitHub](https://github.com/runew0lf/RuinedFooocus) — projetos comunitários baseados no Fooocus.
+- [Lvmin Zhang — página acadêmica pessoal](https://lvminzhang.com/) — histórico biográfico e de pesquisa do criador.
+- ⚠️ **لا تحديث منذ 1 ديسمبر 2025: لم يشهد Fooocus أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Fooocus واجهة محلية مجانية ومفتوحة المصدر لـ Stable Diffusion XL تُخفي معظم الإعدادات التقنية خلف إعدادات مسبقة، ما يجعلها من أبسط الواجهات المحلية لتوليد ا
+- مستودع GitHub غير مؤرشف، لكن أحدث التزام (commit) في فرعه الرئيسي يعود إلى سبتمبر 2025؛ أما أحدث دفع (1 ديسمبر 2025) فكان فرعًا آليًا لتحديث الاعتماديات. وللنماذج الأحدث، ما زالت النسختان المجتمعيتان FooocusPlus وRuinedFooocus تستقبلان التزامات.
+- الأمان: تفيد [مشكلة مفتوحة على GitHub](https://github.com/lllyasviel/Fooocus/issues/4115) بأن تطبيق البيانات الوصفية من صورة مصمَّمة بخبث قد ينفّذ شيفرة. لا تطبّق البيانات الوصفية إلا من صور أنشأتها أنت أو تثق بها تمامًا.
+- بُنيت Fooocus، بحسب المشروع نفسه، من مزيج من قاعدتَي شيفرة [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) و[ComfyUI](https://github.com/comfy-org/ComfyUI)، مع إعادة استخدام تقنيات الاستدلال وتقديم واجهة مبسّطة جذريًا. يحمل المستودع ${st.ar('fooocus')}
+- هذا لا يعني أن المشروع مهجور، لكن نشاطه منخفض. مستودع GitHub **غير مؤرشف** ولا يزال يستقبل المشكلات وطلبات الدمج (250 مشكلة و67 طلب دمج مفتوحًا عند تحديث هذه المراجعة). أحدث التزام في الفرع الرئيسي بتاريخ 2 سبتمبر 2025، وأحدث دفع في 1 ديسمبر 2025 كان فرعًا آليًا لتحديث الاعتماديات. يشير ملف README إ
+- الخلاصة العملية: ما زالت Fooocus تؤدي ما صُممت من أجله، لكن لا تتوقع إصلاحات سريعة. من يريد FLUX أو SD 3.5 أو معماريات أحدث ضمن واجهة مبسّطة لن يجدها في Fooocus الأصلية، وعليه النظر إلى ComfyUI أو SwarmUI أو WebUI Forge أو نسخة تُصان بنشاط.
+- تم التحقق من حقائق حالة الصيانة مباشرةً من مستودع GitHub وملف README الخاصَين بـ lllyasviel/Fooocus، ومن نسخة (fork) mashb1t/Fooocus، — تواريخ الدفع (push)، وتواريخ الإصدارات، وعدد المشكلات المفتوحة تتغير مع الوقت؛ يُنصح بإعادة التحقق من [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/
+- هل Fooocus آمنة وتحافظ على الخصوصية؟
+- تولّد Fooocus الصور على جهازك، لكن بلاغًا مفتوحًا على GitHub يفيد بأن تطبيق البيانات الوصفية من صورة مصمَّمة بخبث قد ينفّذ شيفرة، لذا احذر صور الغرباء.
+- **نزّل Fooocus من [مستودع GitHub الرسمي](https://github.com/lllyasviel/Fooocus) فقط.** يذكر README أن المواقع المقلِّدة التي تحمل اسم Fooocus مزيفة.
+- **بلاغ أمني مفتوح:** تُظهر [المشكلة رقم 4115](https://github.com/lllyasviel/Fooocus/issues/4115) (أكتوبر 2025) أن النص المخزَّن في البيانات الوصفية للصورة يُمرَّر إلى دالة `eval()` في Python عند تحميل الصورة والضغط على "Apply Metadata"، فيستطيع ملف خبيث تنفيذ أوامر. ما زالت هذه الاستدعاءات في الشيفر
+- **الشبكة والخصوصية:** تعالج نماذج على جهازك الطلبات النصية. لكن Fooocus تحتاج إلى الإنترنت لتنزيل النماذج والاعتماديات، ويتصل مشغّل التحديث بـ GitHub، ويوقف الخيار `--disable-analytics` تحليلات إطار الويب Gradio.
+- **لا تكشف واجهة الويب دون كلمة مرور.** يذكر README أن الوصول عبر `--listen` أو `--share` بلا مصادقة افتراضيًا؛ ويمكنك إضافة ملف `auth.json` بأسماء المستخدمين وكلمات المرور.
+- هذا ملخص لبلاغات عامة ولملف README الخاص بالمشروع، وليس تدقيقًا أمنيًا.
+- ينزّل مستخدمو Windows حزمة `.7z` عبر الرابط في [قسم Download بملف README](https://github.com/lllyasviel/Fooocus#download)؛ وهي تتضمن بيئة Python فلا حاجة إلى تثبيتها منفصلة. أما على Linux وMac فيُستنسخ المستودع وتُنشأ بيئة Conda أو venv. ويوجد أيضًا [دفتر Colab رسمي](https://github.com/lllyasviel/Fo
+- مشكلات Fooocus الشائعة وحلولها
+- **يعود معظم أعطال بدء التشغيل الواردة في دليل المشروع إلى الذاكرة: أبقِ ذاكرة التبديل (swap) مفعّلة ووفّر مساحة على القرص.** لم تختبر PromptQuorum هذه الحلول.
+- **"RuntimeError: CPUAllocator" أو إغلاق النافذة:** فعّل ذاكرة التبديل (الذاكرة الافتراضية). وإن استمر الخطأ يطلب README مساحة خالية لا تقل عن 40 GB على كل قرص.
+- **"MetadataIncompleteBuffer" أو "PytorchStreamReader":** ملف نموذج تالف. احذفه ونزّله من جديد.
+- **ظهور "no kernel image is available" على GeForce RTX 50:** تثبّت Fooocus إصدار PyTorch 2.1.0 مع CUDA 12.1 الذي لا يدعم هذه البطاقات. يفيد مستخدمون في [المشكلة رقم 3862](https://github.com/lllyasviel/Fooocus/issues/3862) بأن تثبيت إصدار أحدث من PyTorch لـ CUDA 12.8 داخل Python المضمَّن يساعد.
+- **توليد بطيء جدًا على بطاقات Nvidia:** يذكر README أن بعض المشغّلات الأحدث من الإصدار 532 قد تكون أبطأ بكثير، ويقترح الإصدار 531 بديلًا للبطاقات القديمة.
+- يلخّص هذا القسم بيانات ترخيص منشورة علنًا؛ ولا يُعدّ استشارة قانونية. يُرجى قراءة [ملف LICENSE الخاص بـ Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) وصفحة رخصة نقطة التفتيش المحددة قبل أي استخدام تجاري.
+- **الحد الأدنى لتشغيل Fooocus هو 4 GB من VRAM من Nvidia بالإضافة إلى 8 GB من ذاكرة النظام مع تفعيل الذاكرة التبادلية الافتراضية**، وفقًا لجدول المواصفات في ملف README الخاص بالمشروع نفسه. هذا يجعل Fooocus من بين واجهات Stable Diffusion المحلية الأقل عتبةً للدخول.
+- الأرقام مأخوذة مباشرةً من جدول "Minimal Requirement" في ملف README الخاص بـ lllyasviel/Fooocus، — يُصنّف المشروع نفسه صراحةً دعم AMD وMac كدعم تجريبي (بيتا)/غير رسمي، ويختلف الاستخدام الفعلي لذاكرة VRAM حسب الدقة وحجم الدفعة (batch) ومُشغِّلات الأجهزة (drivers) المثبَّتة.
+- مؤكَّد مباشرةً من ملف README الخاص بالمشروع نفسه — يُنصح بإعادة التحقق على [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) إذا كنت تُقيّم هذا لاستخدام تجاري بعد سنوات من الآن.
+- واجهة تقنية قائمة على علامات التبويب بنظام إضافات (extensions) كبير
+- تحكم كامل في خط الأنابيب (pipeline) عبر رسم بياني عقدي (node graph) مرئي؛ تدعم النماذج الجديدة مبكرًا في الغالب
+- Apache 2.0، مجانية (انتهت خدمة Invoke المستضافة بعد انضمام فريقها إلى Adobe عام 2025)
+- هذا ملخص توضع (positioning)، وليس ترتيبًا مبنيًا على قياس أداء (benchmark). جرى التحقق من التراخيص وعدد النجوم وحالة الصيانة مباشرةً من مستودع GitHub الخاص بكل مشروع، وقد تتغيّر — راجع [مراجعة Stable Diffusion](/ar/power-local-llm/stable-diffusion-review) للاطلاع على عائلة النماذج الأساسية التي تعتم
+- نسخ Fooocus المجتمعية: FooocusPlus وRuinedFooocus وmashb1t
+- **إن أعجبك أسلوب عمل Fooocus وأردت تطويرًا أحدث، فإن FooocusPlus وRuinedFooocus هما المشروعان اللذان فحصناهما ولديهما التزامات حديثة.** لم تختبر PromptQuorum أيًا منهما.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** أحدث التزام في 28 نوفمبر 2026. يذكر README من النماذج المدعومة FLUX وStable Diffusion 3.5 وZ-Image، ويطلب 6 GB من VRAM على الأقل و16 GB من الذاكرة و50 GB من القرص، ويقول إنه يدعم بطاقات RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** أحدث التزام في 31 أكتوبر 2026، ويُثبَّت بسكربت لـ Windows أو Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** أحدث إصدار 2.6.5 (12 أغسطس 2024)، وأحدث التزام في الفرع الرئيسي في 24 يناير 2025.
+- النسخ مشاريع منفصلة لها القائمون عليها. تحقّق من المستودع والرخصة قبل التثبيت.
+- **مالك بطاقة رسومية بذاكرة VRAM محدودة.** يذكر README حدًا أدنى قدره 4 GB من VRAM بدءًا من سلسلة Nvidia RTX 2000، ما يجعل Fooocus مدخلًا معقولًا إلى SDXL على بطاقات قديمة أو اقتصادية.
+- **القارئ الذي يعتمد على المشروع الأصلي لإصلاحات سريعة أو ميزات جديدة.** المستودع الأصلي في وضع إصلاح الأخطاء فقط دون خارطة طريق. من يحتاج إلى تطوير نشط فليطّلع على نسخة مجتمعية مثل [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) أو على واجهة أخرى.
+- **فريق يحتاج إلى معالجة دفعية بمستوى إنتاجي أو سير عمل يعتمد على API.** بُنيت Fooocus حول واجهة ويب Gradio، ولا يوثّق README أي REST API — من يبني خط أنابيب آليًا فلينظر إلى وضع API في ComfyUI أو InvokeAI.
+- بالكاد. يذكر README أنها في وضع "Limited Long-Term Support (LTS) مع إصلاح الأخطاء فقط": آخر إصدار موسوم v2.5.5 في 12 أغسطس 2024، ولا خطط لدعم معماريات أحدث مثل FLUX. المستودع غير مؤرشف؛ أحدث التزام في الفرع الرئيسي من سبتمبر 2025، وأحدث دفع في ديسمبر 2025 كان فرعًا آليًا للاعتماديات. ولدى النسختين F
+- يعتمد ذلك على هدفك. Fooocus أسهل للبدء بها لأنها تُخفي المعاملات التقنية خلف إعدادات مسبقة، على حساب التحكم الدقيق. تُظهر واجهة AUTOMATIC1111 (أو نسختها WebUI Forge) كل معامل مباشرةً، وتملك نظام إضافات (extensions) كبيرًا. تُقدّم ComfyUI تحكمًا كاملًا في خط الأنابيب عبر رسم بياني عقدي، وغالبًا ما تد
+- أحدث إصدار من Fooocus على GitHub هو 2.5.5، نُشر في 12 أغسطس 2024، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). لم تختبر PromptQuorum هذا الإصدار.
+- Fooocus مولّد صور مجاني ومفتوح المصدر يشغّل Stable Diffusion XL على جهازك عبر واجهة ويب بسيطة. تكتب طلبًا نصيًا، وتتولى الإعدادات المسبقة وتوسيع الطلبات المحلي القائم على GPT-2 معظم الضبط.
+- هل Fooocus آمنة وتحافظ على الخصوصية؟
+- تُولَّد الصور على جهازك، والمصدر الرسمي الوحيد هو مستودع GitHub. لكن بلاغًا مفتوحًا يفيد بأن تطبيق البيانات الوصفية من صورة خبيثة قد ينفّذ شيفرة، ولم يُدمج الإصلاح. لا تطبّق إلا بيانات صور موثوقة، ولا تكشف الواجهة عبر --listen أو --share دون كلمة مرور.
+- ماذا تفعل Fooocus غير تحويل النص إلى صورة؟
+- بحسب README يمكنها تكبير الصور، وإنشاء تنويعات خفيفة أو قوية، والرسم داخل الصورة وخارجها، واستخدام صورة كطلب، وتبديل الوجوه، ووصف صورة مرفوعة، واستخدام أحرف البدل ووسوم LoRA في الطلبات.
+- هل تعمل Fooocus على بطاقات GeForce RTX 50؟
+- ليس بموثوقية دون تعديل. تثبّت Fooocus إصدار PyTorch 2.1.0، ويبلّغ المستخدمون عن خطأ "no kernel image is available" على RTX 50. الحل المذكور إصدار أحدث من PyTorch لـ CUDA 12.8، وتقول FooocusPlus إنها تدعم هذه البطاقات. لم تختبر PromptQuorum أيًا من الحلين.
+- تُعدّ Fooocus من أبسط الطرق لتشغيل Stable Diffusion محليًا — يُزيل تصميمها القائم على الإعدادات المسبقة وتوسيع الطلبات النصية فعليًا أكثر أجزاء منحنى التعلّم حدة، وهو ما يجعل AUTOMATIC1111 وComfyUI مخيفَين للمستخدم لأول مرة، وتفعل ذلك مع العمل بالكامل دون اتصال بالإنترنت على أجهزة متواضعة كبطاقة رسو
+- [mashb1t/Fooocus — مستودع GitHub](https://github.com/mashb1t/Fooocus) — نسخة لأحد المساهمين في Fooocus؛ أحدث التزام في الفرع الرئيسي في يناير 2025.
+- [مشكلة Fooocus رقم 4115: تنفيذ شيفرة عبر البيانات الوصفية](https://github.com/lllyasviel/Fooocus/issues/4115) و[طلب الدمج المفتوح رقم 4207 بإصلاح مقترح](https://github.com/lllyasviel/Fooocus/pull/4207) — البلاغ الأمني المذكور أعلاه.
+- [مشكلة Fooocus رقم 3862: خطأ مع GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — تقارير المستخدمين وحلول بديلة.
+- [FooocusPlus — مستودع GitHub](https://github.com/DavidDragonsage/FooocusPlus) و[RuinedFooocus — مستودع GitHub](https://github.com/runew0lf/RuinedFooocus) — مشاريع مجتمعية مبنية على Fooocus.
+- [Lvmin Zhang — الصفحة الأكاديمية الشخصية](https://lvminzhang.com/) — خلفية سيرة ذاتية وبحثية عن المطوّر.
+- ⚠️ **自 2025年12月1日 以来没有更新：Fooocus 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **Fooocus是一款免费开源的Stable Diffusion XL本地界面,将几乎所有技术设置都隐藏在预设背后,是较容易上手的本地图像生成UI之一——但原始项目目前已进入"Limited Long-Term Support(LTS)with Bug Fixes Only"(有限长期支持,仅修复漏洞)状态,自2024年8月以来未发布任何带标签的新版本。** 它最低只需4 GB VRAM(Nvidia RTX 2000/3000/4000系列)和8 GB系
+- GitHub仓库未归档，但主分支最新提交是在2025年9月；最近一次推送（2025年12月1日）是自动更新依赖项的分支。若需要更新的模型，社区分支FooocusPlus和RuinedFooocus仍有提交。
+- 安全提示：一个[未关闭的GitHub issue](https://github.com/lllyasviel/Fooocus/issues/4115)称，应用经过篡改的图片元数据可能执行代码。请只应用你自己生成或完全信任的图片的元数据。
+- 按照项目自身的说法，Fooocus结合了[AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)和[ComfyUI](https://github.com/comfy-org/ComfyUI)的代码库，沿用其推理技术，同时提供大幅简化的前端。该仓库拥有${st.zh('fooocus')}个GitHub星标和超过8,500个分支(fork)。
+- 这并不等于项目被放弃，但活跃度很低。GitHub仓库**未归档**，仍接受issue和拉取请求（本次更新评测时有250个未解决issue和67个未合并拉取请求）。主分支最新提交为2025年9月2日，最近一次推送（2025年12月1日）是自动更新依赖项的分支。README提到贡献者**mashb1t**为修复漏洞"付出巨大努力"；其自己的[分支](https://github.com/mashb1t/Fooocus)于2024年8月12日发布了2.6.5版，主分支最新提交为2025年1月24日。
+- 实际结论：Fooocus仍能完成它设计的任务，但不要指望问题很快得到修复。想在简化界面中使用FLUX、SD 3.5或其他更新模型架构的读者，在原版Fooocus中找不到，应考虑ComfyUI、SwarmUI、WebUI Forge或仍在积极维护的分支。
+- 维护状态相关事实已直接对照lllyasviel/Fooocus的GitHub仓库和README,以及mashb1t/Fooocus分支进行核实——推送日期、发布日期和未解决issue数量会随时间变化;在假定该状态仍然有效之前,请重新查看[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)。
+- Fooocus在你自己的电脑上生成图片，但GitHub上一份未解决的报告称应用经过篡改的图片元数据可能执行代码，因此对陌生人的图片要谨慎。
+- **只从[官方GitHub仓库](https://github.com/lllyasviel/Fooocus)获取Fooocus。** README指出，冒用Fooocus名称的仿冒网站都是假的。
+- **未解决的安全报告：** 2025年10月提交的[issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115)显示，当你载入图片并点击"Apply Metadata"时，图片元数据中的文本会传给Python的`eval()`，经过篡改的文件因此可以执行命令。相关调用仍在已发布的源码中（`modules/meta_parser.py`），[修复它的拉取请求](https://github.com/lllyasviel/Fooocus/pull/4207)尚未合并。PromptQuorum没有复现该攻击。mashb1t的分支包含同
+- **网络与隐私：** 提示词由你电脑上的模型处理。不过下载模型和依赖需要联网，更新启动器会连接GitHub，`--disable-analytics`参数可关闭网页框架Gradio的分析功能。
+- **不要在没有密码的情况下开放网页界面。** README说明，通过`--listen`或`--share`访问默认没有身份验证；可添加`auth.json`文件设置用户名和密码。
+- 以上是对公开报告和项目README的总结，并非安全审计。
+- Windows用户通过[README的Download部分](https://github.com/lllyasviel/Fooocus#download)中的链接下载`.7z`安装包，其中内置Python环境，无需另行安装。Linux和Mac用户克隆仓库并建立Conda或venv环境。项目还提供官方[Colab笔记本](https://github.com/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)，README显示其最后测试时间为2024年8月12日。
+- **项目故障排除指南中的启动崩溃大多与内存有关：保持系统交换文件开启，并预留磁盘空间。** PromptQuorum没有测试过这些办法。
+- **出现"RuntimeError: CPUAllocator"或控制台直接关闭：** 开启系统交换（虚拟内存）。若仍报错，README要求每个磁盘至少有40 GB可用空间。
+- **"MetadataIncompleteBuffer"或"PytorchStreamReader"：** 模型文件损坏，删除后重新下载。
+- **GeForce RTX 50系列显示"no kernel image is available"：** Fooocus安装的是CUDA 12.1版PyTorch 2.1.0，不支持这些显卡。[issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862)中的用户反馈，在内置Python里安装面向CUDA 12.8的较新PyTorch有帮助。
+- **Nvidia显卡生成速度很慢：** README称部分532以上版本的驱动可能慢很多，并建议旧显卡退回531驱动。
+- 本节总结了公开发布的许可证元数据;不构成法律建议。任何商业部署前,请阅读[Fooocus的LICENSE文件](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE)以及具体检查点的许可证页面。
+- **根据项目自身README中的规格表,运行Fooocus的最低要求是4 GB的Nvidia VRAM,加上启用虚拟交换空间的8 GB系统内存。** 这使Fooocus成为门槛较低的本地Stable Diffusion界面之一。
+- 这些数字直接引用自lllyasviel/Fooocus的README中"Minimal Requirement"表格——项目自身明确将AMD和Mac支持标记为测试版/非官方,实际VRAM使用量会随分辨率、批处理大小和已安装的驱动程序而变化。
+- 已直接从项目自身的README中确认——如果多年后再次评估此项目用于商业部署,请重新查阅[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)。
+- 通过可视化节点图对流水线进行完全控制;通常较早支持新模型
+- Apache 2.0,免费(其团队2025年加入Adobe后，托管版Invoke服务已结束)
+- 这是一份定位性总结,而非基准性能排名。许可证、星标数量和维护状态均直接对照各项目的GitHub仓库进行核实,且可能发生变化——关于本文以及上述每一个界面所依赖的底层模型系列,可参见[Stable Diffusion评测](/zh/power-local-llm/stable-diffusion-review)。
+- Fooocus分支：FooocusPlus、RuinedFooocus和mashb1t
+- **如果你喜欢Fooocus的使用方式又想要更新的开发，在我们查看过的项目中，FooocusPlus和RuinedFooocus近期仍有提交。** PromptQuorum没有测试过它们。
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus)：** 最新提交为2026年11月28日。README列出的支持模型包括FLUX、Stable Diffusion 3.5和Z-Image，要求至少6 GB VRAM、16 GB内存和50 GB磁盘空间，并称支持RTX 50系列。
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus)：** 最新提交为2026年10月31日，通过Windows或Linux安装脚本部署。
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus)：** 最新版本2.6.5（2024年8月12日），主分支最新提交为2025年1月24日。
+- 各分支是由各自维护者负责的独立项目。安装前请查看其仓库和许可证。
+- **VRAM较少的GPU拥有者。** README列出的最低要求是Nvidia RTX 2000系列及以上4 GB VRAM，因此在较旧或经济型GPU上，Fooocus是进入SDXL的一个合理起点。
+- **依赖原始项目快速修复漏洞或增加功能的读者。** 原始仓库处于仅修复漏洞模式，没有明确路线图。需要活跃开发的用户应考虑[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus)等社区分支或其他界面。
+- **需要生产级批处理或API优先工作流的团队。** Fooocus以Gradio网页界面为核心，README中没有REST API文档——搭建自动化流水线应考虑ComfyUI的API模式或InvokeAI。
+- 更新很少。README表示它处于"Limited Long-Term Support（LTS）with Bug Fixes Only"模式：最后一个带标签的版本是2024年8月12日的v2.5.5，没有支持FLUX等新架构的计划。仓库未归档；主分支最新提交在2025年9月，2025年12月的最近一次推送是自动更新依赖项的分支。社区分支FooocusPlus和RuinedFooocus有更新的提交。
+- 这取决于你的目标。Fooocus更容易上手,因为它将技术参数隐藏在预设背后,代价是精细控制能力有所降低。AUTOMATIC1111的WebUI(或其分支WebUI Forge)直接暴露每一个参数,并拥有庞大的扩展生态系统。ComfyUI通过节点图提供对流水线的完全控制,通常较早支持新模型。当读者超出Fooocus预设所能提供的范围时,通常会转向这两者之一。
+- 根据项目的[Releases页面](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)，Fooocus在GitHub上的最新版本为2.5.5，发布于2024年8月12日。PromptQuorum未测试此版本。
+- Fooocus是一款免费开源的图像生成工具，通过简单的网页界面在你自己的电脑上运行Stable Diffusion XL。输入提示词后，大部分设置由预设和离线运行的GPT-2提示词扩展完成。
+- 图片在你自己的电脑上生成，唯一官方来源是GitHub仓库。但有一份未解决的报告称应用经过篡改的图片元数据可能执行代码，且修复尚未合并。请只应用可信图片的元数据，不要在没有密码的情况下用--listen或--share开放界面。
+- 据README介绍，它可以放大图片、生成轻微或明显的变体、局部重绘和扩图、用图片作提示、换脸、描述上传的图片，并在提示词中使用通配符和LoRA标签。
+- Fooocus能在GeForce RTX 50系列上运行吗？
+- 不改动的话并不可靠。Fooocus安装PyTorch 2.1.0，用户反馈在RTX 50上出现"no kernel image is available"错误。常见办法是安装面向CUDA 12.8的较新PyTorch；FooocusPlus称支持这些显卡。PromptQuorum两者都未测试。
+- Fooocus是在本地运行Stable Diffusion较简单的方式之一——其基于预设和提示词扩展的设计,确实消除了让AUTOMATIC1111和ComfyUI对首次使用者显得望而生畏的学习曲线中最陡峭的部分,而且是在完全离线、硬件要求低至4 GB VRAM显卡的条件下实现的。需要诚实指出的隐忧在于维护:原始项目自身的README已将其定位为仅修复漏洞模式,自2024年8月以来没有带标签的版本发布,也没有计划支持FLUX或其他2024年以后的架构,而且一份关于通过图片元数据执行代码的未解决报告尚无合并的修复。导入他人图片前请先阅读安全部分。对于希望获得最简单的本地SDXL图像生成入门方式、且
+- [mashb1t/Fooocus — GitHub仓库](https://github.com/mashb1t/Fooocus) — Fooocus贡献者的分支；主分支最新提交为2025年1月。
+- [Fooocus issue #4115：通过图片元数据执行代码](https://github.com/lllyasviel/Fooocus/issues/4115)和[尚未合并、提出修复的拉取请求 #4207](https://github.com/lllyasviel/Fooocus/pull/4207) — 上文讨论的安全报告。
+- [Fooocus issue #3862：GeForce RTX 50系列报错](https://github.com/lllyasviel/Fooocus/issues/3862) — 用户反馈与解决办法。
+- [FooocusPlus — GitHub仓库](https://github.com/DavidDragonsage/FooocusPlus)和[RuinedFooocus — GitHub仓库](https://github.com/runew0lf/RuinedFooocus) — 基于Fooocus的社区项目。
+- [Lvmin Zhang — 个人学术主页](https://lvminzhang.com/) — 该开发者的履历与研究背景。
+- ⚠️ **2025년 12월 1일 이후 업데이트가 없습니다. Fooocus은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **Fooocus는 거의 모든 기술적 설정을 프리셋 뒤에 숨긴 무료 오픈소스 Stable Diffusion XL 로컬 인터페이스로, 시작하기 쉬운 로컬 이미지 생성 UI 가운데 하나입니다 — 다만 원본 프로젝트는 현재 "Limited Long-Term Support(LTS) with Bug Fixes Only" 상태이며, 2024년 8월 이후 태
+- GitHub 저장소는 보관 처리되지 않았지만 메인 브랜치의 최신 커밋은 2025년 9월입니다. 가장 최근 푸시(2025년 12월 1일)는 의존성을 자동 갱신하는 브랜치였습니다. 최신 모델이 필요하다면 커뮤니티 포크 FooocusPlus와 RuinedFooocus가 커밋을 이어가고 있습니다.
+- 안전성: 조작된 이미지의 메타데이터를 적용하면 코드가 실행될 수 있다는 [미해결 GitHub 이슈](https://github.com/lllyasviel/Fooocus/issues/4115)가 있습니다. 직접 만든 이미지나 완전히 신뢰하는 이미지의 메타데이터만 적용하시기 바랍니다.
+- 프로젝트 설명에 따르면 Fooocus는 [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)와 [ComfyUI](https://github.com/comfy-org/ComfyUI)의 코드베이스를 혼합해 만들었으며, 추론 기술을 재사용하면서 대폭 단순화한 프런트엔드를 제공합니다. 저장소의 GitHub 스타는 ${st.ko('fooocus')}개, 포크는 8,500개 이상입니다.
+- 방치된 프로젝트는 아니지만 활동은 적습니다. GitHub 저장소는 **보관 처리되지 않았고** 이슈와 풀 리퀘스트를 계속 받습니다(이번 리뷰 갱신 시점에 미해결 이슈 250건, 열린 풀 리퀘스트 67건). 메인 브랜치의 최신 커밋은 2025년 9월 2일이며, 2025년 12월 1일의 최근 푸시는 의존성 자동 갱신 브랜치였습니다. README는 버그 해결에 기울인 기여자 **mashb1t**의 "엄청난 노력"을 언급합니다. 그의 [포크](https://github.com/mashb1t/Fooocus)는 2024년 8월 12일에 2.6
+- 실질적인 결론: Fooocus는 본래 목적에는 여전히 쓸 수 있지만 빠른 수정은 기대하기 어렵습니다. FLUX, SD 3.5 등 더 새로운 모델 아키텍처를 단순한 UI에서 쓰고 싶다면 원본 Fooocus에는 없으므로 ComfyUI, SwarmUI, WebUI Forge 또는 활발히 관리되는 포크를 살펴보시기 바랍니다.
+- 유지 관리 상태에 관한 사실은 lllyasviel/Fooocus의 GitHub 저장소 및 README, 그리고 mashb1t/Fooocus 포크를 직접 확인하여 검증했습니다 — 푸시 날짜, 릴리스 날짜, 미해결 이슈 수는 시간이 지나면 변할 수 있으므로, 이 상태가 여전히 유효한지 [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)에서 다시 확인하시기 바랍니다.
+- Fooocus는 안전하고 개인정보를 지키나요?
+- Fooocus는 이미지를 사용자 컴퓨터에서 생성하지만, 조작된 이미지의 메타데이터를 적용하면 코드가 실행될 수 있다는 미해결 보고가 있으므로 다른 사람의 이미지는 주의해야 합니다.
+- **Fooocus는 [공식 GitHub 저장소](https://github.com/lllyasviel/Fooocus)에서만 받으십시오.** README는 Fooocus 이름을 사칭한 유사 사이트가 가짜라고 밝힙니다.
+- **미해결 보안 보고:** 2025년 10월의 [이슈 #4115](https://github.com/lllyasviel/Fooocus/issues/4115)는 이미지를 불러와 "Apply Metadata"를 누르면 메타데이터의 문자열이 Python의 `eval()`로 전달되어, 조작된 파일이 명령을 실행할 수 있음을 보여 줍니다. 해당 호출은 공개 소스(`modules/meta_parser.py`)에 남아 있고 [수정 풀 리퀘스트](https://github.com/lllyasviel/Fooocus/pull/4207)는 병합되지 않
+- **네트워크와 개인정보:** 프롬프트는 사용자 컴퓨터의 모델이 처리합니다. 다만 모델과 의존성을 받으려면 인터넷이 필요하고 업데이트 런처는 GitHub에 접속하며, `--disable-analytics` 옵션으로 웹 프레임워크 Gradio의 분석 기능을 끌 수 있습니다.
+- **비밀번호 없이 웹 화면을 공개하지 마십시오.** README에 따르면 `--listen`이나 `--share` 접속은 기본적으로 인증이 없습니다. `auth.json` 파일로 사용자 이름과 비밀번호를 설정할 수 있습니다.
+- 공개된 보고와 프로젝트 README를 요약한 것이며 보안 감사가 아닙니다.
+- Windows 사용자는 [README의 Download 항목](https://github.com/lllyasviel/Fooocus#download) 링크에서 `.7z` 패키지를 받습니다. Python 환경이 포함되어 있어 따로 설치할 필요가 없습니다. Linux와 Mac에서는 저장소를 클론하고 Conda 또는 venv 환경을 만듭니다. 공식 [Colab 노트북](https://github.com/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)도 있으며, README에 따르면 마지막 테스트는 
+- **프로젝트 문제 해결 안내의 시작 오류는 대부분 메모리와 관련됩니다. 시스템 스왑을 켜 두고 디스크 여유 공간을 확보하십시오.** PromptQuorum은 이 방법들을 테스트하지 않았습니다.
+- **"RuntimeError: CPUAllocator" 또는 콘솔이 닫힘:** 시스템 스왑(가상 메모리)을 켭니다. 계속되면 README는 드라이브마다 40 GB 이상의 여유 공간을 요구합니다.
+- **"MetadataIncompleteBuffer" 또는 "PytorchStreamReader":** 모델 파일이 손상되었습니다. 삭제한 뒤 다시 내려받습니다.
+- **GeForce RTX 50에서 "no kernel image is available":** Fooocus는 CUDA 12.1용 PyTorch 2.1.0을 설치하는데 이 카드를 지원하지 않습니다. [이슈 #3862](https://github.com/lllyasviel/Fooocus/issues/3862)의 사용자들은 내장 Python에 CUDA 12.8용 새 PyTorch를 설치하면 도움이 된다고 보고합니다.
+- **Nvidia 카드에서 생성이 매우 느림:** README는 532보다 높은 일부 드라이버가 훨씬 느릴 수 있다고 하며, 구형 카드의 대안으로 531 드라이버를 제시합니다.
+- 이 섹션은 공개된 라이선스 메타데이터를 요약한 것이며, 법률 자문이 아닙니다. 상업적 배포 전에는 [Fooocus의 LICENSE 파일](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE)과 해당 특정 체크포인트의 라이선스 페이지를 반드시 확인하시기 바랍니다.
+- **Fooocus를 실행하기 위한 최소 요구 사항은 Nvidia VRAM 4 GB에 가상 스왑이 활성화된 8 GB 시스템 RAM**이며, 이는 프로젝트 자체 README의 사양표에 근거합니다. 따라서 Fooocus는 진입 장벽이 낮은 로컬 Stable Diffusion 인터페이스 중 하나입니다.
+- 이 수치는 lllyasviel/Fooocus의 README에 있는 "Minimal Requirement" 표에서 직접 가져온 것입니다 — 프로젝트 자체가 AMD와 Mac 지원을 명시적으로 베타/비공식으로 표시하고 있으며, 실제 VRAM 사용량은 해상도, 배치 크기, 설치된 드라이버에 따라 달라집니다.
+- 프로젝트 자체 README에서 직접 확인했습니다 — 몇 년 뒤 상업적 배포를 위해 이를 평가할 경우 [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)에서 다시 확인하시기 바랍니다.
+- 시각적 노드 그래프를 통한 파이프라인의 완전한 제어; 대체로 새 모델을 일찍 지원
+- Apache 2.0, 무료(호스팅형 Invoke 서비스는 팀이 2025년 Adobe에 합류한 뒤 종료됨)
+- 이는 포지셔닝을 요약한 것이며 벤치마크 순위가 아닙니다. 라이선스, 스타 수, 유지 관리 상태는 각 프로젝트의 GitHub 저장소를 직접 확인하여 검증한 것이며 변경될 수 있습니다 — 이 글과 위의 각 UI가 의존하는 기반 모델 계열에 대해서는 [Stable Diffusion 리뷰](/ko/power-local-llm/stable-diffusion-review)를 참고하시기 바랍니다.
+- Fooocus 포크: FooocusPlus, RuinedFooocus, mashb1t
+- **Fooocus의 작업 방식이 마음에 들지만 더 최근의 개발을 원한다면, 확인한 프로젝트 중 최근 커밋이 있는 것은 FooocusPlus와 RuinedFooocus입니다.** PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** 최신 커밋 2026년 11월 28일. README는 지원 모델로 FLUX, Stable Diffusion 3.5, Z-Image 등을 들며 최소 6 GB VRAM, 16 GB RAM, 50 GB 디스크를 요구하고 RTX 50 시리즈를 지원한다고 밝힙니다.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** 최신 커밋 2026년 10월 31일. Windows 또는 Linux용 설치 스크립트로 설치합니다.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** 최신 릴리스 2.6.5(2024년 8월 12일), 메인 브랜치 최신 커밋 2025년 1월 24일.
+- 포크는 각자의 관리자가 운영하는 별도 프로젝트입니다. 설치 전에 저장소와 라이선스를 확인하십시오.
+- **VRAM이 적은 GPU 소유자.** README는 Nvidia RTX 2000 시리즈 이상에서 최소 4 GB VRAM을 제시하므로, 구형이나 저가형 GPU에서 SDXL을 시작하기에 무난합니다.
+- **원본 프로젝트의 빠른 버그 수정이나 새 기능에 의존하는 독자.** 원본 저장소는 버그 수정만 하는 모드이고 확정된 로드맵이 없습니다. 활발한 개발이 필요하다면 [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) 같은 커뮤니티 포크나 다른 UI를 검토하시기 바랍니다.
+- **프로덕션급 배치 처리나 API 우선 워크플로가 필요한 팀.** Fooocus는 Gradio 웹 인터페이스를 중심으로 만들어졌고 README에 REST API 설명이 없습니다. 자동화 파이프라인을 만든다면 ComfyUI의 API 모드나 InvokeAI를 살펴보시기 바랍니다.
+- 거의 업데이트되지 않습니다. README는 "Limited Long-Term Support(LTS) with Bug Fixes Only" 모드라고 밝힙니다. 마지막 태그 릴리스는 2024년 8월 12일의 v2.5.5이며 FLUX 같은 새 아키텍처 지원 계획은 없습니다. 저장소는 보관 처리되지 않았고, 메인 브랜치 최신 커밋은 2025년 9월, 2025년 12월의 최근 푸시는 의존성 자동 갱신 브랜치였습니다. 커뮤니티 포크 FooocusPlus와 RuinedFooocus에는 더 최근의 커밋이 있습니다.
+- 목적에 따라 다릅니다. Fooocus는 기술적 매개변수를 프리셋 뒤에 숨기기 때문에 시작하기 더 쉽지만, 그 대가로 세밀한 제어는 부족합니다. AUTOMATIC1111의 WebUI(또는 그 포크인 WebUI Forge)는 모든 매개변수를 직접 노출하며, 큰 확장 생태계를 갖추고 있습니다. ComfyUI는 노드 그래프를 통해 파이프라인의 완전한 제어를 제공하며 대체로 새 모델 출시를 일찍 지원합니다. Fooocus의 프리셋으로는 부족해진 독자는 대개 이 두 가지 중 하나로 옮겨갑니다.
+- 프로젝트의 [Releases 페이지](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)에 따르면 GitHub의 Fooocus 최신 릴리스는 2024년 8월 12일에 공개된 2.5.5입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Fooocus는 간단한 웹 화면으로 Stable Diffusion XL을 사용자 컴퓨터에서 실행하는 무료 오픈소스 이미지 생성 도구입니다. 프롬프트를 입력하면 프리셋과 오프라인 GPT-2 프롬프트 확장이 대부분의 설정을 처리합니다.
+- Fooocus는 안전하고 개인정보를 지키나요?
+- 이미지는 사용자 컴퓨터에서 생성되며 공식 출처는 GitHub 저장소뿐입니다. 다만 조작된 이미지의 메타데이터를 적용하면 코드가 실행될 수 있다는 미해결 보고가 있고 수정은 병합되지 않았습니다. 신뢰하는 이미지의 메타데이터만 적용하고, 비밀번호 없이 --listen이나 --share로 화면을 공개하지 마십시오.
+- Fooocus는 텍스트-이미지 생성 외에 무엇을 할 수 있나요?
+- README에 따르면 업스케일, 약하거나 강한 변형, 인페인팅과 아웃페인팅, 이미지를 프롬프트로 사용, 얼굴 바꾸기, 업로드한 이미지 설명, 프롬프트 안의 와일드카드와 LoRA 태그를 지원합니다.
+- Fooocus는 GeForce RTX 50 시리즈에서 작동하나요?
+- 수정 없이는 안정적이지 않습니다. Fooocus는 PyTorch 2.1.0을 설치하며 RTX 50에서 "no kernel image is available" 오류가 보고됩니다. 우회 방법으로 CUDA 12.8용 새 PyTorch가 거론되고, FooocusPlus는 이 카드를 지원한다고 밝힙니다. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- Fooocus는 로컬에서 Stable Diffusion을 실행하는 간단한 방법 가운데 하나입니다 — 프리셋과 프롬프트 확장을 기반으로 한 설계는 처음 사용하는 사람에게 AUTOMATIC1111과 ComfyUI를 위협적으로 느끼게 만드는 학습 곡선의 가장 가파른 부분을 실제로 제거하며, 이를 4 GB VRAM GPU라는 소박한 하드웨어에서 완전히 오프라인으로 실행하면서 해냅니다. 정직하게 짚어야 할 우려 사항은 유지 관리입니다: 원본 프로젝트 자체의 README는 이를 버그 수정만 진행하는 모드로 규정하고 있으며, 2024년 8월 이
+- [mashb1t/Fooocus — GitHub 저장소](https://github.com/mashb1t/Fooocus) — Fooocus 기여자의 포크. 메인 브랜치 최신 커밋은 2025년 1월.
+- [Fooocus 이슈 #4115: 이미지 메타데이터를 통한 코드 실행](https://github.com/lllyasviel/Fooocus/issues/4115)과 [수정안을 담은 미병합 풀 리퀘스트 #4207](https://github.com/lllyasviel/Fooocus/pull/4207) — 위에서 다룬 보안 보고.
+- [Fooocus 이슈 #3862: GeForce RTX 50 시리즈 오류](https://github.com/lllyasviel/Fooocus/issues/3862) — 사용자 보고와 우회 방법.
+- [FooocusPlus — GitHub 저장소](https://github.com/DavidDragonsage/FooocusPlus)와 [RuinedFooocus — GitHub 저장소](https://github.com/runew0lf/RuinedFooocus) — Fooocus 기반 커뮤니티 프로젝트.
+- [Lvmin Zhang — 개인 학술 페이지](https://lvminzhang.com/) — 개발자의 이력 및 연구 배경.
+
+## 2026-12-12 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- ⚠️ **No update since 1 December 2025: Fooocus has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **Fooocus is a free, open-source local interface for Stable Diffusion XL that hides almost all technical settings behind presets, which makes it 
+- Fooocus is not abandoned, but its own README states the project entered "Limited Long-Term Support (LTS) with bug fixes only" mode — the last tagged release was v2.5.5 on August 12, 2024, and there are no plans to support newer architectures like FLUX. The GitHub repository is not archived and has s
+- The GitHub repository is not archived, but the latest commit on its main branch is from September 2025; the most recent push (1 December 2025) was an automated dependency-update branch. For newer models, the community forks FooocusPlus and RuinedFooocus still receive commits.
+- Safety: an [open GitHub issue](https://github.com/lllyasviel/Fooocus/issues/4115) reports that applying metadata from a crafted image can run code. Only apply metadata from images you created yourself or fully trust.
+- Fooocus was built, in the project's own words, from a mixture of the [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) and [ComfyUI](https://github.com/comfy-org/ComfyUI) codebases — reusing their inference techniques while presenting a radically simplif
+- This is not the same as an abandoned project, but activity is low. The GitHub repository is **not archived** and stays open to issues and pull requests (250 open issues and 67 open pull requests when this review was updated). The latest commit on the main branch is dated 2 September 2025 and the lat
+- The practical takeaway: Fooocus still does what it was built for, but do not expect fixes to arrive quickly. Readers who specifically want FLUX, SD 3.5 or other newer model architectures in a simplified UI will not find that in the original Fooocus and should look at ComfyUI, SwarmUI, WebUI Forge or
+- Maintenance-status facts verified directly against the lllyasviel/Fooocus GitHub repository and README, and the mashb1t/Fooocus fork — repository push dates, release dates, and open-issue counts change over time; re-check [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) before 
+- Is Fooocus Safe and Private to Run?
+- Fooocus generates images on your own computer, but an open GitHub report says that applying metadata from a crafted image can run code, so treat images from strangers with care.
+- **Get Fooocus only from the [official GitHub repository](https://github.com/lllyasviel/Fooocus).** The README says the lookalike websites using the Fooocus name are fake.
+- **Known open security report:** [issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115), filed in October 2025, shows that text stored in an image\'s metadata is passed to Python\'s `eval()` when you load the image and click "Apply Metadata", so a crafted file can run commands. The calls ar
+- **Network and privacy:** prompts are processed by models on your machine. Fooocus does need the internet to download models and dependencies, its update launcher contacts GitHub, and the `--disable-analytics` flag turns off the analytics of the Gradio web framework.
+- **Do not expose the web interface without a password.** The README states that access through `--listen` or `--share` is unauthenticated by default; you can add an `auth.json` file with user names and passwords.
+- This is a summary of public reports and of the project\'s README, not a security audit.
+- Windows users download a `.7z` package through the link in the [Download section of the README](https://github.com/lllyasviel/Fooocus#download); it includes an embedded Python environment, so no separate Python install is needed. Linux and Mac users clone the repository and set up a Conda or venv en
+- Common Fooocus Problems and Fixes
+- **Most start-up crashes in the README\'s troubleshooting guide come down to memory: keep system swap switched on and free disk space available.** PromptQuorum has not tested these fixes.
+- **"RuntimeError: CPUAllocator" or the console closes:** enable system swap (virtual memory). The README asks for at least 40 GB of free space on each drive if the error stays.
+- **"MetadataIncompleteBuffer" or "PytorchStreamReader":** a model file is corrupted. Delete it and download it again.
+- **GeForce RTX 50-series shows "no kernel image is available":** Fooocus installs PyTorch 2.1.0 with CUDA 12.1, which does not support these cards. Users in [issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862) report that installing a newer PyTorch build for CUDA 12.8 into the embedded Py
+- **Very slow generation on an Nvidia card:** the README notes that some drivers above version 532 can be much slower and points to driver 531 as a fallback for older cards.
+- This section summarizes publicly published license metadata; it is not legal advice. Read the [Fooocus LICENSE file](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) and the specific checkpoint\'s license page before any commercial deployment.
+- **The minimum requirement to run Fooocus at all is 4 GB of Nvidia VRAM plus 8 GB of system RAM with virtual swap enabled**, per the specification table in the project\'s own README. This makes Fooocus one of the lower-barrier local Stable Diffusion UIs.
+- Figures are drawn directly from the "Minimal Requirement" table in the lllyasviel/Fooocus README — AMD and Mac support are both explicitly marked as beta/unofficial by the project itself, and exact VRAM usage varies with resolution, batch size, and installed drivers.
+- Confirmed directly from the project\'s own README — re-verify on [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) if evaluating this for a commercial deployment years from now.
+- Tab-based technical UI with a large extension ecosystem
+- Full pipeline control via a visual node graph; tends to support new model releases early
+- Apache 2.0, free (the hosted Invoke service ended after its team joined Adobe in 2025)
+- This is a positioning summary, not a benchmark ranking. Licenses, star counts, and maintenance status were verified directly against each project\'s GitHub repository and can change — see [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) for the underlying model family this article
+- Fooocus Forks: FooocusPlus, RuinedFooocus and mashb1t
+- **If you like the Fooocus workflow but want newer development, FooocusPlus and RuinedFooocus are the two projects with recent commits that we checked.** PromptQuorum has not tested any of them.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** latest commit 28 November 2026. Its README lists FLUX, Stable Diffusion 3.5 and Z-Image among the supported models, asks for at least 6 GB VRAM, 16 GB RAM and 50 GB of disk space, and says it supports RTX 50-series cards.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** latest commit 31 October 2026, installed with a setup script for Windows or Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** latest release 2.6.5 (12 August 2024), latest main-branch commit 24 January 2025.
+- Forks are separate projects with their own maintainers. Check a fork\'s repository and license before installing it.
+- **Owner of a lower-VRAM GPU.** The README lists a 4 GB VRAM minimum on Nvidia RTX 2000-series cards and newer, which makes Fooocus a reasonable entry point for SDXL on older or budget GPUs.
+- **Reader relying on the original project for fast bug fixes or new features.** The original repository is in bug-fix-only mode with no committed roadmap. Readers who need active development should look at a community fork such as [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) or at a 
+- **Team needing production-grade batch processing or an API-first workflow.** Fooocus is built around a Gradio web interface and its README documents no REST API — readers building an automated pipeline should look at ComfyUI\'s API mode or InvokeAI instead.
+- Only barely. The README says it is in "Limited Long-Term Support (LTS) with bug fixes only" mode: the last tagged release was v2.5.5 on August 12, 2024, and no support for newer model architectures like FLUX is planned. The repository is not archived; its latest main-branch commit is from September 
+- It depends on your goal. Fooocus is easier to start with because it hides technical parameters behind presets, at the cost of fine-grained control. AUTOMATIC1111\'s WebUI (or its WebUI Forge fork) exposes every parameter directly and has a large extension ecosystem. ComfyUI offers full pipeline cont
+- The only official source is the [lllyasviel/Fooocus GitHub repository](https://github.com/lllyasviel/Fooocus), and its [README Download section](https://github.com/lllyasviel/Fooocus#download) links the one-click Windows package. The project\'s own README explicitly warns that domains like fooocus.c
+- The latest release of Fooocus on GitHub is 2.5.5, published on 12 August 2024, according to the [project Releases page](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum has not tested this version.
+- Fooocus is a free, open-source image generator that runs Stable Diffusion XL on your own computer through a simple web interface. You type a prompt, and presets plus an offline GPT-2-based prompt expansion handle most of the settings.
+- Is Fooocus safe and private?
+- Images are generated on your own machine, and the only official source is the GitHub repository. However, an open GitHub report says that applying metadata from a crafted image can run code, and the fix has not been merged. Only apply metadata from images you trust, and do not expose the interface w
+- What can Fooocus do besides text-to-image?
+- According to its README it can upscale images, make subtle or strong variations, inpaint and outpaint, use an image as a prompt, swap faces, describe an uploaded image, and use wildcards and LoRA tags inside prompts.
+- Does Fooocus work on GeForce RTX 50-series cards?
+- Not reliably out of the box. Fooocus installs PyTorch 2.1.0, and users report a "no kernel image is available" error on RTX 50-series cards. The reported workaround is a newer PyTorch build for CUDA 12.8; FooocusPlus says it supports these cards. PromptQuorum has not tested either.
+- Fooocus is one of the simplest ways to run Stable Diffusion locally — the preset-and-prompt-expansion design genuinely removes the steepest part of the learning curve that makes AUTOMATIC1111 and ComfyUI intimidating to a first-time user, and it does so while running entirely offline on hardware as 
+- [mashb1t/Fooocus — GitHub repository](https://github.com/mashb1t/Fooocus) — fork by a Fooocus contributor; latest main-branch commit January 2025.
+- [Fooocus issue #4115: code execution through image metadata](https://github.com/lllyasviel/Fooocus/issues/4115) and [open pull request #4207 with a proposed fix](https://github.com/lllyasviel/Fooocus/pull/4207) — the security report discussed above.
+- [Fooocus issue #3862: GeForce RTX 50-series error](https://github.com/lllyasviel/Fooocus/issues/3862) — user reports and workarounds.
+- [FooocusPlus — GitHub repository](https://github.com/DavidDragonsage/FooocusPlus) and [RuinedFooocus — GitHub repository](https://github.com/runew0lf/RuinedFooocus) — community projects based on Fooocus.
+- [Lvmin Zhang — personal academic page](https://lvminzhang.com/) — biographical and research background for the creator.
+- ⚠️ **Kein Update seit dem 1. Dezember 2025: Bei Fooocus hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **Fooocus ist eine kostenlose, quelloffene lokale Oberfläche für Stable Diffusion XL, die fast alle technischen
+- Fooocus ist nicht aufgegeben, aber die eigene README erklärt, dass sich das Projekt im Zustand „Limited Long-Term Support (LTS) mit ausschließlich Bugfixes" befindet — das letzte getaggte Release war v2.5.5 am 12. August 2024, und es gibt keine Pläne, neuere Architekturen wie FLUX zu unterstützen. D
+- Das GitHub-Repository ist nicht archiviert, der letzte Commit auf dem Hauptzweig stammt aber vom September 2025; der jüngste Push (1. Dezember 2025) war ein automatischer Zweig für Abhängigkeits-Updates. Für neuere Modelle erhalten die Community-Forks FooocusPlus und RuinedFooocus weiterhin Commits.
+- Sicherheit: Ein [offenes GitHub-Issue](https://github.com/lllyasviel/Fooocus/issues/4115) meldet, dass das Übernehmen von Metadaten aus einem präparierten Bild Code ausführen kann. Übernehmen Sie Metadaten nur aus eigenen oder vertrauenswürdigen Bildern.
+- Fooocus entstand, so das Projekt selbst, aus einer Mischung der Codebasen von [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) und [ComfyUI](https://github.com/comfy-org/ComfyUI) — deren Inferenztechniken wurden übernommen, die Oberfläche jedoch radikal
+- Das ist nicht dasselbe wie ein aufgegebenes Projekt, die Aktivität ist jedoch gering. Das GitHub-Repository ist **nicht archiviert** und nimmt weiterhin Issues und Pull Requests an (250 offene Issues und 67 offene Pull Requests beim Stand dieser Überarbeitung). Der letzte Commit auf dem Hauptzweig i
+- Die praktische Konsequenz: Fooocus erledigt weiterhin das, wofür es gebaut wurde, schnelle Fehlerbehebungen sollten Sie aber nicht erwarten. Wer FLUX, SD 3.5 oder andere neuere Modellarchitekturen in einer vereinfachten Oberfläche sucht, findet das im originalen Fooocus nicht und sollte ComfyUI, Swa
+- Die Fakten zum Wartungsstatus wurden direkt anhand des GitHub-Repositorys und der README von lllyasviel/Fooocus sowie des Forks mashb1t/Fooocus verifiziert — Push-Daten, Release-Daten und die Zahl offener Issues ändern sich mit der Zeit; vor jeder erneuten Bewertung [github.com/lllyasviel/Fooocus](h
+- Ist Fooocus sicher und privat?
+- Fooocus erzeugt Bilder auf Ihrem eigenen Rechner, doch laut einer offenen GitHub-Meldung kann das Übernehmen von Metadaten aus einem präparierten Bild Code ausführen, weshalb bei fremden Bildern Vorsicht geboten ist.
+- **Laden Sie Fooocus nur aus dem [offiziellen GitHub-Repository](https://github.com/lllyasviel/Fooocus).** Laut README sind die nachgeahmten Websites mit dem Namen Fooocus gefälscht.
+- **Bekannte offene Sicherheitsmeldung:** [Issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115) vom Oktober 2025 zeigt, dass Text aus den Metadaten eines Bildes an Pythons `eval()` übergeben wird, wenn man das Bild lädt und auf „Apply Metadata" klickt; eine präparierte Datei kann so Befehle
+- **Netzwerk und Datenschutz:** Prompts werden von Modellen auf Ihrem Rechner verarbeitet. Fooocus braucht allerdings Internet zum Herunterladen von Modellen und Abhängigkeiten, der Update-Launcher kontaktiert GitHub, und mit `--disable-analytics` schalten Sie die Analyse des Web-Frameworks Gradio ab.
+- **Geben Sie die Weboberfläche nicht ohne Passwort frei.** Laut README ist der Zugriff über `--listen` oder `--share` standardmäßig ohne Anmeldung; mit einer Datei `auth.json` legen Sie Benutzernamen und Passwörter fest.
+- Dies ist eine Zusammenfassung öffentlicher Meldungen und der README des Projekts, kein Sicherheitsaudit.
+- Windows-Nutzer laden über den Link im [Download-Abschnitt der README](https://github.com/lllyasviel/Fooocus#download) ein `.7z`-Paket mit eingebetteter Python-Umgebung; eine separate Python-Installation ist nicht nötig. Linux- und Mac-Nutzer klonen das Repository und richten eine Conda- oder venv-Um
+- Häufige Fooocus-Probleme und Lösungen
+- **Die meisten Startabstürze in der Fehlerbehebungsanleitung des Projekts hängen mit dem Speicher zusammen: Lassen Sie die Auslagerungsdatei aktiv und halten Sie Speicherplatz frei.** PromptQuorum hat diese Lösungen nicht getestet.
+- **„RuntimeError: CPUAllocator" oder die Konsole schließt sich:** virtuellen Arbeitsspeicher (Auslagerung) aktivieren. Bleibt der Fehler, verlangt die README mindestens 40 GB freien Platz auf jedem Laufwerk.
+- **„MetadataIncompleteBuffer" oder „PytorchStreamReader":** Eine Modelldatei ist beschädigt. Löschen und neu herunterladen.
+- **GeForce RTX 50 meldet „no kernel image is available":** Fooocus installiert PyTorch 2.1.0 mit CUDA 12.1, das diese Karten nicht unterstützt. Nutzer in [Issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862) berichten, dass ein neuerer PyTorch-Build für CUDA 12.8 in der eingebetteten Pytho
+- **Sehr langsame Generierung auf Nvidia-Karten:** Laut README können manche Treiber oberhalb von Version 532 deutlich langsamer sein; als Ausweichlösung für ältere Karten nennt sie Treiber 531.
+- Dieser Abschnitt fasst öffentlich zugängliche Lizenzangaben zusammen; er stellt keine Rechtsberatung dar. Vor jeder kommerziellen Nutzung die [Fooocus-LICENSE-Datei](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) und die Lizenzseite des konkreten Checkpoints lesen.
+- **Um Fooocus überhaupt zu betreiben, sind mindestens 4 GB Nvidia-VRAM plus 8 GB Arbeitsspeicher mit aktivierter virtueller Auslagerung nötig**, laut der Spezifikationstabelle in der eigenen README des Projekts. Damit gehört Fooocus zu den lokalen Stable-Diffusion-Oberflächen mit den niedrigsten Eins
+- Die Werte stammen direkt aus der Tabelle „Minimal Requirement" in der README von lllyasviel/Fooocus — AMD- und Mac-Unterstützung sind vom Projekt selbst ausdrücklich als Beta/inoffiziell gekennzeichnet, und der tatsächliche VRAM-Bedarf variiert mit Auflösung, Batch-Größe und installierten Treibern.
+- Direkt aus der eigenen README des Projekts bestätigt — bei einer Bewertung für eine kommerzielle Nutzung Jahre später erneut auf [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) prüfen.
+- Tab-basierte technische Oberfläche mit großem Erweiterungs-Ökosystem
+- Volle Pipeline-Kontrolle über einen visuellen Node-Graph; neue Modell-Releases meist früh
+- Apache 2.0, kostenlos (gehosteter Invoke-Dienst endete, nachdem das Team 2025 zu Adobe wechselte)
+- Dies ist eine Einordnung, keine Benchmark-Rangliste. Lizenzen, Sterne-Zahlen und Wartungsstatus wurden direkt anhand des jeweiligen GitHub-Repositorys verifiziert und können sich ändern — siehe [Stable-Diffusion-Rezension](/de/power-local-llm/stable-diffusion-review) für die zugrunde liegende Modell
+- Fooocus-Forks: FooocusPlus, RuinedFooocus und mashb1t
+- **Wer den Fooocus-Workflow mag, aber neuere Entwicklung will: FooocusPlus und RuinedFooocus sind die beiden geprüften Projekte mit aktuellen Commits.** PromptQuorum hat keines davon getestet.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** letzter Commit am 28. November 2026. Laut README unter anderem FLUX, Stable Diffusion 3.5 und Z-Image, mindestens 6 GB VRAM, 16 GB RAM und 50 GB Speicherplatz sowie Unterstützung für RTX-50-Karten.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** letzter Commit am 31. Oktober 2026, Installation per Setup-Skript für Windows oder Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** letztes Release 2.6.5 (12. August 2024), letzter Commit auf dem Hauptzweig am 24. Januar 2025.
+- Forks sind eigenständige Projekte mit eigenen Maintainern. Prüfen Sie Repository und Lizenz eines Forks vor der Installation.
+- **Besitzer:innen einer GPU mit wenig VRAM.** Die README nennt ein Minimum von 4 GB VRAM ab der Nvidia-RTX-2000er-Serie, womit Fooocus ein vertretbarer SDXL-Einstieg auf älteren oder günstigen GPUs ist.
+- **Leser:innen, die sich auf schnelle Bugfixes oder neue Funktionen des Original-Projekts verlassen.** Das Original-Repository befindet sich im reinen Bugfix-Modus ohne festen Fahrplan. Wer aktive Weiterentwicklung braucht, sollte einen Community-Fork wie [FooocusPlus](https://github.com/DavidDragons
+- **Teams, die produktionsreife Stapelverarbeitung oder einen API-first-Workflow brauchen.** Fooocus ist um eine Gradio-Weboberfläche herum gebaut und die README dokumentiert keine REST-API — wer eine automatisierte Pipeline aufbaut, sollte ComfyUIs API-Modus oder InvokeAI in Betracht ziehen.
+- Kaum noch. Laut README befindet es sich im Zustand „Limited Long-Term Support (LTS) mit ausschließlich Bugfixes": Das letzte getaggte Release war v2.5.5 am 12. August 2024, Unterstützung für neuere Architekturen wie FLUX ist nicht geplant. Das Repository ist nicht archiviert; der letzte Commit auf d
+- Das hängt vom Ziel ab. Fooocus ist einfacher im Einstieg, da es technische Parameter hinter Voreinstellungen verbirgt — auf Kosten feingranularer Kontrolle. AUTOMATIC1111s WebUI (oder dessen Fork WebUI Forge) zeigt jeden Parameter direkt an und hat ein großes Erweiterungs-Ökosystem. ComfyUI bietet v
+- Die einzige offizielle Quelle ist das [GitHub-Repository lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus), dessen [README-Abschnitt „Download“](https://github.com/lllyasviel/Fooocus#download) das One-Click-Paket für Windows verlinkt. Die eigene README des Projekts warnt ausdrücklich, dass 
+- Die neueste Version von Fooocus auf GitHub ist 2.5.5, veröffentlicht am 12. August 2024, laut der [Releases-Seite des Projekts](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum hat diese Version nicht getestet.
+- Fooocus ist ein kostenloser, quelloffener Bildgenerator, der Stable Diffusion XL über eine einfache Weboberfläche auf Ihrem eigenen Rechner ausführt. Sie geben einen Prompt ein; Voreinstellungen und eine offline laufende GPT-2-Prompt-Erweiterung übernehmen die meisten Einstellungen.
+- Ist Fooocus sicher und privat?
+- Die Bilder entstehen auf Ihrem Rechner, und die einzige offizielle Quelle ist das GitHub-Repository. Laut einer offenen GitHub-Meldung kann jedoch das Übernehmen von Metadaten aus einem präparierten Bild Code ausführen, und der Fix ist nicht übernommen. Übernehmen Sie Metadaten nur aus vertrauenswür
+- Was kann Fooocus außer Text-zu-Bild?
+- Laut README kann es Bilder hochskalieren, leichte oder starke Varianten erzeugen, Inpainting und Outpainting, ein Bild als Prompt nutzen, Gesichter tauschen, ein hochgeladenes Bild beschreiben sowie Wildcards und LoRA-Tags im Prompt verwenden.
+- Läuft Fooocus auf GeForce-RTX-50-Karten?
+- Nicht zuverlässig ohne Anpassung. Fooocus installiert PyTorch 2.1.0, und Nutzer melden auf RTX-50-Karten den Fehler „no kernel image is available". Als Umgehung wird ein neuerer PyTorch-Build für CUDA 12.8 genannt; FooocusPlus gibt an, diese Karten zu unterstützen. PromptQuorum hat beides nicht gete
+- Fooocus gehört zu den einfachsten Wegen, Stable Diffusion lokal zu betreiben — das Design aus Voreinstellungen und Prompt-Erweiterung nimmt tatsächlich genau den steilsten Teil der Lernkurve, der AUTOMATIC1111 und ComfyUI für Erstnutzer:innen einschüchternd macht, und tut dies, während es vollständi
+- [mashb1t/Fooocus — GitHub-Repository](https://github.com/mashb1t/Fooocus) — Fork eines Fooocus-Mitwirkenden; letzter Commit auf dem Hauptzweig im Januar 2025.
+- [Fooocus-Issue #4115: Codeausführung über Bild-Metadaten](https://github.com/lllyasviel/Fooocus/issues/4115) und [offener Pull Request #4207 mit vorgeschlagenem Fix](https://github.com/lllyasviel/Fooocus/pull/4207) — die oben besprochene Sicherheitsmeldung.
+- [Fooocus-Issue #3862: Fehler mit GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — Nutzerberichte und Umgehungen.
+- [FooocusPlus — GitHub-Repository](https://github.com/DavidDragonsage/FooocusPlus) und [RuinedFooocus — GitHub-Repository](https://github.com/runew0lf/RuinedFooocus) — Community-Projekte auf Basis von Fooocus.
+- [Lvmin Zhang — persönliche akademische Seite](https://lvminzhang.com/) — biografischer und wissenschaftlicher Hintergrund des Entwicklers.
+- ⚠️ **Sin actualizaciones desde el 1 de diciembre de 2025: Fooocus lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **Fooocus es una interfaz local gratuita y de código abierto para Stable Diffusion XL que oculta casi todos los ajustes t
+- El repositorio de GitHub no está archivado, pero el último commit de su rama principal es de septiembre de 2025; el push más reciente (1 de diciembre de 2025) fue una rama automática de actualización de dependencias. Para modelos más nuevos, los forks comunitarios FooocusPlus y RuinedFooocus siguen 
+- Seguridad: una [incidencia abierta en GitHub](https://github.com/lllyasviel/Fooocus/issues/4115) indica que aplicar los metadatos de una imagen manipulada puede ejecutar código. Aplica metadatos solo de imágenes propias o de plena confianza.
+- Fooocus se construyó, según el propio proyecto, a partir de una mezcla de las bases de código de [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) y [ComfyUI](https://github.com/comfy-org/ComfyUI), reutilizando sus técnicas de inferencia con una interfaz
+- No es lo mismo que un proyecto abandonado, pero la actividad es baja. El repositorio de GitHub **no está archivado** y sigue abierto a issues y pull requests (250 issues y 67 pull requests abiertos al actualizar este análisis). El último commit de la rama principal es del 2 de septiembre de 2025 y e
+- La conclusión práctica: Fooocus sigue haciendo aquello para lo que se creó, pero no esperes correcciones rápidas. Quien busque FLUX, SD 3.5 u otras arquitecturas más nuevas en una interfaz simplificada no las encontrará en el Fooocus original y debería mirar ComfyUI, SwarmUI, WebUI Forge o un fork c
+- Los datos sobre el estado de mantenimiento se verificaron directamente en el repositorio de GitHub y el README de lllyasviel/Fooocus, y en el fork mashb1t/Fooocus — las fechas de push, las fechas de lanzamiento y el número de issues abiertos cambian con el tiempo; conviene comprobar de nuevo [github
+- ¿Es Fooocus seguro y privado?
+- Fooocus genera las imágenes en tu propio equipo, pero un aviso abierto en GitHub indica que aplicar los metadatos de una imagen manipulada puede ejecutar código, así que ten cuidado con imágenes ajenas.
+- **Descarga Fooocus solo desde el [repositorio oficial de GitHub](https://github.com/lllyasviel/Fooocus).** El README advierte de que las webs que imitan el nombre Fooocus son falsas.
+- **Aviso de seguridad abierto:** la [incidencia n.º 4115](https://github.com/lllyasviel/Fooocus/issues/4115), de octubre de 2025, muestra que el texto de los metadatos de una imagen se pasa a la función `eval()` de Python al cargar la imagen y pulsar "Apply Metadata", de modo que un archivo manipulad
+- **Red y privacidad:** los prompts los procesan modelos en tu equipo. Fooocus sí necesita internet para descargar modelos y dependencias, su lanzador de actualizaciones contacta con GitHub y la opción `--disable-analytics` desactiva la analítica del framework web Gradio.
+- **No expongas la interfaz web sin contraseña.** El README indica que el acceso con `--listen` o `--share` no tiene autenticación por defecto; puedes añadir un archivo `auth.json` con usuarios y contraseñas.
+- Es un resumen de avisos públicos y del README del proyecto, no una auditoría de seguridad.
+- Los usuarios de Windows descargan un paquete `.7z` desde el enlace de la [sección de descarga del README](https://github.com/lllyasviel/Fooocus#download); incluye un entorno de Python, así que no hace falta instalarlo aparte. En Linux y Mac se clona el repositorio y se crea un entorno Conda o venv. 
+- Problemas habituales de Fooocus y soluciones
+- **La mayoría de los fallos al arrancar que recoge la guía del proyecto se deben a la memoria: mantén activada la memoria de intercambio y deja espacio libre en disco.** PromptQuorum no ha probado estas soluciones.
+- **"RuntimeError: CPUAllocator" o la consola se cierra:** activa la memoria de intercambio (virtual). Si el error persiste, el README pide al menos 40 GB libres en cada unidad.
+- **"MetadataIncompleteBuffer" o "PytorchStreamReader":** un archivo de modelo está dañado. Bórralo y descárgalo de nuevo.
+- **Una GeForce RTX 50 muestra "no kernel image is available":** Fooocus instala PyTorch 2.1.0 con CUDA 12.1, que no admite estas tarjetas. Usuarios de la [incidencia n.º 3862](https://github.com/lllyasviel/Fooocus/issues/3862) indican que ayuda instalar en el Python incluido una versión más nueva de 
+- **Generación muy lenta en tarjetas Nvidia:** según el README, algunos controladores posteriores al 532 pueden ser mucho más lentos; propone el 531 como alternativa para tarjetas antiguas.
+- Esta sección resume metadatos de licencia publicados públicamente; no constituye asesoramiento legal. Lee el [archivo LICENSE de Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) y la página de licencia del checkpoint concreto antes de cualquier despliegue comercial.
+- **El requisito mínimo para ejecutar Fooocus es 4 GB de VRAM Nvidia más 8 GB de RAM del sistema con memoria de intercambio virtual activada**, según la tabla de especificaciones del propio README del proyecto. Esto convierte a Fooocus en una de las interfaces locales de Stable Diffusion con menor bar
+- Las cifras proceden directamente de la tabla "Minimal Requirement" del README de lllyasviel/Fooocus — el propio proyecto marca explícitamente el soporte de AMD y Mac como beta/no oficial, y el uso real de VRAM varía según resolución, tamaño de lote y controladores instalados.
+- Confirmado directamente en el propio README del proyecto — vuelve a verificarlo en [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) si evalúas esto para un despliegue comercial años después.
+- Interfaz técnica basada en pestañas con un amplio ecosistema de extensiones
+- Control total del pipeline mediante un grafo de nodos visual; suele admitir pronto los modelos nuevos
+- Apache 2.0, gratis (el servicio alojado de Invoke terminó cuando su equipo se incorporó a Adobe en 2025)
+- Esto es un resumen de posicionamiento, no un ranking de rendimiento. Las licencias, el número de estrellas y el estado de mantenimiento se verificaron directamente en el repositorio de GitHub de cada proyecto y pueden cambiar — consulta [Stable Diffusion: Análisis](/es/power-local-llm/stable-diffusi
+- Forks de Fooocus: FooocusPlus, RuinedFooocus y mashb1t
+- **Si te gusta el flujo de Fooocus pero quieres un desarrollo más reciente, FooocusPlus y RuinedFooocus son los dos proyectos revisados con commits recientes.** PromptQuorum no ha probado ninguno.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** último commit el 28 de noviembre de 2026. Su README incluye FLUX, Stable Diffusion 3.5 y Z-Image entre los modelos, pide al menos 6 GB de VRAM, 16 GB de RAM y 50 GB de disco, y dice admitir las tarjetas RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** último commit el 31 de octubre de 2026; se instala con un script para Windows o Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** última versión 2.6.5 (12 de agosto de 2024), último commit en la rama principal el 24 de enero de 2025.
+- Los forks son proyectos independientes con sus propios responsables. Revisa el repositorio y la licencia antes de instalar uno.
+- **Propietario de una GPU con poca VRAM.** El README indica un mínimo de 4 GB de VRAM a partir de la serie Nvidia RTX 2000, lo que convierte a Fooocus en un punto de entrada razonable a SDXL en GPUs antiguas o económicas.
+- **Lector que dependa del proyecto original para correcciones rápidas o funciones nuevas.** El repositorio original está en modo de solo corrección de errores y sin hoja de ruta. Quien necesite desarrollo activo debería mirar un fork comunitario como [FooocusPlus](https://github.com/DavidDragonsage/F
+- **Equipos que necesiten procesamiento por lotes de nivel productivo o un flujo orientado a API.** Fooocus se basa en una interfaz web Gradio y su README no documenta ninguna API REST — quien construya una pipeline automatizada debería mirar el modo API de ComfyUI o InvokeAI.
+- Apenas. El README indica que está en modo "Limited Long-Term Support (LTS) solo con corrección de errores": el último lanzamiento etiquetado fue v2.5.5 el 12 de agosto de 2024 y no se planea admitir arquitecturas más nuevas como FLUX. El repositorio no está archivado; el último commit de la rama pri
+- Depende de tu objetivo. Fooocus es más fácil para empezar porque oculta los parámetros técnicos tras presets, a costa de un control detallado. La WebUI de AUTOMATIC1111 (o su fork WebUI Forge) muestra directamente cada parámetro y tiene un amplio ecosistema de extensiones. ComfyUI ofrece control tot
+- La única fuente oficial es el [repositorio de GitHub lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus), cuya [sección Download del README](https://github.com/lllyasviel/Fooocus#download) enlaza el paquete de un solo clic para Windows. El propio README del proyecto advierte explícitamente qu
+- La última versión de Fooocus en GitHub es la 2.5.5, publicada el 12 de agosto de 2024, según la [página de Releases del proyecto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum no ha probado esta versión.
+- Fooocus es un generador de imágenes gratuito y de código abierto que ejecuta Stable Diffusion XL en tu propio equipo mediante una interfaz web sencilla. Escribes un prompt, y los presets y una expansión de prompts local basada en GPT-2 se ocupan de la mayoría de los ajustes.
+- ¿Es Fooocus seguro y privado?
+- Las imágenes se generan en tu equipo y la única fuente oficial es el repositorio de GitHub. Sin embargo, un aviso abierto indica que aplicar los metadatos de una imagen manipulada puede ejecutar código, y la corrección no se ha incorporado. Aplica metadatos solo de imágenes de confianza y no exponga
+- ¿Qué hace Fooocus además de texto a imagen?
+- Según su README, puede escalar imágenes, crear variaciones suaves o fuertes, hacer inpainting y outpainting, usar una imagen como prompt, intercambiar caras, describir una imagen subida y usar comodines y etiquetas LoRA en los prompts.
+- ¿Funciona Fooocus con las GeForce RTX 50?
+- No de forma fiable sin cambios. Fooocus instala PyTorch 2.1.0 y los usuarios informan del error "no kernel image is available" en las RTX 50. La solución citada es una versión más nueva de PyTorch para CUDA 12.8; FooocusPlus dice admitir estas tarjetas. PromptQuorum no ha probado ninguna de las dos.
+- Fooocus es una de las formas más sencillas de ejecutar Stable Diffusion en local — el diseño de presets y expansión de prompts elimina realmente la parte más empinada de la curva de aprendizaje que hace que AUTOMATIC1111 y ComfyUI resulten intimidantes para quien empieza, y lo hace funcionando total
+- [mashb1t/Fooocus — repositorio de GitHub](https://github.com/mashb1t/Fooocus) — fork de un colaborador de Fooocus; último commit en la rama principal en enero de 2025.
+- [Incidencia n.º 4115 de Fooocus: ejecución de código mediante metadatos](https://github.com/lllyasviel/Fooocus/issues/4115) y [pull request abierto n.º 4207 con una corrección propuesta](https://github.com/lllyasviel/Fooocus/pull/4207) — el aviso de seguridad comentado arriba.
+- [Incidencia n.º 3862 de Fooocus: error con GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — informes de usuarios y soluciones alternativas.
+- [FooocusPlus — repositorio de GitHub](https://github.com/DavidDragonsage/FooocusPlus) y [RuinedFooocus — repositorio de GitHub](https://github.com/runew0lf/RuinedFooocus) — proyectos comunitarios basados en Fooocus.
+- [Lvmin Zhang — página académica personal](https://lvminzhang.com/) — trayectoria biográfica y de investigación del creador.
+- ⚠️ **Aucune mise à jour depuis le 1 décembre 2025 : Fooocus est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **Fooocus est une interface locale gratuite et open source pour Stable Diffusion XL qui masque presque tous les réglages tec
+- Le dépôt GitHub n\'est pas archivé, mais le dernier commit de sa branche principale date de septembre 2025 ; le push le plus récent (1er décembre 2025) était une branche automatique de mise à jour des dépendances. Pour des modèles plus récents, les forks communautaires FooocusPlus et RuinedFooocus r
+- Sécurité : une [issue GitHub ouverte](https://github.com/lllyasviel/Fooocus/issues/4115) signale qu\'appliquer les métadonnées d\'une image piégée peut exécuter du code. N\'appliquez que les métadonnées d\'images que vous avez créées ou auxquelles vous faites confiance.
+- Fooocus a été construit, selon le projet lui-même, à partir d'un mélange des bases de code d'[AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) et de [ComfyUI](https://github.com/comfy-org/ComfyUI), en réutilisant leurs techniques d'inférence avec une int
+- Ce n\'est pas un projet abandonné, mais l\'activité est faible. Le dépôt GitHub **n\'est pas archivé** et reste ouvert aux issues et pull requests (250 issues et 67 pull requests ouvertes lors de cette mise à jour). Le dernier commit de la branche principale date du 2 septembre 2025 et le push le pl
+- En pratique : Fooocus fait toujours ce pour quoi il a été conçu, mais n\'attendez pas de correctifs rapides. Qui veut FLUX, SD 3.5 ou d\'autres architectures plus récentes dans une interface simplifiée ne les trouvera pas dans le Fooocus d\'origine et devrait regarder ComfyUI, SwarmUI, WebUI Forge o
+- Les faits relatifs à l\'état de maintenance ont été vérifiés directement sur le dépôt GitHub et le README de lllyasviel/Fooocus, ainsi que sur le fork mashb1t/Fooocus — les dates de push, les dates de version et le nombre d\'issues ouvertes évoluent avec le temps ; revérifier [github.com/lllyasviel/
+- Fooocus est-il sûr et privé ?
+- Fooocus génère les images sur votre propre machine, mais un signalement ouvert sur GitHub indique qu\'appliquer les métadonnées d\'une image piégée peut exécuter du code : prudence avec les images d\'inconnus.
+- **Téléchargez Fooocus uniquement depuis le [dépôt GitHub officiel](https://github.com/lllyasviel/Fooocus).** Le README précise que les sites imitant le nom Fooocus sont faux.
+- **Signalement de sécurité ouvert :** l\'[issue n° 4115](https://github.com/lllyasviel/Fooocus/issues/4115), d\'octobre 2025, montre que le texte des métadonnées d\'une image est transmis à la fonction Python `eval()` lorsqu\'on charge l\'image et clique sur « Apply Metadata » ; un fichier piégé peut
+- **Réseau et vie privée :** les prompts sont traités par des modèles sur votre machine. Fooocus a toutefois besoin d\'internet pour télécharger modèles et dépendances, son lanceur de mise à jour contacte GitHub, et l\'option `--disable-analytics` désactive la télémétrie du framework web Gradio.
+- **N\'exposez pas l\'interface web sans mot de passe.** Le README indique que l\'accès via `--listen` ou `--share` est sans authentification par défaut ; un fichier `auth.json` permet d\'ajouter identifiants et mots de passe.
+- Il s\'agit d\'un résumé de signalements publics et du README du projet, pas d\'un audit de sécurité.
+- Les utilisateurs Windows téléchargent un package `.7z` via le lien de la [section Download du README](https://github.com/lllyasviel/Fooocus#download) ; il contient un environnement Python, aucune installation séparée n\'est donc nécessaire. Sous Linux et Mac, on clone le dépôt et on crée un environn
+- Problèmes fréquents de Fooocus et solutions
+- **La plupart des plantages au démarrage recensés par le projet tiennent à la mémoire : laissez le fichier d\'échange activé et gardez de l\'espace disque libre.** PromptQuorum n\'a pas testé ces solutions.
+- **« RuntimeError: CPUAllocator » ou la console se ferme :** activez la mémoire virtuelle (swap). Si l\'erreur persiste, le README demande au moins 40 Go libres sur chaque disque.
+- **« MetadataIncompleteBuffer » ou « PytorchStreamReader » :** un fichier de modèle est corrompu. Supprimez-le et téléchargez-le de nouveau.
+- **Une GeForce RTX 50 affiche « no kernel image is available » :** Fooocus installe PyTorch 2.1.0 avec CUDA 12.1, qui ne gère pas ces cartes. Des utilisateurs de l\'[issue n° 3862](https://github.com/lllyasviel/Fooocus/issues/3862) indiquent qu\'installer une version plus récente de PyTorch pour CUDA
+- **Génération très lente sur carte Nvidia :** selon le README, certains pilotes au-delà de la version 532 peuvent être bien plus lents ; il propose le pilote 531 comme repli pour les cartes anciennes.
+- Cette section résume des métadonnées de licence publiées publiquement ; elle ne constitue pas un conseil juridique. Lire le [fichier LICENSE de Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) et la page de licence du checkpoint concerné avant tout déploiement commercial.
+- **Le minimum requis pour exécuter Fooocus est de 4 Go de VRAM Nvidia plus 8 Go de RAM système avec la mémoire d\'échange virtuelle activée**, selon le tableau de spécifications du README du projet lui-même. Cela fait de Fooocus l\'une des interfaces locales Stable Diffusion les plus accessibles.
+- Les chiffres proviennent directement du tableau « Minimal Requirement » du README de lllyasviel/Fooocus — le projet lui-même signale explicitement le support AMD et Mac comme bêta/non officiel, et l\'utilisation réelle de VRAM varie selon la résolution, la taille de lot et les pilotes installés.
+- Confirmé directement à partir du README du projet lui-même — revérifier sur [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) en cas d\'évaluation pour un déploiement commercial des années plus tard.
+- Interface technique par onglets avec un vaste écosystème d\'extensions
+- Contrôle total du pipeline via un graphe de nœuds visuel ; prise en charge souvent rapide des nouveaux modèles
+- Apache 2.0, gratuit (le service hébergé Invoke s\'est arrêté quand son équipe a rejoint Adobe en 2025)
+- Ceci est un résumé de positionnement, pas un classement de performance. Licences, nombres d\'étoiles et état de maintenance ont été vérifiés directement sur le dépôt GitHub de chaque projet et peuvent évoluer — voir [Stable Diffusion : test](/fr/power-local-llm/stable-diffusion-review) pour la famil
+- Forks de Fooocus : FooocusPlus, RuinedFooocus et mashb1t
+- **Si vous aimez le flux de Fooocus mais voulez un développement plus récent, FooocusPlus et RuinedFooocus sont les deux projets vérifiés avec des commits récents.** PromptQuorum n\'en a testé aucun.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) :** dernier commit le 28 novembre 2026. Son README cite notamment FLUX, Stable Diffusion 3.5 et Z-Image, demande au moins 6 Go de VRAM, 16 Go de RAM et 50 Go de disque, et annonce la prise en charge des RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus) :** dernier commit le 31 octobre 2026 ; installation par script pour Windows ou Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus) :** dernière version 2.6.5 (12 août 2024), dernier commit sur la branche principale le 24 janvier 2025.
+- Les forks sont des projets distincts avec leurs propres mainteneurs. Vérifiez le dépôt et la licence avant d\'en installer un.
+- **Propriétaire d\'un GPU à faible VRAM.** Le README indique un minimum de 4 Go de VRAM à partir de la série Nvidia RTX 2000, ce qui fait de Fooocus un point d\'entrée raisonnable vers SDXL sur des GPU anciens ou économiques.
+- **Lecteur dépendant du projet d\'origine pour des correctifs rapides ou de nouvelles fonctions.** Le dépôt d\'origine est en mode correctifs uniquement, sans feuille de route. Qui a besoin d\'un développement actif devrait regarder un fork communautaire comme [FooocusPlus](https://github.com/DavidDr
+- **Équipe ayant besoin d\'un traitement par lots de niveau production ou d\'un flux orienté API.** Fooocus repose sur une interface web Gradio et son README ne documente aucune API REST — qui construit un pipeline automatisé devrait regarder le mode API de ComfyUI ou InvokeAI.
+- À peine. Le README indique qu\'il est en mode « Limited Long-Term Support (LTS) avec correctifs uniquement » : la dernière version taguée est la v2.5.5 du 12 août 2024 et aucun support d\'architectures plus récentes comme FLUX n\'est prévu. Le dépôt n\'est pas archivé ; le dernier commit de la branc
+- Cela dépend de l\'objectif. Fooocus est plus simple pour débuter car il masque les paramètres techniques derrière des préréglages, au prix d\'un contrôle fin. La WebUI d\'AUTOMATIC1111 (ou son fork WebUI Forge) expose directement chaque paramètre et dispose d\'un vaste écosystème d\'extensions. Comf
+- La seule source officielle est le [dépôt GitHub lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus), dont la [section Download du README](https://github.com/lllyasviel/Fooocus#download) renvoie vers le package Windows en un clic. Le README du projet met explicitement en garde contre les domai
+- La dernière version de Fooocus sur GitHub est la 2.5.5, publiée le 12 août 2024, selon la [page des Releases du projet](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). PromptQuorum n'a pas testé cette version.
+- Fooocus est un générateur d\'images gratuit et open source qui exécute Stable Diffusion XL sur votre propre machine via une interface web simple. Vous saisissez un prompt ; les préréglages et une expansion de prompt locale basée sur GPT-2 gèrent la plupart des réglages.
+- Fooocus est-il sûr et privé ?
+- Les images sont générées sur votre machine et la seule source officielle est le dépôt GitHub. Un signalement ouvert indique toutefois qu\'appliquer les métadonnées d\'une image piégée peut exécuter du code, et le correctif n\'est pas intégré. N\'appliquez que les métadonnées d\'images fiables et n\'
+- Que fait Fooocus en plus du texte-vers-image ?
+- Selon son README, il peut agrandir des images, créer des variations légères ou fortes, faire de l\'inpainting et de l\'outpainting, utiliser une image comme prompt, échanger des visages, décrire une image importée et employer jokers et balises LoRA dans les prompts.
+- Fooocus fonctionne-t-il avec les GeForce RTX 50 ?
+- Pas de façon fiable sans modification. Fooocus installe PyTorch 2.1.0 et des utilisateurs signalent l\'erreur « no kernel image is available » sur RTX 50. Le contournement cité est une version plus récente de PyTorch pour CUDA 12.8 ; FooocusPlus annonce prendre ces cartes en charge. PromptQuorum n\'
+- Fooocus est l\'un des moyens les plus simples d\'exécuter Stable Diffusion en local — la conception autour des préréglages et de l\'expansion de prompt supprime réellement la partie la plus raide de la courbe d\'apprentissage qui rend AUTOMATIC1111 et ComfyUI intimidants pour un premier utilisateur,
+- [mashb1t/Fooocus — dépôt GitHub](https://github.com/mashb1t/Fooocus) — fork d\'un contributeur de Fooocus ; dernier commit sur la branche principale en janvier 2025.
+- [Issue Fooocus n° 4115 : exécution de code via les métadonnées](https://github.com/lllyasviel/Fooocus/issues/4115) et [pull request ouverte n° 4207 proposant un correctif](https://github.com/lllyasviel/Fooocus/pull/4207) — le signalement de sécurité évoqué plus haut.
+- [Issue Fooocus n° 3862 : erreur avec les GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — retours d\'utilisateurs et contournements.
+- [FooocusPlus — dépôt GitHub](https://github.com/DavidDragonsage/FooocusPlus) et [RuinedFooocus — dépôt GitHub](https://github.com/runew0lf/RuinedFooocus) — projets communautaires basés sur Fooocus.
+- [Lvmin Zhang — page académique personnelle](https://lvminzhang.com/) — parcours biographique et de recherche du créateur.
+- ⚠️ **2025年12月1日以降更新がありません。Fooocusは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **Fooocusは、ほぼすべての技術設定をプリセットの背後に隠す、無料・オープンソースのStable Diffusion XL用ローカルインターフェースで、導入しやすいローカル画像生成UIの一つです — ただし、オリジナルプロジェクトは現在「Limited Long-Term Support(LTS)with Bug Fixes Only」の状態にあり、2024年8月以降タグ付きリリースはありません。** 最小4
+- GitHubリポジトリはアーカイブされていませんが、メインブランチの最新コミットは2025年9月です。直近のプッシュ(2025年12月1日)は依存関係を自動更新するブランチでした。新しいモデル向けには、コミュニティフォークのFooocusPlusとRuinedFooocusにコミットが続いています。
+- 安全性:細工された画像のメタデータを適用するとコードが実行される可能性があると、[未解決のGitHub issue](https://github.com/lllyasviel/Fooocus/issues/4115)が報告しています。自分で作成した画像や完全に信頼できる画像のメタデータだけを適用してください。
+- Fooocusは、プロジェクト自身の説明によれば、[AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)と[ComfyUI](https://github.com/comfy-org/ComfyUI)のコードベースを組み合わせて構築され、推論技術を再利用しながら大幅に簡素化したフロントエンドを提供しています。リポジトリのGitHubスターは${st.ja('fooocus')}、フォークは8,500以上です。
+- 放棄されたプロジェクトではありませんが、活動は少なめです。GitHubリポジトリは**アーカイブされておらず**、issueとプルリクエストを受け付けています(本レビュー更新時点でオープンなissueは250件、プルリクエストは67件)。メインブランチの最新コミットは2025年9月2日で、2025年12月1日の直近のプッシュは依存関係を自動更新するブランチでした。READMEはコントリビューター**mashb1t**氏の不具合対応への「多大な努力」に触れています。同氏の[フォーク](https://github.com/mashb1t/Fooocus)は2024年8月12日にバージョン2.6.
+- 実用上の結論:Fooocusは本来の用途には今も使えますが、迅速な修正は期待できません。FLUXやSD 3.5などの新しいモデルアーキテクチャをシンプルなUIで使いたい場合、本家Fooocusでは対応していないため、ComfyUI、SwarmUI、WebUI Forge、または活発に保守されているフォークを検討してください。
+- メンテナンス状況に関する事実は、lllyasviel/FooocusのGitHubリポジトリとREADME、およびmashb1t/Fooocusフォークを直接確認して検証しています — プッシュ日時、リリース日、オープンなissue数は時間とともに変化します。この状況が現在も当てはまるかどうかは、判断前に[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)で再確認してください。
+- Fooocusは画像を自分のPC上で生成しますが、細工された画像のメタデータを適用するとコードが実行され得るという未解決の報告があるため、他人の画像には注意が必要です。
+- **Fooocusは[公式GitHubリポジトリ](https://github.com/lllyasviel/Fooocus)からのみ入手してください。** READMEは、Fooocusの名をかたる類似サイトは偽物だと明記しています。
+- **未解決のセキュリティ報告:** 2025年10月の[issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115)は、画像を読み込んで「Apply Metadata」を押すと、メタデータ内の文字列がPythonの`eval()`に渡されることを示しています。そのため細工されたファイルはコマンドを実行できます。該当の呼び出しは公開中のソース(`modules/meta_parser.py`)に残っており、[修正のプルリクエスト](https://github.com/lllyasviel/Fooocus/pull/4207)はマ
+- **ネットワークとプライバシー:** プロンプトは自分のPC上のモデルで処理されます。ただしモデルや依存関係のダウンロードにはインターネットが必要で、更新用ランチャーはGitHubに接続します。`--disable-analytics`でWebフレームワークGradioの分析機能を無効にできます。
+- **Web画面をパスワードなしで公開しないでください。** READMEによると、`--listen`や`--share`でのアクセスは初期状態では認証がありません。`auth.json`ファイルでユーザー名とパスワードを設定できます。
+- 公開されている報告とプロジェクトのREADMEの要約であり、セキュリティ監査ではありません。
+- Windowsユーザーは[READMEのDownload欄](https://github.com/lllyasviel/Fooocus#download)のリンクから`.7z`パッケージを取得します。Python環境が同梱されているため、別途インストールは不要です。LinuxとMacではリポジトリをクローンし、Condaまたはvenv環境を作ります。公式の[Colabノートブック](https://github.com/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)もあり、READMEによれば最後の動作確認は2024年8月12日です。
+- **プロジェクトのトラブルシューティングにある起動時の不具合の多くはメモリが原因です。システムのスワップを有効にし、空き容量を確保してください。** PromptQuorumはこれらの対処法をテストしていません。
+- **「RuntimeError: CPUAllocator」やコンソールが閉じる:** スワップ(仮想メモリ)を有効にします。解消しない場合、READMEは各ドライブに40 GB以上の空きを求めています。
+- **「MetadataIncompleteBuffer」「PytorchStreamReader」:** モデルファイルが破損しています。削除して再ダウンロードします。
+- **GeForce RTX 50で「no kernel image is available」:** FooocusはCUDA 12.1版のPyTorch 2.1.0を導入しますが、これらのGPUに対応していません。[issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862)では、同梱PythonにCUDA 12.8向けの新しいPyTorchを入れると改善するという報告があります。
+- **Nvidia GPUで生成が非常に遅い:** READMEは、バージョン532より新しいドライバーの一部は大幅に遅くなることがあるとし、古いGPU向けの代替として531を挙げています。
+- このセクションは、公開されているライセンスのメタデータをまとめたものであり、法的助言ではありません。商用展開の前には、[FooocusのLICENSEファイル](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE)と、該当する特定のチェックポイントのライセンスページを必ず確認してください。
+- **Fooocusを動作させるための最小要件は、Nvidia VRAM 4 GBに加えて、仮想スワップを有効にした8 GBのシステムRAMです**。これはプロジェクト自身のREADMEにある仕様表に基づいています。これにより、Fooocusはローカル動作するStable Diffusionインターフェースの中でも導入のハードルが低い部類に入ります。
+- これらの数値は、lllyasviel/FooocusのREADMEにある「Minimal Requirement」表から直接引用したものです — AMDおよびMacのサポートは、プロジェクト自身によって明示的にベータ/非公式と分類されており、実際のVRAM使用量は解像度、バッチサイズ、インストールされているドライバーによって変動します。
+- プロジェクト自身のREADMEから直接確認済みです — 数年後に商用展開のために評価する場合は、[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)で再確認してください。
+- 大きな拡張機能エコシステムを持つタブ式の技術的UI
+- ビジュアルなノードグラフによるパイプラインの完全な制御。新しいモデルへの対応が早いことが多い
+- Apache 2.0、無料(ホスティング版Invokeは、チームが2025年にAdobeへ移った後に終了)
+- これは位置づけの要約であり、ベンチマークによる順位付けではありません。ライセンス、スター数、メンテナンス状況は各プロジェクトのGitHubリポジトリを直接確認して検証したもので、変更される可能性があります — この記事と上記の各UIが依存する基盤モデルファミリーについては、[Stable Diffusionレビュー](/ja/power-local-llm/stable-diffusion-review)を参照してください。
+- Fooocusのフォーク:FooocusPlus、RuinedFooocus、mashb1t
+- **Fooocusの操作感が好きで、より新しい開発を求めるなら、確認した中で最近もコミットがあるのはFooocusPlusとRuinedFooocusの2つです。** PromptQuorumはいずれもテストしていません。
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** 最新コミットは2026年11月28日。READMEはFLUX、Stable Diffusion 3.5、Z-Imageなどを対応モデルに挙げ、最低6 GB VRAM、16 GB RAM、50 GBの空き容量を求め、RTX 50シリーズに対応するとしています。
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** 最新コミットは2026年10月31日。WindowsまたはLinux用のセットアップスクリプトで導入します。
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** 最新リリースは2.6.5(2024年8月12日)、メインブランチの最新コミットは2025年1月24日です。
+- フォークはそれぞれ別の保守者による独立したプロジェクトです。導入前にリポジトリとライセンスを確認してください。
+- **VRAMが少ないGPUの所有者。** READMEはNvidia RTX 2000シリーズ以上で最小4 GB VRAMとしており、古いまたは安価なGPUでSDXLを始める手段として妥当です。
+- **迅速な不具合修正や新機能を本家プロジェクトに期待する読者。** 本家リポジトリは不具合修正のみのモードで、確定したロードマップもありません。活発な開発が必要なら、[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus)のようなコミュニティフォークか、別のUIを検討してください。
+- **本番レベルのバッチ処理やAPI中心のワークフローが必要なチーム。** FooocusはGradioのWebインターフェースを中心に作られており、READMEにREST APIの記載はありません。自動化パイプラインを作る場合は、ComfyUIのAPIモードやInvokeAIを検討してください。
+- ほとんど更新されていません。READMEは「Limited Long-Term Support(LTS)with Bug Fixes Only」モードだと述べています。最後のタグ付きリリースは2024年8月12日のv2.5.5で、FLUXなどの新しいアーキテクチャへの対応予定はありません。リポジトリはアーカイブされておらず、メインブランチの最新コミットは2025年9月、2025年12月の直近のプッシュは依存関係の自動更新ブランチでした。コミュニティフォークのFooocusPlusとRuinedFooocusには、より新しいコミットがあります。
+- 目的によります。Fooocusは技術パラメータをプリセットの背後に隠すため、始めやすい反面、細かい制御は犠牲になります。AUTOMATIC1111のWebUI(またはそのフォークであるWebUI Forge)はすべてのパラメータを直接公開しており、大きな拡張機能エコシステムを持っています。ComfyUIはノードグラフによってパイプラインの完全な制御を提供し、新しいモデルのリリースへの対応が早いことが多いです。Fooocusのプリセットでは物足りなくなった読者は、通常これら2つのいずれかに移行します。
+- 唯一の公式情報源は[GitHubリポジトリlllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)で、[READMEのDownloadセクション](https://github.com/lllyasviel/Fooocus#download)にWindows向けのワンクリックパッケージへのリンクがあります。プロジェクトのREADME自体が、fooocus.com、fooocus.net、fooocus.ai、fooocus.org、fooocus.pro、fooocus.oneといったドメインは、本物のプロジェクトとは一切関係のない偽
+- プロジェクトの[Releasesページ](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)によれば、GitHub上のFooocusの最新リリースは2.5.5で、2024年8月12日に公開されています。PromptQuorumはこのバージョンをテストしていません。
+- Fooocusは、Stable Diffusion XLを自分のPCで動かす無料・オープンソースの画像生成ツールで、シンプルなWeb画面を使います。プロンプトを入力すれば、プリセットとオフラインで動くGPT-2ベースのプロンプト拡張がほとんどの設定を担います。
+- Fooocusは安全でプライバシーは守られますか？
+- 画像は自分のPCで生成され、公式の入手先はGitHubリポジトリだけです。ただし、細工された画像のメタデータを適用するとコードが実行され得るという未解決の報告があり、修正は取り込まれていません。信頼できる画像のメタデータだけを適用し、パスワードなしで--listenや--shareを使って公開しないでください。
+- Fooocusは文章からの画像生成以外に何ができますか？
+- READMEによれば、アップスケール、弱いまたは強いバリエーション生成、インペイントとアウトペイント、画像をプロンプトとして使う機能、顔の入れ替え、アップロード画像の説明、プロンプト内のワイルドカードとLoRAタグに対応します。
+- FooocusはGeForce RTX 50シリーズで動きますか？
+- そのままでは安定しません。FooocusはPyTorch 2.1.0を導入し、RTX 50で「no kernel image is available」エラーが報告されています。回避策としてCUDA 12.8向けの新しいPyTorchが挙げられ、FooocusPlusは対応をうたっています。PromptQuorumはどちらもテストしていません。
+- Fooocusは、Stable Diffusionをローカルで動かす手軽な方法の一つです — プリセットとプロンプト拡張による設計は、AUTOMATIC1111やComfyUIを初めてのユーザーにとって威圧的なものにしている、学習曲線の最も急な部分を実際に取り除いています。しかも、4 GB VRAMのGPUという控えめなハードウェアで完全にオフライン動作しながらそれを実現しています。正直に言うべき懸念点はメンテナンスです。オリジナルプロジェクト自身のREADMEは、これをバグ修正のみのモードに位置づけており、2024年8月以降タグ付きリリースがなく、FLUXや2024年以降の他のアーキテクチャ
+- [mashb1t/Fooocus — GitHubリポジトリ](https://github.com/mashb1t/Fooocus) — Fooocusコントリビューターによるフォーク。メインブランチの最新コミットは2025年1月。
+- [Fooocus issue #4115:画像メタデータによるコード実行](https://github.com/lllyasviel/Fooocus/issues/4115)と[修正案の未マージのプルリクエスト #4207](https://github.com/lllyasviel/Fooocus/pull/4207) — 上で扱ったセキュリティ報告。
+- [Fooocus issue #3862:GeForce RTX 50シリーズのエラー](https://github.com/lllyasviel/Fooocus/issues/3862) — ユーザー報告と回避策。
+- [FooocusPlus — GitHubリポジトリ](https://github.com/DavidDragonsage/FooocusPlus)と[RuinedFooocus — GitHubリポジトリ](https://github.com/runew0lf/RuinedFooocus) — Fooocusを基にしたコミュニティプロジェクト。
+- [Lvmin Zhang — 個人の学術ページ](https://lvminzhang.com/) — 開発者の経歴と研究に関する背景情報。
+- ⚠️ **Sem atualizações desde 1 de dezembro de 2025: o Fooocus está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **Fooocus é uma interface local gratuita e de código aberto para Stable Diffusion XL que esconde quase todos os ajustes técnicos 
+- O repositório no GitHub não está arquivado, mas o último commit da branch principal é de setembro de 2025; o push mais recente (1º de dezembro de 2025) foi uma branch automática de atualização de dependências. Para modelos mais novos, os forks comunitários FooocusPlus e RuinedFooocus continuam receb
+- Segurança: uma [issue aberta no GitHub](https://github.com/lllyasviel/Fooocus/issues/4115) relata que aplicar os metadados de uma imagem adulterada pode executar código. Aplique metadados apenas de imagens suas ou de total confiança.
+- O Fooocus foi construído, segundo o próprio projeto, a partir de uma mistura das bases de código do [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) e do [ComfyUI](https://github.com/comfy-org/ComfyUI), reaproveitando as técnicas de inferência com uma i
+- Não é o mesmo que um projeto abandonado, mas a atividade é baixa. O repositório no GitHub **não está arquivado** e continua aberto a issues e pull requests (250 issues e 67 pull requests abertos quando esta análise foi atualizada). O último commit da branch principal é de 2 de setembro de 2025 e o p
+- A conclusão prática: o Fooocus continua fazendo aquilo para que foi criado, mas não espere correções rápidas. Quem quer FLUX, SD 3.5 ou outras arquiteturas mais novas numa interface simplificada não vai encontrá-las no Fooocus original e deve olhar o ComfyUI, o SwarmUI, o WebUI Forge ou um fork mant
+- Os fatos sobre o status de manutenção foram verificados diretamente no repositório e no README do GitHub de lllyasviel/Fooocus, e no fork mashb1t/Fooocus — datas de push, datas de lançamento e a contagem de issues abertas mudam com o tempo; verifique novamente [github.com/lllyasviel/Fooocus](https:/
+- O Fooocus é seguro e privado?
+- O Fooocus gera imagens no seu próprio computador, mas um relato aberto no GitHub diz que aplicar os metadados de uma imagem adulterada pode executar código, então cuidado com imagens de terceiros.
+- **Baixe o Fooocus apenas do [repositório oficial no GitHub](https://github.com/lllyasviel/Fooocus).** O README avisa que os sites que imitam o nome Fooocus são falsos.
+- **Relato de segurança em aberto:** a [issue nº 4115](https://github.com/lllyasviel/Fooocus/issues/4115), de outubro de 2025, mostra que o texto dos metadados de uma imagem é passado para a função `eval()` do Python quando se carrega a imagem e se clica em "Apply Metadata", e assim um arquivo adulter
+- **Rede e privacidade:** os prompts são processados por modelos no seu computador. O Fooocus precisa de internet para baixar modelos e dependências, o iniciador de atualização contata o GitHub e a opção `--disable-analytics` desliga a análise do framework web Gradio.
+- **Não exponha a interface web sem senha.** Segundo o README, o acesso por `--listen` ou `--share` não tem autenticação por padrão; um arquivo `auth.json` permite definir usuários e senhas.
+- Este é um resumo de relatos públicos e do README do projeto, não uma auditoria de segurança.
+- Usuários de Windows baixam um pacote `.7z` pelo link na [seção Download do README](https://github.com/lllyasviel/Fooocus#download); ele já traz um ambiente Python, sem instalação separada. No Linux e no Mac, clona-se o repositório e cria-se um ambiente Conda ou venv. Há também um [notebook oficial n
+- Problemas comuns do Fooocus e soluções
+- **A maioria das falhas de inicialização listadas pelo projeto se deve à memória: mantenha o arquivo de troca (swap) ligado e deixe espaço livre em disco.** A PromptQuorum não testou essas soluções.
+- **"RuntimeError: CPUAllocator" ou o console fecha:** ative a memória virtual (swap). Se o erro continuar, o README pede pelo menos 40 GB livres em cada unidade.
+- **"MetadataIncompleteBuffer" ou "PytorchStreamReader":** um arquivo de modelo está corrompido. Apague e baixe de novo.
+- **GeForce RTX 50 mostra "no kernel image is available":** o Fooocus instala o PyTorch 2.1.0 com CUDA 12.1, que não atende essas placas. Usuários na [issue nº 3862](https://github.com/lllyasviel/Fooocus/issues/3862) relatam que instalar um PyTorch mais novo para CUDA 12.8 no Python embutido ajuda.
+- **Geração muito lenta em placa Nvidia:** segundo o README, alguns drivers acima da versão 532 podem ser bem mais lentos; ele indica o 531 como alternativa para placas antigas.
+- Esta seção resume metadados de licença publicados publicamente; não constitui aconselhamento jurídico. Leia o [arquivo LICENSE do Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) e a página de licença do checkpoint específico antes de qualquer implantação comercial.
+- **O requisito mínimo para rodar o Fooocus é 4 GB de VRAM Nvidia mais 8 GB de RAM do sistema com memória de troca virtual ativada**, de acordo com a tabela de especificações do próprio README do projeto. Isso torna o Fooocus uma das interfaces locais de Stable Diffusion com menor barreira de entrada.
+- Os números vêm diretamente da tabela "Minimal Requirement" do README de lllyasviel/Fooocus — o suporte a AMD e Mac é explicitamente marcado como beta/não oficial pelo próprio projeto, e o uso real de VRAM varia com resolução, tamanho de lote e drivers instalados.
+- Confirmado diretamente no próprio README do projeto — reverifique em [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) se estiver avaliando isso para uma implantação comercial anos depois.
+- Interface técnica baseada em abas com um amplo ecossistema de extensões
+- Controle total do pipeline via grafo de nós visual; geralmente com suporte rápido a novos modelos
+- Apache 2.0, gratuito (o serviço hospedado do Invoke terminou quando a equipe foi para a Adobe em 2025)
+- Este é um resumo de posicionamento, não um ranking de desempenho. Licenças, número de estrelas e status de manutenção foram verificados diretamente no repositório no GitHub de cada projeto e podem mudar — veja [Stable Diffusion: Análise](/pt/power-local-llm/stable-diffusion-review) para a família de
+- Forks do Fooocus: FooocusPlus, RuinedFooocus e mashb1t
+- **Se você gosta do fluxo do Fooocus mas quer desenvolvimento mais recente, FooocusPlus e RuinedFooocus são os dois projetos verificados com commits recentes.** A PromptQuorum não testou nenhum deles.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** último commit em 28 de novembro de 2026. O README lista FLUX, Stable Diffusion 3.5 e Z-Image entre os modelos, pede no mínimo 6 GB de VRAM, 16 GB de RAM e 50 GB de disco, e diz atender as placas RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** último commit em 31 de outubro de 2026; instalação por script para Windows ou Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** última versão 2.6.5 (12 de agosto de 2024), último commit na branch principal em 24 de janeiro de 2025.
+- Forks são projetos separados com mantenedores próprios. Confira o repositório e a licença antes de instalar.
+- **Dono de uma GPU com pouca VRAM.** O README informa um mínimo de 4 GB de VRAM a partir da série Nvidia RTX 2000, o que torna o Fooocus uma porta de entrada razoável para o SDXL em GPUs antigas ou baratas.
+- **Quem depende do projeto original para correções rápidas ou novos recursos.** O repositório original está em modo apenas de correções e sem roteiro. Quem precisa de desenvolvimento ativo deve olhar um fork comunitário como o [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) ou outra int
+- **Equipe que precisa de processamento em lote de nível de produção ou de um fluxo API-first.** O Fooocus gira em torno de uma interface web Gradio e o README não documenta nenhuma API REST — quem montar um pipeline automatizado deve olhar o modo API do ComfyUI ou o InvokeAI.
+- Muito pouco. O README informa que está em modo "Limited Long-Term Support (LTS) com apenas correções de bugs": o último lançamento com tag foi a v2.5.5 em 12 de agosto de 2024 e não há plano de suporte a arquiteturas mais novas como o FLUX. O repositório não está arquivado; o último commit da branch
+- Depende do seu objetivo. O Fooocus é mais fácil para começar porque esconde parâmetros técnicos atrás de predefinições, ao custo de controle granular. O WebUI do AUTOMATIC1111 (ou seu fork WebUI Forge) expõe cada parâmetro diretamente e tem um amplo ecossistema de extensões. O ComfyUI oferece contro
+- A única fonte oficial é o [repositório no GitHub lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus), cuja [seção Download do README](https://github.com/lllyasviel/Fooocus#download) traz o link do pacote de um clique para Windows. O próprio README do projeto avisa explicitamente que domínios 
+- A versão mais recente do Fooocus no GitHub é a 2.5.5, publicada em 12 de agosto de 2024, segundo a [página de Releases do projeto](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). A PromptQuorum não testou esta versão.
+- O Fooocus é um gerador de imagens gratuito e de código aberto que roda o Stable Diffusion XL no seu computador por uma interface web simples. Você digita um prompt, e as predefinições mais uma expansão de prompt local baseada em GPT-2 cuidam da maioria dos ajustes.
+- O Fooocus é seguro e privado?
+- As imagens são geradas no seu computador e a única fonte oficial é o repositório no GitHub. Porém, um relato aberto diz que aplicar os metadados de uma imagem adulterada pode executar código, e a correção não foi incorporada. Aplique metadados só de imagens confiáveis e não exponha a interface com -
+- O que o Fooocus faz além de texto para imagem?
+- Segundo o README, ele amplia imagens, cria variações sutis ou fortes, faz inpainting e outpainting, usa uma imagem como prompt, troca rostos, descreve uma imagem enviada e aceita curingas e tags LoRA nos prompts.
+- O Fooocus funciona nas GeForce RTX 50?
+- Não de forma confiável sem ajustes. O Fooocus instala o PyTorch 2.1.0 e usuários relatam o erro "no kernel image is available" nas RTX 50. O contorno citado é um PyTorch mais novo para CUDA 12.8; o FooocusPlus diz atender essas placas. A PromptQuorum não testou nenhum dos dois.
+- O Fooocus é uma das formas mais simples de rodar Stable Diffusion localmente — o design de predefinições e expansão de prompt realmente remove a parte mais íngreme da curva de aprendizado que torna o AUTOMATIC1111 e o ComfyUI intimidadores para quem está começando, e faz isso rodando inteiramente of
+- [mashb1t/Fooocus — repositório no GitHub](https://github.com/mashb1t/Fooocus) — fork de um colaborador do Fooocus; último commit na branch principal em janeiro de 2025.
+- [Issue nº 4115 do Fooocus: execução de código por metadados](https://github.com/lllyasviel/Fooocus/issues/4115) e [pull request aberto nº 4207 com correção proposta](https://github.com/lllyasviel/Fooocus/pull/4207) — o relato de segurança discutido acima.
+- [Issue nº 3862 do Fooocus: erro com GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — relatos de usuários e contornos.
+- [FooocusPlus — repositório no GitHub](https://github.com/DavidDragonsage/FooocusPlus) e [RuinedFooocus — repositório no GitHub](https://github.com/runew0lf/RuinedFooocus) — projetos comunitários baseados no Fooocus.
+- [Lvmin Zhang — página acadêmica pessoal](https://lvminzhang.com/) — histórico biográfico e de pesquisa do criador.
+- ⚠️ **لا تحديث منذ 1 ديسمبر 2025: لم يشهد Fooocus أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Fooocus واجهة محلية مجانية ومفتوحة المصدر لـ Stable Diffusion XL تُخفي معظم الإعدادات التقنية خلف إعدادات مسبقة، ما يجعلها من أبسط الواجهات المحلية لتوليد ا
+- مستودع GitHub غير مؤرشف، لكن أحدث التزام (commit) في فرعه الرئيسي يعود إلى سبتمبر 2025؛ أما أحدث دفع (1 ديسمبر 2025) فكان فرعًا آليًا لتحديث الاعتماديات. وللنماذج الأحدث، ما زالت النسختان المجتمعيتان FooocusPlus وRuinedFooocus تستقبلان التزامات.
+- الأمان: تفيد [مشكلة مفتوحة على GitHub](https://github.com/lllyasviel/Fooocus/issues/4115) بأن تطبيق البيانات الوصفية من صورة مصمَّمة بخبث قد ينفّذ شيفرة. لا تطبّق البيانات الوصفية إلا من صور أنشأتها أنت أو تثق بها تمامًا.
+- بُنيت Fooocus، بحسب المشروع نفسه، من مزيج من قاعدتَي شيفرة [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) و[ComfyUI](https://github.com/comfy-org/ComfyUI)، مع إعادة استخدام تقنيات الاستدلال وتقديم واجهة مبسّطة جذريًا. يحمل المستودع ${st.ar('fooocus')}
+- هذا لا يعني أن المشروع مهجور، لكن نشاطه منخفض. مستودع GitHub **غير مؤرشف** ولا يزال يستقبل المشكلات وطلبات الدمج (250 مشكلة و67 طلب دمج مفتوحًا عند تحديث هذه المراجعة). أحدث التزام في الفرع الرئيسي بتاريخ 2 سبتمبر 2025، وأحدث دفع في 1 ديسمبر 2025 كان فرعًا آليًا لتحديث الاعتماديات. يشير ملف README إ
+- الخلاصة العملية: ما زالت Fooocus تؤدي ما صُممت من أجله، لكن لا تتوقع إصلاحات سريعة. من يريد FLUX أو SD 3.5 أو معماريات أحدث ضمن واجهة مبسّطة لن يجدها في Fooocus الأصلية، وعليه النظر إلى ComfyUI أو SwarmUI أو WebUI Forge أو نسخة تُصان بنشاط.
+- تم التحقق من حقائق حالة الصيانة مباشرةً من مستودع GitHub وملف README الخاصَين بـ lllyasviel/Fooocus، ومن نسخة (fork) mashb1t/Fooocus — تواريخ الدفع (push)، وتواريخ الإصدارات، وعدد المشكلات المفتوحة تتغير مع الوقت؛ يُنصح بإعادة التحقق من [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/F
+- هل Fooocus آمنة وتحافظ على الخصوصية؟
+- تولّد Fooocus الصور على جهازك، لكن بلاغًا مفتوحًا على GitHub يفيد بأن تطبيق البيانات الوصفية من صورة مصمَّمة بخبث قد ينفّذ شيفرة، لذا احذر صور الغرباء.
+- **نزّل Fooocus من [مستودع GitHub الرسمي](https://github.com/lllyasviel/Fooocus) فقط.** يذكر README أن المواقع المقلِّدة التي تحمل اسم Fooocus مزيفة.
+- **بلاغ أمني مفتوح:** تُظهر [المشكلة رقم 4115](https://github.com/lllyasviel/Fooocus/issues/4115) (أكتوبر 2025) أن النص المخزَّن في البيانات الوصفية للصورة يُمرَّر إلى دالة `eval()` في Python عند تحميل الصورة والضغط على "Apply Metadata"، فيستطيع ملف خبيث تنفيذ أوامر. ما زالت هذه الاستدعاءات في الشيفر
+- **الشبكة والخصوصية:** تعالج نماذج على جهازك الطلبات النصية. لكن Fooocus تحتاج إلى الإنترنت لتنزيل النماذج والاعتماديات، ويتصل مشغّل التحديث بـ GitHub، ويوقف الخيار `--disable-analytics` تحليلات إطار الويب Gradio.
+- **لا تكشف واجهة الويب دون كلمة مرور.** يذكر README أن الوصول عبر `--listen` أو `--share` بلا مصادقة افتراضيًا؛ ويمكنك إضافة ملف `auth.json` بأسماء المستخدمين وكلمات المرور.
+- هذا ملخص لبلاغات عامة ولملف README الخاص بالمشروع، وليس تدقيقًا أمنيًا.
+- ينزّل مستخدمو Windows حزمة `.7z` عبر الرابط في [قسم Download بملف README](https://github.com/lllyasviel/Fooocus#download)؛ وهي تتضمن بيئة Python فلا حاجة إلى تثبيتها منفصلة. أما على Linux وMac فيُستنسخ المستودع وتُنشأ بيئة Conda أو venv. ويوجد أيضًا [دفتر Colab رسمي](https://github.com/lllyasviel/Fo
+- مشكلات Fooocus الشائعة وحلولها
+- **يعود معظم أعطال بدء التشغيل الواردة في دليل المشروع إلى الذاكرة: أبقِ ذاكرة التبديل (swap) مفعّلة ووفّر مساحة على القرص.** لم تختبر PromptQuorum هذه الحلول.
+- **"RuntimeError: CPUAllocator" أو إغلاق النافذة:** فعّل ذاكرة التبديل (الذاكرة الافتراضية). وإن استمر الخطأ يطلب README مساحة خالية لا تقل عن 40 GB على كل قرص.
+- **"MetadataIncompleteBuffer" أو "PytorchStreamReader":** ملف نموذج تالف. احذفه ونزّله من جديد.
+- **ظهور "no kernel image is available" على GeForce RTX 50:** تثبّت Fooocus إصدار PyTorch 2.1.0 مع CUDA 12.1 الذي لا يدعم هذه البطاقات. يفيد مستخدمون في [المشكلة رقم 3862](https://github.com/lllyasviel/Fooocus/issues/3862) بأن تثبيت إصدار أحدث من PyTorch لـ CUDA 12.8 داخل Python المضمَّن يساعد.
+- **توليد بطيء جدًا على بطاقات Nvidia:** يذكر README أن بعض المشغّلات الأحدث من الإصدار 532 قد تكون أبطأ بكثير، ويقترح الإصدار 531 بديلًا للبطاقات القديمة.
+- يلخّص هذا القسم بيانات ترخيص منشورة علنًا؛ ولا يُعدّ استشارة قانونية. يُرجى قراءة [ملف LICENSE الخاص بـ Fooocus](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE) وصفحة رخصة نقطة التفتيش المحددة قبل أي استخدام تجاري.
+- **الحد الأدنى لتشغيل Fooocus هو 4 GB من VRAM من Nvidia بالإضافة إلى 8 GB من ذاكرة النظام مع تفعيل الذاكرة التبادلية الافتراضية**، وفقًا لجدول المواصفات في ملف README الخاص بالمشروع نفسه. هذا يجعل Fooocus من بين واجهات Stable Diffusion المحلية الأقل عتبةً للدخول.
+- الأرقام مأخوذة مباشرةً من جدول "Minimal Requirement" في ملف README الخاص بـ lllyasviel/Fooocus، — يُصنّف المشروع نفسه صراحةً دعم AMD وMac كدعم تجريبي (بيتا)/غير رسمي، ويختلف الاستخدام الفعلي لذاكرة VRAM حسب الدقة وحجم الدفعة (batch) ومُشغِّلات الأجهزة (drivers) المثبَّتة.
+- مؤكَّد مباشرةً من ملف README الخاص بالمشروع نفسه — يُنصح بإعادة التحقق على [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) إذا كنت تُقيّم هذا لاستخدام تجاري بعد سنوات من الآن.
+- واجهة تقنية قائمة على علامات التبويب بنظام إضافات (extensions) كبير
+- تحكم كامل في خط الأنابيب (pipeline) عبر رسم بياني عقدي (node graph) مرئي؛ تدعم النماذج الجديدة مبكرًا في الغالب
+- Apache 2.0، مجانية (انتهت خدمة Invoke المستضافة بعد انضمام فريقها إلى Adobe عام 2025)
+- هذا ملخص توضع (positioning)، وليس ترتيبًا مبنيًا على قياس أداء (benchmark). جرى التحقق من التراخيص وعدد النجوم وحالة الصيانة مباشرةً من مستودع GitHub الخاص بكل مشروع، وقد تتغيّر — راجع [مراجعة Stable Diffusion](/ar/power-local-llm/stable-diffusion-review) للاطلاع على عائلة النماذج الأساسية التي تعتم
+- نسخ Fooocus المجتمعية: FooocusPlus وRuinedFooocus وmashb1t
+- **إن أعجبك أسلوب عمل Fooocus وأردت تطويرًا أحدث، فإن FooocusPlus وRuinedFooocus هما المشروعان اللذان فحصناهما ولديهما التزامات حديثة.** لم تختبر PromptQuorum أيًا منهما.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** أحدث التزام في 28 نوفمبر 2026. يذكر README من النماذج المدعومة FLUX وStable Diffusion 3.5 وZ-Image، ويطلب 6 GB من VRAM على الأقل و16 GB من الذاكرة و50 GB من القرص، ويقول إنه يدعم بطاقات RTX 50.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** أحدث التزام في 31 أكتوبر 2026، ويُثبَّت بسكربت لـ Windows أو Linux.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** أحدث إصدار 2.6.5 (12 أغسطس 2024)، وأحدث التزام في الفرع الرئيسي في 24 يناير 2025.
+- النسخ مشاريع منفصلة لها القائمون عليها. تحقّق من المستودع والرخصة قبل التثبيت.
+- **مالك بطاقة رسومية بذاكرة VRAM محدودة.** يذكر README حدًا أدنى قدره 4 GB من VRAM بدءًا من سلسلة Nvidia RTX 2000، ما يجعل Fooocus مدخلًا معقولًا إلى SDXL على بطاقات قديمة أو اقتصادية.
+- **القارئ الذي يعتمد على المشروع الأصلي لإصلاحات سريعة أو ميزات جديدة.** المستودع الأصلي في وضع إصلاح الأخطاء فقط دون خارطة طريق. من يحتاج إلى تطوير نشط فليطّلع على نسخة مجتمعية مثل [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) أو على واجهة أخرى.
+- **فريق يحتاج إلى معالجة دفعية بمستوى إنتاجي أو سير عمل يعتمد على API.** بُنيت Fooocus حول واجهة ويب Gradio، ولا يوثّق README أي REST API — من يبني خط أنابيب آليًا فلينظر إلى وضع API في ComfyUI أو InvokeAI.
+- بالكاد. يذكر README أنها في وضع "Limited Long-Term Support (LTS) مع إصلاح الأخطاء فقط": آخر إصدار موسوم v2.5.5 في 12 أغسطس 2024، ولا خطط لدعم معماريات أحدث مثل FLUX. المستودع غير مؤرشف؛ أحدث التزام في الفرع الرئيسي من سبتمبر 2025، وأحدث دفع في ديسمبر 2025 كان فرعًا آليًا للاعتماديات. ولدى النسختين F
+- يعتمد ذلك على هدفك. Fooocus أسهل للبدء بها لأنها تُخفي المعاملات التقنية خلف إعدادات مسبقة، على حساب التحكم الدقيق. تُظهر واجهة AUTOMATIC1111 (أو نسختها WebUI Forge) كل معامل مباشرةً، وتملك نظام إضافات (extensions) كبيرًا. تُقدّم ComfyUI تحكمًا كاملًا في خط الأنابيب عبر رسم بياني عقدي، وغالبًا ما تد
+- المصدر الرسمي الوحيد هو [مستودع GitHub الخاص بـ lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)، ويتضمّن [قسم Download في ملف README](https://github.com/lllyasviel/Fooocus#download) رابط حزمة التثبيت بنقرة واحدة لنظام Windows. يُحذّر ملف README الخاص بالمشروع صراحةً من أن نطاقات مثل foooc
+- أحدث إصدار من Fooocus على GitHub هو 2.5.5، نُشر في 12 أغسطس 2024، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5). لم تختبر PromptQuorum هذا الإصدار.
+- Fooocus مولّد صور مجاني ومفتوح المصدر يشغّل Stable Diffusion XL على جهازك عبر واجهة ويب بسيطة. تكتب طلبًا نصيًا، وتتولى الإعدادات المسبقة وتوسيع الطلبات المحلي القائم على GPT-2 معظم الضبط.
+- هل Fooocus آمنة وتحافظ على الخصوصية؟
+- تُولَّد الصور على جهازك، والمصدر الرسمي الوحيد هو مستودع GitHub. لكن بلاغًا مفتوحًا يفيد بأن تطبيق البيانات الوصفية من صورة خبيثة قد ينفّذ شيفرة، ولم يُدمج الإصلاح. لا تطبّق إلا بيانات صور موثوقة، ولا تكشف الواجهة عبر --listen أو --share دون كلمة مرور.
+- ماذا تفعل Fooocus غير تحويل النص إلى صورة؟
+- بحسب README يمكنها تكبير الصور، وإنشاء تنويعات خفيفة أو قوية، والرسم داخل الصورة وخارجها، واستخدام صورة كطلب، وتبديل الوجوه، ووصف صورة مرفوعة، واستخدام أحرف البدل ووسوم LoRA في الطلبات.
+- هل تعمل Fooocus على بطاقات GeForce RTX 50؟
+- ليس بموثوقية دون تعديل. تثبّت Fooocus إصدار PyTorch 2.1.0، ويبلّغ المستخدمون عن خطأ "no kernel image is available" على RTX 50. الحل المذكور إصدار أحدث من PyTorch لـ CUDA 12.8، وتقول FooocusPlus إنها تدعم هذه البطاقات. لم تختبر PromptQuorum أيًا من الحلين.
+- تُعدّ Fooocus من أبسط الطرق لتشغيل Stable Diffusion محليًا — يُزيل تصميمها القائم على الإعدادات المسبقة وتوسيع الطلبات النصية فعليًا أكثر أجزاء منحنى التعلّم حدة، وهو ما يجعل AUTOMATIC1111 وComfyUI مخيفَين للمستخدم لأول مرة، وتفعل ذلك مع العمل بالكامل دون اتصال بالإنترنت على أجهزة متواضعة كبطاقة رسو
+- [mashb1t/Fooocus — مستودع GitHub](https://github.com/mashb1t/Fooocus) — نسخة لأحد المساهمين في Fooocus؛ أحدث التزام في الفرع الرئيسي في يناير 2025.
+- [مشكلة Fooocus رقم 4115: تنفيذ شيفرة عبر البيانات الوصفية](https://github.com/lllyasviel/Fooocus/issues/4115) و[طلب الدمج المفتوح رقم 4207 بإصلاح مقترح](https://github.com/lllyasviel/Fooocus/pull/4207) — البلاغ الأمني المذكور أعلاه.
+- [مشكلة Fooocus رقم 3862: خطأ مع GeForce RTX 50](https://github.com/lllyasviel/Fooocus/issues/3862) — تقارير المستخدمين وحلول بديلة.
+- [FooocusPlus — مستودع GitHub](https://github.com/DavidDragonsage/FooocusPlus) و[RuinedFooocus — مستودع GitHub](https://github.com/runew0lf/RuinedFooocus) — مشاريع مجتمعية مبنية على Fooocus.
+- [Lvmin Zhang — الصفحة الأكاديمية الشخصية](https://lvminzhang.com/) — خلفية سيرة ذاتية وبحثية عن المطوّر.
+- ⚠️ **自 2025年12月1日 以来没有更新：Fooocus 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **Fooocus是一款免费开源的Stable Diffusion XL本地界面,将几乎所有技术设置都隐藏在预设背后,是较容易上手的本地图像生成UI之一——但原始项目目前已进入"Limited Long-Term Support(LTS)with Bug Fixes Only"(有限长期支持,仅修复漏洞)状态,自2024年8月以来未发布任何带标签的新版本。** 它最低只需4 GB VRAM(Nvidia RTX 2000/3000/4000系列)和8 GB系
+- GitHub仓库未归档，但主分支最新提交是在2025年9月；最近一次推送（2025年12月1日）是自动更新依赖项的分支。若需要更新的模型，社区分支FooocusPlus和RuinedFooocus仍有提交。
+- 安全提示：一个[未关闭的GitHub issue](https://github.com/lllyasviel/Fooocus/issues/4115)称，应用经过篡改的图片元数据可能执行代码。请只应用你自己生成或完全信任的图片的元数据。
+- 按照项目自身的说法，Fooocus结合了[AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)和[ComfyUI](https://github.com/comfy-org/ComfyUI)的代码库，沿用其推理技术，同时提供大幅简化的前端。该仓库拥有${st.zh('fooocus')}个GitHub星标和超过8,500个分支(fork)。
+- 这并不等于项目被放弃，但活跃度很低。GitHub仓库**未归档**，仍接受issue和拉取请求（本次更新评测时有250个未解决issue和67个未合并拉取请求）。主分支最新提交为2025年9月2日，最近一次推送（2025年12月1日）是自动更新依赖项的分支。README提到贡献者**mashb1t**为修复漏洞"付出巨大努力"；其自己的[分支](https://github.com/mashb1t/Fooocus)于2024年8月12日发布了2.6.5版，主分支最新提交为2025年1月24日。
+- 实际结论：Fooocus仍能完成它设计的任务，但不要指望问题很快得到修复。想在简化界面中使用FLUX、SD 3.5或其他更新模型架构的读者，在原版Fooocus中找不到，应考虑ComfyUI、SwarmUI、WebUI Forge或仍在积极维护的分支。
+- 维护状态相关事实已直接对照lllyasviel/Fooocus的GitHub仓库和README,以及mashb1t/Fooocus分支进行核实——推送日期、发布日期和未解决issue数量会随时间变化;在假定该状态仍然有效之前,请重新查看[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)。
+- Fooocus在你自己的电脑上生成图片，但GitHub上一份未解决的报告称应用经过篡改的图片元数据可能执行代码，因此对陌生人的图片要谨慎。
+- **只从[官方GitHub仓库](https://github.com/lllyasviel/Fooocus)获取Fooocus。** README指出，冒用Fooocus名称的仿冒网站都是假的。
+- **未解决的安全报告：** 2025年10月提交的[issue #4115](https://github.com/lllyasviel/Fooocus/issues/4115)显示，当你载入图片并点击"Apply Metadata"时，图片元数据中的文本会传给Python的`eval()`，经过篡改的文件因此可以执行命令。相关调用仍在已发布的源码中（`modules/meta_parser.py`），[修复它的拉取请求](https://github.com/lllyasviel/Fooocus/pull/4207)尚未合并。PromptQuorum没有复现该攻击。mashb1t的分支包含同
+- **网络与隐私：** 提示词由你电脑上的模型处理。不过下载模型和依赖需要联网，更新启动器会连接GitHub，`--disable-analytics`参数可关闭网页框架Gradio的分析功能。
+- **不要在没有密码的情况下开放网页界面。** README说明，通过`--listen`或`--share`访问默认没有身份验证；可添加`auth.json`文件设置用户名和密码。
+- 以上是对公开报告和项目README的总结，并非安全审计。
+- Windows用户通过[README的Download部分](https://github.com/lllyasviel/Fooocus#download)中的链接下载`.7z`安装包，其中内置Python环境，无需另行安装。Linux和Mac用户克隆仓库并建立Conda或venv环境。项目还提供官方[Colab笔记本](https://github.com/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)，README显示其最后测试时间为2024年8月12日。
+- **项目故障排除指南中的启动崩溃大多与内存有关：保持系统交换文件开启，并预留磁盘空间。** PromptQuorum没有测试过这些办法。
+- **出现"RuntimeError: CPUAllocator"或控制台直接关闭：** 开启系统交换（虚拟内存）。若仍报错，README要求每个磁盘至少有40 GB可用空间。
+- **"MetadataIncompleteBuffer"或"PytorchStreamReader"：** 模型文件损坏，删除后重新下载。
+- **GeForce RTX 50系列显示"no kernel image is available"：** Fooocus安装的是CUDA 12.1版PyTorch 2.1.0，不支持这些显卡。[issue #3862](https://github.com/lllyasviel/Fooocus/issues/3862)中的用户反馈，在内置Python里安装面向CUDA 12.8的较新PyTorch有帮助。
+- **Nvidia显卡生成速度很慢：** README称部分532以上版本的驱动可能慢很多，并建议旧显卡退回531驱动。
+- 本节总结了公开发布的许可证元数据;不构成法律建议。任何商业部署前,请阅读[Fooocus的LICENSE文件](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE)以及具体检查点的许可证页面。
+- **根据项目自身README中的规格表,运行Fooocus的最低要求是4 GB的Nvidia VRAM,加上启用虚拟交换空间的8 GB系统内存。** 这使Fooocus成为门槛较低的本地Stable Diffusion界面之一。
+- 这些数字直接引用自lllyasviel/Fooocus的README中"Minimal Requirement"表格——项目自身明确将AMD和Mac支持标记为测试版/非官方,实际VRAM使用量会随分辨率、批处理大小和已安装的驱动程序而变化。
+- 已直接从项目自身的README中确认——如果多年后再次评估此项目用于商业部署,请重新查阅[github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)。
+- 通过可视化节点图对流水线进行完全控制;通常较早支持新模型
+- Apache 2.0,免费(其团队2025年加入Adobe后，托管版Invoke服务已结束)
+- 这是一份定位性总结,而非基准性能排名。许可证、星标数量和维护状态均直接对照各项目的GitHub仓库进行核实,且可能发生变化——关于本文以及上述每一个界面所依赖的底层模型系列,可参见[Stable Diffusion评测](/zh/power-local-llm/stable-diffusion-review)。
+- Fooocus分支：FooocusPlus、RuinedFooocus和mashb1t
+- **如果你喜欢Fooocus的使用方式又想要更新的开发，在我们查看过的项目中，FooocusPlus和RuinedFooocus近期仍有提交。** PromptQuorum没有测试过它们。
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus)：** 最新提交为2026年11月28日。README列出的支持模型包括FLUX、Stable Diffusion 3.5和Z-Image，要求至少6 GB VRAM、16 GB内存和50 GB磁盘空间，并称支持RTX 50系列。
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus)：** 最新提交为2026年10月31日，通过Windows或Linux安装脚本部署。
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus)：** 最新版本2.6.5（2024年8月12日），主分支最新提交为2025年1月24日。
+- 各分支是由各自维护者负责的独立项目。安装前请查看其仓库和许可证。
+- **VRAM较少的GPU拥有者。** README列出的最低要求是Nvidia RTX 2000系列及以上4 GB VRAM，因此在较旧或经济型GPU上，Fooocus是进入SDXL的一个合理起点。
+- **依赖原始项目快速修复漏洞或增加功能的读者。** 原始仓库处于仅修复漏洞模式，没有明确路线图。需要活跃开发的用户应考虑[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus)等社区分支或其他界面。
+- **需要生产级批处理或API优先工作流的团队。** Fooocus以Gradio网页界面为核心，README中没有REST API文档——搭建自动化流水线应考虑ComfyUI的API模式或InvokeAI。
+- 更新很少。README表示它处于"Limited Long-Term Support（LTS）with Bug Fixes Only"模式：最后一个带标签的版本是2024年8月12日的v2.5.5，没有支持FLUX等新架构的计划。仓库未归档；主分支最新提交在2025年9月，2025年12月的最近一次推送是自动更新依赖项的分支。社区分支FooocusPlus和RuinedFooocus有更新的提交。
+- 这取决于你的目标。Fooocus更容易上手,因为它将技术参数隐藏在预设背后,代价是精细控制能力有所降低。AUTOMATIC1111的WebUI(或其分支WebUI Forge)直接暴露每一个参数,并拥有庞大的扩展生态系统。ComfyUI通过节点图提供对流水线的完全控制,通常较早支持新模型。当读者超出Fooocus预设所能提供的范围时,通常会转向这两者之一。
+- 唯一的官方来源是[GitHub仓库lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus),其[README的Download部分](https://github.com/lllyasviel/Fooocus#download)提供适用于Windows的一键安装包链接。项目自身的README明确警告,诸如fooocus.com、fooocus.net、fooocus.ai、fooocus.org、fooocus.pro、fooocus.one等域名都是与真实项目毫无关系的假冒网站。
+- 根据项目的[Releases页面](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)，Fooocus在GitHub上的最新版本为2.5.5，发布于2024年8月12日。PromptQuorum未测试此版本。
+- Fooocus是一款免费开源的图像生成工具，通过简单的网页界面在你自己的电脑上运行Stable Diffusion XL。输入提示词后，大部分设置由预设和离线运行的GPT-2提示词扩展完成。
+- 图片在你自己的电脑上生成，唯一官方来源是GitHub仓库。但有一份未解决的报告称应用经过篡改的图片元数据可能执行代码，且修复尚未合并。请只应用可信图片的元数据，不要在没有密码的情况下用--listen或--share开放界面。
+- 据README介绍，它可以放大图片、生成轻微或明显的变体、局部重绘和扩图、用图片作提示、换脸、描述上传的图片，并在提示词中使用通配符和LoRA标签。
+- Fooocus能在GeForce RTX 50系列上运行吗？
+- 不改动的话并不可靠。Fooocus安装PyTorch 2.1.0，用户反馈在RTX 50上出现"no kernel image is available"错误。常见办法是安装面向CUDA 12.8的较新PyTorch；FooocusPlus称支持这些显卡。PromptQuorum两者都未测试。
+- Fooocus是在本地运行Stable Diffusion较简单的方式之一——其基于预设和提示词扩展的设计,确实消除了让AUTOMATIC1111和ComfyUI对首次使用者显得望而生畏的学习曲线中最陡峭的部分,而且是在完全离线、硬件要求低至4 GB VRAM显卡的条件下实现的。需要诚实指出的隐忧在于维护:原始项目自身的README已将其定位为仅修复漏洞模式,自2024年8月以来没有带标签的版本发布,也没有计划支持FLUX或其他2024年以后的架构,而且一份关于通过图片元数据执行代码的未解决报告尚无合并的修复。导入他人图片前请先阅读安全部分。对于希望获得最简单的本地SDXL图像生成入门方式、且
+- [mashb1t/Fooocus — GitHub仓库](https://github.com/mashb1t/Fooocus) — Fooocus贡献者的分支；主分支最新提交为2025年1月。
+- [Fooocus issue #4115：通过图片元数据执行代码](https://github.com/lllyasviel/Fooocus/issues/4115)和[尚未合并、提出修复的拉取请求 #4207](https://github.com/lllyasviel/Fooocus/pull/4207) — 上文讨论的安全报告。
+- [Fooocus issue #3862：GeForce RTX 50系列报错](https://github.com/lllyasviel/Fooocus/issues/3862) — 用户反馈与解决办法。
+- [FooocusPlus — GitHub仓库](https://github.com/DavidDragonsage/FooocusPlus)和[RuinedFooocus — GitHub仓库](https://github.com/runew0lf/RuinedFooocus) — 基于Fooocus的社区项目。
+- [Lvmin Zhang — 个人学术主页](https://lvminzhang.com/) — 该开发者的履历与研究背景。
+- ⚠️ **2025년 12월 1일 이후 업데이트가 없습니다. Fooocus은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **Fooocus는 거의 모든 기술적 설정을 프리셋 뒤에 숨긴 무료 오픈소스 Stable Diffusion XL 로컬 인터페이스로, 시작하기 쉬운 로컬 이미지 생성 UI 가운데 하나입니다 — 다만 원본 프로젝트는 현재 "Limited Long-Term Support(LTS) with Bug Fixes Only" 상태이며, 2024년 8월 이후 태
+- GitHub 저장소는 보관 처리되지 않았지만 메인 브랜치의 최신 커밋은 2025년 9월입니다. 가장 최근 푸시(2025년 12월 1일)는 의존성을 자동 갱신하는 브랜치였습니다. 최신 모델이 필요하다면 커뮤니티 포크 FooocusPlus와 RuinedFooocus가 커밋을 이어가고 있습니다.
+- 안전성: 조작된 이미지의 메타데이터를 적용하면 코드가 실행될 수 있다는 [미해결 GitHub 이슈](https://github.com/lllyasviel/Fooocus/issues/4115)가 있습니다. 직접 만든 이미지나 완전히 신뢰하는 이미지의 메타데이터만 적용하시기 바랍니다.
+- 프로젝트 설명에 따르면 Fooocus는 [AUTOMATIC1111 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)와 [ComfyUI](https://github.com/comfy-org/ComfyUI)의 코드베이스를 혼합해 만들었으며, 추론 기술을 재사용하면서 대폭 단순화한 프런트엔드를 제공합니다. 저장소의 GitHub 스타는 ${st.ko('fooocus')}개, 포크는 8,500개 이상입니다.
+- 방치된 프로젝트는 아니지만 활동은 적습니다. GitHub 저장소는 **보관 처리되지 않았고** 이슈와 풀 리퀘스트를 계속 받습니다(이번 리뷰 갱신 시점에 미해결 이슈 250건, 열린 풀 리퀘스트 67건). 메인 브랜치의 최신 커밋은 2025년 9월 2일이며, 2025년 12월 1일의 최근 푸시는 의존성 자동 갱신 브랜치였습니다. README는 버그 해결에 기울인 기여자 **mashb1t**의 "엄청난 노력"을 언급합니다. 그의 [포크](https://github.com/mashb1t/Fooocus)는 2024년 8월 12일에 2.6
+- 실질적인 결론: Fooocus는 본래 목적에는 여전히 쓸 수 있지만 빠른 수정은 기대하기 어렵습니다. FLUX, SD 3.5 등 더 새로운 모델 아키텍처를 단순한 UI에서 쓰고 싶다면 원본 Fooocus에는 없으므로 ComfyUI, SwarmUI, WebUI Forge 또는 활발히 관리되는 포크를 살펴보시기 바랍니다.
+- 유지 관리 상태에 관한 사실은 lllyasviel/Fooocus의 GitHub 저장소 및 README, 그리고 mashb1t/Fooocus 포크를 직접 확인하여 검증했습니다 — 푸시 날짜, 릴리스 날짜, 미해결 이슈 수는 시간이 지나면 변할 수 있으므로, 이 상태가 여전히 유효한지 [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)에서 다시 확인하시기 바랍니다.
+- Fooocus는 안전하고 개인정보를 지키나요?
+- Fooocus는 이미지를 사용자 컴퓨터에서 생성하지만, 조작된 이미지의 메타데이터를 적용하면 코드가 실행될 수 있다는 미해결 보고가 있으므로 다른 사람의 이미지는 주의해야 합니다.
+- **Fooocus는 [공식 GitHub 저장소](https://github.com/lllyasviel/Fooocus)에서만 받으십시오.** README는 Fooocus 이름을 사칭한 유사 사이트가 가짜라고 밝힙니다.
+- **미해결 보안 보고:** 2025년 10월의 [이슈 #4115](https://github.com/lllyasviel/Fooocus/issues/4115)는 이미지를 불러와 "Apply Metadata"를 누르면 메타데이터의 문자열이 Python의 `eval()`로 전달되어, 조작된 파일이 명령을 실행할 수 있음을 보여 줍니다. 해당 호출은 공개 소스(`modules/meta_parser.py`)에 남아 있고 [수정 풀 리퀘스트](https://github.com/lllyasviel/Fooocus/pull/4207)는 병합되지 않
+- **네트워크와 개인정보:** 프롬프트는 사용자 컴퓨터의 모델이 처리합니다. 다만 모델과 의존성을 받으려면 인터넷이 필요하고 업데이트 런처는 GitHub에 접속하며, `--disable-analytics` 옵션으로 웹 프레임워크 Gradio의 분석 기능을 끌 수 있습니다.
+- **비밀번호 없이 웹 화면을 공개하지 마십시오.** README에 따르면 `--listen`이나 `--share` 접속은 기본적으로 인증이 없습니다. `auth.json` 파일로 사용자 이름과 비밀번호를 설정할 수 있습니다.
+- 공개된 보고와 프로젝트 README를 요약한 것이며 보안 감사가 아닙니다.
+- Windows 사용자는 [README의 Download 항목](https://github.com/lllyasviel/Fooocus#download) 링크에서 `.7z` 패키지를 받습니다. Python 환경이 포함되어 있어 따로 설치할 필요가 없습니다. Linux와 Mac에서는 저장소를 클론하고 Conda 또는 venv 환경을 만듭니다. 공식 [Colab 노트북](https://github.com/lllyasviel/Fooocus/blob/main/fooocus_colab.ipynb)도 있으며, README에 따르면 마지막 테스트는 
+- **프로젝트 문제 해결 안내의 시작 오류는 대부분 메모리와 관련됩니다. 시스템 스왑을 켜 두고 디스크 여유 공간을 확보하십시오.** PromptQuorum은 이 방법들을 테스트하지 않았습니다.
+- **"RuntimeError: CPUAllocator" 또는 콘솔이 닫힘:** 시스템 스왑(가상 메모리)을 켭니다. 계속되면 README는 드라이브마다 40 GB 이상의 여유 공간을 요구합니다.
+- **"MetadataIncompleteBuffer" 또는 "PytorchStreamReader":** 모델 파일이 손상되었습니다. 삭제한 뒤 다시 내려받습니다.
+- **GeForce RTX 50에서 "no kernel image is available":** Fooocus는 CUDA 12.1용 PyTorch 2.1.0을 설치하는데 이 카드를 지원하지 않습니다. [이슈 #3862](https://github.com/lllyasviel/Fooocus/issues/3862)의 사용자들은 내장 Python에 CUDA 12.8용 새 PyTorch를 설치하면 도움이 된다고 보고합니다.
+- **Nvidia 카드에서 생성이 매우 느림:** README는 532보다 높은 일부 드라이버가 훨씬 느릴 수 있다고 하며, 구형 카드의 대안으로 531 드라이버를 제시합니다.
+- 이 섹션은 공개된 라이선스 메타데이터를 요약한 것이며, 법률 자문이 아닙니다. 상업적 배포 전에는 [Fooocus의 LICENSE 파일](https://github.com/lllyasviel/Fooocus/blob/main/LICENSE)과 해당 특정 체크포인트의 라이선스 페이지를 반드시 확인하시기 바랍니다.
+- **Fooocus를 실행하기 위한 최소 요구 사항은 Nvidia VRAM 4 GB에 가상 스왑이 활성화된 8 GB 시스템 RAM**이며, 이는 프로젝트 자체 README의 사양표에 근거합니다. 따라서 Fooocus는 진입 장벽이 낮은 로컬 Stable Diffusion 인터페이스 중 하나입니다.
+- 이 수치는 lllyasviel/Fooocus의 README에 있는 "Minimal Requirement" 표에서 직접 가져온 것입니다 — 프로젝트 자체가 AMD와 Mac 지원을 명시적으로 베타/비공식으로 표시하고 있으며, 실제 VRAM 사용량은 해상도, 배치 크기, 설치된 드라이버에 따라 달라집니다.
+- 프로젝트 자체 README에서 직접 확인했습니다 — 몇 년 뒤 상업적 배포를 위해 이를 평가할 경우 [github.com/lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)에서 다시 확인하시기 바랍니다.
+- 시각적 노드 그래프를 통한 파이프라인의 완전한 제어; 대체로 새 모델을 일찍 지원
+- Apache 2.0, 무료(호스팅형 Invoke 서비스는 팀이 2025년 Adobe에 합류한 뒤 종료됨)
+- 이는 포지셔닝을 요약한 것이며 벤치마크 순위가 아닙니다. 라이선스, 스타 수, 유지 관리 상태는 각 프로젝트의 GitHub 저장소를 직접 확인하여 검증한 것이며 변경될 수 있습니다 — 이 글과 위의 각 UI가 의존하는 기반 모델 계열에 대해서는 [Stable Diffusion 리뷰](/ko/power-local-llm/stable-diffusion-review)를 참고하시기 바랍니다.
+- Fooocus 포크: FooocusPlus, RuinedFooocus, mashb1t
+- **Fooocus의 작업 방식이 마음에 들지만 더 최근의 개발을 원한다면, 확인한 프로젝트 중 최근 커밋이 있는 것은 FooocusPlus와 RuinedFooocus입니다.** PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- **[FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus):** 최신 커밋 2026년 11월 28일. README는 지원 모델로 FLUX, Stable Diffusion 3.5, Z-Image 등을 들며 최소 6 GB VRAM, 16 GB RAM, 50 GB 디스크를 요구하고 RTX 50 시리즈를 지원한다고 밝힙니다.
+- **[RuinedFooocus](https://github.com/runew0lf/RuinedFooocus):** 최신 커밋 2026년 10월 31일. Windows 또는 Linux용 설치 스크립트로 설치합니다.
+- **[mashb1t/Fooocus](https://github.com/mashb1t/Fooocus):** 최신 릴리스 2.6.5(2024년 8월 12일), 메인 브랜치 최신 커밋 2025년 1월 24일.
+- 포크는 각자의 관리자가 운영하는 별도 프로젝트입니다. 설치 전에 저장소와 라이선스를 확인하십시오.
+- **VRAM이 적은 GPU 소유자.** README는 Nvidia RTX 2000 시리즈 이상에서 최소 4 GB VRAM을 제시하므로, 구형이나 저가형 GPU에서 SDXL을 시작하기에 무난합니다.
+- **원본 프로젝트의 빠른 버그 수정이나 새 기능에 의존하는 독자.** 원본 저장소는 버그 수정만 하는 모드이고 확정된 로드맵이 없습니다. 활발한 개발이 필요하다면 [FooocusPlus](https://github.com/DavidDragonsage/FooocusPlus) 같은 커뮤니티 포크나 다른 UI를 검토하시기 바랍니다.
+- **프로덕션급 배치 처리나 API 우선 워크플로가 필요한 팀.** Fooocus는 Gradio 웹 인터페이스를 중심으로 만들어졌고 README에 REST API 설명이 없습니다. 자동화 파이프라인을 만든다면 ComfyUI의 API 모드나 InvokeAI를 살펴보시기 바랍니다.
+- 거의 업데이트되지 않습니다. README는 "Limited Long-Term Support(LTS) with Bug Fixes Only" 모드라고 밝힙니다. 마지막 태그 릴리스는 2024년 8월 12일의 v2.5.5이며 FLUX 같은 새 아키텍처 지원 계획은 없습니다. 저장소는 보관 처리되지 않았고, 메인 브랜치 최신 커밋은 2025년 9월, 2025년 12월의 최근 푸시는 의존성 자동 갱신 브랜치였습니다. 커뮤니티 포크 FooocusPlus와 RuinedFooocus에는 더 최근의 커밋이 있습니다.
+- 목적에 따라 다릅니다. Fooocus는 기술적 매개변수를 프리셋 뒤에 숨기기 때문에 시작하기 더 쉽지만, 그 대가로 세밀한 제어는 부족합니다. AUTOMATIC1111의 WebUI(또는 그 포크인 WebUI Forge)는 모든 매개변수를 직접 노출하며, 큰 확장 생태계를 갖추고 있습니다. ComfyUI는 노드 그래프를 통해 파이프라인의 완전한 제어를 제공하며 대체로 새 모델 출시를 일찍 지원합니다. Fooocus의 프리셋으로는 부족해진 독자는 대개 이 두 가지 중 하나로 옮겨갑니다.
+- 유일한 공식 출처는 [GitHub 저장소 lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)이며, [README의 Download 섹션](https://github.com/lllyasviel/Fooocus#download)에 Windows용 원클릭 패키지 링크가 있습니다. 프로젝트 자체 README는 fooocus.com, fooocus.net, fooocus.ai, fooocus.org, fooocus.pro, fooocus.one 같은 도메인이 실제 프로젝트와 아무 관련 없는
+- 프로젝트의 [Releases 페이지](https://github.com/lllyasviel/Fooocus/releases/tag/v2.5.5)에 따르면 GitHub의 Fooocus 최신 릴리스는 2024년 8월 12일에 공개된 2.5.5입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Fooocus는 간단한 웹 화면으로 Stable Diffusion XL을 사용자 컴퓨터에서 실행하는 무료 오픈소스 이미지 생성 도구입니다. 프롬프트를 입력하면 프리셋과 오프라인 GPT-2 프롬프트 확장이 대부분의 설정을 처리합니다.
+- Fooocus는 안전하고 개인정보를 지키나요?
+- 이미지는 사용자 컴퓨터에서 생성되며 공식 출처는 GitHub 저장소뿐입니다. 다만 조작된 이미지의 메타데이터를 적용하면 코드가 실행될 수 있다는 미해결 보고가 있고 수정은 병합되지 않았습니다. 신뢰하는 이미지의 메타데이터만 적용하고, 비밀번호 없이 --listen이나 --share로 화면을 공개하지 마십시오.
+- Fooocus는 텍스트-이미지 생성 외에 무엇을 할 수 있나요?
+- README에 따르면 업스케일, 약하거나 강한 변형, 인페인팅과 아웃페인팅, 이미지를 프롬프트로 사용, 얼굴 바꾸기, 업로드한 이미지 설명, 프롬프트 안의 와일드카드와 LoRA 태그를 지원합니다.
+- Fooocus는 GeForce RTX 50 시리즈에서 작동하나요?
+- 수정 없이는 안정적이지 않습니다. Fooocus는 PyTorch 2.1.0을 설치하며 RTX 50에서 "no kernel image is available" 오류가 보고됩니다. 우회 방법으로 CUDA 12.8용 새 PyTorch가 거론되고, FooocusPlus는 이 카드를 지원한다고 밝힙니다. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- Fooocus는 로컬에서 Stable Diffusion을 실행하는 간단한 방법 가운데 하나입니다 — 프리셋과 프롬프트 확장을 기반으로 한 설계는 처음 사용하는 사람에게 AUTOMATIC1111과 ComfyUI를 위협적으로 느끼게 만드는 학습 곡선의 가장 가파른 부분을 실제로 제거하며, 이를 4 GB VRAM GPU라는 소박한 하드웨어에서 완전히 오프라인으로 실행하면서 해냅니다. 정직하게 짚어야 할 우려 사항은 유지 관리입니다: 원본 프로젝트 자체의 README는 이를 버그 수정만 진행하는 모드로 규정하고 있으며, 2024년 8월 이
+- [mashb1t/Fooocus — GitHub 저장소](https://github.com/mashb1t/Fooocus) — Fooocus 기여자의 포크. 메인 브랜치 최신 커밋은 2025년 1월.
+- [Fooocus 이슈 #4115: 이미지 메타데이터를 통한 코드 실행](https://github.com/lllyasviel/Fooocus/issues/4115)과 [수정안을 담은 미병합 풀 리퀘스트 #4207](https://github.com/lllyasviel/Fooocus/pull/4207) — 위에서 다룬 보안 보고.
+- [Fooocus 이슈 #3862: GeForce RTX 50 시리즈 오류](https://github.com/lllyasviel/Fooocus/issues/3862) — 사용자 보고와 우회 방법.
+- [FooocusPlus — GitHub 저장소](https://github.com/DavidDragonsage/FooocusPlus)와 [RuinedFooocus — GitHub 저장소](https://github.com/runew0lf/RuinedFooocus) — Fooocus 기반 커뮤니티 프로젝트.
+- [Lvmin Zhang — 개인 학술 페이지](https://lvminzhang.com/) — 개발자의 이력 및 연구 배경.
