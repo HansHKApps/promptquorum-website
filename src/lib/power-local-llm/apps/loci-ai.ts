@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true },
   lastVerifiedDate: '2026-11-08',
-  lastUpstreamUpdate: '2026-11-10', // Apple iTunes lookup API (re-verified 2026-11-08): iOS v1.3.40 released 2026-11-05 22:15 UTC; Mac App Store v2.0.0 released 2026-10-29. Newer of the two; Android/Windows builds publish no version number
+  lastUpstreamUpdate: '2026-11-25', // Apple iTunes lookup: iOS v1.3.45 and Mac App Store v2.1.9, both 2026-11-25, read 2026-12-12
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/loci/id6762100748',
   pqReview: {
     date: '2026-11-08',

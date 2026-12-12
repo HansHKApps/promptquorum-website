@@ -1,0 +1,376 @@
+
+## 2026-12-12 (vs origin/main)
+- **Latest upstream releases:** LM Studio 0.4.31 (9 Dec 2026) · Ollama v0.40.22 (5 Dec 2026) · Jan v0.8.8 (28 Oct 2026) · Open WebUI v0.14.0 (7 Dec 2026) · oMLX v0.8.5 (4 Dec 2026) · AnythingLLM v1.21.0 (11 Dec 2026) · Msty Studio 3.0.2 (8 Dec 2026) · Chatbox v1.25.0 (11 Dec 2026). At this page’s upda
+- **Run models on your Mac:** LM Studio, Ollama, Jan, oMLX. **Also offer cloud models or providers:** Jan, Ollama (optional cloud models), Msty, Chatbox, Open WebUI, AnythingLLM.
+- **The eight main apps differ on three things: how you use them (window, terminal or browser), whether they can reach cloud models, and which Macs they support.** Loci is listed last as a newer addition; its agent and speed claims come from the maker and were not tested by PromptQuorum.
+- macOS 13.3+, Apple Silicon or Intel
+- macOS 11+, Apple Silicon or Intel
+- **Latest release:** 0.4.31, 9 Dec 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Latest release:** v0.40.22, 5 Dec 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Latest release:** v0.8.8, 28 Oct 2026 ([source](https://github.com/janhq/jan/releases)).
+- **Latest release:** Msty Studio 3.0.2, 8 Dec 2026 ([source](https://msty.ai/changelog)).
+- **Latest release:** v1.21.0, 11 Dec 2026 ([source](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- **Mac requirement:** desktop v1.21.0 and later needs macOS 13.3 or later, with separate installers for Apple Silicon and Intel Macs (official macOS install page).
+- **Latest release:** v0.14.0, 7 Dec 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Mac requirement:** none beyond Docker or Python; any Mac with a browser can open it, and models run in the backend you connect. The project also publishes [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 or later, Apple Silicon and Intel), which installs and runs Open WebUI fo
+- **Latest release:** v0.8.5, 4 Dec 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Mac requirement:** Apple Silicon (M1 to M5) and macOS 15.0 or later (project README). A newer pre-release, v0.8.6rc1, is also on GitHub.
+- **What it is:** a desktop and web client; the Community Edition is open-sourced under GPL-3.0. Version 1.25.0 added a Local Models settings page on desktop that detects Ollama and LM Studio models.
+- **Latest release:** v1.25.0, 11 Dec 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Mac requirement:** macOS 11 (Big Sur) or later on Apple Silicon or Intel (project README).
+- **Latest release:** Mac App Store v2.1.9, 25 Nov 2026; iOS v1.3.45, 25 Nov 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- **Mac requirement:** macOS 26.2 or later (Mac App Store listing). The [Loci agents page](https://askloci.ai/agents) says the coding-agent interface needs Apple silicon and 8 GB of memory and is only in the direct download, not in the App Store build.
+- Model format matters too: on Apple Silicon, LM Studio runs both GGUF (llama.cpp) and MLX models, so check which format a model download offers.
+- **Assuming every chat app is fully local.** Jan, Msty, Chatbox, Open WebUI and AnythingLLM can also connect to cloud providers, and Ollama offers optional cloud models; check the model or provider setting before sending private text.
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (latest release 0.4.31, 9 Dec 2026; [release notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (latest release v0.40.22, 5 Dec 2026; [release notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (latest release Msty Studio 3.0.2, 8 Dec 2026; [release notes](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (latest release v1.21.0, 11 Dec 2026; [release notes](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (latest release v0.14.0, 7 Dec 2026; [release notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (latest release v0.8.5, 4 Dec 2026; [release notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (latest release v1.25.0, 11 Dec 2026; [release notes](https://github.com/chatboxai/chatbox/releases)).
+- Loci — [askloci.ai](https://askloci.ai) (Mac App Store v2.1.9, 25 Nov 2026, macOS 26.2+: [listing](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318); coding-agent interface: [agents page](https://askloci.ai/agents)).
+- AnythingLLM macOS installation — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos) (macOS 13.3+ for desktop v1.21.0 and later; Apple Silicon and Intel installers).
+- Chatbox README — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox) (macOS 11+, Apple Silicon and Intel).
+- Network access — [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), [LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network), [PocketPal AI README](https://github.com/a-ghorbani/PocketPal-AI).
+- Yes for the models you have downloaded. LM Studio, Ollama, Jan and oMLX run models on your Mac. Cloud models, cloud providers and web search need an internet connection.
+- Can I run Llama or other LLMs locally on a MacBook Pro?
+- Yes, if the model fits your unified memory. LM Studio needs Apple Silicon and macOS 14 or later; Ollama needs macOS 14 or later and also runs on Intel Macs, on the CPU only. Start with a small model and move up.
+- What are the best Ollama alternatives on Mac?
+- LM Studio if you want a graphical app, Jan if you want an open-source chat app, and oMLX if you want an MLX server on Apple Silicon with macOS 15 or later. Open WebUI is not an alternative on its own, because it needs a model backend.
+- Which app is a lightweight local LLM runner for Mac?
+- If you want no chat window, run Ollama from the terminal. Chatbox is a small chat client that connects to an Ollama or LM Studio server, so it is not a model runner by itself. PromptQuorum has not measured the memory use of these apps.
+- Can a phone app use the models on my Mac?
+- Ollama and LM Studio can serve their API to other devices on your local network, if you turn that on; Ollama listens only on the Mac itself by default. PocketPal AI lists a remote server option. PromptQuorum has not tested this combination. Use it only on a network you trust.
+- **Aktuelle Upstream-Releases:** LM Studio 0.4.31 (9 Dez. 2026) · Ollama v0.40.22 (5 Dez. 2026) · Jan v0.8.8 (28 Okt. 2026) · Open WebUI v0.14.0 (7 Dez. 2026) · oMLX v0.8.5 (4 Dez. 2026) · AnythingLLM v1.21.0 (11 Dez. 2026) · Msty Studio 3.0.2 (8 Dez. 2026) · Chatbox v1.25.0 (11 Dez. 2026). Zum Aktua
+- **Modelle laufen auf Ihrem Mac:** LM Studio, Ollama, Jan, oMLX. **Bieten auch Cloud-Modelle oder -Anbieter:** Jan, Ollama (optionale Cloud-Modelle), Msty, Chatbox, Open WebUI, AnythingLLM.
+- **Die acht Haupt-Apps unterscheiden sich in drei Punkten: wie Sie sie bedienen (Fenster, Terminal oder Browser), ob sie Cloud-Modelle erreichen können und welche Macs sie unterstützen.** Loci steht als neuere Ergänzung zuletzt; die Angaben zu Agenten und Geschwindigkeit stammen vom Hersteller und wu
+- macOS 13.3+, Apple Silicon oder Intel
+- macOS 11+, Apple Silicon oder Intel
+- **Aktuelle Version:** 0.4.31, 9 Dez. 2026 ([Quelle](https://lmstudio.ai/changelog/lmstudio)).
+- **Aktuelle Version:** v0.40.22, 5 Dez. 2026 ([Quelle](https://github.com/ollama/ollama/releases)).
+- **Aktuelle Version:** v0.8.8, 28 Okt. 2026 ([Quelle](https://github.com/janhq/jan/releases)).
+- **Aktuelle Version:** Msty Studio 3.0.2, 8 Dez. 2026 ([Quelle](https://msty.ai/changelog)).
+- **Aktuelle Version:** v1.21.0, 11 Dez. 2026 ([Quelle](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- **Mac-Voraussetzung:** Die Desktop-Version ab v1.21.0 benötigt macOS 13.3 oder neuer; es gibt getrennte Installer für Apple Silicon und Intel-Macs (offizielle macOS-Installationsseite).
+- **Aktuelle Version:** v0.14.0, 7 Dez. 2026 ([Quelle](https://github.com/open-webui/open-webui/releases)).
+- **Mac-Voraussetzung:** außer Docker oder Python keine; jeder Mac mit Browser kann es öffnen, die Modelle laufen im angebundenen Backend. Das Projekt veröffentlicht außerdem [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 oder neuer, Apple Silicon und Intel), das Open WebUI für 
+- **Aktuelle Version:** v0.8.5, 4 Dez. 2026 ([Quelle](https://github.com/jundot/omlx/releases)).
+- **Mac-Voraussetzung:** Apple Silicon (M1 bis M5) und macOS 15.0 oder neuer (Projekt-README). Auf GitHub gibt es zusätzlich die neuere Vorabversion v0.8.6rc1.
+- **Was es ist:** ein Desktop- und Web-Client; die Community Edition ist unter GPL-3.0 als Open Source veröffentlicht. Version 1.25.0 hat in der Desktop-App eine Einstellungsseite „Lokale Modelle“ ergänzt, die Ollama- und LM-Studio-Modelle erkennt.
+- **Aktuelle Version:** v1.25.0, 11 Dez. 2026 ([Quelle](https://github.com/chatboxai/chatbox/releases)).
+- **Mac-Voraussetzung:** macOS 11 (Big Sur) oder neuer auf Apple Silicon oder Intel (Projekt-README).
+- **Aktuelle Version:** Mac App Store v2.1.9, 25 Nov. 2026; iOS v1.3.45, 25 Nov. 2026 ([Quelle](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- **Mac-Voraussetzung:** macOS 26.2 oder neuer (Mac-App-Store-Eintrag). Laut der [Loci-Agentenseite](https://askloci.ai/agents) braucht die Schnittstelle zu Coding-Agenten Apple Silicon und 8 GB Arbeitsspeicher und ist nur im Direktdownload enthalten, nicht in der App-Store-Version.
+- Auch das Modellformat zählt: Auf Apple Silicon führt LM Studio sowohl GGUF-Modelle (llama.cpp) als auch MLX-Modelle aus. Prüfen Sie, in welchem Format ein Modell angeboten wird.
+- **Annehmen, dass jede Chat-App vollständig lokal arbeitet.** Jan, Msty, Chatbox, Open WebUI und AnythingLLM können sich auch mit Cloud-Anbietern verbinden, und Ollama bietet optionale Cloud-Modelle; prüfen Sie die Modell- oder Anbieter-Einstellung, bevor Sie private Texte senden.
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (aktuelle Version 0.4.31, 9 Dez. 2026; [Release Notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (aktuelle Version v0.40.22, 5 Dez. 2026; [Release Notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (aktuelle Version Msty Studio 3.0.2, 8 Dez. 2026; [Release Notes](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (aktuelle Version v1.21.0, 11 Dez. 2026; [Release Notes](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (aktuelle Version v0.14.0, 7 Dez. 2026; [Release Notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (aktuelle Version v0.8.5, 4 Dez. 2026; [Release Notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (aktuelle Version v1.25.0, 11 Dez. 2026; [Release Notes](https://github.com/chatboxai/chatbox/releases)).
+- Loci — [askloci.ai](https://askloci.ai) (Mac App Store v2.1.9, 25 Nov. 2026, macOS 26.2+: [Eintrag](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318); Schnittstelle für Coding-Agenten: [Agentenseite](https://askloci.ai/agents)).
+- AnythingLLM-macOS-Installation — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos) (macOS 13.3+ für die Desktop-Version ab v1.21.0; Installer für Apple Silicon und Intel).
+- Chatbox-README — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox) (macOS 11+, Apple Silicon und Intel).
+- Netzwerkzugriff — [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), [LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network), [PocketPal-AI-README](https://github.com/a-ghorbani/PocketPal-AI).
+- Ja, für die bereits heruntergeladenen Modelle. LM Studio, Ollama, Jan und oMLX führen Modelle auf Ihrem Mac aus. Cloud-Modelle, Cloud-Anbieter und Websuche brauchen eine Internetverbindung.
+- Kann ich Llama oder andere LLMs lokal auf dem MacBook Pro laufen lassen?
+- Ja, wenn das Modell in Ihren Unified Memory passt. LM Studio benötigt Apple Silicon und macOS 14 oder neuer; Ollama benötigt macOS 14 oder neuer und läuft auch auf Intel-Macs, dort nur auf der CPU. Beginnen Sie mit einem kleinen Modell.
+- Welche Ollama-Alternativen gibt es für den Mac?
+- LM Studio, wenn Sie eine grafische App möchten, Jan für eine Open-Source-Chat-App und oMLX für einen MLX-Server auf Apple Silicon mit macOS 15 oder neuer. Open WebUI allein ist keine Alternative, weil es ein Modell-Backend braucht.
+- Welche App ist ein schlanker Runner für lokale LLMs auf dem Mac?
+- Wenn Sie kein Chatfenster brauchen, starten Sie Ollama im Terminal. Chatbox ist ein kleiner Chat-Client, der sich mit einem Ollama- oder LM-Studio-Server verbindet, also selbst kein Runner. PromptQuorum hat den Speicherbedarf dieser Apps nicht gemessen.
+- Kann eine Smartphone-App die Modelle auf meinem Mac nutzen?
+- Ollama und LM Studio können ihre API für andere Geräte im lokalen Netzwerk bereitstellen, wenn Sie das aktivieren; Ollama ist standardmäßig nur auf dem Mac selbst erreichbar. PocketPal AI nennt eine Option für Remote-Server. PromptQuorum hat diese Kombination nicht getestet. Nutzen Sie sie nur in ei
+- **最新の上流リリース：** LM Studio 0.4.31（2026年12月9日）・Ollama v0.40.22（2026年12月5日）・Jan v0.8.8（2026年10月28日）・Open WebUI v0.14.0（2026年12月7日）・oMLX v0.8.5（2026年12月4日）・AnythingLLM v1.21.0（2026年12月11日）・Msty Studio 3.0.2（2026年12月8日）・Chatbox v1.25.0（2026年12月11日）。本ページの更新日時点で3か月を超えて古いものはなく、更新停止の警告は不要です。
+- **モデルをMac上で実行：** LM Studio、Ollama、Jan、oMLX。**クラウドのモデルやプロバイダーも利用可能：** Jan、Ollama（任意のクラウドモデル）、Msty、Chatbox、Open WebUI、AnythingLLM。
+- **主な8つのアプリは3点で異なります。操作方法（ウィンドウ、ターミナル、ブラウザ）、クラウドモデルに接続できるか、対応するMacです。** Lociは新たに加えたアプリとして最後に掲載しています。エージェントや速度に関する記述は開発元の主張であり、PromptQuorumは検証していません。
+- macOS 13.3以降、Apple SiliconまたはIntel
+- macOS 11以降、Apple SiliconまたはIntel
+- **最新リリース：** 0.4.31、2026年12月9日（[出典](https://lmstudio.ai/changelog/lmstudio)）。
+- **最新リリース：** v0.40.22、2026年12月5日（[出典](https://github.com/ollama/ollama/releases)）。
+- **最新リリース：** v0.8.8、2026年10月28日（[出典](https://github.com/janhq/jan/releases)）。
+- **最新リリース：** Msty Studio 3.0.2、2026年12月8日（[出典](https://msty.ai/changelog)）。
+- **最新リリース：** v1.21.0、2026年12月11日（[出典](https://github.com/Mintplex-Labs/anything-llm/releases)）。
+- **Macの要件：** デスクトップ版v1.21.0以降はmacOS 13.3以降が必要で、Apple Silicon用とIntel Mac用の個別のインストーラーがあります（公式のmacOSインストールページ）。
+- **最新リリース：** v0.14.0、2026年12月7日（[出典](https://github.com/open-webui/open-webui/releases)）。
+- **Macの要件：** DockerまたはPython以外は不要です。ブラウザのあるMacなら開けて、モデルは接続したバックエンドで動きます。また、Open WebUIをインストールして実行する[Open WebUI Desktop](https://github.com/open-webui/desktop)（macOS 12以降、Apple SiliconとIntel）も公開されています。
+- **最新リリース：** v0.8.5、2026年12月4日（[出典](https://github.com/jundot/omlx/releases)）。
+- **Macの要件：** Apple Silicon（M1〜M5）とmacOS 15.0以降（プロジェクトのREADME）。GitHubにはより新しいプレリリース版v0.8.6rc1もあります。
+- **概要：** デスクトップ版とWeb版のクライアントで、Community EditionはGPL-3.0でオープンソース化されています。バージョン1.25.0で、デスクトップ版にOllamaとLM Studioのモデルを検出する「ローカルモデル」設定ページが追加されました。
+- **最新リリース：** v1.25.0、2026年12月11日（[出典](https://github.com/chatboxai/chatbox/releases)）。
+- **Macの要件：** Apple SiliconまたはIntelのmacOS 11（Big Sur）以降（プロジェクトのREADME）。
+- **最新リリース：** Mac App Store v2.1.9（2026年11月25日）、iOS v1.3.45（2026年11月25日）（[出典](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- **Macの要件：** macOS 26.2以降（Mac App Storeの掲載情報）。[Lociのエージェントページ](https://askloci.ai/agents)によると、コーディングエージェント用インターフェースはApple siliconと8 GBのメモリが必要で、直接ダウンロード版にのみ含まれ、App Store版にはありません。
+- モデルの形式も確認しましょう。Apple Silicon上のLM StudioはGGUF（llama.cpp）とMLXの両方のモデルを実行できるため、ダウンロードするモデルがどちらの形式かを確認してください。
+- **どのチャットアプリも完全にローカルだと思い込む。** Jan、Msty、Chatbox、Open WebUI、AnythingLLMはクラウドプロバイダーにも接続でき、Ollamaには任意のクラウドモデルがあります。個人的な文章を送る前にモデルやプロバイダーの設定を確認してください。
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)（最新リリース0.4.31、2026年12月9日、[リリースノート](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama — [ollama.com](https://ollama.com)（最新リリースv0.40.22、2026年12月5日、[リリースノート](https://github.com/ollama/ollama/releases)）。
+- Msty — [msty.ai](https://msty.ai)（最新リリースMsty Studio 3.0.2、2026年12月8日、[リリースノート](https://msty.ai/changelog)）。
+- AnythingLLM — [anythingllm.com](https://anythingllm.com)（最新リリースv1.21.0、2026年12月11日、[リリースノート](https://github.com/Mintplex-Labs/anything-llm/releases)）。
+- Open WebUI — [openwebui.com](https://openwebui.com)（最新リリースv0.14.0、2026年12月7日、[リリースノート](https://github.com/open-webui/open-webui/releases)）。
+- oMLX — [omlx.ai](https://omlx.ai)（最新リリースv0.8.5、2026年12月4日、[リリースノート](https://github.com/jundot/omlx/releases)）。
+- Chatbox — [chatboxai.app](https://chatboxai.app)（最新リリースv1.25.0、2026年12月11日、[リリースノート](https://github.com/chatboxai/chatbox/releases)）。
+- Loci — [askloci.ai](https://askloci.ai)（Mac App Store v2.1.9、2026年11月25日、macOS 26.2以降：[掲載ページ](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)、コーディングエージェント用インターフェース：[エージェントページ](https://askloci.ai/agents)）。
+- AnythingLLMのmacOSインストール — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos)（デスクトップ版v1.21.0以降はmacOS 13.3以降。Apple SiliconとIntelのインストーラー）。
+- ChatboxのREADME — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox)（macOS 11以降、Apple SiliconとIntel）。
+- ネットワークアクセス — [OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)、[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)、[PocketPal AIのREADME](https://github.com/a-ghorbani/PocketPal-AI)。
+- ダウンロード済みのモデルならはい。LM Studio、Ollama、Jan、oMLXはモデルをMac上で実行します。クラウドのモデルやプロバイダー、Web検索にはインターネット接続が必要です。
+- MacBook ProでLlamaなどのLLMをローカルで動かせますか？
+- モデルがユニファイドメモリに収まれば動かせます。LM StudioはApple SiliconとmacOS 14以降が必要です。OllamaはmacOS 14以降が必要で、Intel MacではCPUのみで動きます。まず小さなモデルから始めてください。
+- MacでOllamaの代わりになるアプリはありますか？
+- GUIアプリならLM Studio、オープンソースのチャットアプリならJan、macOS 15以降のApple SiliconでMLXサーバーを使うならoMLXです。Open WebUIはモデルのバックエンドが必要なため、単独では代わりになりません。
+- Mac向けの軽量なローカルLLM実行アプリはどれですか？
+- チャット画面が不要なら、ターミナルからOllamaを実行します。ChatboxはOllamaやLM Studioのサーバーに接続する小型のチャットクライアントで、単体ではモデルを実行しません。PromptQuorumはこれらのアプリのメモリ使用量を測定していません。
+- スマートフォンのアプリからMacのモデルを使えますか？
+- OllamaとLM Studioは、設定を有効にするとローカルネットワーク内の他の端末にAPIを提供できます。Ollamaは初期設定ではMac自身からのみ接続できます。PocketPal AIはリモートサーバーの接続機能を掲げています。PromptQuorumはこの組み合わせを検証していません。信頼できるネットワークでのみ使ってください。
+- **Dernières versions amont :** LM Studio 0.4.31 (9 déc. 2026) · Ollama v0.40.22 (5 déc. 2026) · Jan v0.8.8 (28 oct. 2026) · Open WebUI v0.14.0 (7 déc. 2026) · oMLX v0.8.5 (4 déc. 2026) · AnythingLLM v1.21.0 (11 déc. 2026) · Msty Studio 3.0.2 (8 déc. 2026) · Chatbox v1.25.0 (11 déc. 2026). À la date 
+- **Exécutent des modèles sur votre Mac :** LM Studio, Ollama, Jan, oMLX. **Proposent aussi des modèles ou fournisseurs cloud :** Jan, Ollama (modèles cloud facultatifs), Msty, Chatbox, Open WebUI, AnythingLLM.
+- **Les huit apps principales diffèrent sur trois points : la façon de les utiliser (fenêtre, terminal ou navigateur), la possibilité d’accéder à des modèles cloud et les Mac pris en charge.** Loci figure en dernier comme ajout récent ; ses affirmations sur les agents et la vitesse viennent de l’édite
+- macOS 13.3+, Apple Silicon ou Intel
+- macOS 11+, Apple Silicon ou Intel
+- **Dernière version :** 0.4.31, 9 déc. 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Dernière version :** v0.40.22, 5 déc. 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Dernière version :** v0.8.8, 28 oct. 2026 ([source](https://github.com/janhq/jan/releases)).
+- **Dernière version :** Msty Studio 3.0.2, 8 déc. 2026 ([source](https://msty.ai/changelog)).
+- **Dernière version :** v1.21.0, 11 déc. 2026 ([source](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- **Configuration Mac :** la version de bureau v1.21.0 et les suivantes exigent macOS 13.3 ou plus récent, avec des installateurs distincts pour Apple Silicon et Mac Intel (page d’installation macOS officielle).
+- **Dernière version :** v0.14.0, 7 déc. 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Configuration Mac :** rien au-delà de Docker ou Python ; tout Mac avec un navigateur peut l’ouvrir, et les modèles tournent dans le backend connecté. Le projet publie aussi [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 ou plus récent, Apple Silicon et Intel), qui installe e
+- **Dernière version :** v0.8.5, 4 déc. 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Configuration Mac :** Apple Silicon (M1 à M5) et macOS 15.0 ou plus récent (README du projet). Une préversion plus récente, v0.8.6rc1, est aussi disponible sur GitHub.
+- **Ce que c’est :** un client de bureau et web ; la Community Edition est publiée en open source sous GPL-3.0. La version 1.25.0 a ajouté sur ordinateur une page de réglages « modèles locaux » qui détecte les modèles Ollama et LM Studio.
+- **Dernière version :** v1.25.0, 11 déc. 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Configuration Mac :** macOS 11 (Big Sur) ou plus récent, sur Apple Silicon ou Intel (README du projet).
+- **Dernière version :** Mac App Store v2.1.9, 25 nov. 2026 ; iOS v1.3.45, 25 nov. 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- **Configuration Mac :** macOS 26.2 ou plus récent (fiche du Mac App Store). Selon la [page agents de Loci](https://askloci.ai/agents), l’interface avec les agents de code exige Apple silicon et 8 Go de mémoire et figure uniquement dans le téléchargement direct, pas dans la version App Store.
+- Le format du modèle compte aussi : sur Apple Silicon, LM Studio exécute des modèles GGUF (llama.cpp) et MLX. Vérifiez le format proposé au téléchargement.
+- **Supposer que toute app de chat est entièrement locale.** Jan, Msty, Chatbox, Open WebUI et AnythingLLM peuvent aussi se connecter à des fournisseurs cloud, et Ollama propose des modèles cloud facultatifs ; vérifiez le réglage du modèle ou du fournisseur avant d’envoyer du texte privé.
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (dernière version 0.4.31, 9 déc. 2026 ; [notes de version](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (dernière version v0.40.22, 5 déc. 2026 ; [notes de version](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (dernière version Msty Studio 3.0.2, 8 déc. 2026 ; [notes de version](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (dernière version v1.21.0, 11 déc. 2026 ; [notes de version](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (dernière version v0.14.0, 7 déc. 2026 ; [notes de version](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (dernière version v0.8.5, 4 déc. 2026 ; [notes de version](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (dernière version v1.25.0, 11 déc. 2026 ; [notes de version](https://github.com/chatboxai/chatbox/releases)).
+- Loci — [askloci.ai](https://askloci.ai) (Mac App Store v2.1.9, 25 nov. 2026, macOS 26.2+ : [fiche](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) ; interface pour agents de code : [page agents](https://askloci.ai/agents)).
+- Installation macOS d’AnythingLLM — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos) (macOS 13.3+ pour la version de bureau v1.21.0 et suivantes ; installateurs Apple Silicon et Intel).
+- README de Chatbox — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox) (macOS 11+, Apple Silicon et Intel).
+- Accès réseau — [FAQ d’Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), [LM Studio : Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network), [README de PocketPal AI](https://github.com/a-ghorbani/PocketPal-AI).
+- Oui pour les modèles déjà téléchargés. LM Studio, Ollama, Jan et oMLX exécutent les modèles sur votre Mac. Les modèles cloud, les fournisseurs cloud et la recherche web exigent une connexion internet.
+- Puis-je exécuter Llama ou d’autres LLM en local sur un MacBook Pro ?
+- Oui, si le modèle tient dans votre mémoire unifiée. LM Studio exige Apple Silicon et macOS 14 ou plus récent ; Ollama exige macOS 14 ou plus récent et fonctionne aussi sur les Mac Intel, sur le processeur seul. Commencez par un petit modèle.
+- Quelles sont les alternatives à Ollama sur Mac ?
+- LM Studio pour une app graphique, Jan pour une app de chat open source et oMLX pour un serveur MLX sur Apple Silicon avec macOS 15 ou plus récent. Open WebUI seul n’est pas une alternative, car il lui faut un backend de modèles.
+- Quelle app est un moteur de LLM local léger pour Mac ?
+- Si vous n’avez pas besoin d’une fenêtre de chat, lancez Ollama depuis le terminal. Chatbox est un petit client de chat relié à un serveur Ollama ou LM Studio ; il n’exécute pas de modèle à lui seul. PromptQuorum n’a pas mesuré la consommation mémoire de ces apps.
+- Une app pour téléphone peut-elle utiliser les modèles de mon Mac ?
+- Ollama et LM Studio peuvent ouvrir leur API aux autres appareils du réseau local si vous l’activez ; par défaut, Ollama n’est accessible que depuis le Mac. PocketPal AI annonce une option de serveur distant. PromptQuorum n’a pas testé cette combinaison. À utiliser uniquement sur un réseau de confian
+- **最新上游版本：** LM Studio 0.4.31（2026年12月9日）· Ollama v0.40.22（2026年12月5日）· Jan v0.8.8（2026年10月28日）· Open WebUI v0.14.0（2026年12月7日）· oMLX v0.8.5（2026年12月4日）· AnythingLLM v1.21.0（2026年12月11日）· Msty Studio 3.0.2（2026年12月8日）· Chatbox v1.25.0（2026年12月11日）。截至本页更新日期，没有版本超过3个月，因此无需显示停更警告。
+- **可在Mac上运行模型：** LM Studio、Ollama、Jan、oMLX。**同时提供云端模型或服务商：** Jan、Ollama（可选云端模型）、Msty、Chatbox、Open WebUI、AnythingLLM。
+- **八款主要应用在三个方面不同：使用方式（窗口、终端还是浏览器）、能否连接云端模型，以及支持哪些Mac。** Loci作为新增应用列在最后；其代理和速度方面的说法来自开发者，PromptQuorum未做测试。
+- macOS 13.3+，Apple Silicon或Intel
+- macOS 11+，Apple Silicon或Intel
+- **最新版本：** 0.4.31，2026年12月9日（[来源](https://lmstudio.ai/changelog/lmstudio)）。
+- **最新版本：** v0.40.22，2026年12月5日（[来源](https://github.com/ollama/ollama/releases)）。
+- **最新版本：** v0.8.8，2026年10月28日（[来源](https://github.com/janhq/jan/releases)）。
+- **最新版本：** Msty Studio 3.0.2，2026年12月8日（[来源](https://msty.ai/changelog)）。
+- **最新版本：** v1.21.0，2026年12月11日（[来源](https://github.com/Mintplex-Labs/anything-llm/releases)）。
+- **Mac要求：** 桌面版v1.21.0及更高版本需要macOS 13.3或更高版本，并为Apple Silicon和Intel Mac分别提供安装包（官方macOS安装页面）。
+- **最新版本：** v0.14.0，2026年12月7日（[来源](https://github.com/open-webui/open-webui/releases)）。
+- **Mac要求：** 除Docker或Python外没有其他要求；任何有浏览器的Mac都能打开，模型在你连接的后端中运行。该项目还发布了[Open WebUI Desktop](https://github.com/open-webui/desktop)（macOS 12或更高版本，支持Apple Silicon和Intel），可替你安装并运行Open WebUI。
+- **最新版本：** v0.8.5，2026年12月4日（[来源](https://github.com/jundot/omlx/releases)）。
+- **Mac要求：** Apple Silicon（M1至M5）和macOS 15.0或更高版本（项目README）。GitHub上还有更新的预发布版本v0.8.6rc1。
+- **简介：** 桌面和网页客户端；社区版以GPL-3.0开源。1.25.0版在桌面端新增了“本地模型”设置页，可检测Ollama和LM Studio中的模型。
+- **最新版本：** v1.25.0，2026年12月11日（[来源](https://github.com/chatboxai/chatbox/releases)）。
+- **Mac要求：** Apple Silicon或Intel设备上的macOS 11（Big Sur）或更高版本（项目README）。
+- **最新版本：** Mac App Store v2.1.9，2026年11月25日；iOS v1.3.45，2026年11月25日（[来源](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- **Mac要求：** macOS 26.2或更高版本（Mac App Store页面）。[Loci代理页面](https://askloci.ai/agents)说明，编程代理接口需要Apple silicon和8 GB内存，且仅包含在直接下载版中，App Store版本没有。
+- 模型格式也要注意：在Apple Silicon上，LM Studio可以运行GGUF（llama.cpp）和MLX两种模型，下载前请确认提供的是哪种格式。
+- **以为每个聊天应用都完全在本地运行。** Jan、Msty、Chatbox、Open WebUI和AnythingLLM也可以连接云服务商，Ollama还提供可选的云端模型；发送私密文本前请检查模型或服务商设置。
+- LM Studio——[lmstudio.ai](https://lmstudio.ai)（最新版本0.4.31，2026年12月9日；[发布说明](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama——[ollama.com](https://ollama.com)（最新版本v0.40.22，2026年12月5日；[发布说明](https://github.com/ollama/ollama/releases)）。
+- Msty——[msty.ai](https://msty.ai)（最新版本Msty Studio 3.0.2，2026年12月8日；[发布说明](https://msty.ai/changelog)）。
+- AnythingLLM——[anythingllm.com](https://anythingllm.com)（最新版本v1.21.0，2026年12月11日；[发布说明](https://github.com/Mintplex-Labs/anything-llm/releases)）。
+- Open WebUI——[openwebui.com](https://openwebui.com)（最新版本v0.14.0，2026年12月7日；[发布说明](https://github.com/open-webui/open-webui/releases)）。
+- oMLX——[omlx.ai](https://omlx.ai)（最新版本v0.8.5，2026年12月4日；[发布说明](https://github.com/jundot/omlx/releases)）。
+- Chatbox——[chatboxai.app](https://chatboxai.app)（最新版本v1.25.0，2026年12月11日；[发布说明](https://github.com/chatboxai/chatbox/releases)）。
+- Loci——[askloci.ai](https://askloci.ai)（Mac App Store v2.1.9，2026年11月25日，macOS 26.2+：[页面](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)；编程代理接口：[代理页面](https://askloci.ai/agents)）。
+- AnythingLLM的macOS安装——[docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos)（桌面版v1.21.0及更高版本需macOS 13.3+；Apple Silicon和Intel安装包）。
+- Chatbox README——[github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox)（macOS 11+，Apple Silicon和Intel）。
+- 网络访问——[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)、[LM Studio：Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)、[PocketPal AI README](https://github.com/a-ghorbani/PocketPal-AI)。
+- 已下载的模型可以。LM Studio、Ollama、Jan和oMLX在你的Mac上运行模型。云端模型、云服务商和网页搜索需要联网。
+- 可以在MacBook Pro上本地运行Llama等大模型吗？
+- 可以，前提是模型能装进统一内存。LM Studio需要Apple Silicon和macOS 14或更高版本；Ollama需要macOS 14或更高版本，也能在Intel Mac上仅用CPU运行。建议先从小模型开始。
+- 想要图形界面选LM Studio，想要开源聊天应用选Jan，想在macOS 15或更高版本的Apple Silicon上运行MLX服务器选oMLX。Open WebUI需要模型后端，单独使用并不能替代Ollama。
+- 如果不需要聊天窗口，可以直接在终端运行Ollama。Chatbox是连接Ollama或LM Studio服务器的小型聊天客户端，本身不运行模型。PromptQuorum没有测量这些应用的内存占用。
+- 开启相应设置后，Ollama和LM Studio可以向局域网内的其他设备提供API；Ollama默认只允许本机访问。PocketPal AI列出了远程服务器选项。PromptQuorum没有测试过这种组合。请只在可信网络中使用。
+- **Últimas versiones originales:** LM Studio 0.4.31 (9 dic 2026) · Ollama v0.40.22 (5 dic 2026) · Jan v0.8.8 (28 oct 2026) · Open WebUI v0.14.0 (7 dic 2026) · oMLX v0.8.5 (4 dic 2026) · AnythingLLM v1.21.0 (11 dic 2026) · Msty Studio 3.0.2 (8 dic 2026) · Chatbox v1.25.0 (11 dic 2026). En la fecha de 
+- **Ejecutan modelos en tu Mac:** LM Studio, Ollama, Jan, oMLX. **También ofrecen modelos o proveedores en la nube:** Jan, Ollama (modelos en la nube opcionales), Msty, Chatbox, Open WebUI, AnythingLLM.
+- **Las ocho apps principales se diferencian en tres cosas: cómo se usan (ventana, terminal o navegador), si pueden llegar a modelos en la nube y qué Mac admiten.** Loci aparece al final como incorporación reciente; sus afirmaciones sobre agentes y velocidad provienen del fabricante y PromptQuorum no 
+- macOS 13.3+, Apple Silicon o Intel
+- macOS 11+, Apple Silicon o Intel
+- **Última versión:** 0.4.31, 9 dic 2026 ([fuente](https://lmstudio.ai/changelog/lmstudio)).
+- **Última versión:** v0.40.22, 5 dic 2026 ([fuente](https://github.com/ollama/ollama/releases)).
+- **Última versión:** v0.8.8, 28 oct 2026 ([fuente](https://github.com/janhq/jan/releases)).
+- **Última versión:** Msty Studio 3.0.2, 8 dic 2026 ([fuente](https://msty.ai/changelog)).
+- **Última versión:** v1.21.0, 11 dic 2026 ([fuente](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- **Requisito de Mac:** la versión de escritorio v1.21.0 y posteriores requiere macOS 13.3 o posterior, con instaladores distintos para Apple Silicon y Mac Intel (página oficial de instalación para macOS).
+- **Última versión:** v0.14.0, 7 dic 2026 ([fuente](https://github.com/open-webui/open-webui/releases)).
+- **Requisito de Mac:** ninguno más allá de Docker o Python; cualquier Mac con navegador puede abrirla y los modelos se ejecutan en el backend que conectes. El proyecto también publica [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 o posterior, Apple Silicon e Intel), que instal
+- **Última versión:** v0.8.5, 4 dic 2026 ([fuente](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) y macOS 15.0 o posterior (README del proyecto). En GitHub hay además una versión preliminar más reciente, v0.8.6rc1.
+- **Qué es:** un cliente de escritorio y web; la Community Edition se publica como código abierto bajo GPL-3.0. La versión 1.25.0 añadió en el escritorio una página de ajustes de modelos locales que detecta los modelos de Ollama y LM Studio.
+- **Última versión:** v1.25.0, 11 dic 2026 ([fuente](https://github.com/chatboxai/chatbox/releases)).
+- **Requisito de Mac:** macOS 11 (Big Sur) o posterior, en Apple Silicon o Intel (README del proyecto).
+- **Última versión:** Mac App Store v2.1.9, 25 nov 2026; iOS v1.3.45, 25 nov 2026 ([fuente](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- **Requisito de Mac:** macOS 26.2 o posterior (ficha del Mac App Store). Según la [página de agentes de Loci](https://askloci.ai/agents), la interfaz con agentes de programación requiere Apple silicon y 8 GB de memoria y solo viene en la descarga directa, no en la versión de App Store.
+- El formato del modelo también importa: en Apple Silicon, LM Studio ejecuta modelos GGUF (llama.cpp) y MLX. Comprueba qué formato ofrece la descarga.
+- **Suponer que toda app de chat es totalmente local.** Jan, Msty, Chatbox, Open WebUI y AnythingLLM también pueden conectarse a proveedores en la nube, y Ollama ofrece modelos en la nube opcionales; revisa el ajuste del modelo o proveedor antes de enviar texto privado.
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versión 0.4.31, 9 dic 2026; [notas de la versión](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versión v0.40.22, 5 dic 2026; [notas de la versión](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versión Msty Studio 3.0.2, 8 dic 2026; [notas de la versión](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (última versión v1.21.0, 11 dic 2026; [notas de la versión](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versión v0.14.0, 7 dic 2026; [notas de la versión](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versión v0.8.5, 4 dic 2026; [notas de la versión](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versión v1.25.0, 11 dic 2026; [notas de la versión](https://github.com/chatboxai/chatbox/releases)).
+- Loci — [askloci.ai](https://askloci.ai) (Mac App Store v2.1.9, 25 nov 2026, macOS 26.2+: [ficha](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318); interfaz para agentes de programación: [página de agentes](https://askloci.ai/agents)).
+- Instalación de AnythingLLM en macOS — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos) (macOS 13.3+ para la versión de escritorio v1.21.0 y posteriores; instaladores para Apple Silicon e Intel).
+- README de Chatbox — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox) (macOS 11+, Apple Silicon e Intel).
+- Acceso por red — [FAQ de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), [LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network), [README de PocketPal AI](https://github.com/a-ghorbani/PocketPal-AI).
+- Sí, con los modelos que ya has descargado. LM Studio, Ollama, Jan y oMLX ejecutan los modelos en tu Mac. Los modelos en la nube, los proveedores en la nube y la búsqueda web necesitan conexión a internet.
+- ¿Puedo ejecutar Llama u otros LLM en local en un MacBook Pro?
+- Sí, si el modelo cabe en tu memoria unificada. LM Studio requiere Apple Silicon y macOS 14 o posterior; Ollama requiere macOS 14 o posterior y también funciona en Mac Intel, solo con la CPU. Empieza con un modelo pequeño.
+- ¿Qué alternativas a Ollama hay en Mac?
+- LM Studio si quieres una app gráfica, Jan si quieres una app de chat de código abierto y oMLX si quieres un servidor MLX en Apple Silicon con macOS 15 o posterior. Open WebUI por sí solo no es una alternativa, porque necesita un backend de modelos.
+- ¿Qué app es un ejecutor ligero de LLM local para Mac?
+- Si no necesitas una ventana de chat, ejecuta Ollama desde el terminal. Chatbox es un cliente de chat pequeño que se conecta a un servidor de Ollama o LM Studio; por sí mismo no ejecuta modelos. PromptQuorum no ha medido el consumo de memoria de estas apps.
+- ¿Puede una app del teléfono usar los modelos de mi Mac?
+- Ollama y LM Studio pueden ofrecer su API a otros dispositivos de la red local si lo activas; por defecto, Ollama solo atiende al propio Mac. PocketPal AI menciona una opción de servidor remoto. PromptQuorum no ha probado esta combinación. Úsala solo en una red de confianza.
+- **최신 업스트림 릴리스:** LM Studio 0.4.31(2026년 12월 9일) · Ollama v0.40.22(2026년 12월 5일) · Jan v0.8.8(2026년 10월 28일) · Open WebUI v0.14.0(2026년 12월 7일) · oMLX v0.8.5(2026년 12월 4일) · AnythingLLM v1.21.0(2026년 12월 11일) · Msty Studio 3.0.2(2026년 12월 8일) · Chatbox v1.25.0(2026년 12월 11일). 이 페이지의 업데이트 날짜 기준으로 3개월보
+- **Mac에서 모델 실행:** LM Studio, Ollama, Jan, oMLX. **클라우드 모델이나 공급자도 제공:** Jan, Ollama(선택형 클라우드 모델), Msty, Chatbox, Open WebUI, AnythingLLM.
+- **주요 여덟 앱은 세 가지에서 다릅니다. 사용 방식(창, 터미널, 브라우저), 클라우드 모델에 연결할 수 있는지, 지원하는 Mac입니다.** Loci는 새로 추가된 앱으로 맨 마지막에 있습니다. 에이전트와 속도에 관한 내용은 개발사의 주장이며 PromptQuorum이 테스트하지 않았습니다.
+- macOS 13.3+, Apple Silicon·Intel
+- macOS 11+, Apple Silicon·Intel
+- **최신 릴리스:** 0.4.31, 2026년 12월 9일([출처](https://lmstudio.ai/changelog/lmstudio)).
+- **최신 릴리스:** v0.40.22, 2026년 12월 5일([출처](https://github.com/ollama/ollama/releases)).
+- **최신 릴리스:** v0.8.8, 2026년 10월 28일([출처](https://github.com/janhq/jan/releases)).
+- **최신 릴리스:** Msty Studio 3.0.2, 2026년 12월 8일([출처](https://msty.ai/changelog)).
+- **최신 릴리스:** v1.21.0, 2026년 12월 11일([출처](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- **Mac 요구 사항:** 데스크톱 v1.21.0 이상은 macOS 13.3 이상이 필요하며, Apple Silicon용과 Intel Mac용 설치 파일이 따로 있습니다(공식 macOS 설치 페이지).
+- **최신 릴리스:** v0.14.0, 2026년 12월 7일([출처](https://github.com/open-webui/open-webui/releases)).
+- **Mac 요구 사항:** Docker 또는 Python 외에는 없습니다. 브라우저가 있는 Mac이면 열 수 있고 모델은 연결한 백엔드에서 실행됩니다. 또한 프로젝트는 Open WebUI를 설치하고 실행해 주는 [Open WebUI Desktop](https://github.com/open-webui/desktop)(macOS 12 이상, Apple Silicon 및 Intel)을 배포합니다.
+- **최신 릴리스:** v0.8.5, 2026년 12월 4일([출처](https://github.com/jundot/omlx/releases)).
+- **Mac 요구 사항:** Apple Silicon(M1~M5)과 macOS 15.0 이상(프로젝트 README). GitHub에는 더 새로운 프리릴리스 v0.8.6rc1도 있습니다.
+- **개요:** 데스크톱 및 웹 클라이언트이며 Community Edition은 GPL-3.0으로 오픈소스로 공개되어 있습니다. 1.25.0 버전은 데스크톱에 Ollama와 LM Studio 모델을 감지하는 로컬 모델 설정 페이지를 추가했습니다.
+- **최신 릴리스:** v1.25.0, 2026년 12월 11일([출처](https://github.com/chatboxai/chatbox/releases)).
+- **Mac 요구 사항:** Apple Silicon 또는 Intel에서 macOS 11(Big Sur) 이상(프로젝트 README).
+- **최신 릴리스:** Mac App Store v2.1.9, 2026년 11월 25일, iOS v1.3.45, 2026년 11월 25일([출처](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- **Mac 요구 사항:** macOS 26.2 이상(Mac App Store 목록). [Loci 에이전트 페이지](https://askloci.ai/agents)에 따르면 코딩 에이전트 인터페이스는 Apple silicon과 8 GB 메모리가 필요하며, 직접 다운로드 버전에만 있고 App Store 버전에는 없습니다.
+- 모델 형식도 중요합니다. Apple Silicon에서 LM Studio는 GGUF(llama.cpp) 모델과 MLX 모델을 모두 실행하므로, 내려받을 때 어떤 형식인지 확인하십시오.
+- **모든 채팅 앱이 완전히 로컬이라고 가정하는 것.** Jan, Msty, Chatbox, Open WebUI, AnythingLLM은 클라우드 공급자에도 연결할 수 있고, Ollama는 선택형 클라우드 모델을 제공합니다. 비공개 텍스트를 보내기 전에 모델이나 공급자 설정을 확인하십시오.
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)(최신 릴리스 0.4.31, 2026년 12월 9일, [릴리스 노트](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com)(최신 릴리스 v0.40.22, 2026년 12월 5일, [릴리스 노트](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai)(최신 릴리스 Msty Studio 3.0.2, 2026년 12월 8일, [릴리스 노트](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com)(최신 릴리스 v1.21.0, 2026년 12월 11일, [릴리스 노트](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com)(최신 릴리스 v0.14.0, 2026년 12월 7일, [릴리스 노트](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai)(최신 릴리스 v0.8.5, 2026년 12월 4일, [릴리스 노트](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app)(최신 릴리스 v1.25.0, 2026년 12월 11일, [릴리스 노트](https://github.com/chatboxai/chatbox/releases)).
+- Loci — [askloci.ai](https://askloci.ai)(Mac App Store v2.1.9, 2026년 11월 25일, macOS 26.2+: [목록](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318), 코딩 에이전트 인터페이스: [에이전트 페이지](https://askloci.ai/agents)).
+- AnythingLLM macOS 설치 — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos)(데스크톱 v1.21.0 이상은 macOS 13.3+, Apple Silicon 및 Intel 설치 파일).
+- Chatbox README — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox)(macOS 11+, Apple Silicon 및 Intel).
+- 네트워크 접속 — [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), [LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network), [PocketPal AI README](https://github.com/a-ghorbani/PocketPal-AI).
+- 이미 내려받은 모델은 그렇습니다. LM Studio, Ollama, Jan, oMLX는 Mac에서 모델을 실행합니다. 클라우드 모델, 클라우드 공급자, 웹 검색에는 인터넷 연결이 필요합니다.
+- MacBook Pro에서 Llama 같은 LLM을 로컬로 실행할 수 있습니까?
+- 모델이 통합 메모리에 들어가면 가능합니다. LM Studio는 Apple Silicon과 macOS 14 이상이 필요합니다. Ollama는 macOS 14 이상이 필요하며 Intel Mac에서는 CPU만으로 실행됩니다. 작은 모델부터 시작하십시오.
+- Mac에서 Ollama를 대신할 앱은 무엇입니까?
+- 그래픽 앱을 원하면 LM Studio, 오픈 소스 채팅 앱을 원하면 Jan, macOS 15 이상의 Apple Silicon에서 MLX 서버를 원하면 oMLX입니다. Open WebUI는 모델 백엔드가 필요하므로 단독으로는 대안이 되지 않습니다.
+- Mac용 가벼운 로컬 LLM 실행 도구는 무엇입니까?
+- 채팅 창이 필요 없다면 터미널에서 Ollama를 실행하십시오. Chatbox는 Ollama나 LM Studio 서버에 연결하는 작은 채팅 클라이언트로, 자체적으로 모델을 실행하지는 않습니다. PromptQuorum은 이 앱들의 메모리 사용량을 측정하지 않았습니다.
+- 휴대전화 앱에서 Mac의 모델을 사용할 수 있습니까?
+- 설정을 켜면 Ollama와 LM Studio는 로컬 네트워크의 다른 기기에 API를 제공할 수 있습니다. Ollama는 기본적으로 Mac 자체에서만 접속할 수 있습니다. PocketPal AI는 원격 서버 옵션을 안내합니다. PromptQuorum은 이 조합을 테스트하지 않았습니다. 신뢰하는 네트워크에서만 사용하십시오.
+- **Últimas versões originais:** LM Studio 0.4.31 (9 dez. 2026) · Ollama v0.40.22 (5 dez. 2026) · Jan v0.8.8 (28 out. 2026) · Open WebUI v0.14.0 (7 dez. 2026) · oMLX v0.8.5 (4 dez. 2026) · AnythingLLM v1.21.0 (11 dez. 2026) · Msty Studio 3.0.2 (8 dez. 2026) · Chatbox v1.25.0 (11 dez. 2026). Na data de
+- **Executam modelos no seu Mac:** LM Studio, Ollama, Jan, oMLX. **Também oferecem modelos ou provedores na nuvem:** Jan, Ollama (modelos na nuvem opcionais), Msty, Chatbox, Open WebUI, AnythingLLM.
+- **Os oito apps principais diferem em três pontos: como você os usa (janela, terminal ou navegador), se alcançam modelos na nuvem e quais Macs suportam.** O Loci aparece por último como acréscimo recente; as afirmações sobre agentes e velocidade vêm do fabricante e não foram testadas pelo PromptQuoru
+- macOS 13.3+, Apple Silicon ou Intel
+- macOS 11+, Apple Silicon ou Intel
+- **Última versão:** 0.4.31, 9 dez. 2026 ([fonte](https://lmstudio.ai/changelog/lmstudio)).
+- **Última versão:** v0.40.22, 5 dez. 2026 ([fonte](https://github.com/ollama/ollama/releases)).
+- **Última versão:** v0.8.8, 28 out. 2026 ([fonte](https://github.com/janhq/jan/releases)).
+- **Última versão:** Msty Studio 3.0.2, 8 dez. 2026 ([fonte](https://msty.ai/changelog)).
+- **Última versão:** v1.21.0, 11 dez. 2026 ([fonte](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- **Requisito de Mac:** a versão desktop v1.21.0 e posteriores exige macOS 13.3 ou posterior, com instaladores separados para Apple Silicon e Macs Intel (página oficial de instalação para macOS).
+- **Última versão:** v0.14.0, 7 dez. 2026 ([fonte](https://github.com/open-webui/open-webui/releases)).
+- **Requisito de Mac:** nenhum além de Docker ou Python; qualquer Mac com navegador pode abri-lo, e os modelos rodam no backend que você conectar. O projeto também publica o [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 ou posterior, Apple Silicon e Intel), que instala e execut
+- **Última versão:** v0.8.5, 4 dez. 2026 ([fonte](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) e macOS 15.0 ou posterior (README do projeto). O GitHub também tem uma pré-versão mais nova, a v0.8.6rc1.
+- **O que é:** um cliente de desktop e web; a Community Edition é publicada como código aberto sob GPL-3.0. A versão 1.25.0 adicionou no desktop uma página de configurações de modelos locais que detecta os modelos do Ollama e do LM Studio.
+- **Última versão:** v1.25.0, 11 dez. 2026 ([fonte](https://github.com/chatboxai/chatbox/releases)).
+- **Requisito de Mac:** macOS 11 (Big Sur) ou posterior, em Apple Silicon ou Intel (README do projeto).
+- **Última versão:** Mac App Store v2.1.9, 25 nov. 2026; iOS v1.3.45, 25 nov. 2026 ([fonte](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- **Requisito de Mac:** macOS 26.2 ou posterior (página da Mac App Store). Segundo a [página de agentes do Loci](https://askloci.ai/agents), a interface com agentes de programação exige Apple silicon e 8 GB de memória e está apenas no download direto, não na versão da App Store.
+- O formato do modelo também importa: em Apple Silicon, o LM Studio executa modelos GGUF (llama.cpp) e MLX. Confira qual formato o download oferece.
+- **Supor que todo app de chat é totalmente local.** Jan, Msty, Chatbox, Open WebUI e AnythingLLM também podem se conectar a provedores na nuvem, e o Ollama oferece modelos na nuvem opcionais; verifique a configuração do modelo ou do provedor antes de enviar texto privado.
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versão 0.4.31, 9 dez. 2026; [notas da versão](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versão v0.40.22, 5 dez. 2026; [notas da versão](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versão Msty Studio 3.0.2, 8 dez. 2026; [notas da versão](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (última versão v1.21.0, 11 dez. 2026; [notas da versão](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versão v0.14.0, 7 dez. 2026; [notas da versão](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versão v0.8.5, 4 dez. 2026; [notas da versão](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versão v1.25.0, 11 dez. 2026; [notas da versão](https://github.com/chatboxai/chatbox/releases)).
+- Loci — [askloci.ai](https://askloci.ai) (Mac App Store v2.1.9, 25 nov. 2026, macOS 26.2+: [página](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318); interface para agentes de programação: [página de agentes](https://askloci.ai/agents)).
+- Instalação do AnythingLLM no macOS — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos) (macOS 13.3+ para a versão desktop v1.21.0 e posteriores; instaladores para Apple Silicon e Intel).
+- README do Chatbox — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox) (macOS 11+, Apple Silicon e Intel).
+- Acesso pela rede — [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), [LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network), [README do PocketPal AI](https://github.com/a-ghorbani/PocketPal-AI).
+- Sim, para os modelos que você já baixou. LM Studio, Ollama, Jan e oMLX executam os modelos no seu Mac. Modelos na nuvem, provedores na nuvem e busca na web precisam de internet.
+- Posso rodar o Llama ou outros LLMs localmente em um MacBook Pro?
+- Sim, se o modelo couber na memória unificada. O LM Studio exige Apple Silicon e macOS 14 ou posterior; o Ollama exige macOS 14 ou posterior e também roda em Macs Intel, somente na CPU. Comece com um modelo pequeno.
+- Quais são as alternativas ao Ollama no Mac?
+- LM Studio se você quer um app gráfico, Jan se quer um app de chat de código aberto e oMLX se quer um servidor MLX em Apple Silicon com macOS 15 ou posterior. O Open WebUI sozinho não é uma alternativa, porque precisa de um backend de modelos.
+- Qual app é um executor leve de LLM local para Mac?
+- Se você não precisa de janela de chat, rode o Ollama pelo terminal. O Chatbox é um cliente de chat pequeno que se conecta a um servidor Ollama ou LM Studio; sozinho, ele não executa modelos. O PromptQuorum não mediu o uso de memória desses apps.
+- Um app de celular pode usar os modelos do meu Mac?
+- O Ollama e o LM Studio podem oferecer a API a outros dispositivos da rede local, se você ativar isso; por padrão, o Ollama atende apenas o próprio Mac. O PocketPal AI cita uma opção de servidor remoto. O PromptQuorum não testou essa combinação. Use apenas em uma rede confiável.
+- **أحدث الإصدارات من المصدر:** LM Studio 0.4.31 (9 ديسمبر 2026) · Ollama v0.40.22 (5 ديسمبر 2026) · Jan v0.8.8 (28 أكتوبر 2026) · Open WebUI v0.14.0 (7 ديسمبر 2026) · oMLX v0.8.5 (4 ديسمبر 2026) · AnythingLLM v1.21.0 (11 ديسمبر 2026) · Msty Studio 3.0.2 (8 ديسمبر 2026) · Chatbox v1.25.0 (11 ديسمبر 20
+- **تشغّل النماذج على جهاز Mac:** LM Studio وOllama وJan وoMLX. **وتوفّر أيضاً نماذج أو مزوّدين سحابيين:** Jan وOllama (نماذج سحابية اختيارية) وMsty وChatbox وOpen WebUI وAnythingLLM.
+- **تختلف التطبيقات الثمانية الرئيسية في ثلاثة أمور: طريقة الاستخدام (نافذة أو طرفية أو متصفح)، وإمكانية الوصول إلى نماذج سحابية، وأجهزة Mac المدعومة.** يأتي Loci في الأخير كإضافة حديثة؛ وما يُذكر عن الوكلاء والسرعة صادر عن المطوّر ولم يختبره PromptQuorum.
+- macOS 13.3+، Apple Silicon أو Intel
+- macOS 11+، Apple Silicon أو Intel
+- **أحدث إصدار:** 0.4.31، 9 ديسمبر 2026 ([المصدر](https://lmstudio.ai/changelog/lmstudio)).
+- **أحدث إصدار:** v0.40.22، 5 ديسمبر 2026 ([المصدر](https://github.com/ollama/ollama/releases)).
+- **أحدث إصدار:** v0.8.8، 28 أكتوبر 2026 ([المصدر](https://github.com/janhq/jan/releases)).
+- **أحدث إصدار:** Msty Studio 3.0.2، 8 ديسمبر 2026 ([المصدر](https://msty.ai/changelog)).
+- **أحدث إصدار:** v1.21.0، 11 ديسمبر 2026 ([المصدر](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- **متطلبات Mac:** يتطلب إصدار سطح المكتب v1.21.0 وما بعده macOS 13.3 أو أحدث، مع مثبّتات منفصلة لـ Apple Silicon ولأجهزة Intel (صفحة التثبيت الرسمية لنظام macOS).
+- **أحدث إصدار:** v0.14.0، 7 ديسمبر 2026 ([المصدر](https://github.com/open-webui/open-webui/releases)).
+- **متطلبات Mac:** لا شيء سوى Docker أو Python؛ يستطيع أي Mac فيه متصفح فتحه، وتعمل النماذج في الخلفية التي تتصل بها. وينشر المشروع أيضاً [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 أو أحدث، Apple Silicon وIntel) الذي يثبّت Open WebUI ويشغّله لك.
+- **أحدث إصدار:** v0.8.5، 4 ديسمبر 2026 ([المصدر](https://github.com/jundot/omlx/releases)).
+- **متطلبات Mac:** Apple Silicon (M1 إلى M5) وmacOS 15.0 أو أحدث (README المشروع). وتتوفر على GitHub أيضاً نسخة أولية أحدث هي v0.8.6rc1.
+- **ما هو:** عميل لسطح المكتب والويب؛ وتُنشر النسخة المجتمعية Community Edition مفتوحة المصدر بترخيص GPL-3.0. أضاف الإصدار 1.25.0 على سطح المكتب صفحة إعدادات للنماذج المحلية تكتشف نماذج Ollama وLM Studio.
+- **أحدث إصدار:** v1.25.0، 11 ديسمبر 2026 ([المصدر](https://github.com/chatboxai/chatbox/releases)).
+- **متطلبات Mac:** macOS 11 (Big Sur) أو أحدث على Apple Silicon أو Intel (README المشروع).
+- **أحدث إصدار:** Mac App Store v2.1.9، 25 نوفمبر 2026؛ iOS v1.3.45، 25 نوفمبر 2026 ([المصدر](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- **متطلبات Mac:** macOS 26.2 أو أحدث (صفحة Mac App Store). وبحسب [صفحة وكلاء Loci](https://askloci.ai/agents) تتطلب واجهة وكلاء البرمجة Apple silicon وذاكرة 8 GB، وهي متاحة في التنزيل المباشر فقط لا في نسخة App Store.
+- صيغة النموذج مهمة أيضاً: على Apple Silicon يشغّل LM Studio نماذج GGUF (llama.cpp) ونماذج MLX، فتحقّق من الصيغة المتاحة للتنزيل.
+- **افتراض أن كل تطبيق دردشة محلي بالكامل.** يمكن لـ Jan وMsty وChatbox وOpen WebUI وAnythingLLM أن تتصل أيضاً بمزوّدين سحابيين، ويوفّر Ollama نماذج سحابية اختيارية؛ راجع إعداد النموذج أو المزوّد قبل إرسال نص خاص.
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (أحدث إصدار 0.4.31، 9 ديسمبر 2026؛ [ملاحظات الإصدار](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (أحدث إصدار v0.40.22، 5 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (أحدث إصدار Msty Studio 3.0.2، 8 ديسمبر 2026؛ [ملاحظات الإصدار](https://msty.ai/changelog)).
+- AnythingLLM — [anythingllm.com](https://anythingllm.com) (أحدث إصدار v1.21.0، 11 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/Mintplex-Labs/anything-llm/releases)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (أحدث إصدار v0.14.0، 7 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (أحدث إصدار v0.8.5، 4 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (أحدث إصدار v1.25.0، 11 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/chatboxai/chatbox/releases)).
+- Loci — [askloci.ai](https://askloci.ai) (Mac App Store v2.1.9، 25 نوفمبر 2026، macOS 26.2+: [الصفحة](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)؛ واجهة وكلاء البرمجة: [صفحة الوكلاء](https://askloci.ai/agents)).
+- تثبيت AnythingLLM على macOS — [docs.anythingllm.com](https://docs.anythingllm.com/installation-desktop/macos) (macOS 13.3+ لإصدار سطح المكتب v1.21.0 وما بعده؛ مثبّتات Apple Silicon وIntel).
+- README الخاص بـ Chatbox — [github.com/chatboxai/chatbox](https://github.com/chatboxai/chatbox) (macOS 11+، Apple Silicon وIntel).
+- الوصول عبر الشبكة — [الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)، [LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)، [README الخاص بـ PocketPal AI](https://github.com/a-ghorbani/PocketPal-AI).
+- نعم للنماذج التي نزّلتها. يشغّل LM Studio وOllama وJan وoMLX النماذج على جهاز Mac. أما النماذج السحابية والمزوّدون السحابيون والبحث على الويب فتحتاج إلى اتصال بالإنترنت.
+- هل يمكنني تشغيل Llama أو نماذج لغوية أخرى محلياً على MacBook Pro؟
+- نعم، إذا كان النموذج يتسع في الذاكرة الموحدة. يتطلب LM Studio معالج Apple Silicon ونظام macOS 14 أو أحدث؛ ويتطلب Ollama نظام macOS 14 أو أحدث ويعمل أيضاً على أجهزة Intel بالمعالج المركزي فقط. ابدأ بنموذج صغير.
+- LM Studio إذا أردت تطبيقاً رسومياً، وJan إذا أردت تطبيق دردشة مفتوح المصدر، وoMLX إذا أردت خادم MLX على Apple Silicon مع macOS 15 أو أحدث. أما Open WebUI وحده فليس بديلاً لأنه يحتاج إلى خلفية تشغّل النماذج.
+- ما التطبيق الخفيف لتشغيل النماذج اللغوية المحلية على Mac؟
+- إذا لم تحتج إلى نافذة دردشة فشغّل Ollama من الطرفية. أما Chatbox فهو عميل دردشة صغير يتصل بخادم Ollama أو LM Studio ولا يشغّل النماذج بنفسه. لم يقِس PromptQuorum استهلاك هذه التطبيقات للذاكرة.
+- هل يمكن لتطبيق على الهاتف استخدام النماذج الموجودة على Mac؟
+- يمكن لـ Ollama وLM Studio إتاحة واجهة API لأجهزة أخرى على الشبكة المحلية إذا فعّلت ذلك؛ وافتراضياً لا يستقبل Ollama الاتصالات إلا من الجهاز نفسه. ويذكر PocketPal AI خيار الخادم البعيد. لم يختبر PromptQuorum هذا الجمع. استخدمه على شبكة موثوقة فقط.
