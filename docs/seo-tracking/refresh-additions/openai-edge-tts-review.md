@@ -28,3 +28,301 @@
 - أحدث إصدار من openai-edge-tts على GitHub هو 2.0.0، نُشر في 28 ديسمبر 2024، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - openai-edge-tts의 최신 버전은 무엇인가요?
 - 프로젝트의 [Releases 페이지](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0)에 따르면 GitHub의 openai-edge-tts 최신 릴리스는 2024년 12월 28일에 공개된 2.0.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Maps OpenAI voice names (alloy, echo, fable, onyx, nova, shimmer and others) to edge-tts voices, or lets you pick any edge-tts voice directly
+-  GitHub stars and 343 forks as of this review
+-  GitHub stars and 343 forks as of this review
+-  GitHub stars and 343 forks as of this review
+- July 1, 2025: Latest code commits
+- Added SSE streaming and OpenAI-style `models` and `voices` endpoints, after the v2.0.0 tag.
+- v2.0.0 is the project\'s only tagged release; the last code commit is from July 1, 2025. The Docker Hub images were last pushed on [February 18, 2026](https://hub.docker.com/r/travisvn/openai-edge-tts/tags). Check the [GitHub releases page](https://github.com/travisvn/openai-edge-tts/releases) for a
+- Voice mapping: the current code maps 11 OpenAI voice names (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) to edge-tts voices; any edge-tts voice name also works directly, and the default is `en-US-AvaNeural`
+- Audio formats: mp3, opus, aac, flac, wav and pcm per the README. Anything other than mp3 needs FFmpeg, which the default Docker image omits (use the `latest-ffmpeg` tag); without it you get mp3 back. A fix for pcm output was still an [open pull request](https://github.com/travisvn/openai-edge-tts/pu
+- Streaming: the README documents Server-Sent Events (SSE) with base64 audio chunks, but an [open issue](https://github.com/travisvn/openai-edge-tts/issues/34) reports that this mode returns an error, and the proposed fixes are not merged. PromptQuorum has not tested it
+- Speed control: the README states 0.25x to 4.0x, but the [current code](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py) only converts values up to 2.0 and falls back to normal speed above that
+- Quick start via Docker: `docker run -d -p 5050:5050 -e API_KEY=your_api_key_here -e PORT=5050 travisvn/openai-edge-tts:latest`. A docker-compose setup with optional FFmpeg support and a direct Python/pip install path are also documented in the README — verify the current commands on GitHub before ru
+- Microsoft Edge\'s online voices, many languages
+- MIT (archived repo) / GPL-3.0 (successor)
+- If sending text to Microsoft is acceptable for your use case and you want a wide range of voices with no local compute cost, openai-edge-tts is the simpler path. If synthesis must stay entirely on hardware you control, Piper TTS (or another genuinely local engine) is the correct choice, not this too
+- Want a wide selection of multi-language voices without downloading and managing separate local voice model files
+- Commercial use needs checking first: GPL-3.0 covers the code, but the README says the intended acceptable use is personal and asks enterprise or non-personal users to contact the author; the voices themselves come from Microsoft’s service
+- Mistake 5: Expecting an old image to keep working
+- Microsoft changes its service from time to time, and an outdated `edge-tts` library then fails, typically with a 403 error. Users reported this in [October](https://github.com/travisvn/openai-edge-tts/issues/61) and [November 2026](https://github.com/travisvn/openai-edge-tts/issues/65). The Docker H
+- **openai-edge-tts is most often compared to genuinely local, offline text-to-speech engines that also expose an OpenAI-compatible endpoint — its main differentiator is trading true offline privacy for Microsoft Edge\'s large multi-language voice selection at zero local compute cost.**
+- The current code maps 11 OpenAI voice names (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) to Microsoft Edge voices. You can also pass any edge-tts voice name directly; the default is `en-US-AvaNeural`. `/v1/voices` lists voices by language, for example German, French, Ja
+- The latest release of openai-edge-tts on GitHub is 2.0.0, published on 28 December 2024, according to the [project Releases page](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0). The last code commit is dated 1 July 2025. PromptQuorum has not tested this version.
+- Is there a free Edge TTS API?
+- Microsoft documents no free public API for the Edge Read Aloud voices and publishes no rate limit for them. The [edge-tts](https://github.com/rany2/edge-tts) Python library (`pip install edge-tts`) calls that service, and openai-edge-tts wraps it in an HTTP API with an OpenAI-style `/v1/audio/speech
+- Can I use openai-edge-tts for commercial purposes?
+- Check before you do. The code is GPL-3.0, but the [README](https://github.com/travisvn/openai-edge-tts#license) says the intended acceptable use is personal and asks enterprise or non-personal users to contact the author. The audio comes from Microsoft’s Read Aloud service, and the project documents
+- Why does openai-edge-tts return a 403 error?
+- Usually because the `edge-tts` library inside your container is outdated after Microsoft changed its service. Update it with `docker exec -it openai-edge-tts pip install -U edge-tts`, then restart the container, or rebuild the image. See the [open issue](https://github.com/travisvn/openai-edge-tts/i
+- The canonical source-code repository, README, license metadata, and release notes, with over 
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- openai-edge-tts issue: 403 errors and the edge-tts update
+- User report and workaround from October 2026.
+- https://github.com/rany2/edge-tts/releases
+- edge-tts library releases
+- Release notes of the Python library that openai-edge-tts depends on.
+- Ordnet OpenAI-Stimmennamen (alloy, echo, fable, onyx, nova, shimmer und weitere) edge-tts-Stimmen zu oder erlaubt die direkte Auswahl jeder edge-tts-Stimme
+-  GitHub-Stars und 343 Forks zum Zeitpunkt dieser Rezension
+-  GitHub-Stars und 343 Forks zum Zeitpunkt dieser Rezension
+-  GitHub-Stars und 343 Forks zum Zeitpunkt dieser Rezension
+- 1. Juli 2025: Letzte Code-Commits
+- Ergänzten SSE-Streaming und OpenAI-artige `models`- und `voices`-Endpunkte, nach dem Tag v2.0.0.
+- v2.0.0 ist das einzige getaggte Release des Projekts; der letzte Code-Commit stammt vom 1. Juli 2025. Die Docker-Hub-Images wurden zuletzt am [18. Februar 2026](https://hub.docker.com/r/travisvn/openai-edge-tts/tags) veröffentlicht. Neueres finden Sie auf der [GitHub-Releases-Seite](https://github.c
+- Stimmzuordnung: Der aktuelle Code ordnet 11 OpenAI-Stimmennamen (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) edge-tts-Stimmen zu; jeder edge-tts-Stimmenname funktioniert auch direkt, Standard ist `en-US-AvaNeural`
+- Audioformate: laut README mp3, opus, aac, flac, wav und pcm. Alles außer mp3 braucht FFmpeg, das im Standard-Docker-Image fehlt (Tag `latest-ffmpeg` nutzen); ohne FFmpeg erhalten Sie mp3 zurück. Eine Korrektur der pcm-Ausgabe war noch ein [offener Pull Request](https://github.com/travisvn/openai-edg
+- Streaming: Die README dokumentiert Server-Sent Events (SSE) mit Base64-Audio-Chunks, doch ein [offenes Issue](https://github.com/travisvn/openai-edge-tts/issues/34) meldet, dass dieser Modus einen Fehler liefert; die vorgeschlagenen Korrekturen sind nicht gemergt. PromptQuorum hat das nicht getestet
+- Geschwindigkeit: Die README nennt 0,25x bis 4,0x, der [aktuelle Code](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py) setzt aber nur Werte bis 2,0 um und fällt darüber auf normale Geschwindigkeit zurück
+- Schnellstart per Docker: `docker run -d -p 5050:5050 -e API_KEY=your_api_key_here -e PORT=5050 travisvn/openai-edge-tts:latest`. Eine Docker-Compose-Einrichtung mit optionaler FFmpeg-Unterstützung sowie ein direkter Python-/pip-Installationsweg sind ebenfalls in der README dokumentiert – prüfen Sie 
+- Die Online-Stimmen von Microsoft Edge, viele Sprachen
+- MIT (archiviertes Repo) / GPL-3.0 (Nachfolger)
+- Wenn das Senden von Text an Microsoft für Ihren Anwendungsfall akzeptabel ist und Sie eine breite Auswahl an Stimmen ohne lokale Rechenkosten wollen, ist openai-edge-tts der einfachere Weg. Wenn die Synthese vollständig auf Hardware bleiben muss, die Sie kontrollieren, ist Piper TTS (oder eine ander
+- eine große Auswahl mehrsprachiger Stimmen wollen, ohne separate lokale Stimmmodelldateien herunterzuladen und zu verwalten
+- Kommerzielle Nutzung vorher prüfen: GPL-3.0 gilt für den Code, doch laut README ist die vorgesehene Nutzung privat, und Unternehmen oder nicht private Nutzer sollen den Autor kontaktieren; die Stimmen selbst stammen von Microsofts Dienst
+- Fehler 5: Erwarten, dass ein altes Image weiter funktioniert
+- Microsoft ändert seinen Dienst gelegentlich; eine veraltete `edge-tts`-Bibliothek scheitert dann, typischerweise mit einem 403-Fehler. Nutzer meldeten das im [Oktober](https://github.com/travisvn/openai-edge-tts/issues/61) und [November 2026](https://github.com/travisvn/openai-edge-tts/issues/65). D
+- **openai-edge-tts wird am häufigsten mit wirklich lokalen, offline-fähigen Text-to-Speech-Engines verglichen, die ebenfalls einen OpenAI-kompatiblen Endpunkt bereitstellen – sein Hauptunterscheidungsmerkmal ist der Tausch echter Offline-Privatsphäre gegen die große mehrsprachige Stimmauswahl von Mic
+- Der aktuelle Code ordnet 11 OpenAI-Stimmennamen (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) Microsoft-Edge-Stimmen zu. Sie können auch jeden edge-tts-Stimmennamen direkt angeben, Standard ist `en-US-AvaNeural`. Deutsche Edge-TTS-Stimmen listet `/v1/voices` mit `languag
+- Das neueste Release von openai-edge-tts auf GitHub ist 2.0.0 vom 28. Dezember 2024, laut der [Releases-Seite des Projekts](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0). Der letzte Code-Commit stammt vom 1. Juli 2025. PromptQuorum hat diese Version nicht getestet.
+- Gibt es eine kostenlose Edge-TTS-API?
+- Microsoft dokumentiert keine kostenlose öffentliche API für die Vorlesen-Stimmen von Edge und nennt dafür kein Rate-Limit. Die Python-Bibliothek [edge-tts](https://github.com/rany2/edge-tts) (`pip install edge-tts`) ruft diesen Dienst auf, und openai-edge-tts verpackt sie in eine selbst gehostete HT
+- Darf ich openai-edge-tts kommerziell nutzen?
+- Prüfen Sie das vorher. Der Code steht unter GPL-3.0, doch laut [README](https://github.com/travisvn/openai-edge-tts#license) ist die vorgesehene Nutzung privat; Unternehmen oder nicht private Nutzer sollen den Autor kontaktieren. Das Audio stammt von Microsofts Vorlesen-Dienst, und das Projekt dokum
+- Warum liefert openai-edge-tts einen 403-Fehler?
+- Meist, weil die `edge-tts`-Bibliothek im Container veraltet ist, nachdem Microsoft seinen Dienst geändert hat. Aktualisieren Sie sie mit `docker exec -it openai-edge-tts pip install -U edge-tts` und starten Sie den Container neu, oder bauen Sie das Image neu. Siehe das [offene Issue](https://github.
+- Das maßgebliche Quellcode-Repository, README, Lizenz-Metadaten und Release Notes mit über 
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- openai-edge-tts Issue: 403-Fehler und edge-tts-Update
+- Nutzerbericht und Workaround vom Oktober 2026.
+- https://github.com/rany2/edge-tts/releases
+- Releases der Bibliothek edge-tts
+- Release Notes der Python-Bibliothek, von der openai-edge-tts abhängt.
+- Associe les noms de voix OpenAI (alloy, echo, fable, onyx, nova, shimmer et d’autres) à des voix edge-tts, ou permet de choisir directement n’importe quelle voix edge-tts
+-  étoiles GitHub et 343 forks au moment de cet avis
+- openai-edge-tts est un serveur API gratuit, open source (GPL-3.0), créé par travisvn, qui expose un point de terminaison `/v1/audio/speech` compatible OpenAI, mais qui redirige chaque requête vers les voix en ligne gratuites de Microsoft Edge via la bibliothèque edge-tts au lieu d\'exécuter un modèl
+-  étoiles GitHub à ce jour.
+-  étoiles GitHub et 343 forks au moment de cet avis
+-  étoiles GitHub et 343 forks au moment de cet avis
+- 1 juillet 2025 : derniers commits de code
+- Ajout du streaming SSE et de points de terminaison `models` et `voices` au format OpenAI, après le tag v2.0.0.
+- La v2.0.0 est la seule release taguée du projet ; le dernier commit de code date du 1 juillet 2025. Les images Docker Hub ont été publiées pour la dernière fois le [18 février 2026](https://hub.docker.com/r/travisvn/openai-edge-tts/tags). Consultez la [page des releases GitHub](https://github.com/tr
+- Association de voix : le code actuel associe 11 noms de voix OpenAI (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) à des voix edge-tts ; tout nom de voix edge-tts fonctionne aussi directement, la voix par défaut étant `en-US-AvaNeural`
+- Formats audio : mp3, opus, aac, flac, wav et pcm selon le README. Tout format autre que mp3 exige FFmpeg, absent de l’image Docker par défaut (utilisez le tag `latest-ffmpeg`) ; sans lui, vous recevez du mp3. Un correctif de la sortie pcm était encore une [pull request ouverte](https://github.com/tr
+- Streaming : le README documente des Server-Sent Events (SSE) avec segments audio en base64, mais un [ticket ouvert](https://github.com/travisvn/openai-edge-tts/issues/34) signale que ce mode renvoie une erreur, et les correctifs proposés ne sont pas fusionnés. PromptQuorum ne l’a pas testé
+- Vitesse : le README indique 0,25x à 4,0x, mais le [code actuel](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py) n’applique que les valeurs jusqu’à 2,0 et revient à la vitesse normale au-delà
+- Démarrage rapide via Docker : `docker run -d -p 5050:5050 -e API_KEY=your_api_key_here -e PORT=5050 travisvn/openai-edge-tts:latest`. Une configuration docker-compose avec support FFmpeg optionnel et un chemin d\'installation direct Python/pip sont également documentés dans le README — vérifiez les 
+- Voix en ligne de Microsoft Edge, nombreuses langues
+- MIT (dépôt archivé) / GPL-3.0 (successeur)
+- Si envoyer du texte à Microsoft est acceptable pour votre cas d\'usage et que vous voulez un large éventail de voix sans coût de calcul local, openai-edge-tts est la voie la plus simple. Si la synthèse doit rester entièrement sur du matériel que vous contrôlez, Piper TTS (ou un autre moteur véritabl
+- voulez un large choix de voix multilingues sans télécharger ni gérer des fichiers de modèles vocaux locaux séparés
+- Usage commercial à vérifier d’abord : la GPL-3.0 couvre le code, mais le README précise que l’usage prévu est personnel et demande aux entreprises ou usages non personnels de contacter l’auteur ; les voix proviennent du service de Microsoft
+- Erreur 5 : Compter sur une ancienne image
+- Microsoft modifie parfois son service, et une bibliothèque `edge-tts` obsolète échoue alors, généralement avec une erreur 403. Des utilisateurs l’ont signalé en [octobre](https://github.com/travisvn/openai-edge-tts/issues/61) et en [novembre 2026](https://github.com/travisvn/openai-edge-tts/issues/6
+- **openai-edge-tts est le plus souvent comparé à des moteurs text-to-speech véritablement locaux et hors ligne qui exposent aussi un point de terminaison compatible OpenAI — son principal facteur de différenciation est d\'échanger une véritable confidentialité hors ligne contre le large choix de voix
+- Le code actuel associe 11 noms de voix OpenAI (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) à des voix Microsoft Edge. Vous pouvez aussi indiquer directement tout nom de voix edge-tts ; la voix par défaut est `en-US-AvaNeural`. `/v1/voices` avec `language=fr-FR` liste le
+- La dernière release d’openai-edge-tts sur GitHub est la 2.0.0, publiée le 28 décembre 2024, selon la [page des Releases du projet](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0). Le dernier commit de code date du 1 juillet 2025. PromptQuorum n’a pas testé cette version.
+- Existe-t-il une API Edge TTS gratuite ?
+- Microsoft ne documente aucune API publique gratuite pour les voix « Lire à voix haute » d’Edge et ne publie pas de limite de débit. La bibliothèque Python [edge-tts](https://github.com/rany2/edge-tts) (`pip install edge-tts`) appelle ce service, et openai-edge-tts l’enveloppe dans une API HTTP que v
+- Puis-je utiliser openai-edge-tts à des fins commerciales ?
+- Vérifiez d’abord. Le code est sous GPL-3.0, mais le [README](https://github.com/travisvn/openai-edge-tts#license) indique que l’usage prévu est personnel et demande aux entreprises ou usages non personnels de contacter l’auteur. L’audio provient du service « Lire à voix haute » de Microsoft, et le p
+- Pourquoi openai-edge-tts renvoie-t-il une erreur 403 ?
+- Le plus souvent parce que la bibliothèque `edge-tts` du conteneur est obsolète après un changement du service de Microsoft. Mettez-la à jour avec `docker exec -it openai-edge-tts pip install -U edge-tts`, puis redémarrez le conteneur, ou reconstruisez l’image. Voir le [ticket ouvert](https://github.
+- Le dépôt de code source canonique, le README, les métadonnées de licence et les notes de version, avec plus de 
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- Ticket openai-edge-tts : erreurs 403 et mise à jour d’edge-tts
+- Signalement d’un utilisateur et contournement, octobre 2026.
+- https://github.com/rany2/edge-tts/releases
+- Releases de la bibliothèque edge-tts
+- Notes de version de la bibliothèque Python dont dépend openai-edge-tts.
+- OpenAIの音声名(alloy、echo、fable、onyx、nova、shimmerなど)をedge-ttsの音声にマッピング。任意のedge-tts音声を直接指定することも可能
+- v2.0.0タグの後に、SSEストリーミングとOpenAI形式の`models`・`voices`エンドポイントが追加されました。
+- タグ付きリリースはv2.0.0のみで、最後のコードコミットは2025年7月1日です。Docker Hubのイメージが最後に公開されたのは[2026年2月18日](https://hub.docker.com/r/travisvn/openai-edge-tts/tags)です。それ以降の情報は[GitHubのリリースページ](https://github.com/travisvn/openai-edge-tts/releases)で確認してください。
+- 音声マッピング:現行コードはOpenAIの音声名11種(alloy、ash、ballad、coral、echo、fable、nova、onyx、sage、shimmer、verse)をedge-ttsの音声に対応付けます。edge-ttsの音声名も直接使え、デフォルトは`en-US-AvaNeural`です
+- 音声フォーマット:README記載はmp3、opus、aac、flac、wav、pcm。mp3以外にはFFmpegが必要ですが、標準のDockerイメージには含まれません(`latest-ffmpeg`タグを使用)。FFmpegがない場合はmp3が返ります。pcm出力の修正はまだ[未マージのプルリクエスト](https://github.com/travisvn/openai-edge-tts/pull/63)です
+- ストリーミング:READMEにはbase64音声チャンクのServer-Sent Events(SSE)が記載されていますが、このモードがエラーになるという[未解決のIssue](https://github.com/travisvn/openai-edge-tts/issues/34)があり、修正案はマージされていません。PromptQuorumは未検証です
+- 速度制御:READMEは0.25倍〜4.0倍としていますが、[現行コード](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py)が反映するのは2.0倍までで、それを超えると通常速度になります
+- Dockerでのクイックスタート:`docker run -d -p 5050:5050 -e API_KEY=your_api_key_here -e PORT=5050 travisvn/openai-edge-tts:latest`。オプションのFFmpeg対応を含むdocker-composeセットアップと、直接のPython/pipインストール手順もREADMEに記載されています。インストール手順はリリースごとに変わる可能性があるため、実行前にGitHubで最新のコマンドを確認してください。 サーバーはすべてのネットワークインターフェースで待ち受けるため、ポート5050を公開する前に
+- Microsoft Edgeのオンライン音声、多言語対応
+- MIT(旧リポジトリ) / GPL-3.0(後継)
+- あなたのユースケースにとってMicrosoftへのテキスト送信が許容範囲で、ローカル計算コストなしに幅広い音声を求めるなら、openai-edge-ttsの方がシンプルです。合成処理を完全に自分の管理下のハードウェア内に留める必要があるなら、Piper TTS(または他の真にローカルなエンジン)が正しい選択であり、このツールではありません。
+- 別々のローカル音声モデルファイルをダウンロード・管理せずに、多言語音声を幅広く使いたい
+- 商用利用は事前確認が必要:GPL-3.0はコードに適用されますが、READMEは想定利用を個人利用とし、企業や個人以外の利用者には作者への連絡を求めています。音声自体はMicrosoftのサービスから提供されます
+- Microsoftはサービスを変更することがあり、古い`edge-tts`ライブラリは多くの場合403エラーで失敗します。利用者から[2026年10月](https://github.com/travisvn/openai-edge-tts/issues/61)と[11月](https://github.com/travisvn/openai-edge-tts/issues/65)に報告があります。Docker Hubの`latest`イメージは2026年2月18日公開で、10月のエラーに対応した[edge-tts 7.3.0](https://github.com/rany2/edge-tt
+- **openai-edge-ttsは、同じくOpenAI互換エンドポイントを公開する真にローカルでオフラインのテキスト音声変換エンジンと比較されることが最も多く、その主な差別化要因は、真にオフラインのプライバシーを、ローカル計算コストゼロでMicrosoft Edgeの幅広い多言語音声と引き換えにしている点です。**
+- 現行コードはOpenAIの音声名11種(alloy、ash、ballad、coral、echo、fable、nova、onyx、sage、shimmer、verse)をMicrosoft Edgeの音声に対応付けます。edge-ttsの音声名を直接指定することもでき、デフォルトは`en-US-AvaNeural`です。日本語の音声は`/v1/voices`に`language=ja-JP`を指定すると一覧表示でき、サンプルは[tts.travisvn.com](https://tts.travisvn.com)で聴けます。
+- [プロジェクトのReleasesページ](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0)によると、openai-edge-ttsの最新リリースは2024年12月28日公開の2.0.0です。最後のコードコミットは2025年7月1日です。PromptQuorumはこのバージョンをテストしていません。
+- MicrosoftはEdgeの読み上げ音声向けの無料公開APIを文書化しておらず、レート制限も公表していません。Pythonライブラリの[edge-tts](https://github.com/rany2/edge-tts)(`pip install edge-tts`)がこのサービスを呼び出し、openai-edge-ttsはそれをOpenAI形式の`/v1/audio/speech`を持つセルフホストのHTTP APIにします。利用できることは保証されません。ライブラリのコマンドラインでは、音量とピッチの指定や字幕ファイルの出力もできます。
+- openai-edge-ttsは商用利用できますか?
+- 利用前に確認してください。コードはGPL-3.0ですが、[README](https://github.com/travisvn/openai-edge-tts#license)は想定利用を個人利用とし、企業や個人以外の利用者には作者への連絡を求めています。音声はMicrosoftの読み上げサービスから提供され、商用利用についてのMicrosoftの許可はプロジェクトに記載されていません。商用にはMicrosoftの公式サービスAzure AI Speechがあります。これは法的助言ではありません。
+- openai-edge-ttsで403エラーが出るのはなぜですか?
+- 多くは、Microsoftがサービスを変更した後、コンテナ内の`edge-tts`ライブラリが古いままになっているためです。`docker exec -it openai-edge-tts pip install -U edge-tts`で更新してコンテナを再起動するか、イメージを再ビルドしてください。[未解決のIssue](https://github.com/travisvn/openai-edge-tts/issues/65)も参照してください。PromptQuorumはこの対処法を検証していません。
+- 公式のソースコードリポジトリ、README、ライセンスメタデータ、リリースノート。スター
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- openai-edge-ttsのIssue:403エラーとedge-ttsの更新
+- https://github.com/rany2/edge-tts/releases
+- openai-edge-ttsが依存するPythonライブラリのリリースノート。
+- 将 OpenAI 语音名称(alloy、echo、fable、onyx、nova、shimmer 等)映射到 edge-tts 语音,也可直接选择任意 edge-tts 语音
+- openai-edge-tts 是由开发者 travisvn 创建的免费开源(GPL-3.0)API 服务器,暴露兼容 OpenAI 的 `/v1/audio/speech` 端点,但它不运行本地语音模型,而是通过 edge-tts 库将每个请求代理到 Microsoft Edge 的免费在线语音,截至本评测已有超过 
+- 在 v2.0.0 标签之后新增了 SSE 流式传输以及 OpenAI 风格的 `models` 和 `voices` 端点。
+- v2.0.0 是该项目唯一打标签的发布版本;最后一次代码提交为 2025年7月1日。Docker Hub 镜像最后一次推送是 [2026年2月18日](https://hub.docker.com/r/travisvn/openai-edge-tts/tags)。更新内容请查看 [GitHub 发布页面](https://github.com/travisvn/openai-edge-tts/releases)。
+- 语音映射:当前代码将 11 个 OpenAI 语音名称(alloy、ash、ballad、coral、echo、fable、nova、onyx、sage、shimmer、verse)映射到 edge-tts 语音;也可直接使用任意 edge-tts 语音名称,默认值为 `en-US-AvaNeural`
+- 音频格式:README 列出 mp3、opus、aac、flac、wav 和 pcm。mp3 以外的格式需要 FFmpeg,而默认 Docker 镜像不含(请用 `latest-ffmpeg` 标签);没有 FFmpeg 时返回 mp3。pcm 输出的修复仍是[未合并的拉取请求](https://github.com/travisvn/openai-edge-tts/pull/63)
+- 流式传输:README 记载了带 base64 音频块的 Server-Sent Events(SSE),但有一个[未关闭的 Issue](https://github.com/travisvn/openai-edge-tts/issues/34)报告该模式返回错误,提出的修复尚未合并。PromptQuorum 未测试此功能
+- 速度控制:README 标明 0.25 倍到 4.0 倍,但[当前代码](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py)只处理不超过 2.0 倍的值,超过则回到正常速度
+- Docker 快速开始:`docker run -d -p 5050:5050 -e API_KEY=your_api_key_here -e PORT=5050 travisvn/openai-edge-tts:latest`。README 中还记录了带可选 FFmpeg 支持的 docker-compose 配置,以及直接的 Python/pip 安装方式——运行前请在 GitHub 上核实当前命令,因为安装说明可能会随版本变化。 服务器监听所有网络接口,开放 5050 端口前请更换占位的 `API_KEY`。如需 mp3 以外的格式,请使用 `latest-ffmpeg` 镜像标签。
+- Microsoft Edge 的在线语音,覆盖多种语言
+- MIT(已归档仓库) / GPL-3.0(后继项目)
+- 如果向 Microsoft 发送文本对你的场景可以接受,并且你想要不产生本地计算成本、种类丰富的语音,openai-edge-tts 是更简单的路径。如果合成必须完全留在你掌控的硬件上,正确的选择是 Piper TTS(或其他真正本地的引擎),而不是这个工具。
+- 想要种类丰富的多语言语音,而不必下载和管理各自独立的本地语音模型文件
+- 商业使用须先核实:GPL-3.0 适用于代码,但 README 称预期用途为个人使用,并要求企业或非个人用户联系作者;语音本身来自微软的服务
+- 微软会不时调整其服务,过时的 `edge-tts` 库随即失败,通常报 403 错误。用户在 [2026年10月](https://github.com/travisvn/openai-edge-tts/issues/61)和 [11月](https://github.com/travisvn/openai-edge-tts/issues/65)报告过。Docker Hub 的 `latest` 镜像推送于 2026年2月18日,早于解决 10 月错误的 [edge-tts 7.3.0](https://github.com/rany2/edge-tts/releases)。请从源码重新构建镜
+- **openai-edge-tts 最常与那些同样暴露兼容 OpenAI 端点的、真正本地/离线的文本转语音引擎进行比较——它的主要差异点是:以牺牲真正的离线隐私为代价,换取零本地计算成本下 Microsoft Edge 更广泛的语音选择。**
+- 当前代码将 11 个 OpenAI 语音名称(alloy、ash、ballad、coral、echo、fable、nova、onyx、sage、shimmer、verse)映射到 Microsoft Edge 语音。也可直接传入任意 edge-tts 语音名称,默认值为 `en-US-AvaNeural`。用 `/v1/voices` 加 `language=zh-CN` 可列出中文语音,试听样本见 [tts.travisvn.com](https://tts.travisvn.com)。
+- 根据项目的 [Releases 页面](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0),openai-edge-tts 在 GitHub 上的最新版本为 2.0.0,发布于 2024年12月28日。最后一次代码提交日期为 2025年7月1日。PromptQuorum 未测试此版本。
+- 微软没有为 Edge「大声朗读」语音提供有文档的免费公开 API,也未公布其速率限制。Python 库 [edge-tts](https://github.com/rany2/edge-tts)(`pip install edge-tts`)调用该服务,openai-edge-tts 将其封装为可自托管的 HTTP API,提供 OpenAI 风格的 `/v1/audio/speech` 端点。可用性没有保证。该库的命令行还可以调节音量和音调,并生成字幕文件。
+- 使用前请先核实。代码为 GPL-3.0,但 [README](https://github.com/travisvn/openai-edge-tts#license) 称预期用途为个人使用,并要求企业或非个人用户联系作者。音频来自微软的「大声朗读」服务,项目未记载微软对商业使用的任何许可。商用可考虑微软的官方服务 Azure AI Speech。本内容不构成法律意见。
+- 为什么 openai-edge-tts 返回 403 错误?
+- 通常是因为微软调整服务后,容器内的 `edge-tts` 库已过时。用 `docker exec -it openai-edge-tts pip install -U edge-tts` 更新后重启容器,或重新构建镜像。参见[未关闭的 Issue](https://github.com/travisvn/openai-edge-tts/issues/65)。PromptQuorum 未测试此解决办法。
+- 权威的源代码仓库、README、许可元数据和发布说明,星标超过 
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- openai-edge-tts Issue:403 错误与 edge-tts 更新
+- https://github.com/rany2/edge-tts/releases
+- openai-edge-tts 所依赖的 Python 库的发布说明。
+- Asigna nombres de voz de OpenAI (alloy, echo, fable, onyx, nova, shimmer y otros) a voces de edge-tts, o permite elegir directamente cualquier voz de edge-tts
+-  estrellas y 343 forks en GitHub al momento de esta reseña
+-  estrellas y 343 forks en GitHub al momento de esta reseña
+-  estrellas y 343 forks en GitHub al momento de esta reseña
+- 1 de julio de 2025: últimos commits de código
+- Añadieron streaming SSE y endpoints `models` y `voices` al estilo de OpenAI, después de la etiqueta v2.0.0.
+- v2.0.0 es la única release etiquetada del proyecto; el último commit de código es del 1 de julio de 2025. Las imágenes de Docker Hub se publicaron por última vez el [18 de febrero de 2026](https://hub.docker.com/r/travisvn/openai-edge-tts/tags). Consulta la [página de releases de GitHub](https://git
+- Asignación de voces: el código actual asigna 11 nombres de voz de OpenAI (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) a voces de edge-tts; cualquier nombre de voz de edge-tts funciona también directamente, y la predeterminada es `en-US-AvaNeural`
+- Formatos de audio: mp3, opus, aac, flac, wav y pcm según el README. Todo lo que no sea mp3 necesita FFmpeg, que la imagen Docker predeterminada no incluye (usa la etiqueta `latest-ffmpeg`); sin él recibes mp3. La corrección de la salida pcm seguía en una [pull request abierta](https://github.com/tra
+- Streaming: el README documenta Server-Sent Events (SSE) con fragmentos de audio en base64, pero una [incidencia abierta](https://github.com/travisvn/openai-edge-tts/issues/34) indica que este modo devuelve un error, y las correcciones propuestas no se han integrado. PromptQuorum no lo ha probado
+- Velocidad: el README indica de 0,25x a 4,0x, pero el [código actual](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py) solo aplica valores hasta 2,0 y por encima vuelve a la velocidad normal
+- Inicio rápido con Docker: `docker run -d -p 5050:5050 -e API_KEY=tu_clave_de_api -e PORT=5050 travisvn/openai-edge-tts:latest`. El README también documenta una configuración con docker-compose con soporte opcional de FFmpeg y una vía directa de instalación con Python/pip — verifica los comandos actu
+- Voces en línea de Microsoft Edge, muchos idiomas
+- MIT (repo archivado) / GPL-3.0 (sucesor)
+- Si enviar texto a Microsoft es aceptable para tu caso de uso y quieres una amplia gama de voces sin costo de cómputo local, openai-edge-tts es el camino más simple. Si la síntesis debe permanecer por completo en hardware que controlas, Piper TTS (u otro motor genuinamente local) es la opción correct
+- Quieres una amplia selección de voces y multilingües sin descargar ni gestionar archivos de modelos de voz locales por separado
+- El uso comercial requiere comprobación previa: GPL-3.0 cubre el código, pero el README indica que el uso previsto es personal y pide a empresas o usos no personales que contacten al autor; las voces proceden del servicio de Microsoft
+- Error 5: Esperar que una imagen antigua siga funcionando
+- Microsoft cambia su servicio de vez en cuando, y una biblioteca `edge-tts` desactualizada falla entonces, normalmente con un error 403. Los usuarios lo reportaron en [octubre](https://github.com/travisvn/openai-edge-tts/issues/61) y [noviembre de 2026](https://github.com/travisvn/openai-edge-tts/iss
+- **openai-edge-tts se compara más a menudo con motores de texto a voz genuinamente locales y sin conexión que también exponen un endpoint compatible con OpenAI — su principal diferencia es intercambiar la privacidad total sin conexión por la amplia selección de voces multilingües de Microsoft Edge a 
+- El código actual asigna 11 nombres de voz de OpenAI (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) a voces de Microsoft Edge. También puedes indicar directamente cualquier nombre de voz de edge-tts; la predeterminada es `en-US-AvaNeural`. `/v1/voices` con `language=es-ES`
+- La última release de openai-edge-tts en GitHub es la 2.0.0, publicada el 28 de diciembre de 2024, según la [página de Releases del proyecto](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0). El último commit de código es del 1 de julio de 2025. PromptQuorum no ha probado esta versión
+- ¿Existe una API gratuita de Edge TTS?
+- Microsoft no documenta ninguna API pública gratuita para las voces de lectura en voz alta de Edge ni publica un límite de solicitudes. La biblioteca de Python [edge-tts](https://github.com/rany2/edge-tts) (`pip install edge-tts`) llama a ese servicio, y openai-edge-tts la envuelve en una API HTTP qu
+- ¿Puedo usar openai-edge-tts con fines comerciales?
+- Compruébalo antes. El código es GPL-3.0, pero el [README](https://github.com/travisvn/openai-edge-tts#license) indica que el uso previsto es personal y pide a empresas o usos no personales que contacten al autor. El audio procede del servicio de lectura en voz alta de Microsoft, y el proyecto no doc
+- ¿Por qué openai-edge-tts devuelve un error 403?
+- Normalmente porque la biblioteca `edge-tts` del contenedor quedó desactualizada tras un cambio en el servicio de Microsoft. Actualízala con `docker exec -it openai-edge-tts pip install -U edge-tts` y reinicia el contenedor, o reconstruye la imagen. Consulta la [incidencia abierta](https://github.com
+- El repositorio de código fuente canónico, el README, los metadatos de licencia y las notas de versión, con más de 
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- Incidencia de openai-edge-tts: errores 403 y actualización de edge-tts
+- Informe de un usuario y solución provisional, octubre de 2026.
+- https://github.com/rany2/edge-tts/releases
+- Releases de la biblioteca edge-tts
+- Notas de versión de la biblioteca de Python de la que depende openai-edge-tts.
+- Mapeia nomes de voz da OpenAI (alloy, echo, fable, onyx, nova, shimmer e outros) para vozes do edge-tts, ou permite escolher diretamente qualquer voz do edge-tts
+-  estrelas e 343 forks no GitHub no momento desta análise
+-  estrelas e 343 forks no GitHub no momento desta análise
+-  estrelas e 343 forks no GitHub no momento desta análise
+- 1 de julho de 2025: últimos commits de código
+- Adicionaram streaming SSE e endpoints `models` e `voices` no estilo da OpenAI, depois da tag v2.0.0.
+- A v2.0.0 é a única release com tag do projeto; o último commit de código é de 1 de julho de 2025. As imagens no Docker Hub foram publicadas pela última vez em [18 de fevereiro de 2026](https://hub.docker.com/r/travisvn/openai-edge-tts/tags). Consulte a [página de releases do GitHub](https://github.c
+- Mapeamento de vozes: o código atual mapeia 11 nomes de voz da OpenAI (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) para vozes do edge-tts; qualquer nome de voz do edge-tts também funciona diretamente, e o padrão é `en-US-AvaNeural`
+- Formatos de áudio: mp3, opus, aac, flac, wav e pcm, segundo o README. Tudo além de mp3 precisa do FFmpeg, que a imagem Docker padrão não inclui (use a tag `latest-ffmpeg`); sem ele você recebe mp3. A correção da saída pcm ainda era um [pull request aberto](https://github.com/travisvn/openai-edge-tts
+- Streaming: o README documenta Server-Sent Events (SSE) com trechos de áudio em base64, mas uma [issue aberta](https://github.com/travisvn/openai-edge-tts/issues/34) relata que esse modo retorna um erro, e as correções propostas não foram incorporadas. A PromptQuorum não testou
+- Velocidade: o README informa de 0,25x a 4,0x, mas o [código atual](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py) só aplica valores até 2,0 e, acima disso, volta à velocidade normal
+- Início rápido via Docker: `docker run -d -p 5050:5050 -e API_KEY=sua_chave_de_api -e PORT=5050 travisvn/openai-edge-tts:latest`. Uma configuração com docker-compose com suporte opcional a FFmpeg e um caminho de instalação direta via Python/pip também estão documentados no README — verifique os coman
+- Vozes on-line do Microsoft Edge, muitos idiomas
+- MIT (repo arquivado) / GPL-3.0 (sucessor)
+- Se enviar texto para a Microsoft for aceitável para o seu caso de uso e você quiser uma ampla variedade de vozes sem custo de computação local, o openai-edge-tts é o caminho mais simples. Se a síntese precisar ficar inteiramente em um hardware que você controla, o Piper TTS (ou outro motor genuiname
+- Quer uma ampla seleção de vozes e multilíngues sem baixar e gerenciar arquivos de modelo de voz locais separados
+- O uso comercial exige verificação prévia: a GPL-3.0 cobre o código, mas o README diz que o uso pretendido é pessoal e pede que empresas ou usos não pessoais contatem o autor; as vozes vêm do serviço da Microsoft
+- Erro 5: Esperar que uma imagem antiga continue funcionando
+- A Microsoft altera o serviço de tempos em tempos, e uma biblioteca `edge-tts` desatualizada passa a falhar, normalmente com erro 403. Usuários relataram isso em [outubro](https://github.com/travisvn/openai-edge-tts/issues/61) e [novembro de 2026](https://github.com/travisvn/openai-edge-tts/issues/65
+- **O openai-edge-tts é mais frequentemente comparado a motores de texto para voz genuinamente locais e offline que também expõem um endpoint compatível com a OpenAI — seu principal diferencial é trocar a privacidade offline total pela ampla seleção de vozes multilíngues do Microsoft Edge, a custo zer
+- O código atual mapeia 11 nomes de voz da OpenAI (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse) para vozes do Microsoft Edge. Você também pode informar diretamente qualquer nome de voz do edge-tts; o padrão é `en-US-AvaNeural`. `/v1/voices` com `language=pt-BR` lista as vo
+- A release mais recente do openai-edge-tts no GitHub é a 2.0.0, publicada em 28 de dezembro de 2024, segundo a [página de Releases do projeto](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0). O último commit de código é de 1 de julho de 2025. A PromptQuorum não testou esta versão.
+- Existe uma API gratuita do Edge TTS?
+- A Microsoft não documenta nenhuma API pública gratuita para as vozes de leitura em voz alta do Edge nem publica um limite de requisições. A biblioteca Python [edge-tts](https://github.com/rany2/edge-tts) (`pip install edge-tts`) chama esse serviço, e o openai-edge-tts a encapsula em uma API HTTP que
+- Posso usar o openai-edge-tts para fins comerciais?
+- Verifique antes. O código é GPL-3.0, mas o [README](https://github.com/travisvn/openai-edge-tts#license) diz que o uso pretendido é pessoal e pede que empresas ou usos não pessoais contatem o autor. O áudio vem do serviço de leitura em voz alta da Microsoft, e o projeto não documenta nenhuma permiss
+- Por que o openai-edge-tts retorna erro 403?
+- Geralmente porque a biblioteca `edge-tts` do contêiner ficou desatualizada após uma mudança no serviço da Microsoft. Atualize com `docker exec -it openai-edge-tts pip install -U edge-tts` e reinicie o contêiner, ou reconstrua a imagem. Veja a [issue aberta](https://github.com/travisvn/openai-edge-tt
+- O repositório de código-fonte canônico, README, metadados de licença e notas de lançamento, com mais de 
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- Issue do openai-edge-tts: erros 403 e atualização do edge-tts
+- Relato de usuário e solução provisória, outubro de 2026.
+- https://github.com/rany2/edge-tts/releases
+- Releases da biblioteca edge-tts
+- Notas de versão da biblioteca Python da qual o openai-edge-tts depende.
+- يربط أسماء أصوات OpenAI (alloy وecho وfable وonyx وnova وshimmer وغيرها) بأصوات edge-tts، أو يتيح اختيار أي صوت من edge-tts مباشرة
+-  نجمة على GitHub و343 تفرعًا وقت كتابة هذه المراجعة
+-  نجمة على GitHub و343 تفرعًا وقت كتابة هذه المراجعة
+-  نجمة على GitHub و343 تفرعًا وقت كتابة هذه المراجعة
+- 1 يوليو 2025: أحدث تعديلات الكود
+- أضافت بث SSE ونقطتي `models` و`voices` بأسلوب OpenAI، بعد وسم v2.0.0.
+- v2.0.0 هو الإصدار الموسَّم الوحيد للمشروع، وآخر commit للكود يعود إلى 1 يوليو 2025. ونُشرت صور Docker Hub آخر مرة في [18 فبراير 2026](https://hub.docker.com/r/travisvn/openai-edge-tts/tags). راجع [صفحة إصدارات GitHub](https://github.com/travisvn/openai-edge-tts/releases) لأي جديد.
+- ربط الأصوات: يربط الكود الحالي 11 اسم صوت من OpenAI (alloy وash وballad وcoral وecho وfable وnova وonyx وsage وshimmer وverse) بأصوات edge-tts؛ ويعمل أي اسم صوت من edge-tts مباشرة أيضًا، والصوت الافتراضي `en-US-AvaNeural`
+- صيغ الصوت: mp3 وopus وaac وflac وwav وpcm وفق README. تحتاج كل صيغة غير mp3 إلى FFmpeg، وصورة Docker الافتراضية لا تتضمنه (استخدم الوسم `latest-ffmpeg`)؛ وبدونه تحصل على mp3. وكان إصلاح إخراج pcm لا يزال [طلب سحب مفتوحًا](https://github.com/travisvn/openai-edge-tts/pull/63)
+- البث: يوثّق README أحداث SSE بمقاطع صوتية base64، لكن [مشكلة مفتوحة](https://github.com/travisvn/openai-edge-tts/issues/34) تفيد بأن هذا الوضع يُرجع خطأ، ولم تُدمج الإصلاحات المقترحة. لم تختبر PromptQuorum ذلك
+- السرعة: يذكر README من 0.25x إلى 4.0x، لكن [الكود الحالي](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py) لا يطبّق إلا القيم حتى 2.0 ويعود إلى السرعة العادية فوق ذلك
+- بداية سريعة عبر Docker: `docker run -d -p 5050:5050 -e API_KEY=your_api_key_here -e PORT=5050 travisvn/openai-edge-tts:latest`. يوثّق ملف README أيضًا إعداد docker-compose مع دعم اختياري لـ FFmpeg، ومسار تثبيت مباشر عبر Python/pip — تحقق من الأوامر الحالية على GitHub قبل تشغيلها، لأن تعليمات التثبيت
+- أصوات Microsoft Edge عبر الإنترنت، بلغات عديدة
+- MIT (مستودع مؤرشف) / GPL-3.0 (الخلف)
+- إذا كان إرسال النص إلى Microsoft مقبولًا لحالة استخدامك وتريد مجموعة واسعة من الأصوات بلا تكلفة حوسبة محلية، فـ openai-edge-tts هو المسار الأبسط. أما إذا وجب أن يبقى التركيب بالكامل على جهاز تتحكم فيه، فـ Piper TTS (أو محرك محلي حقيقي آخر) هو الخيار الصحيح، لا هذه الأداة.
+- تريد مجموعة واسعة من الأصوات ومتعددة اللغات دون تنزيل وإدارة ملفات نماذج أصوات محلية منفصلة
+- تحقّق قبل الاستخدام التجاري: تشمل GPL-3.0 الكود، لكن README ينص على أن الاستخدام المقصود شخصي ويطلب من المؤسسات والاستخدامات غير الشخصية التواصل مع المؤلف؛ أما الأصوات نفسها فتأتي من خدمة Microsoft
+- خطأ 5: توقّع استمرار عمل صورة قديمة
+- تغيّر Microsoft خدمتها من حين لآخر، فتفشل مكتبة `edge-tts` القديمة، عادةً بخطأ 403. أبلغ مستخدمون عن ذلك في [أكتوبر](https://github.com/travisvn/openai-edge-tts/issues/61) و[نوفمبر 2026](https://github.com/travisvn/openai-edge-tts/issues/65). ونُشرت صورة `latest` على Docker Hub في 18 فبراير 2026، قب
+- **يُقارَن openai-edge-tts غالبًا بمحركات تحويل نص إلى كلام محلية حقًا وتعمل دون اتصال والتي توفّر أيضًا نقطة نهاية متوافقة مع OpenAI — أبرز ما يميزه هو التنازل عن الخصوصية الكاملة دون اتصال مقابل مجموعة أصوات Microsoft Edge الأوسع بتكلفة حوسبة محلية صفرية.**
+- يربط الكود الحالي 11 اسم صوت من OpenAI (alloy وash وballad وcoral وecho وfable وnova وonyx وsage وshimmer وverse) بأصوات Microsoft Edge. ويمكنك تمرير أي اسم صوت من edge-tts مباشرة، والافتراضي `en-US-AvaNeural`. يعرض `/v1/voices` مع `language=ar-SA` الأصوات العربية، وتجد عينات على [tts.travisvn.com](
+- أحدث إصدار من openai-edge-tts على GitHub هو 2.0.0، نُشر في 28 ديسمبر 2024، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0). ويعود آخر commit للكود إلى 1 يوليو 2025. لم تختبر PromptQuorum هذا الإصدار.
+- هل توجد واجهة Edge TTS مجانية؟
+- لا توثّق Microsoft أي واجهة برمجية عامة مجانية لأصوات القراءة بصوت عالٍ في Edge ولا تنشر حدًا للطلبات. تستدعي مكتبة Python ‏[edge-tts](https://github.com/rany2/edge-tts) (`pip install edge-tts`) هذه الخدمة، ويغلّفها openai-edge-tts في واجهة HTTP تستضيفها بنفسك بنقطة `/v1/audio/speech` بأسلوب OpenAI.
+- هل يمكنني استخدام openai-edge-tts لأغراض تجارية؟
+- تحقّق أولًا. الكود مرخّص بـ GPL-3.0، لكن [README](https://github.com/travisvn/openai-edge-tts#license) ينص على أن الاستخدام المقصود شخصي ويطلب من المؤسسات والاستخدامات غير الشخصية التواصل مع المؤلف. يأتي الصوت من خدمة القراءة بصوت عالٍ من Microsoft، ولا يوثّق المشروع أي إذن منها بالاستخدام التجاري. 
+- لماذا يُرجع openai-edge-tts خطأ 403؟
+- غالبًا لأن مكتبة `edge-tts` داخل الحاوية أصبحت قديمة بعد تغيير Microsoft لخدمتها. حدّثها بالأمر `docker exec -it openai-edge-tts pip install -U edge-tts` ثم أعد تشغيل الحاوية، أو أعد بناء الصورة. انظر [المشكلة المفتوحة](https://github.com/travisvn/openai-edge-tts/issues/65). لم تختبر PromptQuorum هذ
+- المستودع المصدري الرسمي، وملف README، والبيانات الوصفية للترخيص، وملاحظات الإصدارات، بأكثر من 
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- مشكلة في openai-edge-tts: أخطاء 403 وتحديث edge-tts
+- بلاغ مستخدم وحل مؤقت، أكتوبر 2026.
+- https://github.com/rany2/edge-tts/releases
+- ملاحظات إصدار مكتبة Python التي يعتمد عليها openai-edge-tts.
+- OpenAI 음성 이름(alloy, echo, fable, onyx, nova, shimmer 등)을 edge-tts 음성에 매핑하거나 edge-tts 음성을 직접 선택할 수 있습니다
+- 규모: 이 리뷰 작성 시점 기준 GitHub 스타 
+- v2.0.0 태그 이후 SSE 스트리밍과 OpenAI 방식의 `models`, `voices` 엔드포인트가 추가되었습니다.
+- 태그가 붙은 릴리스는 v2.0.0뿐이며 마지막 코드 커밋은 2025년 7월 1일입니다. Docker Hub 이미지는 [2026년 2월 18일](https://hub.docker.com/r/travisvn/openai-edge-tts/tags)에 마지막으로 게시되었습니다. 이후 소식은 [GitHub 릴리스 페이지](https://github.com/travisvn/openai-edge-tts/releases)에서 확인하십시오.
+- 음성 매핑: 현재 코드는 OpenAI 음성 이름 11개(alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse)를 edge-tts 음성에 매핑합니다. edge-tts 음성 이름도 그대로 사용할 수 있으며 기본값은 `en-US-AvaNeural`입니다
+- 오디오 형식: README는 mp3, opus, aac, flac, wav, pcm을 명시합니다. mp3 외의 형식에는 FFmpeg가 필요한데 기본 Docker 이미지에는 없습니다(`latest-ffmpeg` 태그 사용). FFmpeg가 없으면 mp3가 반환됩니다. pcm 출력 수정은 아직 [열린 풀 리퀘스트](https://github.com/travisvn/openai-edge-tts/pull/63)였습니다
+- 스트리밍: README는 base64 오디오 청크를 보내는 SSE를 설명하지만, 이 모드가 오류를 반환한다는 [열린 이슈](https://github.com/travisvn/openai-edge-tts/issues/34)가 있고 제안된 수정은 병합되지 않았습니다. PromptQuorum은 테스트하지 않았습니다
+- 속도 조절: README는 0.25x~4.0x라고 하지만 [현재 코드](https://github.com/travisvn/openai-edge-tts/blob/main/app/tts_handler.py)는 2.0 이하만 적용하고 그보다 크면 기본 속도로 돌아갑니다
+- Docker를 통한 빠른 시작: `docker run -d -p 5050:5050 -e API_KEY=your_api_key_here -e PORT=5050 travisvn/openai-edge-tts:latest`. 선택적 FFmpeg 지원이 있는 docker-compose 설정과 Python/pip 직접 설치 경로도 README에 문서화되어 있습니다 — 설치 지침은 릴리스마다 변경될 수 있으므로 실행하기 전에 GitHub에서 현재 명령어를 확인하세요. 서버는 모든 네트워크 인터페이스에서 대기하므로 5050 포트를 열기 전에 임시
+- Microsoft Edge의 온라인 음성, 다양한 언어
+- MIT(보관된 저장소) / GPL-3.0(후속)
+- 사용 사례에서 텍스트를 Microsoft로 보내는 것이 허용되고 로컬 컴퓨팅 비용 없이 다양한 음성을 원한다면, openai-edge-tts가 더 간단한 경로입니다. 합성이 반드시 사용자가 제어하는 하드웨어에 완전히 머물러야 한다면, Piper TTS(또는 진정으로 로컬인 다른 엔진)가 이 도구가 아닌 올바른 선택입니다.
+- 별도의 로컬 음성 모델 파일을 다운로드하고 관리하지 않고도 다국어 음성을 다양하게 원하는 경우
+- 상업적 사용은 먼저 확인해야 합니다. GPL-3.0은 코드에 적용되지만 README는 의도된 용도를 개인 사용으로 밝히고 기업이나 개인 외 사용자에게 저자에게 문의하라고 합니다. 음성 자체는 Microsoft 서비스에서 제공됩니다
+- 실수 5: 오래된 이미지가 계속 작동할 것으로 기대하기
+- Microsoft는 때때로 서비스를 변경하며, 오래된 `edge-tts` 라이브러리는 대개 403 오류를 내며 실패합니다. 사용자들이 [2026년 10월](https://github.com/travisvn/openai-edge-tts/issues/61)과 [11월](https://github.com/travisvn/openai-edge-tts/issues/65)에 보고했습니다. Docker Hub의 `latest` 이미지는 2026년 2월 18일에 게시되어, 10월 오류를 해결한 [edge-tts 7.3.0](https://gith
+- **openai-edge-tts는 OpenAI 호환 엔드포인트도 제공하는 진정한 로컬, 오프라인 텍스트 음성 변환 엔진과 가장 자주 비교됩니다 — 주요 차별점은 진정한 오프라인 프라이버시를 로컬 컴퓨팅 비용 없이 더 넓고 Microsoft Edge 음성 선택과 맞바꾼다는 점입니다.**
+- 현재 코드는 OpenAI 음성 이름 11개(alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse)를 Microsoft Edge 음성에 매핑합니다. edge-tts 음성 이름을 직접 지정할 수도 있으며 기본값은 `en-US-AvaNeural`입니다. 한국어 음성은 `/v1/voices`에 `language=ko-KR`을 지정해 확인하고, 샘플은 [tts.travisvn.com](https://tts.travisvn.com)에서 들을 수 있습니다.
+- [프로젝트 Releases 페이지](https://github.com/travisvn/openai-edge-tts/releases/tag/v2.0.0)에 따르면 GitHub의 openai-edge-tts 최신 릴리스는 2024년 12월 28일에 공개된 2.0.0입니다. 마지막 코드 커밋은 2025년 7월 1일입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Microsoft는 Edge 소리 내어 읽기 음성용 무료 공개 API를 문서화하지 않았고 요청 제한도 공개하지 않습니다. Python 라이브러리 [edge-tts](https://github.com/rany2/edge-tts)(`pip install edge-tts`)가 이 서비스를 호출하며, openai-edge-tts는 이를 OpenAI 방식의 `/v1/audio/speech` 엔드포인트를 갖춘 셀프호스팅 HTTP API로 감쌉니다. 가용성은 보장되지 않습니다. 라이브러리의 명령줄에서는 음량과 음높이를 조절하고 자막 파일도 만들
+- openai-edge-tts를 상업적으로 이용할 수 있나요?
+- 먼저 확인하십시오. 코드는 GPL-3.0이지만 [README](https://github.com/travisvn/openai-edge-tts#license)는 의도된 용도를 개인 사용으로 밝히고 기업이나 개인 외 사용자에게 저자에게 문의하라고 합니다. 오디오는 Microsoft의 소리 내어 읽기 서비스에서 오며, 프로젝트에는 상업적 이용에 대한 Microsoft의 허가가 문서화되어 있지 않습니다. 상업용으로는 Microsoft의 공식 서비스인 Azure AI Speech가 있습니다. 법률 자문이 아닙니다.
+- openai-edge-tts에서 403 오류가 나는 이유는 무엇인가요?
+- 대개 Microsoft가 서비스를 변경한 뒤 컨테이너의 `edge-tts` 라이브러리가 오래되었기 때문입니다. `docker exec -it openai-edge-tts pip install -U edge-tts`로 업데이트하고 컨테이너를 재시작하거나 이미지를 다시 빌드하십시오. [열린 이슈](https://github.com/travisvn/openai-edge-tts/issues/65)를 참고하십시오. PromptQuorum은 이 해결책을 테스트하지 않았습니다.
+- 개 이상의 스타를 보유한 공식 소스 코드 저장소, README, 라이선스 메타데이터, 릴리스 노트.
+- https://github.com/travisvn/openai-edge-tts/issues/61
+- openai-edge-tts 이슈: 403 오류와 edge-tts 업데이트
+- 2026년 10월 사용자 보고와 임시 해결책.
+- https://github.com/rany2/edge-tts/releases
+- openai-edge-tts가 의존하는 Python 라이브러리의 릴리스 노트.

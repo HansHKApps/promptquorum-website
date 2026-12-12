@@ -1644,7 +1644,7 @@
         "slug": "goose-review",
         "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
         "url": "/power-local-llm/goose-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -3008,7 +3008,7 @@
         "slug": "windsurf-review",
         "title": "Windsurf Review: From Codeium to a $2.4B Google Deal to Devin Desktop",
         "url": "/power-local-llm/windsurf-review",
-        "dateModified": "2026-10-17",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
     ],
@@ -3022,7 +3022,7 @@
         "slug": "windsurf-review",
         "title": "Windsurf Review: From Codeium to a $2.4B Google Deal to Devin Desktop",
         "url": "/power-local-llm/windsurf-review",
-        "dateModified": "2026-10-17",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -3270,7 +3270,7 @@
         "slug": "goose-review",
         "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
         "url": "/power-local-llm/goose-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -5499,10 +5499,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
+        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
+        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
+        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -5510,6 +5510,14 @@
         "slug": "openai-edge-tts-review",
         "title": "openai-edge-tts Review: A Free OpenAI-Compatible TTS Server",
         "url": "/power-local-llm/openai-edge-tts-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -5534,14 +5542,6 @@
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
         "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
-        "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
-        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
-        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
         "dateModified": "2026-11-19",
         "tier": "about"
       },
@@ -5607,6 +5607,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
+        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
+        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-tts-raspberry-pi",
         "title": "Best Local TTS Engine for Raspberry Pi (2026)",
         "url": "/power-local-llm/best-local-tts-raspberry-pi",
@@ -5619,14 +5627,6 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
-        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
-        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
-        "dateModified": "2026-11-19",
         "tier": "about"
       },
       {
@@ -5693,6 +5693,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
+        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
+        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "piper-tts-review",
         "title": "Piper TTS Review: Fast, Local Neural Text-to-Speech",
         "url": "/power-local-llm/piper-tts-review",
@@ -5749,14 +5757,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
-        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
-        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
-        "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "yovoice-review",
         "title": "YoVoice Review: Local Voice Cloning and Music Studio",
         "url": "/power-local-llm/yovoice-review",
@@ -5775,6 +5775,14 @@
         "title": "Bark TTS Review: Suno's MIT-Licensed Model for Laughter, Sighs, and Speech",
         "url": "/power-local-llm/bark-tts-review",
         "dateModified": "2026-09-06",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
+        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
+        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -5798,14 +5806,6 @@
         "slug": "best-local-tts-nvidia-gpu",
         "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
         "url": "/power-local-llm/best-local-tts-nvidia-gpu",
-        "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
-        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
-        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
         "dateModified": "2026-11-19",
         "tier": "about"
       },
@@ -5865,6 +5865,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
+        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
+        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "piper-vs-kokoro-tts",
         "title": "Piper vs Kokoro TTS (2026): Which Local Voice Engine Should You Use?",
         "url": "/power-local-llm/piper-vs-kokoro-tts",
@@ -5884,14 +5892,6 @@
         "slug": "kokoro-vs-elevenlabs",
         "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
         "url": "/power-local-llm/kokoro-vs-elevenlabs",
-        "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-tts-voice-cloning-piper-coqui-xtts",
-        "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
-        "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
         "dateModified": "2026-11-19",
         "tier": "about"
       },
@@ -5935,6 +5935,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ollama-vision-models-review",
+        "title": "Ollama Vision Models: How to Actually Run Image Models Locally",
+        "url": "/power-local-llm/ollama-vision-models-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "mlc-chat-review",
         "title": "MLC Chat Review: The Mobile App Built on MLC LLM, Assessed Honestly",
         "url": "/power-local-llm/mlc-chat-review",
@@ -5954,14 +5962,6 @@
         "slug": "llama-factory-review",
         "title": "LLaMA-Factory Review: Fine-Tune 100+ LLMs via Web UI",
         "url": "/power-local-llm/llama-factory-review",
-        "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ollama-vision-models-review",
-        "title": "Ollama Vision Models: How to Actually Run Image Models Locally",
-        "url": "/power-local-llm/ollama-vision-models-review",
         "dateModified": "2026-11-19",
         "tier": "about"
       },
@@ -6000,7 +6000,7 @@
         "slug": "ollama-vision-models-review",
         "title": "Ollama Vision Models: How to Actually Run Image Models Locally",
         "url": "/power-local-llm/ollama-vision-models-review",
-        "dateModified": "2026-11-19",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -7206,7 +7206,7 @@
         "slug": "stable-diffusion-review",
         "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
         "url": "/power-local-llm/stable-diffusion-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -7313,6 +7313,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stable-diffusion-review",
+        "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
+        "url": "/power-local-llm/stable-diffusion-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "stableswarmui-review",
         "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
         "url": "/power-local-llm/stableswarmui-review",
@@ -7358,14 +7366,6 @@
         "url": "/power-local-llm/local-ai-video-generation-vs-cloud",
         "dateModified": "2026-11-28",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "animatediff-video-generation-guide-2026",
-        "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
-        "url": "/power-local-llm/animatediff-video-generation-guide",
-        "dateModified": "2026-11-22",
-        "tier": "about"
       }
     ],
     "totalCount": 28,
@@ -7378,6 +7378,14 @@
         "slug": "automatic1111-review",
         "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
         "url": "/power-local-llm/automatic1111-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stable-diffusion-review",
+        "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
+        "url": "/power-local-llm/stable-diffusion-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
@@ -7444,14 +7452,6 @@
         "url": "/power-local-llm/stable-diffusion-forge-review",
         "dateModified": "2026-11-14",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lm-mini-review",
-        "title": "LM Mini Review: iPhone Chat App for On-Device and Home-Server AI",
-        "url": "/power-local-llm/lm-mini-review",
-        "dateModified": "2026-10-24",
-        "tier": "about"
       }
     ],
     "totalCount": 16,
@@ -7491,6 +7491,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stable-diffusion-review",
+        "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
+        "url": "/power-local-llm/stable-diffusion-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "stableswarmui-review",
         "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
         "url": "/power-local-llm/stableswarmui-review",
@@ -7519,14 +7527,6 @@
         "title": "ControlNet Review: Structural Control for Stable Diffusion",
         "url": "/power-local-llm/controlnet-review",
         "dateModified": "2026-09-06",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-review",
-        "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
-        "url": "/power-local-llm/stable-diffusion-review",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -7599,6 +7599,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stable-diffusion-review",
+        "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
+        "url": "/power-local-llm/stable-diffusion-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fooocus-review",
         "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
         "url": "/power-local-llm/fooocus-review",
@@ -7627,14 +7635,6 @@
         "title": "Stable Diffusion WebUI Forge Review: Faster, Lower-VRAM AUTOMATIC1111 Fork",
         "url": "/power-local-llm/stable-diffusion-forge-review",
         "dateModified": "2026-11-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-review",
-        "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
-        "url": "/power-local-llm/stable-diffusion-review",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -8478,7 +8478,7 @@
         "slug": "goose-review",
         "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
         "url": "/power-local-llm/goose-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -9290,7 +9290,7 @@
         "slug": "openai-edge-tts-review",
         "title": "openai-edge-tts Review: A Free OpenAI-Compatible TTS Server",
         "url": "/power-local-llm/openai-edge-tts-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -9951,6 +9951,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "qwen-vs-llama-vs-mistral",
+        "title": "Qwen3.8-27B vs Llama 4 vs Mistral: Local LLM Comparison 2026",
+        "url": "/local-llms/qwen-vs-llama-vs-mistral",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "create-custom-local-models",
         "title": "Create Custom Local LLMs 2026: Fine-Tune, Convert to GGUF, Run in Ollama",
         "url": "/local-llms/create-custom-local-models",
@@ -10004,17 +10012,9 @@
         "url": "/local-llms/long-context-local-llms",
         "dateModified": "2026-10-19",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-for-coding",
-        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
-        "url": "/local-llms/best-local-llms-for-coding",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "LLaMA-Factory": {
@@ -12086,7 +12086,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 70,
+    "totalCount": 69,
     "capped": true
   },
   "Newelle": {
@@ -12254,7 +12254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 110,
+    "totalCount": 109,
     "capped": true
   },
   "Sokuji": {
@@ -14770,7 +14770,7 @@
         "slug": "openai-edge-tts-review",
         "title": "openai-edge-tts Review: A Free OpenAI-Compatible TTS Server",
         "url": "/power-local-llm/openai-edge-tts-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -14920,7 +14920,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 300,
+    "totalCount": 301,
     "capped": true
   },
   "Qdrant": {

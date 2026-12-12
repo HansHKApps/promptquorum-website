@@ -7859,81 +7859,81 @@
   {
     "lang": "en",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: Local LLM Comparison 2026",
-    "excerpt": "Qwen3.8-27B wins coding: 61.7 SWE-bench Pro, fits 24 GB. Llama 4 Scout: 10M context, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU on 14 GB. Best per task?",
+    "excerpt": "Qwen3.8-27B, our coding pick: 61.7 SWE-bench Pro, fits 24 GB. Llama 4 Scout: 10M context, ~67 GB VRAM. Mistral Small 3.1: 80.6% MMLU on 15 GB. Best per task?",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral Small 24B: 2026 Benchmark-Vergleich",
-    "excerpt": "Qwen3.8-27B gewinnt beim Coding: 61,7 SWE-bench Pro, läuft auf 24 GB. Llama 4 Scout: 10M-Kontext, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU auf 14 GB.",
+    "excerpt": "Qwen3.8-27B, unsere Coding-Wahl: 61,7 SWE-bench Pro, läuft auf 24 GB. Llama 4 Scout: 10M-Kontext, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU auf 15 GB.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral Small 24B : Comparaison des benchmarks 2026",
-    "excerpt": "Qwen3.8-27B gagne au codage : 61,7 SWE-bench Pro, tient dans 24 Go. Llama 4 Scout : contexte 10M, ~55 Go VRAM. Mistral Small 3.1 : 79 % MMLU à 14 Go.",
+    "excerpt": "Qwen3.8-27B, notre choix pour le code : 61,7 SWE-bench Pro, tient dans 24 Go. Llama 4 Scout : contexte 10M, ~67 Go VRAM. Mistral Small 3.1 : 80,6 % MMLU à 15 Go.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral：2026ベンチマーク比較",
-    "excerpt": "Qwen3.8-27BはSWE-bench Pro 61.7で24 GBに収まります。Llama 4 Scoutは10Mコンテキスト、Mistral Small 3.1はMMLU 79%。用途別に比較します。",
+    "excerpt": "Qwen3.8-27BはSWE-bench Pro 61.7で24 GBに収まります。Llama 4 Scoutは10Mコンテキスト、Mistral Small 3.1はMMLU 80.6%。用途別に比較します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral：2026基准对比",
-    "excerpt": "Qwen3.8-27B在SWE-bench Pro得分61.7，24 GB可运行。Llama 4 Scout支持10M上下文，Mistral Small 3.1的MMLU为79%。按任务对比。",
+    "excerpt": "Qwen3.8-27B在SWE-bench Pro得分61.7，24 GB可运行。Llama 4 Scout支持10M上下文，Mistral Small 3.1的MMLU为80.6%。按任务对比。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: Comparativa de LLM Local 2026",
-    "excerpt": "Qwen3.8-27B gana en código: 61,7 SWE-bench Pro, cabe en 24 GB. Llama 4 Scout: contexto 10M, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU en 14 GB.",
+    "excerpt": "Qwen3.8-27B, nuestra opción para programar: 61,7 SWE-bench Pro, cabe en 24 GB. Llama 4 Scout: contexto 10M, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU en 15 GB.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: Comparação de LLM Local 2026",
-    "excerpt": "Qwen3.8-27B vence em código: 61,7 SWE-bench Pro, cabe em 24 GB. Llama 4 Scout: contexto 10M, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU em 14 GB.",
+    "excerpt": "Qwen3.8-27B, nossa opção para programar: 61,7 SWE-bench Pro, cabe em 24 GB. Llama 4 Scout: contexto 10M, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU em 15 GB.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "⁨Qwen3.8-27B⁩ مقابل ⁨Llama 4⁩ مقابل ⁨Mistral⁩: مقارنة ⁨LLM⁩ المحلي ⁨2026⁩",
-    "excerpt": "⁨Qwen3.8-27B⁩ يتفوق برمجياً: ⁨61.7 SWE-bench Pro⁩ على ⁨24 GB. Llama 4 Scout⁩: سياق ⁨10M. Mistral Small 3.1⁩: ⁨79% MMLU⁩ على ⁨14 GB⁩. أي نموذج يفوز؟",
+    "excerpt": "⁨Qwen3.8-27B⁩ اختيارنا للبرمجة: ⁨61.7 SWE-bench Pro⁩ على ⁨24 GB. Llama 4 Scout⁩: سياق ⁨10M. Mistral Small 3.1⁩: ⁨80.6% MMLU⁩ على ⁨15 GB⁩. أي نموذج يفوز؟",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: 로컬 LLM 비교 2026",
-    "excerpt": "Qwen3.8-27B 61.7 SWE-bench Pro(24GB), Llama 4 Scout 10M 컨텍스트, Mistral 79% MMLU. 작업별 비교.",
+    "excerpt": "Qwen3.8-27B 61.7 SWE-bench Pro(24GB), Llama 4 Scout 10M 컨텍스트, Mistral 80.6% MMLU. 작업별 비교.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
@@ -25033,7 +25033,7 @@
     "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Official CPML license text for XTTS v2 (non-commercial), linked from Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Full license table, VRAM comparison.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25042,7 +25042,7 @@
     "title": "Lokale TTS- und Voice-Cloning-Lizenzen 2026: Welche Engines erlauben kommerzielle Nutzung (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Offizieller CPML-Lizenztext für XTTS v2 (nicht kommerziell), verlinkt von Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Lizenztabelle, VRAM-Vergleich.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25051,7 +25051,7 @@
     "title": "Licences TTS local et clonage vocal 2026 : quels moteurs autorisent l'usage commercial (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Texte officiel de la licence CPML pour XTTS v2 (non commerciale), lié depuis Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Tableau des licences, comparatif VRAM.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25060,7 +25060,7 @@
     "title": "ローカルTTSとボイスクローニングのライセンス2026：商用利用できるエンジンは？（Piper、XTTS v2、F5-TTS、Coqui）",
     "excerpt": "XTTS v2の公式CPMLライセンス全文（非商用)、Hugging Faceへのリンク付き。Piper=GPL-3.0-or-later、F5-TTS=CC-BY-NC。ライセンス表とVRAM比較。2026年版。",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25069,7 +25069,7 @@
     "title": "本地TTS与声音克隆许可证2026：哪些引擎允许商业使用（Piper、XTTS v2、F5-TTS、Coqui）",
     "excerpt": "XTTS v2的官方CPML许可证全文（非商业），链接自Hugging Face。Piper=GPL-3.0-or-later，F5-TTS=CC-BY-NC。含许可证对照表与VRAM对比。2026版。",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25078,7 +25078,7 @@
     "title": "Licencias de TTS local y clonación de voz 2026: qué motores permiten uso comercial (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Texto oficial de la licencia CPML de XTTS v2 (no comercial), enlazado desde Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Tabla de licencias, comparativa VRAM.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25087,7 +25087,7 @@
     "title": "Licenças de TTS local e clonagem de voz 2026: quais motores permitem uso comercial (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Texto oficial da licença CPML do XTTS v2 (não comercial), vinculado do Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Tabela de licenças, comparação VRAM.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25096,7 +25096,7 @@
     "title": "تراخيص ⁨TTS⁩ المحلي واستنساخ الصوت ⁨2026⁩: أي المحركات تسمح بالاستخدام التجاري (⁨Piper⁩ و⁨XTTS v2⁩ و⁨F5-TTS⁩ و⁨Coqui⁩)",
     "excerpt": "نص ترخيص ⁨CPML⁩ الرسمي لـ ⁨XTTS v2⁩ (غير تجاري)، من ⁨Hugging Face⁩. ⁨Piper⁩=⁨GPL-3.0-or-later⁩، ⁨F5-TTS⁩=⁨CC-BY-NC⁩. جدول التراخيص ومقارنة ⁨VRAM⁩.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25105,7 +25105,7 @@
     "title": "로컬 TTS 및 음성 복제 라이선스 2026: 상업적 사용이 가능한 엔진 (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "XTTS v2의 공식 CPML 라이선스 전문(비상업용), Hugging Face 링크 포함. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. 라이선스 표와 VRAM 비교.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -30865,7 +30865,7 @@
     "title": "Goose Review: Block's Open-Source AI Agent, Now Under the Linux Foundation",
     "excerpt": "What is Goose? Block's free, open-source AI agent for any LLM, now under the Linux Foundation. Apache 2.0; install steps for Linux, macOS, Windows.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30874,7 +30874,7 @@
     "title": "Goose Review: Blocks Open-Source-KI-Agent jetzt unter der Linux Foundation",
     "excerpt": "Was ist Goose? Blocks kostenloser, quelloffener KI-Agent für jedes LLM, jetzt bei der Linux Foundation. Apache 2.0, Installation für Linux, macOS, Windows.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30883,7 +30883,7 @@
     "title": "Goose Review: L'agent IA open source de Block, désormais sous la Linux Foundation",
     "excerpt": "Goose, c'est quoi ? Agent IA gratuit et open source de Block pour tout LLM, sous la Linux Foundation. Apache 2.0, installation Linux, macOS, Windows.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30892,7 +30892,7 @@
     "title": "Goose レビュー: BlockのオープンソースAIエージェント、今はLinux Foundation傘下",
     "excerpt": "BlockのAIエージェントGooseとは？無料・オープンソースで任意のLLMに接続でき、現在はLinux Foundationが管理。Apache 2.0ライセンスとインストール手順を解説。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30901,7 +30901,7 @@
     "title": "Goose 评测：Block 的开源 AI 代理，现由 Linux Foundation 管理",
     "excerpt": "Goose 是什么？Block 推出的免费开源 AI 代理，可连接任意 LLM，现由 Linux Foundation 管理。含 Apache 2.0 许可证与安装步骤。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30910,7 +30910,7 @@
     "title": "Goose Review: El agente de IA de código abierto de Block, ahora bajo la Linux Foundation",
     "excerpt": "Goose es el agente de IA gratuito, de código abierto y local por defecto de Block, ahora gobernado por la Agentic AI Foundation de la Linux Foundation. Pasos de instalación, licencia y estrellas verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30919,7 +30919,7 @@
     "title": "Goose Review: O agente de IA de código aberto da Block, agora sob a Linux Foundation",
     "excerpt": "Goose é o agente de IA gratuito, de código aberto e local por padrão da Block, agora governado pela Agentic AI Foundation da Linux Foundation. Passos de instalação, licença e estrelas verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30928,7 +30928,7 @@
     "title": "مراجعة Goose: وكيل الذكاء الاصطناعي مفتوح المصدر من Block، الآن تحت إدارة Linux Foundation",
     "excerpt": "Goose هو وكيل الذكاء الاصطناعي المجاني ومفتوح المصدر والمحلي أولاً من Block، تُديره الآن مؤسسة Agentic AI Foundation التابعة لـLinux Foundation. خطوات تثبيت ورخصة وعدد نجوم موثّقة لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -30937,7 +30937,7 @@
     "title": "Goose 리뷰: Block의 오픈소스 AI 에이전트, 이제 Linux Foundation 산하로",
     "excerpt": "Goose는 Block의 무료 오픈소스 로컬 우선 AI 에이전트로, 현재 Linux Foundation의 Agentic AI Foundation이 관리합니다. 2026년 기준 검증된 설치 단계, 라이선스, 스타 수.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/goose-review",
     "cluster": "power-local-llm"
   },
@@ -36776,9 +36776,9 @@
   {
     "lang": "en",
     "title": "Ollama Vision Models: How to Actually Run Image Models Locally",
-    "excerpt": "Ollama runs 11 vision models locally: LLaVA, Llama 3.2 Vision, Qwen2.5-VL, Qwen3-VL and more. Verified pull/run commands and the exact image API JSON.",
+    "excerpt": "Ollama vision models: LLaVA, Llama 3.2 Vision, Qwen3-VL, Gemma 4, Qwen3.5 and more. Verified pull/run commands and the exact image API JSON.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36787,7 +36787,7 @@
     "title": "Ollama-Vision-Modelle: So führen Sie Bildmodelle wirklich lokal aus",
     "excerpt": "Ollama-Vision-Modelle 2026: die praktische Anleitung zum Ausführen bildfähiger Modelle über Ollama. Echte pull/run-Befehle, die /api/generate-JSON-Form mit Base64-Bildern, und welche Modelle tatsächlich gelistet sind.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36796,7 +36796,7 @@
     "title": "Modèles de vision Ollama: comment exécuter réellement des modèles d'image en local",
     "excerpt": "Modèles de vision Ollama 2026 : le guide pratique pour exécuter des modèles capables d'image via Ollama. Vraies commandes pull/run, la forme JSON de /api/generate avec des images en base64, et quels modèles sont réellement listés.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36805,7 +36805,7 @@
     "title": "Ollamaのビジョンモデル:画像モデルをローカルで実際に動かす方法",
     "excerpt": "Ollamaビジョンモデル2026:Ollamaで画像対応モデルを動かす実践ガイド。実際のpull/runコマンド、base64画像を使う/api/generateのJSON形式、実際に掲載されているモデル一覧。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36814,7 +36814,7 @@
     "title": "Ollama视觉模型:如何真正在本地运行图像模型",
     "excerpt": "Ollama视觉模型2026:通过Ollama运行具备图像能力模型的实用指南。真实的pull/run命令、使用base64图像的/api/generate JSON格式,以及实际列出的模型。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36823,7 +36823,7 @@
     "title": "Modelos de visión de Ollama: cómo ejecutar realmente modelos de imagen en local",
     "excerpt": "Modelos de visión de Ollama 2026: la guía práctica para ejecutar modelos capaces de imagen a través de Ollama. Comandos reales pull/run, la forma JSON de /api/generate con imágenes en base64, y qué modelos están realmente listados.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36832,7 +36832,7 @@
     "title": "Modelos de Visão do Ollama: Como Realmente Rodar Modelos de Imagem Localmente",
     "excerpt": "Modelos de visão do Ollama 2026: o guia prático para rodar modelos com capacidade de imagem pelo Ollama. Comandos reais de pull/run, o formato JSON do /api/generate com imagens em base64, e quais modelos estão realmente listados.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36841,7 +36841,7 @@
     "title": "نماذج الرؤية في Ollama: كيف تُشغّل نماذج الصور محليًا فعليًا",
     "excerpt": "نماذج رؤية Ollama 2026: الدليل العملي لتشغيل النماذج القادرة على معالجة الصور عبر Ollama. أوامر pull/run فعلية، وصيغة JSON الخاصة بـ /api/generate باستخدام صور base64، والنماذج المدرجة فعليًا.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -36850,7 +36850,7 @@
     "title": "Ollama 비전 모델: 이미지 모델을 로컬에서 실제로 실행하는 방법",
     "excerpt": "Ollama 비전 모델 2026: Ollama로 이미지 지원 모델을 실행하는 실전 가이드. 실제 pull/run 명령어, base64 이미지를 사용하는 /api/generate JSON 형식, 실제로 등록된 모델 목록.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-10-20",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/ollama-vision-models-review",
     "cluster": "power-local-llm"
   },
@@ -37507,7 +37507,7 @@
     "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
     "excerpt": "Stable Diffusion review 2026: real license terms by version (RAIL-M vs. Community License), VRAM needs for SD 1.5/SDXL/SD 3.5, download links, and honest comparison with FLUX and Midjourney.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37516,7 +37516,7 @@
     "title": "Stable-Diffusion-Rezension: Kostenlose lokale Text-zu-Bild-Modelle",
     "excerpt": "Stable-Diffusion-Rezension 2026: reale Lizenzbedingungen je Version (RAIL-M vs. Community License), VRAM-Bedarf für SD 1.5/SDXL/SD 3.5, Downloads und ehrlicher Vergleich mit FLUX und Midjourney.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37525,7 +37525,7 @@
     "title": "Stable Diffusion: Modèles Locaux de Texte à Image Gratuits",
     "excerpt": "Stable Diffusion 2026 : conditions de licence réelles par version (RAIL-M vs. Community License), VRAM pour SD 1.5/SDXL/SD 3.5, liens de téléchargement et comparaison honnête avec FLUX et Midjourney.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37534,7 +37534,7 @@
     "title": "Stable Diffusionレビュー:無料のローカル画像生成モデル",
     "excerpt": "Stable Diffusion 2026レビュー:バージョン別の実際のライセンス条件(RAIL-M vs. Community License)、SD 1.5/SDXL/SD 3.5のVRAM要件、ダウンロード先、FLUXとMidjourneyとの比較。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37543,7 +37543,7 @@
     "title": "Stable Diffusion评测:免费本地文生图模型",
     "excerpt": "Stable Diffusion 2026评测:各版本真实许可条款(RAIL-M对比Community License)、SD 1.5/SDXL/SD 3.5的VRAM需求、下载链接,以及与FLUX、Midjourney的客观对比。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37552,7 +37552,7 @@
     "title": "Stable Diffusion: Modelos Locales de Texto a Imagen Gratis",
     "excerpt": "Stable Diffusion 2026: términos de licencia reales por versión (RAIL-M vs. Community License), VRAM para SD 1.5/SDXL/SD 3.5, enlaces de descarga y comparación honesta con FLUX y Midjourney.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37561,7 +37561,7 @@
     "title": "Stable Diffusion: Modelos Locais Gratuitos de Texto para Imagem",
     "excerpt": "Stable Diffusion 2026: termos de licença reais por versão (RAIL-M vs. Community License), VRAM para SD 1.5/SDXL/SD 3.5, links de download e comparação honesta com FLUX e Midjourney.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37570,7 +37570,7 @@
     "title": "مراجعة Stable Diffusion: نماذج نص-إلى-صورة محلية مجانية",
     "excerpt": "مراجعة Stable Diffusion 2026: شروط الترخيص الفعلية لكل إصدار (RAIL-M مقابل Community License)، متطلبات VRAM لـ SD 1.5/SDXL/SD 3.5، روابط التحميل، ومقارنة صادقة مع FLUX وMidjourney.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -37579,7 +37579,7 @@
     "title": "Stable Diffusion 리뷰: 무료 로컬 텍스트-이미지 모델",
     "excerpt": "Stable Diffusion 2026 리뷰: 버전별 실제 라이선스 조건(RAIL-M 대 Community License), SD 1.5/SDXL/SD 3.5의 VRAM 요구 사항, 다운로드 링크, FLUX·Midjourney와의 객관적 비교.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/stable-diffusion-review",
     "cluster": "power-local-llm"
   },
@@ -39127,7 +39127,7 @@
     "title": "Windsurf Review: From Codeium to a $2.4B Google Deal to Devin Desktop",
     "excerpt": "Yes. Cognition AI renamed Windsurf to Devin Desktop on June 2, 2026, after buying it in July 2025. Rebrand history, owners, downloads and pricing status.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39136,7 +39136,7 @@
     "title": "Windsurf Review: Von Codeium zum 2,4-Mrd.-$-Google-Deal bis Devin Desktop",
     "excerpt": "Ja, Windsurf heißt jetzt Devin Desktop: Cognition AI benannte es am 2. Juni 2026 um, nachdem es im Juli 2025 übernommen wurde. Historie, Download, Preise.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39145,7 +39145,7 @@
     "title": "Windsurf Review : de Codeium au deal Google à 2,4 Md$ jusqu'à Devin Desktop",
     "excerpt": "Oui, Windsurf s'appelle désormais Devin Desktop : Cognition AI l'a renommé le 2 juin 2026, après son rachat en juillet 2025. Historique, téléchargement, prix.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39154,7 +39154,7 @@
     "title": "Windsurf レビュー: Codeium から24億ドルのGoogleとの契約、そしてDevin Desktopへ",
     "excerpt": "はい、WindsurfはDevin Desktopになりました。Cognition AIが2025年7月に買収し、2026年6月2日に改称。経緯、所有者、ダウンロード、料金の状況を解説します。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39163,7 +39163,7 @@
     "title": "Windsurf 评测：从 Codeium 到 24 亿美元谷歌交易，再到 Devin Desktop",
     "excerpt": "是的，Windsurf 现已更名为 Devin Desktop：Cognition AI 于 2025 年 7 月收购，并在 2026 年 6 月 2 日更名。含更名经过、所有者、下载与定价现状。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39172,7 +39172,7 @@
     "title": "Windsurf Review: de Codeium al acuerdo de Google por 2.400 M$ hasta Devin Desktop",
     "excerpt": "Sí, Windsurf ahora es Devin Desktop: Cognition AI lo renombró el 2 de junio de 2026 tras comprarlo en julio de 2025. Historia, dueños, descarga y precios.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39181,7 +39181,7 @@
     "title": "Windsurf Review: da Codeium ao acordo de US$ 2,4 bi com o Google até o Devin Desktop",
     "excerpt": "Sim, o Windsurf agora é Devin Desktop: a Cognition AI o renomeou em 2 de junho de 2026, após comprá-lo em julho de 2025. Histórico, download e preços.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39190,7 +39190,7 @@
     "title": "مراجعة Windsurf: من Codeium إلى صفقة Google بقيمة 2.4 مليار دولار وصولاً إلى Devin Desktop",
     "excerpt": "نعم، أصبح Windsurf هو Devin Desktop: أعادت Cognition AI تسميته في 2 يونيو 2026 بعد شرائه في يوليو 2025. التاريخ والتنزيل وحالة الأسعار.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39199,7 +39199,7 @@
     "title": "Windsurf 리뷰: Codeium에서 24억 달러 규모의 Google 계약을 거쳐 Devin Desktop까지",
     "excerpt": "네, Windsurf는 이제 Devin Desktop입니다. Cognition AI가 2025년 7월 인수해 2026년 6월 2일 이름을 바꿨습니다. 개명 경위, 소유사, 다운로드, 요금 현황.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -61159,7 +61159,7 @@
     "title": "openai-edge-tts Review: A Free OpenAI-Compatible TTS Server",
     "excerpt": "openai-edge-tts is a free, self-hosted API server exposing an OpenAI-compatible /v1/audio/speech endpoint, backed by Microsoft Edge's online voices, not a local model.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61168,7 +61168,7 @@
     "title": "openai-edge-tts-Rezension: Ein kostenloser OpenAI-kompatibler TTS-Server",
     "excerpt": "openai-edge-tts ist ein kostenloser, selbst gehosteter API-Server mit einem OpenAI-kompatiblen /v1/audio/speech-Endpunkt, der auf Microsoft Edges Online-Stimmen basiert, nicht auf einem lokalen Modell.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61177,7 +61177,7 @@
     "title": "openai-edge-tts : avis sur un serveur TTS gratuit compatible OpenAI",
     "excerpt": "openai-edge-tts est un serveur API gratuit et auto-hébergé exposant un point de terminaison /v1/audio/speech compatible OpenAI, adossé aux voix en ligne de Microsoft Edge, pas à un modèle local.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61186,7 +61186,7 @@
     "title": "openai-edge-tts レビュー:無料のOpenAI互換TTSサーバー",
     "excerpt": "openai-edge-ttsは、OpenAI互換の/v1/audio/speechエンドポイントを公開する無料のセルフホスト型APIサーバー。裏側はローカルモデルではなくMicrosoft Edgeのオンライン音声です。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61195,7 +61195,7 @@
     "title": "openai-edge-tts 评测:免费的 OpenAI 兼容 TTS 服务器",
     "excerpt": "openai-edge-tts 是一个免费自托管的 API 服务器,暴露兼容 OpenAI 的 /v1/audio/speech 端点,背后依托 Microsoft Edge 的在线语音,而非本地模型。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61204,7 +61204,7 @@
     "title": "Reseña de openai-edge-tts: un servidor TTS gratuito compatible con OpenAI",
     "excerpt": "openai-edge-tts es un servidor API gratuito y autoalojado que expone un endpoint /v1/audio/speech compatible con OpenAI, respaldado por las voces en línea de Microsoft Edge, no por un modelo local.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61213,7 +61213,7 @@
     "title": "Análise do openai-edge-tts: um servidor TTS gratuito compatível com a OpenAI",
     "excerpt": "O openai-edge-tts é um servidor de API gratuito e autogerenciado que expõe um endpoint /v1/audio/speech compatível com a OpenAI, apoiado nas vozes on-line do Microsoft Edge, não em um modelo local.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61222,7 +61222,7 @@
     "title": "مراجعة openai-edge-tts: خادم TTS مجاني متوافق مع OpenAI",
     "excerpt": "openai-edge-tts خادم API مجاني ومستضاف ذاتيًا يوفّر نقطة نهاية `/v1/audio/speech` متوافقة مع OpenAI، معتمدًا على أصوات Microsoft Edge عبر الإنترنت، وليس نموذجًا محليًا.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },
@@ -61231,7 +61231,7 @@
     "title": "openai-edge-tts 리뷰: 무료 OpenAI 호환 TTS 서버",
     "excerpt": "openai-edge-tts는 OpenAI 호환 /v1/audio/speech 엔드포인트를 제공하는 무료 자체 호스팅 API 서버로, 로컬 모델이 아닌 Microsoft Edge의 온라인 음성을 기반으로 합니다.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/openai-edge-tts-review",
     "cluster": "power-local-llm"
   },

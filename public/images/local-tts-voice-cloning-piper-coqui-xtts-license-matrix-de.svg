@@ -7,7 +7,7 @@
   <text x="198" y="80" font-size="16" font-weight="700" fill="#34A853" text-anchor="middle">Kommerziell nutzbar</text>
 
   <text x="48" y="108" font-size="13" font-weight="600" fill="#1C1B1F">Piper</text>
-  <text x="348" y="108" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#34A853" text-anchor="end">MIT</text>
+  <text x="348" y="108" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="700" fill="#F4B400" text-anchor="end">GPL-3.0+*</text>
   <line x1="48" y1="116" x2="348" y2="116" stroke="#F7F2FA" stroke-width="1"/>
 
   <text x="48" y="140" font-size="13" font-weight="600" fill="#1C1B1F">Bark</text>
