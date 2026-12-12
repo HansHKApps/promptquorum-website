@@ -22,3 +22,277 @@
 - [مراجعة Backyard AI (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
 - **백엔드 설정 없이 바로 쓰는 경험을 원한다면:** 이 페이지에서 비교한 턴키형 앱 [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 서비스를 종료했습니다. 여기서 비교한 다른 도구가 남은 선택지입니다.
 - [Backyard AI 리뷰 (서비스 종료)](/ko/power-local-llm/backyard-ai-review-local-roleplay) — 서비스가 종료되었습니다. 리뷰에서 경위를 설명합니다.
+
+## 2026-12-12 (vs origin/main)
+- Agnaistic (Agnai) is an open-source roleplay chat with group conversations and memory books that can also run without a database ([README](https://github.com/agnaistic/agnai)). RisuAI offers emotion images, embedded assets, themes and plugins ([README](https://github.com/kwaroran/Risuai)). SillyTave
+- What is the latest SillyTavern version?
+- The latest release is v1.19.1, published November 19, 2026 (GitHub Releases), and the repository was last updated on December 11, 2026. It is a patch release with security fixes, and the project recommends updating.
+- It is a good fit if you want detailed control over characters, lorebooks, group chats and the choice of backend. It is a poor fit if you want a ready-to-chat app or a general assistant, because you have to set up Node.js or Docker and connect a model yourself.
+- Can you use SillyTavern completely free?
+- The app costs nothing. To avoid paying for the model too, run a local backend such as KoboldCpp or Ollama on your own hardware, or try [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), a network of volunteer GPUs. Its workers are other people\'s computers and a modified worker c
+- Where can you get characters for SillyTavern?
+- The documentation points to community-made cards in the "Download Extensions & Assets" menu, and the [character panel](https://docs.sillytavern.app/usage/characters/) can import a card from a file or a URL. Check third-party cards for adult content and copyright before you use them.
+- Is SillyTavern available in languages other than English?
+- Yes. The [interface translations](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) include German, Spanish, French, Japanese, Korean, Simplified and Traditional Chinese, Arabic and European Portuguese. The language of the replies depends on the model you connect.
+- **Download SillyTavern for free from its [official GitHub repository](https://github.com/SillyTavern/SillyTavern); the current release is v1.19.1, published November 19, 2026 (GitHub Releases).** The repository was last updated on December 11, 2026, so the project is actively maintained and carries 
+- v1.19.1, November 19, 2026 (GitHub)
+- December 11, 2026 (GitHub); no stale warning
+- The latest release is **v1.19.1, published November 19, 2026** (GitHub Releases), and the repository was last updated on December 11, 2026. It is a patch release with security fixes, among them script execution through crafted style blocks in chat messages and creator notes ([release notes](https://
+- SillyTavern has one of the simplest pricing stories in this space: it is free, and there is no paid tier.
+- **Free to use under AGPL 3.0.** The released versions are open source and carry no price; the project is maintained by volunteers, and it has no company, no subscription and no paid version of the app itself.
+- Roleplay chat with group conversations and memory books
+- Emotion images, embedded assets, themes and plugins
+- **Running an old version.** v1.19.1 fixed a flaw that could let crafted content from a character card, an imported chat or a model response run scripts in the app ([security advisory](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr-63cp)). Update before you import cards
+- Agnaistic (Agnai) is an open-source roleplay chat with group conversations and memory books that can also run without a database ([README](https://github.com/agnaistic/agnai)). RisuAI offers emotion images, embedded assets, themes and plugins ([README](https://github.com/kwaroran/Risuai)). SillyTave
+- What is the latest SillyTavern version?
+- The latest release is v1.19.1, published November 19, 2026 (GitHub Releases), and the repository was last updated on December 11, 2026. It is a patch release with security fixes, and the project recommends updating.
+- It is a good fit if you want detailed control over characters, lorebooks, group chats and the choice of backend. It is a poor fit if you want a ready-to-chat app or a general assistant, because you have to set up Node.js or Docker and connect a model yourself.
+- Can you use SillyTavern completely free?
+- The app costs nothing. To avoid paying for the model too, run a local backend such as KoboldCpp or Ollama on your own hardware, or try [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), a network of volunteer GPUs. Its workers are other people\'s computers and a modified worker c
+- Where can you get characters for SillyTavern?
+- The documentation points to community-made cards in the "Download Extensions & Assets" menu, and the [character panel](https://docs.sillytavern.app/usage/characters/) can import a card from a file or a URL. Check third-party cards for adult content and copyright before you use them.
+- Is SillyTavern available in languages other than English?
+- Yes. The [interface translations](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) include German, Spanish, French, Japanese, Korean, Simplified and Traditional Chinese, Arabic and European Portuguese. The language of the replies depends on the model you connect.
+- SillyTavern 1.19.1 release notes — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- AI Horde and character documentation — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), [Characters](https://docs.sillytavern.app/usage/characters/)
+- Interface translation files — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- Agnaistic (Agnai) ist ein quelloffener Rollenspiel-Chat mit Gruppengesprächen und Memory Books, der auch ohne Datenbank läuft ([README](https://github.com/agnaistic/agnai)). RisuAI bietet Emotionsbilder, eingebettete Assets, Themes und Plugins ([README](https://github.com/kwaroran/Risuai)). SillyTav
+- Welche ist die neueste SillyTavern-Version?
+- Die neueste Version ist v1.19.1, veröffentlicht am 19. November 2026 (GitHub Releases); das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert. Es ist ein Patch-Release mit Sicherheitskorrekturen, und das Projekt empfiehlt das Update.
+- Es passt, wenn Sie Charaktere, Lorebooks, Gruppenchats und die Wahl des Backends detailliert steuern wollen. Es passt schlecht, wenn Sie eine sofort nutzbare Chat-App oder einen allgemeinen Assistenten suchen, denn Sie müssen Node.js oder Docker einrichten und selbst ein Modell verbinden.
+- Kann man SillyTavern komplett kostenlos nutzen?
+- Die App kostet nichts. Damit auch für das Modell nichts anfällt, betreiben Sie ein lokales Backend wie KoboldCpp oder Ollama auf eigener Hardware oder probieren Sie [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), ein Netzwerk aus GPUs von Freiwilligen. Die Worker sind fremde R
+- Woher bekommt man Charaktere für SillyTavern?
+- Die Dokumentation verweist auf Community-Karten im Menü „Download Extensions & Assets", und im [Charakter-Panel](https://docs.sillytavern.app/usage/characters/) lässt sich eine Karte aus einer Datei oder URL importieren. Prüfen Sie Karten von Dritten vor der Nutzung auf nicht jugendfreie Inhalte und
+- Gibt es SillyTavern auf Deutsch?
+- Ja. Zu den [Oberflächenübersetzungen](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) gehören Deutsch, Spanisch, Französisch, Japanisch, Koreanisch, vereinfachtes und traditionelles Chinesisch, Arabisch und europäisches Portugiesisch. Die Sprache der Antworten hängt vom verbu
+- **Laden Sie SillyTavern kostenlos aus dem [offiziellen GitHub-Repository](https://github.com/SillyTavern/SillyTavern) herunter; die aktuelle Version ist v1.19.1, veröffentlicht am 19. November 2026 (GitHub Releases).** Das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert, das Projekt wird 
+- v1.19.1, 19. November 2026 (GitHub)
+- 11. Dezember 2026 (GitHub); keine Warnung
+- Die neueste Version ist **v1.19.1, veröffentlicht am 19. November 2026** (GitHub Releases); das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert. Es ist ein Patch-Release mit Sicherheitskorrekturen, darunter eine Skriptausführung über präparierte Style-Blöcke in Chat-Nachrichten und Erstel
+- SillyTavern hat eine der einfachsten Preisgeschichten in diesem Bereich: Es ist kostenlos, und es gibt keine kostenpflichtige Stufe.
+- **Kostenlos nutzbar unter AGPL 3.0.** Die veröffentlichten Versionen sind quelloffen und kostenfrei; das Projekt wird von Freiwilligen gepflegt und hat kein Unternehmen, kein Abonnement und keine kostenpflichtige Version der App selbst.
+- Rollenspiel-Chat mit Gruppengesprächen und Memory Books
+- Emotionsbilder, eingebettete Assets, Themes und Plugins
+- **Eine alte Version betreiben.** v1.19.1 behob eine Lücke, durch die präparierte Inhalte aus einer Charakterkarte, einem importierten Chat oder einer Modellantwort Skripte in der App ausführen konnten ([Sicherheitshinweis](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr
+- Agnaistic (Agnai) ist ein quelloffener Rollenspiel-Chat mit Gruppengesprächen und Memory Books, der auch ohne Datenbank läuft ([README](https://github.com/agnaistic/agnai)). RisuAI bietet Emotionsbilder, eingebettete Assets, Themes und Plugins ([README](https://github.com/kwaroran/Risuai)). SillyTav
+- Welche ist die neueste SillyTavern-Version?
+- Die neueste Version ist v1.19.1, veröffentlicht am 19. November 2026 (GitHub Releases); das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert. Es ist ein Patch-Release mit Sicherheitskorrekturen, und das Projekt empfiehlt das Update.
+- Es passt, wenn Sie Charaktere, Lorebooks, Gruppenchats und die Wahl des Backends detailliert steuern wollen. Es passt schlecht, wenn Sie eine sofort nutzbare Chat-App oder einen allgemeinen Assistenten suchen, denn Sie müssen Node.js oder Docker einrichten und selbst ein Modell verbinden.
+- Kann man SillyTavern komplett kostenlos nutzen?
+- Die App kostet nichts. Damit auch für das Modell nichts anfällt, betreiben Sie ein lokales Backend wie KoboldCpp oder Ollama auf eigener Hardware oder probieren Sie [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), ein Netzwerk aus GPUs von Freiwilligen. Die Worker sind fremde R
+- Woher bekommt man Charaktere für SillyTavern?
+- Die Dokumentation verweist auf Community-Karten im Menü „Download Extensions & Assets", und im [Charakter-Panel](https://docs.sillytavern.app/usage/characters/) lässt sich eine Karte aus einer Datei oder URL importieren. Prüfen Sie Karten von Dritten vor der Nutzung auf nicht jugendfreie Inhalte und
+- Gibt es SillyTavern auf Deutsch?
+- Ja. Zu den [Oberflächenübersetzungen](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) gehören Deutsch, Spanisch, Französisch, Japanisch, Koreanisch, vereinfachtes und traditionelles Chinesisch, Arabisch und europäisches Portugiesisch. Die Sprache der Antworten hängt vom verbu
+- Release Notes zu SillyTavern 1.19.1 — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- Dokumentation zu AI Horde und Charakteren — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), [Characters](https://docs.sillytavern.app/usage/characters/)
+- Übersetzungsdateien der Oberfläche — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- Agnaistic (Agnai) es un chat de rol de código abierto con conversaciones en grupo y libros de memoria que también funciona sin base de datos ([README](https://github.com/agnaistic/agnai)). RisuAI ofrece imágenes de emociones, recursos integrados, temas y plugins ([README](https://github.com/kwaroran
+- ¿Cuál es la última versión de SillyTavern?
+- La última versión es la v1.19.1, publicada el 19 de noviembre de 2026 (GitHub Releases); el repositorio se actualizó por última vez el 11 de diciembre de 2026. Es una versión de parches con correcciones de seguridad y el proyecto recomienda actualizar.
+- Encaja si quieres controlar en detalle personajes, lorebooks, chats en grupo y la elección del backend. No encaja si buscas una app lista para chatear o un asistente general, porque debes instalar Node.js o Docker y conectar tú mismo un modelo.
+- ¿Se puede usar SillyTavern completamente gratis?
+- La app no cuesta nada. Para no pagar tampoco por el modelo, ejecuta un backend local como KoboldCpp u Ollama en tu equipo, o prueba [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), una red de GPU de voluntarios. Sus workers son equipos de otras personas y un worker modificado p
+- ¿Dónde se consiguen personajes para SillyTavern?
+- La documentación remite a tarjetas de la comunidad en el menú «Download Extensions & Assets», y el [panel de personajes](https://docs.sillytavern.app/usage/characters/) permite importar una tarjeta desde un archivo o una URL. Antes de usar tarjetas de terceros, revisa si tienen contenido adulto y de
+- ¿Está SillyTavern en español?
+- Sí. Las [traducciones de la interfaz](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) incluyen español, alemán, francés, japonés, coreano, chino simplificado y tradicional, árabe y portugués europeo. El idioma de las respuestas depende del modelo que conectes.
+- **Descarga SillyTavern gratis desde su [repositorio oficial de GitHub](https://github.com/SillyTavern/SillyTavern); la versión actual es la v1.19.1, publicada el 19 de noviembre de 2026 (GitHub Releases).** El repositorio se actualizó por última vez el 11 de diciembre de 2026, así que el proyecto se
+- v1.19.1, 19 de noviembre de 2026 (GitHub)
+- 11 de diciembre de 2026 (GitHub); sin aviso
+- La última versión es la **v1.19.1, publicada el 19 de noviembre de 2026** (GitHub Releases); el repositorio se actualizó por última vez el 11 de diciembre de 2026. Es una versión de parches con correcciones de seguridad, entre ellas la ejecución de scripts mediante bloques de estilo manipulados en m
+- SillyTavern tiene una de las historias de precios más simples en este espacio: es gratuito, y no existe ningún nivel de pago.
+- **De uso gratuito bajo AGPL 3.0.** Las versiones publicadas son de código abierto y no tienen precio; el proyecto lo mantienen voluntarios y no tiene empresa, suscripción ni versión de pago de la propia aplicación.
+- Chat de rol con conversaciones en grupo y libros de memoria
+- Imágenes de emociones, recursos integrados, temas y plugins
+- **Usar una versión antigua.** La v1.19.1 corrigió un fallo que permitía que contenido manipulado de una tarjeta de personaje, un chat importado o una respuesta del modelo ejecutara scripts en la app ([aviso de seguridad](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr-6
+- Agnaistic (Agnai) es un chat de rol de código abierto con conversaciones en grupo y libros de memoria que también funciona sin base de datos ([README](https://github.com/agnaistic/agnai)). RisuAI ofrece imágenes de emociones, recursos integrados, temas y plugins ([README](https://github.com/kwaroran
+- ¿Cuál es la última versión de SillyTavern?
+- La última versión es la v1.19.1, publicada el 19 de noviembre de 2026 (GitHub Releases); el repositorio se actualizó por última vez el 11 de diciembre de 2026. Es una versión de parches con correcciones de seguridad y el proyecto recomienda actualizar.
+- Encaja si quieres controlar en detalle personajes, lorebooks, chats en grupo y la elección del backend. No encaja si buscas una app lista para chatear o un asistente general, porque debes instalar Node.js o Docker y conectar tú mismo un modelo.
+- ¿Se puede usar SillyTavern completamente gratis?
+- La app no cuesta nada. Para no pagar tampoco por el modelo, ejecuta un backend local como KoboldCpp u Ollama en tu equipo, o prueba [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), una red de GPU de voluntarios. Sus workers son equipos de otras personas y un worker modificado p
+- ¿Dónde se consiguen personajes para SillyTavern?
+- La documentación remite a tarjetas de la comunidad en el menú «Download Extensions & Assets», y el [panel de personajes](https://docs.sillytavern.app/usage/characters/) permite importar una tarjeta desde un archivo o una URL. Antes de usar tarjetas de terceros, revisa si tienen contenido adulto y de
+- ¿Está SillyTavern en español?
+- Sí. Las [traducciones de la interfaz](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) incluyen español, alemán, francés, japonés, coreano, chino simplificado y tradicional, árabe y portugués europeo. El idioma de las respuestas depende del modelo que conectes.
+- Notas de la versión 1.19.1 de SillyTavern — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- Documentación sobre AI Horde y personajes — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), [Characters](https://docs.sillytavern.app/usage/characters/)
+- Archivos de traducción de la interfaz — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- Agnaistic (Agnai) est un chat de jeu de rôle open source avec conversations de groupe et livres de mémoire, qui fonctionne aussi sans base de données ([README](https://github.com/agnaistic/agnai)). RisuAI propose des images d’émotions, des ressources intégrées, des thèmes et des plugins ([README](ht
+- Quelle est la dernière version de SillyTavern ?
+- La dernière version est la v1.19.1, publiée le 19 novembre 2026 (GitHub Releases) ; le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026. C’est une version corrective avec des correctifs de sécurité, et le projet recommande la mise à jour.
+- Il convient si vous voulez contrôler finement les personnages, les lorebooks, les chats de groupe et le choix du backend. Il convient mal si vous cherchez une application prête à l’emploi ou un assistant généraliste, car vous devez installer Node.js ou Docker et connecter vous-même un modèle.
+- Peut-on utiliser SillyTavern entièrement gratuitement ?
+- L’application ne coûte rien. Pour ne pas payer non plus le modèle, faites tourner un backend local comme KoboldCpp ou Ollama sur votre matériel, ou essayez [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), un réseau de GPU de bénévoles. Ses workers sont les machines d’autres per
+- Où trouver des personnages pour SillyTavern ?
+- La documentation renvoie aux cartes de la communauté dans le menu « Download Extensions & Assets », et le [panneau des personnages](https://docs.sillytavern.app/usage/characters/) permet d’importer une carte depuis un fichier ou une URL. Vérifiez le contenu adulte et les droits d’auteur des cartes t
+- SillyTavern existe-t-il en français ?
+- Oui. Les [traductions de l’interface](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) comprennent le français, l’allemand, l’espagnol, le japonais, le coréen, le chinois simplifié et traditionnel, l’arabe et le portugais européen. La langue des réponses dépend du modèle conne
+- **Téléchargez SillyTavern gratuitement depuis son [dépôt GitHub officiel](https://github.com/SillyTavern/SillyTavern) ; la version actuelle est la v1.19.1, publiée le 19 novembre 2026 (GitHub Releases).** Le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026 : le projet est donc active
+- v1.19.1, 19 novembre 2026 (GitHub)
+- 11 décembre 2026 (GitHub) ; aucun avertissement
+- La dernière version est la **v1.19.1, publiée le 19 novembre 2026** (GitHub Releases) ; le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026. Il s’agit d’une version corrective avec des correctifs de sécurité, dont l’exécution de scripts via des blocs de style forgés dans les messages
+- ❌ **Vous voulez un assistant généraliste pour la productivité, le code ou la recherche** → utilisez plutôt [Open WebUI](/fr/local-llms/open-webui-review) ou [Cherry Studio](/fr/local-llms/cherry-studio-ai-desktop-client).
+- **Si vous voulez une expérience clé en main sans configuration de backend :** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay), l’application clé en main comparée sur cette page, a fermé ; les autres outils comparés ici sont les options restantes.
+- SillyTavern a l'un des modèles tarifaires les plus simples de ce secteur : c'est gratuit, et il n'existe aucun palier payant.
+- **Utilisation gratuite sous licence AGPL 3.0.** Les versions publiées sont open source et sans prix ; le projet est maintenu par des bénévoles et n'a ni société, ni abonnement, ni version payante de l'application elle-même.
+- Chat de jeu de rôle avec groupes et livres de mémoire
+- Images d’émotions, ressources intégrées, thèmes et plugins
+- Pour une comparaison de chat généraliste (hors roleplay), voir [Open WebUI vs SillyTavern](/fr/local-llms/open-webui-vs-sillytavern). Pour une comparaison plus approfondie à trois entre frontends de roleplay, voir [SillyTavern vs Agnai vs RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-ro
+- **Utiliser une ancienne version.** La v1.19.1 a corrigé une faille qui permettait à un contenu forgé provenant d’une carte de personnage, d’un chat importé ou d’une réponse du modèle d’exécuter des scripts dans l’application ([avis de sécurité](https://github.com/SillyTavern/SillyTavern/security/adv
+- Agnaistic (Agnai) est un chat de jeu de rôle open source avec conversations de groupe et livres de mémoire, qui fonctionne aussi sans base de données ([README](https://github.com/agnaistic/agnai)). RisuAI propose des images d’émotions, des ressources intégrées, des thèmes et des plugins ([README](ht
+- Quelle est la dernière version de SillyTavern ?
+- La dernière version est la v1.19.1, publiée le 19 novembre 2026 (GitHub Releases) ; le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026. C’est une version corrective avec des correctifs de sécurité, et le projet recommande la mise à jour.
+- Il convient si vous voulez contrôler finement les personnages, les lorebooks, les chats de groupe et le choix du backend. Il convient mal si vous cherchez une application prête à l’emploi ou un assistant généraliste, car vous devez installer Node.js ou Docker et connecter vous-même un modèle.
+- Peut-on utiliser SillyTavern entièrement gratuitement ?
+- L’application ne coûte rien. Pour ne pas payer non plus le modèle, faites tourner un backend local comme KoboldCpp ou Ollama sur votre matériel, ou essayez [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), un réseau de GPU de bénévoles. Ses workers sont les machines d’autres per
+- Où trouver des personnages pour SillyTavern ?
+- La documentation renvoie aux cartes de la communauté dans le menu « Download Extensions & Assets », et le [panneau des personnages](https://docs.sillytavern.app/usage/characters/) permet d’importer une carte depuis un fichier ou une URL. Vérifiez le contenu adulte et les droits d’auteur des cartes t
+- SillyTavern existe-t-il en français ?
+- Oui. Les [traductions de l’interface](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) comprennent le français, l’allemand, l’espagnol, le japonais, le coréen, le chinois simplifié et traditionnel, l’arabe et le portugais européen. La langue des réponses dépend du modèle conne
+- Notes de version SillyTavern 1.19.1 — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- Documentation AI Horde et personnages — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), [Characters](https://docs.sillytavern.app/usage/characters/)
+- Fichiers de traduction de l’interface — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- Agnaistic(Agnai)はグループ会話とメモリーブックを備えたオープンソースのロールプレイチャットで、データベースなしでも動作します([README](https://github.com/agnaistic/agnai))。RisuAIは表情画像、埋め込みアセット、テーマ、プラグインを提供します([README](https://github.com/kwaroran/Risuai))。SillyTavernは設定項目が非常に多く、その分学習曲線は急になります。
+- 最新リリースは2026年11月19日公開のv1.19.1(GitHub Releases)で、リポジトリの最終更新は2026年12月11日です。セキュリティ修正を含むパッチリリースであり、プロジェクトはアップデートを推奨しています。
+- SillyTavernは使いやすい良いツールですか?
+- キャラクター、ロアブック、グループチャット、バックエンドの選択を細かく制御したい人に向いています。すぐに会話できるアプリや汎用アシスタントを探している人には向きません。Node.jsまたはDockerを準備し、モデルを自分で接続する必要があるためです。
+- アプリ自体は無料です。モデルにも費用をかけないなら、KoboldCppやOllamaなどのローカルバックエンドを自分のPCで動かすか、有志のGPUネットワーク[AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)を試せます。ワーカーは他人のコンピューターで、改造されたワーカーが入力を記録する可能性があるため、個人情報は送らないでください。
+- SillyTavernのキャラクターはどこからダウンロードできますか?
+- 公式ドキュメントでは「Download Extensions & Assets」メニューのコミュニティ製カードが案内されています。[キャラクターパネル](https://docs.sillytavern.app/usage/characters/)ではファイルやURLからカードをインポートできます。第三者のカードは、使う前に成人向け内容と著作権を確認してください。
+- SillyTavernは日本語に対応していますか?
+- はい。[画面の翻訳](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)には日本語のほか、ドイツ語、スペイン語、フランス語、韓国語、簡体字・繁体字中国語、アラビア語、ヨーロッパポルトガル語があります。返答の言語は接続するモデルによって変わります。
+- **SillyTavernは[公式GitHubリポジトリ](https://github.com/SillyTavern/SillyTavern)から無料でダウンロードできます。現在の最新リリースは2026年11月19日公開のv1.19.1です(GitHub Releases)。** リポジトリの最終更新は2026年12月11日で、プロジェクトは活発にメンテナンスされており、放置プロジェクトの警告は付いていません。ドキュメント:[docs.sillytavern.app](https://docs.sillytavern.app)
+- v1.19.1、2026年11月19日(GitHub)
+- 2026年12月11日(GitHub)、放置警告なし
+- 最新リリースは**2026年11月19日公開のv1.19.1**(GitHub Releases)で、リポジトリの最終更新は2026年12月11日です。セキュリティ修正を含むパッチリリースで、チャットメッセージや作者ノート内の細工されたスタイルブロックを通じたスクリプト実行などが修正されています([リリースノート](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1))。以前のリリースはv1.19.0(2026年9月14日)と、Cloudflare Workers AIをサポートバックエンドに追加したv1.18.0(20
+- SillyTavernは、この分野で最もシンプルな料金体系の一つを持っています:無料であり、有料プランもありません。
+- **AGPL 3.0の下で無料で利用できます。** 公開されているバージョンはオープンソースで価格はなく、プロジェクトはボランティアによって維持されており、企業もサブスクリプションもアプリ自体の有料版もありません。
+- グループ会話とメモリーブックを備えたロールプレイチャット
+- **古いバージョンを使い続ける。** v1.19.1では、キャラクターカード、インポートしたチャット、モデルの応答に仕込まれた内容がアプリ内でスクリプトを実行できる不具合が修正されました([セキュリティ勧告](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr-63cp))。見知らぬ人のカードを読み込む前にアップデートしてください。
+- Agnaistic(Agnai)はグループ会話とメモリーブックを備えたオープンソースのロールプレイチャットで、データベースなしでも動作します([README](https://github.com/agnaistic/agnai))。RisuAIは表情画像、埋め込みアセット、テーマ、プラグインを提供します([README](https://github.com/kwaroran/Risuai))。SillyTavernは設定項目が非常に多く、その分学習曲線は急になります。
+- 最新リリースは2026年11月19日公開のv1.19.1(GitHub Releases)で、リポジトリの最終更新は2026年12月11日です。セキュリティ修正を含むパッチリリースであり、プロジェクトはアップデートを推奨しています。
+- SillyTavernは使いやすい良いツールですか?
+- キャラクター、ロアブック、グループチャット、バックエンドの選択を細かく制御したい人に向いています。すぐに会話できるアプリや汎用アシスタントを探している人には向きません。Node.jsまたはDockerを準備し、モデルを自分で接続する必要があるためです。
+- アプリ自体は無料です。モデルにも費用をかけないなら、KoboldCppやOllamaなどのローカルバックエンドを自分のPCで動かすか、有志のGPUネットワーク[AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)を試せます。ワーカーは他人のコンピューターで、改造されたワーカーが入力を記録する可能性があるため、個人情報は送らないでください。
+- SillyTavernのキャラクターはどこからダウンロードできますか?
+- 公式ドキュメントでは「Download Extensions & Assets」メニューのコミュニティ製カードが案内されています。[キャラクターパネル](https://docs.sillytavern.app/usage/characters/)ではファイルやURLからカードをインポートできます。第三者のカードは、使う前に成人向け内容と著作権を確認してください。
+- SillyTavernは日本語に対応していますか?
+- はい。[画面の翻訳](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)には日本語のほか、ドイツ語、スペイン語、フランス語、韓国語、簡体字・繁体字中国語、アラビア語、ヨーロッパポルトガル語があります。返答の言語は接続するモデルによって変わります。
+- SillyTavern 1.19.1 リリースノート — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- AI Hordeとキャラクターのドキュメント — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)、[Characters](https://docs.sillytavern.app/usage/characters/)
+- 画面翻訳ファイル — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- Agnaistic(Agnai)是一款开源角色扮演聊天工具,支持群组对话和记忆书,也可以在没有数据库的情况下运行([README](https://github.com/agnaistic/agnai))。RisuAI 提供表情图片、内嵌素材、主题和插件([README](https://github.com/kwaroran/Risuai))。SillyTavern 的设置项非常多,代价是学习曲线更陡。
+- 最新版本是 2026 年 11 月 19 日发布的 v1.19.1(GitHub Releases),仓库最近一次更新在 2026 年 12 月 11 日。这是一个包含安全修复的补丁版本,项目建议更新。
+- 如果你想细致控制角色、Lorebook、群聊和后端选择,它很合适。如果你想要开箱即聊的应用或通用助手,它就不太合适,因为需要自己安装 Node.js 或 Docker 并连接模型。
+- 应用本身免费。若模型也不想花钱,可以在自己的硬件上运行 KoboldCpp 或 Ollama 等本地后端,或试用由志愿者 GPU 组成的网络 [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)。其工作节点是他人的电脑,被改动的节点可能记录你的输入,请勿发送私密信息。
+- 官方文档指向 “Download Extensions & Assets” 菜单中的社区角色卡,[角色面板](https://docs.sillytavern.app/usage/characters/)也支持从文件或网址导入角色卡。使用第三方角色卡前,请检查是否含成人内容以及版权问题。
+- 支持。[界面翻译](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)包括简体和繁体中文,以及德语、西班牙语、法语、日语、韩语、阿拉伯语和欧洲葡萄牙语。回复使用什么语言取决于所连接的模型。
+- **可从[官方 GitHub 仓库](https://github.com/SillyTavern/SillyTavern)免费下载 SillyTavern;当前最新版本是 2026 年 11 月 19 日发布的 v1.19.1(GitHub Releases)。** 仓库最近一次更新在 2026 年 12 月 11 日,项目仍在积极维护,没有“疑似停更”警告。文档:[docs.sillytavern.app](https://docs.sillytavern.app)
+- v1.19.1,2026 年 11 月 19 日(GitHub)
+- 2026 年 12 月 11 日(GitHub);无停更警告
+- 最新版本是 **v1.19.1,发布于 2026 年 11 月 19 日**(GitHub Releases);仓库最近一次更新在 2026 年 12 月 11 日。这是一个包含安全修复的补丁版本,其中修复了通过聊天消息和作者备注中的特制样式块执行脚本的问题([版本说明](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1))。此前的版本是 v1.19.0(2026 年 9 月 14 日)和 v1.18.0(2026 年 5 月 3 日),后者新增了 Cloudflare Workers AI 作为受支持的后端。请查看[
+- SillyTavern 有着这个领域中最简单的定价故事之一:它是免费的,也没有付费层级。
+- **在 AGPL 3.0 许可下可免费使用。** 已发布的版本为开源且不收费;项目由志愿者维护,没有公司、没有订阅,应用本身也没有付费版本。
+- **一直使用旧版本。** v1.19.1 修复了一个漏洞:角色卡、导入的聊天记录或模型回复中的特制内容可能在应用内执行脚本([安全公告](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr-63cp))。导入陌生人的角色卡之前请先更新。
+- Agnaistic(Agnai)是一款开源角色扮演聊天工具,支持群组对话和记忆书,也可以在没有数据库的情况下运行([README](https://github.com/agnaistic/agnai))。RisuAI 提供表情图片、内嵌素材、主题和插件([README](https://github.com/kwaroran/Risuai))。SillyTavern 的设置项非常多,代价是学习曲线更陡。
+- 最新版本是 2026 年 11 月 19 日发布的 v1.19.1(GitHub Releases),仓库最近一次更新在 2026 年 12 月 11 日。这是一个包含安全修复的补丁版本,项目建议更新。
+- 如果你想细致控制角色、Lorebook、群聊和后端选择,它很合适。如果你想要开箱即聊的应用或通用助手,它就不太合适,因为需要自己安装 Node.js 或 Docker 并连接模型。
+- 应用本身免费。若模型也不想花钱,可以在自己的硬件上运行 KoboldCpp 或 Ollama 等本地后端,或试用由志愿者 GPU 组成的网络 [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)。其工作节点是他人的电脑,被改动的节点可能记录你的输入,请勿发送私密信息。
+- 官方文档指向 “Download Extensions & Assets” 菜单中的社区角色卡,[角色面板](https://docs.sillytavern.app/usage/characters/)也支持从文件或网址导入角色卡。使用第三方角色卡前,请检查是否含成人内容以及版权问题。
+- 支持。[界面翻译](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)包括简体和繁体中文,以及德语、西班牙语、法语、日语、韩语、阿拉伯语和欧洲葡萄牙语。回复使用什么语言取决于所连接的模型。
+- SillyTavern 1.19.1 版本说明 —— [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- AI Horde 与角色文档 —— [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)、[Characters](https://docs.sillytavern.app/usage/characters/)
+- 界面翻译文件 —— [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- O Agnaistic (Agnai) é um chat de roleplay de código aberto com conversas em grupo e livros de memória, que também roda sem banco de dados ([README](https://github.com/agnaistic/agnai)). O RisuAI oferece imagens de emoções, recursos incorporados, temas e plugins ([README](https://github.com/kwaroran/
+- Qual é a versão mais recente do SillyTavern?
+- A versão mais recente é a v1.19.1, publicada em 19 de novembro de 2026 (GitHub Releases); o repositório foi atualizado pela última vez em 11 de dezembro de 2026. É uma versão de correção com ajustes de segurança, e o projeto recomenda atualizar.
+- Ele serve bem se você quer controlar em detalhes personagens, lorebooks, chats em grupo e a escolha do backend. Serve mal se você procura um app pronto para conversar ou um assistente geral, porque é preciso instalar Node.js ou Docker e conectar um modelo por conta própria.
+- Dá para usar o SillyTavern totalmente de graça?
+- O app não custa nada. Para também não pagar pelo modelo, rode um backend local como KoboldCpp ou Ollama no seu hardware, ou experimente o [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), uma rede de GPUs de voluntários. Os workers são computadores de outras pessoas e um worker 
+- Onde conseguir personagens para o SillyTavern?
+- A documentação indica cartões da comunidade no menu "Download Extensions & Assets", e o [painel de personagens](https://docs.sillytavern.app/usage/characters/) permite importar um cartão de um arquivo ou de uma URL. Antes de usar cartões de terceiros, verifique conteúdo adulto e direitos autorais.
+- O SillyTavern tem interface em português?
+- As [traduções da interface](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) incluem português europeu (pt-PT), além de alemão, espanhol, francês, japonês, coreano, chinês simplificado e tradicional e árabe. O idioma das respostas depende do modelo conectado.
+- **Baixe o SillyTavern de graça no [repositório oficial do GitHub](https://github.com/SillyTavern/SillyTavern); a versão atual é a v1.19.1, publicada em 19 de novembro de 2026 (GitHub Releases).** O repositório foi atualizado pela última vez em 11 de dezembro de 2026, então o projeto segue ativo e nã
+- v1.19.1, 19 de novembro de 2026 (GitHub)
+- 11 de dezembro de 2026 (GitHub); sem aviso
+- A versão mais recente é a **v1.19.1, publicada em 19 de novembro de 2026** (GitHub Releases); o repositório foi atualizado pela última vez em 11 de dezembro de 2026. É uma versão de correção com ajustes de segurança, entre eles a execução de scripts por meio de blocos de estilo manipulados em mensag
+- O SillyTavern tem uma das histórias de preço mais simples deste espaço: é gratuito, e não há plano pago.
+- **Uso gratuito sob a AGPL 3.0.** As versões lançadas são de código aberto e sem custo; o projeto é mantido por voluntários e não tem empresa, assinatura nem versão paga do próprio app.
+- Chat de roleplay com conversas em grupo e livros de memória
+- Imagens de emoções, recursos incorporados, temas e plugins
+- **Usar uma versão antiga.** A v1.19.1 corrigiu uma falha que permitia que conteúdo manipulado de um cartão de personagem, de um chat importado ou de uma resposta do modelo executasse scripts no app ([aviso de segurança](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr-63
+- O Agnaistic (Agnai) é um chat de roleplay de código aberto com conversas em grupo e livros de memória, que também roda sem banco de dados ([README](https://github.com/agnaistic/agnai)). O RisuAI oferece imagens de emoções, recursos incorporados, temas e plugins ([README](https://github.com/kwaroran/
+- Qual é a versão mais recente do SillyTavern?
+- A versão mais recente é a v1.19.1, publicada em 19 de novembro de 2026 (GitHub Releases); o repositório foi atualizado pela última vez em 11 de dezembro de 2026. É uma versão de correção com ajustes de segurança, e o projeto recomenda atualizar.
+- Ele serve bem se você quer controlar em detalhes personagens, lorebooks, chats em grupo e a escolha do backend. Serve mal se você procura um app pronto para conversar ou um assistente geral, porque é preciso instalar Node.js ou Docker e conectar um modelo por conta própria.
+- Dá para usar o SillyTavern totalmente de graça?
+- O app não custa nada. Para também não pagar pelo modelo, rode um backend local como KoboldCpp ou Ollama no seu hardware, ou experimente o [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), uma rede de GPUs de voluntários. Os workers são computadores de outras pessoas e um worker 
+- Onde conseguir personagens para o SillyTavern?
+- A documentação indica cartões da comunidade no menu "Download Extensions & Assets", e o [painel de personagens](https://docs.sillytavern.app/usage/characters/) permite importar um cartão de um arquivo ou de uma URL. Antes de usar cartões de terceiros, verifique conteúdo adulto e direitos autorais.
+- O SillyTavern tem interface em português?
+- As [traduções da interface](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) incluem português europeu (pt-PT), além de alemão, espanhol, francês, japonês, coreano, chinês simplificado e tradicional e árabe. O idioma das respostas depende do modelo conectado.
+- Notas da versão 1.19.1 do SillyTavern — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- Documentação sobre AI Horde e personagens — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), [Characters](https://docs.sillytavern.app/usage/characters/)
+- Arquivos de tradução da interface — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- Agnaistic (Agnai) أداة محادثة مفتوحة المصدر للعب الأدوار بمحادثات جماعية وكتب ذاكرة، وتعمل أيضاً دون قاعدة بيانات ([README](https://github.com/agnaistic/agnai)). ويوفر RisuAI صوراً للمشاعر وأصولاً مضمّنة وسمات وإضافات ([README](https://github.com/kwaroran/Risuai)). أما SillyTavern ففيه عدد كبير جداً
+- ما أحدث إصدار من SillyTavern؟
+- أحدث إصدار هو v1.19.1 الصادر في 19 نوفمبر 2026 (GitHub Releases)، وآخر تحديث للمستودع كان في 11 ديسمبر 2026. وهو إصدار تصحيحي يتضمن إصلاحات أمنية، ويوصي المشروع بالتحديث.
+- يناسبك إذا أردت تحكماً دقيقاً في الشخصيات وكتب المعلومات والمحادثات الجماعية واختيار الواجهة الخلفية. ولا يناسبك إذا أردت تطبيقاً جاهزاً للمحادثة أو مساعداً عاماً، لأن عليك إعداد Node.js أو Docker وربط نموذج بنفسك.
+- هل يمكن استخدام SillyTavern مجاناً بالكامل؟
+- التطبيق نفسه مجاني. ولتجنب دفع ثمن النموذج أيضاً، شغّل واجهة خلفية محلية مثل KoboldCpp أو Ollama على جهازك، أو جرّب [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)، وهي شبكة من معالجات رسومية لمتطوعين. أجهزة العمل فيها تخص أشخاصاً آخرين، وقد يسجّل جهاز معدّل ما ترسله، فلا ترسل 
+- من أين تحصل على شخصيات لـ SillyTavern؟
+- تشير الوثائق إلى بطاقات من إعداد المجتمع في قائمة "Download Extensions & Assets"، وتتيح [لوحة الشخصيات](https://docs.sillytavern.app/usage/characters/) استيراد بطاقة من ملف أو رابط. تحقق من المحتوى المخصص للبالغين وحقوق النشر في بطاقات الآخرين قبل استخدامها.
+- هل يتوفر SillyTavern باللغة العربية؟
+- نعم. تشمل [ترجمات الواجهة](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) العربية، إضافة إلى الألمانية والإسبانية والفرنسية واليابانية والكورية والصينية المبسطة والتقليدية والبرتغالية الأوروبية. أما لغة الردود فتعتمد على النموذج المتصل.
+- **نزّل SillyTavern مجاناً من [مستودع GitHub الرسمي](https://github.com/SillyTavern/SillyTavern)؛ الإصدار الحالي هو v1.19.1 الصادر في 19 نوفمبر 2026 (GitHub Releases).** آخر تحديث للمستودع كان في 11 ديسمبر 2026، فالمشروع يُصان بنشاط ولا يحمل تحذير مشروع متوقف. التوثيق: [docs.sillytavern.app](https://
+- v1.19.1، 19 نوفمبر 2026 (GitHub)
+- 11 ديسمبر 2026 (GitHub)؛ بلا تحذير
+- أحدث إصدار هو **v1.19.1 الصادر في 19 نوفمبر 2026** (GitHub Releases)، وآخر تحديث للمستودع كان في 11 ديسمبر 2026. وهو إصدار تصحيحي يتضمن إصلاحات أمنية، منها تنفيذ نصوص برمجية عبر كتل تنسيق مصممة بخبث في رسائل المحادثة وملاحظات المنشئ ([ملاحظات الإصدار](https://github.com/SillyTavern/SillyTavern/relea
+- يملك SillyTavern واحدة من أبسط قصص التسعير في هذا المجال: هو مجاني، ولا توجد فئة مدفوعة.
+- **مجاني الاستخدام بموجب AGPL 3.0.** الإصدارات المنشورة مفتوحة المصدر وبلا ثمن؛ ويديره متطوعون، ولا توجد شركة ولا اشتراك ولا إصدار مدفوع من التطبيق نفسه.
+- محادثة لعب أدوار بمحادثات جماعية وكتب ذاكرة
+- صور للمشاعر وأصول مضمّنة وسمات وإضافات
+- **تشغيل إصدار قديم.** أصلح الإصدار v1.19.1 ثغرة كانت تسمح لمحتوى مصمم بخبث في بطاقة شخصية أو محادثة مستوردة أو رد من النموذج بتشغيل نصوص برمجية داخل التطبيق ([تنبيه أمني](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr-63cp)). حدّث قبل استيراد بطاقات من أشخاص لا تعرفهم.
+- Agnaistic (Agnai) أداة محادثة مفتوحة المصدر للعب الأدوار بمحادثات جماعية وكتب ذاكرة، وتعمل أيضاً دون قاعدة بيانات ([README](https://github.com/agnaistic/agnai)). ويوفر RisuAI صوراً للمشاعر وأصولاً مضمّنة وسمات وإضافات ([README](https://github.com/kwaroran/Risuai)). أما SillyTavern ففيه عدد كبير جداً
+- ما أحدث إصدار من SillyTavern؟
+- أحدث إصدار هو v1.19.1 الصادر في 19 نوفمبر 2026 (GitHub Releases)، وآخر تحديث للمستودع كان في 11 ديسمبر 2026. وهو إصدار تصحيحي يتضمن إصلاحات أمنية، ويوصي المشروع بالتحديث.
+- يناسبك إذا أردت تحكماً دقيقاً في الشخصيات وكتب المعلومات والمحادثات الجماعية واختيار الواجهة الخلفية. ولا يناسبك إذا أردت تطبيقاً جاهزاً للمحادثة أو مساعداً عاماً، لأن عليك إعداد Node.js أو Docker وربط نموذج بنفسك.
+- هل يمكن استخدام SillyTavern مجاناً بالكامل؟
+- التطبيق نفسه مجاني. ولتجنب دفع ثمن النموذج أيضاً، شغّل واجهة خلفية محلية مثل KoboldCpp أو Ollama على جهازك، أو جرّب [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)، وهي شبكة من معالجات رسومية لمتطوعين. أجهزة العمل فيها تخص أشخاصاً آخرين، وقد يسجّل جهاز معدّل ما ترسله، فلا ترسل 
+- من أين تحصل على شخصيات لـ SillyTavern؟
+- تشير الوثائق إلى بطاقات من إعداد المجتمع في قائمة "Download Extensions & Assets"، وتتيح [لوحة الشخصيات](https://docs.sillytavern.app/usage/characters/) استيراد بطاقة من ملف أو رابط. تحقق من المحتوى المخصص للبالغين وحقوق النشر في بطاقات الآخرين قبل استخدامها.
+- هل يتوفر SillyTavern باللغة العربية؟
+- نعم. تشمل [ترجمات الواجهة](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales) العربية، إضافة إلى الألمانية والإسبانية والفرنسية واليابانية والكورية والصينية المبسطة والتقليدية والبرتغالية الأوروبية. أما لغة الردود فتعتمد على النموذج المتصل.
+- ملاحظات إصدار SillyTavern 1.19.1 — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- وثائق AI Horde والشخصيات — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)، [Characters](https://docs.sillytavern.app/usage/characters/)
+- ملفات ترجمة الواجهة — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+- Agnaistic(Agnai)은 그룹 대화와 메모리 북을 갖춘 오픈소스 롤플레이 채팅으로, 데이터베이스 없이도 실행됩니다([README](https://github.com/agnaistic/agnai)). RisuAI는 감정 이미지, 내장 에셋, 테마, 플러그인을 제공합니다([README](https://github.com/kwaroran/Risuai)). SillyTavern은 설정 항목이 매우 많으며 그만큼 학습 곡선이 가파릅니다.
+- SillyTavern의 최신 버전은 무엇입니까?
+- 최신 릴리스는 2026년 11월 19일에 공개된 v1.19.1(GitHub Releases)이며, 저장소의 마지막 업데이트는 2026년 12월 11일입니다. 보안 수정이 포함된 패치 릴리스이며 프로젝트는 업데이트를 권장합니다.
+- 캐릭터, 로어북, 그룹 채팅, 백엔드 선택을 세밀하게 제어하려는 사용자에게 적합합니다. 바로 대화할 수 있는 앱이나 범용 어시스턴트를 원한다면 적합하지 않습니다. Node.js 또는 Docker를 설치하고 모델을 직접 연결해야 하기 때문입니다.
+- SillyTavern을 완전히 무료로 사용할 수 있습니까?
+- 앱 자체는 무료입니다. 모델 비용도 내지 않으려면 KoboldCpp나 Ollama 같은 로컬 백엔드를 본인 하드웨어에서 실행하거나, 자원봉사자 GPU 네트워크인 [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)를 사용해 보십시오. 워커는 다른 사람의 컴퓨터이며 변조된 워커는 입력을 기록할 수 있으므로 개인 정보는 보내지 마십시오.
+- SillyTavern 캐릭터는 어디에서 구합니까?
+- 공식 문서는 "Download Extensions & Assets" 메뉴의 커뮤니티 카드를 안내하며, [캐릭터 패널](https://docs.sillytavern.app/usage/characters/)에서 파일이나 URL로 카드를 가져올 수 있습니다. 타인이 만든 카드는 사용하기 전에 성인 콘텐츠와 저작권을 확인하십시오.
+- 예. [인터페이스 번역](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)에는 한국어를 비롯해 독일어, 스페인어, 프랑스어, 일본어, 중국어 간체와 번체, 아랍어, 유럽 포르투갈어가 있습니다. 답변 언어는 연결한 모델에 따라 달라집니다.
+- **SillyTavern은 [공식 GitHub 저장소](https://github.com/SillyTavern/SillyTavern)에서 무료로 내려받을 수 있으며, 현재 최신 릴리스는 2026년 11월 19일에 공개된 v1.19.1입니다(GitHub Releases).** 저장소의 마지막 업데이트는 2026년 12월 11일이므로 프로젝트는 활발히 유지보수되고 있으며 방치 프로젝트 경고는 없습니다. 문서: [docs.sillytavern.app](https://docs.sillytavern.app)
+- v1.19.1, 2026년 11월 19일(GitHub)
+- 2026년 12월 11일(GitHub); 방치 경고 없음
+- 최신 릴리스는 **2026년 11월 19일 공개된 v1.19.1**(GitHub Releases)이며, 저장소의 마지막 업데이트는 2026년 12월 11일입니다. 보안 수정이 포함된 패치 릴리스로, 채팅 메시지와 제작자 노트의 조작된 스타일 블록을 통한 스크립트 실행 문제 등이 수정되었습니다([릴리스 노트](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)). 이전 버전은 v1.19.0(2026년 9월 14일)과 Cloudflare Workers AI를 지원 백엔드로 
+- **오래된 버전을 계속 사용하기.** v1.19.1은 캐릭터 카드, 가져온 채팅, 모델 응답의 조작된 내용이 앱에서 스크립트를 실행할 수 있던 결함을 수정했습니다([보안 권고](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-ggcp-mvjr-63cp)). 모르는 사람의 카드를 가져오기 전에 업데이트하십시오.
+- Agnaistic(Agnai)은 그룹 대화와 메모리 북을 갖춘 오픈소스 롤플레이 채팅으로, 데이터베이스 없이도 실행됩니다([README](https://github.com/agnaistic/agnai)). RisuAI는 감정 이미지, 내장 에셋, 테마, 플러그인을 제공합니다([README](https://github.com/kwaroran/Risuai)). SillyTavern은 설정 항목이 매우 많으며 그만큼 학습 곡선이 가파릅니다.
+- SillyTavern의 최신 버전은 무엇입니까?
+- 최신 릴리스는 2026년 11월 19일에 공개된 v1.19.1(GitHub Releases)이며, 저장소의 마지막 업데이트는 2026년 12월 11일입니다. 보안 수정이 포함된 패치 릴리스이며 프로젝트는 업데이트를 권장합니다.
+- 캐릭터, 로어북, 그룹 채팅, 백엔드 선택을 세밀하게 제어하려는 사용자에게 적합합니다. 바로 대화할 수 있는 앱이나 범용 어시스턴트를 원한다면 적합하지 않습니다. Node.js 또는 Docker를 설치하고 모델을 직접 연결해야 하기 때문입니다.
+- SillyTavern을 완전히 무료로 사용할 수 있습니까?
+- 앱 자체는 무료입니다. 모델 비용도 내지 않으려면 KoboldCpp나 Ollama 같은 로컬 백엔드를 본인 하드웨어에서 실행하거나, 자원봉사자 GPU 네트워크인 [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/)를 사용해 보십시오. 워커는 다른 사람의 컴퓨터이며 변조된 워커는 입력을 기록할 수 있으므로 개인 정보는 보내지 마십시오.
+- SillyTavern 캐릭터는 어디에서 구합니까?
+- 공식 문서는 "Download Extensions & Assets" 메뉴의 커뮤니티 카드를 안내하며, [캐릭터 패널](https://docs.sillytavern.app/usage/characters/)에서 파일이나 URL로 카드를 가져올 수 있습니다. 타인이 만든 카드는 사용하기 전에 성인 콘텐츠와 저작권을 확인하십시오.
+- 예. [인터페이스 번역](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)에는 한국어를 비롯해 독일어, 스페인어, 프랑스어, 일본어, 중국어 간체와 번체, 아랍어, 유럽 포르투갈어가 있습니다. 답변 언어는 연결한 모델에 따라 달라집니다.
+- SillyTavern 1.19.1 릴리스 노트 — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
+- AI Horde 및 캐릭터 문서 — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), [Characters](https://docs.sillytavern.app/usage/characters/)
+- 인터페이스 번역 파일 — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
