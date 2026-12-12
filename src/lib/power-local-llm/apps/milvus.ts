@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   reviewSlug: 'milvus-review', // dedicated PromptQuorum review — added 2026-09-18
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, hybridSearch: true, metadataFilter: true, clustered: true, managedCloud: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-11-02', // GitHub API (latest release or push, whichever is newer), read 2026-11-02
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-11-30', // GitHub release v3.0.7, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/milvus-io/milvus',
 }
