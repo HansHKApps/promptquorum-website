@@ -41,6 +41,10 @@ export interface BannerPlan {
   internalCategory?: string
 }
 
+/** Locale URLs that carry no shop banner or side panel although the other locales do. zh VPN page (owner 2026-12-12): the page says
+ *  unapproved VPN use breaks mainland China rules, so it shows no VPN advertising there. */
+const NO_BANNER_URLS: ReadonlySet<string> = new Set(['/zh/prompt-bites/best-vpn-downloading-ai-models'])
+
 /** All banner plans of a page (top banner first, optional second banner), or []: flag off, control page, opted out, or no entry. */
 function basePlansFor(pathname: string): BannerPlan[] {
   if (!AFF_BANNERS_ON) return []
@@ -84,6 +88,7 @@ export function bannerMidIndex(sectionCount: number): number | null {
 /** All banner plans of a page: the base plans plus, on long pages listed in extra.ts, the ~40% (AP2) and ~70% (AP4) banners. The old
  *  end-of-article banner (AP3) is replaced by them on those pages. */
 export function bannerPlansFor(pathname: string): BannerPlan[] {
+  if (NO_BANNER_URLS.has(pathname.split('?')[0].split('#')[0].replace(/\/+$/, ''))) return []
   const plans = basePlansFor(pathname)
   // Text/position test (docs/affiliate-banner-text-position-test.md): arm P1 moves the top banner from the intro slot to the ~40% slot.
   if (plans[0] && plans[0].bannerSlot === 'top' && plans[0].testGroup !== 'internal' && textArmFor(plans[0].group) === 'P1' && !AFF_EXTRA_BANNERS[plans[0].group]) {

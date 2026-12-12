@@ -62640,5 +62640,30 @@
       "t14": "2026-12-25",
       "t28": "2027-01-08"
     }
+  },
+  {
+    "id": "e95742ec-161a-496c-b134-9d44ac756481",
+    "slug": "/zh/prompt-bites/best-vpn-downloading-ai-models",
+    "date": "2026-12-12T12:18:41.168Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "AI模型下载最佳VPN 2026：5款审计与价格对比",
+        "new": "AI模型下载与VPN 2026：审计、价格与当地法律限制"
+      },
+      {
+        "field": "metaDescription",
+        "old": "比较5款用于下载AI模型的VPN（旧版）",
+        "new": "下载AI模型是否需要VPN？对比ProtonVPN、Mullvad、NordVPN、Surfshark和ExpressVPN的公开审计、服务器数量与价格，并说明使用前必须了解的当地法律限制。"
+      },
+      {
+        "field": "faq",
+        "old": "免费VPN够用于模型下载吗：推荐ProtonVPN免费档",
+        "new": "改为厂商说明并加当地法律提示"
+      }
+    ],
+    "reason": "zh VPN page: buy buttons and banner removed, recommendation wording made neutral (unapproved VPN use in mainland China)",
+    "baseline": null,
+    "deployedAt": null
   }
 ]

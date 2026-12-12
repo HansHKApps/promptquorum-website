@@ -753,3 +753,11 @@
 - Obtener ExpressVPN (desde 2,49 $/mes)
 - ~2,49 $/mes (2 años, Basic)
 - En agosto de 2026, Surfshark y el plan de entrada Basic de ExpressVPN están ambos en torno a 2,49 $/mes en un plan de 2 años (Surfshark con dispositivos ilimitados; ExpressVPN Basic con un límite de dispositivos menor que Advanced/Pro). NordVPN está cerca con ~3,49 $/mes en un plan de 2 años.
+
+## 2026-12-12 (vs HEAD)
+- 2026年AI模型下载与VPN：审计、价格与当地法律
+- AI模型下载与VPN 2026：审计、价格与当地法律限制
+- 下载AI模型是否需要VPN？对比ProtonVPN、Mullvad、NordVPN、Surfshark和ExpressVPN的公开审计、服务器数量与价格，并说明使用前必须了解的当地法律限制。
+- 先确认当地法律是否允许：中国大陆限制未经批准的VPN，下载模型请优先使用ModelScope等国内平台。以下为公开信息对比，并非建议使用：ProtonVPN有免费档；Mullvad无需邮箱（固定5欧元/月）；NordVPN列出的国家最多；Surfshark设备数不限；ExpressVPN使用自研Lightway协议。
+- 按厂商说明，ProtonVPN免费档限1台设备，流量不限。其他免费应用请先确认是否公开了外部审计、靠什么盈利。使用任何VPN前请确认当地法律是否允许。
+- 通常会慢一些，因为数据要绕行并加密。具体幅度取决于服务器距离、负载和您的线路，本站未做测量。
