@@ -2104,7 +2104,7 @@
       "images": []
     },
     "best-ai-coding-assistant-local-llm": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-17",
       "hasSections": true,
@@ -2122,11 +2122,11 @@
       "images": [
         {
           "url": "/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp",
-          "title": "AI coding assistants comparison: Continue.dev (best overall, free), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, best teams), Tabnine ($39/mo, best privacy), Windsurf (free/$15/mo, rising alternative). All support local LLMs with varying setup complexity. June 2026."
+          "title": "AI coding assistants comparison: Cline (free, actively maintained), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, enterprise-only), Tabnine ($39/mo, now owned by Tricentis), Devin Desktop formerly Windsurf (free/$20/mo). Continue.dev is read-only. All support local LLMs with varying setup complexity."
         },
         {
           "url": "/images/best-ai-coding-assistant-local-llm-integration-en.svg",
-          "title": "Local LLM integration depth comparison: Continue.dev (top right = easy setup + full feature support locally), Cursor (moderate difficulty, cloud-first with local fallback), Sourcegraph Cody (balanced but cloud-first), Tabnine (bottom left = complex enterprise-only), Windsurf (rising support). Chart shows setup ease vs feature completeness."
+          "title": "Local LLM integration depth chart (setup ease vs feature completeness) from the original comparison. Continue.dev is now read-only; Cline is the maintained reference."
         },
         {
           "url": "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-en.webp",
@@ -2134,7 +2134,7 @@
         },
         {
           "url": "/images/best-ai-coding-assistant-local-llm-privacy-en.svg",
-          "title": "Data flow comparison: Continue.dev local (100% stays on machine), Cursor hybrid (queries to Cursor), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). GDPR/HIPAA compliance requires local or self-hosted only."
+          "title": "Data flow comparison: local-model setups such as Cline or Continue.dev (inference stays on machine), Cursor hybrid (queries to Cursor), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). Local or self-hosted setups limit what leaves your machine, but do not by themselves establish GDPR or HIPAA compliance."
         }
       ]
     },
