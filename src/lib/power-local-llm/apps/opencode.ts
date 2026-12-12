@@ -39,7 +39,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, agentMode: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-11-02', // GitHub API (latest release v1.19.5 on 2026-10-28, last push 2026-11-02), read 2026-11-02
+  lastUpstreamUpdate: '2026-12-09', // GitHub release v2.5.1, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/anomalyco/opencode',
   reviewSlug: 'opencode-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }
