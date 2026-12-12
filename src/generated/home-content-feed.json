@@ -8587,17 +8587,17 @@
   },
   {
     "lang": "en",
-    "title": "Ollama Latest Version 2026: v0.40.5 + Best Models by Use Case",
-    "excerpt": "Ollama's latest version is v0.40.5. See what changed since v0.33, the newest models (Nemotron 3.5, GLM-5.3, Granite 4.2) and which model is best for chat, coding and vision.",
+    "title": "Ollama Latest Version 2026: v0.40.22 + Best Models by Use Case",
+    "excerpt": "Ollama's latest version is v0.40.22. See what changed since v0.33, the newest models (Nemotron 3.5, GLM-5.3, Granite 4.2) and which model is best for chat, coding and vision.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/top-open-source-models-ollama",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
-    "title": "Ollama Aktuelle Version 2026: v0.40.5 + Beste Modelle nach Anwendungsfall",
-    "excerpt": "Die neueste Ollama-Version ist v0.40.5. Änderungen seit v0.33, die neuesten Modelle (Nemotron 3.5, GLM-5.3, Granite 4.2) und das beste Modell für Chat, Code und Vision.",
+    "title": "Ollama Aktuelle Version 2026: v0.40.22 + Beste Modelle nach Anwendungsfall",
+    "excerpt": "Die neueste Ollama-Version ist v0.40.22. Änderungen seit v0.33, die neuesten Modelle (Nemotron 3.5, GLM-5.3, Granite 4.2) und das beste Modell für Chat, Code und Vision.",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/de/local-llms/top-open-source-models-ollama",
@@ -8605,8 +8605,8 @@
   },
   {
     "lang": "fr",
-    "title": "Ollama Dernière Version 2026 : v0.40.5 + Meilleurs Modèles par Cas d'Usage",
-    "excerpt": "La dernière version d'Ollama est la v0.40.5. Découvrez ce qui a changé depuis la v0.33, les nouveaux modèles (Nemotron 3.5, GLM-5.3, Granite 4.2) et le meilleur pour le chat, le code et la vision.",
+    "title": "Ollama Dernière Version 2026 : v0.40.22 + Meilleurs Modèles par Cas d'Usage",
+    "excerpt": "La dernière version d'Ollama est la v0.40.22. Découvrez ce qui a changé depuis la v0.33, les nouveaux modèles (Nemotron 3.5, GLM-5.3, Granite 4.2) et le meilleur pour le chat, le code et la vision.",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/fr/local-llms/top-open-source-models-ollama",
@@ -8614,8 +8614,8 @@
   },
   {
     "lang": "ja",
-    "title": "Ollama最新バージョン2026：v0.40.5＋用途別おすすめモデル",
-    "excerpt": "Ollamaの最新バージョンはv0.40.5。v0.33以降の変更点、最新モデル（Nemotron 3.5、GLM-5.3、Granite 4.2）、チャット・コード・ビジョン向けの最適モデルを紹介します。",
+    "title": "Ollama最新バージョン2026：v0.40.22＋用途別おすすめモデル",
+    "excerpt": "Ollamaの最新バージョンはv0.40.22。v0.33以降の変更点、最新モデル（Nemotron 3.5、GLM-5.3、Granite 4.2）、チャット・コード・ビジョン向けの最適モデルを紹介します。",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/ja/local-llms/top-open-source-models-ollama",
@@ -8623,8 +8623,8 @@
   },
   {
     "lang": "zh",
-    "title": "Ollama最新版本2026：v0.40.5＋按用途选择最佳模型",
-    "excerpt": "Ollama最新版本为v0.40.5。了解v0.33以来的变化、最新模型（Nemotron 3.5、GLM-5.3、Granite 4.2），以及聊天、编程和视觉的最佳模型。",
+    "title": "Ollama最新版本2026：v0.40.22＋按用途选择最佳模型",
+    "excerpt": "Ollama最新版本为v0.40.22。了解v0.33以来的变化、最新模型（Nemotron 3.5、GLM-5.3、Granite 4.2），以及聊天、编程和视觉的最佳模型。",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/zh/local-llms/top-open-source-models-ollama",
@@ -8632,8 +8632,8 @@
   },
   {
     "lang": "es",
-    "title": "Ollama Última Versión 2026: v0.40.5 + Mejores Modelos por Caso de Uso",
-    "excerpt": "La última versión de Ollama es la v0.40.5. Consulta qué cambió desde la v0.33, los modelos más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2) y cuál es el mejor para chat, código y visión.",
+    "title": "Ollama Última Versión 2026: v0.40.22 + Mejores Modelos por Caso de Uso",
+    "excerpt": "La última versión de Ollama es la v0.40.22. Consulta qué cambió desde la v0.33, los modelos más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2) y cuál es el mejor para chat, código y visión.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/es/local-llms/top-open-source-models-ollama",
@@ -8641,8 +8641,8 @@
   },
   {
     "lang": "pt",
-    "title": "Ollama Versão Mais Recente 2026: v0.40.5 + Melhores Modelos por Caso de Uso",
-    "excerpt": "A versão mais recente do Ollama é a v0.40.5. Veja o que mudou desde a v0.33, os modelos mais novos (Nemotron 3.5, GLM-5.3, Granite 4.2) e qual é o melhor para chat, código e visão.",
+    "title": "Ollama Versão Mais Recente 2026: v0.40.22 + Melhores Modelos por Caso de Uso",
+    "excerpt": "A versão mais recente do Ollama é a v0.40.22. Veja o que mudou desde a v0.33, os modelos mais novos (Nemotron 3.5, GLM-5.3, Granite 4.2) e qual é o melhor para chat, código e visão.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/pt/local-llms/top-open-source-models-ollama",
@@ -8650,8 +8650,8 @@
   },
   {
     "lang": "ar",
-    "title": "أحدث إصدار من Ollama 2026: v0.40.5 + أفضل النماذج حسب حالة الاستخدام",
-    "excerpt": "أحدث إصدار من Ollama هو v0.40.5. اطّلع على ما تغيّر منذ v0.33 وأحدث النماذج (Nemotron 3.5 وGLM-5.3 وGranite 4.2) وأفضل نموذج للمحادثة والبرمجة والرؤية.",
+    "title": "أحدث إصدار من Ollama 2026: v0.40.22 + أفضل النماذج حسب حالة الاستخدام",
+    "excerpt": "أحدث إصدار من Ollama هو v0.40.22. اطّلع على ما تغيّر منذ v0.33 وأحدث النماذج (Nemotron 3.5 وGLM-5.3 وGranite 4.2) وأفضل نموذج للمحادثة والبرمجة والرؤية.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ar/local-llms/top-open-source-models-ollama",
@@ -8659,8 +8659,8 @@
   },
   {
     "lang": "ko",
-    "title": "Ollama 최신 버전 2026: v0.40.5 + 용도별 최고 모델",
-    "excerpt": "Ollama 최신 버전은 v0.40.5입니다. v0.33 이후 변경 사항, 최신 모델(Nemotron 3.5, GLM-5.3, Granite 4.2), 채팅·코딩·비전에 가장 좋은 모델을 확인하세요.",
+    "title": "Ollama 최신 버전 2026: v0.40.22 + 용도별 최고 모델",
+    "excerpt": "Ollama 최신 버전은 v0.40.22입니다. v0.33 이후 변경 사항, 최신 모델(Nemotron 3.5, GLM-5.3, Granite 4.2), 채팅·코딩·비전에 가장 좋은 모델을 확인하세요.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ko/local-llms/top-open-source-models-ollama",
@@ -21469,7 +21469,7 @@
     "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
     "excerpt": "Local AI on Android in 2026: what runs offline, what does not, RAM and chip limits, and the apps we cover by chat, voice, vision, documents and more.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21478,7 +21478,7 @@
     "title": "Lokale KI auf Android 2026: Was möglich ist, was nicht, und die Apps, die wir behandeln",
     "excerpt": "Lokale KI auf Android 2026: was offline läuft, was nicht, RAM- und Chip-Grenzen sowie die behandelten Apps nach Aufgabe, von Chat bis Dokumente.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21487,7 +21487,7 @@
     "title": "IA locale sur Android en 2026 : ce qui est possible, ce qui ne l'est pas et les applications que nous couvrons",
     "excerpt": "IA locale sur Android en 2026 : ce qui marche hors ligne, limites de RAM et de puce, et nos applications classées par usage : chat, voix, vision, docs.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21496,7 +21496,7 @@
     "title": "2026年のAndroidローカルAI：できること、できないこと、対応アプリ",
     "excerpt": "2026年のAndroidローカルAIを解説。オフラインで動くこと、動かないこと、RAMとチップの限界、チャットや音声など用途別の対応アプリをまとめました。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21505,7 +21505,7 @@
     "title": "2026年安卓本地AI：能做什么、不能做什么，以及我们收录的应用",
     "excerpt": "2026年安卓本地AI指南：哪些任务能离线运行、哪些不能，内存与芯片限制，以及我们收录的应用按聊天、语音、视觉、文档等任务的分类，另含开发者路径。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21514,7 +21514,7 @@
     "title": "IA local en Android en 2026: qué es posible, qué no y las apps que cubrimos",
     "excerpt": "IA local en Android en 2026: qué funciona sin conexión, qué no, límites de RAM y chip, y las apps que cubrimos según chat, voz, visión y documentos.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21523,7 +21523,7 @@
     "title": "IA local no Android em 2026: o que é possível, o que não é e os apps que cobrimos",
     "excerpt": "IA local no Android em 2026: o que roda offline, o que não roda, limites de RAM e chip, e os apps que cobrimos para chat, voz, visão, documentos e mais.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21532,7 +21532,7 @@
     "title": "الذكاء الاصطناعي المحلي على Android في 2026: ما الممكن وما غير الممكن والتطبيقات التي نغطيها",
     "excerpt": "الذكاء الاصطناعي المحلي على Android في 2026: ما يعمل دون اتصال وما لا يعمل، وحدود الذاكرة والشرائح، والتطبيقات التي نغطيها لكل مهمة، كالدردشة والصوت.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -21541,7 +21541,7 @@
     "title": "2026년 Android 로컬 AI: 가능한 것, 불가능한 것, 그리고 다루는 앱",
     "excerpt": "2026년 Android 로컬 AI: 오프라인으로 되는 것과 안 되는 것, RAM과 칩의 한계, 우리가 다루는 앱을 용도별로 정리했습니다.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/local-ai-on-android-guide",
     "cluster": "power-local-llm"
   },
@@ -55327,7 +55327,7 @@
     "title": "tgpt Review: AI in Your Terminal, No API Key Required",
     "excerpt": "tgpt is a free, open-source terminal AI chat tool with no login or API key by default. How it works, how to install it, and how to fix common errors.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55336,7 +55336,7 @@
     "title": "tgpt Review: KI in Ihrem Terminal, ohne API-Schlüssel",
     "excerpt": "tgpt ist ein kostenloses, quelloffenes KI-Chat-Tool fürs Terminal, standardmäßig ohne Login und API-Key. So funktioniert es, so installieren Sie es, so beheben Sie Fehler.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55345,7 +55345,7 @@
     "title": "tgpt : l'IA dans votre terminal, sans clé API",
     "excerpt": "tgpt est un outil de chat IA gratuit et open source pour le terminal, sans connexion ni clé API par défaut. Fonctionnement, installation et correction des erreurs courantes.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55354,7 +55354,7 @@
     "title": "tgptレビュー：APIキー不要でターミナルにAIを",
     "excerpt": "tgpt はターミナルで使える無料のオープンソースAIチャットツールで、標準ではログインもAPIキーも不要です。仕組み、インストール方法、よくあるエラーの対処法を解説します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55363,7 +55363,7 @@
     "title": "tgpt评测：终端里的AI，无需API密钥",
     "excerpt": "tgpt 是一款免费开源的终端 AI 聊天工具，默认无需登录和 API 密钥。了解它的工作原理、安装方法以及常见错误的解决办法。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55372,7 +55372,7 @@
     "title": "tgpt: IA en tu terminal, sin necesidad de clave API",
     "excerpt": "tgpt es una herramienta de chat con IA gratuita y de código abierto para la terminal, sin inicio de sesión ni clave API por defecto. Cómo funciona, cómo instalarla y cómo corregir errores.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55381,7 +55381,7 @@
     "title": "tgpt: IA no seu terminal, sem precisar de chave de API",
     "excerpt": "tgpt é uma ferramenta de chat com IA gratuita e de código aberto para o terminal, sem login nem chave de API por padrão. Como funciona, como instalar e como corrigir erros.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55390,7 +55390,7 @@
     "title": "مراجعة tgpt: ذكاء اصطناعي في طرفيتك دون الحاجة إلى مفتاح API",
     "excerpt": "tgpt أداة دردشة بالذكاء الاصطناعي مجانية ومفتوحة المصدر للطرفية، دون تسجيل دخول أو مفتاح API افتراضيًا. كيف تعمل وكيف تثبّتها وكيف تعالج الأخطاء الشائعة.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -55399,7 +55399,7 @@
     "title": "tgpt 리뷰: API 키 없이 터미널에서 사용하는 AI",
     "excerpt": "tgpt는 기본적으로 로그인과 API 키가 필요 없는 무료 오픈소스 터미널 AI 채팅 도구입니다. 작동 방식, 설치 방법, 자주 겪는 오류 해결법을 안내합니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
