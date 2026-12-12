@@ -767,6 +767,7 @@ https://www.promptquorum.com/power-local-llm/unstructured-review
 https://www.promptquorum.com/power-local-llm/us-state-ai-employment-laws-compliance
 https://www.promptquorum.com/power-local-llm/valo-review
 https://www.promptquorum.com/power-local-llm/vane-review
+https://www.promptquorum.com/power-local-llm/vanta-client-review
 https://www.promptquorum.com/power-local-llm/vast-ai-review
 https://www.promptquorum.com/power-local-llm/vla-models-robots-local-inference
 https://www.promptquorum.com/power-local-llm/vllm-explained
