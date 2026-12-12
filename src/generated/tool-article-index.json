@@ -807,6 +807,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vllm-mlx-review",
+        "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
+        "url": "/power-local-llm/vllm-mlx-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -827,14 +835,6 @@
         "title": "Unsloth Review: Free Fine-Tuning for LLMs, Images & Audio",
         "url": "/power-local-llm/unsloth-review",
         "dateModified": "2026-10-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vllm-mlx-review",
-        "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
-        "url": "/power-local-llm/vllm-mlx-review",
-        "dateModified": "2026-09-19",
         "tier": "about"
       },
       {
@@ -3959,18 +3959,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-knowledge-retrieval-compared",
-        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
-        "dateModified": "2026-11-20",
+        "slug": "openrag-review",
+        "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
+        "url": "/power-local-llm/openrag-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "openrag-review",
-        "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
-        "url": "/power-local-llm/openrag-review",
-        "dateModified": "2026-11-06",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
         "tier": "about"
       },
       {
@@ -4349,18 +4349,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "qdrant-review",
-        "title": "Qdrant Review: The Self-Hosted Vector Database for RAG",
-        "url": "/power-local-llm/qdrant-review",
+        "slug": "pydantic-ai-review",
+        "title": "Pydantic AI Review: Features, Structured Outputs, Alternatives",
+        "url": "/power-local-llm/pydantic-ai-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-knowledge-retrieval-compared",
-        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
-        "dateModified": "2026-11-20",
+        "slug": "qdrant-review",
+        "title": "Qdrant Review: The Self-Hosted Vector Database for RAG",
+        "url": "/power-local-llm/qdrant-review",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -4648,7 +4648,7 @@
         "slug": "pydantic-ai-review",
         "title": "Pydantic AI Review: Features, Structured Outputs, Alternatives",
         "url": "/power-local-llm/pydantic-ai-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -4770,7 +4770,7 @@
         "slug": "pydantic-ai-review",
         "title": "Pydantic AI Review: Features, Structured Outputs, Alternatives",
         "url": "/power-local-llm/pydantic-ai-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5000,7 +5000,7 @@
         "slug": "pydantic-ai-review",
         "title": "Pydantic AI Review: Features, Structured Outputs, Alternatives",
         "url": "/power-local-llm/pydantic-ai-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -5044,7 +5044,7 @@
         "slug": "pydantic-ai-review",
         "title": "Pydantic AI Review: Features, Structured Outputs, Alternatives",
         "url": "/power-local-llm/pydantic-ai-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -5564,7 +5564,7 @@
         "slug": "parrot-review",
         "title": "Parrot Review: Free Offline Text-to-Speech That Reads Selected Text Aloud",
         "url": "/power-local-llm/parrot-review",
-        "dateModified": "2026-10-18",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10645,18 +10645,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "nativ-review",
-        "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
-        "url": "/power-local-llm/nativ-review",
-        "dateModified": "2026-11-18",
+        "slug": "vllm-mlx-review",
+        "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
+        "url": "/power-local-llm/vllm-mlx-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "vllm-mlx-review",
-        "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
-        "url": "/power-local-llm/vllm-mlx-review",
-        "dateModified": "2026-09-19",
+        "slug": "nativ-review",
+        "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
+        "url": "/power-local-llm/nativ-review",
+        "dateModified": "2026-11-18",
         "tier": "mentioned"
       }
     ],
@@ -10700,7 +10700,7 @@
         "slug": "parrot-review",
         "title": "Parrot Review: Free Offline Text-to-Speech That Reads Selected Text Aloud",
         "url": "/power-local-llm/parrot-review",
-        "dateModified": "2026-10-18",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10910,7 +10910,7 @@
         "slug": "openrag-review",
         "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
         "url": "/power-local-llm/openrag-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -14135,18 +14135,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "next-ai-draw-io-review",
-        "title": "Next AI Draw.io Review: Chat-Driven draw.io Diagrams on the Web, Desktop and MCP",
-        "url": "/power-local-llm/next-ai-draw-io-review",
-        "dateModified": "2026-11-18",
+        "slug": "openrag-review",
+        "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
+        "url": "/power-local-llm/openrag-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "openrag-review",
-        "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
-        "url": "/power-local-llm/openrag-review",
-        "dateModified": "2026-11-06",
+        "slug": "next-ai-draw-io-review",
+        "title": "Next AI Draw.io Review: Chat-Driven draw.io Diagrams on the Web, Desktop and MCP",
+        "url": "/power-local-llm/next-ai-draw-io-review",
+        "dateModified": "2026-11-18",
         "tier": "mentioned"
       },
       {
@@ -14594,7 +14594,7 @@
         "slug": "vllm-mlx-review",
         "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
         "url": "/power-local-llm/vllm-mlx-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -14707,17 +14707,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "claude-code-local-review",
-        "title": "claude-code-local Review: Run Claude Code on a Local Model",
-        "url": "/power-local-llm/claude-code-local-review",
-        "dateModified": "2026-09-19",
+        "slug": "vllm-mlx-review",
+        "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
+        "url": "/power-local-llm/vllm-mlx-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlxcel-review",
-        "title": "mlxcel Review: Rust-Native MLX Inference Runtime",
-        "url": "/power-local-llm/mlxcel-review",
+        "slug": "claude-code-local-review",
+        "title": "claude-code-local Review: Run Claude Code on a Local Model",
+        "url": "/power-local-llm/claude-code-local-review",
         "dateModified": "2026-09-19",
         "tier": "mentioned"
       }
@@ -15007,17 +15007,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlxcel-review",
-        "title": "mlxcel Review: Rust-Native MLX Inference Runtime",
-        "url": "/power-local-llm/mlxcel-review",
-        "dateModified": "2026-09-19",
+        "slug": "vllm-mlx-review",
+        "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
+        "url": "/power-local-llm/vllm-mlx-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "vllm-mlx-review",
-        "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
-        "url": "/power-local-llm/vllm-mlx-review",
+        "slug": "mlxcel-review",
+        "title": "mlxcel Review: Rust-Native MLX Inference Runtime",
+        "url": "/power-local-llm/mlxcel-review",
         "dateModified": "2026-09-19",
         "tier": "mentioned"
       }
@@ -15326,7 +15326,7 @@
         "slug": "vllm-mlx-review",
         "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
         "url": "/power-local-llm/vllm-mlx-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -15792,7 +15792,7 @@
         "slug": "lm-playground-review",
         "title": "LM Playground Review: Open-Source Offline LLM Chat for Android",
         "url": "/power-local-llm/lm-playground-review",
-        "dateModified": "2026-10-16",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -17801,6 +17801,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "openrag-review",
+        "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
+        "url": "/power-local-llm/openrag-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
@@ -17813,14 +17821,6 @@
         "title": "Nutrient Review: Commercial PDF SDK With a Markdown Converter",
         "url": "/power-local-llm/nutrient-review",
         "dateModified": "2026-11-17",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openrag-review",
-        "title": "OpenRAG Review: Open-Source Agentic RAG Platform",
-        "url": "/power-local-llm/openrag-review",
-        "dateModified": "2026-11-06",
         "tier": "about"
       },
       {
