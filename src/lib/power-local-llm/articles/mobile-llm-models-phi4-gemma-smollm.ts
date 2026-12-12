@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'on-device multimodal model',
     ],
     leadAnswerBlock:
-      '**For most flagship phones (8 GB+ RAM) in 2026, Phi-4 Mini (3.8B) at Q4_K_M quantisation is the smartest model that runs at usable speed (~13–18 tokens/sec on iPhone 17 Pro).** For older 6 GB phones, Qwen3 1.7B or SmolLM 2 1.7B fit comfortably and produce coherent short-form responses. SmolLM 2 1.7B is the fastest tokens-per-second on every reference phone. Qwen3 1.7B is the strongest multilingual option (100+ languages, including Chinese, Japanese, Arabic). Gemma 3 4B is the balanced default if Phi-4 Mini is unavailable in your app. Gemma 3 1B is the lightweight pick for very old phones (4 GB RAM). Llama 3.2 3B is the most widely supported 3B workhorse with the broadest tool support. The best phone for local LLMs is the one with the most RAM and the newest flagship chip — 8 GB RAM is the practical minimum for the 3B–4B models, 12 GB for Q5_K_M.',
+      '**For most flagship phones (8 GB+ RAM) in 2026, Phi-4 Mini (3.8B) at Q4_K_M quantisation is the smartest model that runs at usable speed (~13–18 tokens/sec on iPhone 17 Pro).** For older 6 GB phones, Qwen3 1.7B or SmolLM 2 1.7B fit comfortably and produce coherent short-form responses. SmolLM 2 1.7B is the fastest tokens-per-second on every reference phone. Qwen3 1.7B is the strongest multilingual option (its model card states 100+ languages and dialects, without naming them). Gemma 3 4B is the balanced default if Phi-4 Mini is unavailable in your app. Gemma 3 1B is the lightweight pick for very old phones (4 GB RAM). Llama 3.2 3B is the most widely supported 3B workhorse with the broadest tool support. The best phone for local LLMs is the one with the most RAM and the newest flagship chip — 8 GB RAM is the practical minimum for the 3B–4B models, 12 GB for Q5_K_M.',
     quickAnswerTop: {
       question: 'What is the best local LLM model for mobile in 2026?',
       answer:
@@ -107,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) is the smartest small model in 2026.** Best for flagship phones with 8 GB+ RAM — runs at ~13–18 tokens/sec on iPhone 17 Pro and ~10–15 on iPhone 16 Pro. Strongest reasoning per parameter of any sub-4B model.',
           '**SmolLM 2 1.7B is the fastest tokens-per-second on every reference phone.** ~26–32 tok/sec on iPhone 17 Pro, ~20–28 on Galaxy S25 Ultra. Best when responsiveness matters more than answer depth (snappy chat, autocomplete-style tasks).',
-          '**Qwen3 1.7B is the strongest multilingual mobile model.** Its model card lists support for 100+ languages and dialects, including Chinese, Japanese, Arabic, and German. Best choice for translation, non-English drafting, and travel use.',
+          '**Qwen3 1.7B is the strongest multilingual mobile model.** Its model card states support for 100+ languages and dialects but does not name them, so check your language before relying on it. Best choice for translation, non-English drafting, and travel use.',
           '**Gemma 3 4B is the balanced default.** Slightly slower than Phi-4 Mini on the same hardware but matches it on chat and summarisation. Best when Phi-4 Mini is unavailable in your app or you want Google\'s training-data mix.',
           '**Gemma 3 1B is the lightweight pick for older phones.** Fits in 4 GB RAM (iPhone SE 3rd gen, older Android). Limited multi-step reasoning but produces coherent 1–2 paragraph responses faster than any other model on weak hardware.',
           '**Llama 3.2 3B is the most widely supported 3B workhorse.** Best tool-calling support among the six, broadest app compatibility, strongest community fine-tunes. Slightly behind Phi-4 Mini on raw quality but more reliable in edge cases.',
@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B: Lightweight Pick for Older Phones',
         content:
-          '**Gemma 3 1B (Google DeepMind, 2025) is the smallest viable mobile model in 2026 — ~720 MB at Q4_K_M and runs on 4 GB phones.** Quality is limited to short coherent responses (1–2 paragraphs) but it is the only option below 1 GB that produces usable output on weak hardware.',
+          '**Gemma 3 1B (Google DeepMind, 2025) is the smallest viable mobile model in 2026 — ~720 MB at Q4_K_M and runs on 4 GB phones.** Quality is limited to short coherent responses (1–2 paragraphs) but at ~720 MB it is the one model of the six in this guide below 1 GB at Q4_K_M, which makes it this guide\'s pick for weak hardware.',
         items: [
           '**Parameters and training:** 1B parameters; same Gemma 3 family architecture as the 4B model but with reduced training compute. Trained for efficient inference on edge devices.',
           '**Memory footprint:** ~720 MB at Q4_K_M, ~900 MB at Q5_K_M. Runs on iPhone SE 3rd gen, iPhone 12 / 13, older Android (4 GB RAM minimum).',
@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: Strongest Multilingual Mobile Model',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) is the strongest multilingual mobile model in 2026 — its model card lists support for 100+ languages and dialects, including Chinese, Japanese, Korean, Arabic, German, French, Spanish, and Russian.** Best choice for translation, non-English chat, and travel use where the user switches languages mid-conversation.',
+          '**Qwen3 1.7B (Alibaba, 2024) is the strongest multilingual mobile model in 2026 — its model card states support for 100+ languages and dialects, without naming them.** Best choice for translation, non-English chat, and travel use where the user switches languages mid-conversation.',
         items: [
           '**Parameters and training:** 1.7B parameters; trained on Alibaba\'s multilingual corpus with strong representation of CJK languages, Arabic, and major European languages. Architecture optimised for multilingual reasoning.',
           '**Memory footprint:** ~1.1 GB at Q4_K_M. Fits on any phone with 6 GB+ RAM.',
@@ -330,7 +330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3B is the only model in this lineup with broad tool-calling support reliable enough for on-device agent workflows — see [Local AI Agents with MCP 2026](/power-local-llm/local-ai-agents-with-mcp) for the agent layer. Phi-4 Mini and SmolLM 2 can technically tool-call but Llama 3.2 3B is the only one production-ready in 2026.',
+            text: 'For on-device agent workflows, this guide\'s pick is Llama 3.2 3B: the [Ollama library](https://ollama.com/library/llama3.2) tags it for tools and lists tool use among its tasks — see [Local AI Agents with MCP 2026](/power-local-llm/local-ai-agents-with-mcp) for the agent layer. Phi-4 Mini and SmolLM 2 can also tool-call; this guide reports no measured comparison of tool-calling reliability.',
           },
         ],
       },
@@ -741,7 +741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modelo multimodal en el dispositivo',
     ],
     leadAnswerBlock:
-      '**Para la mayoría de los teléfonos gama alta (8 GB+ de RAM) en 2026, Phi-4 Mini (3.8B) con cuantización Q4_K_M es el modelo más inteligente que funciona a una velocidad utilizable (~13–18 tokens/seg en iPhone 17 Pro).** En teléfonos más antiguos de 6 GB, Qwen3 1.7B o SmolLM 2 1.7B caben cómodamente y producen respuestas cortas coherentes. SmolLM 2 1.7B es el más rápido en tokens por segundo en todos los teléfonos de referencia. Qwen3 1.7B es la mejor opción multilingüe (más de 100 idiomas, incluidos chino, japonés y árabe). Gemma 3 4B es el estándar equilibrado cuando Phi-4 Mini no está disponible en tu app. Gemma 3 1B es la opción ligera para teléfonos muy antiguos (4 GB de RAM). Llama 3.2 3B es el todoterreno 3B con más soporte con el soporte de herramientas más amplio. El mejor teléfono para LLM locales es el que tiene más RAM y el chip insignia más reciente: 8 GB de RAM es el mínimo práctico para los modelos de 3B–4B, y 12 GB para Q5_K_M.',
+      '**Para la mayoría de los teléfonos gama alta (8 GB+ de RAM) en 2026, Phi-4 Mini (3.8B) con cuantización Q4_K_M es el modelo más inteligente que funciona a una velocidad utilizable (~13–18 tokens/seg en iPhone 17 Pro).** En teléfonos más antiguos de 6 GB, Qwen3 1.7B o SmolLM 2 1.7B caben cómodamente y producen respuestas cortas coherentes. SmolLM 2 1.7B es el más rápido en tokens por segundo en todos los teléfonos de referencia. Qwen3 1.7B es la mejor opción multilingüe (su ficha de modelo declara más de 100 idiomas y dialectos, sin enumerarlos). Gemma 3 4B es el estándar equilibrado cuando Phi-4 Mini no está disponible en tu app. Gemma 3 1B es la opción ligera para teléfonos muy antiguos (4 GB de RAM). Llama 3.2 3B es el todoterreno 3B con más soporte con el soporte de herramientas más amplio. El mejor teléfono para LLM locales es el que tiene más RAM y el chip insignia más reciente: 8 GB de RAM es el mínimo práctico para los modelos de 3B–4B, y 12 GB para Q5_K_M.',
     quickAnswerTop: {
       question: '¿Cuál es el mejor modelo LLM local para móviles en 2026?',
       answer:
@@ -787,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) es el modelo pequeño más inteligente en 2026.** El mejor para teléfonos gama alta con 8 GB+ de RAM — funciona a ~13–18 tokens/seg en iPhone 17 Pro y ~10–15 en iPhone 16 Pro. El mayor razonamiento por parámetro de cualquier modelo sub-4B.',
           '**SmolLM 2 1.7B es el más rápido en tokens por segundo en todos los teléfonos de referencia.** ~26–32 tok/seg en iPhone 17 Pro, ~20–28 en Galaxy S25 Ultra. El mejor cuando la velocidad de respuesta importa más que la profundidad (chat ágil, tareas de autocompletado).',
-          '**Qwen3 1.7B es el mejor modelo móvil multilingüe.** Su ficha de modelo indica compatibilidad con más de 100 idiomas y dialectos, entre ellos chino, japonés, árabe y alemán. La mejor opción para traducción, redacción en otros idiomas y uso en viajes.',
+          '**Qwen3 1.7B es el mejor modelo móvil multilingüe.** Su ficha de modelo declara más de 100 idiomas y dialectos, pero no los enumera, así que comprueba tu idioma antes de depender de él. La mejor opción para traducción, redacción en otros idiomas y uso en viajes.',
           '**Gemma 3 4B es la opción equilibrada predeterminada.** Ligeramente más lento que Phi-4 Mini en el mismo hardware, pero equiparable en chat y resumen. El mejor cuando Phi-4 Mini no está disponible en tu app o prefieres la mezcla de datos de entrenamiento de Google.',
           '**Gemma 3 1B es la opción ligera para teléfonos antiguos.** Cabe en 4 GB de RAM (iPhone SE 3.ª gen, Android antiguo). Razonamiento multi-paso limitado, pero produce respuestas coherentes de 1–2 párrafos más rápido que cualquier otro modelo en hardware débil.',
           '**Llama 3.2 3B es el todoterreno 3B con más soporte.** El mejor soporte de tool calling entre los seis, la mayor compatibilidad con apps y el mayor ecosistema comunitario de fine-tunes. Ligeramente por detrás de Phi-4 Mini en calidad bruta pero más fiable en casos límite.',
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B: opción ligera para teléfonos antiguos',
         content:
-          '**Gemma 3 1B (Google DeepMind, 2025) es el modelo móvil viable más pequeño en 2026 — ~720 MB en Q4_K_M y funciona en teléfonos de 4 GB.** La calidad se limita a respuestas cortas coherentes (1–2 párrafos), pero es la única opción por debajo de 1 GB que produce salida utilizable en hardware débil.',
+          '**Gemma 3 1B (Google DeepMind, 2025) es el modelo móvil viable más pequeño en 2026 — ~720 MB en Q4_K_M y funciona en teléfonos de 4 GB.** La calidad se limita a respuestas cortas coherentes (1–2 párrafos), pero con ~720 MB es el único de los seis modelos de esta guía por debajo de 1 GB en Q4_K_M, por eso es la elección de la guía para hardware débil.',
         items: [
           '**Parámetros y entrenamiento:** 1B parámetros; la misma arquitectura de la familia Gemma 3 que el modelo de 4B pero con menor cómputo de entrenamiento. Entrenado para inferencia eficiente en dispositivos edge.',
           '**Huella de memoria:** ~720 MB en Q4_K_M, ~900 MB en Q5_K_M. Funciona en iPhone SE 3.ª gen, iPhone 12/13, Android antiguo (mínimo 4 GB de RAM).',
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: el mejor modelo móvil multilingüe',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) es el mejor modelo móvil multilingüe en 2026 — su ficha de modelo indica compatibilidad con más de 100 idiomas y dialectos, incluidos chino, japonés, coreano, árabe, alemán, francés, español y ruso.** La mejor opción para traducción, chat en idiomas distintos al inglés y uso en viajes donde el usuario cambia de idioma a mitad de conversación.',
+          '**Qwen3 1.7B (Alibaba, 2024) es el mejor modelo móvil multilingüe en 2026 — su ficha de modelo declara más de 100 idiomas y dialectos, sin enumerarlos.** La mejor opción para traducción, chat en idiomas distintos al inglés y uso en viajes donde el usuario cambia de idioma a mitad de conversación.',
         items: [
           '**Parámetros y entrenamiento:** 1,7B parámetros; entrenado en el corpus multilingüe de Alibaba con fuerte representación de idiomas CJK, árabe y las principales lenguas europeas. Arquitectura optimizada para razonamiento multilingüe.',
           '**Huella de memoria:** ~1,1 GB en Q4_K_M. Cabe en cualquier teléfono con 6 GB+ de RAM.',
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3B es el único modelo de este grupo con soporte de tool calling lo suficientemente fiable para flujos de trabajo de agentes en el dispositivo — consulta [Agentes de IA locales con MCP 2026](/es/power-local-llm/local-ai-agents-with-mcp). Phi-4 Mini y SmolLM 2 técnicamente pueden hacer tool calling, pero Llama 3.2 3B es el único listo para producción en 2026.',
+            text: 'Para flujos de agentes en el dispositivo, la elección de esta guía es Llama 3.2 3B: la [biblioteca de Ollama](https://ollama.com/library/llama3.2) lo etiqueta para herramientas y cita el uso de herramientas entre sus tareas — consulta [Agentes de IA locales con MCP 2026](/es/power-local-llm/local-ai-agents-with-mcp). Phi-4 Mini y SmolLM 2 también pueden hacer tool calling; esta guía no ofrece una comparación medida de su fiabilidad.',
           },
         ],
       },
@@ -1629,7 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B: opção leve para celulares antigos',
         content:
-          '**O Gemma 3 1B (Google DeepMind, 2025) é o modelo de celular viável mais pequeno em 2026 — ~720 MB em Q4_K_M e roda em celulares de 4 GB.** A qualidade limita-se a respostas curtas coerentes (1–2 parágrafos), mas é a única opção abaixo de 1 GB que produz saída utilizável em hardware fraco.',
+          '**O Gemma 3 1B (Google DeepMind, 2025) é o modelo de celular viável mais pequeno em 2026 — ~720 MB em Q4_K_M e roda em celulares de 4 GB.** A qualidade limita-se a respostas curtas coerentes (1–2 parágrafos), mas, com ~720 MB, é o único dos seis modelos deste guia abaixo de 1 GB em Q4_K_M, por isso é a escolha do guia para hardware fraco.',
         items: [
           '**Parâmetros e treinamento:** 1B parâmetros; a mesma arquitetura da família Gemma 3 que o modelo de 4B, mas com menor computação de treinamento. Treinado para inferência eficiente em dispositivos edge.',
           '**Consumo de memória:** ~720 MB em Q4_K_M, ~900 MB em Q5_K_M. Funciona em iPhone SE 3ª geração, iPhone 12/13, Android antigo (mínimo 4 GB de RAM).',
@@ -1703,7 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'O Llama 3.2 3B é o único modelo deste grupo com suporte de tool calling confiável o suficiente para fluxos de trabalho de agentes no dispositivo — veja [Agentes de IA locais com MCP 2026](/pt/power-local-llm/local-ai-agents-with-mcp). O Phi-4 Mini e o SmolLM 2 podem tecnicamente fazer tool calling, mas o Llama 3.2 3B é o único pronto para produção em 2026.',
+            text: 'Para fluxos de agentes no dispositivo, a escolha deste guia é o Llama 3.2 3B: a [biblioteca do Ollama](https://ollama.com/library/llama3.2) o marca para ferramentas e cita o uso de ferramentas entre suas tarefas — veja [Agentes de IA locais com MCP 2026](/pt/power-local-llm/local-ai-agents-with-mcp). O Phi-4 Mini e o SmolLM 2 também fazem tool calling; este guia não traz uma comparação medida de confiabilidade.',
           },
         ],
       },
@@ -2128,7 +2128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'On-Device multimodales Modell',
     ],
     leadAnswerBlock:
-      '**Für die meisten Flaggschiff-Smartphones (8 GB+ RAM) in 2026 ist Phi-4 Mini (3.8B) mit Q4_K_M-Quantisierung das klügste Modell, das mit nutzbarer Geschwindigkeit läuft (~13–18 Tokens/Sek. auf dem iPhone 17 Pro).** Auf älteren 6-GB-Geräten passen Qwen3 1.7B oder SmolLM 2 1.7B problemlos und liefern kohärente Kurzantworten. SmolLM 2 1.7B ist das schnellste Modell (Tokens pro Sekunde) auf jedem Referenz-Smartphone. Qwen3 1.7B ist die stärkste mehrsprachige Option (über 100 Sprachen, darunter Chinesisch, Japanisch und Arabisch). Gemma 3 4B ist der ausgewogene Standard, wenn Phi-4 Mini in Ihrer App nicht verfügbar ist. Gemma 3 1B ist die leichte Wahl für sehr alte Geräte (4 GB RAM). Llama 3.2 3B ist der am weitesten unterstützte 3B-Allrounder mit der breitesten Tool-Unterstützung. Das beste Smartphone für lokale LLMs ist das mit dem meisten RAM und dem neuesten Flaggschiff-Chip – 8 GB RAM sind das praktische Minimum für die 3B–4B-Modelle, 12 GB für Q5_K_M.',
+      '**Für die meisten Flaggschiff-Smartphones (8 GB+ RAM) in 2026 ist Phi-4 Mini (3.8B) mit Q4_K_M-Quantisierung das klügste Modell, das mit nutzbarer Geschwindigkeit läuft (~13–18 Tokens/Sek. auf dem iPhone 17 Pro).** Auf älteren 6-GB-Geräten passen Qwen3 1.7B oder SmolLM 2 1.7B problemlos und liefern kohärente Kurzantworten. SmolLM 2 1.7B ist das schnellste Modell (Tokens pro Sekunde) auf jedem Referenz-Smartphone. Qwen3 1.7B ist die stärkste mehrsprachige Option (laut Modellkarte über 100 Sprachen und Dialekte, die dort nicht einzeln genannt werden). Gemma 3 4B ist der ausgewogene Standard, wenn Phi-4 Mini in Ihrer App nicht verfügbar ist. Gemma 3 1B ist die leichte Wahl für sehr alte Geräte (4 GB RAM). Llama 3.2 3B ist der am weitesten unterstützte 3B-Allrounder mit der breitesten Tool-Unterstützung. Das beste Smartphone für lokale LLMs ist das mit dem meisten RAM und dem neuesten Flaggschiff-Chip – 8 GB RAM sind das praktische Minimum für die 3B–4B-Modelle, 12 GB für Q5_K_M.',
     quickAnswerTop: {
       question: 'Was ist das beste lokale KI-Modell für Mobilgeräte in 2026?',
       answer:
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) ist das klügste kleine Modell in 2026.** Optimal für Flaggschiff-Smartphones mit 8 GB+ RAM – läuft mit ~13–18 Tokens/Sek. auf dem iPhone 17 Pro und ~10–15 auf dem iPhone 16 Pro. Stärkstes Schlussfolgerungsvermögen pro Parameter aller Modelle unter 4B.',
           '**SmolLM 2 1.7B ist das schnellste Modell (Tokens pro Sekunde) auf jedem Referenz-Smartphone.** ~26–32 Tok/Sek. auf dem iPhone 17 Pro, ~20–28 auf dem Galaxy S25 Ultra. Optimal, wenn Reaktionsschnelligkeit wichtiger ist als Antworttiefe (schneller Chat, Autovervollständigungs-Aufgaben).',
-          '**Qwen3 1.7B ist das stärkste mehrsprachige Mobilmodell.** Laut Modellkarte unterstützt es über 100 Sprachen und Dialekte, darunter Chinesisch, Japanisch, Arabisch und Deutsch. Erste Wahl für Übersetzung, nicht-englischsprachiges Verfassen und auf Reisen.',
+          '**Qwen3 1.7B ist das stärkste mehrsprachige Mobilmodell.** Laut Modellkarte unterstützt es über 100 Sprachen und Dialekte, nennt sie aber nicht einzeln; prüfen Sie daher Ihre Sprache, bevor Sie sich darauf verlassen. Erste Wahl für Übersetzung, nicht-englischsprachiges Verfassen und auf Reisen.',
           '**Gemma 3 4B ist der ausgewogene Standard.** Auf gleicher Hardware etwas langsamer als Phi-4 Mini, aber gleichwertig bei Chat und Zusammenfassung. Optimal, wenn Phi-4 Mini in Ihrer App nicht verfügbar ist oder Sie Googles Trainings-Datenmix bevorzugen.',
           '**Gemma 3 1B ist die leichte Wahl für ältere Geräte.** Passt in 4 GB RAM (iPhone SE 3. Generation, älteres Android). Eingeschränkte mehrstufige Schlussfolgerung, erzeugt aber auf schwächerer Hardware schneller kohärente 1–2-Absatz-Antworten als jedes andere Modell.',
           '**Llama 3.2 3B ist der am weitesten unterstützte 3B-Allrounder.** Beste Tool-Calling-Unterstützung unter den sechs Modellen, breiteste App-Kompatibilität, größtes Community-Fine-Tune-Ökosystem. Etwas hinter Phi-4 Mini bei der Rohqualität, aber zuverlässiger in Grenzfällen.',
@@ -2323,7 +2323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B: Leichtgewicht für ältere Geräte',
         content:
-          '**Gemma 3 1B (Google DeepMind, 2025) ist das kleinste brauchbare Mobilmodell in 2026 – ~720 MB bei Q4_K_M und läuft auf 4-GB-Geräten.** Die Qualität ist auf kurze kohärente Antworten (1–2 Absätze) beschränkt, aber es ist die einzige Option unter 1 GB, die auf schwacher Hardware brauchbare Ausgabe erzeugt.',
+          '**Gemma 3 1B (Google DeepMind, 2025) ist das kleinste brauchbare Mobilmodell in 2026 – ~720 MB bei Q4_K_M und läuft auf 4-GB-Geräten.** Die Qualität ist auf kurze kohärente Antworten (1–2 Absätze) beschränkt, aber mit ~720 MB ist es das einzige der sechs Modelle dieses Leitfadens unter 1 GB bei Q4_K_M und damit dessen Wahl für schwache Hardware.',
         items: [
           '**Parameter und Training:** 1B Parameter; gleiche Gemma-3-Familienarchitektur wie das 4B-Modell, aber mit reduziertem Trainingsaufwand. Für effiziente Inferenz auf Edge-Geräten trainiert.',
           '**Speicherbedarf:** ~720 MB bei Q4_K_M, ~900 MB bei Q5_K_M. Läuft auf iPhone SE 3. Generation, iPhone 12 / 13, älterem Android (mindestens 4 GB RAM).',
@@ -2365,7 +2365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1,7B: Stärkstes mehrsprachiges Mobilmodell',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) ist das stärkste mehrsprachige Mobilmodell in 2026 – laut Modellkarte unterstützt es über 100 Sprachen und Dialekte, darunter Chinesisch, Japanisch, Koreanisch, Arabisch, Deutsch, Französisch, Spanisch und Russisch.** Beste Wahl für Übersetzung, nicht-englischsprachigen Chat und Reisenutzung, bei der die Nutzerinnen und Nutzer mitten im Gespräch die Sprache wechseln.',
+          '**Qwen3 1.7B (Alibaba, 2024) ist das stärkste mehrsprachige Mobilmodell in 2026 – laut Modellkarte unterstützt es über 100 Sprachen und Dialekte, ohne sie einzeln zu nennen.** Beste Wahl für Übersetzung, nicht-englischsprachigen Chat und Reisenutzung, bei der die Nutzerinnen und Nutzer mitten im Gespräch die Sprache wechseln.',
         items: [
           '**Parameter und Training:** 1,7B Parameter; trainiert auf Alibabas mehrsprachigem Korpus mit starker Repräsentation von CJK-Sprachen, Arabisch und den wichtigsten europäischen Sprachen. Architektur für mehrsprachiges Schlussfolgern optimiert.',
           '**Speicherbedarf:** ~1,1 GB bei Q4_K_M. Passt auf jedes Gerät mit 6 GB+ RAM.',
@@ -2397,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3B ist das einzige Modell in diesem Vergleich mit breiter Tool-Calling-Unterstützung, die für On-Device-Agent-Workflows zuverlässig genug ist – weitere Informationen unter [Lokale KI-Agenten mit MCP 2026](/de/power-local-llm/local-ai-agents-with-mcp). Phi-4 Mini und SmolLM 2 können technisch Tool Calls ausführen, aber Llama 3.2 3B ist 2026 das einzige produktionsreife Modell dafür.',
+            text: 'Für On-Device-Agent-Workflows wählt dieser Leitfaden Llama 3.2 3B: Die [Ollama-Bibliothek](https://ollama.com/library/llama3.2) kennzeichnet das Modell für Tools und nennt Tool-Nutzung unter seinen Aufgaben – weitere Informationen unter [Lokale KI-Agenten mit MCP 2026](/de/power-local-llm/local-ai-agents-with-mcp). Phi-4 Mini und SmolLM 2 können ebenfalls Tool Calls ausführen; eine gemessene Vergleichswertung der Zuverlässigkeit enthält dieser Leitfaden nicht.',
           },
         ],
       },
@@ -2862,7 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) est le modèle compact le plus intelligent en 2026.** Optimal sur les téléphones haut de gamme avec 8 Go+ de RAM — ~13–18 tokens/sec sur iPhone 17 Pro, ~10–15 sur iPhone 16 Pro. Meilleur raisonnement par paramètre parmi tous les modèles sous 4B.',
           '**SmolLM 2 1.7B est le plus rapide en tokens par seconde sur chaque téléphone de référence.** ~26–32 tok/sec sur iPhone 17 Pro, ~20–28 sur Galaxy S25 Ultra. Idéal quand la réactivité prime sur la profondeur de réponse.',
-          '**Qwen3 1.7B est le meilleur modèle mobile multilingue.** Sa fiche de modèle indique la prise en charge de plus de 100 langues et dialectes, dont le chinois, le japonais, l\'arabe et l\'allemand. Premier choix pour la traduction et la rédaction en langues étrangères.',
+          '**Qwen3 1.7B est le meilleur modèle mobile multilingue.** Sa fiche de modèle annonce plus de 100 langues et dialectes sans les énumérer ; vérifiez donc votre langue avant de vous y fier. Premier choix pour la traduction et la rédaction en langues étrangères.',
           '**Gemma 3 4B est le choix équilibré par défaut.** Légèrement plus lent que Phi-4 Mini sur le même matériel, mais équivalent en chat et résumé. Idéal quand Phi-4 Mini n\'est pas disponible dans votre application.',
           '**Gemma 3 1B est l\'option légère pour les anciens téléphones.** Tient dans 4 Go de RAM (iPhone SE 3e génération, Android ancien). Raisonnement multi-étapes limité, mais produit des réponses cohérentes de 1–2 paragraphes plus rapidement que tout autre modèle sur matériel faible.',
           '**Llama 3.2 3B est le modèle 3B polyvalent le plus largement pris en charge.** Meilleur support du tool calling parmi les six, compatibilité applicative la plus large, plus grand écosystème de fine-tunes communautaires. Légèrement derrière Phi-4 Mini en qualité brute mais plus fiable dans les cas limites.',
@@ -3011,7 +3011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B : option légère pour anciens téléphones',
         content:
-          '**Gemma 3 1B (Google DeepMind, 2025) est le plus petit modèle mobile viable en 2026 — ~720 Mo en Q4_K_M et fonctionne sur les téléphones à 4 Go.** La qualité se limite à des réponses courtes et cohérentes (1–2 paragraphes), mais c\'est la seule option sous 1 Go produisant une sortie utilisable sur matériel faible.',
+          '**Gemma 3 1B (Google DeepMind, 2025) est le plus petit modèle mobile viable en 2026 — ~720 Mo en Q4_K_M et fonctionne sur les téléphones à 4 Go.** La qualité se limite à des réponses courtes et cohérentes (1–2 paragraphes), mais avec ~720 Mo, c\'est le seul des six modèles de ce guide sous 1 Go en Q4_K_M, d\'où son choix pour le matériel faible.',
         items: [
           '**Paramètres et entraînement :** 1B paramètres ; même architecture Gemma 3 que le 4B mais avec moins de compute d\'entraînement. Conçu pour une inférence efficace sur appareils edge.',
           '**Empreinte mémoire :** ~720 Mo en Q4_K_M, ~900 Mo en Q5_K_M. Fonctionne sur iPhone SE 3e génération, iPhone 12/13, Android ancien (4 Go de RAM minimum).',
@@ -3053,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B : meilleur modèle mobile multilingue',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) est le meilleur modèle mobile multilingue en 2026 — sa fiche de modèle indique la prise en charge de plus de 100 langues et dialectes, dont le chinois, le japonais, le coréen, l\'arabe, l\'allemand, le français, l\'espagnol et le russe.** Premier choix pour la traduction, le chat non-anglophone et les usages de voyage.',
+          '**Qwen3 1.7B (Alibaba, 2024) est le meilleur modèle mobile multilingue en 2026 — sa fiche de modèle annonce plus de 100 langues et dialectes, sans les énumérer.** Premier choix pour la traduction, le chat non-anglophone et les usages de voyage.',
         items: [
           '**Paramètres et entraînement :** 1.7B paramètres ; entraîné sur le corpus multilingue d\'Alibaba avec une forte représentation des langues CJK, de l\'arabe et des principales langues européennes.',
           '**Empreinte mémoire :** ~1.1 Go en Q4_K_M. Convient à tout téléphone avec 6 Go+ de RAM.',
@@ -3085,7 +3085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3B est le seul modèle de cette sélection avec un support du tool calling suffisamment fiable pour les workflows d\'agents on-device — voir [Agents IA locaux avec MCP 2026](/fr/power-local-llm/local-ai-agents-with-mcp). Phi-4 Mini et SmolLM 2 peuvent techniquement faire du tool calling mais Llama 3.2 3B est le seul prêt pour la production en 2026.',
+            text: 'Pour les workflows d\'agents on-device, ce guide retient Llama 3.2 3B : la [bibliothèque Ollama](https://ollama.com/library/llama3.2) l\'étiquette pour les outils et cite l\'usage d\'outils parmi ses tâches — voir [Agents IA locaux avec MCP 2026](/fr/power-local-llm/local-ai-agents-with-mcp). Phi-4 Mini et SmolLM 2 peuvent aussi faire du tool calling ; ce guide ne présente aucune comparaison mesurée de fiabilité.',
           },
         ],
       },
@@ -3496,7 +3496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'オンデバイス マルチモーダルモデル',
     ],
     leadAnswerBlock:
-      '**2026年、ほとんどのハイエンドスマートフォン（RAM 8GB以上）では、Q4_K_M量子化のPhi-4 Mini（3.8B）が使用可能な速度で動作する最も高精度なモデルです（iPhone 17 Proで~13〜18 tokens/sec）。** 6GBの旧端末ではQwen3 1.7BまたはSmolLM 2 1.7Bが快適に動作し、一貫性のある短文回答を生成します。SmolLM 2 1.7Bはすべての基準端末で最速のtokens/secを記録しています。Qwen3 1.7Bは最強の多言語対応モデルです（中国語、日本語、アラビア語を含む100以上の言語）。Gemma 3 4BはPhi-4 Miniがアプリで利用できない場合のバランス型デフォルトです。Gemma 3 1Bは非常に古い端末（RAM 4GB）向けの軽量な選択肢です。Llama 3.2 3Bは最も広くサポートされている3Bの汎用モデルで、最も広いツールサポートを持ちます。ローカルLLMに最適なスマートフォンは、RAMが最も多く、最新のフラッグシップチップを搭載した端末です — 3B〜4Bモデルには8GB RAMが実用上の最低ライン、Q5_K_Mには12GBが目安です。',
+      '**2026年、ほとんどのハイエンドスマートフォン（RAM 8GB以上）では、Q4_K_M量子化のPhi-4 Mini（3.8B）が使用可能な速度で動作する最も高精度なモデルです（iPhone 17 Proで~13〜18 tokens/sec）。** 6GBの旧端末ではQwen3 1.7BまたはSmolLM 2 1.7Bが快適に動作し、一貫性のある短文回答を生成します。SmolLM 2 1.7Bはすべての基準端末で最速のtokens/secを記録しています。Qwen3 1.7Bは最強の多言語対応モデルです（モデルカードは100以上の言語と方言への対応を記載していますが、言語名は列挙していません）。Gemma 3 4BはPhi-4 Miniがアプリで利用できない場合のバランス型デフォルトです。Gemma 3 1Bは非常に古い端末（RAM 4GB）向けの軽量な選択肢です。Llama 3.2 3Bは最も広くサポートされている3Bの汎用モデルで、最も広いツールサポートを持ちます。ローカルLLMに最適なスマートフォンは、RAMが最も多く、最新のフラッグシップチップを搭載した端末です — 3B〜4Bモデルには8GB RAMが実用上の最低ライン、Q5_K_Mには12GBが目安です。',
     quickAnswerTop: {
       question: '2026年、モバイルで使うベストなローカルLLMモデルは？',
       answer:
@@ -3542,7 +3542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini（3.8B）は2026年で最も高精度な小型モデルです。** RAM 8GB以上のハイエンド端末に最適 — iPhone 17 Proで~13〜18 tokens/sec、iPhone 16 Proで~10〜15。4B未満のモデル中、パラメータあたりの推論能力が最高です。',
           '**SmolLM 2 1.7Bはすべての基準端末で最速のtokens/secを記録しています。** iPhone 17 Proで~26〜32 tok/sec、Galaxy S25 Ultraで~20〜28。回答の深さよりも応答速度が重要な場合（高速チャット、オートコンプリート系タスク）に最適です。',
-          '**Qwen3 1.7Bは最強の多言語モバイルモデルです。** モデルカードには、中国語、日本語、アラビア語、ドイツ語を含む100以上の言語と方言への対応が記載されています。翻訳、非英語の文章作成、旅行での使用に最適です。',
+          '**Qwen3 1.7Bは最強の多言語モバイルモデルです。** モデルカードには100以上の言語と方言への対応が記載されていますが、言語名は列挙されていないため、使う言語を事前に確認してください。翻訳、非英語の文章作成、旅行での使用に最適です。',
           '**Gemma 3 4Bはバランス型デフォルトです。** 同じハードウェアでPhi-4 Miniよりわずかに遅いですが、チャットと要約では同等の品質です。アプリでPhi-4 Miniが利用できない場合やGoogleの学習データミックスを好む場合に最適です。',
           '**Gemma 3 1Bは旧端末向け軽量モデルです。** RAM 4GB（iPhone SE 第3世代、旧Android）に収まります。多段階推論は限られますが、弱いハードウェアで他のどのモデルよりも速く1〜2段落の一貫した回答を生成します。',
           '**Llama 3.2 3Bは最も広くサポートされている3B汎用モデルです。** 6モデル中最良のtool calling対応、最広のアプリ互換性、最大のコミュニティfine-tuneエコシステム。品質ではPhi-4 Miniにわずかに劣りますが、エッジケースでより信頼性が高いです。',
@@ -3691,7 +3691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B：旧端末向け軽量モデル',
         content:
-          '**Gemma 3 1B（Google DeepMind、2025年）は2026年で最小の実用的なモバイルモデルです — Q4_K_Mで~720 MBでRAM 4GB端末で動作します。** 品質は短い一貫した回答（1〜2段落）に限られますが、1 GB未満で弱いハードウェアで使用可能な出力を生成できる唯一のオプションです。',
+          '**Gemma 3 1B（Google DeepMind、2025年）は2026年で最小の実用的なモバイルモデルです — Q4_K_Mで~720 MBでRAM 4GB端末で動作します。** 品質は短い一貫した回答（1〜2段落）に限られます。ただし約720 MBで、このガイドの6モデルのうちQ4_K_Mで1 GB未満なのはこのモデルだけのため、性能の低い端末にはこのモデルを選びます。',
         items: [
           '**パラメータと学習：** 1Bパラメータ；4Bモデルと同じGemma 3ファミリーアーキテクチャだが、学習コンピュートを削減。エッジデバイスでの効率的な推論のために学習。',
           '**メモリ使用量：** Q4_K_Mで~720 MB、Q5_K_Mで~900 MB。iPhone SE 第3世代、iPhone 12/13、旧Android（最低RAM 4GB）で動作。',
@@ -3733,7 +3733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B：最強の多言語モバイルモデル',
         content:
-          '**Qwen3 1.7B（Alibaba、2024年）は2026年で最強の多言語モバイルモデルです — 中国語、日本語、韓国語、アラビア語、ドイツ語、フランス語、スペイン語、ロシア語を含む100以上の言語と方言への対応がモデルカードに記載されています。** 翻訳、非英語チャット、会話の途中で言語を切り替えるような旅行での使用に最適です。',
+          '**Qwen3 1.7B（Alibaba、2024年）は2026年で最強の多言語モバイルモデルです — モデルカードには100以上の言語と方言への対応が記載されていますが、言語名は列挙されていません。** 翻訳、非英語チャット、会話の途中で言語を切り替えるような旅行での使用に最適です。',
         items: [
           '**パラメータと学習：** 1.7Bパラメータ；CJK言語、アラビア語、主要欧州言語が強く表現されたAlibabaの多言語コーパスで学習。多言語推論に最適化されたアーキテクチャ。',
           '**メモリ使用量：** Q4_K_Mで~1.0 GB。RAM 6GB以上のすべての端末に収まります。',
@@ -3765,7 +3765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3Bはこのラインナップで唯一、オンデバイスエージェントワークフローに十分信頼性の高いtool callingをサポートするモデルです — [ローカルAIエージェントとMCP 2026](/ja/power-local-llm/local-ai-agents-with-mcp)を参照してください。Phi-4 MiniとSmolLM 2は技術的にtool callが可能ですが、Llama 3.2 3Bのみが2026年で本番運用可能です。',
+            text: 'オンデバイスのエージェントワークフローには、このガイドではLlama 3.2 3Bを選びます。[Ollamaライブラリ](https://ollama.com/library/llama3.2)はこのモデルにtoolsタグを付け、得意なタスクにツール利用を挙げています。エージェント層は[ローカルAIエージェントとMCP 2026](/ja/power-local-llm/local-ai-agents-with-mcp)を参照してください。Phi-4 MiniとSmolLM 2もtool callが可能です。このガイドには、tool callingの信頼性を実測して比較した結果はありません。',
           },
         ],
       },
@@ -4176,7 +4176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '端侧多模态模型',
     ],
     leadAnswerBlock:
-      '**2026年，对于大多数旗舰手机（RAM 8GB以上），Q4_K_M量化的Phi-4 Mini（3.8B）是以可用速度运行的最智能模型（iPhone 17 Pro约13–18 tokens/sec）。** 对于6GB的旧款手机，Qwen3 1.7B或SmolLM 2 1.7B可以轻松运行并生成连贯的短文回答。SmolLM 2 1.7B在所有参考手机上tokens/sec最快。Qwen3 1.7B是最强的多语言选择（100多种语言，包括中文、日文、阿拉伯文）。当应用中无法使用Phi-4 Mini时，Gemma 3 4B是均衡的默认选择。Gemma 3 1B适合非常老旧的设备（RAM 4GB）。Llama 3.2 3B是应用支持最广泛的3B全能模型，工具支持最广泛。本地运行LLM的最佳手机，就是RAM最大、芯片最新的旗舰机——8GB RAM是运行3B–4B模型的实际下限，Q5_K_M则需要12GB。',
+      '**2026年，对于大多数旗舰手机（RAM 8GB以上），Q4_K_M量化的Phi-4 Mini（3.8B）是以可用速度运行的最智能模型（iPhone 17 Pro约13–18 tokens/sec）。** 对于6GB的旧款手机，Qwen3 1.7B或SmolLM 2 1.7B可以轻松运行并生成连贯的短文回答。SmolLM 2 1.7B在所有参考手机上tokens/sec最快。Qwen3 1.7B是最强的多语言选择（模型卡称支持100多种语言和方言，但未逐一列出）。当应用中无法使用Phi-4 Mini时，Gemma 3 4B是均衡的默认选择。Gemma 3 1B适合非常老旧的设备（RAM 4GB）。Llama 3.2 3B是应用支持最广泛的3B全能模型，工具支持最广泛。本地运行LLM的最佳手机，就是RAM最大、芯片最新的旗舰机——8GB RAM是运行3B–4B模型的实际下限，Q5_K_M则需要12GB。',
     quickAnswerTop: {
       question: '2026年移动端最佳本地LLM模型是哪款？',
       answer:
@@ -4222,7 +4222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini（3.8B）是2026年最智能的小型模型。** 最适合RAM 8GB以上的旗舰手机——iPhone 17 Pro约13–18 tokens/sec，iPhone 16 Pro约10–15。在4B以下所有模型中，每参数推理能力最强。',
           '**SmolLM 2 1.7B在所有参考手机上tokens/sec最快。** iPhone 17 Pro约26–32 tok/sec，Galaxy S25 Ultra约20–28。当响应速度比回答深度更重要时（快速聊天、自动补全类任务）是最佳选择。',
-          '**Qwen3 1.7B是最强的多语言移动模型。** 模型卡列出支持100多种语言和方言，包括中文、日文、阿拉伯文、德文。翻译、非英语写作和旅行使用的首选。',
+          '**Qwen3 1.7B是最强的多语言移动模型。** 模型卡称支持100多种语言和方言，但没有逐一列出，使用前请先确认您需要的语言。翻译、非英语写作和旅行使用的首选。',
           '**Gemma 3 4B是均衡的默认选择。** 在相同硬件上比Phi-4 Mini略慢，但在聊天和摘要上质量相当。当应用中Phi-4 Mini不可用或偏好Google训练数据组合时的最佳选择。',
           '**Gemma 3 1B是旧机型的轻量选择。** 适合RAM 4GB（iPhone SE第3代、旧款Android）。多步推理有限，但在弱硬件上比其他任何模型都更快地生成连贯的1–2段回答。',
           '**Llama 3.2 3B是应用支持最广泛的3B全能模型。** 六款模型中tool calling支持最佳、应用兼容性最广、社区微调生态最丰富。在原始质量上略逊于Phi-4 Mini，但在边缘情况下更可靠。',
@@ -4371,7 +4371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B：旧机型轻量选择',
         content:
-          '**Gemma 3 1B（Google DeepMind，2025年）是2026年最小的可用移动模型——Q4_K_M约720 MB，可在4GB RAM设备上运行。** 质量限于短篇连贯回答（1–2段），但它是1 GB以下能在弱硬件上产生可用输出的唯一选择。',
+          '**Gemma 3 1B（Google DeepMind，2025年）是2026年最小的可用移动模型——Q4_K_M约720 MB，可在4GB RAM设备上运行。** 质量限于短篇连贯回答（1–2段），但它约720 MB，是本指南六款模型中唯一在Q4_K_M下小于1 GB的，因此本指南在弱硬件上选用它。',
         items: [
           '**参数与训练：** 1B参数；与4B模型相同的Gemma 3家族架构，但训练计算量更少。为边缘设备高效推理而训练。',
           '**内存占用：** Q4_K_M约720 MB，Q5_K_M约900 MB。可在iPhone SE第3代、iPhone 12/13、旧款Android（最低4GB RAM）上运行。',
@@ -4413,7 +4413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B：最强多语言移动模型',
         content:
-          '**Qwen3 1.7B（阿里巴巴，2024年）是2026年最强的多语言移动模型——模型卡列出支持100多种语言和方言，包括中文、日文、韩文、阿拉伯文、德文、法文、西班牙文和俄文。** 翻译、非英语聊天和对话途中切换语言的旅行场景的最佳选择。',
+          '**Qwen3 1.7B（阿里巴巴，2024年）是2026年最强的多语言移动模型——模型卡称支持100多种语言和方言，但没有逐一列出。** 翻译、非英语聊天和对话途中切换语言的旅行场景的最佳选择。',
         items: [
           '**参数与训练：** 1.7B参数；在阿里巴巴多语言语料库上训练，CJK语言、阿拉伯语和主要欧洲语言占比高。架构针对多语言推理优化。',
           '**内存占用：** Q4_K_M约1.1 GB。适合任何6GB以上RAM设备。',
@@ -4445,7 +4445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3B是此列表中唯一tool calling支持足够可靠，能用于端侧Agent工作流的模型——参考[本地AI Agent与MCP 2026](/zh/power-local-llm/local-ai-agents-with-mcp)。Phi-4 Mini和SmolLM 2在技术上可以进行tool call，但Llama 3.2 3B是2026年唯一达到生产可用水平的。',
+            text: '端侧 Agent 工作流方面，本指南选用 Llama 3.2 3B：[Ollama 模型库](https://ollama.com/library/llama3.2)为它标注了 tools 标签，并把工具使用列为其擅长的任务——参考[本地AI Agent与MCP 2026](/zh/power-local-llm/local-ai-agents-with-mcp)。Phi-4 Mini 和 SmolLM 2 同样支持 tool call；本指南没有提供实测的可靠性对比。',
           },
         ],
       },
@@ -4857,7 +4857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'نموذج متعدد الوسائط على الجهاز',
     ],
     leadAnswerBlock:
-      '**لمعظم هواتف الفئة الراقية (ذاكرة RAM 8 جيجابايت أو أكثر) في 2026، يُعد Phi-4 Mini (3.8B) بتكميم Q4_K_M النموذجَ الأذكى الذي يعمل بسرعة مقبولة (~13–18 رمزًا/ثانية على iPhone 17 Pro).** على الهواتف القديمة بذاكرة 6 جيجابايت، يناسب Qwen3 1.7B أو SmolLM 2 1.7B المتطلبات ويُنتجان ردودًا متسقة قصيرة. SmolLM 2 1.7B هو الأسرع في الرموز بالثانية على كل هاتف مرجعي. Qwen3 1.7B هو الخيار الأفضل لتعدد اللغات (أكثر من 100 لغة، بما فيها العربية). Gemma 3 4B هو الخيار المتوازن حين لا يتوفر Phi-4 Mini في التطبيق. Gemma 3 1B هو الخيار الخفيف للهواتف القديمة جدًا (ذاكرة RAM 4 جيجابايت). Llama 3.2 3B هو نموذج 3B الأساسي الأوسع دعمًا، مع أفضل دعم للأدوات. أفضل هاتف لتشغيل نماذج LLM محليًا هو الذي يملك أكبر ذاكرة RAM وأحدث رقاقة من الفئة الراقية — ذاكرة 8 جيجابايت هي الحد الأدنى العملي لنماذج 3B–4B، و12 جيجابايت لـ Q5_K_M.',
+      '**لمعظم هواتف الفئة الراقية (ذاكرة RAM 8 جيجابايت أو أكثر) في 2026، يُعد Phi-4 Mini (3.8B) بتكميم Q4_K_M النموذجَ الأذكى الذي يعمل بسرعة مقبولة (~13–18 رمزًا/ثانية على iPhone 17 Pro).** على الهواتف القديمة بذاكرة 6 جيجابايت، يناسب Qwen3 1.7B أو SmolLM 2 1.7B المتطلبات ويُنتجان ردودًا متسقة قصيرة. SmolLM 2 1.7B هو الأسرع في الرموز بالثانية على كل هاتف مرجعي. Qwen3 1.7B هو الخيار الأفضل لتعدد اللغات (تذكر بطاقة النموذج أكثر من 100 لغة ولهجة دون تسميتها). Gemma 3 4B هو الخيار المتوازن حين لا يتوفر Phi-4 Mini في التطبيق. Gemma 3 1B هو الخيار الخفيف للهواتف القديمة جدًا (ذاكرة RAM 4 جيجابايت). Llama 3.2 3B هو نموذج 3B الأساسي الأوسع دعمًا، مع أفضل دعم للأدوات. أفضل هاتف لتشغيل نماذج LLM محليًا هو الذي يملك أكبر ذاكرة RAM وأحدث رقاقة من الفئة الراقية — ذاكرة 8 جيجابايت هي الحد الأدنى العملي لنماذج 3B–4B، و12 جيجابايت لـ Q5_K_M.',
     quickAnswerTop: {
       ar: {
         question: 'ما أفضل نموذج LLM محلي للهاتف في 2026؟',
@@ -4868,7 +4868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gemma 3 4B — الخيار المتوازن الافتراضي. جودة جيدة لكنه أبطأ من Phi-4 Mini على نفس الجهاز.',
           'Gemma 3 1B — للهواتف القديمة (ذاكرة RAM 4 جيجابايت). سريع لكن قدرات الاستدلال محدودة.',
           'SmolLM 2 1.7B — الأسرع في الرموز/الثانية على كل هاتف مرجعي. الأفضل للدردشة السريعة على الهواتف المتوسطة.',
-          'Qwen3 1.7B — أفضل نموذج هاتف متعدد اللغات (أكثر من 100 لغة بما فيها العربية). الأفضل للترجمة والدردشة بغير الإنجليزية.',
+          'Qwen3 1.7B — أفضل نموذج هاتف متعدد اللغات (أكثر من 100 لغة ولهجة وفق بطاقة النموذج دون تسميتها). الأفضل للترجمة والدردشة بغير الإنجليزية.',
           'Llama 3.2 3B — نموذج 3B الأساسي الأوسع دعمًا. الأفضل في tool calling وRAG والتطبيقات التي تحتاج أوسع توافق.',
           'التكميم: نزّل Q4_K_M GGUF للنماذج الستة. استخدم Q5/Q6 فقط إن كان هاتفك يملك ذاكرة 12 جيجابايت أو أكثر وإذا كان التطبيق يدعمها.',
         ],
@@ -4905,7 +4905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) هو أذكى نموذج صغير في 2026.** الأفضل على هواتف الفئة الراقية بذاكرة RAM 8 جيجابايت أو أكثر — يعمل بـ ~13–18 رمزًا/ثانية على iPhone 17 Pro و~10–15 على iPhone 16 Pro. الأعلى استدلالًا لكل معامل بين جميع النماذج دون حجم 4B.',
           '**SmolLM 2 1.7B هو الأسرع في الرموز بالثانية على كل هاتف مرجعي.** ~26–32 رمزًا/ثانية على iPhone 17 Pro، و~20–28 على Galaxy S25 Ultra. الأفضل حين تهم سرعة الاستجابة أكثر من عمق المحتوى (دردشة سريعة، مهام الإكمال التلقائي).',
-          '**Qwen3 1.7B هو أفضل نموذج هاتف متعدد اللغات.** تذكر بطاقة النموذج دعمه لأكثر من 100 لغة ولهجة، بما فيها العربية والصينية واليابانية والألمانية. الأفضل للترجمة والكتابة بلغات أخرى والاستخدام في السفر.',
+          '**Qwen3 1.7B هو أفضل نموذج هاتف متعدد اللغات.** تذكر بطاقة النموذج دعمه لأكثر من 100 لغة ولهجة لكنها لا تسمّيها، فتحقق من لغتك قبل الاعتماد عليه. الأفضل للترجمة والكتابة بلغات أخرى والاستخدام في السفر.',
           '**Gemma 3 4B هو الخيار المتوازن الافتراضي.** أبطأ قليلًا من Phi-4 Mini على نفس الجهاز، لكنه مماثل في الدردشة والتلخيص. الأفضل حين لا يتوفر Phi-4 Mini في التطبيق أو تفضّل مزيج بيانات التدريب من Google.',
           '**Gemma 3 1B هو الخيار الخفيف للهواتف القديمة.** يعمل في ذاكرة RAM 4 جيجابايت (iPhone SE الجيل الثالث، Android القديم). قدرات الاستدلال متعدد الخطوات محدودة، لكنه يُنتج ردودًا متسقة من فقرة إلى فقرتين أسرع من أي نموذج آخر على الجهاز الضعيف.',
           '**Llama 3.2 3B هو نموذج 3B الأساسي الأوسع دعمًا.** أفضل دعم لـ tool calling بين النماذج الستة، وأوسع توافق مع التطبيقات، وأكبر نظام بيئي من الضبط الدقيق المجتمعي. أقل قليلًا من Phi-4 Mini في الجودة الخام لكنه أكثر موثوقية في الحالات الحدية.',
@@ -5033,7 +5033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B: الخيار الخفيف للهواتف القديمة',
         content: [
-          'Gemma 3 1B هو النموذج الأصغر ضمن الستة: الأسرع بفارق كبير (~35–45 رمزًا/ثانية على iPhone 17 Pro) والوحيد الذي يعمل بشكل موثوق على هواتف بذاكرة RAM 4 جيجابايت.',
+          'Gemma 3 1B هو النموذج الأصغر ضمن الستة: الأسرع بفارق كبير (~35–45 رمزًا/ثانية على iPhone 17 Pro) والوحيد بين الستة الذي يقل حجمه عن 1 GB بتكميم Q4_K_M، ولذلك يختاره هذا الدليل لهواتف بذاكرة RAM 4 جيجابايت.',
           '**حجم الذاكرة (Q4_K_M):** ~720 ميجابايت فقط. يعمل على iPhone SE الجيل الثالث وأندرويد القديم بـ 4 جيجابايت.',
           '**القيود:** قدرات الاستدلال متعدد الخطوات ضعيفة مقارنةً بالنماذج الأكبر. الأفضل في الردود المختصرة من فقرة إلى فقرتين. لا يُنصح به للكود المعقد أو التحليل أو الأسئلة الموسوعية الطويلة.',
           '**التثبيت:** متاح على PocketPal AI وMLC Chat وLLM Farm. ابحث عن "gemma-3-1b-it-Q4_K_M" — الـ "it" يعني instruct-tuned (ضروري للمحادثة).',
@@ -5053,7 +5053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: أفضل نموذج هاتف متعدد اللغات',
         content: [
-          'تذكر بطاقة نموذج Qwen3 1.7B من Alibaba دعمه لأكثر من 100 لغة ولهجة — بما فيها العربية والصينية والصينية التقليدية واليابانية والكورية والألمانية والفرنسية والإسبانية والبرتغالية والروسية. يُنتج ترجمات وردودًا بالعربية ولغات أخرى أجود بكثير من النماذج ذات التوجه الغربي.',
+          'تذكر بطاقة نموذج Qwen3 1.7B من Alibaba دعمه لأكثر من 100 لغة ولهجة دون تسميتها. يُنتج ترجمات وردودًا بالعربية ولغات أخرى أجود بكثير من النماذج ذات التوجه الغربي.',
           '**حجم الذاكرة (Q4_K_M):** ~1.1 جيجابايت. يعمل بشكل مريح على هواتف بذاكرة RAM 6 جيجابايت.',
           '**الأداء:** ~24–32 رمزًا/ثانية على iPhone 17 Pro — من بين الأسرع في الستة.',
           '**الأفضل في:** الترجمة، والدردشة بالعربية أو لغات آسيوية، والسفر حيث تتنقل بين لغات، وإنتاج محتوى متعدد اللغات. أقل تفوقًا من Phi-4 Mini في الاستدلال المعمق باللغة الإنجليزية.',
@@ -5167,7 +5167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**فئة راقية (8 جيجابايت أو أكثر من RAM، iPhone 17 Pro / Galaxy S25 Ultra / OnePlus 13):** Phi-4 Mini Q4_K_M. لا يوجد نموذج آخر في هذا الحجم يُنتج جودة مماثلة على هذا الجهاز. إذا كان Phi-4 Mini غير متاح في تطبيقك الأفضل، استخدم Gemma 3 4B كبديل مباشر.',
           '**فئة متوسطة (6 جيجابايت RAM، iPhone 14 Pro / Pixel 8 / Galaxy S23):** SmolLM 2 1.7B أو Qwen3 1.7B. كلاهما يعمل بشكل مريح في ذاكرة 6 جيجابايت. اختر SmolLM 2 للإنجليزية، وQwen3 للعربية ولغات أخرى.',
-          '**فئة اقتصادية (4 جيجابايت RAM أو iPhone 12 القديم):** Gemma 3 1B فقط. هو النموذج الوحيد الذي يعمل بشكل موثوق على هذه الأجهزة. جودة محدودة لكنه يُنتج ردودًا متسقة قصيرة بشكل موثوق.',
+          '**فئة اقتصادية (4 جيجابايت RAM أو iPhone 12 القديم):** Gemma 3 1B فقط. هو النموذج الوحيد بين الستة الذي يقل حجمه عن 1 GB بتكميم Q4_K_M. جودته محدودة وتقتصر على ردود متسقة قصيرة.',
         ],
       },
       bestPhones: {
@@ -5444,7 +5444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '온디바이스 멀티모달 모델',
     ],
     leadAnswerBlock:
-      '**2026년 고사양 스마트폰(RAM 8GB 이상) 대부분에서 Q4_K_M 양자화의 Phi-4 Mini (3.8B)가 실용적인 속도로 구동되는 가장 스마트한 모델입니다(iPhone 17 Pro 기준 ~13–18 토큰/초).** RAM 6GB 구형 폰에서는 Qwen3 1.7B 또는 SmolLM 2 1.7B가 편안하게 구동되며 짧고 일관된 응답을 생성합니다. SmolLM 2 1.7B는 모든 기준 폰에서 초당 토큰 수가 가장 빠릅니다. Qwen3 1.7B는 최고의 다국어 모델입니다(100개 이상 언어, 중국어·일본어·아랍어 포함). Gemma 3 4B는 앱에서 Phi-4 Mini를 사용할 수 없을 때의 균형 잡힌 표준 모델입니다. Gemma 3 1B는 매우 구형 폰(RAM 4GB)을 위한 경량 옵션입니다. Llama 3.2 3B는 가장 광범위한 도구 지원을 갖춘, 가장 폭넓게 지원되는 만능 3B 모델입니다. 로컬 LLM에 가장 좋은 폰은 RAM이 가장 많고 최신 플래그십 칩을 탑재한 폰입니다 — 3B–4B 모델에는 RAM 8GB가 사실상 최소 사양이고, Q5_K_M에는 12GB가 필요합니다.',
+      '**2026년 고사양 스마트폰(RAM 8GB 이상) 대부분에서 Q4_K_M 양자화의 Phi-4 Mini (3.8B)가 실용적인 속도로 구동되는 가장 스마트한 모델입니다(iPhone 17 Pro 기준 ~13–18 토큰/초).** RAM 6GB 구형 폰에서는 Qwen3 1.7B 또는 SmolLM 2 1.7B가 편안하게 구동되며 짧고 일관된 응답을 생성합니다. SmolLM 2 1.7B는 모든 기준 폰에서 초당 토큰 수가 가장 빠릅니다. Qwen3 1.7B는 최고의 다국어 모델입니다(모델 카드는 100개 이상의 언어와 방언을 명시하지만 언어명은 나열하지 않습니다). Gemma 3 4B는 앱에서 Phi-4 Mini를 사용할 수 없을 때의 균형 잡힌 표준 모델입니다. Gemma 3 1B는 매우 구형 폰(RAM 4GB)을 위한 경량 옵션입니다. Llama 3.2 3B는 가장 광범위한 도구 지원을 갖춘, 가장 폭넓게 지원되는 만능 3B 모델입니다. 로컬 LLM에 가장 좋은 폰은 RAM이 가장 많고 최신 플래그십 칩을 탑재한 폰입니다 — 3B–4B 모델에는 RAM 8GB가 사실상 최소 사양이고, Q5_K_M에는 12GB가 필요합니다.',
     quickAnswerTop: {
       ko: {
         question: '2026년 모바일에서 최고의 로컬 LLM 모델은 무엇입니까?',
@@ -5492,7 +5492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B)는 2026년 가장 스마트한 소형 모델입니다.** RAM 8GB 이상 고사양 폰에 최적 — iPhone 17 Pro에서 ~13–18 토큰/초, iPhone 16 Pro에서 ~10–15 토큰/초로 구동됩니다. 4B 미만 모델 중 파라미터당 추론 능력이 가장 뛰어납니다.',
           '**SmolLM 2 1.7B는 모든 기준 폰에서 초당 토큰 수가 가장 빠릅니다.** iPhone 17 Pro에서 ~26–32 토큰/초, Galaxy S25 Ultra에서 ~20–28 토큰/초. 응답 깊이보다 속도가 중요할 때(빠른 채팅, 자동완성 작업) 최적입니다.',
-          '**Qwen3 1.7B는 최고의 모바일 다국어 모델입니다.** 모델 카드에는 중국어, 일본어, 아랍어, 독일어를 포함한 100개 이상의 언어와 방언 지원이 기재되어 있습니다. 번역, 다른 언어 작성, 여행 시 사용에 최적입니다.',
+          '**Qwen3 1.7B는 최고의 모바일 다국어 모델입니다.** 모델 카드에는 100개 이상의 언어와 방언 지원이 기재되어 있지만 언어명은 나열되어 있지 않으므로, 사용할 언어를 먼저 확인하십시오. 번역, 다른 언어 작성, 여행 시 사용에 최적입니다.',
           '**Gemma 3 4B는 균형 잡힌 기본 선택입니다.** 동일 하드웨어에서 Phi-4 Mini보다 약간 느리지만 채팅 및 요약에서 비슷한 성능을 보입니다. 앱에서 Phi-4 Mini를 사용할 수 없거나 Google 훈련 데이터 조합을 선호할 때 최적입니다.',
           '**Gemma 3 1B는 구형 폰을 위한 경량 선택입니다.** RAM 4GB에서 구동됩니다(iPhone SE 3세대, 구형 Android). 다단계 추론은 제한적이지만, 약한 하드웨어에서 다른 모델보다 빠르게 1–2문단의 일관된 응답을 생성합니다.',
           '**Llama 3.2 3B는 가장 폭넓게 지원되는 만능 3B 모델입니다.** 6종 중 도구 호출 지원이 가장 우수하고, 앱 호환성이 높으며, 커뮤니티 파인튜닝 생태계가 가장 큽니다. 순수 품질에서는 Phi-4 Mini에 약간 뒤지지만 엣지 케이스에서 더 안정적입니다.',
@@ -5641,7 +5641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gemma-3-1b',
         title: 'Gemma 3 1B: 구형 폰용 경량 선택',
         content:
-          '**Gemma 3 1B (Google DeepMind, 2025)는 2026년 가장 작은 실용적인 모바일 모델입니다 — Q4_K_M에서 ~720 MB이며 4GB 폰에서 구동됩니다.** 품질은 짧고 일관된 응답(1–2문단)으로 제한되지만, 약한 하드웨어에서 실용적인 출력을 생성하는 1GB 미만 유일한 모델입니다.',
+          '**Gemma 3 1B (Google DeepMind, 2025)는 2026년 가장 작은 실용적인 모바일 모델입니다 — Q4_K_M에서 ~720 MB이며 4GB 폰에서 구동됩니다.** 품질은 짧고 일관된 응답(1–2문단)으로 제한됩니다. 다만 약 720 MB로, 이 가이드의 6개 모델 가운데 Q4_K_M에서 1GB 미만인 유일한 모델이어서 저사양 기기용으로 선택합니다.',
         items: [
           '**파라미터 및 훈련:** 파라미터 1B; 4B 모델과 같은 Gemma 3 계열 아키텍처. 엣지 기기에서의 효율적인 추론을 위해 훈련됨.',
           '**메모리 사용량:** Q4_K_M에서 ~720 MB, Q5_K_M에서 ~900 MB. iPhone SE 3세대, iPhone 12/13, 구형 Android(최소 RAM 4GB)에서 작동합니다.',
@@ -5683,7 +5683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: 최고의 모바일 다국어 모델',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024)는 2026년 최고의 모바일 다국어 모델입니다 — 중국어, 일본어, 한국어, 아랍어, 독일어, 프랑스어, 스페인어, 러시아어를 포함한 100개 이상의 언어와 방언 지원이 모델 카드에 기재되어 있습니다.** 번역, 영어 외 언어 채팅, 대화 중간에 언어를 전환하는 여행 시 사용에 최적입니다.',
+          '**Qwen3 1.7B (Alibaba, 2024)는 2026년 최고의 모바일 다국어 모델입니다 — 모델 카드에는 100개 이상의 언어와 방언 지원이 기재되어 있지만 언어명은 나열되어 있지 않습니다.** 번역, 영어 외 언어 채팅, 대화 중간에 언어를 전환하는 여행 시 사용에 최적입니다.',
         items: [
           '**파라미터 및 훈련:** 파라미터 1.7B; CJK 언어, 아랍어, 주요 유럽 언어가 강력하게 대표되는 Alibaba 다국어 코퍼스로 훈련됨. 다국어 추론에 최적화된 아키텍처.',
           '**메모리 사용량:** Q4_K_M에서 ~1.1 GB. RAM 6GB 이상 모든 폰에 적합합니다.',
@@ -5715,7 +5715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Llama 3.2 3B는 이 그룹에서 온디바이스 에이전트 워크플로우에 충분히 안정적인 도구 호출 지원을 갖춘 유일한 모델입니다. Phi-4 Mini와 SmolLM 2도 기술적으로 도구 호출이 가능하지만 2026년 프로덕션 준비가 된 것은 Llama 3.2 3B뿐입니다. 에이전트 계층은 [MCP를 사용하는 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp)를 참고하십시오.',
+            text: '온디바이스 에이전트 워크플로우에는 이 가이드가 Llama 3.2 3B를 선택합니다. [Ollama 라이브러리](https://ollama.com/library/llama3.2)는 이 모델에 tools 태그를 표시하고 도구 사용을 주요 작업으로 꼽습니다. Phi-4 Mini와 SmolLM 2도 도구 호출이 가능하며, 이 가이드에는 신뢰성을 실측해 비교한 결과가 없습니다. 에이전트 계층은 [MCP를 사용하는 로컬 AI 에이전트](/ko/power-local-llm/local-ai-agents-with-mcp)를 참고하십시오.',
           },
         ],
       },
