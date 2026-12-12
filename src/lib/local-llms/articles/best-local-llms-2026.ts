@@ -155,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'gemma-4-e2b',
           title: '#5 Gemma 4 E2B -- Best Small Gemma 4 Model',
           content: [
-            '**Google Gemma 4 E2B is the best model in the sub-3B effective-parameter class.** It has 2.3B effective parameters (5.1B including embeddings) and its Q4_K_M download on Ollama is 4.6 GB. The 128K context window is unusually large for a model this size, making it useful for summarizing long documents.',
+            '**Google Gemma 4 E2B is this list\'s pick in the sub-3B effective-parameter class.** It has 2.3B effective parameters (5.1B including embeddings) and its Q4_K_M download on Ollama is 4.6 GB. The 128K context window is unusually large for a model this size, making it useful for summarizing long documents.',
             'Gemma 4 E2B is recommended for edge deployments, single-board computers (on a Raspberry Pi 5, choose an 8 GB or larger board), NVIDIA Jetson boards, phones, and quick-response tasks where a 7B model is too slow. Phi-4-mini is the smaller download (~2.5 GB) if memory is tight. Download via: `ollama pull gemma4:e2b`.',
           ],
           rows: [
@@ -485,7 +485,7 @@ schema: {
           id: 'gemma-4-e2b',
           title: '#5 Gemma 4 E2B -- Mejor modelo pequeño',
           content: [
-            '**Google Gemma 4 E2B es el mejor modelo en la clase de menos de 3B parámetros efectivos.** Tiene 2.3B parámetros efectivos (5.1B incluyendo embeddings) y su descarga Q4_K_M en Ollama pesa 4,6 GB. La ventana de contexto de 128K es inusualmente grande para un modelo de este tamaño.',
+            '**Google Gemma 4 E2B es la elección de esta lista en la clase de menos de 3B parámetros efectivos.** Tiene 2.3B parámetros efectivos (5.1B incluyendo embeddings) y su descarga Q4_K_M en Ollama pesa 4,6 GB. La ventana de contexto de 128K es inusualmente grande para un modelo de este tamaño.',
             'Gemma 4 E2B es el recomendado para despliegues edge, ordenadores de placa única (en una Raspberry Pi 5, elige una placa de 8 GB o más), placas NVIDIA Jetson y teléfonos. Phi-4-mini es la descarga más pequeña (~2,5 GB) si la memoria es escasa. Descarga: `ollama pull gemma4:e2b`.',
           ],
           rows: [
@@ -814,7 +814,7 @@ schema: {
           id: 'gemma-4-e2b',
           title: '#5 Gemma 4 E2B -- أفضل نموذج صغير',
           content: [
-            '**Google Gemma 4 E2B هو أفضل نموذج في فئة أقل من 3B معامل فعّال.** يمتلك 2.3B معامل فعّال (5.1B مع التضمينات) وحجم تنزيله بتكميم Q4_K_M على Ollama هو 4.6 GB. نافذة سياق 128K كبيرة بشكل غير معتاد لنموذج بهذا الحجم.',
+            '**Google Gemma 4 E2B هو خيار هذه القائمة في فئة أقل من 3B معامل فعّال.** يمتلك 2.3B معامل فعّال (5.1B مع التضمينات) وحجم تنزيله بتكميم Q4_K_M على Ollama هو 4.6 GB. نافذة سياق 128K كبيرة بشكل غير معتاد لنموذج بهذا الحجم.',
             'موصى به للحافة، والحواسيب أحادية اللوحة (على Raspberry Pi 5 اختر لوحة 8 GB أو أكثر)، وألواح NVIDIA Jetson، والهواتف. ويبقى Phi-4-mini التنزيل الأصغر (~2.5 GB) إذا كانت الذاكرة محدودة. ',
           ],
           rows: [
@@ -1140,7 +1140,7 @@ schema: {
           id: 'gemma-4-e2b',
           title: '#5 Gemma 4 E2B -- Melhor modelo pequeno',
           content: [
-            '**Gemma 4 E2B é o melhor modelo abaixo de 3B parâmetros efetivos: 2.3B parâmetros efetivos (5.1B com embeddings) com download Q4_K_M de 4,6 GB no Ollama.** Tem janela de contexto de 128K e é ideal para dispositivos edge e SBCs, incluindo o Raspberry Pi 5 (versão de 8 GB ou mais).',
+            '**Gemma 4 E2B é a escolha desta lista abaixo de 3B parâmetros efetivos: 2.3B parâmetros efetivos (5.1B com embeddings) com download Q4_K_M de 4,6 GB no Ollama.** Tem janela de contexto de 128K e é ideal para dispositivos edge e SBCs, incluindo o Raspberry Pi 5 (versão de 8 GB ou mais).',
           ],
           rows: [
             { 'Especificação': 'Parâmetros efetivos', 'Valor': '2.3B (5.1B com embeddings)' },
@@ -1346,7 +1346,7 @@ schema: {
         mistralSmall: { id: 'qwen25-coder-7b', title: '#3 Qwen2.5-Coder 7B -- Beste Code-Generierung', content: ['Qwen2.5-Coder 7B ist ein starkes kleines lokales Modell für Code: 88% HumanEval, ~5 GB bei Q4_K_M, trainiert auf 80+ Programmiersprachen.', 'Für 24+ GB RAM ist Qwen3.8-27B (61,7 SWE-bench Pro laut Qwen, 18 GB bei Ollama, `ollama run qwen3.8`) die stärkere Coding-Wahl, und Devstral Small 2 (15 GB) passt auf 16-GB-Rechner. Die 7B-Variante ist ein schneller, leichter Einstieg. Siehe [Beste lokale LLMs für Codierung](/de/local-llms/best-local-llms-for-coding).'], rows: [{ 'Spezifikation': 'HumanEval-Ergebnis', 'Wert': '88%' }, { 'Spezifikation': 'EvalPlus-Ergebnis', 'Wert': '78%' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~5 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '128K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama run qwen2.5-coder:7b' }], columns: ['Spezifikation', 'Wert'] },
         gemma3: { id: 'phi-4-mini', title: '#4 Phi-4-mini -- Bestes CPU-only-Modell', content: ['Microsoft Phi-4-mini erreicht 67,3% im MMLU (5-shot, laut Modellkarte von Microsoft) durch hochwertige synthetische Reasoning-Daten. ~2,5 GB RAM bei Q4_K_M, je nach Hardware etwa 30-50 Token/Sekunde auf einer modernen Laptop-CPU.', 'Empfohlen für 4-8 GB RAM sowie Raspberry Pi/SBC.'], rows: [{ 'Spezifikation': 'MMLU-Ergebnis', 'Wert': '67,3%' }, { 'Spezifikation': 'HumanEval-Ergebnis', 'Wert': '—' }, { 'Spezifikation': 'Erforderlicher RAM (Q4_K_M)', 'Wert': '~2,5 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '128K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama run phi4-mini' }], columns: ['Spezifikation', 'Wert'] },
         phi4mini: {
-          id: 'gemma-4-e2b', title: '#5 Gemma 4 E2B -- Bestes kleines Modell', content: ['Google Gemma 4 E2B ist das beste Modell unter 3B effektiven Parametern. 2,3B effektive Parameter (5,1B mit Embeddings) -- der Q4_K_M-Download bei Ollama ist 4,6 GB groß. Das 128K-Kontextfenster ist für diese Modellgröße ungewöhnlich groß.', 'Empfohlen für Edge und SBC (auf einem Raspberry Pi 5 ein Board mit 8 GB oder mehr wählen), NVIDIA-Jetson-Boards und Smartphones. Phi-4-mini ist der kleinere Download (~2,5 GB), wenn der Speicher knapp ist. Download: `ollama pull gemma4:e2b`.'], rows: [{ 'Spezifikation': 'Effektive Parameter', 'Wert': '2,3B (5,1B mit Embeddings)' }, { 'Spezifikation': 'Ollama-Download (Q4_K_M)', 'Wert': '4,6 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '128K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull gemma4:e2b' }], columns: ['Spezifikation', 'Wert'] },
+          id: 'gemma-4-e2b', title: '#5 Gemma 4 E2B -- Bestes kleines Modell', content: ['Google Gemma 4 E2B ist die Wahl dieser Liste unter 3B effektiven Parametern. 2,3B effektive Parameter (5,1B mit Embeddings) -- der Q4_K_M-Download bei Ollama ist 4,6 GB groß. Das 128K-Kontextfenster ist für diese Modellgröße ungewöhnlich groß.', 'Empfohlen für Edge und SBC (auf einem Raspberry Pi 5 ein Board mit 8 GB oder mehr wählen), NVIDIA-Jetson-Boards und Smartphones. Phi-4-mini ist der kleinere Download (~2,5 GB), wenn der Speicher knapp ist. Download: `ollama pull gemma4:e2b`.'], rows: [{ 'Spezifikation': 'Effektive Parameter', 'Wert': '2,3B (5,1B mit Embeddings)' }, { 'Spezifikation': 'Ollama-Download (Q4_K_M)', 'Wert': '4,6 GB' }, { 'Spezifikation': 'Kontextfenster', 'Wert': '128K Token' }, { 'Spezifikation': 'Ollama-Befehl', 'Wert': 'ollama pull gemma4:e2b' }], columns: ['Spezifikation', 'Wert'] },
         fullBenchmark: {
           id: 'full-benchmark-comparison', title: 'Vollständiger Benchmark-Vergleich: Top 5 lokale LLMs 2026', rows: [{ 'Modell': 'Qwen3.8-27B', 'MMLU': '—', 'HumanEval': '—', 'RAM': '~24 GB', 'Beste Für': 'Gesamt (SWE-bench Pro 61.7%)' }, { 'Modell': 'Gemma 4 26B-A4B', 'MMLU': '—', 'HumanEval': '—', 'RAM': '16–19 GB', 'Beste Für': 'Reasoning, AIME (88,3%)' }, { 'Modell': 'Qwen2.5-Coder 7B', 'MMLU': '—', 'HumanEval': '88%', 'RAM': '~5 GB', 'Beste Für': 'Code-Generierung' }, { 'Modell': 'Phi-4-mini 3.8B', 'MMLU': '67,3%', 'HumanEval': '—', 'RAM': '~2,5 GB', 'Beste Für': 'CPU-only, Edge' }, { 'Modell': 'Gemma 4 E2B', 'MMLU': '—', 'HumanEval': '—', 'RAM': 'Download ab 4,6 GB', 'Beste Für': 'Klein / SBC' }], columns: ['Modell', 'MMLU', 'HumanEval', 'RAM', 'Beste Für'] },
         whichModel: {
@@ -1509,7 +1509,7 @@ schema: { '@context': 'https://schema.org', '@type': 'TechArticle', 'url': 'http
           id: 'gemma-4-e2b',
           title: '#5 Gemma 4 E2B -- Meilleur petit modèle',
           content: [
-            '**Google Gemma 4 E2B est le meilleur modèle sous 3B de paramètres effectifs.** 2,3 Md de paramètres effectifs (5,1 Md avec les embeddings) -- son téléchargement Q4_K_M sur Ollama pèse 4,6 GB. Le contexte 128K est inhabituellement large pour cette taille de modèle.',
+            '**Google Gemma 4 E2B est le choix de cette liste sous 3B de paramètres effectifs.** 2,3 Md de paramètres effectifs (5,1 Md avec les embeddings) -- son téléchargement Q4_K_M sur Ollama pèse 4,6 GB. Le contexte 128K est inhabituellement large pour cette taille de modèle.',
             'Recommandé pour l\'edge, les SBC (sur un Raspberry Pi 5, prenez une carte de 8 GB ou plus), les cartes NVIDIA Jetson et les téléphones. Phi-4-mini reste le plus petit téléchargement (~2,5 GB) si la mémoire manque. Téléchargement : `ollama pull gemma4:e2b`.',
           ],
           rows: [
@@ -1802,7 +1802,7 @@ schema: {
           id: 'gemma-4-e2b',
           title: '#5 Gemma 4 E2B -- 小型モデル最高',
           content: [
-            'Google Gemma 4 E2Bは、実効パラメータ3B未満のクラスで最高のモデルです。実効パラメータ2.3B（埋め込みを含めると5.1B）で、OllamaのQ4_K_Mダウンロードは4.6GBです。128Kのコンテキストウィンドウはこのサイズのモデルとしては異例の大きさです。',
+            'Google Gemma 4 E2Bは、このリストで実効パラメータ3B未満クラスの選定モデルです。実効パラメータ2.3B（埋め込みを含めると5.1B）で、OllamaのQ4_K_Mダウンロードは4.6GBです。128Kのコンテキストウィンドウはこのサイズのモデルとしては異例の大きさです。',
             'エッジ、SBC（Raspberry Pi 5では8GB以上のモデル）、NVIDIA Jetsonボード、スマートフォン向けの推奨モデルです。メモリが限られる場合は、Phi-4-miniの方がダウンロードが小さく（約2.5GB）済みます。ダウンロード：`ollama pull gemma4:e2b`。',
           ],
           rows: [
@@ -2093,7 +2093,7 @@ schema: {
           id: 'gemma-4-e2b',
           title: '#5 Gemma 4 E2B -- 小型模型最佳',
           content: [
-            'Google Gemma 4 E2B是有效参数3B以下类别中最佳的模型。它拥有2.3B有效参数（含嵌入层为5.1B），其Ollama Q4_K_M版本下载大小为4.6GB。128K上下文窗口对这一尺寸的模型来说异常大。',
+            'Google Gemma 4 E2B是本榜单在有效参数3B以下类别中的首选。它拥有2.3B有效参数（含嵌入层为5.1B），其Ollama Q4_K_M版本下载大小为4.6GB。128K上下文窗口对这一尺寸的模型来说异常大。',
             '推荐用于边缘设备、SBC（Raspberry Pi 5请选8GB或以上版本）、NVIDIA Jetson开发板和手机。内存紧张时，Phi-4-mini的下载更小（约2.5GB）。下载：`ollama pull gemma4:e2b`。',
           ],
           rows: [
@@ -2425,7 +2425,7 @@ schema: {
       id: 'gemma-4-e2b',
       title: '#5 Gemma 4 E2B -- 소형 모델 최고',
       content: [
-        '**Google Gemma 4 E2B는 유효 파라미터 30억 미만 모델 중 최고입니다.** 유효 파라미터 2.3B(임베딩 포함 5.1B)이며, Ollama의 Q4_K_M 다운로드는 4.6GB입니다. 128K 컨텍스트 윈도우는 이 크기의 모델치고 이례적으로 큽니다.',
+        '**Google Gemma 4 E2B는 유효 파라미터 30억 미만 구간에서 이 목록이 고른 모델입니다.** 유효 파라미터 2.3B(임베딩 포함 5.1B)이며, Ollama의 Q4_K_M 다운로드는 4.6GB입니다. 128K 컨텍스트 윈도우는 이 크기의 모델치고 이례적으로 큽니다.',
         '엣지 환경, SBC(Raspberry Pi 5는 8GB 이상 모델 선택), NVIDIA Jetson 보드, 스마트폰에 권장합니다. 메모리가 부족하면 다운로드가 더 작은(약 2.5GB) Phi-4-mini가 있습니다. 다운로드: `ollama pull gemma4:e2b`.',
       ],
       rows: [
