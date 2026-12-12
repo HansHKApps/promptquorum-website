@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'tgpt-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-06', // GitHub release v2.17.0, read 2026-12-12
+  lastUpstreamUpdate: '2026-12-12', // GitHub last push (latest release v2.17.0 is 2026-12-06), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/aandrew-me/tgpt',
 }
