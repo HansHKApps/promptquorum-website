@@ -7292,54 +7292,54 @@
   {
     "lang": "en",
     "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 beginner local LLMs ranked: Llama 3.2 3B (2.5 GB), Phi-4 Mini (strong reasoning), Gemma 4 E2B (1.7 GB, among the faster options), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, one Ollama command.",
+    "excerpt": "5 beginner local LLMs ranked: Llama 3.2 3B (2.5 GB), Phi-4 Mini (strong reasoning), Gemma 4 E2B (~5 GB, among the faster options), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, one Ollama command.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Beste Einsteiger-LLMs 2026: 4GB & 8GB RAM Modelle (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 Einsteiger-LLMs: Llama 3.2 3B (2,5 GB), Phi-4 Mini (starke Logik), Gemma 4 E2B (1,7 GB, unter den schnelleren Optionen), Llama 3.1 8B, Qwen3 8B. Alle mit 4–8 GB RAM, ein Ollama-Befehl.",
+    "excerpt": "5 Einsteiger-LLMs: Llama 3.2 3B (2,5 GB), Phi-4 Mini (starke Logik), Gemma 4 E2B (~5 GB, unter den schnelleren Optionen), Llama 3.1 8B, Qwen3 8B. Alle mit 4–8 GB RAM, ein Ollama-Befehl.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Meilleurs LLMs débutants 2026 : Modèles 4GB & 8GB RAM classés (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 LLMs locaux pour débutants : Llama 3.2 3B (2,5 Go), Phi-4 Mini (bon raisonnement), Gemma 4 E2B (1,7 Go, parmi les options les plus rapides), Llama 3.1 8B, Qwen3 8B. 4–8 Go RAM via Ollama.",
+    "excerpt": "5 LLMs locaux pour débutants : Llama 3.2 3B (2,5 Go), Phi-4 Mini (bon raisonnement), Gemma 4 E2B (~5 Go, parmi les options les plus rapides), Llama 3.1 8B, Qwen3 8B. 4–8 Go RAM via Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "2026年初心者向けローカルLLM：4GB & 8GB RAM完全比較ガイド（Llama、Phi、Gemma、Qwen）",
-    "excerpt": "初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（1.7GB、比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。",
+    "excerpt": "初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "2026年初学者最佳本地LLM：4GB & 8GB内存模型完整评测（Llama、Phi、Gemma、Qwen）",
-    "excerpt": "5款入门本地LLM评测：Llama 3.2 3B（2.5GB）、Phi-4 Mini（推理能力较强）、Gemma 4 E2B（1.7GB，速度较快的选择之一）、Llama 3.1 8B、Qwen3 8B。4–8GB内存，一条Ollama命令即可运行。",
+    "excerpt": "5款入门本地LLM评测：Llama 3.2 3B（2.5GB）、Phi-4 Mini（推理能力较强）、Gemma 4 E2B（~5GB，速度较快的选择之一）、Llama 3.1 8B、Qwen3 8B。4–8GB内存，一条Ollama命令即可运行。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Mejores LLMs locales para principiantes 2026: Modelos de 4 GB y 8 GB de RAM (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 LLMs locales para principiantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (buen razonamiento), Gemma 4 E2B (1,7 GB, entre las opciones más rápidas), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, un comando Ollama.",
+    "excerpt": "5 LLMs locales para principiantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (buen razonamiento), Gemma 4 E2B (~5 GB, entre las opciones más rápidas), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, un comando Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7348,7 +7348,7 @@
     "title": "Melhores LLMs locais para iniciantes 2026: modelos de 4 GB e 8 GB de RAM",
     "excerpt": "5 LLMs locais para iniciantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (bom raciocínio), Gemma 4 E2B (entre as opções mais rápidas). Todos com 4–8 GB RAM via Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7357,16 +7357,16 @@
     "title": "أفضل نماذج ⁨LLM⁩ المحلية للمبتدئين ⁨2026⁩: نماذج بذاكرة ⁨4 GB⁩ و⁨8 GB⁩ (⁨Llama⁩ وPhi وGemma وQwen)",
     "excerpt": "⁨5⁩ نماذج ⁨LLM⁩ للمبتدئين: ⁨Llama 3.2 3B⁩ (⁨2.5GB⁩)، ⁨Phi-4 Mini⁩ استدلال قوي، ⁨Gemma 4 E2B⁩ من الخيارات الأسرع. كلها بـ ⁨4⁩–⁨8GB RAM⁩ وأمر ⁨Ollama⁩ واحد.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "2026년 초보자 입문 로컬 LLM: 4GB & 8GB RAM 모델 완전 비교 (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "로컬 AI·로컬 LLM 추천 순위: Llama 3.2 3B(2.5GB), Phi-4 Mini(2.5GB), Gemma 4 E2B(1.7GB), Qwen3 8B. 모델 종류별 RAM 사양과 성능 비교, Ollama 명령어까지.",
+    "excerpt": "로컬 AI·로컬 LLM 추천 순위: Llama 3.2 3B(2.5GB), Phi-4 Mini(2.5GB), Gemma 4 E2B(~5GB), Qwen3 8B. 모델 종류별 RAM 사양과 성능 비교, Ollama 명령어까지.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
