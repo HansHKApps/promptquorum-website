@@ -17,3 +17,221 @@
 - 根据项目的[Releases页面](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)，StableSwarmUI在GitHub上的最新版本为0.9.8-Beta，发布于2026年2月6日（2026年12月12日核对）。PromptQuorum未测试此版本。
 - StableSwarmUI의 최신 버전은 무엇인가요?
 - 프로젝트의 [Releases 페이지](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)에 따르면 GitHub의 StableSwarmUI 최신 릴리스는 2026년 2월 6일에 공개된 0.9.8-Beta입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- When did SwarmUI last receive an update?
+- The most recent commit to the maintained repository was made on 11 December 2026 (it added support for the Ideogram 4.6 model), according to the [SwarmUI commit history](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). The project is under active development and shows no stale-maintenanc
+- Does SwarmUI run on macOS?
+- Only partly. The [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI) says it runs only on Macs with M-series Apple silicon processors (M1, M2 and later). Windows and Linux are the documented main platforms, and on Windows 10 you may need to install git and the .NET 8 SDK first. PromptQuoru
+- Which newer models does SwarmUI list as supported?
+- The [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI) names Krea 2, Stable Diffusion and Flux among its image models, MiniMax H3, Wan and LTX-2 among its video models, and ACE-Step among the audio models. Coverage keeps changing, so check the [model support docs](https://github.com/mcmon
+- Wann hat SwarmUI zuletzt ein Update erhalten?
+- Der jüngste Commit im gepflegten Repository stammt vom 11. Dezember 2026 (er ergänzte die Unterstützung für das Modell Ideogram 4.6), laut dem [Commit-Verlauf von SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). Das Projekt wird aktiv weiterentwickelt, eine Warnung wegen fehlend
+- Läuft SwarmUI unter macOS?
+- Nur eingeschränkt. Laut [SwarmUI-README](https://github.com/mcmonkeyprojects/SwarmUI) läuft es nur auf Macs mit Apple-Silicon-Prozessoren der M-Serie (M1, M2 und neuer). Windows und Linux sind die dokumentierten Hauptplattformen, und unter Windows 10 müssen Sie unter Umständen zuerst git und das .NE
+- Welche neueren Modelle nennt SwarmUI als unterstützt?
+- Das [SwarmUI-README](https://github.com/mcmonkeyprojects/SwarmUI) nennt unter den Bildmodellen Krea 2, Stable Diffusion und Flux, unter den Videomodellen MiniMax H3, Wan und LTX-2 sowie unter den Audiomodellen ACE-Step. Die Abdeckung ändert sich laufend, prüfen Sie daher die [Dokumentation zur Model
+- ¿Cuándo recibió SwarmUI su última actualización?
+- El commit más reciente del repositorio mantenido es del 11 de diciembre de 2026 (añadió compatibilidad con el modelo Ideogram 4.6), según el [historial de commits de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). El proyecto se desarrolla activamente y no requiere advertencia 
+- ¿SwarmUI funciona en macOS?
+- Solo en parte. Según el [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), solo funciona en Mac con procesadores Apple silicon de la serie M (M1, M2 y posteriores). Windows y Linux son las plataformas principales documentadas, y en Windows 10 puede que tengas que instalar antes git y 
+- ¿Qué modelos más recientes indica SwarmUI como compatibles?
+- El [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) menciona Krea 2, Stable Diffusion y Flux entre los modelos de imagen, MiniMax H3, Wan y LTX-2 entre los de vídeo y ACE-Step entre los de audio. La cobertura cambia con frecuencia, así que consulta la [documentación de compatibilidad
+- Quand SwarmUI a-t-il reçu sa dernière mise à jour ?
+- Le commit le plus récent du dépôt maintenu date du 11 décembre 2026 (il a ajouté la prise en charge du modèle Ideogram 4.6), d'après l'[historique des commits de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). Le projet est activement développé et n'appelle aucun avertissement 
+- SwarmUI fonctionne-t-il sous macOS ?
+- Seulement en partie. D'après le [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), il ne fonctionne que sur les Mac équipés de processeurs Apple silicon de la série M (M1, M2 et suivants). Windows et Linux sont les plateformes principales documentées, et sous Windows 10 vous devrez pe
+- Quels modèles récents SwarmUI indique-t-il comme pris en charge ?
+- Le [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) cite Krea 2, Stable Diffusion et Flux parmi les modèles d'image, MiniMax H3, Wan et LTX-2 parmi les modèles vidéo et ACE-Step parmi les modèles audio. La couverture évolue en permanence : consultez la [documentation sur la prise en 
+- [SwarmUIのコミット履歴](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)によると、メンテナンスされているリポジトリの最新コミットは2026年12月11日で、Ideogram 4.6モデルへの対応が追加されました。プロジェクトは活発に開発されており、メンテナンス停止の警告は不要です。最新のタグ付きリリースは2026年2月6日の0.9.8-Betaで、READMEはプロジェクトの状態を「Almost-Release」としています。PromptQuorumはこれらのバージョンをテストしていません。
+- 部分的にのみ動作します。[SwarmUIのREADME](https://github.com/mcmonkeyprojects/SwarmUI)によると、M1、M2以降のMシリーズApple siliconを搭載したMacでのみ動作します。ドキュメント上の主要プラットフォームはWindowsとLinuxで、Windows 10では先にgitと.NET 8 SDKのインストールが必要な場合があります。PromptQuorumはmacOS上のSwarmUIをテストしていません。
+- SwarmUIが対応モデルとして挙げている新しいモデルは何ですか？
+- [SwarmUIのREADME](https://github.com/mcmonkeyprojects/SwarmUI)は、画像モデルとしてKrea 2、Stable Diffusion、Flux、動画モデルとしてMiniMax H3、Wan、LTX-2、音声モデルとしてACE-Stepを挙げています。対応状況は常に変わるため、特定のモデルに頼る前に[モデル対応のドキュメント](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)を確認してください。PromptQuorumはSwarm
+- Quando o SwarmUI recebeu sua última atualização?
+- O commit mais recente do repositório mantido é de 11 de dezembro de 2026 (adicionou suporte ao modelo Ideogram 4.6), segundo o [histórico de commits do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). O projeto está em desenvolvimento ativo e não exige aviso de falta de manutenç
+- Só em parte. Segundo o [README do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), ele roda apenas em Macs com processadores Apple silicon da série M (M1, M2 e posteriores). Windows e Linux são as plataformas principais documentadas, e no Windows 10 você pode precisar instalar antes o git e o 
+- Quais modelos mais recentes o SwarmUI lista como compatíveis?
+- O [README do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) cita Krea 2, Stable Diffusion e Flux entre os modelos de imagem, MiniMax H3, Wan e LTX-2 entre os de vídeo e ACE-Step entre os de áudio. A cobertura muda com frequência, então consulte a [documentação de suporte a modelos](https://gi
+- متى تلقى SwarmUI آخر تحديث؟
+- يعود أحدث commit في المستودع الذي تجري صيانته إلى 11 ديسمبر 2026 (أضاف دعم نموذج Ideogram 4.6)، وفقًا لـ[سجل commits الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). المشروع قيد التطوير النشط ولا يستدعي تحذيرًا من توقف الصيانة. أحدث إصدار موسوم هو 0.9.8-Beta بتاريخ 6 فب
+- هل يعمل SwarmUI على macOS؟
+- جزئيًا فقط. وفقًا لـ[ملف README الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)، يعمل فقط على أجهزة Mac المزودة بمعالجات Apple silicon من سلسلة M (M1 وM2 وما بعدهما). المنصتان الرئيسيتان الموثقتان هما Windows وLinux، وعلى Windows 10 قد تحتاج إلى تثبيت git وحزمة .NET 8 SDK أولًا. لم تخ
+- ما النماذج الأحدث التي يذكر SwarmUI أنها مدعومة؟
+- يذكر [ملف README الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) نماذج الصور Krea 2 وStable Diffusion وFlux، ونماذج الفيديو MiniMax H3 وWan وLTX-2، ونموذج الصوت ACE-Step. يتغير نطاق الدعم باستمرار، لذا راجع [وثائق دعم النماذج](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/do
+- 根据[SwarmUI提交历史](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)，受维护仓库的最新提交日期为2026年12月11日（新增了对Ideogram 4.6模型的支持）。该项目正在积极开发，无需显示停止维护警告。最新的带标签版本是2026年2月6日的0.9.8-Beta，README将项目状态描述为“Almost-Release”。PromptQuorum未测试这些版本。
+- 只能部分运行。根据[SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)，它仅支持搭载M系列Apple silicon处理器（M1、M2及更新型号）的Mac。文档中的主要平台是Windows和Linux；在Windows 10上，您可能需要先安装git和.NET 8 SDK。PromptQuorum未在macOS上测试SwarmUI。
+- [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)在图像模型中列出了Krea 2、Stable Diffusion和Flux，在视频模型中列出了MiniMax H3、Wan和LTX-2，在音频模型中列出了ACE-Step。支持范围不断变化，因此在依赖某个模型之前，请先查看[模型支持文档](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)。PromptQuorum未在SwarmUI中测试这些模型。
+- SwarmUI는 마지막으로 언제 업데이트되었나요?
+- [SwarmUI 커밋 기록](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)에 따르면 관리되고 있는 저장소의 가장 최근 커밋은 2026년 12월 11일이며, Ideogram 4.6 모델 지원이 추가되었습니다. 프로젝트는 활발히 개발되고 있어 유지보수 중단 경고는 필요하지 않습니다. 가장 최근의 태그 릴리스는 2026년 2월 6일의 0.9.8-Beta이며, README는 프로젝트 상태를 \"Almost-Release\"로 설명합니다. PromptQuorum은 이 버전들을 테스
+- 부분적으로만 실행됩니다. [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)에 따르면 M1, M2 이후의 M 시리즈 Apple silicon 프로세서를 탑재한 Mac에서만 실행됩니다. 문서화된 주요 플랫폼은 Windows와 Linux이며, Windows 10에서는 먼저 git과 .NET 8 SDK를 설치해야 할 수 있습니다. PromptQuorum은 macOS에서 SwarmUI를 테스트하지 않았습니다.
+- SwarmUI가 지원 모델로 꼽는 최신 모델은 무엇인가요?
+- [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)는 이미지 모델로 Krea 2, Stable Diffusion, Flux를, 영상 모델로 MiniMax H3, Wan, LTX-2를, 오디오 모델로 ACE-Step을 꼽습니다. 지원 범위는 계속 바뀌므로 특정 모델에 의존하기 전에 [모델 지원 문서](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)를 확인하세요. PromptQuor
+
+## 2026-12-12 (vs HEAD~2)
+- The latest release of StableSwarmUI on GitHub is 0.9.8-Beta, published on 6 February 2026, according to the [project Releases page](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum has not tested this version.
+- When did SwarmUI last receive an update?
+- The most recent commit to the maintained repository was made on 11 December 2026 (it added support for the Ideogram 4.6 model), according to the [SwarmUI commit history](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). The project is under active development and shows no stale-maintenanc
+- Does SwarmUI run on macOS?
+- Only partly. The [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI) says it runs only on Macs with M-series Apple silicon processors (M1, M2 and later). Windows and Linux are the documented main platforms, and on Windows 10 you may need to install git and the .NET 8 SDK first. PromptQuoru
+- Which newer models does SwarmUI list as supported?
+- The [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI) names Krea 2, Stable Diffusion and Flux among its image models, MiniMax H3, Wan and LTX-2 among its video models, and ACE-Step among the audio models. Coverage keeps changing, so check the [model support docs](https://github.com/mcmon
+- Die neueste Version von StableSwarmUI auf GitHub ist 0.9.8-Beta, veröffentlicht am 6. Februar 2026, laut der [Releases-Seite des Projekts](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum hat diese Version nicht getestet.
+- Wann hat SwarmUI zuletzt ein Update erhalten?
+- Der jüngste Commit im gepflegten Repository stammt vom 11. Dezember 2026 (er ergänzte die Unterstützung für das Modell Ideogram 4.6), laut dem [Commit-Verlauf von SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). Das Projekt wird aktiv weiterentwickelt, eine Warnung wegen fehlend
+- Läuft SwarmUI unter macOS?
+- Nur eingeschränkt. Laut [SwarmUI-README](https://github.com/mcmonkeyprojects/SwarmUI) läuft es nur auf Macs mit Apple-Silicon-Prozessoren der M-Serie (M1, M2 und neuer). Windows und Linux sind die dokumentierten Hauptplattformen, und unter Windows 10 müssen Sie unter Umständen zuerst git und das .NE
+- Welche neueren Modelle nennt SwarmUI als unterstützt?
+- Das [SwarmUI-README](https://github.com/mcmonkeyprojects/SwarmUI) nennt unter den Bildmodellen Krea 2, Stable Diffusion und Flux, unter den Videomodellen MiniMax H3, Wan und LTX-2 sowie unter den Audiomodellen ACE-Step. Die Abdeckung ändert sich laufend, prüfen Sie daher die [Dokumentation zur Model
+- La última versión de StableSwarmUI en GitHub es la 0.9.8-Beta, publicada el 6 de febrero de 2026, según la [página de Releases del proyecto](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum no ha probado esta versión.
+- ¿Cuándo recibió SwarmUI su última actualización?
+- El commit más reciente del repositorio mantenido es del 11 de diciembre de 2026 (añadió compatibilidad con el modelo Ideogram 4.6), según el [historial de commits de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). El proyecto se desarrolla activamente y no requiere advertencia 
+- ¿SwarmUI funciona en macOS?
+- Solo en parte. Según el [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), solo funciona en Mac con procesadores Apple silicon de la serie M (M1, M2 y posteriores). Windows y Linux son las plataformas principales documentadas, y en Windows 10 puede que tengas que instalar antes git y 
+- ¿Qué modelos más recientes indica SwarmUI como compatibles?
+- El [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) menciona Krea 2, Stable Diffusion y Flux entre los modelos de imagen, MiniMax H3, Wan y LTX-2 entre los de vídeo y ACE-Step entre los de audio. La cobertura cambia con frecuencia, así que consulta la [documentación de compatibilidad
+- La dernière version de StableSwarmUI sur GitHub est la 0.9.8-Beta, publiée le 6 février 2026, selon la [page des Releases du projet](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum n'a pas testé cette version.
+- Quand SwarmUI a-t-il reçu sa dernière mise à jour ?
+- Le commit le plus récent du dépôt maintenu date du 11 décembre 2026 (il a ajouté la prise en charge du modèle Ideogram 4.6), d'après l'[historique des commits de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). Le projet est activement développé et n'appelle aucun avertissement 
+- SwarmUI fonctionne-t-il sous macOS ?
+- Seulement en partie. D'après le [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), il ne fonctionne que sur les Mac équipés de processeurs Apple silicon de la série M (M1, M2 et suivants). Windows et Linux sont les plateformes principales documentées, et sous Windows 10 vous devrez pe
+- Quels modèles récents SwarmUI indique-t-il comme pris en charge ?
+- Le [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) cite Krea 2, Stable Diffusion et Flux parmi les modèles d'image, MiniMax H3, Wan et LTX-2 parmi les modèles vidéo et ACE-Step parmi les modèles audio. La couverture évolue en permanence : consultez la [documentation sur la prise en 
+- プロジェクトの[Releasesページ](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)によれば、GitHub上のStableSwarmUIの最新リリースは0.9.8-Betaで、2026年2月6日に公開されています。PromptQuorumはこのバージョンをテストしていません。
+- [SwarmUIのコミット履歴](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)によると、メンテナンスされているリポジトリの最新コミットは2026年12月11日で、Ideogram 4.6モデルへの対応が追加されました。プロジェクトは活発に開発されており、メンテナンス停止の警告は不要です。最新のタグ付きリリースは2026年2月6日の0.9.8-Betaで、READMEはプロジェクトの状態を「Almost-Release」としています。PromptQuorumはこれらのバージョンをテストしていません。
+- 部分的にのみ動作します。[SwarmUIのREADME](https://github.com/mcmonkeyprojects/SwarmUI)によると、M1、M2以降のMシリーズApple siliconを搭載したMacでのみ動作します。ドキュメント上の主要プラットフォームはWindowsとLinuxで、Windows 10では先にgitと.NET 8 SDKのインストールが必要な場合があります。PromptQuorumはmacOS上のSwarmUIをテストしていません。
+- SwarmUIが対応モデルとして挙げている新しいモデルは何ですか？
+- [SwarmUIのREADME](https://github.com/mcmonkeyprojects/SwarmUI)は、画像モデルとしてKrea 2、Stable Diffusion、Flux、動画モデルとしてMiniMax H3、Wan、LTX-2、音声モデルとしてACE-Stepを挙げています。対応状況は常に変わるため、特定のモデルに頼る前に[モデル対応のドキュメント](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)を確認してください。PromptQuorumはSwarm
+- A versão mais recente do StableSwarmUI no GitHub é a 0.9.8-Beta, publicada em 6 de fevereiro de 2026, segundo a [página de Releases do projeto](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). A PromptQuorum não testou esta versão.
+- Quando o SwarmUI recebeu sua última atualização?
+- O commit mais recente do repositório mantido é de 11 de dezembro de 2026 (adicionou suporte ao modelo Ideogram 4.6), segundo o [histórico de commits do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). O projeto está em desenvolvimento ativo e não exige aviso de falta de manutenç
+- Só em parte. Segundo o [README do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), ele roda apenas em Macs com processadores Apple silicon da série M (M1, M2 e posteriores). Windows e Linux são as plataformas principais documentadas, e no Windows 10 você pode precisar instalar antes o git e o 
+- Quais modelos mais recentes o SwarmUI lista como compatíveis?
+- O [README do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) cita Krea 2, Stable Diffusion e Flux entre os modelos de imagem, MiniMax H3, Wan e LTX-2 entre os de vídeo e ACE-Step entre os de áudio. A cobertura muda com frequência, então consulte a [documentação de suporte a modelos](https://gi
+- أحدث إصدار من StableSwarmUI على GitHub هو 0.9.8-Beta، نُشر في 6 فبراير 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). لم تختبر PromptQuorum هذا الإصدار.
+- متى تلقى SwarmUI آخر تحديث؟
+- يعود أحدث commit في المستودع الذي تجري صيانته إلى 11 ديسمبر 2026 (أضاف دعم نموذج Ideogram 4.6)، وفقًا لـ[سجل commits الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). المشروع قيد التطوير النشط ولا يستدعي تحذيرًا من توقف الصيانة. أحدث إصدار موسوم هو 0.9.8-Beta بتاريخ 6 فب
+- هل يعمل SwarmUI على macOS؟
+- جزئيًا فقط. وفقًا لـ[ملف README الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)، يعمل فقط على أجهزة Mac المزودة بمعالجات Apple silicon من سلسلة M (M1 وM2 وما بعدهما). المنصتان الرئيسيتان الموثقتان هما Windows وLinux، وعلى Windows 10 قد تحتاج إلى تثبيت git وحزمة .NET 8 SDK أولًا. لم تخ
+- ما النماذج الأحدث التي يذكر SwarmUI أنها مدعومة؟
+- يذكر [ملف README الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) نماذج الصور Krea 2 وStable Diffusion وFlux، ونماذج الفيديو MiniMax H3 وWan وLTX-2، ونموذج الصوت ACE-Step. يتغير نطاق الدعم باستمرار، لذا راجع [وثائق دعم النماذج](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/do
+- 根据项目的[Releases页面](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)，StableSwarmUI在GitHub上的最新版本为0.9.8-Beta，发布于2026年2月6日。PromptQuorum未测试此版本。
+- 根据[SwarmUI提交历史](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)，受维护仓库的最新提交日期为2026年12月11日（新增了对Ideogram 4.6模型的支持）。该项目正在积极开发，无需显示停止维护警告。最新的带标签版本是2026年2月6日的0.9.8-Beta，README将项目状态描述为“Almost-Release”。PromptQuorum未测试这些版本。
+- 只能部分运行。根据[SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)，它仅支持搭载M系列Apple silicon处理器（M1、M2及更新型号）的Mac。文档中的主要平台是Windows和Linux；在Windows 10上，您可能需要先安装git和.NET 8 SDK。PromptQuorum未在macOS上测试SwarmUI。
+- [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)在图像模型中列出了Krea 2、Stable Diffusion和Flux，在视频模型中列出了MiniMax H3、Wan和LTX-2，在音频模型中列出了ACE-Step。支持范围不断变化，因此在依赖某个模型之前，请先查看[模型支持文档](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)。PromptQuorum未在SwarmUI中测试这些模型。
+- 프로젝트의 [Releases 페이지](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)에 따르면 GitHub의 StableSwarmUI 최신 릴리스는 2026년 2월 6일에 공개된 0.9.8-Beta입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- SwarmUI는 마지막으로 언제 업데이트되었나요?
+- [SwarmUI 커밋 기록](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)에 따르면 관리되고 있는 저장소의 가장 최근 커밋은 2026년 12월 11일이며, Ideogram 4.6 모델 지원이 추가되었습니다. 프로젝트는 활발히 개발되고 있어 유지보수 중단 경고는 필요하지 않습니다. 가장 최근의 태그 릴리스는 2026년 2월 6일의 0.9.8-Beta이며, README는 프로젝트 상태를 \"Almost-Release\"로 설명합니다. PromptQuorum은 이 버전들을 테스
+- 부분적으로만 실행됩니다. [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)에 따르면 M1, M2 이후의 M 시리즈 Apple silicon 프로세서를 탑재한 Mac에서만 실행됩니다. 문서화된 주요 플랫폼은 Windows와 Linux이며, Windows 10에서는 먼저 git과 .NET 8 SDK를 설치해야 할 수 있습니다. PromptQuorum은 macOS에서 SwarmUI를 테스트하지 않았습니다.
+- SwarmUI가 지원 모델로 꼽는 최신 모델은 무엇인가요?
+- [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)는 이미지 모델로 Krea 2, Stable Diffusion, Flux를, 영상 모델로 MiniMax H3, Wan, LTX-2를, 오디오 모델로 ACE-Step을 꼽습니다. 지원 범위는 계속 바뀌므로 특정 모델에 의존하기 전에 [모델 지원 문서](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)를 확인하세요. PromptQuor
+
+## 2026-12-12 (vs HEAD)
+- Legacy: only in SwarmUI\'s obscure-model docs; large community LoRA/checkpoint ecosystem via ComfyUI
+- 1024×1024-native; SwarmUI docs call it old, but some finetunes remain popular
+- Stable Diffusion 3.5 (Large, Medium)
+- SwarmUI docs: outdated but good quality for its time; Stability AI Community License applies, not SwarmUI\'s
+- FLUX.1 / FLUX.2 (Black Forest Labs)
+- FLUX.1 is listed as outdated, FLUX.2 (4B, 9B, 32B) as recent; license depends on the variant, not SwarmUI
+- Listed as modern in SwarmUI docs (Krea 2 12B, Qwen Image 2.1 7B); each model\'s own license applies
+- Listed as recent: Z-Image (6B, lightweight) and Chroma (8.9B); each model\'s own license applies
+- README names MiniMax H3, Wan, LTX-2 (video) and ACE-Step (audio); check SwarmUI docs for current coverage
+- SwarmUI installs on Windows, Linux, and macOS (Macs with M-series Apple silicon only) with a similar overall shape across platforms — the exact commands differ slightly, so this is the general sequence rather than platform-specific instructions.
+- How do I use SwarmUI after installing it?
+- After installation SwarmUI opens a web interface in your browser; if the page does not open itself, open `http://localhost:7801`. An install page asks for a theme, who the UI is for, which backend to install (the [Basic Usage Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Basic%
+- Älteres Format: nur in der Doku zu seltenen Modellen von SwarmUI gelistet; großes Community-Ökosystem aus LoRAs und Checkpoints über ComfyUI
+- Natives 1024×1024-Modell; die SwarmUI-Doku nennt es alt, einige Finetunes sind aber weiterhin beliebt
+- Stable Diffusion 3.5 (Large, Medium)
+- Laut SwarmUI-Doku veraltet, aber für seine Zeit gute Qualität; es gilt die Stability AI Community License, nicht die von SwarmUI
+- FLUX.1 / FLUX.2 (Black Forest Labs)
+- FLUX.1 gilt in der Doku als veraltet, FLUX.2 (4B, 9B, 32B) als aktuell; die Lizenz hängt von der Variante ab, nicht von SwarmUI
+- In der SwarmUI-Doku als modern gelistet (Krea 2 mit 12B, Qwen Image 2.1 mit 7B); es gilt jeweils die eigene Modelllizenz
+- Als aktuell gelistet: Z-Image (6B, leichtgewichtig) und Chroma (8,9B); es gilt jeweils die eigene Modelllizenz
+- Das README nennt MiniMax H3, Wan, LTX-2 (Video) und ACE-Step (Audio); die aktuelle Abdeckung steht in der SwarmUI-Doku
+- SwarmUI lässt sich unter Windows, Linux und macOS (nur Macs mit Apple-Silicon-Prozessoren der M-Serie) mit einem plattformübergreifend ähnlichen Ablauf installieren — die genauen Befehle unterscheiden sich leicht, daher ist dies der allgemeine Ablauf und keine plattformspezifische Anleitung.
+- Wie benutze ich SwarmUI nach der Installation?
+- Nach der Installation öffnet SwarmUI eine Weboberfläche im Browser; öffnet sich die Seite nicht von selbst, rufen Sie `http://localhost:7801` auf. Eine Installationsseite fragt nach einem Theme, für wen die Oberfläche gedacht ist, welches Backend installiert werden soll (der [Basic Usage Guide](http
+- Antiguo: solo figura en la documentación de modelos poco comunes de SwarmUI; gran ecosistema comunitario de LoRA/checkpoints vía ComfyUI
+- Nativo de 1024×1024; la documentación de SwarmUI lo llama antiguo, pero algunos finetunes siguen siendo populares
+- Stable Diffusion 3.5 (Large, Medium)
+- Según la documentación de SwarmUI, desactualizado pero de buena calidad para su época; aplica la Community License de Stability AI, no la de SwarmUI
+- FLUX.1 / FLUX.2 (Black Forest Labs)
+- La documentación califica FLUX.1 de desactualizado y FLUX.2 (4B, 9B, 32B) de reciente; la licencia depende de la variante, no de SwarmUI
+- Figuran como modernos en la documentación de SwarmUI (Krea 2 de 12B, Qwen Image 2.1 de 7B); aplica la licencia propia de cada modelo
+- Figuran como recientes: Z-Image (6B, ligero) y Chroma (8.9B); aplica la licencia propia de cada modelo
+- El README menciona MiniMax H3, Wan, LTX-2 (video) y ACE-Step (audio); consulta la documentación de SwarmUI para la cobertura actual
+- SwarmUI se instala en Windows, Linux y macOS (solo Mac con procesadores Apple silicon de la serie M) con una forma general similar entre plataformas — los comandos exactos difieren ligeramente, así que esta es la secuencia general y no instrucciones específicas por plataforma.
+- ¿Cómo uso SwarmUI después de instalarlo?
+- Tras la instalación, SwarmUI abre una interfaz web en tu navegador; si la página no se abre sola, abre `http://localhost:7801`. Una página de instalación te pregunta por el tema, para quién es la interfaz, qué backend instalar (la [Basic Usage Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/
+- Ancien : mentionné seulement dans la documentation des modèles rares de SwarmUI ; vaste écosystème communautaire de LoRA/checkpoints via ComfyUI
+- Natif en 1024×1024 ; la documentation de SwarmUI le juge ancien, mais certains finetunes restent populaires
+- Stable Diffusion 3.5 (Large, Medium)
+- Selon la documentation de SwarmUI, dépassé mais de bonne qualité pour son époque ; la Community License de Stability AI s\'applique, pas celle de SwarmUI
+- FLUX.1 / FLUX.2 (Black Forest Labs)
+- La documentation juge FLUX.1 dépassé et FLUX.2 (4B, 9B, 32B) récent ; la licence dépend de la variante, pas de SwarmUI
+- Classés comme modernes dans la documentation de SwarmUI (Krea 2 en 12B, Qwen Image 2.1 en 7B) ; la licence propre à chaque modèle s\'applique
+- Classés comme récents : Z-Image (6B, léger) et Chroma (8.9B) ; la licence propre à chaque modèle s\'applique
+- Le README cite MiniMax H3, Wan, LTX-2 (vidéo) et ACE-Step (audio) ; consultez la documentation de SwarmUI pour la couverture actuelle
+- SwarmUI s\'installe sous Windows, Linux et macOS (uniquement les Mac à processeur Apple silicon de la série M) selon une forme globale similaire d\'une plateforme à l\'autre — les commandes exactes diffèrent légèrement, il s\'agit donc ici de la séquence générale plutôt que d\'instructions spécifiqu
+- Comment utiliser SwarmUI après l'installation ?
+- Après l'installation, SwarmUI ouvre une interface web dans votre navigateur ; si la page ne s'ouvre pas d'elle-même, ouvrez `http://localhost:7801`. Une page d'installation demande un thème, à qui s'adresse l'interface, quel backend installer (le [Basic Usage Guide](https://github.com/mcmonkeyprojec
+- 旧世代：SwarmUIのマイナーモデル向けドキュメントにのみ記載。ComfyUI経由で大規模なコミュニティ製LoRA・チェックポイントのエコシステムを利用できます
+- 1024×1024ネイティブ。SwarmUIのドキュメントでは古いモデルとされていますが、一部のファインチューンは今も人気です
+- Stable Diffusion 3.5(Large、Medium)
+- SwarmUIのドキュメントでは旧式ですが、当時としては高品質とされています。適用されるのはStability AIのCommunity Licenseで、SwarmUIのライセンスではありません
+- FLUX.1 / FLUX.2(Black Forest Labs)
+- ドキュメントではFLUX.1は旧式、FLUX.2（4B、9B、32B）は最近のモデルとされています。ライセンスはバリアントごとに異なり、SwarmUIには依存しません
+- SwarmUIのドキュメントで新世代として記載（Krea 2は12B、Qwen Image 2.1は7B）。各モデル自体のライセンスが適用されます
+- 最近のモデルとして記載：Z-Image（6B、軽量）とChroma（8.9B）。各モデル自体のライセンスが適用されます
+- READMEにはMiniMax H3、Wan、LTX-2（動画）とACE-Step（音声）が挙げられています。最新の対応状況はSwarmUIのドキュメントで確認してください
+- SwarmUIはWindows、Linux、macOS（macOSはMシリーズのApple siliconを搭載したMacのみ）にインストールでき、プラットフォームをまたいで全体的な流れは似ています — 正確なコマンドは若干異なるため、これはプラットフォーム固有の手順ではなく一般的な流れです。
+- インストール後、SwarmUIはブラウザでWebインターフェースを開きます。ページが自動で開かない場合は`http://localhost:7801`を開いてください。インストール画面では、テーマ、UIを誰が使うか、インストールするバックエンド（[Basic Usage Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Basic%20Usage.md)はローカル利用にはComfyUIを推奨しています）、スターターモデルを選びます。メイン画面でGenerateタブを開き、Modelsパネルでモデルを選び、プロ
+- Antigo: citado apenas na documentação de modelos raros do SwarmUI; grande ecossistema comunitário de LoRA/checkpoints via ComfyUI
+- Nativo em 1024×1024; a documentação do SwarmUI o considera antigo, mas alguns finetunes continuam populares
+- Stable Diffusion 3.5 (Large, Medium)
+- Segundo a documentação do SwarmUI, ultrapassado, mas de boa qualidade para a época; vale a Community License da Stability AI, não a do SwarmUI
+- FLUX.1 / FLUX.2 (Black Forest Labs)
+- A documentação considera o FLUX.1 ultrapassado e o FLUX.2 (4B, 9B, 32B) recente; a licença depende da variante, não do SwarmUI
+- Listados como modernos na documentação do SwarmUI (Krea 2 com 12B, Qwen Image 2.1 com 7B); vale a licença própria de cada modelo
+- Listados como recentes: Z-Image (6B, leve) e Chroma (8.9B); vale a licença própria de cada modelo
+- O README cita MiniMax H3, Wan, LTX-2 (vídeo) e ACE-Step (áudio); consulte a documentação do SwarmUI para a cobertura atual
+- O SwarmUI é instalado no Windows, Linux e macOS (somente Macs com processadores Apple silicon da série M) com um formato geral semelhante entre plataformas — os comandos exatos diferem ligeiramente, então esta é a sequência geral, não instruções específicas por plataforma.
+- Como uso o SwarmUI depois de instalar?
+- Depois da instalação, o SwarmUI abre uma interface web no navegador; se a página não abrir sozinha, acesse `http://localhost:7801`. Uma página de instalação pergunta o tema, para quem é a interface, qual backend instalar (o [Basic Usage Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/
+- قديم: مذكور فقط في وثائق النماذج النادرة لدى SwarmUI؛ ويتوفر نظام مجتمعي كبير من LoRA ونقاط التفتيش عبر ComfyUI
+- نموذج أصلي بدقة 1024×1024؛ تصفه وثائق SwarmUI بأنه قديم، لكن بعض نماذج finetune ما زالت شائعة
+- Stable Diffusion 3.5 (Large وMedium)
+- وفق وثائق SwarmUI هو قديم لكنه جيد الجودة بمقياس زمنه؛ تنطبق Community License الخاصة بـ Stability AI وليس ترخيص SwarmUI
+- FLUX.1 / FLUX.2 (Black Forest Labs)
+- تصنّف الوثائق FLUX.1 على أنه قديم وFLUX.2 (بأحجام 4B و9B و32B) على أنه حديث؛ يعتمد الترخيص على الإصدار لا على SwarmUI
+- مدرجان كنماذج حديثة في وثائق SwarmUI (Krea 2 بحجم 12B وQwen Image 2.1 بحجم 7B)؛ يسري ترخيص كل نموذج الخاص به
+- مدرجان كنماذج حديثة: Z-Image (6B، خفيف) وChroma (8.9B)؛ يسري ترخيص كل نموذج الخاص به
+- يذكر README النماذج MiniMax H3 وWan وLTX-2 (فيديو) وACE-Step (صوت)؛ راجع وثائق SwarmUI لمعرفة التغطية الحالية
+- يُثبَّت SwarmUI على Windows وLinux وmacOS (على أجهزة Mac المزودة بمعالجات Apple silicon من سلسلة M فقط) بشكل عام متشابه عبر المنصات — تختلف الأوامر الدقيقة قليلاً، لذا هذا هو التسلسل العام وليس تعليمات خاصة بمنصة معينة.
+- كيف أستخدم SwarmUI بعد تثبيته؟
+- بعد التثبيت يفتح SwarmUI واجهة ويب في المتصفح؛ وإن لم تُفتح الصفحة تلقائيًا فافتح `http://localhost:7801`. تسألك صفحة التثبيت عن السمة ولمن تُخصَّص الواجهة وأي واجهة خلفية (backend) تريد تثبيتها (يوصي [Basic Usage Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Basic%20Usage.md) 
+- 旧版：仅列于SwarmUI的冷门模型文档中；可通过ComfyUI使用庞大的社区LoRA/检查点生态
+- 原生1024×1024；SwarmUI文档称其较旧，但部分微调模型仍然受欢迎
+- Stable Diffusion 3.5(Large、Medium)
+- SwarmUI文档称其已过时，但在当时质量良好；适用Stability AI的Community License，而非SwarmUI的许可证
+- FLUX.1 / FLUX.2(Black Forest Labs)
+- SwarmUI文档称FLUX.1已过时，FLUX.2（4B、9B、32B）较新；许可证取决于具体变体，而非SwarmUI
+- SwarmUI文档将其列为较新的模型（Krea 2为12B，Qwen Image 2.1为7B）；适用各模型自身的许可证
+- 列为较新的模型：Z-Image（6B，轻量）和Chroma（8.9B）；适用各模型自身的许可证
+- README列出了MiniMax H3、Wan、LTX-2（视频）和ACE-Step（音频）；请查阅SwarmUI文档了解当前支持范围
+- SwarmUI在Windows、Linux和macOS（macOS仅支持搭载M系列Apple silicon的Mac）上的安装流程总体相似——具体命令略有不同,因此这里给出的是通用流程,而非针对特定平台的说明。
+- 安装完成后，SwarmUI会在浏览器中打开网页界面；如果页面没有自动打开，请访问`http://localhost:7801`。安装页面会询问主题、界面的使用对象、要安装的后端（[Basic Usage Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Basic%20Usage.md)建议本地使用选择ComfyUI）以及初始模型。进入主界面后，打开Generate标签页，在Models面板中选择模型，输入提示词，然后按Enter键或点击Generate按钮。PromptQuorum未测试此流程。
+- 구형: SwarmUI의 비주류 모델 문서에만 나와 있으며, ComfyUI를 통해 대규모 커뮤니티 LoRA·체크포인트 생태계를 사용할 수 있습니다
+- 1024×1024 네이티브 모델이며, SwarmUI 문서는 오래된 모델로 분류하지만 일부 finetune은 여전히 인기가 있습니다
+- Stable Diffusion 3.5(Large, Medium)
+- SwarmUI 문서에서는 구식이지만 당시 기준으로 품질이 좋다고 평가하며, SwarmUI가 아니라 Stability AI의 Community License가 적용됩니다
+- FLUX.1 / FLUX.2(Black Forest Labs)
+- 문서는 FLUX.1을 구식, FLUX.2(4B, 9B, 32B)를 최근 모델로 분류하며, 라이선스는 SwarmUI가 아니라 변형에 따라 달라집니다
+- SwarmUI 문서에 최신 모델로 올라 있으며(Krea 2는 12B, Qwen Image 2.1은 7B), 각 모델 자체의 라이선스가 적용됩니다
+- 최근 모델로 올라 있습니다. Z-Image(6B, 경량)와 Chroma(8.9B)이며, 각 모델 자체의 라이선스가 적용됩니다
+- README는 MiniMax H3, Wan, LTX-2(영상)와 ACE-Step(오디오)을 언급하며, 현재 지원 범위는 SwarmUI 문서에서 확인하십시오
+- SwarmUI는 Windows, Linux, macOS(macOS는 M 시리즈 Apple silicon을 탑재한 Mac만 해당)에서 전반적으로 비슷한 형태로 설치할 수 있습니다 — 정확한 명령어는 약간씩 다르므로, 이는 특정 플랫폼에 국한된 지침이 아니라 일반적인 순서입니다.
+- StableSwarmUI의 최신 버전은 무엇입니까?
+- SwarmUI는 마지막으로 언제 업데이트되었습니까?
+- SwarmUI가 지원 모델로 꼽는 최신 모델은 무엇입니까?
+- 설치한 후 SwarmUI는 어떻게 사용합니까?
+- 설치가 끝나면 SwarmUI가 브라우저에서 웹 인터페이스를 엽니다. 페이지가 자동으로 열리지 않으면 `http://localhost:7801`을 여십시오. 설치 화면에서는 테마, 인터페이스를 누가 사용하는지, 설치할 백엔드([Basic Usage Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Basic%20Usage.md)는 로컬 사용에 ComfyUI를 권장합니다), 시작용 모델을 묻습니다. 메인 인터페이스에서 Generate 탭을 열고 Models 패널에서
