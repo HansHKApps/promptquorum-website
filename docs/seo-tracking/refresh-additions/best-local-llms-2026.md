@@ -17,3 +17,66 @@
 - 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。
 - 여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?
 - 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- The dense 28B architecture (Apache 2.0) replaces Qwen3.6 27B, which is now superseded. Its RAM footprint grew from ~17 GB to ~24 GB, so 16-17 GB machines that fit the old model comfortably will want Gemma 4 12B (7.7–8.0 GB on Ollama) or another smaller model instead (the Qwen3.6-35B-A3B MoE is not a
+- **8–16 GB RAM (most laptops)**: Phi-4-mini or Gemma 4 12B (`ollama pull gemma4:12b`, 7.7–8.0 GB) — Qwen3.8-27B\'s ~24 GB footprint does not fit this tier at all.
+- Qwen3.8-27B requires approximately 24 GB of RAM at Q4_K_M quantization (the Ollama download itself is 18 GB; the rest is headroom for the context window). A 24 GB VRAM card (RTX 4090, RTX 3090) or a Mac with 32 GB+ unified memory (about 8 GB stays with macOS) fits it, though headroom is tighter than
+- How much memory does Qwen4-35B-A3B need compared with Qwen3.8-27B?
+- According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen4-35B-A3B is an Apache 2.0 mixture-of-experts model with 35B total and 3B active parameters and a 1M-token context window. The default `qwen4` tag on [Ollama](https://ollama.com/library/qwen4) (q4_K_M) is a 37 GB down
+- Which other new open-weight models are too large or too specialized for the top five?
+- PromptQuorum has not tested any of these. Qwen3.8-Flash-Next (125B total, about 6B active, 256K context) is listed on [Ollama](https://ollama.com/library/qwen3.8-flash-next) only as a 105 GB MLX build. Laguna XS 2.1 is a 33B mixture-of-experts model with 3B active parameters, a 20 GB Ollama download
+- Esta arquitectura densa de 27B sustituye a la generación anterior de Qwen3 (ahora descontinuada). Requiere bastante más RAM que su predecesor, así que las máquinas con 16 GB querrán usar Gemma 4 12B (unos 8 GB en Ollama) u otro modelo más pequeño (la variante MoE Qwen3.6-35B-A3B no es más pequeña: s
+- **8-16 GB RAM (la mayoría de portátiles)**: Phi-4-mini o Gemma 4 12B (`ollama pull gemma4:12b`, unos 8 GB) -- Qwen3.8-27B ya no cabe cómodamente en este nivel (~24 GB).
+- Qwen3.8-27B requiere ~24 GB de RAM con cuantización Q4_K_M. Una GPU con 24 GB de VRAM (RTX 4090, RTX 3090) o un Mac con 32+ GB de memoria unificada (macOS reserva unos 8 GB) lo ejecuta; en tarjetas de 16 GB va justo. Ya está disponible en la librería oficial de Ollama: `ollama pull qwen3.8:27b`. Con
+- ¿Cuánta memoria necesita Qwen4-35B-A3B en comparación con Qwen3.8-27B?
+- Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen4-35B-A3B es un modelo de mezcla de expertos con licencia Apache 2.0, 35B de parámetros totales, 3B activos y una ventana de contexto de 1M de tokens. La etiqueta `qwen4` por defecto en [Ollama](https://ollama.com/library/
+- ¿Qué otros modelos nuevos de pesos abiertos son demasiado grandes o especializados para el top cinco?
+- PromptQuorum no ha probado ninguno de ellos. Qwen3.8-Flash-Next (125B en total, unos 6B activos, contexto de 256K) figura en [Ollama](https://ollama.com/library/qwen3.8-flash-next) solo como una compilación MLX de 105 GB. Laguna XS 2.1 es un modelo de mezcla de expertos de 33B con 3B activos, una de
+- تحلّ هذه البنية الكثيفة 27B محل جيل Qwen3 السابق (المتقادم الآن). تتطلب RAM أكبر بكثير من سابقتها، لذا فإن الأجهزة بـ 16 GB ستحتاج إلى Gemma 4 12B (نحو 8 GB على Ollama) أو نموذج أصغر آخر (نسخة MoE من Qwen3.6-35B-A3B ليست أصغر: حجم تنزيلها على Ollama هو 23 GB) -- راجع قسم "أي نموذج يجب أن تستخدم" أدن
+- **8-16 GB من RAM**: Phi-4-mini أو Gemma 4 12B (`ollama pull gemma4:12b`، نحو 8 GB) -- لم يعد Qwen3.8-27B (~24 GB) يناسب هذه الفئة بشكل مريح.
+- يتطلب Qwen3.8-27B نحو 24 GB من RAM بتكميم Q4_K_M؛ بطاقة بـ 24 GB من VRAM (RTX 4090، RTX 3090) أو Mac بذاكرة موحدة 32 GB+ (يحتفظ macOS بنحو 8 GB) تكفي لتشغيله؛ ضيقة على بطاقات 16 GB. متوفر بالفعل في مكتبة Ollama الرسمية: `ollama pull qwen3.8:27b`. إذا كان لديك أقل من 16 GB، استخدم Gemma 4 12B (نحو 8 
+- كم من الذاكرة يحتاج Qwen4-35B-A3B مقارنةً بـ Qwen3.8-27B؟
+- وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، فإن Qwen4-35B-A3B نموذج مزيج خبراء بترخيص Apache 2.0 يضم 35B معاملاً في المجموع و3B نشطة، مع نافذة سياق بحجم 1M رمز. الوسم الافتراضي `qwen4` على [Ollama](https://ollama.com/library/qwen4) (بتكميم q4_K_M) حجم تنزيله 37 GB، أي نحو ضعف 18
+- ما النماذج المفتوحة الأوزان الجديدة الأخرى التي تفوق المراكز الخمسة الأولى حجماً أو تخصصاً؟
+- لم تختبر PromptQuorum أياً منها. يظهر Qwen3.8-Flash-Next (125B في المجموع، نحو 6B نشطة، سياق 256K) على [Ollama](https://ollama.com/library/qwen3.8-flash-next) فقط بنسخة MLX حجمها 105 GB. أما Laguna XS 2.1 فهو نموذج مزيج خبراء بـ 33B معاملاً منها 3B نشطة، وتنزيله على Ollama 20 GB وسياقه 256K، وهو موج
+- Essa arquitetura densa de 27B substitui a geração anterior do Qwen3 (agora descontinuada) e exige bem mais RAM. Máquinas com 16 GB devem considerar o Gemma 4 12B (cerca de 8 GB no Ollama) ou outro modelo menor (a variante MoE Qwen3.6-35B-A3B não é menor: o download no Ollama tem 23 GB).
+- **8-16 GB de RAM (maioria dos laptops)**: Phi-4-mini ou o Gemma 4 12B (`ollama pull gemma4:12b`, cerca de 8 GB) -- Qwen3.8-27B (~24 GB) não cabe mais confortavelmente nesse nível.
+- Quanta memória o Qwen4-35B-A3B precisa em comparação com o Qwen3.8-27B?
+- Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), o Qwen4-35B-A3B é um modelo de mistura de especialistas com licença Apache 2.0, 35B de parâmetros no total, 3B ativos e janela de contexto de 1M de tokens. A tag padrão `qwen4` no [Ollama](https://ollama.com/library/qwen4) (q
+- Quais outros novos modelos de pesos abertos são grandes ou especializados demais para o top cinco?
+- A PromptQuorum não testou nenhum deles. O Qwen3.8-Flash-Next (125B no total, cerca de 6B ativos, contexto de 256K) aparece no [Ollama](https://ollama.com/library/qwen3.8-flash-next) apenas como um build MLX de 105 GB. O Laguna XS 2.1 é um modelo de mistura de especialistas de 33B com 3B ativos, down
+- Diese dichte 27B-Architektur ersetzt die vorherige Qwen3-Generation (nun veraltet) und benötigt deutlich mehr RAM. Maschinen mit 16 GB sollten stattdessen Gemma 4 12B (rund 8 GB bei Ollama) oder ein anderes kleineres Modell nutzen; die MoE-Variante Qwen3.6-35B-A3B ist nicht kleiner, ihr Ollama-Downl
+- **8-16 GB RAM**: Phi-4-mini oder Gemma 4 12B (`ollama pull gemma4:12b`, rund 8 GB) -- Qwen3.8-27B passt mit ~24 GB nicht mehr komfortabel in diese Stufe.
+- Wie viel Speicher braucht Qwen4-35B-A3B im Vergleich zu Qwen3.8-27B?
+- Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) ist Qwen4-35B-A3B ein Mixture-of-Experts-Modell unter Apache 2.0 mit 35B Gesamt- und 3B aktiven Parametern sowie einem Kontextfenster von 1M Token. Das Standard-Tag `qwen4` bei [Ollama](https://ollama.com/library/qwen4) (q4_K_M
+- Welche anderen neuen Open-Weight-Modelle sind zu groß oder zu spezialisiert für die Top fünf?
+- PromptQuorum hat keines davon getestet. Qwen3.8-Flash-Next (125B gesamt, rund 6B aktiv, 256K Kontext) ist bei [Ollama](https://ollama.com/library/qwen3.8-flash-next) nur als 105-GB-MLX-Build gelistet. Laguna XS 2.1 ist ein Mixture-of-Experts-Modell mit 33B Parametern und 3B aktiven, einem Ollama-Dow
+- Qwen3.8-27B erfordert etwa ~24 GB RAM bei Q4_K_M-Quantisierung. Eine GPU mit 24 GB VRAM (RTX 4090, RTX 3090) oder ein Mac mit 32 GB+ Unified Memory (macOS belegt etwa 8 GB) läuft; bei 16 GB wird es knapp. Es ist bereits offiziell in der Ollama-Bibliothek verfügbar: `ollama pull qwen3.8:27b`. Bei wen
+- Cette architecture dense de 27B remplace la génération précédente de Qwen3 (désormais obsolète) et nécessite bien plus de RAM. Les machines avec 16 GB devraient plutôt utiliser Gemma 4 12B (environ 8 GB sur Ollama) ou un autre modèle plus petit ; la variante MoE Qwen3.6-35B-A3B pèse 23 GB en télécha
+- **8-16 GB RAM**: Phi-4-mini ou Gemma 4 12B (`ollama pull gemma4:12b`, environ 8 GB) -- Qwen3.8-27B (~24 GB) ne tient plus confortablement à ce niveau.
+- De combien de mémoire Qwen4-35B-A3B a-t-il besoin par rapport à Qwen3.8-27B ?
+- Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen4-35B-A3B est un modèle à mélange d'experts sous licence Apache 2.0, avec 35B de paramètres au total, 3B actifs et une fenêtre de contexte de 1M de tokens. Le tag `qwen4` par défaut sur [Ollama](https://ollama.com/library/qwen4) (
+- Quels autres nouveaux modèles à poids ouverts sont trop gros ou trop spécialisés pour le top cinq ?
+- PromptQuorum n'a testé aucun d'entre eux. Qwen3.8-Flash-Next (125B au total, environ 6B actifs, contexte de 256K) n'est listé sur [Ollama](https://ollama.com/library/qwen3.8-flash-next) que sous la forme d'un build MLX de 105 GB. Laguna XS 2.1 est un modèle à mélange d'experts de 33B avec 3B actifs,
+- この高密度27Bアーキテクチャは前世代のQwen3（現在は非推奨）を置き換えるもので、必要なRAMは大幅に増えています。16GBのマシンにはGemma 4 12B（Ollamaで約8GB）またはより小型のモデルをお勧めします。MoEバリアントのQwen3.6-35B-A3BはOllamaのダウンロードが23GBあり、小型の選択肢ではありません。
+- **8～16GB RAM**: Phi-4-miniまたはGemma 4 12B（`ollama pull gemma4:12b`、約8GB） -- Qwen3.8-27B（約24GB）はこの帯域には収まりにくくなりました。
+- Qwen3.8-27BはQ4_K_M量子化で約24GBのRAMが必要です。24GBのVRAMを搭載したGPU（RTX 4090、RTX 3090）や32GB以上のユニファイドメモリを持つMac（macOSが約8GBを使用）であれば動作し、16GBのカードでは厳しくなります。Ollama公式ライブラリに既に登録されています: `ollama pull qwen3.8:27b`。16GB未満の場合はGemma 4 12B（Ollamaで約8GB）またはより小型のモデルを使用してください。MoEバリアントのQwen3.6-35B-A3Bはダウンロードが23GBあるため、こちらも収まりません。
+- Qwen4-35B-A3BはQwen3.8-27Bと比べてどれくらいのメモリが必要ですか？
+- [Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwen4-35B-A3BはApache 2.0ライセンスのMixture-of-Expertsモデルで、総パラメータ35B、アクティブ3B、コンテキストウィンドウは1Mトークンです。[Ollama](https://ollama.com/library/qwen4)のデフォルトタグ`qwen4`（q4_K_M）のダウンロードは37GBで、`qwen3.8:27b`の18GBの約2倍であり、Mixture-of-Expertsモデルでもすべてのエキスパートがメモリに読み込まれます。Qwen
+- 上位5モデルに入れるには大きすぎる、または用途が限られる新しいオープンウェイトモデルには何がありますか？
+- PromptQuorumはこれらをいずれもテストしていません。Qwen3.8-Flash-Next（総パラメータ125B、アクティブ約6B、コンテキスト256K）は、[Ollama](https://ollama.com/library/qwen3.8-flash-next)では105GBのMLXビルドとしてのみ掲載されています。Laguna XS 2.1は総パラメータ33B、アクティブ3BのMixture-of-Expertsモデルで、Ollamaのダウンロードは20GB、コンテキストは256Kで、エージェント型のコーディング向けです。Devstral Small 2はダウンロード15GBで
+- 这一密集27B架构取代了上一代Qwen3（现已过时），所需RAM大幅增加。16GB内存的机器应改用Gemma 4 12B（Ollama上约8GB）或其他更小的模型；MoE变体Qwen3.6-35B-A3B并不更小，其Ollama下载大小为23GB。
+- **8～16GB RAM**：Phi-4-mini或Gemma 4 12B（`ollama pull gemma4:12b`，约8GB）----Qwen3.8-27B（约24GB）已不再适合这一档位。
+- Qwen3.8-27B在Q4_K_M量化下大约需要24GB内存。配备24GB显存的GPU（RTX 4090、RTX 3090）或拥有32GB以上统一内存的Mac（macOS约占用8GB）可以运行；16GB显卡则较为紧张。已正式收录于Ollama官方库：`ollama pull qwen3.8:27b`。如果硬件内存低于16GB，请改用Gemma 4 12B（Ollama上约8GB）或更小的模型；MoE变体Qwen3.6-35B-A3B的下载大小为23GB，同样放不下。
+- Qwen4-35B-A3B与Qwen3.8-27B相比需要多少内存？
+- 据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen4-35B-A3B 是采用 Apache 2.0 许可的混合专家模型，总参数 35B、激活参数 3B，上下文窗口为 1M 令牌。[Ollama](https://ollama.com/library/qwen4) 上默认的 `qwen4` 标签（q4_K_M）下载大小为 37GB，约为 `qwen3.8:27b` 的 18GB 的两倍，而且混合专家模型仍需把所有专家加载进内存。Qwen 仅以图片形式发布了评分，因此本页不引用任何数字，PromptQuorum 也未测试 Qwen4-35B-A
+- 还有哪些新的开放权重模型对前五名来说过大或过于专门？
+- PromptQuorum 未测试其中任何一个。Qwen3.8-Flash-Next（总参数 125B，激活约 6B，上下文 256K）在 [Ollama](https://ollama.com/library/qwen3.8-flash-next) 上仅提供 105GB 的 MLX 构建。Laguna XS 2.1 是总参数 33B、激活 3B 的混合专家模型，Ollama 下载大小为 20GB，上下文 256K，面向智能体式编程。Devstral Small 2 下载大小为 15GB，Ollama 列出的上下文窗口为 384K，适合 16GB 内存的编程机器。OpenAI 的 gpt-oss
+- 이 고밀도 27B 아키텍처는 이전 세대 Qwen3(현재는 지원 종료)를 대체하며, 필요한 RAM이 크게 늘었습니다. RAM 16GB 기기는 대신 Gemma 4 12B(Ollama 기준 약 8GB)나 다른 더 작은 모델을 사용하는 것이 좋습니다. MoE 변형인 Qwen3.6-35B-A3B는 Ollama 다운로드가 23GB라 더 작은 선택지가 아닙니다.
+- **RAM 8~16GB**: Phi-4-mini 또는 Gemma 4 12B(`ollama pull gemma4:12b`, 약 8GB) -- Qwen3.8-27B(약 24GB)는 이 구간에 더 이상 편하게 들어가지 않습니다.
+- Qwen3.8-27B는 Q4_K_M 양자화 기준 약 24GB의 RAM이 필요합니다. VRAM 24GB GPU(RTX 4090, RTX 3090) 또는 통합 메모리 32GB 이상 Mac(macOS가 약 8GB 사용)이면 실행되며, 16GB 카드에서는 빠듯합니다. 이미 공식 Ollama 라이브러리에 등록되어 있습니다: `ollama pull qwen3.8:27b`. RAM이 16GB 미만이면 Gemma 4 12B(Ollama 기준 약 8GB)나 더 작은 모델을 사용하십시오. MoE 변형 Qwen3.6-35B-A3B는 다운로드가 23GB
+- Qwen4-35B-A3B는 Qwen3.8-27B에 비해 메모리가 얼마나 필요합니까?
+- [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen4-35B-A3B는 Apache 2.0 라이선스의 전문가 혼합(MoE) 모델로, 전체 파라미터 35B, 활성 파라미터 3B, 컨텍스트 윈도우 1M 토큰입니다. [Ollama](https://ollama.com/library/qwen4)의 기본 `qwen4` 태그(q4_K_M)는 다운로드가 37GB로 `qwen3.8:27b`의 18GB의 약 두 배이며, 전문가 혼합 모델도 모든 전문가를 메모리에 올립니다. Qwen은 점수를 이미지로만
+- 상위 다섯 모델에 넣기에는 너무 크거나 용도가 특화된 새 오픈 웨이트 모델에는 무엇이 있습니까?
+- PromptQuorum은 이들 중 어느 것도 테스트하지 않았습니다. Qwen3.8-Flash-Next(전체 125B, 활성 약 6B, 컨텍스트 256K)는 [Ollama](https://ollama.com/library/qwen3.8-flash-next)에 105GB MLX 빌드로만 올라와 있습니다. Laguna XS 2.1은 전체 33B, 활성 3B의 전문가 혼합 모델로 Ollama 다운로드 20GB, 컨텍스트 256K이며 에이전트형 코딩을 겨냥합니다. Devstral Small 2는 다운로드 15GB에 Ollama가 384K 컨
