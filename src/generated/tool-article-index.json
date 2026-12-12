@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pagegrok-review",
+        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
+        "url": "/power-local-llm/pagegrok-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vanta-client-review",
         "title": "Vanta Review: Local AI and Self-Hosted Chat for iPhone and iPad",
         "url": "/power-local-llm/vanta-client-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-local-llms-for-coding",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-rag-tools",
-        "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
-        "url": "/local-llms/best-local-rag-tools",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 404,
+    "totalCount": 405,
     "capped": true
   },
   "llama.cpp": {
@@ -893,6 +893,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pagegrok-review",
+        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
+        "url": "/power-local-llm/pagegrok-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vanta-client-review",
         "title": "Vanta Review: Local AI and Self-Hosted Chat for iPhone and iPad",
         "url": "/power-local-llm/vanta-client-review",
@@ -938,17 +946,9 @@
         "url": "/local-llms/local-llm-openai-compatible-api",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "prompt-engineering-for-local-models",
-        "title": "Local LLM Prompt Engineering 2026: Templates & Sampling",
-        "url": "/local-llms/prompt-engineering-for-local-models",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 197,
+    "totalCount": 198,
     "capped": true
   },
   "Atomic Chat": {
@@ -2680,9 +2680,17 @@
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-10-31",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "pagegrok-review",
+        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
+        "url": "/power-local-llm/pagegrok-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "LastBrowser": {
@@ -11614,6 +11622,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "pagegrok-review",
+        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
+        "url": "/power-local-llm/pagegrok-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "page-assist-review",
         "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
@@ -11622,7 +11638,21 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
+    "capped": false
+  },
+  "PageGrok": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pagegrok-review",
+        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
+        "url": "/power-local-llm/pagegrok-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "CC Switch": {
@@ -14690,6 +14720,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "pagegrok-review",
+        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
+        "url": "/power-local-llm/pagegrok-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "70b-models-consumer-hardware",
         "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
@@ -14712,17 +14750,9 @@
         "url": "/power-local-llm/vllm-mlx-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "claude-code-local-review",
-        "title": "claude-code-local Review: Run Claude Code on a Local Model",
-        "url": "/power-local-llm/claude-code-local-review",
-        "dateModified": "2026-09-19",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "openai-edge-tts": {

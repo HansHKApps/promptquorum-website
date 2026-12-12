@@ -653,6 +653,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'inbox-zero-review':                        'inbox-zero-review',
   'browser-use-review':                       'browser-use-review',
   'nanobrowser-review':                       'nanobrowser-review',
+  'pagegrok-review': 'pagegrok-review',
   'cc-switch-review':                         'cc-switch-review',
   'ultimate-vocal-remover-review':            'ultimate-vocal-remover-review',
   'skales-review':                           'skales-review',

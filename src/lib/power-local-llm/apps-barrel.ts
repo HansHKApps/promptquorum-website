@@ -333,6 +333,7 @@ import { app as app_airi } from './apps/airi'
 import { app as app_inbox_zero } from './apps/inbox-zero'
 import { app as app_browser_use } from './apps/browser-use'
 import { app as app_nanobrowser } from './apps/nanobrowser'
+import { app as app_pagegrok } from './apps/pagegrok'
 import { app as app_cc_switch } from './apps/cc-switch'
 import { app as app_ultimate_vocal_remover } from './apps/ultimate-vocal-remover'
 import { app as app_skales } from './apps/skales'
@@ -689,6 +690,7 @@ export const localAiApps: ToolRecord[] = [
   app_inbox_zero,
   app_browser_use,
   app_nanobrowser,
+  app_pagegrok,
   app_cc_switch,
   app_ultimate_vocal_remover,
   app_skales,

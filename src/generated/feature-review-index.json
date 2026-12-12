@@ -1159,6 +1159,11 @@
     "urlSlug": "nanobrowser-review",
     "url": "/power-local-llm/nanobrowser-review"
   },
+  "pagegrok": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pagegrok-review",
+    "url": "/power-local-llm/pagegrok-review"
+  },
   "cc-switch": {
     "cluster": "power-local-llm",
     "urlSlug": "cc-switch-review",
