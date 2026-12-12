@@ -661,6 +661,38 @@ schema: {
               'text': 'Qwen3 / Qwen3.8 (`ollama run qwen3:8b` or `ollama run qwen3.8:27b`) and Mistral Small 3.1 (`ollama run mistral-small3.1`) both include Russian in their native multilingual training. This page does not rank the two for Russian, so test both on your own prompts. Neither is Russian-origin -- for regulatory data-residency requirements specific to Russia, check the model licence and your organization\'s compliance requirements separately.',
             }
           },
+          {
+            '@type': 'Question',
+            'name': 'Is there a newer Qwen model than the ones compared here?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'How do I reduce memory use for long context in Ollama?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ollama can store the K/V context cache in 8-bit or 4-bit instead of the default f16. Set the environment variable `OLLAMA_KV_CACHE_TYPE` to `q8_0` (about half the cache memory of f16, with a very small loss in precision according to the Ollama FAQ) or `q4_0` (about a quarter, with a small to medium loss that can be more noticeable at higher context sizes). It needs Flash Attention, which Ollama enables automatically when the backend and devices support it, and it is a global setting that applies to every model. Source: docs.ollama.com/faq. PromptQuorum has not tested the quality impact on the models in this list.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Does Ollama save my conversations to disk?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Since v0.40.22 (December 5, 2026), Ollama\'s MLX runtime pages inactive conversations to disk and restores them when you return, so a long chat does not need its prompt reprocessed after the model was unloaded or Ollama restarted. According to the release notes, unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free; the size, expiry and location can be changed, or paging turned off (see the Ollama FAQ). It applies to models running on the MLX runtime.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Does Laguna XS 2.1 work on macOS in Ollama?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ollama\'s library page for Laguna XS 2.1 carried a notice on December 12, 2026 that Ollama is investigating an issue using the model on macOS and will update the page once it is resolved. Check that page before pulling the 20 GB model on a Mac. PromptQuorum has not tested Laguna XS 2.1 on macOS.',
+            }
+          },
         ]
       },
       gammaEmbedUrl: '/presentations/top-open-source-models-ollama-static.html',
@@ -752,7 +784,7 @@ schema: {
             '**gpt-oss** (OpenAI, 2026) — MoE de pesos abiertos: gpt-oss:20b (21B total / 3,6B activos, se ejecuta en 16 GB, ~nivel o3-mini, razonamiento ajustable) y gpt-oss:120b (80 GB). Descarga: `ollama pull gpt-oss:20b`',
             '**Gemma 4** (Google, 2 de abril de 2026) — Tamaños multimodales E2B / E4B / E12B (26B MoE) / E27B (31B denso), todos con visión y tool calling. Ahora ~90% más rápido en Apple Silicon (actualización MLX de julio de 2026). E4B se ejecuta en ~6 GB de VRAM. Descarga: `ollama pull gemma4:e4b`',
           ],
-          codeBlock: '# Update Ollama to the latest version (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.22\n\n# Pull the newest 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# Actualiza Ollama a la última versión (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# O en Mac: brew upgrade ollama\n\n# Comprueba tu versión actual\nollama --version  # muestra: ollama version 0.40.22\n\n# Descarga los modelos más recientes de 2026\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
@@ -778,7 +810,7 @@ schema: {
           id: 'most-popular-models-on-ollama',
           title: '¿Qué modelos son más populares en Ollama en 2026?',
           content: [
-            '**La popularidad en Ollama se mide por el número de descargas visibles en la página de biblioteca de cada modelo.** A partir de julio de 2026, los modelos más descargados siguen siendo dominados por la familia Llama de Meta -- Llama 3.2 3B es el modelo más descargado en general, en gran parte por su uso como modelo de prueba en la primera instalación. Sin embargo, Llama 4 Scout ha escalado rápidamente desde su lanzamiento en abril de 2026.',
+            '**La popularidad en Ollama se mide por el número de descargas visibles en la página de biblioteca de cada modelo.** Los modelos más descargados siguen siendo dominados por la familia Llama de Meta -- Llama 3.2 3B es el modelo más descargado en general, en gran parte por su uso como modelo de prueba en la primera instalación. Sin embargo, Llama 4 Scout ha escalado rápidamente desde su lanzamiento en abril de 2026.',
             'Qwen3 es la familia de modelos de mayor crecimiento en la biblioteca de Ollama, con Qwen3 y la nueva variante densa Qwen3.8 desplazando rápidamente a Qwen2.5. DeepSeek-R1 experimentó grandes picos de descargas tras su lanzamiento y sigue siendo muy descargado para tareas de razonamiento. Dolphin 3.0 (Cognitive Computations, basado en Llama 3.1) sigue siendo el modelo de propósito general sin censura más descargado para usuarios que quieren un asistente local sin filtros.',
             'Meta lanzó **Llama 4** en abril de 2026 con las variantes Scout (17B activos, 109B total, MoE) y Maverick (17B activos, 400B total). Llama 4 Scout ya es estable en la biblioteca de Ollama (`ollama pull llama4:scout`). La familia Llama 4 usa arquitectura Mixture-of-Experts (MoE) — solo 17B parámetros están activos por token, pero con 109B parámetros totales Scout necesita ~55 GB de VRAM con Q4 (cabe en 24 GB solo a 1,78 bits, ~20 tok/s). Las características destacadas de Scout son su ventana de contexto de 10M tokens y su entrada multimodal, no su ajuste a hardware de consumo. Para configuraciones ligeras (8 GB de RAM), Llama 3.2 3B sigue siendo el modelo inicial más sencillo. Kimi K2.6 (Moonshot AI, licencia Modified MIT, 32B activos / 1T total MoE) obtuvo SWE-Bench Pro 58.6, empatando con GPT-5.5. Laguna XS 2.1 (Poolside) es el nuevo aspirante a programación agéntica, diseñado específicamente para sesiones de programación local de largo alcance. Qwen3.8-27B alcanzó el 61,7 SWE-bench Pro como el mejor modelo general en hardware de consumo (cabe en 24 GB con Q4). El gpt-oss:20b de OpenAI (21B total / 3,6B activos MoE) se ejecuta en 16 GB a ~nivel o3-mini con razonamiento ajustable.',
             'La biblioteca de Ollama contiene varios cientos de modelos seleccionados, siendo Laguna XS 2.1 y Kimi K2.7 Code las incorporaciones más nuevas desde la actualización de junio.',
@@ -818,7 +850,7 @@ schema: {
         newApril2026: {
           id: 'new-july-2026',
           title: '¿Qué modelos se añadieron a Ollama más recientemente?',
-          content: 'Estos son los modelos más nuevos de la biblioteca de Ollama en julio de 2026, del más reciente al más antiguo. Confirma la disponibilidad con `ollama pull <modelo>` antes de construir flujos de trabajo — los nuevos modelos aparecen en ollama.com/library a los pocos días de su lanzamiento.',
+          content: 'Estos son los modelos más nuevos de la biblioteca de Ollama, del más reciente al más antiguo. Confirma la disponibilidad con `ollama pull <modelo>` antes de construir flujos de trabajo — los nuevos modelos aparecen en ollama.com/library a los pocos días de su lanzamiento.',
           rows: [
             { 'Modelo': '[qwen4](https://ollama.com/library/qwen4)', 'Lanzamiento': '4 de diciembre de 2026', 'Mejor para': 'Alibaba — MoE 35B/3B activos, Apache 2.0, contexto 1M, 37 GB (q4_K_M); no probado por PromptQuorum', 'Comando Ollama': 'ollama run qwen4' },
             { 'Modelo': '[inkling-2-mini](https://ollama.com/library/inkling-2-mini)', 'Lanzamiento': '10 de noviembre de 2026', 'Mejor para': 'Thinking Machines — 26B/5,4B activos, visión + herramientas, build MLX de ~20 GB (Apple silicon)', 'Comando Ollama': 'ollama run inkling-2-mini' },
@@ -854,7 +886,7 @@ schema: {
         visionModels: {
           id: 'vision-models',
           title: '¿Qué modelos de Ollama admiten entrada de imágenes?',
-          content: 'A partir de julio de 2026, estos modelos en Ollama admiten entrada de imágenes (multimodal): Gemma 4 admite tanto visión COMO tool calling — único entre los modelos de visión en Ollama, y ahora se ejecuta casi un 90% más rápido en Apple Silicon tras la actualización MLX de julio.',
+          content: 'Estos modelos en Ollama admiten entrada de imágenes (multimodal): Gemma 4 admite tanto visión COMO tool calling — único entre los modelos de visión en Ollama, y ahora se ejecuta casi un 90% más rápido en Apple Silicon tras la actualización MLX de julio.',
           rows: [
             { 'Modelo': '[llama3.2-vision:11b](https://ollama.com/library/llama3.3)', 'RAM': '~8 GB', 'Soporte de imágenes': 'Sí', 'Comando Ollama': 'ollama run llama3.2-vision:11b' },
             { 'Modelo': '[llama3.2-vision:90b](https://ollama.com/library/llama3.3)', 'RAM': '~55 GB', 'Soporte de imágenes': 'Sí', 'Comando Ollama': 'ollama run llama3.2-vision:90b' },
@@ -869,7 +901,7 @@ schema: {
         fullTop10: {
           id: 'full-top-10-comparison',
           title: '¿Cuáles son los 10 mejores modelos de código abierto en Ollama?',
-          content: 'Los recuentos de descargas siguen favoreciendo a Llama 3.x por la prevalencia de tutoriales. Para nuevos proyectos en julio de 2026, prefiere Qwen3.8-27B (mejor general en hardware de consumo), Kimi K2.6 o Laguna XS 2.1 (programación), gpt-oss:20b y qwen3:30b.',
+          content: 'Los recuentos de descargas siguen favoreciendo a Llama 3.x por la prevalencia de tutoriales. Para nuevos proyectos en 2026, prefiere Qwen3.8-27B (mejor general en hardware de consumo), Kimi K2.6 o Laguna XS 2.1 (programación), gpt-oss:20b y qwen3:30b.',
           rows: [
             { '#': '1', 'Modelo': '[Qwen3.8-27B](https://ollama.com/library/qwen3)', 'Mejor para': 'Mejor general en hardware de consumo', 'RAM': '24 GB (Q4)', 'HumanEval': '61,7 SWE-bench Pro' },
             { '#': '2', 'Modelo': '[Kimi K2.6](https://huggingface.co/moonshotai)', 'Mejor para': 'Programación de frontera, MoE (32B/1T), Modified MIT', 'RAM': 'Cuantizado', 'HumanEval': '58,6 SWE-Bench Pro' },
@@ -884,7 +916,7 @@ schema: {
           ],
           columns: ['#', 'Modelo', 'Mejor para', 'RAM', 'HumanEval'],
           image: '/images/top-open-source-models-ollama-top-models-hero-es.webp',
-          imageCaption: 'Mejores modelos Ollama julio de 2026: Qwen3.8-27B (mejor general, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (programación agéntica), gpt-oss:20b. Llama 4 Scout para contexto de 10M tokens (~55 GB).',
+          imageCaption: 'Mejores modelos Ollama 2026: Qwen3.8-27B (mejor general, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (programación agéntica), gpt-oss:20b. Llama 4 Scout para contexto de 10M tokens (~55 GB).',
         },
         howToBrowse: {
           id: 'how-to-browse-ollama-library',
@@ -1019,7 +1051,7 @@ schema: {
       itemListSchema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        'name': 'Mejores modelos de código abierto en Ollama -- Julio de 2026',
+        'name': 'Mejores modelos de código abierto en Ollama -- 2026',
         'description': 'Los modelos de código abierto más descargados y con mejor rendimiento disponibles a través de Ollama',
         'itemListElement': [
           { '@type': 'ListItem', 'position': 1, 'name': 'Qwen3.8-27B', 'url': 'https://ollama.com/library/qwen3.8', 'description': 'Mejor general en hardware de consumo. 61,7 SWE-bench Pro. Cabe en 24 GB con Q4. Apache 2.0. ollama run qwen3.8:27b' },
@@ -1239,6 +1271,38 @@ schema: {
               '@type': 'Answer',
               'text': 'Las últimas incorporaciones son la familia Nemotron 3.5 de NVIDIA (Lightning: MoE de 30B con 3B activos; Super: MoE visión-lenguaje de 120B con 12B activos y hasta 1M de tokens de contexto; Bolt: 74B con 9B activos para una GPU de 24 GB), junto con Laguna XS 2.1 (Poolside, OpenMDW-1.1 -- programación agéntica de largo alcance, SWE-bench Verified 70,9%, 33B/3B activos MoE) y Kimi K2.7 Code (Moonshot AI -- modelo agéntico enfocado en programación basado en Kimi K2.6). Se suman a la alineación establecida de 2026: Kimi K2.6 (Modified MIT, MoE de frontera para programación, SWE-Bench Pro 58.6), Qwen3.8-27B (mejor general en hardware de consumo, 61,7 SWE-bench Pro), GLM-5.3 (744B/40B activos MoE, MIT, SWE-Bench Pro 58.4) y gpt-oss:20b (mejor pequeño / 16 GB, ~o3-mini). Algunos modelos recién listados, como mistral-large-4 y beam, son solo en la nube (etiqueta `:cloud`) y no se ejecutan en local. Comandos: ollama run nemotron-3.5-lightning, ollama run nemotron-3.5-super, ollama run laguna-xs-2.1, ollama run kimi-k2.7-code:cloud, ollama run qwen3.8:27b.',
             },
+          },
+          {
+            '@type': 'Question',
+            'name': '¿Hay un modelo Qwen más reciente que los comparados aquí?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': '¿Cómo reduzco el uso de memoria con contexto largo en Ollama?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ollama puede guardar la caché K/V del contexto en 8 o 4 bits en lugar del f16 por defecto. Establece la variable de entorno `OLLAMA_KV_CACHE_TYPE` en `q8_0` (aproximadamente la mitad de memoria de caché que f16, con una pérdida de precisión muy pequeña según las FAQ de Ollama) o `q4_0` (aproximadamente un cuarto, con una pérdida pequeña o media que puede notarse más con contextos grandes). Requiere Flash Attention, que Ollama activa automáticamente cuando el backend y los dispositivos lo admiten, y es un ajuste global que afecta a todos los modelos. Fuente: docs.ollama.com/faq. PromptQuorum no ha probado el efecto en la calidad de los modelos de esta lista.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': '¿Guarda Ollama mis conversaciones en el disco?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Desde la v0.40.22 (5 de diciembre de 2026), el runtime MLX de Ollama pagina las conversaciones inactivas al disco y las restaura cuando vuelves, de modo que un chat largo no necesita reprocesar su prompt tras descargar el modelo o reiniciar Ollama. Según las notas de la versión, las conversaciones sin uso caducan a las 24 horas y pueden ocupar hasta el 10 % del sistema de archivos, mientras Ollama mantiene libre al menos el 5 % del disco; se puede cambiar el tamaño, la caducidad y la ubicación, o desactivar la paginación (consulta las FAQ de Ollama). Se aplica a los modelos que se ejecutan en el runtime MLX.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': '¿Funciona Laguna XS 2.1 en macOS con Ollama?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'La página de Laguna XS 2.1 en la biblioteca de Ollama mostraba el 12 de diciembre de 2026 un aviso de que Ollama está investigando un problema al usar el modelo en macOS y que actualizará la página cuando se resuelva. Revisa esa página antes de descargar el modelo de 20 GB en un Mac. PromptQuorum no ha probado Laguna XS 2.1 en macOS.',
+            }
           },
         ]
       },
@@ -1572,7 +1636,7 @@ schema: {
       itemListSchema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        'name': 'Melhores Modelos de Código Aberto no Ollama -- Julho de 2026',
+        'name': 'Melhores Modelos de Código Aberto no Ollama -- 2026',
         'description': 'Os modelos de código aberto mais baixados e com melhor desempenho disponíveis via Ollama',
         'numberOfItems': 12,
         'itemListElement': [
@@ -1678,7 +1742,7 @@ schema: {
           id: 'most-popular',
           title: 'Die beliebtesten Modelle auf Ollama',
           content: [
-            '**Ollama verfügt über eine vollständig öffentlich zugängliche Download-Statistik.** Nach Daten aus Juli 2026:',
+            '**Ollama verfügt über eine vollständig öffentlich zugängliche Download-Statistik.** Nach diesen Zahlen:',
             '**Llama 3.2 3B** ist immer noch das am häufigsten heruntergeladene Modell insgesamt, großteils aufgrund seiner Verwendung als Standard-Testmodell beim ersten Install. Llama 4 Scout ist jedoch seit März 2026 schnell in den Rankings aufgestiegen und ist jetzt die bevorzugte Wahl für Qualität.',
             '**Qwen3 und Qwen3.8** sind die am schnellsten wachsende Modellfamilie in der Ollama-Bibliothek, mit Qwen3 und dem neuen Qwen3.8 dicht Variante schnell Qwen3 verdrängt. DeepSeek-R1 sah große Spitzen nach der Veröffentlichung und bleibt für Reasoning-Aufgaben stark heruntergeladen. Dolphin 3.0 (Cognitive Computations, aufbauend auf Llama 3.1) bleibt das meistgepullte unzensierte Allzweck-Modell für Nutzer, die einen ungefilterten lokalen Assistenten wollen.',
             '**Llama 4 Scout** wurde von Meta im April 2026 mit Scout (17B aktiv, 109B gesamt, MoE) und Maverick (17B aktiv, 400B gesamt) Varianten veröffentlicht. Llama 4 Scout ist jetzt stabil in der Ollama-Bibliothek (`ollama pull llama4:scout`). Die Llama 4 Familie nutzt Mixture-of-Experts (MoE) Architektur – nur 17B Parameter sind pro Token aktiv, aber mit 109B Gesamtparametern benötigt Scout ~55 GB VRAM bei Q4 (passt in 24 GB nur bei 1,78-Bit, ~20 tok/s). Scouts Stärken sind das 10M-Token-Kontextfenster und multimodale Eingabe, nicht die Consumer-Hardware-Tauglichkeit. Für leichte Setups (8 GB RAM) bleibt Llama 3.2 3B das einfachste Einstiegsmodell. Kimi K2.6 (Moonshot AI, Modified MIT-Lizenz, 32B aktiv / 1T gesamt MoE) erreichte SWE-Bench Pro 58.6 und liegt damit gleichauf mit GPT-5.5. Laguna XS 2.1 (Poolside) ist der neueste Herausforderer im agentischen Coding, speziell für langfristige lokale Coding-Sitzungen gebaut. Qwen3.8-27B erzielte 61,7 SWE-bench Pro als das beste Modell fuer Consumer-Hardware (passt in 24 GB bei Q4). OpenAIs Open-Weight gpt-oss:20b (21B gesamt / 3,6B aktiv MoE) läuft in 16 GB auf ~o3-mini-Niveau mit einstellbarem Reasoning. Die aktuelle Ollama-Version v0.40.22 (5. Dezember 2026) ergänzt Unterstützung für NVIDIA Nemotron 3.5 Super.Die Ollama-Bibliothek umfasst mehrere hundert Modelle, wobei Laguna XS 2.1 und Kimi K2.7 Code die neuesten Ergänzungen sind.',
@@ -1710,7 +1774,7 @@ schema: {
             '**Heimautomatisierung / Wake-Word-KI**: `ollama run phi4-mini` — Phi-4 Mini (3.8B, ~3 GB VRAM) kann Home-Assistant-Sprachbefehle auf einem Mini-PC ohne dedizierte GPU verarbeiten; die Geschwindigkeit hängt von Ihrer Hardware ab. Siehe [Home Assistant + Ollama Integrationsguide →](/smart-home/home-assistant-ollama-integration).',
           ],
           image: '/images/top-open-source-models-ollama-use-case-picks-hero-de.webp',
-          imageCaption: 'Ollama-Modellauswahl nach Anwendungsfall: Juli 2026. Chat: qwen3.8:27b, Codierung: kimi-k2.6 / laguna-xs-2.1, Reasoning: deepseek-r1:7b.',
+          imageCaption: 'Ollama-Modellauswahl nach Anwendungsfall: 2026. Chat: qwen3.8:27b, Codierung: kimi-k2.6 / laguna-xs-2.1, Reasoning: deepseek-r1:7b.',
         },
         newApril2026: {
           id: 'new-july-2026',
@@ -1758,7 +1822,7 @@ schema: {
         visionModels: {
           id: 'vision-models',
           title: 'Vision-Modelle auf Ollama',
-          content: 'Juli 2026: Diese Modelle auf Ollama unterstützen Bildeingabe (multimodal). Gemma 4 unterstützt sowohl Vision ALS AUCH Tool Calling – einzigartig unter Vision-Modellen auf Ollama – und läuft nach dem Juli-MLX-Update jetzt fast 90% schneller auf Apple Silicon.',
+          content: 'Diese Modelle auf Ollama unterstützen Bildeingabe (multimodal). Gemma 4 unterstützt sowohl Vision ALS AUCH Tool Calling – einzigartig unter Vision-Modellen auf Ollama – und läuft nach dem Juli-MLX-Update jetzt fast 90% schneller auf Apple Silicon.',
           columns: ['Modell', 'RAM', 'Bildunterstützung', 'Ollama Befehl'],
           image: '/images/ollama-vision-models-comparison-de.svg',
           imageCaption: '5 Ollama-Vision-Modelle für Bildeingabe. Gemma 4 E4B (6 GB) mit Tool Calling. Llama 3.2 Vision 11B (8 GB) für dedizierte Vision. Alle lokal.',
@@ -1773,10 +1837,10 @@ schema: {
         fullTop10: {
           id: 'full-top-10',
           title: 'Vollständiger Top-10-Vergleich',
-          content: 'Download-Zählungen bevorzugen immer noch Llama 3.x aufgrund der Häufigkeit von Tutorials. Für neue Projekte im Juli 2026 sind Qwen3.8-27B (bestes Modell fuer Consumer-Hardware), Kimi K2.6 oder Laguna XS 2.1 (Codierung), gpt-oss:20b und qwen3:30b zu bevorzugen.',
+          content: 'Download-Zählungen bevorzugen immer noch Llama 3.x aufgrund der Häufigkeit von Tutorials. Für neue Projekte im Jahr 2026 sind Qwen3.8-27B (bestes Modell fuer Consumer-Hardware), Kimi K2.6 oder Laguna XS 2.1 (Codierung), gpt-oss:20b und qwen3:30b zu bevorzugen.',
           columns: ['#', 'Modell', 'Beste für', 'RAM', 'HumanEval'],
           image: '/images/top-open-source-models-ollama-top-models-hero-de.webp',
-          imageCaption: 'Beste Ollama-Modelle Juli 2026: Qwen3.8-27B (bestes Modell, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (agentische Codierung), gpt-oss:20b. Llama 4 Scout für 10M-Token-Kontext (~55 GB).',
+          imageCaption: 'Beste Ollama-Modelle 2026: Qwen3.8-27B (bestes Modell, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (agentische Codierung), gpt-oss:20b. Llama 4 Scout für 10M-Token-Kontext (~55 GB).',
           rows: [
             { '#': '1', 'Modell': '[Qwen3.8-27B](https://ollama.com/library/qwen3)', 'Beste für': 'Bestes Modell fuer Consumer-Hardware', 'RAM': '24 GB (Q4)', 'HumanEval': '61,7 SWE-bench Pro' },
             { '#': '2', 'Modell': '[Kimi K2.6](https://huggingface.co/moonshotai)', 'Beste für': 'Frontier-Coding, MoE (32B/1T), Modified MIT', 'RAM': 'Quantisiert', 'HumanEval': '58,6 SWE-Bench Pro' },
@@ -1867,7 +1931,7 @@ ollama run -m deepseek-r1:7b "Lösen Sie 2^10"
             },
             {
               q: 'Wann wurde Ollama erstmals veröffentlicht?',
-              a: 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Oktober 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
+              a: 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Dezember 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
             },
             {
               q: 'Wie viel RAM brauche ich für ein lokales Modell?',
@@ -2027,7 +2091,7 @@ schema: {
             'name': 'Wann wurde Ollama erstmals veröffentlicht?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Oktober 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
+              'text': 'Die erste Ollama-Version v0.0.1 wurde am 8. Juli 2023 auf GitHub veröffentlicht, kurz nach der Anlage des Repositorys am 26. Juni 2023. Im Dezember 2026 war das Projekt bei v0.40.22 angekommen. Die vollständige Liste steht unter github.com/ollama/ollama/releases.',
             }
           },
           {
@@ -2134,6 +2198,38 @@ schema: {
               'text': 'Ja, in vielen Fällen. Kleine und mittlere Unternehmen (KMU) in Deutschland können profitieren von: Datensouveränität (kein Cloud-Vendor Lock-in), Unterstützung bei der Umsetzung von IT-Sicherheitsstandards wie dem BSI IT-Grundschutz (die Erfüllung hängt von Ihrer Gesamtkonfiguration ab; keine Rechtsberatung), Skalierbarkeit auf Standard-Hardware und Einsparungen durch entfallende API-Gebühren. Qwen3 8B läuft auf einer typischen Office-GPU; Llama 3.1 8B kommt häufig für interne Tools, Customer-Service-Automation und Dokumentenverarbeitung zum Einsatz.',
             }
           },
+          {
+            '@type': 'Question',
+            'name': 'Gibt es ein neueres Qwen-Modell als die hier verglichenen?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Wie senke ich den Speicherbedarf bei langem Kontext in Ollama?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ollama kann den K/V-Kontext-Cache statt im Standard f16 mit 8 oder 4 Bit speichern. Setzen Sie die Umgebungsvariable `OLLAMA_KV_CACHE_TYPE` auf `q8_0` (etwa halber Cache-Speicher gegenüber f16, laut Ollama-FAQ mit sehr geringem Genauigkeitsverlust) oder `q4_0` (etwa ein Viertel, mit geringem bis mittlerem Verlust, der bei größeren Kontexten stärker auffallen kann). Voraussetzung ist Flash Attention, das Ollama automatisch aktiviert, wenn Backend und Geräte es unterstützen; die Einstellung gilt global für alle Modelle. Quelle: docs.ollama.com/faq. PromptQuorum hat die Auswirkung auf die Qualität der Modelle in dieser Liste nicht getestet.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Speichert Ollama meine Unterhaltungen auf der Festplatte?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Seit v0.40.22 (5. Dezember 2026) lagert die MLX-Laufzeit von Ollama inaktive Unterhaltungen auf die Festplatte aus und stellt sie wieder her, wenn Sie zurückkehren; ein langer Chat muss also nach dem Entladen des Modells oder einem Ollama-Neustart seinen Prompt nicht neu verarbeiten. Laut Release Notes verfallen ungenutzte Unterhaltungen nach 24 Stunden und dürfen bis zu 10 % des Dateisystems belegen, während Ollama mindestens 5 % des Datenträgers frei hält; Größe, Ablauf und Speicherort lassen sich ändern oder das Paging abschalten (siehe Ollama-FAQ). Es gilt für Modelle, die mit der MLX-Laufzeit laufen.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Läuft Laguna XS 2.1 in Ollama unter macOS?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Auf der Ollama-Bibliotheksseite zu Laguna XS 2.1 stand am 12. Dezember 2026 ein Hinweis, dass Ollama ein Problem bei der Nutzung des Modells unter macOS untersucht und die Seite nach der Lösung aktualisiert. Prüfen Sie diese Seite, bevor Sie das 20-GB-Modell auf einem Mac laden. PromptQuorum hat Laguna XS 2.1 unter macOS nicht getestet.',
+            }
+          },
         ]
       },
       gammaEmbedUrl: '/presentations/top-open-source-models-ollama-static.html',
@@ -2224,7 +2320,7 @@ schema: {
           id: 'most-popular',
           title: 'Les modèles les plus populaires sur Ollama',
           content: [
-            '**Ollama dispose de statistiques de téléchargement entièrement publiques.** Selon les données de juillet 2026 :',
+            '**Ollama dispose de statistiques de téléchargement entièrement publiques.** Selon ces données :',
             '**Llama 3.2 3B** reste le modèle le plus téléchargé au total, largement dû à son utilisation comme modèle de test standard lors de la première installation. Pour la qualité sur materiel grand public, Qwen3.8-27B (61,7 SWE-bench Pro, tient en 24 Go en Q4) est désormais le meilleur choix global.',
             '**Qwen3 et Qwen3.8** sont la famille de modèles la plus en forte croissance dans la bibliothèque Ollama, avec Qwen3 et la nouvelle variante dense Qwen3.8 déplaçant rapidement Qwen3. DeepSeek-R1 a connu des pics majeurs après sa sortie et reste très téléchargé pour les tâches de raisonnement. Dolphin 3.0 (Cognitive Computations, construit sur Llama 3.1) reste le modèle non censuré polyvalent le plus téléchargé pour les utilisateurs souhaitant un assistant local sans filtrage.',
             '**Llama 4 Scout** a été lancé par Meta en avril 2026 avec les variantes Scout (17B actif, 109B au total, MoE) et Maverick (17B actif, 400B au total). Llama 4 Scout est maintenant stable dans la bibliothèque Ollama (`ollama pull llama4:scout`). La famille Llama 4 utilise une architecture Mixture-of-Experts (MoE) – seuls 17B paramètres sont actifs par token, mais avec 109B paramètres au total Scout nécessite ~55 Go VRAM en Q4 (tient en 24 Go uniquement en 1,78 bit, ~20 tok/s). Les atouts de Scout sont sa fenêtre de contexte de 10M tokens et son entrée multimodale, pas son adéquation au materiel grand public. L\'écosystème Ollama s\'est considérablement étendu depuis avril 2026. Kimi K2.6 (Moonshot AI, licence Modified MIT, 32B actif / 1T au total MoE) a obtenu SWE-Bench Pro 58.6, à égalité avec GPT-5.5. Laguna XS 2.1 (Poolside) est le nouveau challenger en codage agentique, conçu spécifiquement pour les sessions de codage local de longue durée. Qwen3.8-27B a atteint 61,7 SWE-bench Pro en tant que meilleur modèle global sur materiel grand public (tient en 24 Go en Q4). Le gpt-oss:20b d\'OpenAI (21B au total / 3,6B actif MoE) tourne en 16 Go au ~niveau o3-mini avec raisonnement reglable. La version actuelle d\'Ollama, la v0.40.22 (5 décembre 2026), ajoute la prise en charge de NVIDIA Nemotron 3.5 Super.La bibliothèque Ollama référence maintenant plusieurs centaines de modèles, Laguna XS 2.1 et Kimi K2.7 Code étant les ajouts les plus récents depuis la mise à jour de juin.',
@@ -2255,7 +2351,7 @@ schema: {
             '**Domotique / IA mot de réveil** : `ollama run phi4-mini` — Phi-4 Mini (3,8B, ~3 Go VRAM) peut gérer les commandes vocales Home Assistant sur un mini PC sans GPU dédié ; la vitesse dépend de votre matériel. Voir [guide d\'intégration Home Assistant + Ollama →](/smart-home/home-assistant-ollama-integration).',
           ],
           image: '/images/top-open-source-models-ollama-use-case-picks-hero-fr.webp',
-          imageCaption: 'Sélection Ollama par cas d\'usage : juillet 2026. Chat : llama4:scout, codage : qwen3.8:27b ou laguna-xs-2.1, raisonnement : deepseek-r1:7b.',
+          imageCaption: 'Sélection Ollama par cas d\'usage : 2026. Chat : llama4:scout, codage : qwen3.8:27b ou laguna-xs-2.1, raisonnement : deepseek-r1:7b.',
         },
         newApril2026: {
           id: 'new-july-2026',
@@ -2411,7 +2507,7 @@ ollama run -m deepseek-r1:7b "Résoudre 2^10"
             },
             {
               q: 'Quand Ollama a-t-il été publié pour la première fois ?',
-              a: 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En octobre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.',
+              a: 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En décembre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.',
             },
             {
               q: 'Combien de RAM me faut-il pour un modèle local ?',
@@ -2570,7 +2666,7 @@ schema: {
             'name': 'Quand Ollama a-t-il été publié pour la première fois ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En octobre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.',
+              'text': 'La première version d\'Ollama, la v0.0.1, a été publiée sur GitHub le 8 juillet 2023, peu après la création du dépôt le 26 juin 2023. En décembre 2026, le projet en était à la v0.40.22. La liste complète se trouve sur github.com/ollama/ollama/releases.',
             }
           },
           {
@@ -2677,6 +2773,38 @@ schema: {
               'text': 'Qwen3 / Qwen3.8 et Mistral Small 3.1 incluent tous deux le russe dans leurs données d\'entraînement multilingues natives. Cette page ne les classe pas pour le russe ; testez les deux avec vos propres prompts. Aucun des deux n\'est d\'origine russe.',
             }
           },
+          {
+            '@type': 'Question',
+            'name': 'Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Comment réduire la mémoire utilisée par un long contexte dans Ollama ?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ollama peut stocker le cache K/V du contexte en 8 ou 4 bits au lieu du f16 par défaut. Définissez la variable d\'environnement `OLLAMA_KV_CACHE_TYPE` sur `q8_0` (environ la moitié de la mémoire de cache de f16, avec une très faible perte de précision selon la FAQ d\'Ollama) ou `q4_0` (environ un quart, avec une perte faible à moyenne, plus perceptible avec de grands contextes). Cela nécessite Flash Attention, qu\'Ollama active automatiquement lorsque le backend et les appareils le permettent, et il s\'agit d\'un réglage global qui s\'applique à tous les modèles. Source : docs.ollama.com/faq. PromptQuorum n\'a pas testé l\'effet sur la qualité des modèles de cette liste.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Ollama enregistre-t-il mes conversations sur le disque ?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Depuis la v0.40.22 (5 décembre 2026), le runtime MLX d\'Ollama met les conversations inactives sur disque et les restaure à votre retour ; une longue discussion n\'a donc pas à retraiter son prompt après le déchargement du modèle ou un redémarrage d\'Ollama. Selon les notes de version, les conversations inutilisées expirent après 24 heures et peuvent occuper jusqu\'à 10 % du système de fichiers, tandis qu\'Ollama laisse au moins 5 % du disque libre ; la taille, l\'expiration et l\'emplacement sont modifiables, et la pagination peut être désactivée (voir la FAQ d\'Ollama). Cela concerne les modèles exécutés sur le runtime MLX.',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Laguna XS 2.1 fonctionne-t-il sous macOS avec Ollama ?',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'La page de Laguna XS 2.1 dans la bibliothèque d\'Ollama affichait le 12 décembre 2026 un avis indiquant qu\'Ollama étudie un problème d\'utilisation du modèle sous macOS et mettra la page à jour une fois le problème résolu. Consultez cette page avant de télécharger le modèle de 20 Go sur un Mac. PromptQuorum n\'a pas testé Laguna XS 2.1 sous macOS.',
+            }
+          },
         ]
       },
       gammaEmbedUrl: '/presentations/top-open-source-models-ollama-static.html',
@@ -2768,7 +2896,7 @@ schema: {
           id: 'most-popular',
           title: 'Ollama最人気モデル',
           content: [
-            '**Ollamaは完全公開ダウンロード統計を提供。** 2026年7月データより：',
+            '**Ollamaは完全公開ダウンロード統計を提供。** そのデータより：',
             '**Llama 3.2 3B**は全体で最多ダウンロード。主にチュートリアルとして使用。コンシューマー向け品質では、Qwen3.8-27B（61.7 SWE-bench Pro、Q4で24GBに収まる）が現在の総合最良の選択。',
             '**Qwen3・Qwen3.8**はOllama ライブラリで最速成長のモデルファミリー。Qwen3と新しいQwen 3.6密度バリアントがQwen3を急速に置き換え。DeepSeek-R1はリリース後に大きなスパイクを記録し、推論タスク向けに常に高ダウンロード状態。',
             '**Meta Llama 4** 2026年4月リリースでScout（17B活性、109B合計、MoE）とMaverick（17B活性、400B合計）を展開。Ollama ライブラリで安定済み（`ollama pull llama4:scout`）。Llama 4はMoEアーキテクチャを採用し、トークンあたり17Bのみが活性だが、109B合計のためScoutはQ4で~55GB VRAMが必要（24GBは1.78ビットのみ、~20 tok/s）。Scoutの強みは10Mトークンのコンテキストとマルチモーダル入力であり、コンシューマーハードウェアへの適合性ではない。Ollama エコシステムは2026年4月に大幅拡張。Kimi K2.6（Moonshot AI、Modified MIT、32B活性/1T合計MoE）はSWE-Bench Pro 58.6を記録しGPT-5.5と同等。Qwen3.8-27Bは61.7 SWE-bench Proでコンシューマー向け総合最高を達成（Q4で24GBに収まる）。OpenAIのオープンウェイトgpt-oss:20b（21B合計/3.6B活性MoE）は16GBで~o3-miniレベル、推論調整可能で動作。現在のリリースであるOllama v0.40.22（2026年12月5日）はNVIDIA Nemotron 3.5 Superのサポートを追加しました。Ollama ライブラリは現在数百のモデルを参照しており、最新追加はLaguna XS 2.1（Poolside、エージェント型コーディング）とKimi K2.7 Code（Moonshot AI）です。',
@@ -2799,7 +2927,7 @@ schema: {
             '**ホームオートメーション / ウェイクワードAI**：`ollama run phi4-mini` — Phi-4 Mini（3.8B、VRAM約3 GB）は専用GPUなしのミニPCでHome Assistantの音声コマンドを処理できます。速度はハードウェア次第です。[Home Assistant + Ollama 統合ガイド →](/smart-home/home-assistant-ollama-integration)をご覧ください。',
           ],
           image: '/images/top-open-source-models-ollama-use-case-picks-hero-ja.webp',
-          imageCaption: '用途別Ollamaモデル選択：2026年7月。チャット：llama4:scout、コーディング：qwen3.8:27b、推論：deepseek-r1:7b。',
+          imageCaption: '用途別Ollamaモデル選択：2026年。チャット：llama4:scout、コーディング：qwen3.8:27b、推論：deepseek-r1:7b。',
         },
         newApril2026: {
           id: 'new-july-2026',
@@ -2928,7 +3056,7 @@ ollama run -m deepseek-r1:7b "2^10を解く"
             },
             {
               q: 'Ollamaが最初にリリースされたのはいつですか？',
-              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年10月時点ではv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
+              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年12月にはv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
             },
             {
               q: '大きいモデルタグをプルしたがRAM満杯。何が？',
@@ -2971,7 +3099,7 @@ ollama run -m deepseek-r1:7b "2^10を解く"
             },
             {
               q: 'Ollamaが最初にリリースされたのはいつですか？',
-              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年10月時点ではv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
+              a: 'Ollamaの最初のリリースv0.0.1は、リポジトリ作成（2023年6月26日）の直後の2023年7月8日にGitHubで公開されました。2026年12月にはv0.40.22に到達しています。全リリース一覧はgithub.com/ollama/ollama/releasesで確認できます。',
             },
             {
               q: 'ローカルモデルに必要なRAM量は？',
@@ -3209,6 +3337,38 @@ schema: {
               'text': '`ollama pull dolphin3`（Dolphin 3.0）を使用してください。Cognitive Computationsが保守する現行版で、Llama 3.1をベースにコンテンツフィルタリングなしで構築されています。旧版の`dolphin-mistral`は2024年リリースで更新が止まっています。組み込みの安全フィルタがないため、出力の利用についてはご自身が責任を負い、Llama 3.1のライセンス条件が適用されます。',
             }
           },
+          {
+            '@type': 'Question',
+            'name': 'ここで比較しているモデルより新しいQwenモデルはありますか？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Ollamaで長いコンテキストのメモリ使用量を減らすには？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'OllamaはK/Vコンテキストキャッシュを、既定のf16ではなく8ビットまたは4ビットで保存できます。環境変数`OLLAMA_KV_CACHE_TYPE`を`q8_0`（キャッシュのメモリはf16の約半分で、OllamaのFAQによると精度の低下はごくわずか）または`q4_0`（約4分の1で、低下は小〜中程度、コンテキストが大きいほど目立つ場合があります）に設定します。Flash Attentionが必要で、バックエンドとデバイスが対応していればOllamaが自動で有効にします。この設定は全モデルに適用されるグローバル設定です。出典：docs.ollama.com/faq。PromptQuorumは、この一覧のモデルでの品質への影響を検証していません。',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Ollamaは会話をディスクに保存しますか？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'v0.40.22（2026年12月5日）以降、OllamaのMLXランタイムは使用していない会話をディスクにページングし、戻ったときに復元します。モデルがアンロードされたりOllamaが再起動されたりしても、長いチャットのプロンプトを再処理する必要がありません。リリースノートによると、未使用の会話は24時間で失効し、ファイルシステムの最大10%を使用でき、Ollamaはディスクの5%以上を空けておきます。サイズ・有効期限・保存場所の変更やページングの無効化も可能です（OllamaのFAQ参照）。MLXランタイムで動くモデルが対象です。',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Laguna XS 2.1はmacOSのOllamaで動きますか？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'OllamaライブラリのLaguna XS 2.1のページには、2026年12月12日時点で、macOSでこのモデルを使う際の問題を調査中であり、解決後にページを更新するという注意書きがありました。Macでこの20GBのモデルを取得する前に、そのページを確認してください。PromptQuorumはLaguna XS 2.1をmacOSで検証していません。',
+            }
+          },
         ]
       },
       gammaEmbedUrl: '/presentations/top-open-source-models-ollama-static.html',
@@ -3333,7 +3493,7 @@ schema: {
             '**家庭自动化 / 唤醒词AI**：`ollama run phi4-mini` — Phi-4 Mini（3.8B，约3 GB VRAM）可在无独显的迷你PC上处理Home Assistant语音命令；速度取决于你的硬件。参阅[Home Assistant + Ollama集成指南 →](/smart-home/home-assistant-ollama-integration)。',
           ],
           image: '/images/top-open-source-models-ollama-use-case-picks-hero-zh.webp',
-          imageCaption: '按用途选择Ollama：2026年7月。聊天llama4:scout，编码kimi-k2.6 / laguna-xs-2.1，推理deepseek-r1:7b。',
+          imageCaption: '按用途选择Ollama：2026年。聊天llama4:scout，编码kimi-k2.6 / laguna-xs-2.1，推理deepseek-r1:7b。',
         },
         newApril2026: {
           id: 'new-july-2026',
@@ -3439,7 +3599,7 @@ schema: {
             },
             {
               q: 'Ollama最早是什么时候发布的？',
-              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年10月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。',
+              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年12月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。',
             },
             {
               q: '中国企业使用本地LLM如何符合数据安全法？',
@@ -3482,7 +3642,7 @@ schema: {
             },
             {
               q: 'Ollama最早是什么时候发布的？',
-              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年10月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。',
+              a: 'Ollama的首个版本v0.0.1于2023年7月8日在GitHub发布，仓库创建于2023年6月26日。到2026年12月，项目已发展到v0.40.22。完整版本列表见github.com/ollama/ollama/releases。',
             },
             {
               q: '本地LLM需要多少RAM？',
@@ -3723,6 +3883,38 @@ schema: {
               'text': 'Qwen3/Qwen 3.6和Mistral Small 3.1的原生多语言训练均包含俄语；本页不对二者的俄语表现排序；请用你自己的提示词分别测试。',
             }
           },
+          {
+            '@type': 'Question',
+            'name': '有没有比这里对比的更新的 Qwen 模型？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': '有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': '如何在Ollama中降低长上下文的内存占用？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ollama可以用8位或4位保存K/V上下文缓存，而不是默认的f16。将环境变量`OLLAMA_KV_CACHE_TYPE`设为`q8_0`（缓存内存约为f16的一半，据Ollama FAQ精度损失很小）或`q4_0`（约四分之一，损失为小到中等，上下文越大可能越明显）。它需要Flash Attention；在后端和设备支持时Ollama会自动启用。该设置是全局的，对所有模型生效。来源：docs.ollama.com/faq。PromptQuorum未测试其对本列表中模型质量的影响。',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Ollama会把我的对话保存到磁盘吗？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': '自v0.40.22（2026年12月5日）起，Ollama的MLX运行时会把不活跃的对话分页到磁盘，并在你返回时恢复，因此在模型被卸载或Ollama重启后，长对话无需重新处理提示词。据发布说明，未使用的对话24小时后过期，最多可占用文件系统的10%，同时Ollama至少保留5%的磁盘空闲；大小、过期时间和位置可以修改，也可以关闭分页（见Ollama FAQ）。它适用于在MLX运行时上运行的模型。',
+            }
+          },
+          {
+            '@type': 'Question',
+            'name': 'Laguna XS 2.1能在macOS上通过Ollama运行吗？',
+            'acceptedAnswer': {
+              '@type': 'Answer',
+              'text': 'Ollama库中Laguna XS 2.1的页面在2026年12月12日显示一条提示：Ollama正在调查在macOS上使用该模型的问题，解决后会更新页面。在Mac上拉取这个20GB的模型之前，请先查看该页面。PromptQuorum未在macOS上测试Laguna XS 2.1。',
+            }
+          },
         ]
       },
       gammaEmbedUrl: '/presentations/top-open-source-models-ollama-static.html',
@@ -3845,7 +4037,7 @@ schema: {
           id: 'most-popular-models-on-ollama',
           title: '2026년 Ollama에서 가장 인기 있는 모델은 무엇입니까?',
           content: [
-            '**Ollama에서의 인기는 각 모델의 라이브러리 페이지에 표시되는 다운로드 수로 측정됩니다.** 2026년 7월 기준, 다운로드 상위 모델은 여전히 Meta의 Llama 계열이 주도하고 있습니다 -- Llama 3.2 3B가 첫 설치 테스트 모델로 많이 사용되어 전체 다운로드 1위입니다. 그러나 Llama 4 Scout는 2026년 4월 출시 이후 빠르게 순위를 올리고 있습니다.',
+            '**Ollama에서의 인기는 각 모델의 라이브러리 페이지에 표시되는 다운로드 수로 측정됩니다.** 다운로드 상위 모델은 여전히 Meta의 Llama 계열이 주도하고 있습니다 -- Llama 3.2 3B가 첫 설치 테스트 모델로 많이 사용되어 전체 다운로드 1위입니다. 그러나 Llama 4 Scout는 2026년 4월 출시 이후 빠르게 순위를 올리고 있습니다.',
             'Qwen3는 Ollama 라이브러리에서 가장 빠르게 성장하는 모델 계열로, Qwen3와 새로운 Qwen3.8 밀집 변형이 기존 Qwen3를 빠르게 대체하고 있습니다. DeepSeek-R1은 출시 이후 대규모 다운로드 급증을 기록했으며 추론 작업에서 높은 다운로드 수를 유지하고 있습니다. Dolphin 3.0(Cognitive Computations, Llama 3.1 기반)은 무필터 로컬 어시스턴트를 원하는 사용자를 위한 무검열 범용 모델 중 가장 많이 Pull된 모델로 남아 있습니다.',
             'Meta는 2026년 4월에 Scout(17B 활성, 109B 전체, MoE)와 Maverick(17B 활성, 400B 전체) 변형을 포함한 **Llama 4**를 출시했습니다. Llama 4 Scout는 이제 Ollama 라이브러리에서 안정적으로 사용 가능합니다(`ollama pull llama4:scout`). Llama 4 계열은 혼합 전문가(MoE) 아키텍처를 사용합니다 — 토큰당 17B 파라미터만 활성화되지만, 109B 전체 파라미터로 Scout는 Q4에서 ~55GB VRAM이 필요합니다(1.78비트에서만 24GB에 적합, ~20 tok/s). Scout의 핵심 특징은 소비자 하드웨어 적합성이 아니라 1,000만 토큰 컨텍스트 창과 멀티모달 입력입니다. 경량 설정(8GB RAM)에서는 Llama 3.2 3B가 여전히 가장 쉬운 첫 번째 모델입니다.',
             'Kimi K2.6(Moonshot AI, Modified MIT 라이선스, 32B 활성 / 1T 전체 MoE)은 SWE-Bench Pro 58.6을 달성하여 GPT-5.5와 동점을 기록했습니다. Laguna XS 2.1(Poolside)은 장시간 로컬 코딩 세션을 위해 구축된 가장 새로운 에이전틱 코딩 도전자입니다. Qwen3.8-27B는 소비자 하드웨어 전반 최고 모델로서 61.7 SWE-bench Pro를 달성했습니다(Q4에서 24GB에 적합). OpenAI의 오픈 웨이트 gpt-oss:20b(21B 전체 / 3.6B 활성 MoE)는 16GB에서 ~o3-mini 수준의 조정 가능한 추론으로 실행됩니다.',
@@ -3873,7 +4065,7 @@ schema: {
             '**다국어**: `ollama run qwen3:8b` -- 29개 이상 언어 기본 지원, 다국어 범용 모델.',
             '**러시아어 작업**: `ollama run qwen3:8b` 또는 `ollama run mistral-small3.1` -- 두 모델 모두 네이티브 다국어 학습 데이터에 러시아어를 포함합니다. 이 페이지는 러시아어 성능 순위를 매기지 않습니다. 직접 작성한 프롬프트로 두 모델을 모두 시험해 보십시오.',
             '**무검열 / 범용**: `ollama run dolphin3` -- Dolphin 3.0(Cognitive Computations, Llama 3.1 기반), 내장 콘텐츠 필터링 없음, 일반 채팅/코딩/에이전틱 작업에 사용.',
-            '**이미지 이해**: `ollama run gemma4:e4b` -- 비전 + 도구 호출(2026년 7월 기준 Apple Silicon에서 약 90% 빨라짐). 또는 전용 비전용 `ollama run llama3.2-vision:11b`.',
+            '**이미지 이해**: `ollama run gemma4:e4b` -- 비전 + 도구 호출(2026년 7월 MLX 업데이트 이후 Apple Silicon에서 약 90% 빨라짐). 또는 전용 비전용 `ollama run llama3.2-vision:11b`.',
             '**빠르고 경량**: `ollama run gemma2:2b` -- 가장 빠른 CPU 추론, 1.7GB RAM.',
             '**고품질(16GB RAM)**: `ollama run mistral-small3.1` -- 14GB RAM에서 우수한 품질.',
             '**임베딩 생성**: `ollama run nomic-embed-text` -- RAG 파이프라인용 1억 3,700만 파라미터 임베딩 모델.',
@@ -3922,7 +4114,7 @@ schema: {
         visionModels: {
           id: 'vision-models',
           title: 'Ollama 모델 중 이미지 입력을 지원하는 모델은 무엇입니까?',
-          content: '2026년 7월 기준, Ollama에서 이미지 입력(멀티모달)을 지원하는 모델은 다음과 같습니다: Gemma 4는 비전과 도구 호출을 모두 지원합니다 — Ollama의 비전 모델 중 유일하며, 7월 MLX 업데이트 이후 Apple Silicon에서 거의 90% 더 빠르게 실행됩니다.',
+          content: 'Ollama에서 이미지 입력(멀티모달)을 지원하는 모델은 다음과 같습니다: Gemma 4는 비전과 도구 호출을 모두 지원합니다 — Ollama의 비전 모델 중 유일하며, 7월 MLX 업데이트 이후 Apple Silicon에서 거의 90% 더 빠르게 실행됩니다.',
           rows: [
             { 'Model': '[llama3.2-vision:11b](https://ollama.com/library/llama3.3)', 'RAM': '~8GB', 'Image Support': '예', 'Ollama Command': 'ollama run llama3.2-vision:11b' },
             { 'Model': '[llama3.2-vision:90b](https://ollama.com/library/llama3.3)', 'RAM': '~55GB', 'Image Support': '예', 'Ollama Command': 'ollama run llama3.2-vision:90b' },
@@ -3937,7 +4129,7 @@ schema: {
         fullTop10: {
           id: 'full-top-10-comparison',
           title: 'Ollama 최고 오픈소스 모델 10개는 무엇입니까?',
-          content: '튜토리얼이 많아 Llama 3.x의 다운로드 수는 여전히 높습니다. 2026년 7월 신규 프로젝트에는 Qwen3.8-27B(소비자 하드웨어 전반 최고), Kimi K2.6 또는 Laguna XS 2.1(코딩), gpt-oss:20b, qwen3:30b를 권장합니다.',
+          content: '튜토리얼이 많아 Llama 3.x의 다운로드 수는 여전히 높습니다. 2026년 신규 프로젝트에는 Qwen3.8-27B(소비자 하드웨어 전반 최고), Kimi K2.6 또는 Laguna XS 2.1(코딩), gpt-oss:20b, qwen3:30b를 권장합니다.',
           rows: [
             { '#': '1', 'Model': '[Qwen3.8-27B](https://ollama.com/library/qwen3)', 'Best For': '소비자 하드웨어 전반 최고', 'RAM': '24GB (Q4)', 'HumanEval': '61.7 SWE-bench Pro' },
             { '#': '2', 'Model': '[Kimi K2.6](https://huggingface.co/moonshotai)', 'Best For': '최전선 코딩, MoE(32B/1T), Modified MIT', 'RAM': '양자화', 'HumanEval': '58.6 SWE-Bench Pro' },
@@ -3952,7 +4144,7 @@ schema: {
           ],
           columns: ['#', 'Model', 'Best For', 'RAM', 'HumanEval'],
           image: '/images/top-open-source-models-ollama-top-models-hero-ko.webp',
-          imageCaption: '2026년 7월 상위 Ollama 모델: Qwen3.8-27B(전반 최고, Q4에서 24GB), Kimi K2.6, Laguna XS 2.1(에이전틱 코딩), gpt-oss:20b. 1,000만 토큰 컨텍스트에는 Llama 4 Scout(~55GB).',
+          imageCaption: '2026년 상위 Ollama 모델: Qwen3.8-27B(전반 최고, Q4에서 24GB), Kimi K2.6, Laguna XS 2.1(에이전틱 코딩), gpt-oss:20b. 1,000만 토큰 컨텍스트에는 Llama 4 Scout(~55GB).',
         },
         howToBrowse: {
           id: 'how-to-browse-ollama-library',
@@ -4037,7 +4229,7 @@ schema: {
             },
             {
               q: 'Ollama는 언제 처음 출시되었나요?',
-              a: 'Ollama의 첫 릴리스 v0.0.1은 저장소가 만들어진 2023년 6월 26일 직후인 2023년 7월 8일 GitHub에 공개되었습니다. 2026년 10월 현재 v0.40.22까지 왔습니다. 전체 릴리스 목록은 github.com/ollama/ollama/releases에서 볼 수 있습니다.',
+              a: 'Ollama의 첫 릴리스 v0.0.1은 저장소가 만들어진 2023년 6월 26일 직후인 2023년 7월 8일 GitHub에 공개되었습니다. 2026년 12월에는 v0.40.22까지 왔습니다. 전체 릴리스 목록은 github.com/ollama/ollama/releases에서 볼 수 있습니다.',
             },
             {
               q: 'Ollama 라이브러리에는 몇 개의 모델이 있습니까?',
@@ -4228,7 +4420,7 @@ schema: {
             '**gpt-oss** (OpenAI، 2026) — MoE مفتوح الأوزان: gpt-oss:20b (21B إجمالي / 3.6B نشط، يعمل في 16 GB، بمستوى ~o3-mini، استدلال قابل للضبط) وgpt-oss:120b (80 GB). للتنزيل: `ollama pull gpt-oss:20b`',
             '**Gemma 4** (Google، 2 أبريل 2026) — أحجام متعددة الوسائط E2B / E4B / E12B (26B MoE) / E27B (31B كثيف)، جميعها تدعم الرؤية واستدعاء الأدوات. أصبح الآن أسرع بنحو 90% على Apple Silicon (تحديث MLX يوليو 2026). يعمل E4B في ~6 GB VRAM. للتنزيل: `ollama pull gemma4:e4b`',
           ],
-          codeBlock: '# Update Ollama to the latest version (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# Or on Mac: brew upgrade ollama\n\n# Check your current version\nollama --version  # outputs: ollama version 0.40.22\n\n# Pull the newest 2026 models\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
+          codeBlock: '# حدّث Ollama إلى أحدث إصدار (v0.40.22)\ncurl https://ollama.ai/install.sh | sh\n\n# أو على Mac: brew upgrade ollama\n\n# تحقق من إصدارك الحالي\nollama --version  # المخرجات: ollama version 0.40.22\n\n# نزّل أحدث نماذج 2026\nollama pull laguna-xs-2.1\nollama pull kimi-k2.7-code:cloud\nollama pull nemotron-3.5-lightning\nollama pull kimi-k2.6:cloud',
           codeLanguage: 'bash',
         },
         versionHistory: {
@@ -4254,7 +4446,7 @@ schema: {
           id: 'most-popular-models-on-ollama',
           title: 'ما النماذج الأكثر شيوعًا على Ollama في 2026؟',
           content: [
-            '**تُقاس الشعبية على Ollama بعدد التنزيلات الظاهر في صفحة مكتبة كل نموذج.** اعتبارًا من يوليو 2026، لا تزال النماذج الأكثر تنزيلاً تهيمن عليها عائلة Llama من Meta -- إذ يُعدّ Llama 3.2 3B الأكثر تنزيلاً عمومًا، ويعود ذلك إلى حدٍّ كبير لاستخدامه كنموذج اختبار أول للتثبيت. غير أن Llama 4 Scout صعد بسرعة منذ إطلاقه في أبريل 2026.',
+            '**تُقاس الشعبية على Ollama بعدد التنزيلات الظاهر في صفحة مكتبة كل نموذج.** لا تزال النماذج الأكثر تنزيلاً تهيمن عليها عائلة Llama من Meta -- إذ يُعدّ Llama 3.2 3B الأكثر تنزيلاً عمومًا، ويعود ذلك إلى حدٍّ كبير لاستخدامه كنموذج اختبار أول للتثبيت. غير أن Llama 4 Scout صعد بسرعة منذ إطلاقه في أبريل 2026.',
             'تُعدّ Qwen3 عائلة النماذج الأسرع نموًّا في مكتبة Ollama، حيث يحلّ Qwen3 والمتغيّر الكثيف الجديد Qwen3.8 محل Qwen3 بسرعة. وشهد DeepSeek-R1 قفزات كبيرة بعد إطلاقه، ولا يزال من الأكثر تنزيلاً لمهام الاستدلال.',
             'أطلقت Meta نموذج **Llama 4** في أبريل 2026 بمتغيّري Scout (17B نشط، 109B إجمالي، MoE) وMaverick (17B نشط، 400B إجمالي). أصبح Llama 4 Scout الآن مستقرًا في مكتبة Ollama (`ollama pull llama4:scout`). تستخدم عائلة Llama 4 بنية مزيج الخبراء (MoE) — إذ يُفعَّل 17B معامل فقط لكل توكن، لكن مع 109B معامل إجمالي يحتاج Scout إلى ~55 GB VRAM عند Q4 (ويلائم 24 GB فقط عند 1.78 بت، ~20 tok/s). ميزتا Scout البارزتان هما نافذة سياقه البالغة 10M توكن ودخله متعدد الوسائط، وليس ملاءمته لعتاد المستهلك. للإعدادات الخفيفة (8 GB RAM)، يبقى Llama 3.2 3B أسهل نموذج أول. توسّعت منظومة Ollama بشكل ملحوظ في أبريل 2026. حقق Kimi K2.6 (Moonshot AI، رخصة Modified MIT، 32B نشط / 1T إجمالي MoE) نتيجة SWE-Bench Pro 58.6، متعادلاً مع GPT-5.5. وLaguna XS 2.1 (من Poolside) هو أحدث منافس للبرمجة الوكيلة، مصمّم خصيصًا لجلسات البرمجة المحلية طويلة الأفق. وحقق Qwen3.8-27B نتيجة 61.7 SWE-bench Pro كأفضل نموذج عام على عتاد المستهلك (يلائم 24 GB عند Q4). ويعمل gpt-oss:20b مفتوح الأوزان من OpenAI (21B إجمالي / 3.6B نشط MoE) في 16 GB بمستوى ~o3-mini مع استدلال قابل للضبط. تضم مكتبة Ollama الآن مئات النماذج المنسّقة، وتُعدّ Laguna XS 2.1 وKimi K2.7 Code أحدث الإضافات منذ تحديث يونيو.',
             'ملاحظة حول الإصدارات: يُعدّ Qwen3.6 وQwen3.8 جيلين أحدث من Qwen على Ollama (qwen3.6:35b بحجم ~24 GB، وqwen3.8:27b بحجم 18 GB)، أما qwen3:30b وqwen3-coder:30b (19 GB لكل منهما) فخياران من الجيل السابق ما زالا يعملان. نموذج Small الحالي من Mistral هو Mistral Small 4، لكن مكتبة Ollama لم تدرجه وقت الفحص، لذا يبقى mistral-small3.1 وmistral-small:24b (Mistral Small 3) نموذجَي Small القابلين للتنزيل هناك.',
@@ -4328,7 +4520,7 @@ schema: {
         visionModels: {
           id: 'vision-models',
           title: 'أي نماذج Ollama تدعم إدخال الصور؟',
-          content: 'اعتبارًا من يوليو 2026، تدعم النماذج التالية على Ollama إدخال الصور (متعدد الوسائط): يدعم Gemma 4 الرؤية واستدعاء الأدوات معًا — وهو فريد بين نماذج الرؤية على Ollama، وأصبح الآن يعمل أسرع بنحو 90% على Apple Silicon بعد تحديث MLX في يوليو.',
+          content: 'تدعم النماذج التالية على Ollama إدخال الصور (متعدد الوسائط): يدعم Gemma 4 الرؤية واستدعاء الأدوات معًا — وهو فريد بين نماذج الرؤية على Ollama، وأصبح الآن يعمل أسرع بنحو 90% على Apple Silicon بعد تحديث MLX في يوليو.',
           rows: [
             { 'Model': '[llama3.2-vision:11b](https://ollama.com/library/llama3.3)', 'RAM': '~8 GB', 'Image Support': 'نعم', 'Ollama Command': 'ollama run llama3.2-vision:11b' },
             { 'Model': '[llama3.2-vision:90b](https://ollama.com/library/llama3.3)', 'RAM': '~55 GB', 'Image Support': 'نعم', 'Ollama Command': 'ollama run llama3.2-vision:90b' },
@@ -4343,7 +4535,7 @@ schema: {
         fullTop10: {
           id: 'full-top-10-comparison',
           title: 'ما هي أفضل 10 نماذج مفتوحة المصدر على Ollama؟',
-          content: 'لا تزال أعداد التنزيلات تميل لصالح Llama 3.x بسبب شيوع الدروس. للمشاريع الجديدة في يوليو 2026، يُفضَّل Qwen3.8-27B (أفضل خيار عام على عتاد المستهلك) وKimi K2.6 أو Laguna XS 2.1 (البرمجة) وgpt-oss:20b وqwen3:30b.',
+          content: 'لا تزال أعداد التنزيلات تميل لصالح Llama 3.x بسبب شيوع الدروس. للمشاريع الجديدة في 2026، يُفضَّل Qwen3.8-27B (أفضل خيار عام على عتاد المستهلك) وKimi K2.6 أو Laguna XS 2.1 (البرمجة) وgpt-oss:20b وqwen3:30b.',
           rows: [
             { '#': '1', 'Model': '[Qwen3.8-27B](https://ollama.com/library/qwen3)', 'Best For': 'أفضل خيار عام على عتاد المستهلك', 'RAM': '24 GB (Q4)', 'HumanEval': '61.7 SWE-bench Pro' },
             { '#': '2', 'Model': '[Kimi K2.6](https://huggingface.co/moonshotai)', 'Best For': 'برمجة متقدمة، MoE (32B/1T)، Modified MIT', 'RAM': 'مكمّم', 'HumanEval': '58.6 SWE-Bench Pro' },
@@ -4358,7 +4550,7 @@ schema: {
           ],
           columns: ['#', 'Model', 'Best For', 'RAM', 'HumanEval'],
           image: '/images/top-open-source-models-ollama-top-models-hero-ar.webp',
-          imageCaption: 'أفضل نماذج Ollama يوليو 2026: Qwen3.8-27B (أفضل خيار عام، 24 GB Q4)، Kimi K2.6، Laguna XS 2.1 (برمجة وكيلة)، gpt-oss:20b. وLlama 4 Scout لسياق 10M توكن (~55 GB).',
+          imageCaption: 'أفضل نماذج Ollama 2026: Qwen3.8-27B (أفضل خيار عام، 24 GB Q4)، Kimi K2.6، Laguna XS 2.1 (برمجة وكيلة)، gpt-oss:20b. وLlama 4 Scout لسياق 10M توكن (~55 GB).',
         },
         howToBrowse: {
           id: 'how-to-browse-ollama-library',
@@ -4443,7 +4635,7 @@ schema: {
             },
             {
               q: 'متى صدر Ollama لأول مرة؟',
-              a: 'نُشر أول إصدار من Ollama، وهو v0.0.1، على GitHub في 8 يوليو 2023، بعد إنشاء المستودع في 26 يونيو 2023 بوقت قصير. وبحلول أكتوبر 2026 وصل المشروع إلى v0.40.22. القائمة الكاملة على github.com/ollama/ollama/releases.',
+              a: 'نُشر أول إصدار من Ollama، وهو v0.0.1، على GitHub في 8 يوليو 2023، بعد إنشاء المستودع في 26 يونيو 2023 بوقت قصير. وبحلول ديسمبر 2026 وصل المشروع إلى v0.40.22. القائمة الكاملة على github.com/ollama/ollama/releases.',
             },
             {
               q: 'كم عدد النماذج في مكتبة Ollama؟',
