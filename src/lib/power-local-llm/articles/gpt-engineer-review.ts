@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-02',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: 'Developers evaluating early full-codebase-generation agents, or researching how the AI coding-agent category evolved',
     primaryTerm: 'GPT Engineer',
@@ -72,7 +72,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Requires an OpenAI API key by default (`OPENAI_API_KEY`), with documented support for custom/local model backends',
           'Official successor pointers from the project itself: [gptengineer.app](https://gptengineer.app) (commercial platform, since rebranded as [Lovable](https://lovable.dev)) for non-CLI users, [Aider](/power-local-llm/aider-review) for CLI users who want a repository that is not archived (last upstream update: ' + upd('aider', 'en') + ')',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -210,7 +210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Avoid GPT Engineer if',
             list: [
               'You want a coding CLI whose repository is not archived — [Aider](/power-local-llm/aider-review) is the alternative GPT Engineer\'s own README recommends (last upstream update: ' + upd('aider', 'en') + ')',
-              'You want an autonomous coding agent that can browse, run, and iterate on code end-to-end in a sandboxed environment — [OpenHands](/power-local-llm/openhands-review) is a maintained open-source option built for that workflow',
+              'You want an autonomous coding agent that can browse, run, and iterate on code end-to-end with optional Docker sandboxing — [OpenHands](/power-local-llm/openhands-review) is a maintained open-source option built for that workflow',
               'You want a hosted, managed version of the same "describe an app, get an app" idea with a supported product behind it — that is what [Lovable](https://lovable.dev) (the rebranded [gptengineer.app](https://gptengineer.app)) is for, as a commercial product outside this review\'s scope',
               'You need any kind of vendor support, security patching, or guaranteed compatibility updates — none of that is available for an archived repository',
             ],
@@ -238,7 +238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', 'Core Job': 'Full-codebase generation from one prompt', 'License': 'MIT', 'Status': 'Archived (read-only)', 'Best For': 'Historical reference, existing forks' },
           { 'Tool': '[Aider](/power-local-llm/aider-review)', 'Core Job': 'Terminal AI pair-programming on existing repos', 'License': 'Apache 2.0', 'Status': 'Not archived (updated ' + upd('aider', 'en') + ')', 'Best For': 'Ongoing coding work in a real repo' },
-          { 'Tool': '[OpenHands](/power-local-llm/openhands-review)', 'Core Job': 'Autonomous coding agent in a sandboxed runtime', 'License': 'MIT', 'Status': 'Not archived (updated ' + upd('openhands', 'en') + ')', 'Best For': 'End-to-end tasks needing code execution' },
+          { 'Tool': '[OpenHands](/power-local-llm/openhands-review)', 'Core Job': 'Autonomous coding agent, Docker sandbox optional', 'License': 'MIT', 'Status': 'Not archived (updated ' + upd('openhands', 'en') + ')', 'Best For': 'End-to-end tasks needing code execution' },
           { 'Tool': '[AutoGPT](/power-local-llm/autogpt-local-review)', 'Core Job': 'General-purpose autonomous agent', 'License': 'MIT (classic) / Polyform Shield (platform)', 'Status': 'Not archived (updated ' + upd('autogpt', 'en') + ')', 'Best For': 'Comparing early-2023 autonomous-agent designs' },
         ],
         note: "This table compares GPT Engineer against coding-agent tools with the closest workflow overlap. It excludes multi-agent orchestration frameworks like [CrewAI](/power-local-llm/crewai-review) or [AutoGen](/power-local-llm/autogen-review), which solve a different problem — coordinating several communicating agents rather than generating a codebase from one prompt.",
@@ -296,7 +296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Aider Review: AI Pair Programming From Your Terminal](/power-local-llm/aider-review) — the CLI that GPT Engineer\'s own README recommends for readers who want a repository that is not archived.',
-          '[OpenHands Review: The Open-Source Answer to Devin](/power-local-llm/openhands-review) — a maintained autonomous coding agent that runs code in a sandboxed environment, for end-to-end tasks beyond one-shot generation.',
+          '[OpenHands Review: The Open-Source Answer to Devin](/power-local-llm/openhands-review) — a maintained autonomous coding agent that runs code on your machine by default (Docker sandbox optional), for end-to-end tasks beyond one-shot generation.',
           '[AutoGPT Review 2026: Classic Agent vs. Hosted Platform](/power-local-llm/autogpt-local-review) — another early-2023 autonomous-agent project, useful for comparing how different pioneers of the category have (or haven\'t) kept developing.',
           '[CAMEL Review: Features, Role-Playing, Alternatives](/power-local-llm/camel-review) — an actively maintained multi-agent framework, for teams that need two or more agents collaborating rather than one-shot codebase generation.',
           '[Local LLM Software Directory](/directory) — the full catalog of local AI tools this article belongs to, including where GPT Engineer fits among coding and agent tools.',
@@ -311,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler, die frühe Tools zur vollständigen Codebasis-Generierung bewerten oder erforschen, wie sich die Kategorie der KI-Coding-Agenten entwickelt hat',
     primaryTerm: 'GPT Engineer',
@@ -341,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Standardmäßig ist ein OpenAI-API-Schlüssel erforderlich (`OPENAI_API_KEY`), mit dokumentierter Unterstützung für benutzerdefinierte/lokale Modell-Backends',
           'Offizielle Nachfolgehinweise des Projekts selbst: [gptengineer.app](https://gptengineer.app) (kommerzielle Plattform, inzwischen in [Lovable](https://lovable.dev) umbenannt) für Nicht-CLI-Nutzer, [Aider](/de/power-local-llm/aider-review) für CLI-Nutzer, die ein nicht archiviertes Repository wünschen (letzte Aktualisierung des Projekts: ' + upd('aider', 'de') + ')',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -479,7 +479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Meiden Sie GPT Engineer, wenn',
             list: [
               'Sie ein Coding-CLI mit nicht archiviertem Repository möchten — [Aider](/de/power-local-llm/aider-review) ist die Alternative, die GPT Engineers eigene README empfiehlt (letzte Aktualisierung des Projekts: ' + upd('aider', 'de') + ')',
-              'Sie einen autonomen Coding-Agenten möchten, der Code in einer sandboxed Umgebung durchgängig durchsuchen, ausführen und iterieren kann — [OpenHands](/de/power-local-llm/openhands-review) ist eine gepflegte quelloffene Option für genau diesen Workflow',
+              'Sie einen autonomen Coding-Agenten möchten, der Code durchgängig durchsuchen, ausführen und iterieren kann, optional in einer Docker-Sandbox — [OpenHands](/de/power-local-llm/openhands-review) ist eine gepflegte quelloffene Option für genau diesen Workflow',
               'Sie eine gehostete, verwaltete Version derselben "App beschreiben, App erhalten"-Idee mit einem unterstützten Produkt dahinter möchten — dafür steht [Lovable](https://lovable.dev) (das umbenannte [gptengineer.app](https://gptengineer.app)) als kommerzielles Produkt außerhalb des Umfangs dieser Bewertung',
               'Sie irgendeine Form von Herstellersupport, Sicherheitspatches oder garantierten Kompatibilitäts-Updates benötigen — nichts davon ist für ein archiviertes Repository verfügbar',
             ],
@@ -507,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', 'Kernaufgabe': 'Vollständige Codebasis-Generierung aus einer Prompt', 'Lizenz': 'MIT', 'Status': 'Archiviert (nur lesbar)', 'Am besten für': 'Historische Referenz, bestehende Forks' },
           { 'Tool': '[Aider](/de/power-local-llm/aider-review)', 'Kernaufgabe': 'KI-Pair-Programming im Terminal an bestehenden Repos', 'Lizenz': 'Apache 2.0', 'Status': 'Nicht archiviert (Update ' + upd('aider', 'de') + ')', 'Am besten für': 'Laufende Coding-Arbeit in einem echten Repo' },
-          { 'Tool': '[OpenHands](/de/power-local-llm/openhands-review)', 'Kernaufgabe': 'Autonomer Coding-Agent in sandboxed Laufzeitumgebung', 'Lizenz': 'MIT', 'Status': 'Nicht archiviert (Update ' + upd('openhands', 'de') + ')', 'Am besten für': 'Durchgängige Aufgaben mit Code-Ausführung' },
+          { 'Tool': '[OpenHands](/de/power-local-llm/openhands-review)', 'Kernaufgabe': 'Autonomer Coding-Agent, Docker-Sandbox optional', 'Lizenz': 'MIT', 'Status': 'Nicht archiviert (Update ' + upd('openhands', 'de') + ')', 'Am besten für': 'Durchgängige Aufgaben mit Code-Ausführung' },
           { 'Tool': '[AutoGPT](/de/power-local-llm/autogpt-local-review)', 'Kernaufgabe': 'Universeller autonomer Agent', 'Lizenz': 'MIT (klassisch) / Polyform Shield (Plattform)', 'Status': 'Nicht archiviert (Update ' + upd('autogpt', 'de') + ')', 'Am besten für': 'Vergleich früher Autonomer-Agenten-Designs von 2023' },
         ],
         note: "Diese Tabelle vergleicht GPT Engineer mit Coding-Agenten-Tools mit der größten Workflow-Überschneidung. Sie schließt Multi-Agent-Orchestrierungs-Frameworks wie [CrewAI](/de/power-local-llm/crewai-review) oder [AutoGen](/de/power-local-llm/autogen-review) aus, die ein anderes Problem lösen — die Koordination mehrerer kommunizierender Agenten statt der Generierung einer Codebasis aus einer Prompt.",
@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Aider Review: KI-Pair-Programming im Terminal](/de/power-local-llm/aider-review) — die CLI, die GPT Engineers eigene README für Leser empfiehlt, die ein nicht archiviertes Repository möchten.',
-          '[OpenHands Review: Die quelloffene Antwort auf Devin](/de/power-local-llm/openhands-review) — ein gepflegter autonomer Coding-Agent, der Code in sandboxed Umgebung ausführt, für durchgängige Aufgaben über einmalige Generierung hinaus.',
+          '[OpenHands Review: Die quelloffene Antwort auf Devin](/de/power-local-llm/openhands-review) — ein gepflegter autonomer Coding-Agent, der Code standardmäßig auf Ihrem Rechner ausführt (Docker-Sandbox optional), für durchgängige Aufgaben über einmalige Generierung hinaus.',
           '[AutoGPT Review 2026: Klassischer Agent vs. gehostete Plattform](/de/power-local-llm/autogpt-local-review) — ein weiteres Projekt eines autonomen Agenten aus früh-2023, nützlich zum Vergleich, wie unterschiedlich Pioniere dieser Kategorie weiterentwickelt wurden (oder nicht).',
           '[CAMEL Review: Funktionen, Role-Playing, Alternativen](/de/power-local-llm/camel-review) — ein aktiv gepflegtes Multi-Agent-Framework, für Teams, die zwei oder mehr zusammenarbeitende Agenten statt einmaliger Codebasis-Generierung benötigen.',
           '[Local LLM Software Directory](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich der Einordnung von GPT Engineer unter Coding- und Agenten-Tools.',
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs évaluant les premiers agents de génération de code complet, ou étudiant l\'évolution de la catégorie des agents de codage IA',
     primaryTerm: 'GPT Engineer',
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nécessite une clé API OpenAI par défaut (`OPENAI_API_KEY`), avec une prise en charge documentée de backends de modèles personnalisés/locaux',
           'Pointeurs officiels vers des successeurs, fournis par le projet lui-même : [gptengineer.app](https://gptengineer.app) (plateforme commerciale, depuis renommée [Lovable](https://lovable.dev)) pour les non-utilisateurs de CLI, [Aider](/fr/power-local-llm/aider-review) pour les utilisateurs de CLI voulant un dépôt non archivé (dernière mise à jour du projet : ' + upd('aider', 'fr') + ')',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -748,7 +748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Évitez GPT Engineer si',
             list: [
               'Vous voulez une CLI de codage dont le dépôt n\'est pas archivé — [Aider](/fr/power-local-llm/aider-review) est l\'alternative que le propre README de GPT Engineer recommande (dernière mise à jour du projet : ' + upd('aider', 'fr') + ')',
-              'Vous voulez un agent de codage autonome capable de naviguer, exécuter et itérer sur du code de bout en bout dans un environnement sandboxé — [OpenHands](/fr/power-local-llm/openhands-review) est une option open source maintenue conçue pour ce workflow',
+              'Vous voulez un agent de codage autonome capable de naviguer, exécuter et itérer sur du code de bout en bout, avec un bac à sable Docker facultatif — [OpenHands](/fr/power-local-llm/openhands-review) est une option open source maintenue conçue pour ce workflow',
               'Vous voulez une version hébergée et gérée de la même idée "décrivez une app, obtenez une app" avec un produit supporté derrière — c\'est le rôle de [Lovable](https://lovable.dev) (le [gptengineer.app](https://gptengineer.app) renommé), un produit commercial hors du périmètre de cette évaluation',
               'Vous avez besoin d\'un quelconque support fournisseur, de correctifs de sécurité ou de mises à jour de compatibilité garanties — rien de tout cela n\'est disponible pour un dépôt archivé',
             ],
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Outil': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', 'Rôle principal': 'Génération de base de code complète à partir d\'un prompt', 'Licence': 'MIT', 'Statut': 'Archivé (lecture seule)', 'Idéal pour': 'Référence historique, forks existants' },
           { 'Outil': '[Aider](/fr/power-local-llm/aider-review)', 'Rôle principal': 'Pair-programming IA en terminal sur des dépôts existants', 'Licence': 'Apache 2.0', 'Statut': 'Non archivé (mis à jour le ' + upd('aider', 'fr') + ')', 'Idéal pour': 'Travail de codage continu dans un vrai dépôt' },
-          { 'Outil': '[OpenHands](/fr/power-local-llm/openhands-review)', 'Rôle principal': 'Agent de codage autonome en environnement sandboxé', 'Licence': 'MIT', 'Statut': 'Non archivé (mis à jour le ' + upd('openhands', 'fr') + ')', 'Idéal pour': 'Tâches de bout en bout nécessitant l\'exécution de code' },
+          { 'Outil': '[OpenHands](/fr/power-local-llm/openhands-review)', 'Rôle principal': 'Agent de codage autonome, bac à sable Docker facultatif', 'Licence': 'MIT', 'Statut': 'Non archivé (mis à jour le ' + upd('openhands', 'fr') + ')', 'Idéal pour': 'Tâches de bout en bout nécessitant l\'exécution de code' },
           { 'Outil': '[AutoGPT](/fr/power-local-llm/autogpt-local-review)', 'Rôle principal': 'Agent autonome généraliste', 'Licence': 'MIT (classique) / Polyform Shield (plateforme)', 'Statut': 'Non archivé (mis à jour le ' + upd('autogpt', 'fr') + ')', 'Idéal pour': 'Comparer les premiers designs d\'agents autonomes de 2023' },
         ],
         note: "Ce tableau compare GPT Engineer à des outils d'agents de codage ayant le plus de recouvrement fonctionnel. Il exclut les frameworks d'orchestration multi-agents comme [CrewAI](/fr/power-local-llm/crewai-review) ou [AutoGen](/fr/power-local-llm/autogen-review), qui résolvent un problème différent — coordonner plusieurs agents communicants plutôt que générer une base de code à partir d'un prompt.",
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Avis Aider : pair-programming IA depuis votre terminal](/fr/power-local-llm/aider-review) — la CLI que le propre README de GPT Engineer recommande aux lecteurs voulant un dépôt non archivé.',
-          '[Avis OpenHands : la réponse open source à Devin](/fr/power-local-llm/openhands-review) — un agent de codage autonome maintenu qui exécute du code dans un environnement sandboxé, pour des tâches de bout en bout au-delà de la génération ponctuelle.',
+          '[Avis OpenHands : la réponse open source à Devin](/fr/power-local-llm/openhands-review) — un agent de codage autonome maintenu qui exécute par défaut le code sur votre machine (bac à sable Docker facultatif), pour des tâches de bout en bout au-delà de la génération ponctuelle.',
           '[Avis AutoGPT 2026 : agent classique vs plateforme hébergée](/fr/power-local-llm/autogpt-local-review) — un autre projet d\'agent autonome de début 2023, utile pour comparer comment différents pionniers de la catégorie ont (ou non) continué à se développer.',
           '[Avis CAMEL : fonctionnalités, jeu de rôle, alternatives](/fr/power-local-llm/camel-review) — un framework multi-agent activement maintenu, pour les équipes ayant besoin de deux agents ou plus collaborant plutôt que d\'une génération ponctuelle de base de code.',
           '[Local LLM Software Directory](/fr/directory) — le catalogue complet des outils d\'IA locale auquel cet article appartient, y compris la place de GPT Engineer parmi les outils de codage et d\'agents.',
@@ -849,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores que evalúan los primeros agentes de generación de código completo, o que investigan cómo evolucionó la categoría de agentes de codificación con IA',
     primaryTerm: 'GPT Engineer',
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Requiere una clave de API de OpenAI por defecto (`OPENAI_API_KEY`), con soporte documentado para backends de modelos personalizados/locales',
           'Indicaciones oficiales de sucesores del propio proyecto: [gptengineer.app](https://gptengineer.app) (plataforma comercial, renombrada desde entonces como [Lovable](https://lovable.dev)) para usuarios sin CLI, [Aider](/es/power-local-llm/aider-review) para usuarios de CLI que quieren un repositorio no archivado (última actualización del proyecto: ' + upd('aider', 'es') + ')',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1017,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Evita GPT Engineer si',
             list: [
               'Quieres una CLI de codificación cuyo repositorio no esté archivado — [Aider](/es/power-local-llm/aider-review) es la alternativa que el propio README de GPT Engineer recomienda (última actualización del proyecto: ' + upd('aider', 'es') + ')',
-              'Quieres un agente de codificación autónomo capaz de navegar, ejecutar e iterar sobre código de extremo a extremo en un entorno sandboxed — [OpenHands](/es/power-local-llm/openhands-review) es una opción de código abierto mantenida, diseñada para ese flujo de trabajo',
+              'Quieres un agente de codificación autónomo capaz de navegar, ejecutar e iterar sobre código de extremo a extremo, con sandbox de Docker opcional — [OpenHands](/es/power-local-llm/openhands-review) es una opción de código abierto mantenida, diseñada para ese flujo de trabajo',
               'Quieres una versión alojada y gestionada de la misma idea de "describe una app, obtén una app" con un producto soportado detrás — para eso está [Lovable](https://lovable.dev) (el [gptengineer.app](https://gptengineer.app) renombrado), un producto comercial fuera del alcance de esta evaluación',
               'Necesitas algún tipo de soporte del proveedor, parches de seguridad o actualizaciones de compatibilidad garantizadas — nada de eso está disponible para un repositorio archivado',
             ],
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Herramienta': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', 'Función principal': 'Generación de base de código completa desde un prompt', 'Licencia': 'MIT', 'Estado': 'Archivado (solo lectura)', 'Ideal para': 'Referencia histórica, forks existentes' },
           { 'Herramienta': '[Aider](/es/power-local-llm/aider-review)', 'Función principal': 'Programación en pareja con IA en terminal sobre repos existentes', 'Licencia': 'Apache 2.0', 'Estado': 'No archivado (actualizado el ' + upd('aider', 'es') + ')', 'Ideal para': 'Trabajo de codificación continuo en un repo real' },
-          { 'Herramienta': '[OpenHands](/es/power-local-llm/openhands-review)', 'Función principal': 'Agente de codificación autónomo en un entorno sandboxed', 'Licencia': 'MIT', 'Estado': 'No archivado (actualizado el ' + upd('openhands', 'es') + ')', 'Ideal para': 'Tareas de extremo a extremo que requieren ejecución de código' },
+          { 'Herramienta': '[OpenHands](/es/power-local-llm/openhands-review)', 'Función principal': 'Agente de codificación autónomo, sandbox de Docker opcional', 'Licencia': 'MIT', 'Estado': 'No archivado (actualizado el ' + upd('openhands', 'es') + ')', 'Ideal para': 'Tareas de extremo a extremo que requieren ejecución de código' },
           { 'Herramienta': '[AutoGPT](/es/power-local-llm/autogpt-local-review)', 'Función principal': 'Agente autónomo de propósito general', 'Licencia': 'MIT (clásico) / Polyform Shield (plataforma)', 'Estado': 'No archivado (actualizado el ' + upd('autogpt', 'es') + ')', 'Ideal para': 'Comparar los primeros diseños de agentes autónomos de 2023' },
         ],
         note: "Esta tabla compara GPT Engineer con herramientas de agentes de codificación con el mayor solapamiento de flujo de trabajo. Excluye frameworks de orquestación multiagente como [CrewAI](/es/power-local-llm/crewai-review) o [AutoGen](/es/power-local-llm/autogen-review), que resuelven un problema distinto — coordinar varios agentes comunicantes en lugar de generar una base de código a partir de un prompt.",
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Reseña de Aider: programación en pareja con IA desde tu terminal](/es/power-local-llm/aider-review) — la CLI que el propio README de GPT Engineer recomienda a lectores que quieran un repositorio no archivado.',
-          '[Reseña de OpenHands: la respuesta de código abierto a Devin](/es/power-local-llm/openhands-review) — un agente de codificación autónomo mantenido que ejecuta código en un entorno sandboxed, para tareas de extremo a extremo más allá de la generación puntual.',
+          '[Reseña de OpenHands: la respuesta de código abierto a Devin](/es/power-local-llm/openhands-review) — un agente de codificación autónomo mantenido que por defecto ejecuta código en tu equipo (sandbox de Docker opcional), para tareas de extremo a extremo más allá de la generación puntual.',
           '[Reseña de AutoGPT 2026: agente clásico vs. plataforma alojada](/es/power-local-llm/autogpt-local-review) — otro proyecto de agente autónomo de principios de 2023, útil para comparar cómo distintos pioneros de la categoría han (o no) seguido desarrollándose.',
           '[Reseña de CAMEL: funciones, juego de roles, alternativas](/es/power-local-llm/camel-review) — un framework multiagente activamente mantenido, para equipos que necesitan dos o más agentes colaborando en lugar de generación puntual de una base de código.',
           '[Local LLM Software Directory](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluyendo dónde encaja GPT Engineer entre herramientas de codificación y agentes.',
@@ -1118,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores avaliando os primeiros agentes de geração completa de código, ou pesquisando como a categoria de agentes de codificação com IA evoluiu',
     primaryTerm: 'GPT Engineer',
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Requer uma chave de API da OpenAI por padrão (`OPENAI_API_KEY`), com suporte documentado a backends de modelos personalizados/locais',
           'Indicações oficiais de sucessores do próprio projeto: [gptengineer.app](https://gptengineer.app) (plataforma comercial, renomeada desde então como [Lovable](https://lovable.dev)) para usuários sem CLI, [Aider](/pt/power-local-llm/aider-review) para usuários de CLI que querem um repositório não arquivado (última atualização do projeto: ' + upd('aider', 'pt') + ')',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1286,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Evite o GPT Engineer se',
             list: [
               'Você quer uma CLI de codificação com repositório não arquivado — [Aider](/pt/power-local-llm/aider-review) é a alternativa que o próprio README do GPT Engineer recomenda (última atualização do projeto: ' + upd('aider', 'pt') + ')',
-              'Você quer um agente de codificação autônomo capaz de navegar, executar e iterar sobre código de ponta a ponta em um ambiente isolado — [OpenHands](/pt/power-local-llm/openhands-review) é uma opção de código aberto mantida, projetada para esse fluxo de trabalho',
+              'Você quer um agente de codificação autônomo capaz de navegar, executar e iterar sobre código de ponta a ponta, com sandbox Docker opcional — [OpenHands](/pt/power-local-llm/openhands-review) é uma opção de código aberto mantida, projetada para esse fluxo de trabalho',
               'Você quer uma versão hospedada e gerenciada da mesma ideia "descreva um app, obtenha um app" com um produto suportado por trás — é para isso que existe o [Lovable](https://lovable.dev) (o [gptengineer.app](https://gptengineer.app) renomeado), um produto comercial fora do escopo desta avaliação',
               'Você precisa de algum tipo de suporte de fornecedor, patches de segurança ou atualizações de compatibilidade garantidas — nada disso está disponível para um repositório arquivado',
             ],
@@ -1314,7 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Ferramenta': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', 'Função principal': 'Geração de base de código completa a partir de um prompt', 'Licença': 'MIT', 'Status': 'Arquivado (somente leitura)', 'Melhor para': 'Referência histórica, forks existentes' },
           { 'Ferramenta': '[Aider](/pt/power-local-llm/aider-review)', 'Função principal': 'Programação em par com IA no terminal em repositórios existentes', 'Licença': 'Apache 2.0', 'Status': 'Não arquivado (atualizado em ' + upd('aider', 'pt') + ')', 'Melhor para': 'Trabalho de codificação contínuo em um repositório real' },
-          { 'Ferramenta': '[OpenHands](/pt/power-local-llm/openhands-review)', 'Função principal': 'Agente de codificação autônomo em ambiente isolado', 'Licença': 'MIT', 'Status': 'Não arquivado (atualizado em ' + upd('openhands', 'pt') + ')', 'Melhor para': 'Tarefas de ponta a ponta que exigem execução de código' },
+          { 'Ferramenta': '[OpenHands](/pt/power-local-llm/openhands-review)', 'Função principal': 'Agente de codificação autônomo, sandbox Docker opcional', 'Licença': 'MIT', 'Status': 'Não arquivado (atualizado em ' + upd('openhands', 'pt') + ')', 'Melhor para': 'Tarefas de ponta a ponta que exigem execução de código' },
           { 'Ferramenta': '[AutoGPT](/pt/power-local-llm/autogpt-local-review)', 'Função principal': 'Agente autônomo de uso geral', 'Licença': 'MIT (clássico) / Polyform Shield (plataforma)', 'Status': 'Não arquivado (atualizado em ' + upd('autogpt', 'pt') + ')', 'Melhor para': 'Comparar os primeiros designs de agentes autônomos de 2023' },
         ],
         note: "Esta tabela compara o GPT Engineer com ferramentas de agentes de codificação com a maior sobreposição de fluxo de trabalho. Exclui frameworks de orquestração multiagente como [CrewAI](/pt/power-local-llm/crewai-review) ou [AutoGen](/pt/power-local-llm/autogen-review), que resolvem um problema diferente — coordenar vários agentes comunicantes em vez de gerar uma base de código a partir de um prompt.",
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Análise do Aider: programação em par com IA a partir do terminal](/pt/power-local-llm/aider-review) — a CLI que o próprio README do GPT Engineer recomenda a leitores que querem um repositório não arquivado.',
-          '[Análise do OpenHands: a resposta de código aberto ao Devin](/pt/power-local-llm/openhands-review) — um agente de codificação autônomo mantido que executa código em ambiente isolado, para tarefas de ponta a ponta além da geração pontual.',
+          '[Análise do OpenHands: a resposta de código aberto ao Devin](/pt/power-local-llm/openhands-review) — um agente de codificação autônomo mantido que por padrão executa código na sua máquina (sandbox Docker opcional), para tarefas de ponta a ponta além da geração pontual.',
           '[Análise do AutoGPT 2026: agente clássico vs. plataforma hospedada](/pt/power-local-llm/autogpt-local-review) — outro projeto de agente autônomo do início de 2023, útil para comparar como diferentes pioneiros da categoria continuaram (ou não) a se desenvolver.',
           '[Análise do CAMEL: recursos, role-playing, alternativas](/pt/power-local-llm/camel-review) — um framework multiagente ativamente mantido, para equipes que precisam de dois ou mais agentes colaborando em vez de geração pontual de base de código.',
           '[Local LLM Software Directory](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo onde o GPT Engineer se encaixa entre ferramentas de codificação e agentes.',
@@ -1387,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: '初期のフルコードベース生成エージェントを評価する、またはAIコーディングエージェントというカテゴリーがどう変化したかを調べる開発者',
     primaryTerm: 'GPT Engineer',
@@ -1417,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'デフォルトでOpenAI APIキー（`OPENAI_API_KEY`）が必要。カスタム/ローカルモデルバックエンドのサポートもドキュメント化されている',
           'プロジェクト自身が示す公式の後継先：CLI以外のユーザー向けには[gptengineer.app](https://gptengineer.app)（商用プラットフォーム、その後[Lovable](https://lovable.dev)に改称）、アーカイブされていないリポジトリを求めるCLIユーザー向けには[Aider](/ja/power-local-llm/aider-review)（プロジェクトの最終更新：' + upd('aider', 'ja') + '）',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1555,7 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'GPT Engineerを避けるべき場合',
             list: [
               'リポジトリがアーカイブされていないコーディングCLIが欲しい場合 — [Aider](/ja/power-local-llm/aider-review)はGPT Engineer自身のREADMEが推奨する代替である（プロジェクトの最終更新：' + upd('aider', 'ja') + '）',
-              'サンドボックス環境の中でコードを一気通貫で閲覧・実行・反復できる自律型コーディングエージェントが欲しい場合 — [OpenHands](/ja/power-local-llm/openhands-review)はそのワークフロー向けに構築された、保守されているオープンソースの選択肢である',
+              'コードを一気通貫で閲覧・実行・反復でき、Dockerサンドボックスも任意で使える自律型コーディングエージェントが欲しい場合 — [OpenHands](/ja/power-local-llm/openhands-review)はそのワークフロー向けに構築された、保守されているオープンソースの選択肢である',
               '同じ「アプリを説明すればアプリが得られる」というアイデアの、サポート付き製品を伴うホスト型のマネージド版が欲しい場合 — それが[Lovable](https://lovable.dev)（改称後の[gptengineer.app](https://gptengineer.app)）の役割であり、本レビューの対象外である商用製品である',
               'ベンダーサポート、セキュリティパッチ、互換性更新の保証など、いかなる種類のものも必要とする場合 — アーカイブされたリポジトリではそのいずれも利用できない',
             ],
@@ -1583,7 +1583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'ツール': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', '主な役割': '単一プロンプトからのフルコードベース生成', 'ライセンス': 'MIT', 'ステータス': 'アーカイブ済み（読み取り専用）', '最適な用途': '歴史的参考資料、既存フォーク' },
           { 'ツール': '[Aider](/ja/power-local-llm/aider-review)', '主な役割': '既存リポジトリでのターミナルAIペアプログラミング', 'ライセンス': 'Apache 2.0', 'ステータス': 'アーカイブされていない（' + upd('aider', 'ja') + '更新）', '最適な用途': '実際のリポジトリでの継続的なコーディング作業' },
-          { 'ツール': '[OpenHands](/ja/power-local-llm/openhands-review)', '主な役割': 'サンドボックス実行環境内の自律型コーディングエージェント', 'ライセンス': 'MIT', 'ステータス': 'アーカイブされていない（' + upd('openhands', 'ja') + '更新）', '最適な用途': 'コード実行が必要な一気通貫タスク' },
+          { 'ツール': '[OpenHands](/ja/power-local-llm/openhands-review)', '主な役割': '自律型コーディングエージェント（Docker隔離は任意）', 'ライセンス': 'MIT', 'ステータス': 'アーカイブされていない（' + upd('openhands', 'ja') + '更新）', '最適な用途': 'コード実行が必要な一気通貫タスク' },
           { 'ツール': '[AutoGPT](/ja/power-local-llm/autogpt-local-review)', '主な役割': '汎用自律型エージェント', 'ライセンス': 'MIT（クラシック）/ Polyform Shield（プラットフォーム）', 'ステータス': 'アーカイブされていない（' + upd('autogpt', 'ja') + '更新）', '最適な用途': '2023年初期の自律型エージェント設計の比較' },
         ],
         note: "この表は、ワークフローの重なりが最も大きいコーディングエージェントツールとGPT Engineerを比較している。[CrewAI](/ja/power-local-llm/crewai-review)や[AutoGen](/ja/power-local-llm/autogen-review)のようなマルチエージェントオーケストレーションフレームワークは対象外である。これらは単一プロンプトからコードベースを生成するのではなく、複数の通信し合うエージェントを調整するという異なる問題を解決している。",
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[Aiderレビュー：ターミナルから行うAIペアプログラミング](/ja/power-local-llm/aider-review) — アーカイブされていないリポジトリを求める読者にGPT Engineer自身のREADMEが推奨するCLI。',
-          '[OpenHandsレビュー：Devinへのオープンソースの回答](/ja/power-local-llm/openhands-review) — サンドボックス環境でコードを実行する、保守されている自律型コーディングエージェント。一度きりの生成を超えた一気通貫タスク向け。',
+          '[OpenHandsレビュー：Devinへのオープンソースの回答](/ja/power-local-llm/openhands-review) — デフォルトではPC上でコードを実行する（Dockerサンドボックスは任意）、保守されている自律型コーディングエージェント。一度きりの生成を超えた一気通貫タスク向け。',
           '[AutoGPTレビュー2026：クラシックエージェント vs. ホスト型プラットフォーム](/ja/power-local-llm/autogpt-local-review) — もう1つの2023年初期の自律型エージェントプロジェクトで、このカテゴリーの各パイオニアがどのように発展し続けたか（あるいは続けなかったか）を比較するのに役立つ。',
           '[CAMELレビュー：機能、ロールプレイ、代替案](/ja/power-local-llm/camel-review) — 一度きりのコードベース生成ではなく、2つ以上のエージェントが協働する必要があるチーム向けの、能動的に保守されているマルチエージェントフレームワーク。',
           '[Local LLM Software Directory](/ja/directory) — 本記事が属するローカルAIツールの完全なカタログ。コーディング・エージェントツールの中でGPT Engineerがどこに位置するかも含む。',
@@ -1656,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: '正在评估早期全代码库生成智能体、或研究AI编码智能体这一类别如何演变的开发者',
     primaryTerm: 'GPT Engineer',
@@ -1686,7 +1686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '默认需要一个OpenAI API密钥（`OPENAI_API_KEY`），并有文档说明支持自定义/本地模型后端',
           '项目自身给出的官方继任者指引：面向非CLI用户的[gptengineer.app](https://gptengineer.app)（商业平台，后来更名为[Lovable](https://lovable.dev)），面向希望使用未归档仓库的CLI用户的[Aider](/zh/power-local-llm/aider-review)（项目最近一次更新：' + upd('aider', 'zh') + '）',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1824,7 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '在以下情况下应避免使用GPT Engineer',
             list: [
               '你想要一个仓库未归档的编码CLI——[Aider](/zh/power-local-llm/aider-review)是GPT Engineer自身README所推荐的替代方案（项目最近一次更新：' + upd('aider', 'zh') + '）',
-              '你想要一个能在沙箱环境中端到端浏览、运行并迭代代码的自主编码智能体——[OpenHands](/zh/power-local-llm/openhands-review)是为该工作流程构建、并持续维护的开源选择',
+              '你想要一个能端到端浏览、运行并迭代代码（Docker沙箱可选）的自主编码智能体——[OpenHands](/zh/power-local-llm/openhands-review)是为该工作流程构建、并持续维护的开源选择',
               '你想要同样"描述一个应用、获得一个应用"理念的托管式、有产品支持的版本——这正是[Lovable](https://lovable.dev)（更名后的[gptengineer.app](https://gptengineer.app)）的定位，它是不在本评测范围内的商业产品',
               '你需要任何形式的厂商支持、安全补丁或有保障的兼容性更新——已归档的仓库无法提供其中任何一项',
             ],
@@ -1852,7 +1852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '工具': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', '核心作用': '根据单个提示生成完整代码库', '许可证': 'MIT', '状态': '已归档（只读）', '最适合': '历史参考、现有复刻分支' },
           { '工具': '[Aider](/zh/power-local-llm/aider-review)', '核心作用': '在现有仓库上进行终端AI结对编程', '许可证': 'Apache 2.0', '状态': '未归档（' + upd('aider', 'zh') + '更新）', '最适合': '在真实仓库中持续开展编码工作' },
-          { '工具': '[OpenHands](/zh/power-local-llm/openhands-review)', '核心作用': '沙箱运行环境中的自主编码智能体', '许可证': 'MIT', '状态': '未归档（' + upd('openhands', 'zh') + '更新）', '最适合': '需要执行代码的端到端任务' },
+          { '工具': '[OpenHands](/zh/power-local-llm/openhands-review)', '核心作用': '自主编码智能体（Docker沙箱可选）', '许可证': 'MIT', '状态': '未归档（' + upd('openhands', 'zh') + '更新）', '最适合': '需要执行代码的端到端任务' },
           { '工具': '[AutoGPT](/zh/power-local-llm/autogpt-local-review)', '核心作用': '通用自主智能体', '许可证': 'MIT（经典版）/ Polyform Shield（平台）', '状态': '未归档（' + upd('autogpt', 'zh') + '更新）', '最适合': '比较2023年早期的自主智能体设计' },
         ],
         note: "本表将GPT Engineer与工作流程重叠度最高的编码智能体工具进行比较，不包括[CrewAI](/zh/power-local-llm/crewai-review)或[AutoGen](/zh/power-local-llm/autogen-review)等多智能体编排框架——它们解决的是不同的问题：协调多个相互通信的智能体，而非根据一个提示生成代码库。",
@@ -1910,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Aider评测：在终端中进行AI结对编程](/zh/power-local-llm/aider-review) — GPT Engineer自身README向希望使用未归档仓库的读者推荐的CLI。',
-          '[OpenHands评测：Devin的开源回应](/zh/power-local-llm/openhands-review) — 一款持续维护、在沙箱环境中运行代码的自主编码智能体，适用于超越一次性生成的端到端任务。',
+          '[OpenHands评测：Devin的开源回应](/zh/power-local-llm/openhands-review) — 一款持续维护、默认在本机运行代码（Docker沙箱可选）的自主编码智能体，适用于超越一次性生成的端到端任务。',
           '[AutoGPT评测2026：经典智能体与托管平台对比](/zh/power-local-llm/autogpt-local-review) — 另一个2023年早期的自主智能体项目，有助于比较该类别的不同先驱者是否（以及如何）继续发展。',
           '[CAMEL评测：功能、角色扮演、替代方案](/zh/power-local-llm/camel-review) — 一款积极维护的多智能体框架，适合需要两个或更多智能体协作、而非一次性代码库生成的团队。',
           '[Local LLM Software Directory](/zh/directory) — 本文所属的本地AI工具完整目录，其中包含GPT Engineer在编码和智能体工具中的定位。',
@@ -1925,7 +1925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: 'مطورون يقيّمون عملاء التوليد الكامل للأكواد المبكرة، أو يبحثون في كيفية تطور فئة عملاء البرمجة بالذكاء الاصطناعي',
     primaryTerm: 'GPT Engineer',
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يتطلب مفتاح API من OpenAI افتراضيًا (`OPENAI_API_KEY`)، مع دعم موثّق لخلفيات نماذج مخصصة/محلية',
           'إشارات رسمية من المشروع نفسه للبدائل الخلَف: [gptengineer.app](https://gptengineer.app) (منصة تجارية، أُعيدت تسميتها لاحقًا إلى [Lovable](https://lovable.dev)) لمستخدمي غير سطر الأوامر، و[Aider](/ar/power-local-llm/aider-review) لمستخدمي سطر الأوامر الراغبين في مستودع غير مؤرشف (آخر تحديث للمشروع: ' + upd('aider', 'ar') + ')',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2093,7 +2093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'تجنّب GPT Engineer إذا',
             list: [
               'كنت تريد واجهة سطر أوامر للبرمجة مستودعها غير مؤرشف — [Aider](/ar/power-local-llm/aider-review) هو البديل الذي يوصي به ملف README الخاص بـ GPT Engineer نفسه (آخر تحديث للمشروع: ' + upd('aider', 'ar') + ')',
-              'كنت تريد عميل برمجة مستقلاً قادرًا على تصفح وتشغيل وتكرار الكود من البداية إلى النهاية في بيئة معزولة — [OpenHands](/ar/power-local-llm/openhands-review) خيار مفتوح المصدر مُصان مصمم لسير العمل هذا',
+              'كنت تريد عميل برمجة مستقلاً قادرًا على تصفح وتشغيل وتكرار الكود من البداية إلى النهاية، مع عزل Docker اختياري — [OpenHands](/ar/power-local-llm/openhands-review) خيار مفتوح المصدر مُصان مصمم لسير العمل هذا',
               'كنت تريد نسخة مُستضافة ومُدارة من نفس فكرة «صِف تطبيقًا، احصل على تطبيق» مدعومة بمنتج مدعوم — هذا هو دور [Lovable](https://lovable.dev) ([gptengineer.app](https://gptengineer.app) بعد إعادة تسميته)، وهو منتج تجاري خارج نطاق هذه المراجعة',
               'كنت بحاجة إلى أي نوع من دعم المورّد أو تصحيحات الأمان أو تحديثات التوافق المضمونة — لا شيء من ذلك متاح لمستودع مؤرشف',
             ],
@@ -2121,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الأداة': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', 'الوظيفة الأساسية': 'توليد قاعدة كود كاملة من تعليمة واحدة', 'الترخيص': 'MIT', 'الحالة': 'مؤرشف (للقراءة فقط)', 'الأنسب لـ': 'مرجع تاريخي، فروع موجودة' },
           { 'الأداة': '[Aider](/ar/power-local-llm/aider-review)', 'الوظيفة الأساسية': 'برمجة زوجية بالذكاء الاصطناعي عبر الطرفية على مستودعات موجودة', 'الترخيص': 'Apache 2.0', 'الحالة': 'غير مؤرشف (تحديث ' + upd('aider', 'ar') + ')', 'الأنسب لـ': 'عمل برمجي مستمر في مستودع حقيقي' },
-          { 'الأداة': '[OpenHands](/ar/power-local-llm/openhands-review)', 'الوظيفة الأساسية': 'عميل برمجة مستقل في بيئة تشغيل معزولة', 'الترخيص': 'MIT', 'الحالة': 'غير مؤرشف (تحديث ' + upd('openhands', 'ar') + ')', 'الأنسب لـ': 'مهام شاملة تحتاج إلى تنفيذ الكود' },
+          { 'الأداة': '[OpenHands](/ar/power-local-llm/openhands-review)', 'الوظيفة الأساسية': 'عميل برمجة مستقل، وعزل Docker اختياري', 'الترخيص': 'MIT', 'الحالة': 'غير مؤرشف (تحديث ' + upd('openhands', 'ar') + ')', 'الأنسب لـ': 'مهام شاملة تحتاج إلى تنفيذ الكود' },
           { 'الأداة': '[AutoGPT](/ar/power-local-llm/autogpt-local-review)', 'الوظيفة الأساسية': 'عميل مستقل عام الغرض', 'الترخيص': 'MIT (كلاسيكي) / Polyform Shield (المنصة)', 'الحالة': 'غير مؤرشف (تحديث ' + upd('autogpt', 'ar') + ')', 'الأنسب لـ': 'مقارنة تصاميم العملاء المستقلين المبكرة لعام 2023' },
         ],
         note: "يقارن هذا الجدول GPT Engineer بأدوات عملاء البرمجة الأقرب من حيث تداخل سير العمل. يستثني أطر عمل تنسيق متعدد العملاء مثل [CrewAI](/ar/power-local-llm/crewai-review) أو [AutoGen](/ar/power-local-llm/autogen-review)، التي تحل مشكلة مختلفة — تنسيق عدة عملاء متواصلين بدلاً من توليد قاعدة كود من تعليمة واحدة.",
@@ -2179,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[مراجعة Aider: برمجة زوجية بالذكاء الاصطناعي من الطرفية](/ar/power-local-llm/aider-review) — واجهة سطر الأوامر التي يوصي بها ملف README الخاص بـ GPT Engineer نفسه للقرّاء الراغبين في مستودع غير مؤرشف.',
-          '[مراجعة OpenHands: الرد مفتوح المصدر على Devin](/ar/power-local-llm/openhands-review) — عميل برمجة مستقل مُصان يُشغّل الكود في بيئة معزولة، لمهام شاملة تتجاوز التوليد لمرة واحدة.',
+          '[مراجعة OpenHands: الرد مفتوح المصدر على Devin](/ar/power-local-llm/openhands-review) — عميل برمجة مستقل مُصان يُشغّل الكود على جهازك افتراضيًا (مع عزل Docker اختياري)، لمهام شاملة تتجاوز التوليد لمرة واحدة.',
           '[مراجعة AutoGPT 2026: العميل الكلاسيكي مقابل المنصة المستضافة](/ar/power-local-llm/autogpt-local-review) — مشروع عميل مستقل آخر من أوائل 2023، مفيد لمقارنة كيفية استمرار (أو عدم استمرار) رواد هذه الفئة المختلفين في التطور.',
           '[مراجعة CAMEL: الميزات، لعب الأدوار، البدائل](/ar/power-local-llm/camel-review) — إطار عمل متعدد العملاء مُصان بنشاط، للفرق التي تحتاج إلى تعاون عميلين أو أكثر بدلاً من توليد قاعدة كود لمرة واحدة.',
           '[Local LLM Software Directory](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك موقع GPT Engineer بين أدوات البرمجة والعملاء.',
@@ -2194,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-12',
     educationalLevel: 'Intermediate',
     audience: '초기의 전체 코드베이스 생성 에이전트를 평가하거나, AI 코딩 에이전트 카테고리가 어떻게 발전해왔는지 조사하는 개발자',
     primaryTerm: 'GPT Engineer',
@@ -2224,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '기본적으로 OpenAI API 키(`OPENAI_API_KEY`)가 필요하며, 커스텀/로컬 모델 백엔드에 대한 지원도 문서화되어 있음',
           '프로젝트 자체가 제시하는 공식 후속 안내: CLI를 쓰지 않는 사용자에게는 [gptengineer.app](https://gptengineer.app)(상업용 플랫폼, 이후 [Lovable](https://lovable.dev)로 이름이 바뀜), 아카이브되지 않은 저장소를 원하는 CLI 사용자에게는 [Aider](/ko/power-local-llm/aider-review)(프로젝트 최종 업데이트: ' + upd('aider', 'ko') + ')',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2362,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '다음의 경우 GPT Engineer를 피하세요',
             list: [
               '저장소가 아카이브되지 않은 코딩 CLI를 원하는 경우 — [Aider](/ko/power-local-llm/aider-review)는 GPT Engineer 자체 README가 추천하는 대안이다(프로젝트 최종 업데이트: ' + upd('aider', 'ko') + ')',
-              '샌드박스 환경에서 코드를 탐색, 실행, 반복하며 처음부터 끝까지 처리할 수 있는 자율 코딩 에이전트를 원하는 경우 — [OpenHands](/ko/power-local-llm/openhands-review)는 그런 워크플로를 위해 만들어진, 유지보수되는 오픈소스 옵션이다',
+              '(Docker 샌드박스는 선택 사항) 코드를 탐색, 실행, 반복하며 처음부터 끝까지 처리할 수 있는 자율 코딩 에이전트를 원하는 경우 — [OpenHands](/ko/power-local-llm/openhands-review)는 그런 워크플로를 위해 만들어진, 유지보수되는 오픈소스 옵션이다',
               '동일한 "앱을 설명하면 앱을 얻는다"는 아이디어를 지원 제품과 함께 제공하는 호스팅 관리형 버전을 원하는 경우 — 그것이 바로 [Lovable](https://lovable.dev)(이름이 바뀐 [gptengineer.app](https://gptengineer.app))의 역할이며, 이는 본 리뷰 범위 밖의 상업 제품이다',
               '어떤 형태든 벤더 지원, 보안 패치, 보장된 호환성 업데이트가 필요한 경우 — 아카이브된 저장소에서는 그 어느 것도 제공되지 않는다',
             ],
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '도구': '[GPT Engineer](https://github.com/AntonOsika/gpt-engineer)', '핵심 역할': '단일 프롬프트로부터 전체 코드베이스 생성', '라이선스': 'MIT', '상태': '아카이브됨(읽기 전용)', '최적 용도': '역사적 참고 자료, 기존 포크' },
           { '도구': '[Aider](/ko/power-local-llm/aider-review)', '핵심 역할': '기존 저장소에서의 터미널 AI 페어 프로그래밍', '라이선스': 'Apache 2.0', '상태': '아카이브 안 됨(' + upd('aider', 'ko') + ' 업데이트)', '최적 용도': '실제 저장소에서의 지속적인 코딩 작업' },
-          { '도구': '[OpenHands](/ko/power-local-llm/openhands-review)', '핵심 역할': '샌드박스 실행 환경 내 자율 코딩 에이전트', '라이선스': 'MIT', '상태': '아카이브 안 됨(' + upd('openhands', 'ko') + ' 업데이트)', '최적 용도': '코드 실행이 필요한 엔드투엔드 작업' },
+          { '도구': '[OpenHands](/ko/power-local-llm/openhands-review)', '핵심 역할': '자율 코딩 에이전트(Docker 샌드박스는 선택)', '라이선스': 'MIT', '상태': '아카이브 안 됨(' + upd('openhands', 'ko') + ' 업데이트)', '최적 용도': '코드 실행이 필요한 엔드투엔드 작업' },
           { '도구': '[AutoGPT](/ko/power-local-llm/autogpt-local-review)', '핵심 역할': '범용 자율 에이전트', '라이선스': 'MIT(클래식) / Polyform Shield(플랫폼)', '상태': '아카이브 안 됨(' + upd('autogpt', 'ko') + ' 업데이트)', '최적 용도': '2023년 초기 자율 에이전트 설계 비교' },
         ],
         note: "이 표는 워크플로가 가장 겹치는 코딩 에이전트 도구들과 GPT Engineer를 비교한다. [CrewAI](/ko/power-local-llm/crewai-review)나 [AutoGen](/ko/power-local-llm/autogen-review) 같은 멀티 에이전트 오케스트레이션 프레임워크는 제외되는데, 이들은 단일 프롬프트로부터 코드베이스를 생성하는 것이 아니라 여러 소통하는 에이전트를 조율한다는 다른 문제를 해결하기 때문이다.",
@@ -2448,7 +2448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 자료',
         items: [
           '[Aider 리뷰: 터미널에서의 AI 페어 프로그래밍](/ko/power-local-llm/aider-review) — 아카이브되지 않은 저장소를 원하는 독자에게 GPT Engineer 자체 README가 추천하는 CLI.',
-          '[OpenHands 리뷰: Devin에 대한 오픈소스의 답](/ko/power-local-llm/openhands-review) — 샌드박스 환경에서 코드를 실행하는, 유지보수되는 자율 코딩 에이전트로, 일회성 생성을 넘어선 엔드투엔드 작업에 적합.',
+          '[OpenHands 리뷰: Devin에 대한 오픈소스의 답](/ko/power-local-llm/openhands-review) — 기본적으로 내 컴퓨터에서 코드를 실행하는(Docker 샌드박스는 선택), 유지보수되는 자율 코딩 에이전트로, 일회성 생성을 넘어선 엔드투엔드 작업에 적합.',
           '[AutoGPT 리뷰 2026: 클래식 에이전트 대 호스팅 플랫폼](/ko/power-local-llm/autogpt-local-review) — 2023년 초기의 또 다른 자율 에이전트 프로젝트로, 이 카테고리의 여러 선구자들이 어떻게(혹은 어떻게 하지 않고) 계속 발전해왔는지 비교하는 데 유용.',
           '[CAMEL 리뷰: 기능, 롤플레잉, 대안](/ko/power-local-llm/camel-review) — 일회성 코드베이스 생성이 아니라 두 개 이상의 에이전트가 협업해야 하는 팀을 위한, 능동적으로 유지보수되는 멀티 에이전트 프레임워크.',
           '[Local LLM Software Directory](/ko/directory) — 본 문서가 속한 로컬 AI 도구의 전체 카탈로그로, 코딩 및 에이전트 도구 사이에서 GPT Engineer가 어디에 위치하는지도 포함.',

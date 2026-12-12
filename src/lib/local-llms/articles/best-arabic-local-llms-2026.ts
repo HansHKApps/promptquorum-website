@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Arabic Local LLMs: Jais, Falcon & Running Arabic AI On-Premise (2026)',
     heroImage: '/images/best-arabic-local-llms-2026-overview-hero-en.webp',
     seoTitle: 'Best Arabic LLMs 2026: Jais, Falcon, ALLaM, Fanar (OALL)',
-    metaDescription: 'Compare Jais, Falcon-H1-Arabic, ALLaM and Fanar-2 with real Open Arabic LLM Leaderboard (OALL) scores, VRAM requirements, and on-premise setup for 2026.',
+    metaDescription: 'Compare Jais, Falcon-H1-Arabic, ALLaM and Fanar-2: Arabic leaderboard scores where published, VRAM requirements, and on-premise setup for 2026.',
     intro: 'Jais 3 (MBZUAI/Inception42, Abu Dhabi, Apache 2.0), released October 2026, is the first model to try for Arabic on your own hardware: Jais-3-7B fits consumer GPUs and Jais-3-32B fits a 24 GB card. Qwen3-8B is the pick when you also need other languages. TII publishes strong scores for Falcon-H1-Arabic, but we found no downloadable weights for it. This guide compares the models, gives a VRAM table and shows how to deploy and evaluate Arabic local AI.',
     designSkin: 'hub',
     theme: 'Best Models',

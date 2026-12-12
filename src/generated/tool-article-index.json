@@ -1620,7 +1620,7 @@
         "slug": "open-interpreter-review",
         "title": "Open Interpreter Review: Same Name, Rust Core, New License",
         "url": "/power-local-llm/open-interpreter-review",
-        "dateModified": "2026-09-03",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -3262,7 +3262,7 @@
         "slug": "openhands-review",
         "title": "OpenHands Review: The Open-Source Answer to Devin",
         "url": "/power-local-llm/openhands-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -4553,10 +4553,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "agent-zero-review",
-        "title": "Agent Zero Review: Features, Install, Alternatives",
-        "url": "/power-local-llm/agent-zero-review",
-        "dateModified": "2026-12-11",
+        "slug": "gpt-engineer-review",
+        "title": "GPT Engineer Review: Archived on GitHub, App Now Lovable",
+        "url": "/power-local-llm/gpt-engineer-review",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
     ],
@@ -4994,7 +4994,7 @@
         "slug": "gpt-engineer-review",
         "title": "GPT Engineer Review: Archived on GitHub, App Now Lovable",
         "url": "/power-local-llm/gpt-engineer-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -5367,6 +5367,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voice-assistant-local-mobile-offline",
+        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
+        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "funclip-review",
         "title": "FunClip Review: Self-Hosted AI Video Clipping With FunASR",
         "url": "/power-local-llm/funclip-review",
@@ -5410,14 +5418,6 @@
         "slug": "meetily-review",
         "title": "Meetily Review: Local, Privacy-First AI Meeting Notes",
         "url": "/power-local-llm/meetily-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voice-assistant-local-mobile-offline",
-        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
-        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -5547,14 +5547,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "voice-assistant-local-mobile-offline",
-        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
-        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "local-multimodal-pipeline-voice-vision-text",
         "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision, and Text Models Offline",
         "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
@@ -5582,6 +5574,14 @@
         "slug": "best-local-tts-raspberry-pi",
         "title": "Best Local TTS Engine for Raspberry Pi (2026)",
         "url": "/power-local-llm/best-local-tts-raspberry-pi",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voice-assistant-local-mobile-offline",
+        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
+        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
@@ -6323,6 +6323,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voice-assistant-local-mobile-offline",
+        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
+        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "anythingllm-mobile-review",
         "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
         "url": "/power-local-llm/anythingllm-mobile-review",
@@ -6376,17 +6384,9 @@
         "url": "/power-local-llm/local-llm-app-alternatives",
         "dateModified": "2026-11-10",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "layla-review",
-        "title": "Layla Review: On-Device AI Companion App for Android and iOS",
-        "url": "/power-local-llm/layla-review",
-        "dateModified": "2026-10-30",
-        "tier": "about"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 25,
     "capped": true
   },
   "Google AI Edge Gallery": {
@@ -6449,6 +6449,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voice-assistant-local-mobile-offline",
+        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
+        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "loci-ai-review-offline-local-ai",
         "title": "Loci AI Review (2026): Offline AI for iPhone, Android, iPad, Mac and Windows",
         "url": "/power-local-llm/loci-ai-review-offline-local-ai",
@@ -6462,18 +6470,10 @@
         "url": "/local-llms/galaxy-s26-local-ai-on-device-2026",
         "dateModified": "2026-10-19",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "private-mind-review",
-        "title": "Private Mind Review: Open-Source Offline AI Chat for iPhone and Android",
-        "url": "/power-local-llm/private-mind-review",
-        "dateModified": "2026-10-03",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "LLM Farm": {
     "articles": [
@@ -6511,14 +6511,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "voice-assistant-local-mobile-offline",
-        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
-        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "mobile-llm-models-phi4-gemma-smollm",
         "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
         "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
@@ -6526,7 +6518,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 5,
     "capped": false
   },
   "Layla": {
@@ -6552,7 +6544,7 @@
         "slug": "voice-assistant-local-mobile-offline",
         "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
         "url": "/power-local-llm/voice-assistant-local-mobile-offline",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -8208,7 +8200,7 @@
         "slug": "gpt-engineer-review",
         "title": "GPT Engineer Review: Archived on GitHub, App Now Lovable",
         "url": "/power-local-llm/gpt-engineer-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -8571,10 +8563,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "coil-review",
-        "title": "Coil Review: A Mac Agent Harness That Shows Which Model Answered",
-        "url": "/power-local-llm/coil-review",
-        "dateModified": "2026-12-11",
+        "slug": "myagents-review",
+        "title": "MyAgents Review: Desktop Agent Workbench and Task System",
+        "url": "/power-local-llm/myagents-review",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
     ],
@@ -11617,18 +11609,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "cline-review",
-        "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
-        "url": "/power-local-llm/cline-review",
-        "dateModified": "2026-12-11",
+        "slug": "openhands-review",
+        "title": "OpenHands Review: The Open-Source Answer to Devin",
+        "url": "/power-local-llm/openhands-review",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "openhands-review",
-        "title": "OpenHands Review: The Open-Source Answer to Devin",
-        "url": "/power-local-llm/openhands-review",
-        "dateModified": "2026-09-05",
+        "slug": "cline-review",
+        "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
+        "url": "/power-local-llm/cline-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -12278,7 +12270,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 108,
+    "totalCount": 107,
     "capped": true
   },
   "Sokuji": {
@@ -13555,18 +13547,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-11-20",
+        "slug": "myagents-review",
+        "title": "MyAgents Review: Desktop Agent Workbench and Task System",
+        "url": "/power-local-llm/myagents-review",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "myagents-review",
-        "title": "MyAgents Review: Desktop Agent Workbench and Task System",
-        "url": "/power-local-llm/myagents-review",
-        "dateModified": "2026-11-18",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
         "tier": "about"
       }
     ],
@@ -13580,7 +13572,7 @@
         "slug": "myagents-review",
         "title": "MyAgents Review: Desktop Agent Workbench and Task System",
         "url": "/power-local-llm/myagents-review",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
