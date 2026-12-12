@@ -10,8 +10,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: 'Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM',
     seoTitle: 'Best Mobile LLM Models for Phones 2026: 6 Compared',
@@ -61,7 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'on-device multimodal model',
     ],
     leadAnswerBlock:
-      '**For most flagship phones (8 GB+ RAM) in 2026, Phi-4 Mini (3.8B) at Q4_K_M quantisation is the smartest model that runs at usable speed (~13–18 tokens/sec on iPhone 17 Pro).** For older 6 GB phones, Qwen3 1.7B or SmolLM 2 1.7B fit comfortably and produce coherent short-form responses. SmolLM 2 1.7B is the fastest tokens-per-second on every reference phone. Qwen3 1.7B is the strongest multilingual option (35+ languages, including Chinese, Japanese, Arabic). Gemma 3 4B is the balanced default if Phi-4 Mini is unavailable in your app. Gemma 3 1B is the lightweight pick for very old phones (4 GB RAM). Llama 3.2 3B is the most widely supported 3B workhorse with the broadest tool support. The best phone for local LLMs is the one with the most RAM and the newest flagship chip — 8 GB RAM is the practical minimum for the 3B–4B models, 12 GB for Q5_K_M.',
+      '**For most flagship phones (8 GB+ RAM) in 2026, Phi-4 Mini (3.8B) at Q4_K_M quantisation is the smartest model that runs at usable speed (~13–18 tokens/sec on iPhone 17 Pro).** For older 6 GB phones, Qwen3 1.7B or SmolLM 2 1.7B fit comfortably and produce coherent short-form responses. SmolLM 2 1.7B is the fastest tokens-per-second on every reference phone. Qwen3 1.7B is the strongest multilingual option (100+ languages, including Chinese, Japanese, Arabic). Gemma 3 4B is the balanced default if Phi-4 Mini is unavailable in your app. Gemma 3 1B is the lightweight pick for very old phones (4 GB RAM). Llama 3.2 3B is the most widely supported 3B workhorse with the broadest tool support. The best phone for local LLMs is the one with the most RAM and the newest flagship chip — 8 GB RAM is the practical minimum for the 3B–4B models, 12 GB for Q5_K_M.',
     quickAnswerTop: {
       question: 'What is the best local LLM model for mobile in 2026?',
       answer:
@@ -71,11 +71,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gemma 3 4B — balanced default. Solid quality but slower than Phi-4 Mini on the same hardware.',
         'Gemma 3 1B — for older phones (4 GB RAM). Fast but limited reasoning depth.',
         'SmolLM 2 1.7B — fastest tokens/sec on every reference phone. Best for snappy chat on mid-range devices.',
-        'Qwen3 1.7B — strongest multilingual mobile model (35+ languages). Best for translation, non-English chat.',
+        'Qwen3 1.7B — strongest multilingual mobile model (100+ languages). Best for translation, non-English chat.',
         'Llama 3.2 3B — most widely supported 3B workhorse. Best 3B for tool calling, RAG, and broadly compatible apps.',
         'Quantisation: download Q4_K_M GGUF for all six. Q5/Q6 only if your phone has 12 GB+ RAM and the app supports it.',
       ],
-      updatedDate: '2026-10-19',
+      updatedDate: '2026-12-12',
     },
     toc: [
       { label: 'Key Takeaways', anchor: '#key-takeaways' },
@@ -89,6 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B: Strongest Multilingual Mobile Model', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: Reliable 3B Workhorse', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 and Gemma 3n: Newer Small Models', anchor: '#newer-models' },
+      { label: 'Gemma 4, Qwen3.5, Granite 4.2 and Ministral 3: Newest Small Models', anchor: '#latest-small-models' },
       { label: 'Quantisation for Mobile: Q4_K_M Is the Default', anchor: '#quantization' },
       { label: 'Model Download Sizes in MB', anchor: '#download-sizes' },
       { label: 'Per-Tier Verdict: Flagship vs Mid-Range vs Budget', anchor: '#per-tier-verdict' },
@@ -106,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) is the smartest small model in 2026.** Best for flagship phones with 8 GB+ RAM — runs at ~13–18 tokens/sec on iPhone 17 Pro and ~10–15 on iPhone 16 Pro. Strongest reasoning per parameter of any sub-4B model.',
           '**SmolLM 2 1.7B is the fastest tokens-per-second on every reference phone.** ~26–32 tok/sec on iPhone 17 Pro, ~20–28 on Galaxy S25 Ultra. Best when responsiveness matters more than answer depth (snappy chat, autocomplete-style tasks).',
-          '**Qwen3 1.7B is the strongest multilingual mobile model.** Trained on 35+ languages including Chinese, Japanese, Arabic, and German with native-quality output. Best choice for translation, non-English drafting, and travel use.',
+          '**Qwen3 1.7B is the strongest multilingual mobile model.** Its model card lists support for 100+ languages and dialects, including Chinese, Japanese, Arabic, and German. Best choice for translation, non-English drafting, and travel use.',
           '**Gemma 3 4B is the balanced default.** Slightly slower than Phi-4 Mini on the same hardware but matches it on chat and summarisation. Best when Phi-4 Mini is unavailable in your app or you want Google\'s training-data mix.',
           '**Gemma 3 1B is the lightweight pick for older phones.** Fits in 4 GB RAM (iPhone SE 3rd gen, older Android). Limited multi-step reasoning but produces coherent 1–2 paragraph responses faster than any other model on weak hardware.',
           '**Llama 3.2 3B is the most widely supported 3B workhorse.** Best tool-calling support among the six, broadest app compatibility, strongest community fine-tunes. Slightly behind Phi-4 Mini on raw quality but more reliable in edge cases.',
@@ -128,6 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Source quantisation:** all six available as Q4_K_M GGUF on Hugging Face and via PocketPal AI / MLC Chat / LM Studio.',
           '**Download size (Q4_K_M, MB):** Gemma 3 1B ~720, Qwen3 1.7B ~1,100, SmolLM 2 ~1,100, Llama 3.2 3B ~2,200, Phi-4 Mini ~2,700, Gemma 3 4B ~2,900 — see the size table below.',
           '**Newer models not in the speed comparison:** SmolLM 3 (3B, Hugging Face, July 2025) and Gemma 3n (E2B / E4B, Google). Image input: Gemma 3 4B only among the six.',
+          '**Newest small models (Ollama library, not tested by PromptQuorum):** Gemma 4 E2B/E4B (from 4.6 / 6.6 GB), Qwen3.5 0.8B/2B/4B (from 1.2 / 2.7 / 3.3 GB), Granite 4.2 3B (2.2 GB), Ministral 3 3B (3.0 GB).',
         ],
       },
       whichModel: {
@@ -196,7 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Model': 'Gemma 3 4B', 'Size': '4B', 'Tokens/sec (17 Pro)': '~10–13', 'Best for': 'Balanced default when Phi-4 Mini unavailable' },
           { 'Model': 'Gemma 3 1B', 'Size': '1B', 'Tokens/sec (17 Pro)': '~35–45', 'Best for': 'Older phones (4 GB RAM)' },
           { 'Model': 'SmolLM 2', 'Size': '1.7B', 'Tokens/sec (17 Pro)': '~26–32', 'Best for': 'Fastest tokens/sec, snappy chat' },
-          { 'Model': 'Qwen3', 'Size': '1.7B', 'Tokens/sec (17 Pro)': '~24–32', 'Best for': 'Best multilingual (35+ languages)' },
+          { 'Model': 'Qwen3', 'Size': '1.7B', 'Tokens/sec (17 Pro)': '~24–32', 'Best for': 'Best multilingual (100+ languages)' },
           { 'Model': 'Llama 3.2', 'Size': '3B', 'Tokens/sec (17 Pro)': '~16–22', 'Best for': 'Strongest 3B option, tool calling, RAG' },
         ],
         note:
@@ -296,12 +298,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: Strongest Multilingual Mobile Model',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) is the strongest multilingual mobile model in 2026 — trained on 35+ languages including Chinese, Japanese, Korean, Arabic, German, French, Spanish, and Russian.** Best choice for translation, non-English chat, and travel use where the user switches languages mid-conversation.',
+          '**Qwen3 1.7B (Alibaba, 2024) is the strongest multilingual mobile model in 2026 — its model card lists support for 100+ languages and dialects, including Chinese, Japanese, Korean, Arabic, German, French, Spanish, and Russian.** Best choice for translation, non-English chat, and travel use where the user switches languages mid-conversation.',
         items: [
           '**Parameters and training:** 1.7B parameters; trained on Alibaba\'s multilingual corpus with strong representation of CJK languages, Arabic, and major European languages. Architecture optimised for multilingual reasoning.',
           '**Memory footprint:** ~1.1 GB at Q4_K_M. Fits on any phone with 6 GB+ RAM.',
           '**Speed (tokens/sec):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Comparable speed to SmolLM 2.',
-          '**Quality strengths:** native-quality output in 35+ languages (most small models are English-first with weak multilingual fallback), strong translation between major language pairs, coherent CJK output where Phi-4 Mini and Llama 3.2 produce broken characters.',
+          '**Quality strengths:** listed support for 100+ languages and dialects (most small models are English-first with weak multilingual fallback), strong translation between major language pairs, coherent CJK output where Phi-4 Mini and Llama 3.2 produce broken characters.',
           '**Quality weaknesses:** English-only reasoning slightly weaker than Phi-4 Mini, shorter natural creative writing than Gemma 3 4B, weaker tool-calling than Llama 3.2 3B.',
           '**Best for:** non-English users (especially Chinese, Japanese, German, Spanish, French speakers), travellers needing offline translation, or developers building multilingual mobile features.',
         ],
@@ -347,6 +349,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'Judge any new small model by RAM first, speed second. Find its Q4_K_M file size, match it to the per-tier table, and only then read the benchmark claims. App support also lags model releases — if a model is missing from your app\'s curated list, sideload the GGUF from Hugging Face.',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4, Qwen3.5, Granite 4.2 and Ministral 3: Newest Small Models',
+        content:
+          '**Four newer small-model families can run on phones and laptops: Gemma 4 (E2B, E4B), Qwen3.5 (0.8B, 2B, 4B), Granite 4.2 (3B) and Ministral 3 (3B). PromptQuorum has not tested any of them, and none is in the six-model speed comparison, because no verified on-device tokens/sec numbers exist for them.** The table lists what the vendors and the Ollama library publish, so you can match the download size to your phone\'s RAM.',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B, Qwen3.5 0.8B/2B/4B, Granite 4.2 3B and Ministral 3 3B are the newest small models that can reach phones; all four families list an Apache 2.0 licence, and PromptQuorum has not tested any of them.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'These models are newer than the six in the comparison, so there are no verified speed numbers for them on a phone. What you can check today is the download size, which is roughly the RAM the model needs. Compare the file size with your phone\'s RAM first, then test one model at a time in your own app.',
+          },
+        ],
+        items: [
+          '**Gemma 4 (Google):** the launch post lists Effective 2B (E2B) and Effective 4B (E4B) models built for phones and other edge devices, with image and audio input, a 128K context window and an Apache 2.0 licence. Google describes them by the effective parameters active during inference; the Ollama downloads are larger than that number suggests, so compare the file size, not the name, with your RAM.',
+          '**Qwen3.5 (Alibaba Qwen):** natively multimodal (text and image), with 201 languages and dialects according to the model card and a 256K context window according to Ollama. The model card says that, given their parameter scale, the small models are intended for prototyping, task-specific fine-tuning and other research or development purposes.',
+          '**Granite 4.2 3B (IBM):** a text-only 3B model with a built-in thinking mode, 128K native context and an Apache 2.0 licence. The model card lists 12 tested languages, including English, German, Spanish, French, Japanese, Portuguese, Arabic, Korean and Chinese. In Ollama use `granite4.2:3b`; the plain `granite4` tag is the older Granite 4.0 family.',
+          '**Ministral 3 3B (Mistral AI):** a 3.4B language model plus a 0.4B vision encoder, with image input, a 256K context window and an Apache 2.0 licence. The model card lists English, French, Spanish, German, Italian, Portuguese, Dutch, Chinese, Japanese, Korean and Arabic.',
+          '**Fit to your phone:** none of these is in the per-tier table above. By file size alone, Qwen3.5 0.8B (about 1.2 GB) belongs in the 6 GB-RAM tier, and the 2 GB to 3 GB downloads (Granite 4.2 3B, Qwen3.5 2B and 4B, Ministral 3 3B) in the 8 GB-RAM tier. Gemma 4 E2B (from 4.6 GB) and E4B (from 6.6 GB) leave little room on an 8 GB phone, so 12 GB-RAM phones are the safer match. These are estimates from file size, not measurements.',
+        ],
+        columns: ['Model', 'Sizes', 'Context', 'Input', 'Licence', 'Ollama download'],
+        rows: [
+          { 'Model': 'Gemma 4', 'Sizes': 'E2B, E4B (also 12B, 26B, 31B)', 'Context': '128K (E2B, E4B)', 'Input': 'Text, image, audio (E2B, E4B)', 'Licence': 'Apache 2.0', 'Ollama download': 'e2b from 4.6 GB, e4b from 6.6 GB' },
+          { 'Model': 'Qwen3.5', 'Sizes': '0.8B, 2B, 4B (also 9B to 122B)', 'Context': '256K', 'Input': 'Text, image', 'Licence': 'Apache 2.0', 'Ollama download': '0.8b from 1.2 GB, 2b from 2.7 GB, 4b from 3.3 GB' },
+          { 'Model': 'Granite 4.2', 'Sizes': '3B (also 8B, 30B)', 'Context': '128K', 'Input': 'Text', 'Licence': 'Apache 2.0', 'Ollama download': '3b: 2.2 GB' },
+          { 'Model': 'Ministral 3', 'Sizes': '3B (also 8B, 14B)', 'Context': '256K', 'Input': 'Text, image', 'Licence': 'Apache 2.0', 'Ollama download': '3b: 3.0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The sizes in the table are the smallest download Ollama lists for each tag. Models with image or audio input can be larger than a text-only model of the same parameter count, so always check the file size before you download.',
           },
         ],
       },
@@ -515,6 +553,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gemma 3 vision support (4B, 12B, 27B) — [Google blog](https://blog.google/technology/developers/gemma-3/).',
           'SmolLM and SmolVLM2 model families — [Hugging Face TB organization](https://huggingface.co/HuggingFaceTB).',
           'Q4_K_M quantisation reference — [llama.cpp documentation](https://github.com/ggerganov/llama.cpp).',
+          'Gemma 4 launch post — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/).',
+          'Qwen3.5 model card (Qwen3.5-2B) — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B).',
+          'Granite 4.2 3B model card — [IBM on Hugging Face](https://huggingface.co/ibm-granite/granite-4.2-3b).',
+          'Ministral 3 3B model card — [Mistral AI on Hugging Face](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512).',
+          'Download sizes and context windows — [Ollama library](https://ollama.com/library).',
         ],
       },
       faq: {
@@ -555,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can mobile models handle multi-turn conversations?',
-            a: 'Yes for short conversations (5–10 turns), with quality degrading after that. All six models have 4k–8k token context windows; longer conversations exceed the window and the model loses track of earlier turns. For ongoing chat that needs memory beyond a session, the practical pattern is: summarise the conversation periodically, store the summary, and feed it back as context. Most mobile apps (PocketPal AI, Private LLM) do this automatically; LLM Farm requires manual configuration.',
+            a: 'Yes for short conversations (5–10 turns), with quality degrading after that. Model cards and the Ollama library list context windows from 8K (SmolLM 2) to 128K (Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B), with 32K–40K for Gemma 3 1B and Qwen3 1.7B, but a longer context also uses more phone RAM, so check your app\'s context setting. Once a conversation exceeds the window, the model loses track of earlier turns. For ongoing chat that needs memory beyond a session, the practical pattern is: summarise the conversation periodically, store the summary, and feed it back as context. Most mobile apps (PocketPal AI, Private LLM) do this automatically; LLM Farm requires manual configuration.',
           },
           {
             q: 'Do these models work with voice input?',
@@ -607,9 +650,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Are mobile models still useful in 2027?',
-            a: 'Yes, but the specific model names will change. The mobile small-LLM frontier moves roughly every 6–9 months — by Q4 2026 there will likely be new ~3B models that outperform Phi-4 Mini, and by mid-2027 the 1B–2B class will likely match what 3B–4B models do today. The category does not become obsolete; specific picks rotate. Re-check this article (refresh due 2027-04-19) for the next-generation lineup.',
+            a: 'Yes, but the specific model names will change. The mobile small-LLM frontier moves roughly every 6–9 months — by Q4 2026 there will likely be new ~3B models that outperform Phi-4 Mini, and by mid-2027 the 1B–2B class will likely match what 3B–4B models do today. The category does not become obsolete; specific picks rotate. Re-check this article (refresh due 2027-06-12) for the next-generation lineup.',
           },
           { q: "Is there a newer Gemma than Gemma 3 for phones?", a: "Yes. According to [Google's announcement](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google released Gemma 4, which includes the small E2B and E4B models built for phones and other edge devices. This page compares Gemma 3, and PromptQuorum has not tested Gemma 4 E2B or E4B." },
+          {
+            q: 'Which newer small models are worth trying on a phone?',
+            a: 'Four families are the main candidates beyond the six core models: Gemma 4 E2B and E4B, Qwen3.5 0.8B, 2B and 4B, Granite 4.2 3B and Ministral 3 3B. According to their model cards or launch posts, all four are published under the Apache 2.0 licence. PromptQuorum has not tested them, so this article gives no speed figures; compare the Ollama download size with your phone\'s RAM first.',
+          },
+          {
+            q: 'Which of the newer small models accept images or audio?',
+            a: 'Gemma 4 E2B and E4B accept text, image and audio input. Qwen3.5 and Ministral 3 3B accept text and images. Granite 4.2 3B is text-only. Your app must expose image or audio input for the model, otherwise it will only chat in text.',
+          },
+          {
+            q: 'Why is Gemma 4 E2B a 4.6 GB download if it is a "2B" model?',
+            a: 'The "E" stands for effective parameters: Google describes E2B and E4B by the parameters active during inference, not by the size of the file. The Ollama library lists gemma4:e2b from 4.6 GB and gemma4:e4b from 6.6 GB, so compare the file size, not the name, with your phone\'s RAM.',
+          },
         ],
       },
       relatedReading: {
@@ -631,8 +686,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: 'Mejores modelos LLM para teléfonos móviles en 2026: Phi-4 Mini vs Gemma 3 vs SmolLM',
     seoTitle: 'Mejores LLM para móvil 2026: 6 modelos comparados',
@@ -682,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modelo multimodal en el dispositivo',
     ],
     leadAnswerBlock:
-      '**Para la mayoría de los teléfonos gama alta (8 GB+ de RAM) en 2026, Phi-4 Mini (3.8B) con cuantización Q4_K_M es el modelo más inteligente que funciona a una velocidad utilizable (~13–18 tokens/seg en iPhone 17 Pro).** En teléfonos más antiguos de 6 GB, Qwen3 1.7B o SmolLM 2 1.7B caben cómodamente y producen respuestas cortas coherentes. SmolLM 2 1.7B es el más rápido en tokens por segundo en todos los teléfonos de referencia. Qwen3 1.7B es la mejor opción multilingüe (más de 35 idiomas, incluidos chino, japonés y árabe). Gemma 3 4B es el estándar equilibrado cuando Phi-4 Mini no está disponible en tu app. Gemma 3 1B es la opción ligera para teléfonos muy antiguos (4 GB de RAM). Llama 3.2 3B es el todoterreno 3B con más soporte con el soporte de herramientas más amplio. El mejor teléfono para LLM locales es el que tiene más RAM y el chip insignia más reciente: 8 GB de RAM es el mínimo práctico para los modelos de 3B–4B, y 12 GB para Q5_K_M.',
+      '**Para la mayoría de los teléfonos gama alta (8 GB+ de RAM) en 2026, Phi-4 Mini (3.8B) con cuantización Q4_K_M es el modelo más inteligente que funciona a una velocidad utilizable (~13–18 tokens/seg en iPhone 17 Pro).** En teléfonos más antiguos de 6 GB, Qwen3 1.7B o SmolLM 2 1.7B caben cómodamente y producen respuestas cortas coherentes. SmolLM 2 1.7B es el más rápido en tokens por segundo en todos los teléfonos de referencia. Qwen3 1.7B es la mejor opción multilingüe (más de 100 idiomas, incluidos chino, japonés y árabe). Gemma 3 4B es el estándar equilibrado cuando Phi-4 Mini no está disponible en tu app. Gemma 3 1B es la opción ligera para teléfonos muy antiguos (4 GB de RAM). Llama 3.2 3B es el todoterreno 3B con más soporte con el soporte de herramientas más amplio. El mejor teléfono para LLM locales es el que tiene más RAM y el chip insignia más reciente: 8 GB de RAM es el mínimo práctico para los modelos de 3B–4B, y 12 GB para Q5_K_M.',
     quickAnswerTop: {
       question: '¿Cuál es el mejor modelo LLM local para móviles en 2026?',
       answer:
@@ -692,11 +747,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gemma 3 4B — opción equilibrada predeterminada. Buena calidad pero más lento que Phi-4 Mini en el mismo hardware.',
         'Gemma 3 1B — para teléfonos antiguos (4 GB de RAM). Rápido pero con razonamiento limitado.',
         'SmolLM 2 1.7B — el más rápido en tokens/seg en todos los teléfonos de referencia. El mejor para chat ágil en dispositivos de gama media.',
-        'Qwen3 1.7B — el mejor modelo móvil multilingüe (más de 35 idiomas). El mejor para traducción y chat en idiomas distintos al inglés.',
+        'Qwen3 1.7B — el mejor modelo móvil multilingüe (más de 100 idiomas). El mejor para traducción y chat en idiomas distintos al inglés.',
         'Llama 3.2 3B — el todoterreno 3B con más soporte. El mejor 3B para tool calling, RAG y apps con mayor compatibilidad.',
         'Cuantización: descarga Q4_K_M GGUF para los seis. Q5/Q6 solo si tu teléfono tiene 12 GB+ de RAM y la app lo soporta.',
       ],
-      updatedDate: '2026-10-19',
+      updatedDate: '2026-12-12',
     },
     toc: [
       { label: 'Puntos clave', anchor: '#key-takeaways' },
@@ -710,6 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B: el mejor modelo móvil multilingüe', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: el todoterreno 3B de confianza', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 y Gemma 3n: modelos pequeños más recientes', anchor: '#newer-models' },
+      { label: 'Gemma 4, Qwen3.5, Granite 4.2 y Ministral 3: los modelos pequeños más recientes', anchor: '#latest-small-models' },
       { label: 'Cuantización para móviles: Q4_K_M como estándar', anchor: '#quantization' },
       { label: 'Tamaños de descarga de los modelos en MB', anchor: '#download-sizes' },
       { label: 'Veredicto por gama: alta vs media vs económica', anchor: '#per-tier-verdict' },
@@ -727,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) es el modelo pequeño más inteligente en 2026.** El mejor para teléfonos gama alta con 8 GB+ de RAM — funciona a ~13–18 tokens/seg en iPhone 17 Pro y ~10–15 en iPhone 16 Pro. El mayor razonamiento por parámetro de cualquier modelo sub-4B.',
           '**SmolLM 2 1.7B es el más rápido en tokens por segundo en todos los teléfonos de referencia.** ~26–32 tok/seg en iPhone 17 Pro, ~20–28 en Galaxy S25 Ultra. El mejor cuando la velocidad de respuesta importa más que la profundidad (chat ágil, tareas de autocompletado).',
-          '**Qwen3 1.7B es el mejor modelo móvil multilingüe.** Entrenado en más de 35 idiomas incluidos chino, japonés, árabe y alemán con salida de calidad nativa. La mejor opción para traducción, redacción en otros idiomas y uso en viajes.',
+          '**Qwen3 1.7B es el mejor modelo móvil multilingüe.** Su ficha de modelo indica compatibilidad con más de 100 idiomas y dialectos, entre ellos chino, japonés, árabe y alemán. La mejor opción para traducción, redacción en otros idiomas y uso en viajes.',
           '**Gemma 3 4B es la opción equilibrada predeterminada.** Ligeramente más lento que Phi-4 Mini en el mismo hardware, pero equiparable en chat y resumen. El mejor cuando Phi-4 Mini no está disponible en tu app o prefieres la mezcla de datos de entrenamiento de Google.',
           '**Gemma 3 1B es la opción ligera para teléfonos antiguos.** Cabe en 4 GB de RAM (iPhone SE 3.ª gen, Android antiguo). Razonamiento multi-paso limitado, pero produce respuestas coherentes de 1–2 párrafos más rápido que cualquier otro modelo en hardware débil.',
           '**Llama 3.2 3B es el todoterreno 3B con más soporte.** El mejor soporte de tool calling entre los seis, la mayor compatibilidad con apps y el mayor ecosistema comunitario de fine-tunes. Ligeramente por detrás de Phi-4 Mini en calidad bruta pero más fiable en casos límite.',
@@ -749,6 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fuente de cuantización:** los seis disponibles como Q4_K_M GGUF en Hugging Face y vía PocketPal AI / MLC Chat / LM Studio.',
           '**Tamaño de descarga (Q4_K_M, MB):** Gemma 3 1B ~720, Qwen3 1.7B ~1.100, SmolLM 2 ~1.100, Llama 3.2 3B ~2.200, Phi-4 Mini ~2.700, Gemma 3 4B ~2.900 — consulta la tabla de tamaños más abajo.',
           '**Modelos más recientes fuera de la comparación de velocidad:** SmolLM 3 (3B, Hugging Face, julio de 2025) y Gemma 3n (E2B / E4B, Google). Entrada de imágenes: solo Gemma 3 4B entre los seis.',
+          '**Modelos pequeños más recientes (biblioteca de Ollama, no probados por PromptQuorum):** Gemma 4 E2B/E4B (desde 4.6 / 6.6 GB), Qwen3.5 0.8B/2B/4B (desde 1.2 / 2.7 / 3.3 GB), Granite 4.2 3B (2.2 GB), Ministral 3 3B (3.0 GB).',
         ],
       },
       whichModel: {
@@ -817,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Modelo': 'Gemma 3 4B', 'Tamaño': '4B', 'Tokens/seg (17 Pro)': '~10–13', 'Mejor para': 'Opción equilibrada cuando Phi-4 Mini no está disponible' },
           { 'Modelo': 'Gemma 3 1B', 'Tamaño': '1B', 'Tokens/seg (17 Pro)': '~35–45', 'Mejor para': 'Teléfonos antiguos (4 GB de RAM)' },
           { 'Modelo': 'SmolLM 2', 'Tamaño': '1,7B', 'Tokens/seg (17 Pro)': '~26–32', 'Mejor para': 'Tokens/seg más rápidos, chat ágil' },
-          { 'Modelo': 'Qwen3', 'Tamaño': '1,7B', 'Tokens/seg (17 Pro)': '~24–32', 'Mejor para': 'El mejor multilingüe (más de 35 idiomas)' },
+          { 'Modelo': 'Qwen3', 'Tamaño': '1,7B', 'Tokens/seg (17 Pro)': '~24–32', 'Mejor para': 'El mejor multilingüe (más de 100 idiomas)' },
           { 'Modelo': 'Llama 3.2', 'Tamaño': '3B', 'Tokens/seg (17 Pro)': '~16–22', 'Mejor para': 'La mejor opción 3B, tool calling, RAG' },
         ],
         note:
@@ -917,12 +974,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: el mejor modelo móvil multilingüe',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) es el mejor modelo móvil multilingüe en 2026 — entrenado en más de 35 idiomas incluidos chino, japonés, coreano, árabe, alemán, francés, español y ruso.** La mejor opción para traducción, chat en idiomas distintos al inglés y uso en viajes donde el usuario cambia de idioma a mitad de conversación.',
+          '**Qwen3 1.7B (Alibaba, 2024) es el mejor modelo móvil multilingüe en 2026 — su ficha de modelo indica compatibilidad con más de 100 idiomas y dialectos, incluidos chino, japonés, coreano, árabe, alemán, francés, español y ruso.** La mejor opción para traducción, chat en idiomas distintos al inglés y uso en viajes donde el usuario cambia de idioma a mitad de conversación.',
         items: [
           '**Parámetros y entrenamiento:** 1,7B parámetros; entrenado en el corpus multilingüe de Alibaba con fuerte representación de idiomas CJK, árabe y las principales lenguas europeas. Arquitectura optimizada para razonamiento multilingüe.',
           '**Huella de memoria:** ~1,1 GB en Q4_K_M. Cabe en cualquier teléfono con 6 GB+ de RAM.',
           '**Velocidad (tokens/seg):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Velocidad comparable a SmolLM 2.',
-          '**Fortalezas de calidad:** salida de calidad nativa en más de 35 idiomas (la mayoría de los modelos pequeños están centrados en inglés con multilingüe débil de respaldo), fuerte traducción entre los principales pares de idiomas, salida CJK coherente donde Phi-4 Mini y Llama 3.2 producen caracteres rotos.',
+          '**Fortalezas de calidad:** compatibilidad indicada con más de 100 idiomas y dialectos (la mayoría de los modelos pequeños están centrados en inglés con multilingüe débil de respaldo), fuerte traducción entre los principales pares de idiomas, salida CJK coherente donde Phi-4 Mini y Llama 3.2 producen caracteres rotos.',
           '**Debilidades de calidad:** razonamiento solo en inglés ligeramente más débil que Phi-4 Mini, escritura creativa natural más corta que Gemma 3 4B, tool calling más débil que Llama 3.2 3B.',
           '**El mejor para:** usuarios no angloparlantes (especialmente hablantes de chino, japonés, alemán, español y francés), viajeros que necesitan traducción sin conexión, o desarrolladores que crean funciones móviles multilingüe.',
         ],
@@ -968,6 +1025,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'Evalúa cualquier modelo pequeño nuevo primero por la RAM y después por la velocidad. Busca el tamaño de su archivo Q4_K_M, compáralo con la tabla por gama y solo entonces lee las afirmaciones de los benchmarks. El soporte en las apps también va por detrás de los lanzamientos de modelos: si un modelo no aparece en la lista curada de tu app, carga el GGUF desde Hugging Face.',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4, Qwen3.5, Granite 4.2 y Ministral 3: los modelos pequeños más recientes',
+        content:
+          '**Cuatro familias recientes de modelos pequeños pueden ejecutarse en móviles y portátiles: Gemma 4 (E2B, E4B), Qwen3.5 (0.8B, 2B, 4B), Granite 4.2 (3B) y Ministral 3 (3B). PromptQuorum no ha probado ninguna de ellas y ninguna está en la comparación de velocidad de los seis modelos, porque no existen cifras verificadas de tokens/seg en el dispositivo.** La tabla recoge lo que publican los fabricantes y la biblioteca de Ollama, para que ajustes el tamaño de descarga a la RAM de tu móvil.',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B, Qwen3.5 0.8B/2B/4B, Granite 4.2 3B y Ministral 3 3B son los modelos pequeños más recientes que pueden llegar al móvil; las cuatro familias indican una licencia Apache 2.0 y PromptQuorum no ha probado ninguna.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Estos modelos son más recientes que los seis de la comparación, así que no hay cifras de velocidad verificadas en un móvil. Lo que sí puedes comprobar hoy es el tamaño de descarga, que equivale aproximadamente a la RAM que necesita el modelo. Compara primero el tamaño del archivo con la RAM de tu móvil y prueba después un modelo cada vez en tu propia app.',
+          },
+        ],
+        items: [
+          '**Gemma 4 (Google):** la entrada de lanzamiento presenta los modelos Effective 2B (E2B) y Effective 4B (E4B), pensados para móviles y otros dispositivos edge, con entrada de imagen y audio, ventana de contexto de 128K y licencia Apache 2.0. Google los describe por los parámetros efectivos activos durante la inferencia; las descargas de Ollama son mayores de lo que sugiere esa cifra, así que compara con tu RAM el tamaño del archivo, no el nombre.',
+          '**Qwen3.5 (Alibaba Qwen):** multimodal de forma nativa (texto e imagen), con 201 idiomas y dialectos según la ficha del modelo y una ventana de contexto de 256K según Ollama. La ficha indica que, por su escala de parámetros, los modelos pequeños están pensados para prototipado, ajuste fino para tareas concretas y otros fines de investigación o desarrollo.',
+          '**Granite 4.2 3B (IBM):** un modelo de 3B solo de texto, con modo de razonamiento integrado, 128K de contexto nativo y licencia Apache 2.0. La ficha enumera 12 idiomas probados, entre ellos inglés, alemán, español, francés, japonés, portugués, árabe, coreano y chino. En Ollama usa `granite4.2:3b`; la etiqueta simple `granite4` corresponde a la familia anterior, Granite 4.0.',
+          '**Ministral 3 3B (Mistral AI):** un modelo de lenguaje de 3.4B más un codificador de visión de 0.4B, con entrada de imagen, ventana de contexto de 256K y licencia Apache 2.0. La ficha enumera inglés, francés, español, alemán, italiano, portugués, neerlandés, chino, japonés, coreano y árabe.',
+          '**Encaje en tu móvil:** ninguno de ellos está en la tabla por gamas de arriba. Solo por tamaño de archivo, Qwen3.5 0.8B (unos 1.2 GB) corresponde a la gama de 6 GB de RAM, y las descargas de 2 GB a 3 GB (Granite 4.2 3B, Qwen3.5 2B y 4B, Ministral 3 3B) a la de 8 GB de RAM. Gemma 4 E2B (desde 4.6 GB) y E4B (desde 6.6 GB) dejan poco margen en un móvil de 8 GB, por lo que los móviles de 12 GB de RAM son la opción más segura. Son estimaciones a partir del tamaño del archivo, no mediciones.',
+        ],
+        columns: ['Modelo', 'Tamaños', 'Contexto', 'Entrada', 'Licencia', 'Descarga en Ollama'],
+        rows: [
+          { 'Modelo': 'Gemma 4', 'Tamaños': 'E2B, E4B (también 12B, 26B, 31B)', 'Contexto': '128K (E2B, E4B)', 'Entrada': 'Texto, imagen, audio (E2B, E4B)', 'Licencia': 'Apache 2.0', 'Descarga en Ollama': 'e2b desde 4.6 GB, e4b desde 6.6 GB' },
+          { 'Modelo': 'Qwen3.5', 'Tamaños': '0.8B, 2B, 4B (también de 9B a 122B)', 'Contexto': '256K', 'Entrada': 'Texto, imagen', 'Licencia': 'Apache 2.0', 'Descarga en Ollama': '0.8b desde 1.2 GB, 2b desde 2.7 GB, 4b desde 3.3 GB' },
+          { 'Modelo': 'Granite 4.2', 'Tamaños': '3B (también 8B, 30B)', 'Contexto': '128K', 'Entrada': 'Texto', 'Licencia': 'Apache 2.0', 'Descarga en Ollama': '3b: 2.2 GB' },
+          { 'Modelo': 'Ministral 3', 'Tamaños': '3B (también 8B, 14B)', 'Contexto': '256K', 'Entrada': 'Texto, imagen', 'Licencia': 'Apache 2.0', 'Descarga en Ollama': '3b: 3.0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los tamaños de la tabla son la descarga más pequeña que Ollama lista para cada etiqueta. Los modelos con entrada de imagen o audio pueden ser mayores que un modelo solo de texto con el mismo número de parámetros, así que comprueba siempre el tamaño del archivo antes de descargar.',
           },
         ],
       },
@@ -1136,6 +1229,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Soporte de visión de Gemma 3 (4B, 12B, 27B) — [blog de Google](https://blog.google/technology/developers/gemma-3/).',
           'Familias de modelos SmolLM y SmolVLM2 — [organización Hugging Face TB](https://huggingface.co/HuggingFaceTB).',
           'Referencia de cuantización Q4_K_M — [documentación de llama.cpp](https://github.com/ggerganov/llama.cpp).',
+          'Entrada de lanzamiento de Gemma 4 — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/).',
+          'Ficha del modelo Qwen3.5 (Qwen3.5-2B) — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B).',
+          'Ficha del modelo Granite 4.2 3B — [IBM en Hugging Face](https://huggingface.co/ibm-granite/granite-4.2-3b).',
+          'Ficha del modelo Ministral 3 3B — [Mistral AI en Hugging Face](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512).',
+          'Tamaños de descarga y ventanas de contexto — [biblioteca de Ollama](https://ollama.com/library).',
         ],
       },
       faq: {
@@ -1176,7 +1274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden los modelos móviles manejar conversaciones de varios turnos?',
-            a: 'Sí para conversaciones cortas (5–10 turnos), con calidad que se degrada después. Los seis modelos tienen ventanas de contexto de 4.000–8.000 tokens; las conversaciones más largas exceden la ventana y el modelo pierde el hilo de los turnos anteriores. Para chat continuo que necesita memoria más allá de una sesión, el patrón práctico es: resumir la conversación periódicamente, almacenar el resumen y volver a proporcionarlo como contexto. La mayoría de las apps móviles (PocketPal AI, Private LLM) hacen esto automáticamente; LLM Farm requiere configuración manual.',
+            a: 'Sí para conversaciones cortas (5–10 turnos), con calidad que se degrada después. Las fichas de modelo y la biblioteca de Ollama indican ventanas de contexto de 8K (SmolLM 2) a 128K (Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B), con 32K–40K en Gemma 3 1B y Qwen3 1.7B, pero un contexto más largo también consume más RAM del móvil, así que revisa el ajuste de contexto de tu app. Cuando una conversación supera la ventana, el modelo pierde el hilo de los turnos anteriores. Para chat continuo que necesita memoria más allá de una sesión, el patrón práctico es: resumir la conversación periódicamente, almacenar el resumen y volver a proporcionarlo como contexto. La mayoría de las apps móviles (PocketPal AI, Private LLM) hacen esto automáticamente; LLM Farm requiere configuración manual.',
           },
           {
             q: '¿Funcionan estos modelos con entrada de voz?',
@@ -1228,9 +1326,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Seguirán siendo útiles los modelos móviles en 2027?',
-            a: 'Sí, pero los nombres de modelos específicos cambiarán. La frontera de los LLM pequeños para móviles se mueve aproximadamente cada 6–9 meses — para el Q4 de 2026 probablemente habrá nuevos modelos de ~3B que superen a Phi-4 Mini, y para mediados de 2027 la clase de 1B–2B probablemente hará lo que los modelos de 3B–4B hacen hoy. La categoría no queda obsoleta; las recomendaciones específicas rotan. Vuelve a revisar este artículo (próxima actualización: 2027-04-19) para la siguiente generación.',
+            a: 'Sí, pero los nombres de modelos específicos cambiarán. La frontera de los LLM pequeños para móviles se mueve aproximadamente cada 6–9 meses — para el Q4 de 2026 probablemente habrá nuevos modelos de ~3B que superen a Phi-4 Mini, y para mediados de 2027 la clase de 1B–2B probablemente hará lo que los modelos de 3B–4B hacen hoy. La categoría no queda obsoleta; las recomendaciones específicas rotan. Vuelve a revisar este artículo (próxima actualización: 2027-06-12) para la siguiente generación.',
           },
           { q: "¿Hay un Gemma más reciente que Gemma 3 para teléfonos?", a: "Sí. Según [el anuncio de Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google lanzó Gemma 4, que incluye los modelos pequeños E2B y E4B diseñados para teléfonos y otros dispositivos de borde. Esta página compara Gemma 3, y PromptQuorum no ha probado Gemma 4 E2B ni E4B." },
+          {
+            q: '¿Qué modelos pequeños más recientes merece la pena probar en el móvil?',
+            a: 'Cuatro familias son los candidatos principales además de los seis modelos centrales: Gemma 4 E2B y E4B, Qwen3.5 0.8B, 2B y 4B, Granite 4.2 3B y Ministral 3 3B. Según sus fichas de modelo o sus entradas de lanzamiento, las cuatro se publican con licencia Apache 2.0. PromptQuorum no las ha probado, por lo que este artículo no ofrece cifras de velocidad; compara primero el tamaño de descarga de Ollama con la RAM de tu móvil.',
+          },
+          {
+            q: '¿Cuáles de los modelos pequeños más recientes aceptan imágenes o audio?',
+            a: 'Gemma 4 E2B y E4B aceptan entrada de texto, imagen y audio. Qwen3.5 y Ministral 3 3B aceptan texto e imágenes. Granite 4.2 3B es solo de texto. Tu app debe ofrecer la entrada de imagen o audio para el modelo; si no, solo chateará con texto.',
+          },
+          {
+            q: '¿Por qué Gemma 4 E2B es una descarga de 4.6 GB si es un modelo «2B»?',
+            a: 'La «E» significa parámetros efectivos: Google describe E2B y E4B por los parámetros activos durante la inferencia, no por el tamaño del archivo. La biblioteca de Ollama lista gemma4:e2b desde 4.6 GB y gemma4:e4b desde 6.6 GB, así que compara con la RAM de tu móvil el tamaño del archivo, no el nombre.',
+          },
         ],
       },
       relatedReading: {
@@ -1255,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm',
       inLanguage: 'es',
       datePublished: '2026-05-24',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -1265,8 +1375,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: 'Melhores modelos de LLM para celulares em 2026: Phi-4 Mini vs Gemma 3 vs SmolLM',
     seoTitle: 'Melhor LLM para celular em 2026: 6 modelos comparados',
@@ -1316,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modelo multimodal no dispositivo',
     ],
     leadAnswerBlock:
-      '**Para a maioria dos celulares premium (8 GB+ de RAM) em 2026, o Phi-4 Mini (3.8B) com quantização Q4_K_M é o modelo mais inteligente que roda a uma velocidade utilizável (~13–18 tokens/seg no iPhone 17 Pro).** Em celulares mais antigos de 6 GB, o Qwen3 1.7B ou o SmolLM 2 1.7B cabem confortavelmente e produzem respostas curtas coerentes. O SmolLM 2 1.7B é o mais rápido em tokens por segundo em todos os celulares de referência. O Qwen3 1.7B é a melhor opção multilíngue (mais de 35 idiomas, incluindo chinês, japonês e árabe). O Gemma 3 4B é o padrão equilibrado quando o Phi-4 Mini não está disponível no seu app. O Gemma 3 1B é a opção leve para celulares muito antigos (4 GB de RAM). O Llama 3.2 3B é o todo-terreno 3B mais amplamente suportado com o suporte de ferramentas mais amplo. O melhor celular para LLMs locais é o que tem mais RAM e o chip premium mais recente — 8 GB de RAM é o mínimo prático para os modelos de 3B–4B e 12 GB para Q5_K_M.',
+      '**Para a maioria dos celulares premium (8 GB+ de RAM) em 2026, o Phi-4 Mini (3.8B) com quantização Q4_K_M é o modelo mais inteligente que roda a uma velocidade utilizável (~13–18 tokens/seg no iPhone 17 Pro).** Em celulares mais antigos de 6 GB, o Qwen3 1.7B ou o SmolLM 2 1.7B cabem confortavelmente e produzem respostas curtas coerentes. O SmolLM 2 1.7B é o mais rápido em tokens por segundo em todos os celulares de referência. O Qwen3 1.7B é a melhor opção multilíngue (mais de 100 idiomas, incluindo chinês, japonês e árabe). O Gemma 3 4B é o padrão equilibrado quando o Phi-4 Mini não está disponível no seu app. O Gemma 3 1B é a opção leve para celulares muito antigos (4 GB de RAM). O Llama 3.2 3B é o todo-terreno 3B mais amplamente suportado com o suporte de ferramentas mais amplo. O melhor celular para LLMs locais é o que tem mais RAM e o chip premium mais recente — 8 GB de RAM é o mínimo prático para os modelos de 3B–4B e 12 GB para Q5_K_M.',
     quickAnswerTop: {
       question: 'Qual é o melhor modelo LLM local para celular em 2026?',
       answer:
@@ -1326,11 +1436,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gemma 3 4B — opção equilibrada padrão. Boa qualidade, mas mais lento que o Phi-4 Mini no mesmo hardware.',
         'Gemma 3 1B — para celulares antigos (4 GB de RAM). Rápido, mas com raciocínio limitado.',
         'SmolLM 2 1.7B — o mais rápido em tokens/seg em todos os celulares de referência. O melhor para chat ágil em dispositivos intermediários.',
-        'Qwen3 1.7B — o melhor modelo de celular multilíngue (mais de 35 idiomas). O melhor para tradução e chat em idiomas diferentes do inglês.',
+        'Qwen3 1.7B — o melhor modelo de celular multilíngue (mais de 100 idiomas). O melhor para tradução e chat em idiomas diferentes do inglês.',
         'Llama 3.2 3B — o todo-terreno 3B mais amplamente suportado. O melhor 3B para tool calling, RAG e apps com maior compatibilidade.',
         'Quantização: baixe Q4_K_M GGUF para os seis. Q5/Q6 apenas se o seu celular tiver 12 GB+ de RAM e o app suportar.',
       ],
-      updatedDate: '2026-10-19',
+      updatedDate: '2026-12-12',
     },
     toc: [
       { label: 'Pontos principais', anchor: '#key-takeaways' },
@@ -1344,6 +1454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B: o melhor modelo de celular multilíngue', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: o todo-terreno 3B de confiança', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 e Gemma 3n: novos modelos pequenos', anchor: '#newer-models' },
+      { label: 'Gemma 4, Qwen3.5, Granite 4.2 e Ministral 3: os modelos pequenos mais recentes', anchor: '#latest-small-models' },
       { label: 'Quantização para celular: Q4_K_M como padrão', anchor: '#quantization' },
       { label: 'Tamanhos de download dos modelos em MB', anchor: '#download-sizes' },
       { label: 'Veredicto por gama: premium vs intermediária vs econômica', anchor: '#per-tier-verdict' },
@@ -1361,7 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**O Phi-4 Mini (3.8B) é o modelo pequeno mais inteligente em 2026.** O melhor para celulares premium com 8 GB+ de RAM — roda a ~13–18 tokens/seg no iPhone 17 Pro e ~10–15 no iPhone 16 Pro. O maior raciocínio por parâmetro de qualquer modelo sub-4B.',
           '**O SmolLM 2 1.7B é o mais rápido em tokens por segundo em todos os celulares de referência.** ~26–32 tok/seg no iPhone 17 Pro, ~20–28 no Galaxy S25 Ultra. O melhor quando a velocidade de resposta importa mais que a profundidade (chat ágil, tarefas de autocompletar).',
-          '**O Qwen3 1.7B é o melhor modelo de celular multilíngue.** Treinado em mais de 35 idiomas incluindo chinês, japonês, árabe e alemão com saída de qualidade nativa. A melhor opção para tradução, redação em outros idiomas e uso em viagens.',
+          '**O Qwen3 1.7B é o melhor modelo de celular multilíngue.** Sua ficha de modelo indica suporte a mais de 100 idiomas e dialetos, incluindo chinês, japonês, árabe e alemão. A melhor opção para tradução, redação em outros idiomas e uso em viagens.',
           '**O Gemma 3 4B é a opção equilibrada padrão.** Ligeiramente mais lento que o Phi-4 Mini no mesmo hardware, mas equiparável em chat e resumo. O melhor quando o Phi-4 Mini não está disponível no seu app ou você prefere a mistura de dados de treinamento do Google.',
           '**O Gemma 3 1B é a opção leve para celulares antigos.** Cabe em 4 GB de RAM (iPhone SE 3ª geração, Android antigo). Raciocínio multietapas limitado, mas produz respostas coerentes de 1–2 parágrafos mais rápido que qualquer outro modelo em hardware fraco.',
           '**O Llama 3.2 3B é o todo-terreno 3B mais amplamente suportado.** O melhor suporte de tool calling entre os seis, a maior compatibilidade com apps e o maior ecossistema comunitário de fine-tunes. Ligeiramente atrás do Phi-4 Mini em qualidade bruta, mas mais confiável em casos limite.',
@@ -1383,6 +1494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fonte de quantização:** os seis disponíveis como Q4_K_M GGUF no Hugging Face e via PocketPal AI / MLC Chat / LM Studio.',
           '**Tamanho de download (Q4_K_M, MB):** Gemma 3 1B ~720, Qwen3 1.7B ~1.100, SmolLM 2 ~1.100, Llama 3.2 3B ~2.200, Phi-4 Mini ~2.700, Gemma 3 4B ~2.900 — veja a tabela de tamanhos abaixo.',
           '**Modelos mais novos fora da comparação de velocidade:** SmolLM 3 (3B, Hugging Face, julho de 2025) e Gemma 3n (E2B / E4B, Google). Entrada de imagem: só o Gemma 3 4B entre os seis.',
+          '**Modelos pequenos mais recentes (biblioteca do Ollama, não testados pela PromptQuorum):** Gemma 4 E2B/E4B (a partir de 4.6 / 6.6 GB), Qwen3.5 0.8B/2B/4B (a partir de 1.2 / 2.7 / 3.3 GB), Granite 4.2 3B (2.2 GB), Ministral 3 3B (3.0 GB).',
         ],
       },
       whichModel: {
@@ -1451,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Modelo': 'Gemma 3 4B', 'Tamanho': '4B', 'Tokens/seg (17 Pro)': '~10–13', 'Melhor para': 'Opção equilibrada quando o Phi-4 Mini não está disponível' },
           { 'Modelo': 'Gemma 3 1B', 'Tamanho': '1B', 'Tokens/seg (17 Pro)': '~35–45', 'Melhor para': 'Celulares antigos (4 GB de RAM)' },
           { 'Modelo': 'SmolLM 2', 'Tamanho': '1.7B', 'Tokens/seg (17 Pro)': '~26–32', 'Melhor para': 'Tokens/seg mais rápidos, chat ágil' },
-          { 'Modelo': 'Qwen3', 'Tamanho': '1.7B', 'Tokens/seg (17 Pro)': '~24–32', 'Melhor para': 'O melhor multilíngue (mais de 35 idiomas)' },
+          { 'Modelo': 'Qwen3', 'Tamanho': '1.7B', 'Tokens/seg (17 Pro)': '~24–32', 'Melhor para': 'O melhor multilíngue (mais de 100 idiomas)' },
           { 'Modelo': 'Llama 3.2', 'Tamanho': '3B', 'Tokens/seg (17 Pro)': '~16–22', 'Melhor para': 'A melhor opção 3B, tool calling, RAG' },
         ],
         note:
@@ -1551,12 +1663,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: o melhor modelo de celular multilíngue',
         content:
-          '**O Qwen3 1.7B (Alibaba, 2024) é o melhor modelo de celular multilíngue em 2026 — treinado em mais de 35 idiomas incluindo chinês, japonês, coreano, árabe, alemão, francês, espanhol e russo.** A melhor opção para tradução, chat em idiomas diferentes do inglês e uso em viagens onde o usuário troca de idioma no meio da conversa.',
+          '**O Qwen3 1.7B (Alibaba, 2024) é o melhor modelo de celular multilíngue em 2026 — sua ficha de modelo indica suporte a mais de 100 idiomas e dialetos, incluindo chinês, japonês, coreano, árabe, alemão, francês, espanhol e russo.** A melhor opção para tradução, chat em idiomas diferentes do inglês e uso em viagens onde o usuário troca de idioma no meio da conversa.',
         items: [
           '**Parâmetros e treinamento:** 1,7B parâmetros; treinado no corpus multilíngue da Alibaba com forte representação de idiomas CJK, árabe e as principais línguas europeias. Arquitetura otimizada para raciocínio multilíngue.',
           '**Consumo de memória:** ~1,1 GB em Q4_K_M. Cabe em qualquer celular com 6 GB+ de RAM.',
           '**Velocidade (tokens/seg):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Velocidade comparável ao SmolLM 2.',
-          '**Pontos fortes de qualidade:** saída de qualidade nativa em mais de 35 idiomas (a maioria dos modelos pequenos é centrada no inglês com multilíngue fraco de fallback), forte tradução entre os principais pares de idiomas, saída CJK coerente onde o Phi-4 Mini e o Llama 3.2 produzem caracteres quebrados.',
+          '**Pontos fortes de qualidade:** suporte indicado a mais de 100 idiomas e dialetos (a maioria dos modelos pequenos é centrada no inglês com multilíngue fraco de fallback), forte tradução entre os principais pares de idiomas, saída CJK coerente onde o Phi-4 Mini e o Llama 3.2 produzem caracteres quebrados.',
           '**Pontos fracos de qualidade:** raciocínio só em inglês ligeiramente mais fraco que o Phi-4 Mini, escrita criativa natural mais curta que o Gemma 3 4B, tool calling mais fraco que o Llama 3.2 3B.',
           '**O melhor para:** usuários não anglófonos (especialmente falantes de chinês, japonês, alemão, espanhol e francês), viajantes que precisam de tradução offline, ou desenvolvedores que criam recursos de celular multilíngues.',
         ],
@@ -1602,6 +1714,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'Avalie qualquer modelo pequeno novo primeiro pela RAM e depois pela velocidade. Encontre o tamanho do arquivo Q4_K_M, compare com a tabela por gama e só então leia as alegações de benchmark. O suporte nos apps também demora a acompanhar os lançamentos — se um modelo não estiver na lista curada do seu app, carregue o GGUF do Hugging Face manualmente.',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4, Qwen3.5, Granite 4.2 e Ministral 3: os modelos pequenos mais recentes',
+        content:
+          '**Quatro famílias recentes de modelos pequenos podem rodar em celulares e notebooks: Gemma 4 (E2B, E4B), Qwen3.5 (0.8B, 2B, 4B), Granite 4.2 (3B) e Ministral 3 (3B). A PromptQuorum não testou nenhuma delas e nenhuma está na comparação de velocidade dos seis modelos, porque não existem números verificados de tokens/s no aparelho.** A tabela mostra o que os fabricantes e a biblioteca do Ollama publicam, para que você compare o tamanho do download com a RAM do seu celular.',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B, Qwen3.5 0.8B/2B/4B, Granite 4.2 3B e Ministral 3 3B são os modelos pequenos mais recentes que podem chegar ao celular; as quatro famílias indicam licença Apache 2.0 e a PromptQuorum não testou nenhuma.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Esses modelos são mais novos que os seis da comparação, então não há números de velocidade verificados em celular. O que você pode conferir hoje é o tamanho do download, que equivale aproximadamente à RAM de que o modelo precisa. Compare primeiro o tamanho do arquivo com a RAM do seu celular e depois teste um modelo de cada vez no seu próprio app.',
+          },
+        ],
+        items: [
+          '**Gemma 4 (Google):** o post de lançamento apresenta os modelos Effective 2B (E2B) e Effective 4B (E4B), feitos para celulares e outros dispositivos de borda, com entrada de imagem e áudio, janela de contexto de 128K e licença Apache 2.0. O Google os descreve pelos parâmetros efetivos ativos durante a inferência; os downloads do Ollama são maiores do que esse número sugere, então compare com a sua RAM o tamanho do arquivo, não o nome.',
+          '**Qwen3.5 (Alibaba Qwen):** multimodal de forma nativa (texto e imagem), com 201 idiomas e dialetos segundo a ficha do modelo e janela de contexto de 256K segundo o Ollama. A ficha informa que, dada a escala de parâmetros, os modelos pequenos se destinam a prototipagem, ajuste fino para tarefas específicas e outros fins de pesquisa ou desenvolvimento.',
+          '**Granite 4.2 3B (IBM):** um modelo de 3B somente de texto, com modo de raciocínio integrado, 128K de contexto nativo e licença Apache 2.0. A ficha lista 12 idiomas testados, entre eles inglês, alemão, espanhol, francês, japonês, português, árabe, coreano e chinês. No Ollama use `granite4.2:3b`; a tag simples `granite4` é a família anterior, Granite 4.0.',
+          '**Ministral 3 3B (Mistral AI):** um modelo de linguagem de 3.4B mais um codificador de visão de 0.4B, com entrada de imagem, janela de contexto de 256K e licença Apache 2.0. A ficha lista inglês, francês, espanhol, alemão, italiano, português, holandês, chinês, japonês, coreano e árabe.',
+          '**Cabe no seu celular?** Nenhum deles está na tabela por faixa acima. Só pelo tamanho do arquivo, o Qwen3.5 0.8B (cerca de 1.2 GB) pertence à faixa de 6 GB de RAM, e os downloads de 2 GB a 3 GB (Granite 4.2 3B, Qwen3.5 2B e 4B, Ministral 3 3B) à faixa de 8 GB de RAM. O Gemma 4 E2B (a partir de 4.6 GB) e o E4B (a partir de 6.6 GB) deixam pouca folga num celular de 8 GB, então celulares com 12 GB de RAM são a escolha mais segura. São estimativas a partir do tamanho do arquivo, não medições.',
+        ],
+        columns: ['Modelo', 'Tamanhos', 'Contexto', 'Entrada', 'Licença', 'Download no Ollama'],
+        rows: [
+          { 'Modelo': 'Gemma 4', 'Tamanhos': 'E2B, E4B (também 12B, 26B, 31B)', 'Contexto': '128K (E2B, E4B)', 'Entrada': 'Texto, imagem, áudio (E2B, E4B)', 'Licença': 'Apache 2.0', 'Download no Ollama': 'e2b a partir de 4.6 GB, e4b a partir de 6.6 GB' },
+          { 'Modelo': 'Qwen3.5', 'Tamanhos': '0.8B, 2B, 4B (também de 9B a 122B)', 'Contexto': '256K', 'Entrada': 'Texto, imagem', 'Licença': 'Apache 2.0', 'Download no Ollama': '0.8b a partir de 1.2 GB, 2b de 2.7 GB, 4b de 3.3 GB' },
+          { 'Modelo': 'Granite 4.2', 'Tamanhos': '3B (também 8B, 30B)', 'Contexto': '128K', 'Entrada': 'Texto', 'Licença': 'Apache 2.0', 'Download no Ollama': '3b: 2.2 GB' },
+          { 'Modelo': 'Ministral 3', 'Tamanhos': '3B (também 8B, 14B)', 'Contexto': '256K', 'Entrada': 'Texto, imagem', 'Licença': 'Apache 2.0', 'Download no Ollama': '3b: 3.0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Os tamanhos da tabela são o menor download que o Ollama lista para cada tag. Modelos com entrada de imagem ou áudio podem ser maiores que um modelo somente de texto com o mesmo número de parâmetros, então confira sempre o tamanho do arquivo antes de baixar.',
           },
         ],
       },
@@ -1770,6 +1918,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Suporte a visão do Gemma 3 (4B, 12B, 27B) — [blog do Google](https://blog.google/technology/developers/gemma-3/).',
           'Famílias de modelos SmolLM e SmolVLM2 — [organização Hugging Face TB](https://huggingface.co/HuggingFaceTB).',
           'Referência de quantização Q4_K_M — [documentação do llama.cpp](https://github.com/ggerganov/llama.cpp).',
+          'Post de lançamento do Gemma 4 — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/).',
+          'Ficha do modelo Qwen3.5 (Qwen3.5-2B) — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B).',
+          'Ficha do modelo Granite 4.2 3B — [IBM no Hugging Face](https://huggingface.co/ibm-granite/granite-4.2-3b).',
+          'Ficha do modelo Ministral 3 3B — [Mistral AI no Hugging Face](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512).',
+          'Tamanhos de download e janelas de contexto — [biblioteca do Ollama](https://ollama.com/library).',
         ],
       },
       faq: {
@@ -1810,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Os modelos de celular conseguem lidar com conversas de vários turnos?',
-            a: 'Sim para conversas curtas (5–10 turnos), com qualidade que se degrada depois. Os seis modelos têm janelas de contexto de 4.000–8.000 tokens; as conversas mais longas excedem a janela e o modelo perde o fio dos turnos anteriores. Para chat contínuo que precisa de memória além de uma sessão, o padrão prático é: resumir a conversa periodicamente, armazenar o resumo e fornecê-lo novamente como contexto. A maioria dos apps de celular (PocketPal AI, Private LLM) faz isso automaticamente; o LLM Farm requer configuração manual.',
+            a: 'Sim para conversas curtas (5–10 turnos), com qualidade que se degrada depois. As fichas dos modelos e a biblioteca do Ollama listam janelas de contexto de 8K (SmolLM 2) a 128K (Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B), com 32K–40K no Gemma 3 1B e no Qwen3 1.7B, mas um contexto maior também consome mais RAM do celular, então confira a configuração de contexto do seu app. Quando a conversa excede a janela, o modelo perde o fio dos turnos anteriores. Para chat contínuo que precisa de memória além de uma sessão, o padrão prático é: resumir a conversa periodicamente, armazenar o resumo e fornecê-lo novamente como contexto. A maioria dos apps de celular (PocketPal AI, Private LLM) faz isso automaticamente; o LLM Farm requer configuração manual.',
           },
           {
             q: 'Esses modelos funcionam com entrada de voz?',
@@ -1862,9 +2015,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Os modelos de celular ainda serão úteis em 2027?',
-            a: 'Sim, mas os nomes de modelos específicos vão mudar. A fronteira dos LLMs pequenos para celular se move aproximadamente a cada 6–9 meses — até o Q4 de 2026 provavelmente haverá novos modelos de ~3B que superem o Phi-4 Mini, e até meados de 2027 a classe de 1B–2B provavelmente fará o que os modelos de 3B–4B fazem hoje. A categoria não fica obsoleta; as recomendações específicas rotacionam. Volte a revisar este artigo (próxima atualização: 2027-04-19) para a próxima geração.',
+            a: 'Sim, mas os nomes de modelos específicos vão mudar. A fronteira dos LLMs pequenos para celular se move aproximadamente a cada 6–9 meses — até o Q4 de 2026 provavelmente haverá novos modelos de ~3B que superem o Phi-4 Mini, e até meados de 2027 a classe de 1B–2B provavelmente fará o que os modelos de 3B–4B fazem hoje. A categoria não fica obsoleta; as recomendações específicas rotacionam. Volte a revisar este artigo (próxima atualização: 2027-06-12) para a próxima geração.',
           },
           { q: "Existe um Gemma mais recente que o Gemma 3 para celulares?", a: "Sim. Segundo [o anúncio do Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), o Google lançou o Gemma 4, que inclui os modelos pequenos E2B e E4B criados para celulares e outros dispositivos de borda. Esta página compara o Gemma 3, e a PromptQuorum não testou o Gemma 4 E2B nem o E4B." },
+          {
+            q: 'Quais modelos pequenos mais recentes vale a pena testar no celular?',
+            a: 'Quatro famílias são os principais candidatos além dos seis modelos centrais: Gemma 4 E2B e E4B, Qwen3.5 0.8B, 2B e 4B, Granite 4.2 3B e Ministral 3 3B. Segundo as fichas dos modelos ou os posts de lançamento, as quatro são publicadas com licença Apache 2.0. A PromptQuorum não as testou, por isso este artigo não traz números de velocidade; compare primeiro o tamanho do download no Ollama com a RAM do seu celular.',
+          },
+          {
+            q: 'Quais dos modelos pequenos mais recentes aceitam imagens ou áudio?',
+            a: 'O Gemma 4 E2B e o E4B aceitam texto, imagem e áudio. O Qwen3.5 e o Ministral 3 3B aceitam texto e imagens. O Granite 4.2 3B é somente de texto. Seu app precisa oferecer a entrada de imagem ou áudio para o modelo; caso contrário, ele só conversa em texto.',
+          },
+          {
+            q: 'Por que o Gemma 4 E2B é um download de 4.6 GB se é um modelo "2B"?',
+            a: 'O "E" significa parâmetros efetivos: o Google descreve o E2B e o E4B pelos parâmetros ativos durante a inferência, não pelo tamanho do arquivo. A biblioteca do Ollama lista gemma4:e2b a partir de 4.6 GB e gemma4:e4b a partir de 6.6 GB, então compare com a RAM do seu celular o tamanho do arquivo, não o nome.',
+          },
         ],
       },
       relatedReading: {
@@ -1889,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -1899,8 +2064,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: 'Beste mobile KI-Modelle für Smartphones 2026: Phi-4 Mini vs. Gemma 3 vs. SmolLM',
     seoTitle: 'Bestes LLM fürs Smartphone 2026: 6 Modelle im Vergleich',
@@ -1951,7 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'On-Device multimodales Modell',
     ],
     leadAnswerBlock:
-      '**Für die meisten Flaggschiff-Smartphones (8 GB+ RAM) in 2026 ist Phi-4 Mini (3.8B) mit Q4_K_M-Quantisierung das klügste Modell, das mit nutzbarer Geschwindigkeit läuft (~13–18 Tokens/Sek. auf dem iPhone 17 Pro).** Auf älteren 6-GB-Geräten passen Qwen3 1.7B oder SmolLM 2 1.7B problemlos und liefern kohärente Kurzantworten. SmolLM 2 1.7B ist das schnellste Modell (Tokens pro Sekunde) auf jedem Referenz-Smartphone. Qwen3 1.7B ist die stärkste mehrsprachige Option (35+ Sprachen, darunter Chinesisch, Japanisch und Arabisch). Gemma 3 4B ist der ausgewogene Standard, wenn Phi-4 Mini in Ihrer App nicht verfügbar ist. Gemma 3 1B ist die leichte Wahl für sehr alte Geräte (4 GB RAM). Llama 3.2 3B ist der am weitesten unterstützte 3B-Allrounder mit der breitesten Tool-Unterstützung. Das beste Smartphone für lokale LLMs ist das mit dem meisten RAM und dem neuesten Flaggschiff-Chip – 8 GB RAM sind das praktische Minimum für die 3B–4B-Modelle, 12 GB für Q5_K_M.',
+      '**Für die meisten Flaggschiff-Smartphones (8 GB+ RAM) in 2026 ist Phi-4 Mini (3.8B) mit Q4_K_M-Quantisierung das klügste Modell, das mit nutzbarer Geschwindigkeit läuft (~13–18 Tokens/Sek. auf dem iPhone 17 Pro).** Auf älteren 6-GB-Geräten passen Qwen3 1.7B oder SmolLM 2 1.7B problemlos und liefern kohärente Kurzantworten. SmolLM 2 1.7B ist das schnellste Modell (Tokens pro Sekunde) auf jedem Referenz-Smartphone. Qwen3 1.7B ist die stärkste mehrsprachige Option (über 100 Sprachen, darunter Chinesisch, Japanisch und Arabisch). Gemma 3 4B ist der ausgewogene Standard, wenn Phi-4 Mini in Ihrer App nicht verfügbar ist. Gemma 3 1B ist die leichte Wahl für sehr alte Geräte (4 GB RAM). Llama 3.2 3B ist der am weitesten unterstützte 3B-Allrounder mit der breitesten Tool-Unterstützung. Das beste Smartphone für lokale LLMs ist das mit dem meisten RAM und dem neuesten Flaggschiff-Chip – 8 GB RAM sind das praktische Minimum für die 3B–4B-Modelle, 12 GB für Q5_K_M.',
     quickAnswerTop: {
       question: 'Was ist das beste lokale KI-Modell für Mobilgeräte in 2026?',
       answer:
@@ -1961,11 +2126,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gemma 3 4B – ausgewogener Standard. Solide Qualität, aber langsamer als Phi-4 Mini auf gleicher Hardware.',
         'Gemma 3 1B – für ältere Geräte (4 GB RAM). Schnell, aber eingeschränkte Schlussfolgerngstiefe.',
         'SmolLM 2 1.7B – schnellste Tokens/Sek. auf jedem Referenz-Smartphone. Ideal für reaktionsschnellen Chat auf Mittelklassegeräten.',
-        'Qwen3 1.7B – stärkstes mehrsprachiges Mobilmodell (35+ Sprachen). Optimal für Übersetzung, nicht-englischsprachigen Chat.',
+        'Qwen3 1.7B – stärkstes mehrsprachiges Mobilmodell (über 100 Sprachen). Optimal für Übersetzung, nicht-englischsprachigen Chat.',
         'Llama 3.2 3B – am weitesten unterstützter 3B-Allrounder. Bestes 3B-Modell für Tool Calling, RAG und breit kompatible Apps.',
         'Quantisierung: alle sechs als Q4_K_M GGUF herunterladen. Q5/Q6 nur bei 12 GB+ RAM und App-Unterstützung.',
       ],
-      updatedDate: '2026-10-19',
+      updatedDate: '2026-12-12',
     },
     toc: [
       { label: 'Zusammenfassung', anchor: '#key-takeaways' },
@@ -1979,6 +2144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1,7B: Stärkstes mehrsprachiges Mobilmodell', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: Zuverlässiger 3B-Allrounder', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 und Gemma 3n: Neuere kleine Modelle', anchor: '#newer-models' },
+      { label: 'Gemma 4, Qwen3.5, Granite 4.2 und Ministral 3: Neueste kleine Modelle', anchor: '#latest-small-models' },
       { label: 'Quantisierung für Mobilgeräte: Q4_K_M als Standard', anchor: '#quantization' },
       { label: 'Download-Größen der Modelle in MB', anchor: '#download-sizes' },
       { label: 'Urteil nach Geräteklasse: Flaggschiff vs. Mittelklasse vs. Budget', anchor: '#per-tier-verdict' },
@@ -1996,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) ist das klügste kleine Modell in 2026.** Optimal für Flaggschiff-Smartphones mit 8 GB+ RAM – läuft mit ~13–18 Tokens/Sek. auf dem iPhone 17 Pro und ~10–15 auf dem iPhone 16 Pro. Stärkstes Schlussfolgerungsvermögen pro Parameter aller Modelle unter 4B.',
           '**SmolLM 2 1.7B ist das schnellste Modell (Tokens pro Sekunde) auf jedem Referenz-Smartphone.** ~26–32 Tok/Sek. auf dem iPhone 17 Pro, ~20–28 auf dem Galaxy S25 Ultra. Optimal, wenn Reaktionsschnelligkeit wichtiger ist als Antworttiefe (schneller Chat, Autovervollständigungs-Aufgaben).',
-          '**Qwen3 1.7B ist das stärkste mehrsprachige Mobilmodell.** Trainiert auf 35+ Sprachen, darunter Chinesisch, Japanisch, Arabisch und Deutsch, mit muttersprachlicher Ausgabequalität. Erste Wahl für Übersetzung, nicht-englischsprachiges Verfassen und auf Reisen.',
+          '**Qwen3 1.7B ist das stärkste mehrsprachige Mobilmodell.** Laut Modellkarte unterstützt es über 100 Sprachen und Dialekte, darunter Chinesisch, Japanisch, Arabisch und Deutsch. Erste Wahl für Übersetzung, nicht-englischsprachiges Verfassen und auf Reisen.',
           '**Gemma 3 4B ist der ausgewogene Standard.** Auf gleicher Hardware etwas langsamer als Phi-4 Mini, aber gleichwertig bei Chat und Zusammenfassung. Optimal, wenn Phi-4 Mini in Ihrer App nicht verfügbar ist oder Sie Googles Trainings-Datenmix bevorzugen.',
           '**Gemma 3 1B ist die leichte Wahl für ältere Geräte.** Passt in 4 GB RAM (iPhone SE 3. Generation, älteres Android). Eingeschränkte mehrstufige Schlussfolgerung, erzeugt aber auf schwächerer Hardware schneller kohärente 1–2-Absatz-Antworten als jedes andere Modell.',
           '**Llama 3.2 3B ist der am weitesten unterstützte 3B-Allrounder.** Beste Tool-Calling-Unterstützung unter den sechs Modellen, breiteste App-Kompatibilität, größtes Community-Fine-Tune-Ökosystem. Etwas hinter Phi-4 Mini bei der Rohqualität, aber zuverlässiger in Grenzfällen.',
@@ -2018,6 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Quelle der Quantisierung:** alle sechs als Q4_K_M GGUF auf Hugging Face und über PocketPal AI / MLC Chat / LM Studio verfügbar.',
           '**Download-Größe (Q4_K_M, MB):** Gemma 3 1B ~720, Qwen3 1.7B ~1.100, SmolLM 2 ~1.100, Llama 3.2 3B ~2.200, Phi-4 Mini ~2.700, Gemma 3 4B ~2.900 – siehe Größentabelle weiter unten.',
           '**Neuere Modelle, nicht im Geschwindigkeitsvergleich:** SmolLM 3 (3B, Hugging Face, Juli 2025) und Gemma 3n (E2B / E4B, Google). Bildeingabe: unter den sechs nur Gemma 3 4B.',
+          '**Neueste kleine Modelle (Ollama-Bibliothek, von PromptQuorum nicht getestet):** Gemma 4 E2B/E4B (ab 4,6 / 6,6 GB), Qwen3.5 0.8B/2B/4B (ab 1,2 / 2,7 / 3,3 GB), Granite 4.2 3B (2,2 GB), Ministral 3 3B (3,0 GB).',
         ],
       },
       whichModel: {
@@ -2086,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Modell': 'Gemma 3 4B', 'Größe': '4B', 'Tokens/Sek. (17 Pro)': '~10–13', 'Geeignet für': 'Ausgewogener Standard, wenn Phi-4 Mini nicht verfügbar' },
           { 'Modell': 'Gemma 3 1B', 'Größe': '1B', 'Tokens/Sek. (17 Pro)': '~35–45', 'Geeignet für': 'Ältere Geräte (4 GB RAM)' },
           { 'Modell': 'SmolLM 2', 'Größe': '1,7B', 'Tokens/Sek. (17 Pro)': '~26–32', 'Geeignet für': 'Schnellste Tokens/Sek., reaktionsschneller Chat' },
-          { 'Modell': 'Qwen3', 'Größe': '1,7B', 'Tokens/Sek. (17 Pro)': '~24–32', 'Geeignet für': 'Beste Mehrsprachigkeit (35+ Sprachen)' },
+          { 'Modell': 'Qwen3', 'Größe': '1,7B', 'Tokens/Sek. (17 Pro)': '~24–32', 'Geeignet für': 'Beste Mehrsprachigkeit (über 100 Sprachen)' },
           { 'Modell': 'Llama 3.2', 'Größe': '3B', 'Tokens/Sek. (17 Pro)': '~16–22', 'Geeignet für': 'Stärkste 3B-Option, Tool Calling, RAG' },
         ],
         note:
@@ -2186,12 +2353,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1,7B: Stärkstes mehrsprachiges Mobilmodell',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) ist das stärkste mehrsprachige Mobilmodell in 2026 – trainiert auf 35+ Sprachen, darunter Chinesisch, Japanisch, Koreanisch, Arabisch, Deutsch, Französisch, Spanisch und Russisch.** Beste Wahl für Übersetzung, nicht-englischsprachigen Chat und Reisenutzung, bei der die Nutzerinnen und Nutzer mitten im Gespräch die Sprache wechseln.',
+          '**Qwen3 1.7B (Alibaba, 2024) ist das stärkste mehrsprachige Mobilmodell in 2026 – laut Modellkarte unterstützt es über 100 Sprachen und Dialekte, darunter Chinesisch, Japanisch, Koreanisch, Arabisch, Deutsch, Französisch, Spanisch und Russisch.** Beste Wahl für Übersetzung, nicht-englischsprachigen Chat und Reisenutzung, bei der die Nutzerinnen und Nutzer mitten im Gespräch die Sprache wechseln.',
         items: [
           '**Parameter und Training:** 1,7B Parameter; trainiert auf Alibabas mehrsprachigem Korpus mit starker Repräsentation von CJK-Sprachen, Arabisch und den wichtigsten europäischen Sprachen. Architektur für mehrsprachiges Schlussfolgern optimiert.',
           '**Speicherbedarf:** ~1,1 GB bei Q4_K_M. Passt auf jedes Gerät mit 6 GB+ RAM.',
           '**Geschwindigkeit (Tokens/Sek.):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Vergleichbare Geschwindigkeit wie SmolLM 2.',
-          '**Qualitätsstärken:** muttersprachliche Ausgabequalität in 35+ Sprachen (die meisten kleinen Modelle sind englischzentriert mit schwachem mehrsprachigem Fallback), starke Übersetzung zwischen wichtigen Sprachpaaren, kohärente CJK-Ausgabe, bei der Phi-4 Mini und Llama 3.2 unleserliche Zeichen produzieren.',
+          '**Qualitätsstärken:** die laut Modellkarte unterstützten über 100 Sprachen und Dialekte (die meisten kleinen Modelle sind englischzentriert mit schwachem mehrsprachigem Fallback), starke Übersetzung zwischen wichtigen Sprachpaaren, kohärente CJK-Ausgabe, bei der Phi-4 Mini und Llama 3.2 unleserliche Zeichen produzieren.',
           '**Qualitätsschwächen:** rein englische Schlussfolgerung etwas schwächer als Phi-4 Mini, kürzere natürliche kreative Texte als Gemma 3 4B, schwächeres Tool Calling als Llama 3.2 3B.',
           '**Optimal für:** nicht-englischsprachige Nutzerinnen und Nutzer (insbesondere Chinesisch-, Japanisch-, Deutsch-, Spanisch- und Französischsprechende), Reisende, die Offline-Übersetzung benötigen, oder Entwicklerinnen und Entwickler, die mehrsprachige mobile Funktionen erstellen.',
         ],
@@ -2237,6 +2404,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'Bewerten Sie jedes neue kleine Modell zuerst nach RAM, dann nach Geschwindigkeit. Suchen Sie die Dateigröße der Q4_K_M-Variante, ordnen Sie sie der Tabelle nach Geräteklasse zu und lesen Sie erst danach die Benchmark-Angaben. Die App-Unterstützung hinkt Modellveröffentlichungen außerdem hinterher – fehlt ein Modell in der kuratierten Liste Ihrer App, laden Sie das GGUF per Sideloading von Hugging Face.',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4, Qwen3.5, Granite 4.2 und Ministral 3: Neueste kleine Modelle',
+        content:
+          '**Vier neuere Familien kleiner Modelle laufen auf Smartphones und Laptops: Gemma 4 (E2B, E4B), Qwen3.5 (0.8B, 2B, 4B), Granite 4.2 (3B) und Ministral 3 (3B). PromptQuorum hat keines davon getestet, und keines gehört zum Geschwindigkeitsvergleich der sechs Modelle, weil keine geprüften Token/s-Werte auf dem Gerät vorliegen.** Die Tabelle zeigt, was die Hersteller und die Ollama-Bibliothek veröffentlichen, damit Sie die Downloadgröße mit dem Arbeitsspeicher Ihres Smartphones abgleichen können.',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B, Qwen3.5 0.8B/2B/4B, Granite 4.2 3B und Ministral 3 3B sind die neuesten kleinen Modelle, die aufs Smartphone gelangen können; alle vier Familien nennen eine Apache-2.0-Lizenz, und PromptQuorum hat keines davon getestet.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Diese Modelle sind neuer als die sechs im Vergleich, deshalb gibt es keine geprüften Geschwindigkeitswerte für das Smartphone. Prüfen können Sie heute die Downloadgröße, die ungefähr dem benötigten Arbeitsspeicher entspricht. Vergleichen Sie zuerst die Dateigröße mit dem Arbeitsspeicher Ihres Smartphones und testen Sie dann in Ihrer eigenen App ein Modell nach dem anderen.',
+          },
+        ],
+        items: [
+          '**Gemma 4 (Google):** Der Launch-Beitrag nennt die Modelle Effective 2B (E2B) und Effective 4B (E4B) für Smartphones und andere Edge-Geräte, mit Bild- und Audioeingabe, 128K Kontextfenster und Apache-2.0-Lizenz. Google beschreibt sie über die effektiven Parameter, die bei der Inferenz aktiv sind; die Ollama-Downloads sind größer, als diese Zahl vermuten lässt. Vergleichen Sie also die Dateigröße, nicht den Namen, mit Ihrem Arbeitsspeicher.',
+          '**Qwen3.5 (Alibaba Qwen):** nativ multimodal (Text und Bild), laut Modellkarte mit 201 Sprachen und Dialekten und laut Ollama mit 256K Kontextfenster. Die Modellkarte nennt die kleinen Modelle wegen ihrer Parameterzahl für Prototyping, aufgabenspezifisches Fine-Tuning sowie Forschungs- und Entwicklungszwecke gedacht.',
+          '**Granite 4.2 3B (IBM):** ein reines Text-Modell mit 3B Parametern, eingebautem Denkmodus, 128K nativem Kontext und Apache-2.0-Lizenz. Die Modellkarte nennt 12 getestete Sprachen, darunter Englisch, Deutsch, Spanisch, Französisch, Japanisch, Portugiesisch, Arabisch, Koreanisch und Chinesisch. In Ollama verwenden Sie `granite4.2:3b`; der einfache Tag `granite4` bezeichnet die ältere Familie Granite 4.0.',
+          '**Ministral 3 3B (Mistral AI):** ein Sprachmodell mit 3.4B Parametern plus ein Vision-Encoder mit 0.4B, mit Bildeingabe, 256K Kontextfenster und Apache-2.0-Lizenz. Die Modellkarte nennt Englisch, Französisch, Spanisch, Deutsch, Italienisch, Portugiesisch, Niederländisch, Chinesisch, Japanisch, Koreanisch und Arabisch.',
+          '**Passt es auf Ihr Smartphone?** Keines dieser Modelle steht in der Stufentabelle oben. Allein nach Dateigröße gehört Qwen3.5 0.8B (rund 1,2 GB) in die Stufe mit 6 GB RAM und die Downloads von 2 GB bis 3 GB (Granite 4.2 3B, Qwen3.5 2B und 4B, Ministral 3 3B) in die Stufe mit 8 GB RAM. Gemma 4 E2B (ab 4,6 GB) und E4B (ab 6,6 GB) lassen auf einem Smartphone mit 8 GB wenig Spielraum, daher passen Geräte mit 12 GB RAM sicherer. Das sind Schätzungen aus der Dateigröße, keine Messungen.',
+        ],
+        columns: ['Modell', 'Größen', 'Kontext', 'Eingabe', 'Lizenz', 'Ollama-Download'],
+        rows: [
+          { 'Modell': 'Gemma 4', 'Größen': 'E2B, E4B (auch 12B, 26B, 31B)', 'Kontext': '128K (E2B, E4B)', 'Eingabe': 'Text, Bild, Audio (E2B, E4B)', 'Lizenz': 'Apache 2.0', 'Ollama-Download': 'e2b ab 4,6 GB, e4b ab 6,6 GB' },
+          { 'Modell': 'Qwen3.5', 'Größen': '0.8B, 2B, 4B (auch 9B bis 122B)', 'Kontext': '256K', 'Eingabe': 'Text, Bild', 'Lizenz': 'Apache 2.0', 'Ollama-Download': '0.8b ab 1,2 GB, 2b ab 2,7 GB, 4b ab 3,3 GB' },
+          { 'Modell': 'Granite 4.2', 'Größen': '3B (auch 8B, 30B)', 'Kontext': '128K', 'Eingabe': 'Text', 'Lizenz': 'Apache 2.0', 'Ollama-Download': '3b: 2,2 GB' },
+          { 'Modell': 'Ministral 3', 'Größen': '3B (auch 8B, 14B)', 'Kontext': '256K', 'Eingabe': 'Text, Bild', 'Lizenz': 'Apache 2.0', 'Ollama-Download': '3b: 3,0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Größen in der Tabelle sind der kleinste Download, den Ollama für das jeweilige Tag listet. Modelle mit Bild- oder Audioeingabe können größer sein als ein reines Text-Modell mit gleicher Parameterzahl. Prüfen Sie deshalb vor dem Download immer die Dateigröße.',
           },
         ],
       },
@@ -2405,6 +2608,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vision-Unterstützung von Gemma 3 (4B, 12B, 27B) – [Google Blog](https://blog.google/technology/developers/gemma-3/).',
           'SmolLM- und SmolVLM2-Modellfamilien – [Hugging Face TB organization](https://huggingface.co/HuggingFaceTB).',
           'Q4_K_M-Quantisierungsreferenz – [llama.cpp-Dokumentation](https://github.com/ggerganov/llama.cpp).',
+          'Gemma 4 Launch-Beitrag — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/).',
+          'Qwen3.5 Modellkarte (Qwen3.5-2B) — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B).',
+          'Granite 4.2 3B Modellkarte — [IBM auf Hugging Face](https://huggingface.co/ibm-granite/granite-4.2-3b).',
+          'Ministral 3 3B Modellkarte — [Mistral AI auf Hugging Face](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512).',
+          'Downloadgrößen und Kontextfenster — [Ollama-Bibliothek](https://ollama.com/library).',
         ],
       },
       faq: {
@@ -2445,7 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Können Mobilmodelle mehrstufige Gespräche führen?',
-            a: 'Ja für kurze Gespräche (5–10 Turns), mit abnehmender Qualität danach. Alle sechs Modelle haben Kontextfenster von 4.000–8.000 Token; längere Gespräche überschreiten das Fenster und das Modell verliert frühere Turns aus dem Blick. Für laufende Chats, die Speicher über eine Sitzung hinaus benötigen, ist das praktische Muster: Gespräch periodisch zusammenfassen, die Zusammenfassung speichern und als Kontext zurückgeben. Die meisten mobilen Apps (PocketPal AI, Private LLM) machen dies automatisch; LLM Farm erfordert manuelle Konfiguration.',
+            a: 'Ja für kurze Gespräche (5–10 Turns), mit abnehmender Qualität danach. Modellkarten und die Ollama-Bibliothek nennen Kontextfenster von 8K (SmolLM 2) bis 128K (Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B), bei Gemma 3 1B und Qwen3 1.7B 32K–40K; ein längerer Kontext belegt aber auch mehr Arbeitsspeicher, prüfen Sie daher die Kontexteinstellung Ihrer App. Überschreitet ein Gespräch das Fenster, verliert das Modell frühere Turns aus dem Blick. Für laufende Chats, die Speicher über eine Sitzung hinaus benötigen, ist das praktische Muster: Gespräch periodisch zusammenfassen, die Zusammenfassung speichern und als Kontext zurückgeben. Die meisten mobilen Apps (PocketPal AI, Private LLM) machen dies automatisch; LLM Farm erfordert manuelle Konfiguration.',
           },
           {
             q: 'Funktionieren diese Modelle mit Spracheingabe?',
@@ -2497,7 +2705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sind Mobilmodelle in 2027 noch nützlich?',
-            a: 'Ja, aber die spezifischen Modellnamen werden sich ändern. Die mobile Small-LLM-Frontier bewegt sich ca. alle 6–9 Monate – bis Q4 2026 werden voraussichtlich neue ~3B-Modelle verfügbar sein, die Phi-4 Mini übertreffen, und bis Mitte 2027 wird die 1B–2B-Klasse wahrscheinlich das leisten, was 3B–4B-Modelle heute tun. Die Kategorie veraltet nicht; die spezifischen Empfehlungen wechseln. Überprüfen Sie diesen Artikel (Refresh fällig 2027-04-19) für die nächste Modellgeneration.',
+            a: 'Ja, aber die spezifischen Modellnamen werden sich ändern. Die mobile Small-LLM-Frontier bewegt sich ca. alle 6–9 Monate – bis Q4 2026 werden voraussichtlich neue ~3B-Modelle verfügbar sein, die Phi-4 Mini übertreffen, und bis Mitte 2027 wird die 1B–2B-Klasse wahrscheinlich das leisten, was 3B–4B-Modelle heute tun. Die Kategorie veraltet nicht; die spezifischen Empfehlungen wechseln. Überprüfen Sie diesen Artikel (Refresh fällig 2027-06-12) für die nächste Modellgeneration.',
           },
           {
             q: 'Muss ich bei der Nutzung lokaler LLM-Modelle auf dem Smartphone die DSGVO beachten?',
@@ -2508,6 +2716,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Ja, insbesondere für Anwendungsfälle, bei denen Datenschutz, Offline-Verfügbarkeit und Unabhängigkeit von Cloud-Diensten wichtig sind. Mittelständische Unternehmen in Deutschland, die mit sensiblen Kundendaten, Betriebsgeheimnissen oder branchenspezifischen Vorschriften (z. B. im Gesundheitswesen oder bei Rechtsanwaltskanzleien) arbeiten, profitieren davon, dass die Inferenz vollständig On-Device stattfindet. Phi-4 Mini eignet sich für interne Zusammenfassungen und Chat-Anwendungen auf Firmen-Smartphones; Qwen3 1.7B deckt den mehrsprachigen Bedarf im internationalen Mittelstand ab. Für IT-Sicherheitsverantwortliche: Die BSI-Grundschutz-Empfehlungen zur Minimierung von Cloud-Abhängigkeiten sprechen für den Einsatz lokaler Modelle in sicherheitskritischen Umgebungen.',
           },
           { q: "Gibt es für Smartphones ein neueres Gemma als Gemma 3?", a: "Ja. Laut [Googles Ankündigung](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) hat Google Gemma 4 veröffentlicht, das die kleinen Modelle E2B und E4B für Smartphones und andere Edge-Geräte enthält. Diese Seite vergleicht Gemma 3, und PromptQuorum hat Gemma 4 E2B und E4B nicht getestet." },
+          {
+            q: 'Welche neueren kleinen Modelle lohnen einen Versuch auf dem Smartphone?',
+            a: 'Vier Familien sind neben den sechs Kernmodellen die wichtigsten Kandidaten: Gemma 4 E2B und E4B, Qwen3.5 0.8B, 2B und 4B, Granite 4.2 3B sowie Ministral 3 3B. Laut ihren Modellkarten oder Launch-Beiträgen stehen alle vier unter der Apache-2.0-Lizenz. PromptQuorum hat sie nicht getestet, deshalb nennt dieser Artikel keine Geschwindigkeitswerte; vergleichen Sie zuerst die Ollama-Downloadgröße mit dem Arbeitsspeicher Ihres Smartphones.',
+          },
+          {
+            q: 'Welche der neueren kleinen Modelle nehmen Bilder oder Audio an?',
+            a: 'Gemma 4 E2B und E4B nehmen Text, Bild und Audio an. Qwen3.5 und Ministral 3 3B nehmen Text und Bilder an. Granite 4.2 3B verarbeitet nur Text. Ihre App muss die Bild- oder Audioeingabe für das Modell anbieten, sonst chattet das Modell nur mit Text.',
+          },
+          {
+            q: 'Warum ist Gemma 4 E2B ein 4,6-GB-Download, obwohl es ein „2B“-Modell ist?',
+            a: 'Das „E“ steht für effektive Parameter: Google beschreibt E2B und E4B über die bei der Inferenz aktiven Parameter, nicht über die Dateigröße. Die Ollama-Bibliothek listet gemma4:e2b ab 4,6 GB und gemma4:e4b ab 6,6 GB. Vergleichen Sie daher die Dateigröße, nicht den Namen, mit dem Arbeitsspeicher Ihres Smartphones.',
+          },
         ],
       },
       relatedReading: {
@@ -2529,8 +2749,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: 'Meilleurs modèles LLM pour smartphone en 2026 : Phi-4 Mini vs Gemma 3 vs SmolLM',
     seoTitle: 'Meilleurs LLM pour smartphone 2026 : 6 modèles comparés',
@@ -2580,7 +2800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'modèle multimodal on-device',
     ],
     leadAnswerBlock:
-      '**Pour la plupart des téléphones haut de gamme (8 Go+ de RAM) en 2026, Phi-4 Mini (3.8B) en quantisation Q4_K_M est le modèle le plus intelligent fonctionnant à une vitesse utilisable (~13–18 tokens/sec sur iPhone 17 Pro).** Sur les téléphones plus anciens à 6 Go, Qwen3 1.7B ou SmolLM 2 1.7B s\'intègrent confortablement. SmolLM 2 1.7B est le plus rapide en tokens par seconde sur chaque téléphone de référence. Qwen3 1.7B est la meilleure option multilingue (35+ langues). Gemma 3 4B est le choix équilibré par défaut si Phi-4 Mini n\'est pas disponible dans votre application. Gemma 3 1B convient aux téléphones très anciens (4 Go de RAM). Llama 3.2 3B est le modèle 3B polyvalent le plus largement pris en charge. Le meilleur téléphone pour les LLM locaux est celui qui offre le plus de RAM et la puce haut de gamme la plus récente — 8 Go de RAM est le minimum pratique pour les modèles 3B–4B, 12 Go pour Q5_K_M.',
+      '**Pour la plupart des téléphones haut de gamme (8 Go+ de RAM) en 2026, Phi-4 Mini (3.8B) en quantisation Q4_K_M est le modèle le plus intelligent fonctionnant à une vitesse utilisable (~13–18 tokens/sec sur iPhone 17 Pro).** Sur les téléphones plus anciens à 6 Go, Qwen3 1.7B ou SmolLM 2 1.7B s\'intègrent confortablement. SmolLM 2 1.7B est le plus rapide en tokens par seconde sur chaque téléphone de référence. Qwen3 1.7B est la meilleure option multilingue (plus de 100 langues). Gemma 3 4B est le choix équilibré par défaut si Phi-4 Mini n\'est pas disponible dans votre application. Gemma 3 1B convient aux téléphones très anciens (4 Go de RAM). Llama 3.2 3B est le modèle 3B polyvalent le plus largement pris en charge. Le meilleur téléphone pour les LLM locaux est celui qui offre le plus de RAM et la puce haut de gamme la plus récente — 8 Go de RAM est le minimum pratique pour les modèles 3B–4B, 12 Go pour Q5_K_M.',
     quickAnswerTop: {
       question: 'Quel est le meilleur modèle LLM local pour mobile en 2026 ?',
       answer:
@@ -2590,11 +2810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gemma 3 4B — choix équilibré par défaut. Bonne qualité mais plus lent que Phi-4 Mini sur le même matériel.',
         'Gemma 3 1B — pour les anciens téléphones (4 Go de RAM). Rapide mais raisonnement limité.',
         'SmolLM 2 1.7B — le plus rapide en tokens/sec sur chaque téléphone de référence. Idéal pour le chat réactif sur appareils milieu de gamme.',
-        'Qwen3 1.7B — meilleur modèle mobile multilingue (35+ langues). Optimal pour la traduction et le chat non-anglophone.',
+        'Qwen3 1.7B — meilleur modèle mobile multilingue (plus de 100 langues). Optimal pour la traduction et le chat non-anglophone.',
         'Llama 3.2 3B — le modèle 3B polyvalent le plus largement pris en charge. Meilleur 3B pour le tool calling, RAG et les applications les plus compatibles.',
         'Quantisation : téléchargez Q4_K_M GGUF pour les six. Q5/Q6 uniquement si votre téléphone dispose de 12 Go+ de RAM.',
       ],
-      updatedDate: '2026-10-19',
+      updatedDate: '2026-12-12',
     },
     toc: [
       { label: 'Points clés', anchor: '#key-takeaways' },
@@ -2608,6 +2828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B : meilleur modèle mobile multilingue', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B : modèle 3B fiable et polyvalent', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 et Gemma 3n : les nouveaux petits modèles', anchor: '#newer-models' },
+      { label: 'Gemma 4, Qwen3.5, Granite 4.2 et Ministral 3 : les plus récents petits modèles', anchor: '#latest-small-models' },
       { label: 'Quantisation mobile : Q4_K_M comme standard', anchor: '#quantization' },
       { label: 'Tailles de téléchargement des modèles en Mo', anchor: '#download-sizes' },
       { label: 'Verdict par gamme : haut de gamme vs milieu de gamme vs entrée de gamme', anchor: '#per-tier-verdict' },
@@ -2625,7 +2846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) est le modèle compact le plus intelligent en 2026.** Optimal sur les téléphones haut de gamme avec 8 Go+ de RAM — ~13–18 tokens/sec sur iPhone 17 Pro, ~10–15 sur iPhone 16 Pro. Meilleur raisonnement par paramètre parmi tous les modèles sous 4B.',
           '**SmolLM 2 1.7B est le plus rapide en tokens par seconde sur chaque téléphone de référence.** ~26–32 tok/sec sur iPhone 17 Pro, ~20–28 sur Galaxy S25 Ultra. Idéal quand la réactivité prime sur la profondeur de réponse.',
-          '**Qwen3 1.7B est le meilleur modèle mobile multilingue.** Entraîné sur 35+ langues dont le chinois, le japonais, l\'arabe et l\'allemand avec une qualité de sortie native. Premier choix pour la traduction et la rédaction en langues étrangères.',
+          '**Qwen3 1.7B est le meilleur modèle mobile multilingue.** Sa fiche de modèle indique la prise en charge de plus de 100 langues et dialectes, dont le chinois, le japonais, l\'arabe et l\'allemand. Premier choix pour la traduction et la rédaction en langues étrangères.',
           '**Gemma 3 4B est le choix équilibré par défaut.** Légèrement plus lent que Phi-4 Mini sur le même matériel, mais équivalent en chat et résumé. Idéal quand Phi-4 Mini n\'est pas disponible dans votre application.',
           '**Gemma 3 1B est l\'option légère pour les anciens téléphones.** Tient dans 4 Go de RAM (iPhone SE 3e génération, Android ancien). Raisonnement multi-étapes limité, mais produit des réponses cohérentes de 1–2 paragraphes plus rapidement que tout autre modèle sur matériel faible.',
           '**Llama 3.2 3B est le modèle 3B polyvalent le plus largement pris en charge.** Meilleur support du tool calling parmi les six, compatibilité applicative la plus large, plus grand écosystème de fine-tunes communautaires. Légèrement derrière Phi-4 Mini en qualité brute mais plus fiable dans les cas limites.',
@@ -2647,6 +2868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Source de quantisation :** les six disponibles en Q4_K_M GGUF sur Hugging Face et via PocketPal AI / MLC Chat / LM Studio.',
           '**Taille de téléchargement (Q4_K_M, Mo) :** Gemma 3 1B ~720, Qwen3 1.7B ~1 100, SmolLM 2 ~1 100, Llama 3.2 3B ~2 200, Phi-4 Mini ~2 700, Gemma 3 4B ~2 900 — voir le tableau des tailles ci-dessous.',
           '**Modèles récents hors du comparatif de vitesse :** SmolLM 3 (3B, Hugging Face, juillet 2025) et Gemma 3n (E2B / E4B, Google). Entrée image : Gemma 3 4B uniquement parmi les six.',
+          '**Plus récents petits modèles (bibliothèque Ollama, non testés par PromptQuorum) :** Gemma 4 E2B/E4B (dès 4.6 / 6.6 Go), Qwen3.5 0.8B/2B/4B (dès 1.2 / 2.7 / 3.3 Go), Granite 4.2 3B (2.2 Go), Ministral 3 3B (3.0 Go).',
         ],
       },
       whichModel: {
@@ -2715,7 +2937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Modèle': 'Gemma 3 4B', 'Taille': '4B', 'Tokens/sec (17 Pro)': '~10–13', 'Idéal pour': 'Choix équilibré quand Phi-4 Mini est indisponible' },
           { 'Modèle': 'Gemma 3 1B', 'Taille': '1B', 'Tokens/sec (17 Pro)': '~35–45', 'Idéal pour': 'Anciens téléphones (4 Go de RAM)' },
           { 'Modèle': 'SmolLM 2', 'Taille': '1.7B', 'Tokens/sec (17 Pro)': '~26–32', 'Idéal pour': 'Tokens/sec les plus rapides, chat réactif' },
-          { 'Modèle': 'Qwen3', 'Taille': '1.7B', 'Tokens/sec (17 Pro)': '~24–32', 'Idéal pour': 'Meilleur multilingue (35+ langues)' },
+          { 'Modèle': 'Qwen3', 'Taille': '1.7B', 'Tokens/sec (17 Pro)': '~24–32', 'Idéal pour': 'Meilleur multilingue (plus de 100 langues)' },
           { 'Modèle': 'Llama 3.2', 'Taille': '3B', 'Tokens/sec (17 Pro)': '~16–22', 'Idéal pour': 'Meilleure option 3B, tool calling, RAG' },
         ],
         note:
@@ -2815,12 +3037,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B : meilleur modèle mobile multilingue',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024) est le meilleur modèle mobile multilingue en 2026 — entraîné sur 35+ langues dont le chinois, le japonais, le coréen, l\'arabe, l\'allemand, le français, l\'espagnol et le russe.** Premier choix pour la traduction, le chat non-anglophone et les usages de voyage.',
+          '**Qwen3 1.7B (Alibaba, 2024) est le meilleur modèle mobile multilingue en 2026 — sa fiche de modèle indique la prise en charge de plus de 100 langues et dialectes, dont le chinois, le japonais, le coréen, l\'arabe, l\'allemand, le français, l\'espagnol et le russe.** Premier choix pour la traduction, le chat non-anglophone et les usages de voyage.',
         items: [
           '**Paramètres et entraînement :** 1.7B paramètres ; entraîné sur le corpus multilingue d\'Alibaba avec une forte représentation des langues CJK, de l\'arabe et des principales langues européennes.',
           '**Empreinte mémoire :** ~1.1 Go en Q4_K_M. Convient à tout téléphone avec 6 Go+ de RAM.',
           '**Vitesse (tokens/sec) :** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. Vitesse comparable à SmolLM 2.',
-          '**Points forts qualité :** sortie de qualité native dans 35+ langues, traduction solide entre les paires de langues majeures, sortie CJK cohérente là où Phi-4 Mini et Llama 3.2 produisent des caractères cassés.',
+          '**Points forts qualité :** prise en charge indiquée de plus de 100 langues et dialectes, traduction solide entre les paires de langues majeures, sortie CJK cohérente là où Phi-4 Mini et Llama 3.2 produisent des caractères cassés.',
           '**Points faibles qualité :** raisonnement en anglais seul légèrement plus faible que Phi-4 Mini, rédaction créative plus courte que Gemma 3 4B, tool calling plus faible que Llama 3.2 3B.',
           '**Idéal pour :** utilisateurs non-anglophones (notamment francophones, sinophones, japonophones, hispanophones), voyageurs nécessitant une traduction hors ligne, développeurs d\'applications mobiles multilingues.',
         ],
@@ -2866,6 +3088,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'Jugez tout nouveau petit modèle d\'abord à sa RAM, ensuite à sa vitesse. Trouvez la taille de son fichier Q4_K_M, comparez-la au tableau par gamme, et ne lisez les benchmarks qu\'ensuite. Le support applicatif retarde aussi les sorties de modèles — si un modèle manque dans la liste de votre application, chargez manuellement le GGUF depuis Hugging Face.',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4, Qwen3.5, Granite 4.2 et Ministral 3 : les plus récents petits modèles',
+        content:
+          '**Quatre familles récentes de petits modèles peuvent tourner sur smartphone et sur portable : Gemma 4 (E2B, E4B), Qwen3.5 (0.8B, 2B, 4B), Granite 4.2 (3B) et Ministral 3 (3B). PromptQuorum n\'en a testé aucune, et aucune ne figure dans la comparaison de vitesse des six modèles, faute de chiffres de tokens/s vérifiés sur l\'appareil.** Le tableau reprend ce que publient les éditeurs et la bibliothèque Ollama, afin que vous puissiez comparer la taille de téléchargement à la RAM de votre téléphone.',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B, Qwen3.5 0.8B/2B/4B, Granite 4.2 3B et Ministral 3 3B sont les plus récents petits modèles susceptibles de tourner sur un téléphone ; les quatre familles annoncent une licence Apache 2.0, et PromptQuorum n\'en a testé aucune.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Ces modèles sont plus récents que les six de la comparaison, il n\'existe donc pas de chiffres de vitesse vérifiés sur téléphone. Ce que vous pouvez vérifier dès aujourd\'hui, c\'est la taille de téléchargement, qui correspond à peu près à la RAM nécessaire. Comparez d\'abord la taille du fichier à la RAM de votre téléphone, puis testez un modèle à la fois dans votre propre application.',
+          },
+        ],
+        items: [
+          '**Gemma 4 (Google) :** l\'annonce de lancement présente les modèles Effective 2B (E2B) et Effective 4B (E4B), conçus pour les téléphones et autres appareils embarqués, avec entrée image et audio, une fenêtre de contexte de 128K et une licence Apache 2.0. Google les décrit par les paramètres effectifs actifs pendant l\'inférence ; les téléchargements Ollama sont plus gros que ce chiffre ne le laisse penser, comparez donc à votre RAM la taille du fichier, pas le nom.',
+          '**Qwen3.5 (Alibaba Qwen) :** nativement multimodal (texte et image), avec 201 langues et dialectes selon la fiche du modèle et une fenêtre de contexte de 256K selon Ollama. La fiche précise que, vu leur nombre de paramètres, les petits modèles sont destinés au prototypage, au fine-tuning pour une tâche précise et à d\'autres usages de recherche ou de développement.',
+          '**Granite 4.2 3B (IBM) :** un modèle de 3B uniquement texte, avec mode de réflexion intégré, 128K de contexte natif et une licence Apache 2.0. La fiche liste 12 langues testées, dont l\'anglais, l\'allemand, l\'espagnol, le français, le japonais, le portugais, l\'arabe, le coréen et le chinois. Dans Ollama, utilisez `granite4.2:3b` ; le tag simple `granite4` désigne l\'ancienne famille Granite 4.0.',
+          '**Ministral 3 3B (Mistral AI) :** un modèle de langage de 3.4B plus un encodeur de vision de 0.4B, avec entrée image, une fenêtre de contexte de 256K et une licence Apache 2.0. La fiche liste l\'anglais, le français, l\'espagnol, l\'allemand, l\'italien, le portugais, le néerlandais, le chinois, le japonais, le coréen et l\'arabe.',
+          '**Compatibilité avec votre téléphone :** aucun d\'eux ne figure dans le tableau par palier ci-dessus. D\'après la seule taille de fichier, Qwen3.5 0.8B (environ 1.2 Go) relève du palier de 6 Go de RAM, et les téléchargements de 2 Go à 3 Go (Granite 4.2 3B, Qwen3.5 2B et 4B, Ministral 3 3B) du palier de 8 Go de RAM. Gemma 4 E2B (dès 4.6 Go) et E4B (dès 6.6 Go) laissent peu de marge sur un téléphone de 8 Go ; les téléphones de 12 Go de RAM sont donc plus sûrs. Ce sont des estimations tirées de la taille des fichiers, pas des mesures.',
+        ],
+        columns: ['Modèle', 'Tailles', 'Contexte', 'Entrée', 'Licence', 'Téléchargement Ollama'],
+        rows: [
+          { 'Modèle': 'Gemma 4', 'Tailles': 'E2B, E4B (aussi 12B, 26B, 31B)', 'Contexte': '128K (E2B, E4B)', 'Entrée': 'Texte, image, audio (E2B, E4B)', 'Licence': 'Apache 2.0', 'Téléchargement Ollama': 'e2b dès 4.6 Go, e4b dès 6.6 Go' },
+          { 'Modèle': 'Qwen3.5', 'Tailles': '0.8B, 2B, 4B (aussi de 9B à 122B)', 'Contexte': '256K', 'Entrée': 'Texte, image', 'Licence': 'Apache 2.0', 'Téléchargement Ollama': '0.8b dès 1.2 Go, 2b dès 2.7 Go, 4b dès 3.3 Go' },
+          { 'Modèle': 'Granite 4.2', 'Tailles': '3B (aussi 8B, 30B)', 'Contexte': '128K', 'Entrée': 'Texte', 'Licence': 'Apache 2.0', 'Téléchargement Ollama': '3b : 2.2 Go' },
+          { 'Modèle': 'Ministral 3', 'Tailles': '3B (aussi 8B, 14B)', 'Contexte': '256K', 'Entrée': 'Texte, image', 'Licence': 'Apache 2.0', 'Téléchargement Ollama': '3b : 3.0 Go' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Les tailles du tableau correspondent au plus petit téléchargement qu\'Ollama liste pour chaque tag. Les modèles avec entrée image ou audio peuvent être plus gros qu\'un modèle texte seul du même nombre de paramètres ; vérifiez donc toujours la taille du fichier avant de télécharger.',
           },
         ],
       },
@@ -3034,6 +3292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Prise en charge de la vision par Gemma 3 (4B, 12B, 27B) — [blog Google](https://blog.google/technology/developers/gemma-3/).',
           'Familles de modèles SmolLM et SmolVLM2 — [organisation Hugging Face TB](https://huggingface.co/HuggingFaceTB).',
           'Référence quantisation Q4_K_M — [documentation llama.cpp](https://github.com/ggerganov/llama.cpp).',
+          'Annonce de lancement de Gemma 4 — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/).',
+          'Fiche du modèle Qwen3.5 (Qwen3.5-2B) — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B).',
+          'Fiche du modèle Granite 4.2 3B — [IBM sur Hugging Face](https://huggingface.co/ibm-granite/granite-4.2-3b).',
+          'Fiche du modèle Ministral 3 3B — [Mistral AI sur Hugging Face](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512).',
+          'Tailles de téléchargement et fenêtres de contexte — [bibliothèque Ollama](https://ollama.com/library).',
         ],
       },
       faq: {
@@ -3074,7 +3337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ces modèles gèrent-ils les conversations multi-tours ?',
-            a: 'Oui pour les conversations courtes (5–10 tours), avec une qualité dégradée au-delà. Les six modèles ont des fenêtres de contexte de 4 000–8 000 tokens ; les conversations plus longues dépassent la fenêtre et le modèle perd le fil des tours précédents. Pour un chat continu nécessitant une mémoire entre sessions, le schéma pratique est : résumer périodiquement la conversation, stocker le résumé et le réinjecter comme contexte. La plupart des applications mobiles (PocketPal AI, Private LLM) font cela automatiquement.',
+            a: 'Oui pour les conversations courtes (5–10 tours), avec une qualité dégradée au-delà. Les fiches de modèle et la bibliothèque Ollama indiquent des fenêtres de contexte de 8K (SmolLM 2) à 128K (Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B), avec 32K–40K pour Gemma 3 1B et Qwen3 1.7B, mais un contexte plus long consomme aussi plus de RAM sur le téléphone ; vérifiez donc le réglage de contexte de votre application. Quand une conversation dépasse la fenêtre, le modèle perd le fil des tours précédents. Pour un chat continu nécessitant une mémoire entre sessions, le schéma pratique est : résumer périodiquement la conversation, stocker le résumé et le réinjecter comme contexte. La plupart des applications mobiles (PocketPal AI, Private LLM) font cela automatiquement.',
           },
           {
             q: 'Ces modèles fonctionnent-ils avec la saisie vocale ?',
@@ -3126,9 +3389,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les modèles mobiles seront-ils encore utiles en 2027 ?',
-            a: 'Oui, mais les noms de modèles spécifiques changeront. La frontière des petits LLMs mobiles évolue environ tous les 6–9 mois — d\'ici Q4 2026, il y aura probablement de nouveaux modèles ~3B surpassant Phi-4 Mini, et d\'ici mi-2027, la classe 1B–2B fera probablement ce que font les 3B–4B aujourd\'hui. La catégorie ne devient pas obsolète ; les recommandations spécifiques changent. Consultez cet article (rafraîchissement prévu le 2027-04-19) pour la prochaine génération.',
+            a: 'Oui, mais les noms de modèles spécifiques changeront. La frontière des petits LLMs mobiles évolue environ tous les 6–9 mois — d\'ici Q4 2026, il y aura probablement de nouveaux modèles ~3B surpassant Phi-4 Mini, et d\'ici mi-2027, la classe 1B–2B fera probablement ce que font les 3B–4B aujourd\'hui. La catégorie ne devient pas obsolète ; les recommandations spécifiques changent. Consultez cet article (rafraîchissement prévu le 2027-06-12) pour la prochaine génération.',
           },
           { q: "Existe-t-il un Gemma plus récent que Gemma 3 pour les téléphones ?", a: "Oui. Selon [l'annonce de Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/), Google a publié Gemma 4, qui comprend les petits modèles E2B et E4B conçus pour les téléphones et autres appareils embarqués. Cette page compare Gemma 3, et PromptQuorum n'a pas testé Gemma 4 E2B ni E4B." },
+          {
+            q: 'Quels petits modèles récents valent la peine d\'être essayés sur téléphone ?',
+            a: 'Quatre familles sont les principaux candidats en plus des six modèles centraux : Gemma 4 E2B et E4B, Qwen3.5 0.8B, 2B et 4B, Granite 4.2 3B et Ministral 3 3B. D\'après leurs fiches de modèle ou leurs annonces de lancement, les quatre sont publiées sous licence Apache 2.0. PromptQuorum ne les a pas testées ; cet article ne donne donc aucun chiffre de vitesse. Comparez d\'abord la taille de téléchargement Ollama à la RAM de votre téléphone.',
+          },
+          {
+            q: 'Lesquels de ces petits modèles récents acceptent les images ou l\'audio ?',
+            a: 'Gemma 4 E2B et E4B acceptent le texte, l\'image et l\'audio. Qwen3.5 et Ministral 3 3B acceptent le texte et les images. Granite 4.2 3B ne traite que le texte. Votre application doit proposer l\'entrée image ou audio pour le modèle, sinon il ne dialoguera qu\'en texte.',
+          },
+          {
+            q: 'Pourquoi Gemma 4 E2B pèse-t-il 4.6 Go alors que c\'est un modèle « 2B » ?',
+            a: 'Le « E » signifie paramètres effectifs : Google décrit E2B et E4B par les paramètres actifs pendant l\'inférence, pas par la taille du fichier. La bibliothèque Ollama liste gemma4:e2b dès 4.6 Go et gemma4:e4b dès 6.6 Go ; comparez donc à la RAM de votre téléphone la taille du fichier, pas le nom.',
+          },
         ],
       },
       relatedReading: {
@@ -3150,8 +3425,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: '2026年スマートフォン向けLLMモデル比較：Phi-4 Mini vs Gemma 3 vs SmolLM',
     seoTitle: 'スマホ向けLLMモデル2026年：6モデルを速度・RAMで比較',
@@ -3201,7 +3476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'オンデバイス マルチモーダルモデル',
     ],
     leadAnswerBlock:
-      '**2026年、ほとんどのハイエンドスマートフォン（RAM 8GB以上）では、Q4_K_M量子化のPhi-4 Mini（3.8B）が使用可能な速度で動作する最も高精度なモデルです（iPhone 17 Proで~13〜18 tokens/sec）。** 6GBの旧端末ではQwen3 1.7BまたはSmolLM 2 1.7Bが快適に動作し、一貫性のある短文回答を生成します。SmolLM 2 1.7Bはすべての基準端末で最速のtokens/secを記録しています。Qwen3 1.7Bは最強の多言語対応モデルです（中国語、日本語、アラビア語を含む35以上の言語）。Gemma 3 4BはPhi-4 Miniがアプリで利用できない場合のバランス型デフォルトです。Gemma 3 1Bは非常に古い端末（RAM 4GB）向けの軽量な選択肢です。Llama 3.2 3Bは最も広くサポートされている3Bの汎用モデルで、最も広いツールサポートを持ちます。ローカルLLMに最適なスマートフォンは、RAMが最も多く、最新のフラッグシップチップを搭載した端末です — 3B〜4Bモデルには8GB RAMが実用上の最低ライン、Q5_K_Mには12GBが目安です。',
+      '**2026年、ほとんどのハイエンドスマートフォン（RAM 8GB以上）では、Q4_K_M量子化のPhi-4 Mini（3.8B）が使用可能な速度で動作する最も高精度なモデルです（iPhone 17 Proで~13〜18 tokens/sec）。** 6GBの旧端末ではQwen3 1.7BまたはSmolLM 2 1.7Bが快適に動作し、一貫性のある短文回答を生成します。SmolLM 2 1.7Bはすべての基準端末で最速のtokens/secを記録しています。Qwen3 1.7Bは最強の多言語対応モデルです（中国語、日本語、アラビア語を含む100以上の言語）。Gemma 3 4BはPhi-4 Miniがアプリで利用できない場合のバランス型デフォルトです。Gemma 3 1Bは非常に古い端末（RAM 4GB）向けの軽量な選択肢です。Llama 3.2 3Bは最も広くサポートされている3Bの汎用モデルで、最も広いツールサポートを持ちます。ローカルLLMに最適なスマートフォンは、RAMが最も多く、最新のフラッグシップチップを搭載した端末です — 3B〜4Bモデルには8GB RAMが実用上の最低ライン、Q5_K_Mには12GBが目安です。',
     quickAnswerTop: {
       question: '2026年、モバイルで使うベストなローカルLLMモデルは？',
       answer:
@@ -3211,11 +3486,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gemma 3 4B — バランス型デフォルト。品質は高いが同じハードウェアでPhi-4 Miniより遅い。',
         'Gemma 3 1B — 旧端末向け（RAM 4GB）。高速だが推論の深さが限られる。',
         'SmolLM 2 1.7B — すべての基準端末で最速のtokens/sec。ミッドレンジ端末での高速チャットに最適。',
-        'Qwen3 1.7B — 最強の多言語モバイルモデル（35以上の言語）。翻訳や非英語チャットに最適。',
+        'Qwen3 1.7B — 最強の多言語モバイルモデル（100以上の言語）。翻訳や非英語チャットに最適。',
         'Llama 3.2 3B — 最も広くサポートされている3B汎用モデル。tool calling、RAG、幅広い互換アプリに最適な3B。',
         '量子化：6つすべてQ4_K_M GGUFでダウンロード。Q5/Q6はRAM 12GB以上でアプリが対応している場合のみ。',
       ],
-      updatedDate: '2026-10-19',
+      updatedDate: '2026-12-12',
     },
     toc: [
       { label: '重要ポイント', anchor: '#key-takeaways' },
@@ -3229,6 +3504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B：最強の多言語モバイルモデル', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B：信頼性の高い3B汎用モデル', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3とGemma 3n：新しい小型モデル', anchor: '#newer-models' },
+      { label: 'Gemma 4・Qwen3.5・Granite 4.2・Ministral 3：最新の小型モデル', anchor: '#latest-small-models' },
       { label: 'モバイル向け量子化：Q4_K_Mがデフォルト', anchor: '#quantization' },
       { label: 'モデルのダウンロードサイズ（MB）', anchor: '#download-sizes' },
       { label: 'クラス別判定：ハイエンド vs ミッドレンジ vs エントリー', anchor: '#per-tier-verdict' },
@@ -3246,7 +3522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini（3.8B）は2026年で最も高精度な小型モデルです。** RAM 8GB以上のハイエンド端末に最適 — iPhone 17 Proで~13〜18 tokens/sec、iPhone 16 Proで~10〜15。4B未満のモデル中、パラメータあたりの推論能力が最高です。',
           '**SmolLM 2 1.7Bはすべての基準端末で最速のtokens/secを記録しています。** iPhone 17 Proで~26〜32 tok/sec、Galaxy S25 Ultraで~20〜28。回答の深さよりも応答速度が重要な場合（高速チャット、オートコンプリート系タスク）に最適です。',
-          '**Qwen3 1.7Bは最強の多言語モバイルモデルです。** 中国語、日本語、アラビア語、ドイツ語を含む35以上の言語でネイティブ品質の出力を持ちます。翻訳、非英語の文章作成、旅行での使用に最適です。',
+          '**Qwen3 1.7Bは最強の多言語モバイルモデルです。** モデルカードには、中国語、日本語、アラビア語、ドイツ語を含む100以上の言語と方言への対応が記載されています。翻訳、非英語の文章作成、旅行での使用に最適です。',
           '**Gemma 3 4Bはバランス型デフォルトです。** 同じハードウェアでPhi-4 Miniよりわずかに遅いですが、チャットと要約では同等の品質です。アプリでPhi-4 Miniが利用できない場合やGoogleの学習データミックスを好む場合に最適です。',
           '**Gemma 3 1Bは旧端末向け軽量モデルです。** RAM 4GB（iPhone SE 第3世代、旧Android）に収まります。多段階推論は限られますが、弱いハードウェアで他のどのモデルよりも速く1〜2段落の一貫した回答を生成します。',
           '**Llama 3.2 3Bは最も広くサポートされている3B汎用モデルです。** 6モデル中最良のtool calling対応、最広のアプリ互換性、最大のコミュニティfine-tuneエコシステム。品質ではPhi-4 Miniにわずかに劣りますが、エッジケースでより信頼性が高いです。',
@@ -3268,6 +3544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**量子化ソース：** Hugging FaceおよびPocketPal AI / MLC Chat / LM Studio経由で6つすべてQ4_K_M GGUFで入手可能。',
           '**ダウンロードサイズ（Q4_K_M、MB）：** Gemma 3 1B ~720、Qwen3 1.7B ~1,100、SmolLM 2 ~1,100、Llama 3.2 3B ~2,200、Phi-4 Mini ~2,700、Gemma 3 4B ~2,900 — 下のサイズ表を参照。',
           '**速度比較に含めていない新しいモデル：** SmolLM 3（3B、Hugging Face、2025年7月）とGemma 3n（E2B / E4B、Google）。画像入力に対応するのは6モデル中Gemma 3 4Bのみ。',
+          '**最新の小型モデル（Ollamaライブラリ、PromptQuorumは未テスト）：** Gemma 4 E2B/E4B（4.6 / 6.6 GB〜）、Qwen3.5 0.8B/2B/4B（1.2 / 2.7 / 3.3 GB〜）、Granite 4.2 3B（2.2 GB）、Ministral 3 3B（3.0 GB）。',
         ],
       },
       whichModel: {
@@ -3336,7 +3613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'モデル': 'Gemma 3 4B', 'サイズ': '4B', 'tokens/sec（17 Pro）': '~10〜13', '最適用途': 'Phi-4 Mini未対応時のバランス型デフォルト' },
           { 'モデル': 'Gemma 3 1B', 'サイズ': '1B', 'tokens/sec（17 Pro）': '~35〜45', '最適用途': '旧端末（RAM 4GB）向け' },
           { 'モデル': 'SmolLM 2', 'サイズ': '1.7B', 'tokens/sec（17 Pro）': '~26〜32', '最適用途': '最速tokens/sec、高速チャット' },
-          { 'モデル': 'Qwen3', 'サイズ': '1.7B', 'tokens/sec（17 Pro）': '~24〜32', '最適用途': '最強の多言語対応（35以上の言語）' },
+          { 'モデル': 'Qwen3', 'サイズ': '1.7B', 'tokens/sec（17 Pro）': '~24〜32', '最適用途': '最強の多言語対応（100以上の言語）' },
           { 'モデル': 'Llama 3.2', 'サイズ': '3B', 'tokens/sec（17 Pro）': '~16〜22', '最適用途': '最強の3Bオプション、tool calling、RAG' },
         ],
         note:
@@ -3436,12 +3713,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B：最強の多言語モバイルモデル',
         content:
-          '**Qwen3 1.7B（Alibaba、2024年）は2026年で最強の多言語モバイルモデルです — 中国語、日本語、韓国語、アラビア語、ドイツ語、フランス語、スペイン語、ロシア語を含む35以上の言語で学習されています。** 翻訳、非英語チャット、会話の途中で言語を切り替えるような旅行での使用に最適です。',
+          '**Qwen3 1.7B（Alibaba、2024年）は2026年で最強の多言語モバイルモデルです — 中国語、日本語、韓国語、アラビア語、ドイツ語、フランス語、スペイン語、ロシア語を含む100以上の言語と方言への対応がモデルカードに記載されています。** 翻訳、非英語チャット、会話の途中で言語を切り替えるような旅行での使用に最適です。',
         items: [
           '**パラメータと学習：** 1.7Bパラメータ；CJK言語、アラビア語、主要欧州言語が強く表現されたAlibabaの多言語コーパスで学習。多言語推論に最適化されたアーキテクチャ。',
           '**メモリ使用量：** Q4_K_Mで~1.0 GB。RAM 6GB以上のすべての端末に収まります。',
           '**速度（tokens/sec）：** iPhone 17 Pro ~24〜32、iPhone 16 Pro ~20〜28、Galaxy S25 Ultra ~18〜26、iPhone 14 Pro ~14〜20。SmolLM 2と同等の速度。',
-          '**品質の強み：** 35以上の言語でネイティブ品質の出力（ほとんどの小型モデルは英語中心で多言語フォールバックが弱い）、主要言語ペア間の強力な翻訳、Phi-4 MiniとLlama 3.2が文字化けを生成するCJK出力が一貫している。',
+          '**品質の強み：** モデルカード記載の100以上の言語と方言への対応（ほとんどの小型モデルは英語中心で多言語フォールバックが弱い）、主要言語ペア間の強力な翻訳、Phi-4 MiniとLlama 3.2が文字化けを生成するCJK出力が一貫している。',
           '**品質の弱み：** 英語のみの推論がPhi-4 Miniよりわずかに弱い、Gemma 3 4Bより自然なクリエイティブライティングが短い、Llama 3.2 3Bよりtool callingが弱い。',
           '**最適用途：** 非英語ユーザー（特に中国語、日本語、ドイツ語、スペイン語、フランス語話者）、オフライン翻訳が必要な旅行者、多言語モバイル機能を構築するデベロッパー。',
         ],
@@ -3487,6 +3764,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: '新しい小型モデルは、速度より先にRAMで判断してください。まずQ4_K_Mのファイルサイズを調べ、クラス別表と照らし合わせてから、ベンチマークの主張を読みます。アプリの対応はモデルの公開に遅れることもあります — アプリのキュレーションリストにモデルがない場合は、Hugging FaceからGGUFをサイドロードしてください。',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4・Qwen3.5・Granite 4.2・Ministral 3：最新の小型モデル',
+        content:
+          '**スマートフォンやノートPCで動かせる新しい小型モデルの系列が4つあります。Gemma 4（E2B、E4B）、Qwen3.5（0.8B、2B、4B）、Granite 4.2（3B）、Ministral 3（3B）です。PromptQuorumはいずれもテストしておらず、端末上のtokens/secの検証済みの数値がないため、6モデルの速度比較にも含めていません。** 下の表は、各社とOllamaライブラリが公開している情報をまとめたものです。ダウンロードサイズをお使いのスマートフォンのRAMと照らし合わせてください。',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B、Qwen3.5 0.8B/2B/4B、Granite 4.2 3B、Ministral 3 3Bは、スマートフォンで動かせる可能性のある最新の小型モデルです。4系列ともApache 2.0ライセンスと記載されており、PromptQuorumはいずれもテストしていません。',
+          },
+          {
+            type: 'plain-terms',
+            text: 'これらのモデルは比較対象の6モデルより新しいため、スマートフォン上の検証済みの速度の数値がありません。今日確認できるのはダウンロードサイズで、これはモデルが必要とするRAMのおおよその目安になります。まずファイルサイズをスマートフォンのRAMと比べ、次にお使いのアプリで1つずつ試してください。',
+          },
+        ],
+        items: [
+          '**Gemma 4（Google）：** 公開時の発表記事では、スマートフォンなどのエッジ端末向けのEffective 2B（E2B）とEffective 4B（E4B）が紹介されています。画像と音声の入力、128Kのコンテキストウィンドウ、Apache 2.0ライセンスに対応します。Googleは、推論時に有効になる実効パラメータ数でこれらを説明しています。Ollamaのダウンロードはその数字から想像されるサイズより大きいため、名前ではなくファイルサイズをRAMと比べてください。',
+          '**Qwen3.5（Alibaba Qwen）：** ネイティブのマルチモーダル（テキストと画像）で、モデルカードによれば201の言語と方言に対応し、Ollamaによれば256Kのコンテキストウィンドウを持ちます。モデルカードには、パラメータ規模を踏まえ、小型モデルはプロトタイピング、タスク特化のファインチューニング、その他の研究・開発用途を想定していると記載されています。',
+          '**Granite 4.2 3B（IBM）：** テキスト専用の3Bモデルで、思考モードを内蔵し、ネイティブで128Kのコンテキストに対応し、Apache 2.0ライセンスです。モデルカードには、英語、ドイツ語、スペイン語、フランス語、日本語、ポルトガル語、アラビア語、韓国語、中国語など12言語がテスト済みと記載されています。Ollamaでは`granite4.2:3b`を使います。タグだけの`granite4`は旧世代のGranite 4.0です。',
+          '**Ministral 3 3B（Mistral AI）：** 3.4Bの言語モデルと0.4Bのビジョンエンコーダーで構成され、画像入力、256Kのコンテキストウィンドウ、Apache 2.0ライセンスに対応します。モデルカードには、英語、フランス語、スペイン語、ドイツ語、イタリア語、ポルトガル語、オランダ語、中国語、日本語、韓国語、アラビア語が記載されています。',
+          '**お使いのスマートフォンに合うか：** いずれも上のティア別の表には含まれていません。ファイルサイズだけで見ると、Qwen3.5 0.8B（約1.2 GB）はRAM 6 GBのティア、2 GB〜3 GBのダウンロード（Granite 4.2 3B、Qwen3.5 2Bと4B、Ministral 3 3B）はRAM 8 GBのティアに当たります。Gemma 4 E2B（4.6 GB〜）とE4B（6.6 GB〜）は8 GBのスマートフォンでは余裕が少ないため、RAM 12 GBの機種のほうが無難です。これらはファイルサイズからの推定で、実測ではありません。',
+        ],
+        columns: ['モデル', 'サイズ', 'コンテキスト', '入力', 'ライセンス', 'Ollamaのダウンロード'],
+        rows: [
+          { 'モデル': 'Gemma 4', 'サイズ': 'E2B、E4B（ほかに12B、26B、31B）', 'コンテキスト': '128K（E2B、E4B）', '入力': 'テキスト、画像、音声（E2B、E4B）', 'ライセンス': 'Apache 2.0', 'Ollamaのダウンロード': 'e2bは4.6 GB〜、e4bは6.6 GB〜' },
+          { 'モデル': 'Qwen3.5', 'サイズ': '0.8B、2B、4B（ほかに9B〜122B）', 'コンテキスト': '256K', '入力': 'テキスト、画像', 'ライセンス': 'Apache 2.0', 'Ollamaのダウンロード': '0.8bは1.2 GB〜、2bは2.7 GB〜、4bは3.3 GB〜' },
+          { 'モデル': 'Granite 4.2', 'サイズ': '3B（ほかに8B、30B）', 'コンテキスト': '128K', '入力': 'テキスト', 'ライセンス': 'Apache 2.0', 'Ollamaのダウンロード': '3b：2.2 GB' },
+          { 'モデル': 'Ministral 3', 'サイズ': '3B（ほかに8B、14B）', 'コンテキスト': '256K', '入力': 'テキスト、画像', 'ライセンス': 'Apache 2.0', 'Ollamaのダウンロード': '3b：3.0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '表のサイズは、各タグについてOllamaが掲載している最小のダウンロードです。画像や音声の入力に対応するモデルは、同じパラメータ数のテキスト専用モデルより大きくなる場合があります。ダウンロードする前に必ずファイルサイズを確認してください。',
           },
         ],
       },
@@ -3655,6 +3968,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gemma 3のビジョン対応（4B、12B、27B） — [Google blog](https://blog.google/technology/developers/gemma-3/)。',
           'SmolLMとSmolVLM2のモデルファミリー — [Hugging Face TB organization](https://huggingface.co/HuggingFaceTB)。',
           'Q4_K_M量子化リファレンス — [llama.cppドキュメント](https://github.com/ggerganov/llama.cpp)。',
+          'Gemma 4の発表記事 — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)。',
+          'Qwen3.5のモデルカード（Qwen3.5-2B） — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B)。',
+          'Granite 4.2 3Bのモデルカード — [IBM（Hugging Face）](https://huggingface.co/ibm-granite/granite-4.2-3b)。',
+          'Ministral 3 3Bのモデルカード — [Mistral AI（Hugging Face）](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512)。',
+          'ダウンロードサイズとコンテキストウィンドウ — [Ollamaライブラリ](https://ollama.com/library)。',
         ],
       },
       faq: {
@@ -3695,7 +4013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'モバイルモデルはマルチターンの会話に対応できますか？',
-            a: '短い会話（5〜10ターン）にはYes、その後は品質が低下します。6つすべてのモデルに4,000〜8,000トークンのコンテキストウィンドウがあります；長い会話はウィンドウを超え、モデルは以前のターンを見失います。セッションを超えたメモリが必要な継続的なチャットのための実用的なパターンは：定期的に会話を要約し、要約を保存し、コンテキストとして返すことです。ほとんどのモバイルアプリ（PocketPal AI、Private LLM）はこれを自動的に行います；LLM Farmは手動設定が必要です。',
+            a: '短い会話（5〜10ターン）にはYes、その後は品質が低下します。モデルカードとOllamaライブラリには、SmolLM 2の8KからPhi-4 Mini、Llama 3.2 3B、Gemma 3 4Bの128Kまで、Gemma 3 1BとQwen3 1.7Bは32K〜40Kのコンテキストウィンドウが記載されています。ただしコンテキストが長いほどスマートフォンのRAMも多く使うため、アプリのコンテキスト設定を確認してください。会話がウィンドウを超えると、モデルは以前のターンを見失います。セッションを超えたメモリが必要な継続的なチャットのための実用的なパターンは：定期的に会話を要約し、要約を保存し、コンテキストとして返すことです。ほとんどのモバイルアプリ（PocketPal AI、Private LLM）はこれを自動的に行います；LLM Farmは手動設定が必要です。',
           },
           {
             q: 'これらのモデルは音声入力で使えますか？',
@@ -3747,9 +4065,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'モバイルモデルは2027年でもまだ有用ですか？',
-            a: 'はい、ただし具体的なモデル名は変わります。モバイルの小型LLMフロンティアは約6〜9ヶ月ごとに動きます — 2026年Q4には新しい~3Bモデルが登場してPhi-4 Miniを上回る可能性が高く、2027年半ばには1B〜2Bクラスが今日の3B〜4Bモデルがすることをするようになるでしょう。このカテゴリーは廃れません；具体的な選択が変わります。次世代のラインナップについては（次回更新予定：2027-04-19）このArticleを再確認してください。',
+            a: 'はい、ただし具体的なモデル名は変わります。モバイルの小型LLMフロンティアは約6〜9ヶ月ごとに動きます — 2026年Q4には新しい~3Bモデルが登場してPhi-4 Miniを上回る可能性が高く、2027年半ばには1B〜2Bクラスが今日の3B〜4Bモデルがすることをするようになるでしょう。このカテゴリーは廃れません；具体的な選択が変わります。次世代のラインナップについては（次回更新予定：2027-06-12）このArticleを再確認してください。',
           },
           { q: "スマートフォン向けにGemma 3より新しいGemmaはありますか？", a: "はい。[Googleの発表](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)によれば、GoogleはGemma 4を公開しており、スマートフォンなどのエッジデバイス向けの小型モデルE2BとE4Bが含まれています。このページはGemma 3を比較したもので、PromptQuorumはGemma 4のE2BとE4Bをテストしていません。" },
+          {
+            q: 'スマートフォンで試す価値のある新しい小型モデルはどれですか？',
+            a: '6つの中核モデルのほかに、主な候補は4系列です。Gemma 4 E2BとE4B、Qwen3.5 0.8B・2B・4B、Granite 4.2 3B、Ministral 3 3Bです。モデルカードや発表記事によれば、4系列ともApache 2.0ライセンスで公開されています。PromptQuorumはいずれもテストしていないため、この記事に速度の数値はありません。まずOllamaのダウンロードサイズをスマートフォンのRAMと比べてください。',
+          },
+          {
+            q: '新しい小型モデルのうち、画像や音声を扱えるのはどれですか？',
+            a: 'Gemma 4 E2BとE4Bは、テキスト、画像、音声の入力に対応します。Qwen3.5とMinistral 3 3Bは、テキストと画像に対応します。Granite 4.2 3Bはテキスト専用です。お使いのアプリがそのモデルの画像や音声の入力に対応していないと、テキストでしかチャットできません。',
+          },
+          {
+            q: 'Gemma 4 E2Bは「2B」モデルなのに、なぜダウンロードが4.6 GBなのですか？',
+            a: '「E」はeffective（実効）パラメータの意味です。GoogleはE2BとE4Bを、ファイルサイズではなく推論時に有効になるパラメータ数で説明しています。Ollamaライブラリではgemma4:e2bが4.6 GB〜、gemma4:e4bが6.6 GB〜と掲載されています。名前ではなくファイルサイズをスマートフォンのRAMと比べてください。',
+          },
         ],
       },
       relatedReading: {
@@ -3771,8 +4101,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: '2026年手机端最佳LLM模型：Phi-4 Mini vs Gemma 3 vs SmolLM对比',
     seoTitle: '2026年手机端最佳LLM模型：6款本地大模型对比',
@@ -3822,7 +4152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '端侧多模态模型',
     ],
     leadAnswerBlock:
-      '**2026年，对于大多数旗舰手机（RAM 8GB以上），Q4_K_M量化的Phi-4 Mini（3.8B）是以可用速度运行的最智能模型（iPhone 17 Pro约13–18 tokens/sec）。** 对于6GB的旧款手机，Qwen3 1.7B或SmolLM 2 1.7B可以轻松运行并生成连贯的短文回答。SmolLM 2 1.7B在所有参考手机上tokens/sec最快。Qwen3 1.7B是最强的多语言选择（35+种语言，包括中文、日文、阿拉伯文）。当应用中无法使用Phi-4 Mini时，Gemma 3 4B是均衡的默认选择。Gemma 3 1B适合非常老旧的设备（RAM 4GB）。Llama 3.2 3B是应用支持最广泛的3B全能模型，工具支持最广泛。本地运行LLM的最佳手机，就是RAM最大、芯片最新的旗舰机——8GB RAM是运行3B–4B模型的实际下限，Q5_K_M则需要12GB。',
+      '**2026年，对于大多数旗舰手机（RAM 8GB以上），Q4_K_M量化的Phi-4 Mini（3.8B）是以可用速度运行的最智能模型（iPhone 17 Pro约13–18 tokens/sec）。** 对于6GB的旧款手机，Qwen3 1.7B或SmolLM 2 1.7B可以轻松运行并生成连贯的短文回答。SmolLM 2 1.7B在所有参考手机上tokens/sec最快。Qwen3 1.7B是最强的多语言选择（100多种语言，包括中文、日文、阿拉伯文）。当应用中无法使用Phi-4 Mini时，Gemma 3 4B是均衡的默认选择。Gemma 3 1B适合非常老旧的设备（RAM 4GB）。Llama 3.2 3B是应用支持最广泛的3B全能模型，工具支持最广泛。本地运行LLM的最佳手机，就是RAM最大、芯片最新的旗舰机——8GB RAM是运行3B–4B模型的实际下限，Q5_K_M则需要12GB。',
     quickAnswerTop: {
       question: '2026年移动端最佳本地LLM模型是哪款？',
       answer:
@@ -3832,11 +4162,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gemma 3 4B——均衡默认选择。质量不错，但在相同硬件上比Phi-4 Mini慢。',
         'Gemma 3 1B——适合旧机型（RAM 4GB）。速度快但推理深度有限。',
         'SmolLM 2 1.7B——在所有参考手机上tokens/sec最快。最适合中端设备上的快速聊天。',
-        'Qwen3 1.7B——最强的多语言移动模型（35+种语言）。最适合翻译和非英语聊天。',
+        'Qwen3 1.7B——最强的多语言移动模型（100多种语言）。最适合翻译和非英语聊天。',
         'Llama 3.2 3B——应用支持最广泛的3B全能模型。tool calling、RAG和广泛兼容应用的最佳3B选择。',
         '量化：六款模型均下载Q4_K_M GGUF。仅在RAM 12GB以上且应用支持时使用Q5/Q6。',
       ],
-      updatedDate: '2026-10-19',
+      updatedDate: '2026-12-12',
     },
     toc: [
       { label: '核心要点', anchor: '#key-takeaways' },
@@ -3850,6 +4180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B：最强多语言移动模型', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B：可靠的3B全能模型', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3与Gemma 3n：较新的小型模型', anchor: '#newer-models' },
+      { label: 'Gemma 4、Qwen3.5、Granite 4.2 与 Ministral 3：最新的小型模型', anchor: '#latest-small-models' },
       { label: '移动端量化：Q4_K_M是默认标准', anchor: '#quantization' },
       { label: '模型下载大小（MB）', anchor: '#download-sizes' },
       { label: '档次判断：旗舰 vs 中端 vs 入门', anchor: '#per-tier-verdict' },
@@ -3867,7 +4198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini（3.8B）是2026年最智能的小型模型。** 最适合RAM 8GB以上的旗舰手机——iPhone 17 Pro约13–18 tokens/sec，iPhone 16 Pro约10–15。在4B以下所有模型中，每参数推理能力最强。',
           '**SmolLM 2 1.7B在所有参考手机上tokens/sec最快。** iPhone 17 Pro约26–32 tok/sec，Galaxy S25 Ultra约20–28。当响应速度比回答深度更重要时（快速聊天、自动补全类任务）是最佳选择。',
-          '**Qwen3 1.7B是最强的多语言移动模型。** 在35+种语言（包括中文、日文、阿拉伯文、德文）上训练，具有母语级输出质量。翻译、非英语写作和旅行使用的首选。',
+          '**Qwen3 1.7B是最强的多语言移动模型。** 模型卡列出支持100多种语言和方言，包括中文、日文、阿拉伯文、德文。翻译、非英语写作和旅行使用的首选。',
           '**Gemma 3 4B是均衡的默认选择。** 在相同硬件上比Phi-4 Mini略慢，但在聊天和摘要上质量相当。当应用中Phi-4 Mini不可用或偏好Google训练数据组合时的最佳选择。',
           '**Gemma 3 1B是旧机型的轻量选择。** 适合RAM 4GB（iPhone SE第3代、旧款Android）。多步推理有限，但在弱硬件上比其他任何模型都更快地生成连贯的1–2段回答。',
           '**Llama 3.2 3B是应用支持最广泛的3B全能模型。** 六款模型中tool calling支持最佳、应用兼容性最广、社区微调生态最丰富。在原始质量上略逊于Phi-4 Mini，但在边缘情况下更可靠。',
@@ -3889,6 +4220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**量化来源：** 六款模型均可在Hugging Face以及PocketPal AI / MLC Chat / LM Studio上获取Q4_K_M GGUF格式。',
           '**下载大小（Q4_K_M，MB）：** Gemma 3 1B约720、Qwen3 1.7B约1,100、SmolLM 2约1,100、Llama 3.2 3B约2,200、Phi-4 Mini约2,700、Gemma 3 4B约2,900——见下方大小对照表。',
           '**未纳入速度对比的较新模型：** SmolLM 3（3B，Hugging Face，2025年7月）和Gemma 3n（E2B / E4B，Google）。图像输入：六款模型中仅Gemma 3 4B支持。',
+          '**最新的小型模型（Ollama 模型库，PromptQuorum 未测试）：** Gemma 4 E2B/E4B（起 4.6 / 6.6 GB）、Qwen3.5 0.8B/2B/4B（起 1.2 / 2.7 / 3.3 GB）、Granite 4.2 3B（2.2 GB）、Ministral 3 3B（3.0 GB）。',
         ],
       },
       whichModel: {
@@ -3957,7 +4289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '模型': 'Gemma 3 4B', '参数量': '4B', 'tokens/sec（17 Pro）': '约10–13', '适用场景': 'Phi-4 Mini不可用时的均衡默认' },
           { '模型': 'Gemma 3 1B', '参数量': '1B', 'tokens/sec（17 Pro）': '约35–45', '适用场景': '旧机型（RAM 4GB）' },
           { '模型': 'SmolLM 2', '参数量': '1.7B', 'tokens/sec（17 Pro）': '约26–32', '适用场景': '最快tokens/sec，高响应聊天' },
-          { '模型': 'Qwen3', '参数量': '1.7B', 'tokens/sec（17 Pro）': '约24–32', '适用场景': '最佳多语言（35+种语言）' },
+          { '模型': 'Qwen3', '参数量': '1.7B', 'tokens/sec（17 Pro）': '约24–32', '适用场景': '最佳多语言（100多种语言）' },
           { '模型': 'Llama 3.2', '参数量': '3B', 'tokens/sec（17 Pro）': '约16–22', '适用场景': '最强3B选项、tool calling、RAG' },
         ],
         note:
@@ -4057,12 +4389,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B：最强多语言移动模型',
         content:
-          '**Qwen3 1.7B（阿里巴巴，2024年）是2026年最强的多语言移动模型——在35+种语言上训练，包括中文、日文、韩文、阿拉伯文、德文、法文、西班牙文和俄文。** 翻译、非英语聊天和对话途中切换语言的旅行场景的最佳选择。',
+          '**Qwen3 1.7B（阿里巴巴，2024年）是2026年最强的多语言移动模型——模型卡列出支持100多种语言和方言，包括中文、日文、韩文、阿拉伯文、德文、法文、西班牙文和俄文。** 翻译、非英语聊天和对话途中切换语言的旅行场景的最佳选择。',
         items: [
           '**参数与训练：** 1.7B参数；在阿里巴巴多语言语料库上训练，CJK语言、阿拉伯语和主要欧洲语言占比高。架构针对多语言推理优化。',
           '**内存占用：** Q4_K_M约1.1 GB。适合任何6GB以上RAM设备。',
           '**速度（tokens/sec）：** iPhone 17 Pro约24–32，iPhone 16 Pro约20–28，Galaxy S25 Ultra约18–26，iPhone 14 Pro约14–20。速度与SmolLM 2相当。',
-          '**质量优势：** 35+种语言母语级输出（大多数小模型以英语为中心，多语言回退质量差）、主要语言对之间翻译能力强、Phi-4 Mini和Llama 3.2产生乱码的CJK输出连贯。',
+          '**质量优势：** 模型卡列出的100多种语言和方言支持（大多数小模型以英语为中心，多语言回退质量差）、主要语言对之间翻译能力强、Phi-4 Mini和Llama 3.2产生乱码的CJK输出连贯。',
           '**质量短板：** 纯英语推理略弱于Phi-4 Mini，创意写作不如Gemma 3 4B自然，tool calling弱于Llama 3.2 3B。',
           '**最适合：** 非英语用户（尤其是中文、日文、德文、西班牙文、法文使用者）、需要离线翻译的旅行者、构建多语言移动功能的开发者。',
         ],
@@ -4108,6 +4440,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: '评判任何新的小型模型，先看RAM，再看速度。先找到它的Q4_K_M文件大小，对照档次表，最后再看基准测试宣传。应用支持也往往滞后于模型发布——如果模型不在应用的精选列表中，可以从Hugging Face旁加载GGUF。',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4、Qwen3.5、Granite 4.2 与 Ministral 3：最新的小型模型',
+        content:
+          '**有四个较新的小型模型系列可以在手机和笔记本电脑上运行：Gemma 4（E2B、E4B）、Qwen3.5（0.8B、2B、4B）、Granite 4.2（3B）和 Ministral 3（3B）。PromptQuorum 没有测试过其中任何一个；由于没有经过验证的设备端 tokens/sec 数据，它们也不在六款模型的速度对比之内。** 下表列出了厂商和 Ollama 模型库公布的信息，方便您把下载大小与手机的 RAM 对照。',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B、Qwen3.5 0.8B/2B/4B、Granite 4.2 3B 和 Ministral 3 3B 是最新、可能在手机上运行的小型模型；四个系列均标明 Apache 2.0 许可证，PromptQuorum 没有测试过其中任何一个。',
+          },
+          {
+            type: 'plain-terms',
+            text: '这些模型比对比中的六款更新，因此没有经过验证的手机速度数据。您现在可以核对的是下载大小，它大致相当于模型所需的 RAM。请先把文件大小与手机 RAM 对照，再在自己的应用中逐个试用。',
+          },
+        ],
+        items: [
+          '**Gemma 4（Google）：** 发布文章介绍了面向手机等边缘设备的 Effective 2B（E2B）和 Effective 4B（E4B）模型，支持图像和音频输入，上下文窗口为 128K，采用 Apache 2.0 许可证。Google 按推理时激活的有效参数来描述它们；Ollama 的下载文件比这个数字所暗示的要大，因此请用文件大小而不是名称去对照 RAM。',
+          '**Qwen3.5（Alibaba Qwen）：** 原生多模态（文本和图像），模型卡称支持 201 种语言和方言，Ollama 标明上下文窗口为 256K。模型卡说明，鉴于参数规模，小型模型主要用于原型开发、针对特定任务的微调以及其他研究或开发用途。',
+          '**Granite 4.2 3B（IBM）：** 仅支持文本的 3B 模型，内置思考模式，原生上下文为 128K，采用 Apache 2.0 许可证。模型卡列出了 12 种经过测试的语言，包括英语、德语、西班牙语、法语、日语、葡萄牙语、阿拉伯语、韩语和中文。在 Ollama 中请使用 `granite4.2:3b`；不带版本的 `granite4` 标签对应较早的 Granite 4.0 系列。',
+          '**Ministral 3 3B（Mistral AI）：** 由 3.4B 语言模型和 0.4B 视觉编码器组成，支持图像输入，上下文窗口为 256K，采用 Apache 2.0 许可证。模型卡列出的语言有英语、法语、西班牙语、德语、意大利语、葡萄牙语、荷兰语、中文、日语、韩语和阿拉伯语。',
+          '**能否装进您的手机：** 它们都不在上面的分档表中。仅按文件大小估算，Qwen3.5 0.8B（约 1.2 GB）属于 6 GB RAM 档，2 GB 至 3 GB 的下载（Granite 4.2 3B、Qwen3.5 2B 和 4B、Ministral 3 3B）属于 8 GB RAM 档。Gemma 4 E2B（起 4.6 GB）和 E4B（起 6.6 GB）在 8 GB 手机上余量很小，12 GB RAM 的手机更稳妥。这些是根据文件大小做出的估计，不是实测。',
+        ],
+        columns: ['模型', '规格', '上下文', '输入', '许可证', 'Ollama 下载'],
+        rows: [
+          { '模型': 'Gemma 4', '规格': 'E2B、E4B（另有 12B、26B、31B）', '上下文': '128K（E2B、E4B）', '输入': '文本、图像、音频（E2B、E4B）', '许可证': 'Apache 2.0', 'Ollama 下载': 'e2b 起 4.6 GB，e4b 起 6.6 GB' },
+          { '模型': 'Qwen3.5', '规格': '0.8B、2B、4B（另有 9B 至 122B）', '上下文': '256K', '输入': '文本、图像', '许可证': 'Apache 2.0', 'Ollama 下载': '0.8b 起 1.2 GB，2b 起 2.7 GB，4b 起 3.3 GB' },
+          { '模型': 'Granite 4.2', '规格': '3B（另有 8B、30B）', '上下文': '128K', '输入': '文本', '许可证': 'Apache 2.0', 'Ollama 下载': '3b：2.2 GB' },
+          { '模型': 'Ministral 3', '规格': '3B（另有 8B、14B）', '上下文': '256K', '输入': '文本、图像', '许可证': 'Apache 2.0', 'Ollama 下载': '3b：3.0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '表中的大小是 Ollama 为每个标签列出的最小下载文件。支持图像或音频输入的模型，可能比参数量相同的纯文本模型更大，因此下载前请务必先查看文件大小。',
           },
         ],
       },
@@ -4276,6 +4644,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gemma 3视觉支持（4B、12B、27B）— [Google blog](https://blog.google/technology/developers/gemma-3/)。',
           'SmolLM与SmolVLM2模型系列 — [Hugging Face TB organization](https://huggingface.co/HuggingFaceTB)。',
           'Q4_K_M量化参考 — [llama.cpp文档](https://github.com/ggerganov/llama.cpp)。',
+          'Gemma 4 发布文章 — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)。',
+          'Qwen3.5 模型卡（Qwen3.5-2B） — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B)。',
+          'Granite 4.2 3B 模型卡 — [IBM（Hugging Face）](https://huggingface.co/ibm-granite/granite-4.2-3b)。',
+          'Ministral 3 3B 模型卡 — [Mistral AI（Hugging Face）](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512)。',
+          '下载大小与上下文窗口 — [Ollama 模型库](https://ollama.com/library)。',
         ],
       },
       faq: {
@@ -4316,7 +4689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '移动模型能处理多轮对话吗？',
-            a: '短对话（5–10轮）可以，之后质量下降。六款模型的上下文窗口均为4,000–8,000 tokens；更长的对话超出窗口后模型会丢失早期轮次。对于需要跨会话记忆的持续聊天，实用的做法是：定期摘要对话，保存摘要，然后作为上下文输入回去。大多数移动应用（PocketPal AI、Private LLM）会自动完成此操作；LLM Farm需要手动配置。',
+            a: '短对话（5–10轮）可以，之后质量下降。模型卡和 Ollama 模型库列出的上下文窗口从 8K（SmolLM 2）到 128K（Phi-4 Mini、Llama 3.2 3B、Gemma 3 4B）不等，Gemma 3 1B 和 Qwen3 1.7B 为 32K–40K；但上下文越长，也会占用越多手机 RAM，请检查应用中的上下文设置。对话超出窗口后，模型会丢失早期轮次。对于需要跨会话记忆的持续聊天，实用的做法是：定期摘要对话，保存摘要，然后作为上下文输入回去。大多数移动应用（PocketPal AI、Private LLM）会自动完成此操作；LLM Farm需要手动配置。',
           },
           {
             q: '这些模型支持语音输入吗？',
@@ -4368,9 +4741,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '移动端模型在2027年还有用吗？',
-            a: '有用，但具体型号名称会变化。移动小型LLM前沿大约每6–9个月移动一次——到2026年Q4可能出现超越Phi-4 Mini的新~3B模型，到2027年中期1B–2B类可能达到今天3B–4B模型的水平。这个类别不会过时；具体推荐会更新。查阅此文章（下次更新预计：2027-04-19）了解下一代阵容。',
+            a: '有用，但具体型号名称会变化。移动小型LLM前沿大约每6–9个月移动一次——到2026年Q4可能出现超越Phi-4 Mini的新~3B模型，到2027年中期1B–2B类可能达到今天3B–4B模型的水平。这个类别不会过时；具体推荐会更新。查阅此文章（下次更新预计：2027-06-12）了解下一代阵容。',
           },
           { q: "手机上有比Gemma 3更新的Gemma吗？", a: "有。根据[Google的发布公告](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)，Google发布了Gemma 4，其中包含面向手机和其他边缘设备的小型模型E2B和E4B。本页对比的是Gemma 3，PromptQuorum未测试Gemma 4的E2B和E4B。" },
+          {
+            q: '手机上值得尝试哪些较新的小型模型？',
+            a: '除六款核心模型之外，主要候选有四个系列：Gemma 4 E2B 和 E4B、Qwen3.5 0.8B、2B 和 4B、Granite 4.2 3B 以及 Ministral 3 3B。根据模型卡或发布文章，这四个系列均以 Apache 2.0 许可证发布。PromptQuorum 没有测试过它们，所以本文不提供速度数据；请先把 Ollama 的下载大小与手机 RAM 对照。',
+          },
+          {
+            q: '较新的小型模型中，哪些支持图像或音频输入？',
+            a: 'Gemma 4 E2B 和 E4B 支持文本、图像和音频输入。Qwen3.5 和 Ministral 3 3B 支持文本和图像。Granite 4.2 3B 仅支持文本。您的应用必须为该模型开放图像或音频输入，否则只能用文本聊天。',
+          },
+          {
+            q: 'Gemma 4 E2B 是“2B”模型，为什么下载文件有 4.6 GB？',
+            a: '“E”代表有效参数：Google 按推理时激活的参数来描述 E2B 和 E4B，而不是按文件大小。Ollama 模型库列出 gemma4:e2b 起 4.6 GB、gemma4:e4b 起 6.6 GB，因此请用文件大小而不是名称去对照手机 RAM。',
+          },
         ],
       },
       relatedReading: {
@@ -4393,8 +4778,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: 'أفضل نماذج ⁨LLM⁩ للهاتف المحمول في ⁨2026⁩: ⁨Phi-4 Mini⁩ مقابل ⁨Gemma 3⁩ مقابل ⁨SmolLM⁩',
     seoTitle: 'أفضل نماذج ⁨LLM⁩ للهاتف ⁨2026⁩: مقارنة ⁨6⁩ نماذج',
@@ -4444,7 +4829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'نموذج متعدد الوسائط على الجهاز',
     ],
     leadAnswerBlock:
-      '**لمعظم هواتف الفئة الراقية (ذاكرة RAM 8 جيجابايت أو أكثر) في 2026، يُعد Phi-4 Mini (3.8B) بتكميم Q4_K_M النموذجَ الأذكى الذي يعمل بسرعة مقبولة (~13–18 رمزًا/ثانية على iPhone 17 Pro).** على الهواتف القديمة بذاكرة 6 جيجابايت، يناسب Qwen3 1.7B أو SmolLM 2 1.7B المتطلبات ويُنتجان ردودًا متسقة قصيرة. SmolLM 2 1.7B هو الأسرع في الرموز بالثانية على كل هاتف مرجعي. Qwen3 1.7B هو الخيار الأفضل لتعدد اللغات (أكثر من 35 لغة، بما فيها العربية). Gemma 3 4B هو الخيار المتوازن حين لا يتوفر Phi-4 Mini في التطبيق. Gemma 3 1B هو الخيار الخفيف للهواتف القديمة جدًا (ذاكرة RAM 4 جيجابايت). Llama 3.2 3B هو نموذج 3B الأساسي الأوسع دعمًا، مع أفضل دعم للأدوات. أفضل هاتف لتشغيل نماذج LLM محليًا هو الذي يملك أكبر ذاكرة RAM وأحدث رقاقة من الفئة الراقية — ذاكرة 8 جيجابايت هي الحد الأدنى العملي لنماذج 3B–4B، و12 جيجابايت لـ Q5_K_M.',
+      '**لمعظم هواتف الفئة الراقية (ذاكرة RAM 8 جيجابايت أو أكثر) في 2026، يُعد Phi-4 Mini (3.8B) بتكميم Q4_K_M النموذجَ الأذكى الذي يعمل بسرعة مقبولة (~13–18 رمزًا/ثانية على iPhone 17 Pro).** على الهواتف القديمة بذاكرة 6 جيجابايت، يناسب Qwen3 1.7B أو SmolLM 2 1.7B المتطلبات ويُنتجان ردودًا متسقة قصيرة. SmolLM 2 1.7B هو الأسرع في الرموز بالثانية على كل هاتف مرجعي. Qwen3 1.7B هو الخيار الأفضل لتعدد اللغات (أكثر من 100 لغة، بما فيها العربية). Gemma 3 4B هو الخيار المتوازن حين لا يتوفر Phi-4 Mini في التطبيق. Gemma 3 1B هو الخيار الخفيف للهواتف القديمة جدًا (ذاكرة RAM 4 جيجابايت). Llama 3.2 3B هو نموذج 3B الأساسي الأوسع دعمًا، مع أفضل دعم للأدوات. أفضل هاتف لتشغيل نماذج LLM محليًا هو الذي يملك أكبر ذاكرة RAM وأحدث رقاقة من الفئة الراقية — ذاكرة 8 جيجابايت هي الحد الأدنى العملي لنماذج 3B–4B، و12 جيجابايت لـ Q5_K_M.',
     quickAnswerTop: {
       ar: {
         question: 'ما أفضل نموذج LLM محلي للهاتف في 2026؟',
@@ -4455,11 +4840,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gemma 3 4B — الخيار المتوازن الافتراضي. جودة جيدة لكنه أبطأ من Phi-4 Mini على نفس الجهاز.',
           'Gemma 3 1B — للهواتف القديمة (ذاكرة RAM 4 جيجابايت). سريع لكن قدرات الاستدلال محدودة.',
           'SmolLM 2 1.7B — الأسرع في الرموز/الثانية على كل هاتف مرجعي. الأفضل للدردشة السريعة على الهواتف المتوسطة.',
-          'Qwen3 1.7B — أفضل نموذج هاتف متعدد اللغات (أكثر من 35 لغة بما فيها العربية). الأفضل للترجمة والدردشة بغير الإنجليزية.',
+          'Qwen3 1.7B — أفضل نموذج هاتف متعدد اللغات (أكثر من 100 لغة بما فيها العربية). الأفضل للترجمة والدردشة بغير الإنجليزية.',
           'Llama 3.2 3B — نموذج 3B الأساسي الأوسع دعمًا. الأفضل في tool calling وRAG والتطبيقات التي تحتاج أوسع توافق.',
           'التكميم: نزّل Q4_K_M GGUF للنماذج الستة. استخدم Q5/Q6 فقط إن كان هاتفك يملك ذاكرة 12 جيجابايت أو أكثر وإذا كان التطبيق يدعمها.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -4474,6 +4859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B: أفضل نموذج هاتف متعدد اللغات', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: الأكثر موثوقية بين نماذج 3B', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3 وGemma 3n: نماذج صغيرة أحدث', anchor: '#newer-models' },
+      { label: 'Gemma 4 وQwen3.5 وGranite 4.2 وMinistral 3: أحدث النماذج الصغيرة', anchor: '#latest-small-models' },
       { label: 'التكميم للهاتف: Q4_K_M كمعيار', anchor: '#quantization' },
       { label: 'أحجام تنزيل النماذج بالميجابايت', anchor: '#download-sizes' },
       { label: 'الحكم حسب الفئة: راقية مقابل متوسطة مقابل اقتصادية', anchor: '#per-tier-verdict' },
@@ -4491,7 +4877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B) هو أذكى نموذج صغير في 2026.** الأفضل على هواتف الفئة الراقية بذاكرة RAM 8 جيجابايت أو أكثر — يعمل بـ ~13–18 رمزًا/ثانية على iPhone 17 Pro و~10–15 على iPhone 16 Pro. الأعلى استدلالًا لكل معامل بين جميع النماذج دون حجم 4B.',
           '**SmolLM 2 1.7B هو الأسرع في الرموز بالثانية على كل هاتف مرجعي.** ~26–32 رمزًا/ثانية على iPhone 17 Pro، و~20–28 على Galaxy S25 Ultra. الأفضل حين تهم سرعة الاستجابة أكثر من عمق المحتوى (دردشة سريعة، مهام الإكمال التلقائي).',
-          '**Qwen3 1.7B هو أفضل نموذج هاتف متعدد اللغات.** تدرّب على أكثر من 35 لغة بما فيها العربية والصينية واليابانية والألمانية بجودة أصلية. الأفضل للترجمة والكتابة بلغات أخرى والاستخدام في السفر.',
+          '**Qwen3 1.7B هو أفضل نموذج هاتف متعدد اللغات.** تذكر بطاقة النموذج دعمه لأكثر من 100 لغة ولهجة، بما فيها العربية والصينية واليابانية والألمانية. الأفضل للترجمة والكتابة بلغات أخرى والاستخدام في السفر.',
           '**Gemma 3 4B هو الخيار المتوازن الافتراضي.** أبطأ قليلًا من Phi-4 Mini على نفس الجهاز، لكنه مماثل في الدردشة والتلخيص. الأفضل حين لا يتوفر Phi-4 Mini في التطبيق أو تفضّل مزيج بيانات التدريب من Google.',
           '**Gemma 3 1B هو الخيار الخفيف للهواتف القديمة.** يعمل في ذاكرة RAM 4 جيجابايت (iPhone SE الجيل الثالث، Android القديم). قدرات الاستدلال متعدد الخطوات محدودة، لكنه يُنتج ردودًا متسقة من فقرة إلى فقرتين أسرع من أي نموذج آخر على الجهاز الضعيف.',
           '**Llama 3.2 3B هو نموذج 3B الأساسي الأوسع دعمًا.** أفضل دعم لـ tool calling بين النماذج الستة، وأوسع توافق مع التطبيقات، وأكبر نظام بيئي من الضبط الدقيق المجتمعي. أقل قليلًا من Phi-4 Mini في الجودة الخام لكنه أكثر موثوقية في الحالات الحدية.',
@@ -4513,6 +4899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مصدر التكميم:** النماذج الستة متاحة كـ Q4_K_M GGUF على Hugging Face وعبر PocketPal AI / MLC Chat / LM Studio.',
           '**حجم التنزيل (Q4_K_M، بالميجابايت):** Gemma 3 1B ~720، Qwen3 1.7B ~1,100، SmolLM 2 ~1,100، Llama 3.2 3B ~2,200، Phi-4 Mini ~2,700، Gemma 3 4B ~2,900 — راجع جدول الأحجام أدناه.',
           '**نماذج أحدث غير مشمولة في مقارنة السرعة هنا:** SmolLM 3 (3B، Hugging Face، يوليو 2025) وGemma 3n (E2B / E4B، من Google). إدخال الصور: Gemma 3 4B فقط بين النماذج الستة.',
+          '**أحدث النماذج الصغيرة (مكتبة Ollama، لم تختبرها PromptQuorum):** Gemma 4 E2B/E4B (من 4.6 / 6.6 GB)، وQwen3.5 0.8B/2B/4B (من 1.2 / 2.7 / 3.3 GB)، وGranite 4.2 3B (2.2 GB)، وMinistral 3 3B (3.0 GB).',
         ],
       },
       whichModel: {
@@ -4581,7 +4968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'النموذج': 'Gemma 3 4B', 'الحجم': '4B', 'رموز/ثانية (17 Pro)': '~10–13', 'الأفضل في': 'خيار متوازن حين لا يتوفر Phi-4 Mini' },
           { 'النموذج': 'Gemma 3 1B', 'الحجم': '1B', 'رموز/ثانية (17 Pro)': '~35–45', 'الأفضل في': 'هواتف قديمة (ذاكرة RAM 4 جيجابايت)' },
           { 'النموذج': 'SmolLM 2', 'الحجم': '1.7B', 'رموز/ثانية (17 Pro)': '~26–32', 'الأفضل في': 'أسرع رموز/ثانية، دردشة سريعة' },
-          { 'النموذج': 'Qwen3', 'الحجم': '1.7B', 'رموز/ثانية (17 Pro)': '~24–32', 'الأفضل في': 'الأفضل متعدد اللغات (أكثر من 35 لغة)' },
+          { 'النموذج': 'Qwen3', 'الحجم': '1.7B', 'رموز/ثانية (17 Pro)': '~24–32', 'الأفضل في': 'الأفضل متعدد اللغات (أكثر من 100 لغة)' },
           { 'النموذج': 'Llama 3.2', 'الحجم': '3B', 'رموز/ثانية (17 Pro)': '~16–22', 'الأفضل في': 'الأفضل شاملًا 3B، tool calling، RAG' },
         ],
         note:
@@ -4638,7 +5025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: أفضل نموذج هاتف متعدد اللغات',
         content: [
-          'نموذج Qwen3 1.7B من Alibaba مُدرَّب على أكثر من 35 لغة بتمثيل أصلي حقيقي — بما فيها العربية والصينية والصينية التقليدية واليابانية والكورية والألمانية والفرنسية والإسبانية والبرتغالية والروسية. يُنتج ترجمات وردودًا بالعربية ولغات أخرى أجود بكثير من النماذج ذات التوجه الغربي.',
+          'نموذج Qwen3 1.7B من Alibaba تذكر بطاقة النموذج دعمه لأكثر من 100 لغة ولهجة — بما فيها العربية والصينية والصينية التقليدية واليابانية والكورية والألمانية والفرنسية والإسبانية والبرتغالية والروسية. يُنتج ترجمات وردودًا بالعربية ولغات أخرى أجود بكثير من النماذج ذات التوجه الغربي.',
           '**حجم الذاكرة (Q4_K_M):** ~1.1 جيجابايت. يعمل بشكل مريح على هواتف بذاكرة RAM 6 جيجابايت.',
           '**الأداء:** ~24–32 رمزًا/ثانية على iPhone 17 Pro — من بين الأسرع في الستة.',
           '**الأفضل في:** الترجمة، والدردشة بالعربية أو لغات آسيوية، والسفر حيث تتنقل بين لغات، وإنتاج محتوى متعدد اللغات. أقل تفوقًا من Phi-4 Mini في الاستدلال المعمق باللغة الإنجليزية.',
@@ -4670,6 +5057,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'احكم على أي نموذج صغير جديد بالذاكرة RAM أولًا ثم بالسرعة. ابحث عن حجم ملف Q4_K_M الخاص به، وطابقه مع جدول الفئات، ثم اقرأ ادعاءات المعايير. كما أن دعم التطبيقات يتأخر عن إصدار النماذج — إن لم يكن النموذج في القائمة المنتقاة بتطبيقك، فثبّت ملف GGUF يدويًا من Hugging Face.',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4 وQwen3.5 وGranite 4.2 وMinistral 3: أحدث النماذج الصغيرة',
+        content:
+          '**أربع عائلات حديثة من النماذج الصغيرة يمكن تشغيلها على الهواتف والحواسيب المحمولة: Gemma 4 (E2B وE4B) وQwen3.5 (0.8B و2B و4B) وGranite 4.2 (3B) وMinistral 3 (3B). لم تختبر PromptQuorum أيًّا منها، ولا يوجد أي منها في مقارنة السرعة للنماذج الستة، لأنه لا توجد أرقام موثّقة لعدد الرموز في الثانية على الجهاز.** يعرض الجدول ما تنشره الجهات المطوّرة ومكتبة Ollama، لتقارن حجم التنزيل بذاكرة RAM في هاتفك.',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B وQwen3.5 0.8B/2B/4B وGranite 4.2 3B وMinistral 3 3B هي أحدث النماذج الصغيرة التي قد تعمل على الهاتف؛ وتذكر العائلات الأربع ترخيص Apache 2.0، ولم تختبر PromptQuorum أيًّا منها.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'هذه النماذج أحدث من النماذج الستة في المقارنة، لذا لا توجد أرقام سرعة موثّقة لها على الهاتف. ما يمكنك التحقق منه اليوم هو حجم التنزيل، وهو يقارب ذاكرة RAM التي يحتاجها النموذج. قارن أولًا حجم الملف بذاكرة RAM في هاتفك، ثم جرّب نموذجًا واحدًا في كل مرة داخل تطبيقك.',
+          },
+        ],
+        items: [
+          '**Gemma 4 (Google):** تعرض مقالة الإطلاق النموذجين Effective 2B (E2B) وEffective 4B (E4B) المصمَّمين للهواتف وأجهزة الحافة الأخرى، مع إدخال الصور والصوت ونافذة سياق 128K وترخيص Apache 2.0. تصفهما Google بالمعاملات الفعّالة النشطة أثناء الاستدلال؛ وتنزيلات Ollama أكبر مما يوحي به هذا الرقم، فقارن بذاكرة RAM حجم الملف لا الاسم.',
+          '**Qwen3.5 (Alibaba Qwen):** متعدد الوسائط أصلًا (نص وصورة)، ويدعم 201 لغة ولهجة وفق بطاقة النموذج، ونافذة سياق 256K وفق Ollama. تذكر بطاقة النموذج أن النماذج الصغيرة مخصصة، بحكم حجم معاملاتها، للنمذجة الأولية والضبط الدقيق لمهام محددة وأغراض البحث والتطوير الأخرى.',
+          '**Granite 4.2 3B (IBM):** نموذج بحجم 3B للنص فقط، مزوّد بوضع تفكير مدمج وسياق أصلي 128K وترخيص Apache 2.0. تذكر بطاقة النموذج 12 لغة جرى اختبارها، منها الإنجليزية والألمانية والإسبانية والفرنسية واليابانية والبرتغالية والعربية والكورية والصينية. في Ollama استخدم `granite4.2:3b`؛ أما الوسم المجرد `granite4` فيشير إلى العائلة الأقدم Granite 4.0.',
+          '**Ministral 3 3B (Mistral AI):** نموذج لغوي بحجم 3.4B مع مرمّز رؤية بحجم 0.4B، يدعم إدخال الصور ونافذة سياق 256K وترخيص Apache 2.0. تذكر بطاقة النموذج الإنجليزية والفرنسية والإسبانية والألمانية والإيطالية والبرتغالية والهولندية والصينية واليابانية والكورية والعربية.',
+          '**هل يناسب هاتفك؟** لا يوجد أي منها في جدول الفئات أعلاه. بالاعتماد على حجم الملف وحده، ينتمي Qwen3.5 0.8B (نحو 1.2 GB) إلى فئة 6 GB من RAM، وتنزيلات 2 GB إلى 3 GB (Granite 4.2 3B وQwen3.5 2B وكذلك 4B وMinistral 3 3B) إلى فئة 8 GB من RAM. يترك Gemma 4 E2B (من 4.6 GB) وE4B (من 6.6 GB) هامشًا ضيقًا في هاتف بذاكرة 8 GB، لذا فالهواتف ذات 12 GB من RAM أكثر أمانًا. هذه تقديرات مبنية على حجم الملف وليست قياسات.',
+        ],
+        columns: ['النموذج', 'الأحجام', 'السياق', 'المُدخلات', 'الترخيص', 'تنزيل Ollama'],
+        rows: [
+          { 'النموذج': 'Gemma 4', 'الأحجام': 'E2B وE4B (وأيضًا 12B و26B و31B)', 'السياق': '128K (E2B وE4B)', 'المُدخلات': 'نص وصورة وصوت (E2B وE4B)', 'الترخيص': 'Apache 2.0', 'تنزيل Ollama': 'e2b من 4.6 GB وe4b من 6.6 GB' },
+          { 'النموذج': 'Qwen3.5', 'الأحجام': '0.8B و2B و4B (وأيضًا 9B حتى 122B)', 'السياق': '256K', 'المُدخلات': 'نص وصورة', 'الترخيص': 'Apache 2.0', 'تنزيل Ollama': '0.8b من 1.2 GB و2b من 2.7 GB و4b من 3.3 GB' },
+          { 'النموذج': 'Granite 4.2', 'الأحجام': '3B (وأيضًا 8B و30B)', 'السياق': '128K', 'المُدخلات': 'نص', 'الترخيص': 'Apache 2.0', 'تنزيل Ollama': '3b: ‏2.2 GB' },
+          { 'النموذج': 'Ministral 3', 'الأحجام': '3B (وأيضًا 8B و14B)', 'السياق': '256K', 'المُدخلات': 'نص وصورة', 'الترخيص': 'Apache 2.0', 'تنزيل Ollama': '3b: ‏3.0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'الأحجام في الجدول هي أصغر تنزيل تعرضه Ollama لكل وسم. قد تكون النماذج التي تدعم إدخال الصور أو الصوت أكبر من نموذج نصي فقط بعدد المعاملات نفسه، لذا تحقق دائمًا من حجم الملف قبل التنزيل.',
           },
         ],
       },
@@ -4792,6 +5215,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'دعم الرؤية في Gemma 3 (4B و12B و27B) — [مدونة Google](https://blog.google/technology/developers/gemma-3/).',
           'عائلتا النماذج SmolLM وSmolVLM2 — [منظمة Hugging Face TB](https://huggingface.co/HuggingFaceTB).',
           'مرجع تكميم Q4_K_M — [وثائق llama.cpp](https://github.com/ggerganov/llama.cpp).',
+          'مقالة إطلاق Gemma 4 — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/).',
+          'بطاقة نموذج Qwen3.5 (Qwen3.5-2B) — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B).',
+          'بطاقة نموذج Granite 4.2 3B — [IBM على Hugging Face](https://huggingface.co/ibm-granite/granite-4.2-3b).',
+          'بطاقة نموذج Ministral 3 3B — [Mistral AI على Hugging Face](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512).',
+          'أحجام التنزيل ونوافذ السياق — [مكتبة Ollama](https://ollama.com/library).',
         ],
       },
       faq: {
@@ -4832,7 +5260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تتعامل هذه النماذج مع المحادثات متعددة الأدوار؟',
-            a: 'نعم للمحادثات القصيرة (5–10 أدوار)، مع تراجع الجودة بعد ذلك. النماذج الستة لديها نوافذ سياق 4,000–8,000 رمز؛ المحادثات الأطول تتجاوز النافذة ويفقد النموذج الأدوار السابقة. للدردشة المستمرة التي تحتاج ذاكرة أطول من جلسة واحدة، النهج العملي هو: تلخيص المحادثة دوريًا وحفظ الملخص ثم تقديمه كسياق. معظم تطبيقات الهاتف (PocketPal AI وPrivate LLM) تفعل ذلك تلقائيًا؛ LLM Farm يحتاج إعدادًا يدويًا.',
+            a: 'نعم للمحادثات القصيرة (5–10 أدوار)، مع تراجع الجودة بعد ذلك. تذكر بطاقات النماذج ومكتبة Ollama نوافذ سياق من 8K (SmolLM 2) إلى 128K (Phi-4 Mini وLlama 3.2 3B وGemma 3 4B)، و32K–40K لـ Gemma 3 1B وQwen3 1.7B، لكن السياق الأطول يستهلك مزيدًا من ذاكرة RAM في الهاتف، فتحقق من إعداد السياق في تطبيقك. وعندما تتجاوز المحادثة النافذة يفقد النموذج الأدوار السابقة. للدردشة المستمرة التي تحتاج ذاكرة أطول من جلسة واحدة، النهج العملي هو: تلخيص المحادثة دوريًا وحفظ الملخص ثم تقديمه كسياق. معظم تطبيقات الهاتف (PocketPal AI وPrivate LLM) تفعل ذلك تلقائيًا؛ LLM Farm يحتاج إعدادًا يدويًا.',
           },
           {
             q: 'هل تعمل هذه النماذج مع الإدخال الصوتي؟',
@@ -4884,9 +5312,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ستبقى نماذج الهاتف مفيدة في 2027؟',
-            a: 'نعم، لكن الأسماء المحددة ستتغير. تتحرك حدود نماذج LLM الصغيرة للهاتف نحو ~6–9 أشهر — بحلول الربع الرابع من 2026 قد تظهر نماذج ~3B جديدة تتفوق على Phi-4 Mini، وبحلول منتصف 2027 قد تصل فئة 1B–2B إلى ما تُنجزه نماذج 3B–4B اليوم. هذه الفئة لن تصبح متقادمة؛ التوصيات المحددة ستتجدد. راجع هذا المقال (التحديث التالي المتوقع: 2027-04-19) للجيل التالي.',
+            a: 'نعم، لكن الأسماء المحددة ستتغير. تتحرك حدود نماذج LLM الصغيرة للهاتف نحو ~6–9 أشهر — بحلول الربع الرابع من 2026 قد تظهر نماذج ~3B جديدة تتفوق على Phi-4 Mini، وبحلول منتصف 2027 قد تصل فئة 1B–2B إلى ما تُنجزه نماذج 3B–4B اليوم. هذه الفئة لن تصبح متقادمة؛ التوصيات المحددة ستتجدد. راجع هذا المقال (التحديث التالي المتوقع: 2027-06-12) للجيل التالي.',
           },
           { q: "هل يوجد Gemma أحدث من Gemma 3 للهواتف؟", a: "نعم. وفقًا لـ[إعلان Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)، أصدرت Google نموذج Gemma 4 الذي يتضمن النموذجين الصغيرين E2B وE4B المصمَّمين للهواتف والأجهزة الطرفية الأخرى. تقارن هذه الصفحة Gemma 3، ولم تختبر PromptQuorum النموذجين Gemma 4 E2B وE4B." },
+          {
+            q: 'ما النماذج الصغيرة الأحدث التي تستحق التجربة على الهاتف؟',
+            a: 'بالإضافة إلى النماذج الستة الأساسية، هناك أربع عائلات هي المرشحة الرئيسية: Gemma 4 E2B وE4B، وQwen3.5 0.8B و2B و4B، وGranite 4.2 3B، وMinistral 3 3B. وفق بطاقات النماذج أو مقالات الإطلاق، تُنشر العائلات الأربع بترخيص Apache 2.0. لم تختبرها PromptQuorum، لذلك لا يقدّم هذا المقال أرقام سرعة؛ قارن أولًا حجم تنزيل Ollama بذاكرة RAM في هاتفك.',
+          },
+          {
+            q: 'أي النماذج الصغيرة الأحدث يقبل الصور أو الصوت؟',
+            a: 'يقبل Gemma 4 E2B وE4B إدخال النص والصورة والصوت. ويقبل Qwen3.5 وMinistral 3 3B النص والصور. أما Granite 4.2 3B فهو للنص فقط. يجب أن يتيح تطبيقك إدخال الصور أو الصوت لهذا النموذج، وإلا فسيدردش بالنص فقط.',
+          },
+          {
+            q: 'لماذا يبلغ تنزيل Gemma 4 E2B حجم 4.6 GB رغم أنه نموذج «2B»؟',
+            a: 'يرمز الحرف «E» إلى المعاملات الفعّالة: تصف Google النموذجين E2B وE4B بالمعاملات النشطة أثناء الاستدلال لا بحجم الملف. تعرض مكتبة Ollama النموذج gemma4:e2b من 4.6 GB وgemma4:e4b من 6.6 GB، فقارن بذاكرة RAM في هاتفك حجم الملف لا الاسم.',
+          },
         ],
       },
       relatedReading: {
@@ -4911,7 +5351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm',
       inLanguage: 'ar',
       datePublished: '2026-05-08',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',
@@ -4921,8 +5361,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-11',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-12',
+    next_refresh_due: '2027-06-12',
     theme: 'Mobile & Edge LLMs',
     title: '2026년 스마트폰용 최고 모바일 LLM 모델: Phi-4 Mini vs Gemma 3 vs SmolLM 비교',
     seoTitle: '스마트폰 LLM 추천 2026: 모바일 모델 6종 비교',
@@ -4972,7 +5412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '온디바이스 멀티모달 모델',
     ],
     leadAnswerBlock:
-      '**2026년 고사양 스마트폰(RAM 8GB 이상) 대부분에서 Q4_K_M 양자화의 Phi-4 Mini (3.8B)가 실용적인 속도로 구동되는 가장 스마트한 모델입니다(iPhone 17 Pro 기준 ~13–18 토큰/초).** RAM 6GB 구형 폰에서는 Qwen3 1.7B 또는 SmolLM 2 1.7B가 편안하게 구동되며 짧고 일관된 응답을 생성합니다. SmolLM 2 1.7B는 모든 기준 폰에서 초당 토큰 수가 가장 빠릅니다. Qwen3 1.7B는 최고의 다국어 모델입니다(35개 이상 언어, 중국어·일본어·아랍어 포함). Gemma 3 4B는 앱에서 Phi-4 Mini를 사용할 수 없을 때의 균형 잡힌 표준 모델입니다. Gemma 3 1B는 매우 구형 폰(RAM 4GB)을 위한 경량 옵션입니다. Llama 3.2 3B는 가장 광범위한 도구 지원을 갖춘, 가장 폭넓게 지원되는 만능 3B 모델입니다. 로컬 LLM에 가장 좋은 폰은 RAM이 가장 많고 최신 플래그십 칩을 탑재한 폰입니다 — 3B–4B 모델에는 RAM 8GB가 사실상 최소 사양이고, Q5_K_M에는 12GB가 필요합니다.',
+      '**2026년 고사양 스마트폰(RAM 8GB 이상) 대부분에서 Q4_K_M 양자화의 Phi-4 Mini (3.8B)가 실용적인 속도로 구동되는 가장 스마트한 모델입니다(iPhone 17 Pro 기준 ~13–18 토큰/초).** RAM 6GB 구형 폰에서는 Qwen3 1.7B 또는 SmolLM 2 1.7B가 편안하게 구동되며 짧고 일관된 응답을 생성합니다. SmolLM 2 1.7B는 모든 기준 폰에서 초당 토큰 수가 가장 빠릅니다. Qwen3 1.7B는 최고의 다국어 모델입니다(100개 이상 언어, 중국어·일본어·아랍어 포함). Gemma 3 4B는 앱에서 Phi-4 Mini를 사용할 수 없을 때의 균형 잡힌 표준 모델입니다. Gemma 3 1B는 매우 구형 폰(RAM 4GB)을 위한 경량 옵션입니다. Llama 3.2 3B는 가장 광범위한 도구 지원을 갖춘, 가장 폭넓게 지원되는 만능 3B 모델입니다. 로컬 LLM에 가장 좋은 폰은 RAM이 가장 많고 최신 플래그십 칩을 탑재한 폰입니다 — 3B–4B 모델에는 RAM 8GB가 사실상 최소 사양이고, Q5_K_M에는 12GB가 필요합니다.',
     quickAnswerTop: {
       ko: {
         question: '2026년 모바일에서 최고의 로컬 LLM 모델은 무엇입니까?',
@@ -4983,11 +5423,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gemma 3 4B — 균형 잡힌 기본 선택. 품질은 우수하지만 동일 하드웨어에서 Phi-4 Mini보다 느림.',
           'Gemma 3 1B — 구형 폰(RAM 4GB)용. 빠르지만 추론 능력이 제한적.',
           'SmolLM 2 1.7B — 모든 기준 폰에서 토큰/초 가장 빠름. 중급 기기에서 빠른 채팅에 최적.',
-          'Qwen3 1.7B — 최고의 모바일 다국어 모델(35개 이상 언어). 영어 외 언어 번역 및 채팅에 최적.',
+          'Qwen3 1.7B — 최고의 모바일 다국어 모델(100개 이상 언어). 영어 외 언어 번역 및 채팅에 최적.',
           'Llama 3.2 3B — 가장 폭넓게 지원되는 만능 3B 모델. 도구 호출, RAG, 호환성이 높은 앱에 최적.',
           '양자화: 6종 모두 Q4_K_M GGUF로 다운로드. Q5/Q6는 RAM 12GB 이상이고 앱이 지원하는 경우에만.',
         ],
-        updatedDate: '2026-10-19',
+        updatedDate: '2026-12-12',
       },
     },
     toc: [
@@ -5002,6 +5442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qwen3 1.7B: 최고의 모바일 다국어 모델', anchor: '#qwen-2-5' },
       { label: 'Llama 3.2 3B: 믿을 만한 만능 3B 모델', anchor: '#llama-3-2-3b' },
       { label: 'SmolLM 3와 Gemma 3n: 새로운 소형 모델', anchor: '#newer-models' },
+      { label: 'Gemma 4, Qwen3.5, Granite 4.2, Ministral 3: 최신 소형 모델', anchor: '#latest-small-models' },
       { label: '모바일 양자화: Q4_K_M 표준', anchor: '#quantization' },
       { label: '모델 다운로드 크기 (MB)', anchor: '#download-sizes' },
       { label: '등급별 판정: 고사양 vs 중급 vs 보급형', anchor: '#per-tier-verdict' },
@@ -5019,7 +5460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Phi-4 Mini (3.8B)는 2026년 가장 스마트한 소형 모델입니다.** RAM 8GB 이상 고사양 폰에 최적 — iPhone 17 Pro에서 ~13–18 토큰/초, iPhone 16 Pro에서 ~10–15 토큰/초로 구동됩니다. 4B 미만 모델 중 파라미터당 추론 능력이 가장 뛰어납니다.',
           '**SmolLM 2 1.7B는 모든 기준 폰에서 초당 토큰 수가 가장 빠릅니다.** iPhone 17 Pro에서 ~26–32 토큰/초, Galaxy S25 Ultra에서 ~20–28 토큰/초. 응답 깊이보다 속도가 중요할 때(빠른 채팅, 자동완성 작업) 최적입니다.',
-          '**Qwen3 1.7B는 최고의 모바일 다국어 모델입니다.** 중국어, 일본어, 아랍어, 독일어를 포함한 35개 이상 언어에서 네이티브 수준 출력으로 훈련되었습니다. 번역, 다른 언어 작성, 여행 시 사용에 최적입니다.',
+          '**Qwen3 1.7B는 최고의 모바일 다국어 모델입니다.** 모델 카드에는 중국어, 일본어, 아랍어, 독일어를 포함한 100개 이상의 언어와 방언 지원이 기재되어 있습니다. 번역, 다른 언어 작성, 여행 시 사용에 최적입니다.',
           '**Gemma 3 4B는 균형 잡힌 기본 선택입니다.** 동일 하드웨어에서 Phi-4 Mini보다 약간 느리지만 채팅 및 요약에서 비슷한 성능을 보입니다. 앱에서 Phi-4 Mini를 사용할 수 없거나 Google 훈련 데이터 조합을 선호할 때 최적입니다.',
           '**Gemma 3 1B는 구형 폰을 위한 경량 선택입니다.** RAM 4GB에서 구동됩니다(iPhone SE 3세대, 구형 Android). 다단계 추론은 제한적이지만, 약한 하드웨어에서 다른 모델보다 빠르게 1–2문단의 일관된 응답을 생성합니다.',
           '**Llama 3.2 3B는 가장 폭넓게 지원되는 만능 3B 모델입니다.** 6종 중 도구 호출 지원이 가장 우수하고, 앱 호환성이 높으며, 커뮤니티 파인튜닝 생태계가 가장 큽니다. 순수 품질에서는 Phi-4 Mini에 약간 뒤지지만 엣지 케이스에서 더 안정적입니다.',
@@ -5041,6 +5482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**양자화 소스:** 6종 모두 Hugging Face에서 Q4_K_M GGUF로 제공되며 PocketPal AI / MLC Chat / LM Studio를 통해서도 사용 가능합니다.',
           '**다운로드 크기 (Q4_K_M, MB):** Gemma 3 1B ~720, Qwen3 1.7B ~1,100, SmolLM 2 ~1,100, Llama 3.2 3B ~2,200, Phi-4 Mini ~2,700, Gemma 3 4B ~2,900 — 아래 크기 표를 참고하십시오.',
           '**속도 비교에 없는 최신 모델:** SmolLM 3 (3B, Hugging Face, 2025년 7월)와 Gemma 3n (E2B / E4B, Google). 이미지 입력: 6종 중 Gemma 3 4B만 가능.',
+          '**최신 소형 모델(Ollama 라이브러리, PromptQuorum 미테스트):** Gemma 4 E2B/E4B(4.6 / 6.6 GB부터), Qwen3.5 0.8B/2B/4B(1.2 / 2.7 / 3.3 GB부터), Granite 4.2 3B(2.2 GB), Ministral 3 3B(3.0 GB).',
         ],
       },
       whichModel: {
@@ -5109,7 +5551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '모델': 'Gemma 3 4B', '크기': '4B', '토큰/초 (17 Pro)': '~10–13', '최적 용도': 'Phi-4 Mini를 사용할 수 없을 때 균형 선택' },
           { '모델': 'Gemma 3 1B', '크기': '1B', '토큰/초 (17 Pro)': '~35–45', '최적 용도': '구형 폰 (RAM 4GB)' },
           { '모델': 'SmolLM 2', '크기': '1.7B', '토큰/초 (17 Pro)': '~26–32', '최적 용도': '가장 빠른 토큰/초, 빠른 채팅' },
-          { '모델': 'Qwen3', '크기': '1.7B', '토큰/초 (17 Pro)': '~24–32', '최적 용도': '최고 다국어 (35개 이상 언어)' },
+          { '모델': 'Qwen3', '크기': '1.7B', '토큰/초 (17 Pro)': '~24–32', '최적 용도': '최고 다국어 (100개 이상 언어)' },
           { '모델': 'Llama 3.2', '크기': '3B', '토큰/초 (17 Pro)': '~16–22', '최적 용도': '최고의 만능 3B 선택, 도구 호출, RAG' },
         ],
         note:
@@ -5209,12 +5651,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-2-5',
         title: 'Qwen3 1.7B: 최고의 모바일 다국어 모델',
         content:
-          '**Qwen3 1.7B (Alibaba, 2024)는 2026년 최고의 모바일 다국어 모델입니다 — 중국어, 일본어, 한국어, 아랍어, 독일어, 프랑스어, 스페인어, 러시아어를 포함한 35개 이상 언어로 훈련되었습니다.** 번역, 영어 외 언어 채팅, 대화 중간에 언어를 전환하는 여행 시 사용에 최적입니다.',
+          '**Qwen3 1.7B (Alibaba, 2024)는 2026년 최고의 모바일 다국어 모델입니다 — 중국어, 일본어, 한국어, 아랍어, 독일어, 프랑스어, 스페인어, 러시아어를 포함한 100개 이상의 언어와 방언 지원이 모델 카드에 기재되어 있습니다.** 번역, 영어 외 언어 채팅, 대화 중간에 언어를 전환하는 여행 시 사용에 최적입니다.',
         items: [
           '**파라미터 및 훈련:** 파라미터 1.7B; CJK 언어, 아랍어, 주요 유럽 언어가 강력하게 대표되는 Alibaba 다국어 코퍼스로 훈련됨. 다국어 추론에 최적화된 아키텍처.',
           '**메모리 사용량:** Q4_K_M에서 ~1.1 GB. RAM 6GB 이상 모든 폰에 적합합니다.',
           '**속도 (토큰/초):** iPhone 17 Pro ~24–32, iPhone 16 Pro ~20–28, Galaxy S25 Ultra ~18–26, iPhone 14 Pro ~14–20. SmolLM 2와 비슷한 속도.',
-          '**품질 강점:** 35개 이상 언어에서 네이티브 수준 출력, 주요 언어 쌍 간 강력한 번역, 일관된 CJK 출력.',
+          '**품질 강점:** 모델 카드에 기재된 100개 이상의 언어와 방언 지원, 주요 언어 쌍 간 강력한 번역, 일관된 CJK 출력.',
           '**품질 약점:** 영어만 사용 시 Phi-4 Mini보다 약간 약한 추론, Gemma 3 4B보다 짧은 자연스러운 창작 문체, Llama 3.2 3B보다 약한 도구 호출.',
           '**최적 용도:** 비영어권 사용자(특히 중국어, 일본어, 독일어, 스페인어, 프랑스어 사용자), 오프라인 번역이 필요한 여행자, 모바일 다국어 기능을 개발하는 개발자.',
         ],
@@ -5260,6 +5702,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: '새로운 소형 모델은 속도보다 RAM을 먼저 보고 판단하십시오. Q4_K_M 파일 크기를 확인하고 등급별 표와 대조한 다음에 벤치마크 주장을 읽으십시오. 앱 지원은 모델 출시보다 늦기도 합니다 — 앱의 큐레이션 목록에 모델이 없다면 Hugging Face에서 GGUF를 직접 설치(sideload)하십시오.',
+          },
+        ],
+      },
+      latestSmallModels: {
+        id: 'latest-small-models',
+        title: 'Gemma 4, Qwen3.5, Granite 4.2, Ministral 3: 최신 소형 모델',
+        content:
+          '**스마트폰과 노트북에서 실행할 수 있는 최신 소형 모델 계열이 네 가지 있습니다. Gemma 4(E2B, E4B), Qwen3.5(0.8B, 2B, 4B), Granite 4.2(3B), Ministral 3(3B)입니다. PromptQuorum은 이 가운데 어느 것도 테스트하지 않았으며, 기기에서 검증된 tokens/sec 수치가 없어 6개 모델의 속도 비교에도 포함하지 않았습니다.** 아래 표는 각 개발사와 Ollama 라이브러리가 공개한 정보를 정리한 것입니다. 다운로드 크기를 스마트폰의 RAM과 비교해 보십시오.',
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Gemma 4 E2B/E4B, Qwen3.5 0.8B/2B/4B, Granite 4.2 3B, Ministral 3 3B는 스마트폰에서 실행할 수 있는 최신 소형 모델입니다. 네 계열 모두 Apache 2.0 라이선스로 표기되어 있으며 PromptQuorum은 어느 것도 테스트하지 않았습니다.',
+          },
+          {
+            type: 'plain-terms',
+            text: '이 모델들은 비교에 포함된 6개 모델보다 최신이어서 스마트폰에서 검증된 속도 수치가 없습니다. 지금 확인할 수 있는 것은 다운로드 크기이며, 이는 모델에 필요한 RAM의 대략적인 기준입니다. 먼저 파일 크기를 스마트폰 RAM과 비교한 뒤, 사용하는 앱에서 모델을 하나씩 시험해 보십시오.',
+          },
+        ],
+        items: [
+          '**Gemma 4(Google):** 출시 글에서는 스마트폰 등 엣지 기기를 위한 Effective 2B(E2B)와 Effective 4B(E4B) 모델을 소개하며, 이미지와 오디오 입력, 128K 컨텍스트 윈도우, Apache 2.0 라이선스를 갖춥니다. Google은 추론 중 활성화되는 유효 파라미터 수로 이 모델들을 설명합니다. Ollama 다운로드는 그 숫자에서 짐작하는 것보다 크므로, 이름이 아니라 파일 크기를 RAM과 비교하십시오.',
+          '**Qwen3.5(Alibaba Qwen):** 기본적으로 멀티모달(텍스트와 이미지)이며, 모델 카드에 따르면 201개 언어와 방언을 지원하고 Ollama에 따르면 컨텍스트 윈도우는 256K입니다. 모델 카드는 파라미터 규모를 고려할 때 소형 모델이 프로토타이핑, 특정 작업용 파인튜닝, 기타 연구·개발 용도를 위한 것이라고 밝힙니다.',
+          '**Granite 4.2 3B(IBM):** 텍스트 전용 3B 모델로, 내장 사고 모드와 128K 기본 컨텍스트, Apache 2.0 라이선스를 갖춥니다. 모델 카드에는 영어, 독일어, 스페인어, 프랑스어, 일본어, 포르투갈어, 아랍어, 한국어, 중국어 등 테스트된 12개 언어가 나열되어 있습니다. Ollama에서는 `granite4.2:3b`를 사용하십시오. 태그만 쓴 `granite4`는 이전 세대인 Granite 4.0입니다.',
+          '**Ministral 3 3B(Mistral AI):** 3.4B 언어 모델과 0.4B 비전 인코더로 구성되며, 이미지 입력, 256K 컨텍스트 윈도우, Apache 2.0 라이선스를 갖춥니다. 모델 카드에는 영어, 프랑스어, 스페인어, 독일어, 이탈리아어, 포르투갈어, 네덜란드어, 중국어, 일본어, 한국어, 아랍어가 나열되어 있습니다.',
+          '**내 스마트폰에 맞는지:** 이 모델들은 위의 등급별 표에 없습니다. 파일 크기만 보면 Qwen3.5 0.8B(약 1.2 GB)는 RAM 6 GB 등급에, 2 GB~3 GB 다운로드(Granite 4.2 3B, Qwen3.5 2B와 4B, Ministral 3 3B)는 RAM 8 GB 등급에 해당합니다. Gemma 4 E2B(4.6 GB부터)와 E4B(6.6 GB부터)는 8 GB 스마트폰에서 여유가 적으므로 RAM 12 GB 기기가 더 안전합니다. 이는 파일 크기에서 낸 추정치이며 실측이 아닙니다.',
+        ],
+        columns: ['모델', '크기', '컨텍스트', '입력', '라이선스', 'Ollama 다운로드'],
+        rows: [
+          { '모델': 'Gemma 4', '크기': 'E2B, E4B (그 밖에 12B, 26B, 31B)', '컨텍스트': '128K (E2B, E4B)', '입력': '텍스트, 이미지, 오디오 (E2B, E4B)', '라이선스': 'Apache 2.0', 'Ollama 다운로드': 'e2b 4.6 GB부터, e4b 6.6 GB부터' },
+          { '모델': 'Qwen3.5', '크기': '0.8B, 2B, 4B (그 밖에 9B~122B)', '컨텍스트': '256K', '입력': '텍스트, 이미지', '라이선스': 'Apache 2.0', 'Ollama 다운로드': '0.8b 1.2 GB부터, 2b 2.7 GB부터, 4b 3.3 GB부터' },
+          { '모델': 'Granite 4.2', '크기': '3B (그 밖에 8B, 30B)', '컨텍스트': '128K', '입력': '텍스트', '라이선스': 'Apache 2.0', 'Ollama 다운로드': '3b: 2.2 GB' },
+          { '모델': 'Ministral 3', '크기': '3B (그 밖에 8B, 14B)', '컨텍스트': '256K', '입력': '텍스트, 이미지', '라이선스': 'Apache 2.0', 'Ollama 다운로드': '3b: 3.0 GB' },
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '표의 크기는 Ollama가 각 태그에 대해 표시하는 가장 작은 다운로드입니다. 이미지나 오디오 입력을 지원하는 모델은 파라미터 수가 같은 텍스트 전용 모델보다 클 수 있으므로, 다운로드하기 전에 항상 파일 크기를 확인하십시오.',
           },
         ],
       },
@@ -5428,6 +5906,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gemma 3 비전 지원 (4B, 12B, 27B) — [Google blog](https://blog.google/technology/developers/gemma-3/).',
           'SmolLM 및 SmolVLM2 모델 계열 — [Hugging Face TB organization](https://huggingface.co/HuggingFaceTB).',
           'Q4_K_M 양자화 참조 — [llama.cpp 문서](https://github.com/ggerganov/llama.cpp).',
+          'Gemma 4 출시 글 — [Google](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/).',
+          'Qwen3.5 모델 카드(Qwen3.5-2B) — [Hugging Face](https://huggingface.co/Qwen/Qwen3.5-2B).',
+          'Granite 4.2 3B 모델 카드 — [IBM(Hugging Face)](https://huggingface.co/ibm-granite/granite-4.2-3b).',
+          'Ministral 3 3B 모델 카드 — [Mistral AI(Hugging Face)](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512).',
+          '다운로드 크기와 컨텍스트 윈도우 — [Ollama 라이브러리](https://ollama.com/library).',
         ],
       },
       faq: {
@@ -5468,7 +5951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '모바일 모델이 다회전 대화를 처리할 수 있습니까?',
-            a: '네, 짧은 대화(5–10 턴)에는 가능하며 이후 품질이 저하됩니다. 6종 모두 4,000–8,000 토큰의 컨텍스트 윈도우를 가지고 있습니다. 대부분의 모바일 앱(PocketPal AI, Private LLM)이 대화 요약을 자동으로 수행합니다.',
+            a: '네, 짧은 대화(5–10 턴)에는 가능하며 이후 품질이 저하됩니다. 모델 카드와 Ollama 라이브러리에는 SmolLM 2의 8K부터 Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B의 128K까지, Gemma 3 1B와 Qwen3 1.7B는 32K~40K의 컨텍스트 윈도우가 표시되어 있습니다. 다만 컨텍스트가 길수록 스마트폰 RAM도 더 쓰므로 앱의 컨텍스트 설정을 확인하십시오. 대부분의 모바일 앱(PocketPal AI, Private LLM)이 대화 요약을 자동으로 수행합니다.',
           },
           {
             q: '이 모델들이 음성 입력과 함께 작동합니까?',
@@ -5520,9 +6003,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '모바일 모델이 2027년에도 유용하겠습니까?',
-            a: '네, 하지만 특정 모델 이름은 바뀔 것입니다. 소형 LLM의 최전선은 약 6–9개월마다 이동합니다. 카테고리는 구식이 되지 않습니다; 특정 추천이 바뀝니다. 다음 업데이트는 2027-04-19에 확인하십시오.',
+            a: '네, 하지만 특정 모델 이름은 바뀔 것입니다. 소형 LLM의 최전선은 약 6–9개월마다 이동합니다. 카테고리는 구식이 되지 않습니다; 특정 추천이 바뀝니다. 다음 업데이트는 2027-06-12에 확인하십시오.',
           },
           { q: "스마트폰용으로 Gemma 3보다 새로운 Gemma가 있나요?", a: "네. [Google의 발표](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/)에 따르면 Google은 스마트폰과 기타 엣지 기기를 위한 소형 모델 E2B와 E4B가 포함된 Gemma 4를 출시했습니다. 이 페이지는 Gemma 3를 비교한 것이며, PromptQuorum은 Gemma 4 E2B와 E4B를 테스트하지 않았습니다." },
+          {
+            q: '스마트폰에서 시험해 볼 만한 최신 소형 모델은 무엇입니까?',
+            a: '핵심 모델 6종 외에 주요 후보는 네 계열입니다. Gemma 4 E2B와 E4B, Qwen3.5 0.8B·2B·4B, Granite 4.2 3B, Ministral 3 3B입니다. 모델 카드나 출시 글에 따르면 네 계열 모두 Apache 2.0 라이선스로 공개되어 있습니다. PromptQuorum은 이 모델들을 테스트하지 않았으므로 이 글에는 속도 수치가 없습니다. 먼저 Ollama 다운로드 크기를 스마트폰 RAM과 비교하십시오.',
+          },
+          {
+            q: '최신 소형 모델 중 이미지나 오디오를 받는 모델은 무엇입니까?',
+            a: 'Gemma 4 E2B와 E4B는 텍스트, 이미지, 오디오 입력을 받습니다. Qwen3.5와 Ministral 3 3B는 텍스트와 이미지를 받습니다. Granite 4.2 3B는 텍스트 전용입니다. 사용하는 앱이 해당 모델의 이미지나 오디오 입력을 지원해야 하며, 그렇지 않으면 텍스트로만 대화합니다.',
+          },
+          {
+            q: 'Gemma 4 E2B는 "2B" 모델인데 왜 다운로드가 4.6 GB입니까?',
+            a: '"E"는 유효(effective) 파라미터를 뜻합니다. Google은 E2B와 E4B를 파일 크기가 아니라 추론 중 활성화되는 파라미터로 설명합니다. Ollama 라이브러리는 gemma4:e2b를 4.6 GB부터, gemma4:e4b를 6.6 GB부터 표시합니다. 이름이 아니라 파일 크기를 스마트폰 RAM과 비교하십시오.',
+          },
         ],
       },
       relatedReading: {
@@ -5547,7 +6042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm',
       inLanguage: 'ko',
       datePublished: '2026-05-08',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-12',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Intermediate',

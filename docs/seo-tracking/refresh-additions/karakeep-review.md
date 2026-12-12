@@ -15,3 +15,256 @@
 - ما أحدث إصدار من Karakeep؟
 - أحدث إصدار من Karakeep على GitHub هو 0.36.0، نُشر في 6 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - 프로젝트의 [Releases 페이지](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0)에 따르면 GitHub의 Karakeep 최신 릴리스는 2026년 12월 6일에 공개된 0.36.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD~1)
+- @/lib/power-local-llm/app-facts
+- Karakeep ([karakeep.com](https://karakeep.com), source at [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) is a free, open-source (AGPL-3.0) bookmark-and-notes app you self-host with Docker to save links, notes, images, and PDFs, with AI automatically tagging, summarizin
+- **Karakeep (formerly named Hoarder) is a free, open-source (AGPL-3.0) bookmark-and-notes app — [karakeep.com](https://karakeep.com), source at [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — that you self-host with Docker to save links, notes, images, and PDFs, with AI
+- Self-hosted via Docker Compose; also available as a managed cloud service at cloud.karakeep.com
+- AGPL-3.0 license, free to self-host; the GitHub repository shows more than ${ST.en('karakeep','bare')} stars
+- Self-hosted via Docker Compose using the official [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml); a managed cloud version is also available at cloud.karakeep.com for anyone who does not want to run their own server
+- AGPL-3.0 license; free to self-host; the GitHub repository ([github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) shows more than ${ST.en('karakeep','bare')} stars
+- Data store: fully self-hosted — your bookmarks, archived pages, and search index live on your own Docker host, not a third party\'s server, unless you choose the managed cloud.karakeep.com option instead
+- Developer: an open-source community project (GitHub organization [karakeep-app](https://github.com/karakeep-app)), with over 200 contributors per the repository\'s own contributor count
+- **Karakeep was originally released under the name Hoarder, and later rebranded to its current name.** The project\'s GitHub repository README describes it plainly: "Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app." The rename is also visible in a few places the team has not fu
+- What has stayed consistent across the rename is the project's core positioning and its open-source AGPL-3.0 license. The GitHub repository has grown to more than ${ST.en('karakeep','bare')} stars, over 200 contributors, and more than 2,600 commits on its main branch, putting it among the more active
+- Karakeep\'s feature set covers three things: capturing content from anywhere, letting AI organize it automatically, and making all of it searchable later. Here is what each part actually does, per Karakeep\'s own [website](https://karakeep.com) and [documentation](https://docs.karakeep.com).
+- **Karakeep is self-hosted with Docker Compose.** The steps below follow Karakeep\'s own [Docker installation documentation](https://docs.karakeep.com/installation/docker) — always check that page directly for anything that changes between releases.
+- Alongside the self-hosted server, Karakeep ships native mobile apps and browser extensions so capture works the same way on every device. Links below are the official listings found during this review — always verify against [karakeep.com/apps](https://karakeep.com/apps) directly, since store listin
+- Listed on the [Karakeep Apps page](https://karakeep.com/apps/) — install via the Mac App Store
+- The Android app\'s package identifier (`app.hoarder.hoardermobile`) still carries the project\'s original "Hoarder" name — a leftover from before the rebrand, not a sign it is a different or unofficial app. Every client connects to your own self-hosted server (or to cloud.karakeep.com if you use the
+- A managed cloud option is available at cloud.karakeep.com for people who would rather not run their own server — check that page directly for current pricing, since this review focuses on the self-hosted path
+- You are comfortable running Docker Compose, or willing to use the managed cloud.karakeep.com option instead
+- Karakeep ([karakeep.com](https://karakeep.com), source at [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) is a free, open-source (AGPL-3.0), self-hostable app for saving links, notes, images, and PDFs, with AI-based automatic tagging, summarization, and full-text plus s
+- Self-hosting Karakeep is free — it is licensed under AGPL-3.0 with no paid tier gating any feature. A managed cloud option exists at cloud.karakeep.com for people who would rather not self-host; check that page directly for its current pricing.
+- Download the official [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml), create a `.env` file with `NEXTAUTH_SECRET` and `MEILI_MASTER_KEY` (plus an optional `OPENAI_API_KEY` or `OLLAMA_BASE_URL` for AI tagging), and run `docker compose up -d`. Karake
+- The latest release of Karakeep on GitHub is 0.36.0, published on 6 December 2026, according to the [project Releases page](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0). PromptQuorum has not tested this version.
+- Does Karakeep have a managed cloud version, and what does it cost?
+- Yes. Karakeep Cloud at [cloud.karakeep.com](https://cloud.karakeep.com) is the managed option for people who do not want to self-host. According to the [Karakeep pricing page](https://karakeep.com/pricing), it has a free tier and a Pro plan at $4 per month ($40 per year) with 50,000 bookmarks and 50
+- Is Karakeep still actively maintained?
+- Yes. The [GitHub Releases page](https://github.com/karakeep-app/karakeep/releases) lists v0.36.0 from 6 December 2026, v0.35.0 from 15 November 2026 and v0.34.1 from 22 October 2026, and the repository is not archived.
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep ([karakeep.com](https://karakeep.com), Quellcode unter [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) ist eine kostenlose, quelloffene (AGPL-3.0) Lesezeichen- und Notiz-App, die Sie mit Docker selbst hosten, um Links, Notizen, Bilder und PDFs zu speichern — mi
+- **Karakeep (früher Hoarder genannt) ist eine kostenlose, quelloffene (AGPL-3.0) Lesezeichen- und Notiz-App — [karakeep.com](https://karakeep.com), Quellcode unter [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) —, die Sie mit Docker selbst hosten, um Links, Notizen, Bild
+- Selbst gehostet via Docker Compose; auch als verwalteter Cloud-Dienst unter cloud.karakeep.com verfügbar
+- AGPL-3.0-Lizenz, kostenlos selbst zu hosten; das GitHub-Repository zeigt mehr als ${ST.de('karakeep','bare')} Sterne
+- Selbst gehostet via Docker Compose mit der offiziellen [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml); eine verwaltete Cloud-Version ist ebenfalls unter cloud.karakeep.com verfügbar, für alle, die keinen eigenen Server betreiben möchten
+- AGPL-3.0-Lizenz; kostenlos selbst zu hosten; das GitHub-Repository ([github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) zeigt mehr als ${ST.de('karakeep','bare')} Sterne
+- Datenhaltung: vollständig selbst gehostet — Ihre Lesezeichen, archivierten Seiten und der Suchindex liegen auf Ihrem eigenen Docker-Host, nicht auf dem Server eines Dritten, es sei denn, Sie entscheiden sich stattdessen für die verwaltete Option cloud.karakeep.com
+- Entwickler: ein quelloffenes Community-Projekt (GitHub-Organisation [karakeep-app](https://github.com/karakeep-app)) mit laut Repository-Angaben über 200 Mitwirkenden
+- **Karakeep erschien ursprünglich unter dem Namen Hoarder und wurde später unter seinem aktuellen Namen neu gebrandet.** Die GitHub-README des Projekts beschreibt es unmissverständlich: "Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app." Die Umbenennung zeigt sich auch an einige
+- Über die Umbenennung hinweg gleich geblieben sind die Kernpositionierung des Projekts und seine quelloffene AGPL-3.0-Lizenz. Das GitHub-Repository ist auf mehr als ${ST.de('karakeep','bare')} Sterne, über 200 Mitwirkende und mehr als 2.600 Commits auf dem Main-Branch gewachsen — damit zählt es zu de
+- Karakeeps Funktionsumfang deckt drei Dinge ab: Inhalte von überall erfassen, sie von der KI automatisch organisieren lassen und alles später durchsuchbar machen. Hier ist, was jeder Teil laut Karakeeps eigener [Website](https://karakeep.com) und [Dokumentation](https://docs.karakeep.com) tatsächlich
+- **Karakeep wird mit Docker Compose selbst gehostet.** Die folgenden Schritte folgen Karakeeps eigener [Docker-Installationsdokumentation](https://docs.karakeep.com/installation/docker) — prüfen Sie diese Seite immer direkt, falls sich zwischen Releases etwas ändert.
+- Neben dem selbst gehosteten Server bietet Karakeep native mobile Apps und Browser-Erweiterungen, damit das Erfassen auf jedem Gerät gleich funktioniert. Die folgenden Links sind die offiziellen Einträge, die für diese Review recherchiert wurden — prüfen Sie immer direkt [karakeep.com/apps](https://k
+- Gelistet auf der [Karakeep-Apps-Seite](https://karakeep.com/apps/) — Installation über den Mac App Store
+- Der Paketname der Android-App (`app.hoarder.hoardermobile`) trägt noch den ursprünglichen Projektnamen "Hoarder" — ein Relikt aus der Zeit vor der Umbenennung, kein Hinweis auf eine andere oder inoffizielle App. Jeder Client verbindet sich mit Ihrem eigenen selbst gehosteten Server (oder mit cloud.k
+- Eine verwaltete Cloud-Option ist unter cloud.karakeep.com verfügbar für alle, die keinen eigenen Server betreiben möchten — prüfen Sie diese Seite direkt für aktuelle Preise, da sich diese Review auf den selbst gehosteten Weg konzentriert
+- Sie sich mit dem Betrieb von Docker Compose wohlfühlen oder bereit sind, stattdessen die verwaltete Option cloud.karakeep.com zu nutzen
+- Karakeep ([karakeep.com](https://karakeep.com), Quellcode unter [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) ist eine kostenlose, quelloffene (AGPL-3.0), selbst hostbare App zum Speichern von Links, Notizen, Bildern und PDFs, mit KI-basierter automatischer Verschlagw
+- Das Selbst-Hosten von Karakeep ist kostenlos — es steht unter AGPL-3.0-Lizenz, ohne kostenpflichtige Stufe, die eine Funktion einschränkt. Eine verwaltete Cloud-Option gibt es unter cloud.karakeep.com für alle, die nicht selbst hosten möchten; prüfen Sie diese Seite direkt für aktuelle Preise.
+- Laden Sie die offizielle [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) herunter, legen Sie eine `.env`-Datei mit `NEXTAUTH_SECRET` und `MEILI_MASTER_KEY` an (plus optional `OPENAI_API_KEY` oder `OLLAMA_BASE_URL` für KI-Verschlagwortung) und führen
+- Die neueste Version von Karakeep auf GitHub ist 0.36.0, veröffentlicht am 6. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0). PromptQuorum hat diese Version nicht getestet.
+- Gibt es eine verwaltete Cloud-Version von Karakeep, und was kostet sie?
+- Ja. Karakeep Cloud unter [cloud.karakeep.com](https://cloud.karakeep.com) ist die verwaltete Option für alle, die nicht selbst hosten möchten. Laut der [Preisseite von Karakeep](https://karakeep.com/pricing) gibt es eine kostenlose Stufe und einen Pro-Tarif für 4 US-Dollar pro Monat (40 US-Dollar pr
+- Wird Karakeep noch aktiv gepflegt?
+- Ja. Die [Releases-Seite auf GitHub](https://github.com/karakeep-app/karakeep/releases) listet v0.36.0 vom 6. Dezember 2026, v0.35.0 vom 15. November 2026 und v0.34.1 vom 22. Oktober 2026; das Repository ist nicht archiviert.
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep ([karakeep.com](https://karakeep.com), code source sur [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) est une application de signets et de notes gratuite et open source (AGPL-3.0) que vous auto-hébergez avec Docker pour enregistrer liens, notes, images et PDF,
+- **Karakeep (anciennement Hoarder) est une application de signets et de notes gratuite et open source (AGPL-3.0) — [karakeep.com](https://karakeep.com), code source sur [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — que vous auto-hébergez avec Docker pour enregistrer l
+- Auto-hébergé via Docker Compose ; également disponible en service cloud géré sur cloud.karakeep.com
+- Licence AGPL-3.0, gratuit à auto-héberger ; le dépôt GitHub affiche plus de ${ST.fr('karakeep','bare')} étoiles
+- Auto-hébergé via Docker Compose avec le fichier officiel [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) ; une version cloud gérée est aussi disponible sur cloud.karakeep.com pour qui ne veut pas gérer son propre serveur
+- Licence AGPL-3.0 ; gratuit à auto-héberger ; le dépôt GitHub ([github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) affiche plus de ${ST.fr('karakeep','bare')} étoiles
+- Stockage des données : entièrement auto-hébergé — vos signets, pages archivées et index de recherche vivent sur votre propre hôte Docker, pas sur le serveur d\'un tiers, sauf si vous choisissez plutôt l\'option cloud gérée cloud.karakeep.com
+- Développeur : un projet communautaire open source (organisation GitHub [karakeep-app](https://github.com/karakeep-app)), avec plus de 200 contributeurs selon le compte du dépôt
+- **Karakeep est sorti à l\'origine sous le nom Hoarder, avant d\'être rebaptisé sous son nom actuel.** Le README du dépôt GitHub du projet le dit clairement : « Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app. » Le changement de nom est aussi visible à quelques endroits que l\'
+- Ce qui est resté constant à travers ce changement de nom, c'est le positionnement principal du projet et sa licence open source AGPL-3.0. Le dépôt GitHub a grandi jusqu'à plus de ${ST.fr('karakeep','bare')} étoiles, plus de 200 contributeurs et plus de 2 600 commits sur sa branche principale, ce qui
+- L\'ensemble de fonctionnalités de Karakeep couvre trois choses : capturer du contenu depuis n\'importe où, laisser l\'IA l\'organiser automatiquement, et rendre tout cela recherchable plus tard. Voici ce que chaque partie fait réellement, selon le [site](https://karakeep.com) et la [documentation](h
+- **Karakeep s\'auto-héberge avec Docker Compose.** Les étapes ci-dessous suivent la [documentation d\'installation Docker](https://docs.karakeep.com/installation/docker) officielle de Karakeep — vérifiez toujours cette page directement en cas de changement entre les versions.
+- En plus du serveur auto-hébergé, Karakeep propose des applications mobiles natives et des extensions de navigateur pour que la capture fonctionne de la même façon sur chaque appareil. Les liens ci-dessous sont les fiches officielles trouvées lors de la rédaction de cet avis — vérifiez toujours direc
+- Listé sur la [page Apps de Karakeep](https://karakeep.com/apps/) — installation via le Mac App Store
+- L\'identifiant de package de l\'application Android (`app.hoarder.hoardermobile`) porte encore le nom d\'origine du projet, « Hoarder » — un vestige d\'avant le changement de marque, pas le signe d\'une application différente ou non officielle. Chaque client se connecte à votre propre serveur auto-h
+- Une option cloud gérée est disponible sur cloud.karakeep.com pour qui préfère ne pas gérer son propre serveur — vérifiez directement cette page pour les tarifs actuels, cet avis se concentrant sur la voie auto-hébergée
+- vous êtes à l\'aise avec Docker Compose, ou prêt à utiliser plutôt l\'option cloud gérée cloud.karakeep.com
+- Karakeep ([karakeep.com](https://karakeep.com), code source sur [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) est une application gratuite, open source (AGPL-3.0) et auto-hébergeable pour enregistrer liens, notes, images et PDF, avec étiquetage automatique par IA, rés
+- Auto-héberger Karakeep est gratuit — il est sous licence AGPL-3.0, sans niveau payant restreignant une fonctionnalité. Une option cloud gérée existe sur cloud.karakeep.com pour qui préfère ne pas s\'auto-héberger ; vérifiez directement cette page pour ses tarifs actuels.
+- Téléchargez le [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) officiel, créez un fichier `.env` avec `NEXTAUTH_SECRET` et `MEILI_MASTER_KEY` (plus, en option, `OPENAI_API_KEY` ou `OLLAMA_BASE_URL` pour l\'étiquetage IA), et lancez `docker compose u
+- La dernière version de Karakeep sur GitHub est la 0.36.0, publiée le 6 décembre 2026, selon la [page des Releases du projet](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0). PromptQuorum n'a pas testé cette version.
+- Karakeep propose-t-il une version cloud gérée, et combien coûte-t-elle ?
+- Oui. Karakeep Cloud, sur [cloud.karakeep.com](https://cloud.karakeep.com), est l'option gérée pour celles et ceux qui ne veulent pas auto-héberger. Selon la [page des tarifs de Karakeep](https://karakeep.com/pricing), elle comprend un niveau gratuit et une offre Pro à 4 dollars US par mois (40 dolla
+- Karakeep est-il toujours activement maintenu ?
+- Oui. La [page des Releases sur GitHub](https://github.com/karakeep-app/karakeep/releases) liste la v0.36.0 du 6 décembre 2026, la v0.35.0 du 15 novembre 2026 et la v0.34.1 du 22 octobre 2026 ; le dépôt n'est pas archivé.
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep ([karakeep.com](https://karakeep.com), código fuente en [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) es una aplicación de marcadores y notas gratuita y de código abierto (AGPL-3.0) que autoalojas con Docker para guardar enlaces, notas, imágenes y PDF, con IA
+- **Karakeep (antes llamado Hoarder) es una app de marcadores y notas gratuita y de código abierto (AGPL-3.0) — [karakeep.com](https://karakeep.com), código fuente en [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — que autoalojas con Docker para guardar enlaces, notas, i
+- Autoalojado vía Docker Compose; también disponible como servicio en la nube gestionado en cloud.karakeep.com
+- Licencia AGPL-3.0, gratis para autoalojar; el repositorio de GitHub muestra más de ${ST.es('karakeep','bare')} estrellas
+- Autoalojado vía Docker Compose con el [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) oficial; también hay una versión en la nube gestionada en cloud.karakeep.com para quien no quiera correr su propio servidor
+- Licencia AGPL-3.0; gratis para autoalojar; el repositorio de GitHub ([github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) muestra más de ${ST.es('karakeep','bare')} estrellas
+- Almacenamiento de datos: completamente autoalojado — tus marcadores, páginas archivadas e índice de búsqueda viven en tu propio host Docker, no en el servidor de un tercero, a menos que elijas la opción gestionada cloud.karakeep.com
+- Desarrollador: un proyecto comunitario de código abierto (organización de GitHub [karakeep-app](https://github.com/karakeep-app)), con más de 200 colaboradores según el propio conteo del repositorio
+- **Karakeep se lanzó originalmente bajo el nombre Hoarder, y más tarde cambió de marca a su nombre actual.** El README del repositorio de GitHub del proyecto lo describe sin rodeos: "Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app." El cambio de nombre también es visible en alg
+- Lo que se ha mantenido constante a través del cambio de nombre es el posicionamiento principal del proyecto y su licencia de código abierto AGPL-3.0. El repositorio de GitHub ha crecido hasta más de ${ST.es('karakeep','bare')} estrellas, más de 200 colaboradores y más de 2,600 commits en su rama pri
+- El conjunto de funciones de Karakeep cubre tres cosas: capturar contenido desde cualquier lugar, dejar que la IA lo organice automáticamente, y hacer que todo sea buscable después. Esto es lo que realmente hace cada parte, según el [sitio](https://karakeep.com) y la [documentación](https://docs.kara
+- **Karakeep se autoaloja con Docker Compose.** Los pasos a continuación siguen la [documentación oficial de instalación con Docker](https://docs.karakeep.com/installation/docker) de Karakeep — verifica siempre esa página directamente por si algo cambia entre versiones.
+- Además del servidor autoalojado, Karakeep incluye apps móviles nativas y extensiones de navegador para que la captura funcione igual en cada dispositivo. Los enlaces abajo son las fichas oficiales encontradas durante esta reseña — verifica siempre directamente en [karakeep.com/apps](https://karakeep
+- Listado en la [página de Apps de Karakeep](https://karakeep.com/apps/) — instalación vía la Mac App Store
+- El identificador de paquete de la app Android (`app.hoarder.hoardermobile`) todavía lleva el nombre original del proyecto, "Hoarder" — un resto de antes del cambio de marca, no una señal de que sea una app diferente o no oficial. Cada cliente se conecta a tu propio servidor autoalojado (o a cloud.ka
+- Existe una opción de nube gestionada en cloud.karakeep.com para quien prefiera no correr su propio servidor — consulta esa página directamente para precios actuales, ya que esta reseña se centra en el camino autoalojado
+- te sientes cómodo corriendo Docker Compose, o estás dispuesto a usar en su lugar la opción de nube gestionada cloud.karakeep.com
+- Karakeep ([karakeep.com](https://karakeep.com), código fuente en [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) es una app gratuita, de código abierto (AGPL-3.0) y autoalojable para guardar enlaces, notas, imágenes y PDF, con etiquetado automático por IA, resumen, y bú
+- Autoalojar Karakeep es gratis — está licenciado bajo AGPL-3.0 sin ningún nivel de pago que restrinja alguna función. Existe una opción de nube gestionada en cloud.karakeep.com para quien prefiera no autoalojarlo; consulta esa página directamente para sus precios actuales.
+- Descarga el [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) oficial, crea un archivo `.env` con `NEXTAUTH_SECRET` y `MEILI_MASTER_KEY` (más, opcionalmente, `OPENAI_API_KEY` u `OLLAMA_BASE_URL` para el etiquetado por IA), y ejecuta `docker compose up
+- La última versión de Karakeep en GitHub es la 0.36.0, publicada el 6 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0). PromptQuorum no ha probado esta versión.
+- ¿Karakeep tiene una versión en la nube gestionada y cuánto cuesta?
+- Sí. Karakeep Cloud, en [cloud.karakeep.com](https://cloud.karakeep.com), es la opción gestionada para quien no quiere autoalojar. Según la [página de precios de Karakeep](https://karakeep.com/pricing), incluye un nivel gratuito y un plan Pro de 4 USD al mes (40 USD al año) con 50,000 marcadores y 50
+- ¿Karakeep sigue recibiendo mantenimiento activo?
+- Sí. La [página de Releases en GitHub](https://github.com/karakeep-app/karakeep/releases) lista la v0.36.0 del 6 de diciembre de 2026, la v0.35.0 del 15 de noviembre de 2026 y la v0.34.1 del 22 de octubre de 2026; el repositorio no está archivado.
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep ([karakeep.com](https://karakeep.com), código-fonte em [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) é um app de favoritos e notas gratuito e de código aberto (AGPL-3.0) que você hospeda com Docker para salvar links, notas, imagens e PDFs, com IA marcando, re
+- **Karakeep (antes chamado Hoarder) é um app de favoritos e notas gratuito e de código aberto (AGPL-3.0) — [karakeep.com](https://karakeep.com), código-fonte em [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — que você hospeda com Docker para salvar links, notas, imagens
+- Auto-hospedado via Docker Compose; também disponível como serviço de nuvem gerenciado em cloud.karakeep.com
+- Licença AGPL-3.0, gratuito para auto-hospedar; o repositório no GitHub mostra mais de ${ST.pt('karakeep','bare')} estrelas
+- Auto-hospedado via Docker Compose com o [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) oficial; também há uma versão em nuvem gerenciada em cloud.karakeep.com para quem não quer rodar o próprio servidor
+- Licença AGPL-3.0; gratuito para auto-hospedar; o repositório no GitHub ([github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) mostra mais de ${ST.pt('karakeep','bare')} estrelas
+- Armazenamento de dados: totalmente auto-hospedado — seus favoritos, páginas arquivadas e índice de busca ficam no seu próprio host Docker, não no servidor de terceiros, a menos que você escolha a opção gerenciada cloud.karakeep.com
+- Desenvolvedor: um projeto comunitário de código aberto (organização no GitHub [karakeep-app](https://github.com/karakeep-app)), com mais de 200 colaboradores segundo a própria contagem do repositório
+- **O Karakeep foi lançado originalmente com o nome Hoarder, e depois mudou de marca para o nome atual.** O README do repositório do projeto no GitHub descreve isso sem rodeios: "Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app." A mudança de nome também aparece em alguns lugares
+- O que se manteve constante ao longo da mudança de nome foi o posicionamento central do projeto e sua licença de código aberto AGPL-3.0. O repositório no GitHub cresceu para mais de ${ST.pt('karakeep','bare')} estrelas, mais de 200 colaboradores e mais de 2.600 commits na branch principal, colocando-
+- O conjunto de recursos do Karakeep cobre três coisas: capturar conteúdo de qualquer lugar, deixar a IA organizá-lo automaticamente, e tornar tudo pesquisável depois. Veja o que cada parte realmente faz, segundo o [site](https://karakeep.com) e a [documentação](https://docs.karakeep.com) oficiais do 
+- **O Karakeep é auto-hospedado com Docker Compose.** Os passos abaixo seguem a [documentação oficial de instalação com Docker](https://docs.karakeep.com/installation/docker) do Karakeep — sempre confira essa página diretamente, pois coisas podem mudar entre versões.
+- Além do servidor auto-hospedado, o Karakeep traz apps móveis nativos e extensões de navegador para que a captura funcione da mesma forma em todos os dispositivos. Os links abaixo são as páginas oficiais encontradas durante esta análise — sempre confira diretamente em [karakeep.com/apps](https://kara
+- Listado na [página de Apps do Karakeep](https://karakeep.com/apps/) — instalação via Mac App Store
+- O identificador de pacote do app Android (`app.hoarder.hoardermobile`) ainda carrega o nome original do projeto, "Hoarder" — um resquício de antes da mudança de marca, não um sinal de que seja um app diferente ou não oficial. Cada cliente se conecta ao seu próprio servidor auto-hospedado (ou a cloud
+- Há uma opção de nuvem gerenciada em cloud.karakeep.com para quem prefere não rodar o próprio servidor — confira essa página diretamente para os preços atuais, já que esta análise foca no caminho auto-hospedado
+- você se sente à vontade rodando Docker Compose, ou está disposto a usar a opção de nuvem gerenciada cloud.karakeep.com em vez disso
+- Karakeep ([karakeep.com](https://karakeep.com), código-fonte em [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) é um app gratuito, de código aberto (AGPL-3.0) e auto-hospedável para salvar links, notas, imagens e PDFs, com marcação automática por IA, resumo, e busca de 
+- Auto-hospedar o Karakeep é gratuito — ele é licenciado sob AGPL-3.0, sem nenhum nível pago restringindo algum recurso. Existe uma opção de nuvem gerenciada em cloud.karakeep.com para quem prefere não fazer self-hosting; confira essa página diretamente para os preços atuais.
+- Baixe o [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) oficial, crie um arquivo `.env` com `NEXTAUTH_SECRET` e `MEILI_MASTER_KEY` (mais, opcionalmente, `OPENAI_API_KEY` ou `OLLAMA_BASE_URL` para marcação por IA), e execute `docker compose up -d`. O
+- A versão mais recente do Karakeep no GitHub é a 0.36.0, publicada em 6 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0). A PromptQuorum não testou esta versão.
+- O Karakeep tem uma versão em nuvem gerenciada e quanto ela custa?
+- Sim. O Karakeep Cloud, em [cloud.karakeep.com](https://cloud.karakeep.com), é a opção gerenciada para quem não quer auto-hospedar. Segundo a [página de preços do Karakeep](https://karakeep.com/pricing), há um nível gratuito e um plano Pro de US$ 4 por mês (US$ 40 por ano) com 50.000 favoritos e 50 G
+- O Karakeep ainda recebe manutenção ativa?
+- Sim. A [página de Releases no GitHub](https://github.com/karakeep-app/karakeep/releases) lista a v0.36.0 de 6 de dezembro de 2026, a v0.35.0 de 15 de novembro de 2026 e a v0.34.1 de 22 de outubro de 2026; o repositório não está arquivado.
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep（[karakeep.com](https://karakeep.com)、ソースコードは[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)）は、Dockerでセルフホストしてリンク・メモ・画像・PDFを保存できる無料・オープンソース（AGPL-3.0）のブックマーク＆メモアプリです。保存したものはすべてAIが自動でタグ付け・要約・インデックス化します。このプロジェクトは以前「Hoarder」という名前でしたが、現在の名称にリブランドされました。ネイティブのiOS・Androi
+- **Karakeep（旧名Hoarder）は無料・オープンソース（AGPL-3.0）のブックマーク＆メモアプリです — [karakeep.com](https://karakeep.com)、ソースコードは[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — Dockerでセルフホストしてリンク・メモ・画像・PDFを保存でき、AIによる自動タグ付け、要約、全文・セマンティック検索を備えます。** AIタグ付けは設定したLLMプロバイダー経由で動作します — OpenAI APIか、ローカル
+- Docker Composeでセルフホスト。cloud.karakeep.comで管理型クラウドサービスとしても利用可能
+- AGPL-3.0ライセンス、セルフホストは無料。GitHubリポジトリは${ST.ja('karakeep','bare')}超のスター
+- 公式の[docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml)を使ってDocker Composeでセルフホスト。自分でサーバーを運用したくない人にはcloud.karakeep.comで管理型クラウド版も利用可能
+- AGPL-3.0ライセンス。セルフホストは無料。GitHubリポジトリ（[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)）は${ST.ja('karakeep','bare')}超のスター
+- データ保存先：完全にセルフホスト — cloud.karakeep.comの管理型オプションを選ばない限り、ブックマーク・アーカイブされたページ・検索インデックスは第三者のサーバーではなく、自分のDockerホスト上に置かれる
+- 開発者：オープンソースのコミュニティプロジェクト（GitHub組織[karakeep-app](https://github.com/karakeep-app)）。リポジトリ自体のカウントによると200名を超えるコントリビューターがいる
+- **Karakeepはもともと「Hoarder」という名前でリリースされ、後に現在の名称にリブランドされました。** プロジェクトのGitHubリポジトリのREADMEにははっきりと「Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app.」と記載されています。この名称変更は、チームがまだ完全に一掃していないいくつかの箇所にも表れています — 例えばGoogle Play上のAndroidアプリは、アプリ自体はKarakeepとしてブランド化・掲載されているにもかかわらず、依然として`app.hoarder.
+- 名称変更を通じて一貫していたのは、プロジェクトの中核的なポジショニングと、オープンソースのAGPL-3.0ライセンスです。GitHubリポジトリは${ST.ja('karakeep','bare')}超のスター、200名超のコントリビューター、メインブランチで2,600件超のコミットまで成長しており、より活発に開発されているセルフホスト型ブックマークマネージャーの一つに数えられます。
+- Karakeepの機能セットは、どこからでもコンテンツをキャプチャすること、AIに自動で整理させること、そしてすべてを後から検索可能にすることの3つをカバーしています。Karakeep公式の[サイト](https://karakeep.com)と[ドキュメント](https://docs.karakeep.com)によれば、それぞれ実際には以下のことができます。
+- **KarakeepはDocker Composeでセルフホストします。** 以下の手順はKarakeep公式の[Dockerインストールドキュメント](https://docs.karakeep.com/installation/docker)に沿っています — リリース間で変更がある可能性があるため、必ずそのページを直接確認してください。
+- セルフホストサーバーに加えて、Karakeepはネイティブのモバイルアプリとブラウザ拡張機能を提供しており、どのデバイスでも同じようにキャプチャできます。以下のリンクはこのレビュー作成時点で確認できた公式ページです — ストアの掲載情報は変わる可能性があるため、必ず[karakeep.com/apps](https://karakeep.com/apps)を直接確認してください。
+- [KarakeepのAppsページ](https://karakeep.com/apps/)に掲載 — Mac App Store経由でインストール
+- Androidアプリのパッケージ識別子（`app.hoarder.hoardermobile`）には、リブランド前のプロジェクトの元の名前「Hoarder」が今も残っています — これは別のアプリや非公式アプリである証拠ではなく、リブランド前からの名残です。すべてのクライアントは自分のセルフホストサーバー（または管理型クラウドオプションを使う場合はcloud.karakeep.com）に接続する仕組みで、Karakeepサーバーなしで単体動作するものはありません。
+- 自分でサーバーを運用したくない人向けに、cloud.karakeep.comで管理型クラウドオプションを利用可能 — このレビューはセルフホスト版に焦点を当てているため、現在の料金は必ずそのページを直接確認すること
+- Docker Composeの運用に抵抗がない、または代わりに管理型のcloud.karakeep.comオプションを使ってもよい
+- Karakeep（[karakeep.com](https://karakeep.com)、ソースコードは[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)）は、リンク・メモ・画像・PDFを保存するための無料・オープンソース（AGPL-3.0）のセルフホスト可能なアプリで、AIベースの自動タグ付け、要約、全文・セマンティック検索を備えています。
+- Karakeepのセルフホストは無料です — AGPL-3.0ライセンスの下にあり、機能を制限する有料プランはありません。セルフホストしたくない人向けにcloud.karakeep.comで管理型クラウドオプションがあります。現在の料金は必ずそのページを直接確認してください。
+- 公式の[docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml)をダウンロードし、`NEXTAUTH_SECRET`と`MEILI_MASTER_KEY`（AIタグ付け用に任意で`OPENAI_API_KEY`または`OLLAMA_BASE_URL`も）を含む`.env`ファイルを作成し、`docker compose up -d`を実行します。デフォルトではKarakeepは`http://localhost:3000`でアクセス可能になります — 詳細は
+- プロジェクトの[Releasesページ](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0)によれば、GitHub上のKarakeepの最新リリースは0.36.0で、2026年12月6日に公開されています。PromptQuorumはこのバージョンをテストしていません。
+- Karakeepには管理型のクラウド版がありますか。料金はいくらですか。
+- はい。[cloud.karakeep.com](https://cloud.karakeep.com)のKarakeep Cloudは、セルフホストしたくない人向けの管理型オプションです。[Karakeepの料金ページ](https://karakeep.com/pricing)によると、無料プランと、ブックマーク50,000件・ストレージ50GBが付く月額4ドル（年額40ドル）のProプランがあります。セルフホストは引き続き無料です。
+- Karakeepは現在も積極的にメンテナンスされていますか。
+- はい。[GitHubのReleasesページ](https://github.com/karakeep-app/karakeep/releases)には、2026年12月6日のv0.36.0、2026年11月15日のv0.35.0、2026年10月22日のv0.34.1が掲載されており、リポジトリはアーカイブされていません。
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep（[karakeep.com](https://karakeep.com)，源代码见[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)）是一款免费、开源（AGPL-3.0）的书签与笔记应用，可通过Docker自托管，用于保存链接、笔记、图片和PDF，并由AI自动为你保存的一切打标签、生成摘要并建立索引。该项目此前名为Hoarder，后来更名为现在的名称。它提供原生iOS和Android应用，以及Chrome、Firefox和Safari扩展，因此无论在电脑还是手机上，保存内容的
+- **Karakeep（前身为Hoarder）是一款免费、开源（AGPL-3.0）的书签与笔记应用——[karakeep.com](https://karakeep.com)，源代码见[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)——你可以用Docker自托管它来保存链接、笔记、图片和PDF，并具备AI自动标签、摘要生成以及全文与语义搜索功能。** AI标签功能通过你配置的LLM提供方运行——OpenAI API或本地[Ollama](https://ollama.com)端点——因此如果你
+- 通过Docker Compose自托管；也可以在cloud.karakeep.com上作为托管云服务使用
+- AGPL-3.0许可证，自托管免费；GitHub仓库显示超过${ST.zh('karakeep','bare')}颗星
+- 通过官方[docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml)使用Docker Compose自托管；也可以在cloud.karakeep.com上使用托管云版本，供不想运行自有服务器的用户选择
+- AGPL-3.0许可证；自托管免费；GitHub仓库（[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)）显示超过${ST.zh('karakeep','bare')}颗星
+- 数据存储：完全自托管——除非你选择托管云选项cloud.karakeep.com，否则你的书签、存档页面和搜索索引都存放在你自己的Docker主机上，而不是第三方服务器上
+- 开发者：一个开源社区项目（GitHub组织[karakeep-app](https://github.com/karakeep-app)），根据仓库自身统计，贡献者超过200人
+- **Karakeep最初以Hoarder的名字发布，后来才改名为现在的名称。** 该项目GitHub仓库的README中明确写道："Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app."（Karakeep，前身为Hoarder，是一款可自托管的万能书签应用。）这次更名在一些团队尚未完全清理干净的地方也能看到痕迹——例如，Google Play上的Android应用目前仍以包标识符`app.hoarder.hoardermobile`分发，尽管应用本身已经以Karakeep的名称打上品牌标识并上架。仅凭Gi
+- 在这次更名过程中保持不变的，是项目的核心定位及其开源AGPL-3.0许可证。GitHub仓库已增长至超过${ST.zh('karakeep','bare')}颗星、超过200名贡献者，主分支上的提交数超过2,600次，使其跻身于开发最活跃的自托管书签管理器之列。
+- Karakeep的功能集涵盖三件事：从任何地方采集内容、让AI自动整理这些内容，以及让所有内容之后都可以搜索。根据Karakeep官方[网站](https://karakeep.com)和[文档](https://docs.karakeep.com)，各部分实际的作用如下。
+- **Karakeep通过Docker Compose进行自托管。** 以下步骤遵循Karakeep官方的[Docker安装文档](https://docs.karakeep.com/installation/docker)——由于不同版本之间内容可能会有变化，请始终直接查看该页面以获取最新信息。
+- 除了自托管服务器之外，Karakeep还提供原生移动应用和浏览器扩展，使采集方式在每个设备上保持一致。以下链接是撰写本评测时找到的官方列表——由于应用商店的列表信息可能会变化，请始终直接以[karakeep.com/apps](https://karakeep.com/apps)为准进行核实。
+- 列于[Karakeep应用页面](https://karakeep.com/apps/)——通过Mac App Store安装
+- Android应用的包标识符（`app.hoarder.hoardermobile`）仍保留着项目最初的名称"Hoarder"——这只是改名前的遗留痕迹，并不代表这是一款不同或非官方的应用。每个客户端都会连接到你自己的自托管服务器（如果使用托管云选项，则连接到cloud.karakeep.com）——没有任何一个客户端可以在没有Karakeep服务器支持的情况下独立运行。
+- 对于不想运行自有服务器的用户，cloud.karakeep.com提供托管云选项——由于本评测重点关注自托管路径，当前价格请直接查看该页面
+- 你能接受运行Docker Compose，或者愿意改用托管云选项cloud.karakeep.com
+- Karakeep（[karakeep.com](https://karakeep.com)，源代码见[github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)）是一款免费、开源（AGPL-3.0）、可自托管的应用，用于保存链接、笔记、图片和PDF，具备基于AI的自动标签、摘要生成以及全文与语义搜索功能。
+- 自托管Karakeep是免费的——它采用AGPL-3.0许可证，任何功能都不设付费门槛。cloud.karakeep.com提供托管云选项，供不想自托管的用户使用；具体价格请直接查看该页面。
+- 下载官方[docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml)，创建一个包含`NEXTAUTH_SECRET`和`MEILI_MASTER_KEY`（以及可选的、用于AI标签的`OPENAI_API_KEY`或`OLLAMA_BASE_URL`）的`.env`文件，然后运行`docker compose up -d`。默认情况下，Karakeep随后可通过`http://localhost:3000`访问——完整细节请参见[官方Docker安装指南](h
+- 根据项目的[Releases页面](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0)，Karakeep在GitHub上的最新版本为0.36.0，发布于2026年12月6日。PromptQuorum未测试此版本。
+- 有。[cloud.karakeep.com](https://cloud.karakeep.com)上的Karakeep Cloud是面向不想自托管用户的托管选项。根据[Karakeep定价页面](https://karakeep.com/pricing)，它提供免费层，以及每月4美元（每年40美元）的Pro方案，包含50,000个书签和50 GB存储；自托管仍然免费。
+- 是的。[GitHub Releases页面](https://github.com/karakeep-app/karakeep/releases)列出了2026年12月6日的v0.36.0、2026年11月15日的v0.35.0和2026年10月22日的v0.34.1，且仓库未被归档。
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep ([karakeep.com](https://karakeep.com)، والكود المصدري على [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) هو تطبيق مجاني ومفتوح المصدر (AGPL-3.0) للإشارات المرجعية والملاحظات، تستضيفه ذاتيًا عبر Docker لحفظ الروابط والملاحظات والصور وملفات PDF، مع ذكاء اصطناعي 
+- **Karakeep (المعروف سابقًا باسم Hoarder) هو تطبيق مجاني ومفتوح المصدر (AGPL-3.0) للإشارات المرجعية والملاحظات — [karakeep.com](https://karakeep.com)، والكود المصدري على [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — تستضيفه ذاتيًا عبر Docker لحفظ الروابط والملاحظات وا
+- مستضاف ذاتيًا عبر Docker Compose؛ متاح أيضًا كخدمة سحابية مُدارة على cloud.karakeep.com
+- ترخيص AGPL-3.0، مجاني للاستضافة الذاتية؛ يُظهر مستودع GitHub أكثر من ${ST.ar('karakeep','bare')} نجمة
+- مستضاف ذاتيًا عبر Docker Compose باستخدام ملف [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) الرسمي؛ يتوفر أيضًا نسخة سحابية مُدارة على cloud.karakeep.com لمن لا يريد تشغيل خادمه الخاص
+- ترخيص AGPL-3.0؛ مجاني للاستضافة الذاتية؛ يُظهر مستودع GitHub ([github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) أكثر من ${ST.ar('karakeep','bare')} نجمة
+- مخزن البيانات: مستضاف ذاتيًا بالكامل — تعيش إشاراتك المرجعية وصفحاتك المؤرشفة وفهرس البحث على مضيف Docker الخاص بك، وليس على خادم طرف ثالث، ما لم تختر بدلًا من ذلك خيار cloud.karakeep.com المُدار
+- المطوّر: مشروع مجتمعي مفتوح المصدر (منظمة GitHub [karakeep-app](https://github.com/karakeep-app))، يضم أكثر من 200 مساهم وفق إحصاء المستودع نفسه
+- **صدر Karakeep في الأصل تحت اسم Hoarder، ثم أُعيدت تسميته لاحقًا إلى اسمه الحالي.** يصف ملف README الخاص بمستودع GitHub للمشروع ذلك بوضوح: "Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app." (أي: Karakeep، المعروف سابقًا باسم Hoarder، هو تطبيق شامل للإشارات المرجعية قابل للاستض
+- ما بقي ثابتًا عبر إعادة التسمية هو التموضع الأساسي للمشروع وترخيصه مفتوح المصدر AGPL-3.0. نما مستودع GitHub إلى أكثر من ${ST.ar('karakeep','bare')} نجمة وأكثر من 200 مساهم وأكثر من 2,600 عملية إيداع (commit) على الفرع الرئيسي، ما يضعه ضمن أدوات إدارة الإشارات المرجعية المستضافة ذاتيًا الأكثر تطويرًا
+- تغطي مجموعة ميزات Karakeep ثلاثة أمور: التقاط المحتوى من أي مكان، وترك الذكاء الاصطناعي ينظّمه تلقائيًا، وجعل كل ذلك قابلًا للبحث لاحقًا. إليك ما يفعله كل جزء فعليًا، وفقًا لـ[موقع](https://karakeep.com) و[توثيق](https://docs.karakeep.com) Karakeep الرسميين.
+- **تتم استضافة Karakeep ذاتيًا باستخدام Docker Compose.** تتبع الخطوات أدناه [توثيق تثبيت Docker](https://docs.karakeep.com/installation/docker) الرسمي الخاص بـKarakeep — تحقق دائمًا من تلك الصفحة مباشرة بخصوص أي تغييرات بين الإصدارات.
+- إلى جانب الخادم المستضاف ذاتيًا، يوفر Karakeep تطبيقات جوّال أصلية وإضافات متصفح بحيث يعمل الالتقاط بنفس الطريقة على كل جهاز. الروابط أدناه هي الإدراجات الرسمية التي وُجدت أثناء إعداد هذه المراجعة — تحقق دائمًا مباشرة من [karakeep.com/apps](https://karakeep.com/apps)، لأن إدراجات المتاجر قد تتغير.
+- مُدرج على [صفحة تطبيقات Karakeep](https://karakeep.com/apps/) — التثبيت عبر Mac App Store
+- لا يزال معرّف حزمة تطبيق Android (`app.hoarder.hoardermobile`) يحمل اسم المشروع الأصلي "Hoarder" — وهو أثر متبقٍّ من قبل تغيير العلامة التجارية، وليس علامة على أنه تطبيق مختلف أو غير رسمي. يتصل كل عميل بخادمك المستضاف ذاتيًا (أو بـcloud.karakeep.com إذا استخدمت خيار السحابة المُدارة) — لا يعمل أي من
+- يتوفر خيار سحابة مُدارة على cloud.karakeep.com لمن يفضل عدم تشغيل خادمه الخاص — تحقق من تلك الصفحة مباشرة للأسعار الحالية، إذ تركّز هذه المراجعة على مسار الاستضافة الذاتية
+- كنت مرتاحًا لتشغيل Docker Compose، أو مستعدًا لاستخدام خيار السحابة المُدارة cloud.karakeep.com بدلًا من ذلك
+- Karakeep ([karakeep.com](https://karakeep.com)، والكود المصدري على [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep)) هو تطبيق مجاني ومفتوح المصدر (AGPL-3.0) وقابل للاستضافة الذاتية لحفظ الروابط والملاحظات والصور وملفات PDF، مزوّد بوسم تلقائي بالذكاء الاصطناعي وتلخيص وبحث 
+- استضافة Karakeep ذاتيًا مجانية — هو مرخّص بموجب AGPL-3.0 دون أي مستوى مدفوع يقيّد أي ميزة. يوجد خيار سحابة مُدارة على cloud.karakeep.com لمن يفضل عدم الاستضافة الذاتية؛ تحقق من تلك الصفحة مباشرة للأسعار الحالية.
+- نزّل ملف [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml) الرسمي، وأنشئ ملف `.env` يحتوي على `NEXTAUTH_SECRET` و`MEILI_MASTER_KEY` (بالإضافة اختياريًا إلى `OPENAI_API_KEY` أو `OLLAMA_BASE_URL` للوسم بالذكاء الاصطناعي)، ثم شغّل `docker compose up -d`.
+- أحدث إصدار من Karakeep على GitHub هو 0.36.0، نُشر في 6 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0). لم تختبر PromptQuorum هذا الإصدار.
+- هل يوجد إصدار سحابي مُدار من Karakeep، وكم تبلغ تكلفته؟
+- نعم. يُعدّ Karakeep Cloud على [cloud.karakeep.com](https://cloud.karakeep.com) الخيار المُدار لمن لا يرغب في الاستضافة الذاتية. وفق [صفحة أسعار Karakeep](https://karakeep.com/pricing) تتوفر فئة مجانية وخطة Pro بسعر 4 دولارات أمريكية شهريًا (40 دولارًا سنويًا) تشمل 50,000 إشارة مرجعية و50 GB من التخز
+- هل لا يزال Karakeep قيد الصيانة النشطة؟
+- نعم. تسرد [صفحة الإصدارات على GitHub](https://github.com/karakeep-app/karakeep/releases) الإصدار v0.36.0 بتاريخ 6 ديسمبر 2026، والإصدار v0.35.0 بتاريخ 15 نوفمبر 2026، والإصدار v0.34.1 بتاريخ 22 أكتوبر 2026، والمستودع غير مؤرشف.
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
+- Karakeep([karakeep.com](https://karakeep.com), 소스코드는 [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep))은 링크·메모·이미지·PDF를 저장할 수 있는 무료 오픈소스(AGPL-3.0) 북마크·메모 앱으로, Docker로 셀프호스팅합니다. AI가 저장한 모든 항목을 자동으로 태깅하고 요약하며 색인화합니다. 이 프로젝트는 원래 Hoarder라는 이름이었다가 현재 이름으로 리브랜딩되었습니다. 네이티브 iOS 및 
+- **Karakeep(이전 이름 Hoarder)은 무료 오픈소스(AGPL-3.0) 북마크·메모 앱입니다 — [karakeep.com](https://karakeep.com), 소스코드는 [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) — Docker로 셀프호스팅하여 링크·메모·이미지·PDF를 저장하며, AI 기반 자동 태깅, 요약, 전문 및 시맨틱 검색을 지원합니다.** AI 태깅은 사용자가 설정한 LLM 제공자를 통해 실행됩니다 — OpenAI
+- Docker Compose로 셀프호스팅하며, cloud.karakeep.com에서 관리형 클라우드 서비스로도 이용 가능합니다
+- AGPL-3.0 라이선스이며 셀프호스팅은 무료입니다. GitHub 저장소는 ${ST.ko('karakeep','bare')}개가 넘는 스타를 기록하고 있습니다
+- 공식 [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml)을 이용해 Docker Compose로 셀프호스팅합니다. 직접 서버를 운영하고 싶지 않은 사용자를 위해 cloud.karakeep.com에서 관리형 클라우드 버전도 제공됩니다
+- AGPL-3.0 라이선스이며 셀프호스팅은 무료입니다. GitHub 저장소([github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep))는 ${ST.ko('karakeep','bare')}개가 넘는 스타를 기록하고 있습니다
+- 데이터 저장소: 완전히 셀프호스팅됩니다 — cloud.karakeep.com의 관리형 옵션을 선택하지 않는 한, 북마크·아카이브된 페이지·검색 색인은 제3자 서버가 아니라 사용자 자신의 Docker 호스트에 저장됩니다
+- 개발사: 오픈소스 커뮤니티 프로젝트(GitHub 조직 [karakeep-app](https://github.com/karakeep-app))로, 저장소 자체 집계에 따르면 200명이 넘는 기여자가 있습니다
+- **Karakeep은 원래 Hoarder라는 이름으로 출시되었다가 이후 현재 이름으로 리브랜딩되었습니다.** 이 프로젝트의 GitHub 저장소 README에는 다음과 같이 명확히 적혀 있습니다: "Karakeep (formerly Hoarder) is a self-hostable bookmark-everything app."(Karakeep, 이전 이름 Hoarder는 셀프호스팅 가능한 만능 북마크 앱입니다.) 이 이름 변경은 팀이 아직 완전히 정리하지 못한 몇몇 부분에서도 확인됩니다 — 예를 들어 Google Play의 Andro
+- 이름 변경 과정에서 일관되게 유지된 것은 프로젝트의 핵심 포지셔닝과 오픈소스 AGPL-3.0 라이선스입니다. GitHub 저장소는 ${ST.ko('karakeep','bare')}개가 넘는 스타, 200명이 넘는 기여자, 메인 브랜치에서 2,600건이 넘는 커밋으로 성장했으며, 이는 가장 활발히 개발되고 있는 셀프호스팅 북마크 관리자 중 하나로 자리매김하게 합니다.
+- Karakeep의 기능 세트는 세 가지를 다룹니다: 어디서든 콘텐츠를 캡처하는 것, AI가 자동으로 이를 정리하도록 하는 것, 그리고 나중에 모든 것을 검색 가능하게 만드는 것입니다. Karakeep 공식 [웹사이트](https://karakeep.com)와 [문서](https://docs.karakeep.com)에 따르면 각 부분이 실제로 하는 일은 다음과 같습니다.
+- **Karakeep은 Docker Compose로 셀프호스팅합니다.** 아래 단계는 Karakeep 공식 [Docker 설치 문서](https://docs.karakeep.com/installation/docker)를 따릅니다 — 버전 간 변경 사항이 있을 수 있으므로 항상 해당 페이지를 직접 확인하세요.
+- 셀프호스팅 서버와 더불어 Karakeep은 네이티브 모바일 앱과 브라우저 확장 프로그램을 제공하여 모든 기기에서 동일한 방식으로 캡처할 수 있게 합니다. 아래 링크는 이 리뷰 작성 시점에 확인한 공식 페이지입니다 — 스토어 정보는 변경될 수 있으므로 항상 [karakeep.com/apps](https://karakeep.com/apps)에서 직접 확인하세요.
+- [Karakeep 앱 페이지](https://karakeep.com/apps/)에 등록 — Mac App Store를 통해 설치
+- Android 앱의 패키지 식별자(`app.hoarder.hoardermobile`)에는 여전히 프로젝트의 원래 이름인 "Hoarder"가 남아 있습니다 — 이는 리브랜딩 이전의 흔적일 뿐, 다르거나 비공식적인 앱이라는 신호가 아닙니다. 모든 클라이언트는 사용자 자신의 셀프호스팅 서버(또는 관리형 클라우드 옵션을 사용하는 경우 cloud.karakeep.com)에 연결되며, 뒤에서 Karakeep 서버 없이는 단독으로 작동하는 클라이언트가 없습니다.
+- 직접 서버를 운영하고 싶지 않은 사용자를 위해 cloud.karakeep.com에서 관리형 클라우드 옵션을 제공합니다 — 이 리뷰는 셀프호스팅 경로에 초점을 맞추므로, 현재 요금은 반드시 해당 페이지에서 직접 확인하세요
+- Docker Compose 운영에 부담이 없거나, 대신 관리형 cloud.karakeep.com 옵션을 사용할 의향이 있는 경우
+- Karakeep([karakeep.com](https://karakeep.com), 소스코드는 [github.com/karakeep-app/karakeep](https://github.com/karakeep-app/karakeep))은 링크·메모·이미지·PDF를 저장하기 위한 무료 오픈소스(AGPL-3.0) 셀프호스팅 앱으로, AI 기반 자동 태깅, 요약, 전문 및 시맨틱 검색을 지원합니다.
+- Karakeep을 셀프호스팅하는 것은 무료입니다 — AGPL-3.0 라이선스 하에 있으며 어떤 기능도 유료 플랜으로 제한되지 않습니다. 셀프호스팅을 원하지 않는 사용자를 위해 cloud.karakeep.com에 관리형 클라우드 옵션이 있습니다. 현재 요금은 반드시 해당 페이지에서 직접 확인하세요.
+- 공식 [docker-compose.yml](https://github.com/karakeep-app/karakeep/blob/main/docker/docker-compose.yml)을 다운로드하고, `NEXTAUTH_SECRET`과 `MEILI_MASTER_KEY`(그리고 AI 태깅용으로 선택적인 `OPENAI_API_KEY` 또는 `OLLAMA_BASE_URL`)를 담은 `.env` 파일을 만든 다음 `docker compose up -d`를 실행하세요. 그러면 Karakeep은 기본적으로 `http://localhost:3000
+- 프로젝트의 [Releases 페이지](https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0)에 따르면 GitHub의 Karakeep 최신 릴리스는 2026년 12월 6일에 공개된 0.36.0입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- Karakeep에는 관리형 클라우드 버전이 있나요? 비용은 얼마인가요?
+- 네. [cloud.karakeep.com](https://cloud.karakeep.com)의 Karakeep Cloud는 셀프호스팅을 원하지 않는 분을 위한 관리형 옵션입니다. [Karakeep 가격 페이지](https://karakeep.com/pricing)에 따르면 무료 티어와 월 4달러(연 40달러)의 Pro 플랜이 있으며, Pro 플랜에는 북마크 50,000개와 50 GB 저장 공간이 포함됩니다. 셀프호스팅은 계속 무료입니다.
+- Karakeep은 지금도 활발히 유지보수되고 있나요?
+- 네. [GitHub Releases 페이지](https://github.com/karakeep-app/karakeep/releases)에는 2026년 12월 6일의 v0.36.0, 2026년 11월 15일의 v0.35.0, 2026년 10월 22일의 v0.34.1이 올라와 있으며, 저장소는 보관(archive) 처리되지 않았습니다.
+- https://docs.karakeep.com
+- https://docs.karakeep.com/installation/docker
+- https://karakeep.com/apps/
