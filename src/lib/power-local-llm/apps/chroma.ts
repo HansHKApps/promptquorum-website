@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   reviewSlug: 'chroma-review', // dedicated PromptQuorum review — added 2026-09-18
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { metadataFilter: true, managedCloud: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-11', // GitHub newest activity (release 1.5.9 2026-05-05), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/chroma-core/chroma',
 }

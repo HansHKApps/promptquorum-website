@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   reviewSlug: 'web-search-mcp-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, mcp: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2025-08-08', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2025-08-08', // GitHub newest activity (release v0.3.2 2025-08-07), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/mrkrsl/web-search-mcp',
 }

@@ -62,7 +62,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/immich-app/immich/releases',
   },
   verdict: 'Best for self-hosters comfortable with Docker who want a free, AGPL-licensed Google-Photos-style library with phone backup, CLIP smart search and face recognition on their own server; limited by a multi-step server setup, the docs\' own warning that the database is not a backup of your files, an experimental GPU-acceleration layer, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-26', // GitHub API pushed_at 2026-10-26T19:29Z; latest release v3.3.5 published 2026-10-21
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub newest activity (release v3.4.2 2026-11-18), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/immich-app/immich',
 }

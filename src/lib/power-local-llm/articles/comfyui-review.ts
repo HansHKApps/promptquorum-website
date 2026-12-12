@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -320,6 +320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Should I use ComfyUI or AUTOMATIC1111 as a beginner?',
             a: 'Most total beginners get to a usable result faster with a tab-based UI like AUTOMATIC1111 or, for the fewest possible clicks, Fooocus. ComfyUI is better suited to readers who already understand basic Stable Diffusion concepts (checkpoints, samplers, VAEs) and want full control over the generation pipeline, since its node graph has a steeper learning curve by design.',
           },
+          { q: "What is the latest version of ComfyUI?", a: "The latest release of ComfyUI on GitHub is 0.48.0, published on 9 December 2026, according to the [project Releases page](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0) (checked 12 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       verdict: {
@@ -358,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -656,6 +657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Sollte ich als Einsteiger ComfyUI oder AUTOMATIC1111 nutzen?',
             a: 'Die meisten absoluten Einsteiger kommen mit einer Tab-Oberfläche wie AUTOMATIC1111 oder, für möglichst wenige Klicks, Fooocus schneller zu einem brauchbaren Ergebnis. ComfyUI eignet sich besser für Leser, die die Grundlagen von Stable Diffusion (Checkpoints, Sampler, VAEs) bereits verstehen und volle Kontrolle über die Generierungs-Pipeline wollen, da der Node-Graph bewusst eine steilere Lernkurve hat.',
           },
+          { q: "Was ist die neueste Version von ComfyUI?", a: "Die neueste Version von ComfyUI auf GitHub ist 0.48.0, veröffentlicht am 9. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       verdict: {
@@ -694,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -992,6 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Debería usar ComfyUI o AUTOMATIC1111 si soy principiante?',
             a: 'La mayoría de principiantes totales llegan a un resultado utilizable más rápido con una interfaz por pestañas como AUTOMATIC1111 o, para el mínimo número de clics, Fooocus. ComfyUI es más adecuado para lectores que ya entienden los conceptos básicos de Stable Diffusion (checkpoints, muestreadores, VAEs) y quieren control total sobre el pipeline de generación, ya que su grafo de nodos tiene una curva de aprendizaje más pronunciada por diseño.',
           },
+          { q: "¿Cuál es la última versión de ComfyUI?", a: "La última versión de ComfyUI en GitHub es la 0.48.0, publicada el 9 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       verdict: {
@@ -1030,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1328,6 +1331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Dois-je utiliser ComfyUI ou AUTOMATIC1111 en tant que débutant ?',
             a: 'La plupart des débutants complets arrivent plus vite à un résultat utilisable avec une interface à onglets comme AUTOMATIC1111 ou, pour le minimum de clics possible, Fooocus. ComfyUI convient mieux aux lecteurs qui comprennent déjà les concepts de base de Stable Diffusion (checkpoints, échantillonneurs, VAE) et veulent un contrôle total du pipeline de génération, sa courbe d\'apprentissage étant volontairement plus raide.',
           },
+          { q: "Quelle est la dernière version de ComfyUI ?", a: "La dernière version de ComfyUI sur GitHub est la 0.48.0, publiée le 9 décembre 2026, selon la [page des Releases du projet](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       verdict: {
@@ -1366,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -1664,6 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '初心者はComfyUIとAUTOMATIC1111のどちらを使うべきですか?',
             a: 'ほとんどの完全な初心者は、AUTOMATIC1111のようなタブ型UI、あるいはクリック数を最小限にしたいならFooocusで、より速く使える結果に到達できます。ComfyUIは、Stable Diffusionの基本概念(チェックポイント、サンプラー、VAE)をすでに理解しており、生成パイプラインを完全に制御したい読者に適しています。そのノードグラフは設計上、学習曲線がより急だからです。',
           },
+          { q: "ComfyUIの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0)によれば、GitHub上のComfyUIの最新リリースは0.48.0で、2026年12月9日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       verdict: {
@@ -1702,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2000,6 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Devo usar ComfyUI ou AUTOMATIC1111 sendo iniciante?',
             a: 'A maioria dos iniciantes completos chega a um resultado utilizável mais rápido com uma interface em abas como o AUTOMATIC1111 ou, para o menor número possível de cliques, o Fooocus. O ComfyUI é mais indicado para leitores que já entendem os conceitos básicos do Stable Diffusion (checkpoints, amostradores, VAEs) e querem controle total sobre o pipeline de geração, já que seu grafo de nós tem uma curva de aprendizado mais acentuada por design.',
           },
+          { q: "Qual é a versão mais recente do ComfyUI?", a: "A versão mais recente do ComfyUI no GitHub é a 0.48.0, publicada em 9 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       verdict: {
@@ -2038,7 +2044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2336,6 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يجب أن أستخدم ComfyUI أو AUTOMATIC1111 كمبتدئ؟',
             a: 'يصل معظم المبتدئين التامين إلى نتيجة قابلة للاستخدام أسرع باستخدام واجهة ألسنة مثل AUTOMATIC1111، أو Fooocus لأقل عدد ممكن من النقرات. تناسب ComfyUI بشكل أفضل القراء الذين يفهمون بالفعل المفاهيم الأساسية لـ Stable Diffusion (نقاط التحقق، مُعيّنات العينات، VAEs) ويريدون تحكمًا كاملًا في خط أنابيب التوليد، إذ إن مخطط عُقدها مصمم بمنحنى تعلّم أكثر انحدارًا عمدًا.',
           },
+          { q: "ما أحدث إصدار من ComfyUI؟", a: "أحدث إصدار من ComfyUI على GitHub هو 0.48.0، نُشر في 9 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       verdict: {
@@ -2374,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -2672,6 +2679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '作为新手,我应该使用ComfyUI还是AUTOMATIC1111?',
             a: '大多数完全新手使用像AUTOMATIC1111这样的标签页式界面,或者以最少点击为目标的Fooocus,能更快得到可用的结果。ComfyUI更适合已经了解Stable Diffusion基本概念(检查点、采样器、VAE)并希望完全控制生成流水线的读者,因为其节点图在设计上就有着更陡峭的学习曲线。',
           },
+          { q: "ComfyUI的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0)，ComfyUI在GitHub上的最新版本为0.48.0，发布于2026年12月9日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
         ],
       },
       verdict: {
@@ -2710,7 +2718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-11-03',
+    dateModified: '2026-12-11',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
@@ -3008,6 +3016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '초보자라면 ComfyUI와 AUTOMATIC1111 중 무엇을 써야 하나요?',
             a: '대부분의 완전 초보자는 AUTOMATIC1111 같은 탭 기반 UI, 또는 클릭 수를 최소화하고 싶다면 Fooocus로 더 빠르게 쓸 만한 결과에 도달합니다. ComfyUI는 Stable Diffusion의 기본 개념(체크포인트, 샘플러, VAE)을 이미 이해하고 있고 생성 파이프라인을 완전히 제어하고 싶은 독자에게 더 적합합니다. 그 노드 그래프는 설계상 더 가파른 학습 곡선을 갖기 때문입니다.',
           },
+          { q: "ComfyUI의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/comfyanonymous/ComfyUI/releases/tag/v0.48.0)에 따르면 GitHub의 ComfyUI 최신 릴리스는 2026년 12월 9일에 공개된 0.48.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       verdict: {

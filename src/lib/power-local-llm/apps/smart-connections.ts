@@ -42,6 +42,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { noteApp: 'Obsidian', semanticSearch: true, privateDocs: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-10', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-11-30', // GitHub newest activity (release 4.7.2 2026-08-06), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/brianpetro/obsidian-smart-connections',
 }

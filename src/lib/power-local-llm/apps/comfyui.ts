@@ -46,6 +46,6 @@ export const app: ToolRecord = {
   // "Built-in tools for inpainting, outpainting" (inpainting), "Video generation: Wan 2.1 and 2.2, LTX-Video ..." (videoGeneration), "as low as 4GB vram" + "model offloading" (lowVram), "local API" (apiServer).
   compare: { visualBuilder: true, apiServer: true, nodeWorkflow: true, extensions: true, inpainting: true, videoGeneration: true, lowVram: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-02', // GitHub API (latest release or push, whichever is newer), read 2026-11-02
+  lastUpstreamUpdate: '2026-12-12', // GitHub newest activity (release v0.48.0 2026-12-09), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/Comfy-Org/ComfyUI',
 }

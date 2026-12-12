@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-09-20', version: 'v0.20.0', versionSourceUrl: 'https://github.com/kserve/kserve/releases/tag/v0.20.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, distributed: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub newest activity (release v0.21.0 2026-09-25), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/kserve/kserve',
 }

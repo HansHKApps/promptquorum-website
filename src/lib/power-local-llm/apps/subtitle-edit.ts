@@ -55,7 +55,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's documentation on 2026-10-24; a missing key = not stated there, never false.
   compare: { cpuUsable: true, speakerLabels: true }, // docs: Whisper CPP is a "local CPU engine"; Crisp ASR "Detect speakers" (Sortformer, up to 8 speakers)
   verdict: 'Best for people who already edit or translate subtitles and want local Whisper-family transcription and local-LLM translation inside one MIT-licensed editor; limited by the fact that the AI engines are separate downloads, cloud engines send your text or audio to a third party, and PromptQuorum has not tested transcription or translation quality.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // GitHub Releases: pre-release v5.4.0-beta6 published 2026-10-24 (last stable v5.3.0 on 2026-10-14); API pushed_at 2026-10-24, read 2026-10-24
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub newest activity (release v5.4.0 2026-11-06), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/SubtitleEdit/subtitleedit/releases',
 }

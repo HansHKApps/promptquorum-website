@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: 'Mac and iPhone owners who already run Ollama and want a native chat interface instead of a browser tab',
     primaryTerm: 'Enchanted',
@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'native Ollama chat app',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted is a free, open-source (Apache 2.0) native chat app for macOS, iOS, and visionOS that connects exclusively to a self-hosted [Ollama](https://ollama.com) server — it has no built-in model engine and no cloud-provider support.** It is built and maintained by Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), formerly published under the username AugustDev), has roughly 6,000 GitHub stars, and is distributed through the Apple App Store (listed as "Enchanted Developers Only") or by building the open-source Swift project yourself in Xcode. There is no paid tier, subscription, or in-app purchase of any kind.',
+    leadAnswerBlock: '⚠️ **No update since 7 July 2026: Enchanted has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **Enchanted is a free, open-source (Apache 2.0) native chat app for macOS, iOS, and visionOS that connects exclusively to a self-hosted [Ollama](https://ollama.com) server — it has no built-in model engine and no cloud-provider support.** It is built and maintained by Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), formerly published under the username AugustDev), has roughly 6,000 GitHub stars, and is distributed through the Apple App Store (listed as "Enchanted Developers Only") or by building the open-source Swift project yourself in Xcode. There is no paid tier, subscription, or in-app purchase of any kind.',
     quickAnswerTop: {
       en: {
         question: 'What is Enchanted and how much does it cost?',
@@ -259,6 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Can I use Enchanted on my iPhone with Ollama running on my Mac?', a: 'Yes — this is one of the two setups documented in the project\'s own README. Expose your Mac\'s Ollama server with a tool like ngrok, then enter the resulting URL as the server endpoint in Enchanted on your iPhone.' },
           { q: 'Is Enchanted still maintained?', a: 'The repository is not archived and its most recent code push was July 2026, but there was a roughly two-year gap between its v1.7.0 (May 2024) and v1.8.2 (June 2026) tagged releases. Its own README also now points to a separate, newer project called [Jaz](https://github.com/gluonfield/jaz) as "the new iteration of this project," so check that project\'s scope before assuming Enchanted will keep receiving frequent updates.' },
           { q: 'Does Enchanted support image or vision prompts?', a: 'Yes. It supports image attachments for multimodal models such as LLaVA, and added support for Llama\'s vision-capable models in the v1.8.2 release (June 2026).' },
+          { q: "What is the latest version of Enchanted?", a: "The latest release of Enchanted on GitHub is 1.8.2, published on 15 June 2026, according to the [project Releases page](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2) (checked 12 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       sources: {
@@ -291,7 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: 'Mac- und iPhone-Besitzer, die bereits Ollama betreiben und eine native Chat-Oberfläche statt eines Browser-Tabs möchten',
     primaryTerm: 'Enchanted',
@@ -307,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'native Ollama Chat-App',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted ist eine kostenlose, quelloffene (Apache 2.0) native Chat-App für macOS, iOS und visionOS, die sich ausschließlich mit einem selbst gehosteten [Ollama](https://ollama.com)-Server verbindet — ohne eigene Modell-Engine und ohne Unterstützung für Cloud-Anbieter.** Sie wird von Augustinas Malinauskas entwickelt und gepflegt (GitHub: [gluonfield](https://github.com/gluonfield), früher unter dem Nutzernamen AugustDev veröffentlicht), hat rund 6.000 GitHub-Sterne und wird über den Apple App Store (gelistet als "Enchanted Developers Only") oder durch eigenständiges Kompilieren des quelloffenen Swift-Projekts in Xcode verteilt. Es gibt keine kostenpflichtige Stufe, kein Abonnement und keinen In-App-Kauf jeglicher Art.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 7. Juli 2026: Bei Enchanted hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **Enchanted ist eine kostenlose, quelloffene (Apache 2.0) native Chat-App für macOS, iOS und visionOS, die sich ausschließlich mit einem selbst gehosteten [Ollama](https://ollama.com)-Server verbindet — ohne eigene Modell-Engine und ohne Unterstützung für Cloud-Anbieter.** Sie wird von Augustinas Malinauskas entwickelt und gepflegt (GitHub: [gluonfield](https://github.com/gluonfield), früher unter dem Nutzernamen AugustDev veröffentlicht), hat rund 6.000 GitHub-Sterne und wird über den Apple App Store (gelistet als "Enchanted Developers Only") oder durch eigenständiges Kompilieren des quelloffenen Swift-Projekts in Xcode verteilt. Es gibt keine kostenpflichtige Stufe, kein Abonnement und keinen In-App-Kauf jeglicher Art.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Enchanted und wie viel kostet es?',
@@ -543,6 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Unterstützt Enchanted Bild- oder Vision-Prompts?', a: 'Ja. Es unterstützt Bildanhänge für multimodale Modelle wie LLaVA und erhielt mit dem Release v1.8.2 (Juni 2026) Unterstützung für Llamas vision-fähige Modelle.' },
           { q: 'Muss ich bei der Verwendung von Enchanted die DSGVO beachten?', a: 'Enchanted selbst betreibt keine eigenen Server und sendet keine Chatdaten an ein Unternehmen — die App verbindet sich ausschließlich mit dem Ollama-Server, den Sie selbst betreiben, und Chatverläufe werden lokal auf Ihrem Gerät gespeichert. Datenschutzrechtlich bedeutet das, dass keine Auftragsverarbeitung im Sinne von Art. 28 DSGVO mit dem App-Anbieter selbst entsteht, solange Ihr eigener Ollama-Server innerhalb Ihrer eigenen Infrastruktur bleibt. Da die App quelloffen ist, lässt sich zudem im Quellcode nachvollziehen, dass keine versteckte Telemetrie eingebaut ist — verlassen Sie sich für eine formale Bewertung dennoch nicht allein auf diese Review, sondern prüfen Sie den Quellcode oder ziehen Sie fachkundigen Rat hinzu.' },
           { q: 'Eignet sich Enchanted für den deutschen Mittelstand?', a: 'Für einzelne Mitarbeitende, die bereits einen Ollama-Server betreiben und eine native Mac/iPhone-Oberfläche dafür wollen, ist Enchanted eine kostenlose, unkomplizierte Option. Für ein unternehmensweites Rollout im Mittelstand fehlen jedoch zentrale Verwaltung, Nutzer- oder Rechteverwaltung sowie Support-Zusagen — Funktionen, die Enchanted als Einzelplatz-App für Privatanwender und Entwickler nicht anbietet und laut eigener Beschreibung auch nicht anstrebt.' },
+          { q: "Was ist die neueste Version von Enchanted?", a: "Die neueste Version von Enchanted auf GitHub ist 1.8.2, veröffentlicht am 15. Juni 2026, laut der [Releases-Seite des Projekts](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       sources: {
@@ -575,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: 'Utilisateurs de Mac et d\'iPhone qui font déjà tourner Ollama et veulent une interface de chat native plutôt qu\'un onglet de navigateur',
     primaryTerm: 'Enchanted',
@@ -591,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'application native Ollama',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted est une application de chat native gratuite et open source (Apache 2.0) pour macOS, iOS et visionOS qui se connecte exclusivement à un serveur [Ollama](https://ollama.com) auto-hébergé — sans moteur de modèle intégré et sans prise en charge d\'aucun fournisseur cloud.** Elle est développée et maintenue par Augustinas Malinauskas (GitHub : [gluonfield](https://github.com/gluonfield), anciennement publiée sous le nom d\'utilisateur AugustDev), compte environ 6 000 étoiles GitHub, et se distribue via l\'App Store d\'Apple (référencée sous le nom "Enchanted Developers Only") ou en compilant soi-même le projet Swift open source. Il n\'existe aucune offre payante, aucun abonnement, ni aucun achat intégré.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 7 juillet 2026 : Enchanted est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **Enchanted est une application de chat native gratuite et open source (Apache 2.0) pour macOS, iOS et visionOS qui se connecte exclusivement à un serveur [Ollama](https://ollama.com) auto-hébergé — sans moteur de modèle intégré et sans prise en charge d\'aucun fournisseur cloud.** Elle est développée et maintenue par Augustinas Malinauskas (GitHub : [gluonfield](https://github.com/gluonfield), anciennement publiée sous le nom d\'utilisateur AugustDev), compte environ 6 000 étoiles GitHub, et se distribue via l\'App Store d\'Apple (référencée sous le nom "Enchanted Developers Only") ou en compilant soi-même le projet Swift open source. Il n\'existe aucune offre payante, aucun abonnement, ni aucun achat intégré.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'Enchanted et combien coûte-t-elle ?',
@@ -825,6 +827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Puis-je utiliser Enchanted sur mon iPhone avec Ollama tournant sur mon Mac ?', a: 'Oui — c\'est l\'un des deux scénarios documentés dans le propre README du projet. Exposez le serveur Ollama de votre Mac avec un outil comme ngrok, puis saisissez l\'URL obtenue comme point de terminaison du serveur dans Enchanted sur votre iPhone.' },
           { q: 'Enchanted est-elle encore maintenue ?', a: 'Le dépôt n\'est pas archivé et son dernier push de code date de juillet 2026, mais il y a eu un écart d\'environ deux ans entre ses releases taguées v1.7.0 (mai 2024) et v1.8.2 (juin 2026). Son propre README pointe aussi désormais vers un projet distinct et plus récent, [Jaz](https://github.com/gluonfield/jaz), présenté comme "la nouvelle itération de ce projet" — vérifiez le périmètre de ce projet avant de présumer qu\'Enchanted continuera de recevoir des mises à jour fréquentes.' },
           { q: 'Enchanted prend-elle en charge les prompts image ou vision ?', a: 'Oui. Elle prend en charge les pièces jointes image pour les modèles multimodaux comme LLaVA, et a ajouté la prise en charge des modèles Llama à capacité vision dans la version v1.8.2 (juin 2026).' },
+          { q: "Quelle est la dernière version de Enchanted ?", a: "La dernière version de Enchanted sur GitHub est la 1.8.2, publiée le 15 juin 2026, selon la [page des Releases du projet](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       sources: {
@@ -857,7 +860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: 'Personas con Mac o iPhone que ya usan Ollama y quieren una interfaz de chat nativa en lugar de una pestaña del navegador',
     primaryTerm: 'Enchanted',
@@ -873,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app nativa de Ollama',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted es una app de chat nativa gratuita y de código abierto (Apache 2.0) para macOS, iOS y visionOS que se conecta exclusivamente a un servidor [Ollama](https://ollama.com) autoalojado — sin motor de modelo integrado y sin soporte para ningún proveedor en la nube.** Está desarrollada y mantenida por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), antes publicada bajo el nombre de usuario AugustDev), tiene alrededor de 6.000 estrellas en GitHub, y se distribuye a través de la App Store de Apple (listada como "Enchanted Developers Only") o compilando tú mismo el proyecto Swift de código abierto. No existe ningún plan de pago, suscripción ni compra dentro de la app.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 7 de julio de 2026: Enchanted lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **Enchanted es una app de chat nativa gratuita y de código abierto (Apache 2.0) para macOS, iOS y visionOS que se conecta exclusivamente a un servidor [Ollama](https://ollama.com) autoalojado — sin motor de modelo integrado y sin soporte para ningún proveedor en la nube.** Está desarrollada y mantenida por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), antes publicada bajo el nombre de usuario AugustDev), tiene alrededor de 6.000 estrellas en GitHub, y se distribuye a través de la App Store de Apple (listada como "Enchanted Developers Only") o compilando tú mismo el proyecto Swift de código abierto. No existe ningún plan de pago, suscripción ni compra dentro de la app.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Enchanted y cuánto cuesta?',
@@ -1107,6 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Puedo usar Enchanted en mi iPhone con Ollama corriendo en mi Mac?', a: 'Sí — es uno de los dos escenarios documentados en el propio README del proyecto. Expón el servidor Ollama de tu Mac con una herramienta como ngrok, y luego introduce la URL resultante como el endpoint del servidor en Enchanted en tu iPhone.' },
           { q: '¿Sigue manteniéndose Enchanted?', a: 'El repositorio no está archivado y su push de código más reciente fue en julio de 2026, pero hubo una brecha de aproximadamente dos años entre sus releases etiquetadas v1.7.0 (mayo de 2024) y v1.8.2 (junio de 2026). Su propio README también apunta ahora a un proyecto separado y más reciente llamado [Jaz](https://github.com/gluonfield/jaz) como "la nueva iteración de este proyecto", así que revisa el alcance de ese proyecto antes de asumir que Enchanted seguirá recibiendo actualizaciones frecuentes.' },
           { q: '¿Enchanted soporta prompts con imagen o visión?', a: 'Sí. Soporta adjuntos de imagen para modelos multimodales como LLaVA, y añadió soporte para los modelos con capacidad de visión de Llama en la versión v1.8.2 (junio de 2026).' },
+          { q: "¿Cuál es la última versión de Enchanted?", a: "La última versión de Enchanted en GitHub es la 1.8.2, publicada el 15 de junio de 2026, según la [página de Releases del proyecto](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       sources: {
@@ -1139,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: 'すでにOllamaを使っていて、ブラウザのタブではなくネイティブなチャットアプリを求めているMacとiPhoneのユーザー',
     primaryTerm: 'Enchanted',
@@ -1155,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ネイティブOllamaチャットアプリ',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchantedは、自前でホストする[Ollama](https://ollama.com)サーバーにのみ接続する、無料でオープンソース（Apache 2.0）のmacOS・iOS・visionOS向けネイティブチャットアプリです — 内蔵のモデルエンジンはなく、クラウドプロバイダーへの対応もありません。** 開発・保守はAugustinas Malinauskas氏によるもので（GitHub：[gluonfield](https://github.com/gluonfield)、以前はAugustDevというユーザー名で公開されていました）、GitHubスターは約6,000。App Store（「Enchanted Developers Only」として掲載）から入手するか、オープンソースのSwiftプロジェクトを自分でビルドすることで利用できます。有料プラン、サブスクリプション、アプリ内課金は一切ありません。',
+    leadAnswerBlock: '⚠️ **2026年7月7日以降更新がありません。Enchantedは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **Enchantedは、自前でホストする[Ollama](https://ollama.com)サーバーにのみ接続する、無料でオープンソース（Apache 2.0）のmacOS・iOS・visionOS向けネイティブチャットアプリです — 内蔵のモデルエンジンはなく、クラウドプロバイダーへの対応もありません。** 開発・保守はAugustinas Malinauskas氏によるもので（GitHub：[gluonfield](https://github.com/gluonfield)、以前はAugustDevというユーザー名で公開されていました）、GitHubスターは約6,000。App Store（「Enchanted Developers Only」として掲載）から入手するか、オープンソースのSwiftプロジェクトを自分でビルドすることで利用できます。有料プラン、サブスクリプション、アプリ内課金は一切ありません。',
     quickAnswerTop: {
       ja: {
         question: 'Enchantedとは何で、いくらかかりますか？',
@@ -1389,6 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Macで動くOllamaに対して、iPhoneでEnchantedを使えますか？', a: 'はい — これはプロジェクト自身のREADMEに記載されている2つの構成のうちの1つです。ngrokのようなツールでMacのOllamaサーバーを公開し、得られたURLをiPhone上のEnchantedのサーバーエンドポイントとして入力してください。' },
           { q: 'Enchantedは今も保守されていますか？', a: 'リポジトリはアーカイブされておらず、直近のコードプッシュは2026年7月ですが、タグ付きリリースのv1.7.0（2024年5月）とv1.8.2（2026年6月）の間には約2年の空白がありました。自身のREADMEも現在、Jazという新しい別プロジェクトを「このプロジェクトの新しいイテレーション」として案内しているため、Enchantedが今後も頻繁に更新され続けると想定する前に、その範囲を確認してください。' },
           { q: 'Enchantedは画像やビジョンプロンプトに対応していますか？', a: 'はい。LLaVAなどのマルチモーダルモデル向けの画像添付に対応しており、v1.8.2リリース（2026年6月）でLlamaのビジョン対応モデルへの対応も追加されました。' },
+          { q: "Enchantedの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2)によれば、GitHub上のEnchantedの最新リリースは1.8.2で、2026年6月15日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       sources: {
@@ -1421,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: '已经在使用 Ollama、希望用原生聊天界面替代浏览器标签页的 Mac 和 iPhone 用户',
     primaryTerm: 'Enchanted',
@@ -1437,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '原生 Ollama 聊天应用',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted 是一款免费、开源（Apache 2.0）的原生聊天应用，适用于 macOS、iOS 和 visionOS，仅连接到自托管的 [Ollama](https://ollama.com) 服务器——没有内置模型引擎，也不支持任何云端提供商。** 它由 Augustinas Malinauskas 开发和维护（GitHub：[gluonfield](https://github.com/gluonfield)，此前以 AugustDev 这个用户名发布），拥有约 6,000 个 GitHub 星标，通过 Apple App Store（列为 "Enchanted Developers Only"）分发，或者你也可以自行编译这个开源 Swift 项目。它没有任何付费层级、订阅或应用内购买。',
+    leadAnswerBlock: '⚠️ **自 2026年7月7日 以来没有更新：Enchanted 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **Enchanted 是一款免费、开源（Apache 2.0）的原生聊天应用，适用于 macOS、iOS 和 visionOS，仅连接到自托管的 [Ollama](https://ollama.com) 服务器——没有内置模型引擎，也不支持任何云端提供商。** 它由 Augustinas Malinauskas 开发和维护（GitHub：[gluonfield](https://github.com/gluonfield)，此前以 AugustDev 这个用户名发布），拥有约 6,000 个 GitHub 星标，通过 Apple App Store（列为 "Enchanted Developers Only"）分发，或者你也可以自行编译这个开源 Swift 项目。它没有任何付费层级、订阅或应用内购买。',
     quickAnswerTop: {
       zh: {
         question: 'Enchanted 是什么，需要多少钱？',
@@ -1671,6 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '我可以在 iPhone 上使用 Enchanted，同时 Ollama 运行在我的 Mac 上吗？', a: '可以——这是项目自身 README 中记录的两种配置方式之一。用 ngrok 之类的工具将你 Mac 上的 Ollama 服务器暴露出来，然后将得到的 URL 作为服务器端点填入 iPhone 上的 Enchanted 中。' },
           { q: 'Enchanted 目前还在维护吗？', a: '该仓库并未被归档，最近一次代码推送是在 2026 年 7 月，但在打标签的发布版本 v1.7.0（2024 年 5 月）和 v1.8.2（2026 年 6 月）之间，曾有约两年的空白期。它自己的 README 目前也将一个名为 [Jaz](https://github.com/gluonfield/jaz) 的独立新项目称为"这个项目的新迭代"，因此在假设 Enchanted 会持续获得频繁更新之前，最好先了解一下那个项目的定位。' },
           { q: 'Enchanted 支持图片或视觉类提示词吗？', a: '支持。它支持为 LLaVA 等多模态模型附加图片，并在 v1.8.2 版本（2026 年 6 月）中新增了对 Llama 具备视觉能力模型的支持。' },
+          { q: "Enchanted的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2)，Enchanted在GitHub上的最新版本为1.8.2，发布于2026年6月15日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
         ],
       },
       sources: {
@@ -1703,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: 'Usuários de Mac e iPhone que já usam o Ollama e querem uma interface de chat nativa em vez de uma aba do navegador',
     primaryTerm: 'Enchanted',
@@ -1719,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app nativo de Ollama',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**O Enchanted é um aplicativo de chat nativo, gratuito e de código aberto (Apache 2.0) para macOS, iOS e visionOS que se conecta exclusivamente a um servidor [Ollama](https://ollama.com) auto-hospedado — sem motor de modelo embutido e sem suporte a nenhum provedor de nuvem.** Ele é desenvolvido e mantido por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), anteriormente publicado sob o nome de usuário AugustDev), tem cerca de 6.000 estrelas no GitHub, e é distribuído pela App Store da Apple (listado como "Enchanted Developers Only") ou compilando você mesmo o projeto Swift de código aberto. Não há plano pago, assinatura ou compra dentro do app de nenhum tipo.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 7 de julho de 2026: o Enchanted está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O Enchanted é um aplicativo de chat nativo, gratuito e de código aberto (Apache 2.0) para macOS, iOS e visionOS que se conecta exclusivamente a um servidor [Ollama](https://ollama.com) auto-hospedado — sem motor de modelo embutido e sem suporte a nenhum provedor de nuvem.** Ele é desenvolvido e mantido por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), anteriormente publicado sob o nome de usuário AugustDev), tem cerca de 6.000 estrelas no GitHub, e é distribuído pela App Store da Apple (listado como "Enchanted Developers Only") ou compilando você mesmo o projeto Swift de código aberto. Não há plano pago, assinatura ou compra dentro do app de nenhum tipo.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Enchanted e quanto custa?',
@@ -1953,6 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Posso usar o Enchanted no meu iPhone com o Ollama rodando no meu Mac?', a: 'Sim — esse é um dos dois cenários documentados no próprio README do projeto. Exponha o servidor Ollama do seu Mac com uma ferramenta como o ngrok, e depois insira a URL resultante como o endpoint do servidor no Enchanted do seu iPhone.' },
           { q: 'O Enchanted ainda é mantido?', a: 'O repositório não está arquivado e seu push de código mais recente foi em julho de 2026, mas houve um intervalo de cerca de dois anos entre as releases marcadas v1.7.0 (maio de 2024) e v1.8.2 (junho de 2026). Seu próprio README também agora aponta para um projeto separado e mais recente chamado [Jaz](https://github.com/gluonfield/jaz) como "a nova iteração deste projeto", então verifique o escopo desse projeto antes de presumir que o Enchanted continuará recebendo atualizações frequentes.' },
           { q: 'O Enchanted suporta prompts com imagem ou visão?', a: 'Sim. Ele suporta anexos de imagem para modelos multimodais como o LLaVA, e adicionou suporte aos modelos com capacidade de visão da Llama na versão v1.8.2 (junho de 2026).' },
+          { q: "Qual é a versão mais recente do Enchanted?", a: "A versão mais recente do Enchanted no GitHub é a 1.8.2, publicada em 15 de junho de 2026, segundo a [página de Releases do projeto](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       sources: {
@@ -1985,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: 'مستخدمو Mac وiPhone الذين يشغّلون Ollama بالفعل ويريدون واجهة محادثة أصلية بدلاً من تبويب متصفح',
     primaryTerm: 'Enchanted',
@@ -2001,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تطبيق Ollama أصلي',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted تطبيق محادثة أصلي مجاني ومفتوح المصدر (Apache 2.0) لأنظمة macOS وiOS وvisionOS، يتصل حصرياً بخادم [Ollama](https://ollama.com) تستضيفه بنفسك — بلا محرك نماذج مدمج وبلا دعم لأي مزوّد سحابي.** طوّره ويصونه Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield)، وكان يُنشر سابقاً باسم المستخدم AugustDev)، ويحمل نحو 6000 نجمة على GitHub، ويُوزَّع عبر متجر تطبيقات آبل (مُدرَج باسم "Enchanted Developers Only") أو عبر بناء مشروع Swift مفتوح المصدر بنفسك. لا توجد أي خطة مدفوعة أو اشتراك أو عملية شراء داخل التطبيق من أي نوع.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 7 يوليو 2026: لم يشهد Enchanted أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Enchanted تطبيق محادثة أصلي مجاني ومفتوح المصدر (Apache 2.0) لأنظمة macOS وiOS وvisionOS، يتصل حصرياً بخادم [Ollama](https://ollama.com) تستضيفه بنفسك — بلا محرك نماذج مدمج وبلا دعم لأي مزوّد سحابي.** طوّره ويصونه Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield)، وكان يُنشر سابقاً باسم المستخدم AugustDev)، ويحمل نحو 6000 نجمة على GitHub، ويُوزَّع عبر متجر تطبيقات آبل (مُدرَج باسم "Enchanted Developers Only") أو عبر بناء مشروع Swift مفتوح المصدر بنفسك. لا توجد أي خطة مدفوعة أو اشتراك أو عملية شراء داخل التطبيق من أي نوع.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Enchanted وكم تكلفته؟',
@@ -2235,6 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يمكنني استخدام Enchanted على iPhone بينما يعمل Ollama على جهاز Mac الخاص بي؟', a: 'نعم — هذا أحد السيناريوهين الموثَّقين في ملف README الخاص بالمشروع. اكشف خادم Ollama الخاص بجهاز Mac باستخدام أداة مثل ngrok، ثم أدخل الرابط الناتج كعنوان نقطة نهاية الخادم في Enchanted على iPhone الخاص بك.' },
           { q: 'هل ما زال Enchanted يحظى بصيانة؟', a: 'المستودع غير مؤرشف وكان آخر دفع للشيفرة فيه في يوليو 2026، لكن كانت هناك فجوة استمرت نحو سنتين بين إصداريه الموسومين v1.7.0 (مايو 2024) وv1.8.2 (يونيو 2026). كما يشير ملف README الخاص به الآن إلى مشروع منفصل وأحدث باسم [Jaz](https://github.com/gluonfield/jaz) باعتباره "التكرار الجديد لهذا المشروع"، لذا تحقّق من نطاق ذلك المشروع قبل افتراض أن Enchanted سيستمر في تلقّي تحديثات متكررة.' },
           { q: 'هل يدعم Enchanted المطالبات بالصور أو الرؤية؟', a: 'نعم. يدعم مرفقات الصور للنماذج متعددة الوسائط مثل LLaVA، وأضاف دعماً لنماذج Llama القادرة على الرؤية في الإصدار v1.8.2 (يونيو 2026).' },
+          { q: "ما أحدث إصدار من Enchanted؟", a: "أحدث إصدار من Enchanted على GitHub هو 1.8.2، نُشر في 15 يونيو 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       sources: {
@@ -2267,7 +2275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-05',
     publishDate: '2026-09-05',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-11',
     educationalLevel: 'Beginner',
     audience: '이미 Ollama를 사용 중이며 브라우저 탭 대신 네이티브 채팅 인터페이스를 원하는 Mac 및 iPhone 사용자',
     primaryTerm: 'Enchanted',
@@ -2283,7 +2291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '네이티브 Ollama 채팅 앱',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted는 직접 호스팅하는 [Ollama](https://ollama.com) 서버에만 연결되는 무료 오픈소스(Apache 2.0) 네이티브 채팅 앱으로, macOS·iOS·visionOS에서 실행됩니다 — 내장 모델 엔진이 없으며 어떤 클라우드 제공업체도 지원하지 않습니다.** Augustinas Malinauskas가 개발 및 유지관리하고 있으며(GitHub: [gluonfield](https://github.com/gluonfield), 이전에는 AugustDev라는 사용자명으로 공개되었습니다), GitHub 스타는 약 6,000개이고, Apple App Store("Enchanted Developers Only"로 등록됨)를 통해 배포되거나 오픈소스 Swift 프로젝트를 직접 빌드하여 사용할 수 있습니다. 유료 요금제, 구독, 인앱 구매는 어떤 형태로도 존재하지 않습니다.',
+    leadAnswerBlock: '⚠️ **2026년 7월 7일 이후 업데이트가 없습니다. Enchanted은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **Enchanted는 직접 호스팅하는 [Ollama](https://ollama.com) 서버에만 연결되는 무료 오픈소스(Apache 2.0) 네이티브 채팅 앱으로, macOS·iOS·visionOS에서 실행됩니다 — 내장 모델 엔진이 없으며 어떤 클라우드 제공업체도 지원하지 않습니다.** Augustinas Malinauskas가 개발 및 유지관리하고 있으며(GitHub: [gluonfield](https://github.com/gluonfield), 이전에는 AugustDev라는 사용자명으로 공개되었습니다), GitHub 스타는 약 6,000개이고, Apple App Store("Enchanted Developers Only"로 등록됨)를 통해 배포되거나 오픈소스 Swift 프로젝트를 직접 빌드하여 사용할 수 있습니다. 유료 요금제, 구독, 인앱 구매는 어떤 형태로도 존재하지 않습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Enchanted는 무엇이고 비용은 얼마입니까?',
@@ -2517,6 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Mac에서 Ollama가 실행되는 동안 iPhone에서 Enchanted를 사용할 수 있나요?', a: '네 — 이는 프로젝트 자체 README에 문서화된 두 가지 구성 중 하나입니다. ngrok 같은 도구로 Mac의 Ollama 서버를 노출한 다음, 그 결과로 얻은 URL을 iPhone의 Enchanted에서 서버 엔드포인트로 입력하세요.' },
           { q: 'Enchanted는 지금도 유지관리되고 있나요?', a: '저장소는 보관 처리되지 않았으며 가장 최근 코드 푸시는 2026년 7월이었지만, 태그된 릴리스 v1.7.0(2024년 5월)과 v1.8.2(2026년 6월) 사이에는 약 2년의 공백이 있었습니다. 자체 README도 현재 Jaz라는 별도의 새로운 프로젝트를 "이 프로젝트의 새로운 반복"이라고 안내하고 있으므로, Enchanted가 앞으로도 빈번한 업데이트를 계속 받을 것이라고 가정하기 전에 그 프로젝트의 범위를 확인하세요.' },
           { q: 'Enchanted는 이미지나 비전 프롬프트를 지원하나요?', a: '네. LLaVA 같은 멀티모달 모델을 위한 이미지 첨부를 지원하며, v1.8.2 릴리스(2026년 6월)에서 Llama의 비전 지원 모델에 대한 지원이 추가되었습니다.' },
+          { q: "Enchanted의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/AugustDev/enchanted/releases/tag/v1.8.2)에 따르면 GitHub의 Enchanted 최신 릴리스는 2026년 6월 15일에 공개된 1.8.2입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       sources: {

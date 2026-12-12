@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, memory: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-11', // GitHub API (newer of latest release 2026-11-04 and last push 2026-11-11), read 2026-11-11
+  lastUpstreamUpdate: '2026-12-11', // GitHub newest activity (release v2.6.11 2026-12-11), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/AtomicBot-ai/Atomic-Chat',
 }

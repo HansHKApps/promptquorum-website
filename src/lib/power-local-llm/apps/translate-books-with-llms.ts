@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-13', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-09', // GitHub newest activity (release v1.7.2 2026-11-27), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/hydropix/TranslateBooksWithLLMs',
 }

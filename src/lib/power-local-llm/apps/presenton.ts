@@ -54,7 +54,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/presenton/presenton/releases',
   },
   verdict: 'Best for people who want an open-source, self-hostable alternative to cloud slide generators and are comfortable choosing and configuring their own model provider; limited by its beta label, a Windows installer missing from the 0.9.x releases, privacy that depends on the provider you pick, and output quality and speed PromptQuorum could not check.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-22', // newest default-branch commit (GitHub API, read 2026-10-24); latest desktop release electron-v0.9.11-beta published 2026-09-21
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-11', // GitHub newest activity (release electron-v0.9.12-beta 2026-10-26), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/presenton/presenton/commits/main',
 }

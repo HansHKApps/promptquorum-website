@@ -35,6 +35,6 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'pearai-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2025-05-20', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2025-05-20', // GitHub newest activity (release v1.8.9-Linux 2025-05-02), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/trypear/pearai-app',
 }

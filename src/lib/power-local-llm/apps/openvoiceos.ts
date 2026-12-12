@@ -55,7 +55,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/OpenVoiceOS/ovos-installer/releases/tag/v11.0.0',
   },
   verdict: 'Best for tinkerers who want an open, Mycroft-descended voice assistant they can run on a Raspberry Pi or Linux box and extend with skills; limited by a default speech recogniser that needs internet, a terminal-based install, no listed languages on the sources checked, and quality and latency PromptQuorum could not test.',
-  lastVerifiedDate: '2026-11-01',
-  lastUpstreamUpdate: '2026-11-01', // GitHub API: OpenVoiceOS/ovos-installer pushed_at 2026-11-01 (ovos-core pushed 2026-10-27), read 2026-11-01
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-09', // GitHub newest activity (release 2.1.1 2025-11-05), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/OpenVoiceOS/ovos-installer',
 }

@@ -9,3 +9,22 @@
 - ⚠️ **Sem atualizações desde 8 de agosto de 2025: o web-search-mcp está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O web-search-mcp é um servidor Model Context Protocol (MCP) gratuito, de código aberto e auto-hospedado que dá a um LLM lo
 - ⚠️ **لا تحديث منذ 8 أغسطس 2025: لم يشهد web-search-mcp أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **web-search-mcp هو خادم Model Context Protocol (MCP) مجاني ومفتوح المصدر وذاتي الاستضافة، يمنح نموذج LLM محلياً في عميل مثل LM Studio أو LibreChat أداة
 - ⚠️ **2025년 8월 8일 이후 업데이트가 없습니다. web-search-mcp은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **web-search-mcp는 LM Studio나 LibreChat 같은 클라이언트의 로컬 LLM에 검색 API 키 없이도 작동하는 웹 검색 도구를 제공하는, 무료이며 오픈소스이고 자체 호스팅되는 Model Context Protocol(MCP) 서버입니다.** 사용자의 컴퓨터에서 작은 Node.js 프로세스로 실행되지만, 실행되는 
+
+## 2026-12-12 (vs HEAD~1)
+- What is the latest version of web-search-mcp?
+- The latest release of web-search-mcp on GitHub is 0.3.2, published on 7 August 2025, according to the [project Releases page](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2) (checked 12 December 2026). PromptQuorum has not tested this version.
+- Was ist die neueste Version von web-search-mcp?
+- Die neueste Version von web-search-mcp auf GitHub ist 0.3.2, veröffentlicht am 7. August 2025, laut der [Releases-Seite des Projekts](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet.
+- Quelle est la dernière version de web-search-mcp ?
+- La dernière version de web-search-mcp sur GitHub est la 0.3.2, publiée le 7 août 2025, selon la [page des Releases du projet](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version.
+- web-search-mcpの最新バージョンは何ですか？
+- プロジェクトの[Releasesページ](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2)によれば、GitHub上のweb-search-mcpの最新リリースは0.3.2で、2025年8月7日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。
+- 根据项目的[Releases页面](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2)，web-search-mcp在GitHub上的最新版本为0.3.2，发布于2025年8月7日（2026年12月12日核对）。PromptQuorum未测试此版本。
+- ¿Cuál es la última versión de web-search-mcp?
+- La última versión de web-search-mcp en GitHub es la 0.3.2, publicada el 7 de agosto de 2025, según la [página de Releases del proyecto](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión.
+- Qual é a versão mais recente do web-search-mcp?
+- A versão mais recente do web-search-mcp no GitHub é a 0.3.2, publicada em 7 de agosto de 2025, segundo a [página de Releases do projeto](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão.
+- ما أحدث إصدار من web-search-mcp؟
+- أحدث إصدار من web-search-mcp على GitHub هو 0.3.2، نُشر في 7 أغسطس 2025، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
+- web-search-mcp의 최신 버전은 무엇인가요?
+- 프로젝트의 [Releases 페이지](https://github.com/mrkrsl/web-search-mcp/releases/tag/v0.3.2)에 따르면 GitHub의 web-search-mcp 최신 릴리스는 2025년 8월 7일에 공개된 0.3.2입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.

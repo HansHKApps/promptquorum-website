@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-09-20', version: 'v2.2.1', versionSourceUrl: 'https://github.com/modelscope/FunClip/releases/tag/v2.2.1' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { speakerLabels: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-08', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-08', // GitHub newest activity (release v2.2.1 2026-09-01), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/modelscope/FunClip',
 }

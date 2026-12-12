@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { multiAgent: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-01-21', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-01-21', // GitHub newest activity (release v0.8.1 2024-04-22), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/FoundationAgents/MetaGPT',
 }
