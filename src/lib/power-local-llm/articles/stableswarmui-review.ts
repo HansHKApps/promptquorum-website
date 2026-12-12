@@ -115,7 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The project was first published under the Stability AI GitHub organization as "StableSwarmUI," developed primarily by Alex "mcmonkey" Goodwin.** Public release notes and discussion threads on the original [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) repository document its early feature announcements while it carried Stability AI\'s name and copyright.',
           'In June 2024, Stability AI stopped maintaining StableSwarmUI. Rather than the project going dormant, mcmonkey took it independent, publishing a "Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI" and renaming the project to "SwarmUI" at a new repository, [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI). Existing installs could migrate by updating and running a provided migration script (`migrate-windows.bat` on Windows, or manually repointing the Git remote to `mcmonkeyprojects/SwarmUI` on Linux/Mac).',
-          '**As of this review (2026-09-06), SwarmUI has no ongoing affiliation with Stability AI** — it is maintained independently by mcmonkey and community contributors, under the MIT License, with copyright attributed to "Alex \'mcmonkey\' Goodwin" for the 2024–2026 period covered by the current license file. The original Stability-AI/StableSwarmUI repository is no longer the actively developed codebase; the current, maintained project lives at mcmonkeyprojects/SwarmUI.',
+          '**SwarmUI has no ongoing affiliation with Stability AI** — it is maintained independently by mcmonkey and community contributors, under the MIT License, with copyright attributed to "Alex \'mcmonkey\' Goodwin" for the 2024–2026 period covered by the current license file. The original Stability-AI/StableSwarmUI repository is no longer the actively developed codebase; the current, maintained project lives at mcmonkeyprojects/SwarmUI.',
           '**Why this article keeps the slug "stableswarmui-review" despite the rename:** readers searching for the tool by its original, better-known name still land here — the article body and title use the current, correct name "SwarmUI" throughout, and this section states the rename plainly so no one is misled about who maintains the project today.',
         ],
       },
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is SwarmUI still made or maintained by Stability AI?',
-            a: 'No, as of this review (2026-09-06). Stability AI originally released the project as StableSwarmUI but stopped maintaining it; the original developer took it fully independent in June 2024. There is no ongoing Stability AI involvement in SwarmUI\'s current development.',
+            a: 'No. Stability AI originally released the project as StableSwarmUI but stopped maintaining it; the original developer took it fully independent in June 2024. There is no ongoing Stability AI involvement in SwarmUI\'s current development.',
           },
           {
             q: 'Does SwarmUI use ComfyUI, or is it a separate image-generation engine?',
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Das Projekt wurde zunächst unter der Stability-AI-GitHub-Organisation als „StableSwarmUI" veröffentlicht, primär entwickelt von Alex „mcmonkey" Goodwin.** Öffentliche Release-Notizen und Diskussions-Threads im ursprünglichen Repository [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) dokumentieren frühe Feature-Ankündigungen aus der Zeit, als es noch Name und Urheberrecht von Stability AI trug.',
           'Im Juni 2024 stellte Stability AI die Pflege von StableSwarmUI ein. Statt das Projekt einschlafen zu lassen, machte mcmonkey es unabhängig, veröffentlichte einen „Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI" und benannte das Projekt in „SwarmUI" um, mit neuem Repository unter [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI). Bestehende Installationen konnten migrieren, indem sie aktualisiert und ein bereitgestelltes Migrationsskript ausgeführt wurde (`migrate-windows.bat` unter Windows, oder manuelles Umbiegen der Git-Remote auf `mcmonkeyprojects/SwarmUI` unter Linux/Mac).',
-          '**Zum Zeitpunkt dieser Rezension (2026-09-06) besteht keine laufende Zugehörigkeit von SwarmUI zu Stability AI** — es wird unabhängig von mcmonkey und Community-Mitwirkenden unter der MIT-Lizenz gepflegt, mit Urheberrechtszuordnung an „Alex \'mcmonkey\' Goodwin" für den Zeitraum 2024–2026, den die aktuelle Lizenzdatei abdeckt. Das ursprüngliche Repository Stability-AI/StableSwarmUI ist nicht mehr die aktiv entwickelte Codebasis; das aktuelle, gepflegte Projekt liegt bei mcmonkeyprojects/SwarmUI.',
+          '**Es besteht keine laufende Zugehörigkeit von SwarmUI zu Stability AI** — es wird unabhängig von mcmonkey und Community-Mitwirkenden unter der MIT-Lizenz gepflegt, mit Urheberrechtszuordnung an „Alex \'mcmonkey\' Goodwin" für den Zeitraum 2024–2026, den die aktuelle Lizenzdatei abdeckt. Das ursprüngliche Repository Stability-AI/StableSwarmUI ist nicht mehr die aktiv entwickelte Codebasis; das aktuelle, gepflegte Projekt liegt bei mcmonkeyprojects/SwarmUI.',
           '**Warum dieser Artikel den Slug „stableswarmui-review" trotz der Umbenennung behält:** Leser, die das Tool unter seinem ursprünglichen, bekannteren Namen suchen, landen weiterhin hier — Artikeltext und Titel verwenden durchgängig den aktuellen, korrekten Namen „SwarmUI", und dieser Abschnitt legt die Umbenennung klar dar, damit niemand über die heutige Projektpflege getäuscht wird.',
         ],
       },
@@ -639,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wird SwarmUI noch von Stability AI entwickelt oder gepflegt?',
-            a: 'Nein, Stand dieser Rezension (2026-09-06). Stability AI veröffentlichte das Projekt ursprünglich als StableSwarmUI, stellte die Pflege aber ein; der ursprüngliche Entwickler machte es im Juni 2024 vollständig unabhängig. Es gibt keine laufende Beteiligung von Stability AI an der heutigen Entwicklung von SwarmUI.',
+            a: 'Nein. Stability AI veröffentlichte das Projekt ursprünglich als StableSwarmUI, stellte die Pflege aber ein; der ursprüngliche Entwickler machte es im Juni 2024 vollständig unabhängig. Es gibt keine laufende Beteiligung von Stability AI an der heutigen Entwicklung von SwarmUI.',
           },
           {
             q: 'Nutzt SwarmUI ComfyUI, oder ist es eine eigenständige Bildgenerierungs-Engine?',
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**El proyecto se publicó originalmente bajo la organización de GitHub de Stability AI como "StableSwarmUI", desarrollado principalmente por Alex "mcmonkey" Goodwin.** Las notas de lanzamiento públicas y los hilos de discusión en el repositorio original [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) documentan sus primeros anuncios de funciones mientras llevaba el nombre y los derechos de autor de Stability AI.',
           'En junio de 2024, Stability AI dejó de mantener StableSwarmUI. En lugar de que el proyecto quedara inactivo, mcmonkey lo hizo independiente, publicando una "Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI" y renombrando el proyecto a "SwarmUI" en un nuevo repositorio, [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI). Las instalaciones existentes podían migrar actualizando y ejecutando un script de migración proporcionado (`migrate-windows.bat` en Windows, o redirigiendo manualmente el remoto de Git a `mcmonkeyprojects/SwarmUI` en Linux/Mac).',
-          '**A la fecha de esta reseña (2026-09-06), SwarmUI no tiene afiliación continua con Stability AI** — es mantenido de forma independiente por mcmonkey y colaboradores de la comunidad, bajo la licencia MIT, con derechos de autor atribuidos a "Alex \'mcmonkey\' Goodwin" para el período 2024–2026 que cubre el archivo de licencia actual. El repositorio original Stability-AI/StableSwarmUI ya no es la base de código en desarrollo activo; el proyecto actual y mantenido vive en mcmonkeyprojects/SwarmUI.',
+          '**SwarmUI no tiene afiliación continua con Stability AI** — es mantenido de forma independiente por mcmonkey y colaboradores de la comunidad, bajo la licencia MIT, con derechos de autor atribuidos a "Alex \'mcmonkey\' Goodwin" para el período 2024–2026 que cubre el archivo de licencia actual. El repositorio original Stability-AI/StableSwarmUI ya no es la base de código en desarrollo activo; el proyecto actual y mantenido vive en mcmonkeyprojects/SwarmUI.',
           '**Por qué este artículo conserva el slug "stableswarmui-review" a pesar del cambio de nombre:** los lectores que buscan la herramienta por su nombre original, más conocido, siguen llegando aquí — el cuerpo del artículo y el título usan el nombre actual y correcto, "SwarmUI", en todo momento, y esta sección expone el cambio de nombre con claridad para que nadie se confunda sobre quién mantiene el proyecto hoy.',
         ],
       },
@@ -984,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Sigue SwarmUI siendo hecho o mantenido por Stability AI?',
-            a: 'No, a la fecha de esta reseña (2026-09-06). Stability AI publicó originalmente el proyecto como StableSwarmUI pero dejó de mantenerlo; el desarrollador original lo volvió totalmente independiente en junio de 2024. No hay participación continua de Stability AI en el desarrollo actual de SwarmUI.',
+            a: 'No. Stability AI publicó originalmente el proyecto como StableSwarmUI pero dejó de mantenerlo; el desarrollador original lo volvió totalmente independiente en junio de 2024. No hay participación continua de Stability AI en el desarrollo actual de SwarmUI.',
           },
           {
             q: '¿SwarmUI usa ComfyUI, o es un motor de generación de imágenes separado?',
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Le projet a d\'abord été publié sous l\'organisation GitHub de Stability AI sous le nom « StableSwarmUI », développé principalement par Alex « mcmonkey » Goodwin.** Les notes de version publiques et les fils de discussion sur le dépôt d\'origine [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) documentent ses premières annonces de fonctionnalités alors qu\'il portait le nom et le droit d\'auteur de Stability AI.',
           'En juin 2024, Stability AI a cessé de maintenir StableSwarmUI. Plutôt que de laisser le projet s\'éteindre, mcmonkey l\'a rendu indépendant, publiant un « Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI » et renommant le projet en « SwarmUI » sur un nouveau dépôt, [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI). Les installations existantes pouvaient migrer en effectuant une mise à jour puis en exécutant un script de migration fourni (`migrate-windows.bat` sous Windows, ou en repointant manuellement la remote Git vers `mcmonkeyprojects/SwarmUI` sous Linux/Mac).',
-          '**À la date de cet avis (06/09/2026), SwarmUI n\'a plus aucune affiliation continue avec Stability AI** — il est maintenu de manière indépendante par mcmonkey et des contributeurs de la communauté, sous licence MIT, avec un droit d\'auteur attribué à « Alex \'mcmonkey\' Goodwin » pour la période 2024-2026 couverte par le fichier de licence actuel. Le dépôt d\'origine Stability-AI/StableSwarmUI n\'est plus la base de code activement développée ; le projet actuel et maintenu se trouve chez mcmonkeyprojects/SwarmUI.',
+          '**SwarmUI n\'a plus aucune affiliation continue avec Stability AI** — il est maintenu de manière indépendante par mcmonkey et des contributeurs de la communauté, sous licence MIT, avec un droit d\'auteur attribué à « Alex \'mcmonkey\' Goodwin » pour la période 2024-2026 couverte par le fichier de licence actuel. Le dépôt d\'origine Stability-AI/StableSwarmUI n\'est plus la base de code activement développée ; le projet actuel et maintenu se trouve chez mcmonkeyprojects/SwarmUI.',
           '**Pourquoi cet article conserve le slug « stableswarmui-review » malgré le changement de nom :** les lecteurs qui recherchent l\'outil sous son nom d\'origine, plus connu, arrivent toujours ici — le corps de l\'article et le titre utilisent systématiquement le nom actuel et correct « SwarmUI », et cette section expose clairement le changement de nom afin que personne ne se méprenne sur qui maintient le projet aujourd\'hui.',
         ],
       },
@@ -1329,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'SwarmUI est-il toujours développé ou maintenu par Stability AI ?',
-            a: 'Non, à la date de cet avis (06/09/2026). Stability AI a initialement publié le projet sous le nom StableSwarmUI mais a cessé de le maintenir ; le développeur d\'origine l\'a rendu totalement indépendant en juin 2024. Il n\'y a aucune implication continue de Stability AI dans le développement actuel de SwarmUI.',
+            a: 'Non. Stability AI a initialement publié le projet sous le nom StableSwarmUI mais a cessé de le maintenir ; le développeur d\'origine l\'a rendu totalement indépendant en juin 2024. Il n\'y a aucune implication continue de Stability AI dans le développement actuel de SwarmUI.',
           },
           {
             q: 'SwarmUI utilise-t-il ComfyUI, ou s\'agit-il d\'un moteur de génération d\'images distinct ?',
@@ -1495,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**このプロジェクトは当初、Alex「mcmonkey」Goodwin氏を主な開発者として、Stability AIのGitHub組織のもとで「StableSwarmUI」として公開されました。** 元のリポジトリ[Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)の公開リリースノートやディスカッションスレッドには、Stability AIの名称と著作権を冠していた当時の初期の機能発表が記録されています。',
           '2024年6月、Stability AIはStableSwarmUIのメンテナンスを停止しました。プロジェクトを休止させる代わりに、mcmonkey氏はそれを独立させ、「Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI」を公開し、新しいリポジトリ[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)でプロジェクト名を「SwarmUI」に変更しました。既存のインストールは、更新して提供された移行スクリプトを実行することで移行できました(Windowsでは`migrate-windows.bat`、Linux/Macでは手動でGitリモートを`mcmonkeyprojects/SwarmUI`に向け直す方法)。',
-          '**本レビュー執筆時点(2026-09-06)で、SwarmUIはStability AIとの継続的な提携関係を持っていません** — mcmonkey氏とコミュニティの貢献者によって独立して維持されており、ライセンスはMITで、現在のライセンスファイルが対象とする2024〜2026年の期間について著作権は「Alex \'mcmonkey\' Goodwin」に帰属しています。元のStability-AI/StableSwarmUIリポジトリはもはや積極的に開発されているコードベースではなく、現在維持されているプロジェクトはmcmonkeyprojects/SwarmUIにあります。',
+          '**SwarmUIはStability AIとの継続的な提携関係を持っていません** — mcmonkey氏とコミュニティの貢献者によって独立して維持されており、ライセンスはMITで、現在のライセンスファイルが対象とする2024〜2026年の期間について著作権は「Alex \'mcmonkey\' Goodwin」に帰属しています。元のStability-AI/StableSwarmUIリポジトリはもはや積極的に開発されているコードベースではなく、現在維持されているプロジェクトはmcmonkeyprojects/SwarmUIにあります。',
           '**改名後もこの記事がスラッグ「stableswarmui-review」を維持している理由:** 元のより知られた名称でこのツールを検索する読者は今もこのページにたどり着きます — 記事本文とタイトルは一貫して現在の正しい名称「SwarmUI」を使用しており、このセクションで改名の経緯を明確に述べることで、現在誰がこのプロジェクトを維持しているかについて誤解が生じないようにしています。',
         ],
       },
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'SwarmUIは今もStability AIによって開発・維持されていますか?',
-            a: '本レビュー時点(2026-09-06)ではいいえです。Stability AIはもともとこのプロジェクトをStableSwarmUIとして公開しましたが、メンテナンスを停止しました。元の開発者は2024年6月に完全に独立させました。現在のSwarmUIの開発にStability AIの継続的な関与はありません。',
+            a: 'いいえ。Stability AIはもともとこのプロジェクトをStableSwarmUIとして公開しましたが、メンテナンスを停止しました。元の開発者は2024年6月に完全に独立させました。現在のSwarmUIの開発にStability AIの継続的な関与はありません。',
           },
           {
             q: 'SwarmUIはComfyUIを使用していますか、それとも独立した画像生成エンジンですか?',
@@ -1840,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O projeto foi publicado inicialmente sob a organização GitHub da Stability AI como "StableSwarmUI", desenvolvido principalmente por Alex "mcmonkey" Goodwin.** Notas de lançamento públicas e tópicos de discussão no repositório original [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) documentam seus primeiros anúncios de recursos enquanto carregava o nome e os direitos autorais da Stability AI.',
           'Em junho de 2024, a Stability AI parou de manter o StableSwarmUI. Em vez de deixar o projeto ficar inativo, mcmonkey o tornou independente, publicando um "Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI" e renomeando o projeto para "SwarmUI" em um novo repositório, [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI). Instalações existentes podiam migrar atualizando e executando um script de migração fornecido (`migrate-windows.bat` no Windows, ou redirecionando manualmente o remote do Git para `mcmonkeyprojects/SwarmUI` no Linux/Mac).',
-          '**Na data desta análise (06/09/2026), o SwarmUI não tem afiliação contínua com a Stability AI** — é mantido de forma independente por mcmonkey e colaboradores da comunidade, sob a licença MIT, com direitos autorais atribuídos a "Alex \'mcmonkey\' Goodwin" para o período de 2024–2026 coberto pelo arquivo de licença atual. O repositório original Stability-AI/StableSwarmUI não é mais a base de código em desenvolvimento ativo; o projeto atual e mantido está em mcmonkeyprojects/SwarmUI.',
+          '**O SwarmUI não tem afiliação contínua com a Stability AI** — é mantido de forma independente por mcmonkey e colaboradores da comunidade, sob a licença MIT, com direitos autorais atribuídos a "Alex \'mcmonkey\' Goodwin" para o período de 2024–2026 coberto pelo arquivo de licença atual. O repositório original Stability-AI/StableSwarmUI não é mais a base de código em desenvolvimento ativo; o projeto atual e mantido está em mcmonkeyprojects/SwarmUI.',
           '**Por que este artigo mantém o slug "stableswarmui-review" apesar da mudança de nome:** leitores que buscam a ferramenta pelo nome original, mais conhecido, ainda chegam aqui — o corpo do artigo e o título usam o nome atual e correto, "SwarmUI", em todo o texto, e esta seção explica a mudança de nome com clareza para que ninguém seja induzido a erro sobre quem mantém o projeto hoje.',
         ],
       },
@@ -2019,7 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O SwarmUI ainda é feito ou mantido pela Stability AI?',
-            a: 'Não, até a data desta análise (06/09/2026). A Stability AI lançou originalmente o projeto como StableSwarmUI, mas parou de mantê-lo; o desenvolvedor original o tornou totalmente independente em junho de 2024. Não há envolvimento contínuo da Stability AI no desenvolvimento atual do SwarmUI.',
+            a: 'Não. A Stability AI lançou originalmente o projeto como StableSwarmUI, mas parou de mantê-lo; o desenvolvedor original o tornou totalmente independente em junho de 2024. Não há envolvimento contínuo da Stability AI no desenvolvimento atual do SwarmUI.',
           },
           {
             q: 'O SwarmUI usa o ComfyUI, ou é um mecanismo de geração de imagens separado?',
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**نُشر المشروع في البداية تحت منظمة GitHub الخاصة بـ Stability AI باسم "StableSwarmUI"، وطوّره بشكل أساسي Alex "mcmonkey" Goodwin.** توثّق ملاحظات الإصدار العامة وخيوط النقاش على المستودع الأصلي [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) إعلانات الميزات المبكرة عندما كان يحمل اسم Stability AI وحقوق نشرها.',
           'في يونيو 2024، توقفت Stability AI عن صيانة StableSwarmUI. وبدلاً من ترك المشروع خاملاً، جعله mcmonkey مستقلًا، ونشر "Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI" وأعاد تسمية المشروع إلى "SwarmUI" في مستودع جديد، [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI). يمكن للتثبيتات الحالية الترحيل عن طريق التحديث وتشغيل نص برمجي للترحيل مُقدَّم (`migrate-windows.bat` على Windows، أو إعادة توجيه الأصل البعيد لـ Git يدويًا إلى `mcmonkeyprojects/SwarmUI` على Linux/Mac).',
-          '**حتى تاريخ هذه المراجعة (2026-09-06)، لا يوجد لدى SwarmUI أي انتماء مستمر إلى Stability AI** — إذ يتم صيانته بشكل مستقل من قبل mcmonkey ومساهمي المجتمع، بموجب ترخيص MIT، مع نسبة حقوق النشر إلى "Alex \'mcmonkey\' Goodwin" للفترة 2024-2026 التي يغطيها ملف الترخيص الحالي. المستودع الأصلي Stability-AI/StableSwarmUI لم يعد قاعدة الكود قيد التطوير النشط؛ المشروع الحالي والمُصان موجود في mcmonkeyprojects/SwarmUI.',
+          '**لا يوجد لدى SwarmUI أي انتماء مستمر إلى Stability AI** — إذ يتم صيانته بشكل مستقل من قبل mcmonkey ومساهمي المجتمع، بموجب ترخيص MIT، مع نسبة حقوق النشر إلى "Alex \'mcmonkey\' Goodwin" للفترة 2024-2026 التي يغطيها ملف الترخيص الحالي. المستودع الأصلي Stability-AI/StableSwarmUI لم يعد قاعدة الكود قيد التطوير النشط؛ المشروع الحالي والمُصان موجود في mcmonkeyprojects/SwarmUI.',
           '**لماذا يحتفظ هذا المقال بالرابط الثابت "stableswarmui-review" رغم تغيير الاسم:** لا يزال القراء الذين يبحثون عن الأداة باسمها الأصلي الأكثر شهرة يصلون إلى هنا — يستخدم نص المقال وعنوانه الاسم الحالي والصحيح "SwarmUI" في كل مكان، ويوضح هذا القسم تغيير الاسم بوضوح حتى لا يُضلَّل أحد بشأن من يصون المشروع اليوم.',
         ],
       },
@@ -2364,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ما زالت Stability AI تصنع أو تصون SwarmUI؟',
-            a: 'لا، حتى تاريخ هذه المراجعة (2026-09-06). أصدرت Stability AI المشروع في الأصل باسم StableSwarmUI لكنها توقفت عن صيانته؛ جعله المطوّر الأصلي مستقلًا تمامًا في يونيو 2024. لا توجد مشاركة مستمرة من Stability AI في تطوير SwarmUI الحالي.',
+            a: 'لا. أصدرت Stability AI المشروع في الأصل باسم StableSwarmUI لكنها توقفت عن صيانته؛ جعله المطوّر الأصلي مستقلًا تمامًا في يونيو 2024. لا توجد مشاركة مستمرة من Stability AI في تطوير SwarmUI الحالي.',
           },
           {
             q: 'هل يستخدم SwarmUI ComfyUI، أم أنه محرك توليد صور منفصل؟',
@@ -2530,7 +2530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**该项目最初以"StableSwarmUI"之名发布在Stability AI的GitHub组织下,主要由Alex "mcmonkey" Goodwin开发。** 原始仓库[Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)上公开的发布说明和讨论帖记录了它在挂靠Stability AI名称与版权期间的早期功能公告。',
           '2024年6月,Stability AI停止维护StableSwarmUI。mcmonkey没有让项目就此闲置,而是使其独立,发布了一份《Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI》(从Stability的StableSwarmUI迁移到独立SwarmUI的指南),并在新仓库[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)下将项目更名为"SwarmUI"。现有安装可通过更新并运行官方提供的迁移脚本完成迁移(Windows上为`migrate-windows.bat`,或在Linux/Mac上手动将Git远程地址指向`mcmonkeyprojects/SwarmUI`)。',
-          '**截至本评测撰写时(2026-09-06),SwarmUI与Stability AI之间不存在任何持续的隶属关系**——它由mcmonkey及社区贡献者独立维护,采用MIT许可证,当前许可证文件所涵盖的2024至2026年期间的版权归属于"Alex \'mcmonkey\' Goodwin"。原始的Stability-AI/StableSwarmUI仓库已不再是积极开发的代码库;当前维护的项目位于mcmonkeyprojects/SwarmUI。',
+          '**SwarmUI与Stability AI之间不存在任何持续的隶属关系**——它由mcmonkey及社区贡献者独立维护,采用MIT许可证,当前许可证文件所涵盖的2024至2026年期间的版权归属于"Alex \'mcmonkey\' Goodwin"。原始的Stability-AI/StableSwarmUI仓库已不再是积极开发的代码库;当前维护的项目位于mcmonkeyprojects/SwarmUI。',
           '**为什么本文在改名后仍保留"stableswarmui-review"这个网址标识:** 那些以更知名的原始名称搜索这款工具的读者,依然会来到这个页面——正文和标题始终使用当前正确的名称"SwarmUI",本节也明确说明了改名的来龙去脉,以免任何人对当前项目的维护者产生误解。',
         ],
       },
@@ -2709,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'SwarmUI现在还是由Stability AI开发或维护的吗?',
-            a: '截至本评测撰写时(2026-09-06)并非如此。Stability AI最初以StableSwarmUI之名发布了该项目,但后来停止了维护;原开发者在2024年6月使其完全独立。Stability AI目前并未持续参与SwarmUI的开发。',
+            a: '并非如此。Stability AI最初以StableSwarmUI之名发布了该项目,但后来停止了维护;原开发者在2024年6月使其完全独立。Stability AI目前并未持续参与SwarmUI的开发。',
           },
           {
             q: 'SwarmUI是使用ComfyUI,还是一个独立的图像生成引擎?',
@@ -2875,7 +2875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**이 프로젝트는 처음에 Stability AI의 GitHub 조직 산하에서 "StableSwarmUI"라는 이름으로 공개되었으며, 주로 Alex "mcmonkey" Goodwin이 개발했습니다.** 원래 저장소인 [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)에 공개된 릴리스 노트와 토론 스레드는 Stability AI의 이름과 저작권을 달고 있던 초기 기능 발표 내용을 기록하고 있습니다.',
           '2024년 6월, Stability AI는 StableSwarmUI 유지관리를 중단했습니다. 프로젝트를 방치하는 대신 mcmonkey는 이를 독립시켜 "Migration Guide From Stability\'s StableSwarmUI to independent SwarmUI"(Stability의 StableSwarmUI에서 독립 SwarmUI로의 마이그레이션 가이드)를 공개하고, 새 저장소 [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)에서 프로젝트 이름을 "SwarmUI"로 변경했습니다. 기존 설치 환경은 업데이트 후 제공된 마이그레이션 스크립트를 실행하여 이전할 수 있었습니다(Windows에서는 `migrate-windows.bat`, 또는 Linux/Mac에서 Git 원격 저장소를 `mcmonkeyprojects/SwarmUI`로 수동 변경).',
-          '**이 리뷰 작성 시점(2026-09-06) 기준으로, SwarmUI는 Stability AI와 지속적인 제휴 관계가 없습니다** — mcmonkey와 커뮤니티 기여자들이 독립적으로 유지관리하고 있으며, 라이선스는 MIT이고, 현재 라이선스 파일이 다루는 2024~2026년 기간에 대한 저작권은 "Alex \'mcmonkey\' Goodwin"에게 귀속됩니다. 원래의 Stability-AI/StableSwarmUI 저장소는 더 이상 활발히 개발되는 코드베이스가 아니며, 현재 유지관리되는 프로젝트는 mcmonkeyprojects/SwarmUI에 있습니다.',
+          '**SwarmUI는 Stability AI와 지속적인 제휴 관계가 없습니다** — mcmonkey와 커뮤니티 기여자들이 독립적으로 유지관리하고 있으며, 라이선스는 MIT이고, 현재 라이선스 파일이 다루는 2024~2026년 기간에 대한 저작권은 "Alex \'mcmonkey\' Goodwin"에게 귀속됩니다. 원래의 Stability-AI/StableSwarmUI 저장소는 더 이상 활발히 개발되는 코드베이스가 아니며, 현재 유지관리되는 프로젝트는 mcmonkeyprojects/SwarmUI에 있습니다.',
           '**개명 이후에도 이 글이 "stableswarmui-review"라는 슬러그를 유지하는 이유:** 더 잘 알려진 원래 이름으로 이 도구를 검색하는 독자들도 여전히 이 페이지로 오게 됩니다 — 본문과 제목은 처음부터 끝까지 현재의 올바른 이름인 "SwarmUI"를 사용하며, 이 섹션에서 개명 사실을 명확히 밝혀 오늘날 누가 이 프로젝트를 유지관리하는지에 대해 누구도 오해하지 않도록 합니다.',
         ],
       },
@@ -3054,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'SwarmUI는 지금도 Stability AI가 만들거나 유지관리하고 있습니까?',
-            a: '이 리뷰 작성 시점(2026-09-06) 기준으로는 아닙니다. Stability AI는 원래 이 프로젝트를 StableSwarmUI라는 이름으로 출시했지만 유지관리를 중단했으며, 원 개발자가 2024년 6월 이를 완전히 독립시켰습니다. 현재 SwarmUI 개발에 Stability AI의 지속적인 관여는 없습니다.',
+            a: '아닙니다. Stability AI는 원래 이 프로젝트를 StableSwarmUI라는 이름으로 출시했지만 유지관리를 중단했으며, 원 개발자가 2024년 6월 이를 완전히 독립시켰습니다. 현재 SwarmUI 개발에 Stability AI의 지속적인 관여는 없습니다.',
           },
           {
             q: 'SwarmUI는 ComfyUI를 사용합니까, 아니면 별도의 이미지 생성 엔진입니까?',

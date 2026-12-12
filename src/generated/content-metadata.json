@@ -1583,7 +1583,7 @@
       "images": []
     },
     "multimodal-local-llms": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -6853,7 +6853,7 @@
       ]
     },
     "local-whisper-stt-comparison": {
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-12",
       "lastFactChecked": "2026-11-02",
       "publishDate": "2026-05-14",
       "hasSections": true,

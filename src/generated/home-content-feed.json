@@ -8725,7 +8725,7 @@
     "title": "Atualizações de modelos LLM locais 2026: Todos os grandes lançamentos open-weight do ano",
     "excerpt": "Atualizações de modelos LLM locais 2026: todos os grandes lançamentos open-weight com especificações, benchmarks MMLU e disponibilidade no Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/local-llm-model-updates-2026",
     "cluster": "local-llms"
   },
@@ -12073,7 +12073,7 @@
     "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
     "excerpt": "Best local vision models 2026: LLaVA, Qwen-VL, and Llama 3.2 Vision compared for OCR, image analysis, and visual Q&A — no cloud APIs needed.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/multimodal-local-llms",
     "cluster": "local-llms"
   },
@@ -24871,7 +24871,7 @@
     "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
     "excerpt": "faster-whisper is up to 4x faster than OpenAI Whisper; whisper.cpp adds Apple Metal. CPU vs GPU timings, VRAM and WER from published benchmarks.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24880,7 +24880,7 @@
     "title": "Whisper.cpp vs faster-whisper 2026: Lokale STT-Benchmarks, Setup & GPU-Beschleunigung",
     "excerpt": "faster-whisper ist bis zu 4x schneller als OpenAI Whisper, whisper.cpp bringt Apple Metal mit. CPU- vs. GPU-Zeiten, VRAM und WER aus Benchmarks.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24889,7 +24889,7 @@
     "title": "Whisper.cpp vs faster-whisper 2026 : Benchmarks STT local, configuration & accélération GPU",
     "excerpt": "faster-whisper est jusqu'à 4x plus rapide qu'OpenAI Whisper ; whisper.cpp ajoute Apple Metal. Temps CPU vs GPU, VRAM et WER de benchmarks publiés.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24898,7 +24898,7 @@
     "title": "ローカル音声認識2026：Whisper・faster-whisper・whisper.cppの違いと比較 — ベンチマーク・GPU高速化",
     "excerpt": "faster-whisperとは、CTranslate2でOpenAI Whisperを再実装したライブラリで最大4倍高速。whisper.cppとの違いをCPU/GPU速度・VRAM・WERで比較します。",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24907,7 +24907,7 @@
     "title": "本地语音识别2026：Whisper.cpp vs faster-whisper — 基准测试、安装配置、GPU加速",
     "excerpt": "faster-whisper比OpenAI Whisper最高快4倍，whisper.cpp支持Apple Metal。基于公开基准对比CPU与GPU耗时、显存和WER。",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24916,7 +24916,7 @@
     "title": "Whisper.cpp vs faster-whisper 2026: Benchmarks STT local, configuración y aceleración GPU",
     "excerpt": "faster-whisper es hasta 4x más rápido que OpenAI Whisper; whisper.cpp añade Apple Metal. Tiempos CPU vs GPU, VRAM y WER de benchmarks publicados.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24925,7 +24925,7 @@
     "title": "Whisper.cpp vs faster-whisper 2026: Benchmarks de STT local, configuração e aceleração de GPU",
     "excerpt": "faster-whisper é até 4x mais rápido que o OpenAI Whisper; whisper.cpp traz o Apple Metal. Tempos de CPU vs GPU, VRAM e WER de benchmarks publicados.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24934,7 +24934,7 @@
     "title": "⁨Whisper.cpp⁩ مقابل ⁨faster-whisper 2026⁩: معايير ⁨STT⁩ المحلية والإعداد وتسريع ⁨GPU⁩",
     "excerpt": "faster-whisper أسرع حتى 4× من OpenAI Whisper، وwhisper.cpp يضيف دعم Apple Metal. أزمنة CPU مقابل GPU وVRAM وWER من معايير منشورة.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },
@@ -24943,7 +24943,7 @@
     "title": "Whisper.cpp vs faster-whisper 2026: 로컬 STT 벤치마크, 설정 및 GPU 가속",
     "excerpt": "로컬 STT 모델 whisper.cpp·faster-whisper 비교: OpenAI Whisper 대비 최대 4배, CPU·GPU(Vulkan·Metal) 시간, WER, 실시간 전사.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-02",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/local-whisper-stt-comparison",
     "cluster": "power-local-llm"
   },

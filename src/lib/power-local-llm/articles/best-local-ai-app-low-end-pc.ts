@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Jan](https://jan.ai)',
-            'Min RAM': '6 GB',
+            'Min RAM': '8 GB (3B)',
             'Best model (8GB constraint)': 'Gemma 4 E2B Q4_K_M',
             'Tokens/sec (CPU-only)': '3–11 tok/s',
             'Heat': 'Medium',
@@ -495,14 +495,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'position': 1,
           'name': 'Ollama',
           'description':
-            'Leanest CPU runtime; minimum 6 GB RAM; pairs best with Phi-4 Mini Q4_K_M at 4–14 tokens per second on 8 GB CPU-only.',
+            'Leanest CPU runtime; minimum 8 GB RAM for 3B models; pairs best with Phi-4 Mini Q4_K_M at 4–14 tokens per second on 8 GB CPU-only.',
         },
         {
           '@type': 'ListItem',
           'position': 2,
           'name': 'Jan',
           'description':
-            'Open-source GUI (Apache 2.0); minimum 6 GB RAM; pairs best with Gemma 4 E2B Q4_K_M at 3–11 tokens per second; best no-terminal pick and lightest GUI on Apple Silicon 8 GB.',
+            'Open-source GUI (Apache 2.0); minimum 8 GB RAM for 3B models; pairs best with Gemma 4 E2B Q4_K_M at 3–11 tokens per second; best no-terminal pick and lightest GUI on Apple Silicon 8 GB.',
         },
         {
           '@type': 'ListItem',
@@ -660,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Jan](https://jan.ai)',
-            'Min. RAM': '6 GB',
+            'Min. RAM': '8 GB (3B)',
             'Bestes Modell (8-GB-Beschränkung)': 'Gemma 4 E2B Q4_K_M',
             'Tokens/Sek. (CPU-only)': '3–11 Tok/Sek.',
             'Wärme': 'Mittel',
@@ -964,8 +964,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'name': 'Beste lokale KI-Apps für 8-GB-RAM-Laptops ohne GPU in 2026',
       'numberOfItems': 4,
       'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': 'Schlankste CPU-Laufzeit; Mindestens 6 GB RAM; harmoniert am besten mit Phi-4 Mini Q4_K_M bei 4–14 Tokens pro Sekunde auf 8 GB CPU-only.' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'Open-Source-GUI (Apache 2.0); Mindestens 6 GB RAM; harmoniert am besten mit Gemma 4 E2B Q4_K_M bei 3–11 Tokens pro Sekunde; leichteste GUI auf Apple Silicon 8 GB.' },
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': 'Schlankste CPU-Laufzeit; Mindestens 8 GB RAM für 3B-Modelle; harmoniert am besten mit Phi-4 Mini Q4_K_M bei 4–14 Tokens pro Sekunde auf 8 GB CPU-only.' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'Open-Source-GUI (Apache 2.0); Mindestens 8 GB RAM für 3B-Modelle; harmoniert am besten mit Gemma 4 E2B Q4_K_M bei 3–11 Tokens pro Sekunde; leichteste GUI auf Apple Silicon 8 GB.' },
         { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': 'Bare-Metal-Geschwindigkeit bei eigener Kompilierung; Mindestens 4 GB RAM; harmoniert am besten mit SmolLM 2 1.7B Q4_K_M bei 5–18 Tokens pro Sekunde; am schnellsten auf identischer Hardware.' },
         { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': 'One-Click-Installer, keine Admin-Rechte nötig; harmoniert am besten mit Llama 3.2 1B Q4_0 bei 3–10 Tokens pro Sekunde; letztes Release v3.10.0, Februar 2025; kein Update seit 27. Mai 2025.' },
       ],
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Application', 'RAM min.', 'Meilleur modèle (contrainte 8 Go)', 'Tokens/s (CPU seul)', 'Chaleur', 'Verdict'],
         rows: [
           { 'Application': '[Ollama](https://ollama.com)', 'RAM min.': '6 Go', 'Meilleur modèle (contrainte 8 Go)': 'Phi-4 Mini Q4_K_M', 'Tokens/s (CPU seul)': '4–14 t/s', 'Chaleur': 'Faible', 'Verdict': 'Meilleur équilibre — à choisir en premier' },
-          { 'Application': '[Jan](https://jan.ai)', 'RAM min.': '6 Go', 'Meilleur modèle (contrainte 8 Go)': 'Gemma 4 E2B Q4_K_M', 'Tokens/s (CPU seul)': '3–11 t/s', 'Chaleur': 'Moyenne', 'Verdict': 'Meilleure GUI — choix sans terminal' },
+          { 'Application': '[Jan](https://jan.ai)', 'RAM min.': '8 Go (3B)', 'Meilleur modèle (contrainte 8 Go)': 'Gemma 4 E2B Q4_K_M', 'Tokens/s (CPU seul)': '3–11 t/s', 'Chaleur': 'Moyenne', 'Verdict': 'Meilleure GUI — choix sans terminal' },
           { 'Application': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', 'RAM min.': '4 Go', 'Meilleur modèle (contrainte 8 Go)': 'SmolLM 2 1.7B Q4_K_M', 'Tokens/s (CPU seul)': '5–18 t/s', 'Chaleur': 'Faible', 'Verdict': 'Plus rapide si vous compilez' },
           { 'Application': '[GPT4All](https://nomic.ai/gpt4all)', 'RAM min.': '8 Go (modèles 3B)', 'Meilleur modèle (contrainte 8 Go)': 'Llama 3.2 1B Q4_0', 'Tokens/s (CPU seul)': '3–10 t/s', 'Chaleur': 'Faible', 'Verdict': 'Repli — aucune mise à jour depuis mai 2025' },
         ],
@@ -1265,8 +1265,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'name': 'Meilleures apps d\'IA locale pour portables 8 Go RAM sans GPU en 2026',
       'numberOfItems': 4,
       'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': 'Runtime CPU le plus léger ; minimum 6 Go RAM ; s\'associe au mieux à Phi-4 Mini Q4_K_M à 4–14 tokens par seconde sur 8 Go CPU seul.' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'Interface graphique open source (Apache 2.0) ; minimum 6 Go RAM ; s\'associe au mieux à Gemma 4 E2B Q4_K_M à 3–11 tokens par seconde ; GUI la plus légère sur Apple Silicon 8 Go.' },
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': 'Runtime CPU le plus léger ; minimum 8 Go de RAM pour les modèles 3B ; s\'associe au mieux à Phi-4 Mini Q4_K_M à 4–14 tokens par seconde sur 8 Go CPU seul.' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'Interface graphique open source (Apache 2.0) ; minimum 8 Go de RAM pour les modèles 3B ; s\'associe au mieux à Gemma 4 E2B Q4_K_M à 3–11 tokens par seconde ; GUI la plus légère sur Apple Silicon 8 Go.' },
         { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': 'Vitesse au plus près du métal si vous compilez ; minimum 4 Go RAM ; s\'associe au mieux à SmolLM 2 1.7B Q4_K_M à 5–18 tokens par seconde ; le plus rapide sur matériel identique.' },
         { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': 'Installeur en un clic, aucun droit admin requis ; s\'associe au mieux à Llama 3.2 1B Q4_0 à 3–10 tokens par seconde ; dernière version v3.10.0, février 2025 ; aucune mise à jour depuis le 27 mai 2025.' },
       ],
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['アプリ', '最低RAM', 'ベストモデル（8GB制約）', 'tok/秒（CPU専用）', '発熱', '評価'],
         rows: [
           { 'アプリ': '[Ollama](https://ollama.com)', '最低RAM': '6 GB', 'ベストモデル（8GB制約）': 'Phi-4 Mini Q4_K_M', 'tok/秒（CPU専用）': '4〜14 tok/秒', '発熱': '低', '評価': 'バランス最良 — 最初に選ぶべき' },
-          { 'アプリ': '[Jan](https://jan.ai)', '最低RAM': '6 GB', 'ベストモデル（8GB制約）': 'Gemma 4 E2B Q4_K_M', 'tok/秒（CPU専用）': '3〜11 tok/秒', '発熱': '中', '評価': '最良のGUI — ターミナル不要の選択肢' },
+          { 'アプリ': '[Jan](https://jan.ai)', '最低RAM': '8 GB (3B)', 'ベストモデル（8GB制約）': 'Gemma 4 E2B Q4_K_M', 'tok/秒（CPU専用）': '3〜11 tok/秒', '発熱': '中', '評価': '最良のGUI — ターミナル不要の選択肢' },
           { 'アプリ': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', '最低RAM': '4 GB', 'ベストモデル（8GB制約）': 'SmolLM 2 1.7B Q4_K_M', 'tok/秒（CPU専用）': '5〜18 tok/秒', '発熱': '低', '評価': 'コンパイルできるなら最速' },
           { 'アプリ': '[GPT4All](https://nomic.ai/gpt4all)', '最低RAM': '8 GB（3Bモデル）', 'ベストモデル（8GB制約）': 'Llama 3.2 1B Q4_0', 'tok/秒（CPU専用）': '3〜10 tok/秒', '発熱': '低', '評価': '代替 — 2025年5月以降更新なし' },
         ],
@@ -1571,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'numberOfItems': 4,
       'itemListElement': [
         { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': '最軽量CPUランタイム；最低6 GB RAM；Phi-4 Mini Q4_K_Mとの組み合わせで8GB CPU専用環境にて4〜14トークン/秒。' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'オープンソースGUI（Apache 2.0）；最低6 GB RAM；Gemma 4 E2B Q4_K_Mとの組み合わせで3〜11トークン/秒；Apple Silicon 8GBで最軽量GUI。' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'オープンソースGUI（Apache 2.0）；3Bモデルで最低8 GB RAM；Gemma 4 E2B Q4_K_Mとの組み合わせで3〜11トークン/秒；Apple Silicon 8GBで最軽量GUI。' },
         { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': 'コンパイルすればベアメタル速度；最低4 GB RAM；SmolLM 2 1.7B Q4_K_Mとの組み合わせで5〜18トークン/秒；同一ハードウェアで最速。' },
         { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': '最簡ワンクリックインストーラー；Llama 3.2 1B Q4_0との組み合わせで3〜10トークン/秒；非技術ユーザー向けだが、2025年5月27日以降更新なし。' },
       ],
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['应用', '最低内存', '最佳模型（8GB限制）', 'tokens/秒（CPU专用）', '发热', '评判'],
         rows: [
           { '应用': '[Ollama](https://ollama.com)', '最低内存': '6 GB', '最佳模型（8GB限制）': 'Phi-4 Mini Q4_K_M', 'tokens/秒（CPU专用）': '4–14 tok/s', '发热': '低', '评判': '最佳平衡 — 优先选择' },
-          { '应用': '[Jan](https://jan.ai)', '最低内存': '6 GB', '最佳模型（8GB限制）': 'Gemma 4 E2B Q4_K_M', 'tokens/秒（CPU专用）': '3–11 tok/s', '发热': '中', '评判': '最佳GUI — 无终端首选' },
+          { '应用': '[Jan](https://jan.ai)', '最低内存': '8 GB (3B)', '最佳模型（8GB限制）': 'Gemma 4 E2B Q4_K_M', 'tokens/秒（CPU专用）': '3–11 tok/s', '发热': '中', '评判': '最佳GUI — 无终端首选' },
           { '应用': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', '最低内存': '4 GB', '最佳模型（8GB限制）': 'SmolLM 2 1.7B Q4_K_M', 'tokens/秒（CPU专用）': '5–18 tok/s', '发热': '低', '评判': '能编译则最快' },
           { '应用': '[GPT4All](https://nomic.ai/gpt4all)', '最低内存': '8 GB（3B模型）', '最佳模型（8GB限制）': 'Llama 3.2 1B Q4_0', 'tokens/秒（CPU专用）': '3–10 tok/s', '发热': '低', '评判': '备选 — 自2025年5月起无更新' },
         ],
@@ -1875,8 +1875,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'name': '2026年8GB内存无GPU笔记本最佳本地AI应用',
       'numberOfItems': 4,
       'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': '最轻量CPU运行时；最低6 GB内存；与Phi-4 Mini Q4_K_M搭配在8GB CPU专用环境下达到4–14 tokens/秒。' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': '开源GUI（Apache 2.0）；最低6 GB内存；与Gemma 4 E2B Q4_K_M搭配达3–11 tokens/秒；Apple Silicon 8GB最轻量GUI。' },
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': '最轻量CPU运行时；3B 模型最低8 GB内存；与Phi-4 Mini Q4_K_M搭配在8GB CPU专用环境下达到4–14 tokens/秒。' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': '开源GUI（Apache 2.0）；3B 模型最低8 GB内存；与Gemma 4 E2B Q4_K_M搭配达3–11 tokens/秒；Apple Silicon 8GB最轻量GUI。' },
         { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': '编译则有裸机速度；最低4 GB内存；与SmolLM 2 1.7B Q4_K_M搭配达5–18 tokens/秒；同硬件最快。' },
         { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': '最简一键安装程序；与Llama 3.2 1B Q4_0搭配达3–10 tokens/秒；适合非技术用户，但自2025年5月27日起没有更新。' },
       ],
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Jan](https://jan.ai)',
-            'RAM mín.': '6 GB',
+            'RAM mín.': '8 GB (3B)',
             'Mejor modelo (límite 8 GB)': 'Gemma 4 E2B Q4_K_M',
             'Tokens/s (solo CPU)': '3–11 tok/s',
             'Calor': 'Medio',
@@ -2376,14 +2376,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'position': 1,
           'name': 'Ollama',
           'description':
-            'Runtime CPU más ligero; mínimo 6 GB RAM; mejor combinación con Phi-4 Mini Q4_K_M a 4–14 tokens por segundo en 8 GB solo CPU.',
+            'Runtime CPU más ligero; mínimo 8 GB RAM para modelos 3B; mejor combinación con Phi-4 Mini Q4_K_M a 4–14 tokens por segundo en 8 GB solo CPU.',
         },
         {
           '@type': 'ListItem',
           'position': 2,
           'name': 'Jan',
           'description':
-            'GUI de código abierto (Apache 2.0); mínimo 6 GB RAM; mejor combinación con Gemma 4 E2B Q4_K_M a 3–11 tokens por segundo; la GUI más ligera en Apple Silicon con 8 GB.',
+            'GUI de código abierto (Apache 2.0); mínimo 8 GB RAM para modelos 3B; mejor combinación con Gemma 4 E2B Q4_K_M a 3–11 tokens por segundo; la GUI más ligera en Apple Silicon con 8 GB.',
         },
         {
           '@type': 'ListItem',
@@ -2526,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[Jan](https://jan.ai)',
-            'RAM mín.': '6 GB',
+            'RAM mín.': '8 GB (3B)',
             'Melhor modelo (limite 8 GB)': 'Gemma 4 E2B Q4_K_M',
             'Tokens/s (só CPU)': '3–11 tok/s',
             'Calor': 'Médio',
@@ -2896,14 +2896,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'position': 1,
           'name': 'Ollama',
           'description':
-            'Runtime de CPU mais leve; mínimo 6 GB RAM; combina melhor com Phi-4 Mini Q4_K_M a 4–14 tokens por segundo em 8 GB só CPU.',
+            'Runtime de CPU mais leve; mínimo 8 GB RAM para modelos 3B; combina melhor com Phi-4 Mini Q4_K_M a 4–14 tokens por segundo em 8 GB só CPU.',
         },
         {
           '@type': 'ListItem',
           'position': 2,
           'name': 'Jan',
           'description':
-            'GUI de código aberto (Apache 2.0); mínimo 6 GB RAM; combina melhor com Gemma 4 E2B Q4_K_M a 3–11 tokens por segundo; a GUI mais leve em Apple Silicon com 8 GB.',
+            'GUI de código aberto (Apache 2.0); mínimo 8 GB RAM para modelos 3B; combina melhor com Gemma 4 E2B Q4_K_M a 3–11 tokens por segundo; a GUI mais leve em Apple Silicon com 8 GB.',
         },
         {
           '@type': 'ListItem',
@@ -3046,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Jan](https://jan.ai)',
-            'الحد الأدنى للـRAM': '6 GB',
+            'الحد الأدنى للـRAM': '8 GB (3B)',
             'أفضل نموذج (حد 8 GB)': 'Gemma 4 E2B Q4_K_M',
             'الرموز/ثانية (CPU فقط)': '3-11 رمز/ثانية',
             'الحرارة': 'متوسطة',
@@ -3416,14 +3416,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'position': 1,
           'name': 'Ollama',
           'description':
-            'وقت تشغيل CPU الأخف؛ الحد الأدنى 6 GB RAM؛ يتزاوج بشكل أفضل مع Phi-4 Mini Q4_K_M بـ4-14 رمز في الثانية على 8 GB بـCPU فقط.',
+            'وقت تشغيل CPU الأخف؛ الحد الأدنى 8 GB RAM لنماذج 3B؛ يتزاوج بشكل أفضل مع Phi-4 Mini Q4_K_M بـ4-14 رمز في الثانية على 8 GB بـCPU فقط.',
         },
         {
           '@type': 'ListItem',
           'position': 2,
           'name': 'Jan',
           'description':
-            'واجهة رسومية مفتوحة المصدر (Apache 2.0)؛ الحد الأدنى 6 GB RAM؛ يتزاوج بشكل أفضل مع Gemma 4 E2B Q4_K_M بـ3-11 رمز في الثانية؛ أخف واجهة رسومية على Apple Silicon بـ8 GB.',
+            'واجهة رسومية مفتوحة المصدر (Apache 2.0)؛ الحد الأدنى 8 GB RAM لنماذج 3B؛ يتزاوج بشكل أفضل مع Gemma 4 E2B Q4_K_M بـ3-11 رمز في الثانية؛ أخف واجهة رسومية على Apple Silicon بـ8 GB.',
         },
         {
           '@type': 'ListItem',
@@ -3532,7 +3532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['앱', '최소 RAM', '최적 모델 (8 GB 한도)', '토큰/초 (CPU 전용)', '발열', '평가'],
         rows: [
           { '앱': '[Ollama](https://ollama.com)', '최소 RAM': '6 GB', '최적 모델 (8 GB 한도)': 'Phi-4 Mini Q4_K_M', '토큰/초 (CPU 전용)': '4~14 토큰/초', '발열': '낮음', '평가': '최고 균형 — 1순위 선택' },
-          { '앱': '[Jan](https://jan.ai)', '최소 RAM': '6 GB', '최적 모델 (8 GB 한도)': 'Gemma 4 E2B Q4_K_M', '토큰/초 (CPU 전용)': '3~11 토큰/초', '발열': '보통', '평가': '최고의 GUI — 터미널 없는 선택' },
+          { '앱': '[Jan](https://jan.ai)', '최소 RAM': '8 GB (3B)', '최적 모델 (8 GB 한도)': 'Gemma 4 E2B Q4_K_M', '토큰/초 (CPU 전용)': '3~11 토큰/초', '발열': '보통', '평가': '최고의 GUI — 터미널 없는 선택' },
           { '앱': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', '최소 RAM': '4 GB', '최적 모델 (8 GB 한도)': 'SmolLM 2 1.7B Q4_K_M', '토큰/초 (CPU 전용)': '5~18 토큰/초', '발열': '낮음', '평가': '빌드하면 가장 빠름' },
           { '앱': '[GPT4All](https://nomic.ai/gpt4all)', '최소 RAM': '8 GB (3B 모델)', '최적 모델 (8 GB 한도)': 'Llama 3.2 1B Q4_0', '토큰/초 (CPU 전용)': '3~10 토큰/초', '발열': '낮음', '평가': '대안 — 2025년 5월 이후 업데이트 없음' },
         ],
@@ -3711,7 +3711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'numberOfItems': 4,
       'itemListElement': [
         { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': '가장 가벼운 CPU 런타임; 최소 6 GB RAM; Phi-4 Mini Q4_K_M과 8 GB CPU 전용에서 4~14 토큰/초.' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': '오픈소스 GUI (Apache 2.0); 최소 6 GB RAM; Apple Silicon 8 GB 최고 GUI.' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': '오픈소스 GUI (Apache 2.0); 3B 모델 기준 최소 8 GB RAM; Apple Silicon 8 GB 최고 GUI.' },
         { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': '빌드하면 베어메탈 속도; 최소 4 GB RAM; SmolLM 2 1.7B Q4_K_M과 5~18 토큰/초.' },
         { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': '가장 간단한 원클릭 설치; Llama 3.2 1B Q4_0과 3~10 토큰/초; 비기술 사용자 권장, 단 2025년 5월 27일 이후 업데이트 없음.' },
       ],
