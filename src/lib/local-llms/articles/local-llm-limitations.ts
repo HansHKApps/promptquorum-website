@@ -75,6 +75,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "Interactive 14-slide presentation on local vs cloud LLM limits: quality (Meta's 8B vs 70B figures), speed, memory needs, live data, setup and when to use which. Speeds, memory sizes and setup times are estimates. It can be printed to PDF.",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -362,7 +364,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "Practical model size (Q4)": "70B",
               "What to expect": "Closer to cloud quality, but not equal"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-en.svg",
+          "imageCaption": "Hardware needs by model size, 7B to 70B at Q4 (estimates)."
         },
         "whenHardwareMatters": {
           "title": "When Does Hardware Matter?",
@@ -413,7 +417,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**A cloud API needs an account, a key and one request.** A local LLM needs an inference engine such as [Ollama](/local-llms/run-first-local-llm) or LM Studio, a model download of several gigabytes and sometimes driver fixes. Plan roughly 10–40 minutes for a first setup (estimate).",
             "You also maintain it: update the software, fetch new models and check compatibility after system updates. Follow [how to install Ollama](/local-llms/run-first-local-llm) and, if something fails, [Troubleshooting Local LLM Setup](/local-llms/troubleshooting-local-llm-setup)."
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-en.svg",
+          "imageCaption": "Setup time: local about 10–40 minutes, cloud API about 5 (estimates)."
         },
         "whenSetupMatters": {
           "title": "When Does Setup Complexity Matter?",
@@ -604,6 +610,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "What is a private or self-hosted LLM?",
               "a": "A model you run on your own computer or server instead of a public API. It gives you control over where data goes. Hosting it for a team adds work: access control, updates, monitoring and enough GPU memory for several users."
+            },
+            {
+              "q": "Can I run a 70B model on my laptop?",
+              "a": "Usually not. A 70B model needs about 40–48 GB at Q4 (estimate), so a 16 GB laptop is too small. Laptops with 64 GB or more of unified memory can load it, but speed depends on the chip. A 7–8B or 13B model is the practical choice on most laptops."
+            },
+            {
+              "q": "Which local LLMs are best?",
+              "a": "There is no single best model. Open-weight families include Llama, Qwen, Mistral, Gemma and gpt-oss. Pick a size that fits your memory, then test it on your own tasks. See our [overview of local LLMs](/local-llms/best-local-llms-2026)."
+            },
+            {
+              "q": "Can I use a local LLM offline?",
+              "a": "Yes. After you have downloaded the app and the model, inference runs on your machine without an internet connection. Web search, cloud models and updates still need a connection."
+            },
+            {
+              "q": "What is the maximum context window of a local LLM?",
+              "a": "It depends on the model and your memory. Llama 3.1 supports up to 128K tokens, but Ollama starts at 4k below 24 GiB of VRAM, 32k at 24–48 GiB and 256k from 48 GiB. Current flagship cloud models offer about 1 million tokens."
+            },
+            {
+              "q": "Do I need a GPU for local LLMs?",
+              "a": "No, small models run on a CPU, but slowly: about 10–25 tokens/sec for a 7B model (estimate). A GPU or Apple Silicon makes chat much more comfortable."
+            },
+            {
+              "q": "What does running a local LLM cost?",
+              "a": "The software and many open-weight models are free to download, subject to their licenses. The cost is hardware, often $800–2,000, plus electricity. For comparison, Claude list prices run $0.10–$8 per million input tokens and $0.50–$40 per million output tokens."
+            },
+            {
+              "q": "Should I use Ollama or LM Studio?",
+              "a": "Ollama suits command-line use, scripting and serving an API. LM Studio suits people who prefer a graphical interface; it also offers a local server. Both run open-weight models. See [Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio)."
+            },
+            {
+              "q": "Can I run GPT models locally?",
+              "a": "Not the flagship GPT models: OpenAI offers them through its API and apps. OpenAI does publish the open-weight gpt-oss models under Apache 2.0; according to OpenAI, gpt-oss-20b runs within 16 GB of memory and gpt-oss-120b on a single 80 GB GPU."
+            },
+            {
+              "q": "How long does it take to set up a local LLM?",
+              "a": "About 10–40 minutes as an estimate: a few minutes to install Ollama or LM Studio, then the model download, which depends on size and connection speed. GPU driver problems can add time."
+            },
+            {
+              "q": "Do data protection laws still apply to a local LLM?",
+              "a": "Yes. The GDPR applies to processing personal data wherever the model runs. Running locally avoids sending prompts to a model provider, but you still need a legal basis, security measures and documentation. Ask your data protection officer."
+            },
+            {
+              "q": "Is a local LLM suitable for a small business?",
+              "a": "It can be, for internal drafting and summaries where data should stay in-house. Plan for hardware, maintenance, access control and checking of outputs. For customer-facing or demanding work, compare a cloud service with a data processing agreement."
             }
           ]
         },
@@ -616,7 +666,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- Current Claude models, context window and list prices",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- Current OpenAI models and context windows",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- License terms for Llama 3.1",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studio memory options"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studio memory options",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- Open-weight gpt-oss license and memory needs (developer-reported)"
           ]
         },
         "commonMistakes": {
@@ -704,6 +755,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "Presentación interactiva de 14 diapositivas (en inglés) sobre los límites de los LLM locales: calidad (cifras de Meta, 8B frente a 70B), velocidad, memoria, datos actuales, instalación y cuándo usar cada opción. Velocidades, memoria y tiempos son estimaciones. Se puede imprimir en PDF.",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -991,7 +1044,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "Tamaño de modelo práctico (Q4)": "70B",
               "Qué esperar": "Más cerca de la nube, sin igualarla"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-es.svg",
+          "imageCaption": "Hardware necesario según el tamaño del modelo, de 7B a 70B en Q4 (estimaciones)."
         },
         "whenHardwareMatters": {
           "title": "¿Cuándo importa el hardware?",
@@ -1042,7 +1097,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**Una API en la nube pide una cuenta, una clave y una petición.** Un LLM local pide un motor como [Ollama](/es/local-llms/run-first-local-llm) o LM Studio, descargar varios gigabytes y a veces arreglar controladores. Calcula unos 10–40 minutos la primera vez (estimación).",
             "Luego hay que mantenerlo: actualizar, bajar modelos nuevos y revisar la compatibilidad tras actualizar el sistema. Mira [cómo instalar Ollama](/es/local-llms/run-first-local-llm) y, si falla algo, [solución de problemas](/es/local-llms/troubleshooting-local-llm-setup)."
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-es.svg",
+          "imageCaption": "Tiempo de instalación: unos 10–40 minutos en local, unos 5 con API en la nube (estimaciones)."
         },
         "whenSetupMatters": {
           "title": "¿Cuándo importa la configuración?",
@@ -1233,6 +1290,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "¿Qué es un LLM privado o autoalojado?",
               "a": "Un modelo que ejecutas en tu equipo o servidor en vez de una API pública, de modo que controlas a dónde van los datos. Para un equipo se suman control de acceso, actualizaciones, monitorización y memoria de GPU suficiente."
+            },
+            {
+              "q": "¿Puedo ejecutar un modelo 70B en mi portátil?",
+              "a": "Normalmente no. Un 70B necesita unos 40–48 GB en Q4 (estimación), así que un portátil de 16 GB se queda corto. Los portátiles con 64 GB o más de memoria unificada pueden cargarlo, aunque la velocidad depende del chip. En la mayoría, un modelo 7–8B o 13B es la opción práctica."
+            },
+            {
+              "q": "¿Cuáles son los mejores LLM locales?",
+              "a": "No hay un único mejor modelo. Entre las familias de pesos abiertos están Llama, Qwen, Mistral, Gemma y gpt-oss. Elige un tamaño que quepa en tu memoria y pruébalo con tus tareas. Consulta nuestro [resumen de LLM locales](/es/local-llms/best-local-llms-2026)."
+            },
+            {
+              "q": "¿Puedo usar un LLM local sin conexión?",
+              "a": "Sí. Una vez descargados la aplicación y el modelo, la inferencia funciona en tu equipo sin internet. La búsqueda web, los modelos en la nube y las actualizaciones siguen necesitando conexión."
+            },
+            {
+              "q": "¿Cuál es la ventana de contexto máxima en local?",
+              "a": "Depende del modelo y de tu memoria. Llama 3.1 admite hasta 128K tokens, pero Ollama empieza con 4k por debajo de 24 GiB de VRAM, 32k entre 24 y 48 GiB y 256k a partir de 48 GiB. Los modelos insignia actuales en la nube ofrecen cerca de 1 millón de tokens."
+            },
+            {
+              "q": "¿Necesito una GPU para LLM locales?",
+              "a": "No, los modelos pequeños funcionan en CPU, pero despacio: unos 10–25 tokens/s con un 7B (estimación). Una GPU o Apple Silicon hace el chat mucho más cómodo."
+            },
+            {
+              "q": "¿Cuánto cuesta un LLM local?",
+              "a": "El software y muchos modelos de pesos abiertos se descargan gratis, según sus licencias. El coste está en el hardware, a menudo $800–2,000, y la electricidad. Como referencia, los precios de lista de Claude van de $0.10 a $8 por millón de tokens de entrada y de $0.50 a $40 por millón de salida."
+            },
+            {
+              "q": "¿Ollama o LM Studio?",
+              "a": "Ollama encaja con la línea de comandos, los scripts y servir una API. LM Studio encaja si prefieres una interfaz gráfica y también ofrece un servidor local. Ambos ejecutan modelos de pesos abiertos. Consulta [Ollama frente a LM Studio](/es/local-llms/ollama-vs-lm-studio)."
+            },
+            {
+              "q": "¿Puedo ejecutar modelos GPT en local?",
+              "a": "No los modelos GPT insignia: OpenAI los ofrece mediante su API y sus aplicaciones. Sí publica los modelos de pesos abiertos gpt-oss con licencia Apache 2.0; según OpenAI, gpt-oss-20b funciona con 16 GB de memoria y gpt-oss-120b en una sola GPU de 80 GB."
+            },
+            {
+              "q": "¿Cuánto se tarda en instalar un LLM local?",
+              "a": "Unos 10–40 minutos como estimación: pocos minutos para instalar Ollama o LM Studio y después la descarga del modelo, según su tamaño y tu conexión. Los problemas con controladores de GPU pueden alargarlo."
+            },
+            {
+              "q": "¿Se aplica el RGPD a un LLM local?",
+              "a": "Sí. El RGPD se aplica al tratamiento de datos personales, se ejecute donde se ejecute el modelo. En local los prompts no van a un proveedor de modelos, pero sigues necesitando base jurídica, medidas de seguridad y documentación. Consulta a tu delegado de protección de datos."
+            },
+            {
+              "q": "¿Es adecuado un LLM local para una pequeña empresa?",
+              "a": "Puede serlo para borradores y resúmenes internos cuando los datos deben quedarse en casa. Cuenta con hardware, mantenimiento, control de acceso y revisión de resultados. Para atención a clientes o tareas exigentes, compara con un servicio en la nube con acuerdo de encargo del tratamiento."
             }
           ]
         },
@@ -1245,7 +1346,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- Modelos Claude actuales, contexto y precios de lista",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- Modelos actuales de OpenAI y ventanas de contexto",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- Condiciones de la licencia de Llama 3.1",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Opciones de memoria del Mac Studio"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Opciones de memoria del Mac Studio",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- Licencia y memoria necesaria de los modelos abiertos gpt-oss (datos del desarrollador)"
           ]
         },
         "commonMistakes": {
@@ -1333,6 +1435,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "عرض تفاعلي من 14 شريحة (بالإنجليزية) عن قيود النماذج المحلية: الجودة (أرقام Meta للنموذجين 8B و70B)، والسرعة، ومتطلبات الذاكرة، والبيانات الحديثة، والإعداد، ومتى تختار المحلي أو السحابة. السرعات وأحجام الذاكرة والأزمنة تقديرية. ويمكن طباعته بصيغة PDF.",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -1620,7 +1724,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "حجم النموذج العملي (Q4)": "70B",
               "المتوقع": "أقرب إلى السحابة دون أن يساويها"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-es.svg",
+          "imageCaption": "متطلبات العتاد حسب حجم النموذج من 7B إلى 70B بتكميم Q4 (تقديرات، الرسم بالإسبانية)."
         },
         "whenHardwareMatters": {
           "title": "متى يهم العتاد؟",
@@ -1671,7 +1777,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**تتطلب الواجهة السحابية حسابًا ومفتاحًا وطلبًا واحدًا.** أما النموذج المحلي فيحتاج محرك تشغيل مثل [Ollama](/ar/local-llms/run-first-local-llm) أو LM Studio وتنزيل عدة غيغابايتات وأحيانًا معالجة مشكلات التعريفات. خصص نحو 10–40 دقيقة للإعداد الأول (تقدير).",
             "ثم تأتي الصيانة: تحديث البرنامج وتنزيل نماذج جديدة والتحقق من التوافق بعد تحديث النظام. راجع [طريقة تثبيت Ollama](/ar/local-llms/run-first-local-llm) وعند الأعطال [حل مشكلات النماذج المحلية](/ar/local-llms/troubleshooting-local-llm-setup)."
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-es.svg",
+          "imageCaption": "زمن الإعداد: نحو 10–40 دقيقة محليًا ونحو 5 دقائق لواجهة سحابية (تقديرات، الرسم بالإسبانية)."
         },
         "whenSetupMatters": {
           "title": "متى يهم تعقيد الإعداد؟",
@@ -1862,6 +1970,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "ما المقصود بنموذج LLM خاص أو مستضاف ذاتيًا؟",
               "a": "نموذج تشغّله على حاسوبك أو خادمك بدل واجهة عامة فتتحكم في وجهة البيانات. ولفريق عمل تُضاف إدارة الوصول والتحديثات والمراقبة وذاكرة رسومية كافية."
+            },
+            {
+              "q": "هل يمكنني تشغيل نموذج 70B على حاسوبي المحمول؟",
+              "a": "غالبًا لا. يحتاج نموذج 70B إلى نحو 40–48 GB بتكميم Q4 (تقدير)، لذا لا يكفي حاسوب بذاكرة 16 GB. يمكن لأجهزة بذاكرة موحّدة 64 GB أو أكثر تحميله، لكن السرعة تعتمد على المعالج. والخيار العملي على معظم الأجهزة هو نموذج 7–8B أو 13B."
+            },
+            {
+              "q": "ما أفضل النماذج المحلية؟",
+              "a": "لا يوجد نموذج واحد هو الأفضل. من عائلات النماذج المفتوحة الأوزان Llama وQwen وMistral وGemma وgpt-oss. اختر حجمًا تتسع له ذاكرتك ثم جرّبه على مهامك. راجع [نظرة على النماذج المحلية](/ar/local-llms/best-local-llms-2026)."
+            },
+            {
+              "q": "هل يمكنني استخدام نموذج محلي دون إنترنت؟",
+              "a": "نعم. بعد تنزيل التطبيق والنموذج يجري الاستدلال على جهازك دون اتصال. أما البحث في الويب والنماذج السحابية والتحديثات فتحتاج إلى اتصال."
+            },
+            {
+              "q": "ما أقصى نافذة سياق محليًا؟",
+              "a": "يعتمد ذلك على النموذج والذاكرة. يدعم Llama 3.1 حتى 128K رمز، لكن Ollama يبدأ بـ4k عند ذاكرة رسومية أقل من 24 GiB و32k بين 24 و48 GiB و256k من 48 GiB. وتوفر النماذج السحابية الرائدة الحالية نحو مليون رمز."
+            },
+            {
+              "q": "هل أحتاج إلى GPU للنماذج المحلية؟",
+              "a": "لا، تعمل النماذج الصغيرة على المعالج لكن ببطء: نحو 10–25 رمزًا/ثانية لنموذج 7B (تقدير). وتجعل بطاقة GPU أو Apple Silicon المحادثة أكثر راحة بكثير."
+            },
+            {
+              "q": "كم تكلفة تشغيل نموذج محلي؟",
+              "a": "يمكن تنزيل البرنامج وكثير من النماذج المفتوحة مجانًا ضمن تراخيصها. التكلفة في العتاد، غالبًا $800–2,000، والكهرباء. وللمقارنة تتراوح أسعار Claude المعلنة بين $0.10 و$8 لكل مليون رمز إدخال وبين $0.50 و$40 لكل مليون رمز إخراج."
+            },
+            {
+              "q": "Ollama أم LM Studio؟",
+              "a": "يناسب Ollama سطر الأوامر والبرمجة النصية وتقديم واجهة API. ويناسب LM Studio من يفضّل واجهة رسومية، وهو يوفر خادمًا محليًا أيضًا. وكلاهما يشغّل نماذج مفتوحة الأوزان. راجع [مقارنة Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio)."
+            },
+            {
+              "q": "هل يمكنني تشغيل نماذج GPT محليًا؟",
+              "a": "ليس نماذج GPT الرائدة: تقدمها OpenAI عبر واجهتها وتطبيقاتها. لكنها تنشر نماذج gpt-oss المفتوحة الأوزان برخصة Apache 2.0؛ ووفقًا لـOpenAI يعمل gpt-oss-20b ضمن 16 GB من الذاكرة وgpt-oss-120b على بطاقة GPU واحدة بسعة 80 GB."
+            },
+            {
+              "q": "كم يستغرق إعداد نموذج محلي؟",
+              "a": "نحو 10–40 دقيقة على سبيل التقدير: دقائق لتثبيت Ollama أو LM Studio ثم تنزيل النموذج بحسب حجمه وسرعة الاتصال. وقد تزيد مشكلات تعريفات GPU المدة."
+            },
+            {
+              "q": "هل تنطبق قوانين حماية البيانات على النموذج المحلي؟",
+              "a": "نعم. تنطبق قوانين مثل GDPR أو قانون حماية البيانات في بلدك على معالجة البيانات الشخصية أينما عمل النموذج. التشغيل المحلي يتجنب إرسال المدخلات إلى مزوّد النموذج، لكنك تظل بحاجة إلى أساس قانوني وتدابير أمنية وتوثيق. استشر مسؤول حماية البيانات."
+            },
+            {
+              "q": "هل يناسب النموذج المحلي شركة صغيرة؟",
+              "a": "قد يناسب المسودات والملخصات الداخلية حين يجب أن تبقى البيانات داخل الشركة. احسب العتاد والصيانة والتحكم في الوصول ومراجعة المخرجات. وللأعمال الموجهة للعملاء أو المعقدة قارن بخدمة سحابية باتفاقية معالجة بيانات."
             }
           ]
         },
@@ -1874,7 +2026,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- نماذج Claude الحالية ونافذة السياق والأسعار المعلنة",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- نماذج OpenAI الحالية ونوافذ السياق",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- شروط ترخيص Llama 3.1",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- خيارات ذاكرة Mac Studio"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- خيارات ذاكرة Mac Studio",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- رخصة نماذج gpt-oss المفتوحة الأوزان ومتطلبات ذاكرتها (بيانات المطوّر)"
           ]
         },
         "commonMistakes": {
@@ -2491,6 +2644,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "O que é um LLM privado ou auto-hospedado?",
               "a": "Um modelo que você roda no seu computador ou servidor em vez de uma API pública, controlando para onde os dados vão. Para uma equipe somam-se controle de acesso, atualizações, monitoramento e memória de GPU suficiente."
+            },
+            {
+              "q": "Posso rodar um modelo 70B no meu notebook?",
+              "a": "Em geral, não. Um 70B precisa de cerca de 40–48 GB em Q4 (estimativa), então um notebook de 16 GB não basta. Notebooks com 64 GB ou mais de memória unificada conseguem carregá-lo, mas a velocidade depende do chip. Na maioria, um modelo 7–8B ou 13B é a escolha prática."
+            },
+            {
+              "q": "Quais são os melhores LLMs locais?",
+              "a": "Não existe um único melhor modelo. Entre as famílias de pesos abertos estão Llama, Qwen, Mistral, Gemma e gpt-oss. Escolha um tamanho que caiba na sua memória e teste nas suas tarefas. Veja nosso [panorama de LLMs locais](/pt/local-llms/best-local-llms-2026)."
+            },
+            {
+              "q": "Posso usar um LLM local offline?",
+              "a": "Sim. Depois de baixar o aplicativo e o modelo, a inferência roda na sua máquina sem internet. Busca na web, modelos na nuvem e atualizações continuam exigindo conexão."
+            },
+            {
+              "q": "Qual é a janela de contexto máxima local?",
+              "a": "Depende do modelo e da memória. O Llama 3.1 aceita até 128K tokens, mas o Ollama começa com 4k abaixo de 24 GiB de VRAM, 32k entre 24 e 48 GiB e 256k a partir de 48 GiB. Os principais modelos atuais na nuvem oferecem cerca de 1 milhão de tokens."
+            },
+            {
+              "q": "Preciso de GPU para LLMs locais?",
+              "a": "Não, modelos pequenos rodam na CPU, mas devagar: cerca de 10–25 tokens/s em um 7B (estimativa). Uma GPU ou Apple Silicon deixa o chat bem mais confortável."
+            },
+            {
+              "q": "Quanto custa um LLM local?",
+              "a": "O software e muitos modelos de pesos abertos são baixados de graça, conforme suas licenças. O custo está no hardware, muitas vezes $800–2,000, e na energia. Para comparar, os preços de tabela do Claude vão de $0.10 a $8 por milhão de tokens de entrada e de $0.50 a $40 por milhão de saída."
+            },
+            {
+              "q": "Ollama ou LM Studio?",
+              "a": "O Ollama combina com linha de comando, scripts e servir uma API. O LM Studio combina com quem prefere interface gráfica e também oferece servidor local. Ambos rodam modelos de pesos abertos. Veja [Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)."
+            },
+            {
+              "q": "Posso rodar modelos GPT localmente?",
+              "a": "Não os principais modelos GPT: a OpenAI os oferece pela API e pelos aplicativos. Ela publica, porém, os modelos de pesos abertos gpt-oss sob Apache 2.0; segundo a OpenAI, o gpt-oss-20b roda com 16 GB de memória e o gpt-oss-120b em uma única GPU de 80 GB."
+            },
+            {
+              "q": "Quanto tempo leva para configurar um LLM local?",
+              "a": "Cerca de 10–40 minutos, como estimativa: alguns minutos para instalar o Ollama ou o LM Studio e depois o download do modelo, conforme o tamanho e a conexão. Problemas com drivers de GPU podem aumentar o tempo."
+            },
+            {
+              "q": "A LGPD vale para um LLM local?",
+              "a": "Sim. A LGPD se aplica ao tratamento de dados pessoais, onde quer que o modelo rode. Localmente, os prompts não vão para um fornecedor de modelo, mas continuam necessários base legal, medidas de segurança e documentação. Consulte seu encarregado de dados."
+            },
+            {
+              "q": "Um LLM local serve para uma pequena empresa?",
+              "a": "Pode servir para rascunhos e resumos internos quando os dados devem ficar na empresa. Planeje hardware, manutenção, controle de acesso e revisão das respostas. Para atendimento a clientes ou tarefas exigentes, compare com um serviço em nuvem com contrato de tratamento de dados."
             }
           ]
         },
@@ -2503,7 +2700,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- Modelos Claude atuais, contexto e preços de tabela",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- Modelos atuais da OpenAI e janelas de contexto",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- Termos de licença do Llama 3.1",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Opções de memória do Mac Studio"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Opções de memória do Mac Studio",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- Licença e memória necessária dos modelos abertos gpt-oss (dados do desenvolvedor)"
           ]
         },
         "commonMistakes": {
@@ -2597,6 +2795,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "Interaktive Präsentation mit 14 Folien zu den Grenzen lokaler LLMs: Qualität (Meta-Angaben 8B vs. 70B), Geschwindigkeit, Speicherbedarf, aktuelle Daten, Einrichtung und Wahl zwischen lokal und Cloud. Tempo, Speicher und Zeiten sind Schätzwerte. Als PDF druckbar.",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -2885,7 +3085,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "Sinnvolle Modellgröße (Q4)": "70B",
               "Was zu erwarten ist": "Näher an Cloud-Qualität, aber nicht gleich"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-de.svg",
+          "imageCaption": "Hardwarebedarf nach Modellgröße, 7B bis 70B bei Q4 (Schätzwerte)."
         },
         "whenHardwareMatters": {
           "title": "Wann zählt die Hardware?",
@@ -2936,7 +3138,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**Eine Cloud-API braucht ein Konto, einen Schlüssel und eine Anfrage.** Ein lokales LLM braucht eine Inferenz-Software wie [Ollama](/de/local-llms/run-first-local-llm) oder LM Studio, einen Modelldownload von mehreren Gigabyte und manchmal Treiberkorrekturen. Rechnen Sie für die erste Einrichtung grob mit 10–40 Minuten (Schätzung).",
             "Dazu kommt die Pflege: Software aktualisieren, neue Modelle laden und nach Systemupdates die Kompatibilität prüfen. Siehe [Ollama installieren](/de/local-llms/run-first-local-llm) und bei Fehlern die [Fehlerbehebung für lokale LLMs](/de/local-llms/troubleshooting-local-llm-setup)."
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-de.svg",
+          "imageCaption": "Einrichtungszeit: lokal etwa 10–40 Minuten, Cloud-API etwa 5 (Schätzwerte)."
         },
         "whenSetupMatters": {
           "title": "Wann zählt der Einrichtungsaufwand?",
@@ -3128,6 +3332,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "Was bedeutet lokales LLM-Hosting?",
               "a": "Sie betreiben das Modell auf eigenem Rechner oder Server statt über eine öffentliche API und bestimmen, wohin Daten fließen. Für ein Team kommen Zugriffskontrolle, Updates, Überwachung und genug GPU-Speicher für mehrere Nutzer hinzu."
+            },
+            {
+              "q": "Kann ich ein 70B-Modell auf meinem Laptop ausführen?",
+              "a": "Meist nicht. Ein 70B-Modell braucht bei Q4 etwa 40–48 GB (Schätzwert), ein Laptop mit 16 GB ist also zu klein. Laptops mit 64 GB oder mehr gemeinsamem Speicher können es laden, das Tempo hängt aber vom Chip ab. Auf den meisten Laptops sind 7–8B- oder 13B-Modelle die praktische Wahl."
+            },
+            {
+              "q": "Welche lokalen LLMs sind am besten?",
+              "a": "Ein bestes Modell gibt es nicht. Zu den Open-Weight-Familien zählen Llama, Qwen, Mistral, Gemma und gpt-oss. Wählen Sie eine Größe, die in Ihren Speicher passt, und testen Sie mit eigenen Aufgaben. Siehe unsere [Übersicht lokaler LLMs](/de/local-llms/best-local-llms-2026)."
+            },
+            {
+              "q": "Kann ich ein lokales LLM offline nutzen?",
+              "a": "Ja. Nach dem Download von App und Modell läuft die Inferenz auf Ihrem Rechner ohne Internet. Websuche, Cloud-Modelle und Updates brauchen weiterhin eine Verbindung."
+            },
+            {
+              "q": "Wie groß ist das maximale Kontextfenster lokal?",
+              "a": "Das hängt von Modell und Speicher ab. Llama 3.1 unterstützt bis zu 128K Token, Ollama startet aber mit 4k unter 24 GiB VRAM, 32k bei 24–48 GiB und 256k ab 48 GiB. Aktuelle Spitzenmodelle in der Cloud bieten etwa 1 Million Token."
+            },
+            {
+              "q": "Brauche ich eine GPU für lokale LLMs?",
+              "a": "Nein, kleine Modelle laufen auf der CPU, aber langsam: etwa 10–25 Token/s bei einem 7B-Modell (Schätzwert). Eine GPU oder Apple Silicon macht den Chat deutlich angenehmer."
+            },
+            {
+              "q": "Was kostet ein lokales LLM?",
+              "a": "Software und viele Open-Weight-Modelle sind im Rahmen ihrer Lizenzen kostenlos herunterladbar. Kosten entstehen durch Hardware, oft $800–2,000, und Strom. Zum Vergleich: Die Listenpreise für Claude liegen bei $0,10–8 je Million Eingabe-Token und $0,50–40 je Million Ausgabe-Token."
+            },
+            {
+              "q": "Ollama oder LM Studio?",
+              "a": "Ollama passt für Kommandozeile, Skripte und das Bereitstellen einer API. LM Studio passt, wenn Sie eine grafische Oberfläche bevorzugen, und bietet ebenfalls einen lokalen Server. Beide führen Open-Weight-Modelle aus. Siehe [Ollama vs. LM Studio](/de/local-llms/ollama-vs-lm-studio)."
+            },
+            {
+              "q": "Kann ich GPT-Modelle lokal ausführen?",
+              "a": "Nicht die GPT-Spitzenmodelle: OpenAI bietet sie über API und Apps an. Unter Apache 2.0 veröffentlicht OpenAI aber die Open-Weight-Modelle gpt-oss; laut OpenAI läuft gpt-oss-20b mit 16 GB Speicher und gpt-oss-120b auf einer einzelnen 80-GB-GPU."
+            },
+            {
+              "q": "Wie lange dauert die Einrichtung eines lokalen LLM?",
+              "a": "Geschätzt etwa 10–40 Minuten: wenige Minuten für die Installation von Ollama oder LM Studio, dann der Modell-Download, abhängig von Größe und Leitung. Probleme mit GPU-Treibern können zusätzlich Zeit kosten."
+            },
+            {
+              "q": "Gilt die DSGVO auch für lokale LLMs?",
+              "a": "Ja. Die DSGVO gilt für die Verarbeitung personenbezogener Daten, egal wo das Modell läuft. Lokaler Betrieb vermeidet, dass Prompts an einen Modellanbieter gehen, Sie brauchen aber weiterhin eine Rechtsgrundlage, Schutzmaßnahmen und Dokumentation. Fragen Sie Ihren Datenschutzbeauftragten."
+            },
+            {
+              "q": "Ist ein lokales LLM für den Mittelstand geeignet?",
+              "a": "Es kann passen, etwa für interne Entwürfe und Zusammenfassungen, bei denen Daten im Haus bleiben sollen. Planen Sie Hardware, Wartung, Zugriffskontrolle und die Prüfung der Ergebnisse ein. Für Kundenanwendungen oder anspruchsvolle Aufgaben vergleichen Sie einen Cloud-Dienst mit Auftragsverarbeitungsvertrag."
             }
           ]
         },
@@ -3140,7 +3388,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- Aktuelle Claude-Modelle, Kontextfenster und Listenpreise",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- Aktuelle OpenAI-Modelle und Kontextfenster",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- Lizenzbedingungen für Llama 3.1",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Speicheroptionen des Mac Studio"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Speicheroptionen des Mac Studio",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- Lizenz und Speicherbedarf der Open-Weight-Modelle gpt-oss (Herstellerangaben)"
           ]
         },
         "commonMistakes": {
@@ -3235,6 +3484,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "Présentation interactive de 14 diapositives sur les limites des LLM locaux : qualité (chiffres Meta 8B contre 70B), vitesse, mémoire, données en direct, installation et choix entre local et cloud. Vitesses, mémoire et durées sont des estimations. Imprimable en PDF.",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -3523,7 +3774,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "Taille de modèle réaliste (Q4)": "70B",
               "À quoi s'attendre": "Plus proche du cloud, sans l'égaler"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-fr.svg",
+          "imageCaption": "Matériel nécessaire selon la taille du modèle, de 7B à 70B en Q4 (estimations)."
         },
         "whenHardwareMatters": {
           "title": "Quand le matériel compte-t-il ?",
@@ -3574,7 +3827,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**Une API cloud demande un compte, une clé et une requête.** Un LLM local demande un moteur comme [Ollama](/fr/local-llms/run-first-local-llm) ou LM Studio, un téléchargement de plusieurs gigaoctets et parfois des correctifs de pilotes. Comptez environ 10–40 minutes la première fois (estimation).",
             "Il faut ensuite l'entretenir : mises à jour, nouveaux modèles, compatibilité après les mises à jour système. Voir [installer Ollama](/fr/local-llms/run-first-local-llm) et, en cas de panne, le [dépannage des LLM locaux](/fr/local-llms/troubleshooting-local-llm-setup)."
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-fr.svg",
+          "imageCaption": "Durée d'installation : environ 10–40 minutes en local, environ 5 pour une API cloud (estimations)."
         },
         "whenSetupMatters": {
           "title": "Quand l'installation compte-t-elle ?",
@@ -3766,6 +4021,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "Qu'est-ce qu'un LLM privé ou auto-hébergé ?",
               "a": "Un modèle exécuté sur votre ordinateur ou serveur plutôt que via une API publique : vous maîtrisez la destination des données. Pour une équipe s'ajoutent droits d'accès, mises à jour, supervision et assez de mémoire GPU."
+            },
+            {
+              "q": "Puis-je exécuter un modèle 70B sur mon portable ?",
+              "a": "En général non. Un 70B demande environ 40–48 Go en Q4 (estimation) : un portable de 16 Go est trop juste. Les portables avec 64 Go ou plus de mémoire unifiée peuvent le charger, mais la vitesse dépend de la puce. Sur la plupart des portables, un modèle 7–8B ou 13B est le choix pratique."
+            },
+            {
+              "q": "Quels sont les meilleurs LLM locaux ?",
+              "a": "Il n'y a pas de meilleur modèle unique. Parmi les familles open weight : Llama, Qwen, Mistral, Gemma et gpt-oss. Choisissez une taille adaptée à votre mémoire, puis testez sur vos tâches. Voir notre [panorama des LLM locaux](/fr/local-llms/best-local-llms-2026)."
+            },
+            {
+              "q": "Puis-je utiliser un LLM local hors ligne ?",
+              "a": "Oui. Une fois l'application et le modèle téléchargés, l'inférence tourne sur votre machine sans Internet. La recherche web, les modèles cloud et les mises à jour demandent toujours une connexion."
+            },
+            {
+              "q": "Quelle est la fenêtre de contexte maximale en local ?",
+              "a": "Cela dépend du modèle et de la mémoire. Llama 3.1 gère jusqu'à 128K tokens, mais Ollama démarre à 4k sous 24 Gio de VRAM, 32k entre 24 et 48 Gio et 256k à partir de 48 Gio. Les modèles cloud phares actuels offrent environ 1 million de tokens."
+            },
+            {
+              "q": "Faut-il un GPU pour les LLM locaux ?",
+              "a": "Non, les petits modèles tournent sur CPU, mais lentement : environ 10–25 tokens/s pour un 7B (estimation). Un GPU ou Apple Silicon rend le chat bien plus confortable."
+            },
+            {
+              "q": "Combien coûte un LLM local ?",
+              "a": "Le logiciel et de nombreux modèles open weight se téléchargent gratuitement, selon leurs licences. Le coût, c'est le matériel, souvent $800–2,000, et l'électricité. À titre de comparaison, les tarifs publics de Claude vont de $0,10 à 8 par million de tokens en entrée et de $0,50 à 40 en sortie."
+            },
+            {
+              "q": "Ollama ou LM Studio ?",
+              "a": "Ollama convient à la ligne de commande, aux scripts et à l'exposition d'une API. LM Studio convient si vous préférez une interface graphique et propose aussi un serveur local. Les deux exécutent des modèles open weight. Voir [Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)."
+            },
+            {
+              "q": "Puis-je exécuter des modèles GPT en local ?",
+              "a": "Pas les modèles GPT phares : OpenAI les propose via son API et ses applications. OpenAI publie en revanche les modèles open weight gpt-oss sous Apache 2.0 ; selon OpenAI, gpt-oss-20b fonctionne avec 16 Go de mémoire et gpt-oss-120b sur un seul GPU de 80 Go."
+            },
+            {
+              "q": "Combien de temps faut-il pour installer un LLM local ?",
+              "a": "Environ 10–40 minutes, à titre d'estimation : quelques minutes pour installer Ollama ou LM Studio, puis le téléchargement du modèle, selon sa taille et votre connexion. Des soucis de pilotes GPU peuvent rallonger."
+            },
+            {
+              "q": "Le RGPD s'applique-t-il à un LLM local ?",
+              "a": "Oui. Le RGPD s'applique au traitement de données personnelles, où que tourne le modèle. En local, les prompts ne partent pas chez un fournisseur de modèle, mais il faut toujours une base légale, des mesures de sécurité et de la documentation. Consultez votre délégué à la protection des données."
+            },
+            {
+              "q": "Un LLM local convient-il à une PME ?",
+              "a": "Il peut convenir pour des brouillons et résumés internes quand les données doivent rester dans l'entreprise. Prévoyez matériel, maintenance, contrôle des accès et vérification des résultats. Pour un usage client ou exigeant, comparez avec un service cloud assorti d'un accord de traitement des données."
             }
           ]
         },
@@ -3778,7 +4077,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- Modèles Claude actuels, contexte et tarifs publics",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- Modèles OpenAI actuels et fenêtres de contexte",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- Conditions de licence de Llama 3.1",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Options de mémoire du Mac Studio"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Options de mémoire du Mac Studio",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- Licence et mémoire requise des modèles open weight gpt-oss (données du développeur)"
           ]
         },
         "commonMistakes": {
@@ -3873,6 +4173,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "ローカルLLMの制限を解説する14枚のスライドです。品質（Meta公表の8Bと70Bの比較）、速度、必要メモリ、最新データ、セットアップ、ローカルとクラウドの使い分けを扱います。速度・メモリ・所要時間は目安です。PDFに印刷できます。",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -4161,7 +4463,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "現実的なモデル規模（Q4）": "70B",
               "期待できること": "クラウドに近づくが同等ではない"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-ja.svg",
+          "imageCaption": "モデルサイズ別の必要ハードウェア（Q4の7B〜70B、目安）。"
         },
         "whenHardwareMatters": {
           "title": "ハードウェアが重要なのはいつか",
@@ -4212,7 +4516,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**クラウドAPIはアカウント、キー、1回のリクエストで始められます。** ローカルLLMには[Ollama](/ja/local-llms/run-first-local-llm)やLM Studioなどの推論ソフト、数GBのモデル取得、時にはドライバーの調整が必要です。初回は10〜40分程度を見込んでください（推定）。",
             "その後の保守も必要です。ソフトの更新、新しいモデルの取得、OS更新後の互換性確認です。[Ollamaの導入方法](/ja/local-llms/run-first-local-llm)と、不具合時は[トラブルシューティング](/ja/local-llms/troubleshooting-local-llm-setup)をご覧ください。"
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-ja.svg",
+          "imageCaption": "セットアップ時間：ローカルは約10〜40分、クラウドAPIは約5分（目安）。"
         },
         "whenSetupMatters": {
           "title": "導入の手間が重要なのはいつか",
@@ -4404,6 +4710,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "プライベートLLM（自己ホスト型）とは何ですか？",
               "a": "公開APIではなく自分のPCやサーバーで動かすモデルで、データの行き先を自分で管理できます。チームで使う場合は、アクセス管理、更新、監視、十分なGPUメモリが必要です。"
+            },
+            {
+              "q": "ノートパソコンで70Bモデルは実行できますか？",
+              "a": "通常は難しいです。70BモデルはQ4で約40〜48 GB必要なため（目安）、16 GBのノートでは足りません。ユニファイドメモリ64 GB以上のノートなら読み込めますが、速度はチップ次第です。多くのノートでは7〜8Bや13Bが現実的です。"
+            },
+            {
+              "q": "おすすめのローカルLLMはどれですか？",
+              "a": "唯一の最適なモデルはありません。オープンウェイトにはLlama、Qwen、Mistral、Gemma、gpt-ossなどがあります。メモリに収まるサイズを選び、自分の作業で試してください。[ローカルLLMの一覧](/ja/local-llms/best-local-llms-2026)も参照してください。"
+            },
+            {
+              "q": "ローカルLLMはオフラインで使えますか？",
+              "a": "はい。アプリとモデルをダウンロードした後は、インターネットなしで推論できます。Web検索、クラウドモデル、更新には接続が必要です。"
+            },
+            {
+              "q": "ローカルLLMの最大コンテキストはどのくらいですか？",
+              "a": "モデルとメモリによります。Llama 3.1は最大128Kトークンに対応しますが、Ollamaの初期値はVRAM 24 GiB未満で4k、24〜48 GiBで32k、48 GiB以上で256kです。現行のクラウド最上位モデルは約100万トークンです。"
+            },
+            {
+              "q": "ローカルLLMにGPUは必要ですか？",
+              "a": "いいえ。小型モデルはCPUでも動きますが遅く、7Bで毎秒約10〜25トークンです（目安）。GPUやApple Siliconがあるとチャットがかなり快適になります。"
+            },
+            {
+              "q": "ローカルLLMの費用はいくらですか？",
+              "a": "ソフトと多くのオープンウェイトモデルは、ライセンスの範囲で無料でダウンロードできます。かかるのは機器代（多くは$800〜2,000）と電気代です。参考までに、Claudeの定価は100万トークンあたり入力$0.10〜8、出力$0.50〜40です。"
+            },
+            {
+              "q": "OllamaとLM Studioのどちらを使うべきですか？",
+              "a": "コマンドライン、スクリプト、API提供にはOllamaが向いています。画面操作を好むならLM Studioで、こちらもローカルサーバーを使えます。どちらもオープンウェイトモデルを実行できます。[OllamaとLM Studioの比較](/ja/local-llms/ollama-vs-lm-studio)もご覧ください。"
+            },
+            {
+              "q": "GPTモデルをローカルで実行できますか？",
+              "a": "最上位のGPTモデルはできません。OpenAIはAPIとアプリで提供しています。一方、OpenAIはオープンウェイトのgpt-ossをApache 2.0で公開しており、同社によるとgpt-oss-20bは16 GBのメモリ、gpt-oss-120bは80 GBのGPU 1枚で動きます。"
+            },
+            {
+              "q": "ローカルLLMのセットアップにはどのくらい時間がかかりますか？",
+              "a": "目安として約10〜40分です。OllamaやLM Studioの導入は数分で、その後のモデルのダウンロードはサイズと回線速度によります。GPUドライバーの不具合で長引くこともあります。"
+            },
+            {
+              "q": "ローカルLLMでも個人情報保護法は適用されますか？",
+              "a": "はい。個人情報保護法は、モデルがどこで動くかに関係なく個人データの取り扱いに適用されます。ローカル実行ならプロンプトをモデル提供者に送らずに済みますが、利用目的の管理や安全管理措置は引き続き必要です。社内の担当者に確認してください。"
+            },
+            {
+              "q": "ローカルLLMは中小企業に向いていますか？",
+              "a": "データを社内に置きたい下書きや要約には向く場合があります。機器、保守、アクセス管理、出力の確認を見込んでください。顧客向けや高度な作業では、データ処理契約のあるクラウドサービスと比較しましょう。"
             }
           ]
         },
@@ -4416,7 +4766,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- 現行のClaudeモデル、コンテキスト長、定価",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- 現行のOpenAIモデルとコンテキスト長",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- Llama 3.1のライセンス条件",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studioのメモリ構成"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studioのメモリ構成",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- オープンウェイトモデルgpt-ossのライセンスと必要メモリ（開発元の公表値）"
           ]
         },
         "commonMistakes": {
@@ -4511,6 +4862,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "14页交互式幻灯片，介绍本地LLM的局限：质量（Meta公布的8B与70B对比）、速度、内存需求、实时数据、部署，以及本地与云端的取舍。速度、内存和时间均为估算。可打印为PDF。",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -4799,7 +5152,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "实用模型规模（Q4）": "70B",
               "预期表现": "接近云端，但并不等同"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-zh.svg",
+          "imageCaption": "按模型大小划分的硬件需求（Q4下7B至70B，估算）。"
         },
         "whenHardwareMatters": {
           "title": "什么时候硬件很重要？",
@@ -4850,7 +5205,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**云端API只需账号、密钥和一次请求。** 本地LLM需要[Ollama](/zh/local-llms/run-first-local-llm)或LM Studio等推理软件、数GB的模型下载，有时还要处理驱动问题。首次部署大约需要10–40分钟（估计值）。",
             "之后还要维护：更新软件、下载新模型、系统升级后检查兼容性。参见[如何安装Ollama](/zh/local-llms/run-first-local-llm)，出错时查看[本地LLM故障排查](/zh/local-llms/troubleshooting-local-llm-setup)。"
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-zh.svg",
+          "imageCaption": "部署时间：本地约10–40分钟，云API约5分钟（估算）。"
         },
         "whenSetupMatters": {
           "title": "什么时候部署难度很重要？",
@@ -5042,6 +5399,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "什么是私有化或自托管LLM？",
               "a": "在自己的电脑或服务器上运行模型而不是调用公共API，数据去向由您掌控。供团队使用时还需访问控制、更新、监控以及足够的显存。"
+            },
+            {
+              "q": "笔记本能运行70B模型吗？",
+              "a": "通常不行。70B模型在Q4下约需40–48 GB（估算），16 GB笔记本不够。统一内存64 GB及以上的笔记本可以加载，但速度取决于芯片。多数笔记本更适合7–8B或13B模型。"
+            },
+            {
+              "q": "哪些本地LLM最好？",
+              "a": "没有唯一的最佳模型。开放权重系列包括Llama、Qwen、Mistral、Gemma和gpt-oss。选择内存装得下的大小，再用自己的任务测试。可参阅[本地LLM概览](/zh/local-llms/best-local-llms-2026)。"
+            },
+            {
+              "q": "本地LLM可以离线使用吗？",
+              "a": "可以。应用和模型下载完成后，推理在本机运行，无需联网。网页搜索、云端模型和更新仍需连接。"
+            },
+            {
+              "q": "本地LLM的最大上下文窗口是多少？",
+              "a": "取决于模型和内存。Llama 3.1最高支持128K token，但Ollama默认值为：显存低于24 GiB时4k，24–48 GiB时32k，48 GiB及以上256k。当前云端旗舰模型约为100万token。"
+            },
+            {
+              "q": "运行本地LLM需要GPU吗？",
+              "a": "不需要。小模型可在CPU上运行，但较慢：7B模型约每秒10–25个token（估算）。GPU或Apple Silicon会让对话流畅得多。"
+            },
+            {
+              "q": "运行本地LLM要花多少钱？",
+              "a": "软件和许多开放权重模型可按其许可证免费下载。成本在硬件（通常$800–2,000）和电费。作为对比，Claude的标价为每百万输入token $0.10–8、每百万输出token $0.50–40。"
+            },
+            {
+              "q": "该用Ollama还是LM Studio？",
+              "a": "Ollama适合命令行、脚本和提供API。偏好图形界面可选LM Studio，它也提供本地服务器。两者都能运行开放权重模型。参见[Ollama与LM Studio对比](/zh/local-llms/ollama-vs-lm-studio)。"
+            },
+            {
+              "q": "能在本地运行GPT模型吗？",
+              "a": "旗舰GPT模型不行：OpenAI通过API和应用提供。但OpenAI以Apache 2.0发布了开放权重的gpt-oss模型；据OpenAI称，gpt-oss-20b可在16 GB内存内运行，gpt-oss-120b可在单张80 GB GPU上运行。"
+            },
+            {
+              "q": "部署本地LLM需要多长时间？",
+              "a": "估算约10–40分钟：安装Ollama或LM Studio只需几分钟，之后下载模型，时间取决于大小和网速。GPU驱动问题可能让时间变长。"
+            },
+            {
+              "q": "使用本地LLM还需要遵守《个人信息保护法》吗？",
+              "a": "需要。无论模型在哪里运行，处理个人信息都受该法约束。本地运行可避免把提示词发给模型服务商，但仍需合法依据、安全措施和记录。请咨询合规负责人。"
+            },
+            {
+              "q": "本地LLM适合小企业吗？",
+              "a": "对需要数据留在内部的起草和摘要工作可能合适。要考虑硬件、维护、访问控制和结果复核。面向客户或要求高的工作，应与签有数据处理协议的云服务进行比较。"
             }
           ]
         },
@@ -5054,7 +5455,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- 现行Claude模型、上下文窗口和标价",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- 现行OpenAI模型与上下文窗口",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- Llama 3.1许可条款",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studio内存配置"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studio内存配置",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- 开放权重模型gpt-oss的许可证与内存需求（开发方数据）"
           ]
         },
         "commonMistakes": {
@@ -5142,6 +5544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ]
         }
       },
+      "gammaEmbedUrl": "/presentations/local-llm-limitations-static.html",
+      "gammaDescription": "로컬 LLM의 한계를 다루는 14장짜리 인터랙티브 슬라이드(영어)입니다. 품질(Meta가 공개한 8B와 70B 수치), 속도, 메모리, 최신 데이터, 설치, 로컬과 클라우드의 선택 기준을 설명합니다. 속도·메모리·시간은 추정치이며 PDF로 인쇄할 수 있습니다.",
       "sections": {
         "inOneSentence": {
           "id": "in-one-sentence",
@@ -5429,7 +5833,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "현실적인 모델 크기(Q4)": "70B",
               "예상 성능": "클라우드에 가까워지나 같지는 않음"
             }
-          ]
+          ],
+          "image": "/images/local-llm-limitations-hardware-requirements-en.svg",
+          "imageCaption": "모델 크기별 하드웨어 요구사항(Q4 기준 7B~70B, 추정치, 영어 도표)."
         },
         "whenHardwareMatters": {
           "title": "하드웨어가 중요한 경우는?",
@@ -5480,7 +5886,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "content": [
             "**클라우드 API는 계정, 키, 요청 한 번이면 됩니다.** 로컬 LLM은 [Ollama](/ko/local-llms/run-first-local-llm)나 LM Studio 같은 추론 소프트웨어, 수 GB의 모델 다운로드, 때로는 드라이버 조치가 필요합니다. 첫 설치에는 대략 10–40분이 걸립니다(추정).",
             "이후에도 소프트웨어 업데이트, 새 모델 다운로드, 시스템 업데이트 후 호환성 확인이 필요합니다. [Ollama 설치 방법](/ko/local-llms/run-first-local-llm)과 문제 발생 시 [문제 해결](/ko/local-llms/troubleshooting-local-llm-setup)을 참고하십시오."
-          ]
+          ],
+          "image": "/images/local-llm-limitations-setup-time-en.svg",
+          "imageCaption": "설치 시간: 로컬 약 10~40분, 클라우드 API 약 5분(추정치, 영어 도표)."
         },
         "whenSetupMatters": {
           "title": "설치 복잡성이 중요한 경우는?",
@@ -5671,6 +6079,50 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             {
               "q": "프라이빗 LLM(자체 호스팅)이란 무엇입니까?",
               "a": "공개 API 대신 내 컴퓨터나 서버에서 모델을 실행해 데이터 흐름을 직접 통제하는 방식입니다. 팀에서 쓰려면 접근 제어, 업데이트, 모니터링, 충분한 GPU 메모리가 필요합니다."
+            },
+            {
+              "q": "노트북에서 70B 모델을 실행할 수 있습니까?",
+              "a": "대개는 어렵습니다. 70B 모델은 Q4에서 약 40~48GB가 필요하므로(추정) 16GB 노트북으로는 부족합니다. 통합 메모리 64GB 이상인 노트북은 불러올 수 있지만 속도는 칩에 따라 다릅니다. 대부분의 노트북에서는 7~8B 또는 13B 모델이 현실적입니다."
+            },
+            {
+              "q": "어떤 로컬 LLM이 가장 좋습니까?",
+              "a": "하나뿐인 최고의 모델은 없습니다. 오픈 웨이트 계열로는 Llama, Qwen, Mistral, Gemma, gpt-oss 등이 있습니다. 메모리에 맞는 크기를 골라 직접 작업으로 시험해 보십시오. [로컬 LLM 개요](/ko/local-llms/best-local-llms-2026)도 참고하십시오."
+            },
+            {
+              "q": "로컬 LLM을 오프라인에서 쓸 수 있습니까?",
+              "a": "네. 앱과 모델을 내려받은 뒤에는 인터넷 없이 내 컴퓨터에서 추론합니다. 웹 검색, 클라우드 모델, 업데이트에는 연결이 필요합니다."
+            },
+            {
+              "q": "로컬 LLM의 최대 컨텍스트 윈도우는 얼마입니까?",
+              "a": "모델과 메모리에 따라 다릅니다. Llama 3.1은 최대 128K 토큰을 지원하지만 Ollama 기본값은 VRAM 24GiB 미만에서 4k, 24~48GiB에서 32k, 48GiB 이상에서 256k입니다. 현재 클라우드 주력 모델은 약 100만 토큰을 제공합니다."
+            },
+            {
+              "q": "로컬 LLM에 GPU가 필요합니까?",
+              "a": "아닙니다. 소형 모델은 CPU에서도 돌지만 느립니다. 7B 모델 기준 초당 약 10~25토큰입니다(추정). GPU나 Apple Silicon이 있으면 대화가 훨씬 편해집니다."
+            },
+            {
+              "q": "로컬 LLM을 운영하는 비용은 얼마입니까?",
+              "a": "소프트웨어와 많은 오픈 웨이트 모델은 라이선스 범위에서 무료로 내려받습니다. 비용은 하드웨어(흔히 $800~2,000)와 전기료입니다. 참고로 Claude 정가는 입력 100만 토큰당 $0.10~8, 출력 100만 토큰당 $0.50~40입니다."
+            },
+            {
+              "q": "Ollama와 LM Studio 중 무엇을 써야 합니까?",
+              "a": "명령줄, 스크립트, API 제공에는 Ollama가 맞습니다. 그래픽 화면을 선호하면 LM Studio가 맞으며 로컬 서버도 제공합니다. 둘 다 오픈 웨이트 모델을 실행합니다. [Ollama와 LM Studio 비교](/ko/local-llms/ollama-vs-lm-studio)를 참고하십시오."
+            },
+            {
+              "q": "GPT 모델을 로컬에서 실행할 수 있습니까?",
+              "a": "주력 GPT 모델은 안 됩니다. OpenAI가 API와 앱으로 제공합니다. 다만 OpenAI는 오픈 웨이트 gpt-oss 모델을 Apache 2.0으로 공개했으며, OpenAI에 따르면 gpt-oss-20b는 16GB 메모리에서, gpt-oss-120b는 80GB GPU 한 장에서 실행됩니다."
+            },
+            {
+              "q": "로컬 LLM 설치에는 얼마나 걸립니까?",
+              "a": "추정치로 약 10~40분입니다. Ollama나 LM Studio 설치는 몇 분이며 모델 다운로드 시간은 크기와 회선 속도에 따라 다릅니다. GPU 드라이버 문제로 더 걸릴 수 있습니다."
+            },
+            {
+              "q": "로컬 LLM에도 개인정보 보호법이 적용됩니까?",
+              "a": "네. 모델이 어디에서 실행되든 개인정보 처리에는 개인정보 보호법이 적용됩니다. 로컬 실행은 프롬프트를 모델 제공업체에 보내지 않지만, 적법한 근거와 안전 조치, 기록은 여전히 필요합니다. 개인정보 보호책임자에게 확인하십시오."
+            },
+            {
+              "q": "로컬 LLM은 중소기업에 적합합니까?",
+              "a": "데이터를 사내에 두어야 하는 초안 작성과 요약에는 적합할 수 있습니다. 하드웨어, 유지보수, 접근 통제, 결과 검토를 계획해야 합니다. 고객 대상이나 어려운 작업은 데이터 처리 계약이 있는 클라우드 서비스와 비교하십시오."
             }
           ]
         },
@@ -5683,7 +6135,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Anthropic: Claude models overview](https://platform.claude.com/docs/en/models/overview) -- 현재 Claude 모델, 컨텍스트, 정가",
             "[OpenAI: Models](https://developers.openai.com/api/docs/models) -- 현재 OpenAI 모델과 컨텍스트 윈도우",
             "[Llama 3.1 Community License](https://www.llama.com/llama3_1/license/) -- Llama 3.1 라이선스 조건",
-            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studio 메모리 구성"
+            "[Apple: Mac Studio specs](https://www.apple.com/mac-studio/specs/) -- Mac Studio 메모리 구성",
+            "[OpenAI: gpt-oss-20b model card](https://huggingface.co/openai/gpt-oss-20b) -- 오픈 웨이트 모델 gpt-oss의 라이선스와 메모리 요구량(개발사 발표)"
           ]
         },
         "commonMistakes": {
