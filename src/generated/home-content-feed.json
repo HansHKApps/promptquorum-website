@@ -7859,81 +7859,81 @@
   {
     "lang": "en",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: Local LLM Comparison 2026",
-    "excerpt": "Qwen3.8-27B wins coding: 61.7 SWE-bench Pro, fits 24 GB. Llama 4 Scout: 10M context, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU on 14 GB. Best per task?",
+    "excerpt": "Qwen3.8-27B, our coding pick: 61.7 SWE-bench Pro, fits 24 GB. Llama 4 Scout: 10M context, ~67 GB VRAM. Mistral Small 3.1: 80.6% MMLU on 15 GB. Best per task?",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral Small 24B: 2026 Benchmark-Vergleich",
-    "excerpt": "Qwen3.8-27B gewinnt beim Coding: 61,7 SWE-bench Pro, läuft auf 24 GB. Llama 4 Scout: 10M-Kontext, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU auf 14 GB.",
+    "excerpt": "Qwen3.8-27B, unsere Coding-Wahl: 61,7 SWE-bench Pro, läuft auf 24 GB. Llama 4 Scout: 10M-Kontext, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU auf 15 GB.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral Small 24B : Comparaison des benchmarks 2026",
-    "excerpt": "Qwen3.8-27B gagne au codage : 61,7 SWE-bench Pro, tient dans 24 Go. Llama 4 Scout : contexte 10M, ~55 Go VRAM. Mistral Small 3.1 : 79 % MMLU à 14 Go.",
+    "excerpt": "Qwen3.8-27B, notre choix pour le code : 61,7 SWE-bench Pro, tient dans 24 Go. Llama 4 Scout : contexte 10M, ~67 Go VRAM. Mistral Small 3.1 : 80,6 % MMLU à 15 Go.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral：2026ベンチマーク比較",
-    "excerpt": "Qwen3.8-27BはSWE-bench Pro 61.7で24 GBに収まります。Llama 4 Scoutは10Mコンテキスト、Mistral Small 3.1はMMLU 79%。用途別に比較します。",
+    "excerpt": "Qwen3.8-27BはSWE-bench Pro 61.7で24 GBに収まります。Llama 4 Scoutは10Mコンテキスト、Mistral Small 3.1はMMLU 80.6%。用途別に比較します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral：2026基准对比",
-    "excerpt": "Qwen3.8-27B在SWE-bench Pro得分61.7，24 GB可运行。Llama 4 Scout支持10M上下文，Mistral Small 3.1的MMLU为79%。按任务对比。",
+    "excerpt": "Qwen3.8-27B在SWE-bench Pro得分61.7，24 GB可运行。Llama 4 Scout支持10M上下文，Mistral Small 3.1的MMLU为80.6%。按任务对比。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: Comparativa de LLM Local 2026",
-    "excerpt": "Qwen3.8-27B gana en código: 61,7 SWE-bench Pro, cabe en 24 GB. Llama 4 Scout: contexto 10M, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU en 14 GB.",
+    "excerpt": "Qwen3.8-27B, nuestra opción para programar: 61,7 SWE-bench Pro, cabe en 24 GB. Llama 4 Scout: contexto 10M, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU en 15 GB.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: Comparação de LLM Local 2026",
-    "excerpt": "Qwen3.8-27B vence em código: 61,7 SWE-bench Pro, cabe em 24 GB. Llama 4 Scout: contexto 10M, ~55 GB VRAM. Mistral Small 3.1: 79% MMLU em 14 GB.",
+    "excerpt": "Qwen3.8-27B, nossa opção para programar: 61,7 SWE-bench Pro, cabe em 24 GB. Llama 4 Scout: contexto 10M, ~67 GB VRAM. Mistral Small 3.1: 80,6% MMLU em 15 GB.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "⁨Qwen3.8-27B⁩ مقابل ⁨Llama 4⁩ مقابل ⁨Mistral⁩: مقارنة ⁨LLM⁩ المحلي ⁨2026⁩",
-    "excerpt": "⁨Qwen3.8-27B⁩ يتفوق برمجياً: ⁨61.7 SWE-bench Pro⁩ على ⁨24 GB. Llama 4 Scout⁩: سياق ⁨10M. Mistral Small 3.1⁩: ⁨79% MMLU⁩ على ⁨14 GB⁩. أي نموذج يفوز؟",
+    "excerpt": "⁨Qwen3.8-27B⁩ اختيارنا للبرمجة: ⁨61.7 SWE-bench Pro⁩ على ⁨24 GB. Llama 4 Scout⁩: سياق ⁨10M. Mistral Small 3.1⁩: ⁨80.6% MMLU⁩ على ⁨15 GB⁩. أي نموذج يفوز؟",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "Qwen3.8-27B vs Llama 4 vs Mistral: 로컬 LLM 비교 2026",
-    "excerpt": "Qwen3.8-27B 61.7 SWE-bench Pro(24GB), Llama 4 Scout 10M 컨텍스트, Mistral 79% MMLU. 작업별 비교.",
+    "excerpt": "Qwen3.8-27B 61.7 SWE-bench Pro(24GB), Llama 4 Scout 10M 컨텍스트, Mistral 80.6% MMLU. 작업별 비교.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-17",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/qwen-vs-llama-vs-mistral",
     "cluster": "local-llms"
   },
@@ -25033,7 +25033,7 @@
     "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Official CPML license text for XTTS v2 (non-commercial), linked from Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Full license table, VRAM comparison.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25042,7 +25042,7 @@
     "title": "Lokale TTS- und Voice-Cloning-Lizenzen 2026: Welche Engines erlauben kommerzielle Nutzung (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Offizieller CPML-Lizenztext für XTTS v2 (nicht kommerziell), verlinkt von Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Lizenztabelle, VRAM-Vergleich.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25051,7 +25051,7 @@
     "title": "Licences TTS local et clonage vocal 2026 : quels moteurs autorisent l'usage commercial (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Texte officiel de la licence CPML pour XTTS v2 (non commerciale), lié depuis Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Tableau des licences, comparatif VRAM.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25060,7 +25060,7 @@
     "title": "ローカルTTSとボイスクローニングのライセンス2026：商用利用できるエンジンは？（Piper、XTTS v2、F5-TTS、Coqui）",
     "excerpt": "XTTS v2の公式CPMLライセンス全文（非商用)、Hugging Faceへのリンク付き。Piper=GPL-3.0-or-later、F5-TTS=CC-BY-NC。ライセンス表とVRAM比較。2026年版。",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25069,7 +25069,7 @@
     "title": "本地TTS与声音克隆许可证2026：哪些引擎允许商业使用（Piper、XTTS v2、F5-TTS、Coqui）",
     "excerpt": "XTTS v2的官方CPML许可证全文（非商业），链接自Hugging Face。Piper=GPL-3.0-or-later，F5-TTS=CC-BY-NC。含许可证对照表与VRAM对比。2026版。",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25078,7 +25078,7 @@
     "title": "Licencias de TTS local y clonación de voz 2026: qué motores permiten uso comercial (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Texto oficial de la licencia CPML de XTTS v2 (no comercial), enlazado desde Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Tabla de licencias, comparativa VRAM.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25087,7 +25087,7 @@
     "title": "Licenças de TTS local e clonagem de voz 2026: quais motores permitem uso comercial (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "Texto oficial da licença CPML do XTTS v2 (não comercial), vinculado do Hugging Face. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. Tabela de licenças, comparação VRAM.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25096,7 +25096,7 @@
     "title": "تراخيص ⁨TTS⁩ المحلي واستنساخ الصوت ⁨2026⁩: أي المحركات تسمح بالاستخدام التجاري (⁨Piper⁩ و⁨XTTS v2⁩ و⁨F5-TTS⁩ و⁨Coqui⁩)",
     "excerpt": "نص ترخيص ⁨CPML⁩ الرسمي لـ ⁨XTTS v2⁩ (غير تجاري)، من ⁨Hugging Face⁩. ⁨Piper⁩=⁨GPL-3.0-or-later⁩، ⁨F5-TTS⁩=⁨CC-BY-NC⁩. جدول التراخيص ومقارنة ⁨VRAM⁩.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -25105,7 +25105,7 @@
     "title": "로컬 TTS 및 음성 복제 라이선스 2026: 상업적 사용이 가능한 엔진 (Piper, XTTS v2, F5-TTS, Coqui)",
     "excerpt": "XTTS v2의 공식 CPML 라이선스 전문(비상업용), Hugging Face 링크 포함. Piper=GPL-3.0-or-later, F5-TTS=CC-BY-NC. 라이선스 표와 VRAM 비교.",
     "publishDate": "2026-05-14",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
     "cluster": "power-local-llm"
   },
@@ -39127,7 +39127,7 @@
     "title": "Windsurf Review: From Codeium to a $2.4B Google Deal to Devin Desktop",
     "excerpt": "Yes. Cognition AI renamed Windsurf to Devin Desktop on June 2, 2026, after buying it in July 2025. Rebrand history, owners, downloads and pricing status.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39136,7 +39136,7 @@
     "title": "Windsurf Review: Von Codeium zum 2,4-Mrd.-$-Google-Deal bis Devin Desktop",
     "excerpt": "Ja, Windsurf heißt jetzt Devin Desktop: Cognition AI benannte es am 2. Juni 2026 um, nachdem es im Juli 2025 übernommen wurde. Historie, Download, Preise.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39145,7 +39145,7 @@
     "title": "Windsurf Review : de Codeium au deal Google à 2,4 Md$ jusqu'à Devin Desktop",
     "excerpt": "Oui, Windsurf s'appelle désormais Devin Desktop : Cognition AI l'a renommé le 2 juin 2026, après son rachat en juillet 2025. Historique, téléchargement, prix.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39154,7 +39154,7 @@
     "title": "Windsurf レビュー: Codeium から24億ドルのGoogleとの契約、そしてDevin Desktopへ",
     "excerpt": "はい、WindsurfはDevin Desktopになりました。Cognition AIが2025年7月に買収し、2026年6月2日に改称。経緯、所有者、ダウンロード、料金の状況を解説します。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39163,7 +39163,7 @@
     "title": "Windsurf 评测：从 Codeium 到 24 亿美元谷歌交易，再到 Devin Desktop",
     "excerpt": "是的，Windsurf 现已更名为 Devin Desktop：Cognition AI 于 2025 年 7 月收购，并在 2026 年 6 月 2 日更名。含更名经过、所有者、下载与定价现状。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39172,7 +39172,7 @@
     "title": "Windsurf Review: de Codeium al acuerdo de Google por 2.400 M$ hasta Devin Desktop",
     "excerpt": "Sí, Windsurf ahora es Devin Desktop: Cognition AI lo renombró el 2 de junio de 2026 tras comprarlo en julio de 2025. Historia, dueños, descarga y precios.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39181,7 +39181,7 @@
     "title": "Windsurf Review: da Codeium ao acordo de US$ 2,4 bi com o Google até o Devin Desktop",
     "excerpt": "Sim, o Windsurf agora é Devin Desktop: a Cognition AI o renomeou em 2 de junho de 2026, após comprá-lo em julho de 2025. Histórico, download e preços.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39190,7 +39190,7 @@
     "title": "مراجعة Windsurf: من Codeium إلى صفقة Google بقيمة 2.4 مليار دولار وصولاً إلى Devin Desktop",
     "excerpt": "نعم، أصبح Windsurf هو Devin Desktop: أعادت Cognition AI تسميته في 2 يونيو 2026 بعد شرائه في يوليو 2025. التاريخ والتنزيل وحالة الأسعار.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },
@@ -39199,7 +39199,7 @@
     "title": "Windsurf 리뷰: Codeium에서 24억 달러 규모의 Google 계약을 거쳐 Devin Desktop까지",
     "excerpt": "네, Windsurf는 이제 Devin Desktop입니다. Cognition AI가 2025년 7월 인수해 2026년 6월 2일 이름을 바꿨습니다. 개명 경위, 소유사, 다운로드, 요금 현황.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/windsurf-review",
     "cluster": "power-local-llm"
   },

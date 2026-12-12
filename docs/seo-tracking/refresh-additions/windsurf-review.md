@@ -1,0 +1,504 @@
+
+## 2026-12-12 (vs origin/main)
+- **Windsurf, the AI code editor formerly called Codeium, has been "Devin Desktop" since June 2, 2026.** Cognition AI bought the company in July 2025, days after Google paid for a separate license of Windsurf\'s technology and hired its CEO. The editor is still available and still a VS Code-based IDE,
+- Windsurf is still available today, but as of June 2026 it operates under the name "Devin Desktop," owned by Cognition AI. Windsurf.com now redirects to devin.ai. This followed a July 2025 sequence: a reported $3 billion OpenAI acquisition collapsed, Google then paid roughly $2.4 billion to license W
+- What Does the Editor Do Today?
+- Cascade was removed on September 8, 2026; Devin Local replaced it. Latest release listed: 3.17.16, December 9, 2026
+- This review is based on Devin\'s own documentation, changelog, pricing page and blog, the windsurf.com redirect, and reporting from Bloomberg, TechCrunch, Computerworld and CNBC. PromptQuorum has not tested the Devin Local agent.
+- The ownership history is covered by several independent outlets. Product details below come from Devin\'s documentation and change often, so check the changelog before relying on them.
+- What Does the Editor Do Today?
+- **The editor\'s agent is now "Devin Local", which works on your machine with your files, tools and terminal; the earlier "Cascade" agent has been removed.** Cognition describes Devin Desktop as the same IDE as Windsurf, with a view for managing local and cloud agents on top.
+- Devin Local: the primary local agent, with Code, Smart, Ask, Plan and Bypass Permissions modes, subagents and git worktrees
+- Tab completions and inline edits, listed as unlimited on the Free plan
+- Agent Command Center: one view for local and cloud agent sessions
+- Models: hosted models, including Cognition\'s SWE family (such as SWE-2.1) and models from OpenAI, Anthropic and Google
+- MCP servers, rules, skills, hooks and plugins to extend the agent
+- Cascade: the earlier agent, announced as a fallback until July 1, 2026 and removed in version 3.9.19 (September 8, 2026)
+- "Local" in Devin Local refers to where the agent acts, not where the model runs. The documentation we reviewed lists hosted models and describes no built-in option to run a local model. PromptQuorum has not tested third-party extensions or agents for this.
+- September 8, 2026: Cascade is removed from Devin Desktop. The same day Cognition announced a round of over $2 billion at a $48 billion valuation
+- December 3, 2026: Cognition announced over $3 billion in new funding at a $78 billion valuation
+- A VS Code-based IDE. Extensions, keybindings and settings carry over from Windsurf.
+- Free $0; Pro $20/month; Max $200/month; Teams $80/month; Enterprise custom. Usage quotas apply.
+- 3.17.16, December 9, 2026 (official changelog)
+- Devin Local. Cascade was removed on September 8, 2026.
+- Maintenance mode. Devin recommends connecting JetBrains IDEs over ACP.
+- [Devin Desktop changelog](https://docs.devin.ai/desktop/changelog)
+- [Devin Desktop FAQ](https://docs.devin.ai/desktop/devin-desktop-faq)
+- Want to check usage quotas and plan limits before committing budget, or find them too tight
+- Want the model itself to run on your own computer
+- Not cost-fixed: paid plans come with usage quotas, and extra usage is billed at API prices on Pro
+- No built-in local model option is documented: the listed models are hosted
+- Mistake 4: Relying on older pricing and feature reviews
+- Older reviews describe prompt credits, a $15 Pro plan and the Cascade agent. The current pricing page lists Free, Pro at $20/month, Max at $200/month, Teams at $80/month and Enterprise, and Cascade is gone.
+- Mistake 5: Assuming "Devin Local" means a local model
+- Devin Local is an agent that runs on your machine and edits your files. The models it uses in the documented list are hosted services, so prompts and code context are sent to them.
+- There is a Free plan at $0 with a light quota, limited model choice and unlimited inline edits and Tab completions. Pro costs $20/month, Max $200/month and Teams $80/month; Enterprise is priced on request.
+- Cascade was Windsurf\'s AI agent for multi-file changes. It is no longer the current agent: Devin Local succeeded it, and Cascade was removed from Devin Desktop on September 8, 2026 (version 3.9.19).
+- PromptQuorum has not tested the Devin Local agent for this review. The facts here come from Devin\'s documentation, changelog and pricing page, the windsurf.com redirect and press reporting.
+- Why did Windsurf change its name to Devin Desktop?
+- Cognition says it is unifying its products under the Devin brand: Devin Cloud, Devin Desktop, Devin CLI and Devin Review.
+- Do my Windsurf rules and settings still work?
+- Yes, according to the official FAQ: settings are ported automatically and .windsurfrules and .windsurf/rules/ are still read, with .devin/ now preferred. The app itself is renamed to Devin, which can matter for company device policies.
+- Can I run a local model in Devin Desktop?
+- The documentation we reviewed lists hosted models only and describes no local model option. PromptQuorum has not tested this. For a local model, look at an open-source assistant such as [Cline](/power-local-llm/cline-review).
+- Does the Windsurf JetBrains plugin still work?
+- It is in maintenance mode and newer JetBrains releases can break it. Devin recommends connecting JetBrains IDEs to Devin over ACP instead.
+- How does Devin Desktop compare with Cursor?
+- Both are proprietary AI-first code editors. Devin Desktop adds one view for managing local and cloud agents. PromptQuorum has not benchmarked one against the other, so compare the current plans and models on both sites.
+- The official Devin site; windsurf.com redirects to devin.ai.
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- Official announcement of the rename and of Devin Local as Cascade\'s successor.
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- Official answers on plans, settings, rules and the JetBrains plugin.
+- https://docs.devin.ai/desktop/changelog
+- Release dates, including the removal of Cascade in version 3.9.19.
+- Current plans and prices.
+- https://docs.devin.ai/desktop/models
+- List of available hosted models.
+- https://cognition.com/blog/cognition-at-78b
+- Cognition, December 3, 2026
+- Cognition\'s announcement of its funding round at a $78 billion valuation.
+- **Windsurf, der KI-Code-Editor, der früher Codeium hieß, heißt seit dem 2. Juni 2026 „Devin Desktop".** Cognition AI übernahm das Unternehmen im Juli 2025, wenige Tage nachdem Google separat für eine Lizenz der Windsurf-Technologie gezahlt und den CEO abgeworben hatte. Der Editor ist weiterhin verfü
+- Windsurf ist auch heute noch verfügbar, operiert seit Juni 2026 jedoch unter dem Namen „Devin Desktop", im Besitz von Cognition AI. Windsurf.com leitet inzwischen auf devin.ai weiter. Dem ging im Juli 2025 folgende Abfolge voraus: Eine gemeldete Übernahme durch OpenAI für 3 Milliarden US-Dollar sche
+- Was kann der Editor heute?
+- Cascade wurde am 8. September 2026 entfernt; Devin Local ist der Nachfolger. Neueste gelistete Version: 3.17.16 vom 9. Dezember 2026
+- Diese Review stützt sich auf Dokumentation, Changelog, Preisseite und Blog von Devin, die Weiterleitung von windsurf.com sowie Berichte von Bloomberg, TechCrunch, Computerworld und CNBC. PromptQuorum hat den Agenten Devin Local nicht getestet.
+- Die Eigentümergeschichte ist durch mehrere unabhängige Medien belegt. Die Produktdetails unten stammen aus der Devin-Dokumentation und ändern sich oft; prüfen Sie deshalb den Changelog, bevor Sie sich darauf verlassen.
+- Was kann der Editor heute?
+- **Der Agent des Editors heißt jetzt „Devin Local" und arbeitet auf Ihrem Rechner mit Ihren Dateien, Werkzeugen und dem Terminal; der frühere Agent „Cascade" wurde entfernt.** Cognition beschreibt Devin Desktop als dieselbe IDE wie Windsurf, ergänzt um eine Ansicht zur Steuerung lokaler und Cloud-Age
+- Devin Local: der primäre lokale Agent mit den Modi Code, Smart, Ask, Plan und Bypass Permissions, Subagents und Git-Worktrees
+- Tab-Vervollständigung und Inline-Edits, im Free-Tarif als unbegrenzt ausgewiesen
+- Agent Command Center: eine Ansicht für lokale und Cloud-Agenten-Sitzungen
+- Modelle: gehostete Modelle, darunter die SWE-Familie von Cognition (etwa SWE-2.1) sowie Modelle von OpenAI, Anthropic und Google
+- MCP-Server, Regeln, Skills, Hooks und Plugins zur Erweiterung des Agenten
+- Cascade: der frühere Agent, als Ausweichlösung bis 1. Juli 2026 angekündigt und in Version 3.9.19 (8. September 2026) entfernt
+- „Local" in Devin Local bezeichnet, wo der Agent handelt, nicht wo das Modell läuft. Die geprüfte Dokumentation nennt gehostete Modelle und beschreibt keine eingebaute Option für lokale Modelle. Erweiterungen und Agenten von Drittanbietern hat PromptQuorum dafür nicht getestet.
+- 8. September 2026: Cascade wird aus Devin Desktop entfernt. Am selben Tag meldet Cognition eine Finanzierungsrunde über mehr als 2 Milliarden US-Dollar bei 48 Milliarden US-Dollar Bewertung
+- 3. Dezember 2026: Cognition meldet mehr als 3 Milliarden US-Dollar neues Kapital bei einer Bewertung von 78 Milliarden US-Dollar
+- VS-Code-basierte IDE. Erweiterungen, Tastenkürzel und Einstellungen werden von Windsurf übernommen.
+- Free 0 $; Pro 20 $/Monat; Max 200 $/Monat; Teams 80 $/Monat; Enterprise auf Anfrage. Kontingente gelten.
+- 3.17.16 vom 9. Dezember 2026 (offizieller Changelog)
+- Devin Local. Cascade wurde am 8. September 2026 entfernt.
+- Wartungsmodus. Devin empfiehlt, JetBrains-IDEs per ACP anzubinden.
+- [Devin-Desktop-Changelog](https://docs.devin.ai/desktop/changelog)
+- [Devin-Desktop-FAQ](https://docs.devin.ai/desktop/devin-desktop-faq)
+- Nutzungskontingente und Tariflimits erst prüfen möchten oder als zu eng empfinden
+- Das Modell selbst auf dem eigenen Rechner ausführen möchten
+- Keine Fixkosten: Bezahltarife haben Nutzungskontingente, Mehrverbrauch wird bei Pro zu API-Preisen berechnet
+- Keine eingebaute Option für lokale Modelle dokumentiert: Die gelisteten Modelle sind gehostet
+- Fehler 4: Älteren Preis- und Funktionsberichten vertrauen
+- Ältere Reviews beschreiben Prompt-Credits, einen Pro-Tarif für 15 $ und den Agenten Cascade. Die aktuelle Preisseite nennt Free, Pro für 20 $/Monat, Max für 200 $/Monat, Teams für 80 $/Monat und Enterprise, und Cascade ist weg.
+- Fehler 5: „Devin Local" für ein lokales Modell halten
+- Devin Local ist ein Agent, der auf Ihrem Rechner läuft und Ihre Dateien bearbeitet. Die in der Dokumentation gelisteten Modelle sind gehostete Dienste, Prompts und Code-Kontext werden also an sie gesendet.
+- Es gibt einen Free-Tarif für 0 $ mit kleinem Kontingent, begrenzter Modellauswahl und unbegrenzten Inline-Edits und Tab-Vervollständigungen. Pro kostet 20 $/Monat, Max 200 $/Monat, Teams 80 $/Monat; Enterprise auf Anfrage.
+- Cascade war der KI-Agent von Windsurf für Änderungen über mehrere Dateien. Er ist nicht mehr aktuell: Devin Local hat ihn abgelöst, und Cascade wurde am 8. September 2026 (Version 3.9.19) aus Devin Desktop entfernt.
+- PromptQuorum hat den Agenten Devin Local für diese Review nicht getestet. Die Angaben stammen aus Dokumentation, Changelog und Preisseite von Devin, der Weiterleitung von windsurf.com und Presseberichten.
+- Warum wurde Windsurf in Devin Desktop umbenannt?
+- Laut Cognition werden alle Produkte unter der Marke Devin zusammengeführt: Devin Cloud, Devin Desktop, Devin CLI und Devin Review.
+- Funktionieren meine Windsurf-Regeln und Einstellungen weiter?
+- Ja, laut offizieller FAQ: Einstellungen werden automatisch übernommen, und .windsurfrules sowie .windsurf/rules/ werden weiter gelesen, wobei .devin/ jetzt bevorzugt wird. Die App heißt nun Devin, was für Geräterichtlinien in Firmen relevant sein kann.
+- Kann ich in Devin Desktop ein lokales Modell nutzen?
+- Die geprüfte Dokumentation nennt nur gehostete Modelle und beschreibt keine lokale Option. PromptQuorum hat das nicht getestet. Für ein lokales Modell bietet sich ein Open-Source-Assistent wie [Cline](/de/power-local-llm/cline-review) an.
+- Funktioniert das Windsurf-Plugin für JetBrains noch?
+- Es ist im Wartungsmodus, und neuere JetBrains-Versionen können es beschädigen. Devin empfiehlt stattdessen, JetBrains-IDEs per ACP mit Devin zu verbinden.
+- Wie schneidet Devin Desktop im Vergleich mit Cursor ab?
+- Beide sind proprietäre KI-first Code-Editoren. Devin Desktop bietet zusätzlich eine Ansicht für lokale und Cloud-Agenten. PromptQuorum hat beide nicht gegeneinander gemessen; vergleichen Sie Tarife und Modelle auf beiden Seiten.
+- Die offizielle Devin-Seite; windsurf.com leitet auf devin.ai weiter.
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- Offizielle Ankündigung der Umbenennung und von Devin Local als Nachfolger von Cascade.
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- Offizielle Antworten zu Tarifen, Einstellungen, Regeln und JetBrains-Plugin.
+- https://docs.devin.ai/desktop/changelog
+- Versionsdaten, einschließlich der Entfernung von Cascade in 3.9.19.
+- Aktuelle Tarife und Preise.
+- https://docs.devin.ai/desktop/models
+- Liste der verfügbaren gehosteten Modelle.
+- https://cognition.com/blog/cognition-at-78b
+- Cognition, 3. Dezember 2026
+- Cognitions Mitteilung zur Finanzierungsrunde bei 78 Milliarden US-Dollar Bewertung.
+- **Windsurf, l\'éditeur de code IA auparavant appelé Codeium, s\'appelle « Devin Desktop » depuis le 2 juin 2026.** Cognition AI a racheté l\'entreprise en juillet 2025, quelques jours après que Google a payé séparément une licence de la technologie de Windsurf et recruté son PDG. L\'éditeur reste di
+- Windsurf est toujours disponible aujourd\'hui, mais depuis juin 2026 il opère sous le nom « Devin Desktop », propriété de Cognition AI. Windsurf.com redirige désormais vers devin.ai. Cela a suivi une séquence de juillet 2025 : une acquisition annoncée par OpenAI à 3 milliards de dollars a échoué, Go
+- Que fait l\'éditeur aujourd\'hui ?
+- Cascade a été supprimé le 8 septembre 2026, remplacé par Devin Local. Dernière version listée : 3.17.16, 9 décembre 2026
+- Cette review s\'appuie sur la documentation, le changelog, la page tarifaire et le blog de Devin, la redirection de windsurf.com et les articles de Bloomberg, TechCrunch, Computerworld et CNBC. PromptQuorum n\'a pas testé l\'agent Devin Local.
+- L\'historique de propriété est rapporté par plusieurs médias indépendants. Les détails produit ci-dessous viennent de la documentation Devin et changent souvent : consultez le changelog avant de vous y fier.
+- Que fait l\'éditeur aujourd\'hui ?
+- **L\'agent de l\'éditeur est désormais « Devin Local », qui travaille sur votre machine avec vos fichiers, vos outils et le terminal ; l\'ancien agent « Cascade » a été supprimé.** Cognition présente Devin Desktop comme le même IDE que Windsurf, avec en plus une vue de gestion des agents locaux et c
+- Devin Local : agent local principal, avec les modes Code, Smart, Ask, Plan et Bypass Permissions, des sous-agents et des worktrees git
+- Complétion Tab et édition en ligne, indiquées comme illimitées dans l\'offre Free
+- Agent Command Center : une seule vue pour les sessions d\'agents locaux et cloud
+- Modèles : des modèles hébergés, dont la famille SWE de Cognition (par exemple SWE-2.1) et des modèles d\'OpenAI, Anthropic et Google
+- Serveurs MCP, règles, skills, hooks et plugins pour étendre l\'agent
+- Cascade : l\'ancien agent, annoncé comme solution de secours jusqu\'au 1er juillet 2026 puis supprimé dans la version 3.9.19 (8 septembre 2026)
+- « Local » dans Devin Local désigne l\'endroit où l\'agent agit, pas celui où tourne le modèle. La documentation consultée liste des modèles hébergés et ne décrit aucune option intégrée pour un modèle local. PromptQuorum n\'a pas testé les extensions ou agents tiers à cet effet.
+- 8 septembre 2026 : Cascade est retiré de Devin Desktop. Le même jour, Cognition annonce une levée de plus de 2 milliards de dollars à 48 milliards de dollars de valorisation
+- 3 décembre 2026 : Cognition annonce plus de 3 milliards de dollars de nouveaux fonds à 78 milliards de dollars de valorisation
+- IDE basé sur VS Code. Extensions, raccourcis et réglages sont repris de Windsurf.
+- Free 0 $ ; Pro 20 $/mois ; Max 200 $/mois ; Teams 80 $/mois ; Enterprise sur devis. Quotas d\'usage.
+- 3.17.16, 9 décembre 2026 (changelog officiel)
+- Devin Local. Cascade a été supprimé le 8 septembre 2026.
+- En maintenance. Devin recommande de relier les IDE JetBrains via ACP.
+- [Changelog Devin Desktop](https://docs.devin.ai/desktop/changelog)
+- [FAQ Devin Desktop](https://docs.devin.ai/desktop/devin-desktop-faq)
+- Voulez vérifier les quotas et limites des offres avant d\'engager un budget, ou les jugez trop serrés
+- Voulez que le modèle lui-même tourne sur votre ordinateur
+- Pas de coût fixe : les offres payantes ont des quotas, et le surplus est facturé au prix API en Pro
+- Aucune option intégrée pour des modèles locaux n\'est documentée : les modèles listés sont hébergés
+- Erreur 4 : se fier à d\'anciens avis sur les prix et les fonctions
+- D\'anciennes reviews parlent de crédits de prompts, d\'une offre Pro à 15 $ et de l\'agent Cascade. La page tarifaire actuelle indique Free, Pro à 20 $/mois, Max à 200 $/mois, Teams à 80 $/mois et Enterprise, et Cascade a disparu.
+- Erreur 5 : croire que « Devin Local » signifie modèle local
+- Devin Local est un agent qui tourne sur votre machine et modifie vos fichiers. Les modèles de la liste documentée sont des services hébergés : les prompts et le contexte de code leur sont envoyés.
+- Une offre Free à 0 $ existe, avec un quota léger, un choix de modèles limité et des éditions en ligne et complétions Tab illimitées. Pro coûte 20 $/mois, Max 200 $/mois, Teams 80 $/mois ; Enterprise est sur devis.
+- Cascade était l\'agent IA de Windsurf pour les modifications multi-fichiers. Il n\'est plus l\'agent actuel : Devin Local lui a succédé, et Cascade a été retiré de Devin Desktop le 8 septembre 2026 (version 3.9.19).
+- PromptQuorum n\'a pas testé l\'agent Devin Local pour cette review. Les faits viennent de la documentation, du changelog et de la page tarifaire de Devin, de la redirection de windsurf.com et de la presse.
+- Pourquoi Windsurf a-t-il été renommé Devin Desktop ?
+- Cognition indique vouloir réunir ses produits sous la marque Devin : Devin Cloud, Devin Desktop, Devin CLI et Devin Review.
+- Mes règles et réglages Windsurf fonctionnent-ils encore ?
+- Oui, selon la FAQ officielle : les réglages sont repris automatiquement et .windsurfrules ainsi que .windsurf/rules/ sont toujours lus, .devin/ étant désormais préféré. L\'application s\'appelle maintenant Devin, ce qui peut compter pour les politiques d\'entreprise.
+- Puis-je utiliser un modèle local dans Devin Desktop ?
+- La documentation consultée ne liste que des modèles hébergés et ne décrit aucune option locale. PromptQuorum ne l\'a pas testé. Pour un modèle local, voyez un assistant open source comme [Cline](/fr/power-local-llm/cline-review).
+- Le plugin Windsurf pour JetBrains fonctionne-t-il encore ?
+- Il est en maintenance et les nouvelles versions de JetBrains peuvent le casser. Devin recommande plutôt de relier les IDE JetBrains à Devin via ACP.
+- Comment Devin Desktop se compare-t-il à Cursor ?
+- Les deux sont des éditeurs de code propriétaires centrés sur l\'IA. Devin Desktop ajoute une vue pour les agents locaux et cloud. PromptQuorum ne les a pas comparés par des mesures ; comparez les offres et modèles sur les deux sites.
+- Le site officiel de Devin ; windsurf.com redirige vers devin.ai.
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- Annonce officielle du changement de nom et de Devin Local, successeur de Cascade.
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- Réponses officielles sur les offres, réglages, règles et le plugin JetBrains.
+- https://docs.devin.ai/desktop/changelog
+- Dates des versions, dont le retrait de Cascade en 3.9.19.
+- https://docs.devin.ai/desktop/models
+- Liste des modèles hébergés disponibles.
+- https://cognition.com/blog/cognition-at-78b
+- Cognition, 3 décembre 2026
+- Annonce par Cognition de sa levée de fonds à 78 milliards de dollars de valorisation.
+- **Windsurf, el editor de código con IA antes llamado Codeium, se llama "Devin Desktop" desde el 2 de junio de 2026.** Cognition AI compró la empresa en julio de 2025, días después de que Google pagara aparte por una licencia de la tecnología de Windsurf y contratara a su CEO. El editor sigue disponi
+- Windsurf sigue disponible hoy, pero desde junio de 2026 opera bajo el nombre "Devin Desktop", propiedad de Cognition AI. Windsurf.com ahora redirige a devin.ai. Esto siguió a una secuencia de julio de 2025: una adquisición reportada de OpenAI por 3.000 millones de dólares se derrumbó, Google pagó en
+- Cascade se eliminó el 8 de septiembre de 2026; lo sustituye Devin Local. Última versión listada: 3.17.16, 9 de diciembre de 2026
+- Este análisis se basa en la documentación, el changelog, la página de precios y el blog de Devin, la redirección de windsurf.com y artículos de Bloomberg, TechCrunch, Computerworld y CNBC. PromptQuorum no ha probado el agente Devin Local.
+- La historia de propiedad está recogida por varios medios independientes. Los detalles del producto de abajo vienen de la documentación de Devin y cambian a menudo: revisa el changelog antes de fiarte de ellos.
+- **El agente del editor es ahora "Devin Local", que trabaja en tu equipo con tus archivos, herramientas y terminal; el agente anterior "Cascade" se ha eliminado.** Cognition describe Devin Desktop como el mismo IDE que Windsurf, con una vista añadida para gestionar agentes locales y en la nube.
+- Devin Local: el agente local principal, con los modos Code, Smart, Ask, Plan y Bypass Permissions, subagentes y git worktrees
+- Autocompletado Tab y ediciones en línea, indicados como ilimitados en el plan Free
+- Agent Command Center: una sola vista para sesiones de agentes locales y en la nube
+- Modelos: modelos alojados, entre ellos la familia SWE de Cognition (como SWE-2.1) y modelos de OpenAI, Anthropic y Google
+- Servidores MCP, reglas, skills, hooks y plugins para ampliar el agente
+- Cascade: el agente anterior, anunciado como respaldo hasta el 1 de julio de 2026 y eliminado en la versión 3.9.19 (8 de septiembre de 2026)
+- "Local" en Devin Local indica dónde actúa el agente, no dónde se ejecuta el modelo. La documentación consultada enumera modelos alojados y no describe una opción integrada para modelos locales. PromptQuorum no ha probado para ello extensiones ni agentes de terceros.
+- 8 de septiembre de 2026: Cascade se elimina de Devin Desktop. El mismo día Cognition anuncia una ronda de más de 2000 millones de dólares con una valoración de 48 000 millones
+- 3 de diciembre de 2026: Cognition anuncia más de 3000 millones de dólares de nueva financiación con una valoración de 78 000 millones
+- IDE basado en VS Code. Extensiones, atajos y ajustes se conservan desde Windsurf.
+- Free 0 $; Pro 20 $/mes; Max 200 $/mes; Teams 80 $/mes; Enterprise a medida. Hay cuotas de uso.
+- 3.17.16, 9 de diciembre de 2026 (changelog oficial)
+- Devin Local. Cascade se eliminó el 8 de septiembre de 2026.
+- En mantenimiento. Devin recomienda conectar los IDE de JetBrains mediante ACP.
+- [Changelog de Devin Desktop](https://docs.devin.ai/desktop/changelog)
+- [FAQ de Devin Desktop](https://docs.devin.ai/desktop/devin-desktop-faq)
+- Quieres revisar las cuotas y límites de los planes antes de gastar, o te parecen demasiado ajustados
+- Quieres que el propio modelo se ejecute en tu ordenador
+- Sin coste fijo: los planes de pago tienen cuotas y el uso extra se cobra a precio de API en Pro
+- No hay una opción integrada documentada para modelos locales: los modelos listados son alojados
+- Error 4: fiarse de análisis antiguos de precios y funciones
+- Los análisis antiguos hablan de créditos de prompts, un plan Pro de 15 $ y el agente Cascade. La página de precios actual indica Free, Pro a 20 $/mes, Max a 200 $/mes, Teams a 80 $/mes y Enterprise, y Cascade ya no existe.
+- Error 5: creer que "Devin Local" significa modelo local
+- Devin Local es un agente que se ejecuta en tu equipo y edita tus archivos. Los modelos de la lista documentada son servicios alojados, así que los prompts y el contexto del código se envían a ellos.
+- Hay un plan Free de 0 $ con una cuota ligera, elección de modelos limitada y ediciones en línea y autocompletado Tab ilimitados. Pro cuesta 20 $/mes, Max 200 $/mes y Teams 80 $/mes; Enterprise es a medida.
+- Cascade era el agente de IA de Windsurf para cambios en varios archivos. Ya no es el agente actual: lo sucedió Devin Local y se eliminó de Devin Desktop el 8 de septiembre de 2026 (versión 3.9.19).
+- PromptQuorum no ha probado el agente Devin Local para este análisis. Los datos vienen de la documentación, el changelog y la página de precios de Devin, la redirección de windsurf.com y la prensa.
+- ¿Por qué Windsurf cambió su nombre a Devin Desktop?
+- Cognition explica que unifica sus productos bajo la marca Devin: Devin Cloud, Devin Desktop, Devin CLI y Devin Review.
+- ¿Siguen funcionando mis reglas y ajustes de Windsurf?
+- Sí, según la FAQ oficial: los ajustes se migran automáticamente y .windsurfrules y .windsurf/rules/ se siguen leyendo, aunque ahora se prefiere .devin/. La aplicación pasa a llamarse Devin, algo relevante para las políticas de equipos de empresa.
+- ¿Puedo usar un modelo local en Devin Desktop?
+- La documentación consultada solo enumera modelos alojados y no describe ninguna opción local. PromptQuorum no lo ha probado. Para un modelo local, mira un asistente de código abierto como [Cline](/es/power-local-llm/cline-review).
+- ¿Sigue funcionando el plugin de Windsurf para JetBrains?
+- Está en mantenimiento y las versiones nuevas de JetBrains pueden romperlo. Devin recomienda conectar los IDE de JetBrains con Devin mediante ACP.
+- ¿Cómo se compara Devin Desktop con Cursor?
+- Ambos son editores de código propietarios centrados en la IA. Devin Desktop añade una vista para agentes locales y en la nube. PromptQuorum no los ha medido entre sí; compara los planes y modelos en ambas webs.
+- El sitio oficial de Devin; windsurf.com redirige a devin.ai.
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- Anuncio oficial del cambio de nombre y de Devin Local como sucesor de Cascade.
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- Respuestas oficiales sobre planes, ajustes, reglas y el plugin de JetBrains.
+- https://docs.devin.ai/desktop/changelog
+- Fechas de versiones, incluida la retirada de Cascade en la 3.9.19.
+- Planes y precios actuales.
+- https://docs.devin.ai/desktop/models
+- Lista de modelos alojados disponibles.
+- https://cognition.com/blog/cognition-at-78b
+- Cognition, 3 de diciembre de 2026
+- Anuncio de Cognition sobre su ronda con valoración de 78 000 millones de dólares.
+- **O Windsurf, editor de código com IA antes chamado Codeium, se chama "Devin Desktop" desde 2 de junho de 2026.** A Cognition AI comprou a empresa em julho de 2025, dias depois de o Google pagar separadamente por uma licença da tecnologia do Windsurf e contratar o CEO. O editor continua disponível e
+- O Windsurf ainda está disponível hoje, mas desde junho de 2026 opera sob o nome "Devin Desktop", propriedade da Cognition AI. O windsurf.com agora redireciona para devin.ai. Isso seguiu uma sequência de julho de 2025: uma aquisição reportada de US$ 3 bilhões pela OpenAI fracassou, o Google então pag
+- O Cascade foi removido em 8 de setembro de 2026 e substituído pelo Devin Local. Última versão listada: 3.17.16, 9 de dezembro de 2026
+- Esta análise se baseia na documentação, no changelog, na página de preços e no blog do Devin, no redirecionamento de windsurf.com e em reportagens da Bloomberg, TechCrunch, Computerworld e CNBC. O PromptQuorum não testou o agente Devin Local.
+- O histórico de propriedade é coberto por vários veículos independentes. Os detalhes do produto abaixo vêm da documentação do Devin e mudam com frequência; confira o changelog antes de confiar neles.
+- **O agente do editor agora é o "Devin Local", que trabalha no seu computador com seus arquivos, ferramentas e terminal; o agente anterior "Cascade" foi removido.** A Cognition descreve o Devin Desktop como o mesmo IDE do Windsurf, com uma visão adicional para gerenciar agentes locais e na nuvem.
+- Devin Local: o principal agente local, com os modos Code, Smart, Ask, Plan e Bypass Permissions, subagentes e git worktrees
+- Autocompletar Tab e edições em linha, indicados como ilimitados no plano Free
+- Agent Command Center: uma única visão para sessões de agentes locais e na nuvem
+- Modelos: modelos hospedados, incluindo a família SWE da Cognition (como o SWE-2.1) e modelos da OpenAI, Anthropic e Google
+- Servidores MCP, regras, skills, hooks e plugins para ampliar o agente
+- Cascade: o agente anterior, anunciado como alternativa até 1º de julho de 2026 e removido na versão 3.9.19 (8 de setembro de 2026)
+- "Local" em Devin Local indica onde o agente atua, não onde o modelo roda. A documentação consultada lista modelos hospedados e não descreve uma opção integrada para modelos locais. O PromptQuorum não testou extensões ou agentes de terceiros para isso.
+- 8 de setembro de 2026: o Cascade é removido do Devin Desktop. No mesmo dia a Cognition anuncia uma rodada de mais de US$ 2 bilhões a uma avaliação de US$ 48 bilhões
+- 3 de dezembro de 2026: a Cognition anuncia mais de US$ 3 bilhões em novos recursos a uma avaliação de US$ 78 bilhões
+- IDE baseado em VS Code. Extensões, atalhos e configurações são mantidos do Windsurf.
+- Free US$ 0; Pro US$ 20/mês; Max US$ 200/mês; Teams US$ 80/mês; Enterprise sob consulta. Há cotas de uso.
+- 3.17.16, 9 de dezembro de 2026 (changelog oficial)
+- Devin Local. O Cascade foi removido em 8 de setembro de 2026.
+- Em manutenção. O Devin recomenda conectar as IDEs JetBrains via ACP.
+- [Changelog do Devin Desktop](https://docs.devin.ai/desktop/changelog)
+- [FAQ do Devin Desktop](https://docs.devin.ai/desktop/devin-desktop-faq)
+- Quer conferir cotas e limites dos planos antes de gastar, ou acha que são apertados demais
+- Quer que o próprio modelo rode no seu computador
+- Sem custo fixo: os planos pagos têm cotas, e o uso extra é cobrado a preço de API no Pro
+- Não há opção integrada documentada para modelos locais: os modelos listados são hospedados
+- Erro 4: confiar em análises antigas de preço e recursos
+- Análises antigas falam em créditos de prompt, plano Pro de US$ 15 e o agente Cascade. A página de preços atual lista Free, Pro a US$ 20/mês, Max a US$ 200/mês, Teams a US$ 80/mês e Enterprise, e o Cascade acabou.
+- Erro 5: achar que "Devin Local" significa modelo local
+- O Devin Local é um agente que roda no seu computador e edita seus arquivos. Os modelos da lista documentada são serviços hospedados, então prompts e contexto de código são enviados a eles.
+- Há um plano Free de US$ 0 com cota leve, escolha limitada de modelos e edições em linha e autocompletar Tab ilimitados. O Pro custa US$ 20/mês, o Max US$ 200/mês e o Teams US$ 80/mês; o Enterprise é sob consulta.
+- O Cascade era o agente de IA do Windsurf para alterações em vários arquivos. Ele não é mais o agente atual: o Devin Local o sucedeu, e o Cascade foi removido do Devin Desktop em 8 de setembro de 2026 (versão 3.9.19).
+- O PromptQuorum não testou o agente Devin Local para esta análise. As informações vêm da documentação, do changelog e da página de preços do Devin, do redirecionamento de windsurf.com e da imprensa.
+- Por que o Windsurf mudou de nome para Devin Desktop?
+- A Cognition diz que está unificando seus produtos sob a marca Devin: Devin Cloud, Devin Desktop, Devin CLI e Devin Review.
+- Minhas regras e configurações do Windsurf continuam funcionando?
+- Sim, segundo a FAQ oficial: as configurações são migradas automaticamente e .windsurfrules e .windsurf/rules/ continuam sendo lidos, com preferência agora para .devin/. O aplicativo passa a se chamar Devin, o que pode importar para políticas de dispositivos da empresa.
+- Posso usar um modelo local no Devin Desktop?
+- A documentação consultada lista apenas modelos hospedados e não descreve opção local. O PromptQuorum não testou isso. Para um modelo local, veja um assistente de código aberto como o [Cline](/pt/power-local-llm/cline-review).
+- O plugin do Windsurf para JetBrains ainda funciona?
+- Está em manutenção, e versões novas do JetBrains podem quebrá-lo. O Devin recomenda conectar as IDEs JetBrains ao Devin via ACP.
+- Como o Devin Desktop se compara ao Cursor?
+- Os dois são editores de código proprietários centrados em IA. O Devin Desktop acrescenta uma visão para agentes locais e na nuvem. O PromptQuorum não fez medições entre eles; compare planos e modelos nos dois sites.
+- O site oficial do Devin; windsurf.com redireciona para devin.ai.
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- Anúncio oficial da mudança de nome e do Devin Local como sucessor do Cascade.
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- Respostas oficiais sobre planos, configurações, regras e o plugin JetBrains.
+- https://docs.devin.ai/desktop/changelog
+- Datas das versões, incluindo a remoção do Cascade na 3.9.19.
+- https://docs.devin.ai/desktop/models
+- Lista de modelos hospedados disponíveis.
+- https://cognition.com/blog/cognition-at-78b
+- Cognition, 3 de dezembro de 2026
+- Anúncio da Cognition sobre a rodada com avaliação de US$ 78 bilhões.
+- **AIコードエディタのWindsurf（旧Codeium）は、2026年6月2日から「Devin Desktop」という名称になっています。** 2025年7月、GoogleがWindsurfの技術ライセンス料を支払いCEOを採用した数日後に、Cognition AIが会社を買収しました。エディタは現在も提供されており、VS CodeベースのIDEのままですが、元のエージェント「Cascade」は2026年9月8日に削除され、「Devin Local」に置き換わりました。
+- Windsurfは今日でも利用可能ですが、2026年6月以降は「Devin Desktop」という名称で、Cognition AIが所有しています。windsurf.comは現在devin.aiにリダイレクトされます。これは2025年7月の一連の出来事の結果です。OpenAIによる報道された30億ドルの買収は破談となり、その後Googleが約24億ドルを支払ってWindsurfの技術をライセンスし、CEOのVarun Mohan氏、共同創業者のDouglas Chen氏、および約40名のスタッフをGoogle DeepMindに雇用しました。そして数日後、Cognition AIが残った会社、
+- Cascadeは2026年9月8日に削除され、Devin Localに置き換わりました。最新の掲載バージョンは3.17.16（2026年12月9日）です
+- 本レビューはDevinの公式ドキュメント、変更履歴、料金ページ、ブログ、windsurf.comのリダイレクト、Bloomberg、TechCrunch、Computerworld、CNBCの報道に基づきます。PromptQuorumはDevin Localエージェントをテストしていません。
+- 所有者の変遷は複数の独立した報道で確認できます。以下の製品情報はDevinのドキュメントに基づきますが頻繁に変わるため、利用前に変更履歴を確認してください。
+- **エディタのエージェントは現在「Devin Local」で、お使いのマシン上でファイル、ツール、ターミナルを使って作業します。以前の「Cascade」は削除されました。** CognitionはDevin DesktopをWindsurfと同じIDEに、ローカルとクラウドのエージェントを管理する画面を加えたものと説明しています。
+- Devin Local：主となるローカルエージェント。Code、Smart、Ask、Plan、Bypass Permissionsの各モード、サブエージェント、git worktreeに対応
+- Tab補完とインライン編集：Freeプランでは無制限と記載
+- Agent Command Center：ローカルとクラウドのエージェントセッションを一画面で管理
+- モデル：CognitionのSWEシリーズ（SWE-2.1など）やOpenAI、Anthropic、Googleのモデルなど、ホスト型モデル
+- MCPサーバー、ルール、スキル、フック、プラグインでエージェントを拡張
+- Cascade：以前のエージェント。2026年7月1日までの代替手段として案内され、バージョン3.9.19（2026年9月8日）で削除
+- Devin Localの「Local」はエージェントが動作する場所を指し、モデルが動く場所ではありません。確認したドキュメントはホスト型モデルを掲載しており、ローカルモデル用の組み込み機能の記載はありません。サードパーティの拡張機能やエージェントはPromptQuorumでは未検証です。
+- 2026年9月8日：Devin DesktopからCascadeを削除。同日、Cognitionは評価額480億ドルで20億ドル超の資金調達を発表
+- 2026年12月3日：Cognitionは評価額780億ドルで30億ドル超の新規資金調達を発表
+- VS CodeベースのIDE。拡張機能、キーバインド、設定はWindsurfから引き継がれます。
+- Free $0、Pro 月$20、Max 月$200、Teams 月$80、Enterpriseは個別見積もり。利用枠があります。
+- 3.17.16（2026年12月9日、公式の変更履歴）
+- Devin Local。Cascadeは2026年9月8日に削除。
+- メンテナンスモード。DevinはACPでのJetBrains IDE接続を推奨。
+- [Devin Desktop変更履歴](https://docs.devin.ai/desktop/changelog)
+- [Devin Desktop FAQ](https://docs.devin.ai/desktop/devin-desktop-faq)
+- 予算を決める前に利用枠やプランの上限を確認したい、または厳しすぎると感じる
+- 費用は固定ではありません。有料プランには利用枠があり、Proの超過分はAPI価格で課金されます
+- ローカルモデルの組み込み機能は公式に記載されていません。掲載モデルはホスト型です
+- 古いレビューはプロンプトクレジット、月$15のPro、Cascadeを前提にしています。現在の料金ページはFree、Pro月$20、Max月$200、Teams月$80、Enterpriseを掲載しており、Cascadeはありません。
+- 誤り5: 「Devin Local」をローカルモデルだと思う
+- Devin Localはお使いのマシンで動きファイルを編集するエージェントです。ドキュメントに掲載されたモデルはホスト型のため、プロンプトやコードの文脈はそのサービスに送信されます。
+- $0のFreeプランがあり、利用枠は少なめ、モデルは限定的ですが、インライン編集とTab補完は無制限です。Proは月$20、Maxは月$200、Teamsは月$80で、Enterpriseは個別見積もりです。
+- Cascadeは複数ファイルを変更するWindsurfのAIエージェントでした。現在のエージェントではなく、後継はDevin Localです。2026年9月8日（バージョン3.9.19）にDevin Desktopから削除されました。
+- PromptQuorumは本レビューのためにDevin Localエージェントをテストしていません。情報はDevinのドキュメント、変更履歴、料金ページ、windsurf.comのリダイレクト、報道に基づきます。
+- WindsurfはなぜDevin Desktopに改名したのですか？
+- Cognitionは、Devin Cloud、Devin Desktop、Devin CLI、Devin ReviewをDevinブランドに統一するためと説明しています。
+- Windsurfのルールや設定はそのまま使えますか？
+- 公式FAQによると使えます。設定は自動で移行され、.windsurfrulesと.windsurf/rules/は引き続き読み込まれます（現在は.devin/が優先）。アプリ名はDevinに変わるため、企業の端末管理ポリシーに影響する場合があります。
+- Devin Desktopでローカルモデルは使えますか？
+- 確認したドキュメントはホスト型モデルのみを掲載し、ローカルの選択肢は記載していません。PromptQuorumは未検証です。ローカルモデルを使うなら[Cline](/ja/power-local-llm/cline-review)のようなオープンソースのアシスタントを検討してください。
+- WindsurfのJetBrainsプラグインはまだ使えますか？
+- メンテナンスモードで、新しいJetBrains IDEでは動かなくなる可能性があります。DevinはACP経由の接続を推奨しています。
+- Devin DesktopとCursorはどう違いますか？
+- どちらもプロプライエタリなAI中心のコードエディタです。Devin Desktopはローカルとクラウドのエージェントを管理する画面を備えます。PromptQuorumは両者を比較測定していないため、各公式サイトでプランとモデルを比べてください。
+- Devinの公式サイト。windsurf.comはdevin.aiへリダイレクトされます。
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- 改名と、Cascadeの後継Devin Localの公式発表。
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- プラン、設定、ルール、JetBrainsプラグインに関する公式回答。
+- https://docs.devin.ai/desktop/changelog
+- 3.9.19でのCascade削除を含むリリース日。
+- https://docs.devin.ai/desktop/models
+- https://cognition.com/blog/cognition-at-78b
+- 評価額780億ドルでの資金調達に関するCognitionの発表。
+- **AI 代码编辑器 Windsurf（原名 Codeium）自 2026 年 6 月 2 日起更名为「Devin Desktop」。** 2025 年 7 月，Google 另行付费获得 Windsurf 技术授权并招募其 CEO，数日后 Cognition AI 收购了该公司。编辑器仍可使用，仍是基于 VS Code 的 IDE，但原有智能体「Cascade」已于 2026 年 9 月 8 日移除，由「Devin Local」取代。
+- Windsurf 如今仍然可用，但自 2026 年 6 月起以「Devin Desktop」之名运营，归 Cognition AI 所有。windsurf.com 现在会跳转到 devin.ai。这源于 2025 年 7 月的一系列事件：据报道，OpenAI 30 亿美元的收购告吹，随后谷歌支付约 24 亿美元授权使用 Windsurf 的技术，并招募 CEO Varun Mohan、联合创始人 Douglas Chen 及约 40 名员工加入 Google DeepMind，几天后 Cognition AI 收购了剩余的公司、产品和品牌。原有的 Cascade 智能体已于 2026 年 9 
+- Cascade 已于 2026 年 9 月 8 日移除，由 Devin Local 取代。最新列出版本：3.17.16（2026 年 12 月 9 日）
+- 本评测依据 Devin 官方文档、更新日志、定价页和博客、windsurf.com 的跳转，以及 Bloomberg、TechCrunch、Computerworld 和 CNBC 的报道。PromptQuorum 未测试过 Devin Local 智能体。
+- 所有权沿革有多家独立媒体报道。下面的产品细节来自 Devin 文档且变化频繁，使用前请查看更新日志。
+- **编辑器的智能体现在是「Devin Local」，它在您的电脑上使用您的文件、工具和终端工作；此前的「Cascade」已被移除。** Cognition 称 Devin Desktop 与 Windsurf 是同一个 IDE，另外增加了管理本地与云端智能体的视图。
+- Devin Local：主要的本地智能体，支持 Code、Smart、Ask、Plan 和 Bypass Permissions 模式、子智能体和 git worktree
+- Tab 补全和行内编辑：Free 套餐标注为不限量
+- Agent Command Center：在一个视图中管理本地和云端智能体会话
+- 模型：托管模型，包括 Cognition 的 SWE 系列（如 SWE-2.1）以及 OpenAI、Anthropic、Google 的模型
+- 通过 MCP 服务器、规则、技能、钩子和插件扩展智能体
+- Cascade：此前的智能体，官方宣布在 2026 年 7 月 1 日前可作为备用，并在 3.9.19 版（2026 年 9 月 8 日）中移除
+- Devin Local 中的「Local」指智能体在哪里执行操作，而不是模型在哪里运行。我们查阅的文档只列出托管模型，没有介绍内置的本地模型选项。PromptQuorum 未就此测试第三方扩展或智能体。
+- 2026 年 9 月 8 日：Devin Desktop 移除 Cascade。同日 Cognition 宣布以 480 亿美元估值融资超过 20 亿美元
+- 2026 年 12 月 3 日：Cognition 宣布以 780 亿美元估值新融资超过 30 亿美元
+- 基于 VS Code 的 IDE。扩展、快捷键和设置从 Windsurf 延续。
+- Free $0；Pro $20/月；Max $200/月；Teams $80/月；Enterprise 定制报价。设有用量配额。
+- 3.17.16（2026 年 12 月 9 日，官方更新日志）
+- Devin Local。Cascade 已于 2026 年 9 月 8 日移除。
+- 维护模式。Devin 建议通过 ACP 连接 JetBrains IDE。
+- [Devin Desktop 更新日志](https://docs.devin.ai/desktop/changelog)
+- [Devin Desktop FAQ](https://docs.devin.ai/desktop/devin-desktop-faq)
+- 希望在投入预算前核实用量配额和套餐限制，或认为限制过紧
+- 费用并非固定：付费套餐设有配额，Pro 的超额用量按 API 价格计费
+- 官方未记载内置的本地模型选项：列出的模型均为托管服务
+- 旧评测描述的是提示词积分、$15 的 Pro 套餐和 Cascade 智能体。现行定价页列出 Free、Pro $20/月、Max $200/月、Teams $80/月和 Enterprise，Cascade 已不存在。
+- 误区五：以为「Devin Local」就是本地模型
+- Devin Local 是在您电脑上运行并编辑文件的智能体。文档列出的模型都是托管服务，因此提示词和代码上下文会发送给这些服务。
+- 有 $0 的 Free 套餐：配额较少、可选模型有限，行内编辑和 Tab 补全不限量。Pro 为 $20/月，Max 为 $200/月，Teams 为 $80/月，Enterprise 按需报价。
+- Cascade 是 Windsurf 用于多文件修改的 AI 智能体，现已不是当前智能体：其继任者是 Devin Local，Cascade 于 2026 年 9 月 8 日（3.9.19 版）从 Devin Desktop 中移除。
+- PromptQuorum 未为本评测测试过 Devin Local 智能体。信息来自 Devin 的文档、更新日志和定价页、windsurf.com 的跳转以及媒体报道。
+- Windsurf 为什么改名为 Devin Desktop？
+- Cognition 表示，这是为了把产品统一到 Devin 品牌下：Devin Cloud、Devin Desktop、Devin CLI 和 Devin Review。
+- 官方常见问题称可以：设置会自动迁移，.windsurfrules 和 .windsurf/rules/ 仍会读取，但现在优先使用 .devin/。应用名称改为 Devin，可能影响企业设备管理策略。
+- 能在 Devin Desktop 里使用本地模型吗？
+- 我们查阅的文档只列出托管模型，未提供本地选项。PromptQuorum 未对此测试。如需本地模型，可考虑 [Cline](/zh/power-local-llm/cline-review) 这类开源助手。
+- Windsurf 的 JetBrains 插件还能用吗？
+- 该插件处于维护模式，新版 JetBrains 可能使其失效。Devin 建议改用 ACP 将 JetBrains IDE 连接到 Devin。
+- Devin Desktop 和 Cursor 相比如何？
+- 两者都是以 AI 为核心的专有代码编辑器。Devin Desktop 额外提供管理本地与云端智能体的视图。PromptQuorum 未对两者做过对比测试，请在各自官网比较套餐和模型。
+- Devin 官方网站；windsurf.com 会跳转到 devin.ai。
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- 官方关于改名以及 Devin Local 接替 Cascade 的公告。
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- 关于套餐、设置、规则和 JetBrains 插件的官方解答。
+- https://docs.devin.ai/desktop/changelog
+- 版本发布日期，包括 3.9.19 版移除 Cascade。
+- https://docs.devin.ai/desktop/models
+- https://cognition.com/blog/cognition-at-78b
+- Cognition，2026 年 12 月 3 日
+- Cognition 以 780 亿美元估值融资的公告。
+- **أصبح Windsurf، محرر الأكواد بالذكاء الاصطناعي المعروف سابقاً باسم Codeium، يحمل اسم «Devin Desktop» منذ 2 يونيو 2026.** اشترت Cognition AI الشركة في يوليو 2025، بعد أيام من دفع Google مقابل ترخيص منفصل لتقنية Windsurf وتوظيف رئيسها التنفيذي. ما زال المحرر متاحاً وما زال بيئة تطوير مبنية على VS Cod
+- لا يزال Windsurf متاحاً اليوم، لكنه منذ يونيو 2026 يعمل تحت اسم "Devin Desktop"، وهو مملوك لـ Cognition AI. يُعاد توجيه windsurf.com الآن إلى devin.ai. وقد جاء ذلك بعد سلسلة أحداث في يوليو 2025: فشلت صفقة استحواذ أُفيد عنها من OpenAI بقيمة 3 مليارات دولار، ثم دفعت Google نحو 2.4 مليار دولار لترخيص ت
+- أُزيل Cascade في 8 سبتمبر 2026 وحلّ محله Devin Local. أحدث إصدار مذكور: 3.17.16 بتاريخ 9 ديسمبر 2026
+- تستند هذه المراجعة إلى وثائق Devin وسجل التغييرات وصفحة الأسعار والمدونة، وإلى إعادة توجيه windsurf.com، وتقارير Bloomberg وTechCrunch وComputerworld وCNBC. لم تختبر PromptQuorum وكيل Devin Local.
+- تاريخ الملكية موثّق في عدة وسائل إعلام مستقلة. أما تفاصيل المنتج أدناه فمصدرها وثائق Devin وتتغير كثيراً، فراجع سجل التغييرات قبل الاعتماد عليها.
+- **وكيل المحرر الآن هو «Devin Local»، ويعمل على جهازك باستخدام ملفاتك وأدواتك والطرفية، وقد أُزيل الوكيل السابق «Cascade».** تصف Cognition تطبيق Devin Desktop بأنه بيئة التطوير نفسها التي كانت في Windsurf، مع واجهة إضافية لإدارة الوكلاء المحليين والسحابيين.
+- Devin Local: الوكيل المحلي الأساسي بأوضاع Code وSmart وAsk وPlan وBypass Permissions، مع وكلاء فرعيين وgit worktrees
+- إكمال Tab والتعديلات المضمّنة، ومذكور أنها غير محدودة في خطة Free
+- Agent Command Center: واجهة واحدة لجلسات الوكلاء المحليين والسحابيين
+- النماذج: نماذج مستضافة، منها عائلة SWE من Cognition (مثل SWE-2.1) ونماذج من OpenAI وAnthropic وGoogle
+- خوادم MCP والقواعد والمهارات والخطافات والإضافات لتوسيع الوكيل
+- Cascade: الوكيل السابق، وأُعلن أنه بديل متاح حتى 1 يوليو 2026 ثم أُزيل في الإصدار 3.9.19 (8 سبتمبر 2026)
+- كلمة «Local» في Devin Local تشير إلى مكان عمل الوكيل لا إلى مكان تشغيل النموذج. تذكر الوثائق التي راجعناها نماذج مستضافة ولا تصف خياراً مدمجاً لتشغيل نموذج محلي. لم تختبر PromptQuorum الإضافات أو الوكلاء الخارجيين لهذا الغرض.
+- 8 سبتمبر 2026: أُزيل Cascade من Devin Desktop. وفي اليوم نفسه أعلنت Cognition جولة تمويل تتجاوز 2 مليار دولار بتقييم 48 مليار دولار
+- 3 ديسمبر 2026: أعلنت Cognition تمويلاً جديداً يتجاوز 3 مليارات دولار بتقييم 78 مليار دولار
+- بيئة تطوير مبنية على VS Code. تنتقل الإضافات والاختصارات والإعدادات من Windsurf.
+- Free مجانية؛ Pro بـ$20 شهرياً؛ Max بـ$200؛ Teams بـ$80؛ Enterprise بعرض خاص. توجد حصص استخدام.
+- 3.17.16 بتاريخ 9 ديسمبر 2026 (سجل التغييرات الرسمي)
+- Devin Local. أُزيل Cascade في 8 سبتمبر 2026.
+- في وضع الصيانة. توصي Devin بربط بيئات JetBrains عبر ACP.
+- [سجل تغييرات Devin Desktop](https://docs.devin.ai/desktop/changelog)
+- [الأسئلة الشائعة لـ Devin Desktop](https://docs.devin.ai/desktop/devin-desktop-faq)
+- تريد التحقق من حصص الاستخدام وحدود الخطط قبل الالتزام بميزانية، أو تراها ضيقة
+- تريد أن يعمل النموذج نفسه على حاسوبك
+- التكلفة ليست ثابتة: للخطط المدفوعة حصص، ويُحاسَب الاستخدام الإضافي في Pro بأسعار API
+- لا يوجد خيار مدمج موثّق للنماذج المحلية: النماذج المذكورة مستضافة
+- الخطأ الرابع: الاعتماد على مراجعات قديمة للأسعار والميزات
+- تتحدث المراجعات القديمة عن أرصدة الأوامر وخطة Pro بسعر $15 ووكيل Cascade. تعرض صفحة الأسعار الحالية Free وPro بـ$20 شهرياً وMax بـ$200 وTeams بـ$80 وEnterprise، ولم يعد Cascade موجوداً.
+- الخطأ الخامس: الظن بأن «Devin Local» تعني نموذجاً محلياً
+- Devin Local وكيل يعمل على جهازك ويعدّل ملفاتك. والنماذج في القائمة الموثّقة خدمات مستضافة، لذا تُرسل إليها الأوامر وسياق الكود.
+- توجد خطة Free بتكلفة $0 بحصة خفيفة واختيار محدود للنماذج وتعديلات مضمّنة وإكمال Tab بلا حدود. تكلف Pro $20 شهرياً وMax $200 وTeams $80، وEnterprise بعرض خاص.
+- كان Cascade وكيل الذكاء الاصطناعي في Windsurf للتغييرات عبر ملفات متعددة. لم يعد الوكيل الحالي: خلفه Devin Local، وأُزيل Cascade من Devin Desktop في 8 سبتمبر 2026 (الإصدار 3.9.19).
+- لم تختبر PromptQuorum وكيل Devin Local لهذه المراجعة. المعلومات من وثائق Devin وسجل التغييرات وصفحة الأسعار وإعادة توجيه windsurf.com وتقارير الصحافة.
+- لماذا تغيّر اسم Windsurf إلى Devin Desktop؟
+- تقول Cognition إنها توحّد منتجاتها تحت علامة Devin: ‏Devin Cloud وDevin Desktop وDevin CLI وDevin Review.
+- هل تظل قواعد Windsurf وإعداداتي تعمل؟
+- نعم، وفق الأسئلة الشائعة الرسمية: تنتقل الإعدادات تلقائياً ولا تزال .windsurfrules و.windsurf/rules/ تُقرأ، مع تفضيل .devin/ الآن. ويتغير اسم التطبيق إلى Devin، وقد يهم ذلك سياسات أجهزة الشركات.
+- هل يمكنني استخدام نموذج محلي في Devin Desktop؟
+- تذكر الوثائق التي راجعناها نماذج مستضافة فقط ولا تصف خياراً محلياً. لم تختبر PromptQuorum ذلك. لاستخدام نموذج محلي جرّب مساعداً مفتوح المصدر مثل [Cline](/ar/power-local-llm/cline-review).
+- هل ما زالت إضافة Windsurf لـ JetBrains تعمل؟
+- هي في وضع الصيانة، وقد تعطلها إصدارات JetBrains الأحدث. توصي Devin بربط بيئات JetBrains بـ Devin عبر ACP.
+- كيف يقارن Devin Desktop بـ Cursor؟
+- كلاهما محرر أكواد مغلق المصدر يقوم على الذكاء الاصطناعي. يضيف Devin Desktop واجهة لإدارة الوكلاء المحليين والسحابيين. لم تقارن PromptQuorum بينهما بالقياس، فقارن الخطط والنماذج في الموقعين.
+- الموقع الرسمي لـ Devin؛ ويعيد windsurf.com التوجيه إلى devin.ai.
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- الإعلان الرسمي عن تغيير الاسم وعن Devin Local خلفاً لـ Cascade.
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- إجابات رسمية حول الخطط والإعدادات والقواعد وإضافة JetBrains.
+- https://docs.devin.ai/desktop/changelog
+- تواريخ الإصدارات، ومنها إزالة Cascade في 3.9.19.
+- https://docs.devin.ai/desktop/models
+- قائمة النماذج المستضافة المتاحة.
+- https://cognition.com/blog/cognition-at-78b
+- إعلان Cognition عن جولة التمويل بتقييم 78 مليار دولار.
+- **AI 코드 에디터 Windsurf(옛 이름 Codeium)는 2026년 6월 2일부터 "Devin Desktop"이라는 이름을 사용합니다.** Google이 Windsurf 기술 라이선스 비용을 별도로 지급하고 CEO를 영입한 며칠 뒤인 2025년 7월, Cognition AI가 회사를 인수했습니다. 에디터는 지금도 사용할 수 있고 여전히 VS Code 기반 IDE이지만, 기존 에이전트 "Cascade"는 2026년 9월 8일에 제거되고 "Devin Local"로 대체되었습니다.
+- Windsurf는 오늘날에도 여전히 사용할 수 있지만, 2026년 6월부터는 Cognition AI가 소유한 "Devin Desktop"이라는 이름으로 운영되고 있습니다. windsurf.com은 현재 devin.ai로 리디렉션됩니다. 이는 2025년 7월의 일련의 사건에 따른 결과입니다. 보도에 따르면 OpenAI의 30억 달러 규모 인수가 무산되었고, 이후 Google이 약 24억 달러를 지불하여 Windsurf의 기술을 라이선스하고 CEO Varun Mohan, 공동 창업자 Douglas Chen, 그리고 약 40명의 직원을 
+- Cascade는 2026년 9월 8일에 제거되고 Devin Local로 대체되었습니다. 최신 게시 버전: 3.17.16(2026년 12월 9일)
+- 본 리뷰는 Devin의 공식 문서, 변경 기록, 가격 페이지, 블로그, windsurf.com 리디렉션, Bloomberg·TechCrunch·Computerworld·CNBC 보도를 바탕으로 합니다. PromptQuorum은 Devin Local 에이전트를 테스트하지 않았습니다.
+- 소유권 변화는 여러 독립 매체가 보도했습니다. 아래 제품 세부 정보는 Devin 문서에서 가져왔으며 자주 바뀌므로, 사용 전에 변경 기록을 확인하십시오.
+- **에디터의 에이전트는 이제 "Devin Local"로, 사용자의 컴퓨터에서 파일, 도구, 터미널을 사용해 작업합니다. 이전의 "Cascade"는 제거되었습니다.** Cognition은 Devin Desktop이 Windsurf와 같은 IDE이며, 로컬 및 클라우드 에이전트를 관리하는 화면이 추가되었다고 설명합니다.
+- Devin Local: 주력 로컬 에이전트. Code, Smart, Ask, Plan, Bypass Permissions 모드, 서브에이전트, git worktree 지원
+- Tab 자동 완성과 인라인 편집: Free 요금제에서 무제한으로 표기
+- Agent Command Center: 로컬 및 클라우드 에이전트 세션을 한 화면에서 관리
+- 모델: Cognition의 SWE 계열(SWE-2.1 등)과 OpenAI, Anthropic, Google 모델을 포함한 호스팅 모델
+- MCP 서버, 규칙, 스킬, 훅, 플러그인으로 에이전트 확장
+- Cascade: 이전 에이전트. 2026년 7월 1일까지의 대안으로 안내되었고 3.9.19 버전(2026년 9월 8일)에서 제거
+- Devin Local의 "Local"은 모델이 실행되는 곳이 아니라 에이전트가 작업하는 곳을 뜻합니다. 확인한 문서에는 호스팅 모델만 있으며 로컬 모델용 내장 옵션은 설명되어 있지 않습니다. PromptQuorum은 이를 위한 서드파티 확장이나 에이전트를 테스트하지 않았습니다.
+- 2026년 9월 8일: Devin Desktop에서 Cascade 제거. 같은 날 Cognition은 기업가치 480억 달러로 20억 달러 이상의 투자 유치를 발표
+- 2026년 12월 3일: Cognition은 기업가치 780억 달러로 30억 달러 이상의 신규 투자 유치를 발표
+- VS Code 기반 IDE. 확장 프로그램, 단축키, 설정이 Windsurf에서 그대로 이어집니다.
+- Free $0; Pro 월 $20; Max 월 $200; Teams 월 $80; Enterprise 별도 견적. 사용 할당량이 있습니다.
+- 3.17.16, 2026년 12월 9일(공식 변경 기록)
+- Devin Local. Cascade는 2026년 9월 8일에 제거되었습니다.
+- 유지 보수 모드. Devin은 ACP를 통한 JetBrains IDE 연결을 권장합니다.
+- [Devin Desktop 변경 기록](https://docs.devin.ai/desktop/changelog)
+- [Devin Desktop FAQ](https://docs.devin.ai/desktop/devin-desktop-faq)
+- 예산을 정하기 전에 사용 할당량과 요금제 한도를 확인하고 싶거나, 너무 빠듯하다고 느끼는 경우
+- 모델 자체를 자신의 컴퓨터에서 실행하고 싶은 경우
+- 비용이 고정되어 있지 않습니다. 유료 요금제에는 할당량이 있고 Pro의 초과 사용량은 API 가격으로 청구됩니다
+- 로컬 모델용 내장 옵션은 문서화되어 있지 않습니다. 게시된 모델은 호스팅 방식입니다
+- 오해 4: 오래된 가격·기능 리뷰를 믿는 경우
+- 예전 리뷰는 프롬프트 크레딧, 월 $15 Pro 요금제, Cascade를 설명합니다. 현재 가격 페이지는 Free, Pro 월 $20, Max 월 $200, Teams 월 $80, Enterprise를 안내하며 Cascade는 없습니다.
+- 오해 5: "Devin Local"이 로컬 모델이라고 생각하는 경우
+- Devin Local은 사용자 컴퓨터에서 실행되며 파일을 편집하는 에이전트입니다. 문서에 나온 모델은 호스팅 서비스이므로 프롬프트와 코드 맥락이 해당 서비스로 전송됩니다.
+- $0의 Free 요금제가 있으며 할당량이 적고 모델 선택이 제한되지만 인라인 편집과 Tab 자동 완성은 무제한입니다. Pro는 월 $20, Max는 월 $200, Teams는 월 $80이며 Enterprise는 별도 견적입니다.
+- Cascade는 여러 파일을 변경하던 Windsurf의 AI 에이전트였습니다. 현재 에이전트가 아니며 후속은 Devin Local입니다. Cascade는 2026년 9월 8일(3.9.19 버전)에 Devin Desktop에서 제거되었습니다.
+- PromptQuorum은 본 리뷰를 위해 Devin Local 에이전트를 테스트하지 않았습니다. 정보는 Devin의 문서, 변경 기록, 가격 페이지, windsurf.com 리디렉션, 언론 보도에서 가져왔습니다.
+- Windsurf는 왜 Devin Desktop으로 이름을 바꿨나요?
+- Cognition은 Devin Cloud, Devin Desktop, Devin CLI, Devin Review를 Devin 브랜드로 통합하기 위해서라고 설명합니다.
+- 기존 Windsurf 규칙과 설정은 계속 작동하나요?
+- 공식 FAQ에 따르면 그렇습니다. 설정은 자동으로 이전되고 .windsurfrules와 .windsurf/rules/는 계속 읽히며, 이제는 .devin/이 우선합니다. 앱 이름이 Devin으로 바뀌므로 회사 기기 정책에 영향을 줄 수 있습니다.
+- Devin Desktop에서 로컬 모델을 사용할 수 있나요?
+- 확인한 문서는 호스팅 모델만 안내하며 로컬 옵션은 설명하지 않습니다. PromptQuorum은 이를 테스트하지 않았습니다. 로컬 모델이 필요하면 [Cline](/ko/power-local-llm/cline-review) 같은 오픈소스 도우미를 살펴보십시오.
+- Windsurf JetBrains 플러그인은 아직 작동하나요?
+- 유지 보수 모드이며 최신 JetBrains 버전에서는 작동하지 않을 수 있습니다. Devin은 ACP를 통해 JetBrains IDE를 Devin에 연결하도록 권장합니다.
+- Devin Desktop은 Cursor와 어떻게 다른가요?
+- 둘 다 AI 중심의 독점 코드 에디터입니다. Devin Desktop은 로컬 및 클라우드 에이전트를 관리하는 화면을 추가로 제공합니다. PromptQuorum은 두 제품을 비교 측정하지 않았으므로 각 사이트에서 요금제와 모델을 비교하십시오.
+- Devin 공식 사이트. windsurf.com은 devin.ai로 리디렉션됩니다.
+- https://devin.ai/blog/windsurf-is-now-devin-desktop
+- Devin: Windsurf is now Devin Desktop
+- 이름 변경과 Cascade 후속인 Devin Local에 대한 공식 발표.
+- https://docs.devin.ai/desktop/devin-desktop-faq
+- 요금제, 설정, 규칙, JetBrains 플러그인에 관한 공식 답변.
+- https://docs.devin.ai/desktop/changelog
+- 3.9.19의 Cascade 제거를 포함한 출시일.
+- https://docs.devin.ai/desktop/models
+- https://cognition.com/blog/cognition-at-78b
+- 기업가치 780억 달러 투자 유치에 관한 Cognition의 발표.
