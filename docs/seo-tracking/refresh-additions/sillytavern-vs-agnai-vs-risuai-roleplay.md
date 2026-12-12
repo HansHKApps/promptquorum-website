@@ -9,3 +9,880 @@
 - [Backyard AIレビュー:ローカルAIキャラクターチャットとロールプレイ (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.
 - [Backyard AI评测:本地AI角色聊天与角色扮演 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.
 - [مراجعة Backyard AI: محادثة الشخصيات بالذكاء الاصطناعي ولعب الأدوار محلياً (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.
+
+## 2026-12-12 (vs origin/main)
+- SillyTavern, Agnai, and RisuAI are three established open-source roleplay frontends for local LLMs in 2026. Each works with Ollama, llama.cpp, or an OpenAI-compatible endpoint, and each takes a different position on feature density. SillyTavern is the deep customisation pick; Agnai is built around c
+- **SillyTavern is the default pick for most solo users: detailed character-card and lore-book controls, many extensions, and a large community. Agnai is the pick when several people should write in the same chat. RisuAI is the lighter pick with a hosted web app at risuai.net and desktop installers. A
+- SillyTavern is the default pick for most users: the most detailed controls, a large community, and many extensions. Agnai is built for conversations with several people and several bots. RisuAI is the lighter alternative for users who find SillyTavern overbuilt. All three are open-source, read Taver
+- SillyTavern — deepest features, large community, default pick for solo users with customisation needs.
+- Agnai — built for group conversations with several people and several bots; pick it for shared writing.
+- Model recommendations: Llama 3.3 70B (strong all-round), Hermes 3 (fewer refusals), Qwen3 32B (24 GB-rig default).
+- SillyTavern Alternatives: Marinara Engine, TauriTavern and More
+- **SillyTavern is the default pick for most solo users in 2026.** Detailed character-card and lore-book controls, a large extension ecosystem, and many settings.
+- **Agnai is the pick for shared writing.** Its group conversations let several people chat with several bots. SillyTavern has a multi-user mode with separate accounts, and RisuAI has multiuser rooms, but Agnai is designed around this use.
+- **RisuAI is the lighter alternative.** Same Tavern v2 character-card support, a hosted web app at risuai.net, and desktop installers for Windows, macOS, and Linux.
+- **SillyTavern** — Node.js + browser UI, hosted locally. Deepest customisation, large community.
+- **Agnai** — Node.js + browser UI; runs locally or as a shared server. Built for multi-user, multi-bot chats.
+- **RisuAI** — web app plus Tauri desktop app; lighter feature set and a simple first run.
+- **Platforms:** SillyTavern and Agnai run on macOS, Windows, and Linux; SillyTavern also on Android via Termux. RisuAI ships Windows, macOS, and Linux installers plus a web app; its official release has no Android or iOS package.
+- **Last upstream update:** SillyTavern 1.19.1 (November 19, 2026), RisuAI v2026.10.295 (November 9, 2026, with commits on December 11, 2026), Agnai latest commit November 25, 2026.
+- Feature comparison: SillyTavern offers the most detailed lore books and extensions. Agnai is built for group chats with several people. RisuAI is the simplest start, with a web app and desktop installers. All three read Tavern v2 character cards.
+- SillyTavern is the deep-customisation pick for solo users; Agnai is the pick for shared chats; RisuAI is the lighter pick for first-time users. All three read Tavern v2 character cards and can connect to local model backends.
+- Pick SillyTavern unless you have a specific reason not to — it offers the most settings of the three. Pick Agnai if you want to share a server with other writers. Pick RisuAI if SillyTavern feels overbuilt and you want to start chatting in 5 minutes. Switching later is easy because all three load th
+- Web app, Tauri desktop app, or self-hosted
+- Native memory books, no recursive scanning
+- Native, with recursive scanning
+- Separate user accounts, no shared chats
+- Yes, several people in one chat
+- Large ecosystem (regex, presets, custom UIs)
+- The decision is workflow shape more than raw quality: with the same model and the same character card, replies are close, though each frontend builds the prompt differently. Pick by how you intend to write: solo with deep settings, with collaborators in one chat, or quickly in a web or desktop app.
+- **SillyTavern is the frontend with the most settings of the three.** It has a large community, detailed character-card features, and many extensions.
+- **Extensions:** regex replacement (sanitise model output before display), presets (sampling settings per-character), Stable Diffusion integration (image generation), translation, web search, custom UIs. The add-on ecosystem is large.
+- **Where it falls short:** the multi-user mode separates accounts instead of sharing chats, and its passwords are not a security feature according to the SillyTavern docs; the number of settings can overwhelm first-time users.
+- **Agnai is built around multi-user and multi-bot chat.** Same character-card basics as SillyTavern, fewer customisation options, and a server mode where several people can join one conversation.
+- **Install (local):** `npm install agnai -g`, then `agnai`; it runs at `http://localhost:3001`. MongoDB and Redis are optional. Without a database it runs in guest-only mode.
+- **Install (shared server):** add MongoDB to enable user accounts and shared character and chat ownership. The project README also provides a Docker Compose file with MongoDB.
+- **Install:** use the web app at [risuai.net](https://risuai.net), or install the desktop build for Windows, macOS (Apple Silicon and Intel), or Linux from GitHub Releases. A Docker setup for self-hosting is documented in the README. No terminal is needed for the web app or installers.
+- **Lore books / world info:** present, including a recursive-scanning setting. SillyTavern offers more trigger controls.
+- **Where it shines:** first-time users, people who want a mobile-friendly web interface, and users who want a cleaner UI than SillyTavern. It also has emotion images, TTS, and built-in translators. For small models on modest hardware, see [Best Mobile LLM Models in 2026](/power-local-llm/mobile-llm-m
+- **Where it falls short:** smaller extension surface than SillyTavern, and no Android or iOS package in the official GitHub release.
+- On phones, use the web app at risuai.net. The risuai.net site lists Android among its platforms, but the official GitHub release v2026.10.295 contains no Android or iOS package. For a packaged phone app, see TauriTavern or ChatterUI in the alternatives section below.
+- SillyTavern Alternatives: Marinara Engine, TauriTavern and More
+- **Beyond Agnai and RisuAI, these projects are the other common SillyTavern alternatives.** Facts come from each project\'s repository; PromptQuorum has not tested them.
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- Chat, roleplay and game engine with agents (beta)
+- 2.5.3 (November 28, 2026)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- SillyTavern as a native desktop and mobile app
+- 2.5.1 (November 30, 2026)
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- SillyTavern fork on the Bun runtime (beta)
+- 1.8.4 (November 25, 2026)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- Self-hosted chat frontend; imports V1 to V3 cards
+- Source-available, non-commercial
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- Android app for on-device models or APIs
+- 0.10.0 (September 22, 2026)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- Single-file GGUF runner with its own story UI
+- 1.126.2 (December 4, 2026)
+- [Talemate](https://github.com/vegu-ai/talemate)
+- Narration with world and game-state tracking
+- 0.40.1 (November 21, 2026)
+- **Marinara Engine vs SillyTavern:** choose Marinara Engine if you want agents and a game mode built in; choose SillyTavern if you rely on its extensions and presets.
+- **Before switching:** export your character cards and lore books, keep the old install, and test one character and one long chat in the new tool first.
+- **Remember the model:** most of these are frontends. You still need a local backend or an API key before anything replies.
+- Tavern v2 character card format: a PNG with embedded JSON metadata holding name, description, personality, scenario, first message, example dialogue, and system prompt. SillyTavern, Agnai, and RisuAI read it. Character Card V3 is a later, additive specification.
+- **Character Card V3:** a later specification (published 2024) that adds assets, multilingual creator notes, and more metadata. SillyTavern and RisuAI contain code to read V3 cards. PromptQuorum has not tested how Agnai handles V3-only fields.
+- Model options for all three frontends: Llama 3.3 70B (about 43 GB at Q4_K_M), Qwen3 32B (about 20 GB, fits a 24 GB card), Hermes 3 70B (fewer refusals), Command A+ (218B parameters, server hardware).
+- **Llama 3.3 70B** — a strong all-round local pick for character work. Takes character direction well, handles dark themes when the system prompt frames the work as fiction. Wants ~42 GB VRAM at Q4_K_M.
+- **Qwen3 32B** — the 24 GB-rig pick. The Q4_K_M download is about 20 GB, which leaves room for context on a 24 GB card.
+- **Command A+** — Cohere\'s 218B mixture-of-experts model (25B active), released in May 2026 under Apache 2.0. It is far too large for a consumer GPU; consider it only if you run server hardware.
+- **Hermes 3 (Llama 3.1 base)** — a Nous Research fine-tune that emphasises following the user\'s steering, so it refuses less than a stock instruct model. Keeping an instruct model and Hermes side by side in Ollama is a common pattern.
+- **Agnai:** PromptQuorum found no telemetry option to enable in the README. On the hosted agnai.chat site, your chats pass through that service; self-host to keep them on your own machine. Optional cloud AI services are your choice.
+- **RisuAI:** no telemetry. Optional cloud features (translation, image generation, cloud LLM backends) need explicit configuration. The hosted web app at risuai.net is served by the project; use the desktop app or self-host if you want the program itself on your machine.
+- Decision flowchart: (1) Several people in one chat? Yes: Agnai. (2) Want deep customisation? Yes: SillyTavern. (3) Want the quickest start? Yes: RisuAI. Default if unsure: SillyTavern. Character cards move between all three.
+- I write mostly on my phone
+- RisuAI web app; TauriTavern or ChatterUI if you want a packaged app
+- I run a writing group of 3+ people who write together
+- Agnai (shared server, several people per chat)
+- SillyTavern is the default for solo users with customisation needs; Agnai is the pick for shared chats; RisuAI is the lighter alternative for first-timers. Pick by workflow shape; character cards move between all three.
+- [RisuAI GitHub repository](https://github.com/kwaroran/RisuAI) — install, plugin system, releases.
+- SillyTavern for most solo users: the most detailed controls, a large community, and many extensions. Agnai if several people should write in the same chat. RisuAI if you want the lightest start. All three read Tavern v2 character cards and connect to local model backends, so switching later is strai
+- Not by default when you run them yourself with a local backend such as Ollama: chats, cards, and lore books stay on your machine and in your browser. Cloud LLM backends, translation, image generation, and web search send data out only if you set them up. Hosted versions (risuai.net, agnai.chat) are 
+- Llama 3.3 70B is a strong all-round pick when hardware permits (about 43 GB at Q4_K_M). On 24 GB cards, Qwen3 32B is the lighter default. If an instruct model refuses fictional mature scenes, try Hermes 3 (Llama 3.1 base) on the same Ollama. Models below 13B without creative-writing fine-tunes tend 
+- SillyTavern runs on Android through Termux (terminal setup, browser UI). RisuAI works in a phone browser through its web app; its official GitHub release has no Android or iOS package. Agnai runs in mobile browsers. For packaged apps, TauriTavern offers an Android APK and an iOS TestFlight build, an
+- Yes, in two senses. To share only the model, point several frontends or people at one Ollama server. To share chats, use Agnai, which supports several people in one conversation. SillyTavern\'s multi-user mode (`enableUserAccounts` in config.yaml) gives each person separate settings and data; its do
+- SillyTavern has the most detailed lore-book controls of the three: recursive scanning, keyword priority, conditional triggers, per-character scopes, and regex keys. RisuAI also offers recursive scanning. Agnai memory books have no recursive scanning. For complex worldbuilding, start with SillyTavern
+- Group chats work, and results depend mostly on the model: small models under 13B tend to drift toward one voice. SillyTavern gives the most control over turn order. Agnai adds group chats with several human participants. RisuAI supports multiple characters in one chat.
+- TauriTavern packages SillyTavern as a native app: the upstream frontend (synced to 1.19.1) with the Node.js backend rewritten in Rust using Tauri. Version 2.5.1 (November 30, 2026) ships for Windows, macOS, Linux, Android, and iOS via TestFlight. It is an independent AGPL-3.0 project, not an officia
+- Is Marinara Engine an alternative to SillyTavern?
+- Yes. [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) is a separate AGPL-3.0 chat, roleplay, and game engine; the same name is also used by its creator\'s SillyTavern preset packs, which are only settings files. Version 2.5.3 (November 28, 2026) offers a Windows installer, Docker, an
+- Does RisuAI support local models and image generation?
+- Yes. RisuAI is a frontend that connects to a backend you choose, including Ollama and other local servers, and it has image-generation settings that connect to an image service you configure. It does not run models by itself, so hardware needs come from your backend. See the [RisuAI review](/power-l
+- Which languages do the interfaces come in?
+- RisuAI\'s source contains interface files for English, Korean, Simplified and Traditional Chinese, German, Spanish, and Vietnamese, but none for Japanese; its built-in translators can translate messages. SillyTavern\'s source includes locale files for many languages, including Japanese, Korean, Chin
+- SillyTavern vs Character.AI: what is the difference?
+- Character.AI is a hosted service that runs its own models. SillyTavern is free software you host yourself and connect to a model of your choice, local or cloud. With a local backend, your chats stay on your hardware, but you handle installation, model choice, and updates.
+- [Best Mobile LLM Models in 2026](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — model recommendations for small devices and modest hardware.
+- SillyTavern, Agnai und RisuAI sind drei etablierte Open-Source-Roleplay-Oberflächen für lokale LLMs im Jahr 2026. Jede arbeitet mit Ollama, llama.cpp oder einem OpenAI-kompatiblen Endpunkt und setzt beim Funktionsumfang einen anderen Schwerpunkt. SillyTavern ist die Wahl für tiefe Anpassung; Agnai i
+- **SillyTavern ist für die meisten Einzelnutzerinnen und -nutzer die Standardwahl: detaillierte Steuerung von Character Cards und Lore-Büchern, viele Erweiterungen und eine große Community. Agnai ist die Wahl, wenn mehrere Personen im selben Chat schreiben sollen. RisuAI ist die leichtere Wahl mit ge
+- SillyTavern ist für die meisten die Standardwahl: die detaillierteste Steuerung, eine große Community und viele Erweiterungen. Agnai ist für Unterhaltungen mit mehreren Personen und mehreren Bots gebaut. RisuAI ist die leichtere Alternative, wenn SillyTavern überladen wirkt. Alle drei sind Open Sour
+- SillyTavern — tiefste Funktionen, große Community, Standardwahl für Solo-Nutzerinnen und -Nutzer mit Anpassungsbedarf.
+- Agnai — für Gruppengespräche mit mehreren Personen und Bots gebaut; die Wahl für gemeinsames Schreiben.
+- Modellempfehlungen: Llama 3.3 70B (starker Allrounder), Hermes 3 (weniger Verweigerungen), Qwen3 32B (Standard für 24-GB-Rigs).
+- SillyTavern-Alternativen: Marinara Engine, TauriTavern und mehr
+- **SillyTavern ist 2026 für die meisten Einzelnutzerinnen und -nutzer die Standardwahl.** Detaillierte Steuerung von Character Cards und Lore-Büchern, ein großes Erweiterungsangebot und viele Einstellungen.
+- **Agnai ist die Wahl für gemeinsames Schreiben.** In Gruppengesprächen chatten mehrere Personen mit mehreren Bots. SillyTavern bietet getrennte Benutzerkonten und RisuAI Multiuser-Räume, Agnai ist aber auf diesen Zweck ausgelegt.
+- **RisuAI ist die leichtere Alternative.** Gleiche Tavern-v2-Unterstützung, gehostete Web-App unter risuai.net und Desktop-Installer für Windows, macOS und Linux.
+- **SillyTavern** — Node.js + Browser-UI, lokal gehostet. Tiefste Anpassung, große Community.
+- **Agnai** — Node.js + Browser-Oberfläche; lokal oder als gemeinsamer Server. Für Chats mit mehreren Nutzern und Bots gebaut.
+- **RisuAI** — Web-App plus Tauri-Desktop-App; kleinerer Funktionsumfang und einfacher Start.
+- **Plattformen:** SillyTavern und Agnai laufen unter macOS, Windows und Linux; SillyTavern zusätzlich unter Android über Termux. RisuAI liefert Installer für Windows, macOS und Linux sowie eine Web-App; das offizielle Release enthält kein Android- oder iOS-Paket.
+- **Letztes Upstream-Update:** SillyTavern 1.19.1 (19. November 2026), RisuAI v2026.10.295 (9. November 2026, Commits am 11. Dezember 2026), Agnai letzter Commit am 25. November 2026.
+- SillyTavern ist die Wahl für tiefe Anpassung bei Solo-Nutzung, Agnai für gemeinsame Chats, RisuAI die leichtere Wahl für den Einstieg. Alle drei lesen Tavern-v2-Character-Cards und lassen sich mit lokalen Modell-Backends verbinden.
+- Wählen Sie SillyTavern, sofern kein spezifischer Grund dagegen spricht — es bietet die meisten Einstellungen der drei. Wählen Sie Agnai, wenn Sie einen Server mit anderen Autorinnen und Autoren teilen möchten. Wählen Sie RisuAI, wenn SillyTavern zu umfangreich erscheint und Sie in 5 Minuten mit dem 
+- Web-App, Tauri-Desktop-App oder selbst gehostet
+- Native Memory Books, ohne rekursives Scanning
+- Nativ, mit rekursivem Scanning
+- Getrennte Konten, keine gemeinsamen Chats
+- Ja, mehrere Personen in einem Chat
+- Großes Ökosystem (Regex, Presets, eigene UIs)
+- Entscheidend ist der Arbeitsablauf mehr als die reine Qualität: Mit demselben Modell und derselben Character Card ähneln sich die Antworten, auch wenn jede Oberfläche den Prompt anders aufbaut. Wählen Sie danach, wie Sie schreiben: allein mit tiefen Einstellungen, gemeinsam in einem Chat oder schnel
+- **SillyTavern ist die Oberfläche mit den meisten Einstellungen der drei.** Dazu kommen eine große Community, detaillierte Character-Card-Funktionen und viele Erweiterungen.
+- **Erweiterungen:** Regex-Ersetzung (Modell-Output vor der Anzeige bereinigen), Presets (Sampling-Einstellungen pro Charakter), Stable-Diffusion-Integration (Bildgenerierung), Übersetzung, Websuche, eigene UIs. Das Add-on-Ökosystem ist groß.
+- **Schwächen:** Der Mehrbenutzermodus trennt Konten, statt Chats zu teilen, und die Passwörter sind laut SillyTavern-Dokumentation keine Sicherheitsfunktion; die vielen Einstellungen können Einsteiger überfordern.
+- **Agnai ist auf Chats mit mehreren Personen und Bots ausgelegt.** Gleiche Grundlagen bei Character Cards wie SillyTavern, weniger Anpassungsmöglichkeiten und ein Servermodus, in dem mehrere Personen an einer Unterhaltung teilnehmen.
+- **Installation (lokal):** `npm install agnai -g`, dann `agnai`; die Oberfläche läuft unter `http://localhost:3001`. MongoDB und Redis sind optional. Ohne Datenbank läuft Agnai im reinen Gastmodus.
+- **Installation (gemeinsamer Server):** MongoDB ergänzen, um Benutzerkonten und gemeinsame Charaktere und Chats zu aktivieren. Das README enthält auch eine Docker-Compose-Datei mit MongoDB.
+- **Installation:** die Web-App unter [risuai.net](https://risuai.net) nutzen oder den Desktop-Build für Windows, macOS (Apple Silicon und Intel) oder Linux aus den GitHub-Releases installieren. Das README beschreibt zudem ein Docker-Setup zum Selbsthosten. Für Web-App und Installer ist kein Terminal 
+- **Lore-Bücher / World Info:** vorhanden, inklusive Einstellung für rekursives Scanning. SillyTavern bietet mehr Trigger-Optionen.
+- **Stärken:** Einsteiger, Nutzer einer mobilfreundlichen Web-Oberfläche und alle, die eine aufgeräumtere Oberfläche als SillyTavern wollen. Dazu Emotionsbilder, TTS und eingebaute Übersetzer. Kleine Modelle für schwächere Hardware: [Beste mobile LLM-Modelle 2026](/de/power-local-llm/mobile-llm-models
+- **Schwächen:** kleineres Erweiterungsangebot als SillyTavern und kein Android- oder iOS-Paket im offiziellen GitHub-Release.
+- Auf dem Smartphone nutzen Sie die Web-App unter risuai.net. Die Website risuai.net nennt Android unter den Plattformen, das offizielle GitHub-Release v2026.10.295 enthält jedoch kein Android- oder iOS-Paket. Eine fertige Smartphone-App finden Sie mit TauriTavern oder ChatterUI im Abschnitt zu Altern
+- SillyTavern-Alternativen: Marinara Engine, TauriTavern und mehr
+- **Neben Agnai und RisuAI sind dies weitere gängige SillyTavern-Alternativen.** Die Angaben stammen aus den Repositorys der Projekte; PromptQuorum hat sie nicht getestet.
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- Chat-, Roleplay- und Spiel-Engine mit Agenten (Beta)
+- 2.5.3 (28. November 2026)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- SillyTavern als native Desktop- und Mobil-App
+- 2.5.1 (30. November 2026)
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- SillyTavern-Fork mit Bun-Laufzeit (Beta)
+- 1.8.4 (25. November 2026)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- Selbst gehostete Chat-Oberfläche; liest V1- bis V3-Karten
+- Quelloffen, nicht kommerziell
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- Android-App für lokale Modelle oder APIs
+- 0.10.0 (22. September 2026)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- GGUF-Runner in einer Datei mit eigener Story-Oberfläche
+- 1.126.2 (4. Dezember 2026)
+- [Talemate](https://github.com/vegu-ai/talemate)
+- Erzählung mit Welt- und Spielstandsverfolgung
+- 0.40.1 (21. November 2026)
+- **Marinara Engine oder SillyTavern:** Marinara Engine, wenn Sie Agenten und Spielmodus eingebaut wollen; SillyTavern, wenn Sie auf seine Erweiterungen und Presets angewiesen sind.
+- **Vor dem Wechsel:** Character Cards und Lore-Bücher exportieren, die alte Installation behalten und zuerst eine Figur und einen langen Chat im neuen Werkzeug prüfen.
+- **Das Modell nicht vergessen:** Die meisten sind Oberflächen. Ohne lokales Backend oder API-Schlüssel antwortet nichts.
+- **Character Card V3:** eine spätere Spezifikation (2024 veröffentlicht) mit Assets, mehrsprachigen Ersteller-Notizen und weiteren Metadaten. SillyTavern und RisuAI enthalten Code zum Lesen von V3-Karten. PromptQuorum hat nicht getestet, wie Agnai reine V3-Felder behandelt.
+- **Llama 3.3 70B** — eine starke lokale Allround-Wahl für Charakterarbeit. Folgt gut der Charakterführung, behandelt dunkle Themen, wenn der System-Prompt die Arbeit als Fiction rahmt. Benötigt ~42 GB VRAM bei Q4_K_M.
+- **Qwen3 32B** — die Wahl für 24-GB-Rechner. Der Q4_K_M-Download ist etwa 20 GB groß und lässt auf einer 24-GB-Karte Platz für Kontext.
+- **Command A+** — Coheres Mixture-of-Experts-Modell mit 218 Mrd. Parametern (25 Mrd. aktiv), im Mai 2026 unter Apache 2.0 veröffentlicht. Für Consumer-GPUs viel zu groß; nur mit Server-Hardware sinnvoll.
+- **Hermes 3 (Basis Llama 3.1)** — ein Fine-Tune von Nous Research, der den Vorgaben der Nutzer folgen soll und daher seltener verweigert als ein normales Instruct-Modell. Instruct-Modell und Hermes parallel in Ollama zu halten ist verbreitet.
+- **Agnai:** PromptQuorum hat im README keine Telemetrie-Option zum Aktivieren gefunden. Auf der gehosteten Seite agnai.chat laufen Ihre Chats über diesen Dienst; zum lokalen Behalten selbst hosten. Cloud-KI-Dienste sind optional.
+- **RisuAI:** keine Telemetrie. Optionale Cloud-Funktionen (Übersetzung, Bildgenerierung, Cloud-Backends) müssen ausdrücklich konfiguriert werden. Die Web-App unter risuai.net liefert das Projekt aus; nutzen Sie die Desktop-App oder hosten Sie selbst, wenn das Programm auf Ihrem Rechner laufen soll.
+- Ich schreibe überwiegend am Smartphone
+- RisuAI-Web-App; TauriTavern oder ChatterUI für eine fertige App
+- Ich leite eine Schreibgruppe ab 3 Personen mit gemeinsamen Chats
+- Agnai (gemeinsamer Server, mehrere Personen pro Chat)
+- SillyTavern ist der Standard für Solo-Nutzung mit Anpassungsbedarf, Agnai die Wahl für gemeinsame Chats, RisuAI die leichtere Alternative für den Einstieg. Character Cards wandern zwischen allen drei.
+- [RisuAI-GitHub-Repository](https://github.com/kwaroran/RisuAI) — Installation, Plugin-System, Releases.
+- SillyTavern für die meisten Einzelnutzer: die detaillierteste Steuerung, große Community, viele Erweiterungen. Agnai, wenn mehrere Personen im selben Chat schreiben sollen. RisuAI für den leichtesten Einstieg. Alle drei lesen Tavern-v2-Character-Cards und verbinden sich mit lokalen Backends, ein Wec
+- Nicht standardmäßig, wenn Sie sie selbst mit einem lokalen Backend wie Ollama betreiben: Chats, Karten und Lore-Bücher bleiben auf Ihrem Rechner und in Ihrem Browser. Cloud-Backends, Übersetzung, Bildgenerierung und Websuche senden nur Daten, wenn Sie sie einrichten. Gehostete Versionen (risuai.net,
+- Llama 3.3 70B ist ein starker Allrounder, wenn die Hardware reicht (etwa 43 GB bei Q4_K_M). Auf 24-GB-Karten ist Qwen3 32B der leichtere Standard. Verweigert ein Instruct-Modell fiktionale Erwachsenenszenen, probieren Sie Hermes 3 (Basis Llama 3.1) im selben Ollama. Modelle unter 13B ohne Kreativ-Fi
+- SillyTavern läuft unter Android über Termux (Einrichtung im Terminal, Browser-Oberfläche). RisuAI funktioniert im Smartphone-Browser über die Web-App; das offizielle GitHub-Release enthält kein Android- oder iOS-Paket. Agnai läuft im mobilen Browser. Fertige Apps: TauriTavern bietet ein Android-APK 
+- Ja, in zweierlei Hinsicht. Nur das Modell teilen: mehrere Oberflächen oder Personen auf einen Ollama-Server richten. Chats teilen: Agnai nutzen, das mehrere Personen in einer Unterhaltung unterstützt. SillyTaverns Mehrbenutzermodus (`enableUserAccounts` in config.yaml) gibt jeder Person getrennte Ei
+- SillyTavern hat die detaillierteste Lore-Buch-Steuerung der drei: rekursives Scanning, Keyword-Priorität, bedingte Trigger, Geltung pro Charakter und Regex-Schlüssel. RisuAI bietet ebenfalls rekursives Scanning. Agnais Memory Books scannen nicht rekursiv. Für komplexen Weltenbau beginnen Sie mit Sil
+- Gruppen-Chats funktionieren; das Ergebnis hängt vor allem vom Modell ab: kleine Modelle unter 13B gleichen die Stimmen an. SillyTavern bietet die meiste Kontrolle über die Reihenfolge. Agnai erlaubt Gruppen-Chats mit mehreren Menschen. RisuAI unterstützt mehrere Charaktere in einem Chat.
+- Wenn Sie die Oberflächen selbst betreiben, ein lokales Modell-Backend wie Ollama nutzen und keine Cloud-Funktionen aktivieren, werden Chats nicht an einen Cloud-Anbieter gesendet. Bei Cloud-Backends oder Cloud-Übersetzung können Daten an Dritte gehen; dann sind unter anderem Auftragsverarbeitung und
+- Für interne kreative Anwendungen wie Storytelling, Schulungssimulationen oder Kundenszenarien bietet SillyTavern die meisten Anpassungsmöglichkeiten, Agnai gemeinsame Chats für mehrere Personen und RisuAI den einfachsten Einstieg. Der lokale Betrieb kann Cloud-Abhängigkeiten vermeiden, ersetzt aber 
+- TauriTavern verpackt SillyTavern als native App: das Original-Frontend (synchron mit 1.19.1), das Node.js-Backend in Rust mit Tauri neu geschrieben. Version 2.5.1 (30. November 2026) gibt es für Windows, macOS, Linux, Android und iOS über TestFlight. Es ist ein unabhängiges AGPL-3.0-Projekt, kein of
+- Ist die Marinara Engine eine Alternative zu SillyTavern?
+- Ja. Die [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) ist eine eigenständige Chat-, Roleplay- und Spiel-Engine unter AGPL-3.0; denselben Namen tragen auch SillyTavern-Preset-Pakete des Erstellers, die nur Einstellungsdateien sind. Version 2.5.3 (28. November 2026) bietet einen Win
+- Unterstützt RisuAI lokale Modelle und Bildgenerierung?
+- Ja. RisuAI ist eine Oberfläche, die sich mit einem Backend Ihrer Wahl verbindet, darunter Ollama und andere lokale Server, und hat Einstellungen zur Bildgenerierung über einen von Ihnen konfigurierten Dienst. Modelle führt es nicht selbst aus; die Hardwareanforderungen kommen vom Backend. Siehe den 
+- In welchen Sprachen gibt es die Oberflächen?
+- Der Quellcode von RisuAI enthält Oberflächendateien für Englisch, Koreanisch, vereinfachtes und traditionelles Chinesisch, Deutsch, Spanisch und Vietnamesisch, aber keine für Japanisch; eingebaute Übersetzer können Nachrichten übersetzen. SillyTavern enthält Sprachdateien für viele Sprachen, darunte
+- SillyTavern oder Character.AI: Was ist der Unterschied?
+- Character.AI ist ein gehosteter Dienst mit eigenen Modellen. SillyTavern ist freie Software, die Sie selbst betreiben und mit einem lokalen oder Cloud-Modell Ihrer Wahl verbinden. Mit lokalem Backend bleiben die Chats auf Ihrer Hardware, dafür übernehmen Sie Installation, Modellwahl und Updates selb
+- [Beste mobile LLM-Modelle 2026](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Modellempfehlungen für kleine Geräte und schwächere Hardware.
+- SillyTavern, Agnai y RisuAI son tres frontends de rol de código abierto consolidados para LLM locales en 2026. Cada uno funciona con Ollama, llama.cpp o un endpoint compatible con OpenAI, y cada uno apuesta por una densidad de funciones distinta. SillyTavern es la opción de personalización profunda;
+- **SillyTavern es la opción por defecto para la mayoría de usuarios en solitario: control detallado de fichas y libros de lore, muchas extensiones y una gran comunidad. Agnai es la elección cuando varias personas deben escribir en el mismo chat. RisuAI es la opción ligera, con una aplicación web en r
+- SillyTavern es la opción por defecto para la mayoría: los controles más detallados, una gran comunidad y muchas extensiones. Agnai está hecho para conversaciones con varias personas y varios bots. RisuAI es la alternativa ligera si SillyTavern te parece excesivo. Los tres son de código abierto, leen
+- SillyTavern — funciones más profundas, comunidad grande, opción predeterminada para usuarios en solitario con necesidades de personalización.
+- Agnai — pensado para chats en grupo con varias personas y bots; elígelo para escribir en compañía.
+- Recomendaciones de modelos: Llama 3.3 70B (sólido todo-terreno), Hermes 3 (menos negativas), Qwen3 32B (opción predeterminada para rigs de 24 GB).
+- Alternativas a SillyTavern: Marinara Engine, TauriTavern y más
+- **SillyTavern es en 2026 la opción por defecto para la mayoría de usuarios en solitario.** Control detallado de fichas y libros de lore, un gran ecosistema de extensiones y muchos ajustes.
+- **Agnai es la opción para escribir en compañía.** En sus conversaciones grupales varias personas chatean con varios bots. SillyTavern ofrece cuentas separadas y RisuAI salas multiusuario, pero Agnai está diseñado para este uso.
+- **RisuAI es la alternativa ligera.** Mismo soporte de fichas Tavern v2, aplicación web en risuai.net e instaladores para Windows, macOS y Linux.
+- **SillyTavern** — Node.js + UI en navegador, alojado localmente. Personalización más profunda, comunidad grande.
+- **Agnai** — Node.js + interfaz en el navegador; local o como servidor compartido. Pensado para chats con varios usuarios y bots.
+- **RisuAI** — aplicación web más aplicación de escritorio Tauri; menos funciones y un primer arranque sencillo.
+- **Plataformas:** SillyTavern y Agnai funcionan en macOS, Windows y Linux; SillyTavern además en Android mediante Termux. RisuAI publica instaladores para Windows, macOS y Linux y una aplicación web; su versión oficial no incluye paquete para Android ni iOS.
+- **Última actualización del proyecto:** SillyTavern 1.19.1 (19 de noviembre de 2026), RisuAI v2026.10.295 (9 de noviembre de 2026, con commits el 11 de diciembre de 2026), Agnai último commit el 25 de noviembre de 2026.
+- Comparación de funciones: SillyTavern ofrece los libros de lore y extensiones más detallados. Agnai está hecho para chats grupales con varias personas. RisuAI es el inicio más sencillo, con aplicación web e instaladores de escritorio. Los tres leen fichas Tavern v2.
+- SillyTavern es la opción de personalización profunda en solitario; Agnai, la de chats compartidos; RisuAI, la ligera para empezar. Los tres leen fichas Tavern v2 y pueden conectarse a backends de modelos locales.
+- Elige SillyTavern a menos que tengas una razón específica para no hacerlo — es la que más ajustes ofrece de las tres. Elige Agnai si quieres compartir un servidor con otros escritores. Elige RisuAI si SillyTavern te parece excesivo y quieres empezar a chatear en 5 minutos. Cambiar después es sencill
+- Aplicación web, escritorio Tauri o autoalojado
+- Libros de memoria nativos, sin escaneo recursivo
+- Nativo, con escaneo recursivo
+- Cuentas separadas, sin chats compartidos
+- Sí, varias personas en un chat
+- Ecosistema amplio (regex, presets, UIs personalizadas)
+- La decisión depende más de tu flujo de trabajo que de la calidad: con el mismo modelo y la misma ficha las respuestas se parecen, aunque cada frontend construye el prompt de forma distinta. Elige según cómo escribes: en solitario con ajustes profundos, con colaboradores en un chat o rápido en una ap
+- **SillyTavern es la interfaz con más ajustes de las tres.** Tiene una comunidad grande, funciones detalladas de tarjetas de personaje y muchas extensiones.
+- **Extensiones:** reemplazo regex (sanear la salida del modelo antes de mostrarla), presets (ajustes de muestreo por personaje), integración con Stable Diffusion (generación de imágenes), traducción, búsqueda web, UIs personalizadas. El ecosistema de complementos es amplio.
+- **Dónde se queda corto:** el modo multiusuario separa cuentas en lugar de compartir chats y, según la documentación de SillyTavern, sus contraseñas no son una función de seguridad; tantos ajustes pueden abrumar al principio.
+- **Agnai está diseñado para chats con varios usuarios y bots.** Las mismas bases de fichas que SillyTavern, menos personalización y un modo servidor en el que varias personas participan en una conversación.
+- **Instalación (local):** `npm install agnai -g` y luego `agnai`; se abre en `http://localhost:3001`. MongoDB y Redis son opcionales. Sin base de datos funciona solo en modo invitado.
+- **Instalación (servidor compartido):** añade MongoDB para activar cuentas de usuario y propiedad compartida de personajes y chats. El README incluye además un archivo Docker Compose con MongoDB.
+- **Instalación:** usa la aplicación web en [risuai.net](https://risuai.net) o instala la versión de escritorio para Windows, macOS (Apple Silicon e Intel) o Linux desde GitHub Releases. El README documenta también una configuración Docker para autoalojarlo. La web y los instaladores no requieren term
+- **Libros de lore / world info:** disponibles, con opción de escaneo recursivo. SillyTavern ofrece más controles de activación.
+- **Dónde destaca:** principiantes, quienes quieren una interfaz web adaptada al móvil y una interfaz más limpia que la de SillyTavern. Además tiene imágenes de emociones, TTS y traductores integrados. Modelos pequeños para hardware modesto: [Los mejores modelos LLM móviles en 2026](/es/power-local-ll
+- **Dónde se queda corto:** menos extensiones que SillyTavern y sin paquete para Android o iOS en la versión oficial de GitHub.
+- En el móvil, usa la aplicación web en risuai.net. El sitio risuai.net incluye Android entre sus plataformas, pero la versión oficial v2026.10.295 de GitHub no contiene paquete para Android ni iOS. Si quieres una app empaquetada, mira TauriTavern o ChatterUI en la sección de alternativas.
+- Alternativas a SillyTavern: Marinara Engine, TauriTavern y más
+- **Además de Agnai y RisuAI, estas son otras alternativas habituales a SillyTavern.** Los datos proceden de los repositorios de cada proyecto; PromptQuorum no los ha probado.
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- Motor de chat, rol y juego con agentes (beta)
+- 2.5.3 (28 de noviembre de 2026)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- SillyTavern como app nativa de escritorio y móvil
+- 2.5.1 (30 de noviembre de 2026)
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- Fork de SillyTavern sobre Bun (beta)
+- 1.8.4 (25 de noviembre de 2026)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- Frontend autoalojado; importa fichas V1 a V3
+- Código disponible, no comercial
+- Compilaciones nightly de escritorio
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- App Android para modelos locales o APIs
+- 0.10.0 (22 de septiembre de 2026)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- Ejecutor GGUF en un archivo con interfaz propia
+- 1.126.2 (4 de diciembre de 2026)
+- [Talemate](https://github.com/vegu-ai/talemate)
+- Narración con seguimiento del mundo y del juego
+- 0.40.1 (21 de noviembre de 2026)
+- **Marinara Engine frente a SillyTavern:** elige Marinara Engine si quieres agentes y modo de juego integrados; SillyTavern si dependes de sus extensiones y presets.
+- **Antes de cambiar:** exporta fichas y libros de lore, conserva la instalación antigua y prueba primero un personaje y un chat largo en la nueva herramienta.
+- **No olvides el modelo:** la mayoría son frontends. Sin un backend local o una clave de API no responden.
+- Formato de ficha Tavern v2: un PNG con metadatos JSON incrustados con nombre, descripción, personalidad, escenario, primer mensaje, diálogo de ejemplo y prompt de sistema. SillyTavern, Agnai y RisuAI lo leen. Character Card V3 es una especificación posterior y aditiva.
+- **Character Card V3:** especificación posterior (publicada en 2024) que añade recursos, notas del creador multilingües y más metadatos. SillyTavern y RisuAI incluyen código para leer fichas V3. PromptQuorum no ha probado cómo trata Agnai los campos propios de V3.
+- Modelos para los tres frontends: Llama 3.3 70B (unos 43 GB en Q4_K_M), Qwen3 32B (unos 20 GB, cabe en una tarjeta de 24 GB), Hermes 3 70B (menos negativas), Command A+ (218B parámetros, hardware de servidor).
+- **Llama 3.3 70B** — una sólida opción local todo-terreno para trabajo con personajes. Sigue bien la dirección del personaje, maneja temas oscuros cuando el prompt del sistema enmarca el trabajo como ficción. Requiere ~42 GB VRAM en Q4_K_M.
+- **Qwen3 32B** — la opción para equipos de 24 GB. La descarga Q4_K_M ocupa unos 20 GB y deja espacio para contexto en una tarjeta de 24 GB.
+- **Command A+** — modelo mixture-of-experts de Cohere de 218B (25B activos), publicado en mayo de 2026 con licencia Apache 2.0. Es demasiado grande para una GPU de consumo; solo tiene sentido con hardware de servidor.
+- **Hermes 3 (base Llama 3.1)** — ajuste de Nous Research que prioriza seguir las indicaciones del usuario, por lo que rechaza menos que un modelo instruct estándar. Tener un instruct y Hermes juntos en Ollama es habitual.
+- **Agnai:** PromptQuorum no encontró en el README ninguna opción de telemetría que activar. En el sitio alojado agnai.chat tus chats pasan por ese servicio; autoalójalo para mantenerlos en tu equipo. Los servicios de IA en la nube son opcionales.
+- **RisuAI:** sin telemetría. Las funciones en la nube opcionales (traducción, imágenes, backends en la nube) requieren configuración explícita. La web risuai.net la sirve el proyecto; usa la app de escritorio o autoalójalo si quieres el programa en tu equipo.
+- Diagrama de decisión: (1) ¿Varias personas en un chat? Sí: Agnai. (2) ¿Personalización profunda? Sí: SillyTavern. (3) ¿Inicio más rápido? Sí: RisuAI. Ante la duda: SillyTavern. Las fichas pasan entre los tres.
+- Escribo sobre todo en el móvil
+- Web de RisuAI; TauriTavern o ChatterUI si quieres una app
+- Coordino un grupo de 3 o más personas que escriben juntas
+- Agnai (servidor compartido, varias personas por chat)
+- SillyTavern es la opción por defecto en solitario con necesidades de personalización; Agnai, la de chats compartidos; RisuAI, la alternativa ligera para empezar. Las fichas pasan entre los tres.
+- [Repositorio de GitHub de RisuAI](https://github.com/kwaroran/RisuAI) — instalación, sistema de plugins, versiones publicadas.
+- SillyTavern para la mayoría en solitario: los controles más detallados, gran comunidad y muchas extensiones. Agnai si varias personas deben escribir en el mismo chat. RisuAI si quieres el inicio más ligero. Los tres leen fichas Tavern v2 y se conectan a backends locales, así que cambiar después es s
+- No por defecto si los ejecutas tú con un backend local como Ollama: chats, fichas y libros de lore se quedan en tu equipo y tu navegador. Los LLM en la nube, la traducción, las imágenes y la búsqueda web solo envían datos si los configuras. Las versiones alojadas (risuai.net, agnai.chat) son servici
+- Llama 3.3 70B es una buena opción generalista si el hardware lo permite (unos 43 GB en Q4_K_M). Con 24 GB, Qwen3 32B es la opción ligera. Si un modelo instruct rechaza escenas adultas de ficción, prueba Hermes 3 (base Llama 3.1) en el mismo Ollama. Los modelos de menos de 13B sin ajuste de escritura
+- SillyTavern funciona en Android mediante Termux (instalación por terminal, interfaz en el navegador). RisuAI funciona en el navegador del móvil con su web; su versión oficial de GitHub no incluye paquete para Android ni iOS. Agnai se usa en el navegador móvil. Como apps empaquetadas, TauriTavern ofr
+- Sí, en dos sentidos. Para compartir solo el modelo, apunta varios frontends o personas a un mismo servidor Ollama. Para compartir chats, usa Agnai, que admite varias personas en una conversación. El modo multiusuario de SillyTavern (`enableUserAccounts` en config.yaml) da a cada persona ajustes y da
+- SillyTavern tiene los controles de lorebook más detallados de los tres: escaneo recursivo, prioridad de palabras clave, activadores condicionales, alcance por personaje y claves regex. RisuAI también ofrece escaneo recursivo. Los libros de memoria de Agnai no lo tienen. Para construir mundos complej
+- Los chats grupales funcionan y el resultado depende sobre todo del modelo: los de menos de 13B tienden a una sola voz. SillyTavern da más control sobre los turnos. Agnai añade chats grupales con varias personas. RisuAI admite varios personajes en un chat.
+- TauriTavern empaqueta SillyTavern como app nativa: el frontend original (sincronizado con 1.19.1) y el backend de Node.js reescrito en Rust con Tauri. La versión 2.5.1 (30 de noviembre de 2026) está disponible para Windows, macOS, Linux, Android e iOS mediante TestFlight. Es un proyecto AGPL-3.0 ind
+- ¿Es Marinara Engine una alternativa a SillyTavern?
+- Sí. [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) es un motor independiente de chat, rol y juego con licencia AGPL-3.0; el mismo nombre lo usan los paquetes de presets para SillyTavern de su creadora, que son solo archivos de ajustes. La versión 2.5.3 (28 de noviembre de 2026) ofr
+- ¿RisuAI admite modelos locales y generación de imágenes?
+- Sí. RisuAI es un frontend que se conecta al backend que elijas, incluido Ollama y otros servidores locales, y tiene ajustes de generación de imágenes con un servicio que configures. No ejecuta modelos por sí mismo, así que los requisitos de hardware vienen del backend. Consulta el [análisis de RisuA
+- ¿En qué idiomas están las interfaces?
+- El código de RisuAI incluye archivos de interfaz en inglés, coreano, chino simplificado y tradicional, alemán, español y vietnamita, pero no en japonés; sus traductores integrados pueden traducir mensajes. SillyTavern incluye archivos de idioma para muchas lenguas, entre ellas español, japonés, core
+- SillyTavern o Character.AI: ¿cuál es la diferencia?
+- Character.AI es un servicio alojado con sus propios modelos. SillyTavern es software libre que alojas tú y conectas al modelo que elijas, local o en la nube. Con un backend local tus chats permanecen en tu hardware, pero te encargas de la instalación, el modelo y las actualizaciones.
+- [Los mejores modelos LLM móviles en 2026](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — recomendaciones para dispositivos pequeños y hardware modesto.
+- SillyTavern, Agnai, RisuAI는 2026년 로컬 LLM용으로 자리 잡은 세 가지 오픈소스 롤플레이 프런트엔드입니다. 모두 Ollama, llama.cpp, OpenAI 호환 엔드포인트와 연결할 수 있으며 기능 밀도가 서로 다릅니다. SillyTavern은 깊은 커스터마이징, Agnai는 여러 사람과 여러 봇의 대화, RisuAI는 SillyTavern이 과하게 느껴질 때의 가벼운 대안입니다. 이 가이드는 캐릭터 카드, 페르소나, 로어북, 그룹 채팅, 모델, 개인정보, 플랫폼을 비교하고 Marinara Engine,
+- **혼자 쓰는 대부분의 사용자에게는 SillyTavern이 기본 선택입니다. 캐릭터 카드와 로어북을 세밀하게 조절하고 확장 기능과 커뮤니티가 큽니다. 여러 사람이 한 채팅에서 써야 한다면 Agnai, risuai.net 웹 앱과 데스크톱 설치 파일로 가볍게 시작하려면 RisuAI입니다. 셋 다 Tavern v2 카드를 읽고 Ollama 등 로컬 백엔드에 연결할 수 있습니다. 사용 방식에 따라 고르십시오: 혼자 깊게 설정 → SillyTavern, 채팅 공유 → Agnai, 빠른 시작 → RisuAI.**
+- SillyTavern이 대부분의 기본 선택입니다. 조절 항목이 가장 세밀하고 커뮤니티와 확장 기능이 많습니다. Agnai는 여러 사람과 여러 봇의 대화를 위해 만들어졌습니다. RisuAI는 SillyTavern이 무겁게 느껴지는 사용자를 위한 가벼운 대안입니다. 셋 다 오픈소스이며 Tavern v2 카드를 읽고 Ollama 같은 로컬 백엔드에 연결할 수 있습니다. SillyTavern에도 다중 사용자 모드가 있지만 사용자별 데이터가 분리될 뿐 채팅은 공유되지 않습니다. 답변 품질은 주로 모델에 달려 있습니다.
+- SillyTavern — 더 깊은 기능, 큰 커뮤니티, 커스터마이징이 필요한 솔로 사용자의 기본 선택.
+- Agnai — 여러 사람과 봇이 참여하는 그룹 대화용으로, 공동 집필에 적합합니다.
+- 모델 추천: Llama 3.3 70B(탄탄한 범용), Hermes 3(거부 적음), Qwen3 32B(24GB 리그 기본 선택).
+- SillyTavern 대안: Marinara Engine, TauriTavern 등
+- **2026년에 혼자 쓰는 대부분의 사용자에게는 SillyTavern이 기본 선택입니다.** 캐릭터 카드와 로어북을 세밀하게 조절하고 확장 생태계와 설정이 풍부합니다.
+- **공동 집필에는 Agnai가 적합합니다.** 그룹 대화에서 여러 사람이 여러 봇과 채팅합니다. SillyTavern은 분리된 계정, RisuAI는 멀티유저 룸을 제공하지만 Agnai는 이 용도를 중심으로 설계되었습니다.
+- **RisuAI는 가벼운 대안입니다.** 같은 Tavern v2 카드를 지원하며 risuai.net 웹 앱과 Windows, macOS, Linux 설치 파일이 있습니다.
+- **SillyTavern** — Node.js + 브라우저 UI, 로컬 호스팅. 가장 깊은 커스터마이징, 큰 커뮤니티.
+- **Agnai** — Node.js + 브라우저 UI. 로컬 또는 공유 서버로 실행하며 다중 사용자·다중 봇 채팅용입니다.
+- **RisuAI** — 웹 앱과 Tauri 데스크톱 앱. 기능이 적고 첫 실행이 간단합니다.
+- **플랫폼:** SillyTavern과 Agnai는 macOS, Windows, Linux에서 실행되며 SillyTavern은 Termux로 Android에서도 실행됩니다. RisuAI는 Windows, macOS, Linux 설치 파일과 웹 앱을 제공하며 공식 릴리스에 Android·iOS 패키지는 없습니다.
+- **최근 업데이트:** SillyTavern 1.19.1(2026년 11월 19일), RisuAI v2026.10.295(2026년 11월 9일, 2026년 12월 11일에도 커밋), Agnai 최근 커밋 2026년 11월 25일.
+- 기능 비교: SillyTavern은 로어북과 확장 기능이 가장 세밀하고, Agnai는 여러 사람의 그룹 채팅용이며, RisuAI는 웹 앱과 설치 파일로 가장 쉽게 시작합니다. 셋 다 Tavern v2 카드를 읽습니다.
+- 혼자 깊게 설정하려면 SillyTavern, 채팅을 공유하려면 Agnai, 가볍게 시작하려면 RisuAI입니다. 셋 다 Tavern v2 카드를 읽고 로컬 모델 백엔드에 연결됩니다.
+- 특별한 이유가 없다면 SillyTavern을 선택하십시오 — 세 가지 중 설정이 가장 많습니다. 다른 작가들과 서버를 공유하고 싶다면 Agnai를 선택하십시오. SillyTavern이 과하고 5분 안에 채팅을 시작하고 싶다면 RisuAI를 선택하십시오. 세 가지 모두 동일한 캐릭터 카드를 로드하므로 나중에 바꾸는 것이 간단합니다.
+- 웹 앱, Tauri 데스크톱 앱 또는 셀프 호스팅
+- 큰 생태계(regex, 프리셋, 커스텀 UI)
+- 차이는 품질보다 작업 방식에 있습니다. 같은 모델과 같은 카드라면 답변은 비슷하지만 프롬프트 구성 방식은 프런트엔드마다 다릅니다. 혼자 세밀하게 설정할지, 한 채팅에서 함께 쓸지, 웹이나 데스크톱 앱으로 빠르게 시작할지에 따라 고르십시오.
+- **SillyTavern은 세 가지 중 설정이 가장 많은 프론트엔드입니다.** 큰 커뮤니티, 세밀한 캐릭터 카드 기능, 많은 확장을 갖추고 있습니다.
+- **확장:** regex 교체(표시 전 모델 출력 정제), 프리셋(캐릭터별 샘플링 설정), Stable Diffusion 통합(이미지 생성), 번역, 웹 검색, 커스텀 UI. 플러그인 생태계가 큽니다.
+- **아쉬운 점:** 다중 사용자 모드는 채팅 공유가 아니라 계정 분리이며, SillyTavern 문서에 따르면 비밀번호는 보안 기능이 아닙니다. 설정이 많아 처음에는 어려울 수 있습니다.
+- **Agnai는 다중 사용자·다중 봇 채팅을 중심으로 설계되었습니다.** 캐릭터 카드 기본 기능은 SillyTavern과 같고 커스터마이징은 적으며, 서버 모드에서는 여러 사람이 한 대화에 참여합니다.
+- **설치(로컬):** `npm install agnai -g` 후 `agnai`를 실행하면 `http://localhost:3001`에서 열립니다. MongoDB와 Redis는 선택 사항이며 데이터베이스가 없으면 게스트 전용 모드로 동작합니다.
+- **설치(공유 서버):** MongoDB를 추가하면 사용자 계정과 캐릭터·채팅 공동 소유가 활성화됩니다. README에는 MongoDB가 포함된 Docker Compose 파일도 있습니다.
+- **설치:** [risuai.net](https://risuai.net) 웹 앱을 쓰거나 GitHub Releases에서 Windows, macOS(Apple Silicon·Intel), Linux 데스크톱 버전을 설치합니다. README에는 셀프 호스팅용 Docker 설정도 있습니다. 웹 앱과 설치 파일은 터미널이 필요 없습니다.
+- **로어북 / 월드 정보:** 지원하며 재귀 스캔 설정이 있습니다. 트리거 제어는 SillyTavern이 더 많습니다.
+- **강점:** 입문자, 모바일 친화적인 웹 화면, SillyTavern보다 깔끔한 UI를 원하는 사용자. 감정 이미지, TTS, 내장 번역기도 있습니다. 작은 모델은 [2026년 모바일 LLM 모델](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm)을 참고하십시오.
+- **아쉬운 점:** 확장 기능이 SillyTavern보다 적고 공식 GitHub 릴리스에 Android·iOS 패키지가 없습니다.
+- 휴대폰에서는 risuai.net 웹 앱을 사용하십시오. risuai.net은 지원 플랫폼에 Android를 언급하지만 공식 GitHub 릴리스 v2026.10.295에는 Android·iOS 패키지가 없습니다. 앱 형태가 필요하면 아래 대안 항목의 TauriTavern이나 ChatterUI를 보십시오.
+- SillyTavern 대안: Marinara Engine, TauriTavern 등
+- **Agnai와 RisuAI 외에 다음 대안도 많이 쓰입니다.** 정보는 각 프로젝트 저장소를 기준으로 하며 PromptQuorum은 시험하지 않았습니다.
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- 데스크톱·모바일 네이티브 SillyTavern
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- Bun 기반 SillyTavern 포크(베타)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- 셀프 호스팅 프런트엔드, V1~V3 카드 가져오기
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- 자체 스토리 UI가 있는 단일 파일 GGUF 실행기
+- [Talemate](https://github.com/vegu-ai/talemate)
+- **Marinara Engine과 SillyTavern:** 에이전트와 게임 모드를 내장으로 원하면 Marinara Engine, 확장과 프리셋에 의존하면 SillyTavern입니다.
+- **바꾸기 전에:** 카드와 로어북을 내보내고 기존 설치를 남겨 둔 뒤, 새 도구에서 캐릭터 하나와 긴 채팅을 먼저 시험하십시오.
+- **모델도 필요합니다:** 대부분은 프런트엔드라서 로컬 백엔드나 API 키가 없으면 답하지 않습니다.
+- /images/sillytavern-vs-agnai-vs-risuai-character-cards-ko.svg
+- Tavern v2 캐릭터 카드 형식: PNG에 JSON 메타데이터(이름, 설명, 성격, 시나리오, 첫 메시지, 예시 대화, 시스템 프롬프트)를 담습니다. SillyTavern, Agnai, RisuAI가 읽습니다. Character Card V3는 이후의 추가 규격입니다.
+- **Character Card V3:** 2024년 공개된 후속 규격으로 에셋, 다국어 제작자 노트 등 메타데이터를 추가합니다. SillyTavern과 RisuAI에는 V3 카드를 읽는 코드가 있습니다. PromptQuorum은 Agnai가 V3 전용 필드를 어떻게 처리하는지 시험하지 않았습니다.
+- /images/sillytavern-vs-agnai-vs-risuai-models-ko.svg
+- 세 프런트엔드 공통 모델: Llama 3.3 70B(Q4_K_M 약 43GB), Qwen3 32B(약 20GB, 24GB 카드에 적합), Hermes 3 70B(거부가 적음), Command A+(218B 파라미터, 서버급 하드웨어).
+- **Llama 3.3 70B** — 캐릭터 작업에서 탄탄한 로컬 범용 옵션. 캐릭터 지시 따르기 잘 함, 픽션으로 프레임되면 어두운 테마 처리. Q4_K_M에서 ~42GB VRAM 필요.
+- **Qwen3 32B** — 24GB 장비용 선택입니다. Q4_K_M 다운로드는 약 20GB로, 24GB 카드에서 컨텍스트 여유가 남습니다.
+- **Command A+** — Cohere의 218B 전문가 혼합(MoE) 모델(활성 25B)로 2026년 5월 Apache 2.0으로 공개되었습니다. 소비자용 GPU에는 너무 커서 서버 하드웨어가 있을 때만 현실적입니다.
+- **Hermes 3(Llama 3.1 기반)** — 사용자의 지시를 따르는 데 중점을 둔 Nous Research 파인튜닝 모델로, 일반 instruct 모델보다 거부가 적습니다. Ollama에 둘 다 두고 쓰는 방식이 흔합니다.
+- **Agnai:** PromptQuorum은 README에서 켜야 하는 텔레메트리 옵션을 찾지 못했습니다. 호스팅 사이트 agnai.chat에서는 채팅이 해당 서비스를 거칩니다. 내 컴퓨터에 남기려면 셀프 호스팅하십시오. 클라우드 AI 서비스는 선택 사항입니다.
+- **RisuAI:** 텔레메트리가 없습니다. 번역, 이미지 생성, 클라우드 LLM 등은 직접 설정해야 합니다. risuai.net 웹 앱은 프로젝트가 제공하므로 프로그램까지 내 컴퓨터에 두려면 데스크톱 앱이나 셀프 호스팅을 사용하십시오.
+- /images/sillytavern-vs-agnai-vs-risuai-decision-ko.svg
+- 결정 흐름: (1) 한 채팅에 여러 사람? 예: Agnai. (2) 깊은 커스터마이징? 예: SillyTavern. (3) 가장 빠른 시작? 예: RisuAI. 고민되면 SillyTavern. 카드는 셋 사이에서 옮길 수 있습니다.
+- RisuAI 웹 앱, 앱이 필요하면 TauriTavern 또는 ChatterUI
+- Agnai(공유 서버, 한 채팅에 여러 사람)
+- 혼자 설정이 중요하면 SillyTavern, 채팅 공유면 Agnai, 입문자는 가벼운 RisuAI입니다. 카드는 셋 사이에서 옮길 수 있습니다.
+- [RisuAI GitHub 리포지토리](https://github.com/kwaroran/RisuAI) — 설치, 플러그인 시스템, 릴리스.
+- 혼자 쓰는 대부분에게는 SillyTavern입니다. 조절이 세밀하고 커뮤니티와 확장 기능이 큽니다. 여러 사람이 한 채팅에서 써야 하면 Agnai, 가장 가볍게 시작하려면 RisuAI입니다. 셋 다 Tavern v2 카드를 읽고 로컬 백엔드에 연결되므로 나중에 바꾸기 쉽습니다.
+- Ollama 같은 로컬 백엔드로 직접 실행하면 기본적으로 보내지 않습니다. 채팅, 카드, 로어북은 내 컴퓨터와 브라우저에 남습니다. 클라우드 LLM, 번역, 이미지 생성, 웹 검색은 설정한 경우에만 데이터를 보냅니다. 호스팅 버전(risuai.net, agnai.chat)은 웹 서비스이므로 약관을 확인하십시오. 감사 수준의 증거가 필요하면 네트워크 모니터로 확인하십시오.
+- 하드웨어가 되면 Llama 3.3 70B가 무난한 선택입니다(Q4_K_M 약 43GB). 24GB 카드에서는 Qwen3 32B가 가볍습니다. instruct 모델이 허구의 성인 장면을 거부하면 같은 Ollama에서 Hermes 3(Llama 3.1 기반)를 써 보십시오. 창작 파인튜닝이 없는 13B 미만 모델은 캐릭터 말투를 금방 잃는 편입니다. [2026년 창작용 로컬 LLM](/ko/power-local-llm/best-local-llm-creative-writing)을 참고하십시오.
+- SillyTavern은 Android에서 Termux로 실행합니다(터미널 설치, 브라우저 UI). RisuAI는 휴대폰 브라우저에서 웹 앱으로 쓸 수 있으며 공식 GitHub 릴리스에 Android·iOS 패키지는 없습니다. Agnai는 모바일 브라우저에서 실행됩니다. 앱 형태로는 TauriTavern이 Android APK와 iOS TestFlight 빌드를, ChatterUI가 Android APK를 제공합니다.
+- 두 가지 의미에서 가능합니다. 모델만 공유하려면 여러 프런트엔드나 사람이 하나의 Ollama 서버를 사용합니다. 채팅을 공유하려면 한 대화에 여러 사람이 참여하는 Agnai를 사용합니다. SillyTavern의 다중 사용자 모드(config.yaml의 `enableUserAccounts`)는 사용자별 설정과 데이터를 분리하며, 공개 서버나 신뢰할 수 없는 사용자에게 쓰지 말라고 문서가 경고합니다. RisuAI는 멀티유저 룸을 제공합니다.
+- 셋 중 SillyTavern의 로어북 제어가 가장 세밀합니다. 재귀 스캔, 키워드 우선순위, 조건 트리거, 캐릭터별 범위, 정규식 키를 지원합니다. RisuAI도 재귀 스캔을 지원합니다. Agnai 메모리 북에는 재귀 스캔이 없습니다. 복잡한 세계관은 SillyTavern부터 시작하십시오.
+- 그룹 채팅은 잘 동작하며 결과는 주로 모델에 달려 있습니다. 13B 미만 모델은 목소리가 비슷해지기 쉽습니다. 발화 순서 제어는 SillyTavern이 가장 많고, Agnai는 여러 사람이 참여할 수 있으며, RisuAI는 한 채팅에서 여러 캐릭터를 지원합니다.
+- TauriTavern은 SillyTavern을 네이티브 앱으로 만든 것입니다. 프런트엔드는 원본 그대로(1.19.1과 동기화)이고 Node.js 백엔드를 Rust와 Tauri로 다시 작성했습니다. 2.5.1 버전(2026년 11월 30일)은 Windows, macOS, Linux, Android, iOS(TestFlight)용입니다. 독립 AGPL-3.0 프로젝트이며 공식 클라이언트가 아니고 Node 전용 서버 플러그인은 지원하지 않습니다. PromptQuorum은 시험하지 않았습니다.
+- Marinara Engine은 SillyTavern의 대안입니까?
+- 그렇습니다. [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)은 AGPL-3.0 라이선스의 별도 채팅·롤플레이·게임 엔진입니다. 같은 이름의 SillyTavern 프리셋 묶음은 제작자가 배포하는 설정 파일일 뿐입니다. 2.5.3 버전(2026년 11월 28일)은 Windows 설치 파일, Docker, Android 부트스트랩 APK를 제공하고 Ollama, LM Studio, KoboldCpp, 클라우드 API에 연결합니다. 에이전트와 게임 모드가 있으며 프로젝트는
+- RisuAI는 로컬 모델과 이미지 생성을 지원합니까?
+- 지원합니다. RisuAI는 Ollama 등 로컬 서버를 포함해 원하는 백엔드에 연결하는 프런트엔드이며, 직접 설정한 이미지 생성 서비스를 쓰는 항목이 있습니다. 모델을 직접 실행하지 않으므로 하드웨어 요구 사항은 백엔드에 따릅니다. [RisuAI 리뷰](/ko/power-local-llm/risuai-review)를 참고하십시오.
+- RisuAI 소스에는 영어, 한국어, 중국어 간체·번체, 독일어, 스페인어, 베트남어 인터페이스 파일이 있고 일본어는 없습니다. 내장 번역기로 메시지를 번역할 수 있습니다. SillyTavern에는 한국어와 일본어를 포함한 여러 언어 파일이 있습니다.
+- SillyTavern과 Character.AI의 차이는 무엇입니까?
+- Character.AI는 자체 모델을 쓰는 호스팅 서비스입니다. SillyTavern은 직접 실행하는 자유 소프트웨어로, 로컬이나 클라우드의 원하는 모델에 연결합니다. 로컬 백엔드를 쓰면 채팅이 내 하드웨어에 남지만 설치, 모델 선택, 업데이트를 직접 해야 합니다.
+- [2026년 모바일 LLM 모델](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 소형 기기와 일반 하드웨어용 모델 추천.
+- SillyTavern, Agnai e RisuAI são três interfaces de roleplay de código aberto consolidadas para LLMs locais em 2026. Cada uma funciona com Ollama, llama.cpp ou um endpoint compatível com a OpenAI, e cada uma aposta em uma densidade de recursos diferente. O SillyTavern é a escolha de personalização pr
+- **O SillyTavern é a escolha padrão para a maioria dos usuários solo: controle detalhado de cartões e livros de lore, muitas extensões e uma grande comunidade. O Agnai é a escolha quando várias pessoas precisam escrever no mesmo chat. O RisuAI é a opção leve, com app web em risuai.net e instaladores 
+- O SillyTavern é a escolha padrão para a maioria: os controles mais detalhados, grande comunidade e muitas extensões. O Agnai foi feito para conversas com várias pessoas e vários bots. O RisuAI é a alternativa leve para quem acha o SillyTavern exagerado. Os três são de código aberto, leem cartões Tav
+- SillyTavern — recursos mais profundos, comunidade grande, opção padrão para usuários solo com necessidades de personalização.
+- Agnai — feito para conversas em grupo com várias pessoas e bots; escolha para escrever em conjunto.
+- Recomendações de modelos: Llama 3.3 70B (sólida opção geral), Hermes 3 (menos recusas), Qwen3 32B (opção padrão para rigs de 24 GB).
+- Alternativas ao SillyTavern: Marinara Engine, TauriTavern e mais
+- **Em 2026, o SillyTavern é a escolha padrão para a maioria dos usuários solo.** Controle detalhado de cartões e livros de lore, um grande ecossistema de extensões e muitos ajustes.
+- **O Agnai é a escolha para escrever em conjunto.** Nas conversas em grupo, várias pessoas conversam com vários bots. O SillyTavern oferece contas separadas e o RisuAI salas multiusuário, mas o Agnai foi projetado para esse uso.
+- **O RisuAI é a alternativa leve.** Mesmo suporte a cartões Tavern v2, app web em risuai.net e instaladores para Windows, macOS e Linux.
+- **SillyTavern** — Node.js + UI no navegador, hospedado localmente. Personalização mais profunda, comunidade grande.
+- **Agnai** — Node.js + interface no navegador; local ou como servidor compartilhado. Feito para chats com vários usuários e bots.
+- **RisuAI** — app web e app desktop em Tauri; menos recursos e primeira execução simples.
+- **Plataformas:** SillyTavern e Agnai rodam no macOS, Windows e Linux; o SillyTavern também no Android via Termux. O RisuAI oferece instaladores para Windows, macOS e Linux e um app web; o lançamento oficial não tem pacote para Android nem iOS.
+- **Última atualização dos projetos:** SillyTavern 1.19.1 (19 de novembro de 2026), RisuAI v2026.10.295 (9 de novembro de 2026, com commits em 11 de dezembro de 2026), Agnai último commit em 25 de novembro de 2026.
+- Comparação de recursos: o SillyTavern oferece os livros de lore e extensões mais detalhados. O Agnai foi feito para chats em grupo com várias pessoas. O RisuAI é o começo mais simples, com app web e instaladores. Os três leem cartões Tavern v2.
+- SillyTavern é a escolha de personalização profunda para uso solo; Agnai, a de chats compartilhados; RisuAI, a opção leve para começar. Os três leem cartões Tavern v2 e se conectam a backends locais.
+- Escolha SillyTavern a menos que você tenha uma razão específica para não fazê-lo — é a que oferece mais configurações entre as três. Escolha Agnai se quiser compartilhar um servidor com outros escritores. Escolha RisuAI se SillyTavern parece excessivo e você quer começar a conversar em 5 minutos. Tr
+- App web, desktop Tauri ou auto-hospedado
+- Livros de memória nativos, sem varredura recursiva
+- Nativo, com varredura recursiva
+- Contas separadas, sem chats compartilhados
+- Sim, várias pessoas em um chat
+- Ecossistema amplo (regex, presets, UIs personalizadas)
+- A decisão depende mais do seu fluxo de trabalho do que da qualidade: com o mesmo modelo e o mesmo cartão as respostas são parecidas, embora cada interface monte o prompt de um jeito. Escolha pelo modo como você escreve: sozinho com ajustes profundos, com colaboradores em um chat ou rápido em um app 
+- **SillyTavern é a interface com mais configurações entre as três.** Tem uma comunidade grande, recursos detalhados de cartões de personagens e muitas extensões.
+- **Onde deixa a desejar:** o modo multiusuário separa contas em vez de compartilhar chats e, segundo a documentação do SillyTavern, as senhas não são um recurso de segurança; a quantidade de ajustes pode assustar no começo.
+- **O Agnai foi projetado para chats com vários usuários e bots.** As mesmas bases de cartões do SillyTavern, menos personalização e um modo servidor em que várias pessoas participam de uma conversa.
+- **Instalação (local):** `npm install agnai -g` e depois `agnai`; ele roda em `http://localhost:3001`. MongoDB e Redis são opcionais. Sem banco de dados, funciona só no modo convidado.
+- **Instalação (servidor compartilhado):** adicione o MongoDB para ativar contas de usuário e posse compartilhada de personagens e chats. O README também traz um arquivo Docker Compose com MongoDB.
+- **Instalação:** use o app web em [risuai.net](https://risuai.net) ou instale a versão desktop para Windows, macOS (Apple Silicon e Intel) ou Linux pelo GitHub Releases. O README documenta também uma configuração Docker para auto-hospedagem. Não é preciso terminal para o app web ou os instaladores.
+- **Livros de lore / world info:** presentes, com opção de varredura recursiva. O SillyTavern oferece mais controles de ativação.
+- **Onde se destaca:** iniciantes, quem quer uma interface web adaptada ao celular e um visual mais limpo que o do SillyTavern. Também tem imagens de emoção, TTS e tradutores integrados. Modelos pequenos para hardware modesto: [Melhores modelos LLM móveis em 2026](/pt/power-local-llm/mobile-llm-models
+- **Onde deixa a desejar:** menos extensões que o SillyTavern e nenhum pacote para Android ou iOS no lançamento oficial do GitHub.
+- No celular, use o app web em risuai.net. O site risuai.net cita o Android entre as plataformas, mas o lançamento oficial v2026.10.295 no GitHub não traz pacote para Android nem iOS. Para um app empacotado, veja TauriTavern ou ChatterUI na seção de alternativas.
+- Alternativas ao SillyTavern: Marinara Engine, TauriTavern e mais
+- **Além de Agnai e RisuAI, estas são outras alternativas comuns ao SillyTavern.** As informações vêm dos repositórios dos projetos; a PromptQuorum não os testou.
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- Mecanismo de chat, roleplay e jogo com agentes (beta)
+- 2.5.3 (28 de novembro de 2026)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- SillyTavern como app nativo de desktop e celular
+- 2.5.1 (30 de novembro de 2026)
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- Fork do SillyTavern com runtime Bun (beta)
+- 1.8.4 (25 de novembro de 2026)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- Interface auto-hospedada; importa cartões V1 a V3
+- Código disponível, não comercial
+- Builds nightly para desktop
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- App Android para modelos locais ou APIs
+- 0.10.0 (22 de setembro de 2026)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- Executor GGUF em um arquivo com interface própria
+- 1.126.2 (4 de dezembro de 2026)
+- [Talemate](https://github.com/vegu-ai/talemate)
+- Narração com acompanhamento do mundo e do jogo
+- 0.40.1 (21 de novembro de 2026)
+- **Marinara Engine ou SillyTavern:** escolha o Marinara Engine se quiser agentes e modo de jogo embutidos; o SillyTavern se você depende das extensões e presets dele.
+- **Antes de trocar:** exporte cartões e livros de lore, mantenha a instalação antiga e teste primeiro um personagem e um chat longo na nova ferramenta.
+- **Lembre-se do modelo:** a maioria são interfaces. Sem backend local ou chave de API, nada responde.
+- /images/sillytavern-vs-agnai-vs-risuai-character-cards-pt.svg
+- Formato de cartão Tavern v2: um PNG com metadados JSON embutidos com nome, descrição, personalidade, cenário, primeira mensagem, diálogo de exemplo e prompt de sistema. SillyTavern, Agnai e RisuAI o leem. O Character Card V3 é uma especificação posterior e aditiva.
+- **Character Card V3:** especificação posterior (publicada em 2024) que adiciona recursos, notas do criador em vários idiomas e mais metadados. SillyTavern e RisuAI têm código para ler cartões V3. A PromptQuorum não testou como o Agnai trata os campos exclusivos da V3.
+- **Criando seu próprio cartão:** as três interfaces têm editor de cartões. Edite alguns cartões existentes antes de criar do zero; o sentido dos campos fica mais claro com exemplos.
+- /images/sillytavern-vs-agnai-vs-risuai-models-pt.svg
+- Modelos para as três interfaces: Llama 3.3 70B (cerca de 43 GB em Q4_K_M), Qwen3 32B (cerca de 20 GB, cabe em uma placa de 24 GB), Hermes 3 70B (menos recusas), Command A+ (218B parâmetros, hardware de servidor).
+- **Llama 3.3 70B** — uma sólida opção local geral para trabalho com personagens. Segue bem a direção do personagem. Requer ~42 GB VRAM em Q4_K_M.
+- **Qwen3 32B** — a escolha para máquinas de 24 GB. O download em Q4_K_M tem cerca de 20 GB e deixa espaço para contexto em uma placa de 24 GB.
+- **Command A+** — modelo mixture-of-experts da Cohere com 218B parâmetros (25B ativos), lançado em maio de 2026 sob Apache 2.0. É grande demais para uma GPU de consumo; só faz sentido com hardware de servidor.
+- **Hermes 3 (base Llama 3.1)** — ajuste da Nous Research que prioriza seguir as instruções do usuário e, por isso, recusa menos que um modelo instruct comum. Manter um instruct e o Hermes lado a lado no Ollama é comum.
+- Para a comparação direta dessas opções, veja [Melhores LLMs locais para escrita criativa 2026](/pt/power-local-llm/best-local-llm-creative-writing).
+- Para modelos de prompt de sistema prontos para as três interfaces, veja [Prompts de LLM local para escritores de ficção](/pt/power-local-llm/local-llm-prompts-for-fiction-writers).
+- **Agnai:** a PromptQuorum não encontrou no README nenhuma opção de telemetria para ativar. No site hospedado agnai.chat, seus chats passam pelo serviço; hospede você mesmo para mantê-los no seu computador. Serviços de IA na nuvem são opcionais.
+- **RisuAI:** sem telemetria. Recursos opcionais de nuvem (tradução, imagens, backends na nuvem) exigem configuração explícita. O app web risuai.net é servido pelo projeto; use o app desktop ou hospede você mesmo se quiser o programa na sua máquina.
+- /images/sillytavern-vs-agnai-vs-risuai-decision-pt.svg
+- Fluxo de decisão: (1) Várias pessoas em um chat? Sim: Agnai. (2) Personalização profunda? Sim: SillyTavern. (3) Início mais rápido? Sim: RisuAI. Na dúvida: SillyTavern. Os cartões passam entre os três.
+- Escrevo principalmente no celular
+- App web do RisuAI; TauriTavern ou ChatterUI se quiser um app
+- Coordeno um grupo de 3 ou mais pessoas que escrevem juntas
+- Agnai (servidor compartilhado, várias pessoas por chat)
+- SillyTavern é o padrão para uso solo com necessidade de personalização; Agnai, a escolha para chats compartilhados; RisuAI, a alternativa leve para começar. Os cartões passam entre os três.
+- [Repositório GitHub do RisuAI](https://github.com/kwaroran/RisuAI) — instalação, sistema de plugins, versões publicadas.
+- SillyTavern para a maioria dos usuários solo: os controles mais detalhados, grande comunidade e muitas extensões. Agnai se várias pessoas precisam escrever no mesmo chat. RisuAI para o começo mais leve. Os três leem cartões Tavern v2 e se conectam a backends locais, então trocar depois é simples.
+- Não por padrão, se você os rodar com um backend local como o Ollama: chats, cartões e livros de lore ficam no seu computador e navegador. LLMs na nuvem, tradução, imagens e busca na web só enviam dados se você configurar. Versões hospedadas (risuai.net, agnai.chat) são serviços web; leia os termos. 
+- O Llama 3.3 70B é uma boa opção geral se o hardware permitir (cerca de 43 GB em Q4_K_M). Com 24 GB, o Qwen3 32B é a opção mais leve. Se um modelo instruct recusar cenas adultas de ficção, teste o Hermes 3 (base Llama 3.1) no mesmo Ollama. Modelos abaixo de 13B sem ajuste para escrita criativa costum
+- O SillyTavern roda no Android via Termux (instalação por terminal, interface no navegador). O RisuAI funciona no navegador do celular pelo app web; o lançamento oficial no GitHub não tem pacote para Android nem iOS. O Agnai roda em navegadores móveis. Como apps prontos, o TauriTavern oferece APK par
+- Sim, em dois sentidos. Para compartilhar só o modelo, aponte várias interfaces ou pessoas para um mesmo servidor Ollama. Para compartilhar chats, use o Agnai, que aceita várias pessoas em uma conversa. O modo multiusuário do SillyTavern (`enableUserAccounts` no config.yaml) dá a cada pessoa ajustes 
+- O SillyTavern tem os controles de lorebook mais detalhados dos três: varredura recursiva, prioridade de palavras-chave, gatilhos condicionais, escopo por personagem e chaves regex. O RisuAI também oferece varredura recursiva. Os livros de memória do Agnai não têm. Para mundos complexos, comece pelo 
+- Chats em grupo funcionam e o resultado depende principalmente do modelo: abaixo de 13B as vozes tendem a se confundir. O SillyTavern dá mais controle sobre os turnos. O Agnai adiciona chats em grupo com várias pessoas. O RisuAI aceita vários personagens em um chat.
+- O TauriTavern empacota o SillyTavern como app nativo: o frontend original (sincronizado com a 1.19.1) e o backend em Node.js reescrito em Rust com Tauri. A versão 2.5.1 (30 de novembro de 2026) existe para Windows, macOS, Linux, Android e iOS via TestFlight. É um projeto AGPL-3.0 independente, não u
+- Sim. O [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) é um mecanismo separado de chat, roleplay e jogo sob AGPL-3.0; o mesmo nome também identifica os pacotes de presets da criadora para SillyTavern, que são apenas arquivos de configuração. A versão 2.5.3 (28 de novembro de 2026) t
+- O RisuAI suporta modelos locais e geração de imagens?
+- Sim. O RisuAI é uma interface que se conecta ao backend que você escolher, incluindo Ollama e outros servidores locais, e tem ajustes de geração de imagens com um serviço que você configurar. Ele não executa modelos sozinho, então os requisitos de hardware vêm do backend. Veja a [análise do RisuAI](
+- Em quais idiomas estão as interfaces?
+- O código do RisuAI tem arquivos de interface em inglês, coreano, chinês simplificado e tradicional, alemão, espanhol e vietnamita, mas nenhum em japonês nem em português; os tradutores integrados podem traduzir mensagens. O SillyTavern inclui arquivos para muitos idiomas, entre eles português (pt-PT
+- SillyTavern ou Character.AI: qual a diferença?
+- O Character.AI é um serviço hospedado com modelos próprios. O SillyTavern é software livre que você hospeda e conecta ao modelo que quiser, local ou na nuvem. Com backend local, seus chats ficam no seu hardware, mas instalação, modelo e atualizações ficam por sua conta.
+- [Melhores modelos LLM móveis em 2026](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — recomendações para dispositivos pequenos e hardware modesto.
+- SillyTavern, Agnai et RisuAI sont trois interfaces de jeu de rôle open source établies pour les LLM locaux en 2026. Chacune fonctionne avec Ollama, llama.cpp ou un point de terminaison compatible OpenAI, avec une densité de fonctions différente. SillyTavern vise la personnalisation poussée ; Agnai e
+- **SillyTavern est le choix par défaut pour la plupart des utilisateurs solo : réglages détaillés des fiches et lorebooks, nombreuses extensions et grande communauté. Agnai s\'impose quand plusieurs personnes doivent écrire dans le même chat. RisuAI est l\'option légère, avec une application web sur 
+- SillyTavern est le choix par défaut pour la plupart : les réglages les plus détaillés, une grande communauté et beaucoup d\'extensions. Agnai est conçu pour des conversations à plusieurs personnes et plusieurs bots. RisuAI est l\'alternative légère si SillyTavern paraît trop chargé. Les trois sont o
+- SillyTavern — fonctionnalités les plus complètes, grande communauté, choix par défaut pour les utilisateurs solos avec des besoins de personnalisation.
+- Agnai — conçu pour les conversations de groupe avec plusieurs personnes et bots ; idéal pour écrire à plusieurs.
+- Recommandations de modèles : Llama 3.3 70B (solide choix général), Hermes 3 (moins de refus), Qwen3 32B (défaut pour rigs 24 Go).
+- Alternatives à SillyTavern : Marinara Engine, TauriTavern et autres
+- **En 2026, SillyTavern est le choix par défaut pour la plupart des utilisateurs solo.** Réglages détaillés des fiches et lorebooks, grand écosystème d\'extensions et nombreux paramètres.
+- **Agnai est le choix pour écrire à plusieurs.** Ses conversations de groupe réunissent plusieurs personnes et plusieurs bots. SillyTavern propose des comptes séparés et RisuAI des salons multi-utilisateurs, mais Agnai est conçu pour cet usage.
+- **RisuAI est l\'alternative légère.** Même prise en charge des fiches Tavern v2, application web sur risuai.net et installateurs Windows, macOS et Linux.
+- **SillyTavern** — Node.js + interface navigateur, hébergé localement. Personnalisation la plus poussée, grande communauté.
+- **Agnai** — Node.js + interface navigateur ; en local ou en serveur partagé. Pensé pour les chats à plusieurs utilisateurs et bots.
+- **RisuAI** — application web et application de bureau Tauri ; moins de fonctions, premier lancement simple.
+- **Plateformes :** SillyTavern et Agnai tournent sous macOS, Windows et Linux ; SillyTavern aussi sous Android via Termux. RisuAI fournit des installateurs Windows, macOS et Linux et une application web ; sa version officielle ne contient aucun paquet Android ni iOS.
+- **Dernière mise à jour des projets :** SillyTavern 1.19.1 (19 novembre 2026), RisuAI v2026.10.295 (9 novembre 2026, commits le 11 décembre 2026), Agnai dernier commit le 25 novembre 2026.
+- SillyTavern est le choix de la personnalisation poussée en solo, Agnai celui des chats partagés, RisuAI l\'option légère pour débuter. Les trois lisent les fiches Tavern v2 et se connectent à des backends locaux.
+- Choisissez SillyTavern sauf raison spécifique contraire — c\'est celui des trois qui offre le plus de réglages. Choisissez Agnai si vous voulez partager un serveur avec d\'autres auteurs. Choisissez RisuAI si SillyTavern vous semble surdimensionné et que vous voulez commencer à chatter en 5 minutes.
+- Application web, bureau Tauri ou auto-hébergé
+- Livres de mémoire natifs, sans analyse récursive
+- Natif, avec analyse récursive
+- Comptes séparés, pas de chat partagé
+- Oui, plusieurs personnes dans un chat
+- Salons multi-utilisateurs
+- Vaste écosystème (regex, presets, UIs personnalisées)
+- Le choix dépend de votre façon de travailler plus que de la qualité brute : avec le même modèle et la même fiche, les réponses sont proches, même si chaque interface construit le prompt à sa manière. Choisissez selon votre écriture : seul avec des réglages poussés, à plusieurs dans un chat, ou vite 
+- **SillyTavern est l\'interface qui offre le plus de réglages des trois.** Il dispose d\'une grande communauté, de fonctions détaillées pour les cartes de personnages et de nombreuses extensions.
+- **Extensions :** remplacement regex (nettoyer la sortie du modèle avant affichage), presets (paramètres d\'échantillonnage par personnage), intégration Stable Diffusion (génération d\'images), traduction, recherche web, UIs personnalisées. L\'écosystème de modules complémentaires est vaste.
+- **Limites :** le mode multi-utilisateur sépare les comptes au lieu de partager les chats, et selon la documentation de SillyTavern ses mots de passe ne sont pas une fonction de sécurité ; la quantité de réglages peut dérouter au début.
+- **Agnai est conçu pour les chats à plusieurs utilisateurs et bots.** Mêmes bases de fiches que SillyTavern, moins de personnalisation, et un mode serveur où plusieurs personnes rejoignent une conversation.
+- **Installation (locale) :** `npm install agnai -g`, puis `agnai` ; l\'interface est sur `http://localhost:3001`. MongoDB et Redis sont facultatifs. Sans base de données, Agnai fonctionne en mode invité uniquement.
+- **Installation (serveur partagé) :** ajoutez MongoDB pour activer les comptes utilisateurs et la propriété partagée des personnages et chats. Le README fournit aussi un fichier Docker Compose avec MongoDB.
+- **Installation :** utilisez l\'application web sur [risuai.net](https://risuai.net) ou installez la version de bureau Windows, macOS (Apple Silicon et Intel) ou Linux depuis GitHub Releases. Le README décrit aussi une configuration Docker pour l\'auto-hébergement. Aucun terminal n\'est requis pour l
+- **Lorebooks / world info :** présents, avec une option d\'analyse récursive. SillyTavern offre davantage de réglages de déclenchement.
+- **Points forts :** débutants, interface web adaptée au mobile, interface plus épurée que SillyTavern. S\'y ajoutent images d\'émotion, synthèse vocale et traducteurs intégrés. Petits modèles pour matériel modeste : [Meilleurs modèles LLM mobiles en 2026](/fr/power-local-llm/mobile-llm-models-phi4-ge
+- **Limites :** moins d\'extensions que SillyTavern et aucun paquet Android ou iOS dans la version officielle sur GitHub.
+- Sur téléphone, utilisez l\'application web sur risuai.net. Le site risuai.net cite Android parmi ses plateformes, mais la version officielle v2026.10.295 sur GitHub ne contient aucun paquet Android ni iOS. Pour une application empaquetée, voyez TauriTavern ou ChatterUI dans la section des alternativ
+- Alternatives à SillyTavern : Marinara Engine, TauriTavern et autres
+- **Outre Agnai et RisuAI, voici d\'autres alternatives courantes à SillyTavern.** Les informations viennent des dépôts des projets ; PromptQuorum ne les a pas testés.
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- Moteur de chat, de rôle et de jeu avec agents (bêta)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- SillyTavern en application native bureau et mobile
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- Fork de SillyTavern sous Bun (bêta)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- Interface auto-hébergée ; importe les fiches V1 à V3
+- Code disponible, non commercial
+- Versions nightly de bureau
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- Application Android pour modèles locaux ou API
+- 0.10.0 (22 septembre 2026)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- Exécuteur GGUF en un fichier avec sa propre interface
+- 1.126.2 (4 décembre 2026)
+- [Talemate](https://github.com/vegu-ai/talemate)
+- Narration avec suivi du monde et de la partie
+- 0.40.1 (21 novembre 2026)
+- **Marinara Engine ou SillyTavern :** choisissez Marinara Engine pour des agents et un mode jeu intégrés ; SillyTavern si vous dépendez de ses extensions et préréglages.
+- **Avant de changer :** exportez fiches et lorebooks, gardez l\'ancienne installation et testez d\'abord un personnage et un long chat dans le nouvel outil.
+- **N\'oubliez pas le modèle :** la plupart sont des interfaces. Sans backend local ni clé d\'API, rien ne répond.
+- **Character Card V3 :** spécification ultérieure (publiée en 2024) qui ajoute des ressources, des notes du créateur multilingues et d\'autres métadonnées. SillyTavern et RisuAI contiennent du code pour lire les fiches V3. PromptQuorum n\'a pas testé la façon dont Agnai traite les champs propres à V3
+- **Llama 3.3 70B** — un solide choix local général pour le travail de personnages. Suit bien les directions de personnage, gère les thèmes sombres quand le prompt système cadre le travail comme de la fiction. Nécessite ~42 Go de VRAM en Q4_K_M.
+- **Qwen3 32B** — le choix pour une machine de 24 Go. Le téléchargement Q4_K_M pèse environ 20 Go et laisse de la place pour le contexte sur une carte de 24 Go.
+- **Command A+** — modèle mixture-of-experts de Cohere à 218 milliards de paramètres (25 milliards actifs), publié en mai 2026 sous Apache 2.0. Beaucoup trop grand pour une carte grand public ; réservé au matériel serveur.
+- **Hermes 3 (base Llama 3.1)** — réglage de Nous Research qui vise à suivre les consignes de l\'utilisateur et refuse donc moins qu\'un modèle instruct classique. Garder un instruct et Hermes ensemble dans Ollama est courant.
+- **Agnai :** PromptQuorum n\'a trouvé dans le README aucune option de télémétrie à activer. Sur le site hébergé agnai.chat, vos chats passent par ce service ; auto-hébergez pour les garder chez vous. Les services d\'IA cloud sont facultatifs.
+- **RisuAI :** pas de télémétrie. Les fonctions cloud facultatives (traduction, images, backends cloud) demandent une configuration explicite. L\'application web risuai.net est servie par le projet ; prenez l\'application de bureau ou auto-hébergez si vous voulez le programme chez vous.
+- J\'écris surtout sur mon téléphone
+- Application web RisuAI ; TauriTavern ou ChatterUI pour une application
+- J\'anime un groupe d\'au moins 3 personnes qui écrivent ensemble
+- Agnai (serveur partagé, plusieurs personnes par chat)
+- SillyTavern est le choix par défaut en solo avec besoin de personnalisation, Agnai celui des chats partagés, RisuAI l\'alternative légère pour débuter. Les fiches passent entre les trois.
+- [Dépôt GitHub RisuAI](https://github.com/kwaroran/RisuAI) — installation, système de plugins, versions publiées.
+- SillyTavern pour la plupart des utilisateurs solo : les réglages les plus détaillés, grande communauté, nombreuses extensions. Agnai si plusieurs personnes doivent écrire dans le même chat. RisuAI pour le démarrage le plus léger. Les trois lisent les fiches Tavern v2 et se connectent à des backends 
+- Pas par défaut si vous les exécutez vous-même avec un backend local comme Ollama : chats, fiches et lorebooks restent sur votre machine et dans votre navigateur. LLM cloud, traduction, images et recherche web n\'envoient des données que si vous les configurez. Les versions hébergées (risuai.net, agn
+- Llama 3.3 70B est un bon choix polyvalent si le matériel suit (environ 43 Go en Q4_K_M). Avec 24 Go, Qwen3 32B est l\'option plus légère. Si un modèle instruct refuse des scènes adultes de fiction, essayez Hermes 3 (base Llama 3.1) dans le même Ollama. Sous 13B sans réglage pour l\'écriture créative
+- SillyTavern tourne sous Android via Termux (installation en terminal, interface navigateur). RisuAI fonctionne dans le navigateur du téléphone via son application web ; sa version officielle GitHub ne contient aucun paquet Android ni iOS. Agnai s\'utilise dans un navigateur mobile. Côté applications
+- Oui, de deux façons. Pour partager seulement le modèle, dirigez plusieurs interfaces ou personnes vers un même serveur Ollama. Pour partager les chats, utilisez Agnai, qui accepte plusieurs personnes dans une conversation. Le mode multi-utilisateur de SillyTavern (`enableUserAccounts` dans config.ya
+- SillyTavern a les réglages de lorebook les plus détaillés des trois : analyse récursive, priorité des mots-clés, déclencheurs conditionnels, portée par personnage et clés regex. RisuAI propose aussi l\'analyse récursive. Les livres de mémoire d\'Agnai ne l\'ont pas. Pour un univers complexe, commenc
+- Les chats de groupe fonctionnent et le résultat dépend surtout du modèle : sous 13B, les voix tendent à se confondre. SillyTavern donne le plus de contrôle sur les tours de parole. Agnai ajoute les chats de groupe avec plusieurs personnes. RisuAI gère plusieurs personnages dans un chat.
+- TauriTavern empaquette SillyTavern en application native : le frontend d\'origine (synchronisé avec la 1.19.1) et le backend Node.js réécrit en Rust avec Tauri. La version 2.5.1 (30 novembre 2026) existe pour Windows, macOS, Linux, Android et iOS via TestFlight. C\'est un projet AGPL-3.0 indépendant
+- Marinara Engine est-il une alternative à SillyTavern ?
+- Oui. [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) est un moteur distinct de chat, de jeu de rôle et de jeu sous AGPL-3.0 ; le même nom désigne aussi les packs de préréglages SillyTavern de sa créatrice, qui ne sont que des fichiers de réglages. La version 2.5.3 (28 novembre 2026)
+- RisuAI prend-il en charge les modèles locaux et la génération d\'images ?
+- Oui. RisuAI est une interface qui se connecte au backend de votre choix, dont Ollama et d\'autres serveurs locaux, et propose des réglages de génération d\'images avec un service que vous configurez. Il n\'exécute pas lui-même de modèle : le matériel requis dépend du backend. Voir le [test de RisuAI
+- En quelles langues les interfaces sont-elles disponibles ?
+- Le code de RisuAI contient des fichiers d\'interface en anglais, coréen, chinois simplifié et traditionnel, allemand, espagnol et vietnamien, mais aucun en japonais ; ses traducteurs intégrés peuvent traduire les messages. SillyTavern inclut des fichiers de langue pour de nombreuses langues, dont le
+- SillyTavern ou Character.AI : quelle différence ?
+- Character.AI est un service hébergé avec ses propres modèles. SillyTavern est un logiciel libre que vous hébergez et connectez au modèle de votre choix, local ou cloud. Avec un backend local, vos chats restent sur votre matériel, mais vous gérez installation, modèle et mises à jour.
+- [Meilleurs modèles LLM mobiles en 2026](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — recommandations pour petits appareils et matériel modeste.
+- SillyTavern、Agnai、RisuAIは、2026年のローカルLLM向けロールプレイフロントエンドとして定着した3つのオープンソースツールです。いずれもOllama、llama.cpp、OpenAI互換エンドポイントと接続でき、機能の密度がそれぞれ異なります。SillyTavernは深いカスタマイズ向け、Agnaiは複数人と複数ボットの会話向け、RisuAIはSillyTavernが多機能すぎると感じる場合の軽量な代替です。本ガイドではキャラクターカード、ペルソナ、ロアブック、グループチャット、対応モデル、プライバシー、対応環境を比較し、Marinara EngineやTauriTa
+- **一人で使う大半の人にはSillyTavernが標準の選択です。キャラクターカードとロアブックを細かく調整でき、拡張機能とコミュニティも豊富です。同じチャットに複数人で書き込むならAgnai、risuai.netのWebアプリとデスクトップ版ですぐ始めたいならRisuAIが向いています。3つともTavern v2カードを読み込め、Ollamaなどのローカルバックエンドに接続できます。用途で選んでください：一人で深く調整→SillyTavern、共有チャット→Agnai、手軽に開始→RisuAI。**
+- 大半の人にはSillyTavernが標準です。調整項目が最も細かく、コミュニティと拡張機能が豊富です。Agnaiは複数人・複数ボットの会話向けに作られています。RisuAIはSillyTavernが重く感じる人向けの軽量な代替です。3つともオープンソースで、Tavern v2カードを読み込め、Ollamaなどのローカルバックエンドに接続できます。SillyTavernにもマルチユーザーモードがありますが、利用者ごとにデータが分かれ、チャットは共有されません。返答の質は主にモデルで決まります。
+- SillyTavern：最も深い機能、大きなコミュニティ、カスタマイズニーズを持つソロユーザーへのデフォルト選択肢。
+- Agnai — 複数人と複数ボットのグループ会話向け。共同執筆ならこれです。
+- モデル推奨：Llama 3.3 70B（強力なオールラウンド）、Hermes 3（拒否が少ない）、Qwen3 32B（24GBリグのデフォルト）。
+- SillyTavernの代替：Marinara Engine、TauriTavernなど
+- **2026年、一人で使う大半の人にはSillyTavernが標準の選択です。** カードとロアブックを細かく調整でき、拡張機能と設定項目が豊富です。
+- **共同執筆にはAgnaiが向いています。** グループ会話で複数の人が複数のボットと話せます。SillyTavernは別々のアカウント、RisuAIはマルチユーザールームを備えますが、Agnaiはこの用途を中心に設計されています。
+- **RisuAIは軽量な代替です。** Tavern v2カードに対応し、risuai.netのWebアプリと、Windows・macOS・Linux用インストーラーがあります。
+- **SillyTavern** — Node.js＋ブラウザUI、ローカルホスト。最も深いカスタマイズ、大きなコミュニティ。
+- **Agnai** — Node.js＋ブラウザUI。ローカルでも共有サーバーでも動作し、複数ユーザー・複数ボットのチャット向けです。
+- **RisuAI** — WebアプリとTauri製デスクトップアプリ。機能は控えめで、初回起動が簡単です。
+- **対応環境：** SillyTavernとAgnaiはmacOS・Windows・Linuxで動作し、SillyTavernはTermux経由でAndroidでも使えます。RisuAIはWindows・macOS・Linux用インストーラーとWebアプリを提供し、公式リリースにAndroid・iOS版はありません。
+- **最終更新：** SillyTavern 1.19.1（2026年11月19日）、RisuAI v2026.10.295（2026年11月9日、2026年12月11日にもコミット）、Agnaiの最新コミットは2026年11月25日。
+- 一人で深く調整するならSillyTavern、チャットを共有するならAgnai、手軽に始めるならRisuAIです。3つともTavern v2カードを読み込め、ローカルモデルのバックエンドに接続できます。
+- 特別な理由がない限りSillyTavernを選んでください。三者の中で設定項目が最も多いツールです。他のライターとサーバーを共有したい場合はAgnaiを選んでください。SillyTavernが過剰に感じられて5分でチャットを始めたい場合はRisuAIを選んでください。三者ともキャラクターカードが共通なので、後から切り替えることも容易です。
+- 大きなエコシステム（正規表現、プリセット、カスタムUI）
+- 違いは品質よりも使い方にあります。同じモデルと同じカードなら返答は似ますが、プロンプトの組み立て方はツールごとに異なります。一人で細かく設定するか、仲間と1つのチャットで書くか、Webやデスクトップですぐ始めるかで選んでください。
+- **SillyTavernは三者の中で設定項目が最も多いフロントエンドです。** 大きなコミュニティ、細かなキャラクターカード機能、多くの拡張機能を備えています。
+- **拡張機能：** 正規表現置換（表示前のモデル出力を整形）、プリセット（キャラクター別のサンプリング設定）、Stable Diffusion統合（画像生成）、翻訳、ウェブ検索、カスタムUI。アドオンのエコシステムは大きいです。
+- **弱点：** マルチユーザーモードはチャット共有ではなくアカウント分離です。公式ドキュメントによると、パスワードはセキュリティ機能ではありません。設定項目が多く、初心者は迷いがちです。
+- **Agnaiは複数ユーザー・複数ボットのチャットを中心に設計されています。** カードの基本はSillyTavernと同じで、カスタマイズ項目は少なく、サーバーモードでは複数人が1つの会話に参加できます。
+- **インストール（ローカル）：** `npm install agnai -g`の後に`agnai`を実行すると`http://localhost:3001`で開きます。MongoDBとRedisは任意で、データベースがない場合はゲストモードのみです。
+- **インストール（共有サーバー）：** MongoDBを追加すると、ユーザーアカウントとキャラクター・チャットの共有管理が有効になります。READMEにはMongoDB込みのDocker Composeファイルもあります。
+- **インストール：** [risuai.net](https://risuai.net)のWebアプリを使うか、GitHub ReleasesからWindows、macOS（Apple SiliconとIntel）、Linux版を導入します。READMEには自己ホスト用のDocker手順もあります。Webとインストーラーはターミナル不要です。
+- **ロアブック／ワールド情報：** 再帰スキャン設定を含めて搭載しています。発動条件の調整はSillyTavernのほうが豊富です。
+- **得意な場面：** 初めて使う人、スマホでも使いやすいWeb画面や、SillyTavernよりすっきりしたUIを求める人。表情画像、TTS、翻訳機能もあります。小型モデルは[2026年のおすすめモバイルLLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm)を参照してください。
+- **弱点：** 拡張機能はSillyTavernより少なく、公式GitHubリリースにAndroid・iOS版はありません。
+- スマートフォンではrisuai.netのWebアプリを使います。risuai.netは対応環境にAndroidを挙げていますが、公式GitHubリリースv2026.10.295にAndroid・iOS版はありません。アプリ版が必要なら、代替の項目にあるTauriTavernやChatterUIを検討してください。
+- SillyTavernの代替：Marinara Engine、TauriTavernなど
+- **AgnaiとRisuAI以外にも、次の代替がよく使われます。** 情報は各プロジェクトのリポジトリに基づき、PromptQuorumは未検証です。
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- エージェント搭載のチャット・ゲームエンジン（ベータ）
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- SillyTavernのPC・モバイル向けネイティブアプリ
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- Bunで動くSillyTavernのフォーク（ベータ）
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- [Talemate](https://github.com/vegu-ai/talemate)
+- **Marinara EngineとSillyTavern：** エージェントとゲームモードを内蔵で使いたいならMarinara Engine、拡張機能やプリセットに頼るならSillyTavernです。
+- **乗り換える前に：** カードとロアブックを書き出し、旧環境は残したまま、まず1キャラと長いチャット1本を試してください。
+- **モデルも必要：** 多くはフロントエンドです。ローカルバックエンドかAPIキーがないと返答は得られません。
+- **Character Card V3：** 2024年に公開された後発仕様で、アセット、多言語の作者ノート、追加メタデータに対応します。SillyTavernとRisuAIにはV3カードを読み込むコードがあります。AgnaiがV3独自の項目をどう扱うかは、PromptQuorumでは未検証です。
+- **Llama 3.3 70B** — キャラクター作業においてローカルで強力なオールラウンド選択肢。キャラクターの方向付けに従い、システムプロンプトが作業をフィクションとして位置づければダークなテーマも扱えます。Q4_K_Mで約42GB VRAMが必要です。
+- **Qwen3 32B** — 24GB環境向けの選択です。Q4_K_M版は約20GBで、24GBカードならコンテキスト用の余裕が残ります。
+- **Command A+** — Cohereの218B（稼働25B）のMoEモデルで、2026年5月にApache 2.0で公開されました。一般向けGPUには大きすぎ、サーバー機がある場合のみ現実的です。
+- **Hermes 3（Llama 3.1ベース）** — ユーザーの指示に従うことを重視したNous Researchの追加学習版で、通常のinstructモデルより拒否が少なめです。Ollamaで両方を併用するのも一般的です。
+- **Agnai：** PromptQuorumが確認した限り、READMEに有効化するテレメトリー設定はありません。ホスト版agnai.chatではチャットがそのサービスを経由します。手元に残すには自己ホストしてください。クラウドAIの利用は任意です。
+- **RisuAI：** テレメトリーはありません。翻訳、画像生成、クラウドLLMなどの機能は明示的な設定が必要です。risuai.netのWeb版はプロジェクトが配信しています。プログラムも手元に置きたい場合はデスクトップ版か自己ホストを使います。
+- RisuAIのWebアプリ。アプリ版ならTauriTavernかChatterUI
+- 一人で調整するならSillyTavern、チャット共有ならAgnai、初心者にはRisuAIです。カードは3つの間で移せます。
+- [RisuAI GitHubリポジトリ](https://github.com/kwaroran/RisuAI) — インストール、プラグインシステム、リリース。
+- 一人で使う大半の人にはSillyTavernです。調整が細かく、コミュニティと拡張機能が豊富です。複数人で同じチャットに書くならAgnai、手軽さ重視ならRisuAIです。3つともTavern v2カードとローカルバックエンドに対応するため、後の乗り換えも簡単です。
+- Ollamaなどのローカルバックエンドで自分で動かす場合、標準では送信しません。チャット、カード、ロアブックは端末とブラウザに残ります。クラウドLLM、翻訳、画像生成、Web検索は設定した場合のみデータを送ります。ホスト版（risuai.net、agnai.chat）はWebサービスなので利用条件を確認してください。監査が必要ならネットワーク監視で確認します。
+- ハードウェアに余裕があればLlama 3.3 70B（Q4_K_Mで約43GB）が万能です。24GBならQwen3 32Bが手軽です。instructモデルが成人向けの創作場面を拒否する場合は、同じOllamaでHermes 3（Llama 3.1ベース）を試してください。創作向け調整のない13B未満のモデルは、キャラクターの口調が崩れがちです。[2026年の創作向けローカルLLM](/ja/power-local-llm/best-local-llm-creative-writing)も参照してください。
+- SillyTavernはAndroidでTermux経由で動作します（ターミナル設定とブラウザUI）。RisuAIはWebアプリをスマホのブラウザで使えます。公式GitHubリリースにAndroid・iOS版はありません。Agnaiはモバイルブラウザで使えます。アプリ版では、TauriTavernがAndroid APKとiOSのTestFlight版、ChatterUIがAndroid APKを提供しています。
+- 2つの意味で可能です。モデルだけを共有するなら、複数のツールや人が1台のOllamaサーバーを使います。チャットを共有するなら、複数人の会話に対応するAgnaiです。SillyTavernのマルチユーザーモード（config.yamlの`enableUserAccounts`）は設定とデータを利用者ごとに分けます。公開サーバーや信頼できない相手との利用は公式ドキュメントが避けるよう警告しています。RisuAIにはマルチユーザールームがあります。
+- 3つの中ではSillyTavernのロアブック調整が最も細かく、再帰スキャン、キーワード優先度、条件発動、キャラクター単位の適用、正規表現キーがあります。RisuAIも再帰スキャンに対応します。Agnaiのメモリーブックに再帰スキャンはありません。複雑な世界観ならSillyTavernから始めてください。
+- グループチャットは動作し、結果は主にモデル次第です。13B未満では声が似てきがちです。発言順の制御はSillyTavernが最も細かく、Agnaiは複数の人が参加でき、RisuAIは1つのチャットで複数キャラクターを扱えます。
+- TauriTavernはSillyTavernをネイティブアプリにしたものです。画面は本家（1.19.1と同期）のままで、Node.jsの裏側をTauriを使いRustで書き直しています。バージョン2.5.1（2026年11月30日）はWindows、macOS、Linux、Android、iOS（TestFlight）向けです。AGPL-3.0の独立プロジェクトで公式クライアントではなく、Node専用のサーバープラグインは使えません。PromptQuorumは未検証です。
+- Marinara EngineはSillyTavernの代替になりますか？
+- なります。[Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)はAGPL-3.0の独立したチャット・ロールプレイ・ゲームエンジンです。同じ名前は作者が配布するSillyTavern用プリセット（設定ファイルのみ）にも使われています。バージョン2.5.3（2026年11月28日）はWindowsインストーラー、Docker、Android用ブートストラップAPKを提供し、Ollama、LM Studio、KoboldCpp、クラウドAPIに接続できます。エージェントとゲームモードを備え、開発元はベータ版としています。Pr
+- RisuAIはローカルモデルや画像生成に対応していますか？
+- 対応しています。RisuAIはOllamaなどのローカルサーバーを含む好みのバックエンドに接続するフロントエンドで、設定した画像生成サービスを使う項目もあります。モデル自体は実行しないため、必要なハードウェアはバックエンド次第です。[RisuAIレビュー](/ja/power-local-llm/risuai-review)も参照してください。
+- RisuAIのソースには英語、韓国語、簡体・繁体中国語、ドイツ語、スペイン語、ベトナム語の画面ファイルがあり、日本語はありません。内蔵の翻訳機能でメッセージは翻訳できます。SillyTavernには日本語を含む多数の言語ファイルがあります。
+- SillyTavernとCharacter.AIの違いは何ですか？
+- Character.AIは自社モデルを使うホスト型サービスです。SillyTavernは自分で動かすフリーソフトで、ローカルまたはクラウドの好きなモデルに接続します。ローカルならチャットは手元に残りますが、導入、モデル選び、更新は自分で行います。
+- Civitaiやpixivなどで配布されるキャラクターカードには日本語のものもあります。Tavern v2形式は日本語テキストを扱えます。配布元の利用条件を確認して使ってください。
+- **日本語キャラクターカードの入手先：** Civitaiやpixivなどのコミュニティ。カードはJSONを埋め込んだPNGなので、日本語テキストもそのまま扱えます。
+- **NovelAIからSillyTavernへの移行：** NovelAI（クラウドサービス）からローカル環境へ移る場合、SillyTavernは指示テンプレートを調整できます。モデルは用途に合わせて実際に試して選んでください。
+- **ビジュアルノベル系キャラクター：** 既存作品のキャラクターを使う二次創作は、権利者のガイドラインと著作権を確認してください。
+- **RisuAIの日本語対応：** RisuAIのソースに日本語の画面ファイルはありません。公式GitHubリリースにAndroid・iOS版はなく、スマートフォンではWebアプリを使います。
+- **日本のプライバシー文脈：** ローカルモデルを使い、クラウド機能を無効にすれば、会話は手元の環境に残ります。個人情報を扱う場合は、設定と通信を自分で確認してください。
+- [2026年のおすすめモバイルLLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 小型端末や控えめなハードウェア向けのモデル紹介。
+- SillyTavern、Agnai和RisuAI是2026年本地LLM领域三个成熟的开源角色扮演前端。它们都可以搭配Ollama、llama.cpp或OpenAI兼容端点，但功能密度各有侧重：SillyTavern适合深度自定义；Agnai面向多人、多机器人的对话；RisuAI是在SillyTavern显得过于繁复时的轻量替代。本指南比较角色卡、人设、世界书、群聊、模型支持、隐私和平台，并介绍Marinara Engine、TauriTavern等其他SillyTavern替代品。
+- **对多数单人用户来说，SillyTavern是默认选择：角色卡和世界书控制细致，扩展多，社区大。需要多人在同一聊天中写作时选Agnai。RisuAI更轻量，提供risuai.net网页版和桌面安装包。三者都能读取Tavern v2角色卡，并可连接Ollama等本地后端。按使用方式选择：单人深度自定义→SillyTavern；共享聊天→Agnai；最快上手→RisuAI。**
+- SillyTavern是多数用户的默认选择：控制项最细、社区大、扩展多。Agnai专为多人、多机器人对话设计。RisuAI适合觉得SillyTavern过于繁重的用户。三者均开源，能读取Tavern v2角色卡，并可连接Ollama等本地后端。SillyTavern也有多用户模式，但每个人的数据相互独立，并不共享聊天。回复质量主要取决于模型。
+- SillyTavern——功能最深、社区规模大，是有自定义需求的独立用户的默认选择。
+- Agnai——面向多人、多机器人的群组对话，适合共同写作。
+- 模型推荐：Llama 3.3 70B（强力全能）、Hermes 3（拒答较少）、Qwen3 32B（24GB设备默认）。
+- SillyTavern替代品：Marinara Engine、TauriTavern等
+- **2026年，对多数单人用户来说SillyTavern是默认选择。** 角色卡和世界书控制细致，扩展生态大，设置项丰富。
+- **共同写作选Agnai。** 群组对话支持多人与多个机器人聊天。SillyTavern提供独立账户，RisuAI有多人房间，但Agnai正是围绕这一用途设计的。
+- **RisuAI是轻量替代品。** 同样支持Tavern v2角色卡，有risuai.net网页版以及Windows、macOS、Linux安装包。
+- **SillyTavern** — Node.js + 浏览器UI，本地托管。自定义最深、社区规模大。
+- **Agnai** — Node.js + 浏览器界面；可本地运行或作为共享服务器。面向多用户、多机器人聊天。
+- **RisuAI** — 网页版加Tauri桌面应用；功能更少，首次运行简单。
+- **平台：** SillyTavern和Agnai支持macOS、Windows和Linux；SillyTavern还可通过Termux在Android上运行。RisuAI提供Windows、macOS、Linux安装包和网页版；官方发布版没有Android或iOS安装包。
+- **最近更新：** SillyTavern 1.19.1（2026年11月19日），RisuAI v2026.10.295（2026年11月9日，2026年12月11日仍有提交），Agnai最近一次提交为2026年11月25日。
+- 单人深度自定义选SillyTavern，共享聊天选Agnai，想轻松上手选RisuAI。三者都能读取Tavern v2角色卡，并可连接本地模型后端。
+- 除非有特定原因，否则选择SillyTavern——它是三者中设置项最多的。如果想与其他作者共享服务器，选择Agnai。如果SillyTavern显得过于繁复且想在5分钟内开始聊天，选择RisuAI。由于三者使用相同的角色卡片，之后切换也很容易。
+- 差别更多在使用方式而非质量：同一模型、同一角色卡下回复相近，但各前端组装提示词的方式不同。按写作习惯选择：单人细调、与他人在同一聊天中协作，或用网页版、桌面应用快速开始。
+- **SillyTavern是三者中设置项最多的前端。** 它拥有庞大的社区、细致的角色卡片功能和众多扩展。
+- **扩展：** 正则表达式替换（在显示前清理模型输出）、预设（按角色设置采样参数）、Stable Diffusion集成（图像生成）、翻译、网络搜索、自定义UI。附加组件生态系统很丰富。
+- **不足：** 多用户模式是分隔账户而不是共享聊天，且SillyTavern文档说明其密码并非安全功能；设置项很多，新手容易无从下手。
+- **Agnai围绕多用户、多机器人聊天设计。** 角色卡基础与SillyTavern相同，自定义选项较少，服务器模式下多人可加入同一对话。
+- **安装（本地）：** 运行`npm install agnai -g`后执行`agnai`，访问`http://localhost:3001`。MongoDB和Redis为可选项；没有数据库时仅以访客模式运行。
+- **安装（共享服务器）：** 添加MongoDB以启用用户账户及角色、聊天的共同归属。项目README还提供包含MongoDB的Docker Compose文件。
+- **安装：** 直接使用[risuai.net](https://risuai.net)网页版，或从GitHub Releases安装Windows、macOS（Apple Silicon和Intel）、Linux桌面版。README还记录了用于自托管的Docker配置。网页版和安装包无需终端。
+- **世界书：** 支持，并有递归扫描设置。SillyTavern的触发控制更多。
+- **优势场景：** 新手、希望网页界面适合手机使用、喜欢比SillyTavern更简洁界面的用户。还有表情立绘、TTS和内置翻译。小型模型可参考[2026年最佳移动端LLM模型](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)。
+- **不足：** 扩展少于SillyTavern，官方GitHub发布版没有Android或iOS安装包。
+- 手机上请使用risuai.net网页版。risuai.net在支持平台中列出了Android，但官方GitHub发布版v2026.10.295不含Android或iOS安装包。如需打包应用，请看下文替代品中的TauriTavern或ChatterUI。
+- SillyTavern替代品：Marinara Engine、TauriTavern等
+- **除Agnai和RisuAI外，还有以下常见的SillyTavern替代品。** 信息来自各项目仓库，PromptQuorum未测试过。
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- [Talemate](https://github.com/vegu-ai/talemate)
+- **Marinara Engine与SillyTavern：** 想要内置智能体和游戏模式选Marinara Engine；依赖其扩展和预设则选SillyTavern。
+- **切换前：** 导出角色卡和世界书，保留旧安装，先在新工具中测试一个角色和一段长聊天。
+- **别忘了模型：** 多数只是前端，没有本地后端或API密钥就不会回复。
+- **Character Card V3：** 2024年发布的后续规范，增加资源文件、多语言作者备注等元数据。SillyTavern和RisuAI的代码可读取V3卡。PromptQuorum未测试Agnai如何处理V3专有字段。
+- **Llama 3.3 70B** — 角色工作中强力的本地全能选择。能很好地遵循角色方向，当系统提示将工作定位为小说时可处理黑暗主题。Q4_K_M约需42GB VRAM。
+- **Qwen3 32B** — 24GB设备的选择。Q4_K_M版本约20GB，在24GB显卡上仍有上下文空间。
+- **Command A+** — Cohere的218B混合专家模型（25B激活），2026年5月以Apache 2.0发布。远超消费级显卡能力，只有服务器硬件才适合。
+- **Hermes 3（基于Llama 3.1）** — Nous Research的微调版本，强调按用户指令行事，因此比普通instruct模型拒答更少。在Ollama中同时保留两者是常见做法。
+- **Agnai：** PromptQuorum在README中未发现需要启用的遥测选项。使用托管站点agnai.chat时，聊天会经过该服务；如需留在本机请自托管。云端AI服务可自行选择。
+- **RisuAI：** 无遥测。翻译、图像生成、云端LLM等功能需手动配置。risuai.net网页版由项目方提供；若希望程序也在本机，请用桌面版或自托管。
+- RisuAI网页版；想要应用则用TauriTavern或ChatterUI
+- 单人且需要自定义选SillyTavern，共享聊天选Agnai，新手选更轻的RisuAI。角色卡可在三者间迁移。
+- [RisuAI GitHub仓库](https://github.com/kwaroran/RisuAI) — 安装、插件系统、版本发布。
+- 多数单人用户选SillyTavern：控制最细、社区大、扩展多。多人在同一聊天写作选Agnai。想最轻松上手选RisuAI。三者都读取Tavern v2角色卡并连接本地后端，之后切换也很容易。
+- 自行运行并使用Ollama等本地后端时，默认不会：聊天、角色卡和世界书保留在本机和浏览器中。云端LLM、翻译、图像生成和网络搜索只有在你配置后才发送数据。托管版本（risuai.net、agnai.chat）是网络服务，请查看其条款。如需审计级证据，请用网络监控工具验证。
+- 硬件允许时，Llama 3.3 70B是不错的全能选择（Q4_K_M约43GB）。24GB显卡可用更轻的Qwen3 32B。若instruct模型拒绝虚构的成人场景，可在同一Ollama中尝试Hermes 3（基于Llama 3.1）。13B以下且未做创作微调的模型往往很快丢失角色语气。参见[2026年创意写作最佳本地LLM](/zh/power-local-llm/best-local-llm-creative-writing)。
+- SillyTavern可通过Termux在Android上运行（需终端安装，浏览器界面）。RisuAI可在手机浏览器中使用网页版；官方GitHub发布版没有Android或iOS安装包。Agnai可在移动浏览器中使用。打包应用方面，TauriTavern提供Android APK和iOS TestFlight版，ChatterUI提供Android APK。
+- 可以，分两种情况。只共享模型：让多个前端或多人连接同一Ollama服务器。共享聊天：使用支持多人同一对话的Agnai。SillyTavern的多用户模式（config.yaml中的`enableUserAccounts`）让每人拥有独立设置和数据；其文档警告不要用于公共服务器或面向不受信任的用户。RisuAI提供多人房间。
+- 三者中SillyTavern的世界书控制最细：递归扫描、关键词优先级、条件触发、按角色生效和正则关键词。RisuAI同样支持递归扫描。Agnai的记忆书没有递归扫描。复杂世界观建议从SillyTavern开始。
+- 群聊可用，效果主要取决于模型：13B以下的小模型容易声音趋同。SillyTavern对发言顺序的控制最多。Agnai支持多位真人参与群聊。RisuAI支持在一个聊天中使用多个角色。
+- TauriTavern把SillyTavern打包为原生应用：前端沿用上游（同步至1.19.1），Node.js后端用Rust和Tauri重写。2.5.1版（2026年11月30日）支持Windows、macOS、Linux、Android和iOS（TestFlight）。它是独立的AGPL-3.0项目，并非官方客户端，不支持仅限Node的服务器插件。PromptQuorum未测试过。
+- Marinara Engine能替代SillyTavern吗？
+- 可以。[Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)是独立的聊天、角色扮演和游戏引擎，采用AGPL-3.0；同名的SillyTavern预设包则只是作者发布的设置文件。2.5.3版（2026年11月28日）提供Windows安装程序、Docker和Android引导APK，可连接Ollama、LM Studio、KoboldCpp和云端API。它内置智能体和游戏模式，项目方称其为测试版。PromptQuorum未测试过。
+- 支持。RisuAI是连接到你所选后端的前端，包括Ollama等本地服务器，并可设置使用你配置的图像生成服务。它本身不运行模型，硬件要求取决于后端。参见[RisuAI评测](/zh/power-local-llm/risuai-review)。
+- RisuAI源代码包含英语、韩语、简体和繁体中文、德语、西班牙语和越南语界面文件，没有日语；内置翻译器可翻译消息。SillyTavern包含多种语言文件，包括简体和繁体中文、日语、韩语等。
+- SillyTavern和Character.AI有什么区别？
+- Character.AI是使用自家模型的托管服务。SillyTavern是自行运行的自由软件，可连接你选择的本地或云端模型。使用本地后端时聊天留在自己的设备上，但安装、选模型和更新需自己完成。
+- 使用繁体中文的台湾和香港用户，同样可以在这三个前端中进行角色扮演。RisuAI和SillyTavern都提供繁体中文界面文件。
+- 中文输出质量主要取决于模型。可以在系统提示词中指定使用繁体中文，并用自己的角色卡实际测试。
+- **RisuAI繁体中文支持：** RisuAI源代码包含繁体中文界面文件。官方GitHub发布版没有Android或iOS安装包，手机上请使用网页版。
+- **Qwen3与SillyTavern的中文设定：** 在系统提示词中加入「请使用繁體中文回應，保持角色一致性」。24GB显存可运行Qwen3 32B。参考：[SillyTavern中文角色扮演设置](/zh/prompt-bites/sillytavern-chinese-roleplay-setup)。
+- **角色卡资源：** 社区网站提供多种语言的角色卡。Tavern v2格式可包含繁体中文文本；使用前请检查来源和授权条款。
+- **香港用户的粤语考量：** 本地模型的粤语表现差异较大。可在角色设定中指定「书面繁体中文」，并自行测试效果。
+- **隐私与二次创作：** 使用本地模型并关闭云端功能时，对话保留在自己的设备上。涉及他人作品角色时，请确认版权与授权。
+- [2026年最佳移动端LLM模型](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 适合小型设备和普通硬件的模型建议。
+- SillyTavern وAgnai وRisuAI ثلاث واجهات roleplay مفتوحة المصدر وراسخة لنماذج LLM المحلية في 2026. كل منها يعمل مع Ollama أو llama.cpp أو نقطة نهاية متوافقة مع OpenAI، ويختلف في كثافة الميزات: SillyTavern للتخصيص العميق، وAgnai للمحادثات متعددة الأشخاص والبوتات، وRisuAI بديل أخف. يقارن هذا الدليل بطاق
+- **SillyTavern هو الخيار الافتراضي لمعظم المستخدمين المنفردين: تحكم مفصل ببطاقات الشخصيات وكتب العوالم وإضافات كثيرة ومجتمع كبير. اختر Agnai حين يكتب عدة أشخاص في الدردشة نفسها. وRisuAI هو الخيار الأخف، مع تطبيق ويب على risuai.net ومثبتات لسطح المكتب. الثلاثة تقرأ بطاقات Tavern v2 وتتصل بـ Ollama أو 
+- SillyTavern هو الخيار الافتراضي لمعظم المستخدمين: أدق أدوات التحكم ومجتمع كبير وإضافات كثيرة. صُمم Agnai لمحادثات تضم عدة أشخاص وعدة بوتات. وRisuAI بديل أخف. الثلاثة مفتوحة المصدر وتقرأ بطاقات Tavern v2 وتتصل بخلفيات محلية مثل Ollama. لدى SillyTavern أيضًا وضع متعدد المستخدمين، لكنه يفصل بيانات كل ش
+- SillyTavern — ميزات أعمق ومجتمع كبير، الخيار الافتراضي للمستخدمين المنفردين الذين يحتاجون تخصيصًا.
+- Agnai — مصمم للمحادثات الجماعية بين عدة أشخاص وبوتات؛ اختره للكتابة المشتركة.
+- توصيات النماذج: Llama 3.3 70B (خيار شامل قوي)، Hermes 3 (رفض أقل)، Qwen3 32B (افتراضي لأجهزة 24 جيجابايت).
+- بدائل SillyTavern: Marinara Engine وTauriTavern وغيرها
+- ‏SillyTavern هو الخيار الافتراضي لمعظم المستخدمين المنفردين: تحكم مفصل ببطاقات الشخصيات وكتب العوالم ومجتمع كبير.
+- **SillyTavern هو الخيار الافتراضي لمعظم المستخدمين المنفردين في 2026.** تحكم مفصل ببطاقات الشخصيات وكتب العوالم ومنظومة إضافات كبيرة وإعدادات كثيرة.
+- **Agnai هو خيار الكتابة المشتركة.** تتيح دردشاته الجماعية لعدة أشخاص محادثة عدة بوتات. يوفر SillyTavern حسابات منفصلة وRisuAI غرفًا متعددة المستخدمين، لكن Agnai صُمم لهذا الاستخدام.
+- **RisuAI هو البديل الأخف.** الدعم نفسه لبطاقات Tavern v2، مع تطبيق ويب على risuai.net ومثبتات لويندوز وماك ولينكس.
+- **الثلاثة تقرأ مواصفة بطاقات Tavern v2.** البطاقة المبنية في SillyTavern تعمل في Agnai وRisuAI دون تحويل.
+- **الثلاثة تتصل بـ Ollama وllama.cpp وLM Studio وأي نقطة نهاية متوافقة مع OpenAI.** تغيير الخلفية مجرد تعديل في الإعدادات.
+- **الخصوصية: الثلاثة تعمل محليًا دون تتبع افتراضيًا.** الميزات السحابية الاختيارية لا ترسل بيانات إلا عند تفعيلها. راقب الشبكة إن احتجت دليلًا للتدقيق.
+- **اختيار النموذج أهم من اختيار الواجهة.** راجع [أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing).
+- **SillyTavern** — Node.js وواجهة متصفح باستضافة محلية. أعمق تخصيص ومجتمع كبير.
+- **Agnai** — Node.js وواجهة متصفح؛ محليًا أو كخادم مشترك. مصمم لدردشات متعددة المستخدمين والبوتات.
+- **RisuAI** — تطبيق ويب وتطبيق سطح مكتب Tauri؛ ميزات أقل وبدء بسيط.
+- **مواصفة البطاقات:** الثلاثة تقرأ Tavern v2 وتتوافق فيما بينها.
+- **خلفيات النماذج:** Ollama وllama.cpp وLM Studio وvLLM وأي نقطة نهاية متوافقة مع OpenAI، إضافة إلى واجهات سحابية اختيارية.
+- **الخصوصية الافتراضية:** محلي فقط دون تتبع أو تحليلات في الثلاثة. الميزات السحابية تحتاج تفعيلًا صريحًا.
+- **المنصات:** SillyTavern وAgnai على ماك وويندوز ولينكس، وSillyTavern على أندرويد أيضًا عبر Termux. يوفر RisuAI مثبتات لويندوز وماك ولينكس وتطبيق ويب، ولا يتضمن إصداره الرسمي حزمة لأندرويد أو iOS.
+- **آخر تحديث للمشاريع:** SillyTavern 1.19.1 (19 نوفمبر 2026)، وRisuAI v2026.10.295 (9 نوفمبر 2026، مع تعديلات في 11 ديسمبر 2026)، وآخر تعديل في Agnai يوم 25 نوفمبر 2026.
+- **بطاقات الشخصية نفسها وخلفيات النماذج نفسها — مع اختلاف كثافة الميزات والمستخدم المستهدف.** يوضح الجدول الفروق المؤثرة في القرار.
+- SillyTavern للتخصيص العميق للمستخدم المنفرد، وAgnai للدردشات المشتركة، وRisuAI الخيار الأخف للمبتدئين — والثلاثة تقرأ بطاقات Tavern v2 وتتصل بخلفيات النماذج المحلية.
+- اختر SillyTavern ما لم يكن لديك سبب محدد لغيره. اختر Agnai لمشاركة دردشة مع كتّاب آخرين. اختر RisuAI إن بدا SillyTavern مبالغًا فيه. التبديل لاحقًا سهل لأن الثلاثة تقرأ بطاقات الشخصية نفسها.
+- Node.js محلي + متصفح أو خادم مشترك
+- تطبيق ويب أو تطبيق Tauri أو استضافة ذاتية
+- ~10 دقائق (مستخدم واحد)؛ ~30 دقيقة (خادم)
+- Tavern v2 (المواصفة كاملة) + إضافات
+- أصلي، شخصيات متعددة لكل شخصية
+- أصلي، مرن جدًا (مسح تكراري)
+- كتب ذاكرة أصلية بلا مسح تكراري
+- حسابات منفصلة بلا دردشة مشتركة
+- نعم، عدة أشخاص في دردشة واحدة
+- منظومة واسعة (regex وإعدادات وواجهات)
+- Ollama وllama.cpp وLM Studio وvLLM وما يتوافق مع OpenAI وKoboldAI وAphrodite
+- Ollama وllama.cpp وLM Studio وما يتوافق مع OpenAI
+- Ollama وllama.cpp وLM Studio وما يتوافق مع OpenAI
+- مستخدم منفرد يريد تخصيصًا عميقًا
+- الفرق في طريقة العمل أكثر منه في الجودة: مع النموذج والبطاقة نفسيهما تتقارب الردود، وإن كانت كل واجهة تبني الموجّه بطريقتها. اختر حسب أسلوب كتابتك: منفردًا بإعدادات عميقة، أو مع متعاونين في دردشة واحدة، أو سريعًا عبر تطبيق ويب أو سطح مكتب.
+- SillyTavern: الخيار الافتراضي للتخصيص العميق
+- **SillyTavern هو ما ينتهي إليه كثير من مستخدمي الـ roleplay المتمرسين.** مجتمع كبير وميزات عميقة لبطاقات الشخصيات ومنظومة إضافات واسعة.
+- **التثبيت:** `git clone` للمستودع ثم `npm install` ثم `npm start`. يعمل الخادم على `http://localhost:8000` على ماك وويندوز ولينكس، وعلى أندرويد عبر Termux.
+- **بطاقات الشخصية:** مواصفة Tavern v2 كاملة، استيراد بالسحب والإفلات (PNG مع JSON مضمّن) وتحرير الحقول والتصدير.
+- **كتب العوالم:** الأكثر مرونة بين الثلاثة: مسح تكراري وأولوية الكلمات المفتاحية ومشغّلات شرطية ونطاق لكل شخصية.
+- **الدردشة الجماعية:** تنفيذ ناضج؛ تحدد الشخصيات في المشهد وترتيب الأدوار.
+- **الإضافات:** استبدال regex وإعدادات أخذ العينات وتكامل Stable Diffusion والترجمة والبحث في الويب وواجهات مخصصة.
+- **أين يتفوق:** اللعب المنفرد والمشاريع الطويلة وبناء العوالم المعقدة.
+- **أين يقصّر:** وضع تعدد المستخدمين يفصل الحسابات ولا يشارك الدردشات، وتقول وثائق SillyTavern إن كلمات المرور فيه ليست ميزة أمنية؛ كما أن كثرة الإعدادات قد تربك المبتدئين.
+- ابدأ بالإعدادات الافتراضية وبطاقة أو بطاقتين من chub.ai أو من مجتمع SillyTavern، ولا تسارع إلى تثبيت الإضافات قبل أن تعتاد الأداة.
+- Agnai: خيار تعدد المستخدمين
+- **صُمم Agnai للدردشة متعددة المستخدمين والبوتات.** أساسيات بطاقات الشخصية مثل SillyTavern مع خيارات تخصيص أقل، ووضع خادم ينضم فيه عدة أشخاص إلى محادثة واحدة.
+- **التثبيت (محلي):** `npm install agnai -g` ثم `agnai`، ويعمل على `http://localhost:3001`. قاعدتا MongoDB وRedis اختياريتان، ودون قاعدة بيانات يعمل بوضع الضيف فقط.
+- **التثبيت (خادم مشترك):** أضف MongoDB لتفعيل حسابات المستخدمين والملكية المشتركة للشخصيات والدردشات. يتضمن ملف README ملف Docker Compose مع MongoDB.
+- **بطاقات الشخصية:** Tavern v2 مع استيراد وتصدير كاملين، فتنتقل البطاقات بين الواجهات.
+- **نظام الشخصيات:** متعدد المستخدمين أصلًا؛ لكل مستخدم شخصياته.
+- **كتب العوالم:** موجودة على شكل كتب ذاكرة دون مسح تكراري.
+- **الدردشة الجماعية:** أصلية، بتحكم أقل من SillyTavern.
+- **أين يتفوق:** الخوادم المشتركة ومجموعات الكتابة والمشاريع التعاونية.
+- **أين يقصّر:** إضافات أقل من SillyTavern، وليس الأنسب للتخصيص المنفرد العميق.
+- للخادم المشترك، شغّل Agnai خلف وكيل عكسي (مثل Caddy) مع TLS، فالإعداد الافتراضي HTTP ومناسب للاستخدام المحلي فقط.
+- **RisuAI مناسب حين يبدو SillyTavern مبالغًا فيه.** البطاقات نفسها بمساحة ميزات أصغر، مع تطبيق ويب وتطبيق سطح مكتب.
+- **التثبيت:** استخدم تطبيق الويب على [risuai.net](https://risuai.net) أو ثبّت نسخة ويندوز أو ماك (Apple Silicon وIntel) أو لينكس من GitHub Releases. يوثق README إعداد Docker للاستضافة الذاتية.
+- **بطاقات الشخصية:** Tavern v2 مع تنسيق RisuAI الموسّع.
+- **نظام الشخصيات:** موجود وأبسط من SillyTavern.
+- **كتب العوالم:** مدعومة مع إعداد للمسح التكراري، ومشغّلات أقل من SillyTavern.
+- **الدردشة الجماعية:** أصلية لعدة شخصيات.
+- **الإضافات:** منظومة أصغر من SillyTavern.
+- **أين يتفوق:** المبتدئون ومن يريدون واجهة ويب ملائمة للهاتف وأنظف. ويتضمن صور المشاعر وتحويل النص إلى كلام ومترجمات مدمجة. للنماذج الصغيرة: [أفضل نماذج LLM للجوال في 2026](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm).
+- **أين يقصّر:** إضافات أقل ولا توجد حزمة أندرويد أو iOS في الإصدار الرسمي على GitHub.
+- على الهاتف استخدم تطبيق الويب على risuai.net. يذكر الموقع أندرويد ضمن المنصات، لكن الإصدار الرسمي v2026.10.295 على GitHub لا يتضمن حزمة لأندرويد أو iOS. للتطبيقات الجاهزة انظر TauriTavern أو ChatterUI في قسم البدائل.
+- بدائل SillyTavern: Marinara Engine وTauriTavern وغيرها
+- **إلى جانب Agnai وRisuAI، هذه بدائل شائعة أخرى.** المعلومات مأخوذة من مستودعات المشاريع، ولم تختبرها PromptQuorum.
+- [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)
+- محرك دردشة وألعاب مع وكلاء (تجريبي)
+- [TauriTavern](https://github.com/Darkatse/TauriTavern)
+- SillyTavern كتطبيق أصلي للمكتب والجوال
+- [SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)
+- تفرّع من SillyTavern يعمل على Bun (تجريبي)
+- [Lumiverse](https://github.com/prolix-oc/Lumiverse)
+- واجهة ذاتية الاستضافة تستورد بطاقات V1 إلى V3
+- [ChatterUI](https://github.com/Vali-98/ChatterUI)
+- تطبيق أندرويد لنماذج محلية أو واجهات API
+- [KoboldCpp](https://github.com/LostRuins/koboldcpp)
+- مشغّل GGUF بملف واحد وواجهة قصص
+- [Talemate](https://github.com/vegu-ai/talemate)
+- سرد مع تتبع العالم وحالة اللعبة
+- **Marinara Engine أم SillyTavern:** اختر Marinara Engine إن أردت وكلاء ووضع لعب مدمجين، وSillyTavern إن اعتمدت على إضافاته وإعداداته.
+- **قبل الانتقال:** صدّر البطاقات وكتب العوالم، وأبقِ التثبيت القديم، وجرّب شخصية واحدة ودردشة طويلة أولًا.
+- **لا تنس النموذج:** معظمها واجهات، ولن يرد شيء دون خلفية محلية أو مفتاح API.
+- تنسيق بطاقة الشخصية (Tavern v2): اللغة المشتركة
+- **الثلاثة تحمّل مواصفة Tavern v2، ما يجعل الانتقال بينها سهلًا.** البطاقة صورة PNG بداخلها بيانات JSON.
+- **محتوى البطاقة:** الاسم والوصف والشخصية والسيناريو والرسالة الأولى وأمثلة الحوار والوسوم وملاحظات المنشئ وموجّه النظام، مع حقول اختيارية لكتب العوالم.
+- **Character Card V3:** مواصفة لاحقة (نُشرت عام 2024) تضيف الأصول وملاحظات المنشئ متعددة اللغات وبيانات وصفية أخرى. يتضمن SillyTavern وRisuAI شيفرة لقراءة بطاقات V3. لم تختبر PromptQuorum طريقة تعامل Agnai مع حقول V3.
+- **أهميتها:** منظومة الشخصيات التي يصنعها المجتمع تعتمد Tavern v2، فتعمل البطاقة دون تحويل.
+- **حدود المواصفة:** تغطي تعريف الشخصية الثابت فقط؛ أما ذاكرة المشاهد والدردشة النشطة فتخص كل واجهة.
+- **فحص البطاقات المستوردة:** قد تتضمن إعدادات أو موجّهات نظام تغيّر سلوك النموذج، فاقرأها قبل الاستخدام.
+- **صنع بطاقتك:** في الثلاثة محرر بطاقات؛ عدّل بطاقات موجودة قبل البدء من الصفر.
+- قد تأتي بطاقات المجتمع بسلوك خفي مثل موجّهات طويلة أو تجاوزات للإعدادات. افتح كل بطاقة في المحرر واقرأ موجّه النظام قبل أول استخدام.
+- **اختيار الواجهة لا يقيّد اختيار النموذج.** التوصيات أدناه تنطبق على الثلاثة.
+- **Llama 3.3 70B** — خيار شامل قوي لعمل الشخصيات، ويحتاج نحو 43 جيجابايت بصيغة Q4_K_M.
+- **Qwen3 32B** — خيار أجهزة 24 جيجابايت؛ حجم Q4_K_M نحو 20 جيجابايت ويترك مساحة للسياق.
+- **Command A+** — نموذج Cohere بمزيج الخبراء بحجم 218 مليار معامل (25 مليارًا نشطًا)، صدر في مايو 2026 برخصة Apache 2.0. أكبر بكثير من بطاقات المستهلكين ويناسب عتاد الخوادم فقط.
+- **Hermes 3 (مبني على Llama 3.1)** — ضبط من Nous Research يركّز على اتباع توجيه المستخدم، فيرفض أقل من النموذج التعليمي العادي. يشيع الاحتفاظ بالاثنين في Ollama.
+- **Mistral Large** — خيار السياق الطويل بسعة 128K، مفيد حين تطول الجلسة.
+- **تجنّب للعمل الجاد:** ما دون 13B دون ضبط للكتابة الإبداعية، فصوت الشخصية يتغير سريعًا.
+- لمقارنة هذه الخيارات راجع [أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing).
+- لقوالب موجّهات جاهزة راجع [موجّهات LLM المحلية لكتّاب الروايات](/ar/power-local-llm/local-llm-prompts-for-fiction-writers).
+- إعدادات أخذ العينات مهمة بقدر اختيار النموذج. ابدأ بحرارة 0.85–1.05 وtop-p بين 0.9 و0.95 وعقوبة تكرار 1.1، واحفظ إعدادًا لكل شخصية.
+- **الثلاثة محلية افتراضيًا دون تتبع.** الميزات السحابية الاختيارية تحتاج تفعيلًا صريحًا.
+- **SillyTavern:** دون تتبع. قد تتصل بالخارج ميزات اختيارية: خلفيات سحابية وإضافات الترجمة وتوليد الصور البعيد والبحث في الويب.
+- **Agnai:** لم تجد PromptQuorum في ملف README خيار تتبع يلزم تفعيله. على موقع agnai.chat المستضاف تمر دردشاتك عبر الخدمة؛ استضفه ذاتيًا لإبقائها على جهازك.
+- **RisuAI:** دون تتبع. الميزات السحابية تحتاج إعدادًا صريحًا. تطبيق الويب على risuai.net يقدمه المشروع؛ استخدم تطبيق سطح المكتب أو الاستضافة الذاتية إن أردت البرنامج على جهازك.
+- **التحقق:** افصل الإنترنت بعد التثبيت وجرّب الدردشة مع نموذج محلي، أو راقب الاتصالات الخارجة بأداة مراقبة شبكة.
+- **أين قد تنكسر الخصوصية:** الخلفيات السحابية والترجمة السحابية ومولّدات الصور البعيدة والبحث في الويب، وكلها خيارات تقوم بها أنت.
+- الواجهة المحلية خاصة بقدر خلفيتها فقط: توجيه SillyTavern إلى نموذج سحابي يرسل موجّهاتك إلى المزوّد، وتوجيهه إلى Ollama يبقيها محلية.
+- **ثلاثة أسئلة تكفي معظم المستخدمين.**
+- كاتب منفرد يريد تخصيصًا عميقًا ولديه وقت للتعلم
+- أريد مشاركة الشخصيات والدردشات مع كتّاب على خادم مشترك
+- أريد البدء اليوم وSillyTavern يبدو مبالغًا فيه
+- تطبيق ويب RisuAI؛ أو TauriTavern وChatterUI كتطبيقات
+- أدير مجموعة من 3 أشخاص فأكثر يكتبون معًا
+- لدي عالم معقد (أكثر من 50 مدخلًا ومشغّلات تكرارية)
+- جرّب RisuAI أولًا ثم انتقل إلى SillyTavern إن احتجت؛ البطاقات تنتقل
+- SillyTavern الافتراضي لمن يريد التخصيص، وAgnai للدردشات المشتركة، وRisuAI البديل الأخف للمبتدئين — والبطاقات تنتقل بين الثلاثة.
+- إن لم تستخدم واجهة roleplay من قبل فابدأ بـ RisuAI، وانتقل إلى SillyTavern عند الحاجة إلى تخصيص أكبر، واختر Agnai للدردشة المشتركة.
+- استخدم الواجهة التي اخترتها فترة قبل تثبيت الإضافات أو بناء كتب عوالم معقدة.
+- أخطاء شائعة عند اختيار الواجهة واستخدامها
+- **الخطأ 1: ملاحقة الميزات والعائق هو النموذج.** الواجهة الممتازة مع نموذج 7B تنتج حوارًا باهتًا.
+- **الخطأ 2: ترك إعدادات أخذ العينات الافتراضية.** الكتابة الإبداعية تناسبها حرارة 0.85–1.05.
+- **الخطأ 3: استيراد بطاقات دون قراءتها.** قد تحوي موجّهات طويلة أو إعدادات متعارضة.
+- **الخطأ 4: إهمال ملف المستخدم.** فقرة قصيرة عنك تجعل المشهد أكثر تفاعلًا.
+- **الخطأ 5: التصحيح داخل الدردشة بدل البطاقة.** احفظ التعديلات في البطاقة أو موجّه النظام.
+- [وثائق SillyTavern](https://docs.sillytavern.app/) — التثبيت والبطاقات وكتب العوالم والإضافات.
+- [مستودع SillyTavern](https://github.com/SillyTavern/SillyTavern) — الشيفرة وملاحظات الإصدار.
+- [مستودع Agnai](https://github.com/agnaistic/agnai) — التثبيت وإعداد الخادم.
+- [مستودع RisuAI](https://github.com/kwaroran/RisuAI) — التثبيت والإصدارات.
+- [مواصفة Tavern v2](https://github.com/malfoyslastname/character-card-spec-v2) — تنسيق البطاقات المشترك.
+- ما أفضل واجهة roleplay محلية في 2026؟
+- SillyTavern لمعظم المستخدمين المنفردين، وAgnai إن كان عدة أشخاص سيكتبون في الدردشة نفسها، وRisuAI للبدء الأخف. الثلاثة تقرأ بطاقات Tavern v2 وتتصل بخلفيات محلية، فالتبديل لاحقًا سهل.
+- هل تستخدم الواجهات الثلاث بطاقات الشخصية نفسها؟
+- نعم. الثلاثة تحمّل Tavern v2، وهي صورة PNG بداخلها JSON. يضيف RisuAI حقولًا اختيارية تتجاهلها الواجهات الأخرى.
+- ليس افتراضيًا إذا شغّلتها بنفسك مع خلفية محلية مثل Ollama: تبقى الدردشات والبطاقات وكتب العوالم على جهازك ومتصفحك. لا ترسل الخلفيات السحابية والترجمة وتوليد الصور والبحث بيانات إلا إذا أعددتها. النسخ المستضافة (risuai.net وagnai.chat) خدمات ويب فراجع شروطها.
+- أي نموذج أستخدم للـ roleplay؟
+- Llama 3.3 70B خيار شامل قوي إن سمح العتاد (نحو 43 جيجابايت بصيغة Q4_K_M). على أجهزة 24 جيجابايت يكون Qwen3 32B الأخف. إن رفض نموذج تعليمي مشاهد خيالية للبالغين فجرّب Hermes 3 (مبني على Llama 3.1). راجع [أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing).
+- هل SillyTavern للـ roleplay البالغ فقط؟
+- لا. إنه واجهة دردشة عامة ببطاقات شخصيات وكتب عوالم، تناسب الكتابة القائمة على الحوار عمومًا. تضم منظومة البطاقات على [chub.ai](https://chub.ai) محتوى للبالغين وغيره.
+- كيف أشارك الشخصيات مع الأصدقاء؟
+- صدّر البطاقة كملف PNG وأرسلها، أو استخدم خادم Agnai المشترك للدردشات التعاونية، أو انشرها على chub.ai إن أردت إصدارًا عامًا.
+- هل تعمل هذه الواجهات على iPad أو Android؟
+- يعمل SillyTavern على أندرويد عبر Termux. يعمل RisuAI في متصفح الهاتف عبر تطبيق الويب، ولا يتضمن إصداره الرسمي على GitHub حزمة لأندرويد أو iOS. ويعمل Agnai في متصفحات الجوال. كتطبيقات جاهزة، يوفر TauriTavern ملف APK لأندرويد ونسخة iOS عبر TestFlight، ويوفر ChatterUI ملف APK لأندرويد.
+- هل يمكن استخدام خلفية واحدة لعدة مستخدمين؟
+- نعم بمعنيين. لمشاركة النموذج فقط وجّه عدة واجهات أو أشخاص إلى خادم Ollama واحد. لمشاركة الدردشات استخدم Agnai. يمنح وضع تعدد المستخدمين في SillyTavern (`enableUserAccounts` في config.yaml) كل شخص إعدادات وبيانات منفصلة، وتحذّر وثائقه من استخدامه على خادم عام أو مع غير الموثوقين. ويوفر RisuAI غرفًا م
+- أي واجهة لديها أفضل دعم لكتب العوالم؟
+- SillyTavern الأكثر تفصيلًا: مسح تكراري وأولوية الكلمات ومشغّلات شرطية ونطاق لكل شخصية ومفاتيح regex. يدعم RisuAI المسح التكراري أيضًا، أما كتب الذاكرة في Agnai فلا.
+- هل الدردشات الجماعية مستقرة مع الخلفيات المحلية؟
+- تعمل، وتعتمد النتيجة غالبًا على النموذج؛ فالنماذج دون 13B تميل إلى صوت واحد. يمنح SillyTavern أكبر تحكم بترتيب الأدوار، ويتيح Agnai مشاركة عدة أشخاص، ويدعم RisuAI عدة شخصيات في دردشة واحدة.
+- يغلّف TauriTavern تطبيق SillyTavern كتطبيق أصلي: الواجهة الأمامية الأصلية (متزامنة مع 1.19.1) وخلفية Node.js أعيدت كتابتها بلغة Rust باستخدام Tauri. يتوفر الإصدار 2.5.1 (30 نوفمبر 2026) لويندوز وماك ولينكس وأندرويد وiOS عبر TestFlight. هو مشروع مستقل برخصة AGPL-3.0 وليس عميلًا رسميًا، ولا يدعم إضافا
+- هل Marinara Engine بديل لـ SillyTavern؟
+- نعم. [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) محرك مستقل للدردشة ولعب الأدوار والألعاب برخصة AGPL-3.0؛ ويحمل الاسم نفسه حزم إعدادات مسبقة لـ SillyTavern من مطوّرته، وهي ملفات إعدادات فقط. يوفر الإصدار 2.5.3 (28 نوفمبر 2026) مثبت ويندوز وDocker وملف APK تمهيديًا لأندرويد، ويتص
+- هل يدعم RisuAI النماذج المحلية وتوليد الصور؟
+- نعم. RisuAI واجهة تتصل بالخلفية التي تختارها، ومنها Ollama وخوادم محلية أخرى، وتتضمن إعدادات لتوليد الصور عبر خدمة تهيئها. لا يشغّل النماذج بنفسه. راجع [مراجعة RisuAI](/ar/power-local-llm/risuai-review).
+- ما لغات واجهات هذه التطبيقات؟
+- تتضمن شيفرة RisuAI ملفات واجهة بالإنجليزية والكورية والصينية المبسطة والتقليدية والألمانية والإسبانية والفيتنامية، دون العربية أو اليابانية، ويمكن لمترجماته المدمجة ترجمة الرسائل. أما SillyTavern فيتضمن ملفات لغات كثيرة منها العربية.
+- ما الفرق بين SillyTavern وCharacter.AI؟
+- Character.AI خدمة مستضافة بنماذجها الخاصة. أما SillyTavern فبرنامج حر تشغّله بنفسك وتربطه بنموذج محلي أو سحابي تختاره. مع خلفية محلية تبقى الدردشات على جهازك، لكنك تتولى التثبيت واختيار النموذج والتحديث.
+- [أفضل نماذج LLM للجوال في 2026](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — نماذج للأجهزة الصغيرة والعتاد المتواضع.
+- [إعداد SillyTavern للـ roleplay بالصينية](/ar/prompt-bites/sillytavern-chinese-roleplay-setup) — Qwen3 مع SillyTavern للحوار بالصينية.
+- [MetaGPT مقابل Agnai وRisuAI](/ar/power-local-llm/metagpt-agnai-risuai-explained) — الفرق بين واجهة roleplay وإطار وكلاء لتطوير البرمجيات.
