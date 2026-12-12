@@ -5910,18 +5910,18 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "multimodal-local-llms",
-        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
-        "url": "/local-llms/multimodal-local-llms",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "local-vision-models-llava-ollama-2026",
         "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
         "url": "/power-local-llm/local-vision-models-llava-ollama-2026",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "multimodal-local-llms",
+        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
+        "url": "/local-llms/multimodal-local-llms",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -12190,6 +12190,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-vision-models-llava-ollama-2026",
+        "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
+        "url": "/power-local-llm/local-vision-models-llava-ollama-2026",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -12234,14 +12242,6 @@
         "slug": "anythingllm-vs-privategpt-vs-openwebui-rag",
         "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG in 2026",
         "url": "/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chat-with-1000-pdfs-locally",
-        "title": "Chat With 1000+ PDFs Locally: Scaling RAG Beyond Toy Examples",
-        "url": "/power-local-llm/chat-with-1000-pdfs-locally",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -14897,17 +14897,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "open-llm-vtuber-review",
-        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
-        "url": "/power-local-llm/open-llm-vtuber-review",
+        "slug": "local-vision-models-llava-ollama-2026",
+        "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
+        "url": "/power-local-llm/local-vision-models-llava-ollama-2026",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pocketpal-ai-review",
-        "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
-        "url": "/power-local-llm/pocketpal-ai-review",
+        "slug": "open-llm-vtuber-review",
+        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
+        "url": "/power-local-llm/open-llm-vtuber-review",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
