@@ -50,7 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/MODSetter/SurfSense/releases',
   },
   verdict: 'Best for people who want a private, NotebookLM-style desktop agent over their own documents with a model of their choice; limited by unverified privacy and offline claims, no Intel Mac or mobile build, paid web plugins, and the shutdown of the hosted version it grew out of.',
-  lastVerifiedDate: '2026-10-21',
-  lastUpstreamUpdate: '2026-10-16', // GitHub: release v2.2.2 published 2026-10-16, re-read 2026-10-21 (still the latest)
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-11-24', // GitHub release v2.4.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/MODSetter/SurfSense/releases',
 }

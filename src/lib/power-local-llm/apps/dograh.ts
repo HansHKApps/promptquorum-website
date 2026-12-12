@@ -40,6 +40,6 @@ export const app: ToolRecord = {
   // customLlm: "Bring your own LLM, TTS, STT, and telephony providers"; telephony: Twilio, Vonage, Telnyx, Asterisk ARI. fullyLocal and bargeIn stay unset: self-hostable, but the README does not state a no-cloud STT+LLM+TTS pipeline or interruption handling.
   compare: { customLlm: true, telephony: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-11-30', // GitHub release dograh-v1.53.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/dograh-hq/dograh',
 }

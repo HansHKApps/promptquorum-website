@@ -5797,7 +5797,7 @@
       "images": []
     },
     "best-local-llm-apps-iphone-2026": {
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5836,7 +5836,7 @@
       ]
     },
     "local-ai-on-iphone-guide": {
-      "dateModified": "2026-11-13",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -6221,7 +6221,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 442 listed projects."
+          "title": "The 14 categories of the directory, covering 443 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -7753,7 +7753,7 @@
       "images": []
     },
     "crewai-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -7843,7 +7843,7 @@
       "images": []
     },
     "agent-zero-review": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -8095,7 +8095,7 @@
       "images": []
     },
     "onyx-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -9198,7 +9198,7 @@
       "images": []
     },
     "dograh-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -10997,6 +10997,24 @@
       ],
       "images": []
     },
+    "vanta-client-review": {
+      "dateModified": "2026-12-12",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-12",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "diffusionbear-review": {
       "dateModified": "2026-12-07",
       "lastFactChecked": null,
@@ -11826,7 +11844,7 @@
       "images": []
     },
     "surfsense-review": {
-      "dateModified": "2026-10-21",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-21",
       "hasSections": true,
@@ -14292,7 +14310,7 @@
       "images": []
     },
     "qdrant-review": {
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-18",
       "hasSections": true,
@@ -14328,7 +14346,7 @@
       "images": []
     },
     "cognee-review": {
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-18",
       "hasSections": true,
@@ -14688,7 +14706,7 @@
       "images": []
     },
     "mission-control-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
