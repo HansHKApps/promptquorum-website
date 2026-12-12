@@ -39856,7 +39856,7 @@
     "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
     "excerpt": "SwarmUI (formerly StableSwarmUI) is a free, MIT-licensed multi-GPU web UI built on ComfyUI. Setup, SwarmUI vs ComfyUI, supported models and install steps.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39865,7 +39865,7 @@
     "title": "SwarmUI-Rezension: Die Multi-GPU-Weboberfläche für Stable Diffusion",
     "excerpt": "SwarmUI (früher StableSwarmUI) ist eine kostenlose, MIT-lizenzierte Multi-GPU-Weboberfläche auf ComfyUI-Basis. Installation, SwarmUI vs. ComfyUI und Modelle.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39874,7 +39874,7 @@
     "title": "Avis SwarmUI: l'interface web multi-GPU pour Stable Diffusion",
     "excerpt": "SwarmUI (ex-StableSwarmUI) est une interface web multi-GPU gratuite sous licence MIT, basée sur ComfyUI. Installation, SwarmUI vs ComfyUI et modèles.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39883,7 +39883,7 @@
     "title": "SwarmUIレビュー:マルチGPU対応のStable Diffusion用Web UI",
     "excerpt": "SwarmUI(旧StableSwarmUI)は、ComfyUIをベースにした無料のMITライセンス対応マルチGPU Web UIです。インストール手順(使い方)とComfyUIとの違いを解説。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39892,7 +39892,7 @@
     "title": "SwarmUI评测:支持多GPU的Stable Diffusion网页界面",
     "excerpt": "SwarmUI(原StableSwarmUI)是基于ComfyUI的免费、MIT许可多GPU网页界面。涵盖安装方法、SwarmUI与ComfyUI的区别以及支持的模型。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39901,7 +39901,7 @@
     "title": "Reseña de SwarmUI: la interfaz web multi-GPU para Stable Diffusion",
     "excerpt": "SwarmUI (antes StableSwarmUI) es una interfaz web multi-GPU gratuita con licencia MIT basada en ComfyUI. Instalación, SwarmUI vs. ComfyUI y modelos.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39910,7 +39910,7 @@
     "title": "Análise do SwarmUI: a interface web multi-GPU para Stable Diffusion",
     "excerpt": "SwarmUI (antes StableSwarmUI) é uma interface web multi-GPU gratuita, com licença MIT, baseada no ComfyUI. Instalação, SwarmUI vs ComfyUI e modelos.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39919,7 +39919,7 @@
     "title": "مراجعة SwarmUI: واجهة الويب متعددة GPU لـ Stable Diffusion",
     "excerpt": "SwarmUI (سابقًا StableSwarmUI) واجهة ويب مجانية متعددة GPU بترخيص MIT مبنية على ComfyUI. التثبيت والفرق بين SwarmUI وComfyUI والنماذج المدعومة.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -39928,7 +39928,7 @@
     "title": "SwarmUI 리뷰: 멀티 GPU를 지원하는 Stable Diffusion 웹 UI",
     "excerpt": "SwarmUI(구 StableSwarmUI)는 ComfyUI 기반의 무료 MIT 라이선스 멀티 GPU 웹 UI입니다. 설치 방법, SwarmUI와 ComfyUI의 차이, 지원 모델을 정리했습니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
