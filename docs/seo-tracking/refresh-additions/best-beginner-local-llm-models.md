@@ -17,3 +17,502 @@
 - 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。
 - 여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?
 - 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- 5 beginner local LLMs ranked: Llama 3.2 3B (2.5 GB), Phi-4 Mini (strong reasoning), Gemma 4 E2B (~5 GB, among the faster options), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, one Ollama command.
+- Ranked: Llama 3.2 3B (2.5 GB, 25-45 tok/s), Phi-4 Mini (2.5 GB, strong reasoning), Gemma 4 E2B (~5 GB, among the faster options), Llama 3.1 8B, Qwen3 8B. Tiny powerful LLMs for 2026.
+- Newer Small Models Worth Trying
+- **That\'s it.** No manual configuration, no GPU required. If you have 8 GB+ RAM, you\'re ready to go. If you have 4-6 GB, `ollama run qwen3.5:2b` is a newer, lighter option (2.7-3.1 GB download per the Ollama library); `ollama run llama3.2:1b` is lighter still (~1.3 GB).
+- Gemma 4 E2B suits machines with 8 GB RAM or more when response speed matters most, or as a test model to verify your local LLM setup. Its Ollama download is 4.6 GB at Q4_K_M (the library lists 4.6-7.5 GB across variants), so on 4 GB machines choose Llama 3.2 3B (2 GB) or Llama 3.2 1B instead.
+- Five beginner local LLM models compared by RAM, CPU inference speed, context window, and use case -- specs from model cards and Ollama\'s library; speeds are rough estimates, not PromptQuorum measurements. Llama 3.2 3B is the recommended first model; Gemma 4 E2B is among the faster options at ~5 GB 
+- Which Newer Small Models Can Beginners Try?
+- **Newer small models are now in the Ollama library: Qwen3.5 (0.8B, 2B, 4B, 9B) and Gemma 4 (E2B, E4B, 12B).** Sizes and context windows below come from the Ollama library pages; PromptQuorum has not tested these models, so treat them as options to try, not as ranked picks.
+- Ollama\'s size ranges cover the quantization variants of each tag, so check the tag page before you pull. Qwen3.5 is Apache 2.0-licensed on Hugging Face, and the Gemma 4 library page also lists the Apache License.
+- **Not for beginners:** Qwen3.8 27B (18 GB on Ollama) and Qwen4-35B-A3B (36-37 GB, 1M context, released 4 December 2026 per the [official Qwen4 repository](https://github.com/QwenLM/Qwen4)) are several times larger than the 4-8 GB RAM range of this page. See the [hardware guide](/local-llms/local-llm
+- Qwen4-35B-A3B (not for beginners)
+- **4 GB RAM or less**: `ollama run llama3.2:3b` (2 GB download) or `ollama run qwen3.5:2b` (2.7-3.1 GB download, 256K context; PromptQuorum has not tested it). Acceptable quality for basic tasks.
+- **8 GB RAM, serious use**: `ollama run llama3.1:8b` or `ollama run qwen3:8b` -- step up for longer documents, complex instructions.
+- **Primarily coding tasks**: `ollama run llama3.1:8b` -- highest HumanEval figure in this list (72%); for a dedicated coding model, try `ollama run qwen2.5-coder:7b`.
+- **Choosing Mistral 7B as the default 7B model:** it was the community standard in 2023-2024 (7B, ~4.1 GB download, `ollama run mistral`) but newer models such as Qwen3 8B (coding) and Llama 3.1 8B (English reasoning) generally score higher on published benchmarks at the same RAM requirement. If a tu
+- Llama 3.2 3B for most users -- runs on any machine with 4 GB RAM, downloads in under 5 minutes, and produces strong instruction-following output. For 8 GB RAM, Qwen3 8B offers better coding and multilingual performance. For the absolute lowest RAM, use Llama 3.2 1B on 2 GB or less; Gemma 4 E2B is la
+- On a 100 Mbps connection: Llama 3.2 1B (1.3 GB) ~2 minutes. Gemma 4 E2B (4.6 GB) ~6 minutes. Llama 3.2 3B (2 GB) ~3 minutes. Phi-4 Mini (2.5 GB) ~3 minutes. Llama 3.1 8B (~5 GB) and Qwen3 8B (~5.2 GB) ~6-7 minutes each. Models are cached after first download -- subsequent runs start in seconds.
+- Which newer small local LLMs can beginners try (Qwen3.5, Gemma 4)?
+- Qwen3.5 has 0.8B, 2B, 4B and 9B tags in the Ollama library (downloads of about 1.2-1.3, 2.7-3.1, 3.3-4.0 and 6.6-7.6 GB, 256K context), and Gemma 4 has E2B, E4B and 12B (4.6-7.5, 6.6-9.5 and 7.7-8.0 GB, 128K-256K context). By file size, `ollama run qwen3.5:2b` fits 4 GB RAM machines and `ollama run 
+- How big is each Gemma 4 model in Ollama, and which one should a beginner pick?
+- Ollama lists Gemma 4 E2B at 4.6-7.5 GB, E4B at 6.6-9.5 GB, 12B at 7.7-8.0 GB, 26B at 16-19 GB and 31B at 19-20 GB, depending on quantization. With 8 GB RAM a beginner can try E2B (`ollama run gemma4:e2b`); the 26B and 31B sizes have downloads of 16 GB or more, far above this page\'s 4-8 GB range. Pr
+- Are Qwen3.8 27B and Qwen4-35B-A3B good first models?
+- No. Ollama lists Qwen3.8 27B at 18 GB and Qwen4-35B-A3B at 36-37 GB (1M context, Apache 2.0 on Hugging Face), several times the 4-8 GB RAM range this page covers. Start with a model from the table above and read the [hardware guide](/local-llms/local-llm-hardware-guide) before moving to these sizes.
+- **Ollama. (2026). "Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) -- Tags, download sizes and 256K context for the small Qwen3.5 models.
+- **Ollama. (2026). "Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) -- Tags, download sizes (E2B 4.6-7.5 GB, E4B 6.6-9.5 GB, 12B 7.7-8.0 GB) and context windows for Gemma 4.
+- **Alibaba Qwen Team. (2026). "Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Release note for Qwen4-35B-A3B (4 December 2026); sizes on the [Ollama Qwen4 page](https://ollama.com/library/qwen4).
+- Llama 3.2 3B = 2.5 GB RAM, 25-45 tok/s. Phi-4 Mini = 2.5 GB. Gemma 4 E2B = ~5 GB, 40-60 tok/s. Llama 3.1 8B and Qwen3 8B added. Full comparison table and Ollama commands.
+- Interactive 14-slide deck: 5 best beginner local LLM models for 2026 -- Llama 3.2 3B (2.5 GB RAM), Phi-4 Mini (2.5 GB), Gemma 4 E2B (~5 GB), Llama 3.1 8B (5.5 GB), Qwen3 8B (5.2 GB). Covers model comparison table, RAM decision guide, regional compliance (EU/Japan/China/Korea), common mistakes, and f
+- ~5 GB RAM. 40-60 tok/s CPU. 128K context. Among the faster 2B models. ollama run gemma4:e2b
+- 5.5 GB RAM. 10-18 tok/s CPU. 128K context. 72% HumanEval. Best 7B/8B all-rounder. ollama run llama3.1:8b
+- Llama 3.2 3B for most users -- runs on any machine with 4 GB RAM, downloads in under 5 minutes, and produces strong instruction-following output. For 8 GB RAM, Qwen3 8B offers better coding and multilingual performance. For the absolute lowest RAM, use Llama 3.2 1B on 2 GB or less; Gemma 4 E2B is la
+- Llama 3.2 1B is the recommended 1B model -- ~1.3 GB download, runs on 2 GB RAM or less via `ollama run llama3.2:1b`. It is usable for basic summarization and short Q&A, but noticeably weaker than 3B+ models on multi-step reasoning. Use it only when hardware genuinely cannot support a 3B model.
+- No -- Mistral Small 3.2 is a 24B-parameter model that needs roughly 14 GB+ of RAM/VRAM, well above the 4-8 GB beginner range covered on this page. It is a different, larger model from the 7B "Mistral 7B" once recommended here. If you have 8 GB RAM, start with Llama 3.1 8B or Qwen3 8B instead. See th
+- On a 100 Mbps connection: Llama 3.2 1B (1.3 GB) ~2 minutes. Gemma 4 E2B (4.6 GB) ~6 minutes. Llama 3.2 3B (2 GB) ~3 minutes. Phi-4 Mini (2.5 GB) ~3 minutes. Llama 3.1 8B (~5 GB) and Qwen3 8B (~5.2 GB) ~6-7 minutes each. Models are cached after first download -- subsequent runs start in seconds.
+- Is there a newer Qwen model than the ones compared here?
+- Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.
+- Which newer small local LLMs can beginners try (Qwen3.5, Gemma 4)?
+- Qwen3.5 has 0.8B, 2B, 4B and 9B tags in the Ollama library (downloads of about 1.2-1.3, 2.7-3.1, 3.3-4.0 and 6.6-7.6 GB, 256K context), and Gemma 4 has E2B, E4B and 12B (4.6-7.5, 6.6-9.5 and 7.7-8.0 GB, 128K-256K context). By file size, `ollama run qwen3.5:2b` fits 4 GB RAM machines and `ollama run 
+- How big is each Gemma 4 model in Ollama, and which one should a beginner pick?
+- Ollama lists Gemma 4 E2B at 4.6-7.5 GB, E4B at 6.6-9.5 GB, 12B at 7.7-8.0 GB, 26B at 16-19 GB and 31B at 19-20 GB, depending on quantization. With 8 GB RAM a beginner can try E2B (`ollama run gemma4:e2b`); the 26B and 31B sizes have downloads of 16 GB or more, far above this page\'s 4-8 GB range. Pr
+- Are Qwen3.8 27B and Qwen4-35B-A3B good first models?
+- No. Ollama lists Qwen3.8 27B at 18 GB and Qwen4-35B-A3B at 36-37 GB (1M context, Apache 2.0 on Hugging Face), several times the 4-8 GB RAM range this page covers. Start with a model from the table above and read the [hardware guide](/local-llms/local-llm-hardware-guide) before moving to these sizes.
+- 2 GB RAM or less: ollama run llama3.2:1b. Under 4 GB RAM: ollama run qwen3.5:2b. 8 GB RAM first model: ollama run llama3.2:3b. 4-6 GB with reasoning focus: ollama run phi4-mini. 8 GB+ for coding/multilingual: ollama run qwen3:8b.
+- 5 LLMs locales para principiantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (buen razonamiento), Gemma 4 E2B (~5 GB, entre las opciones más rápidas), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, un comando Ollama.
+- Comparados: Llama 3.2 3B (2,5 GB, 25-45 tok/s), Phi-4 Mini (2,5 GB, buen razonamiento), Gemma 4 E2B (~5 GB, entre las opciones más rápidas), Llama 3.1 8B, Qwen3 8B. 5 LLMs locales para principiantes por RAM + velocidad 2026.
+- Modelos pequeños más recientes para probar
+- **Eso es todo.** Sin configuración manual, sin GPU necesaria. Si tienes 8 GB+ de RAM, estás listo. Si tienes 4-6 GB, `ollama run qwen3.5:2b` es una opción más nueva y ligera (descarga de 2,7-3,1 GB según la biblioteca de Ollama); `ollama run llama3.2:1b` es aún más ligera (~1,3 GB).
+- Gemma 4 E2B encaja en equipos con 8 GB de RAM o más cuando la velocidad de respuesta es lo más importante, o como modelo de prueba para verificar tu configuración de LLM local. Su descarga en Ollama es de 4,6 GB en Q4_K_M (la biblioteca indica 4,6-7,5 GB según la variante); en equipos de 4 GB elige 
+- Cinco modelos LLM locales para principiantes comparados por RAM, velocidad de inferencia CPU, ventana de contexto y caso de uso -- datos según las fichas de los modelos y la biblioteca de Ollama; las velocidades son estimaciones aproximadas, no mediciones de PromptQuorum. Llama 3.2 3B es el primer m
+- ¿Qué modelos pequeños más recientes pueden probar los principiantes?
+- **En la biblioteca de Ollama ya hay modelos pequeños más recientes: Qwen3.5 (0,8B, 2B, 4B, 9B) y Gemma 4 (E2B, E4B, 12B).** Los tamaños y las ventanas de contexto de abajo proceden de las páginas de la biblioteca de Ollama; PromptQuorum no ha probado estos modelos, así que tómalos como opciones para
+- Los rangos de tamaño de Ollama abarcan las variantes de cuantización de cada etiqueta, así que revisa la página de la etiqueta antes de descargar. Qwen3.5 tiene licencia Apache 2.0 en Hugging Face; la página de Gemma 4 en la biblioteca también indica la Apache License.
+- **No son para principiantes:** Qwen3.8 27B (18 GB en Ollama) y Qwen4-35B-A3B (36-37 GB, contexto de 1M, publicado el 4 de diciembre de 2026 según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4)) son varias veces más grandes que el rango de 4-8 GB de RAM de esta página. Consulta la
+- Qwen4-35B-A3B (no para principiantes)
+- **4 GB de RAM o menos**: `ollama run llama3.2:3b` (descarga de 2 GB) o `ollama run qwen3.5:2b` (descarga de 2,7-3,1 GB, contexto de 256K; PromptQuorum no lo ha probado). Calidad aceptable para tareas básicas.
+- **8 GB de RAM, uso serio**: `ollama run llama3.1:8b` o `ollama run qwen3:8b` -- un paso adelante para documentos largos e instrucciones complejas.
+- **Principalmente tareas de codificación**: `ollama run llama3.1:8b` -- la cifra HumanEval más alta de esta lista (72%); para un modelo de código dedicado, prueba `ollama run qwen2.5-coder:7b`.
+- **Elegir Mistral 7B como modelo 7B predeterminado:** fue el estándar de la comunidad en 2023-2024 (7B, ~4,1 GB de descarga, `ollama run mistral`) pero modelos más recientes como Qwen3 8B (codificación) y Llama 3.1 8B (razonamiento en inglés) suelen obtener mejores resultados en benchmarks publicados
+- Llama 3.2 3B para la mayoría de usuarios -- funciona en cualquier máquina con 4 GB de RAM, se descarga en menos de 5 minutos y produce una salida con buen seguimiento de instrucciones. Con 8 GB de RAM, Qwen3 8B ofrece mejor rendimiento en codificación y multilingüe. Para la RAM más baja posible, usa
+- Con una conexión de 100 Mbps: Llama 3.2 1B (1,3 GB) ~2 minutos. Gemma 4 E2B (4,6 GB) ~6 minutos. Llama 3.2 3B (2 GB) ~3 minutos. Phi-4 Mini (2,5 GB) ~3 minutos. Llama 3.1 8B (~5 GB) y Qwen3 8B (~5,2 GB) ~6-7 minutos cada uno. Los modelos se almacenan en caché tras la primera descarga -- las ejecucio
+- ¿Qué LLM locales pequeños más recientes pueden probar los principiantes (Qwen3.5, Gemma 4)?
+- Qwen3.5 está en la biblioteca de Ollama con etiquetas de 0,8B, 2B, 4B y 9B (descargas de unos 1,2-1,3, 2,7-3,1, 3,3-4,0 y 6,6-7,6 GB, contexto de 256K); Gemma 4 está en E2B, E4B y 12B (4,6-7,5, 6,6-9,5 y 7,7-8,0 GB, contexto de 128K-256K). Por tamaño de archivo, `ollama run qwen3.5:2b` encaja en equ
+- ¿Cuánto ocupa cada modelo Gemma 4 en Ollama y cuál debería elegir un principiante?
+- Ollama indica Gemma 4 E2B con 4,6-7,5 GB, E4B con 6,6-9,5 GB, 12B con 7,7-8,0 GB, 26B con 16-19 GB y 31B con 19-20 GB, según la cuantización. Con 8 GB de RAM puedes probar E2B (`ollama run gemma4:e2b`); los tamaños 26B y 31B, con descargas de 16 GB o más, superan con mucho el rango de 4-8 GB de esta
+- ¿Son Qwen3.8 27B y Qwen4-35B-A3B buenos primeros modelos?
+- No. Ollama indica Qwen3.8 27B con 18 GB y Qwen4-35B-A3B con 36-37 GB (contexto de 1M, Apache 2.0 en Hugging Face), varias veces el rango de 4-8 GB de RAM de esta página. Empieza con un modelo de la tabla anterior y consulta la [guía de hardware](/es/local-llms/local-llm-hardware-guide) antes de pasa
+- **Ollama. (2026). "Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) -- Etiquetas, tamaños de descarga y contexto de 256K de los modelos pequeños Qwen3.5.
+- **Ollama. (2026). "Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) -- Etiquetas, tamaños de descarga (E2B 4,6-7,5 GB, E4B 6,6-9,5 GB, 12B 7,7-8,0 GB) y ventanas de contexto de Gemma 4.
+- **Alibaba Qwen Team. (2026). "Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Nota de lanzamiento de Qwen4-35B-A3B (4 de diciembre de 2026); tamaños en la [página de Qwen4 en Ollama](https://ollama.com/library/qwen4).
+- Llama 3.2 3B = 2,5 GB RAM, 25-45 tok/s. Phi-4 Mini = 2,5 GB. Gemma 4 E2B = ~5 GB, 40-60 tok/s. Se añaden Llama 3.1 8B y Qwen3 8B. Tabla de comparación completa y comandos de Ollama.
+- Presentación interactiva de 14 diapositivas: 5 mejores modelos LLM locales para principiantes en 2026 -- Llama 3.2 3B (2,5 GB RAM), Phi-4 Mini (2,5 GB), Gemma 4 E2B (~5 GB), Llama 3.1 8B (5,5 GB), Qwen3 8B (5,2 GB). Cubre tabla de comparación de modelos, guía de decisión por RAM, cumplimiento region
+- ~5 GB RAM. 40-60 tok/s CPU. Contexto de 128K. Entre los modelos 2B más rápidos. ollama run gemma4:e2b
+- 5,5 GB RAM. 10-18 tok/s CPU. Contexto de 128K. 72% HumanEval. Mejor todoterreno 7B/8B. ollama run llama3.1:8b
+- Llama 3.2 3B para la mayoría de usuarios -- funciona en cualquier máquina con 4 GB de RAM, se descarga en menos de 5 minutos y produce una salida con buen seguimiento de instrucciones. Con 8 GB de RAM, Qwen3 8B ofrece mejor rendimiento en codificación y multilingüe. Para la RAM más baja posible, usa
+- Llama 3.2 1B es el modelo de 1B recomendado -- descarga de ~1,3 GB, funciona con 2 GB de RAM o menos mediante `ollama run llama3.2:1b`. Es útil para resúmenes básicos y preguntas y respuestas cortas, pero notablemente más débil que los modelos de 3B+ en razonamiento de varios pasos. Úsalo solo cuand
+- No -- Mistral Small 3.2 es un modelo de 24B de parámetros que necesita aproximadamente 14 GB o más de RAM/VRAM, muy por encima del rango de 4-8 GB para principiantes de esta página. Es un modelo diferente y más grande que el "Mistral 7B" de 7B que antes se recomendaba aquí. Si tienes 8 GB de RAM, em
+- Con una conexión de 100 Mbps: Llama 3.2 1B (1,3 GB) ~2 minutos. Gemma 4 E2B (4,6 GB) ~6 minutos. Llama 3.2 3B (2 GB) ~3 minutos. Phi-4 Mini (2,5 GB) ~3 minutos. Llama 3.1 8B (~5 GB) y Qwen3 8B (~5,2 GB) ~6-7 minutos cada uno. Los modelos se almacenan en caché tras la primera descarga -- las ejecucio
+- ¿Hay un modelo Qwen más reciente que los comparados aquí?
+- Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B.
+- ¿Qué LLM locales pequeños más recientes pueden probar los principiantes (Qwen3.5, Gemma 4)?
+- Qwen3.5 está en la biblioteca de Ollama con etiquetas de 0,8B, 2B, 4B y 9B (descargas de unos 1,2-1,3, 2,7-3,1, 3,3-4,0 y 6,6-7,6 GB, contexto de 256K); Gemma 4 está en E2B, E4B y 12B (4,6-7,5, 6,6-9,5 y 7,7-8,0 GB, contexto de 128K-256K). Por tamaño de archivo, `ollama run qwen3.5:2b` encaja en equ
+- ¿Cuánto ocupa cada modelo Gemma 4 en Ollama y cuál debería elegir un principiante?
+- Ollama indica Gemma 4 E2B con 4,6-7,5 GB, E4B con 6,6-9,5 GB, 12B con 7,7-8,0 GB, 26B con 16-19 GB y 31B con 19-20 GB, según la cuantización. Con 8 GB de RAM puedes probar E2B (`ollama run gemma4:e2b`); los tamaños 26B y 31B, con descargas de 16 GB o más, superan con mucho el rango de 4-8 GB de esta
+- ¿Son Qwen3.8 27B y Qwen4-35B-A3B buenos primeros modelos?
+- No. Ollama indica Qwen3.8 27B con 18 GB y Qwen4-35B-A3B con 36-37 GB (contexto de 1M, Apache 2.0 en Hugging Face), varias veces el rango de 4-8 GB de RAM de esta página. Empieza con un modelo de la tabla anterior y consulta la [guía de hardware](/es/local-llms/local-llm-hardware-guide) antes de pasa
+- 2 GB de RAM o menos: ollama run llama3.2:1b. Menos de 4 GB de RAM: ollama run qwen3.5:2b. 8 GB de RAM, primer modelo: ollama run llama3.2:3b. 4-6 GB con enfoque en razonamiento: ollama run phi4-mini. 8 GB+ para codificación/multilingüe: ollama run qwen3:8b.
+- مقارنة: ⁨Llama 3.2 3B⁩ (⁨2.5 GB⁩، ⁨25-45 tok/s⁩)، ⁨Phi-4 Mini⁩ (⁨2.5 GB⁩، استدلال قوي)، ⁨Gemma 4 E2B⁩ (⁨~5 GB⁩، من الخيارات الأسرع). ⁨5⁩ نماذج ⁨LLM⁩ محلية للمبتدئين حسب ⁨RAM⁩ + السرعة ⁨2026⁩.
+- نماذج صغيرة أحدث تستحق التجربة
+- **هذا كل شيء.** دون إعداد يدوي، دون حاجة إلى GPU. إذا كان لديك 8 GB+ من RAM، فأنت جاهز. إذا كان لديك 4-6 GB، فإن `ollama run qwen3.5:2b` خيار أحدث وأخف (تنزيل 2.7-3.1 GB وفق مكتبة Ollama)، أما `ollama run llama3.2:1b` فهو أخف (~1.3 GB).
+- يناسب Gemma 4 E2B الأجهزة ذات 8 GB من RAM أو أكثر عندما تكون سرعة الاستجابة هي الأهم، أو كنموذج اختبار للتحقق من إعداد LLM المحلي لديك. حجم تنزيله في Ollama هو 4.6 GB بصيغة Q4_K_M (تذكر المكتبة 4.6-7.5 GB بحسب الإصدار)، لذا على الأجهزة ذات 4 GB اختر Llama 3.2 3B (2 GB) أو Llama 3.2 1B.
+- خمسة نماذج LLM محلية للمبتدئين مقارنة حسب RAM وسرعة الاستدلال على CPU ونافذة السياق وحالة الاستخدام -- المواصفات وفق بطاقات النماذج ومكتبة Ollama؛ السرعات تقديرات تقريبية وليست قياسات من PromptQuorum. Llama 3.2 3B هو النموذج الأول الموصى به؛ Gemma 4 E2B هو من الخيارات الأسرع بذاكرة ~5 GB من RAM.
+- ما النماذج الصغيرة الأحدث التي يمكن للمبتدئين تجربتها؟
+- **تتوفر الآن في مكتبة Ollama نماذج صغيرة أحدث: Qwen3.5 (بأحجام 0.8B و2B و4B و9B) وGemma 4 (بأحجام E2B وE4B و12B).** الأحجام ونوافذ السياق أدناه مأخوذة من صفحات مكتبة Ollama؛ لم تختبر PromptQuorum هذه النماذج، لذا اعتبرها خيارات للتجربة وليست ترتيباً.
+- تشمل نطاقات الأحجام في Ollama متغيرات التكميم لكل وسم، لذا راجع صفحة الوسم قبل التنزيل. تُرخَّص Qwen3.5 بموجب Apache 2.0 على Hugging Face، وتذكر صفحة Gemma 4 في المكتبة رخصة Apache أيضاً.
+- **ليست للمبتدئين:** نموذج Qwen3.8 27B (18 GB على Ollama) وQwen4-35B-A3B (36-37 GB، سياق 1M، صدر في 4 ديسمبر 2026 وفق [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4)) أكبر بعدة أضعاف من نطاق 4-8 GB من RAM في هذه الصفحة. راجع [دليل العتاد](/ar/local-llms/local-llm-hardware-guide) لمعرفة الفئة ا
+- Qwen4-35B-A3B (ليس للمبتدئين)
+- **4 GB من RAM أو أقل**: `ollama run llama3.2:3b` (تنزيل 2 GB) أو `ollama run qwen3.5:2b` (تنزيل 2.7-3.1 GB، سياق 256K؛ لم تختبره PromptQuorum). جودة مقبولة للمهام الأساسية.
+- **8 GB من RAM، استخدام جدي**: `ollama run llama3.1:8b` أو `ollama run qwen3:8b` -- خطوة إلى الأمام للمستندات الطويلة والتعليمات المعقدة.
+- **مهام البرمجة أساساً**: `ollama run llama3.1:8b` -- أعلى رقم HumanEval في هذه القائمة (72%)؛ ولنموذج برمجة مخصص جرّب `ollama run qwen2.5-coder:7b`.
+- **اختيار Mistral 7B كنموذج 7B افتراضي:** كان معيار المجتمع في 2023-2024 (7B، تنزيل ~4.1 GB، `ollama run mistral`) لكن النماذج الأحدث مثل Qwen3 8B (البرمجة) وLlama 3.1 8B (الاستدلال بالإنجليزية) تسجّل عموماً نتائج أعلى في المعايير المنشورة بنفس متطلب RAM. إذا كان دليل أو أداة يستخدم `ollama run mistr
+- Llama 3.2 3B لمعظم المستخدمين -- يعمل على أي جهاز بذاكرة 4 GB من RAM، ويُنزَّل في أقل من 5 دقائق، وينتج مخرجات باتباع جيد للتعليمات. بذاكرة 8 GB من RAM، يوفر Qwen3 8B أداءً أفضل في البرمجة وتعدد اللغات. لأقل RAM ممكنة، استخدم Llama 3.2 1B بذاكرة 2 GB أو أقل؛ أما Gemma 4 E2B فأكبر مما يوحي اسمه (تنزي
+- باتصال 100 Mbps: Llama 3.2 1B (1.3 GB) ~دقيقتان. Gemma 4 E2B (4.6 GB) ~6 دقائق. Llama 3.2 3B (2 GB) ~3 دقائق. Phi-4 Mini (2.5 GB) ~3 دقائق. Llama 3.1 8B (~5 GB) وQwen3 8B (~5.2 GB) ~6-7 دقائق لكل منهما. تُخزَّن النماذج مؤقتاً بعد التنزيل الأول -- تبدأ عمليات التشغيل اللاحقة خلال ثوانٍ.
+- ما النماذج المحلية الصغيرة الأحدث التي يمكن للمبتدئين تجربتها (Qwen3.5 وGemma 4)؟
+- تتوفر Qwen3.5 في مكتبة Ollama بوسوم 0.8B و2B و4B و9B (تنزيلات بنحو 1.2-1.3 و2.7-3.1 و3.3-4.0 و6.6-7.6 GB، وسياق 256K)، وتتوفر Gemma 4 بأحجام E2B وE4B و12B (4.6-7.5 و6.6-9.5 و7.7-8.0 GB، وسياق 128K-256K). بحسب حجم الملف، يناسب `ollama run qwen3.5:2b` الأجهزة ذات 4 GB من RAM، ويناسب `ollama run qwen3.
+- ما حجم كل نموذج Gemma 4 في Ollama، وأيها يختار المبتدئ؟
+- تذكر Ollama أن Gemma 4 E2B بحجم 4.6-7.5 GB، وE4B بحجم 6.6-9.5 GB، و12B بحجم 7.7-8.0 GB، و26B بحجم 16-19 GB، و31B بحجم 19-20 GB، بحسب التكميم. مع 8 GB من RAM يمكن للمبتدئ تجربة E2B (`ollama run gemma4:e2b`)؛ أما الحجمان 26B و31B بتنزيلات تبلغ 16 GB أو أكثر فيتجاوزان بكثير نطاق 4-8 GB في هذه الصفحة. ل
+- هل يصلح Qwen3.8 27B وQwen4-35B-A3B كنموذجين أولين؟
+- لا. تذكر Ollama أن Qwen3.8 27B بحجم 18 GB وأن Qwen4-35B-A3B بحجم 36-37 GB (سياق 1M، رخصة Apache 2.0 على Hugging Face)، أي أكبر بعدة أضعاف من نطاق 4-8 GB من RAM في هذه الصفحة. ابدأ بنموذج من الجدول أعلاه وراجع [دليل العتاد](/ar/local-llms/local-llm-hardware-guide) قبل الانتقال إلى هذه الأحجام.
+- **Ollama. (2026). "Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) -- الوسوم وأحجام التنزيل وسياق 256K لنماذج Qwen3.5 الصغيرة.
+- **Ollama. (2026). "Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) -- الوسوم وأحجام التنزيل (E2B 4.6-7.5 GB وE4B 6.6-9.5 GB و12B 7.7-8.0 GB) ونوافذ السياق لـ Gemma 4.
+- **Alibaba Qwen Team. (2026). "Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- ملاحظة إصدار Qwen4-35B-A3B (4 ديسمبر 2026)؛ الأحجام في [صفحة Qwen4 على Ollama](https://ollama.com/library/qwen4).
+- Llama 3.2 3B = 2.5 GB RAM، 25-45 tok/s. Phi-4 Mini = 2.5 GB. Gemma 4 E2B = ~5 GB، 40-60 tok/s. Llama 3.1 8B = 5.5 GB، 72% HumanEval. Qwen3 8B = 5.2 GB. جدول مقارنة كامل وأوامر Ollama.
+- عرض تقديمي تفاعلي من 14 شريحة: أفضل 5 نماذج LLM محلية للمبتدئين في 2026 -- Llama 3.2 3B (2.5 GB RAM)، Phi-4 Mini (2.5 GB)، Gemma 4 E2B (~5 GB)، Llama 3.1 8B (5.5 GB)، Qwen3 8B (5.2 GB). يغطي جدول مقارنة النماذج، ودليل القرار حسب RAM، والامتثال الإقليمي (الاتحاد الأوروبي/اليابان/الصين/كوريا)، والأخطا
+- ~5 GB RAM. 40-60 tok/s CPU. سياق 128K. من النماذج الأسرع بحجم 2B. ollama run gemma4:e2b
+- 5.5 GB RAM. 10-18 tok/s CPU. سياق 128K. 72% HumanEval. أفضل نموذج 7B/8B متعدد الاستخدامات. ollama run llama3.1:8b
+- Llama 3.2 3B لمعظم المستخدمين -- يعمل على أي جهاز بذاكرة 4 GB من RAM، ويُنزَّل في أقل من 5 دقائق، وينتج مخرجات باتباع جيد للتعليمات. بذاكرة 8 GB من RAM، يوفر Qwen3 8B أداءً أفضل في البرمجة وتعدد اللغات. لأقل RAM ممكنة، استخدم Llama 3.2 1B بذاكرة 2 GB أو أقل؛ أما Gemma 4 E2B فأكبر مما يوحي اسمه (تنزي
+- لا -- Mistral Small 3.2 نموذج بحجم 24 مليار معامل يحتاج إلى نحو 14 GB أو أكثر من RAM/VRAM، وهو أعلى بكثير من نطاق 4-8 GB الخاص بالمبتدئين في هذه الصفحة. إنه نموذج مختلف وأكبر من "Mistral 7B" بحجم 7B الذي كان يُوصى به هنا سابقاً. إذا كان لديك 8 GB من RAM، ابدأ بـ Llama 3.1 8B أو Qwen3 8B بدلاً من ذلك
+- باتصال 100 Mbps: Llama 3.2 1B (1.3 GB) ~دقيقتان. Gemma 4 E2B (4.6 GB) ~6 دقائق. Llama 3.2 3B (2 GB) ~3 دقائق. Phi-4 Mini (2.5 GB) ~3 دقائق. Llama 3.1 8B (~5 GB) وQwen3 8B (~5.2 GB) ~6-7 دقائق لكل منهما. تُخزَّن النماذج مؤقتاً بعد التنزيل الأول -- تبدأ عمليات التشغيل اللاحقة خلال ثوانٍ.
+- هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟
+- نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B.
+- ما النماذج المحلية الصغيرة الأحدث التي يمكن للمبتدئين تجربتها (Qwen3.5 وGemma 4)؟
+- تتوفر Qwen3.5 في مكتبة Ollama بوسوم 0.8B و2B و4B و9B (تنزيلات بنحو 1.2-1.3 و2.7-3.1 و3.3-4.0 و6.6-7.6 GB، وسياق 256K)، وتتوفر Gemma 4 بأحجام E2B وE4B و12B (4.6-7.5 و6.6-9.5 و7.7-8.0 GB، وسياق 128K-256K). بحسب حجم الملف، يناسب `ollama run qwen3.5:2b` الأجهزة ذات 4 GB من RAM، ويناسب `ollama run qwen3.
+- ما حجم كل نموذج Gemma 4 في Ollama، وأيها يختار المبتدئ؟
+- تذكر Ollama أن Gemma 4 E2B بحجم 4.6-7.5 GB، وE4B بحجم 6.6-9.5 GB، و12B بحجم 7.7-8.0 GB، و26B بحجم 16-19 GB، و31B بحجم 19-20 GB، بحسب التكميم. مع 8 GB من RAM يمكن للمبتدئ تجربة E2B (`ollama run gemma4:e2b`)؛ أما الحجمان 26B و31B بتنزيلات تبلغ 16 GB أو أكثر فيتجاوزان بكثير نطاق 4-8 GB في هذه الصفحة. ل
+- هل يصلح Qwen3.8 27B وQwen4-35B-A3B كنموذجين أولين؟
+- لا. تذكر Ollama أن Qwen3.8 27B بحجم 18 GB وأن Qwen4-35B-A3B بحجم 36-37 GB (سياق 1M، رخصة Apache 2.0 على Hugging Face)، أي أكبر بعدة أضعاف من نطاق 4-8 GB من RAM في هذه الصفحة. ابدأ بنموذج من الجدول أعلاه وراجع [دليل العتاد](/ar/local-llms/local-llm-hardware-guide) قبل الانتقال إلى هذه الأحجام.
+- 2 GB من RAM أو أقل: ollama run llama3.2:1b. أقل من 4 GB من RAM: ollama run qwen3.5:2b. 8 GB من RAM، النموذج الأول: ollama run llama3.2:3b. 4-6 GB مع تركيز على الاستدلال: ollama run phi4-mini. 8 GB+ للبرمجة/تعدد اللغات: ollama run qwen3:8b.
+- #2 Phi-4 Mini -- Melhor para pouca RAM
+- #3 Gemma 4 E2B -- Entre os modelos 2B mais rápidos
+- #4 Llama 3.1 8B -- Melhor 7B/8B completo
+- #5 Qwen3 8B -- Melhor para uso multilíngue
+- Tabela comparativa completa
+- Modelos pequenos mais recentes para testar
+- #which-model-to-start-with
+- **Só isso.** Sem configuração manual, sem GPU necessária. Se você tem 8 GB+ de RAM, está pronto. Se tem 4-6 GB, `ollama run qwen3.5:2b` é uma opção mais nova e leve (download de 2,7-3,1 GB segundo a biblioteca do Ollama); `ollama run llama3.2:1b` é ainda mais leve (~1,3 GB).
+- Checklist para iniciantes: o local é adequado para você?
+- Antes de baixar seu primeiro modelo, responda a estas três perguntas:
+- 1. **Você tem 8 GB ou mais de RAM?** (Se não, as APIs em nuvem são mais rápidas para começar.)
+- 2. **Você precisa manter seus dados privados?** (Se não, as APIs em nuvem oferecem melhor qualidade.)
+- 3. **Você tolera 20-40 minutos de configuração?** (Se não, as APIs em nuvem ficam prontas em 5 minutos.)
+- Se você respondeu "não" a duas ou mais perguntas, **[leia a comparação completa entre local e nuvem](https://www.promptquorum.com/pt/local-llms/local-llm-limitations)** para ver se uma API em nuvem combina mais com o seu hardware e prazo. Iniciantes costumam achar que LLMs locais são sempre melhores
+- Para a maioria dos iniciantes, os **modelos de 7B com quantização Q4_K_M** oferecem o melhor equilíbrio entre qualidade, velocidade e uso de RAM em máquinas com 8 GB ou mais. Em máquinas com 4-6 GB de RAM, os modelos de 3B são o teto prático.
+- /images/best-beginner-local-llm-models-3b-vs-7b-hero-pt.webp
+- Equilíbrio entre parâmetros 3B e 7B -- modelos de 3B usam 2-3 GB de RAM a 25-60 tok/s; modelos de 7B usam 4,5-5 GB de RAM a 10-20 tok/s, com qualidade significativamente melhor em raciocínio complexo e documentos longos.
+- Velocidade na CPU (laptop de 8 núcleos)
+- #2 Microsoft Phi-4 Mini 3.8B -- Melhor para pouca RAM
+- **O Phi-4 Mini é o modelo compacto da Microsoft otimizado para tarefas de raciocínio e codificação em pequena escala.** Ele atinge 68% no MMLU e 70% no HumanEval -- pontuações que superam muitos modelos de 7B de 2024 -- graças ao treinamento com dados sintéticos de alta qualidade focados em resoluçã
+- É o modelo recomendado para máquinas com 4-6 GB de RAM em que a qualidade importa. O Phi-4 Mini usa 2,5 GB de RAM (contra 3 GB do Phi-3.5 Mini), o que o torna mais acessível em máquinas de 4 GB.
+- Velocidade na CPU (laptop de 8 núcleos)
+- #3 Google Gemma 4 E2B -- Entre os modelos 2B mais rápidos
+- **O Gemma 4 E2B é o modelo 2B atualizado do Google e uma das opções mais rápidas para inferência apenas em CPU.** Ele gera cerca de 40-60 tokens/s em uma CPU de laptop intermediária (estimativa aproximada, não uma medição da PromptQuorum; varia conforme o hardware). Em relação a gerações anteriores,
+- O Gemma 4 E2B é indicado para máquinas com 8 GB de RAM ou mais quando a velocidade de resposta é o mais importante, ou como modelo de teste para conferir sua configuração local. O download no Ollama é de 4,6 GB em Q4_K_M (a biblioteca lista 4,6-7,5 GB conforme a variante); em máquinas de 4 GB, prefi
+- Velocidade na CPU (laptop de 8 núcleos)
+- #4 Meta Llama 3.1 8B -- Melhor 7B/8B completo
+- **O Meta Llama 3.1 8B é o modelo generalista de referência neste tamanho, com 72% no HumanEval e raciocínio em inglês sólido.** Ele substitui o Mistral 7B como a escolha 7B/8B desta lista -- o Mistral 7B foi o padrão da comunidade em 2023-2024, mas modelos mais novos têm pontuações maiores em benchm
+- Em máquinas com 8 GB de RAM, o Llama 3.1 8B é um passo natural depois dos modelos de 3B. Ele lida com textos mais longos, instruções mais complexas e conversas de várias etapas com mais confiabilidade que qualquer modelo de 3B, com janela de contexto de 128K.
+- Velocidade na CPU (laptop de 8 núcleos)
+- #5 Qwen3 8B -- Melhor para uso multilíngue
+- **O Qwen3 8B (8,2B de parâmetros) obtém 57,3% no HumanEval, iguala ou supera o Llama 3.1 8B no MMLU e oferece suporte nativo a mais de 29 idiomas, incluindo português, chinês, japonês, coreano e árabe.** É a opção recomendada para fluxos de trabalho em outros idiomas além do inglês ou uso intenso de
+- O Qwen3 8B usa janela de contexto de 32K (ampliável para 131K com YaRN) e suporta saída estruturada em modo JSON, além de um "modo de raciocínio" opcional para tarefas mais difíceis (mais lento, porém mais preciso). Para conversar, use sempre a versão instruct. Veja a [comparação de benchmarks Qwen 
+- 32K tokens (131K com YaRN)
+- Velocidade na CPU (laptop de 8 núcleos)
+- 10-18 tok/s (sem modo de raciocínio)
+- Qual modelo vence em RAM, velocidade e janela de contexto?
+- Uso geral, primeiro modelo
+- Raciocínio, código, pouca RAM
+- /images/best-beginner-local-llm-models-comparison-table-hero-pt.webp
+- Cinco modelos LLM locais para iniciantes comparados por RAM, velocidade de inferência em CPU, janela de contexto e caso de uso -- dados conforme as fichas dos modelos e a biblioteca do Ollama; as velocidades são estimativas aproximadas, não medições da PromptQuorum. O Llama 3.2 3B é o primeiro model
+- Quais modelos pequenos mais recentes iniciantes podem testar?
+- **A biblioteca do Ollama já tem modelos pequenos mais recentes: Qwen3.5 (0,8B, 2B, 4B, 9B) e Gemma 4 (E2B, E4B, 12B).** Os tamanhos e as janelas de contexto abaixo vêm das páginas da biblioteca do Ollama; a PromptQuorum não testou esses modelos, então trate-os como opções para experimentar, não como
+- As faixas de tamanho do Ollama abrangem as variantes de quantização de cada tag, então confira a página da tag antes de baixar. O Qwen3.5 tem licença Apache 2.0 no Hugging Face; a página do Gemma 4 na biblioteca também indica a Apache License.
+- **Não são para iniciantes:** Qwen3.8 27B (18 GB no Ollama) e Qwen4-35B-A3B (36-37 GB, contexto de 1M, lançado em 4 de dezembro de 2026 segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4)) são várias vezes maiores que a faixa de 4-8 GB de RAM desta página. Veja o [guia de hardwa
+- Qwen4-35B-A3B (não é para iniciantes)
+- which-model-to-start-with
+- Com qual modelo você deve começar?
+- **2 GB de RAM (máquinas muito modestas)**: `ollama run llama3.2:1b` -- a menor opção utilizável, download de ~1,3 GB. A qualidade é nitidamente inferior à dos modelos 3B+, mas roda em hardware antigo ou limitado.
+- **4 GB de RAM ou menos**: `ollama run llama3.2:3b` (download de 2 GB) ou `ollama run qwen3.5:2b` (download de 2,7-3,1 GB, contexto de 256K; a PromptQuorum não testou). Qualidade aceitável para tarefas básicas.
+- **8 GB de RAM, primeiro modelo**: `ollama run llama3.2:3b` -- o melhor equilíbrio entre qualidade e RAM para uma primeira experiência.
+- **4-6 GB de RAM, raciocínio/código**: `ollama run phi4-mini` -- 68% MMLU, 70% HumanEval com apenas 2,5 GB de RAM. Melhor que o Llama 3.2 3B em tarefas estruturadas.
+- **8 GB de RAM, uso sério**: `ollama run llama3.1:8b` ou `ollama run qwen3:8b` -- um passo adiante para documentos longos e instruções complexas.
+- **Principalmente código**: `ollama run llama3.1:8b` -- o maior HumanEval desta lista (72%); para um modelo de código dedicado, teste `ollama run qwen2.5-coder:7b`.
+- **Outro idioma além do inglês**: `ollama run qwen3:8b` -- suporte nativo a mais de 29 idiomas, sem tradução intermediária.
+- Como baixar e executar esses modelos?
+- **Os cinco modelos se instalam com um único comando do Ollama -- sem configuração manual.** Veja [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) e depois [Rode seu primeiro LLM local](/pt/local-llms/run-first-local-llm) para um passo a passo da primeira execução. Em laptops com pouca 
+- Com o primeiro modelo funcionando, o próximo passo é aprender a escrever bons prompts. Comece pelos [fundamentos de prompt engineering](https://www.promptquorum.com/pt/prompt-engineering) -- 16 guias sobre os blocos básicos de todo prompt, da temperatura ao formato de saída.
+- **Escolher o Mistral 7B como modelo 7B padrão:** ele foi o padrão da comunidade em 2023-2024 (~4,1 GB de download, `ollama run mistral`), mas modelos mais novos como o Qwen3 8B (código) e o Llama 3.1 8B (raciocínio em inglês) costumam pontuar mais em benchmarks publicados com a mesma exigência de RA
+- **Baixar um modelo sem verificar a RAM disponível:** se o modelo ultrapassar a RAM, o Ollama recorre à inferência lenta em CPU com troca para o disco -- às vezes abaixo de 1 tok/s. Execute `free -h` (Linux/macOS) ou confira o Gerenciador de Tarefas (Windows) antes de baixar modelos acima de 7B.
+- Qual é a RAM mínima para rodar um LLM local?
+- O mínimo prático para respostas úteis é 4 GB de RAM com um modelo de 3B em quantização Q4_K_M. Com 2 GB ou menos, o Llama 3.2 1B é a menor opção utilizável, mas a qualidade cai bastante. Com 8 GB de RAM você usa modelos de 7-8B, que entregam resultados claramente melhores em tarefas complexas.
+- Como executo esses modelos com o Ollama?
+- Instale o Ollama em ollama.com e rode `ollama run llama3.2:3b` para o modelo recomendado a iniciantes. O Ollama baixa o modelo na primeira execução. Os cinco modelos listados aqui estão na biblioteca do Ollama.
+- O Llama 3.2 3B é bom o suficiente para tarefas do dia a dia?
+- Sim para resumos, perguntas simples, explicação básica de código e conversa. Não para raciocínio em várias etapas, código complexo e textos estruturados longos; para isso, use o Llama 3.1 8B ou o Qwen3 8B com 8 GB de RAM.
+- Qual é a diferença entre modelos de 3B e 7B?
+- Um modelo de 7B responde visivelmente melhor a instruções complexas e raciocínio. Um modelo de 3B usa cerca de metade da RAM e é 2-3 vezes mais rápido. Na prática, a RAM decide: 3B em máquinas de 4-6 GB, 7B em máquinas de 8 GB.
+- Qual modelo é melhor para programação?
+- O Llama 3.1 8B tem o maior HumanEval dos cinco modelos desta lista (72%, contra 70% do Phi-4 Mini 3.8B e 57,3% do Qwen3 8B); o Qwen3 8B é a escolha para uso multilíngue. Para um modelo de código dedicado, teste `ollama run qwen2.5-coder:7b`. Com 4-6 GB de RAM, o Phi-4 Mini 3.8B tem o maior HumanEval
+- Quanto tempo leva para baixar esses modelos?
+- Em uma conexão de 100 Mbps: Llama 3.2 1B (1,3 GB) cerca de 2 minutos; Gemma 4 E2B (4,6 GB) cerca de 6 minutos; Llama 3.2 3B (2 GB) cerca de 3 minutos; Phi-4 Mini (2,5 GB) cerca de 3 minutos; Llama 3.1 8B (~5 GB) e Qwen3 8B (~5,2 GB) cerca de 6-7 minutos cada. Depois do primeiro download, eles ficam 
+- Posso rodar vários modelos na mesma máquina?
+- Sim. Os cinco podem ficar no disco ao mesmo tempo; reserve cerca de 20 GB. O Ollama carrega um modelo por vez e o descarrega após 5 minutos de inatividade.
+- Quais LLMs locais pequenos mais recentes iniciantes podem testar (Qwen3.5, Gemma 4)?
+- O Qwen3.5 está na biblioteca do Ollama com tags de 0,8B, 2B, 4B e 9B (downloads de cerca de 1,2-1,3, 2,7-3,1, 3,3-4,0 e 6,6-7,6 GB, contexto de 256K); o Gemma 4 está em E2B, E4B e 12B (4,6-7,5, 6,6-9,5 e 7,7-8,0 GB, contexto de 128K-256K). Pelo tamanho do arquivo, `ollama run qwen3.5:2b` cabe em máq
+- Qual o tamanho de cada modelo Gemma 4 no Ollama e qual um iniciante deve escolher?
+- O Ollama lista o Gemma 4 E2B com 4,6-7,5 GB, o E4B com 6,6-9,5 GB, o 12B com 7,7-8,0 GB, o 26B com 16-19 GB e o 31B com 19-20 GB, conforme a quantização. Com 8 GB de RAM, você pode testar o E2B (`ollama run gemma4:e2b`); os tamanhos 26B e 31B, com downloads de 16 GB ou mais, ficam bem acima da faixa
+- Qwen3.8 27B e Qwen4-35B-A3B são bons primeiros modelos?
+- Não. O Ollama lista o Qwen3.8 27B com 18 GB e o Qwen4-35B-A3B com 36-37 GB (contexto de 1M, Apache 2.0 no Hugging Face), várias vezes a faixa de 4-8 GB de RAM desta página. Comece com um modelo da tabela acima e consulte o [guia de hardware](/pt/local-llms/local-llm-hardware-guide) antes de passar p
+- [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Instalação e primeiro download de modelo
+- [Rode seu primeiro LLM local](/pt/local-llms/run-first-local-llm) -- Primeiros passos após a instalação
+- [Como rodar LLMs locais em um laptop](/pt/local-llms/local-llm-on-laptop) -- RAM e temperatura
+- [Solução de problemas em LLM local](/pt/local-llms/troubleshooting-local-llm-setup) -- Depuração de problemas comuns
+- [Qwen vs Llama vs Mistral](/pt/local-llms/qwen-vs-llama-vs-mistral) -- comparação de benchmarks das três famílias
+- [Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) -- Requisitos de GPU e RAM
+- [Guia de implantação local do Qwen (2026)](/pt/local-llms/qwen-local-deployment-guide-2026) -- Qwen3 8B com um comando no Ollama
+- [Melhores alternativas de código aberto ao ChatGPT Plus](/pt/prompt-bites/best-open-source-alternatives-to-chatgpt-plus) -- Interfaces sem código
+- [Melhores modelos 7B para hardware de consumo](/pt/local-llms/best-7b-models-consumer-hardware) -- melhores modelos 7B para hardware de consumo
+- **Meta AI. (2024). "Llama 3.2 Model Card."** [llama.meta.com/](https://llama.meta.com/) -- Especificações e benchmarks oficiais dos modelos Llama 3.2 3B e 1B.
+- **Microsoft. (2025). "Phi-4 Mini Technical Report."** [huggingface.co/microsoft/Phi-4-mini-instruct](https://huggingface.co/microsoft/Phi-4-mini-instruct) -- Dados de benchmark do Phi-4 Mini (68% MMLU, 70% HumanEval).
+- **Google DeepMind. (2025). "Gemma Documentation."** [ai.google.dev/gemma/docs/core](https://ai.google.dev/gemma/docs/core) -- Especificações e desempenho do Gemma 4 E2B, incluindo a janela de contexto de 128K.
+- **Ollama. (2026). "Ollama Model Library."** [ollama.com/library](https://ollama.com/library) -- Fonte de referência para tags de modelos, tamanhos e comandos.
+- **Mistral AI. (2024). "Mistral 7B Release Notes."** [mistral.ai/news/announcing-mistral-7b/](https://mistral.ai/news/announcing-mistral-7b/) -- Especificações e licença Apache 2.0 do modelo 7B citado em Erros comuns.
+- **Alibaba Qwen Team. (2025). "Qwen3 Technical Report." arXiv:2505.09388.** [arxiv.org/abs/2505.09388](https://arxiv.org/abs/2505.09388) -- Dados multilíngues e arquitetura do Qwen3 8B.
+- **Meta AI. (2025). "Llama 3.1 Model Card."** [llama.meta.com/](https://llama.meta.com/) -- Especificações e benchmarks oficiais do Llama 3.1 8B.
+- **Ollama. (2026). "Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) -- Tags, tamanhos de download e contexto de 256K dos modelos pequenos Qwen3.5.
+- **Ollama. (2026). "Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) -- Tags, tamanhos de download (E2B 4,6-7,5 GB, E4B 6,6-9,5 GB, 12B 7,7-8,0 GB) e janelas de contexto do Gemma 4.
+- **Alibaba Qwen Team. (2026). "Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Nota de lançamento do Qwen4-35B-A3B (4 de dezembro de 2026); tamanhos na [página do Qwen4 no Ollama](https://ollama.com/library/qwen4).
+- ~5 GB RAM. 40-60 tok/s CPU. Contexto de 128K. Entre os modelos 2B mais rápidos. ollama run gemma4:e2b
+- 5,5 GB RAM. 10-18 tok/s CPU. Contexto de 128K. 72% HumanEval. Melhor 7B/8B completo. ollama run llama3.1:8b
+- Qual é o melhor LLM local para iniciantes em 2026?
+- Llama 3.2 3B é o melhor ponto de partida para a maioria: roda com 4 GB de RAM, baixa em menos de 5 minutos e produz boa qualidade para seu tamanho. Se você precisa de melhor suporte em português, use Qwen3 8B (requer 8 GB de RAM).
+- Preciso de uma GPU para rodar LLMs locais?
+- Não. Todos os modelos desta lista rodam apenas com CPU. Uma GPU pode acelerar a inferência, mas não é obrigatória para começar.
+- O Qwen3 8B funciona bem em português?
+- Sim. Qwen3 8B tem suporte nativo para português como parte do seu treinamento em mais de 29 idiomas. É uma boa opção da lista para usuários brasileiros que precisam de suporte em português.
+- Como rodar LLMs locais com privacidade de dados para conformidade com a LGPD?
+- Qualquer modelo desta lista roda na sua própria máquina, então os prompts não são enviados a uma API em nuvem; o Ollama ainda pode acessar a rede para baixar modelos e verificar atualizações, a menos que você desative isso. Isso pode apoiar o tratamento de dados sob a LGPD (Lei nº 13.709/2018), mas 
+- O Mistral Small 3.2 é um bom LLM local para iniciantes?
+- Não -- o Mistral Small 3.2 é um modelo de 24 bilhões de parâmetros que exige aproximadamente 14 GB ou mais de RAM/VRAM, muito acima da faixa de 4-8 GB para iniciantes desta página. É um modelo diferente e maior do que o antigo "Mistral 7B" de 7B, que já foi recomendado aqui. Se você tem 8 GB de RAM,
+- Qual é o melhor LLM local de 1B de parâmetros?
+- Llama 3.2 1B é o modelo de 1B recomendado -- download de ~1,3 GB, roda com 2 GB de RAM ou menos via `ollama run llama3.2:1b`. É utilizável para resumos básicos e perguntas curtas, mas perceptivelmente mais fraco que modelos 3B+ em raciocínio de múltiplas etapas. Use-o apenas quando o hardware realme
+- Existe um modelo Qwen mais novo do que os comparados aqui?
+- Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B.
+- Qual é a RAM mínima para rodar um LLM local?
+- O mínimo prático para respostas úteis é 4 GB de RAM com um modelo de 3B em quantização Q4_K_M. Com 2 GB ou menos, o Llama 3.2 1B é a menor opção utilizável, mas a qualidade cai bastante. Com 8 GB de RAM você usa modelos de 7-8B, que entregam resultados claramente melhores em tarefas complexas.
+- Como executo esses modelos com o Ollama?
+- Instale o Ollama em ollama.com e rode `ollama run llama3.2:3b` para o modelo recomendado a iniciantes. O Ollama baixa o modelo na primeira execução. Os cinco modelos listados aqui estão na biblioteca do Ollama.
+- O Llama 3.2 3B é bom o suficiente para tarefas do dia a dia?
+- Sim para resumos, perguntas simples, explicação básica de código e conversa. Não para raciocínio em várias etapas, código complexo e textos estruturados longos; para isso, use o Llama 3.1 8B ou o Qwen3 8B com 8 GB de RAM.
+- Qual é a diferença entre modelos de 3B e 7B?
+- Um modelo de 7B responde visivelmente melhor a instruções complexas e raciocínio. Um modelo de 3B usa cerca de metade da RAM e é 2-3 vezes mais rápido. Na prática, a RAM decide: 3B em máquinas de 4-6 GB, 7B em máquinas de 8 GB.
+- Qual modelo é melhor para programação?
+- O Llama 3.1 8B tem o maior HumanEval dos cinco modelos desta lista (72%, contra 70% do Phi-4 Mini 3.8B e 57,3% do Qwen3 8B); o Qwen3 8B é a escolha para uso multilíngue. Para um modelo de código dedicado, teste `ollama run qwen2.5-coder:7b`. Com 4-6 GB de RAM, o Phi-4 Mini 3.8B tem o maior HumanEval
+- Quanto tempo leva para baixar esses modelos?
+- Em uma conexão de 100 Mbps: Llama 3.2 1B (1,3 GB) cerca de 2 minutos; Gemma 4 E2B (4,6 GB) cerca de 6 minutos; Llama 3.2 3B (2 GB) cerca de 3 minutos; Phi-4 Mini (2,5 GB) cerca de 3 minutos; Llama 3.1 8B (~5 GB) e Qwen3 8B (~5,2 GB) cerca de 6-7 minutos cada. Depois do primeiro download, eles ficam 
+- Posso rodar vários modelos na mesma máquina?
+- Sim. Os cinco podem ficar no disco ao mesmo tempo; reserve cerca de 20 GB. O Ollama carrega um modelo por vez e o descarrega após 5 minutos de inatividade.
+- Quais LLMs locais pequenos mais recentes iniciantes podem testar (Qwen3.5, Gemma 4)?
+- O Qwen3.5 está na biblioteca do Ollama com tags de 0,8B, 2B, 4B e 9B (downloads de cerca de 1,2-1,3, 2,7-3,1, 3,3-4,0 e 6,6-7,6 GB, contexto de 256K); o Gemma 4 está em E2B, E4B e 12B (4,6-7,5, 6,6-9,5 e 7,7-8,0 GB, contexto de 128K-256K). Pelo tamanho do arquivo, `ollama run qwen3.5:2b` cabe em máq
+- Qual o tamanho de cada modelo Gemma 4 no Ollama e qual um iniciante deve escolher?
+- O Ollama lista o Gemma 4 E2B com 4,6-7,5 GB, o E4B com 6,6-9,5 GB, o 12B com 7,7-8,0 GB, o 26B com 16-19 GB e o 31B com 19-20 GB, conforme a quantização. Com 8 GB de RAM, você pode testar o E2B (`ollama run gemma4:e2b`); os tamanhos 26B e 31B, com downloads de 16 GB ou mais, ficam bem acima da faixa
+- Qwen3.8 27B e Qwen4-35B-A3B são bons primeiros modelos?
+- Não. O Ollama lista o Qwen3.8 27B com 18 GB e o Qwen4-35B-A3B com 36-37 GB (contexto de 1M, Apache 2.0 no Hugging Face), várias vezes a faixa de 4-8 GB de RAM desta página. Comece com um modelo da tabela acima e consulte o [guia de hardware](/pt/local-llms/local-llm-hardware-guide) antes de passar p
+- 2 GB de RAM ou menos: ollama run llama3.2:1b. Menos de 4 GB de RAM: ollama run qwen3.5:2b. 8 GB de RAM, primeiro modelo: ollama run llama3.2:3b. 4-6 GB com foco em raciocínio: ollama run phi4-mini. 8 GB+ para codificação/multilíngue: ollama run qwen3:8b.
+- Die fünf besten lokalen LLM-Modelle für Einsteiger in 2026 sind Meta Llama 3.2 3B, Microsoft Phi-4 Mini, Google Gemma 4 E2B, Meta Llama 3.1 8B und Qwen3 8B. Jedes läuft auf Consumer-Hardware mit 4–8 GB RAM und erzeugt Ausgabequalität, die für alltägliche Aufgaben geeignet ist. Llama 3.2 3B benötigt 
+- 5 Einsteiger-LLMs: Llama 3.2 3B (2,5 GB), Phi-4 Mini (starke Logik), Gemma 4 E2B (~5 GB, unter den schnelleren Optionen), Llama 3.1 8B, Qwen3 8B. Alle mit 4–8 GB RAM, ein Ollama-Befehl.
+- Bewertet: Llama 3.2 3B (2,5 GB, 25-45 Tok/s), Phi-4 Mini (2,5 GB, starkes Reasoning), Gemma 4 E2B (~5 GB, unter den schnelleren Optionen), Llama 3.1 8B, Qwen3 8B. 5 Einsteiger-LLMs 2026.
+- Neuere kleine Modelle zum Ausprobieren
+- **Das war\'s.** Keine manuelle Konfiguration, keine GPU erforderlich. Wenn Sie 8 GB+ RAM haben, können Sie sofort loslegen. Wenn Sie 4–6 GB haben, ist `ollama run qwen3.5:2b` eine neuere, leichtere Option (2,7–3,1 GB Download laut Ollama-Bibliothek); `ollama run llama3.2:1b` ist noch leichter (~1,3 
+- Gemma 4 E2B eignet sich für Maschinen mit 8 GB RAM oder mehr, wenn die Antwortgeschwindigkeit am wichtigsten ist, oder als Testmodell, um die lokale LLM-Einrichtung zu überprüfen. Der Ollama-Download umfasst 4,6 GB bei Q4_K_M (die Bibliothek nennt je nach Variante 4,6–7,5 GB); auf Maschinen mit 4 GB
+- Fünf Einsteiger-LLM-Modelle im Vergleich nach RAM, CPU-Inferenzgeschwindigkeit, Kontextfenster und Anwendungsfall – Angaben laut Modellkarten und Ollama-Bibliothek; Geschwindigkeiten sind grobe Schätzwerte, nicht von PromptQuorum gemessen. Llama 3.2 3B ist das empfohlene erste Modell; Gemma 4 E2B ge
+- Welche neueren kleinen Modelle können Einsteiger ausprobieren?
+- **In der Ollama-Bibliothek gibt es inzwischen neuere kleine Modelle: Qwen3.5 (0,8B, 2B, 4B, 9B) und Gemma 4 (E2B, E4B, 12B).** Größen und Kontextfenster stammen von den Ollama-Bibliotheksseiten; PromptQuorum hat diese Modelle nicht getestet. Betrachten Sie sie als Optionen zum Ausprobieren, nicht al
+- Die Größenbereiche von Ollama umfassen die Quantisierungsvarianten des jeweiligen Tags – prüfen Sie daher die Tag-Seite, bevor Sie das Modell laden. Qwen3.5 steht auf Hugging Face unter Apache 2.0; auch die Gemma-4-Bibliotheksseite nennt die Apache License.
+- **Nicht für Einsteiger:** Qwen3.8 27B (18 GB bei Ollama) und Qwen4-35B-A3B (36–37 GB, 1M Kontext, laut [offiziellem Qwen4-Repository](https://github.com/QwenLM/Qwen4) am 4. Dezember 2026 veröffentlicht) sind um ein Vielfaches größer als der 4–8-GB-RAM-Bereich dieser Seite. Welche Hardware-Stufe sie 
+- Qwen4-35B-A3B (nicht für Einsteiger)
+- **4 GB RAM oder weniger**: `ollama run llama3.2:3b` (2 GB Download) oder `ollama run qwen3.5:2b` (2,7–3,1 GB Download, 256K-Kontext; von PromptQuorum nicht getestet). Akzeptable Qualität für grundlegende Aufgaben.
+- **8 GB RAM, ernsthafter Einsatz**: `ollama run llama3.1:8b` oder `ollama run qwen3:8b` – Aufstieg für längere Dokumente und komplexe Anweisungen.
+- **Hauptsächlich Coding-Aufgaben**: `ollama run llama3.1:8b` – höchster HumanEval-Wert in dieser Liste (72 %); für ein dediziertes Coding-Modell probieren Sie `ollama run qwen2.5-coder:7b`.
+- **Mistral 7B als Standard-7B-Modell wählen:** Es war 2023–2024 der Community-Standard (7B, ~4,1 GB Download, `ollama run mistral`), erzielt aber inzwischen in veröffentlichten Benchmarks bei gleichem RAM-Bedarf schlechtere Werte als neuere Modelle wie Qwen3 8B (Coding) und Llama 3.1 8B (englisches R
+- Llama 3.2 3B für die meisten Benutzer – läuft auf jeder Maschine mit 4 GB RAM, lädt in unter 5 Minuten herunter und bietet starke Anweisungsverarbeitung. Bei 8 GB RAM bietet Qwen3 8B bessere Coding- und Mehrsprachigkeits-Leistung. Bei absolut niedrigstem RAM nutzen Sie Llama 3.2 1B mit 2 GB oder wen
+- Bei einer 100-Mbit/s-Verbindung: Llama 3.2 1B (1,3 GB) ~2 Minuten. Gemma 4 E2B (4,6 GB) ~6 Minuten. Llama 3.2 3B (2 GB) ~3 Minuten. Phi-4 Mini (2,5 GB) ~3 Minuten. Llama 3.1 8B (~5 GB) und Qwen3 8B (~5,2 GB) je ~6–7 Minuten. Modelle werden nach dem ersten Download zwischengespeichert – nachfolgende 
+- Welche neueren kleinen lokalen LLMs können Einsteiger ausprobieren (Qwen3.5, Gemma 4)?
+- Qwen3.5 gibt es in der Ollama-Bibliothek als 0,8B-, 2B-, 4B- und 9B-Tag (Downloads von etwa 1,2–1,3, 2,7–3,1, 3,3–4,0 und 6,6–7,6 GB, 256K Kontext); Gemma 4 gibt es als E2B, E4B und 12B (4,6–7,5, 6,6–9,5 und 7,7–8,0 GB, 128K–256K Kontext). Nach Dateigröße passt `ollama run qwen3.5:2b` auf Maschinen 
+- Wie groß sind die Gemma-4-Modelle bei Ollama, und welches sollten Einsteiger wählen?
+- Ollama listet Gemma 4 E2B mit 4,6–7,5 GB, E4B mit 6,6–9,5 GB, 12B mit 7,7–8,0 GB, 26B mit 16–19 GB und 31B mit 19–20 GB, je nach Quantisierung. Mit 8 GB RAM können Einsteiger E2B ausprobieren (`ollama run gemma4:e2b`); die Größen 26B und 31B liegen mit Downloads ab 16 GB weit über dem 4–8-GB-Bereich
+- Sind Qwen3.8 27B und Qwen4-35B-A3B gute erste Modelle?
+- Nein. Ollama listet Qwen3.8 27B mit 18 GB und Qwen4-35B-A3B mit 36–37 GB (1M Kontext, laut Hugging Face unter Apache 2.0) – ein Vielfaches des 4–8-GB-RAM-Bereichs dieser Seite. Beginnen Sie mit einem Modell aus der Tabelle oben und lesen Sie den [Hardware-Leitfaden](/de/local-llms/local-llm-hardware
+- **Ollama. (2026). „Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) – Tags, Download-Größen und 256K-Kontext der kleinen Qwen3.5-Modelle.
+- **Ollama. (2026). „Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) – Tags, Download-Größen (E2B 4,6–7,5 GB, E4B 6,6–9,5 GB, 12B 7,7–8,0 GB) und Kontextfenster von Gemma 4.
+- **Alibaba Qwen Team. (2026). „Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) – Veröffentlichungshinweis zu Qwen4-35B-A3B (4. Dezember 2026); Größen auf der [Ollama-Seite zu Qwen4](https://ollama.com/library/qwen4).
+- Llama 3.2 3B = 2,5 GB RAM, 25–45 Tok/s. Phi-4 Mini = 2,5 GB. Gemma 4 E2B = ~5 GB, 40–60 Tok/s. Llama 3.1 8B und Qwen3 8B hinzugefügt. Vergleichstabelle + Ollama-Befehle.
+- Interaktives 14-Folien-Deck: 5 beste Einsteiger-LLMs 2026 — Llama 3.2 3B (2,5 GB RAM), Phi-4 Mini (2,5 GB), Gemma 4 E2B (~5 GB), Llama 3.1 8B (5,5 GB), Qwen3 8B (5,2 GB). Vergleichstabelle, RAM-Entscheidungsleitfaden, regionale Compliance und erste Schritte. Hinweis: Die Folien spiegeln noch die Apr
+- ~5 GB RAM. 40–60 Tok/s CPU. 128K-Kontext. Eines der schnelleren 2B-Modelle. ollama run gemma4:e2b
+- 5,5 GB RAM. 10–18 Tok/s CPU. 128K-Kontext. 72 % HumanEval. Bestes 7B/8B-Allround-Modell. ollama run llama3.1:8b
+- Llama 3.2 3B für die meisten Benutzer – läuft auf jeder Maschine mit 4 GB RAM, lädt in unter 5 Minuten herunter und bietet starke Anweisungsverarbeitung. Bei 8 GB RAM bietet Qwen3 8B bessere Coding- und Mehrsprachigkeits-Leistung. Bei absolut niedrigstem RAM nutzen Sie Llama 3.2 1B mit 2 GB oder wen
+- Das praktische Minimum für nützliche Ausgaben sind 4 GB RAM mit einem 3B-Modell bei Q4_K_M-Quantisierung. Auf 2 GB oder weniger ist Llama 3.2 1B die kleinste sinnvolle Option, wobei die Qualität spürbar sinkt. 8 GB RAM schalten 7–8B-Modelle frei, die bei komplexen Aufgaben deutlich bessere Ergebniss
+- Llama 3.2 1B ist das empfohlene 1B-Modell – ~1,3 GB Download, läuft auf 2 GB RAM oder weniger via `ollama run llama3.2:1b`. Es eignet sich für einfache Zusammenfassungen und kurze Q&A, ist aber bei mehrstufigem Reasoning spürbar schwächer als 3B+-Modelle. Nutzen Sie es nur, wenn die Hardware ein 3B-
+- Nein – Mistral Small 3.2 ist ein Modell mit 24 Mrd. Parametern, das etwa 14 GB+ RAM/VRAM benötigt, weit über dem in diesem Artikel behandelten 4–8-GB-Einsteigerbereich. Es ist ein anderes, deutlich größeres Modell als das hier früher empfohlene 7B-Modell „Mistral 7B". Bei 8 GB RAM starten Sie stattd
+- Installieren Sie Ollama von ollama.com, dann führen Sie aus: `ollama run llama3.2:3b` für das empfohlene Einstiegsmodell. Ollama lädt das Modell beim ersten Ausführen herunter. Alle fünf hier aufgeführten Modelle sind in der Ollama-Bibliothek verfügbar.
+- Ja für: Zusammenfassungen, einfaches Q&A, grundlegende Code-Erklärungen und konversationellen Chat. Nein für: mehrstufiges Reasoning, komplexes Coding und langes strukturiertes Schreiben. Für diese Aufgaben upgraden Sie auf Llama 3.1 8B oder Qwen3 8B mit 8 GB RAM.
+- Ein 7B-Modell liefert bei komplexen Anweisungen und Reasoning deutlich bessere Ausgaben. Ein 3B-Modell verwendet ungefähr halb so viel RAM und läuft 2–3× schneller. Die Wahl wird fast immer durch den verfügbaren RAM bestimmt – 3B auf 4–6-GB-Maschinen, 7B auf 8-GB-Maschinen.
+- Llama 3.1 8B hat in dieser Tabelle den höchsten HumanEval-Wert der fünf Modelle (72 %, gegenüber 70 % bei Phi-4 Mini 3.8B und 57,3 % bei Qwen3 8B); Qwen3 8B ist die Wahl für mehrsprachige Nutzung. Für ein dediziertes Coding-Modell probieren Sie `ollama run qwen2.5-coder:7b`. Bei 4–6 GB RAM hat Phi-4
+- Qwen3 8B unterstützt nativ 29+ Sprachen, darunter Chinesisch, Japanisch, Koreanisch, Arabisch und alle wichtigen europäischen Sprachen. Laut Community-Berichten benötigt sein Tokenizer bei nicht-englischen Texten tendenziell weniger Tokens als der von Llama; die Ergebnisse variieren je nach Text.
+- Lokale Inferenz via Ollama sendet Prompts nicht an einen externen Cloud-Anbieter, wodurch sich die Frage nach einer Auftragsverarbeitung (Art. 28 DSGVO) für die Inferenzebene verringern kann; ob Ihre Verarbeitung insgesamt DSGVO-konform ist, hängt von Rechtsgrundlage, technischen und organisatorisch
+- Ja – lokale LLMs via Ollama können für KMU mit sensiblen Geschäftsdaten eine Option sein. Kein Datentransfer an Cloud-APIs kann einzelne Compliance-Fragen vereinfachen (z. B. Auftragsverarbeitung für die Inferenzebene); die Gesamtbewertung hängt von Ihrer Verarbeitung ab. Niedrigere laufende Kosten 
+- Bei einer 100-Mbit/s-Verbindung: Llama 3.2 1B (1,3 GB) ~2 Minuten. Gemma 4 E2B (4,6 GB) ~6 Minuten. Llama 3.2 3B (2 GB) ~3 Minuten. Phi-4 Mini (2,5 GB) ~3 Minuten. Llama 3.1 8B (~5 GB) und Qwen3 8B (~5,2 GB) je ~6–7 Minuten. Modelle werden nach dem ersten Download zwischengespeichert – nachfolgende 
+- Gibt es ein neueres Qwen-Modell als die hier verglichenen?
+- Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet.
+- Welche neueren kleinen lokalen LLMs können Einsteiger ausprobieren (Qwen3.5, Gemma 4)?
+- Qwen3.5 gibt es in der Ollama-Bibliothek als 0,8B-, 2B-, 4B- und 9B-Tag (Downloads von etwa 1,2–1,3, 2,7–3,1, 3,3–4,0 und 6,6–7,6 GB, 256K Kontext); Gemma 4 gibt es als E2B, E4B und 12B (4,6–7,5, 6,6–9,5 und 7,7–8,0 GB, 128K–256K Kontext). Nach Dateigröße passt `ollama run qwen3.5:2b` auf Maschinen 
+- Wie groß sind die Gemma-4-Modelle bei Ollama, und welches sollten Einsteiger wählen?
+- Ollama listet Gemma 4 E2B mit 4,6–7,5 GB, E4B mit 6,6–9,5 GB, 12B mit 7,7–8,0 GB, 26B mit 16–19 GB und 31B mit 19–20 GB, je nach Quantisierung. Mit 8 GB RAM können Einsteiger E2B ausprobieren (`ollama run gemma4:e2b`); die Größen 26B und 31B liegen mit Downloads ab 16 GB weit über dem 4–8-GB-Bereich
+- Sind Qwen3.8 27B und Qwen4-35B-A3B gute erste Modelle?
+- Nein. Ollama listet Qwen3.8 27B mit 18 GB und Qwen4-35B-A3B mit 36–37 GB (1M Kontext, laut Hugging Face unter Apache 2.0) – ein Vielfaches des 4–8-GB-RAM-Bereichs dieser Seite. Beginnen Sie mit einem Modell aus der Tabelle oben und lesen Sie den [Hardware-Leitfaden](/de/local-llms/local-llm-hardware
+- 2 GB RAM oder weniger: ollama run llama3.2:1b. Unter 4 GB RAM: ollama run qwen3.5:2b. 8 GB RAM, erstes Modell: ollama run llama3.2:3b. 4–6 GB mit Reasoning-Fokus: ollama run phi4-mini. 8 GB+ für Coding/Mehrsprachigkeit: ollama run qwen3:8b.
+- Les cinq meilleurs modèles LLM locaux pour débutants en 2026 sont Meta Llama 3.2 3B, Microsoft Phi-4 Mini, Google Gemma 4 E2B, Meta Llama 3.1 8B et Qwen3 8B. Chacun fonctionne sur du matériel grand public avec 4–8 Go de RAM. Llama 3.2 3B utilise 2.5 Go RAM à 25–45 tok/s. Phi-4 Mini atteint 68 % MMLU
+- 5 LLMs locaux pour débutants : Llama 3.2 3B (2,5 Go), Phi-4 Mini (bon raisonnement), Gemma 4 E2B (~5 Go, parmi les options les plus rapides), Llama 3.1 8B, Qwen3 8B. 4–8 Go RAM via Ollama.
+- Classés : Llama 3.2 3B (2,5 Go, 25-45 tok/s), Phi-4 Mini (2,5 Go, bon reasoning), Gemma 4 E2B (~5 Go, parmi les options les plus rapides), Llama 3.1 8B, Qwen3 8B. LLMs débutants 2026.
+- Nouveaux petits modèles à essayer
+- **C\'est tout.** Aucune configuration manuelle, aucun GPU requis. Si vous avez 8 Go+ RAM, vous êtes prêt. Si vous avez 4–6 Go, `ollama run qwen3.5:2b` est une option plus récente et légère (téléchargement de 2,7 à 3,1 Go selon la bibliothèque Ollama) ; `ollama run llama3.2:1b` est encore plus léger 
+- Gemma 4 E2B convient aux machines avec 8 Go de RAM ou plus quand la rapidité de réponse prime, ou comme modèle de test pour vérifier votre configuration. Son téléchargement Ollama est de 4,6 Go en Q4_K_M (la bibliothèque indique 4,6 à 7,5 Go selon la variante) ; sur une machine de 4 Go, choisissez p
+- Cinq modèles LLM débutants comparés par RAM, vitesse d\'inférence CPU, fenêtre de contexte et cas d\'usage — données issues des fiches de modèles et de la bibliothèque Ollama ; les vitesses sont des estimations approximatives, non des mesures de PromptQuorum. Llama 3.2 3B est le premier modèle recom
+- Quels modèles récents de petite taille un débutant peut-il essayer ?
+- **De nouveaux petits modèles sont disponibles dans la bibliothèque Ollama : Qwen3.5 (0,8B, 2B, 4B, 9B) et Gemma 4 (E2B, E4B, 12B).** Les tailles et fenêtres de contexte ci-dessous proviennent des pages de la bibliothèque Ollama ; PromptQuorum n\'a pas testé ces modèles. Considérez-les comme des opti
+- Les plages de taille d\'Ollama couvrent les variantes de quantification de chaque tag ; consultez donc la page du tag avant de télécharger. Qwen3.5 est sous licence Apache 2.0 sur Hugging Face ; la page de bibliothèque de Gemma 4 indique elle aussi l\'Apache License.
+- **Pas pour les débutants :** Qwen3.8 27B (18 Go sur Ollama) et Qwen4-35B-A3B (36–37 Go, contexte 1M, publié le 4 décembre 2026 selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4)) sont plusieurs fois plus volumineux que la plage de 4 à 8 Go de RAM de cette page. Consultez le [guide du m
+- Qwen4-35B-A3B (pas pour débutants)
+- **4 Go de RAM ou moins** : `ollama run llama3.2:3b` (téléchargement de 2 Go) ou `ollama run qwen3.5:2b` (2,7 à 3,1 Go, contexte 256K ; non testé par PromptQuorum). Qualité acceptable pour les tâches de base.
+- **8 Go de RAM, usage sérieux** : `ollama run llama3.1:8b` ou `ollama run qwen3:8b` — pour les documents longs et les instructions complexes.
+- **Principalement du code** : `ollama run llama3.1:8b` — valeur HumanEval la plus élevée de cette liste (72 %) ; pour un modèle dédié au code, essayez `ollama run qwen2.5-coder:7b`.
+- **Choisir Mistral 7B comme modèle 7B par défaut :** c\'était le standard communautaire en 2023–2024 (7B, ~4,1 Go à télécharger, `ollama run mistral`) mais les modèles plus récents comme Qwen3 8B obtiennent généralement de meilleurs scores sur des benchmarks publiés, à besoin en RAM équivalent. Si un
+- Llama 3.2 3B pour la plupart des utilisateurs — fonctionne sur toute machine avec 4 Go de RAM, se télécharge en moins de 5 minutes. Avec 8 Go de RAM, Qwen3 8B offre de meilleures performances en code et multilingue. Pour le minimum absolu de RAM, utilisez Llama 3.2 1B avec 2 Go ou moins ; Gemma 4 E2
+- Sur une connexion à 100 Mb/s : Llama 3.2 1B (1,3 Go) ~2 min. Gemma 4 E2B (4,6 Go) ~6 min. Llama 3.2 3B (2 Go) ~3 min. Phi-4 Mini (2,5 Go) ~3 min. Llama 3.1 8B (~5 Go) et Qwen3 8B (~5,2 Go) ~6-7 min chacun. Mis en cache après le premier téléchargement — les lancements suivants démarrent en quelques s
+- Quels petits LLM locaux récents un débutant peut-il essayer (Qwen3.5, Gemma 4) ?
+- Qwen3.5 existe dans la bibliothèque Ollama en tags 0,8B, 2B, 4B et 9B (téléchargements d\'environ 1,2–1,3, 2,7–3,1, 3,3–4,0 et 6,6–7,6 Go, contexte 256K) ; Gemma 4 existe en E2B, E4B et 12B (4,6–7,5, 6,6–9,5 et 7,7–8,0 Go, contexte 128K–256K). D\'après la taille des fichiers, `ollama run qwen3.5:2b`
+- Quelle est la taille de chaque modèle Gemma 4 sur Ollama, et lequel un débutant doit-il choisir ?
+- Ollama indique Gemma 4 E2B à 4,6–7,5 Go, E4B à 6,6–9,5 Go, 12B à 7,7–8,0 Go, 26B à 16–19 Go et 31B à 19–20 Go, selon la quantification. Avec 8 Go de RAM, un débutant peut essayer E2B (`ollama run gemma4:e2b`) ; les versions 26B et 31B, avec des téléchargements d\'au moins 16 Go, dépassent largement 
+- Qwen3.8 27B et Qwen4-35B-A3B sont-ils de bons premiers modèles ?
+- Non. Ollama indique Qwen3.8 27B à 18 Go et Qwen4-35B-A3B à 36–37 Go (contexte 1M, Apache 2.0 sur Hugging Face), soit plusieurs fois la plage de 4 à 8 Go de RAM couverte ici. Commencez par un modèle du tableau ci-dessus et consultez le [guide du matériel](/fr/local-llms/local-llm-hardware-guide) avan
+- **Ollama. (2026). « Qwen3.5 library page. »** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) — Tags, tailles de téléchargement et contexte 256K des petits modèles Qwen3.5.
+- **Ollama. (2026). « Gemma 4 library page. »** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) — Tags, tailles de téléchargement (E2B 4,6–7,5 Go, E4B 6,6–9,5 Go, 12B 7,7–8,0 Go) et fenêtres de contexte de Gemma 4.
+- **Alibaba Qwen Team. (2026). « Qwen4 repository. »** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) — Note de publication de Qwen4-35B-A3B (4 décembre 2026) ; tailles sur la [page Ollama de Qwen4](https://ollama.com/library/qwen4).
+- Llama 3.2 3B = 2.5 Go RAM, 25–45 tok/s. Phi-4 Mini = 2.5 Go. Gemma 4 E2B = ~5 Go, 40–60 tok/s. Llama 3.1 8B et Qwen3 8B ajoutés. Tableau comparatif + commandes Ollama.
+- Présentation interactive de 14 diapositives : 5 meilleurs modèles LLM locaux pour débutants 2026 — Llama 3.2 3B (2.5 Go RAM), Phi-4 Mini (2.5 Go), Gemma 4 E2B (~5 Go), Llama 3.1 8B (5.5 Go), Qwen3 8B (5.2 Go). Tableau comparatif, guide de décision RAM, conformité régionale et premiers pas. Remarque 
+- ~5 Go RAM. 40–60 tok/s CPU. Contexte 128K. Parmi les modèles 2B les plus rapides. ollama run gemma4:e2b
+- 5.5 Go RAM. 10–18 tok/s CPU. Contexte 128K. 72 % HumanEval. Meilleur polyvalent 7B/8B. ollama run llama3.1:8b
+- Llama 3.2 3B pour la plupart des utilisateurs — fonctionne sur toute machine avec 4 Go de RAM, se télécharge en moins de 5 minutes. Avec 8 Go de RAM, Qwen3 8B offre de meilleures performances en code et multilingue. Pour le minimum absolu de RAM, utilisez Llama 3.2 1B avec 2 Go ou moins ; Gemma 4 E2
+- Le minimum pratique est 4 Go de RAM avec un modèle 3B en Q4_K_M. Avec 2 Go ou moins, Llama 3.2 1B est l\'option la plus légère utilisable, bien que la qualité baisse nettement. 8 Go de RAM donnent accès aux modèles 7-8B qui produisent des résultats nettement meilleurs sur les tâches complexes.
+- Llama 3.2 1B est le modèle 1B recommandé — ~1,3 Go à télécharger, fonctionne avec 2 Go de RAM ou moins via `ollama run llama3.2:1b`. Il est utilisable pour la synthèse basique et les questions-réponses courtes, mais nettement plus faible que les modèles 3B+ sur le raisonnement multi-étapes. À réserv
+- Non — Mistral Small 3.2 est un modèle de 24 milliards de paramètres qui nécessite environ 14 Go ou plus de RAM/VRAM, bien au-delà de la plage débutant de 4–8 Go couverte sur cette page. Il s\'agit d\'un modèle différent, bien plus volumineux, du 7B « Mistral 7B » autrefois recommandé ici. Avec 8 Go 
+- Installez Ollama depuis ollama.com, puis lancez : `ollama run llama3.2:3b`. Ollama télécharge le modèle au premier lancement. Les cinq modèles sont disponibles dans la bibliothèque Ollama.
+- Oui pour : synthèse, Q&A simple, explication de code de base, chat. Non pour : raisonnement multi-étapes, code complexe, rédaction structurée longue. Pour ces tâches, passez à Llama 3.1 8B ou Qwen3 8B avec 8 Go de RAM.
+- Un 7B produit des résultats nettement meilleurs sur les instructions complexes. Un 3B utilise moitié moins de RAM et tourne 2–3× plus vite. Le choix dépend de la RAM disponible — 3B sur 4–6 Go, 7B sur 8 Go.
+- Llama 3.1 8B affiche la valeur HumanEval la plus élevée des cinq modèles de ce tableau (72 %, contre 70 % pour Phi-4 Mini 3.8B et 57,3 % pour Qwen3 8B) ; Qwen3 8B est le choix pour l\'usage multilingue. Pour un modèle dédié au code, essayez `ollama run qwen2.5-coder:7b`. Avec 4–6 Go de RAM, Phi-4 Mi
+- Qwen3 8B supporte nativement 29+ langues dont le chinois, le japonais, le coréen, l\'arabe et toutes les principales langues européennes. Selon des retours de la communauté, son tokenizer tend à utiliser moins de tokens que celui de Llama sur les textes non anglophones ; les résultats varient selon 
+- Sur une connexion à 100 Mb/s : Llama 3.2 1B (1,3 Go) ~2 min. Gemma 4 E2B (4,6 Go) ~6 min. Llama 3.2 3B (2 Go) ~3 min. Phi-4 Mini (2,5 Go) ~3 min. Llama 3.1 8B (~5 Go) et Qwen3 8B (~5,2 Go) ~6-7 min chacun. Mis en cache après le premier téléchargement — les lancements suivants démarrent en quelques s
+- Oui — les cinq peuvent coexister sur le disque simultanément. Prévoyez 15–20 Go pour les cinq. Ollama charge un modèle à la fois et le décharge après 5 minutes d\'inactivité.
+- Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?
+- Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.
+- Quels petits LLM locaux récents un débutant peut-il essayer (Qwen3.5, Gemma 4) ?
+- Qwen3.5 existe dans la bibliothèque Ollama en tags 0,8B, 2B, 4B et 9B (téléchargements d\'environ 1,2–1,3, 2,7–3,1, 3,3–4,0 et 6,6–7,6 Go, contexte 256K) ; Gemma 4 existe en E2B, E4B et 12B (4,6–7,5, 6,6–9,5 et 7,7–8,0 Go, contexte 128K–256K). D\'après la taille des fichiers, `ollama run qwen3.5:2b`
+- Quelle est la taille de chaque modèle Gemma 4 sur Ollama, et lequel un débutant doit-il choisir ?
+- Ollama indique Gemma 4 E2B à 4,6–7,5 Go, E4B à 6,6–9,5 Go, 12B à 7,7–8,0 Go, 26B à 16–19 Go et 31B à 19–20 Go, selon la quantification. Avec 8 Go de RAM, un débutant peut essayer E2B (`ollama run gemma4:e2b`) ; les versions 26B et 31B, avec des téléchargements d\'au moins 16 Go, dépassent largement 
+- Qwen3.8 27B et Qwen4-35B-A3B sont-ils de bons premiers modèles ?
+- Non. Ollama indique Qwen3.8 27B à 18 Go et Qwen4-35B-A3B à 36–37 Go (contexte 1M, Apache 2.0 sur Hugging Face), soit plusieurs fois la plage de 4 à 8 Go de RAM couverte ici. Commencez par un modèle du tableau ci-dessus et consultez le [guide du matériel](/fr/local-llms/local-llm-hardware-guide) avan
+- 2 Go ou moins : ollama run llama3.2:1b. Moins de 4 Go : ollama run qwen3.5:2b. 8 Go, premier modèle : ollama run llama3.2:3b. 4–6 Go avec focus raisonnement : ollama run phi4-mini. 8 Go+ pour code/multilingue : ollama run qwen3:8b.
+- 2026年の初心者向けローカルLLMベスト5は、Meta Llama 3.2 3B、Microsoft Phi-4 Mini、Google Gemma 4 E2B、Meta Llama 3.1 8B、Qwen3 8Bです。すべて4〜8 GBのRAMで動作します。Llama 3.2 3Bは2.5 GB RAMで25〜45トークン/秒。Phi-4 Miniは2.5 GB RAMで68% MMLU・70% HumanEvalを達成。Gemma 4 E2Bは~5 GBで40〜60トークン/秒——このリストの中では比較的高速な選択肢です。
+- 初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。
+- 比較評価：Llama 3.2 3B（2.5GB・25-45トークン/秒）、Phi-4 Mini（2.5GB・優れた推論）、Gemma 4 E2B（~5GB・比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。初心者向けLLM5つ 2026。
+- **以上です。** 手動設定不要、GPU不要。8GB以上RAMがあれば準備完了。4～6GBの場合は`ollama run qwen3.5:2b`がより新しく軽量な選択肢です（Ollamaライブラリによるとダウンロードは2.7〜3.1 GB）。`ollama run llama3.2:1b`はさらに軽量です（約1.3 GB）。
+- Gemma 4 E2Bは、応答速度を最優先したい8 GB以上のRAMのマシンや、ローカルLLMのセットアップを確認するテストモデルとして適しています。Ollamaでのダウンロードは4.6 GB（Q4_K_M、ライブラリではバリアントにより4.6〜7.5 GB）なので、4 GBのマシンではLlama 3.2 3B（2 GB）またはLlama 3.2 1Bを選んでください。
+- 5つの初心者向けローカルLLMをRAM・CPU推論速度・コンテキストウィンドウ・ユースケースで比較——仕様はモデルカードとOllamaライブラリに基づきます。速度は大まかな推定値で、PromptQuorumの測定値ではありません。Llama 3.2 3Bが推奨の最初のモデル；Gemma 4 E2Bは~5 GBで比較的高速な選択肢。
+- **Ollamaライブラリには新しい小型モデルとして、Qwen3.5（0.8B、2B、4B、9B）とGemma 4（E2B、E4B、12B）が登録されています。** 以下のサイズとコンテキストウィンドウはOllamaライブラリのページに基づきます。PromptQuorumはこれらのモデルをテストしていないため、順位付けではなく試してみる選択肢として扱ってください。
+- Ollamaのサイズ範囲は各タグの量子化バリアントを含むため、取得する前にタグのページを確認してください。Qwen3.5はHugging FaceでApache 2.0ライセンスとされ、Gemma 4のライブラリページにもApache Licenseと記載されています。
+- **初心者向けではありません：** Qwen3.8 27B（Ollamaで18 GB）とQwen4-35B-A3B（36〜37 GB、1Mコンテキスト、[公式Qwen4リポジトリ](https://github.com/QwenLM/Qwen4)によると2026年12月4日公開）は、このページが扱う4〜8 GB RAMの範囲を大きく上回ります。必要な構成は[ハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)をご覧ください。
+- **4 GB RAM以下**：`ollama run llama3.2:3b`（ダウンロード2 GB）または`ollama run qwen3.5:2b`（ダウンロード2.7〜3.1 GB、256Kコンテキスト。PromptQuorumは未検証）。基本タスクに許容できる品質。
+- **8 GB RAM、本格的な使用**：`ollama run llama3.1:8b` または `ollama run qwen3:8b` — 長文書・複雑な指示向けのステップアップ。
+- **主にコーディングタスク**：`ollama run llama3.1:8b` — このリストで最も高いHumanEval値（72%）；コーディング専用なら `ollama run qwen2.5-coder:7b` を試してください。
+- **Mistral 7Bをデフォルトの7Bモデルに選ぶ：** 2023〜2024年のコミュニティ標準（7B、ダウンロード約4.1 GB、`ollama run mistral`）でしたが、現在は同じRAM要件で、コーディングのQwen3 8Bや英語推論のLlama 3.1 8Bなど、より新しいモデルが公開ベンチマークで上回る傾向があります。ツールやチュートリアルがデフォルトで`ollama run mistral`を使う場合は、RAMを増やさずに良い結果を得るために`ollama run qwen3:8b`または`ollama run llama3.1:8b`に切り替えてください。なお、これは
+- ほとんどのユーザーにはLlama 3.2 3B——4 GB RAMのどのマシンでも動作し、5分以内にダウンロードでき、優れた指示追従出力を提供します。8 GB RAMにはQwen3 8Bがより良いコーディングと多言語性能を提供。最低RAMにはRAM 2 GB以下で動くLlama 3.2 1Bが適しています。Gemma 4 E2Bは名前から想像されるより大きく、Ollamaライブラリによるとダウンロードは4.6 GB（Q4_K_M）です。
+- 100 Mbps接続で：Llama 3.2 1B（1.3 GB）約2分。Gemma 4 E2B（4.6 GB）約6分。Llama 3.2 3B（2 GB）約3分。Phi-4 Mini（2.5 GB）約3分。Llama 3.1 8B（約5 GB）とQwen3 8B（約5.2 GB）はそれぞれ約6〜7分。モデルは初回ダウンロード後にキャッシュされ——次回の起動は数秒で開始。
+- 初心者が試せる新しい小型ローカルLLM（Qwen3.5、Gemma 4）は？
+- Qwen3.5はOllamaライブラリに0.8B、2B、4B、9Bのタグがあり（ダウンロードは約1.2〜1.3、2.7〜3.1、3.3〜4.0、6.6〜7.6 GB、256Kコンテキスト）、Gemma 4にはE2B、E4B、12Bがあります（4.6〜7.5、6.6〜9.5、7.7〜8.0 GB、128K〜256Kコンテキスト）。ファイルサイズの面では、`ollama run qwen3.5:2b`は4 GB RAMのマシン、`ollama run qwen3.5:4b`は8 GBのマシンに収まります。PromptQuorumはこれらのモデルをテストしておらず、数値はOllamaライブラリに基づ
+- OllamaのGemma 4は各モデルどれくらいのサイズで、初心者はどれを選ぶべきですか？
+- OllamaはGemma 4 E2Bを4.6〜7.5 GB、E4Bを6.6〜9.5 GB、12Bを7.7〜8.0 GB、26Bを16〜19 GB、31Bを19〜20 GBと表示しています（量子化により異なります）。RAM 8 GBなら初心者はE2B（`ollama run gemma4:e2b`）を試せます。26Bと31Bはダウンロードが16 GB以上で、このページの4〜8 GBの範囲を大きく超えます。PromptQuorumはGemma 4をテストしていません。
+- Qwen3.8 27BやQwen4-35B-A3Bは最初のモデルに向いていますか？
+- いいえ。OllamaはQwen3.8 27Bを18 GB、Qwen4-35B-A3Bを36〜37 GB（1Mコンテキスト、Hugging FaceでApache 2.0）と表示しており、このページが扱う4〜8 GB RAMの範囲を何倍も上回ります。まず上の表のモデルから始め、これらのサイズに進む前に[ハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)を確認してください。
+- **Ollama. (2026). "Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) — 小型Qwen3.5モデルのタグ、ダウンロードサイズ、256Kコンテキスト。
+- **Ollama. (2026). "Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) — Gemma 4のタグ、ダウンロードサイズ（E2B 4.6〜7.5 GB、E4B 6.6〜9.5 GB、12B 7.7〜8.0 GB）、コンテキストウィンドウ。
+- **Alibaba Qwen Team. (2026). "Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) — Qwen4-35B-A3Bのリリース情報（2026年12月4日）。サイズは[OllamaのQwen4ページ](https://ollama.com/library/qwen4)を参照。
+- Llama 3.2 3B=2.5GB RAM、Phi-4 Mini=2.5GB、Gemma 4 E2B=~5GB。Llama 3.1 8BとQwen3 8Bを追加。RAM・速度・品質で5モデルを比較。Ollamaコマンド付き。
+- インタラクティブ14スライドデッキ：2026年初心者向けローカルLLMベスト5 — Llama 3.2 3B（2.5 GB RAM）、Phi-4 Mini（2.5 GB）、Gemma 4 E2B（~5 GB）、Llama 3.1 8B（5.5 GB）、Qwen3 8B（5.2 GB）。モデル比較表、RAM決定ガイド、地域別コンプライアンス、最初のステップを網羅。PDFを初心者ローカルLLMリファレンスカードとしてダウンロード。
+- ~5 GB RAM。40〜60トークン/秒CPU。128Kコンテキスト。比較的高速な2Bモデル。ollama run gemma4:e2b
+- 5.5 GB RAM。10〜18トークン/秒CPU。128Kコンテキスト。HumanEval 72%。最良の7B/8Bオールラウンダー。ollama run llama3.1:8b
+- ほとんどのユーザーにはLlama 3.2 3B——4 GB RAMのどのマシンでも動作し、5分以内にダウンロードでき、優れた指示追従出力を提供します。8 GB RAMにはQwen3 8Bがより良いコーディングと多言語性能を提供。最低RAMにはRAM 2 GB以下で動くLlama 3.2 1Bが適しています。Gemma 4 E2Bは名前から想像されるより大きく、Ollamaライブラリによるとダウンロードは4.6 GB（Q4_K_M）です。
+- 100 Mbps接続で：Llama 3.2 1B（1.3 GB）約2分。Gemma 4 E2B（4.6 GB）約6分。Llama 3.2 3B（2 GB）約3分。Phi-4 Mini（2.5 GB）約3分。Llama 3.1 8B（約5 GB）とQwen3 8B（約5.2 GB）はそれぞれ約6〜7分。モデルは初回ダウンロード後にキャッシュされ——次回の起動は数秒で開始。
+- ここで比較しているモデルより新しいQwenモデルはありますか？
+- はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。
+- 初心者が試せる新しい小型ローカルLLM（Qwen3.5、Gemma 4）は？
+- Qwen3.5はOllamaライブラリに0.8B、2B、4B、9Bのタグがあり（ダウンロードは約1.2〜1.3、2.7〜3.1、3.3〜4.0、6.6〜7.6 GB、256Kコンテキスト）、Gemma 4にはE2B、E4B、12Bがあります（4.6〜7.5、6.6〜9.5、7.7〜8.0 GB、128K〜256Kコンテキスト）。ファイルサイズの面では、`ollama run qwen3.5:2b`は4 GB RAMのマシン、`ollama run qwen3.5:4b`は8 GBのマシンに収まります。PromptQuorumはこれらのモデルをテストしておらず、数値はOllamaライブラリに基づ
+- OllamaのGemma 4は各モデルどれくらいのサイズで、初心者はどれを選ぶべきですか？
+- OllamaはGemma 4 E2Bを4.6〜7.5 GB、E4Bを6.6〜9.5 GB、12Bを7.7〜8.0 GB、26Bを16〜19 GB、31Bを19〜20 GBと表示しています（量子化により異なります）。RAM 8 GBなら初心者はE2B（`ollama run gemma4:e2b`）を試せます。26Bと31Bはダウンロードが16 GB以上で、このページの4〜8 GBの範囲を大きく超えます。PromptQuorumはGemma 4をテストしていません。
+- Qwen3.8 27BやQwen4-35B-A3Bは最初のモデルに向いていますか？
+- いいえ。OllamaはQwen3.8 27Bを18 GB、Qwen4-35B-A3Bを36〜37 GB（1Mコンテキスト、Hugging FaceでApache 2.0）と表示しており、このページが扱う4〜8 GB RAMの範囲を何倍も上回ります。まず上の表のモデルから始め、これらのサイズに進む前に[ハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)を確認してください。
+- 4 GB RAM未満：ollama run qwen3.5:2b。8 GB RAM、最初のモデル：ollama run llama3.2:3b。4〜6 GB RAM、推論重視：ollama run phi4-mini。8 GB+ コーディング/多言語：ollama run qwen3:8b。
+- 5款入门本地LLM评测：Llama 3.2 3B（2.5GB）、Phi-4 Mini（推理能力较强）、Gemma 4 E2B（~5GB，速度较快的选择之一）、Llama 3.1 8B、Qwen3 8B。4–8GB内存，一条Ollama命令即可运行。
+- 评测：Llama 3.2 3B（2.5GB、25-45词/秒）、Phi-4 Mini（2.5GB、推理能力较强）、Gemma 4 E2B（~5GB、速度较快的选择之一）、Llama 3.1 8B、Qwen3 8B。2026年小巧强大的LLM。
+- **就是这样。** 无需手动配置，无需GPU。如果您有8GB以上内存，您已准备好。如果您有4–6GB，`ollama run qwen3.5:2b`是更新、更轻量的选择（按Ollama库，下载约2.7–3.1 GB）；`ollama run llama3.2:1b`更轻（约1.3 GB）。
+- Gemma 4 E2B适合内存8 GB及以上、最看重响应速度的机器，或作为验证本地LLM设置的测试模型。它在Ollama上的下载为4.6 GB（Q4_K_M，库中各变体为4.6–7.5 GB），因此4 GB内存的机器请改选Llama 3.2 3B（2 GB）或Llama 3.2 1B。
+- 五款初学者本地LLM模型按内存、CPU推理速度、上下文窗口和用途对比——规格依据模型卡和Ollama库；速度为粗略估计，并非PromptQuorum的实测值。Llama 3.2 3B是推荐的首选模型；Gemma 4 E2B以~5 GB内存属于速度较快的选择之一。
+- **Ollama库中现已有较新的小型模型：Qwen3.5（0.8B、2B、4B、9B）和Gemma 4（E2B、E4B、12B）。** 下列大小和上下文窗口来自Ollama库页面；PromptQuorum未测试这些模型，请将其视为可尝试的选项，而非排名推荐。
+- Ollama给出的大小范围涵盖各标签的量化变体，下载前请先查看标签页面。Qwen3.5在Hugging Face上采用Apache 2.0许可；Gemma 4的库页面同样标明Apache License。
+- **不适合初学者：** Qwen3.8 27B（Ollama上18 GB）和Qwen4-35B-A3B（36–37 GB，1M上下文，据[官方Qwen4仓库](https://github.com/QwenLM/Qwen4)于2026年12月4日发布）比本页涵盖的4–8 GB内存范围大数倍。所需配置档位见[硬件指南](/zh/local-llms/local-llm-hardware-guide)。
+- **4 GB内存或以下**：`ollama run llama3.2:3b`（下载2 GB）或`ollama run qwen3.5:2b`（下载2.7–3.1 GB，256K上下文；PromptQuorum未测试）。基础任务质量可接受。
+- **8 GB内存，严肃使用**：`ollama run llama3.1:8b`或`ollama run qwen3:8b` — 适合更长文档、更复杂指令的升级选择。
+- **主要编程任务**：`ollama run llama3.1:8b` — 本列表中HumanEval数值最高（72%）；如需专用编程模型，可试试 `ollama run qwen2.5-coder:7b`。
+- **将Mistral 7B作为默认7B模型**：它曾是2023–2024年的社区标准（7B，约4.1 GB下载，`ollama run mistral`），但在相同RAM需求下，Qwen3 8B（编程）和Llama 3.1 8B（英语推理）等较新模型在公开基准上通常得分更高。如果您的工具或教程默认使用`ollama run mistral`，请切换到`ollama run qwen3:8b`或`ollama run llama3.1:8b`以获得更好结果，而无需增加内存。注意：这与当前的24B以上"Mistral Small 3.x"系列是不同、不相关的模型，后者所需内存远超本页任何一款模型。
+- 大多数用户推荐Llama 3.2 3B——可在任何4 GB内存的机器上运行，下载时间不到5分钟，指令遵循输出质量强。8 GB内存时，Qwen3 8B提供更好的编程和多语言性能。内存要求最低的是可在2 GB内存或以下运行的Llama 3.2 1B；Gemma 4 E2B比名称显示的更大（按Ollama库，Q4_K_M下载为4.6 GB）。
+- 以100 Mbps连接为例：Llama 3.2 1B（1.3 GB）约2分钟。Gemma 4 E2B（4.6 GB）约6分钟。Llama 3.2 3B（2 GB）约3分钟。Phi-4 Mini（2.5 GB）约3分钟。Llama 3.1 8B（约5 GB）和Qwen3 8B（约5.2 GB）各约6–7分钟。模型首次下载后会缓存——后续运行几秒内启动。
+- 初学者可以尝试哪些较新的小型本地LLM（Qwen3.5、Gemma 4）？
+- Qwen3.5在Ollama库中提供0.8B、2B、4B和9B标签（下载约1.2–1.3、2.7–3.1、3.3–4.0和6.6–7.6 GB，256K上下文）；Gemma 4提供E2B、E4B和12B（4.6–7.5、6.6–9.5和7.7–8.0 GB，128K–256K上下文）。按文件大小，`ollama run qwen3.5:2b`适合4 GB内存的机器，`ollama run qwen3.5:4b`适合8 GB的机器。PromptQuorum未测试这些模型，数据来自Ollama库。
+- Ollama中各个Gemma 4模型有多大，初学者该选哪个？
+- Ollama列出的Gemma 4 E2B为4.6–7.5 GB，E4B为6.6–9.5 GB，12B为7.7–8.0 GB，26B为16–19 GB，31B为19–20 GB（因量化而异）。内存8 GB时，初学者可尝试E2B（`ollama run gemma4:e2b`）；26B和31B下载达16 GB以上，远超本页4–8 GB的范围。PromptQuorum未测试Gemma 4。
+- Qwen3.8 27B和Qwen4-35B-A3B适合作为第一个模型吗？
+- 不适合。Ollama列出Qwen3.8 27B为18 GB、Qwen4-35B-A3B为36–37 GB（1M上下文，Hugging Face上为Apache 2.0），是本页4–8 GB内存范围的数倍。请先从上表中的模型开始，再参阅[硬件指南](/zh/local-llms/local-llm-hardware-guide)后考虑这些尺寸。
+- **Ollama.（2026年）"Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) — 小型Qwen3.5模型的标签、下载大小和256K上下文。
+- **Ollama.（2026年）"Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) — Gemma 4的标签、下载大小（E2B 4.6–7.5 GB，E4B 6.6–9.5 GB，12B 7.7–8.0 GB）和上下文窗口。
+- **Alibaba Qwen Team.（2026年）"Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) — Qwen4-35B-A3B发布说明（2026年12月4日）；大小见[Ollama的Qwen4页面](https://ollama.com/library/qwen4)。
+- Llama 3.2 3B=2.5 GB内存，Phi-4 Mini=2.5 GB，Gemma 4 E2B=~5 GB，40–60词/秒。新增Llama 3.1 8B和Qwen3 8B。5款模型完整对比表+Ollama命令。
+- 交互式14张幻灯片：2026年初学者最佳本地LLM — Llama 3.2 3B（2.5 GB内存）、Phi-4 Mini（2.5 GB）、Gemma 4 E2B（~5 GB）、Llama 3.1 8B（5.5 GB）、Qwen3 8B（5.2 GB）。模型对比表、内存决策指南、地区合规性（欧盟/日本/中国/韩国）、常见错误和入门步骤。注意：幻灯片内容仍反映2026年4月的阵容（Mistral 7B、Qwen3 8B）；最新推荐已更新于上方正文，幻灯片待重新生成。下载PDF作为初学者本地LLM参考卡。
+- ~5 GB内存，40–60词/秒CPU，128K上下文，速度较快的2B模型之一。ollama run gemma4:e2b
+- 5.5 GB内存，10–18词/秒CPU，128K上下文，72% HumanEval，最佳7B/8B全能模型。ollama run llama3.1:8b
+- 大多数用户推荐Llama 3.2 3B——可在任何4 GB内存的机器上运行，下载时间不到5分钟，指令遵循输出质量强。8 GB内存时，Qwen3 8B提供更好的编程和多语言性能。内存要求最低的是可在2 GB内存或以下运行的Llama 3.2 1B；Gemma 4 E2B比名称显示的更大（按Ollama库，Q4_K_M下载为4.6 GB）。
+- Llama 3.2 1B是推荐的1B模型——约1.3 GB下载，通过`ollama run llama3.2:1b`即可在2 GB内存或以下运行。适合基础摘要和简短问答，但在多步推理上明显弱于3B以上模型。仅在硬件确实无法支持3B模型时使用。
+- 不适合——Mistral Small 3.2是一款24B参数模型，大约需要14 GB以上的内存/显存，远超本页4–8 GB的入门范围。它与本页此前推荐的7B "Mistral 7B"是不同、更大的模型。如果您有8 GB内存，请改用Llama 3.1 8B或Qwen3 8B。运行Mistral Small 3.2所需的16GB以上GPU等级请参见[硬件指南](/zh/local-llms/local-llm-hardware-guide)。
+- 从ollama.com安装Ollama，然后运行：`ollama run llama3.2:3b`启动推荐的入门模型。Ollama在首次运行时自动下载模型。这里列出的所有五款模型均在Ollama库中可用。
+- 适合以下场景：摘要、简单问答、基础代码说明和对话聊天。不适合：多步推理、复杂编程和长格式结构化写作。对于这些任务，请在8 GB内存下升级到Llama 3.1 8B或Qwen3 8B。
+- 在本表的五款模型中，Llama 3.1 8B的HumanEval数值最高（72%，Phi-4 Mini 3.8B为70%，Qwen3 8B为57.3%）；Qwen3 8B更适合多语言场景。如需专用编程模型，可试试 `ollama run qwen2.5-coder:7b`。在4–6 GB内存限制下，Phi-4 Mini 3.8B是此处所列模型中HumanEval数值最高的（2.5 GB内存达70%）。
+- 以100 Mbps连接为例：Llama 3.2 1B（1.3 GB）约2分钟。Gemma 4 E2B（4.6 GB）约6分钟。Llama 3.2 3B（2 GB）约3分钟。Phi-4 Mini（2.5 GB）约3分钟。Llama 3.1 8B（约5 GB）和Qwen3 8B（约5.2 GB）各约6–7分钟。模型首次下载后会缓存——后续运行几秒内启动。
+- 可以——所有五款可同时共存于磁盘上。如果全部安装，预留15–20 GB空间。Ollama每次只加载一个模型，在5分钟不活动后卸载。
+- 有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。
+- 初学者可以尝试哪些较新的小型本地LLM（Qwen3.5、Gemma 4）？
+- Qwen3.5在Ollama库中提供0.8B、2B、4B和9B标签（下载约1.2–1.3、2.7–3.1、3.3–4.0和6.6–7.6 GB，256K上下文）；Gemma 4提供E2B、E4B和12B（4.6–7.5、6.6–9.5和7.7–8.0 GB，128K–256K上下文）。按文件大小，`ollama run qwen3.5:2b`适合4 GB内存的机器，`ollama run qwen3.5:4b`适合8 GB的机器。PromptQuorum未测试这些模型，数据来自Ollama库。
+- Ollama中各个Gemma 4模型有多大，初学者该选哪个？
+- Ollama列出的Gemma 4 E2B为4.6–7.5 GB，E4B为6.6–9.5 GB，12B为7.7–8.0 GB，26B为16–19 GB，31B为19–20 GB（因量化而异）。内存8 GB时，初学者可尝试E2B（`ollama run gemma4:e2b`）；26B和31B下载达16 GB以上，远超本页4–8 GB的范围。PromptQuorum未测试Gemma 4。
+- Qwen3.8 27B和Qwen4-35B-A3B适合作为第一个模型吗？
+- 不适合。Ollama列出Qwen3.8 27B为18 GB、Qwen4-35B-A3B为36–37 GB（1M上下文，Hugging Face上为Apache 2.0），是本页4–8 GB内存范围的数倍。请先从上表中的模型开始，再参阅[硬件指南](/zh/local-llms/local-llm-hardware-guide)后考虑这些尺寸。
+- 2 GB内存或以下：ollama run llama3.2:1b。内存不足4 GB：ollama run qwen3.5:2b。8 GB首选：ollama run llama3.2:3b。4–6 GB注重推理：ollama run phi4-mini。8 GB+编程/多语言：ollama run qwen3:8b。
+- 로컬 AI·로컬 LLM 추천 순위: Llama 3.2 3B(2.5GB), Phi-4 Mini(2.5GB), Gemma 4 E2B(~5GB), Qwen3 8B. 모델 종류별 RAM 사양과 성능 비교, Ollama 명령어까지.
+- 순위 비교: Llama 3.2 3B (2.5 GB, 25-45 tok/s), Phi-4 Mini (2.5 GB, 뛰어난 추론), Gemma 4 E2B (~5 GB, 빠른 편에 속하는 선택지), Llama 3.1 8B, Qwen3 8B. 2026년 초보자용 로컬 LLM 5선.
+- **그게 전부입니다.** 수동 설정 불필요, GPU 없어도 됩니다. RAM이 8 GB 이상이라면 바로 시작할 수 있습니다. 4-6 GB라면 `ollama run qwen3.5:2b`가 더 새롭고 가벼운 선택지입니다 (Ollama 라이브러리 기준 다운로드 2.7-3.1 GB). `ollama run llama3.2:1b`는 더 가볍습니다 (약 1.3 GB).
+- Gemma 4 E2B는 응답 속도가 가장 중요한 RAM 8 GB 이상의 기기나, 로컬 LLM 설정을 확인하는 테스트 모델로 적합합니다. Ollama 다운로드는 Q4_K_M 기준 4.6 GB이며(라이브러리에는 변형에 따라 4.6-7.5 GB로 표시), RAM 4 GB 기기에서는 Llama 3.2 3B(2 GB) 또는 Llama 3.2 1B를 선택하십시오.
+- 초보자용 로컬 LLM 5개 모델을 RAM, CPU 추론 속도, 컨텍스트 윈도우, 사용 사례별로 비교 -- 사양은 모델 카드와 Ollama 라이브러리 기준이며, 속도는 대략적인 추정치로 PromptQuorum이 측정한 값이 아닙니다. Llama 3.2 3B가 추천 첫 번째 모델; Gemma 4 E2B는 ~5 GB RAM을 사용하는 빠른 편에 속하는 선택지입니다.
+- 초보자가 시도해 볼 수 있는 최신 소형 모델은 무엇입니까?
+- **Ollama 라이브러리에는 최신 소형 모델로 Qwen3.5(0.8B, 2B, 4B, 9B)와 Gemma 4(E2B, E4B, 12B)가 있습니다.** 아래 크기와 컨텍스트 윈도우는 Ollama 라이브러리 페이지를 기준으로 합니다. PromptQuorum은 이 모델들을 테스트하지 않았으므로 순위가 아닌 시도해 볼 선택지로 보시기 바랍니다.
+- Ollama의 크기 범위에는 태그별 양자화 변형이 모두 포함되므로, 받기 전에 태그 페이지를 확인하십시오. Qwen3.5는 Hugging Face에서 Apache 2.0 라이선스이며, Gemma 4 라이브러리 페이지에도 Apache License가 표기되어 있습니다.
+- **초보자용이 아닙니다:** Qwen3.8 27B(Ollama 18 GB)와 Qwen4-35B-A3B(36-37 GB, 1M 컨텍스트, [공식 Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 따르면 2026년 12월 4일 공개)는 이 페이지가 다루는 4-8 GB RAM 범위보다 몇 배 큽니다. 필요한 구성은 [하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하십시오.
+- **RAM 4 GB 이하**: `ollama run llama3.2:3b` (다운로드 2 GB) 또는 `ollama run qwen3.5:2b` (다운로드 2.7-3.1 GB, 256K 컨텍스트, PromptQuorum 미검증). 기본 작업에 수용 가능한 품질.
+- **RAM 8 GB, 본격 사용**: `ollama run llama3.1:8b` 또는 `ollama run qwen3:8b` -- 긴 문서, 복잡한 명령을 위한 업그레이드.
+- **주로 코딩 작업**: `ollama run llama3.1:8b` -- 이 목록에서 HumanEval 수치가 가장 높음(72%); 코딩 전용이라면 `ollama run qwen2.5-coder:7b`를 시도해 보세요.
+- **Mistral 7B를 기본 7B 모델로 선택하는 것:** Mistral 7B는 2023-2024년 커뮤니티 표준이었지만(7B, 다운로드 약 4.1 GB, `ollama run mistral`) 현재는 동일 RAM 요구사항에서 코딩의 Qwen3 8B, 영어 추론의 Llama 3.1 8B 같은 더 새로운 모델이 공개 벤치마크에서 더 높은 점수를 내는 경향이 있습니다. 도구나 튜토리얼이 기본적으로 `ollama run mistral`을 사용한다면 RAM을 늘리지 않고 더 나은 결과를 위해 `ollama run qwen3:8b` 또는 
+- 대부분의 사용자에게는 Llama 3.2 3B -- 4 GB RAM의 모든 기기에서 실행되고, 5분 이내에 다운로드되며, 우수한 명령 수행 출력을 제공합니다. RAM 8 GB에서는 Qwen3 8B가 더 나은 코딩과 다국어 성능을 제공합니다. 절대 최저 RAM에는 RAM 2 GB 이하에서 실행되는 Llama 3.2 1B를 사용하십시오. Gemma 4 E2B는 이름에서 짐작되는 것보다 크며, Ollama 라이브러리 기준 Q4_K_M 다운로드가 4.6 GB입니다.
+- 100 Mbps 연결 기준: Llama 3.2 1B (1.3 GB) 약 2분. Gemma 4 E2B (4.6 GB) 약 6분. Llama 3.2 3B (2 GB) 약 3분. Phi-4 Mini (2.5 GB) 약 3분. Llama 3.1 8B (약 5 GB)와 Qwen3 8B (약 5.2 GB)는 각각 약 6-7분. 모델은 첫 다운로드 후 캐시되어 -- 이후 실행은 수초 안에 시작됩니다.
+- 초보자가 시도해 볼 수 있는 최신 소형 로컬 LLM(Qwen3.5, Gemma 4)은 무엇입니까?
+- Qwen3.5는 Ollama 라이브러리에 0.8B, 2B, 4B, 9B 태그가 있으며(다운로드 약 1.2-1.3, 2.7-3.1, 3.3-4.0, 6.6-7.6 GB, 256K 컨텍스트), Gemma 4는 E2B, E4B, 12B가 있습니다(4.6-7.5, 6.6-9.5, 7.7-8.0 GB, 128K-256K 컨텍스트). 파일 크기 기준으로 `ollama run qwen3.5:2b`는 RAM 4 GB 기기, `ollama run qwen3.5:4b`는 8 GB 기기에 맞습니다. PromptQuorum은 이 모델들을 테스트하지 않았
+- Ollama의 Gemma 4 모델은 각각 얼마나 크며, 초보자는 어느 것을 선택해야 합니까?
+- Ollama는 Gemma 4 E2B를 4.6-7.5 GB, E4B를 6.6-9.5 GB, 12B를 7.7-8.0 GB, 26B를 16-19 GB, 31B를 19-20 GB로 표시합니다(양자화에 따라 다름). RAM 8 GB라면 초보자는 E2B(`ollama run gemma4:e2b`)를 시도해 볼 수 있습니다. 26B와 31B는 다운로드가 16 GB 이상이어서 이 페이지의 4-8 GB 범위를 크게 넘습니다. PromptQuorum은 Gemma 4를 테스트하지 않았습니다.
+- Qwen3.8 27B와 Qwen4-35B-A3B는 첫 모델로 적합합니까?
+- 아닙니다. Ollama는 Qwen3.8 27B를 18 GB, Qwen4-35B-A3B를 36-37 GB(1M 컨텍스트, Hugging Face에서 Apache 2.0)로 표시하며, 이는 이 페이지가 다루는 4-8 GB RAM 범위의 몇 배입니다. 위 표의 모델로 시작하고, 이 크기로 넘어가기 전에 [하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 확인하십시오.
+- **Ollama. (2026). "Qwen3.5 library page."** [ollama.com/library/qwen3.5](https://ollama.com/library/qwen3.5) -- 소형 Qwen3.5 모델의 태그, 다운로드 크기, 256K 컨텍스트.
+- **Ollama. (2026). "Gemma 4 library page."** [ollama.com/library/gemma4](https://ollama.com/library/gemma4) -- Gemma 4의 태그, 다운로드 크기(E2B 4.6-7.5 GB, E4B 6.6-9.5 GB, 12B 7.7-8.0 GB), 컨텍스트 윈도우.
+- **Alibaba Qwen Team. (2026). "Qwen4 repository."** [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Qwen4-35B-A3B 릴리스 안내(2026년 12월 4일). 크기는 [Ollama의 Qwen4 페이지](https://ollama.com/library/qwen4)를 참고하십시오.
+- Llama 3.2 3B = 2.5 GB RAM, 25-45 tok/s. Phi-4 Mini = 2.5 GB. Gemma 4 E2B = ~5 GB, 40-60 tok/s. Llama 3.1 8B와 Qwen3 8B 추가. 전체 비교표 및 Ollama 명령어.
+- 인터랙티브 14슬라이드 덱: 2026년 초보자 최고 로컬 LLM 5선 -- Llama 3.2 3B (2.5 GB RAM), Phi-4 Mini (2.5 GB), Gemma 4 E2B (~5 GB), Llama 3.1 8B (5.5 GB), Qwen3 8B (5.2 GB). 모델 비교표, RAM 결정 가이드, 지역별 컴플라이언스 (EU/일본/중국/한국), 흔한 실수, 첫 실행 단계를 다룹니다. 참고: 슬라이드는 2026년 4월 라인업(Mistral 7B, Qwen3 8B)을 반영하며, 최신 추천 내용은 슬라이드 재생성 전까지 위 본문
+- ~5 GB RAM. 40-60 tok/s CPU. 128K 컨텍스트. 빠른 편에 속하는 2B 모델. ollama run gemma4:e2b
+- 5.5 GB RAM. 10-18 tok/s CPU. 128K 컨텍스트. HumanEval 72%. 최고 7B/8B 올라운더. ollama run llama3.1:8b
+- 크게 크기와 용도로 나뉩니다. 크기로는 1B~3B급(Llama 3.2 3B, Gemma 4 E2B)이 4GB RAM에서도 돌아가는 경량 모델, 7B~8B급(Llama 3.1 8B, Qwen3 8B)이 8GB RAM에서 품질과 속도의 균형을 잡는 표준 모델입니다. 용도로는 일반 대화용, 코딩 특화형, 다국어·한국어에 강한 모델로 갈립니다. 처음이라면 크기부터 정하세요. 보유한 RAM이 사실상 선택지를 결정하고, 그 안에서 용도에 맞는 모델을 고르는 순서가 실패가 적습니다.
+- 로컬 LLM을 돌리려면 어떤 머신이 필요한가요?
+- 이 문서에서 다루는 5개 모델은 모두 4~8GB RAM의 일반 소비자용 하드웨어에서 Ollama 명령 한 줄로 실행됩니다. 전용 그래픽카드는 필수가 아니며, GPU가 없으면 CPU만으로도 동작하되 생성 속도가 느려집니다. 램이 8GB면 7B~8B급까지, 4GB면 1B~3B급이 현실적인 상한입니다. 새로 장비를 맞추기보다, 지금 쓰는 PC의 RAM 용량을 먼저 확인하고 그에 맞는 모델을 고르는 편이 훨씬 낫습니다.
+- 대부분의 사용자에게는 Llama 3.2 3B -- 4 GB RAM의 모든 기기에서 실행되고, 5분 이내에 다운로드되며, 우수한 명령 수행 출력을 제공합니다. RAM 8 GB에서는 Qwen3 8B가 더 나은 코딩과 다국어 성능을 제공합니다. 절대 최저 RAM에는 RAM 2 GB 이하에서 실행되는 Llama 3.2 1B를 사용하십시오. Gemma 4 E2B는 이름에서 짐작되는 것보다 크며, Ollama 라이브러리 기준 Q4_K_M 다운로드가 4.6 GB입니다.
+- 유용한 출력을 위한 실질적인 최소값은 Q4_K_M 양자화의 3B 모델에서 4 GB RAM입니다. RAM 2 GB 이하에서는 Llama 3.2 1B가 사용 가능한 가장 작은 옵션이지만 품질이 눈에 띄게 떨어집니다. 8 GB RAM은 복잡한 작업에서 현저히 더 나은 결과를 생성하는 7-8B 모델을 사용할 수 있게 해줍니다.
+- Llama 3.2 1B가 추천 1B 모델입니다 -- 다운로드 약 1.3 GB, `ollama run llama3.2:1b`로 RAM 2 GB 이하에서 실행됩니다. 기본적인 요약과 짧은 Q&A에는 사용 가능하지만 다단계 추론에서는 3B 이상 모델보다 눈에 띄게 약합니다. 하드웨어가 정말로 3B 모델을 지원할 수 없을 때만 사용하세요.
+- 아닙니다 -- Mistral Small 3.2는 24B 파라미터 모델로 약 14 GB 이상의 RAM/VRAM이 필요하며, 이 페이지가 다루는 4-8 GB 초보자 범위를 크게 초과합니다. 이는 과거 이 페이지에서 추천했던 7B "Mistral 7B"와는 다른, 더 큰 모델입니다. RAM이 8 GB라면 대신 Llama 3.1 8B나 Qwen3 8B로 시작하세요. Mistral Small 3.2를 실행하는 데 필요한 16GB 이상 GPU 등급은 [하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를
+- ollama.com에서 Ollama를 설치한 후 추천 입문 모델을 위해 `ollama run llama3.2:3b`를 실행합니다. Ollama는 첫 실행 시 모델을 다운로드합니다. 여기에 나열된 5개 모델 모두 Ollama 라이브러리에 있습니다.
+- 7B 모델은 복잡한 명령과 추론에서 눈에 띄게 더 나은 출력을 생성합니다. 3B 모델은 RAM의 약 절반을 사용하고 2-3배 빠르게 실행됩니다. 선택은 거의 항상 사용 가능한 RAM에 의해 결정됩니다 -- 4-6 GB 기기에서는 3B, 8 GB 기기에서는 7B를 사용하세요.
+- 이 표의 5개 모델 중 HumanEval 수치가 가장 높은 것은 Llama 3.1 8B입니다(72%, Phi-4 Mini 3.8B는 70%, Qwen3 8B는 57.3%). 다국어 용도에는 Qwen3 8B가 적합합니다. 코딩 전용 모델이 필요하면 `ollama run qwen2.5-coder:7b`를 시도해 보세요. 4-6 GB RAM으로 제한된 경우 여기에 소개된 모델 중 Phi-4 Mini 3.8B의 HumanEval 수치가 가장 높습니다 (2.5 GB RAM에서 70%).
+- Qwen3 8B는 한국어, 중국어, 일본어, 아랍어, 주요 유럽 언어를 포함한 29개 이상 언어를 기본 지원합니다. 커뮤니티 보고에 따르면 토크나이저가 Llama보다 비영어 텍스트에서 더 적은 토큰을 쓰는 경향이 있으며, 결과는 텍스트에 따라 다릅니다.
+- 100 Mbps 연결 기준: Llama 3.2 1B (1.3 GB) 약 2분. Gemma 4 E2B (4.6 GB) 약 6분. Llama 3.2 3B (2 GB) 약 3분. Phi-4 Mini (2.5 GB) 약 3분. Llama 3.1 8B (약 5 GB)와 Qwen3 8B (약 5.2 GB)는 각각 약 6-7분. 모델은 첫 다운로드 후 캐시되어 -- 이후 실행은 수초 안에 시작됩니다.
+- 여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?
+- 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.
+- 초보자가 시도해 볼 수 있는 최신 소형 로컬 LLM(Qwen3.5, Gemma 4)은 무엇입니까?
+- Qwen3.5는 Ollama 라이브러리에 0.8B, 2B, 4B, 9B 태그가 있으며(다운로드 약 1.2-1.3, 2.7-3.1, 3.3-4.0, 6.6-7.6 GB, 256K 컨텍스트), Gemma 4는 E2B, E4B, 12B가 있습니다(4.6-7.5, 6.6-9.5, 7.7-8.0 GB, 128K-256K 컨텍스트). 파일 크기 기준으로 `ollama run qwen3.5:2b`는 RAM 4 GB 기기, `ollama run qwen3.5:4b`는 8 GB 기기에 맞습니다. PromptQuorum은 이 모델들을 테스트하지 않았
+- Ollama의 Gemma 4 모델은 각각 얼마나 크며, 초보자는 어느 것을 선택해야 합니까?
+- Ollama는 Gemma 4 E2B를 4.6-7.5 GB, E4B를 6.6-9.5 GB, 12B를 7.7-8.0 GB, 26B를 16-19 GB, 31B를 19-20 GB로 표시합니다(양자화에 따라 다름). RAM 8 GB라면 초보자는 E2B(`ollama run gemma4:e2b`)를 시도해 볼 수 있습니다. 26B와 31B는 다운로드가 16 GB 이상이어서 이 페이지의 4-8 GB 범위를 크게 넘습니다. PromptQuorum은 Gemma 4를 테스트하지 않았습니다.
+- Qwen3.8 27B와 Qwen4-35B-A3B는 첫 모델로 적합합니까?
+- 아닙니다. Ollama는 Qwen3.8 27B를 18 GB, Qwen4-35B-A3B를 36-37 GB(1M 컨텍스트, Hugging Face에서 Apache 2.0)로 표시하며, 이는 이 페이지가 다루는 4-8 GB RAM 범위의 몇 배입니다. 위 표의 모델로 시작하고, 이 크기로 넘어가기 전에 [하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 확인하십시오.
+- 2 GB RAM 이하: ollama run llama3.2:1b. 4 GB RAM 미만: ollama run qwen3.5:2b. 8 GB RAM, 첫 번째 모델: ollama run llama3.2:3b. 4-6 GB RAM, 추론 중심: ollama run phi4-mini. 8 GB+ 코딩/다국어: ollama run qwen3:8b.

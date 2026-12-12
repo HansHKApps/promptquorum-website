@@ -17,3 +17,209 @@
 - 根据项目的[Releases页面](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)，Atomic Chat在GitHub上的最新版本为2.6.11，发布于2026年12月11日（2026年12月12日核对）。PromptQuorum未测试此版本。
 - Atomic Chat의 최신 버전은 무엇인가요?
 - 프로젝트의 [Releases 페이지](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)에 따르면 GitHub의 Atomic Chat 최신 릴리스는 2026년 12월 11일에 공개된 2.6.11입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD~1)
+- Version reviewed: v2.6.11, released 11 December 2026; the repository was last updated on 11 December 2026
+- Platforms: macOS (Apple Silicon M1+, macOS 13.6+), Windows (x64), Linux (x86_64), iOS, and Android
+- Apple Silicon M1+, macOS 13.6+
+- The repository describes more than a dozen engines behind one API, each shown as a provider only where it can run. The engines most relevant for readers choosing between the formats above:
+- macOS (Apple Silicon M1 or later, macOS 13.6+), Windows (x64), Linux (x86_64), iOS, and Android — available via the Apple App Store, Google Play, and direct desktop downloads.
+- The latest release of Atomic Chat on GitHub is 2.6.11, published on 11 December 2026, according to the [project Releases page](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum has not tested this version.
+- Is Atomic Chat safe to use?
+- The source code is public under Apache 2.0 on [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat), so it can be inspected, and the README states the local API server is bound to 127.0.0.1 by default. The vendor says local inference sends no data off your device; that is the vendor's own claim and 
+- Can Atomic Chat generate images, video or audio?
+- According to the project README, the desktop app has Images, Videos and Audios tabs backed by stable-diffusion.cpp (image models such as FLUX and Qwen-Image, video models such as Wan 2.2 and LTX-2) and audio.cpp (speech, music and sound effects). PromptQuorum has not tested these features, and the R
+- Does Atomic Chat work on Android and iPhone?
+- Yes. The README links the Android app on Google Play and the iOS app on the Apple App Store. The project publishes RAM guidance for desktop only (8 GB for 3B models, 16 GB for 7B, 32 GB for 13B), so on a phone check the model size against the device memory. PromptQuorum has not tested the mobile app
+- الإصدار الذي جرت مراجعته: v2.6.11، صدر في 11 ديسمبر 2026؛ وآخر تحديث للمستودع في 11 ديسمبر 2026
+- المنصات: macOS (‏Apple Silicon M1 فأحدث، macOS 13.6+)، Windows (x64)، Linux (x86_64)، iOS، وAndroid
+- Apple Silicon M1+‏, macOS 13.6+
+- يصف المستودع أكثر من اثني عشر محركًا خلف واجهة API واحدة، يظهر كل منها كمزوّد فقط حيث يمكنه العمل. وأكثرها صلة بمن يختار بين الصيغ المذكورة أعلاه:
+- macOS (‏Apple Silicon M1 فأحدث، macOS 13.6+)، Windows (x64)، Linux (x86_64)، iOS، وAndroid — متوفر عبر Apple App Store وGoogle Play وتنزيلات سطح المكتب المباشرة.
+- أحدث إصدار من Atomic Chat على GitHub هو 2.6.11، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). لم تختبر PromptQuorum هذا الإصدار.
+- الشيفرة المصدرية متاحة للعامة بترخيص Apache 2.0 على [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) ويمكن فحصها، ويذكر ملف README أن خادم API المحلي مرتبط افتراضيًا بالعنوان 127.0.0.1. يقول المطوّر إن الاستدلال المحلي لا يرسل أي بيانات خارج جهازك؛ وهذا ادعاء من المطوّر نفسه ولم تدققه PromptQuo
+- هل يستطيع Atomic Chat توليد الصور أو الفيديو أو الصوت؟
+- وفق ملف README الخاص بالمشروع، يضم تطبيق سطح المكتب تبويبات Images وVideos وAudios المعتمدة على stable-diffusion.cpp (نماذج صور مثل FLUX وQwen-Image ونماذج فيديو مثل Wan 2.2 وLTX-2) وaudio.cpp (الكلام والموسيقى والمؤثرات الصوتية). لم تختبر PromptQuorum هذه الميزات، ولا يوضح README أيًّا منها متاح في
+- هل يعمل Atomic Chat على Android وiPhone؟
+- نعم. يشير README إلى تطبيق Android على Google Play وتطبيق iOS على Apple App Store. ينشر المشروع توصيات الذاكرة العشوائية لسطح المكتب فقط (8 GB للنماذج 3B و16 GB لـ 7B و32 GB لـ 13B)، لذا قارن حجم النموذج بذاكرة الهاتف. لم تختبر PromptQuorum تطبيقات الجوال.
+- Geprüfte Version: v2.6.11, veröffentlicht am 11. Dezember 2026; das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert
+- Plattformen: macOS (Apple Silicon M1+, macOS 13.6+), Windows (x64), Linux (x86_64), iOS und Android
+- Apple Silicon M1+, macOS 13.6+
+- Das Repository beschreibt mehr als zwölf Engines hinter einer einzigen API, die jeweils nur dort als Anbieter erscheinen, wo sie laufen können. Die für die Wahl zwischen den oben genannten Formaten wichtigsten:
+- macOS (Apple Silicon M1 oder neuer, macOS 13.6+), Windows (x64), Linux (x86_64), iOS und Android — verfügbar über den Apple App Store, Google Play sowie direkte Desktop-Downloads.
+- Die neueste Version von Atomic Chat auf GitHub ist 2.6.11, veröffentlicht am 11. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum hat diese Version nicht getestet.
+- Der Quellcode ist unter Apache 2.0 auf [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) öffentlich und kann geprüft werden; laut README ist der lokale API-Server standardmäßig an 127.0.0.1 gebunden. Der Anbieter gibt an, dass bei lokaler Inferenz keine Daten Ihr Gerät verlassen; das ist seine e
+- Kann Atomic Chat Bilder, Videos oder Audio erzeugen?
+- Laut README hat die Desktop-App die Tabs Images, Videos und Audios, die auf stable-diffusion.cpp (Bildmodelle wie FLUX und Qwen-Image, Videomodelle wie Wan 2.2 und LTX-2) und audio.cpp (Sprache, Musik und Soundeffekte) aufbauen. PromptQuorum hat diese Funktionen nicht getestet, und das README sagt n
+- Läuft Atomic Chat auf Android und iPhone?
+- Ja. Das README verlinkt die Android-App bei Google Play und die iOS-App im Apple App Store. Das Projekt nennt RAM-Empfehlungen nur für den Desktop (8 GB für 3B-Modelle, 16 GB für 7B, 32 GB für 13B); prüfen Sie auf dem Smartphone daher die Modellgröße gegen den Gerätespeicher. PromptQuorum hat die mo
+- Versión revisada: v2.6.11, publicada el 11 de diciembre de 2026; el repositorio se actualizó por última vez el 11 de diciembre de 2026
+- Plataformas: macOS (Apple Silicon M1 o superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS y Android
+- Apple Silicon M1+, macOS 13.6+
+- El repositorio describe más de doce motores detrás de una sola API, cada uno visible como proveedor solo donde puede ejecutarse. Los más relevantes para elegir entre los formatos anteriores:
+- macOS (Apple Silicon M1 o superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS y Android, disponible a través de la Apple App Store, Google Play y descargas directas de escritorio.
+- La última versión de Atomic Chat en GitHub es la 2.6.11, publicada el 11 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum no ha probado esta versión.
+- ¿Es seguro usar Atomic Chat?
+- El código fuente es público bajo Apache 2.0 en [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat), así que se puede revisar, y el README indica que el servidor de API local está vinculado a 127.0.0.1 de forma predeterminada. El desarrollador afirma que la inferencia local no envía datos fuera de 
+- ¿Puede Atomic Chat generar imágenes, vídeo o audio?
+- Según el README del proyecto, la aplicación de escritorio tiene pestañas Images, Videos y Audios basadas en stable-diffusion.cpp (modelos de imagen como FLUX y Qwen-Image, modelos de vídeo como Wan 2.2 y LTX-2) y audio.cpp (voz, música y efectos de sonido). PromptQuorum no ha probado estas funciones
+- ¿Funciona Atomic Chat en Android y iPhone?
+- Sí. El README enlaza la app de Android en Google Play y la de iOS en la App Store de Apple. El proyecto solo publica recomendaciones de RAM para escritorio (8 GB para modelos de 3B, 16 GB para 7B, 32 GB para 13B); en un teléfono, compara el tamaño del modelo con la memoria del dispositivo. PromptQuo
+- Version testée : v2.6.11, publiée le 11 décembre 2026 ; le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026
+- Plateformes : macOS (Apple Silicon M1+, macOS 13.6+), Windows (x64), Linux (x86_64), iOS et Android
+- Apple Silicon M1+, macOS 13.6+
+- Le dépôt décrit plus de douze moteurs derrière une seule API, chacun n\'apparaissant comme fournisseur que là où il peut fonctionner. Ceux qui comptent le plus pour choisir entre les formats ci-dessus :
+- macOS (Apple Silicon M1 ou supérieur, macOS 13.6+), Windows (x64), Linux (x86_64), iOS et Android — disponible via l\'App Store d\'Apple, Google Play et des téléchargements directs pour ordinateur.
+- La dernière version de Atomic Chat sur GitHub est la 2.6.11, publiée le 11 décembre 2026, selon la [page des Releases du projet](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum n'a pas testé cette version.
+- Le code source est public sous licence Apache 2.0 sur [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) et peut donc être inspecté ; selon le README, le serveur d'API local est lié à 127.0.0.1 par défaut. L'éditeur affirme que l'inférence locale n'envoie aucune donnée hors de votre appareil ; c'
+- Atomic Chat peut-il générer des images, des vidéos ou de l'audio ?
+- D'après le README du projet, l'application de bureau propose des onglets Images, Videos et Audios reposant sur stable-diffusion.cpp (modèles d'image comme FLUX et Qwen-Image, modèles vidéo comme Wan 2.2 et LTX-2) et audio.cpp (voix, musique et effets sonores). PromptQuorum n'a pas testé ces fonction
+- Atomic Chat fonctionne-t-il sur Android et iPhone ?
+- Oui. Le README renvoie vers l'application Android sur Google Play et l'application iOS sur l'App Store d'Apple. Le projet ne publie de recommandations de RAM que pour le bureau (8 Go pour les modèles 3B, 16 Go pour 7B, 32 Go pour 13B) ; sur un téléphone, comparez donc la taille du modèle à la mémoir
+- 確認したバージョン：v2.6.11（2026年12月11日リリース）、リポジトリの最終更新は2026年12月11日
+- 対応プラットフォーム：macOS（Apple Silicon M1以降、macOS 13.6以降）、Windows（x64）、Linux（x86_64）、iOS、Android
+- Apple Silicon M1以降, macOS 13.6以降
+- リポジトリでは、1つのAPIの背後に12以上のエンジンがあると説明されており、各エンジンは実行可能な環境でのみプロバイダーとして表示されます。上記の形式を選ぶ際に特に重要なものは次のとおりです。
+- macOS（Apple Silicon M1以降、macOS 13.6以降）、Windows（x64）、Linux（x86_64）、iOS、Androidに対応しており、Apple App Store、Google Play、およびデスクトップ直接ダウンロードから入手できます。
+- プロジェクトの[Releasesページ](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)によれば、GitHub上のAtomic Chatの最新リリースは2.6.11で、2026年12月11日に公開されています。PromptQuorumはこのバージョンをテストしていません。
+- ソースコードはApache 2.0で[GitHub](https://github.com/AtomicBot-ai/Atomic-Chat)に公開されており、内容を確認できます。READMEによると、ローカルAPIサーバーは既定で127.0.0.1にバインドされます。開発元はローカル推論ではデータがデバイスの外に出ないと説明していますが、これは開発元自身の主張であり、PromptQuorumは監査していません。入手先は[atomic.chat](https://atomic.chat)、Apple App Store、Google Play、GitHubのReleasesページに限定してくだ
+- Atomic Chatで画像・動画・音声を生成できますか。
+- プロジェクトのREADMEによると、デスクトップアプリにはstable-diffusion.cpp（FLUXやQwen-Imageなどの画像モデル、Wan 2.2やLTX-2などの動画モデル）とaudio.cpp（音声、音楽、効果音）を使うImages、Videos、Audiosタブがあります。PromptQuorumはこれらの機能をテストしておらず、READMEにもiOS・Androidアプリで使える機能は記載されていません。
+- Atomic ChatはAndroidとiPhoneで使えますか。
+- はい。READMEにはGoogle PlayのAndroidアプリとApple App StoreのiOSアプリへのリンクがあります。プロジェクトがRAMの目安を公開しているのはデスクトップのみ（3Bモデルで8 GB、7Bで16 GB、13Bで32 GB）なので、スマートフォンではモデルサイズを端末のメモリと照らし合わせてください。PromptQuorumはモバイルアプリをテストしていません。
+- Versão analisada: v2.6.11, lançada em 11 de dezembro de 2026; o repositório foi atualizado pela última vez em 11 de dezembro de 2026
+- Plataformas: macOS (Apple Silicon M1 ou superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS e Android
+- Apple Silicon M1+, macOS 13.6+
+- O repositório descreve mais de doze motores por trás de uma única API, cada um exibido como provedor apenas onde pode rodar. Os mais relevantes para quem escolhe entre os formatos acima:
+- macOS (Apple Silicon M1 ou superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS e Android — disponível pela Apple App Store, Google Play e downloads diretos para desktop.
+- A versão mais recente do Atomic Chat no GitHub é a 2.6.11, publicada em 11 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). A PromptQuorum não testou esta versão.
+- O código-fonte é público sob Apache 2.0 no [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) e pode ser inspecionado; segundo o README, o servidor de API local fica vinculado a 127.0.0.1 por padrão. O desenvolvedor afirma que a inferência local não envia dados para fora do seu dispositivo; essa 
+- O Atomic Chat gera imagens, vídeo ou áudio?
+- Segundo o README do projeto, o app de desktop tem abas Images, Videos e Audios baseadas em stable-diffusion.cpp (modelos de imagem como FLUX e Qwen-Image, modelos de vídeo como Wan 2.2 e LTX-2) e audio.cpp (fala, música e efeitos sonoros). A PromptQuorum não testou esses recursos, e o README não diz
+- O Atomic Chat funciona no Android e no iPhone?
+- Sim. O README aponta o app Android no Google Play e o app iOS na App Store da Apple. O projeto só publica recomendações de RAM para desktop (8 GB para modelos de 3B, 16 GB para 7B, 32 GB para 13B); no celular, compare o tamanho do modelo com a memória do aparelho. A PromptQuorum não testou os apps m
+- 评测版本：v2.6.11，发布于2026年12月11日；仓库最近一次更新为2026年12月11日
+- 支持平台：macOS（Apple Silicon M1 及以上，macOS 13.6+）、Windows（x64）、Linux（x86_64）、iOS 和 Android
+- Apple Silicon M1+，macOS 13.6+
+- 仓库说明在同一个 API 背后有十二个以上的引擎，每个引擎只在能运行的平台上显示为提供方。对于选择上述格式的读者来说，最相关的是：
+- macOS（Apple Silicon M1 及以上，macOS 13.6+）、Windows（x64）、Linux（x86_64）、iOS 和 Android——可通过 Apple App Store、Google Play 获取，也可直接下载桌面版本。
+- 根据项目的[Releases页面](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)，Atomic Chat在GitHub上的最新版本为2.6.11，发布于2026年12月11日。PromptQuorum未测试此版本。
+- 源代码以 Apache 2.0 许可在 [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) 公开，可以自行审查；README 说明本地 API 服务默认绑定到 127.0.0.1。厂商称本地推理不会把数据发送到设备之外，这是厂商自己的说法，PromptQuorum 未对其进行审计。请只从 [atomic.chat](https://atomic.chat)、Apple App Store、Google Play 或 GitHub Releases 页面下载；另外，你连接的云服务商会按其自身条款接收你的提示词。
+- Atomic Chat 能生成图像、视频或音频吗？
+- 根据项目 README，桌面版有 Images、Videos 和 Audios 标签页，分别基于 stable-diffusion.cpp（FLUX、Qwen-Image 等图像模型，Wan 2.2、LTX-2 等视频模型）和 audio.cpp（语音、音乐和音效）。PromptQuorum 未测试这些功能，README 也没有说明哪些功能在 iOS 和 Android 应用中可用。
+- Atomic Chat 能在 Android 和 iPhone 上使用吗？
+- 可以。README 提供了 Google Play 上的 Android 应用和 Apple App Store 上的 iOS 应用链接。项目只公布了桌面端的内存建议（3B 模型 8 GB，7B 为 16 GB，13B 为 32 GB），因此在手机上请对照设备内存选择模型大小。PromptQuorum 未测试移动端应用。
+- 검토한 버전: v2.6.11, 2026년 12월 11일 출시; 저장소는 2026년 12월 11일에 마지막으로 업데이트되었습니다
+- 지원 플랫폼: macOS(Apple Silicon M1 이상, macOS 13.6+), Windows(x64), Linux(x86_64), iOS, Android
+- Apple Silicon M1+, macOS 13.6+
+- 저장소는 하나의 API 뒤에 12개 이상의 엔진이 있다고 설명하며, 각 엔진은 실행 가능한 환경에서만 제공자로 표시됩니다. 위의 형식 중에서 고르는 독자에게 가장 관련 있는 엔진은 다음과 같습니다.
+- macOS(Apple Silicon M1 이상, macOS 13.6+), Windows(x64), Linux(x86_64), iOS, Android를 지원하며, Apple App Store, Google Play, 데스크톱 직접 다운로드로 이용할 수 있습니다.
+- 프로젝트의 [Releases 페이지](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)에 따르면 GitHub의 Atomic Chat 최신 릴리스는 2026년 12월 11일에 공개된 2.6.11입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- 소스 코드는 Apache 2.0 라이선스로 [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat)에 공개되어 있어 직접 검토할 수 있으며, README에 따르면 로컬 API 서버는 기본적으로 127.0.0.1에 바인딩됩니다. 개발사는 로컬 추론 시 데이터가 기기 밖으로 나가지 않는다고 밝히고 있으나, 이는 개발사 자체의 주장이며 PromptQuorum은 감사하지 않았습니다. [atomic.chat](https://atomic.chat), Apple App Store, Google Play, 
+- Atomic Chat으로 이미지, 영상, 오디오를 생성할 수 있나요?
+- 프로젝트 README에 따르면 데스크톱 앱에는 stable-diffusion.cpp(FLUX, Qwen-Image 등 이미지 모델과 Wan 2.2, LTX-2 등 영상 모델) 및 audio.cpp(음성, 음악, 효과음) 기반의 Images, Videos, Audios 탭이 있습니다. PromptQuorum은 이 기능들을 테스트하지 않았으며, README에는 iOS와 Android 앱에서 어떤 기능을 쓸 수 있는지 나와 있지 않습니다.
+- Atomic Chat은 Android와 iPhone에서 작동하나요?
+- 예. README에 Google Play의 Android 앱과 Apple App Store의 iOS 앱 링크가 있습니다. 프로젝트는 데스크톱 기준 RAM 권장 사양만 공개하고 있으므로(3B 모델 8 GB, 7B 16 GB, 13B 32 GB), 휴대폰에서는 모델 크기를 기기 메모리와 비교해 선택하십시오. PromptQuorum은 모바일 앱을 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD~1)
+- Version reviewed: v2.6.11, released 11 December 2026; the repository was last updated on 11 December 2026
+- Platforms: macOS (Apple Silicon M1+, macOS 13.6+), Windows (x64), Linux (x86_64), iOS, and Android
+- Apple Silicon M1+, macOS 13.6+
+- The repository describes more than a dozen engines behind one API, each shown as a provider only where it can run. The engines most relevant for readers choosing between the formats above:
+- macOS (Apple Silicon M1 or later, macOS 13.6+), Windows (x64), Linux (x86_64), iOS, and Android — available via the Apple App Store, Google Play, and direct desktop downloads.
+- The latest release of Atomic Chat on GitHub is 2.6.11, published on 11 December 2026, according to the [project Releases page](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum has not tested this version.
+- Is Atomic Chat safe to use?
+- The source code is public under Apache 2.0 on [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat), so it can be inspected, and the README states the local API server is bound to 127.0.0.1 by default. The vendor says local inference sends no data off your device; that is the vendor's own claim and 
+- Can Atomic Chat generate images, video or audio?
+- According to the project README, the desktop app has Images, Videos and Audios tabs backed by stable-diffusion.cpp (image models such as FLUX and Qwen-Image, video models such as Wan 2.2 and LTX-2) and audio.cpp (speech, music and sound effects). PromptQuorum has not tested these features, and the R
+- Does Atomic Chat work on Android and iPhone?
+- Yes. The README links the Android app on Google Play and the iOS app on the Apple App Store. The project publishes RAM guidance for desktop only (8 GB for 3B models, 16 GB for 7B, 32 GB for 13B), so on a phone check the model size against the device memory. PromptQuorum has not tested the mobile app
+- الإصدار الذي جرت مراجعته: v2.6.11، صدر في 11 ديسمبر 2026؛ وآخر تحديث للمستودع في 11 ديسمبر 2026
+- المنصات: macOS (‏Apple Silicon M1 فأحدث، macOS 13.6+)، Windows (x64)، Linux (x86_64)، iOS، وAndroid
+- Apple Silicon M1+‏, macOS 13.6+
+- يصف المستودع أكثر من اثني عشر محركًا خلف واجهة API واحدة، يظهر كل منها كمزوّد فقط حيث يمكنه العمل. وأكثرها صلة بمن يختار بين الصيغ المذكورة أعلاه:
+- macOS (‏Apple Silicon M1 فأحدث، macOS 13.6+)، Windows (x64)، Linux (x86_64)، iOS، وAndroid — متوفر عبر Apple App Store وGoogle Play وتنزيلات سطح المكتب المباشرة.
+- أحدث إصدار من Atomic Chat على GitHub هو 2.6.11، نُشر في 11 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). لم تختبر PromptQuorum هذا الإصدار.
+- الشيفرة المصدرية متاحة للعامة بترخيص Apache 2.0 على [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) ويمكن فحصها، ويذكر ملف README أن خادم API المحلي مرتبط افتراضيًا بالعنوان 127.0.0.1. يقول المطوّر إن الاستدلال المحلي لا يرسل أي بيانات خارج جهازك؛ وهذا ادعاء من المطوّر نفسه ولم تدققه PromptQuo
+- هل يستطيع Atomic Chat توليد الصور أو الفيديو أو الصوت؟
+- وفق ملف README الخاص بالمشروع، يضم تطبيق سطح المكتب تبويبات Images وVideos وAudios المعتمدة على stable-diffusion.cpp (نماذج صور مثل FLUX وQwen-Image ونماذج فيديو مثل Wan 2.2 وLTX-2) وaudio.cpp (الكلام والموسيقى والمؤثرات الصوتية). لم تختبر PromptQuorum هذه الميزات، ولا يوضح README أيًّا منها متاح في
+- هل يعمل Atomic Chat على Android وiPhone؟
+- نعم. يشير README إلى تطبيق Android على Google Play وتطبيق iOS على Apple App Store. ينشر المشروع توصيات الذاكرة العشوائية لسطح المكتب فقط (8 GB للنماذج 3B و16 GB لـ 7B و32 GB لـ 13B)، لذا قارن حجم النموذج بذاكرة الهاتف. لم تختبر PromptQuorum تطبيقات الجوال.
+- Geprüfte Version: v2.6.11, veröffentlicht am 11. Dezember 2026; das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert
+- Plattformen: macOS (Apple Silicon M1+, macOS 13.6+), Windows (x64), Linux (x86_64), iOS und Android
+- Apple Silicon M1+, macOS 13.6+
+- Das Repository beschreibt mehr als zwölf Engines hinter einer einzigen API, die jeweils nur dort als Anbieter erscheinen, wo sie laufen können. Die für die Wahl zwischen den oben genannten Formaten wichtigsten:
+- macOS (Apple Silicon M1 oder neuer, macOS 13.6+), Windows (x64), Linux (x86_64), iOS und Android — verfügbar über den Apple App Store, Google Play sowie direkte Desktop-Downloads.
+- Die neueste Version von Atomic Chat auf GitHub ist 2.6.11, veröffentlicht am 11. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum hat diese Version nicht getestet.
+- Der Quellcode ist unter Apache 2.0 auf [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) öffentlich und kann geprüft werden; laut README ist der lokale API-Server standardmäßig an 127.0.0.1 gebunden. Der Anbieter gibt an, dass bei lokaler Inferenz keine Daten Ihr Gerät verlassen; das ist seine e
+- Kann Atomic Chat Bilder, Videos oder Audio erzeugen?
+- Laut README hat die Desktop-App die Tabs Images, Videos und Audios, die auf stable-diffusion.cpp (Bildmodelle wie FLUX und Qwen-Image, Videomodelle wie Wan 2.2 und LTX-2) und audio.cpp (Sprache, Musik und Soundeffekte) aufbauen. PromptQuorum hat diese Funktionen nicht getestet, und das README sagt n
+- Läuft Atomic Chat auf Android und iPhone?
+- Ja. Das README verlinkt die Android-App bei Google Play und die iOS-App im Apple App Store. Das Projekt nennt RAM-Empfehlungen nur für den Desktop (8 GB für 3B-Modelle, 16 GB für 7B, 32 GB für 13B); prüfen Sie auf dem Smartphone daher die Modellgröße gegen den Gerätespeicher. PromptQuorum hat die mo
+- Versión revisada: v2.6.11, publicada el 11 de diciembre de 2026; el repositorio se actualizó por última vez el 11 de diciembre de 2026
+- Plataformas: macOS (Apple Silicon M1 o superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS y Android
+- Apple Silicon M1+, macOS 13.6+
+- El repositorio describe más de doce motores detrás de una sola API, cada uno visible como proveedor solo donde puede ejecutarse. Los más relevantes para elegir entre los formatos anteriores:
+- macOS (Apple Silicon M1 o superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS y Android, disponible a través de la Apple App Store, Google Play y descargas directas de escritorio.
+- La última versión de Atomic Chat en GitHub es la 2.6.11, publicada el 11 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum no ha probado esta versión.
+- ¿Es seguro usar Atomic Chat?
+- El código fuente es público bajo Apache 2.0 en [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat), así que se puede revisar, y el README indica que el servidor de API local está vinculado a 127.0.0.1 de forma predeterminada. El desarrollador afirma que la inferencia local no envía datos fuera de 
+- ¿Puede Atomic Chat generar imágenes, vídeo o audio?
+- Según el README del proyecto, la aplicación de escritorio tiene pestañas Images, Videos y Audios basadas en stable-diffusion.cpp (modelos de imagen como FLUX y Qwen-Image, modelos de vídeo como Wan 2.2 y LTX-2) y audio.cpp (voz, música y efectos de sonido). PromptQuorum no ha probado estas funciones
+- ¿Funciona Atomic Chat en Android y iPhone?
+- Sí. El README enlaza la app de Android en Google Play y la de iOS en la App Store de Apple. El proyecto solo publica recomendaciones de RAM para escritorio (8 GB para modelos de 3B, 16 GB para 7B, 32 GB para 13B); en un teléfono, compara el tamaño del modelo con la memoria del dispositivo. PromptQuo
+- Version testée : v2.6.11, publiée le 11 décembre 2026 ; le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026
+- Plateformes : macOS (Apple Silicon M1+, macOS 13.6+), Windows (x64), Linux (x86_64), iOS et Android
+- Apple Silicon M1+, macOS 13.6+
+- Le dépôt décrit plus de douze moteurs derrière une seule API, chacun n\'apparaissant comme fournisseur que là où il peut fonctionner. Ceux qui comptent le plus pour choisir entre les formats ci-dessus :
+- macOS (Apple Silicon M1 ou supérieur, macOS 13.6+), Windows (x64), Linux (x86_64), iOS et Android — disponible via l\'App Store d\'Apple, Google Play et des téléchargements directs pour ordinateur.
+- La dernière version de Atomic Chat sur GitHub est la 2.6.11, publiée le 11 décembre 2026, selon la [page des Releases du projet](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). PromptQuorum n'a pas testé cette version.
+- Le code source est public sous licence Apache 2.0 sur [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) et peut donc être inspecté ; selon le README, le serveur d'API local est lié à 127.0.0.1 par défaut. L'éditeur affirme que l'inférence locale n'envoie aucune donnée hors de votre appareil ; c'
+- Atomic Chat peut-il générer des images, des vidéos ou de l'audio ?
+- D'après le README du projet, l'application de bureau propose des onglets Images, Videos et Audios reposant sur stable-diffusion.cpp (modèles d'image comme FLUX et Qwen-Image, modèles vidéo comme Wan 2.2 et LTX-2) et audio.cpp (voix, musique et effets sonores). PromptQuorum n'a pas testé ces fonction
+- Atomic Chat fonctionne-t-il sur Android et iPhone ?
+- Oui. Le README renvoie vers l'application Android sur Google Play et l'application iOS sur l'App Store d'Apple. Le projet ne publie de recommandations de RAM que pour le bureau (8 Go pour les modèles 3B, 16 Go pour 7B, 32 Go pour 13B) ; sur un téléphone, comparez donc la taille du modèle à la mémoir
+- 確認したバージョン：v2.6.11（2026年12月11日リリース）、リポジトリの最終更新は2026年12月11日
+- 対応プラットフォーム：macOS（Apple Silicon M1以降、macOS 13.6以降）、Windows（x64）、Linux（x86_64）、iOS、Android
+- Apple Silicon M1以降, macOS 13.6以降
+- リポジトリでは、1つのAPIの背後に12以上のエンジンがあると説明されており、各エンジンは実行可能な環境でのみプロバイダーとして表示されます。上記の形式を選ぶ際に特に重要なものは次のとおりです。
+- macOS（Apple Silicon M1以降、macOS 13.6以降）、Windows（x64）、Linux（x86_64）、iOS、Androidに対応しており、Apple App Store、Google Play、およびデスクトップ直接ダウンロードから入手できます。
+- プロジェクトの[Releasesページ](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)によれば、GitHub上のAtomic Chatの最新リリースは2.6.11で、2026年12月11日に公開されています。PromptQuorumはこのバージョンをテストしていません。
+- ソースコードはApache 2.0で[GitHub](https://github.com/AtomicBot-ai/Atomic-Chat)に公開されており、内容を確認できます。READMEによると、ローカルAPIサーバーは既定で127.0.0.1にバインドされます。開発元はローカル推論ではデータがデバイスの外に出ないと説明していますが、これは開発元自身の主張であり、PromptQuorumは監査していません。入手先は[atomic.chat](https://atomic.chat)、Apple App Store、Google Play、GitHubのReleasesページに限定してくだ
+- Atomic Chatで画像・動画・音声を生成できますか。
+- プロジェクトのREADMEによると、デスクトップアプリにはstable-diffusion.cpp（FLUXやQwen-Imageなどの画像モデル、Wan 2.2やLTX-2などの動画モデル）とaudio.cpp（音声、音楽、効果音）を使うImages、Videos、Audiosタブがあります。PromptQuorumはこれらの機能をテストしておらず、READMEにもiOS・Androidアプリで使える機能は記載されていません。
+- Atomic ChatはAndroidとiPhoneで使えますか。
+- はい。READMEにはGoogle PlayのAndroidアプリとApple App StoreのiOSアプリへのリンクがあります。プロジェクトがRAMの目安を公開しているのはデスクトップのみ（3Bモデルで8 GB、7Bで16 GB、13Bで32 GB）なので、スマートフォンではモデルサイズを端末のメモリと照らし合わせてください。PromptQuorumはモバイルアプリをテストしていません。
+- Versão analisada: v2.6.11, lançada em 11 de dezembro de 2026; o repositório foi atualizado pela última vez em 11 de dezembro de 2026
+- Plataformas: macOS (Apple Silicon M1 ou superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS e Android
+- Apple Silicon M1+, macOS 13.6+
+- O repositório descreve mais de doze motores por trás de uma única API, cada um exibido como provedor apenas onde pode rodar. Os mais relevantes para quem escolhe entre os formatos acima:
+- macOS (Apple Silicon M1 ou superior, macOS 13.6+), Windows (x64), Linux (x86_64), iOS e Android — disponível pela Apple App Store, Google Play e downloads diretos para desktop.
+- A versão mais recente do Atomic Chat no GitHub é a 2.6.11, publicada em 11 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11). A PromptQuorum não testou esta versão.
+- O código-fonte é público sob Apache 2.0 no [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) e pode ser inspecionado; segundo o README, o servidor de API local fica vinculado a 127.0.0.1 por padrão. O desenvolvedor afirma que a inferência local não envia dados para fora do seu dispositivo; essa 
+- O Atomic Chat gera imagens, vídeo ou áudio?
+- Segundo o README do projeto, o app de desktop tem abas Images, Videos e Audios baseadas em stable-diffusion.cpp (modelos de imagem como FLUX e Qwen-Image, modelos de vídeo como Wan 2.2 e LTX-2) e audio.cpp (fala, música e efeitos sonoros). A PromptQuorum não testou esses recursos, e o README não diz
+- O Atomic Chat funciona no Android e no iPhone?
+- Sim. O README aponta o app Android no Google Play e o app iOS na App Store da Apple. O projeto só publica recomendações de RAM para desktop (8 GB para modelos de 3B, 16 GB para 7B, 32 GB para 13B); no celular, compare o tamanho do modelo com a memória do aparelho. A PromptQuorum não testou os apps m
+- 评测版本：v2.6.11，发布于2026年12月11日；仓库最近一次更新为2026年12月11日
+- 支持平台：macOS（Apple Silicon M1 及以上，macOS 13.6+）、Windows（x64）、Linux（x86_64）、iOS 和 Android
+- Apple Silicon M1+，macOS 13.6+
+- 仓库说明在同一个 API 背后有十二个以上的引擎，每个引擎只在能运行的平台上显示为提供方。对于选择上述格式的读者来说，最相关的是：
+- macOS（Apple Silicon M1 及以上，macOS 13.6+）、Windows（x64）、Linux（x86_64）、iOS 和 Android——可通过 Apple App Store、Google Play 获取，也可直接下载桌面版本。
+- 根据项目的[Releases页面](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)，Atomic Chat在GitHub上的最新版本为2.6.11，发布于2026年12月11日。PromptQuorum未测试此版本。
+- 源代码以 Apache 2.0 许可在 [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat) 公开，可以自行审查；README 说明本地 API 服务默认绑定到 127.0.0.1。厂商称本地推理不会把数据发送到设备之外，这是厂商自己的说法，PromptQuorum 未对其进行审计。请只从 [atomic.chat](https://atomic.chat)、Apple App Store、Google Play 或 GitHub Releases 页面下载；另外，你连接的云服务商会按其自身条款接收你的提示词。
+- Atomic Chat 能生成图像、视频或音频吗？
+- 根据项目 README，桌面版有 Images、Videos 和 Audios 标签页，分别基于 stable-diffusion.cpp（FLUX、Qwen-Image 等图像模型，Wan 2.2、LTX-2 等视频模型）和 audio.cpp（语音、音乐和音效）。PromptQuorum 未测试这些功能，README 也没有说明哪些功能在 iOS 和 Android 应用中可用。
+- Atomic Chat 能在 Android 和 iPhone 上使用吗？
+- 可以。README 提供了 Google Play 上的 Android 应用和 Apple App Store 上的 iOS 应用链接。项目只公布了桌面端的内存建议（3B 模型 8 GB，7B 为 16 GB，13B 为 32 GB），因此在手机上请对照设备内存选择模型大小。PromptQuorum 未测试移动端应用。
+- 검토한 버전: v2.6.11, 2026년 12월 11일 출시; 저장소는 2026년 12월 11일에 마지막으로 업데이트되었습니다
+- 지원 플랫폼: macOS(Apple Silicon M1 이상, macOS 13.6+), Windows(x64), Linux(x86_64), iOS, Android
+- Apple Silicon M1+, macOS 13.6+
+- 저장소는 하나의 API 뒤에 12개 이상의 엔진이 있다고 설명하며, 각 엔진은 실행 가능한 환경에서만 제공자로 표시됩니다. 위의 형식 중에서 고르는 독자에게 가장 관련 있는 엔진은 다음과 같습니다.
+- macOS(Apple Silicon M1 이상, macOS 13.6+), Windows(x64), Linux(x86_64), iOS, Android를 지원하며, Apple App Store, Google Play, 데스크톱 직접 다운로드로 이용할 수 있습니다.
+- 프로젝트의 [Releases 페이지](https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.6.11)에 따르면 GitHub의 Atomic Chat 최신 릴리스는 2026년 12월 11일에 공개된 2.6.11입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다.
+- 소스 코드는 Apache 2.0 라이선스로 [GitHub](https://github.com/AtomicBot-ai/Atomic-Chat)에 공개되어 있어 직접 검토할 수 있으며, README에 따르면 로컬 API 서버는 기본적으로 127.0.0.1에 바인딩됩니다. 개발사는 로컬 추론 시 데이터가 기기 밖으로 나가지 않는다고 밝히고 있으나, 이는 개발사 자체의 주장이며 PromptQuorum은 감사하지 않았습니다. [atomic.chat](https://atomic.chat), Apple App Store, Google Play, 
+- Atomic Chat으로 이미지, 영상, 오디오를 생성할 수 있나요?
+- 프로젝트 README에 따르면 데스크톱 앱에는 stable-diffusion.cpp(FLUX, Qwen-Image 등 이미지 모델과 Wan 2.2, LTX-2 등 영상 모델) 및 audio.cpp(음성, 음악, 효과음) 기반의 Images, Videos, Audios 탭이 있습니다. PromptQuorum은 이 기능들을 테스트하지 않았으며, README에는 iOS와 Android 앱에서 어떤 기능을 쓸 수 있는지 나와 있지 않습니다.
+- Atomic Chat은 Android와 iPhone에서 작동하나요?
+- 예. README에 Google Play의 Android 앱과 Apple App Store의 iOS 앱 링크가 있습니다. 프로젝트는 데스크톱 기준 RAM 권장 사양만 공개하고 있으므로(3B 모델 8 GB, 7B 16 GB, 13B 32 GB), 휴대폰에서는 모델 크기를 기기 메모리와 비교해 선택하십시오. PromptQuorum은 모바일 앱을 테스트하지 않았습니다.
