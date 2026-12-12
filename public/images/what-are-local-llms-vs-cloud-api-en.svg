@@ -8,7 +8,7 @@
   <text x="210" y="82" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#34A853" text-anchor="middle">Local LLM</text>
 
   <text x="60" y="112" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#79747E">Privacy:</text>
-  <text x="60" y="130" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">Data never leaves your machine</text>
+  <text x="60" y="130" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">Prompts processed on your machine</text>
 
   <text x="60" y="160" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#79747E">Cost:</text>
   <text x="60" y="178" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">$0 per token after hardware</text>
@@ -31,10 +31,10 @@
   <text x="440" y="130" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">Data processed on provider servers</text>
 
   <text x="440" y="160" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#79747E">Cost:</text>
-  <text x="440" y="178" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">$0.15-$15 per 1M tokens</text>
+  <text x="440" y="178" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">$0.10-$50 per 1M tokens</text>
 
   <text x="440" y="208" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#79747E">Speed:</text>
-  <text x="440" y="226" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">50-200 tok/sec, varies by load</text>
+  <text x="440" y="226" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">Usually faster, varies by model</text>
 
   <text x="440" y="256" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#79747E">Offline use:</text>
   <text x="440" y="274" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">No — requires active connection</text>
