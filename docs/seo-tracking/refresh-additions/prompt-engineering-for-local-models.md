@@ -1,0 +1,22 @@
+
+## 2026-12-12 (vs HEAD)
+- Muss ich beim Prompting lokaler Modelle die DSGVO beachten?
+- Ja, sobald Prompts, Testbeispiele oder Ausgaben personenbezogene Daten enthalten. Dass das Modell lokal läuft, ändert nichts an den Pflichten für die Verarbeitung, etwa Rechtsgrundlage und Datenminimierung ([DSGVO Art. 5 und 6](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Verarbeitet ein Dienstl
+- Was sollte ein Mittelstandsunternehmen beim Prompting lokaler Modelle beachten?
+- Lokales Prompting hat den Effekt, dass Sie selbst festlegen, wo Prompts und Protokolle gespeichert werden. Damit liegen auch Zugriffsschutz, Updates, Löschfristen und Dokumentation bei Ihnen. Der [IT-Grundschutz des BSI](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-
+- Muss ich beim Prompting lokaler Modelle die DSGVO beachten?
+- Ja, sobald Prompts, Testbeispiele oder Ausgaben personenbezogene Daten enthalten. Dass das Modell lokal läuft, ändert nichts an den Pflichten für die Verarbeitung, etwa Rechtsgrundlage und Datenminimierung ([DSGVO Art. 5 und 6](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Verarbeitet ein Dienstl
+- Was sollte ein Mittelstandsunternehmen beim Prompting lokaler Modelle beachten?
+- Lokales Prompting hat den Effekt, dass Sie selbst festlegen, wo Prompts und Protokolle gespeichert werden. Damit liegen auch Zugriffsschutz, Updates, Löschfristen und Dokumentation bei Ihnen. Der [IT-Grundschutz des BSI](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-
+- Considérations régionales pour le prompting en local
+- **UE (RGPD) :** si vos prompts, exemples de test ou sorties contiennent des données personnelles, le RGPD s'applique aussi à un modèle local, notamment le principe de minimisation des données ([art. 5, par. 1, point c](https://eur-lex.europa.eu/eli/reg/2016/679/oj)). Tester en local a pour effet de 
+- **UE (CNIL) :** dans ses [questions-réponses sur l'IA générative](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative) (18 juillet 2024), la CNIL estime qu'il semble généralement plus opportun et plus sécurisé de privilégier des solutions « sur site »
+- **Japon (APPI) :** la Commission de protection des informations personnelles [rappelait en juin 2023](https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf) (en japonais) qu'une entreprise qui saisit des informations personnelles dans un service d'IA générative doit rester dans la f
+- **Chine :** la [loi sur la sécurité des données](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) (en vigueur depuis le 1er septembre 2021) s'applique aux traitements de données effectués en Chine ; elle n'impose pas en soi d'exécuter les modèles sur site. Le transfert d'information
+- Ces informations sont générales et ne constituent pas un conseil juridique.
+- **日本（AI事業者ガイドライン）：** 総務省と経済産業省の[AI事業者ガイドライン（第1.2版、2026年3月31日公表）](https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html)は、法的拘束力のないソフトローです。自社の利用形態に当てはまる項目を確認してください。
+- **日本（個人情報保護法）：** 個人情報保護委員会の[注意喚起（2023年6月）](https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf)は、個人情報を含むプロンプトを生成AIサービスに入力する場合、利用目的の達成に必要な範囲内であることを確認するよう求めています。本人の同意なく個人データを入力し、応答結果の出力以外の目的で取り扱われる場合は、同法に違反する可能性があるとしています。手元のモデルで反復テストを行うと、クラウド機能や外部ログを使わない限り、テスト用プロンプトは外部のモデル提供事業者に送信され
+- 以上は一般的な情報であり、法的助言ではありません。
+- **中国（数据安全法）：** [《数据安全法》](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html)自2021年9月1日起施行，适用于在中国境内开展的数据处理活动。该法本身并未要求模型必须在本地部署。
+- **中国（个人信息保护法）：** 提示词、测试样例或输出中含有个人信息时，适用[《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html)。向境外提供个人信息须满足第三十八条规定的条件；第四十条对关键信息基础设施运营者和处理量达到规定数量的处理者另有境内存储要求。在本地迭代提示词时，只要未启用云端功能、插件或外部日志，测试提示词就不会发送给云端模型提供商。
+- **中国（生成式人工智能服务）：** [《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)适用于向境内公众提供生成式人工智能服务；企业等研发、应用该技术但未向境内公众提供服务的，不适用该办法。其他法律义务仍然适用。
