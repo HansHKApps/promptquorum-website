@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 113,
+    "totalCount": 114,
     "capped": true
   },
   "LocalAI": {
@@ -917,6 +917,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "opencode-review",
+        "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
+        "url": "/power-local-llm/opencode-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pagegrok-review",
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
@@ -936,14 +944,6 @@
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
         "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "desktop-vs-webui-local-llm",
-        "title": "Desktop vs Web UI for Local LLMs: Which Interface Should You Choose?",
-        "url": "/local-llms/desktop-vs-webui-local-llm",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -3270,7 +3270,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -4978,7 +4978,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
     ],
@@ -8806,7 +8806,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
