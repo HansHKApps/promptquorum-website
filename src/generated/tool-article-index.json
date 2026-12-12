@@ -105,6 +105,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -156,14 +164,6 @@
         "slug": "double-local-llm-speed",
         "title": "How to Speed Up a Local LLM: Settings That Change Tokens per Second",
         "url": "/local-llms/double-local-llm-speed",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "headless-local-llms",
-        "title": "Headless Local LLMs in 2026: Run Ollama, llama.cpp and vLLM as an API Server Safely",
-        "url": "/local-llms/headless-local-llms",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -885,6 +885,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -938,14 +946,6 @@
         "url": "/local-llms/desktop-vs-webui-local-llm",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "lm-studio-advanced-features",
-        "title": "LM Studio Advanced Settings: GPU Offload, API Server and LoRA",
-        "url": "/local-llms/lm-studio-advanced-features",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
     "totalCount": 198,
@@ -958,7 +958,7 @@
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -1024,6 +1024,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -1044,14 +1052,6 @@
         "slug": "lm-studio-vs-jan-ai",
         "title": "Jan AI vs LM Studio: Which Is Better for Local LLMs?",
         "url": "/local-llms/lm-studio-vs-jan-ai",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atomic-chat-review",
-        "title": "Atomic Chat Review: Local AI, Agents, and API",
-        "url": "/power-local-llm/atomic-chat-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -1114,7 +1114,7 @@
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -2888,6 +2888,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "local-llm-openai-compatible-api",
         "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
@@ -2900,14 +2908,6 @@
         "slug": "local-llms-for-coding-workflows",
         "title": "Local LLMs for Coding 2026: Models, Editors & Workflows",
         "url": "/local-llms/local-llms-for-coding-workflows",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atomic-chat-review",
-        "title": "Atomic Chat Review: Local AI, Agents, and API",
-        "url": "/power-local-llm/atomic-chat-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -3254,7 +3254,7 @@
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -8478,7 +8478,7 @@
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -8564,7 +8564,7 @@
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -8716,7 +8716,7 @@
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -8764,18 +8764,18 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "local-llms-for-coding-workflows",
-        "title": "Local LLMs for Coding 2026: Models, Editors & Workflows",
-        "url": "/local-llms/local-llms-for-coding-workflows",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "atomic-chat-review",
         "title": "Atomic Chat Review: Local AI, Agents, and API",
         "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llms-for-coding-workflows",
+        "title": "Local LLMs for Coding 2026: Models, Editors & Workflows",
+        "url": "/local-llms/local-llms-for-coding-workflows",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -8811,6 +8811,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tgpt-review",
         "title": "tgpt Review: AI in Your Terminal, No API Key Required",
         "url": "/power-local-llm/tgpt-review",
@@ -8830,14 +8838,6 @@
         "slug": "ollama-command-guide",
         "title": "Ollama Command Guide: Every Command Explained (2026)",
         "url": "/local-llms/ollama-command-guide",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atomic-chat-review",
-        "title": "Atomic Chat Review: Local AI, Agents, and API",
-        "url": "/power-local-llm/atomic-chat-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -9071,18 +9071,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "atomic-chat-review",
-        "title": "Atomic Chat Review: Local AI, Agents, and API",
-        "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "slug": "local-ai-on-android-guide",
+        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-android-guide",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -13771,18 +13771,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "slug": "atomic-chat-review",
+        "title": "Atomic Chat Review: Local AI, Agents, and API",
+        "url": "/power-local-llm/atomic-chat-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "atomic-chat-review",
-        "title": "Atomic Chat Review: Local AI, Agents, and API",
-        "url": "/power-local-llm/atomic-chat-review",
-        "dateModified": "2026-12-11",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
