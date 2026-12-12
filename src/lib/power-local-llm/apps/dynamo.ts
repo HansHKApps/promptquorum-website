@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-09-20', version: 'v1.4–v1.6', versionSourceUrl: 'https://github.com/ai-dynamo/dynamo/releases' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, distributed: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-04', // GitHub release v1.7.1, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/ai-dynamo/dynamo',
 }
