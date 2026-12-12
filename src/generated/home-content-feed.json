@@ -42610,7 +42610,7 @@
     "title": "ReadAnyDoc Review: Document Parsing With a Vision Model You Choose",
     "excerpt": "ReadAnyDoc is an Apache-2.0 parser that reads pages with a vision LLM, cloud by default or self-hosted. What stays local, install, benchmarks and limits.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42619,7 +42619,7 @@
     "title": "ReadAnyDoc im Überblick: Dokumente mit einem Vision-Modell Ihrer Wahl auslesen",
     "excerpt": "ReadAnyDoc ist ein Apache-2.0-Parser, der Seiten mit einem Vision-LLM liest, Cloud als Standard oder selbst gehostet. Was lokal bleibt und wo Grenzen sind.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42628,7 +42628,7 @@
     "title": "ReadAnyDoc : analyser des documents avec le modèle de vision de votre choix",
     "excerpt": "ReadAnyDoc est un analyseur Apache-2.0 qui lit les pages avec un LLM de vision, en cloud par défaut ou auto-hébergé. Ce qui reste local et les limites.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42637,7 +42637,7 @@
     "title": "ReadAnyDocレビュー：好きな視覚モデルで文書を解析する",
     "excerpt": "ReadAnyDocは視覚LLMでページを読むApache-2.0の文書パーサー。標準はクラウド、自前サーバーも可能。ローカルに残る範囲、導入方法、ベンチマークと制約を解説します。",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42646,7 +42646,7 @@
     "title": "ReadAnyDoc 评测：用你选择的视觉模型解析文档",
     "excerpt": "ReadAnyDoc 是 Apache-2.0 开源文档解析器，用视觉大模型逐页读取，默认走云端，也可自建。本文说明哪些数据留在本地、如何安装、官方跑分与实际限制。",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42655,7 +42655,7 @@
     "title": "Análisis de ReadAnyDoc: extraer documentos con el modelo de visión que elijas",
     "excerpt": "ReadAnyDoc es un analizador Apache-2.0 que lee páginas con un LLM de visión, en la nube por defecto o autoalojado. Qué queda local, instalación y límites.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42664,7 +42664,7 @@
     "title": "Análise do ReadAnyDoc: leitura de documentos com o modelo de visão que você escolher",
     "excerpt": "ReadAnyDoc é um parser Apache-2.0 que lê páginas com um LLM de visão, na nuvem por padrão ou auto-hospedado. O que fica local, instalação e limites.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42673,7 +42673,7 @@
     "title": "مراجعة ReadAnyDoc: تحليل المستندات بنموذج الرؤية الذي تختاره",
     "excerpt": "ReadAnyDoc محلل مستندات مفتوح المصدر يقرأ الصفحات بنموذج رؤية، سحابي افتراضيًا أو مستضاف ذاتيًا. ما الذي يبقى محليًا، والتثبيت، ونتائج الاختبارات والحدود.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },
@@ -42682,7 +42682,7 @@
     "title": "ReadAnyDoc 리뷰: 원하는 비전 모델로 문서를 파싱하는 도구",
     "excerpt": "ReadAnyDoc은 비전 LLM으로 페이지를 읽는 Apache-2.0 문서 파서입니다. 기본은 클라우드이며 자체 호스팅도 가능합니다. 로컬 범위, 설치, 벤치마크와 한계를 정리합니다.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/readanydoc-review",
     "cluster": "power-local-llm"
   },

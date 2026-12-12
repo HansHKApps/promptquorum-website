@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "Developers who need Markdown, tables or typed fields from scans, forms and hard PDF pages, and can choose between a hosted vision model and their own model server",
     primaryTerm: "ReadAnyDoc",
@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "Does ReadAnyDoc run locally?",
         answer: "It can. The library, layout model and OCR run on your machine, but the page reading goes to whichever vision model you configure, and the default one is hosted.",
         bullets: [
-          "Current release: v0.4.13; last repository update on " + formatDisplayDate('2026-12-10', 'en') + "",
+          "Current release: v0.4.13; last repository update on " + formatDisplayDate('2026-12-12', 'en') + "",
           "GitHub stars: " + st.en('readanydoc') + ", so it is a very young project",
           "PromptQuorum has not installed or tested it"
         ],
@@ -146,10 +146,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "In Python, set `model=\"openai_compatible:<model>@<url>\"` and also `handwriting_model=None`, or give the handwriting model your local address too",
+          "In Python, set `model=` and `handwriting_model=` to your own server (or `handwriting_model=None`), plus `extract_model=` if you extract fields",
           "For the HTTP server, check all three settings: `READANYDOC_READER`, `READANYDOC_HANDWRITING_READER` and `READANYDOC_TASK_LLM` (extraction)"
         ],
-        note: "The maker's self-hosting guide shows an example that sets only the page model. Our reading of the code at v0.4.13 is that a page detected as handwritten would still be sent to the Anthropic model in that case. The maker says nothing is sent to the ReadAnyDoc project and that there is no telemetry."
+        note: "The maker's self-hosting guide says to set every model, not only the page model: handwritten pages and field extraction have their own hosted Claude defaults. The maker says nothing is sent to the ReadAnyDoc project and that there is no telemetry."
       },
       downloads: {
         id: 'download-links',
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "Entwickler, die aus Scans, Formularen und schwierigen PDF-Seiten Markdown, Tabellen oder typisierte Felder brauchen und zwischen einem gehosteten Vision-Modell und einem eigenen Modellserver wählen können",
     primaryTerm: "ReadAnyDoc",
@@ -345,7 +345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "Läuft ReadAnyDoc lokal?",
         answer: "Er kann. Bibliothek, Layout-Modell und OCR laufen auf Ihrem Rechner, das Lesen der Seiten übernimmt aber das von Ihnen konfigurierte Vision-Modell, und das voreingestellte ist gehostet.",
         bullets: [
-          "Aktuelle Version: v0.4.13; letzte Aktualisierung des Repositorys am " + formatDisplayDate('2026-12-10', 'de') + "",
+          "Aktuelle Version: v0.4.13; letzte Aktualisierung des Repositorys am " + formatDisplayDate('2026-12-12', 'de') + "",
           "GitHub-Sterne: " + st.de('readanydoc') + ", das Projekt ist also sehr jung",
           "PromptQuorum hat ihn weder installiert noch getestet"
         ],
@@ -451,10 +451,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "In Python setzen Sie `model=\"openai_compatible:<model>@<url>\"` und zusätzlich `handwriting_model=None`, oder Sie geben auch dem Handschriftmodell Ihre lokale Adresse",
+          "In Python setzen Sie `model=` und `handwriting_model=` auf Ihren eigenen Server (oder `handwriting_model=None`), bei Feldextraktion zusätzlich `extract_model=`",
           "Beim HTTP-Server prüfen Sie alle drei Einstellungen: `READANYDOC_READER`, `READANYDOC_HANDWRITING_READER` und `READANYDOC_TASK_LLM` (Extraktion)"
         ],
-        note: "Die Anleitung des Herstellers zum Selbsthosten zeigt ein Beispiel, das nur das Seitenmodell setzt. Nach unserem Verständnis des Codes in v0.4.13 würde eine als handschriftlich erkannte Seite dann trotzdem an das Anthropic-Modell geschickt. Laut Hersteller wird nichts an das ReadAnyDoc-Projekt gesendet und es gibt keine Telemetrie."
+        note: "Laut der Anleitung des Herstellers zum Selbsthosten muss jedes Modell gesetzt werden, nicht nur das Seitenmodell: Für handschriftliche Seiten und die Feldextraktion sind eigene, gehostete Claude-Modelle voreingestellt. Laut Hersteller wird nichts an das ReadAnyDoc-Projekt gesendet und es gibt keine Telemetrie."
       },
       downloads: {
         id: 'download-links',
@@ -628,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "Développeurs qui veulent tirer du Markdown, des tableaux ou des champs typés de scans, de formulaires et de pages PDF difficiles, et qui peuvent choisir entre un modèle de vision hébergé et leur propre serveur",
     primaryTerm: "ReadAnyDoc",
@@ -650,7 +650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "ReadAnyDoc fonctionne-t-il en local ?",
         answer: "Il le peut. La bibliothèque, le modèle de mise en page et l'OCR tournent sur votre machine, mais la lecture des pages revient au modèle de vision que vous configurez, et celui par défaut est hébergé.",
         bullets: [
-          "Version actuelle : v0.4.13 ; dernière mise à jour du dépôt le " + formatDisplayDate('2026-12-10', 'fr') + "",
+          "Version actuelle : v0.4.13 ; dernière mise à jour du dépôt le " + formatDisplayDate('2026-12-12', 'fr') + "",
           "Étoiles GitHub : " + st.fr('readanydoc') + ", le projet est donc très jeune",
           "PromptQuorum ne l'a ni installé ni testé"
         ],
@@ -756,10 +756,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "En Python, définissez `model=\"openai_compatible:<model>@<url>\"` ainsi que `handwriting_model=None`, ou donnez aussi votre adresse locale au modèle d'écriture manuscrite",
+          "En Python, pointez `model=` et `handwriting_model=` vers votre propre serveur (ou `handwriting_model=None`), ainsi que `extract_model=` si vous extrayez des champs",
           "Pour le serveur HTTP, vérifiez les trois réglages : `READANYDOC_READER`, `READANYDOC_HANDWRITING_READER` et `READANYDOC_TASK_LLM` (extraction)"
         ],
-        note: "Le guide d'auto-hébergement de l'éditeur montre un exemple qui ne définit que le modèle de page. D'après notre lecture du code en v0.4.13, une page détectée comme manuscrite serait alors tout de même envoyée au modèle d'Anthropic. L'éditeur indique que rien n'est transmis au projet ReadAnyDoc et qu'il n'y a pas de télémétrie."
+        note: "Le guide d'auto-hébergement de l'éditeur demande de définir chaque modèle, pas seulement celui des pages : les pages manuscrites et l'extraction de champs ont leurs propres modèles Claude hébergés par défaut. L'éditeur indique que rien n'est transmis au projet ReadAnyDoc et qu'il n'y a pas de télémétrie."
       },
       downloads: {
         id: 'download-links',
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "Desarrolladores que necesitan Markdown, tablas o campos tipados de escaneos, formularios y páginas PDF difíciles, y pueden elegir entre un modelo de visión alojado o su propio servidor",
     primaryTerm: "ReadAnyDoc",
@@ -955,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "¿ReadAnyDoc funciona en local?",
         answer: "Puede. La biblioteca, el modelo de maquetación y el OCR se ejecutan en tu equipo, pero la lectura de las páginas la hace el modelo de visión que configures, y el predeterminado está alojado.",
         bullets: [
-          "Versión actual: v0.4.13; última actualización del repositorio el " + formatDisplayDate('2026-12-10', 'es') + "",
+          "Versión actual: v0.4.13; última actualización del repositorio el " + formatDisplayDate('2026-12-12', 'es') + "",
           "Estrellas en GitHub: " + st.es('readanydoc') + ", así que es un proyecto muy joven",
           "PromptQuorum no lo ha instalado ni probado"
         ],
@@ -1061,10 +1061,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "En Python, define `model=\"openai_compatible:<model>@<url>\"` y además `handwriting_model=None`, o da también tu dirección local al modelo de escritura manual",
+          "En Python, apunta `model=` y `handwriting_model=` a tu propio servidor (o `handwriting_model=None`), y también `extract_model=` si extraes campos",
           "En el servidor HTTP, revisa los tres ajustes: `READANYDOC_READER`, `READANYDOC_HANDWRITING_READER` y `READANYDOC_TASK_LLM` (extracción)"
         ],
-        note: "La guía de autoalojamiento del creador muestra un ejemplo que solo define el modelo de página. Según nuestra lectura del código en v0.4.13, en ese caso una página detectada como manuscrita se enviaría igualmente al modelo de Anthropic. El creador afirma que no se envía nada al proyecto ReadAnyDoc y que no hay telemetría."
+        note: "La guía de autoalojamiento del creador indica definir todos los modelos, no solo el de página: las páginas manuscritas y la extracción de campos tienen por defecto sus propios modelos Claude alojados. El creador afirma que no se envía nada al proyecto ReadAnyDoc y que no hay telemetría."
       },
       downloads: {
         id: 'download-links',
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "Desenvolvedores que precisam de Markdown, tabelas ou campos tipados a partir de digitalizações, formulários e páginas PDF difíceis, e podem escolher entre um modelo de visão hospedado ou o próprio servidor",
     primaryTerm: "ReadAnyDoc",
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "O ReadAnyDoc roda localmente?",
         answer: "Pode rodar. A biblioteca, o modelo de layout e o OCR rodam no seu computador, mas a leitura das páginas vai para o modelo de visão que você configurar, e o padrão é hospedado.",
         bullets: [
-          "Versão atual: v0.4.13; última atualização do repositório em " + formatDisplayDate('2026-12-10', 'pt') + "",
+          "Versão atual: v0.4.13; última atualização do repositório em " + formatDisplayDate('2026-12-12', 'pt') + "",
           "Estrelas no GitHub: " + st.pt('readanydoc') + ", ou seja, é um projeto bem novo",
           "O PromptQuorum não instalou nem testou a ferramenta"
         ],
@@ -1366,10 +1366,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Em Python, defina `model=\"openai_compatible:<model>@<url>\"` e também `handwriting_model=None`, ou informe seu endereço local também ao modelo de manuscrito",
+          "Em Python, aponte `model=` e `handwriting_model=` para seu próprio servidor (ou `handwriting_model=None`), e também `extract_model=` se extrair campos",
           "No servidor HTTP, confira as três configurações: `READANYDOC_READER`, `READANYDOC_HANDWRITING_READER` e `READANYDOC_TASK_LLM` (extração)"
         ],
-        note: "O guia de auto-hospedagem do criador mostra um exemplo que define apenas o modelo de página. Pela nossa leitura do código na v0.4.13, nesse caso uma página detectada como manuscrita ainda seria enviada ao modelo da Anthropic. O criador afirma que nada é enviado ao projeto ReadAnyDoc e que não há telemetria."
+        note: "O guia de auto-hospedagem do criador orienta definir todos os modelos, não apenas o de página: páginas manuscritas e a extração de campos têm como padrão seus próprios modelos Claude hospedados. O criador afirma que nada é enviado ao projeto ReadAnyDoc e que não há telemetria."
       },
       downloads: {
         id: 'download-links',
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "スキャン、帳票、読みにくいPDFページからMarkdown・表・型付き項目を取り出したく、クラウドの視覚モデルか自前のモデルサーバーを選べる開発者",
     primaryTerm: "ReadAnyDoc",
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "ReadAnyDocはローカルで動きますか？",
         answer: "可能です。ライブラリ、レイアウトモデル、OCRは手元で動きますが、ページの読み取りは設定した視覚モデルが担当し、標準のモデルはクラウド側にあります。",
         bullets: [
-          "現行版はv0.4.13、リポジトリの最終更新は" + formatDisplayDate('2026-12-10', 'ja') + "",
+          "現行版はv0.4.13、リポジトリの最終更新は" + formatDisplayDate('2026-12-12', 'ja') + "",
           "GitHubスター数は" + st.ja('readanydoc') + "で、非常に新しいプロジェクトです",
           "PromptQuorumは導入も動作確認もしていません"
         ],
@@ -1671,10 +1671,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Pythonでは`model=\"openai_compatible:<model>@<url>\"`に加えて`handwriting_model=None`を指定するか、手書き用モデルにもローカルのアドレスを指定します",
+          "Pythonでは`model=`と`handwriting_model=`を自分のサーバーに向け（または`handwriting_model=None`）、項目を抽出する場合は`extract_model=`も指定します",
           "HTTPサーバーでは`READANYDOC_READER`、`READANYDOC_HANDWRITING_READER`、`READANYDOC_TASK_LLM`（抽出用）の3つを確認します"
         ],
-        note: "開発者のセルフホスト手順の例は、ページ用モデルしか指定していません。v0.4.13のコードを読む限り、その場合でも手書きと判定されたページはAnthropicのモデルに送られます。開発者は、ReadAnyDocプロジェクトには何も送られず、テレメトリもないと説明しています。"
+        note: "開発者のセルフホスト手順は、ページ用だけでなくすべてのモデルを指定するよう案内しています。手書きページと項目抽出には、それぞれクラウドのClaudeモデルが標準で設定されているためです。開発者は、ReadAnyDocプロジェクトには何も送られず、テレメトリもないと説明しています。"
       },
       downloads: {
         id: 'download-links',
@@ -1848,7 +1848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "需要从扫描件、表单和复杂 PDF 页面中提取 Markdown、表格或类型化字段，并可在托管视觉模型与自建模型服务器之间选择的开发者",
     primaryTerm: "ReadAnyDoc",
@@ -1870,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "ReadAnyDoc 能在本地运行吗？",
         answer: "可以。库本身、版面模型和 OCR 在你的电脑上运行，但页面读取由你配置的视觉模型完成，而默认模型是云端托管的。",
         bullets: [
-          "当前版本 v0.4.13；仓库最近更新于 " + formatDisplayDate('2026-12-10', 'zh') + "",
+          "当前版本 v0.4.13；仓库最近更新于 " + formatDisplayDate('2026-12-12', 'zh') + "",
           "GitHub 星标数：" + st.zh('readanydoc') + "，是一个非常新的项目",
           "PromptQuorum 未安装或测试过它"
         ],
@@ -1976,10 +1976,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "在 Python 中设置 `model=\"openai_compatible:<model>@<url>\"`，同时设置 `handwriting_model=None`，或让手写模型也指向本地地址",
+          "在 Python 中将 `model=` 和 `handwriting_model=` 指向自己的服务器（或设置 `handwriting_model=None`），如需抽取字段还要设置 `extract_model=`",
           "使用 HTTP 服务器时检查三项设置：`READANYDOC_READER`、`READANYDOC_HANDWRITING_READER` 和 `READANYDOC_TASK_LLM`（字段抽取）"
         ],
-        note: "开发者的自托管指南示例只设置了页面模型。根据我们对 v0.4.13 代码的阅读，这种情况下被判定为手写的页面仍会发送给 Anthropic 的模型。开发者称不会向 ReadAnyDoc 项目发送任何数据，也没有遥测。"
+        note: "开发者的自托管指南要求设置每一个模型，而不只是页面模型：手写页面和字段抽取各有默认的云端 Claude 模型。开发者称不会向 ReadAnyDoc 项目发送任何数据，也没有遥测。"
       },
       downloads: {
         id: 'download-links',
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "المطورون الذين يحتاجون إلى Markdown أو جداول أو حقول منظمة من المسوحات والنماذج وصفحات PDF الصعبة، ويمكنهم الاختيار بين نموذج رؤية مستضاف أو خادم خاص بهم",
     primaryTerm: "ReadAnyDoc",
@@ -2175,7 +2175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "هل يعمل ReadAnyDoc محليًا؟",
         answer: "يمكنه ذلك. تعمل المكتبة ونموذج التخطيط وOCR على جهازك، لكن قراءة الصفحات يتولاها نموذج الرؤية الذي تضبطه، والنموذج الافتراضي مستضاف خارجيًا.",
         bullets: [
-          "الإصدار الحالي v0.4.13، وآخر تحديث للمستودع في " + formatDisplayDate('2026-12-10', 'ar') + "",
+          "الإصدار الحالي v0.4.13، وآخر تحديث للمستودع في " + formatDisplayDate('2026-12-12', 'ar') + "",
           "نجوم GitHub: ‏" + st.ar('readanydoc') + "، فهو مشروع حديث جدًا",
           "لم يثبّته PromptQuorum ولم يختبره"
         ],
@@ -2281,10 +2281,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "في Python اضبط `model=\"openai_compatible:<model>@<url>\"` ومعه `handwriting_model=None`، أو وجّه نموذج خط اليد إلى عنوانك المحلي أيضًا",
+          "في Python وجّه `model=` و`handwriting_model=` إلى خادمك (أو `handwriting_model=None`)، وكذلك `extract_model=` إذا كنت تستخرج الحقول",
           "في خادم HTTP تحقق من الإعدادات الثلاثة: `READANYDOC_READER` و`READANYDOC_HANDWRITING_READER` و`READANYDOC_TASK_LLM` (الاستخراج)"
         ],
-        note: "يعرض دليل المطور للاستضافة الذاتية مثالًا يضبط نموذج الصفحات فقط. ووفق قراءتنا لشيفرة الإصدار v0.4.13، ستظل الصفحة المصنفة على أنها بخط اليد تُرسل حينها إلى نموذج Anthropic. ويقول المطور إنه لا يُرسل شيء إلى مشروع ReadAnyDoc وإنه لا يوجد قياس عن بُعد."
+        note: "يوصي دليل المطور للاستضافة الذاتية بضبط كل النماذج لا نموذج الصفحات وحده: فالصفحات المكتوبة بخط اليد واستخراج الحقول لهما نماذج Claude مستضافة خاصة بهما افتراضيًا. ويقول المطور إنه لا يُرسل شيء إلى مشروع ReadAnyDoc وإنه لا يوجد قياس عن بُعد."
       },
       downloads: {
         id: 'download-links',
@@ -2458,7 +2458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-10',
     publishDate: '2026-12-10',
-    dateModified: '2026-12-10',
+    dateModified: '2026-12-12',
     educationalLevel: "Intermediate",
     audience: "스캔본, 양식, 까다로운 PDF 페이지에서 Markdown, 표, 타입 필드를 추출해야 하며 호스팅 비전 모델과 자체 모델 서버 중에서 선택할 수 있는 개발자",
     primaryTerm: "ReadAnyDoc",
@@ -2480,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: "ReadAnyDoc은 로컬에서 실행됩니까?",
         answer: "가능합니다. 라이브러리, 레이아웃 모델, OCR은 내 컴퓨터에서 실행되지만 페이지 읽기는 설정한 비전 모델이 맡으며, 기본 모델은 외부에서 호스팅됩니다.",
         bullets: [
-          "현재 버전은 v0.4.13이며 저장소의 마지막 업데이트는 " + formatDisplayDate('2026-12-10', 'ko') + "입니다",
+          "현재 버전은 v0.4.13이며 저장소의 마지막 업데이트는 " + formatDisplayDate('2026-12-12', 'ko') + "입니다",
           "GitHub 스타 수는 " + st.ko('readanydoc') + "개로, 아주 새로운 프로젝트입니다",
           "PromptQuorum은 설치하거나 테스트하지 않았습니다"
         ],
@@ -2586,10 +2586,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         items: [
-          "Python에서는 `model=\"openai_compatible:<model>@<url>\"`과 함께 `handwriting_model=None`을 설정하거나, 손글씨 모델에도 로컬 주소를 지정합니다",
+          "Python에서는 `model=`과 `handwriting_model=`을 자체 서버로 지정하고(또는 `handwriting_model=None`), 필드를 추출한다면 `extract_model=`도 설정합니다",
           "HTTP 서버에서는 `READANYDOC_READER`, `READANYDOC_HANDWRITING_READER`, `READANYDOC_TASK_LLM`(추출) 세 가지를 모두 확인합니다"
         ],
-        note: "개발자의 자체 호스팅 안내 예시는 페이지 모델만 설정합니다. v0.4.13 코드를 읽어 본 바로는, 이 경우에도 손글씨로 판정된 페이지는 Anthropic 모델로 전송됩니다. 개발자는 ReadAnyDoc 프로젝트로 아무것도 전송되지 않으며 텔레메트리가 없다고 밝힙니다."
+        note: "개발자의 자체 호스팅 안내는 페이지 모델뿐 아니라 모든 모델을 설정하라고 설명합니다. 손글씨 페이지와 필드 추출에는 각각 호스팅되는 Claude 모델이 기본값으로 지정되어 있기 때문입니다. 개발자는 ReadAnyDoc 프로젝트로 아무것도 전송되지 않으며 텔레메트리가 없다고 밝힙니다."
       },
       downloads: {
         id: 'download-links',

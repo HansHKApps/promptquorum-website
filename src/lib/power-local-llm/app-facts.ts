@@ -15,12 +15,14 @@ const THOUSANDS: Record<Language, string> = {
   en: ',', de: '.', fr: ' ', ja: ',', zh: ',', es: '.', pt: '.', ar: ',', ko: ',',
 }
 
-/** Round DOWN so "N+" is always true: 1k steps below 100k, 10k steps above. */
+/** Round DOWN so "N+" is always true: exact below 1k, 1k steps below 100k, 10k steps above. */
 export function floorStars(stars: number): number {
+  if (stars < 1_000) return stars
   return stars >= 100_000 ? Math.floor(stars / 10_000) * 10_000 : Math.floor(stars / 1_000) * 1_000
 }
 
 export function formatStars(stars: number, lang: Language, form: StarsForm = 'plus'): string {
+  if (stars < 1_000) return String(stars) // young projects: exact count, no "+"
   const floored = floorStars(stars)
   if (form === 'k') {
     const k = floored / 1_000
