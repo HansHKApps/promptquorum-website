@@ -7297,6 +7297,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "real-esrgan-ai-image-upscaler-review",
+        "title": "Real-ESRGAN Review: Free, Local AI Image Upscaler",
+        "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fooocus-review",
         "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
         "url": "/power-local-llm/fooocus-review",
@@ -7324,14 +7332,6 @@
         "slug": "locally-uncensored-review",
         "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
         "url": "/power-local-llm/locally-uncensored-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "real-esrgan-ai-image-upscaler-review",
-        "title": "Real-ESRGAN Review: Free, Local AI Image Upscaler",
-        "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -7407,14 +7407,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "real-esrgan-ai-image-upscaler-review",
-        "title": "Real-ESRGAN Review: Free, Local AI Image Upscaler",
-        "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "stableswarmui-review",
         "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
         "url": "/power-local-llm/stableswarmui-review",
@@ -7443,6 +7435,14 @@
         "title": "Stable Diffusion WebUI Forge Review: Faster, Lower-VRAM AUTOMATIC1111 Fork",
         "url": "/power-local-llm/stable-diffusion-forge-review",
         "dateModified": "2026-11-14",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lm-mini-review",
+        "title": "LM Mini Review: iPhone Chat App for On-Device and Home-Server AI",
+        "url": "/power-local-llm/lm-mini-review",
+        "dateModified": "2026-10-24",
         "tier": "about"
       }
     ],
@@ -7664,7 +7664,7 @@
         "slug": "real-esrgan-ai-image-upscaler-review",
         "title": "Real-ESRGAN Review: Free, Local AI Image Upscaler",
         "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
