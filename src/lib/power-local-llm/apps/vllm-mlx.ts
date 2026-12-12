@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'vllm-mlx-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, appleSilicon: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-12', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-10-20', // GitHub release v0.6.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/waybarrios/vllm-mlx',
 }
