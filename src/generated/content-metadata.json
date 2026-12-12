@@ -73,7 +73,7 @@
       "images": []
     },
     "what-are-local-llms": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -95,7 +95,7 @@
         },
         {
           "url": "/images/what-are-local-llms-vs-cloud-api-en.svg",
-          "title": "Local LLM vs Cloud API comparison: local runs at $0 per token with data never leaving the machine at 10-120 tok/sec, while Cloud API costs $0.15-$15 per 1M tokens at 50-200 tok/sec and requires an active internet connection."
+          "title": "Local LLM vs Cloud API comparison: local runs at $0 per token with prompts processed on your machine at 10-120 tok/sec, while Cloud API costs $0.10-$50 per 1M tokens, is usually faster and requires an active internet connection."
         }
       ]
     },
@@ -1835,7 +1835,7 @@
       "images": []
     },
     "how-much-vram-local-llm": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -16726,7 +16726,7 @@
       "images": []
     },
     "deepseekV3LocalHardwareRequirements": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -18839,7 +18839,7 @@
       ]
     },
     "minisforum-um890-pro-local-ai-review": {
-      "dateModified": "2026-10-25",
+      "dateModified": "2026-12-12",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -18857,11 +18857,11 @@
       "images": [
         {
           "url": "/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg",
-          "title": "Minisforum UM890 Pro vs Beelink SER8 spec comparison: same Ryzen 8945HS/8845HS + Radeon 780M 12 CU tier, but the UM890 Pro adds a 96 GB RAM ceiling, dual 2.5GbE, Wi-Fi 6E, and an OCuLink PCIe 4.0 x4 eGPU port."
+          "title": "UM890 Pro vs Beelink SER8: the same Radeon 780M class; the UM890 Pro adds dual 2.5GbE, Wi-Fi 6E and an OCuLink PCIe 4.0 x4 eGPU port that uses one M.2 slot."
         },
         {
           "url": "/images/minisforum-um890-pro-local-llm-ram-fit-en.svg",
-          "title": "Local LLM fit by RAM tier on the UM890 Pro Radeon 780M iGPU: 32 GB runs a 7B model comfortably, 64–96 GB adds 13B–14B comfortably plus a 30B model at low throughput, and an OCuLink external GPU removes the RAM/iGPU ceiling for fast 13B–30B+ inference."
+          "title": "Estimated local LLM fit by RAM tier on the UM890 Pro Radeon 780M iGPU: 32 GB runs a 7B model, 64–96 GB adds 13B–14B and a slow 30B model; with an external GPU over OCuLink, the card's VRAM sets the limit."
         }
       ]
     },
