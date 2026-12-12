@@ -17,3 +17,67 @@
 - نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B.
 - 여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?
 - 네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.
+
+## 2026-12-12 (vs HEAD)
+- Qwen4-35B-A3B (Apache 2.0, 3B active, 1M context) is the newest open Qwen model, but its 36–37 GB Ollama download does not fit a 24 GB card; PromptQuorum has not tested it
+- Newer general Qwen releases now cover coding too: Qwen3.6 35B-A3B (3B active) and Qwen3.8-27B (dense, text and image input), both Apache 2.0. The <a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Qwen3.8 repository</a> lists no
+- Above 24 GB: newest MoE, 3B active, not tested by PromptQuorum
+- <strong>More than 24 GB of memory (a Mac with 48 GB or more; macOS reserves about 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Only about 3B parameters are active per token, but all 35B weights must sit in memory, so it does not fit a single 24 GB card. PromptQuorum has not 
+- Yes, Qwen4-35B-A3B. According to the <a href=\"https://github.com/QwenLM/Qwen4\">official Qwen4 repository</a>, Qwen released its open weights on 4 December 2026. The <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> lists 35B parameters with 3B activated, an Apache 2.0 license an
+- How much memory does Qwen4-35B-A3B need?
+- The Ollama tag <code>qwen4:35b-a3b</code> is a 36–37 GB download with a 1M-token context window, so it does not fit a 24 GB GPU. A mixture-of-experts model activates only about 3B parameters per token, but all weights must still be in memory, and long contexts add KV cache on top. PromptQuorum has n
+- Qwen4-35B-A3B (Apache 2.0, 3B aktiv, 1M Kontext) ist das neueste offene Qwen-Modell, doch sein Ollama-Download von 36–37 GB passt nicht auf eine 24-GB-Karte; PromptQuorum hat es nicht getestet
+- Neuere allgemeine Qwen-Releases decken inzwischen auch Coding ab: Qwen3.6 35B-A3B (3B aktiv) und Qwen3.8-27B (dicht, Text- und Bildeingabe), beide Apache 2.0. Das <a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Qwen3.8-Reposi
+- Über 24 GB: neueste MoE, 3B aktiv, von PromptQuorum nicht getestet
+- <strong>Mehr als 24 GB Speicher (Mac mit 48 GB oder mehr; macOS reserviert etwa 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Pro Token sind nur etwa 3B Parameter aktiv, aber alle 35B Gewichte müssen im Speicher liegen, daher passt es nicht auf eine einzelne 24-GB-Karte. Prom
+- Ja, Qwen4-35B-A3B. Laut dem <a href=\"https://github.com/QwenLM/Qwen4\">offiziellen Qwen4-Repository</a> hat Qwen die offenen Gewichte am 4. Dezember 2026 veröffentlicht. Die <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Model Card</a> nennt 35B Parameter mit 3B aktiven, die Lizenz Apache 2.
+- Wie viel Speicher braucht Qwen4-35B-A3B?
+- Der Ollama-Tag <code>qwen4:35b-a3b</code> ist ein Download von 36–37 GB mit 1M-Token-Kontext und passt daher nicht auf eine 24-GB-GPU. Ein Mixture-of-Experts-Modell aktiviert pro Token nur etwa 3B Parameter, alle Gewichte müssen aber trotzdem im Speicher liegen, und bei langem Kontext kommt KV-Cache
+- Qwen4-35B-A3B (Apache 2.0, 3B actifs, contexte de 1M) est le modèle Qwen ouvert le plus récent, mais son téléchargement Ollama de 36–37 Go ne tient pas sur une carte de 24 Go ; PromptQuorum ne l’a pas testé
+- Les modèles Qwen généralistes récents couvrent aussi le code : Qwen3.6 35B-A3B (3B actifs) et Qwen3.8-27B (dense, entrée texte et image), tous deux Apache 2.0. Le <a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">dépôt Qwen3.8<
+- Plus de 24 Go : MoE la plus récente, 3B actifs, non testé par PromptQuorum
+- <strong>Plus de 24 Go de mémoire (Mac avec 48 Go ou plus ; macOS en réserve environ 8 Go) :</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 Go). Seuls environ 3B paramètres sont actifs par token, mais les 35B de poids doivent tous tenir en mémoire : il ne tient donc pas sur une seule carte
+- Oui, Qwen4-35B-A3B. Selon le <a href=\"https://github.com/QwenLM/Qwen4\">dépôt officiel Qwen4</a>, Qwen a publié les poids ouverts le 4 décembre 2026. La <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">fiche du modèle</a> indique 35B paramètres dont 3B actifs, une licence Apache 2.0 et un cont
+- De quelle mémoire Qwen4-35B-A3B a-t-il besoin ?
+- Le tag Ollama <code>qwen4:35b-a3b</code> représente un téléchargement de 36–37 Go avec une fenêtre de contexte de 1M tokens ; il ne tient donc pas sur un GPU de 24 Go. Un modèle à mélange d’experts n’active qu’environ 3B paramètres par token, mais tous les poids doivent rester en mémoire, et un long
+- Qwen4-35B-A3B（Apache 2.0、アクティブ3B、1Mコンテキスト）は最新のオープンQwenモデルですが、Ollamaのダウンロードサイズは36–37 GBで24 GBのカードには収まりません。PromptQuorumはテストしていません
+- 新しい汎用Qwenもコーディングをカバーします。Qwen3.6 35B-A3B（アクティブ3B）とQwen3.8-27B（Dense、テキスト・画像入力）で、どちらもApache 2.0です。<a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Qwen3.8リポジトリ</a>には14B以下のQwen3.8モデルは掲載されていません。最新の小型QwenはQwen3.5の0.8B〜9Bです（<a href=
+- 24 GB超：最新MoE、3Bアクティブ、PromptQuorum未テスト
+- <strong>24 GBを超えるメモリ（48 GB以上のMac。macOSが約8 GBを確保します）：</strong>Qwen4-35B-A3B（<code>qwen4:35b-a3b</code>、36–37 GB）。トークンごとにアクティブなのは約3Bパラメータだけですが、35B分の重みをすべてメモリに載せる必要があるため、24 GBのカード1枚には収まりません。PromptQuorumはテストしていません。Qwen自身の数値は<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:un
+- はい、Qwen4-35B-A3Bです。<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4の公式リポジトリ</a>によると、Qwenは2026年12月4日にオープンウェイトを公開しました。<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">モデルカード</a>には、35Bパラメータ（アクティブ3B）、Apache 2.0ライセンス、ネイティブ1,048,576トークンのコンテキストと記載されています。上の表に掲載しています。PromptQuorumはQwen4-35B-A3Bをテストしていませ
+- Qwen4-35B-A3Bにはどれくらいのメモリが必要ですか？
+- Ollamaタグ<code>qwen4:35b-a3b</code>はダウンロードサイズが36–37 GB、コンテキストは1Mトークンで、24 GBのGPUには収まりません。Mixture-of-Expertsモデルはトークンごとに約3Bパラメータしかアクティブにしませんが、重みはすべてメモリに載せる必要があり、長いコンテキストではKVキャッシュがさらに加わります。PromptQuorumはテストしていません。
+- Qwen4-35B-A3B（Apache 2.0，激活3B，1M上下文）是最新的开源Qwen模型，但其36–37 GB的Ollama下载放不进24 GB显卡；PromptQuorum未测试该模型
+- 较新的通用Qwen版本同样覆盖编程：Qwen3.6 35B-A3B（激活3B）和Qwen3.8-27B（稠密，支持文本和图像输入），均为Apache 2.0。<a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Qwen3.8仓库</a>没有列出14B及以下的Qwen3.8模型；最新的小型Qwen模型是Qwen3.5的0.8B至9B（<a href="https://ollama.com/library/
+- 24 GB以上：最新MoE，激活3B，PromptQuorum未测试
+- <strong>超过24 GB的内存（48 GB及以上的Mac；macOS约占用8 GB）：</strong>Qwen4-35B-A3B（<code>qwen4:35b-a3b</code>，36–37 GB）。每个token只激活约3B参数，但35B的全部权重都必须放入内存，因此单张24 GB显卡放不下。PromptQuorum未测试该模型；Qwen自己公布的数据见其<a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-primary hover:underline" target="_blank" rel="noop
+- 有，即Qwen4-35B-A3B。据<a href=\"https://github.com/QwenLM/Qwen4\">Qwen4官方仓库</a>，Qwen于2026年12月4日发布了其开放权重。<a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">模型卡</a>列出35B参数（激活3B）、Apache 2.0许可证和1,048,576 token的原生上下文。该模型已列入上方表格。PromptQuorum未测试Qwen4-35B-A3B。
+- Ollama标签<code>qwen4:35b-a3b</code>的下载大小为36–37 GB，上下文窗口为1M token，因此放不进24 GB显卡。混合专家模型每个token只激活约3B参数，但全部权重仍须放入内存，长上下文还会额外增加KV缓存。PromptQuorum未测试该模型。
+- Qwen4-35B-A3B (Apache 2.0, 3B activos, contexto de 1M) es el modelo Qwen abierto más reciente, pero su descarga de 36–37 GB en Ollama no cabe en una tarjeta de 24 GB; PromptQuorum no lo ha probado
+- Las versiones generales recientes de Qwen también cubren código: Qwen3.6 35B-A3B (3B activos) y Qwen3.8-27B (denso, entrada de texto e imagen), ambos Apache 2.0. El <a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">repositorio 
+- Más de 24 GB: MoE más reciente, 3B activos, sin probar en PromptQuorum
+- <strong>Más de 24 GB de memoria (Mac con 48 GB o más; macOS reserva unos 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Solo unos 3B parámetros están activos por token, pero los 35B de pesos deben caber en memoria, así que no entra en una sola tarjeta de 24 GB. PromptQuorum no
+- Sí, Qwen4-35B-A3B. Según el <a href=\"https://github.com/QwenLM/Qwen4\">repositorio oficial de Qwen4</a>, Qwen publicó los pesos abiertos el 4 de diciembre de 2026. La <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> indica 35B parámetros con 3B activos, licencia Apache 2.0 y un 
+- ¿Cuánta memoria necesita Qwen4-35B-A3B?
+- El tag de Ollama <code>qwen4:35b-a3b</code> es una descarga de 36–37 GB con una ventana de contexto de 1M de tokens, así que no cabe en una GPU de 24 GB. Un modelo de mezcla de expertos activa solo unos 3B parámetros por token, pero todos los pesos deben seguir en memoria, y un contexto largo añade 
+- O Qwen4-35B-A3B (Apache 2.0, 3B ativos, contexto de 1M) é o modelo Qwen aberto mais recente, mas o download de 36–37 GB no Ollama não cabe em uma placa de 24 GB; o PromptQuorum não o testou
+- As versões gerais recentes do Qwen também cobrem código: Qwen3.6 35B-A3B (3B ativos) e Qwen3.8-27B (denso, entrada de texto e imagem), ambos Apache 2.0. O <a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">repositório do Qwen3.8
+- Acima de 24 GB: MoE mais recente, 3B ativos, não testado pelo PromptQuorum
+- <strong>Mais de 24 GB de memória (Mac com 48 GB ou mais; o macOS reserva cerca de 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>, 36–37 GB). Só cerca de 3B parâmetros ficam ativos por token, mas todos os 35B de pesos precisam caber na memória, então ele não cabe em uma única placa de 24 G
+- Sim, o Qwen4-35B-A3B. Segundo o <a href=\"https://github.com/QwenLM/Qwen4\">repositório oficial do Qwen4</a>, a Qwen publicou os pesos abertos em 4 de dezembro de 2026. O <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">model card</a> lista 35B parâmetros com 3B ativos, licença Apache 2.0 e con
+- De quanta memória o Qwen4-35B-A3B precisa?
+- A tag do Ollama <code>qwen4:35b-a3b</code> é um download de 36–37 GB com janela de contexto de 1M de tokens, então não cabe em uma GPU de 24 GB. Um modelo de mistura de especialistas ativa só cerca de 3B parâmetros por token, mas todos os pesos continuam precisando estar na memória, e um contexto lo
+- نموذج Qwen4-35B-A3B (Apache 2.0، 3B نشطة، سياق 1M) هو أحدث نموذج Qwen مفتوح، لكن تنزيل Ollama له (36–37 GB) لا يتسع في بطاقة بسعة 24 GB؛ ولم يختبره PromptQuorum
+- تغطي إصدارات Qwen العامة الأحدث البرمجة أيضاً: Qwen3.6 35B-A3B (3B نشطة) وQwen3.8-27B (كثيف، إدخال نص وصورة)، وكلاهما Apache 2.0. لا يسرد <a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">مستودع Qwen3.8</a> أي نموذج Qwen3.8 بحج
+- أكثر من 24 GB: أحدث MoE، 3B نشطة، لم يختبره PromptQuorum
+- <strong>أكثر من 24 GB من الذاكرة (جهاز Mac بذاكرة 48 GB أو أكثر؛ يحجز macOS نحو 8 GB):</strong> Qwen4-35B-A3B (<code>qwen4:35b-a3b</code>، 36–37 GB). يُفعَّل نحو 3B معامل فقط لكل رمز، لكن أوزانه الـ35B كلها يجب أن تكون في الذاكرة، فلا يتسع في بطاقة واحدة بسعة 24 GB. لم يختبره PromptQuorum؛ وأرقام Qw
+- نعم، Qwen4-35B-A3B. وفق <a href=\"https://github.com/QwenLM/Qwen4\">المستودع الرسمي لـ Qwen4</a>، نشرت Qwen الأوزان المفتوحة في 4 ديسمبر 2026. وتذكر <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">بطاقة النموذج</a> 35B معامل منها 3B نشطة، وترخيص Apache 2.0، وسياقًا أصليًا بطول 1,048,576 رمز. و
+- كم من الذاكرة يحتاج Qwen4-35B-A3B؟
+- وسم Ollama <code>qwen4:35b-a3b</code> حجم تنزيله 36–37 GB مع نافذة سياق بطول 1M رمز، لذا لا يتسع في وحدة معالجة رسومية بسعة 24 GB. نموذج مزيج الخبراء يُفعِّل نحو 3B معامل فقط لكل رمز، لكن كل الأوزان تظل في الذاكرة، ويضيف السياق الطويل ذاكرة KV إضافية. لم يختبره PromptQuorum.
+- Qwen4-35B-A3B(Apache 2.0, 활성 3B, 1M 컨텍스트)는 가장 최신의 오픈 Qwen 모델이지만 Ollama 다운로드 36–37 GB는 24 GB 카드에 들어가지 않습니다. PromptQuorum은 테스트하지 않았습니다
+- 최신 범용 Qwen도 코딩을 다룹니다. Qwen3.6 35B-A3B(활성 3B)와 Qwen3.8-27B(Dense, 텍스트·이미지 입력)이며 둘 다 Apache 2.0입니다. <a href="https://github.com/QwenLM/Qwen3.8" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Qwen3.8 저장소</a>에는 14B 이하의 Qwen3.8 모델이 없으며, 가장 새로운 소형 Qwen은 Qwen3.5의 0.8B~9B입니다(
+- 24 GB 초과: 최신 MoE, 활성 3B, PromptQuorum 미테스트
+- <strong>24 GB를 넘는 메모리(48 GB 이상 Mac, macOS가 약 8 GB를 예약합니다):</strong> Qwen4-35B-A3B(<code>qwen4:35b-a3b</code>, 36–37 GB). 토큰당 활성화되는 파라미터는 약 3B뿐이지만 35B 가중치 전체가 메모리에 올라와야 하므로 24 GB 카드 한 장에는 들어가지 않습니다. PromptQuorum은 테스트하지 않았습니다. Qwen이 직접 공개한 수치는 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class=
+- 네, Qwen4-35B-A3B입니다. <a href=\"https://github.com/QwenLM/Qwen4\">Qwen4 공식 저장소</a>에 따르면 Qwen은 2026년 12월 4일 오픈 웨이트를 공개했습니다. <a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">모델 카드</a>에는 35B 파라미터(활성 3B), Apache 2.0 라이선스, 기본 1,048,576 토큰 컨텍스트가 기재되어 있습니다. 위 표에 포함되어 있습니다. PromptQuorum은 Qwen4-35B-A3B를 
+- Qwen4-35B-A3B에는 메모리가 얼마나 필요한가요?
+- Ollama 태그 <code>qwen4:35b-a3b</code>는 다운로드 크기가 36–37 GB이고 컨텍스트 창은 1M 토큰이라 24 GB GPU에는 들어가지 않습니다. 전문가 혼합(MoE) 모델은 토큰당 약 3B 파라미터만 활성화하지만 모든 가중치는 여전히 메모리에 있어야 하며, 긴 컨텍스트는 KV 캐시를 추가로 요구합니다. PromptQuorum은 테스트하지 않았습니다.
