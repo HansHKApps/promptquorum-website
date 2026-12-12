@@ -1,0 +1,276 @@
+
+## 2026-12-12 (vs origin/main)
+- Code MIT; V3 weights: DeepSeek Model License (commercial use allowed); V3-0324 and V3.1: MIT
+- [Apple currently offers 512 GB of unified memory with the M5 Ultra](https://www.apple.com/mac-studio/specs/) (1.2 TB/s memory bandwidth). The speeds above come from the earlier M3 Ultra; PromptQuorum has not tested either machine.
+- How to Run DeepSeek Locally
+- **Distilled models (easiest):** install Ollama and start the size that matches your memory. Ollama downloads the file on first run.
+- **Full V3:** use GGUF files with llama.cpp, MLX on a Mac, or [KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md), which keeps most of the model in system RAM and uses one GPU for part of the work.
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- **DeepSeek-V4-Flash:** 284B total, 13B active, MIT licence, 1M-token context. Unsloth GGUFs range from ~103 GB (UD-IQ3_XXS) to ~162 GB (UD-Q8_K_XL); memory needed is ~92 GB (1-bit) to ~169 GB (8-bit). A 128 GB machine runs the 3-bit build. The newer V4-Flash-0731 files are about 104 GB at 3-bit.
+- **DeepSeek-V4.1-Flash** (552B-parameter multimodal backbone, 8B/16B active per token, MIT) now has community GGUFs: [Unsloth lists files](https://unsloth.ai/docs/models/deepseek-v4.1-flash) from ~233 GB to ~508 GB. With its lookup table (Engram) kept on SSD, Unsloth states 128–145 GB of RAM plus VRA
+- **128 GB unified memory or RAM:** DeepSeek-V4-Flash UD-IQ3_XXS (~103 GB) — a strong DeepSeek option for a high-end Mac or PC.
+- 671B total parameters (685B on Hugging Face including the 14B MTP module), ~37B active per token, Mixture-of-Experts, FP8 weights, 128K context. Code is MIT-licensed; the model weights carry a separate DeepSeek Model License that allows commercial use. The later V3-0324 and V3.1 weights are MIT-lice
+- Yes. DeepSeek-V4-Flash (284B MoE, 13B active) has community GGUFs from ~103 GB at 3-bit to ~162 GB at 8-bit, so a 128 GB Mac or PC can run it. DeepSeek-V4.1-Flash also has GGUFs, but they are much larger (~233–508 GB).
+- Can a single GPU run DeepSeek-V3?
+- Only with most of the model in system RAM. The KTransformers project reports running the V3 Q4_K_M build with about 14 GB of VRAM and 382 GB of DRAM on a Xeon server. PromptQuorum has not tested this. One RTX 4090 or H100 alone cannot hold the weights.
+- How much disk space does DeepSeek need?
+- About as much as the model file: ~405 GB for V3 Q4_K_M, ~246 GB for Q2_K and ~685 GB for the original FP8 weights. In Ollama, deepseek-r1:671b is a 404 GB download and deepseek-r1:7b is 4.7 GB.
+- Which DeepSeek model fits 16 GB of VRAM?
+- DS-R1-Distill-Qwen-14B: the Ollama download is 9.0 GB and it needs about 9.5 GB, which leaves room for context. The 32B file is 20 GB and does not fit fully into 16 GB.
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 671B total parameters (685B on Hugging Face including the 14B MTP module), ~37B active per token, Mixture-of-Experts, FP8 weights, 128K context. Code is MIT-licensed; the model weights carry a separate DeepSeek Model License that allows commercial use. The later V3-0324 and V3.1 weights are MIT-lice
+- Yes. DeepSeek-V4-Flash (284B MoE, 13B active) has community GGUFs from ~103 GB at 3-bit to ~162 GB at 8-bit, so a 128 GB Mac or PC can run it. DeepSeek-V4.1-Flash also has GGUFs, but they are much larger (~233–508 GB).
+- Can a single GPU run DeepSeek-V3?
+- Only with most of the model in system RAM. The KTransformers project reports running the V3 Q4_K_M build with about 14 GB of VRAM and 382 GB of DRAM on a Xeon server. PromptQuorum has not tested this. One RTX 4090 or H100 alone cannot hold the weights.
+- How much disk space does DeepSeek need?
+- About as much as the model file: ~405 GB for V3 Q4_K_M, ~246 GB for Q2_K and ~685 GB for the original FP8 weights. In Ollama, deepseek-r1:671b is a 404 GB download and deepseek-r1:7b is 4.7 GB.
+- Which DeepSeek model fits 16 GB of VRAM?
+- DS-R1-Distill-Qwen-14B: the Ollama download is 9.0 GB and it needs about 9.5 GB, which leaves room for context. The 32B file is 20 GB and does not fit fully into 16 GB.
+- Code MIT; V3-Gewichte: DeepSeek-Modelllizenz (kommerziell erlaubt); V3-0324 und V3.1: MIT
+- [Apple bietet 512 GB Unified Memory derzeit mit dem M5 Ultra an](https://www.apple.com/mac-studio/specs/) (1,2 TB/s Speicherbandbreite). Die oben genannten Geschwindigkeiten stammen vom früheren M3 Ultra; PromptQuorum hat keines der beiden Geräte getestet.
+- So führen Sie DeepSeek lokal aus
+- **Destillierte Modelle (am einfachsten):** Installieren Sie Ollama und starten Sie die Größe, die zu Ihrem Speicher passt. Ollama lädt die Datei beim ersten Start herunter.
+- **Volles V3:** Nutzen Sie GGUF-Dateien mit llama.cpp, MLX auf dem Mac oder [KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md), das den Großteil des Modells im Arbeitsspeicher hält und eine GPU für einen Teil der Berechnung nutzt.
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- **DeepSeek-V4-Flash:** 284B gesamt, 13B aktiv, MIT-Lizenz, 1M Token Kontext. Unsloth-GGUFs reichen von ~103 GB (UD-IQ3_XXS) bis ~162 GB (UD-Q8_K_XL); der Speicherbedarf liegt bei ~92 GB (1 Bit) bis ~169 GB (8 Bit). Eine 128-GB-Maschine führt den 3-Bit-Build aus. Die neueren V4-Flash-0731-Dateien sin
+- **DeepSeek-V4.1-Flash** (multimodales Backbone mit 552B Parametern, 8B/16B aktiv pro Token, MIT) hat inzwischen Community-GGUFs: [Unsloth listet Dateien](https://unsloth.ai/docs/models/deepseek-v4.1-flash) von ~233 GB bis ~508 GB. Wenn die Nachschlagetabelle (Engram) auf der SSD bleibt, nennt Unslot
+- **128 GB Unified Memory oder RAM:** DeepSeek-V4-Flash UD-IQ3_XXS (~103 GB) — eine starke DeepSeek-Option für einen High-End-Mac oder -PC.
+- 671B Parameter gesamt (685B auf Hugging Face inklusive des 14B-MTP-Moduls), ~37B aktiv pro Token, Mixture-of-Experts, FP8-Gewichte, 128K Kontext. Der Code steht unter MIT-Lizenz; die Modellgewichte unterliegen einer eigenen DeepSeek-Modelllizenz, die kommerzielle Nutzung erlaubt. Die späteren Gewich
+- Ja. DeepSeek-V4-Flash (284B MoE, 13B aktiv) gibt es als Community-GGUF von ~103 GB in 3 Bit bis ~162 GB in 8 Bit — ein Mac oder PC mit 128 GB kann es ausführen. Auch für DeepSeek-V4.1-Flash gibt es GGUFs, sie sind aber viel größer (~233–508 GB).
+- Kann eine einzelne GPU DeepSeek-V3 ausführen?
+- Nur wenn der Großteil des Modells im Arbeitsspeicher liegt. Laut dem KTransformers-Projekt läuft der V3-Build Q4_K_M mit etwa 14 GB VRAM und 382 GB DRAM auf einem Xeon-Server. PromptQuorum hat das nicht getestet. Eine RTX 4090 oder H100 allein kann die Gewichte nicht aufnehmen.
+- Wie viel Speicherplatz braucht DeepSeek auf der Festplatte?
+- Etwa so viel wie die Modelldatei: ~405 GB für V3 in Q4_K_M, ~246 GB für Q2_K und ~685 GB für die originalen FP8-Gewichte. In Ollama ist deepseek-r1:671b ein Download von 404 GB, deepseek-r1:7b von 4,7 GB.
+- Welches DeepSeek-Modell passt in 16 GB VRAM?
+- DS-R1-Distill-Qwen-14B: Der Ollama-Download ist 9,0 GB groß und das Modell braucht etwa 9,5 GB, sodass Platz für den Kontext bleibt. Die 32B-Datei ist 20 GB groß und passt nicht vollständig in 16 GB.
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 671B Parameter gesamt (685B auf Hugging Face inklusive des 14B-MTP-Moduls), ~37B aktiv pro Token, Mixture-of-Experts, FP8-Gewichte, 128K Kontext. Der Code steht unter MIT-Lizenz; die Modellgewichte unterliegen einer eigenen DeepSeek-Modelllizenz, die kommerzielle Nutzung erlaubt. Die späteren Gewich
+- Ja. DeepSeek-V4-Flash (284B MoE, 13B aktiv) gibt es als Community-GGUF von ~103 GB in 3 Bit bis ~162 GB in 8 Bit — ein Mac oder PC mit 128 GB kann es ausführen. Auch für DeepSeek-V4.1-Flash gibt es GGUFs, sie sind aber viel größer (~233–508 GB).
+- Kann eine einzelne GPU DeepSeek-V3 ausführen?
+- Nur wenn der Großteil des Modells im Arbeitsspeicher liegt. Laut dem KTransformers-Projekt läuft der V3-Build Q4_K_M mit etwa 14 GB VRAM und 382 GB DRAM auf einem Xeon-Server. PromptQuorum hat das nicht getestet. Eine RTX 4090 oder H100 allein kann die Gewichte nicht aufnehmen.
+- Wie viel Speicherplatz braucht DeepSeek auf der Festplatte?
+- Etwa so viel wie die Modelldatei: ~405 GB für V3 in Q4_K_M, ~246 GB für Q2_K und ~685 GB für die originalen FP8-Gewichte. In Ollama ist deepseek-r1:671b ein Download von 404 GB, deepseek-r1:7b von 4,7 GB.
+- Welches DeepSeek-Modell passt in 16 GB VRAM?
+- DS-R1-Distill-Qwen-14B: Der Ollama-Download ist 9,0 GB groß und das Modell braucht etwa 9,5 GB, sodass Platz für den Kontext bleibt. Die 32B-Datei ist 20 GB groß und passt nicht vollständig in 16 GB.
+- [Apple propose actuellement 512 Go de mémoire unifiée avec la puce M5 Ultra](https://www.apple.com/mac-studio/specs/) (bande passante mémoire de 1,2 To/s). Les vitesses ci-dessus viennent de l\'ancienne M3 Ultra ; PromptQuorum n\'a testé aucune de ces deux machines.
+- Comment exécuter DeepSeek en local
+- **Modèles distillés (le plus simple) :** installez Ollama et lancez la taille adaptée à votre mémoire. Ollama télécharge le fichier au premier lancement.
+- **V3 complet :** utilisez des fichiers GGUF avec llama.cpp, MLX sur Mac, ou [KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md), qui garde l\'essentiel du modèle en RAM et confie une partie du calcul à un seul GPU.
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- **DeepSeek-V4-Flash :** 284B au total, 13B actifs, licence MIT, contexte de 1M tokens. Les GGUF d\'Unsloth vont de ~103 Go (UD-IQ3_XXS) à ~162 Go (UD-Q8_K_XL) ; la mémoire requise va de ~92 Go (1 bit) à ~169 Go (8 bits). Une machine de 128 Go exécute la version 3 bits. Les fichiers plus récents de V
+- **DeepSeek-V4.1-Flash** (socle multimodal de 552 milliards de paramètres, 8B/16B actifs par token, MIT) dispose désormais de GGUF communautaires : [Unsloth propose des fichiers](https://unsloth.ai/docs/models/deepseek-v4.1-flash) de ~233 Go à ~508 Go. Avec la table de correspondance (Engram) conserv
+- **128 Go de mémoire unifiée ou de RAM :** DeepSeek-V4-Flash UD-IQ3_XXS (~103 Go) — une option DeepSeek solide pour un Mac ou PC haut de gamme.
+- 671B paramètres au total (685B sur Hugging Face avec le module MTP de 14B), ~37B actifs par token, Mixture-of-Experts, poids FP8, contexte de 128K. Le code est sous licence MIT ; les poids du modèle sont soumis à une licence DeepSeek distincte qui autorise l'usage commercial. Les poids ultérieurs V3
+- Oui. DeepSeek-V4-Flash (MoE 284B, 13B actifs) existe en GGUF communautaires de ~103 Go en 3 bits à ~162 Go en 8 bits — un Mac ou PC de 128 Go peut l\'exécuter. DeepSeek-V4.1-Flash dispose aussi de GGUF, mais ils sont bien plus lourds (~233 à 508 Go).
+- Un seul GPU peut-il exécuter DeepSeek-V3 ?
+- Seulement avec l\'essentiel du modèle en RAM. Le projet KTransformers indique faire tourner la version V3 Q4_K_M avec environ 14 Go de VRAM et 382 Go de DRAM sur un serveur Xeon. PromptQuorum ne l\'a pas testé. Une RTX 4090 ou une H100 seule ne peut pas contenir les poids.
+- Combien d\'espace disque faut-il pour DeepSeek ?
+- À peu près la taille du fichier du modèle : ~405 Go pour V3 en Q4_K_M, ~246 Go en Q2_K et ~685 Go pour les poids FP8 d\'origine. Dans Ollama, deepseek-r1:671b pèse 404 Go à télécharger et deepseek-r1:7b 4,7 Go.
+- Quel modèle DeepSeek tient dans 16 Go de VRAM ?
+- DS-R1-Distill-Qwen-14B : le téléchargement Ollama fait 9,0 Go et le modèle demande environ 9,5 Go, ce qui laisse de la place au contexte. Le fichier 32B pèse 20 Go et ne tient pas entièrement dans 16 Go.
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 671B paramètres au total (685B sur Hugging Face avec le module MTP de 14B), ~37B actifs par token, Mixture-of-Experts, poids FP8, contexte de 128K. Le code est sous licence MIT ; les poids du modèle sont soumis à une licence DeepSeek distincte qui autorise l'usage commercial. Les poids ultérieurs V3
+- Oui. DeepSeek-V4-Flash (MoE 284B, 13B actifs) existe en GGUF communautaires de ~103 Go en 3 bits à ~162 Go en 8 bits — un Mac ou PC de 128 Go peut l\'exécuter. DeepSeek-V4.1-Flash dispose aussi de GGUF, mais ils sont bien plus lourds (~233 à 508 Go).
+- Un seul GPU peut-il exécuter DeepSeek-V3 ?
+- Seulement avec l\'essentiel du modèle en RAM. Le projet KTransformers indique faire tourner la version V3 Q4_K_M avec environ 14 Go de VRAM et 382 Go de DRAM sur un serveur Xeon. PromptQuorum ne l\'a pas testé. Une RTX 4090 ou une H100 seule ne peut pas contenir les poids.
+- Combien d\'espace disque faut-il pour DeepSeek ?
+- À peu près la taille du fichier du modèle : ~405 Go pour V3 en Q4_K_M, ~246 Go en Q2_K et ~685 Go pour les poids FP8 d\'origine. Dans Ollama, deepseek-r1:671b pèse 404 Go à télécharger et deepseek-r1:7b 4,7 Go.
+- Quel modèle DeepSeek tient dans 16 Go de VRAM ?
+- DS-R1-Distill-Qwen-14B : le téléchargement Ollama fait 9,0 Go et le modèle demande environ 9,5 Go, ce qui laisse de la place au contexte. Le fichier 32B pèse 20 Go et ne tient pas entièrement dans 16 Go.
+- コードはMIT。V3の重みはDeepSeekモデルライセンス（商用利用可）。V3-0324とV3.1はMIT
+- [Appleは現在、512 GBのユニファイドメモリをM5 Ultraで提供しています](https://www.apple.com/mac-studio/specs/)（メモリ帯域幅1.2 TB/s）。上記の速度は旧世代のM3 Ultraでの値で、PromptQuorumはどちらの機種もテストしていません。
+- **蒸留モデル（最も簡単）：**Ollamaをインストールし、メモリに合うサイズを起動します。ファイルは初回実行時にダウンロードされます。
+- **フル版V3：**GGUFファイルをllama.cppで使うか、MacではMLX、または[KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)を使います。KTransformersはモデルの大部分をシステムRAMに置き、一部の計算を1基のGPUに任せます。
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- **DeepSeek-V4-Flash：**総計284B、アクティブ13B、MITライセンス、100万トークンのコンテキスト。UnslothのGGUFは約103 GB（UD-IQ3_XXS）から約162 GB（UD-Q8_K_XL）まであり、必要メモリは約92 GB（1ビット）〜約169 GB（8ビット）。128 GBのマシンで3ビット版が動作します。新しいV4-Flash-0731のファイルは3ビットで約104 GBです。
+- **DeepSeek-V4.1-Flash**（552Bパラメータのマルチモーダルなバックボーン、トークンあたりアクティブ8B/16B、MIT）には現在コミュニティ製のGGUFがあります。[Unslothが公開しているファイル](https://unsloth.ai/docs/models/deepseek-v4.1-flash)は約233 GB〜約508 GBです。参照テーブル（Engram）をSSDに置く場合、Unslothは必要なRAM＋VRAMを1ビットで128〜145 GB、3ビットで256〜290 GBとし、独自のllama.cppプルリクエストかUnsloth Desktopを使
+- **128 GBのユニファイドメモリまたはRAM：**DeepSeek-V4-Flash UD-IQ3_XXS（約103 GB）——ハイエンドのMacやPC向けの有力なDeepSeekモデルです。
+- 総パラメーター数671B（Hugging Face上は14BのMTPモジュール込みで685B）、トークンあたり約37Bがアクティブ、Mixture-of-Experts、FP8の重み、128Kコンテキスト。コードはMITライセンスですが、モデルの重みは別途DeepSeek独自のモデルライセンスの対象で、商用利用を認めています。後発のV3-0324とV3.1の重みはMITライセンスです。
+- はい。DeepSeek-V4-Flash（284B MoE、アクティブ13B）には、3ビットの約103 GBから8ビットの約162 GBまでのコミュニティ製GGUFがあり、128 GBのMacやPCで実行できます。DeepSeek-V4.1-FlashにもGGUFがありますが、サイズはかなり大きくなります（約233〜508 GB）。
+- モデルの大部分をシステムRAMに置く場合に限り可能です。KTransformersプロジェクトは、Xeonサーバー上でV3のQ4_K_M版を約14 GBのVRAMと382 GBのDRAMで動かしたと報告しています。PromptQuorumは未テストです。RTX 4090やH100の1基だけでは重みを保持できません。
+- DeepSeekにはどれくらいのディスク容量が必要ですか？
+- ほぼモデルファイルの大きさです。V3はQ4_K_Mで約405 GB、Q2_Kで約246 GB、元のFP8の重みで約685 GBです。Ollamaではdeepseek-r1:671bが404 GB、deepseek-r1:7bが4.7 GBのダウンロードです。
+- VRAM 16 GBに収まるDeepSeekモデルはどれですか？
+- DS-R1-Distill-Qwen-14Bです。Ollamaのダウンロードは9.0 GBで必要メモリは約9.5 GBのため、コンテキスト分の余裕が残ります。32Bのファイルは20 GBで、16 GBには収まりきりません。
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 総パラメーター数671B（Hugging Face上は14BのMTPモジュール込みで685B）、トークンあたり約37Bがアクティブ、Mixture-of-Experts、FP8の重み、128Kコンテキスト。コードはMITライセンスですが、モデルの重みは別途DeepSeek独自のモデルライセンスの対象で、商用利用を認めています。後発のV3-0324とV3.1の重みはMITライセンスです。
+- はい。DeepSeek-V4-Flash（284B MoE、アクティブ13B）には、3ビットの約103 GBから8ビットの約162 GBまでのコミュニティ製GGUFがあり、128 GBのMacやPCで実行できます。DeepSeek-V4.1-FlashにもGGUFがありますが、サイズはかなり大きくなります（約233〜508 GB）。
+- モデルの大部分をシステムRAMに置く場合に限り可能です。KTransformersプロジェクトは、Xeonサーバー上でV3のQ4_K_M版を約14 GBのVRAMと382 GBのDRAMで動かしたと報告しています。PromptQuorumは未テストです。RTX 4090やH100の1基だけでは重みを保持できません。
+- DeepSeekにはどれくらいのディスク容量が必要ですか？
+- ほぼモデルファイルの大きさです。V3はQ4_K_Mで約405 GB、Q2_Kで約246 GB、元のFP8の重みで約685 GBです。Ollamaではdeepseek-r1:671bが404 GB、deepseek-r1:7bが4.7 GBのダウンロードです。
+- VRAM 16 GBに収まるDeepSeekモデルはどれですか？
+- DS-R1-Distill-Qwen-14Bです。Ollamaのダウンロードは9.0 GBで必要メモリは約9.5 GBのため、コンテキスト分の余裕が残ります。32Bのファイルは20 GBで、16 GBには収まりきりません。
+- 代码为MIT；V3权重为DeepSeek模型许可证（允许商用）；V3-0324与V3.1为MIT
+- [Apple目前在M5 Ultra上提供512 GB统一内存](https://www.apple.com/mac-studio/specs/)（内存带宽1.2 TB/s）。上述速度来自上一代M3 Ultra；PromptQuorum未测试过这两款机器。
+- **蒸馏模型（最简单）：**安装Ollama，启动与内存匹配的版本。首次运行时Ollama会下载模型文件。
+- **完整版V3：**用llama.cpp加载GGUF文件，在Mac上用MLX，或使用[KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)：它把模型的大部分放在系统内存中，用一张GPU承担部分计算。
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- **DeepSeek-V4-Flash：**总参数284B，激活13B，MIT许可证，100万token上下文。Unsloth的GGUF从约103 GB（UD-IQ3_XXS）到约162 GB（UD-Q8_K_XL）；所需内存约92 GB（1比特）至约169 GB（8比特）。128 GB机器可运行3比特版本。较新的V4-Flash-0731文件在3比特下约104 GB。
+- **DeepSeek-V4.1-Flash**（552B参数多模态主干网络，每token激活8B/16B，MIT）现已有社区GGUF：[Unsloth提供的文件](https://unsloth.ai/docs/models/deepseek-v4.1-flash)约233 GB至约508 GB。将查找表（Engram）保留在SSD上时，Unsloth给出的内存加显存需求为1比特128–145 GB、3比特256–290 GB，需使用其自己的llama.cpp拉取请求或Unsloth Desktop。PromptQuorum未做过测试。在128 GB机器上，V4-Flash仍是更省事的选择。
+- **128 GB统一内存或内存：**DeepSeek-V4-Flash UD-IQ3_XXS（约103 GB）——适合高端Mac或PC的一个强力DeepSeek选择。
+- 总参数671B（Hugging Face上含14B MTP模块为685B），每token激活约37B，Mixture-of-Experts，FP8权重，128K上下文。代码为MIT许可证；模型权重遵循DeepSeek单独的模型许可证，允许商用。后续的V3-0324与V3.1权重采用MIT许可证。
+- 有。DeepSeek-V4-Flash（284B MoE，激活13B）有社区GGUF，从3比特约103 GB到8比特约162 GB，128 GB的Mac或PC即可运行。DeepSeek-V4.1-Flash也有GGUF，但体积大得多（约233–508 GB）。
+- 只有把模型大部分放在系统内存中才行。KTransformers项目称，在一台至强服务器上用约14 GB显存和382 GB内存运行了V3的Q4_K_M版本。PromptQuorum未做过测试。单张RTX 4090或H100装不下全部权重。
+- 大致等于模型文件大小：V3的Q4_K_M约405 GB，Q2_K约246 GB，原始FP8权重约685 GB。在Ollama中，deepseek-r1:671b需下载404 GB，deepseek-r1:7b为4.7 GB。
+- DS-R1-Distill-Qwen-14B：Ollama下载大小为9.0 GB，运行约需9.5 GB，还能给上下文留出余量。32B文件为20 GB，无法完全装进16 GB。
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 总参数671B（Hugging Face上含14B MTP模块为685B），每token激活约37B，Mixture-of-Experts，FP8权重，128K上下文。代码为MIT许可证；模型权重遵循DeepSeek单独的模型许可证，允许商用。后续的V3-0324与V3.1权重采用MIT许可证。
+- 有。DeepSeek-V4-Flash（284B MoE，激活13B）有社区GGUF，从3比特约103 GB到8比特约162 GB，128 GB的Mac或PC即可运行。DeepSeek-V4.1-Flash也有GGUF，但体积大得多（约233–508 GB）。
+- 只有把模型大部分放在系统内存中才行。KTransformers项目称，在一台至强服务器上用约14 GB显存和382 GB内存运行了V3的Q4_K_M版本。PromptQuorum未做过测试。单张RTX 4090或H100装不下全部权重。
+- 大致等于模型文件大小：V3的Q4_K_M约405 GB，Q2_K约246 GB，原始FP8权重约685 GB。在Ollama中，deepseek-r1:671b需下载404 GB，deepseek-r1:7b为4.7 GB。
+- DS-R1-Distill-Qwen-14B：Ollama下载大小为9.0 GB，运行约需9.5 GB，还能给上下文留出余量。32B文件为20 GB，无法完全装进16 GB。
+- Código MIT; pesos V3: DeepSeek Model License (uso comercial permitido); V3-0324 e V3.1: MIT
+- [A Apple oferece hoje 512 GB de memória unificada com o M5 Ultra](https://www.apple.com/mac-studio/specs/) (largura de banda de memória de 1,2 TB/s). As velocidades acima são do M3 Ultra anterior; a PromptQuorum não testou nenhuma das duas máquinas.
+- Como rodar o DeepSeek localmente
+- **Modelos destilados (o mais fácil):** instale o Ollama e inicie o tamanho que cabe na sua memória. O Ollama baixa o arquivo na primeira execução.
+- **V3 completo:** use arquivos GGUF com o llama.cpp, o MLX no Mac ou o [KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md), que mantém a maior parte do modelo na RAM do sistema e usa uma GPU para parte do trabalho.
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- Tag do Ollama (DeepSeek-R1)
+- Tag do Ollama (DeepSeek-R1)
+- Tag do Ollama (DeepSeek-R1)
+- Tag do Ollama (DeepSeek-R1)
+- Tag do Ollama (DeepSeek-R1)
+- Tag do Ollama (DeepSeek-R1)
+- Tag do Ollama (DeepSeek-R1)
+- Tag do Ollama (DeepSeek-R1)
+- **DeepSeek-V4-Flash:** 284B no total, 13B ativos, licença MIT, contexto de 1M tokens. Os GGUFs da Unsloth vão de ~103 GB (UD-IQ3_XXS) a ~162 GB (UD-Q8_K_XL); a memória necessária vai de ~92 GB (1 bit) a ~169 GB (8 bits). Uma máquina de 128 GB roda a versão de 3 bits. Os arquivos mais novos do V4-Fla
+- **O DeepSeek-V4.1-Flash** (backbone multimodal de 552B parâmetros, 8B/16B ativos por token, MIT) já tem GGUFs da comunidade: [a Unsloth lista arquivos](https://unsloth.ai/docs/models/deepseek-v4.1-flash) de ~233 GB a ~508 GB. Com a tabela de consulta (Engram) no SSD, a Unsloth informa 128 a 145 GB d
+- **128 GB de memória unificada ou RAM:** DeepSeek-V4-Flash UD-IQ3_XXS (~103 GB), uma boa opção DeepSeek para um Mac ou PC de ponta.
+- 671B parâmetros no total (685B no Hugging Face incluindo o módulo MTP de 14B), ~37B ativos por token, Mixture-of-Experts, pesos FP8, contexto de 128K. O código é MIT; os pesos do modelo seguem uma licença própria da DeepSeek que permite uso comercial. Os pesos posteriores V3-0324 e V3.1 têm licença 
+- Sim. O DeepSeek-V4-Flash (MoE de 284B, 13B ativos) tem GGUFs da comunidade de ~103 GB em 3 bits a ~162 GB em 8 bits, então um Mac ou PC de 128 GB consegue rodá-lo. O DeepSeek-V4.1-Flash também tem GGUFs, mas bem maiores (~233 a 508 GB).
+- Uma única GPU consegue rodar o DeepSeek-V3?
+- Somente com a maior parte do modelo na RAM do sistema. O projeto KTransformers relata rodar a versão V3 Q4_K_M com cerca de 14 GB de VRAM e 382 GB de DRAM em um servidor Xeon. A PromptQuorum não testou isso. Uma RTX 4090 ou H100 sozinha não comporta os pesos.
+- Quanto espaço em disco o DeepSeek exige?
+- Mais ou menos o tamanho do arquivo do modelo: ~405 GB para o V3 em Q4_K_M, ~246 GB em Q2_K e ~685 GB para os pesos FP8 originais. No Ollama, deepseek-r1:671b é um download de 404 GB e deepseek-r1:7b de 4,7 GB.
+- Qual modelo DeepSeek cabe em 16 GB de VRAM?
+- O DS-R1-Distill-Qwen-14B: o download no Ollama tem 9,0 GB e ele precisa de cerca de 9,5 GB, o que deixa espaço para o contexto. O arquivo de 32B tem 20 GB e não cabe inteiro em 16 GB.
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 671B parâmetros no total (685B no Hugging Face incluindo o módulo MTP de 14B), ~37B ativos por token, Mixture-of-Experts, pesos FP8, contexto de 128K. O código é MIT; os pesos do modelo seguem uma licença própria da DeepSeek que permite uso comercial. Os pesos posteriores V3-0324 e V3.1 têm licença 
+- Sim. O DeepSeek-V4-Flash (MoE de 284B, 13B ativos) tem GGUFs da comunidade de ~103 GB em 3 bits a ~162 GB em 8 bits, então um Mac ou PC de 128 GB consegue rodá-lo. O DeepSeek-V4.1-Flash também tem GGUFs, mas bem maiores (~233 a 508 GB).
+- Uma única GPU consegue rodar o DeepSeek-V3?
+- Somente com a maior parte do modelo na RAM do sistema. O projeto KTransformers relata rodar a versão V3 Q4_K_M com cerca de 14 GB de VRAM e 382 GB de DRAM em um servidor Xeon. A PromptQuorum não testou isso. Uma RTX 4090 ou H100 sozinha não comporta os pesos.
+- Quanto espaço em disco o DeepSeek exige?
+- Mais ou menos o tamanho do arquivo do modelo: ~405 GB para o V3 em Q4_K_M, ~246 GB em Q2_K e ~685 GB para os pesos FP8 originais. No Ollama, deepseek-r1:671b é um download de 404 GB e deepseek-r1:7b de 4,7 GB.
+- Qual modelo DeepSeek cabe em 16 GB de VRAM?
+- O DS-R1-Distill-Qwen-14B: o download no Ollama tem 9,0 GB e ele precisa de cerca de 9,5 GB, o que deixa espaço para o contexto. O arquivo de 32B tem 20 GB e não cabe inteiro em 16 GB.
+- Código MIT; pesos V3: DeepSeek Model License (uso comercial permitido); V3-0324 y V3.1: MIT
+- [Apple ofrece actualmente 512 GB de memoria unificada con el M5 Ultra](https://www.apple.com/mac-studio/specs/) (1,2 TB/s de ancho de banda de memoria). Las velocidades anteriores son del M3 Ultra previo; PromptQuorum no ha probado ninguno de los dos equipos.
+- Cómo ejecutar DeepSeek en local
+- **Modelos destilados (lo más fácil):** instala Ollama y arranca el tamaño que encaje con tu memoria. Ollama descarga el archivo en la primera ejecución.
+- **V3 completo:** usa archivos GGUF con llama.cpp, MLX en un Mac o [KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md), que mantiene la mayor parte del modelo en la RAM del sistema y usa una GPU para parte del trabajo.
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- Etiqueta de Ollama (DeepSeek-R1)
+- Etiqueta de Ollama (DeepSeek-R1)
+- Etiqueta de Ollama (DeepSeek-R1)
+- Etiqueta de Ollama (DeepSeek-R1)
+- Etiqueta de Ollama (DeepSeek-R1)
+- Etiqueta de Ollama (DeepSeek-R1)
+- Etiqueta de Ollama (DeepSeek-R1)
+- Etiqueta de Ollama (DeepSeek-R1)
+- **DeepSeek-V4-Flash:** 284B en total, 13B activos, licencia MIT, contexto de 1M tokens. Los GGUF de Unsloth van de ~103 GB (UD-IQ3_XXS) a ~162 GB (UD-Q8_K_XL); la memoria necesaria va de ~92 GB (1 bit) a ~169 GB (8 bits). Una máquina de 128 GB ejecuta la versión de 3 bits. Los archivos más nuevos de
+- **DeepSeek-V4.1-Flash** (modelo base multimodal de 552B parámetros, 8B/16B activos por token, MIT) ya tiene GGUF de la comunidad: [Unsloth publica archivos](https://unsloth.ai/docs/models/deepseek-v4.1-flash) de ~233 GB a ~508 GB. Con la tabla de consulta (Engram) en el SSD, Unsloth indica 128–145 G
+- **128 GB de memoria unificada o RAM:** DeepSeek-V4-Flash UD-IQ3_XXS (~103 GB), una opción DeepSeek sólida para un Mac o PC de gama alta.
+- 671B parámetros en total (685B en Hugging Face incluyendo el módulo MTP de 14B), ~37B activos por token, Mixture-of-Experts, pesos FP8, contexto de 128K. El código tiene licencia MIT; los pesos del modelo están sujetos a una licencia propia de DeepSeek que permite uso comercial. Los pesos posteriore
+- Sí. DeepSeek-V4-Flash (MoE de 284B, 13B activos) tiene GGUF de la comunidad de ~103 GB a 3 bits hasta ~162 GB a 8 bits, así que un Mac o PC de 128 GB puede ejecutarlo. DeepSeek-V4.1-Flash también tiene GGUF, pero mucho más grandes (~233–508 GB).
+- ¿Puede una sola GPU ejecutar DeepSeek-V3?
+- Solo con la mayor parte del modelo en la RAM del sistema. El proyecto KTransformers informa de que ejecuta la versión V3 Q4_K_M con unos 14 GB de VRAM y 382 GB de DRAM en un servidor Xeon. PromptQuorum no lo ha probado. Una RTX 4090 o una H100 sola no puede alojar los pesos.
+- ¿Cuánto espacio en disco necesita DeepSeek?
+- Aproximadamente lo que ocupa el archivo del modelo: ~405 GB para V3 en Q4_K_M, ~246 GB en Q2_K y ~685 GB para los pesos FP8 originales. En Ollama, deepseek-r1:671b es una descarga de 404 GB y deepseek-r1:7b de 4,7 GB.
+- ¿Qué modelo DeepSeek cabe en 16 GB de VRAM?
+- DS-R1-Distill-Qwen-14B: la descarga de Ollama ocupa 9,0 GB y necesita unos 9,5 GB, lo que deja margen para el contexto. El archivo de 32B ocupa 20 GB y no cabe por completo en 16 GB.
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 671B parámetros en total (685B en Hugging Face incluyendo el módulo MTP de 14B), ~37B activos por token, Mixture-of-Experts, pesos FP8, contexto de 128K. El código tiene licencia MIT; los pesos del modelo están sujetos a una licencia propia de DeepSeek que permite uso comercial. Los pesos posteriore
+- Sí. DeepSeek-V4-Flash (MoE de 284B, 13B activos) tiene GGUF de la comunidad de ~103 GB a 3 bits hasta ~162 GB a 8 bits, así que un Mac o PC de 128 GB puede ejecutarlo. DeepSeek-V4.1-Flash también tiene GGUF, pero mucho más grandes (~233–508 GB).
+- ¿Puede una sola GPU ejecutar DeepSeek-V3?
+- Solo con la mayor parte del modelo en la RAM del sistema. El proyecto KTransformers informa de que ejecuta la versión V3 Q4_K_M con unos 14 GB de VRAM y 382 GB de DRAM en un servidor Xeon. PromptQuorum no lo ha probado. Una RTX 4090 o una H100 sola no puede alojar los pesos.
+- ¿Cuánto espacio en disco necesita DeepSeek?
+- Aproximadamente lo que ocupa el archivo del modelo: ~405 GB para V3 en Q4_K_M, ~246 GB en Q2_K y ~685 GB para los pesos FP8 originales. En Ollama, deepseek-r1:671b es una descarga de 404 GB y deepseek-r1:7b de 4,7 GB.
+- ¿Qué modelo DeepSeek cabe en 16 GB de VRAM?
+- DS-R1-Distill-Qwen-14B: la descarga de Ollama ocupa 9,0 GB y necesita unos 9,5 GB, lo que deja margen para el contexto. El archivo de 32B ocupa 20 GB y no cabe por completo en 16 GB.
+- الشيفرة MIT؛ أوزان V3: رخصة نموذج DeepSeek (تسمح بالاستخدام التجاري)؛ V3-0324 وV3.1: ‏MIT
+- [تقدّم Apple حالياً ذاكرة موحدة بسعة 512 GB مع معالج M5 Ultra](https://www.apple.com/mac-studio/specs/) (عرض نطاق الذاكرة 1.2 TB/s). السرعات المذكورة أعلاه تعود إلى معالج M3 Ultra الأقدم، ولم تختبر PromptQuorum أياً من الجهازين.
+- كيف تشغّل DeepSeek محلياً
+- **النماذج المقطّرة (الأسهل):** ثبّت Ollama وشغّل الحجم الذي يناسب ذاكرتك. ينزّل Ollama الملف عند أول تشغيل.
+- **نموذج V3 الكامل:** استخدم ملفات GGUF مع llama.cpp، أو MLX على Mac، أو [KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md) الذي يُبقي معظم النموذج في ذاكرة RAM ويستخدم GPU واحدة لجزء من الحساب.
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- **DeepSeek-V4-Flash:** إجمالي 284B ونشطة 13B، ترخيص MIT، وسياق مليون رمز. تتراوح ملفات GGUF من Unsloth بين نحو 103 GB (UD-IQ3_XXS) ونحو 162 GB (UD-Q8_K_XL)، والذاكرة اللازمة بين نحو 92 GB (1 بت) ونحو 169 GB (8 بت). يشغّل جهاز 128 GB إصدار 3 بت. أما ملفات V4-Flash-0731 الأحدث فحجمها نحو 104 GB بدقة 3
+- **DeepSeek-V4.1-Flash** (بنية أساسية متعددة الوسائط بحجم 552B معامل، نشطة 8B/16B لكل رمز، ترخيص MIT) تتوفر له الآن ملفات GGUF من المجتمع: [تعرض Unsloth ملفات](https://unsloth.ai/docs/models/deepseek-v4.1-flash) من نحو 233 GB إلى نحو 508 GB. ومع إبقاء جدول البحث (Engram) على قرص SSD، تذكر Unsloth أن 
+- **ذاكرة موحدة أو RAM بسعة 128 GB:** DeepSeek-V4-Flash UD-IQ3_XXS (نحو 103 GB)، خيار قوي من DeepSeek لجهاز Mac أو حاسوب متقدم.
+- إجمالي 671B معامل (685B على Hugging Face مع وحدة MTP بحجم 14B)، ونحو 37B نشطة لكل رمز، وبنية Mixture-of-Experts، وأوزان FP8، وسياق 128K. الشيفرة بترخيص MIT؛ أما أوزان النموذج فتخضع لترخيص DeepSeek خاص بها يسمح بالاستخدام التجاري. أما أوزان V3-0324 وV3.1 اللاحقة فمرخصة برخصة MIT.
+- نعم. لدى DeepSeek-V4-Flash (284B MoE، منها 13B نشطة) إصدارات GGUF من المجتمع بين نحو 103 GB بدقة 3 بت ونحو 162 GB بدقة 8 بت، لذا يستطيع جهاز Mac أو حاسوب بذاكرة 128 GB تشغيله. وتتوفر ملفات GGUF أيضاً لنموذج DeepSeek-V4.1-Flash لكنها أكبر بكثير (نحو 233–508 GB).
+- هل تستطيع GPU واحدة تشغيل DeepSeek-V3؟
+- فقط إذا كان معظم النموذج في ذاكرة RAM. يذكر مشروع KTransformers أنه شغّل إصدار V3 Q4_K_M بنحو 14 GB من VRAM و382 GB من DRAM على خادم Xeon. لم تختبر PromptQuorum ذلك. ولا تستطيع RTX 4090 أو H100 واحدة استيعاب الأوزان وحدها.
+- ما مساحة القرص التي يحتاجها DeepSeek؟
+- تقارب حجم ملف النموذج: نحو 405 GB لنموذج V3 بصيغة Q4_K_M، ونحو 246 GB بصيغة Q2_K، ونحو 685 GB لأوزان FP8 الأصلية. وفي Ollama يبلغ تنزيل deepseek-r1:671b نحو 404 GB وdeepseek-r1:7b نحو 4.7 GB.
+- أي نموذج DeepSeek يناسب 16 GB من VRAM؟
+- DS-R1-Distill-Qwen-14B: حجم تنزيله من Ollama هو 9.0 GB ويحتاج إلى نحو 9.5 GB، فيبقى متسع للسياق. أما ملف 32B فحجمه 20 GB ولا يتسع كاملاً في 16 GB.
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- إجمالي 671B معامل (685B على Hugging Face مع وحدة MTP بحجم 14B)، ونحو 37B نشطة لكل رمز، وبنية Mixture-of-Experts، وأوزان FP8، وسياق 128K. الشيفرة بترخيص MIT؛ أما أوزان النموذج فتخضع لترخيص DeepSeek خاص بها يسمح بالاستخدام التجاري. أما أوزان V3-0324 وV3.1 اللاحقة فمرخصة برخصة MIT.
+- نعم. لدى DeepSeek-V4-Flash (284B MoE، منها 13B نشطة) إصدارات GGUF من المجتمع بين نحو 103 GB بدقة 3 بت ونحو 162 GB بدقة 8 بت، لذا يستطيع جهاز Mac أو حاسوب بذاكرة 128 GB تشغيله. وتتوفر ملفات GGUF أيضاً لنموذج DeepSeek-V4.1-Flash لكنها أكبر بكثير (نحو 233–508 GB).
+- هل تستطيع GPU واحدة تشغيل DeepSeek-V3؟
+- فقط إذا كان معظم النموذج في ذاكرة RAM. يذكر مشروع KTransformers أنه شغّل إصدار V3 Q4_K_M بنحو 14 GB من VRAM و382 GB من DRAM على خادم Xeon. لم تختبر PromptQuorum ذلك. ولا تستطيع RTX 4090 أو H100 واحدة استيعاب الأوزان وحدها.
+- ما مساحة القرص التي يحتاجها DeepSeek؟
+- تقارب حجم ملف النموذج: نحو 405 GB لنموذج V3 بصيغة Q4_K_M، ونحو 246 GB بصيغة Q2_K، ونحو 685 GB لأوزان FP8 الأصلية. وفي Ollama يبلغ تنزيل deepseek-r1:671b نحو 404 GB وdeepseek-r1:7b نحو 4.7 GB.
+- أي نموذج DeepSeek يناسب 16 GB من VRAM؟
+- DS-R1-Distill-Qwen-14B: حجم تنزيله من Ollama هو 9.0 GB ويحتاج إلى نحو 9.5 GB، فيبقى متسع للسياق. أما ملف 32B فحجمه 20 GB ولا يتسع كاملاً في 16 GB.
+- 코드는 MIT, V3 가중치는 DeepSeek 모델 라이선스(상업적 이용 가능), V3-0324·V3.1은 MIT
+- [Apple은 현재 512 GB 통합 메모리를 M5 Ultra에서 제공합니다](https://www.apple.com/mac-studio/specs/)(메모리 대역폭 1.2 TB/s). 위의 속도는 이전 세대 M3 Ultra에서 측정된 값이며, PromptQuorum은 두 기기 모두 테스트하지 않았습니다.
+- **증류 모델(가장 쉬움):** Ollama를 설치하고 메모리에 맞는 크기를 실행하세요. 파일은 처음 실행할 때 내려받습니다.
+- **전체 V3:** llama.cpp로 GGUF 파일을 사용하거나, Mac에서는 MLX, 또는 [KTransformers](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)를 사용하세요. KTransformers는 모델 대부분을 시스템 RAM에 두고 GPU 1개로 일부 연산을 처리합니다.
+- ollama run deepseek-r1:7b\nollama run deepseek-r1:14b\nollama run deepseek-r1:32b
+- **DeepSeek-V4-Flash:** 총 284B, 활성 13B, MIT 라이선스, 100만 토큰 컨텍스트. Unsloth GGUF는 약 103 GB(UD-IQ3_XXS)에서 약 162 GB(UD-Q8_K_XL)까지이며, 필요 메모리는 약 92 GB(1비트)에서 약 169 GB(8비트)입니다. 128 GB 머신에서 3비트 빌드를 실행할 수 있습니다. 더 새로운 V4-Flash-0731 파일은 3비트 기준 약 104 GB입니다.
+- **DeepSeek-V4.1-Flash**(552B 파라미터 멀티모달 백본, 토큰당 활성 8B/16B, MIT)는 이제 커뮤니티 GGUF가 있습니다. [Unsloth가 제공하는 파일](https://unsloth.ai/docs/models/deepseek-v4.1-flash)은 약 233 GB에서 약 508 GB입니다. 조회 테이블(Engram)을 SSD에 두면 Unsloth는 RAM과 VRAM 합계로 1비트 128–145 GB, 3비트 256–290 GB를 제시하며, 자체 llama.cpp 풀 리퀘스트나 Unsloth Deskto
+- **128 GB 통합 메모리 또는 RAM:** DeepSeek-V4-Flash UD-IQ3_XXS(약 103 GB) — 고급 Mac이나 PC에 적합한 강력한 DeepSeek 선택지입니다.
+- 총 671B 파라미터(Hugging Face에서는 14B MTP 모듈 포함 685B), 토큰당 활성 약 37B, Mixture-of-Experts, FP8 가중치, 128K 컨텍스트. 코드는 MIT 라이선스이며, 모델 가중치는 DeepSeek 자체의 별도 모델 라이선스를 따르며 상업적 사용을 허용합니다. 이후에 나온 V3-0324와 V3.1 가중치는 MIT 라이선스입니다.
+- 네. DeepSeek-V4-Flash(284B MoE, 활성 13B)는 3비트 약 103 GB에서 8비트 약 162 GB까지의 커뮤니티 GGUF가 있어 128 GB Mac이나 PC에서 실행할 수 있습니다. DeepSeek-V4.1-Flash에도 GGUF가 있지만 훨씬 큽니다(약 233–508 GB).
+- GPU 1개로 DeepSeek V3를 실행할 수 있나요?
+- 모델 대부분을 시스템 RAM에 두는 경우에만 가능합니다. KTransformers 프로젝트는 Xeon 서버에서 V3 Q4_K_M 버전을 약 14 GB VRAM과 382 GB DRAM으로 실행했다고 보고합니다. PromptQuorum은 이를 테스트하지 않았습니다. RTX 4090이나 H100 1개만으로는 가중치를 담을 수 없습니다.
+- DeepSeek에는 디스크 공간이 얼마나 필요한가요?
+- 대략 모델 파일 크기만큼입니다. V3는 Q4_K_M 약 405 GB, Q2_K 약 246 GB, 원본 FP8 가중치 약 685 GB입니다. Ollama에서 deepseek-r1:671b는 404 GB, deepseek-r1:7b는 4.7 GB를 내려받습니다.
+- VRAM 16 GB에는 어떤 DeepSeek 모델이 맞나요?
+- DS-R1-Distill-Qwen-14B입니다. Ollama 다운로드는 9.0 GB이고 약 9.5 GB가 필요해 컨텍스트 여유가 남습니다. 32B 파일은 20 GB라서 16 GB에 모두 들어가지 않습니다.
+- [Unsloth: DeepSeek-V4.1-Flash local guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash)
+- [Ollama: deepseek-r1 tags and sizes](https://ollama.com/library/deepseek-r1/tags)
+- [KTransformers: DeepSeek-R1/V3 tutorial (GitHub)](https://github.com/kvcache-ai/ktransformers/blob/main/doc/en/DeepseekR1_V3_tutorial.md)
+- [Apple: Mac Studio technical specifications](https://www.apple.com/mac-studio/specs/)
+- [DeepSeek-V3-0324 model card (Hugging Face)](https://huggingface.co/deepseek-ai/DeepSeek-V3-0324)
+- 총 671B 파라미터(Hugging Face에서는 14B MTP 모듈 포함 685B), 토큰당 활성 약 37B, Mixture-of-Experts, FP8 가중치, 128K 컨텍스트. 코드는 MIT 라이선스이며, 모델 가중치는 DeepSeek 자체의 별도 모델 라이선스를 따르며 상업적 사용을 허용합니다. 이후에 나온 V3-0324와 V3.1 가중치는 MIT 라이선스입니다.
+- 네. DeepSeek-V4-Flash(284B MoE, 활성 13B)는 3비트 약 103 GB에서 8비트 약 162 GB까지의 커뮤니티 GGUF가 있어 128 GB Mac이나 PC에서 실행할 수 있습니다. DeepSeek-V4.1-Flash에도 GGUF가 있지만 훨씬 큽니다(약 233–508 GB).
+- GPU 1개로 DeepSeek V3를 실행할 수 있나요?
+- 모델 대부분을 시스템 RAM에 두는 경우에만 가능합니다. KTransformers 프로젝트는 Xeon 서버에서 V3 Q4_K_M 버전을 약 14 GB VRAM과 382 GB DRAM으로 실행했다고 보고합니다. PromptQuorum은 이를 테스트하지 않았습니다. RTX 4090이나 H100 1개만으로는 가중치를 담을 수 없습니다.
+- DeepSeek에는 디스크 공간이 얼마나 필요한가요?
+- 대략 모델 파일 크기만큼입니다. V3는 Q4_K_M 약 405 GB, Q2_K 약 246 GB, 원본 FP8 가중치 약 685 GB입니다. Ollama에서 deepseek-r1:671b는 404 GB, deepseek-r1:7b는 4.7 GB를 내려받습니다.
+- VRAM 16 GB에는 어떤 DeepSeek 모델이 맞나요?
+- DS-R1-Distill-Qwen-14B입니다. Ollama 다운로드는 9.0 GB이고 약 9.5 GB가 필요해 컨텍스트 여유가 남습니다. 32B 파일은 20 GB라서 16 GB에 모두 들어가지 않습니다.
