@@ -57,7 +57,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/ggml-org/Llama-macOS/releases/tag/0.45.0',
   },
   verdict: 'Best for Mac and Windows 11 users who want the llama.cpp engine behind a small, free, MIT-licensed menu-bar or tray app with model recommendations and a local API; limited by no Linux app, Apple silicon and macOS 15 for the Mac build, no privacy policy page on the site, fast-moving 0.x versions and PromptQuorum not having tested it.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-22', // newer of latest release (Windows v0.13.0, 2026-10-20) and last push (ggml-org/Llama-Windows, 2026-10-22), GitHub API read 2026-10-24
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-11', // GitHub newest activity (release 0.51.1 2026-12-04), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/ggml-org/Llama-Windows',
 }
