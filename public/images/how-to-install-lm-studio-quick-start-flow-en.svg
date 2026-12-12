@@ -40,10 +40,10 @@
   <circle cx="715" cy="110" r="20" fill="#34A853"/>
   <text x="715" y="116" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
   <text x="715" y="150" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1C1B1F" text-anchor="middle">Start Chatting</text>
-  <text x="715" y="168" font-family="'SF Mono', Monaco, monospace" font-size="10.5" fill="#49454F" text-anchor="middle">loads in 5–30 sec</text>
+  <text x="715" y="168" font-family="'SF Mono', Monaco, monospace" font-size="10.5" fill="#49454F" text-anchor="middle">load time varies</text>
 
   <line x1="90" y1="220" x2="710" y2="220" stroke="#F7F2FA" stroke-width="1"/>
 
-  <text x="400" y="255" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">No terminal required: LM Studio replaces 5 typical CLI setup steps with GUI clicks --</text>
+  <text x="400" y="255" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">No terminal required: LM Studio handles setup with clicks in the app, no commands --</text>
   <text x="400" y="273" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#49454F" text-anchor="middle">from the lmstudio.ai download to your first streamed chat response.</text>
 <text x="792" y="395" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
