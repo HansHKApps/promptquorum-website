@@ -1,0 +1,732 @@
+
+## 2026-12-12 (vs origin/main)
+- **A 7B model needs about 4GB of VRAM for its weights at Q4 (4-bit quantization); 13B needs about 8GB; 22B needs about 13GB; 70B needs about 42GB.** Those are bare weight sizes — add 1-2GB of headroom for context (KV cache) and the OS, and budget more if you want a long context window. At Q5 (5-bit),
+- Rule of thumb: 1B model parameters ≈ 0.6 GB VRAM in 4-bit (Q4) quantization. A 7B model needs about 4–5 GB; a 13B model about 8–9 GB; a 70B model about 42–48 GB. For CPU-only use, system RAM needs about the same amount plus room for the operating system.
+- 70B model (Llama 3.3, Qwen): ~42–48 GB VRAM at Q4
+- CPU-only (no GPU): the same weights sit in system RAM, plus room for the OS
+- Quantization (Q4, Q5, Q8) reduces weight memory by roughly 74-85% vs. full precision (FP32); the Q4 figures match three real GGUF file sizes (cited below), and the other quantisation levels are computed estimates.
+- Always over-allocate by 1-2GB for overhead (KV cache, runtime, display).
+- Batch size ≠ VRAM per inference. Parallel requests share the weights but each adds its own KV cache.
+- Multiply your model size in billions by 0.6 to get the Q4 (4-bit) weight size in GB. A 7B model needs about 4–5 GB, a 13B about 8–9 GB, and a 70B about 42–48 GB. CPU-only setups need about the same amount of system RAM plus room for the operating system, and run much slower.
+- **MoE models**: VRAM scales with weights you must hold in memory, not active parameters. Example: Qwen 3.6 35B-A3B (3B active / 35B total) still needs roughly 21 GB at Q4, and Llama 4 Scout (17B active / 109B total) about 65 GB, because all experts stay resident; active parameters only make them fas
+- **MoE Models (Sparse):** Active parameters drive compute, but all experts must stay loaded in VRAM. Example: Llama 4 Scout has 109B total parameters with 17B active per token. At Q4 it still needs ~65 GB to hold every expert, and even the smallest GGUF in Unsloth\'s repository (about 32 GB) does not
+- 3× 24 GB cards or 96 GB+ unified memory
+- Kimi K3 (2.8T total, MoE)*
+- Multi-node server (~1.7 TB at Q4)
+- Figures are bare weight sizes; the other quantisation levels and the MoE rows are computed estimates, while the Q4 figures match three real GGUF file sizes on Hugging Face (e.g. Llama-2-7B Q4_K_M = 4.08 GB, Mistral-Small-24B Q4_K_M = 14.33 GB, Llama-3.3-70B Q4_K_M = 42.52 GB) -- add 1-2 GB for conte
+- Llama 3.2 3B or Phi-3.5-mini (~2 GB)
+- 3B class; a 7B at Q4 (~4 GB) does not fit fully
+- Qwen3 4B (~2.5 GB); Llama 3.1 8B (~5 GB) with short context
+- Llama 3.1 8B or Qwen3 8B (~5 GB)
+- 7-8B with room for a moderate context
+- Qwen3 14B (~9 GB), or 7-8B at Q8
+- 14B with a short to moderate context
+- gpt-oss:20b (~14 GB), or a 22B at Q4 (~13 GB)
+- About 22B is the practical ceiling
+- Qwen3.8 27B (~18 GB), or a 32B at Q4 (~19 GB)
+- A 70B (~42 GB at Q4) does not fit
+- 22B at Q8 (~23 GB) or 32B at Q5 (~22 GB)
+- One card is still short of a 70B at Q4
+- Q5 (~50 GB) needs partial CPU offload
+- 70B at Q4 or Q5 without a multi-GPU rig
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- Large models, if macOS headroom is left
+- How Big Are Local Model Downloads in GB?
+- These are default download sizes in the Ollama library. A model needs this much memory for weights, plus KV cache and runtime overhead.
+- 96 GB+ unified / 3× 24 GB
+- Sizes read from the Ollama registry. Default tags can change, and some include a vision component.
+- Example: Llama 4 Scout has 109B total parameters with only 17B active per token. It runs fast for its size, but at Q4 it still needs ~65 GB of VRAM to hold all experts — out of reach for a single 24 GB GPU.
+- Names can mislead: the Qwen4-35B-A3B model card lists 35B parameters with 3B activated, plus a 20B n-gram embedding and a 2B drafting module. Size it by the file you download. PromptQuorum has not tested it.
+- - **KV cache** (key-value cache for context): grows with context length, see the figures below.
+- - **Training memory** (if fine-tuning): gradients and optimizer state add a lot on top; not needed for inference.
+- Example: a 70B model at Q4 (about 42GB) + KV cache (about 3GB at 8K) + system (1-2GB) = about 46-47GB.
+- **KV cache by context length:** bytes = 2 × layers × KV heads × head dimension × context tokens × 2 (FP16). For Llama 3 8B that is about 1 GB at 8K tokens and 4 GB at 32K; for Llama 3.3 70B about 2.7 GB at 8K and 11 GB at 32K. Other architectures differ.
+- Set the context you need (`OLLAMA_CONTEXT_LENGTH` in Ollama, `-c` in llama.cpp) and check what is loaded with `ollama ps`.
+- Select your model size and quantization to estimate VRAM requirements. The calculator uses the nominal bit width (Q4 = 0.5 bytes per parameter), so its base figure is lower than the real-file figures on this page; its 25% safety margin covers part of that gap.
+- No. Mistral Small 3 (24B) is about 14 GB to download at Q4, and Mistral Small 4 is a 119B MoE model that is far larger. On a 6 GB or 8 GB card, use a 7-8B model; for Mistral Small 3 plan on 16 GB or more.
+- It depends on the method. Unsloth lists about 5 GB as the minimum for a 7B model with QLoRA (4-bit) and about 19 GB for 16-bit LoRA. These are minimums; longer sequences and larger batches need more, and full fine-tuning needs considerably more than LoRA.
+- Yes, via partial layer offload to system RAM. llama.cpp and Ollama support this. Performance can drop sharply, depending on how many layers sit in system RAM. Under 8 GB VRAM? See **[which models run fastest on your exact hardware tier](/local-llms/fastest-local-llms-low-end-pcs)**.
+- VRAM (GB) = parameters (billions) × bytes per parameter + KV cache + runtime overhead. At Q4 use about 0.6 bytes: 7B × 0.6 = 4.2 GB of weights, plus 1-2 GB, so about 5-6 GB.
+- About 1.75× as much for the weights: roughly 1.05 instead of 0.6 bytes per parameter. A 7B model needs about 4 GB at Q4 and about 7 GB at Q8, before KV cache.
+- Yes. A 70B model at Q4 (about 42 GB) fits across two 24 GB cards with a modest context, or two RTX 5090s (64 GB) with more headroom. llama.cpp splits layers across GPUs by default, and Ollama spreads a model across GPUs when it does not fit on one.
+- What is the minimum VRAM to run a local LLM?
+- 4 GB runs 3B-class models at Q4. For 7-8B models, 8 GB is a practical minimum. CPU-only also works with system RAM, but is much slower.
+- Is Apple Silicon unified memory the same as VRAM?
+- Not exactly. CPU and GPU share one pool, but macOS needs part of it. Plan to leave about 8 GB for macOS and count only the rest for the model.
+- How much VRAM does a 7B model need at each quantization level?
+- Weights: about 4 GB at Q4, 5 GB at Q5, 7 GB at Q8 and 28 GB at FP32. Add 1-2 GB or more for KV cache and runtime.
+- Can I run an 8B model on 8GB of VRAM?
+- Yes, at Q4. Llama 3.1 8B in Ollama is a 4.9 GB download, which leaves room for KV cache and overhead. Keep the context moderate: long contexts can push layers to the CPU. FP16 (about 16 GB) does not fit.
+- How much VRAM do I need to fine-tune a 13B model?
+- Unsloth lists no 13B row; its nearest entries are 11B (about 7.5 GB QLoRA, 29 GB LoRA) and 14B (about 8.5 GB QLoRA, 33 GB LoRA), stated as minimums. Plan on more than that for comfort. PromptQuorum has not tested these figures.
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- No. Mistral Small 3 (24B) is about 14 GB to download at Q4, and Mistral Small 4 is a 119B MoE model that is far larger. On a 6 GB or 8 GB card, use a 7-8B model; for Mistral Small 3 plan on 16 GB or more.
+- It depends on the method. Unsloth lists about 5 GB as the minimum for a 7B model with QLoRA (4-bit) and about 19 GB for 16-bit LoRA. These are minimums; longer sequences and larger batches need more, and full fine-tuning needs considerably more than LoRA.
+- Yes, via partial layer offload to system RAM. llama.cpp and Ollama support this. Performance can drop sharply, depending on how many layers sit in system RAM. Under 8 GB VRAM? See **[which models run fastest on your exact hardware tier](/local-llms/fastest-local-llms-low-end-pcs)**.
+- VRAM (GB) = parameters (billions) × bytes per parameter + KV cache + runtime overhead. At Q4 use about 0.6 bytes: 7B × 0.6 = 4.2 GB of weights, plus 1-2 GB, so about 5-6 GB.
+- About 1.75× as much for the weights: roughly 1.05 instead of 0.6 bytes per parameter. A 7B model needs about 4 GB at Q4 and about 7 GB at Q8, before KV cache.
+- Yes. A 70B model at Q4 (about 42 GB) fits across two 24 GB cards with a modest context, or two RTX 5090s (64 GB) with more headroom. llama.cpp splits layers across GPUs by default, and Ollama spreads a model across GPUs when it does not fit on one.
+- What is the minimum VRAM to run a local LLM?
+- 4 GB runs 3B-class models at Q4. For 7-8B models, 8 GB is a practical minimum. CPU-only also works with system RAM, but is much slower.
+- Is Apple Silicon unified memory the same as VRAM?
+- Not exactly. CPU and GPU share one pool, but macOS needs part of it. Plan to leave about 8 GB for macOS and count only the rest for the model.
+- How much VRAM does a 7B model need at each quantization level?
+- Weights: about 4 GB at Q4, 5 GB at Q5, 7 GB at Q8 and 28 GB at FP32. Add 1-2 GB or more for KV cache and runtime.
+- Can I run an 8B model on 8GB of VRAM?
+- Yes, at Q4. Llama 3.1 8B in Ollama is a 4.9 GB download, which leaves room for KV cache and overhead. Keep the context moderate: long contexts can push layers to the CPU. FP16 (about 16 GB) does not fit.
+- How much VRAM do I need to fine-tune a 13B model?
+- Unsloth lists no 13B row; its nearest entries are 11B (about 7.5 GB QLoRA, 29 GB LoRA) and 14B (about 8.5 GB QLoRA, 33 GB LoRA), stated as minimums. Plan on more than that for comfort. PromptQuorum has not tested these figures.
+- **Un modelo 7B necesita unos 4 GB de VRAM para sus pesos en Q4 (4 bits); 13B necesita unos 8 GB; 22B unos 13 GB; 70B unos 42 GB.** Son tamaños de pesos puros — añade 1-2 GB de margen para el contexto (caché KV) y el sistema, y más si quieres una ventana de contexto larga. En Q5 (5 bits), las cifras 
+- La cuantización (Q4, Q5, Q8) reduce la memoria de los pesos entre un 74 y un 85% respecto a la precisión completa (FP32).
+- Siempre sobredimensiona 1-2 GB para el overhead (caché KV, runtime, pantalla).
+- El batch size ≠ VRAM por inferencia. Las peticiones en paralelo comparten los pesos, pero cada una añade su propia caché KV.
+- **Modelos MoE**: la VRAM escala con los pesos que debes mantener en memoria. Ejemplo: Qwen 3.6 35B-A3B (3B activos / 35B totales) sigue necesitando unos 21 GB en Q4, y Llama 4 Scout (17B activos / 109B totales) unos 65 GB, porque todos los expertos permanecen residentes; los parámetros activos solo 
+- **Modelos MoE (Dispersos):** Los parámetros activos determinan el cómputo, pero todos los expertos deben permanecer cargados en VRAM. Ejemplo: Llama 4 Scout tiene 109B de parámetros totales con 17B activos por token. En Q4 aún necesita ~65 GB de VRAM para mantener todos los expertos — incluso el GGU
+- 3× tarjetas de 24 GB o 96 GB+ de memoria unificada
+- Kimi K3 (2,8T total, MoE)*
+- Servidor multinodo (~1,7 TB en Q4)
+- Las cifras son tamaños de pesos puros; los demás niveles de cuantización y las filas MoE son estimaciones calculadas, mientras que las cifras de Q4 coinciden con tres tamaños reales de archivos GGUF en Hugging Face (p. ej. Llama-2-7B Q4_K_M = 4,08 GB, Mistral-Small-24B Q4_K_M = 14,33 GB, Llama-3.3-7
+- Regla general: multiplica el tamaño del modelo en miles de millones por 0,6 para obtener la VRAM Q4 en GB y añade 1-2 GB.
+- Llama 3.2 3B o Phi-3.5-mini (~2 GB)
+- Clase 3B; un 7B en Q4 (~4 GB) no cabe entero
+- Qwen3 4B (~2,5 GB); Llama 3.1 8B (~5 GB) con contexto corto
+- 4B con holgura; 8B va justo
+- Llama 3.1 8B o Qwen3 8B (~5 GB)
+- 7-8B con margen para un contexto moderado
+- Qwen3 14B (~9 GB), o 7-8B en Q8
+- 14B con contexto corto o moderado
+- gpt-oss:20b (~14 GB), o un 22B en Q4 (~13 GB)
+- Unos 22B es el techo práctico
+- Qwen3.8 27B (~18 GB), o un 32B en Q4 (~19 GB)
+- Un 70B (~42 GB en Q4) no cabe
+- 22B en Q8 (~23 GB) o 32B en Q5 (~22 GB)
+- Una sola tarjeta no alcanza para un 70B en Q4
+- Q5 (~50 GB) exige descarga parcial a CPU
+- 70B en Q4 o Q5 sin equipo multi-GPU
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- Modelos grandes, si queda margen para macOS
+- ¿Cuántos GB ocupan las descargas de modelos locales?
+- Son los tamaños de descarga predeterminados de la biblioteca de Ollama. El modelo necesita esa memoria para los pesos, más la caché KV y el overhead del runtime.
+- 96 GB+ unificada / 3× 24 GB
+- Tamaños leídos del registro de Ollama. Las etiquetas predeterminadas pueden cambiar y algunas incluyen un componente de visión.
+- Ejemplo: Llama 4 Scout tiene 109B de parámetros totales con solo 17B activos por token. Es rápido para su tamaño, pero en Q4 aún necesita ~65 GB de VRAM para mantener todos los expertos — fuera del alcance de una sola GPU de 24 GB.
+- Los nombres pueden engañar: la ficha de Qwen4-35B-A3B indica 35B de parámetros con 3B activos, más un embedding de n-gramas de 20B y un módulo de borrador de 2B. Dimensiónalo por el archivo que descargas. PromptQuorum no lo ha probado.
+- Q4 es el estándar. Q5 y Q8 están disponibles si tienes VRAM de sobra y quieres ganancias marginales de calidad.
+- - **Caché KV** (caché clave-valor para el contexto): crece con la longitud del contexto, ver cifras abajo.
+- - **Memoria de entrenamiento** (si se hace fine-tuning): gradientes y estado del optimizador suman mucho; no hace falta para inferencia.
+- Ejemplo: un 70B en Q4 (unos 42 GB) + caché KV (unos 3 GB con 8K) + sistema (1-2 GB) = unos 46-47 GB.
+- **Caché KV según el contexto:** bytes = 2 × capas × cabezas KV × dimensión de cabeza × tokens de contexto × 2 (FP16). En Llama 3 8B son aproximadamente 1 GB con 8K tokens y 4 GB con 32K; en Llama 3.3 70B, unos 2,7 GB con 8K y 11 GB con 32K. Otras arquitecturas varían.
+- Fija el contexto que necesites (`OLLAMA_CONTEXT_LENGTH` en Ollama, `-c` en llama.cpp) y comprueba qué está cargado con `ollama ps`.
+- Necesitas solo 24 GB para cualquier modelo 70B. Falso. Q4 necesita unos 42 GB. Q8 unos 74 GB. Depende de la cuantización.
+- Selecciona el tamaño de tu modelo y la cuantización para estimar los requisitos de VRAM. La calculadora usa el ancho nominal en bits (Q4 = 0,5 bytes por parámetro), por lo que su cifra base es inferior a las de archivos reales de esta página; su margen del 25% cubre parte de esa diferencia.
+- No. Mistral Small 3 (24B) ocupa unos 14 GB de descarga en Q4, y Mistral Small 4 es un modelo MoE de 119B mucho mayor. En una tarjeta de 6 u 8 GB usa un modelo de 7-8B; para Mistral Small 3 cuenta con 16 GB o más.
+- Depende del método. Unsloth indica unos 5 GB como mínimo para un modelo 7B con QLoRA (4 bits) y unos 19 GB para LoRA en 16 bits. Son mínimos: secuencias largas y lotes grandes necesitan más, y el fine-tuning completo bastante más que LoRA.
+- No, pero casi. Un modelo 70B necesita unos 42 GB en Q4 solo para los pesos y unos 50 GB en Q5. 24 GB no bastan para un 70B en Q4; hacen falta unos 48 GB.
+- Sí, mediante la descarga parcial de capas a la RAM del sistema. llama.cpp y Ollama lo admiten. El rendimiento puede caer de forma notable según cuántas capas queden en la RAM. ¿Menos de 8 GB de VRAM? Consulta **[qué modelos corren más rápido en tu nivel de hardware](/es/local-llms/fastest-local-llms
+- VRAM (GB) = parámetros (miles de millones) × bytes por parámetro + caché KV + overhead. En Q4 usa unos 0,6 bytes: 7B × 0,6 = 4,2 GB de pesos, más 1-2 GB, unos 5-6 GB.
+- Unas 1,75 veces más para los pesos: aproximadamente 1,05 bytes por parámetro frente a 0,6. Un 7B necesita unos 4 GB en Q4 y unos 7 GB en Q8, sin contar la caché KV.
+- Sí. Un 70B en Q4 (unos 42 GB) cabe en dos tarjetas de 24 GB con un contexto moderado, o en dos RTX 5090 (64 GB) con más margen. llama.cpp reparte capas entre GPUs por defecto y Ollama distribuye el modelo cuando no cabe en una.
+- ¿Cuál es la VRAM mínima para ejecutar un LLM local?
+- 4 GB ejecutan modelos de clase 3B en Q4. Para 7-8B, 8 GB es un mínimo práctico. También funciona solo con CPU y RAM, pero mucho más lento.
+- ¿La memoria unificada de Apple Silicon es lo mismo que la VRAM?
+- No exactamente. CPU y GPU comparten la memoria, pero macOS necesita parte de ella. Reserva unos 8 GB para macOS y cuenta solo el resto para el modelo.
+- ¿Cuánta VRAM necesita un modelo 7B en cada nivel de cuantización?
+- Pesos: unos 4 GB en Q4, 5 GB en Q5, 7 GB en Q8 y 28 GB en FP32. Añade 1-2 GB o más para caché KV y runtime.
+- ¿Puedo ejecutar un modelo 8B con 8 GB de VRAM?
+- Sí, en Q4. Llama 3.1 8B en Ollama ocupa 4,9 GB, lo que deja margen para la caché KV y el overhead. Mantén un contexto moderado: los contextos largos pueden mandar capas a la CPU. En FP16 (unos 16 GB) no cabe.
+- ¿Cuánta VRAM necesito para hacer fine-tuning de un modelo 13B?
+- Unsloth no tiene una fila de 13B; las más cercanas son 11B (unos 7,5 GB con QLoRA, 29 GB con LoRA) y 14B (unos 8,5 GB y 33 GB), indicadas como mínimos. Cuenta con más margen. PromptQuorum no ha probado estas cifras.
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- No. Mistral Small 3 (24B) ocupa unos 14 GB de descarga en Q4, y Mistral Small 4 es un modelo MoE de 119B mucho mayor. En una tarjeta de 6 u 8 GB usa un modelo de 7-8B; para Mistral Small 3 cuenta con 16 GB o más.
+- Depende del método. Unsloth indica unos 5 GB como mínimo para un modelo 7B con QLoRA (4 bits) y unos 19 GB para LoRA en 16 bits. Son mínimos: secuencias largas y lotes grandes necesitan más, y el fine-tuning completo bastante más que LoRA.
+- No, pero casi. Un modelo 70B necesita unos 42 GB en Q4 solo para los pesos y unos 50 GB en Q5. 24 GB no bastan para un 70B en Q4; hacen falta unos 48 GB.
+- Sí, mediante la descarga parcial de capas a la RAM del sistema. llama.cpp y Ollama lo admiten. El rendimiento puede caer de forma notable según cuántas capas queden en la RAM. ¿Menos de 8 GB de VRAM? Consulta **[qué modelos corren más rápido en tu nivel de hardware](/es/local-llms/fastest-local-llms
+- VRAM (GB) = parámetros (miles de millones) × bytes por parámetro + caché KV + overhead. En Q4 usa unos 0,6 bytes: 7B × 0,6 = 4,2 GB de pesos, más 1-2 GB, unos 5-6 GB.
+- Unas 1,75 veces más para los pesos: aproximadamente 1,05 bytes por parámetro frente a 0,6. Un 7B necesita unos 4 GB en Q4 y unos 7 GB en Q8, sin contar la caché KV.
+- Sí. Un 70B en Q4 (unos 42 GB) cabe en dos tarjetas de 24 GB con un contexto moderado, o en dos RTX 5090 (64 GB) con más margen. llama.cpp reparte capas entre GPUs por defecto y Ollama distribuye el modelo cuando no cabe en una.
+- ¿Cuál es la VRAM mínima para ejecutar un LLM local?
+- 4 GB ejecutan modelos de clase 3B en Q4. Para 7-8B, 8 GB es un mínimo práctico. También funciona solo con CPU y RAM, pero mucho más lento.
+- ¿La memoria unificada de Apple Silicon es lo mismo que la VRAM?
+- No exactamente. CPU y GPU comparten la memoria, pero macOS necesita parte de ella. Reserva unos 8 GB para macOS y cuenta solo el resto para el modelo.
+- ¿Cuánta VRAM necesita un modelo 7B en cada nivel de cuantización?
+- Pesos: unos 4 GB en Q4, 5 GB en Q5, 7 GB en Q8 y 28 GB en FP32. Añade 1-2 GB o más para caché KV y runtime.
+- ¿Puedo ejecutar un modelo 8B con 8 GB de VRAM?
+- Sí, en Q4. Llama 3.1 8B en Ollama ocupa 4,9 GB, lo que deja margen para la caché KV y el overhead. Mantén un contexto moderado: los contextos largos pueden mandar capas a la CPU. En FP16 (unos 16 GB) no cabe.
+- ¿Cuánta VRAM necesito para hacer fine-tuning de un modelo 13B?
+- Unsloth no tiene una fila de 13B; las más cercanas son 11B (unos 7,5 GB con QLoRA, 29 GB con LoRA) y 14B (unos 8,5 GB y 33 GB), indicadas como mínimos. Cuenta con más margen. PromptQuorum no ha probado estas cifras.
+- **يحتاج نموذج 7B إلى نحو 4 GB من VRAM لأوزانه بتكميم Q4 (4 بت)؛ 13B يحتاج نحو 8 GB؛ 22B نحو 13 GB؛ 70B نحو 42 GB.** هذه أحجام الأوزان الخام فقط — أضف 1-2 GB كهامش للسياق (ذاكرة KV) والنظام، وأكثر إن أردت نافذة سياق طويلة. بتكميم Q5 (5 بت)، ترتفع الأرقام بنسبة 15-20%؛ وبتكميم Q8 (8 بت)، بنحو 75%. تحت
+- يقلّل التكميم (Q4, Q5, Q8) من ذاكرة الأوزان بنحو 74-85% مقارنة بالدقة الكاملة (FP32).
+- احتسب دائمًا 1-2 GB إضافية للعبء (ذاكرة KV، بيئة التشغيل، الشاشة).
+- batch size ≠ VRAM لكل استدلال. تتشارك الطلبات المتوازية الأوزان، لكن كل طلب يضيف ذاكرة KV خاصة به.
+- **نماذج MoE**: تتوسّع VRAM مع الأوزان التي يجب إبقاؤها في الذاكرة. مثال: Qwen 3.6 35B-A3B (3B نشطة / 35B إجمالي) لا يزال يحتاج نحو 21 GB بـ Q4، وLlama 4 Scout (17B نشطة / 109B إجمالي) نحو 65 GB، لأن كل الخبراء يبقون مقيمين؛ فالمعاملات النشطة تجعلها أسرع فقط
+- **نماذج MoE (المتفرقة):** تحدد المعاملات النشطة الحوسبة، لكن يجب أن يبقى كل الخبراء محمّلين في VRAM. مثال: Llama 4 Scout لديه 109B معامل إجمالي مع 17B نشطة لكل token. بـ Q4 لا يزال يحتاج ~65 GB من VRAM لإبقاء كل الخبراء — وحتى أصغر ملف GGUF في مستودع Unsloth (نحو 32 GB) لا يتسع وحده في VRAM بسعة 24 
+- 3 بطاقات بسعة 24 GB أو ذاكرة موحّدة 96 GB+
+- Kimi K3 (2.8T إجمالي، MoE)*
+- خادم متعدد العقد (~1.7 TB بـ Q4)
+- الأرقام هي أحجام أوزان خام؛ مستويات التكميم الأخرى وصفوف MoE تقديرات محسوبة، بينما تتطابق أرقام Q4 مع ثلاثة أحجام حقيقية لملفات GGUF على Hugging Face (مثل Llama-2-7B Q4_K_M = 4.08 GB، Mistral-Small-24B Q4_K_M = 14.33 GB، Llama-3.3-70B Q4_K_M = 42.52 GB) — أضف 1-2 GB هامشًا للسياق/ذاكرة KV. * صفوف Mo
+- Llama 3.2 3B أو Phi-3.5-mini (~2 GB)
+- فئة 3B؛ نموذج 7B بـ Q4 (~4 GB) لا يتسع كاملًا
+- Qwen3 4B (~2.5 GB)؛ Llama 3.1 8B (~5 GB) بسياق قصير
+- Llama 3.1 8B أو Qwen3 8B (~5 GB)
+- Qwen3 14B (~9 GB)، أو 7-8B بـ Q8
+- gpt-oss:20b (~14 GB)، أو نموذج 22B بـ Q4 (~13 GB)
+- Qwen3.8 27B (~18 GB)، أو 32B بـ Q4 (~19 GB)
+- نموذج 70B (~42 GB بـ Q4) لا يتسع
+- 22B بـ Q8 (~23 GB) أو 32B بـ Q5 (~22 GB)
+- بطاقة واحدة لا تكفي لنموذج 70B بـ Q4
+- Q5 (~50 GB) يتطلب تفريغًا جزئيًا إلى CPU
+- 70B بـ Q4 أو Q5 دون إعداد متعدد GPU
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- نماذج كبيرة مع ترك هامش لنظام macOS
+- كم حجم تنزيلات النماذج المحلية بالجيجابايت؟
+- هذه أحجام التنزيل الافتراضية في مكتبة Ollama. يحتاج النموذج إلى هذه الذاكرة للأوزان، إضافةً إلى ذاكرة KV وعبء بيئة التشغيل.
+- الأحجام مأخوذة من سجل Ollama. قد تتغيّر الوسوم الافتراضية ويتضمن بعضها مكوّن رؤية.
+- مثال: Llama 4 Scout لديه 109B معامل إجمالي مع 17B نشطة فقط لكل token. سريع لحجمه، لكنه بـ Q4 لا يزال يحتاج ~65 GB من VRAM لإبقاء كل الخبراء — خارج متناول GPU واحدة بسعة 24 GB.
+- قد تكون الأسماء مضلِّلة: تذكر بطاقة Qwen4-35B-A3B‏ 35B معاملًا منها 3B مفعّلة، إضافةً إلى تضمين n-gram بحجم 20B ووحدة مسودة بحجم 2B. قدّر الحاجة حسب الملف الذي تنزّله. لم تختبره PromptQuorum.
+- Q4 هي المعيار. وتتوفر Q5 و Q8 إذا كان لديك VRAM فائضة وتريد مكاسب جودة هامشية.
+- - **ذاكرة KV** (ذاكرة المفتاح-القيمة للسياق): تنمو مع طول السياق، انظر الأرقام أدناه.
+- - **ذاكرة التدريب** (عند الـ fine-tuning): التدرجات وحالة المُحسّن تضيف الكثير، ولا تلزم للاستدلال.
+- مثال: نموذج 70B بـ Q4 (نحو 42 GB) + ذاكرة KV (نحو 3 GB عند 8K) + النظام (1-2 GB) = نحو 46-47 GB.
+- **ذاكرة KV حسب طول السياق:** البايتات = 2 × الطبقات × رؤوس KV × بُعد الرأس × رموز السياق × 2 (FP16). في Llama 3 8B نحو 1 GB عند 8K رمز و4 GB عند 32K؛ وفي Llama 3.3 70B نحو 2.7 GB عند 8K و11 GB عند 32K. تختلف البنى الأخرى.
+- حدّد السياق الذي تحتاجه (`OLLAMA_CONTEXT_LENGTH` في Ollama و`-c` في llama.cpp) وتحقق من المحمَّل بالأمر `ollama ps`.
+- تحتاج 24 GB فقط لأي نموذج 70B. خطأ. Q4 يحتاج نحو 42 GB. وQ8 نحو 74 GB. يعتمد على التكميم.
+- اختر حجم نموذجك والتكميم لتقدير متطلبات VRAM. تستخدم الحاسبة العرض الاسمي بالبت (Q4 = 0.5 بايت لكل معامل)، لذا رقمها الأساسي أقل من أرقام الملفات الحقيقية في هذه الصفحة؛ وهامشها البالغ 25% يغطي جزءًا من الفرق.
+- لا. حجم تنزيل Mistral Small 3 (24B) نحو 14 GB بـ Q4، أما Mistral Small 4 فنموذج MoE بحجم 119B أكبر بكثير. على بطاقة 6 أو 8 GB استخدم نموذج 7-8B؛ ولـ Mistral Small 3 خطّط لـ 16 GB أو أكثر.
+- يعتمد على الطريقة. تذكر Unsloth نحو 5 GB حدًّا أدنى لنموذج 7B مع QLoRA (4 بت) ونحو 19 GB لـ LoRA بـ 16 بت. هذه حدود دنيا: التسلسلات الأطول والدفعات الأكبر تحتاج أكثر، والضبط الكامل يحتاج أكثر بكثير من LoRA.
+- لا، لكن ما يقاربها. يحتاج نموذج 70B إلى نحو 42 GB بـ Q4 للأوزان وحدها ونحو 50 GB بـ Q5. لا تكفي 24 GB لنموذج 70B بـ Q4؛ تحتاج إلى نحو 48 GB.
+- نعم، عبر تفريغ جزئي للطبقات إلى RAM النظام. يدعم ذلك llama.cpp وOllama. قد ينخفض الأداء بشدة حسب عدد الطبقات في RAM. أقل من 8 GB من VRAM؟ راجع **[أي النماذج أسرع على فئة عتادك](/ar/local-llms/fastest-local-llms-low-end-pcs)**.
+- VRAM (GB) = المعاملات (بالمليارات) × بايت لكل معامل + ذاكرة KV + العبء. في Q4 استخدم نحو 0.6 بايت: 7B × 0.6 = 4.2 GB للأوزان، زائد 1-2 GB، أي نحو 5-6 GB.
+- نحو 1.75 ضعفًا للأوزان: قرابة 1.05 بايت لكل معامل مقابل 0.6. يحتاج نموذج 7B إلى نحو 4 GB بـ Q4 ونحو 7 GB بـ Q8 قبل ذاكرة KV.
+- نعم. يتسع نموذج 70B بـ Q4 (نحو 42 GB) في بطاقتين بسعة 24 GB بسياق متوسط، أو في بطاقتي RTX 5090 (64 GB) بهامش أكبر. يقسّم llama.cpp الطبقات على وحدات GPU افتراضيًا، ويوزّع Ollama النموذج عندما لا يتسع في واحدة.
+- ما الحد الأدنى من VRAM لتشغيل LLM محلي؟
+- تكفي 4 GB لنماذج فئة 3B بـ Q4. لنماذج 7-8B تُعد 8 GB حدًّا عمليًا. يمكن التشغيل على CPU وRAM فقط لكنه أبطأ بكثير.
+- هل الذاكرة الموحّدة في Apple Silicon هي نفسها VRAM؟
+- ليس تمامًا. يتشارك CPU وGPU الذاكرة، لكن macOS يحتاج جزءًا منها. اترك نحو 8 GB لـ macOS واحسب الباقي فقط للنموذج.
+- كم يحتاج نموذج 7B من VRAM في كل مستوى تكميم؟
+- الأوزان: نحو 4 GB بـ Q4 و5 GB بـ Q5 و7 GB بـ Q8 و28 GB بـ FP32. أضف 1-2 GB أو أكثر لذاكرة KV وبيئة التشغيل.
+- هل يمكنني تشغيل نموذج 8B على 8 GB من VRAM؟
+- نعم بـ Q4. حجم Llama 3.1 8B في Ollama هو 4.9 GB، ما يترك متسعًا لذاكرة KV والعبء. أبقِ السياق معتدلًا، فالسياق الطويل قد يدفع طبقات إلى CPU. أما FP16 (نحو 16 GB) فلا يتسع.
+- كم أحتاج من VRAM لعمل fine-tuning لنموذج 13B؟
+- لا تذكر Unsloth صفًّا لـ 13B؛ الأقرب 11B (نحو 7.5 GB مع QLoRA و29 GB مع LoRA) و14B (نحو 8.5 GB و33 GB) بوصفها حدودًا دنيا. اترك هامشًا إضافيًا. لم تختبر PromptQuorum هذه الأرقام.
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- لا. حجم تنزيل Mistral Small 3 (24B) نحو 14 GB بـ Q4، أما Mistral Small 4 فنموذج MoE بحجم 119B أكبر بكثير. على بطاقة 6 أو 8 GB استخدم نموذج 7-8B؛ ولـ Mistral Small 3 خطّط لـ 16 GB أو أكثر.
+- يعتمد على الطريقة. تذكر Unsloth نحو 5 GB حدًّا أدنى لنموذج 7B مع QLoRA (4 بت) ونحو 19 GB لـ LoRA بـ 16 بت. هذه حدود دنيا: التسلسلات الأطول والدفعات الأكبر تحتاج أكثر، والضبط الكامل يحتاج أكثر بكثير من LoRA.
+- لا، لكن ما يقاربها. يحتاج نموذج 70B إلى نحو 42 GB بـ Q4 للأوزان وحدها ونحو 50 GB بـ Q5. لا تكفي 24 GB لنموذج 70B بـ Q4؛ تحتاج إلى نحو 48 GB.
+- نعم، عبر تفريغ جزئي للطبقات إلى RAM النظام. يدعم ذلك llama.cpp وOllama. قد ينخفض الأداء بشدة حسب عدد الطبقات في RAM. أقل من 8 GB من VRAM؟ راجع **[أي النماذج أسرع على فئة عتادك](/ar/local-llms/fastest-local-llms-low-end-pcs)**.
+- VRAM (GB) = المعاملات (بالمليارات) × بايت لكل معامل + ذاكرة KV + العبء. في Q4 استخدم نحو 0.6 بايت: 7B × 0.6 = 4.2 GB للأوزان، زائد 1-2 GB، أي نحو 5-6 GB.
+- نحو 1.75 ضعفًا للأوزان: قرابة 1.05 بايت لكل معامل مقابل 0.6. يحتاج نموذج 7B إلى نحو 4 GB بـ Q4 ونحو 7 GB بـ Q8 قبل ذاكرة KV.
+- نعم. يتسع نموذج 70B بـ Q4 (نحو 42 GB) في بطاقتين بسعة 24 GB بسياق متوسط، أو في بطاقتي RTX 5090 (64 GB) بهامش أكبر. يقسّم llama.cpp الطبقات على وحدات GPU افتراضيًا، ويوزّع Ollama النموذج عندما لا يتسع في واحدة.
+- ما الحد الأدنى من VRAM لتشغيل LLM محلي؟
+- تكفي 4 GB لنماذج فئة 3B بـ Q4. لنماذج 7-8B تُعد 8 GB حدًّا عمليًا. يمكن التشغيل على CPU وRAM فقط لكنه أبطأ بكثير.
+- هل الذاكرة الموحّدة في Apple Silicon هي نفسها VRAM؟
+- ليس تمامًا. يتشارك CPU وGPU الذاكرة، لكن macOS يحتاج جزءًا منها. اترك نحو 8 GB لـ macOS واحسب الباقي فقط للنموذج.
+- كم يحتاج نموذج 7B من VRAM في كل مستوى تكميم؟
+- الأوزان: نحو 4 GB بـ Q4 و5 GB بـ Q5 و7 GB بـ Q8 و28 GB بـ FP32. أضف 1-2 GB أو أكثر لذاكرة KV وبيئة التشغيل.
+- هل يمكنني تشغيل نموذج 8B على 8 GB من VRAM؟
+- نعم بـ Q4. حجم Llama 3.1 8B في Ollama هو 4.9 GB، ما يترك متسعًا لذاكرة KV والعبء. أبقِ السياق معتدلًا، فالسياق الطويل قد يدفع طبقات إلى CPU. أما FP16 (نحو 16 GB) فلا يتسع.
+- كم أحتاج من VRAM لعمل fine-tuning لنموذج 13B؟
+- لا تذكر Unsloth صفًّا لـ 13B؛ الأقرب 11B (نحو 7.5 GB مع QLoRA و29 GB مع LoRA) و14B (نحو 8.5 GB و33 GB) بوصفها حدودًا دنيا. اترك هامشًا إضافيًا. لم تختبر PromptQuorum هذه الأرقام.
+- **Um modelo 7B precisa de cerca de 4 GB de VRAM para os pesos em Q4 (4 bits); 13B precisa de cerca de 8 GB; 22B de cerca de 13 GB; 70B de cerca de 42 GB.** Esses são tamanhos de pesos puros -- adicione 1-2 GB de margem para o contexto (cache KV) e o sistema, e mais se quiser uma janela de contexto l
+- A quantização (Q4, Q5, Q8) reduz a memória dos pesos em cerca de 74-85% em relação à precisão completa (FP32).
+- Sempre superdimensione 1-2 GB para o overhead (cache KV, runtime, tela).
+- O batch size ≠ VRAM por inferência. Requisições em paralelo compartilham os pesos, mas cada uma adiciona seu próprio cache KV.
+- **Modelos MoE**: a VRAM escala com os pesos que você precisa manter na memória. Exemplo: Qwen 3.6 35B-A3B (3B ativos / 35B totais) ainda precisa de cerca de 21 GB em Q4, e o Llama 4 Scout (17B ativos / 109B totais) de cerca de 65 GB, porque todos os especialistas permanecem residentes; os parâmetros
+- **Modelos MoE (Esparsos):** Os parâmetros ativos determinam o processamento, mas todos os especialistas precisam permanecer carregados na VRAM. Exemplo: o Llama 4 Scout tem 109B de parâmetros totais com 17B ativos por token. Em Q4 ainda precisa de ~65 GB de VRAM para manter todos os especialistas — 
+- 3× placas de 24 GB ou 96 GB+ de memória unificada
+- Kimi K3 (2,8T total, MoE)*
+- Servidor multinó (~1,7 TB em Q4)
+- Os números são tamanhos de pesos puros; os demais níveis de quantização e as linhas MoE são estimativas calculadas, enquanto os números de Q4 coincidem com três tamanhos reais de arquivos GGUF no Hugging Face (ex.: Llama-2-7B Q4_K_M = 4,08 GB, Mistral-Small-24B Q4_K_M = 14,33 GB, Llama-3.3-70B Q4_K_
+- Regra prática: multiplique o tamanho do modelo em bilhões por 0,6 para obter a VRAM Q4 em GB e adicione 1-2 GB.
+- Llama 3.2 3B ou Phi-3.5-mini (~2 GB)
+- Classe 3B; um 7B em Q4 (~4 GB) não cabe inteiro
+- Qwen3 4B (~2,5 GB); Llama 3.1 8B (~5 GB) com contexto curto
+- 4B com folga; 8B fica apertado
+- Llama 3.1 8B ou Qwen3 8B (~5 GB)
+- 7-8B com espaço para um contexto moderado
+- Qwen3 14B (~9 GB), ou 7-8B em Q8
+- 14B com contexto curto a moderado
+- gpt-oss:20b (~14 GB), ou um 22B em Q4 (~13 GB)
+- Cerca de 22B é o teto prático
+- Qwen3.8 27B (~18 GB), ou um 32B em Q4 (~19 GB)
+- Um 70B (~42 GB em Q4) não cabe
+- 22B em Q8 (~23 GB) ou 32B em Q5 (~22 GB)
+- Uma placa ainda não basta para 70B em Q4
+- Q5 (~50 GB) exige descarga parcial para a CPU
+- 70B em Q4 ou Q5 sem equipamento multi-GPU
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- Modelos grandes, com folga para o macOS
+- Quantos GB ocupam os downloads de modelos locais?
+- Estes são os tamanhos de download padrão da biblioteca do Ollama. O modelo precisa dessa memória para os pesos, além do cache KV e do overhead do runtime.
+- 96 GB+ unificada / 3× 24 GB
+- Tamanhos lidos do registro do Ollama. As tags padrão podem mudar e algumas incluem um componente de visão.
+- Exemplo: o Llama 4 Scout tem 109B de parâmetros totais com apenas 17B ativos por token. É rápido para o seu tamanho, mas em Q4 ainda precisa de ~65 GB de VRAM para manter todos os especialistas — fora do alcance de uma única GPU de 24 GB.
+- Os nomes podem enganar: o card do Qwen4-35B-A3B lista 35B de parâmetros com 3B ativados, mais um embedding de n-gramas de 20B e um módulo de rascunho de 2B. Dimensione pelo arquivo que você baixa. A PromptQuorum não o testou.
+- O Q4 é o padrão. Q5 e Q8 estão disponíveis se você tiver VRAM de sobra e quiser ganhos marginais de qualidade.
+- - **Cache KV** (cache chave-valor para o contexto): cresce com o tamanho do contexto, veja os números abaixo.
+- - **Memória de treinamento** (se fizer fine-tuning): gradientes e estado do otimizador somam muito; não são necessários para inferência.
+- Exemplo: um 70B em Q4 (cerca de 42 GB) + cache KV (cerca de 3 GB com 8K) + sistema (1-2 GB) = cerca de 46-47 GB.
+- **Cache KV por tamanho de contexto:** bytes = 2 × camadas × cabeças KV × dimensão da cabeça × tokens de contexto × 2 (FP16). No Llama 3 8B são cerca de 1 GB com 8K tokens e 4 GB com 32K; no Llama 3.3 70B, cerca de 2,7 GB com 8K e 11 GB com 32K. Outras arquiteturas variam.
+- Defina o contexto de que precisa (`OLLAMA_CONTEXT_LENGTH` no Ollama, `-c` no llama.cpp) e confira o que está carregado com `ollama ps`.
+- Você precisa de apenas 24 GB para qualquer modelo 70B. Falso. Q4 precisa de cerca de 42 GB. Q8 de cerca de 74 GB. Depende da quantização.
+- Selecione o tamanho do seu modelo e a quantização para estimar os requisitos de VRAM. A calculadora usa a largura nominal em bits (Q4 = 0,5 byte por parâmetro), então o valor base fica abaixo dos valores de arquivos reais desta página; a margem de 25% cobre parte dessa diferença.
+- Não. O Mistral Small 3 (24B) ocupa cerca de 14 GB de download em Q4, e o Mistral Small 4 é um modelo MoE de 119B bem maior. Em uma placa de 6 ou 8 GB, use um modelo 7-8B; para o Mistral Small 3, planeje 16 GB ou mais.
+- Depende do método. A Unsloth indica cerca de 5 GB como mínimo para um modelo 7B com QLoRA (4 bits) e cerca de 19 GB para LoRA em 16 bits. São mínimos: sequências longas e lotes maiores exigem mais, e o fine-tuning completo bem mais que o LoRA.
+- Não, mas quase. Um modelo 70B precisa de cerca de 42 GB em Q4 só para os pesos e cerca de 50 GB em Q5. 24 GB não bastam para um 70B em Q4; são necessários cerca de 48 GB.
+- Sim, com descarga parcial de camadas para a RAM do sistema. llama.cpp e Ollama oferecem isso. O desempenho pode cair bastante conforme quantas camadas ficam na RAM. Menos de 8 GB de VRAM? Veja **[quais modelos rodam mais rápido no seu nível de hardware](/pt/local-llms/fastest-local-llms-low-end-pcs)
+- Qual nível de quantização tem a melhor precisão?
+- O Q8 costuma ser quase sem perda; Q5 e Q4 costumam perder um pouco mais, conforme o modelo e a tarefa. Para a maioria das tarefas, o Q4 equilibra bem VRAM e qualidade.
+- VRAM (GB) = parâmetros (bilhões) × bytes por parâmetro + cache KV + overhead. Em Q4 use cerca de 0,6 byte: 7B × 0,6 = 4,2 GB de pesos, mais 1-2 GB, cerca de 5-6 GB.
+- Cerca de 1,75 vez mais para os pesos: aproximadamente 1,05 byte por parâmetro contra 0,6. Um 7B precisa de cerca de 4 GB em Q4 e 7 GB em Q8, sem contar o cache KV.
+- Sim. Um 70B em Q4 (cerca de 42 GB) cabe em duas placas de 24 GB com contexto moderado, ou em duas RTX 5090 (64 GB) com mais folga. O llama.cpp divide as camadas entre GPUs por padrão, e o Ollama distribui o modelo quando ele não cabe em uma.
+- Qual é a VRAM mínima para rodar um LLM local?
+- 4 GB rodam modelos da classe 3B em Q4. Para 7-8B, 8 GB é um mínimo prático. Também funciona só com CPU e RAM, mas muito mais devagar.
+- A memória unificada do Apple Silicon é o mesmo que VRAM?
+- Não exatamente. CPU e GPU compartilham a memória, mas o macOS precisa de parte dela. Reserve cerca de 8 GB para o macOS e conte só o restante para o modelo.
+- Quanta VRAM um modelo 7B precisa em cada nível de quantização?
+- Pesos: cerca de 4 GB em Q4, 5 GB em Q5, 7 GB em Q8 e 28 GB em FP32. Acrescente 1-2 GB ou mais para cache KV e runtime.
+- Posso rodar um modelo 8B com 8 GB de VRAM?
+- Sim, em Q4. O Llama 3.1 8B no Ollama tem 4,9 GB, o que deixa espaço para o cache KV e o overhead. Mantenha o contexto moderado: contextos longos podem empurrar camadas para a CPU. Em FP16 (cerca de 16 GB) não cabe.
+- Quanta VRAM preciso para fazer fine-tuning de um modelo 13B?
+- A Unsloth não tem linha de 13B; as mais próximas são 11B (cerca de 7,5 GB com QLoRA, 29 GB com LoRA) e 14B (cerca de 8,5 GB e 33 GB), indicadas como mínimos. Planeje folga. A PromptQuorum não testou esses números.
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- Não. O Mistral Small 3 (24B) ocupa cerca de 14 GB de download em Q4, e o Mistral Small 4 é um modelo MoE de 119B bem maior. Em uma placa de 6 ou 8 GB, use um modelo 7-8B; para o Mistral Small 3, planeje 16 GB ou mais.
+- Depende do método. A Unsloth indica cerca de 5 GB como mínimo para um modelo 7B com QLoRA (4 bits) e cerca de 19 GB para LoRA em 16 bits. São mínimos: sequências longas e lotes maiores exigem mais, e o fine-tuning completo bem mais que o LoRA.
+- Não, mas quase. Um modelo 70B precisa de cerca de 42 GB em Q4 só para os pesos e cerca de 50 GB em Q5. 24 GB não bastam para um 70B em Q4; são necessários cerca de 48 GB.
+- Sim, com descarga parcial de camadas para a RAM do sistema. llama.cpp e Ollama oferecem isso. O desempenho pode cair bastante conforme quantas camadas ficam na RAM. Menos de 8 GB de VRAM? Veja **[quais modelos rodam mais rápido no seu nível de hardware](/pt/local-llms/fastest-local-llms-low-end-pcs)
+- Qual nível de quantização tem a melhor precisão?
+- O Q8 costuma ser quase sem perda; Q5 e Q4 costumam perder um pouco mais, conforme o modelo e a tarefa. Para a maioria das tarefas, o Q4 equilibra bem VRAM e qualidade.
+- VRAM (GB) = parâmetros (bilhões) × bytes por parâmetro + cache KV + overhead. Em Q4 use cerca de 0,6 byte: 7B × 0,6 = 4,2 GB de pesos, mais 1-2 GB, cerca de 5-6 GB.
+- Cerca de 1,75 vez mais para os pesos: aproximadamente 1,05 byte por parâmetro contra 0,6. Um 7B precisa de cerca de 4 GB em Q4 e 7 GB em Q8, sem contar o cache KV.
+- Sim. Um 70B em Q4 (cerca de 42 GB) cabe em duas placas de 24 GB com contexto moderado, ou em duas RTX 5090 (64 GB) com mais folga. O llama.cpp divide as camadas entre GPUs por padrão, e o Ollama distribui o modelo quando ele não cabe em uma.
+- Qual é a VRAM mínima para rodar um LLM local?
+- 4 GB rodam modelos da classe 3B em Q4. Para 7-8B, 8 GB é um mínimo prático. Também funciona só com CPU e RAM, mas muito mais devagar.
+- A memória unificada do Apple Silicon é o mesmo que VRAM?
+- Não exatamente. CPU e GPU compartilham a memória, mas o macOS precisa de parte dela. Reserve cerca de 8 GB para o macOS e conte só o restante para o modelo.
+- Quanta VRAM um modelo 7B precisa em cada nível de quantização?
+- Pesos: cerca de 4 GB em Q4, 5 GB em Q5, 7 GB em Q8 e 28 GB em FP32. Acrescente 1-2 GB ou mais para cache KV e runtime.
+- Posso rodar um modelo 8B com 8 GB de VRAM?
+- Sim, em Q4. O Llama 3.1 8B no Ollama tem 4,9 GB, o que deixa espaço para o cache KV e o overhead. Mantenha o contexto moderado: contextos longos podem empurrar camadas para a CPU. Em FP16 (cerca de 16 GB) não cabe.
+- Quanta VRAM preciso para fazer fine-tuning de um modelo 13B?
+- A Unsloth não tem linha de 13B; as mais próximas são 11B (cerca de 7,5 GB com QLoRA, 29 GB com LoRA) e 14B (cerca de 8,5 GB e 33 GB), indicadas como mínimos. Planeje folga. A PromptQuorum não testou esses números.
+- Quel LLM local pour votre niveau de VRAM ?
+- Les modèles MoE ont besoin de VRAM pour tous les experts
+- La quantification (Q4, Q5, Q8) réduit la mémoire des poids d\'environ 74-85% par rapport à la précision complète (FP32).
+- Surdimensionnez toujours de 1-2 GB pour la surcharge (cache KV, runtime, affichage).
+- Taille de lot ≠ VRAM par inférence. Les requêtes en parallèle partagent les poids, mais chacune ajoute son propre cache KV.
+- Règle VRAM : repères rapides
+- **Modèles 3B** : ~2 GB de poids en Q4, viser 4 GB de VRAM
+- **Modèles 7B** : ~4 GB de poids en Q4, viser 6-8 GB
+- **Modèles 13B** : ~8 GB de poids en Q4, viser 10-12 GB
+- **Modèles 22B** : ~13 GB de poids en Q4, viser 16 GB
+- **Modèles 70B** : ~42 GB de poids en Q4, viser 48 GB
+- **Modèles MoE** : la VRAM suit les paramètres totaux, pas les actifs
+- 3 cartes de 24 GB ou 96 GB+ de mémoire unifiée
+- Kimi K3 (2,8T total, MoE)*
+- Serveur multi-nœuds (~1,7 TB en Q4)
+- Les chiffres sont des tailles de poids bruts ; les autres niveaux de quantification et les lignes MoE sont des estimations calculées, tandis que les chiffres Q4 correspondent à trois tailles réelles de fichiers GGUF sur Hugging Face (ex. Llama-2-7B Q4_K_M = 4,08 GB, Mistral-Small-24B Q4_K_M = 14,33 
+- Quel LLM local pour votre niveau de VRAM ?
+- Repérez votre VRAM dans la première colonne.
+- Llama 3.2 3B ou Phi-3.5-mini (~2 GB)
+- Classe 3B ; un 7B en Q4 (~4 GB) ne tient pas entièrement
+- Qwen3 4B (~2,5 GB) ; Llama 3.1 8B (~5 GB), contexte court
+- Llama 3.1 8B ou Qwen3 8B (~5 GB)
+- 7-8B avec place pour un contexte modéré
+- Qwen3 14B (~9 GB), ou 7-8B en Q8
+- 14B avec un contexte court à modéré
+- gpt-oss:20b (~14 GB), ou un 22B en Q4 (~13 GB)
+- Environ 22B est le plafond pratique
+- Qwen3.8 27B (~18 GB), ou un 32B en Q4 (~19 GB)
+- Un 70B (~42 GB en Q4) ne tient pas
+- 22B en Q8 (~23 GB) ou 32B en Q5 (~22 GB)
+- Une seule carte ne suffit pas pour un 70B en Q4
+- Q5 (~50 GB) exige un déchargement partiel
+- 70B en Q4 ou Q5 sans montage multi-GPU
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- Grands modèles, avec une marge pour macOS
+- Combien de Go pèsent les modèles locaux à télécharger ?
+- Tailles de téléchargement par défaut dans la bibliothèque Ollama. Le modèle a besoin de cette mémoire pour les poids, plus le cache KV et la surcharge du runtime.
+- 96 GB+ unifiée / 3× 24 GB
+- Tailles lues dans le registre Ollama. Les tags par défaut peuvent changer et certains incluent un composant vision.
+- Les modèles MoE ont besoin de VRAM pour tous les experts
+- Les modèles Mixture-of-Experts (MoE) répartissent leurs paramètres entre de nombreux experts et n\'en activent qu\'une partie par token. Les paramètres actifs réduisent le calcul, mais tous les experts doivent en général rester en mémoire.
+- Exemple : Llama 4 Scout compte 109B de paramètres dont 17B actifs, et nécessite pourtant environ 65 GB en Q4. Le plus petit GGUF du dépôt Unsloth fait environ 32 GB, il ne tient donc pas dans 24 GB de VRAM seule.
+- Les noms peuvent tromper : la fiche de Qwen4-35B-A3B indique 35B de paramètres dont 3B activés, plus un embedding n-gramme de 20B et un module de brouillon de 2B. Dimensionnez selon le fichier téléchargé. PromptQuorum ne l\'a pas testé.
+- Q4 est standard. Q5 et Q8 sont disponibles si vous avez du VRAM supplémentaire et désirez des gains de qualité marginaux.
+- - **Cache KV** (cache clé-valeur pour le contexte) : grandit avec la longueur du contexte, voir les chiffres ci-dessous.
+- - **Mémoire d\'entraînement** (si fine-tuning) : les gradients et l\'état de l\'optimiseur ajoutent beaucoup ; inutile pour l\'inférence.
+- ⚠️ **Risque de marge** : le cache KV grandit avec le contexte. Pour Llama 3.3 70B, environ 11 GB à 32K tokens en FP16, alors que 2× RTX 4090 (48 GB) ne laissent qu\'environ 6 GB après les ~42 GB de poids. Réduisez le contexte ou prenez plus de VRAM.
+- **Cache KV selon le contexte :** octets = 2 × couches × têtes KV × dimension de tête × tokens de contexte × 2 (FP16). Pour Llama 3 8B, environ 1 GB à 8K tokens et 4 GB à 32K ; pour Llama 3.3 70B, environ 2,7 GB à 8K et 11 GB à 32K. D\'autres architectures diffèrent.
+- Fixez le contexte nécessaire (`OLLAMA_CONTEXT_LENGTH` dans Ollama, `-c` dans llama.cpp) et vérifiez ce qui est chargé avec `ollama ps`.
+- Le modèle 70B nécessite 24 GB VRAM. Faux. 70B en Q4 nécessite ~42 GB. Une seule RTX 4090 (24 GB) ne peut pas contenir un 70B en Q4. Q8 nécessite ~74 GB. Calculez toujours: paramètres (milliards) × octets/paramètre (≈0,6 pour Q4) plus 1-2 GB de marge.
+- **Ne pas compter la croissance du KV cache avec les contextes longs**: Un modèle 70B en Q4 nécessite ~42 GB pour les poids. Une fenêtre de contexte de 32K ajoute environ 11 GB en FP16 sur Llama 3.3 70B. Sur une seule GPU 24 GB, cela ne rentre pas et cause des erreurs OOM. Réduisez soit la longueur d
+- **Confondre RAM système avec VRAM GPU**: Quand les gens disent "J\'ai 32 GB de RAM", ils signifient généralement RAM système (mémoire CPU). VRAM est la mémoire dédiée sur la GPU. Ce sont des pools séparés. Une machine avec 32 GB RAM système et une GPU 8 GB peut exécuter un modèle 7B sur GPU, mais ne
+- Sélectionnez la taille de votre modèle et la quantification pour estimer les exigences VRAM. La calculatrice utilise la largeur nominale en bits (Q4 = 0,5 octet par paramètre) : sa valeur de base est donc inférieure aux chiffres issus de fichiers réels de cette page ; sa marge de 25 % couvre une par
+- Non. Mistral Small 3 (24B) pèse environ 14 GB à télécharger en Q4, et Mistral Small 4 est un modèle MoE de 119B bien plus gros. Sur une carte 6 ou 8 GB, prenez un modèle 7-8B ; pour Mistral Small 3, prévoyez 16 GB ou plus.
+- Cela dépend de la méthode. Unsloth indique environ 5 GB au minimum pour un modèle 7B en QLoRA (4 bits) et environ 19 GB en LoRA 16 bits. Ce sont des minimums : des séquences longues et des lots plus grands en demandent plus, et le fine-tuning complet bien davantage que LoRA.
+- Oui, via un déchargement partiel des couches vers la RAM système, pris en charge par llama.cpp et Ollama. Les performances peuvent chuter nettement selon le nombre de couches en RAM. Moins de 8 GB de VRAM ? Voyez **[les modèles les plus rapides selon votre matériel](/fr/local-llms/fastest-local-llms
+- Quel niveau de quantification offre la meilleure précision ?
+- Q8 est généralement quasi sans perte ; Q5 et Q4 perdent un peu plus selon le modèle et la tâche. Pour la plupart des tâches, Q4 est un bon compromis entre VRAM et qualité.
+- Quelle est la formule VRAM pour les LLMs ?
+- VRAM (GB) = paramètres (milliards) × octets par paramètre + cache KV + surcharge. En Q4, comptez environ 0,6 octet : 7B × 0,6 = 4,2 GB de poids, plus 1-2 GB, soit environ 5-6 GB.
+- Combien de VRAM en plus demande Q8 par rapport à Q4 ?
+- Environ 1,75 fois plus pour les poids : à peu près 1,05 octet par paramètre contre 0,6. Un 7B demande environ 4 GB en Q4 et 7 GB en Q8, hors cache KV.
+- Puis-je exécuter un modèle 70B sur deux GPU ?
+- Oui. Un 70B en Q4 (environ 42 GB) tient sur deux cartes de 24 GB avec un contexte modéré, ou sur deux RTX 5090 (64 GB) avec plus de marge. llama.cpp répartit les couches entre GPU par défaut, et Ollama répartit le modèle quand il ne tient pas sur une seule.
+- 4 GB suffisent pour les modèles 3B en Q4 (environ 2 GB de poids). Pour les 7-8B, 8 GB est un minimum pratique. Un fonctionnement sur CPU et RAM seuls est possible, mais beaucoup plus lent.
+- Pas exactement. CPU et GPU partagent la mémoire unifiée, mais macOS en a besoin d\'une partie. Réservez environ 8 GB à macOS et ne comptez que le reste pour le modèle.
+- Poids : environ 4 GB en Q4, 5 GB en Q5, 7 GB en Q8 et 28 GB en FP32. Ajoutez 1-2 GB ou plus pour le cache KV et le runtime.
+- Puis-je exécuter un modèle 8B avec 8 GB de VRAM ?
+- Oui, en Q4. Llama 3.1 8B dans Ollama pèse 4,9 GB, ce qui laisse de la place au cache KV et à la surcharge. Gardez un contexte modéré : un contexte long peut renvoyer des couches vers le CPU. En FP16 (environ 16 GB), il ne tient pas.
+- Combien de VRAM pour fine-tuner un modèle 13B ?
+- Unsloth n\'a pas de ligne 13B ; les plus proches sont 11B (environ 7,5 GB en QLoRA, 29 GB en LoRA) et 14B (environ 8,5 GB et 33 GB), données comme minimums. Prévoyez de la marge. PromptQuorum n\'a pas testé ces chiffres.
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- Ajouter le cache KV selon la longueur du contexte voulue
+- Environ 2 GB de poids (Q4), rentre sur une carte 4 GB
+- 4-7 GB de poids (Q4-Q8), rentre sur RTX 4060 Ti ou supérieur
+- 8-14 GB de poids (Q4-Q8), viser une carte 12-16 GB
+- 13-23 GB de poids (Q4-Q8), nécessite RTX 4080 ou RTX 3090
+- Non. Mistral Small 3 (24B) pèse environ 14 GB à télécharger en Q4, et Mistral Small 4 est un modèle MoE de 119B bien plus gros. Sur une carte 6 ou 8 GB, prenez un modèle 7-8B ; pour Mistral Small 3, prévoyez 16 GB ou plus.
+- Cela dépend de la méthode. Unsloth indique environ 5 GB au minimum pour un modèle 7B en QLoRA (4 bits) et environ 19 GB en LoRA 16 bits. Ce sont des minimums : des séquences longues et des lots plus grands en demandent plus, et le fine-tuning complet bien davantage que LoRA.
+- Oui, via un déchargement partiel des couches vers la RAM système, pris en charge par llama.cpp et Ollama. Les performances peuvent chuter nettement selon le nombre de couches en RAM. Moins de 8 GB de VRAM ? Voyez **[les modèles les plus rapides selon votre matériel](/fr/local-llms/fastest-local-llms
+- Quel niveau de quantification offre la meilleure précision ?
+- Q8 est généralement quasi sans perte ; Q5 et Q4 perdent un peu plus selon le modèle et la tâche. Pour la plupart des tâches, Q4 est un bon compromis entre VRAM et qualité.
+- Quelle est la formule VRAM pour les LLMs ?
+- VRAM (GB) = paramètres (milliards) × octets par paramètre + cache KV + surcharge. En Q4, comptez environ 0,6 octet : 7B × 0,6 = 4,2 GB de poids, plus 1-2 GB, soit environ 5-6 GB.
+- Combien de VRAM en plus demande Q8 par rapport à Q4 ?
+- Environ 1,75 fois plus pour les poids : à peu près 1,05 octet par paramètre contre 0,6. Un 7B demande environ 4 GB en Q4 et 7 GB en Q8, hors cache KV.
+- Puis-je exécuter un modèle 70B sur deux GPU ?
+- Oui. Un 70B en Q4 (environ 42 GB) tient sur deux cartes de 24 GB avec un contexte modéré, ou sur deux RTX 5090 (64 GB) avec plus de marge. llama.cpp répartit les couches entre GPU par défaut, et Ollama répartit le modèle quand il ne tient pas sur une seule.
+- 4 GB suffisent pour les modèles 3B en Q4 (environ 2 GB de poids). Pour les 7-8B, 8 GB est un minimum pratique. Un fonctionnement sur CPU et RAM seuls est possible, mais beaucoup plus lent.
+- Pas exactement. CPU et GPU partagent la mémoire unifiée, mais macOS en a besoin d\'une partie. Réservez environ 8 GB à macOS et ne comptez que le reste pour le modèle.
+- Poids : environ 4 GB en Q4, 5 GB en Q5, 7 GB en Q8 et 28 GB en FP32. Ajoutez 1-2 GB ou plus pour le cache KV et le runtime.
+- Puis-je exécuter un modèle 8B avec 8 GB de VRAM ?
+- Oui, en Q4. Llama 3.1 8B dans Ollama pèse 4,9 GB, ce qui laisse de la place au cache KV et à la surcharge. Gardez un contexte modéré : un contexte long peut renvoyer des couches vers le CPU. En FP16 (environ 16 GB), il ne tient pas.
+- Combien de VRAM pour fine-tuner un modèle 13B ?
+- Unsloth n\'a pas de ligne 13B ; les plus proches sont 11B (environ 7,5 GB en QLoRA, 29 GB en LoRA) et 14B (environ 8,5 GB et 33 GB), données comme minimums. Prévoyez de la marge. PromptQuorum n\'a pas testé ces chiffres.
+- **Ein 7B-Modell benötigt etwa 4 GB VRAM für die Gewichte bei Q4 (4-Bit); 13B etwa 8 GB; 22B etwa 13 GB; 70B etwa 42 GB.** Das sind reine Gewichtsgrößen -- rechnen Sie 1-2 GB Puffer für Kontext (KV-Cache) und System dazu, mehr bei langem Kontextfenster. Bei Q5 (5-Bit) liegen die Werte etwa 15-20% höh
+- Welches lokale LLM passt zu Ihrem VRAM?
+- MoE-Modelle brauchen VRAM für alle Experten
+- Q4-Quantisierung: Reduziert den Speicher für die Gewichte um rund 85 % gegenüber FP32, meist bei geringem Qualitätsverlust.
+- VRAM-Faustregel: Kurzübersicht
+- **3B-Modelle**: ~2 GB Gewichte in Q4, 4 GB VRAM einplanen
+- **7B-Modelle**: ~4 GB Gewichte in Q4, 6-8 GB VRAM einplanen
+- **13B-Modelle**: ~8 GB Gewichte in Q4, 10-12 GB einplanen
+- **22B-Modelle**: ~13 GB Gewichte in Q4, 16 GB einplanen
+- **70B-Modelle**: ~42 GB Gewichte in Q4, 48 GB einplanen
+- **MoE-Modelle**: VRAM richtet sich nach den Gesamtparametern, nicht den aktiven
+- KV-Cache: proportional zur Kontextlänge; konkrete Werte stehen unter „VRAM-Overhead“.
+- RTX 4080 16 GB / RTX 4090 24 GB
+- 3 Karten mit 24 GB oder 96 GB+ Unified Memory
+- Kimi K3 (2,8T gesamt, MoE)*
+- Multi-Node-Server (~1,7 TB bei Q4)
+- ~0,7 GB @ 2048 Token (70B)
+- ~0,7 GB @ 2048 Token (70B)
+- ~0,7 GB @ 2048 Token (70B)
+- ~0,7 GB @ 2048 Token (70B)
+- Hängt von der Kontextlänge ab, nicht von der Gewichtsquantisierung
+- Zahlen sind reine Gewichtsgrößen; die übrigen Quantisierungsstufen und die MoE-Zeilen sind berechnete Schätzwerte, die Q4-Werte stimmen dagegen mit drei echten GGUF-Dateigrößen auf Hugging Face überein (z. B. Llama-2-7B Q4_K_M = 4,08 GB, Mistral-Small-24B Q4_K_M = 14,33 GB, Llama-3.3-70B Q4_K_M = 42
+- Welches lokale LLM passt zu Ihrem VRAM?
+- Suchen Sie Ihren VRAM in der ersten Spalte.
+- Llama 3.2 3B oder Phi-3.5-mini (~2 GB)
+- 3B-Klasse; ein 7B in Q4 (~4 GB) passt nicht ganz
+- Qwen3 4B (~2,5 GB); Llama 3.1 8B (~5 GB), kurzer Kontext
+- Llama 3.1 8B oder Qwen3 8B (~5 GB)
+- 7-8B mit Platz für moderaten Kontext
+- Qwen3 14B (~9 GB) oder 7-8B in Q8
+- 14B mit kurzem bis moderatem Kontext
+- gpt-oss:20b (~14 GB) oder ein 22B in Q4 (~13 GB)
+- Etwa 22B ist die praktische Grenze
+- Qwen3.8 27B (~18 GB) oder ein 32B in Q4 (~19 GB)
+- Ein 70B (~42 GB in Q4) passt nicht
+- 22B in Q8 (~23 GB) oder 32B in Q5 (~22 GB)
+- Eine Karte reicht nicht für 70B in Q4
+- Q5 (~50 GB) braucht teilweises CPU-Offloading
+- 70B in Q4 oder Q5 ohne Multi-GPU-Aufbau
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- Große Modelle, mit Reserve für macOS
+- Wie viele GB haben lokale Modell-Downloads?
+- Das sind die Standard-Downloadgrößen der Ollama-Bibliothek. So viel Speicher brauchen die Gewichte, dazu kommen KV-Cache und Laufzeit-Overhead.
+- 96 GB+ Unified / 3× 24 GB
+- Größen aus der Ollama-Registry. Standard-Tags können sich ändern, manche enthalten eine Vision-Komponente.
+- MoE-Modelle brauchen VRAM für alle Experten
+- Mixture-of-Experts-Modelle (MoE) verteilen ihre Parameter auf viele Experten und aktivieren pro Token nur einen Teil. Aktive Parameter senken die Rechenlast, aber in der Regel müssen alle Experten im Speicher bleiben.
+- Beispiel: Llama 4 Scout hat 109B Parameter, davon 17B aktiv, und braucht bei Q4 trotzdem rund 65 GB. Das kleinste GGUF im Unsloth-Repository ist etwa 32 GB groß und passt daher nicht allein in 24 GB VRAM.
+- Namen können täuschen: Die Modellkarte von Qwen4-35B-A3B nennt 35B Parameter mit 3B aktiv, dazu ein 20B-n-Gramm-Embedding und ein 2B-Draft-Modul. Richten Sie sich nach der heruntergeladenen Datei. PromptQuorum hat es nicht getestet.
+- Quantisierung komprimiert Modellgewichte zu niedriger Präzision. Die Umwandlung von FP32 (32-Bit) auf Q4 (4-Bit) verkleinert die Gewichte real um rund 85 %.
+- **Q4 (4-Bit)**: Standard für Consumer-GPUs. Gewichte etwa 6,7-mal kleiner als FP32. Qualität: meist geringer Verlust, je nach Modell und Aufgabe. Für die meisten Aufgaben empfohlen.
+- **Q5 (5-Bit)**: Ähnlich wie Q4, aber meist etwas bessere Genauigkeit. Rund 17 % mehr Speicher als Q4, minimale Qualitätsverbesserung. Nur für fortgeschrittene Anwendungsfälle.
+- **Q8 (8-Bit)**: Nahezu vollständige Präzision (meist kaum messbarer Verlust). Gewichte etwa 3,8-mal kleiner als FP32.
+- Beispiel: Llama3 7B Q4 = etwa 4 GB (Gewichte) + etwa 1 GB (KV-Cache und Laufzeit) = rund 5 GB.
+- Wie groß der KV-Cache wird, steht unter „VRAM-Overhead“.
+- - 7B-Modell, 2048-Token-Kontext, batch=1: etwa 0,3 bis 1 GB, je nach Architektur.
+- - Die Größe hängt von Laufzeit und Kontext ab.
+- - Planen Sie etwas Reserve ein.
+- **KV-Cache nach Kontextlänge:** Byte = 2 × Schichten × KV-Köpfe × Kopfdimension × Kontext-Token × 2 (FP16). Bei Llama 3 8B sind das etwa 1 GB bei 8K Token und 4 GB bei 32K; bei Llama 3.3 70B etwa 2,7 GB bei 8K und 11 GB bei 32K. Andere Architekturen weichen ab.
+- Stellen Sie den benötigten Kontext ein (`OLLAMA_CONTEXT_LENGTH` in Ollama, `-c` in llama.cpp) und prüfen Sie mit `ollama ps`, was geladen ist.
+- VRAM ist immer größer als die Modellgröße. Ein 4 GB-Modell (7B Q4) benötigt real eher 5-6 GB mit Puffer. Auf 8 GB passt das, auf 6-GB-Karten kann es eng werden.
+- Apple Silicon verwendet Unified Memory -- CPU und GPU teilen einen Speicherpool. Unified Memory ist nur teilweise als GPU-Speicher nutzbar; macOS reserviert einen Teil. Ein 13B-Modell in Q4 (~8 GB) kann auf M3 16 GB ausgeführt werden.
+- Tatsächlich müssen bei Q4 weniger Bytes pro Token gelesen werden, daher ist es bei gleichem Modell meist nicht langsamer als Q5 oder Q8.
+- **Orientierungswerte für den deutschen Mittelstand (grobe Richtwerte, keine Vorgaben, nicht von PromptQuorum getestet):**
+- Wählen Sie Ihre Modellgröße und Quantisierung aus, um die VRAM-Anforderungen zu schätzen. Der Rechner nutzt die nominelle Bitbreite (Q4 = 0,5 Byte pro Parameter), daher liegt sein Basiswert unter den Werten aus echten Dateien auf dieser Seite; die 25-%-Sicherheitsmarge deckt einen Teil davon ab.
+- Kann ich Mistral Small auf einer 6-GB-GPU ausführen?
+- Nein. Mistral Small 3 (24B) ist in Q4 rund 14 GB groß, und Mistral Small 4 ist ein deutlich größeres 119B-MoE-Modell. Auf 6- oder 8-GB-Karten nehmen Sie ein 7-8B-Modell; für Mistral Small 3 planen Sie 16 GB oder mehr ein.
+- Wie viel VRAM brauche ich, um ein 7B-Modell zu fine-tunen?
+- Das hängt vom Verfahren ab. Unsloth nennt für ein 7B-Modell mindestens etwa 5 GB mit QLoRA (4 Bit) und etwa 19 GB mit 16-Bit-LoRA. Das sind Mindestwerte: lange Sequenzen und größere Batches brauchen mehr, vollständiges Fine-Tuning deutlich mehr als LoRA.
+- Ja, über teilweises Auslagern von Layern ins System-RAM; llama.cpp und Ollama unterstützen das. Die Leistung kann je nach Anzahl der ausgelagerten Layer deutlich sinken. Unter 8 GB VRAM? Siehe **[welche Modelle auf Ihrer Hardware am schnellsten laufen](/de/local-llms/fastest-local-llms-low-end-pcs)*
+- Welche Quantisierungsstufe hat die beste Genauigkeit?
+- Q8 verliert meist kaum Qualität; Q5 und Q4 etwas mehr, je nach Modell und Aufgabe. Für die meisten Aufgaben ist Q4 ein guter Kompromiss zwischen VRAM und Qualität.
+- Wie lautet die VRAM-Formel für LLMs?
+- VRAM (GB) = Parameter (Milliarden) × Byte pro Parameter + KV-Cache + Overhead. Bei Q4 etwa 0,6 Byte: 7B × 0,6 = 4,2 GB Gewichte plus 1-2 GB, also rund 5-6 GB.
+- Wie viel mehr VRAM braucht Q8 als Q4?
+- Etwa das 1,75-Fache für die Gewichte: rund 1,05 statt 0,6 Byte pro Parameter. Ein 7B-Modell braucht etwa 4 GB bei Q4 und 7 GB bei Q8, ohne KV-Cache.
+- Kann ich ein 70B-Modell auf zwei GPUs ausführen?
+- Ja. Ein 70B in Q4 (etwa 42 GB) passt bei moderatem Kontext auf zwei 24-GB-Karten oder mit mehr Reserve auf zwei RTX 5090 (64 GB). llama.cpp verteilt die Layer standardmäßig auf mehrere GPUs, und Ollama verteilt ein Modell, wenn es nicht auf eine passt.
+- 4 GB genügen für 3B-Modelle in Q4 (etwa 2 GB Gewichte). Für 7-8B sind 8 GB ein praktisches Minimum. Reiner CPU-Betrieb mit RAM geht auch, ist aber viel langsamer.
+- Nicht ganz. CPU und GPU teilen sich den Speicher, aber macOS braucht einen Teil davon. Planen Sie etwa 8 GB für macOS ein und rechnen Sie nur den Rest für das Modell.
+- Gewichte: etwa 4 GB bei Q4, 5 GB bei Q5, 7 GB bei Q8 und 28 GB bei FP32. Rechnen Sie 1-2 GB oder mehr für KV-Cache und Laufzeit dazu.
+- Kann ich ein 8B-Modell mit 8 GB VRAM ausführen?
+- Ja, in Q4. Llama 3.1 8B ist in Ollama 4,9 GB groß, es bleibt Platz für KV-Cache und Overhead. Halten Sie den Kontext moderat: lange Kontexte können Layer auf die CPU verschieben. In FP16 (rund 16 GB) passt es nicht.
+- Wie viel VRAM brauche ich, um ein 13B-Modell zu fine-tunen?
+- Unsloth führt keine 13B-Zeile; am nächsten liegen 11B (etwa 7,5 GB QLoRA, 29 GB LoRA) und 14B (etwa 8,5 GB und 33 GB), angegeben als Mindestwerte. Planen Sie Reserve ein. PromptQuorum hat diese Werte nicht getestet.
+- Als grobe Orientierung, nicht von PromptQuorum getestet: ein 13B-Modell in Q4 passt auf eine 12-GB-Karte; für viele gleichzeitige Anfragen wächst der KV-Cache, dann sind 32-48 GB sinnvoll. Die richtige Größe hängt von Kontext und Parallelität ab. Ob der Einsatz datenschutzkonform ist, hängt von Ihre
+- Das hängt weniger von der Mitarbeiterzahl als von gleichzeitigen Anfragen und Kontextlänge ab. Grobe Orientierung, nicht von PromptQuorum getestet: 12 GB für kleine Modelle mit wenigen Nutzern, 48 GB für 70B in Q4. Messen Sie mit Ihrer Last, bevor Sie kaufen.
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- KV-Cache für die gewünschte Kontextlänge addieren.
+- Eine Karte mit mehr VRAM als berechnet wählen.
+- Wächst mit der Kontextlänge; bei Llama 3.3 70B etwa 2,7 GB bei 8K Token.
+- Kann ich Mistral Small auf einer 6-GB-GPU ausführen?
+- Nein. Mistral Small 3 (24B) ist in Q4 rund 14 GB groß, und Mistral Small 4 ist ein deutlich größeres 119B-MoE-Modell. Auf 6- oder 8-GB-Karten nehmen Sie ein 7-8B-Modell; für Mistral Small 3 planen Sie 16 GB oder mehr ein.
+- Wie viel VRAM brauche ich, um ein 7B-Modell zu fine-tunen?
+- Das hängt vom Verfahren ab. Unsloth nennt für ein 7B-Modell mindestens etwa 5 GB mit QLoRA (4 Bit) und etwa 19 GB mit 16-Bit-LoRA. Das sind Mindestwerte: lange Sequenzen und größere Batches brauchen mehr, vollständiges Fine-Tuning deutlich mehr als LoRA.
+- Ja, über teilweises Auslagern von Layern ins System-RAM; llama.cpp und Ollama unterstützen das. Die Leistung kann je nach Anzahl der ausgelagerten Layer deutlich sinken. Unter 8 GB VRAM? Siehe **[welche Modelle auf Ihrer Hardware am schnellsten laufen](/de/local-llms/fastest-local-llms-low-end-pcs)*
+- Welche Quantisierungsstufe hat die beste Genauigkeit?
+- Q8 verliert meist kaum Qualität; Q5 und Q4 etwas mehr, je nach Modell und Aufgabe. Für die meisten Aufgaben ist Q4 ein guter Kompromiss zwischen VRAM und Qualität.
+- Wie lautet die VRAM-Formel für LLMs?
+- VRAM (GB) = Parameter (Milliarden) × Byte pro Parameter + KV-Cache + Overhead. Bei Q4 etwa 0,6 Byte: 7B × 0,6 = 4,2 GB Gewichte plus 1-2 GB, also rund 5-6 GB.
+- Wie viel mehr VRAM braucht Q8 als Q4?
+- Etwa das 1,75-Fache für die Gewichte: rund 1,05 statt 0,6 Byte pro Parameter. Ein 7B-Modell braucht etwa 4 GB bei Q4 und 7 GB bei Q8, ohne KV-Cache.
+- Kann ich ein 70B-Modell auf zwei GPUs ausführen?
+- Ja. Ein 70B in Q4 (etwa 42 GB) passt bei moderatem Kontext auf zwei 24-GB-Karten oder mit mehr Reserve auf zwei RTX 5090 (64 GB). llama.cpp verteilt die Layer standardmäßig auf mehrere GPUs, und Ollama verteilt ein Modell, wenn es nicht auf eine passt.
+- 4 GB genügen für 3B-Modelle in Q4 (etwa 2 GB Gewichte). Für 7-8B sind 8 GB ein praktisches Minimum. Reiner CPU-Betrieb mit RAM geht auch, ist aber viel langsamer.
+- Nicht ganz. CPU und GPU teilen sich den Speicher, aber macOS braucht einen Teil davon. Planen Sie etwa 8 GB für macOS ein und rechnen Sie nur den Rest für das Modell.
+- Gewichte: etwa 4 GB bei Q4, 5 GB bei Q5, 7 GB bei Q8 und 28 GB bei FP32. Rechnen Sie 1-2 GB oder mehr für KV-Cache und Laufzeit dazu.
+- Kann ich ein 8B-Modell mit 8 GB VRAM ausführen?
+- Ja, in Q4. Llama 3.1 8B ist in Ollama 4,9 GB groß, es bleibt Platz für KV-Cache und Overhead. Halten Sie den Kontext moderat: lange Kontexte können Layer auf die CPU verschieben. In FP16 (rund 16 GB) passt es nicht.
+- Wie viel VRAM brauche ich, um ein 13B-Modell zu fine-tunen?
+- Unsloth führt keine 13B-Zeile; am nächsten liegen 11B (etwa 7,5 GB QLoRA, 29 GB LoRA) und 14B (etwa 8,5 GB und 33 GB), angegeben als Mindestwerte. Planen Sie Reserve ein. PromptQuorum hat diese Werte nicht getestet.
+- Als grobe Orientierung, nicht von PromptQuorum getestet: ein 13B-Modell in Q4 passt auf eine 12-GB-Karte; für viele gleichzeitige Anfragen wächst der KV-Cache, dann sind 32-48 GB sinnvoll. Die richtige Größe hängt von Kontext und Parallelität ab. Ob der Einsatz datenschutzkonform ist, hängt von Ihre
+- Das hängt weniger von der Mitarbeiterzahl als von gleichzeitigen Anfragen und Kontextlänge ab. Grobe Orientierung, nicht von PromptQuorum getestet: 12 GB für kleine Modelle mit wenigen Nutzern, 48 GB für 70B in Q4. Messen Sie mit Ihrer Last, bevor Sie kaufen.
+- MoEモデルは全エキスパート分のVRAMが必要です
+- **3Bモデル**：Q4の重み約2 GB、VRAM 4 GBが目安
+- **7Bモデル**：Q4の重み約4 GB、VRAM 6～8 GBが目安
+- **13Bモデル**：Q4の重み約8 GB、10～12 GBが目安
+- **22Bモデル**：Q4の重み約13 GB、16 GBが目安
+- **70Bモデル**：Q4の重み約42 GB、48 GBが目安
+- **MoEモデル**：VRAMは有効ではなく総パラメータに比例します
+- RTX 3050 4 GB / RTX 2060 6 GB
+- RTX 4080 16 GB / RTX 4090 24 GB
+- 24 GBカード3枚、または96 GB以上のユニファイドメモリ
+- Kimi K3 (2.8T総パラメータ, MoE)*
+- 数値は重みのみのサイズです。Q4の数値は実際のGGUFファイルサイズ3件と一致し、他の量子化レベルとMoE行は計算による推定値です（例：Llama-2-7B Q4_K_M = 4.08 GB、Mistral-Small-24B Q4_K_M = 14.33 GB、Llama-3.3-70B Q4_K_M = 42.52 GB）。コンテキスト/KVキャッシュ用に1-2 GBの余裕を追加してください。* MoE行: 総パラメータから算出（Q4で10億あたり約0.6 GB）。すべてのエキスパートがメモリに常駐し、アクティブパラメータは速度にのみ影響します。数値は概算です。† Llama 4 Scou
+- 最初の列からお使いのVRAM容量を探してください。
+- Llama 3.2 3BまたはPhi-3.5-mini（約2 GB）
+- 3Bクラス。Q4の7B（約4 GB）は全体が載らない
+- Qwen3 4B（約2.5 GB）。Llama 3.1 8B（約5 GB）は短い文脈で
+- Llama 3.1 8BまたはQwen3 8B（約5 GB）
+- Qwen3 14B（約9 GB）、またはQ8の7～8B
+- gpt-oss:20b（約14 GB）、またはQ4の22B（約13 GB）
+- Qwen3.8 27B（約18 GB）、またはQ4の32B（約19 GB）
+- Q8の22B（約23 GB）またはQ5の32B（約22 GB）
+- Q5（約50 GB）はCPUへの部分オフロードが必要
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- Ollamaライブラリの標準ダウンロードサイズです。重みにこのメモリが必要で、KVキャッシュとランタイムの分が加わります。
+- サイズはOllamaレジストリの値です。標準タグは変わることがあり、一部は画像認識コンポーネントを含みます。
+- MoEモデルは全エキスパート分のVRAMが必要です
+- Mixture-of-Experts（MoE）モデルはパラメータを多数のエキスパートに分け、トークンごとに一部だけを使います。有効パラメータは計算量を減らしますが、通常はすべてのエキスパートをメモリに置く必要があります。
+- 例：Llama 4 Scoutは109Bのうち17Bが有効ですが、Q4では約65 GBが必要です。Unslothのリポジトリで最小のGGUFは約32 GBのため、24 GBのVRAMだけには収まりません。
+- 名前に惑わされないでください。Qwen4-35B-A3Bのモデルカードは、35Bパラメータ（有効3B）に加えて20Bのn-gram埋め込みと2Bのドラフトモジュールを記載しています。ダウンロードするファイルサイズで判断してください。PromptQuorumはテストしていません。
+- KVキャッシュ、アクティベーション、ランタイムが追加メモリを消費します。量はコンテキスト長で大きく変わります。
+- **コンテキスト長ごとのKVキャッシュ：** バイト = 2 × 層数 × KVヘッド数 × ヘッド次元 × コンテキストトークン × 2（FP16）。Llama 3 8Bは8Kトークンで約1 GB、32Kで4 GB、Llama 3.3 70Bは8Kで約2.7 GB、32Kで11 GBです。他のアーキテクチャでは異なります。
+- 必要なコンテキスト長を設定し（Ollamaは`OLLAMA_CONTEXT_LENGTH`、llama.cppは`-c`）、`ollama ps`で読み込み状況を確認してください。
+- VRAM ≠ モデルサイズ。少なくとも1～2 GB、長いコンテキストではさらに多くの余裕が必要です。
+- モデルサイズと量子化を選択してVRAM要件を推定します。 計算ツールは公称ビット幅（Q4はパラメータあたり0.5バイト）を使うため、基本値はこのページの実ファイル基準の数値より小さくなります。25%の安全マージンがその一部を補います。
+- いいえ。Mistral Small 3（24B）はQ4でダウンロードが約14 GB、Mistral Small 4はさらに大きい119BのMoEモデルです。6～8 GBのカードでは7～8Bモデルを使い、Mistral Small 3には16 GB以上を用意してください。
+- 方式によります。Unslothは7Bモデルの最小値として、QLoRA（4ビット）で約5 GB、16ビットLoRAで約19 GBを示しています。あくまで最小値で、長いシーケンスや大きいバッチではさらに必要です。フルファインチューニングはLoRAより大幅に多くなります。
+- はい、一部のレイヤーをシステムRAMにオフロードできます。llama.cppとOllamaが対応しています。RAMに置くレイヤー数によって性能が大きく低下することがあります。VRAMが8 GB未満なら**[ハードウェア別の高速モデル](/ja/local-llms/fastest-local-llms-low-end-pcs)**をご覧ください。
+- Q8は通常ほぼ無損失で、Q5・Q4はモデルやタスクによりやや品質が下がることがあります。多くの用途ではQ4がVRAMと品質の良いバランスです。
+- VRAM（GB）= パラメータ数（10億）× パラメータあたりバイト + KVキャッシュ + オーバーヘッド。Q4は約0.6バイトで、7B × 0.6 = 重み4.2 GB、1～2 GBを足して約5～6 GBです。
+- 重みは約1.75倍です。パラメータあたり0.6バイトに対し約1.05バイトです。7BモデルはKVキャッシュを除き、Q4で約4 GB、Q8で約7 GBです。
+- はい。Q4の70B（約42 GB）は中程度のコンテキストなら24 GBカード2枚に、RTX 5090 2枚（64 GB）ならより余裕をもって収まります。llama.cppは標準でレイヤーをGPU間に分割し、Ollamaは1枚に収まらない場合に分散します。
+- 3BモデルならQ4で4 GBのVRAMから動きます（重み約2 GB）。7～8Bは8 GBが実用的な最小値です。CPUとRAMだけでも動きますが大幅に遅くなります。
+- 完全には同じではありません。CPUとGPUがメモリを共有しますが、macOSも一部を使います。macOS用に約8 GBを残し、残りだけをモデル用に数えてください。
+- 重みはQ4で約4 GB、Q5で5 GB、Q8で7 GB、FP32で28 GBです。KVキャッシュとランタイム用に1～2 GB以上を足してください。
+- はい、Q4なら動きます。OllamaのLlama 3.1 8Bは4.9 GBで、KVキャッシュとオーバーヘッドの余地があります。長いコンテキストはレイヤーがCPUに回ることがあるため控えめにしてください。FP16（約16 GB）は収まりません。
+- 13BモデルのファインチューニングにはどのくらいのVRAMが必要？
+- Unslothの表に13Bの行はありません。近いのは11B（QLoRA約7.5 GB、LoRA 29 GB）と14B（約8.5 GB、33 GB）で、いずれも最小値です。余裕を見てください。PromptQuorumはこの数値をテストしていません。
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 使いたいコンテキスト長に応じたKVキャッシュを加算
+- いいえ。Mistral Small 3（24B）はQ4でダウンロードが約14 GB、Mistral Small 4はさらに大きい119BのMoEモデルです。6～8 GBのカードでは7～8Bモデルを使い、Mistral Small 3には16 GB以上を用意してください。
+- 方式によります。Unslothは7Bモデルの最小値として、QLoRA（4ビット）で約5 GB、16ビットLoRAで約19 GBを示しています。あくまで最小値で、長いシーケンスや大きいバッチではさらに必要です。フルファインチューニングはLoRAより大幅に多くなります。
+- はい、一部のレイヤーをシステムRAMにオフロードできます。llama.cppとOllamaが対応しています。RAMに置くレイヤー数によって性能が大きく低下することがあります。VRAMが8 GB未満なら**[ハードウェア別の高速モデル](/ja/local-llms/fastest-local-llms-low-end-pcs)**をご覧ください。
+- Q8は通常ほぼ無損失で、Q5・Q4はモデルやタスクによりやや品質が下がることがあります。多くの用途ではQ4がVRAMと品質の良いバランスです。
+- VRAM（GB）= パラメータ数（10億）× パラメータあたりバイト + KVキャッシュ + オーバーヘッド。Q4は約0.6バイトで、7B × 0.6 = 重み4.2 GB、1～2 GBを足して約5～6 GBです。
+- 重みは約1.75倍です。パラメータあたり0.6バイトに対し約1.05バイトです。7BモデルはKVキャッシュを除き、Q4で約4 GB、Q8で約7 GBです。
+- はい。Q4の70B（約42 GB）は中程度のコンテキストなら24 GBカード2枚に、RTX 5090 2枚（64 GB）ならより余裕をもって収まります。llama.cppは標準でレイヤーをGPU間に分割し、Ollamaは1枚に収まらない場合に分散します。
+- 3BモデルならQ4で4 GBのVRAMから動きます（重み約2 GB）。7～8Bは8 GBが実用的な最小値です。CPUとRAMだけでも動きますが大幅に遅くなります。
+- 完全には同じではありません。CPUとGPUがメモリを共有しますが、macOSも一部を使います。macOS用に約8 GBを残し、残りだけをモデル用に数えてください。
+- 重みはQ4で約4 GB、Q5で5 GB、Q8で7 GB、FP32で28 GBです。KVキャッシュとランタイム用に1～2 GB以上を足してください。
+- はい、Q4なら動きます。OllamaのLlama 3.1 8Bは4.9 GBで、KVキャッシュとオーバーヘッドの余地があります。長いコンテキストはレイヤーがCPUに回ることがあるため控えめにしてください。FP16（約16 GB）は収まりません。
+- 13BモデルのファインチューニングにはどのくらいのVRAMが必要？
+- Unslothの表に13Bの行はありません。近いのは11B（QLoRA約7.5 GB、LoRA 29 GB）と14B（約8.5 GB、33 GB）で、いずれも最小値です。余裕を見てください。PromptQuorumはこの数値をテストしていません。
+- **3B模型**：Q4权重约2 GB，建议4 GB显存
+- **7B模型**：Q4权重约4 GB，建议6-8 GB
+- **13B模型**：Q4权重约8 GB，建议10-12 GB
+- **22B模型**：Q4权重约13 GB，建议16 GB
+- **70B模型**：Q4权重约42 GB，建议48 GB
+- **MoE模型**：显存取决于总参数，而非活跃参数
+- RTX 3050 4 GB / RTX 2060 6 GB
+- RTX 4080 16 GB / RTX 4090 24 GB
+- 数字为纯权重大小；Q4数字与三个真实GGUF文件大小一致，其他量化级别和MoE行为计算估算值（如Llama-2-7B Q4_K_M = 4.08 GB、Mistral-Small-24B Q4_K_M = 14.33 GB、Llama-3.3-70B Q4_K_M = 42.52 GB）——请为上下文/KV缓存额外预留1-2 GB。* MoE行: 按总参数计算(Q4约每十亿0.6 GB):全部专家常驻内存,活跃参数只影响速度。数值为近似值。† Llama 4 Scout 需将全部109B参数常驻显存,因此尽管每个token仅17B活跃,Q4仍需~65 GB。 来源: [Llama-2-7B G
+- Llama 3.2 3B或Phi-3.5-mini（约2 GB）
+- Qwen3 4B（约2.5 GB）；Llama 3.1 8B（约5 GB）需短上下文
+- Llama 3.1 8B或Qwen3 8B（约5 GB）
+- Qwen3 14B（约9 GB），或Q8的7-8B
+- gpt-oss:20b（约14 GB），或Q4的22B（约13 GB）
+- Qwen3.8 27B（约18 GB），或Q4的32B（约19 GB）
+- Q8的22B（约23 GB）或Q5的32B（约22 GB）
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- 以下是Ollama模型库的默认下载大小。权重需要这么多内存，另外还要KV缓存和运行时开销。
+- 大小取自Ollama注册表。默认标签可能变化，部分包含视觉组件。
+- 混合专家（MoE）模型把参数分给许多专家，每个token只激活一部分。活跃参数减少计算量，但通常全部专家都必须留在内存中。
+- 示例：Llama 4 Scout共109B参数、活跃17B，Q4仍需约65 GB。Unsloth仓库中最小的GGUF约32 GB，因此无法只用24 GB显存装下。
+- 名称可能误导：Qwen4-35B-A3B的模型卡列出35B参数（3B激活），另有20B的n-gram嵌入和2B的草稿模块。请按实际下载的文件判断。PromptQuorum尚未测试。
+- KV缓存、激活值和运行时开销需要额外显存，多少主要取决于上下文长度。
+- **不同上下文长度的KV缓存：** 字节 = 2 × 层数 × KV头数 × 头维度 × 上下文token × 2（FP16）。Llama 3 8B在8K token时约1 GB，32K时约4 GB；Llama 3.3 70B在8K时约2.7 GB，32K时约11 GB。其他架构会有差异。
+- 设置所需的上下文长度（Ollama用`OLLAMA_CONTEXT_LENGTH`，llama.cpp用`-c`），并用`ollama ps`查看加载情况。
+- 显存 ≠ 模型大小。至少预留1-2 GB，长上下文需要更多。
+- 选择你的模型大小和量化方式以估计显存需求。 计算器按标称位宽计算（Q4 = 每参数0.5字节），因此基础值低于本页基于真实文件的数值；25%的安全余量可弥补部分差距。
+- 不行。Mistral Small 3（24B）的Q4下载约14 GB，而Mistral Small 4是大得多的119B MoE模型。6或8 GB显卡请用7-8B模型；运行Mistral Small 3建议16 GB以上。
+- 取决于方法。Unsloth给出的7B模型最低值为：QLoRA（4位）约5 GB，16位LoRA约19 GB。这只是下限，更长序列和更大批次需要更多，完整微调远多于LoRA。
+- 可以，把部分层卸载到系统内存，llama.cpp和Ollama都支持。性能会因留在内存中的层数而明显下降。显存不足8 GB？请看**[各档硬件上最快的模型](/zh/local-llms/fastest-local-llms-low-end-pcs)**。
+- Q8通常几乎无损；Q5和Q4的损失略大，视模型和任务而定。多数任务中Q4在显存与质量之间平衡较好。
+- 显存（GB）= 参数量（十亿）× 每参数字节数 + KV缓存 + 开销。Q4约0.6字节：7B × 0.6 = 权重4.2 GB，加1-2 GB，约5-6 GB。
+- 权重约为1.75倍：每参数约1.05字节，而Q4约0.6。7B模型在Q4下约4 GB，Q8下约7 GB（不含KV缓存）。
+- 可以。Q4的70B（约42 GB）在中等上下文下可装入两张24 GB显卡，两张RTX 5090（64 GB）则更宽裕。llama.cpp默认按层分配到多张GPU，Ollama在单卡装不下时会分散加载。
+- 4 GB显存即可运行Q4的3B级模型（权重约2 GB）。7-8B模型的实用下限是8 GB。也可以只用CPU和内存运行，但慢得多。
+- 并不完全相同。CPU和GPU共享内存，但macOS要占用一部分。请为macOS预留约8 GB，只把剩余部分算给模型。
+- 权重：Q4约4 GB，Q5约5 GB，Q8约7 GB，FP32约28 GB。另为KV缓存和运行时预留1-2 GB或更多。
+- 可以，用Q4。Ollama中的Llama 3.1 8B为4.9 GB，能为KV缓存和开销留出空间。上下文过长可能把部分层推到CPU，请保持适中。FP16（约16 GB）装不下。
+- Unsloth表中没有13B一行，最接近的是11B（QLoRA约7.5 GB，LoRA 29 GB）和14B（约8.5 GB和33 GB），均为最低值。请多留余量。PromptQuorum未测试这些数值。
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 不行。Mistral Small 3（24B）的Q4下载约14 GB，而Mistral Small 4是大得多的119B MoE模型。6或8 GB显卡请用7-8B模型；运行Mistral Small 3建议16 GB以上。
+- 取决于方法。Unsloth给出的7B模型最低值为：QLoRA（4位）约5 GB，16位LoRA约19 GB。这只是下限，更长序列和更大批次需要更多，完整微调远多于LoRA。
+- 可以，把部分层卸载到系统内存，llama.cpp和Ollama都支持。性能会因留在内存中的层数而明显下降。显存不足8 GB？请看**[各档硬件上最快的模型](/zh/local-llms/fastest-local-llms-low-end-pcs)**。
+- Q8通常几乎无损；Q5和Q4的损失略大，视模型和任务而定。多数任务中Q4在显存与质量之间平衡较好。
+- 显存（GB）= 参数量（十亿）× 每参数字节数 + KV缓存 + 开销。Q4约0.6字节：7B × 0.6 = 权重4.2 GB，加1-2 GB，约5-6 GB。
+- 权重约为1.75倍：每参数约1.05字节，而Q4约0.6。7B模型在Q4下约4 GB，Q8下约7 GB（不含KV缓存）。
+- 可以。Q4的70B（约42 GB）在中等上下文下可装入两张24 GB显卡，两张RTX 5090（64 GB）则更宽裕。llama.cpp默认按层分配到多张GPU，Ollama在单卡装不下时会分散加载。
+- 4 GB显存即可运行Q4的3B级模型（权重约2 GB）。7-8B模型的实用下限是8 GB。也可以只用CPU和内存运行，但慢得多。
+- 并不完全相同。CPU和GPU共享内存，但macOS要占用一部分。请为macOS预留约8 GB，只把剩余部分算给模型。
+- 权重：Q4约4 GB，Q5约5 GB，Q8约7 GB，FP32约28 GB。另为KV缓存和运行时预留1-2 GB或更多。
+- 可以，用Q4。Ollama中的Llama 3.1 8B为4.9 GB，能为KV缓存和开销留出空间。上下文过长可能把部分层推到CPU，请保持适中。FP16（约16 GB）装不下。
+- Unsloth表中没有13B一行，最接近的是11B（QLoRA约7.5 GB，LoRA 29 GB）和14B（约8.5 GB和33 GB），均为最低值。请多留余量。PromptQuorum未测试这些数值。
+- **7B 모델은 Q4(4비트)에서 가중치에 약 4GB VRAM이 필요하고, 13B는 약 8GB, 22B는 약 13GB, 70B는 약 42GB가 필요합니다.** 컨텍스트(KV 캐시)와 시스템용으로 1~2GB를 더하십시오. Q5는 약 15~20%, Q8은 약 75% 더 필요하며, FP32는 Q4의 약 6~7배입니다. 공식: 모델 크기(십억) × 파라미터당 바이트(Q4 약 0.6, Q5 약 0.7, Q8 약 1.05). Q4 수치는 실제 GGUF 파일 3건과 일치하며, 나머지는 계산된 추정치입니다.
+- 실제 GGUF 파일 기준 Q4 VRAM: 7B 약 4GB, 13B 약 8GB, 22B 약 13GB, 70B 약 42GB. 무료 계산기와 Q5·Q8 표, KV 캐시 수치, 계산 공식 제공.
+- 양자화(Q4, Q5, Q8)는 완전 정밀도(FP32) 대비 가중치 메모리를 약 74~85% 절감합니다.
+- 오버헤드(KV 캐시, 런타임, 디스플레이)를 위해 항상 1~2GB를 추가로 확보하십시오.
+- 배치 크기 ≠ 추론당 VRAM. 병렬 요청은 가중치를 공유하지만 요청마다 KV 캐시가 추가됩니다.
+- **MoE 모델**: VRAM은 메모리에 보관해야 하는 가중치에 따라 확장됩니다. 예시: Qwen 3.6 35B-A3B(3B 활성 / 35B 총량)도 Q4에서 약 21GB가 필요하고, Llama 4 Scout(17B 활성 / 109B 총량)는 약 65GB가 필요합니다. 모든 전문가가 상주하기 때문이며, 활성 파라미터는 속도만 높여 줍니다.
+- **MoE 모델(희소형):** 활성 파라미터가 연산을 처리하지만, 모든 전문가는 VRAM에 로드된 상태를 유지해야 합니다. 예시: Llama 4 Scout는 109B의 총 파라미터에서 토큰당 17B가 활성화됩니다. Q4에서도 모든 전문가를 보관하기 위해 약 65GB의 VRAM이 필요하며, Unsloth 저장소의 가장 작은 GGUF(약 32GB)도 24GB VRAM만으로는 들어가지 않습니다. 연산은 저렴하지만, 메모리가 제약 조건입니다.
+- 24 GB 카드 3장 또는 96 GB+ 통합 메모리
+- 수치는 순수 가중치 크기입니다. Q4 수치는 Hugging Face의 실제 GGUF 파일 크기 3건과 일치하며, 다른 양자화 수준과 MoE 행은 계산된 추정치입니다(예: Llama-2-7B Q4_K_M = 4.08 GB, Mistral-Small-24B Q4_K_M = 14.33 GB, Llama-3.3-70B Q4_K_M = 42.52 GB) — 컨텍스트/KV 캐시를 위해 1~2 GB를 추가하십시오. * MoE 행: 총 파라미터 기준으로 계산했습니다(Q4에서 10억당 약 0.6 GB). 모든 전문가가 메모리에 상주하며, 활성 파라
+- Llama 3.2 3B 또는 Phi-3.5-mini(~2GB)
+- 3B급; Q4의 7B(~4GB)는 전부 올라가지 않음
+- Qwen3 4B(~2.5GB); Llama 3.1 8B(~5GB)는 짧은 컨텍스트
+- Llama 3.1 8B 또는 Qwen3 8B(~5GB)
+- Qwen3 14B(~9GB) 또는 Q8의 7~8B
+- gpt-oss:20b(~14GB) 또는 Q4의 22B(~13GB)
+- Qwen3.8 27B(~18GB) 또는 Q4의 32B(~19GB)
+- Q8의 22B(~23GB) 또는 Q5의 32B(~22GB)
+- Q5(~50GB)는 CPU 부분 오프로드 필요
+- Mac Studio M5 Max (128 GB), M5 Ultra (≤512 GB)
+- Ollama 라이브러리의 기본 다운로드 크기입니다. 가중치에 이만큼의 메모리가 필요하고, KV 캐시와 런타임 오버헤드가 추가됩니다.
+- Ollama 레지스트리에서 읽은 크기입니다. 기본 태그는 바뀔 수 있으며 일부는 비전 구성 요소를 포함합니다.
+- 예시: Llama 4 Scout는 109B의 총 파라미터에서 토큰당 17B만 활성화됩니다. 크기 대비 빠르지만, Q4에서 모든 전문가를 보관하기 위해 여전히 약 65 GB의 VRAM이 필요합니다 — 단일 24 GB GPU로는 불가능합니다.
+- 이름만으로는 오해할 수 있습니다. Qwen4-35B-A3B 모델 카드는 35B 파라미터(3B 활성)에 20B n-gram 임베딩과 2B 드래프트 모듈이 추가된다고 명시합니다. 내려받는 파일 크기로 판단하십시오. PromptQuorum은 테스트하지 않았습니다.
+- Q4가 표준입니다. 여유 VRAM이 있고 약간의 품질 향상을 원하시면 Q5와 Q8도 사용 가능합니다.
+- - **KV 캐시**(컨텍스트용 키-값 캐시): 컨텍스트 길이에 따라 늘어납니다. 아래 수치를 보십시오.
+- - **학습 메모리**(파인튜닝 시): 그래디언트와 옵티마이저 상태가 크게 추가됩니다. 추론에는 필요 없습니다.
+- 예: 70B Q4(약 42GB) + KV 캐시(8K에서 약 3GB) + 시스템(1~2GB) = 약 46~47GB.
+- **컨텍스트 길이별 KV 캐시:** 바이트 = 2 × 레이어 × KV 헤드 × 헤드 차원 × 컨텍스트 토큰 × 2(FP16). Llama 3 8B는 8K 토큰에서 약 1GB, 32K에서 4GB이며, Llama 3.3 70B는 8K에서 약 2.7GB, 32K에서 11GB입니다. 다른 아키텍처는 다릅니다.
+- 필요한 컨텍스트를 설정하고(Ollama는 `OLLAMA_CONTEXT_LENGTH`, llama.cpp는 `-c`) `ollama ps`로 로드 상태를 확인하십시오.
+- 70B 모델에는 24GB만 있으면 됩니다. 틀렸습니다. Q4는 약 42GB, Q8은 약 74GB가 필요합니다. 양자화에 따라 다릅니다.
+- 모델 크기와 양자화를 선택하여 VRAM 요구 사항을 추정하십시오. 계산기는 명목 비트 폭(Q4 = 파라미터당 0.5바이트)을 사용하므로 기본 수치가 이 페이지의 실제 파일 수치보다 낮습니다. 25% 안전 마진이 그 차이의 일부를 보완합니다.
+- 불가능합니다. Mistral Small 3(24B)는 Q4 다운로드가 약 14GB이며, Mistral Small 4는 훨씬 큰 119B MoE 모델입니다. 6~8GB 카드에서는 7~8B 모델을 사용하고, Mistral Small 3는 16GB 이상을 준비하십시오.
+- 방식에 따라 다릅니다. Unsloth는 7B 모델 기준 최소치로 QLoRA(4비트) 약 5GB, 16비트 LoRA 약 19GB를 제시합니다. 최소치이므로 긴 시퀀스와 큰 배치에는 더 필요하고, 전체 파인튜닝은 LoRA보다 훨씬 많이 필요합니다.
+- 예, 일부 레이어를 시스템 RAM으로 오프로드할 수 있습니다. llama.cpp와 Ollama가 지원합니다. RAM에 남는 레이어 수에 따라 성능이 크게 저하될 수 있습니다. VRAM이 8GB 미만이십니까? **[하드웨어 등급별로 가장 빠른 모델](/ko/local-llms/fastest-local-llms-low-end-pcs)**을 확인하십시오.
+- VRAM (GB) = 파라미터(십억) × 파라미터당 바이트 + KV 캐시 + 오버헤드. Q4는 약 0.6바이트를 사용하십시오: 7B × 0.6 = 4.2GB 가중치에 1~2GB를 더해 약 5~6GB입니다.
+- 가중치 기준 약 1.75배입니다. 파라미터당 0.6바이트 대신 약 1.05바이트입니다. 7B 모델은 KV 캐시 전 기준 Q4에서 약 4GB, Q8에서 약 7GB입니다.
+- 예. Q4의 70B(약 42GB)는 보통 컨텍스트라면 24GB 카드 2장에, 또는 RTX 5090 2장(64GB)에 더 여유 있게 들어갑니다. llama.cpp는 기본적으로 레이어를 GPU에 분할하며, Ollama는 한 장에 안 들어가면 여러 GPU에 분산합니다.
+- 로컬 LLM 실행에 필요한 최소 VRAM은 얼마입니까?
+- 4GB면 Q4의 3B급 모델을 실행할 수 있습니다. 7~8B 모델은 8GB가 실질적 최소치입니다. CPU와 RAM만으로도 가능하지만 훨씬 느립니다.
+- Apple Silicon 통합 메모리는 VRAM과 같습니까?
+- 완전히 같지는 않습니다. CPU와 GPU가 메모리를 공유하지만 macOS도 일부를 사용합니다. macOS용으로 약 8GB를 남기고 나머지만 모델에 계산하십시오.
+- 7B 모델은 양자화 수준별로 VRAM이 얼마나 필요합니까?
+- 가중치 기준 Q4 약 4GB, Q5 5GB, Q8 7GB, FP32 28GB입니다. KV 캐시와 런타임용으로 1~2GB 이상을 더하십시오.
+- 8GB VRAM에서 8B 모델을 실행할 수 있습니까?
+- 네, Q4에서 가능합니다. Ollama의 Llama 3.1 8B는 4.9GB라 KV 캐시와 오버헤드 여유가 있습니다. 컨텍스트가 길면 일부 레이어가 CPU로 넘어갈 수 있으니 적당히 유지하십시오. FP16(약 16GB)은 들어가지 않습니다.
+- 13B 모델을 파인튜닝하려면 VRAM이 얼마나 필요합니까?
+- Unsloth 표에는 13B 행이 없습니다. 가장 가까운 11B(QLoRA 약 7.5GB, LoRA 29GB)와 14B(약 8.5GB, 33GB)가 최소치로 제시됩니다. 여유를 더 두십시오. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- [Ollama model library](https://ollama.com/library)
+- [Unsloth: VRAM requirements for fine-tuning](https://unsloth.ai/docs/get-started/fine-tuning-for-beginners/unsloth-requirements)
+- [Apple: Mac Studio tech specs](https://support.apple.com/en-us/128107)
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 불가능합니다. Mistral Small 3(24B)는 Q4 다운로드가 약 14GB이며, Mistral Small 4는 훨씬 큰 119B MoE 모델입니다. 6~8GB 카드에서는 7~8B 모델을 사용하고, Mistral Small 3는 16GB 이상을 준비하십시오.
+- 방식에 따라 다릅니다. Unsloth는 7B 모델 기준 최소치로 QLoRA(4비트) 약 5GB, 16비트 LoRA 약 19GB를 제시합니다. 최소치이므로 긴 시퀀스와 큰 배치에는 더 필요하고, 전체 파인튜닝은 LoRA보다 훨씬 많이 필요합니다.
+- 예, 일부 레이어를 시스템 RAM으로 오프로드할 수 있습니다. llama.cpp와 Ollama가 지원합니다. RAM에 남는 레이어 수에 따라 성능이 크게 저하될 수 있습니다. VRAM이 8GB 미만이십니까? **[하드웨어 등급별로 가장 빠른 모델](/ko/local-llms/fastest-local-llms-low-end-pcs)**을 확인하십시오.
+- VRAM (GB) = 파라미터(십억) × 파라미터당 바이트 + KV 캐시 + 오버헤드. Q4는 약 0.6바이트를 사용하십시오: 7B × 0.6 = 4.2GB 가중치에 1~2GB를 더해 약 5~6GB입니다.
+- 가중치 기준 약 1.75배입니다. 파라미터당 0.6바이트 대신 약 1.05바이트입니다. 7B 모델은 KV 캐시 전 기준 Q4에서 약 4GB, Q8에서 약 7GB입니다.
+- 예. Q4의 70B(약 42GB)는 보통 컨텍스트라면 24GB 카드 2장에, 또는 RTX 5090 2장(64GB)에 더 여유 있게 들어갑니다. llama.cpp는 기본적으로 레이어를 GPU에 분할하며, Ollama는 한 장에 안 들어가면 여러 GPU에 분산합니다.
+- 로컬 LLM 실행에 필요한 최소 VRAM은 얼마입니까?
+- 4GB면 Q4의 3B급 모델을 실행할 수 있습니다. 7~8B 모델은 8GB가 실질적 최소치입니다. CPU와 RAM만으로도 가능하지만 훨씬 느립니다.
+- Apple Silicon 통합 메모리는 VRAM과 같습니까?
+- 완전히 같지는 않습니다. CPU와 GPU가 메모리를 공유하지만 macOS도 일부를 사용합니다. macOS용으로 약 8GB를 남기고 나머지만 모델에 계산하십시오.
+- 7B 모델은 양자화 수준별로 VRAM이 얼마나 필요합니까?
+- 가중치 기준 Q4 약 4GB, Q5 5GB, Q8 7GB, FP32 28GB입니다. KV 캐시와 런타임용으로 1~2GB 이상을 더하십시오.
+- 8GB VRAM에서 8B 모델을 실행할 수 있습니까?
+- 네, Q4에서 가능합니다. Ollama의 Llama 3.1 8B는 4.9GB라 KV 캐시와 오버헤드 여유가 있습니다. 컨텍스트가 길면 일부 레이어가 CPU로 넘어갈 수 있으니 적당히 유지하십시오. FP16(약 16GB)은 들어가지 않습니다.
+- 13B 모델을 파인튜닝하려면 VRAM이 얼마나 필요합니까?
+- Unsloth 표에는 13B 행이 없습니다. 가장 가까운 11B(QLoRA 약 7.5GB, LoRA 29GB)와 14B(약 8.5GB, 33GB)가 최소치로 제시됩니다. 여유를 더 두십시오. PromptQuorum은 이 수치를 테스트하지 않았습니다.

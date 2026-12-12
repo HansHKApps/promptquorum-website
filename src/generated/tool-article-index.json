@@ -51,6 +51,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "how-much-vram-local-llm",
+        "title": "How Much VRAM for Local LLM? 7B to 70B Charts (2026)",
+        "url": "/local-llms/how-much-vram-local-llm",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "how-to-install-lm-studio",
         "title": "Install LM Studio: GUI Setup for macOS, Windows & Linux",
         "url": "/local-llms/how-to-install-lm-studio",
@@ -70,14 +78,6 @@
         "slug": "local-llm-limitations",
         "title": "Local LLM vs Cloud API: When to Use Each (2026 Trade-offs)",
         "url": "/local-llms/local-llm-limitations",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-model-updates-2026",
-        "title": "Local LLM Model Updates 2026: Every Major Open-Weight Release This Year",
-        "url": "/local-llms/local-llm-model-updates-2026",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -100,6 +100,14 @@
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "what-are-local-llms",
+        "title": "What Is Local AI? How Local LLMs Run AI Models on Your Own Hardware",
+        "url": "/local-llms/what-are-local-llms",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mobile-llm-models-phi4-gemma-smollm",
-        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
-        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 214,
+    "totalCount": 215,
     "capped": true
   },
   "vLLM": {
@@ -202,6 +202,14 @@
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "nanobot-review",
+        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
+        "url": "/power-local-llm/nanobot-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
@@ -242,14 +250,6 @@
         "slug": "llamacpp-vs-ollama-vs-vllm",
         "title": "llama.cpp vs Ollama vs vLLM 2026: Speed, Setup and GPUs",
         "url": "/local-llms/llamacpp-vs-ollama-vs-vllm",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-developer-stack",
-        "title": "Local LLM Developer Stack: Ollama, vLLM, llama.cpp and Continue",
-        "url": "/local-llms/local-llm-developer-stack",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -916,6 +916,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "what-are-local-llms",
+        "title": "What Is Local AI? How Local LLMs Run AI Models on Your Own Hardware",
+        "url": "/local-llms/what-are-local-llms",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "agnai-review",
         "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
@@ -936,14 +944,6 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-mac",
-        "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
-        "url": "/power-local-llm/best-local-llm-apps-mac",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -1625,17 +1625,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
+        "slug": "nanobot-review",
+        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
+        "url": "/power-local-llm/nanobot-review",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "nanobot-review",
-        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-        "url": "/power-local-llm/nanobot-review",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -4395,6 +4395,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nanobot-review",
+        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
+        "url": "/power-local-llm/nanobot-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dspy-review",
         "title": "DSPy Review: Features, Optimizers, Alternatives",
         "url": "/power-local-llm/dspy-review",
@@ -4414,14 +4422,6 @@
         "slug": "mission-control-review",
         "title": "Mission Control Review: A Self-Hosted Control Plane for AI Agents",
         "url": "/power-local-llm/mission-control-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nanobot-review",
-        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-        "url": "/power-local-llm/nanobot-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -10014,7 +10014,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "LLaMA-Factory": {
@@ -10154,7 +10154,7 @@
         "slug": "nanobot-review",
         "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
         "url": "/power-local-llm/nanobot-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -10721,6 +10721,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "argos-translate-review",
+        "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
+        "url": "/power-local-llm/argos-translate-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -10772,14 +10780,6 @@
         "slug": "kai-9000-review",
         "title": "Kai 9000 Review: Free Open-Source AI Assistant, Cloud or On-Device",
         "url": "/power-local-llm/kai-9000-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "khoj-ai-second-brain-review",
-        "title": "Khoj Review: Self-Hosted AI Second Brain, No Cloud Left",
-        "url": "/power-local-llm/khoj-ai-second-brain-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -12198,6 +12198,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "what-are-local-llms",
+        "title": "What Is Local AI? How Local LLMs Run AI Models on Your Own Hardware",
+        "url": "/local-llms/what-are-local-llms",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
@@ -12242,14 +12250,6 @@
         "slug": "anythingllm-vs-privategpt-vs-openwebui-rag",
         "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG in 2026",
         "url": "/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chat-with-1000-pdfs-locally",
-        "title": "Chat With 1000+ PDFs Locally: Scaling RAG Beyond Toy Examples",
-        "url": "/power-local-llm/chat-with-1000-pdfs-locally",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -13602,8 +13602,8 @@
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
-        "dateModified": "2026-11-13",
-        "tier": "mentioned"
+        "dateModified": "2026-12-12",
+        "tier": "about"
       },
       {
         "cluster": "power-local-llm",
@@ -14888,6 +14888,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "local-llms",
+        "slug": "what-are-local-llms",
+        "title": "What Is Local AI? How Local LLMs Run AI Models on Your Own Hardware",
+        "url": "/local-llms/what-are-local-llms",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "agnai-review",
         "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
@@ -14908,14 +14916,6 @@
         "slug": "best-local-ai-app-low-end-pc",
         "title": "Best Local AI Apps for Low-End PCs in 2026 (8GB RAM, No GPU)",
         "url": "/power-local-llm/best-local-ai-app-low-end-pc",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
@@ -16601,6 +16601,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "argos-translate-review",
+        "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
+        "url": "/power-local-llm/argos-translate-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -16613,14 +16621,6 @@
         "title": "LibreTranslate Review: Free Self-Hosted Translation API and Web Interface",
         "url": "/power-local-llm/libretranslate-review",
         "dateModified": "2026-11-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "argos-translate-review",
-        "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
-        "url": "/power-local-llm/argos-translate-review",
-        "dateModified": "2026-11-13",
         "tier": "mentioned"
       }
     ],
@@ -17388,7 +17388,7 @@
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -18320,6 +18320,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "how-much-vram-local-llm",
+        "title": "How Much VRAM for Local LLM? 7B to 70B Charts (2026)",
+        "url": "/local-llms/how-much-vram-local-llm",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-rag-for-private-business-data",
         "title": "Local RAG for Business Data: A GDPR Guide for Sensitive Documents (2026)",
@@ -18333,14 +18341,6 @@
         "title": "Best Workstation Build for Local AI (2026): Three Budget Tiers",
         "url": "/power-local-llm/best-workstation-build-local-ai-2026",
         "dateModified": "2026-11-27",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "how-much-vram-local-llm",
-        "title": "How Much VRAM for Local LLM? 7B to 70B Charts (2026)",
-        "url": "/local-llms/how-much-vram-local-llm",
-        "dateModified": "2026-11-22",
         "tier": "mentioned"
       },
       {

@@ -5,8 +5,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliatePage: true,
@@ -19,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'The Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, up to 96 GB DDR5, OCuLink eGPU) is the expandable mini PC for Home Assistant and local AI. This review covers verified specifications sourced from the official Minisforum product page, current pricing, configuration options, and honest performance expectations so you can decide if it is worth the step-up from a Beelink SER8.',
     metaDescription:
-      'Official UM890 Pro specs & price: Ryzen 9 8945HS, Radeon 780M, 32GB/64GB/96GB configs, OCuLink eGPU, dual 2.5GbE. Runs Home Assistant + 7B local LLM.',
+      'Official UM890 Pro specs & price: Ryzen 9 8945HS, Radeon 780M, up to 96 GB DDR5, OCuLink eGPU, dual 2.5GbE. Runs Home Assistant + 7B local LLM.',
     twitterDescription:
       'Minisforum UM890 Pro (2026): Ryzen 9 8945HS, Radeon 780M, up to 96 GB DDR5, OCuLink for an external GPU, dual 2.5GbE. The expandable local-AI home server — here is the breakdown.',
     readTime: '7 min read',
@@ -34,12 +35,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs mini pc oculink',
     ],
     leadAnswerBlock:
-      '**The Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, up to 96 GB DDR5) runs Home Assistant plus a 7B local LLM like a Beelink SER8 but adds dual 2.5GbE, Wi-Fi 6E, and an OCuLink port for an external GPU — from $439.90 barebones to $823.90 with 32 GB and 1 TB (official store list price, checked 2026-10-25; sold out on the official page at that check).** Buy it if you want an expandable home server with a real path to faster large-model inference.',
+      '**The Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, up to 96 GB DDR5) runs Home Assistant plus a 7B local LLM like a Beelink SER8 but adds dual 2.5GbE, Wi-Fi 6E, and an OCuLink port for an external GPU — from $439.90 barebones to $823.90 with 32 GB and 1 TB (official store list price; sold out on the official page on 12 December 2026).** Buy it if you want an expandable home server with a real path to faster large-model inference.',
     quickAnswerTop: {
       en: {
         question: 'Is the Minisforum UM890 Pro good for local AI and Home Assistant?',
         answer:
-          'Yes — it is the expandable step-up pick. The Ryzen 9 8945HS (8 cores/16 threads), Radeon 780M iGPU, and up to 96 GB of DDR5 run Home Assistant, Ollama, Whisper, and Frigate together; a 7B model is comfortable and 13B–14B fits with more RAM. Its differentiators are dual 2.5GbE, Wi-Fi 6E, and an OCuLink port that connects an external GPU for genuinely fast large-model inference. Official store list prices run from $439.90 barebones to $823.90 with 32 GB and 1 TB (checked 2026-10-25; sold out on the official page at that check). The Beelink SER8 is listed at $799 for 24 GB and 1 TB, so the configurations differ, but the UM890 Pro adds real expansion.',
+          'Yes — it is the expandable step-up pick. The Ryzen 9 8945HS (8 cores/16 threads), Radeon 780M iGPU, and up to 96 GB of DDR5 run Home Assistant, Ollama, Whisper, and Frigate together; a 7B model is comfortable and 13B–14B fits with more RAM. Its differentiators are dual 2.5GbE, Wi-Fi 6E, and an OCuLink port that connects an external GPU for genuinely fast large-model inference. Official store list prices run from $439.90 barebones to $823.90 with 32 GB and 1 TB (sold out on the official page on 12 December 2026). The Beelink SER8 is listed at $799 for 24 GB and 1 TB, so the configurations differ, but the UM890 Pro adds real expansion.',
         bullets: [
           'CPU: Ryzen 9 8945HS — 8 cores / 16 threads, Radeon 780M (12 CU, RDNA 3)',
           'RAM: DDR5-5600 dual channel, two user-upgradeable SO-DIMMs, up to 96 GB',
@@ -47,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Networking/expansion: dual 2.5GbE, Wi-Fi 6E, 2× USB4, OCuLink eGPU port',
           'Official store list price: $439.90 barebones / $823.90 with 32 GB + 1 TB (sold out at last check) — expandable step-up',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -84,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The OCuLink eGPU port is worth the extra cost over a Beelink SER8',
           '**Skip the UM890 Pro if:**',
           'You only run a 7B model and never plan an external GPU — a Beelink SER8 saves money for the same iGPU performance',
-          'You need a truly compact box — the 67 mm height is bulkier than most mini PCs',
+          'You need a truly compact box — the 61 mm height is bulkier than most mini PCs',
           'Your network is already maxed out — a single 1GbE or 2.5GbE link is enough',
           'You are budget-constrained — the SER8 and smaller N150 boxes cost less',
         ],
@@ -102,14 +103,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Differentiators vs a [Beelink SER8](/smart-home/beelink-ser8-local-ai-review): dual 2.5GbE, Wi-Fi 6E, and an OCuLink eGPU port',
           'OCuLink gives a real path to fast large-model inference with an external GPU',
           'Official store list price from $439.90 barebones to $823.90 with 32 GB + 1 TB — the expandable step-up',
-          'Made in China — factor 2026 US/EU import measures into landed cost (see trade note)',
+          'Made in China — import duties and local taxes can change the landed cost',
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict — Who Should Buy It',
         content:
-          '**Buy the Minisforum UM890 Pro if you want a SER8-class local-AI box with room to grow — more RAM headroom, dual 2.5GbE, and an OCuLink port for an external GPU.** For a 7B model on Home Assistant it performs like a Beelink SER8; the reason to pay a little more is expansion. If you never plan to add a GPU or a second network link, the SER8 saves money for similar day-to-day performance.\n\nIts single strongest use case is an **expandable home server** — start with the iGPU, and add an OCuLink external GPU later when you want fast 13B–30B inference. The barebones SKU also lets you supply your own RAM and SSD.',
+          '**Buy the Minisforum UM890 Pro if you want a SER8-class local-AI box with room to grow — dual 2.5GbE, and an OCuLink port for an external GPU.** For a 7B model on Home Assistant it performs like a Beelink SER8; the reason to pay a little more is expansion. If you never plan to add a GPU or a second network link, the SER8 saves money for similar day-to-day performance.\n\nIts single strongest use case is an **expandable home server** — start with the iGPU, and add an OCuLink external GPU later when you want fast 13B–30B inference. The barebones SKU also lets you supply your own RAM and SSD.',
         affiliateLinks: [
           { label: 'Check current price — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -118,9 +119,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Specifications',
         content:
-          '**All specs below were verified against Minisforum and independent review sources in August 2026.** The RAM ceiling is 96 GB on the official page (some retailers still list 64 GB). It ships barebones or pre-built by SKU.',
+          '**Specifications are checked against the official Minisforum product page and independent reviews; PromptQuorum has not tested this unit.** The official page lists up to 96 GB of RAM. It is sold barebones or pre-built, depending on the SKU.',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro vs Beelink SER8 spec comparison: same Ryzen 8945HS/8845HS + Radeon 780M 12 CU tier, but the UM890 Pro adds a 96 GB RAM ceiling, dual 2.5GbE, Wi-Fi 6E, and an OCuLink PCIe 4.0 x4 eGPU port.',
+        imageCaption: 'UM890 Pro vs Beelink SER8: the same Radeon 780M class; the UM890 Pro adds dual 2.5GbE, Wi-Fi 6E and an OCuLink PCIe 4.0 x4 eGPU port that uses one M.2 slot.',
         columns: ['Spec', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { Spec: 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -128,17 +129,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spec: 'iGPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU, RDNA 3' },
           { Spec: 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI, 16 TOPS (39 TOPS platform total)' },
           { Spec: 'RAM', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 dual channel; 2 SO-DIMM slots; up to 96 GB (user-upgradeable)' },
-          { Spec: 'Storage', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0; up to 8 TB' },
+          { 'Spec': 'Storage', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0 (1 if OCuLink is used); up to 8 TB' },
           { Spec: 'Ports', 'Minisforum UM890 Pro (8945HS)': '2× USB4 (40 Gbps, 100 W PD-in), 4× USB-A 10 Gbps, HDMI 2.1, DP 1.4, OCuLink (PCIe 4.0 ×4), 3.5 mm' },
           { Spec: 'Networking', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE, Wi-Fi 6E, Bluetooth 5.3' },
-          { Spec: 'TDP', 'Minisforum UM890 Pro (8945HS)': '45 W base, configurable to ~70 W' },
-          { Spec: 'Dimensions', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { Spec: 'OS', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro on pre-built SKUs (Linux/Proxmox supported)' },
+          { 'Spec': 'TDP', 'Minisforum UM890 Pro (8945HS)': '54 W sustained; up to 70 W in BIOS performance mode' },
+          { 'Spec': 'Dimensions', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { 'Spec': 'Power at the wall (third-party)', 'Minisforum UM890 Pro (8945HS)': 'Idle ~7–14 W; load ~80–96 W' },
+          { 'Spec': 'Noise (Notebookcheck)', 'Minisforum UM890 Pro (8945HS)': '~27 dB(A) idle; ~34 dB(A) load, balanced' },
+          { Spec: 'OS', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro on pre-built SKUs' },
           { Spec: 'Price (indicative)', 'Minisforum UM890 Pro (8945HS)': 'Official list: $439.90 barebone / $823.90 (32 GB+1 TB) / $999.90 (64 GB+1 TB); sold out at last check' },
         ],
         items: [
           'The OCuLink port (PCIe 4.0 ×4, ~64 Gbps) connects an external GPU dock — a faster path than USB4/Thunderbolt for a discrete GPU.',
-          'Two user-upgradeable SO-DIMM slots and two M.2 slots make it easy to expand RAM and storage.',
+          'Two SO-DIMM and two M.2 2280 slots make upgrades easy, but the OCuLink adapter occupies one M.2 slot: with an external GPU, one SSD slot remains.',
         ],
       },
       whichConfig: {
@@ -174,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Estimated from specs, not measured.** All RAM/model combinations assume Ollama with Q4_K_M quantization.',
-          'Prices move week to week; check the retailer before buying. The figures are official store list prices (checked 2026-10-25); a 96 GB + 2 TB SKU is not on the official page, so check the current listing.',
+          'Check the retailer before buying. A 96 GB + 2 TB SKU is not on the official page, so check current third-party listings.',
           'SSD speed matters less for local LLMs than for OS boot; a SATA SSD works fine, NVMe is better.',
         ],
         affiliateLinks: [
@@ -187,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**On the iGPU the UM890 Pro comfortably runs a 7B model and fits 13B–14B with more RAM; its real advantage is the OCuLink port, which connects an external GPU for genuinely fast large-model inference — all figures estimated from the verified hardware, not a measured benchmark.** Without an external GPU, large models are limited by memory bandwidth like any shared-memory box.',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Local LLM fit by RAM tier on the UM890 Pro Radeon 780M iGPU: 32 GB runs a 7B model comfortably, 64–96 GB adds 13B–14B comfortably plus a 30B model at low throughput, and an OCuLink external GPU removes the RAM/iGPU ceiling for fast 13B–30B+ inference.',
+        imageCaption: 'Estimated local LLM fit by RAM tier on the UM890 Pro Radeon 780M iGPU: 32 GB runs a 7B model, 64–96 GB adds 13B–14B and a slow 30B model; with an external GPU over OCuLink, the card\'s VRAM sets the limit.',
         items: [
           'With 32 GB, a 7B model is comfortable; 64–96 GB opens 13B–14B comfortably and a 30B model at low throughput.',
           'OCuLink adds an external desktop GPU for large-model speed the iGPU cannot reach — a differentiator over USB4-only boxes.',
@@ -214,13 +217,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Feature: 'Max RAM',
             'UM890 Pro': '96 GB (upgradeable SO-DIMM)',
-            SER8: '64 GB (upgradeable SO-DIMM)',
-            Winner: 'UM890 Pro',
+            SER8: 'SKUs to 64 GB; spec sheet: 256 GB',
+            Winner: 'No clear winner',
           },
           {
             Feature: 'Networking',
             'UM890 Pro': 'Dual 2.5GbE, Wi-Fi 6E',
-            SER8: 'Single 2.5GbE, Wi-Fi 6E',
+            SER8: 'Single 2.5GbE, Wi-Fi 6',
             Winner: 'UM890 Pro (dual LAN)',
           },
           {
@@ -249,7 +252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Estimated from specs, not measured.** Real-world performance on 7B models is virtually identical on the iGPU.',
+          '**Estimated from specs, not measured.** Performance on 7B models should be very similar on the iGPU.',
           'Prices move week to week — check both retailers before deciding. The official Beelink store lists the SER8 at $799 for 24 GB + 1 TB; no 32 GB configuration was verified there.',
           'See the full [Beelink SER8 review](/smart-home/beelink-ser8-local-ai-review) for details.',
         ],
@@ -263,8 +266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'This review is built on verified specs and educated estimates — not independent testing or PromptQuorum-measured benchmarks.',
         items: [
           '**Verified (against specs and independent sources):** CPU/GPU/RAM architecture, storage, OCuLink, networking, ports, power base spec',
-          '**Estimated from hardware (not independently measured on this unit):** Local LLM suitability (7B/13B-14B fit), typical throughput ~8–18 tok/sec (7B Q4_K_M from third-party Vulkan reports), sustained power draw 50–65 W iGPU-only, thermal and noise behavior',
-          '**Not independently tested:** Real-world token/sec on this specific unit, sustained 24/7 reliability, thermal throttling under very high loads, actual OCuLink eGPU performance (no user test data available)',
+          '**Estimated from hardware or reported by others (not measured by PromptQuorum):** local LLM fit (7B and 13B–14B) is estimated; we give no tokens-per-second figure; power and noise figures come from third-party reviews',
+          '**Not independently tested:** Real-world token/sec on this specific unit, sustained 24/7 reliability, thermal throttling under very high loads, actual OCuLink eGPU performance (third-party tests exist, for example at Notebookcheck)',
         ],
       },
       prosCons: {
@@ -280,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Barebones SKU lets you supply your own RAM and SSD',
           '**Cons**',
           'Costs more than a Beelink SER8 for similar iGPU-only performance',
-          'Larger chassis (67 mm tall) than most boxes here',
+          'Larger chassis (61 mm tall) than most boxes here',
           'An external GPU means extra cost, space, and noise — not truly "mini" once added',
           'The NPU does not accelerate local LLMs',
         ],
@@ -290,8 +293,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should NOT Buy the UM890 Pro',
         content: 'A useful companion to the "Buy if" section — honest reasons to pick something else.',
         items: [
-          'You are running only a 5B or 7B model and do not plan to expand — a Beelink SER8 or budget N150 box is cheaper and takes up less space. You will not use the extra RAM, networking, or OCuLink, so there is no reason to pay a premium.',
-          'You have a hard physical space constraint (desk, shelf, closet) — the 67 mm height and metal chassis make it larger than pill-shaped mini PCs. If 50 mm or less is a hard requirement, look at Beelink EQ or GMKtec G3 Plus.',
+          'You are running only a 5B or 7B model and do not plan to expand — a Beelink SER8 or budget N150 box is cheaper and takes up less space. You will not use the extra networking or OCuLink, so there is no reason to pay a premium.',
+          'You have a hard physical space constraint (desk, shelf, closet) — the 61 mm height and metal chassis make it larger than pill-shaped mini PCs. If 50 mm or less is a hard requirement, look at Beelink EQ or GMKtec G3 Plus.',
           'You need true fanless or ultra-quiet operation — the UM890 Pro has a small active fan. It is not loud, but it does spin under load. Fanless is not an option with this thermal envelope.',
           'You want maximum on-board storage — two M.2 slots (8 TB max) are enough for Home Assistant + models, but if you need petabyte-scale local storage, use a NAS and run services on the UM890 via network.',
           'Your router does not support 2.5GbE — a single Gigabit link will work fine for Home Assistant and LLMs, so the dual 2.5GbE is a nice-to-have, not a must-have. If networking is the deciding factor, a cheaper box will do.',
@@ -301,11 +304,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'Pricing & Availability (2026)',
         content:
-          '**Prices move week to week. Check the live price at the retailer before buying.** The figures below are official store list prices (US, checked 2026-10-25) and may not include import tariffs or local taxes.',
+          '**Check the live price at the retailer before buying.** Minisforum\'s US page showed $439.90 on 12 December 2026 (barebones); the configured prices below were recorded on 25 October 2026. Tariffs and local taxes may be extra.',
         items: [
-          'Official list prices range from $439.90 barebones to $999.90 for a 64GB+1TB SKU ($823.90 for 32GB+1TB). Exact cost depends on retailer, country, and current tariff pass-through.',
-          'Made in China: US Section 301 tariffs (consumer electronics), EU low-value parcel fee (August 2026 onwards), and similar measures in other regions affect landed cost.',
-          'Availability varies: at the last check (2026-10-25) the official product page showed every configuration as sold out; third-party retailer prices and stock were not verified.',
+          'Official store list prices: $439.90 barebones, $823.90 with 32 GB + 1 TB and $999.90 with 64 GB + 1 TB (US).',
+          'Import duties, tariffs and local taxes depend on your country and on where the seller ships from, so they can change the landed cost.',
+          'On 12 December 2026 the official product page showed every variant as sold out; third-party prices and stock were not verified.',
           'No affiliate program: this review does not earn a commission. The CTA links to Minisforum for price transparency.',
         ],
       },
@@ -313,12 +316,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'where-to-buy',
         title: 'Where to Buy',
         content:
-          '**Check the current price at Minisforum.com — prices change frequently and depend on your region and import tariffs.** Stock availability also fluctuates; as of the last check (2026-10-25), the official Minisforum product page listed every configuration as sold out, so budget extra time or check third-party resellers (whose prices and stock were not verified here) if you need one now.',
+          '**Check the current price at Minisforum.com.** On 12 December 2026 the official product page listed every variant as sold out, so allow extra time or check third-party resellers (their prices and stock were not verified here).',
         items: [
           'Barebones ($439.90 official list price) is cheaper if you already have DDR5 SO-DIMMs and an NVMe SSD.',
           '32GB+1TB ($823.90 official list price) is the entry-level configured option; ready to run Home Assistant and a 7B model out of the box.',
           '64GB+1TB ($999.90 official list price) gives more model headroom; a 96GB+2TB SKU was not on the official page at the last check, so check the current listing.',
-          'The official Minisforum page showed all SKUs sold out (checked 2026-10-25) — third-party retailers such as Amazon or Newegg may list the same configurations at different prices, which were not verified here, so compare before buying.',
+          'The official Minisforum page showed all variants sold out on 12 December 2026. Amazon, Newegg or other sellers may list the same configurations at different prices, which were not verified here.',
           'See the [Pricing & Availability section](#trade-note) for tariff context and regional differences.',
         ],
         affiliateLinks: [
@@ -344,16 +347,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Can the Minisforum UM890 Pro run local LLMs?', a: 'Yes. On its Radeon 780M iGPU it comfortably runs a 7B model on Ollama and fits 13B–14B with more RAM. With an external GPU over OCuLink it runs large models much faster. These figures are estimated from its verified hardware, not a fixed benchmark.' },
           { q: 'How big a model fits in its RAM?', a: 'With 32 GB, a 7B model is comfortable. Upgrading to 64–96 GB fits 13B–14B comfortably and a 30B model at low throughput on the iGPU. For fast large-model inference, add a GPU through the OCuLink port.' },
           { q: 'What is the OCuLink port for?', a: 'OCuLink is a PCIe 4.0 ×4 connector (about 64 Gbps) that links an external GPU dock. It is faster than USB4/Thunderbolt for a discrete GPU, giving the UM890 Pro a real upgrade path to fast large-model inference — the main reason to choose it over a Beelink SER8.' },
-          { q: 'Is the UM890 Pro good for Home Assistant and always-on use?', a: 'Yes. It runs Home Assistant, Ollama, Whisper, and Frigate together, and its dual 2.5GbE and Wi-Fi 6E make it a well-connected home server. Base draw is 45 W, configurable up to about 70 W.' },
-          { q: 'Is the RAM upgradeable?', a: 'Yes. The UM890 Pro uses two user-upgradeable DDR5 SO-DIMM slots and supports up to 96 GB (some retailers list 64 GB). It also has two M.2 slots for storage.' },
-          { q: 'How much power does the UM890 Pro use?', a: 'It runs at 45 W base and up to about 70 W under load in performance mode, with much less at idle. Adding an external GPU over OCuLink increases total draw substantially.' },
-          { q: 'UM890 Pro or Beelink SER8?', a: 'Day to day they perform alike on a 7B model. Choose the UM890 Pro for its OCuLink eGPU path, dual 2.5GbE, Wi-Fi 6E, and 96 GB RAM ceiling; choose the SER8 to save money if you do not need that expansion.' },
-          { q: 'Where is the Minisforum UM890 Pro made, and does that affect price?', a: 'It is manufactured in China. In 2026 US import measures (Section 301 tariffs, the end of the sub-$800 de minimis exemption) and the EU removal of the €150 low-value parcel exemption can affect landed cost, so check the current retailer price rather than relying on a fixed number.' },
+          { q: 'Is the UM890 Pro good for Home Assistant and always-on use?', a: 'Yes. It runs Home Assistant, Ollama, Whisper, and Frigate together, and its dual 2.5GbE and Wi-Fi 6E make it a well-connected home server. Third-party tests measured about 7–14 W at idle.' },
+          { q: 'Is the RAM upgradeable?', a: 'Yes. The UM890 Pro uses two DDR5 SO-DIMM slots and supports up to 96 GB. It has two M.2 slots for storage, one of which the OCuLink adapter uses if you connect an external GPU.' },
+          { q: 'How much power does the UM890 Pro use?', a: 'Third-party tests measured about 7–14 W at idle and about 80–96 W under load at the wall. The processor runs at 54 W sustained, or up to 70 W in BIOS performance mode. An external GPU adds its own power draw.' },
+          { q: 'UM890 Pro or Beelink SER8?', a: 'Day to day they should perform alike on a 7B model. Choose the UM890 Pro for its OCuLink eGPU port, dual 2.5GbE and Wi-Fi 6E; choose the SER8 if you do not need that expansion.' },
+          { q: 'Where is the Minisforum UM890 Pro made, and does that affect price?', a: 'It is manufactured in China. Import duties, tariffs and local taxes depend on your country and on where the seller ships from, so check the checkout total rather than relying on a fixed number.' },
           { q: 'Is 32 GB enough, or should I go for 64 GB?', a: 'For a single 7B model, 32 GB is comfortable. If you want to run multiple models, a second app alongside LLMs (like Frigate), or prepare for 13B–14B models, go to 64 GB. The mid-tier provides more room without the cost of 96 GB.' },
           { q: 'Is the barebones SKU worth buying?', a: 'Yes, if you already own DDR5 SO-DIMMs and an NVMe SSD (from a prior upgrade or laptop purchase). Barebones lists at $439.90 versus $823.90 for the 32 GB + 1 TB SKU (official store list prices), before you add RAM and an SSD, but requires you to assemble and test it. If you do not have spare RAM/SSD, the pre-configured options are simpler.' },
-          { q: 'Can I add an NVIDIA GPU via the OCuLink port?', a: 'Yes. OCuLink (PCIe 4.0 x4) supports external GPU docks that can hold an NVIDIA RTX or similar card. You will need an OCuLink dock (e.g., Sonnet eGPU), which adds $150–400. This is the UM890 Pro\'s main upgrade path for genuinely fast 13B–30B inference.' },
-          { q: 'Is it good for 24/7 operation?', a: 'Yes, the 45 W base draw and efficient Ryzen 8945HS make it suitable for always-on Home Assistant and LLM use. It is not completely silent (small fan under load), but it is quieter than a desktop. No long-term durability testing has been done by us.' },
-          { q: 'What is the difference between the Ryzen 8945HS and 8845HS (vs Beelink SER8)?', a: 'The 8945HS is slightly newer and has a 200 MHz higher base clock than the 8845HS, but real-world performance for LLMs is nearly identical. Both have the same Radeon 780M iGPU.' },
+          { q: 'Can I add an NVIDIA GPU via the OCuLink port?', a: 'Yes. OCuLink (PCIe 4.0 x4) supports external GPU docks that hold a desktop card such as an NVIDIA RTX. Minisforum listed its DEG1 dock at $109.90 on 12 December 2026; the graphics card and power supply are extra.' },
+          { q: 'Is it good for 24/7 operation?', a: 'It is designed for it: third-party tests measured low idle power and quiet operation in balanced mode. It has a fan, so it is not silent. PromptQuorum has not done long-term durability testing.' },
+          { q: 'What is the difference between the Ryzen 8945HS and 8845HS (vs Beelink SER8)?', a: 'The 8945HS has a 200 MHz higher base clock and a 100 MHz higher boost clock than the 8845HS. Both have the same Radeon 780M iGPU, so local LLM performance should be very close.' },
+          { q: 'Does OCuLink take away an SSD slot?', a: 'Yes. The OCuLink port is fed by an adapter in one of the two M.2 2280 slots, so one SSD slot remains when you use it. OCuLink is not hot-pluggable: power the dock on before the mini PC and do not unplug it while running.' },
+          { q: 'How loud is the UM890 Pro?', a: 'Notebookcheck measured about 27 dB(A) at idle and about 34 dB(A) under load in the default balanced mode. The BIOS performance mode (up to 70 W) is noticeably louder. PromptQuorum has not measured it.' },
+          { q: 'Does the UM890 Pro run Linux?', a: 'Liliputing reported that Ubuntu 24.04 ran on it without major problems. It ships with Windows on pre-built versions, and dedicated Linux drivers were not offered at that time, so check your distribution before buying.' },
         ],
       },
       relatedReading: {
@@ -367,42 +373,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Best Hardware for a Local Smart Home](/smart-home/best-hardware-for-local-smart-home) — Pi vs mini PC vs NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Minisforum UM890 Pro Review (2026): Specs, Price & Local AI Performance',
-      reviewBody:
-        'The Minisforum UM890 Pro is a Ryzen 9 8945HS mini PC with a Radeon 780M iGPU, up to 96 GB DDR5, and an OCuLink port for an external GPU. It runs Home Assistant plus a 7B local LLM and is the expandable step-up box, from $439.90 barebones (official store list price). This review covers verified specifications, current pricing, configuration options, and honest performance expectations.',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'Mini PC with AMD Ryzen 9 8945HS, Radeon 780M iGPU, up to 96 GB DDR5, and an OCuLink eGPU port, for local AI and home-server use.',
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Minisforum: UM890 Pro product page](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink: SER8 product page](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -412,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-de.webp',
     seoTitle: 'Minisforum UM890 Pro Test 2026: Offizielle Specs & Preis',
     intro:
-      'Der Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, bis zu 96 GB DDR5) ist der vielseitige Aufstiegs-Mini-PC für ein Smart Home mit lokaler KI. Ab 439,90 $ als Barebone bis 823,90 $ mit 32 GB und 1 TB (offizieller Store-Listenpreis in USD, geprüft am 2026-10-25; Preise in Deutschland weichen ab) erreicht er beim lokalen Modell das Niveau eines Beelink SER8, bietet aber zusätzlich zwei 2,5GbE-Ports, Wi-Fi 6E und einen OCuLink-Anschluss für eine externe GPU. Diese Rezension prüft die Spezifikationen, setzt ehrliche Erwartungen an die Geschwindigkeit lokaler LLMs und erklärt, wer den Aufpreis gegenüber einem SER8 zahlen sollte.',
+      'Der Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, bis zu 96 GB DDR5) ist der vielseitige Aufstiegs-Mini-PC für ein Smart Home mit lokaler KI. Ab 439,90 $ als Barebone bis 823,90 $ mit 32 GB und 1 TB (offizieller Store-Listenpreis in USD; Preise in Deutschland weichen ab) erreicht er beim lokalen Modell das Niveau eines Beelink SER8, bietet aber zusätzlich zwei 2,5GbE-Ports, Wi-Fi 6E und einen OCuLink-Anschluss für eine externe GPU. Diese Rezension prüft die Spezifikationen, setzt ehrliche Erwartungen an die Geschwindigkeit lokaler LLMs und erklärt, wer den Aufpreis gegenüber einem SER8 zahlen sollte.',
     metaDescription:
       'Offizielle Minisforum UM890 Pro Specs 2026: Ryzen 9 8945HS, Radeon 780M, bis zu 96 GB DDR5, OCuLink-eGPU, zwei 2,5GbE. Für Home Assistant + 7B-LLM.',
     twitterDescription:
@@ -429,12 +418,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs mini pc oculink',
     ],
     leadAnswerBlock:
-      '**Der Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, bis zu 96 GB DDR5) betreibt Home Assistant plus ein lokales 7B-LLM wie ein Beelink SER8, bietet aber zusätzlich zwei 2,5GbE-Ports, Wi-Fi 6E und einen OCuLink-Anschluss für eine externe GPU — ab 439,90 $ als Barebone bis 823,90 $ mit 32 GB und 1 TB (offizieller Store-Listenpreis in USD, geprüft am 2026-10-25; auf der offiziellen Seite ausverkauft).** Kaufen Sie ihn, wenn Sie einen erweiterbaren Heimserver mit echtem Weg zu schnellerer Inferenz großer Modelle wollen.',
+      '**Der Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, bis zu 96 GB DDR5) betreibt Home Assistant plus ein lokales 7B-LLM wie ein Beelink SER8, bietet aber zusätzlich zwei 2,5GbE-Ports, Wi-Fi 6E und einen OCuLink-Anschluss für eine externe GPU — ab 439,90 $ als Barebone bis 823,90 $ mit 32 GB und 1 TB (offizieller Store-Listenpreis in USD; auf der offiziellen Seite am 12. Dezember 2026 ausverkauft).** Kaufen Sie ihn, wenn Sie einen erweiterbaren Heimserver mit echtem Weg zu schnellerer Inferenz großer Modelle wollen.',
     quickAnswerTop: {
       de: {
         question: 'Ist der Minisforum UM890 Pro gut für lokale KI und Home Assistant?',
         answer:
-          'Ja — er ist die erweiterbare Aufstiegswahl. Der Ryzen 9 8945HS (8 Kerne/16 Threads), die Radeon-780M-iGPU und bis zu 96 GB DDR5 betreiben Home Assistant, Ollama, Whisper und Frigate gemeinsam; ein 7B-Modell läuft bequem, und 13B–14B passen mit mehr RAM. Seine Unterscheidungsmerkmale sind zwei 2,5GbE-Ports, Wi-Fi 6E und ein OCuLink-Anschluss, der eine externe GPU für wirklich schnelle Inferenz großer Modelle anbindet. Die offiziellen Store-Listenpreise reichen von 439,90 $ als Barebone bis 823,90 $ mit 32 GB und 1 TB (geprüft am 2026-10-25, auf der offiziellen Seite ausverkauft); der Beelink SER8 steht dort mit 799 $ für 24 GB und 1 TB, die Konfigurationen unterscheiden sich also, doch der UM890 Pro bietet echte Erweiterbarkeit.',
+          'Ja — er ist die erweiterbare Aufstiegswahl. Der Ryzen 9 8945HS (8 Kerne/16 Threads), die Radeon-780M-iGPU und bis zu 96 GB DDR5 betreiben Home Assistant, Ollama, Whisper und Frigate gemeinsam; ein 7B-Modell läuft bequem, und 13B–14B passen mit mehr RAM. Seine Unterscheidungsmerkmale sind zwei 2,5GbE-Ports, Wi-Fi 6E und ein OCuLink-Anschluss, der eine externe GPU für wirklich schnelle Inferenz großer Modelle anbindet. Die offiziellen Store-Listenpreise reichen von 439,90 $ als Barebone bis 823,90 $ mit 32 GB und 1 TB (auf der offiziellen Seite am 12. Dezember 2026 ausverkauft); der Beelink SER8 steht dort mit 799 $ für 24 GB und 1 TB, die Konfigurationen unterscheiden sich also, doch der UM890 Pro bietet echte Erweiterbarkeit.',
         bullets: [
           'CPU: Ryzen 9 8945HS — 8 Kerne / 16 Threads, Radeon 780M (12 CU, RDNA 3)',
           'RAM: DDR5-5600 Dual-Channel, zwei nutzeraufrüstbare SO-DIMMs, bis zu 96 GB',
@@ -442,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Netzwerk/Erweiterung: zwei 2,5GbE, Wi-Fi 6E, 2× USB4, OCuLink-eGPU-Anschluss',
           'Offizieller Store-Listenpreis: 439,90 $ als Barebone / 823,90 $ mit 32 GB + 1 TB (zuletzt ausverkauft) — erweiterbarer Aufstieg',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -474,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der OCuLink-eGPU-Anschluss ist den Mehrpreis gegenüber einem Beelink SER8 wert',
           '**Nicht kaufen wenn:**',
           'Sie nur ein 7B-Modell betreiben und nie eine externe GPU planen — ein Beelink SER8 spart Geld bei gleicher iGPU-Leistung',
-          'Sie eine wirklich kompakte Box brauchen — die 67 mm Höhe ist sperriger als die meisten Mini-PCs',
+          'Sie eine wirklich kompakte Box brauchen — die 61 mm Höhe ist sperriger als die meisten Mini-PCs',
           'Ihr Netz schon auslastet ist — eine einzelne 1GbE- oder 2,5GbE-Verbindung reicht aus',
           'Sie Budget-bewusst sind — SER8 und kleinere N150-Boxen kosten weniger',
         ],
@@ -515,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Aus Spezifikationen geschätzt, nicht gemessen.** Alle RAM-/Modellkombinationen setzen Ollama mit Q4_K_M-Quantisierung voraus.',
-          'Preise ändern sich wöchentlich; prüfen Sie den Händler vor dem Kauf. Die Angaben sind offizielle Store-Listenpreise in USD (geprüft am 2026-10-25); eine 96GB+2TB-SKU steht nicht auf der offiziellen Seite, prüfen Sie das aktuelle Angebot.',
+          'Prüfen Sie vor dem Kauf den Händler. Eine 96-GB+2-TB-SKU steht nicht auf der offiziellen Seite, prüfen Sie daher Angebote von Drittanbietern.',
           'SSD-Geschwindigkeit spielt für lokale LLMs weniger Rolle als beim OS-Boot; eine SATA-SSD funktioniert, NVMe ist besser.',
         ],
         affiliateLinks: [
@@ -532,14 +521,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Unterscheidungsmerkmale gegenüber einem [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review): zwei 2,5GbE, Wi-Fi 6E und ein OCuLink-eGPU-Anschluss',
           'OCuLink bietet einen echten Weg zu schneller Inferenz großer Modelle mit einer externen GPU',
           'Offizieller Store-Listenpreis ab 439,90 $ als Barebone bis 823,90 $ mit 32 GB + 1 TB — der erweiterbare Aufstieg',
-          'In China gefertigt — beziehen Sie die US-/EU-Importmaßnahmen 2026 in die Endkosten ein (siehe Zollhinweis)',
+          'In China gefertigt — Einfuhrabgaben und Steuern können die Endkosten verändern',
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit — Für wen er sich lohnt',
         content:
-          '**Kaufen Sie den Minisforum UM890 Pro, wenn Sie eine Box der SER8-Klasse für lokale KI mit Wachstumsraum wollen — mehr RAM-Reserve, zwei 2,5GbE und einen OCuLink-Anschluss für eine externe GPU.** Für ein 7B-Modell auf Home Assistant leistet er wie ein Beelink SER8; der Grund für den kleinen Aufpreis ist die Erweiterbarkeit. Wenn Sie nie eine GPU oder eine zweite Netzwerkverbindung hinzufügen wollen, spart der SER8 Geld bei ähnlicher Alltagsleistung.\n\nSein stärkster Einsatzzweck ist ein **erweiterbarer Heimserver** — beginnen Sie mit der iGPU und ergänzen Sie später eine externe OCuLink-GPU, wenn Sie schnelle 13B–30B-Inferenz wollen. Die Barebone-Variante erlaubt es zudem, eigenen RAM und eine eigene SSD zu verwenden.',
+          '**Kaufen Sie den Minisforum UM890 Pro, wenn Sie eine Box der SER8-Klasse für lokale KI mit Wachstumsraum wollen — zwei 2,5GbE und einen OCuLink-Anschluss für eine externe GPU.** Für ein 7B-Modell auf Home Assistant leistet er wie ein Beelink SER8; der Grund für den kleinen Aufpreis ist die Erweiterbarkeit. Wenn Sie nie eine GPU oder eine zweite Netzwerkverbindung hinzufügen wollen, spart der SER8 Geld bei ähnlicher Alltagsleistung.\n\nSein stärkster Einsatzzweck ist ein **erweiterbarer Heimserver** — beginnen Sie mit der iGPU und ergänzen Sie später eine externe OCuLink-GPU, wenn Sie schnelle 13B–30B-Inferenz wollen. Die Barebone-Variante erlaubt es zudem, eigenen RAM und eine eigene SSD zu verwenden.',
         affiliateLinks: [
           { label: 'Aktuellen Preis prüfen — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -548,9 +537,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Spezifikationen',
         content:
-          '**Alle nachstehenden Spezifikationen wurden im August 2026 gegen Minisforum und unabhängige Testquellen geprüft.** Die RAM-Obergrenze liegt laut offizieller Seite bei 96 GB (manche Händler nennen noch 64 GB). Ausgeliefert wird je nach SKU als Barebone oder vorkonfiguriert.',
+          '**Die Spezifikationen sind mit der offiziellen Minisforum-Produktseite und unabhängigen Tests abgeglichen; PromptQuorum hat dieses Gerät nicht getestet.** Die offizielle Seite nennt bis zu 96 GB RAM. Je nach SKU wird es als Barebone oder vorkonfiguriert verkauft.',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro vs. Beelink SER8: gleiche CPU-/iGPU-Klasse (Ryzen 8945HS/8845HS, Radeon 780M 12 CU), aber der UM890 Pro bietet eine 96-GB-RAM-Obergrenze, zwei 2,5GbE-Ports, Wi-Fi 6E und einen OCuLink-PCIe-4.0-×4-Anschluss für eine externe GPU.',
+        imageCaption: 'UM890 Pro vs. Beelink SER8: gleiche Radeon-780M-Klasse; der UM890 Pro bietet zusätzlich zwei 2,5GbE-Ports, Wi-Fi 6E und einen OCuLink-eGPU-Anschluss (PCIe 4.0 x4), der einen M.2-Steckplatz belegt.',
         columns: ['Spezifikation', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { Spezifikation: 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -558,17 +547,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spezifikation: 'iGPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU, RDNA 3' },
           { Spezifikation: 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI, 16 TOPS (39 TOPS Plattform gesamt)' },
           { Spezifikation: 'RAM', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 Dual-Channel; 2 SO-DIMM-Steckplätze; bis zu 96 GB (nutzeraufrüstbar)' },
-          { Spezifikation: 'Speicher', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0; bis zu 8 TB' },
+          { 'Spezifikation': 'Speicher', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0 (1 bei OCuLink-Nutzung); bis 8 TB' },
           { Spezifikation: 'Anschlüsse', 'Minisforum UM890 Pro (8945HS)': '2× USB4 (40 Gbps, 100 W PD-in), 4× USB-A 10 Gbps, HDMI 2.1, DP 1.4, OCuLink (PCIe 4.0 ×4), 3,5 mm' },
           { Spezifikation: 'Netzwerk', 'Minisforum UM890 Pro (8945HS)': '2× 2,5GbE, Wi-Fi 6E, Bluetooth 5.3' },
-          { Spezifikation: 'TDP', 'Minisforum UM890 Pro (8945HS)': '45 W Basis, konfigurierbar bis ca. 70 W' },
-          { Spezifikation: 'Abmessungen', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { Spezifikation: 'OS', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro auf vorkonfigurierten SKUs (Linux/Proxmox unterstützt)' },
+          { 'Spezifikation': 'TDP', 'Minisforum UM890 Pro (8945HS)': '54 W dauerhaft; bis 70 W im BIOS-Leistungsmodus' },
+          { 'Spezifikation': 'Abmessungen', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { 'Spezifikation': 'Verbrauch an der Steckdose (Dritte)', 'Minisforum UM890 Pro (8945HS)': 'Leerlauf ca. 7–14 W; Last ca. 80–96 W' },
+          { 'Spezifikation': 'Lautstärke (Notebookcheck)', 'Minisforum UM890 Pro (8945HS)': 'ca. 27 dB(A) Leerlauf; 34 dB(A) Last (balanced)' },
+          { Spezifikation: 'OS', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro auf vorkonfigurierten SKUs' },
           { Spezifikation: 'Preis (indikativ)', 'Minisforum UM890 Pro (8945HS)': 'Listenpreis: 439,90 $ Barebone / 823,90 $ (32 GB+1 TB) / 999,90 $ (64 GB+1 TB); zuletzt ausverkauft' },
         ],
         items: [
           'Der OCuLink-Anschluss (PCIe 4.0 ×4, ~64 Gbps) verbindet ein externes GPU-Dock — ein schnellerer Weg als USB4/Thunderbolt für eine dedizierte GPU.',
-          'Zwei nutzeraufrüstbare SO-DIMM-Steckplätze und zwei M.2-Steckplätze machen die Erweiterung von RAM und Speicher einfach.',
+          'Zwei SO-DIMM- und zwei M.2-2280-Steckplätze erleichtern Upgrades, doch der OCuLink-Adapter belegt einen M.2-Steckplatz: Mit externer GPU bleibt ein SSD-Steckplatz.',
         ],
       },
       ser8Comparison: {
@@ -586,13 +577,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Merkmal: 'Max. RAM',
             'UM890 Pro': '96 GB (aufrüstbarer SO-DIMM)',
-            SER8: '64 GB (aufrüstbarer SO-DIMM)',
-            Gewinner: 'UM890 Pro',
+            SER8: 'SKUs bis 64 GB; Datenblatt: 256 GB',
+            Gewinner: 'Kein klarer Sieger',
           },
           {
             Merkmal: 'Netzwerk',
             'UM890 Pro': 'Dual 2,5GbE, Wi-Fi 6E',
-            SER8: 'Single 2,5GbE, Wi-Fi 6E',
+            SER8: 'Single 2,5GbE, Wi-Fi 6',
             Gewinner: 'UM890 Pro (Dual-LAN)',
           },
           {
@@ -621,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '**Aus Spezifikationen geschätzt, nicht gemessen.** Die Leistung bei 7B-Modellen auf der iGPU ist praktisch identisch.',
+          '**Aus Spezifikationen geschätzt, nicht gemessen.** Die Leistung bei 7B-Modellen auf der iGPU dürfte sehr ähnlich sein.',
           'Preise ändern sich wöchentlich — prüfen Sie beide Händler, bevor Sie entscheiden. Der Beelink-Store listet den SER8 mit 799 $ für 24 GB + 1 TB; eine 32-GB-Konfiguration wurde dort nicht verifiziert.',
           'Siehe den vollständigen [Beelink-SER8-Rezension](/de/smart-home/beelink-ser8-local-ai-review) für Details.',
         ],
@@ -635,8 +626,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Diese Rezension basiert auf geprüften Spezifikationen und fundierten Schätzungen — nicht auf unabhängigem Testen oder von PromptQuorum gemessenen Benchmarks.',
         items: [
           '**Geprüft (gegen Spezifikationen und unabhängige Quellen):** CPU-/GPU-/RAM-Architektur, Speicher, OCuLink, Netzwerk, Anschlüsse, TDP-Basisspezifikation',
-          '**Aus Hardware geschätzt (nicht unabhängig auf diesem Gerät gemessen):** Eignung für lokale LLMs (7B/13B-14B-Fit), typischer Durchsatz ~8–18 tok/s (7B Q4_K_M aus Drittanbieter-Vulkan-Berichten), Stromaufnahme 50–65 W nur iGPU, thermisches und Lärmverhalten',
-          '**Nicht unabhängig getestet:** Token/s auf dieser speziellen Einheit, Zuverlässigkeit im Dauerbetrieb 24/7, thermische Drosselung unter extrem hohen Lasten, tatsächliche OCuLink-eGPU-Leistung (keine Benutzertestdaten verfügbar)',
+          '**Aus der Hardware geschätzt oder von Dritten berichtet (nicht von PromptQuorum gemessen):** Die Eignung für lokale LLMs (7B und 13B–14B) ist geschätzt; wir nennen keine Tokens-pro-Sekunde-Werte; Verbrauchs- und Lautstärkewerte stammen aus Tests Dritter',
+          '**Nicht unabhängig getestet:** Token/s auf dieser speziellen Einheit, Zuverlässigkeit im Dauerbetrieb 24/7, thermische Drosselung unter extrem hohen Lasten, tatsächliche OCuLink-eGPU-Leistung (Tests Dritter gibt es, z. B. bei Notebookcheck)',
         ],
       },
       localAi: {
@@ -645,7 +636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Auf der iGPU betreibt der UM890 Pro bequem ein 7B-Modell und fasst 13B–14B mit mehr RAM; sein echter Vorteil ist der OCuLink-Anschluss, der eine externe GPU für wirklich schnelle Inferenz großer Modelle anbindet — alle Angaben aus der geprüften Hardware geschätzt, kein gemessener Benchmark.** Ohne externe GPU sind große Modelle wie bei jeder Shared-Memory-Box durch die Speicherbandbreite begrenzt.',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Lokale-LLM-Eignung nach RAM-Stufe auf der Radeon-780M-iGPU: 32 GB betreiben ein 7B-Modell bequem, 64–96 GB ermöglichen 13B–14B bequem plus ein 30B-Modell bei geringem Durchsatz, und eine externe GPU über OCuLink hebt die RAM-/iGPU-Grenze für schnelle 13B–30B+-Inferenz auf.',
+        imageCaption: 'Geschätzte Eignung für lokale LLMs nach RAM-Stufe auf der Radeon-780M-iGPU: 32 GB für ein 7B-Modell, 64–96 GB zusätzlich 13B–14B und ein langsames 30B-Modell; mit externer GPU über OCuLink setzt deren VRAM die Grenze.',
         items: [
           'Mit 32 GB läuft ein 7B-Modell bequem; 64–96 GB eröffnen 13B–14B bequem und ein 30B-Modell bei geringem Durchsatz.',
           'OCuLink ergänzt eine externe Desktop-GPU für eine Modellgeschwindigkeit, die die iGPU nicht erreicht — ein Unterscheidungsmerkmal gegenüber reinen USB4-Boxen.',
@@ -670,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Barebone-Variante erlaubt eigenen RAM und eigene SSD',
           '**Nachteile**',
           'Kostet mehr als ein Beelink SER8 bei ähnlicher reiner iGPU-Leistung',
-          'Größeres Gehäuse (67 mm hoch) als die meisten Boxen hier',
+          'Größeres Gehäuse (61 mm hoch) als die meisten Boxen hier',
           'Eine externe GPU bedeutet zusätzliche Kosten, Platz und Geräusch — nach dem Hinzufügen nicht mehr wirklich „mini”',
           'Die NPU beschleunigt keine lokalen LLMs',
         ],
@@ -680,8 +671,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wer sollte den UM890 Pro NICHT kaufen',
         content: 'Ein nützliches Gegenstück zum „Kaufen wenn”-Abschnitt — ehrliche Gründe für etwas anderes.',
         items: [
-          'Sie betreiben nur ein 5B- oder 7B-Modell und planen nie zu erweitern — ein Beelink SER8 oder günstiger N150-Box kostet weniger und nimmt weniger Platz in Anspruch. Sie nutzen nicht die zusätzliche RAM, das Netzwerk oder OCuLink, also gibt es keinen Grund, eine Prämie zu zahlen.',
-          'Sie haben einen harten physischen Platzbedarf (Schreibtisch, Regal, Schrank) — die 67-mm-Höhe und das Metallgehäuse machen es größer als pillenförmige Mini-PCs. Wenn 50 mm oder weniger eine harte Anforderung ist, schauen Sie sich Beelink EQ oder GMKtec G3 Plus an.',
+          'Sie betreiben nur ein 5B- oder 7B-Modell und planen nie zu erweitern — ein Beelink SER8 oder günstiger N150-Box kostet weniger und nimmt weniger Platz in Anspruch. Sie nutzen weder das zusätzliche Netzwerk noch OCuLink, also gibt es keinen Grund, eine Prämie zu zahlen.',
+          'Sie haben einen harten physischen Platzbedarf (Schreibtisch, Regal, Schrank) — die 61-mm-Höhe und das Metallgehäuse machen es größer als pillenförmige Mini-PCs. Wenn 50 mm oder weniger eine harte Anforderung ist, schauen Sie sich Beelink EQ oder GMKtec G3 Plus an.',
           'Sie wollen echten lüfterlosen oder ultraleisen Betrieb — der UM890 Pro hat einen kleinen aktiven Lüfter. Er ist nicht laut, aber er dreht sich unter Last. Ohne Lüfter ist nicht möglich bei dieser thermischen Hülle.',
           'Sie wollen maximalen Onboard-Speicher — zwei M.2-Steckplätze (8 TB max) sind für Home Assistant + Modelle ausreichend, aber wenn Sie petabyteweise lokalen Speicher brauchen, nutzen Sie ein NAS und betreiben Sie Dienste über Netzwerk.',
           'Ihr Router unterstützt 2.5GbE nicht — eine einzelne Gigabit-Verbindung funktioniert prima für Home Assistant und LLMs, also ist das Dual-2.5GbE ein Nice-to-have, keine Notwendigkeit. Wenn Netzwerk der entscheidende Faktor ist, tut\'s eine günstigere Box.',
@@ -691,24 +682,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'Käuferkontext: Zölle & Verfügbarkeit (2026)',
         content:
-          '**Preise ändern sich von Woche zu Woche. Prüfen Sie den Live-Preis beim Händler, bevor Sie kaufen.** Die Zahlen unten sind offizielle Store-Listenpreise in USD (geprüft am 2026-10-25) und enthalten möglicherweise keine Importzölle oder lokalen Steuern.',
+          '**Prüfen Sie vor dem Kauf den aktuellen Preis beim Händler.** Die US-Seite von Minisforum zeigte am 12. Dezember 2026 439,90 $ (Barebone); die Preise der Konfigurationen wurden am 25. Oktober 2026 erfasst. Zölle und Steuern können hinzukommen.',
         items: [
-          'Die offiziellen Listenpreise reichen von 439,90 $ als Barebone bis 999,90 $ für eine 64GB+1TB-SKU (823,90 $ für 32GB+1TB). Die genauen Kosten hängen vom Händler, Land und aktuellem Zoll-Pass-Through ab.',
-          'In China gefertigt: US-Section-301-Zölle (Elektronik), EU-Bearbeitungsgebühr für geringwertige Pakete ab August 2026 und ähnliche Maßnahmen in anderen Regionen beeinflussen die Endkosten.',
-          'Die Verfügbarkeit schwankt: Bei der letzten Prüfung (2026-10-25) waren auf der offiziellen Produktseite alle Konfigurationen ausverkauft; Preise und Bestände bei Drittanbietern wurden nicht verifiziert.',
-          'Kein Affiliate-Programm: Diese Rezension verdient keine Provision. Der CTA-Link geht zu Minisforum für Preistransparenz.',
+          'Offizielle Store-Listenpreise: 439,90 $ als Barebone, 823,90 $ mit 32 GB + 1 TB und 999,90 $ mit 64 GB + 1 TB (US-Preise).',
+          'Einfuhrabgaben, Zölle und Steuern hängen von Ihrem Land und vom Versandort des Händlers ab und können die Endkosten verändern.',
+          'Am 12. Dezember 2026 zeigte die offizielle Produktseite alle Varianten als ausverkauft; Preise und Bestände bei Drittanbietern wurden nicht verifiziert.',
+          'Kein Affiliate-Programm: Diese Rezension verdient keine Provision. Der Link zu Minisforum dient der Preistransparenz.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'Wo kaufen',
         content:
-          '**Prüfen Sie den aktuellen Preis bei Minisforum.com — Preise ändern sich häufig und hängen von Ihrer Region und Importzöllen ab.** Auch die Verfügbarkeit schwankt: Bei der letzten Prüfung (2026-10-25) waren auf der offiziellen Minisforum-Produktseite alle Konfigurationen als ausverkauft gelistet — planen Sie also etwas Zeit ein oder prüfen Sie Drittanbieter-Händler (deren Preise und Bestände hier nicht verifiziert wurden).',
+          '**Prüfen Sie den aktuellen Preis bei Minisforum.com.** Am 12. Dezember 2026 listete die offizielle Produktseite alle Varianten als ausverkauft; planen Sie Zeit ein oder prüfen Sie Drittanbieter (deren Preise und Bestände hier nicht verifiziert wurden).',
         items: [
           'Barebone (439,90 $ offizieller Listenpreis) ist günstiger, wenn Sie bereits DDR5-SO-DIMMs und eine NVMe-SSD besitzen.',
           '32GB+1TB (823,90 $ offizieller Listenpreis) ist die vorkonfigurierte Einstiegsoption; betriebsbereit für Home Assistant und ein 7B-Modell aus der Box.',
           '64GB+1TB (999,90 $ offizieller Listenpreis) bietet mehr Modellspielraum; eine 96GB+2TB-SKU stand bei der letzten Prüfung nicht auf der offiziellen Seite, prüfen Sie das aktuelle Angebot.',
-          'Die offizielle Minisforum-Seite zeigte alle SKUs als ausverkauft (geprüft am 2026-10-25) — Drittanbieter wie Amazon oder Newegg können dieselben Konfigurationen zu abweichenden, hier nicht verifizierten Preisen listen, vergleichen Sie also vor dem Kauf.',
+          'Die offizielle Minisforum-Seite zeigte am 12. Dezember 2026 alle Varianten als ausverkauft. Amazon, Newegg oder andere Händler können dieselben Konfigurationen zu abweichenden, hier nicht verifizierten Preisen anbieten.',
           'Siehe den [Abschnitt Käuferkontext](#trade-note) für Zollkontext und regionale Unterschiede.',
         ],
         affiliateLinks: [
@@ -734,13 +725,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Kann der Minisforum UM890 Pro lokale LLMs ausführen?', a: 'Ja. Auf seiner Radeon-780M-iGPU läuft ein 7B-Modell auf Ollama bequem, und 13B–14B passen mit mehr RAM. Mit einer externen GPU über OCuLink laufen große Modelle deutlich schneller. Diese Angaben sind aus der geprüften Hardware geschätzt, kein fester Benchmark.' },
           { q: 'Wie groß darf ein Modell für den RAM sein?', a: 'Mit 32 GB läuft ein 7B-Modell bequem. Ein Upgrade auf 64–96 GB fasst 13B–14B bequem und ein 30B-Modell bei geringem Durchsatz auf der iGPU. Für schnelle Inferenz großer Modelle ergänzen Sie eine GPU über den OCuLink-Anschluss.' },
           { q: 'Wofür ist der OCuLink-Anschluss?', a: 'OCuLink ist ein PCIe-4.0-×4-Anschluss (etwa 64 Gbps), der ein externes GPU-Dock anbindet. Er ist schneller als USB4/Thunderbolt für eine dedizierte GPU und gibt dem UM890 Pro einen echten Upgrade-Pfad zu schneller Inferenz großer Modelle — der Hauptgrund, ihn einem Beelink SER8 vorzuziehen.' },
-          { q: 'Ist der UM890 Pro gut für Home Assistant und Dauerbetrieb?', a: 'Ja. Er betreibt Home Assistant, Ollama, Whisper und Frigate gemeinsam, und seine zwei 2,5GbE sowie Wi-Fi 6E machen ihn zu einem gut vernetzten Heimserver. Die Grundaufnahme liegt bei 45 W, konfigurierbar bis ca. 70 W.' },
-          { q: 'Ist der RAM aufrüstbar?', a: 'Ja. Der UM890 Pro nutzt zwei nutzeraufrüstbare DDR5-SO-DIMM-Steckplätze und unterstützt bis zu 96 GB (manche Händler nennen 64 GB). Er hat außerdem zwei M.2-Steckplätze für Speicher.' },
-          { q: 'Wie viel Strom verbraucht der UM890 Pro?', a: 'Er läuft mit 45 W Basis und bis zu ca. 70 W unter Last im Leistungsmodus, im Leerlauf deutlich weniger. Eine externe GPU über OCuLink erhöht die Gesamtaufnahme erheblich.' },
-          { q: 'UM890 Pro oder Beelink SER8?', a: 'Im Alltag leisten sie bei einem 7B-Modell gleich. Wählen Sie den UM890 Pro für seinen OCuLink-eGPU-Pfad, zwei 2,5GbE, Wi-Fi 6E und die 96-GB-RAM-Obergrenze; wählen Sie den SER8, um Geld zu sparen, wenn Sie diese Erweiterung nicht brauchen.' },
-          { q: 'Wo wird der Minisforum UM890 Pro gefertigt, und beeinflusst das den Preis?', a: 'Er wird in China gefertigt. 2026 können US-Importmaßnahmen (Section-301-Zölle, das Ende der De-minimis-Befreiung unter 800 $) und die EU-Abschaffung der 150-€-Grenze für geringwertige Sendungen die Endkosten beeinflussen, prüfen Sie daher den aktuellen Händlerpreis statt sich auf eine feste Zahl zu verlassen.' },
-          { q: 'Hilft der UM890 Pro bei der DSGVO-Konformität im Smart Home?', a: 'Ja, indirekt. Weil KI-Inferenz und Sprachverarbeitung lokal auf dem Gerät laufen, verlassen Kamerabilder, Sprachbefehle und Sensordaten Ihr Heimnetz nicht — das unterstützt „Privacy by Design” nach DSGVO-Artikel 25 und die Datenminimierung. Es gibt keinen Cloud-Anbieter, mit dem ein Auftragsverarbeitungsvertrag nach Artikel 28 nötig wäre. Für Gewerbetreibende erleichtert die lokale Verarbeitung zudem die Ausrichtung an den BSI-Grundschutz-Katalogen.' },
-          { q: 'Was kostet der UM890 Pro in Deutschland und was ist beim Import zu beachten?', a: 'Der offizielle Store listet den UM890 Pro in USD ab 439,90 $ als Barebone und 823,90 $ mit 32 GB und 1 TB (US-Listenpreise, geprüft am 2026-10-25, zuletzt ausverkauft); Euro-Preise für die EU wurden nicht verifiziert und können abweichen. Seit August 2026 ist die zollfreie 150-€-Grenze für geringwertige Direktsendungen aus China entfallen und es kommt eine kleine Bearbeitungsgebühr pro Paket hinzu; kaufen Sie daher bevorzugt bei einem EU-Händler mit lokaler Gewährleistung, um Zoll- und Einfuhrüberraschungen zu vermeiden.' },
+          { q: 'Ist der UM890 Pro gut für Home Assistant und Dauerbetrieb?', a: 'Ja. Er betreibt Home Assistant, Ollama, Whisper und Frigate gemeinsam, und zwei 2,5GbE sowie Wi-Fi 6E machen ihn zu einem gut vernetzten Heimserver. Tests Dritter maßen etwa 7–14 W im Leerlauf.' },
+          { q: 'Ist der RAM aufrüstbar?', a: 'Ja. Der UM890 Pro nutzt zwei DDR5-SO-DIMM-Steckplätze und unterstützt bis zu 96 GB. Von den zwei M.2-Steckplätzen belegt der OCuLink-Adapter einen, wenn Sie eine externe GPU anschließen.' },
+          { q: 'Wie viel Strom verbraucht der UM890 Pro?', a: 'Tests Dritter maßen an der Steckdose etwa 7–14 W im Leerlauf und etwa 80–96 W unter Last. Der Prozessor läuft dauerhaft mit 54 W, im BIOS-Leistungsmodus mit bis zu 70 W. Eine externe GPU verbraucht zusätzlich Strom.' },
+          { q: 'UM890 Pro oder Beelink SER8?', a: 'Im Alltag sollten beide bei einem 7B-Modell ähnlich leisten. Wählen Sie den UM890 Pro wegen OCuLink, zwei 2,5GbE und Wi-Fi 6E; wählen Sie den SER8, wenn Sie diese Erweiterung nicht brauchen.' },
+          { q: 'Wo wird der Minisforum UM890 Pro gefertigt, und beeinflusst das den Preis?', a: 'Er wird in China gefertigt. Einfuhrabgaben, Zölle und Steuern hängen von Ihrem Land und vom Versandort ab; prüfen Sie daher die Endsumme beim Bezahlen.' },
+          { q: 'Hilft der UM890 Pro bei der DSGVO-Konformität im Smart Home?', a: 'Er kann dazu beitragen, garantiert aber keine Konformität. Läuft die KI-Inferenz lokal auf dem Gerät, müssen Prompts, Sprachbefehle und Sensordaten dafür nicht an einen Cloud-Anbieter gesendet werden, was die Datenminimierung nach DSGVO unterstützt. Ob Ihr Aufbau konform ist, hängt von Konfiguration, Integrationen und Einsatzzweck ab (keine Rechtsberatung).' },
+          { q: 'Was kostet der UM890 Pro in Deutschland und was ist beim Import zu beachten?', a: 'Der offizielle Store listet den UM890 Pro in USD: 439,90 $ als Barebone (Stand 12. Dezember 2026) und 823,90 $ mit 32 GB und 1 TB (erfasst am 25. Oktober 2026), zuletzt ausverkauft. Euro-Preise wurden nicht verifiziert. Bei Versand von außerhalb der EU können Einfuhrumsatzsteuer und Abgaben anfallen; ein EU-Händler bietet lokale Gewährleistung.' },
+          { q: 'Ist 32 GB genug, oder sollte ich 64 GB nehmen?', a: 'Für ein einzelnes 7B-Modell reichen 32 GB. Für mehrere Modelle, zusätzliche Dienste wie Frigate oder 13B–14B-Modelle nehmen Sie 64 GB.' },
+          { q: 'Lohnt sich die Barebone-Variante?', a: 'Ja, wenn Sie bereits DDR5-SO-DIMMs und eine NVMe-SSD besitzen. Sie müssen sie selbst einbauen und testen; sonst ist eine vorkonfigurierte Variante einfacher.' },
+          { q: 'Kann ich eine NVIDIA-GPU über OCuLink anschließen?', a: 'Ja. OCuLink (PCIe 4.0 x4) verbindet GPU-Docks für Desktop-Karten wie eine NVIDIA RTX. Minisforum listete sein DEG1-Dock am 12. Dezember 2026 für 109,90 $; Grafikkarte und Netzteil kommen hinzu.' },
+          { q: 'Ist er für den 24/7-Betrieb geeignet?', a: 'Dafür ist er ausgelegt: Tests Dritter maßen geringen Leerlaufverbrauch und leisen Betrieb im Balanced-Modus. Er hat einen Lüfter. PromptQuorum hat keine Langzeittests durchgeführt.' },
+          { q: 'Was unterscheidet den Ryzen 8945HS vom 8845HS?', a: 'Der 8945HS taktet im Basistakt 200 MHz und im Boost 100 MHz höher. Beide haben dieselbe Radeon-780M-iGPU, die LLM-Leistung sollte daher sehr ähnlich sein.' },
+          { q: 'Geht durch OCuLink ein SSD-Steckplatz verloren?', a: 'Ja. Der OCuLink-Anschluss wird über einen Adapter in einem der zwei M.2-2280-Steckplätze versorgt, es bleibt also ein SSD-Steckplatz. OCuLink ist nicht hot-plug-fähig: Schalten Sie das Dock vor dem Mini-PC ein und trennen Sie es nicht im Betrieb.' },
+          { q: 'Wie laut ist der UM890 Pro?', a: 'Notebookcheck maß im voreingestellten Balanced-Modus etwa 27 dB(A) im Leerlauf und etwa 34 dB(A) unter Last. Der BIOS-Leistungsmodus (bis 70 W) ist deutlich lauter. PromptQuorum hat das nicht gemessen.' },
+          { q: 'Läuft Linux auf dem UM890 Pro?', a: 'Liliputing berichtete, dass Ubuntu 24.04 ohne größere Probleme lief. Vorkonfigurierte Geräte kommen mit Windows, eigene Linux-Treiber gab es damals nicht; prüfen Sie daher vorab Ihre Distribution.' },
         ],
       },
       relatedReading: {
@@ -754,42 +753,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home) — Pi vs. Mini-PC vs. NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Minisforum-UM890-Pro-Rezension (2026): Lokaler-KI-Heimserver',
-      reviewBody:
-        'Der Minisforum UM890 Pro ist ein Ryzen-9-8945HS-Mini-PC mit Radeon-780M-iGPU, bis zu 96 GB DDR5 und einem OCuLink-Anschluss für eine externe GPU. Er betreibt Home Assistant plus ein lokales 7B-LLM und ist die erweiterbare Aufstiegs-Box, ab 439,90 $ als Barebone (offizieller Store-Listenpreis in USD).',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/de/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'Mini-PC mit AMD Ryzen 9 8945HS, Radeon-780M-iGPU, bis zu 96 GB DDR5 und einem OCuLink-eGPU-Anschluss, für lokale KI und Heimserver-Einsatz.',
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[Minisforum: Produktseite UM890 Pro](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink: Produktseite SER8](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -799,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-fr.webp',
     seoTitle: 'Test Minisforum UM890 Pro 2026 : specs officielles & prix',
     intro:
-      'Le Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, jusqu\'à 96 GB DDR5) est le mini-PC polyvalent de montée en gamme pour une maison connectée à IA locale. Prix catalogue du magasin officiel de 439,90 $ en barebone à 823,90 $ avec 32 GB et 1 TB (prix US en USD, vérifié le 2026-10-25 ; les prix en France diffèrent), il égale un Beelink SER8 sur le modèle local mais ajoute deux ports 2.5GbE, le Wi-Fi 6E et un port OCuLink pour un GPU externe. Ce test vérifie ses caractéristiques, pose des attentes honnêtes sur la vitesse des LLM locaux et explique qui devrait payer le surcoût face à un SER8.',
+      'Le Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, jusqu\'à 96 GB DDR5) est le mini-PC polyvalent de montée en gamme pour une maison connectée à IA locale. Prix catalogue du magasin officiel de 439,90 $ en barebone à 823,90 $ avec 32 GB et 1 TB (prix US en USD ; les prix en France diffèrent), il égale un Beelink SER8 sur le modèle local mais ajoute deux ports 2.5GbE, le Wi-Fi 6E et un port OCuLink pour un GPU externe. Ce test vérifie ses caractéristiques, pose des attentes honnêtes sur la vitesse des LLM locaux et explique qui devrait payer le surcoût face à un SER8.',
     metaDescription:
       "Specs officielles Minisforum UM890 Pro 2026 : Ryzen 9 8945HS, Radeon 780M, 96 GB DDR5 max, eGPU OCuLink, deux 2.5GbE. Pour Home Assistant + LLM 7B local.",
     twitterDescription:
@@ -816,12 +798,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs mini pc oculink',
     ],
     leadAnswerBlock:
-      '**Le Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, jusqu\'à 96 GB DDR5) fait tourner Home Assistant plus un LLM local 7B comme un Beelink SER8, mais ajoute deux ports 2.5GbE, le Wi-Fi 6E et un port OCuLink pour un GPU externe — à partir de 439,90 $ en barebone jusqu\'à 823,90 $ avec 32 GB et 1 TB (prix catalogue du magasin officiel en USD, vérifié le 2026-10-25 ; épuisé sur la page officielle).** Choisissez-le si vous voulez un serveur maison évolutif avec une vraie voie vers une inférence plus rapide des grands modèles.',
+      '**Le Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, jusqu\'à 96 GB DDR5) fait tourner Home Assistant plus un LLM local 7B comme un Beelink SER8, mais ajoute deux ports 2.5GbE, le Wi-Fi 6E et un port OCuLink pour un GPU externe — à partir de 439,90 $ en barebone jusqu\'à 823,90 $ avec 32 GB et 1 TB (prix catalogue du magasin officiel en USD ; épuisé sur la page officielle le 12 décembre 2026).** Choisissez-le si vous voulez un serveur maison évolutif avec une vraie voie vers une inférence plus rapide des grands modèles.',
     quickAnswerTop: {
       fr: {
         question: 'Le Minisforum UM890 Pro est-il bon pour l\'IA locale et Home Assistant ?',
         answer:
-          'Oui — c\'est le choix évolutif de montée en gamme. Le Ryzen 9 8945HS (8 cœurs/16 threads), l\'iGPU Radeon 780M et jusqu\'à 96 GB DDR5 font tourner ensemble Home Assistant, Ollama, Whisper et Frigate ; un modèle 7B est confortable et 13B–14B passent avec plus de RAM. Ses différenciateurs sont deux ports 2.5GbE, le Wi-Fi 6E et un port OCuLink qui connecte un GPU externe pour une inférence des grands modèles vraiment rapide. Les prix catalogue du magasin officiel vont de 439,90 $ en barebone à 823,90 $ avec 32 GB et 1 TB (vérifié le 2026-10-25, épuisé sur la page officielle) ; le Beelink SER8 y est listé à 799 $ pour 24 GB et 1 TB, les configurations diffèrent donc, mais l\'UM890 Pro ajoute une vraie évolutivité.',
+          'Oui — c\'est le choix évolutif de montée en gamme. Le Ryzen 9 8945HS (8 cœurs/16 threads), l\'iGPU Radeon 780M et jusqu\'à 96 GB DDR5 font tourner ensemble Home Assistant, Ollama, Whisper et Frigate ; un modèle 7B est confortable et 13B–14B passent avec plus de RAM. Ses différenciateurs sont deux ports 2.5GbE, le Wi-Fi 6E et un port OCuLink qui connecte un GPU externe pour une inférence des grands modèles vraiment rapide. Les prix catalogue du magasin officiel vont de 439,90 $ en barebone à 823,90 $ avec 32 GB et 1 TB (épuisé sur la page officielle le 12 décembre 2026) ; le Beelink SER8 y est listé à 799 $ pour 24 GB et 1 TB, les configurations diffèrent donc, mais l\'UM890 Pro ajoute une vraie évolutivité.',
         bullets: [
           'CPU : Ryzen 9 8945HS — 8 cœurs / 16 threads, Radeon 780M (12 CU, RDNA 3)',
           'RAM : DDR5-5600 double canal, deux SO-DIMM évolutifs par l\'utilisateur, jusqu\'à 96 GB',
@@ -829,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Réseau/extension : deux 2.5GbE, Wi-Fi 6E, 2× USB4, port eGPU OCuLink',
           'Prix catalogue du magasin officiel : 439,90 $ en barebone / 823,90 $ avec 32 GB + 1 TB (épuisé au dernier contrôle) — montée en gamme évolutive',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -861,7 +843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le port eGPU OCuLink justifie le surcoût face à un Beelink SER8',
           '**Ne pas acheter le UM890 Pro si :**',
           'Vous ne lancez qu\'un modèle 7B et ne prévoyez jamais un GPU externe — un Beelink SER8 économise de l\'argent pour la même performance iGPU',
-          'Vous avez besoin d\'une box vraiment compacte — la hauteur de 67 mm est plus imposante que la plupart des mini-PC',
+          'Vous avez besoin d\'une box vraiment compacte — la hauteur de 61 mm est plus imposante que la plupart des mini-PC',
           'Votre réseau est déjà maxé — un seul lien 1GbE ou 2.5GbE suffit',
           'Vous êtes limité par le budget — le SER8 et les petites box N150 coûtent moins cher',
         ],
@@ -879,14 +861,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Différenciateurs face à un [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) : deux 2.5GbE, Wi-Fi 6E et un port eGPU OCuLink',
           'OCuLink offre une vraie voie vers une inférence rapide des grands modèles avec un GPU externe',
           'Prix catalogue du magasin officiel de 439,90 $ en barebone à 823,90 $ avec 32 GB + 1 TB — la montée en gamme évolutive',
-          'Fabriqué en Chine — intégrez les mesures d\'importation US/UE 2026 dans le coût final (voir la note douanière)',
+          'Fabriqué en Chine — droits de douane et taxes peuvent modifier le coût final',
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict — pour qui',
         content:
-          '**Achetez le Minisforum UM890 Pro si vous voulez une box IA locale de classe SER8 avec de la marge — plus de RAM, deux 2.5GbE et un port OCuLink pour un GPU externe.** Pour un modèle 7B sur Home Assistant, il se comporte comme un Beelink SER8 ; la raison de payer un peu plus est l\'évolutivité. Si vous ne prévoyez jamais d\'ajouter un GPU ou un second lien réseau, le SER8 économise de l\'argent pour des performances quotidiennes similaires.\n\nSon meilleur cas d\'usage est un **serveur maison évolutif** — commencez avec l\'iGPU et ajoutez plus tard un GPU externe OCuLink pour une inférence 13B–30B rapide. La variante barebone permet aussi de fournir votre propre RAM et votre SSD.',
+          '**Achetez le Minisforum UM890 Pro si vous voulez une box IA locale de classe SER8 avec de la marge — deux 2.5GbE et un port OCuLink pour un GPU externe.** Pour un modèle 7B sur Home Assistant, il se comporte comme un Beelink SER8 ; la raison de payer un peu plus est l\'évolutivité. Si vous ne prévoyez jamais d\'ajouter un GPU ou un second lien réseau, le SER8 économise de l\'argent pour des performances quotidiennes similaires.\n\nSon meilleur cas d\'usage est un **serveur maison évolutif** — commencez avec l\'iGPU et ajoutez plus tard un GPU externe OCuLink pour une inférence 13B–30B rapide. La variante barebone permet aussi de fournir votre propre RAM et votre SSD.',
         affiliateLinks: [
           { label: 'Vérifier le prix actuel — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -895,9 +877,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Caractéristiques',
         content:
-          '**Toutes les caractéristiques ci-dessous ont été vérifiées face aux sources Minisforum et à des tests indépendants en août 2026.** Le plafond RAM est de 96 GB sur la page officielle (certains revendeurs indiquent encore 64 GB). Livré en barebone ou préassemblé selon la SKU.',
+          '**Les caractéristiques sont vérifiées sur la page produit officielle Minisforum et des tests indépendants ; PromptQuorum n\'a pas testé cet appareil.** La page officielle indique jusqu\'à 96 GB de RAM. Il est vendu en barebone ou préassemblé selon la référence.',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro vs Beelink SER8 : même gamme CPU/iGPU (Ryzen 8945HS/8845HS, Radeon 780M 12 CU), mais le UM890 Pro ajoute un plafond RAM de 96 GB, deux ports 2.5GbE, le Wi-Fi 6E et un port OCuLink PCIe 4.0 ×4 pour un GPU externe.',
+        imageCaption: 'UM890 Pro vs Beelink SER8 : même classe Radeon 780M ; le UM890 Pro ajoute deux ports 2.5GbE, le Wi-Fi 6E et un port eGPU OCuLink (PCIe 4.0 x4) qui occupe un emplacement M.2.',
         columns: ['Caractéristique', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { 'Caractéristique': 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -905,23 +887,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Caractéristique': 'iGPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU, RDNA 3' },
           { 'Caractéristique': 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI, 16 TOPS (39 TOPS plateforme totale)' },
           { 'Caractéristique': 'RAM', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 double canal ; 2 emplacements SO-DIMM ; jusqu\'à 96 GB (évolutif par l\'utilisateur)' },
-          { 'Caractéristique': 'Stockage', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0 ; jusqu\'à 8 TB' },
+          { 'Caractéristique': 'Stockage', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0 (1 avec OCuLink) ; jusqu\'à 8 TB' },
           { 'Caractéristique': 'Ports', 'Minisforum UM890 Pro (8945HS)': '2× USB4 (40 Gbps, 100 W PD-in), 4× USB-A 10 Gbps, HDMI 2.1, DP 1.4, OCuLink (PCIe 4.0 ×4), 3.5 mm' },
           { 'Caractéristique': 'Réseau', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE, Wi-Fi 6E, Bluetooth 5.3' },
-          { 'Caractéristique': 'TDP', 'Minisforum UM890 Pro (8945HS)': '45 W de base, configurable jusqu\'à ~70 W' },
-          { 'Caractéristique': 'Dimensions', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { 'Caractéristique': 'OS', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro sur les SKU préassemblées (Linux/Proxmox pris en charge)' },
+          { 'Caractéristique': 'TDP', 'Minisforum UM890 Pro (8945HS)': '54 W soutenus ; jusqu\'à 70 W en mode performance' },
+          { 'Caractéristique': 'Dimensions', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { 'Caractéristique': 'Consommation à la prise (tiers)', 'Minisforum UM890 Pro (8945HS)': 'Repos ~7–14 W ; charge ~80–96 W' },
+          { 'Caractéristique': 'Bruit (Notebookcheck)', 'Minisforum UM890 Pro (8945HS)': '~27 dB(A) au repos ; ~34 dB(A) en charge' },
+          { 'Caractéristique': 'OS', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro sur les SKU préassemblées' },
           { 'Caractéristique': 'Prix (indicatif)', 'Minisforum UM890 Pro (8945HS)': 'Catalogue : 439,90 $ barebone / 823,90 $ (32 GB+1 TB) / 999,90 $ (64 GB+1 TB) ; épuisé au dernier contrôle' },
         ],
         items: [
           'Le port OCuLink (PCIe 4.0 ×4, ~64 Gbps) connecte un dock GPU externe — une voie plus rapide que USB4/Thunderbolt pour un GPU dédié.',
-          'Deux emplacements SO-DIMM et deux emplacements M.2 évolutifs facilitent l\'extension de la RAM et du stockage.',
+          'Deux emplacements SO-DIMM et deux M.2 2280 facilitent les évolutions, mais l\'adaptateur OCuLink occupe un emplacement M.2 : avec un GPU externe, il reste un emplacement SSD.',
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: 'Quelle configuration choisir ?',
-        content: 'Le UM890 Pro est vendu en plusieurs variantes. Voici comment choisir en fonction de votre charge de travail. **Les prix ci-dessous sont des prix catalogue du magasin officiel en USD (vérifié le 2026-10-25 ; les prix en France diffèrent)** — consultez le revendeur pour les tarifs actuels.',
+        content: 'Le UM890 Pro est vendu en plusieurs variantes. Voici comment choisir en fonction de votre charge de travail. **Les prix ci-dessous sont des prix catalogue du magasin officiel en USD ( ; les prix en France diffèrent)** — consultez le revendeur pour les tarifs actuels.',
         columns: ['Configuration', 'Utilisation type', 'Prix catalogue', 'Modèle max recommandé'],
         rows: [
           {
@@ -951,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Estimé d\'après les spécifications, non mesuré.** Toutes les combinaisons RAM/modèles supposent Ollama avec quantification Q4_K_M.',
-          'Les prix changent chaque semaine ; consultez le revendeur avant d\'acheter. Ces chiffres sont des prix catalogue du magasin officiel en USD (vérifié le 2026-10-25) ; une SKU 96 GB + 2 TB ne figure pas sur la page officielle, consultez l\'offre actuelle.',
+          'Vérifiez chez le revendeur avant d\'acheter. Une version 96 GB + 2 TB ne figure pas sur la page officielle ; consultez les offres tierces.',
           'La vitesse du SSD compte moins pour les LLMs locaux que pour le démarrage du système ; une SSD SATA fonctionne, NVMe est mieux.',
         ],
         affiliateLinks: [
@@ -965,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Sur l\'iGPU, le UM890 Pro fait confortablement tourner un modèle 7B et accueille 13B–14B avec plus de RAM ; son vrai atout est le port OCuLink, qui connecte un GPU externe pour une inférence des grands modèles vraiment rapide — tous les chiffres sont estimés d\'après le matériel vérifié, pas un benchmark mesuré.** Sans GPU externe, les grands modèles sont limités par la bande passante mémoire, comme toute box à mémoire partagée.',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Adéquation LLM local par palier de RAM sur l\'iGPU Radeon 780M : 32 GB font tourner un modèle 7B confortablement, 64–96 GB permettent 13B–14B confortablement plus un modèle 30B à faible débit, et un GPU externe via OCuLink supprime le plafond RAM/iGPU pour une inférence rapide de 13B–30B+.',
+        imageCaption: 'Adéquation estimée des LLM locaux par palier de RAM sur l\'iGPU Radeon 780M : 32 GB pour un modèle 7B, 64–96 GB ajoutent 13B–14B et un 30B lent ; avec un GPU externe via OCuLink, la VRAM de la carte fixe la limite.',
         items: [
           'Avec 32 GB, un modèle 7B est confortable ; 64–96 GB ouvrent 13B–14B confortablement et un modèle 30B à faible débit.',
           'OCuLink ajoute un GPU de bureau externe pour une vitesse que l\'iGPU ne peut atteindre — un différenciateur face aux box USB4 seules.',
@@ -992,13 +976,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Aspect: 'RAM max',
             'UM890 Pro': '96 GB (SO-DIMM auprustable)',
-            SER8: '64 GB (SO-DIMM auprustable)',
-            Gagnant: 'UM890 Pro',
+            SER8: 'Références jusqu\'à 64 GB ; fiche : 256 GB',
+            Gagnant: 'Pas de vainqueur net',
           },
           {
             Aspect: 'Réseau',
             'UM890 Pro': 'Dual 2,5GbE, Wi-Fi 6E',
-            SER8: 'Simple 2,5GbE, Wi-Fi 6E',
+            SER8: 'Simple 2,5GbE, Wi-Fi 6',
             Gagnant: 'UM890 Pro (Dual LAN)',
           },
           {
@@ -1043,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ce test repose sur des spécifications vérifiées et des estimations fondées — pas sur des tests indépendants ni des benchmarks mesurés par PromptQuorum.',
         items: [
           '**Vérifié (par rapport aux spécifications et aux sources indépendantes):** architecture CPU/GPU/RAM, stockage, OCuLink, réseau, ports, TDP de base',
-          '**Estimé à partir du matériel (pas mesuré indépendamment sur cette unité):** aptitude aux LLM locaux (compatibilité 7B/13B-14B), débit typique ~8–18 tok/sec (7B Q4_K_M à partir de rapports tiers Vulkan), consommation électrique 50–65 W iGPU uniquement, comportement thermique et acoustique',
+          '**Estimé à partir du matériel ou rapporté par des tiers (non mesuré par PromptQuorum) :** la compatibilité LLM locale (7B et 13B–14B) est une estimation ; nous ne donnons pas de débit en tokens par seconde ; consommation et bruit viennent de tests tiers',
           '**Non testé indépendamment:** tok/sec sur cette unité spécifique, fiabilité en continu 24/7, limitation thermique sous charges très élevées, performance réelle eGPU OCuLink (aucune donnée de test utilisateur disponible)',
         ],
       },
@@ -1054,8 +1038,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Le UM890 Pro n\'est pas pour tout le monde.** Si vous ressemblez à l\'un des profils ci-dessous, un modèle moins cher pourrait faire l\'affaire.',
         items: [
           'Vous ne lancerez qu\'un seul modèle 7B à perpétuité — le SER8 offre la même performance iGPU sans payer l\'extensibilité.',
-          'Votre espace est compté en centimètres — ses 67 mm de haut le rendent moins compact qu\'un Beelink.',
-          'Votre réseau n\'utilise pas la fibre — un seul lien Gigabit vous suffit ; payer pour le double 2,5GbE n\'a pas de sens.',
+          'Votre espace est compté en centimètres — ses 61 mm de haut le rendent moins compact qu\'un Beelink.',
+          'Votre routeur n\'a pas de ports 2.5GbE — un seul lien Gigabit suffit pour Home Assistant et les LLM.',
           'Vous ne souhaitez pas payer une montée en gamme à 96 GB — le barebone + SO-DIMM à bas prix est OK, mais sinon, les box N150 économiques (Beelink EQ14) coûtent bien moins cher.',
           'Vous voulez une box GPU intégrée dès le départ — l\'OCuLink est une voie de mise à niveau, pas une GPU embarquée. Pour cela, regardez le GEEKOM A9 Max (iGPU similaire, plafond RAM 128 GB, pas OCuLink).',
         ],
@@ -1074,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La variante barebone permet de fournir votre propre RAM et SSD',
           '**Inconvénients**',
           'Coûte plus qu\'un Beelink SER8 pour des performances iGPU seule similaires',
-          'Châssis plus grand (67 mm de haut) que la plupart des box ici',
+          'Châssis plus grand (61 mm de haut) que la plupart des box ici',
           'Un GPU externe implique coût, place et bruit supplémentaires — plus vraiment « mini » une fois ajouté',
           'Le NPU n\'accélère pas les LLM locaux',
         ],
@@ -1083,22 +1067,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'Contexte acheteur : droits de douane & disponibilité (2026)',
         content:
-          '**Le UM890 Pro est fabriqué en Chine, son prix final reflète donc les mesures commerciales 2026 — une raison de traiter tout prix comme une cible mouvante.** Les faits ci-dessous sont un contexte acheteur, pas un avis éditorial.',
+          '**Vérifiez le prix actuel chez le revendeur avant d\'acheter.** La page américaine de Minisforum affichait 439,90 $ le 12 décembre 2026 (barebone) ; les prix des versions configurées ont été relevés le 25 octobre 2026. Droits et taxes peuvent s\'ajouter.',
         items: [
-          'États-Unis : les droits Section 301 sur l\'électronique chinoise restent en vigueur en 2026 ; les droits « IEEPA » distincts de 2025 ont été invalidés par la Cour suprême en février 2026 et remplacés par un droit Section 122 temporaire et plafonné. L\'exemption « de minimis » en franchise sous 800 $ pour les imports directs a aussi pris fin.',
-          'UE (concerne DE/FR) : il n\'y a pas de droit UE général sur les mini-PC finis, mais depuis août 2026 le seuil de franchise de 150 € sur les petits colis directs de Chine a été supprimé et de petits frais de traitement par colis ajoutés.',
-          'Hypothèse (tendance macro, pas un fait par produit) : la capacité d\'export chinoise redirigée a maintenu une forte disponibilité de ces marques en UE et aux États-Unis, ce qui soutient globalement des prix compétitifs.',
-          'Effet net : vérifiez le prix actuel chez le revendeur avant d\'acheter — les chiffres ici sont des prix catalogue du magasin officiel en USD (vérifié le 2026-10-25) et restent indicatifs.',
+          'Prix catalogue du magasin officiel : 439,90 $ en barebone, 823,90 $ avec 32 GB + 1 TB et 999,90 $ avec 64 GB + 1 TB (prix US).',
+          'Les droits de douane et taxes dépendent de votre pays et du lieu d\'expédition du vendeur ; ils peuvent modifier le coût final.',
+          'Le 12 décembre 2026, la page produit officielle affichait toutes les variantes comme épuisées ; les prix et stocks tiers n\'ont pas été vérifiés.',
+          'Aucun programme d\'affiliation : ce test ne touche aucune commission. Le lien vers Minisforum sert la transparence des prix.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'Où acheter & prix actuel',
         content:
-          '**Les prix bougent d\'une semaine à l\'autre, vérifiez donc le prix en direct plutôt que de vous fier à un chiffre figé.** Au 2026-10-25, le magasin officiel (prix US en USD) liste le UM890 Pro de 439,90 $ en barebone à 823,90 $ avec 32 GB et 1 TB, et 999,90 $ avec 64 GB et 1 TB. La disponibilité varie aussi : lors de ce contrôle, la page produit officielle affichait toutes les configurations comme épuisées — prévoyez un délai ou vérifiez chez des revendeurs tiers (prix et stocks non vérifiés ici).',
+          '**Vérifiez le prix actuel sur Minisforum.com.** Le 12 décembre 2026, la page produit officielle affichait toutes les variantes comme épuisées ; prévoyez un délai ou consultez des revendeurs tiers (prix et stocks non vérifiés ici).',
         items: [
           'Décidez barebone vs préassemblé : le barebone est moins cher si vous avez déjà des SO-DIMM DDR5 et un SSD NVMe.',
-          'La page officielle de Minisforum affichait tous les SKU comme épuisés (vérifié le 2026-10-25) — des revendeurs tiers comme Amazon ou Newegg peuvent lister les mêmes configurations à des prix différents, non vérifiés ici, donc comparez avant d\'acheter.',
+          'La page officielle de Minisforum affichait toutes les variantes comme épuisées le 12 décembre 2026. Amazon, Newegg ou d\'autres vendeurs peuvent proposer les mêmes configurations à des prix différents, non vérifiés ici.',
         ],
         affiliateLinks: [
           { label: 'Vérifier le prix actuel — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
@@ -1123,11 +1107,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Le Minisforum UM890 Pro peut-il faire tourner des LLM locaux ?', a: 'Oui. Sur son iGPU Radeon 780M, il fait confortablement tourner un modèle 7B sur Ollama et accueille 13B–14B avec plus de RAM. Avec un GPU externe via OCuLink, il fait tourner les grands modèles bien plus vite. Ces chiffres sont estimés d\'après son matériel vérifié, pas un benchmark figé.' },
           { q: 'Quelle taille de modèle tient dans sa RAM ?', a: 'Avec 32 GB, un modèle 7B est confortable. Passer à 64–96 GB accueille 13B–14B confortablement et un modèle 30B à faible débit sur l\'iGPU. Pour une inférence rapide des grands modèles, ajoutez un GPU via le port OCuLink.' },
           { q: 'À quoi sert le port OCuLink ?', a: 'OCuLink est un connecteur PCIe 4.0 ×4 (environ 64 Gbps) qui relie un dock GPU externe. Il est plus rapide que USB4/Thunderbolt pour un GPU dédié, donnant au UM890 Pro une vraie voie de mise à niveau vers une inférence rapide des grands modèles — la principale raison de le préférer à un Beelink SER8.' },
-          { q: 'Le UM890 Pro est-il bon pour Home Assistant et l\'usage permanent ?', a: 'Oui. Il fait tourner ensemble Home Assistant, Ollama, Whisper et Frigate, et ses deux 2.5GbE et le Wi-Fi 6E en font un serveur maison bien connecté. La consommation de base est de 45 W, configurable jusqu\'à environ 70 W.' },
-          { q: 'La RAM est-elle évolutive ?', a: 'Oui. Le UM890 Pro utilise deux emplacements SO-DIMM DDR5 évolutifs par l\'utilisateur et prend en charge jusqu\'à 96 GB (certains revendeurs indiquent 64 GB). Il a aussi deux emplacements M.2 pour le stockage.' },
-          { q: 'Combien consomme le UM890 Pro ?', a: 'Il fonctionne à 45 W de base et jusqu\'à environ 70 W en charge en mode performance, avec bien moins au repos. Ajouter un GPU externe via OCuLink augmente sensiblement la consommation totale.' },
-          { q: 'UM890 Pro ou Beelink SER8 ?', a: 'Au quotidien, ils se comportent pareil sur un modèle 7B. Choisissez le UM890 Pro pour sa voie eGPU OCuLink, ses deux 2.5GbE, le Wi-Fi 6E et le plafond RAM de 96 GB ; choisissez le SER8 pour économiser si vous n\'avez pas besoin de cette extension.' },
-          { q: 'Où est fabriqué le Minisforum UM890 Pro, et cela affecte-t-il le prix ?', a: 'Il est fabriqué en Chine. En 2026, les mesures d\'importation US (droits Section 301, fin de l\'exemption de minimis sous 800 $) et la suppression par l\'UE du seuil de 150 € sur les petits colis peuvent affecter le coût final ; vérifiez donc le prix actuel chez le revendeur plutôt que de vous fier à un chiffre figé.' },
+          { q: 'Le UM890 Pro est-il bon pour Home Assistant et l\'usage permanent ?', a: 'Oui. Il fait tourner ensemble Home Assistant, Ollama, Whisper et Frigate, et ses deux 2.5GbE et le Wi-Fi 6E en font un serveur maison bien connecté. Des tests tiers ont mesuré environ 7–14 W au repos.' },
+          { q: 'La RAM est-elle évolutive ?', a: 'Oui. Le UM890 Pro utilise deux emplacements SO-DIMM DDR5 et prend en charge jusqu\'à 96 GB. L\'un des deux emplacements M.2 est occupé par l\'adaptateur OCuLink si vous branchez un GPU externe.' },
+          { q: 'Combien consomme le UM890 Pro ?', a: 'Des tests tiers ont mesuré à la prise environ 7–14 W au repos et environ 80–96 W en charge. Le processeur tourne à 54 W soutenus, jusqu\'à 70 W en mode performance du BIOS. Un GPU externe consomme en plus.' },
+          { q: 'UM890 Pro ou Beelink SER8 ?', a: 'Au quotidien, ils devraient se comporter de la même façon avec un modèle 7B. Prenez le UM890 Pro pour OCuLink, les deux 2.5GbE et le Wi-Fi 6E ; prenez le SER8 si vous n\'avez pas besoin de cette extension.' },
+          { q: 'Où est fabriqué le Minisforum UM890 Pro, et cela affecte-t-il le prix ?', a: 'Il est fabriqué en Chine. Les droits de douane et taxes dépendent de votre pays et du lieu d\'expédition ; vérifiez donc le total au paiement.' },
+          { q: '32 GB suffisent-ils, ou faut-il 64 GB ?', a: 'Pour un seul modèle 7B, 32 GB suffisent. Pour plusieurs modèles, d\'autres services comme Frigate ou des modèles 13B–14B, prenez 64 GB.' },
+          { q: 'La version barebone vaut-elle le coup ?', a: 'Oui si vous avez déjà des SO-DIMM DDR5 et un SSD NVMe. Il faut les installer et tester vous-même ; sinon, une version préconfigurée est plus simple.' },
+          { q: 'Puis-je ajouter un GPU NVIDIA via OCuLink ?', a: 'Oui. OCuLink (PCIe 4.0 x4) relie des docks GPU pour cartes de bureau comme une NVIDIA RTX. Minisforum listait son dock DEG1 à 109,90 $ le 12 décembre 2026 ; carte graphique et alimentation en sus.' },
+          { q: 'Convient-il au fonctionnement 24h/24 ?', a: 'Il est conçu pour : des tests tiers ont mesuré une faible consommation au repos et un fonctionnement discret en mode équilibré. Il a un ventilateur. PromptQuorum n\'a pas mené de test de longue durée.' },
+          { q: 'Quelle différence entre le Ryzen 8945HS et le 8845HS ?', a: 'Le 8945HS a une fréquence de base supérieure de 200 MHz et un boost supérieur de 100 MHz. Les deux ont la même iGPU Radeon 780M, les performances LLM devraient donc être très proches.' },
+          { q: 'OCuLink supprime-t-il un emplacement SSD ?', a: 'Oui. Le port OCuLink est alimenté par un adaptateur placé dans l\'un des deux emplacements M.2 2280 ; il reste donc un emplacement SSD. OCuLink ne se branche pas à chaud : allumez le dock avant le mini-PC et ne le débranchez pas en marche.' },
+          { q: 'Le UM890 Pro est-il bruyant ?', a: 'Notebookcheck a mesuré environ 27 dB(A) au repos et environ 34 dB(A) en charge en mode équilibré par défaut. Le mode performance du BIOS (jusqu\'à 70 W) est nettement plus bruyant. PromptQuorum ne l\'a pas mesuré.' },
+          { q: 'Linux fonctionne-t-il sur le UM890 Pro ?', a: 'Liliputing a indiqué qu\'Ubuntu 24.04 fonctionnait sans problème majeur. Les versions préconfigurées sont livrées avec Windows et il n\'y avait pas de pilotes Linux dédiés à ce moment ; vérifiez votre distribution avant achat.' },
         ],
       },
       relatedReading: {
@@ -1141,42 +1133,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home) — Pi vs mini-PC vs NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Test Minisforum UM890 Pro (2026) : serveur IA local',
-      reviewBody:
-        'Le Minisforum UM890 Pro est un mini-PC Ryzen 9 8945HS doté d\'un iGPU Radeon 780M, jusqu\'à 96 GB DDR5 et d\'un port OCuLink pour un GPU externe. Il fait tourner Home Assistant plus un LLM local 7B et constitue la box évolutive de montée en gamme, à partir de 439,90 $ en barebone (prix catalogue du magasin officiel en USD).',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/fr/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'Mini-PC avec AMD Ryzen 9 8945HS, iGPU Radeon 780M, jusqu\'à 96 GB DDR5 et un port eGPU OCuLink, pour l\'IA locale et l\'usage serveur maison.',
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Minisforum : page produit UM890 Pro](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink : page produit SER8](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -1186,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-es.webp',
     seoTitle: 'Minisforum UM890 Pro 2026: specs oficiales y precio',
     intro:
-      'El Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, hasta 96 GB DDR5) es el mini PC versátil de gama superior para un hogar inteligente con IA local. Con precios de lista de la tienda oficial desde $439.90 en versión barebones hasta $823.90 con 32 GB y 1 TB (precios de EE. UU. en USD, comprobado el 2026-10-25; los precios en tu país pueden variar según impuestos locales), iguala a un Beelink SER8 en el modelo local pero añade dos puertos 2.5GbE, Wi-Fi 6E y un puerto OCuLink para una GPU externa. Este análisis verifica sus especificaciones, fija expectativas honestas sobre la velocidad del LLM local y explica quién debería pagar el sobrecoste frente a un SER8.',
+      'El Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, hasta 96 GB DDR5) es el mini PC versátil de gama superior para un hogar inteligente con IA local. Con precios de lista de la tienda oficial desde $439.90 en versión barebones hasta $823.90 con 32 GB y 1 TB (precios de EE. UU. en USD; los precios en tu país pueden variar según impuestos locales), iguala a un Beelink SER8 en el modelo local pero añade dos puertos 2.5GbE, Wi-Fi 6E y un puerto OCuLink para una GPU externa. Este análisis verifica sus especificaciones, fija expectativas honestas sobre la velocidad del LLM local y explica quién debería pagar el sobrecoste frente a un SER8.',
     metaDescription:
       'Specs oficiales Minisforum UM890 Pro 2026: Ryzen 9 8945HS, Radeon 780M, hasta 96 GB DDR5, eGPU OCuLink, dos 2.5GbE. Para Home Assistant + LLM local 7B.',
     twitterDescription:
@@ -1203,12 +1178,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs mini pc oculink',
     ],
     leadAnswerBlock:
-      '**El Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, hasta 96 GB DDR5) ejecuta Home Assistant más un LLM local 7B como un Beelink SER8, pero añade dos puertos 2.5GbE, Wi-Fi 6E y un puerto OCuLink para una GPU externa — desde $439.90 en barebones hasta $823.90 con 32 GB y 1 TB (precio de lista de la tienda oficial en USD, comprobado el 2026-10-25; agotado en la página oficial).** Cómpralo si quieres un servidor doméstico ampliable con una vía real hacia una inferencia más rápida de modelos grandes.',
+      '**El Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, hasta 96 GB DDR5) ejecuta Home Assistant más un LLM local 7B como un Beelink SER8, pero añade dos puertos 2.5GbE, Wi-Fi 6E y un puerto OCuLink para una GPU externa — desde $439.90 en barebones hasta $823.90 con 32 GB y 1 TB (precio de lista de la tienda oficial en USD; agotado en la página oficial el 12 de diciembre de 2026).** Cómpralo si quieres un servidor doméstico ampliable con una vía real hacia una inferencia más rápida de modelos grandes.',
     quickAnswerTop: {
       es: {
         question: '¿Es bueno el Minisforum UM890 Pro para IA local y Home Assistant?',
         answer:
-          'Sí — es la opción ampliable de gama superior. El Ryzen 9 8945HS (8 núcleos/16 hilos), la iGPU Radeon 780M y hasta 96 GB de DDR5 ejecutan Home Assistant, Ollama, Whisper y Frigate a la vez; un modelo 7B va cómodo y 13B–14B caben con más RAM. Sus diferenciadores son dos puertos 2.5GbE, Wi-Fi 6E y un puerto OCuLink que conecta una GPU externa para una inferencia de modelos grandes realmente rápida. Los precios de lista de la tienda oficial van desde $439.90 en barebones hasta $823.90 con 32 GB y 1 TB (comprobado el 2026-10-25, agotado en la página oficial); el Beelink SER8 figura allí a $799 con 24 GB y 1 TB, así que las configuraciones difieren, pero el UM890 Pro añade ampliación real.',
+          'Sí — es la opción ampliable de gama superior. El Ryzen 9 8945HS (8 núcleos/16 hilos), la iGPU Radeon 780M y hasta 96 GB de DDR5 ejecutan Home Assistant, Ollama, Whisper y Frigate a la vez; un modelo 7B va cómodo y 13B–14B caben con más RAM. Sus diferenciadores son dos puertos 2.5GbE, Wi-Fi 6E y un puerto OCuLink que conecta una GPU externa para una inferencia de modelos grandes realmente rápida. Los precios de lista de la tienda oficial van desde $439.90 en barebones hasta $823.90 con 32 GB y 1 TB (agotado en la página oficial el 12 de diciembre de 2026); el Beelink SER8 figura allí a $799 con 24 GB y 1 TB, así que las configuraciones difieren, pero el UM890 Pro añade ampliación real.',
         bullets: [
           'CPU: Ryzen 9 8945HS — 8 núcleos / 16 hilos, Radeon 780M (12 CU, RDNA 3)',
           'RAM: DDR5-5600 doble canal, dos SO-DIMM ampliables por el usuario, hasta 96 GB',
@@ -1216,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Red/ampliación: dos 2.5GbE, Wi-Fi 6E, 2× USB4, puerto eGPU OCuLink',
           'Precio de lista de la tienda oficial: $439.90 barebones / $823.90 con 32 GB + 1 TB (agotado en la última comprobación) — gama superior ampliable',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1249,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El puerto eGPU OCuLink vale el sobrecoste frente a un Beelink SER8',
           '**Pasa del UM890 Pro si:**',
           'Solo vas a ejecutar un modelo 7B y nunca planeas una GPU externa — un Beelink SER8 ahorra dinero con el mismo rendimiento de iGPU',
-          'Necesitas una caja realmente compacta — los 67 mm de altura son más voluminosos que la mayoría de mini PCs',
+          'Necesitas una caja realmente compacta — los 61 mm de altura son más voluminosos que la mayoría de mini PCs',
           'Tu red ya está al límite — un único enlace 1GbE o 2.5GbE es suficiente',
           'Tienes un presupuesto ajustado — el SER8 y las cajas N150 más pequeñas cuestan menos',
         ],
@@ -1274,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto — para quién es',
         content:
-          '**Compra el Minisforum UM890 Pro si quieres una caja de IA local de la clase SER8 con margen de crecimiento — más RAM disponible, dos 2.5GbE y un puerto OCuLink para una GPU externa.** Para un modelo 7B en Home Assistant rinde como un Beelink SER8; la razón para pagar algo más es la ampliación. Si nunca piensas añadir una GPU o un segundo enlace de red, el SER8 ahorra dinero con un rendimiento diario similar.\n\nSu caso de uso más fuerte es un **servidor doméstico ampliable** — empieza con la iGPU y añade después una GPU externa OCuLink cuando quieras inferencia rápida de 13B–30B. La versión barebones también te permite poner tu propia RAM y SSD.',
+          '**Compra el Minisforum UM890 Pro si quieres una caja de IA local de la clase SER8 con margen de crecimiento — dos 2.5GbE y un puerto OCuLink para una GPU externa.** Para un modelo 7B en Home Assistant rinde como un Beelink SER8; la razón para pagar algo más es la ampliación. Si nunca piensas añadir una GPU o un segundo enlace de red, el SER8 ahorra dinero con un rendimiento diario similar.\n\nSu caso de uso más fuerte es un **servidor doméstico ampliable** — empieza con la iGPU y añade después una GPU externa OCuLink cuando quieras inferencia rápida de 13B–30B. La versión barebones también te permite poner tu propia RAM y SSD.',
         affiliateLinks: [
           { label: 'Consultar precio actual — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -1283,9 +1258,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Especificaciones',
         content:
-          '**Todas las especificaciones siguientes se verificaron frente a Minisforum y fuentes de análisis independientes en agosto de 2026.** El máximo de RAM es 96 GB en la página oficial (algunos vendedores aún indican 64 GB). Se envía barebones o preconfigurado según la SKU.',
+          '**Las especificaciones se han contrastado con la página oficial de Minisforum y análisis independientes; PromptQuorum no ha probado este equipo.** La página oficial indica hasta 96 GB de RAM. Se vende en versión barebones o preconfigurada según la SKU.',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro frente a Beelink SER8: misma gama de CPU/iGPU (Ryzen 8945HS/8845HS, Radeon 780M 12 CU), pero el UM890 Pro añade un techo de 96 GB de RAM, dos puertos 2.5GbE, Wi-Fi 6E y un puerto OCuLink PCIe 4.0 ×4 para una GPU externa.',
+        imageCaption: 'UM890 Pro frente a Beelink SER8: misma gama Radeon 780M; el UM890 Pro añade dos puertos 2.5GbE, Wi-Fi 6E y un puerto eGPU OCuLink (PCIe 4.0 x4) que ocupa una ranura M.2.',
         columns: ['Especificación', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { 'Especificación': 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -1293,23 +1268,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Especificación': 'iGPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU, RDNA 3' },
           { 'Especificación': 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI, 16 TOPS (39 TOPS plataforma total)' },
           { 'Especificación': 'RAM', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 doble canal; 2 ranuras SO-DIMM; hasta 96 GB (ampliable por el usuario)' },
-          { 'Especificación': 'Almacenamiento', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0; hasta 8 TB' },
+          { 'Especificación': 'Almacenamiento', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0 (1 con OCuLink); hasta 8 TB' },
           { 'Especificación': 'Puertos', 'Minisforum UM890 Pro (8945HS)': '2× USB4 (40 Gbps, 100 W PD-in), 4× USB-A 10 Gbps, HDMI 2.1, DP 1.4, OCuLink (PCIe 4.0 ×4), 3.5 mm' },
           { 'Especificación': 'Red', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE, Wi-Fi 6E, Bluetooth 5.3' },
-          { 'Especificación': 'TDP', 'Minisforum UM890 Pro (8945HS)': '45 W base, configurable hasta ~70 W' },
-          { 'Especificación': 'Dimensiones', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { 'Especificación': 'SO', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro en las SKU preconfiguradas (Linux/Proxmox compatible)' },
+          { 'Especificación': 'TDP', 'Minisforum UM890 Pro (8945HS)': '54 W sostenidos; hasta 70 W en modo rendimiento' },
+          { 'Especificación': 'Dimensiones', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { 'Especificación': 'Consumo en el enchufe (terceros)', 'Minisforum UM890 Pro (8945HS)': 'Reposo ~7–14 W; carga ~80–96 W' },
+          { 'Especificación': 'Ruido (Notebookcheck)', 'Minisforum UM890 Pro (8945HS)': '~27 dB(A) en reposo; ~34 dB(A) en carga' },
+          { 'Especificación': 'SO', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro en las SKU preconfiguradas' },
           { 'Especificación': 'Precio (indicativo)', 'Minisforum UM890 Pro (8945HS)': 'Lista: $439.90 barebones / $823.90 (32 GB+1 TB) / $999.90 (64 GB+1 TB); agotado en la última comprobación' },
         ],
         items: [
           'El puerto OCuLink (PCIe 4.0 ×4, ~64 Gbps) conecta un dock de GPU externa — una vía más rápida que USB4/Thunderbolt para una GPU dedicada.',
-          'Dos ranuras SO-DIMM y dos ranuras M.2 ampliables por el usuario facilitan ampliar la RAM y el almacenamiento.',
+          'Dos ranuras SO-DIMM y dos M.2 2280 facilitan las ampliaciones, pero el adaptador OCuLink ocupa una ranura M.2: con una GPU externa queda una ranura para SSD.',
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: '¿Qué configuración elegir?',
-        content: 'El UM890 Pro se vende en varias variantes. Aquí te mostramos cómo elegir según tu carga de trabajo. **Los precios de abajo son precios de lista de la tienda oficial en USD (comprobado el 2026-10-25; los precios en tu país pueden variar según impuestos locales)** — consulta al minorista para los precios actuales.',
+        content: 'El UM890 Pro se vende en varias variantes. Aquí te mostramos cómo elegir según tu carga de trabajo. **Los precios de abajo son precios de lista de la tienda oficial en USD (los precios en tu país pueden variar según impuestos locales)** — consulta al minorista para los precios actuales.',
         columns: ['Configuración', 'Ideal para', 'Precio de lista', 'Modelo máx recomendado'],
         rows: [
           {
@@ -1339,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Estimado a partir de especificaciones, no medido.** Todas las combinaciones RAM/modelo asumen Ollama con cuantización Q4_K_M.',
-          'Los precios cambian cada semana; consulta al minorista antes de comprar. Estas cifras son precios de lista de la tienda oficial en USD (comprobado el 2026-10-25); una SKU de 96 GB + 2 TB no figura en la página oficial, consulta la oferta actual.',
+          'Consulta al vendedor antes de comprar. La SKU de 96 GB + 2 TB no figura en la página oficial; revisa ofertas de terceros.',
           'La velocidad del SSD importa menos para LLM locales que para el arranque del OS; una SSD SATA funciona, NVMe es mejor.',
         ],
         affiliateLinks: [
@@ -1353,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**En la iGPU, el UM890 Pro ejecuta con comodidad un modelo 7B y admite 13B–14B con más RAM; su verdadera ventaja es el puerto OCuLink, que conecta una GPU externa para una inferencia de modelos grandes realmente rápida — todas las cifras están estimadas a partir del hardware verificado, no de un benchmark medido.** Sin una GPU externa, los modelos grandes están limitados por el ancho de banda de memoria, como cualquier caja de memoria compartida.',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Ajuste de LLM local por nivel de RAM en la iGPU Radeon 780M: 32 GB ejecutan un modelo 7B con comodidad, 64–96 GB permiten 13B–14B con comodidad más un modelo 30B a bajo rendimiento, y una GPU externa por OCuLink elimina el límite de RAM/iGPU para una inferencia rápida de 13B–30B+.',
+        imageCaption: 'Ajuste estimado de LLM local por nivel de RAM en la iGPU Radeon 780M: 32 GB para un modelo 7B, 64–96 GB añaden 13B–14B y un 30B lento; con una GPU externa por OCuLink, la VRAM de la tarjeta marca el límite.',
         items: [
           'Con 32 GB, un modelo 7B va cómodo; 64–96 GB abren 13B–14B con comodidad y un modelo 30B a bajo rendimiento.',
           'OCuLink añade una GPU de escritorio externa para una velocidad que la iGPU no alcanza — un diferenciador frente a las cajas solo con USB4.',
@@ -1380,13 +1357,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Aspecto: 'RAM máx',
             'UM890 Pro': '96 GB (SO-DIMM ampliable)',
-            SER8: '64 GB (SO-DIMM ampliable)',
-            Ganador: 'UM890 Pro',
+            SER8: 'SKU hasta 64 GB; ficha: 256 GB',
+            Ganador: 'Sin ganador claro',
           },
           {
             Aspecto: 'Red',
             'UM890 Pro': 'Dual 2,5GbE, Wi-Fi 6E',
-            SER8: 'Simple 2,5GbE, Wi-Fi 6E',
+            SER8: 'Simple 2,5GbE, Wi-Fi 6',
             Ganador: 'UM890 Pro (Dual LAN)',
           },
           {
@@ -1431,24 +1408,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Esta reseña se basa en especificaciones verificadas y estimaciones fundadas — no en pruebas independientes ni benchmarks medidos por PromptQuorum.',
         items: [
           '**Verificado (frente a especificaciones y fuentes independientes):** arquitectura CPU/GPU/RAM, almacenamiento, OCuLink, red, puertos, TDP base',
-          '**Estimado a partir del hardware (no medido independientemente en esta unidad):** aptitud para LLM locales (encaje 7B/13B-14B), rendimiento típico ~8–18 tok/sec (7B Q4_K_M a partir de informes de terceros Vulkan), consumo eléctrico 50–65 W solo iGPU, comportamiento térmico y acústico',
+          '**Estimado a partir del hardware o comunicado por terceros (no medido por PromptQuorum):** el encaje de LLM locales (7B y 13B–14B) es una estimación; no damos cifras de tokens por segundo; el consumo y el ruido proceden de análisis de terceros',
           '**No probado independientemente:** tok/sec en esta unidad específica, fiabilidad continua 24/7, limitación térmica bajo cargas muy altas, rendimiento real eGPU OCuLink (sin datos de prueba de usuario disponibles)',
         ],
       },
 
       prosCons: {
-      whoShouldNotBuy: {
-        id: 'who-should-not-buy',
-        title: 'Quién no debería comprarlo',
-        content: '**El UM890 Pro no es para todos.** Si te identificas con alguno de los perfiles de abajo, un modelo más barato podría funcionar.',
-        items: [
-          'Solo ejecutarás un modelo 7B para siempre — el SER8 ofrece el mismo rendimiento iGPU sin pagar la ampliación.',
-          'Tu espacio es limitado — sus 67 mm de alto lo hacen menos compacto que un Beelink.',
-          'Tu red no usa fibra — un único enlace Gigabit te basta; pagar por dual 2,5GbE no tiene sentido.',
-          'No quieres pagar la escalada a 96 GB — el barebone + SO-DIMM barato va bien, pero sino, las cajas N150 económicas (Beelink EQ14) cuestan mucho menos.',
-          'Quieres una caja con GPU integrada ya — OCuLink es una vía de mejora, no una GPU embebida. Para eso, mira el GEEKOM A9 Max (iGPU similar, límite RAM 128 GB, sin OCuLink).',
-        ],
-      },
 
         id: 'pros-cons',
         title: 'Ventajas y desventajas',
@@ -1462,31 +1427,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La versión barebones te permite poner tu propia RAM y SSD',
           '**Desventajas**',
           'Cuesta más que un Beelink SER8 para un rendimiento similar solo con iGPU',
-          'Chasis más grande (67 mm de alto) que la mayoría de las cajas aquí',
+          'Chasis más grande (61 mm de alto) que la mayoría de las cajas aquí',
           'Una GPU externa implica coste, espacio y ruido extra — deja de ser realmente «mini» una vez añadida',
           'La NPU no acelera los LLM locales',
+        ],
+      },
+      whoShouldNotBuy: {
+        id: 'who-should-not-buy',
+        title: 'Quién no debería comprarlo',
+        content: '**El UM890 Pro no es para todos.** Si te identificas con alguno de los perfiles de abajo, un modelo más barato podría funcionar.',
+        items: [
+          'Solo ejecutarás un modelo 7B para siempre — el SER8 ofrece el mismo rendimiento iGPU sin pagar la ampliación.',
+          'Tu espacio es limitado — sus 61 mm de alto lo hacen menos compacto que un Beelink.',
+          'Tu router no tiene puertos 2.5GbE — un enlace Gigabit basta para Home Assistant y los LLM.',
+          'No quieres pagar la escalada a 96 GB — el barebone + SO-DIMM barato va bien, pero sino, las cajas N150 económicas (Beelink EQ14) cuestan mucho menos.',
+          'Quieres una caja con GPU integrada ya — OCuLink es una vía de mejora, no una GPU embebida. Para eso, mira el GEEKOM A9 Max (iGPU similar, límite RAM 128 GB, sin OCuLink).',
         ],
       },
       tradeNote: {
         id: 'trade-note',
         title: 'Contexto del comprador: aranceles y disponibilidad (2026)',
         content:
-          '**El UM890 Pro se fabrica en China, por lo que su precio final refleja las medidas comerciales de 2026 — una razón para tratar cualquier precio como un objetivo móvil.** Los datos siguientes son contexto para el comprador, no opinión editorial.',
+          '**Consulta el precio actual en la tienda antes de comprar.** La página estadounidense de Minisforum mostraba $439.90 el 12 de diciembre de 2026 (barebones); los precios configurados se anotaron el 25 de octubre de 2026. Puede haber aranceles e impuestos aparte.',
         items: [
-          'EE. UU.: los aranceles de la Sección 301 sobre la electrónica china siguen vigentes en 2026; los aranceles «IEEPA» separados de 2025 fueron anulados por el Tribunal Supremo en febrero de 2026 y sustituidos por un arancel temporal y limitado de la Sección 122. La exención «de minimis» libre de aranceles por debajo de 800 $ para importaciones directas también terminó.',
-          'UE (afecta a DE/FR): no hay un arancel general de la UE sobre los mini PC terminados, pero desde agosto de 2026 se eliminó el umbral libre de aranceles de 150 € para paquetes directos de bajo valor desde China y se añadió una pequeña tasa de gestión por paquete.',
-          'Supuesto (tendencia macro, no un dato por producto): la capacidad de exportación china redirigida ha mantenido alta la disponibilidad de estas marcas en la UE y EE. UU., lo que respalda en general precios competitivos.',
-          'Efecto neto: verifica el precio actual en la tienda antes de comprar — las cifras aquí son precios de lista de la tienda oficial en USD (comprobado el 2026-10-25) e indicativas.',
+          'Precios de lista de la tienda oficial: $439.90 en barebones, $823.90 con 32 GB + 1 TB y $999.90 con 64 GB + 1 TB (EE. UU.).',
+          'Los aranceles e impuestos dependen de tu país y del lugar desde el que envíe el vendedor, por lo que pueden cambiar el coste final.',
+          'El 12 de diciembre de 2026 la página oficial mostraba todas las variantes como agotadas; no se verificaron precios ni existencias de terceros.',
+          'Sin programa de afiliados: este análisis no gana comisión. El enlace a Minisforum es por transparencia de precios.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'Dónde comprar y precio actual',
         content:
-          '**Los precios cambian de una semana a otra, así que consulta el precio en vivo en lugar de fiarte de una cifra fija.** El 2026-10-25, la tienda oficial (precios de EE. UU. en USD) lista el UM890 Pro desde $439.90 en barebones hasta $823.90 con 32 GB y 1 TB, y $999.90 con 64 GB y 1 TB. La disponibilidad también varía: en esa comprobación, la página oficial del producto mostraba todas las configuraciones como agotadas — cuenta con algo de espera o revisa vendedores externos (sus precios y existencias no se verificaron aquí).',
+          '**Consulta el precio actual en Minisforum.com.** El 12 de diciembre de 2026 la página oficial mostraba todas las variantes como agotadas; cuenta con esperar o revisa vendedores externos (precios y existencias no verificados aquí).',
         items: [
           'Decide barebones vs preconfigurado: barebones es más barato si ya tienes SO-DIMM DDR5 y un SSD NVMe.',
-          'La página oficial de Minisforum mostraba todas las SKU agotadas (comprobado el 2026-10-25) — vendedores externos como Amazon o Newegg pueden listar las mismas configuraciones a precios distintos, no verificados aquí, así que compara antes de comprar.',
+          'La página oficial de Minisforum mostraba todas las variantes agotadas el 12 de diciembre de 2026. Amazon, Newegg u otros vendedores pueden listar las mismas configuraciones a precios distintos, no verificados aquí.',
         ],
         affiliateLinks: [
           { label: 'Consultar precio actual — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
@@ -1511,11 +1488,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Puede el Minisforum UM890 Pro ejecutar LLM locales?', a: 'Sí. En su iGPU Radeon 780M ejecuta con comodidad un modelo 7B en Ollama y admite 13B–14B con más RAM. Con una GPU externa por OCuLink ejecuta modelos grandes mucho más rápido. Estas cifras están estimadas a partir de su hardware verificado, no de un benchmark fijo.' },
           { q: '¿Qué tamaño de modelo cabe en su RAM?', a: 'Con 32 GB, un modelo 7B va cómodo. Ampliar a 64–96 GB admite 13B–14B con comodidad y un modelo 30B a bajo rendimiento en la iGPU. Para inferencia rápida de modelos grandes, añade una GPU a través del puerto OCuLink.' },
           { q: '¿Para qué sirve el puerto OCuLink?', a: 'OCuLink es un conector PCIe 4.0 ×4 (unos 64 Gbps) que enlaza un dock de GPU externa. Es más rápido que USB4/Thunderbolt para una GPU dedicada, dando al UM890 Pro una vía real de mejora hacia una inferencia rápida de modelos grandes — la razón principal para elegirlo frente a un Beelink SER8.' },
-          { q: '¿Es bueno el UM890 Pro para Home Assistant y el uso continuo?', a: 'Sí. Ejecuta Home Assistant, Ollama, Whisper y Frigate a la vez, y sus dos 2.5GbE y Wi-Fi 6E lo convierten en un servidor doméstico bien conectado. El consumo base es de 45 W, configurable hasta unos 70 W.' },
-          { q: '¿Es ampliable la RAM?', a: 'Sí. El UM890 Pro usa dos ranuras SO-DIMM DDR5 ampliables por el usuario y admite hasta 96 GB (algunos vendedores indican 64 GB). También tiene dos ranuras M.2 para almacenamiento.' },
-          { q: '¿Cuánta energía consume el UM890 Pro?', a: 'Funciona a 45 W base y hasta unos 70 W bajo carga en modo rendimiento, con mucho menos en reposo. Añadir una GPU externa por OCuLink aumenta notablemente el consumo total.' },
-          { q: '¿UM890 Pro o Beelink SER8?', a: 'En el día a día rinden igual con un modelo 7B. Elige el UM890 Pro por su vía eGPU OCuLink, sus dos 2.5GbE, Wi-Fi 6E y el techo de 96 GB de RAM; elige el SER8 para ahorrar si no necesitas esa ampliación.' },
-          { q: '¿Dónde se fabrica el Minisforum UM890 Pro y afecta eso al precio?', a: 'Se fabrica en China. En 2026, las medidas de importación de EE. UU. (aranceles de la Sección 301, el fin de la exención de minimis por debajo de 800 $) y la eliminación por la UE del umbral de 150 € para paquetes de bajo valor pueden afectar al coste final, así que consulta el precio actual en la tienda en lugar de fiarte de una cifra fija.' },
+          { q: '¿Es bueno el UM890 Pro para Home Assistant y el uso continuo?', a: 'Sí. Ejecuta Home Assistant, Ollama, Whisper y Frigate a la vez, y sus dos 2.5GbE y Wi-Fi 6E lo convierten en un servidor bien conectado. Análisis de terceros midieron unos 7–14 W en reposo.' },
+          { q: '¿Es ampliable la RAM?', a: 'Sí. El UM890 Pro usa dos ranuras SO-DIMM DDR5 y admite hasta 96 GB. De sus dos ranuras M.2, el adaptador OCuLink ocupa una si conectas una GPU externa.' },
+          { q: '¿Cuánta energía consume el UM890 Pro?', a: 'Análisis de terceros midieron en el enchufe unos 7–14 W en reposo y unos 80–96 W en carga. El procesador funciona a 54 W sostenidos, o hasta 70 W en el modo rendimiento de la BIOS. Una GPU externa consume aparte.' },
+          { q: '¿UM890 Pro o Beelink SER8?', a: 'En el día a día deberían rendir igual con un modelo 7B. Elige el UM890 Pro por OCuLink, los dos 2.5GbE y Wi-Fi 6E; elige el SER8 si no necesitas esa ampliación.' },
+          { q: '¿Dónde se fabrica el Minisforum UM890 Pro y afecta eso al precio?', a: 'Se fabrica en China. Los aranceles e impuestos dependen de tu país y del origen del envío, así que comprueba el total al pagar.' },
+          { q: '¿Bastan 32 GB o conviene ir a 64 GB?', a: 'Para un solo modelo 7B bastan 32 GB. Para varios modelos, otros servicios como Frigate o modelos 13B–14B, elige 64 GB.' },
+          { q: '¿Merece la pena la versión barebones?', a: 'Sí, si ya tienes SO-DIMM DDR5 y un SSD NVMe. Tendrás que montarlos y probarlos; si no, una versión preconfigurada es más sencilla.' },
+          { q: '¿Puedo añadir una GPU NVIDIA por OCuLink?', a: 'Sí. OCuLink (PCIe 4.0 x4) conecta bases para tarjetas de sobremesa como una NVIDIA RTX. Minisforum listaba su base DEG1 a $109.90 el 12 de diciembre de 2026; la tarjeta y la fuente van aparte.' },
+          { q: '¿Sirve para funcionar 24/7?', a: 'Está pensado para ello: análisis de terceros midieron bajo consumo en reposo y poco ruido en modo equilibrado. Tiene ventilador. PromptQuorum no ha hecho pruebas de larga duración.' },
+          { q: '¿En qué se diferencian el Ryzen 8945HS y el 8845HS?', a: 'El 8945HS tiene 200 MHz más de frecuencia base y 100 MHz más de boost. Ambos tienen la misma iGPU Radeon 780M, así que el rendimiento con LLM debería ser muy parecido.' },
+          { q: '¿OCuLink quita una ranura de SSD?', a: 'Sí. El puerto OCuLink se alimenta con un adaptador en una de las dos ranuras M.2 2280, así que queda una para SSD. OCuLink no admite conexión en caliente: enciende la base antes que el mini PC y no la desconectes en funcionamiento.' },
+          { q: '¿Cuánto ruido hace el UM890 Pro?', a: 'Notebookcheck midió unos 27 dB(A) en reposo y unos 34 dB(A) en carga en el modo equilibrado por defecto. El modo rendimiento de la BIOS (hasta 70 W) es bastante más ruidoso. PromptQuorum no lo ha medido.' },
+          { q: '¿Funciona Linux en el UM890 Pro?', a: 'Liliputing informó de que Ubuntu 24.04 funcionó sin problemas importantes. Las versiones preconfiguradas traen Windows y entonces no había controladores Linux específicos, así que comprueba tu distribución antes de comprar.' },
         ],
       },
       relatedReading: {
@@ -1529,42 +1514,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Mejor hardware para un hogar inteligente local](/es/smart-home/best-hardware-for-local-smart-home) — Pi vs mini PC vs NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Análisis Minisforum UM890 Pro (2026): servidor de IA local',
-      reviewBody:
-        'El Minisforum UM890 Pro es un mini PC Ryzen 9 8945HS con iGPU Radeon 780M, hasta 96 GB DDR5 y un puerto OCuLink para una GPU externa. Ejecuta Home Assistant más un LLM local 7B y es la caja ampliable de gama superior, desde $439.90 en barebones (precio de lista de la tienda oficial en USD).',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/es/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'Mini PC con AMD Ryzen 9 8945HS, iGPU Radeon 780M, hasta 96 GB DDR5 y un puerto eGPU OCuLink, para IA local y uso como servidor doméstico.',
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[Minisforum: página del UM890 Pro](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink: página del SER8](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -1574,7 +1542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-ja.webp',
     seoTitle: 'Minisforum UM890 Pro公式仕様・価格2026',
     intro:
-      'Minisforum UM890 Pro（AMD Ryzen 9 8945HS、Radeon 780M、最大96 GB DDR5）は、ローカルAIスマートホーム向けの多用途なワンランク上のミニPCです。公式ストアの定価（米国USD、2026-10-25確認、日本での価格は異なります）はベアボーンで$439.90、32GB＋1TB版で$823.90で、ローカルモデルの性能はBeelink SER8と同等ながら、2基の2.5GbE、Wi-Fi 6E、外付けGPU用のOCuLinkポートを追加します。このレビューでは仕様を検証し、ローカルLLMの速度について現実的な期待値を示し、SER8より高い価格を払う価値がある人を説明します。',
+      'Minisforum UM890 Pro（AMD Ryzen 9 8945HS、Radeon 780M、最大96 GB DDR5）は、ローカルAIスマートホーム向けの多用途なワンランク上のミニPCです。公式ストアの定価（米国USD、日本での価格は異なります）はベアボーンで$439.90、32GB＋1TB版で$823.90で、ローカルモデルの性能はBeelink SER8と同等ながら、2基の2.5GbE、Wi-Fi 6E、外付けGPU用のOCuLinkポートを追加します。このレビューでは仕様を検証し、ローカルLLMの速度について現実的な期待値を示し、SER8より高い価格を払う価値がある人を説明します。',
     metaDescription:
       'Minisforum UM890 Pro公式スペック2026：Ryzen 9 8945HS、Radeon 780M、最大96 GB DDR5、OCuLink eGPU、2.5GbE×2。HA＋ローカル7B LLM。',
     twitterDescription:
@@ -1591,12 +1559,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs ミニpc oculink',
     ],
     leadAnswerBlock:
-      '**Minisforum UM890 Pro（Ryzen 9 8945HS、Radeon 780M、最大96 GB DDR5）は、Beelink SER8と同様にHome Assistantとローカル7B LLMを実行しつつ、2基の2.5GbE、Wi-Fi 6E、外付けGPU用のOCuLinkポートを追加します — 公式ストアの定価はベアボーンで$439.90、32GB＋1TB版で$823.90（米国USD、2026-10-25確認、公式ページでは在庫切れ）。** 大規模モデルの推論を高速化する現実的な道筋を持つ拡張可能なホームサーバーが欲しいなら、これを選びましょう。',
+      '**Minisforum UM890 Pro（Ryzen 9 8945HS、Radeon 780M、最大96 GB DDR5）は、Beelink SER8と同様にHome Assistantとローカル7B LLMを実行しつつ、2基の2.5GbE、Wi-Fi 6E、外付けGPU用のOCuLinkポートを追加します — 公式ストアの定価はベアボーンで$439.90、32GB＋1TB版で$823.90（米国USD、公式ページでは2026年12月12日時点で在庫切れ）。** 大規模モデルの推論を高速化する現実的な道筋を持つ拡張可能なホームサーバーが欲しいなら、これを選びましょう。',
     quickAnswerTop: {
       ja: {
         question: 'Minisforum UM890 ProはローカルAIとHome Assistantに向いていますか？',
         answer:
-          'はい — 拡張可能なワンランク上の選択肢です。Ryzen 9 8945HS（8コア/16スレッド）、Radeon 780M iGPU、最大96 GBのDDR5が、Home Assistant、Ollama、Whisper、Frigateを同時に実行します。7Bモデルは快適で、RAMを増やせば13B–14Bも収まります。差別化点は、2基の2.5GbE、Wi-Fi 6E、そして外付けGPUを接続して大規模モデルの推論を本当に高速化するOCuLinkポートです。公式ストアの定価はベアボーンで$439.90、32GB＋1TB版で$823.90です（2026-10-25確認、公式ページでは在庫切れ）。Beelink SER8は同ストアで24GB＋1TBが$799と構成が異なりますが、UM890 Proは実際の拡張性を備えています。',
+          'はい — 拡張可能なワンランク上の選択肢です。Ryzen 9 8945HS（8コア/16スレッド）、Radeon 780M iGPU、最大96 GBのDDR5が、Home Assistant、Ollama、Whisper、Frigateを同時に実行します。7Bモデルは快適で、RAMを増やせば13B–14Bも収まります。差別化点は、2基の2.5GbE、Wi-Fi 6E、そして外付けGPUを接続して大規模モデルの推論を本当に高速化するOCuLinkポートです。公式ストアの定価はベアボーンで$439.90、32GB＋1TB版で$823.90です（、公式ページでは2026年12月12日時点で在庫切れ）。Beelink SER8は同ストアで24GB＋1TBが$799と構成が異なりますが、UM890 Proは実際の拡張性を備えています。',
         bullets: [
           'CPU: Ryzen 9 8945HS — 8コア / 16スレッド、Radeon 780M（12 CU、RDNA 3）',
           'RAM: DDR5-5600 デュアルチャネル、ユーザー増設可能なSO-DIMM 2枚、最大96 GB',
@@ -1604,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ネットワーク/拡張: 2基の2.5GbE、Wi-Fi 6E、2× USB4、OCuLink eGPUポート',
           '公式ストア定価: $439.90（ベアボーン）/ $823.90（32GB＋1TB版）（前回確認時は在庫切れ） — 拡張可能なワンランク上',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1637,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OCuLink eGPUポートは、Beelink SER8との価格差に見合う価値がある',
           '**次に当てはまるならUM890 Proは見送りましょう：**',
           '7Bモデルしか使わず、外付けGPUを導入する予定がない — 同等のiGPU性能ならBeelink SER8の方が安く済む',
-          '本当にコンパクトな筐体が必要 — 高さ67mmはほとんどのミニPCより大きい',
+          '本当にコンパクトな筐体が必要 — 高さ61mmはほとんどのミニPCより大きい',
           'ネットワークはすでに十分 — シングルの1GbEまたは2.5GbEで足りる',
           '予算を重視している — SER8やより小型のN150機種の方が安い',
         ],
@@ -1662,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論 — 誰に向くか',
         content:
-          '**成長の余地があるSER8クラスのローカルAI機が欲しいなら、Minisforum UM890 Proを選びましょう — 余裕あるRAM、2基の2.5GbE、そして外付けGPU用のOCuLinkポートを備えます。** Home Assistant上の7BモデルではBeelink SER8と同等に動作します。少し高く払う理由は拡張性です。GPUや2本目のネットワーク接続を追加する予定がまったくないなら、SER8のほうが同等の日常性能で安く済みます。\n\n最も得意なのは**拡張可能なホームサーバー**という用途です — まずiGPUで始め、後で高速な13B–30B推論が欲しくなったらOCuLinkの外付けGPUを追加します。ベアボーンのSKUなら、RAMとSSDを自分で用意できます。',
+          '**成長の余地があるSER8クラスのローカルAI機が欲しいなら、Minisforum UM890 Proを選びましょう — 2基の2.5GbE、そして外付けGPU用のOCuLinkポートを備えます。** Home Assistant上の7BモデルではBeelink SER8と同等に動作します。少し高く払う理由は拡張性です。GPUや2本目のネットワーク接続を追加する予定がまったくないなら、SER8のほうが同等の日常性能で安く済みます。\n\n最も得意なのは**拡張可能なホームサーバー**という用途です — まずiGPUで始め、後で高速な13B–30B推論が欲しくなったらOCuLinkの外付けGPUを追加します。ベアボーンのSKUなら、RAMとSSDを自分で用意できます。',
         affiliateLinks: [
           { label: '現在の価格を確認 — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -1671,9 +1639,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: '仕様',
         content:
-          '**以下の仕様はすべて、2026年8月にMinisforumおよび独立系レビュー情報と照合して検証しました。** RAMの上限は公式ページで96 GBです（一部の販売店は依然として64 GBと表記）。SKUによりベアボーンまたはプリインストール済みで出荷されます。',
+          '**仕様はMinisforum公式製品ページと独立系レビューで確認しています。PromptQuorumは本機をテストしていません。** 公式ページのRAM上限は96 GBです。型番によりベアボーンまたは構成済みで販売されます。',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro と Beelink SER8 の仕様比較: CPU/iGPUは同クラス(Ryzen 8945HS/8845HS、Radeon 780M 12 CU)だが、UM890 Proは96GBのRAM上限、2基の2.5GbE、Wi-Fi 6E、外付けGPU用のOCuLink(PCIe 4.0 ×4)ポートを追加する。',
+        imageCaption: 'UM890 ProとBeelink SER8の比較: Radeon 780Mは同クラス。UM890 Proは2.5GbE×2、Wi-Fi 6E、M.2スロットを1基使うOCuLink(PCIe 4.0 x4)eGPUポートを追加します。',
         columns: ['仕様', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { '仕様': 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -1681,18 +1649,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '仕様': 'iGPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU、RDNA 3' },
           { '仕様': 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI、16 TOPS（プラットフォーム合計39 TOPS）' },
           { '仕様': 'RAM', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 デュアルチャネル、SO-DIMM 2スロット、最大96 GB（ユーザー増設可能）' },
-          { '仕様': 'ストレージ', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0、最大8 TB' },
+          { '仕様': 'ストレージ', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0（OCuLink使用時は1基）、最大8 TB' },
           { '仕様': 'ポート', 'Minisforum UM890 Pro (8945HS)': '2× USB4（40 Gbps、100 W PD-in）、4× USB-A 10 Gbps、HDMI 2.1、DP 1.4、OCuLink（PCIe 4.0 ×4）、3.5 mm' },
           { '仕様': 'ネットワーク', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE、Wi-Fi 6E、Bluetooth 5.3' },
-          { '仕様': 'TDP', 'Minisforum UM890 Pro (8945HS)': '基準45 W、約70 Wまで設定可能' },
-          { '仕様': '寸法', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { '仕様': 'OS', 'Minisforum UM890 Pro (8945HS)': 'プリインストール済みSKUではWindows 11 Pro（Linux/Proxmox対応）' },
+          { '仕様': 'TDP', 'Minisforum UM890 Pro (8945HS)': '継続54 W、BIOS性能モードで最大70 W' },
+          { '仕様': '寸法', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { '仕様': 'コンセント実測（第三者）', 'Minisforum UM890 Pro (8945HS)': 'アイドル約7～14 W、負荷約80～96 W' },
+          { '仕様': '騒音（Notebookcheck）', 'Minisforum UM890 Pro (8945HS)': 'アイドル約27 dB(A)、負荷約34 dB(A)' },
+          { '仕様': 'OS', 'Minisforum UM890 Pro (8945HS)': 'プリインストール済みSKUではWindows 11 Pro' },
           { '仕様': '価格（目安）', 'Minisforum UM890 Pro (8945HS)': '定価: $439.90（ベアボーン）/ $823.90（32GB＋1TB）/ $999.90（64GB＋1TB）、前回確認時は在庫切れ' },
         ],
+
+
+
+        items: [
+          'OCuLinkポート（PCIe 4.0 ×4、約64 Gbps）は外付けGPUドックを接続します — 単体GPUではUSB4/Thunderboltより高速な経路です。',
+          'SO-DIMM 2スロットとM.2 2280 2スロットで拡張は簡単ですが、OCuLinkアダプターがM.2を1基使うため、外付けGPU使用時にSSD用は1基です。',
+        ],
+      },
       whichConfig: {
         id: 'which-config',
         title: 'どの構成を選ぶ?',
-        content: 'UM890 Proはいくつかのバリエーションで販売されています。ワークロードに応じて選ぶ方法を以下に示します。**以下の価格は公式ストアの米国USD定価です（2026-10-25確認、日本での価格は異なります）** — 現在の価格についてはリテーラーに確認してください。',
+        content: 'UM890 Proはいくつかのバリエーションで販売されています。ワークロードに応じて選ぶ方法を以下に示します。**以下の価格は公式ストアの米国USD定価です（、日本での価格は異なります）** — 現在の価格についてはリテーラーに確認してください。',
         columns: ['構成', '理想的', '公式定価', '最大推奨モデル'],
         rows: [
           {
@@ -1722,14 +1700,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**仕様から推定、測定なし。** すべてのRAM/モデル組み合わせはQ4_K_M量子化でOllamaを想定します。',
-          '価格は毎週変わります。購入前にリテーラーに確認してください。これらの数値は公式ストアの米国USD定価です（2026-10-25確認）。96GB＋2TB構成は公式ページに掲載がないため、現在の掲載価格を確認してください。',
+          '購入前に販売店を確認してください。96GB＋2TB構成は公式ページに掲載がないため、他の販売店の掲載を確認してください。',
           'SSD速度はローカルLLMではOSブートよりも重要性が低い。SATA SSDで動作し、NVMeがより良い。',
         ],
         affiliateLinks: [
           { label: 'すべての価格を確認 — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
       },
-
       ser8Comparison: {
         id: 'ser8-comparison',
         title: 'UM890 Pro vs Beelink SER8 — どちらを選ぶ?',
@@ -1745,13 +1722,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             側面: '最大RAM',
             'UM890 Pro': '96GB(SO-DIMM拡張可)',
-            SER8: '64GB(SO-DIMM拡張可)',
-            勝者: 'UM890 Pro',
+            SER8: '型番は64 GBまで、仕様表は256 GB',
+            勝者: '明確な優劣なし',
           },
           {
             側面: 'ネットワーク',
             'UM890 Pro': 'Dual 2.5GbE、Wi-Fi 6E',
-            SER8: 'Single 2.5GbE、Wi-Fi 6E',
+            SER8: 'Single 2.5GbE、Wi-Fi 6',
             勝者: 'UM890 Pro(デュアルLAN)',
           },
           {
@@ -1788,7 +1765,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { label: '価格確認 — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
       },
-
       verifiedEstimated: {
         id: 'verified-estimated',
         title: '検証内容、推定内容、未検査内容',
@@ -1796,14 +1772,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'このレビューは検証済み仕様と根拠のある推定に基づいています — 独立したテストやPromptQuorumが測定したベンチマークではありません。',
         items: [
           '**検証済み(仕様と独立したソースに対して):** CPU/GPU/RAMアーキテクチャ、ストレージ、OCuLink、ネットワーク、ポート、ベースTDP',
-          '**ハードウェアから推定(このユニットで独立して測定されていない):** ローカルLLMの適性(7B/13B-14Bフィット)、典型的なスループット~8～18トークン/秒(Vulkanサードパーティレポート由来7B Q4_K_M)、電力消費量50～65W iGPUのみ、熱および音響挙動',
+          '**ハードウェアからの推定、または第三者の報告（PromptQuorumは未測定）:** ローカルLLMの適性（7B、13B–14B）は推定です。トークン毎秒の数値は示しません。消費電力と騒音は第三者レビューの値です',
           '**独立してテストなし:** このユニット固有のトークン/秒、連続24/7信頼性、非常に高い負荷下での熱スロットリング、実際のeGPU OCuLinkパフォーマンス(利用可能なユーザーテストデータなし)',
-        ],
-      },
-
-        items: [
-          'OCuLinkポート（PCIe 4.0 ×4、約64 Gbps）は外付けGPUドックを接続します — 単体GPUではUSB4/Thunderboltより高速な経路です。',
-          'ユーザー増設可能なSO-DIMM 2スロットとM.2 2スロットにより、RAMとストレージの拡張が簡単です。',
         ],
       },
       localAi: {
@@ -1812,7 +1782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**iGPUではUM890 Proは7Bモデルを快適に実行し、RAMを増やせば13B–14Bも収まります。真の強みはOCuLinkポートで、外付けGPUを接続して大規模モデルの推論を本当に高速化します — すべての数値は検証済みハードウェアからの推定であり、実測ベンチマークではありません。** 外付けGPUがない場合、大規模モデルは共有メモリ機と同様にメモリ帯域幅に制約されます。',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Radeon 780M iGPUでのRAM容量別ローカルLLM適合度: 32GBは7Bモデルが快適、64–96GBは13B–14Bが快適かつ30Bモデルも低スループットで動作、OCuLink外付けGPUはRAM/iGPUの上限を取り払い13B–30B超の高速推論を可能にする。',
+        imageCaption: 'Radeon 780M iGPUでのRAM容量別ローカルLLM適合度（推定）: 32 GBは7B、64–96 GBで13B–14Bと低速の30Bが加わります。OCuLinkの外付けGPUではカードのVRAMが上限になります。',
         items: [
           '32 GBなら7Bモデルが快適です。64–96 GBで13B–14Bが快適になり、30Bモデルも低スループットで動きます。',
           'OCuLinkは、iGPUが到達できない速度のために外付けデスクトップGPUを追加します — USB4のみの機種との差別化点です。',
@@ -1825,18 +1795,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
       prosCons: {
-      whoShouldNotBuy: {
-        id: 'who-should-not-buy',
-        title: '購入すべきでない人',
-        content: '**UM890 Proはすべての人向けではありません。** 以下のプロファイルのいずれかに該当する場合は、より安いモデルが機能する可能性があります。',
-        items: [
-          'あなたは永遠に1つの7Bモデルだけを実行します — SER8は拡張性にお金をかけずに同じiGPUパフォーマンスを得られます。',
-          'スペースが限られています — 67mmの高さはBeelinkよりコンパクトではありません。',
-          'ネットワークがファイバーを使用していません — 単一のギガビットリンクで十分。デュアル2.5GbEの支払いは意味がありません。',
-          '96GBへの拡張に費用をかけたくない場合 — 安いベアボーン + SO-DIMMは大丈夫ですが、経済的なN150ボックス(Beelink EQ14)の方がはるかに安いです。',
-          '統合GPUボックスが最初から必要です — OCuLinkはアップグレードパスであり、統合GPUではありません。その場合、GEEKOM A9 Max(同じiGPU、128GBRAMリミット、OCuLinkなし)をご覧ください。',
-        ],
-      },
 
         id: 'pros-cons',
         title: '長所と短所',
@@ -1850,31 +1808,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ベアボーンSKUならRAMとSSDを自分で用意できる',
           '**短所**',
           'iGPUのみの性能が同等でもBeelink SER8より高い',
-          'ここで扱う多くの機種より大きい筐体（高さ67 mm）',
+          'ここで扱う多くの機種より大きい筐体（高さ61 mm）',
           '外付けGPUは追加コスト・場所・騒音を伴い、追加すると本当の意味で「ミニ」ではなくなる',
           'NPUはローカルLLMを高速化しない',
+        ],
+      },
+      whoShouldNotBuy: {
+        id: 'who-should-not-buy',
+        title: '購入すべきでない人',
+        content: '**UM890 Proはすべての人向けではありません。** 以下のプロファイルのいずれかに該当する場合は、より安いモデルが機能する可能性があります。',
+        items: [
+          'あなたは永遠に1つの7Bモデルだけを実行します — SER8は拡張性にお金をかけずに同じiGPUパフォーマンスを得られます。',
+          'スペースが限られています — 61mmの高さはBeelinkよりコンパクトではありません。',
+          'ルーターに2.5GbEがない — Home AssistantとLLMには1GbE接続で十分です。',
+          '96GBへの拡張に費用をかけたくない場合 — 安いベアボーン + SO-DIMMは大丈夫ですが、経済的なN150ボックス(Beelink EQ14)の方がはるかに安いです。',
+          '統合GPUボックスが最初から必要です — OCuLinkはアップグレードパスであり、統合GPUではありません。その場合、GEEKOM A9 Max(同じiGPU、128GBRAMリミット、OCuLinkなし)をご覧ください。',
         ],
       },
       tradeNote: {
         id: 'trade-note',
         title: '購入者向け情報: 関税と入手性（2026）',
         content:
-          '**UM890 Proは中国で製造されるため、最終価格は2026年の通商措置を反映します — どの価格も動く目標として扱うべき理由です。** 以下の事実は購入者向けの情報であり、編集上の意見ではありません。',
+          '**購入前に販売店で現在の価格を確認してください。** Minisforumの米国ページは2026年12月12日に$439.90（ベアボーン）を表示していました。構成済みモデルの価格は2026年10月25日に記録したものです。関税や税金が別途かかる場合があります。',
         items: [
-          '米国: 中国製電子機器へのSection 301関税は2026年も有効です。2025年の別枠「IEEPA」関税は2026年2月に最高裁で無効とされ、暫定的で上限のあるSection 122関税に置き換えられました。直接輸入向けの800ドル未満の免税「デミニミス」枠も終了しました。',
-          'EU（DE/FRに影響）: 完成品ミニPCへの広範なEU関税はありませんが、2026年8月から中国からの少額直送小包に対する150ユーロの免税枠が撤廃され、小包ごとの少額の取扱手数料が追加されました。',
-          '前提（製品別の事実ではなくマクロ的傾向）: 転換された中国の輸出能力により、これらのブランドのEUと米国での入手性は高く保たれており、総じて競争力のある価格を支えています。',
-          '正味の影響: 購入前に販売店で現在の価格を確認してください — ここの数値は公式ストアの米国USD定価（2026-10-25確認）に基づく目安です。',
+          '公式ストア定価（米国）：ベアボーン$439.90、32GB＋1TB版$823.90、64GB＋1TB版$999.90。',
+          '関税や税金はお住まいの国と販売者の発送元によって異なり、最終的な費用が変わることがあります。',
+          '2026年12月12日時点で公式製品ページは全バリエーションが在庫切れでした。第三者の価格と在庫は未確認です。',
+          'アフィリエイトはありません。本レビューは報酬を受け取りません。Minisforumへのリンクは価格確認のためです。',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: '購入先と現在の価格',
         content:
-          '**価格は週ごとに動くため、固定の数字を信じるのではなく、リアルタイムの価格を確認してください。** 2026-10-25時点で、公式ストア（米国USD価格）の定価はベアボーン$439.90、32GB＋1TB版$823.90、64GB＋1TB版$999.90です。在庫状況も変動します。この確認時点では、公式製品ページですべての構成が在庫切れでした——余裕を持つか、サードパーティ販売店（価格・在庫は本稿では未確認）も確認してください。',
+          '**現在の価格はMinisforum.comで確認してください。** 2026年12月12日時点で公式製品ページは全バリエーションが在庫切れでした。余裕を持つか、他の販売店（価格・在庫は未確認）も確認してください。',
         items: [
           'ベアボーンかプリインストール済みかを判断しましょう: DDR5 SO-DIMMとNVMe SSDを既に持っているなら、ベアボーンのほうが安く済みます。',
-          'Minisforum公式ページではすべての構成が在庫切れでした（2026-10-25確認）。AmazonやNeweggなどの販売店では同じ構成が異なる価格で扱われている場合があり（本稿では未確認）、購入前に比較してください。',
+          'Minisforum公式ページは2026年12月12日時点で全バリエーションが在庫切れでした。AmazonやNeweggなどでは異なる価格で扱われる場合があります（未確認）。',
         ],
         affiliateLinks: [
           { label: '現在の価格を確認 — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
@@ -1899,11 +1869,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Minisforum UM890 ProはローカルLLMを実行できますか？', a: 'はい。Radeon 780M iGPUで7BモデルをOllama上で快適に実行し、RAMを増やせば13B–14Bも収まります。OCuLink経由の外付けGPUなら、大規模モデルをはるかに高速に実行します。これらの数値は検証済みハードウェアからの推定であり、固定のベンチマークではありません。' },
           { q: 'RAMにはどれくらいの大きさのモデルが収まりますか？', a: '32 GBなら7Bモデルが快適です。64–96 GBにアップグレードすると13B–14Bが快適になり、iGPUで30Bモデルも低スループットで動きます。大規模モデルの高速推論には、OCuLinkポート経由でGPUを追加してください。' },
           { q: 'OCuLinkポートは何のためのものですか？', a: 'OCuLinkはPCIe 4.0 ×4のコネクタ（約64 Gbps）で、外付けGPUドックを接続します。単体GPUではUSB4/Thunderboltより高速で、UM890 Proに大規模モデルの高速推論への現実的なアップグレード経路を与えます — Beelink SER8より選ぶ主な理由です。' },
-          { q: 'UM890 ProはHome Assistantや常時稼働に向いていますか？', a: 'はい。Home Assistant、Ollama、Whisper、Frigateを同時に実行し、2基の2.5GbEとWi-Fi 6Eにより接続性の高いホームサーバーになります。基準消費は45 Wで、約70 Wまで設定可能です。' },
-          { q: 'RAMは増設できますか？', a: 'はい。UM890 Proはユーザー増設可能なDDR5 SO-DIMMを2スロット使用し、最大96 GBに対応します（一部の販売店は64 GBと表記）。ストレージ用のM.2スロットも2つあります。' },
-          { q: 'UM890 Proの消費電力はどれくらいですか？', a: '基準45 W、パフォーマンスモードの負荷時で約70 Wまで動作し、アイドル時ははるかに少なくなります。OCuLink経由で外付けGPUを追加すると、総消費は大幅に増えます。' },
-          { q: 'UM890 ProとBeelink SER8のどちらですか？', a: '日常的には7Bモデルで同等に動作します。OCuLink eGPU経路、2基の2.5GbE、Wi-Fi 6E、96 GBのRAM上限が欲しいならUM890 Proを、その拡張が不要で節約したいならSER8を選びましょう。' },
-          { q: 'Minisforum UM890 Proはどこで製造され、それは価格に影響しますか？', a: '中国で製造されます。2026年の米国の輸入措置（Section 301関税、800ドル未満のデミニミス免除の終了）とEUによる150ユーロの少額小包枠の撤廃は最終コストに影響し得るため、固定の数字に頼らず、販売店で現在の価格を確認してください。' },
+          { q: 'UM890 ProはHome Assistantや常時稼働に向いていますか？', a: 'はい。Home Assistant、Ollama、Whisper、Frigateを同時に動かせ、2.5GbE×2とWi-Fi 6Eで接続性の高いホームサーバーになります。第三者の測定ではアイドル約7～14 Wです。' },
+          { q: 'RAMは増設できますか？', a: 'はい。DDR5 SO-DIMM 2スロットで最大96 GBに対応します。M.2は2スロットありますが、外付けGPUを接続する場合はOCuLinkアダプターが1基を使います。' },
+          { q: 'UM890 Proの消費電力はどれくらいですか？', a: '第三者の測定ではコンセント側でアイドル約7～14 W、負荷時約80～96 Wです。CPUは継続54 W、BIOS性能モードで最大70 Wです。外付けGPUの消費電力は別に加わります。' },
+          { q: 'UM890 ProとBeelink SER8のどちらですか？', a: '日常的には7Bモデルで同等の性能と考えられます。OCuLink、2.5GbE×2、Wi-Fi 6Eが必要ならUM890 Pro、不要ならSER8を選びましょう。' },
+          { q: 'Minisforum UM890 Proはどこで製造され、それは価格に影響しますか？', a: '中国で製造されます。関税や税金はお住まいの国と発送元によって異なるため、決済時の総額を確認してください。' },
+          { q: '32 GBで足りますか、64 GBにすべきですか？', a: '7Bモデル1つなら32 GBで足ります。複数モデル、Frigateなどの併用、13B–14Bを使うなら64 GBです。' },
+          { q: 'ベアボーン版は買う価値がありますか？', a: 'DDR5 SO-DIMMとNVMe SSDを持っているなら価値があります。自分で取り付けて動作確認が必要です。そうでなければ構成済みが簡単です。' },
+          { q: 'OCuLinkでNVIDIA GPUを追加できますか？', a: 'はい。OCuLink(PCIe 4.0 x4)でNVIDIA RTXなどのデスクトップGPU用ドックを接続できます。MinisforumのDEG1ドックは2026年12月12日時点で$109.90の掲載で、GPUと電源は別売です。' },
+          { q: '24時間稼働に向いていますか？', a: 'それを想定した製品です。第三者の測定ではバランスモードでアイドル消費が少なく静かです。ファンはあります。PromptQuorumは長期耐久テストをしていません。' },
+          { q: 'Ryzen 8945HSと8845HSの違いは？', a: '8945HSはベースクロックが200 MHz、ブーストが100 MHz高い仕様です。iGPUは同じRadeon 780Mのため、LLM性能はほぼ同等と考えられます。' },
+          { q: 'OCuLinkを使うとSSDスロットは減りますか？', a: 'はい。OCuLinkはM.2 2280スロットの1つに入れたアダプターから出るため、SSD用は1基になります。ホットプラグには対応しないため、ミニPCより先にドックの電源を入れ、動作中は抜かないでください。' },
+          { q: 'UM890 Proの動作音は？', a: 'Notebookcheckの測定では、標準のバランスモードでアイドル約27 dB(A)、負荷時約34 dB(A)です。BIOSの性能モード（最大70 W）はかなり大きくなります。PromptQuorumは測定していません。' },
+          { q: 'Linuxは動きますか？', a: 'LiliputingはUbuntu 24.04が大きな問題なく動作したと報告しています。構成済み版はWindows搭載で、当時は専用のLinuxドライバーはありませんでした。購入前にお使いのディストリビューションを確認してください。' },
         ],
       },
       relatedReading: {
@@ -1917,42 +1895,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ローカルスマートホームに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home) — Pi対ミニPC対NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Minisforum UM890 Pro レビュー（2026）: ローカルAIホームサーバー',
-      reviewBody:
-        'Minisforum UM890 Proは、Radeon 780M iGPU、最大96 GB DDR5、外付けGPU用のOCuLinkポートを備えたRyzen 9 8945HSのミニPCです。Home Assistantとローカル7B LLMを実行し、公式ストア定価でベアボーン$439.90（米国USD）からの拡張可能なワンランク上の機種です。',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/ja/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'AMD Ryzen 9 8945HS、Radeon 780M iGPU、最大96 GB DDR5、OCuLink eGPUポートを備えた、ローカルAIおよびホームサーバー用途のミニPC。',
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[Minisforum: UM890 Pro製品ページ](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink: SER8製品ページ](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -1962,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-zh.webp',
     seoTitle: 'Minisforum UM890 Pro官方规格与价格2026',
     intro:
-      'Minisforum UM890 Pro（AMD Ryzen 9 8945HS、Radeon 780M、最高 96 GB DDR5）是本地 AI 智能家居中多用途的进阶迷你主机。官方商店标价（美国美元价格，2026-10-25 核实，各地价格不同）准系统 $439.90，32 GB + 1 TB 版 $823.90，本地模型性能与 Beelink SER8 相当，但增加了双 2.5GbE、Wi-Fi 6E 以及用于外接 GPU 的 OCuLink 接口。本评测核实其规格，对本地 LLM 速度给出务实的预期，并说明谁值得为它比 SER8 多付这笔溢价。',
+      'Minisforum UM890 Pro（AMD Ryzen 9 8945HS、Radeon 780M、最高 96 GB DDR5）是本地 AI 智能家居中多用途的进阶迷你主机。官方商店标价（美国美元价格，各地价格不同）准系统 $439.90，32 GB + 1 TB 版 $823.90，本地模型性能与 Beelink SER8 相当，但增加了双 2.5GbE、Wi-Fi 6E 以及用于外接 GPU 的 OCuLink 接口。本评测核实其规格，对本地 LLM 速度给出务实的预期，并说明谁值得为它比 SER8 多付这笔溢价。',
     metaDescription:
       'Minisforum UM890 Pro官方规格2026：Ryzen 9 8945HS、Radeon 780M、最高96 GB DDR5、OCuLink eGPU、双2.5GbE。运行HA与本地7B LLM。',
     twitterDescription:
@@ -1979,12 +1940,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs 迷你主机 oculink',
     ],
     leadAnswerBlock:
-      '**Minisforum UM890 Pro（Ryzen 9 8945HS、Radeon 780M、最高 96 GB DDR5）像 Beelink SER8 一样运行 Home Assistant 加本地 7B LLM，但增加了双 2.5GbE、Wi-Fi 6E 以及用于外接 GPU 的 OCuLink 接口——官方商店标价：准系统 $439.90，32 GB + 1 TB 版 $823.90（美国美元价格，2026-10-25 核实，官方页面显示缺货）。** 如果你想要一台可扩展、并有清晰路径实现更快大模型推理的家庭服务器，就选它。',
+      '**Minisforum UM890 Pro（Ryzen 9 8945HS、Radeon 780M、最高 96 GB DDR5）像 Beelink SER8 一样运行 Home Assistant 加本地 7B LLM，但增加了双 2.5GbE、Wi-Fi 6E 以及用于外接 GPU 的 OCuLink 接口——官方商店标价：准系统 $439.90，32 GB + 1 TB 版 $823.90（美国美元价格，官方页面 2026 年 12 月 12 日显示缺货）。** 如果你想要一台可扩展、并有清晰路径实现更快大模型推理的家庭服务器，就选它。',
     quickAnswerTop: {
       zh: {
         question: 'Minisforum UM890 Pro 适合本地 AI 和 Home Assistant 吗？',
         answer:
-          '适合——它是可扩展的进阶之选。Ryzen 9 8945HS（8 核/16 线程）、Radeon 780M 核显以及最高 96 GB DDR5 可同时运行 Home Assistant、Ollama、Whisper 和 Frigate；7B 模型运行从容，增加内存后 13B–14B 也能容纳。它的差异化在于双 2.5GbE、Wi-Fi 6E 以及一个 OCuLink 接口，可接入外接 GPU 实现真正快速的大模型推理。官方商店标价为准系统 $439.90、32 GB + 1 TB 版 $823.90（2026-10-25 核实，官方页面显示缺货）；Beelink SER8 在该商店标价 $799（24 GB + 1 TB），配置不同，但 UM890 Pro 带来真正的扩展能力。',
+          '适合——它是可扩展的进阶之选。Ryzen 9 8945HS（8 核/16 线程）、Radeon 780M 核显以及最高 96 GB DDR5 可同时运行 Home Assistant、Ollama、Whisper 和 Frigate；7B 模型运行从容，增加内存后 13B–14B 也能容纳。它的差异化在于双 2.5GbE、Wi-Fi 6E 以及一个 OCuLink 接口，可接入外接 GPU 实现真正快速的大模型推理。官方商店标价为准系统 $439.90、32 GB + 1 TB 版 $823.90（官方页面 2026 年 12 月 12 日显示缺货）；Beelink SER8 在该商店标价 $799（24 GB + 1 TB），配置不同，但 UM890 Pro 带来真正的扩展能力。',
         bullets: [
           'CPU：Ryzen 9 8945HS — 8 核 / 16 线程，Radeon 780M（12 CU，RDNA 3）',
           '内存：DDR5-5600 双通道，两根用户可升级的 SO-DIMM，最高 96 GB',
@@ -1992,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '网络/扩展：双 2.5GbE、Wi-Fi 6E、2× USB4、OCuLink eGPU 接口',
           '官方商店标价：$439.90（准系统）/ $823.90（32 GB + 1 TB 版）（上次核实时缺货）——可扩展的进阶',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2025,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OCuLink eGPU接口值得比Beelink SER8多付的费用',
           '**符合以下情况就跳过UM890 Pro：**',
           '你只运行7B模型，且从不打算加外接GPU——同等核显性能下Beelink SER8更省钱',
-          '你需要真正紧凑的机箱——67mm的机身比大多数迷你主机更厚重',
+          '你需要真正紧凑的机箱——61mm的机身比大多数迷你主机更厚重',
           '你的网络已经用满——单条1GbE或2.5GbE链路就够了',
           '你的预算有限——SER8和更小的N150机型价格更低',
         ],
@@ -2050,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论——谁该买',
         content:
-          '**如果你想要一台有成长空间的 SER8 级本地 AI 主机——更多内存余量、双 2.5GbE 以及用于外接 GPU 的 OCuLink 接口，就买 Minisforum UM890 Pro。** 在 Home Assistant 上运行 7B 模型时，它的表现与 Beelink SER8 相当；多付一点的理由是扩展性。如果你从不打算加显卡或第二条网络链路，SER8 能以相近的日常性能省下钱。\n\n它最强的用例是**可扩展的家庭服务器**——先用核显起步，日后想要快速的 13B–30B 推理时再加一块 OCuLink 外接 GPU。准系统 SKU 还允许你自备内存和 SSD。',
+          '**如果你想要一台有成长空间的 SER8 级本地 AI 主机——双 2.5GbE 以及用于外接 GPU 的 OCuLink 接口，就买 Minisforum UM890 Pro。** 在 Home Assistant 上运行 7B 模型时，它的表现与 Beelink SER8 相当；多付一点的理由是扩展性。如果你从不打算加显卡或第二条网络链路，SER8 能以相近的日常性能省下钱。\n\n它最强的用例是**可扩展的家庭服务器**——先用核显起步，日后想要快速的 13B–30B 推理时再加一块 OCuLink 外接 GPU。准系统 SKU 还允许你自备内存和 SSD。',
         affiliateLinks: [
           { label: '查看当前价格 — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -2059,9 +2020,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: '规格',
         content:
-          '**以下所有规格均于 2026 年 8 月对照 Minisforum 及独立评测来源核实。** 官方页面的内存上限为 96 GB（部分零售商仍标注 64 GB）。按 SKU 以准系统或预装形式出货。',
+          '**规格已对照 Minisforum 官方产品页和独立评测核实；PromptQuorum 未测试过本机。** 官方页面标注最高 96 GB 内存。按型号以准系统或预装配置出售。',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro 与 Beelink SER8 规格对比:CPU/核显同级(Ryzen 8945HS/8845HS、Radeon 780M 12 CU),但 UM890 Pro 增加了 96 GB 内存上限、双 2.5GbE、Wi-Fi 6E 以及用于外接 GPU 的 OCuLink(PCIe 4.0 ×4)接口。',
+        imageCaption: 'UM890 Pro 与 Beelink SER8 对比：同为 Radeon 780M 级别；UM890 Pro 增加双 2.5GbE、Wi-Fi 6E 和占用一个 M.2 插槽的 OCuLink（PCIe 4.0 x4）eGPU 接口。',
         columns: ['规格', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { '规格': 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -2069,18 +2030,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '规格': '核显', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU，RDNA 3' },
           { '规格': 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI，16 TOPS（平台合计 39 TOPS）' },
           { '规格': '内存', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 双通道；2 个 SO-DIMM 插槽；最高 96 GB（用户可升级）' },
-          { '规格': '存储', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0；最高 8 TB' },
+          { '规格': '存储', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0（使用 OCuLink 时剩 1 个）；最高 8 TB' },
           { '规格': '接口', 'Minisforum UM890 Pro (8945HS)': '2× USB4（40 Gbps，100 W PD-in）、4× USB-A 10 Gbps、HDMI 2.1、DP 1.4、OCuLink（PCIe 4.0 ×4）、3.5 mm' },
           { '规格': '网络', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE、Wi-Fi 6E、Bluetooth 5.3' },
-          { '规格': 'TDP', 'Minisforum UM890 Pro (8945HS)': '基础 45 W，可配置至约 70 W' },
-          { '规格': '尺寸', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
+          { '规格': 'TDP', 'Minisforum UM890 Pro (8945HS)': '持续 54 W；BIOS 性能模式最高 70 W' },
+          { '规格': '尺寸', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { '规格': '整机功耗（第三方实测）', 'Minisforum UM890 Pro (8945HS)': '空闲约 7–14 W；满载约 80–96 W' },
+          { '规格': '噪音（Notebookcheck）', 'Minisforum UM890 Pro (8945HS)': '空闲约 27 dB(A)；满载约 34 dB(A)' },
           { '规格': '操作系统', 'Minisforum UM890 Pro (8945HS)': '预装 SKU 为 Windows 11 Pro（支持 Linux/Proxmox）' },
+        ],
+        items: [
+          '两个 SO-DIMM 和两个 M.2 2280 插槽便于升级，但 OCuLink 转接板占用一个 M.2 插槽：接外置显卡时只剩一个 SSD 插槽。',
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: '选择哪种配置？',
-        content: 'UM890 Pro 有多种配置可选。以下是根据你的工作负载选择的方法。**下面的价格是官方商店的美国美元标价（2026-10-25 核实，各地价格不同）** — 请向零售商咨询当前价格。',
+        content: 'UM890 Pro 有多种配置可选。以下是根据你的工作负载选择的方法。**下面的价格是官方商店的美国美元标价（各地价格不同）** — 请向零售商咨询当前价格。',
         columns: ['配置', '适合人群', '官方标价', '推荐最大模型'],
         rows: [
           {
@@ -2110,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**根据规格估算，未测量。** 所有 RAM/模型组合假设 Ollama 使用 Q4_K_M 量化。',
-          '价格每周变化；购买前请咨询零售商。这些数字是官方商店的美国美元标价（2026-10-25 核实）；官方页面未列出 96 GB + 2 TB 配置，请查看当前报价。',
+          '购买前请向零售商核实。官方页面未列出 96 GB + 2 TB 版本，请查看第三方渠道的报价。',
           'SSD 速度对本地 LLM 的重要性不如对 OS 启动的重要性大；SATA SSD 可以工作，NVMe 更好。',
         ],
         affiliateLinks: [
@@ -2132,13 +2098,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             方面: '最大 RAM',
             'UM890 Pro': '96GB(SO-DIMM 可扩展)',
-            SER8: '64GB(SO-DIMM 可扩展)',
-            获胜者: 'UM890 Pro',
+            SER8: '型号最高 64 GB；规格表 256 GB',
+            获胜者: '无明显胜负',
           },
           {
             方面: '网络',
             'UM890 Pro': '双 2.5GbE、Wi-Fi 6E',
-            SER8: '单 2.5GbE、Wi-Fi 6E',
+            SER8: '单 2.5GbE、Wi-Fi 6',
             获胜者: 'UM890 Pro(双 LAN)',
           },
           {
@@ -2183,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本评测基于已验证的规格和有根据的估算 — 而非独立测试或 PromptQuorum 测量的基准。',
         items: [
           '**已验证(与规格和独立来源比较):** CPU/GPU/RAM 架构、存储、OCuLink、网络、端口、基本 TDP',
-          '**从硬件估算(未在此设备上独立测量):** 本地 LLM 适性(7B/13B-14B 契合度)、典型吞吐量 ~8-18 tok/sec(来自 Vulkan 第三方报告的 7B Q4_K_M)、仅 iGPU 的电力消耗 50-65W、热行为和噪声特性',
+          '**根据硬件估算或第三方报告（PromptQuorum 未实测）：** 本地 LLM 适配性（7B、13B–14B）为估算；我们不给出每秒 token 数；功耗和噪音数据来自第三方评测',
           '**未独立测试:** 此设备特定的 tok/sec、连续 24/7 可靠性、极端高负载下的热限流、实际 eGPU OCuLink 性能(无可用用户测试数据)',
         ],
       },
@@ -2193,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**在核显上，UM890 Pro 可从容运行 7B 模型，增加内存后可容纳 13B–14B；它真正的优势是 OCuLink 接口，可接入外接 GPU 实现真正快速的大模型推理——所有数字均据核实过的硬件估算，而非实测跑分。** 没有外接 GPU 时，大模型会像任何共享内存的机器一样受内存带宽限制。',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Radeon 780M 核显上按内存档位划分的本地 LLM 适配情况:32 GB 可从容运行 7B 模型,64–96 GB 可从容容纳 13B–14B 并以低吞吐运行 30B 模型,通过 OCuLink 外接 GPU 可突破内存/核显上限,实现 13B–30B 以上模型的快速推理。',
+        imageCaption: 'Radeon 780M 核显上按内存档位估算的本地 LLM 适配：32 GB 运行 7B，64–96 GB 增加 13B–14B 和较慢的 30B；通过 OCuLink 外接显卡时，上限由显卡显存决定。',
         items: [
           '有 32 GB 时，7B 模型运行从容；64–96 GB 可从容容纳 13B–14B，并以低吞吐运行 30B 模型。',
           'OCuLink 增加一块外接台式 GPU，实现核显无法达到的速度——相较仅有 USB4 的机器是差异化优势。',
@@ -2211,8 +2177,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**UM890 Pro 并非适合所有人。** 如果你符合以下任何一个条件，更便宜的型号可能就够了。',
         items: [
           '你永远只会运行一个 7B 模型 — SER8 无需为扩展能力付费，iGPU 性能相同。',
-          '你的空间有限 — 其 67 毫米的高度不如 Beelink 紧凑。',
-          '你的网络不使用光纤 — 单个千兆链路就足够了；为双 2.5GbE 支付费用没有意义。',
+          '你的空间有限 — 其 61 毫米的高度不如 Beelink 紧凑。',
+          '你的路由器没有 2.5GbE 端口 — 对 Home Assistant 和 LLM 来说，一条千兆链路就够了。',
           '你不愿为升级到 96GB 付费 — 便宜的裸机 + SO-DIMM 可以，但否则经济型 N150 盒(Beelink EQ14)便宜得多。',
           '你需要集成 GPU 的盒子 — OCuLink 是升级路径，不是集成 GPU。为此，请看 GEEKOM A9 Max(相同 iGPU、128GB RAM 限制、无 OCuLink)。',
         ],
@@ -2230,7 +2196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '准系统 SKU 允许自备内存和 SSD',
           '**缺点**',
           '在仅用核显性能相近时，价格高于 Beelink SER8',
-          '机身比这里多数机器更大（高 67 mm）',
+          '机身比这里多数机器更大（高 61 mm）',
           '外接 GPU 意味着额外的成本、空间和噪音——一旦加装就不再真正「迷你」',
           'NPU 不会加速本地 LLM',
         ],
@@ -2239,22 +2205,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: '买家须知：关税与供应（2026）',
         content:
-          '**UM890 Pro 在中国制造，因此其到手价反映 2026 年的贸易措施——这也是应把任何价格都视作移动目标的原因。** 以下是买家须知的事实，而非编辑观点。',
+          '**购买前请向零售商核实当前价格。** Minisforum 美国页面在 2026 年 12 月 12 日显示 $439.90（准系统）；配置版价格记录于 2026 年 10 月 25 日。关税和税费可能另计。',
         items: [
-          '美国：对中国电子产品的 301 条款关税在 2026 年仍然有效；另行的 2025 年「IEEPA」关税已于 2026 年 2 月被最高法院推翻，并被临时且设上限的 122 条款关税取代。针对直邮进口低于 800 美元的免税「小额豁免（de minimis）」也已终止。',
-          '欧盟（影响 DE/FR）：对成品迷你主机没有普遍的欧盟关税，但自 2026 年 8 月起，中国直邮低价值包裹 150 欧元的免税门槛被取消，并增加了每件包裹的少量处理费。',
-          '假设（宏观趋势，而非逐一产品的事实）：转向的中国出口产能使这些品牌在欧盟和美国保持较高供应，总体上支撑了具有竞争力的价格。',
-          '净效果：购买前请在零售商处核实当前价格——这里的数字为官方商店的美元标价（2026-10-25 核实），仅供参考。',
+          '官方商店标价（美国）：准系统 $439.90，32 GB + 1 TB 版 $823.90，64 GB + 1 TB 版 $999.90。',
+          '进口关税和税费取决于你所在国家以及卖家发货地，可能改变到手价。',
+          '2026 年 12 月 12 日，官方产品页面显示所有版本缺货；第三方价格和库存未核实。',
+          '无联盟计划：本评测不赚取佣金。指向 Minisforum 的链接仅为价格透明。',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: '购买渠道与当前价格',
         content:
-          '**价格逐周变动，因此请查看实时价格，而不要相信一个固定数字。** 截至 2026-10-25，官方商店（美国美元价格）标价为准系统 $439.90、32 GB + 1 TB 版 $823.90、64 GB + 1 TB 版 $999.90。库存情况同样会波动：本次核实时，官方产品页面显示全部配置缺货——请留出等待时间，或查看第三方渠道（其价格与库存本文未核实）。',
+          '**请在 Minisforum.com 查看当前价格。** 2026 年 12 月 12 日官方产品页面显示所有版本缺货；请预留时间，或查看第三方渠道（其价格和库存本文未核实）。',
         items: [
           '决定准系统还是预装：如果你已有 DDR5 SO-DIMM 和 NVMe SSD，准系统更便宜。',
-          'Minisforum 官方页面显示所有型号均缺货（2026-10-25 核实）——Amazon、Newegg 等渠道可能以不同价格列出相同配置（本文未核实），购买前请先比价。',
+          'Minisforum 官方页面在 2026 年 12 月 12 日显示所有版本缺货。Amazon、Newegg 等渠道可能以不同价格出售相同配置（本文未核实）。',
         ],
         affiliateLinks: [
           { label: '查看当前价格 — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
@@ -2279,11 +2245,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Minisforum UM890 Pro 能运行本地 LLM 吗？', a: '能。在其 Radeon 780M 核显上，它可在 Ollama 中从容运行 7B 模型，增加内存后可容纳 13B–14B。通过 OCuLink 接入外接 GPU 后，运行大模型要快得多。这些数字据其核实过的硬件估算，而非固定跑分。' },
           { q: '它的内存能装下多大的模型？', a: '有 32 GB 时，7B 模型运行从容。升级到 64–96 GB 可从容容纳 13B–14B，并在核显上以低吞吐运行 30B 模型。若要快速的大模型推理，请通过 OCuLink 接口加一块 GPU。' },
           { q: 'OCuLink 接口有什么用？', a: 'OCuLink 是 PCIe 4.0 ×4 连接器（约 64 Gbps），用于连接外接 GPU 扩展坞。对于独立 GPU，它比 USB4/Thunderbolt 更快，为 UM890 Pro 提供了通向快速大模型推理的真正升级路径——这也是选择它而非 Beelink SER8 的主要理由。' },
-          { q: 'UM890 Pro 适合 Home Assistant 和长期开机吗？', a: '适合。它同时运行 Home Assistant、Ollama、Whisper 和 Frigate，其双 2.5GbE 和 Wi-Fi 6E 让它成为连接良好的家庭服务器。基础功耗为 45 W，可配置至约 70 W。' },
-          { q: '内存可以升级吗？', a: '可以。UM890 Pro 使用两根用户可升级的 DDR5 SO-DIMM 插槽，支持最高 96 GB（部分零售商标注 64 GB）。它还有两个用于存储的 M.2 插槽。' },
-          { q: 'UM890 Pro 的功耗是多少？', a: '它在基础 45 W、性能模式满载时约 70 W 下运行，空闲时低得多。通过 OCuLink 接入外接 GPU 会大幅增加总功耗。' },
-          { q: 'UM890 Pro 还是 Beelink SER8？', a: '日常使用中，两者在 7B 模型上表现相当。若需要 OCuLink eGPU 路径、双 2.5GbE、Wi-Fi 6E 和 96 GB 内存上限，选 UM890 Pro；若不需要这些扩展并想省钱，选 SER8。' },
-          { q: 'Minisforum UM890 Pro 在哪里制造，这会影响价格吗？', a: '它在中国制造。2026 年美国的进口措施（301 条款关税、低于 800 美元的小额豁免终止）以及欧盟取消 150 欧元的低价值包裹门槛都可能影响到手成本，因此请在零售商处核实当前价格，而不要依赖固定数字。' },
+          { q: 'UM890 Pro 适合 Home Assistant 和长期开机吗？', a: '适合。它可同时运行 Home Assistant、Ollama、Whisper 和 Frigate，双 2.5GbE 和 Wi-Fi 6E 让它成为连接良好的家庭服务器。第三方实测空闲功耗约 7–14 W。' },
+          { q: '内存可以升级吗？', a: '可以。两个 DDR5 SO-DIMM 插槽最高支持 96 GB。它有两个 M.2 插槽，接外置显卡时 OCuLink 转接板会占用其中一个。' },
+          { q: 'UM890 Pro 的功耗是多少？', a: '第三方实测整机空闲约 7–14 W，满载约 80–96 W。处理器持续功耗 54 W，BIOS 性能模式最高 70 W。外置显卡的功耗另算。' },
+          { q: 'UM890 Pro 还是 Beelink SER8？', a: '日常运行 7B 模型时两者表现应相近。需要 OCuLink、双 2.5GbE 和 Wi-Fi 6E 就选 UM890 Pro；不需要则选 SER8。' },
+          { q: 'Minisforum UM890 Pro 在哪里制造，这会影响价格吗？', a: '它在中国制造。关税和税费取决于你所在国家和发货地，请以结账总价为准。' },
+          { q: '32 GB 够用吗，还是该上 64 GB？', a: '只跑一个 7B 模型，32 GB 足够。要跑多个模型、同时运行 Frigate 等服务或使用 13B–14B 模型，请选 64 GB。' },
+          { q: '准系统版值得买吗？', a: '如果你已有 DDR5 SO-DIMM 和 NVMe SSD，就值得。需要自己安装和测试；否则预装配置更省事。' },
+          { q: '能通过 OCuLink 加 NVIDIA 显卡吗？', a: '可以。OCuLink（PCIe 4.0 x4）可连接装有 NVIDIA RTX 等桌面显卡的扩展坞。Minisforum 的 DEG1 扩展坞在 2026 年 12 月 12 日标价 $109.90，显卡和电源另配。' },
+          { q: '适合 24/7 运行吗？', a: '它面向这类用途：第三方实测均衡模式下空闲功耗低、运行安静。机内有风扇。PromptQuorum 未做长期耐久测试。' },
+          { q: 'Ryzen 8945HS 和 8845HS 有什么区别？', a: '8945HS 的基础频率高 200 MHz，加速频率高 100 MHz。两者核显同为 Radeon 780M，LLM 性能应当非常接近。' },
+          { q: '使用 OCuLink 会少一个 SSD 插槽吗？', a: '会。OCuLink 接口由装在两个 M.2 2280 插槽之一的转接板引出，因此只剩一个 SSD 插槽。OCuLink 不支持热插拔：请先给扩展坞通电再开机，运行中不要拔线。' },
+          { q: 'UM890 Pro 噪音大吗？', a: 'Notebookcheck 在默认均衡模式下测得空闲约 27 dB(A)，满载约 34 dB(A)。BIOS 性能模式（最高 70 W）明显更响。PromptQuorum 未实测。' },
+          { q: 'UM890 Pro 能运行 Linux 吗？', a: 'Liliputing 报告 Ubuntu 24.04 运行无重大问题。预装版本搭载 Windows，当时没有专门的 Linux 驱动，购买前请确认你的发行版。' },
         ],
       },
       relatedReading: {
@@ -2297,42 +2271,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[本地智能家居的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home) — Pi 对比迷你主机对比 NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Minisforum UM890 Pro 评测（2026）：本地 AI 家庭服务器',
-      reviewBody:
-        'Minisforum UM890 Pro 是一台 Ryzen 9 8945HS 迷你主机，配备 Radeon 780M 核显、最高 96 GB DDR5 以及用于外接 GPU 的 OCuLink 接口。它运行 Home Assistant 加本地 7B LLM，是可扩展的进阶机型，官方商店标价准系统 $439.90 起（美国美元价格）。',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/zh/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: '搭载 AMD Ryzen 9 8945HS、Radeon 780M 核显、最高 96 GB DDR5 以及 OCuLink eGPU 接口的迷你主机，适用于本地 AI 与家庭服务器用途。',
+      sources: {
+        id: 'sources',
+        title: '参考来源',
+        items: [
+          '[Minisforum：UM890 Pro 产品页](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink：SER8 产品页](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -2342,7 +2299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-ko.webp',
     seoTitle: 'Minisforum UM890 Pro 공식 사양·가격 리뷰 2026',
     intro:
-      'Minisforum UM890 Pro(AMD Ryzen 9 8945HS, Radeon 780M, 최대 96 GB DDR5)는 로컬 AI 스마트홈을 위한 다재다능한 상위 단계 미니 PC입니다. 공식 스토어 정가는 베어본 $439.90에서 32 GB + 1 TB 구성 $823.90까지(미국 USD 가격, 2026-10-25 확인, 국내 가격은 다를 수 있습니다)이며, 로컬 모델 성능은 Beelink SER8과 대등하지만 듀얼 2.5GbE, Wi-Fi 6E, 외장 GPU용 OCuLink 포트를 더합니다. 이 리뷰는 사양을 검증하고 로컬 LLM 속도에 대한 현실적인 기대치를 제시하며, SER8보다 더 지불할 가치가 있는 사용자를 설명합니다.',
+      'Minisforum UM890 Pro(AMD Ryzen 9 8945HS, Radeon 780M, 최대 96 GB DDR5)는 로컬 AI 스마트홈을 위한 다재다능한 상위 단계 미니 PC입니다. 공식 스토어 정가는 베어본 $439.90에서 32 GB + 1 TB 구성 $823.90까지(미국 USD 가격, 국내 가격은 다를 수 있습니다)이며, 로컬 모델 성능은 Beelink SER8과 대등하지만 듀얼 2.5GbE, Wi-Fi 6E, 외장 GPU용 OCuLink 포트를 더합니다. 이 리뷰는 사양을 검증하고 로컬 LLM 속도에 대한 현실적인 기대치를 제시하며, SER8보다 더 지불할 가치가 있는 사용자를 설명합니다.',
     metaDescription:
       'Minisforum UM890 Pro 공식 사양: Ryzen 9 8945HS, Radeon 780M, 최대 96GB DDR5, OCuLink eGPU, 2.5GbE×2. HA + 로컬 7B LLM.',
     twitterDescription:
@@ -2359,12 +2316,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs 미니 pc oculink',
     ],
     leadAnswerBlock:
-      '**Minisforum UM890 Pro(Ryzen 9 8945HS, Radeon 780M, 최대 96 GB DDR5)는 Beelink SER8처럼 Home Assistant와 로컬 7B LLM을 실행하면서 듀얼 2.5GbE, Wi-Fi 6E, 외장 GPU용 OCuLink 포트를 더합니다 — 공식 스토어 정가 베어본 $439.90에서 32 GB + 1 TB 구성 $823.90까지(미국 USD 가격, 2026-10-25 확인, 공식 페이지에서 품절).** 더 빠른 대형 모델 추론으로 가는 현실적인 경로를 갖춘 확장형 홈 서버를 원한다면 이 제품을 선택하십시오.',
+      '**Minisforum UM890 Pro(Ryzen 9 8945HS, Radeon 780M, 최대 96 GB DDR5)는 Beelink SER8처럼 Home Assistant와 로컬 7B LLM을 실행하면서 듀얼 2.5GbE, Wi-Fi 6E, 외장 GPU용 OCuLink 포트를 더합니다 — 공식 스토어 정가 베어본 $439.90에서 32 GB + 1 TB 구성 $823.90까지(미국 USD 가격, 2026년 12월 12일 공식 페이지에서 품절).** 더 빠른 대형 모델 추론으로 가는 현실적인 경로를 갖춘 확장형 홈 서버를 원한다면 이 제품을 선택하십시오.',
     quickAnswerTop: {
       ko: {
         question: 'Minisforum UM890 Pro는 로컬 AI와 Home Assistant에 적합합니까?',
         answer:
-          '적합합니다 — 확장형 상위 단계 선택지입니다. Ryzen 9 8945HS(8코어/16스레드), Radeon 780M iGPU, 최대 96 GB DDR5가 Home Assistant, Ollama, Whisper, Frigate를 함께 실행합니다. 7B 모델은 여유롭게 돌아가고 RAM을 늘리면 13B–14B도 들어갑니다. 차별점은 듀얼 2.5GbE, Wi-Fi 6E, 그리고 외장 GPU를 연결해 대형 모델 추론을 진정으로 빠르게 만드는 OCuLink 포트입니다. 공식 스토어 정가는 베어본 $439.90에서 32 GB + 1 TB 구성 $823.90까지입니다(2026-10-25 확인, 공식 페이지에서 품절). Beelink SER8은 같은 스토어에서 24 GB + 1 TB가 $799로 구성이 다르지만, UM890 Pro는 실질적인 확장성을 제공합니다.',
+          '적합합니다 — 확장형 상위 단계 선택지입니다. Ryzen 9 8945HS(8코어/16스레드), Radeon 780M iGPU, 최대 96 GB DDR5가 Home Assistant, Ollama, Whisper, Frigate를 함께 실행합니다. 7B 모델은 여유롭게 돌아가고 RAM을 늘리면 13B–14B도 들어갑니다. 차별점은 듀얼 2.5GbE, Wi-Fi 6E, 그리고 외장 GPU를 연결해 대형 모델 추론을 진정으로 빠르게 만드는 OCuLink 포트입니다. 공식 스토어 정가는 베어본 $439.90에서 32 GB + 1 TB 구성 $823.90까지입니다(2026년 12월 12일 공식 페이지에서 품절). Beelink SER8은 같은 스토어에서 24 GB + 1 TB가 $799로 구성이 다르지만, UM890 Pro는 실질적인 확장성을 제공합니다.',
         bullets: [
           'CPU: Ryzen 9 8945HS — 8코어 / 16스레드, Radeon 780M(12 CU, RDNA 3)',
           'RAM: DDR5-5600 듀얼 채널, 사용자 업그레이드 가능한 SO-DIMM 2개, 최대 96 GB',
@@ -2372,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '네트워크/확장: 듀얼 2.5GbE, Wi-Fi 6E, 2× USB4, OCuLink eGPU 포트',
           '공식 스토어 정가: $439.90(베어본) / $823.90(32 GB + 1 TB 구성)(마지막 확인 시 품절) — 확장형 상위 단계',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2405,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OCuLink eGPU 포트는 Beelink SER8 대비 추가 비용을 지불할 가치가 있다',
           '**다음에 해당하면 UM890 Pro는 건너뛰십시오:**',
           '7B 모델만 실행할 것이며 외장 GPU를 계획하지 않는다 — 동일한 iGPU 성능이라면 Beelink SER8이 비용을 절약해 준다',
-          '정말 컴팩트한 기기가 필요하다 — 67mm 높이는 대부분의 미니 PC보다 부피가 크다',
+          '정말 컴팩트한 기기가 필요하다 — 61mm 높이는 대부분의 미니 PC보다 부피가 크다',
           '네트워크가 이미 최대치로 사용 중이다 — 단일 1GbE 또는 2.5GbE 링크로 충분하다',
           '예산이 제한적이다 — SER8과 더 작은 N150 기기가 더 저렴하다',
         ],
@@ -2430,7 +2387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론 — 누구에게 적합한가',
         content:
-          '**성장 여지가 있는 SER8급 로컬 AI 기기를 원한다면 Minisforum UM890 Pro를 구매하십시오 — 더 여유로운 RAM, 듀얼 2.5GbE, 외장 GPU용 OCuLink 포트를 갖춥니다.** Home Assistant에서 7B 모델을 돌릴 때는 Beelink SER8과 비슷하게 작동하며, 조금 더 지불하는 이유는 확장성입니다. GPU나 두 번째 네트워크 링크를 추가할 계획이 전혀 없다면, SER8이 비슷한 일상 성능으로 비용을 아껴 줍니다.\n\n가장 강력한 용도는 **확장형 홈 서버**입니다 — iGPU로 시작한 뒤, 빠른 13B–30B 추론이 필요할 때 OCuLink 외장 GPU를 추가하십시오. 베어본 SKU는 RAM과 SSD를 직접 준비할 수도 있게 해 줍니다.',
+          '**성장 여지가 있는 SER8급 로컬 AI 기기를 원한다면 Minisforum UM890 Pro를 구매하십시오 — 듀얼 2.5GbE, 외장 GPU용 OCuLink 포트를 갖춥니다.** Home Assistant에서 7B 모델을 돌릴 때는 Beelink SER8과 비슷하게 작동하며, 조금 더 지불하는 이유는 확장성입니다. GPU나 두 번째 네트워크 링크를 추가할 계획이 전혀 없다면, SER8이 비슷한 일상 성능으로 비용을 아껴 줍니다.\n\n가장 강력한 용도는 **확장형 홈 서버**입니다 — iGPU로 시작한 뒤, 빠른 13B–30B 추론이 필요할 때 OCuLink 외장 GPU를 추가하십시오. 베어본 SKU는 RAM과 SSD를 직접 준비할 수도 있게 해 줍니다.',
         affiliateLinks: [
           { label: '현재 가격 확인 — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -2439,9 +2396,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: '사양',
         content:
-          '**아래 모든 사양은 2026년 8월에 Minisforum 및 독립 리뷰 출처와 대조해 검증했습니다.** RAM 상한은 공식 페이지 기준 96 GB입니다(일부 판매점은 여전히 64 GB로 표기). SKU에 따라 베어본 또는 사전 구성 상태로 출고됩니다.',
+          '**사양은 Minisforum 공식 제품 페이지와 독립 리뷰로 확인했으며, PromptQuorum은 이 기기를 테스트하지 않았습니다.** 공식 페이지의 RAM 상한은 96 GB입니다. SKU에 따라 베어본 또는 사전 구성으로 판매됩니다.',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro와 Beelink SER8 사양 비교: CPU/iGPU는 동급(Ryzen 8945HS/8845HS, Radeon 780M 12 CU)이지만, UM890 Pro는 96 GB RAM 상한, 2.5GbE 2개, Wi-Fi 6E, 외장 GPU용 OCuLink(PCIe 4.0 ×4) 포트를 추가로 제공한다.',
+        imageCaption: 'UM890 Pro와 Beelink SER8 비교: Radeon 780M은 동급이며, UM890 Pro는 2.5GbE 2개, Wi-Fi 6E, M.2 슬롯 하나를 쓰는 OCuLink(PCIe 4.0 x4) eGPU 포트를 더합니다.',
         columns: ['사양', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { '사양': 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -2449,12 +2406,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '사양': 'iGPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU, RDNA 3' },
           { '사양': 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI, 16 TOPS(플랫폼 합계 39 TOPS)' },
           { '사양': 'RAM', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 듀얼 채널; SO-DIMM 2슬롯; 최대 96 GB(사용자 업그레이드 가능)' },
-          { '사양': '저장장치', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0; 최대 8 TB' },
+          { '사양': '저장장치', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0(OCuLink 사용 시 1개); 최대 8 TB' },
           { '사양': '포트', 'Minisforum UM890 Pro (8945HS)': '2× USB4(40 Gbps, 100 W PD-in), 4× USB-A 10 Gbps, HDMI 2.1, DP 1.4, OCuLink(PCIe 4.0 ×4), 3.5 mm' },
           { '사양': '네트워크', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE, Wi-Fi 6E, Bluetooth 5.3' },
-          { '사양': 'TDP', 'Minisforum UM890 Pro (8945HS)': '기본 45 W, 약 70 W까지 구성 가능' },
-          { '사양': '크기', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { '사양': 'OS', 'Minisforum UM890 Pro (8945HS)': '사전 구성 SKU는 Windows 11 Pro(Linux/Proxmox 지원)' },
+          { '사양': 'TDP', 'Minisforum UM890 Pro (8945HS)': '지속 54 W; BIOS 성능 모드 최대 70 W' },
+          { '사양': '크기', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { '사양': '콘센트 소비 전력(제3자)', 'Minisforum UM890 Pro (8945HS)': '유휴 약 7–14 W; 부하 약 80–96 W' },
+          { '사양': '소음(Notebookcheck)', 'Minisforum UM890 Pro (8945HS)': '유휴 약 27 dB(A); 부하 약 34 dB(A)' },
+          { '사양': 'OS', 'Minisforum UM890 Pro (8945HS)': '사전 구성 SKU는 Windows 11 Pro' },
+        ],
+        items: [
+          'SO-DIMM 2슬롯과 M.2 2280 2슬롯으로 업그레이드가 쉽지만, OCuLink 어댑터가 M.2 슬롯 하나를 차지하므로 외장 GPU 사용 시 SSD 슬롯은 하나입니다.',
         ],
       },
       whichConfig: {
@@ -2490,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**사양 기반 추정, 실측 아님.** 모든 RAM/모델 조합은 Ollama와 Q4_K_M 양자화를 가정합니다.',
-          '가격은 매주 변동하니 구매 전 판매점에 확인하십시오. 이 수치는 공식 스토어의 미국 USD 정가입니다(2026-10-25 확인). 96GB+2TB SKU는 공식 페이지에 없으므로 현재 판매 정보를 확인하십시오.',
+          '구매 전 판매점을 확인하십시오. 96GB+2TB 구성은 공식 페이지에 없으므로 다른 판매처를 확인하십시오.',
           'SSD 속도는 OS 부팅보다는 로컬 LLM에서 덜 중요합니다. SATA SSD도 작동하지만 NVMe가 더 낫습니다.',
         ],
         affiliateLinks: [
@@ -2503,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**iGPU에서 UM890 Pro는 7B 모델을 여유롭게 실행하고 RAM을 늘리면 13B–14B도 수용합니다. 진정한 강점은 OCuLink 포트로, 외장 GPU를 연결해 대형 모델 추론을 진정으로 빠르게 합니다 — 모든 수치는 검증된 하드웨어에서 추정한 것이며 실측 벤치마크가 아닙니다.** 외장 GPU가 없으면 대형 모델은 다른 공유 메모리 기기와 마찬가지로 메모리 대역폭에 제약됩니다.',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Radeon 780M iGPU에서 RAM 등급별 로컬 LLM 적합도: 32 GB는 7B 모델을 여유롭게 실행하고, 64–96 GB는 13B–14B를 여유롭게 수용하며 30B 모델도 낮은 처리량으로 실행되고, OCuLink 외장 GPU는 RAM/iGPU 한계를 없애 13B–30B+ 모델의 빠른 추론을 가능하게 한다.',
+        imageCaption: 'Radeon 780M iGPU의 RAM 등급별 로컬 LLM 적합도(추정): 32 GB는 7B, 64–96 GB는 13B–14B와 느린 30B가 추가됩니다. OCuLink 외장 GPU에서는 카드의 VRAM이 한계입니다.',
         items: [
           '32 GB에서는 7B 모델이 여유롭습니다. 64–96 GB는 13B–14B를 여유롭게 수용하고 30B 모델도 낮은 처리량으로 돌립니다.',
           'OCuLink는 iGPU가 도달할 수 없는 속도를 위해 외장 데스크톱 GPU를 더합니다 — USB4만 있는 기기와의 차별점입니다.',
@@ -2530,13 +2492,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '기능': '최대 RAM',
             'UM890 Pro': '96 GB(업그레이드 가능한 SO-DIMM)',
-            'SER8': '64 GB(업그레이드 가능한 SO-DIMM)',
-            '승자': 'UM890 Pro',
+            'SER8': 'SKU 최대 64 GB, 사양표 256 GB',
+            '승자': '뚜렷한 우위 없음',
           },
           {
             '기능': '네트워킹',
             'UM890 Pro': '듀얼 2.5GbE, Wi-Fi 6E',
-            'SER8': '단일 2.5GbE, Wi-Fi 6E',
+            'SER8': '단일 2.5GbE, Wi-Fi 6',
             '승자': 'UM890 Pro(듀얼 LAN)',
           },
           {
@@ -2586,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '베어본 SKU는 RAM과 SSD를 직접 준비 가능',
           '**단점**',
           'iGPU만의 성능이 비슷할 때 Beelink SER8보다 비쌈',
-          '여기 대부분의 기기보다 큰 섀시(높이 67 mm)',
+          '여기 대부분의 기기보다 큰 섀시(높이 61 mm)',
           '외장 GPU는 추가 비용·공간·소음을 수반하며, 추가하면 더 이상 진정한 "미니"가 아님',
           'NPU는 로컬 LLM을 가속하지 않음',
         ],
@@ -2597,8 +2559,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '이 리뷰는 검증된 사양과 교육 기반 추정을 바탕으로 작성되었습니다 — 독립적인 테스트나 PromptQuorum의 직접 벤치마크가 아닙니다.',
         items: [
           '**검증됨(사양 및 독립 출처 기준):** CPU/GPU/RAM 아키텍처, 저장장치, OCuLink, 네트워킹, 포트, 전력 기본 사양',
-          '**하드웨어 기반 추정(이 단위에서 독립적으로 실측하지 않음):** 로컬 LLM 적합도(7B/13B-14B 수용 가능성), 예상 처리량 약 8–18 tok/sec(제3자 Vulkan 리포트에서 7B Q4_K_M), 지속 전력 소비 50–65 W(iGPU만), 열과 소음 특성',
-          '**독립적으로 테스트하지 않음:** 이 특정 단위의 실제 token/sec, 지속 24/7 신뢰성, 매우 높은 부하에서의 열 쓰로틀링, 실제 OCuLink eGPU 성능(사용자 테스트 데이터 없음)',
+          '**하드웨어 기반 추정 또는 제3자 보고(PromptQuorum 미측정):** 로컬 LLM 적합도(7B, 13B–14B)는 추정치이며, 초당 토큰 수치는 제시하지 않습니다. 소비 전력과 소음은 제3자 리뷰 값입니다',
+          '**독립적으로 테스트하지 않음:** 이 특정 단위의 실제 token/sec, 지속 24/7 신뢰성, 매우 높은 부하에서의 열 쓰로틀링, 실제 OCuLink eGPU 성능(Notebookcheck 등 제3자 테스트는 있음)',
         ],
       },
       whoShouldNotBuy: {
@@ -2607,7 +2569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '"구매 대상" 섹션의 유용한 보완물 — 다른 제품을 선택해야 하는 솔직한 이유들입니다.',
         items: [
           '5B 또는 7B 모델만 실행 중이며 확장 계획이 없음 — Beelink SER8이나 저가 N150 박스가 더 저렴하고 공간을 덜 차지합니다. 추가 RAM, 네트워킹, OCuLink를 사용하지 않으므로 프리미�m을 지불할 이유가 없습니다.',
-          '물리적 공간이 제한적임(책상, 선반, 수납장) — 67 mm 높이와 금속 섀시 때문에 약실 형태의 미니 PC보다 큽니다. 50 mm 이하가 절대적 요구사항이라면 Beelink EQ 또는 GMKtec G3 Plus를 확인하십시오.',
+          '물리적 공간이 제한적임(책상, 선반, 수납장) — 61 mm 높이와 금속 섀시 때문에 약실 형태의 미니 PC보다 큽니다. 50 mm 이하가 절대적 요구사항이라면 Beelink EQ 또는 GMKtec G3 Plus를 확인하십시오.',
           '완전히 팬리스이거나 초저소음 작동이 필요함 — UM890 Pro는 작은 액티브 팬을 갖고 있습니다. 시끄럽지는 않지만 부하 시 회전합니다. 이 열 용량에서는 팬리스가 선택지가 아닙니다.',
           '최대 온보드 저장장치를 원함 — M.2 슬롯 2개(최대 8 TB)는 Home Assistant + 모델에 충분하지만, 페타바이트 규모의 로컬 저장장치가 필요하면 NAS를 사용하고 네트워크를 통해 UM890에서 서비스를 실행하십시오.',
           '라우터가 2.5GbE를 지원하지 않음 — 단일 기가비트 링크는 Home Assistant와 LLM에 충분히 작동하므로, 듀얼 2.5GbE는 필수가 아닌 선택 사항입니다. 네트워킹이 결정 요소라면 더 저렴한 박스를 선택해도 됩니다.',
@@ -2617,24 +2579,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: '가격, 배송 및 이용 가능성(2026)',
         content:
-          '**가격은 매주 변동합니다. 구매 전 판매점에서 실시간 가격을 확인하십시오.** 아래 수치는 공식 스토어의 미국 USD 정가(2026-10-25 확인)이며 수입 관세나 현지 세금은 포함되지 않을 수 있습니다.',
+          '**구매 전 판매점에서 현재 가격을 확인하십시오.** Minisforum 미국 페이지는 2026년 12월 12일 $439.90(베어본)를 표시했습니다. 구성 모델 가격은 2026년 10월 25일에 기록한 값입니다. 관세와 세금이 추가될 수 있습니다.',
         items: [
-          '공식 정가는 베어본 $439.90에서 64GB+1TB SKU $999.90까지이며 32GB+1TB는 $823.90입니다. 정확한 비용은 판매점, 국가, 현재 관세 전가에 따라 달라집니다.',
-          '중국 제조: 미국의 Section 301 관세(소비자 전자제품), EU의 저가 소포 수수료(2026년 8월 이후), 기타 지역의 유사한 조치가 최종 비용에 영향을 줍니다.',
-          '재고 상황은 변동합니다. 마지막 확인(2026-10-25) 시 공식 제품 페이지에서 모든 구성이 품절이었으며, 제3자 판매점의 가격과 재고는 확인하지 않았습니다.',
-          '제휴 프로그램 없음: 이 리뷰는 수수료를 받지 않습니다. CTA 링크는 가격 투명성을 위해 Minisforum으로 연결됩니다.',
+          '공식 스토어 정가(미국): 베어본 $439.90, 32 GB + 1 TB $823.90, 64 GB + 1 TB $999.90.',
+          '관세와 세금은 거주 국가와 판매자 발송지에 따라 달라 최종 비용이 바뀔 수 있습니다.',
+          '2026년 12월 12일 공식 제품 페이지에서 모든 구성이 품절이었습니다. 제3자 가격과 재고는 확인하지 않았습니다.',
+          '제휴 프로그램 없음: 이 리뷰는 수수료를 받지 않습니다. Minisforum 링크는 가격 확인용입니다.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: '구매처',
         content:
-          '**Minisforum.com에서 현재 가격을 확인하십시오 — 가격은 자주 변경되며 지역과 수입 관세에 따라 달라집니다.** 재고 상황도 변동합니다. 마지막으로 확인한 시점(2026-10-25) 기준, Minisforum 공식 제품 페이지에는 이 모델의 모든 구성이 품절로 표시되어 있었습니다 — 여유를 두거나 제3자 재판매처(가격과 재고는 여기서 확인하지 않음)를 확인하십시오.',
+          '**현재 가격은 Minisforum.com에서 확인하십시오.** 2026년 12월 12일 공식 제품 페이지는 모든 구성을 품절로 표시했습니다. 시간을 두거나 제3자 판매처(가격·재고 미확인)를 확인하십시오.',
         items: [
           '베어본(공식 정가 $439.90)은 DDR5 SO-DIMM과 NVMe SSD가 이미 있다면 더 저렴합니다.',
           '32GB+1TB(공식 정가 $823.90)는 입문 수준의 구성 옵션이며, 즉시 Home Assistant와 7B 모델을 실행할 준비가 됩니다.',
           '64GB+1TB(공식 정가 $999.90)는 더 큰 모델 여유 공간을 제공합니다. 96GB+2TB SKU는 마지막 확인 시 공식 페이지에 없었으므로 현재 판매 정보를 확인하십시오.',
-          'Minisforum 공식 페이지에서 모든 SKU가 품절로 표시되었습니다(2026-10-25 확인). Amazon, Newegg 등 판매점은 같은 구성을 다른 가격에 취급할 수 있으며(여기서는 확인하지 않음) 구매 전 비교하십시오.',
+          'Minisforum 공식 페이지는 2026년 12월 12일 모든 구성을 품절로 표시했습니다. Amazon, Newegg 등에서는 다른 가격일 수 있습니다(미확인).',
           '[가격 및 이용 가능성 섹션](#trade-note)에서 관세 배경 및 지역별 차이를 참조하십시오.',
         ],
         affiliateLinks: [
@@ -2660,17 +2622,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Minisforum UM890 Pro는 로컬 LLM을 실행할 수 있습니까?', a: '네. Radeon 780M iGPU에서 Ollama로 7B 모델을 여유롭게 실행하고 RAM을 늘리면 13B–14B도 수용합니다. OCuLink를 통한 외장 GPU가 있으면 대형 모델을 훨씬 빠르게 실행합니다. 이 수치들은 검증된 하드웨어에서 추정한 것이며 고정된 벤치마크가 아닙니다.' },
           { q: 'RAM에는 얼마나 큰 모델이 들어갑니까?', a: '32 GB에서는 7B 모델이 여유롭습니다. 64–96 GB로 업그레이드하면 13B–14B를 여유롭게 수용하고 iGPU에서 30B 모델도 낮은 처리량으로 돌립니다. 빠른 대형 모델 추론에는 OCuLink 포트를 통해 GPU를 추가하십시오.' },
           { q: 'OCuLink 포트는 무엇을 위한 것입니까?', a: 'OCuLink는 PCIe 4.0 ×4 커넥터(약 64 Gbps)로 외장 GPU 도크를 연결합니다. 단독 GPU의 경우 USB4/Thunderbolt보다 빠르며, UM890 Pro에 빠른 대형 모델 추론으로 가는 진정한 업그레이드 경로를 제공합니다 — Beelink SER8 대신 선택하는 주된 이유입니다.' },
-          { q: 'UM890 Pro는 Home Assistant와 상시 사용에 적합합니까?', a: '네. Home Assistant, Ollama, Whisper, Frigate를 함께 실행하며, 듀얼 2.5GbE와 Wi-Fi 6E로 연결성이 좋은 홈 서버가 됩니다. 기본 소비 전력은 45 W이며 약 70 W까지 구성 가능합니다.' },
-          { q: 'RAM은 업그레이드할 수 있습니까?', a: '네. UM890 Pro는 사용자 업그레이드 가능한 DDR5 SO-DIMM 2슬롯을 사용하며 최대 96 GB를 지원합니다(일부 판매점은 64 GB로 표기). 저장장치용 M.2 슬롯도 2개 있습니다.' },
-          { q: 'UM890 Pro의 소비 전력은 얼마입니까?', a: '기본 45 W, 성능 모드 부하 시 약 70 W까지 작동하며 유휴 시에는 훨씬 낮습니다. OCuLink를 통해 외장 GPU를 추가하면 총 소비 전력이 크게 늘어납니다.' },
-          { q: 'UM890 Pro입니까, Beelink SER8입니까?', a: '일상적으로는 7B 모델에서 비슷하게 작동합니다. OCuLink eGPU 경로, 듀얼 2.5GbE, Wi-Fi 6E, 96 GB RAM 상한이 필요하면 UM890 Pro를, 그 확장이 필요 없고 비용을 아끼려면 SER8을 선택하십시오.' },
-          { q: 'Minisforum UM890 Pro는 어디서 제조되며 그것이 가격에 영향을 줍니까?', a: '중국에서 제조됩니다. 2026년 미국 수입 조치(Section 301 관세, 800달러 미만 de minimis 면제 종료)와 EU의 150유로 저가 소포 기준 폐지가 최종 비용에 영향을 줄 수 있으므로, 고정된 수치에 의존하지 말고 판매점에서 현재 가격을 확인하십시오.' },
+          { q: 'UM890 Pro는 Home Assistant와 상시 사용에 적합합니까?', a: '네. Home Assistant, Ollama, Whisper, Frigate를 함께 실행하며, 듀얼 2.5GbE와 Wi-Fi 6E로 연결성이 좋습니다. 제3자 측정에서 유휴 소비 전력은 약 7–14 W였습니다.' },
+          { q: 'RAM은 업그레이드할 수 있습니까?', a: '네. DDR5 SO-DIMM 2슬롯으로 최대 96 GB를 지원합니다. M.2 슬롯 2개 중 하나는 외장 GPU를 연결할 때 OCuLink 어댑터가 사용합니다.' },
+          { q: 'UM890 Pro의 소비 전력은 얼마입니까?', a: '제3자 측정에서 콘센트 기준 유휴 약 7–14 W, 부하 약 80–96 W였습니다. 프로세서는 지속 54 W, BIOS 성능 모드에서 최대 70 W입니다. 외장 GPU 전력은 별도입니다.' },
+          { q: 'UM890 Pro입니까, Beelink SER8입니까?', a: '일상적으로 7B 모델 성능은 비슷할 것으로 봅니다. OCuLink, 듀얼 2.5GbE, Wi-Fi 6E가 필요하면 UM890 Pro를, 필요 없으면 SER8을 선택하십시오.' },
+          { q: 'Minisforum UM890 Pro는 어디서 제조되며 그것이 가격에 영향을 줍니까?', a: '중국에서 제조됩니다. 관세와 세금은 국가와 발송지에 따라 다르므로 결제 총액을 확인하십시오.' },
           { q: '64 GB는 충분합니까, 아니면 96 GB를 가져야 합니까?', a: '단일 7B 모델의 경우 32 GB로 충분합니다. 여러 모델을 실행하거나 LLM 옆에 Frigate 같은 두 번째 앱을 함께 실행하려면 또는 13B–14B 모델에 대비하려면 64 GB로 이동하십시오. 중간 등급은 96 GB 비용 없이 더 많은 여유를 제공합니다.' },
-          { q: 'UM890 Pro와 함께 NVIDIA GPU를 OCuLink 포트를 통해 추가할 수 있습니까?', a: '네. OCuLink(PCIe 4.0 x4)는 NVIDIA RTX 또는 유사한 카드를 담을 수 있는 외장 GPU 도크를 지원합니다. OCuLink 도크(예: Sonnet eGPU)가 필요하며, 이는 $150–400을 더합니다. 이것이 13B–30B 추론의 진정한 빠른 성능을 위한 UM890 Pro의 주요 업그레이드 경로입니다.' },
+          { q: 'UM890 Pro와 함께 NVIDIA GPU를 OCuLink 포트를 통해 추가할 수 있습니까?', a: '네. OCuLink(PCIe 4.0 x4)로 NVIDIA RTX 같은 데스크톱 GPU용 도크를 연결할 수 있습니다. Minisforum의 DEG1 도크는 2026년 12월 12일 $109.90로 게시되었으며 그래픽 카드와 전원 공급 장치는 별도입니다.' },
           { q: '베어본 SKU를 구매할 가치가 있습니까?', a: '네, DDR5 SO-DIMM과 NVMe SSD가 이미 있다면(이전 업그레이드나 노트북 구매에서). 베어본은 공식 정가 $439.90로 구성 SKU(32 GB + 1 TB는 $823.90)보다 낮지만, 직접 조립하고 테스트해야 합니다. 예비 RAM/SSD가 없다면 사전 구성 옵션이 더 간단합니다.' },
-          { q: '24/7 운영에 적합합니까?', a: '네, 45 W 기본 전력 소비와 효율적인 Ryzen 8945HS가 항상 켜 두는 Home Assistant와 LLM 사용에 적합합니다. 완전히 조용하지는 않습니다(부하 시 작은 팬), 하지만 데스크톱보다 조용습니다. 우리가 장기 내구성 테스트는 하지 않았습니다.' },
-          { q: 'Ryzen 8945HS와 8845HS(vs Beelink SER8)의 차이는 무엇입니까?', a: '8945HS가 약간 더 최신이며 8845HS보다 기본 클록이 200 MHz 높지만, LLM의 실제 성능은 거의 동일합니다. 둘 다 동일한 Radeon 780M iGPU를 갖고 있습니다.' },
+          { q: '24/7 운영에 적합합니까?', a: '그런 용도에 맞습니다. 제3자 측정에서 균형 모드의 유휴 전력이 낮고 조용했습니다. 팬이 있습니다. PromptQuorum은 장기 내구성 테스트를 하지 않았습니다.' },
+          { q: 'Ryzen 8945HS와 8845HS(vs Beelink SER8)의 차이는 무엇입니까?', a: '8945HS는 기본 클록이 200 MHz, 부스트 클록이 100 MHz 높습니다. 둘 다 같은 Radeon 780M iGPU라 LLM 성능은 매우 비슷할 것입니다.' },
           { q: '32 GB가 충분합니까, 아니면 64 GB로 가야 합니까?', a: '단일 7B 모델의 경우 32 GB가 충분합니다. 여러 모델을 실행하거나 Frigate 같은 두 번째 앱과 함께 LLM을 사용하려면, 또는 13B–14B 모델에 준비하려면 64 GB로 업그레이드하십시오. 중간 등급은 96 GB의 비용 없이 더 많은 공간을 제공합니다.' },
+          { q: 'OCuLink를 쓰면 SSD 슬롯이 줄어듭니까?', a: '네. OCuLink 포트는 M.2 2280 슬롯 하나에 장착하는 어댑터에서 나오므로 SSD 슬롯은 하나만 남습니다. 핫플러그를 지원하지 않으니 미니 PC보다 도크 전원을 먼저 켜고 작동 중에는 분리하지 마십시오.' },
+          { q: 'UM890 Pro의 소음은 어느 정도입니까?', a: 'Notebookcheck 측정에서 기본 균형 모드는 유휴 약 27 dB(A), 부하 약 34 dB(A)였습니다. BIOS 성능 모드(최대 70 W)는 훨씬 시끄럽습니다. PromptQuorum은 측정하지 않았습니다.' },
+          { q: 'UM890 Pro에서 Linux가 됩니까?', a: 'Liliputing은 Ubuntu 24.04가 큰 문제 없이 동작했다고 보고했습니다. 구성 모델은 Windows가 설치되어 있고 당시 전용 Linux 드라이버는 없었으므로 구매 전 배포판을 확인하십시오.' },
         ],
       },
       relatedReading: {
@@ -2684,42 +2649,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[로컬 스마트홈을 위한 최고의 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home) — Pi 대 미니 PC 대 NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Minisforum UM890 Pro 리뷰(2026): 로컬 AI 홈 서버',
-      reviewBody:
-        'Minisforum UM890 Pro는 Radeon 780M iGPU, 최대 96 GB DDR5, 외장 GPU용 OCuLink 포트를 갖춘 Ryzen 9 8945HS 미니 PC입니다. Home Assistant와 로컬 7B LLM을 실행하며, 공식 스토어 정가 기준 베어본 $439.90부터 시작하는 확장형 상위 단계 기기입니다.',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/ko/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'AMD Ryzen 9 8945HS, Radeon 780M iGPU, 최대 96 GB DDR5, OCuLink eGPU 포트를 갖춘 미니 PC로, 로컬 AI 및 홈 서버 용도에 적합합니다.',
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[Minisforum: UM890 Pro 제품 페이지](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink: SER8 제품 페이지](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -2729,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-pt.webp',
     seoTitle: 'Análise Minisforum UM890 Pro 2026: specs oficiais e preço',
     intro:
-      'O Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, até 96 GB DDR5) é o mini PC versátil de nível superior para uma casa inteligente com IA local. O preço de tabela da loja oficial (EUA, em USD, verificado em 2026-10-25) vai de US$ 439,90 na versão barebone a US$ 823,90 com 32 GB e 1 TB; no Brasil, os preços variam bastante por causa dos impostos de importação. Ele iguala um Beelink SER8 no modelo local, mas adiciona duas portas 2.5GbE, Wi-Fi 6E e uma porta OCuLink para uma GPU externa. Esta análise verifica as especificações, define expectativas honestas sobre a velocidade do LLM local e explica quem deve pagar a diferença em relação a um SER8.',
+      'O Minisforum UM890 Pro (AMD Ryzen 9 8945HS, Radeon 780M, até 96 GB DDR5) é o mini PC versátil de nível superior para uma casa inteligente com IA local. O preço de tabela da loja oficial (EUA, em USD) vai de US$ 439,90 na versão barebone a US$ 823,90 com 32 GB e 1 TB; no Brasil, os preços variam bastante por causa dos impostos de importação. Ele iguala um Beelink SER8 no modelo local, mas adiciona duas portas 2.5GbE, Wi-Fi 6E e uma porta OCuLink para uma GPU externa. Esta análise verifica as especificações, define expectativas honestas sobre a velocidade do LLM local e explica quem deve pagar a diferença em relação a um SER8.',
     metaDescription:
       'Specs oficiais Minisforum UM890 Pro 2026: Ryzen 9 8945HS, Radeon 780M, até 96 GB DDR5, eGPU OCuLink, duas 2.5GbE. Roda Home Assistant + um LLM local 7B.',
     twitterDescription:
@@ -2746,12 +2694,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs mini pc oculink',
     ],
     leadAnswerBlock:
-      '**O Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, até 96 GB DDR5) roda Home Assistant mais um LLM local 7B como um Beelink SER8, mas adiciona duas portas 2.5GbE, Wi-Fi 6E e uma porta OCuLink para uma GPU externa — de US$ 439,90 na versão barebone a US$ 823,90 com 32 GB e 1 TB (preço de tabela da loja oficial nos EUA, verificado em 2026-10-25; esgotado na página oficial); no Brasil, os preços variam bastante por causa dos impostos de importação.** Compre se você quer um servidor doméstico expansível com um caminho real para uma inferência mais rápida de modelos grandes.',
+      '**O Minisforum UM890 Pro (Ryzen 9 8945HS, Radeon 780M, até 96 GB DDR5) roda Home Assistant mais um LLM local 7B como um Beelink SER8, mas adiciona duas portas 2.5GbE, Wi-Fi 6E e uma porta OCuLink para uma GPU externa — de US$ 439,90 na versão barebone a US$ 823,90 com 32 GB e 1 TB (preço de tabela da loja oficial nos EUA; esgotado na página oficial em 12 de dezembro de 2026); no Brasil, os preços variam bastante por causa dos impostos de importação.** Compre se você quer um servidor doméstico expansível com um caminho real para uma inferência mais rápida de modelos grandes.',
     quickAnswerTop: {
       pt: {
         question: 'O Minisforum UM890 Pro é bom para IA local e Home Assistant?',
         answer:
-          'Sim — é a escolha expansível de nível superior. O Ryzen 9 8945HS (8 núcleos/16 threads), a iGPU Radeon 780M e até 96 GB de DDR5 rodam Home Assistant, Ollama, Whisper e Frigate juntos; um modelo 7B fica confortável e 13B–14B cabem com mais RAM. Seus diferenciais são duas portas 2.5GbE, Wi-Fi 6E e uma porta OCuLink que conecta uma GPU externa para uma inferência de modelos grandes realmente rápida. O preço de tabela da loja oficial nos EUA vai de US$ 439,90 (barebone) a US$ 823,90 com 32 GB e 1 TB (verificado em 2026-10-25, esgotado na página oficial); no Brasil, os preços variam muito por causa dos impostos de importação. O Beelink SER8 aparece ali a US$ 799 com 24 GB e 1 TB, então as configurações diferem, mas o UM890 Pro adiciona expansão real.',
+          'Sim — é a escolha expansível de nível superior. O Ryzen 9 8945HS (8 núcleos/16 threads), a iGPU Radeon 780M e até 96 GB de DDR5 rodam Home Assistant, Ollama, Whisper e Frigate juntos; um modelo 7B fica confortável e 13B–14B cabem com mais RAM. Seus diferenciais são duas portas 2.5GbE, Wi-Fi 6E e uma porta OCuLink que conecta uma GPU externa para uma inferência de modelos grandes realmente rápida. O preço de tabela da loja oficial nos EUA vai de US$ 439,90 (barebone) a US$ 823,90 com 32 GB e 1 TB (esgotado na página oficial em 12 de dezembro de 2026); no Brasil, os preços variam muito por causa dos impostos de importação. O Beelink SER8 aparece ali a US$ 799 com 24 GB e 1 TB, então as configurações diferem, mas o UM890 Pro adiciona expansão real.',
         bullets: [
           'CPU: Ryzen 9 8945HS — 8 núcleos / 16 threads, Radeon 780M (12 CU, RDNA 3)',
           'RAM: DDR5-5600 dois canais, dois SO-DIMMs atualizáveis pelo usuário, até 96 GB',
@@ -2759,7 +2707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Rede/expansão: duas 2.5GbE, Wi-Fi 6E, 2× USB4, porta eGPU OCuLink',
           'Preço de tabela da loja oficial (EUA): US$ 439,90 (barebone) / US$ 823,90 com 32 GB + 1 TB (esgotado na última verificação); no Brasil, verifique a oferta atual (impostos de importação) — nível superior expansível',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2792,7 +2740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A porta eGPU OCuLink vale o acréscimo sobre um Beelink SER8',
           '**Pule o UM890 Pro se:**',
           'Você só vai rodar um modelo 7B e nunca planeja uma GPU externa — um Beelink SER8 economiza dinheiro com o mesmo desempenho de iGPU',
-          'Você precisa de uma caixa realmente compacta — os 67 mm de altura são mais volumosos que a maioria dos mini PCs',
+          'Você precisa de uma caixa realmente compacta — os 61 mm de altura são mais volumosos que a maioria dos mini PCs',
           'Sua rede já está no limite — um único link 1GbE ou 2.5GbE é suficiente',
           'Seu orçamento é limitado — o SER8 e as caixas N150 menores custam menos',
         ],
@@ -2817,7 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito — para quem é',
         content:
-          '**Compre o Minisforum UM890 Pro se você quer uma caixa de IA local da classe SER8 com espaço para crescer — mais folga de RAM, duas 2.5GbE e uma porta OCuLink para uma GPU externa.** Para um modelo 7B no Home Assistant, ele se comporta como um Beelink SER8; o motivo para pagar um pouco mais é a expansão. Se você nunca pretende adicionar uma GPU ou um segundo link de rede, o SER8 economiza dinheiro com desempenho diário semelhante.\n\nSeu caso de uso mais forte é um **servidor doméstico expansível** — comece com a iGPU e adicione depois uma GPU externa OCuLink quando quiser inferência rápida de 13B–30B. A versão barebone também permite fornecer sua própria RAM e SSD.',
+          '**Compre o Minisforum UM890 Pro se você quer uma caixa de IA local da classe SER8 com espaço para crescer — duas 2.5GbE e uma porta OCuLink para uma GPU externa.** Para um modelo 7B no Home Assistant, ele se comporta como um Beelink SER8; o motivo para pagar um pouco mais é a expansão. Se você nunca pretende adicionar uma GPU ou um segundo link de rede, o SER8 economiza dinheiro com desempenho diário semelhante.\n\nSeu caso de uso mais forte é um **servidor doméstico expansível** — comece com a iGPU e adicione depois uma GPU externa OCuLink quando quiser inferência rápida de 13B–30B. A versão barebone também permite fornecer sua própria RAM e SSD.',
         affiliateLinks: [
           { label: 'Ver preço atual — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -2826,9 +2774,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Especificações',
         content:
-          '**Todas as especificações abaixo foram verificadas junto à Minisforum e a fontes de análise independentes em agosto de 2026.** O teto de RAM é 96 GB na página oficial (algumas lojas ainda indicam 64 GB). É enviado em versão barebone ou pré-montado conforme a SKU.',
+          '**As especificações foram conferidas na página oficial da Minisforum e em análises independentes; a PromptQuorum não testou este aparelho.** A página oficial indica até 96 GB de RAM. É vendido como barebone ou pré-montado, conforme a SKU.',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'Minisforum UM890 Pro vs. Beelink SER8: mesma classe de CPU/iGPU (Ryzen 8945HS/8845HS, Radeon 780M 12 CU), mas o UM890 Pro acrescenta um teto de 96 GB de RAM, duas portas 2.5GbE, Wi-Fi 6E e uma porta OCuLink PCIe 4.0 ×4 para uma GPU externa.',
+        imageCaption: 'UM890 Pro vs. Beelink SER8: mesma classe Radeon 780M; o UM890 Pro acrescenta duas portas 2.5GbE, Wi-Fi 6E e uma porta eGPU OCuLink (PCIe 4.0 x4) que ocupa um slot M.2.',
         columns: ['Especificação', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { 'Especificação': 'CPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -2836,18 +2784,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Especificação': 'iGPU', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU, RDNA 3' },
           { 'Especificação': 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI, 16 TOPS (39 TOPS de plataforma no total)' },
           { 'Especificação': 'RAM', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 dois canais; 2 slots SO-DIMM; até 96 GB (atualizável pelo usuário)' },
-          { 'Especificação': 'Armazenamento', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0; até 8 TB' },
+          { 'Especificação': 'Armazenamento', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0 (1 com OCuLink); até 8 TB' },
           { 'Especificação': 'Portas', 'Minisforum UM890 Pro (8945HS)': '2× USB4 (40 Gbps, 100 W PD-in), 4× USB-A 10 Gbps, HDMI 2.1, DP 1.4, OCuLink (PCIe 4.0 ×4), 3.5 mm' },
           { 'Especificação': 'Rede', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE, Wi-Fi 6E, Bluetooth 5.3' },
-          { 'Especificação': 'TDP', 'Minisforum UM890 Pro (8945HS)': '45 W base, configurável até ~70 W' },
-          { 'Especificação': 'Dimensões', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { 'Especificação': 'SO', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro nas SKUs pré-montadas (Linux/Proxmox suportados)' },
+          { 'Especificação': 'TDP', 'Minisforum UM890 Pro (8945HS)': '54 W sustentados; até 70 W no modo desempenho' },
+          { 'Especificação': 'Dimensões', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { 'Especificação': 'Consumo na tomada (terceiros)', 'Minisforum UM890 Pro (8945HS)': 'Repouso ~7–14 W; carga ~80–96 W' },
+          { 'Especificação': 'Ruído (Notebookcheck)', 'Minisforum UM890 Pro (8945HS)': '~27 dB(A) em repouso; ~34 dB(A) sob carga' },
+          { 'Especificação': 'SO', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro nas SKUs pré-montadas' },
+        ],
+        items: [
+          'Dois slots SO-DIMM e dois M.2 2280 facilitam upgrades, mas o adaptador OCuLink ocupa um slot M.2: com GPU externa, sobra um slot para SSD.',
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: 'Qual configuração escolher?',
-        content: 'O UM890 Pro é vendido em várias variantes. Aqui está como escolher com base na sua carga de trabalho. **Os preços abaixo são preços de tabela da loja oficial nos EUA, em USD (verificado em 2026-10-25; no Brasil os preços variam bastante por causa dos impostos de importação)** — verifique com o varejista os preços atuais.',
+        content: 'O UM890 Pro é vendido em várias variantes. Aqui está como escolher com base na sua carga de trabalho. **Os preços abaixo são preços de tabela da loja oficial nos EUA, em USD (no Brasil os preços variam bastante por causa dos impostos de importação)** — verifique com o varejista os preços atuais.',
         columns: ['Configuração', 'Ideal para', 'Preço de tabela', 'Modelo máx recomendado'],
         rows: [
           {
@@ -2877,7 +2830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Estimado a partir das especificações, não medido.** Todas as combinações RAM/modelo assumem Ollama com quantização Q4_K_M.',
-          'Os preços mudam a cada semana; verifique com o varejista antes de comprar. Estes valores são preços de tabela da loja oficial em USD (verificado em 2026-10-25); a SKU 96GB+2TB não está na página oficial, verifique a oferta atual.',
+          'Confira a loja antes de comprar. A SKU 96 GB + 2 TB não está na página oficial; veja ofertas de terceiros.',
           'A velocidade do SSD importa menos para LLMs locais do que para inicialização do OS; SSD SATA funciona, NVMe é melhor.',
         ],
         affiliateLinks: [
@@ -2890,7 +2843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Na iGPU, o UM890 Pro roda confortavelmente um modelo 7B e comporta 13B–14B com mais RAM; sua real vantagem é a porta OCuLink, que conecta uma GPU externa para uma inferência de modelos grandes realmente rápida — todos os números são estimados a partir do hardware verificado, não um benchmark medido.** Sem uma GPU externa, os modelos grandes são limitados pela largura de banda da memória, como qualquer caixa de memória compartilhada.',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'Adequação de LLM local por nível de RAM na iGPU Radeon 780M: 32 GB executam um modelo 7B com conforto, 64–96 GB comportam 13B–14B com conforto além de um modelo 30B com baixa taxa de transferência, e uma GPU externa via OCuLink remove o teto de RAM/iGPU para inferência rápida de 13B–30B+.',
+        imageCaption: 'Adequação estimada de LLM local por nível de RAM na iGPU Radeon 780M: 32 GB para um modelo 7B, 64–96 GB somam 13B–14B e um 30B lento; com GPU externa via OCuLink, a VRAM da placa define o limite.',
         items: [
           'Com 32 GB, um modelo 7B fica confortável; 64–96 GB abrem 13B–14B com conforto e um modelo 30B com baixa taxa de transferência.',
           'A OCuLink adiciona uma GPU de desktop externa para uma velocidade que a iGPU não alcança — um diferencial em relação a caixas só com USB4.',
@@ -2917,13 +2870,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Aspecto: 'RAM máx',
             'UM890 Pro': '96GB (SO-DIMM expansível)',
-            SER8: '64GB (SO-DIMM expansível)',
-            Vencedor: 'UM890 Pro',
+            SER8: 'SKUs até 64 GB; ficha: 256 GB',
+            Vencedor: 'Sem vencedor claro',
           },
           {
             Aspecto: 'Rede',
             'UM890 Pro': 'Dupla 2,5GbE, Wi-Fi 6E',
-            SER8: 'Simples 2,5GbE, Wi-Fi 6E',
+            SER8: 'Simples 2,5GbE, Wi-Fi 6',
             Vencedor: 'UM890 Pro (Dupla LAN)',
           },
           {
@@ -2968,7 +2921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Esta análise é baseada em especificações verificadas e estimativas fundamentadas — não em testes independentes ou benchmarks medidos pela PromptQuorum.',
         items: [
           '**Verificado (contra especificações e fontes independentes):** arquitetura CPU/GPU/RAM, armazenamento, OCuLink, rede, portas, TDP base',
-          '**Estimado a partir do hardware (não medido independentemente nesta unidade):** adequação de LLM local (ajuste 7B/13B-14B), rendimento típico ~8-18 tok/sec (7B Q4_K_M de relatórios Vulkan de terceiros), consumo de energia 50-65W apenas iGPU, comportamento térmico e acústico',
+          '**Estimado a partir do hardware ou relatado por terceiros (não medido pela PromptQuorum):** a adequação a LLMs locais (7B e 13B–14B) é estimada; não informamos tokens por segundo; consumo e ruído vêm de análises de terceiros',
           '**Não testado independentemente:** tok/sec nesta unidade específica, confiabilidade contínua 24/7, limitação térmica sob cargas muito altas, desempenho real eGPU OCuLink (sem dados de teste de usuário disponíveis)',
         ],
       },
@@ -2979,7 +2932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**O UM890 Pro não é para todos.** Se você se enquadra em qualquer um dos perfis abaixo, um modelo mais barato pode funcionar.',
         items: [
           'Você só executará um modelo 7B para sempre — o SER8 oferece o mesmo desempenho iGPU sem pagar pela expansão.',
-          'Seu espaço é limitado — sua altura de 67mm não é tão compacta quanto um Beelink.',
+          'Seu espaço é limitado — sua altura de 61mm não é tão compacta quanto um Beelink.',
           'Sua rede não usa fibra — um único link de gigabit é suficiente; não há motivo para pagar por dupla 2,5GbE.',
           'Você não quer pagar para escalar para 96GB — barebone barato + SO-DIMM funciona, mas caso contrário, caixas N150 econômicas (Beelink EQ14) são muito mais baratas.',
           'Você precisa de uma caixa com GPU integrada — OCuLink é um caminho de upgrade, não uma GPU integrada. Para isso, veja GEEKOM A9 Max (iGPU idêntica, limite de RAM 128GB, sem OCuLink).',
@@ -2999,7 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A versão barebone permite fornecer sua própria RAM e SSD',
           '**Contras**',
           'Custa mais que um Beelink SER8 para um desempenho semelhante apenas com iGPU',
-          'Gabinete maior (67 mm de altura) que a maioria das caixas aqui',
+          'Gabinete maior (61 mm de altura) que a maioria das caixas aqui',
           'Uma GPU externa significa custo, espaço e ruído extras — deixa de ser realmente "mini" depois de adicionada',
           'A NPU não acelera os LLMs locais',
         ],
@@ -3008,22 +2961,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'Contexto do comprador: tarifas e disponibilidade (2026)',
         content:
-          '**O UM890 Pro é fabricado na China, então seu preço final reflete as medidas comerciais de 2026 — um motivo para tratar qualquer preço como um alvo em movimento.** Os fatos abaixo são contexto para o comprador, não opinião editorial.',
+          '**Confira o preço atual na loja antes de comprar.** A página americana da Minisforum mostrava US$ 439,90 em 12 de dezembro de 2026 (barebone); os preços das versões configuradas foram anotados em 25 de outubro de 2026. Impostos de importação podem ser somados.',
         items: [
-          'EUA: as tarifas da Seção 301 sobre eletrônicos chineses continuam em vigor em 2026; as tarifas "IEEPA" separadas de 2025 foram derrubadas pela Suprema Corte em fevereiro de 2026 e substituídas por uma tarifa temporária e limitada da Seção 122. A isenção "de minimis" livre de tarifas abaixo de US$ 800 para importações diretas também acabou.',
-          'UE (afeta DE/FR): não há uma tarifa ampla da UE sobre mini PCs acabados, mas desde agosto de 2026 o limite livre de tarifas de 150 € para pequenas encomendas diretas da China foi removido e uma pequena taxa de processamento por encomenda foi adicionada.',
-          'Brasil: importações têm carga tributária alta (imposto de importação, ICMS e taxas), por isso os preços em reais costumam ser bem maiores que a conversão direta do dólar; compre de vendedores brasileiros com nota fiscal quando possível.',
-          'Efeito líquido: verifique o preço atual na loja antes de comprar — os números aqui são preços de tabela da loja oficial em USD (verificado em 2026-10-25) e são indicativos.',
+          'Preços de tabela da loja oficial nos EUA: US$ 439,90 (barebone), US$ 823,90 com 32 GB + 1 TB e US$ 999,90 com 64 GB + 1 TB.',
+          'Impostos de importação e tributos locais dependem do país e da origem do envio, por isso podem mudar o custo final.',
+          'Em 12 de dezembro de 2026, a página oficial mostrava todas as variantes como esgotadas; preços e estoques de terceiros não foram verificados.',
+          'Sem programa de afiliados: esta análise não ganha comissão. O link para a Minisforum é por transparência de preço.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'Onde comprar e preço atual',
         content:
-          '**Os preços mudam de semana para semana, então verifique o preço ao vivo em vez de confiar em um valor fixo.** Em 2026-10-25, a loja oficial (preços dos EUA, em USD) lista o UM890 Pro de US$ 439,90 (barebone) a US$ 823,90 com 32 GB e 1 TB e US$ 999,90 com 64 GB e 1 TB; no Brasil, com impostos de importação, os valores em reais são bem mais altos e variam bastante entre lojas. A disponibilidade também varia: nessa verificação, a página oficial do produto mostrava todas as configurações como esgotadas — conte com algum tempo de espera ou verifique revendedores terceiros (preços e estoque não verificados aqui).',
+          '**Confira o preço atual em Minisforum.com.** Em 12 de dezembro de 2026, a página oficial mostrava todas as variantes como esgotadas; conte com espera ou veja revendedores (preços e estoques não verificados aqui).',
         items: [
           'Decida barebone vs pré-montado: barebone é mais barato se você já tem SO-DIMMs DDR5 e um SSD NVMe.',
-          'A página oficial da Minisforum mostrava todas as SKUs esgotadas (verificado em 2026-10-25) — revendedores como Amazon e Newegg podem listar as mesmas configurações por preços diferentes, não verificados aqui, então compare antes de comprar.',
+          'A página oficial da Minisforum mostrava todas as variantes esgotadas em 12 de dezembro de 2026. Amazon, Newegg ou outros vendedores podem listar as mesmas configurações por preços diferentes, não verificados aqui.',
         ],
         affiliateLinks: [
           { label: 'Ver preço atual — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
@@ -3048,11 +3001,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O Minisforum UM890 Pro consegue rodar LLMs locais?', a: 'Sim. Na iGPU Radeon 780M ele roda confortavelmente um modelo 7B no Ollama e comporta 13B–14B com mais RAM. Com uma GPU externa via OCuLink ele roda modelos grandes muito mais rápido. Esses números são estimados a partir do hardware verificado, não um benchmark fixo.' },
           { q: 'Que tamanho de modelo cabe na RAM dele?', a: 'Com 32 GB, um modelo 7B fica confortável. Atualizar para 64–96 GB comporta 13B–14B com conforto e um modelo 30B com baixa taxa de transferência na iGPU. Para inferência rápida de modelos grandes, adicione uma GPU pela porta OCuLink.' },
           { q: 'Para que serve a porta OCuLink?', a: 'A OCuLink é um conector PCIe 4.0 ×4 (cerca de 64 Gbps) que liga um dock de GPU externa. É mais rápido que USB4/Thunderbolt para uma GPU dedicada, dando ao UM890 Pro um caminho real de upgrade para uma inferência rápida de modelos grandes — o principal motivo para escolhê-lo em vez de um Beelink SER8.' },
-          { q: 'O UM890 Pro é bom para Home Assistant e uso contínuo?', a: 'Sim. Ele roda Home Assistant, Ollama, Whisper e Frigate juntos, e suas duas 2.5GbE e o Wi-Fi 6E fazem dele um servidor doméstico bem conectado. O consumo base é de 45 W, configurável até cerca de 70 W.' },
-          { q: 'A RAM é atualizável?', a: 'Sim. O UM890 Pro usa dois slots SO-DIMM DDR5 atualizáveis pelo usuário e suporta até 96 GB (algumas lojas indicam 64 GB). Ele também tem dois slots M.2 para armazenamento.' },
-          { q: 'Quanta energia o UM890 Pro consome?', a: 'Ele opera a 45 W de base e até cerca de 70 W sob carga no modo desempenho, com muito menos em repouso. Adicionar uma GPU externa via OCuLink aumenta bastante o consumo total.' },
-          { q: 'UM890 Pro ou Beelink SER8?', a: 'No dia a dia eles se comportam igual em um modelo 7B. Escolha o UM890 Pro pelo caminho eGPU OCuLink, pelas duas 2.5GbE, pelo Wi-Fi 6E e pelo teto de 96 GB de RAM; escolha o SER8 para economizar se você não precisa dessa expansão.' },
-          { q: 'Onde o Minisforum UM890 Pro é fabricado e isso afeta o preço?', a: 'Ele é fabricado na China. Em 2026, as medidas de importação dos EUA (tarifas da Seção 301, fim da isenção de minimis abaixo de US$ 800) e a remoção pela UE do limite de 150 € para pequenas encomendas podem afetar o custo final; no Brasil, os impostos de importação pesam bastante, então verifique o preço atual na loja em vez de confiar em um valor fixo.' },
+          { q: 'O UM890 Pro é bom para Home Assistant e uso contínuo?', a: 'Sim. Ele roda Home Assistant, Ollama, Whisper e Frigate juntos, e as duas portas 2.5GbE e o Wi-Fi 6E fazem dele um servidor bem conectado. Testes de terceiros mediram cerca de 7–14 W em repouso.' },
+          { q: 'A RAM é atualizável?', a: 'Sim. O UM890 Pro usa dois slots SO-DIMM DDR5 e suporta até 96 GB. Dos dois slots M.2, o adaptador OCuLink ocupa um se você conectar uma GPU externa.' },
+          { q: 'Quanta energia o UM890 Pro consome?', a: 'Testes de terceiros mediram na tomada cerca de 7–14 W em repouso e 80–96 W sob carga. O processador opera a 54 W sustentados, ou até 70 W no modo desempenho da BIOS. Uma GPU externa consome à parte.' },
+          { q: 'UM890 Pro ou Beelink SER8?', a: 'No dia a dia devem se comportar igual com um modelo 7B. Escolha o UM890 Pro por OCuLink, duas 2.5GbE e Wi-Fi 6E; escolha o SER8 se não precisa dessa expansão.' },
+          { q: 'Onde o Minisforum UM890 Pro é fabricado e isso afeta o preço?', a: 'É fabricado na China. Impostos de importação dependem do país e da origem do envio; confira o total no checkout.' },
+          { q: '32 GB bastam ou é melhor ir para 64 GB?', a: 'Para um único modelo 7B, 32 GB bastam. Para vários modelos, outros serviços como Frigate ou modelos 13B–14B, escolha 64 GB.' },
+          { q: 'A versão barebone vale a pena?', a: 'Sim, se você já tem SO-DIMMs DDR5 e um SSD NVMe. Você instala e testa por conta própria; caso contrário, a versão configurada é mais simples.' },
+          { q: 'Posso adicionar uma GPU NVIDIA pelo OCuLink?', a: 'Sim. O OCuLink (PCIe 4.0 x4) conecta docks para placas de desktop como uma NVIDIA RTX. A Minisforum listava o dock DEG1 a US$ 109,90 em 12 de dezembro de 2026; placa e fonte à parte.' },
+          { q: 'Ele serve para operação 24/7?', a: 'Foi feito para isso: testes de terceiros mediram baixo consumo em repouso e pouco ruído no modo balanceado. Ele tem ventoinha. A PromptQuorum não fez testes de longa duração.' },
+          { q: 'Qual a diferença entre o Ryzen 8945HS e o 8845HS?', a: 'O 8945HS tem 200 MHz a mais de clock base e 100 MHz a mais de boost. Ambos têm a mesma iGPU Radeon 780M, então o desempenho com LLMs deve ser muito próximo.' },
+          { q: 'O OCuLink tira um slot de SSD?', a: 'Sim. A porta OCuLink usa um adaptador em um dos dois slots M.2 2280, então sobra um slot para SSD. OCuLink não permite conexão a quente: ligue o dock antes do mini PC e não desconecte em funcionamento.' },
+          { q: 'Quanto ruído o UM890 Pro faz?', a: 'O Notebookcheck mediu cerca de 27 dB(A) em repouso e 34 dB(A) sob carga no modo balanceado padrão. O modo desempenho da BIOS (até 70 W) é bem mais barulhento. A PromptQuorum não mediu.' },
+          { q: 'O UM890 Pro roda Linux?', a: 'O Liliputing relatou que o Ubuntu 24.04 funcionou sem problemas relevantes. As versões configuradas vêm com Windows e na época não havia drivers Linux dedicados; confira sua distribuição antes de comprar.' },
         ],
       },
       relatedReading: {
@@ -3066,42 +3027,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home) — Pi vs mini PC vs NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'Análise Minisforum UM890 Pro (2026): servidor de IA local',
-      reviewBody:
-        'O Minisforum UM890 Pro é um mini PC Ryzen 9 8945HS com iGPU Radeon 780M, até 96 GB DDR5 e uma porta OCuLink para uma GPU externa. Ele roda Home Assistant mais um LLM local 7B e é o mini PC expansível de nível superior, a partir de US$ 439,90 na versão barebone (preço de tabela da loja oficial nos EUA, em USD).',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/pt/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'Mini PC com AMD Ryzen 9 8945HS, iGPU Radeon 780M, até 96 GB DDR5 e uma porta eGPU OCuLink, para IA local e uso como servidor doméstico.',
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[Minisforum: página do UM890 Pro](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink: página do SER8](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-12',
     next_refresh_due: '2027-04-25',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     affiliateDisclosure: true,
     affiliateLinks: [
@@ -3111,7 +3055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/minisforum-um890-pro-local-ai-review-overview-hero-ar.webp',
     seoTitle: 'مراجعة Minisforum UM890 Pro 2026: المواصفات والسعر',
     intro:
-      'جهاز Minisforum UM890 Pro (بمعالج AMD Ryzen 9 8945HS، وRadeon 780M، وحتى 96 GB DDR5) هو حاسوب mini PC متعدد الاستخدامات من الفئة الأعلى لمنزل ذكي يعتمد الذكاء الاصطناعي المحلي. بسعر قائمة في المتجر الرسمي يبدأ من $439.90 بنسخة barebones وحتى $823.90 مع 32 GB و1 TB (أسعار أمريكية بالدولار، جرى التحقق في 2026-10-25؛ تختلف الأسعار المحلية)، يوازي Beelink SER8 في النموذج المحلي لكنه يضيف منفذَي 2.5GbE، وWi-Fi 6E، ومنفذ OCuLink لبطاقة رسوميات خارجية. تتحقق هذه المراجعة من مواصفاته، وتضع توقعات صادقة لسرعة الـ LLM المحلي، وتوضح مَن ينبغي أن يدفع الفارق مقابل SER8.',
+      'جهاز Minisforum UM890 Pro (بمعالج AMD Ryzen 9 8945HS، وRadeon 780M، وحتى 96 GB DDR5) هو حاسوب mini PC متعدد الاستخدامات من الفئة الأعلى لمنزل ذكي يعتمد الذكاء الاصطناعي المحلي. بسعر قائمة في المتجر الرسمي يبدأ من $439.90 بنسخة barebones وحتى $823.90 مع 32 GB و1 TB (أسعار أمريكية بالدولار؛ تختلف الأسعار المحلية)، يوازي Beelink SER8 في النموذج المحلي لكنه يضيف منفذَي 2.5GbE، وWi-Fi 6E، ومنفذ OCuLink لبطاقة رسوميات خارجية. تتحقق هذه المراجعة من مواصفاته، وتضع توقعات صادقة لسرعة الـ LLM المحلي، وتوضح مَن ينبغي أن يدفع الفارق مقابل SER8.',
     metaDescription:
       'المواصفات الرسمية لـMinisforum UM890 Pro 2026: Ryzen 9 8945HS، Radeon 780M، حتى 96 GB DDR5، eGPU عبر OCuLink. يشغّل Home Assistant + LLM محلي 7B.',
     twitterDescription:
@@ -3128,12 +3072,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen 9 8945hs mini pc oculink',
     ],
     leadAnswerBlock:
-      '**جهاز Minisforum UM890 Pro (Ryzen 9 8945HS، وRadeon 780M، وحتى 96 GB DDR5) يشغّل Home Assistant إضافةً إلى نموذج LLM محلي 7B مثل Beelink SER8، لكنه يضيف منفذَي 2.5GbE، وWi-Fi 6E، ومنفذ OCuLink لبطاقة رسوميات خارجية — بسعر قائمة في المتجر الرسمي يبدأ من $439.90 بنسخة barebones وحتى $823.90 مع 32 GB و1 TB (بالدولار، جرى التحقق في 2026-10-25؛ نفد من الصفحة الرسمية).** اشترِه إذا أردت خادماً منزلياً قابلاً للتوسّع مع مسار حقيقي نحو استدلال أسرع للنماذج الكبيرة.',
+      '**جهاز Minisforum UM890 Pro (Ryzen 9 8945HS، وRadeon 780M، وحتى 96 GB DDR5) يشغّل Home Assistant إضافةً إلى نموذج LLM محلي 7B مثل Beelink SER8، لكنه يضيف منفذَي 2.5GbE، وWi-Fi 6E، ومنفذ OCuLink لبطاقة رسوميات خارجية — بسعر قائمة في المتجر الرسمي يبدأ من $439.90 بنسخة barebones وحتى $823.90 مع 32 GB و1 TB (بالدولار؛ نفد من الصفحة الرسمية في 12 ديسمبر 2026).** اشترِه إذا أردت خادماً منزلياً قابلاً للتوسّع مع مسار حقيقي نحو استدلال أسرع للنماذج الكبيرة.',
     quickAnswerTop: {
       ar: {
         question: 'هل Minisforum UM890 Pro جيد للذكاء الاصطناعي المحلي و Home Assistant؟',
         answer:
-          'نعم — إنه الخيار القابل للتوسّع من الفئة الأعلى. يشغّل معالج Ryzen 9 8945HS (8 أنوية/16 خيطاً) وكرت Radeon 780M المدمج وحتى 96 GB من DDR5 كلاً من Home Assistant وOllama وWhisper وFrigate في آنٍ واحد؛ ونموذج 7B يعمل بأريحية، ونماذج 13B–14B تتسع مع مزيد من الذاكرة. أما مميّزاته فهي منفذا 2.5GbE، وWi-Fi 6E، ومنفذ OCuLink الذي يوصّل بطاقة رسوميات خارجية لاستدلال سريع فعلاً للنماذج الكبيرة. أسعار القائمة في المتجر الرسمي تمتد من $439.90 بنسخة barebones إلى $823.90 مع 32 GB و1 TB (جرى التحقق في 2026-10-25، ونفد من الصفحة الرسمية)؛ ويُدرج المتجر نفسه Beelink SER8 بسعر $799 مع 24 GB و1 TB، فالتكوينات تختلف، لكن UM890 Pro يضيف توسّعاً حقيقياً.',
+          'نعم — إنه الخيار القابل للتوسّع من الفئة الأعلى. يشغّل معالج Ryzen 9 8945HS (8 أنوية/16 خيطاً) وكرت Radeon 780M المدمج وحتى 96 GB من DDR5 كلاً من Home Assistant وOllama وWhisper وFrigate في آنٍ واحد؛ ونموذج 7B يعمل بأريحية، ونماذج 13B–14B تتسع مع مزيد من الذاكرة. أما مميّزاته فهي منفذا 2.5GbE، وWi-Fi 6E، ومنفذ OCuLink الذي يوصّل بطاقة رسوميات خارجية لاستدلال سريع فعلاً للنماذج الكبيرة. أسعار القائمة في المتجر الرسمي تمتد من $439.90 بنسخة barebones إلى $823.90 مع 32 GB و1 TB (، ونفد من الصفحة الرسمية في 12 ديسمبر 2026)؛ ويُدرج المتجر نفسه Beelink SER8 بسعر $799 مع 24 GB و1 TB، فالتكوينات تختلف، لكن UM890 Pro يضيف توسّعاً حقيقياً.',
         bullets: [
           'المعالج: Ryzen 9 8945HS — 8 أنوية / 16 خيطاً، Radeon 780M (12 CU، RDNA 3)',
           'الذاكرة: DDR5-5600 ثنائية القناة، منفذا SO-DIMM قابلان للترقية من المستخدم، حتى 96 GB',
@@ -3141,7 +3085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الشبكة/التوسّع: منفذا 2.5GbE، وWi-Fi 6E، و2× USB4، ومنفذ eGPU عبر OCuLink',
           'سعر القائمة في المتجر الرسمي: $439.90 barebones / $823.90 مع 32 GB + 1 TB (نفد عند آخر تحقق) — الفئة الأعلى القابلة للتوسّع',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3174,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'منفذ OCuLink لبطاقة رسوميات خارجية يستحق الفارق في السعر مقابل Beelink SER8',
           '**تخطَّ UM890 Pro إذا:**',
           'كنت ستشغّل نموذج 7B فقط ولا تخطط أبداً لبطاقة رسوميات خارجية — يوفّر Beelink SER8 المال بنفس أداء الكرت المدمج',
-          'احتجت إلى جهاز مضغوط حقاً — ارتفاع 67 مم أضخم من معظم أجهزة mini PC',
+          'احتجت إلى جهاز مضغوط حقاً — ارتفاع 61 مم أضخم من معظم أجهزة mini PC',
           'كانت شبكتك مُستغَلة بالفعل بالكامل — رابط واحد 1GbE أو 2.5GbE يكفي',
           'كانت ميزانيتك محدودة — SER8 وصناديق N150 الأصغر أرخص',
         ],
@@ -3199,7 +3143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم — لمن هو مناسب',
         content:
-          '**اشترِ Minisforum UM890 Pro إذا أردت جهاز ذكاء اصطناعي محلي من فئة SER8 مع هامش للنمو — مزيد من سعة الذاكرة، ومنفذا 2.5GbE، ومنفذ OCuLink لبطاقة رسوميات خارجية.** لنموذج 7B على Home Assistant يؤدي كأداء Beelink SER8؛ وسبب دفع القليل الإضافي هو التوسّع. إذا لم تنوِ أبداً إضافة بطاقة رسوميات أو وصلة شبكة ثانية، فإن SER8 يوفّر المال بأداء يومي مشابه.\n\nأقوى استخداماته هو **خادم منزلي قابل للتوسّع** — ابدأ بالكرت المدمج، ثم أضف بطاقة رسوميات خارجية عبر OCuLink لاحقاً حين تريد استدلالاً سريعاً بحجم 13B–30B. كما تتيح لك نسخة barebones وضع الذاكرة والـ SSD الخاصين بك.',
+          '**اشترِ Minisforum UM890 Pro إذا أردت جهاز ذكاء اصطناعي محلي من فئة SER8 مع هامش للنمو — منفذا 2.5GbE، ومنفذ OCuLink لبطاقة رسوميات خارجية.** لنموذج 7B على Home Assistant يؤدي كأداء Beelink SER8؛ وسبب دفع القليل الإضافي هو التوسّع. إذا لم تنوِ أبداً إضافة بطاقة رسوميات أو وصلة شبكة ثانية، فإن SER8 يوفّر المال بأداء يومي مشابه.\n\nأقوى استخداماته هو **خادم منزلي قابل للتوسّع** — ابدأ بالكرت المدمج، ثم أضف بطاقة رسوميات خارجية عبر OCuLink لاحقاً حين تريد استدلالاً سريعاً بحجم 13B–30B. كما تتيح لك نسخة barebones وضع الذاكرة والـ SSD الخاصين بك.',
         affiliateLinks: [
           { label: 'تحقق من السعر الحالي — Minisforum UM890 Pro', url: 'https://www.minisforum.com/products/minisforum-um890-pro', productName: 'Minisforum UM890 Pro', productCategory: 'Mini PC' },
         ],
@@ -3208,9 +3152,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'المواصفات',
         content:
-          '**جرى التحقق من جميع المواصفات أدناه مقابل Minisforum ومصادر مراجعة مستقلة في أغسطس 2026.** الحد الأقصى للذاكرة هو 96 GB في الصفحة الرسمية (لا يزال بعض البائعين يذكرون 64 GB). يُشحن بنسخة barebones أو مُعدّاً مسبقاً حسب الطراز.',
+          '**دُققت المواصفات مقابل صفحة منتج Minisforum الرسمية ومراجعات مستقلة؛ لم تختبر PromptQuorum هذا الجهاز.** تذكر الصفحة الرسمية ذاكرة حتى 96 GB. يُباع بنسخة barebones أو مُعدّاً مسبقاً حسب الطراز.',
         image: '/images/minisforum-um890-pro-vs-beelink-ser8-specs-en.svg',
-        imageCaption: 'مقارنة مواصفات Minisforum UM890 Pro مقابل Beelink SER8: نفس فئة المعالج/الكرت المدمج (Ryzen 8945HS/8845HS، Radeon 780M بـ12 CU)، لكن UM890 Pro يضيف حداً أقصى للذاكرة 96 GB، ومنفذي 2.5GbE، وWi-Fi 6E، ومنفذ OCuLink (PCIe 4.0 ×4) لبطاقة رسوميات خارجية.',
+        imageCaption: 'UM890 Pro مقابل Beelink SER8: نفس فئة Radeon 780M؛ ويضيف UM890 Pro منفذَي 2.5GbE وWi-Fi 6E ومنفذ OCuLink (PCIe 4.0 x4) لبطاقة خارجية يشغل منفذ M.2 واحداً.',
         columns: ['المواصفة', 'Minisforum UM890 Pro (8945HS)'],
         rows: [
           { 'المواصفة': 'المعالج', 'Minisforum UM890 Pro (8945HS)': 'AMD Ryzen 9 8945HS (Zen 4)' },
@@ -3218,12 +3162,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المواصفة': 'الرسوميات المدمجة', 'Minisforum UM890 Pro (8945HS)': 'AMD Radeon 780M — 12 CU، RDNA 3' },
           { 'المواصفة': 'NPU', 'Minisforum UM890 Pro (8945HS)': 'Ryzen AI، 16 TOPS (39 TOPS للمنصة إجمالاً)' },
           { 'المواصفة': 'الذاكرة', 'Minisforum UM890 Pro (8945HS)': 'DDR5-5600 ثنائية القناة؛ منفذا SO-DIMM؛ حتى 96 GB (قابلة للترقية من المستخدم)' },
-          { 'المواصفة': 'التخزين', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0؛ حتى 8 TB' },
+          { 'المواصفة': 'التخزين', 'Minisforum UM890 Pro (8945HS)': '2× M.2 2280 PCIe 4.0 (منفذ واحد مع OCuLink)؛ حتى 8 TB' },
           { 'المواصفة': 'المنافذ', 'Minisforum UM890 Pro (8945HS)': '2× USB4 (40 Gbps، 100 W PD-in)، 4× USB-A 10 Gbps، HDMI 2.1، DP 1.4، OCuLink (PCIe 4.0 ×4)، 3.5 mm' },
           { 'المواصفة': 'الشبكة', 'Minisforum UM890 Pro (8945HS)': '2× 2.5GbE، Wi-Fi 6E، Bluetooth 5.3' },
-          { 'المواصفة': 'TDP', 'Minisforum UM890 Pro (8945HS)': '45 W أساسي، قابل للضبط حتى ~70 W' },
-          { 'المواصفة': 'الأبعاد', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 67 mm' },
-          { 'المواصفة': 'نظام التشغيل', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro على الطرازات المُعدّة مسبقاً (Linux/Proxmox مدعومان)' },
+          { 'المواصفة': 'TDP', 'Minisforum UM890 Pro (8945HS)': '54 W مستمرة؛ حتى 70 W في وضع الأداء بالـ BIOS' },
+          { 'المواصفة': 'الأبعاد', 'Minisforum UM890 Pro (8945HS)': '127 × 130 × 60.6 mm (Notebookcheck)' },
+          { 'المواصفة': 'الاستهلاك من المقبس (طرف ثالث)', 'Minisforum UM890 Pro (8945HS)': 'خمول ~7–14 W؛ حمل ~80–96 W' },
+          { 'المواصفة': 'الضجيج (Notebookcheck)', 'Minisforum UM890 Pro (8945HS)': '~27 dB(A) خمولاً؛ ~34 dB(A) تحت الحمل' },
+          { 'المواصفة': 'نظام التشغيل', 'Minisforum UM890 Pro (8945HS)': 'Windows 11 Pro على الطرازات المُعدّة مسبقاً' },
+        ],
+        items: [
+          'منفذا SO-DIMM ومنفذا M.2 2280 يسهّلان الترقية، لكن محوّل OCuLink يشغل منفذ M.2: مع بطاقة خارجية يبقى منفذ SSD واحد.',
         ],
       },
       whichConfig: {
@@ -3259,7 +3208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**مقدَّر من المواصفات، لا اختباراً.** كل مزيجات الذاكرة/النموذج تفترض Ollama مع تكميم Q4_K_M.',
-          'تتحرك الأسعار أسبوعاً تلو الآخر؛ تحقق من البائع قبل الشراء. هذه الأرقام أسعار القائمة في المتجر الرسمي بالدولار (جرى التحقق في 2026-10-25)؛ طراز 96GB+2TB غير مدرج في الصفحة الرسمية، فتحقق من العرض الحالي.',
+          'تحقق من البائع قبل الشراء. طراز 96 GB + 2 TB غير مدرج في الصفحة الرسمية، فراجع عروض البائعين الآخرين.',
           'سرعة SSD تهم أقل للـ LLM المحلية مقابل إقلاع النظام؛ قرص SATA SSD يعمل بشكل جيد، NVMe أفضل.',
         ],
         affiliateLinks: [
@@ -3272,7 +3221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**على الكرت المدمج يشغّل UM890 Pro نموذج 7B بأريحية ويتّسع لـ 13B–14B مع مزيد من الذاكرة؛ وميزته الحقيقية منفذ OCuLink الذي يوصّل بطاقة رسوميات خارجية لاستدلال سريع فعلاً للنماذج الكبيرة — وكل الأرقام مقدَّرة من العتاد الذي جرى التحقق منه، لا اختباراً مقاساً.** بدون بطاقة رسوميات خارجية، تبقى النماذج الكبيرة مقيّدة بعرض نطاق الذاكرة كأي جهاز يتشارك الذاكرة.',
         image: '/images/minisforum-um890-pro-local-llm-ram-fit-en.svg',
-        imageCaption: 'ملاءمة نماذج LLM المحلية حسب سعة الذاكرة على الكرت المدمج Radeon 780M: 32 GB تشغّل نموذج 7B بأريحية، و64–96 GB تتيح 13B–14B بأريحية بالإضافة إلى نموذج 30B بإنتاجية منخفضة، وبطاقة رسوميات خارجية عبر OCuLink تُزيل حد الذاكرة/الكرت المدمج لاستدلال سريع لنماذج 13B–30B وأكبر.',
+        imageCaption: 'ملاءمة تقديرية لنماذج LLM المحلية حسب الذاكرة على Radeon 780M: 32 GB لنموذج 7B، و64–96 GB تضيف 13B–14B ونموذج 30B بطيئاً؛ ومع بطاقة خارجية عبر OCuLink تحدد ذاكرة VRAM للبطاقة الحد.',
         items: [
           'مع 32 GB، يعمل نموذج 7B بأريحية؛ و64–96 GB تفتح 13B–14B بأريحية ونموذجاً بحجم 30B بإنتاجية منخفضة.',
           'يضيف OCuLink بطاقة رسوميات مكتبية خارجية لسرعة لا يبلغها الكرت المدمج — ميزة مقابل الأجهزة ذات USB4 فقط.',
@@ -3299,13 +3248,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'أقصى ذاكرة',
             'UM890 Pro': '96 GB (SO-DIMM قابل للترقية)',
-            'SER8': '64 GB (SO-DIMM قابل للترقية)',
-            'الفائز': 'UM890 Pro',
+            'SER8': 'الطرازات حتى 64 GB؛ الورقة: 256 GB',
+            'الفائز': 'لا فائز واضحاً',
           },
           {
             'الميزة': 'الشبكة',
             'UM890 Pro': 'Dual 2.5GbE، Wi-Fi 6E',
-            'SER8': 'Single 2.5GbE، Wi-Fi 6E',
+            'SER8': 'Single 2.5GbE، Wi-Fi 6',
             'الفائز': 'UM890 Pro (LAN مزدوج)',
           },
           {
@@ -3349,8 +3298,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'تُبنى هذه المراجعة على مواصفات مؤكّدة وتقديرات مستنيرة — لا اختبار مستقل أو معايير مقاسة من PromptQuorum.',
         items: [
           '**تم التحقق منه (مقابل المواصفات ومصادر مستقلة):** معمارية المعالج/الكرت المدمج/الذاكرة، والتخزين، وOCuLink، والشبكة، والمنافذ، وتوصيف الطاقة الأساسية',
-          '**مقدَّر من العتاد (لم يجرِ اختبار مستقل على هذه الوحدة):** ملاءمة الـ LLM المحلية (توسّع 7B/13B-14B)، الإنتاجية النموذجية ~8–18 token/sec (7B Q4_K_M من تقارير Vulkan الجهات الثالثة)، استهلاك الطاقة المستدام 50–65 W للكرت المدمج وحده، السلوك الحراري والضجيج',
-          '**لم يجرِ اختباره بشكل مستقل:** الحقيقي token/sec على هذه الوحدة المحددة، موثوقية 24/7 المستدامة، اختناق حراري تحت أحمال عالية جداً، أداء OCuLink eGPU الفعلية (لا توجد بيانات اختبار مستخدم متاحة)',
+          '**مقدَّر من العتاد أو منقول عن أطراف ثالثة (لم تقِسه PromptQuorum):** ملاءمة نماذج LLM المحلية (7B و13B–14B) تقديرية؛ ولا نذكر أرقام token في الثانية؛ وأرقام الاستهلاك والضجيج من مراجعات خارجية',
+          '**لم يجرِ اختباره بشكل مستقل:** الحقيقي token/sec على هذه الوحدة المحددة، موثوقية 24/7 المستدامة، اختناق حراري تحت أحمال عالية جداً، أداء OCuLink eGPU الفعلي (توجد اختبارات خارجية، مثل Notebookcheck)',
         ],
       },
 
@@ -3367,7 +3316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تتيح نسخة barebones وضع الذاكرة والـ SSD الخاصين بك',
           '**العيوب**',
           'يكلّف أكثر من Beelink SER8 مقابل أداء مشابه بالكرت المدمج وحده',
-          'هيكل أكبر (بارتفاع 67 mm) من معظم الأجهزة هنا',
+          'هيكل أكبر (بارتفاع 61 mm) من معظم الأجهزة هنا',
           'بطاقة الرسوميات الخارجية تعني تكلفة ومساحة وضجيجاً إضافياً — لم يعد «mini» حقاً بعد إضافتها',
           'وحدة الـ NPU لا تسرّع الـ LLM المحلية',
         ],
@@ -3378,7 +3327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'رفيق مفيد لقسم "اشترِ إذا" — أسباب صادقة لاختيار شيء آخر.',
         items: [
           'تشغّل فقط نموذجاً 5B أو 7B ولا تخطط للتوسّع — صندوق Beelink SER8 أو N150 من الفئة الاقتصادية أرخص ويحتل مساحة أقل. لن تستخدم الذاكرة الإضافية أو الشبكة أو OCuLink، لذا لا يوجد سبب لدفع قسط إضافي.',
-          'لديك قيد مساحي فعلي (مكتب، رف، خزانة) — الارتفاع 67 mm والهيكل المعدني يجعلانه أكبر من أجهزة mini PC الشكل الحبوب. إذا كان 50 mm أو أقل متطلب حتمي، انظر إلى Beelink EQ أو GMKtec G3 Plus.',
+          'لديك قيد مساحي فعلي (مكتب، رف، خزانة) — الارتفاع 61 mm والهيكل المعدني يجعلانه أكبر من أجهزة mini PC الشكل الحبوب. إذا كان 50 mm أو أقل متطلب حتمي، انظر إلى Beelink EQ أو GMKtec G3 Plus.',
           'تريد عملاً بدون مروحة أو هادئاً جداً — لـ UM890 Pro مروحة نشطة صغيرة. لا يكون عالياً، لكنها تدور تحت الحمل. خيار بدون مروحة غير متاح مع هذا الغلاف الحراري.',
           'تريد أقصى تخزين على الجهاز — منفذا M.2 (8 TB كحد أقصى) كافيان لـ Home Assistant + النماذج، لكن إذا احتجت تخزيناً محلياً بحجم كبير جداً، استخدم NAS وشغّل الخدمات على UM890 عبر الشبكة.',
           'جهازك الموجّه لا يدعم 2.5GbE — وصلة Gigabit واحدة تعمل بشكل جيد لـ Home Assistant والـ LLMs، لذا شبكة 2.5GbE المزدوجة ميزة لطيفة، لا ضرورة مطلقة. إذا كانت الشبكة هي عامل التمايز، ستفي صندوق أرخص.',
@@ -3388,24 +3337,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'trade-note',
         title: 'السعر والشحن والتوفر (2026)',
         content:
-          '**تتحرك الأسعار أسبوعاً تلو الآخر. تحقق من السعر الحالي لدى البائع قبل الشراء.** الأرقام أدناه أسعار القائمة في المتجر الرسمي بالدولار (جرى التحقق في 2026-10-25) وقد لا تشمل رسوم الاستيراد أو الضرائب المحلية.',
+          '**تحقق من السعر الحالي لدى البائع قبل الشراء.** أظهرت صفحة Minisforum الأمريكية $439.90 في 12 ديسمبر 2026 (barebones)؛ أما أسعار النسخ المُعدّة فسُجلت في 25 أكتوبر 2026. قد تُضاف رسوم جمركية وضرائب.',
         items: [
-          'تتراوح أسعار القائمة الرسمية من $439.90 barebones إلى $999.90 لطراز 64GB+1TB ($823.90 لطراز 32GB+1TB). يعتمد السعر الدقيق على البائع والدولة وجوازات الرسوم الحالية.',
-          'مصنوع في الصين: قد تؤثر الرسوم الأمريكية Section 301 على الإلكترونيات الاستهلاكية، ورسوم الاتحاد الأوروبي على الطرود منخفضة القيمة (أغسطس 2026 فما بعده)، وإجراءات مشابهة في مناطق أخرى على التكلفة النهائية.',
-          'يتغيّر التوفر؛ عند آخر تحقق (2026-10-25) أظهرت صفحة المنتج الرسمية نفاد جميع التكوينات، ولم يُتحقق هنا من أسعار ومخزون البائعين الآخرين.',
-          'لا توجد برنامج عمولة: لا تربح هذه المراجعة عمولة. يرجع رابط CTA إلى Minisforum من أجل الشفافية في الأسعار.',
+          'أسعار القائمة في المتجر الرسمي (أمريكا): $439.90 لنسخة barebones، و$823.90 مع 32 GB + 1 TB، و$999.90 مع 64 GB + 1 TB.',
+          'تعتمد رسوم الاستيراد والضرائب على بلدك وعلى مكان شحن البائع، لذا قد تغيّر التكلفة النهائية.',
+          'في 12 ديسمبر 2026 أظهرت صفحة المنتج الرسمية نفاد جميع النسخ؛ ولم يُتحقق من أسعار ومخزون البائعين الآخرين.',
+          'لا يوجد برنامج عمولة: لا تكسب هذه المراجعة أي عمولة. رابط Minisforum لشفافية السعر.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'أين تشتري',
         content:
-          '**تحقق من السعر الحالي على Minisforum.com — الأسعار تتحرك بشكل متكرر وتعتمد على منطقتك والرسوم الجمركية.** يتغيّر توفر المخزون أيضاً: عند آخر تحقق (2026-10-25)، أظهرت صفحة المنتج الرسمية على Minisforum.com جميع التكوينات على أنها نفدت — لذا خصّص بعض الوقت أو تحقق من بائعين آخرين (لم يُتحقق هنا من أسعارهم ومخزونهم).',
+          '**تحقق من السعر الحالي على Minisforum.com.** في 12 ديسمبر 2026 أظهرت صفحة المنتج الرسمية نفاد جميع النسخ؛ خصّص بعض الوقت أو راجع بائعين آخرين (لم نتحقق من أسعارهم ومخزونهم).',
         items: [
           'Barebones ($439.90 سعر القائمة الرسمي) أرخص إذا كان لديك بالفعل ذاكرة SO-DIMM من نوع DDR5 وقرص NVMe.',
           '32GB+1TB ($823.90 سعر القائمة الرسمي) خيار الدخول الأساسي؛ جاهز لتشغيل Home Assistant ونموذج 7B خارج الصندوق.',
           '64GB+1TB ($999.90 سعر القائمة الرسمي) يمنح مساحة أكبر للنموذج؛ أما طراز 96GB+2TB فلم يكن مدرجاً في الصفحة الرسمية عند آخر تحقق، فتحقق من العرض الحالي.',
-          'أظهرت صفحة Minisforum الرسمية نفاد جميع الطرازات (تحقق في 2026-10-25) — قد يعرض بائعون مثل Amazon وNewegg التكوينات نفسها بأسعار مختلفة (لم يُتحقق منها هنا)، فقارن قبل الشراء.',
+          'أظهرت صفحة Minisforum الرسمية نفاد جميع النسخ في 12 ديسمبر 2026. قد يعرض Amazon أو Newegg أو غيرهما التكوينات نفسها بأسعار مختلفة لم نتحقق منها.',
           'انظر [قسم السعر والتوفر](#trade-note) للسياق الجمركي والفروقات الإقليمية.',
         ],
         affiliateLinks: [
@@ -3431,17 +3380,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يمكن لـ Minisforum UM890 Pro تشغيل نماذج LLM محلية؟', a: 'نعم. على كرت Radeon 780M المدمج يشغّل نموذج 7B على Ollama بأريحية ويتّسع لـ 13B–14B مع مزيد من الذاكرة. ومع بطاقة رسوميات خارجية عبر OCuLink يشغّل النماذج الكبيرة أسرع بكثير. وهذه الأرقام مقدَّرة من عتاده الذي جرى التحقق منه، لا اختباراً ثابتاً.' },
           { q: 'ما حجم النموذج الذي يتسع في ذاكرته؟', a: 'مع 32 GB، يعمل نموذج 7B بأريحية. والترقية إلى 64–96 GB تتّسع لـ 13B–14B بأريحية ولنموذج 30B بإنتاجية منخفضة على الكرت المدمج. ولاستدلال سريع للنماذج الكبيرة، أضف بطاقة رسوميات عبر منفذ OCuLink.' },
           { q: 'ما فائدة منفذ OCuLink؟', a: 'OCuLink موصّل PCIe 4.0 ×4 (نحو 64 Gbps) يربط قاعدة GPU خارجية. وهو أسرع من USB4/Thunderbolt لبطاقة رسوميات منفصلة، ما يمنح UM890 Pro مسار ترقية حقيقياً نحو استدلال سريع للنماذج الكبيرة — السبب الرئيسي لاختياره على Beelink SER8.' },
-          { q: 'هل UM890 Pro جيد لـ Home Assistant والتشغيل الدائم؟', a: 'نعم. يشغّل Home Assistant وOllama وWhisper وFrigate معاً، ومنفذاه 2.5GbE وWi-Fi 6E يجعلانه خادماً منزلياً جيد الاتصال. الاستهلاك الأساسي 45 W، قابل للضبط حتى نحو 70 W.' },
-          { q: 'هل الذاكرة قابلة للترقية؟', a: 'نعم. يستخدم UM890 Pro منفذَي SO-DIMM من نوع DDR5 قابلين للترقية من المستخدم ويدعم حتى 96 GB (يذكر بعض البائعين 64 GB). كما يحتوي على منفذَي M.2 للتخزين.' },
-          { q: 'كم يستهلك UM890 Pro من الطاقة؟', a: 'يعمل عند 45 W أساسي وحتى نحو 70 W تحت الحمل في وضع الأداء، وبأقل بكثير في الخمول. وإضافة بطاقة رسوميات خارجية عبر OCuLink تزيد الاستهلاك الإجمالي بشكل ملحوظ.' },
-          { q: 'UM890 Pro أم Beelink SER8؟', a: 'في الاستخدام اليومي يؤديان بالمثل مع نموذج 7B. اختر UM890 Pro من أجل مسار eGPU عبر OCuLink، ومنفذَي 2.5GbE، وWi-Fi 6E، وسقف ذاكرة 96 GB؛ واختر SER8 لتوفير المال إذا لم تكن بحاجة إلى ذلك التوسّع.' },
-          { q: 'أين يُصنَّع Minisforum UM890 Pro، وهل يؤثر ذلك في السعر؟', a: 'يُصنَّع في الصين. في 2026 قد تؤثر إجراءات الاستيراد الأمريكية (رسوم القسم 301، وانتهاء إعفاء de minimis دون 800 دولار) وإلغاء الاتحاد الأوروبي لعتبة 150 يورو للطرود منخفضة القيمة في التكلفة النهائية، لذا تحقق من السعر الحالي لدى البائع بدل الاعتماد على رقم ثابت.' },
-          { q: 'هل يساعد UM890 Pro في امتثال GDPR للمنزل الذكي؟', a: 'نعم، بشكل غير مباشر. لأن استدلال الذكاء الاصطناعي ومعالجة الكلام تعمل محلياً على الجهاز، فإن صور الكاميرا والأوامر الصوتية وبيانات الاستشعار لا تترك شبكتك المنزلية — وهذا يدعم "الخصوصية من التصميم" وفق المادة 25 من GDPR وتقليل البيانات. لا توجد مزود سحابة تحتاج إلى عقد معالج بيانات بموجب المادة 28. للعاملين بالتجارة، تسهّل المعالجة المحلية أيضاً الامتثال لكتالوجات BSI Grundschutz.' },
-          { q: 'كم يكلف UM890 Pro في ألمانيا، وما الذي يجب مراعاته في الاستيراد؟', a: 'يُدرج المتجر الرسمي UM890 Pro بالدولار من $439.90 بنسخة barebones و$823.90 مع 32 GB و1 TB (أسعار أمريكية، جرى التحقق في 2026-10-25، ونفد عند آخر تحقق)؛ ولم تُتحقق الأسعار باليورو وقد تختلف. مع أغسطس 2026، انتهت عتبة الإعفاء المجانية البالغة 150 يورو للطرود منخفضة القيمة المباشرة من الصين وتُضاف رسوم معالجة صغيرة لكل طرد؛ اشترِ بالتالي بتفضيل من بائع أوروبي برضاء محلي لتجنب مفاجآت جمركية واستيراد.' },
+          { q: 'هل UM890 Pro جيد لـ Home Assistant والتشغيل الدائم؟', a: 'نعم. يشغّل Home Assistant وOllama وWhisper وFrigate معاً، ومنفذا 2.5GbE وWi-Fi 6E يجعلانه خادماً جيد الاتصال. قاست مراجعات خارجية نحو 7–14 W في الخمول.' },
+          { q: 'هل الذاكرة قابلة للترقية؟', a: 'نعم. يدعم منفذا SO-DIMM DDR5 حتى 96 GB. ومن منفذَي M.2 يشغل محوّل OCuLink واحداً إذا وصّلت بطاقة خارجية.' },
+          { q: 'كم يستهلك UM890 Pro من الطاقة؟', a: 'قاست مراجعات خارجية من المقبس نحو 7–14 W في الخمول و80–96 W تحت الحمل. يعمل المعالج عند 54 W مستمرة، وحتى 70 W في وضع الأداء. وتستهلك البطاقة الخارجية طاقة إضافية.' },
+          { q: 'UM890 Pro أم Beelink SER8؟', a: 'في الاستخدام اليومي يُتوقع أداء متقارب مع نموذج 7B. اختر UM890 Pro من أجل OCuLink ومنفذَي 2.5GbE وWi-Fi 6E؛ واختر SER8 إن لم تحتج إلى ذلك التوسّع.' },
+          { q: 'أين يُصنَّع Minisforum UM890 Pro، وهل يؤثر ذلك في السعر؟', a: 'يُصنَّع في الصين. تعتمد الرسوم والضرائب على بلدك ومكان الشحن، لذا تحقق من المبلغ الإجمالي عند الدفع.' },
+          { q: 'هل يساعد UM890 Pro في امتثال GDPR للمنزل الذكي؟', a: 'قد يساعد، لكنه لا يضمن الامتثال. عندما يعمل استدلال الذكاء الاصطناعي محلياً على الجهاز لا يلزم إرسال الأوامر الصوتية وبيانات الاستشعار إلى مزود سحابة، وهذا يدعم تقليل البيانات وفق GDPR. ويعتمد الامتثال على الإعداد والتكاملات وغرض الاستخدام (ليست نصيحة قانونية).' },
+          { q: 'كم يكلف UM890 Pro في ألمانيا، وما الذي يجب مراعاته في الاستيراد؟', a: 'يدرج المتجر الرسمي الأسعار بالدولار: $439.90 لنسخة barebones (في 12 ديسمبر 2026) و$823.90 مع 32 GB و1 TB (سُجل في 25 أكتوبر 2026)، مع نفاد المخزون. لم تُتحقق الأسعار باليورو. قد تُفرض ضريبة ورسوم استيراد على الشحن من خارج الاتحاد الأوروبي، والبائع الأوروبي يوفر ضماناً محلياً.' },
           { q: 'هل 32 GB كافية، أم يجب أن أختار 64 GB؟', a: 'لنموذج 7B واحد، 32 GB كافية. إذا أردت تشغيل عدة نماذج، تطبيق آخر إلى جانب الـ LLMs (مثل Frigate)، أو التحضير لنماذج 13B–14B، انتقل إلى 64 GB. المستوى الأوسط يوفّر مساحة أكبر دون تكلفة 96 GB.' },
           { q: 'هل تستحق نسخة barebones الشراء؟', a: 'نعم، إذا كان لديك بالفعل ذاكرة SO-DIMM من نوع DDR5 وقرص NVMe SSD (من ترقية سابقة أو شراء حاسوب محمول). يبلغ سعر القائمة الرسمي لنسخة barebones $439.90 مقابل $823.90 لطراز 32 GB + 1 TB، لكنها تتطلب تجميع واختبار. إذا لم تكن لديك ذاكرة/SSD إضافية، فإن الخيارات المُعدّة مسبقاً أبسط.' },
-          { q: 'هل يمكنني إضافة بطاقة NVIDIA عبر منفذ OCuLink؟', a: 'نعم. OCuLink (PCIe 4.0 x4) يدعم قواعد GPU خارجية يمكن أن تحتوي على بطاقة NVIDIA RTX أو مشابهة. ستحتاج إلى قاعدة OCuLink (مثل Sonnet eGPU)، وهذا يضيف $150–400. هذا هو مسار ترقية UM890 Pro الرئيسي لاستدلال سريع فعلاً بحجم 13B–30B.' },
-          { q: 'هل هو جيد للعمل 24/7؟', a: 'نعم، استهلاك 45 W الأساسي و Ryzen 8945HS الفعال يجعلانه مناسباً لـ Home Assistant والاستخدام المستمر للـ LLM. لا يكون صامتاً تماماً (مروحة صغيرة تحت الحمل)، لكنه أهدأ من جهاز سطح المكتب. لم يتم إجراء أي اختبار متانة طويل الأجل من قبلنا.' },
+          { q: 'هل يمكنني إضافة بطاقة NVIDIA عبر منفذ OCuLink؟', a: 'نعم. يربط OCuLink (PCIe 4.0 x4) قواعد لبطاقات سطح المكتب مثل NVIDIA RTX. أدرجت Minisforum قاعدة DEG1 بسعر $109.90 في 12 ديسمبر 2026؛ والبطاقة ومزود الطاقة منفصلان.' },
+          { q: 'هل هو جيد للعمل 24/7؟', a: 'صُمم لذلك: قاست مراجعات خارجية استهلاكاً منخفضاً في الخمول وهدوءاً في الوضع المتوازن. فيه مروحة. لم تُجرِ PromptQuorum اختبار متانة طويلاً.' },
+          { q: 'ما الفرق بين Ryzen 8945HS و8845HS؟', a: 'يزيد 8945HS بمقدار 200 MHz في التردد الأساسي و100 MHz في التردد المعزز. وكلاهما يضم Radeon 780M نفسه، لذا يُتوقع أداء LLM متقارب جداً.' },
+          { q: 'هل يأخذ OCuLink منفذ SSD؟', a: 'نعم. يخرج منفذ OCuLink من محوّل في أحد منفذَي M.2 2280، فيبقى منفذ SSD واحد. لا يدعم التوصيل الساخن: شغّل القاعدة قبل الحاسوب ولا تفصلها أثناء العمل.' },
+          { q: 'ما مدى ضجيج UM890 Pro؟', a: 'قاس Notebookcheck نحو 27 dB(A) في الخمول و34 dB(A) تحت الحمل في الوضع المتوازن الافتراضي. وضع الأداء (حتى 70 W) أعلى صوتاً بوضوح. لم تقِسه PromptQuorum.' },
+          { q: 'هل يعمل Linux على UM890 Pro؟', a: 'أفاد Liliputing بأن Ubuntu 24.04 عمل دون مشكلات كبيرة. النسخ المُعدّة تأتي بنظام Windows ولم تكن هناك تعريفات Linux مخصصة حينها، فتحقق من توزيعتك قبل الشراء.' },
         ],
       },
       relatedReading: {
@@ -3455,34 +3408,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[أفضل عتاد لمنزل ذكي محلي](/ar/smart-home/best-hardware-for-local-smart-home) — Pi مقابل mini PC مقابل NAS',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'Review',
-      name: 'مراجعة Minisforum UM890 Pro (2026): خادم منزلي بذكاء اصطناعي محلي',
-      reviewBody:
-        'جهاز Minisforum UM890 Pro هو حاسوب mini PC بمعالج Ryzen 9 8945HS مع كرت Radeon 780M مدمج، وحتى 96 GB DDR5، ومنفذ OCuLink لبطاقة رسوميات خارجية. يشغّل Home Assistant إضافةً إلى نموذج LLM محلي 7B وهو الجهاز القابل للتوسّع من الفئة الأعلى، بسعر قائمة في المتجر الرسمي يبدأ من $439.90 بنسخة barebones.',
-      datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-        logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' },
-      },
-      url: 'https://www.promptquorum.com/ar/smart-home/minisforum-um890-pro-local-ai-review',
-      reviewRating: { '@type': 'Rating', ratingValue: '4', bestRating: '5', worstRating: '1' },
-      itemReviewed: {
-        '@type': 'Product',
-        name: 'Minisforum UM890 Pro',
-        category: 'Mini PC',
-        brand: { '@type': 'Brand', name: 'Minisforum' },
-        description: 'حاسوب mini PC بمعالج AMD Ryzen 9 8945HS، وكرت Radeon 780M مدمج، وحتى 96 GB DDR5، ومنفذ eGPU عبر OCuLink، للذكاء الاصطناعي المحلي والاستخدام كخادم منزلي.',
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[Minisforum: صفحة منتج UM890 Pro](https://www.minisforum.com/products/minisforum-um890-pro)',
+          '[ServeTheHome: Minisforum UM890 Pro Review](https://www.servethehome.com/minisforum-um890-pro-review-re-architected-amd-ryzen-8945hs-mini-pc/)',
+          '[Notebookcheck: Minisforum EliteMini UM890 Pro Review](https://www.notebookcheck.net/Minisforum-EliteMini-UM890-Pro-review-A-powerful-mini-PC-with-AMD-Ryzen-9-and-whisper-quiet-cooling.982755.0.html)',
+          '[Liliputing: MINISFORUM UM890 Pro Review](https://liliputing.com/minisforum-um890-pro-review-a-versatile-high-performance-and-nearly-silent-mini-pc/)',
+          '[Beelink: صفحة منتج SER8](https://www.bee-link.com/products/beelink-ser8-8845hs)',
+        ],
       },
     },
   },
