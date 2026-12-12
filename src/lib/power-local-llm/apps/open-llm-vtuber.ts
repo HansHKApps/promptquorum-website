@@ -24,7 +24,7 @@ export const app: ToolRecord = {
   license: 'MIT', // code; the bundled Live2D sample models are under a separate Live2D license (README notice)
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no minimum stated; all heavy parts can use APIs (even a Raspberry Pi per the quick-start), local use recommended on Apple silicon, Nvidia or recent AMD GPU
-  stars: 14352, // GitHub API read 2026-10-24
+  stars: 15260, // GitHub API read 2026-12-12
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['chat', 'audio'],
