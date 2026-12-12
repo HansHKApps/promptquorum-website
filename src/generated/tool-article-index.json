@@ -5322,7 +5322,7 @@
         "slug": "faster-whisper-review",
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -5400,7 +5400,7 @@
         "slug": "faster-whisper-review",
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -12071,9 +12071,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
+        "slug": "faster-whisper-review",
+        "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
+        "url": "/power-local-llm/faster-whisper-review",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
@@ -14873,6 +14873,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "faster-whisper-review",
+        "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
+        "url": "/power-local-llm/faster-whisper-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -14900,14 +14908,6 @@
         "slug": "pocketpal-ai-review",
         "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
         "url": "/power-local-llm/pocketpal-ai-review",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
