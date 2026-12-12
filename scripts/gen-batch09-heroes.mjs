@@ -239,47 +239,47 @@ const SPECS = {
   "run-qwen-vl-locally-2026-overview": {
     "en": {
       "title": "How to Run Qwen2.5-VL and Qwen3-VL Locally in 2026: Document OCR & Vision Guide",
-      "highlights": ["Qwen3-VL 8B: 6.1 GB download","Qwen2.5-VL 7B: 6.0 GB download","Runs locally via Ollama"],
+      "highlights": ["Qwen3-VL 8B: 6.2 GB download","Qwen2.5-VL 7B: 6.0 GB download","Runs locally via Ollama"],
       "footer": "PromptQuorum Guide"
     },
     "de": {
       "title": "Qwen2.5-VL und Qwen3-VL lokal betreiben 2026: Leitfaden für Dokumenten-OCR und Bildverständnis",
-      "highlights": ["Qwen3-VL 8B: 6,1 GB Download","Qwen2.5-VL 7B: 6,0 GB Download","Läuft lokal mit Ollama"],
+      "highlights": ["Qwen3-VL 8B: 6,2 GB Download","Qwen2.5-VL 7B: 6,0 GB Download","Läuft lokal mit Ollama"],
       "footer": "PromptQuorum-Leitfaden"
     },
     "fr": {
       "title": "Exécuter Qwen2.5-VL et Qwen3-VL en local en 2026 : guide de l'OCR de documents et de la vision",
-      "highlights": ["Qwen3-VL 8B : 6.1 Go","Qwen2.5-VL 7B : 6.0 Go","Tourne en local via Ollama"],
+      "highlights": ["Qwen3-VL 8B : 6.2 Go","Qwen2.5-VL 7B : 6.0 Go","Tourne en local via Ollama"],
       "footer": "Guide PromptQuorum"
     },
     "ja": {
       "title": "Qwen2.5-VLとQwen3-VLをローカルで動かす方法【2026年版】：ドキュメントOCRとビジョンガイド",
-      "highlights": ["Qwen3-VL 8B：6.1GB","Qwen2.5-VL 7B：6.0GB","Ollamaでローカル実行"],
+      "highlights": ["Qwen3-VL 8B：6.2GB","Qwen2.5-VL 7B：6.0GB","Ollamaでローカル実行"],
       "footer": "PromptQuorumガイド"
     },
     "zh": {
       "title": "2026年如何在本地运行Qwen2.5-VL和Qwen3-VL：文档OCR与视觉指南",
-      "highlights": ["Qwen3-VL 8B：6.1 GB","Qwen2.5-VL 7B：6.0 GB","通过Ollama本地运行"],
+      "highlights": ["Qwen3-VL 8B：6.2 GB","Qwen2.5-VL 7B：6.0 GB","通过Ollama本地运行"],
       "footer": "PromptQuorum 指南"
     },
     "es": {
       "title": "Cómo ejecutar Qwen2.5-VL y Qwen3-VL en local en 2026: guía de OCR de documentos y visión",
-      "highlights": ["Qwen3-VL 8B: 6.1 GB","Qwen2.5-VL 7B: 6.0 GB","En local con Ollama"],
+      "highlights": ["Qwen3-VL 8B: 6.2 GB","Qwen2.5-VL 7B: 6.0 GB","En local con Ollama"],
       "footer": "Guía de PromptQuorum"
     },
     "pt": {
       "title": "Como executar o Qwen2.5-VL e o Qwen3-VL localmente em 2026: guia de OCR de documentos e visão",
-      "highlights": ["Qwen3-VL 8B: 6.1 GB","Qwen2.5-VL 7B: 6.0 GB","Roda localmente no Ollama"],
+      "highlights": ["Qwen3-VL 8B: 6.2 GB","Qwen2.5-VL 7B: 6.0 GB","Roda localmente no Ollama"],
       "footer": "Guia PromptQuorum"
     },
     "ar": {
       "title": "كيفية تشغيل ⁨Qwen2.5-VL⁩ و⁨Qwen3-VL⁩ محليًا في ⁨2026⁩: دليل ⁨OCR⁩ للمستندات والرؤية",
-      "highlights": ["حجم Qwen3-VL 8B هو 6.1 GB","حجم Qwen2.5-VL 7B هو 6.0 GB","يعمل محليًا عبر Ollama"],
+      "highlights": ["حجم Qwen3-VL 8B هو 6.2 GB","حجم Qwen2.5-VL 7B هو 6.0 GB","يعمل محليًا عبر Ollama"],
       "footer": "دليل PromptQuorum"
     },
     "ko": {
       "title": "2026년 Qwen2.5-VL과 Qwen3-VL 로컬 실행 방법: 문서 OCR 및 비전 가이드",
-      "highlights": ["Qwen3-VL 8B 6.1GB","Qwen2.5-VL 7B 6.0GB","Ollama로 로컬 실행"],
+      "highlights": ["Qwen3-VL 8B 6.2GB","Qwen2.5-VL 7B 6.0GB","Ollama로 로컬 실행"],
       "footer": "PromptQuorum 가이드"
     }
   },
