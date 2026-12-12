@@ -18,6 +18,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "small-local-llm-models",
+        "title": "Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally",
+        "url": "/local-llms/small-local-llm-models",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
@@ -70,14 +78,6 @@
         "slug": "best-beginner-local-llm-models",
         "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
         "url": "/local-llms/best-beginner-local-llm-models",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -13686,6 +13686,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "small-local-llm-models",
+        "title": "Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally",
+        "url": "/local-llms/small-local-llm-models",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
@@ -13707,14 +13715,6 @@
         "title": "Best Local LLMs for Creative Writing in 2026: Fiction, Poetry and Long-Form Picks by VRAM",
         "url": "/local-llms/best-local-llms-for-creative-writing",
         "dateModified": "2026-11-17",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "small-local-llm-models",
-        "title": "Best Small Local LLMs 2026: Top 4B Models and the Smallest to Run Locally",
-        "url": "/local-llms/small-local-llm-models",
-        "dateModified": "2026-10-18",
         "tier": "mentioned"
       },
       {
