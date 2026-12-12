@@ -25,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'native Ollama chat app',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted is a free, open-source (Apache 2.0) native chat app for macOS, iOS, and visionOS that connects exclusively to a self-hosted [Ollama](https://ollama.com) server — it has no built-in model engine and no cloud-provider support.** It is built and maintained by Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), formerly published under the username AugustDev), has roughly 6,000 GitHub stars, and is distributed through the Apple App Store (listed as "Enchanted Developers Only") or by building the open-source Swift project yourself in Xcode. There is no paid tier, subscription, or in-app purchase of any kind.',
+    leadAnswerBlock: '⚠️ **No update since 7 July 2026: Enchanted has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **Enchanted is a free, open-source (Apache 2.0) native chat app for macOS, iOS, and visionOS that connects exclusively to a self-hosted [Ollama](https://ollama.com) server — it has no built-in model engine and no cloud-provider support.** It is built and maintained by Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), formerly published under the username AugustDev), has roughly 6,000 GitHub stars, and is distributed through the Apple App Store (listed as "Enchanted Developers Only") or by building the open-source Swift project yourself in Xcode. There is no paid tier, subscription, or in-app purchase of any kind.',
     quickAnswerTop: {
       en: {
         question: 'What is Enchanted and how much does it cost?',
@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'native Ollama Chat-App',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted ist eine kostenlose, quelloffene (Apache 2.0) native Chat-App für macOS, iOS und visionOS, die sich ausschließlich mit einem selbst gehosteten [Ollama](https://ollama.com)-Server verbindet — ohne eigene Modell-Engine und ohne Unterstützung für Cloud-Anbieter.** Sie wird von Augustinas Malinauskas entwickelt und gepflegt (GitHub: [gluonfield](https://github.com/gluonfield), früher unter dem Nutzernamen AugustDev veröffentlicht), hat rund 6.000 GitHub-Sterne und wird über den Apple App Store (gelistet als "Enchanted Developers Only") oder durch eigenständiges Kompilieren des quelloffenen Swift-Projekts in Xcode verteilt. Es gibt keine kostenpflichtige Stufe, kein Abonnement und keinen In-App-Kauf jeglicher Art.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 7. Juli 2026: Bei Enchanted hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **Enchanted ist eine kostenlose, quelloffene (Apache 2.0) native Chat-App für macOS, iOS und visionOS, die sich ausschließlich mit einem selbst gehosteten [Ollama](https://ollama.com)-Server verbindet — ohne eigene Modell-Engine und ohne Unterstützung für Cloud-Anbieter.** Sie wird von Augustinas Malinauskas entwickelt und gepflegt (GitHub: [gluonfield](https://github.com/gluonfield), früher unter dem Nutzernamen AugustDev veröffentlicht), hat rund 6.000 GitHub-Sterne und wird über den Apple App Store (gelistet als "Enchanted Developers Only") oder durch eigenständiges Kompilieren des quelloffenen Swift-Projekts in Xcode verteilt. Es gibt keine kostenpflichtige Stufe, kein Abonnement und keinen In-App-Kauf jeglicher Art.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Enchanted und wie viel kostet es?',
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'application native Ollama',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted est une application de chat native gratuite et open source (Apache 2.0) pour macOS, iOS et visionOS qui se connecte exclusivement à un serveur [Ollama](https://ollama.com) auto-hébergé — sans moteur de modèle intégré et sans prise en charge d\'aucun fournisseur cloud.** Elle est développée et maintenue par Augustinas Malinauskas (GitHub : [gluonfield](https://github.com/gluonfield), anciennement publiée sous le nom d\'utilisateur AugustDev), compte environ 6 000 étoiles GitHub, et se distribue via l\'App Store d\'Apple (référencée sous le nom "Enchanted Developers Only") ou en compilant soi-même le projet Swift open source. Il n\'existe aucune offre payante, aucun abonnement, ni aucun achat intégré.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 7 juillet 2026 : Enchanted est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **Enchanted est une application de chat native gratuite et open source (Apache 2.0) pour macOS, iOS et visionOS qui se connecte exclusivement à un serveur [Ollama](https://ollama.com) auto-hébergé — sans moteur de modèle intégré et sans prise en charge d\'aucun fournisseur cloud.** Elle est développée et maintenue par Augustinas Malinauskas (GitHub : [gluonfield](https://github.com/gluonfield), anciennement publiée sous le nom d\'utilisateur AugustDev), compte environ 6 000 étoiles GitHub, et se distribue via l\'App Store d\'Apple (référencée sous le nom "Enchanted Developers Only") ou en compilant soi-même le projet Swift open source. Il n\'existe aucune offre payante, aucun abonnement, ni aucun achat intégré.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'Enchanted et combien coûte-t-elle ?',
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app nativa de Ollama',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted es una app de chat nativa gratuita y de código abierto (Apache 2.0) para macOS, iOS y visionOS que se conecta exclusivamente a un servidor [Ollama](https://ollama.com) autoalojado — sin motor de modelo integrado y sin soporte para ningún proveedor en la nube.** Está desarrollada y mantenida por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), antes publicada bajo el nombre de usuario AugustDev), tiene alrededor de 6.000 estrellas en GitHub, y se distribuye a través de la App Store de Apple (listada como "Enchanted Developers Only") o compilando tú mismo el proyecto Swift de código abierto. No existe ningún plan de pago, suscripción ni compra dentro de la app.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 7 de julio de 2026: Enchanted lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **Enchanted es una app de chat nativa gratuita y de código abierto (Apache 2.0) para macOS, iOS y visionOS que se conecta exclusivamente a un servidor [Ollama](https://ollama.com) autoalojado — sin motor de modelo integrado y sin soporte para ningún proveedor en la nube.** Está desarrollada y mantenida por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), antes publicada bajo el nombre de usuario AugustDev), tiene alrededor de 6.000 estrellas en GitHub, y se distribuye a través de la App Store de Apple (listada como "Enchanted Developers Only") o compilando tú mismo el proyecto Swift de código abierto. No existe ningún plan de pago, suscripción ni compra dentro de la app.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Enchanted y cuánto cuesta?',
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ネイティブOllamaチャットアプリ',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchantedは、自前でホストする[Ollama](https://ollama.com)サーバーにのみ接続する、無料でオープンソース（Apache 2.0）のmacOS・iOS・visionOS向けネイティブチャットアプリです — 内蔵のモデルエンジンはなく、クラウドプロバイダーへの対応もありません。** 開発・保守はAugustinas Malinauskas氏によるもので（GitHub：[gluonfield](https://github.com/gluonfield)、以前はAugustDevというユーザー名で公開されていました）、GitHubスターは約6,000。App Store（「Enchanted Developers Only」として掲載）から入手するか、オープンソースのSwiftプロジェクトを自分でビルドすることで利用できます。有料プラン、サブスクリプション、アプリ内課金は一切ありません。',
+    leadAnswerBlock: '⚠️ **2026年7月7日以降更新がありません。Enchantedは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **Enchantedは、自前でホストする[Ollama](https://ollama.com)サーバーにのみ接続する、無料でオープンソース（Apache 2.0）のmacOS・iOS・visionOS向けネイティブチャットアプリです — 内蔵のモデルエンジンはなく、クラウドプロバイダーへの対応もありません。** 開発・保守はAugustinas Malinauskas氏によるもので（GitHub：[gluonfield](https://github.com/gluonfield)、以前はAugustDevというユーザー名で公開されていました）、GitHubスターは約6,000。App Store（「Enchanted Developers Only」として掲載）から入手するか、オープンソースのSwiftプロジェクトを自分でビルドすることで利用できます。有料プラン、サブスクリプション、アプリ内課金は一切ありません。',
     quickAnswerTop: {
       ja: {
         question: 'Enchantedとは何で、いくらかかりますか？',
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '原生 Ollama 聊天应用',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted 是一款免费、开源（Apache 2.0）的原生聊天应用，适用于 macOS、iOS 和 visionOS，仅连接到自托管的 [Ollama](https://ollama.com) 服务器——没有内置模型引擎，也不支持任何云端提供商。** 它由 Augustinas Malinauskas 开发和维护（GitHub：[gluonfield](https://github.com/gluonfield)，此前以 AugustDev 这个用户名发布），拥有约 6,000 个 GitHub 星标，通过 Apple App Store（列为 "Enchanted Developers Only"）分发，或者你也可以自行编译这个开源 Swift 项目。它没有任何付费层级、订阅或应用内购买。',
+    leadAnswerBlock: '⚠️ **自 2026年7月7日 以来没有更新：Enchanted 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **Enchanted 是一款免费、开源（Apache 2.0）的原生聊天应用，适用于 macOS、iOS 和 visionOS，仅连接到自托管的 [Ollama](https://ollama.com) 服务器——没有内置模型引擎，也不支持任何云端提供商。** 它由 Augustinas Malinauskas 开发和维护（GitHub：[gluonfield](https://github.com/gluonfield)，此前以 AugustDev 这个用户名发布），拥有约 6,000 个 GitHub 星标，通过 Apple App Store（列为 "Enchanted Developers Only"）分发，或者你也可以自行编译这个开源 Swift 项目。它没有任何付费层级、订阅或应用内购买。',
     quickAnswerTop: {
       zh: {
         question: 'Enchanted 是什么，需要多少钱？',
@@ -1725,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'app nativo de Ollama',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**O Enchanted é um aplicativo de chat nativo, gratuito e de código aberto (Apache 2.0) para macOS, iOS e visionOS que se conecta exclusivamente a um servidor [Ollama](https://ollama.com) auto-hospedado — sem motor de modelo embutido e sem suporte a nenhum provedor de nuvem.** Ele é desenvolvido e mantido por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), anteriormente publicado sob o nome de usuário AugustDev), tem cerca de 6.000 estrelas no GitHub, e é distribuído pela App Store da Apple (listado como "Enchanted Developers Only") ou compilando você mesmo o projeto Swift de código aberto. Não há plano pago, assinatura ou compra dentro do app de nenhum tipo.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 7 de julho de 2026: o Enchanted está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O Enchanted é um aplicativo de chat nativo, gratuito e de código aberto (Apache 2.0) para macOS, iOS e visionOS que se conecta exclusivamente a um servidor [Ollama](https://ollama.com) auto-hospedado — sem motor de modelo embutido e sem suporte a nenhum provedor de nuvem.** Ele é desenvolvido e mantido por Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield), anteriormente publicado sob o nome de usuário AugustDev), tem cerca de 6.000 estrelas no GitHub, e é distribuído pela App Store da Apple (listado como "Enchanted Developers Only") ou compilando você mesmo o projeto Swift de código aberto. Não há plano pago, assinatura ou compra dentro do app de nenhum tipo.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Enchanted e quanto custa?',
@@ -2008,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'تطبيق Ollama أصلي',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted تطبيق محادثة أصلي مجاني ومفتوح المصدر (Apache 2.0) لأنظمة macOS وiOS وvisionOS، يتصل حصرياً بخادم [Ollama](https://ollama.com) تستضيفه بنفسك — بلا محرك نماذج مدمج وبلا دعم لأي مزوّد سحابي.** طوّره ويصونه Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield)، وكان يُنشر سابقاً باسم المستخدم AugustDev)، ويحمل نحو 6000 نجمة على GitHub، ويُوزَّع عبر متجر تطبيقات آبل (مُدرَج باسم "Enchanted Developers Only") أو عبر بناء مشروع Swift مفتوح المصدر بنفسك. لا توجد أي خطة مدفوعة أو اشتراك أو عملية شراء داخل التطبيق من أي نوع.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 7 يوليو 2026: لم يشهد Enchanted أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Enchanted تطبيق محادثة أصلي مجاني ومفتوح المصدر (Apache 2.0) لأنظمة macOS وiOS وvisionOS، يتصل حصرياً بخادم [Ollama](https://ollama.com) تستضيفه بنفسك — بلا محرك نماذج مدمج وبلا دعم لأي مزوّد سحابي.** طوّره ويصونه Augustinas Malinauskas (GitHub: [gluonfield](https://github.com/gluonfield)، وكان يُنشر سابقاً باسم المستخدم AugustDev)، ويحمل نحو 6000 نجمة على GitHub، ويُوزَّع عبر متجر تطبيقات آبل (مُدرَج باسم "Enchanted Developers Only") أو عبر بناء مشروع Swift مفتوح المصدر بنفسك. لا توجد أي خطة مدفوعة أو اشتراك أو عملية شراء داخل التطبيق من أي نوع.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Enchanted وكم تكلفته؟',
@@ -2291,7 +2291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '네이티브 Ollama 채팅 앱',
       'Enchanted vs Msty',
     ],
-    leadAnswerBlock: '**Enchanted는 직접 호스팅하는 [Ollama](https://ollama.com) 서버에만 연결되는 무료 오픈소스(Apache 2.0) 네이티브 채팅 앱으로, macOS·iOS·visionOS에서 실행됩니다 — 내장 모델 엔진이 없으며 어떤 클라우드 제공업체도 지원하지 않습니다.** Augustinas Malinauskas가 개발 및 유지관리하고 있으며(GitHub: [gluonfield](https://github.com/gluonfield), 이전에는 AugustDev라는 사용자명으로 공개되었습니다), GitHub 스타는 약 6,000개이고, Apple App Store("Enchanted Developers Only"로 등록됨)를 통해 배포되거나 오픈소스 Swift 프로젝트를 직접 빌드하여 사용할 수 있습니다. 유료 요금제, 구독, 인앱 구매는 어떤 형태로도 존재하지 않습니다.',
+    leadAnswerBlock: '⚠️ **2026년 7월 7일 이후 업데이트가 없습니다. Enchanted은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **Enchanted는 직접 호스팅하는 [Ollama](https://ollama.com) 서버에만 연결되는 무료 오픈소스(Apache 2.0) 네이티브 채팅 앱으로, macOS·iOS·visionOS에서 실행됩니다 — 내장 모델 엔진이 없으며 어떤 클라우드 제공업체도 지원하지 않습니다.** Augustinas Malinauskas가 개발 및 유지관리하고 있으며(GitHub: [gluonfield](https://github.com/gluonfield), 이전에는 AugustDev라는 사용자명으로 공개되었습니다), GitHub 스타는 약 6,000개이고, Apple App Store("Enchanted Developers Only"로 등록됨)를 통해 배포되거나 오픈소스 Swift 프로젝트를 직접 빌드하여 사용할 수 있습니다. 유료 요금제, 구독, 인앱 구매는 어떤 형태로도 존재하지 않습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Enchanted는 무엇이고 비용은 얼마입니까?',

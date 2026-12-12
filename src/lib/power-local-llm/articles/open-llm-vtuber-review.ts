@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber (version 1.2.1) is a free, open-source voice chat companion with a Live2D avatar that you install and run yourself on Windows, macOS or Linux.** According to the project it can run fully offline when every component is local, but it needs a terminal-based setup and the repository has had no functional change since 11 February 2026.',
+    leadAnswerBlock: '⚠️ **No update since 15 May 2026: Open-LLM-VTuber has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **Open-LLM-VTuber (version 1.2.1) is a free, open-source voice chat companion with a Live2D avatar that you install and run yourself on Windows, macOS or Linux.** According to the project it can run fully offline when every component is local, but it needs a terminal-based setup and the repository has had no functional change since 11 February 2026.',
     quickAnswerTop: {
       en: {
         question: 'Does Open-LLM-VTuber really run offline?',
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber (Version 1.2.1) ist ein kostenloser, quelloffener Sprach-Chat-Begleiter mit Live2D-Avatar, den Sie unter Windows, macOS oder Linux selbst installieren und betreiben.** Laut Projekt kann er vollständig offline laufen, wenn alle Komponenten lokal sind, doch die Einrichtung erfolgt im Terminal, und das Repository zeigt seit dem 11. Februar 2026 keine funktionale Änderung mehr.',
+    leadAnswerBlock: '⚠️ **Kein Update seit dem 15. Mai 2026: Bei Open-LLM-VTuber hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **Open-LLM-VTuber (Version 1.2.1) ist ein kostenloser, quelloffener Sprach-Chat-Begleiter mit Live2D-Avatar, den Sie unter Windows, macOS oder Linux selbst installieren und betreiben.** Laut Projekt kann er vollständig offline laufen, wenn alle Komponenten lokal sind, doch die Einrichtung erfolgt im Terminal, und das Repository zeigt seit dem 11. Februar 2026 keine funktionale Änderung mehr.',
     quickAnswerTop: {
       de: {
         question: 'Läuft Open-LLM-VTuber wirklich offline?',
@@ -837,7 +837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber (versión 1.2.1) es un compañero de chat de voz gratuito y de código abierto con avatar Live2D, que instalas y ejecutas tú mismo en Windows, macOS o Linux.** Según el proyecto, puede funcionar totalmente sin conexión si todos los componentes son locales, pero la instalación se hace en terminal y el repositorio no muestra cambios funcionales desde el 11 de febrero de 2026.',
+    leadAnswerBlock: '⚠️ **Sin actualizaciones desde el 15 de mayo de 2026: Open-LLM-VTuber lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **Open-LLM-VTuber (versión 1.2.1) es un compañero de chat de voz gratuito y de código abierto con avatar Live2D, que instalas y ejecutas tú mismo en Windows, macOS o Linux.** Según el proyecto, puede funcionar totalmente sin conexión si todos los componentes son locales, pero la instalación se hace en terminal y el repositorio no muestra cambios funcionales desde el 11 de febrero de 2026.',
     quickAnswerTop: {
       es: {
         question: '¿Open-LLM-VTuber funciona de verdad sin conexión?',
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber (version 1.2.1) est un compagnon de chat vocal libre et gratuit avec avatar Live2D, que vous installez et exécutez vous-même sous Windows, macOS ou Linux.** Selon le projet, il peut fonctionner entièrement hors ligne si tous les composants sont locaux, mais l’installation se fait au terminal et le dépôt n’a connu aucune modification fonctionnelle depuis le 11 février 2026.',
+    leadAnswerBlock: '⚠️ **Aucune mise à jour depuis le 15 mai 2026 : Open-LLM-VTuber est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **Open-LLM-VTuber (version 1.2.1) est un compagnon de chat vocal libre et gratuit avec avatar Live2D, que vous installez et exécutez vous-même sous Windows, macOS ou Linux.** Selon le projet, il peut fonctionner entièrement hors ligne si tous les composants sont locaux, mais l’installation se fait au terminal et le dépôt n’a connu aucune modification fonctionnelle depuis le 11 février 2026.',
     quickAnswerTop: {
       fr: {
         question: 'Open-LLM-VTuber fonctionne-t-il vraiment hors ligne ?',
@@ -1557,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber（バージョン1.2.1）は、Live2Dアバター付きの無料のオープンソース音声チャットコンパニオンで、Windows、macOS、Linuxに自分でインストールして動かします。** プロジェクトによれば、すべての部品をローカルにすれば完全オフラインで動作しますが、導入はターミナルで行う必要があり、リポジトリには2026年2月11日以降、機能面の変更がありません。',
+    leadAnswerBlock: '⚠️ **2026年5月15日以降更新がありません。Open-LLM-VTuberは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **Open-LLM-VTuber（バージョン1.2.1）は、Live2Dアバター付きの無料のオープンソース音声チャットコンパニオンで、Windows、macOS、Linuxに自分でインストールして動かします。** プロジェクトによれば、すべての部品をローカルにすれば完全オフラインで動作しますが、導入はターミナルで行う必要があり、リポジトリには2026年2月11日以降、機能面の変更がありません。',
     quickAnswerTop: {
       ja: {
         question: 'Open-LLM-VTuberは本当にオフラインで動きますか？',
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**O Open-LLM-VTuber (versão 1.2.1) é um companheiro de chat de voz gratuito e de código aberto com avatar Live2D, que você instala e executa por conta própria no Windows, macOS ou Linux.** Segundo o projeto, ele pode rodar totalmente offline quando todos os componentes são locais, mas a instalação é feita no terminal e o repositório não tem alteração funcional desde 11 de fevereiro de 2026.',
+    leadAnswerBlock: '⚠️ **Sem atualizações desde 15 de maio de 2026: o Open-LLM-VTuber está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O Open-LLM-VTuber (versão 1.2.1) é um companheiro de chat de voz gratuito e de código aberto com avatar Live2D, que você instala e executa por conta própria no Windows, macOS ou Linux.** Segundo o projeto, ele pode rodar totalmente offline quando todos os componentes são locais, mas a instalação é feita no terminal e o repositório não tem alteração funcional desde 11 de fevereiro de 2026.',
     quickAnswerTop: {
       pt: {
         question: 'O Open-LLM-VTuber realmente funciona offline?',
@@ -2277,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber (الإصدار 1.2.1) رفيق محادثة صوتية مجاني ومفتوح المصدر مع شخصية Live2D، تثبّته وتشغّله بنفسك على Windows أو macOS أو Linux.** وفق المشروع يمكنه العمل دون اتصال بالكامل إذا كانت كل المكوّنات محلية، لكنه يحتاج إلى تثبيت عبر الطرفية، ولا يُظهر المستودع أي تغيير وظيفي منذ 11 فبراير 2026.',
+    leadAnswerBlock: '⚠️ **لا تحديث منذ 15 مايو 2026: لم يشهد Open-LLM-VTuber أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Open-LLM-VTuber (الإصدار 1.2.1) رفيق محادثة صوتية مجاني ومفتوح المصدر مع شخصية Live2D، تثبّته وتشغّله بنفسك على Windows أو macOS أو Linux.** وفق المشروع يمكنه العمل دون اتصال بالكامل إذا كانت كل المكوّنات محلية، لكنه يحتاج إلى تثبيت عبر الطرفية، ولا يُظهر المستودع أي تغيير وظيفي منذ 11 فبراير 2026.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل Open-LLM-VTuber فعلًا دون اتصال بالإنترنت؟',
@@ -2637,7 +2637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber（1.2.1 版）是一款带 Live2D 虚拟形象的免费开源语音聊天伴侣，由你在 Windows、macOS 或 Linux 上自行安装并运行。** 据项目称，所有组件都使用本地方案时可完全离线运行，但需要通过终端部署，且仓库自2026年2月11日以来没有功能性变更。',
+    leadAnswerBlock: '⚠️ **自 2026年5月15日 以来没有更新：Open-LLM-VTuber 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **Open-LLM-VTuber（1.2.1 版）是一款带 Live2D 虚拟形象的免费开源语音聊天伴侣，由你在 Windows、macOS 或 Linux 上自行安装并运行。** 据项目称，所有组件都使用本地方案时可完全离线运行，但需要通过终端部署，且仓库自2026年2月11日以来没有功能性变更。',
     quickAnswerTop: {
       zh: {
         question: 'Open-LLM-VTuber 真的能离线运行吗？',
@@ -2997,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple silicon',
       'Nvidia GPU',
     ],
-    leadAnswerBlock: '**Open-LLM-VTuber(버전 1.2.1)는 Live2D 아바타가 있는 무료 오픈소스 음성 채팅 동반자로, Windows, macOS, Linux에 직접 설치해 실행합니다.** 프로젝트에 따르면 모든 구성 요소를 로컬로 두면 완전히 오프라인으로 동작하지만, 설치는 터미널에서 해야 하며 저장소에는 2026년 2월 11일 이후 기능 변경이 없습니다.',
+    leadAnswerBlock: '⚠️ **2026년 5월 15일 이후 업데이트가 없습니다. Open-LLM-VTuber은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **Open-LLM-VTuber(버전 1.2.1)는 Live2D 아바타가 있는 무료 오픈소스 음성 채팅 동반자로, Windows, macOS, Linux에 직접 설치해 실행합니다.** 프로젝트에 따르면 모든 구성 요소를 로컬로 두면 완전히 오프라인으로 동작하지만, 설치는 터미널에서 해야 하며 저장소에는 2026년 2월 11일 이후 기능 변경이 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Open-LLM-VTuber는 정말 오프라인에서 동작합니까?',
