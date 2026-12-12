@@ -5,6 +5,7 @@
 // Ollama, LM Studio) can be used instead. Source reading: in the default engine mode handwritten pages go to a separate
 // reader that defaults to Claude Sonnet (readanydoc/profiles.py handwriting_reader, readanydoc/library.py _run_pipeline) unless
 // handwriting_model=None or READANYDOC_HANDWRITING_READER is set; the server's task model also has its own setting (READANYDOC_TASK_LLM).
+// 2026-12-12: maker's corrections checked (self-hosting guide now sets model, handwriting_model and extract_model; 12 stars).
 // HQ: not set. No privacy policy or imprint found on readanydoc.com; README says "built by Unmute"; GitHub profile has no location.
 
 import type { ToolRecord } from './types'
@@ -21,7 +22,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // GitHub API + LICENSE, 2026-12-10
   price: 'free', // README: no paid tier; a hosted model provider bills per page
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // layout model and OCR run on CPU; a self-hosted vision model needs its own hardware
-  stars: 12, // GitHub API 2026-12-10
+  stars: 12, // GitHub API 2026-12-12
   addedDate: '2026-12-10',
   status: 'listed',
   uses: ['build', 'docs', 'agent'],
@@ -44,10 +45,11 @@ export const app: ToolRecord = {
     ko: '각 페이지를 원하는 비전 모델(기본은 클라우드, 자체 서버도 가능)로 읽어 Markdown, 표, 타입이 지정된 필드를 페이지 위치와 함께 반환하는 오픈소스 Python 파서',
   },
   reviewSlug: 'readanydoc-review',
-  pqReview: { date: '2026-12-10', version: 'v0.4.13', versionSourceUrl: 'https://github.com/arpitpatel25/ReadAnyDoc/releases/tag/v0.4.13' },
+  pqReview: { date: '2026-12-12', version: 'v0.4.13', versionSourceUrl: 'https://github.com/arpitpatel25/ReadAnyDoc/releases/tag/v0.4.13' },
   mcpSupport: true,
   compare: { localLlm: true, ollama: true, mcp: true, inputFormats: 'PDF, scans, photos, Office', outputFormats: ['Markdown', 'JSON'], ocr: true, tableExtraction: true, boundingBoxes: true, languageBindings: 1 }, // README + docs, 2026-12-10
-  lastVerifiedDate: '2026-12-10',
-  lastUpstreamUpdate: '2026-12-10', // GitHub API: last push 2026-12-10; latest release v0.4.13 published 2026-12-06
+  founderReviewedDate: '2026-12-12', // owner instruction after the maker's (Arpit Patel) factual corrections of 2026-12-12
+  lastVerifiedDate: '2026-12-12',
+  lastUpstreamUpdate: '2026-12-12', // GitHub API: last push 2026-12-12; latest release v0.4.13 published 2026-12-06
   lastUpstreamUpdateSource: 'https://github.com/arpitpatel25/ReadAnyDoc',
 }
