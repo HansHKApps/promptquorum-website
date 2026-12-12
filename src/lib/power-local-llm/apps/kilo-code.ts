@@ -39,7 +39,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, mcp: true, vscode: true, jetbrains: true, agentMode: true, autocomplete: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-11-27', // GitHub release v7.8.40, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/Kilo-Org/kilocode',
   reviewSlug: 'kilo-code-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }

@@ -247,9 +247,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-code-review-ci-cd",
-        "title": "Local LLM in Your CI/CD: Automated Code Review Without Cloud",
-        "url": "/power-local-llm/local-llm-code-review-ci-cd",
+        "slug": "kilo-code-review",
+        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
+        "url": "/power-local-llm/kilo-code-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -535,6 +535,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kilo-code-review",
+        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
+        "url": "/power-local-llm/kilo-code-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "enterprise-llm-inference-servers-vllm-tgi-nim-2026",
         "title": "Enterprise LLM Inference Servers 2026: vLLM vs TGI vs NVIDIA NIM vs Ollama",
         "url": "/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim",
@@ -570,14 +578,6 @@
         "slug": "gpustack-review",
         "title": "GPUStack Review: Open-Source GPU Cluster Manager for Local AI",
         "url": "/power-local-llm/gpustack-review",
-        "dateModified": "2026-09-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kilo-code-review",
-        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
-        "url": "/power-local-llm/kilo-code-review",
         "dateModified": "2026-09-12",
         "tier": "about"
       },
@@ -2913,6 +2913,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kilo-code-review",
+        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
+        "url": "/power-local-llm/kilo-code-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -2941,14 +2949,6 @@
         "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
         "url": "/power-local-llm/local-ai-agents-with-mcp",
         "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "continue-dev-vs-cline-vs-aider-local",
-        "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
-        "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
-        "dateModified": "2026-11-19",
         "tier": "about"
       }
     ],
@@ -3151,6 +3151,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kilo-code-review",
+        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
+        "url": "/power-local-llm/kilo-code-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "sourcegraph-cody-review",
         "title": "Sourcegraph Cody Review: Now Enterprise-Only, After Spinning Off Amp",
         "url": "/power-local-llm/sourcegraph-cody-review",
@@ -3194,14 +3202,6 @@
         "slug": "github-copilot-cli-review",
         "title": "GitHub Copilot CLI Review: Cloud-Backed by Default, Local via BYOK",
         "url": "/power-local-llm/github-copilot-cli-review",
-        "dateModified": "2026-09-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kilo-code-review",
-        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
-        "url": "/power-local-llm/kilo-code-review",
         "dateModified": "2026-09-12",
         "tier": "mentioned"
       }
@@ -3262,7 +3262,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-11-02",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -3403,6 +3403,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kilo-code-review",
+        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
+        "url": "/power-local-llm/kilo-code-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-models-tool-calling-2026",
         "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
         "url": "/power-local-llm/best-local-models-tool-calling-2026",
@@ -3448,14 +3456,6 @@
         "url": "/power-local-llm/github-copilot-cli-review",
         "dateModified": "2026-09-12",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kilo-code-review",
-        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
-        "url": "/power-local-llm/kilo-code-review",
-        "dateModified": "2026-09-12",
-        "tier": "about"
       }
     ],
     "totalCount": 45,
@@ -3498,7 +3498,7 @@
         "slug": "tgpt-review",
         "title": "tgpt Review: AI in Your Terminal, No API Key Required",
         "url": "/power-local-llm/tgpt-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -3520,7 +3520,7 @@
         "slug": "tgpt-review",
         "title": "tgpt Review: AI in Your Terminal, No API Key Required",
         "url": "/power-local-llm/tgpt-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -4970,7 +4970,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-11-02",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -5478,7 +5478,7 @@
         "slug": "piper-tts-review",
         "title": "Piper TTS Review: Fast, Local Neural Text-to-Speech",
         "url": "/power-local-llm/piper-tts-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -5693,6 +5693,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "piper-tts-review",
+        "title": "Piper TTS Review: Fast, Local Neural Text-to-Speech",
+        "url": "/power-local-llm/piper-tts-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-tts-nvidia-gpu",
         "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
         "url": "/power-local-llm/best-local-tts-nvidia-gpu",
@@ -5736,14 +5744,6 @@
         "slug": "best-local-tts-raspberry-pi",
         "title": "Best Local TTS Engine for Raspberry Pi (2026)",
         "url": "/power-local-llm/best-local-tts-raspberry-pi",
-        "dateModified": "2026-09-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "piper-vs-chatterbox-tts",
-        "title": "Piper vs Chatterbox TTS (2026): Fast Local Speech or Voice Cloning?",
-        "url": "/power-local-llm/piper-vs-chatterbox-tts",
         "dateModified": "2026-09-11",
         "tier": "about"
       }
@@ -6146,7 +6146,7 @@
         "slug": "pocketpal-ai-review",
         "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
         "url": "/power-local-llm/pocketpal-ai-review",
-        "dateModified": "2026-09-05",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -7785,18 +7785,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "blinko-review",
-        "title": "Blinko Review: Self-Hosted AI Notes with RAG Search",
-        "url": "/power-local-llm/blinko-review",
-        "dateModified": "2026-09-19",
+        "slug": "karakeep-review",
+        "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
+        "url": "/power-local-llm/karakeep-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "karakeep-review",
-        "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
-        "url": "/power-local-llm/karakeep-review",
-        "dateModified": "2026-09-18",
+        "slug": "blinko-review",
+        "title": "Blinko Review: Self-Hosted AI Notes with RAG Search",
+        "url": "/power-local-llm/blinko-review",
+        "dateModified": "2026-09-19",
         "tier": "mentioned"
       }
     ],
@@ -8119,18 +8119,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "blinko-review",
-        "title": "Blinko Review: Self-Hosted AI Notes with RAG Search",
-        "url": "/power-local-llm/blinko-review",
-        "dateModified": "2026-09-19",
+        "slug": "karakeep-review",
+        "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
+        "url": "/power-local-llm/karakeep-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "karakeep-review",
-        "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
-        "url": "/power-local-llm/karakeep-review",
-        "dateModified": "2026-09-18",
+        "slug": "blinko-review",
+        "title": "Blinko Review: Self-Hosted AI Notes with RAG Search",
+        "url": "/power-local-llm/blinko-review",
+        "dateModified": "2026-09-19",
         "tier": "mentioned"
       },
       {
@@ -8752,7 +8752,7 @@
         "slug": "kilo-code-review",
         "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
         "url": "/power-local-llm/kilo-code-review",
-        "dateModified": "2026-09-12",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -8798,7 +8798,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-11-02",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -8835,6 +8835,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tgpt-review",
+        "title": "tgpt Review: AI in Your Terminal, No API Key Required",
+        "url": "/power-local-llm/tgpt-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "orca-review",
         "title": "Orca Review: Open-Source Agent IDE for Parallel Coding Agents",
         "url": "/power-local-llm/orca-review",
@@ -8862,14 +8870,6 @@
         "slug": "fablecut-review",
         "title": "FableCut Review: The Browser Video Editor AI Agents Can Drive",
         "url": "/power-local-llm/fablecut-review",
-        "dateModified": "2026-11-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nativ-review",
-        "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
-        "url": "/power-local-llm/nativ-review",
         "dateModified": "2026-11-18",
         "tier": "about"
       }
@@ -9263,6 +9263,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "karakeep-review",
+        "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
+        "url": "/power-local-llm/karakeep-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "farfalle-review",
         "title": "Farfalle Review: A Self-Hosted, Open-Source AI Search Engine",
         "url": "/power-local-llm/farfalle-review",
@@ -9283,14 +9291,6 @@
         "title": "openai-edge-tts Review: A Free OpenAI-Compatible TTS Server",
         "url": "/power-local-llm/openai-edge-tts-review",
         "dateModified": "2026-09-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "karakeep-review",
-        "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
-        "url": "/power-local-llm/karakeep-review",
-        "dateModified": "2026-09-18",
         "tier": "mentioned"
       }
     ],
@@ -10705,6 +10705,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pocketpal-ai-review",
+        "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
+        "url": "/power-local-llm/pocketpal-ai-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whispy-review",
         "title": "Whispy Review: Private Audio Transcription for Mac and Windows",
         "url": "/power-local-llm/whispy-review",
@@ -10749,14 +10757,6 @@
         "title": "Pocketbot Review: Private AI Chat on iPhone and iPad",
         "url": "/power-local-llm/pocketbot-review",
         "dateModified": "2026-12-05",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "mobile-local-llms",
-        "title": "Mobile Local LLMs 2026: Offline AI on iPhone and Android",
-        "url": "/local-llms/mobile-local-llms",
-        "dateModified": "2026-11-28",
         "tier": "mentioned"
       }
     ],
@@ -12604,7 +12604,7 @@
         "slug": "karakeep-review",
         "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
         "url": "/power-local-llm/karakeep-review",
-        "dateModified": "2026-09-18",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -13968,7 +13968,7 @@
         "slug": "karakeep-review",
         "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
         "url": "/power-local-llm/karakeep-review",
-        "dateModified": "2026-09-18",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
