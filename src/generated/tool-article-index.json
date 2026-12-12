@@ -51,6 +51,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "how-to-install-lm-studio",
+        "title": "Install LM Studio: GUI Setup for macOS, Windows & Linux",
+        "url": "/local-llms/how-to-install-lm-studio",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
@@ -70,14 +78,6 @@
         "slug": "local-llm-model-updates-2026",
         "title": "Local LLM Model Updates 2026: Every Major Open-Weight Release This Year",
         "url": "/local-llms/local-llm-model-updates-2026",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "multimodal-local-llms",
-        "title": "Multimodal Local LLMs: Vision, Audio, and Text Processing",
-        "url": "/local-llms/multimodal-local-llms",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -206,6 +206,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "nanobot-review",
+        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
+        "url": "/power-local-llm/nanobot-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-stack-use-case",
         "title": "Best Local LLM Stack by Use Case 2026: Writing, Coding, RAG, Agents",
@@ -242,14 +250,6 @@
         "slug": "llamacpp-vs-ollama-vs-vllm",
         "title": "llama.cpp vs Ollama vs vLLM 2026: Speed, Setup and GPUs",
         "url": "/local-llms/llamacpp-vs-ollama-vs-vllm",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-developer-stack",
-        "title": "Local LLM Developer Stack: Ollama, vLLM, llama.cpp and Continue",
-        "url": "/local-llms/local-llm-developer-stack",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -893,6 +893,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "how-to-install-lm-studio",
+        "title": "Install LM Studio: GUI Setup for macOS, Windows & Linux",
+        "url": "/local-llms/how-to-install-lm-studio",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
@@ -936,14 +944,6 @@
         "slug": "best-local-llm-apps-mac",
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
         "url": "/power-local-llm/best-local-llm-apps-mac",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kilo-code-review",
-        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
-        "url": "/power-local-llm/kilo-code-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -1213,6 +1213,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "librechat-review-2026",
+        "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
+        "url": "/power-local-llm/librechat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -1256,14 +1264,6 @@
         "slug": "local-ai-app-with-built-in-rag",
         "title": "Local AI Apps With Built-In RAG: Chat With Your Files (No Setup)",
         "url": "/power-local-llm/local-ai-app-with-built-in-rag",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-rag-on-your-pdfs-step-by-step",
-        "title": "Build Local RAG on Your PDFs in 30 Minutes (Ollama + AnythingLLM)",
-        "url": "/power-local-llm/local-rag-on-your-pdfs-step-by-step",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -1625,17 +1625,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
+        "slug": "nanobot-review",
+        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
+        "url": "/power-local-llm/nanobot-review",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "nanobot-review",
-        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-        "url": "/power-local-llm/nanobot-review",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -2168,6 +2168,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "librechat-review-2026",
+        "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
+        "url": "/power-local-llm/librechat-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-rag-tools",
         "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
@@ -2206,14 +2214,6 @@
         "url": "/local-llms/open-webui-vs-sillytavern",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "text-generation-webui-review",
-        "title": "text-generation-webui in 2026: How Oobabooga's Local LLM UI Became \"TextGen\"",
-        "url": "/local-llms/text-generation-webui-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
     "totalCount": 66,
@@ -2226,7 +2226,7 @@
         "slug": "librechat-review-2026",
         "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
         "url": "/power-local-llm/librechat-review",
-        "dateModified": "2026-09-03",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -2341,6 +2341,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "librechat-review-2026",
+        "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
+        "url": "/power-local-llm/librechat-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "risuai-review",
         "title": "RisuAI Review: Open-Source Roleplay Chat Client",
         "url": "/power-local-llm/risuai-review",
@@ -2378,14 +2386,6 @@
         "url": "/power-local-llm/ai-tool-licenses-explained",
         "dateModified": "2026-12-07",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "apple-silicon-vs-nvidia-gpu-local-llm",
-        "title": "Apple Silicon vs NVIDIA GPU for Local LLMs 2026: Performance, Cost, Workflow Compared",
-        "url": "/local-llms/apple-silicon-vs-nvidia-gpu-local-llm",
-        "dateModified": "2026-11-28",
-        "tier": "mentioned"
       }
     ],
     "totalCount": 15,
@@ -2406,6 +2406,14 @@
         "slug": "agnai-review",
         "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
         "url": "/power-local-llm/agnai-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "librechat-review-2026",
+        "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
+        "url": "/power-local-llm/librechat-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
@@ -2463,14 +2471,6 @@
         "title": "Best Uncensored Local LLMs for Erotica & Creative Writing 2026: Hermes 3 vs Dolphin",
         "url": "/power-local-llm/uncensored-local-llm-creative-writing-ethics",
         "dateModified": "2026-11-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "castmates-review",
-        "title": "Castmates Review: Offline AI Character Chat for iPhone",
-        "url": "/power-local-llm/castmates-review",
-        "dateModified": "2026-10-26",
         "tier": "about"
       }
     ],
@@ -4395,6 +4395,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nanobot-review",
+        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
+        "url": "/power-local-llm/nanobot-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dspy-review",
         "title": "DSPy Review: Features, Optimizers, Alternatives",
         "url": "/power-local-llm/dspy-review",
@@ -4414,14 +4422,6 @@
         "slug": "mission-control-review",
         "title": "Mission Control Review: A Self-Hosted Control Plane for AI Agents",
         "url": "/power-local-llm/mission-control-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nanobot-review",
-        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-        "url": "/power-local-llm/nanobot-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
@@ -8351,6 +8351,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "hiwaifu-review",
+        "title": "HiWaifu Review: Cloud AI Character Chat for Android, iPhone Status",
+        "url": "/power-local-llm/hiwaifu-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "swerve-ai-review",
         "title": "Swerve Review: AI Story and Character Chat for iPhone",
         "url": "/power-local-llm/swerve-ai-review",
@@ -8387,14 +8395,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "hiwaifu-review",
-        "title": "HiWaifu Review: Cloud AI Character Chat for iPhone and iPad",
-        "url": "/power-local-llm/hiwaifu-review",
-        "dateModified": "2026-11-03",
         "tier": "about"
       },
       {
@@ -10154,7 +10154,7 @@
         "slug": "nanobot-review",
         "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
         "url": "/power-local-llm/nanobot-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -10708,7 +10708,7 @@
         "slug": "handy-review",
         "title": "Handy Review: Free Offline Speech-to-Text Dictation App",
         "url": "/power-local-llm/handy-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -10718,6 +10718,14 @@
         "url": "/power-local-llm/parrot-review",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "argos-translate-review",
+        "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
+        "url": "/power-local-llm/argos-translate-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -10772,14 +10780,6 @@
         "slug": "kai-9000-review",
         "title": "Kai 9000 Review: Free Open-Source AI Assistant, Cloud or On-Device",
         "url": "/power-local-llm/kai-9000-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "khoj-ai-second-brain-review",
-        "title": "Khoj Review: Self-Hosted AI Second Brain, No Cloud Left",
-        "url": "/power-local-llm/khoj-ai-second-brain-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -12601,6 +12601,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "librechat-review-2026",
+        "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
+        "url": "/power-local-llm/librechat-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "onyx-review",
         "title": "Onyx Review: Self-Hosted Enterprise Search and RAG (Formerly Danswer)",
         "url": "/power-local-llm/onyx-review",
@@ -12622,18 +12630,10 @@
         "url": "/power-local-llm/blorple-review",
         "dateModified": "2026-12-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-knowledge-retrieval-compared",
-        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
-        "dateModified": "2026-11-20",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "Linkwarden": {
     "articles": [
@@ -13602,8 +13602,8 @@
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
-        "dateModified": "2026-11-13",
-        "tier": "mentioned"
+        "dateModified": "2026-12-12",
+        "tier": "about"
       },
       {
         "cluster": "power-local-llm",
@@ -15911,6 +15911,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "hiwaifu-review",
+        "title": "HiWaifu Review: Cloud AI Character Chat for Android, iPhone Status",
+        "url": "/power-local-llm/hiwaifu-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -15923,14 +15931,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "hiwaifu-review",
-        "title": "HiWaifu Review: Cloud AI Character Chat for iPhone and iPad",
-        "url": "/power-local-llm/hiwaifu-review",
-        "dateModified": "2026-11-03",
         "tier": "about"
       }
     ],
@@ -16510,9 +16510,9 @@
       {
         "cluster": "power-local-llm",
         "slug": "hiwaifu-review",
-        "title": "HiWaifu Review: Cloud AI Character Chat for iPhone and iPad",
+        "title": "HiWaifu Review: Cloud AI Character Chat for Android, iPhone Status",
         "url": "/power-local-llm/hiwaifu-review",
-        "dateModified": "2026-11-03",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -16601,6 +16601,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "argos-translate-review",
+        "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
+        "url": "/power-local-llm/argos-translate-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -16613,14 +16621,6 @@
         "title": "LibreTranslate Review: Free Self-Hosted Translation API and Web Interface",
         "url": "/power-local-llm/libretranslate-review",
         "dateModified": "2026-11-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "argos-translate-review",
-        "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
-        "url": "/power-local-llm/argos-translate-review",
-        "dateModified": "2026-11-13",
         "tier": "mentioned"
       }
     ],
@@ -17388,7 +17388,7 @@
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {

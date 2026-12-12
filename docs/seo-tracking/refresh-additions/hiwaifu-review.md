@@ -1,0 +1,457 @@
+
+## 2026-12-12 (vs origin/main)
+- HiWaifu Review: Cloud AI Character Chat for Android, iPhone Status
+- HiWaifu App Review 2026: Android, iPhone Status, Safety
+- HiWaifu is an AI roleplay and chat app with a community library of characters, available for Android on Google Play; its iPhone and iPad listing is no longer on the App Store. This review covers what the store listings and privacy notice document, what stays unclear, and how it compares with local a
+- HiWaifu (hi waifu) is a freemium AI character chat app on Google Play; the iPhone listing is gone. Login, price, safety, privacy and local alternatives.
+- HiWaifu review: a freemium AI character chat app for Android. iPhone listing status, features, pricing, age rating, privacy, open points and local roleplay alternatives.
+- People who compare AI character chat apps and want to know where HiWaifu can be installed, whether it is cloud or local, what it costs and what its privacy notice does and does not say.
+- **HiWaifu is a freemium, closed-source AI character chat app that is available for Android on Google Play, while its iPhone and iPad listing is no longer on the App Store.** It appears to be a cloud service, not a local one: neither the store listing nor the privacy notice says where the model runs.
+- It is worth trying if you want a large ready-made character library on an Android phone and accept a cloud app with ads and optional purchases. It is not a fit if you need offline use, on-device privacy or an iPhone app.
+- Thousands of community-made characters across anime, fantasy, romance, horror and everyday genres.
+- HiWaifu is a freemium app for chatting and roleplaying with AI characters; Google Play lists it under the publisher name TOKENIX, and its privacy notice names the Hong Kong company Language Power Media Limited.
+- Current Android version: 3.11.0, released 16 November 2026 per the [Google Play listing](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=en).
+- Price: free to download, with ads and in-app purchases of $1.99 to $129.99 per item on Google Play (US store, 12 December 2026).
+- Platform: Android 7.0 or later. The iPhone and iPad app is no longer listed on the App Store.
+- Age rating: Mature 17+ on Google Play in the US; the former App Store rating was 18+.
+- The iPhone and iPad version is not available on the App Store: the listing has returned no result since at least 3 November 2026, and on 12 December 2026 it was missing in 11 country stores. We found no official explanation. The Android app is listed on Google Play.
+- **HiWaifu is currently distributed for Android through Google Play.** The download is free, with ads and in-app purchases.
+- [HiWaifu: AI Roleplay & Chat on Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=en)
+- The official website answered our request with a bot check, so its content was not read. The former iPhone listing (ID 6447806780) no longer opens, so it is not linked.
+- **HiWaifu is a character chat and roleplay app that centers on a shared library of user-made AI characters.** The Google Play listing speaks of thousands of characters and replies laid out like a novel, with narration, quoted dialogue and, for adventure characters, a status panel with location, stam
+- Google Play shows TOKENIX as the publisher and links hiwaifu.com and its privacy notice, which names LANGUAGE POWER MEDIA LIMITED of Hong Kong. That company also published the former iPhone app, whose release history started in April 2023.
+- This review draws on the Google Play listing, the App Store listing as it read on 17 October 2026 and the privacy notice. PromptQuorum has not tested HiWaifu, so reply quality, speed and moderation are not rated here.
+- **The listed selling points are memory, world-building tools and a large character catalog.** Everything below comes from the developer\'s store descriptions.
+- **Voices and personas.** You can pick or record a character voice, switch your own persona between stories and set custom chat backgrounds.
+- **HiWaifu is free to download, with ads and in-app purchases.** On 12 December 2026, Google Play (US store) listed items from $1.99 to $129.99. In the former US App Store listing from 17 October 2026, the monthly plan cost $12.99 and the season pass $29.99, with a Premium+ tier, energy packs (200 fo
+- **The app is for adults.** Google Play rates it Mature 17+ in the US (18 in Germany and Brazil) and notes that users can interact. The former App Store listing rated it 18+ and flagged sexual content or nudity.
+- **The privacy notice is a general app notice.** It lists account data, social-login data, device and usage data and location data, names Google Cloud Platform and Firebase as providers, and lists advertising and analytics partners including a Pollfish survey SDK.
+- **The Google Play data safety section is declared by the developer.** It says data such as device IDs, app interactions, installed apps and precise location may be shared, and that name, email, photos and sexual orientation may be collected. Data is encrypted in transit and deletion can be requested
+- What the official website says, and whether a browser version exists: the site blocked our request.
+- Why the iPhone listing disappeared and whether it will return: we found no official statement.
+- **Not for iPhone or iPad users right now.** The App Store listing is gone.
+- **Not for anyone under 18.** Google Play rates it Mature 17+ (18 in some countries).
+- The app works with an account: the privacy notice mentions account data and Google Sign-In. Google Play links [hiwaifu.com](https://www.hiwaifu.com) as the website. Our request to that site hit a bot check, so we could not confirm a browser version or a web login page.
+- Yes, searches for "Hi Waifu" refer to HiWaifu. On Google Play the app is called "HiWaifu: AI Roleplay & Chat", with the package name com.hiwaifu.app. Check that name before installing look-alike apps.
+- Does HiWaifu run on Android, iPhone or Mac?
+- Android 7.0 or later, through Google Play. The iPhone and iPad listing, which also covered Apple-silicon Macs and visionOS, is no longer on the App Store.
+- Why does the app appear under different publisher names?
+- Google Play shows TOKENIX, while the privacy notice it links names LANGUAGE POWER MEDIA LIMITED of Hong Kong, the publisher of the former iPhone app. The listings do not explain the relationship.
+- Why can\'t I download HiWaifu on iPhone?
+- The App Store listing no longer returns the app, and we found no official explanation. Avoid unofficial IPA files from other sites, because their origin cannot be checked. Android users can get the app on Google Play.
+- Is HiWaifu down or shut down?
+- We found no shutdown notice. The Google Play listing is online and shows an update on 16 November 2026; what disappeared is the iPhone and iPad listing. PromptQuorum has not tested whether the servers respond. For current status, the Google Play listing points to the developer\'s [Reddit community](
+- Is HiWaifu free, and are messages unlimited?
+- The download is free, but it shows ads and sells items from $1.99 to $129.99 (Google Play US). Messages use an energy system; the former iPhone listing described unlimited message energy as a Premium feature. Check the in-app terms before paying.
+- It is an adult-rated cloud app with ads. Its Google Play data safety section says data including precise location and device IDs may be shared. Do not enter private or identifying details in chats, and review the app permissions.
+- Can others see my HiWaifu chats?
+- The privacy notice does not say who can read chats, how long chat text is kept or whether it trains models, and it does not describe end-to-end encryption. Treat chats as readable by the operator. It says ending your account leads to deactivation or deletion, though some data may be kept, for exampl
+- HiWaifu is a good fit on paper for adults who want a large character catalog with long-term memory, lorebooks and group chats on an Android phone.
+- [HiWaifu on Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=en) — version, update date, features, price range, age rating and data safety.
+- Apple App Store listing, ID 6447806780, as it read on 17 October 2026 (no longer online) — former iPhone version, prices and age rating.
+- [Exodus Privacy report for com.hiwaifu.app](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — tracker signatures and permissions found in version 3.9.2.
+- HiWaifu Rezension: KI-Charakter-Chat für Android, iPhone-Status
+- HiWaifu App Test 2026: Android, iPhone-Status, Sicherheit
+- HiWaifu ist eine KI-Rollenspiel- und Chat-App mit einer Community-Bibliothek von Charakteren, erhältlich für Android bei Google Play; der Eintrag für iPhone und iPad ist nicht mehr im App Store. Diese Rezension zeigt, was Store-Einträge und Datenschutzerklärung belegen, was offen bleibt und wie die 
+- HiWaifu (Hi Waifu) ist eine Freemium-KI-Charakter-Chat-App bei Google Play; der iPhone-Eintrag ist weg. Login, Preise, Sicherheit, lokale Alternativen.
+- HiWaifu Rezension: eine Freemium-KI-Charakter-Chat-App für Android. Status des iPhone-Eintrags, Funktionen, Preise, Altersfreigabe, Datenschutz und lokale Alternativen.
+- Menschen, die KI-Charakter-Chat-Apps vergleichen und wissen möchten, wo sich HiWaifu installieren lässt, ob es in der Cloud oder lokal läuft, was es kostet und was die Datenschutzerklärung aussagt und was nicht.
+- **HiWaifu ist eine Freemium-App mit geschlossenem Quellcode für Chats mit KI-Charakteren, die für Android bei Google Play erhältlich ist; der Eintrag für iPhone und iPad ist nicht mehr im App Store.** Sie scheint ein Cloud-Dienst zu sein, keine lokale Lösung: Weder Store-Eintrag noch Datenschutzerkl
+- Sie lohnt sich, wenn Sie eine große fertige Charakter-Bibliothek auf einem Android-Smartphone möchten und eine Cloud-App mit Werbung und optionalen Käufen akzeptieren. Nicht geeignet ist sie, wenn Sie Offline-Nutzung, Datenschutz auf dem Gerät oder eine iPhone-App brauchen.
+- Tausende Community-Charaktere aus Anime, Fantasy, Romance, Horror und Alltag.
+- HiWaifu ist eine Freemium-App für Chats und Rollenspiele mit KI-Charakteren; Google Play führt sie unter dem Anbieternamen TOKENIX, und die Datenschutzerklärung nennt die Hongkonger Firma Language Power Media Limited.
+- Aktuelle Android-Version: 3.11.0, zuletzt aktualisiert am 16. November 2026, laut [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=de).
+- Preis: kostenloser Download mit Werbung und In-App-Käufen von 2,09 € bis 144,99 € pro Artikel bei Google Play (Deutschland, Stand 12. Dezember 2026).
+- Plattform: Android 7.0 oder neuer. Die App für iPhone und iPad ist nicht mehr im App Store gelistet.
+- Altersfreigabe: USK ab 18 bei Google Play in Deutschland; im früheren App-Store-Eintrag galt ebenfalls 18.
+- Die Version für iPhone und iPad ist nicht im App Store erhältlich: Der Eintrag liefert seit mindestens dem 3. November 2026 kein Ergebnis, am 12. Dezember 2026 fehlte er in 11 Länderstores. Eine offizielle Erklärung haben wir nicht gefunden. Die Android-App ist bei Google Play gelistet.
+- **HiWaifu wird derzeit für Android über Google Play vertrieben.** Der Download ist kostenlos, mit Werbung und In-App-Käufen.
+- [HiWaifu: KI-Chat & Rollenspiel bei Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=de)
+- Die offizielle Website beantwortete unsere Anfrage mit einer Bot-Prüfung, ihr Inhalt wurde daher nicht gelesen. Der frühere iPhone-Eintrag (ID 6447806780) lässt sich nicht mehr öffnen und ist deshalb nicht verlinkt.
+- **HiWaifu ist eine Charakter-Chat- und Rollenspiel-App rund um eine gemeinsame Bibliothek von Nutzern erstellter KI-Charaktere.** Der Google-Play-Eintrag spricht von Tausenden Charakteren und Antworten, die wie ein Roman gesetzt sind, mit Erzähltext, wörtlicher Rede und bei Abenteuer-Charakteren ein
+- Google Play nennt TOKENIX als Anbieter und verlinkt hiwaifu.com samt Datenschutzerklärung, die LANGUAGE POWER MEDIA LIMITED aus Hongkong nennt. Diese Firma veröffentlichte auch die frühere iPhone-App, deren Versionshistorie im April 2023 begann.
+- Diese Rezension stützt sich auf den Google-Play-Eintrag, den App-Store-Eintrag im Stand vom 17. Oktober 2026 und die Datenschutzerklärung. PromptQuorum hat HiWaifu nicht getestet, daher werden Antwortqualität, Tempo und Moderation hier nicht bewertet.
+- **Die Verkaufsargumente der Einträge sind Gedächtnis, Werkzeuge zum Weltenbau und ein großer Charakterkatalog.** Alles Folgende stammt aus den Store-Beschreibungen des Entwicklers.
+- **Stimmen und Personas.** Sie können eine Charakterstimme wählen oder aufnehmen, Ihre eigene Persona von Geschichte zu Geschichte wechseln und eigene Chat-Hintergründe einstellen.
+- **HiWaifu lässt sich kostenlos laden, mit Werbung und In-App-Käufen.** Google Play (Deutschland) nennt am 12. Dezember 2026 Artikel von 2,09 € bis 144,99 €. Im früheren deutschen App-Store-Eintrag kostete das Monatsabo mit Stand 17. Oktober 2026 14,99 € und der Saisonpass 34,99 €, dazu kamen die Stu
+- **Die App richtet sich an Erwachsene.** Google Play stuft sie in Deutschland mit USK ab 18 ein (in den USA Mature 17+) und weist auf Chats hin. Der frühere App-Store-Eintrag stufte sie ab 18 ein und nannte sexuelle Inhalte oder Nacktheit.
+- **Die Datenschutzerklärung ist eine allgemeine App-Erklärung.** Sie nennt Kontodaten, Daten aus Social-Logins, Geräte-, Nutzungs- und Standortdaten, führt Google Cloud Platform und Firebase als Anbieter auf sowie Werbe- und Analysepartner, darunter ein Pollfish-Umfrage-SDK.
+- **Die Angaben zur Datensicherheit bei Google Play stammen vom Entwickler.** Demnach können unter anderem Geräte-IDs, App-Interaktionen, installierte Apps und der genaue Standort weitergegeben sowie Name, E-Mail-Adresse, Fotos und sexuelle Orientierung erhoben werden. Die Übertragung ist verschlüssel
+- Was die offizielle Website sagt und ob es eine Browser-Version gibt: Die Seite blockierte unsere Anfrage.
+- Warum der iPhone-Eintrag verschwunden ist und ob er zurückkehrt: Wir haben keine offizielle Aussage gefunden.
+- **Derzeit nicht für iPhone- oder iPad-Nutzer.** Der App-Store-Eintrag ist verschwunden.
+- **Nicht für Personen unter 18.** Google Play stuft die App in Deutschland ab 18 ein.
+- Die App arbeitet mit einem Konto: Die Datenschutzerklärung erwähnt Kontodaten und die Anmeldung über Google. Google Play verlinkt [hiwaifu.com](https://www.hiwaifu.com) als Website. Unsere Anfrage an diese Seite landete bei einer Bot-Prüfung, daher konnten wir weder eine Browser-Version noch eine Lo
+- Ja, die Suche nach „Hi Waifu“ meint HiWaifu. Bei Google Play heißt die App in Deutschland „HiWaifu: KI-Chat & Rollenspiel“ mit dem Paketnamen com.hiwaifu.app. Prüfen Sie diesen Namen, bevor Sie ähnlich aussehende Apps installieren.
+- Läuft HiWaifu auf Android, iPhone oder Mac?
+- Auf Android 7.0 oder neuer, über Google Play. Der Eintrag für iPhone und iPad, der auch Macs mit Apple-Chip und visionOS abdeckte, ist nicht mehr im App Store.
+- Warum erscheint die App unter verschiedenen Anbieternamen?
+- Google Play nennt TOKENIX, die dort verlinkte Datenschutzerklärung dagegen LANGUAGE POWER MEDIA LIMITED aus Hongkong, den Anbieter der früheren iPhone-App. Die Einträge erklären den Zusammenhang nicht.
+- Warum kann ich HiWaifu nicht auf dem iPhone laden?
+- Der App Store liefert die App nicht mehr, und wir haben keine offizielle Erklärung gefunden. Meiden Sie inoffizielle IPA-Dateien von anderen Seiten, weil sich ihre Herkunft nicht prüfen lässt. Android-Nutzer erhalten die App bei Google Play.
+- Ist HiWaifu ausgefallen oder eingestellt?
+- Eine Einstellungsmitteilung haben wir nicht gefunden. Der Google-Play-Eintrag ist online und zeigt ein Update vom 16. November 2026; verschwunden ist der Eintrag für iPhone und iPad. Ob die Server antworten, hat PromptQuorum nicht getestet. Zum aktuellen Stand verweist der Google-Play-Eintrag auf di
+- Ist HiWaifu kostenlos, und sind Nachrichten unbegrenzt?
+- Der Download ist kostenlos, die App zeigt aber Werbung und verkauft Artikel von 2,09 € bis 144,99 € (Google Play Deutschland, 12. Dezember 2026). Nachrichten verbrauchen Energie; im früheren iPhone-Eintrag war unbegrenzte Nachrichtenenergie eine Premium-Funktion. Prüfen Sie vor dem Kauf die Bedingun
+- Es ist eine Cloud-App für Erwachsene mit Werbung. Laut den Angaben zur Datensicherheit bei Google Play können unter anderem der genaue Standort und Geräte-IDs weitergegeben werden. Geben Sie in Chats keine privaten oder identifizierenden Daten ein und prüfen Sie die Berechtigungen.
+- Können andere meine HiWaifu-Chats sehen?
+- Die Datenschutzerklärung sagt nicht, wer Chats lesen kann, wie lange der Text gespeichert wird oder ob damit Modelle trainiert werden, und sie beschreibt keine Ende-zu-Ende-Verschlüsselung. Gehen Sie davon aus, dass der Betreiber mitlesen kann. Laut Erklärung führt die Kündigung des Kontos zur Deakt
+- HiWaifu passt auf dem Papier zu Erwachsenen, die auf einem Android-Smartphone einen großen Charakterkatalog mit Langzeitgedächtnis, Lorebooks und Gruppenchats wünschen.
+- [HiWaifu bei Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=de) — Version, Aktualisierungsdatum, Funktionen, Preisspanne, Altersfreigabe und Datensicherheit.
+- App-Store-Eintrag von Apple, ID 6447806780, Stand 17. Oktober 2026 (nicht mehr online) — frühere iPhone-Version, Preise und Altersfreigabe.
+- [Exodus-Privacy-Bericht zu com.hiwaifu.app](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — gefundene Tracker-Signaturen und Berechtigungen in Version 3.9.2.
+- Avis HiWaifu : chat de personnages IA sur Android, statut iPhone
+- Avis HiWaifu 2026 : Android, statut iPhone, sécurité
+- HiWaifu est une appli de jeu de rôle et de chat avec IA, dotée d\'une bibliothèque communautaire de personnages, disponible pour Android sur Google Play ; sa fiche iPhone et iPad n\'est plus sur l\'App Store. Cet avis présente ce que documentent les fiches et la politique de confidentialité, ce qui 
+- HiWaifu (hi waifu) est une appli freemium de chat avec personnages IA sur Google Play ; la fiche iPhone a disparu. Connexion, prix, sécurité, options.
+- Avis HiWaifu : appli Android freemium de chat avec personnages IA. Statut de la fiche iPhone, fonctions, prix, âge minimal, confidentialité et alternatives locales.
+- Les personnes qui comparent des applis de chat avec personnages IA et veulent savoir où installer HiWaifu, si elle tourne dans le cloud ou en local, combien elle coûte et ce que dit sa politique de confidentialité.
+- **HiWaifu est une appli freemium au code fermé de chat avec des personnages IA, disponible pour Android sur Google Play, tandis que sa fiche iPhone et iPad n\'est plus sur l\'App Store.** Il s\'agit apparemment d\'un service cloud, pas d\'une solution locale : ni la fiche ni la politique de confiden
+- Elle vaut l\'essai si vous voulez une grande bibliothèque de personnages prête à l\'emploi sur un téléphone Android et acceptez une appli cloud avec publicités et achats facultatifs. Elle ne convient pas pour un usage hors ligne, une confidentialité sur l\'appareil ou une appli iPhone.
+- Des milliers de personnages créés par la communauté : anime, fantasy, romance, horreur et vie quotidienne.
+- HiWaifu est une appli freemium de chat et de jeu de rôle avec des personnages IA ; Google Play l\'affiche sous le nom d\'éditeur TOKENIX, et sa politique de confidentialité désigne la société hongkongaise Language Power Media Limited.
+- Version Android actuelle : 3.11.0, mise à jour le 16 novembre 2026, d\'après la [fiche Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=fr).
+- Prix : téléchargement gratuit, avec publicités et achats intégrés de 2,09 € à 144,99 € par article sur Google Play (France, au 12 décembre 2026).
+- Plateforme : Android 7.0 ou version ultérieure. L\'appli iPhone et iPad n\'est plus répertoriée sur l\'App Store.
+- Ouverture : code fermé ; aucun dépôt public n\'a été trouvé.
+- Âge minimal : « Mature 17+ » sur Google Play aux États-Unis ; l\'ancienne fiche App Store indiquait 18+.
+- La version iPhone et iPad n\'est pas disponible sur l\'App Store : la fiche ne renvoie plus de résultat depuis au moins le 3 novembre 2026, et le 12 décembre 2026 elle manquait dans 11 boutiques nationales. Nous n\'avons trouvé aucune explication officielle. L\'appli Android est répertoriée sur Goog
+- **HiWaifu est actuellement distribuée pour Android via Google Play.** Le téléchargement est gratuit, avec publicités et achats intégrés.
+- [HiWaifu sur Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=fr)
+- Le site officiel a répondu à notre requête par une vérification anti-robot ; son contenu n\'a donc pas été lu. L\'ancienne fiche iPhone (ID 6447806780) ne s\'ouvre plus et n\'est pas liée.
+- **HiWaifu est une appli de chat et de jeu de rôle centrée sur une bibliothèque partagée de personnages IA créés par les utilisateurs.** La fiche Google Play évoque des milliers de personnages et des réponses mises en page comme un roman, avec narration, dialogues entre guillemets et, pour les person
+- Google Play affiche TOKENIX comme éditeur et renvoie vers hiwaifu.com et sa politique de confidentialité, qui désigne LANGUAGE POWER MEDIA LIMITED de Hong Kong. Cette société éditait aussi l\'ancienne appli iPhone, dont l\'historique commence en avril 2023.
+- Cet avis s\'appuie sur la fiche Google Play, la fiche App Store telle qu\'elle se lisait le 17 octobre 2026 et la politique de confidentialité. PromptQuorum n\'a pas testé HiWaifu ; la qualité des réponses, la vitesse et la modération ne sont donc pas notées ici.
+- **Les arguments mis en avant sont la mémoire, les outils de création d\'univers et un grand catalogue de personnages.** Tout ce qui suit provient des descriptions de boutique du développeur.
+- **Voix et personas.** Vous pouvez choisir ou enregistrer la voix d\'un personnage, changer de persona d\'une histoire à l\'autre et définir des arrière-plans de chat.
+- **HiWaifu se télécharge gratuitement, avec publicités et achats intégrés.** Au 12 décembre 2026, Google Play (France) affiche des articles de 2,09 € à 144,99 €. Sur l\'ancienne fiche App Store française, au 17 octobre 2026, l\'abonnement mensuel coûtait 14,99 € et le pass de saison 34,99 €, avec un 
+- **L\'appli est réservée aux adultes.** Google Play la classe « Mature 17+ » aux États-Unis (18 ans en Allemagne et au Brésil) et signale des interactions entre utilisateurs. L\'ancienne fiche App Store la classait 18+ et signalait des contenus sexuels ou de la nudité.
+- **La politique de confidentialité est générale.** Elle cite les données de compte, de connexion sociale, d\'appareil, d\'usage et de localisation, nomme Google Cloud Platform et Firebase comme prestataires, ainsi que des partenaires publicitaires et d\'analyse, dont un SDK de sondage Pollfish.
+- **La rubrique « Sécurité des données » de Google Play est déclarée par le développeur.** Selon elle, des données telles que les identifiants d\'appareil, les interactions, les applis installées et la position précise peuvent être partagées, et le nom, l\'e-mail, les photos et l\'orientation sexuelle
+- Usage hors ligne : aucun mode hors ligne n\'est indiqué.
+- Ce que dit le site officiel et s\'il existe une version navigateur : le site a bloqué notre requête.
+- Pourquoi la fiche iPhone a disparu et si elle reviendra : nous n\'avons trouvé aucune déclaration officielle.
+- **Pas pour les utilisateurs d\'iPhone ou d\'iPad pour l\'instant.** La fiche App Store a disparu.
+- **Pas pour les moins de 18 ans.** Google Play la classe « Mature 17+ » (18 ans dans certains pays).
+- L\'appli fonctionne avec un compte : la politique de confidentialité mentionne les données de compte et la connexion Google. Google Play indique [hiwaifu.com](https://www.hiwaifu.com) comme site web. Notre requête vers ce site a abouti à une vérification anti-robot ; nous n\'avons donc pu confirmer 
+- Oui, les recherches « Hi Waifu » désignent HiWaifu. Sur Google Play, l\'appli a pour nom de paquet com.hiwaifu.app. Vérifiez-le avant d\'installer des applis ressemblantes.
+- HiWaifu fonctionne-t-elle sur Android, iPhone ou Mac ?
+- Sur Android 7.0 ou ultérieur, via Google Play. La fiche iPhone et iPad, qui couvrait aussi les Mac à puce Apple et visionOS, n\'est plus sur l\'App Store.
+- Pourquoi l\'appli apparaît-elle sous des noms d\'éditeur différents ?
+- Google Play affiche TOKENIX, alors que la politique de confidentialité liée désigne LANGUAGE POWER MEDIA LIMITED de Hong Kong, éditeur de l\'ancienne appli iPhone. Les fiches n\'expliquent pas ce lien.
+- Pourquoi ne puis-je pas télécharger HiWaifu sur iPhone ?
+- L\'App Store ne propose plus l\'appli et nous n\'avons trouvé aucune explication officielle. Évitez les fichiers IPA non officiels d\'autres sites, dont l\'origine est invérifiable. Les utilisateurs Android la trouvent sur Google Play.
+- HiWaifu est-elle en panne ou fermée ?
+- Nous n\'avons trouvé aucune annonce de fermeture. La fiche Google Play est en ligne et affiche une mise à jour du 16 novembre 2026 ; c\'est la fiche iPhone et iPad qui a disparu. PromptQuorum n\'a pas testé si les serveurs répondent. Pour l\'état actuel, la fiche Google Play renvoie vers la [communa
+- HiWaifu est-elle gratuite et les messages sont-ils illimités ?
+- Le téléchargement est gratuit, mais l\'appli affiche des publicités et vend des articles de 2,09 € à 144,99 € (Google Play France, 12 décembre 2026). Les messages consomment de l\'énergie ; l\'ancienne fiche iPhone présentait l\'énergie illimitée comme une fonction Premium. Lisez les conditions avan
+- C\'est une appli cloud pour adultes avec publicités. La rubrique « Sécurité des données » de Google Play indique que des données, dont la position précise et les identifiants d\'appareil, peuvent être partagées. N\'écrivez rien de privé ou d\'identifiant dans les chats et vérifiez les autorisations.
+- D\'autres personnes peuvent-elles lire mes chats HiWaifu ?
+- La politique de confidentialité ne dit pas qui peut lire les chats, combien de temps le texte est conservé ni s\'il sert à entraîner des modèles, et ne décrit aucun chiffrement de bout en bout. Partez du principe que l\'exploitant peut les lire. Elle indique que la clôture du compte entraîne sa désa
+- Sur le papier, HiWaifu convient aux adultes qui veulent sur Android un grand catalogue de personnages avec mémoire longue, lorebooks et discussions de groupe.
+- [HiWaifu sur Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=fr) — version, date de mise à jour, fonctions, fourchette de prix, âge minimal et sécurité des données.
+- Fiche App Store d\'Apple, ID 6447806780, telle qu\'elle se lisait le 17 octobre 2026 (plus en ligne) — ancienne version iPhone, prix et âge minimal.
+- [Rapport Exodus Privacy pour com.hiwaifu.app](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — pisteurs et autorisations relevés dans la version 3.9.2.
+- HiWaifuレビュー:Android版のAIキャラチャットとiPhone版の現状
+- HiWaifuレビュー2026:Android版とiPhone
+- HiWaifuは、コミュニティ作成のキャラクターがそろうAIロールプレイ・チャットアプリで、Android版はGoogle Playで入手できます。iPhone・iPad版の掲載はApp Storeにもうありません。本レビューでは、ストア掲載情報とプライバシー通知で確認できること、不明な点、ローカル型やセルフホスト型のロールプレイツールとの違いをまとめます。
+- HiWaifu(Hi Waifu)はGoogle Playで配信中の基本無料AIキャラチャットアプリです。iPhone版の掲載は終了しています。ログイン、料金、安全性、代替手段を解説。
+- HiWaifuレビュー:Android向け基本無料AIキャラチャット。iPhone版の掲載状況、機能、料金、年齢制限、プライバシー、ローカルの代替手段。
+- AIキャラチャットアプリを比較し、HiWaifuをどこで入手できるか、クラウド型かローカル型か、料金とプライバシー通知の内容を知りたい人。
+- **HiWaifuは、ソース非公開で基本無料のAIキャラクターチャットアプリで、Android版はGoogle Playにあり、iPhone・iPad版の掲載はApp Storeから消えています。** ローカル型ではなくクラウドサービスとみられます。掲載情報にもプライバシー通知にも、モデルの実行場所は書かれていません。
+- Androidスマートフォンで大量の既製キャラクターを使いたく、広告と任意の課金があるクラウドアプリを受け入れられるなら試す価値があります。オフライン利用、端末内のプライバシー、iPhoneアプリが必要な場合は向きません。
+- アニメ、ファンタジー、ロマンス、ホラー、日常など、数千体のコミュニティ製キャラクター。
+- HiWaifuはAIキャラクターとチャットやロールプレイを楽しむ基本無料アプリで、Google Playでは発行元名がTOKENIX、プライバシー通知には香港のLanguage Power Media Limitedが記載されています。
+- 現行のAndroid版は3.11.0で、2026年11月16日に更新されています([Google Playの掲載ページ](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ja))。
+- 料金:ダウンロードは無料。広告があり、Google Play(日本)のアプリ内購入は2026年12月12日時点で1点￥280〜￥19,700です。
+- 対応:Android 7.0以降。iPhone・iPad版はApp Storeに掲載されていません。
+- 公開性:ソース非公開。公開リポジトリは見つかりませんでした。
+- 年齢区分:米国のGoogle Playでは「Mature 17+」、以前のApp Store掲載では18+でした。
+- iPhone・iPad版はApp Storeで入手できません。少なくとも2026年11月3日以降、掲載情報は取得できず、2026年12月12日には11の国別ストアで見つかりませんでした。公式の説明は確認できていません。Android版はGoogle Playに掲載されています。
+- **HiWaifuは現在、Android版がGoogle Playで配信されています。** ダウンロードは無料で、広告とアプリ内購入があります。
+- [Google PlayのHiWaifu](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ja)
+- 公式サイトは当方のアクセスにボット確認を返したため、内容は読んでいません。以前のiPhone版ページ(ID 6447806780)は開けないため、リンクしていません。
+- **HiWaifuは、ユーザーが作成したAIキャラクターの共有ライブラリを中心にしたチャット・ロールプレイアプリです。** Google Playの掲載情報では、数千体のキャラクター、地の文とかぎ括弧のせりふで小説のように組まれた返信、冒険系キャラの現在地・体力・クエスト進行を示すステータス欄が紹介されています。
+- Google Playでは発行元がTOKENIXと表示され、hiwaifu.comとプライバシー通知へのリンクがあります。通知には香港のLANGUAGE POWER MEDIA LIMITEDが記載されています。同社は以前のiPhone版も公開しており、その履歴は2023年4月に始まりました。
+- 本レビューは、Google Playの掲載情報、2026年10月17日時点のApp Store掲載情報、プライバシー通知に基づきます。PromptQuorumはHiWaifuを実機テストしていないため、返答の質、速度、モデレーションは評価していません。
+- **掲載情報の売りは、記憶、世界設定ツール、豊富なキャラクターです。** 以下はすべて開発元のストア説明文に基づきます。
+- **ボイスとペルソナ。** キャラの声を選ぶか録音でき、物語ごとに自分のペルソナを切り替え、チャット背景も設定できます。
+- **HiWaifuはダウンロード無料で、広告とアプリ内課金があります。** Google Play(日本)では2026年12月12日時点で1点￥280〜￥19,700です。2026年10月17日時点の以前の日本のApp Storeでは、月額プランが¥2,000、シーズンパスが¥4,500で、Premium+、エナジーパック(200個で¥300)、クリスタルやダイヤのパックもあり、Premiumは広告なしでメッセージエナジー無制限と説明されていました。
+- **大人向けのアプリです。** Google Playは米国で「Mature 17+」(ドイツとブラジルでは18歳以上)とし、ユーザー間の交流があると表示しています。以前のApp Store掲載は18+で、性的な内容やヌードの表示がありました。
+- **プライバシー通知はアプリ全般向けの内容です。** アカウント、ソーシャルログイン、端末、利用状況、位置情報を挙げ、委託先としてGoogle Cloud PlatformとFirebase、広告・分析の提携先としてPollfishのアンケートSDKなどを記載しています。
+- **Google Playの「データ セーフティ」は開発元の申告です。** 端末ID、アプリ操作、インストール済みアプリ、正確な位置情報などが共有される可能性があり、氏名、メールアドレス、写真、性的指向が収集される可能性があるとしています。通信は暗号化され、削除を依頼できます。PromptQuorumは通信内容を調べていません。別途、[Exodus Privacyのレポート](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/)(Android版3.9.2、2026年8月22日)では、30件のトラッカ
+- 公式サイトの記載内容とブラウザ版の有無:サイトが当方のアクセスを遮断しました。
+- iPhone版の掲載が消えた理由と再開の有無:公式発表は見つかりませんでした。
+- **現時点でiPhone・iPadユーザーには向きません。** App Storeの掲載がなくなっています。
+- **18歳未満の利用には向きません。** Google Playでは米国で「Mature 17+」、国によっては18歳以上です。
+- アカウントを使うアプリです。プライバシー通知にはアカウント情報とGoogleログインが記載されています。Google Playは[hiwaifu.com](https://www.hiwaifu.com)を公式サイトとして示しています。当方のアクセスはボット確認で止まったため、ブラウザ版やログインページは確認できませんでした。
+- はい。「Hi Waifu」の検索はHiWaifuを指します。Google Playでのパッケージ名はcom.hiwaifu.appです。似た名前のアプリを入れる前に確認してください。
+- HiWaifuはAndroid、iPhone、Macで動きますか?
+- Android 7.0以降で、Google Playから入手できます。AppleシリコンMacやvisionOSにも対応していたiPhone・iPad版の掲載は、App Storeにもうありません。
+- Google PlayはTOKENIXと表示しますが、リンク先のプライバシー通知には、以前のiPhone版の発行元である香港のLANGUAGE POWER MEDIA LIMITEDが記載されています。両者の関係は掲載情報では説明されていません。
+- iPhoneでHiWaifuをダウンロードできないのはなぜですか?
+- App Storeでは現在提供されておらず、公式の説明は見つかりません。出どころを確認できないため、他サイトの非公式IPAファイルは避けてください。Android版はGoogle Playで入手できます。
+- HiWaifuは停止やサービス終了をしたのですか?
+- 終了の告知は見つかりませんでした。Google Playのページは公開中で、2026年11月16日の更新が表示されています。消えたのはiPhone・iPad版の掲載です。サーバーが応答するかはPromptQuorumでは確認していません。最新の状況は、Google Playの掲載情報にある開発元の[Redditコミュニティ](https://www.reddit.com/r/Hi_Waifu_chatbot_app/)と[Discordサーバー](https://discord.gg/QtZfWvSyh4)で確認できます。
+- HiWaifuは無料ですか。メッセージは無制限ですか?
+- ダウンロードは無料ですが、広告があり、￥280〜￥19,700の課金アイテムがあります(日本のGoogle Play、2026年12月12日時点)。メッセージはエナジー制で、以前のiPhone版では無制限がPremium機能とされていました。支払う前にアプリ内の条件を確認してください。
+- 広告のある大人向けクラウドアプリです。Google Playのデータ セーフティでは、正確な位置情報や端末IDなどが共有される可能性があるとされています。個人を特定できる情報は入力せず、権限も確認してください。
+- プライバシー通知には、誰がチャットを読めるか、本文の保存期間、学習に使うかは書かれておらず、エンドツーエンド暗号化の説明もありません。運営側が読める前提で使ってください。通知によると、アカウントを解約すると停止または削除されますが、不正防止などの目的で一部のデータが保持される場合があります。
+- 記載上、HiWaifuはAndroidで長期記憶、ロアブック、グループチャットを備えた豊富なキャラクターを楽しみたい大人に向いています。
+- [Google PlayのHiWaifu](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ja) — バージョン、更新日、機能、価格帯、年齢区分、データ セーフティ。
+- AppleのApp Store掲載情報(ID 6447806780、2026年10月17日時点、現在は非公開) — 以前のiPhone版、価格、年齢区分。
+- [com.hiwaifu.appのExodus Privacyレポート](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — バージョン3.9.2で検出されたトラッカーと権限。
+- HiWaifu评测：Android版AI角色聊天与iPhone版现状
+- HiWaifu评测2026：安卓版、iPhone版现状与安全
+- HiWaifu是一款带社区角色库的AI角色扮演与聊天应用，Android版可在Google Play下载；iPhone和iPad版页面已不在App Store。本评测说明商店页面和隐私声明记载了什么、哪些仍不清楚，以及它与本地和自托管角色扮演工具的区别。
+- HiWaifu（Hi Waifu）是Google Play上的免费增值AI角色聊天应用，iPhone版页面已从App Store消失。本文介绍登录、价格、安全、隐私以及本地角色扮演的替代方案。
+- HiWaifu评测：Android端免费增值AI角色聊天应用。iPhone版现状、功能、价格、年龄分级、隐私与本地替代方案。
+- 比较AI角色聊天应用、想了解HiWaifu在哪里安装、是云端还是本地、费用如何以及隐私声明写了什么的用户。
+- **HiWaifu是一款闭源的免费增值AI角色聊天应用，Android版可在Google Play获取，而iPhone和iPad版页面已不在App Store。** 它看起来是云服务而非本地应用：商店页面和隐私声明都没有说明模型在哪里运行。
+- 如果你想在Android手机上使用大量现成角色，并接受带广告和可选内购的云端应用，可以试用。如果需要离线使用、数据留在设备上或iPhone应用，则不适合。
+- 数千个社区创建的角色，涵盖动漫、奇幻、恋爱、恐怖和日常题材。
+- HiWaifu是一款与AI角色聊天和角色扮演的免费增值应用；Google Play显示的发行者名称是TOKENIX，其隐私声明写明的是香港公司Language Power Media Limited。
+- 当前Android版本：3.11.0，2026年11月16日更新，见[Google Play页面](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=zh_CN)。
+- 价格：免费下载，含广告；Google Play（美国区）应用内购买单项$1.99至$129.99（2026年12月12日）。
+- 平台：Android 7.0及以上。iPhone和iPad版已不在App Store上架。
+- 年龄分级：美国Google Play为“Mature 17+”；此前App Store页面为18+。
+- iPhone和iPad版目前无法从App Store获取：至少自2026年11月3日起，该页面查询不到结果，2026年12月12日在11个国家和地区的商店中均未找到。我们没有找到官方说明。Android版在Google Play上架。
+- **HiWaifu目前通过Google Play提供Android版。** 免费下载，含广告和应用内购买。
+- [Google Play上的HiWaifu](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=zh_CN)
+- 官方网站对我们的访问返回了机器人验证，因此未读取其内容。此前的iPhone页面（ID 6447806780）已无法打开，故不提供链接。
+- **HiWaifu是以用户创作的共享AI角色库为中心的聊天与角色扮演应用。** Google Play页面称有数千个角色，回复像小说一样排版，包含旁白和引号对白；冒险类角色还可显示位置、体力和任务进度状态栏。
+- Google Play将TOKENIX列为发行者，并链接到hiwaifu.com及其隐私声明，声明中写明香港的LANGUAGE POWER MEDIA LIMITED。该公司此前也发行iPhone版，版本记录始于2023年4月。
+- 本评测依据Google Play页面、2026年10月17日时的App Store页面和隐私声明。PromptQuorum未实测HiWaifu，因此这里不评价回复质量、速度和内容审核。
+- **页面主打记忆功能、世界观构建工具和庞大的角色库。** 以下内容均来自开发者的商店说明。
+- **语音与人设。** 可选择或录制角色语音，在不同故事间切换自己的人设，并设置聊天背景。
+- **HiWaifu可免费下载，含广告和应用内购买。** Google Play（美国区）单项价格为$1.99至$129.99。此前美国App Store页面在2026年10月17日显示：月度订阅$12.99、赛季通行证$29.99，另有Premium+、能量包（200个$1.99）及水晶和钻石礼包；页面称Premium去除广告并提供无限消息能量。
+- **该应用面向成年人。** Google Play在美国将其评为“Mature 17+”（德国和巴西为18岁），并注明用户可互动。此前App Store页面评级为18+，并标注色情内容或裸露。
+- **隐私声明是通用的应用声明。** 列出账户、社交登录、设备、使用和位置数据，写明服务商为Google Cloud Platform和Firebase，并列出广告与分析合作方，包括Pollfish问卷SDK。
+- **Google Play的数据安全信息由开发者自行申报。** 其中称设备ID、应用操作、已安装应用和精确位置等数据可能被共享，姓名、邮箱、照片和性取向可能被收集；传输过程加密，可申请删除数据。PromptQuorum未检查网络流量。另外，[Exodus Privacy报告](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/)对Android 3.9.2版（2026年8月22日）的静态分析发现了30个跟踪器的代码特征和56项权限，包括摄像头和录音。该结果并不证明任何跟踪器实际运行过。
+- 官方网站写了什么、是否有网页版：网站拦截了我们的访问。
+- iPhone版页面为何消失、是否会恢复：未找到官方声明。
+- **目前不适合iPhone或iPad用户。** App Store页面已消失。
+- **未满18岁者不适用。** Google Play在美国评为“Mature 17+”，部分国家为18岁。
+- 该应用需要账户：隐私声明提到账户数据和Google登录。Google Play将[hiwaifu.com](https://www.hiwaifu.com)列为网站。我们访问时遇到机器人验证，因此无法确认网页版或网页登录页面。
+- 是的，搜索“Hi Waifu”指的就是HiWaifu。它在Google Play上的包名是com.hiwaifu.app。安装名称相近的应用前请核对。
+- HiWaifu能在Android、iPhone或Mac上运行吗？
+- 支持Android 7.0及以上，通过Google Play安装。此前同时覆盖Apple芯片Mac和visionOS的iPhone和iPad版页面，已不在App Store。
+- Google Play显示TOKENIX，而所链接的隐私声明写的是香港LANGUAGE POWER MEDIA LIMITED，即此前iPhone版的发行者。页面没有说明两者关系。
+- App Store已不再提供该应用，我们也没有找到官方说明。其他网站的非官方IPA文件来源无法核实，请避免安装。Android用户可在Google Play获取。
+- 我们没有找到停运公告。Google Play页面在线，显示2026年11月16日有更新；消失的是iPhone和iPad版页面。PromptQuorum未测试服务器是否正常响应。如需了解当前状态，可查看Google Play页面列出的开发者[Reddit社区](https://www.reddit.com/r/Hi_Waifu_chatbot_app/)和[Discord服务器](https://discord.gg/QtZfWvSyh4)。
+- 下载免费，但有广告，并出售$1.99至$129.99的项目（美国Google Play）。消息消耗能量；此前iPhone页面将无限能量列为Premium功能。付费前请查看应用内条款。
+- 它是一款带广告的成人向云端应用。Google Play数据安全信息显示，精确位置和设备ID等数据可能被共享。请勿在聊天中输入隐私或可识别身份的信息，并检查应用权限。
+- 隐私声明没有说明谁能读取聊天、文本保存多久、是否用于训练模型，也没有描述端到端加密。请按运营方可以读取来对待。声明称注销账户后账户会被停用或删除，但部分数据可能出于防欺诈等原因保留。
+- 从页面描述看，HiWaifu适合想在Android手机上使用大量角色，并看重长期记忆、Lorebook和群聊的成年人。
+- [Google Play上的HiWaifu](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=zh_CN) — 版本、更新日期、功能、价格区间、年龄分级和数据安全。
+- Apple App Store页面（ID 6447806780，2026年10月17日时的内容，现已下线） — 此前的iPhone版、价格和年龄分级。
+- [com.hiwaifu.app的Exodus Privacy报告](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — 3.9.2版中发现的跟踪器和权限。
+- Reseña de HiWaifu: chat con personajes IA en Android y estado en iPhone
+- Hi Waifu 2026: qué es, seguridad, Android y iPhone
+- HiWaifu (Hi Waifu) es una app de rol y chat con IA, con una biblioteca comunitaria de personajes, disponible para Android en Google Play; su ficha para iPhone y iPad ya no está en la App Store. Esta reseña explica qué documentan las fichas y el aviso de privacidad, qué queda sin aclarar y cómo se co
+- Hi Waifu (HiWaifu) es una app freemium de chat con personajes de IA en Google Play; la ficha de iPhone ya no está. Seguridad, precio y alternativas.
+- Reseña de HiWaifu: app Android freemium de chat con personajes de IA. Estado en iPhone, funciones, precios, edad mínima, privacidad y alternativas locales.
+- Personas que comparan apps de chat con personajes de IA y quieren saber dónde se puede instalar HiWaifu, si funciona en la nube o en local, cuánto cuesta y qué dice su aviso de privacidad.
+- **HiWaifu (Hi Waifu) es una app freemium de código cerrado para chatear con personajes de IA, disponible para Android en Google Play, mientras que su ficha para iPhone y iPad ya no está en la App Store.** Parece un servicio en la nube, no local: ni la ficha ni el aviso de privacidad indican dónde se
+- Vale la pena si quieres una gran biblioteca de personajes lista para usar en un móvil Android y aceptas una app en la nube con anuncios y compras opcionales. No sirve si necesitas uso sin conexión, privacidad en el dispositivo o una app para iPhone.
+- Miles de personajes creados por la comunidad: anime, fantasía, romance, terror y vida cotidiana.
+- HiWaifu es una app freemium para chatear y hacer rol con personajes de IA; Google Play la muestra con el nombre de editor TOKENIX y su aviso de privacidad nombra a la empresa de Hong Kong Language Power Media Limited.
+- Versión actual para Android: 3.11.0, actualizada el 16 de noviembre de 2026, según la [ficha de Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=es).
+- Precio: descarga gratuita, con anuncios y compras dentro de la app de 2,09 € a 144,99 € por artículo en Google Play (España, a 12 de diciembre de 2026).
+- Plataforma: Android 7.0 o posterior. La app para iPhone y iPad ya no figura en la App Store.
+- Apertura: código cerrado; no se encontró repositorio público.
+- Edad mínima: «Mature 17+» en Google Play en EE. UU.; la antigua ficha de la App Store marcaba 18+.
+- La versión para iPhone y iPad no está disponible en la App Store: la ficha no devuelve resultados desde al menos el 3 de noviembre de 2026, y el 12 de diciembre de 2026 faltaba en 11 tiendas nacionales. No hemos encontrado una explicación oficial. La app de Android figura en Google Play.
+- **HiWaifu se distribuye actualmente para Android a través de Google Play.** La descarga es gratuita, con anuncios y compras dentro de la app.
+- [HiWaifu en Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=es)
+- El sitio oficial respondió a nuestra petición con una comprobación antibots, por lo que no se leyó su contenido. La antigua ficha de iPhone (ID 6447806780) ya no se abre y no se enlaza.
+- **HiWaifu es una app de chat y rol centrada en una biblioteca compartida de personajes de IA creados por usuarios.** La ficha de Google Play habla de miles de personajes y respuestas maquetadas como una novela, con narración, diálogos entre comillas y, en los personajes de aventura, un panel de esta
+- Google Play muestra a TOKENIX como editor y enlaza hiwaifu.com y su aviso de privacidad, que nombra a LANGUAGE POWER MEDIA LIMITED, de Hong Kong. Esa empresa publicaba también la antigua app de iPhone, cuyo historial empezó en abril de 2023.
+- Esta reseña se basa en la ficha de Google Play, la ficha de la App Store tal como estaba el 17 de octubre de 2026 y el aviso de privacidad. PromptQuorum no ha probado HiWaifu, así que aquí no se valoran la calidad de las respuestas, la velocidad ni la moderación.
+- **Los puntos destacados son la memoria, las herramientas para crear mundos y un gran catálogo de personajes.** Todo lo siguiente procede de las descripciones de tienda del desarrollador.
+- **Voces y personas.** Puedes elegir o grabar la voz de un personaje, cambiar tu propia persona entre historias y poner fondos de chat personalizados.
+- **HiWaifu se descarga gratis, con anuncios y compras dentro de la app.** A 12 de diciembre de 2026, Google Play (España) muestra artículos de 2,09 € a 144,99 €. En la antigua ficha de la App Store de España, a 17 de octubre de 2026, el plan mensual costaba 14,99 € y el pase de temporada 34,99 €, con
+- **La app es para adultos.** Google Play la clasifica «Mature 17+» en EE. UU. (18 en Alemania y Brasil) y avisa de que los usuarios interactúan. La antigua ficha de la App Store la marcaba 18+ y señalaba contenido sexual o desnudos.
+- **El aviso de privacidad es genérico para la app.** Enumera datos de cuenta, de inicio de sesión social, del dispositivo, de uso y de ubicación, nombra a Google Cloud Platform y Firebase como proveedores y a socios de publicidad y analítica, entre ellos un SDK de encuestas de Pollfish.
+- **La sección de seguridad de los datos de Google Play la declara el desarrollador.** Según ella, datos como identificadores del dispositivo, interacciones, apps instaladas y ubicación precisa pueden compartirse, y pueden recogerse nombre, correo, fotos y orientación sexual. Los datos se cifran en tr
+- Qué dice el sitio oficial y si hay versión para navegador: el sitio bloqueó nuestra petición.
+- Por qué desapareció la ficha de iPhone y si volverá: no hemos encontrado ninguna declaración oficial.
+- **Por ahora no es para usuarios de iPhone o iPad.** La ficha de la App Store ha desaparecido.
+- **No es para menores de 18.** Google Play la clasifica «Mature 17+» (18 en algunos países).
+- La app funciona con cuenta: el aviso de privacidad menciona datos de cuenta y el inicio de sesión con Google. Google Play indica [hiwaifu.com](https://www.hiwaifu.com) como sitio web. Nuestra petición a ese sitio topó con una comprobación antibots, así que no pudimos confirmar una versión para naveg
+- Sí, las búsquedas de «Hi Waifu» se refieren a HiWaifu. En Google Play su nombre de paquete es com.hiwaifu.app. Compruébalo antes de instalar apps parecidas.
+- ¿Funciona HiWaifu en Android, iPhone o Mac?
+- En Android 7.0 o posterior, a través de Google Play. La ficha de iPhone y iPad, que también cubría los Mac con chip de Apple y visionOS, ya no está en la App Store.
+- ¿Por qué la app aparece con nombres de editor distintos?
+- Google Play muestra TOKENIX, pero el aviso de privacidad enlazado nombra a LANGUAGE POWER MEDIA LIMITED, de Hong Kong, editor de la antigua app de iPhone. Las fichas no explican la relación.
+- ¿Por qué no puedo descargar Hi Waifu en iPhone?
+- La App Store ya no ofrece la app y no hemos encontrado una explicación oficial. Evita archivos IPA no oficiales de otras webs, porque no se puede comprobar su origen. En Android se puede obtener en Google Play.
+- ¿Se ha caído o ha cerrado HiWaifu?
+- No hemos encontrado ningún aviso de cierre. La ficha de Google Play está en línea y muestra una actualización del 16 de noviembre de 2026; lo que desapareció es la ficha de iPhone y iPad. PromptQuorum no ha comprobado si los servidores responden. Para saber el estado actual, la ficha de Google Play 
+- ¿Es gratis Hi Waifu y tiene mensajes ilimitados?
+- La descarga es gratuita, pero muestra anuncios y vende artículos de 2,09 € a 144,99 € (Google Play de España, 12 de diciembre de 2026). Los mensajes gastan energía; la antigua ficha de iPhone presentaba la energía ilimitada como función Premium. Revisa las condiciones en la app antes de pagar.
+- ¿Es seguro Hi Waifu o es peligroso?
+- Es una app en la nube para adultos, con anuncios. La sección de seguridad de los datos de Google Play indica que pueden compartirse datos como la ubicación precisa y los identificadores del dispositivo. No escribas datos privados o identificativos en los chats y revisa los permisos.
+- ¿Pueden ver mis conversaciones en Hi Waifu?
+- El aviso de privacidad no dice quién puede leer los chats, cuánto tiempo se guarda el texto ni si se usa para entrenar modelos, y no describe cifrado de extremo a extremo. Da por hecho que el operador puede leerlos. Indica que al cerrar la cuenta se desactiva o elimina, aunque algunos datos pueden c
+- Sobre el papel, HiWaifu encaja con adultos que quieren en Android un gran catálogo de personajes con memoria a largo plazo, lorebooks y chats grupales.
+- [HiWaifu en Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=es) — versión, fecha de actualización, funciones, rango de precios, edad mínima y seguridad de los datos.
+- Ficha de la App Store de Apple, ID 6447806780, tal como estaba el 17 de octubre de 2026 (ya no está en línea) — antigua versión para iPhone, precios y edad mínima.
+- [Informe de Exodus Privacy sobre com.hiwaifu.app](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — rastreadores y permisos detectados en la versión 3.9.2.
+- Análise do HiWaifu: chat de IA no Android e a situação no iPhone
+- Análise do HiWaifu 2026: Android, iPhone e segurança
+- O HiWaifu é um app de roleplay e chat com IA, com uma biblioteca de personagens da comunidade, disponível para Android no Google Play; a página para iPhone e iPad não está mais na App Store. Esta análise mostra o que as páginas das lojas e o aviso de privacidade documentam, o que continua incerto e 
+- HiWaifu (Hi Waifu) é um app freemium de chat com personagens de IA no Google Play; a página do iPhone saiu do ar. Login, preço, segurança e opções.
+- Análise do HiWaifu: app Android freemium de chat com personagens de IA. Situação no iPhone, recursos, preços, faixa etária, privacidade e alternativas locais.
+- Pessoas que comparam apps de chat com personagens de IA e querem saber onde instalar o HiWaifu, se ele roda na nuvem ou localmente, quanto custa e o que o aviso de privacidade diz e não diz.
+- **O HiWaifu é um app freemium de código fechado para conversar com personagens de IA, disponível para Android no Google Play, enquanto a página para iPhone e iPad não está mais na App Store.** Parece ser um serviço na nuvem, não local: nem a página da loja nem o aviso de privacidade informam onde o 
+- Vale testar se você quer uma grande biblioteca de personagens pronta em um celular Android e aceita um app na nuvem com anúncios e compras opcionais. Não serve se você precisa de uso offline, privacidade no aparelho ou um app para iPhone.
+- Milhares de personagens criados pela comunidade: anime, fantasia, romance, terror e cotidiano.
+- O HiWaifu é um app freemium de chat e roleplay com personagens de IA; o Google Play o mostra com o nome de editor TOKENIX, e o aviso de privacidade cita a empresa de Hong Kong Language Power Media Limited.
+- Versão atual para Android: 3.11.0, atualizada em 16 de novembro de 2026, segundo a [página no Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=pt_BR).
+- Preço: download gratuito, com anúncios e compras no app de R$ 4,99 a R$ 659,99 por item no Google Play (Brasil, em 12 de dezembro de 2026).
+- Plataforma: Android 7.0 ou posterior. O app para iPhone e iPad não aparece mais na App Store.
+- Faixa etária: 18 anos no Google Play do Brasil; a antiga página da App Store também indicava 18+.
+- A versão para iPhone e iPad não está disponível na App Store: a página não retorna resultado desde pelo menos 3 de novembro de 2026, e em 12 de dezembro de 2026 ela faltava em 11 lojas nacionais. Não encontramos explicação oficial. O app para Android está listado no Google Play.
+- **O HiWaifu é distribuído atualmente para Android pelo Google Play.** O download é gratuito, com anúncios e compras no app.
+- [HiWaifu no Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=pt_BR)
+- O site oficial respondeu ao nosso pedido com uma verificação contra robôs, por isso seu conteúdo não foi lido. A antiga página do iPhone (ID 6447806780) não abre mais e não é linkada.
+- **O HiWaifu é um app de chat e roleplay centrado em uma biblioteca compartilhada de personagens de IA criados por usuários.** A página no Google Play fala em milhares de personagens e respostas organizadas como um romance, com narração, diálogos entre aspas e, em personagens de aventura, um painel d
+- O Google Play mostra a TOKENIX como editora e traz links para hiwaifu.com e para o aviso de privacidade, que cita a LANGUAGE POWER MEDIA LIMITED, de Hong Kong. Essa empresa também publicava o antigo app para iPhone, cujo histórico começou em abril de 2023.
+- Esta análise se baseia na página do Google Play, na página da App Store como estava em 17 de outubro de 2026 e no aviso de privacidade. A PromptQuorum não testou o HiWaifu, portanto qualidade das respostas, velocidade e moderação não são avaliadas aqui.
+- **Os destaques anunciados são memória, ferramentas de criação de mundos e um grande catálogo de personagens.** Tudo a seguir vem das descrições de loja do desenvolvedor.
+- **Vozes e personas.** Você pode escolher ou gravar a voz de um personagem, trocar sua própria persona entre histórias e definir fundos de chat.
+- **O HiWaifu pode ser baixado de graça, com anúncios e compras no app.** Em 12 de dezembro de 2026, o Google Play (Brasil) mostra itens de R$ 4,99 a R$ 659,99. Na antiga página da App Store brasileira, em 17 de outubro de 2026, o plano mensal custava R$ 39,90 e o passe de temporada R$ 49,90, com um n
+- **O app é para adultos.** O Google Play o classifica como 18 anos no Brasil (Mature 17+ nos EUA) e informa que os usuários interagem. A antiga página da App Store indicava 18+ e sinalizava conteúdo sexual ou nudez.
+- **O aviso de privacidade é genérico.** Ele lista dados de conta, de login social, do aparelho, de uso e de localização, cita Google Cloud Platform e Firebase como provedores e parceiros de publicidade e análise, entre eles um SDK de pesquisas da Pollfish.
+- **A seção de segurança dos dados do Google Play é declarada pelo desenvolvedor.** Segundo ela, dados como identificadores do aparelho, interações, apps instalados e localização precisa podem ser compartilhados, e nome, e-mail, fotos e orientação sexual podem ser coletados. Os dados são criptografado
+- Uso offline: nenhum modo offline é informado.
+- O que diz o site oficial e se há versão para navegador: o site bloqueou nosso pedido.
+- Por que a página do iPhone sumiu e se vai voltar: não encontramos declaração oficial.
+- **Por enquanto, não é para usuários de iPhone ou iPad.** A página na App Store sumiu.
+- **Não é para menores de 18 anos.** No Brasil, o Google Play o classifica como 18 anos.
+- Há login, site ou versão web do HiWaifu?
+- O app funciona com conta: o aviso de privacidade menciona dados de conta e login com Google. O Google Play indica [hiwaifu.com](https://www.hiwaifu.com) como site. Nosso pedido a esse site caiu em uma verificação contra robôs, então não conseguimos confirmar uma versão para navegador nem uma página 
+- "Hi Waifu" é o mesmo app que o HiWaifu?
+- Sim, buscas por "Hi Waifu" se referem ao HiWaifu. No Google Play, o nome de pacote é com.hiwaifu.app. Confira antes de instalar apps parecidos.
+- O HiWaifu funciona no Android, no iPhone ou no Mac?
+- No Android 7.0 ou posterior, pelo Google Play. A página de iPhone e iPad, que também incluía Macs com chip Apple e visionOS, não está mais na App Store.
+- Por que o app aparece com nomes de editor diferentes?
+- O Google Play mostra TOKENIX, mas o aviso de privacidade linkado cita a LANGUAGE POWER MEDIA LIMITED, de Hong Kong, editora do antigo app para iPhone. As páginas não explicam a relação.
+- Por que não consigo baixar o HiWaifu no iPhone?
+- A App Store não oferece mais o app e não encontramos explicação oficial. Evite arquivos IPA não oficiais de outros sites, pois a origem não pode ser verificada. No Android, o app está no Google Play.
+- O HiWaifu caiu, fechou ou saiu da Play Store?
+- Não encontramos aviso de encerramento. A página no Google Play está no ar e mostra atualização em 16 de novembro de 2026; o que sumiu foi a página de iPhone e iPad. A PromptQuorum não testou se os servidores respondem. Para o status atual, a página do Google Play indica a [comunidade no Reddit](http
+- O HiWaifu é grátis e as mensagens são ilimitadas?
+- O download é grátis, mas há anúncios e itens à venda de R$ 4,99 a R$ 659,99 (Google Play do Brasil, 12 de dezembro de 2026). As mensagens usam energia; a antiga página do iPhone apresentava energia ilimitada como recurso Premium. Leia os termos no app antes de pagar.
+- É um app na nuvem para adultos, com anúncios. A seção de segurança dos dados do Google Play diz que dados como localização precisa e identificadores do aparelho podem ser compartilhados. Não escreva informações privadas ou que identifiquem você nos chats e revise as permissões.
+- Outras pessoas podem ver meus chats no HiWaifu?
+- O aviso de privacidade não diz quem pode ler os chats, por quanto tempo o texto é guardado nem se ele treina modelos, e não descreve criptografia de ponta a ponta. Parta do princípio de que o operador pode lê-los. Ele diz que o encerramento da conta leva à desativação ou exclusão, mas alguns dados p
+- No papel, o HiWaifu serve para adultos que querem no Android um grande catálogo de personagens com memória de longo prazo, lorebooks e chats em grupo.
+- [HiWaifu no Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=pt_BR) — versão, data de atualização, recursos, faixa de preços, classificação e segurança dos dados.
+- Página da App Store da Apple, ID 6447806780, como estava em 17 de outubro de 2026 (fora do ar) — antiga versão para iPhone, preços e classificação.
+- [Relatório do Exodus Privacy sobre com.hiwaifu.app](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — rastreadores e permissões encontrados na versão 3.9.2.
+- مراجعة HiWaifu: دردشة شخصيات AI على أندرويد ووضع نسخة آيفون
+- مراجعة HiWaifu 2026: أندرويد ووضع آيفون والأمان
+- HiWaifu تطبيق لعب أدوار ودردشة بالذكاء الاصطناعي مع مكتبة شخصيات من المجتمع، ومتاح لنظام Android على Google Play؛ أما صفحته لأجهزة iPhone وiPad فلم تعد موجودة في App Store. تعرض هذه المراجعة ما توثقه صفحات المتاجر وإشعار الخصوصية، وما يبقى غير واضح، وكيف يقارن بأدوات لعب الأدوار المحلية والمستضافة ذ
+- HiWaifu (Hi Waifu) تطبيق دردشة شخصيات بالذكاء الاصطناعي بنموذج freemium على Google Play، ونسخة آيفون لم تعد متاحة. الدخول والسعر والأمان والبدائل.
+- مراجعة HiWaifu: تطبيق أندرويد لدردشة الشخصيات بالذكاء الاصطناعي. وضع نسخة آيفون والميزات والأسعار والفئة العمرية والخصوصية والبدائل المحلية.
+- من يقارنون تطبيقات دردشة الشخصيات ويريدون معرفة أين يمكن تثبيت HiWaifu، وهل هو سحابي أم محلي، وكم يكلف، وما الذي يقوله إشعار الخصوصية.
+- **HiWaifu تطبيق مغلق المصدر بنموذج freemium للدردشة مع شخصيات الذكاء الاصطناعي، متاح لنظام Android على Google Play، بينما لم تعد صفحته لأجهزة iPhone وiPad في App Store.** ويبدو أنه خدمة سحابية لا محلية: لا صفحة المتجر ولا إشعار الخصوصية يذكران أين يعمل النموذج.
+- يستحق التجربة إذا أردت مكتبة كبيرة من الشخصيات الجاهزة على هاتف Android وقبلت تطبيقًا سحابيًا فيه إعلانات ومشتريات اختيارية. ولا يناسبك إذا احتجت إلى العمل دون إنترنت أو خصوصية على الجهاز أو تطبيق لآيفون.
+- آلاف الشخصيات من صنع المجتمع في الأنمي والخيال والرومانسية والرعب والحياة اليومية.
+- HiWaifu تطبيق freemium للدردشة ولعب الأدوار مع شخصيات الذكاء الاصطناعي؛ يعرضه Google Play باسم الناشر TOKENIX، ويذكر إشعار الخصوصية شركة Language Power Media Limited في هونغ كونغ.
+- إصدار Android الحالي: 3.11.0، وحُدّث في 16 نوفمبر 2026 وفق [صفحة Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ar).
+- السعر: التنزيل مجاني، مع إعلانات ومشتريات داخل التطبيق من $1.99 إلى $129.99 للعنصر على Google Play (متجر الولايات المتحدة).
+- المنصة: Android 7.0 أو أحدث. تطبيق iPhone وiPad لم يعد مدرجًا في App Store.
+- الانفتاح: مغلق المصدر، ولم يُعثر على مستودع عام.
+- الفئة العمرية: «Mature 17+» على Google Play في الولايات المتحدة؛ وكانت صفحة App Store السابقة 18+.
+- نسخة iPhone وiPad غير متاحة في App Store: لا تُظهر الصفحة نتيجة منذ 3 نوفمبر 2026 على الأقل، وفي 12 ديسمبر 2026 لم تكن موجودة في 11 متجرًا وطنيًا. لم نعثر على تفسير رسمي. تطبيق Android مدرج على Google Play.
+- **يوزَّع HiWaifu حاليًا لنظام Android عبر Google Play.** التنزيل مجاني مع إعلانات ومشتريات داخل التطبيق.
+- [HiWaifu على Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ar)
+- ردّ الموقع الرسمي على طلبنا بفحص مضاد للروبوتات، لذا لم نقرأ محتواه. صفحة iPhone السابقة (المعرّف 6447806780) لم تعد تفتح، ولذلك لا نضع رابطًا لها.
+- **HiWaifu تطبيق دردشة ولعب أدوار يقوم على مكتبة مشتركة من شخصيات ينشئها المستخدمون.** تتحدث صفحة Google Play عن آلاف الشخصيات وردود منسقة كرواية، مع سرد وحوار بين علامتي اقتباس، ولوحة حالة لشخصيات المغامرة تعرض الموقع والقدرة على التحمل وتقدم المهمة.
+- يعرض Google Play اسم TOKENIX ناشرًا، ويربط بموقع hiwaifu.com وإشعار الخصوصية الذي يذكر LANGUAGE POWER MEDIA LIMITED في هونغ كونغ. وقد نشرت هذه الشركة أيضًا تطبيق iPhone السابق الذي بدأ سجل إصداراته في أبريل 2023.
+- تعتمد هذه المراجعة على صفحة Google Play، وصفحة App Store كما كانت في 17 أكتوبر 2026، وإشعار الخصوصية. لم تختبر PromptQuorum تطبيق HiWaifu، لذا لا نقيّم هنا جودة الردود أو السرعة أو الإشراف على المحتوى.
+- **أبرز ما تعرضه الصفحات: الذاكرة وأدوات بناء العوالم ومكتبة كبيرة من الشخصيات.** كل ما يلي مأخوذ من أوصاف المطوّر في المتاجر.
+- **الأصوات والشخصيات الخاصة بك.** يمكنك اختيار صوت للشخصية أو تسجيله، وتبديل شخصيتك بين القصص، وضبط خلفيات الدردشة.
+- **يمكن تنزيل HiWaifu مجانًا، مع إعلانات ومشتريات داخل التطبيق.** يعرض Google Play (متجر الولايات المتحدة) عناصر من $1.99 إلى $129.99. وفي صفحة App Store الأمريكية السابقة، حتى 17 أكتوبر 2026، كانت الخطة الشهرية $12.99 والتصريح الموسمي $29.99، مع مستوى Premium+ وحزم طاقة (200 مقابل $1.99) وحزم كريستا
+- **التطبيق مخصص للبالغين.** يصنفه Google Play «Mature 17+» في الولايات المتحدة (18 في ألمانيا والبرازيل) ويشير إلى تفاعل المستخدمين. وكانت صفحة App Store السابقة تصنفه 18+ وتشير إلى محتوى جنسي أو عري.
+- **إشعار الخصوصية إشعار عام للتطبيق.** يذكر بيانات الحساب وتسجيل الدخول الاجتماعي والجهاز والاستخدام والموقع، ويسمي Google Cloud Platform وFirebase مزودين، وشركاء إعلان وتحليلات منهم حزمة استطلاعات Pollfish.
+- **قسم أمان البيانات في Google Play يصرّح به المطوّر.** ويذكر أنه قد تُشارك بيانات مثل معرّفات الجهاز وتفاعلات التطبيق والتطبيقات المثبتة والموقع الدقيق، وقد يُجمع الاسم والبريد والصور والتوجه الجنسي. البيانات مشفرة أثناء النقل ويمكن طلب حذفها. لم تفحص PromptQuorum حركة الشبكة. ومن جهة أخرى، رصد [تقر
+- العمل دون إنترنت: لا يُذكر أي وضع دون اتصال.
+- ما يقوله الموقع الرسمي، وهل توجد نسخة للمتصفح: حجب الموقع طلبنا.
+- سبب اختفاء صفحة iPhone وهل ستعود: لم نعثر على بيان رسمي.
+- **لا يناسب حاليًا مستخدمي iPhone أو iPad.** صفحة App Store اختفت.
+- **ليس لمن هم دون 18 عامًا.** يصنفه Google Play «Mature 17+» (و18 في بعض الدول).
+- يعمل التطبيق بحساب: يذكر إشعار الخصوصية بيانات الحساب وتسجيل الدخول عبر Google. ويعرض Google Play الموقع [hiwaifu.com](https://www.hiwaifu.com). واجه طلبنا فحصًا مضادًا للروبوتات، لذا لم نتمكن من تأكيد نسخة للمتصفح أو صفحة دخول.
+- نعم، البحث عن «Hi Waifu» يقصد HiWaifu. اسم الحزمة على Google Play هو com.hiwaifu.app. تحقق منه قبل تثبيت تطبيقات مشابهة.
+- هل يعمل HiWaifu على Android أو iPhone أو Mac؟
+- على Android 7.0 أو أحدث عبر Google Play. أما صفحة iPhone وiPad، التي شملت أيضًا أجهزة Mac بمعالج Apple وvisionOS، فلم تعد في App Store.
+- لماذا يظهر التطبيق بأسماء ناشرين مختلفة؟
+- يعرض Google Play اسم TOKENIX، بينما يذكر إشعار الخصوصية المرتبط LANGUAGE POWER MEDIA LIMITED في هونغ كونغ، ناشر تطبيق iPhone السابق. ولا توضح الصفحات العلاقة بينهما.
+- لماذا لا أستطيع تنزيل HiWaifu على iPhone؟
+- لم يعد App Store يعرض التطبيق ولم نعثر على تفسير رسمي. تجنب ملفات IPA غير الرسمية من مواقع أخرى لأن مصدرها لا يمكن التحقق منه. يمكن لمستخدمي Android الحصول عليه من Google Play.
+- هل تعطل HiWaifu أو أُغلق؟
+- لم نعثر على إشعار إغلاق. صفحة Google Play متاحة وتُظهر تحديثًا في 16 نوفمبر 2026؛ الذي اختفى هو صفحة iPhone وiPad. لم تختبر PromptQuorum استجابة الخوادم. ولمعرفة الوضع الحالي، تشير صفحة Google Play إلى [مجتمع Reddit](https://www.reddit.com/r/Hi_Waifu_chatbot_app/) و[خادم Discord](https://discord.gg/
+- هل HiWaifu مجاني، وهل الرسائل غير محدودة؟
+- التنزيل مجاني، لكنه يعرض إعلانات ويبيع عناصر من $1.99 إلى $129.99 (Google Play في الولايات المتحدة). تستهلك الرسائل طاقة؛ وكانت صفحة iPhone السابقة تعدّ الطاقة غير المحدودة ميزة Premium. راجع الشروط داخل التطبيق قبل الدفع.
+- هو تطبيق سحابي للبالغين فيه إعلانات. ويذكر قسم أمان البيانات في Google Play أنه قد تُشارك بيانات منها الموقع الدقيق ومعرّفات الجهاز. لا تكتب معلومات خاصة أو تعريفية في الدردشة وراجع الأذونات.
+- هل يمكن للآخرين رؤية محادثاتي في HiWaifu؟
+- لا يذكر إشعار الخصوصية من يمكنه قراءة المحادثات أو مدة حفظ النص أو استخدامه في تدريب النماذج، ولا يصف تشفيرًا من طرف إلى طرف. تعامل على أساس أن المشغّل يستطيع قراءتها. ويذكر أن إنهاء الحساب يؤدي إلى تعطيله أو حذفه، مع إمكان الاحتفاظ ببعض البيانات، مثلًا لمنع الاحتيال.
+- يبدو HiWaifu على الورق مناسبًا للبالغين الذين يريدون على Android مكتبة شخصيات كبيرة مع ذاكرة طويلة المدى وLorebook ودردشات جماعية.
+- [HiWaifu على Google Play](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ar) — الإصدار وتاريخ التحديث والميزات ونطاق الأسعار والفئة العمرية وأمان البيانات.
+- صفحة App Store من Apple، المعرّف 6447806780، كما كانت في 17 أكتوبر 2026 (لم تعد متاحة) — إصدار iPhone السابق والأسعار والفئة العمرية.
+- [تقرير Exodus Privacy عن com.hiwaifu.app](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — المتتبعات والأذونات المرصودة في الإصدار 3.9.2.
+- HiWaifu 리뷰: 안드로이드 AI 캐릭터 채팅과 아이폰 버전 현황
+- HiWaifu 리뷰 2026: 안드로이드, 아이폰 현황, 안전성
+- HiWaifu는 커뮤니티 캐릭터 라이브러리를 갖춘 AI 롤플레이·채팅 앱으로, 안드로이드 버전은 Google Play에서 받을 수 있습니다. 아이폰·아이패드 버전 페이지는 App Store에서 더 이상 보이지 않습니다. 이 리뷰는 스토어 정보와 개인정보 처리 안내에서 확인되는 내용, 불분명한 점, 로컬·셀프 호스팅 롤플레이 도구와의 차이를 다룹니다.
+- HiWaifu(Hi Waifu)는 Google Play에서 받을 수 있는 부분 유료 AI 캐릭터 채팅 앱이며 아이폰 버전 페이지는 사라졌습니다. 로그인, 가격, 안전성, 대안을 정리합니다.
+- HiWaifu 리뷰: 안드로이드용 부분 유료 AI 캐릭터 채팅 앱. 아이폰 버전 현황, 기능, 가격, 연령 등급, 개인정보와 로컬 대안.
+- AI 캐릭터 채팅 앱을 비교하며 HiWaifu를 어디서 설치할 수 있는지, 클라우드인지 로컬인지, 비용과 개인정보 안내 내용을 알고 싶은 사용자.
+- **HiWaifu는 소스가 공개되지 않은 부분 유료 AI 캐릭터 채팅 앱으로, 안드로이드 버전은 Google Play에 있으며 아이폰·아이패드 버전 페이지는 App Store에서 사라졌습니다.** 로컬이 아니라 클라우드 서비스로 보입니다. 스토어 정보와 개인정보 안내 모두 모델 실행 위치를 밝히지 않습니다.
+- 안드로이드 폰에서 미리 만들어진 다양한 캐릭터를 원하고, 광고와 선택 결제가 있는 클라우드 앱을 받아들일 수 있다면 써볼 만합니다. 오프라인 사용, 기기 내 개인정보 보호, 아이폰 앱이 필요하다면 맞지 않습니다.
+- 애니메, 판타지, 로맨스, 호러, 일상 등 수천 개의 커뮤니티 제작 캐릭터.
+- HiWaifu는 AI 캐릭터와 채팅하고 롤플레이하는 부분 유료 앱입니다. Google Play에는 게시자 이름이 TOKENIX로 표시되고, 개인정보 안내에는 홍콩 회사 Language Power Media Limited가 적혀 있습니다.
+- 현재 안드로이드 버전은 3.11.0이며 2026년 11월 16일에 업데이트되었습니다([Google Play 페이지](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ko)).
+- 가격: 다운로드는 무료이며 광고가 있고, Google Play(미국 스토어) 인앱 구입은 2026년 12월 12일 기준 항목당 ₩2,900~₩190,000입니다.
+- 플랫폼: Android 7.0 이상. 아이폰·아이패드 앱은 App Store에 더 이상 등록되어 있지 않습니다.
+- 공개성: 소스 비공개. 공개 저장소를 찾지 못했습니다.
+- 연령 등급: 미국 Google Play는 "Mature 17+", 이전 App Store 페이지는 18+였습니다.
+- 아이폰·아이패드 버전은 App Store에서 받을 수 없습니다. 최소 2026년 11월 3일부터 조회 결과가 없으며, 2026년 12월 12일에는 11개 국가 스토어에서 찾을 수 없었습니다. 공식 설명은 확인되지 않았습니다. 안드로이드 앱은 Google Play에 등록되어 있습니다.
+- **HiWaifu는 현재 Google Play를 통해 안드로이드용으로 배포됩니다.** 다운로드는 무료이며 광고와 앱 내 구입이 있습니다.
+- [Google Play의 HiWaifu](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ko)
+- 공식 웹사이트가 봇 확인 화면으로 응답해 내용을 읽지 않았습니다. 이전 아이폰 페이지(ID 6447806780)는 더 이상 열리지 않아 링크하지 않습니다.
+- **HiWaifu는 사용자가 만든 AI 캐릭터를 공유하는 라이브러리를 중심으로 한 채팅·롤플레이 앱입니다.** Google Play 정보에는 수천 개의 캐릭터, 서술과 따옴표 대사가 소설처럼 배치된 답변, 모험 캐릭터의 위치·체력·퀘스트 진행 상태창이 소개되어 있습니다.
+- Google Play는 TOKENIX를 게시자로 표시하고 hiwaifu.com과 개인정보 안내를 연결합니다. 안내에는 홍콩의 LANGUAGE POWER MEDIA LIMITED가 적혀 있습니다. 이 회사는 이전 아이폰 앱도 게시했으며 버전 기록은 2023년 4월에 시작됩니다.
+- 이 리뷰는 Google Play 페이지, 2026년 10월 17일 기준 App Store 페이지, 개인정보 안내를 바탕으로 합니다. PromptQuorum은 HiWaifu를 테스트하지 않았으므로 답변 품질, 속도, 콘텐츠 관리는 평가하지 않습니다.
+- **내세우는 장점은 기억 기능, 세계관 도구, 방대한 캐릭터 목록입니다.** 아래 내용은 모두 개발사의 스토어 설명에서 가져왔습니다.
+- **음성과 페르소나.** 캐릭터 음성을 고르거나 녹음하고, 이야기마다 내 페르소나를 바꾸며, 채팅 배경을 설정할 수 있습니다.
+- **HiWaifu는 무료로 다운로드할 수 있고 광고와 앱 내 구입이 있습니다.** Google Play(한국)의 항목 가격은 2026년 12월 12일 기준 ₩2,900~₩190,000입니다. 2026년 10월 17일 기준 이전 한국 App Store에서는 월간 요금제가 ₩19,000, 시즌 패스가 ₩44,000이었고 Premium+ 등급, 에너지 팩(200개 ₩3,300), 크리스탈·다이아몬드 팩이 있었으며, Premium은 광고 제거와 무제한 메시지 에너지를 제공한다고 설명되었습니다.
+- **성인용 앱입니다.** Google Play는 미국에서 "Mature 17+"(독일과 브라질은 18세)로 분류하고 사용자 간 상호작용이 있다고 안내합니다. 이전 App Store 페이지는 18+였고 성적 콘텐츠나 노출을 표시했습니다.
+- **개인정보 처리 안내는 앱 전반에 대한 일반 문서입니다.** 계정, 소셜 로그인, 기기, 이용, 위치 데이터를 나열하고, 제공업체로 Google Cloud Platform과 Firebase를, 광고·분석 파트너로 Pollfish 설문 SDK 등을 명시합니다.
+- **Google Play의 데이터 보안 항목은 개발사가 신고한 내용입니다.** 기기 ID, 앱 상호작용, 설치된 앱, 정확한 위치 등의 데이터가 공유될 수 있고, 이름, 이메일, 사진, 성적 지향이 수집될 수 있다고 합니다. 전송 중 암호화되며 삭제를 요청할 수 있습니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다. 별도로 [Exodus Privacy 보고서](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/)는 안드로이드 3.9.2
+- 오프라인 사용: 오프라인 모드는 안내되어 있지 않습니다.
+- 공식 웹사이트의 내용과 브라우저 버전 여부: 사이트가 요청을 차단했습니다.
+- 아이폰 버전 페이지가 사라진 이유와 복귀 여부: 공식 발표를 찾지 못했습니다.
+- **현재 아이폰·아이패드 사용자에게는 맞지 않습니다.** App Store 페이지가 사라졌습니다.
+- **18세 미만에게는 맞지 않습니다.** Google Play는 미국에서 "Mature 17+", 일부 국가에서는 18세로 분류합니다.
+- 계정을 사용하는 앱입니다. 개인정보 안내에는 계정 데이터와 Google 로그인이 언급됩니다. Google Play는 [hiwaifu.com](https://www.hiwaifu.com)을 웹사이트로 표시합니다. 저희 요청은 봇 확인에 걸려 브라우저 버전이나 로그인 페이지를 확인하지 못했습니다.
+- 네, "Hi Waifu" 검색은 HiWaifu를 가리킵니다. Google Play 패키지 이름은 com.hiwaifu.app입니다. 비슷한 앱을 설치하기 전에 확인하세요.
+- HiWaifu는 Android, iPhone, Mac에서 실행되나요?
+- Android 7.0 이상에서 Google Play로 설치합니다. Apple 실리콘 Mac과 visionOS도 지원하던 아이폰·아이패드 버전 페이지는 App Store에서 사라졌습니다.
+- 게시자 이름이 다르게 보이는 이유는 무엇인가요?
+- Google Play에는 TOKENIX가 표시되지만, 연결된 개인정보 안내에는 이전 아이폰 앱의 게시자인 홍콩 LANGUAGE POWER MEDIA LIMITED가 적혀 있습니다. 두 곳의 관계는 설명되어 있지 않습니다.
+- 아이폰에서 HiWaifu를 다운로드할 수 없는 이유는 무엇인가요?
+- App Store에서 더 이상 제공되지 않으며 공식 설명은 찾지 못했습니다. 출처를 확인할 수 없으므로 다른 사이트의 비공식 IPA 파일은 피하세요. 안드로이드 사용자는 Google Play에서 받을 수 있습니다.
+- HiWaifu가 중단되었거나 서비스가 종료되었나요?
+- 종료 공지는 찾지 못했습니다. Google Play 페이지는 열려 있고 2026년 11월 16일 업데이트가 표시됩니다. 사라진 것은 아이폰·아이패드 페이지입니다. 서버 응답 여부는 PromptQuorum이 확인하지 않았습니다. 현재 상태는 Google Play 페이지에 안내된 개발사의 [Reddit 커뮤니티](https://www.reddit.com/r/Hi_Waifu_chatbot_app/)와 [Discord 서버](https://discord.gg/QtZfWvSyh4)에서 확인할 수 있습니다.
+- HiWaifu는 무료인가요? 메시지는 무제한인가요?
+- 다운로드는 무료지만 광고가 있고 ₩2,900~₩190,000의 항목을 판매합니다(한국 Google Play, 2026년 12월 12일). 메시지는 에너지를 사용하며, 이전 아이폰 페이지는 무제한 에너지를 Premium 기능으로 설명했습니다. 결제 전에 앱 내 조건을 확인하세요.
+- 광고가 있는 성인용 클라우드 앱입니다. Google Play 데이터 보안 항목에는 정확한 위치와 기기 ID 등이 공유될 수 있다고 되어 있습니다. 채팅에 개인 식별 정보를 입력하지 말고 앱 권한을 확인하세요.
+- 다른 사람이 내 HiWaifu 대화를 볼 수 있나요?
+- 개인정보 안내에는 누가 대화를 읽을 수 있는지, 얼마나 보관하는지, 모델 학습에 쓰는지가 없고 종단간 암호화 설명도 없습니다. 운영자가 읽을 수 있다고 생각하고 사용하세요. 안내에 따르면 계정을 해지하면 비활성화 또는 삭제되지만, 사기 방지 등을 위해 일부 데이터는 보관될 수 있습니다.
+- 설명상 HiWaifu는 안드로이드에서 장기 기억, 로어북, 그룹 채팅을 갖춘 다양한 캐릭터를 원하는 성인에게 맞습니다.
+- [Google Play의 HiWaifu](https://play.google.com/store/apps/details?id=com.hiwaifu.app&hl=ko) — 버전, 업데이트 날짜, 기능, 가격대, 연령 등급, 데이터 보안.
+- Apple App Store 페이지(ID 6447806780, 2026년 10월 17일 기준, 현재 비공개) — 이전 아이폰 버전, 가격, 연령 등급.
+- [com.hiwaifu.app Exodus Privacy 보고서](https://reports.exodus-privacy.eu.org/en/reports/com.hiwaifu.app/latest/) — 3.9.2 버전에서 확인된 트래커와 권한.

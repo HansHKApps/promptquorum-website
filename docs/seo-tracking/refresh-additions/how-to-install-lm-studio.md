@@ -1,0 +1,698 @@
+
+## 2026-12-12 (vs origin/main)
+- LM Studio is a desktop application that lets you browse, download, and run local LLMs through a graphical interface -- no terminal commands required. It runs on macOS (Apple Silicon), Windows, and Linux, and includes a built-in chat UI and an OpenAI-compatible local server. It supports many GGUF mod
+- If you don\'t want to use a command line, LM Studio is the point-and-click way to run AI models on your own computer. Download the app, search for a model by name inside it, click download, and start chatting. A built-in server lets other apps talk to it too.
+- The difference from Ollama is focus. LM Studio is built around its graphical interface: you browse and download models, start chats and adjust load settings in the app, with the `lms` command line as an option. Ollama started as a command-line tool and also has a desktop app for macOS and Windows.
+- According to the vendor ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), LM Studio has been free for personal and work use since July 2025. It is developed by Element Labs, Inc. and supports NVIDIA CUDA, AMD ROCm and Apple Metal acceleration. The latest version on the [off
+- Go to [lmstudio.ai/download](https://lmstudio.ai/download) and download LM Studio (not Bionic, which is a separate app) for your operating system.
+- macOS: open the .dmg file and drag LM Studio into the Applications folder.
+- Windows: run the downloaded installer and follow the prompts.
+- Linux: download the AppImage (x64 or ARM64), make it executable with `chmod +x LM-Studio-*.AppImage` and run it.
+- Open the app and go to the Discover tab to download your first model.
+- LM Studio installation flow: download from lmstudio.ai, install on macOS, Windows or Linux, search Hugging Face for a GGUF model, pick a quantization such as Q4_K_M, and start chatting.
+- In a model name, 7B or 14B is the size in billions of parameters, and Q4 or Q8 is the quantization level. Use the Discover tab to find models (shortcut: Cmd+2 on Mac, Ctrl+2 on Windows and Linux):
+- Type a model name, for example "llama" or "qwen", or paste a full Hugging Face URL.
+- Open a result to see the available download options and their file sizes.
+- Pick a quantization. The LM Studio docs suggest 4-bit or higher if your machine can run it; Q4_K_M is a common choice for 8 GB of RAM.
+- Download it. Your downloaded models appear under My Models.
+- Quantization guide: with 8 GB of RAM use Q4_K_M (about 4.5 GB for a 7B model); with 16 GB, Q5_K_M or Q6_K (about 5.7-6.5 GB) lose less quality. Sizes are approximate.
+- Open the model loader and select a model you downloaded.
+- Optionally set the load parameters, such as context length and GPU offload.
+- Wait for the model to load. The time depends on model size and hardware.
+- Type your message and press Enter.
+- LM Studio lets you adjust how a model loads and answers:
+- **Temperature:** controls response randomness. Lower values give more focused output, higher values more varied output.
+- **Context length:** how much text the model can consider at once. A longer context needs more memory.
+- **GPU offload:** how much of the model runs on the GPU. Set it in the load parameters; more offload is faster if the model fits in VRAM.
+- **System prompt:** a standing instruction applied to the conversation, for example to set a role.
+- Switch on "Start server" (or run `lms server start` in a terminal).
+- Point your application to `base_url = "http://localhost:1234/v1"`, the port used in the LM Studio docs.
+- Use any placeholder as the API key. Authentication is off by default; if you switch it on, send a valid API token.
+- from openai import OpenAI\n\nclient = OpenAI(\n    base_url="http://localhost:1234/v1",\n    api_key="not-needed"\n)\n\nresponse = client.chat.completions.create(\n    model="model-id-from-v1-models",\n    messages=[{"role": "user", "content": "What is a local LLM?"}]\n)\nprint(response.choices[0].m
+- App or CLI (ollama pull, list, rm)
+- The model needs more memory than is free. Close other applications, lower the context length, or pick a smaller model or quantization. As a rough rule, allow about 1.2 times the file size: a 4.5 GB file needs about 5.4 GB.
+- The model is generating very slowly
+- Usually the model is running mostly on the CPU. Check the GPU offload value in the model load parameters and raise it if your GPU has enough VRAM. Keep your GPU driver and the LM Studio runtimes (Cmd+Shift+R or Ctrl+Shift+R) up to date.
+- Search by the Hugging Face user and repository name, or paste the full Hugging Face URL into the Discover search bar. Models with an unsupported architecture may not load.
+- Use a model identifier that the server lists at http://localhost:1234/v1/models. If just-in-time loading is off, load the model in LM Studio before you send the request.
+- According to the vendor ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), LM Studio is free to use at home and at work. Its terms ([lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)) note that some features may be paid, and they can change. LM Studio is not an open-sour
+- Apple Silicon with macOS 14.0 or newer, a Windows x64 (AVX2) or ARM64 PC, or Linux x64 or ARM64 with Ubuntu 20.04 or newer. 16 GB RAM is recommended; 8 GB Macs can run smaller models. A dedicated GPU is optional.
+- Go to [lmstudio.ai/download](https://lmstudio.ai/download) and choose LM Studio, not Bionic. Builds exist for macOS (Apple Silicon), Windows and Linux (AppImage).
+- Can I use LM Studio on Linux, for example Ubuntu or Fedora?
+- Yes, as an AppImage for x64 or ARM64. The vendor requires Ubuntu 20.04 or newer and says versions above 22 are not well tested. It names no other distribution, and PromptQuorum has not tested Fedora, Arch or Linux Mint.
+- Which model should I download in LM Studio?
+- Choose by memory: 7-8B models for 8 GB VRAM, 14B for 12 GB, 24B for 16 GB and 27-32B for 24 GB (estimates at Q4_K_M, see the [table above](#models-by-gpu)). Start small and move up if the answers are not good enough.
+- What quantization should I use in LM Studio with 8 GB of RAM?
+- Q4_K_M is a common choice: about 4.5 GB for a 7B model. Q5_K_M (about 5.7 GB) loses less quality but leaves less room, so it suits 16 GB systems better.
+- Apple Silicon uses the GPU by default. On Windows and Linux, install a current GPU driver, then set GPU offload in the model load parameters.
+- LM Studio is built around a graphical app. Ollama started as a command-line tool and also has a desktop app for macOS and Windows. Both offer a local API, on different default ports.
+- Can I use LM Studio with VS Code or Cursor?
+- LM Studio offers an OpenAI-compatible API at http://localhost:1234/v1. Extensions that let you set a custom base URL can usually use it; compatibility is partial, so test the features you need.
+- Where does LM Studio store downloaded models?
+- By default in ~/.lmstudio/models, organized by publisher and model. You can view and change the location under My Models.
+- Does LM Studio work offline?
+- Yes, for chatting with downloaded models, chatting with documents and running the local server. Searching and downloading models, fetching runtimes and checking for updates need internet ([vendor docs](https://lmstudio.ai/docs/app/offline)).
+- Which engine does LM Studio use?
+- It runs GGUF models with llama.cpp on macOS, Windows and Linux, and can also use MLX on Apple Silicon. PromptQuorum has not tested integrated GPUs such as Vega.
+- Is it LM Studio or LLM Studio?
+- The product is called LM Studio, from Element Labs. "LLM Studio" is a common misspelling; get the app from lmstudio.ai.
+- How do I install LM Studio on a Mac?
+- You need Apple Silicon and macOS 14.0 or newer. Download the .dmg from [lmstudio.ai/download](https://lmstudio.ai/download), open it and drag LM Studio into Applications. Intel Macs are not supported. If you use [Homebrew](https://formulae.brew.sh/cask/lm-studio), `brew install --cask lm-studio` ins
+- Can I run LM Studio without the desktop app?
+- Yes. The vendor offers llmster, a headless version. On a Linux server install it with `curl -fsSL https://lmstudio.ai/install.sh | bash`, then run `lms server start` ([docs](https://lmstudio.ai/docs/developer/core/headless_llmster)). PromptQuorum has not tested it.
+- [LM Studio system requirements](https://lmstudio.ai/docs/app/system-requirements) -- supported operating systems and hardware
+- [LM Studio documentation](https://lmstudio.ai/docs/app) -- engines, model downloads, local server and offline use
+- [LM Studio changelog](https://lmstudio.ai/changelog) -- versions
+- [LM Studio app terms](https://lmstudio.ai/app-terms) -- license terms
+- [Hugging Face GGUF models](https://huggingface.co/models?library=gguf) -- model files
+- **Choosing a model that is too big for your memory.** Compare the file size with your free RAM or VRAM before downloading. As a rough rule, allow about 1.2 times the file size.
+- **Ignoring VRAM.** A model that does not fit in VRAM runs partly on the CPU and gets much slower.
+- **Expecting instant answers on CPU only.** Without a GPU, larger models respond slowly. Try a smaller model.
+- **Leaving GPU offload at zero.** After installing, check the GPU offload value in the load parameters if answers are very slow.
+- **Downloading unquantized FP16 files by default.** They are far larger than Q4_K_M. Start with Q4_K_M and go higher only if you need it.
+- [How to Install Ollama](/local-llms/how-to-install-ollama) -- Alternative to LM Studio
+- [Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- GPUs and memory for local models
+- [Local LLMs vs Cloud APIs](/local-llms/local-llms-vs-cloud-apis) -- When local inference fits
+- [Best Local LLMs for Coding 2026](/local-llms/best-local-llms-for-coding) -- Coding model comparison
+- LM Studio es una aplicación de escritorio para buscar, descargar y ejecutar LLMs locales con una interfaz gráfica, sin comandos de terminal. Funciona en macOS (Apple Silicon), Windows y Linux, e incluye un chat integrado y un servidor local compatible con OpenAI. Admite muchos modelos GGUF de Huggin
+- Si no quieres usar la línea de comandos, LM Studio te permite ejecutar modelos de IA en tu propio ordenador con unos clics: descarga la app, busca un modelo dentro de ella, descárgalo y empieza a chatear. Un servidor integrado permite que otras apps lo usen.
+- La diferencia con Ollama es el enfoque. LM Studio gira en torno a su interfaz gráfica: buscas y descargas modelos, chateas y ajustas la carga dentro de la app, y la línea de comandos `lms` es opcional. Ollama empezó como herramienta de terminal y también tiene una app de escritorio para macOS y Wind
+- Según el fabricante ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), LM Studio es gratuito para uso personal y laboral desde julio de 2025. Lo desarrolla Element Labs, Inc. y admite aceleración NVIDIA CUDA, AMD ROCm y Apple Metal. La versión más reciente en el [registro de
+- Entra en [lmstudio.ai/download](https://lmstudio.ai/download) y descarga LM Studio (no Bionic, que es otra app) para tu sistema.
+- macOS: abre el archivo .dmg y arrastra LM Studio a la carpeta Aplicaciones.
+- Windows: ejecuta el instalador descargado y sigue las indicaciones.
+- Linux: descarga la AppImage (x64 o ARM64), hazla ejecutable con `chmod +x LM-Studio-*.AppImage` y ábrela.
+- Abre la app y descarga tu primer modelo en la pestaña Discover.
+- Flujo de instalación: descarga LM Studio desde lmstudio.ai, instálalo en macOS, Windows o Linux, busca un modelo GGUF en Hugging Face, elige una cuantización como Q4_K_M y chatea.
+- En el nombre de un modelo, 7B o 14B indica su tamaño en miles de millones de parámetros, y Q4 u Q8 el nivel de cuantización. Busca modelos en la pestaña Discover (atajo: Cmd+2 en Mac, Ctrl+2 en Windows y Linux):
+- Abre la pestaña Discover.
+- Escribe un nombre de modelo, por ejemplo "llama" o "qwen", o pega una URL completa de Hugging Face.
+- Abre un resultado para ver las opciones de descarga y sus tamaños.
+- Elige una cuantización. La documentación de LM Studio sugiere 4 bits o más si tu equipo puede; Q4_K_M es habitual con 8 GB de RAM.
+- Descárgalo. Después aparece en My Models.
+- Cuantización: con 8 GB de RAM usa Q4_K_M (unos 4.5 GB para un modelo 7B); con 16 GB, Q5_K_M o Q6_K (unos 5.7-6.5 GB) pierden menos calidad. Tamaños aproximados.
+- Abre el cargador de modelos y elige un modelo descargado.
+- Si quieres, ajusta parámetros de carga como la longitud de contexto y el GPU offload.
+- Espera a que cargue. El tiempo depende del tamaño del modelo y del hardware.
+- Escribe tu mensaje y pulsa Enter.
+- En LM Studio puedes ajustar cómo se carga y responde un modelo:
+- **Temperatura:** controla la aleatoriedad. Valores bajos dan respuestas más centradas; altos, más variadas.
+- **Longitud de contexto:** cuánto texto puede considerar el modelo a la vez. Más contexto requiere más memoria.
+- **GPU offload:** qué parte del modelo corre en la GPU. Se ajusta en los parámetros de carga; más offload es más rápido si el modelo cabe en la VRAM.
+- **Prompt de sistema:** una instrucción permanente para la conversación, por ejemplo para definir un rol.
+- Abre la pestaña Developer.
+- Activa "Start server" (o ejecuta `lms server start` en la terminal).
+- Apunta tu aplicación a `base_url = "http://localhost:1234/v1"`, el puerto que usa la documentación de LM Studio.
+- Usa cualquier texto como clave API. La autenticación está desactivada por defecto; si la activas, envía un token válido.
+- from openai import OpenAI\n\nclient = OpenAI(\n    base_url="http://localhost:1234/v1",\n    api_key="not-needed"\n)\n\nresponse = client.chat.completions.create(\n    model="model-id-from-v1-models",\n    messages=[{"role": "user", "content": "What is a local LLM?"}]\n)\nprint(response.choices[0].m
+- App de escritorio, CLI y API
+- App o CLI (ollama pull, list, rm)
+- El modelo necesita más memoria de la libre. Cierra otras aplicaciones, reduce la longitud de contexto o elige un modelo o cuantización más pequeños. Regla aproximada: 1.2 veces el tamaño del archivo; 4.5 GB piden unos 5.4 GB.
+- El modelo genera texto muy lentamente
+- Normalmente corre sobre todo en la CPU. Revisa el GPU offload en los parámetros de carga y súbelo si tienes VRAM suficiente. Mantén actualizados el controlador de la GPU y los runtimes de LM Studio (Cmd+Shift+R o Ctrl+Shift+R).
+- No encuentro un modelo concreto en la búsqueda
+- Busca por usuario y repositorio de Hugging Face o pega la URL completa en Discover. Los modelos con arquitectura no compatible pueden no cargarse.
+- Usa un identificador de modelo que el servidor liste en http://localhost:1234/v1/models. Si la carga bajo demanda (JIT) está desactivada, carga el modelo en LM Studio antes de la petición.
+- Según el fabricante ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), es gratuito en casa y en el trabajo. Sus condiciones ([lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)) indican que algunas funciones pueden ser de pago y pueden cambiar. LM Studio no es una app de 
+- ¿Cuáles son los requisitos mínimos de LM Studio?
+- Apple Silicon con macOS 14.0 o posterior, un PC Windows x64 (AVX2) o ARM64, o Linux x64/ARM64 con Ubuntu 20.04 o posterior. Se recomiendan 16 GB de RAM; los Mac de 8 GB ejecutan modelos pequeños. La GPU dedicada es opcional.
+- ¿Cómo descargo LM Studio y dónde está el .exe de Windows?
+- En [lmstudio.ai/download](https://lmstudio.ai/download) elige LM Studio (no Bionic) para Windows y ejecuta el instalador descargado. También hay versiones para macOS (Apple Silicon) y Linux (AppImage).
+- Descarga la AppImage (x64 o ARM64), ejecuta `chmod +x LM-Studio-*.AppImage` y ábrela. El fabricante pide Ubuntu 20.04 o posterior y dice que las versiones superiores a la 22 están poco probadas. PromptQuorum no ha probado Linux Mint.
+- ¿Qué modelo debo descargar en LM Studio?
+- Según la memoria: 7-8B con 8 GB de VRAM, 14B con 12 GB, 24B con 16 GB y 27-32B con 24 GB (estimaciones en Q4_K_M, ver la [tabla de arriba](#models-by-gpu)). Empieza pequeño y sube si las respuestas no bastan.
+- ¿Qué cuantización uso con 8 GB de RAM?
+- Lo habitual es Q4_K_M: unos 4.5 GB para un 7B. Q5_K_M (unos 5.7 GB) pierde menos calidad pero deja menos margen; encaja mejor con 16 GB.
+- ¿Cómo activo la aceleración por GPU?
+- Apple Silicon usa la GPU por defecto. En Windows y Linux instala un controlador actual y ajusta el GPU offload en los parámetros de carga.
+- LM Studio gira en torno a una app gráfica. Ollama empezó como herramienta de terminal y también tiene app de escritorio para macOS y Windows. Ambos ofrecen una API local en puertos distintos.
+- ¿Puedo usar LM Studio con VS Code o Cursor?
+- LM Studio ofrece una API compatible con OpenAI en http://localhost:1234/v1. Las extensiones que permiten una URL base propia suelen poder usarla; la compatibilidad es parcial, así que prueba lo que necesites.
+- ¿Dónde guarda LM Studio los modelos?
+- Por defecto en ~/.lmstudio/models, ordenados por editor y modelo. Puedes ver y cambiar la ubicación en My Models.
+- ¿LM Studio funciona sin conexión?
+- Sí para chatear con modelos descargados, con documentos y para el servidor local ([documentación](https://lmstudio.ai/docs/app/offline)). Buscar y descargar modelos, runtimes y actualizaciones requiere internet.
+- ¿Qué motor utiliza LM Studio, por ejemplo con una Vega 7?
+- Ejecuta modelos GGUF con llama.cpp en macOS, Windows y Linux, y en Apple Silicon también puede usar MLX. PromptQuorum no ha probado GPU integradas como la Vega 7.
+- El producto se llama LM Studio, de Element Labs. "LLM Studio" es un error frecuente; descarga la app desde lmstudio.ai.
+- Necesitas Apple Silicon y macOS 14.0 o posterior. Descarga el .dmg de [lmstudio.ai/download](https://lmstudio.ai/download), ábrelo y arrastra LM Studio a Aplicaciones. Los Mac con Intel no están admitidos. Con [Homebrew](https://formulae.brew.sh/cask/lm-studio) también se instala con `brew install -
+- ¿Puedo usar LM Studio sin la app de escritorio?
+- Sí. El fabricante ofrece llmster, una versión sin interfaz. En un servidor Linux instálala con `curl -fsSL https://lmstudio.ai/install.sh | bash` y ejecuta `lms server start` ([documentación](https://lmstudio.ai/docs/developer/core/headless_llmster)). PromptQuorum no la ha probado.
+- [Requisitos del sistema de LM Studio](https://lmstudio.ai/docs/app/system-requirements) -- sistemas y hardware admitidos
+- [Documentación de LM Studio](https://lmstudio.ai/docs/app) -- motores, descargas, servidor local y uso sin conexión
+- [Registro de cambios](https://lmstudio.ai/changelog) -- versiones
+- [Condiciones de la app](https://lmstudio.ai/app-terms) -- licencia
+- [Modelos GGUF en Hugging Face](https://huggingface.co/models?library=gguf) -- archivos de modelos
+- **Elegir un modelo demasiado grande.** Compara el tamaño del archivo con la RAM o VRAM libre antes de descargar. Como regla aproximada, reserva 1.2 veces el tamaño del archivo.
+- **Ignorar la VRAM.** Un modelo que no cabe en la VRAM corre en parte en la CPU y va mucho más lento.
+- **Esperar respuestas instantáneas solo con CPU.** Sin GPU, los modelos grandes responden despacio. Prueba uno más pequeño.
+- **Dejar el GPU offload en cero.** Si las respuestas son muy lentas, revisa ese valor en los parámetros de carga.
+- **Descargar FP16 por defecto.** Son mucho más grandes que Q4_K_M. Empieza con Q4_K_M y sube solo si lo necesitas.
+- [¿Qué son los LLMs locales?](/es/local-llms/what-are-local-llms) -- Conceptos y componentes
+- [Ejecuta tu primer LLM local](/es/local-llms/run-first-local-llm) -- Siguientes pasos
+- [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Alternativa a LM Studio
+- [Mejores modelos locales para principiantes](/es/local-llms/best-beginner-local-llm-models) -- Recomendaciones por hardware
+- [Guía de hardware para LLMs locales](/es/local-llms/local-llm-hardware-guide) -- GPU y memoria
+- [LLMs locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis) -- Cuándo conviene lo local
+- [Mejores LLMs locales para programar 2026](/es/local-llms/best-local-llms-for-coding) -- Comparación de modelos
+- LM Studio تطبيق سطح مكتب للبحث عن نماذج LLM المحلية وتنزيلها وتشغيلها عبر واجهة رسومية دون أوامر طرفية. يعمل على macOS (Apple Silicon) وWindows وLinux، ويتضمن واجهة محادثة وخادمًا محليًا متوافقًا مع OpenAI. يدعم كثيرًا من نماذج GGUF من Hugging Face، وقد لا تُحمَّل النماذج ذات البنية غير المدعومة.
+- إذا كنت لا تريد استخدام سطر الأوامر، فإن LM Studio يشغّل نماذج الذكاء الاصطناعي على جهازك ببضع نقرات: نزّل التطبيق، وابحث عن نموذج، ونزّله، وابدأ المحادثة. ويتيح الخادم المدمج لتطبيقات أخرى استخدامه.
+- الفرق عن Ollama في التوجّه. يتمحور LM Studio حول واجهته الرسومية: تبحث عن النماذج وتنزّلها وتحادثها وتضبط التحميل داخل التطبيق، وسطر الأوامر `lms` اختياري. بدأ Ollama أداة سطر أوامر، وله أيضًا تطبيق سطح مكتب لنظامَي macOS وWindows.
+- بحسب المطوّر ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work))، أصبح LM Studio مجانيًا للاستخدام الشخصي والعملي منذ يوليو 2025. تطوّره شركة Element Labs, Inc. ويدعم تسريع NVIDIA CUDA وAMD ROCm وApple Metal. أحدث إصدار في [سجل التغييرات الرسمي](https://lmstudio.ai/changelog) 
+- افتح [lmstudio.ai/download](https://lmstudio.ai/download) ونزّل LM Studio (لا Bionic فهو تطبيق منفصل) لنظامك.
+- macOS: افتح ملف .dmg واسحب LM Studio إلى مجلد التطبيقات.
+- Windows: شغّل ملف التثبيت الذي نزّلته واتبع التعليمات.
+- Linux: نزّل ملف AppImage (‏x64 أو ARM64)، واجعله قابلًا للتنفيذ بالأمر `chmod +x LM-Studio-*.AppImage` ثم شغّله.
+- افتح التطبيق ونزّل أول نموذج من تبويب Discover.
+- خطوات التثبيت: نزّل LM Studio من lmstudio.ai، وثبّته على macOS أو Windows أو Linux، وابحث عن نموذج GGUF في Hugging Face، واختر تكميمًا مثل Q4_K_M، ثم ابدأ المحادثة.
+- في اسم النموذج، يدل 7B أو 14B على الحجم بمليارات المعاملات، ويدل Q4 أو Q8 على مستوى التكميم. ابحث عن النماذج في تبويب Discover (الاختصار: Cmd+2 على Mac، وCtrl+2 على Windows وLinux):
+- اكتب اسم نموذج مثل "llama" أو "qwen"، أو الصق رابط Hugging Face كاملًا.
+- افتح إحدى النتائج لرؤية خيارات التنزيل وأحجامها.
+- اختر مستوى التكميم. توصي وثائق LM Studio بـ 4 بت أو أكثر إن كان جهازك يحتمل؛ وQ4_K_M خيار شائع مع ذاكرة 8 GB.
+- نزّل النموذج، وسيظهر بعدها في My Models.
+- التكميم: مع ذاكرة 8 GB استخدم Q4_K_M (نحو 4.5 GB لنموذج 7B)، ومع 16 GB يفقد Q5_K_M أو Q6_K (نحو 5.7-6.5 GB) جودة أقل. الأحجام تقريبية.
+- افتح أداة تحميل النماذج واختر نموذجًا نزّلته.
+- يمكنك ضبط إعدادات التحميل مثل طول السياق وGPU offload.
+- انتظر تحميل النموذج؛ وتعتمد المدة على حجمه وعلى العتاد.
+- يتيح LM Studio ضبط طريقة تحميل النموذج وإجابته:
+- **درجة الحرارة:** تتحكم في عشوائية الردود؛ القيم المنخفضة أكثر تركيزًا والمرتفعة أكثر تنوعًا.
+- **طول السياق:** مقدار النص الذي يراعيه النموذج دفعة واحدة، وزيادته تحتاج ذاكرة أكبر.
+- **GPU offload:** الجزء من النموذج الذي يعمل على GPU، ويُضبط في إعدادات التحميل؛ زيادته أسرع إذا اتسعت VRAM للنموذج.
+- **تعليمات النظام:** توجيه دائم للمحادثة، مثل تحديد دور للنموذج.
+- فعّل "Start server" (أو نفّذ `lms server start` في الطرفية).
+- وجّه تطبيقك إلى `base_url = "http://localhost:1234/v1"`، وهو المنفذ المستخدم في وثائق LM Studio.
+- استخدم أي نص مؤقت مفتاحًا للـ API. المصادقة متوقفة افتراضيًا، وإذا فعّلتها فأرسل رمزًا صالحًا.
+- from openai import OpenAI\n\nclient = OpenAI(\n    base_url="http://localhost:1234/v1",\n    api_key="not-needed"\n)\n\nresponse = client.chat.completions.create(\n    model="model-id-from-v1-models",\n    messages=[{"role": "user", "content": "What is a local LLM?"}]\n)\nprint(response.choices[0].m
+- التطبيق أو CLI (ollama pull, list, rm)
+- يعرض LM Studio رسالة "Not enough memory to load model"
+- النموذج يحتاج ذاكرة أكثر من المتاحة. أغلق التطبيقات الأخرى، أو قلّل طول السياق، أو اختر نموذجًا أو تكميمًا أصغر. قاعدة تقريبية: 1.2 ضعف حجم الملف، أي نحو 5.4 GB لملف 4.5 GB.
+- النموذج يولّد النص ببطء شديد
+- غالبًا يعمل معظمه على CPU. تحقق من GPU offload في إعدادات التحميل وارفعه إن كانت VRAM كافية، وحدّث تعريف البطاقة وruntimes الخاصة بـ LM Studio (‏Cmd+Shift+R أو Ctrl+Shift+R).
+- لا أجد نموذجًا معينًا في البحث
+- ابحث باسم المستخدم والمستودع في Hugging Face أو الصق الرابط الكامل في Discover. وقد لا تُحمَّل البنى غير المدعومة.
+- الخادم المحلي يعيد خطأ "model not found"
+- استخدم معرّف نموذج يعرضه الخادم في http://localhost:1234/v1/models. وإذا كان التحميل عند الطلب (JIT) متوقفًا فحمّل النموذج في LM Studio قبل إرسال الطلب.
+- بحسب المطوّر ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work))، هو مجاني في المنزل والعمل. وتذكر شروطه ([lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)) أن بعض الميزات قد تكون مدفوعة وأنها قابلة للتغيير. التطبيق ليس مفتوح المصدر، ولكل نموذج ترخيصه.
+- ما الحد الأدنى من المتطلبات؟
+- Apple Silicon مع macOS 14.0 أو أحدث، أو حاسوب Windows بمعمارية x64 (AVX2) أو ARM64، أو Linux x64/ARM64 بإصدار Ubuntu 20.04 أو أحدث. يُوصى بذاكرة 16 GB، وأجهزة Mac بذاكرة 8 GB تشغّل نماذج صغيرة. بطاقة الرسوميات المنفصلة اختيارية.
+- من [lmstudio.ai/download](https://lmstudio.ai/download) اختر LM Studio لا Bionic. تتوفر نسخ لأنظمة macOS (Apple Silicon) وWindows وLinux (AppImage).
+- هل يعمل LM Studio على Linux مثل Ubuntu أو Fedora؟
+- نعم، بصيغة AppImage لمعماريتَي x64 وARM64. يشترط المطوّر Ubuntu 20.04 أو أحدث ويقول إن الإصدارات بعد 22 لم تُختبر جيدًا. لا يذكر توزيعات أخرى، ولم تختبر PromptQuorum توزيعات Fedora أو Arch أو Linux Mint.
+- أي نموذج أنزّل في LM Studio؟
+- حسب الذاكرة: 7-8B مع VRAM بحجم 8 GB، و14B مع 12 GB، و24B مع 16 GB، و27-32B مع 24 GB (تقديرات بتكميم Q4_K_M، انظر [الجدول أعلاه](#models-by-gpu)). ابدأ صغيرًا وانتقل إلى الأكبر عند الحاجة.
+- أي تكميم أستخدم مع ذاكرة 8 GB؟
+- الشائع Q4_K_M: نحو 4.5 GB لنموذج 7B. أما Q5_K_M (نحو 5.7 GB) فيفقد جودة أقل لكنه يترك هامشًا أصغر، وهو أنسب لذاكرة 16 GB.
+- يستخدم Apple Silicon بطاقة الرسوميات افتراضيًا. على Windows وLinux ثبّت تعريفًا حديثًا ثم اضبط GPU offload في إعدادات التحميل.
+- ما الفرق بين LM Studio وOllama؟
+- يتمحور LM Studio حول تطبيق رسومي. بدأ Ollama أداة سطر أوامر وله أيضًا تطبيق مكتبي لنظامَي macOS وWindows. كلاهما يوفر API محليًا على منفذ مختلف.
+- هل أستطيع استخدام LM Studio مع VS Code أو Cursor؟
+- يوفر LM Studio واجهة متوافقة مع OpenAI على http://localhost:1234/v1. الإضافات التي تسمح بتحديد عنوان أساسي تستطيع استخدامها عادةً، لكن التوافق جزئي فاختبر ما تحتاجه.
+- أين يحفظ LM Studio النماذج؟
+- افتراضيًا في ~/.lmstudio/models مرتبة حسب الناشر والنموذج، ويمكنك عرض الموقع وتغييره من My Models.
+- هل يعمل LM Studio دون إنترنت؟
+- نعم للمحادثة مع النماذج المنزّلة ومع المستندات ولتشغيل الخادم المحلي ([الوثائق](https://lmstudio.ai/docs/app/offline)). أما البحث والتنزيل وجلب runtimes والتحديثات فتحتاج إلى الإنترنت.
+- ما المحرك الذي يستخدمه LM Studio؟
+- تعمل نماذج GGUF عبر llama.cpp على macOS وWindows وLinux، ويمكن استخدام MLX أيضًا على Apple Silicon. لم تختبر PromptQuorum البطاقات المدمجة مثل Vega.
+- هل اسمه LM Studio أم LLM Studio؟
+- اسم المنتج LM Studio من Element Labs، و"LLM Studio" خطأ شائع. نزّل التطبيق من lmstudio.ai.
+- كيف أثبّت LM Studio على Mac؟
+- تحتاج إلى Apple Silicon وmacOS 14.0 أو أحدث. نزّل ملف .dmg من [lmstudio.ai/download](https://lmstudio.ai/download) وافتحه واسحب LM Studio إلى التطبيقات. أجهزة Intel غير مدعومة. ويمكن تثبيته أيضًا عبر [Homebrew](https://formulae.brew.sh/cask/lm-studio) بالأمر `brew install --cask lm-studio`.
+- هل يمكن تشغيل LM Studio دون تطبيق سطح المكتب؟
+- نعم. يوفّر المطوّر llmster وهو إصدار دون واجهة رسومية. على خادم Linux ثبّته بالأمر `curl -fsSL https://lmstudio.ai/install.sh | bash` ثم نفّذ `lms server start` ([الوثائق](https://lmstudio.ai/docs/developer/core/headless_llmster)). لم تختبره PromptQuorum.
+- [متطلبات LM Studio](https://lmstudio.ai/docs/app/system-requirements) -- الأنظمة والعتاد المدعوم
+- [وثائق LM Studio](https://lmstudio.ai/docs/app) -- المحركات والتنزيلات والخادم المحلي والعمل دون اتصال
+- [سجل التغييرات](https://lmstudio.ai/changelog) -- الإصدارات
+- [شروط التطبيق](https://lmstudio.ai/app-terms) -- الترخيص
+- [نماذج GGUF على Hugging Face](https://huggingface.co/models?library=gguf) -- ملفات النماذج
+- **اختيار نموذج أكبر من الذاكرة.** قارن حجم الملف بالذاكرة المتاحة قبل التنزيل، وكقاعدة تقريبية خصّص 1.2 ضعف حجم الملف.
+- **تجاهل VRAM.** النموذج الذي لا تتسع له يعمل جزئيًا على CPU فيبطؤ كثيرًا.
+- **توقع ردود فورية على CPU فقط.** دون GPU تستجيب النماذج الكبيرة ببطء، فجرّب نموذجًا أصغر.
+- **ترك GPU offload على الصفر.** إذا كانت الردود بطيئة جدًا فتحقق من هذه القيمة في إعدادات التحميل.
+- **تنزيل ملفات FP16 افتراضيًا.** حجمها أكبر بكثير من Q4_K_M، فابدأ بـ Q4_K_M ولا ترفع إلا عند الحاجة.
+- [ما هي نماذج LLM المحلية؟](/ar/local-llms/what-are-local-llms) -- المفاهيم والمكونات
+- [شغّل أول نموذج محلي](/ar/local-llms/run-first-local-llm) -- الخطوات التالية
+- [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- بديل لـ LM Studio
+- [أفضل النماذج المحلية للمبتدئين](/ar/local-llms/best-beginner-local-llm-models) -- توصيات حسب العتاد
+- [دليل العتاد للنماذج المحلية](/ar/local-llms/local-llm-hardware-guide) -- البطاقات والذاكرة
+- [النماذج المحلية أم واجهات السحابة](/ar/local-llms/local-llms-vs-cloud-apis) -- متى يناسبك المحلي
+- [أفضل نماذج البرمجة المحلية 2026](/ar/local-llms/best-local-llms-for-coding) -- مقارنة
+- O LM Studio é um aplicativo de desktop para buscar, baixar e executar LLMs locais por uma interface gráfica, sem comandos no terminal. Funciona no macOS (Apple Silicon), Windows e Linux e inclui chat integrado e um servidor local compatível com OpenAI. Suporta muitos modelos GGUF do Hugging Face; ar
+- Se você não quer usar a linha de comando, o LM Studio roda modelos de IA no seu computador com poucos cliques: baixe o app, procure um modelo, faça o download e converse. Um servidor integrado permite que outros apps o usem.
+- A diferença para o Ollama é o foco. O LM Studio é centrado na interface gráfica: você busca e baixa modelos, conversa e ajusta o carregamento no app, e a linha de comando `lms` é opcional. O Ollama começou como ferramenta de terminal e também tem um app de desktop para macOS e Windows.
+- Segundo o fabricante ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), o LM Studio é gratuito para uso pessoal e profissional desde julho de 2025. É desenvolvido pela Element Labs, Inc. e suporta aceleração NVIDIA CUDA, AMD ROCm e Apple Metal. A versão mais recente no [chan
+- Acesse [lmstudio.ai/download](https://lmstudio.ai/download) e baixe o LM Studio (não o Bionic, que é outro app) para o seu sistema.
+- macOS: abra o arquivo .dmg e arraste o LM Studio para a pasta Aplicativos.
+- Windows: execute o instalador baixado e siga as instruções.
+- Linux: baixe o AppImage (x64 ou ARM64), torne-o executável com `chmod +x LM-Studio-*.AppImage` e execute.
+- Abra o app e baixe seu primeiro modelo na aba Discover.
+- Fluxo de instalação: baixe o LM Studio em lmstudio.ai, instale no macOS, Windows ou Linux, procure um modelo GGUF no Hugging Face, escolha uma quantização como Q4_K_M e converse.
+- No nome de um modelo, 7B ou 14B indica o tamanho em bilhões de parâmetros, e Q4 ou Q8 o nível de quantização. Encontre modelos na aba Discover (atalho: Cmd+2 no Mac, Ctrl+2 no Windows e Linux):
+- Digite o nome de um modelo, como "llama" ou "qwen", ou cole uma URL completa do Hugging Face.
+- Abra um resultado para ver as opções de download e os tamanhos.
+- Escolha uma quantização. A documentação do LM Studio sugere 4 bits ou mais se o computador aguentar; Q4_K_M é comum com 8 GB de RAM.
+- Baixe o modelo. Depois ele aparece em My Models.
+- Quantização: com 8 GB de RAM use Q4_K_M (cerca de 4.5 GB para um modelo 7B); com 16 GB, Q5_K_M ou Q6_K (cerca de 5.7-6.5 GB) perdem menos qualidade. Tamanhos aproximados.
+- Abra o carregador de modelos e escolha um modelo baixado.
+- Se quiser, ajuste parâmetros de carregamento, como tamanho de contexto e GPU offload.
+- Aguarde o carregamento; o tempo depende do modelo e do hardware.
+- Digite a mensagem e pressione Enter.
+- No LM Studio você ajusta como o modelo carrega e responde:
+- **Temperatura:** controla a aleatoriedade. Valores baixos dão respostas mais focadas; altos, mais variadas.
+- **Tamanho de contexto:** quanto texto o modelo considera de uma vez. Mais contexto exige mais memória.
+- **GPU offload:** quanto do modelo roda na GPU, definido nos parâmetros de carregamento; mais offload é mais rápido se o modelo couber na VRAM.
+- **Prompt de sistema:** instrução permanente da conversa, por exemplo para definir um papel.
+- Ative "Start server" (ou execute `lms server start` no terminal).
+- Aponte sua aplicação para `base_url = "http://localhost:1234/v1"`, a porta usada na documentação do LM Studio.
+- Use qualquer texto como chave de API. A autenticação vem desativada; se você ativar, envie um token válido.
+- App de desktop, CLI e API
+- App ou CLI (ollama pull, list, rm)
+- O modelo precisa de mais memória do que há livre. Feche outros apps, reduza o contexto ou escolha um modelo ou quantização menor. Regra aproximada: 1.2 vez o tamanho do arquivo; 4.5 GB pedem cerca de 5.4 GB.
+- O modelo gera texto muito devagar
+- Em geral ele está rodando quase todo na CPU. Confira o GPU offload nos parâmetros de carregamento e aumente se houver VRAM. Mantenha o driver da GPU e os runtimes do LM Studio (Cmd+Shift+R ou Ctrl+Shift+R) atualizados.
+- Não encontro um modelo específico na busca
+- Busque pelo usuário e repositório do Hugging Face ou cole a URL completa em Discover. Arquiteturas não compatíveis podem não carregar.
+- O servidor local retorna erro "model not found"
+- Use um identificador que o servidor lista em http://localhost:1234/v1/models. Se o carregamento sob demanda (JIT) estiver desativado, carregue o modelo no LM Studio antes da requisição.
+- **Escolher um modelo grande demais.** Compare o tamanho do arquivo com a RAM ou VRAM livre antes de baixar. Como regra aproximada, reserve 1.2 vez o tamanho do arquivo.
+- **Ignorar a VRAM.** Um modelo que não cabe nela roda em parte na CPU e fica bem mais lento.
+- **Esperar respostas imediatas só com CPU.** Sem GPU, modelos grandes respondem devagar; tente um menor.
+- **Deixar o GPU offload em zero.** Se as respostas estiverem muito lentas, confira esse valor nos parâmetros de carregamento.
+- **Baixar FP16 por padrão.** São muito maiores que Q4_K_M. Comece com Q4_K_M e suba só se precisar.
+- [Requisitos de sistema do LM Studio](https://lmstudio.ai/docs/app/system-requirements) -- sistemas e hardware suportados
+- [Documentação do LM Studio](https://lmstudio.ai/docs/app) -- motores, downloads, servidor local e uso offline
+- [Changelog](https://lmstudio.ai/changelog) -- versões
+- [Termos do app](https://lmstudio.ai/app-terms) -- licença
+- [Modelos GGUF no Hugging Face](https://huggingface.co/models?library=gguf) -- arquivos de modelos
+- Segundo o fabricante ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), é gratuito em casa e no trabalho. Os termos ([lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)) dizem que alguns recursos podem ser pagos e podem mudar. O LM Studio não é um app de código aberto e c
+- Quais são os requisitos mínimos?
+- Apple Silicon com macOS 14.0 ou mais recente, PC Windows x64 (AVX2) ou ARM64, ou Linux x64/ARM64 com Ubuntu 20.04 ou mais recente. São recomendados 16 GB de RAM; Macs de 8 GB rodam modelos pequenos. GPU dedicada é opcional.
+- Em [lmstudio.ai/download](https://lmstudio.ai/download), escolha o LM Studio, não o Bionic. Há versões para macOS (Apple Silicon), Windows e Linux (AppImage).
+- O LM Studio roda no Linux, como Ubuntu ou Fedora?
+- Sim, como AppImage x64 ou ARM64. O fabricante exige Ubuntu 20.04 ou mais recente e diz que versões acima da 22 são pouco testadas. Não cita outras distribuições; a PromptQuorum não testou Fedora, Arch nem Linux Mint.
+- Qual modelo baixar no LM Studio?
+- Pela memória: 7-8B com 8 GB de VRAM, 14B com 12 GB, 24B com 16 GB e 27-32B com 24 GB (estimativas em Q4_K_M, veja a [tabela acima](#models-by-gpu)). Comece pequeno e suba se as respostas não bastarem.
+- Que quantização usar com 8 GB de RAM?
+- O comum é Q4_K_M: cerca de 4.5 GB para um 7B. Q5_K_M (cerca de 5.7 GB) perde menos qualidade, mas deixa menos folga; combina melhor com 16 GB.
+- Como ativar a aceleração por GPU?
+- Apple Silicon usa a GPU por padrão. No Windows e Linux, instale um driver atual e ajuste o GPU offload nos parâmetros de carregamento.
+- Qual a diferença entre LM Studio e Ollama?
+- O LM Studio é centrado em um app gráfico. O Ollama começou no terminal e também tem app de desktop para macOS e Windows. Os dois oferecem API local em portas diferentes.
+- Posso usar o LM Studio com VS Code ou Cursor?
+- O LM Studio oferece uma API compatível com OpenAI em http://localhost:1234/v1. Extensões que aceitam URL base própria geralmente conseguem usá-la; a compatibilidade é parcial, então teste o que precisar.
+- Onde o LM Studio guarda os modelos?
+- Por padrão em ~/.lmstudio/models, organizados por publicador e modelo. O local pode ser visto e alterado em My Models.
+- O LM Studio funciona offline?
+- Sim para conversar com modelos baixados, com documentos e para o servidor local ([documentação](https://lmstudio.ai/docs/app/offline)). Buscar e baixar modelos, runtimes e atualizações exige internet.
+- Qual motor o LM Studio usa?
+- Modelos GGUF rodam com llama.cpp no macOS, Windows e Linux; no Apple Silicon também é possível usar MLX. A PromptQuorum não testou GPUs integradas como a Vega.
+- É LM Studio ou LLM Studio?
+- O produto se chama LM Studio, da Element Labs. "LLM Studio" é uma confusão comum; baixe o app em lmstudio.ai.
+- Como instalar o LM Studio no Mac?
+- É preciso Apple Silicon e macOS 14.0 ou mais recente. Baixe o .dmg em [lmstudio.ai/download](https://lmstudio.ai/download), abra e arraste o LM Studio para Aplicativos. Macs com Intel não são suportados. Com o [Homebrew](https://formulae.brew.sh/cask/lm-studio), o comando `brew install --cask lm-stu
+- Dá para usar o LM Studio sem o app de desktop?
+- Sim. O fabricante oferece o llmster, uma versão sem interface. Em um servidor Linux, instale com `curl -fsSL https://lmstudio.ai/install.sh | bash` e execute `lms server start` ([documentação](https://lmstudio.ai/docs/developer/core/headless_llmster)). A PromptQuorum não o testou.
+- [O que são LLMs locais?](/pt/local-llms/what-are-local-llms) -- Conceitos e componentes
+- [Execute seu primeiro LLM local](/pt/local-llms/run-first-local-llm) -- Próximos passos
+- [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Alternativa ao LM Studio
+- [Melhores modelos locais para iniciantes](/pt/local-llms/best-beginner-local-llm-models) -- Recomendações por hardware
+- [Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) -- GPU e memória
+- [LLMs locais ou APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis) -- Quando usar local
+- [Melhores LLMs locais para programar 2026](/pt/local-llms/best-local-llms-for-coding) -- Comparação
+- LM Studio ist eine Desktop-Anwendung, mit der Sie lokale LLMs über eine grafische Oberfläche suchen, herunterladen und ausführen, ohne Terminalbefehle. Sie läuft unter macOS (Apple Silicon), Windows und Linux und enthält eine Chat-Oberfläche sowie einen OpenAI-kompatiblen lokalen Server. Unterstützt
+- Wer keine Kommandozeile nutzen möchte, kann mit LM Studio per Mausklick KI-Modelle auf dem eigenen Computer ausführen: App herunterladen, darin ein Modell suchen, herunterladen und losschreiben. Ein integrierter Server macht das Modell auch für andere Programme nutzbar.
+- Der Unterschied zu Ollama liegt im Schwerpunkt. LM Studio ist auf die grafische Oberfläche ausgelegt: Modelle suchen, herunterladen, chatten und Ladeeinstellungen ändern geschieht in der App, die Kommandozeile `lms` ist optional. Ollama begann als Kommandozeilenwerkzeug und bietet zusätzlich eine De
+- Nach Angaben des Herstellers ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)) ist LM Studio seit Juli 2025 für die private und berufliche Nutzung kostenlos. Entwickelt wird es von Element Labs, Inc.; unterstützt werden NVIDIA CUDA, AMD ROCm und Apple Metal. Die neueste Vers
+- Öffnen Sie [lmstudio.ai/download](https://lmstudio.ai/download) und laden Sie LM Studio (nicht die separate App Bionic) für Ihr System herunter.
+- macOS: Öffnen Sie die .dmg-Datei und ziehen Sie LM Studio in den Ordner „Programme“.
+- Windows: Starten Sie das heruntergeladene Installationsprogramm und folgen Sie den Anweisungen.
+- Linux: Laden Sie das AppImage (x64 oder ARM64) herunter, machen Sie es mit `chmod +x LM-Studio-*.AppImage` ausführbar und starten Sie es.
+- Öffnen Sie die App und laden Sie im Tab „Discover“ Ihr erstes Modell herunter.
+- Installationsablauf: LM Studio von lmstudio.ai laden, unter macOS, Windows oder Linux installieren, ein GGUF-Modell auf Hugging Face suchen, eine Quantisierung wie Q4_K_M wählen und chatten.
+- Im Modellnamen steht 7B oder 14B für die Größe in Milliarden Parametern, Q4 oder Q8 für die Quantisierungsstufe. Modelle finden Sie im Tab „Discover“ (Tastenkürzel: Cmd+2 am Mac, Ctrl+2 unter Windows und Linux):
+- Öffnen Sie den Tab „Discover“.
+- Geben Sie einen Modellnamen ein, z. B. „llama“ oder „qwen“, oder fügen Sie eine vollständige Hugging-Face-URL ein.
+- Öffnen Sie ein Ergebnis, um die Download-Optionen und Dateigrößen zu sehen.
+- Wählen Sie eine Quantisierung. Die LM-Studio-Dokumentation empfiehlt 4 Bit oder mehr, wenn der Rechner es schafft; Q4_K_M ist bei 8 GB RAM üblich.
+- Laden Sie das Modell herunter. Es erscheint danach unter „My Models“.
+- Quantisierung: Bei 8 GB RAM Q4_K_M (ca. 4,5 GB für ein 7B-Modell); bei 16 GB verlieren Q5_K_M oder Q6_K (ca. 5,7–6,5 GB) weniger Qualität. Größen sind Näherungswerte.
+- Öffnen Sie den Tab „Chat“.
+- Öffnen Sie den Modell-Loader und wählen Sie ein heruntergeladenes Modell.
+- Stellen Sie bei Bedarf Ladeparameter wie Kontextlänge und GPU Offload ein.
+- Warten Sie, bis das Modell geladen ist. Die Dauer hängt von Modellgröße und Hardware ab.
+- Geben Sie Ihre Nachricht ein und drücken Sie die Eingabetaste.
+- In LM Studio stellen Sie ein, wie ein Modell geladen wird und antwortet:
+- **Temperatur:** steuert die Zufälligkeit. Niedrige Werte liefern fokussiertere, höhere Werte abwechslungsreichere Antworten.
+- **Kontextlänge:** wie viel Text das Modell auf einmal berücksichtigen kann. Mehr Kontext braucht mehr Speicher.
+- **GPU Offload:** welcher Teil des Modells auf der GPU läuft. Einzustellen in den Ladeparametern; mehr Offload ist schneller, wenn das Modell in den VRAM passt.
+- **Systemprompt:** eine dauerhafte Anweisung für das Gespräch, etwa zur Rolle des Modells.
+- Öffnen Sie den Tab „Developer“.
+- Schalten Sie „Start server“ ein (oder führen Sie im Terminal `lms server start` aus).
+- Tragen Sie in Ihrer Anwendung `base_url = "http://localhost:1234/v1"` ein; diesen Port nutzt die LM-Studio-Dokumentation.
+- Als API-Schlüssel genügt ein Platzhalter. Die Authentifizierung ist standardmäßig aus; wenn Sie sie aktivieren, ist ein gültiges API-Token nötig.
+- App oder CLI (ollama pull, list, rm)
+- LM Studio meldet „Not enough memory to load model“
+- Das Modell braucht mehr Speicher, als frei ist. Schließen Sie andere Programme, verringern Sie die Kontextlänge oder wählen Sie ein kleineres Modell bzw. eine kleinere Quantisierung. Faustregel: rund das 1,2-Fache der Dateigröße, bei 4,5 GB also etwa 5,4 GB.
+- Das Modell antwortet sehr langsam
+- Meist läuft es überwiegend auf der CPU. Prüfen Sie „GPU Offload“ in den Ladeparametern und erhöhen Sie den Wert, wenn Ihr VRAM reicht. Halten Sie GPU-Treiber und LM-Studio-Runtimes (Cmd+Shift+R bzw. Ctrl+Shift+R) aktuell.
+- Ich finde ein bestimmtes Modell nicht in der Suche
+- Suchen Sie nach Benutzer und Repository auf Hugging Face oder fügen Sie die vollständige URL in die Discover-Suche ein. Modelle mit nicht unterstützter Architektur lassen sich ggf. nicht laden.
+- Der lokale Server meldet „model not found“
+- Verwenden Sie eine Modellkennung, die der Server unter http://localhost:1234/v1/models auflistet. Ist das Laden bei Bedarf (JIT) aus, laden Sie das Modell vor der Anfrage in LM Studio.
+- **Ein zu großes Modell wählen.** Vergleichen Sie vor dem Download die Dateigröße mit dem freien RAM oder VRAM. Als Faustregel rund das 1,2-Fache der Dateigröße einplanen.
+- **Den VRAM ignorieren.** Passt ein Modell nicht in den VRAM, läuft es teils auf der CPU und wird deutlich langsamer.
+- **Sofortige Antworten ohne GPU erwarten.** Ohne GPU antworten größere Modelle langsam. Nehmen Sie ein kleineres Modell.
+- **GPU Offload auf null lassen.** Sind Antworten sehr langsam, prüfen Sie den Wert „GPU Offload“ in den Ladeparametern.
+- **Standardmäßig FP16-Dateien laden.** Sie sind weit größer als Q4_K_M. Beginnen Sie mit Q4_K_M und gehen Sie nur bei Bedarf höher.
+- [Was sind lokale LLMs?](/de/local-llms/what-are-local-llms) -- Grundbegriffe und Komponenten
+- [Ihr erstes lokales LLM](/de/local-llms/run-first-local-llm) -- Nächste Schritte nach der Installation
+- [Ollama installieren](/de/local-llms/how-to-install-ollama) -- Alternative zu LM Studio
+- [Beste lokale LLMs für Einsteiger](/de/local-llms/best-beginner-local-llm-models) -- Modellempfehlungen nach Hardware
+- [Hardware-Ratgeber für lokale LLMs](/de/local-llms/local-llm-hardware-guide) -- GPUs und Speicher
+- [Lokale LLMs oder Cloud-APIs](/de/local-llms/local-llms-vs-cloud-apis) -- Wann lokale Inferenz passt
+- [Beste LLMs für Coding 2026](/de/local-llms/best-local-llms-for-coding) -- Vergleich von Coding-Modellen
+- Ist LM Studio kostenlos, auch für Unternehmen und den Mittelstand?
+- Nach Angaben des Herstellers ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)) ist die Nutzung privat und beruflich kostenlos. Laut den Bedingungen ([lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)) können einzelne Funktionen kostenpflichtig sein, und die Bedingungen k
+- Welche Mindestanforderungen hat LM Studio?
+- Apple Silicon mit macOS 14.0 oder neuer, ein Windows-PC mit x64 (AVX2) oder ARM64 oder Linux x64/ARM64 ab Ubuntu 20.04. Empfohlen sind 16 GB RAM; 8-GB-Macs schaffen kleinere Modelle. Eine dedizierte GPU ist optional.
+- Wie lade ich LM Studio herunter?
+- Unter [lmstudio.ai/download](https://lmstudio.ai/download) wählen Sie LM Studio, nicht Bionic. Es gibt Versionen für macOS (Apple Silicon), Windows und Linux (AppImage).
+- Läuft LM Studio unter Linux, etwa Ubuntu oder Fedora?
+- Ja, als AppImage für x64 oder ARM64. Der Hersteller verlangt Ubuntu 20.04 oder neuer und nennt Versionen über 22 wenig getestet. Andere Distributionen nennt er nicht; PromptQuorum hat Fedora, Arch und Linux Mint nicht getestet.
+- Welches Modell sollte ich in LM Studio laden?
+- Nach Speicher: 7–8B bei 8 GB VRAM, 14B bei 12 GB, 24B bei 16 GB und 27–32B bei 24 GB (Schätzwerte für Q4_K_M, siehe [Tabelle oben](#models-by-gpu)). Beginnen Sie klein und wechseln Sie nach oben, wenn die Antworten nicht reichen.
+- Welche Quantisierung bei 8 GB RAM?
+- Üblich ist Q4_K_M: etwa 4,5 GB für ein 7B-Modell. Q5_K_M (etwa 5,7 GB) verliert weniger Qualität, lässt aber weniger Reserve und passt eher zu 16 GB.
+- Wie aktiviere ich die GPU-Beschleunigung?
+- Apple Silicon nutzt die GPU standardmäßig. Unter Windows und Linux installieren Sie einen aktuellen GPU-Treiber und stellen „GPU Offload“ in den Ladeparametern ein.
+- Was unterscheidet LM Studio von Ollama?
+- LM Studio ist um eine grafische App herum gebaut. Ollama begann als Kommandozeilenwerkzeug und hat inzwischen auch eine Desktop-App für macOS und Windows. Beide bieten eine lokale API auf unterschiedlichen Standardports.
+- Kann ich LM Studio mit VS Code oder Cursor nutzen?
+- LM Studio bietet unter http://localhost:1234/v1 eine OpenAI-kompatible API. Erweiterungen mit eigener Basis-URL können sie in der Regel nutzen; die Kompatibilität ist nicht vollständig, testen Sie die benötigten Funktionen.
+- Wo speichert LM Studio die Modelle?
+- Standardmäßig unter ~/.lmstudio/models, sortiert nach Herausgeber und Modell. Den Ort sehen und ändern Sie unter „My Models“.
+- Funktioniert LM Studio offline, und was bedeutet das für die DSGVO?
+- Chat mit geladenen Modellen, Dokumenten-Chat und lokaler Server funktionieren offline ([Doku](https://lmstudio.ai/docs/app/offline)). Suche, Downloads, Runtimes und Updates brauchen Internet. Lokale Inferenz kann den Datenschutz unterstützen; ob Ihr Aufbau DSGVO-konform ist, müssen Sie prüfen (keine
+- Welche Engine verwendet LM Studio?
+- GGUF-Modelle laufen mit llama.cpp unter macOS, Windows und Linux; auf Apple Silicon kommt auch MLX in Frage. PromptQuorum hat integrierte GPUs wie Vega nicht getestet.
+- Heißt es LM Studio oder LLM Studio?
+- Das Produkt heißt LM Studio und stammt von Element Labs. „LLM Studio“ ist eine häufige Verwechslung; die App gibt es auf lmstudio.ai.
+- Wie installiere ich LM Studio auf dem Mac?
+- Nötig sind Apple Silicon und macOS 14.0 oder neuer. Laden Sie die .dmg von [lmstudio.ai/download](https://lmstudio.ai/download), öffnen Sie sie und ziehen Sie LM Studio in „Programme“. Intel-Macs werden nicht unterstützt. Mit [Homebrew](https://formulae.brew.sh/cask/lm-studio) geht die Installation 
+- Kann ich LM Studio ohne Desktop-App betreiben?
+- Ja. Der Hersteller bietet mit llmster eine Version ohne Oberfläche. Auf einem Linux-Server installieren Sie sie mit `curl -fsSL https://lmstudio.ai/install.sh | bash` und starten dann `lms server start` ([Doku](https://lmstudio.ai/docs/developer/core/headless_llmster)). PromptQuorum hat sie nicht ge
+- [LM Studio Systemanforderungen](https://lmstudio.ai/docs/app/system-requirements) -- unterstützte Systeme und Hardware
+- [LM Studio Dokumentation](https://lmstudio.ai/docs/app) -- Engines, Modell-Downloads, lokaler Server, Offline-Nutzung
+- [LM Studio Changelog](https://lmstudio.ai/changelog) -- Versionen
+- [LM Studio Nutzungsbedingungen](https://lmstudio.ai/app-terms) -- Lizenzbedingungen
+- [GGUF-Modelle auf Hugging Face](https://huggingface.co/models?library=gguf) -- Modelldateien
+- LM Studio est une application de bureau pour rechercher, télécharger et exécuter des LLM locaux via une interface graphique, sans commandes terminal. Elle fonctionne sur macOS (Apple Silicon), Windows et Linux et inclut un chat intégré et un serveur local compatible OpenAI. Elle prend en charge de n
+- Si vous ne voulez pas utiliser la ligne de commande, LM Studio fait tourner des modèles d\'IA sur votre ordinateur en quelques clics : téléchargez l\'application, cherchez un modèle, téléchargez-le et discutez. Un serveur intégré permet à d\'autres applications de s\'y connecter.
+- La différence avec Ollama tient à l\'approche. LM Studio est centré sur son interface graphique : vous cherchez et téléchargez les modèles, discutez et réglez le chargement dans l\'application, la ligne de commande `lms` restant facultative. Ollama a commencé comme outil en ligne de commande et prop
+- Selon l\'éditeur ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), LM Studio est gratuit pour un usage personnel et professionnel depuis juillet 2025. Il est développé par Element Labs, Inc. et prend en charge NVIDIA CUDA, AMD ROCm et Apple Metal. La dernière version du [jo
+- Allez sur [lmstudio.ai/download](https://lmstudio.ai/download) et téléchargez LM Studio (et non Bionic, une application distincte) pour votre système.
+- macOS : ouvrez le fichier .dmg et faites glisser LM Studio dans le dossier Applications.
+- Windows : lancez l\'installeur téléchargé et suivez les instructions.
+- Linux : téléchargez l\'AppImage (x64 ou ARM64), rendez-la exécutable avec `chmod +x LM-Studio-*.AppImage` puis lancez-la.
+- Ouvrez l\'application et téléchargez votre premier modèle dans l\'onglet Discover.
+- Parcours d\'installation : télécharger LM Studio sur lmstudio.ai, l\'installer sur macOS, Windows ou Linux, chercher un modèle GGUF sur Hugging Face, choisir une quantification comme Q4_K_M et discuter.
+- Dans un nom de modèle, 7B ou 14B indique la taille en milliards de paramètres, et Q4 ou Q8 le niveau de quantification. Trouvez des modèles dans l\'onglet Discover (raccourci : Cmd+2 sur Mac, Ctrl+2 sous Windows et Linux) :
+- Ouvrez l\'onglet Discover.
+- Saisissez un nom de modèle, par exemple « llama » ou « qwen », ou collez une URL Hugging Face complète.
+- Ouvrez un résultat pour voir les options de téléchargement et leur taille.
+- Choisissez une quantification. La documentation de LM Studio suggère 4 bits ou plus si votre machine le permet ; Q4_K_M est courant avec 8 GB de RAM.
+- Téléchargez-le. Il apparaît ensuite dans My Models.
+- Quantification : avec 8 GB de RAM, Q4_K_M (environ 4.5 GB pour un modèle 7B) ; avec 16 GB, Q5_K_M ou Q6_K (environ 5.7-6.5 GB) perdent moins de qualité. Tailles approximatives.
+- Ouvrez le chargeur de modèles et choisissez un modèle téléchargé.
+- Réglez au besoin les paramètres de chargement, comme la longueur de contexte et le GPU offload.
+- Attendez le chargement ; sa durée dépend du modèle et du matériel.
+- Saisissez votre message et appuyez sur Entrée.
+- LM Studio permet de régler le chargement et les réponses d\'un modèle :
+- **Température :** règle le caractère aléatoire. Des valeurs basses donnent des réponses plus ciblées, des valeurs hautes plus variées.
+- **Longueur de contexte :** quantité de texte que le modèle peut considérer à la fois. Plus de contexte demande plus de mémoire.
+- **GPU offload :** part du modèle exécutée sur le GPU, à régler dans les paramètres de chargement ; davantage est plus rapide si le modèle tient en VRAM.
+- **Prompt système :** instruction permanente de la conversation, par exemple pour définir un rôle.
+- Ouvrez l\'onglet Developer.
+- Activez « Start server » (ou lancez `lms server start` dans un terminal).
+- Pointez votre application vers `base_url = "http://localhost:1234/v1"`, le port utilisé dans la documentation LM Studio.
+- Utilisez une valeur quelconque comme clé API. L\'authentification est désactivée par défaut ; si vous l\'activez, envoyez un jeton valide.
+- from openai import OpenAI\n\nclient = OpenAI(\n    base_url="http://localhost:1234/v1",\n    api_key="not-needed"\n)\n\nresponse = client.chat.completions.create(\n    model="model-id-from-v1-models",\n    messages=[{"role": "user", "content": "What is a local LLM?"}]\n)\nprint(response.choices[0].m
+- App de bureau, CLI et API
+- App ou CLI (ollama pull, list, rm)
+- Le modèle demande plus de mémoire que disponible. Fermez d\'autres applications, réduisez la longueur de contexte ou choisissez un modèle ou une quantification plus petits. Règle approximative : 1,2 fois la taille du fichier, soit environ 5.4 GB pour 4.5 GB.
+- Le modèle génère très lentement
+- Il tourne généralement surtout sur le CPU. Vérifiez le GPU offload dans les paramètres de chargement et augmentez-le si la VRAM suffit. Gardez à jour le pilote GPU et les runtimes LM Studio (Cmd+Shift+R ou Ctrl+Shift+R).
+- Je ne trouve pas un modèle précis
+- Cherchez par utilisateur et dépôt Hugging Face ou collez l\'URL complète dans Discover. Une architecture non prise en charge peut ne pas se charger.
+- Le serveur local renvoie « model not found »
+- Utilisez un identifiant listé par le serveur sur http://localhost:1234/v1/models. Si le chargement à la demande (JIT) est désactivé, chargez le modèle dans LM Studio avant la requête.
+- **Choisir un modèle trop gros.** Comparez la taille du fichier à la RAM ou VRAM libre avant de télécharger. Comptez, en règle approximative, 1,2 fois la taille du fichier.
+- **Ignorer la VRAM.** Un modèle qui n\'y tient pas tourne en partie sur le CPU et ralentit fortement.
+- **Attendre des réponses instantanées sur CPU seul.** Sans GPU, les grands modèles répondent lentement ; essayez plus petit.
+- **Laisser le GPU offload à zéro.** Si les réponses sont très lentes, vérifiez cette valeur dans les paramètres de chargement.
+- **Télécharger des fichiers FP16 par défaut.** Ils sont bien plus gros que Q4_K_M. Commencez par Q4_K_M et montez seulement si nécessaire.
+- [Que sont les LLM locaux ?](/fr/local-llms/what-are-local-llms) -- Concepts et composants
+- [Exécuter son premier LLM local](/fr/local-llms/run-first-local-llm) -- Étapes suivantes
+- [Installer Ollama](/fr/local-llms/how-to-install-ollama) -- Alternative à LM Studio
+- [Meilleurs modèles locaux pour débuter](/fr/local-llms/best-beginner-local-llm-models) -- Recommandations selon le matériel
+- [Guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide) -- GPU et mémoire
+- [LLM locaux ou API cloud](/fr/local-llms/local-llms-vs-cloud-apis) -- Quand choisir le local
+- [Meilleurs LLM locaux pour coder 2026](/fr/local-llms/best-local-llms-for-coding) -- Comparatif
+- Selon l\'éditeur ([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)), il est gratuit à la maison comme au travail. Ses conditions ([lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)) précisent que certaines fonctions peuvent être payantes et peuvent évoluer. LM Studio n\'e
+- Quelle est la configuration minimale ?
+- Apple Silicon avec macOS 14.0 ou plus, un PC Windows x64 (AVX2) ou ARM64, ou Linux x64/ARM64 avec Ubuntu 20.04 ou plus. 16 GB de RAM sont recommandés ; les Mac 8 GB font tourner de petits modèles. Un GPU dédié est facultatif.
+- Comment télécharger LM Studio ?
+- Sur [lmstudio.ai/download](https://lmstudio.ai/download), choisissez LM Studio et non Bionic. Des versions existent pour macOS (Apple Silicon), Windows et Linux (AppImage).
+- LM Studio fonctionne-t-il sous Linux, par exemple Ubuntu ou Fedora ?
+- Oui, en AppImage x64 ou ARM64. L\'éditeur demande Ubuntu 20.04 ou plus et juge les versions au-delà de 22 peu testées. Il ne cite pas d\'autre distribution ; PromptQuorum n\'a testé ni Fedora, ni Arch, ni Linux Mint.
+- Quel modèle télécharger dans LM Studio ?
+- Selon la mémoire : 7-8B avec 8 GB de VRAM, 14B avec 12 GB, 24B avec 16 GB et 27-32B avec 24 GB (estimations en Q4_K_M, voir le [tableau ci-dessus](#models-by-gpu)). Commencez petit et montez si les réponses ne suffisent pas.
+- Quelle quantification avec 8 GB de RAM ?
+- Q4_K_M est courant : environ 4.5 GB pour un 7B. Q5_K_M (environ 5.7 GB) perd moins de qualité mais laisse moins de marge ; il convient mieux à 16 GB.
+- Comment activer l\'accélération GPU ?
+- Apple Silicon utilise le GPU par défaut. Sous Windows et Linux, installez un pilote à jour puis réglez le GPU offload dans les paramètres de chargement.
+- Quelle différence avec Ollama ?
+- LM Studio est centré sur une application graphique. Ollama a commencé en ligne de commande et propose aussi une application de bureau pour macOS et Windows. Les deux offrent une API locale sur des ports différents.
+- LM Studio expose une API compatible OpenAI sur http://localhost:1234/v1. Les extensions acceptant une URL de base personnalisée peuvent généralement l\'utiliser ; la compatibilité est partielle, testez vos fonctions.
+- Où LM Studio enregistre-t-il les modèles ?
+- Par défaut dans ~/.lmstudio/models, classés par éditeur et modèle. L\'emplacement se consulte et se modifie dans My Models.
+- LM Studio fonctionne-t-il hors ligne ?
+- Oui pour discuter avec les modèles téléchargés, avec des documents et pour le serveur local ([documentation](https://lmstudio.ai/docs/app/offline)). La recherche, les téléchargements, les runtimes et les mises à jour nécessitent internet.
+- Quel moteur LM Studio utilise-t-il ?
+- Les modèles GGUF tournent avec llama.cpp sur macOS, Windows et Linux ; sur Apple Silicon, MLX est aussi possible. PromptQuorum n\'a pas testé les GPU intégrés comme Vega.
+- LM Studio ou LLM Studio ?
+- Le produit s\'appelle LM Studio, d\'Element Labs. « LLM Studio » est une confusion fréquente ; l\'application se télécharge sur lmstudio.ai.
+- Comment installer LM Studio sur Mac ?
+- Il faut Apple Silicon et macOS 14.0 ou plus. Téléchargez le .dmg sur [lmstudio.ai/download](https://lmstudio.ai/download), ouvrez-le et glissez LM Studio dans Applications. Les Mac Intel ne sont pas pris en charge. Avec [Homebrew](https://formulae.brew.sh/cask/lm-studio), `brew install --cask lm-stu
+- Peut-on utiliser LM Studio sans l\'application de bureau ?
+- Oui. L\'éditeur propose llmster, une version sans interface. Sur un serveur Linux, installez-la avec `curl -fsSL https://lmstudio.ai/install.sh | bash` puis lancez `lms server start` ([documentation](https://lmstudio.ai/docs/developer/core/headless_llmster)). PromptQuorum ne l\'a pas testée.
+- [Configuration requise de LM Studio](https://lmstudio.ai/docs/app/system-requirements) -- systèmes et matériel pris en charge
+- [Documentation LM Studio](https://lmstudio.ai/docs/app) -- moteurs, téléchargements, serveur local, hors ligne
+- [Journal des modifications](https://lmstudio.ai/changelog) -- versions
+- [Conditions de l\'application](https://lmstudio.ai/app-terms) -- licence
+- [Modèles GGUF sur Hugging Face](https://huggingface.co/models?library=gguf) -- fichiers de modèles
+- LM Studioは、ローカルLLMをターミナル操作なしで検索・ダウンロード・実行できるデスクトップアプリです。macOS（Apple Silicon）、Windows、Linuxで動作し、チャット画面とOpenAI互換のローカルサーバーを備えます。Hugging Faceの多くのGGUFモデルに対応しますが、未対応アーキテクチャのモデルは読み込めない場合があります。
+- コマンドラインを使いたくない方は、LM Studioならクリック操作で自分のパソコン上でAIモデルを動かせます。アプリを入れ、モデルを検索してダウンロードし、チャットするだけです。内蔵サーバーで他のアプリからも利用できます。
+- Ollamaとの違いは重点の置き方です。LM StudioはGUI中心で、モデルの検索・ダウンロード・チャット・読み込み設定をアプリ内で行い、コマンドライン`lms`は任意です。Ollamaはコマンドラインツールとして始まり、macOSとWindows向けのデスクトップアプリもあります。
+- 提供元の説明（[lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)）によると、LM Studioは2025年7月から個人利用・業務利用ともに無料です。開発元はElement Labs, Inc.で、NVIDIA CUDA、AMD ROCm、Apple Metalの高速化に対応します。[公式の変更履歴](https://lmstudio.ai/changelog)の最新版は0.4.31です。同社には別アプリのエージェント[Bionic](https://lmstudio.ai/blog/introduci
+- [lmstudio.ai/download](https://lmstudio.ai/download)から、お使いのOS向けのLM Studio（別アプリのBionicではありません）をダウンロードします。
+- macOS：.dmgファイルを開き、LM Studioを「アプリケーション」フォルダへドラッグします。
+- Windows：ダウンロードしたインストーラーを実行し、画面の指示に従います。
+- Linux：AppImage（x64またはARM64）をダウンロードし、`chmod +x LM-Studio-*.AppImage`で実行権限を付けて起動します。
+- アプリを開き、Discoverタブで最初のモデルをダウンロードします。
+- インストールの流れ：lmstudio.aiからダウンロードし、macOS・Windows・Linuxに入れ、Hugging FaceでGGUFモデルを探し、Q4_K_Mなどの量子化を選んでチャットします。
+- モデル名の7Bや14Bはパラメータ数（10億単位）、Q4やQ8は量子化レベルを表します。モデルはDiscoverタブで探します（ショートカット：MacはCmd+2、WindowsとLinuxはCtrl+2）。
+- 「llama」「qwen」などのモデル名を入力するか、Hugging FaceのURLを貼り付けます。
+- 結果を開くと、ダウンロード候補とファイルサイズが表示されます。
+- 量子化を選びます。公式ドキュメントは、動かせるなら4ビット以上を勧めています。RAM 8GBではQ4_K_Mが一般的です。
+- ダウンロードします。完了後はMy Modelsに表示されます。
+- 量子化の目安：RAM 8GBはQ4_K_M（7Bモデルで約4.5GB）、16GBならQ5_K_MかQ6_K（約5.7〜6.5GB）の方が品質低下が小さくなります。サイズは概算です。
+- モデルローダーを開き、ダウンロード済みのモデルを選びます。
+- 必要に応じてコンテキスト長やGPU offloadなどの読み込み設定を変更します。
+- 読み込みを待ちます。時間はモデルの大きさとハードウェアによります。
+- LM Studioではモデルの読み込みと応答を調整できます。
+- **温度：**応答のばらつきを調整します。低いと一貫した回答、高いと多様な回答になります。
+- **コンテキスト長：**モデルが一度に参照できる文章量です。長くするほどメモリが必要です。
+- **GPU offload：**モデルのうちGPUで動かす割合です。読み込み設定で指定し、VRAMに収まるなら大きいほど高速です。
+- **システムプロンプト：**会話全体に適用する指示です。役割の指定などに使います。
+- 「Start server」をオンにします（ターミナルで`lms server start`でも可）。
+- アプリ側で`base_url = "http://localhost:1234/v1"`を指定します。このポートは公式ドキュメントの例です。
+- APIキーは任意の文字列で構いません。認証は初期状態でオフで、オンにした場合は有効なトークンが必要です。
+- from openai import OpenAI\n\nclient = OpenAI(\n    base_url="http://localhost:1234/v1",\n    api_key="not-needed"\n)\n\nresponse = client.chat.completions.create(\n    model="model-id-from-v1-models",\n    messages=[{"role": "user", "content": "What is a local LLM?"}]\n)\nprint(response.choices[0].m
+- アプリまたはCLI (ollama pull, list, rm)
+- 「Not enough memory to load model」と表示されます
+- 空きメモリが足りません。他のアプリを閉じる、コンテキスト長を下げる、小さいモデルや量子化を選んでください。目安はファイルサイズの約1.2倍（4.5GBなら約5.4GB）です。
+- 多くはCPU中心で動いています。読み込み設定のGPU offloadを確認し、VRAMに余裕があれば増やしてください。GPUドライバーとLM Studioのランタイム（Cmd+Shift+R / Ctrl+Shift+R）も最新にします。
+- Hugging Faceのユーザー名とリポジトリ名で検索するか、URLをDiscoverの検索欄に貼り付けてください。未対応アーキテクチャは読み込めない場合があります。
+- ローカルサーバーが「model not found」を返します
+- http://localhost:1234/v1/models に表示されるモデルIDを指定してください。JIT読み込みがオフの場合は、先にLM Studioでモデルを読み込みます。
+- **メモリに対して大きすぎるモデルを選ぶ。**ダウンロード前にファイルサイズと空きRAM/VRAMを比べます。目安はファイルサイズの約1.2倍です。
+- **VRAMを考慮しない。**VRAMに収まらないと一部がCPUで動き、大幅に遅くなります。
+- **CPUのみで即答を期待する。**GPUがないと大きなモデルは応答が遅くなります。小さいモデルを試してください。
+- **GPU offloadが0のまま。**非常に遅い場合は読み込み設定の値を確認します。
+- **最初からFP16を選ぶ。**Q4_K_Mよりずっと大きいファイルです。まずQ4_K_Mから始め、必要な場合のみ上げます。
+- [ローカルLLMとは](/ja/local-llms/what-are-local-llms) -- 基本概念と構成要素
+- [最初のローカルLLMを動かす](/ja/local-llms/run-first-local-llm) -- 導入後の次の手順
+- [Ollamaのインストール](/ja/local-llms/how-to-install-ollama) -- LM Studioの代替
+- [初心者向けローカルモデル](/ja/local-llms/best-beginner-local-llm-models) -- ハードウェア別のおすすめ
+- [ローカルLLMのハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) -- GPUとメモリ
+- [ローカルLLMとクラウドAPI](/ja/local-llms/local-llms-vs-cloud-apis) -- ローカルが向く場面
+- [コーディング向けローカルLLM 2026](/ja/local-llms/best-local-llms-for-coding) -- モデル比較
+- 提供元の説明（[lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)）では、家庭でも職場でも無料です。規約（[lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)）には一部機能が有料となる場合があるとあり、条件は変更されることがあります。アプリはオープンソースではなく、モデルごとにライセンスがあります。
+- macOS 14.0以降のApple Silicon、x64（AVX2）またはARM64のWindows、Ubuntu 20.04以降のLinux（x64/ARM64）です。RAM 16GBを推奨し、8GBのMacは小型モデル向けです。専用GPUは必須ではありません。
+- [lmstudio.ai/download](https://lmstudio.ai/download)でBionicではなくLM Studioを選びます。macOS（Apple Silicon）、Windows、Linux（AppImage）版があります。
+- UbuntuやFedoraなどのLinuxで使えますか？
+- はい。x64/ARM64のAppImageです。提供元はUbuntu 20.04以降を要件とし、22より新しい版は十分に検証されていないとしています。他のディストリビューションの記載はなく、PromptQuorumはFedora、Arch、Linux Mintをテストしていません。
+- メモリ別の目安は、VRAM 8GBで7〜8B、12GBで14B、16GBで24B、24GBで27〜32Bです（Q4_K_Mの概算、[上の表](#models-by-gpu)参照）。小さいものから試し、足りなければ上げます。
+- Q4_K_Mが一般的で、7Bモデルは約4.5GBです。Q5_K_M（約5.7GB）は品質低下が小さい反面、余裕が減るため16GB向きです。
+- Apple Siliconは初期状態でGPUを使います。WindowsとLinuxでは最新ドライバーを入れ、読み込み設定のGPU offloadを調整します。
+- LM StudioはGUIアプリが中心です。Ollamaはコマンドラインから始まり、macOSとWindows向けのデスクトップアプリもあります。どちらもローカルAPIがあり、ポートが異なります。
+- http://localhost:1234/v1 でOpenAI互換APIを利用できます。ベースURLを指定できる拡張機能ならおおむね使えますが、互換性は部分的なので必要な機能を確認してください。
+- 初期設定では ~/.lmstudio/models に、提供者とモデルごとに保存されます。場所はMy Modelsで確認・変更できます。
+- ダウンロード済みモデルとのチャット、文書チャット、ローカルサーバーはオフラインで動きます（[公式ドキュメント](https://lmstudio.ai/docs/app/offline)）。検索、ダウンロード、ランタイム取得、更新確認にはネット接続が必要です。
+- GGUFモデルはmacOS、Windows、Linuxでllama.cppにより動作し、Apple SiliconではMLXも使えます。PromptQuorumはVegaなどの内蔵GPUをテストしていません。
+- LM StudioとLLM Studio、どちらが正しいですか？
+- 製品名はElement LabsのLM Studioです。「LLM Studio」はよくある表記違いで、アプリはlmstudio.aiから入手します。
+- MacにLM Studioをインストールするには？
+- Apple SiliconとmacOS 14.0以降が必要です。[lmstudio.ai/download](https://lmstudio.ai/download)の.dmgを開き、LM Studioをアプリケーションへドラッグします。Intel Macは非対応です。[Homebrew](https://formulae.brew.sh/cask/lm-studio)を使う場合は`brew install --cask lm-studio`でもインストールできます。
+- はい。画面を持たない版のllmsterが提供されています。Linuxサーバーでは`curl -fsSL https://lmstudio.ai/install.sh | bash`で導入し、`lms server start`を実行します（[公式ドキュメント](https://lmstudio.ai/docs/developer/core/headless_llmster)）。PromptQuorumはテストしていません。
+- [LM Studioのシステム要件](https://lmstudio.ai/docs/app/system-requirements) -- 対応OSとハードウェア
+- [LM Studio公式ドキュメント](https://lmstudio.ai/docs/app) -- エンジン、ダウンロード、ローカルサーバー、オフライン利用
+- [変更履歴](https://lmstudio.ai/changelog) -- バージョン
+- [アプリ利用規約](https://lmstudio.ai/app-terms) -- ライセンス条件
+- [Hugging FaceのGGUFモデル](https://huggingface.co/models?library=gguf) -- モデルファイル
+- LM Studio 是一款桌面应用，可通过图形界面搜索、下载和运行本地 LLM，无需终端命令。支持 macOS（Apple Silicon）、Windows 和 Linux，内置聊天界面和兼容 OpenAI 的本地服务器。支持 Hugging Face 上的众多 GGUF 模型；架构不受支持的模型可能无法加载。
+- 如果不想使用命令行，LM Studio 让你点几下鼠标就能在自己的电脑上运行 AI 模型：下载应用，在其中搜索并下载模型，然后开始对话。内置服务器还能让其他应用调用它。
+- 它与 Ollama 的区别在于侧重点。LM Studio 以图形界面为中心：搜索和下载模型、聊天、调整加载设置都在应用内完成，命令行工具 `lms` 为可选项。Ollama 起初是命令行工具，现在也有 macOS 和 Windows 桌面应用。
+- 据开发商说明（[lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)），LM Studio 自 2025 年 7 月起个人和工作使用均免费。开发方是 Element Labs, Inc.，支持 NVIDIA CUDA、AMD ROCm 和 Apple Metal 加速。[官方更新日志](https://lmstudio.ai/changelog)中的最新版本为 0.4.31。该公司另有独立的智能体应用 [Bionic](https://lmstudio.ai/blog/introducing-lm-stu
+- 打开 [lmstudio.ai/download](https://lmstudio.ai/download)，下载适合你系统的 LM Studio（不是另一款应用 Bionic）。
+- macOS：打开 .dmg 文件，将 LM Studio 拖入“应用程序”文件夹。
+- Linux：下载 AppImage（x64 或 ARM64），用 `chmod +x LM-Studio-*.AppImage` 赋予执行权限后运行。
+- 打开应用，在 Discover 选项卡中下载第一个模型。
+- 安装流程：从 lmstudio.ai 下载，安装到 macOS、Windows 或 Linux，在 Hugging Face 搜索 GGUF 模型，选择 Q4_K_M 等量化版本，然后开始聊天。
+- 模型名称中的 7B、14B 表示参数量（以十亿计），Q4、Q8 表示量化级别。在 Discover 选项卡中查找模型（快捷键：Mac 为 Cmd+2，Windows 和 Linux 为 Ctrl+2）：
+- 输入模型名称（如 "llama" 或 "qwen"），或粘贴完整的 Hugging Face 链接。
+- 选择量化级别。官方文档建议在设备能运行的情况下选 4 位或更高；8 GB 内存常用 Q4_K_M。
+- 量化参考：8 GB 内存用 Q4_K_M（7B 模型约 4.5 GB）；16 GB 内存用 Q5_K_M 或 Q6_K（约 5.7-6.5 GB）质量损失更小。大小为近似值。
+- 如有需要，设置上下文长度、GPU offload 等加载参数。
+- LM Studio 可调整模型的加载方式和回答方式：
+- **温度：**控制回答的随机性。值低更集中，值高更多样。
+- **上下文长度：**模型一次能参考的文本量，越长越占内存。
+- **GPU offload：**模型在 GPU 上运行的部分，在加载参数中设置；显存装得下时越多越快。
+- **系统提示词：**作用于整个对话的固定指令，例如设定角色。
+- 开启“Start server”（或在终端运行 `lms server start`）。
+- 在应用中设置 `base_url = "http://localhost:1234/v1"`，这是官方文档使用的端口。
+- API 密钥可填任意占位字符串。默认不启用身份验证；如启用，需提供有效令牌。
+- from openai import OpenAI\n\nclient = OpenAI(\n    base_url="http://localhost:1234/v1",\n    api_key="not-needed"\n)\n\nresponse = client.chat.completions.create(\n    model="model-id-from-v1-models",\n    messages=[{"role": "user", "content": "What is a local LLM?"}]\n)\nprint(response.choices[0].m
+- 应用或 CLI (ollama pull, list, rm)
+- LM Studio 提示“Not enough memory to load model”
+- 可用内存不足。关闭其他应用、减小上下文长度，或换更小的模型或量化版本。经验上需约文件大小的 1.2 倍：4.5 GB 文件约需 5.4 GB。
+- 多半是主要在 CPU 上运行。检查加载参数中的 GPU offload，显存足够时调高。保持显卡驱动和 LM Studio 运行时（Cmd+Shift+R 或 Ctrl+Shift+R）为最新。
+- 按 Hugging Face 的用户名和仓库名搜索，或将完整链接粘贴到 Discover 搜索框。不受支持的架构可能无法加载。
+- 使用 http://localhost:1234/v1/models 列出的模型标识。若关闭了按需加载（JIT），请先在 LM Studio 中加载模型。
+- **选择超出内存的大模型。**下载前比较文件大小与可用内存或显存。经验上需预留约文件大小的 1.2 倍。
+- **忽视显存。**显存装不下时部分模型会在 CPU 上运行，速度明显下降。
+- **仅用 CPU 却期待秒回。**没有 GPU 时大模型回答较慢，可换小模型。
+- **GPU offload 为 0。**如果回答非常慢，请检查加载参数中的该值。
+- **默认下载 FP16 文件。**它们比 Q4_K_M 大得多。先用 Q4_K_M，确有需要再提高。
+- [什么是本地 LLM？](/zh/local-llms/what-are-local-llms) -- 核心概念与组成
+- [运行第一个本地 LLM](/zh/local-llms/run-first-local-llm) -- 安装后的下一步
+- [如何安装 Ollama](/zh/local-llms/how-to-install-ollama) -- LM Studio 的替代方案
+- [新手本地模型推荐](/zh/local-llms/best-beginner-local-llm-models) -- 按硬件推荐
+- [本地 LLM 硬件指南](/zh/local-llms/local-llm-hardware-guide) -- GPU 与内存
+- [本地 LLM 与云端 API](/zh/local-llms/local-llms-vs-cloud-apis) -- 何时适合本地
+- [2026 编程本地模型](/zh/local-llms/best-local-llms-for-coding) -- 模型对比
+- 据开发商说明（[lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work)），在家和工作中使用均免费。其条款（[lmstudio.ai/app-terms](https://lmstudio.ai/app-terms)）说明部分功能可能收费，且条款可能变更。应用并非开源软件，模型各有许可证。
+- 搭载 macOS 14.0 或更高版本的 Apple Silicon、x64（AVX2）或 ARM64 的 Windows 电脑，或 Ubuntu 20.04 及以上的 Linux（x64/ARM64）。建议 16 GB 内存；8 GB 的 Mac 适合小模型。独立显卡非必需。
+- 在 [lmstudio.ai/download](https://lmstudio.ai/download) 选择 LM Studio 而非 Bionic。提供 macOS（Apple Silicon）、Windows 和 Linux（AppImage）版本。
+- 能在 Ubuntu、Fedora 等 Linux 上使用吗？
+- 可以，提供 x64 和 ARM64 的 AppImage。开发商要求 Ubuntu 20.04 或更高版本，并称高于 22 的版本测试不足。未列出其他发行版；PromptQuorum 未测试 Fedora、Arch 或 Linux Mint。
+- 按显存：8 GB 选 7-8B，12 GB 选 14B，16 GB 选 24B，24 GB 选 27-32B（Q4_K_M 估算值，见[上方表格](#models-by-gpu)）。从小模型开始，不够再换大的。
+- 常用 Q4_K_M：7B 模型约 4.5 GB。Q5_K_M（约 5.7 GB）质量损失更小，但余量更少，更适合 16 GB。
+- Apple Silicon 默认使用 GPU。Windows 和 Linux 请安装最新显卡驱动，再在加载参数中设置 GPU offload。
+- LM Studio 以图形应用为中心。Ollama 起初是命令行工具，现在也有 macOS 和 Windows 桌面应用。两者都提供本地 API，端口不同。
+- 能与 VS Code 或 Cursor 搭配使用吗？
+- LM Studio 在 http://localhost:1234/v1 提供兼容 OpenAI 的 API。支持自定义基础地址的扩展通常可以使用；兼容性并不完整，请测试所需功能。
+- 默认位于 ~/.lmstudio/models，按发布者和模型分类。可在 My Models 中查看和修改位置。
+- 与已下载模型聊天、文档对话和本地服务器均可离线运行（[官方文档](https://lmstudio.ai/docs/app/offline)）。搜索和下载模型、获取运行时、检查更新需要联网。
+- GGUF 模型在 macOS、Windows 和 Linux 上由 llama.cpp 运行，Apple Silicon 上还可使用 MLX。PromptQuorum 未测试 Vega 等集成显卡。
+- 是 LM Studio 还是 LLM Studio？
+- 产品名称是 Element Labs 的 LM Studio。“LLM Studio”是常见误写，请从 lmstudio.ai 获取应用。
+- 需要 Apple Silicon 和 macOS 14.0 或更高版本。从 [lmstudio.ai/download](https://lmstudio.ai/download) 下载 .dmg，打开后将 LM Studio 拖入“应用程序”。不支持 Intel Mac。使用 [Homebrew](https://formulae.brew.sh/cask/lm-studio) 的话，也可以运行 `brew install --cask lm-studio` 安装。
+- 可以。开发商提供无界面版本 llmster。在 Linux 服务器上用 `curl -fsSL https://lmstudio.ai/install.sh | bash` 安装，然后运行 `lms server start`（[官方文档](https://lmstudio.ai/docs/developer/core/headless_llmster)）。PromptQuorum 未测试。
+- [LM Studio 系统要求](https://lmstudio.ai/docs/app/system-requirements) -- 支持的系统和硬件
+- [LM Studio 官方文档](https://lmstudio.ai/docs/app) -- 引擎、模型下载、本地服务器、离线使用
+- [更新日志](https://lmstudio.ai/changelog) -- 版本
+- [应用条款](https://lmstudio.ai/app-terms) -- 许可条款
+- [Hugging Face GGUF 模型](https://huggingface.co/models?library=gguf) -- 模型文件
+- LM Studio는 터미널 명령 없이 그래픽 인터페이스로 로컬 LLM을 검색, 다운로드, 실행하는 데스크톱 앱입니다. macOS(Apple Silicon), Windows, Linux에서 동작하며 채팅 화면과 OpenAI 호환 로컬 서버를 포함합니다. Hugging Face의 많은 GGUF 모델을 지원하지만, 지원되지 않는 아키텍처는 로드되지 않을 수 있습니다.
+- 명령줄을 쓰고 싶지 않다면 LM Studio로 클릭만으로 내 컴퓨터에서 AI 모델을 실행할 수 있습니다. 앱을 설치하고 모델을 검색해 내려받은 뒤 대화하면 됩니다. 내장 서버로 다른 앱에서도 사용할 수 있습니다.
+- Ollama와의 차이는 중심 방식에 있습니다. LM Studio는 GUI 중심이어서 모델 검색, 다운로드, 채팅, 로드 설정을 앱에서 처리하며 명령줄 `lms`는 선택 사항입니다. Ollama는 명령줄 도구로 시작했고 macOS와 Windows용 데스크톱 앱도 있습니다.
+- 개발사 설명([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work))에 따르면 LM Studio는 2025년 7월부터 개인과 업무 용도 모두 무료입니다. Element Labs, Inc.가 개발하며 NVIDIA CUDA, AMD ROCm, Apple Metal 가속을 지원합니다. [공식 변경 기록](https://lmstudio.ai/changelog)의 최신 버전은 0.4.31입니다. 같은 회사의 [Bionic](https://lmstudio.ai/blog
+- [lmstudio.ai/download](https://lmstudio.ai/download)에서 사용 중인 운영체제용 LM Studio(별도 앱인 Bionic이 아닙니다)를 내려받습니다.
+- macOS: .dmg 파일을 열고 LM Studio를 응용 프로그램 폴더로 끌어다 놓습니다.
+- Windows: 내려받은 설치 프로그램을 실행하고 안내를 따릅니다.
+- Linux: AppImage(x64 또는 ARM64)를 내려받아 `chmod +x LM-Studio-*.AppImage`로 실행 권한을 주고 실행합니다.
+- 앱을 열고 Discover 탭에서 첫 모델을 내려받습니다.
+- 설치 흐름: lmstudio.ai에서 내려받아 macOS, Windows, Linux에 설치하고, Hugging Face에서 GGUF 모델을 찾아 Q4_K_M 같은 양자화를 선택한 뒤 대화를 시작합니다.
+- 모델 이름의 7B, 14B는 파라미터 수(10억 단위)를, Q4, Q8은 양자화 수준을 뜻합니다. Discover 탭에서 모델을 찾습니다(단축키: Mac은 Cmd+2, Windows와 Linux는 Ctrl+2).
+- "llama"나 "qwen" 같은 모델 이름을 입력하거나 Hugging Face 전체 URL을 붙여 넣습니다.
+- 결과를 열면 다운로드 옵션과 파일 크기가 표시됩니다.
+- 양자화를 선택합니다. 공식 문서는 가능하다면 4비트 이상을 권장하며, RAM 8GB에서는 Q4_K_M이 일반적입니다.
+- 내려받습니다. 완료되면 My Models에 표시됩니다.
+- 양자화 기준: RAM 8GB는 Q4_K_M(7B 모델 약 4.5GB), 16GB는 Q5_K_M이나 Q6_K(약 5.7~6.5GB)가 품질 손실이 적습니다. 크기는 근사치입니다.
+- 모델 로더를 열고 내려받은 모델을 선택합니다.
+- 필요하면 컨텍스트 길이, GPU offload 같은 로드 설정을 바꿉니다.
+- 모델이 로드될 때까지 기다립니다. 시간은 모델 크기와 하드웨어에 따라 다릅니다.
+- LM Studio에서는 모델의 로드 방식과 응답을 조정할 수 있습니다.
+- **온도:** 응답의 무작위성을 조절합니다. 낮으면 집중된 답, 높으면 다양한 답이 나옵니다.
+- **컨텍스트 길이:** 모델이 한 번에 참고하는 글의 양입니다. 길수록 메모리가 더 필요합니다.
+- **GPU offload:** 모델 중 GPU에서 실행하는 비율입니다. 로드 설정에서 지정하며, VRAM에 들어간다면 클수록 빠릅니다.
+- **시스템 프롬프트:** 대화 전체에 적용하는 지시로, 역할 지정 등에 씁니다.
+- "Start server"를 켭니다(터미널에서 `lms server start` 실행도 가능합니다).
+- 애플리케이션에 `base_url = "http://localhost:1234/v1"`을 지정합니다. 공식 문서에서 사용하는 포트입니다.
+- API 키는 임의의 문자열을 사용합니다. 인증은 기본적으로 꺼져 있으며, 켜면 유효한 토큰이 필요합니다.
+- from openai import OpenAI\n\nclient = OpenAI(\n    base_url="http://localhost:1234/v1",\n    api_key="not-needed"\n)\n\nresponse = client.chat.completions.create(\n    model="model-id-from-v1-models",\n    messages=[{"role": "user", "content": "What is a local LLM?"}]\n)\nprint(response.choices[0].m
+- 앱 또는 CLI (ollama pull, list, rm)
+- "Not enough memory to load model" 메시지가 나옵니다
+- 남은 메모리보다 모델이 큽니다. 다른 앱을 닫거나 컨텍스트 길이를 줄이거나 더 작은 모델·양자화를 선택하십시오. 대략 파일 크기의 1.2배가 필요하므로 4.5GB 파일은 약 5.4GB입니다.
+- 대개 주로 CPU에서 실행되는 경우입니다. 로드 설정의 GPU offload를 확인하고 VRAM이 충분하면 올리십시오. GPU 드라이버와 LM Studio 런타임(Cmd+Shift+R 또는 Ctrl+Shift+R)도 최신으로 유지하십시오.
+- Hugging Face 사용자명과 저장소 이름으로 검색하거나 전체 URL을 Discover 검색창에 붙여 넣으십시오. 지원되지 않는 아키텍처는 로드되지 않을 수 있습니다.
+- http://localhost:1234/v1/models 에 표시되는 모델 ID를 사용하십시오. JIT 로딩이 꺼져 있으면 요청 전에 LM Studio에서 모델을 로드하십시오.
+- 개발사 설명([lmstudio.ai/blog/free-for-work](https://lmstudio.ai/blog/free-for-work))에 따르면 가정과 직장에서 모두 무료입니다. 약관([lmstudio.ai/app-terms](https://lmstudio.ai/app-terms))에는 일부 기능이 유료일 수 있다고 되어 있으며 조건은 바뀔 수 있습니다. 오픈소스 앱은 아니며 모델마다 라이선스가 있습니다.
+- macOS 14.0 이상의 Apple Silicon, x64(AVX2) 또는 ARM64 Windows PC, 또는 Ubuntu 20.04 이상의 Linux(x64/ARM64)입니다. RAM 16GB를 권장하며 8GB Mac은 작은 모델에 적합합니다. 외장 GPU는 선택 사항입니다.
+- [lmstudio.ai/download](https://lmstudio.ai/download)에서 Bionic이 아닌 LM Studio를 선택하십시오. macOS(Apple Silicon), Windows, Linux(AppImage) 버전이 있습니다.
+- Ubuntu나 Fedora 같은 Linux에서 사용할 수 있습니까?
+- 예. x64와 ARM64용 AppImage로 제공됩니다. 개발사는 Ubuntu 20.04 이상을 요구하며 22보다 높은 버전은 충분히 검증되지 않았다고 밝힙니다. 다른 배포판은 언급이 없고, PromptQuorum은 Fedora, Arch, Linux Mint를 테스트하지 않았습니다.
+- 메모리 기준으로 VRAM 8GB는 7~8B, 12GB는 14B, 16GB는 24B, 24GB는 27~32B입니다(Q4_K_M 추정치, [위 표](#models-by-gpu) 참조). 한국어 답변 품질은 모델마다 다르므로 직접 비교해 보십시오. 작은 모델부터 시작하면 됩니다.
+- RAM 8GB에서는 어떤 양자화를 써야 합니까?
+- 일반적으로 Q4_K_M입니다. 7B 모델이 약 4.5GB입니다. Q5_K_M(약 5.7GB)은 품질 손실이 적지만 여유가 줄어 16GB에 더 적합합니다.
+- Apple Silicon은 기본적으로 GPU를 사용합니다. Windows와 Linux에서는 최신 드라이버를 설치한 뒤 로드 설정의 GPU offload를 조정하십시오.
+- LM Studio는 그래픽 앱이 중심입니다. Ollama는 명령줄 도구로 시작했고 macOS와 Windows용 데스크톱 앱도 있습니다. 둘 다 로컬 API를 제공하며 포트가 다릅니다.
+- VS Code나 Cursor와 함께 쓸 수 있습니까?
+- http://localhost:1234/v1 에서 OpenAI 호환 API를 제공합니다. 기본 URL을 지정할 수 있는 확장은 대체로 사용할 수 있지만 호환성이 완전하지 않으므로 필요한 기능을 확인하십시오.
+- 기본 위치는 ~/.lmstudio/models이며 게시자와 모델별로 정리됩니다. My Models에서 위치를 확인하고 변경할 수 있습니다.
+- 내려받은 모델과의 채팅, 문서 채팅, 로컬 서버는 오프라인에서 작동합니다([공식 문서](https://lmstudio.ai/docs/app/offline)). 모델 검색·다운로드, 런타임 받기, 업데이트 확인에는 인터넷이 필요합니다.
+- GGUF 모델은 macOS, Windows, Linux에서 llama.cpp로 실행되며 Apple Silicon에서는 MLX도 사용할 수 있습니다. PromptQuorum은 Vega 같은 내장 GPU를 테스트하지 않았습니다.
+- LM Studio입니까, LLM Studio입니까?
+- 제품명은 Element Labs의 LM Studio입니다. "LLM Studio"는 흔한 오기이며 앱은 lmstudio.ai에서 받습니다.
+- Mac에 LM Studio를 어떻게 설치합니까?
+- Apple Silicon과 macOS 14.0 이상이 필요합니다. [lmstudio.ai/download](https://lmstudio.ai/download)에서 .dmg를 받아 열고 LM Studio를 응용 프로그램으로 끌어다 놓으십시오. Intel Mac은 지원하지 않습니다. [Homebrew](https://formulae.brew.sh/cask/lm-studio)를 사용한다면 `brew install --cask lm-studio`로도 설치할 수 있습니다.
+- 데스크톱 앱 없이 LM Studio를 실행할 수 있습니까?
+- 예. 화면이 없는 버전인 llmster가 제공됩니다. Linux 서버에서는 `curl -fsSL https://lmstudio.ai/install.sh | bash`로 설치한 뒤 `lms server start`를 실행합니다([공식 문서](https://lmstudio.ai/docs/developer/core/headless_llmster)). PromptQuorum은 테스트하지 않았습니다.
+- [LM Studio 시스템 요구 사항](https://lmstudio.ai/docs/app/system-requirements) -- 지원 운영체제와 하드웨어
+- [LM Studio 공식 문서](https://lmstudio.ai/docs/app) -- 엔진, 모델 다운로드, 로컬 서버, 오프라인 사용
+- [변경 기록](https://lmstudio.ai/changelog) -- 버전
+- [앱 이용 약관](https://lmstudio.ai/app-terms) -- 라이선스 조건
+- [Hugging Face GGUF 모델](https://huggingface.co/models?library=gguf) -- 모델 파일
+- **메모리에 비해 큰 모델 선택.** 내려받기 전에 파일 크기와 남은 RAM/VRAM을 비교합니다. 대략 파일 크기의 1.2배가 필요합니다.
+- **VRAM 무시.** VRAM에 들어가지 않으면 일부가 CPU에서 실행되어 크게 느려집니다.
+- **CPU만으로 즉답 기대.** GPU가 없으면 큰 모델은 느립니다. 작은 모델을 써 보십시오.
+- **GPU offload를 0으로 둠.** 응답이 매우 느리면 로드 설정의 값을 확인합니다.
+- **처음부터 FP16 다운로드.** Q4_K_M보다 훨씬 큽니다. Q4_K_M으로 시작하고 필요할 때만 올립니다.
+- [로컬 LLM이란?](/ko/local-llms/what-are-local-llms) -- 핵심 개념과 구성 요소
+- [첫 로컬 LLM 실행하기](/ko/local-llms/run-first-local-llm) -- 설치 후 다음 단계
+- [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- LM Studio 대안
+- [초보자용 로컬 모델](/ko/local-llms/best-beginner-local-llm-models) -- 하드웨어별 추천
+- [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- GPU와 메모리
+- [로컬 LLM과 클라우드 API](/ko/local-llms/local-llms-vs-cloud-apis) -- 로컬이 적합한 경우
+- [코딩용 로컬 LLM 2026](/ko/local-llms/best-local-llms-for-coding) -- 모델 비교

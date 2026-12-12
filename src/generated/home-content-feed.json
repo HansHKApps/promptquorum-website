@@ -7132,7 +7132,7 @@
     "title": "Install LM Studio: GUI Setup for macOS, Windows & Linux",
     "excerpt": "Install LM Studio on macOS, Windows or Linux: official download link, one install step per OS and which models fit 8, 12, 16 and 24 GB VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7141,7 +7141,7 @@
     "title": "LM Studio installieren: Desktop-App-Einrichtung für macOS, Windows und Linux",
     "excerpt": "LM Studio installieren auf Windows, Mac und Linux: offizieller Download, ein Schritt pro System und welche Modelle in 8, 12, 16 und 24 GB VRAM passen.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/de/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7150,7 +7150,7 @@
     "title": "Installer LM Studio : guide de configuration de l'application desktop pour macOS, Windows et Linux",
     "excerpt": "Installez LM Studio sur macOS, Windows ou Linux : lien officiel, une étape par système et les modèles adaptés à 8, 12, 16 et 24 GB de VRAM, sans terminal.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/fr/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7159,7 +7159,7 @@
     "title": "LM Studio のインストール方法：macOS・Windows・Linux 向けデスクトップアプリ設定ガイド",
     "excerpt": "LM StudioをWindows・Mac・Linuxに入れる手順。公式ダウンロード、OS別のインストール手順、VRAM 8・12・16・24GBで動くモデルの目安を紹介します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ja/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7168,7 +7168,7 @@
     "title": "如何安装 LM Studio：macOS、Windows 和 Linux 的桌面应用设置指南",
     "excerpt": "在Windows、macOS或Linux上安装LM Studio：官方下载链接、各系统安装步骤，以及8、12、16、24 GB显存分别适合哪些模型。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/zh/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7177,7 +7177,7 @@
     "title": "Instalar LM Studio: configuración de interfaz gráfica para macOS, Windows y Linux",
     "excerpt": "Instala LM Studio en macOS, Windows o Linux: descarga oficial, un paso por sistema y qué modelos caben en 8, 12, 16 y 24 GB de VRAM de tu GPU.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-12",
     "url": "/es/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7186,7 +7186,7 @@
     "title": "Instalar LM Studio: configuração de interface gráfica para macOS, Windows e Linux",
     "excerpt": "Instale o LM Studio no Windows, macOS ou Linux: download oficial, um passo por sistema e quais modelos cabem em 8, 12, 16 e 24 GB de VRAM, sem terminal.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/pt/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7195,7 +7195,7 @@
     "title": "تثبيت ⁨LM Studio⁩: إعداد الواجهة الرسومية لـ ⁨macOS⁩ و ⁨Windows⁩ و ⁨Linux⁩",
     "excerpt": "ثبّت LM Studio على Windows أو macOS أو Linux: رابط التنزيل الرسمي وخطوة لكل نظام والنماذج المناسبة لذاكرة VRAM بسعة 8 و12 و16 و24 GB.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-12",
     "url": "/ar/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -7204,7 +7204,7 @@
     "title": "LM Studio 설치: macOS, Windows 및 Linux GUI 설정 가이드",
     "excerpt": "Windows, macOS, Linux에 LM Studio를 설치하는 방법입니다. 공식 다운로드 링크, OS별 설치 단계, VRAM 8·12·16·24GB별 모델을 안내합니다.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-12",
     "url": "/ko/local-llms/how-to-install-lm-studio",
     "cluster": "local-llms"
   },
@@ -28838,81 +28838,81 @@
   {
     "lang": "en",
     "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-    "excerpt": "nanobot v0.4.0 is a free, MIT-licensed self-hosted AI agent with MCP, memory, and chat channels like WhatsApp and Slack. What its docs cover and skip.",
+    "excerpt": "nanobot v0.5.0 is a free, MIT-licensed self-hosted AI agent with MCP, memory, and chat channels like WhatsApp and Slack. What its docs cover and skip.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Nanobot Review: Ein selbst gehostetes KI-Agent-Framework",
-    "excerpt": "nanobot v0.4.0: kostenloser, selbst gehosteter KI-Agent (MIT) mit MCP, Gedächtnis und Chat-Kanälen wie WhatsApp. Was die Doku abdeckt – und was nicht.",
+    "excerpt": "nanobot v0.5.0: kostenloser, selbst gehosteter KI-Agent (MIT) mit MCP, Gedächtnis und Chat-Kanälen wie WhatsApp. Was die Doku abdeckt – und was nicht.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Nanobot : un framework d'agent IA auto-hébergé",
-    "excerpt": "nanobot v0.4.0 : agent IA auto-hébergé, gratuit (MIT), avec MCP, mémoire et canaux de chat dont WhatsApp. Ce que sa documentation couvre — et omet.",
+    "excerpt": "nanobot v0.5.0 : agent IA auto-hébergé, gratuit (MIT), avec MCP, mémoire et canaux de chat dont WhatsApp. Ce que sa documentation couvre — et omet.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "nanobotレビュー：セルフホスト型AIエージェントフレームワーク",
-    "excerpt": "nanobot v0.4.0はHKUDS製の無料・MITライセンスのセルフホスト型AIエージェント。MCP、記憶、WhatsAppなどのチャット連携を備える。ドキュメントの記載範囲を整理。",
+    "excerpt": "nanobot v0.5.0はHKUDS製の無料・MITライセンスのセルフホスト型AIエージェント。MCP、記憶、WhatsAppなどのチャット連携を備える。ドキュメントの記載範囲を整理。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "nanobot评测：自托管AI智能体框架",
-    "excerpt": "nanobot v0.4.0是HKUDS开发的免费、MIT许可的自托管AI智能体，支持MCP、记忆及WhatsApp等聊天渠道。梳理其文档已记载与未记载的功能。",
+    "excerpt": "nanobot v0.5.0是HKUDS开发的免费、MIT许可的自托管AI智能体，支持MCP、记忆及WhatsApp等聊天渠道。梳理其文档已记载与未记载的功能。",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Nanobot: un framework de agente de IA autoalojado",
-    "excerpt": "nanobot v0.4.0: agente de IA autoalojado, gratuito (MIT), con MCP, memoria y canales de chat como WhatsApp. Qué cubre su documentación y qué no.",
+    "excerpt": "nanobot v0.5.0: agente de IA autoalojado, gratuito (MIT), con MCP, memoria y canales de chat como WhatsApp. Qué cubre su documentación y qué no.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Nanobot: um framework de agente de IA auto-hospedado",
-    "excerpt": "nanobot v0.4.0: agente de IA auto-hospedado, gratuito (MIT), com MCP, memória e canais de chat como WhatsApp. O que a documentação cobre e o que não.",
+    "excerpt": "nanobot v0.5.0: agente de IA auto-hospedado, gratuito (MIT), com MCP, memória e canais de chat como WhatsApp. O que a documentação cobre e o que não.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة nanobot: إطار وكلاء ذكاء اصطناعي ذاتي الاستضافة",
-    "excerpt": "nanobot v0.4.0 وكيل ذكاء اصطناعي ذاتي الاستضافة ومجاني بترخيص MIT مع MCP وذاكرة وقنوات دردشة مثل WhatsApp. ما الذي يغطيه توثيقه وما الذي لا يغطيه.",
+    "excerpt": "nanobot v0.5.0 وكيل ذكاء اصطناعي ذاتي الاستضافة ومجاني بترخيص MIT مع MCP وذاكرة وقنوات دردشة مثل WhatsApp. ما الذي يغطيه توثيقه وما الذي لا يغطيه.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "nanobot 리뷰: 셀프호스팅 AI 에이전트 프레임워크",
-    "excerpt": "nanobot v0.4.0은 HKUDS가 만든 무료 MIT 라이선스 셀프호스팅 AI 에이전트로, MCP·메모리·WhatsApp 등 채팅 채널을 지원합니다. 문서가 다루는 범위를 정리합니다.",
+    "excerpt": "nanobot v0.5.0은 HKUDS가 만든 무료 MIT 라이선스 셀프호스팅 AI 에이전트로, MCP·메모리·WhatsApp 등 채팅 채널을 지원합니다. 문서가 다루는 범위를 정리합니다.",
     "publishDate": "2026-09-14",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/nanobot-review",
     "cluster": "power-local-llm"
   },
@@ -31027,7 +31027,7 @@
     "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
     "excerpt": "LibreChat is a free, MIT-licensed self-hosted chat platform that connects to Ollama, LocalAI, vLLM, and LM Studio for private, local-LLM AI chat with agents and RAG.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31036,7 +31036,7 @@
     "title": "LibreChat-Rezension: Selbst gehostete ChatGPT-Alternative für lokale LLMs",
     "excerpt": "LibreChat ist eine kostenlose, MIT-lizenzierte Self-Hosted-Chat-Plattform, die sich mit Ollama, LocalAI, vLLM und LM Studio verbindet — privater KI-Chat mit Agenten und RAG.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31045,7 +31045,7 @@
     "title": "LibreChat: avis sur l'alternative à ChatGPT auto-hébergée pour LLM locaux",
     "excerpt": "LibreChat est une plateforme de chat gratuite, sous licence MIT et auto-hébergée, connectée à Ollama, LocalAI, vLLM et LM Studio pour un chat IA privé avec agents et RAG.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31054,7 +31054,7 @@
     "title": "LibreChatレビュー：ローカルLLM向けセルフホスト型ChatGPT代替",
     "excerpt": "LibreChatは無料・MITライセンスのセルフホスト型チャットプラットフォーム。Ollama、LocalAI、vLLM、LM Studioに接続し、エージェントとRAG対応のプライベートなローカルLLMチャットを実現します。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31063,7 +31063,7 @@
     "title": "LibreChat 评测：面向本地 LLM 的自托管 ChatGPT 替代方案",
     "excerpt": "LibreChat 是一款免费、MIT 许可的自托管聊天平台，可连接 Ollama、LocalAI、vLLM 和 LM Studio，提供带智能体和 RAG 功能的私有本地 LLM 聊天体验。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31072,7 +31072,7 @@
     "title": "LibreChat: reseña de la alternativa a ChatGPT autoalojada para LLM locales",
     "excerpt": "LibreChat es una plataforma de chat gratuita, con licencia MIT y autoalojable que se conecta a Ollama, LocalAI, vLLM y LM Studio para chat de IA local privado con agentes y RAG.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31081,7 +31081,7 @@
     "title": "LibreChat: análise da alternativa ao ChatGPT auto-hospedada para LLMs locais",
     "excerpt": "O LibreChat é uma plataforma de chat gratuita, com licença MIT e auto-hospedável, que se conecta ao Ollama, LocalAI, vLLM e LM Studio para chat de IA local privado com agentes e RAG.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31090,7 +31090,7 @@
     "title": "مراجعة LibreChat: بديل ChatGPT المستضاف ذاتياً للنماذج المحلية",
     "excerpt": "LibreChat منصة دردشة مجانية بترخيص MIT وقابلة للاستضافة الذاتية، تتصل بـOllama وLocalAI وvLLM وLM Studio لدردشة ذكاء اصطناعي محلية وخاصة مع عملاء ذكيين وRAG.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -31099,7 +31099,7 @@
     "title": "LibreChat 리뷰: 로컬 LLM을 위한 셀프호스팅 ChatGPT 대안",
     "excerpt": "LibreChat는 무료이며 MIT 라이선스의 셀프호스팅 채팅 플랫폼으로, Ollama, LocalAI, vLLM, LM Studio에 연결해 에이전트와 RAG를 갖춘 프라이빗한 로컬 LLM 채팅을 제공합니다.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/librechat-review",
     "cluster": "power-local-llm"
   },
@@ -43256,81 +43256,81 @@
   {
     "lang": "en",
     "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
-    "excerpt": "Argos Translate review: free MIT-licensed offline translation for Python and the command line, installed with pip. Maintenance warning. Not tested.",
+    "excerpt": "Argos Translate review: free MIT-licensed offline translation for Python and the command line, installed with pip. Setup, limits, privacy. Not tested.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Argos Translate Rezension: Kostenlose Offline-Übersetzung für Python und die Kommandozeile",
-    "excerpt": "Argos Translate Rezension: kostenlose Offline-Übersetzung (MIT) für Python und Kommandozeile, per pip installiert. Wartungshinweis. Nicht getestet.",
+    "excerpt": "Argos Translate Rezension: kostenlose Offline-Übersetzung (MIT) für Python und Kommandozeile, per pip installiert. Einrichtung, Grenzen. Nicht getestet.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Test d’Argos Translate : traduction hors ligne gratuite pour Python et la ligne de commande",
-    "excerpt": "Test d’Argos Translate : traduction hors ligne gratuite (MIT) pour Python et la ligne de commande, via pip. Avertissement de maintenance. Non testé.",
+    "excerpt": "Test d’Argos Translate : traduction hors ligne gratuite (MIT) pour Python et la ligne de commande, via pip. Installation, limites. Non testé.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Argos Translateレビュー：Pythonとコマンドラインでのオフライン無料翻訳",
-    "excerpt": "Argos Translateレビュー：PythonとコマンドラインのMIT無料オフライン翻訳。pipでインストール。保守に関する注意あり。未テスト。",
+    "excerpt": "Argos Translateレビュー：PythonとコマンドラインのMIT無料オフライン翻訳。pipで導入。設定、制限、プライバシーを解説。未テスト。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Argos Translate评测：适用于Python和命令行的免费离线翻译",
-    "excerpt": "Argos Translate评测：适用于Python和命令行的免费MIT许可离线翻译库，用pip安装。含维护警告，PromptQuorum未做测试。",
+    "excerpt": "Argos Translate评测：适用于Python和命令行的免费MIT许可离线翻译库，用pip安装。介绍设置、局限与隐私。PromptQuorum未做测试。",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de Argos Translate: traducción sin conexión gratuita para Python y la línea de comandos",
-    "excerpt": "Reseña de Argos Translate: traducción sin conexión gratuita (licencia MIT) para Python y la terminal, con pip. Aviso de mantenimiento. Sin probar.",
+    "excerpt": "Reseña de Argos Translate: traducción sin conexión gratuita (MIT) para Python y la terminal, con pip. Instalación, límites y privacidad. Sin probar.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise do Argos Translate: tradução offline gratuita para Python e linha de comando",
-    "excerpt": "Análise do Argos Translate: tradução offline gratuita com licença MIT para Python e linha de comando, instalada com pip. Aviso de manutenção. Não testado.",
+    "excerpt": "Análise do Argos Translate: tradução offline gratuita (MIT) para Python e linha de comando, com pip. Instalação, limites e privacidade. Não testado.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Argos Translate: ترجمة مجانية دون اتصال لـ Python وسطر الأوامر",
-    "excerpt": "مراجعة Argos Translate: ترجمة مجانية دون اتصال بترخيص MIT لـ Python وسطر الأوامر، تُثبَّت بـ pip. تنبيه صيانة. لم تُختبر.",
+    "excerpt": "مراجعة Argos Translate: ترجمة مجانية دون اتصال بترخيص MIT لـ Python وسطر الأوامر، تُثبَّت بـ pip. الإعداد والقيود والخصوصية. لم تُختبر.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Argos Translate 리뷰: Python과 명령줄용 무료 오프라인 번역",
-    "excerpt": "Argos Translate 리뷰: Python과 명령줄용 MIT 무료 오프라인 번역, pip로 설치. 유지보수 경고 있음. 직접 테스트하지 않았습니다.",
+    "excerpt": "Argos Translate 리뷰: Python과 명령줄용 MIT 무료 오프라인 번역, pip로 설치. 설정, 한계, 개인정보 보호를 정리. 직접 테스트하지 않았습니다.",
     "publishDate": "2026-11-13",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/argos-translate-review",
     "cluster": "power-local-llm"
   },
@@ -45118,82 +45118,82 @@
   },
   {
     "lang": "en",
-    "title": "HiWaifu Review: Cloud AI Character Chat for iPhone and iPad",
-    "excerpt": "HiWaifu (hi waifu) is a freemium 18+ AI character chat app for iPhone and iPad. Version 3.10.1: login, web access, pricing, privacy, local alternatives.",
+    "title": "HiWaifu Review: Cloud AI Character Chat for Android, iPhone Status",
+    "excerpt": "HiWaifu (hi waifu) is a freemium AI character chat app on Google Play; the iPhone listing is gone. Login, price, safety, privacy and local alternatives.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
-    "title": "HiWaifu Rezension: KI-Charakter-Chat aus der Cloud für iPhone und iPad",
-    "excerpt": "HiWaifu (Hi Waifu) ist eine Freemium-KI-Charakter-Chat-App ab 18 für iPhone und iPad. Version 3.10.1: Login, Web-Zugang, Preise, Datenschutz, Alternativen.",
+    "title": "HiWaifu Rezension: KI-Charakter-Chat für Android, iPhone-Status",
+    "excerpt": "HiWaifu (Hi Waifu) ist eine Freemium-KI-Charakter-Chat-App bei Google Play; der iPhone-Eintrag ist weg. Login, Preise, Sicherheit, lokale Alternativen.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Avis HiWaifu : chat avec personnages IA dans le cloud pour iPhone et iPad",
-    "excerpt": "HiWaifu (Hi Waifu) : appli freemium 18+ de chat avec personnages IA sur iPhone. Version 3.10.1 : connexion, accès web, prix, confidentialité, alternatives.",
+    "title": "Avis HiWaifu : chat de personnages IA sur Android, statut iPhone",
+    "excerpt": "HiWaifu (hi waifu) est une appli freemium de chat avec personnages IA sur Google Play ; la fiche iPhone a disparu. Connexion, prix, sécurité, options.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
-    "title": "HiWaifuレビュー:iPhoneとiPad向けクラウド型AIキャラクターチャット",
-    "excerpt": "HiWaifu(Hi Waifu)はiPhone/iPad向け18歳以上のフリーミアムAIキャラチャットアプリ。バージョン3.10.1のログイン、ウェブ版、料金、プライバシー、ローカル代替を解説。",
+    "title": "HiWaifuレビュー:Android版のAIキャラチャットとiPhone版の現状",
+    "excerpt": "HiWaifu(Hi Waifu)はGoogle Playで配信中の基本無料AIキャラチャットアプリです。iPhone版の掲載は終了しています。ログイン、料金、安全性、代替手段を解説。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
-    "title": "HiWaifu评测：适用于iPhone和iPad的云端AI角色聊天",
-    "excerpt": "HiWaifu（Hi Waifu）是面向iPhone/iPad的18+免费增值AI角色聊天应用。版本3.10.1：登录与网页版、定价、隐私声明、本地替代方案。",
+    "title": "HiWaifu评测：Android版AI角色聊天与iPhone版现状",
+    "excerpt": "HiWaifu（Hi Waifu）是Google Play上的免费增值AI角色聊天应用，iPhone版页面已从App Store消失。本文介绍登录、价格、安全、隐私以及本地角色扮演的替代方案。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
-    "title": "Reseña de HiWaifu: chat de personajes con IA en la nube para iPhone y iPad",
-    "excerpt": "HiWaifu (Hi Waifu): app freemium 18+ de chat con personajes de IA para iPhone. Versión 3.10.1: acceso, versión web, precios, privacidad y alternativas.",
+    "title": "Reseña de HiWaifu: chat con personajes IA en Android y estado en iPhone",
+    "excerpt": "Hi Waifu (HiWaifu) es una app freemium de chat con personajes de IA en Google Play; la ficha de iPhone ya no está. Seguridad, precio y alternativas.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
-    "title": "Análise do HiWaifu: chat de personagens com IA na nuvem para iPhone e iPad",
-    "excerpt": "HiWaifu (Hi Waifu) é um app freemium 18+ de chat com personagens de IA para iPhone. Versão 3.10.1: login, versão web, preços, privacidade, alternativas.",
+    "title": "Análise do HiWaifu: chat de IA no Android e a situação no iPhone",
+    "excerpt": "HiWaifu (Hi Waifu) é um app freemium de chat com personagens de IA no Google Play; a página do iPhone saiu do ar. Login, preço, segurança e opções.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
-    "title": "مراجعة HiWaifu: دردشة شخصيات بالذكاء الاصطناعي سحابية للآيفون والآيباد",
-    "excerpt": "HiWaifu (Hi Waifu) تطبيق مجاني مع مشتريات +18 لدردشة الشخصيات بالذكاء الاصطناعي للآيفون. الإصدار 3.10.1: الدخول والأسعار والخصوصية والبدائل.",
+    "title": "مراجعة HiWaifu: دردشة شخصيات AI على أندرويد ووضع نسخة آيفون",
+    "excerpt": "HiWaifu (Hi Waifu) تطبيق دردشة شخصيات بالذكاء الاصطناعي بنموذج freemium على Google Play، ونسخة آيفون لم تعد متاحة. الدخول والسعر والأمان والبدائل.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
-    "title": "HiWaifu 리뷰: 아이폰·아이패드용 클라우드 AI 캐릭터 채팅",
-    "excerpt": "HiWaifu(Hi Waifu)는 아이폰/아이패드용 18세 이상 부분 유료 AI 캐릭터 채팅 앱. 버전 3.10.1의 로그인, 웹 버전, 가격, 개인정보, 로컬 대안을 다룹니다.",
+    "title": "HiWaifu 리뷰: 안드로이드 AI 캐릭터 채팅과 아이폰 버전 현황",
+    "excerpt": "HiWaifu(Hi Waifu)는 Google Play에서 받을 수 있는 부분 유료 AI 캐릭터 채팅 앱이며 아이폰 버전 페이지는 사라졌습니다. 로그인, 가격, 안전성, 대안을 정리합니다.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/hiwaifu-review",
     "cluster": "power-local-llm"
   },
@@ -51925,7 +51925,7 @@
     "title": "Handy Review: Free Offline Speech-to-Text Dictation App",
     "excerpt": "Handy review: free, MIT-licensed desktop app that turns speech into text on your own computer and pastes it anywhere. Windows, macOS, Linux; untested.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51934,7 +51934,7 @@
     "title": "Handy-Rezension: Kostenlose Offline-Diktier-App mit lokaler Spracherkennung",
     "excerpt": "Handy-Rezension: kostenlose Desktop-App (MIT), die Sprache auf Ihrem Rechner in Text umwandelt und überall einfügt. Windows, macOS, Linux; ungetestet.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51943,7 +51943,7 @@
     "title": "Test de Handy : application gratuite de dictée hors ligne",
     "excerpt": "Test de Handy : appli de bureau gratuite (MIT) qui transforme la voix en texte sur votre ordinateur et la colle. Windows, macOS, Linux ; non testée.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51952,7 +51952,7 @@
     "title": "Handyレビュー：無料のオフライン音声入力アプリ",
     "excerpt": "Handyのレビュー。音声を自分のPC上でテキスト化してどこにでも貼り付けられる、MITライセンスの無料デスクトップアプリ。Windows・macOS・Linux対応。未検証。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51961,7 +51961,7 @@
     "title": "Handy 评测：免费的离线语音转文字听写应用",
     "excerpt": "Handy 评测：免费、采用 MIT 许可证的桌面应用，在你自己的电脑上把语音转成文字并粘贴到任意位置。支持 Windows、macOS、Linux；未实测。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51970,7 +51970,7 @@
     "title": "Reseña de Handy: app gratuita de dictado sin conexión",
     "excerpt": "Reseña de Handy: app de escritorio gratuita (MIT) que convierte voz en texto en tu equipo y lo pega donde quieras. Windows, macOS y Linux; sin probar.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51979,7 +51979,7 @@
     "title": "Análise do Handy: app gratuito de ditado offline",
     "excerpt": "Análise do Handy: app de desktop gratuito (MIT) que converte fala em texto no seu computador e cola onde quiser. Windows, macOS e Linux; não testado.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51988,7 +51988,7 @@
     "title": "مراجعة Handy: تطبيق مجاني للإملاء الصوتي دون اتصال",
     "excerpt": "مراجعة Handy: تطبيق مكتبي مجاني بترخيص MIT يحوّل الكلام إلى نص على جهازك ويلصقه في أي مكان. يعمل على Windows وmacOS وLinux؛ لم يُختبر عمليًا.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -51997,7 +51997,7 @@
     "title": "Handy 리뷰: 무료 오프라인 음성 받아쓰기 앱",
     "excerpt": "Handy 리뷰: 내 컴퓨터에서 음성을 텍스트로 바꿔 어디든 붙여 넣는 MIT 라이선스 무료 데스크톱 앱. Windows·macOS·Linux 지원, 직접 테스트하지 않음.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/handy-review",
     "cluster": "power-local-llm"
   },
@@ -80518,7 +80518,7 @@
     "title": "Run Your Smart Home on a Local LLM (2026 Guide)",
     "excerpt": "Run a local LLM in Home Assistant with Ollama or Home-LLM: setup paths, model sizes, limits, and hardware. Private, offline control. 2026 guide.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80527,7 +80527,7 @@
     "title": "Ihr Smart Home mit einem lokalen LLM betreiben (Leitfaden 2026)",
     "excerpt": "Lokales LLM in Home Assistant mit Ollama oder Home-LLM: Einrichtungswege, Modellgrößen, Grenzen und Hardware. Privat, offline steuern. Leitfaden 2026.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/de/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80536,7 +80536,7 @@
     "title": "Faire Tourner Votre Maison Connectée sur un LLM Local (Guide 2026)",
     "excerpt": "Un LLM local dans Home Assistant avec Ollama ou Home-LLM : méthodes de mise en place, tailles de modèles, limites, matériel. Contrôle privé et hors ligne. Guide 2026.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/fr/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80545,7 +80545,7 @@
     "title": "ローカルLLMでスマートホームを動かす（2026年ガイド）",
     "excerpt": "Home AssistantでローカルLLMを動かす方法を解説。OllamaとHome-LLMの違い、モデルサイズ、制限、必要なハードウェア。プライベートでオフラインの操作。2026年版ガイド。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/ja/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80554,7 +80554,7 @@
     "title": "用本地LLM运行你的智能家居（2026指南）",
     "excerpt": "在 Home Assistant 中运行本地大模型：Ollama 与 Home-LLM 两条路径、模型大小、限制与硬件要求。私密、离线控制。2026 指南。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/zh/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80563,7 +80563,7 @@
     "title": "Ejecuta Tu Smart Home con un LLM Local (Guía 2026)",
     "excerpt": "LLM local en Home Assistant con Ollama o Home-LLM: vías de instalación, tamaños de modelo, límites y hardware. Control privado y sin conexión. Guía 2026.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/es/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80572,7 +80572,7 @@
     "title": "Rode Sua Casa Inteligente em um LLM Local (Guia 2026)",
     "excerpt": "LLM local no Home Assistant com Ollama ou Home-LLM: caminhos de instalação, tamanhos de modelo, limites e hardware. Controle privado e offline. Guia 2026.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/pt/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80581,7 +80581,7 @@
     "title": "شغِّل منزلك الذكي بنموذج لغوي محلي (دليل ⁨2026⁩)",
     "excerpt": "شغِّل نموذجًا لغويًا محليًا في Home Assistant عبر Ollama أو Home-LLM: مسارات الإعداد وأحجام النماذج والقيود والأجهزة. تحكم خاص دون إنترنت. دليل 2026.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/ar/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80590,7 +80590,7 @@
     "title": "로컬 LLM으로 스마트 홈 운영하기 (2026 가이드)",
     "excerpt": "Home Assistant에서 로컬 LLM 실행하기: Ollama와 Home-LLM 설정 경로, 모델 크기, 제한, 하드웨어. 프라이빗 오프라인 제어. 2026 가이드.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "url": "/ko/smart-home/local-llm-smart-home-complete-guide",
     "cluster": "smart-home"
   },
@@ -80599,7 +80599,7 @@
     "title": "Connect Ollama to Home Assistant: Local AI Assistant (2026)",
     "excerpt": "Connect Ollama to Home Assistant step by step: add the integration, pick a model, set the conversation agent, and control devices in natural language. No cloud.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80608,7 +80608,7 @@
     "title": "Ollama mit Home Assistant verbinden: Lokaler KI-Assistent (2026)",
     "excerpt": "Ollama mit Home Assistant verbinden 2026: Integration hinzufügen, Modell wählen, Konversations-Agent setzen. Geräte in natürlicher Sprache steuern.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/de/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80617,7 +80617,7 @@
     "title": "Connecter Ollama à Home Assistant : Assistant IA Local (2026)",
     "excerpt": "Ollama + Home Assistant 2026 : ajoutez l'intégration, choisissez un modèle, configurez l'agent de conversation. Contrôle en langage naturel.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/fr/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80626,16 +80626,16 @@
     "title": "Ollama を Home Assistant に接続する：ローカルAIアシスタント（2026）",
     "excerpt": "Ollama を Home Assistant に順を追って接続（2026）：統合を追加し、モデルを選び、会話エージェントを設定して機器を自然言語で制御。日本語で家電を完全ローカルに操作できるプライベートなAI音声制御。クラウドなし。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ja/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
   {
     "lang": "zh",
     "title": "把 Ollama 连接到 Home Assistant：本地 AI 助手（2026）",
-    "excerpt": "把 Ollama 逐步接入 Home Assistant（2026）：添加集成、选择模型并配置对话代理，以自然语言指令控制所有智能家居设备。所有数据始终留在本地硬件上运行，完全无需云端服务，有效保护家庭隐私与数据安全。",
+    "excerpt": "把 Ollama 逐步接入 Home Assistant（2026）：添加集成、创建对话代理、选择支持工具调用的模型，用自然语言控制已暴露的智能家居设备。使用本地下载的模型时，请求在你自己的电脑上处理，并可按需限制可控设备。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/zh/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80644,7 +80644,7 @@
     "title": "Conectar Ollama a Home Assistant: Asistente de IA Local (2026)",
     "excerpt": "Conecta Ollama a Home Assistant 2026: añade la integración, elige un modelo y controla dispositivos en lenguaje natural. Sin nube.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/es/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80653,7 +80653,7 @@
     "title": "Conectar o Ollama ao Home Assistant: Assistente de IA Local (2026)",
     "excerpt": "Conecte o Ollama ao Home Assistant 2026: adicione a integração, escolha um modelo e controle dispositivos em linguagem natural.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/pt/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80662,7 +80662,7 @@
     "title": "ربط ⁨Ollama⁩ بـ ⁨Home Assistant⁩: مساعد ذكاء اصطناعي محلي (⁨2026⁩)",
     "excerpt": "ربط Ollama بـ Home Assistant على المنفذ 11434: أضف التكامل، اختر نموذجًا صغيرًا يدعم function-calling، وعيّنه عامل Assist للتحكم بالأجهزة محليًا.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ar/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
@@ -80671,7 +80671,7 @@
     "title": "Ollama를 Home Assistant에 연결하기: 로컬 AI 어시스턴트 (2026)",
     "excerpt": "Ollama를 Home Assistant에 단계별로 연결하기: 통합 추가, 모델 선택, 대화 에이전트 설정, 자연어로 기기 제어. 클라우드 없음.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-12",
     "url": "/ko/smart-home/home-assistant-ollama-integration",
     "cluster": "smart-home"
   },
